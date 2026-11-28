@@ -38,3 +38,9 @@ To render pages on each request instead of at build time, add an adapter such as
 3. `regrid.py` + `fetch.py` — daily data for 2021–2025 from the Open-Meteo historical archive (ECMWF) on a 0.2° grid, and sea surface temperature for 2023–2025 at 13 coastal points from Open-Meteo Marine. The free API allows about 10,000 weighted calls a day, so `fetch.py` paces itself.
 4. `agg.py` + `build.py` — monthly averages per grid cell and the final JSON. Air temperature is moved from the grid cell's height to each place's height at −0.65 °C per 100 m.
 5. `validate.py` — compares the result with Cyprus Meteorological Service normals for Paphos, Larnaca, Athalassa (Nicosia) and Prodromos.
+
+## Deploy
+
+Every push to `main` on GitHub (`justc3po/cyprus`) runs `.github/workflows/pages.yml`, which builds the site and
+publishes it to GitHub Pages at <https://justc3po.github.io/cyprus/>. The workflow passes `SITE_URL` and
+`BASE_PATH` (`/cyprus`) from the Pages settings; locally both default to `http://localhost:4321` and `/`.
