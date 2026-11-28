@@ -6,6 +6,7 @@ const { place: p, lang } = Astro.props;
 <svg viewBox={`0 0 ${MAP.W} ${MAP.H}`} role="img" aria-label={nm(p, lang)} class="locator">
   <rect width={MAP.W} height={MAP.H} fill="var(--sea)" />
   <path d={MAP.d} fill="var(--land)" stroke="var(--coast)" stroke-width="2.2" stroke-linejoin="round" />
+  <path d={MAP.d} fill="var(--land)" />
   <circle cx={p.x} cy={p.y} r="22" fill="var(--accent)" fill-opacity=".18" />
   <circle cx={p.x} cy={p.y} r="8" fill="var(--accent)" stroke="var(--surface)" stroke-width="2" />
 </svg>

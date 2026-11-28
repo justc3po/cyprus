@@ -22,10 +22,29 @@ const meta = [extra, t.kind[p.kind], t.alt(p.alt), p.coast <= 2 ? t.coast : t.in
 const desc = lang === "ru"
   ? `${name}: обычная погода по месяцам. Самый тёплый месяц — ${t.monthName[warmest].toLowerCase()} (${fmt(val(p, warmest, "tx"), lang)} °C днём), самый прохладный — ${t.monthName[coolest].toLowerCase()} (${fmt(val(p, coolest, "tx"), lang)} °C). Температура моря, дожди, лучшие месяцы для пляжа и походов.`
   : `${name} weather month by month. Warmest in ${t.monthName[warmest]} (${fmt(val(p, warmest, "tx"), lang)} °C by day), coolest in ${t.monthName[coolest]} (${fmt(val(p, coolest, "tx"), lang)} °C). Sea temperature, rain and the best months for the beach and hiking.`;
+// Month shown first: the build month on the server; the script switches to the month in the URL hash or the visitor's current month.
+const cur = new Date().getMonth();
+const inMonth = (m: number) => (lang === "ru" ? `${name} в ${t.monthIn[m]}` : `${name} in ${t.monthIn[m]}`);
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
 <Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }}>
-  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} other={other} crumbs={[{ href: urlPlace(lang, p), label: name }]} />
+  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} other={other} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]} />
+  <section class="card pad mpanels" aria-live="polite">
+    {M.map((m) => (
+      <div class="mpanel" data-mpanel={MONTH_SLUGS[m]} data-m={m} hidden={m !== cur}>
+        <h2>{inMonth(m)}</h2>
+        <div class="stats">
+          <div class="stat day"><b>{fmt(val(p, m, "tx"), lang)}°</b><span>{t.stat.tx}</span></div>
+          <div class="stat"><b>{fmt(val(p, m, "tn"), lang)}°</b><span>{t.stat.tn}</span></div>
+          <div class="stat sea"><b>{fmt(val(p, m, "sea"), lang)}°</b><span>{t.stat.sea}</span></div>
+          <div class="stat"><b>{fmt(val(p, m, "rd"), lang, 1)}</b><span>{t.stat.rd}</span></div>
+          <div class="stat"><b>{fmt(val(p, m, "pr"), lang)}</b><span>{t.units.pr}</span></div>
+        </div>
+        <p>{story(p, m, lang)}</p>
+        <a class="meta" href={urlMonth(lang, m)}>{t.monthTitle(t.monthIn[m])} →</a>
+      </div>
+    ))}
+  </section>
   <div class="grid2">
     <section class="card pad col">
       <YearChart place={p} lang={lang} />
@@ -81,4 +100,28 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
   .near { margin: 0; padding: 0; list-style: none; columns: 2 140px; font-size: 14px }
   .near li { padding: 3px 0; break-inside: avoid } .near a { color: var(--ink); text-decoration: none } .near a:hover { color: var(--accent) }
   .stories h3 a { color: inherit; text-decoration: none }
+  .mpanel { display: flex; flex-direction: column; gap: 12px }
+  .mpanel p { margin: 0; max-width: 70ch }
 </style>
+<script>
+  // Month buttons on a place page pick the month for this place instead of leaving for the island's month page.
+  const slugs = [...document.querySelectorAll<HTMLElement>("[data-mpanel]")].map((d) => d.dataset.mpanel!);
+  const nav = document.querySelector<HTMLElement>(".months[data-pick]");
+  const show = (slug: string) => {
+    document.querySelectorAll<HTMLElement>("[data-mpanel]").forEach((d) => (d.hidden = d.dataset.mpanel !== slug));
+    nav?.querySelectorAll("a").forEach((a) => (a.getAttribute("href") === `#${slug}` ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")));    // Keep the chosen month when switching language.
+    document.querySelectorAll<HTMLAnchorElement>(".langs a").forEach((l) => (l.hash = slug));
+  };
+  const fromHash = () => slugs.includes(location.hash.slice(1)) ? location.hash.slice(1) : null;
+  show(fromHash() ?? slugs[new Date().getMonth()]);
+  if (fromHash()) document.querySelector(".mpanels")?.scrollIntoView({ block: "nearest" });
+  document.addEventListener("click", (e) => {
+    const a = (e.target as Element).closest?.("a");
+    const slug = a?.getAttribute("href")?.startsWith("#") ? a.getAttribute("href")!.slice(1) : "";
+    if (!a || !slugs.includes(slug) || a.closest(".stories")) return;
+    e.preventDefault();
+    show(slug);
+    history.replaceState(null, "", `#${slug}`);
+    if (!nav?.contains(a)) document.querySelector(".mpanels")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+</script>

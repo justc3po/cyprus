@@ -36,7 +36,7 @@ h2 { font: 700 21px/1.2 var(--font-display); margin: 0; text-wrap: balance }
 .langs span { background: var(--accent); color: var(--accent-ink) }
 .months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px }
 .months a { font: 500 12px/1 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 0; text-align: center; text-decoration: none }
-.months a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+.months a[aria-current] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
 @media (max-width: 560px) { .months { grid-template-columns: repeat(6, minmax(0, 1fr)) } }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius) }
 .pad { padding: 18px }
