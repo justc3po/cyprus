@@ -1,0 +1,48 @@
+---
+import { T, val, nm, MONTH_SLUGS, type Lang, type Place } from "../lib/climate";
+
+interface Props { place: Place; lang: Lang; month?: number }
+const { place: p, lang, month } = Astro.props;
+const t = T[lang];
+const W = 560, L = 34, R = 12, top = 22, mid = 160, rb = 214, cw = (W - L - R) / 12;
+const xs = (m: number) => L + (m + 0.5) * cw;
+const M = [...Array(12).keys()];
+const tx = M.map((m) => val(p, m, "tx")!), tn = M.map((m) => val(p, m, "tn")!);
+const sea = M.map((m) => val(p, m, "sea")), rd = M.map((m) => val(p, m, "rd")!);
+const all = [...tx, ...tn, ...sea.filter((v): v is number => v != null)];
+const lo = Math.floor(Math.min(...all) / 5) * 5, hi = Math.ceil(Math.max(...all) / 5) * 5;
+const y = (v: number) => top + ((hi - v) / (hi - lo)) * (mid - top);
+const rmax = Math.max(8, Math.ceil(Math.max(...rd)));
+const ry = (v: number) => rb - (v / rmax) * 36;
+const ticks: number[] = []; for (let v = lo; v <= hi; v += 5) ticks.push(v);
+const pts = (a: number[]) => a.map((v, m) => `${xs(m).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+const hasSea = sea.every((v) => v != null);
+const lg = lang === "ru" ? ["день", "ночь", "море", "дни с дождём"] : ["day", "night", "sea", "rain days"];
+---
+<svg viewBox={`0 0 ${W} 232`} role="img" aria-label={`${t.byMonth}: ${nm(p, lang)}`} class="year">
+  {ticks.map((v) => (<>
+    <line x1={L} x2={W - R} y1={y(v)} y2={y(v)} stroke="var(--line)" />
+    <text x={L - 6} y={y(v) + 4} text-anchor="end">{v}°</text>
+  </>))}
+  {month != null && <rect x={xs(month) - cw / 2} y={top - 8} width={cw} height={rb - top + 10} fill="var(--bg)" stroke="var(--line)" rx="4" />}
+  <polygon points={`${pts(tx)} ${pts(tn).split(" ").reverse().join(" ")}`} fill="var(--band-soft)" />
+  <polyline points={pts(tx)} fill="none" stroke="var(--band)" stroke-width="2.5" />
+  <polyline points={pts(tn)} fill="none" stroke="var(--band)" stroke-width="1.5" stroke-dasharray="3 3" />
+  {hasSea && <polyline points={pts(sea as number[])} fill="none" stroke="var(--seaLine)" stroke-width="2.5" />}
+  {rd.map((v, m) => <rect x={xs(m) - cw * 0.28} y={ry(v)} width={cw * 0.56} height={rb - ry(v)} fill="var(--rain)" rx="2" />)}
+  <line x1={L} x2={W - R} y1={rb} y2={rb} stroke="var(--line)" />
+  {M.map((m) => (
+    <a href={`#${MONTH_SLUGS[m]}`}><text x={xs(m)} y={rb + 15} text-anchor="middle" class={m === month ? "cur" : ""}>{t.months[m]}</text></a>
+  ))}
+  <text x={L} y={10} class="k band">— {lg[0]} ·· {lg[1]}</text>
+  {hasSea && <text x={L + 140} y={10} class="k sea">— {lg[2]}</text>}
+  <text x={L + 214} y={10} class="k rain">▮ {lg[3]}</text>
+</svg>
+
+<style>
+  .year { width: 100%; height: auto; display: block }
+  .year text { font: 11px var(--font-mono); fill: var(--muted) }
+  .year text.cur { fill: var(--ink); font-weight: 500 }
+  .year .band { fill: var(--band) } .year .sea { fill: var(--seaLine) } .year .rain { fill: var(--rain) }
+  .year a:hover text { fill: var(--accent) }
+</style>

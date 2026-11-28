@@ -1,0 +1,348 @@
+<title>Партнёрки Кипра</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an atlas — coverage map of categories on top, then one filterable ledger of every program, grouped by category. */
+:root{
+  --bg:#F3F5F4; --surface:#FFFFFF; --ink:#13221F; --muted:#5A6B67; --line:#D9E1DE;
+  --sea:#0B6A70; --sea-soft:#DCEDEC;
+  --good:#1D7A46; --good-bg:#DDF1E4; --mid:#9A6A00; --mid-bg:#F7EBCB; --weak:#B0412E; --weak-bg:#F6DEDA; --none:#6B7471; --none-bg:#E6EAE8;
+  --display:"Unbounded","Manrope",system-ui,sans-serif; --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1716; --surface:#152220; --ink:#E4ECEA; --muted:#93A5A1; --line:#263834;
+  --sea:#5CC3C8; --sea-soft:#163536;
+  --good:#6FD39A; --good-bg:#15301F; --mid:#E6B94F; --mid-bg:#33290F; --weak:#F08A78; --weak-bg:#3A1D18; --none:#A3ADAA; --none-bg:#222E2C;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1716; --surface:#152220; --ink:#E4ECEA; --muted:#93A5A1; --line:#263834;
+  --sea:#5CC3C8; --sea-soft:#163536;
+  --good:#6FD39A; --good-bg:#15301F; --mid:#E6B94F; --mid-bg:#33290F; --weak:#F08A78; --weak-bg:#3A1D18; --none:#A3ADAA; --none-bg:#222E2C;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(28px,5vw,44px);font-weight:700;line-height:1.1}
+h2{font-size:20px;font-weight:500}
+h3{font-size:15px;font-weight:500}
+p{margin:0}
+a{color:var(--sea)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-direction:column;gap:14px}
+.lead{max-width:68ch;color:var(--muted);font-size:16px}
+section{display:flex;flex-direction:column;gap:16px}
+.sec-head{display:flex;flex-direction:column;gap:6px}
+.sec-head p{color:var(--muted);max-width:70ch}
+
+/* coverage map */
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.tile:hover{border-color:var(--sea)}
+.tile[aria-pressed="true"]{border-color:var(--sea);box-shadow:0 0 0 1px var(--sea) inset}
+.tile-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tile dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13px}
+.tile dt{color:var(--muted)}
+.tile dd{margin:0;min-width:0}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.s-strong{color:var(--good);background:var(--good-bg)} .s-medium{color:var(--mid);background:var(--mid-bg)}
+.s-weak{color:var(--weak);background:var(--weak-bg)} .s-none{color:var(--none);background:var(--none-bg)}
+
+/* callouts */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.box.accent{background:var(--sea-soft);border-color:transparent}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.formula{font-family:var(--mono);font-size:13px;background:var(--bg);border-radius:6px;padding:8px 10px;overflow-x:auto}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.filters input[type=search]{flex:1 1 220px;min-width:0;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);cursor:pointer;user-select:none}
+.chk input{accent-color:var(--sea);margin:0}
+.reset{font:inherit;font-size:14px;padding:7px 12px;border:0;background:none;color:var(--sea);cursor:pointer;text-decoration:underline}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* ledger */
+.table-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:980px;font-size:13.5px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;position:sticky;top:0;background:var(--surface)}
+tr.cat td{background:var(--bg);font-family:var(--display);font-size:14px;font-weight:500;padding-top:14px}
+tr.cat .pill{margin-left:10px;font-family:var(--body)}
+tr.closed td{color:var(--muted)}
+tr.closed .pname{text-decoration:line-through}
+.pname{font-weight:700}
+.net{display:block;font-size:12px;color:var(--muted)}
+.rate{font-variant-numeric:tabular-nums}
+.base{display:inline-block;margin-top:4px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;padding:1px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.base.b-sum{color:var(--sea);border-color:var(--sea)}
+.note{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 7px;border-radius:4px;margin:2px 4px 0 0}
+.t-wl{background:var(--sea-soft);color:var(--sea)}
+.st{font-size:12px;font-weight:600;white-space:nowrap}
+.st-ok{color:var(--good)} .st-partial{color:var(--mid)} .st-closed{color:var(--weak)} .st-none{color:var(--none)}
+.yn{font-family:var(--mono);font-size:12px}
+.empty{padding:24px;text-align:center;color:var(--muted)}
+footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:6px;max-width:80ch}
+@media (prefers-reduced-motion:no-preference){.tile{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Кипр · партнёрские программы · проверено 27.11.2026</span>
+  <h1>Партнёрки Кипра</h1>
+  <p class="lead">Партнёрские программы и white label, из которых можно собрать туристический портал по Кипру. Здесь 14 категорий и около 90 программ. Для каждой указано, есть ли у неё предложения на Кипре, сколько она платит и от какой суммы считается выплата, есть ли русский интерфейс и что из этого подтверждено на её собственной странице.</p>
+</header>
+
+<section>
+  <div class="sec-head">
+    <h2>Карта покрытия</h2>
+    <p>Насколько каждую категорию закрывают партнёрки. Нажмите на карточку, чтобы отфильтровать таблицу ниже.</p>
+  </div>
+  <div class="map" id="map"></div>
+</section>
+
+<section>
+  <div class="cols">
+    <div class="box accent">
+      <h3>Как читать ставки</h3>
+      <p>Ставки считаются от разной суммы, поэтому напрямую их сравнивать нельзя.</p>
+      <ul>
+        <li><b>От суммы заказа.</b> Процент от того, что заплатил клиент. GetRentacar 10%: с аренды за €300 вы получите €30.</li>
+        <li><b>От дохода партнёра.</b> Процент от комиссии самого сервиса. 70% у DiscoverCars или 50% у Localrent на деле дают примерно 4–15% от чека.</li>
+        <li><b>Фикс.</b> Фиксированная сумма за заказ или нового клиента.</li>
+      </ul>
+      <div class="formula">10% от суммы ≈ 50% от дохода сервиса, если сервис берёт ~20%</div>
+    </div>
+    <div class="box">
+      <h3>Стартовый набор</h3>
+      <ul>
+        <li><b>Travelpayouts</b> как основной кабинет. Одна регистрация и русский интерфейс дают Localrent, GetRentacar, DiscoverCars, Kiwitaxi, Трипстер, Sputnik8, GetYourGuide, Aviasales, Островок, Level.Travel, Cherehapa, EKTA, Airalo, Yesim, Radical Storage, BikesBooking. Минимальная выплата: $50 на PayPal.</li>
+        <li><b>Напрямую</b> выгоднее у DiscoverCars (70% вместо 60% в TP), Kiwitaxi, Viator и Sputnik8.</li>
+        <li><b>Прямые договоры</b> нужны для яхт, местной афиши, ресторанов, недвижимости и релокационных услуг: партнёрок там нет или они пустые.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>White label на вашем сайте</h3>
+      <ul>
+        <li><b>Авто:</b> виджет Localrent встраивается в вашу страницу, поддерживает 29 языков, включая русский. Ещё есть AutoEurope, VIPCars и Kayak.</li>
+        <li><b>Трансферы:</b> Kiwitaxi, Intui, Transferz (B2B, свой домен).</li>
+        <li><b>Экскурсии:</b> у Трипстера есть WL и API, у Sputnik8 форма бронирования в iframe, у Viator своя витрина Viator Shop на их домене.</li>
+        <li><b>Авиа:</b> White Label Travelpayouts на вашем домене, но только авиабилеты. Поисковики индексируют только главную страницу, вы получаете 30% от вознаграждения TP.</li>
+        <li><b>Жильё:</b> Holidu. У Booking white label для обычных партнёров нет.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>Все программы</h2>
+    <p>«Не подтв.» значит, что цифра взята из сторонних каталогов или со страницы сети, а на собственной странице программы её проверить не удалось. Перед подключением сверьте условия в кабинете.</p>
+  </div>
+  <div class="filters">
+    <input type="search" id="q" placeholder="Поиск: Kiwitaxi, Travelpayouts, eSIM…" aria-label="Поиск по программам">
+    <label class="chk"><input type="checkbox" id="fWl"> Есть white label</label>
+    <label class="chk"><input type="checkbox" id="fRu"> Русский интерфейс</label>
+    <label class="chk"><input type="checkbox" id="fHide" checked> Скрыть закрытые</label>
+    <button class="reset" id="reset" type="button">Сбросить</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th style="width:17%">Программа · сеть</th><th style="width:14%">Кипр</th><th style="width:22%">Ставка</th><th style="width:8%">Cookie</th><th style="width:21%">Форматы</th><th style="width:6%">RU</th><th style="width:12%">Статус</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <p>Данные собраны с официальных страниц программ и страниц офферов в Travelpayouts, Awin, CJ и Impact на 27.11.2026. Страницы GetYourGuide, Nautal, Boataround и Click&amp;Boat закрыты антиботом, поэтому их цифры взяты из выдачи поиска.</p>
+  <p>Booking и Expedia не принимают российские карты. Для русскоязычной аудитории в жилье лучше работают Островок, Trip.com и Agoda.</p>
+</footer>
+</div>
+
+<script>
+const CATS = [
+ {k:"auto",  n:"Аренда авто",       s:"strong", ru:"Localrent, GetRentacar, DiscoverCars", en:"DiscoverCars, Booking Cars", wl:"Localrent, AutoEurope, VIPCars"},
+ {k:"trans", n:"Трансферы и такси", s:"strong", ru:"Kiwitaxi, Welcome Pickups, GetTransfer", en:"Welcome Pickups, HolidayTaxis", wl:"Kiwitaxi, Intui, Transferz"},
+ {k:"boat",  n:"Яхты и лодки",      s:"weak",   ru:"—", en:"Click&Boat, GetMyBoat, SamBoat", wl:"нет", gap:"Ставки не подтверждены. Нужны прямые договоры с операторами в Лачи, Айя-Напе, Лимассоле"},
+ {k:"act",   n:"Экскурсии",         s:"strong", ru:"Трипстер, Sputnik8", en:"Viator, GetYourGuide, Musement", wl:"Трипстер, Sputnik8 (iframe)"},
+ {k:"event", n:"Афиша и билеты",    s:"weak",   ru:"Platinumlist", en:"Fever (Candlelight)", wl:"нет", gap:"У SoldOut и More.com программ нет. Афиша — через прямые договоры или без монетизации"},
+ {k:"stay",  n:"Жильё",             s:"medium", ru:"Островок, Trip.com, Agoda", en:"Booking, Expedia, Agoda", wl:"Holidu"},
+ {k:"fly",   n:"Авиабилеты",        s:"strong", ru:"Aviasales", en:"Kiwi.com, Trip.com", wl:"White Label Travelpayouts"},
+ {k:"tour",  n:"Пакетные туры",     s:"medium", ru:"Level.Travel, Onlinetours, Travelata", en:"—", wl:"нет", gap:"Только российский рынок, прямых рейсов на Кипр нет"},
+ {k:"ins",   n:"Страховки",         s:"strong", ru:"Cherehapa, EKTA", en:"SafetyWing, VisitorsCoverage", wl:"нет"},
+ {k:"esim",  n:"eSIM",              s:"strong", ru:"Yesim, Airalo, Drimsim", en:"Airalo, Saily, Nomad", wl:"нет"},
+ {k:"air",   n:"Багаж и аэропорт",  s:"medium", ru:"Radical Storage", en:"Radical Storage, Bounce, AirHelp", wl:"нет"},
+ {k:"bike",  n:"Байки и скутеры",   s:"weak",   ru:"BikesBooking", en:"BikesBooking", wl:"BikesBooking", gap:"Одна программа, 4%. Местные прокаты — только напрямую"},
+ {k:"local", n:"Для местных",       s:"weak",   ru:"italki, Preply", en:"Wise, Revolut", wl:"нет", gap:"Доставка, такси, недвижимость: только платное размещение и рефералы без денег"},
+ {k:"food",  n:"Рестораны",         s:"none",   ru:"—", en:"OpenTable (~24 ресторана)", wl:"нет", gap:"TheFork и Quandoo на Кипре не работают. Только реклама и спецпроекты"}
+];
+const SL = {strong:"Сильное", medium:"Среднее", weak:"Слабое", none:"Нет"};
+// c: Cyprus coverage text; b: base (sum|rev|fix|rec|-); wl/ru: y|n|u; st: ok|partial|closed|none
+const P = [
+ // auto
+ ["auto","DiscoverCars","напрямую · TP · Admitad · CJ","да, LCA и PFO","70% прибыли DC + 30% с Full Coverage напрямую; в TP 60% + 25%","rev","365 дн","ссылки, виджет, генератор лендингов, XML API","n","y","ok","https://www.discovercars.com/affiliate","Самая длинная cookie в категории"],
+ ["auto","Localrent","Travelpayouts","да","50% выручки Localrent, ≈5–12% от чека, в среднем ~€20 с клиента","rev","30 дн","ссылки, поисковый виджет на вашей странице, 29 языков","y","y","ok","https://www.travelpayouts.com/en/offers/localrent-affiliate-program",""],
+ ["auto","GetRentacar","Travelpayouts","Ларнака да, Пафос не подтв.","10% от суммы заказа, только за состоявшиеся аренды","sum","90 дн","ссылки, виджеты, API по запросу","n","y","ok","https://www.travelpayouts.com/en/offers/getrentacar-affiliate-program",""],
+ ["auto","Booking.com Cars (Rentalcars)","CJ / Awin · TP","да","40% от валовой прибыли Booking по авто, без страховки и оплаты на месте","rev","сессия","ссылки, баннеры, виджеты","n","y","ok","https://affiliates.support.booking.com/kb/s/article/Commission-and-Payments","Выплата от €100. Прямой приём партнёров закрыт с 06.2025"],
+ ["auto","EconomyBookings","TP · Awin · Webgains","да","60% выручки EB (TP), ≈3–8% от чека","rev","30 дн","ссылки, поисковая форма","n","y","ok","https://www.travelpayouts.com/en/offers/economybookings-affiliate-program",""],
+ ["auto","QEEQ","Travelpayouts","да, Ларнака","5% от суммы аренды; 10% за подписку Diamond","sum","30 дн","ссылки, форма, генератор ссылок","n","u","ok","https://www.travelpayouts.com/en/offers/qeeq-affiliate-program","Выплата через 30–180 дн после возврата авто"],
+ ["auto","VIPCars","напрямую","да","«до 75% комиссии», база не указана","rev","не подтв.","ссылки, JS-движок бронирования, виджет, API","y","y","partial","https://affiliate.vipcars.com",""],
+ ["auto","AutoEurope","напрямую · TP","да","TP: 5,6% Европа / 2,4% прочие (для резидентов США и Канады)","sum","7 дн","диплинки, white label ссылки движка, XML-фиды","y","u","partial","https://www.autoeurope.com/affiliate-program/",""],
+ ["auto","Kayak (KAN)","своя сеть KAN","да","ставки не опубликованы","-","не подтв.","диплинки, формы, KAYAK Whitelabel, API","y","u","partial","https://affiliates.kayak.com","Нужно одобрение KAN"],
+ ["auto","AirportRentals","CJ","не подтв.","~5% по каталогам","sum","30 дн","не подтв.","n","n","partial","",""],
+ // transfers
+ ["trans","Kiwitaxi","напрямую · TP · Webgains","да, по всему острову","50% дохода Kiwitaxi ≈ 12–15% от суммы, ~€10 за бронь","rev","30 дн","white label, виджеты, ссылки, баннеры","y","y","ok","https://kiwitaxi.com/en/partner/webmaster","Напрямую выплата Payoneer от $50"],
+ ["trans","Welcome Pickups","TP · Tapfiliate","да, LCA и PFO","8% за трансферы, 9% за обзорные поездки","sum","45 дн","ссылки, виджеты, форма","n","y","ok","https://www.travelpayouts.com/en/offers/welcome-pickups-partner-program",""],
+ ["trans","GetTransfer","Travelpayouts","не подтв. (150+ стран)","25% с заказа нового клиента, 12,5% с вернувшегося","sum","30 дн","ссылки","n","y","partial","https://www.travelpayouts.com/en/offers/gettransfer-affiliate-program",""],
+ ["trans","Intui.travel","TP · свой кабинет","не подтв. (152 страны)","10% от заказа","sum","35 дн","ссылки, форма, white label","y","u","partial","https://www.travelpayouts.com/en/offers/intui-travel-affiliate-program",""],
+ ["trans","HolidayTaxis","Awin · TP","да, Ларнака","8%, можно поднять по объёму","sum","30 дн","баннеры, диплинки","n","u","ok","https://ui.awin.com/merchant-profile/15375",""],
+ ["trans","Hoppa","Awin · FlexOffers","да, LCA и PFO","5–6% (профили Awin)","sum","30 дн","ссылки, диплинки, виджеты","n","n","partial","https://www.hoppa.com/affiliates",""],
+ ["trans","Suntransfers","CJ · FlexOffers","да, LCA и PFO","не опубликована, в каталогах ~4%","sum","не подтв.","ссылки, виджет бронирования","n","n","partial","https://www.suntransfers.com/affiliate-program","White label «в разработке»"],
+ ["trans","Booking.com Taxi","CJ / Awin","не подтв.","30% дохода Booking после поездки","rev","сессия","ссылки, виджеты","n","y","partial","https://affiliates.support.booking.com/kb/s/article/Commission-and-Payments",""],
+ ["trans","Transferz","напрямую, B2B","не подтв. (151 страна)","нетто-тарифы или комиссия по договору","-","—","white label на своём домене, API, кабинет реселлера","y","u","partial","https://www.transferz.com/solutions/white-label","Подключение 2–6 недель"],
+ // boats
+ ["boat","Click&Boat","Impact","да, 290 лодок","6% с новых клиентов, 3% с повторных (по сниппету их блога)","sum","не подтв.","ссылки, баннеры, промокоды","n","u","partial","https://www.clickandboat.com/en/things-to-do/country-cyprus/instant-booking-1","Самый большой инвентарь на Кипре"],
+ ["boat","GetMyBoat","Rakuten","да, 125 лодок","не опубликована","-","не подтв.","ссылки","n","u","partial","https://www.getmyboat.com/boat-rental/Cyprus/","Лачи 51, Айя-Напа 45, Протарас 45"],
+ ["boat","SamBoat","Awin","да, 90 лодок (65 с капитаном)","старый листинг Awin: 5–8%","sum","30 дн, не подтв.","ссылки, баннеры","n","n","partial","https://ui.awin.com/merchant-profile/32679",""],
+ ["boat","Yachting.com","своя","не подтв.","3%","sum","не подтв.","ссылки","n","u","partial","https://www.yachting.com/en-gb/affiliate-program",""],
+ ["boat","Boatbookings","своя","не подтв.","% от нетто-стоимости чартера (сторонние: 20%)","sum","не подтв.","ссылки","n","u","partial","https://www.boatbookings.com/yachting_content/yacht_affiliate.php",""],
+ ["boat","Boataround","своя","не проверено (антибот)","«высокая комиссия», без цифр","-","не подтв.","ссылки, баннеры","n","u","partial","https://www.boataround.com/affiliate",""],
+ ["boat","Nautal","—","100+ яхт","партнёрской программы не найдено","-","—","—","n","y","none","",""],
+ ["boat","Searadar","был в TP","0 яхт","оффер снят с Travelpayouts","-","—","—","n","u","closed","",""],
+ ["boat","Zizoo","—","—","банкротство, в 2024 продан Borrow a Boat","-","—","—","n","n","closed","",""],
+ // activities
+ ["act","Трипстер","Travelpayouts","~69 экскурсий (Лимассол 23, Пафос 14, Ларнака 11)","10% экскурсии, 8% музеи, 4% многодневные туры","sum","90 дн","виджеты, ссылки, white label и API","y","y","ok","https://www.travelpayouts.com/ru/offers/tripster-partnerskaya-programma","Лучший вариант для русскоязычной аудитории"],
+ ["act","Sputnik8","TP · напрямую","37 только в Лимассоле, плюс Пафос, Ларнака, Протарас","до 10%; напрямую 8/9/10% при 1–50/51–100/100+ заказах в месяц","sum","TP 60 дн / напрямую 30","виджеты, форма бронирования в iframe, API","y","y","ok","https://www.sputnik8.com/ru/pages/opisanie-partnerskoy-programmy",""],
+ ["act","Viator","напрямую · TP · Awin","500+ предложений","8% с любой активности в течение 30 дней","sum","30 дн","ссылки, виджеты, API, витрина Viator Shop","n","n","ok","https://partnerresources.viator.com/creator/","На Awin US ставка 4%"],
+ ["act","GetYourGuide","TP · напрямую · Awin","есть, число не проверено","8% от суммы бронирования (TP)","sum","31 дн","ссылки, виджеты","n","y","ok","https://www.travelpayouts.com/en/offers/getyourguide-affiliate-program",""],
+ ["act","Musement (TUI)","Webgains · Awin · Tradedoubler","150 (Пафос 62, Айя-Напа 58)","от 7% (сети)","sum","30 дн","ссылки, баннеры","n","u","partial","https://www.tuimusement.com/us/cyprus/c_45/",""],
+ ["act","Tiqets","TP · напрямую","не подтв.","3,5–8%","sum","30 дн","ссылки, виджеты, API","n","y","ok","https://www.travelpayouts.com/en/offers/tiqets-affiliate-program",""],
+ ["act","Klook","TP · напрямую","~57","5%, на Special Activities 2%","sum","30 дн","динамический виджет, ссылки","n","u","ok","https://www.travelpayouts.com/en/offers/klook-affiliate-program",""],
+ ["act","Headout","своя","десятки, почти все морские круизы","базовая ставка не опубликована","-","не подтв.","ссылки, виджеты, API","n","y","partial","https://partner.headout.com/affiliate",""],
+ ["act","Civitatis","своя","13 предложений","8–10% по объёму + €1 за участника free tour","sum","30 дн","не подтв.","n","u","ok","https://www.civitatis.com/en/affiliates/affiliate-programme-general-conditions/","Мало предложений"],
+ ["act","WeGoTrip","Travelpayouts","3 предложения","20% с билетом, 30% без, 41,5% аудиогид","sum","30 дн","ссылки, виджет","n","y","ok","https://www.travelpayouts.com/en/offers/wegotrip-affiliate-program","На Кипре почти пусто"],
+ // events
+ ["event","Platinumlist","своя (Tapfiliate)","регион есть, событий почти нет","до 10% с билета","sum","60 дн","ссылки, промокоды","n","y","ok","https://platinumlist.net/for-organisers/affiliate-program",""],
+ ["event","Fever","Impact","Candlelight в Лимассоле и Никосии","не опубликована (сторонние: 6–10%)","sum","не подтв.","ссылки, диплинки; фиды и API для крупных","n","u","partial","https://business.feverup.com/en/partner-programs/affiliate-program/",""],
+ ["event","Ticketmaster","TP · Impact","ticketmaster.cy есть, кампания не подтв.","до 4,15% по региону","sum","до 30 дн","ссылки, виджет событий","n","u","partial","https://www.travelpayouts.com/en/offers/ticketmaster-affiliate-program",""],
+ ["event","SoldOut Tickets","—","главный местный билетный сервис","партнёрской программы нет","-","—","—","n","u","none","https://www.soldouttickets.com.cy","Кандидат на прямой договор"],
+ ["event","More.com","—","не подтв.","партнёрской программы нет","-","—","—","n","u","none","",""],
+ // stay
+ ["stay","Островок","Travelpayouts","да","6% от суммы заказа","sum","30 дн","форма, ссылки, виджеты подборок и карты","n","y","ok","https://www.travelpayouts.com/ru/offers/ostrovokru-partnerskaya-programma",""],
+ ["stay","Trip.com","TP · напрямую · Awin","да","TP: отели 5,5%, авиа 1%, авто и трансферы 4,5%; напрямую до 7%","sum","30 дн","ссылки, поисковая форма","n","y","ok","https://www.travelpayouts.com/en/offers/trip-com-affiliate-program",""],
+ ["stay","Agoda","TP · напрямую","да","6% без налогов, только проживание (TP)","sum","1 день","ссылки, виджеты","n","y","ok","https://www.travelpayouts.com/en/offers/agoda-affiliate-program","Очень короткая cookie"],
+ ["stay","Booking.com","CJ / Awin · TP","да","≈4% от завершённого проживания (в TP до 4% TTV)","sum","сессия","ссылки, баннеры, форма, WP-плагин","n","y","ok","https://www.booking.com/affiliate-program/v2/index.html","Российские карты не принимает"],
+ ["stay","Expedia Group (Expedia, Hotels.com, Vrbo)","напрямую","да","до 4%","sum","в кабинете","диплинки, виджеты, API, витрина Travel Shop","n","u","ok","https://partner.expediagroup.com/en-gb/solutions/explore-our-affiliate-program","В TP снят"],
+ ["stay","Holidu","напрямую · Awin","да, виллы и апартаменты","% от комиссии Holidu (Awin: 5%)","rev","30 дн","баннеры, ссылки, white label, API","y","u","partial","https://www.holidu.com/affiliate",""],
+ ["stay","Vrbo","Travelpayouts","да","1,8%","sum","7 дн","ссылки, виджеты","n","y","ok","https://www.travelpayouts.com/en/offers/vrbo-affiliate-program/",""],
+ ["stay","Hostelworld","Partnerize · TP","мало хостелов","% от депозита Hostelworld","rev","30 дн","ссылки, фиды","n","y","partial","https://partners.hostelworld.com",""],
+ ["stay","Hotellook","Travelpayouts","—","закрыт 20.10.2025","-","—","—","n","y","closed","https://support.travelpayouts.com/hc/en-us/articles/29534131568530",""],
+ // flights
+ ["fly","Aviasales","Travelpayouts","да, LCA и PFO, стыковки через IST и DXB","40% дохода Aviasales ≈ 1,1–1,3% от цены билета","rev","30 дн","ссылки, формы, виджеты, white label, API","y","y","ok","https://www.travelpayouts.com/en/offers/aviasales-affiliate-program/","В White Label вы получаете 30% от вознаграждения TP"],
+ ["fly","Kiwi.com","TP · Awin · Webgains","да","3% от полной цены","sum","30 дн","ссылки, форма, виджет спецпредложений","n","y","ok","https://www.travelpayouts.com/en/offers/kiwi-affiliate-program",""],
+ ["fly","Skyscanner","Impact","да","% от комиссии Skyscanner","rev","30 дн","виджеты, баннеры, ссылки; API отдельно","n","u","partial","https://partners.skyscanner.net/product/affiliates","Ушёл из РФ"],
+ ["fly","WayAway","Travelpayouts","—","страница оффера отдаёт 404","-","—","—","n","y","closed","",""],
+ // tours
+ ["tour","Level.Travel","Travelpayouts","да","3,8% за первый заказ, 1,5% за следующие","sum","30 дн","виджеты, генератор ссылок","n","y","ok","https://www.travelpayouts.com/ru/offers/level-travel-partnerskaya-programma",""],
+ ["tour","Onlinetours","Travelpayouts","да (FUN&SUN, Pegas)","3,8% от суммы","sum","180 дн","форма, виджет, ссылки","n","y","ok","https://www.travelpayouts.com/ru/offers/onlinetours-partnerskaya-programma/",""],
+ ["tour","Travelata","Travelpayouts","не подтв.","5% свои туры, 3,8% чужие, 7% отели","sum","180 дн","ссылки, API","n","y","partial","https://www.travelpayouts.com/ru/offers/travelata-partnerskaya-programma/",""],
+ ["tour","FUN&SUN","—","да, как туроператор","оффер в TP отдаёт 404","-","—","—","n","y","closed","",""],
+ ["tour","Coral Travel / Sunmar","—","да, как туроператор","публичной программы нет, только агентский договор","-","—","—","n","y","none","",""],
+ // insurance
+ ["ins","EKTA","Travelpayouts","да","20% от стоимости полиса","sum","не подтв.","ссылки, виджеты","n","y","ok","https://www.travelpayouts.com/en/offers/ekta-affiliate-program",""],
+ ["ins","Cherehapa","Travelpayouts","да, для резидентов РФ","15% от полиса","sum","30 дн","виджет, ссылки","n","y","ok","https://www.travelpayouts.com/ru/offers/cherehapa-partnerskaya-programma",""],
+ ["ins","SafetyWing","своя","да","≈10% от премии","sum","не подтв.","реферальная ссылка","n","n","ok","https://safetywing.com/ambassador","Для номадов"],
+ ["ins","VisitorsCoverage","TP · напрямую","да","$1–100 за полис","fix","30 дн","ссылки, виджеты","n","y","ok","https://www.travelpayouts.com/en/offers/visitorscoverage-affiliate-program",""],
+ ["ins","Genki","своя","да","регулярная, пока клиент платит","rec","не подтв.","ссылка, виджет","n","n","partial","https://genki.world/partners","Для экспатов и номадов"],
+ ["ins","Heymondo","своя","да","не опубликована","-","30 дн","ссылки, баннеры","n","n","partial","https://heymondo.com/affiliate-program/",""],
+ ["ins","World Nomads","CJ","да","не опубликована","-","не подтв.","ссылки","n","n","partial","",""],
+ // esim
+ ["esim","Yesim","TP · напрямую","да","18% в TP; напрямую 10% пожизненно","sum","90 дн","ссылки, промокоды, API","n","y","ok","https://www.travelpayouts.com/en/offers/yesim-affiliate-program",""],
+ ["esim","Airalo","TP · Impact","да","12% в TP; 10% напрямую","sum","30 дн","ссылки, диплинки, виджеты","n","y","ok","https://www.travelpayouts.com/ru/offers/airalo-partnerskaya-programma",""],
+ ["esim","Saily","TP · Awin","да","15% от заказа","sum","30 дн","ссылки, виджеты","n","u","ok","https://www.travelpayouts.com/en/offers/saily-partner-program",""],
+ ["esim","Nomad","Impact","да","от 10%","sum","30 дн","ссылки","n","n","ok","https://www.nomadesim.com/en/about/partner",""],
+ ["esim","Drimsim","Travelpayouts","да","€5–8 за оплаченный заказ (на странице две цифры)","fix","60–90 дн","ссылки","n","y","partial","https://www.travelpayouts.com/en/offers/drimsim-affiliate-program",""],
+ ["esim","Holafly","своя","да","не опубликована, только купон","-","не подтв.","персональный купон","n","y","partial","https://esim.holafly.com/ru/affiliate-program/",""],
+ // airport
+ ["air","Radical Storage","Travelpayouts","Ларнака, Пафос","10% от заказа","sum","30 дн","ссылки, виджеты","n","u","ok","https://www.travelpayouts.com/en/offers/radical-storage-affiliate-program",""],
+ ["air","Bounce","своя","Пафос, 1 точка","10% или скидка 10% клиенту","sum","не подтв.","ссылка, баннеры","n","n","ok","https://bounce.com/ls/affiliates",""],
+ ["air","Stasher","Awin","Ларнака, Лимассол","~10% (сторонние)","sum","не подтв.","ссылки","n","n","partial","https://stasher.com/partners",""],
+ ["air","AirHelp","напрямую · TP","да, EU261","15% от комиссии AirHelp, 20% с AirHelp+","rev","30 дн","ссылки, баннеры, промокоды","n","n","ok","https://www.airhelp.com/en-int/affiliate/","Компенсации за задержки рейсов"],
+ ["air","ParkVia","TradeTracker","да, парковки у Ларнаки","от 5%","sum","не подтв.","HTML-интеграция, диплинки","n","u","partial","https://www.parkvia.com/en-GB/pages/become-an-affiliate",""],
+ ["air","LoungePair","своя","не подтв.","8% с использованных проходов","sum","сессия","ссылки ?ref=","n","n","partial","https://loungepair.com/affiliates",""],
+ ["air","Priority Pass","Awin · Impact","лаунж не подтв.","не опубликована","-","30 дн","баннеры, ссылки","n","n","partial","https://www.prioritypass.com/en/affiliate",""],
+ // bikes
+ ["bike","BikesBooking","Travelpayouts","Пафос, Ларнака, Лимассол, Никосия, Айя-Напа","4% от суммы аренды","sum","30 дн","ссылки, WP-плагин, white label","y","y","ok","https://www.travelpayouts.com/ru/offers/bikesbooking-partnerskaya-programma",""],
+ ["bike","Riderly","—","Пафос, Лимассол","партнёрки нет, платят только прокатчики","-","—","—","n","n","none","https://riderly.com/partners",""],
+ // locals
+ ["local","Wise","Partnerize","да","фикс за клиента после первой операции, сумма в кабинете","fix","1 год","ссылки","n","n","partial","https://wise.com/gb/blog/affiliate-onboarding-guide","Вывод от €30"],
+ ["local","Revolut","Impact","да","ставки после регистрации","fix","не подтв.","ссылки","n","n","partial","https://www.revolut.com/become-a-revolut-affiliate/",""],
+ ["local","italki","своя","да, онлайн","от $10 за нового ученика","fix","30 дн","контент, рассылки","n","y","ok","https://www.italki.com/en/affiliate-program","Греческий и английский"],
+ ["local","Preply","Awin · Impact","да, онлайн","£15 за ученика после первого урока (Awin UK)","fix","30 дн","ссылки","n","y","partial","https://ui.awin.com/merchant-profile/21098",""],
+ ["local","Wolt, Foody, Bolt","—","да","только рефералы пользователей, без денег","-","—","промокод в приложении","n","u","none","",""],
+ ["local","Bazaraki, Spitogatos, INDEX.cy","—","да","партнёрок нет, только платное размещение","-","—","—","n","u","none","",""],
+ // food
+ ["food","OpenTable","CJ","~24 ресторана","не опубликована","-","не подтв.","—","n","n","partial","https://www.opentable.com/food-near-me/ayia-napa-cyprus",""],
+ ["food","TheFork, Quandoo","Awin","на Кипре не работают","—","-","—","—","n","n","none","",""],
+ ["food","e-table, Klisto и другие местные","—","да","партнёрских программ нет","-","—","—","n","u","none","",""]
+];
+const BL = {sum:"от суммы", rev:"от дохода партнёра", fix:"фикс", rec:"регулярная"};
+const STL = {ok:"Подтверждено", partial:"Частично / не подтв.", closed:"Закрыто", none:"Нет программы"};
+const YN = {y:"да", n:"нет", u:"?"};
+let activeCat = null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function renderMap(){
+  $("#map").innerHTML = CATS.map(c => {
+    const n = P.filter(p => p[0]===c.k && (p[10]==="ok"||p[10]==="partial")).length;
+    return `<button class="tile" type="button" data-k="${c.k}" aria-pressed="${activeCat===c.k}">
+      <div class="tile-top"><h3>${esc(c.n)}</h3><span class="pill s-${c.s}">${SL[c.s]}</span></div>
+      <dl><dt>Программ</dt><dd>${n}</dd><dt>Для RU</dt><dd>${esc(c.ru)}</dd><dt>Для EN</dt><dd>${esc(c.en)}</dd><dt>White label</dt><dd>${esc(c.wl)}</dd></dl>
+      ${c.gap?`<p class="note" style="margin:0">${esc(c.gap)}</p>`:""}
+    </button>`;
+  }).join("");
+  document.querySelectorAll(".tile").forEach(t => t.addEventListener("click", () => {
+    activeCat = activeCat===t.dataset.k ? null : t.dataset.k; renderMap(); renderRows();
+  }));
+}
+function renderRows(){
+  const q = $("#q").value.trim().toLowerCase(), wl = $("#fWl").checked, ru = $("#fRu").checked, hide = $("#fHide").checked;
+  let html = "", total = 0;
+  CATS.forEach(c => {
+    if (activeCat && activeCat!==c.k) return;
+    const rows = P.filter(p => p[0]===c.k
+      && (!q || (p[1]+" "+p[2]+" "+p[7]+" "+c.n).toLowerCase().includes(q))
+      && (!wl || p[8]==="y") && (!ru || p[9]==="y")
+      && (!hide || (p[10]!=="closed" && p[10]!=="none")));
+    if (!rows.length) return;
+    total += rows.length;
+    html += `<tr class="cat"><td colspan="7">${esc(c.n)}<span class="pill s-${c.s}">${SL[c.s]}</span></td></tr>`;
+    rows.forEach(p => {
+      const name = p[11] ? `<a href="${esc(p[11])}" target="_blank" rel="noopener" class="pname">${esc(p[1])}</a>` : `<span class="pname">${esc(p[1])}</span>`;
+      html += `<tr class="${p[10]==="closed"||p[10]==="none"?"closed":""}">
+        <td>${name}<span class="net">${esc(p[2])}</span></td>
+        <td>${esc(p[3])}</td>
+        <td><span class="rate">${esc(p[4])}</span>${BL[p[5]]?`<br><span class="base ${p[5]==="sum"?"b-sum":""}">${BL[p[5]]}</span>`:""}${p[12]?`<span class="note">${esc(p[12])}</span>`:""}</td>
+        <td class="rate">${esc(p[6])}</td>
+        <td>${esc(p[7])}${p[8]==="y"?`<br><span class="tag t-wl">white label</span>`:""}</td>
+        <td class="yn">${YN[p[9]]}</td>
+        <td><span class="st st-${p[10]}">${STL[p[10]]}</span></td></tr>`;
+    });
+  });
+  $("#rows").innerHTML = html || `<tr><td colspan="7" class="empty">Ничего не нашлось. Снимите часть фильтров.</td></tr>`;
+  $("#count").textContent = `${total} из ${P.length}`;
+}
+["#q","#fWl","#fRu","#fHide"].forEach(s => $(s).addEventListener("input", renderRows));
+$("#reset").addEventListener("click", () => { $("#q").value=""; $("#fWl").checked=false; $("#fRu").checked=false; $("#fHide").checked=true; activeCat=null; renderMap(); renderRows(); });
+renderMap(); renderRows();
+</script>

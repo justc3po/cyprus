@@ -1,0 +1,25 @@
+---
+import { T, urlHome, urlMonth, type Lang } from "../lib/climate";
+
+interface Props { lang: Lang; title: string; lead?: string; eyebrow?: string; other: string; month?: number; crumbs?: { href: string; label: string }[] }
+const { lang, title, lead, eyebrow, other, month, crumbs = [] } = Astro.props;
+const t = T[lang];
+---
+<header class="top">
+  <div>
+    <nav class="crumbs" aria-label="Breadcrumbs">
+      <a href={urlHome(lang)}>{t.home} · {t.weather}</a>
+      {crumbs.map((c) => (<><span aria-hidden="true">/</span><a href={c.href}>{c.label}</a></>))}
+    </nav>
+    {eyebrow && <div class="eyebrow">{eyebrow}</div>}
+    <h1>{title}</h1>
+    {lead && <p class="lead">{lead}</p>}
+  </div>
+  <nav class="langs" aria-label="Language">
+    {lang === "en" ? <span>EN</span> : <a href={other} hreflang="en" lang="en">EN</a>}
+    {lang === "ru" ? <span>RU</span> : <a href={other} hreflang="ru" lang="ru">RU</a>}
+  </nav>
+</header>
+<nav class="months" aria-label={t.allMonths}>
+  {t.months.map((n, m) => <a href={urlMonth(lang, m)} aria-current={m === month ? "page" : undefined} title={t.monthName[m]}>{n}</a>)}
+</nav>

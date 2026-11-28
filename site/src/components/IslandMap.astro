@@ -1,0 +1,159 @@
+---
+import {
+  MAP, PLACES, SEA_POINTS, LABELLED, T, SCALES, val, nm, fmt, colorFor, legendGradient, urlPlace, prefix,
+  type Lang, type Metric, type Place,
+} from "../lib/climate";
+
+interface Props { lang: Lang; month: number; selected?: Place; metric?: Metric }
+const { lang, month, selected, metric = "tx" } = Astro.props;
+const t = T[lang];
+const order = [...PLACES].sort((a, b) => a.kind - b.kind);
+const r = (k: number) => (k === 3 ? 7 : k === 2 ? 5 : 3.4);
+const metrics = Object.keys(t.metrics) as Metric[];
+const isSea = metric === "sea";
+---
+<div class="card mapcard" data-map data-lang={lang} data-month={month} data-metric={metric} data-src={`${prefix("en")}/weather/data.json`}>
+  <div class="maptop">
+    <form class="search" role="search" data-search>
+      <label class="sr" for={`q-${month}`}>{t.search}</label>
+      <input id={`q-${month}`} name="q" type="search" list={`names-${lang}`} autocomplete="off" placeholder={t.search} />
+      <datalist id={`names-${lang}`}>
+        {PLACES.map((p) => <option value={nm(p, lang)} data-href={urlPlace(lang, p)} />)}
+      </datalist>
+      <noscript><a href="#all">{t.allPlaces}</a></noscript>
+    </form>
+    <div class="layers" role="group" aria-label={t.metrics.tx}>
+      {metrics.map((k) => <button type="button" data-k={k} aria-pressed={k === metric ? "true" : "false"}>{t.metrics[k]}</button>)}
+    </div>
+  </div>
+  <svg viewBox={`0 0 ${MAP.W} ${MAP.H}`} role="img" aria-label={t.mapLabel(t.monthIn[month])} class="island">
+    <rect x="0" y="0" width={MAP.W} height={MAP.H} fill="var(--sea)" />
+    <path d={MAP.d} fill="var(--land)" stroke="var(--coast)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d={MAP.d} fill="var(--land)" />
+    <g>
+      {order.map((p) => {
+        const v = val(p, month, metric);
+        return (
+          <a href={urlPlace(lang, p)} class="pl">
+            <circle cx={p.x} cy={p.y} r={r(p.kind)} fill={isSea ? "var(--coast)" : colorFor(metric, v)} data-i={p.i} class={isSea ? "dot faded" : "dot"}>
+              <title>{`${nm(p, lang)} · ${fmt(v, lang, metric === "rd" ? 1 : 0)} ${t.units[metric]}`}</title>
+            </circle>
+          </a>
+        );
+      })}
+    </g>
+    <g data-sea hidden={!isSea}>
+      {SEA_POINTS.map((s) => (
+        <g>
+          <circle cx={s.x} cy={s.y} r="9" fill={colorFor("sea", s.m[month])} stroke="var(--surface)" stroke-width="1.5" data-s={s.k}>
+            <title>{`${lang === "ru" ? s.ru : s.en} · ${fmt(s.m[month], lang)} °C`}</title>
+          </circle>
+          <text x={s.x} y={s.y - 14} text-anchor="middle" class="sealbl" data-s={s.k}>{fmt(s.m[month], lang)}°</text>
+        </g>
+      ))}
+    </g>
+    <g data-labels hidden={isSea}>
+      {LABELLED.map((p) => <text x={p.x + 10} y={p.y + 5} class="lbl">{nm(p, lang)}</text>)}
+    </g>
+    {selected && <circle cx={selected.x} cy={selected.y} r="13" fill="none" stroke="var(--ink)" stroke-width="2.5" pointer-events="none" />}
+  </svg>
+  <div class="legend">
+    <span data-lmin>{SCALES[metric].min}</span>
+    <div class="bar" data-lbar style={`background:${legendGradient(metric)}`}></div>
+    <span data-lmax>{SCALES[metric].max}</span>
+    <span data-lunit>{t.units[metric]}</span>
+    <span class="count">{t.places(PLACES.length)}</span>
+  </div>
+  <div class="tip" data-tip hidden></div>
+</div>
+
+<style>
+  .mapcard { position: relative; overflow: hidden }
+  .maptop { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 14px 4px }
+  .search { flex: 1 1 220px; max-width: 320px }
+  .search input { width: 100%; font: 14px var(--font-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+  .layers { display: inline-flex; flex-wrap: wrap; gap: 3px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px }
+  .layers button { font: 500 12.5px/1 var(--font-body); color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 7px 11px; cursor: pointer }
+  .layers button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink) }
+  .island { display: block; width: 100%; height: auto }
+  .island :global(.dot) { stroke: var(--surface); stroke-width: .8 }
+  .island :global(.dot.faded) { opacity: .28 }
+  .island :global(.pl:hover .dot), .island :global(.pl:focus .dot) { stroke: var(--ink); stroke-width: 2 }
+  .island :global(.lbl) { font: 600 15px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--land); stroke-width: 4px; pointer-events: none }
+  .island :global(.sealbl) { font: 600 15px var(--font-mono); fill: var(--ink); paint-order: stroke; stroke: var(--sea); stroke-width: 4px; pointer-events: none }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 4px 14px 12px; color: var(--muted); font: 12px var(--font-mono) }
+  .legend .bar { flex: 1 1 120px; height: 8px; border-radius: 4px; max-width: 320px }
+  .legend .count { margin-left: auto; font-family: var(--font-body) }
+  .tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font: 12px var(--font-body); padding: 6px 8px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -130%) }
+  @media (max-width: 600px) { .island :global(.lbl), .island :global(.sealbl) { font-size: 26px; stroke-width: 6px } }
+  @media (prefers-reduced-motion: no-preference) { .island :global(.dot) { transition: fill .25s } }
+</style>
+
+<script>
+  type Scale = { min: number; max: number; stops: [number, string][] };
+  type Data = { p: (number | null)[][][]; s: Record<string, (number | null)[]>; k: string[]; scales: Record<string, Scale> };
+  const IDX: Record<string, number> = { tx: 0, tn: 1, rd: 2, pr: 3, rh: 4 };
+  const UNITS: Record<string, Record<string, string>> = {
+    en: { tx: "°C", tn: "°C", sea: "°C", rd: "days", pr: "mm", rh: "%" },
+    ru: { tx: "°C", tn: "°C", sea: "°C", rd: "дн.", pr: "мм", rh: "%" },
+  };
+  let cache: Promise<Data> | null = null;
+  const load = (src: string) => (cache ??= fetch(src).then((r) => r.json()));
+  function color(sc: Scale, v: number | null) {
+    if (v == null) return "#9aa7ad";
+    const s = sc.stops;
+    if (v <= s[0][0]) return s[0][1];
+    for (let i = 1; i < s.length; i++) if (v <= s[i][0]) {
+      const [a, ca] = s[i - 1], [b, cb] = s[i], t = (v - a) / (b - a);
+      const p = (c: string) => [1, 3, 5].map((j) => parseInt(c.slice(j, j + 2), 16));
+      const A = p(ca), B = p(cb);
+      return "rgb(" + A.map((x, j) => Math.round(x + (B[j] - x) * t)).join(",") + ")";
+    }
+    return s[s.length - 1][1];
+  }
+  for (const root of document.querySelectorAll<HTMLElement>("[data-map]")) {
+    const lang = root.dataset.lang!, month = +root.dataset.month!, src = root.dataset.src!;
+    const fmt = (v: number | null, d = 0) => (v == null ? "—" : lang === "ru" ? v.toFixed(d).replace(".", ",") : v.toFixed(d));
+    root.querySelectorAll<HTMLButtonElement>("[data-k]").forEach((b) => b.addEventListener("click", async () => {
+      const k = b.dataset.k!, d = await load(src), sea = k === "sea";
+      root.querySelectorAll("[data-k]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      root.querySelectorAll<SVGCircleElement>("circle[data-i]").forEach((c) => {
+        const i = +c.dataset.i!, v = sea ? d.s[d.k[i]]?.[month] ?? null : d.p[i][month][IDX[k]];
+        c.setAttribute("fill", sea ? "var(--coast)" : color(d.scales[k], v));
+        c.classList.toggle("faded", sea);
+        const tt = c.querySelector("title")!;
+        tt.textContent = tt.textContent!.replace(/ · .*$/, ` · ${fmt(v, k === "rd" ? 1 : 0)} ${UNITS[lang][k]}`);
+      });
+      (root.querySelector("[data-sea]") as SVGGElement).toggleAttribute("hidden", !sea);
+      (root.querySelector("[data-labels]") as SVGGElement).toggleAttribute("hidden", sea);
+      const sc = d.scales[k];
+      root.querySelector("[data-lmin]")!.textContent = String(sc.min);
+      root.querySelector("[data-lmax]")!.textContent = String(sc.max);
+      root.querySelector("[data-lunit]")!.textContent = UNITS[lang][k];
+      (root.querySelector("[data-lbar]") as HTMLElement).style.background = "linear-gradient(90deg," +
+        sc.stops.map(([v, c]) => `${c} ${Math.max(0, Math.min(100, ((v - sc.min) / (sc.max - sc.min)) * 100)).toFixed(0)}%`).join(",") + ")";
+    }));
+    const tip = root.querySelector<HTMLElement>("[data-tip]")!, svg = root.querySelector("svg")!;
+    root.querySelectorAll<SVGCircleElement>("circle[data-i]").forEach((c) => {
+      c.addEventListener("mouseenter", () => {
+        const box = svg.getBoundingClientRect(), host = root.getBoundingClientRect(), vb = svg.viewBox.baseVal;
+        tip.textContent = c.querySelector("title")!.textContent;
+        tip.style.left = `${box.left - host.left + (+c.getAttribute("cx")! / vb.width) * box.width}px`;
+        tip.style.top = `${box.top - host.top + (+c.getAttribute("cy")! / vb.height) * box.height}px`;
+        tip.hidden = false;
+      });
+      c.addEventListener("mouseleave", () => (tip.hidden = true));
+    });
+    const form = root.querySelector<HTMLFormElement>("[data-search]")!, input = form.querySelector("input")!;
+    const go = () => {
+      const q = input.value.trim().toLowerCase();
+      if (!q) return;
+      const opts = [...form.querySelectorAll<HTMLOptionElement>("option")];
+      const hit = opts.find((o) => o.value.toLowerCase() === q) ?? opts.find((o) => o.value.toLowerCase().startsWith(q));
+      if (hit) location.href = hit.dataset.href!;
+    };
+    input.addEventListener("change", go);
+    form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
+  }
+</script>

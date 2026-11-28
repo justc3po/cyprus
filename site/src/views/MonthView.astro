@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import IslandMap from "../components/IslandMap.astro";
+import ResortTable from "../components/ResortTable.astro";
+import Footer from "../components/Footer.astro";
+import { T, PLACES, SEA_POINTS, KEY_PLACES, islandStory, val, fmt, nm, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
+
+interface Props { lang: Lang; month: number }
+const { lang, month } = Astro.props;
+const t = T[lang];
+const mi = t.monthIn[month];
+const other = urlMonth(lang === "en" ? "ru" : "en", month);
+const towns = PLACES.filter((p) => p.kind >= 2);
+const warmest = [...towns].sort((a, b) => val(b, month, "tx")! - val(a, month, "tx")!).slice(0, 8);
+const seaRank = [...SEA_POINTS].filter((s) => s.m[month] != null).sort((a, b) => b.m[month]! - a.m[month]!);
+const prev = (month + 11) % 12, next = (month + 1) % 12;
+---
+<Base lang={lang} title={t.monthTitle(mi)} description={islandStory(month, lang)} path={urlMonth(lang, month)} alt={{ en: urlMonth("en", month), ru: urlMonth("ru", month) }}>
+  <PageHead lang={lang} title={t.monthTitle(mi)} lead={islandStory(month, lang)} other={other} month={month} crumbs={[{ href: urlMonth(lang, month), label: t.monthName[month] }]} />
+  <div class="grid2">
+    <IslandMap lang={lang} month={month} />
+    <aside class="card pad side">
+      <h2>{t.swim(mi)}</h2>
+      <ol class="rank">
+        {seaRank.map((s) => <li><span class="sw" style={`background:${colorFor("sea", s.m[month])}`}></span>{lang === "ru" ? s.ru : s.en}<b>{fmt(s.m[month], lang)} °C</b></li>)}
+      </ol>
+      <h2>{t.warmest(mi)}</h2>
+      <ol class="rank">
+        {warmest.map((p) => <li><span class="sw" style={`background:${colorFor("tx", val(p, month, "tx"))}`}></span><a href={urlPlace(lang, p)}>{nm(p, lang)}</a><b>{fmt(val(p, month, "tx"), lang)} °C</b></li>)}
+      </ol>
+    </aside>
+  </div>
+  <ResortTable lang={lang} month={month} places={KEY_PLACES} title={t.table(mi)} />
+  <nav class="pager">
+    <a href={urlMonth(lang, prev)} rel="prev">← {t.monthName[prev]}</a>
+    <a href={urlHome(lang)}>{t.homeTitle}</a>
+    <a href={urlMonth(lang, next)} rel="next">{t.monthName[next]} →</a>
+  </nav>
+  <Footer lang={lang} />
+</Base>
+<style>
+  .side { display: flex; flex-direction: column; gap: 10px }
+  .rank { margin: 0 0 8px; padding: 0; list-style: none; font-variant-numeric: tabular-nums }
+  .rank li { display: flex; align-items: center; gap: 2px; padding: 5px 0; border-top: 1px solid var(--line); font-size: 14px }
+  .rank b { margin-left: auto; font-weight: 600 }
+  .rank a { color: var(--ink); text-decoration: none } .rank a:hover { color: var(--accent) }
+</style>

@@ -1,0 +1,35 @@
+---
+import "../styles/global.css";
+import type { Lang } from "../lib/climate";
+
+interface Props { title: string; description: string; lang: Lang; path: string; alt: { en: string; ru: string } }
+const { title, description, lang, path, alt } = Astro.props;
+const abs = (p: string) => new URL(p, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={abs(path)} />
+    <link rel="alternate" hreflang="en" href={abs(alt.en)} />
+    <link rel="alternate" hreflang="ru" href={abs(alt.ru)} />
+    <link rel="alternate" hreflang="x-default" href={abs(alt.en)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={abs(path)} />
+    <meta property="og:locale" content={lang === "ru" ? "ru_RU" : "en_GB"} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,500;100,700;112,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+    <slot name="head" />
+  </head>
+  <body>
+    <div class="wrap">
+      <slot />
+    </div>
+  </body>
+</html>

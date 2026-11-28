@@ -1,0 +1,63 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import IslandMap from "../components/IslandMap.astro";
+import Footer from "../components/Footer.astro";
+import { T, PLACES, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const month = new Date().getMonth(); // the page is rebuilt monthly, so the map opens on the current month
+const i = islandMonth(month);
+const other = urlHome(lang === "en" ? "ru" : "en");
+const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
+---
+<Base lang={lang} title={t.homeTitle} description={t.homeLead} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }}>
+  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead} other={other} month={month} />
+  <div class="grid2">
+    <IslandMap lang={lang} month={month} selected={placeByName("Paphos")} />
+    <aside class="card pad side">
+      <div class="eyebrow">{t.monthName[month]}</div>
+      <h2><a href={urlMonth(lang, month)}>{t.monthTitle(t.monthIn[month])}</a></h2>
+      <div class="stats">
+        <div class="stat day"><b>{fmt(i.tx, lang)}°</b><span>{t.stat.tx}</span></div>
+        <div class="stat"><b>{fmt(i.tn, lang)}°</b><span>{t.stat.tn}</span></div>
+        <div class="stat sea"><b>{fmt(i.sea, lang)}°</b><span>{t.stat.sea}</span></div>
+        <div class="stat"><b>{fmt(i.rd, lang, 1)}</b><span>{t.stat.rd}</span></div>
+        <div class="stat"><b>{fmt(i.mountains, lang)}°</b><span>Troodos</span></div>
+      </div>
+      <p>{islandStory(month, lang)}</p>
+    </aside>
+  </div>
+
+  <section class="card tablecard">
+    <h2>{t.byMonth}</h2>
+    <div class="tscroll">
+      <table>
+        <thead><tr>{t.islandRow.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <tbody>
+          {t.monthName.map((n, m) => {
+            const x = islandMonth(m);
+            return (
+              <tr class={m === month ? "cur" : undefined}>
+                <td><a href={urlMonth(lang, m)}>{n}</a></td>
+                <td>{fmt(x.tx, lang)}</td><td>{fmt(x.tn, lang)}</td><td>{fmt(x.sea, lang)}</td>
+                <td>{fmt(x.nicosia, lang)}</td><td>{fmt(x.mountains, lang)}</td><td>{fmt(x.rd, lang, 1)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card tablecard" id="all">
+    <h2>{t.allPlaces}</h2>
+    <ul class="index">
+      {az.map((p) => <li class={`k${p.kind}`}><a href={urlPlace(lang, p)}>{nm(p, lang)}</a></li>)}
+    </ul>
+  </section>
+  <Footer lang={lang} />
+</Base>
+<style>.side { display: flex; flex-direction: column; gap: 12px } .side h2 a { color: inherit; text-decoration: none } .side p { margin: 0 }</style>

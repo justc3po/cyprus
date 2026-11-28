@@ -1,0 +1,28 @@
+---
+import { T, val, nm, fmt, colorFor, urlPlace, type Lang, type Place } from "../lib/climate";
+
+interface Props { lang: Lang; month: number; places: Place[]; title: string; note?: string }
+const { lang, month, places, title, note } = Astro.props;
+const t = T[lang];
+---
+<section class="card tablecard">
+  <h2>{title}</h2>
+  {note && <p>{note}</p>}
+  <div class="tscroll">
+    <table>
+      <thead><tr>{t.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+      <tbody>
+        {places.map((p) => {
+          const tx = val(p, month, "tx");
+          return (
+            <tr>
+              <td><span class="sw" style={`background:${colorFor("tx", tx)}`}></span><a href={urlPlace(lang, p)}>{nm(p, lang)}</a></td>
+              <td>{fmt(tx, lang)}</td><td>{fmt(val(p, month, "tn"), lang)}</td><td>{fmt(val(p, month, "sea"), lang)}</td>
+              <td>{fmt(val(p, month, "rd"), lang, 1)}</td><td>{fmt(val(p, month, "pr"), lang)}</td><td>{fmt(val(p, month, "hot"), lang, 1)}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</section>

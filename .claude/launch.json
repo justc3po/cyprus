@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "weather-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm use 22 >/dev/null; cd \"/Users/mariasamortseva/SashaWork/Cyprus web-site/site\" && npx astro preview --port 4321"],
+      "port": 4321
+    }
+  ]
+}

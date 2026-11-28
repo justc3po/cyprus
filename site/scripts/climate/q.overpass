@@ -1,0 +1,5 @@
+[out:json][timeout:120];
+(
+  node["place"~"^(city|town|village|suburb|hamlet)$"](34.50,32.20,35.75,34.65);
+);
+out body;

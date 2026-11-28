@@ -1,0 +1,84 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import YearChart from "../components/YearChart.astro";
+import Locator from "../components/Locator.astro";
+import Footer from "../components/Footer.astro";
+import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
+
+interface Props { lang: Lang; place: Place }
+const { lang, place: p } = Astro.props;
+const t = T[lang];
+const name = nm(p, lang);
+const other = urlPlace(lang === "en" ? "ru" : "en", p);
+const M = [...Array(12).keys()];
+const b = bestMonths(p);
+const lat = latOf(p);
+const sp = seaPoint(p);
+const warmest = M.reduce((a, m) => (val(p, m, "tx")! > val(p, a, "tx")! ? m : a), 0);
+const coolest = M.reduce((a, m) => (val(p, m, "tx")! < val(p, a, "tx")! ? m : a), 0);
+const extra = lang === "ru" ? (p.en !== p.ru ? p.en : "") : (p.el && p.el !== p.en ? p.el : "");
+const meta = [extra, t.kind[p.kind], t.alt(p.alt), p.coast <= 2 ? t.coast : t.inland(Math.round(p.coast))].filter(Boolean).join(" · ");
+const desc = lang === "ru"
+  ? `${name}: обычная погода по месяцам. Самый тёплый месяц — ${t.monthName[warmest].toLowerCase()} (${fmt(val(p, warmest, "tx"), lang)} °C днём), самый прохладный — ${t.monthName[coolest].toLowerCase()} (${fmt(val(p, coolest, "tx"), lang)} °C). Температура моря, дожди, лучшие месяцы для пляжа и походов.`
+  : `${name} weather month by month. Warmest in ${t.monthName[warmest]} (${fmt(val(p, warmest, "tx"), lang)} °C by day), coolest in ${t.monthName[coolest]} (${fmt(val(p, coolest, "tx"), lang)} °C). Sea temperature, rain and the best months for the beach and hiking.`;
+const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
+---
+<Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }}>
+  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} other={other} crumbs={[{ href: urlPlace(lang, p), label: name }]} />
+  <div class="grid2">
+    <section class="card pad col">
+      <YearChart place={p} lang={lang} />
+      <div class="chips">
+        <span class="chiplab">{t.best}:</span>
+        {p.coast <= 15 && <span class="chip"><b>{t.beach}</b> {mn(b.beach)}</span>}
+        <span class="chip"><b>{t.hike}</b> {mn(b.hike)}</span>
+        <span class="chip"><b>{t.sights}</b> {mn(b.sights)}</span>
+      </div>
+    </section>
+    <aside class="card pad col">
+      <Locator place={p} lang={lang} />
+      {sp && val(p, 6, "sea") != null && <p class="meta">{p.coast <= 3 ? t.stat.sea : t.seaAt(lang === "ru" ? sp.ru : sp.en)}: {fmt(val(p, 6, "sea"), lang)} °C {lang === "ru" ? "в июле" : "in July"}, {fmt(val(p, 0, "sea"), lang)} °C {lang === "ru" ? "в январе" : "in January"}</p>}
+      <h2>{t.nearby}</h2>
+      <p class="meta">{lang === "ru" ? "Днём в июле / в январе" : "Daytime in July / January"}</p>
+      <ul class="near">{nearestPlaces(p).map((q) => <li><a href={urlPlace(lang, q)}>{nm(q, lang)}</a> <span class="meta">{fmt(val(q, 6, "tx"), lang)}° / {fmt(val(q, 0, "tx"), lang)}°</span></li>)}</ul>
+    </aside>
+  </div>
+
+  <section class="card tablecard">
+    <h2>{t.byMonth}</h2>
+    <div class="tscroll">
+      <table>
+        <thead><tr>{t.yearCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <tbody>
+          {M.map((m) => (
+            <tr>
+              <td><a href={urlMonth(lang, m)}>{t.monthName[m]}</a></td>
+              <td>{fmt(val(p, m, "tx"), lang)}</td><td>{fmt(val(p, m, "tn"), lang)}</td><td>{fmt(val(p, m, "sea"), lang)}</td>
+              <td>{fmt(val(p, m, "rd"), lang, 1)}</td><td>{fmt(val(p, m, "pr"), lang)}</td><td>{fmt(daylight(lat, m), lang, 1)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card pad">
+    <ol class="stories">
+      {M.map((m) => (
+        <li id={MONTH_SLUGS[m]}>
+          <h3><a href={urlMonth(lang, m)}>{t.monthName[m]}</a></h3>
+          <p>{story(p, m, lang)}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <nav class="pager"><a href={urlHome(lang)}>← {t.homeTitle}</a><a href={`${urlHome(lang)}#all`}>{t.allPlaces}</a></nav>
+  <Footer lang={lang} />
+</Base>
+<style>
+  .col { display: flex; flex-direction: column; gap: 12px }
+  .near { margin: 0; padding: 0; list-style: none; columns: 2 140px; font-size: 14px }
+  .near li { padding: 3px 0; break-inside: avoid } .near a { color: var(--ink); text-decoration: none } .near a:hover { color: var(--accent) }
+  .stories h3 a { color: inherit; text-decoration: none }
+</style>
