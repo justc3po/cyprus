@@ -1,6 +1,6 @@
 ---
 import {
-  MAP, PLACES, SEA_POINTS, LABELLED, T, SCALES, val, nm, fmt, colorFor, legendGradient, urlPlace, prefix,
+  MAP, PLACES, SEA_POINTS, LABELLED, T, SCALES, val, nm, fmt, colorFor, legendGradient, urlPlace, urlMonth, prefix,
   type Lang, type Metric, type Place,
 } from "../lib/climate";
 
@@ -16,10 +16,13 @@ const isSea = metric === "sea";
   <div class="maptop">
     <form class="search" role="search" data-search>
       <label class="sr" for={`q-${month}`}>{t.search}</label>
-      <input id={`q-${month}`} name="q" type="search" list={`names-${lang}`} autocomplete="off" placeholder={t.search} />
-      <datalist id={`names-${lang}`}>
-        {PLACES.map((p) => <option value={nm(p, lang)} data-href={urlPlace(lang, p)} />)}
-      </datalist>
+      <input id={`q-${month}`} name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"
+        placeholder={t.search} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`sg-${month}`} />
+      <ul class="sugg" id={`sg-${month}`} role="listbox" hidden></ul>
+      <template data-names>
+        {t.monthName.map((n, m) => <option value={n} data-alt={T[lang === "ru" ? "en" : "ru"].monthName[m]} data-href={urlMonth(lang, m)} data-month />)}
+        {[...PLACES].sort((a, b) => b.kind - a.kind).map((p) => <option value={nm(p, lang)} data-alt={`${p.en}|${p.ru}|${p.el ?? ""}|${p.tr ?? ""}`} data-href={urlPlace(lang, p)} />)}
+      </template>
       <noscript><a href="#all">{t.allPlaces}</a></noscript>
     </form>
     <div class="layers" role="group" aria-label={t.metrics.tx}>
@@ -53,7 +56,7 @@ const isSea = metric === "sea";
       ))}
     </g>
     <g data-labels hidden={isSea}>
-      {LABELLED.map((p) => <text x={p.x + 10} y={p.y + 5} class="lbl">{nm(p, lang)}</text>)}
+      {LABELLED.map((p) => <a href={urlPlace(lang, p)} class="lbla"><text x={p.x + 10} y={p.y + 5} class="lbl">{nm(p, lang)}</text></a>)}
     </g>
     {selected && <circle cx={selected.x} cy={selected.y} r="13" fill="none" stroke="var(--ink)" stroke-width="2.5" pointer-events="none" />}
   </svg>
@@ -72,6 +75,11 @@ const isSea = metric === "sea";
   .maptop { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 14px 4px }
   .search { flex: 1 1 220px; max-width: 320px }
   .search input { width: 100%; font: 14px var(--font-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px }
+  .search { position: relative }
+  .sugg { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 4px; list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); max-height: 60vh; overflow-y: auto }
+  .sugg li { padding: 10px 10px; border-radius: 6px; cursor: pointer; font-size: 15px; display: flex; justify-content: space-between; gap: 8px }
+  .sugg li[aria-selected="true"], .sugg li:hover { background: var(--bg) }
+  .sugg li span { color: var(--muted); font-size: 12.5px }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
   .layers { display: inline-flex; flex-wrap: wrap; gap: 3px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px }
   .layers button { font: 500 12.5px/1 var(--font-body); color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 7px 11px; cursor: pointer }
@@ -80,7 +88,8 @@ const isSea = metric === "sea";
   .island :global(.dot) { stroke: var(--surface); stroke-width: .8 }
   .island :global(.dot.faded) { opacity: .28 }
   .island :global(.pl:hover .dot), .island :global(.pl:focus .dot) { stroke: var(--ink); stroke-width: 2 }
-  .island :global(.lbl) { font: 600 15px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--land); stroke-width: 4px; pointer-events: none }
+  .island :global(.lbl) { font: 600 15px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--land); stroke-width: 4px }
+  .island :global(.lbla:hover .lbl) { fill: var(--accent) }
   .island :global(.sealbl) { font: 600 15px var(--font-mono); fill: var(--ink); paint-order: stroke; stroke: var(--sea); stroke-width: 4px; pointer-events: none }
   .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 4px 14px 12px; color: var(--muted); font: 12px var(--font-mono) }
   .legend .bar { flex: 1 1 120px; height: 8px; border-radius: 4px; max-width: 320px }
@@ -145,15 +154,69 @@ const isSea = metric === "sea";
       });
       c.addEventListener("mouseleave", () => (tip.hidden = true));
     });
+    // Search: our own suggestion list (the native datalist is unreliable on phones). Matches places in any language and month names.
     const form = root.querySelector<HTMLFormElement>("[data-search]")!, input = form.querySelector("input")!;
-    const go = () => {
-      const q = input.value.trim().toLowerCase();
-      if (!q) return;
-      const opts = [...form.querySelectorAll<HTMLOptionElement>("option")];
-      const hit = opts.find((o) => o.value.toLowerCase() === q) ?? opts.find((o) => o.value.toLowerCase().startsWith(q));
-      if (hit) location.href = hit.dataset.href!;
+    const list = form.querySelector<HTMLUListElement>(".sugg")!;
+    const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ё/g, "е");
+    const items = [...form.querySelector<HTMLTemplateElement>("template[data-names]")!.content.querySelectorAll("option")].map((o) => ({
+      name: o.value, href: o.dataset.href!, isMonth: o.hasAttribute("data-month"),
+      keys: [o.value, ...(o.dataset.alt ?? "").split("|")].filter(Boolean).map(norm),
+    }));
+    const monthWord = lang === "ru" ? "месяц" : "month";
+    let shown: typeof items = [], active = 0;
+    const score = (keys: string[], q: string) => {
+      let best = 9;
+      for (const k of keys) {
+        if (k.startsWith(q)) best = Math.min(best, 0);
+        else if (k.split(/[\s-]+/).some((w) => w.startsWith(q))) best = Math.min(best, 1);
+        else if (k.includes(q)) best = Math.min(best, 2);
+      }
+      return best;
     };
-    input.addEventListener("change", go);
+    const render = () => {
+      list.replaceChildren(...shown.map((it, i) => {
+        const li = document.createElement("li");
+        li.setAttribute("role", "option");
+        li.setAttribute("aria-selected", String(i === active));
+        li.textContent = it.name;
+        if (it.isMonth) { const sp = document.createElement("span"); sp.textContent = monthWord; li.append(sp); }
+        li.addEventListener("pointerdown", (e) => e.preventDefault());
+        li.addEventListener("click", () => (location.href = it.href));
+        return li;
+      }));
+      list.hidden = shown.length === 0;
+      input.setAttribute("aria-expanded", String(!list.hidden));
+    };
+    input.addEventListener("input", () => {
+      const q = norm(input.value.trim());
+      active = 0;
+      shown = q ? items.map((it, i) => ({ it, i, s: score(it.keys, q) })).filter((x) => x.s < 9)
+        .sort((a, b) => a.s - b.s || a.i - b.i).slice(0, 8).map((x) => x.it) : [];
+      render();
+    });
+    input.addEventListener("keydown", (e) => {
+      if (!shown.length) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        active = (active + (e.key === "ArrowDown" ? 1 : shown.length - 1)) % shown.length;
+        render();
+      } else if (e.key === "Escape") { shown = []; render(); }
+    });
+    input.addEventListener("blur", () => setTimeout(() => { list.hidden = true; input.setAttribute("aria-expanded", "false"); }, 150));
+    input.addEventListener("focus", () => { if (shown.length) render(); });
+    form.addEventListener("submit", (e) => { e.preventDefault(); if (shown[active]) location.href = shown[active].href; });
+    // Dots are a few pixels wide on a phone: a tap anywhere near one opens the nearest place.
+    const map = root.querySelector<SVGSVGElement>("svg.island")!;
+    map.addEventListener("click", (e) => {
+      if ((e.target as Element).closest("a")) return;
+      let best: Element | null = null, bd = 24 * 24;
+      for (const c of map.querySelectorAll("a.pl circle")) {
+        const b = c.getBoundingClientRect(), dx = b.x + b.width / 2 - e.clientX, dy = b.y + b.height / 2 - e.clientY, d = dx * dx + dy * dy;
+        if (d < bd) { bd = d; best = c; }
+      }
+      const href = best?.closest("a")?.getAttribute("href");
+      if (href) location.href = href;
+    });
     form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
   }
 </script>

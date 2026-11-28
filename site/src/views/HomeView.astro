@@ -14,7 +14,7 @@ const other = urlHome(lang === "en" ? "ru" : "en");
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
 <Base lang={lang} title={t.homeTitle} description={t.homeLead} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }}>
-  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead} other={other} month={month} />
+  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead} other={other} />
   <div class="grid2">
     <IslandMap lang={lang} month={month} selected={placeByName("Paphos")} />
     <aside class="card pad side">
