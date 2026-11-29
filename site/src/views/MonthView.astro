@@ -4,6 +4,9 @@ import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
 import ResortTable from "../components/ResortTable.astro";
 import Footer from "../components/Footer.astro";
+import Faq from "../components/Faq.astro";
+import { monthFaq, faqLd, breadcrumbLd, ogImagePath, SITE_NAME } from "../lib/seo";
+import { MONTH_SLUGS, islandMonth } from "../lib/climate";
 import { T, PLACES, SEA_POINTS, KEY_PLACES, islandStory, val, fmt, nm, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
 
 interface Props { lang: Lang; month: number }
@@ -13,9 +16,16 @@ const mi = t.monthIn[month];
 const towns = PLACES.filter((p) => p.kind >= 2);
 const warmest = [...towns].sort((a, b) => val(b, month, "tx")! - val(a, month, "tx")!).slice(0, 8);
 const seaRank = [...SEA_POINTS].filter((s) => s.m[month] != null).sort((a, b) => b.m[month]! - a.m[month]!);
+const faq = monthFaq(month, lang);
+const im = islandMonth(month), F = (v: number | null, d = 0) => fmt(v, lang, d);
+const seoTitle = lang === "ru" ? `Погода на Кипре в ${mi}: температура моря, дожди` : `Cyprus weather in ${t.monthName[month]}: sea temperature, rain`;
+const seoDesc = lang === "ru"
+  ? `Погода на Кипре в ${mi}: на побережье днём ${F(im.tx)} °C, ночью ${F(im.tn)} °C, море ${F(im.sea)} °C, ${F(im.rd, 1)} дн. с дождём. Где теплее всего и где море теплее.`
+  : `Cyprus weather in ${t.monthName[month]}: ${F(im.tx)} °C by day and ${F(im.tn)} °C at night on the coast, sea ${F(im.sea)} °C, ${F(im.rd, 1)} rain days. Where it's warmest and the sea warmest.`;
+const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: t.monthName[month], path: urlMonth(lang, month) }];
 const prev = (month + 11) % 12, next = (month + 1) % 12;
 ---
-<Base lang={lang} title={t.monthTitle(mi)} description={islandStory(month, lang)} path={urlMonth(lang, month)} alt={{ en: urlMonth("en", month), ru: urlMonth("ru", month) }}>
+<Base lang={lang} title={seoTitle} description={seoDesc} path={urlMonth(lang, month)} alt={{ en: urlMonth("en", month), ru: urlMonth("ru", month) }} og={ogImagePath("month", lang, MONTH_SLUGS[month])} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
   <PageHead lang={lang} title={t.monthTitle(mi)} lead={islandStory(month, lang)} month={month} crumbs={[{ href: urlMonth(lang, month), label: t.monthName[month] }]} />
   <div class="grid2">
     <IslandMap lang={lang} month={month} />
@@ -31,6 +41,7 @@ const prev = (month + 11) % 12, next = (month + 1) % 12;
     </aside>
   </div>
   <ResortTable lang={lang} month={month} places={KEY_PLACES} title={t.table(mi)} />
+  <Faq title={lang === "ru" ? `Погода на Кипре в ${mi}: частые вопросы` : `Cyprus in ${t.monthName[month]}: common questions`} items={faq} />
   <nav class="pager">
     <a href={urlMonth(lang, prev)} rel="prev">← {t.monthName[prev]}</a>
     <a href={urlHome(lang)}>{t.homeTitle}</a>

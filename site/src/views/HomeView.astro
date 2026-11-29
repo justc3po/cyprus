@@ -4,6 +4,8 @@ import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
 import Footer from "../components/Footer.astro";
 import NowStrip from "../components/NowStrip.astro";
+import Faq from "../components/Faq.astro";
+import { homeFaq, faqLd, websiteLd, SITE_NAME } from "../lib/seo";
 import { T, PLACES, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
 
 interface Props { lang: Lang }
@@ -11,9 +13,14 @@ const { lang } = Astro.props;
 const t = T[lang];
 const month = new Date().getMonth(); // the page is rebuilt monthly, so the map opens on the current month
 const i = islandMonth(month);
+const faq = homeFaq(lang);
+const seoTitle = lang === "ru" ? "Погода на Кипре сейчас и по месяцам, температура моря" : "Cyprus weather now and by month, sea temperature";
+const seoDesc = lang === "ru"
+  ? "Погода на Кипре сейчас и по месяцам: температура днём и ночью, температура моря и дожди в 504 городах и деревнях, лучшие месяцы для пляжа и походов."
+  : "Cyprus weather now and month by month: day and night temperature, sea temperature and rain for 504 towns and villages, and the best months for the beach and hiking.";
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
-<Base lang={lang} title={t.homeTitle} description={t.homeLead} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }}>
+<Base lang={lang} title={seoTitle} description={seoDesc} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }} jsonld={[websiteLd(Astro.site, lang), faqLd(faq)]}>
   <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead}>
     <NowStrip lang={lang} />
   </PageHead>
@@ -60,6 +67,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
       {az.map((p) => <li class={`k${p.kind}`}><a href={urlPlace(lang, p)}>{nm(p, lang)}</a></li>)}
     </ul>
   </section>
+  <Faq title={lang === "ru" ? "Частые вопросы о погоде на Кипре" : "Cyprus weather: common questions"} items={faq} />
   <Footer lang={lang} />
 </Base>
 <style>.side { display: flex; flex-direction: column; gap: 12px } .side h2 a { color: inherit; text-decoration: none } .side p { margin: 0 }</style>

@@ -1,5 +1,6 @@
 # Builds the Astro site and publishes it with GitHub Pages.
-# The site URL and base path (/praslin) come from the repo's Pages settings.
+# The site URL and base path (/cyprus) come from the repo's Pages settings.
+# Search-engine verification codes, when set, come from repo variables GSC_VERIFICATION and YANDEX_VERIFICATION.
 name: Deploy to GitHub Pages
 on:
   push:
@@ -27,6 +28,14 @@ jobs:
       - run: npm ci --no-audit --no-fund
         working-directory: site
       - run: npx astro build
+        working-directory: site
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path || '/' }}
+          PUBLIC_GSC_VERIFICATION: ${{ vars.GSC_VERIFICATION }}
+          PUBLIC_YANDEX_VERIFICATION: ${{ vars.YANDEX_VERIFICATION }}
+      # SEO gate (SEO.md): titles, canonical, hreflang, FAQ = visible text, links, sitemap. Fails the deploy on errors.
+      - run: node scripts/seo-check.mjs
         working-directory: site
         env:
           SITE_URL: ${{ steps.pages.outputs.origin }}

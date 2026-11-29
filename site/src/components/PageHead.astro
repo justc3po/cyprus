@@ -1,8 +1,8 @@
 ---
 import { T, urlHome, urlMonth, type Lang } from "../lib/climate";
 
-interface Props { lang: Lang; title: string; lead?: string; eyebrow?: string; month?: number; monthHref?: (m: number) => string; crumbs?: { href: string; label: string }[] }
-const { lang, title, lead, eyebrow, month, monthHref = (m: number) => urlMonth(lang, m), crumbs = [] } = Astro.props;
+interface Props { lang: Lang; title: string; lead?: string; eyebrow?: string; month?: number; monthHref?: (m: number) => string; crumbs?: { href: string; label: string }[]; noMonths?: boolean }
+const { lang, title, lead, eyebrow, month, noMonths, monthHref = (m: number) => urlMonth(lang, m), crumbs = [] } = Astro.props;
 const t = T[lang];
 ---
 <header class="top">
@@ -17,6 +17,6 @@ const t = T[lang];
   </div>
 </header>
 <slot />
-<nav class="months" aria-label={t.allMonths} data-pick={Astro.props.monthHref ? "" : undefined}>
+{!noMonths && <nav class="months" aria-label={t.allMonths} data-pick={Astro.props.monthHref ? "" : undefined}>
   {t.months.map((n, m) => <a href={monthHref(m)} aria-current={m === month ? "page" : undefined} title={t.monthName[m]}>{n}</a>)}
-</nav>
+</nav>}

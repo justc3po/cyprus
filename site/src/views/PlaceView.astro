@@ -5,6 +5,8 @@ import YearChart from "../components/YearChart.astro";
 import Locator from "../components/Locator.astro";
 import Footer from "../components/Footer.astro";
 import NowWidget from "../components/NowWidget.astro";
+import Faq from "../components/Faq.astro";
+import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath, SITE_NAME } from "../lib/seo";
 import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
 
 interface Props { lang: Lang; place: Place }
@@ -19,15 +21,18 @@ const warmest = M.reduce((a, m) => (val(p, m, "tx")! > val(p, a, "tx")! ? m : a)
 const coolest = M.reduce((a, m) => (val(p, m, "tx")! < val(p, a, "tx")! ? m : a), 0);
 const extra = lang === "ru" ? (p.en !== p.ru ? p.en : "") : (p.el && p.el !== p.en ? p.el : "");
 const meta = [extra, t.kind[p.kind], t.alt(p.alt), p.coast <= 2 ? t.coast : t.inland(Math.round(p.coast))].filter(Boolean).join(" · ");
+const seaMax = sp ? Math.max(...M.map((m) => val(p, m, "sea") ?? -99)) : null;
 const desc = lang === "ru"
-  ? `${name}: обычная погода по месяцам. Самый тёплый месяц — ${t.monthName[warmest].toLowerCase()} (${fmt(val(p, warmest, "tx"), lang)} °C днём), самый прохладный — ${t.monthName[coolest].toLowerCase()} (${fmt(val(p, coolest, "tx"), lang)} °C). Температура моря, дожди, лучшие месяцы для пляжа и походов.`
-  : `${name} weather month by month. Warmest in ${t.monthName[warmest]} (${fmt(val(p, warmest, "tx"), lang)} °C by day), coolest in ${t.monthName[coolest]} (${fmt(val(p, coolest, "tx"), lang)} °C). Sea temperature, rain and the best months for the beach and hiking.`;
+  ? `${name}: погода сейчас и на 7 дней, а также по месяцам: днём ${fmt(val(p, warmest, "tx"), lang)} °C в ${t.monthIn[warmest]}, ${fmt(val(p, coolest, "tx"), lang)} °C в ${t.monthIn[coolest]}${seaMax && seaMax > 0 ? `, море до ${fmt(seaMax, lang)} °C` : ""}. Лучшие месяцы для отдыха.`
+  : `${name} weather now and for 7 days, plus month by month: ${fmt(val(p, warmest, "tx"), lang)} °C by day in ${t.monthName[warmest]}, ${fmt(val(p, coolest, "tx"), lang)} °C in ${t.monthName[coolest]}${seaMax && seaMax > 0 ? `, sea up to ${fmt(seaMax, lang)} °C` : ""}. Best months to visit.`;
+const faq = placeFaq(p, lang);
+const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name, path: urlPlace(lang, p) }];
 // Month shown first: the build month on the server; the script switches to the month in the URL hash or the visitor's current month.
 const cur = new Date().getMonth();
 const inMonth = (m: number) => (lang === "ru" ? `${name} в ${t.monthIn[m]}` : `${name} in ${t.monthIn[m]}`);
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
-<Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }}>
+<Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
   <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
     <NowWidget lang={lang} place={p} />
   </PageHead>
@@ -84,6 +89,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
     </div>
   </section>
 
+  <Faq title={lang === "ru" ? `${name}: частые вопросы о погоде` : `${name} weather: common questions`} items={faq} />
   <section class="card pad">
     <ol class="stories">
       {M.map((m) => (

@@ -142,7 +142,27 @@ export const T = {
   },
 };
 
-export const nm = (p: Place, lang: Lang) => (lang === "ru" ? p.ru : p.en);
+/* Places that share a name (four villages called Agios Georgios…) get the nearest main town in brackets, per language,
+ * so every page has its own title and H1: "Agios Georgios (Paphos)". Same town twice → height added as well. */
+const HUBS: { en: string; ru: string; lat: number; lon: number }[] = [
+  { en: "Paphos", ru: "Пафос", lat: 34.776, lon: 32.424 }, { en: "Limassol", ru: "Лимасол", lat: 34.684, lon: 33.044 },
+  { en: "Larnaca", ru: "Ларнака", lat: 34.918, lon: 33.63 }, { en: "Nicosia", ru: "Никосия", lat: 35.17, lon: 33.36 },
+  { en: "Famagusta", ru: "Фамагуста", lat: 35.12, lon: 33.94 }, { en: "Kyrenia", ru: "Кирения", lat: 35.34, lon: 33.32 },
+  { en: "Polis", ru: "Полис", lat: 35.036, lon: 32.427 }, { en: "Troodos", ru: "Троодос", lat: 34.922, lon: 32.88 },
+];
+const LABEL: Record<Lang, Map<Place, string>> = { en: new Map(), ru: new Map() };
+for (const lang of ["en", "ru"] as Lang[]) {
+  const groups = new Map<string, Place[]>();
+  for (const p of PLACES) { const k = lang === "ru" ? p.ru : p.en; groups.set(k, [...(groups.get(k) ?? []), p]); }
+  for (const [name, ps] of groups) {
+    if (ps.length < 2) continue;
+    const hub = (p: Place) => HUBS.reduce((a, b) => (Math.hypot(b.lat - latOf(p), (b.lon - lonOf(p)) * 0.82) < Math.hypot(a.lat - latOf(p), (a.lon - lonOf(p)) * 0.82) ? b : a))[lang];
+    const first = ps.map((p) => `${name} (${hub(p)})`);
+    ps.forEach((p, i) => LABEL[lang].set(p, first.filter((x) => x === first[i]).length > 1 ? `${name} (${hub(p)}, ${p.alt} ${lang === "ru" ? "м" : "m"})` : first[i]));
+  }
+}
+/** Display name of a place in a language; unique across the site (see LABEL). */
+export const nm = (p: Place, lang: Lang) => LABEL[lang].get(p) ?? (lang === "ru" ? p.ru : p.en);
 export const fmt = (v: number | null, lang: Lang, d = 0) =>
   v == null || !Number.isFinite(v) ? "—" : lang === "ru" ? v.toFixed(d).replace(".", ",").replace("-", "−") : v.toFixed(d).replace("-", "−");
 
@@ -233,12 +253,13 @@ export function clientData() {
   };
 }
 
-/** Small island outline for the site logo: the largest ring of the map outline, every 6th point, whole units. */
+/** Small island outline for the logo, favicon and social cards: every ring of the map outline (the island is drawn
+ * as several polygons), every 4th point, whole map units, moved to its own top-left corner. */
 export const ISLAND_MINI = (() => {
   const rings = MAP.d.split("M").filter(Boolean).map((r) => r.replace(/Z/gi, "").split("L").map((p) => p.trim().split(/\s+/).map(Number)));
-  const ring = rings.reduce((a, b) => (b.length > a.length ? b : a));
-  const pts = ring.filter((_, i) => i % 6 === 0).map(([x, y]) => [Math.round(x), Math.round(y)]);
-  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
-  const x0 = Math.min(...xs), y0 = Math.min(...ys);
-  return { d: "M" + pts.map(([x, y]) => `${x - x0} ${y - y0}`).join("L") + "Z", w: Math.max(...xs) - x0, h: Math.max(...ys) - y0 };
+  const kept = rings.filter((r) => r.length >= 8).map((r) => r.filter((_, i) => i % 4 === 0).map(([x, y]) => [Math.round(x), Math.round(y)]));
+  const all = kept.flat();
+  const x0 = Math.min(...all.map((p) => p[0])), y0 = Math.min(...all.map((p) => p[1]));
+  const d = kept.map((r) => "M" + r.map(([x, y]) => `${x - x0} ${y - y0}`).join("L") + "Z").join("");
+  return { d, w: Math.max(...all.map((p) => p[0])) - x0, h: Math.max(...all.map((p) => p[1])) - y0, x0, y0 };
 })();

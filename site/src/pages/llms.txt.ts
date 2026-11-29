@@ -1,0 +1,31 @@
+// llms.txt (llmstxt.org): a Markdown map of the site for AI crawlers — H1, one-line summary, key links.
+import type { APIRoute } from "astro";
+import { T, KEY_PLACES, nm, urlHome, urlMonth, urlPlace } from "../lib/climate";
+import { urlMethod } from "../lib/pages";
+
+export const GET: APIRoute = ({ site }) => {
+  const a = (p: string) => new URL(p, site).href;
+  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+  const t = T.en;
+  const lines = [
+    "# Cyprus weather",
+    "",
+    "> Typical weather month by month and live forecasts for 504 towns and villages in Cyprus: day and night temperature, sea temperature, rain, best months for the beach and hiking. English and Russian.",
+    "",
+    "## Main pages",
+    `- [Cyprus weather by month](${a(urlHome("en"))}): island map, month-by-month table, FAQ`,
+    `- [Погода на Кипре по месяцам](${a(urlHome("ru"))}): the same in Russian`,
+    `- [How the data is made](${a(urlMethod("en"))}): sources, calibration and accuracy`,
+    "",
+    "## Months",
+    ...t.monthName.map((n, m) => `- [${t.monthTitle(n)}](${a(urlMonth("en", m))})`),
+    "",
+    "## Main towns and resorts",
+    ...KEY_PLACES.map((p) => `- [${nm(p, "en")} weather](${a(urlPlace("en", p))})`),
+    "",
+    "## Optional",
+    `- [Sitemap](${a(`${base}/sitemap-index.xml`)}): every town and village page in both languages`,
+    "",
+  ];
+  return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+};

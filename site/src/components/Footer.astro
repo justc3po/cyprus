@@ -1,9 +1,15 @@
 ---
-import { T, PERIOD, SEA_PERIOD, type Lang } from "../lib/climate";
+import { T, PERIOD, SEA_PERIOD, urlHome, type Lang } from "../lib/climate";
+import { urlMethod, urlPrivacy } from "../lib/pages";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 ---
 <footer>
+  <nav class="flinks" aria-label={lang === "ru" ? "О сайте" : "About the site"}>
+    <a href={urlHome(lang)}>{T[lang].homeTitle}</a>
+    <a href={urlMethod(lang)}>{lang === "ru" ? "Откуда данные" : "How the data is made"}</a>
+    <a href={urlPrivacy(lang)}>{lang === "ru" ? "Конфиденциальность" : "Privacy"}</a>
+  </nav>
   <p>{T[lang].source(PERIOD, SEA_PERIOD)}
     {" "}<a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> ·
     <a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap</a></p>
