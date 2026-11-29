@@ -20,6 +20,7 @@ const t = T[lang];
     {lang === "ru" ? <span>RU</span> : <a href={other} hreflang="ru" lang="ru">RU</a>}
   </nav>
 </header>
+<slot />
 <nav class="months" aria-label={t.allMonths} data-pick={Astro.props.monthHref ? "" : undefined}>
   {t.months.map((n, m) => <a href={monthHref(m)} aria-current={m === month ? "page" : undefined} title={t.monthName[m]}>{n}</a>)}
 </nav>

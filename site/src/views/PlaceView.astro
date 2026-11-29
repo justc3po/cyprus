@@ -4,6 +4,7 @@ import PageHead from "../components/PageHead.astro";
 import YearChart from "../components/YearChart.astro";
 import Locator from "../components/Locator.astro";
 import Footer from "../components/Footer.astro";
+import NowWidget from "../components/NowWidget.astro";
 import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
 
 interface Props { lang: Lang; place: Place }
@@ -28,7 +29,9 @@ const inMonth = (m: number) => (lang === "ru" ? `${name} в ${t.monthIn[m]}` : `
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
 <Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }}>
-  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} other={other} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]} />
+  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} other={other} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
+    <NowWidget lang={lang} place={p} />
+  </PageHead>
   <section class="card pad mpanels" aria-live="polite">
     {M.map((m) => (
       <div class="mpanel" data-mpanel={MONTH_SLUGS[m]} data-m={m} hidden={m !== cur}>

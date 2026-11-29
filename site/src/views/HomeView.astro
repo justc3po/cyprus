@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
 import Footer from "../components/Footer.astro";
+import NowStrip from "../components/NowStrip.astro";
 import { T, PLACES, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
 
 interface Props { lang: Lang }
@@ -14,7 +15,9 @@ const other = urlHome(lang === "en" ? "ru" : "en");
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
 <Base lang={lang} title={t.homeTitle} description={t.homeLead} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }}>
-  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead} other={other} />
+  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead} other={other}>
+    <NowStrip lang={lang} />
+  </PageHead>
   <div class="grid2">
     <IslandMap lang={lang} month={month} selected={placeByName("Paphos")} />
     <aside class="card pad side">

@@ -33,6 +33,10 @@ export function val(p: Place, m: number, k: Metric | "hot" | "frost" | "wind"): 
 }
 export const seaPoint = (p: Place) => SEA[p.seaKey];
 export const latOf = (p: Place) => D.LAT1 - p.y / D.sc;
+// Inverse of the map projection in scripts/climate/outline.py (LON0 = 32.20, k = cos 35.1°).
+const LON0 = 32.2, KX = Math.cos((35.1 * Math.PI) / 180);
+export const lonOf = (p: { x: number }) => LON0 + p.x / (KX * D.sc);
+export const latOfXY = (p: { y: number }) => D.LAT1 - p.y / D.sc;
 
 /** Hours from sunrise to sunset on the 15th of the month. */
 export function daylight(lat: number, m: number) {
@@ -89,7 +93,7 @@ export const T = {
     homeTitle: "Cyprus weather by month",
     homeLead: "Typical day and night temperature, sea temperature and rain for every town and village in Cyprus.",
     monthTitle: (m: string) => `Cyprus weather in ${m}`,
-    placeTitle: (n: string) => `${n} weather by month`,
+    placeTitle: (n: string) => `${n} weather: now and by month`,
     mapLabel: (m: string) => `Map of Cyprus, typical weather in ${m}`,
     search: "Find a town or village", go: "Open",
     places: (n: number) => `${n} towns and villages`,
@@ -121,7 +125,7 @@ export const T = {
     homeTitle: "Погода на Кипре по месяцам",
     homeLead: "Обычная температура днём и ночью, температура моря и дожди в каждом городе и деревне Кипра.",
     monthTitle: (m: string) => `Погода на Кипре в ${m}`,
-    placeTitle: (n: string) => `${n}: погода по месяцам`,
+    placeTitle: (n: string) => `${n}: погода сейчас и по месяцам`,
     mapLabel: (m: string) => `Карта Кипра, обычная погода в ${m}`,
     search: "Найти город или деревню", go: "Открыть",
     places: (n: number) => `Городов и деревень: ${n}`,

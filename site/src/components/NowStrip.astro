@@ -1,0 +1,50 @@
+---
+// "Right now" row for the main towns: links to each place page, live numbers filled in the browser with one Open-Meteo request.
+import { placeByName, nm, latOf, lonOf, urlPlace, type Lang, type Place } from "../lib/climate";
+import { W } from "../lib/now";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const towns = ["Paphos", "Limassol", "Larnaca", "Ayia Napa", "Nicosia", "Troodos", "Polis", "Kyrenia"].map(placeByName).filter((p): p is Place => !!p);
+const pts = towns.map((p) => ({ lat: +latOf(p).toFixed(3), lon: +lonOf(p).toFixed(3), alt: p.alt }));
+---
+<section class="card nowstrip" aria-labelledby="ns-h" data-strip={JSON.stringify(pts)}>
+  <div class="nshead"><h2 id="ns-h" class="eyebrow">{lang === "ru" ? "Погода сейчас" : "Weather right now"}</h2><span class="meta" data-upd></span></div>
+  <ol>
+    {towns.map((p) => (
+      <li><a href={urlPlace(lang, p)}><span class="nsn">{nm(p, lang)}</span><span class="nsi" data-i></span><b data-t>—</b><small data-r></small></a></li>
+    ))}
+  </ol>
+</section>
+<style>
+  .nowstrip { padding: 12px 0 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0 }
+  .nshead { display: flex; justify-content: space-between; gap: 8px; padding-inline: 16px; flex-wrap: wrap; align-items: baseline }
+  .nshead h2 { font: 500 11px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 }
+  ol { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin: 0; padding: 0 10px; list-style: none }
+  @media (max-width: 900px) { ol { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
+  a { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n n" "t i" "r r"; align-items: center; gap: 0 4px; padding: 6px; border-radius: 8px; color: var(--ink); text-decoration: none; min-width: 0 }
+  a:hover { background: var(--bg) }
+  .nsn { grid-area: n; font-size: 12.5px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+  .nsi { grid-area: i; display: flex; min-height: 30px }
+  b { grid-area: t; font: 700 24px/1.1 var(--font-display); font-variant-numeric: tabular-nums }
+  small { grid-area: r; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; min-height: 1.4em }
+</style>
+<script>
+  import { currentMany, icon, wmoText, t0, hhmm, W, type L } from "../lib/now";
+  const root = document.querySelector<HTMLElement>("[data-strip]");
+  if (root) {
+    const l = (document.documentElement.lang === "ru" ? "ru" : "en") as L;
+    currentMany(JSON.parse(root.dataset.strip!)).then((rows) => {
+      const lis = root.querySelectorAll("li");
+      rows.forEach((r, i) => {
+        const li = lis[i];
+        if (!li) return;
+        li.querySelector("[data-t]")!.textContent = `${t0(r.current.temperature_2m)}°`;
+        li.querySelector("[data-i]")!.innerHTML = icon(r.current.weather_code, !!r.current.is_day, 30);
+        li.querySelector("[data-r]")!.textContent = `${t0(r.daily.temperature_2m_max[0])}° / ${t0(r.daily.temperature_2m_min[0])}°`;
+        li.querySelector("a")!.title = wmoText(r.current.weather_code, l);
+      });
+      if (rows[0]) root.querySelector("[data-upd]")!.textContent = W[l].updated(hhmm(rows[0].current.time));
+    }).catch(() => root.querySelector("[data-upd]")!.textContent = W[l].error);
+  }
+</script>

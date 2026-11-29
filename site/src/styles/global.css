@@ -2,7 +2,7 @@
 :root {
   --bg: #f4f7f8; --surface: #ffffff; --ink: #10212b; --muted: #566a74; --line: #d6e0e4;
   --sea: #d7e9f0; --land: #eef0ea; --coast: #8fa7ae; --accent: #0d7d8c; --accent-ink: #ffffff;
-  --band: #f2a35e; --band-soft: rgba(242, 163, 94, .22); --seaLine: #2b7fb8; --rain: #7fa9c9;
+  --band: #f2a35e; --cloud: #e3eaed; --cloud-edge: #9fb1b9; --moon: #b9bfd6; --band-soft: rgba(242, 163, 94, .22); --seaLine: #2b7fb8; --rain: #7fa9c9;
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
@@ -13,7 +13,7 @@
   :root {
     --bg: #0c161c; --surface: #132129; --ink: #e6eef1; --muted: #93a8b1; --line: #24363f;
     --sea: #0f2632; --land: #1c2b31; --coast: #4d6873; --accent: #3fb6c4; --accent-ink: #06222a;
-    --band-soft: rgba(242, 163, 94, .18); --seaLine: #5fb0e8; --rain: #4f7fa3;
+    --band-soft: rgba(242, 163, 94, .18); --cloud: #50636c; --cloud-edge: #7e939c; --moon: #d5d9ea; --seaLine: #5fb0e8; --rain: #4f7fa3;
     color-scheme: dark;
   }
 }
