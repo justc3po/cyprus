@@ -1,27 +1,30 @@
 import raw from "../data/climate.json";
+import { D, LANGS, LI, PLACE_NAMES, type Lang } from "../i18n";
 
-export type Lang = "en" | "ru";
+export type { Lang };
+/** Dictionary per language (src/i18n). */
+export { D as T };
 export type Metric = "tx" | "tn" | "sea" | "rd" | "pr" | "rh";
 
-interface Sea { k: string; en: string; ru: string; x: number; y: number; m: (number | null)[] }
+export interface Sea { k: string; en: string; ru: string; x: number; y: number; m: (number | null)[] }
 interface PlaceRaw { slug: string; en: string; ru: string; el: string; tr: string; x: number; y: number; alt: number; coast: number; kind: 1 | 2 | 3; sea: string; m: number[][] }
 
 export interface Place extends Omit<PlaceRaw, "sea"> { i: number; seaKey: string }
 
-const D = raw as unknown as {
+const RAW = raw as unknown as {
   W: number; H: number; LAT1: number; sc: number; d: string;
   places: PlaceRaw[]; sea: Sea[]; period: string; seaPeriod: string; stations: string[];
 };
 
-export const MAP = { W: D.W, H: D.H, d: D.d };
-export const PERIOD = D.period;
-export const SEA_PERIOD = D.seaPeriod;
-export const SEA_POINTS = D.sea;
-const SEA = Object.fromEntries(D.sea.map((s) => [s.k, s]));
+export const MAP = { W: RAW.W, H: RAW.H, d: RAW.d };
+export const PERIOD = RAW.period;
+export const SEA_PERIOD = RAW.seaPeriod;
+export const SEA_POINTS = RAW.sea;
+const SEA = Object.fromEntries(RAW.sea.map((s) => [s.k, s]));
 
 // Clean OSM spellings: «Агиос - Георгиос» → «Агиос Георгиос», «« Епископи »» → «Епископи».
 const tidy = (s: string) => s.replace(/\s+-\s+/g, " ").replace(/«\s+/g, "«").replace(/\s+»/g, "»").replace(/\s{2,}/g, " ").trim();
-export const PLACES: Place[] = D.places.map(({ sea, ...r }, i) => ({ ...r, en: tidy(r.en), ru: tidy(r.ru), el: tidy(r.el), tr: tidy(r.tr), i, seaKey: sea }));
+export const PLACES: Place[] = RAW.places.map(({ sea, ...r }, i) => ({ ...r, en: tidy(r.en), ru: tidy(r.ru), el: tidy(r.el), tr: tidy(r.tr), i, seaKey: sea }));
 export const BY_SLUG = new Map(PLACES.map((p) => [p.slug, p]));
 export const placeByName = (en: string) => PLACES.find((p) => p.en === en);
 
@@ -34,11 +37,11 @@ export function val(p: Place, m: number, k: Metric | "hot" | "frost" | "wind"): 
   return p.m[m][COL[k]];
 }
 export const seaPoint = (p: Place) => SEA[p.seaKey];
-export const latOf = (p: Place) => D.LAT1 - p.y / D.sc;
+export const latOf = (p: Place) => RAW.LAT1 - p.y / RAW.sc;
 // Inverse of the map projection in scripts/climate/outline.py (LON0 = 32.20, k = cos 35.1°).
 const LON0 = 32.2, KX = Math.cos((35.1 * Math.PI) / 180);
-export const lonOf = (p: { x: number }) => LON0 + p.x / (KX * D.sc);
-export const latOfXY = (p: { y: number }) => D.LAT1 - p.y / D.sc;
+export const lonOf = (p: { x: number }) => LON0 + p.x / (KX * RAW.sc);
+export const latOfXY = (p: { y: number }) => RAW.LAT1 - p.y / RAW.sc;
 
 /** Hours from sunrise to sunset on the 15th of the month. */
 export function daylight(lat: number, m: number) {
@@ -76,113 +79,58 @@ export function legendGradient(metric: Metric) {
   return "linear-gradient(90deg," + s.stops.map(([v, c]) => `${c} ${Math.max(0, Math.min(100, ((v - s.min) / (s.max - s.min)) * 100)).toFixed(0)}%`).join(",") + ")";
 }
 
-/* ---------- words ---------- */
-export const T = {
-  en: {
-    months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-    monthName: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
-    monthIn: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
-    metrics: { tx: "Day", tn: "Night", sea: "Sea", rd: "Rain days", pr: "Rainfall", rh: "Humidity" } as Record<Metric, string>,
-    units: { tx: "°C", tn: "°C", sea: "°C", rd: "days", pr: "mm", rh: "%" } as Record<Metric, string>,
-    kind: ["", "Village", "Town", "City"],
-    alt: (a: number) => `${a} m above sea level`,
-    coast: "on the coast",
-    inland: (k: number) => `${k} km from the sea`,
-    stat: { tx: "by day", tn: "at night", sea: "sea", rd: "rain days", dl: "hours of daylight" },
-    seaAt: (n: string) => `sea at ${n}`,
-    best: "Best months", beach: "Beach", hike: "Hiking", sights: "Sightseeing", none: "none",
-    feel: { hot: "hot", vwarm: "summer-warm", warm: "warm", mild: "mild", cool: "cool", cold: "cold" },
-    homeTitle: "Cyprus weather by month",
-    homeH1: "Cyprus weather: now and by month",
-    homeLead: "Typical day and night temperature, sea temperature and rain for every town and village in Cyprus.",
-    monthTitle: (m: string) => `Cyprus weather in ${m}`,
-    placeTitle: (n: string) => `${n} weather: now and by month`,
-    mapLabel: (m: string) => `Map of Cyprus, typical weather in ${m}`,
-    search: "Find a town or village", go: "Open",
-    places: (n: number) => `${n} towns and villages`,
-    table: (m: string) => `Resorts and towns in ${m}`,
-    cols: ["Place", "Day °C", "Night °C", "Sea °C", "Rain days", "Rainfall, mm", "Days ≥35 °C"],
-    yearCols: ["Month", "Day °C", "Night °C", "Sea °C", "Rain days", "Rainfall, mm", "Daylight, h"],
-    byMonth: "Month by month", allMonths: "All months", allPlaces: "All towns and villages",
-    nearby: "Nearby", prev: "Previous month", next: "Next month",
-    islandRow: ["Month", "Coast, day °C", "Coast, night °C", "Sea °C", "Nicosia, day °C", "Troodos, day °C", "Rain days on the coast"],
-    swim: (m: string) => `Where the sea is warmest in ${m}`,
-    warmest: (m: string) => `Warmest places in ${m}`,
-    source: (p: string, s: string) => `Air: daily data for ${p} from the ECMWF reanalysis and forecast archive via Open-Meteo, on a 0.2° grid (about 20 km), moved to each place's own height (−0.65 °C per 100 m). Night temperature and rain are calibrated to the long-term normals of 8 Cyprus Meteorological Service stations (Paphos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas, Prodromos). Sea: Open-Meteo Marine, ${s}, 13 points along the coast. Places: OpenStreetMap contributors. These are typical values for the month, not a forecast.`,
-    weather: "Weather", home: "Cyprus",
-  },
-  ru: {
-    months: ["Янв", "Фев", "Мар", "Апр", "Май", "Июн", "Июл", "Авг", "Сен", "Окт", "Ноя", "Дек"],
-    monthName: ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"],
-    monthIn: ["январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре", "октябре", "ноябре", "декабре"],
-    metrics: { tx: "День", tn: "Ночь", sea: "Море", rd: "Дни с дождём", pr: "Осадки", rh: "Влажность" } as Record<Metric, string>,
-    units: { tx: "°C", tn: "°C", sea: "°C", rd: "дн.", pr: "мм", rh: "%" } as Record<Metric, string>,
-    kind: ["", "Деревня", "Город", "Город"],
-    alt: (a: number) => `${a} м над уровнем моря`,
-    coast: "на побережье",
-    inland: (k: number) => `${k} км до моря`,
-    stat: { tx: "днём", tn: "ночью", sea: "море", rd: "дней с дождём", dl: "светлых часов" },
-    seaAt: (n: string) => `море: ${n}`,
-    best: "Лучшие месяцы", beach: "Пляж", hike: "Походы", sights: "Экскурсии", none: "нет",
-    feel: { hot: "жарко", vwarm: "по-летнему тепло", warm: "тепло", mild: "мягко", cool: "прохладно", cold: "холодно" },
-    homeTitle: "Погода на Кипре по месяцам",
-    homeH1: "Погода на Кипре сейчас и по месяцам",
-    homeLead: "Обычная температура днём и ночью, температура моря и дожди в каждом городе и деревне Кипра.",
-    monthTitle: (m: string) => `Погода на Кипре в ${m}`,
-    placeTitle: (n: string) => `${n}: погода сейчас и по месяцам`,
-    mapLabel: (m: string) => `Карта Кипра, обычная погода в ${m}`,
-    search: "Найти город или деревню", go: "Открыть",
-    places: (n: number) => `Городов и деревень: ${n}`,
-    table: (m: string) => `Курорты и города в ${m}`,
-    cols: ["Место", "День °C", "Ночь °C", "Море °C", "Дней с дождём", "Осадки, мм", "Дней ≥35 °C"],
-    yearCols: ["Месяц", "День °C", "Ночь °C", "Море °C", "Дней с дождём", "Осадки, мм", "Светлых часов"],
-    byMonth: "По месяцам", allMonths: "Все месяцы", allPlaces: "Все города и деревни",
-    nearby: "Рядом", prev: "Предыдущий месяц", next: "Следующий месяц",
-    islandRow: ["Месяц", "Побережье, день °C", "Побережье, ночь °C", "Море °C", "Никосия, день °C", "Троодос, день °C", "Дней с дождём на побережье"],
-    swim: (m: string) => `Где море теплее всего в ${m}`,
-    warmest: (m: string) => `Самые тёплые места в ${m}`,
-    source: (p: string, s: string) => `Воздух: ежедневные данные за ${p} годы из реанализа и архива прогнозов ECMWF через Open-Meteo, сетка 0,2° (около 20 км), с поправкой на высоту каждого места (−0,65 °C на 100 м). Ночная температура и осадки откалиброваны по многолетним нормам 8 станций метеослужбы Кипра (Пафос, Полис, Лимасол, Ларнака, Паралимни, Аталасса, Саиттас, Продромос). Море: Open-Meteo Marine, ${s} годы, 13 точек вдоль побережья. Места: участники OpenStreetMap. Это обычные значения для месяца, а не прогноз.`,
-    weather: "Погода", home: "Кипр",
-  },
-};
+/* ---------- names ---------- */
+/** A place's own name in a language, before telling apart places that share a name. */
+function baseName(p: Place, lang: Lang) {
+  if (lang === "en") return p.en;
+  if (lang === "ru") return p.ru || p.en;
+  if (lang === "el") return p.el || p.en;
+  return D[lang].names.places[p.slug] ?? PLACE_NAMES[lang]?.[p.slug] ?? p.en;
+}
+/** Sea point name: Russian and English come with the data, other languages from their dictionary. */
+export const seaName = (s: Sea, lang: Lang) => (lang === "ru" ? s.ru : lang === "en" ? s.en : D[lang].names.sea[s.k] ?? s.en);
 
 /* Places that share a name (four villages called Agios Georgios…) get the nearest main town in brackets, per language,
  * so every page has its own title and H1: "Agios Georgios (Paphos)". Same town twice → height added as well. */
-const HUBS: { en: string; ru: string; lat: number; lon: number }[] = [
-  { en: "Paphos", ru: "Пафос", lat: 34.776, lon: 32.424 }, { en: "Limassol", ru: "Лимасол", lat: 34.684, lon: 33.044 },
-  { en: "Larnaca", ru: "Ларнака", lat: 34.918, lon: 33.63 }, { en: "Nicosia", ru: "Никосия", lat: 35.17, lon: 33.36 },
-  { en: "Famagusta", ru: "Фамагуста", lat: 35.12, lon: 33.94 }, { en: "Kyrenia", ru: "Кирения", lat: 35.34, lon: 33.32 },
-  { en: "Polis", ru: "Полис", lat: 35.036, lon: 32.427 }, { en: "Troodos", ru: "Троодос", lat: 34.922, lon: 32.88 },
+const HUBS: { en: string; lat: number; lon: number }[] = [
+  { en: "Paphos", lat: 34.776, lon: 32.424 }, { en: "Limassol", lat: 34.684, lon: 33.044 },
+  { en: "Larnaca", lat: 34.918, lon: 33.63 }, { en: "Nicosia", lat: 35.17, lon: 33.36 },
+  { en: "Famagusta", lat: 35.12, lon: 33.94 }, { en: "Kyrenia", lat: 35.34, lon: 33.32 },
+  { en: "Polis", lat: 35.036, lon: 32.427 }, { en: "Troodos", lat: 34.922, lon: 32.88 },
 ];
-const LABEL: Record<Lang, Map<Place, string>> = { en: new Map(), ru: new Map() };
-for (const lang of ["en", "ru"] as Lang[]) {
+const LABEL = {} as Record<Lang, Map<Place, string>>;
+for (const { code: lang } of LANGS) {
+  LABEL[lang] = new Map();
   const groups = new Map<string, Place[]>();
-  for (const p of PLACES) { const k = lang === "ru" ? p.ru : p.en; groups.set(k, [...(groups.get(k) ?? []), p]); }
+  for (const p of PLACES) { const k = baseName(p, lang); groups.set(k, [...(groups.get(k) ?? []), p]); }
   for (const [name, ps] of groups) {
     if (ps.length < 2) continue;
-    const hub = (p: Place) => HUBS.reduce((a, b) => (Math.hypot(b.lat - latOf(p), (b.lon - lonOf(p)) * 0.82) < Math.hypot(a.lat - latOf(p), (a.lon - lonOf(p)) * 0.82) ? b : a))[lang];
+    const hub = (p: Place) => {
+      const h = HUBS.reduce((a, b) => (Math.hypot(b.lat - latOf(p), (b.lon - lonOf(p)) * 0.82) < Math.hypot(a.lat - latOf(p), (a.lon - lonOf(p)) * 0.82) ? b : a));
+      const hp = placeByName(h.en);
+      return hp ? baseName(hp, lang) : h.en;
+    };
     const first = ps.map((p) => `${name} (${hub(p)})`);
-    ps.forEach((p, i) => LABEL[lang].set(p, first.filter((x) => x === first[i]).length > 1 ? `${name} (${hub(p)}, ${p.alt} ${lang === "ru" ? "м" : "m"})` : first[i]));
+    ps.forEach((p, i) => LABEL[lang].set(p, first.filter((x) => x === first[i]).length > 1 ? `${name} (${hub(p)}, ${p.alt} ${D[lang].m})` : first[i]));
   }
 }
 /** Display name of a place in a language; unique across the site (see LABEL). */
-export const nm = (p: Place, lang: Lang) => LABEL[lang].get(p) ?? (lang === "ru" ? p.ru : p.en);
+export const nm = (p: Place, lang: Lang) => LABEL[lang].get(p) ?? baseName(p, lang);
+/** Names of a place in every language, for search and schema alternateName. */
+export const allNames = (p: Place) => [...new Set([p.en, p.ru, p.el, p.tr, ...LANGS.map((l) => baseName(p, l.code))].filter(Boolean))];
 export const fmt = (v: number | null, lang: Lang, d = 0) =>
-  v == null || !Number.isFinite(v) ? "—" : lang === "ru" ? v.toFixed(d).replace(".", ",").replace("-", "−") : v.toFixed(d).replace("-", "−");
+  v == null || !Number.isFinite(v) ? "—" : v.toFixed(d).replace(".", LI[lang]?.dec ?? ".").replace("-", "−");
 
 /* ---------- URLs ---------- */
 /** Site base path ("" at the domain root, "/cyprus" when hosted under a sub-path). */
 export const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
-export const prefix = (lang: Lang) => BASE + (lang === "ru" ? "/ru" : "");
+export const prefix = (lang: Lang) => BASE + (lang === "en" ? "" : `/${lang}`);
 export const urlHome = (lang: Lang) => `${prefix(lang)}/weather/`;
 export const urlMonth = (lang: Lang, m: number) => `${prefix(lang)}/weather/${MONTH_SLUGS[m]}/`;
 export const urlPlace = (lang: Lang, p: Place) => `${prefix(lang)}/weather/${p.slug}/`;
 
 /* ---------- reading of the numbers ---------- */
-function feel(lang: Lang, tx: number) {
-  const f = T[lang].feel;
-  return tx >= 32 ? f.hot : tx >= 27 ? f.vwarm : tx >= 22 ? f.warm : tx >= 17 ? f.mild : tx >= 11 ? f.cool : f.cold;
-}
+const feel = (tx: number) => (tx >= 32 ? "hot" : tx >= 27 ? "vwarm" : tx >= 22 ? "warm" : tx >= 17 ? "mild" : tx >= 11 ? "cool" : "cold") as const;
 export function bestMonths(p: Place) {
   const beach: number[] = [], hike: number[] = [], sights: number[] = [];
   for (let m = 0; m < 12; m++) {
@@ -194,26 +142,18 @@ export function bestMonths(p: Place) {
   return { beach, hike, sights };
 }
 export function story(p: Place, m: number, lang: Lang) {
-  const R = lang === "ru", t = T[lang];
+  const d = D[lang].story;
   const tx = val(p, m, "tx")!, tn = val(p, m, "tn")!, rd = val(p, m, "rd")!, pr = val(p, m, "pr")!;
   const sea = val(p, m, "sea"), hot = val(p, m, "hot")!, frost = val(p, m, "frost")!, s = seaPoint(p);
-  const where = nm(p, lang), mon = t.monthIn[m], f = (v: number, d = 0) => fmt(v, lang, d);
-  const out: string[] = [];
-  out.push(R ? `${where} в ${mon}: днём ${feel(lang, tx)}, около ${f(tx)} °C, ночью ${f(tn)} °C.`
-             : `In ${mon}, ${where} is ${feel(lang, tx)} by day at about ${f(tx)} °C, and ${f(tn)} °C at night.`);
-  if (hot >= 3) out.push(R ? `Примерно ${f(hot)} дней за месяц жарче 35 °C, в середине дня лучше быть в тени.` : `About ${f(hot)} days a month go above 35 °C, so plan the middle of the day in the shade.`);
-  if (frost >= 1) out.push(R ? `Бывают заморозки: около ${f(frost)} ночей ниже нуля.` : `Expect frost on about ${f(frost)} nights.`);
-  else if (tn < 8) out.push(R ? `Ночи холодные, нужна тёплая куртка.` : `Nights are cold, so pack a warm jacket.`);
-  if (rd < 0.5) out.push(R ? `Дождей почти не бывает.` : `It almost never rains.`);
-  else if (rd < 2) out.push(R ? `Дождь редкий: в среднем ${f(rd, 1)} дня за месяц.` : `Rain is rare: ${f(rd, 1)} wet days in a typical month.`);
-  else out.push(R ? `Дожди идут примерно ${f(rd)} дней за месяц, всего около ${f(pr)} мм.` : `Expect rain on about ${f(rd)} days, ${f(pr)} mm in total.`);
-  if (s && sea != null) {
-    const near = p.coast <= 3, sn = R ? s.ru : s.en;
-    const q = sea >= 25 ? (R ? "очень тёплое" : "bath-warm") : sea >= 22 ? (R ? "комфортное для купания" : "comfortable for swimming")
-      : sea >= 19 ? (R ? "освежающее, для закалённых" : "refreshing, for hardy swimmers") : (R ? "холодное для купания" : "too cold for most swimmers");
-    out.push(R ? `${near ? "Море" : `Ближайшее море (${sn}, ${f(p.coast)} км)`}: ${f(sea)} °C, ${q}.`
-               : `${near ? "The sea" : `The nearest sea (${sn}, ${f(p.coast)} km away)`} is ${f(sea)} °C, ${q}.`);
-  }
+  const f = (v: number, k = 0) => fmt(v, lang, k);
+  const out: string[] = [d.intro(nm(p, lang), m, feel(tx), f(tx), f(tn))];
+  if (hot >= 3) out.push(d.hot(f(hot)));
+  if (frost >= 1) out.push(d.frost(f(frost)));
+  else if (tn < 8) out.push(d.coldNights);
+  if (rd < 0.5) out.push(d.noRain);
+  else if (rd < 2) out.push(d.rareRain(f(rd, 1)));
+  else out.push(d.rain(f(rd), f(pr)));
+  if (s && sea != null) out.push(d.sea({ near: p.coast <= 3, point: seaName(s, lang), km: f(p.coast), t: f(sea), q: sea >= 25 ? 0 : sea >= 22 ? 1 : sea >= 19 ? 2 : 3 }));
   return out.join(" ");
 }
 
@@ -234,12 +174,8 @@ export function islandMonth(m: number) {
   };
 }
 export function islandStory(m: number, lang: Lang) {
-  const R = lang === "ru", t = T[lang], i = islandMonth(m), f = (v: number | null, d = 0) => fmt(v, lang, d);
-  const mon = t.monthIn[m];
-  const rain = (i.rd ?? 0) < 0.5 ? (R ? "дождей почти не бывает" : "it almost never rains") : R ? `дождь идёт в среднем ${f(i.rd)} дн. за месяц` : `it rains on ${f(i.rd)} days on average`;
-  return R
-    ? `В ${mon} на побережье Кипра днём обычно ${f(i.tx)} °C, ночью ${f(i.tn)} °C. Море около ${f(i.sea)} °C, ${rain}. В Никосии днём ${f(i.nicosia)} °C, в горах Троодос ${f(i.mountains)} °C.`
-    : `In ${mon} the Cyprus coast is typically ${f(i.tx)} °C by day and ${f(i.tn)} °C at night. The sea is about ${f(i.sea)} °C and ${rain}. Nicosia reaches ${f(i.nicosia)} °C by day, the Troodos mountains ${f(i.mountains)} °C.`;
+  const i = islandMonth(m), f = (v: number | null) => fmt(v, lang);
+  return D[lang].islandStory({ m, tx: f(i.tx), tn: f(i.tn), sea: f(i.sea), rd: (i.rd ?? 0) < 0.5 ? undefined : f(i.rd), nic: f(i.nicosia), mt: f(i.mountains) });
 }
 
 export function nearestPlaces(p: Place, n = 8) {

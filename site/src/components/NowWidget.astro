@@ -1,28 +1,28 @@
 ---
 // Live weather for one place: now, today, the next 24 hours and 7 days. The shell is static HTML; the browser fills it from Open-Meteo.
-import { val, nm, latOf, lonOf, latOfXY, seaPoint, T, type Lang, type Place } from "../lib/climate";
-import { W } from "../lib/now";
+import { val, nm, latOf, lonOf, latOfXY, seaPoint, seaName, T, type Lang, type Place } from "../lib/climate";
+import { nowWords } from "../lib/nowWords";
 
 interface Props { lang: Lang; place: Place }
 const { lang, place: p } = Astro.props;
-const w = W[lang];
+const w = T[lang].now, o = w.official;
 const name = nm(p, lang);
 const sp = seaPoint(p);
 const showSea = sp && p.coast <= 15;
 const norm = [...Array(12).keys()].map((m) => val(p, m, "tx"));
 // Official reports of the Cyprus Department of Meteorology: fixed URLs, overwritten at each issue.
 const DOM = "https://www.dom.org.cy/FORECAST/";
-const R = lang === "ru";
+const words = nowWords(lang, norm.map((n) => (n == null ? null : `${Math.round(n)}`.replace("-", "−"))));
 const official = [
-  { title: R ? "Прогноз погоды по Кипру" : "Weather forecast for Cyprus", issues: [["a", "05:00"], ["b", "11:00"], ["c", "16:00"]].map(([k, t]) => ({ t, href: `${DOM}table_${k}_en.png` })) },
-  ...(p.coast <= 15 ? [{ title: R ? "Морской прогноз" : "Sea forecast", issues: [["a", "05:30"], ["b", "11:30"], ["c", "17:00"], ["d", "23:00"]].map(([k, t]) => ({ t, href: `${DOM}sea_${k}_en.html` })) }] : []),
+  { title: o.forecast, issues: [["a", "05:00"], ["b", "11:00"], ["c", "16:00"]].map(([k, t]) => ({ t, href: `${DOM}table_${k}_en.png` })) },
+  ...(p.coast <= 15 ? [{ title: o.sea, issues: [["a", "05:30"], ["b", "11:30"], ["c", "17:00"], ["d", "23:00"]].map(([k, t]) => ({ t, href: `${DOM}sea_${k}_en.html` })) }] : []),
 ];
 ---
 <section class="card pad now" aria-labelledby="now-h" data-now
   data-lat={latOf(p).toFixed(3)} data-lon={lonOf(p).toFixed(3)} data-alt={p.alt}
   data-sea={showSea ? `${latOfXY(sp).toFixed(3)},${lonOf(sp).toFixed(3)}` : undefined}
-  data-sea-label={showSea ? (p.coast <= 3 ? w.sea : w.seaAt(lang === "ru" ? sp.ru : sp.en)) : undefined}
-  data-norm={JSON.stringify(norm)} data-mon={JSON.stringify(T[lang].monthIn)}>
+  data-sea-label={showSea ? (p.coast <= 3 ? w.sea : w.seaAt(seaName(sp, lang))) : undefined}
+  data-norm={JSON.stringify(norm)} data-w={JSON.stringify(words)}>
   <div class="nowhead">
     <h2 id="now-h">{w.now(name)}</h2>
     <span class="meta" data-upd>{w.loading}</span>
@@ -33,14 +33,14 @@ const official = [
   <noscript><p class="meta">{w.error}</p></noscript>
   <p class="meta src">{w.source}</p>
   <div class="offl" data-offl>
-    <h3 class="eyebrow">{R ? "Официальные прогнозы метеослужбы Кипра" : "Official forecasts, Cyprus Department of Meteorology"}</h3>
-    {official.map((o) => (
+    <h3 class="eyebrow">{o.h}</h3>
+    {official.map((x) => (
       <div class="offrow">
-        <span class="offt">{o.title}{R ? ", выпуск:" : ", issued at:"}</span>
-        {o.issues.map((i) => <a href={i.href} target="_blank" rel="noopener" data-t={i.t}>{i.t}</a>)}
+        <span class="offt">{x.title}{o.issued}</span>
+        {x.issues.map((i) => <a href={i.href} target="_blank" rel="noopener" data-t={i.t}>{i.t}</a>)}
       </div>
     ))}
-    <p class="meta">{R ? "Отчёты на английском, время кипрское. Последний выпуск выделен." : "Times are Cyprus time. The latest issue is highlighted."} <a href={`${DOM}index.html`} target="_blank" rel="noopener">{R ? "Все прогнозы" : "All forecasts"} ↗</a></p>
+    <p class="meta">{o.note} <a href={`${DOM}index.html`} target="_blank" rel="noopener">{o.all} ↗</a></p>
   </div>
 </section>
 
@@ -66,18 +66,18 @@ const official = [
   .fact b { font: 600 18px/1.25 var(--font-display); font-variant-numeric: tabular-nums; white-space: nowrap }
   .fact small { font-size: 12px; color: var(--muted) }
   .fact.sea { border-color: var(--seaLine) } .fact.uv { border-color: var(--band) }
-  .wdir { display: inline-block; vertical-align: -1px; margin-right: 2px }
+  .wdir { display: inline-block; vertical-align: -1px; margin-inline-end: 2px }
   .hwrap { grid-column: 1 / -1 }
   .hours { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; margin-inline: -18px; padding-inline: 18px }
   .hours ol { display: flex; gap: 4px; margin: 0; padding: 0 0 6px; list-style: none; width: max-content }
   .hours li { width: 54px; flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; border-radius: 8px; background: var(--bg); font-variant-numeric: tabular-nums }
   .hours li.nw { background: var(--ink); color: var(--bg) } .hours li.nw small { color: var(--bg); opacity: .8 }
   .hours span { font: 500 11.5px var(--font-mono) } .hours b { font: 600 15px var(--font-display) } .hours small { font-size: 11px; color: var(--seaLine); min-height: 1.2em }
-  .hours .day0 { border-left: 2px solid var(--line); padding-left: 4px }
+  .hours .day0 { border-inline-start: 2px solid var(--line); padding-inline-start: 4px }
   .days { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column }
   .days li { display: grid; grid-template-columns: 4.2em 28px 3em 2.4em minmax(40px, 1fr) 2.4em; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; font-size: 14px }
   .days li:first-child { border-top: 0 }
-  .days .dn { font-weight: 500 } .days .pp { font-size: 12px; color: var(--seaLine) } .days .lo { color: var(--muted); text-align: right } .days .hi { font-weight: 600 }
+  .days .dn { font-weight: 500 } .days .pp { font-size: 12px; color: var(--seaLine) } .days .lo { color: var(--muted); text-align: end } .days .hi { font-weight: 600 }
   .days .bar { position: relative; height: 6px; border-radius: 3px; background: var(--bg) }
   .days .bar i { position: absolute; top: 0; bottom: 0; border-radius: 3px; background: linear-gradient(90deg, var(--rain), var(--band)) }
   .now .src { margin: 0; font-size: 12px }
@@ -85,7 +85,7 @@ const official = [
   .offl h3 { margin: 0 }
   .offl p { margin: 0 }
   .offrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px }
-  .offt { font-size: 14px; font-weight: 500; margin-right: 4px }
+  .offt { font-size: 14px; font-weight: 500; margin-inline-end: 4px }
   .offrow a { font: 500 13px/1 var(--font-mono); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 7px 11px; font-variant-numeric: tabular-nums }
   .offrow a:hover { border-color: var(--accent); color: var(--accent) }
   .offrow a.latest { background: var(--ink); color: var(--bg); border-color: var(--ink) }
@@ -99,7 +99,7 @@ const official = [
 </style>
 
 <script>
-  import { forecast, marine, W, wmoText, icon, dirName, uvWord, t0, hhmm, weekday, isWet, type L, type Forecast, type Marine } from "../lib/now";
+  import { forecast, marine, wordsOf, wmoText, icon, dirName, uvWord, t0, hhmm, weekday, isWet, type Forecast, type Marine } from "../lib/now";
 
   // Highlight the latest issued official report, by the current time in Cyprus.
   {
@@ -114,13 +114,12 @@ const official = [
   }
   const root = document.querySelector<HTMLElement>("[data-now]");
   if (root) {
-    const l = (document.documentElement.lang === "ru" ? "ru" : "en") as L;
-    const w = W[l];
+    const w = wordsOf(root);
     const d = root.dataset;
+    const dec = (v: number, k = 1) => v.toFixed(k).replace(".", w.dec);
     const body = root.querySelector<HTMLElement>("[data-body]")!;
     const upd = root.querySelector<HTMLElement>("[data-upd]")!;
     const norm: (number | null)[] = JSON.parse(d.norm || "[]");
-    const monIn: string[] = JSON.parse(d.mon || "[]");
     const sea = d.sea?.split(",").map(Number);
     let loadedAt = 0;
 
@@ -133,21 +132,24 @@ const official = [
       const mon = Number(c.time.slice(5, 7)) - 1;
       const n = norm[mon];
       const notes: string[] = [];
-      if (n != null) notes.push(w.normal(dy.temperature_2m_max[0] - n, monIn[mon], t0(n)));
+      if (n != null && w.normal) {
+        const diff = dy.temperature_2m_max[0] - n, v = w.normal[mon];
+        notes.push(Math.abs(diff) < 1.5 ? v[0] : v[diff > 0 ? 1 : 2].replace("{d}", String(Math.round(Math.abs(diff)))));
+      }
       const start = Math.max(0, h.time.indexOf(c.time.slice(0, 13) + ":00"));
       const next = [...Array(24).keys()].map((i) => start + 1 + i).filter((i) => i < h.time.length);
       if (isWet(c.weather_code) || c.precipitation > 0.1) notes.push(w.rainNow);
       else {
         const r = next.find((i) => h.precipitation_probability[i] >= 50 || (isWet(h.weather_code[i]) && h.precipitation_probability[i] >= 35));
-        notes.push(r != null ? w.rainNext(hhmm(h.time[r]), h.time[r].slice(0, 10) !== c.time.slice(0, 10)) : w.dry);
+        notes.push(r != null ? w.rainNext[h.time[r].slice(0, 10) !== c.time.slice(0, 10) ? 1 : 0].replace("{h}", hhmm(h.time[r])) : w.dry);
       }
       const sst = m?.current.sea_surface_temperature, wave = m?.current.wave_height;
       const facts = [
-        fact(w.wind, `${arrow(c.wind_direction_10m)}${Math.round(c.wind_speed_10m)} ${w.kmh}`, `${dirName(c.wind_direction_10m, l)}, ${w.gusts} ${Math.round(c.wind_gusts_10m)}`),
+        fact(w.wind, `${arrow(c.wind_direction_10m)}${Math.round(c.wind_speed_10m)} ${w.kmh}`, `${dirName(c.wind_direction_10m, w)}, ${w.gusts} ${Math.round(c.wind_gusts_10m)}`),
         fact(w.hum, `${Math.round(c.relative_humidity_2m)}%`),
-        fact(w.rain, `${Math.round(dy.precipitation_probability_max[0] ?? 0)}%`, dy.precipitation_sum[0] > 0 ? `${dy.precipitation_sum[0].toFixed(1)} mm`.replace(".", l === "ru" ? "," : ".").replace("mm", l === "ru" ? "мм" : "mm") : ""),
-        fact(w.uv, `${Math.round(c.is_day ? c.uv_index : 0)}`, `${uvWord(dy.uv_index_max[0], l)}, ${w.max} ${Math.round(dy.uv_index_max[0])}`, "uv"),
-        sst != null && d.seaLabel ? fact(d.seaLabel, `${sst.toFixed(1).replace(".", l === "ru" ? "," : ".")}°`, wave != null ? `${w.waves} ${wave.toFixed(1).replace(".", l === "ru" ? "," : ".")} ${w.m}` : "", "sea") : "",
+        fact(w.rain, `${Math.round(dy.precipitation_probability_max[0] ?? 0)}%`, dy.precipitation_sum[0] > 0 ? `${dec(dy.precipitation_sum[0])} ${w.mm}` : ""),
+        fact(w.uv, `${Math.round(c.is_day ? c.uv_index : 0)}`, `${uvWord(dy.uv_index_max[0], w)}, ${w.max} ${Math.round(dy.uv_index_max[0])}`, "uv"),
+        sst != null && d.seaLabel ? fact(d.seaLabel, `${dec(sst)}°`, wave != null ? `${w.waves} ${dec(wave)} ${w.m}` : "", "sea") : "",
         fact(w.sun, `${hhmm(dy.sunrise[0])}–${hhmm(dy.sunset[0])}`),
       ].join("");
 
@@ -155,28 +157,28 @@ const official = [
         .concat(next.map((i) => {
           const pp = h.precipitation_probability[i];
           const midnight = h.time[i].endsWith("T00:00");
-          return `<li${midnight ? ' class="day0"' : ""}><span>${midnight ? weekday(h.time[i], l) : hhmm(h.time[i])}</span>${icon(h.weather_code[i], !!h.is_day[i], 28)}<b>${t0(h.temperature_2m[i])}°</b><small>${pp >= 10 ? pp + "%" : ""}</small></li>`;
+          return `<li${midnight ? ' class="day0"' : ""}><span>${midnight ? weekday(h.time[i], w) : hhmm(h.time[i])}</span>${icon(h.weather_code[i], !!h.is_day[i], 28)}<b>${t0(h.temperature_2m[i])}°</b><small>${pp >= 10 ? pp + "%" : ""}</small></li>`;
         })).join("");
 
       const lo = Math.min(...dy.temperature_2m_min), hi = Math.max(...dy.temperature_2m_max), span = Math.max(1, hi - lo);
       const days = dy.time.map((t, i) => {
         const pp = dy.precipitation_probability_max[i] ?? 0;
         const a = ((dy.temperature_2m_min[i] - lo) / span) * 100, b = ((dy.temperature_2m_max[i] - lo) / span) * 100;
-        return `<li><span class="dn">${i === 0 ? w.today : weekday(t, l)}</span>${icon(dy.weather_code[i], true, 28)}<span class="pp">${pp >= 10 ? pp + "%" : ""}</span><span class="lo">${t0(dy.temperature_2m_min[i])}°</span><span class="bar"><i style="left:${a.toFixed(1)}%;width:${Math.max(4, b - a).toFixed(1)}%"></i></span><span class="hi">${t0(dy.temperature_2m_max[i])}°</span></li>`;
+        return `<li><span class="dn">${i === 0 ? w.today : weekday(t, w)}</span>${icon(dy.weather_code[i], true, 28)}<span class="pp">${pp >= 10 ? pp + "%" : ""}</span><span class="lo">${t0(dy.temperature_2m_min[i])}°</span><span class="bar"><i style="inset-inline-start:${a.toFixed(1)}%;width:${Math.max(4, b - a).toFixed(1)}%"></i></span><span class="hi">${t0(dy.temperature_2m_max[i])}°</span></li>`;
       }).join("");
 
       body.innerHTML = `
         <div class="nowl">
           <div class="nowmain">
             <div class="big">${icon(c.weather_code, !!c.is_day, 64)}<b class="temp">${t0(c.temperature_2m)}°</b></div>
-            <div class="cond"><b>${wmoText(c.weather_code, l)}</b><span>${w.feels} ${t0(c.apparent_temperature)}° · ${w.today} ${t0(dy.temperature_2m_max[0])}° / ${t0(dy.temperature_2m_min[0])}°</span></div>
+            <div class="cond"><b>${wmoText(c.weather_code, w)}</b><span>${w.feels} ${t0(c.apparent_temperature)}° · ${w.today} ${t0(dy.temperature_2m_max[0])}° / ${t0(dy.temperature_2m_min[0])}°</span></div>
           </div>
           <p class="nownote">${notes.join(" ")}</p>
           <ul class="facts">${facts}</ul>
         </div>
         <div class="hwrap"><h3 class="eyebrow" style="margin:0 0 6px">${w.hourly}</h3><div class="hours" role="region" aria-label="${w.hourly}" tabindex="0"><ol>${hours}</ol></div></div>
         <div><h3 class="eyebrow" style="margin:0 0 4px">${w.week}</h3><ol class="days">${days}</ol></div>`;
-      upd.textContent = w.updated(hhmm(c.time));
+      upd.textContent = w.updated.replace("{t}", hhmm(c.time));
     }
 
     async function load() {

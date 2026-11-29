@@ -1,11 +1,12 @@
 // /og/<lang>/<home|month-<slug>|place-<slug>>.png — social preview card for each page (see lib/og.ts).
 import type { APIRoute, GetStaticPaths } from "astro";
 import { PLACES, MONTH_SLUGS, type Lang, type Place } from "../../../lib/climate";
+import { LANGS } from "../../../i18n";
 import { homeCard, monthCard, placeCard, guideCard } from "../../../lib/og";
 
 type Props = { kind: "home" } | { kind: "guide"; key: "sea-temperature" | "best-time" } | { kind: "month"; m: number } | { kind: "place"; p: Place };
 export const getStaticPaths = (() =>
-  (["en", "ru"] as Lang[]).flatMap((lang) => [
+  LANGS.map((l) => l.code).flatMap((lang) => [
     { params: { lang, name: "home" }, props: { kind: "home" } },
     { params: { lang, name: "page-sea-temperature" }, props: { kind: "guide", key: "sea-temperature" } },
     { params: { lang, name: "page-best-time" }, props: { kind: "guide", key: "best-time" } },

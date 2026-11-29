@@ -8,13 +8,20 @@ import { T, ISLAND_MINI as I, PLACES, val, fmt, nm, colorFor, islandMonth, type 
 
 const require = createRequire(import.meta.url);
 const font = (pkg: string, file: string) => readFileSync(require.resolve(`${pkg}/files/${file}`));
+// Each script is its own family name: satori falls back from one family to the next per glyph, in the order of fontFamily.
+const f = (name: string, pkg: string, file: string, weight: 500 | 700 | 800) => ({ name, data: font(pkg, file), weight, style: "normal" as const });
 const FONTS = [
-  { name: "Archivo", data: font("@fontsource/archivo", "archivo-latin-800-normal.woff"), weight: 800 as const, style: "normal" as const },
-  { name: "Inter", data: font("@fontsource/inter", "inter-latin-700-normal.woff"), weight: 700 as const, style: "normal" as const },
-  { name: "InterCyr", data: font("@fontsource/inter", "inter-cyrillic-700-normal.woff"), weight: 700 as const, style: "normal" as const },
-  { name: "Inter", data: font("@fontsource/inter", "inter-latin-500-normal.woff"), weight: 500 as const, style: "normal" as const },
-  { name: "InterCyr", data: font("@fontsource/inter", "inter-cyrillic-500-normal.woff"), weight: 500 as const, style: "normal" as const },
+  f("Archivo", "@fontsource/archivo", "archivo-latin-800-normal.woff", 800),
+  f("ArchivoExt", "@fontsource/archivo", "archivo-latin-ext-800-normal.woff", 800),
+  ...([500, 700] as const).flatMap((w) => [
+    f("Inter", "@fontsource/inter", `inter-latin-${w}-normal.woff`, w),
+    f("InterExt", "@fontsource/inter", `inter-latin-ext-${w}-normal.woff`, w),
+    f("InterCyr", "@fontsource/inter", `inter-cyrillic-${w}-normal.woff`, w),
+    f("InterGreek", "@fontsource/inter", `inter-greek-${w}-normal.woff`, w),
+    f("Heebo", "@fontsource/heebo", `heebo-hebrew-${w}-normal.woff`, w),
+  ]),
 ];
+const BODY = "Inter, InterExt, InterCyr, InterGreek, Heebo", DISPLAY = `Archivo, ArchivoExt, ${BODY}`;
 const INK = "#10212b", BG = "#f4f7f8", MUTED = "#566a74", BAND = "#f2a35e", SEA = "#2b7fb8";
 
 type Node = { type: string; props: Record<string, unknown> };
@@ -39,11 +46,11 @@ function bars(lang: Lang, values: (number | null)[], metric: "tx" | "sea" = "tx"
 }
 
 function frame(lang: Lang, kicker: string, title: string, sub: string, bottom: Node, dot?: Place) {
-  return h("div", { width: 1200, height: 630, boxSizing: "border-box", background: BG, padding: "48px 64px 44px", flexDirection: "column", fontFamily: "Inter, InterCyr" },
+  return h("div", { width: 1200, height: 630, boxSizing: "border-box", background: BG, padding: "48px 64px 44px", flexDirection: "column", fontFamily: BODY },
     h("div", { justifyContent: "space-between", alignItems: "flex-start", gap: 32 },
       h("div", { flexDirection: "column", gap: 12, flexShrink: 1 },
-        h("div", { fontSize: 24, fontWeight: 500, color: MUTED, letterSpacing: 3, textTransform: "uppercase" }, kicker),
-        h("div", { fontSize: title.length > 18 ? 60 : title.length > 12 ? 72 : 88, fontFamily: "Archivo, Inter, InterCyr", fontWeight: 800, color: INK, lineHeight: 1.04, letterSpacing: -1 }, title),
+        h("div", { fontSize: 24, fontWeight: 500, color: MUTED, letterSpacing: 3 }, upper(kicker, lang)),
+        h("div", { fontSize: title.length > 18 ? 60 : title.length > 12 ? 72 : 88, fontFamily: DISPLAY, fontWeight: 800, color: INK, lineHeight: 1.04, letterSpacing: -1 }, title),
         h("div", { fontSize: 32, fontWeight: 500, color: INK, opacity: 0.85 }, sub),
       ),
       island(dot) as unknown as Node,
@@ -52,29 +59,28 @@ function frame(lang: Lang, kicker: string, title: string, sub: string, bottom: N
   );
 }
 
+// Capitals: Greek drops the accent (tonos) in all-caps; Hebrew has no case.
+const upper = (s: string, lang: Lang) => (lang === "el" ? s.normalize("NFD").replace(/\u0301/g, "").normalize("NFC") : s).toLocaleUpperCase(lang);
+
 const stat = (v: string, label: string, color: string) =>
   h("div", { flexDirection: "column", borderTop: `5px solid ${color}`, paddingTop: 10, minWidth: 190 },
-    h("div", { fontSize: 58, fontFamily: "Archivo, Inter, InterCyr", fontWeight: 800, color: INK }, v),
+    h("div", { fontSize: 58, fontFamily: DISPLAY, fontWeight: 800, color: INK }, v),
     h("div", { fontSize: 24, fontWeight: 500, color: MUTED }, label));
 
 export async function placeCard(p: Place, lang: Lang) {
-  const R = lang === "ru";
+  const o = T[lang].og.place;
   const tx = [...Array(12).keys()].map((m) => val(p, m, "tx"));
-  const node = frame(lang, R ? "Кипр · погода" : "Cyprus · weather", nm(p, lang), R ? "Погода сейчас и по месяцам, °C днём" : "Weather now and by month, °C by day", bars(lang, tx), p);
-  return render(node);
+  return render(frame(lang, o.kicker, nm(p, lang), o.sub, bars(lang, tx), p));
 }
 export async function monthCard(m: number, lang: Lang) {
-  const R = lang === "ru", t = T[lang], i = islandMonth(m);
-  const node = frame(lang, R ? "Погода на Кипре" : "Cyprus weather", t.monthName[m], R ? "Обычная погода на побережье" : "Typical weather on the coast",
-    h("div", { gap: 36 }, stat(`${fmt(i.tx, lang)}°`, R ? "днём" : "by day", BAND), stat(`${fmt(i.tn, lang)}°`, R ? "ночью" : "at night", "#d6e0e4"), stat(`${fmt(i.sea, lang)}°`, R ? "море" : "sea", SEA), stat(fmt(i.rd, lang, 0), R ? "дней с дождём" : "rain days", "#7fa9c9")));
-  return render(node);
+  const t = T[lang], o = t.og.month, i = islandMonth(m);
+  return render(frame(lang, o.kicker, t.monthName[m], o.sub,
+    h("div", { gap: 36 }, stat(`${fmt(i.tx, lang)}°`, o.day, BAND), stat(`${fmt(i.tn, lang)}°`, o.night, "#d6e0e4"), stat(`${fmt(i.sea, lang)}°`, o.sea, SEA), stat(fmt(i.rd, lang, 0), o.rain, "#7fa9c9"))));
 }
 export async function homeCard(lang: Lang) {
-  const R = lang === "ru";
+  const o = T[lang].og.home;
   const tx = [...Array(12).keys()].map((m) => islandMonth(m).tx);
-  const node = frame(lang, R ? `${PLACES.length} городов и деревень` : `${PLACES.length} towns and villages`, R ? "Погода на Кипре" : "Cyprus weather",
-    R ? "Сейчас и по месяцам · море · дожди" : "Now and by month · sea · rain", bars(lang, tx));
-  return render(node);
+  return render(frame(lang, o.kicker(PLACES.length), o.title, o.sub, bars(lang, tx)));
 }
 
 async function render(node: Node) {
@@ -83,9 +89,7 @@ async function render(node: Node) {
 }
 
 export async function guideCard(key: "sea-temperature" | "best-time", lang: Lang) {
-  const R = lang === "ru", M = [...Array(12).keys()];
-  const node = key === "sea-temperature"
-    ? frame(lang, R ? "Кипр · море" : "Cyprus · sea", R ? "Температура моря" : "Sea temperature", R ? "По месяцам и пляжам, °C" : "By month and beach, °C", bars(lang, M.map((m) => islandMonth(m).sea), "sea"))
-    : frame(lang, R ? "Кипр · погода" : "Cyprus · weather", R ? "Когда ехать на Кипр" : "Best time to visit", R ? "Пляж, экскурсии и походы по месяцам" : "Beach, sightseeing and hiking by month", bars(lang, M.map((m) => islandMonth(m).tx)));
-  return render(node);
+  const og = T[lang].og, M = [...Array(12).keys()];
+  const o = key === "sea-temperature" ? og.sea : og.best;
+  return render(frame(lang, o.kicker, o.title, o.sub, key === "sea-temperature" ? bars(lang, M.map((m) => islandMonth(m).sea), "sea") : bars(lang, M.map((m) => islandMonth(m).tx))));
 }

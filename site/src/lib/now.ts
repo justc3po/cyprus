@@ -1,7 +1,6 @@
 // Client-side helpers for the live "now / today" weather: Open-Meteo forecast + marine APIs, icons and words.
-// Runs in the browser (static site), so each visitor's own browser calls Open-Meteo.
-
-export type L = "en" | "ru";
+// Runs in the browser (static site), so each visitor's own browser calls Open-Meteo. The words come from the page
+// (data-w, built by nowWords.ts from the language's dictionary), so no dictionary is shipped to the browser.
 
 const FORECAST = "https://api.open-meteo.com/v1/forecast";
 const MARINE = "https://marine-api.open-meteo.com/v1/marine";
@@ -51,48 +50,24 @@ export function currentMany(pts: { lat: number; lon: number; alt: number }[]) {
 }
 
 /* ---------- words ---------- */
-const WMO: Record<number, [string, string]> = {
-  0: ["Clear", "Ясно"], 1: ["Mostly clear", "Малооблачно"], 2: ["Partly cloudy", "Переменная облачность"], 3: ["Overcast", "Пасмурно"],
-  45: ["Fog", "Туман"], 48: ["Freezing fog", "Изморозь, туман"],
-  51: ["Light drizzle", "Слабая морось"], 53: ["Drizzle", "Морось"], 55: ["Heavy drizzle", "Сильная морось"], 56: ["Freezing drizzle", "Ледяная морось"], 57: ["Freezing drizzle", "Ледяная морось"],
-  61: ["Light rain", "Небольшой дождь"], 63: ["Rain", "Дождь"], 65: ["Heavy rain", "Сильный дождь"], 66: ["Freezing rain", "Ледяной дождь"], 67: ["Freezing rain", "Ледяной дождь"],
-  71: ["Light snow", "Небольшой снег"], 73: ["Snow", "Снег"], 75: ["Heavy snow", "Сильный снег"], 77: ["Snow grains", "Снежная крупа"],
-  80: ["Light showers", "Небольшой ливень"], 81: ["Showers", "Ливень"], 82: ["Heavy showers", "Сильный ливень"], 85: ["Snow showers", "Снегопад"], 86: ["Heavy snow showers", "Сильный снегопад"],
-  95: ["Thunderstorm", "Гроза"], 96: ["Thunderstorm, hail", "Гроза с градом"], 99: ["Thunderstorm, hail", "Гроза с градом"],
-};
-export const wmoText = (c: number, l: L) => (WMO[c] ?? WMO[3])[l === "ru" ? 1 : 0];
-
-export const W = {
-  en: {
-    now: (n: string) => `Now in ${n}`, updated: (t: string) => `Updated ${t}, Cyprus time`, feels: "Feels like", today: "Today",
-    wind: "Wind", gusts: "gusts", kmh: "km/h", hum: "Humidity", rain: "Rain today", uv: "UV index", sea: "Sea", seaAt: (n: string) => `Sea at ${n}`, waves: "waves", m: "m",
-    sun: "Daylight", hourly: "Next 24 hours", week: "7 days", nowH: "Now",
-    dirs: ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
-    uvw: ["low", "moderate", "high", "very high", "extreme"], max: "max",
-    normal: (d: number, mon: string, n: string) => Math.abs(d) < 1.5 ? `About normal for ${mon}: the usual high is ${n}°.` : `${Math.round(Math.abs(d))}° ${d > 0 ? "warmer" : "cooler"} than a usual ${mon} day (${n}°).`,
-    rainNext: (h: string, tmr: boolean) => `Rain likely ${tmr ? "tomorrow " : ""}from about ${h}.`, rainNow: "It's raining now.", dry: "No rain expected in the next 24 hours.",
-    error: "Couldn't load the live forecast.", retry: "Try again", loading: "Loading the live forecast…",
-    source: "Forecast: Open-Meteo.com (ECMWF and national weather services), CC BY 4.0. Updated every 15 minutes.",
-  },
-  ru: {
-    now: (n: string) => `${n}: погода сейчас`, updated: (t: string) => `Обновлено в ${t} по кипрскому времени`, feels: "Ощущается как", today: "Сегодня",
-    wind: "Ветер", gusts: "порывы", kmh: "км/ч", hum: "Влажность", rain: "Дождь сегодня", uv: "УФ-индекс", sea: "Море", seaAt: (n: string) => `Море: ${n}`, waves: "волна", m: "м",
-    sun: "Светлое время", hourly: "Ближайшие 24 часа", week: "7 дней", nowH: "Сейчас",
-    dirs: ["С", "СВ", "В", "ЮВ", "Ю", "ЮЗ", "З", "СЗ"],
-    uvw: ["низкий", "умеренный", "высокий", "очень высокий", "экстремальный"], max: "макс.",
-    normal: (d: number, mon: string, n: string) => Math.abs(d) < 1.5 ? `Как обычно в ${mon}: днём около ${n}°.` : `Днём на ${Math.round(Math.abs(d))}° ${d > 0 ? "теплее" : "холоднее"}, чем обычно в ${mon} (${n}°).`,
-    rainNext: (h: string, tmr: boolean) => `Дождь вероятен ${tmr ? "завтра " : ""}примерно с ${h}.`, rainNow: "Сейчас идёт дождь.", dry: "В ближайшие 24 часа дождя не ожидается.",
-    error: "Не удалось загрузить прогноз.", retry: "Повторить", loading: "Загружаем прогноз…",
-    source: "Прогноз: Open-Meteo.com (ECMWF и национальные метеослужбы), CC BY 4.0. Обновляется каждые 15 минут.",
-  },
-};
-export const dirName = (deg: number, l: L) => W[l].dirs[Math.round(deg / 45) % 8];
-export const uvWord = (u: number, l: L) => W[l].uvw[u < 3 ? 0 : u < 6 ? 1 : u < 8 ? 2 : u < 11 ? 3 : 4];
+/** Words for the live widgets, serialised into the page (see nowWords.ts). "{t}", "{h}", "{d}" are placeholders. */
+export interface Words {
+  feels: string; today: string; wind: string; gusts: string; kmh: string; hum: string; rain: string; mm: string; uv: string; waves: string; m: string;
+  sun: string; hourly: string; week: string; nowH: string; dirs: string[]; uvw: string[]; max: string;
+  rainNow: string; dry: string; error: string; retry: string; loading: string;
+  updated: string; rainNext: [string, string]; wmo: Record<number, string>; locale: string; dec: string;
+  /** per month: [about normal, warmer by {d}, cooler by {d}] */
+  normal?: [string, string, string][];
+}
+export const wordsOf = (el: Element | null): Words => JSON.parse((el as HTMLElement | null)?.dataset.w ?? "{}");
+export const wmoText = (c: number, w: Words) => w.wmo[c] ?? w.wmo[3];
+export const dirName = (deg: number, w: Words) => w.dirs[Math.round(deg / 45) % 8];
+export const uvWord = (u: number, w: Words) => w.uvw[u < 3 ? 0 : u < 6 ? 1 : u < 8 ? 2 : u < 11 ? 3 : 4];
 export const t0 = (v: number) => `${Math.round(v)}`.replace("-", "−");
 export const hhmm = (iso: string) => iso.slice(11, 16);
-export function weekday(iso: string, l: L) {
+export function weekday(iso: string, w: Words) {
   const [y, m, d] = iso.slice(0, 10).split("-").map(Number);
-  return new Intl.DateTimeFormat(l === "ru" ? "ru-RU" : "en-GB", { weekday: "short" }).format(new Date(y, m - 1, d)).replace(".", "").replace(/^./, (ch) => ch.toUpperCase());
+  return new Intl.DateTimeFormat(w.locale, { weekday: "short" }).format(new Date(y, m - 1, d)).replace(".", "").replace(/^./, (ch) => ch.toUpperCase());
 }
 
 /* ---------- icons (inline SVG, 32×32) ---------- */

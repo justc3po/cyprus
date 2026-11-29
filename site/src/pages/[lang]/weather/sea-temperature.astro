@@ -1,0 +1,7 @@
+---
+import SeaView from "../../../views/SeaView.astro";
+import { otherLangs } from "../_langs";
+import type { Lang } from "../../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<SeaView lang={Astro.params.lang as Lang} />

@@ -1,11 +1,13 @@
 ---
-// Site-wide header: logo, sections and the language switch. Shown on every page via the Base layout.
+// Site-wide header: logo, sections and the language menu. Shown on every page via the Base layout.
+// The menu is a <details> disclosure: it works without JavaScript; the place page script keeps the month hash on its links.
 import { T, urlHome, ISLAND_MINI, type Lang } from "../lib/climate";
+import { LANGS, LI } from "../i18n";
 
-interface Props { lang: Lang; alt: { en: string; ru: string } }
+interface Props { lang: Lang; alt: Partial<Record<Lang, string>> }
 const { lang, alt } = Astro.props;
 const t = T[lang];
-const LANGS: { k: Lang; label: string; name: string }[] = [{ k: "en", label: "EN", name: "English" }, { k: "ru", label: "RU", name: "Русский" }];
+const others = LANGS.filter((l) => alt[l.code]);
 ---
 <header class="site">
   <div class="bar">
@@ -13,23 +15,51 @@ const LANGS: { k: Lang; label: string; name: string }[] = [{ k: "en", label: "EN
       <svg viewBox={`-4 -4 ${ISLAND_MINI.w + 8} ${ISLAND_MINI.h + 8}`} width="34" height={Math.round((34 * (ISLAND_MINI.h + 8)) / (ISLAND_MINI.w + 8))} aria-hidden="true"><path d={ISLAND_MINI.d} fill="var(--band)" stroke="var(--band)" stroke-width="6" stroke-linejoin="round" /></svg>
       <span>{t.home}</span>
     </a>
-    <nav class="sect" aria-label={lang === "ru" ? "Разделы" : "Sections"}>
+    <nav class="sect" aria-label={t.ui.sections}>
       <a href={urlHome(lang)} aria-current="true">{t.weather}</a>
     </nav>
-    <nav class="langs" aria-label={lang === "ru" ? "Язык" : "Language"}>
-      {LANGS.map((l) => (l.k === lang
-        ? <span title={l.name} aria-current="true">{l.label}</span>
-        : <a href={alt[l.k]} hreflang={l.k} lang={l.k} title={l.name}>{l.label}</a>))}
-    </nav>
+    <details class="langmenu">
+      <summary aria-label={`${t.ui.language}: ${LI[lang].name}`}>
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3" /><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+        <span>{LI[lang].label}</span>
+      </summary>
+      <nav class="langs" aria-label={t.ui.language}>
+        <ul>
+          {others.map((l) => (
+            <li>{l.code === lang
+              ? <span aria-current="true" lang={l.code} dir={l.dir}>{l.name}</span>
+              : <a href={alt[l.code]} hreflang={l.code} lang={l.code} dir={l.dir}>{l.name}</a>}</li>
+          ))}
+        </ul>
+      </nav>
+    </details>
   </div>
 </header>
 <style>
   .site { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--surface) 88%, transparent); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line) }
   .bar { max-width: 1272px; margin: 0 auto; display: flex; align-items: center; gap: 18px; padding: 8px max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px)); min-height: 52px }
   .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font: 800 18px/1 var(--font-display); font-stretch: 112%; letter-spacing: -.01em }
-  .sect { display: flex; gap: 4px; margin-right: auto }
+  .sect { display: flex; gap: 4px; margin-inline-end: auto }
   .sect a { font: 500 14px/1 var(--font-body); color: var(--muted); text-decoration: none; padding: 8px 10px; border-radius: 8px }
   .sect a[aria-current] { color: var(--ink); background: var(--bg) }
   .sect a:hover { color: var(--ink) }
+  .langmenu { position: relative }
+  .langmenu summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font: 500 13px/1 var(--font-mono); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; background: var(--surface); user-select: none }
+  .langmenu summary::-webkit-details-marker { display: none }
+  .langmenu summary:hover, .langmenu[open] summary { border-color: var(--accent) }
+  .langmenu summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+  .langs { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 28px rgba(0, 0, 0, .18); padding: 6px; min-width: 180px }
+  .langs ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column }
+  .langs a, .langs span { display: block; padding: 9px 12px; border-radius: 6px; font: 500 14.5px/1.2 var(--font-body); color: var(--ink); text-decoration: none; text-align: start }
+  .langs a:hover, .langs a:focus-visible { background: var(--bg); color: var(--accent) }
+  .langs span[aria-current] { background: var(--bg); font-weight: 600 }
   @media (max-width: 340px) { .brand span { display: none } }
 </style>
+<script>
+  // Close the language menu on a click outside it or on Escape.
+  const menu = document.querySelector<HTMLDetailsElement>(".langmenu");
+  if (menu) {
+    document.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target as Node)) menu.open = false; });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary")?.focus(); } });
+  }
+</script>

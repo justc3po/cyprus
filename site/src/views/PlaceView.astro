@@ -6,8 +6,9 @@ import Locator from "../components/Locator.astro";
 import NowWidget from "../components/NowWidget.astro";
 import Faq from "../components/Faq.astro";
 import { urlBest } from "../lib/pages";
-import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath, SITE_NAME } from "../lib/seo";
-import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
+import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath } from "../lib/seo";
+import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, seaName, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
+import { LI, alts } from "../i18n";
 
 interface Props { lang: Lang; place: Place }
 const { lang, place: p } = Astro.props;
@@ -19,32 +20,31 @@ const lat = latOf(p);
 const sp = seaPoint(p);
 const warmest = M.reduce((a, m) => (val(p, m, "tx")! > val(p, a, "tx")! ? m : a), 0);
 const coolest = M.reduce((a, m) => (val(p, m, "tx")! < val(p, a, "tx")! ? m : a), 0);
-const extra = lang === "ru" ? (p.en !== p.ru ? p.en : "") : (p.el && p.el !== p.en ? p.el : "");
+// The name in another script next to the local one: English for non-Latin languages, Greek for the rest.
+const extra = ["ru", "el", "he"].includes(lang) ? (p.en !== name ? p.en : "") : (p.el && p.el !== name ? p.el : "");
+const pp = t.placePage, fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const meta = [extra, t.kind[p.kind], t.alt(p.alt), p.coast <= 2 ? t.coast : t.inland(Math.round(p.coast))].filter(Boolean).join(" · ");
 const seaMax = sp ? Math.max(...M.map((m) => val(p, m, "sea") ?? -99)) : null;
-const desc = lang === "ru"
-  ? `${name}: погода сейчас и на 7 дней, а также по месяцам: днём ${fmt(val(p, warmest, "tx"), lang)} °C в ${t.monthIn[warmest]}, ${fmt(val(p, coolest, "tx"), lang)} °C в ${t.monthIn[coolest]}${seaMax && seaMax > 0 ? `, море до ${fmt(seaMax, lang)} °C` : ""}. Лучшие месяцы для отдыха.`
-  : `${name} weather now and for 7 days, plus month by month: ${fmt(val(p, warmest, "tx"), lang)} °C by day in ${t.monthName[warmest]}, ${fmt(val(p, coolest, "tx"), lang)} °C in ${t.monthName[coolest]}${seaMax && seaMax > 0 ? `, sea up to ${fmt(seaMax, lang)} °C` : ""}. Best months to visit.`;
+const desc = pp.desc({ n: name, warm: warmest, warmTx: fmt(val(p, warmest, "tx"), lang), cool: coolest, coolTx: fmt(val(p, coolest, "tx"), lang), sea: seaMax && seaMax > 0 ? fmt(seaMax, lang) : undefined });
 const faq = placeFaq(p, lang);
 // Titles over ~60 characters get cut in results: drop the "· Cyprus" suffix for long names.
-const seoTitle = [`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`, t.placeTitle(name), lang === "ru" ? `${name}: погода по месяцам` : `${name} weather by month`].find((x) => x.length <= 60) ?? t.placeTitle(name);
+const seoTitle = pp.seoTitles(name).find((x) => x.length <= 60) ?? pp.seoTitles(name).at(-1)!;
 // Descriptions over 160 characters lose their last sentence.
-const seoDesc = desc.length <= 160 ? desc : desc.replace(/ [^.]+\.$/, "");
-const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name, path: urlPlace(lang, p) }];
+const seoDesc = desc.length <= 160 ? desc : desc.replace(/\s+[^.。]+[.。]$/, "");
+const crumbs = [{ name: t.site, path: urlHome(lang) }, { name, path: urlPlace(lang, p) }];
 // Month shown first: the build month on the server; the script switches to the month in the URL hash or the visitor's current month.
 const cur = new Date().getMonth();
-const inMonth = (m: number) => (lang === "ru" ? `${name} в ${t.monthIn[m]}` : `${name} in ${t.monthIn[m]}`);
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
-<Base lang={lang} title={seoTitle} description={seoDesc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
+<Base lang={lang} title={seoTitle} description={seoDesc} path={urlPlace(lang, p)} alt={alts((l) => urlPlace(l, p))} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
   <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
     <NowWidget lang={lang} place={p} />
   </PageHead>
   <section class="card pad mpanels" aria-labelledby="mp-h">
-    <h2 id="mp-h" class="eyebrow">{lang === "ru" ? `${name} по месяцам` : `${name} by month`}</h2>
+    <h2 id="mp-h" class="eyebrow">{pp.byMonth(name)}</h2>
     {M.map((m) => (
       <div class="mpanel" id={MONTH_SLUGS[m]} data-mpanel={MONTH_SLUGS[m]} data-m={m} hidden={m !== cur} aria-live="polite">
-        <h3 class="mt">{inMonth(m)}</h3>
+        <h3 class="mt">{pp.inMonth(name, m)}</h3>
         <div class="stats">
           <div class="stat day"><b>{fmt(val(p, m, "tx"), lang)}°</b><span>{t.stat.tx}</span></div>
           <div class="stat"><b>{fmt(val(p, m, "tn"), lang)}°</b><span>{t.stat.tn}</span></div>
@@ -53,13 +53,13 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
           <div class="stat"><b>{fmt(val(p, m, "pr"), lang)}</b><span>{t.units.pr}</span></div>
         </div>
         <p>{story(p, m, lang)}</p>
-        <a class="meta" href={urlMonth(lang, m)}>{t.monthTitle(t.monthIn[m])} →</a>
+        <a class="meta" href={urlMonth(lang, m)}>{t.monthTitle(m)} {fwd}</a>
       </div>
     ))}
   </section>
   <div class="grid2">
     <section class="card pad col" aria-labelledby="yc-h">
-      <h2 id="yc-h">{lang === "ru" ? "Температура, море и дожди за год" : "Temperature, sea and rain through the year"}</h2>
+      <h2 id="yc-h">{pp.chartH}</h2>
       <YearChart place={p} lang={lang} />
       <div class="chips">
         <span class="chiplab">{t.best}:</span>
@@ -67,22 +67,22 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
         <span class="chip"><b>{t.hike}</b> {mn(b.hike)}</span>
         <span class="chip"><b>{t.sights}</b> {mn(b.sights)}</span>
       </div>
-      <a class="meta" href={urlBest(lang)}>{lang === "ru" ? "Когда лучше ехать на Кипр →" : "Best time to visit Cyprus →"}</a>
+      <a class="meta" href={urlBest(lang)}>{pp.bestLink} {fwd}</a>
     </section>
     <aside class="card pad col">
       <Locator place={p} lang={lang} />
-      {sp && val(p, 6, "sea") != null && <p class="meta">{p.coast <= 3 ? t.stat.sea : t.seaAt(lang === "ru" ? sp.ru : sp.en)}: {fmt(val(p, 6, "sea"), lang)} °C {lang === "ru" ? "в июле" : "in July"}, {fmt(val(p, 0, "sea"), lang)} °C {lang === "ru" ? "в январе" : "in January"}</p>}
+      {sp && val(p, 6, "sea") != null && <p class="meta">{pp.seaLine(p.coast <= 3 ? t.stat.sea : t.seaAt(seaName(sp, lang)), fmt(val(p, 6, "sea"), lang), fmt(val(p, 0, "sea"), lang))}</p>}
       <h2>{t.nearby}</h2>
-      <p class="meta">{lang === "ru" ? "Днём в июле / в январе" : "Daytime in July / January"}</p>
+      <p class="meta">{pp.nearbyNote}</p>
       <ul class="near">{nearestPlaces(p).map((q) => <li><a href={urlPlace(lang, q)}>{nm(q, lang)}</a> <span class="meta">{fmt(val(q, 6, "tx"), lang)}° / {fmt(val(q, 0, "tx"), lang)}°</span></li>)}</ul>
     </aside>
   </div>
 
   <section class="card tablecard" aria-labelledby="tb-h">
-    <h2 id="tb-h">{lang === "ru" ? `${name}: климат по месяцам` : `${name} climate by month`}</h2>
+    <h2 id="tb-h">{pp.tableH(name)}</h2>
     <div class="tscroll">
       <table>
-        <caption class="sr-only">{lang === "ru" ? `${name}: обычная температура днём и ночью, температура моря, дожди и длина светового дня по месяцам` : `${name}: typical day and night temperature, sea temperature, rain and daylight by month`}</caption>
+        <caption class="sr-only">{pp.tableCap(name)}</caption>
         <thead><tr>{t.yearCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
         <tbody>
           {M.map((m) => (
@@ -97,8 +97,8 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
     </div>
   </section>
 
-  <Faq title={lang === "ru" ? `${name}: частые вопросы о погоде` : `${name} weather: common questions`} items={faq} />
-  <nav class="pager"><a href={urlHome(lang)}>← {t.homeTitle}</a><a href={`${urlHome(lang)}#all`}>{t.allPlaces}</a></nav>
+  <Faq title={pp.faqTitle(name)} items={faq} />
+  <nav class="pager"><a href={urlHome(lang)}>{fwd === "→" ? "←" : "→"} {t.homeTitle}</a><a href={`${urlHome(lang)}#all`}>{t.allPlaces}</a></nav>
 </Base>
 <style>
   .col { display: flex; flex-direction: column; gap: 12px }

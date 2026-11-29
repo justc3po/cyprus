@@ -2,53 +2,15 @@
 // Privacy notice. noindex, follow and outside the sitemap: people (and GDPR) need it, search does not (SEO.md).
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
-import { type Lang } from "../lib/climate";
-import { SITE_NAME } from "../lib/seo";
+import { T, type Lang } from "../lib/climate";
 import { urlPrivacy } from "../lib/pages";
+import { alts } from "../i18n";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const R = lang === "ru";
-const title = R ? "Конфиденциальность" : "Privacy";
-const ISSUES = "https://github.com/justc3po/cyprus/issues";
+const t = T[lang], d = t.privacy;
 ---
-<Base lang={lang} title={`${title} · ${SITE_NAME[lang]}`} description={R ? "Какие данные собирает сайт о погоде на Кипре: никаких cookies, аналитики и аккаунтов." : "What the Cyprus weather site collects: no cookies, no analytics and no accounts."} path={urlPrivacy(lang)} alt={{ en: urlPrivacy("en"), ru: urlPrivacy("ru") }} robots="noindex, follow">
-  <PageHead lang={lang} title={title} crumbs={[{ href: urlPrivacy(lang), label: title }]} noMonths />
-  <article class="card pad prose">
-    {R ? (
-      <>
-        <p><strong>Действует с 29 ноября 2026 года.</strong></p>
-        <h2>Что мы не собираем</h2>
-        <p>На сайте нет cookies, аналитики, рекламы, форм и аккаунтов. Мы не собираем и не храним персональные данные.</p>
-        <h2>Что происходит при просмотре</h2>
-        <ul>
-          <li><strong>Хостинг.</strong> Сайт размещён на GitHub Pages. GitHub может записывать IP-адрес посетителей в технические журналы для безопасности, см. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">политику GitHub</a>.</li>
-          <li><strong>Прогноз погоды.</strong> Блоки «Погода сейчас» запрашивают прогноз прямо из вашего браузера у <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a>, поэтому им виден ваш IP-адрес. Мы передаём только координаты места, которое вы открыли.</li>
-          <li><strong>Хранилище браузера.</strong> Чтобы не загружать прогноз повторно, браузер хранит его до 10 минут в sessionStorage. Эти данные остаются на вашем устройстве и удаляются при закрытии вкладки.</li>
-          <li><strong>Шрифты</strong> загружаются с нашего сайта, а не со сторонних серверов.</li>
-        </ul>
-        <h2>Ссылки на другие сайты</h2>
-        <p>Ссылки на метеослужбу Кипра и другие источники ведут на сайты со своими правилами конфиденциальности.</p>
-        <h2>Связаться с нами</h2>
-        <p>Вопросы и замечания: <a href={ISSUES} rel="noopener">github.com/justc3po/cyprus/issues</a>.</p>
-      </>
-    ) : (
-      <>
-        <p><strong>Effective 29 November 2026.</strong></p>
-        <h2>What we don't collect</h2>
-        <p>The site has no cookies, analytics, ads, forms or accounts. We don't collect or store personal data.</p>
-        <h2>What happens when you browse</h2>
-        <ul>
-          <li><strong>Hosting.</strong> The site runs on GitHub Pages. GitHub may log visitors' IP addresses for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</li>
-          <li><strong>Weather forecast.</strong> The "Now" cards request the forecast from <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> directly from your browser, so Open-Meteo sees your IP address. We send only the coordinates of the place you opened.</li>
-          <li><strong>Browser storage.</strong> To avoid loading the forecast twice, your browser keeps it for up to 10 minutes in sessionStorage. It stays on your device and is cleared when you close the tab.</li>
-          <li><strong>Fonts</strong> load from our own site, not from third-party servers.</li>
-        </ul>
-        <h2>Links to other sites</h2>
-        <p>Links to the Cyprus Department of Meteorology and other sources lead to sites with their own privacy rules.</p>
-        <h2>Contact</h2>
-        <p>Questions and corrections: <a href={ISSUES} rel="noopener">github.com/justc3po/cyprus/issues</a>.</p>
-      </>
-    )}
-  </article>
+<Base lang={lang} title={`${d.title} · ${t.site}`} description={d.desc} path={urlPrivacy(lang)} alt={alts(urlPrivacy)} robots="noindex, follow">
+  <PageHead lang={lang} title={d.title} crumbs={[{ href: urlPrivacy(lang), label: d.title }]} noMonths />
+  <article class="card pad prose" set:html={d.body("https://github.com/justc3po/cyprus/issues")} />
 </Base>

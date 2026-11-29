@@ -1,0 +1,7 @@
+---
+import BestView from "../../../views/BestView.astro";
+import { otherLangs } from "../_langs";
+import type { Lang } from "../../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<BestView lang={Astro.params.lang as Lang} />

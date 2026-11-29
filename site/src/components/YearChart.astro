@@ -17,7 +17,7 @@ const ry = (v: number) => rb - (v / rmax) * 36;
 const ticks: number[] = []; for (let v = lo; v <= hi; v += 5) ticks.push(v);
 const pts = (a: number[]) => a.map((v, m) => `${xs(m).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
 const hasSea = sea.every((v) => v != null);
-const lg = lang === "ru" ? ["день", "ночь", "море", "дни с дождём"] : ["day", "night", "sea", "rain days"];
+const lg = t.placePage.chartLegend;
 ---
 <svg viewBox={`0 0 ${W} 232`} role="img" aria-label={`${t.byMonth}: ${nm(p, lang)}`} class="year">
   {ticks.map((v) => (<>

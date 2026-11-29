@@ -1,6 +1,6 @@
 ---
 import {
-  MAP, PLACES, SEA_POINTS, LABELLED, T, SCALES, val, nm, fmt, colorFor, legendGradient, urlPlace, urlMonth, prefix,
+  MAP, PLACES, SEA_POINTS, LABELLED, T, SCALES, val, nm, fmt, allNames, seaName, colorFor, legendGradient, urlPlace, urlMonth, prefix,
   type Lang, type Metric, type Place,
 } from "../lib/climate";
 
@@ -12,7 +12,8 @@ const r = (k: number) => (k === 3 ? 7 : k === 2 ? 5 : 3.4);
 const metrics = Object.keys(t.metrics) as Metric[];
 const isSea = metric === "sea";
 ---
-<div class="card mapcard" data-map data-lang={lang} data-month={month} data-metric={metric} data-src={`${prefix("en")}/weather/data.json`}>
+<div class="card mapcard" data-map data-month={month} data-metric={metric} data-src={`${prefix("en")}/weather/data.json`}
+  data-units={JSON.stringify(t.units)} data-dec={fmt(1.5, lang, 1).charAt(1)} data-monthword={t.monthWord}>
   <div class="maptop">
     <form class="search" role="search" data-search>
       <label class="sr" for={`q-${month}`}>{t.search}</label>
@@ -20,8 +21,8 @@ const isSea = metric === "sea";
         placeholder={t.search} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`sg-${month}`} />
       <ul class="sugg" id={`sg-${month}`} role="listbox" hidden></ul>
       <template data-names>
-        {t.monthName.map((n, m) => <option value={n} data-alt={T[lang === "ru" ? "en" : "ru"].monthName[m]} data-href={urlMonth(lang, m)} data-month />)}
-        {[...PLACES].sort((a, b) => b.kind - a.kind).map((p) => <option value={nm(p, lang)} data-alt={`${p.en}|${p.ru}|${p.el ?? ""}|${p.tr ?? ""}`} data-href={urlPlace(lang, p)} />)}
+        {t.monthName.map((n, m) => <option value={n} data-alt={T.en.monthName[m]} data-href={urlMonth(lang, m)} data-month />)}
+        {[...PLACES].sort((a, b) => b.kind - a.kind).map((p) => <option value={nm(p, lang)} data-alt={allNames(p).join("|")} data-href={urlPlace(lang, p)} />)}
       </template>
       <noscript><a href="#all">{t.allPlaces}</a></noscript>
     </form>
@@ -29,7 +30,7 @@ const isSea = metric === "sea";
       {metrics.map((k) => <button type="button" data-k={k} aria-pressed={k === metric ? "true" : "false"}>{t.metrics[k]}</button>)}
     </div>
   </div>
-  <svg viewBox={`0 0 ${MAP.W} ${MAP.H}`} role="img" aria-label={t.mapLabel(t.monthIn[month])} class="island">
+  <svg viewBox={`0 0 ${MAP.W} ${MAP.H}`} role="img" aria-label={t.mapLabel(month)} class="island">
     <rect x="0" y="0" width={MAP.W} height={MAP.H} fill="var(--sea)" />
     <path d={MAP.d} fill="var(--land)" stroke="var(--coast)" stroke-width="2.2" stroke-linejoin="round" />
     <path d={MAP.d} fill="var(--land)" />
@@ -49,7 +50,7 @@ const isSea = metric === "sea";
       {SEA_POINTS.map((s) => (
         <g>
           <circle cx={s.x} cy={s.y} r="9" fill={colorFor("sea", s.m[month])} stroke="var(--surface)" stroke-width="1.5" data-s={s.k}>
-            <title>{`${lang === "ru" ? s.ru : s.en} · ${fmt(s.m[month], lang)} °C`}</title>
+            <title>{`${seaName(s, lang)} · ${fmt(s.m[month], lang)} °C`}</title>
           </circle>
           <text x={s.x} y={s.y - 14} text-anchor="middle" class="sealbl" data-s={s.k}>{fmt(s.m[month], lang)}°</text>
         </g>
@@ -93,7 +94,7 @@ const isSea = metric === "sea";
   .island :global(.sealbl) { font: 600 15px var(--font-mono); fill: var(--ink); paint-order: stroke; stroke: var(--sea); stroke-width: 4px; pointer-events: none }
   .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 4px 14px 12px; color: var(--muted); font: 12px var(--font-mono) }
   .legend .bar { flex: 1 1 120px; height: 8px; border-radius: 4px; max-width: 320px }
-  .legend .count { margin-left: auto; font-family: var(--font-body) }
+  .legend .count { margin-inline-start: auto; font-family: var(--font-body) }
   .tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font: 12px var(--font-body); padding: 6px 8px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -130%) }
   @media (max-width: 600px) { .island :global(.lbl), .island :global(.sealbl) { font-size: 26px; stroke-width: 6px } }
   @media (prefers-reduced-motion: no-preference) { .island :global(.dot) { transition: fill .25s } }
@@ -103,10 +104,6 @@ const isSea = metric === "sea";
   type Scale = { min: number; max: number; stops: [number, string][] };
   type Data = { p: (number | null)[][][]; s: Record<string, (number | null)[]>; k: string[]; scales: Record<string, Scale> };
   const IDX: Record<string, number> = { tx: 0, tn: 1, rd: 2, pr: 3, rh: 4 };
-  const UNITS: Record<string, Record<string, string>> = {
-    en: { tx: "°C", tn: "°C", sea: "°C", rd: "days", pr: "mm", rh: "%" },
-    ru: { tx: "°C", tn: "°C", sea: "°C", rd: "дн.", pr: "мм", rh: "%" },
-  };
   let cache: Promise<Data> | null = null;
   const load = (src: string) => (cache ??= fetch(src).then((r) => r.json()));
   function color(sc: Scale, v: number | null) {
@@ -122,8 +119,9 @@ const isSea = metric === "sea";
     return s[s.length - 1][1];
   }
   for (const root of document.querySelectorAll<HTMLElement>("[data-map]")) {
-    const lang = root.dataset.lang!, month = +root.dataset.month!, src = root.dataset.src!;
-    const fmt = (v: number | null, d = 0) => (v == null ? "—" : lang === "ru" ? v.toFixed(d).replace(".", ",") : v.toFixed(d));
+    const month = +root.dataset.month!, src = root.dataset.src!;
+    const units: Record<string, string> = JSON.parse(root.dataset.units!), dec = root.dataset.dec ?? ".";
+    const fmt = (v: number | null, d = 0) => (v == null ? "—" : v.toFixed(d).replace(".", dec).replace("-", "−"));
     root.querySelectorAll<HTMLButtonElement>("[data-k]").forEach((b) => b.addEventListener("click", async () => {
       const k = b.dataset.k!, d = await load(src), sea = k === "sea";
       root.querySelectorAll("[data-k]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
@@ -132,14 +130,14 @@ const isSea = metric === "sea";
         c.setAttribute("fill", sea ? "var(--coast)" : color(d.scales[k], v));
         c.classList.toggle("faded", sea);
         const tt = c.querySelector("title")!;
-        tt.textContent = tt.textContent!.replace(/ · .*$/, ` · ${fmt(v, k === "rd" ? 1 : 0)} ${UNITS[lang][k]}`);
+        tt.textContent = tt.textContent!.replace(/ · .*$/, ` · ${fmt(v, k === "rd" ? 1 : 0)} ${units[k]}`);
       });
       (root.querySelector("[data-sea]") as SVGGElement).toggleAttribute("hidden", !sea);
       (root.querySelector("[data-labels]") as SVGGElement).toggleAttribute("hidden", sea);
       const sc = d.scales[k];
       root.querySelector("[data-lmin]")!.textContent = String(sc.min);
       root.querySelector("[data-lmax]")!.textContent = String(sc.max);
-      root.querySelector("[data-lunit]")!.textContent = UNITS[lang][k];
+      root.querySelector("[data-lunit]")!.textContent = units[k];
       (root.querySelector("[data-lbar]") as HTMLElement).style.background = "linear-gradient(90deg," +
         sc.stops.map(([v, c]) => `${c} ${Math.max(0, Math.min(100, ((v - sc.min) / (sc.max - sc.min)) * 100)).toFixed(0)}%`).join(",") + ")";
     }));
@@ -162,7 +160,7 @@ const isSea = metric === "sea";
       name: o.value, href: o.dataset.href!, isMonth: o.hasAttribute("data-month"),
       keys: [o.value, ...(o.dataset.alt ?? "").split("|")].filter(Boolean).map(norm),
     }));
-    const monthWord = lang === "ru" ? "месяц" : "month";
+    const monthWord = root.dataset.monthword ?? "";
     let shown: typeof items = [], active = 0;
     const score = (keys: string[], q: string) => {
       let best = 9;
@@ -217,6 +215,5 @@ const isSea = metric === "sea";
       const href = best?.closest("a")?.getAttribute("href");
       if (href) location.href = href;
     });
-    form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
   }
 </script>

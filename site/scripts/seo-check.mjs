@@ -44,6 +44,8 @@ for (const f of html) {
   });
 }
 const byUrl = new Map(pages.map((p) => [p.url, p]));
+// Languages of this build: English at the root plus every /<code>/weather/ home page that exists.
+const LANGS = ["en", ...readdirSync(DIST).filter((d) => /^[a-z]{2}$/.test(d) && existsSync(join(DIST, d, "weather", "index.html")))];
 
 for (const p of pages) {
   const { rel, h } = p;
@@ -61,7 +63,9 @@ for (const p of pages) {
   else if (p.canonical !== p.url) err(rel, `canonical ${p.canonical} ≠ ${p.url}`);
   // hreflang: en, ru, x-default, targets exist and link back
   if (p.index) {
-    for (const l of ["en", "ru", "x-default"]) if (!p.alts[l]) err(rel, `no hreflang ${l}`);
+    for (const l of [...LANGS, "x-default"]) if (!p.alts[l]) err(rel, `no hreflang ${l}`);
+    const own = rel.match(/^([a-z]{2})\//)?.[1] ?? "en";
+    if (!new RegExp(`<html lang="${own}"`).test(h)) err(rel, `<html lang> is not ${own}`);
     for (const [l, u] of Object.entries(p.alts)) {
       const q = byUrl.get(u);
       if (!q) { err(rel, `hreflang ${l} → missing page ${u}`); continue; }
@@ -153,7 +157,7 @@ if (smFiles.some((f) => /<lastmod>/.test(readFileSync(f, "utf8")))) warn("sitema
 for (const f of ["robots.txt", "llms.txt", "favicon.svg", "apple-touch-icon.png", "sitemap-index.xml"]) if (!existsSync(join(DIST, f))) err(f, "missing");
 
 const idx = pages.filter((p) => p.index).length;
-console.log(`SEO check: ${pages.length} pages (${idx} indexable), ${sm.size} sitemap URLs, ${errors.length} errors, ${warns.length} warnings`);
+console.log(`SEO check: ${LANGS.length} languages (${LANGS.join(", ")}), ${pages.length} pages (${idx} indexable), ${sm.size} sitemap URLs, ${errors.length} errors, ${warns.length} warnings`);
 for (const w of warns.slice(0, 30)) console.log("  warn  " + w);
 if (warns.length > 30) console.log(`  … ${warns.length - 30} more warnings`);
 for (const e of errors.slice(0, 60)) console.log("  ERROR " + e);

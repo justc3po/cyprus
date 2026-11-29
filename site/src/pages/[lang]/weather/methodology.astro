@@ -1,0 +1,7 @@
+---
+import MethodView from "../../../views/MethodView.astro";
+import { otherLangs } from "../_langs";
+import type { Lang } from "../../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<MethodView lang={Astro.params.lang as Lang} />

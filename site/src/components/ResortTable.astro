@@ -10,7 +10,7 @@ const t = T[lang];
   {note && <p>{note}</p>}
   <div class="tscroll">
     <table>
-      <caption class="sr-only">{lang === "ru" ? `${title}: температура днём и ночью, море, дожди и жаркие дни` : `${title}: day and night temperature, sea, rain and hot days`}</caption>
+      <caption class="sr-only">{t.monthPage.tableCap(title)}</caption>
       <thead><tr>{t.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
       <tbody>
         {places.map((p) => {

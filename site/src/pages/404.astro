@@ -1,20 +1,23 @@
 ---
 // Not found: GitHub Pages serves this with status 404 for any missing URL under the site. noindex, outside the sitemap.
+// One page for all languages: a line and a home link in each.
 import Base from "../layouts/Base.astro";
-import { BASE, KEY_PLACES, nm, urlHome, urlPlace } from "../lib/climate";
+import { BASE, T, KEY_PLACES, nm, urlHome, urlPlace } from "../lib/climate";
+import { LANGS } from "../i18n";
 ---
 <Base lang="en" title="Page not found · Cyprus weather" description="This page does not exist. Find a town or village, or open Cyprus weather by month." path={`${BASE}/404/`} robots="noindex, follow">
   <section class="card pad nf">
     <div class="eyebrow">404</div>
     <h1>Page not found</h1>
-    <p lang="ru">Такой страницы нет. <a href={urlHome("ru")}>Погода на Кипре по месяцам →</a></p>
-    <p>This page does not exist. <a href={urlHome("en")}>Cyprus weather by month →</a></p>
+    <ul class="nfl">
+      {LANGS.map((l) => <li lang={l.code} dir={l.dir}>{T[l.code].notFound.text} <a href={urlHome(l.code)}>{T[l.code].homeTitle}</a></li>)}
+    </ul>
     <ul class="chips">{KEY_PLACES.slice(0, 12).map((p) => <li><a class="chip" href={urlPlace("en", p)}>{nm(p, "en")}</a></li>)}</ul>
   </section>
 </Base>
 <style>
   .nf { display: flex; flex-direction: column; gap: 10px; max-width: 720px }
-  .nf p { margin: 0 }
   .nf ul { list-style: none; margin: 6px 0 0; padding: 0 }
+  .nfl li { padding: 3px 0 }
   .nf .chip { text-decoration: none; display: inline-block }
 </style>

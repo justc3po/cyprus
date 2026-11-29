@@ -5,21 +5,24 @@ import "@fontsource-variable/archivo/standard.css";
 import "@fontsource-variable/inter/index.css";
 import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource-variable/heebo/index.css";
 import "../styles/global.css";
 // The same files the @font-face rules point at (Vite gives them one hashed URL), preloaded so headings and numbers
 // render in the right font on first paint (LCP; Praslin moved off Google Fonts for the same reason).
 import archivoLatin from "@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2?url";
 import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
 import interCyr from "@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url";
-import { BASE, type Lang } from "../lib/climate";
-import { SITE_NAME } from "../lib/seo";
+import interGreek from "@fontsource-variable/inter/files/inter-greek-wght-normal.woff2?url";
+import heebo from "@fontsource-variable/heebo/files/heebo-hebrew-wght-normal.woff2?url";
+import { BASE, T, type Lang } from "../lib/climate";
+import { LANGS, LI } from "../i18n";
 import SiteHeader from "../components/SiteHeader.astro";
 import Footer from "../components/Footer.astro";
 
 interface Props {
   title: string; description: string; lang: Lang; path: string;
-  /** Same page in each language. Leave out for pages that exist in one form only (404). */
-  alt?: { en: string; ru: string };
+  /** Same page in each language (`alts(...)`). Leave out for pages that exist in one form only (404). */
+  alt?: Partial<Record<Lang, string>>;
   robots?: string;
   /** Social preview card (path under the site, 1200×630). */
   og?: string;
@@ -30,30 +33,33 @@ const abs = (p: string) => new URL(p, Astro.site).href;
 const env = import.meta.env;
 // "</" inside JSON-LD would close the script tag early.
 const ld = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
+const info = LI[lang];
+// Body-text font file the page needs first: Latin for most languages, its own script for Russian, Greek and Hebrew.
+const bodyFont = { ru: interCyr, el: interGreek, he: heebo }[lang as string] ?? interLatin;
+const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === "en" ? "" : `/${l.code}`}/weather/`]));
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} dir={info.dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <link rel="preload" href={archivoLatin} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={lang === "ru" ? interCyr : interLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     <link rel="canonical" href={abs(path)} />
     {alt && <>
-      <link rel="alternate" hreflang="en" href={abs(alt.en)} />
-      <link rel="alternate" hreflang="ru" href={abs(alt.ru)} />
-      <link rel="alternate" hreflang="x-default" href={abs(alt.en)} />
+      {LANGS.filter((l) => alt[l.code]).map((l) => <link rel="alternate" hreflang={l.code} href={abs(alt[l.code]!)} />)}
+      {alt.en && <link rel="alternate" hreflang="x-default" href={abs(alt.en)} />}
     </>}
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={SITE_NAME[lang]} />
+    <meta property="og:site_name" content={T[lang].site} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={abs(path)} />
-    <meta property="og:locale" content={lang === "ru" ? "ru_RU" : "en_GB"} />
-    {alt && <meta property="og:locale:alternate" content={lang === "ru" ? "en_GB" : "ru_RU"} />}
+    <meta property="og:locale" content={info.og} />
+    {alt && LANGS.filter((l) => l.code !== lang && alt[l.code]).map((l) => <meta property="og:locale:alternate" content={l.og} />)}
     <meta property="og:image" content={abs(og)} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -73,8 +79,8 @@ const ld = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
     <slot name="head" />
   </head>
   <body>
-    <a class="skip" href="#main">{lang === "ru" ? "К содержанию" : "Skip to content"}</a>
-    <SiteHeader lang={lang} alt={alt ?? { en: `${BASE}/weather/`, ru: `${BASE}/ru/weather/` }} />
+    <a class="skip" href="#main">{T[lang].ui.skip}</a>
+    <SiteHeader lang={lang} alt={alt ?? homes} />
     <main id="main" class="wrap" tabindex="-1">
       <slot />
     </main>

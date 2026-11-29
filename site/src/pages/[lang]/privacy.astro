@@ -1,0 +1,7 @@
+---
+import PrivacyView from "../../views/PrivacyView.astro";
+import { otherLangs } from "./_langs";
+import type { Lang } from "../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<PrivacyView lang={Astro.params.lang as Lang} />

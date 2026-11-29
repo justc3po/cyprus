@@ -1,11 +1,14 @@
 ---
 // Site root. GitHub Pages cannot redirect on the server, so this is a real page (TZ-18 in the Praslin audit): it carries
 // title, description, canonical to the English home and the Search Console / Yandex verification tags (they check the
-// property's root URL), then sends people on — Russian-speaking browsers to /ru/weather/, everyone else to /weather/.
-import { BASE, urlHome } from "../lib/climate";
+// property's root URL), then sends people on to the home page in the first of their browser languages the site has.
+import { BASE, T, PLACES, urlHome } from "../lib/climate";
+import { LANGS } from "../i18n";
 const abs = (p: string) => new URL(p, Astro.site).href;
 const env = import.meta.env;
-const en = urlHome("en"), ru = urlHome("ru");
+const homes = Object.fromEntries(LANGS.map((l) => [l.code, urlHome(l.code)]));
+// Browser language → site language: Belarusian, Ukrainian and Kazakh browsers get Russian; Hebrew is also "iw".
+const alias: Record<string, string> = { be: "ru", uk: "ru", kk: "ru", iw: "he" };
 ---
 <!doctype html>
 <html lang="en">
@@ -13,24 +16,29 @@ const en = urlHome("en"), ru = urlHome("ru");
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cyprus weather now and by month</title>
-    <meta name="description" content="Cyprus weather now and month by month for 504 towns and villages: day and night temperature, sea temperature and rain. English and Russian." />
-    <link rel="canonical" href={abs(en)} />
-    <link rel="alternate" hreflang="en" href={abs(en)} />
-    <link rel="alternate" hreflang="ru" href={abs(ru)} />
-    <link rel="alternate" hreflang="x-default" href={abs(en)} />
+    <meta name="description" content={`Cyprus weather now and month by month for ${PLACES.length} towns and villages: day and night temperature, sea temperature and rain. In ${LANGS.length} languages.`} />
+    <link rel="canonical" href={abs(homes.en)} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l.code} href={abs(homes[l.code])} />)}
+    <link rel="alternate" hreflang="x-default" href={abs(homes.en)} />
     <link rel="icon" href={`${BASE}/favicon.svg`} type="image/svg+xml" />
     {env.PUBLIC_GSC_VERIFICATION && <meta name="google-site-verification" content={env.PUBLIC_GSC_VERIFICATION} />}
     {env.PUBLIC_YANDEX_VERIFICATION && <meta name="yandex-verification" content={env.PUBLIC_YANDEX_VERIFICATION} />}
-    <script is:inline define:vars={{ en, ru }}>
-      // Accept-Language stand-in: the browser's preferred languages decide the target.
-      var langs = (navigator.languages || [navigator.language || ""]).join(",").toLowerCase();
-      location.replace(/(^|,)(ru|be|uk|kk)\b/.test(langs) ? ru : en);
+    <script is:inline define:vars={{ homes, alias }}>
+      // Accept-Language stand-in: the first of the browser's preferred languages that the site has.
+      var prefs = navigator.languages || [navigator.language || ""], go = homes.en;
+      for (var i = 0; i < prefs.length; i++) {
+        var c = (prefs[i] || "").toLowerCase().split("-")[0];
+        c = alias[c] || c;
+        if (homes[c]) { go = homes[c]; break; }
+      }
+      location.replace(go);
     </script>
-    <noscript><meta http-equiv="refresh" content={`0; url=${en}`} /></noscript>
+    <noscript><meta http-equiv="refresh" content={`0; url=${homes.en}`} /></noscript>
   </head>
   <body style="font-family: system-ui, sans-serif; padding: 24px">
     <h1>Cyprus weather</h1>
-    <p><a href={en}>Cyprus weather by month →</a></p>
-    <p lang="ru"><a href={ru}>Погода на Кипре по месяцам →</a></p>
+    <ul>
+      {LANGS.map((l) => <li lang={l.code} dir={l.dir}><a href={homes[l.code]}>{T[l.code].homeTitle}</a></li>)}
+    </ul>
   </body>
 </html>

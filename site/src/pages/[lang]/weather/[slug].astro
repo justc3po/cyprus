@@ -1,0 +1,17 @@
+---
+import MonthView from "../../../views/MonthView.astro";
+import PlaceView from "../../../views/PlaceView.astro";
+import { PLACES, MONTH_SLUGS, type Place } from "../../../lib/climate";
+import { otherLangs } from "../_langs";
+import type { Lang } from "../../../i18n";
+
+export function getStaticPaths() {
+  return otherLangs().flatMap(({ params: { lang } }) => [
+    ...MONTH_SLUGS.map((slug, month) => ({ params: { lang, slug }, props: { month } })),
+    ...PLACES.map((place) => ({ params: { lang, slug: place.slug }, props: { place } })),
+  ]);
+}
+const lang = Astro.params.lang as Lang;
+const { month, place } = Astro.props as { month?: number; place?: Place };
+---
+{place ? <PlaceView lang={lang} place={place} /> : <MonthView lang={lang} month={month!} />}

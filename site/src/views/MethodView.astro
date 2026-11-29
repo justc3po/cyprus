@@ -2,72 +2,18 @@
 // "How the data is made": sources, calibration, accuracy and limits. Indexable — it is the page that backs every number on the site.
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
-import { PERIOD, SEA_PERIOD, PLACES, SEA_POINTS, urlHome, type Lang } from "../lib/climate";
-import { breadcrumbLd, SITE_NAME } from "../lib/seo";
+import { T, PERIOD, SEA_PERIOD, PLACES, SEA_POINTS, urlHome, type Lang } from "../lib/climate";
+import { breadcrumbLd } from "../lib/seo";
 import { urlMethod } from "../lib/pages";
+import { alts } from "../i18n";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const R = lang === "ru";
-const title = R ? "Откуда наши данные о погоде на Кипре" : "How our Cyprus weather data is made";
-const desc = R
-  ? `Источники и методика: реанализ ECMWF за ${PERIOD} годы, калибровка по 8 станциям метеослужбы Кипра, температура моря Open-Meteo Marine. Точность и ограничения.`
-  : `Sources and method: ECMWF reanalysis for ${PERIOD}, calibrated to 8 Cyprus Met Service stations; sea temperature from Open-Meteo Marine. Accuracy and limits.`;
-const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: R ? "Методика" : "Methodology", path: urlMethod(lang) }];
+const t = T[lang], d = t.method;
+const desc = d.desc(PERIOD);
+const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: d.crumb, path: urlMethod(lang) }];
 ---
-<Base lang={lang} title={R ? "Откуда данные о погоде на Кипре: источники и точность" : "How our Cyprus weather data is made: sources, accuracy"} description={desc} path={urlMethod(lang)} alt={{ en: urlMethod("en"), ru: urlMethod("ru") }} jsonld={[breadcrumbLd(Astro.site, crumbs)]}>
-  <PageHead lang={lang} title={title} lead={desc} crumbs={[{ href: urlMethod(lang), label: R ? "Методика" : "Methodology" }]} noMonths />
-  <article class="card pad prose">
-    {R ? (
-      <>
-        <h2>Обычная погода по месяцам</h2>
-        <p>Для каждого из {PLACES.length} городов и деревень мы считаем обычную («климатическую») погоду каждого месяца: температуру днём и ночью, число дней с дождём, сумму осадков, влажность и число очень жарких дней.</p>
-        <ul>
-          <li><strong>Исходные данные.</strong> Ежедневные значения за {PERIOD} годы из реанализа и архива прогнозов ECMWF через Open-Meteo, на сетке 0,2° (около 20 км).</li>
-          <li><strong>Поправка на высоту.</strong> Температура переносится на высоту каждого места: −0,65 °C на каждые 100 м. Поэтому Троодос и деревни в горах заметно холоднее побережья.</li>
-          <li><strong>Калибровка по станциям.</strong> Ночная температура, осадки и дни с дождём подогнаны к многолетним нормам 8 станций метеослужбы Кипра: Пафос, Полис, Лимасол, Ларнака, Паралимни, Аталасса, Саиттас, Продромос. Дневная температура поправлена только рядом со станциями, в пределах около 15 км.</li>
-        </ul>
-        <h2>Насколько это точно</h2>
-        <p>Мы проверяли метод на станциях, которые не участвовали в калибровке. Ошибка ночной температуры уменьшилась с 1,9 до 0,9 °C, ошибка суммы осадков — с 29 до 15%. Дневная температура без поправки отличается от станций в среднем на 1,1 °C, в горных долинах вроде Саиттаса — до 2,5 °C.</p>
-        <h2>Температура моря</h2>
-        <p>Обычная температура моря по месяцам — из Open-Meteo Marine (модель Météo-France, сетка около 8 км) за {SEA_PERIOD} годы, в {SEA_POINTS.length} точках вдоль побережья. Каждое место привязано к ближайшей точке. У самого берега, на мелководье, вода летом бывает теплее, а после штормов холоднее на 1–2 °C.</p>
-        <h2>Погода сейчас и прогноз</h2>
-        <p>Блок «Погода сейчас» загружается в браузере из Open-Meteo: текущая погода, прогноз на 24 часа и на 7 дней по модели ECMWF и национальным метеослужбам, с поправкой на высоту места. Под ним — ссылки на официальные прогнозы метеослужбы Кипра.</p>
-        <h2>Ограничения</h2>
-        <p>Это обычные значения для месяца, а не прогноз на конкретные даты. Короткий период (с 2021 года) лучше отражает нынешний, более тёплый климат, но отдельный необычный год заметнее влияет на среднее. Для решений, связанных с безопасностью, пользуйтесь официальными прогнозами и предупреждениями метеослужбы Кипра.</p>
-        <h2>Источники</h2>
-        <ul>
-          <li><a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> — данные ECMWF и морская модель, лицензия CC BY 4.0.</li>
-          <li><a href="https://www.moa.gov.cy/moa/dm/dm.nsf/home_en/home_en?OpenForm" rel="noopener">Метеослужба Кипра</a> — многолетние нормы станций и официальные прогнозы.</li>
-          <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> — список и координаты городов и деревень.</li>
-          <li><a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> — контур острова.</li>
-        </ul>
-      </>
-    ) : (
-      <>
-        <h2>Typical weather by month</h2>
-        <p>For each of {PLACES.length} towns and villages we compute the typical ("climate") weather of every month: day and night temperature, rain days, rainfall, humidity and the number of very hot days.</p>
-        <ul>
-          <li><strong>Input data.</strong> Daily values for {PERIOD} from the ECMWF reanalysis and forecast archive via Open-Meteo, on a 0.2° grid (about 20 km).</li>
-          <li><strong>Height correction.</strong> Temperature is moved to each place's own height at −0.65 °C per 100 m, which is why Troodos and the mountain villages are much cooler than the coast.</li>
-          <li><strong>Station calibration.</strong> Night temperature, rainfall and rain days are fitted to the long-term normals of 8 Cyprus Meteorological Service stations: Paphos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas and Prodromos. Day temperature is adjusted only near the stations, within about 15 km.</li>
-        </ul>
-        <h2>How accurate it is</h2>
-        <p>We tested the method on stations left out of the calibration. The night temperature error fell from 1.9 to 0.9 °C and the rainfall error from 29% to 15%. Day temperature without adjustment is off by 1.1 °C on average, and by up to 2.5 °C in mountain valleys such as Saittas.</p>
-        <h2>Sea temperature</h2>
-        <p>Typical sea temperature by month comes from Open-Meteo Marine (Météo-France model, about 8 km grid) for {SEA_PERIOD}, at {SEA_POINTS.length} points along the coast. Each place uses its nearest point. Right at the shore, in shallow water, the sea can be 1–2 °C warmer in summer and cooler after storms.</p>
-        <h2>Weather now and the forecast</h2>
-        <p>The "Now" card loads in your browser from Open-Meteo: current conditions and the next 24 hours and 7 days from ECMWF and national weather service models, adjusted to the place's height. Below it are links to the official forecasts of the Cyprus Department of Meteorology.</p>
-        <h2>Limits</h2>
-        <p>These are typical values for a month, not a forecast for specific dates. The short period (from 2021) reflects today's warmer climate better, but a single unusual year weighs more in the average. For anything safety-related, use the official forecasts and warnings of the Cyprus Department of Meteorology.</p>
-        <h2>Sources</h2>
-        <ul>
-          <li><a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>: ECMWF data and the marine model, CC BY 4.0.</li>
-          <li><a href="https://www.moa.gov.cy/moa/dm/dm.nsf/home_en/home_en?OpenForm" rel="noopener">Cyprus Department of Meteorology</a>: station normals and official forecasts.</li>
-          <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>: the list and coordinates of towns and villages.</li>
-          <li><a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>: the island outline.</li>
-        </ul>
-      </>
-    )}
-  </article>
+<Base lang={lang} title={d.seoTitle} description={desc} path={urlMethod(lang)} alt={alts(urlMethod)} jsonld={[breadcrumbLd(Astro.site, crumbs)]}>
+  <PageHead lang={lang} title={d.title} lead={desc} crumbs={[{ href: urlMethod(lang), label: d.crumb }]} noMonths />
+  <article class="card pad prose" set:html={d.body({ n: PLACES.length, period: PERIOD, seaPeriod: SEA_PERIOD, points: SEA_POINTS.length })} />
 </Base>

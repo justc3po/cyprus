@@ -5,12 +5,12 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 ---
 <footer>
-  <nav class="flinks" aria-label={lang === "ru" ? "О сайте" : "About the site"}>
+  <nav class="flinks" aria-label={T[lang].ui.about}>
     <a href={urlHome(lang)}>{T[lang].homeTitle}</a>
-    <a href={urlBest(lang)}>{lang === "ru" ? "Когда ехать на Кипр" : "Best time to visit"}</a>
-    <a href={urlSea(lang)}>{lang === "ru" ? "Температура моря" : "Sea temperature"}</a>
-    <a href={urlMethod(lang)}>{lang === "ru" ? "Откуда данные" : "How the data is made"}</a>
-    <a href={urlPrivacy(lang)}>{lang === "ru" ? "Конфиденциальность" : "Privacy"}</a>
+    <a href={urlBest(lang)}>{T[lang].ui.links.best}</a>
+    <a href={urlSea(lang)}>{T[lang].ui.links.sea}</a>
+    <a href={urlMethod(lang)}>{T[lang].ui.links.method}</a>
+    <a href={urlPrivacy(lang)}>{T[lang].ui.links.privacy}</a>
   </nav>
   <p>{T[lang].source(PERIOD, SEA_PERIOD)}
     {" "}<a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> ·

@@ -4,9 +4,10 @@ import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
 import NowStrip from "../components/NowStrip.astro";
 import Faq from "../components/Faq.astro";
-import { homeFaq, faqLd, websiteLd, SITE_NAME, when, islandVerdicts } from "../lib/seo";
+import { homeFaq, faqLd, websiteLd, when, islandVerdicts } from "../lib/seo";
+import { LI, alts } from "../i18n";
 import { urlSea, urlBest, urlMethod } from "../lib/pages";
-import { T, PLACES, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
+import { T, PLACES, BASE, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -18,20 +19,12 @@ const faq = homeFaq(lang);
 const iv = islandVerdicts(), F = (v: number | null, d = 0) => fmt(v, lang, d);
 const jul = islandMonth(6), jan = islandMonth(0);
 const dry = iv.filter((x) => (x.i.rd ?? 9) < 1).map((x) => x.m), swimM = iv.filter((x) => (x.i.sea ?? 0) >= 22).map((x) => x.m);
-const brief = lang === "ru" ? [
-  `У Кипра один из самых тёплых климатов Средиземноморья: долгое сухое лето и мягкая, более дождливая зима. На побережье в июле днём около ${F(jul.tx)} °C, в январе — ${F(jan.tx)} °C. Дожди почти не идут ${when(lang, dry)}, а море теплее 22 °C ${when(lang, swimM)}.`,
-  `Погода сильно зависит от места. В Никосии, в глубине острова, летом на несколько градусов жарче, чем на побережье: в июле днём ${F(jul.nicosia)} °C. В горах Троодос (до 1952 м) прохладнее: в июле ${F(jul.mountains)} °C, а зимой выпадает снег. Поэтому у каждого из ${PLACES.length} городов и деревень на этом сайте — своя страница с погодой сейчас, прогнозом и обычной погодой по месяцам, с поправкой на высоту и расстояние до моря.`,
-] : [
-  `Cyprus has one of the warmest climates in the Mediterranean, with long dry summers and mild, wetter winters. The coast is about ${F(jul.tx)} °C by day in July and ${F(jan.tx)} °C in January. It hardly rains ${when(lang, dry)}, and the sea is above 22 °C ${when(lang, swimM)}.`,
-  `The weather depends a lot on where you are. Nicosia, inland, is several degrees hotter than the coast in summer, at ${F(jul.nicosia)} °C in July. The Troodos mountains (up to 1,952 m) are cooler at ${F(jul.mountains)} °C in July and get snow in winter. That is why each of the ${PLACES.length} towns and villages here has its own page with the weather now, a forecast and the usual weather month by month, adjusted for height and distance from the sea.`,
-];
-const seoTitle = lang === "ru" ? "Погода на Кипре сейчас и по месяцам, температура моря" : "Cyprus weather now and by month, sea temperature";
-const seoDesc = lang === "ru"
-  ? "Погода на Кипре сейчас и по месяцам: температура днём и ночью, температура моря и дожди в 504 городах и деревнях, лучшие месяцы для пляжа и походов."
-  : "Cyprus weather now and month by month: day and night temperature, sea temperature and rain for 504 towns and villages, and the best months for the beach.";
+const h = t.homePage;
+const brief = h.brief({ julTx: F(jul.tx), janTx: F(jan.tx), dry: when(lang, dry), swim: when(lang, swimM), julNic: F(jul.nicosia), julMt: F(jul.mountains), n: PLACES.length });
+const fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
-<Base lang={lang} title={seoTitle} description={seoDesc} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }} jsonld={[websiteLd(Astro.site, lang), faqLd(faq)]}>
+<Base lang={lang} title={h.seoTitle} description={h.seoDesc(PLACES.length)} path={urlHome(lang)} alt={alts(urlHome)} og={`${BASE}/og/${lang}/home.png`} jsonld={[websiteLd(Astro.site, lang), faqLd(faq)]}>
   <PageHead lang={lang} title={t.homeH1} lead={t.homeLead}>
     <NowStrip lang={lang} />
   </PageHead>
@@ -39,23 +32,23 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
     <IslandMap lang={lang} month={month} selected={placeByName("Paphos")} />
     <aside class="card pad side">
       <div class="eyebrow">{t.monthName[month]}</div>
-      <h2><a href={urlMonth(lang, month)}>{t.monthTitle(t.monthIn[month])}</a></h2>
+      <h2><a href={urlMonth(lang, month)}>{t.monthTitle(month)}</a></h2>
       <div class="stats">
         <div class="stat day"><b>{fmt(i.tx, lang)}°</b><span>{t.stat.tx}</span></div>
         <div class="stat"><b>{fmt(i.tn, lang)}°</b><span>{t.stat.tn}</span></div>
         <div class="stat sea"><b>{fmt(i.sea, lang)}°</b><span>{t.stat.sea}</span></div>
         <div class="stat"><b>{fmt(i.rd, lang, 1)}</b><span>{t.stat.rd}</span></div>
-        <div class="stat"><b>{fmt(i.mountains, lang)}°</b><span>Troodos</span></div>
+        <div class="stat"><b>{fmt(i.mountains, lang)}°</b><span>{t.troodos}</span></div>
       </div>
       <p>{islandStory(month, lang)}</p>
     </aside>
   </div>
 
   <section class="card tablecard" aria-labelledby="tb-h">
-    <h2 id="tb-h">{lang === "ru" ? "Погода на Кипре по месяцам: таблица" : "Cyprus weather month by month"}</h2>
+    <h2 id="tb-h">{h.tableH}</h2>
     <div class="tscroll">
       <table>
-        <caption class="sr-only">{lang === "ru" ? "Обычная погода на Кипре по месяцам: температура на побережье днём и ночью, температура моря, Никосия, горы Троодос и дни с дождём" : "Typical Cyprus weather by month: coast day and night temperature, sea temperature, Nicosia, the Troodos mountains and rain days"}</caption>
+        <caption class="sr-only">{h.tableCap}</caption>
         <thead><tr>{t.islandRow.map((c) => <th scope="col">{c}</th>)}</tr></thead>
         <tbody>
           {t.monthName.map((n, m) => {
@@ -80,15 +73,15 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
     </ul>
   </section>
   <section class="card pad prose brief">
-    <h2>{lang === "ru" ? "Климат Кипра коротко" : "Cyprus climate in brief"}</h2>
+    <h2>{h.briefH}</h2>
     {brief.map((x) => <p>{x}</p>)}
     <ul class="guides">
-      <li><a href={urlBest(lang)}>{lang === "ru" ? "Когда лучше ехать на Кипр" : "Best time to visit Cyprus"} →</a></li>
-      <li><a href={urlSea(lang)}>{lang === "ru" ? "Температура моря по месяцам и пляжам" : "Sea temperature by month and beach"} →</a></li>
-      <li><a href={urlMethod(lang)}>{lang === "ru" ? "Откуда наши данные" : "How our data is made"} →</a></li>
+      <li><a href={urlBest(lang)}>{h.guides.best} {fwd}</a></li>
+      <li><a href={urlSea(lang)}>{h.guides.sea} {fwd}</a></li>
+      <li><a href={urlMethod(lang)}>{h.guides.method} {fwd}</a></li>
     </ul>
   </section>
-  <Faq title={lang === "ru" ? "Частые вопросы о погоде на Кипре" : "Cyprus weather: common questions"} items={faq} />
+  <Faq title={h.faqTitle} items={faq} />
 </Base>
 <style>
   .brief { max-width: none } .brief p { max-width: 75ch }

@@ -1,15 +1,16 @@
 ---
 // "Right now" row for the main towns: links to each place page, live numbers filled in the browser with one Open-Meteo request.
 import { placeByName, nm, latOf, lonOf, urlPlace, type Lang, type Place } from "../lib/climate";
-import { W } from "../lib/now";
+import { T } from "../lib/climate";
+import { nowWords } from "../lib/nowWords";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const towns = ["Paphos", "Limassol", "Larnaca", "Ayia Napa", "Nicosia", "Troodos", "Polis", "Kyrenia"].map(placeByName).filter((p): p is Place => !!p);
 const pts = towns.map((p) => ({ lat: +latOf(p).toFixed(3), lon: +lonOf(p).toFixed(3), alt: p.alt }));
 ---
-<section class="card nowstrip" aria-labelledby="ns-h" data-strip={JSON.stringify(pts)}>
-  <div class="nshead"><h2 id="ns-h" class="eyebrow">{lang === "ru" ? "Погода сейчас" : "Weather right now"}</h2><span class="meta" data-upd></span></div>
+<section class="card nowstrip" aria-labelledby="ns-h" data-strip={JSON.stringify(pts)} data-w={JSON.stringify(nowWords(lang))}>
+  <div class="nshead"><h2 id="ns-h" class="eyebrow">{T[lang].now.strip}</h2><span class="meta" data-upd></span></div>
   <ol>
     {towns.map((p) => (
       <li><a href={urlPlace(lang, p)}><span class="nsn">{nm(p, lang)}</span><span class="nsi" data-i></span><b data-t>—</b><small data-r></small></a></li>
@@ -30,10 +31,10 @@ const pts = towns.map((p) => ({ lat: +latOf(p).toFixed(3), lon: +lonOf(p).toFixe
   small { grid-area: r; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; min-height: 1.4em }
 </style>
 <script>
-  import { currentMany, icon, wmoText, t0, hhmm, W, type L } from "../lib/now";
+  import { currentMany, icon, wmoText, t0, hhmm, wordsOf } from "../lib/now";
   const root = document.querySelector<HTMLElement>("[data-strip]");
   if (root) {
-    const l = (document.documentElement.lang === "ru" ? "ru" : "en") as L;
+    const w = wordsOf(root);
     currentMany(JSON.parse(root.dataset.strip!)).then((rows) => {
       const lis = root.querySelectorAll("li");
       rows.forEach((r, i) => {
@@ -42,9 +43,9 @@ const pts = towns.map((p) => ({ lat: +latOf(p).toFixed(3), lon: +lonOf(p).toFixe
         li.querySelector("[data-t]")!.textContent = `${t0(r.current.temperature_2m)}°`;
         li.querySelector("[data-i]")!.innerHTML = icon(r.current.weather_code, !!r.current.is_day, 30);
         li.querySelector("[data-r]")!.textContent = `${t0(r.daily.temperature_2m_max[0])}° / ${t0(r.daily.temperature_2m_min[0])}°`;
-        li.querySelector("a")!.title = wmoText(r.current.weather_code, l);
+        li.querySelector("a")!.title = wmoText(r.current.weather_code, w);
       });
-      if (rows[0]) root.querySelector("[data-upd]")!.textContent = W[l].updated(hhmm(rows[0].current.time));
-    }).catch(() => root.querySelector("[data-upd]")!.textContent = W[l].error);
+      if (rows[0]) root.querySelector("[data-upd]")!.textContent = w.updated.replace("{t}", hhmm(rows[0].current.time));
+    }).catch(() => root.querySelector("[data-upd]")!.textContent = w.error);
   }
 </script>
