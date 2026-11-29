@@ -2,7 +2,6 @@
 // "How the data is made": sources, calibration, accuracy and limits. Indexable — it is the page that backs every number on the site.
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
-import Footer from "../components/Footer.astro";
 import { PERIOD, SEA_PERIOD, PLACES, SEA_POINTS, urlHome, type Lang } from "../lib/climate";
 import { breadcrumbLd, SITE_NAME } from "../lib/seo";
 import { urlMethod } from "../lib/pages";
@@ -16,7 +15,7 @@ const desc = R
   : `Sources and method: ECMWF reanalysis for ${PERIOD}, calibrated to 8 Cyprus Met Service stations; sea temperature from Open-Meteo Marine. Accuracy and limits.`;
 const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: R ? "Методика" : "Methodology", path: urlMethod(lang) }];
 ---
-<Base lang={lang} title={`${title} · ${SITE_NAME[lang]}`} description={desc} path={urlMethod(lang)} alt={{ en: urlMethod("en"), ru: urlMethod("ru") }} jsonld={[breadcrumbLd(Astro.site, crumbs)]}>
+<Base lang={lang} title={R ? "Откуда данные о погоде на Кипре: источники и точность" : "How our Cyprus weather data is made: sources, accuracy"} description={desc} path={urlMethod(lang)} alt={{ en: urlMethod("en"), ru: urlMethod("ru") }} jsonld={[breadcrumbLd(Astro.site, crumbs)]}>
   <PageHead lang={lang} title={title} lead={desc} crumbs={[{ href: urlMethod(lang), label: R ? "Методика" : "Methodology" }]} noMonths />
   <article class="card pad prose">
     {R ? (
@@ -71,5 +70,4 @@ const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: R ? "М�
       </>
     )}
   </article>
-  <Footer lang={lang} />
 </Base>

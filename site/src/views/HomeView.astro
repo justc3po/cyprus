@@ -2,7 +2,6 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
-import Footer from "../components/Footer.astro";
 import NowStrip from "../components/NowStrip.astro";
 import Faq from "../components/Faq.astro";
 import { homeFaq, faqLd, websiteLd, SITE_NAME, when, islandVerdicts } from "../lib/seo";
@@ -29,11 +28,11 @@ const brief = lang === "ru" ? [
 const seoTitle = lang === "ru" ? "Погода на Кипре сейчас и по месяцам, температура моря" : "Cyprus weather now and by month, sea temperature";
 const seoDesc = lang === "ru"
   ? "Погода на Кипре сейчас и по месяцам: температура днём и ночью, температура моря и дожди в 504 городах и деревнях, лучшие месяцы для пляжа и походов."
-  : "Cyprus weather now and month by month: day and night temperature, sea temperature and rain for 504 towns and villages, and the best months for the beach and hiking.";
+  : "Cyprus weather now and month by month: day and night temperature, sea temperature and rain for 504 towns and villages, and the best months for the beach.";
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
 <Base lang={lang} title={seoTitle} description={seoDesc} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }} jsonld={[websiteLd(Astro.site, lang), faqLd(faq)]}>
-  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead}>
+  <PageHead lang={lang} title={t.homeH1} lead={t.homeLead}>
     <NowStrip lang={lang} />
   </PageHead>
   <div class="grid2">
@@ -52,17 +51,18 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
     </aside>
   </div>
 
-  <section class="card tablecard">
-    <h2>{t.byMonth}</h2>
+  <section class="card tablecard" aria-labelledby="tb-h">
+    <h2 id="tb-h">{lang === "ru" ? "Погода на Кипре по месяцам: таблица" : "Cyprus weather month by month"}</h2>
     <div class="tscroll">
       <table>
+        <caption class="sr-only">{lang === "ru" ? "Обычная погода на Кипре по месяцам: температура на побережье днём и ночью, температура моря, Никосия, горы Троодос и дни с дождём" : "Typical Cyprus weather by month: coast day and night temperature, sea temperature, Nicosia, the Troodos mountains and rain days"}</caption>
         <thead><tr>{t.islandRow.map((c) => <th scope="col">{c}</th>)}</tr></thead>
         <tbody>
           {t.monthName.map((n, m) => {
             const x = islandMonth(m);
             return (
               <tr class={m === month ? "cur" : undefined}>
-                <td><a href={urlMonth(lang, m)}><span class="lg">{n}</span><span class="sm">{t.months[m]}</span></a></td>
+                <th scope="row"><a href={urlMonth(lang, m)}><span class="lg">{n}</span><span class="sm">{t.months[m]}</span></a></th>
                 <td>{fmt(x.tx, lang)}</td><td>{fmt(x.tn, lang)}</td><td>{fmt(x.sea, lang)}</td>
                 <td>{fmt(x.nicosia, lang)}</td><td>{fmt(x.mountains, lang)}</td><td>{fmt(x.rd, lang, 1)}</td>
               </tr>
@@ -89,7 +89,6 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
     </ul>
   </section>
   <Faq title={lang === "ru" ? "Частые вопросы о погоде на Кипре" : "Cyprus weather: common questions"} items={faq} />
-  <Footer lang={lang} />
 </Base>
 <style>
   .brief { max-width: none } .brief p { max-width: 75ch }

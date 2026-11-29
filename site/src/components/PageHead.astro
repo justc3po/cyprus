@@ -7,9 +7,11 @@ const t = T[lang];
 ---
 <header class="top">
   <div>
-    <nav class="crumbs" aria-label="Breadcrumbs">
-      <a href={urlHome(lang)}>{t.home} · {t.weather}</a>
-      {crumbs.map((c) => (<><span aria-hidden="true">/</span><a href={c.href}>{c.label}</a></>))}
+    <nav class="crumbs" aria-label={lang === "ru" ? "Навигационная цепочка" : "Breadcrumbs"}>
+      <ol>
+        <li><a href={urlHome(lang)}>{t.home} · {t.weather}</a></li>
+        {crumbs.map((c, i) => <li><a href={c.href} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.label}</a></li>)}
+      </ol>
     </nav>
     {eyebrow && <div class="eyebrow">{eyebrow}</div>}
     <h1>{title}</h1>

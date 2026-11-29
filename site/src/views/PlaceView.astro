@@ -3,7 +3,6 @@ import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import YearChart from "../components/YearChart.astro";
 import Locator from "../components/Locator.astro";
-import Footer from "../components/Footer.astro";
 import NowWidget from "../components/NowWidget.astro";
 import Faq from "../components/Faq.astro";
 import { urlBest } from "../lib/pages";
@@ -27,20 +26,25 @@ const desc = lang === "ru"
   ? `${name}: погода сейчас и на 7 дней, а также по месяцам: днём ${fmt(val(p, warmest, "tx"), lang)} °C в ${t.monthIn[warmest]}, ${fmt(val(p, coolest, "tx"), lang)} °C в ${t.monthIn[coolest]}${seaMax && seaMax > 0 ? `, море до ${fmt(seaMax, lang)} °C` : ""}. Лучшие месяцы для отдыха.`
   : `${name} weather now and for 7 days, plus month by month: ${fmt(val(p, warmest, "tx"), lang)} °C by day in ${t.monthName[warmest]}, ${fmt(val(p, coolest, "tx"), lang)} °C in ${t.monthName[coolest]}${seaMax && seaMax > 0 ? `, sea up to ${fmt(seaMax, lang)} °C` : ""}. Best months to visit.`;
 const faq = placeFaq(p, lang);
+// Titles over ~60 characters get cut in results: drop the "· Cyprus" suffix for long names.
+const seoTitle = [`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`, t.placeTitle(name), lang === "ru" ? `${name}: погода по месяцам` : `${name} weather by month`].find((x) => x.length <= 60) ?? t.placeTitle(name);
+// Descriptions over 160 characters lose their last sentence.
+const seoDesc = desc.length <= 160 ? desc : desc.replace(/ [^.]+\.$/, "");
 const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name, path: urlPlace(lang, p) }];
 // Month shown first: the build month on the server; the script switches to the month in the URL hash or the visitor's current month.
 const cur = new Date().getMonth();
 const inMonth = (m: number) => (lang === "ru" ? `${name} в ${t.monthIn[m]}` : `${name} in ${t.monthIn[m]}`);
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
-<Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
+<Base lang={lang} title={seoTitle} description={seoDesc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
   <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
     <NowWidget lang={lang} place={p} />
   </PageHead>
-  <section class="card pad mpanels" aria-live="polite">
+  <section class="card pad mpanels" aria-labelledby="mp-h">
+    <h2 id="mp-h" class="eyebrow">{lang === "ru" ? `${name} по месяцам` : `${name} by month`}</h2>
     {M.map((m) => (
-      <div class="mpanel" data-mpanel={MONTH_SLUGS[m]} data-m={m} hidden={m !== cur}>
-        <h2>{inMonth(m)}</h2>
+      <div class="mpanel" id={MONTH_SLUGS[m]} data-mpanel={MONTH_SLUGS[m]} data-m={m} hidden={m !== cur} aria-live="polite">
+        <h3 class="mt">{inMonth(m)}</h3>
         <div class="stats">
           <div class="stat day"><b>{fmt(val(p, m, "tx"), lang)}°</b><span>{t.stat.tx}</span></div>
           <div class="stat"><b>{fmt(val(p, m, "tn"), lang)}°</b><span>{t.stat.tn}</span></div>
@@ -54,7 +58,8 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
     ))}
   </section>
   <div class="grid2">
-    <section class="card pad col">
+    <section class="card pad col" aria-labelledby="yc-h">
+      <h2 id="yc-h">{lang === "ru" ? "Температура, море и дожди за год" : "Temperature, sea and rain through the year"}</h2>
       <YearChart place={p} lang={lang} />
       <div class="chips">
         <span class="chiplab">{t.best}:</span>
@@ -73,15 +78,16 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
     </aside>
   </div>
 
-  <section class="card tablecard">
-    <h2>{t.byMonth}</h2>
+  <section class="card tablecard" aria-labelledby="tb-h">
+    <h2 id="tb-h">{lang === "ru" ? `${name}: климат по месяцам` : `${name} climate by month`}</h2>
     <div class="tscroll">
       <table>
+        <caption class="sr-only">{lang === "ru" ? `${name}: обычная температура днём и ночью, температура моря, дожди и длина светового дня по месяцам` : `${name}: typical day and night temperature, sea temperature, rain and daylight by month`}</caption>
         <thead><tr>{t.yearCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
         <tbody>
           {M.map((m) => (
             <tr>
-              <td><a href={urlMonth(lang, m)}><span class="lg">{t.monthName[m]}</span><span class="sm">{t.months[m]}</span></a></td>
+              <th scope="row"><a href={urlMonth(lang, m)}><span class="lg">{t.monthName[m]}</span><span class="sm">{t.months[m]}</span></a></th>
               <td>{fmt(val(p, m, "tx"), lang)}</td><td>{fmt(val(p, m, "tn"), lang)}</td><td>{fmt(val(p, m, "sea"), lang)}</td>
               <td>{fmt(val(p, m, "rd"), lang, 1)}</td><td>{fmt(val(p, m, "pr"), lang)}</td><td>{fmt(daylight(lat, m), lang, 1)}</td>
             </tr>
@@ -92,24 +98,14 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
   </section>
 
   <Faq title={lang === "ru" ? `${name}: частые вопросы о погоде` : `${name} weather: common questions`} items={faq} />
-  <section class="card pad">
-    <ol class="stories">
-      {M.map((m) => (
-        <li id={MONTH_SLUGS[m]}>
-          <h3><a href={urlMonth(lang, m)}>{t.monthName[m]}</a></h3>
-          <p>{story(p, m, lang)}</p>
-        </li>
-      ))}
-    </ol>
-  </section>
   <nav class="pager"><a href={urlHome(lang)}>← {t.homeTitle}</a><a href={`${urlHome(lang)}#all`}>{t.allPlaces}</a></nav>
-  <Footer lang={lang} />
 </Base>
 <style>
   .col { display: flex; flex-direction: column; gap: 12px }
   .near { margin: 0; padding: 0; list-style: none; columns: 2 140px; font-size: 14px }
   .near li { padding: 3px 0; break-inside: avoid } .near a { color: var(--ink); text-decoration: none } .near a:hover { color: var(--accent) }
-  .stories h3 a { color: inherit; text-decoration: none }
+  .mpanels { display: flex; flex-direction: column; gap: 10px }
+  .mpanel .mt { font: 700 21px/1.2 var(--font-display); margin: 0 }
   .mpanel { display: flex; flex-direction: column; gap: 12px }
   .mpanel p { margin: 0; max-width: 70ch }
 </style>
@@ -124,12 +120,12 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
   };
   const fromHash = () => slugs.includes(location.hash.slice(1)) ? location.hash.slice(1) : null;
   show(fromHash() ?? slugs[new Date().getMonth()]);
-  // The month stories below carry the same ids, so the browser jumps there on load; bring the month panel into view instead.
+  // The browser cannot scroll to a hidden panel on load; show it and bring it into view below the sticky header.
   if (fromHash()) addEventListener("load", () => setTimeout(() => document.querySelector(".mpanels")?.scrollIntoView({ block: "start" }), 0), { once: true });
   document.addEventListener("click", (e) => {
     const a = (e.target as Element).closest?.("a");
     const slug = a?.getAttribute("href")?.startsWith("#") ? a.getAttribute("href")!.slice(1) : "";
-    if (!a || !slugs.includes(slug) || a.closest(".stories")) return;
+    if (!a || !slugs.includes(slug)) return;
     e.preventDefault();
     show(slug);
     history.replaceState(null, "", `#${slug}`);

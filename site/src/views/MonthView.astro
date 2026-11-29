@@ -3,7 +3,6 @@ import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
 import ResortTable from "../components/ResortTable.astro";
-import Footer from "../components/Footer.astro";
 import Faq from "../components/Faq.astro";
 import { urlSea } from "../lib/pages";
 import { monthFaq, faqLd, breadcrumbLd, ogImagePath, SITE_NAME } from "../lib/seo";
@@ -49,7 +48,6 @@ const prev = (month + 11) % 12, next = (month + 1) % 12;
     <a href={urlHome(lang)}>{t.homeTitle}</a>
     <a href={urlMonth(lang, next)} rel="next">{t.monthName[next]} →</a>
   </nav>
-  <Footer lang={lang} />
 </Base>
 <style>
   .side { display: flex; flex-direction: column; gap: 10px }

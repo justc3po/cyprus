@@ -50,9 +50,9 @@ for (const p of pages) {
   if (rel === "404.html") { if (p.index) err(rel, "404 page must be noindex"); continue; }
   // title / description
   if (!p.title) err(rel, "no <title>");
-  else if (p.title.length > 70) warn(rel, `title ${p.title.length} chars (>70): ${p.title}`);
+
   if (!p.desc) err(rel, "no meta description");
-  else if (p.desc.length < 70 || p.desc.length > 170) warn(rel, `description ${p.desc.length} chars (want 70–170)`);
+  else if (p.desc.length < 70) warn(rel, `description ${p.desc.length} chars (<70)`);
   // one h1
   const h1 = (h.match(/<h1[\s>]/g) ?? []).length;
   if (h1 !== 1) err(rel, `${h1} <h1> elements`);
@@ -86,6 +86,45 @@ for (const p of pages) {
     }
     if (o["@type"] === "BreadcrumbList") for (const it of o.itemListElement) if (!byUrl.has(it.item)) err(rel, `breadcrumb → missing page ${it.item}`);
   }
+  // ---- on-page structure ----
+  const body = h.slice(h.indexOf("<body")).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<template[\s\S]*?<\/template>/g, "");
+  if ((body.match(/<main[\s>]/g) ?? []).length !== 1) err(rel, "needs exactly one <main>");
+  // heading levels never skip (h1 → h2 → h3), the first heading is the h1, no empty headings
+  let prev = 0;
+  for (const m of body.matchAll(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/g)) {
+    const lvl = +m[1], txt = norm(m[2].replace(/<[^>]+>/g, ""));
+    if (!txt) err(rel, `empty <h${lvl}>`);
+    if (prev === 0 && lvl !== 1) err(rel, `first heading is <h${lvl}>, not <h1>`);
+    if (prev && lvl > prev + 1) err(rel, `heading jumps <h${prev}> → <h${lvl}>: ${txt}`);
+    prev = lvl;
+  }
+  // repeated identical headings (several sections called the same)
+  const hs = [...body.matchAll(/<h[2-3][^>]*>([\s\S]*?)<\/h[2-3]>/g)].map((m) => norm(m[1].replace(/<[^>]+>/g, "")));
+  const dupH = hs.filter((x, i) => hs.indexOf(x) !== i);
+  if (dupH.length) err(rel, `repeated headings: ${[...new Set(dupH)].join(" | ")}`);
+  // tables: caption, column headers, row headers
+  for (const tb of body.matchAll(/<table[\s\S]*?<\/table>/g)) {
+    const t = tb[0];
+    if (!/<caption/.test(t)) err(rel, "table without <caption>");
+    if (!/<thead[\s\S]*<th scope="col"/.test(t)) err(rel, "table without <thead> column headers");
+    const rows = [...t.matchAll(/<tbody[\s\S]*?<\/tbody>/g)].flatMap((b) => [...b[0].matchAll(/<tr[\s\S]*?<\/tr>/g)]);
+    const noRowHead = rows.filter((r) => !/^<tr[^>]*>\s*<th scope="row"/.test(r[0]));
+    if (noRowHead.length) err(rel, `${noRowHead.length} table rows without a row header (<th scope="row">)`);
+  }
+  // sections are labelled (a heading inside or aria-labelledby/aria-label)
+  for (const m of body.matchAll(/<section([^>]*)>([\s\S]*?)<\/section>/g)) {
+    if (!/aria-label/.test(m[1]) && !/<h[2-6][\s>]/.test(m[2])) err(rel, `<section${m[1].slice(0, 40)}…> without a heading`);
+  }
+  // images and inline SVG: either described or hidden from assistive tech
+  for (const m of body.matchAll(/<img\b[^>]*>/g)) if (!/\balt="/.test(m[0])) err(rel, "<img> without alt");
+  for (const m of body.matchAll(/<svg\b[^>]*>/g)) if (!/aria-hidden="true"|aria-label|aria-labelledby|role="img"/.test(m[0])) err(rel, `<svg> neither labelled nor aria-hidden: ${m[0].slice(0, 60)}`);
+  // links: visible text or a label; new-tab links carry rel
+  for (const m of body.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)) {
+    if (!norm(m[2].replace(/<[^>]+>/g, "")) && !/aria-label/.test(m[1])) err(rel, `link without text: ${m[1].slice(0, 60)}`);
+    if (/target="_blank"/.test(m[1]) && !/rel="[^"]*noopener/.test(m[1])) err(rel, "target=_blank without rel=noopener");
+  }
+  if (p.title.length > 60) warn(rel, `title ${p.title.length} chars (>60 gets cut): ${p.title}`);
+  if (p.desc.length > 160) warn(rel, `description ${p.desc.length} chars (>160 gets cut)`);
   // internal links resolve
   for (const m of h.matchAll(/<a [^>]*href="([^"#][^"]*)"/g)) {
     const f = fileOf(decode(m[1]));

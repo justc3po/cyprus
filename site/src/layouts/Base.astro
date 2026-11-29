@@ -14,6 +14,7 @@ import interCyr from "@fontsource-variable/inter/files/inter-cyrillic-wght-norma
 import { BASE, type Lang } from "../lib/climate";
 import { SITE_NAME } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader.astro";
+import Footer from "../components/Footer.astro";
 
 interface Props {
   title: string; description: string; lang: Lang; path: string;
@@ -72,9 +73,11 @@ const ld = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
     <slot name="head" />
   </head>
   <body>
+    <a class="skip" href="#main">{lang === "ru" ? "К содержанию" : "Skip to content"}</a>
     <SiteHeader lang={lang} alt={alt ?? { en: `${BASE}/weather/`, ru: `${BASE}/ru/weather/` }} />
-    <div class="wrap">
+    <main id="main" class="wrap" tabindex="-1">
       <slot />
-    </div>
+    </main>
+    <div class="wrap foot"><Footer lang={lang} /></div>
   </body>
 </html>

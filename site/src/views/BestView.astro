@@ -3,7 +3,6 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import Faq from "../components/Faq.astro";
-import Footer from "../components/Footer.astro";
 import { T, fmt, urlHome, urlMonth, type Lang } from "../lib/climate";
 import { bestFaq, islandVerdicts, faqLd, breadcrumbLd, ogImagePath, when, monthList, SITE_NAME } from "../lib/seo";
 import { urlSea, urlBest } from "../lib/pages";
@@ -26,7 +25,7 @@ const lead = R
   : `The sea is warm enough for a beach holiday ${when(lang, pick("beach"))}. ${monthList(lang, hotM)} are the hottest, at ${f(hot.i.tx)} °C on the coast and ${f(hot.i.nicosia)} °C in Nicosia, so ${monthList(lang, comfy)} are more comfortable. For walking and sightseeing, go ${when(lang, pick("sights"))}; ${t.monthName[wet.m]} is the wettest month.`;
 const desc = R
   ? `Когда лучше ехать на Кипр: месяцы для пляжа, экскурсий и походов, температура днём и ночью, море и дожди по месяцам. Весна, лето, осень и зима на Кипре.`
-  : `Best time to visit Cyprus: the months for the beach, sightseeing and hiking, with day and night temperature, sea and rain by month. Spring, summer, autumn and winter.`;
+  : `Best time to visit Cyprus: the months for the beach, sightseeing and hiking, with temperature, sea and rain by month. Spring, summer, autumn and winter.`;
 const seasons = [
   { ms: [2, 3, 4], en: "Spring", ru: "Весна" }, { ms: [5, 6, 7], en: "Summer", ru: "Лето" },
   { ms: [8, 9, 10], en: "Autumn", ru: "Осень" }, { ms: [11, 0, 1], en: "Winter", ru: "Зима" },
@@ -55,11 +54,12 @@ const yes = "✓";
 <Base lang={lang} title={`${title}: ${R ? "погода по месяцам" : "weather by month"}`} description={desc} path={urlBest(lang)} alt={{ en: urlBest("en"), ru: urlBest("ru") }} og={ogImagePath("page", lang, "best-time")} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
   <PageHead lang={lang} title={title} lead={lead} crumbs={[{ href: urlBest(lang), label: R ? "Когда ехать" : "Best time" }]} />
 
-  <section class="card tablecard">
-    <h2>{R ? "Месяц за месяцем" : "Month by month"}</h2>
+  <section class="card tablecard" aria-labelledby="tb-h">
+    <h2 id="tb-h">{R ? "Кипр по месяцам: погода и чем заняться" : "Cyprus month by month: weather and what it suits"}</h2>
     <p>{R ? "Побережье — среднее по прибрежным городам; походы — по горам Троодос." : "Coast = average of the coastal towns; hiking = the Troodos mountains."}</p>
     <div class="tscroll">
       <table>
+        <caption class="sr-only">{R ? "Погода на побережье Кипра по месяцам и подходящие занятия: пляж, экскурсии, походы" : "Cyprus coast weather by month and what each month suits: beach, sightseeing, hiking"}</caption>
         <thead><tr>
           <th scope="col">{R ? "Месяц" : "Month"}</th><th scope="col">{R ? "День °C" : "Day °C"}</th><th scope="col">{R ? "Ночь °C" : "Night °C"}</th>
           <th scope="col">{R ? "Море °C" : "Sea °C"}</th><th scope="col">{R ? "Дней с дождём" : "Rain days"}</th>
@@ -68,7 +68,7 @@ const yes = "✓";
         <tbody>
           {v.map((x) => (
             <tr>
-              <td><a href={urlMonth(lang, x.m)}><span class="lg">{t.monthName[x.m]}</span><span class="sm">{t.months[x.m]}</span></a></td>
+              <th scope="row"><a href={urlMonth(lang, x.m)}><span class="lg">{t.monthName[x.m]}</span><span class="sm">{t.months[x.m]}</span></a></th>
               <td>{f(x.i.tx)}</td><td>{f(x.i.tn)}</td><td>{f(x.i.sea)}</td><td>{f(x.i.rd, 1)}</td>
               <td class="ok">{x.beach ? (x.comfy ? yes : (R ? "✓ жарко" : "✓ hot")) : "–"}</td><td class="ok">{x.sights ? yes : "–"}</td><td class="ok">{x.hike ? yes : "–"}</td>
             </tr>
@@ -91,7 +91,6 @@ const yes = "✓";
   </section>
 
   <Faq title={R ? "Когда ехать на Кипр: частые вопросы" : "When to visit Cyprus: common questions"} items={faq} />
-  <Footer lang={lang} />
 </Base>
 <style>
   td.ok { text-align: center; color: var(--accent); font-weight: 600 }

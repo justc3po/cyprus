@@ -3,7 +3,6 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import Faq from "../components/Faq.astro";
-import Footer from "../components/Footer.astro";
 import { T, SEA_POINTS, KEY_PLACES, val, fmt, nm, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
 import { seaFaq, faqLd, breadcrumbLd, ogImagePath, coastSea, when, SITE_NAME } from "../lib/seo";
 import { urlSea, urlBest } from "../lib/pages";
@@ -35,17 +34,18 @@ const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: title, p
 <Base lang={lang} title={title} description={desc} path={urlSea(lang)} alt={{ en: urlSea("en"), ru: urlSea("ru") }} og={ogImagePath("page", lang, "sea-temperature")} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
   <PageHead lang={lang} title={title} lead={lead} crumbs={[{ href: urlSea(lang), label: R ? "Температура моря" : "Sea temperature" }]} />
 
-  <section class="card tablecard">
-    <h2>{R ? "Температура воды по пляжам и месяцам, °C" : "Water temperature by beach and month, °C"}</h2>
+  <section class="card tablecard" aria-labelledby="tb-h">
+    <h2 id="tb-h">{R ? "Температура воды по пляжам и месяцам, °C" : "Water temperature by beach and month, °C"}</h2>
     <p>{R ? "С запада на восток. Средние значения за месяц, у берега на мелководье летом бывает теплее." : "From west to east. Monthly averages; shallow water right at the shore can be warmer in summer."}</p>
     <div class="tscroll">
       <table class="seat">
+        <caption class="sr-only">{R ? "Средняя температура моря у пляжей и бухт Кипра по месяцам, °C, с запада на восток" : "Average sea temperature at Cyprus beaches and bays by month, °C, from west to east"}</caption>
         <thead><tr><th scope="col">{R ? "Место" : "Place"}</th>{M.map((m) => <th scope="col"><a href={urlMonth(lang, m)}>{t.months[m]}</a></th>)}</tr></thead>
         <tbody>
           {pts.map((s) => (
-            <tr><td>{R ? s.ru : s.en}</td>{M.map((m) => <td style={`background:${colorFor("sea", s.m[m])}33`}>{f(s.m[m])}</td>)}</tr>
+            <tr><th scope="row">{R ? s.ru : s.en}</th>{M.map((m) => <td style={`background:${colorFor("sea", s.m[m])}33`}>{f(s.m[m])}</td>)}</tr>
           ))}
-          <tr class="cur"><td>{R ? "В среднем" : "Average"}</td>{M.map((m) => <td><b>{f(sea[m])}</b></td>)}</tr>
+          <tr class="cur"><th scope="row">{R ? "В среднем" : "Average"}</th>{M.map((m) => <td><b>{f(sea[m])}</b></td>)}</tr>
         </tbody>
       </table>
     </div>
@@ -72,11 +72,10 @@ const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: title, p
   </div>
 
   <Faq title={R ? "Температура моря на Кипре: частые вопросы" : "Sea temperature in Cyprus: common questions"} items={faq} />
-  <Footer lang={lang} />
 </Base>
 <style>
   .seat th a { color: inherit; text-decoration: none }
-  .seat td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1 }
+  .seat tbody th { position: sticky; left: 0; background: var(--surface); z-index: 1 }
   .mlist { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 4px 16px }
   .mlist li { display: flex; gap: 8px; align-items: baseline; border-top: 1px solid var(--line); padding: 5px 0 }
   .mlist a { min-width: 6.5em; color: var(--ink) }

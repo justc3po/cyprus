@@ -19,7 +19,9 @@ export const SEA_PERIOD = D.seaPeriod;
 export const SEA_POINTS = D.sea;
 const SEA = Object.fromEntries(D.sea.map((s) => [s.k, s]));
 
-export const PLACES: Place[] = D.places.map(({ sea, ...r }, i) => ({ ...r, i, seaKey: sea }));
+// Clean OSM spellings: «Агиос - Георгиос» → «Агиос Георгиос», «« Епископи »» → «Епископи».
+const tidy = (s: string) => s.replace(/\s+-\s+/g, " ").replace(/«\s+/g, "«").replace(/\s+»/g, "»").replace(/\s{2,}/g, " ").trim();
+export const PLACES: Place[] = D.places.map(({ sea, ...r }, i) => ({ ...r, en: tidy(r.en), ru: tidy(r.ru), el: tidy(r.el), tr: tidy(r.tr), i, seaKey: sea }));
 export const BY_SLUG = new Map(PLACES.map((p) => [p.slug, p]));
 export const placeByName = (en: string) => PLACES.find((p) => p.en === en);
 
@@ -91,6 +93,7 @@ export const T = {
     best: "Best months", beach: "Beach", hike: "Hiking", sights: "Sightseeing", none: "none",
     feel: { hot: "hot", vwarm: "summer-warm", warm: "warm", mild: "mild", cool: "cool", cold: "cold" },
     homeTitle: "Cyprus weather by month",
+    homeH1: "Cyprus weather: now and by month",
     homeLead: "Typical day and night temperature, sea temperature and rain for every town and village in Cyprus.",
     monthTitle: (m: string) => `Cyprus weather in ${m}`,
     placeTitle: (n: string) => `${n} weather: now and by month`,
@@ -123,6 +126,7 @@ export const T = {
     best: "Лучшие месяцы", beach: "Пляж", hike: "Походы", sights: "Экскурсии", none: "нет",
     feel: { hot: "жарко", vwarm: "по-летнему тепло", warm: "тепло", mild: "мягко", cool: "прохладно", cold: "холодно" },
     homeTitle: "Погода на Кипре по месяцам",
+    homeH1: "Погода на Кипре сейчас и по месяцам",
     homeLead: "Обычная температура днём и ночью, температура моря и дожди в каждом городе и деревне Кипра.",
     monthTitle: (m: string) => `Погода на Кипре в ${m}`,
     placeTitle: (n: string) => `${n}: погода сейчас и по месяцам`,
