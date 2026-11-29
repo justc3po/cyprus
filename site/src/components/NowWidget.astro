@@ -10,6 +10,13 @@ const name = nm(p, lang);
 const sp = seaPoint(p);
 const showSea = sp && p.coast <= 15;
 const norm = [...Array(12).keys()].map((m) => val(p, m, "tx"));
+// Official reports of the Cyprus Department of Meteorology: fixed URLs, overwritten at each issue.
+const DOM = "https://www.dom.org.cy/FORECAST/";
+const R = lang === "ru";
+const official = [
+  { title: R ? "Прогноз погоды по Кипру" : "Weather forecast for Cyprus", issues: [["a", "05:00"], ["b", "11:00"], ["c", "16:00"]].map(([k, t]) => ({ t, href: `${DOM}table_${k}_en.png` })) },
+  ...(p.coast <= 15 ? [{ title: R ? "Морской прогноз" : "Sea forecast", issues: [["a", "05:30"], ["b", "11:30"], ["c", "17:00"], ["d", "23:00"]].map(([k, t]) => ({ t, href: `${DOM}sea_${k}_en.html` })) }] : []),
+];
 ---
 <section class="card pad now" aria-labelledby="now-h" data-now
   data-lat={latOf(p).toFixed(3)} data-lon={lonOf(p).toFixed(3)} data-alt={p.alt}
@@ -25,6 +32,16 @@ const norm = [...Array(12).keys()].map((m) => val(p, m, "tx"));
   </div>
   <noscript><p class="meta">{w.error}</p></noscript>
   <p class="meta src">{w.source}</p>
+  <div class="offl" data-offl>
+    <h3 class="eyebrow">{R ? "Официальные прогнозы метеослужбы Кипра" : "Official forecasts, Cyprus Department of Meteorology"}</h3>
+    {official.map((o) => (
+      <div class="offrow">
+        <span class="offt">{o.title}{R ? ", выпуск:" : ", issued at:"}</span>
+        {o.issues.map((i) => <a href={i.href} target="_blank" rel="noopener" data-t={i.t}>{i.t}</a>)}
+      </div>
+    ))}
+    <p class="meta">{R ? "Отчёты на английском, время кипрское. Последний выпуск выделен." : "Times are Cyprus time. The latest issue is highlighted."} <a href={`${DOM}index.html`} target="_blank" rel="noopener">{R ? "Все прогнозы" : "All forecasts"} ↗</a></p>
+  </div>
 </section>
 
 <style is:global>
@@ -64,6 +81,14 @@ const norm = [...Array(12).keys()].map((m) => val(p, m, "tx"));
   .days .bar { position: relative; height: 6px; border-radius: 3px; background: var(--bg) }
   .days .bar i { position: absolute; top: 0; bottom: 0; border-radius: 3px; background: linear-gradient(90deg, var(--rain), var(--band)) }
   .now .src { margin: 0; font-size: 12px }
+  .offl { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 8px }
+  .offl h3 { margin: 0 }
+  .offl p { margin: 0 }
+  .offrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px }
+  .offt { font-size: 14px; font-weight: 500; margin-right: 4px }
+  .offrow a { font: 500 13px/1 var(--font-mono); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 7px 11px; font-variant-numeric: tabular-nums }
+  .offrow a:hover { border-color: var(--accent); color: var(--accent) }
+  .offrow a.latest { background: var(--ink); color: var(--bg); border-color: var(--ink) }
   .now .err { display: flex; gap: 12px; align-items: center; flex-wrap: wrap }
   .now button { font: 500 13px var(--font-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer }
   .skel { display: flex; flex-direction: column; gap: 10px; grid-column: 1 / -1 }
@@ -76,6 +101,17 @@ const norm = [...Array(12).keys()].map((m) => val(p, m, "tx"));
 <script>
   import { forecast, marine, W, wmoText, icon, dirName, uvWord, t0, hhmm, weekday, isWet, type L, type Forecast, type Marine } from "../lib/now";
 
+  // Highlight the latest issued official report, by the current time in Cyprus.
+  {
+    const [hh, mm] = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Nicosia", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":").map(Number);
+    const now = hh * 60 + mm;
+    document.querySelectorAll<HTMLElement>("[data-offl] .offrow").forEach((row) => {
+      const links = [...row.querySelectorAll<HTMLAnchorElement>("a[data-t]")];
+      const mins = (a: HTMLAnchorElement) => { const [h, m] = a.dataset.t!.split(":").map(Number); return h * 60 + m; };
+      const last = links.filter((a) => mins(a) <= now).pop() ?? links[links.length - 1];
+      last?.classList.add("latest");
+    });
+  }
   const root = document.querySelector<HTMLElement>("[data-now]");
   if (root) {
     const l = (document.documentElement.lang === "ru" ? "ru" : "en") as L;
