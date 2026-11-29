@@ -11,7 +11,6 @@ interface Props { lang: Lang; place: Place }
 const { lang, place: p } = Astro.props;
 const t = T[lang];
 const name = nm(p, lang);
-const other = urlPlace(lang === "en" ? "ru" : "en", p);
 const M = [...Array(12).keys()];
 const b = bestMonths(p);
 const lat = latOf(p);
@@ -29,7 +28,7 @@ const inMonth = (m: number) => (lang === "ru" ? `${name} в ${t.monthIn[m]}` : `
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
 <Base lang={lang} title={`${t.placeTitle(name)} · ${lang === "ru" ? "Кипр" : "Cyprus"}`} description={desc} path={urlPlace(lang, p)} alt={{ en: urlPlace("en", p), ru: urlPlace("ru", p) }}>
-  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} other={other} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
+  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
     <NowWidget lang={lang} place={p} />
   </PageHead>
   <section class="card pad mpanels" aria-live="polite">
@@ -117,7 +116,8 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
   };
   const fromHash = () => slugs.includes(location.hash.slice(1)) ? location.hash.slice(1) : null;
   show(fromHash() ?? slugs[new Date().getMonth()]);
-  if (fromHash()) document.querySelector(".mpanels")?.scrollIntoView({ block: "nearest" });
+  // The month stories below carry the same ids, so the browser jumps there on load; bring the month panel into view instead.
+  if (fromHash()) addEventListener("load", () => setTimeout(() => document.querySelector(".mpanels")?.scrollIntoView({ block: "start" }), 0), { once: true });
   document.addEventListener("click", (e) => {
     const a = (e.target as Element).closest?.("a");
     const slug = a?.getAttribute("href")?.startsWith("#") ? a.getAttribute("href")!.slice(1) : "";

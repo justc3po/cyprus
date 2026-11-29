@@ -1,0 +1,35 @@
+---
+// Site-wide header: logo, sections and the language switch. Shown on every page via the Base layout.
+import { T, urlHome, ISLAND_MINI, type Lang } from "../lib/climate";
+
+interface Props { lang: Lang; alt: { en: string; ru: string } }
+const { lang, alt } = Astro.props;
+const t = T[lang];
+const LANGS: { k: Lang; label: string; name: string }[] = [{ k: "en", label: "EN", name: "English" }, { k: "ru", label: "RU", name: "Русский" }];
+---
+<header class="site">
+  <div class="bar">
+    <a class="brand" href={urlHome(lang)} aria-label={t.home}>
+      <svg viewBox={`-4 -4 ${ISLAND_MINI.w + 8} ${ISLAND_MINI.h + 8}`} width="34" height={Math.round((34 * (ISLAND_MINI.h + 8)) / (ISLAND_MINI.w + 8))} aria-hidden="true"><path d={ISLAND_MINI.d} fill="var(--band)" stroke="var(--band)" stroke-width="6" stroke-linejoin="round" /></svg>
+      <span>{t.home}</span>
+    </a>
+    <nav class="sect" aria-label={lang === "ru" ? "Разделы" : "Sections"}>
+      <a href={urlHome(lang)} aria-current="true">{t.weather}</a>
+    </nav>
+    <nav class="langs" aria-label={lang === "ru" ? "Язык" : "Language"}>
+      {LANGS.map((l) => (l.k === lang
+        ? <span title={l.name} aria-current="true">{l.label}</span>
+        : <a href={alt[l.k]} hreflang={l.k} lang={l.k} title={l.name}>{l.label}</a>))}
+    </nav>
+  </div>
+</header>
+<style>
+  .site { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--surface) 88%, transparent); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line) }
+  .bar { max-width: 1272px; margin: 0 auto; display: flex; align-items: center; gap: 18px; padding: 8px max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px)); min-height: 52px }
+  .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font: 800 18px/1 var(--font-display); font-stretch: 112%; letter-spacing: -.01em }
+  .sect { display: flex; gap: 4px; margin-right: auto }
+  .sect a { font: 500 14px/1 var(--font-body); color: var(--muted); text-decoration: none; padding: 8px 10px; border-radius: 8px }
+  .sect a[aria-current] { color: var(--ink); background: var(--bg) }
+  .sect a:hover { color: var(--ink) }
+  @media (max-width: 340px) { .brand span { display: none } }
+</style>

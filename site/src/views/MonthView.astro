@@ -10,14 +10,13 @@ interface Props { lang: Lang; month: number }
 const { lang, month } = Astro.props;
 const t = T[lang];
 const mi = t.monthIn[month];
-const other = urlMonth(lang === "en" ? "ru" : "en", month);
 const towns = PLACES.filter((p) => p.kind >= 2);
 const warmest = [...towns].sort((a, b) => val(b, month, "tx")! - val(a, month, "tx")!).slice(0, 8);
 const seaRank = [...SEA_POINTS].filter((s) => s.m[month] != null).sort((a, b) => b.m[month]! - a.m[month]!);
 const prev = (month + 11) % 12, next = (month + 1) % 12;
 ---
 <Base lang={lang} title={t.monthTitle(mi)} description={islandStory(month, lang)} path={urlMonth(lang, month)} alt={{ en: urlMonth("en", month), ru: urlMonth("ru", month) }}>
-  <PageHead lang={lang} title={t.monthTitle(mi)} lead={islandStory(month, lang)} other={other} month={month} crumbs={[{ href: urlMonth(lang, month), label: t.monthName[month] }]} />
+  <PageHead lang={lang} title={t.monthTitle(mi)} lead={islandStory(month, lang)} month={month} crumbs={[{ href: urlMonth(lang, month), label: t.monthName[month] }]} />
   <div class="grid2">
     <IslandMap lang={lang} month={month} />
     <aside class="card pad side">

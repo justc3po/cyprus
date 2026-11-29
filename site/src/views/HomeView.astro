@@ -11,11 +11,10 @@ const { lang } = Astro.props;
 const t = T[lang];
 const month = new Date().getMonth(); // the page is rebuilt monthly, so the map opens on the current month
 const i = islandMonth(month);
-const other = urlHome(lang === "en" ? "ru" : "en");
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
 <Base lang={lang} title={t.homeTitle} description={t.homeLead} path={urlHome(lang)} alt={{ en: urlHome("en"), ru: urlHome("ru") }}>
-  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead} other={other}>
+  <PageHead lang={lang} title={t.homeTitle} lead={t.homeLead}>
     <NowStrip lang={lang} />
   </PageHead>
   <div class="grid2">

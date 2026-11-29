@@ -232,3 +232,13 @@ export function clientData() {
     scales: SCALES,
   };
 }
+
+/** Small island outline for the site logo: the largest ring of the map outline, every 6th point, whole units. */
+export const ISLAND_MINI = (() => {
+  const rings = MAP.d.split("M").filter(Boolean).map((r) => r.replace(/Z/gi, "").split("L").map((p) => p.trim().split(/\s+/).map(Number)));
+  const ring = rings.reduce((a, b) => (b.length > a.length ? b : a));
+  const pts = ring.filter((_, i) => i % 6 === 0).map(([x, y]) => [Math.round(x), Math.round(y)]);
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const x0 = Math.min(...xs), y0 = Math.min(...ys);
+  return { d: "M" + pts.map(([x, y]) => `${x - x0} ${y - y0}`).join("L") + "Z", w: Math.max(...xs) - x0, h: Math.max(...ys) - y0 };
+})();
