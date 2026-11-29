@@ -74,7 +74,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
         <tbody>
           {M.map((m) => (
             <tr>
-              <td><a href={urlMonth(lang, m)}>{t.monthName[m]}</a></td>
+              <td><a href={urlMonth(lang, m)}><span class="lg">{t.monthName[m]}</span><span class="sm">{t.months[m]}</span></a></td>
               <td>{fmt(val(p, m, "tx"), lang)}</td><td>{fmt(val(p, m, "tn"), lang)}</td><td>{fmt(val(p, m, "sea"), lang)}</td>
               <td>{fmt(val(p, m, "rd"), lang, 1)}</td><td>{fmt(val(p, m, "pr"), lang)}</td><td>{fmt(daylight(lat, m), lang, 1)}</td>
             </tr>

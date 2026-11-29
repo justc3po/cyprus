@@ -55,7 +55,13 @@ h2 { font: 700 21px/1.2 var(--font-display); margin: 0; text-wrap: balance }
 .tablecard { padding: 16px 0 6px; display: flex; flex-direction: column; gap: 6px }
 .tablecard > h2, .tablecard > p { margin-inline: 16px }
 .tablecard > p { color: var(--muted); font-size: 13px; margin-block: 0 6px }
-.tscroll { overflow-x: auto }
+.tscroll { overflow-x: auto;
+  /* Scroll shadows: a soft edge shows when more columns sit off-screen. */
+  background:
+    linear-gradient(to right, var(--surface) 30%, transparent) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, transparent) right center / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, .22), transparent) left center / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, .22), transparent) right center / 14px 100% no-repeat scroll }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 640px }
 th, td { text-align: right; padding: 9px 16px; border-top: 1px solid var(--line); font-size: 14px; white-space: nowrap }
 th { font: 500 11px var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-top: 0 }
@@ -78,3 +84,14 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 [hidden] { display: none !important }
 /* Anchored targets stop below the sticky site header. */
 [id], .mpanels { scroll-margin-top: 68px }
+
+td .sm { display: none }
+@media (max-width: 560px) {
+  /* Phones: compact tables so month, day, night and sea fit on screen; the rest scrolls. */
+  table { min-width: 0 }
+  th, td { padding: 8px 7px; font-size: 13.5px }
+  th { white-space: normal; vertical-align: bottom; font-size: 10px; letter-spacing: .04em; line-height: 1.25 }
+  th:first-child, td:first-child { padding-left: 16px }
+  th:last-child, td:last-child { padding-right: 16px }
+  td .lg { display: none } td .sm { display: inline }
+}

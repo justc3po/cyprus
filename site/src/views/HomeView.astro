@@ -43,7 +43,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
             const x = islandMonth(m);
             return (
               <tr class={m === month ? "cur" : undefined}>
-                <td><a href={urlMonth(lang, m)}>{n}</a></td>
+                <td><a href={urlMonth(lang, m)}><span class="lg">{n}</span><span class="sm">{t.months[m]}</span></a></td>
                 <td>{fmt(x.tx, lang)}</td><td>{fmt(x.tn, lang)}</td><td>{fmt(x.sea, lang)}</td>
                 <td>{fmt(x.nicosia, lang)}</td><td>{fmt(x.mountains, lang)}</td><td>{fmt(x.rd, lang, 1)}</td>
               </tr>
