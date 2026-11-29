@@ -5,6 +5,7 @@ import IslandMap from "../components/IslandMap.astro";
 import ResortTable from "../components/ResortTable.astro";
 import Footer from "../components/Footer.astro";
 import Faq from "../components/Faq.astro";
+import { urlSea } from "../lib/pages";
 import { monthFaq, faqLd, breadcrumbLd, ogImagePath, SITE_NAME } from "../lib/seo";
 import { MONTH_SLUGS, islandMonth } from "../lib/climate";
 import { T, PLACES, SEA_POINTS, KEY_PLACES, islandStory, val, fmt, nm, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
@@ -34,6 +35,7 @@ const prev = (month + 11) % 12, next = (month + 1) % 12;
       <ol class="rank">
         {seaRank.map((s) => <li><span class="sw" style={`background:${colorFor("sea", s.m[month])}`}></span>{lang === "ru" ? s.ru : s.en}<b>{fmt(s.m[month], lang)} °C</b></li>)}
       </ol>
+      <a class="meta" href={urlSea(lang)}>{lang === "ru" ? "Температура моря по всем месяцам →" : "Sea temperature in every month →"}</a>
       <h2>{t.warmest(mi)}</h2>
       <ol class="rank">
         {warmest.map((p) => <li><span class="sw" style={`background:${colorFor("tx", val(p, month, "tx"))}`}></span><a href={urlPlace(lang, p)}>{nm(p, lang)}</a><b>{fmt(val(p, month, "tx"), lang)} °C</b></li>)}

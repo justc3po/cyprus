@@ -6,6 +6,7 @@ import Locator from "../components/Locator.astro";
 import Footer from "../components/Footer.astro";
 import NowWidget from "../components/NowWidget.astro";
 import Faq from "../components/Faq.astro";
+import { urlBest } from "../lib/pages";
 import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath, SITE_NAME } from "../lib/seo";
 import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
 
@@ -61,6 +62,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
         <span class="chip"><b>{t.hike}</b> {mn(b.hike)}</span>
         <span class="chip"><b>{t.sights}</b> {mn(b.sights)}</span>
       </div>
+      <a class="meta" href={urlBest(lang)}>{lang === "ru" ? "Когда лучше ехать на Кипр →" : "Best time to visit Cyprus →"}</a>
     </section>
     <aside class="card pad col">
       <Locator place={p} lang={lang} />

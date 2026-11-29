@@ -2,3 +2,5 @@
 import { prefix, type Lang } from "./climate";
 export const urlMethod = (lang: Lang) => `${prefix(lang)}/weather/methodology/`;
 export const urlPrivacy = (lang: Lang) => `${prefix(lang)}/privacy/`;
+export const urlSea = (lang: Lang) => `${prefix(lang)}/weather/sea-temperature/`;
+export const urlBest = (lang: Lang) => `${prefix(lang)}/weather/best-time-to-visit/`;

@@ -6,6 +6,11 @@ import "@fontsource-variable/inter/index.css";
 import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "../styles/global.css";
+// The same files the @font-face rules point at (Vite gives them one hashed URL), preloaded so headings and numbers
+// render in the right font on first paint (LCP; Praslin moved off Google Fonts for the same reason).
+import archivoLatin from "@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2?url";
+import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
+import interCyr from "@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url";
 import { BASE, type Lang } from "../lib/climate";
 import { SITE_NAME } from "../lib/seo";
 import SiteHeader from "../components/SiteHeader.astro";
@@ -30,6 +35,8 @@ const ld = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="preload" href={archivoLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={lang === "ru" ? interCyr : interLatin} as="font" type="font/woff2" crossorigin />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />

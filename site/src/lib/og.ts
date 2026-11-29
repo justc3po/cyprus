@@ -28,12 +28,12 @@ function island(dot?: Place) {
   return { type: "img", props: { src: `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`, width: W, height: H, style: { width: W, height: H, flexShrink: 0 } } };
 }
 
-function bars(lang: Lang, values: (number | null)[]) {
+function bars(lang: Lang, values: (number | null)[], metric: "tx" | "sea" = "tx") {
   const t = T[lang];
   return h("div", { alignItems: "flex-end", gap: 10 },
     ...values.map((v, m) => h("div", { flexDirection: "column", alignItems: "center", gap: 6, width: 44 },
       h("div", { fontSize: 20, fontWeight: 700, color: INK }, fmt(v, lang)),
-      h("div", { width: 34, height: Math.max(8, ((v ?? 0) / 40) * 120), borderRadius: 6, background: colorFor("tx", v) }),
+      h("div", { width: 34, height: Math.max(8, ((v ?? 0) / 40) * 120), borderRadius: 6, background: colorFor(metric, v) }),
       h("div", { fontSize: 17, fontWeight: 500, color: MUTED }, t.months[m].slice(0, 3)),
     )));
 }
@@ -80,4 +80,12 @@ export async function homeCard(lang: Lang) {
 async function render(node: Node) {
   const svg = await satori(node as never, { width: 1200, height: 630, fonts: FONTS });
   return sharp(Buffer.from(svg)).png({ palette: true, quality: 90, compressionLevel: 9 }).toBuffer();
+}
+
+export async function guideCard(key: "sea-temperature" | "best-time", lang: Lang) {
+  const R = lang === "ru", M = [...Array(12).keys()];
+  const node = key === "sea-temperature"
+    ? frame(lang, R ? "Кипр · море" : "Cyprus · sea", R ? "Температура моря" : "Sea temperature", R ? "По месяцам и пляжам, °C" : "By month and beach, °C", bars(lang, M.map((m) => islandMonth(m).sea), "sea"))
+    : frame(lang, R ? "Кипр · погода" : "Cyprus · weather", R ? "Когда ехать на Кипр" : "Best time to visit", R ? "Пляж, экскурсии и походы по месяцам" : "Beach, sightseeing and hiking by month", bars(lang, M.map((m) => islandMonth(m).tx)));
+  return render(node);
 }

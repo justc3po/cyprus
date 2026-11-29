@@ -1,18 +1,20 @@
 // /og/<lang>/<home|month-<slug>|place-<slug>>.png — social preview card for each page (see lib/og.ts).
 import type { APIRoute, GetStaticPaths } from "astro";
 import { PLACES, MONTH_SLUGS, type Lang, type Place } from "../../../lib/climate";
-import { homeCard, monthCard, placeCard } from "../../../lib/og";
+import { homeCard, monthCard, placeCard, guideCard } from "../../../lib/og";
 
-type Props = { kind: "home" } | { kind: "month"; m: number } | { kind: "place"; p: Place };
+type Props = { kind: "home" } | { kind: "guide"; key: "sea-temperature" | "best-time" } | { kind: "month"; m: number } | { kind: "place"; p: Place };
 export const getStaticPaths = (() =>
   (["en", "ru"] as Lang[]).flatMap((lang) => [
     { params: { lang, name: "home" }, props: { kind: "home" } },
+    { params: { lang, name: "page-sea-temperature" }, props: { kind: "guide", key: "sea-temperature" } },
+    { params: { lang, name: "page-best-time" }, props: { kind: "guide", key: "best-time" } },
     ...MONTH_SLUGS.map((s, m) => ({ params: { lang, name: `month-${s}` }, props: { kind: "month", m } })),
     ...PLACES.map((p) => ({ params: { lang, name: `place-${p.slug}` }, props: { kind: "place", p } })),
   ])) satisfies GetStaticPaths;
 
 export const GET: APIRoute = async ({ params, props }) => {
   const lang = params.lang as Lang, x = props as Props;
-  const png = x.kind === "home" ? await homeCard(lang) : x.kind === "month" ? await monthCard(x.m, lang) : await placeCard(x.p, lang);
+  const png = x.kind === "home" ? await homeCard(lang) : x.kind === "guide" ? await guideCard(x.key, lang) : x.kind === "month" ? await monthCard(x.m, lang) : await placeCard(x.p, lang);
   return new Response(new Uint8Array(png), { headers: { "Content-Type": "image/png" } });
 };

@@ -1,7 +1,7 @@
 // llms.txt (llmstxt.org): a Markdown map of the site for AI crawlers — H1, one-line summary, key links.
 import type { APIRoute } from "astro";
 import { T, KEY_PLACES, nm, urlHome, urlMonth, urlPlace } from "../lib/climate";
-import { urlMethod } from "../lib/pages";
+import { urlMethod, urlSea, urlBest } from "../lib/pages";
 
 export const GET: APIRoute = ({ site }) => {
   const a = (p: string) => new URL(p, site).href;
@@ -15,6 +15,8 @@ export const GET: APIRoute = ({ site }) => {
     "## Main pages",
     `- [Cyprus weather by month](${a(urlHome("en"))}): island map, month-by-month table, FAQ`,
     `- [Погода на Кипре по месяцам](${a(urlHome("ru"))}): the same in Russian`,
+    `- [Best time to visit Cyprus](${a(urlBest("en"))}): beach, sightseeing and hiking month by month`,
+    `- [Sea temperature in Cyprus](${a(urlSea("en"))}): by month at 13 beaches and bays`,
     `- [How the data is made](${a(urlMethod("en"))}): sources, calibration and accuracy`,
     "",
     "## Months",

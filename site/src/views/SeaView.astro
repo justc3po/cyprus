@@ -1,0 +1,85 @@
+---
+// Guide: sea temperature in Cyprus by month and beach (TZ-13 content landing for "cyprus sea temperature").
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import Faq from "../components/Faq.astro";
+import Footer from "../components/Footer.astro";
+import { T, SEA_POINTS, KEY_PLACES, val, fmt, nm, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
+import { seaFaq, faqLd, breadcrumbLd, ogImagePath, coastSea, when, SITE_NAME } from "../lib/seo";
+import { urlSea, urlBest } from "../lib/pages";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const R = lang === "ru", t = T[lang], f = (v: number | null, d = 0) => fmt(v, lang, d);
+const M = [...Array(12).keys()];
+const sea = M.map(coastSea);
+const max = M.reduce((a, m) => ((sea[m] ?? 0) > (sea[a] ?? 0) ? m : a), 0), min = M.reduce((a, m) => ((sea[m] ?? 99) < (sea[a] ?? 99) ? m : a), 0);
+const swim = M.filter((m) => (sea[m] ?? 0) >= 22);
+const pts = [...SEA_POINTS].sort((a, b) => a.x - b.x); // west → east
+const june = 5;
+const jr = [...SEA_POINTS].filter((s) => s.m[june] != null).sort((a, b) => b.m[june]! - a.m[june]!);
+const beaches = KEY_PLACES.filter((p) => p.coast <= 3);
+const verdict = (v: number | null) => (v == null ? "" : R
+  ? v >= 25 ? "очень тёплое" : v >= 22 ? "комфортное" : v >= 19 ? "освежающее" : "холодное"
+  : v >= 25 ? "bath-warm" : v >= 22 ? "comfortable" : v >= 19 ? "refreshing" : "cold");
+const title = R ? "Температура моря на Кипре по месяцам" : "Sea temperature in Cyprus by month";
+const lead = R
+  ? `Море у Кипра теплее всего в ${t.monthIn[max]} — около ${f(sea[max])} °C — и холоднее всего в ${t.monthIn[min]}, около ${f(sea[min])} °C. Теплее 22 °C, то есть комфортно для большинства, оно ${when(lang, swim)}. Ниже — температура воды у ${SEA_POINTS.length} пляжей и бухт по месяцам.`
+  : `The sea around Cyprus is warmest in ${t.monthName[max]}, at about ${f(sea[max])} °C, and coolest in ${t.monthName[min]}, at about ${f(sea[min])} °C. It is above 22 °C, comfortable for most swimmers, ${when(lang, swim)}. Below is the water temperature at ${SEA_POINTS.length} beaches and bays, month by month.`;
+const desc = R
+  ? `Температура моря на Кипре по месяцам: ${f(sea[max])} °C в ${t.monthIn[max]}, ${f(sea[min])} °C в ${t.monthIn[min]}. Когда можно купаться и где вода теплее — у ${SEA_POINTS.length} пляжей.`
+  : `Sea temperature in Cyprus by month: ${f(sea[max])} °C in ${t.monthName[max]}, ${f(sea[min])} °C in ${t.monthName[min]}. When to swim and where the water is warmest, at ${SEA_POINTS.length} beaches.`;
+const faq = seaFaq(lang);
+const crumbs = [{ name: SITE_NAME[lang], path: urlHome(lang) }, { name: title, path: urlSea(lang) }];
+---
+<Base lang={lang} title={title} description={desc} path={urlSea(lang)} alt={{ en: urlSea("en"), ru: urlSea("ru") }} og={ogImagePath("page", lang, "sea-temperature")} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
+  <PageHead lang={lang} title={title} lead={lead} crumbs={[{ href: urlSea(lang), label: R ? "Температура моря" : "Sea temperature" }]} />
+
+  <section class="card tablecard">
+    <h2>{R ? "Температура воды по пляжам и месяцам, °C" : "Water temperature by beach and month, °C"}</h2>
+    <p>{R ? "С запада на восток. Средние значения за месяц, у берега на мелководье летом бывает теплее." : "From west to east. Monthly averages; shallow water right at the shore can be warmer in summer."}</p>
+    <div class="tscroll">
+      <table class="seat">
+        <thead><tr><th scope="col">{R ? "Место" : "Place"}</th>{M.map((m) => <th scope="col"><a href={urlMonth(lang, m)}>{t.months[m]}</a></th>)}</tr></thead>
+        <tbody>
+          {pts.map((s) => (
+            <tr><td>{R ? s.ru : s.en}</td>{M.map((m) => <td style={`background:${colorFor("sea", s.m[m])}33`}>{f(s.m[m])}</td>)}</tr>
+          ))}
+          <tr class="cur"><td>{R ? "В среднем" : "Average"}</td>{M.map((m) => <td><b>{f(sea[m])}</b></td>)}</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="grid2">
+    <section class="card pad prose">
+      <h2>{R ? "Когда купаться" : "When to swim"}</h2>
+      <ul class="mlist">
+        {M.map((m) => <li><a href={urlMonth(lang, m)}>{t.monthName[m]}</a> <b>{f(sea[m])} °C</b> <span class="meta">{verdict(sea[m])}</span></li>)}
+      </ul>
+      <p>{R
+        ? `В начале лета вода прогревается неравномерно: в июне теплее всего у ${jr[0].ru} (${f(jr[0].m[june])} °C), прохладнее всего у ${jr.at(-1)!.ru} (${f(jr.at(-1)!.m[june])} °C). К августу разница почти исчезает.`
+        : `In early summer the water warms unevenly: in June it is warmest at ${jr[0].en} (${f(jr[0].m[june])} °C) and coolest at ${jr.at(-1)!.en} (${f(jr.at(-1)!.m[june])} °C). By August the difference almost disappears.`}</p>
+      <p><a href={urlBest(lang)}>{R ? "Когда лучше ехать на Кипр →" : "Best time to visit Cyprus →"}</a></p>
+    </section>
+    <aside class="card pad prose">
+      <h2>{R ? "Море и погода на курортах" : "Sea and weather at the resorts"}</h2>
+      <p class="meta">{R ? "Море в июле / в октябре" : "Sea in July / October"}</p>
+      <ul class="near">
+        {beaches.map((p) => <li><a href={urlPlace(lang, p)}>{nm(p, lang)}</a> <span class="meta">{f(val(p, 6, "sea"))}° / {f(val(p, 9, "sea"))}°</span></li>)}
+      </ul>
+    </aside>
+  </div>
+
+  <Faq title={R ? "Температура моря на Кипре: частые вопросы" : "Sea temperature in Cyprus: common questions"} items={faq} />
+  <Footer lang={lang} />
+</Base>
+<style>
+  .seat th a { color: inherit; text-decoration: none }
+  .seat td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1 }
+  .mlist { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 4px 16px }
+  .mlist li { display: flex; gap: 8px; align-items: baseline; border-top: 1px solid var(--line); padding: 5px 0 }
+  .mlist a { min-width: 6.5em; color: var(--ink) }
+  .near { margin: 0; padding: 0; list-style: none; columns: 2 150px; font-size: 14px }
+  .near li { padding: 3px 0; break-inside: avoid } .near a { color: var(--ink); text-decoration: none } .near a:hover { color: var(--accent) }
+</style>

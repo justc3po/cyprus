@@ -1,4 +1,36 @@
 ---
-import { urlHome } from "../lib/climate";
-return Astro.redirect(urlHome("en"));
+// Site root. GitHub Pages cannot redirect on the server, so this is a real page (TZ-18 in the Praslin audit): it carries
+// title, description, canonical to the English home and the Search Console / Yandex verification tags (they check the
+// property's root URL), then sends people on — Russian-speaking browsers to /ru/weather/, everyone else to /weather/.
+import { BASE, urlHome } from "../lib/climate";
+const abs = (p: string) => new URL(p, Astro.site).href;
+const env = import.meta.env;
+const en = urlHome("en"), ru = urlHome("ru");
 ---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cyprus weather now and by month</title>
+    <meta name="description" content="Cyprus weather now and month by month for 504 towns and villages: day and night temperature, sea temperature and rain. English and Russian." />
+    <link rel="canonical" href={abs(en)} />
+    <link rel="alternate" hreflang="en" href={abs(en)} />
+    <link rel="alternate" hreflang="ru" href={abs(ru)} />
+    <link rel="alternate" hreflang="x-default" href={abs(en)} />
+    <link rel="icon" href={`${BASE}/favicon.svg`} type="image/svg+xml" />
+    {env.PUBLIC_GSC_VERIFICATION && <meta name="google-site-verification" content={env.PUBLIC_GSC_VERIFICATION} />}
+    {env.PUBLIC_YANDEX_VERIFICATION && <meta name="yandex-verification" content={env.PUBLIC_YANDEX_VERIFICATION} />}
+    <script is:inline define:vars={{ en, ru }}>
+      // Accept-Language stand-in: the browser's preferred languages decide the target.
+      var langs = (navigator.languages || [navigator.language || ""]).join(",").toLowerCase();
+      location.replace(/(^|,)(ru|be|uk|kk)\b/.test(langs) ? ru : en);
+    </script>
+    <noscript><meta http-equiv="refresh" content={`0; url=${en}`} /></noscript>
+  </head>
+  <body style="font-family: system-ui, sans-serif; padding: 24px">
+    <h1>Cyprus weather</h1>
+    <p><a href={en}>Cyprus weather by month →</a></p>
+    <p lang="ru"><a href={ru}>Погода на Кипре по месяцам →</a></p>
+  </body>
+</html>
