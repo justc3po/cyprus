@@ -145,6 +145,10 @@ export const ru = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Насколько сильное солнце ${prep(p)}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `Сильнее всего солнце ${inM(o.m)}: в полдень УФ-индекс около ${o.uv} (${o.level}).` + (o.high ? ` УФ-индекс 6 и выше ${o.high} — в это время нужны солнцезащитный крем, головной убор и очки.` : " Серьёзная защита от солнца почти не нужна."),
       bestQ: (p: P) => `Когда лучше ехать ${acc(p)}?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `для пляжа — ${o.beach}`, o.hike && `для прогулок и походов — ${o.hike}`, o.sights && `для экскурсий — ${o.sights}`].filter(Boolean);
@@ -185,6 +189,10 @@ export const ru = {
         `На побережье днём около ${o.tx} °C, ночью ${o.tn} °C, поэтому подойдёт ${["лёгкая летняя одежда, головной убор и солнцезащитный крем; вечером тоже жарко", "летняя одежда днём и лёгкая кофта на вечер", "футболка днём, свитер или лёгкая куртка вечером", "тёплая куртка и закрытая обувь, особенно вечером и в горах"][o.wear]}.`,
     },
     home: {
+      uvQ: "Какой УФ-индекс на Кипре?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `На побережье полуденный УФ-индекс выше всего ${inM(o.max)} — около ${o.maxUv}, ниже всего ${inM(o.min)} — около ${o.minUv}. УФ-индекс 6 и выше ${o.high}: в это время нужны солнцезащитный крем, головной убор и очки.`,
       bestQ: "Когда лучше ехать на Кипр?",
       bestA: (o: { beach: S; mild: S }) => `Для пляжного отдыха — ${o.beach}: море теплее 22 °C, а жара не изнуряющая. Для прогулок и экскурсий — ${o.mild}, когда на побережье днём 17–29 °C и дождей мало.`,
       seaQ: "Когда на Кипре самое тёплое море?",

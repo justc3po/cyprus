@@ -184,7 +184,9 @@ export function islandMonth(m: number) {
 }
 export function islandStory(m: number, lang: Lang) {
   const i = islandMonth(m), f = (v: number | null) => fmt(v, lang);
-  return D[lang].islandStory({ m, tx: f(i.tx), tn: f(i.tn), sea: f(i.sea), rd: (i.rd ?? 0) < 0.5 ? undefined : f(i.rd), nic: f(i.nicosia), mt: f(i.mountains) });
+  const uv = i.uv ?? 0;
+  return D[lang].islandStory({ m, tx: f(i.tx), tn: f(i.tn), sea: f(i.sea), rd: (i.rd ?? 0) < 0.5 ? undefined : f(i.rd), nic: f(i.nicosia), mt: f(i.mountains) })
+    + " " + D[lang].story.uv(f(uv), uvLevel(uv, lang), uv < 3 ? 0 : uv < 6 ? 1 : 2);
 }
 
 export function nearestPlaces(p: Place, n = 8) {

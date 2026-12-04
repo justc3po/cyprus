@@ -152,6 +152,10 @@ export const hu = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Mennyire erős a nap ${loc(p)}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `A nap ${inM(o.m)} a legerősebb: délben az UV-index körülbelül ${o.uv} (${o.level}).` + (o.high ? ` Az UV-index ${o.high} 6 vagy annál magasabb, ilyenkor naptej, kalap és napszemüveg szükséges.` : " Erős napvédelemre ritkán van szükség."),
       bestQ: (p: P) => `Mikor érdemes ${ill(p)} utazni?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `strandoláshoz ${o.beach}`, o.hike && `sétákhoz és túrázáshoz ${o.hike}`, o.sights && `városnézéshez ${o.sights}`].filter(Boolean);
@@ -192,6 +196,10 @@ export const hu = {
         `A parton nappal kb. ${o.tx} °C, éjjel ${o.tn} °C van, ezért ${["könnyű nyári ruhát, kalapot és naptejet érdemes vinni; az esték is forrók", "nappalra nyári ruhát, estére egy vékony felsőt érdemes vinni", "nappalra pólót, estére pulóvert vagy könnyű dzsekit érdemes vinni", "meleg kabátot és zárt cipőt érdemes vinni, különösen éjszakára és a hegyekbe"][o.wear]}.`,
     },
     home: {
+      uvQ: "Mekkora az UV-index Cipruson?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `A tengerparton a déli UV-index ${inM(o.max)} a legmagasabb, körülbelül ${o.maxUv}, ${inM(o.min)} pedig a legalacsonyabb, körülbelül ${o.minUv}. ${cap(o.high)} 6 vagy annál magasabb, ilyenkor naptej, kalap és napszemüveg szükséges.`,
       bestQ: "Mikor érdemes Ciprusra utazni?",
       bestA: (o: { beach: S; mild: S }) => `Strandoláshoz ${o.beach} érdemes menni: a tenger 22 °C-nál melegebb, a hőség pedig elviselhető. Sétákhoz és városnézéshez ${o.mild} a legjobb, amikor a parton nappal 17–29 °C van, és kevés az eső.`,
       seaQ: "Mikor a legmelegebb a tenger Cipruson?",

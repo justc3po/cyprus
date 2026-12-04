@@ -11,7 +11,7 @@ const t = T[lang];
   <div class="tscroll">
     <table>
       <caption class="sr-only">{t.monthPage.tableCap(title)}</caption>
-      <thead><tr>{t.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+      <thead><tr>{[...t.cols, t.metrics.uv].map((c) => <th scope="col">{c}</th>)}</tr></thead>
       <tbody>
         {places.map((p) => {
           const tx = val(p, month, "tx");
@@ -19,7 +19,7 @@ const t = T[lang];
             <tr>
               <th scope="row"><span class="sw" style={`background:${colorFor("tx", tx)}`} aria-hidden="true"></span><a href={urlPlace(lang, p)}>{nm(p, lang)}</a></th>
               <td>{fmt(tx, lang)}</td><td>{fmt(val(p, month, "tn"), lang)}</td><td>{fmt(val(p, month, "sea"), lang)}</td>
-              <td>{fmt(val(p, month, "rd"), lang, 1)}</td><td>{fmt(val(p, month, "pr"), lang)}</td><td>{fmt(val(p, month, "hot"), lang, 1)}</td>
+              <td>{fmt(val(p, month, "rd"), lang, 1)}</td><td>{fmt(val(p, month, "pr"), lang)}</td><td>{fmt(val(p, month, "hot"), lang, 1)}</td><td>{fmt(val(p, month, "uv"), lang)}</td>
             </tr>
           );
         })}

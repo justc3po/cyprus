@@ -11,7 +11,7 @@ export const GET: APIRoute = ({ site }) => {
   const lines = [
     "# Cyprus weather",
     "",
-    `> Typical weather month by month and live forecasts for ${PLACES.length} towns and villages in Cyprus: day and night temperature, sea temperature, rain, best months for the beach and hiking. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> Typical weather month by month and live forecasts for ${PLACES.length} towns and villages in Cyprus: day and night temperature, sea temperature, rain, UV index, best months for the beach and hiking. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
     "## Main pages",
     `- [Cyprus weather by month](${a(urlHome("en"))}): island map, month-by-month table, FAQ`,

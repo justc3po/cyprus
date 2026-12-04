@@ -143,6 +143,10 @@ export const fr = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Le soleil est-il fort à ${p.n}\u202f?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `Le soleil est le plus fort ${inM(o.m)}\u202f: à midi, l'indice UV atteint environ ${o.uv} (${o.level}).` + (o.high ? ` L'indice UV est de 6 ou plus ${o.high}\u202f: crème solaire, chapeau et lunettes de soleil sont alors indispensables.` : " Une forte protection solaire est rarement nécessaire."),
       bestQ: (p: P) => `Quand partir à ${p.n} ?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `${o.beach} pour la plage`, o.hike && `${o.hike} pour la marche et la randonnée`, o.sights && `${o.sights} pour les visites`].filter(Boolean);
@@ -183,6 +187,10 @@ export const fr = {
         `Sur la côte, il fait environ ${o.tx} °C le jour et ${o.tn} °C la nuit : prévoyez ${["des vêtements d'été légers, un chapeau et de la crème solaire ; les soirées restent chaudes", "des vêtements d'été pour la journée et une petite laine pour le soir", "un t-shirt le jour et un pull ou une veste légère le soir", "une veste chaude et des chaussures fermées, surtout le soir et en montagne"][o.wear]}.`,
     },
     home: {
+      uvQ: "Quel est l'indice UV à Chypre\u202f?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `Sur la côte, l'indice UV de midi est le plus élevé ${inM(o.max)}, environ ${o.maxUv}, et le plus bas ${inM(o.min)}, environ ${o.minUv}. Il est de 6 ou plus ${o.high}\u202f: crème solaire, chapeau et lunettes de soleil sont alors indispensables.`,
       bestQ: "Quand partir à Chypre ?",
       bestA: (o: { beach: S; mild: S }) => `Pour des vacances à la plage, partez ${o.beach} : la mer dépasse 22 °C et la chaleur reste supportable. Pour la marche et les visites, partez ${o.mild}, quand la côte affiche 17–29 °C le jour et qu'il pleut peu.`,
       seaQ: "Quand la mer est-elle la plus chaude à Chypre ?",

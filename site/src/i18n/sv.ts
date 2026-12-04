@@ -140,6 +140,10 @@ export const sv = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Hur stark är solen i ${p.n}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `Solen är starkast ${inM(o.m)}: mitt på dagen är UV-index omkring ${o.uv} (${o.level}).` + (o.high ? ` UV-index är 6 eller högre ${o.high}, och då behövs solkräm, hatt och solglasögon.` : " Kraftigt solskydd behövs sällan."),
       bestQ: (p: P) => `När är bästa tiden att resa till ${p.n}?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `för stranden ${o.beach}`, o.hike && `för promenader och vandring ${o.hike}`, o.sights && `för sightseeing ${o.sights}`].filter(Boolean);
@@ -180,6 +184,10 @@ export const sv = {
         `Vid kusten är det omkring ${o.tx} °C på dagen och ${o.tn} °C på natten, så packa ${["lätta sommarkläder, solhatt och solskydd; även kvällarna är heta", "sommarkläder för dagen och ett lätt plagg till kvällen", "t-shirt på dagen och en tröja eller tunn jacka på kvällen", "en varm jacka och stängda skor, särskilt på kvällen och i bergen"][o.wear]}.`,
     },
     home: {
+      uvQ: "Hur högt är UV-index på Cypern?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `Vid kusten är UV-index mitt på dagen högst ${inM(o.max)}, omkring ${o.maxUv}, och lägst ${inM(o.min)}, omkring ${o.minUv}. Det är 6 eller högre ${o.high}, och då behövs solkräm, hatt och solglasögon.`,
       bestQ: "När är bästa tiden att resa till Cypern?",
       bestA: (o: { beach: S; mild: S }) => `För en strandsemester, åk ${o.beach}: havet är varmare än 22 °C och värmen går att stå ut med. För promenader och sightseeing, åk ${o.mild}, när det är 17–29 °C på dagen vid kusten och lite regn.`,
       seaQ: "När är havet varmast på Cypern?",

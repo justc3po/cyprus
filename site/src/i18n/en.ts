@@ -182,6 +182,10 @@ export const en = {
   /* ---------- FAQ (questions and answers built from the page's own numbers) ---------- */
   faq: {
     place: {
+      uvQ: (p: P) => `How strong is the sun in ${p.n}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `The sun is strongest ${inM(o.m)}, when the midday UV index reaches about ${o.uv} (${o.level}).` + (o.high ? ` It is 6 or higher ${o.high}, when you need sunscreen, a hat and sunglasses.` : " Strong sun protection is rarely needed."),
       bestQ: (p: P) => `When is the best time to visit ${p.n}?`,
       /** beach/hike/sights: month phrases, any may be missing. warm/cold: month indexes. */
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
@@ -231,6 +235,10 @@ export const en = {
         `The coast is about ${o.tx} °C by day and ${o.tn} °C at night, so pack ${["light summer clothes, a hat and sunscreen; evenings stay hot", "summer clothes by day and a light layer for the evening", "a T-shirt by day and a sweater or light jacket at night", "a warm jacket and closed shoes, especially at night and in the mountains"][o.wear]}.`,
     },
     home: {
+      uvQ: "What is the UV index in Cyprus?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `On the coast the midday UV index is highest ${inM(o.max)}, at about ${o.maxUv}, and lowest ${inM(o.min)}, at about ${o.minUv}. It is 6 or higher ${o.high}, when you need sunscreen, a hat and sunglasses.`,
       bestQ: "When is the best time to visit Cyprus?",
       /** beach, mild: month phrases. */
       bestA: (o: { beach: S; mild: S }) => `For a beach holiday, go ${o.beach}: the sea is above 22 °C and the heat is bearable. For walking and sightseeing, go ${o.mild}, when the coast is 17–29 °C by day with little rain.`,

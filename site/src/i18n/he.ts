@@ -141,6 +141,10 @@ export const he = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `כמה חזקה השמש ${at(p.n)}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `השמש חזקה במיוחד ${inM(o.m)}: בצהריים מדד ה־UV מגיע לכ־${o.uv} (${o.level}).` + (o.high ? ` מדד ה־UV הוא 6 ומעלה ${o.high}, ואז צריך קרם הגנה, כובע ומשקפי שמש.` : " כמעט אין צורך בהגנה חזקה מהשמש."),
       bestQ: (p: P) => `מתי הכי כדאי לבקר ${at(p.n)}?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `לחוף ${o.beach}`, o.hike && `להליכות ולטיולים ${o.hike}`, o.sights && `לסיורים ${o.sights}`].filter(Boolean);
@@ -181,6 +185,10 @@ export const he = {
         `בחוף כ־${o.tx} °C ביום ו־${o.tn} °C בלילה, אז כדאי לארוז ${["בגדי קיץ קלים, כובע וקרם הגנה; גם הערבים נשארים חמים", "בגדי קיץ ליום ושכבה קלה לערב", "חולצת טי ליום וסוודר או ז׳קט קל ללילה", "מעיל חם ונעליים סגורות, במיוחד בלילה ובהרים"][o.wear]}.`,
     },
     home: {
+      uvQ: "מה מדד ה־UV בקפריסין?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `בחוף מדד ה־UV בצהריים הגבוה ביותר ${inM(o.max)}, כ־${o.maxUv}, והנמוך ביותר ${inM(o.min)}, כ־${o.minUv}. המדד הוא 6 ומעלה ${o.high}, ואז צריך קרם הגנה, כובע ומשקפי שמש.`,
       bestQ: "מתי הכי כדאי לטוס לקפריסין?",
       bestA: (o: { beach: S; mild: S }) => `לחופשת חוף כדאי לבוא ${o.beach}: הים חם מ־22 °C והחום עדיין נסבל. להליכות ולסיורים כדאי לבוא ${o.mild}, כשבחוף 17–29 °C ביום ויורד מעט גשם.`,
       seaQ: "מתי הים הכי חמים בקפריסין?",

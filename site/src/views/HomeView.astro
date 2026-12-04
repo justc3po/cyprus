@@ -39,6 +39,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
         <div class="stat sea"><b>{fmt(i.sea, lang)}°</b><span>{t.stat.sea}</span></div>
         <div class="stat"><b>{fmt(i.rd, lang, 1)}</b><span>{t.stat.rd}</span></div>
         <div class="stat"><b>{fmt(i.mountains, lang)}°</b><span>{t.troodos}</span></div>
+        <div class="stat uv"><b>{fmt(i.uv, lang)}</b><span>{t.stat.uv}</span></div>
       </div>
       <p>{islandStory(month, lang)}</p>
     </aside>
@@ -85,4 +86,4 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
 </Base>
 <style>
   .brief { max-width: none } .brief p { max-width: 75ch }
-  .guides { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; font-weight: 500 }.side { display: flex; flex-direction: column; gap: 12px } .side h2 a { color: inherit; text-decoration: none } .side p { margin: 0 }</style>
+  .guides { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; font-weight: 500 } .side .stats { grid-template-columns: repeat(3, minmax(0, 1fr)) } .side { display: flex; flex-direction: column; gap: 12px } .side h2 a { color: inherit; text-decoration: none } .side p { margin: 0 }</style>

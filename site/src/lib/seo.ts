@@ -83,6 +83,9 @@ export function placeFaq(p: Place, lang: Lang): QA[] {
     { q: d.bestQ(P), a: d.bestA({ beach: ph(b.beach), hike: ph(b.hike), sights: ph(b.sights), warm, tx: f(tx[warm]), cold, tn: f(tn[cold]) }) },
     { q: d.hotQ(P), a: d.hotA({ m: warm, tx: f(tx[warm]), tn: f(tn[warm]), hot: hot >= 1 ? f(hot) : undefined }) },
   ];
+  // The sun: the month with the highest midday UV and the months when it is 6 or more (WHO "high" and above).
+  const uv = M.map((m) => val(p, m, "uv")!), uvTop = M.reduce((a, m) => (uv[m] > uv[a] ? m : a), 0);
+  out.push({ q: d.uvQ(P), a: d.uvA({ m: uvTop, uv: f(uv[uvTop]), level: uvLevel(uv[uvTop], lang), high: ph(M.filter((m) => uv[m] >= 5.5)) }) });
   const s = seaPoint(p);
   if (s) {
     const sea = M.map((m) => s.m[m]);
@@ -117,12 +120,14 @@ export function homeFaq(lang: Lang): QA[] {
   const hot = M.reduce((a, m) => ((im[m].tx ?? 0) > (im[a].tx ?? 0) ? m : a), 0);
   const seaMax = M.reduce((a, m) => ((im[m].sea ?? 0) > (im[a].sea ?? 0) ? m : a), 0);
   const swim = M.filter((m) => (im[m].sea ?? 0) >= 22);
+  const uvMax = M.reduce((a, m) => ((im[m].uv ?? 0) > (im[a].uv ?? 0) ? m : a), 0), uvMin = M.reduce((a, m) => ((im[m].uv ?? 99) < (im[a].uv ?? 99) ? m : a), 0);
   const iv = islandVerdicts();
   const troodos = placeByName("Troodos")!;
   return [
     { q: d.bestQ, a: d.bestA({ beach: when(lang, iv.filter((x) => x.comfy).map((x) => x.m)), mild: when(lang, iv.filter((x) => x.sights).map((x) => x.m)) }) },
     { q: d.seaQ, a: d.seaA({ m: seaMax, sea: f(im[seaMax].sea), swim: when(lang, swim) }) },
     { q: d.hotQ, a: d.hotA({ m: hot, tx: f(im[hot].tx), tn: f(im[hot].tn), nic: f(im[hot].nicosia) }) },
+    { q: d.uvQ, a: d.uvA({ max: uvMax, maxUv: f(im[uvMax].uv), min: uvMin, minUv: f(im[uvMin].uv), high: when(lang, M.filter((m) => (im[m].uv ?? 0) >= 5.5)) }) },
     { q: d.snowQ, a: d.snowA({ tx: f(val(troodos, 0, "tx")), tn: f(val(troodos, 0, "tn")), frost: f(M.reduce((s, m) => s + (val(troodos, m, "frost") ?? 0), 0)) }) },
   ].map(clean);
 }

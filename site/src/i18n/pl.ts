@@ -156,6 +156,10 @@ export const pl = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Jak mocne jest słońce w ${loc(p)}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `Słońce jest najsilniejsze ${inM(o.m)}: w południe indeks UV wynosi około ${o.uv} (${o.level}).` + (o.high ? ` Indeks UV wynosi 6 lub więcej ${o.high} – wtedy potrzebne są krem z filtrem, kapelusz i okulary przeciwsłoneczne.` : " Silna ochrona przed słońcem rzadko jest potrzebna."),
       bestQ: (p: P) => `Kiedy najlepiej pojechać do ${gen(p)}?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `na plażę – ${o.beach}`, o.hike && `na spacery i wędrówki – ${o.hike}`, o.sights && `na zwiedzanie – ${o.sights}`].filter(Boolean);
@@ -196,6 +200,10 @@ export const pl = {
         `Na wybrzeżu jest około ${o.tx} °C w dzień i ${o.tn} °C w nocy, więc warto zabrać ${["lekkie letnie ubrania, nakrycie głowy i krem z filtrem; wieczory też są gorące", "letnie ubrania na dzień i lekki sweter lub bluzę na wieczór", "T-shirt na dzień i sweter lub lekką kurtkę na noc", "ciepłą kurtkę i zakryte buty, zwłaszcza na noc i w góry"][o.wear]}.`,
     },
     home: {
+      uvQ: "Jaki jest indeks UV na Cyprze?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `Na wybrzeżu indeks UV w południe jest najwyższy ${inM(o.max)} – około ${o.maxUv} – a najniższy ${inM(o.min)}, około ${o.minUv}. Indeks wynosi 6 lub więcej ${o.high} – wtedy potrzebne są krem z filtrem, kapelusz i okulary przeciwsłoneczne.`,
       bestQ: "Kiedy najlepiej jechać na Cypr?",
       bestA: (o: { beach: S; mild: S }) => `Na wypoczynek na plaży najlepiej jechać ${o.beach}: woda ma ponad 22 °C, a upał da się wytrzymać. Na spacery i zwiedzanie – ${o.mild}, gdy na wybrzeżu jest w dzień 17–29 °C i niewiele pada.`,
       seaQ: "Kiedy morze na Cyprze jest najcieplejsze?",

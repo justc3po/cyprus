@@ -140,6 +140,10 @@ export const de = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Wie stark ist die Sonne in ${p.n}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `Am stärksten ist die Sonne ${inM(o.m)}: Mittags erreicht der UV-Index etwa ${o.uv} (${o.level}).` + (o.high ? ` Bei 6 oder mehr liegt er ${o.high}, dann sind Sonnencreme, Hut und Sonnenbrille nötig.` : " Starker Sonnenschutz ist selten nötig."),
       bestQ: (p: P) => `Wann ist die beste Reisezeit für ${p.n}?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `für den Strand ${o.beach}`, o.hike && `für Spaziergänge und Wanderungen ${o.hike}`, o.sights && `für Besichtigungen ${o.sights}`].filter(Boolean);
@@ -180,6 +184,10 @@ export const de = {
         `An der Küste sind es tagsüber etwa ${o.tx} °C und nachts ${o.tn} °C. Ins Gepäck gehören daher ${["leichte Sommerkleidung, ein Hut und Sonnencreme; auch die Abende bleiben heiß", "Sommerkleidung für den Tag und etwas Leichtes zum Überziehen für den Abend", "ein T-Shirt für den Tag und ein Pullover oder eine leichte Jacke für die Nacht", "eine warme Jacke und geschlossene Schuhe, vor allem für die Nacht und die Berge"][o.wear]}.`,
     },
     home: {
+      uvQ: "Wie hoch ist der UV-Index auf Zypern?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `An der Küste ist der UV-Index mittags ${inM(o.max)} am höchsten, mit etwa ${o.maxUv}, und ${inM(o.min)} am niedrigsten, mit etwa ${o.minUv}. Bei 6 oder mehr liegt er ${o.high}, dann sind Sonnencreme, Hut und Sonnenbrille nötig.`,
       bestQ: "Wann ist die beste Reisezeit für Zypern?",
       bestA: (o: { beach: S; mild: S }) => `Für einen Strandurlaub reist man am besten ${o.beach}: Das Meer ist wärmer als 22 °C und die Hitze erträglich. Für Wanderungen und Besichtigungen eignet sich die Zeit ${o.mild}, wenn es an der Küste tagsüber 17–29 °C hat und wenig regnet.`,
       seaQ: "Wann ist das Meer auf Zypern am wärmsten?",

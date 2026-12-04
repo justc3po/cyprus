@@ -152,6 +152,10 @@ export const ro = {
 
   faq: {
     place: {
+      uvQ: (p: P) => `Cât de puternic este soarele ${at(p)}?`,
+      /** m: month the sun is strongest; high: month phrase when the UV index is 6 or more (may be missing). */
+      uvA: (o: { m: number; uv: S; level: S; high?: S }) =>
+        `Soarele este cel mai puternic ${inM(o.m)}: la prânz, indicele UV ajunge la circa ${o.uv} (${o.level}).` + (o.high ? ` Indicele UV este 6 sau mai mare ${o.high}, iar atunci ai nevoie de cremă de protecție solară, pălărie și ochelari de soare.` : " Protecția solară puternică este rareori necesară."),
       bestQ: (p: P) => `Care este cea mai bună perioadă pentru a merge la ${p.n}?`,
       bestA: (o: { beach?: S; hike?: S; sights?: S; warm: number; tx: S; cold: number; tn: S }) => {
         const parts = [o.beach && `pentru plajă ${o.beach}`, o.hike && `pentru plimbări și drumeții ${o.hike}`, o.sights && `pentru vizitarea obiectivelor ${o.sights}`].filter(Boolean);
@@ -192,6 +196,10 @@ export const ro = {
         `Pe litoral sunt circa ${o.tx} °C ziua și ${o.tn} °C noaptea, așa că ia ${["haine lejere de vară, o pălărie și cremă cu protecție solară; și serile sunt fierbinți", "haine de vară pentru zi și ceva subțire pentru seară", "un tricou pentru zi și un pulover sau o jachetă subțire pentru seară", "o jachetă călduroasă și încălțăminte închisă, mai ales pentru seară și pentru munte"][o.wear]}.`,
     },
     home: {
+      uvQ: "Care este indicele UV în Cipru?",
+      /** max/min: months with the highest and lowest midday UV on the coast; high: month phrase when it is 6 or more. */
+      uvA: (o: { max: number; maxUv: S; min: number; minUv: S; high: S }) =>
+        `Pe litoral, indicele UV la prânz este cel mai mare ${inM(o.max)}, circa ${o.maxUv}, și cel mai mic ${inM(o.min)}, circa ${o.minUv}. Indicele este 6 sau mai mare ${o.high}, iar atunci ai nevoie de cremă de protecție solară, pălărie și ochelari de soare.`,
       bestQ: "Care este cea mai bună perioadă pentru a vizita Ciprul?",
       bestA: (o: { beach: S; mild: S }) => `Pentru o vacanță la plajă, mergi ${o.beach}: marea are peste 22 °C, iar căldura e suportabilă. Pentru plimbări și vizitarea obiectivelor, mergi ${o.mild}, când pe litoral sunt 17–29 °C ziua și plouă puțin.`,
       seaQ: "Când este marea cea mai caldă în Cipru?",

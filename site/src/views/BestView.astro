@@ -48,12 +48,12 @@ const yes = "✓";
     <div class="tscroll">
       <table>
         <caption class="sr-only">{bp.tableCap}</caption>
-        <thead><tr>{bp.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <thead><tr>{[...bp.cols.slice(0, 5), t.metrics.uv, ...bp.cols.slice(5)].map((c) => <th scope="col">{c}</th>)}</tr></thead>
         <tbody>
           {v.map((x) => (
             <tr>
               <th scope="row"><a href={urlMonth(lang, x.m)}><span class="lg">{t.monthName[x.m]}</span><span class="sm">{t.months[x.m]}</span></a></th>
-              <td>{f(x.i.tx)}</td><td>{f(x.i.tn)}</td><td>{f(x.i.sea)}</td><td>{f(x.i.rd, 1)}</td>
+              <td>{f(x.i.tx)}</td><td>{f(x.i.tn)}</td><td>{f(x.i.sea)}</td><td>{f(x.i.rd, 1)}</td><td>{f(x.i.uv)}</td>
               <td class="ok">{x.beach ? (x.comfy ? yes : bp.hotMark) : "–"}</td><td class="ok">{x.sights ? yes : "–"}</td><td class="ok">{x.hike ? yes : "–"}</td>
             </tr>
           ))}

@@ -63,7 +63,7 @@ function frame(lang: Lang, kicker: string, title: string, sub: string, bottom: N
 const upper = (s: string, lang: Lang) => (lang === "el" ? s.normalize("NFD").replace(/\u0301/g, "").normalize("NFC") : s).toLocaleUpperCase(lang);
 
 const stat = (v: string, label: string, color: string) =>
-  h("div", { flexDirection: "column", borderTop: `5px solid ${color}`, paddingTop: 10, minWidth: 190 },
+  h("div", { flexDirection: "column", borderTop: `5px solid ${color}`, paddingTop: 10, minWidth: 180 },
     h("div", { fontSize: 58, fontFamily: DISPLAY, fontWeight: 800, color: INK }, v),
     h("div", { fontSize: 24, fontWeight: 500, color: MUTED }, label));
 
@@ -75,7 +75,7 @@ export async function placeCard(p: Place, lang: Lang) {
 export async function monthCard(m: number, lang: Lang) {
   const t = T[lang], o = t.og.month, i = islandMonth(m);
   return render(frame(lang, o.kicker, t.monthName[m], o.sub,
-    h("div", { gap: 36 }, stat(`${fmt(i.tx, lang)}°`, o.day, BAND), stat(`${fmt(i.tn, lang)}°`, o.night, "#d6e0e4"), stat(`${fmt(i.sea, lang)}°`, o.sea, SEA), stat(fmt(i.rd, lang, 0), o.rain, "#7fa9c9"))));
+    h("div", { gap: 28 }, stat(`${fmt(i.tx, lang)}°`, o.day, BAND), stat(`${fmt(i.tn, lang)}°`, o.night, "#d6e0e4"), stat(`${fmt(i.sea, lang)}°`, o.sea, SEA), stat(fmt(i.rd, lang, 0), o.rain, "#7fa9c9"), stat(fmt(i.uv, lang, 0), t.stat.uv, "#9b5fc0"))));
 }
 export async function homeCard(lang: Lang) {
   const o = T[lang].og.home;
