@@ -1,0 +1,42 @@
+---
+// Cars from the search snapshot. Inside the Localrent widget it is what crawlers and visitors see until the live
+// widget mounts (the widget then draws its own Shadow DOM over it); on pages without a widget it stands alone.
+import { fmt, type Lang } from "../../lib/climate";
+import { R, money, type Car } from "../../lib/rental";
+interface Props { lang: Lang; cars: Car[]; title: string; note: string }
+const { lang, cars, title, note } = Astro.props;
+const u = R[lang].ui;
+---
+<div class="fleet">
+  <h3>{title}</h3>
+  <p class="meta">{note}</p>
+  <ul class="cars">
+    {cars.map((c) => (
+      <li class="car">
+        {c.photo && <img src={c.photo} alt={c.name} width="240" height="160" loading="lazy" decoding="async" />}
+        <b class="cn">{c.name}{c.year ? <span class="meta"> {c.year}</span> : null}</b>
+        <span class="cf">{[c.seats ? u.seats(c.seats) : "", c.transmission === "automatic" ? u.auto : c.transmission === "manual" ? u.manual : ""].filter(Boolean).join(" · ")}</span>
+        <span class="cp"><span class="meta">{u.from}</span> <b>{money(c.pricePerDay, lang)}</b> <span class="meta">{u.perDay}</span></span>
+        <span class="badges">
+          {c.deposit === 0 ? <i class="ok">{u.noDeposit}</i> : c.deposit ? <i>{u.deposit(fmt(c.deposit, lang))}</i> : null}
+          {!c.creditCard && <i class="ok">{u.noCard}</i>}
+          {c.freeCancel && <i>{u.freeCancel}</i>}
+        </span>
+      </li>
+    ))}
+  </ul>
+</div>
+<style>
+  .fleet { display: flex; flex-direction: column; gap: 8px }
+  .fleet h3 { font: 700 18px/1.2 var(--font-display); margin: 0 }
+  .fleet p { margin: 0 }
+  .cars { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 12px }
+  .car { border: 1px solid var(--line); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px; background: var(--surface) }
+  .car img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; background: #fff; border-radius: 6px }
+  .cn { font: 600 15px/1.25 var(--font-display) }
+  .cf { font-size: 13px; color: var(--muted) }
+  .cp b { font: 700 20px var(--font-display) }
+  .badges { display: flex; flex-wrap: wrap; gap: 4px }
+  .badges i { font: normal 500 11.5px/1 var(--font-body); border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; color: var(--muted) }
+  .badges i.ok { border-color: var(--accent); color: var(--accent) }
+</style>

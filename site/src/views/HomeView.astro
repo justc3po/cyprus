@@ -6,6 +6,7 @@ import NowStrip from "../components/NowStrip.astro";
 import Faq from "../components/Faq.astro";
 import { homeFaq, faqLd, websiteLd, when, islandVerdicts } from "../lib/seo";
 import { LI, alts } from "../i18n";
+import { R as RENT, urlRent } from "../lib/rental";
 import { urlSea, urlBest, urlMethod } from "../lib/pages";
 import { T, PLACES, BASE, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
 
@@ -80,6 +81,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
       <li><a href={urlBest(lang)}>{h.guides.best} {fwd}</a></li>
       <li><a href={urlSea(lang)}>{h.guides.sea} {fwd}</a></li>
       <li><a href={urlMethod(lang)}>{h.guides.method} {fwd}</a></li>
+      {RENT[lang] && <li><a href={urlRent(lang)}>{RENT[lang].hub.h1} {fwd}</a></li>}
     </ul>
   </section>
   <Faq title={h.faqTitle} items={faq} />

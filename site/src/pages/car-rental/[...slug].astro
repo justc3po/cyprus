@@ -1,0 +1,9 @@
+---
+import RentView from "../../views/RentView.astro";
+import { RENT_PAGES, type RentPage } from "../../lib/rental";
+export function getStaticPaths() {
+  return RENT_PAGES.map((page) => ({ params: { slug: page.slug || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: RentPage };
+---
+<RentView lang="en" page={page} />

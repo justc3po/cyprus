@@ -5,12 +5,16 @@ import PageHead from "../components/PageHead.astro";
 import { T, type Lang } from "../lib/climate";
 import { urlPrivacy } from "../lib/pages";
 import { alts } from "../i18n";
+import { R as RENT } from "../lib/rental";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang], d = t.privacy;
+// The rental widget note goes in before the last section (Contact).
+const body = d.body("https://github.com/justc3po/cyprus/issues"), cut = body.lastIndexOf("<h2>");
+const html = RENT[lang] ? body.slice(0, cut) + RENT[lang].privacy + "\n" + body.slice(cut) : body;
 ---
 <Base lang={lang} title={`${d.title} · ${t.site}`} description={d.desc} path={urlPrivacy(lang)} alt={alts(urlPrivacy)} robots="noindex, follow">
   <PageHead lang={lang} title={d.title} crumbs={[{ href: urlPrivacy(lang), label: d.title }]} noMonths />
-  <article class="card pad prose" set:html={d.body("https://github.com/justc3po/cyprus/issues")} />
+  <article class="card pad prose" set:html={html} />
 </Base>

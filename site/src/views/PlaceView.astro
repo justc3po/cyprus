@@ -7,8 +7,9 @@ import NowWidget from "../components/NowWidget.astro";
 import Faq from "../components/Faq.astro";
 import { urlBest } from "../lib/pages";
 import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath } from "../lib/seo";
-import { T, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, seaName, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
+import { T, BY_SLUG, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, seaName, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
 import { LI, alts } from "../i18n";
+import { R as RENT, CITIES, nearestRentCity, urlRent } from "../lib/rental";
 
 interface Props { lang: Lang; place: Place }
 const { lang, place: p } = Astro.props;
@@ -22,6 +23,7 @@ const warmest = M.reduce((a, m) => (val(p, m, "tx")! > val(p, a, "tx")! ? m : a)
 const coolest = M.reduce((a, m) => (val(p, m, "tx")! < val(p, a, "tx")! ? m : a), 0);
 // The name in another script next to the local one: English for non-Latin languages, Greek for the rest.
 const extra = ["ru", "el", "he"].includes(lang) ? (p.en !== name ? p.en : "") : (p.el && p.el !== name ? p.el : "");
+const rc = RENT[lang] ? nearestRentCity(p) : null, rcPlace = rc ? BY_SLUG.get(rc) : undefined;
 const pp = t.placePage, fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const meta = [extra, t.kind[p.kind], t.alt(p.alt), p.coast <= 2 ? t.coast : t.inland(Math.round(p.coast))].filter(Boolean).join(" · ");
 const seaMax = sp ? Math.max(...M.map((m) => val(p, m, "sea") ?? -99)) : null;
@@ -75,6 +77,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
       {sp && val(p, 6, "sea") != null && <p class="meta">{pp.seaLine(p.coast <= 3 ? t.stat.sea : t.seaAt(seaName(sp, lang)), fmt(val(p, 6, "sea"), lang), fmt(val(p, 0, "sea"), lang))}</p>}
       <h2>{t.nearby}</h2>
       <p class="meta">{pp.nearbyNote}</p>
+      {rc && rcPlace && <p class="rentnear"><a href={urlRent(lang, rc)}><b>{RENT[lang].ui.rentNear(name)}</b> <span class="meta">{RENT[lang].ui.rentFrom(nm(rcPlace, lang), fmt(CITIES[rc].minDay, lang, CITIES[rc].minDay < 20 && CITIES[rc].minDay % 1 ? 2 : 0))}</span> {fwd}</a></p>}
       <ul class="near">{nearestPlaces(p).map((q) => <li><a href={urlPlace(lang, q)}>{nm(q, lang)}</a> <span class="meta">{fmt(val(q, 6, "tx"), lang)}° / {fmt(val(q, 0, "tx"), lang)}°</span></li>)}</ul>
     </aside>
   </div>
@@ -103,6 +106,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
 </Base>
 <style>
   .col { display: flex; flex-direction: column; gap: 12px }
+  .rentnear { margin: 0; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px } .rentnear a { color: var(--ink); text-decoration: none; display: flex; flex-direction: column; gap: 2px } .rentnear a:hover b { color: var(--accent) }
   .near { margin: 0; padding: 0; list-style: none; columns: 2 140px; font-size: 14px }
   .near li { padding: 3px 0; break-inside: avoid } .near a { color: var(--ink); text-decoration: none } .near a:hover { color: var(--accent) }
   .mpanels { display: flex; flex-direction: column; gap: 10px }

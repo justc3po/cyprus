@@ -3,11 +3,13 @@
 // The menu is a <details> disclosure: it works without JavaScript; the place page script keeps the month hash on its links.
 import { T, urlHome, ISLAND_MINI, type Lang } from "../lib/climate";
 import { LANGS, LI } from "../i18n";
+import { R, urlRent } from "../lib/rental";
 
 interface Props { lang: Lang; alt: Partial<Record<Lang, string>> }
 const { lang, alt } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
+const inRent = Astro.url.pathname.includes("/car-rental/");
 ---
 <header class="site">
   <div class="bar">
@@ -16,7 +18,8 @@ const others = LANGS.filter((l) => alt[l.code]);
       <span>{t.home}</span>
     </a>
     <nav class="sect" aria-label={t.ui.sections}>
-      <a href={urlHome(lang)} aria-current="true">{t.weather}</a>
+      <a href={urlHome(lang)} aria-current={inRent ? undefined : "true"}>{t.weather}</a>
+      {R[lang] && <a href={urlRent(lang)} aria-current={inRent ? "true" : undefined}>{R[lang].nav}</a>}
     </nav>
     <details class="langmenu">
       <summary aria-label={`${t.ui.language}: ${LI[lang].name}`}>

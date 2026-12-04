@@ -1,0 +1,26 @@
+---
+// Localrent white-label search (the same widget as on Praslin): loader + <lr-whitelabel>, settings as attributes.
+// The car grid sits inside the tag: crawlers and visitors without JavaScript see it; when the widget mounts it draws
+// its Shadow DOM over the grid. If the widget fails to load, the grid simply stays.
+import CarGrid from "./CarGrid.astro";
+import { R, AFFILIATE, WIDGET_COUNTRY, type Car, type RentPage } from "../../lib/rental";
+import type { Lang } from "../../lib/climate";
+interface Props { lang: Lang; page: RentPage; cars: Car[]; gridTitle: string; gridNote: string }
+const { lang, page, cars, gridTitle, gridNote } = Astro.props;
+const u = R[lang].ui;
+const w = page.widget!;
+// Pickup point (airport): the widget reads pp_ids / dp_ids from initfilters; the return point is the same airport.
+const place = (w.placeIds ?? []).flatMap((id) => [`pp_ids%5B%5D=${id}`, `dp_ids%5B%5D=${id}`]).join("&");
+const initfilters = [w.filters, place].filter(Boolean).join("&") || undefined;
+---
+<section class="card pad rentw" id="search" aria-labelledby="rw-h">
+  <h2 id="rw-h">{u.widgetH}</h2>
+  <p class="meta">{u.widgetNote}</p>
+  <script is:inline src="https://static.localrent.com/wl/loader.js" async></script>
+  <lr-whitelabel country={WIDGET_COUNTRY} city={w.city} locale={lang} affiliate={AFFILIATE} initfilters={initfilters} zindex="10000"><CarGrid lang={lang} cars={cars} title={gridTitle} note={gridNote} /></lr-whitelabel>
+</section>
+<style>
+  .rentw { display: flex; flex-direction: column; gap: 10px; min-height: 600px }
+  .rentw > p { margin: 0 }
+  lr-whitelabel { display: block }
+</style>

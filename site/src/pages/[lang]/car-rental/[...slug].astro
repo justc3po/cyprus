@@ -1,0 +1,10 @@
+---
+import RentView from "../../../views/RentView.astro";
+import { RENT_PAGES, RENT_LANGS, type RentPage } from "../../../lib/rental";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return RENT_LANGS.filter((l) => l !== "en").flatMap((lang) => RENT_PAGES.map((page) => ({ params: { lang, slug: page.slug || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: RentPage };
+---
+<RentView lang={Astro.params.lang as Lang} page={page} />

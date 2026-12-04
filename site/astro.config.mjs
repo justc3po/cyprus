@@ -15,7 +15,7 @@ export default defineConfig({
     sitemap({
       i18n: { defaultLocale: "en", locales: Object.fromEntries(langs.map((l) => [l.code, l.code])) },
       // keep out: the root redirect, the 404 page and noindex pages (privacy)
-      filter: (page) => !/\/404\/?$/.test(page) && !/\/privacy\/$/.test(page) && /\/weather\//.test(page),
+      filter: (page) => !/\/404\/?$/.test(page) && !/\/privacy\/$/.test(page) && /\/(weather|car-rental)\//.test(page),
     }),
   ],
 });

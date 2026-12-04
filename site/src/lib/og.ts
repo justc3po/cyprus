@@ -93,3 +93,17 @@ export async function guideCard(key: "sea-temperature" | "best-time", lang: Lang
   const o = key === "sea-temperature" ? og.sea : og.best;
   return render(frame(lang, o.kicker, o.title, o.sub, key === "sea-temperature" ? bars(lang, M.map((m) => islandMonth(m).sea), "sea") : bars(lang, M.map((m) => islandMonth(m).tx))));
 }
+
+/** Car rental pages: title, the numbers from the search snapshot (none for guides). */
+export async function rentCard(p: import("./rental").RentPage, lang: Lang) {
+  const { R, statsFor, pageNames } = await import("./rental");
+  const { BY_SLUG } = await import("./climate");
+  const r = R[lang], t = T[lang];
+  const { h1 } = pageNames(lang, p, (s) => (BY_SLUG.get(s) ? nm(BY_SLUG.get(s)!, lang) : s));
+  const st = p.kind === "guide" ? null : statsFor(lang, p);
+  const bottom = st
+    ? h("div", { gap: 28 }, stat(fmt(st.count, lang), r.ui.stats.cars, BAND), stat(`€${st.from}`, r.ui.stats.from, SEA), stat(st.noDeposit, r.ui.stats.noDeposit, "#7fa9c9"), stat(st.automatic, r.ui.stats.automatic, "#9b5fc0"))
+    : h("div", {});
+  const dot = p.place ? BY_SLUG.get(p.place) : undefined;
+  return render(frame(lang, `${t.country} · ${r.nav}`, h1, st ? r.ui.statsH(p.city ? (dot ? nm(dot, lang) : h1) : t.country) : r.ui.guidesH, bottom, dot));
+}

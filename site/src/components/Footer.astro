@@ -1,12 +1,14 @@
 ---
 import { T, PERIOD, SEA_PERIOD, UV_PERIOD, urlHome, type Lang } from "../lib/climate";
 import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
+import { R as RENT, urlRent } from "../lib/rental";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 ---
 <footer>
   <nav class="flinks" aria-label={T[lang].ui.about}>
     <a href={urlHome(lang)}>{T[lang].homeTitle}</a>
+    {RENT[lang] && <a href={urlRent(lang)}>{RENT[lang].hub.h1}</a>}
     <a href={urlBest(lang)}>{T[lang].ui.links.best}</a>
     <a href={urlSea(lang)}>{T[lang].ui.links.sea}</a>
     <a href={urlMethod(lang)}>{T[lang].ui.links.method}</a>
