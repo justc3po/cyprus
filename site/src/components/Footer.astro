@@ -1,5 +1,5 @@
 ---
-import { T, PERIOD, SEA_PERIOD, urlHome, type Lang } from "../lib/climate";
+import { T, PERIOD, SEA_PERIOD, UV_PERIOD, urlHome, type Lang } from "../lib/climate";
 import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -12,7 +12,7 @@ const { lang } = Astro.props;
     <a href={urlMethod(lang)}>{T[lang].ui.links.method}</a>
     <a href={urlPrivacy(lang)}>{T[lang].ui.links.privacy}</a>
   </nav>
-  <p>{T[lang].source(PERIOD, SEA_PERIOD)}
+  <p>{T[lang].source(PERIOD, SEA_PERIOD)} {T[lang].uvSource(UV_PERIOD)}
     {" "}<a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> ·
     <a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap</a></p>
 </footer>

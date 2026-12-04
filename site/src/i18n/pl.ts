@@ -32,14 +32,14 @@ export const pl = {
   span: (a: number, b: number) => `od ${GEN[a]} do ${GEN[b]}`,
   list,
 
-  metrics: { tx: "Dzień", tn: "Noc", sea: "Morze", rd: "Dni z deszczem", pr: "Opady", rh: "Wilgotność" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "dni", pr: "mm", rh: "%" },
+  metrics: { tx: "Dzień", tn: "Noc", sea: "Morze", rd: "Dni z deszczem", pr: "Opady", rh: "Wilgotność", uv: "Indeks UV" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "dni", pr: "mm", rh: "%", uv: "" },
   kind: ["", "Wieś", "Miasto", "Miasto"],
   alt: (a: number) => `${a} m n.p.m.`,
   coast: "na wybrzeżu",
   inland: (km: number) => `${km} km od morza`,
   m: "m",
-  stat: { tx: "w dzień", tn: "w nocy", sea: "morze", rd: "dni z deszczem", dl: "godzin dnia" },
+  stat: { tx: "w dzień", tn: "w nocy", sea: "morze", rd: "dni z deszczem", dl: "godzin dnia", uv: "indeks UV" },
   seaAt: (n: S) => `morze (${n})`,
   best: "Najlepsze miesiące", beach: "Plaża", hike: "Wędrówki", sights: "Zwiedzanie", none: "brak",
   homeTitle: "Pogoda na Cyprze w poszczególnych miesiącach",
@@ -52,12 +52,13 @@ export const pl = {
   monthWord: "miesiąc",
   places: (n: number) => `${n} miejscowości`,
   cols: ["Miejscowość", "Dzień °C", "Noc °C", "Morze °C", "Dni z deszczem", "Opady, mm", "Dni ≥35 °C"],
-  yearCols: ["Miesiąc", "Dzień °C", "Noc °C", "Morze °C", "Dni z deszczem", "Opady, mm", "Długość dnia, h"],
-  islandRow: ["Miesiąc", "Wybrzeże, dzień °C", "Wybrzeże, noc °C", "Morze °C", "Nikozja, dzień °C", "Troodos, dzień °C", "Dni z deszczem na wybrzeżu"],
+  yearCols: ["Miesiąc", "Dzień °C", "Noc °C", "Morze °C", "Dni z deszczem", "Opady, mm", "Długość dnia, h", "Indeks UV"],
+  islandRow: ["Miesiąc", "Wybrzeże, dzień °C", "Wybrzeże, noc °C", "Morze °C", "Nikozja, dzień °C", "Troodos, dzień °C", "Dni z deszczem na wybrzeżu", "Indeks UV, wybrzeże"],
   byMonth: "Miesiąc po miesiącu", allMonths: "Wszystkie miesiące", allPlaces: "Wszystkie miejscowości", nearby: "W pobliżu",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Powietrze: dane dobowe z lat ${period} z reanalizy i archiwum prognoz ECMWF (przez Open-Meteo), w siatce 0,2° (ok. 20 km), przeliczone na wysokość każdej miejscowości (−0,65 °C na 100 m). Temperatura nocna i opady są skalibrowane do wieloletnich norm 8 stacji cypryjskiej służby meteorologicznej (Pafos, Polis, Limassol, Larnaka, Paralimni, Athalassa, Saittas, Prodromos). Morze: Open-Meteo Marine, lata ${seaPeriod}, 13 punktów wzdłuż wybrzeża. Miejscowości: współtwórcy OpenStreetMap. To typowe wartości dla danego miesiąca, a nie prognoza.`,
 
+  uvSource: (p: S) => `Indeks UV: CAMS (Copernicus) przez Open-Meteo, lata ${p}, typowe maksimum w południe.`,
   ui: {
     skip: "Przejdź do treści",
     sections: "Sekcje",
@@ -68,6 +69,8 @@ export const pl = {
   },
 
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `W południe indeks UV wynosi około ${uv} (${level})${["", " – przyda się krem z filtrem", " – potrzebne są krem z filtrem, kapelusz i okulary przeciwsłoneczne"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) => `${n} ${inM(m)}: w dzień ${FEEL[feel]}, około ${tx} °C, w nocy ${tn} °C.`,
     hot: (days: S) => `Przez około ${days} dni w miesiącu temperatura przekracza 35 °C, więc w środku dnia lepiej trzymać się cienia.`,
     frost: (nights: S) => `Spodziewaj się przymrozków przez około ${nights} nocy.`,
@@ -174,6 +177,10 @@ export const pl = {
         `Najzimniejszy jest ${NOM[o.m]}: około ${o.tx} °C w dzień i ${o.tn} °C w nocy.` + (o.frost ? ` W ciągu zimy zdarza się około ${o.frost} nocy z przymrozkiem${o.snow ? ", a w górach pada śnieg" : ""}.` : " Przymrozki praktycznie się nie zdarzają."),
     },
     month: {
+      uvQ: (m: number) => `Jak mocne jest słońce na Cyprze ${inM(m)}?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `W południe indeks UV na wybrzeżu ${inM(o.m)} wynosi około ${o.uv} (${o.level}). ${["Ochrona przed słońcem rzadko jest potrzebna.", "Przy całym dniu spędzonym na zewnątrz przyda się krem z filtrem.", "Potrzebne są krem z filtrem, kapelusz i okulary przeciwsłoneczne, a w południe lepiej szukać cienia."][o.a]}`,
       swimQ: (m: number) => `Czy ${inM(m)} można kąpać się w morzu na Cyprze?`,
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: { name: string; t: S }; cool: { name: string; t: S } }) =>
         `${["Tak", "Tak, jeśli lubisz orzeźwiającą wodę", "Dla większości osób woda będzie za zimna"][o.v]}: ${inM(o.m)} morze ma około ${o.sea} °C. Najcieplejszą wodę ma ${o.warm.name} (${o.warm.t} °C), a najchłodniejszą – ${o.cool.name} (${o.cool.t} °C).`,
@@ -260,6 +267,9 @@ export const pl = {
   },
 
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>Indeks UV</h2>
+<p>Typowy indeks UV w południe to dla każdego miesiąca średnia z dziennych maksimów z lat ${p}, z prognoz serwisu monitorowania atmosfery Copernicus (CAMS) przez Open-Meteo, które uwzględniają zachmurzenie i ozon. Miejscowościom w górach dodajemy około 7% na każde 1000 m wysokości. Latem indeks UV na całej wyspie sięga około 10, czyli poziomu bardzo wysokiego.</p>`,
     title: "Jak powstają nasze dane o pogodzie na Cyprze",
     seoTitle: "Jak powstają dane o pogodzie na Cyprze: źródła i dokładność",
     crumb: "Metodologia",

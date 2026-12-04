@@ -45,8 +45,8 @@ export const en = {
   list,
 
   /* ---------- labels ---------- */
-  metrics: { tx: "Day", tn: "Night", sea: "Sea", rd: "Rain days", pr: "Rainfall", rh: "Humidity" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "days", pr: "mm", rh: "%" },
+  metrics: { tx: "Day", tn: "Night", sea: "Sea", rd: "Rain days", pr: "Rainfall", rh: "Humidity", uv: "UV index" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "days", pr: "mm", rh: "%", uv: "" },
   /** Index = kind: 1 village, 2 town, 3 city. */
   kind: ["", "Village", "Town", "City"],
   alt: (a: number) => `${a} m above sea level`,
@@ -54,7 +54,7 @@ export const en = {
   inland: (km: number) => `${km} km from the sea`,
   /** Metre sign used to tell apart two places with the same name and nearest town: "(Paphos, 640 m)". */
   m: "m",
-  stat: { tx: "by day", tn: "at night", sea: "sea", rd: "rain days", dl: "hours of daylight" },
+  stat: { tx: "by day", tn: "at night", sea: "sea", rd: "rain days", dl: "hours of daylight", uv: "UV index" },
   seaAt: (n: S) => `sea at ${n}`,
   best: "Best months", beach: "Beach", hike: "Hiking", sights: "Sightseeing", none: "none",
   homeTitle: "Cyprus weather by month",
@@ -68,13 +68,14 @@ export const en = {
   monthWord: "month",
   places: (n: number) => `${n} towns and villages`,
   cols: ["Place", "Day °C", "Night °C", "Sea °C", "Rain days", "Rainfall, mm", "Days ≥35 °C"],
-  yearCols: ["Month", "Day °C", "Night °C", "Sea °C", "Rain days", "Rainfall, mm", "Daylight, h"],
-  islandRow: ["Month", "Coast, day °C", "Coast, night °C", "Sea °C", "Nicosia, day °C", "Troodos, day °C", "Rain days on the coast"],
+  yearCols: ["Month", "Day °C", "Night °C", "Sea °C", "Rain days", "Rainfall, mm", "Daylight, h", "UV index"],
+  islandRow: ["Month", "Coast, day °C", "Coast, night °C", "Sea °C", "Nicosia, day °C", "Troodos, day °C", "Rain days on the coast", "UV index, coast"],
   byMonth: "Month by month", allMonths: "All months", allPlaces: "All towns and villages", nearby: "Nearby",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Air: daily data for ${period} from the ECMWF reanalysis and forecast archive via Open-Meteo, on a 0.2° grid (about 20 km), moved to each place's own height (−0.65 °C per 100 m). Night temperature and rain are calibrated to the long-term normals of 8 Cyprus Meteorological Service stations (Paphos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas, Prodromos). Sea: Open-Meteo Marine, ${seaPeriod}, 13 points along the coast. Places: OpenStreetMap contributors. These are typical values for the month, not a forecast.`,
 
   /* ---------- page chrome ---------- */
+  uvSource: (p: S) => `UV index: CAMS (Copernicus) via Open-Meteo, ${p}, the usual midday maximum.`,
   ui: {
     skip: "Skip to content",
     sections: "Sections",
@@ -86,6 +87,8 @@ export const en = {
 
   /* ---------- month text for a place (place page panels) ---------- */
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `At midday the UV index is about ${uv} (${level})${["", ", so pack sunscreen", ", so you need sunscreen, a hat and sunglasses"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) =>
       `${cap(inM(m))}, ${n} is ${({ hot: "hot", vwarm: "summer-warm", warm: "warm", mild: "mild", cool: "cool", cold: "cold" })[feel]} by day at about ${tx} °C, and ${tn} °C at night.`,
     hot: (days: S) => `About ${days} days a month go above 35 °C, so plan the middle of the day in the shade.`,
@@ -206,6 +209,10 @@ export const en = {
         `The coldest month is ${MN[o.m]}, at about ${o.tx} °C by day and ${o.tn} °C at night.` + (o.frost ? ` Expect about ${o.frost} frosty nights a winter${o.snow ? ", and snow falls in the mountains" : ""}.` : " Frost is practically unknown."),
     },
     month: {
+      uvQ: (m: number) => `How strong is the sun in Cyprus ${inM(m)}?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `At midday the UV index on the coast reaches about ${o.uv} ${inM(o.m)} (${o.level}). ${["Sun protection is rarely needed.", "Sunscreen helps if you spend the whole day outdoors.", "You need sunscreen, a hat and sunglasses, and shade around midday."][o.a]}`,
       swimQ: (m: number) => `Can you swim in Cyprus ${inM(m)}?`,
       /** v: 0 yes (≥22 °C), 1 for hardy swimmers (≥19), 2 too cold for most. */
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: NV; cool: NV }) =>
@@ -305,6 +312,9 @@ export const en = {
 
   /* ---------- methodology page ---------- */
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>UV index</h2>
+<p>The typical midday UV index for each month is the average of the daily maximums for ${p} from the forecasts of the Copernicus Atmosphere Monitoring Service (CAMS) via Open-Meteo, which take cloud and ozone into account. Mountain places get about 7% more per 1,000 m of height. In summer the UV index reaches about 10 across the island, which is very high.</p>`,
     title: "How our Cyprus weather data is made",
     seoTitle: "How our Cyprus weather data is made: sources, accuracy",
     crumb: "Methodology",

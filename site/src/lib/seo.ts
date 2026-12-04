@@ -1,7 +1,7 @@
 // SEO helpers: absolute URLs, JSON-LD builders and the per-page FAQ sets.
 // Rules behind these (canonical, hreflang, FAQ = visible text, etc.) are in SEO.md. Words come from src/i18n.
 import {
-  T, PLACES, SEA_POINTS, MONTH_SLUGS, val, fmt, nm, seaName, allNames, seaPoint, bestMonths, islandMonth, latOf, lonOf,
+  T, PLACES, SEA_POINTS, MONTH_SLUGS, val, fmt, nm, seaName, allNames, uvLevel, seaPoint, bestMonths, islandMonth, latOf, lonOf,
   urlHome, urlMonth, urlPlace, placeByName, BASE, type Lang, type Place,
 } from "./climate";
 import type { QA, P } from "../i18n/en";
@@ -106,6 +106,7 @@ export function monthFaq(m: number, lang: Lang): QA[] {
     { q: d.swimQ(m), a: d.swimA({ m, v: sea >= 22 ? 0 : sea >= 19 ? 1 : 2, sea: f(i.sea), warm: nv(seas[0]), cool: nv(seas.at(-1)!) }) },
     { q: d.rainQ(m), a: d.rainA({ m, rd: (i.rd ?? 0) < 0.5 ? undefined : f(i.rd, 1) }) },
     { q: d.warmQ(m), a: d.warmA({ town: { name: nm(warmest, lang), t: f(val(warmest, m, "tx")) }, tx: f(i.tx), nic: f(i.nicosia), mt: f(i.mountains) }) },
+    { q: d.uvQ(m), a: d.uvA({ m, uv: f(i.uv), level: uvLevel(i.uv ?? 0, lang), a: (i.uv ?? 0) < 3 ? 0 : (i.uv ?? 0) < 6 ? 1 : 2 }) },
     { q: d.packQ(m), a: d.packA({ tx: f(i.tx), tn: f(i.tn), wear: tx >= 28 ? 0 : tx >= 22 ? 1 : tx >= 17 ? 2 : 3 }) },
   ].map(clean);
 }

@@ -57,7 +57,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
               <tr class={m === month ? "cur" : undefined}>
                 <th scope="row"><a href={urlMonth(lang, m)}><span class="lg">{n}</span><span class="sm">{t.months[m]}</span></a></th>
                 <td>{fmt(x.tx, lang)}</td><td>{fmt(x.tn, lang)}</td><td>{fmt(x.sea, lang)}</td>
-                <td>{fmt(x.nicosia, lang)}</td><td>{fmt(x.mountains, lang)}</td><td>{fmt(x.rd, lang, 1)}</td>
+                <td>{fmt(x.nicosia, lang)}</td><td>{fmt(x.mountains, lang)}</td><td>{fmt(x.rd, lang, 1)}</td><td>{fmt(x.uv, lang)}</td>
               </tr>
             );
           })}

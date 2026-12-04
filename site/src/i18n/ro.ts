@@ -35,14 +35,14 @@ export const ro = {
   span: (a: number, b: number) => `din ${LC[a]} până în ${LC[b]}`,
   list,
 
-  metrics: { tx: "Ziua", tn: "Noaptea", sea: "Marea", rd: "Zile cu ploaie", pr: "Precipitații", rh: "Umiditate" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "zile", pr: "mm", rh: "%" },
+  metrics: { tx: "Ziua", tn: "Noaptea", sea: "Marea", rd: "Zile cu ploaie", pr: "Precipitații", rh: "Umiditate", uv: "Indice UV" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "zile", pr: "mm", rh: "%", uv: "" },
   kind: ["", "Sat", "Oraș", "Oraș"],
   alt: (a: number) => `${a} m deasupra nivelului mării`,
   coast: "pe litoral",
   inland: (km: number) => `la ${km} km de mare`,
   m: "m",
-  stat: { tx: "ziua", tn: "noaptea", sea: "marea", rd: "zile cu ploaie", dl: "ore de lumină" },
+  stat: { tx: "ziua", tn: "noaptea", sea: "marea", rd: "zile cu ploaie", dl: "ore de lumină", uv: "indice UV" },
   seaAt: (n: S) => `marea la ${n}`,
   best: "Cele mai bune luni", beach: "Plajă", hike: "Drumeții", sights: "Excursii", none: "niciuna",
   homeTitle: "Vremea în Cipru pe luni",
@@ -55,12 +55,13 @@ export const ro = {
   monthWord: "lună",
   places: (n: number) => `${de(n)} orașe și sate`,
   cols: ["Localitate", "Ziua °C", "Noaptea °C", "Marea °C", "Zile cu ploaie", "Precipitații, mm", "Zile ≥35 °C"],
-  yearCols: ["Luna", "Ziua °C", "Noaptea °C", "Marea °C", "Zile cu ploaie", "Precipitații, mm", "Ore de lumină"],
-  islandRow: ["Luna", "Litoral, ziua °C", "Litoral, noaptea °C", "Marea °C", "Nicosia, ziua °C", "Troodos, ziua °C", "Zile cu ploaie pe litoral"],
+  yearCols: ["Luna", "Ziua °C", "Noaptea °C", "Marea °C", "Zile cu ploaie", "Precipitații, mm", "Ore de lumină", "Indice UV"],
+  islandRow: ["Luna", "Litoral, ziua °C", "Litoral, noaptea °C", "Marea °C", "Nicosia, ziua °C", "Troodos, ziua °C", "Zile cu ploaie pe litoral", "Indice UV, litoral"],
   byMonth: "Lună de lună", allMonths: "Toate lunile", allPlaces: "Toate orașele și satele", nearby: "În apropiere",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Aer: date zilnice din perioada ${period}, din reanaliza și arhiva de prognoze ECMWF, prin Open-Meteo, pe o grilă de 0,2° (circa 20 km), aduse la altitudinea fiecărei localități (−0,65 °C la 100 m). Temperatura nocturnă și precipitațiile sunt calibrate după normele multianuale de la 8 stații ale Serviciului Meteorologic al Ciprului (Paphos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas, Prodromos). Marea: Open-Meteo Marine, ${seaPeriod}, 13 puncte de-a lungul coastei. Localități: contribuitorii OpenStreetMap. Sunt valori obișnuite pentru fiecare lună, nu o prognoză.`,
 
+  uvSource: (p: S) => `Indice UV: CAMS (Copernicus) prin Open-Meteo, ${p}, maximul obișnuit la prânz.`,
   ui: {
     skip: "Salt la conținut",
     sections: "Secțiuni",
@@ -71,6 +72,8 @@ export const ro = {
   },
 
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `La prânz, indicele UV este în jur de ${uv} (${level})${["", ", așa că ia cremă de protecție solară", ", așa că ai nevoie de cremă de protecție solară, pălărie și ochelari de soare"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) => `${n} ${inM(m)}: ziua ${FEEL[feel]}, în jur de ${tx} °C, iar noaptea ${tn} °C.`,
     hot: (days: S) => `În circa ${zile(days)} pe lună se depășesc 35 °C, așa că planifică orele de prânz la umbră.`,
     frost: (nights: S) => `Se așteaptă îngheț în circa ${nopti(nights)}.`,
@@ -170,6 +173,10 @@ export const ro = {
         `Cea mai rece lună este ${LC[o.m]}, cu circa ${o.tx} °C ziua și ${o.tn} °C noaptea.` + (o.frost ? ` Într-o iarnă sunt circa ${nopti(o.frost)} cu îngheț${o.snow ? ", iar la munte ninge" : ""}.` : " Înghețul aproape că nu există."),
     },
     month: {
+      uvQ: (m: number) => `Cât de puternic este soarele în Cipru ${inM(m)}?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `La prânz, indicele UV pe litoral ajunge ${inM(o.m)} la circa ${o.uv} (${o.level}). ${["Protecția solară este rareori necesară.", "Dacă stai toată ziua afară, crema de protecție solară este utilă.", "Ai nevoie de cremă de protecție solară, pălărie și ochelari de soare, iar la prânz e mai bine să stai la umbră."][o.a]}`,
       swimQ: (m: number) => `Se poate face baie în mare în Cipru ${inM(m)}?`,
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: { name: string; t: S }; cool: { name: string; t: S } }) =>
         `${["Da", "Da, dacă nu te deranjează apa răcoroasă", "Pentru cei mai mulți, apa e prea rece"][o.v]}: ${inM(o.m)} marea are circa ${o.sea} °C. Cea mai caldă este la ${o.warm.name} (${o.warm.t} °C), iar cea mai rece la ${o.cool.name} (${o.cool.t} °C).`,
@@ -256,6 +263,9 @@ export const ro = {
   },
 
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>Indicele UV</h2>
+<p>Indicele UV obișnuit la prânz este, pentru fiecare lună, media maximelor zilnice din perioada ${p}, din prognozele serviciului Copernicus de monitorizare a atmosferei (CAMS), prin Open-Meteo, care țin cont de nori și de ozon. Pentru localitățile de munte adăugăm circa 7% la fiecare 1000 m altitudine. Vara, indicele UV ajunge la circa 10 pe toată insula, un nivel foarte ridicat.</p>`,
     title: "Cum sunt calculate datele noastre despre vremea din Cipru",
     seoTitle: "Cum calculăm datele meteo pentru Cipru: surse, precizie",
     crumb: "Metodologie",

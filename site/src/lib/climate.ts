@@ -4,21 +4,22 @@ import { D, LANGS, LI, PLACE_NAMES, type Lang } from "../i18n";
 export type { Lang };
 /** Dictionary per language (src/i18n). */
 export { D as T };
-export type Metric = "tx" | "tn" | "sea" | "rd" | "pr" | "rh";
+export type Metric = "tx" | "tn" | "sea" | "rd" | "pr" | "rh" | "uv";
 
 export interface Sea { k: string; en: string; ru: string; x: number; y: number; m: (number | null)[] }
-interface PlaceRaw { slug: string; en: string; ru: string; el: string; tr: string; x: number; y: number; alt: number; coast: number; kind: 1 | 2 | 3; sea: string; m: number[][] }
+interface PlaceRaw { slug: string; en: string; ru: string; el: string; tr: string; x: number; y: number; alt: number; coast: number; kind: 1 | 2 | 3; sea: string; m: number[][]; uv: number[] }
 
 export interface Place extends Omit<PlaceRaw, "sea"> { i: number; seaKey: string }
 
 const RAW = raw as unknown as {
   W: number; H: number; LAT1: number; sc: number; d: string;
-  places: PlaceRaw[]; sea: Sea[]; period: string; seaPeriod: string; stations: string[];
+  places: PlaceRaw[]; sea: Sea[]; period: string; seaPeriod: string; uvPeriod: string; stations: string[];
 };
 
 export const MAP = { W: RAW.W, H: RAW.H, d: RAW.d };
 export const PERIOD = RAW.period;
 export const SEA_PERIOD = RAW.seaPeriod;
+export const UV_PERIOD = RAW.uvPeriod;
 export const SEA_POINTS = RAW.sea;
 const SEA = Object.fromEntries(RAW.sea.map((s) => [s.k, s]));
 
@@ -34,6 +35,7 @@ const COL = { tx: 0, tn: 1, pr: 2, rd: 3, rh: 4, wind: 5, hot: 6, frost: 7 } as 
 /** Typical value of a metric for a place in month m (0–11), already moved to the place's height and calibrated to station normals. */
 export function val(p: Place, m: number, k: Metric | "hot" | "frost" | "wind"): number | null {
   if (k === "sea") return SEA[p.seaKey]?.m[m] ?? null;
+  if (k === "uv") return p.uv[m];
   return p.m[m][COL[k]];
 }
 export const seaPoint = (p: Place) => SEA[p.seaKey];
@@ -58,6 +60,8 @@ export const SCALES: Record<Metric, { min: number; max: number; stops: [number, 
   sea: { min: 16, max: 29, stops: [[16, "#3f6fb5"], [19, "#4f9fc4"], [22, "#6fc7bd"], [25, "#e8d27a"], [28, "#f29b55"]] },
   rd: { min: 0, max: 14, stops: [[0, "#efe7cf"], [2, "#bfdbe6"], [5, "#6fa8d6"], [9, "#3a6db5"], [14, "#22337a"]] },
   pr: { min: 0, max: 200, stops: [[0, "#efe7cf"], [20, "#bfdbe6"], [60, "#6fa8d6"], [120, "#3a6db5"], [220, "#22337a"]] },
+  /* WHO UV index bands: low <3, moderate 3–5, high 6–7, very high 8–10, extreme 11+ */
+  uv: { min: 0, max: 12, stops: [[1, "#8cc97b"], [3, "#f2d64b"], [6, "#f4a259"], [8.5, "#e2603f"], [11, "#9b5fc0"]] },
   rh: { min: 40, max: 85, stops: [[40, "#efd9a6"], [55, "#cfe0b5"], [65, "#8cc7bd"], [75, "#4f97ad"], [85, "#2f5f8a"]] },
 };
 export function colorFor(metric: Metric, v: number | null) {
@@ -130,6 +134,8 @@ export const urlMonth = (lang: Lang, m: number) => `${prefix(lang)}/weather/${MO
 export const urlPlace = (lang: Lang, p: Place) => `${prefix(lang)}/weather/${p.slug}/`;
 
 /* ---------- reading of the numbers ---------- */
+/** WHO word for a UV index value, in the language's own words (the live widget uses the same list). */
+export const uvLevel = (u: number, lang: Lang) => D[lang].now.uvw[u < 2.5 ? 0 : u < 5.5 ? 1 : u < 7.5 ? 2 : u < 10.5 ? 3 : 4];
 const feel = (tx: number) => (tx >= 32 ? "hot" : tx >= 27 ? "vwarm" : tx >= 22 ? "warm" : tx >= 17 ? "mild" : tx >= 11 ? "cool" : "cold") as const;
 export function bestMonths(p: Place) {
   const beach: number[] = [], hike: number[] = [], sights: number[] = [];
@@ -153,6 +159,8 @@ export function story(p: Place, m: number, lang: Lang) {
   if (rd < 0.5) out.push(d.noRain);
   else if (rd < 2) out.push(d.rareRain(f(rd, 1)));
   else out.push(d.rain(f(rd), f(pr)));
+  const uv = val(p, m, "uv")!;
+  out.push(d.uv(f(uv), uvLevel(uv, lang), uv < 3 ? 0 : uv < 6 ? 1 : 2));
   if (s && sea != null) out.push(d.sea({ near: p.coast <= 3, point: seaName(s, lang), km: f(p.coast), t: f(sea), q: sea >= 25 ? 0 : sea >= 22 ? 1 : sea >= 19 ? 2 : 3 }));
   return out.join(" ");
 }
@@ -170,6 +178,7 @@ export function islandMonth(m: number) {
     tx: mean(coastal.map((p) => val(p, m, "tx")!)), tn: mean(coastal.map((p) => val(p, m, "tn")!)),
     sea: mean(SEA_POINTS.map((s) => s.m[m]).filter((v): v is number => v != null)),
     rd: mean(coastal.map((p) => val(p, m, "rd")!)),
+    uv: mean(coastal.map((p) => val(p, m, "uv")!)),
     nicosia: nic ? val(nic, m, "tx") : null, mountains: mtn ? val(mtn, m, "tx") : null,
   };
 }
@@ -182,11 +191,11 @@ export function nearestPlaces(p: Place, n = 8) {
   return PLACES.filter((q) => q !== p).sort((a, b) => Math.hypot(a.x - p.x, a.y - p.y) - Math.hypot(b.x - p.x, b.y - p.y)).slice(0, n);
 }
 
-/** Compact per-place values for the client-side layer switch: [tx, tn, rd, pr, rh] × 12 months, plus sea by point. */
+/** Compact per-place values for the client-side layer switch: [tx, tn, rd, pr, rh, uv] × 12 months, plus sea by point. */
 export function clientData() {
   const r1 = (v: number | null) => (v == null ? null : Math.round(v * 10) / 10);
   return {
-    p: PLACES.map((p) => [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((m) => [r1(val(p, m, "tx")), r1(val(p, m, "tn")), r1(val(p, m, "rd")), r1(val(p, m, "pr")), r1(val(p, m, "rh"))])),
+    p: PLACES.map((p) => [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((m) => [r1(val(p, m, "tx")), r1(val(p, m, "tn")), r1(val(p, m, "rd")), r1(val(p, m, "pr")), r1(val(p, m, "rh")), r1(val(p, m, "uv"))])),
     s: Object.fromEntries(SEA_POINTS.map((s) => [s.k, s.m])),
     k: PLACES.map((p) => p.seaKey),
     scales: SCALES,

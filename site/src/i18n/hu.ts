@@ -35,14 +35,14 @@ export const hu = {
   span: (a: number, b: number) => `${FROM[a]} ${LC[b]}ig`,
   list,
 
-  metrics: { tx: "Nappal", tn: "Éjjel", sea: "Tenger", rd: "Esős napok", pr: "Csapadék", rh: "Páratartalom" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "nap", pr: "mm", rh: "%" },
+  metrics: { tx: "Nappal", tn: "Éjjel", sea: "Tenger", rd: "Esős napok", pr: "Csapadék", rh: "Páratartalom", uv: "UV-index" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "nap", pr: "mm", rh: "%", uv: "" },
   kind: ["", "Falu", "Város", "Város"],
   alt: (a: number) => `${a} m tengerszint feletti magasságban`,
   coast: "a tengerparton",
   inland: (km: number) => `${km} km-re a tengertől`,
   m: "m",
-  stat: { tx: "nappal", tn: "éjjel", sea: "tenger", rd: "esős nap", dl: "óra világosság" },
+  stat: { tx: "nappal", tn: "éjjel", sea: "tenger", rd: "esős nap", dl: "óra világosság", uv: "UV-index" },
   seaAt: (n: S) => `tenger (${n})`,
   best: "Legjobb hónapok", beach: "Strand", hike: "Túrázás", sights: "Városnézés", none: "nincs",
   homeTitle: "Ciprus időjárása havonta",
@@ -55,12 +55,13 @@ export const hu = {
   monthWord: "hónap",
   places: (n: number) => `${n} város és falu`,
   cols: ["Hely", "Nappal °C", "Éjjel °C", "Tenger °C", "Esős napok", "Csapadék, mm", "≥35 °C-os napok"],
-  yearCols: ["Hónap", "Nappal °C", "Éjjel °C", "Tenger °C", "Esős napok", "Csapadék, mm", "Világos órák"],
-  islandRow: ["Hónap", "Part, nappal °C", "Part, éjjel °C", "Tenger °C", "Nicosia, nappal °C", "Troodos, nappal °C", "Esős napok a parton"],
+  yearCols: ["Hónap", "Nappal °C", "Éjjel °C", "Tenger °C", "Esős napok", "Csapadék, mm", "Világos órák", "UV-index"],
+  islandRow: ["Hónap", "Part, nappal °C", "Part, éjjel °C", "Tenger °C", "Nicosia, nappal °C", "Troodos, nappal °C", "Esős napok a parton", "UV-index, part"],
   byMonth: "Hónapról hónapra", allMonths: "Minden hónap", allPlaces: "Minden város és falu", nearby: "A közelben",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Levegő: napi adatok (${period}) az ECMWF reanalíziséből és előrejelzési archívumából az Open-Meteo révén, 0,2°-os rácson (kb. 20 km), az egyes helyek saját magasságára átszámítva (−0,65 °C / 100 m). Az éjszakai hőmérsékletet és a csapadékot a Ciprusi Meteorológiai Szolgálat 8 állomásának sokéves átlagaihoz kalibráltuk (Paphos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas, Prodromos). Tenger: Open-Meteo Marine, ${seaPeriod}, 13 pont a part mentén. Helyek: az OpenStreetMap közreműködői. Ezek a hónapra jellemző értékek, nem előrejelzés.`,
 
+  uvSource: (p: S) => `UV-index: CAMS (Copernicus), Open-Meteo, ${p}, szokásos déli maximum.`,
   ui: {
     skip: "Ugrás a tartalomhoz",
     sections: "Rovatok",
@@ -71,6 +72,8 @@ export const hu = {
   },
 
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `Délben az UV-index körülbelül ${uv} (${level})${["", ", érdemes naptejet vinni", ", naptej, kalap és napszemüveg szükséges"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) => `${n} ${IN[m]}: nappal ${FEEL[feel]} az idő, kb. ${tx} °C, éjjel ${tn} °C.`,
     hot: (days: S) => `A hónap nagyjából ${days} napján 35 °C fölé megy a hőmérséklet, ezért a déli órákat érdemes árnyékban tölteni.`,
     frost: (nights: S) => `Kb. ${nights} éjszakán fagyra lehet számítani.`,
@@ -170,6 +173,10 @@ export const hu = {
         `A leghidegebb hónap ${the(o.m)}: nappal kb. ${o.tx} °C, éjjel ${o.tn} °C.` + (o.frost ? ` Egy tél során kb. ${o.frost} fagyos éjszakára lehet számítani${o.snow ? ", a hegyekben pedig havazik" : ""}.` : " Fagy gyakorlatilag nincs."),
     },
     month: {
+      uvQ: (m: number) => `Mennyire erős a nap Cipruson ${inM(m)}?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `Délben az UV-index a tengerparton ${inM(o.m)} körülbelül ${o.uv} (${o.level}). ${["Napvédelemre ritkán van szükség.", "Ha egész nap a szabadban van, hasznos a naptej.", "Naptej, kalap és napszemüveg szükséges, délben pedig érdemes árnyékban maradni."][o.a]}`,
       swimQ: (m: number) => `Lehet fürdeni Cipruson ${inM(m)}?`,
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: { name: string; t: S }; cool: { name: string; t: S } }) =>
         `${["Igen", "Igen, ha nem zavar a frissítő víz", "A legtöbben túl hidegnek találják"][o.v]}: a tenger ${inM(o.m)} kb. ${o.sea} °C. A legmelegebb vizű partszakasz ${o.warm.name} (${o.warm.t} °C), a leghűvösebb ${o.cool.name} (${o.cool.t} °C).`,
@@ -256,6 +263,9 @@ export const hu = {
   },
 
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>UV-index</h2>
+<p>A szokásos déli UV-index minden hónapra a ${p} közötti napi maximumok átlaga, a Copernicus légkörfigyelő szolgálat (CAMS) előrejelzéseiből, az Open-Meteón keresztül; ezek figyelembe veszik a felhőzetet és az ózont. A hegyi településeknél 1000 méterenként mintegy 7%-ot hozzáadunk. Nyáron az UV-index az egész szigeten 10 körül van, ami nagyon magas.</p>`,
     title: "Honnan származnak a ciprusi időjárási adataink",
     seoTitle: "Ciprusi időjárási adataink: források és pontosság",
     crumb: "Módszertan",

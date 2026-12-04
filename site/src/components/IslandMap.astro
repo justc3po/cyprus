@@ -103,7 +103,7 @@ const isSea = metric === "sea";
 <script>
   type Scale = { min: number; max: number; stops: [number, string][] };
   type Data = { p: (number | null)[][][]; s: Record<string, (number | null)[]>; k: string[]; scales: Record<string, Scale> };
-  const IDX: Record<string, number> = { tx: 0, tn: 1, rd: 2, pr: 3, rh: 4 };
+  const IDX: Record<string, number> = { tx: 0, tn: 1, rd: 2, pr: 3, rh: 4, uv: 5 };
   let cache: Promise<Data> | null = null;
   const load = (src: string) => (cache ??= fetch(src).then((r) => r.json()));
   function color(sc: Scale, v: number | null) {

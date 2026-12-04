@@ -22,14 +22,14 @@ export const de = {
   span,
   list,
 
-  metrics: { tx: "Tag", tn: "Nacht", sea: "Meer", rd: "Regentage", pr: "Niederschlag", rh: "Luftfeuchtigkeit" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "Tage", pr: "mm", rh: "%" },
+  metrics: { tx: "Tag", tn: "Nacht", sea: "Meer", rd: "Regentage", pr: "Niederschlag", rh: "Luftfeuchtigkeit", uv: "UV-Index" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "Tage", pr: "mm", rh: "%", uv: "" },
   kind: ["", "Dorf", "Kleinstadt", "Stadt"],
   alt: (a: number) => `${a} m über dem Meeresspiegel`,
   coast: "an der Küste",
   inland: (km: number) => `${km} km vom Meer entfernt`,
   m: "m",
-  stat: { tx: "tagsüber", tn: "nachts", sea: "Meer", rd: "Regentage", dl: "Stunden Tageslicht" },
+  stat: { tx: "tagsüber", tn: "nachts", sea: "Meer", rd: "Regentage", dl: "Stunden Tageslicht", uv: "UV-Index" },
   seaAt: (n: S) => `Meer bei ${n}`,
   best: "Beste Monate", beach: "Strand", hike: "Wandern", sights: "Besichtigungen", none: "keine",
   homeTitle: "Wetter auf Zypern nach Monaten",
@@ -42,12 +42,13 @@ export const de = {
   monthWord: "Monat",
   places: (n: number) => `${n} Städte und Dörfer`,
   cols: ["Ort", "Tag °C", "Nacht °C", "Meer °C", "Regentage", "Niederschlag, mm", "Tage ≥35 °C"],
-  yearCols: ["Monat", "Tag °C", "Nacht °C", "Meer °C", "Regentage", "Niederschlag, mm", "Tageslicht, h"],
-  islandRow: ["Monat", "Küste, Tag °C", "Küste, Nacht °C", "Meer °C", "Nikosia, Tag °C", "Troodos, Tag °C", "Regentage an der Küste"],
+  yearCols: ["Monat", "Tag °C", "Nacht °C", "Meer °C", "Regentage", "Niederschlag, mm", "Tageslicht, h", "UV-Index"],
+  islandRow: ["Monat", "Küste, Tag °C", "Küste, Nacht °C", "Meer °C", "Nikosia, Tag °C", "Troodos, Tag °C", "Regentage an der Küste", "UV-Index, Küste"],
   byMonth: "Monat für Monat", allMonths: "Alle Monate", allPlaces: "Alle Städte und Dörfer", nearby: "In der Nähe",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Luft: Tageswerte der Jahre ${period} aus der ECMWF-Reanalyse und dem ECMWF-Vorhersagearchiv über Open-Meteo, im 0,2°-Raster (etwa 20 km), umgerechnet auf die Höhe jedes Ortes (−0,65 °C pro 100 m). Nachttemperatur und Niederschlag sind an den langjährigen Mittelwerten von 8 Stationen des zyprischen Wetterdienstes kalibriert (Paphos, Polis, Limassol, Larnaka, Paralimni, Athalassa, Saittas, Prodromos). Meer: Open-Meteo Marine, ${seaPeriod}, 13 Punkte entlang der Küste. Orte: OpenStreetMap-Mitwirkende. Es handelt sich um typische Monatswerte, nicht um eine Vorhersage.`,
 
+  uvSource: (p: S) => `UV-Index: CAMS (Copernicus) über Open-Meteo, ${p}, typischer Höchstwert am Mittag.`,
   ui: {
     skip: "Zum Inhalt springen",
     sections: "Bereiche",
@@ -58,6 +59,8 @@ export const de = {
   },
 
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `Mittags liegt der UV-Index bei etwa ${uv} (${level})${["", ", Sonnencreme ist sinnvoll", ", Sonnencreme, Hut und Sonnenbrille sind nötig"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) =>
       `${cap(inM(m))} ist es in ${n} tagsüber ${FEEL[feel]} mit etwa ${tx} °C, nachts sind es ${tn} °C.`,
     hot: (days: S) => `An etwa ${days} Tagen im Monat steigt die Temperatur über 35 °C – die Mittagsstunden verbringt man besser im Schatten.`,
@@ -158,6 +161,10 @@ export const de = {
         `Der kälteste Monat ist der ${MN[o.m]} mit etwa ${o.tx} °C tagsüber und ${o.tn} °C nachts.` + (o.frost ? ` Pro Winter gibt es etwa ${o.frost} Frostnächte${o.snow ? ", und in den Bergen fällt Schnee" : ""}.` : " Frost gibt es praktisch nie."),
     },
     month: {
+      uvQ: (m: number) => `Wie stark ist die Sonne ${inM(m)} auf Zypern?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `Mittags erreicht der UV-Index an der Küste ${inM(o.m)} etwa ${o.uv} (${o.level}). ${["Sonnenschutz ist kaum nötig.", "Wer den ganzen Tag draußen verbringt, sollte Sonnencreme benutzen.", "Sonnencreme, Hut und Sonnenbrille sind nötig, um die Mittagszeit sucht man besser den Schatten."][o.a]}`,
       swimQ: (m: number) => `Kann man ${inM(m)} auf Zypern baden?`,
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: { name: string; t: S }; cool: { name: string; t: S } }) =>
         `${["Ja", "Ja, wenn man erfrischendes Wasser nicht scheut", "Den meisten ist es zu kalt"][o.v]}: Das Meer hat ${inM(o.m)} etwa ${o.sea} °C. Am wärmsten: ${o.warm.name} (${o.warm.t} °C), am kühlsten: ${o.cool.name} (${o.cool.t} °C).`,
@@ -244,6 +251,9 @@ export const de = {
   },
 
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>UV-Index</h2>
+<p>Der typische UV-Index am Mittag ist für jeden Monat der Durchschnitt der täglichen Höchstwerte aus den Jahren ${p}, aus den Vorhersagen des Copernicus-Atmosphärenüberwachungsdienstes (CAMS) über Open-Meteo, die Bewölkung und Ozon berücksichtigen. Für Orte in den Bergen kommen etwa 7 % pro 1000 Höhenmeter hinzu. Im Sommer erreicht der UV-Index auf der ganzen Insel etwa 10, das ist sehr hoch.</p>`,
     title: "Wie unsere Wetterdaten für Zypern entstehen",
     seoTitle: "Wetterdaten für Zypern: Quellen, Methode, Genauigkeit",
     crumb: "Methodik",

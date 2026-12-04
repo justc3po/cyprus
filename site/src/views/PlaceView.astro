@@ -51,6 +51,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
           <div class="stat sea"><b>{fmt(val(p, m, "sea"), lang)}°</b><span>{t.stat.sea}</span></div>
           <div class="stat"><b>{fmt(val(p, m, "rd"), lang, 1)}</b><span>{t.stat.rd}</span></div>
           <div class="stat"><b>{fmt(val(p, m, "pr"), lang)}</b><span>{t.units.pr}</span></div>
+          <div class="stat uv"><b>{fmt(val(p, m, "uv"), lang)}</b><span>{t.stat.uv}</span></div>
         </div>
         <p>{story(p, m, lang)}</p>
         <a class="meta" href={urlMonth(lang, m)}>{t.monthTitle(m)} {fwd}</a>
@@ -89,7 +90,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
             <tr>
               <th scope="row"><a href={urlMonth(lang, m)}><span class="lg">{t.monthName[m]}</span><span class="sm">{t.months[m]}</span></a></th>
               <td>{fmt(val(p, m, "tx"), lang)}</td><td>{fmt(val(p, m, "tn"), lang)}</td><td>{fmt(val(p, m, "sea"), lang)}</td>
-              <td>{fmt(val(p, m, "rd"), lang, 1)}</td><td>{fmt(val(p, m, "pr"), lang)}</td><td>{fmt(daylight(lat, m), lang, 1)}</td>
+              <td>{fmt(val(p, m, "rd"), lang, 1)}</td><td>{fmt(val(p, m, "pr"), lang)}</td><td>{fmt(daylight(lat, m), lang, 1)}</td><td>{fmt(val(p, m, "uv"), lang)}</td>
             </tr>
           ))}
         </tbody>

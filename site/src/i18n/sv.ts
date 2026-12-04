@@ -22,14 +22,14 @@ export const sv = {
   span: (a: number, b: number) => `från ${LC[a]} till ${LC[b]}`,
   list,
 
-  metrics: { tx: "Dag", tn: "Natt", sea: "Hav", rd: "Regndagar", pr: "Nederbörd", rh: "Luftfuktighet" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "dagar", pr: "mm", rh: "%" },
+  metrics: { tx: "Dag", tn: "Natt", sea: "Hav", rd: "Regndagar", pr: "Nederbörd", rh: "Luftfuktighet", uv: "UV-index" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "dagar", pr: "mm", rh: "%", uv: "" },
   kind: ["", "By", "Stad", "Stad"],
   alt: (a: number) => `${a} m över havet`,
   coast: "vid kusten",
   inland: (km: number) => `${km} km från havet`,
   m: "m",
-  stat: { tx: "dagtid", tn: "nattetid", sea: "havet", rd: "regndagar", dl: "timmar dagsljus" },
+  stat: { tx: "dagtid", tn: "nattetid", sea: "havet", rd: "regndagar", dl: "timmar dagsljus", uv: "UV-index" },
   seaAt: (n: S) => `havet vid ${n}`,
   best: "Bästa månaderna", beach: "Strand", hike: "Vandring", sights: "Sightseeing", none: "inga",
   homeTitle: "Väder på Cypern månad för månad",
@@ -42,12 +42,13 @@ export const sv = {
   monthWord: "månad",
   places: (n: number) => `${n} städer och byar`,
   cols: ["Ort", "Dag °C", "Natt °C", "Hav °C", "Regndagar", "Nederbörd, mm", "Dagar ≥35 °C"],
-  yearCols: ["Månad", "Dag °C", "Natt °C", "Hav °C", "Regndagar", "Nederbörd, mm", "Dagsljus, h"],
-  islandRow: ["Månad", "Kusten, dag °C", "Kusten, natt °C", "Hav °C", "Nicosia, dag °C", "Troodos, dag °C", "Regndagar vid kusten"],
+  yearCols: ["Månad", "Dag °C", "Natt °C", "Hav °C", "Regndagar", "Nederbörd, mm", "Dagsljus, h", "UV-index"],
+  islandRow: ["Månad", "Kusten, dag °C", "Kusten, natt °C", "Hav °C", "Nicosia, dag °C", "Troodos, dag °C", "Regndagar vid kusten", "UV-index, kusten"],
   byMonth: "Månad för månad", allMonths: "Alla månader", allPlaces: "Alla städer och byar", nearby: "I närheten",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Luft: dagliga data för ${period} från ECMWF:s reanalys och prognosarkiv via Open-Meteo, i ett rutnät på 0,2° (cirka 20 km), omräknade till varje orts egen höjd (−0,65 °C per 100 m). Nattemperatur och nederbörd är kalibrerade mot långtidsnormalerna från 8 stationer hos ${DM} (Pafos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas, Prodromos). Hav: Open-Meteo Marine, ${seaPeriod}, 13 punkter längs kusten. Orter: OpenStreetMaps bidragsgivare. Detta är normalvärden för månaden, inte en prognos.`,
 
+  uvSource: (p: S) => `UV-index: CAMS (Copernicus) via Open-Meteo, ${p}, normalt maxvärde mitt på dagen.`,
   ui: {
     skip: "Hoppa till innehållet",
     sections: "Avsnitt",
@@ -58,6 +59,8 @@ export const sv = {
   },
 
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `Mitt på dagen är UV-index omkring ${uv} (${level})${["", ", så ta med solkräm", ", så solkräm, hatt och solglasögon behövs"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) =>
       `${cap(inM(m))} är det ${FEEL[feel]} i ${n} på dagen, omkring ${tx} °C, och ${tn} °C på natten.`,
     hot: (days: S) => `Omkring ${days} dagar i månaden blir det över 35 °C, så tillbringa mitt på dagen i skuggan.`,
@@ -158,6 +161,10 @@ export const sv = {
         `Kallaste månaden är ${LC[o.m]}, med omkring ${o.tx} °C på dagen och ${o.tn} °C på natten.` + (o.frost ? ` Räkna med omkring ${o.frost} frostnätter per vinter${o.snow ? ", och i bergen faller det snö" : ""}.` : " Frost förekommer i stort sett aldrig."),
     },
     month: {
+      uvQ: (m: number) => `Hur stark är solen på Cypern ${inM(m)}?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `Mitt på dagen når UV-index omkring ${o.uv} vid kusten ${inM(o.m)} (${o.level}). ${["Solskydd behövs sällan.", "Är man ute hela dagen är solkräm bra att ha.", "Solkräm, hatt och solglasögon behövs, och runt lunch är det bäst att hålla sig i skuggan."][o.a]}`,
       swimQ: (m: number) => `Kan man bada på Cypern ${inM(m)}?`,
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: { name: string; t: S }; cool: { name: string; t: S } }) =>
         `${["Ja", "Ja, om du inte har något emot uppfriskande vatten", "De flesta tycker att det är för kallt"][o.v]}: havet håller omkring ${o.sea} °C ${inM(o.m)}. Det är varmast vid ${o.warm.name} (${o.warm.t} °C) och svalast vid ${o.cool.name} (${o.cool.t} °C).`,
@@ -244,6 +251,9 @@ export const sv = {
   },
 
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>UV-index</h2>
+<p>Det normala UV-indexet mitt på dagen är för varje månad medelvärdet av dagliga maxvärden under ${p}, från prognoserna från Copernicus atmosfärsövervakningstjänst (CAMS) via Open-Meteo, som tar hänsyn till moln och ozon. För orter i bergen lägger vi till cirka 7 % per 1 000 m höjd. På sommaren når UV-index omkring 10 på hela ön, vilket är mycket högt.</p>`,
     title: "Så tar vi fram våra väderdata för Cypern",
     seoTitle: "Så tar vi fram väderdata för Cypern: källor, noggrannhet",
     crumb: "Metod",

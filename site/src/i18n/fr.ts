@@ -25,14 +25,14 @@ export const fr = {
   span,
   list,
 
-  metrics: { tx: "Jour", tn: "Nuit", sea: "Mer", rd: "Jours de pluie", pr: "Précipitations", rh: "Humidité" },
-  units: { tx: "°C", tn: "°C", sea: "°C", rd: "jours", pr: "mm", rh: "%" },
+  metrics: { tx: "Jour", tn: "Nuit", sea: "Mer", rd: "Jours de pluie", pr: "Précipitations", rh: "Humidité", uv: "Indice UV" },
+  units: { tx: "°C", tn: "°C", sea: "°C", rd: "jours", pr: "mm", rh: "%", uv: "" },
   kind: ["", "Village", "Ville", "Ville"],
   alt: (a: number) => `${a} m d'altitude`,
   coast: "sur la côte",
   inland: (km: number) => `à ${km} km de la mer`,
   m: "m",
-  stat: { tx: "le jour", tn: "la nuit", sea: "mer", rd: "jours de pluie", dl: "heures de jour" },
+  stat: { tx: "le jour", tn: "la nuit", sea: "mer", rd: "jours de pluie", dl: "heures de jour", uv: "indice UV" },
   seaAt: (n: S) => `mer (${n})`,
   best: "Meilleurs mois", beach: "Plage", hike: "Randonnée", sights: "Visites", none: "aucun",
   homeTitle: "Météo à Chypre par mois",
@@ -45,12 +45,13 @@ export const fr = {
   monthWord: "mois",
   places: (n: number) => `${n} villes et villages`,
   cols: ["Lieu", "Jour °C", "Nuit °C", "Mer °C", "Jours de pluie", "Pluie, mm", "Jours ≥35 °C"],
-  yearCols: ["Mois", "Jour °C", "Nuit °C", "Mer °C", "Jours de pluie", "Pluie, mm", "Durée du jour, h"],
-  islandRow: ["Mois", "Côte, jour °C", "Côte, nuit °C", "Mer °C", "Nicosie, jour °C", "Troodos, jour °C", "Jours de pluie sur la côte"],
+  yearCols: ["Mois", "Jour °C", "Nuit °C", "Mer °C", "Jours de pluie", "Pluie, mm", "Durée du jour, h", "Indice UV"],
+  islandRow: ["Mois", "Côte, jour °C", "Côte, nuit °C", "Mer °C", "Nicosie, jour °C", "Troodos, jour °C", "Jours de pluie sur la côte", "Indice UV, côte"],
   byMonth: "Mois par mois", allMonths: "Tous les mois", allPlaces: "Toutes les localités", nearby: "À proximité",
   troodos: "Troodos",
   source: (period: S, seaPeriod: S) => `Air : données quotidiennes ${period} issues de la réanalyse et de l'archive de prévisions de l'ECMWF via Open-Meteo, sur une grille de 0,2° (environ 20 km), ramenées à l'altitude de chaque lieu (−0,65 °C par 100 m). Températures nocturnes et pluie calibrées sur les normales de long terme de 8 stations du service météorologique de Chypre (Paphos, Polis, Limassol, Larnaca, Paralimni, Athalassa, Saittas, Prodromos). Mer : Open-Meteo Marine, ${seaPeriod}, 13 points le long de la côte. Lieux : contributeurs d'OpenStreetMap. Ce sont des valeurs habituelles pour le mois, pas une prévision.`,
 
+  uvSource: (p: S) => `Indice UV : CAMS (Copernicus) via Open-Meteo, ${p}, maximum habituel à midi.`,
   ui: {
     skip: "Aller au contenu",
     sections: "Rubriques",
@@ -61,6 +62,8 @@ export const fr = {
   },
 
   story: {
+    /** a: advice level 0 none, 1 sunscreen, 2 full protection. */
+    uv: (uv: S, level: S, a: 0 | 1 | 2) => `À midi, l'indice UV est d'environ ${uv} (${level})${["", " : prévoyez de la crème solaire", " : crème solaire, chapeau et lunettes de soleil indispensables"][a]}.`,
     intro: (n: S, m: number, feel: Feel, tx: S, tn: S) =>
       `${cap(inM(m))} à ${n}, il fait ${FEEL[feel]} en journée, autour de ${tx} °C, et ${tn} °C la nuit.`,
     hot: (days: S) => `Environ ${days} jours par mois dépassent 35 °C : en milieu de journée, mieux vaut rester à l'ombre.`,
@@ -161,6 +164,10 @@ export const fr = {
         `Le mois le plus froid est ${LC[o.m]}, avec environ ${o.tx} °C le jour et ${o.tn} °C la nuit.` + (o.frost ? ` Comptez environ ${o.frost} nuits de gel par hiver${o.snow ? ", et la neige tombe en montagne" : ""}.` : " Le gel y est pratiquement inconnu."),
     },
     month: {
+      uvQ: (m: number) => `Le soleil est-il fort à Chypre ${inM(m)} ?`,
+      /** level: UV level word; a: advice 0 none, 1 sunscreen, 2 full protection. */
+      uvA: (o: { m: number; uv: S; level: S; a: 0 | 1 | 2 }) =>
+        `À midi, l'indice UV atteint environ ${o.uv} sur la côte ${inM(o.m)} (${o.level}). ${["Une protection solaire est rarement nécessaire.", "Pour une journée entière dehors, la crème solaire est utile.", "Crème solaire, chapeau et lunettes de soleil sont indispensables, et mieux vaut rester à l'ombre vers midi."][o.a]}`,
       swimQ: (m: number) => `Peut-on se baigner à Chypre ${inM(m)} ?`,
       swimA: (o: { m: number; v: 0 | 1 | 2; sea: S; warm: { name: string; t: S }; cool: { name: string; t: S } }) =>
         `${["Oui", "Oui, si l'eau fraîche ne vous fait pas peur", "Elle est trop froide pour la plupart des gens"][o.v]} : la mer est à environ ${o.sea} °C ${inM(o.m)}. Le secteur le plus chaud est ${o.warm.name} (${o.warm.t} °C), le plus frais ${o.cool.name} (${o.cool.t} °C).`,
@@ -247,6 +254,9 @@ export const fr = {
   },
 
   method: {
+    /** HTML fragment, placed before the Limits section. */
+    uvBody: (p: S) => `<h2>Indice UV</h2>
+<p>L'indice UV habituel à midi est, pour chaque mois, la moyenne des maximums quotidiens sur ${p}, issue des prévisions du service Copernicus de surveillance de l'atmosphère (CAMS) via Open-Meteo, qui tiennent compte des nuages et de l'ozone. Les localités de montagne reçoivent environ 7 % de plus par 1 000 m d'altitude. En été, l'indice UV atteint environ 10 sur toute l'île, un niveau très élevé.</p>`,
     title: "D'où viennent nos données météo sur Chypre",
     seoTitle: "Météo à Chypre : nos sources, notre méthode, sa précision",
     crumb: "Méthodologie",
