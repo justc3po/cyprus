@@ -1,27 +1,34 @@
 ---
 // Car rental pages: hub, towns, airports, landings (no deposit, no credit card, automatic) and guides.
-// Same blocks as Praslin's landings (widget with the car grid inside, numbers, prices by month and class, terms,
-// documents, booking steps, text, FAQ), built from the Localrent search snapshot and the rental dictionary.
+// Laid out like Praslin (praslinrent.com), not like the weather atlas: a gradient hero frame with the big title, a round
+// stamp and a pill menu, the Localrent widget right under it, then full-width sections on alternating white and cream
+// bands (coral label, big title), bar charts for prices, an accordion FAQ and a dark footer.
+// Numbers come from the Localrent search snapshot, texts from the rental dictionary.
+import "@fontsource/ibm-plex-sans/latin-700.css";
+import "@fontsource/ibm-plex-sans/latin-ext-700.css";
+import "@fontsource/ibm-plex-sans/cyrillic-700.css";
+import "@fontsource/ibm-plex-sans/greek-700.css";
+import plexLatin from "@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-700-normal.woff2?url";
+import plexCyr from "@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-700-normal.woff2?url";
+import plexGreek from "@fontsource/ibm-plex-sans/files/ibm-plex-sans-greek-700-normal.woff2?url";
+import heebo from "@fontsource-variable/heebo/files/heebo-hebrew-wght-normal.woff2?url";
+import "../styles/rent.css";
 import Base from "../layouts/Base.astro";
-import PageHead from "../components/PageHead.astro";
-import Faq from "../components/Faq.astro";
 import RentWidget from "../components/rent/RentWidget.astro";
-import CarGrid from "../components/rent/CarGrid.astro";
-import { T, fmt, nm, story, urlHome, urlPlace, BY_SLUG, BASE, type Lang } from "../lib/climate";
+import { T, fmt, nm, story, urlHome, urlPlace, latOf, lonOf, BY_SLUG, BASE, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { urlBest } from "../lib/pages";
+import { urlBest, urlSea, urlMethod, urlPrivacy } from "../lib/pages";
 import { R, money, RENT_PAGES, RENT_LANGS, CITIES, FETCHED, WINDOW, urlRent, statsFor, monthsFor, classesFor, carsFor, pageNames, type RentPage } from "../lib/rental";
-import { LI } from "../i18n";
+import { LANGS, LI } from "../i18n";
 
 interface Props { lang: Lang; page: RentPage }
 const { lang, page: p } = Astro.props;
-const t = T[lang], r = R[lang], u = r.ui;
+const t = T[lang], r = R[lang], u = r.ui, k = r.look.k;
 const fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const placeName = (slug: string) => (BY_SLUG.get(slug) ? nm(BY_SLUG.get(slug)!, lang) : slug);
 const { h1, place } = pageNames(lang, p, placeName);
 const st = p.kind === "guide" ? null : statsFor(lang, p);
 const fromVal = p.kind === "airport" && p.city ? CITIES[p.city].airport!.minDay : p.city ? CITIES[p.city].minDay : Math.min(...Object.values(CITIES).map((c) => c.minDay));
-const f = (v: number | null | undefined) => fmt(v ?? null, lang, v != null && v < 20 ? 2 : 0).replace(/[.,]00$/, "");
 
 // Texts for this page
 const src = p.kind === "hub" ? r.hub : p.kind === "city" ? r.city[p.slug] : p.kind === "airport" ? r.airport[p.slug] : p.kind === "landing" ? r.landing[p.slug] : r.guide[p.slug];
@@ -34,17 +41,34 @@ const faq = (g ? g.faq : (src as { faq: (o: typeof st) => { q: string; a: string
 const cars = p.kind === "guide" ? [] : carsFor(p);
 const months = p.kind === "hub" || p.kind === "city" ? monthsFor(p) : [];
 const classes = p.kind === "hub" || p.kind === "city" || p.kind === "airport" ? classesFor(p.kind === "airport" ? { ...p, kind: "city" } : p) : [];
-const date = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" }).format(new Date(WINDOW.pickup));
-const fetched = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" }).format(new Date(FETCHED));
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" });
+const date = dateFmt.format(new Date(WINDOW.pickup));
+const fetched = dateFmt.format(new Date(FETCHED));
 const weatherPlace = p.place ? BY_SLUG.get(p.place) : undefined;
 const now = new Date().getMonth();
 
+// Bar charts: cheapest price per day and number of cars, by month.
+const priceMax = Math.max(...months.map((m) => m.from ?? 0));
+const countMax = Math.max(...months.map((m) => m.count ?? 0));
+const h = (v: number | null, max: number) => (v == null || !max ? 6 : Math.max(8, Math.round((100 * v) / max)));
+
+// Menu and lists
 const towns = RENT_PAGES.filter((x) => x.kind === "city");
 const airports = RENT_PAGES.filter((x) => x.kind === "airport");
-const more = RENT_PAGES.filter((x) => x.kind === "landing" && x.slug !== p.slug);
-const guides = RENT_PAGES.filter((x) => x.kind === "guide" && x.slug !== p.slug);
+const landings = RENT_PAGES.filter((x) => x.kind === "landing");
+const guides = RENT_PAGES.filter((x) => x.kind === "guide");
 const label = (x: RentPage) => (x.kind === "city" ? placeName(x.city!) : x.kind === "airport" ? r.airport[x.slug].name : x.kind === "landing" ? r.landing[x.slug].name : r.guide[x.slug].name);
+const menu = [{ href: urlRent(lang), label: r.look.navHub, on: p.kind === "hub" },
+  ...landings.map((x) => ({ href: urlRent(lang, x.slug), label: r.look.short[x.slug], on: x.slug === p.slug })),
+  ...airports.map((x) => ({ href: urlRent(lang, x.slug), label: r.airport[x.slug].name, on: x.slug === p.slug }))];
 
+// The round stamp: town name and its coordinates (the island for pages that are not about one town).
+const stampPlace = p.place ? BY_SLUG.get(p.place) : undefined;
+const dms = (v: number, pos: string, neg: string) => { const a = Math.abs(v), d = Math.floor(a), m = Math.round((a - d) * 60); return `${String(d).padStart(2, "0")}°${String(m).padStart(2, "0")}′${v >= 0 ? pos : neg}`; };
+const stampName = stampPlace ? placeName(p.place!) : t.home;
+const coords = stampPlace ? `${dms(latOf(stampPlace), "N", "S")} ${dms(lonOf(stampPlace), "E", "W")}` : `${dms(35.13, "N", "S")} ${dms(33.43, "E", "W")}`;
+
+// Head: alternates, crumbs, JSON-LD, social card, fonts
 const alt = Object.fromEntries(RENT_LANGS.map((l) => [l, urlRent(l, p.slug)]));
 const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: r.crumb, path: urlRent(lang) }, ...(p.slug ? [{ name: h1, path: urlRent(lang, p.slug) }] : [])];
 const carsLd = cars.length ? [{
@@ -52,123 +76,276 @@ const carsLd = cars.length ? [{
   itemListElement: cars.map((c, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Car", name: c.name, ...(c.year ? { vehicleModelDate: String(c.year) } : {}), ...(c.seats ? { seatingCapacity: c.seats } : {}), ...(c.transmission ? { vehicleTransmission: c.transmission === "automatic" ? "AutomaticTransmission" : "ManualTransmission" } : {}), ...(c.photo ? { image: c.photo } : {}), offers: { "@type": "Offer", price: c.pricePerDay.toFixed(2), priceCurrency: "EUR", url: abs(Astro.site, `${urlRent(lang, p.slug)}#search`) } } })),
 }] : [];
 const og = `${BASE}/og/${lang}/rent-${p.slug || "cyprus"}.png`;
+const titleFont = { ru: plexCyr, el: plexGreek, he: heebo }[lang as string] ?? plexLatin;
+const others = LANGS.filter((l) => alt[l.code]);
 ---
-<Base lang={lang} title={seoTitle} description={desc} path={urlRent(lang, p.slug)} alt={alt} og={og} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq), ...carsLd]}>
-  <PageHead lang={lang} title={h1} lead={lead} crumbs={[{ href: urlRent(lang), label: r.crumb }, ...(p.slug ? [{ href: urlRent(lang, p.slug), label: h1 }] : [])]} noMonths />
-
-  {p.widget && <RentWidget lang={lang} page={p} cars={cars} gridTitle={u.fleetH(place)} gridNote={u.fleetNote(date, WINDOW.days)} />}
-
-  {st && (
-    <section class="card pad" aria-labelledby="st-h">
-      <h2 id="st-h">{u.statsH(place)}</h2>
-      <div class="rstats">
-        <div class="stat"><b>{fmt(st.count, lang)}</b><span>{u.stats.cars}</span></div>
-        <div class="stat day"><b>{money(fromVal, lang)}</b><span>{u.stats.from}</span></div>
-        <div class="stat"><b>{st.noDeposit}</b><span>{u.stats.noDeposit}</span></div>
-        <div class="stat"><b>{st.noCard}</b><span>{u.stats.noCard}</span></div>
-        <div class="stat"><b>{st.automatic}</b><span>{u.stats.automatic}</span></div>
-        <div class="stat"><b>{st.freeCancel}</b><span>{u.stats.freeCancel}</span></div>
+<Base lang={lang} title={seoTitle} description={desc} path={urlRent(lang, p.slug)} alt={alt} og={og} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq), ...carsLd]} shell="rent" preload={[titleFont]}>
+  <header class="hero">
+    <div class="hero-frame">
+      <div class="hero-top">
+        <a class="hero-plate" href={urlRent(lang)}>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11m-14 0h14m-14 0a2 2 0 0 0-2 2v3h2m14-5a2 2 0 0 1 2 2v3h-2M5 16v2h2v-2m10 0v2h2v-2M5 16h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          <span>{t.home}</span>
+        </a>
+        <div class="hero-tools">
+          <a class="hero-link" href={urlHome(lang)}>{t.weather}</a>
+          <details class="langmenu">
+            <summary aria-label={`${t.ui.language}: ${LI[lang].name}`}>
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3" /><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.3" /></svg>
+              <span>{LI[lang].label}</span>
+              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+            </summary>
+            <nav class="langs" aria-label={t.ui.language}>
+              <ul>
+                {others.map((l) => (
+                  <li>{l.code === lang
+                    ? <span aria-current="true" lang={l.code} dir={l.dir}>{l.name}</span>
+                    : <a href={alt[l.code]} hreflang={l.code} lang={l.code} dir={l.dir}>{l.name}</a>}</li>
+                ))}
+              </ul>
+            </nav>
+          </details>
+        </div>
       </div>
-      <p class="meta">{u.source(fetched)}</p>
-    </section>
-  )}
+      <h1 class="hero-title">{h1}</h1>
+      <div class="hero-badge" aria-hidden="true">
+        <div><strong>{stampName}</strong>{stampPlace ? t.home : ""}{stampPlace && <br />}{coords.split(" ")[0]}<br />{coords.split(" ")[1]}</div>
+      </div>
+      <nav class="hero-nav" aria-label={t.ui.sections}>
+        {menu.map((m) => <a href={m.href} aria-current={m.on ? "page" : undefined}>{m.label}</a>)}
+      </nav>
+    </div>
+  </header>
 
-  {p.kind === "hub" && (
-    <section class="card pad" aria-labelledby="ct-h">
-      <h2 id="ct-h">{u.citiesH}</h2>
-      <ul class="towns">
-        {towns.map((x) => <li><a href={urlRent(lang, x.slug)}><b>{placeName(x.city!)}</b><span class="meta">{u.from} {money(CITIES[x.city!].minDay, lang)} · {fmt(CITIES[x.city!].count, lang)} {u.stats.cars}</span></a></li>)}
-      </ul>
-      <h3>{u.airportsH}</h3>
-      <ul class="towns">
-        {airports.map((x) => <li><a href={urlRent(lang, x.slug)}><b>{r.airport[x.slug].name}</b><span class="meta">{u.from} {money(CITIES[x.city!].airport!.minDay, lang)} · {fmt(CITIES[x.city!].airport!.count, lang)} {u.stats.cars}</span></a></li>)}
-      </ul>
-    </section>
-  )}
+  <main id="main" tabindex="-1">
+    {p.widget && <div class="hero-search"><RentWidget lang={lang} page={p} cars={cars} gridTitle={u.fleetH(place)} gridNote={u.fleetNote(date, WINDOW.days)} /></div>}
 
-  {(months.length > 0 || classes.length > 0) && (
-    <div class="grid2">
-      {months.length > 0 && (
-        <section class="card tablecard" aria-labelledby="mo-h">
-          <h2 id="mo-h">{u.monthsH(place)}</h2>
-          <p>{u.monthsNote}</p>
-          <div class="tscroll">
-            <table>
-              <caption class="sr-only">{u.monthCap(place)}</caption>
-              <thead><tr>{u.monthCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
-              <tbody>
-                {months.map((x) => <tr class={x.m === now ? "cur" : undefined}><th scope="row">{t.monthName[x.m]}</th><td>{x.count != null ? fmt(x.count, lang) : "—"}</td><td>{money(x.from, lang)}</td></tr>)}
-              </tbody>
-            </table>
+    <div class="lead">
+      <p class="lead-text">{lead}</p>
+      {p.widget && <p class="lead-note">{u.widgetNote}</p>}
+    </div>
+    <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+      <ol>
+        <li><a href={urlHome(lang)}>{t.site}</a></li>
+        <li><a href={urlRent(lang)} aria-current={p.slug ? undefined : "page"}>{r.crumb}</a></li>
+        {p.slug && <li><span aria-current="page">{h1}</span></li>}
+      </ol>
+    </nav>
+
+    {p.kind === "hub" && (
+      <section class="band" aria-labelledby="ct-h">
+        <div class="box">
+          <span class="kicker">{k.towns}</span>
+          <h2 id="ct-h" class="title">{u.citiesH}</h2>
+          <ul class="tiles">
+            {towns.map((x) => <li><a href={urlRent(lang, x.slug)}><span class="tag">{u.from} {money(CITIES[x.city!].minDay, lang)}</span><b>{placeName(x.city!)}</b><span>{fmt(CITIES[x.city!].count, lang)} {u.stats.cars}</span></a></li>)}
+          </ul>
+          <h3 class="sub-title">{u.airportsH}</h3>
+          <ul class="tiles">
+            {airports.map((x) => <li><a href={urlRent(lang, x.slug)}><span class="tag">{u.from} {money(CITIES[x.city!].airport!.minDay, lang)}</span><b>{r.airport[x.slug].name}</b><span>{fmt(CITIES[x.city!].airport!.count, lang)} {u.stats.cars}</span></a></li>)}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    {p.kind !== "guide" && (
+      <section class="band" aria-labelledby="sp-h">
+        <div class="box">
+          <span class="kicker">{k.steps}</span>
+          <h2 id="sp-h" class="title">{u.stepsH}</h2>
+          <ol class="steps">
+            {r.steps.map((x, i) => (
+              <li>
+                <div class="step-card">
+                  <span class="step-icon" aria-hidden="true">{[
+                    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /><circle cx="17.5" cy="15.5" r="3" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="m20 18 2 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>,
+                    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /><circle cx="16" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="1.6" /><circle cx="10" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.6" /><circle cx="18" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>,
+                    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>,
+                    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>,
+                  ][i % 4]}</span>
+                  <p>{x}</p>
+                </div>
+                <span class="step-num" aria-hidden="true">{i + 1}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    )}
+
+    {st && (
+      <section class="band" aria-labelledby="st-h">
+        <div class="box">
+          <span class="kicker">{k.numbers}</span>
+          <h2 id="st-h" class="title">{u.statsH(place)}</h2>
+          <p class="sub">{u.source(fetched)}</p>
+          <div class="cond">
+            <div><span>{u.stats.noDeposit}</span><b>{st.noDeposit}</b></div>
+            <div><span>{u.stats.noCard}</span><b>{st.noCard}</b></div>
+            <div><span>{u.stats.automatic}</span><b>{st.automatic}</b></div>
+            <div><span>{u.stats.freeCancel}</span><b>{st.freeCancel}</b></div>
           </div>
-        </section>
-      )}
-      {classes.length > 0 && (
-        <section class="card tablecard" aria-labelledby="cl-h">
-          <h2 id="cl-h">{u.classesH}</h2>
-          <div class="tscroll">
+          <div class="cond-dark">
+            <b>{place}</b>
+            <div><span>{u.stats.cars}</span><strong>{fmt(st.count, lang)}</strong></div>
+            <div><span>{u.stats.from}</span><strong>{money(fromVal, lang)}</strong></div>
+          </div>
+        </div>
+      </section>
+    )}
+
+    {classes.length > 0 && (
+      <section class="band" aria-labelledby="cl-h">
+        <div class="box">
+          <span class="kicker">{k.prices}</span>
+          <h2 id="cl-h" class="title">{u.classesH}</h2>
+          <div class="ptable">
             <table>
               <caption class="sr-only">{u.classCap(place)}</caption>
               <thead><tr>{u.classCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
               <tbody>
-                {classes.map((x) => <tr><th scope="row">{(u.classes as Record<string, string>)[x.k]}</th><td>{fmt(x.count, lang)}</td><td>{money(x.from, lang)}</td></tr>)}
+                {classes.map((x) => <tr><th scope="row"><span class="pill">{(u.classes as Record<string, string>)[x.k]}</span></th><td>{fmt(x.count, lang)}</td><td><b>{money(x.from, lang)}</b></td></tr>)}
               </tbody>
             </table>
           </div>
-        </section>
-      )}
-    </div>
-  )}
-
-  <article class="card pad prose" set:html={src.body} />
-
-  {p.kind === "guide" && p.slug === "driving-in-cyprus" && (
-    <section class="card pad prose" aria-labelledby="ru-h">
-      <h2 id="ru-h">{u.rulesH}</h2>
-      <ul>{r.rules.map((x) => <li>{x}</li>)}</ul>
-    </section>
-  )}
-
-  {weatherPlace && (
-    <section class="card pad prose" aria-labelledby="we-h">
-      <h2 id="we-h">{u.weatherH(placeName(p.place!))}</h2>
-      <p>{story(weatherPlace, now, lang)}</p>
-      <p><a href={urlPlace(lang, weatherPlace)}>{u.weatherLink(placeName(p.place!))} {fwd}</a> · <a href={urlBest(lang)}>{u.bestLink} {fwd}</a></p>
-    </section>
-  )}
-
-  {p.kind !== "guide" && (
-    <div class="grid2">
-      <section class="card pad prose" aria-labelledby="dc-h">
-        <h2 id="dc-h">{u.docsH}</h2>
-        <ul>{r.docs.map((x) => <li>{x}</li>)}</ul>
-        <h3>{u.stepsH}</h3>
-        <ol>{r.steps.map((x) => <li>{x}</li>)}</ol>
+        </div>
       </section>
-      <section class="card pad prose" aria-labelledby="tm-h">
-        <h2 id="tm-h">{u.termsH}</h2>
-        <ul>{r.terms.map((x) => <li>{x}</li>)}</ul>
+    )}
+
+    {months.length > 0 && (
+      <section class="band" aria-labelledby="mo-h">
+        <div class="box">
+          <span class="kicker">{k.month}</span>
+          <h2 id="mo-h" class="title">{u.monthsH(place)}</h2>
+          <p class="sub">{u.monthsNote}</p>
+          <ol class="bars">
+            {months.map((x) => (
+              <li class:list={[{ cur: x.m === now, none: x.from == null }]}>
+                <span class="bar-area"><span class="bar-val">{x.from != null ? money(Math.round(x.from), lang) : "—"}</span><span class="bar" style={`height:${h(x.from, priceMax)}%`}></span></span>
+                <span class="bar-lab" title={t.monthName[x.m]}>{t.months[x.m]}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
       </section>
+    )}
+
+    {months.length > 0 && (
+      <section class="band" aria-labelledby="dm-h">
+        <div class="box">
+          <span class="kicker">{k.supply}</span>
+          <h2 id="dm-h" class="title">{r.look.carsMonthH(place)}</h2>
+          <p class="sub">{r.look.carsMonthNote}</p>
+          <ol class="bars teal">
+            {months.map((x) => (
+              <li class:list={[{ cur: x.m === now, none: x.count == null }]}>
+                <span class="bar-area"><span class="bar-val">{x.count != null ? fmt(x.count, lang) : "—"}</span><span class="bar" style={`height:${h(x.count, countMax)}%`}></span></span>
+                <span class="bar-lab" title={t.monthName[x.m]}>{t.months[x.m]}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    )}
+
+    <section class="band" aria-label={h1}>
+      <div class="box">
+        <article class="article" set:html={src.body} />
+      </div>
+    </section>
+
+    {p.kind === "guide" && p.slug === "driving-in-cyprus" && (
+      <section class="band" aria-labelledby="ru-h">
+        <div class="box">
+          <span class="kicker">{k.rules}</span>
+          <h2 id="ru-h" class="title">{u.rulesH}</h2>
+          <ul class="checks">{r.rules.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </section>
+    )}
+
+    {p.kind !== "guide" && (
+      <section class="band" aria-labelledby="dc-h">
+        <div class="box">
+          <span class="kicker">{k.docs}</span>
+          <h2 id="dc-h" class="title">{u.docsH}</h2>
+          <ul class="checks">{r.docs.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </section>
+    )}
+
+    {p.kind !== "guide" && (
+      <section class="band" aria-labelledby="tm-h">
+        <div class="box">
+          <span class="kicker">{k.terms}</span>
+          <h2 id="tm-h" class="title">{u.termsH}</h2>
+          <ul class="checks">{r.terms.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </section>
+    )}
+
+    {weatherPlace && (
+      <section class="band" aria-labelledby="we-h">
+        <div class="box">
+          <span class="kicker">{k.weather}</span>
+          <h2 id="we-h" class="title">{u.weatherH(placeName(p.place!))}</h2>
+          <p class="sub wide">{story(weatherPlace, now, lang)}</p>
+          <p class="btns"><a class="btn" href={urlPlace(lang, weatherPlace)}>{u.weatherLink(placeName(p.place!))} {fwd}</a><a class="btn ghost" href={urlBest(lang)}>{u.bestLink} {fwd}</a></p>
+        </div>
+      </section>
+    )}
+
+    <section class="band" aria-labelledby="faq-h">
+      <div class="box narrow">
+        <span class="kicker">{k.faq}</span>
+        <h2 id="faq-h" class="title">{u.faqTitle(place)}</h2>
+        <div class="faq">
+          {faq.map((x, i) => (
+            <details open={i === 0}>
+              <summary><h3>{x.q}</h3><span class="fq-toggle" aria-hidden="true"></span></summary>
+              <p>{x.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rfoot">
+    <div class="rfoot-cols">
+      <div>
+        <p class="fh">{t.ui.about}</p>
+        <p>{r.look.about}</p>
+      </div>
+      <nav aria-label={u.citiesH}>
+        <p class="fh">{u.citiesH}</p>
+        <ul>{[...towns, ...airports].map((x) => <li><a href={urlRent(lang, x.slug)} aria-current={x.slug === p.slug ? "page" : undefined}>{label(x)}</a></li>)}</ul>
+      </nav>
+      <nav aria-label={u.moreH}>
+        <p class="fh">{u.moreH}</p>
+        <ul>{[...landings, ...guides].map((x) => <li><a href={urlRent(lang, x.slug)} aria-current={x.slug === p.slug ? "page" : undefined}>{label(x)}</a></li>)}</ul>
+      </nav>
+      <nav aria-label={t.site}>
+        <p class="fh">{t.site}</p>
+        <ul>
+          <li><a href={urlHome(lang)}>{t.homeTitle}</a></li>
+          <li><a href={urlBest(lang)}>{t.ui.links.best}</a></li>
+          <li><a href={urlSea(lang)}>{t.ui.links.sea}</a></li>
+          <li><a href={urlMethod(lang)}>{t.ui.links.method}</a></li>
+        </ul>
+      </nav>
     </div>
-  )}
-
-  <Faq title={u.faqTitle(place)} items={faq} />
-
-  <nav class="card pad rlinks" aria-label={u.moreH}>
-    {p.kind !== "hub" && <p><a href={urlRent(lang)}><b>{r.hub.h1}</b></a></p>}
-    <p class="meta">{u.citiesH}</p>
-    <ul>{[...towns, ...airports].filter((x) => x.slug !== p.slug).map((x) => <li><a href={urlRent(lang, x.slug)}>{label(x)}</a></li>)}</ul>
-    <p class="meta">{u.moreH}</p>
-    <ul>{[...more, ...guides].map((x) => <li><a href={urlRent(lang, x.slug)}>{label(x)}</a></li>)}</ul>
-  </nav>
+    <div class="rfoot-bottom">
+      <p>{u.source(fetched)}</p>
+      <a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a>
+    </div>
+  </footer>
 </Base>
-<style>
-  .rstats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin: 10px 0 }
-  @media (max-width: 700px) { .rstats { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
-  .towns { list-style: none; margin: 10px 0 14px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 8px }
-  .towns a { display: flex; flex-direction: column; gap: 2px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: var(--ink) }
-  .towns a:hover { border-color: var(--accent) }
-  .towns + h3 { margin: 0 }
-  .rlinks p { margin: 0 0 4px } .rlinks ul { list-style: none; padding: 0; margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 6px 18px }
-  .rlinks a { font-weight: 500 }
-</style>
+<script>
+  // Close the language menu on a click outside it or on Escape.
+  const menu = document.querySelector<HTMLDetailsElement>(".langmenu");
+  if (menu) {
+    document.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target as Node)) menu.open = false; });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary")?.focus(); } });
+  }
+</script>

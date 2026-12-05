@@ -27,8 +27,12 @@ interface Props {
   /** Social preview card (path under the site, 1200×630). */
   og?: string;
   jsonld?: object[];
+  /** "rent": the car rental section draws its own header, page and footer (Praslin layout) inside <body>. */
+  shell?: "site" | "rent";
+  /** Font files to preload instead of the weather pages' heading and body fonts. */
+  preload?: string[];
 }
-const { title, description, lang, path, alt, robots = "index, follow", og = `${BASE}/og/${lang}/home.png`, jsonld = [] } = Astro.props;
+const { title, description, lang, path, alt, robots = "index, follow", og = `${BASE}/og/${lang}/home.png`, jsonld = [], shell = "site", preload } = Astro.props;
 const abs = (p: string) => new URL(p, Astro.site).href;
 const env = import.meta.env;
 // "</" inside JSON-LD would close the script tag early.
@@ -43,8 +47,7 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <link rel="preload" href={archivoLatin} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
+    {(preload ?? [archivoLatin, bodyFont]).map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
@@ -78,12 +81,14 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
     {jsonld.map((o) => <script type="application/ld+json" set:html={ld(o)} />)}
     <slot name="head" />
   </head>
-  <body>
+  <body class={shell === "rent" ? "rent" : undefined}>
     <a class="skip" href="#main">{T[lang].ui.skip}</a>
-    <SiteHeader lang={lang} alt={alt ?? homes} />
-    <main id="main" class="wrap" tabindex="-1">
-      <slot />
-    </main>
-    <div class="wrap foot"><Footer lang={lang} /></div>
+    {shell === "rent" ? <slot /> : <>
+      <SiteHeader lang={lang} alt={alt ?? homes} />
+      <main id="main" class="wrap" tabindex="-1">
+        <slot />
+      </main>
+      <div class="wrap foot"><Footer lang={lang} /></div>
+    </>}
   </body>
 </html>

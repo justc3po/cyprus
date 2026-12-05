@@ -9,6 +9,14 @@ const at = (p: S) => (p === "Cypern" || /flygplats/.test(p) ? `på ${p}` : `i ${
 
 export const rentSv = {
   nav: "Hyrbil",
+  look: {
+    navHub: "Hyrbil",
+    short: { "no-deposit": "Utan deposition", "no-credit-card": "Utan kreditkort", automatic: "Automat" } as Record<string, S>,
+    k: { towns: "Orter", steps: "Så fungerar det", numbers: "I siffror", prices: "Priser", month: "Per månad", supply: "Tillgång", terms: "Villkor", docs: "Dokument", weather: "Väder", faq: "Frågor", rules: "Regler" },
+    carsMonthH: (place: S) => `Hur många hyrbilar som finns ${at(place)} per månad`,
+    carsMonthNote: "Bilar i sökningen vid en hyra på 7 dagar med start den 15:e i varje månad. Färre bilar långt fram betyder att företagen inte har öppnat de datumen ännu.",
+    about: "En guide till Cypern: väder per ort och månad och hyrbil med aktuella priser från lokala företag via Localrent.",
+  },
   crumb: "Hyrbil",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Sökning efter hyrbil</h2>

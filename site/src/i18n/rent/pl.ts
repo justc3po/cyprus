@@ -16,6 +16,14 @@ const cars = (n: number) => `${n} ${plural(n, "samochód", "samochody", "samocho
 
 export const rentPl = {
   nav: "Wynajem samochodów",
+  look: {
+    navHub: "Wynajem auta",
+    short: { "no-deposit": "Bez kaucji", "no-credit-card": "Bez karty kredytowej", automatic: "Automat" } as Record<string, S>,
+    k: { towns: "Miasta", steps: "Jak to działa", numbers: "W liczbach", prices: "Ceny", month: "Według miesięcy", supply: "Dostępność", terms: "Warunki", docs: "Dokumenty", weather: "Pogoda", faq: "Pytania", rules: "Przepisy" },
+    carsMonthH: (place: S) => `${place}: ile samochodów jest dostępnych w poszczególnych miesiącach`,
+    carsMonthNote: "Liczba samochodów w wyszukiwarce przy wynajmie na 7 dni od 15. dnia każdego miesiąca. Mniej aut w odległych terminach oznacza, że wypożyczalnie jeszcze ich nie otworzyły.",
+    about: "Przewodnik po Cyprze: pogoda według miast i miesięcy oraz wynajem samochodów z aktualnymi cenami lokalnych wypożyczalni przez Localrent.",
+  },
   crumb: "Wynajem samochodów",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Wyszukiwarka wynajmu samochodów</h2>

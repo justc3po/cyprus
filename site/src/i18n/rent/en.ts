@@ -18,6 +18,15 @@ const MN = ["January", "February", "March", "April", "May", "June", "July", "Aug
 
 export const rentEn = {
   nav: "Car rental",
+  /** Words for the rental layout (Praslin style): section labels, short menu names, availability chart, footer. */
+  look: {
+    navHub: "Rent a car",
+    short: { "no-deposit": "No deposit", "no-credit-card": "No credit card", automatic: "Automatic" } as Record<string, S>,
+    k: { towns: "Towns", steps: "How it works", numbers: "In numbers", prices: "Prices", month: "By month", supply: "Availability", terms: "Terms", docs: "Documents", weather: "Weather", faq: "Questions", rules: "Rules" },
+    carsMonthH: (place: S) => `How many cars are available in ${place} by month`,
+    carsMonthNote: "Cars in the search for a 7-day rental starting on the 15th of each month. Fewer cars far ahead means companies have not opened those dates yet.",
+    about: "A guide to Cyprus: weather by town and month, and car rental with live prices from local companies through Localrent.",
+  },
   crumb: "Car rental",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Car rental search</h2>

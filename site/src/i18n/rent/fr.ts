@@ -15,6 +15,14 @@ const de = (p: S) => (/^[aeiouyéèêâ]/i.test(p) ? `d'${p}` : `de ${p}`);
 
 export const rentFr = {
   nav: "Location de voiture",
+  look: {
+    navHub: "Louer une voiture",
+    short: { "no-deposit": "Sans caution", "no-credit-card": "Sans carte de crédit", automatic: "Automatique" } as Record<string, S>,
+    k: { towns: "Villes", steps: "Comment ça marche", numbers: "En chiffres", prices: "Prix", month: "Par mois", supply: "Disponibilité", terms: "Conditions", docs: "Documents", weather: "Météo", faq: "Questions", rules: "Règles" },
+    carsMonthH: (place: S) => `Combien de voitures sont disponibles ${at(place)} chaque mois`,
+    carsMonthNote: "Voitures dans la recherche pour une location de 7 jours commençant le 15 de chaque mois. Moins de voitures loin à l'avance signifie que les loueurs n'ont pas encore ouvert ces dates.",
+    about: "Un guide de Chypre : la météo par ville et par mois, et la location de voiture aux prix actuels des loueurs locaux via Localrent.",
+  },
   crumb: "Location de voiture",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Recherche de location de voiture</h2>

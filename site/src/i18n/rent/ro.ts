@@ -21,6 +21,14 @@ const at = (p: S) => (/^Aeroportul/.test(p) ? `la ${p}` : `în ${p}`);
 
 export const rentRo = {
   nav: "Închirieri auto",
+  look: {
+    navHub: "Închirieri auto",
+    short: { "no-deposit": "Fără garanție", "no-credit-card": "Fără card de credit", automatic: "Automată" } as Record<string, S>,
+    k: { towns: "Orașe", steps: "Cum funcționează", numbers: "În cifre", prices: "Prețuri", month: "Pe luni", supply: "Disponibilitate", terms: "Condiții", docs: "Documente", weather: "Vremea", faq: "Întrebări", rules: "Reguli" },
+    carsMonthH: (place: S) => `Câte mașini sunt disponibile ${at(place)} în fiecare lună`,
+    carsMonthNote: "Mașini în căutare pentru o închiriere de 7 zile care începe pe 15 ale fiecărei luni. Mai puține mașini pentru datele îndepărtate înseamnă că firmele nu le-au deschis încă.",
+    about: "Un ghid al Ciprului: vremea pe orașe și luni și închirieri auto cu prețuri actuale de la firme locale prin Localrent.",
+  },
   crumb: "Închirieri auto",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Căutarea de închirieri auto</h2>

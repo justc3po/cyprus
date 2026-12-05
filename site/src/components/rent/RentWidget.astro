@@ -13,14 +13,8 @@ const w = page.widget!;
 const place = (w.placeIds ?? []).flatMap((id) => [`pp_ids%5B%5D=${id}`, `dp_ids%5B%5D=${id}`]).join("&");
 const initfilters = [w.filters, place].filter(Boolean).join("&") || undefined;
 ---
-<section class="card pad rentw" id="search" aria-labelledby="rw-h">
-  <h2 id="rw-h">{u.widgetH}</h2>
-  <p class="meta">{u.widgetNote}</p>
+<section class="rsearch" id="search" aria-labelledby="rw-h">
+  <h2 id="rw-h" class="sr-only">{u.widgetH}</h2>
   <script is:inline src="https://static.localrent.com/wl/loader.js" async></script>
   <lr-whitelabel country={WIDGET_COUNTRY} city={w.city} locale={lang} affiliate={AFFILIATE} initfilters={initfilters} zindex="10000"><CarGrid lang={lang} cars={cars} title={gridTitle} note={gridNote} /></lr-whitelabel>
 </section>
-<style>
-  .rentw { display: flex; flex-direction: column; gap: 10px; min-height: 600px }
-  .rentw > p { margin: 0 }
-  lr-whitelabel { display: block }
-</style>

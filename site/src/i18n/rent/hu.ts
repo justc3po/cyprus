@@ -17,6 +17,14 @@ const at = (p: S) => (p === "Ciprus" ? "Cipruson" : p.endsWith(" repülőtér") 
 
 export const rentHu = {
   nav: "Autóbérlés",
+  look: {
+    navHub: "Autóbérlés",
+    short: { "no-deposit": "Kaució nélkül", "no-credit-card": "Hitelkártya nélkül", automatic: "Automata" } as Record<string, S>,
+    k: { towns: "Városok", steps: "Így működik", numbers: "Számokban", prices: "Árak", month: "Havonta", supply: "Kínálat", terms: "Feltételek", docs: "Iratok", weather: "Időjárás", faq: "Kérdések", rules: "Szabályok" },
+    carsMonthH: (place: S) => `Hány autó bérelhető ${at(place)} havonta`,
+    carsMonthNote: "Az autók száma a keresőben 7 napos bérlésre, minden hónap 15-étől. A távoli dátumoknál azért kevesebb az autó, mert a kölcsönzők még nem nyitották meg őket.",
+    about: "Ciprusi útikalauz: időjárás városonként és havonta, valamint autóbérlés helyi kölcsönzők aktuális áraival a Localrenten keresztül.",
+  },
   crumb: "Autóbérlés",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Autóbérlés-kereső</h2>

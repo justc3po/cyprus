@@ -1,0 +1,256 @@
+/* Car rental section, laid out like Praslin (praslinrent.com): light only, its own palette and type.
+   Tokens follow Praslin's sections: ink #0f172a, muted #64748b, cream #faf7f0, coral oklch(68% .18 25), footer #20374f. */
+body.rent {
+  --r-ink: #0f172a; --r-ink2: #334155; --r-hero-ink: #0b1020; --r-muted: #64748b; --r-line: #e5e7eb; --r-soft: #eef0f2;
+  --r-cream: #faf7f0; --r-sand: #eadfc9; --r-sand2: #d9c8a6;
+  --r-accent: oklch(68% 0.18 25); --r-accent-ink: oklch(42% 0.16 25); --r-accent-soft: oklch(96% 0.04 30);
+  --r-teal: oklch(62% 0.09 200); --r-green: #059669; --r-blue: #0d74ff; --r-foot: #20374f;
+  --r-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Heebo Variable", sans-serif;
+  --r-title: "IBM Plex Sans", "Heebo Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+  margin: 0; background: #fff; color: var(--r-ink); font: 400 16px/1.5 var(--r-sans);
+  -webkit-font-smoothing: antialiased;
+}
+.rent a { color: inherit }
+.rent main { display: block; outline: none }
+.rent h1, .rent h2, .rent h3 { font-stretch: normal; text-wrap: balance }
+
+/* ---------- hero frame ---------- */
+.rent .hero { background: #fff; font-family: var(--r-title); color: var(--r-hero-ink) }
+.rent .hero-frame {
+  position: relative; max-width: 1400px; margin: 0 auto; min-height: 200px; padding: 10px 28px 12px;
+  display: flex; flex-direction: column; overflow: hidden; isolation: isolate;
+  background: linear-gradient(to bottom, oklch(96% 0.02 220) 0%, oklch(91% 0.05 200) 60%, oklch(88% 0.07 190) 100%);
+}
+.rent .hero-frame::before {
+  content: ""; position: absolute; left: -20%; right: -20%; bottom: -40%; height: 120%; pointer-events: none; z-index: 0; opacity: .55;
+  background: radial-gradient(ellipse at 50% 0%, transparent 58%, var(--r-accent) 58.4%, var(--r-accent) 60%, transparent 60.4%);
+}
+.rent .hero-top { position: relative; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px }
+.rent .hero-plate { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 12px; border-radius: 8px; background: var(--r-accent); color: #fff; text-decoration: none; font: 700 15px/1 var(--r-title); letter-spacing: -.01em }
+.rent .hero-plate:hover { filter: brightness(1.05) }
+.rent .hero-tools { display: flex; align-items: center; gap: 8px }
+.rent .hero-link { font: 500 13px/1 var(--r-sans); color: var(--r-hero-ink); text-decoration: none; padding: 8px 12px; border-radius: 999px; background: rgba(255, 255, 255, .7); border: 1px solid #ecedf2 }
+.rent .hero-link:hover { background: #fff }
+.rent .langmenu { position: relative }
+.rent .langmenu summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font: 600 12.5px/1 var(--r-sans); color: var(--r-hero-ink); background: #fff; border: 1px solid #ecedf2; border-radius: 999px; padding: 8px 11px; user-select: none }
+.rent .langmenu summary::-webkit-details-marker { display: none }
+.rent .langmenu[open] summary, .rent .langmenu summary:hover { border-color: var(--r-accent) }
+.rent .langs { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 30; min-width: 180px; padding: 6px; background: #fff; border: 1px solid var(--r-line); border-radius: 12px; box-shadow: 0 12px 32px -12px rgba(12, 46, 110, .28) }
+.rent .langs ul { margin: 0; padding: 0; list-style: none }
+.rent .langs a, .rent .langs span { display: block; padding: 9px 12px; border-radius: 8px; font: 500 14.5px/1.2 var(--r-sans); color: var(--r-ink); text-decoration: none; text-align: start }
+.rent .langs a:hover { background: #f5f5f2 }
+.rent .langs span[aria-current] { background: #f5f5f2; font-weight: 700 }
+.rent .hero-title {
+  position: relative; z-index: 2; flex: 1; display: flex; align-items: center; margin: 0; padding: 6px 0; max-width: 68%;
+  font: 700 clamp(2rem, 4.4vw, 54px)/0.98 var(--r-title); letter-spacing: -0.025em; color: var(--r-hero-ink);
+}
+.rent .hero-badge {
+  position: absolute; inset-inline-end: 28px; top: 54px; z-index: 3; width: 96px; height: 96px; border-radius: 50%;
+  display: grid; place-items: center; text-align: center; background: var(--r-accent); color: #fff; transform: rotate(-8deg);
+  font: 400 8px/1.25 "JetBrains Mono", ui-monospace, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase;
+  box-shadow: 0 10px 24px -8px oklch(55% 0.2 25 / .45);
+}
+.rent .hero-badge strong { display: block; margin-bottom: 2px; font: italic 500 19px/1.05 Georgia, "Times New Roman", serif; letter-spacing: -.02em; text-transform: none; padding: 0 8px }
+.rent .hero-nav { position: relative; z-index: 5; align-self: center; display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 2px; max-width: 100%; padding: 4px; background: #fff; border: 1px solid #ecedf2; border-radius: 999px }
+.rent .hero-nav a { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 999px; font: 500 12px/1.3 var(--r-sans); color: var(--r-hero-ink); text-decoration: none; white-space: nowrap }
+.rent .hero-nav a:hover { background: #f5f5f2 }
+.rent .hero-nav a[aria-current] { background: var(--r-hero-ink); color: #fff }
+.rent .hero-search { max-width: 1200px; margin: 0 auto; padding: 0 10px 10px }
+
+/* ---------- widget and the snapshot cars inside it ---------- */
+.rent .rsearch { min-height: 1000px }
+.rent lr-whitelabel { display: block }
+.rent .fleet { padding: 16px 14px 24px }
+.rent .fleet-title { margin: 0 0 6px; font: 700 28px/1.2 var(--r-sans); color: var(--r-ink) }
+.rent .fleet-note { margin: 0 0 20px; font-size: 13px; color: var(--r-muted) }
+.rent .fleet-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)) }
+.rent .fleet-card { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px }
+.rent .fleet-image { aspect-ratio: 16 / 10; background: #f1f5f9 }
+.rent .fleet-image img { display: block; width: 100%; height: 100%; object-fit: contain }
+.rent .fleet-body { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px }
+.rent .fleet-name { font-size: 17px; font-weight: 600 }
+.rent .fleet-name span { color: var(--r-muted); font-weight: 400 }
+.rent .fleet-specs { font-size: 13px; color: var(--r-muted) }
+.rent .fleet-price { display: flex; align-items: baseline; gap: 5px; font-size: 13px; color: var(--r-muted) }
+.rent .fleet-price strong { font-size: 24px; font-weight: 800; line-height: 1; color: var(--r-green) }
+.rent .fleet-badges { display: flex; flex-wrap: wrap; gap: 6px }
+.rent .fleet-badges i { font: normal 600 11px/1.3 var(--r-sans); padding: 4px 8px; border-radius: 6px; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0 }
+.rent .fleet-badges i.soft { background: #f8fafc; color: #475569; border-color: #e2e8f0 }
+
+/* ---------- lead and breadcrumbs ---------- */
+.rent .lead { max-width: 1200px; margin: 0 auto; padding: 28px 24px 4px }
+.rent .lead-text { margin: 0; max-width: 72ch; font-size: 1.15rem; line-height: 1.7; color: #33384a }
+.rent .lead-note { margin: 10px 0 0; max-width: 72ch; font-size: 14px; color: var(--r-muted) }
+.rent .crumbs { display: block; max-width: 1200px; margin: 0 auto; padding: 14px 24px 16px; font: 400 14px/1.5 var(--r-sans); letter-spacing: 0; text-transform: none; color: #4b5563 }
+.rent .crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; color: #4b5563 }
+.rent .crumbs li { display: flex; align-items: center; gap: 8px }
+.rent .crumbs li + li::before { content: ">"; margin: 0; color: #9ca3af }
+.rent [dir="rtl"] .crumbs li + li::before, [dir="rtl"] .rent .crumbs li + li::before { content: "<" }
+.rent .crumbs a { text-decoration: underline; text-underline-offset: 2px }
+.rent .crumbs a:hover { color: var(--r-blue) }
+.rent .crumbs [aria-current] { color: #111827; font-weight: 500; text-decoration: none }
+
+/* ---------- full-width bands: white and cream in turn ---------- */
+.rent .band { padding: 96px 0; background: #fff }
+.rent main > .band:nth-of-type(even) { background: var(--r-cream) }
+.rent .box { max-width: 1200px; margin: 0 auto; padding: 0 32px }
+.rent .box.narrow { max-width: 960px }
+.rent .kicker { display: inline-block; margin-bottom: 24px; padding: 6px 14px; border-radius: 999px; background: var(--r-accent-soft); color: var(--r-accent-ink); font: 700 12px/1.5 var(--r-sans); letter-spacing: .14em; text-transform: uppercase }
+.rent .title { max-width: 860px; margin: 0 0 20px; font: 800 clamp(30px, 4.5vw, 52px)/1.05 var(--r-sans); letter-spacing: -0.025em; color: var(--r-ink) }
+.rent .sub { max-width: 680px; margin: 0; font-size: 17px; line-height: 1.55; color: var(--r-muted) }
+.rent .sub.wide { max-width: 760px; color: var(--r-ink2) }
+.rent .sub-title { margin: 40px 0 0; font: 800 22px/1.2 var(--r-sans); letter-spacing: -.02em }
+
+/* towns (hub) */
+.rent .tiles { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)) }
+.rent .sub-title + .tiles { margin-top: 18px }
+.rent .tiles a { height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 24px 24px 26px; background: #fff; border: 1px solid var(--r-sand); border-radius: 20px; text-decoration: none; transition: transform .2s ease, border-color .2s ease }
+.rent .tiles a:hover { border-color: var(--r-sand2); transform: translateY(-2px) }
+.rent .tiles .tag { margin-bottom: 14px; font: 600 13px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--r-accent-ink) }
+.rent .tiles b { font-size: 18px; font-weight: 800; letter-spacing: -.01em }
+.rent .tiles a > span:last-child { font-size: 14px; color: var(--r-muted) }
+
+/* booking steps */
+.rent .steps { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.rent .steps li { position: relative; display: flex; flex-direction: column; align-items: center; padding: 0 10px }
+.rent .step-card { flex: 1; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 28px 24px 24px; text-align: center; background: var(--r-cream); border: 1px solid var(--r-sand); border-radius: 22px; transition: transform .2s ease, border-color .2s ease }
+.rent main > .band:nth-of-type(even) .step-card { background: #fff }
+.rent .step-card:hover { border-color: var(--r-sand2); transform: translateY(-3px) }
+.rent .step-icon { color: var(--r-accent) }
+.rent .step-card p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--r-ink2) }
+.rent .step-num { position: relative; z-index: 1; margin-top: 22px; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--r-accent); color: #fff; font: 700 14px/1 var(--r-sans); box-shadow: 0 0 0 6px var(--r-accent-soft) }
+.rent .steps li:not(:last-child)::after { content: ""; position: absolute; bottom: 17px; inset-inline-start: 50%; width: 100%; border-top: 2px dashed var(--r-sand2) }
+
+/* numbers */
+.rent .cond { margin-top: 48px; display: grid; gap: 16px; grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.rent .cond > div { padding: 24px 28px; background: #fff; border: 1px solid var(--r-line); border-radius: 18px }
+.rent .cond span, .rent .cond-dark span { display: block; margin-bottom: 10px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--r-muted) }
+.rent .cond b { font-size: 28px; font-weight: 800; letter-spacing: -.02em }
+.rent .cond-dark { margin-top: 20px; padding: 30px 36px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; align-items: center; background: var(--r-ink); color: #fff; border-radius: 22px }
+.rent .cond-dark > b { font-size: 20px; font-weight: 700 }
+.rent .cond-dark > div { padding-inline-start: 28px; border-inline-start: 1px solid rgba(255, 255, 255, .14) }
+.rent .cond-dark span { color: #94a3b8 }
+.rent .cond-dark strong { font-size: 30px; font-weight: 800; letter-spacing: -.02em }
+
+/* price table */
+.rent .ptable { margin-top: 48px; overflow-x: auto; background: #fff; border: 1px solid var(--r-line); border-radius: 22px }
+.rent .ptable table { width: 100%; min-width: 0; border-collapse: collapse; font-variant-numeric: tabular-nums }
+.rent .ptable th, .rent .ptable td { padding: 20px 36px; border-top: 1px solid var(--r-soft); font: 400 16px/1.4 var(--r-sans); text-align: start; white-space: nowrap; color: var(--r-ink2) }
+.rent .ptable thead th { padding: 18px 36px; border-top: 0; background: var(--r-cream); font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--r-muted) }
+.rent .ptable tbody tr:hover { background: #fafbfc }
+.rent .ptable td b { font-size: 17px; font-weight: 800; color: var(--r-ink) }
+.rent .pill { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--r-accent-soft); color: var(--r-accent-ink); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase }
+
+/* bar charts */
+.rent .bars { list-style: none; margin: 48px 0 0; padding: 0; height: 340px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; align-items: end }
+.rent .bars li { height: 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: end; gap: 14px }
+.rent .bar-area { flex: 1; width: 100%; min-height: 0; display: flex; flex-direction: column; justify-content: end; align-items: center; gap: 8px }
+.rent .bar-val { font-size: 13px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; color: var(--r-ink) }
+.rent .bar { width: 100%; min-height: 6px; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, oklch(72% 0.14 25) 0%, oklch(56% 0.16 25) 100%); transition: filter .2s ease }
+.rent .bars.teal .bar { background: linear-gradient(180deg, oklch(74% 0.08 200) 0%, oklch(55% 0.09 210) 100%) }
+.rent .bars li:hover .bar { filter: brightness(1.07) }
+.rent .bars li.none .bar { background: #e5e7eb }
+.rent .bars li.none .bar-val { color: #94a3b8 }
+.rent .bar-lab { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #94a3b8 }
+.rent .bars li.cur .bar-lab { color: var(--r-accent-ink) }
+
+/* article */
+.rent .article { max-width: 72ch; font-size: 1.125rem; line-height: 1.8; color: #1a1a1a }
+.rent .article > :first-child { margin-top: 0 }
+.rent .article h2 { margin: 2.25rem 0 .85rem; font: 700 1.625rem/1.3 var(--r-sans) }
+.rent .article h3 { margin: 1.75rem 0 .5rem; font: 600 1.3125rem/1.35 var(--r-sans) }
+.rent .article p { margin: 0 0 1.15rem }
+.rent .article ul, .rent .article ol { margin: 0 0 1rem; padding-inline-start: 1.5rem }
+.rent .article li { margin-bottom: .25rem }
+.rent .article a { color: var(--r-blue); text-decoration: underline }
+
+/* check lists (documents, terms, rules) */
+.rent .checks { list-style: none; margin: 40px 0 0; padding: 12px 36px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; background: #fff; border: 1px solid var(--r-line); border-radius: 22px }
+.rent .checks li { position: relative; padding: 18px 0 18px 36px; border-bottom: 1px solid var(--r-soft); font-size: 15.5px; line-height: 1.55; color: var(--r-ink2) }
+[dir="rtl"] .rent .checks li, .rent[dir="rtl"] .checks li { padding: 18px 36px 18px 0 }
+.rent .checks li::before { content: ""; position: absolute; inset-inline-start: 0; top: 19px; width: 22px; height: 22px; border-radius: 50%; background: var(--r-accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.5l4.5-5' fill='none' stroke='%23a3302a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 12px no-repeat }
+
+/* weather buttons */
+.rent .btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0 }
+.rent .btn { display: inline-flex; align-items: center; gap: 6px; padding: 13px 20px; border-radius: 999px; background: var(--r-ink); color: #fff; font-weight: 600; font-size: 15px; text-decoration: none }
+.rent .btn:hover { background: #1e293b }
+.rent .btn.ghost { background: #fff; color: var(--r-ink); border: 1px solid var(--r-line) }
+.rent .btn.ghost:hover { border-color: var(--r-ink) }
+
+/* FAQ accordion */
+.rent .faq { margin-top: 48px; border-top: 1px solid var(--r-soft) }
+.rent .faq details { border-bottom: 1px solid var(--r-soft) }
+.rent .faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 26px 0; cursor: pointer; list-style: none }
+.rent .faq summary::-webkit-details-marker { display: none }
+.rent .faq summary h3 { flex: 1; margin: 0; font: 700 19px/1.35 var(--r-sans); letter-spacing: -.01em; color: var(--r-ink); transition: color .15s ease }
+.rent .faq summary:hover h3 { color: var(--r-accent-ink) }
+.rent .fq-toggle { position: relative; flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; background: #f1f5f9; transition: background .2s ease, transform .2s ease }
+.rent .fq-toggle::before, .rent .fq-toggle::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; margin: -1px 0 0 -7px; border-radius: 2px; background: #64748b }
+.rent .fq-toggle::after { transform: rotate(90deg) }
+.rent .faq details[open] .fq-toggle { background: var(--r-accent); transform: rotate(45deg) }
+.rent .faq details[open] .fq-toggle::before, .rent .faq details[open] .fq-toggle::after { background: #fff }
+.rent .faq details p { margin: -8px 0 26px; max-width: 76ch; font-size: 16px; line-height: 1.65; color: var(--r-muted) }
+
+/* footer */
+.rent .rfoot { display: block; max-width: none; padding-top: 64px; background: var(--r-foot); color: #e2e8f0; font-size: 14px }
+.rent .rfoot-cols { max-width: 1200px; margin: 0 auto; padding: 0 64px 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px }
+.rent .rfoot .fh { margin: 0 0 16px; font-size: 18px; font-weight: 600; color: #fff }
+.rent .rfoot p { margin: 0; font-size: 14px; line-height: 1.6; color: rgba(226, 232, 240, .9) }
+.rent .rfoot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px }
+.rent .rfoot a { color: rgba(226, 232, 240, .9); text-decoration: none }
+.rent .rfoot a:hover, .rent .rfoot a[aria-current] { color: #fff }
+.rent .rfoot-bottom { max-width: 1200px; margin: 0 auto; padding: 24px 64px; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid rgba(255, 255, 255, .1); font-size: 14px }
+.rent .rfoot-bottom p { color: #cbd5e1 }
+
+/* ---------- narrow screens ---------- */
+@media (max-width: 1024px) {
+  .rent .cond { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .rent .rfoot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0 32px 40px }
+  .rent .rfoot-bottom { padding: 24px 32px }
+}
+@media (max-width: 768px) {
+  .rent .band { padding: 64px 0 }
+  .rent .box { padding: 0 20px }
+  .rent .steps { grid-template-columns: 1fr; gap: 14px; margin-top: 36px }
+  .rent .steps li { flex-direction: row-reverse; align-items: stretch; gap: 14px; padding: 0 }
+  .rent .step-num { margin-top: 0; align-self: center }
+  .rent .steps li:not(:last-child)::after { display: none }
+  .rent .step-card { flex-direction: row; text-align: start; padding: 18px 20px }
+  .rent .cond-dark { grid-template-columns: 1fr 1fr; padding: 24px; gap: 18px }
+  .rent .cond-dark > b { grid-column: 1 / -1 }
+  .rent .cond-dark > div:first-of-type { padding-inline-start: 0; border: 0 }
+  .rent .ptable th, .rent .ptable td { padding: 16px 18px }
+  .rent .bars { height: 240px; gap: 5px }
+  .rent .bar { border-radius: 6px 6px 0 0 }
+  .rent .bar-val { font-size: 9.5px; letter-spacing: -.03em }
+  .rent .bar-lab { font-size: 9px; letter-spacing: .04em }
+  .rent .checks { grid-template-columns: 1fr; padding: 4px 20px }
+  .rent .faq summary { padding: 20px 0 }
+  .rent .faq summary h3 { font-size: 17px }
+}
+@media (max-width: 640px) {
+  .rent .hero-frame { padding: 10px 14px 12px }
+  .rent .hero-plate { height: 32px; padding: 0 10px; font-size: 14px }
+  .rent .hero-title { font-size: 26px; max-width: 62% }
+  .rent .hero-badge { inset-inline-end: 12px; top: 50px; width: 74px; height: 74px; font-size: 6.5px }
+  .rent .hero-badge strong { font-size: 14px; padding: 0 6px }
+  .rent .hero-nav { gap: 1px; padding: 3px; border-radius: 18px }
+  .rent .hero-nav a { font-size: 10.5px; padding: 4px 8px }
+  .rent .hero-link { padding: 7px 10px; font-size: 12px }
+  .rent .lead { padding: 22px 16px 4px }
+  .rent .lead-text { font-size: 1.05rem }
+  .rent .crumbs { padding: 12px 16px 14px }
+  .rent .cond { gap: 10px }
+  .rent .cond > div { padding: 18px }
+  .rent .cond b { font-size: 24px }
+  .rent .rfoot-cols { grid-template-columns: 1fr; gap: 32px; padding: 0 20px 32px }
+  .rent .rfoot-bottom { flex-direction: column; padding: 20px }
+  .rent .fleet { padding: 12px 4px 20px }
+  .rent .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
+  .rent .tiles a { padding: 16px 16px 18px; border-radius: 16px }
+  .rent .tiles .tag { margin-bottom: 8px; font-size: 12px }
+  .rent .tiles b { font-size: 16px }
+  .rent .tiles a > span:last-child { font-size: 13px }
+}
+.rent .checks li:last-child { border-bottom: 0 }

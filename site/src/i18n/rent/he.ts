@@ -12,6 +12,14 @@ const at = (n: string) => pre("ב", n);
 
 export const rentHe = {
   nav: "השכרת רכב",
+  look: {
+    navHub: "השכרת רכב",
+    short: { "no-deposit": "בלי פיקדון", "no-credit-card": "בלי כרטיס אשראי", automatic: "אוטומטי" } as Record<string, S>,
+    k: { towns: "ערים", steps: "איך זה עובד", numbers: "במספרים", prices: "מחירים", month: "לפי חודשים", supply: "זמינות", terms: "תנאים", docs: "מסמכים", weather: "מזג אוויר", faq: "שאלות", rules: "כללים" },
+    carsMonthH: (place: S) => `כמה רכבים זמינים ${at(place)} בכל חודש`,
+    carsMonthNote: "מספר הרכבים בחיפוש להשכרה של 7 ימים שמתחילה ב־15 בכל חודש. פחות רכבים בתאריכים רחוקים פירושו שהחברות עוד לא פתחו אותם.",
+    about: "מדריך לקפריסין: מזג האוויר לפי עיר וחודש והשכרת רכב במחירים עדכניים של חברות מקומיות דרך Localrent.",
+  },
   crumb: "השכרת רכב",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>חיפוש השכרת רכב</h2>

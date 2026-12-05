@@ -13,6 +13,14 @@ const pl = (n: number, one: string, few: string, many: string) => {
 
 export const rentRu = {
   nav: "Аренда авто",
+  look: {
+    navHub: "Аренда авто",
+    short: { "no-deposit": "Без депозита", "no-credit-card": "Без кредитной карты", automatic: "Автомат" } as Record<string, S>,
+    k: { towns: "Города", steps: "Как это работает", numbers: "В цифрах", prices: "Цены", month: "По месяцам", supply: "Наличие", terms: "Условия", docs: "Документы", weather: "Погода", faq: "Вопросы", rules: "Правила" },
+    carsMonthH: (place: S) => `${place}: сколько машин доступно по месяцам`,
+    carsMonthNote: "Машин в поиске при аренде на 7 дней с 15-го числа каждого месяца. Чем дальше вперёд, тем меньше машин: компании ещё не открыли эти даты.",
+    about: "Путеводитель по Кипру: погода по городам и месяцам и прокат авто с живыми ценами местных компаний через Localrent.",
+  },
   crumb: "Аренда авто",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Поиск автомобилей напрокат</h2>

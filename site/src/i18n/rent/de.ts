@@ -11,6 +11,14 @@ const at = (p: S) => (p === "Zypern" ? "auf Zypern" : p.startsWith("Flughafen ")
 
 export const rentDe = {
   nav: "Mietwagen",
+  look: {
+    navHub: "Mietwagen",
+    short: { "no-deposit": "Ohne Kaution", "no-credit-card": "Ohne Kreditkarte", automatic: "Automatik" } as Record<string, S>,
+    k: { towns: "Orte", steps: "So funktioniert's", numbers: "In Zahlen", prices: "Preise", month: "Nach Monaten", supply: "Verfügbarkeit", terms: "Bedingungen", docs: "Dokumente", weather: "Wetter", faq: "Fragen", rules: "Regeln" },
+    carsMonthH: (place: S) => `Wie viele Mietwagen ${at(place)} je Monat verfügbar sind`,
+    carsMonthNote: "Autos in der Suche bei 7 Tagen Miete ab dem 15. jedes Monats. Weniger Autos weit im Voraus heißt: Die Vermieter haben diese Termine noch nicht freigegeben.",
+    about: "Ein Zypern-Ratgeber: Wetter nach Ort und Monat und Mietwagen mit aktuellen Preisen lokaler Vermieter über Localrent.",
+  },
   crumb: "Mietwagen",
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Mietwagensuche</h2>
