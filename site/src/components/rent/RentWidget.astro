@@ -9,8 +9,10 @@ interface Props { lang: Lang; page: RentPage; cars: Car[]; gridTitle: string; gr
 const { lang, page, cars, gridTitle, gridNote } = Astro.props;
 const u = R[lang].ui;
 const w = page.widget!;
-// Pickup point (airport): the widget reads pp_ids / dp_ids from initfilters; the return point is the same airport.
-const place = (w.placeIds ?? []).flatMap((id) => [`pp_ids%5B%5D=${id}`, `dp_ids%5B%5D=${id}`]).join("&");
+// Pickup point (airport): the widget reads one place as pp_id / dp_id from initfilters (camelised to ppId / dpId in its
+// bundle; `pp_ids[]` is ignored). The return point is the same airport.
+const pid = w.placeIds?.[0];
+const place = pid ? `pp_id=${pid}&dp_id=${pid}` : "";
 const initfilters = [w.filters, place].filter(Boolean).join("&") || undefined;
 ---
 <section class="rsearch" id="search" aria-labelledby="rw-h">
