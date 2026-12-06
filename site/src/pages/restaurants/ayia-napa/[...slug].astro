@@ -1,0 +1,9 @@
+---
+import FoodView from "../../../views/FoodView.astro";
+import { FOOD_PAGES, type FoodPage } from "../../../lib/food";
+export function getStaticPaths() {
+  return FOOD_PAGES.map((page) => ({ params: { slug: page.slug || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: FoodPage };
+---
+<FoodView lang="en" page={page} />

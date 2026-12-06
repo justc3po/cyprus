@@ -4,12 +4,14 @@
 import { T, urlHome, ISLAND_MINI, type Lang } from "../lib/climate";
 import { LANGS, LI } from "../i18n";
 import { R, urlRent } from "../lib/rental";
+import { F, urlFood } from "../lib/food";
 
 interface Props { lang: Lang; alt: Partial<Record<Lang, string>> }
 const { lang, alt } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const inRent = Astro.url.pathname.includes("/car-rental/");
+const inFood = Astro.url.pathname.includes("/restaurants/");
 ---
 <header class="site">
   <div class="bar">
@@ -18,8 +20,9 @@ const inRent = Astro.url.pathname.includes("/car-rental/");
       <span>{t.home}</span>
     </a>
     <nav class="sect" aria-label={t.ui.sections}>
-      <a href={urlHome(lang)} aria-current={inRent ? undefined : "true"}>{t.weather}</a>
+      <a href={urlHome(lang)} aria-current={inRent || inFood ? undefined : "true"}>{t.weather}</a>
       {R[lang] && <a href={urlRent(lang)} aria-current={inRent ? "true" : undefined}>{R[lang].nav}</a>}
+      {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
     </nav>
     <details class="langmenu">
       <summary aria-label={`${t.ui.language}: ${LI[lang].name}`}>
@@ -42,8 +45,10 @@ const inRent = Astro.url.pathname.includes("/car-rental/");
   .site { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--surface) 88%, transparent); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line) }
   .bar { max-width: 1272px; margin: 0 auto; display: flex; align-items: center; gap: 18px; padding: 8px max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px)); min-height: 52px }
   .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font: 800 18px/1 var(--font-display); font-stretch: 112%; letter-spacing: -.01em }
-  .sect { display: flex; gap: 4px; margin-inline-end: auto }
-  .sect a { font: 500 14px/1 var(--font-body); color: var(--muted); text-decoration: none; padding: 8px 10px; border-radius: 8px }
+  /* Sections scroll sideways on narrow phones instead of widening the page. */
+  .sect { display: flex; gap: 4px; margin-inline-end: auto; min-width: 0; overflow-x: auto; scrollbar-width: none }
+  .sect::-webkit-scrollbar { display: none }
+  .sect a { font: 500 14px/1 var(--font-body); color: var(--muted); text-decoration: none; padding: 8px 10px; border-radius: 8px; white-space: nowrap }
   .sect a[aria-current] { color: var(--ink); background: var(--bg) }
   .sect a:hover { color: var(--ink) }
   .langmenu { position: relative }
@@ -56,7 +61,7 @@ const inRent = Astro.url.pathname.includes("/car-rental/");
   .langs a, .langs span { display: block; padding: 9px 12px; border-radius: 6px; font: 500 14.5px/1.2 var(--font-body); color: var(--ink); text-decoration: none; text-align: start }
   .langs a:hover, .langs a:focus-visible { background: var(--bg); color: var(--accent) }
   .langs span[aria-current] { background: var(--bg); font-weight: 600 }
-  @media (max-width: 340px) { .brand span { display: none } }
+  @media (max-width: 520px) { .brand span { display: none } .bar { gap: 10px } .sect a { padding: 8px 8px } }
 </style>
 <script>
   // Close the language menu on a click outside it or on Escape.

@@ -1,0 +1,150 @@
+---
+// Restaurants of Ayia Napa: the hub (list) and one page per restaurant. Weather-site layout (header, cards, footer).
+// Texts are ours, written from the facts in src/data/food.ts and its sources; photos stay on Instagram and load
+// only on a click (IgPost). Schema: Restaurant without ratings or reviews (we have none of our own), FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import { T, urlHome, urlPlace, BY_SLUG, nm, BASE, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { F, FOOD_LANGS, FOOD_PAGES, urlFood, mapsUrl, type FoodPage } from "../lib/food";
+import { R as RENT, urlRent } from "../lib/rental";
+import { FOOD } from "../data/food";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: FoodPage }
+const { lang, page } = Astro.props;
+const t = T[lang], f = F[lang], u = f.ui, r = page.r;
+const x = r ? f.r[r.slug] : null;
+const fwd = LI[lang].dir === "rtl" ? "←" : "→";
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" });
+const day = (iso: string) => dateFmt.format(new Date(iso));
+const town = BY_SLUG.get("ayia-napa");
+const townName = town ? nm(town, lang) : "Ayia Napa";
+
+const h1 = r ? r.name : f.hub.h1;
+const title = x ? x.seoTitle : f.hub.seoTitle;
+const desc = x ? x.desc : f.hub.desc;
+const faq = x ? x.faq.map((q) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() })) : [];
+
+const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.slug)]));
+const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: f.crumb, path: urlFood(lang) }, ...(r ? [{ name: h1, path: urlFood(lang, r.slug) }] : [])];
+const restaurantLd = r && {
+  "@context": "https://schema.org", "@type": "Restaurant", name: r.name, servesCuisine: r.cuisine,
+  address: { "@type": "PostalAddress", streetAddress: r.street, addressLocality: "Ayia Napa", postalCode: "5330", addressCountry: "CY" },
+  ...(r.since ? { foundingDate: String(r.since) } : {}),
+  ...(r.site ? { url: r.site } : {}),
+  sameAs: [`https://www.instagram.com/${r.ig}/`],
+  hasMap: mapsUrl(r),
+};
+const listLd = !r && {
+  "@context": "https://schema.org", "@type": "ItemList", name: f.hub.h1,
+  itemListElement: FOOD.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlFood(lang, q.slug)) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const og = `${BASE}/og/${lang}/food-${page.slug || "ayia-napa"}.png`;
+const others = FOOD_PAGES.filter((p) => p.r && p.slug !== page.slug);
+const igWords = { own: u.own, guest: u.guest, load: u.load, open: u.open, frame: u.frame };
+---
+<Base lang={lang} title={title} description={desc} path={urlFood(lang, page.slug)} alt={alt} og={og} jsonld={jsonld}>
+  <header class="top">
+    <div>
+      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+        <ol>
+          {crumbs.map((c, i) => <li><a href={c.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.name}</a></li>)}
+        </ol>
+      </nav>
+      {x && <div class="eyebrow">{x.kicker}</div>}
+      <h1>{h1}</h1>
+      <p class="lead">{x ? x.lead : f.hub.lead}</p>
+    </div>
+  </header>
+
+  {r && x ? <>
+    <div class="grid2 food">
+      <article class="card pad prose">
+        {x.body.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+      </article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <dl>
+          {r.since && <><dt>{u.since}</dt><dd>{r.since}</dd></>}
+          <dt>{u.cuisine}</dt><dd>{x.cuisine}</dd>
+          <dt>{u.season}</dt><dd>{x.season}</dd>
+          <dt>{u.address}</dt><dd>{r.street}, {townName} 5330<br /><a href={mapsUrl(r)} target="_blank" rel="noopener">{u.map}</a></dd>
+          {r.site && <><dt>{u.website}</dt><dd><a href={r.site} target="_blank" rel="noopener">{new URL(r.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          <dt>Instagram</dt><dd><a href={`https://www.instagram.com/${r.ig}/`} target="_blank" rel="noopener">@{r.ig}</a></dd>
+        </dl>
+        <p class="meta">{u.checked(day(r.checked))}</p>
+      </aside>
+    </div>
+
+    <section class="card pad photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(r.name)}</h2>
+      <p class="meta">{u.photosNote}</p>
+      <ul class="iggrid">
+        {r.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}
+      </ul>
+    </section>
+
+    {faq.length > 0 && <Faq title={u.faqH(r.name)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {r.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+    </section>
+  </> : <>
+    <section aria-labelledby="list-h" class="hub">
+      <h2 id="list-h" class="sr-only">{f.hub.listH}</h2>
+      <ul class="rlist">
+        {FOOD.map((q) => (
+          <li class="card pad">
+            <div class="eyebrow">{f.r[q.slug].kicker}</div>
+            <h3><a href={urlFood(lang, q.slug)}>{q.name}</a></h3>
+            <p>{f.r[q.slug].desc}</p>
+            <p class="chips"><span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{f.hub.howH}</h2>
+      {f.hub.how.map((p) => <p>{p}</p>)}
+    </section>
+  </>}
+
+  <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{r ? u.moreH : u.nearH}</h2>
+    <ul>
+      {r && others.map((p) => <li><a href={urlFood(lang, p.slug)}>{p.r!.name}</a> <span class="meta">{f.r[p.slug].kicker}</span></li>)}
+      {r && <li><a href={urlFood(lang)}>{f.hub.h1}</a></li>}
+      {town && <li><a href={urlPlace(lang, town)}>{u.weatherLink(townName)}</a></li>}
+      {RENT[lang] && <li><a href={urlRent(lang, "ayia-napa")}>{u.rentLink(townName)}</a></li>}
+    </ul>
+  </nav>
+</Base>
+<style>
+  .food { align-items: start }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 68px }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
+  .facts dt { color: var(--muted); font-size: 13px }
+  .facts dd { margin: 0; overflow-wrap: anywhere }
+  .facts .meta, .photos > .meta { margin: 0 }
+  .photos { display: flex; flex-direction: column; gap: 12px }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: start }
+  .sources { padding-inline-start: 20px }
+  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
+  .rlist li { display: flex; flex-direction: column; gap: 6px }
+  .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
+  .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
+  .rlist p { margin: 0; font-size: 14.5px }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static } }
+</style>

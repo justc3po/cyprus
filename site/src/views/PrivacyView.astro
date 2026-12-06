@@ -6,13 +6,15 @@ import { T, type Lang } from "../lib/climate";
 import { urlPrivacy } from "../lib/pages";
 import { alts } from "../i18n";
 import { R as RENT } from "../lib/rental";
+import { F as FOOD } from "../lib/food";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang], d = t.privacy;
-// The rental widget note goes in before the last section (Contact).
+// The rental widget and Instagram notes go in before the last section (Contact).
 const body = d.body("https://github.com/justc3po/cyprus/issues"), cut = body.lastIndexOf("<h2>");
-const html = RENT[lang] ? body.slice(0, cut) + RENT[lang].privacy + "\n" + body.slice(cut) : body;
+const extra = [RENT[lang]?.privacy, FOOD[lang]?.privacy].filter(Boolean).join("\n");
+const html = extra ? body.slice(0, cut) + extra + "\n" + body.slice(cut) : body;
 ---
 <Base lang={lang} title={`${d.title} · ${t.site}`} description={d.desc} path={urlPrivacy(lang)} alt={alts(urlPrivacy)} robots="noindex, follow">
   <PageHead lang={lang} title={d.title} crumbs={[{ href: urlPrivacy(lang), label: d.title }]} noMonths />

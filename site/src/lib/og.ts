@@ -107,3 +107,15 @@ export async function rentCard(p: import("./rental").RentPage, lang: Lang) {
   const dot = p.place ? BY_SLUG.get(p.place) : undefined;
   return render(frame(lang, `${t.country} · ${r.nav}`, h1, st ? r.ui.statsH(p.city ? (dot ? nm(dot, lang) : h1) : t.country) : r.ui.guidesH, bottom, dot));
 }
+
+/** Restaurant pages: name (or the hub title), what kind of place it is, the year it opened and and how many Instagram posts the page shows. */
+export async function foodCard(p: import("./food").FoodPage, lang: Lang) {
+  const { F } = await import("./food");
+  const { BY_SLUG } = await import("./climate");
+  const f = F[lang], r = p.r, dot = BY_SLUG.get("ayia-napa");
+  const town = dot ? nm(dot, lang) : "Ayia Napa";
+  const bottom = r
+    ? h("div", { gap: 28 }, ...(r.since ? [stat(String(r.since), f.ui.since, BAND)] : []), stat(String(r.posts.length), "Instagram", "#c13584"))
+    : h("div", { gap: 28 }, stat(String((await import("../data/food")).FOOD.length), f.nav, BAND));
+  return render(frame(lang, `${town} · ${f.nav}`, r ? r.name : f.hub.h1, r ? f.r[r.slug].kicker : f.hub.listH, bottom, dot));
+}

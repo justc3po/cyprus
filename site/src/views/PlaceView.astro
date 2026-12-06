@@ -10,6 +10,7 @@ import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath } from "../lib/seo"
 import { T, BY_SLUG, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, seaName, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place } from "../lib/climate";
 import { LI, alts } from "../i18n";
 import { R as RENT, CITIES, nearestRentCity, urlRent } from "../lib/rental";
+import { F as FOOD, urlFood } from "../lib/food";
 
 interface Props { lang: Lang; place: Place }
 const { lang, place: p } = Astro.props;
@@ -78,6 +79,7 @@ const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t
       <h2>{t.nearby}</h2>
       <p class="meta">{pp.nearbyNote}</p>
       {rc && rcPlace && <p class="rentnear"><a href={urlRent(lang, rc)}><b>{RENT[lang].ui.rentNear(name)}</b> <span class="meta">{RENT[lang].ui.rentFrom(nm(rcPlace, lang), fmt(CITIES[rc].minDay, lang, CITIES[rc].minDay < 20 && CITIES[rc].minDay % 1 ? 2 : 0))}</span> {fwd}</a></p>}
+      {p.slug === "ayia-napa" && FOOD[lang] && <p class="rentnear"><a href={urlFood(lang)}><b>{FOOD[lang].hub.h1}</b> {fwd}</a></p>}
       <ul class="near">{nearestPlaces(p).map((q) => <li><a href={urlPlace(lang, q)}>{nm(q, lang)}</a> <span class="meta">{fmt(val(q, 6, "tx"), lang)}° / {fmt(val(q, 0, "tx"), lang)}°</span></li>)}</ul>
     </aside>
   </div>

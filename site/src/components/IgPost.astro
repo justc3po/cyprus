@@ -1,0 +1,68 @@
+---
+// One Instagram post as a light card: who posted it, when, and a line of ours about what it shows. Nothing is loaded
+// from Instagram until the visitor presses "Show post": then the card turns into Instagram's own embed (an iframe of
+// instagram.com/p/<id>/embed/ without the caption, about 3 MB with the photos, and it may set Meta cookies). Without JavaScript the card
+// keeps the plain link. Instagram's embed.js is not used: the iframe reports its height itself (postMessage MEASURE).
+import type { IgPost } from "../data/food";
+import { LI, type Lang } from "../i18n";
+
+interface Props { post: IgPost; lang: Lang; note: string; words: { own: string; guest: string; load: string; open: string; frame: (by: string) => string } }
+const { post: p, lang, note, words: w } = Astro.props;
+const url = `https://www.instagram.com/${p.reel ? "reel" : "p"}/${p.id}/`;
+const date = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" }).format(new Date(p.date));
+---
+<li class="ig">
+  <div class="ig-body">
+    <div class="ig-head">
+      <svg class="ig-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>
+      <div>
+        <b>@{p.by}</b>
+        <span class="meta">{p.own ? w.own : w.guest} · <time datetime={p.date}>{date}</time></span>
+      </div>
+    </div>
+    <p class="ig-note">{note}</p>
+    <div class="ig-act">
+      <button type="button" class="ig-load" data-src={`https://www.instagram.com/p/${p.id}/embed/`} data-title={w.frame(p.by)} hidden>{w.load}</button>
+      <a href={url} target="_blank" rel="noopener">{w.open}</a>
+    </div>
+  </div>
+</li>
+<style>
+  .ig { list-style: none; display: flex; flex-direction: column; min-width: 0 }
+  .ig-body { display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius);
+    background: linear-gradient(160deg, color-mix(in srgb, #f58529 10%, var(--surface)), var(--surface) 45%, color-mix(in srgb, #8134af 9%, var(--surface))) }
+  .ig-head { display: flex; gap: 10px; align-items: center }
+  .ig-head div { display: flex; flex-direction: column; min-width: 0 }
+  .ig-head b { font: 600 14.5px/1.25 var(--font-body); overflow-wrap: anywhere }
+  .ig-mark { color: #c13584; flex-shrink: 0 }
+  .ig-note { margin: 0; font-size: 14.5px; flex: 1 }
+  .ig-act { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center }
+  .ig-load { font: 600 14px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 11px 16px; cursor: pointer }
+  .ig-load:hover { filter: brightness(1.08) }
+  .ig-act a { font-size: 14px; font-weight: 500 }
+  :global(.ig-frame) { width: 100%; height: 640px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; display: block }
+</style>
+<script>
+  // Click-to-load: the iframe is created only on the visitor's click; Instagram's page inside it reports its height.
+  const frames = new Map<Window, HTMLIFrameElement>();
+  addEventListener("message", (e) => {
+    if (e.origin !== "https://www.instagram.com") return;
+    let d: { type?: string; details?: { height?: number } } | undefined;
+    try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+    const f = frames.get(e.source as Window), h = Number(d?.details?.height);
+    if (d?.type === "MEASURE" && f && h > 200 && h < 4000) f.style.height = `${Math.ceil(h)}px`;
+  });
+  document.querySelectorAll<HTMLButtonElement>(".ig-load").forEach((b) => {
+    b.hidden = false;
+    b.addEventListener("click", () => {
+      const f = document.createElement("iframe");
+      f.className = "ig-frame";
+      f.src = b.dataset.src!;
+      f.title = b.dataset.title!;
+      f.setAttribute("scrolling", "no");
+      f.setAttribute("allowtransparency", "true");
+      b.closest(".ig-body")!.replaceWith(f);
+      if (f.contentWindow) frames.set(f.contentWindow, f);
+    });
+  });
+</script>

@@ -1,0 +1,10 @@
+---
+import FoodView from "../../../../views/FoodView.astro";
+import { FOOD_PAGES, FOOD_LANGS, type FoodPage } from "../../../../lib/food";
+import type { Lang } from "../../../../i18n";
+export function getStaticPaths() {
+  return FOOD_LANGS.filter((l) => l !== "en").flatMap((lang) => FOOD_PAGES.map((page) => ({ params: { lang, slug: page.slug || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: FoodPage };
+---
+<FoodView lang={Astro.params.lang as Lang} page={page} />
