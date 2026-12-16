@@ -129,6 +129,8 @@ export const fmt = (v: number | null, lang: Lang, d = 0) =>
 /** Site base path ("" at the domain root, "/cyprus" when hosted under a sub-path). */
 export const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
 export const prefix = (lang: Lang) => BASE + (lang === "en" ? "" : `/${lang}`);
+/** The portal home (all sections) and the weather section home. */
+export const urlPortal = (lang: Lang) => `${prefix(lang)}/`;
 export const urlHome = (lang: Lang) => `${prefix(lang)}/weather/`;
 export const urlMonth = (lang: Lang, m: number) => `${prefix(lang)}/weather/${MONTH_SLUGS[m]}/`;
 export const urlPlace = (lang: Lang, p: Place) => `${prefix(lang)}/weather/${p.slug}/`;

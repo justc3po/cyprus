@@ -1,15 +1,16 @@
 ---
-import { T, urlHome, urlMonth, type Lang } from "../lib/climate";
+import { T, urlHome, urlMonth, urlPortal, type Lang } from "../lib/climate";
 
-interface Props { lang: Lang; title: string; lead?: string; eyebrow?: string; month?: number; monthHref?: (m: number) => string; crumbs?: { href: string; label: string }[]; noMonths?: boolean }
-const { lang, title, lead, eyebrow, month, noMonths, monthHref = (m: number) => urlMonth(lang, m), crumbs = [] } = Astro.props;
+interface Props { lang: Lang; title: string; lead?: string; eyebrow?: string; month?: number; monthHref?: (m: number) => string; crumbs?: { href: string; label: string }[]; noMonths?: boolean; noSection?: boolean }
+const { lang, title, lead, eyebrow, month, noMonths, noSection, monthHref = (m: number) => urlMonth(lang, m), crumbs = [] } = Astro.props;
 const t = T[lang];
 ---
 <header class="top">
   <div>
     <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
       <ol>
-        <li><a href={urlHome(lang)}>{t.home} · {t.weather}</a></li>
+        <li><a href={urlPortal(lang)}>{t.home}</a></li>
+        {!noSection && <li><a href={urlHome(lang)} aria-current={crumbs.length ? undefined : "page"}>{t.weather}</a></li>}
         {crumbs.map((c, i) => <li><a href={c.href} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.label}</a></li>)}
       </ol>
     </nav>

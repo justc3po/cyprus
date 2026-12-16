@@ -1,15 +1,19 @@
 ---
 // Every page's <head>: title/description, self-canonical, hreflang (+x-default), Open Graph + Twitter Card, JSON-LD.
 // Rules: SEO.md. Fonts are self-hosted (no requests to Google from the visitor's browser).
-import "@fontsource-variable/archivo/standard.css";
+import "@fontsource/fira-sans-condensed/800.css";
+import "@fontsource-variable/literata/wght.css";
 import "@fontsource-variable/inter/index.css";
-import "@fontsource/jetbrains-mono/400.css";
-import "@fontsource/jetbrains-mono/500.css";
 import "@fontsource-variable/heebo/index.css";
 import "../styles/global.css";
 // The same files the @font-face rules point at (Vite gives them one hashed URL), preloaded so headings and numbers
 // render in the right font on first paint (LCP; Praslin moved off Google Fonts for the same reason).
-import archivoLatin from "@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2?url";
+import firaLatin from "@fontsource/fira-sans-condensed/files/fira-sans-condensed-latin-800-normal.woff2?url";
+import firaCyr from "@fontsource/fira-sans-condensed/files/fira-sans-condensed-cyrillic-800-normal.woff2?url";
+import firaGreek from "@fontsource/fira-sans-condensed/files/fira-sans-condensed-greek-800-normal.woff2?url";
+import litLatin from "@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url";
+import litCyr from "@fontsource-variable/literata/files/literata-cyrillic-wght-normal.woff2?url";
+import litGreek from "@fontsource-variable/literata/files/literata-greek-wght-normal.woff2?url";
 import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
 import interCyr from "@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url";
 import interGreek from "@fontsource-variable/inter/files/inter-greek-wght-normal.woff2?url";
@@ -27,8 +31,9 @@ interface Props {
   /** Social preview card (path under the site, 1200×630). */
   og?: string;
   jsonld?: object[];
-  /** "rent": the car rental section draws its own header, page and footer (Praslin layout) inside <body>. */
-  shell?: "site" | "rent";
+  /** "home": the portal home page (header over the full-bleed photo, no page frame); "rent": the car rental section
+   *  draws its own first screen under the site header. */
+  shell?: "site" | "home" | "rent";
   /** Font files to preload instead of the weather pages' heading and body fonts. */
   preload?: string[];
 }
@@ -39,15 +44,19 @@ const env = import.meta.env;
 const ld = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
 const info = LI[lang];
 // Body-text font file the page needs first: Latin for most languages, its own script for Russian, Greek and Hebrew.
+// Body-text font file the page needs first, and the title fonts (serif page titles, condensed caps): Latin for most
+// languages, their own script for Russian and Greek; Hebrew draws everything in Heebo.
 const bodyFont = { ru: interCyr, el: interGreek, he: heebo }[lang as string] ?? interLatin;
-const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === "en" ? "" : `/${l.code}`}/weather/`]));
+const capsFont = { ru: firaCyr, el: firaGreek, he: heebo }[lang as string] ?? firaLatin;
+const serifFont = { ru: litCyr, el: litGreek, he: heebo }[lang as string] ?? litLatin;
+const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === "en" ? "" : `/${l.code}`}/`]));
 ---
 <!doctype html>
 <html lang={lang} dir={info.dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    {(preload ?? [archivoLatin, bodyFont]).map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
+    {[...new Set(preload ?? [serifFont, capsFont, bodyFont])].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
@@ -74,21 +83,16 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
     <link rel="icon" href={`${BASE}/favicon.svg`} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={`${BASE}/apple-touch-icon.png`} />
     <link rel="sitemap" href={`${BASE}/sitemap-index.xml`} />
-    <meta name="theme-color" content="#f4f7f8" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0c161c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f3ea" />
     {env.PUBLIC_GSC_VERIFICATION && <meta name="google-site-verification" content={env.PUBLIC_GSC_VERIFICATION} />}
     {env.PUBLIC_YANDEX_VERIFICATION && <meta name="yandex-verification" content={env.PUBLIC_YANDEX_VERIFICATION} />}
     {jsonld.map((o) => <script type="application/ld+json" set:html={ld(o)} />)}
     <slot name="head" />
   </head>
-  <body class={shell === "rent" ? "rent" : undefined}>
+  <body class={shell === "site" ? undefined : shell}>
     <a class="skip" href="#main">{T[lang].ui.skip}</a>
-    {shell === "rent" ? <slot /> : <>
-      <SiteHeader lang={lang} alt={alt ?? homes} />
-      <main id="main" class="wrap" tabindex="-1">
-        <slot />
-      </main>
-      <div class="wrap foot"><Footer lang={lang} /></div>
-    </>}
+    <SiteHeader lang={lang} alt={alt ?? homes} over={shell === "home"} />
+    {shell === "site" ? <main id="main" class="wrap" tabindex="-1"><slot /></main> : <main id="main" tabindex="-1"><slot /></main>}
+    <Footer lang={lang} />
   </body>
 </html>

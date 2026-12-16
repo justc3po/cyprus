@@ -3,7 +3,7 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import Faq from "../components/Faq.astro";
-import { T, SEA_POINTS, KEY_PLACES, val, fmt, nm, seaName, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
+import { T, SEA_POINTS, KEY_PLACES, val, fmt, nm, seaName, colorFor, urlHome, urlMonth, urlPlace, type Lang, urlPortal } from "../lib/climate";
 import { seaFaq, faqLd, breadcrumbLd, ogImagePath, coastSea, when } from "../lib/seo";
 import { LI, alts } from "../i18n";
 import { urlSea, urlBest } from "../lib/pages";
@@ -25,7 +25,7 @@ const title = sp.title;
 const lead = sp.lead({ max, maxT: f(sea[max]), min, minT: f(sea[min]), swim: when(lang, swim), n: SEA_POINTS.length });
 const desc = sp.desc({ max, maxT: f(sea[max]), min, minT: f(sea[min]), n: SEA_POINTS.length });
 const faq = seaFaq(lang);
-const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: title, path: urlSea(lang) }];
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: title, path: urlSea(lang) }];
 ---
 <Base lang={lang} title={title} description={desc} path={urlSea(lang)} alt={alts(urlSea)} og={ogImagePath("page", lang, "sea-temperature")} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
   <PageHead lang={lang} title={title} lead={lead} crumbs={[{ href: urlSea(lang), label: sp.crumb }]} />

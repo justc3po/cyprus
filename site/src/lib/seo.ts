@@ -2,7 +2,7 @@
 // Rules behind these (canonical, hreflang, FAQ = visible text, etc.) are in SEO.md. Words come from src/i18n.
 import {
   T, PLACES, SEA_POINTS, MONTH_SLUGS, val, fmt, nm, seaName, allNames, uvLevel, seaPoint, bestMonths, islandMonth, latOf, lonOf,
-  urlHome, urlMonth, urlPlace, placeByName, BASE, type Lang, type Place,
+  urlHome, urlPortal, urlMonth, urlPlace, placeByName, BASE, type Lang, type Place,
 } from "./climate";
 import type { QA, P } from "../i18n/en";
 
@@ -32,8 +32,8 @@ export const faqLd = (items: QA[]) => ({
 export const websiteLd = (site: URL | undefined, lang: Lang) => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: T[lang].site,
-  url: abs(site, urlHome(lang)),
+  name: T[lang].home,
+  url: abs(site, urlPortal(lang)),
   inLanguage: lang,
 });
 

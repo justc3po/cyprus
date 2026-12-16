@@ -7,7 +7,7 @@ import Faq from "../components/Faq.astro";
 import { urlSea } from "../lib/pages";
 import { monthFaq, faqLd, breadcrumbLd, ogImagePath } from "../lib/seo";
 import { LI, alts } from "../i18n";
-import { MONTH_SLUGS, islandMonth } from "../lib/climate";
+import { MONTH_SLUGS, islandMonth, urlPortal } from "../lib/climate";
 import { T, PLACES, SEA_POINTS, KEY_PLACES, islandStory, val, fmt, nm, seaName, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
 
 interface Props { lang: Lang; month: number }
@@ -22,7 +22,7 @@ const faq = monthFaq(month, lang);
 const im = islandMonth(month), F = (v: number | null, d = 0) => fmt(v, lang, d);
 const seoTitle = mp.seoTitle(month);
 const seoDesc = mp.seoDesc({ m: month, tx: F(im.tx), tn: F(im.tn), sea: F(im.sea), rd: F(im.rd, 1) });
-const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: t.monthName[month], path: urlMonth(lang, month) }];
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: t.monthName[month], path: urlMonth(lang, month) }];
 const prev = (month + 11) % 12, next = (month + 1) % 12;
 ---
 <Base lang={lang} title={seoTitle} description={seoDesc} path={urlMonth(lang, month)} alt={alts((l) => urlMonth(l, month))} og={ogImagePath("month", lang, MONTH_SLUGS[month])} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>

@@ -5,7 +5,7 @@
 import Base from "../layouts/Base.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlHome, urlPlace, BY_SLUG, nm, BASE, type Lang } from "../lib/climate";
+import { T, urlHome, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { F, FOOD_LANGS, FOOD_PAGES, urlFood, mapsUrl, type FoodPage } from "../lib/food";
 import { R as RENT, urlRent } from "../lib/rental";
@@ -28,7 +28,7 @@ const desc = x ? x.desc : f.hub.desc;
 const faq = x ? x.faq.map((q) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() })) : [];
 
 const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.slug)]));
-const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: f.crumb, path: urlFood(lang) }, ...(r ? [{ name: h1, path: urlFood(lang, r.slug) }] : [])];
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: f.crumb, path: urlFood(lang) }, ...(r ? [{ name: h1, path: urlFood(lang, r.slug) }] : [])];
 const restaurantLd = r && {
   "@context": "https://schema.org", "@type": "Restaurant", name: r.name, servesCuisine: r.cuisine,
   address: { "@type": "PostalAddress", streetAddress: r.street, addressLocality: "Ayia Napa", postalCode: "5330", addressCountry: "CY" },

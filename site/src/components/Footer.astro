@@ -1,22 +1,59 @@
 ---
-import { T, PERIOD, SEA_PERIOD, UV_PERIOD, urlHome, type Lang } from "../lib/climate";
+// Site-wide footer: a wave into a deep-green band, the CYPRUS wordmark, links by section and the data credits.
+import { T, PERIOD, SEA_PERIOD, UV_PERIOD, urlHome, urlPortal, type Lang } from "../lib/climate";
 import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, urlFood } from "../lib/food";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
+const t = T[lang];
 ---
-<footer>
-  <nav class="flinks" aria-label={T[lang].ui.about}>
-    <a href={urlHome(lang)}>{T[lang].homeTitle}</a>
-    {RENT[lang] && <a href={urlRent(lang)}>{RENT[lang].hub.h1}</a>}
-    {FOOD[lang] && <a href={urlFood(lang)}>{FOOD[lang].hub.h1}</a>}
-    <a href={urlBest(lang)}>{T[lang].ui.links.best}</a>
-    <a href={urlSea(lang)}>{T[lang].ui.links.sea}</a>
-    <a href={urlMethod(lang)}>{T[lang].ui.links.method}</a>
-    <a href={urlPrivacy(lang)}>{T[lang].ui.links.privacy}</a>
-  </nav>
-  <p>{T[lang].source(PERIOD, SEA_PERIOD)} {T[lang].uvSource(UV_PERIOD)}
-    {" "}<a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> ·
-    <a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap</a></p>
+<footer class="foot">
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C240 8 480 8 720 32s480 32 720 0v32H0Z" fill="var(--green-deep)" /></svg>
+  <div class="fband">
+    <div class="fin">
+      <a class="fbrand" href={urlPortal(lang)}>{t.home}</a>
+      <nav class="fcols" aria-label={t.ui.about}>
+        <div>
+          <p class="fh"><a href={urlHome(lang)}>{t.weather}</a></p>
+          <ul>
+            <li><a href={urlHome(lang)}>{t.homeTitle}</a></li>
+            <li><a href={urlBest(lang)}>{t.ui.links.best}</a></li>
+            <li><a href={urlSea(lang)}>{t.ui.links.sea}</a></li>
+            <li><a href={urlMethod(lang)}>{t.ui.links.method}</a></li>
+          </ul>
+        </div>
+        {RENT[lang] && <div>
+          <p class="fh"><a href={urlRent(lang)}>{RENT[lang].nav}</a></p>
+          <ul><li><a href={urlRent(lang)}>{RENT[lang].hub.h1}</a></li></ul>
+        </div>}
+        {FOOD[lang] && <div>
+          <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
+          <ul><li><a href={urlFood(lang)}>{FOOD[lang].hub.h1}</a></li></ul>
+        </div>}
+        <div>
+          <p class="fh">{t.ui.about}</p>
+          <ul><li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li></ul>
+        </div>
+      </nav>
+      <p class="fsrc">{t.source(PERIOD, SEA_PERIOD)} {t.uvSource(UV_PERIOD)}
+        {" "}<a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> ·
+        <a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap</a></p>
+    </div>
+  </div>
 </footer>
+<style>
+  .foot { margin-top: 24px }
+  .foot .wave { margin-bottom: -1px }
+  .fband { background: var(--green-deep); color: var(--green-ink) }
+  .fin { max-width: 1272px; margin: 0 auto; padding: 18px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 26px }
+  .fbrand { font: 800 clamp(64px, 13vw, 168px)/.82 var(--font-caps); text-transform: uppercase; color: var(--sun); text-decoration: none; letter-spacing: -.005em }
+  .fcols { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px 28px }
+  .fcols .fh { font-family: var(--font-caps); font-weight: 800; text-transform: uppercase; line-height: 1.1; font-size: 17px; letter-spacing: .06em; margin: 0 0 8px; color: var(--sun) }
+  .fcols .fh a { color: inherit; text-decoration: none }
+  .fcols ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .fcols a { color: var(--green-ink); text-decoration: none; font-size: 15px } .fcols a:hover { text-decoration: underline }
+  .fsrc { margin: 0; font-size: 13px; opacity: .8; max-width: 90ch }
+  .fsrc a { color: inherit }
+  [dir="rtl"] .fcols .fh { letter-spacing: 0 }
+</style>

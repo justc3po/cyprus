@@ -3,7 +3,7 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import Faq from "../components/Faq.astro";
-import { T, fmt, urlHome, urlMonth, type Lang } from "../lib/climate";
+import { T, fmt, urlHome, urlMonth, type Lang, urlPortal } from "../lib/climate";
 import { bestFaq, islandVerdicts, faqLd, breadcrumbLd, ogImagePath, when, monthList } from "../lib/seo";
 import { LI, alts } from "../i18n";
 import { urlSea, urlBest } from "../lib/pages";
@@ -36,7 +36,7 @@ const seasonText = (ms: number[], k: (typeof seasons)[number]["k"]) => {
     : st.winter({ tx, tn, rd, mt });
 };
 const faq = bestFaq(lang);
-const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: title, path: urlBest(lang) }];
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: title, path: urlBest(lang) }];
 const yes = "✓";
 ---
 <Base lang={lang} title={bp.seoTitle} description={bp.desc} path={urlBest(lang)} alt={alts(urlBest)} og={ogImagePath("page", lang, "best-time")} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>

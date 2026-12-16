@@ -2,7 +2,7 @@
 // "How the data is made": sources, calibration, accuracy and limits. Indexable — it is the page that backs every number on the site.
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
-import { T, PERIOD, SEA_PERIOD, UV_PERIOD, PLACES, SEA_POINTS, urlHome, type Lang } from "../lib/climate";
+import { T, PERIOD, SEA_PERIOD, UV_PERIOD, PLACES, SEA_POINTS, urlHome, type Lang, urlPortal } from "../lib/climate";
 import { breadcrumbLd } from "../lib/seo";
 import { urlMethod } from "../lib/pages";
 import { alts } from "../i18n";
@@ -15,7 +15,7 @@ const desc = d.desc(PERIOD);
 const body = d.body({ n: PLACES.length, period: PERIOD, seaPeriod: SEA_PERIOD, points: SEA_POINTS.length });
 const cut = [...body.matchAll(/<h2>/g)].at(-2)!.index!;
 const html = body.slice(0, cut) + d.uvBody(UV_PERIOD) + "\n" + body.slice(cut);
-const crumbs = [{ name: t.site, path: urlHome(lang) }, { name: d.crumb, path: urlMethod(lang) }];
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: d.crumb, path: urlMethod(lang) }];
 ---
 <Base lang={lang} title={d.seoTitle} description={desc} path={urlMethod(lang)} alt={alts(urlMethod)} jsonld={[breadcrumbLd(Astro.site, crumbs)]}>
   <PageHead lang={lang} title={d.title} lead={desc} crumbs={[{ href: urlMethod(lang), label: d.crumb }]} noMonths />

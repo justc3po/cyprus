@@ -1,5 +1,6 @@
 // Social preview cards (1200×630 PNG) rendered at build time with satori (layout → SVG) and sharp (SVG → PNG).
-// One card per page and language; fonts are the site's own (Archivo for Latin headings, Inter for Cyrillic and body).
+// One card per page and language, in the site's look: cream card, condensed caps title in green, mustard island;
+// the portal home gets its photo card. Fonts are the site's own (Fira Sans Condensed for titles, Inter for the rest).
 import satori from "satori";
 import sharp from "sharp";
 import { readFileSync } from "node:fs";
@@ -11,8 +12,10 @@ const font = (pkg: string, file: string) => readFileSync(require.resolve(`${pkg}
 // Each script is its own family name: satori falls back from one family to the next per glyph, in the order of fontFamily.
 const f = (name: string, pkg: string, file: string, weight: 500 | 700 | 800) => ({ name, data: font(pkg, file), weight, style: "normal" as const });
 const FONTS = [
-  f("Archivo", "@fontsource/archivo", "archivo-latin-800-normal.woff", 800),
-  f("ArchivoExt", "@fontsource/archivo", "archivo-latin-ext-800-normal.woff", 800),
+  f("Fira", "@fontsource/fira-sans-condensed", "fira-sans-condensed-latin-800-normal.woff", 800),
+  f("FiraExt", "@fontsource/fira-sans-condensed", "fira-sans-condensed-latin-ext-800-normal.woff", 800),
+  f("FiraCyr", "@fontsource/fira-sans-condensed", "fira-sans-condensed-cyrillic-800-normal.woff", 800),
+  f("FiraGreek", "@fontsource/fira-sans-condensed", "fira-sans-condensed-greek-800-normal.woff", 800),
   ...([500, 700] as const).flatMap((w) => [
     f("Inter", "@fontsource/inter", `inter-latin-${w}-normal.woff`, w),
     f("InterExt", "@fontsource/inter", `inter-latin-ext-${w}-normal.woff`, w),
@@ -21,8 +24,8 @@ const FONTS = [
     f("Heebo", "@fontsource/heebo", `heebo-hebrew-${w}-normal.woff`, w),
   ]),
 ];
-const BODY = "Inter, InterExt, InterCyr, InterGreek, Heebo", DISPLAY = `Archivo, ArchivoExt, ${BODY}`;
-const INK = "#10212b", BG = "#f4f7f8", MUTED = "#566a74", BAND = "#f2a35e", SEA = "#2b7fb8";
+const BODY = "Inter, InterExt, InterCyr, InterGreek, Heebo", DISPLAY = `Fira, FiraExt, FiraCyr, FiraGreek, ${BODY}`;
+const INK = "#221a17", BG = "#f7f3ea", MUTED = "#6a6058", BAND = "#e8924a", SEA = "#2b7fb8", GREEN = "#1f6b5c", MUSTARD = "#dba63f", SUN = "#f6e85a";
 
 type Node = { type: string; props: Record<string, unknown> };
 const h = (type: string, style: Record<string, unknown>, ...children: (Node | string | null | false)[]): Node =>
@@ -31,7 +34,7 @@ const h = (type: string, style: Record<string, unknown>, ...children: (Node | st
 function island(dot?: Place) {
   const W = 400, k = W / I.w, H = Math.round(I.h * k);
   const d = dot ? `<circle cx="${(dot.x - I.x0) * k}" cy="${(dot.y - I.y0) * k}" r="13" fill="${INK}" stroke="#fff" stroke-width="5"/>` : "";
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><path d="${I.d}" transform="scale(${k})" fill="${BAND}" stroke="${BAND}" stroke-width="${6 / k}" stroke-linejoin="round"/>${d}</svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><path d="${I.d}" transform="scale(${k})" fill="${MUSTARD}" stroke="${MUSTARD}" stroke-width="${6 / k}" stroke-linejoin="round"/>${d}</svg>`;
   return { type: "img", props: { src: `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`, width: W, height: H, style: { width: W, height: H, flexShrink: 0 } } };
 }
 
@@ -49,8 +52,8 @@ function frame(lang: Lang, kicker: string, title: string, sub: string, bottom: N
   return h("div", { width: 1200, height: 630, boxSizing: "border-box", background: BG, padding: "48px 64px 44px", flexDirection: "column", fontFamily: BODY },
     h("div", { justifyContent: "space-between", alignItems: "flex-start", gap: 32 },
       h("div", { flexDirection: "column", gap: 12, flexShrink: 1 },
-        h("div", { fontSize: 24, fontWeight: 500, color: MUTED, letterSpacing: 3 }, upper(kicker, lang)),
-        h("div", { fontSize: title.length > 18 ? 60 : title.length > 12 ? 72 : 88, fontFamily: DISPLAY, fontWeight: 800, color: INK, lineHeight: 1.04, letterSpacing: -1 }, title),
+        h("div", { fontSize: 26, fontFamily: DISPLAY, fontWeight: 800, color: MUTED, letterSpacing: 3 }, upper(kicker, lang)),
+        h("div", { fontSize: title.length > 22 ? 68 : title.length > 14 ? 82 : 104, fontFamily: DISPLAY, fontWeight: 800, color: GREEN, lineHeight: 0.95 }, upper(title, lang)),
         h("div", { fontSize: 32, fontWeight: 500, color: INK, opacity: 0.85 }, sub),
       ),
       island(dot) as unknown as Node,
@@ -76,6 +79,20 @@ export async function monthCard(m: number, lang: Lang) {
   const t = T[lang], o = t.og.month, i = islandMonth(m);
   return render(frame(lang, o.kicker, t.monthName[m], o.sub,
     h("div", { gap: 28 }, stat(`${fmt(i.tx, lang)}°`, o.day, BAND), stat(`${fmt(i.tn, lang)}°`, o.night, "#d6e0e4"), stat(`${fmt(i.sea, lang)}°`, o.sea, SEA), stat(fmt(i.rd, lang, 0), o.rain, "#7fa9c9"), stat(fmt(i.uv, lang, 0), t.stat.uv, "#9b5fc0"))));
+}
+/** Portal home: the hero photo, the island's name across it and the line under it. */
+export async function portalCard(lang: Lang) {
+  const { pt } = await import("./portal");
+  const photo = await sharp(`${process.cwd()}/src/assets/photos/hero-petra-tou-romiou.jpg`).resize(1200, 630, { fit: "cover", position: "centre" }).jpeg({ quality: 82 }).toBuffer().catch(() => null);
+  const p = pt(lang), t = T[lang];
+  return render(h("div", { width: 1200, height: 630, position: "relative", background: GREEN, fontFamily: BODY },
+    photo ? { type: "img", props: { src: `data:image/jpeg;base64,${photo.toString("base64")}`, width: 1200, height: 630, style: { position: "absolute", top: 0, left: 0, width: 1200, height: 630 } } } as unknown as Node : null,
+    h("div", { position: "absolute", top: 0, left: 0, width: 1200, height: 630, backgroundImage: "linear-gradient(to top, rgba(14,10,8,.7), rgba(14,10,8,.05) 60%)" }),
+    h("div", { position: "absolute", left: 64, right: 64, bottom: 52, flexDirection: "column", gap: 6 },
+      h("div", { fontSize: 30, fontFamily: DISPLAY, fontWeight: 800, color: SUN, letterSpacing: 4 }, upper(p.heroKicker, lang)),
+      h("div", { fontSize: 250, fontFamily: DISPLAY, fontWeight: 800, color: "#fff", lineHeight: 0.8 }, upper(t.home, lang)),
+      h("div", { fontSize: 32, fontWeight: 500, color: "#fff", marginTop: 18 }, p.heroSub),
+    )));
 }
 export async function homeCard(lang: Lang) {
   const o = T[lang].og.home;

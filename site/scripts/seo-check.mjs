@@ -5,7 +5,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const DIST = fileURLToPath(new URL("../dist/", import.meta.url));
+const DIST = process.env.OUT_DIR ? fileURLToPath(new URL(process.env.OUT_DIR.replace(/\/?$/, "/"), new URL("../", import.meta.url))) : fileURLToPath(new URL("../dist/", import.meta.url));
 const SITE = (process.env.SITE_URL ?? "http://localhost:4321").replace(/\/$/, "");
 const BASE = (process.env.BASE_PATH ?? "/").replace(/\/$/, "");
 const errors = [], warns = [];

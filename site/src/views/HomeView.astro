@@ -4,11 +4,11 @@ import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
 import NowStrip from "../components/NowStrip.astro";
 import Faq from "../components/Faq.astro";
-import { homeFaq, faqLd, websiteLd, when, islandVerdicts } from "../lib/seo";
+import { homeFaq, faqLd, breadcrumbLd, when, islandVerdicts } from "../lib/seo";
 import { LI, alts } from "../i18n";
 import { R as RENT, urlRent } from "../lib/rental";
 import { urlSea, urlBest, urlMethod } from "../lib/pages";
-import { T, PLACES, BASE, islandMonth, islandStory, fmt, nm, urlHome, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
+import { T, PLACES, BASE, islandMonth, islandStory, fmt, nm, urlHome, urlPortal, urlMonth, urlPlace, placeByName, type Lang } from "../lib/climate";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -25,7 +25,7 @@ const brief = h.brief({ julTx: F(jul.tx), janTx: F(jan.tx), dry: when(lang, dry)
 const fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lang));
 ---
-<Base lang={lang} title={h.seoTitle} description={h.seoDesc(PLACES.length)} path={urlHome(lang)} alt={alts(urlHome)} og={`${BASE}/og/${lang}/home.png`} jsonld={[websiteLd(Astro.site, lang), faqLd(faq)]}>
+<Base lang={lang} title={h.seoTitle} description={h.seoDesc(PLACES.length)} path={urlHome(lang)} alt={alts(urlHome)} og={`${BASE}/og/${lang}/home.png`} jsonld={[breadcrumbLd(Astro.site, [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }]), faqLd(faq)]}>
   <PageHead lang={lang} title={t.homeH1} lead={t.homeLead}>
     <NowStrip lang={lang} />
   </PageHead>

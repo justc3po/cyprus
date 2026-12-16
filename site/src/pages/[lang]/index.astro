@@ -1,0 +1,7 @@
+---
+import PortalView from "../../views/PortalView.astro";
+import { otherLangs } from "./_langs";
+import type { Lang } from "../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<PortalView lang={Astro.params.lang as Lang} />
