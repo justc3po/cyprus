@@ -5,7 +5,7 @@
 // on a word next to them ("Larnaca városában", "a Larnaca repülőtéren", "Paphos környékén") or in an "X: …" structure.
 // `place` in the ui functions can be a town ("Larnaca"), the country ("Ciprus") or an airport ("Larnaca repülőtér").
 // Percentages arrive as "34%"; the suffix after them is always that of "százalék" ("34%-a", "34%-ához").
-import type { RentDict, St, S, QA } from "./en";
+import type { RentDict, St, S, QA, Mt } from "./en";
 
 /** Inessive: "júliusban". */
 const IN = ["januárban", "februárban", "márciusban", "áprilisban", "májusban", "júniusban", "júliusban", "augusztusban", "szeptemberben", "októberben", "novemberben", "decemberben"];
@@ -64,9 +64,18 @@ export const rentHu = {
     stepsH: "Így működik a foglalás",
     rulesH: "Vezetés Cipruson: a legfontosabbak",
     faqTitle: (place: S) => `Autóbérlés ${at(place)}: gyakori kérdések`,
-    source: (date: S) => `Autóadatok: Localrent-keresés, ${date}. Az árak naponta változnak; az oldalon lévő kereső az aktuálisakat mutatja.`,
+    source: (date: S) => `Autóadatok: Localrent-keresés (${date}). Az árak naponta változnak; az oldalon lévő kereső az aktuálisakat mutatja.`,
     rentNear: (place: S) => `Autóbérlés ${place} közelében`,
     rentFrom: (town: S, from: S) => `${town}: bérautók napi ${from} €-tól`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Localrent-keresés (${o.date}) ${o.days} napos bérlésre (átvétel: ${o.pickup}). ${o.where}: ${o.offers} ajánlat. A százalékok ezen ajánlatok arányát mutatják.${o.count ? ` Az autók száma a legnagyobb egyetlen városi keresés eredménye (${o.count}), mert ugyanazokat az autókat több városban is kínálják.` : ""}`,
+    methodLink: "Hogyan készülnek ezek a számok",
+    dataLink: "A számok letöltése (CSV)",
+    compareH: "Ciprusi városok összehasonlítása",
+    compareNote: "Minden város külön keresés. Az autókölcsönzők az egész szigeten szállítanak, így ugyanaz az autó több városnál is megjelenhet.",
+    compareSort: { cars: "Az autók száma szerint rendezve.", noDeposit: "A kaució nélküli autók aránya szerint rendezve.", noCard: "A hitelkártya nélkül bérelhető autók aránya szerint rendezve.", automatic: "Az automata váltós autók aránya szerint rendezve." } as Record<string, S>,
+    compareCols: ["Város", "Autók", "Legolcsóbb, €/nap", "Kaució nélkül", "Hitelkártya nélkül", "Automata", "Ingyenes lemondás"],
+    compareCap: (date: S) => `Autóbérlés Cipruson városonként: autók a keresésben, a legolcsóbb napi ár és az egyes feltételeknek megfelelő autók aránya. Localrent-keresés: ${date}`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -340,4 +349,42 @@ export const rentHu = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "Hogyan készülnek az autóbérlési adatok",
+    seoTitle: "Autóbérlés Cipruson: így számoljuk az autókat és az árakat",
+    desc: (m: Mt) => `Így készülnek a ciprusi autóbérlési adatok: Localrent-keresés (${m.date}) ${m.n} városban és 2 repülőtéren, mit jelentenek az arányok, mit hagyunk ki.`,
+    lead: (m: Mt) => `Az oldalakon szereplő minden autós adat egyetlen Localrent-keresésből származik (${m.date}): ${m.n} város és 2 repülőtér, ${m.days} napos bérlés (átvétel: ${m.pickup}). Az alábbiakban leírjuk, hogyan számolunk.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>Honnan származnak a számok</h2>
+<p>A Localrent helyi ciprusi autókölcsönzők autóit listázza. A keresési eredményeket a Localrent hivatalos adatcsatlakozóján keresztül gyűjtjük; az aktuális számok gyűjtésének dátuma: ${m.date}</p>
+<ul>
+<li><strong>Városok.</strong> ${m.n} város mindegyikére (${m.towns}) ${m.days} napos keresést futtatunk (átvétel: ${m.pickup}), körülbelül hat héttel az adatgyűjtés után. Larnaca (LCA) és Paphos (PFO) repülőterére külön keresünk, repülőtéri átvétellel.</li>
+<li><strong>Számlálás.</strong> Megszámoljuk a keresés által visszaadott összes ajánlatot, és a kereső saját szűrőivel azt is, hány nem kér kauciót, hány nem kér hitelkártyát, hány automata váltós, hány kínál ingyenes lemondást vagy kiszállítást a városon belül, és hány tartozik az egyes autókategóriákba.</li>
+<li><strong>A legolcsóbb autók.</strong> Az autókártyák az egyes városok legolcsóbb ajánlatait mutatják, modellenként egy kártyát.</li>
+<li><strong>Havi árak.</strong> Városonként további tizenkét keresés, mindegyik ${m.days} napos bérlésre a hónap 15-étől. Egy hónapnál gondolatjel áll, ha a keresés a város szokásos ajánlatszámának kevesebb mint negyedét adta vissza: a távoli dátumokat kevés autókölcsönző nyitja meg, és a legolcsóbb áruk nem jellemző.</li>
+</ul>
+<h2>Az egész szigetre vonatkozó számok</h2>
+<p>Az egész Ciprusra vonatkozó arányok az összes városi ajánlatot együtt számolják (${m.offers} ajánlat). A sziget autószáma a legnagyobb egyetlen városi keresés eredménye (${m.count}), nem az összeg: sok autókölcsönző az egész szigeten szállít, így ugyanaz az autó több városnál is megjelenik.</p>
+<h2>Mit jelentenek az arányok</h2>
+<ul>
+<li><strong>Kaució nélkül:</strong> az autókölcsönző az átvételkor nem zárol kauciót. Foglaláskor az ár 15–20%-át ekkor is online kell kifizetni.</li>
+<li><strong>Hitelkártya nélkül:</strong> az autókölcsönző nem kér hitelkártyát; az ajánlatban látható, hogyan fizethető ki az esetleges kaució.</li>
+<li><strong>Ingyenes lemondás:</strong> az ajánlat a keresőben ingyenes lemondással van megjelölve; a határidő az ajánlatban szerepel.</li>
+<li><strong>Automata:</strong> automata sebességváltó.</li>
+</ul>
+<h2>Amit kihagyunk</h2>
+<p>Nem értékeljük az autókölcsönzőket, és nem teszünk közzé véleményeket. A kaució összege, a biztosítás szintje és a korhatárok autónként eltérnek, ezért nem átlagoljuk őket: minden ajánlat a sajátját mutatja. Az árak naponta változnak; az egyes oldalakon lévő kereső a mai árakat mutatja.</p>
+<h2>Ki fizeti ezt az oldalt</h2>
+<p>A Localrent jutalékot fizet ennek az oldalnak az itteni keresőn keresztül létrejött foglalások után. A jutalék nem változtat a számokon, amelyek közvetlenül a keresésből származnak.</p>
+<h2>Adatok</h2>
+<p>A városonkénti számok táblázatként is elérhetők: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, városonként és repülőterenként egy sor).</p>`,
+    faq: (m: Mt) => [
+      { q: "Mennyire frissek az autóbérlési adatok?", a: `Egy Localrent-keresésből származnak (${m.date}). Az árak naponta változnak; az egyes oldalakon lévő kereső a mai árakat és autókat mutatja.` },
+      { q: "Miért kevesebb Ciprus autószáma, mint a városoké összesen?", a: `Minden város külön keresés, és sok autókölcsönző az egész szigeten szállít, így ugyanaz az autó több városnál is megjelenik. Ciprusra a legnagyobb városi keresést mutatjuk (${m.count} autó); az arányok az összes városi ajánlatot (${m.offers}) együtt számolják.` },
+      { q: "Értékelik az autókölcsönzőket, vagy közzétesznek róluk véleményeket?", a: "Nem. Csak a keresésből származó darabszámokat és a bérleti feltételeket tesszük közzé. Minden ajánlat az autókölcsönző saját kaució-, biztosítási és lemondási szabályait mutatja." },
+    ],
+  },
 } satisfies RentDict;

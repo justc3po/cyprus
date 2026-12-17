@@ -1,6 +1,6 @@
 // Car rental section, Swedish. Same keys and signatures as ./en.ts. As in ../sv.ts, place names are never declined:
 // the sentence uses a preposition instead. "på Cypern" and "på … flygplats", but "i" + town. Prices as "12,59 €".
-import type { RentDict, St, S, QA } from "./en";
+import type { RentDict, St, S, QA, Mt } from "./en";
 
 const LC = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"];
 const inM = (m: number) => `i ${LC[m]}`;
@@ -59,6 +59,15 @@ export const rentSv = {
     source: (date: S) => `Bildata: sökning hos Localrent den ${date}. Priserna ändras dagligen; sökningen på den här sidan visar de aktuella.`,
     rentNear: (place: S) => `Hyrbil nära ${place}`,
     rentFrom: (town: S, from: S) => `${town}: bilar från ${from} € per dag`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Sökning hos Localrent den ${o.date} för en hyra på ${o.days} dagar med start den ${o.pickup}: ${o.offers} erbjudanden ${at(o.where)}. Procentsatserna är andelar av dessa erbjudanden.${o.count ? ` Antalet bilar är den största enskilda sökningen för en ort (${o.count}), eftersom samma bilar erbjuds på flera orter.` : ""}`,
+    methodLink: "Så tas siffrorna fram",
+    dataLink: "Ladda ner siffrorna (CSV)",
+    compareH: "Orter på Cypern i jämförelse",
+    compareNote: "Varje ort är en egen sökning. Företagen levererar över hela ön, så samma bil kan dyka upp på flera orter.",
+    compareSort: { cars: "Sorterat efter antal bilar.", noDeposit: "Sorterat efter andelen bilar utan deposition.", noCard: "Sorterat efter andelen bilar utan kreditkort.", automatic: "Sorterat efter andelen automatväxlade bilar." } as Record<string, S>,
+    compareCols: ["Ort", "Bilar", "Från, € per dag", "Utan deposition", "Utan kreditkort", "Automat", "Fri avbokning"],
+    compareCap: (date: S) => `Hyrbil på Cypern per ort: bilar i sökningen, lägsta pris per dag och andelen bilar med respektive villkor. Sökning hos Localrent den ${date}.`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -332,4 +341,42 @@ export const rentSv = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "Så tas hyrbilssiffrorna fram",
+    seoTitle: "Hyrbilsdata för Cypern: så räknar vi bilar och priser",
+    desc: (m: Mt) => `Så tas hyrbilssiffrorna för Cypern fram: sökning hos Localrent den ${m.date} på ${m.n} orter och 2 flygplatser, vad andelarna betyder, vad som utelämnas.`,
+    lead: (m: Mt) => `Alla bilsiffror på de här sidorna kommer från en sökning hos Localrent den ${m.date}: ${m.n} orter och 2 flygplatser, en hyra på ${m.days} dagar med start den ${m.pickup}. Så här räknar vi.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>Var siffrorna kommer ifrån</h2>
+<p>Localrent listar bilar från lokala cypriotiska biluthyrare. Vi hämtar sökresultaten via Localrents officiella datakoppling, för de aktuella siffrorna den ${m.date}.</p>
+<ul>
+<li><strong>Orter.</strong> För var och en av de ${m.n} orterna (${m.towns}) gör vi en sökning på ${m.days} dagar med hämtning den ${m.pickup}, ungefär sex veckor efter datainsamlingen. Flygplatserna i Larnaca (LCA) och Pafos (PFO) söks separat, med hämtning på flygplatsen.</li>
+<li><strong>Räkning.</strong> Vi räknar varje erbjudande som sökningen ger och, med sökningens egna filter, hur många av dem som inte kräver deposition, inte kräver kreditkort, har automatväxel, har fri avbokning eller leverans inom orten, och hur många som hör till varje bilklass.</li>
+<li><strong>Billigaste bilarna.</strong> Bilkorten visar de billigaste erbjudandena på varje ort, ett kort per modell.</li>
+<li><strong>Priser per månad.</strong> Tolv sökningar till per ort, var och en en hyra på ${m.days} dagar med start den 15:e i månaden. En månad visas med ett streck när färre än en fjärdedel av ortens vanliga antal erbjudanden kom tillbaka: datum långt fram öppnas av få företag, och deras lägsta pris är inte typiskt.</li>
+</ul>
+<h2>Siffror för hela ön</h2>
+<p>Andelarna för hela Cypern räknar alla orters erbjudanden tillsammans (${m.offers} erbjudanden). Antalet bilar för ön är den största enskilda sökningen för en ort (${m.count}), inte summan: många företag levererar över hela ön, så samma bil dyker upp på flera orter.</p>
+<h2>Vad varje andel betyder</h2>
+<ul>
+<li><strong>Utan deposition:</strong> företaget spärrar ingen deposition vid hämtningen. Du betalar ändå 15–20 % av priset online när du bokar.</li>
+<li><strong>Utan kreditkort:</strong> företaget kräver inget kreditkort; erbjudandet visar hur en eventuell deposition kan betalas.</li>
+<li><strong>Fri avbokning:</strong> erbjudandet är märkt med fri avbokning i sökningen; tidsfristen står i erbjudandet.</li>
+<li><strong>Automat:</strong> automatisk växellåda.</li>
+</ul>
+<h2>Det här tar vi inte med</h2>
+<p>Vi betygsätter eller recenserar inte företag och publicerar inga omdömen. Depositionsbelopp, försäkringsnivåer och åldersgränser skiljer sig från bil till bil, så vi räknar inte ut något genomsnitt för dem: varje erbjudande visar sina egna. Priserna ändras varje dag; sökrutan på varje sida visar dagens.</p>
+<h2>Vem som betalar för webbplatsen</h2>
+<p>Localrent betalar webbplatsen provision på bokningar som görs via sökningen på de här sidorna. Provisionen påverkar inte siffrorna, som kommer direkt från sökningen.</p>
+<h2>Data</h2>
+<p>Siffrorna för orterna finns också som tabell: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, en rad per ort och flygplats).</p>`,
+    faq: (m: Mt) => [
+      { q: "Hur aktuella är hyrbilssiffrorna?", a: `De kommer från en sökning hos Localrent den ${m.date}. Priserna ändras dagligen; sökrutan på varje sida visar dagens priser och bilar.` },
+      { q: "Varför visar Cypern färre bilar än alla orter tillsammans?", a: `Varje ort är en egen sökning, och många företag levererar över hela ön, så samma bil dyker upp på flera orter. För Cypern visar vi den största sökningen för en ort (${m.count} bilar); andelarna räknar alla ${m.offers} erbjudanden från orterna tillsammans.` },
+      { q: "Betygsätter eller recenserar ni biluthyrare?", a: "Nej. Vi publicerar bara siffror från sökningen och hyresvillkoren. Varje erbjudande visar företagets egna regler för deposition, försäkring och avbokning." },
+    ],
+  },
 } satisfies RentDict;

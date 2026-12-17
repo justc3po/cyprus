@@ -113,11 +113,11 @@ export async function guideCard(key: "sea-temperature" | "best-time", lang: Lang
 
 /** Car rental pages: title, the numbers from the search snapshot (none for guides). */
 export async function rentCard(p: import("./rental").RentPage, lang: Lang) {
-  const { R, statsFor, pageNames } = await import("./rental");
+  const { R, statsFor, pageNames, isInfo } = await import("./rental");
   const { BY_SLUG } = await import("./climate");
   const r = R[lang], t = T[lang];
   const { h1 } = pageNames(lang, p, (s) => (BY_SLUG.get(s) ? nm(BY_SLUG.get(s)!, lang) : s));
-  const st = p.kind === "guide" ? null : statsFor(lang, p);
+  const st = isInfo(p) ? null : statsFor(lang, p);
   const bottom = st
     ? h("div", { gap: 28 }, stat(fmt(st.count, lang), r.ui.stats.cars, BAND), stat(`€${st.from}`, r.ui.stats.from, SEA), stat(st.noDeposit, r.ui.stats.noDeposit, "#7fa9c9"), stat(st.automatic, r.ui.stats.automatic, "#9b5fc0"))
     : h("div", {});

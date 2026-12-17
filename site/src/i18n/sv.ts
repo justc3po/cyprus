@@ -259,6 +259,8 @@ export const sv = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Ladda ner data (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>UV-index</h2>
 <p>Det normala UV-indexet mitt på dagen är för varje månad medelvärdet av dagliga maxvärden under ${p}, från prognoserna från Copernicus atmosfärsövervakningstjänst (CAMS) via Open-Meteo, som tar hänsyn till moln och ozon. För orter i bergen lägger vi till cirka 7 % per 1 000 m höjd. På sommaren når UV-index omkring 10 på hela ön, vilket är mycket högt.</p>`,

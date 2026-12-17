@@ -320,6 +320,8 @@ export const en = {
 
   /* ---------- methodology page ---------- */
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Download the data (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>UV index</h2>
 <p>The typical midday UV index for each month is the average of the daily maximums for ${p} from the forecasts of the Copernicus Atmosphere Monitoring Service (CAMS) via Open-Meteo, which take cloud and ozone into account. Mountain places get about 7% more per 1,000 m of height. In summer the UV index reaches about 10 across the island, which is very high.</p>`,

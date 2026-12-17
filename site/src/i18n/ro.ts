@@ -271,6 +271,8 @@ export const ro = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Descarcă datele (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>Indicele UV</h2>
 <p>Indicele UV obișnuit la prânz este, pentru fiecare lună, media maximelor zilnice din perioada ${p}, din prognozele serviciului Copernicus de monitorizare a atmosferei (CAMS), prin Open-Meteo, care țin cont de nori și de ozon. Pentru localitățile de munte adăugăm circa 7% la fiecare 1000 m altitudine. Vara, indicele UV ajunge la circa 10 pe toată insula, un nivel foarte ridicat.</p>`,

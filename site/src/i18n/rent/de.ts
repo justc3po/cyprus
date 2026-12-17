@@ -3,7 +3,7 @@
 // SEO terms: "Mietwagen" for the car, "Autovermietung"/"Vermieter" for the company. Prices in prose as "ab 12,59 €".
 // `place` in the ui functions can be a town ("Larnaka"), the country ("Zypern") or an airport ("Flughafen Larnaka"),
 // so `at()` picks the preposition: "in Larnaka", "auf Zypern", "am Flughafen Larnaka".
-import type { RentDict, St, S, QA } from "./en";
+import type { RentDict, St, S, QA, Mt } from "./en";
 
 const MN = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
 const inM = (m: number) => `im ${MN[m]}`;
@@ -61,6 +61,15 @@ export const rentDe = {
     source: (date: S) => `Fahrzeugdaten: Localrent-Suche vom ${date}. Die Preise ändern sich täglich; die Suche auf dieser Seite zeigt die aktuellen.`,
     rentNear: (place: S) => `Mietwagen in der Nähe von ${place}`,
     rentFrom: (town: S, from: S) => `${town}: Autos ab ${from} € pro Tag`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Localrent-Suche vom ${o.date} für ${o.days} Tage Miete ab dem ${o.pickup}: ${o.offers} Angebote ${at(o.where)}. Die Prozentwerte sind Anteile an diesen Angeboten.${o.count ? ` Die Zahl der Autos ist die der größten einzelnen Ortssuche (${o.count}), weil dieselben Autos in mehreren Orten angeboten werden.` : ""}`,
+    methodLink: "So entstehen diese Zahlen",
+    dataLink: "Zahlen herunterladen (CSV)",
+    compareH: "Orte auf Zypern im Vergleich",
+    compareNote: "Jeder Ort ist eine eigene Suche. Die Vermieter liefern auf der ganzen Insel aus, daher kann dasselbe Auto in mehreren Orten auftauchen.",
+    compareSort: { cars: "Sortiert nach Zahl der Autos.", noDeposit: "Sortiert nach dem Anteil der Autos ohne Kaution.", noCard: "Sortiert nach dem Anteil der Autos ohne Kreditkarte.", automatic: "Sortiert nach dem Anteil der Autos mit Automatik." } as Record<string, S>,
+    compareCols: ["Ort", "Autos", "Ab, € pro Tag", "Ohne Kaution", "Ohne Kreditkarte", "Automatik", "Kostenlose Stornierung"],
+    compareCap: (date: S) => `Mietwagen auf Zypern nach Ort: Autos in der Suche, günstigster Tagespreis und Anteil der Autos mit der jeweiligen Bedingung. Localrent-Suche vom ${date}.`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -334,4 +343,42 @@ export const rentDe = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "So entstehen die Mietwagenzahlen",
+    seoTitle: "Mietwagen auf Zypern: wie Autos und Preise gezählt werden",
+    desc: (m: Mt) => `So entstehen die Mietwagenzahlen für Zypern: Localrent-Suche vom ${m.date} in ${m.n} Orten und an 2 Flughäfen, was die Anteile bedeuten, was fehlt.`,
+    lead: (m: Mt) => `Alle Mietwagenzahlen auf diesen Seiten stammen aus einer Localrent-Suche vom ${m.date}: ${m.n} Orte und 2 Flughäfen, ${m.days} Tage Miete ab dem ${m.pickup}. So wird gezählt.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>Woher die Zahlen stammen</h2>
+<p>Localrent listet Autos lokaler zyprischer Autovermietungen. Die Suchergebnisse werden über den offiziellen Datenconnector von Localrent abgerufen, für die aktuellen Zahlen am ${m.date}.</p>
+<ul>
+<li><strong>Orte.</strong> Für jeden der ${m.n} Orte (${m.towns}) läuft eine Suche über ${m.days} Tage mit Abholung am ${m.pickup}, etwa sechs Wochen nach dem Stichtag. Die Flughäfen Larnaka (LCA) und Paphos (PFO) werden separat abgefragt, mit Abholung am Flughafen.</li>
+<li><strong>Zählung.</strong> Gezählt wird jedes Angebot, das die Suche liefert, und mit den Filtern der Suche selbst, wie viele davon keine Kaution und keine Kreditkarte verlangen, ein Automatikgetriebe haben, kostenlose Stornierung oder Zustellung im Ort bieten und wie viele auf jede Fahrzeugklasse entfallen.</li>
+<li><strong>Günstigste Autos.</strong> Die Fahrzeugkarten zeigen die günstigsten Angebote in jedem Ort, eine Karte pro Modell.</li>
+<li><strong>Preise nach Monaten.</strong> Zwölf weitere Suchen pro Ort, jeweils ${m.days} Tage Miete ab dem 15. des Monats. Ein Monat zeigt einen Strich, wenn weniger als ein Viertel der für den Ort üblichen Zahl an Angeboten zurückkam: Termine weit im Voraus geben nur wenige Vermieter frei, und deren günstigster Preis ist nicht typisch.</li>
+</ul>
+<h2>Zahlen für ganz Zypern</h2>
+<p>Die Anteile für ganz Zypern zählen alle Angebote der Orte zusammen (${m.offers} Angebote). Die Zahl der Autos für die Insel ist die der größten einzelnen Ortssuche (${m.count}), nicht die Summe: Viele Vermieter liefern auf der ganzen Insel aus, daher taucht dasselbe Auto in mehreren Orten auf.</p>
+<h2>Was die Anteile bedeuten</h2>
+<ul>
+<li><strong>Ohne Kaution:</strong> Der Vermieter blockiert bei der Abholung keine Kaution. 15–20 % des Preises werden bei der Buchung trotzdem online bezahlt.</li>
+<li><strong>Ohne Kreditkarte:</strong> Der Vermieter verlangt keine Kreditkarte; im Angebot steht, wie eine etwaige Kaution bezahlt werden kann.</li>
+<li><strong>Kostenlose Stornierung:</strong> Das Angebot ist in der Suche als kostenlos stornierbar gekennzeichnet; die Frist steht im Angebot.</li>
+<li><strong>Automatik:</strong> ein Automatikgetriebe.</li>
+</ul>
+<h2>Was nicht enthalten ist</h2>
+<p>Autovermietungen werden hier weder bewertet noch rezensiert, und Bewertungen werden nicht veröffentlicht. Kautionshöhe, Versicherungsumfang und Altersgrenzen unterscheiden sich von Auto zu Auto, deshalb werden sie nicht gemittelt: Jedes Angebot zeigt seine eigenen. Die Preise ändern sich täglich; die Suche auf jeder Seite zeigt die heutigen.</p>
+<h2>Wer diese Website finanziert</h2>
+<p>Localrent zahlt dieser Website eine Provision für Buchungen über die Suche auf diesen Seiten. Die Provision ändert nichts an den Zahlen, die direkt aus der Suche stammen.</p>
+<h2>Daten</h2>
+<p>Die Zahlen der Orte gibt es auch als Tabelle: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, eine Zeile pro Ort und Flughafen).</p>`,
+    faq: (m: Mt) => [
+      { q: "Wie aktuell sind die Mietwagenzahlen?", a: `Sie stammen aus einer Localrent-Suche vom ${m.date}. Die Preise ändern sich täglich; die Suche auf jeder Seite zeigt die heutigen Preise und Autos.` },
+      { q: "Warum zeigt Zypern weniger Autos als alle Orte zusammen?", a: `Jeder Ort ist eine eigene Suche, und viele Vermieter liefern auf der ganzen Insel aus, daher taucht dasselbe Auto in mehreren Orten auf. Für Zypern steht die größte Ortssuche (${m.count} Autos); die Anteile zählen alle ${m.offers} Angebote der Orte zusammen.` },
+      { q: "Werden Autovermietungen hier bewertet oder rezensiert?", a: "Nein. Veröffentlicht werden nur Zahlen aus der Suche und die Mietbedingungen. Jedes Angebot zeigt die eigenen Regeln des Vermieters zu Kaution, Versicherung und Stornierung." },
+    ],
+  },
 } satisfies RentDict;

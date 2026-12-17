@@ -1,7 +1,7 @@
 // Car rental section, Romanian. Same keys and signatures as en.ts. As in ../ro.ts, place names are never declined:
 // they only follow prepositions («în Larnaca», «la Aeroportul Paphos»), so they keep the form they arrive in.
 // Months are lowercase inside sentences; prices are written "12,59 €". "Car rental" is «închirieri auto».
-import type { RentDict, St, S, QA } from "./en";
+import type { RentDict, St, S, QA, Mt } from "./en";
 
 const MN = ["Ianuarie", "Februarie", "Martie", "Aprilie", "Mai", "Iunie", "Iulie", "August", "Septembrie", "Octombrie", "Noiembrie", "Decembrie"];
 const LC = MN.map((x) => x.toLowerCase());
@@ -18,6 +18,9 @@ const zile = (x: number | string) => (String(x) === "1" ? "1 zi" : `${de(x)} zil
 const cars = (x: number) => (x === 1 ? "1 mașină" : `${de(x)} mașini`);
 /** "in X": airports take «la» («la Aeroportul Larnaca»), everything else «în». */
 const at = (p: S) => (/^Aeroportul/.test(p) ? `la ${p}` : `în ${p}`);
+
+/** `de` for numbers that arrive formatted ("1.234"). */
+const deS = (s: S) => (de(s.replace(/[.\s]/g, "")).endsWith(" de") ? `${s} de` : s);
 
 export const rentRo = {
   nav: "Închirieri auto",
@@ -71,6 +74,15 @@ export const rentRo = {
     source: (date: S) => `Datele despre mașini: căutare Localrent din ${date}. Prețurile se schimbă zilnic; căutarea de pe această pagină le arată pe cele actuale.`,
     rentNear: (place: S) => `Închirieri auto în zona ${place}`,
     rentFrom: (town: S, from: S) => `${town}: mașini de la ${from} € pe zi`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Căutare Localrent din ${o.date} pentru o închiriere de ${zile(o.days)} cu preluare pe ${o.pickup}: ${deS(o.offers)} oferte ${at(o.where)}. Procentele sunt calculate din aceste oferte.${o.count ? ` Numărul de mașini este cel al celei mai mari căutări dintr-un singur oraș (${o.count}), pentru că aceleași mașini sunt oferite în mai multe orașe.` : ""}`,
+    methodLink: "Cum sunt calculate aceste cifre",
+    dataLink: "Descarcă cifrele (CSV)",
+    compareH: "Orașele din Cipru, comparate",
+    compareNote: "Fiecare oraș este o căutare separată. Firmele livrează în toată insula, așa că aceeași mașină poate apărea în mai multe orașe.",
+    compareSort: { cars: "Sortat după numărul de mașini.", noDeposit: "Sortat după ponderea mașinilor fără garanție.", noCard: "Sortat după ponderea mașinilor fără card de credit.", automatic: "Sortat după ponderea mașinilor automate." } as Record<string, S>,
+    compareCols: ["Oraș", "Mașini", "De la, € pe zi", "Fără garanție", "Fără card de credit", "Automate", "Anulare gratuită"],
+    compareCap: (date: S) => `Închirieri auto în Cipru pe orașe: mașini în căutare, cel mai mic preț pe zi și ponderea mașinilor cu fiecare condiție. Căutare Localrent din ${date}.`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -344,4 +356,42 @@ export const rentRo = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "Cum sunt calculate cifrele despre mașini",
+    seoTitle: "Închirieri auto în Cipru: cum numărăm mașinile și prețurile",
+    desc: (m: Mt) => `Cum calculăm cifrele despre închirieri auto în Cipru: căutare Localrent din ${m.date} în ${de(m.n)} orașe și 2 aeroporturi, ce înseamnă procentele, ce omitem.`,
+    lead: (m: Mt) => `Fiecare cifră despre mașini de pe aceste pagini provine dintr-o singură căutare Localrent din ${m.date}: ${de(m.n)} orașe și 2 aeroporturi, o închiriere de ${zile(m.days)} cu preluare pe ${m.pickup}. Iată cum numărăm.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>De unde vin cifrele</h2>
+<p>Localrent listează mașinile firmelor locale de închirieri auto din Cipru. Colectăm rezultatele căutării sale prin conectorul oficial de date al Localrent, pe ${m.date} pentru cifrele actuale.</p>
+<ul>
+<li><strong>Orașe.</strong> Pentru fiecare dintre cele ${de(m.n)} orașe (${m.towns}) facem o căutare pentru ${zile(m.days)}, cu preluare pe ${m.pickup}, la aproximativ șase săptămâni după colectarea datelor. Aeroporturile Larnaca (LCA) și Paphos (PFO) sunt căutate separat, cu preluare la aeroport.</li>
+<li><strong>Ce numărăm.</strong> Numărăm toate ofertele returnate de căutare și, cu filtrele căutării înseși, câte dintre ele nu cer garanție, nu cer card de credit, au cutie de viteze automată, oferă anulare gratuită sau livrare în oraș și câte intră în fiecare clasă de mașini.</li>
+<li><strong>Cele mai ieftine mașini.</strong> Fișele mașinilor arată cele mai ieftine oferte din fiecare oraș, câte o fișă pentru fiecare model.</li>
+<li><strong>Prețuri pe luni.</strong> Încă douăsprezece căutări pentru fiecare oraș, fiecare pentru o închiriere de ${zile(m.days)} care începe pe 15 ale lunii. O lună apare cu liniuță atunci când căutarea a returnat mai puțin de un sfert din numărul obișnuit de oferte al orașului: puține firme deschid datele atât de îndepărtate, iar prețul lor minim nu este reprezentativ.</li>
+</ul>
+<h2>Cifrele pentru toată insula</h2>
+<p>Procentele pentru tot Ciprul numără împreună toate ofertele din orașe (${deS(m.offers)} oferte). Numărul de mașini pentru insulă este cel al celei mai mari căutări dintr-un singur oraș (${m.count}), nu suma: multe firme livrează în toată insula, așa că aceeași mașină apare în mai multe orașe.</p>
+<h2>Ce înseamnă fiecare procent</h2>
+<ul>
+<li><strong>Fără garanție:</strong> firma nu blochează nicio garanție la preluare. Plătești totuși online 15–20% din preț când rezervi.</li>
+<li><strong>Fără card de credit:</strong> firma nu cere card de credit; oferta arată cum se poate plăti garanția, dacă există.</li>
+<li><strong>Anulare gratuită:</strong> oferta este marcată cu anulare gratuită în căutare; termenul limită este indicat în ofertă.</li>
+<li><strong>Automată:</strong> cutie de viteze automată.</li>
+</ul>
+<h2>Ce lăsăm deoparte</h2>
+<p>Nu evaluăm firmele și nu publicăm recenzii. Valoarea garanției, nivelul asigurării și limitele de vârstă diferă de la o mașină la alta, așa că nu facem medii: fiecare ofertă le arată pe ale sale. Prețurile se schimbă zilnic; căutarea de pe fiecare pagină le arată pe cele de azi.</p>
+<h2>Cine plătește acest site</h2>
+<p>Localrent plătește acestui site un comision pentru rezervările făcute prin căutarea de pe aceste pagini. Comisionul nu schimbă cifrele, care vin direct din căutare.</p>
+<h2>Date</h2>
+<p>Cifrele pe orașe sunt disponibile și ca tabel: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, câte un rând pentru fiecare oraș și aeroport).</p>`,
+    faq: (m: Mt) => [
+      { q: "Cât de recente sunt cifrele despre închirieri auto?", a: `Provin dintr-o căutare Localrent din ${m.date}. Prețurile se schimbă zilnic; căutarea de pe fiecare pagină arată prețurile și mașinile de azi.` },
+      { q: "De ce are Ciprul mai puține mașini decât toate orașele adunate?", a: `Fiecare oraș este o căutare separată, iar multe firme livrează în toată insula, așa că aceeași mașină apare în mai multe orașe. Pentru Cipru arătăm cea mai mare căutare dintr-un oraș (${deS(m.count)} mașini); procentele numără împreună toate cele ${deS(m.offers)} oferte din orașe.` },
+      { q: "Evaluați firmele de închirieri sau publicați recenzii?", a: "Nu. Publicăm doar numărători din căutare și condițiile de închiriere. Fiecare ofertă arată regulile proprii ale firmei privind garanția, asigurarea și anularea." },
+    ],
+  },
 } satisfies RentDict;

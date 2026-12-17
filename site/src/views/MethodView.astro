@@ -2,8 +2,8 @@
 // "How the data is made": sources, calibration, accuracy and limits. Indexable — it is the page that backs every number on the site.
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
-import { T, PERIOD, SEA_PERIOD, UV_PERIOD, PLACES, SEA_POINTS, urlHome, type Lang, urlPortal } from "../lib/climate";
-import { breadcrumbLd } from "../lib/seo";
+import { T, PERIOD, SEA_PERIOD, UV_PERIOD, PLACES, SEA_POINTS, BASE, urlHome, type Lang, urlPortal } from "../lib/climate";
+import { breadcrumbLd, abs } from "../lib/seo";
 import { urlMethod } from "../lib/pages";
 import { alts } from "../i18n";
 
@@ -15,9 +15,28 @@ const desc = d.desc(PERIOD);
 const body = d.body({ n: PLACES.length, period: PERIOD, seaPeriod: SEA_PERIOD, points: SEA_POINTS.length });
 const cut = [...body.matchAll(/<h2>/g)].at(-2)!.index!;
 const html = body.slice(0, cut) + d.uvBody(UV_PERIOD) + "\n" + body.slice(cut);
+// The numbers as a file, and a Dataset record so search engines and AI agents can find and cite it.
+const csv = `${BASE}/data/cyprus-climate.csv`;
+const dataset = {
+  "@context": "https://schema.org", "@type": "Dataset",
+  name: "Cyprus typical weather by month for every town and village",
+  description: `Typical day and night temperature, sea temperature, rain days, rainfall, humidity and UV index for each month at ${PLACES.length} towns and villages in Cyprus. ECMWF data for ${PERIOD} via Open-Meteo, moved to each place's height and calibrated to 8 Cyprus Meteorological Service stations; sea temperature from Open-Meteo Marine (${SEA_PERIOD}).`,
+  url: abs(Astro.site, urlMethod("en")),
+  license: "https://opendatacommons.org/licenses/odbl/1-0/",
+  creditText: "Open-Meteo (ECMWF, CC BY 4.0), Cyprus Department of Meteorology, OpenStreetMap contributors",
+  isAccessibleForFree: true,
+  temporalCoverage: PERIOD.replace("–", "/"),
+  spatialCoverage: { "@type": "Place", name: "Cyprus", geo: { "@type": "GeoShape", box: "34.55 32.25 35.70 34.60" } },
+  variableMeasured: ["day temperature (°C)", "night temperature (°C)", "sea temperature (°C)", "rain days", "rainfall (mm)", "relative humidity (%)", "UV index"],
+  distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: abs(Astro.site, csv) },
+};
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: d.crumb, path: urlMethod(lang) }];
 ---
-<Base lang={lang} title={d.seoTitle} description={desc} path={urlMethod(lang)} alt={alts(urlMethod)} jsonld={[breadcrumbLd(Astro.site, crumbs)]}>
+<Base lang={lang} title={d.seoTitle} description={desc} path={urlMethod(lang)} alt={alts(urlMethod)} jsonld={[breadcrumbLd(Astro.site, crumbs), dataset]}>
   <PageHead lang={lang} title={d.title} lead={desc} crumbs={[{ href: urlMethod(lang), label: d.crumb }]} noMonths />
   <article class="card pad prose" set:html={html} />
+  <p class="datalink"><a class="btn green" href={csv} download>{d.dataLink}</a></p>
 </Base>
+<style>
+  .datalink { margin: 18px 0 0 }
+</style>

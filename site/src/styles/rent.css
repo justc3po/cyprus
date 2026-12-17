@@ -107,15 +107,17 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
 .rent .steps li:not(:last-child)::after { content: ""; position: absolute; bottom: 19px; inset-inline-start: 50%; width: 100%; border-top: 2px dashed rgba(34, 26, 23, .22) }
 
 /* numbers */
-.rent .cond { margin-top: 40px; display: grid; gap: 16px; grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.rent .cond { margin: 40px 0 0; display: grid; gap: 16px; grid-template-columns: repeat(4, minmax(0, 1fr)) }
 .rent .cond > div { padding: 22px 26px; background: var(--surface); border-radius: 18px; box-shadow: var(--r-shadow) }
-.rent .cond span, .rent .cond-dark span { display: block; margin-bottom: 10px; font: 800 12.5px/1.25 var(--font-caps); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
-.rent .cond b { font: 800 clamp(34px, 4vw, 48px)/1 var(--font-caps); color: var(--green); font-variant-numeric: tabular-nums }
+.rent .cond dd, .rent .cond-dark dd { margin: 0 }
+.rent .cond dt, .rent .cond-dark dt { display: block; margin-bottom: 10px; font: 800 12.5px/1.25 var(--font-caps); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
+.rent .cond dd { font: 800 clamp(34px, 4vw, 48px)/1 var(--font-caps); color: var(--green); font-variant-numeric: tabular-nums }
 .rent .cond-dark { margin-top: 18px; padding: 30px 36px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; align-items: center; background: var(--green); color: var(--green-ink); border-radius: 26px }
 .rent .cond-dark > b { font: 800 clamp(24px, 2.6vw, 32px)/1.1 var(--font-serif) }
-.rent .cond-dark > div { padding-inline-start: 28px; border-inline-start: 1px solid rgba(247, 243, 234, .22) }
-.rent .cond-dark span { color: rgba(247, 243, 234, .78) }
-.rent .cond-dark strong { font: 800 clamp(38px, 4.6vw, 58px)/1 var(--font-caps); color: var(--sun); font-variant-numeric: tabular-nums; white-space: nowrap }
+.rent .cond-dark dl { display: contents }
+.rent .cond-dark dl > div { padding-inline-start: 28px; border-inline-start: 1px solid rgba(247, 243, 234, .22) }
+.rent .cond-dark dt { color: rgba(247, 243, 234, .78) }
+.rent .cond-dark dd { font: 800 clamp(38px, 4.6vw, 58px)/1 var(--font-caps); color: var(--sun); font-variant-numeric: tabular-nums; white-space: nowrap }
 
 /* price table */
 .rent .ptable { margin-top: 40px; overflow-x: auto; background: var(--surface); border-radius: 18px; box-shadow: var(--r-shadow) }
@@ -189,7 +191,7 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
 
 /* Hebrew: no letter-spacing on caps labels. */
 [dir="rtl"] .rent .hero-title, [dir="rtl"] .rent .hero-badge, [dir="rtl"] .rent .hero-nav a, [dir="rtl"] .rent .fleet-title, [dir="rtl"] .rent .kicker,
-[dir="rtl"] .rent .tiles .tag, [dir="rtl"] .rent .cond span, [dir="rtl"] .rent .cond-dark span, [dir="rtl"] .rent .ptable thead th, [dir="rtl"] .rent .pill,
+[dir="rtl"] .rent .tiles .tag, [dir="rtl"] .rent .cond dt, [dir="rtl"] .rent .cond-dark dt, [dir="rtl"] .rent .ptable thead th, [dir="rtl"] .rent .pill,
 [dir="rtl"] .rent .bar-lab, [dir="rtl"] .rent .lpills a, [dir="rtl"] .rent .fh, [dir="rtl"] .rent .sub-title { letter-spacing: 0 }
 
 /* ---------- narrow screens ---------- */
@@ -205,7 +207,7 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
   .rent .step-icon { width: 48px; height: 48px }
   .rent .cond-dark { grid-template-columns: 1fr 1fr; padding: 24px; gap: 18px }
   .rent .cond-dark > b { grid-column: 1 / -1 }
-  .rent .cond-dark > div:first-of-type { padding-inline-start: 0; border: 0 }
+  .rent .cond-dark dl > div:first-of-type { padding-inline-start: 0; border: 0 }
   .rent .ptable th, .rent .ptable td { padding: 13px 14px }
   .rent .ptable thead th { padding: 13px 14px; white-space: normal }
   .rent .bars { height: 240px; gap: 5px }
@@ -232,7 +234,7 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
   .rent .crumbs { padding-top: 12px; padding-bottom: 40px }
   .rent .cond { gap: 10px }
   .rent .cond > div { padding: 16px }
-  .rent .cond b { font-size: 30px }
+  .rent .cond dd { font-size: 30px }
   .rent .fleet { padding: 12px 6px 20px }
   .rent .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
   .rent .tiles a { padding: 14px 14px 16px; border-radius: 16px }
@@ -241,3 +243,13 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
   .rent .tiles a > span:last-child { font-size: 13px }
   .rent .lpills a { font-size: 13px; padding: 10px 13px }
 }
+
+/* Towns compared: a wide table that scrolls sideways on phones; the current town is marked. */
+.rent .ptable.wide { max-width: none; overflow-x: auto }
+.rent .ptable .cmp { min-width: 680px }
+.rent .ptable .cmp td, .rent .ptable .cmp th { padding: 16px 18px; text-align: end }
+.rent .ptable .cmp th[scope="row"], .rent .ptable .cmp thead th:first-child { text-align: start; font-weight: 600 }
+.rent .ptable .cmp td b { font-size: 19px }
+.rent .ptable .cmp tr.cur th, .rent .ptable .cmp tr.cur td { background: color-mix(in srgb, var(--sun) 45%, transparent) }
+.rent .sub.small { margin-top: 14px; font-size: 14px }
+.rent .sub a { color: var(--green) }

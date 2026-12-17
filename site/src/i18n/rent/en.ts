@@ -7,6 +7,8 @@
 
 export type S = string;
 export interface QA { q: string; a: string }
+/** Facts for the methodology page: dates arrive formatted, numbers formatted, `towns` as a ready list ("Larnaca, Paphos and Nicosia"). */
+export interface Mt { date: S; pickup: S; days: number; n: number; towns: S; offers: S; count: S; csv: S }
 export interface St {
   count: number; from: S;
   noDeposit: S; noCard: S; automatic: S; freeCancel: S;
@@ -69,6 +71,15 @@ export const rentEn = {
     source: (date: S) => `Car data: Localrent search on ${date}. Prices change daily; the search on this page shows the current ones.`,
     rentNear: (place: S) => `Car rental near ${place}`,
     rentFrom: (town: S, from: S) => `${town}: cars from €${from} a day`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Localrent search on ${o.date} for a ${o.days}-day rental from ${o.pickup}: ${o.offers} offers in ${o.where}. The percentages are shares of these offers.${o.count ? ` The number of cars is the largest single town search (${o.count}), because the same cars are offered in several towns.` : ""}`,
+    methodLink: "How these numbers are made",
+    dataLink: "Download the numbers (CSV)",
+    compareH: "Cyprus towns compared",
+    compareNote: "Each town is a separate search. Companies deliver across the island, so the same car can appear in several towns.",
+    compareSort: { cars: "Sorted by the number of cars.", noDeposit: "Sorted by the share of cars with no deposit.", noCard: "Sorted by the share of cars without a credit card.", automatic: "Sorted by the share of automatic cars." } as Record<string, S>,
+    compareCols: ["Town", "Cars", "From, € per day", "No deposit", "No credit card", "Automatic", "Free cancellation"],
+    compareCap: (date: S) => `Car rental in Cyprus by town: cars in the search, cheapest price per day and the share of cars with each condition. Localrent search on ${date}.`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -342,6 +353,44 @@ export const rentEn = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "How the car numbers are made",
+    seoTitle: "Cyprus car rental data: how we count cars and prices",
+    desc: (m: Mt) => `How the Cyprus car rental numbers are made: a Localrent search on ${m.date} in ${m.n} towns and 2 airports, what each share means, what we leave out.`,
+    lead: (m: Mt) => `Every car number on these pages comes from one Localrent search on ${m.date}: ${m.n} towns and 2 airports, a ${m.days}-day rental from ${m.pickup}. Here is how we count.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>Where the numbers come from</h2>
+<p>Localrent lists cars of local Cypriot rental companies. We collect its search results through Localrent's official data connector, on ${m.date} for the current numbers.</p>
+<ul>
+<li><strong>Towns.</strong> For each of ${m.n} towns (${m.towns}) we run a ${m.days}-day search with pickup on ${m.pickup}, about six weeks after the snapshot. Larnaca (LCA) and Paphos (PFO) airports are searched separately, with pickup at the airport.</li>
+<li><strong>Counts.</strong> We count every offer the search returns and, with the search's own filters, how many of them need no deposit, need no credit card, have an automatic gearbox, offer free cancellation or delivery in town, and how many fall into each car class.</li>
+<li><strong>Cheapest cars.</strong> The car cards show the cheapest offers in each town, one card per model.</li>
+<li><strong>Prices by month.</strong> Twelve more searches per town, each a ${m.days}-day rental starting on the 15th of the month. A month shows a dash when fewer than a quarter of the town's usual number of offers came back: far-ahead dates are opened by few companies, and their cheapest price is not typical.</li>
+</ul>
+<h2>Island-wide numbers</h2>
+<p>The shares for the whole of Cyprus count all town offers together (${m.offers} offers). The number of cars for the island is the largest single town search (${m.count}), not the sum: many companies deliver across the island, so the same car appears in several towns.</p>
+<h2>What each share means</h2>
+<ul>
+<li><strong>No deposit:</strong> the company blocks no security deposit at pickup. You still pay 15–20% of the price online when you book.</li>
+<li><strong>No credit card:</strong> the company does not require a credit card; the offer shows how the deposit, if any, can be paid.</li>
+<li><strong>Free cancellation:</strong> the offer is marked with free cancellation in the search; the deadline is in the offer.</li>
+<li><strong>Automatic:</strong> an automatic gearbox.</li>
+</ul>
+<h2>What we leave out</h2>
+<p>We do not rate or review companies and publish no reviews. Deposit amounts, insurance levels and age limits differ from car to car, so we do not average them: each offer shows its own. Prices change every day; the search box on each page shows today's.</p>
+<h2>Who pays for this site</h2>
+<p>Localrent pays this site a commission on bookings made through the search on these pages. The commission does not change the numbers, which come straight from the search.</p>
+<h2>Data</h2>
+<p>The town numbers are also available as a table: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, one row per town and airport).</p>`,
+    faq: (m: Mt) => [
+      { q: "How fresh are the car rental numbers?", a: `They come from a Localrent search on ${m.date}. Prices change daily; the search box on each page shows today's prices and cars.` },
+      { q: "Why does Cyprus show fewer cars than all the towns added up?", a: `Each town is a separate search, and many companies deliver across the island, so the same car appears in several towns. For Cyprus we show the largest town search (${m.count} cars); the shares count all ${m.offers} town offers together.` },
+      { q: "Do you rate or review rental companies?", a: "No. We publish only counts from the search and the rental terms. Each offer shows the company's own deposit, insurance and cancellation rules." },
+    ],
+  },
 };
 
 export type RentDict = typeof rentEn;

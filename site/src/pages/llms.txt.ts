@@ -1,33 +1,58 @@
-// llms.txt (llmstxt.org): a Markdown map of the site for AI crawlers — H1, one-line summary, key links.
+// llms.txt (llmstxt.org): a Markdown map of the site for AI agents — H1, one-line summary, the key pages with their
+// headline numbers, how the numbers are made and where to download them.
 import type { APIRoute } from "astro";
-import { T, KEY_PLACES, PLACES, nm, urlHome, urlMonth, urlPlace } from "../lib/climate";
+import { T, KEY_PLACES, PLACES, PERIOD, nm, urlHome, urlMonth, urlPlace, urlPortal, islandMonth, fmt } from "../lib/climate";
 import { LANGS } from "../i18n";
 import { urlMethod, urlSea, urlBest } from "../lib/pages";
+import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor } from "../lib/rental";
+import { F, FOOD_PAGES, urlFood } from "../lib/food";
+import { pt } from "../lib/portal";
 
 export const GET: APIRoute = ({ site }) => {
   const a = (p: string) => new URL(p, site).href;
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-  const t = T.en;
+  const t = T.en, r = R.en, f = F.en;
+  const pc = (n: number | null | undefined, of: number) => (n == null ? "—" : `${Math.round((100 * n) / of)}%`);
+  const isl = statsFor("en", RENT_PAGES[0]);
+  const jul = islandMonth(6), jan = islandMonth(0);
   const lines = [
-    "# Cyprus weather",
+    "# Cyprus guide",
     "",
-    `> Typical weather month by month and live forecasts for ${PLACES.length} towns and villages in Cyprus: day and night temperature, sea temperature, rain, UV index, best months for the beach and hiking. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, and restaurant pages for Ayia Napa. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
-    "## Main pages",
+    `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
+    "",
+    "## Start here",
+    `- [${pt("en").seoTitle}](${a(urlPortal("en"))}): the portal home`,
+    ...LANGS.filter((l) => l.code !== "en").map((l) => `- [${pt(l.code).seoTitle}](${a(urlPortal(l.code))}): the same in ${l.name}`),
+    "",
+    "## Weather",
     `- [Cyprus weather by month](${a(urlHome("en"))}): island map, month-by-month table, FAQ`,
-    ...LANGS.filter((l) => l.code !== "en").map((l) => `- [${T[l.code].homeTitle}](${a(urlHome(l.code))}): the same in ${l.name}`),
     `- [Best time to visit Cyprus](${a(urlBest("en"))}): beach, sightseeing and hiking month by month`,
     `- [Sea temperature in Cyprus](${a(urlSea("en"))}): by month at 13 beaches and bays`,
-    `- [How the data is made](${a(urlMethod("en"))}): sources, calibration and accuracy`,
-    "",
-    "## Months",
+    `- [How the weather data is made](${a(urlMethod("en"))}): sources, calibration, accuracy`,
     ...t.monthName.map((_, m) => `- [${t.monthTitle(m)}](${a(urlMonth("en", m))})`),
-    "",
-    "## Main towns and resorts",
     ...KEY_PLACES.map((p) => `- [${nm(p, "en")} weather](${a(urlPlace("en", p))})`),
     "",
+    "## Car rental",
+    `Numbers: Localrent search on ${FETCHED} for a ${WINDOW.days}-day rental from ${WINDOW.pickup}. Shares are of each town's offers.`,
+    `- [${r.hub.h1}](${a(urlRent("en"))}): ${isl.count} cars, from €${isl.from} a day, prices by month, towns compared`,
+    ...TOWN_SLUGS.map((s) => { const c = CITIES[s]; return `- [Car rental in ${c.name}](${a(urlRent("en", s))}): ${c.count} cars, from €${c.minDay} a day, ${pc(c.counts.noDeposit?.count, c.count)} no deposit, ${pc(c.counts.automatic?.count, c.count)} automatic, ${pc(c.counts.freeCancel?.count, c.count)} free cancellation`; }),
+    ...RENT_PAGES.filter((p) => p.kind === "airport").map((p) => { const c = CITIES[p.city!].airport!; return `- [${r.airport[p.slug].name}](${a(urlRent("en", p.slug))}): ${c.count} cars, from €${c.minDay} a day`; }),
+    ...RENT_PAGES.filter((p) => p.kind === "landing").map((p) => `- [${r.landing[p.slug].name}](${a(urlRent("en", p.slug))})`),
+    ...RENT_PAGES.filter((p) => p.kind === "guide").map((p) => `- [${r.guide[p.slug].name}](${a(urlRent("en", p.slug))})`),
+    `- [${r.method.name}](${a(urlRent("en", "methodology"))}): sample, definitions, what is left out, who pays for the site`,
+    "",
+    "## Restaurants",
+    `- [${f.hub.h1}](${a(urlFood("en"))}): ${f.hub.desc}`,
+    ...FOOD_PAGES.filter((p) => p.r).map((p) => `- [${p.r!.name}](${a(urlFood("en", p.slug))}): ${f.r[p.slug].kicker}`),
+    "",
+    "## Data",
+    `- [cyprus-climate.csv](${a(`${base}/data/cyprus-climate.csv`)}): typical weather by month for every place (ODbL; values from Open-Meteo/ECMWF, CC BY 4.0)`,
+    `- [cyprus-car-rental.csv](${a(`${base}/data/cyprus-car-rental.csv`)}): car rental snapshot by town and airport`,
+    "",
     "## Optional",
-    `- [Sitemap](${a(`${base}/sitemap-index.xml`)}): every town and village page in every language`,
+    `- [Sitemap](${a(`${base}/sitemap-index.xml`)}): every page in every language`,
     "",
   ];
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });

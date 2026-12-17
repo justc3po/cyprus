@@ -262,6 +262,8 @@ export const fr = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Télécharger les données (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>Indice UV</h2>
 <p>L'indice UV habituel à midi est, pour chaque mois, la moyenne des maximums quotidiens sur ${p}, issue des prévisions du service Copernicus de surveillance de l'atmosphère (CAMS) via Open-Meteo, qui tiennent compte des nuages et de l'ozone. Les localités de montagne reçoivent environ 7 % de plus par 1 000 m d'altitude. En été, l'indice UV atteint environ 10 sur toute l'île, un niveau très élevé.</p>`,

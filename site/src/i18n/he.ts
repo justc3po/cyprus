@@ -260,6 +260,8 @@ export const he = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "הורדת הנתונים (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>מדד UV</h2>
 <p>מדד ה־UV הרגיל בצהריים בכל חודש הוא ממוצע השיאים היומיים בשנים ${p}, מתוך התחזיות של שירות ניטור האטמוספרה של קופרניקוס (CAMS) דרך Open-Meteo, שמביאות בחשבון עננות ואוזון. ליישובים בהרים אנחנו מוסיפים כ־7% לכל 1,000 מטר גובה. בקיץ מדד ה־UV מגיע לכ־10 בכל האי, רמה גבוהה מאוד.</p>`,

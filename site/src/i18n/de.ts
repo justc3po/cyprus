@@ -259,6 +259,8 @@ export const de = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Daten herunterladen (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>UV-Index</h2>
 <p>Der typische UV-Index am Mittag ist für jeden Monat der Durchschnitt der täglichen Höchstwerte aus den Jahren ${p}, aus den Vorhersagen des Copernicus-Atmosphärenüberwachungsdienstes (CAMS) über Open-Meteo, die Bewölkung und Ozon berücksichtigen. Für Orte in den Bergen kommen etwa 7 % pro 1000 Höhenmeter hinzu. Im Sommer erreicht der UV-Index auf der ganzen Insel etwa 10, das ist sehr hoch.</p>`,

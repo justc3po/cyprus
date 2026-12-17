@@ -275,6 +275,8 @@ export const pl = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Pobierz dane (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>Indeks UV</h2>
 <p>Typowy indeks UV w południe to dla każdego miesiąca średnia z dziennych maksimów z lat ${p}, z prognoz serwisu monitorowania atmosfery Copernicus (CAMS) przez Open-Meteo, które uwzględniają zachmurzenie i ozon. Miejscowościom w górach dodajemy około 7% na każde 1000 m wysokości. Latem indeks UV na całej wyspie sięga około 10, czyli poziomu bardzo wysokiego.</p>`,

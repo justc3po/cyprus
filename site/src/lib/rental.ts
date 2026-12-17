@@ -32,7 +32,9 @@ export const WINDOW = SNAP.window;
 export const CITIES = SNAP.cities;
 
 /* ---------- pages ---------- */
-export type Kind = "hub" | "city" | "airport" | "landing" | "guide";
+export type Kind = "hub" | "city" | "airport" | "landing" | "guide" | "method";
+/** Pages without snapshot numbers of their own (guides and the methodology). */
+export const isInfo = (p: { kind: Kind }) => p.kind === "guide" || p.kind === "method";
 export interface RentPage {
   slug: string; kind: Kind;
   /** key in the snapshot (cities) */
@@ -54,6 +56,7 @@ export const RENT_PAGES: RentPage[] = [
   { slug: "automatic", kind: "landing", widget: { city: CITIES.larnaca?.id ?? 136221, filters: "gearbox%5B0%5D=automatic" } },
   { slug: "driving-in-cyprus", kind: "guide" },
   { slug: "north-cyprus", kind: "guide" },
+  { slug: "methodology", kind: "method" },
 ];
 /** A price in euros the way the language writes it: "€12.59" in English, "12,59 €" in German, whole euros above €20. */
 export const money = (v: number | null | undefined, lang: Lang) => v == null ? "—" : new Intl.NumberFormat(LI[lang].locale, { style: "currency", currency: "EUR", minimumFractionDigits: v < 20 && v % 1 ? 2 : 0, maximumFractionDigits: v < 20 ? 2 : 0 }).format(v);
@@ -117,6 +120,18 @@ export function carsFor(p: RentPage, n = 12): Car[] {
   return pool.filter(filt).sort((a, b) => a.pricePerDay - b.pricePerDay).filter((c) => (seen.has(c.name) ? false : (seen.add(c.name), true))).slice(0, n);
 }
 
+/** All town offers together: the base of the island-wide shares (each town is its own search). */
+export const OFFERS = Object.values(CITIES).reduce((a, c) => a + c.count, 0);
+/** One row per town for the comparison table: raw numbers, shares in whole percent. */
+export function townRows() {
+  const share = (n: number | null | undefined, of: number) => (n == null || !of ? null : Math.round((100 * n) / of));
+  return CITY_SLUGS.filter((c) => CITIES[c]).map((slug) => {
+    const c = CITIES[slug];
+    return { slug, count: c.count, from: c.minDay, noDeposit: share(c.counts.noDeposit?.count, c.count), noCard: share(c.counts.noCreditCard?.count, c.count), automatic: share(c.counts.automatic?.count, c.count), freeCancel: share(c.counts.freeCancel?.count, c.count) };
+  });
+}
+export const TOWN_SLUGS = CITY_SLUGS.filter((c) => CITIES[c]);
+
 /* ---------- weather ↔ rental links ---------- */
 /** The rental town nearest to a weather place (by map distance), for "Car rental near X" links. */
 export function nearestRentCity(pl: Place): string | null {
@@ -137,5 +152,6 @@ export function pageNames(lang: Lang, p: RentPage, placeName: (slug: string) => 
   if (p.kind === "city") return { h1: r.ui.cityH1(placeName(p.city!)), place: placeName(p.city!) };
   if (p.kind === "airport") return { h1: r.airport[p.slug].name, place: r.airport[p.slug].name };
   if (p.kind === "landing") return { h1: r.landing[p.slug].name, place: D[lang].country };
+  if (p.kind === "method") return { h1: r.method.name, place: D[lang].country };
   return { h1: r.guide[p.slug].name, place: D[lang].country };
 }

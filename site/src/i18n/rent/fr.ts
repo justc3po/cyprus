@@ -5,7 +5,7 @@
 // so `at()` picks the form: "à Larnaca", "à Chypre", "à l'aéroport de Larnaca". Place names are never declined;
 // `de()` only elides before a vowel ("près d'Ayia Napa").
 // Typography: a narrow no-break space (U+202F) before : ; ? ! % € and inside « », as in ../fr.ts.
-import type { RentDict, St, S, QA } from "./en";
+import type { RentDict, St, S, QA, Mt } from "./en";
 
 const MN = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
 const LC = MN.map((x) => x.toLowerCase());
@@ -65,6 +65,15 @@ export const rentFr = {
     source: (date: S) => `Données sur les voitures : recherche Localrent du ${date}. Les prix changent chaque jour ; la recherche de cette page affiche les prix actuels.`,
     rentNear: (place: S) => `Location de voiture près ${de(place)}`,
     rentFrom: (town: S, from: S) => `${town} : voitures dès ${from} € par jour`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Recherche Localrent du ${o.date} pour une location de ${o.days} jours à partir du ${o.pickup} : ${o.offers} offres ${at(o.where)}. Les pourcentages se rapportent à ces offres.${o.count ? ` Le nombre de voitures est celui de la plus grande recherche par ville (${o.count}), car les mêmes voitures sont proposées dans plusieurs villes.` : ""}`,
+    methodLink: "Comment ces chiffres sont calculés",
+    dataLink: "Télécharger les chiffres (CSV)",
+    compareH: "Les villes de Chypre comparées",
+    compareNote: "Chaque ville fait l'objet d'une recherche distincte. Les loueurs livrent dans toute l'île, si bien qu'une même voiture peut apparaître dans plusieurs villes.",
+    compareSort: { cars: "Trié par nombre de voitures.", noDeposit: "Trié par part de voitures sans caution.", noCard: "Trié par part de voitures sans carte de crédit.", automatic: "Trié par part de voitures automatiques." } as Record<string, S>,
+    compareCols: ["Ville", "Voitures", "Dès, € par jour", "Sans caution", "Sans carte de crédit", "Automatique", "Annulation gratuite"],
+    compareCap: (date: S) => `Location de voiture à Chypre par ville : voitures dans la recherche, prix minimum par jour et part des voitures pour chaque condition. Recherche Localrent du ${date}.`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -338,4 +347,42 @@ export const rentFr = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "Comment nous calculons les chiffres de location",
+    seoTitle: "Location de voiture à Chypre : nos données, notre méthode",
+    desc: (m: Mt) => `Nos chiffres de location de voiture à Chypre : recherche Localrent du ${m.date} dans ${m.n} villes et 2 aéroports, sens de chaque part, ce que nous excluons.`,
+    lead: (m: Mt) => `Chaque chiffre sur les voitures de ces pages provient d'une seule recherche Localrent du ${m.date} : ${m.n} villes et 2 aéroports, une location de ${m.days} jours à partir du ${m.pickup}. Voici comment nous comptons.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>D'où viennent les chiffres</h2>
+<p>Localrent réunit les voitures de loueurs locaux chypriotes. Nous recueillons les résultats de sa recherche via le connecteur de données officiel de Localrent, le ${m.date} pour les chiffres actuels.</p>
+<ul>
+<li><strong>Villes.</strong> Pour chacune des ${m.n} villes (${m.towns}), nous lançons une recherche sur ${m.days} jours avec prise en charge le ${m.pickup}, environ six semaines après le relevé. Les aéroports de Larnaca (LCA) et de Paphos (PFO) font l'objet de recherches distinctes, avec prise en charge à l'aéroport.</li>
+<li><strong>Décomptes.</strong> Nous comptons toutes les offres renvoyées par la recherche et, avec les filtres de la recherche elle-même, combien n'exigent pas de caution, n'exigent pas de carte de crédit, ont une boîte automatique, offrent l'annulation gratuite ou la livraison en ville, et combien relèvent de chaque catégorie de voiture.</li>
+<li><strong>Voitures les moins chères.</strong> Les fiches de voitures montrent les offres les moins chères de chaque ville, une fiche par modèle.</li>
+<li><strong>Prix par mois.</strong> Douze recherches de plus par ville, chacune pour une location de ${m.days} jours commençant le 15 du mois. Un mois affiche un tiret lorsque la recherche a renvoyé moins d'un quart du nombre habituel d'offres de la ville : peu de loueurs ouvrent des dates aussi lointaines, et leur prix le plus bas n'est pas représentatif.</li>
+</ul>
+<h2>Chiffres pour toute l'île</h2>
+<p>Les parts pour l'ensemble de Chypre regroupent toutes les offres des villes (${m.offers} offres). Le nombre de voitures pour l'île est celui de la plus grande recherche par ville (${m.count}), et non la somme : de nombreux loueurs livrent dans toute l'île, si bien qu'une même voiture apparaît dans plusieurs villes.</p>
+<h2>Ce que signifie chaque part</h2>
+<ul>
+<li><strong>Sans caution :</strong> le loueur ne bloque aucune caution à la prise en charge. Vous payez tout de même 15–20 % du prix en ligne lors de la réservation.</li>
+<li><strong>Sans carte de crédit :</strong> le loueur n'exige pas de carte de crédit ; l'offre indique comment régler la caution éventuelle.</li>
+<li><strong>Annulation gratuite :</strong> l'offre porte la mention annulation gratuite dans la recherche ; le délai figure dans l'offre.</li>
+<li><strong>Automatique :</strong> une boîte de vitesses automatique.</li>
+</ul>
+<h2>Ce que nous laissons de côté</h2>
+<p>Nous ne notons pas les loueurs et ne publions aucun avis. Le montant de la caution, le niveau d'assurance et les limites d'âge varient d'une voiture à l'autre : nous n'en faisons donc pas la moyenne, chaque offre indique les siens. Les prix changent chaque jour ; la recherche de chaque page affiche ceux du jour.</p>
+<h2>Qui finance ce site</h2>
+<p>Localrent verse à ce site une commission sur les réservations effectuées via la recherche de ces pages. Cette commission ne modifie pas les chiffres, qui proviennent directement de la recherche.</p>
+<h2>Données</h2>
+<p>Les chiffres par ville sont aussi disponibles sous forme de tableau : <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, une ligne par ville et par aéroport).</p>`,
+    faq: (m: Mt) => [
+      { q: "Les chiffres de location de voiture sont-ils à jour ?", a: `Ils proviennent d'une recherche Localrent du ${m.date}. Les prix changent chaque jour ; la recherche de chaque page affiche les prix et les voitures du jour.` },
+      { q: "Pourquoi le chiffre pour Chypre est-il inférieur à la somme des villes ?", a: `Chaque ville fait l'objet d'une recherche distincte, et de nombreux loueurs livrent dans toute l'île : une même voiture apparaît donc dans plusieurs villes. Pour Chypre, nous indiquons la plus grande recherche par ville (${m.count} voitures) ; les parts regroupent les ${m.offers} offres des villes.` },
+      { q: "Notez-vous les loueurs ou publiez-vous des avis ?", a: "Non. Nous ne publions que les décomptes issus de la recherche et les conditions de location. Chaque offre indique les règles du loueur en matière de caution, d'assurance et d'annulation." },
+    ],
+  },
 } satisfies RentDict;

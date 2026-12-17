@@ -2,7 +2,7 @@
 // declined (as in ../pl.ts): they stand after a colon or in the nominative («Wynajem samochodów Larnaka»,
 // «Larnaka: samochody od …»). In fixed text, established Polish exonyms are declined (w Larnace, w Nikozji).
 // Car counts go through `cars()` for number agreement; percentages and «spośród N» take the genitive.
-import type { RentDict, St, S, QA } from "./en";
+import type { RentDict, St, S, QA, Mt } from "./en";
 
 /** Nominative, lower case: "najtańszy miesiąc to styczeń". */
 const NOM = ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień", "październik", "listopad", "grudzień"];
@@ -66,6 +66,15 @@ export const rentPl = {
     source: (date: S) => `Dane o samochodach: wyszukiwanie w Localrent z dnia ${date}. Ceny zmieniają się codziennie; wyszukiwarka na tej stronie pokazuje aktualne.`,
     rentNear: (place: S) => `Wynajem samochodów w okolicy: ${place}`,
     rentFrom: (town: S, from: S) => `${town}: samochody od ${from} € dziennie`,
+    /** The sample under every numbers block. `count` only for the whole island (largest single town search). `where` stays in the nominative (after the dash). */
+    sample: (o: { date: S; pickup: S; days: number; offers: S; where: S; count?: S }) => `Wyszukiwanie w Localrent z dnia ${o.date}, wynajem na ${o.days} ${o.days === 1 ? "dzień" : "dni"} od ${o.pickup}. ${o.where} – liczba ofert: ${o.offers}. Wartości procentowe liczone są od tych ofert.${o.count ? ` Liczba samochodów to wynik największego pojedynczego wyszukiwania w jednym mieście (${o.count}), bo te same auta są oferowane w kilku miastach.` : ""}`,
+    methodLink: "Jak powstają te liczby",
+    dataLink: "Pobierz dane (CSV)",
+    compareH: "Porównanie miast na Cyprze",
+    compareNote: "Każde miasto to osobne wyszukiwanie. Wypożyczalnie dostarczają samochody na terenie całej wyspy, więc ten sam samochód może pojawić się w kilku miastach.",
+    compareSort: { cars: "Posortowano według liczby samochodów.", noDeposit: "Posortowano według odsetka samochodów bez kaucji.", noCard: "Posortowano według odsetka samochodów bez karty kredytowej.", automatic: "Posortowano według odsetka samochodów z automatyczną skrzynią." } as Record<string, S>,
+    compareCols: ["Miasto", "Samochody", "Od, € za dzień", "Bez kaucji", "Bez karty kredytowej", "Automat", "Bezpłatne anulowanie"],
+    compareCap: (date: S) => `Wynajem samochodów na Cyprze według miast: liczba samochodów w wyszukiwarce, najniższa cena za dzień i odsetek samochodów spełniających każdy z warunków. Wyszukiwanie w Localrent z dnia ${date}.`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -339,4 +348,42 @@ export const rentPl = {
       ],
     },
   } as Record<string, { name: S; seoTitle: S; desc: S; lead: S; body: S; faq: QA[] }>,
+
+  /** Methodology: how the car numbers are made. Facts only from scripts/rental/README.md and src/lib/rental.ts. */
+  method: {
+    name: "Jak powstają dane o wynajmie samochodów",
+    seoTitle: "Wynajem aut na Cyprze: jak liczymy samochody i ceny",
+    desc: (m: Mt) => `Skąd są dane o wynajmie aut na Cyprze: wyszukiwanie w Localrent z dnia ${m.date} w ${m.n} miastach i na 2 lotniskach, co znaczą odsetki, czego nie liczymy.`,
+    lead: (m: Mt) => `Każda liczba dotycząca samochodów na tych stronach pochodzi z jednego wyszukiwania w Localrent z dnia ${m.date}: ${m.n} miast i 2 lotniska, wynajem na ${m.days} dni od ${m.pickup}. Wyjaśniamy, jak liczymy.`,
+    /** HTML fragment. Keep the tags and links; translate the text. */
+    body: (m: Mt) => `
+<h2>Skąd pochodzą dane</h2>
+<p>Localrent prezentuje samochody lokalnych cypryjskich wypożyczalni. Wyniki jego wyszukiwania pobieramy przez oficjalny konektor danych Localrent; aktualne dane pochodzą z dnia ${m.date}.</p>
+<ul>
+<li><strong>Miasta.</strong> Dla każdego z ${m.n} miast (${m.towns}) przeprowadzamy wyszukiwanie na ${m.days} dni z odbiorem w dniu ${m.pickup}, około sześciu tygodni po dniu pobrania danych. Lotniska w Larnace (LCA) i Pafos (PFO) wyszukujemy osobno, z odbiorem na lotnisku.</li>
+<li><strong>Liczby.</strong> Liczymy wszystkie oferty zwrócone przez wyszukiwarkę, a za pomocą jej własnych filtrów – ile z nich nie wymaga kaucji, nie wymaga karty kredytowej, ma automatyczną skrzynię biegów, oferuje bezpłatne anulowanie lub dostawę w mieście oraz ile przypada na każdą klasę samochodu.</li>
+<li><strong>Najtańsze samochody.</strong> Karty samochodów pokazują najtańsze oferty w każdym mieście, po jednej karcie na model.</li>
+<li><strong>Ceny według miesięcy.</strong> Dwanaście dodatkowych wyszukiwań dla każdego miasta, każde na wynajem na ${m.days} dni od 15. dnia miesiąca. Miesiąc jest oznaczony kreską, gdy wyszukiwanie zwróciło mniej niż jedną czwartą zwykłej dla danego miasta liczby ofert: odległe terminy otwiera niewiele wypożyczalni, a ich najniższa cena nie jest typowa.</li>
+</ul>
+<h2>Dane dla całej wyspy</h2>
+<p>Odsetki dla całego Cypru liczone są łącznie ze wszystkich ofert z miast (liczba ofert: ${m.offers}). Liczba samochodów dla wyspy to wynik największego pojedynczego wyszukiwania w mieście (${m.count}), a nie suma: wiele wypożyczalni dostarcza auta na terenie całej wyspy, więc ten sam samochód pojawia się w kilku miastach.</p>
+<h2>Co oznaczają poszczególne odsetki</h2>
+<ul>
+<li><strong>Bez kaucji:</strong> wypożyczalnia nie blokuje kaucji przy odbiorze. Przy rezerwacji nadal płacisz online 15–20% ceny.</li>
+<li><strong>Bez karty kredytowej:</strong> wypożyczalnia nie wymaga karty kredytowej; w ofercie widać, jak można wpłacić ewentualną kaucję.</li>
+<li><strong>Bezpłatne anulowanie:</strong> oferta jest oznaczona w wyszukiwarce jako oferta z bezpłatnym anulowaniem; termin podano w ofercie.</li>
+<li><strong>Automat:</strong> automatyczna skrzynia biegów.</li>
+</ul>
+<h2>Czego nie uwzględniamy</h2>
+<p>Nie oceniamy ani nie recenzujemy wypożyczalni i nie publikujemy opinii. Wysokość kaucji, zakres ubezpieczenia i limity wieku różnią się w zależności od samochodu, więc ich nie uśredniamy: każda oferta pokazuje własne. Ceny zmieniają się codziennie; wyszukiwarka na każdej stronie pokazuje dzisiejsze.</p>
+<h2>Kto finansuje ten serwis</h2>
+<p>Localrent płaci temu serwisowi prowizję od rezerwacji dokonanych przez wyszukiwarkę na tych stronach. Prowizja nie wpływa na liczby, które pochodzą bezpośrednio z wyszukiwania.</p>
+<h2>Dane</h2>
+<p>Dane dla miast są dostępne również w formie tabeli: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, jeden wiersz na każde miasto i lotnisko).</p>`,
+    faq: (m: Mt) => [
+      { q: "Jak aktualne są dane o wynajmie samochodów?", a: `Pochodzą z wyszukiwania w Localrent z dnia ${m.date}. Ceny zmieniają się codziennie; wyszukiwarka na każdej stronie pokazuje dzisiejsze ceny i samochody.` },
+      { q: "Dlaczego dla całego Cypru samochodów jest mniej niż łącznie we wszystkich miastach?", a: `Każde miasto to osobne wyszukiwanie, a wiele wypożyczalni dostarcza auta na terenie całej wyspy, więc ten sam samochód pojawia się w kilku miastach. Dla Cypru pokazujemy wynik największego wyszukiwania w mieście (liczba samochodów: ${m.count}); odsetki liczone są łącznie ze wszystkich ofert z miast (liczba ofert: ${m.offers}).` },
+      { q: "Czy oceniacie lub recenzujecie wypożyczalnie?", a: "Nie. Publikujemy tylko liczby z wyszukiwarki i warunki wynajmu. Każda oferta pokazuje własne zasady wypożyczalni dotyczące kaucji, ubezpieczenia i anulowania." },
+    ],
+  },
 } satisfies RentDict;

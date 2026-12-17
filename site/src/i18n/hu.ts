@@ -271,6 +271,8 @@ export const hu = {
   },
 
   method: {
+    /** Link to the CSV with every place's monthly numbers. */
+    dataLink: "Az adatok letöltése (CSV)",
     /** HTML fragment, placed before the Limits section. */
     uvBody: (p: S) => `<h2>UV-index</h2>
 <p>A szokásos déli UV-index minden hónapra a ${p} közötti napi maximumok átlaga, a Copernicus légkörfigyelő szolgálat (CAMS) előrejelzéseiből, az Open-Meteón keresztül; ezek figyelembe veszik a felhőzetet és az ózont. A hegyi településeknél 1000 méterenként mintegy 7%-ot hozzáadunk. Nyáron az UV-index az egész szigeten 10 körül van, ami nagyon magas.</p>`,
