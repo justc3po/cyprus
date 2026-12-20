@@ -19,7 +19,7 @@ export const portalDe = {
   entries: {
     weather: { t: "Wetter nach Monaten", d: (n: S) => `Aktuell und nach Monaten für ${n} Orte, mit Wassertemperatur, Regen und UV-Index.` },
     rent: { t: "Mietwagen", d: (from: S) => `Autos ab ${from} pro Tag in den Städten und an beiden Flughäfen.` },
-    food: { t: "Restaurants in Ayia Napa", d: (n: S) => `${n} Restaurants: Geschichte, was man bestellt, Saison und Fotos.` },
+    food: { d: (n: S) => `${n} Restaurants: Geschichte, was man bestellt, Saison und Fotos.` },
     best: "Beste Reisezeit",
     sea: "Wassertemperatur",
   },

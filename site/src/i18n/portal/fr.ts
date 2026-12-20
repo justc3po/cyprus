@@ -20,7 +20,7 @@ export const portalFr = {
   entries: {
     weather: { t: "Météo par mois", d: (n: S) => `En ce moment et mois par mois pour ${n} localités, avec la température de la mer, la pluie et l'indice UV.` },
     rent: { t: "Location de voiture", d: (from: S) => `Voitures dès ${from} par jour, en ville et dans les deux aéroports.` },
-    food: { t: "Restaurants à Ayia Napa", d: (n: S) => `${n} restaurants : leur histoire, quoi commander, la saison et des photos.` },
+    food: { d: (n: S) => `${n} restaurants : leur histoire, quoi commander, la saison et des photos.` },
     best: "Quand partir",
     sea: "Température de la mer",
   },

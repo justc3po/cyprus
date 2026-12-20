@@ -19,7 +19,7 @@ export const portalSv = {
   entries: {
     weather: { t: "Väder månad för månad", d: (n: S) => `Just nu och per månad för ${n} orter, med vattentemperatur, regn och UV-index.` },
     rent: { t: "Hyrbil", d: (from: S) => `Bilar från ${from} per dag i städerna och på båda flygplatserna.` },
-    food: { t: "Restauranger i Ayia Napa", d: (n: S) => `${n} restauranger: historien, vad folk beställer, säsongen och bilder.` },
+    food: { d: (n: S) => `${n} restauranger: historien, vad folk beställer, säsongen och bilder.` },
     best: "Bästa restiden",
     sea: "Vattentemperatur",
   },

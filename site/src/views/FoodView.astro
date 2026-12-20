@@ -1,52 +1,63 @@
 ---
-// Restaurants of Ayia Napa: the hub (list) and one page per restaurant. Weather-site layout (header, cards, footer).
-// Texts are ours, written from the facts in src/data/food.ts and its sources; photos stay on Instagram and load
-// only on a click (IgPost). Schema: Restaurant without ratings or reviews (we have none of our own), FAQ = visible text.
+// Restaurants: the section's front page (towns), a town hub (its restaurants) and one page per restaurant.
+// Weather-site layout (header, cards, footer). Texts are ours, written from the facts in src/data/restaurants/ and
+// their sources; photos stay on Instagram and load only on a click (IgPost). Schema: Restaurant without ratings or
+// reviews (we have none of our own), FAQ = visible text.
 import Base from "../layouts/Base.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlHome, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { F, FOOD_LANGS, FOOD_PAGES, urlFood, mapsUrl, type FoodPage } from "../lib/food";
+import { F, FOOD_LANGS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, type FoodPage } from "../lib/food";
 import { R as RENT, urlRent } from "../lib/rental";
-import { FOOD } from "../data/food";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: FoodPage }
 const { lang, page } = Astro.props;
-const t = T[lang], f = F[lang], u = f.ui, r = page.r;
-const x = r ? f.r[r.slug] : null;
-const fwd = LI[lang].dir === "rtl" ? "←" : "→";
+const t = T[lang], f = F[lang], u = f.ui, ix = f.index;
+const town = page.kind === "index" ? null : page.town;
+const r = page.kind === "r" ? page.r : null;
+const x = r ? rt(r, lang) : null;
+const tx = town ? tt(town, lang) : null;
 const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" });
 const day = (iso: string) => dateFmt.format(new Date(iso));
-const town = BY_SLUG.get("ayia-napa");
-const townName = town ? nm(town, lang) : "Ayia Napa";
+const place = town?.weather ? BY_SLUG.get(town.weather) : undefined;
+const list = town ? inTown(town.slug) : [];
 
-const h1 = r ? r.name : f.hub.h1;
-const title = x ? x.seoTitle : f.hub.seoTitle;
-const desc = x ? x.desc : f.hub.desc;
+const h1 = r ? r.name : tx ? tx.h1 : ix.h1;
+const title = x ? x.seoTitle : tx ? tx.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : tx ? tx.desc : ix.desc;
+const lead = x ? x.lead : tx ? tx.lead : ix.lead;
 const faq = x ? x.faq.map((q) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() })) : [];
 
-const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.slug)]));
-const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: f.crumb, path: urlFood(lang) }, ...(r ? [{ name: h1, path: urlFood(lang, r.slug) }] : [])];
-const restaurantLd = r && {
+const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlFood(lang) },
+  ...(town && tx ? [{ name: tx.crumb, path: urlTown(lang, town.slug) }] : []),
+  ...(r ? [{ name: h1, path: urlR(lang, r) }] : []),
+];
+const restaurantLd = r && town && {
   "@context": "https://schema.org", "@type": "Restaurant", name: r.name, servesCuisine: r.cuisine,
-  address: { "@type": "PostalAddress", streetAddress: r.street, addressLocality: "Ayia Napa", postalCode: "5330", addressCountry: "CY" },
+  address: { "@type": "PostalAddress", streetAddress: r.street, addressLocality: town.name, ...((r.postcode ?? town.postcode) ? { postalCode: r.postcode ?? town.postcode } : {}), addressCountry: "CY" },
   ...(r.since ? { foundingDate: String(r.since) } : {}),
   ...(r.site ? { url: r.site } : {}),
-  sameAs: [`https://www.instagram.com/${r.ig}/`],
-  hasMap: mapsUrl(r),
+  ...(r.phone ? { telephone: r.phone } : {}),
+  ...(r.ig ? { sameAs: [`https://www.instagram.com/${r.ig}/`] } : {}),
+  hasMap: mapsUrl(r, town),
 };
 const listLd = !r && {
-  "@context": "https://schema.org", "@type": "ItemList", name: f.hub.h1,
-  itemListElement: FOOD.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlFood(lang, q.slug)) })),
+  "@context": "https://schema.org", "@type": "ItemList", name: h1,
+  itemListElement: (town ? list.map((q) => ({ name: q.name, url: urlR(lang, q) })) : TOWNS.map((q) => ({ name: tt(q, lang).h1, url: urlTown(lang, q.slug) })))
+    .map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, q.url) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/food-${page.slug || "ayia-napa"}.png`;
-const others = FOOD_PAGES.filter((p) => p.r && p.slug !== page.slug);
+const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
+const others = r ? list.filter((q) => q.slug !== r.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 ---
-<Base lang={lang} title={title} description={desc} path={urlFood(lang, page.slug)} alt={alt} og={og} jsonld={jsonld}>
+<Base lang={lang} title={title} description={desc} path={urlFood(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   <header class="top">
     <div>
       <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
@@ -56,11 +67,11 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
       </nav>
       {x && <div class="eyebrow">{x.kicker}</div>}
       <h1>{h1}</h1>
-      <p class="lead">{x ? x.lead : f.hub.lead}</p>
+      <p class="lead">{lead}</p>
     </div>
   </header>
 
-  {r && x ? <>
+  {r && x && town ? <>
     <div class="grid2 food">
       <article class="card pad prose">
         {x.body.map((s) => <>
@@ -74,22 +85,23 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
           {r.since && <><dt>{u.since}</dt><dd>{r.since}</dd></>}
           <dt>{u.cuisine}</dt><dd>{x.cuisine}</dd>
           <dt>{u.season}</dt><dd>{x.season}</dd>
-          <dt>{u.address}</dt><dd>{r.street}, {townName} 5330<br /><a href={mapsUrl(r)} target="_blank" rel="noopener">{u.map}</a></dd>
+          <dt>{u.address}</dt><dd>{r.street}, {r.area ? `${r.area}, ` : ""}{town.name}{postcode ? ` ${postcode}` : ""}<br /><a href={mapsUrl(r, town)} target="_blank" rel="noopener">{u.map}</a></dd>
           {r.site && <><dt>{u.website}</dt><dd><a href={r.site} target="_blank" rel="noopener">{new URL(r.site).hostname.replace(/^www\./, "")}</a></dd></>}
-          <dt>Instagram</dt><dd><a href={`https://www.instagram.com/${r.ig}/`} target="_blank" rel="noopener">@{r.ig}</a></dd>
+          {r.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${r.phone.replace(/\s+/g, "")}`}>{r.phone}</a></dd></>}
+          {r.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${r.ig}/`} target="_blank" rel="noopener">@{r.ig}</a></dd></>}
         </dl>
-        <p class="meta">{u.checked(day(r.checked))}</p>
+        <p class="meta">{(r.ig ? u.checked : u.checkedNoIg)(day(r.checked))}</p>
       </aside>
     </div>
 
-    <section class="card pad photos" aria-labelledby="ig-h">
+    {r.posts.length > 0 && <section class="card pad photos" aria-labelledby="ig-h">
       <h2 id="ig-h">{u.photosH(r.name)}</h2>
-      <p class="igtext">{x.photosText}</p>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
       <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
       <ul class="iggrid" hidden>
         {r.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}
       </ul>
-    </section>
+    </section>}
 
     {faq.length > 0 && <Faq title={u.faqH(r.name)} items={faq} />}
 
@@ -100,35 +112,53 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         {r.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
       </ul>
     </section>
-  </> : <>
+  </> : town && tx ? <>
     <section aria-labelledby="list-h" class="hub">
-      <h2 id="list-h" class="sr-only">{f.hub.listH}</h2>
+      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
       <ul class="rlist">
-        {FOOD.map((q) => (
+        {list.map((q) => (
           <li class="card pad">
-            <div class="eyebrow">{f.r[q.slug].kicker}</div>
-            <h3><a href={urlFood(lang, q.slug)}>{q.name}</a></h3>
-            <p>{f.r[q.slug].desc}</p>
-            <p class="chips"><span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <div class="eyebrow">{rt(q, lang).kicker}</div>
+            <h3><a href={urlR(lang, q)}>{q.name}</a></h3>
+            <p>{rt(q, lang).desc}</p>
+            <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
           </li>
         ))}
       </ul>
     </section>
     <section class="card pad prose" aria-labelledby="how-h">
-      <h2 id="how-h">{f.hub.howH}</h2>
-      {f.hub.how.map((p) => <p>{p}</p>)}
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+  </> : <>
+    <section aria-labelledby="towns-h" class="hub">
+      <h2 id="towns-h">{ix.townsH}</h2>
+      <ul class="rlist">
+        {TOWNS.map((q) => (
+          <li class="card pad">
+            <h3><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></h3>
+            <p>{tt(q, lang).desc}</p>
+            <p class="chips"><span class="chip">{ix.count(String(inTown(q.slug).length))}</span></p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
     </section>
   </>}
 
-  <nav class="card pad more" aria-labelledby="more-h">
-    <h2 id="more-h">{r ? u.moreH : u.nearH}</h2>
+  {town && tx && <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{r ? tx.more : tx.near}</h2>
     <ul>
-      {r && others.map((p) => <li><a href={urlFood(lang, p.slug)}>{p.r!.name}</a> <span class="meta">{f.r[p.slug].kicker}</span></li>)}
-      {r && <li><a href={urlFood(lang)}>{f.hub.h1}</a></li>}
-      {town && <li><a href={urlPlace(lang, town)}>{u.weatherLink(townName)}</a></li>}
-      {RENT[lang] && <li><a href={urlRent(lang, "ayia-napa")}>{u.rentLink(townName)}</a></li>}
+      {others.map((q) => <li><a href={urlR(lang, q)}>{q.name}</a> <span class="meta">{rt(q, lang).kicker}</span></li>)}
+      {r && <li><a href={urlTown(lang, town.slug)}>{tx.h1}</a></li>}
+      {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}
+      {RENT[lang] && town.rent && <li><a href={urlRent(lang, town.rent)}>{u.rentLink(nm(BY_SLUG.get(town.rent) ?? place!, lang))}</a></li>}
+      <li><a href={urlFood(lang)}>{ix.h1}</a></li>
     </ul>
-  </nav>
+  </nav>}
 </Base>
 <style>
   .food { align-items: start }

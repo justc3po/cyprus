@@ -5,7 +5,7 @@ import { T, KEY_PLACES, PLACES, PERIOD, nm, urlHome, urlMonth, urlPlace, urlPort
 import { LANGS } from "../i18n";
 import { urlMethod, urlSea, urlBest } from "../lib/pages";
 import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor, deepFor } from "../lib/rental";
-import { F, FOOD_PAGES, urlFood } from "../lib/food";
+import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR } from "../lib/food";
 import { pt } from "../lib/portal";
 
 export const GET: APIRoute = ({ site }) => {
@@ -45,8 +45,11 @@ export const GET: APIRoute = ({ site }) => {
     `- [${r.method.name}](${a(urlRent("en", "methodology"))}): sample, definitions, what is left out, who pays for the site`,
     "",
     "## Restaurants",
-    `- [${f.hub.h1}](${a(urlFood("en"))}): ${f.hub.desc}`,
-    ...FOOD_PAGES.filter((p) => p.r).map((p) => `- [${p.r!.name}](${a(urlFood("en", p.slug))}): ${f.r[p.slug].kicker}`),
+    `- [${f.index.h1}](${a(urlFood("en"))}): ${f.index.desc}`,
+    ...TOWNS.flatMap((q) => [
+      `- [${tt(q, "en").h1}](${a(urlTown("en", q.slug))}): ${tt(q, "en").desc}`,
+      ...inTown(q.slug).map((r) => `  - [${r.name}](${a(urlR("en", r))}): ${rt(r, "en").kicker}`),
+    ]),
     "",
     "## Data",
     `- [cyprus-climate.csv](${a(`${base}/data/cyprus-climate.csv`)}): typical weather by month for every place (ODbL; values from Open-Meteo/ECMWF, CC BY 4.0)`,

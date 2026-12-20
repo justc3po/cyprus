@@ -20,7 +20,7 @@ export const portalEn = {
   entries: {
     weather: { t: "Weather by month", d: (n: S) => `Now and by month for ${n} places, with sea temperature, rain and UV.` },
     rent: { t: "Car rental", d: (from: S) => `Cars from ${from} a day in the towns and at both airports.` },
-    food: { t: "Restaurants in Ayia Napa", d: (n: S) => `${n} restaurants: their story, what to order, the season and photos.` },
+    food: { d: (n: S) => `${n} restaurants: their story, what to order, the season and photos.` },
     best: "Best time to visit",
     sea: "Sea temperature",
   },

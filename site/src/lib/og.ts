@@ -127,12 +127,14 @@ export async function rentCard(p: import("./rental").RentPage, lang: Lang) {
 
 /** Restaurant pages: name (or the hub title), what kind of place it is, the year it opened and and how many Instagram posts the page shows. */
 export async function foodCard(p: import("./food").FoodPage, lang: Lang) {
-  const { F } = await import("./food");
+  const { F, RESTAURANTS, inTown, rt, tt } = await import("./food");
   const { BY_SLUG } = await import("./climate");
-  const f = F[lang], r = p.r, dot = BY_SLUG.get("ayia-napa");
-  const town = dot ? nm(dot, lang) : "Ayia Napa";
+  const f = F[lang], r = p.kind === "r" ? p.r : null, town = p.kind === "index" ? null : p.town;
+  const dot = town?.weather ? BY_SLUG.get(town.weather) : undefined;
+  const where = town ? (dot && town.weather === town.slug ? nm(dot, lang) : town.name) : T[lang].country;
   const bottom = r
     ? h("div", { gap: 28 }, ...(r.since ? [stat(String(r.since), f.ui.since, BAND)] : []), stat(String(r.posts.length), "Instagram", "#c13584"))
-    : h("div", { gap: 28 }, stat(String((await import("../data/food")).FOOD.length), f.nav, BAND));
-  return render(frame(lang, `${town} · ${f.nav}`, r ? r.name : f.hub.h1, r ? f.r[r.slug].kicker : f.hub.listH, bottom, dot));
+    : h("div", { gap: 28 }, stat(String(town ? inTown(town.slug).length : RESTAURANTS.length), f.nav, BAND));
+  const title = r ? r.name : town ? tt(town, lang).h1 : f.index.h1;
+  return render(frame(lang, `${where} · ${f.nav}`, title, r ? rt(r, lang).kicker : f.index.listH, bottom, dot));
 }

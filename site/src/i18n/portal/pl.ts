@@ -22,7 +22,7 @@ export const portalPl = {
   entries: {
     weather: { t: "Pogoda miesiąc po miesiącu", d: (n: S) => `Teraz i w każdym miesiącu dla ${n} miejscowości, z temperaturą wody, opadami i indeksem UV.` },
     rent: { t: "Wynajem samochodów", d: (from: S) => `Samochody od ${from} za dzień w miastach i na obu lotniskach.` },
-    food: { t: "Restauracje w Ayia Napie", d: (n: S) => `Opisy ${n} restauracji: historia, co zamówić, kiedy są otwarte, zdjęcia.` },
+    food: { d: (n: S) => `Opisy ${n} restauracji: historia, co zamówić, kiedy są otwarte, zdjęcia.` },
     best: "Kiedy jechać na Cypr",
     sea: "Temperatura wody",
   },

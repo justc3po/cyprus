@@ -23,7 +23,7 @@ export const portalHu = {
   entries: {
     weather: { t: "Időjárás havonta", d: (n: S) => `Aktuális és havi időjárás ${n} helyen, vízhőmérséklettel, csapadékkal és UV-indexszel.` },
     rent: { t: "Autóbérlés", d: (from: S) => `Bérautók napi ${from}-tól a városokban és mindkét repülőtéren.` },
-    food: { t: "Éttermek Ayia Napa városában", d: (n: S) => `${n} étterem: történetük, mit érdemes rendelni, szezonjuk és fotók.` },
+    food: { d: (n: S) => `${n} étterem: történetük, mit érdemes rendelni, szezonjuk és fotók.` },
     best: "Mikor érdemes utazni",
     sea: "Vízhőmérséklet",
   },

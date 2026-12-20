@@ -26,7 +26,7 @@ export const portalRo = {
   entries: {
     weather: { t: "Vremea pe luni", d: (n: S) => `Acum și pe luni în ${de(n)} localități, cu temperatura mării, ploile și indicele UV.` },
     rent: { t: "Închirieri auto", d: (from: S) => `Mașini de la ${from} pe zi în orașe și la ambele aeroporturi.` },
-    food: { t: "Restaurante în Ayia Napa", d: (n: S) => `${de(n)} restaurante: povestea lor, ce să comanzi, sezonul și fotografii.` },
+    food: { d: (n: S) => `${de(n)} restaurante: povestea lor, ce să comanzi, sezonul și fotografii.` },
     best: "Cea mai bună perioadă",
     sea: "Temperatura mării",
   },

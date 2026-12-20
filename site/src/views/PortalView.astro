@@ -9,8 +9,7 @@ import { T, PLACES, BASE, islandMonth, fmt, nm, val, urlHome, urlMonth, urlPlace
 import { websiteLd, when, islandVerdicts } from "../lib/seo";
 import { urlBest, urlSea } from "../lib/pages";
 import { R as RENT, CITIES, money, urlRent } from "../lib/rental";
-import { F as FOOD, urlFood } from "../lib/food";
-import { FOOD as RESTAURANTS } from "../data/food";
+import { F as FOOD, RESTAURANTS, urlFood } from "../lib/food";
 import { PHOTOS } from "../data/photos";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -44,7 +43,7 @@ const now = new Date().getMonth(), cur = SEASONS.findIndex((ms) => ms.includes(n
 const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
-  ...(FOOD[lang] ? [{ href: urlFood(lang), title: h.entries.food.t, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
+  ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].index.h1, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
 ];
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p);
