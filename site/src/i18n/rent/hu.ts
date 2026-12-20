@@ -5,7 +5,7 @@
 // on a word next to them ("Larnaca városában", "a Larnaca repülőtéren", "Paphos környékén") or in an "X: …" structure.
 // `place` in the ui functions can be a town ("Larnaca"), the country ("Ciprus") or an airport ("Larnaca repülőtér").
 // Percentages arrive as "34%"; the suffix after them is always that of "százalék" ("34%-a", "34%-ához").
-import type { RentDict, St, S, QA, Mt } from "./en";
+import type { RentDict, St, S, QA, Mt, Dp } from "./en";
 
 /** Inessive: "júliusban". */
 const IN = ["januárban", "februárban", "márciusban", "áprilisban", "májusban", "júniusban", "júliusban", "augusztusban", "szeptemberben", "októberben", "novemberben", "decemberben"];
@@ -74,8 +74,25 @@ export const rentHu = {
     compareH: "Ciprusi városok összehasonlítása",
     compareNote: "Minden város külön keresés. Az autókölcsönzők az egész szigeten szállítanak, így ugyanaz az autó több városnál is megjelenhet.",
     compareSort: { cars: "Az autók száma szerint rendezve.", noDeposit: "A kaució nélküli autók aránya szerint rendezve.", noCard: "A hitelkártya nélkül bérelhető autók aránya szerint rendezve.", automatic: "Az automata váltós autók aránya szerint rendezve." } as Record<string, S>,
-    compareCols: ["Város", "Autók", "Legolcsóbb, €/nap", "Kaució nélkül", "Hitelkártya nélkül", "Automata", "Ingyenes lemondás"],
-    compareCap: (date: S) => `Autóbérlés Cipruson városonként: autók a keresésben, a legolcsóbb napi ár és az egyes feltételeknek megfelelő autók aránya. Localrent-keresés: ${date}`,
+    compareCols: ["Város", "Autók", "Legolcsóbb, €/nap", "Jellemző, €/nap", "Kaució, az autók fele", "Kaució nélkül", "Hitelkártya nélkül", "Automata", "Ingyenes lemondás"],
+    compareCap: (date: S) => `Autóbérlés Cipruson városonként: autók a keresésben, a legolcsóbb és a jellemző (medián) napi ár, az az összeg, amelynél az autók felének kauciója nem magasabb, valamint az egyes feltételeknek megfelelő autók aránya. Localrent-keresés: ${date}`,
+    deepH: (place: S) => `${place}: mennyibe kerül valójában egy bérautó`,
+    /** One paragraph an answer engine can quote. Leave out every clause whose value is null. `place` and `otherName` stay
+     *  in the nominative: before a colon or in parentheses. */
+    deep: (o: Dp) => [
+      `${o.place}: a legolcsóbb bérautó ára napi ${o.from}, a jellemző (medián) ajánlaté viszont napi ${o.median}${o.p25 && o.p75 ? `, az ajánlatok felének ára pedig napi ${o.p25} és ${o.p75} közé esik` : ""}.`,
+      o.under30 && `Az ajánlatok ${o.under30}-ánál a napi ár legfeljebb ${o.thirty}.`,
+      o.depositHalf && `Az autók felénél a kaució legfeljebb ${o.depositHalf}${o.noDeposit ? `, az autók ${o.noDeposit}-ánál pedig egyáltalán nincs kaució` : ""}.`,
+      o.yearHalf && `Az autók felének évjárata ${o.yearHalf} vagy újabb.`,
+      o.automatic && o.manual && `Egy automata váltós autó jellemző ára napi ${o.automatic}, egy kézi váltósé napi ${o.manual}.`,
+      o.august && `Augusztus közepén egyhetes bérlésnél a jellemző ár napi ${o.august}${o.ratio ? ` (×${o.ratio})` : ""}.`,
+      o.full && `Az ajánlatok ${o.full}-ában az ár a teljes körű biztosítást is tartalmazza.`,
+      o.other && o.otherName && (o.airport ? `Magában a városban (${o.otherName}) a jellemző ár ${o.other}.` : `A repülőtéren (${o.otherName}) a jellemző ár ${o.other}.`),
+    ].filter(Boolean).join(" "),
+    deepCards: { median: "jellemző napi ár", middle: "az ajánlatok középső fele", deposit: "kaució, az autók fele", year: "az autók felének évjárata", august: "jellemző ár augusztusban", manual: "kézi váltós, jellemző ár" },
+    deepNote: "Jellemző = medián: az ajánlatok fele olcsóbb, fele drágább. Ugyanaz a keresés, mint fent.",
+    atMost: (v: S) => `legfeljebb ${v}`,
+    orNewer: (y: S) => `${y} vagy újabb`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -364,6 +381,7 @@ export const rentHu = {
 <li><strong>Városok.</strong> ${m.n} város mindegyikére (${m.towns}) ${m.days} napos keresést futtatunk (átvétel: ${m.pickup}), körülbelül hat héttel az adatgyűjtés után. Larnaca (LCA) és Paphos (PFO) repülőterére külön keresünk, repülőtéri átvétellel.</li>
 <li><strong>Számlálás.</strong> Megszámoljuk a keresés által visszaadott összes ajánlatot, és a kereső saját szűrőivel azt is, hány nem kér kauciót, hány nem kér hitelkártyát, hány automata váltós, hány kínál ingyenes lemondást vagy kiszállítást a városon belül, és hány tartozik az egyes autókategóriákba.</li>
 <li><strong>A legolcsóbb autók.</strong> Az autókártyák az egyes városok legolcsóbb ajánlatait mutatják, modellenként egy kártyát.</li>
+<li><strong>Jellemző árak, kauciók és az autók kora.</strong> A kereső meg tudja számolni, hány ajánlat van egy adott ár vagy kaució alatt, illetve egy adott évjárattól kezdve. Rögzített lépésekben számolunk (napi 15 €, 20 €, 25 € … 150 €; kaució 0 és 2000 € között; évjárat 2015-től), az árat pedig euróra pontosan leszűkítjük, így a medián és az ajánlatok középső fele minden városra és repülőtérre pontos. Az egész szigetre az összes városi számlálásból együtt olvassuk ki őket, a két legközelebbi lépés között. Ugyanígy járunk el az augusztus 15-étől kezdődő egy hétre, valamint külön az automata és a kézi váltós autókra.</li>
 <li><strong>Havi árak.</strong> Városonként további tizenkét keresés, mindegyik ${m.days} napos bérlésre a hónap 15-étől. Egy hónapnál gondolatjel áll, ha a keresés a város szokásos ajánlatszámának kevesebb mint negyedét adta vissza: a távoli dátumokat kevés autókölcsönző nyitja meg, és a legolcsóbb áruk nem jellemző.</li>
 </ul>
 <h2>Az egész szigetre vonatkozó számok</h2>
@@ -376,11 +394,11 @@ export const rentHu = {
 <li><strong>Automata:</strong> automata sebességváltó.</li>
 </ul>
 <h2>Amit kihagyunk</h2>
-<p>Nem értékeljük az autókölcsönzőket, és nem teszünk közzé véleményeket. A kaució összege, a biztosítás szintje és a korhatárok autónként eltérnek, ezért nem átlagoljuk őket: minden ajánlat a sajátját mutatja. Az árak naponta változnak; az egyes oldalakon lévő kereső a mai árakat mutatja.</p>
+<p>Nem értékeljük az autókölcsönzőket, és nem teszünk közzé véleményeket. A kauciókat nem átlagoljuk: néhány nagyon magas kaució torzítaná az átlagot, ezért azt adjuk meg, mekkora összegen belül marad az autók fele. A korhatárok és az önrész autónként eltérnek; minden ajánlat a sajátját mutatja. Az árak naponta változnak; az egyes oldalakon lévő kereső a mai árakat mutatja.</p>
 <h2>Ki fizeti ezt az oldalt</h2>
 <p>A Localrent jutalékot fizet ennek az oldalnak az itteni keresőn keresztül létrejött foglalások után. A jutalék nem változtat a számokon, amelyek közvetlenül a keresésből származnak.</p>
 <h2>Adatok</h2>
-<p>A városonkénti számok táblázatként is elérhetők: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, városonként és repülőterenként egy sor).</p>`,
+<p>A városonkénti számok táblázatként is elérhetők: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, városonként és repülőterenként egy sor, a jellemző árakkal, a kauciókkal és az autók korával).</p>`,
     faq: (m: Mt) => [
       { q: "Mennyire frissek az autóbérlési adatok?", a: `Egy Localrent-keresésből származnak (${m.date}). Az árak naponta változnak; az egyes oldalakon lévő kereső a mai árakat és autókat mutatja.` },
       { q: "Miért kevesebb Ciprus autószáma, mint a városoké összesen?", a: `Minden város külön keresés, és sok autókölcsönző az egész szigeten szállít, így ugyanaz az autó több városnál is megjelenik. Ciprusra a legnagyobb városi keresést mutatjuk (${m.count} autó); az arányok az összes városi ajánlatot (${m.offers}) együtt számolják.` },

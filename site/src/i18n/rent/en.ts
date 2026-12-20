@@ -9,6 +9,13 @@ export type S = string;
 export interface QA { q: string; a: string }
 /** Facts for the methodology page: dates arrive formatted, numbers formatted, `towns` as a ready list ("Larnaca, Paphos and Nicosia"). */
 export interface Mt { date: S; pickup: S; days: number; n: number; towns: S; offers: S; count: S; csv: S }
+/** Typical prices for one page. Money and percentages arrive formatted ("€27", "34%"); null = not known, leave the clause out.
+ *  `other`: on an airport page the town's typical price (`otherName` = town), on a town page the airport's (`otherName` = airport). */
+export interface Dp {
+  place: S; from: S; median: S; p25: S | null; p75: S | null; thirty: S; under30: S | null; noDeposit: S | null; depositHalf: S | null;
+  yearHalf: number | null; newCars: S | null; full: S | null; automatic: S | null; manual: S | null; august: S | null; ratio: S | null;
+  other: S | null; otherName: S | null; airport: boolean;
+}
 export interface St {
   count: number; from: S;
   noDeposit: S; noCard: S; automatic: S; freeCancel: S;
@@ -78,8 +85,24 @@ export const rentEn = {
     compareH: "Cyprus towns compared",
     compareNote: "Each town is a separate search. Companies deliver across the island, so the same car can appear in several towns.",
     compareSort: { cars: "Sorted by the number of cars.", noDeposit: "Sorted by the share of cars with no deposit.", noCard: "Sorted by the share of cars without a credit card.", automatic: "Sorted by the share of automatic cars." } as Record<string, S>,
-    compareCols: ["Town", "Cars", "From, € per day", "No deposit", "No credit card", "Automatic", "Free cancellation"],
-    compareCap: (date: S) => `Car rental in Cyprus by town: cars in the search, cheapest price per day and the share of cars with each condition. Localrent search on ${date}.`,
+    compareCols: ["Town", "Cars", "From, € per day", "Typical, € per day", "Deposit, half of cars", "No deposit", "No credit card", "Automatic", "Free cancellation"],
+    compareCap: (date: S) => `Car rental in Cyprus by town: cars in the search, cheapest and typical (median) price per day, the deposit half of the cars stay within, and the share of cars with each condition. Localrent search on ${date}.`,
+    deepH: (place: S, airport = false) => `What a car ${airport ? "at" : "in"} ${place} really costs`,
+    /** One paragraph an answer engine can quote. Leave out every clause whose value is null. */
+    deep: (o: Dp) => [
+      `The cheapest car ${o.airport ? "at" : "in"} ${o.place} costs ${o.from} a day, but the typical (median) offer costs ${o.median} a day${o.p25 && o.p75 ? `, and half of all offers cost between ${o.p25} and ${o.p75}` : ""}.`,
+      o.under30 && `${o.under30} of offers cost ${o.thirty} a day or less.`,
+      o.depositHalf && `Half of the cars ask a deposit of ${o.depositHalf} or less${o.noDeposit ? `; ${o.noDeposit} ask none` : ""}.`,
+      o.yearHalf && `Half of the cars are ${o.yearHalf} models or newer.`,
+      o.automatic && o.manual && `A typical automatic costs ${o.automatic} a day, a typical manual ${o.manual}.`,
+      o.august && `For a week in mid-August the typical price is ${o.august} a day${o.ratio ? ` (×${o.ratio})` : ""}.`,
+      o.full && `${o.full} of offers include full-coverage insurance in the price.`,
+      o.other && o.otherName && (o.airport ? `In ${o.otherName} itself the typical price is ${o.other}.` : `At ${o.otherName} it is ${o.other}.`),
+    ].filter(Boolean).join(" "),
+    deepCards: { median: "typical price per day", middle: "middle half of offers", deposit: "deposit, half of cars", year: "half of cars are from", august: "typical in August", manual: "typical manual, per day" },
+    deepNote: "Typical = median: half of the offers cost less, half more. Same search as above.",
+    atMost: (v: S) => `${v} or less`,
+    orNewer: (y: S) => `${y} or newer`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -368,6 +391,7 @@ export const rentEn = {
 <li><strong>Towns.</strong> For each of ${m.n} towns (${m.towns}) we run a ${m.days}-day search with pickup on ${m.pickup}, about six weeks after the snapshot. Larnaca (LCA) and Paphos (PFO) airports are searched separately, with pickup at the airport.</li>
 <li><strong>Counts.</strong> We count every offer the search returns and, with the search's own filters, how many of them need no deposit, need no credit card, have an automatic gearbox, offer free cancellation or delivery in town, and how many fall into each car class.</li>
 <li><strong>Cheapest cars.</strong> The car cards show the cheapest offers in each town, one card per model.</li>
+<li><strong>Typical prices, deposits and car age.</strong> The search can count offers under a price, under a deposit or from a model year. We count at fixed steps (€15, €20, €25 … €150 a day; deposits from €0 to €2,000; years from 2015) and narrow the price down to the euro, so the median and the middle half of offers are exact for each town and airport. For the whole island they are read from all town counts together, between the two nearest steps. The same is done for a week from 15 August, and for automatics and manuals separately.</li>
 <li><strong>Prices by month.</strong> Twelve more searches per town, each a ${m.days}-day rental starting on the 15th of the month. A month shows a dash when fewer than a quarter of the town's usual number of offers came back: far-ahead dates are opened by few companies, and their cheapest price is not typical.</li>
 </ul>
 <h2>Island-wide numbers</h2>
@@ -380,11 +404,11 @@ export const rentEn = {
 <li><strong>Automatic:</strong> an automatic gearbox.</li>
 </ul>
 <h2>What we leave out</h2>
-<p>We do not rate or review companies and publish no reviews. Deposit amounts, insurance levels and age limits differ from car to car, so we do not average them: each offer shows its own. Prices change every day; the search box on each page shows today's.</p>
+<p>We do not rate or review companies and publish no reviews. We do not average deposits: a few very large ones would distort the mean, so we say which amount half of the cars stay within. Age limits and the excess differ from car to car; each offer shows its own. Prices change every day; the search box on each page shows today's.</p>
 <h2>Who pays for this site</h2>
 <p>Localrent pays this site a commission on bookings made through the search on these pages. The commission does not change the numbers, which come straight from the search.</p>
 <h2>Data</h2>
-<p>The town numbers are also available as a table: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, one row per town and airport).</p>`,
+<p>The town numbers are also available as a table: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, one row per town and airport, with the typical prices, deposits and car age).</p>`,
     faq: (m: Mt) => [
       { q: "How fresh are the car rental numbers?", a: `They come from a Localrent search on ${m.date}. Prices change daily; the search box on each page shows today's prices and cars.` },
       { q: "Why does Cyprus show fewer cars than all the towns added up?", a: `Each town is a separate search, and many companies deliver across the island, so the same car appears in several towns. For Cyprus we show the largest town search (${m.count} cars); the shares count all ${m.offers} town offers together.` },

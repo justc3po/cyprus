@@ -112,6 +112,8 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
 .rent .cond dd, .rent .cond-dark dd { margin: 0 }
 .rent .cond dt, .rent .cond-dark dt { display: block; margin-bottom: 10px; font: 800 12.5px/1.25 var(--font-caps); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
 .rent .cond dd { font: 800 clamp(34px, 4vw, 48px)/1 var(--font-caps); color: var(--green); font-variant-numeric: tabular-nums }
+.rent .cond.three { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+.rent .cond.three dd { font-size: clamp(26px, 3vw, 38px) }
 .rent .cond-dark { margin-top: 18px; padding: 30px 36px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; align-items: center; background: var(--green); color: var(--green-ink); border-radius: 26px }
 .rent .cond-dark > b { font: 800 clamp(24px, 2.6vw, 32px)/1.1 var(--font-serif) }
 .rent .cond-dark dl { display: contents }
@@ -196,7 +198,7 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
 
 /* ---------- narrow screens ---------- */
 @media (max-width: 1024px) {
-  .rent .cond { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .rent .cond, .rent .cond.three { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 }
 @media (max-width: 768px) {
   .rent .steps { grid-template-columns: 1fr; gap: 12px; margin-top: 32px }
@@ -235,6 +237,7 @@ body.rent { --r-shadow: 0 1px 0 rgba(34, 26, 23, .04), 0 10px 30px -18px rgba(34
   .rent .cond { gap: 10px }
   .rent .cond > div { padding: 16px }
   .rent .cond dd { font-size: 30px }
+  .rent .cond.three dd { font-size: 22px }
   .rent .fleet { padding: 12px 6px 20px }
   .rent .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
   .rent .tiles a { padding: 14px 14px 16px; border-radius: 16px }

@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-17",
  "window": {
-  "pickup": "2027-01-15",
-  "dropoff": "2027-01-22",
+  "pickup": "2027-01-29",
+  "dropoff": "2027-02-05",
   "days": 7
  },
  "currency": "EUR",
@@ -26,54 +26,54 @@
   "larnaca": {
    "id": 136221,
    "name": "Larnaca",
-   "count": 510,
-   "minDay": 11,
+   "count": 505,
+   "minDay": 9,
    "counts": {
     "noDeposit": {
-     "count": 163,
-     "from": 18
+     "count": 167,
+     "from": 17.55
     },
     "noCreditCard": {
-     "count": 500,
-     "from": 11
+     "count": 495,
+     "from": 9
     },
     "automatic": {
-     "count": 470,
-     "from": 12
+     "count": 465,
+     "from": 9
     },
     "manual": {
      "count": 40,
-     "from": 11
+     "from": 10.85
     },
     "freeCancel": {
-     "count": 365,
-     "from": 11
+     "count": 361,
+     "from": 9
     },
     "cityDelivery": {
-     "count": 289,
+     "count": 281,
      "from": 14.86
     }
    },
    "classes": {
     "compact": {
-     "count": 281,
-     "from": 11
+     "count": 274,
+     "from": 9
     },
     "family": {
      "count": 93,
-     "from": 24.96
+     "from": 17.16
     },
     "suv": {
-     "count": 96,
-     "from": 17.68
+     "count": 97,
+     "from": 16.38
     },
     "premium": {
-     "count": 40,
-     "from": 42
+     "count": 41,
+     "from": 41.82
     },
     "minivan": {
      "count": 61,
-     "from": 27.2
+     "from": 25.2
     },
     "cabriolet": {
      "count": 21,
@@ -84,55 +84,55 @@
     {
      "month": 0,
      "pickup": "2027-01-15",
-     "count": 510,
-     "minDay": 11
+     "count": 509,
+     "minDay": 9
     },
     {
      "month": 1,
      "pickup": "2027-02-15",
-     "count": 523,
-     "minDay": 11
+     "count": 515,
+     "minDay": 9
     },
     {
      "month": 2,
      "pickup": "2027-03-15",
-     "count": 497,
-     "minDay": 11
+     "count": 509,
+     "minDay": 9
     },
     {
      "month": 3,
      "pickup": "2027-04-15",
-     "count": 503,
+     "count": 499,
      "minDay": 13.2
     },
     {
      "month": 4,
      "pickup": "2027-05-15",
-     "count": 226,
+     "count": 506,
      "minDay": 12
     },
     {
      "month": 5,
      "pickup": "2027-06-15",
-     "count": 226,
+     "count": 228,
      "minDay": 13
     },
     {
      "month": 6,
      "pickup": "2027-07-15",
-     "count": 219,
+     "count": 221,
      "minDay": 20
     },
     {
      "month": 7,
      "pickup": "2027-08-15",
-     "count": 207,
+     "count": 209,
      "minDay": 20
     },
     {
      "month": 8,
      "pickup": "2027-09-15",
-     "count": 222,
+     "count": 223,
      "minDay": 20
     },
     {
@@ -156,13 +156,30 @@
    ],
    "cars": [
     {
+     "id": 65156,
+     "name": "Nissan Note",
+     "year": 2014,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 9,
+     "priceTotal": 63,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/156/client_card/Nissan-Note-2015-silver-R.webp?1721052149",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
      "id": 49261,
      "name": "Kia Picanto",
      "year": 2017,
      "seats": 5,
      "transmission": "manual",
-     "pricePerDay": 11,
-     "priceTotal": 77,
+     "pricePerDay": 10.85,
+     "priceTotal": 75.95,
      "deposit": 450,
      "creditCard": false,
      "cashDeposit": false,
@@ -207,6 +224,23 @@
      "insurance": "scdw"
     },
     {
+     "id": 160865,
+     "name": "Nissan March",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 11.6,
+     "priceTotal": 81.2,
+     "deposit": 800,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/553/client_card/22.webp?1774612956",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
      "id": 22470,
      "name": "Nissan March",
      "year": 2019,
@@ -241,38 +275,225 @@
      "insurance": "scdw"
     },
     {
-     "id": 68534,
-     "name": "Toyota Aygo",
-     "year": 2019,
+     "id": 160883,
+     "name": "Mazda 2",
+     "year": 2023,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 12,
-     "priceTotal": 84,
-     "deposit": 450,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/068/534/client_card/Toyota-Aygo-2019-white-R_(1).webp?1769072526",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 160865,
-     "name": "Nissan March",
-     "year": 2020,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 12.76,
-     "priceTotal": 89.32,
+     "pricePerDay": 12.39,
+     "priceTotal": 86.73,
      "deposit": 800,
      "creditCard": false,
      "cashDeposit": false,
      "freeCancel": true,
      "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/553/client_card/22.webp?1774612956",
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/453/client_card/IMG_8368.webp?1774337306",
      "placeId": 7052,
      "insurance": "scdw"
+    },
+    {
+     "id": 160891,
+     "name": "Mazda Demio",
+     "year": 2021,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.39,
+     "priceTotal": 86.73,
+     "deposit": 800,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/160/891/client_card/Mazda-Demio-2018-blue-R.webp?1774332326",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 131665,
+     "name": "Suzuki Celerio",
+     "year": 2023,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.54,
+     "priceTotal": 87.78,
+     "deposit": 700,
+     "creditCard": true,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/665/client_card/Suzuki-Celerio-2023-brown-R_(1).webp?1769004301",
+     "placeId": 7052,
+     "insurance": "tpl"
+    },
+    {
+     "id": 94483,
+     "name": "Toyota Vitz",
+     "year": 2016,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/483/client_card/Toyota-Vitz-2020-silver-R_(1).webp?1752654121",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 94501,
+     "name": "Nissan Note",
+     "year": 2016,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 300,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/501/client_card/Nissan-Note-2017-silver-R.webp?1766476898",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 94507,
+     "name": "Mazda Demio",
+     "year": 2017,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/507/client_card/Mazda-Demio-2018-blue-R.webp?1752653293",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 95220,
+     "name": "Suzuki Swift",
+     "year": 2017,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 300,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/095/220/client_card/Suzuki-Swift-2019-_silver-R.webp?1753334798",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 107473,
+     "name": "Vauxhall Corsa",
+     "year": 2022,
+     "seats": 5,
+     "transmission": "manual",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/107/473/client_card/Vauxhall-Corsa-2022-white-R_%281%29.webp?1757912646",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 137309,
+     "name": "Toyota Aqua",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/137/309/client_card/Toyota-Aqua-2020-white-R.webp?1767100096",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 190479,
+     "name": "Honda Fit",
+     "year": 2023,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/190/479/client_card/Honda-Fit-2021-gray-R.webp?1783423575",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 190713,
+     "name": "Mazda 2",
+     "year": 2021,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/015/907/client_card/IMG_1209.webp?1783576433",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 190717,
+     "name": "Toyota Yaris",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.6,
+     "priceTotal": 88.2,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/015/911/client_card/IMG_2286.webp?1783576983",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
+     "id": 131633,
+     "name": "Suzuki Swift",
+     "year": 2023,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 12.89,
+     "priceTotal": 90.23,
+     "deposit": 700,
+     "creditCard": true,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/633/client_card/Suzuki-Swift-2023-orange-R.webp?1769004250",
+     "placeId": 7052,
+     "insurance": "tpl"
     },
     {
      "id": 49263,
@@ -309,6 +530,23 @@
      "insurance": "scdw"
     },
     {
+     "id": 60422,
+     "name": "Toyota Aygo",
+     "year": 2019,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 13,
+     "priceTotal": 91,
+     "deposit": 450,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/004/897/client_card/photo_2024-04-23_09-44-24.webp?1753790215",
+     "placeId": 7052,
+     "insurance": "scdw"
+    },
+    {
      "id": 78685,
      "name": "Hyundai i10",
      "year": 2019,
@@ -324,274 +562,133 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/004/371/client_card/NMY722_-_HYUNDAI_I10_PIC_5.webp?1752044306",
      "placeId": 7052,
      "insurance": "scdw"
-    },
-    {
-     "id": 81541,
-     "name": "Citroen C1",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13,
-     "priceTotal": 91,
-     "deposit": 450,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/008/381/client_card/NMN113_-_CITROEN_C1_04.webp?1762936462",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 106847,
-     "name": "Nissan March",
-     "year": 2023,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13,
-     "priceTotal": 91,
-     "deposit": 600,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/106/847/client_card/Nissan-March-2017-red-R_%281%29.webp?1757329539",
-     "placeId": 41460,
-     "insurance": "scdw"
-    },
-    {
-     "id": 129461,
-     "name": "Kia Picanto",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13,
-     "priceTotal": 91,
-     "deposit": 450,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/129/461/client_card/Kia-Picanto-2022-white-R.webp?1765195392",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 131665,
-     "name": "Suzuki Celerio",
-     "year": 2023,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.41,
-     "priceTotal": 93.87,
-     "deposit": 700,
-     "creditCard": true,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/665/client_card/Suzuki-Celerio-2023-brown-R_(1).webp?1769004301",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 94483,
-     "name": "Toyota Vitz",
-     "year": 2016,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/483/client_card/Toyota-Vitz-2020-silver-R_(1).webp?1752654121",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 94496,
-     "name": "Honda Fit",
-     "year": 2017,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/496/client_card/Honda-Fit-2011-silver.webp?1765451898",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 94501,
-     "name": "Nissan Note",
-     "year": 2016,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/501/client_card/Nissan-Note-2017-silver-R.webp?1766476898",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 94507,
-     "name": "Mazda Demio",
-     "year": 2017,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/507/client_card/Mazda-Demio-2018-blue-R.webp?1752653293",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 95220,
-     "name": "Suzuki Swift",
-     "year": 2017,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/095/220/client_card/Suzuki-Swift-2019-_silver-R.webp?1753334798",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 107473,
-     "name": "Vauxhall Corsa",
-     "year": 2022,
-     "seats": 5,
-     "transmission": "manual",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/107/473/client_card/Vauxhall-Corsa-2022-white-R_%281%29.webp?1757912646",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 137309,
-     "name": "Toyota Aqua",
-     "year": 2020,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/137/309/client_card/Toyota-Aqua-2020-white-R.webp?1767100096",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 190711,
-     "name": "Mazda 2",
-     "year": 2021,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/190/711/client_card/Mazda-2-2020-silver-R.webp?1783576297",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 190717,
-     "name": "Toyota Yaris",
-     "year": 2020,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.6,
-     "priceTotal": 95.2,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/015/911/client_card/IMG_2286.webp?1783576983",
-     "placeId": 7052,
-     "insurance": "scdw"
-    },
-    {
-     "id": 160885,
-     "name": "Mazda 2",
-     "year": 2023,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 13.64,
-     "priceTotal": 95.48,
-     "deposit": 800,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/455/client_card/IMG_8368.webp?1774337369",
-     "placeId": 7052,
-     "insurance": "scdw"
     }
    ],
+   "stats": {
+    "priceGrid": {
+     "15": 30,
+     "20": 48,
+     "25": 88,
+     "30": 128,
+     "35": 189,
+     "40": 251,
+     "50": 313,
+     "60": 376,
+     "80": 445,
+     "100": 471,
+     "150": 486
+    },
+    "quartiles": {
+     "p25": 30,
+     "median": 41,
+     "p75": 61
+    },
+    "depositGrid": {
+     "0": 167,
+     "200": 198,
+     "300": 246,
+     "400": 253,
+     "500": 319,
+     "600": 362,
+     "800": 408,
+     "1000": 474,
+     "1500": 484,
+     "2000": 503
+    },
+    "yearGrid": {
+     "2015": 494,
+     "2018": 431,
+     "2020": 292,
+     "2022": 153,
+     "2023": 84,
+     "2024": 35,
+     "2025": 11
+    },
+    "insurance": {
+     "cdw": 444,
+     "superCdw": 325,
+     "full": 214
+    },
+    "unlimitedMileage": 505,
+    "manual": {
+     "count": 40,
+     "median": 23
+    },
+    "automatic": {
+     "count": 465,
+     "median": 43
+    },
+    "compact": {
+     "count": 274,
+     "median": 32
+    },
+    "august": {
+     "count": 209,
+     "priceGrid": {
+      "15": 0,
+      "20": 1,
+      "25": 16,
+      "30": 30,
+      "35": 37,
+      "40": 48,
+      "50": 101,
+      "60": 132,
+      "80": 182,
+      "100": 188,
+      "150": 199
+     },
+     "quartiles": {
+      "p25": 41,
+      "median": 53,
+      "p75": 68
+     }
+    }
+   },
    "airport": {
     "placeId": 7052,
     "name": "Larnaca International Airport (LCA)",
-    "count": 501,
-    "minDay": 11,
+    "count": 496,
+    "minDay": 9,
     "counts": {
      "noCreditCard": {
-      "count": 491,
-      "from": 11
+      "count": 486,
+      "from": 9
      },
      "noDeposit": {
-      "count": 163,
-      "from": 18
+      "count": 167,
+      "from": 17.55
      },
      "automatic": {
-      "count": 461,
-      "from": 12
+      "count": 456,
+      "from": 9
      }
     },
     "cars": [
+     {
+      "id": 65156,
+      "name": "Nissan Note",
+      "year": 2014,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 9,
+      "priceTotal": 63,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/156/client_card/Nissan-Note-2015-silver-R.webp?1721052149",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
      {
       "id": 49261,
       "name": "Kia Picanto",
       "year": 2017,
       "seats": 5,
       "transmission": "manual",
-      "pricePerDay": 11,
-      "priceTotal": 77,
+      "pricePerDay": 10.85,
+      "priceTotal": 75.95,
       "deposit": 450,
       "creditCard": false,
       "cashDeposit": false,
@@ -636,6 +733,23 @@
       "insurance": "scdw"
      },
      {
+      "id": 160865,
+      "name": "Nissan March",
+      "year": 2020,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 11.6,
+      "priceTotal": 81.2,
+      "deposit": 800,
+      "creditCard": false,
+      "cashDeposit": false,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/553/client_card/22.webp?1774612956",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
       "id": 49283,
       "name": "Volkswagen Up",
       "year": 2017,
@@ -653,38 +767,225 @@
       "insurance": "scdw"
      },
      {
-      "id": 68534,
-      "name": "Toyota Aygo",
-      "year": 2019,
+      "id": 160883,
+      "name": "Mazda 2",
+      "year": 2023,
       "seats": 5,
       "transmission": "automatic",
-      "pricePerDay": 12,
-      "priceTotal": 84,
-      "deposit": 450,
-      "creditCard": false,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/068/534/client_card/Toyota-Aygo-2019-white-R_(1).webp?1769072526",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 160865,
-      "name": "Nissan March",
-      "year": 2020,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 12.76,
-      "priceTotal": 89.32,
+      "pricePerDay": 12.39,
+      "priceTotal": 86.73,
       "deposit": 800,
       "creditCard": false,
       "cashDeposit": false,
       "freeCancel": true,
       "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/553/client_card/22.webp?1774612956",
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/453/client_card/IMG_8368.webp?1774337306",
       "placeId": 7052,
       "insurance": "scdw"
+     },
+     {
+      "id": 160891,
+      "name": "Mazda Demio",
+      "year": 2021,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.39,
+      "priceTotal": 86.73,
+      "deposit": 800,
+      "creditCard": false,
+      "cashDeposit": false,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/160/891/client_card/Mazda-Demio-2018-blue-R.webp?1774332326",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 131665,
+      "name": "Suzuki Celerio",
+      "year": 2023,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.54,
+      "priceTotal": 87.78,
+      "deposit": 700,
+      "creditCard": true,
+      "cashDeposit": false,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/665/client_card/Suzuki-Celerio-2023-brown-R_(1).webp?1769004301",
+      "placeId": 7052,
+      "insurance": "tpl"
+     },
+     {
+      "id": 94483,
+      "name": "Toyota Vitz",
+      "year": 2016,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/483/client_card/Toyota-Vitz-2020-silver-R_(1).webp?1752654121",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 94501,
+      "name": "Nissan Note",
+      "year": 2016,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 300,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/501/client_card/Nissan-Note-2017-silver-R.webp?1766476898",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 94507,
+      "name": "Mazda Demio",
+      "year": 2017,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/507/client_card/Mazda-Demio-2018-blue-R.webp?1752653293",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 95220,
+      "name": "Suzuki Swift",
+      "year": 2017,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 300,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/095/220/client_card/Suzuki-Swift-2019-_silver-R.webp?1753334798",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 107473,
+      "name": "Vauxhall Corsa",
+      "year": 2022,
+      "seats": 5,
+      "transmission": "manual",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/107/473/client_card/Vauxhall-Corsa-2022-white-R_%281%29.webp?1757912646",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 137309,
+      "name": "Toyota Aqua",
+      "year": 2020,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/137/309/client_card/Toyota-Aqua-2020-white-R.webp?1767100096",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 190479,
+      "name": "Honda Fit",
+      "year": 2023,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/190/479/client_card/Honda-Fit-2021-gray-R.webp?1783423575",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 190713,
+      "name": "Mazda 2",
+      "year": 2021,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/015/907/client_card/IMG_1209.webp?1783576433",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 190717,
+      "name": "Toyota Yaris",
+      "year": 2020,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.6,
+      "priceTotal": 88.2,
+      "deposit": 500,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/015/911/client_card/IMG_2286.webp?1783576983",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
+      "id": 131633,
+      "name": "Suzuki Swift",
+      "year": 2023,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 12.89,
+      "priceTotal": 90.23,
+      "deposit": 700,
+      "creditCard": true,
+      "cashDeposit": false,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/633/client_card/Suzuki-Swift-2023-orange-R.webp?1769004250",
+      "placeId": 7052,
+      "insurance": "tpl"
      },
      {
       "id": 49263,
@@ -721,6 +1022,23 @@
       "insurance": "scdw"
      },
      {
+      "id": 60422,
+      "name": "Toyota Aygo",
+      "year": 2019,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 13,
+      "priceTotal": 91,
+      "deposit": 450,
+      "creditCard": false,
+      "cashDeposit": false,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/004/897/client_card/photo_2024-04-23_09-44-24.webp?1753790215",
+      "placeId": 7052,
+      "insurance": "scdw"
+     },
+     {
       "id": 78685,
       "name": "Hyundai i10",
       "year": 2019,
@@ -753,358 +1071,150 @@
       "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/008/381/client_card/NMN113_-_CITROEN_C1_04.webp?1762936462",
       "placeId": 7052,
       "insurance": "scdw"
-     },
-     {
-      "id": 129461,
-      "name": "Kia Picanto",
-      "year": 2019,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13,
-      "priceTotal": 91,
-      "deposit": 450,
-      "creditCard": false,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/129/461/client_card/Kia-Picanto-2022-white-R.webp?1765195392",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 131665,
-      "name": "Suzuki Celerio",
-      "year": 2023,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.41,
-      "priceTotal": 93.87,
-      "deposit": 700,
-      "creditCard": true,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/665/client_card/Suzuki-Celerio-2023-brown-R_(1).webp?1769004301",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 94483,
-      "name": "Toyota Vitz",
-      "year": 2016,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/483/client_card/Toyota-Vitz-2020-silver-R_(1).webp?1752654121",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 94496,
-      "name": "Honda Fit",
-      "year": 2017,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 300,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/496/client_card/Honda-Fit-2011-silver.webp?1765451898",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 94501,
-      "name": "Nissan Note",
-      "year": 2016,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 300,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/501/client_card/Nissan-Note-2017-silver-R.webp?1766476898",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 94507,
-      "name": "Mazda Demio",
-      "year": 2017,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/094/507/client_card/Mazda-Demio-2018-blue-R.webp?1752653293",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 95220,
-      "name": "Suzuki Swift",
-      "year": 2017,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 300,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/095/220/client_card/Suzuki-Swift-2019-_silver-R.webp?1753334798",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 107473,
-      "name": "Vauxhall Corsa",
-      "year": 2022,
-      "seats": 5,
-      "transmission": "manual",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/107/473/client_card/Vauxhall-Corsa-2022-white-R_%281%29.webp?1757912646",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 137309,
-      "name": "Toyota Aqua",
-      "year": 2020,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/137/309/client_card/Toyota-Aqua-2020-white-R.webp?1767100096",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 190711,
-      "name": "Mazda 2",
-      "year": 2021,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/190/711/client_card/Mazda-2-2020-silver-R.webp?1783576297",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 190717,
-      "name": "Toyota Yaris",
-      "year": 2020,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.6,
-      "priceTotal": 95.2,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/015/911/client_card/IMG_2286.webp?1783576983",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 160885,
-      "name": "Mazda 2",
-      "year": 2023,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.64,
-      "priceTotal": 95.48,
-      "deposit": 800,
-      "creditCard": false,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/455/client_card/IMG_8368.webp?1774337369",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 160891,
-      "name": "Mazda Demio",
-      "year": 2021,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 13.64,
-      "priceTotal": 95.48,
-      "deposit": 800,
-      "creditCard": false,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/160/891/client_card/Mazda-Demio-2018-blue-R.webp?1774332326",
-      "placeId": 7052,
-      "insurance": "scdw"
-     },
-     {
-      "id": 131633,
-      "name": "Suzuki Swift",
-      "year": 2023,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 14.11,
-      "priceTotal": 98.77,
-      "deposit": 700,
-      "creditCard": true,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/633/client_card/Suzuki-Swift-2023-orange-R.webp?1769004250",
-      "placeId": 7052,
-      "insurance": "scdw"
      }
-    ]
+    ],
+    "priceGrid": {
+     "15": 28,
+     "20": 45,
+     "25": 83,
+     "30": 119,
+     "35": 181,
+     "40": 243,
+     "50": 306,
+     "60": 372,
+     "80": 441,
+     "100": 464,
+     "150": 479
+    },
+    "quartiles": {
+     "p25": 31,
+     "median": 42,
+     "p75": 60
+    },
+    "depositGrid": {
+     "0": 167,
+     "200": 189,
+     "300": 237,
+     "400": 244,
+     "500": 310,
+     "600": 353,
+     "800": 399,
+     "1000": 465,
+     "1500": 475,
+     "2000": 494
+    }
    }
   },
   "paphos": {
    "id": 63951,
    "name": "Paphos",
-   "count": 458,
-   "minDay": 12.59,
+   "count": 463,
+   "minDay": 11.05,
    "counts": {
     "noDeposit": {
-     "count": 156,
+     "count": 159,
      "from": 23
     },
     "noCreditCard": {
-     "count": 451,
+     "count": 456,
      "from": 16.25
     },
     "automatic": {
-     "count": 443,
-     "from": 12.59
+     "count": 449,
+     "from": 11.05
     },
     "manual": {
-     "count": 15,
+     "count": 14,
      "from": 16.25
     },
     "freeCancel": {
      "count": 314,
-     "from": 12.59
+     "from": 11.05
     },
     "cityDelivery": {
-     "count": 211,
-     "from": 17.5
+     "count": 216,
+     "from": 16.5
     }
    },
    "classes": {
     "compact": {
-     "count": 237,
-     "from": 12.59
+     "count": 239,
+     "from": 11.05
     },
     "family": {
-     "count": 93,
+     "count": 95,
      "from": 31.02
     },
     "suv": {
-     "count": 89,
+     "count": 90,
      "from": 28.51
     },
     "premium": {
      "count": 39,
-     "from": 89.15
+     "from": 81.15
     },
     "minivan": {
-     "count": 65,
+     "count": 67,
      "from": 32.5
     },
     "cabriolet": {
      "count": 18,
-     "from": 89.15
+     "from": 81.15
     }
    },
    "months": [
     {
      "month": 0,
      "pickup": "2027-01-15",
-     "count": 458,
-     "minDay": 12.59
+     "count": 459,
+     "minDay": 11.05
     },
     {
      "month": 1,
      "pickup": "2027-02-15",
-     "count": 459,
-     "minDay": 12.59
+     "count": 463,
+     "minDay": 11.05
     },
     {
      "month": 2,
      "pickup": "2027-03-15",
-     "count": 444,
+     "count": 458,
      "minDay": 13.81
     },
     {
      "month": 3,
      "pickup": "2027-04-15",
-     "count": 450,
-     "minDay": 22.75
+     "count": 456,
+     "minDay": 20
     },
     {
      "month": 4,
      "pickup": "2027-05-15",
-     "count": 204,
+     "count": 456,
      "minDay": 22.75
     },
     {
      "month": 5,
      "pickup": "2027-06-15",
-     "count": 205,
+     "count": 206,
      "minDay": 26
     },
     {
      "month": 6,
      "pickup": "2027-07-15",
-     "count": 192,
+     "count": 193,
      "minDay": 27
     },
     {
      "month": 7,
      "pickup": "2027-08-15",
-     "count": 166,
+     "count": 167,
      "minDay": 29
     },
     {
      "month": 8,
      "pickup": "2027-09-15",
-     "count": 193,
+     "count": 194,
      "minDay": 27
     },
     {
@@ -1133,8 +1243,8 @@
      "year": 2023,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 12.59,
-     "priceTotal": 88.13,
+     "pricePerDay": 11.05,
+     "priceTotal": 77.35,
      "deposit": 700,
      "creditCard": true,
      "cashDeposit": false,
@@ -1142,7 +1252,7 @@
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/633/client_card/Suzuki-Swift-2023-orange-R.webp?1769004250",
      "placeId": 7053,
-     "insurance": "scdw"
+     "insurance": "tpl"
     },
     {
      "id": 131637,
@@ -1150,8 +1260,8 @@
      "year": 2023,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 13.86,
-     "priceTotal": 97.02,
+     "pricePerDay": 12.25,
+     "priceTotal": 85.75,
      "deposit": 700,
      "creditCard": true,
      "cashDeposit": false,
@@ -1159,7 +1269,7 @@
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/637/client_card/Mazda-2-2020-red-R.webp?1766153269",
      "placeId": 7053,
-     "insurance": "scdw"
+     "insurance": "tpl"
     },
     {
      "id": 131667,
@@ -1167,8 +1277,8 @@
      "year": 2023,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 15.9,
-     "priceTotal": 111.3,
+     "pricePerDay": 14.21,
+     "priceTotal": 99.47,
      "deposit": 700,
      "creditCard": true,
      "cashDeposit": false,
@@ -1176,7 +1286,7 @@
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/667/client_card/Nissan-Note-2022-red-R_(3).webp?1766155426",
      "placeId": 7053,
-     "insurance": "scdw"
+     "insurance": "tpl"
     },
     {
      "id": 171187,
@@ -1196,19 +1306,19 @@
      "insurance": "scdw"
     },
     {
-     "id": 43021,
+     "id": 50308,
      "name": "Toyota Vitz",
      "year": 2019,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 17.5,
-     "priceTotal": 122.5,
+     "pricePerDay": 16.5,
+     "priceTotal": 115.5,
      "deposit": 800,
      "creditCard": false,
      "cashDeposit": false,
      "freeCancel": true,
      "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/005/083/client_card/42137.webp?1754295659",
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/005/091/client_card/1.webp?1754295906",
      "placeId": 41459,
      "insurance": "scdw"
     },
@@ -1218,8 +1328,8 @@
      "year": 2022,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 17.5,
-     "priceTotal": 122.5,
+     "pricePerDay": 16.5,
+     "priceTotal": 115.5,
      "deposit": 800,
      "creditCard": false,
      "cashDeposit": false,
@@ -1244,23 +1354,6 @@
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/171/055/client_card/Kia-Rio-2023-blue_(7).webp?1777900303",
      "placeId": 7053,
-     "insurance": "scdw"
-    },
-    {
-     "id": 25789,
-     "name": "Suzuki Swift",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 18,
-     "priceTotal": 126,
-     "deposit": 500,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/025/789/client_card/Suzuki-Swift-2019-_silver-R_(1).webp?1725864423",
-     "placeId": 41460,
      "insurance": "scdw"
     },
     {
@@ -1315,6 +1408,23 @@
      "insurance": "scdw"
     },
     {
+     "id": 62229,
+     "name": "Nissan Note",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 19.8,
+     "priceTotal": 138.6,
+     "deposit": 800,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": true,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/019/269/client_card/6c834e1b-123f-491c-9b1d-5fe5a1ebbd7e.webp?1790055926",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
      "id": 13169,
      "name": "Nissan Micra",
      "year": 2017,
@@ -1332,21 +1442,21 @@
      "insurance": "tpl"
     },
     {
-     "id": 62229,
-     "name": "Nissan Note",
-     "year": 2020,
+     "id": 78941,
+     "name": "Nissan March",
+     "year": 2021,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 21,
-     "priceTotal": 147,
-     "deposit": 800,
+     "pricePerDay": 20,
+     "priceTotal": 140,
+     "deposit": 200,
      "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
+     "cashDeposit": true,
+     "freeCancel": false,
      "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/019/269/client_card/6c834e1b-123f-491c-9b1d-5fe5a1ebbd7e.webp?1790055926",
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/078/941/client_card/Nissan-March-2015-gray.webp?1738591953",
      "placeId": 41459,
-     "insurance": "scdw"
+     "insurance": "full_cdw"
     },
     {
      "id": 47248,
@@ -1536,23 +1646,105 @@
      "insurance": "scdw"
     }
    ],
+   "stats": {
+    "priceGrid": {
+     "15": 3,
+     "20": 13,
+     "25": 32,
+     "30": 64,
+     "35": 109,
+     "40": 150,
+     "50": 232,
+     "60": 297,
+     "80": 387,
+     "100": 416,
+     "150": 444
+    },
+    "quartiles": {
+     "p25": 36,
+     "median": 50,
+     "p75": 72
+    },
+    "depositGrid": {
+     "0": 159,
+     "200": 196,
+     "300": 259,
+     "400": 266,
+     "500": 308,
+     "600": 337,
+     "800": 381,
+     "1000": 425,
+     "1500": 441,
+     "2000": 460
+    },
+    "yearGrid": {
+     "2015": 450,
+     "2018": 389,
+     "2020": 266,
+     "2022": 144,
+     "2023": 75,
+     "2024": 32,
+     "2025": 9
+    },
+    "insurance": {
+     "cdw": 396,
+     "superCdw": 250,
+     "full": 185
+    },
+    "unlimitedMileage": 463,
+    "manual": {
+     "count": 14,
+     "median": null
+    },
+    "automatic": {
+     "count": 449,
+     "median": 51
+    },
+    "compact": {
+     "count": 239,
+     "median": 39
+    },
+    "august": {
+     "pickup": "2027-08-15",
+     "dropoff": "2027-08-22",
+     "count": 167,
+     "priceGrid": {
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 3,
+      "35": 11,
+      "40": 14,
+      "50": 41,
+      "60": 58,
+      "80": 117,
+      "100": 143,
+      "150": 155
+     },
+     "quartiles": {
+      "p25": 51,
+      "median": 65,
+      "p75": 87
+     }
+    }
+   },
    "airport": {
     "placeId": 7053,
     "name": "Paphos International Airport (PFO)",
-    "count": 451,
-    "minDay": 12.59,
+    "count": 456,
+    "minDay": 11.05,
     "counts": {
      "noCreditCard": {
-      "count": 444,
+      "count": 449,
       "from": 16.25
      },
      "noDeposit": {
-      "count": 156,
+      "count": 159,
       "from": 25.58
      },
      "automatic": {
-      "count": 436,
-      "from": 12.59
+      "count": 442,
+      "from": 11.05
      }
     },
     "cars": [
@@ -1562,8 +1754,8 @@
       "year": 2023,
       "seats": 5,
       "transmission": "automatic",
-      "pricePerDay": 12.59,
-      "priceTotal": 88.13,
+      "pricePerDay": 11.05,
+      "priceTotal": 77.35,
       "deposit": 700,
       "creditCard": true,
       "cashDeposit": false,
@@ -1571,7 +1763,7 @@
       "cityDelivery": false,
       "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/633/client_card/Suzuki-Swift-2023-orange-R.webp?1769004250",
       "placeId": 7053,
-      "insurance": "scdw"
+      "insurance": "tpl"
      },
      {
       "id": 131637,
@@ -1579,8 +1771,8 @@
       "year": 2023,
       "seats": 5,
       "transmission": "automatic",
-      "pricePerDay": 13.86,
-      "priceTotal": 97.02,
+      "pricePerDay": 12.25,
+      "priceTotal": 85.75,
       "deposit": 700,
       "creditCard": true,
       "cashDeposit": false,
@@ -1588,7 +1780,7 @@
       "cityDelivery": false,
       "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/637/client_card/Mazda-2-2020-red-R.webp?1766153269",
       "placeId": 7053,
-      "insurance": "scdw"
+      "insurance": "tpl"
      },
      {
       "id": 131667,
@@ -1596,8 +1788,8 @@
       "year": 2023,
       "seats": 5,
       "transmission": "automatic",
-      "pricePerDay": 15.9,
-      "priceTotal": 111.3,
+      "pricePerDay": 14.21,
+      "priceTotal": 99.47,
       "deposit": 700,
       "creditCard": true,
       "cashDeposit": false,
@@ -1605,7 +1797,7 @@
       "cityDelivery": false,
       "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/131/667/client_card/Nissan-Note-2022-red-R_(3).webp?1766155426",
       "placeId": 7053,
-      "insurance": "scdw"
+      "insurance": "tpl"
      },
      {
       "id": 171187,
@@ -1625,19 +1817,19 @@
       "insurance": "scdw"
      },
      {
-      "id": 43021,
+      "id": 50308,
       "name": "Toyota Vitz",
       "year": 2019,
       "seats": 5,
       "transmission": "automatic",
-      "pricePerDay": 17.5,
-      "priceTotal": 122.5,
+      "pricePerDay": 16.5,
+      "priceTotal": 115.5,
       "deposit": 800,
       "creditCard": false,
       "cashDeposit": false,
       "freeCancel": true,
       "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/005/083/client_card/42137.webp?1754295659",
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/005/091/client_card/1.webp?1754295906",
       "placeId": 7053,
       "insurance": "scdw"
      },
@@ -1647,8 +1839,8 @@
       "year": 2022,
       "seats": 5,
       "transmission": "automatic",
-      "pricePerDay": 17.5,
-      "priceTotal": 122.5,
+      "pricePerDay": 16.5,
+      "priceTotal": 115.5,
       "deposit": 800,
       "creditCard": false,
       "cashDeposit": false,
@@ -1676,6 +1868,23 @@
       "insurance": "scdw"
      },
      {
+      "id": 62229,
+      "name": "Nissan Note",
+      "year": 2020,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 19.8,
+      "priceTotal": 138.6,
+      "deposit": 800,
+      "creditCard": false,
+      "cashDeposit": false,
+      "freeCancel": true,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/019/269/client_card/6c834e1b-123f-491c-9b1d-5fe5a1ebbd7e.webp?1790055926",
+      "placeId": 7053,
+      "insurance": "scdw"
+     },
+     {
       "id": 13169,
       "name": "Nissan Micra",
       "year": 2017,
@@ -1691,23 +1900,6 @@
       "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/013/169/client_card/Nissan-Micra-2017-white.webp?1575365050",
       "placeId": 7053,
       "insurance": "tpl"
-     },
-     {
-      "id": 25789,
-      "name": "Suzuki Swift",
-      "year": 2019,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 20.86,
-      "priceTotal": 146,
-      "deposit": 500,
-      "creditCard": false,
-      "cashDeposit": true,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/025/789/client_card/Suzuki-Swift-2019-_silver-R_(1).webp?1725864423",
-      "placeId": 7053,
-      "insurance": "scdw"
      },
      {
       "id": 27542,
@@ -1761,23 +1953,6 @@
       "insurance": "scdw"
      },
      {
-      "id": 62229,
-      "name": "Nissan Note",
-      "year": 2020,
-      "seats": 5,
-      "transmission": "automatic",
-      "pricePerDay": 21,
-      "priceTotal": 147,
-      "deposit": 800,
-      "creditCard": false,
-      "cashDeposit": false,
-      "freeCancel": true,
-      "cityDelivery": false,
-      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/019/269/client_card/6c834e1b-123f-491c-9b1d-5fe5a1ebbd7e.webp?1790055926",
-      "placeId": 7053,
-      "insurance": "scdw"
-     },
-     {
       "id": 86483,
       "name": "Suzuki Alto",
       "year": 2018,
@@ -1810,6 +1985,23 @@
       "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/171/303/client_card/Kia-Picanto-2024-white-R_(1)_(6).webp?1778594088",
       "placeId": 7053,
       "insurance": "scdw"
+     },
+     {
+      "id": 78941,
+      "name": "Nissan March",
+      "year": 2021,
+      "seats": 5,
+      "transmission": "automatic",
+      "pricePerDay": 24,
+      "priceTotal": 168,
+      "deposit": 200,
+      "creditCard": false,
+      "cashDeposit": true,
+      "freeCancel": false,
+      "cityDelivery": false,
+      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/078/941/client_card/Nissan-March-2015-gray.webp?1738591953",
+      "placeId": 7053,
+      "insurance": "full_cdw"
      },
      {
       "id": 47248,
@@ -1964,60 +2156,90 @@
       "placeId": 7053,
       "insurance": "tpl"
      }
-    ]
+    ],
+    "priceGrid": {
+     "15": 3,
+     "20": 9,
+     "25": 20,
+     "30": 55,
+     "35": 98,
+     "40": 136,
+     "50": 223,
+     "60": 288,
+     "80": 379,
+     "100": 408,
+     "150": 436
+    },
+    "quartiles": {
+     "p25": 37,
+     "median": 52,
+     "p75": 73
+    },
+    "depositGrid": {
+     "0": 159,
+     "200": 196,
+     "300": 253,
+     "400": 260,
+     "500": 301,
+     "600": 330,
+     "800": 374,
+     "1000": 418,
+     "1500": 434,
+     "2000": 453
+    }
    }
   },
   "limassol": {
    "id": 76541,
    "name": "Limassol",
-   "count": 387,
-   "minDay": 17.85,
+   "count": 381,
+   "minDay": 9,
    "counts": {
     "noDeposit": {
-     "count": 111,
-     "from": 18.89
+     "count": 115,
+     "from": 17.55
     },
     "noCreditCard": {
-     "count": 387,
-     "from": 17.85
+     "count": 381,
+     "from": 9
     },
     "automatic": {
-     "count": 361,
-     "from": 17.85
+     "count": 355,
+     "from": 9
     },
     "manual": {
      "count": 26,
      "from": 20
     },
     "freeCancel": {
-     "count": 295,
-     "from": 17.85
+     "count": 290,
+     "from": 9
     },
     "cityDelivery": {
-     "count": 367,
-     "from": 17.85
+     "count": 361,
+     "from": 9
     }
    },
    "classes": {
     "compact": {
-     "count": 191,
-     "from": 17.85
+     "count": 183,
+     "from": 9
     },
     "family": {
      "count": 73,
-     "from": 32.2
+     "from": 30
     },
     "suv": {
-     "count": 79,
+     "count": 80,
      "from": 35
     },
     "premium": {
-     "count": 44,
-     "from": 59.15
+     "count": 45,
+     "from": 58.97
     },
     "minivan": {
      "count": 51,
-     "from": 34.45
+     "from": 42
     },
     "cabriolet": {
      "count": 21,
@@ -2028,55 +2250,55 @@
     {
      "month": 0,
      "pickup": "2027-01-15",
-     "count": 387,
-     "minDay": 17.85
+     "count": 386,
+     "minDay": 9
     },
     {
      "month": 1,
      "pickup": "2027-02-15",
-     "count": 399,
-     "minDay": 12
+     "count": 391,
+     "minDay": 9
     },
     {
      "month": 2,
      "pickup": "2027-03-15",
-     "count": 400,
-     "minDay": 17.85
+     "count": 394,
+     "minDay": 9
     },
     {
      "month": 3,
      "pickup": "2027-04-15",
-     "count": 404,
-     "minDay": 17.85
+     "count": 400,
+     "minDay": 13.3
     },
     {
      "month": 4,
      "pickup": "2027-05-15",
-     "count": 155,
+     "count": 407,
      "minDay": 23.2
     },
     {
      "month": 5,
      "pickup": "2027-06-15",
-     "count": 156,
+     "count": 158,
      "minDay": 25
     },
     {
      "month": 6,
      "pickup": "2027-07-15",
-     "count": 142,
+     "count": 144,
      "minDay": 25
     },
     {
      "month": 7,
      "pickup": "2027-08-15",
-     "count": 144,
+     "count": 146,
      "minDay": 29
     },
     {
      "month": 8,
      "pickup": "2027-09-15",
-     "count": 144,
+     "count": 145,
      "minDay": 25
     },
     {
@@ -2100,14 +2322,31 @@
    ],
    "cars": [
     {
+     "id": 65156,
+     "name": "Nissan Note",
+     "year": 2014,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 9,
+     "priceTotal": 63,
+     "deposit": 500,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": true,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/156/client_card/Nissan-Note-2015-silver-R.webp?1721052149",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
      "id": 160103,
      "name": "Toyota Yaris",
      "year": 2021,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 17.85,
-     "priceTotal": 124.95,
-     "deposit": 500,
+     "pricePerDay": 13.3,
+     "priceTotal": 93.1,
+     "deposit": 300,
      "creditCard": false,
      "cashDeposit": true,
      "freeCancel": true,
@@ -2122,8 +2361,8 @@
      "year": 2020,
      "seats": 4,
      "transmission": "automatic",
-     "pricePerDay": 18.89,
-     "priceTotal": 132.23,
+     "pricePerDay": 17.55,
+     "priceTotal": 122.85,
      "deposit": 0,
      "creditCard": false,
      "cashDeposit": false,
@@ -2151,7 +2390,7 @@
      "insurance": "tpl"
     },
     {
-     "id": 46057,
+     "id": 46058,
      "name": "Suzuki Alto",
      "year": 2018,
      "seats": 4,
@@ -2163,7 +2402,7 @@
      "cashDeposit": true,
      "freeCancel": false,
      "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/046/057/client_card/Suzuki-Alto-2018-red-R.webp?1687180583",
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/046/058/client_card/Suzuki-Alto-2012-white-r.webp?1687245943",
      "placeId": 41459,
      "insurance": "tpl"
     },
@@ -2236,57 +2475,6 @@
      "insurance": "scdw"
     },
     {
-     "id": 181741,
-     "name": "Nissan Micra",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 23.4,
-     "priceTotal": 163.8,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/181/741/client_card/Nissan-Micra-2017-white-R.webp?1780386031",
-     "placeId": 41460,
-     "insurance": "tpl"
-    },
-    {
-     "id": 181743,
-     "name": "Suzuki Swift",
-     "year": 2017,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 23.4,
-     "priceTotal": 163.8,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/181/743/client_card/Suzuki-Swift-2017-silver-R.webp?1780395833",
-     "placeId": 41460,
-     "insurance": "tpl"
-    },
-    {
-     "id": 181759,
-     "name": "Toyota Vitz",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 23.4,
-     "priceTotal": 163.8,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/181/759/client_card/Toyota-Vitz-2017-silver-R_(1).webp?1780386111",
-     "placeId": 41460,
-     "insurance": "tpl"
-    },
-    {
      "id": 60585,
      "name": "Nissan March",
      "year": 2019,
@@ -2321,6 +2509,23 @@
      "insurance": "scdw"
     },
     {
+     "id": 65091,
+     "name": "Nissan March",
+     "year": 2019,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 24,
+     "priceTotal": 168,
+     "deposit": 0,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": true,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/091/client_card/Nissan-March-2015-black.webp?1720795046",
+     "placeId": 41459,
+     "insurance": "full_cdw"
+    },
+    {
      "id": 75454,
      "name": "Toyota Passo",
      "year": 2022,
@@ -2336,40 +2541,6 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/075/454/client_card/Toyota-Passo-2018-silver-R.webp?1733905057",
      "placeId": 41460,
      "insurance": "scdw"
-    },
-    {
-     "id": 20886,
-     "name": "Honda Fit",
-     "year": 2018,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 24.18,
-     "priceTotal": 169.26,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/020/886/client_card/Honda-Fit-2018-black-R.webp?1732901315",
-     "placeId": 41460,
-     "insurance": "tpl"
-    },
-    {
-     "id": 181745,
-     "name": "Nissan Note",
-     "year": 2020,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 24.18,
-     "priceTotal": 169.26,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/181/745/client_card/Nissan-Note-2017-silver-R.webp?1780386747",
-     "placeId": 41460,
-     "insurance": "tpl"
     },
     {
      "id": 22470,
@@ -2506,47 +2677,178 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/089/client_card/Toyota-Passo-2015-silver-R.webp?1720790202",
      "placeId": 41459,
      "insurance": "full_cdw"
+    },
+    {
+     "id": 65099,
+     "name": "Suzuki Alto",
+     "year": 2020,
+     "seats": 4,
+     "transmission": "automatic",
+     "pricePerDay": 25,
+     "priceTotal": 175,
+     "deposit": 200,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": false,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/099/client_card/Suzuki-Alto-2012-white-r_%281%29.webp?1722854373",
+     "placeId": 41460,
+     "insurance": "scdw"
+    },
+    {
+     "id": 173855,
+     "name": "Mitsubishi Mirage",
+     "year": 2019,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 25,
+     "priceTotal": 175,
+     "deposit": 0,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/173/855/client_card/Mitsubishi-Mirage-2020-white-R.webp?1778054716",
+     "placeId": 41460,
+     "insurance": "scdw"
+    },
+    {
+     "id": 65088,
+     "name": "Nissan Note",
+     "year": 2014,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 25.23,
+     "priceTotal": 176.61,
+     "deposit": 0,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": true,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/065/088/client_card/Nissan-Note-2015-silver-r.webp?1761056194",
+     "placeId": 41459,
+     "insurance": "full_cdw"
     }
-   ]
+   ],
+   "stats": {
+    "priceGrid": {
+     "15": 2,
+     "20": 4,
+     "25": 23,
+     "30": 58,
+     "35": 90,
+     "40": 113,
+     "50": 199,
+     "60": 271,
+     "80": 316,
+     "100": 341,
+     "150": 364
+    },
+    "quartiles": {
+     "p25": 36,
+     "median": 50,
+     "p75": 64
+    },
+    "depositGrid": {
+     "0": 115,
+     "200": 143,
+     "300": 191,
+     "400": 198,
+     "500": 256,
+     "600": 276,
+     "800": 306,
+     "1000": 354,
+     "1500": 359,
+     "2000": 378
+    },
+    "yearGrid": {
+     "2015": 370,
+     "2018": 303,
+     "2020": 204,
+     "2022": 100,
+     "2023": 50,
+     "2024": 21,
+     "2025": 11
+    },
+    "insurance": {
+     "cdw": 320,
+     "superCdw": 263,
+     "full": 103
+    },
+    "unlimitedMileage": 381,
+    "manual": {
+     "count": 26,
+     "median": 39
+    },
+    "automatic": {
+     "count": 355,
+     "median": 51
+    },
+    "compact": {
+     "count": 183,
+     "median": 36
+    },
+    "august": {
+     "count": 146,
+     "priceGrid": {
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 1,
+      "35": 5,
+      "40": 11,
+      "50": 34,
+      "60": 67,
+      "80": 115,
+      "100": 124,
+      "150": 136
+     },
+     "quartiles": {
+      "p25": 54,
+      "median": 63,
+      "p75": 78
+     }
+    }
+   }
   },
   "ayia-napa": {
    "id": 351291,
    "name": "Ayia Napa",
-   "count": 358,
+   "count": 350,
    "minDay": 19.15,
    "counts": {
     "noDeposit": {
-     "count": 113,
+     "count": 117,
      "from": 29.43
     },
     "noCreditCard": {
-     "count": 358,
+     "count": 350,
      "from": 19.15
     },
     "automatic": {
-     "count": 324,
+     "count": 316,
      "from": 19.15
     },
     "manual": {
      "count": 34,
-     "from": 22.43
+     "from": 22.28
     },
     "freeCancel": {
-     "count": 251,
+     "count": 245,
      "from": 19.15
     },
     "cityDelivery": {
-     "count": 338,
+     "count": 330,
      "from": 19.15
     }
    },
    "classes": {
     "compact": {
-     "count": 203,
+     "count": 193,
      "from": 19.15
     },
     "family": {
-     "count": 64,
+     "count": 65,
      "from": 32.15
     },
     "suv": {
@@ -2554,11 +2856,11 @@
      "from": 38
     },
     "premium": {
-     "count": 27,
-     "from": 53.43
+     "count": 28,
+     "from": 53.25
     },
     "minivan": {
-     "count": 39,
+     "count": 40,
      "from": 42.25
     },
     "cabriolet": {
@@ -2570,55 +2872,55 @@
     {
      "month": 0,
      "pickup": "2027-01-15",
-     "count": 358,
+     "count": 348,
      "minDay": 19.15
     },
     {
      "month": 1,
      "pickup": "2027-02-15",
-     "count": 364,
+     "count": 355,
      "minDay": 19.15
     },
     {
      "month": 2,
      "pickup": "2027-03-15",
-     "count": 364,
+     "count": 357,
      "minDay": 19.15
     },
     {
      "month": 3,
      "pickup": "2027-04-15",
-     "count": 369,
+     "count": 363,
      "minDay": 20.35
     },
     {
      "month": 4,
      "pickup": "2027-05-15",
-     "count": 194,
+     "count": 369,
      "minDay": 19.15
     },
     {
      "month": 5,
      "pickup": "2027-06-15",
-     "count": 195,
+     "count": 196,
      "minDay": 20.15
     },
     {
      "month": 6,
      "pickup": "2027-07-15",
-     "count": 188,
+     "count": 189,
      "minDay": 27.15
     },
     {
      "month": 7,
      "pickup": "2027-08-15",
-     "count": 176,
+     "count": 177,
      "minDay": 27.15
     },
     {
      "month": 8,
      "pickup": "2027-09-15",
-     "count": 189,
+     "count": 190,
      "minDay": 27.15
     },
     {
@@ -2681,8 +2983,8 @@
      "year": 2017,
      "seats": 5,
      "transmission": "manual",
-     "pricePerDay": 22.43,
-     "priceTotal": 157,
+     "pricePerDay": 22.28,
+     "priceTotal": 155.95,
      "deposit": 450,
      "creditCard": false,
      "cashDeposit": false,
@@ -2740,23 +3042,6 @@
      "freeCancel": true,
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/016/435/client_card/pbm905.webp?1784730838",
-     "placeId": 41459,
-     "insurance": "scdw"
-    },
-    {
-     "id": 68534,
-     "name": "Toyota Aygo",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 23.43,
-     "priceTotal": 164,
-     "deposit": 450,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/068/534/client_card/Toyota-Aygo-2019-white-R_(1).webp?1769072526",
      "placeId": 41459,
      "insurance": "scdw"
     },
@@ -2846,6 +3131,23 @@
      "insurance": "scdw"
     },
     {
+     "id": 60422,
+     "name": "Toyota Aygo",
+     "year": 2019,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 24.43,
+     "priceTotal": 171,
+     "deposit": 450,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/004/897/client_card/photo_2024-04-23_09-44-24.webp?1753790215",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
      "id": 78685,
      "name": "Hyundai i10",
      "year": 2019,
@@ -2929,23 +3231,6 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/058/522/client_card/Nissan-Note-2019-silver-R.webp?1710504404",
      "placeId": 41460,
      "insurance": "full_cdw"
-    },
-    {
-     "id": 96173,
-     "name": "Nissan Dayz",
-     "year": 2014,
-     "seats": 4,
-     "transmission": "automatic",
-     "pricePerDay": 25,
-     "priceTotal": 175,
-     "deposit": 250,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/096/173/client_card/Nissan-Dayz-2014-white-R.webp?1753779555",
-     "placeId": 41459,
-     "insurance": "cdw"
     },
     {
      "id": 10548,
@@ -3048,47 +3333,144 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/058/504/client_card/Nissan-Note-2019-silver-R.webp?1710505514",
      "placeId": 41459,
      "insurance": "full_cdw"
+    },
+    {
+     "id": 63004,
+     "name": "Kia Rio",
+     "year": 2022,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 27.86,
+     "priceTotal": 195,
+     "deposit": 600,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/063/004/client_card/Kia-Rio-2022-white-R.webp?1718180393",
+     "placeId": 41459,
+     "insurance": "full_cdw"
     }
-   ]
+   ],
+   "stats": {
+    "priceGrid": {
+     "15": 0,
+     "20": 1,
+     "25": 17,
+     "30": 39,
+     "35": 86,
+     "40": 137,
+     "50": 210,
+     "60": 261,
+     "80": 301,
+     "100": 329,
+     "150": 340
+    },
+    "quartiles": {
+     "p25": 36,
+     "median": 46,
+     "p75": 62
+    },
+    "depositGrid": {
+     "0": 117,
+     "200": 136,
+     "300": 167,
+     "400": 167,
+     "500": 215,
+     "600": 252,
+     "800": 286,
+     "1000": 333,
+     "1500": 339,
+     "2000": 348
+    },
+    "yearGrid": {
+     "2015": 343,
+     "2018": 298,
+     "2020": 186,
+     "2022": 95,
+     "2023": 43,
+     "2024": 17,
+     "2025": 7
+    },
+    "insurance": {
+     "cdw": 323,
+     "superCdw": 240,
+     "full": 158
+    },
+    "unlimitedMileage": 350,
+    "manual": {
+     "count": 34,
+     "median": 35
+    },
+    "automatic": {
+     "count": 316,
+     "median": 47
+    },
+    "compact": {
+     "count": 193,
+     "median": 36
+    },
+    "august": {
+     "count": 177,
+     "priceGrid": {
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 3,
+      "35": 5,
+      "40": 26,
+      "50": 55,
+      "60": 80,
+      "80": 130,
+      "100": 147,
+      "150": 167
+     },
+     "quartiles": {
+      "p25": 43,
+      "median": 64,
+      "p75": 83
+     }
+    }
+   }
   },
   "protaras": {
    "id": 548914,
    "name": "Protaras",
-   "count": 272,
+   "count": 263,
    "minDay": 22,
    "counts": {
     "noDeposit": {
-     "count": 102,
+     "count": 105,
      "from": 30.76
     },
     "noCreditCard": {
-     "count": 272,
+     "count": 263,
      "from": 22
     },
     "automatic": {
-     "count": 246,
+     "count": 237,
      "from": 22
     },
     "manual": {
      "count": 26,
-     "from": 31
+     "from": 30.85
     },
     "freeCancel": {
-     "count": 167,
+     "count": 160,
      "from": 22
     },
     "cityDelivery": {
-     "count": 272,
+     "count": 263,
      "from": 22
     }
    },
    "classes": {
     "compact": {
-     "count": 153,
+     "count": 142,
      "from": 22
     },
     "family": {
-     "count": 52,
+     "count": 53,
      "from": 35
     },
     "suv": {
@@ -3096,11 +3478,11 @@
      "from": 39.43
     },
     "premium": {
-     "count": 24,
-     "from": 62
+     "count": 25,
+     "from": 61.82
     },
     "minivan": {
-     "count": 31,
+     "count": 32,
      "from": 45.1
     },
     "cabriolet": {
@@ -3112,31 +3494,31 @@
     {
      "month": 0,
      "pickup": "2027-01-15",
-     "count": 272,
+     "count": 262,
      "minDay": 22
     },
     {
      "month": 1,
      "pickup": "2027-02-15",
-     "count": 277,
+     "count": 267,
      "minDay": 22
     },
     {
      "month": 2,
      "pickup": "2027-03-15",
-     "count": 277,
+     "count": 269,
      "minDay": 22
     },
     {
      "month": 3,
      "pickup": "2027-04-15",
-     "count": 282,
+     "count": 275,
      "minDay": 23.2
     },
     {
      "month": 4,
      "pickup": "2027-05-15",
-     "count": 140,
+     "count": 281,
      "minDay": 22
     },
     {
@@ -3216,23 +3598,6 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/106/847/client_card/Nissan-March-2017-red-R_%281%29.webp?1757329539",
      "placeId": 41459,
      "insurance": "scdw"
-    },
-    {
-     "id": 96173,
-     "name": "Nissan Dayz",
-     "year": 2014,
-     "seats": 4,
-     "transmission": "automatic",
-     "pricePerDay": 25,
-     "priceTotal": 175,
-     "deposit": 250,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/096/173/client_card/Nissan-Dayz-2014-white-R.webp?1753779555",
-     "placeId": 41459,
-     "insurance": "cdw"
     },
     {
      "id": 58501,
@@ -3337,40 +3702,6 @@
      "insurance": "scdw"
     },
     {
-     "id": 96160,
-     "name": "Suzuki Alto",
-     "year": 2019,
-     "seats": 4,
-     "transmission": "automatic",
-     "pricePerDay": 28,
-     "priceTotal": 196,
-     "deposit": 250,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/096/160/client_card/Suzuki-Alto-2012-white-r_%281%29.webp?1753708753",
-     "placeId": 41459,
-     "insurance": "cdw"
-    },
-    {
-     "id": 96161,
-     "name": "Mazda Demio",
-     "year": 2016,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 28,
-     "priceTotal": 196,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/096/161/client_card/Mazda-Demio-2018-silver-R.webp?1753708951",
-     "placeId": 41459,
-     "insurance": "cdw"
-    },
-    {
      "id": 25128,
      "name": "Nissan Note",
      "year": 2019,
@@ -3439,57 +3770,6 @@
      "insurance": "scdw"
     },
     {
-     "id": 96158,
-     "name": "Nissan March",
-     "year": 2021,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 30,
-     "priceTotal": 210,
-     "deposit": 250,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/096/158/client_card/Nissan-March-2017-white-R.webp?1753707847",
-     "placeId": 41459,
-     "insurance": "cdw"
-    },
-    {
-     "id": 145175,
-     "name": "Toyota Vitz",
-     "year": 2018,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 30,
-     "priceTotal": 210,
-     "deposit": 300,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/145/175/client_card/Toyota-Vitz-2020-silver-R_%282%29.webp?1770283313",
-     "placeId": 41459,
-     "insurance": "cdw"
-    },
-    {
-     "id": 154253,
-     "name": "Nissan Note",
-     "year": 2020,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 30,
-     "priceTotal": 210,
-     "deposit": 350,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": true,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/154/253/client_card/Nissan-Note-2017-silver-R.webp?1771307582",
-     "placeId": 41459,
-     "insurance": "cdw"
-    },
-    {
      "id": 58492,
      "name": "Kia Rio",
      "year": 2018,
@@ -3520,6 +3800,23 @@
      "freeCancel": false,
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/083/474/client_card/Kia-Rio-2021-gray-R_(1).webp?1763720792",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 49261,
+     "name": "Kia Picanto",
+     "year": 2017,
+     "seats": 5,
+     "transmission": "manual",
+     "pricePerDay": 30.85,
+     "priceTotal": 215.95,
+     "deposit": 450,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/049/261/client_card/Kia-Picanto-2019-gray-R.webp?1692790479",
      "placeId": 41459,
      "insurance": "scdw"
     },
@@ -3558,23 +3855,6 @@
      "insurance": "scdw"
     },
     {
-     "id": 49261,
-     "name": "Kia Picanto",
-     "year": 2017,
-     "seats": 5,
-     "transmission": "manual",
-     "pricePerDay": 31,
-     "priceTotal": 217,
-     "deposit": 450,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/049/261/client_card/Kia-Picanto-2019-gray-R.webp?1692790479",
-     "placeId": 41459,
-     "insurance": "scdw"
-    },
-    {
      "id": 60376,
      "name": "Toyota Aygo",
      "year": 2017,
@@ -3590,47 +3870,231 @@
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/060/376/client_card/Toyota-Aygo-2017-blue-R.webp?1713865316",
      "placeId": 41459,
      "insurance": "scdw"
+    },
+    {
+     "id": 60538,
+     "name": "Mazda 2",
+     "year": 2021,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 31,
+     "priceTotal": 217,
+     "deposit": 700,
+     "creditCard": false,
+     "cashDeposit": true,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/060/538/client_card/Mazda-2-2020-silver-R.webp?1713948515",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 199627,
+     "name": "Kia Picanto",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "manual",
+     "pricePerDay": 31,
+     "priceTotal": 217,
+     "deposit": 450,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/199/627/client_card/Kia-Picanto-2020-blue-R.webp?1787306072",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 160865,
+     "name": "Nissan March",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 31.6,
+     "priceTotal": 221.2,
+     "deposit": 800,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/553/client_card/22.webp?1774612956",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 62497,
+     "name": "Suzuki Ignis",
+     "year": 2022,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 31.66,
+     "priceTotal": 221.6,
+     "deposit": 0,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": false,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/005/035/client_card/IGN1.webp?1754040198",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 49283,
+     "name": "Volkswagen Up",
+     "year": 2017,
+     "seats": 5,
+     "transmission": "manual",
+     "pricePerDay": 32,
+     "priceTotal": 224,
+     "deposit": 450,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/016/435/client_card/pbm905.webp?1784730838",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 160883,
+     "name": "Mazda 2",
+     "year": 2023,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 32.39,
+     "priceTotal": 226.73,
+     "deposit": 800,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/453/client_card/IMG_8368.webp?1774337306",
+     "placeId": 41459,
+     "insurance": "scdw"
     }
-   ]
+   ],
+   "stats": {
+    "priceGrid": {
+     "15": 0,
+     "20": 0,
+     "25": 2,
+     "30": 12,
+     "35": 46,
+     "40": 93,
+     "50": 147,
+     "60": 192,
+     "80": 233,
+     "100": 248,
+     "150": 257
+    },
+    "quartiles": {
+     "p25": 37,
+     "median": 46,
+     "p75": 62
+    },
+    "depositGrid": {
+     "0": 105,
+     "200": 116,
+     "300": 129,
+     "400": 129,
+     "500": 168,
+     "600": 191,
+     "800": 214,
+     "1000": 252,
+     "1500": 253,
+     "2000": 262
+    },
+    "yearGrid": {
+     "2015": 259,
+     "2018": 231,
+     "2020": 159,
+     "2022": 80,
+     "2023": 37,
+     "2024": 21,
+     "2025": 6
+    },
+    "insurance": {
+     "cdw": 238,
+     "superCdw": 209,
+     "full": 112
+    },
+    "unlimitedMileage": 263,
+    "manual": {
+     "count": 26,
+     "median": 42
+    },
+    "automatic": {
+     "count": 237,
+     "median": 48
+    },
+    "compact": {
+     "count": 142,
+     "median": 38
+    },
+    "august": {
+     "pickup": "2027-08-15",
+     "dropoff": "2027-08-22",
+     "count": 122,
+     "priceGrid": {
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 1,
+      "35": 5,
+      "40": 18,
+      "50": 44,
+      "60": 55,
+      "80": 95,
+      "100": 103,
+      "150": 114
+     },
+     "quartiles": {
+      "p25": 42,
+      "median": 64,
+      "p75": 76
+     }
+    }
+   }
   },
   "nicosia": {
    "id": 71771,
    "name": "Nicosia",
-   "count": 203,
+   "count": 195,
    "minDay": 23.43,
    "counts": {
     "noDeposit": {
-     "count": 18,
+     "count": 22,
      "from": 32.29
     },
     "noCreditCard": {
-     "count": 203,
+     "count": 195,
      "from": 23.43
     },
     "automatic": {
-     "count": 178,
+     "count": 170,
      "from": 23.43
     },
     "manual": {
      "count": 25,
-     "from": 25.29
+     "from": 25.14
     },
     "freeCancel": {
-     "count": 175,
+     "count": 169,
      "from": 23.43
     },
     "cityDelivery": {
-     "count": 183,
+     "count": 175,
      "from": 23.43
     }
    },
    "classes": {
     "compact": {
-     "count": 103,
+     "count": 93,
      "from": 23.43
     },
     "family": {
-     "count": 35,
+     "count": 36,
      "from": 36.43
     },
     "suv": {
@@ -3638,11 +4102,11 @@
      "from": 42.29
     },
     "premium": {
-     "count": 26,
-     "from": 56.29
+     "count": 27,
+     "from": 56.11
     },
     "minivan": {
-     "count": 27,
+     "count": 28,
      "from": 46.53
     },
     "cabriolet": {
@@ -3654,55 +4118,55 @@
     {
      "month": 0,
      "pickup": "2027-01-15",
-     "count": 203,
+     "count": 193,
      "minDay": 23.43
     },
     {
      "month": 1,
      "pickup": "2027-02-15",
-     "count": 209,
+     "count": 200,
      "minDay": 23.43
     },
     {
      "month": 2,
      "pickup": "2027-03-15",
-     "count": 210,
+     "count": 203,
      "minDay": 23.43
     },
     {
      "month": 3,
      "pickup": "2027-04-15",
-     "count": 210,
+     "count": 204,
      "minDay": 24.63
     },
     {
      "month": 4,
      "pickup": "2027-05-15",
-     "count": 90,
+     "count": 210,
      "minDay": 23.43
     },
     {
      "month": 5,
      "pickup": "2027-06-15",
-     "count": 91,
+     "count": 92,
      "minDay": 24.43
     },
     {
      "month": 6,
      "pickup": "2027-07-15",
-     "count": 90,
+     "count": 91,
      "minDay": 31.43
     },
     {
      "month": 7,
      "pickup": "2027-08-15",
-     "count": 91,
+     "count": 92,
      "minDay": 31.43
     },
     {
      "month": 8,
      "pickup": "2027-09-15",
-     "count": 91,
+     "count": 92,
      "minDay": 31.43
     },
     {
@@ -3782,8 +4246,8 @@
      "year": 2017,
      "seats": 5,
      "transmission": "manual",
-     "pricePerDay": 25.29,
-     "priceTotal": 177,
+     "pricePerDay": 25.14,
+     "priceTotal": 175.95,
      "deposit": 450,
      "creditCard": false,
      "cashDeposit": false,
@@ -3845,23 +4309,6 @@
      "insurance": "scdw"
     },
     {
-     "id": 68534,
-     "name": "Toyota Aygo",
-     "year": 2019,
-     "seats": 5,
-     "transmission": "automatic",
-     "pricePerDay": 26.29,
-     "priceTotal": 184,
-     "deposit": 450,
-     "creditCard": false,
-     "cashDeposit": false,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/068/534/client_card/Toyota-Aygo-2019-white-R_(1).webp?1769072526",
-     "placeId": 41459,
-     "insurance": "scdw"
-    },
-    {
      "id": 49263,
      "name": "Fiat Panda",
      "year": 2017,
@@ -3892,6 +4339,23 @@
      "freeCancel": true,
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/050/382/client_card/Kia-Picanto-2022-red-R.webp?1695799035",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 60422,
+     "name": "Toyota Aygo",
+     "year": 2019,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 27.29,
+     "priceTotal": 191,
+     "deposit": 450,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/004/897/client_card/photo_2024-04-23_09-44-24.webp?1753790215",
      "placeId": 41459,
      "insurance": "scdw"
     },
@@ -4015,23 +4479,6 @@
      "insurance": "scdw"
     },
     {
-     "id": 96173,
-     "name": "Nissan Dayz",
-     "year": 2014,
-     "seats": 4,
-     "transmission": "automatic",
-     "pricePerDay": 30.72,
-     "priceTotal": 215,
-     "deposit": 250,
-     "creditCard": false,
-     "cashDeposit": true,
-     "freeCancel": true,
-     "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/096/173/client_card/Nissan-Dayz-2014-white-R.webp?1753779555",
-     "placeId": 41459,
-     "insurance": "cdw"
-    },
-    {
      "id": 42532,
      "name": "Suzuki Swift",
      "year": 2020,
@@ -4045,6 +4492,23 @@
      "freeCancel": true,
      "cityDelivery": false,
      "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/042/532/client_card/Suzuki-Swift-2019-blue-R.webp?1682342303",
+     "placeId": 41459,
+     "insurance": "scdw"
+    },
+    {
+     "id": 160865,
+     "name": "Nissan March",
+     "year": 2020,
+     "seats": 5,
+     "transmission": "automatic",
+     "pricePerDay": 31.6,
+     "priceTotal": 221.2,
+     "deposit": 800,
+     "creditCard": false,
+     "cashDeposit": false,
+     "freeCancel": true,
+     "cityDelivery": false,
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/553/client_card/22.webp?1774612956",
      "placeId": 41459,
      "insurance": "scdw"
     },
@@ -4117,23 +4581,103 @@
      "insurance": "scdw"
     },
     {
-     "id": 27537,
-     "name": "Mazda Demio",
-     "year": 2018,
+     "id": 160883,
+     "name": "Mazda 2",
+     "year": 2023,
      "seats": 5,
      "transmission": "automatic",
-     "pricePerDay": 32.43,
-     "priceTotal": 227,
-     "deposit": 700,
+     "pricePerDay": 32.39,
+     "priceTotal": 226.73,
+     "deposit": 800,
      "creditCard": false,
-     "cashDeposit": true,
+     "cashDeposit": false,
      "freeCancel": true,
      "cityDelivery": false,
-     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/cars/image_titles/000/027/537/client_card/Mazda-Demio-2018-silver-R_(1).webp?1653408352",
+     "photo": "https://s3-eu-west-1.amazonaws.com/localrent.images/enhanced_photos/covers/000/011/453/client_card/IMG_8368.webp?1774337306",
      "placeId": 41459,
      "insurance": "scdw"
     }
-   ]
+   ],
+   "stats": {
+    "priceGrid": {
+     "15": 0,
+     "20": 0,
+     "25": 3,
+     "30": 15,
+     "35": 30,
+     "40": 59,
+     "50": 104,
+     "60": 139,
+     "80": 163,
+     "100": 177,
+     "150": 188
+    },
+    "quartiles": {
+     "p25": 38,
+     "median": 50,
+     "p75": 64
+    },
+    "depositGrid": {
+     "0": 22,
+     "200": 41,
+     "300": 66,
+     "400": 66,
+     "500": 109,
+     "600": 127,
+     "800": 151,
+     "1000": 184,
+     "1500": 184,
+     "2000": 193
+    },
+    "yearGrid": {
+     "2015": 192,
+     "2018": 148,
+     "2020": 86,
+     "2022": 33,
+     "2023": 19,
+     "2024": 7,
+     "2025": 3
+    },
+    "insurance": {
+     "cdw": 174,
+     "superCdw": 179,
+     "full": 30
+    },
+    "unlimitedMileage": 195,
+    "manual": {
+     "count": 25,
+     "median": 38
+    },
+    "automatic": {
+     "count": 170,
+     "median": 52
+    },
+    "compact": {
+     "count": 93,
+     "median": 38
+    },
+    "august": {
+     "count": 92,
+     "priceGrid": {
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 0,
+      "35": 3,
+      "40": 6,
+      "50": 16,
+      "60": 29,
+      "80": 63,
+      "100": 74,
+      "150": 84
+     },
+     "quartiles": {
+      "p25": 57,
+      "median": 70,
+      "p75": 84
+     }
+    }
+   }
   }
  }
 }

@@ -24,7 +24,19 @@ interface CityData {
   classes: Record<string, CountFrom | null>;
   months: { month: number; pickup: string; count: number | null; minDay: number | null }[];
   cars: Car[];
-  airport?: { placeId: number; name: string; count: number; minDay: number; cars: Car[]; counts?: Record<string, CountFrom | null> };
+  airport?: { placeId: number; name: string; count: number; minDay: number; cars: Car[]; counts?: Record<string, CountFrom | null>; priceGrid?: Grid; quartiles?: Quart; depositGrid?: Grid };
+  stats?: Stats;
+}
+/** Counts of offers at thresholds: price grid = offers at or under €X a day, deposit grid = deposit at or under €X,
+ *  year grid = cars of year Y or newer. */
+type Grid = Record<string, number | null>;
+interface Quart { p25: number | null; median: number | null; p75: number | null }
+interface Stats {
+  priceGrid: Grid; quartiles: Quart; depositGrid: Grid; yearGrid: Grid;
+  insurance: { cdw: number | null; superCdw: number | null; full: number | null }; unlimitedMileage: number | null;
+  manual: { count: number | null; median: number | null }; automatic: { count: number | null; median: number | null };
+  compact: { count: number | null; median: number | null };
+  august: { count: number | null; priceGrid: Grid; quartiles: Quart };
 }
 const SNAP = raw as unknown as { fetched: string; window: { pickup: string; dropoff: string; days: number }; currency: string; cities: Record<string, CityData> };
 export const FETCHED = SNAP.fetched;
@@ -127,10 +139,67 @@ export function townRows() {
   const share = (n: number | null | undefined, of: number) => (n == null || !of ? null : Math.round((100 * n) / of));
   return CITY_SLUGS.filter((c) => CITIES[c]).map((slug) => {
     const c = CITIES[slug];
-    return { slug, count: c.count, from: c.minDay, noDeposit: share(c.counts.noDeposit?.count, c.count), noCard: share(c.counts.noCreditCard?.count, c.count), automatic: share(c.counts.automatic?.count, c.count), freeCancel: share(c.counts.freeCancel?.count, c.count) };
+    return { slug, count: c.count, from: c.minDay, median: c.stats?.quartiles.median ?? null, depositHalf: c.stats ? halfAtMost(c.stats.depositGrid, c.count) : null, noDeposit: share(c.counts.noDeposit?.count, c.count), noCard: share(c.counts.noCreditCard?.count, c.count), automatic: share(c.counts.automatic?.count, c.count), freeCancel: share(c.counts.freeCancel?.count, c.count) };
   });
 }
 export const TOWN_SLUGS = CITY_SLUGS.filter((c) => CITIES[c]);
+
+/* ---------- typical prices, deposits, car age ---------- */
+const keys = (g: Grid) => Object.keys(g).map(Number).sort((a, b) => a - b);
+const addGrids = (gs: Grid[]) => { const o: Grid = {}; for (const g of gs) for (const [k, v] of Object.entries(g)) o[k] = (o[k] ?? 0) + (v ?? 0); return o; };
+/** A quantile from a price grid when the exact one is not known (several towns together): linear between the two
+ *  grid prices around it, starting from the cheapest price. Whole euros. */
+function gridQuantile(g: Grid, n: number, q: number, from: number) {
+  let px = from, pc = 0;
+  for (const x of keys(g)) {
+    const c = g[x] ?? 0;
+    if (c >= q * n) return Math.round(c === pc ? x : px + ((q * n - pc) / (c - pc)) * (x - px));
+    if (x > px) { px = x; pc = c; }
+  }
+  return null;
+}
+/** Smallest deposit threshold that half of the offers stay within. */
+const halfAtMost = (g: Grid, n: number) => keys(g).find((x) => (g[x] ?? 0) >= n / 2) ?? null;
+/** Newest model year that half of the cars reach. */
+const halfFrom = (g: Grid, n: number) => [...keys(g)].reverse().find((y) => (g[y] ?? 0) >= n / 2) ?? null;
+const share = (n: number | null | undefined, of: number | null | undefined) => (n == null || !of ? null : Math.round((100 * n) / of));
+export interface Deep {
+  n: number; from: number; p25: number | null; median: number | null; p75: number | null; under30: number | null;
+  noDeposit: number | null; depositHalf: number | null; lowDeposit: number | null;
+  yearHalf: number | null; newCars: number | null; full: number | null; unlimited: number | null;
+  automatic: number | null; manual: number | null; august: number | null; augustRatio: number | null;
+  /** airport page: the town's typical price; town page with an airport: the airport's */
+  other: number | null;
+}
+/** Typical prices and conditions for a page: exact quantiles for one town or airport, grid-interpolated for several towns. */
+export function deepFor(p: RentPage): Deep | null {
+  if (p.kind === "airport" && p.city) {
+    const c = CITIES[p.city], a = c.airport!;
+    if (!a.priceGrid || !a.quartiles) return null;
+    return { n: a.count, from: a.minDay, ...a.quartiles, under30: share(a.priceGrid["30"], a.count), noDeposit: share(a.counts?.noDeposit?.count, a.count),
+      depositHalf: a.depositGrid ? halfAtMost(a.depositGrid, a.count) : null, lowDeposit: share(a.depositGrid?.["300"], a.count),
+      yearHalf: null, newCars: null, full: null, unlimited: null, automatic: null, manual: null, august: null, augustRatio: null, other: c.stats?.quartiles.median ?? null };
+  }
+  const towns = (p.city ? [CITIES[p.city]] : Object.values(CITIES)).filter((t) => t.stats);
+  if (!towns.length) return null;
+  const S = (f: (s: Stats) => number | null | undefined) => towns.reduce((a, t) => a + (f(t.stats!) ?? 0), 0);
+  const n = towns.reduce((a, t) => a + t.count, 0);
+  const from = Math.min(...towns.map((t) => t.minDay));
+  const one = towns.length === 1 ? towns[0].stats! : null;
+  const pg = addGrids(towns.map((t) => t.stats!.priceGrid)), dg = addGrids(towns.map((t) => t.stats!.depositGrid)), yg = addGrids(towns.map((t) => t.stats!.yearGrid));
+  const q = one ? one.quartiles : { p25: gridQuantile(pg, n, 0.25, from), median: gridQuantile(pg, n, 0.5, from), p75: gridQuantile(pg, n, 0.75, from) };
+  const augN = S((s) => s.august.count);
+  const augMin = Math.min(...towns.map((t) => t.months.find((m) => m.month === 7)?.minDay ?? Infinity));
+  const august = one ? one.august.quartiles.median : gridQuantile(addGrids(towns.map((t) => t.stats!.august.priceGrid)), augN, 0.5, augMin);
+  const med = (k: "manual" | "automatic") => one ? one[k].median : null;
+  return {
+    n, from, ...q, under30: share(pg["30"], n), noDeposit: share(towns.reduce((a, t) => a + (t.counts.noDeposit?.count ?? 0), 0), n),
+    depositHalf: halfAtMost(dg, n), lowDeposit: share(dg["300"], n), yearHalf: halfFrom(yg, n), newCars: share(yg["2023"], n),
+    full: share(S((s) => s.insurance.full), n), unlimited: share(S((s) => s.unlimitedMileage), n),
+    automatic: med("automatic"), manual: med("manual"), august, augustRatio: august && q.median ? Math.round((10 * august) / q.median) / 10 : null,
+    other: p.city ? CITIES[p.city].airport?.quartiles?.median ?? null : null,
+  };
+}
 
 /* ---------- weather ↔ rental links ---------- */
 /** The rental town nearest to a weather place (by map distance), for "Car rental near X" links. */

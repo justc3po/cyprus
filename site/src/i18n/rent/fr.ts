@@ -5,7 +5,7 @@
 // so `at()` picks the form: "à Larnaca", "à Chypre", "à l'aéroport de Larnaca". Place names are never declined;
 // `de()` only elides before a vowel ("près d'Ayia Napa").
 // Typography: a narrow no-break space (U+202F) before : ; ? ! % € and inside « », as in ../fr.ts.
-import type { RentDict, St, S, QA, Mt } from "./en";
+import type { RentDict, St, S, QA, Mt, Dp } from "./en";
 
 const MN = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
 const LC = MN.map((x) => x.toLowerCase());
@@ -72,8 +72,24 @@ export const rentFr = {
     compareH: "Les villes de Chypre comparées",
     compareNote: "Chaque ville fait l'objet d'une recherche distincte. Les loueurs livrent dans toute l'île, si bien qu'une même voiture peut apparaître dans plusieurs villes.",
     compareSort: { cars: "Trié par nombre de voitures.", noDeposit: "Trié par part de voitures sans caution.", noCard: "Trié par part de voitures sans carte de crédit.", automatic: "Trié par part de voitures automatiques." } as Record<string, S>,
-    compareCols: ["Ville", "Voitures", "Dès, € par jour", "Sans caution", "Sans carte de crédit", "Automatique", "Annulation gratuite"],
-    compareCap: (date: S) => `Location de voiture à Chypre par ville : voitures dans la recherche, prix minimum par jour et part des voitures pour chaque condition. Recherche Localrent du ${date}.`,
+    compareCols: ["Ville", "Voitures", "Dès, € par jour", "Typique, € par jour", "Caution, la moitié des voitures", "Sans caution", "Sans carte de crédit", "Automatique", "Annulation gratuite"],
+    compareCap: (date: S) => `Location de voiture à Chypre par ville : voitures dans la recherche, prix minimum et prix typique (médian) par jour, montant de caution que la moitié des voitures ne dépassent pas, et part des voitures pour chaque condition. Recherche Localrent du ${date}.`,
+    deepH: (place: S) => `Combien coûte vraiment une voiture de location ${at(place)}`,
+    /** One paragraph an answer engine can quote. Leave out every clause whose value is null. */
+    deep: (o: Dp) => [
+      `La voiture la moins chère ${at(o.place)} coûte ${o.from} par jour, mais l'offre typique (médiane) coûte ${o.median} par jour${o.p25 && o.p75 ? `, et la moitié des offres coûtent entre ${o.p25} et ${o.p75}` : ""}.`,
+      o.under30 && `${o.under30} des offres coûtent ${o.thirty} par jour ou moins.`,
+      o.depositHalf && `La moitié des voitures demandent une caution de ${o.depositHalf} ou moins${o.noDeposit ? ` ; ${o.noDeposit} n'en demandent aucune` : ""}.`,
+      o.yearHalf && `La moitié des voitures sont des modèles ${o.yearHalf} ou plus récents.`,
+      o.automatic && o.manual && `Le prix typique d'une automatique est de ${o.automatic} par jour, celui d'une manuelle de ${o.manual}.`,
+      o.august && `Pour une semaine à la mi-août, le prix typique est de ${o.august} par jour${o.ratio ? ` (×${o.ratio})` : ""}.`,
+      o.full && `${o.full} des offres incluent une assurance tous risques dans le prix.`,
+      o.other && o.otherName && (o.airport ? `En ville, ${at(o.otherName)}, le prix typique est de ${o.other}.` : `${at(o.otherName).replace(/^à/, "À")}, le prix typique est de ${o.other}.`),
+    ].filter(Boolean).join(" "),
+    deepCards: { median: "prix typique par jour", middle: "moitié centrale des offres", deposit: "caution, la moitié des voitures", year: "année, la moitié des voitures", august: "prix typique en août", manual: "manuelle, prix typique" },
+    deepNote: "Typique = médian : la moitié des offres coûtent moins, l'autre moitié plus. Même recherche que ci-dessus.",
+    atMost: (v: S) => `${v} ou moins`,
+    orNewer: (y: S) => `${y} ou plus récente`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -362,6 +378,7 @@ export const rentFr = {
 <li><strong>Villes.</strong> Pour chacune des ${m.n} villes (${m.towns}), nous lançons une recherche sur ${m.days} jours avec prise en charge le ${m.pickup}, environ six semaines après le relevé. Les aéroports de Larnaca (LCA) et de Paphos (PFO) font l'objet de recherches distinctes, avec prise en charge à l'aéroport.</li>
 <li><strong>Décomptes.</strong> Nous comptons toutes les offres renvoyées par la recherche et, avec les filtres de la recherche elle-même, combien n'exigent pas de caution, n'exigent pas de carte de crédit, ont une boîte automatique, offrent l'annulation gratuite ou la livraison en ville, et combien relèvent de chaque catégorie de voiture.</li>
 <li><strong>Voitures les moins chères.</strong> Les fiches de voitures montrent les offres les moins chères de chaque ville, une fiche par modèle.</li>
+<li><strong>Prix typiques, cautions et âge des voitures.</strong> La recherche sait compter les offres sous un prix, sous un montant de caution ou à partir d'une année de modèle. Nous comptons par paliers fixes (15 €, 20 €, 25 € … 150 € par jour ; cautions de 0 à 2 000 € ; années à partir de 2015) et affinons le prix à l'euro près : la médiane et la moitié centrale des offres sont donc exactes pour chaque ville et chaque aéroport. Pour l'ensemble de l'île, elles sont lues sur tous les décomptes des villes réunis, entre les deux paliers les plus proches. Nous procédons de même pour une semaine à partir du 15 août, ainsi que pour les automatiques et les manuelles séparément.</li>
 <li><strong>Prix par mois.</strong> Douze recherches de plus par ville, chacune pour une location de ${m.days} jours commençant le 15 du mois. Un mois affiche un tiret lorsque la recherche a renvoyé moins d'un quart du nombre habituel d'offres de la ville : peu de loueurs ouvrent des dates aussi lointaines, et leur prix le plus bas n'est pas représentatif.</li>
 </ul>
 <h2>Chiffres pour toute l'île</h2>
@@ -374,11 +391,11 @@ export const rentFr = {
 <li><strong>Automatique :</strong> une boîte de vitesses automatique.</li>
 </ul>
 <h2>Ce que nous laissons de côté</h2>
-<p>Nous ne notons pas les loueurs et ne publions aucun avis. Le montant de la caution, le niveau d'assurance et les limites d'âge varient d'une voiture à l'autre : nous n'en faisons donc pas la moyenne, chaque offre indique les siens. Les prix changent chaque jour ; la recherche de chaque page affiche ceux du jour.</p>
+<p>Nous ne notons pas les loueurs et ne publions aucun avis. Nous ne faisons pas la moyenne des cautions : quelques cautions très élevées fausseraient la moyenne, nous indiquons donc le montant que la moitié des voitures ne dépassent pas. Les limites d'âge et la franchise varient d'une voiture à l'autre ; chaque offre indique les siennes. Les prix changent chaque jour ; la recherche de chaque page affiche ceux du jour.</p>
 <h2>Qui finance ce site</h2>
 <p>Localrent verse à ce site une commission sur les réservations effectuées via la recherche de ces pages. Cette commission ne modifie pas les chiffres, qui proviennent directement de la recherche.</p>
 <h2>Données</h2>
-<p>Les chiffres par ville sont aussi disponibles sous forme de tableau : <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, une ligne par ville et par aéroport).</p>`,
+<p>Les chiffres par ville sont aussi disponibles sous forme de tableau : <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, une ligne par ville et par aéroport, avec les prix typiques, les cautions et l'âge des voitures).</p>`,
     faq: (m: Mt) => [
       { q: "Les chiffres de location de voiture sont-ils à jour ?", a: `Ils proviennent d'une recherche Localrent du ${m.date}. Les prix changent chaque jour ; la recherche de chaque page affiche les prix et les voitures du jour.` },
       { q: "Pourquoi le chiffre pour Chypre est-il inférieur à la somme des villes ?", a: `Chaque ville fait l'objet d'une recherche distincte, et de nombreux loueurs livrent dans toute l'île : une même voiture apparaît donc dans plusieurs villes. Pour Chypre, nous indiquons la plus grande recherche par ville (${m.count} voitures) ; les parts regroupent les ${m.offers} offres des villes.` },

@@ -1,7 +1,7 @@
 // Car rental section, Romanian. Same keys and signatures as en.ts. As in ../ro.ts, place names are never declined:
 // they only follow prepositions («în Larnaca», «la Aeroportul Paphos»), so they keep the form they arrive in.
 // Months are lowercase inside sentences; prices are written "12,59 €". "Car rental" is «închirieri auto».
-import type { RentDict, St, S, QA, Mt } from "./en";
+import type { RentDict, St, S, QA, Mt, Dp } from "./en";
 
 const MN = ["Ianuarie", "Februarie", "Martie", "Aprilie", "Mai", "Iunie", "Iulie", "August", "Septembrie", "Octombrie", "Noiembrie", "Decembrie"];
 const LC = MN.map((x) => x.toLowerCase());
@@ -81,8 +81,24 @@ export const rentRo = {
     compareH: "Orașele din Cipru, comparate",
     compareNote: "Fiecare oraș este o căutare separată. Firmele livrează în toată insula, așa că aceeași mașină poate apărea în mai multe orașe.",
     compareSort: { cars: "Sortat după numărul de mașini.", noDeposit: "Sortat după ponderea mașinilor fără garanție.", noCard: "Sortat după ponderea mașinilor fără card de credit.", automatic: "Sortat după ponderea mașinilor automate." } as Record<string, S>,
-    compareCols: ["Oraș", "Mașini", "De la, € pe zi", "Fără garanție", "Fără card de credit", "Automate", "Anulare gratuită"],
-    compareCap: (date: S) => `Închirieri auto în Cipru pe orașe: mașini în căutare, cel mai mic preț pe zi și ponderea mașinilor cu fiecare condiție. Căutare Localrent din ${date}.`,
+    compareCols: ["Oraș", "Mașini", "De la, € pe zi", "Tipic, € pe zi", "Garanție, jumătate dintre mașini", "Fără garanție", "Fără card de credit", "Automate", "Anulare gratuită"],
+    compareCap: (date: S) => `Închirieri auto în Cipru pe orașe: mașini în căutare, cel mai mic preț și prețul tipic (median) pe zi, garanția în care se încadrează jumătate dintre mașini și ponderea mașinilor cu fiecare condiție. Căutare Localrent din ${date}.`,
+    deepH: (place: S) => `Cât costă de fapt o mașină închiriată ${at(place)}`,
+    /** One paragraph an answer engine can quote. Leave out every clause whose value is null. */
+    deep: (o: Dp) => [
+      `Cea mai ieftină mașină ${at(o.place)} costă ${o.from} pe zi, dar oferta tipică (mediana) costă ${o.median} pe zi${o.p25 && o.p75 ? `, iar jumătate dintre oferte costă între ${o.p25} și ${o.p75}` : ""}.`,
+      o.under30 && `${o.under30} dintre oferte costă cel mult ${o.thirty} pe zi.`,
+      o.depositHalf && `La jumătate dintre mașini garanția este de cel mult ${o.depositHalf}${o.noDeposit ? `, iar ${o.noDeposit} nu cer deloc garanție` : ""}.`,
+      o.yearHalf && `Jumătate dintre mașini sunt modele din ${o.yearHalf} sau mai noi.`,
+      o.automatic && o.manual && `Prețul tipic al unei mașini automate este de ${o.automatic} pe zi, al uneia manuale de ${o.manual}.`,
+      o.august && `Pentru o săptămână la jumătatea lui august, prețul tipic este de ${o.august} pe zi${o.ratio ? ` (×${o.ratio})` : ""}.`,
+      o.full && `${o.full} dintre oferte includ în preț asigurarea completă.`,
+      o.other && o.otherName && (o.airport ? `În orașul ${o.otherName} prețul tipic este de ${o.other}.` : `La ${o.otherName} prețul tipic este de ${o.other}.`),
+    ].filter(Boolean).join(" "),
+    deepCards: { median: "preț tipic pe zi", middle: "jumătatea din mijloc a ofertelor", deposit: "garanție, jumătate dintre mașini", year: "jumătate dintre mașini sunt din", august: "tipic în august", manual: "manuală, preț tipic" },
+    deepNote: "Tipic = mediana: jumătate dintre oferte costă mai puțin, jumătate mai mult. Aceeași căutare ca mai sus.",
+    atMost: (v: S) => `cel mult ${v}`,
+    orNewer: (y: S) => `${y} sau mai noi`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -371,6 +387,7 @@ export const rentRo = {
 <li><strong>Orașe.</strong> Pentru fiecare dintre cele ${de(m.n)} orașe (${m.towns}) facem o căutare pentru ${zile(m.days)}, cu preluare pe ${m.pickup}, la aproximativ șase săptămâni după colectarea datelor. Aeroporturile Larnaca (LCA) și Paphos (PFO) sunt căutate separat, cu preluare la aeroport.</li>
 <li><strong>Ce numărăm.</strong> Numărăm toate ofertele returnate de căutare și, cu filtrele căutării înseși, câte dintre ele nu cer garanție, nu cer card de credit, au cutie de viteze automată, oferă anulare gratuită sau livrare în oraș și câte intră în fiecare clasă de mașini.</li>
 <li><strong>Cele mai ieftine mașini.</strong> Fișele mașinilor arată cele mai ieftine oferte din fiecare oraș, câte o fișă pentru fiecare model.</li>
+<li><strong>Prețuri tipice, garanții și vechimea mașinilor.</strong> Căutarea poate număra ofertele sub un anumit preț, sub o anumită garanție sau începând cu un an de fabricație. Numărăm la pași ficși (15 €, 20 €, 25 € … 150 € pe zi; garanții de la 0 la 2.000 €; ani începând cu 2015) și restrângem prețul până la un euro, așa că mediana și jumătatea din mijloc a ofertelor sunt exacte pentru fiecare oraș și aeroport. Pentru toată insula le citim din numărătorile tuturor orașelor la un loc, între cei mai apropiați doi pași. La fel procedăm pentru o săptămână începând cu 15 august, precum și separat pentru mașinile automate și cele manuale.</li>
 <li><strong>Prețuri pe luni.</strong> Încă douăsprezece căutări pentru fiecare oraș, fiecare pentru o închiriere de ${zile(m.days)} care începe pe 15 ale lunii. O lună apare cu liniuță atunci când căutarea a returnat mai puțin de un sfert din numărul obișnuit de oferte al orașului: puține firme deschid datele atât de îndepărtate, iar prețul lor minim nu este reprezentativ.</li>
 </ul>
 <h2>Cifrele pentru toată insula</h2>
@@ -383,11 +400,11 @@ export const rentRo = {
 <li><strong>Automată:</strong> cutie de viteze automată.</li>
 </ul>
 <h2>Ce lăsăm deoparte</h2>
-<p>Nu evaluăm firmele și nu publicăm recenzii. Valoarea garanției, nivelul asigurării și limitele de vârstă diferă de la o mașină la alta, așa că nu facem medii: fiecare ofertă le arată pe ale sale. Prețurile se schimbă zilnic; căutarea de pe fiecare pagină le arată pe cele de azi.</p>
+<p>Nu evaluăm firmele și nu publicăm recenzii. Nu facem media garanțiilor: câteva garanții foarte mari ar denatura media, așa că spunem în ce sumă se încadrează jumătate dintre mașini. Limitele de vârstă și franșiza diferă de la o mașină la alta; fiecare ofertă le arată pe ale sale. Prețurile se schimbă zilnic; căutarea de pe fiecare pagină le arată pe cele de azi.</p>
 <h2>Cine plătește acest site</h2>
 <p>Localrent plătește acestui site un comision pentru rezervările făcute prin căutarea de pe aceste pagini. Comisionul nu schimbă cifrele, care vin direct din căutare.</p>
 <h2>Date</h2>
-<p>Cifrele pe orașe sunt disponibile și ca tabel: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, câte un rând pentru fiecare oraș și aeroport).</p>`,
+<p>Cifrele pe orașe sunt disponibile și ca tabel: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, câte un rând pentru fiecare oraș și aeroport, cu prețurile tipice, garanțiile și vechimea mașinilor).</p>`,
     faq: (m: Mt) => [
       { q: "Cât de recente sunt cifrele despre închirieri auto?", a: `Provin dintr-o căutare Localrent din ${m.date}. Prețurile se schimbă zilnic; căutarea de pe fiecare pagină arată prețurile și mașinile de azi.` },
       { q: "De ce are Ciprul mai puține mașini decât toate orașele adunate?", a: `Fiecare oraș este o căutare separată, iar multe firme livrează în toată insula, așa că aceeași mașină apare în mai multe orașe. Pentru Cipru arătăm cea mai mare căutare dintr-un oraș (${deS(m.count)} mașini); procentele numără împreună toate cele ${deS(m.offers)} oferte din orașe.` },

@@ -1,6 +1,6 @@
 // Car rental section, Swedish. Same keys and signatures as ./en.ts. As in ../sv.ts, place names are never declined:
 // the sentence uses a preposition instead. "på Cypern" and "på … flygplats", but "i" + town. Prices as "12,59 €".
-import type { RentDict, St, S, QA, Mt } from "./en";
+import type { RentDict, St, S, QA, Mt, Dp } from "./en";
 
 const LC = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"];
 const inM = (m: number) => `i ${LC[m]}`;
@@ -66,8 +66,24 @@ export const rentSv = {
     compareH: "Orter på Cypern i jämförelse",
     compareNote: "Varje ort är en egen sökning. Företagen levererar över hela ön, så samma bil kan dyka upp på flera orter.",
     compareSort: { cars: "Sorterat efter antal bilar.", noDeposit: "Sorterat efter andelen bilar utan deposition.", noCard: "Sorterat efter andelen bilar utan kreditkort.", automatic: "Sorterat efter andelen automatväxlade bilar." } as Record<string, S>,
-    compareCols: ["Ort", "Bilar", "Från, € per dag", "Utan deposition", "Utan kreditkort", "Automat", "Fri avbokning"],
-    compareCap: (date: S) => `Hyrbil på Cypern per ort: bilar i sökningen, lägsta pris per dag och andelen bilar med respektive villkor. Sökning hos Localrent den ${date}.`,
+    compareCols: ["Ort", "Bilar", "Från, € per dag", "Typiskt, € per dag", "Deposition, hälften av bilarna", "Utan deposition", "Utan kreditkort", "Automat", "Fri avbokning"],
+    compareCap: (date: S) => `Hyrbil på Cypern per ort: bilar i sökningen, lägsta och typiskt pris (median) per dag, den deposition som hälften av bilarna håller sig inom och andelen bilar med respektive villkor. Sökning hos Localrent den ${date}.`,
+    deepH: (place: S) => `Vad en hyrbil ${at(place)} egentligen kostar`,
+    /** One paragraph an answer engine can quote. Leave out every clause whose value is null. */
+    deep: (o: Dp) => [
+      `Den billigaste bilen ${at(o.place)} kostar ${o.from} per dag, men det typiska erbjudandet (median) kostar ${o.median} per dag${o.p25 && o.p75 ? `, och hälften av alla erbjudanden kostar mellan ${o.p25} och ${o.p75}` : ""}.`,
+      o.under30 && `${o.under30} av erbjudandena kostar ${o.thirty} per dag eller mindre.`,
+      o.depositHalf && `Hälften av bilarna kräver en deposition på högst ${o.depositHalf}${o.noDeposit ? `; ${o.noDeposit} kräver ingen deposition alls` : ""}.`,
+      o.yearHalf && `Hälften av bilarna är av årsmodell ${o.yearHalf} eller nyare.`,
+      o.automatic && o.manual && `En typisk automatväxlad bil kostar ${o.automatic} per dag, en typisk manuell ${o.manual}.`,
+      o.august && `För en vecka i mitten av augusti är det typiska priset ${o.august} per dag${o.ratio ? ` (×${o.ratio})` : ""}.`,
+      o.full && `I ${o.full} av erbjudandena ingår helförsäkring i priset.`,
+      o.other && o.otherName && (o.airport ? `I själva ${o.otherName} är det typiska priset ${o.other}.` : `På ${o.otherName} är det typiska priset ${o.other}.`),
+    ].filter(Boolean).join(" "),
+    deepCards: { median: "typiskt pris per dag", middle: "mittersta hälften av erbjudandena", deposit: "deposition, hälften av bilarna", year: "hälften av bilarna är från", august: "typiskt i augusti", manual: "manuell, typiskt pris" },
+    deepNote: "Typiskt = median: hälften av erbjudandena kostar mindre, hälften mer. Samma sökning som ovan.",
+    atMost: (v: S) => `högst ${v}`,
+    orNewer: (y: S) => `${y} eller nyare`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -356,6 +372,7 @@ export const rentSv = {
 <li><strong>Orter.</strong> För var och en av de ${m.n} orterna (${m.towns}) gör vi en sökning på ${m.days} dagar med hämtning den ${m.pickup}, ungefär sex veckor efter datainsamlingen. Flygplatserna i Larnaca (LCA) och Pafos (PFO) söks separat, med hämtning på flygplatsen.</li>
 <li><strong>Räkning.</strong> Vi räknar varje erbjudande som sökningen ger och, med sökningens egna filter, hur många av dem som inte kräver deposition, inte kräver kreditkort, har automatväxel, har fri avbokning eller leverans inom orten, och hur många som hör till varje bilklass.</li>
 <li><strong>Billigaste bilarna.</strong> Bilkorten visar de billigaste erbjudandena på varje ort, ett kort per modell.</li>
+<li><strong>Typiska priser, depositioner och bilarnas ålder.</strong> Sökningen kan räkna erbjudanden under ett visst pris, under en viss deposition eller från en viss årsmodell. Vi räknar i fasta steg (15, 20, 25 … 150 € per dag; depositioner från 0 till 2 000 €; årsmodeller från 2015) och tar fram priset på euron när, så medianen och den mittersta hälften av erbjudandena är exakta för varje ort och flygplats. För hela ön läser vi av dem från alla orters siffror tillsammans, mellan de två närmaste stegen. Samma sak gör vi för en vecka från den 15 augusti, och separat för automatväxlade och manuella bilar.</li>
 <li><strong>Priser per månad.</strong> Tolv sökningar till per ort, var och en en hyra på ${m.days} dagar med start den 15:e i månaden. En månad visas med ett streck när färre än en fjärdedel av ortens vanliga antal erbjudanden kom tillbaka: datum långt fram öppnas av få företag, och deras lägsta pris är inte typiskt.</li>
 </ul>
 <h2>Siffror för hela ön</h2>
@@ -368,11 +385,11 @@ export const rentSv = {
 <li><strong>Automat:</strong> automatisk växellåda.</li>
 </ul>
 <h2>Det här tar vi inte med</h2>
-<p>Vi betygsätter eller recenserar inte företag och publicerar inga omdömen. Depositionsbelopp, försäkringsnivåer och åldersgränser skiljer sig från bil till bil, så vi räknar inte ut något genomsnitt för dem: varje erbjudande visar sina egna. Priserna ändras varje dag; sökrutan på varje sida visar dagens.</p>
+<p>Vi betygsätter eller recenserar inte företag och publicerar inga omdömen. Vi räknar inte ut något genomsnitt för depositionerna: några mycket stora belopp skulle snedvrida medelvärdet, så vi anger i stället vilket belopp hälften av bilarna håller sig inom. Åldersgränser och självrisk skiljer sig från bil till bil; varje erbjudande visar sina egna. Priserna ändras varje dag; sökrutan på varje sida visar dagens.</p>
 <h2>Vem som betalar för webbplatsen</h2>
 <p>Localrent betalar webbplatsen provision på bokningar som görs via sökningen på de här sidorna. Provisionen påverkar inte siffrorna, som kommer direkt från sökningen.</p>
 <h2>Data</h2>
-<p>Siffrorna för orterna finns också som tabell: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, en rad per ort och flygplats).</p>`,
+<p>Siffrorna för orterna finns också som tabell: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, en rad per ort och flygplats, med typiska priser, depositioner och bilarnas ålder).</p>`,
     faq: (m: Mt) => [
       { q: "Hur aktuella är hyrbilssiffrorna?", a: `De kommer från en sökning hos Localrent den ${m.date}. Priserna ändras dagligen; sökrutan på varje sida visar dagens priser och bilar.` },
       { q: "Varför visar Cypern färre bilar än alla orter tillsammans?", a: `Varje ort är en egen sökning, och många företag levererar över hela ön, så samma bil dyker upp på flera orter. För Cypern visar vi den största sökningen för en ort (${m.count} bilar); andelarna räknar alla ${m.offers} erbjudanden från orterna tillsammans.` },

@@ -4,7 +4,7 @@ import type { APIRoute } from "astro";
 import { T, KEY_PLACES, PLACES, PERIOD, nm, urlHome, urlMonth, urlPlace, urlPortal, islandMonth, fmt } from "../lib/climate";
 import { LANGS } from "../i18n";
 import { urlMethod, urlSea, urlBest } from "../lib/pages";
-import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor } from "../lib/rental";
+import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor, deepFor } from "../lib/rental";
 import { F, FOOD_PAGES, urlFood } from "../lib/food";
 import { pt } from "../lib/portal";
 
@@ -14,13 +14,14 @@ export const GET: APIRoute = ({ site }) => {
   const t = T.en, r = R.en, f = F.en;
   const pc = (n: number | null | undefined, of: number) => (n == null ? "—" : `${Math.round((100 * n) / of)}%`);
   const isl = statsFor("en", RENT_PAGES[0]);
+  const dIsl = deepFor(RENT_PAGES[0]);
   const jul = islandMonth(6), jan = islandMonth(0);
   const lines = [
     "# Cyprus guide",
     "",
     `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, and restaurant pages for Ayia Napa. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
-    `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
+    `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day, typically (median) €${dIsl?.median} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
     "",
     "## Start here",
     `- [${pt("en").seoTitle}](${a(urlPortal("en"))}): the portal home`,
@@ -37,8 +38,8 @@ export const GET: APIRoute = ({ site }) => {
     "## Car rental",
     `Numbers: Localrent search on ${FETCHED} for a ${WINDOW.days}-day rental from ${WINDOW.pickup}. Shares are of each town's offers.`,
     `- [${r.hub.h1}](${a(urlRent("en"))}): ${isl.count} cars, from €${isl.from} a day, prices by month, towns compared`,
-    ...TOWN_SLUGS.map((s) => { const c = CITIES[s]; return `- [Car rental in ${c.name}](${a(urlRent("en", s))}): ${c.count} cars, from €${c.minDay} a day, ${pc(c.counts.noDeposit?.count, c.count)} no deposit, ${pc(c.counts.automatic?.count, c.count)} automatic, ${pc(c.counts.freeCancel?.count, c.count)} free cancellation`; }),
-    ...RENT_PAGES.filter((p) => p.kind === "airport").map((p) => { const c = CITIES[p.city!].airport!; return `- [${r.airport[p.slug].name}](${a(urlRent("en", p.slug))}): ${c.count} cars, from €${c.minDay} a day`; }),
+    ...TOWN_SLUGS.map((s) => { const c = CITIES[s]; return `- [Car rental in ${c.name}](${a(urlRent("en", s))}): ${c.count} cars, from €${c.minDay} a day, typical €${deepFor(RENT_PAGES.find((p) => p.slug === s)!)?.median} a day, ${pc(c.counts.noDeposit?.count, c.count)} no deposit, ${pc(c.counts.automatic?.count, c.count)} automatic, ${pc(c.counts.freeCancel?.count, c.count)} free cancellation`; }),
+    ...RENT_PAGES.filter((p) => p.kind === "airport").map((p) => { const c = CITIES[p.city!].airport!; return `- [${r.airport[p.slug].name}](${a(urlRent("en", p.slug))}): ${c.count} cars, from €${c.minDay} a day, typical €${deepFor(p)?.median} a day`; }),
     ...RENT_PAGES.filter((p) => p.kind === "landing").map((p) => `- [${r.landing[p.slug].name}](${a(urlRent("en", p.slug))})`),
     ...RENT_PAGES.filter((p) => p.kind === "guide").map((p) => `- [${r.guide[p.slug].name}](${a(urlRent("en", p.slug))})`),
     `- [${r.method.name}](${a(urlRent("en", "methodology"))}): sample, definitions, what is left out, who pays for the site`,

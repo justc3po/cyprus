@@ -11,7 +11,7 @@ import RentWidget from "../components/rent/RentWidget.astro";
 import { T, fmt, nm, story, urlHome, urlPlace, latOf, lonOf, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { urlBest, urlSea, urlMethod, urlPrivacy } from "../lib/pages";
-import { R, money, RENT_PAGES, RENT_LANGS, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, urlRent, statsFor, monthsFor, classesFor, carsFor, pageNames, townRows, isInfo, type RentPage } from "../lib/rental";
+import { R, money, RENT_PAGES, RENT_LANGS, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, urlRent, statsFor, deepFor, monthsFor, classesFor, carsFor, pageNames, townRows, isInfo, type RentPage } from "../lib/rental";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: RentPage }
@@ -51,6 +51,24 @@ const rows = p.kind === "hub" || p.kind === "city" || p.kind === "landing"
   ? townRows().sort((a, b) => (sortKey === "cars" ? b.count - a.count : (b[sortKey] ?? -1) - (a[sortKey] ?? -1)))
   : [];
 const pc = (v: number | null) => (v == null ? "—" : `${fmt(v, lang, 0)}%`);
+// Typical prices, deposits and car age: what a car really costs, not only the cheapest one.
+const dp = info ? null : deepFor(p);
+const eur = (v: number | null) => (v == null ? null : money(v, lang));
+const deepText = dp && dp.median != null ? u.deep({
+  place, from: money(dp.from, lang), median: eur(dp.median)!, p25: eur(dp.p25), p75: eur(dp.p75), thirty: money(30, lang),
+  under30: dp.under30 == null ? null : pc(dp.under30), noDeposit: dp.noDeposit == null ? null : pc(dp.noDeposit), depositHalf: dp.depositHalf ? eur(dp.depositHalf) : null,
+  yearHalf: dp.yearHalf, newCars: dp.newCars == null ? null : pc(dp.newCars), full: null,
+  automatic: eur(dp.automatic), manual: eur(dp.manual), august: eur(dp.august), ratio: dp.augustRatio == null ? null : fmt(dp.augustRatio, lang, 1),
+  other: eur(dp.other), otherName: p.kind === "airport" && p.city ? placeName(p.city) : p.city && CITIES[p.city].airport ? r.airport[`${p.city}-airport`]?.name ?? null : null, airport: p.kind === "airport",
+}) : null;
+const deepCards = dp && dp.median != null ? ([
+  [u.deepCards.median, money(dp.median, lang)],
+  dp.p25 != null && dp.p75 != null && [u.deepCards.middle, `${money(dp.p25, lang)}–${money(dp.p75, lang)}`],
+  dp.depositHalf ? [u.deepCards.deposit, u.atMost(money(dp.depositHalf, lang))] : false,
+  dp.yearHalf != null && [u.deepCards.year, u.orNewer(String(dp.yearHalf))],
+  dp.august != null && [u.deepCards.august, money(dp.august, lang)],
+  dp.manual != null && [u.deepCards.manual, money(dp.manual, lang)],
+].filter(Boolean) as [string, string][]) : [];
 
 const cars = info ? [] : carsFor(p);
 const months = p.kind === "hub" || p.kind === "city" ? monthsFor(p) : [];
@@ -100,7 +118,7 @@ const rentDataset = p.kind === "method" ? [{
 const pageLd = info ? [] : [{ "@context": "https://schema.org", "@type": "WebPage", url: abs(Astro.site, urlRent(lang, p.slug)), name: seoTitle, inLanguage: lang, dateModified: FETCHED, isBasedOn: abs(Astro.site, urlRent(lang, "methodology")) }];
 
 // Bands alternate cream and sand, counted from the end so the closing links band is cream (the footer wave follows it).
-const bands = [p.kind === "hub" && "ct", !info && "sp", st && "st", rows.length > 0 && "cm", classes.length > 0 && "cl", months.length > 0 && "mo", months.length > 0 && "dm", "ar",
+const bands = [p.kind === "hub" && "ct", !info && "sp", st && "st", deepText && "dp", rows.length > 0 && "cm", classes.length > 0 && "cl", months.length > 0 && "mo", months.length > 0 && "dm", "ar",
   p.kind === "guide" && p.slug === "driving-in-cyprus" && "ru", !info && "dc", !info && "tm", weatherPlace && "we", "faq", "mr"].filter(Boolean) as string[];
 const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band sand" : "band");
 ---
@@ -195,6 +213,20 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     </section>
   )}
 
+  {deepText && (
+    <section class={band("dp")} aria-labelledby="dp-h">
+      <div class="box">
+        <span class="kicker">{k.numbers}</span>
+        <h2 id="dp-h" class="title">{u.deepH(place, p.kind === "airport")}</h2>
+        <p class="sub">{deepText}</p>
+        <dl class="cond three">
+          {deepCards.map(([t, v]) => <div><dt>{t}</dt><dd>{v}</dd></div>)}
+        </dl>
+        <p class="sub small">{u.deepNote} <a href={urlRent(lang, "methodology")}>{u.methodLink}</a></p>
+      </div>
+    </section>
+  )}
+
   {rows.length > 0 && (
     <section class={band("cm")} aria-labelledby="cm-h">
       <div class="box">
@@ -209,7 +241,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
               {rows.map((x) => (
                 <tr class:list={[{ cur: x.slug === p.city }]}>
                   <th scope="row">{x.slug === p.city ? <span aria-current="page">{placeName(x.slug)}</span> : <a href={urlRent(lang, x.slug)}>{placeName(x.slug)}</a>}</th>
-                  <td>{fmt(x.count, lang)}</td><td><b>{money(x.from, lang)}</b></td><td>{pc(x.noDeposit)}</td><td>{pc(x.noCard)}</td><td>{pc(x.automatic)}</td><td>{pc(x.freeCancel)}</td>
+                  <td>{fmt(x.count, lang)}</td><td><b>{money(x.from, lang)}</b></td><td>{money(x.median, lang)}</td><td>{x.depositHalf == null ? "—" : x.depositHalf === 0 ? money(0, lang) : u.atMost(money(x.depositHalf, lang))}</td><td>{pc(x.noDeposit)}</td><td>{pc(x.noCard)}</td><td>{pc(x.automatic)}</td><td>{pc(x.freeCancel)}</td>
                 </tr>
               ))}
             </tbody>

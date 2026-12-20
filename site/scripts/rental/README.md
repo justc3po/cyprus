@@ -13,6 +13,14 @@ issued to us.
 for each city a 7-day search ~6 weeks ahead (24 cheapest offers + counts with `limit: 1`), the airports with
 `pickup_place_id`, and 12 monthly searches from the 15th. Same JSON shape; then build and deploy.
 
+**Typical prices** (`stats` per town, `priceGrid`/`quartiles`/`depositGrid` per airport): counts with `cost_max`
+at €15, 20, 25, 30, 35, 40, 50, 60, 80, 100, 150 a day, then bisection to the whole euro for p25 / median / p75;
+`max_deposit` at €0–2,000; `min_year` from 2015; `insurance` cdw / super_cdw / full_coverage; `unlimited_mileage`;
+`gearbox` manual and automatic (median); `classes: compact` (median); a week from 15 August (grid + quartiles).
+All with `limit: 1` (only `count` is needed). Full collection brief: `scripts/rental/brief.md` (update its dates before a refresh).
+`deepFor` in `src/lib/rental.ts` turns these counts into the page numbers (island: grids summed over towns,
+quantiles interpolated between steps).
+
 Months with fewer than a quarter of a town's usual offers are shown as "—" (`monthsFor` in `src/lib/rental.ts`):
 far-ahead months come back with a handful of early-publishing companies and an inflated cheapest price.
 

@@ -3,7 +3,7 @@
 // SEO terms: "Mietwagen" for the car, "Autovermietung"/"Vermieter" for the company. Prices in prose as "ab 12,59 €".
 // `place` in the ui functions can be a town ("Larnaka"), the country ("Zypern") or an airport ("Flughafen Larnaka"),
 // so `at()` picks the preposition: "in Larnaka", "auf Zypern", "am Flughafen Larnaka".
-import type { RentDict, St, S, QA, Mt } from "./en";
+import type { RentDict, St, S, QA, Mt, Dp } from "./en";
 
 const MN = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
 const inM = (m: number) => `im ${MN[m]}`;
@@ -68,8 +68,24 @@ export const rentDe = {
     compareH: "Orte auf Zypern im Vergleich",
     compareNote: "Jeder Ort ist eine eigene Suche. Die Vermieter liefern auf der ganzen Insel aus, daher kann dasselbe Auto in mehreren Orten auftauchen.",
     compareSort: { cars: "Sortiert nach Zahl der Autos.", noDeposit: "Sortiert nach dem Anteil der Autos ohne Kaution.", noCard: "Sortiert nach dem Anteil der Autos ohne Kreditkarte.", automatic: "Sortiert nach dem Anteil der Autos mit Automatik." } as Record<string, S>,
-    compareCols: ["Ort", "Autos", "Ab, € pro Tag", "Ohne Kaution", "Ohne Kreditkarte", "Automatik", "Kostenlose Stornierung"],
-    compareCap: (date: S) => `Mietwagen auf Zypern nach Ort: Autos in der Suche, günstigster Tagespreis und Anteil der Autos mit der jeweiligen Bedingung. Localrent-Suche vom ${date}.`,
+    compareCols: ["Ort", "Autos", "Ab, € pro Tag", "Typisch, € pro Tag", "Kaution, Hälfte der Autos", "Ohne Kaution", "Ohne Kreditkarte", "Automatik", "Kostenlose Stornierung"],
+    compareCap: (date: S) => `Mietwagen auf Zypern nach Ort: Autos in der Suche, günstigster und typischer Tagespreis (Median), die Kaution, die die Hälfte der Autos nicht überschreitet, und Anteil der Autos mit der jeweiligen Bedingung. Localrent-Suche vom ${date}.`,
+    deepH: (place: S) => `Was ein Mietwagen ${at(place)} wirklich kostet`,
+    /** One paragraph an answer engine can quote. Leave out every clause whose value is null. */
+    deep: (o: Dp) => [
+      `Der günstigste Mietwagen ${at(o.place)} kostet ${o.from} pro Tag, das typische Angebot (Median) aber ${o.median} pro Tag${o.p25 && o.p75 ? `; die Hälfte aller Angebote liegt zwischen ${o.p25} und ${o.p75}` : ""}.`,
+      o.under30 && `${o.under30} der Angebote kosten höchstens ${o.thirty} pro Tag.`,
+      o.depositHalf && `Bei der Hälfte der Autos beträgt die Kaution höchstens ${o.depositHalf}${o.noDeposit ? `; ${o.noDeposit} kommen ganz ohne Kaution aus` : ""}.`,
+      o.yearHalf && `Die Hälfte der Autos ist Baujahr ${o.yearHalf} oder jünger.`,
+      o.automatic && o.manual && `Ein typischer Automatikwagen kostet ${o.automatic} pro Tag, ein typischer Schaltwagen ${o.manual}.`,
+      o.august && `Für eine Woche Mitte August liegt der typische Preis bei ${o.august} pro Tag${o.ratio ? ` (×${o.ratio})` : ""}.`,
+      o.full && `Bei ${o.full} der Angebote ist eine Vollkaskoversicherung im Preis enthalten.`,
+      o.other && o.otherName && (o.airport ? `In ${o.otherName} selbst liegt der typische Preis bei ${o.other}.` : `Am ${o.otherName} liegt der typische Preis bei ${o.other}.`),
+    ].filter(Boolean).join(" "),
+    deepCards: { median: "typischer Tagespreis", middle: "mittlere Hälfte der Angebote", deposit: "Kaution, Hälfte der Autos", year: "Hälfte der Autos: Baujahr", august: "typisch im August", manual: "Schaltwagen, typisch" },
+    deepNote: "Typisch = Median: Die Hälfte der Angebote kostet weniger, die andere Hälfte mehr. Dieselbe Suche wie oben.",
+    atMost: (v: S) => `bis ${v}`,
+    orNewer: (y: S) => `${y} oder jünger`,
   },
   /** Country-wide rental terms (Localrent terms for Cyprus). */
   terms: [
@@ -358,6 +374,7 @@ export const rentDe = {
 <li><strong>Orte.</strong> Für jeden der ${m.n} Orte (${m.towns}) läuft eine Suche über ${m.days} Tage mit Abholung am ${m.pickup}, etwa sechs Wochen nach dem Stichtag. Die Flughäfen Larnaka (LCA) und Paphos (PFO) werden separat abgefragt, mit Abholung am Flughafen.</li>
 <li><strong>Zählung.</strong> Gezählt wird jedes Angebot, das die Suche liefert, und mit den Filtern der Suche selbst, wie viele davon keine Kaution und keine Kreditkarte verlangen, ein Automatikgetriebe haben, kostenlose Stornierung oder Zustellung im Ort bieten und wie viele auf jede Fahrzeugklasse entfallen.</li>
 <li><strong>Günstigste Autos.</strong> Die Fahrzeugkarten zeigen die günstigsten Angebote in jedem Ort, eine Karte pro Modell.</li>
+<li><strong>Typische Preise, Kautionen und Fahrzeugalter.</strong> Die Suche kann Angebote unter einem Preis, unter einer Kaution oder ab einem Baujahr zählen. Gezählt wird in festen Stufen (15, 20, 25 … 150 € pro Tag; Kautionen von 0 bis 2.000 €; Baujahre ab 2015), und der Preis wird auf den Euro genau eingegrenzt, sodass Median und mittlere Hälfte der Angebote für jeden Ort und Flughafen exakt sind. Für die ganze Insel werden sie aus den Zählungen aller Orte zusammen abgelesen, zwischen den beiden nächstgelegenen Stufen. Dasselbe geschieht für eine Woche ab dem 15. August und getrennt für Automatik- und Schaltwagen.</li>
 <li><strong>Preise nach Monaten.</strong> Zwölf weitere Suchen pro Ort, jeweils ${m.days} Tage Miete ab dem 15. des Monats. Ein Monat zeigt einen Strich, wenn weniger als ein Viertel der für den Ort üblichen Zahl an Angeboten zurückkam: Termine weit im Voraus geben nur wenige Vermieter frei, und deren günstigster Preis ist nicht typisch.</li>
 </ul>
 <h2>Zahlen für ganz Zypern</h2>
@@ -370,11 +387,11 @@ export const rentDe = {
 <li><strong>Automatik:</strong> ein Automatikgetriebe.</li>
 </ul>
 <h2>Was nicht enthalten ist</h2>
-<p>Autovermietungen werden hier weder bewertet noch rezensiert, und Bewertungen werden nicht veröffentlicht. Kautionshöhe, Versicherungsumfang und Altersgrenzen unterscheiden sich von Auto zu Auto, deshalb werden sie nicht gemittelt: Jedes Angebot zeigt seine eigenen. Die Preise ändern sich täglich; die Suche auf jeder Seite zeigt die heutigen.</p>
+<p>Autovermietungen werden hier weder bewertet noch rezensiert, und Bewertungen werden nicht veröffentlicht. Kautionen werden nicht gemittelt: Einige sehr hohe würden den Durchschnitt verzerren, deshalb steht hier, welchen Betrag die Hälfte der Autos nicht überschreitet. Altersgrenzen und Selbstbeteiligung unterscheiden sich von Auto zu Auto; jedes Angebot zeigt seine eigenen. Die Preise ändern sich täglich; die Suche auf jeder Seite zeigt die heutigen.</p>
 <h2>Wer diese Website finanziert</h2>
 <p>Localrent zahlt dieser Website eine Provision für Buchungen über die Suche auf diesen Seiten. Die Provision ändert nichts an den Zahlen, die direkt aus der Suche stammen.</p>
 <h2>Daten</h2>
-<p>Die Zahlen der Orte gibt es auch als Tabelle: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, eine Zeile pro Ort und Flughafen).</p>`,
+<p>Die Zahlen der Orte gibt es auch als Tabelle: <a href="${m.csv}">cyprus-car-rental.csv</a> (UTF-8, eine Zeile pro Ort und Flughafen, mit typischen Preisen, Kautionen und Fahrzeugalter).</p>`,
     faq: (m: Mt) => [
       { q: "Wie aktuell sind die Mietwagenzahlen?", a: `Sie stammen aus einer Localrent-Suche vom ${m.date}. Die Preise ändern sich täglich; die Suche auf jeder Seite zeigt die heutigen Preise und Autos.` },
       { q: "Warum zeigt Zypern weniger Autos als alle Orte zusammen?", a: `Jeder Ort ist eine eigene Suche, und viele Vermieter liefern auf der ganzen Insel aus, daher taucht dasselbe Auto in mehreren Orten auf. Für Zypern steht die größte Ortssuche (${m.count} Autos); die Anteile zählen alle ${m.offers} Angebote der Orte zusammen.` },
