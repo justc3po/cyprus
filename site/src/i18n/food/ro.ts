@@ -44,7 +44,7 @@ export const foodRo = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Postări de pe Instagram</h2>
-<p>Paginile restaurantelor arată postările de pe Instagram sub formă de carduri cu un link. Nimic nu se încarcă de pe Instagram până nu apeși „Arată fotografiile”. Abia atunci postările se încarcă de pe serverele Instagram, în cadre: Instagram (Meta Platforms) îți vede adresa IP și poate stoca cookie-uri în browserul tău, conform propriei politici de confidențialitate. Linkurile către Instagram deschid postarea pe site-ul Instagram.</p>`,
+<p>Nimic nu se încarcă de pe Instagram până nu apeși „Arată fotografiile”. Abia atunci postările se încarcă de pe serverele Instagram, în cadre: Instagram (Meta Platforms) îți vede adresa IP și poate stoca cookie-uri în browserul tău, conform propriei politici de confidențialitate. Linkurile către Instagram deschid postarea pe site-ul Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Tavernă cipriotă din 1976",
@@ -78,6 +78,7 @@ export const foodRo = {
         DecOapSDPzZ: "Meze cu carne pentru doi, postat în română de un client în octombrie 2026.",
         DfR8GKvDflE: "Koupepia: frunze de viță umplute cu orez și carne tocată.",
       },
+      photosText: "Taverna își arată casa veche de piatră și koupepia, o bloggeriță culinară arată stifado și grătar asortat, iar un client meze cu carne pentru doi.",
       faq: [
         { q: "Taverna Napa e deschisă iarna?", a: "Nu. Sezonul 2026 s-a încheiat pe 15 noiembrie, iar site-ul tavernei spune că se redeschide în martie 2027." },
         { q: "Trebuie să rezerv la Taverna Napa?", a: "E bine s-o faci. În septembrie 2026 o bloggeriță culinară a găsit-o plină la 20:00, într-o zi lucrătoare, iar clienții fără rezervare au trebuit să aștepte sau au fost refuzați. Mesele pentru aceeași zi și grupurile de peste 12 persoane se rezervă telefonic." },
@@ -115,6 +116,7 @@ export const foodRo = {
         DgHlBFjjUl4: "O selecție de cinci taverne de pește din Cipru care începe cu Vassos (în ucraineană).",
         DdQbNCxDKce: "Dimineață deasupra portului pescăresc, văzută din tavernă.",
       },
+      photosText: "Taverna postează carpaccio de lavrac și dimineți deasupra portului pescăresc; clienții adaugă homar lângă apă și o selecție de taverne de pește din Cipru care începe cu Vassos.",
       faq: [
         { q: "Vassos Psarolimano e deschisă iarna?", a: "Da. Taverna spune pe Instagram că e deschisă tot anul, iar fișele dau program de la 11:00 la miezul nopții." },
         { q: "Cum se calculează prețul peștelui la Vassos?", a: "Alegi un pește la tejghea, e cântărit și se plătește la greutate, apoi e gătit cum ceri. Întreabă prețul înainte să fie gătit." },
@@ -151,6 +153,7 @@ export const foodRo = {
         DYT0CgCDENC: "Fotografii de la cina unui client, în mai 2026.",
         C2ac1ubt7rn: "Un cont cu recomandări din Cipru adaugă taverna, cu fotografii cu mâncarea (ianuarie 2024).",
       },
+      photosText: "Aici sunt doar fotografii ale clienților, pentru că pe contul tavernei nu s-a mai postat nimic din 2020: o recenzie detaliată cu platou cu sosuri, musaca și limonadă de casă, o cină din mai 2026 și mâncarea, pe un cont cu recomandări din Cipru.",
       faq: [
         { q: "La Old Village Tavern e muzică live în fiecare seară?", a: "Sursele diferă: un articol din 2023 spune că în fiecare seară de la 18:30, iar CyprusAlive indică muzică marțea, vinerea și sâmbăta și dansuri joia și duminica. Întreabă când rezervi." },
         { q: "Cât costă meze la Old Village Tavern?", a: "Ultimul preț publicat e din 2021: 18,90 € de persoană, iar vinul 15 € sticla. Probabil prețurile au crescut de atunci." },

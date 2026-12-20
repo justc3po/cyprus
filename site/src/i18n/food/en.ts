@@ -19,6 +19,8 @@ export interface RestaurantText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
+  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  photosText: S;
   faq: QA[];
 }
 
@@ -65,7 +67,7 @@ export const foodEn = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagram posts</h2>
-<p>Restaurant pages show Instagram posts as cards with a link. Nothing is loaded from Instagram until you press “Show photos”. Then the posts are loaded from Instagram's servers in frames: Instagram (Meta Platforms) sees your IP address and may store cookies in your browser under its own privacy policy. Links to Instagram open the post on Instagram's site.</p>`,
+<p>Nothing is loaded from Instagram until you press “Show photos”. Then the posts are loaded from Instagram's servers in frames: Instagram (Meta Platforms) sees your IP address and may store cookies in your browser under its own privacy policy. Links to Instagram open the post on Instagram's site.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Cypriot tavern since 1976",
@@ -99,6 +101,7 @@ export const foodEn = {
         DecOapSDPzZ: "The meat meze for two, posted in Romanian by a guest in October 2026.",
         DfR8GKvDflE: "Koupepia: vine leaves stuffed with rice and minced meat.",
       },
+      photosText: "The tavern posts its old stone house and koupepia, a food blogger shows the stifado and a mixed grill, and a guest the meat meze for two.",
       faq: [
         { q: "Is Taverna Napa open in winter?", a: "No. The 2026 season ended on 15 November, and the tavern's website says it reopens in March 2027." },
         { q: "Do I need to book Taverna Napa?", a: "It is wise to. In September 2026 a food blogger found it full at 8 pm on a weekday, and guests without a booking had to wait or were turned away. Same-day tables and groups of more than 12 are booked by phone." },
@@ -136,6 +139,7 @@ export const foodEn = {
         DgHlBFjjUl4: "A round-up of five fish tavernas in Cyprus that starts with Vassos (in Ukrainian).",
         DdQbNCxDKce: "Morning over the fishing harbour, seen from the tavern.",
       },
+      photosText: "The tavern posts sea bass carpaccio and mornings over the fishing harbour; guests add lobster by the water and a round-up of Cyprus fish tavernas that starts with Vassos.",
       faq: [
         { q: "Is Vassos Psarolimano open in winter?", a: "Yes. The tavern says on its Instagram that it is open all year, and listings give hours from 11 am to midnight." },
         { q: "How is the fish priced at Vassos?", a: "You choose a fish at the counter, it is weighed and charged by weight, and cooked the way you ask. Ask the price before it is cooked." },
@@ -172,6 +176,7 @@ export const foodEn = {
         DYT0CgCDENC: "Photos from a guest's dinner in May 2026.",
         C2ac1ubt7rn: "A Cyprus listings account adds the tavern, with photos of the food (January 2024).",
       },
+      photosText: "Guests' photos only, since the tavern's own account went quiet in 2020: a detailed review with a dips platter, moussaka and homemade lemonade, a dinner in May 2026 and the food on a Cyprus listings account.",
       faq: [
         { q: "Is there live music at Old Village Tavern every night?", a: "Sources differ: a 2023 article says every night from 6:30 pm, CyprusAlive lists music on Tuesdays, Fridays and Saturdays and dancing on Thursdays and Sundays. Ask when you book." },
         { q: "How much is the meze at Old Village Tavern?", a: "The latest published price is from 2021: €18.90 a head, with wine at €15 a bottle. Prices have probably gone up since." },

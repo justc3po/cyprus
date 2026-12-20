@@ -44,7 +44,7 @@ export const foodDe = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagram-Beiträge</h2>
-<p>Die Restaurantseiten zeigen Instagram-Beiträge als Karten mit Link. Von Instagram wird nichts geladen, bis auf „Fotos anzeigen“ geklickt wird. Dann werden die Beiträge in Rahmen von den Servern von Instagram geladen: Instagram (Meta Platforms) sieht die IP-Adresse und kann nach seinen eigenen Datenschutzbestimmungen Cookies im Browser speichern. Links zu Instagram öffnen den Beitrag auf der Website von Instagram.</p>`,
+<p>Von Instagram wird nichts geladen, bis auf „Fotos anzeigen“ geklickt wird. Dann werden die Beiträge in Rahmen von den Servern von Instagram geladen: Instagram (Meta Platforms) sieht die IP-Adresse und kann nach seinen eigenen Datenschutzbestimmungen Cookies im Browser speichern. Links zu Instagram öffnen den Beitrag auf der Website von Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Zyprische Taverne seit 1976",
@@ -78,6 +78,7 @@ export const foodDe = {
         DecOapSDPzZ: "Das Fleisch-Meze für zwei, im Oktober 2026 von einem Gast auf Rumänisch gepostet.",
         DfR8GKvDflE: "Koupepia: mit Reis und Hackfleisch gefüllte Weinblätter.",
       },
+      photosText: "Die Taverne zeigt ihr altes Steinhaus und Koupepia, eine Food-Bloggerin Stifado und eine gemischte Grillplatte, ein Gast das Fleisch-Meze für zwei.",
       faq: [
         { q: "Hat die Taverna Napa im Winter geöffnet?", a: "Nein. Die Saison 2026 endete am 15. November, und laut Website öffnet die Taverne im März 2027 wieder." },
         { q: "Muss man in der Taverna Napa reservieren?", a: "Es ist ratsam. Im September 2026 fand eine Food-Bloggerin sie an einem Wochentag um 20 Uhr voll besetzt vor, und Gäste ohne Reservierung mussten warten oder wurden abgewiesen. Tische am selben Tag und für Gruppen von mehr als 12 Personen werden telefonisch reserviert." },
@@ -115,6 +116,7 @@ export const foodDe = {
         DgHlBFjjUl4: "Eine Übersicht über fünf Fischtavernen auf Zypern, die mit Vassos beginnt (auf Ukrainisch).",
         DdQbNCxDKce: "Morgen über dem Fischerhafen, von der Taverne aus gesehen.",
       },
+      photosText: "Die Taverne postet Wolfsbarsch-Carpaccio und Morgen über dem Fischerhafen; Gäste ergänzen Hummer am Wasser und eine Übersicht über Fischtavernen auf Zypern, die mit Vassos beginnt.",
       faq: [
         { q: "Hat Vassos Psarolimano im Winter geöffnet?", a: "Ja. Die Taverne schreibt auf Instagram, dass sie das ganze Jahr geöffnet hat, und Verzeichnisse nennen Öffnungszeiten von 11 Uhr bis Mitternacht." },
         { q: "Wie wird der Fisch bei Vassos berechnet?", a: "Man wählt einen Fisch an der Theke, er wird gewogen, nach Gewicht berechnet und nach Wunsch zubereitet. Den Preis am besten vor der Zubereitung erfragen." },
@@ -151,6 +153,7 @@ export const foodDe = {
         DYT0CgCDENC: "Fotos vom Abendessen eines Gastes im Mai 2026.",
         C2ac1ubt7rn: "Ein Account, der Lokale auf Zypern vorstellt, nimmt die Taverne auf, mit Fotos der Gerichte (Januar 2024).",
       },
+      photosText: "Hier gibt es nur Fotos von Gästen, denn das Konto der Taverne ist seit 2020 still: eine ausführliche Bewertung mit Dip-Platte, Moussaka und hausgemachter Limonade, ein Abendessen im Mai 2026 und die Gerichte bei einem Account, der Lokale auf Zypern vorstellt.",
       faq: [
         { q: "Gibt es in der Old Village Tavern jeden Abend Livemusik?", a: "Die Quellen unterscheiden sich: Ein Artikel von 2023 nennt jeden Abend ab 18:30 Uhr, CyprusAlive Musik dienstags, freitags und samstags und Tanz donnerstags und sonntags. Am besten bei der Reservierung nachfragen." },
         { q: "Was kostet das Meze in der Old Village Tavern?", a: "Der jüngste veröffentlichte Preis stammt von 2021: 18,90 € pro Person, Wein 15 € pro Flasche. Seitdem sind die Preise vermutlich gestiegen." },

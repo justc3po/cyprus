@@ -44,7 +44,7 @@ export const foodPl = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Posty z Instagrama</h2>
-<p>Strony restauracji pokazują posty z Instagrama jako karty z linkiem. Nic nie jest wczytywane z Instagrama, dopóki nie naciśniesz „Pokaż zdjęcia”. Wtedy posty są wczytywane w ramkach z serwerów Instagrama: Instagram (Meta Platforms) widzi Twój adres IP i może zapisywać pliki cookie w Twojej przeglądarce zgodnie z własną polityką prywatności. Linki do Instagrama otwierają post w serwisie Instagram.</p>`,
+<p>Nic nie jest wczytywane z Instagrama, dopóki nie naciśniesz „Pokaż zdjęcia”. Wtedy posty są wczytywane w ramkach z serwerów Instagrama: Instagram (Meta Platforms) widzi Twój adres IP i może zapisywać pliki cookie w Twojej przeglądarce zgodnie z własną polityką prywatności. Linki do Instagrama otwierają post w serwisie Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Cypryjska tawerna od 1976 roku",
@@ -78,6 +78,7 @@ export const foodPl = {
         DecOapSDPzZ: "Mięsne meze dla dwojga, opublikowane po rumuńsku przez gościa w październiku 2026 roku.",
         DfR8GKvDflE: "Koupepia: liście winorośli faszerowane ryżem i mielonym mięsem.",
       },
+      photosText: "Tawerna pokazuje swój stary kamienny dom i koupepię, blogerka kulinarna stifado i mieszany grill, a gość mięsne meze dla dwojga.",
       faq: [
         { q: "Czy Taverna Napa jest otwarta zimą?", a: "Nie. Sezon 2026 zakończył się 15 listopada, a według strony internetowej tawerna zostanie ponownie otwarta w marcu 2027 roku." },
         { q: "Czy w Taverna Napa trzeba rezerwować stolik?", a: "Warto. We wrześniu 2026 roku blogerka kulinarna zastała komplet o 20:00 w dzień powszedni, a goście bez rezerwacji musieli czekać albo byli odprawiani. Stoliki na ten sam dzień i dla grup powyżej 12 osób rezerwuje się telefonicznie." },
@@ -115,6 +116,7 @@ export const foodPl = {
         DgHlBFjjUl4: "Zestawienie pięciu tawern rybnych na Cyprze, które otwiera Vassos (po ukraińsku).",
         DdQbNCxDKce: "Poranek nad portem rybackim widziany z tawerny.",
       },
+      photosText: "Tawerna publikuje carpaccio z labraksa i poranki nad portem rybackim; goście dokładają homara nad wodą i zestawienie tawern rybnych na Cyprze, które otwiera Vassos.",
       faq: [
         { q: "Czy tawerna Vassos Psarolimano jest otwarta zimą?", a: "Tak. Tawerna pisze na Instagramie, że jest otwarta przez cały rok, a katalogi podają godziny od 11:00 do północy." },
         { q: "Jak liczona jest cena ryby w tawernie Vassos?", a: "Wybierasz rybę z lady, jest ważona, płacisz według wagi, a przyrządza się ją tak, jak sobie życzysz. Zapytaj o cenę, zanim zostanie przyrządzona." },
@@ -151,6 +153,7 @@ export const foodPl = {
         DYT0CgCDENC: "Zdjęcia z kolacji gościa w maju 2026 roku.",
         C2ac1ubt7rn: "Konto z katalogiem lokali na Cyprze dodaje tawernę, ze zdjęciami jedzenia (styczeń 2024).",
       },
+      photosText: "Są tu tylko zdjęcia gości, bo konto tawerny milczy od 2020 roku: szczegółowa recenzja z półmiskiem dipów, musaką i domową lemoniadą, kolacja z maja 2026 roku i jedzenie na koncie z katalogiem lokali na Cyprze.",
       faq: [
         { q: "Czy w Old Village Tavern muzyka na żywo gra co wieczór?", a: "Źródła się różnią: artykuł z 2023 roku mówi o każdym wieczorze od 18:30, CyprusAlive podaje muzykę we wtorki, piątki i soboty oraz tańce w czwartki i niedziele. Zapytaj przy rezerwacji." },
         { q: "Ile kosztuje meze w Old Village Tavern?", a: "Najnowsza opublikowana cena pochodzi z 2021 roku: 18,90 € od osoby, a wino 15 € za butelkę. Od tego czasu ceny prawdopodobnie wzrosły." },

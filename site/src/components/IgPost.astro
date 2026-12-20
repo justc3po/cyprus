@@ -1,10 +1,11 @@
 ---
 // One Instagram post as a tile: who posted it, a line of ours about what it shows, and when. The whole tile links to
-// the post on Instagram. Nothing is loaded from Instagram until the visitor presses the block's one "Show photos"
-// button (.ig-all, in FoodView): then every tile of that block turns into Instagram's own embed, side by side in a
+// the post on Instagram. The tiles sit in a hidden list: the block shows only our sentence about the posts and one
+// "Show photos" button (.ig-all, in FoodView). Nothing is loaded from Instagram until the visitor presses it: then
+// every post of that block turns into Instagram's own embed, side by side in a
 // scrolling strip (an iframe of instagram.com/p/<id>/embed/ without the caption, about 3 MB each with the photos, and
-// it may set Meta cookies; the privacy page says so). Without JavaScript the button stays hidden and the tiles stay
-// links; a post whose author turned embedding off (embed: false) stays a tile in the strip. Instagram's embed.js is not used: each iframe reports its height itself (postMessage MEASURE).
+// it may set Meta cookies; the privacy page says so). Without JavaScript the button stays hidden (the restaurant's
+// profile link stays in the facts box); a post whose author turned embedding off (embed: false) stays a tile in the strip. Instagram's embed.js is not used: each iframe reports its height itself (postMessage MEASURE).
 import type { IgPost } from "../data/food";
 import { LI, type Lang } from "../i18n";
 

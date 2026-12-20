@@ -44,7 +44,7 @@ export const foodHu = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagram-bejegyzések</h2>
-<p>Az éttermek oldalai az Instagram-bejegyzéseket linkkel ellátott kártyákként jelenítik meg. Az Instagramról semmi sem töltődik be, amíg meg nem nyomja a „Fotók megjelenítése” gombot. Ekkor a bejegyzések keretekben töltődnek be az Instagram szervereiről: az Instagram (Meta Platforms) látja az Ön IP-címét, és saját adatvédelmi szabályzata szerint sütiket tárolhat a böngészőjében. Az Instagramra mutató linkek az Instagram oldalán nyitják meg a bejegyzést.</p>`,
+<p>Az Instagramról semmi sem töltődik be, amíg meg nem nyomja a „Fotók megjelenítése” gombot. Ekkor a bejegyzések keretekben töltődnek be az Instagram szervereiről: az Instagram (Meta Platforms) látja az Ön IP-címét, és saját adatvédelmi szabályzata szerint sütiket tárolhat a böngészőjében. Az Instagramra mutató linkek az Instagram oldalán nyitják meg a bejegyzést.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Ciprusi taverna 1976 óta",
@@ -78,6 +78,7 @@ export const foodHu = {
         DecOapSDPzZ: "Húsos meze két főre, egy vendég román nyelvű bejegyzése 2026 októberéből.",
         DfR8GKvDflE: "Koupepia: rizzsel és darált hússal töltött szőlőlevél.",
       },
+      photosText: "A taverna a régi kőházát és a koupepiát mutatja, egy gasztroblogger stifadót és vegyes grilltálat, egy vendég pedig húsos mezét két főre.",
       faq: [
         { q: "Nyitva van télen a Taverna Napa?", a: "Nem. A 2026-os szezon november 15-én ért véget, és a taverna weboldala szerint 2027 márciusában nyit újra." },
         { q: "Taverna Napa: kell asztalt foglalni?", a: "Érdemes. 2026 szeptemberében egy gasztroblogger hétköznap 20 órakor teltházat talált, a foglalás nélküli vendégeknek várniuk kellett, vagy elküldték őket. Aznapi asztalt és 12 főnél nagyobb csoportot telefonon lehet foglalni." },
@@ -115,6 +116,7 @@ export const foodHu = {
         DgHlBFjjUl4: "Öt ciprusi halas taverna összeállítása, az élen a Vassos tavernával (ukrán nyelven).",
         DdQbNCxDKce: "Reggel a halászkikötő felett, a tavernából nézve.",
       },
+      photosText: "A taverna farkassügér-carpacciót és reggeleket posztol a halászkikötő felett; a vendégek homárt tesznek hozzá a víz mellől, valamint ciprusi halas tavernák összeállítását, az élen a Vassosszal.",
       faq: [
         { q: "Nyitva van télen a Vassos Psarolimano?", a: "Igen. A taverna az Instagramján azt írja, hogy egész évben nyitva van, az adatlapok szerint 11-től éjfélig." },
         { q: "Hogyan számolják el a halat a Vassos tavernában?", a: "A halat a pultnál választja ki, lemérik, súly szerint számolják el, és úgy készítik el, ahogy kéri. Az árat érdemes elkészítés előtt megkérdezni." },
@@ -151,6 +153,7 @@ export const foodHu = {
         DYT0CgCDENC: "Fotók egy vendég vacsorájáról, 2026 májusából.",
         C2ac1ubt7rn: "Egy ciprusi ajánlófiók felveszi a tavernát a listájára, ételfotókkal (2024. január).",
       },
+      photosText: "Itt csak vendégek fotói vannak, mert a taverna saját fiókja 2020 óta hallgat: részletes beszámoló mártogatós tállal, muszakával és házi limonádéval, egy 2026. májusi vacsora és az ételek egy ciprusi ajánlófiókban.",
       faq: [
         { q: "Old Village Tavern: minden este van élőzene?", a: "A források eltérnek: egy 2023-as cikk szerint minden este 18:30-tól, a CyprusAlive szerint zene kedden, pénteken és szombaton, tánc csütörtökön és vasárnap van. Foglaláskor érdemes rákérdezni." },
         { q: "Old Village Tavern: mennyibe kerül a meze?", a: "A legutóbbi közzétett ár 2021-es: fejenként 18,90 €, a bor üvegenként 15 €. Az árak azóta valószínűleg emelkedtek." },

@@ -44,7 +44,7 @@ export const foodFr = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Publications Instagram</h2>
-<p>Les pages des restaurants affichent des publications Instagram sous forme de cartes avec un lien. Rien n'est chargé depuis Instagram tant que vous n'appuyez pas sur « Afficher les photos ». Les publications sont alors chargées depuis les serveurs d'Instagram dans des cadres : Instagram (Meta Platforms) voit votre adresse IP et peut enregistrer des cookies dans votre navigateur selon sa propre politique de confidentialité. Les liens vers Instagram ouvrent la publication sur le site d'Instagram.</p>`,
+<p>Rien n'est chargé depuis Instagram tant que vous n'appuyez pas sur « Afficher les photos ». Les publications sont alors chargées depuis les serveurs d'Instagram dans des cadres : Instagram (Meta Platforms) voit votre adresse IP et peut enregistrer des cookies dans votre navigateur selon sa propre politique de confidentialité. Les liens vers Instagram ouvrent la publication sur le site d'Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Taverne chypriote depuis 1976",
@@ -78,6 +78,7 @@ export const foodFr = {
         DecOapSDPzZ: "Le meze de viande pour deux, publié en roumain par un client en octobre 2026.",
         DfR8GKvDflE: "Koupepia : feuilles de vigne farcies de riz et de viande hachée.",
       },
+      photosText: "La taverne montre sa vieille maison en pierre et ses koupepia, une blogueuse culinaire le stifado et une grillade mixte, et un client le meze de viande pour deux.",
       faq: [
         { q: "Taverna Napa est-elle ouverte en hiver ?", a: "Non. La saison 2026 s'est terminée le 15 novembre, et le site de la taverne annonce une réouverture en mars 2027." },
         { q: "Faut-il réserver à Taverna Napa ?", a: "C'est plus prudent. En septembre 2026, une blogueuse culinaire l'a trouvée pleine à 20 h un jour de semaine, et les clients sans réservation ont dû attendre ou ont été refusés. Les tables pour le jour même et les groupes de plus de 12 personnes se réservent par téléphone." },
@@ -115,6 +116,7 @@ export const foodFr = {
         DgHlBFjjUl4: "Une sélection de cinq tavernes de poisson à Chypre qui commence par Vassos (en ukrainien).",
         DdQbNCxDKce: "Le matin sur le port de pêche, vu depuis la taverne.",
       },
+      photosText: "La taverne publie du carpaccio de bar et des matins sur le port de pêche ; des clients ajoutent un homard au bord de l'eau et une sélection de tavernes de poisson à Chypre qui commence par Vassos.",
       faq: [
         { q: "Vassos Psarolimano est-il ouvert en hiver ?", a: "Oui. La taverne indique sur son Instagram qu'elle est ouverte toute l'année, et les fiches donnent des horaires de 11 h à minuit." },
         { q: "Comment le poisson est-il facturé chez Vassos ?", a: "Vous choisissez un poisson à l'étal ; il est pesé, facturé au poids et cuisiné comme vous le souhaitez. Demandez le prix avant la cuisson." },
@@ -151,6 +153,7 @@ export const foodFr = {
         DYT0CgCDENC: "Photos du dîner d'un client en mai 2026.",
         C2ac1ubt7rn: "Un compte de bonnes adresses à Chypre ajoute la taverne, avec des photos des plats (janvier 2024).",
       },
+      photosText: "Uniquement des photos de clients, car le compte de la taverne ne publie plus rien depuis 2020 : un avis détaillé avec plateau de dips, moussaka et limonade maison, un dîner en mai 2026 et les plats sur un compte de bonnes adresses à Chypre.",
       faq: [
         { q: "Y a-t-il de la musique live tous les soirs à Old Village Tavern ?", a: "Les sources divergent : un article de 2023 parle de tous les soirs à partir de 18 h 30, CyprusAlive annonce de la musique les mardis, vendredis et samedis, et des danses les jeudis et dimanches. Renseignez-vous en réservant." },
         { q: "Combien coûte le meze à Old Village Tavern ?", a: "Le dernier prix publié date de 2021 : 18,90 € par personne, et 15 € la bouteille de vin. Les prix ont probablement augmenté depuis." },

@@ -44,7 +44,7 @@ export const foodSv = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagraminlägg</h2>
-<p>Restaurangsidorna visar Instagraminlägg som kort med en länk. Ingenting laddas från Instagram förrän du trycker på ”Visa bilderna”. Då laddas inläggen från Instagrams servrar i ramar: Instagram (Meta Platforms) ser din IP-adress och kan lagra cookies i din webbläsare enligt sin egen integritetspolicy. Länkar till Instagram öppnar inlägget på Instagrams webbplats.</p>`,
+<p>Ingenting laddas från Instagram förrän du trycker på ”Visa bilderna”. Då laddas inläggen från Instagrams servrar i ramar: Instagram (Meta Platforms) ser din IP-adress och kan lagra cookies i din webbläsare enligt sin egen integritetspolicy. Länkar till Instagram öppnar inlägget på Instagrams webbplats.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Cypriotisk taverna sedan 1976",
@@ -78,6 +78,7 @@ export const foodSv = {
         DecOapSDPzZ: "Köttmeze för två, upplagd på rumänska av en gäst i oktober 2026.",
         DfR8GKvDflE: "Koupepia: vinblad fyllda med ris och köttfärs.",
       },
+      photosText: "Tavernan visar sitt gamla stenhus och koupepia, en matbloggare stifado och blandad grill, och en gäst köttmeze för två.",
       faq: [
         { q: "Har Taverna Napa öppet på vintern?", a: "Nej. Säsongen 2026 tog slut den 15 november, och enligt tavernans webbplats öppnar den igen i mars 2027." },
         { q: "Behöver jag boka bord på Taverna Napa?", a: "Det är klokt. I september 2026 var det fullt kl. 20 en vardag när en matbloggare kom, och gäster utan bokning fick vänta eller avvisades. Bord samma dag och sällskap på fler än 12 personer bokas per telefon." },
@@ -115,6 +116,7 @@ export const foodSv = {
         DgHlBFjjUl4: "En sammanställning av fem fisktavernor på Cypern som börjar med Vassos (på ukrainska).",
         DdQbNCxDKce: "Morgon över fiskehamnen, sedd från tavernan.",
       },
+      photosText: "Tavernan lägger upp carpaccio på havsabborre och morgnar över fiskehamnen; gäster bidrar med hummer vid vattnet och en sammanställning av fisktavernor på Cypern som börjar med Vassos.",
       faq: [
         { q: "Har Vassos Psarolimano öppet på vintern?", a: "Ja. Tavernan skriver på sitt Instagram att den har öppet året runt, och listningar anger öppettider från kl. 11 till midnatt." },
         { q: "Hur prissätts fisken på Vassos?", a: "Du väljer en fisk i disken, den vägs, debiteras efter vikt och tillagas som du vill. Fråga om priset innan den tillagas." },
@@ -151,6 +153,7 @@ export const foodSv = {
         DYT0CgCDENC: "Bilder från en gästs middag i maj 2026.",
         C2ac1ubt7rn: "Ett konto som listar ställen på Cypern lägger till tavernan, med bilder på maten (januari 2024).",
       },
+      photosText: "Här finns bara gästers bilder, eftersom tavernans eget konto har varit tyst sedan 2020: en utförlig recension med dipptallrik, moussaka och hemgjord lemonad, en middag i maj 2026 och maten hos ett konto som listar ställen på Cypern.",
       faq: [
         { q: "Är det livemusik på Old Village Tavern varje kväll?", a: "Källorna skiljer sig åt: en artikel från 2023 säger varje kväll från kl. 18.30, CyprusAlive anger musik tisdagar, fredagar och lördagar och dans torsdagar och söndagar. Fråga när du bokar." },
         { q: "Vad kostar mezen på Old Village Tavern?", a: "Det senast publicerade priset är från 2021: 18,90 € per person, och vin för 15 € flaskan. Priserna har troligen gått upp sedan dess." },
