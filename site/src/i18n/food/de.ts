@@ -13,7 +13,7 @@ export const foodDe = {
     howH: "Wie diese Seiten entstehen",
     how: [
       "Wir haben in diesen Lokalen nicht im Auftrag des Portals gegessen und bewerten sie nicht. Jede Seite trägt zusammen, was das Restaurant über sich selbst sagt, was Gäste und Food-Blogger gepostet haben und was in veröffentlichten Kritiken steht; alle Quellen sind unten auf der Seite aufgeführt.",
-      "Die Fotos bleiben auf Instagram. Ein Beitrag erscheint auf der Seite erst nach einem Klick auf die Schaltfläche seiner Karte; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
       "Viele Lokale in Ayia Napa schließen über den Winter. Das steht auf jeder Seite, zusammen mit dem Datum der letzten Prüfung.",
     ],
   },
@@ -27,11 +27,9 @@ export const foodDe = {
     website: "Website",
     checked: (d: S) => `Stand: ${d}. Öffnungszeiten ändern sich: vor dem Besuch am besten auf dem Instagram-Konto des Restaurants nachsehen.`,
     photosH: (n: S) => `${n} auf Instagram`,
-    photosNote: "Die Fotos gehören ihren Urhebern und bleiben auf Instagram. Ein Beitrag wird erst nach einem Klick auf „Beitrag anzeigen“ geladen: Ab dann sieht Instagram (Meta) den Besuch und kann Cookies setzen.",
     own: "Beitrag des Restaurants",
     guest: "Beitrag eines Gastes",
-    load: "Beitrag anzeigen",
-    open: "Auf Instagram öffnen",
+    load: "Fotos anzeigen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",
@@ -46,7 +44,7 @@ export const foodDe = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagram-Beiträge</h2>
-<p>Die Restaurantseiten zeigen Instagram-Beiträge als Karten mit Link. Von Instagram wird nichts geladen, bis auf einer Karte „Beitrag anzeigen“ geklickt wird. Dann wird dieser Beitrag in einem Rahmen von den Servern von Instagram geladen: Instagram (Meta Platforms) sieht die IP-Adresse und kann nach seinen eigenen Datenschutzbestimmungen Cookies im Browser speichern. Links zu Instagram öffnen den Beitrag auf der Website von Instagram.</p>`,
+<p>Die Restaurantseiten zeigen Instagram-Beiträge als Karten mit Link. Von Instagram wird nichts geladen, bis auf „Fotos anzeigen“ geklickt wird. Dann werden die Beiträge in Rahmen von den Servern von Instagram geladen: Instagram (Meta Platforms) sieht die IP-Adresse und kann nach seinen eigenen Datenschutzbestimmungen Cookies im Browser speichern. Links zu Instagram öffnen den Beitrag auf der Website von Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Zyprische Taverne seit 1976",

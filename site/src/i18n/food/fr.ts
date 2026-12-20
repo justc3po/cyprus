@@ -13,7 +13,7 @@ export const foodFr = {
     howH: "Comment ces pages sont faites",
     how: [
       "Nous n'avons pas mangé dans ces établissements au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce que le restaurant dit de lui-même, ce qu'ont publié ses clients et des blogueurs culinaires, ainsi que des critiques parues, et toutes les sources sont listées en bas de page.",
-      "Les photos restent sur Instagram. Une publication n'apparaît sur la page que lorsque vous appuyez sur le bouton de sa carte ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
       "Beaucoup d'établissements d'Ayia Napa ferment pour l'hiver. Nous l'indiquons sur chaque page, avec la date de notre dernière vérification.",
     ],
   },
@@ -27,11 +27,9 @@ export const foodFr = {
     website: "Site web",
     checked: (d: S) => `Vérifié le ${d}. Les horaires changent : consultez l'Instagram du restaurant avant d'y aller.`,
     photosH: (n: S) => `${n} sur Instagram`,
-    photosNote: "Les photos appartiennent à leurs auteurs et restent sur Instagram. Une publication ne se charge que lorsque vous appuyez sur « Afficher la publication » : à partir de là, Instagram (Meta) voit votre visite et peut déposer des cookies.",
     own: "Publication du restaurant",
     guest: "Publication d'un client",
-    load: "Afficher la publication",
-    open: "Ouvrir sur Instagram",
+    load: "Afficher les photos",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",
@@ -46,7 +44,7 @@ export const foodFr = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Publications Instagram</h2>
-<p>Les pages des restaurants affichent des publications Instagram sous forme de cartes avec un lien. Rien n'est chargé depuis Instagram tant que vous n'appuyez pas sur « Afficher la publication » sur une carte. Cette publication est alors chargée depuis les serveurs d'Instagram dans un cadre : Instagram (Meta Platforms) voit votre adresse IP et peut enregistrer des cookies dans votre navigateur selon sa propre politique de confidentialité. Les liens vers Instagram ouvrent la publication sur le site d'Instagram.</p>`,
+<p>Les pages des restaurants affichent des publications Instagram sous forme de cartes avec un lien. Rien n'est chargé depuis Instagram tant que vous n'appuyez pas sur « Afficher les photos ». Les publications sont alors chargées depuis les serveurs d'Instagram dans des cadres : Instagram (Meta Platforms) voit votre adresse IP et peut enregistrer des cookies dans votre navigateur selon sa propre politique de confidentialité. Les liens vers Instagram ouvrent la publication sur le site d'Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Taverne chypriote depuis 1976",

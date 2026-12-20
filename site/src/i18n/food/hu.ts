@@ -13,7 +13,7 @@ export const foodHu = {
     howH: "Hogyan készülnek ezek az oldalak",
     how: [
       "Ezeken a helyeken nem ettünk a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, amit az étterem saját magáról mond, amit a vendégei és gasztrobloggerek közzétettek, valamint a megjelent kritikákat; minden forrás fel van sorolva az oldal alján.",
-      "A fotók az Instagramon maradnak. Egy bejegyzés csak akkor jelenik meg az oldalon, ha megnyomja a kártyáján lévő gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
       "Ayia Napa sok vendéglátóhelye télre bezár. Ezt minden oldalon jelezzük, az utolsó ellenőrzés dátumával együtt.",
     ],
   },
@@ -27,11 +27,9 @@ export const foodHu = {
     website: "Weboldal",
     checked: (d: S) => `Ellenőrizve: ${d}. A nyitvatartás változhat: indulás előtt érdemes megnézni az étterem Instagramját.`,
     photosH: (n: S) => `${n} az Instagramon`,
-    photosNote: "A fotók a szerzőik tulajdonában vannak, és az Instagramon maradnak. Egy bejegyzés csak akkor töltődik be, ha megnyomja a „Bejegyzés megjelenítése” gombot: onnantól az Instagram (Meta) látja a látogatását, és sütiket helyezhet el.",
     own: "Az étterem bejegyzése",
     guest: "Vendég bejegyzése",
-    load: "Bejegyzés megjelenítése",
-    open: "Megnyitás az Instagramon",
+    load: "Fotók megjelenítése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",
@@ -46,7 +44,7 @@ export const foodHu = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagram-bejegyzések</h2>
-<p>Az éttermek oldalai az Instagram-bejegyzéseket linkkel ellátott kártyákként jelenítik meg. Az Instagramról semmi sem töltődik be, amíg meg nem nyomja egy kártyán a „Bejegyzés megjelenítése” gombot. Ekkor az adott bejegyzés egy keretben töltődik be az Instagram szervereiről: az Instagram (Meta Platforms) látja az Ön IP-címét, és saját adatvédelmi szabályzata szerint sütiket tárolhat a böngészőjében. Az Instagramra mutató linkek az Instagram oldalán nyitják meg a bejegyzést.</p>`,
+<p>Az éttermek oldalai az Instagram-bejegyzéseket linkkel ellátott kártyákként jelenítik meg. Az Instagramról semmi sem töltődik be, amíg meg nem nyomja a „Fotók megjelenítése” gombot. Ekkor a bejegyzések keretekben töltődnek be az Instagram szervereiről: az Instagram (Meta Platforms) látja az Ön IP-címét, és saját adatvédelmi szabályzata szerint sütiket tárolhat a böngészőjében. Az Instagramra mutató linkek az Instagram oldalán nyitják meg a bejegyzést.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Ciprusi taverna 1976 óta",

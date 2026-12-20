@@ -1,6 +1,6 @@
 // Restaurants of Ayia Napa: facts that do not depend on the language (texts are in src/i18n/food/<lang>.ts).
 // Every fact comes from the restaurant's own pages or a published source listed in `sources`; nothing from our own
-// visits (we have not eaten there). Photos stay on Instagram: a post is shown as a card that loads Instagram's own
+// visits (we have not eaten there). Photos stay on Instagram: a post is shown as a tile that loads Instagram's own
 // embed only after a click (components/IgPost.astro), so the page itself makes no requests to Instagram.
 // Research notes: site/research/ayia-napa-restaurants.md.
 
@@ -14,6 +14,9 @@ export interface IgPost {
   /** the restaurant's own account (true) or a guest / blogger (false) */
   own: boolean;
   reel?: boolean;
+  /** false when the author turned embedding off: Instagram's embed shows "link may be broken", so after "Show photos"
+   *  the post stays a tile with a link */
+  embed?: false;
 }
 export type SourceKind = "own" | "site" | "instagram" | "review" | "guide" | "listing";
 export interface Source { kind: SourceKind; name: string; url: string; date?: string }
@@ -53,7 +56,7 @@ export const FOOD: Restaurant[] = [
     posts: [
       { id: "DfHo-1PAdnD", by: "tavernanapaest.1976", date: "2026-10-30", own: true, reel: true },
       { id: "DdoqwergCKe", by: "dinetraveledit", date: "2026-09-23", own: false },
-      { id: "DecOapSDPzZ", by: "sznt_noemi", date: "2026-10-13", own: false },
+      { id: "DecOapSDPzZ", by: "sznt_noemi", date: "2026-10-13", own: false, embed: false },
       { id: "DfR8GKvDflE", by: "tavernanapaest.1976", date: "2026-11-03", own: true },
     ],
     sources: [
@@ -76,7 +79,7 @@ export const FOOD: Restaurant[] = [
     ig: "vassos_psarolimano",
     posts: [
       { id: "DdqkSnKjmTU", by: "vassos_psarolimano", date: "2026-09-24", own: true },
-      { id: "DgXQ_LciAJh", by: "magdaormagie", date: "2026-11-30", own: false },
+      { id: "DgXQ_LciAJh", by: "magdaormagie", date: "2026-11-30", own: false, embed: false },
       { id: "DgHlBFjjUl4", by: "womenshub.cyprus", date: "2026-11-24", own: false },
       { id: "DdQbNCxDKce", by: "vassos_psarolimano", date: "2026-09-13", own: true },
     ],
@@ -100,7 +103,7 @@ export const FOOD: Restaurant[] = [
     site: "https://oldvillagetavern.com/",
     posts: [
       { id: "C1KreTssxqh", by: "anjoon_foodsta", date: "2023-12-22", own: false },
-      { id: "DYT0CgCDENC", by: "kristal_inna", date: "2026-05-13", own: false },
+      { id: "DYT0CgCDENC", by: "kristal_inna", date: "2026-05-13", own: false, embed: false },
       { id: "C2ac1ubt7rn", by: "whatsincypruscy", date: "2024-01-22", own: false },
     ],
     sources: [

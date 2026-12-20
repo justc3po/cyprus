@@ -46,7 +46,7 @@ export const portalDe = {
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, der Felsen der Aphrodite, an der Südküste bei Paphos",
     "weather-konnos": "Die Konnos-Bucht bei Ayia Napa an einem sonnigen Tag",
-    "rent-troodos-road": "Eine Straße durch Kiefernwald im Troodos-Gebirge",
+    "rent-road-faleia": "Ein roter Pick-up auf einer kurvigen Straße durch grüne Frühlingshügel bei Faleia",
     "food-meze": "Zyprische Meze: gegrilltes Fleisch, Salate und Dips auf einem Tavernentisch",
     "winter-troodos": "Das Troodos-Gebirge, vom Berg Tripylos aus gesehen",
     "spring-akamas": "Die Amphitheater-Bucht auf der Akamas-Halbinsel nach einem Sturm",

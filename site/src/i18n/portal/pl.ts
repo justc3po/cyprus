@@ -50,7 +50,7 @@ export const portalPl = {
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, skała Afrodyty, na południowym wybrzeżu w pobliżu Pafos",
     "weather-konnos": "Zatoka Konnos koło Ayia Napy w słoneczny dzień",
-    "rent-troodos-road": "Droga przez las sosnowy w górach Troodos",
+    "rent-road-faleia": "Czerwony pikap na krętej drodze wśród zielonych wiosennych wzgórz koło Falii",
     "food-meze": "Cypryjskie meze: mięso z grilla, sałatki i dipy na stole w tawernie",
     "winter-troodos": "Góry Troodos widziane ze szczytu Tripylos",
     "spring-akamas": "Zatoka Amfiteatr na półwyspie Akamas po burzy",

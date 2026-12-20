@@ -1,10 +1,10 @@
-// Photos of the home page: Wikimedia Commons, free licences. Each one is credited on the page (author, licence, link)
+// Photos of the home page: Wikimedia Commons, free licences (the car rental card uses the site owner's own photo,
+// rent-road-faleia.jpg, so it has no entry here). Each one is credited on the page (author, licence, link)
 // as the licence requires; files are resized and cropped for the web (an adaptation under the same licence).
 export interface Photo { slug: string; title: string; author: string; license: string; licenseUrl: string; page: string }
 export const PHOTOS: Record<string, Photo> = {
   "hero-petra-tou-romiou": {"slug": "hero-petra-tou-romiou", "title": "Roca de Afrodita, Chipre, 2021-12-10, DD 65.jpg", "author": "Diego Delso", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:Roca_de_Afrodita,_Chipre,_2021-12-10,_DD_65.jpg"},
   "weather-konnos": {"slug": "weather-konnos", "title": "Konnos Beach 5.jpg", "author": "kallerna", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:Konnos_Beach_5.jpg"},
-  "rent-troodos-road": {"slug": "rent-troodos-road", "title": "Forest road in Troodos Mountains, Cyprus.jpg", "author": "Michal Klajban", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:Forest_road_in_Troodos_Mountains,_Cyprus.jpg"},
   "food-meze": {"slug": "food-meze", "title": "Vin et gastronomie chypriotes.jpg", "author": "Cyprus Tourism CH", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "page": "https://commons.wikimedia.org/wiki/File:Vin_et_gastronomie_chypriotes.jpg"},
   "winter-troodos": {"slug": "winter-troodos", "title": "Troodos Mountains from Mt Tripylos, Cyprus.jpg", "author": "Michal Klajban", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:Troodos_Mountains_from_Mt_Tripylos,_Cyprus.jpg"},
   "spring-akamas": {"slug": "spring-akamas", "title": "Amphitheatre Bay after a storm, Akamas Peninsula, Cyprus.jpg", "author": "Michal Klajban", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "page": "https://commons.wikimedia.org/wiki/File:Amphitheatre_Bay_after_a_storm,_Akamas_Peninsula,_Cyprus.jpg"},

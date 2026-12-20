@@ -51,7 +51,7 @@ export const portalHu = {
   alt: {
     "hero-petra-tou-romiou": "A Petra tou Romiou, Aphrodité sziklája a déli parton, Paphos közelében",
     "weather-konnos": "A Konnos-öböl Ayia Napa közelében egy napsütéses napon",
-    "rent-troodos-road": "Út a fenyőerdőn át a Troodos-hegységben",
+    "rent-road-faleia": "Piros pickup kanyargós úton zöld tavaszi dombok között Faleia közelében",
     "food-meze": "Ciprusi meze: grillezett hús, saláták és mártogatósok egy taverna asztalán",
     "winter-troodos": "A Troodos-hegység a Tripylos-hegyről nézve",
     "spring-akamas": "Az Amfiteátrum-öböl az Akamas-félszigeten egy vihar után",

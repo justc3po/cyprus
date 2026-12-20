@@ -43,7 +43,7 @@ const now = new Date().getMonth(), cur = SEASONS.findIndex((ms) => ms.includes(n
 // Section cards and towns
 const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
-  ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-troodos-road") }] : []),
+  ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: h.entries.food.t, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
 ];
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)

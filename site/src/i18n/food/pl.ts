@@ -13,7 +13,7 @@ export const foodPl = {
     howH: "Jak powstają te strony",
     how: [
       "Nie jedliśmy w tych miejscach w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co restauracja mówi o sobie, co publikowali jej goście i blogerzy kulinarni, oraz opublikowane recenzje, a wszystkie źródła są wymienione na dole strony.",
-      "Zdjęcia zostają na Instagramie. Post pojawia się na stronie dopiero po naciśnięciu przycisku na jego karcie; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
       "Wiele lokali w Ayia Napie zamyka się na zimę. Zaznaczamy to na każdej stronie wraz z datą ostatniego sprawdzenia.",
     ],
   },
@@ -27,11 +27,9 @@ export const foodPl = {
     website: "Strona internetowa",
     checked: (d: S) => `Sprawdzono: ${d}. Godziny otwarcia się zmieniają – przed wizytą zajrzyj na Instagram restauracji.`,
     photosH: (n: S) => `${n} na Instagramie`,
-    photosNote: "Zdjęcia należą do ich autorów i pozostają na Instagramie. Post wczytuje się dopiero po naciśnięciu „Pokaż post”: od tej chwili Instagram (Meta) widzi Twoją wizytę i może zapisywać pliki cookie.",
     own: "Post restauracji",
     guest: "Post gościa",
-    load: "Pokaż post",
-    open: "Otwórz na Instagramie",
+    load: "Pokaż zdjęcia",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",
@@ -46,7 +44,7 @@ export const foodPl = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Posty z Instagrama</h2>
-<p>Strony restauracji pokazują posty z Instagrama jako karty z linkiem. Nic nie jest wczytywane z Instagrama, dopóki nie naciśniesz „Pokaż post” na karcie. Wtedy ten post jest wczytywany w ramce z serwerów Instagrama: Instagram (Meta Platforms) widzi Twój adres IP i może zapisywać pliki cookie w Twojej przeglądarce zgodnie z własną polityką prywatności. Linki do Instagrama otwierają post w serwisie Instagram.</p>`,
+<p>Strony restauracji pokazują posty z Instagrama jako karty z linkiem. Nic nie jest wczytywane z Instagrama, dopóki nie naciśniesz „Pokaż zdjęcia”. Wtedy posty są wczytywane w ramkach z serwerów Instagrama: Instagram (Meta Platforms) widzi Twój adres IP i może zapisywać pliki cookie w Twojej przeglądarce zgodnie z własną polityką prywatności. Linki do Instagrama otwierają post w serwisie Instagram.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Cypryjska tawerna od 1976 roku",

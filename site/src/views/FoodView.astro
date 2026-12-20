@@ -44,7 +44,7 @@ const listLd = !r && {
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
 const og = `${BASE}/og/${lang}/food-${page.slug || "ayia-napa"}.png`;
 const others = FOOD_PAGES.filter((p) => p.r && p.slug !== page.slug);
-const igWords = { own: u.own, guest: u.guest, load: u.load, open: u.open, frame: u.frame };
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={title} description={desc} path={urlFood(lang, page.slug)} alt={alt} og={og} jsonld={jsonld}>
   <header class="top">
@@ -83,8 +83,10 @@ const igWords = { own: u.own, guest: u.guest, load: u.load, open: u.open, frame:
     </div>
 
     <section class="card pad photos" aria-labelledby="ig-h">
-      <h2 id="ig-h">{u.photosH(r.name)}</h2>
-      <p class="meta">{u.photosNote}</p>
+      <div class="ighead">
+        <h2 id="ig-h">{u.photosH(r.name)}</h2>
+        <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      </div>
       <ul class="iggrid">
         {r.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}
       </ul>
@@ -137,7 +139,11 @@ const igWords = { own: u.own, guest: u.guest, load: u.load, open: u.open, frame:
   .facts dd { margin: 0; overflow-wrap: anywhere }
   .facts .meta, .photos > .meta { margin: 0 }
   .photos { display: flex; flex-direction: column; gap: 12px }
-  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: start }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .ighead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-bottom: 4px }
+  .ighead h2 { margin: 0 }
+  .ig-all { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
   .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
   .rlist li { display: flex; flex-direction: column; gap: 6px }

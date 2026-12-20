@@ -53,7 +53,7 @@ export const portalRo = {
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, stânca Afroditei, pe coasta de sud, lângă Paphos",
     "weather-konnos": "Golful Konnos, lângă Ayia Napa, într-o zi însorită",
-    "rent-troodos-road": "Un drum prin pădurea de pini din munții Troodos",
+    "rent-road-faleia": "O camionetă roșie pe un drum șerpuit printre dealuri verzi de primăvară, lângă Faleia",
     "food-meze": "Meze cipriot: carne la grătar, salate și sosuri pe masa unei taverne",
     "winter-troodos": "Munții Troodos văzuți de pe muntele Tripylos",
     "spring-akamas": "Golful Amfiteatru din peninsula Akamas, după o furtună",

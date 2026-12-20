@@ -46,7 +46,7 @@ export const portalSv = {
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, Afroditeklippan, på sydkusten nära Pafos",
     "weather-konnos": "Konnos Bay nära Ayia Napa en solig dag",
-    "rent-troodos-road": "En väg genom tallskog i Troodosbergen",
+    "rent-road-faleia": "En röd pickup på en slingrande väg genom gröna vårkullar vid Faleia",
     "food-meze": "Cypriotisk meze: grillat kött, sallader och dippsåser på ett tavernabord",
     "winter-troodos": "Troodosbergen sedda från berget Tripylos",
     "spring-akamas": "Amphitheatre Bay på Akamashalvön efter en storm",

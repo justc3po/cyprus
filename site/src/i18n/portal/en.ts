@@ -49,7 +49,7 @@ export const portalEn = {
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, the rock of Aphrodite, on the south coast near Paphos",
     "weather-konnos": "Konnos Bay near Ayia Napa on a sunny day",
-    "rent-troodos-road": "A road through pine forest in the Troodos Mountains",
+    "rent-road-faleia": "A red pickup on a winding road through green spring hills near Faleia",
     "food-meze": "Cypriot meze: grilled meat, salads and dips on a taverna table",
     "winter-troodos": "The Troodos Mountains seen from Mount Tripylos",
     "spring-akamas": "Amphitheatre Bay on the Akamas Peninsula after a storm",

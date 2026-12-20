@@ -34,7 +34,7 @@ export const foodEn = {
     howH: "How these pages are made",
     how: [
       "We have not eaten at these places on the portal's behalf, and we do not rate them. Each page brings together what the restaurant says about itself, what its guests and food bloggers posted, and published reviews, and every source is listed at the bottom of the page.",
-      "Photos stay on Instagram. A post appears on the page only when you press the button on its card; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. The posts appear on the page only when you press “Show photos”; until then the page loads nothing from Instagram.",
       "Many places in Ayia Napa close for the winter. We note it on each page, with the date we last checked.",
     ],
   },
@@ -48,11 +48,9 @@ export const foodEn = {
     website: "Website",
     checked: (d: S) => `Checked on ${d}. Hours change: look at the restaurant's Instagram before you go.`,
     photosH: (n: S) => `${n} on Instagram`,
-    photosNote: "The photos belong to their authors and stay on Instagram. A post loads only when you press “Show post”: from then on Instagram (Meta) sees your visit and may set cookies.",
     own: "Restaurant's post",
     guest: "Guest's post",
-    load: "Show post",
-    open: "Open on Instagram",
+    load: "Show photos",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",
@@ -67,7 +65,7 @@ export const foodEn = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagram posts</h2>
-<p>Restaurant pages show Instagram posts as cards with a link. Nothing is loaded from Instagram until you press “Show post” on a card. Then that post is loaded from Instagram's servers in a frame: Instagram (Meta Platforms) sees your IP address and may store cookies in your browser under its own privacy policy. Links to Instagram open the post on Instagram's site.</p>`,
+<p>Restaurant pages show Instagram posts as cards with a link. Nothing is loaded from Instagram until you press “Show photos”. Then the posts are loaded from Instagram's servers in frames: Instagram (Meta Platforms) sees your IP address and may store cookies in your browser under its own privacy policy. Links to Instagram open the post on Instagram's site.</p>`,
   r: {
     "taverna-napa": {
       kicker: "Cypriot tavern since 1976",
