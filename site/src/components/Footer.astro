@@ -5,6 +5,8 @@ import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWNS, tt, urlFood, urlTown } from "../lib/food";
 import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
+import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
+import { pt } from "../lib/portal";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang];
@@ -38,7 +40,7 @@ const t = T[lang];
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>
-          <ul><li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li></ul>
+          <ul>{UPDATES_ON && <li><a href={urlUpdates(lang)}>{UPD[lang].nav}</a></li>}{UPDATES_ON && <li><a href={`${urlUpdates(lang)}#photos`}>{pt(lang).photosH}</a></li>}<li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li></ul>
         </div>
       </nav>
       <p class="fsrc">{t.source(PERIOD, SEA_PERIOD)} {t.uvSource(UV_PERIOD)}

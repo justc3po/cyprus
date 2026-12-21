@@ -1,0 +1,37 @@
+// "Site updates" page (/updates/): the dictionary per language, the list and the links of each update.
+// Published only when every language of the site has a dictionary (UPDATES_ON), so hreflang is always complete.
+import { prefix, T, urlHome, type Lang } from "./climate";
+import { urlMethod } from "./pages";
+import { R as RENT, urlRent } from "./rental";
+import { F as FOOD, urlFood } from "./food";
+import { B as BIKES, RULES, urlBikes, urlRules } from "./bikes";
+import { LANGS } from "../i18n";
+import { UPDATES_TEXT, type UpdatesDict } from "../i18n/updates";
+import { UPDATES, type Update, type UpdateLink } from "../data/updates";
+
+export const U = UPDATES_TEXT as Record<Lang, UpdatesDict>;
+export const UPDATES_ON = LANGS.every((l) => U[l.code] && UPDATES.every((u) => U[l.code].items[u.id]));
+export const urlUpdates = (lang: Lang) => `${prefix(lang)}/updates/`;
+
+/** Links of one update in a language: only sections that exist in it. */
+export function updateLinks(u: Update, lang: Lang): { href: string; label: string }[] {
+  const t = T[lang];
+  const one = (k: UpdateLink) => {
+    switch (k) {
+      case "weather": return { href: urlHome(lang), label: t.weather };
+      case "method": return { href: urlMethod(lang), label: t.ui.links.method };
+      case "rent": return RENT[lang] ? { href: urlRent(lang), label: RENT[lang].nav } : null;
+      case "food": return FOOD[lang] ? { href: urlFood(lang), label: FOOD[lang].nav } : null;
+      case "bikes": return BIKES[lang] ? { href: urlBikes(lang), label: BIKES[lang].nav } : null;
+      case "rules": return BIKES[lang] && RULES ? { href: urlRules(lang), label: BIKES[lang].rules.crumb } : null;
+    }
+  };
+  return u.links.map(one).filter((x): x is { href: string; label: string } => !!x);
+}
+
+/** Updates grouped by date, newest first. */
+export const UPDATE_DAYS = UPDATES.reduce<{ date: string; items: Update[] }[]>((days, u) => {
+  const last = days[days.length - 1];
+  if (last?.date === u.date) last.items.push(u); else days.push({ date: u.date, items: [u] });
+  return days;
+}, []);

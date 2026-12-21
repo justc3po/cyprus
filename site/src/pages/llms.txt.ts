@@ -8,6 +8,7 @@ import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, st
 import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR } from "../lib/food";
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { pt } from "../lib/portal";
+import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
 
 export const GET: APIRoute = ({ site }) => {
   const a = (p: string) => new URL(p, site).href;
@@ -67,6 +68,7 @@ export const GET: APIRoute = ({ site }) => {
     `- [cyprus-car-rental.csv](${a(`${base}/data/cyprus-car-rental.csv`)}): car rental snapshot by town and airport`,
     "",
     "## Optional",
+    ...(UPDATES_ON ? [`- [${U.en.title}](${a(urlUpdates("en"))}): what was added and when, newest first; last update ${UPDATE_DAYS[0].date}`] : []),
     `- [Sitemap](${a(`${base}/sitemap-index.xml`)}): every page in every language`,
     "",
   ];

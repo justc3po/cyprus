@@ -10,7 +10,6 @@ import { websiteLd, when, islandVerdicts } from "../lib/seo";
 import { urlBest, urlSea } from "../lib/pages";
 import { R as RENT, CITIES, money, urlRent } from "../lib/rental";
 import { F as FOOD, RESTAURANTS, urlFood } from "../lib/food";
-import { PHOTOS } from "../data/photos";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
 
@@ -19,8 +18,7 @@ const { lang } = Astro.props;
 const t = T[lang], h = pt(lang), fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const files = import.meta.glob<ImageMetadata>("../assets/photos/*.jpg", { eager: true, import: "default" });
 const img = (slug: string) => files[`../assets/photos/${slug}.jpg`];
-const used: string[] = [];
-const photo = (slug: string) => { used.push(slug); return { src: img(slug), alt: h.alt[slug] ?? "" }; };
+const photo = (slug: string) => ({ src: img(slug), alt: h.alt[slug] ?? "" });
 
 // Numbers
 const F = (v: number | null, d = 0) => fmt(v, lang, d);
@@ -48,7 +46,6 @@ const entries = [
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p);
 const hero = photo("hero-petra-tou-romiou");
-const credits = [...new Set(used)].map((s) => PHOTOS[s]).filter(Boolean);
 const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPortal(lang), Astro.site).href };
 ---
 <Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site]} shell="home">
@@ -158,15 +155,6 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
     </div>
   </section>
 
-  <div class="in">
-    <section class="credits" aria-labelledby="cr-h">
-      <h2 id="cr-h" class="small">{h.photosH}</h2>
-      <p class="meta">{h.photosNote}</p>
-      <ul>
-        {credits.map((c) => <li><a href={c.page} rel="noopener">{c.title.replace(/\.(jpe?g|png)$/i, "")}</a> — {c.author}, <a href={c.licenseUrl} rel="noopener license">{c.license}</a></li>)}
-      </ul>
-    </section>
-  </div>
 </Base>
 <style>
   .in { max-width: 1272px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)) }
@@ -244,11 +232,6 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
   .mpills a[aria-current] { background: var(--sun); color: var(--ink); border-color: var(--sun) }
   .mband + .in { margin-top: 0 }
 
-  .credits { padding: 34px 0 0; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted) }
-  .credits .meta { margin: 0 }
-  .credits ul { margin: 0; padding: 0; list-style: none; columns: 2 320px; column-gap: 28px }
-  .credits li { padding: 2px 0; break-inside: avoid }
-  .credits a { color: var(--muted) }
   [dir="rtl"] .hero-kick, [dir="rtl"] .stabs button, [dir="rtl"] .sun, [dir="rtl"] .smonths a, [dir="rtl"] .mpills a { letter-spacing: 0 }
 </style>
 <script>

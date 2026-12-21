@@ -1,0 +1,51 @@
+---
+// Site updates (/updates/): what was added and when, newest first, with links to the sections; then the photo
+// credits (CC BY / CC BY-SA need the author and licence next to the work or on a page linked from it).
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { type Lang } from "../lib/climate";
+import { U, UPDATE_DAYS, updateLinks, urlUpdates } from "../lib/updates";
+import { pt } from "../lib/portal";
+import { PHOTOS } from "../data/photos";
+import { LI, alts } from "../i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = U[lang], h = pt(lang);
+const date = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const credits = Object.values(PHOTOS);
+---
+<Base lang={lang} title={d.seoTitle} description={d.desc} path={urlUpdates(lang)} alt={alts(urlUpdates)}>
+  <PageHead lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlUpdates(lang), label: d.title }]} noMonths noSection />
+  <ol class="days">
+    {UPDATE_DAYS.map((day) => (
+      <li class="card pad">
+        <h2><time datetime={day.date}>{date.format(new Date(day.date))}</time></h2>
+        <ul>
+          {day.items.map((u) => {
+            const links = updateLinks(u, lang);
+            return <li>{d.items[u.id]}{links.length > 0 && <span class="go"> {links.map((l, i) => <>{i > 0 && " · "}<a href={l.href}>{l.label}</a></>)}</span>}</li>;
+          })}
+        </ul>
+      </li>
+    ))}
+  </ol>
+  <section id="photos" class="card pad credits" aria-labelledby="cr-h">
+    <h2 id="cr-h">{h.photosH}</h2>
+    <p>{h.photosNote}</p>
+    <ul>
+      {credits.map((c) => <li><a href={c.page} rel="noopener">{c.title.replace(/\.(jpe?g|png)$/i, "")}</a> — {c.author}, <a href={c.licenseUrl} rel="noopener license">{c.license}</a></li>)}
+    </ul>
+  </section>
+</Base>
+<style>
+  .days { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; max-width: 860px }
+  .days h2 { font-size: 20px; margin: 0 0 8px }
+  .days ul { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 6px }
+  .go a { font-weight: 600 }
+  .credits { margin-top: 14px; max-width: 860px; font-size: 14px; color: var(--muted) }
+  .credits h2 { font-size: 20px; margin: 0 0 6px; color: var(--ink, inherit) }
+  .credits p { margin: 0 0 8px }
+  .credits ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px }
+  .credits a { color: inherit }
+</style>
