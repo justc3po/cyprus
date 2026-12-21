@@ -1,0 +1,12 @@
+# Cloudflare Pages response headers (ignored by GitHub Pages, where this file is just served as text).
+# Hashed build assets never change under the same name: cache them for a year.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Social preview images are rebuilt with the page; a day in caches is enough.
+/og/*
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
