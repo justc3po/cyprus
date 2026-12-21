@@ -17,7 +17,7 @@ for (const [path, mod] of Object.entries(mods)) {
 export const FOOD_LANGS = LANGS.filter((l) => F[l.code]).map((l) => l.code);
 
 /** Order of the towns on the section's front page. */
-const TOWN_ORDER = ["ayia-napa", "paphos", "limassol", "latchi"];
+const TOWN_ORDER = ["ayia-napa", "paphos", "limassol", "latchi", "nicosia", "troodos"];
 const complete = (text: Partial<Record<string, unknown>>) => FOOD_LANGS.every((l) => text[l]);
 
 /** Published restaurants, by town, the oldest first (places without a year at the end). */

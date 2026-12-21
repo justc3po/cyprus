@@ -138,3 +138,18 @@ export async function foodCard(p: import("./food").FoodPage, lang: Lang) {
   const title = r ? r.name : town ? tt(town, lang).h1 : f.index.h1;
   return render(frame(lang, `${where} · ${f.nav}`, title, r ? rt(r, lang).kicker : f.index.listH, bottom, dot));
 }
+
+/** Bike and quad rental pages: name (or the town / rules title), what the company rents and since when. */
+export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
+  const { B, COMPANIES, inBTown, ct, bt, rlt } = await import("./bikes");
+  const { BY_SLUG } = await import("./climate");
+  const b = B[lang], c = p.kind === "c" ? p.c : null, town = p.kind === "town" || p.kind === "c" ? p.town : null;
+  const dot = town?.weather ? BY_SLUG.get(town.weather) : undefined;
+  const where = town ? (dot && town.weather === town.slug ? nm(dot, lang) : town.name) : T[lang].country;
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(c.since ? [stat(String(c.since), b.ui.since, BAND)] : []), stat(String(c.vehicles.length), b.ui.vehicles, SEA))
+    : p.kind === "rules" ? h("div", {}) : h("div", { gap: 28 }, stat(String(town ? inBTown(town.slug).length : COMPANIES.length), b.index.listH, BAND));
+  const title = c ? c.name : town ? bt(town, lang).h1 : p.kind === "rules" ? rlt(lang).h : b.index.h1;
+  const sub = c ? ct(c, lang).kicker : p.kind === "rules" ? b.index.rulesCta : b.index.listH;
+  return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
+}

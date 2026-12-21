@@ -1,0 +1,65 @@
+// Motorbike, scooter and quad rental, French. Same keys and signatures as en.ts.
+// Company names, Instagram handles and street names stay in Latin script.
+import type { BikesDict, S } from "./en";
+
+export const bikesFr = {
+  nav: "Motos et quads",
+  /** /bike-and-quad-rental/: towns, a pointer to the rules page and how the pages are made */
+  index: {
+    h1: "Location de motos et de quads à Chypre",
+    seoTitle: "Location de scooters, motos et quads à Chypre, par ville",
+    desc: "Louer un scooter, une moto, un quad ou un buggy à Chypre, ville par ville : prix, cautions, le permis demandé par chaque loueur, et les règles.",
+    lead: "Une page par loueur, classées par ville : ce qu'il loue, ses prix et cautions tels qu'il les publie, le permis qu'il demande et s'il est ouvert en hiver. Les règles pour les conducteurs ont leur propre page.",
+    listH: "Loueurs",
+    townsH: "Villes",
+    count: (n: S) => `Loueurs : ${n}`,
+    rulesCta: "Permis, casque et où les quads peuvent rouler : les règles",
+    howH: "Comment ces pages sont faites",
+    how: [
+      "Nous n'avons rien loué chez ces entreprises au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce que le loueur publie sur lui-même, ce qu'ont publié ses clients ainsi que des avis parus, et toutes les sources sont listées en bas de page.",
+      "Les prix changent selon la saison. Chaque prix sur ces pages est accompagné de sa date et de sa source ; vérifiez le site du loueur lui-même avant de réserver.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+    ],
+  },
+  rules: {
+    crumb: "Règles",
+    statsH: "En chiffres",
+    faqH: "Règles : questions",
+    checked: (d: S) => `Vérifié le ${d}.`,
+    note: "Ceci résume ce que disent la loi, les autorités et les assureurs ; ce n'est pas un conseil juridique. Les règles changent : vérifiez les sources avant de prendre la route.",
+  },
+  ui: {
+    factsH: "En bref",
+    since: "Depuis",
+    vehicles: "Véhicules",
+    prices: "Prix",
+    licence: "Permis",
+    season: "Ouverture",
+    address: "Adresse",
+    map: "Ouvrir dans Google Maps",
+    website: "Site web",
+    phone: "Téléphone",
+    checked: (d: S) => `Vérifié le ${d}. Les prix et les horaires changent : consultez le site ou l'Instagram du loueur avant d'y aller.`,
+    checkedNoIg: (d: S) => `Vérifié le ${d}. Les prix et les horaires changent : appelez le loueur avant d'y aller.`,
+    photosH: (n: S) => `${n} sur Instagram`,
+    own: "Publication du loueur",
+    guest: "Publication d'un client",
+    load: "Afficher les photos",
+    frame: (by: S) => `Publication Instagram de @${by}`,
+    faqH: (n: S) => `${n} : questions`,
+    sourcesH: "Sources",
+    notesH: "Bon à savoir",
+    sourcesNote: "Nous n'avons rien loué ici nous-mêmes. Cette page est rédigée à partir des sources ci-dessous, avec nos propres mots.",
+    kind: {
+      own: "Instagram ou Facebook du loueur", site: "site du loueur", instagram: "publication Instagram d'un client", review: "avis",
+      guide: "guide de voyage", listing: "fiche d'annuaire", news: "article de presse", law: "loi", authority: "page officielle", insurer: "assureur", stats: "statistiques",
+    } as Record<S, S>,
+    veh: { scooter: "Scooters", motorbike: "Motos", quad: "Quads", buggy: "Buggys", "e-bike": "Vélos électriques", bicycle: "Vélos" } as Record<S, S>,
+    weatherLink: (n: S) => `Météo à ${n} mois par mois`,
+    rentLink: (n: S) => `Location de voiture à ${n}`,
+    foodLink: (n: S) => `Restaurants à ${n}`,
+    rulesLink: "Règles pour les deux-roues et les quads à Chypre : permis, casque, quads",
+    allYear: "Ouvert toute l'année",
+    seasonal: "Fermé en hiver",
+  },
+} satisfies BikesDict;

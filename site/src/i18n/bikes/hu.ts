@@ -1,0 +1,65 @@
+// Motorbike, scooter and quad rental, Hungarian. Same keys and signatures as en.ts.
+// Company names, Instagram handles and street names stay in Latin script.
+import type { BikesDict, S } from "./en";
+
+export const bikesHu = {
+  nav: "Motorok és quadok",
+  /** /bike-and-quad-rental/: towns, a pointer to the rules page and how the pages are made */
+  index: {
+    h1: "Motor- és quadbérlés Cipruson",
+    seoTitle: "Robogó-, motor- és quadbérlés Cipruson, városonként",
+    desc: "Robogó, motor, quad vagy buggy bérlése Cipruson, városról városra: árak, kauciók, melyik cég milyen jogosítványt kér, és a szabályok.",
+    lead: "Minden bérbeadó cégnek saját oldala van, városonként: mit ad bérbe, milyen árakat és kauciót tesz közzé, milyen jogosítványt kér, és nyitva van-e télen. A motorosokra és quadosokra vonatkozó szabályok külön oldalon vannak.",
+    listH: "Bérbeadó cégek",
+    townsH: "Városok",
+    count: (n: S) => `Cégek: ${n}`,
+    rulesCta: "Jogosítvány, bukósisak és hol szabad quaddal menni: a szabályok",
+    howH: "Hogyan készülnek ezek az oldalak",
+    how: [
+      "Ezektől a cégektől nem béreltünk a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, amit a cég saját magáról közzétesz, amit az ügyfelei posztoltak, valamint a megjelent értékeléseket; minden forrás fel van sorolva az oldal alján.",
+      "Az árak szezononként változnak. Ezeken az oldalakon minden árnál ott a dátum és a forrás; foglalás előtt nézze meg a cég saját weboldalát.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+    ],
+  },
+  rules: {
+    crumb: "Szabályok",
+    statsH: "Számokban",
+    faqH: "Szabályok: kérdések",
+    checked: (d: S) => `Ellenőrizve: ${d}.`,
+    note: "Ez annak összefoglalása, amit a törvény, a hatóságok és a biztosítók mondanak, nem jogi tanácsadás. A szabályok változnak: indulás előtt nézze meg a forrásokat.",
+  },
+  ui: {
+    factsH: "Röviden",
+    since: "Alapítva",
+    vehicles: "Járművek",
+    prices: "Árak",
+    licence: "Jogosítvány",
+    season: "Nyitva",
+    address: "Cím",
+    map: "Megnyitás a Google Térképen",
+    website: "Weboldal",
+    phone: "Telefon",
+    checked: (d: S) => `Ellenőrizve: ${d}. Az árak és a nyitvatartás változhatnak: indulás előtt érdemes megnézni a cég weboldalát vagy Instagramját.`,
+    checkedNoIg: (d: S) => `Ellenőrizve: ${d}. Az árak és a nyitvatartás változhatnak: indulás előtt érdemes felhívni a céget.`,
+    photosH: (n: S) => `${n} az Instagramon`,
+    own: "A cég bejegyzése",
+    guest: "Ügyfél bejegyzése",
+    load: "Fotók megjelenítése",
+    frame: (by: S) => `@${by} Instagram-bejegyzése`,
+    faqH: (n: S) => `${n}: kérdések`,
+    sourcesH: "Források",
+    notesH: "Jó tudni",
+    sourcesNote: "Mi magunk nem béreltünk itt. Ez az oldal az alábbi forrásokból készült, saját szavainkkal.",
+    kind: {
+      own: "a cég Instagramja vagy Facebookja", site: "a cég weboldala", instagram: "ügyfél Instagram-bejegyzése", review: "értékelés",
+      guide: "útikalauz", listing: "adatlap", news: "hírcikk", law: "törvény", authority: "hivatalos oldal", insurer: "biztosító", stats: "statisztika",
+    } as Record<S, S>,
+    veh: { scooter: "Robogók", motorbike: "Motorok", quad: "Quadok", buggy: "Buggyk", "e-bike": "Elektromos kerékpárok", bicycle: "Kerékpárok" } as Record<S, S>,
+    weatherLink: (n: S) => `${n} időjárása havonta`,
+    rentLink: (n: S) => `Autóbérlés ${n} városában`,
+    foodLink: (n: S) => `${n} éttermei`,
+    rulesLink: "Szabályok motorosoknak Cipruson: jogosítvány, bukósisak, quadok",
+    allYear: "Egész évben nyitva",
+    seasonal: "Télen zárva",
+  },
+} satisfies BikesDict;

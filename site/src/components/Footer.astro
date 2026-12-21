@@ -4,6 +4,7 @@ import { T, PERIOD, SEA_PERIOD, UV_PERIOD, urlHome, urlPortal, type Lang } from 
 import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWNS, tt, urlFood, urlTown } from "../lib/food";
+import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang];
@@ -30,6 +31,10 @@ const t = T[lang];
         {FOOD[lang] && <div>
           <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
           <ul>{TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {BIKES[lang] && BTOWNS.length > 0 && <div>
+          <p class="fh"><a href={urlBikes(lang)}>{BIKES[lang].nav}</a></p>
+          <ul>{BTOWNS.map((q) => <li><a href={urlBTown(lang, q.slug)}>{bt(q, lang).h1}</a></li>)}{RULES && <li><a href={urlRules(lang)}>{BIKES[lang].rules.crumb}</a></li>}</ul>
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>

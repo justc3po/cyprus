@@ -7,7 +7,7 @@ export const foodSv = {
   index: {
     h1: "Restauranger på Cypern",
     seoTitle: "Restauranger på Cypern: tavernor, meze och fisk per ort",
-    desc: "Restauranger på Cypern ort för ort: Ayia Napa, Pafos, Limassol och Latchi. Historia, vad man beställer, om de har öppet på vintern och bilder från Instagram.",
+    desc: "Restauranger på Cypern ort för ort: Ayia Napa, Pafos, Limassol, Latchi, Nicosia och byarna i Troodos. Vad man beställer, vinteröppet och bilder från Instagram.",
     lead: "En sida per restaurang, ordnade efter ort: hur länge stället har funnits, vad folk beställer, om det har öppet på vintern, och bilder från dess Instagram och från gäster.",
     listH: "Restauranger",
     townsH: "Orter",

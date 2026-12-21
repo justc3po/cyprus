@@ -1,0 +1,1196 @@
+{
+  "checked": "2026-12-21",
+  "sources": [
+    {
+      "kind": "law",
+      "name": "Motor Vehicles and Road Traffic Regulations 1984, consolidated text by the Road Transport Department (regulations 59 and 66IA)",
+      "url": "https://www.businessincyprus.gov.cy/wp-content/uploads/2020/07/The-Motor-Vehicles-and-Road-Transport-Regulations-of-1984-as-last-amended-P.I.-66-1984-see-Regulation-50C-GR-1.pdf",
+      "date": "2010-03"
+    },
+    {
+      "kind": "law",
+      "name": "Directive 2006/126/EC on driving licences (Articles 4 and 6)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32006L0126",
+      "date": "2006-12-20"
+    },
+    {
+      "kind": "authority",
+      "name": "Road Transport Department, “Motorcycle licence and new riders” (G. Louca, ETSC)",
+      "url": "https://etsc.eu/wp-content/uploads/Georgios-Louca-Driving-licence.pdf"
+    },
+    {
+      "kind": "authority",
+      "name": "Cyprus Tourism Organisation with the Cyprus Police, “Keep safe on the Cyprus roads”",
+      "url": "https://visitcyprus.com/wp-content/uploads/2016/05/keep_safe_on_Cyprus_roads_6110115_EN.pdf",
+      "date": "2016-01"
+    },
+    {
+      "kind": "authority",
+      "name": "Your Europe (European Commission), Road rules and safety: Cyprus",
+      "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/cyprus/index_en.htm",
+      "date": "2024-09-18"
+    },
+    {
+      "kind": "authority",
+      "name": "GOV.UK, Cyprus travel advice: safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "authority",
+      "name": "GOV.UK, Road hazards: hiring motorbikes and scooters abroad",
+      "url": "https://www.gov.uk/government/news/road-hazards-hiring-motorbikes-and-scooters-abroad",
+      "date": "2010-08-17"
+    },
+    {
+      "kind": "insurer",
+      "name": "World Nomads (UK), Am I covered if I’m riding a motorbike or scooter?",
+      "url": "https://worldnomads.com/uk/help/insurance/buying-travel-insurance/riding-a-motorbike-or-scooter",
+      "date": "2024-12-18"
+    },
+    {
+      "kind": "authority",
+      "name": "Financial Ombudsman Service (UK), decision DRN-4422715",
+      "url": "https://financial-ombudsman.org.uk/decision/DRN-4422715.pdf",
+      "date": "2023-11-29"
+    },
+    {
+      "kind": "guide",
+      "name": "A.G. Paphitis & Co. (AGPLAW) on Legal 500, updated penalties for road traffic offences",
+      "url": "https://www.legal500.com/intelligence/cyprus/transport/cyprus-introduces-new-amendments-and-updated-penalties-for-road-traffic-offences",
+      "date": "2020-10-20"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Greens call for ban on quad bikes in Akamas",
+      "url": "https://cyprus-mail.com/2024/08/13/greens-call-for-ban-on-quad-bikes-in-akamas/",
+      "date": "2024-08-13"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Audit office flags unsafe roads, uncontrolled access in Akamas",
+      "url": "https://cyprus-mail.com/2026/04/21/audit-office-flags-unsafe-roads-uncontrolled-access-in-akamas",
+      "date": "2026-04-21"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Environmentalists criticise roadworks in Akamas",
+      "url": "https://cyprus-mail.com/2024/10/18/environmentalists-criticise-roadworks-in-akamas",
+      "date": "2024-10-18"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Ayia Napa wants quad bikes banned during summer nights",
+      "url": "https://www.cyprus-mail.com/2023/07/20/ayia-napa-wants-quad-bikes-banned-in-during-summer-nights",
+      "date": "2023-07-20"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, More than 300 road offences in 24 hours",
+      "url": "https://cyprus-mail.com/2024/06/07/more-than-300-road-offences-in-24-hours",
+      "date": "2024-06-07"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Sea turtles nesting: public urged to be considerate",
+      "url": "https://cyprus-mail.com/2025/05/16/sea-turtles-nesting-public-urged-to-be-considerate",
+      "date": "2025-05-16"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Forestry department warns against driving in state forests",
+      "url": "https://cyprus-mail.com/2024/12/11/forestry-department-warns-against-driving-in-state-forests",
+      "date": "2024-12-11"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Quad bike falls into sea at Cape Greco, rider injured",
+      "url": "https://cyprus-mail.com/2026/08/13/quad-bike-falls-into-sea-at-cape-greco-rider-injured",
+      "date": "2026-08-13"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Man fined for allowing son, 11, to drive quad bike",
+      "url": "https://cyprus-mail.com/2021/07/30/man-fined-for-allowing-son-11-to-drive-quad-bike",
+      "date": "2021-07-30"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, 4,500 drivers under the influence on Cyprus roads in 2025",
+      "url": "https://cyprus-mail.com/2025/12/02/4500-drivers-under-the-influence-on-cyprus-roads-in-2025",
+      "date": "2025-12-02"
+    },
+    {
+      "kind": "stats",
+      "name": "Cyprus Mail, Cyprus road deaths rise 10 per cent in 2025 (European Commission figures)",
+      "url": "https://cyprus-mail.com/2026/10/27/cyprus-road-deaths-rise-10-per-cent-in-2025",
+      "date": "2026-10-27"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Police warn of no magic solutions as road deaths reach 26",
+      "url": "https://cyprus-mail.com/2026/08/24/police-warn-of-no-magic-solutions-as-road-deaths-reach-26",
+      "date": "2026-08-24"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail, Police issue 99 fines for failure to wear helmets",
+      "url": "https://cyprus-mail.com/2026/10/05/police-issue-99-fines-for-failure-to-wear-helmets",
+      "date": "2026-10-05"
+    },
+    {
+      "kind": "news",
+      "name": "Politis, Speed isn’t the only killer of motorcyclists",
+      "url": "https://en.politis.com.cy/social-lens/966154/speed-isnt-the-only-killer-of-motorcyclists",
+      "date": "2025-11-02"
+    },
+    {
+      "kind": "guide",
+      "name": "cyprusdriving.net, Am I allowed to ride a moped on my driving licence?",
+      "url": "https://cyprusdriving.net/?p=103"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Road deaths in Cyprus",
+      "value": "45",
+      "year": 2025,
+      "source": 20
+    },
+    {
+      "label": "Motorcyclists killed (police count by early December)",
+      "value": "16",
+      "year": 2025,
+      "source": 19
+    },
+    {
+      "label": "Motorcyclists killed",
+      "value": "12",
+      "year": 2024,
+      "source": 19
+    },
+    {
+      "label": "Motorcyclists among road deaths, 1 January to 24 August",
+      "value": "14 of 27",
+      "year": 2026,
+      "source": 21
+    },
+    {
+      "label": "Fatal crashes involving motorcyclists up to the end of October in which the victim wore no helmet",
+      "value": "3 of 14",
+      "year": 2025,
+      "source": 23
+    },
+    {
+      "label": "Registered motorcycles, latest Statistical Service count (cited November 2025)",
+      "value": "34,411",
+      "source": 23
+    },
+    {
+      "label": "Offences of motorcyclists riding without a helmet, from January to 5 October",
+      "value": "1,360",
+      "year": 2026,
+      "source": 22
+    },
+    {
+      "label": "Drunk drivers recorded by police up to the end of October",
+      "value": "3,226",
+      "year": 2025,
+      "source": 19
+    },
+    {
+      "label": "People reported for riding without a helmet in one Famagusta check of buggies, trikes and quads",
+      "value": "21",
+      "year": 2024,
+      "source": 14
+    },
+    {
+      "label": "Out-of-court fine for riding without a helmet (repeat within 3 years: €400)",
+      "value": "€200",
+      "year": 2020,
+      "source": 9
+    }
+  ],
+  "text": {
+    "en": {
+      "h": "Rules for renting a motorbike or quad in Cyprus",
+      "seoTitle": "Motorbike and quad rules in Cyprus: licence, helmets, roads",
+      "desc": "What Cyprus law says about renting a scooter, motorbike, quad or buggy: licence, helmets on quads too, motorways, beaches, Akamas, alcohol, insurance.",
+      "lead": "What the law and the authorities say about riding a rented scooter, motorbike, quad or buggy in the Republic of Cyprus, with the source for each rule. Where sources disagree or a rule is still being argued over, we say so; this is not legal advice.",
+      "stats": [
+        "Road deaths in Cyprus",
+        "Motorcyclists killed (police count by early December)",
+        "Motorcyclists killed",
+        "Motorcyclists among road deaths, 1 January to 24 August",
+        "Fatal crashes involving motorcyclists up to the end of October in which the victim wore no helmet",
+        "Registered motorcycles, latest Statistical Service count (cited November 2025)",
+        "Offences of motorcyclists riding without a helmet, from January to 5 October",
+        "Drunk drivers recorded by police up to the end of October",
+        "People reported for riding without a helmet in one Famagusta check of buggies, trikes and quads",
+        "Out-of-court fine for riding without a helmet (repeat within 3 years: €400)"
+      ],
+      "items": [
+        {
+          "h": "Licence",
+          "p": [
+            "Your licence must cover the vehicle you rent. A Road Transport Department presentation lists the categories used in Cyprus: AM for mopeds up to 50 cc and 45 km/h and for light quads, from age 17; A1 for motorbikes up to 125 cc and 11 kW, from 18; A2 and A for bigger bikes, from 20 to 24 depending on experience. The EU licence directive sets lower minimums (16 for AM and A1), and the slide’s wording for A2 and A is not fully clear, so check those ages with the company.",
+            "A car licence (category B) helps less than many people think. Under the EU directive a licence of any category also covers AM mopeds, but the issuing country may limit this, so look for AM on your own licence. Some EU countries let car drivers ride 125 cc bikes, yet the directive makes that valid only on their own territory, so it does not come with you to Cyprus. We found no Cypriot rule that lets a B licence cover a 125 cc bike.",
+            "Quads count as quadricycles. The directive puts them in category B1, which a B licence includes, while light quads fall under AM. Buggies are registered in different ways, so ask which category yours needs. Describing quad rental in Akamas in 2024, the Cyprus Mail reported that renters must be 18 or older and hold a full licence.",
+            "Visitors from outside Europe may drive on their own licence for up to 30 days or on a valid international driving permit, according to a road-safety leaflet from the tourism organisation and the police. The leaflet dates from 2016. GOV.UK says a UK photocard licence is valid in Cyprus."
+          ]
+        },
+        {
+          "h": "Helmets and passengers",
+          "p": [
+            "Regulation 59 of the Motor Vehicles and Road Traffic Regulations requires an approved, fastened helmet for the rider and the passenger of a motorbike, a moped, an e-bike or an L6e or L7e vehicle, the classes that cover light and heavy quads. So the helmet rule applies on a quad too.",
+            "The EU’s Your Europe page for Cyprus marks helmets as not required on quadricycles, which contradicts the Cypriot text. Police follow the Cypriot rule: in one Famagusta operation in June 2024 they reported 21 people for riding buggies, trikes and quads without a helmet.",
+            "A passenger must be over 12 and sit on a seat built for a passenger. In 2021 a court fined a father €1,000 after police saw his 11-year-old son driving a quad on a road in Ayia Napa."
+          ]
+        },
+        {
+          "h": "Roads and motorways",
+          "p": [
+            "The same regulations keep some vehicles off motorways and dual carriageways: bicycles, e-bikes and mopeds, three-wheelers, vehicles whose registration excludes motorway use, and any vehicle that cannot hold 65 km/h on a level road. Motorbikes are not on that list. A quad or buggy that cannot keep up 65 km/h, or whose papers exclude motorways, must stay off them.",
+            "The sources disagree on motorbikes. The tourism organisation’s 2016 leaflet lists motorcyclists among those barred from highways, while the regulation text names only mopeds and Your Europe gives motorbikes the same 100 km/h motorway limit as cars. We treat this as unsettled. Elsewhere the limits are 80 km/h outside towns and 50 km/h in towns, unless signs say otherwise.",
+            "In July 2023 the Ayia Napa council asked the government to ban quads at night, from 9 pm to 7 am, and all day on busy main roads. We found no sign that the ban was ever adopted."
+          ]
+        },
+        {
+          "h": "Beaches, forests, Akamas and Cape Greco",
+          "p": [
+            "Driving any type of vehicle on a beach is prohibited, the authorities reminded the public at the start of the 2025 turtle nesting season. In state forests, the Forestry Department says that driving off-road and damaging vegetation is punishable by up to a year in prison, a fine of up to €5,000, or both, and that cars and bicycles may not use nature trails.",
+            "Akamas has no quad ban that we could confirm. The Greens asked for one in August 2024 after another quad accident there. In October 2024 the Cyprus Mail reported unconfirmed talk of a decision to ban quads from the road between the Baths of Aphrodite and Fontana Amorosa. In April 2026 the Audit Office found that access was still uncontrolled, with many quads on a road with potholes, loose stones and steep cliffs, and recommended gates. The rules there are unsettled.",
+            "For Cape Greco we found no rule aimed at quads. In August 2026 a quad went through the guardrail into the sea at a car park near the sea caves, and the 22-year-old driver was taken to hospital with a fractured vertebra."
+          ]
+        },
+        {
+          "h": "Alcohol and fines",
+          "p": [
+            "Riders of mopeds, motorbikes, trikes and quads have a lower alcohol limit than car drivers: 9 micrograms per 100 ml of breath, or 20 mg per 100 ml of blood, against 22 micrograms for most drivers. Both the tourism organisation’s leaflet and Your Europe give this limit.",
+            "A 2020 summary of the out-of-court fines by the law firm AGPLAW puts riding without a helmet at €200, or €400 for a repeat within three years. Drink-driving fines on that list start at €125 plus penalty points, and the highest readings go to court. Riding without a licence for the vehicle is not on that list, and we found no fixed fine for it. GOV.UK warns that fines can be heavy."
+          ]
+        },
+        {
+          "h": "Insurance",
+          "p": [
+            "GOV.UK says companies renting mopeds and quads in Cyprus usually give only third-party insurance, so you pay for any damage to the vehicle, and you could be arrested if you do not pay. In 2024 the Cyprus Mail reported that quad renters in Akamas are liable for damage up to €5,000.",
+            "Travel insurance often has conditions of its own. GOV.UK advises that the activity should be named on your policy. World Nomads’ UK policies, for example, cover a motorbike or scooter only under 125 cc, on the road, with a helmet and a valid motorbike licence, and never cover quads or ATVs, whether you drive or ride as a passenger.",
+            "In 2023 the UK Financial Ombudsman backed an insurer that had refused to pay medical costs for a holidaymaker hurt on a hired 125 cc moped: the policy required motorcycle training he did not have, and his car licence was not enough."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I ride a 125 cc scooter on my car licence in Cyprus?",
+          "a": "Not on a car licence alone. The Road Transport Department lists bikes up to 125 cc under category A1. Some EU countries let car drivers ride 125 cc bikes, but only at home; we found no such rule in Cyprus. A car licence normally covers 50 cc mopeds (category AM), if AM is not excluded on your licence."
+        },
+        {
+          "q": "Do I need a helmet on a quad?",
+          "a": "Yes. Cypriot regulation 59 requires a helmet for the rider and the passenger of light and heavy quads as well as motorbikes. Your Europe says otherwise for quadricycles, but police book quad and buggy riders for riding without one."
+        },
+        {
+          "q": "Can I take a quad on the motorway?",
+          "a": "Not if it cannot hold 65 km/h on a level road or its registration excludes motorways. Mopeds and three-wheelers are banned from motorways outright."
+        },
+        {
+          "q": "Can I drive a quad on the beach or in Akamas?",
+          "a": "Not on the beach: driving any vehicle there is prohibited. Akamas has no quad ban that we could confirm, though one has been asked for since 2024. Off-road driving that damages forest vegetation is an offence."
+        },
+        {
+          "q": "Can a child ride as a passenger?",
+          "a": "Only a child over 12, sitting on a proper passenger seat and wearing a helmet. This applies to motorbikes, mopeds and quads."
+        },
+        {
+          "q": "What is the alcohol limit for riders?",
+          "a": "9 micrograms per 100 ml of breath, or 20 mg per 100 ml of blood. That is lower than the 22 micrograms that applies to most car drivers."
+        },
+        {
+          "q": "Will my travel insurance pay after a scooter or quad accident?",
+          "a": "Only if your policy covers it. Many policies cover scooters only up to 125 cc, with a helmet and the right licence, and some exclude quads altogether. Rental companies usually include only third-party cover."
+        }
+      ]
+    },
+    "ru": {
+      "h": "Правила аренды мотоцикла или квадроцикла на Кипре",
+      "seoTitle": "Мотоцикл и квадроцикл на Кипре: права, шлемы, дороги",
+      "desc": "Что говорит закон Кипра об аренде скутера, мотоцикла, квадроцикла или багги: права, шлем и на квадроцикле, трассы, пляжи, Акамас, алкоголь, страховка.",
+      "lead": "Что говорят закон и госорганы о езде на арендованном скутере, мотоцикле, квадроцикле или багги в Республике Кипр, с источником для каждого правила. Где источники расходятся или правило ещё обсуждается, мы так и пишем; это не юридическая консультация.",
+      "stats": [
+        "Погибшие на дорогах Кипра",
+        "Погибшие мотоциклисты (данные полиции на начало декабря)",
+        "Погибшие мотоциклисты",
+        "Мотоциклисты среди погибших на дорогах, с 1 января по 24 августа",
+        "ДТП со смертельным исходом с участием мотоциклистов до конца октября, в которых погибший был без шлема",
+        "Зарегистрированные мотоциклы, последний подсчёт Статистической службы (цифра приведена в ноябре 2025)",
+        "Нарушения: мотоциклисты без шлема, с января по 5 октября",
+        "Пьяные водители, выявленные полицией до конца октября",
+        "Люди, на которых составили протокол за езду без шлема в ходе одной проверки багги, трициклов и квадроциклов в Фамагусте",
+        "Внесудебный штраф за езду без шлема (повторно в течение 3 лет: 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Права",
+          "p": [
+            "Ваши права должны покрывать тот транспорт, который вы арендуете. В презентации Департамента дорожного транспорта перечислены категории, действующие на Кипре: AM — мопеды до 50 cc и 45 км/ч, а также лёгкие квадроциклы, с 17 лет; A1 — мотоциклы до 125 cc и 11 кВт, с 18 лет; A2 и A — более мощные мотоциклы, с 20–24 лет в зависимости от стажа. Директива ЕС о водительских правах устанавливает более низкий минимальный возраст (16 лет для AM и A1), а формулировка слайда для A2 и A не вполне ясна, поэтому уточните возраст для этих категорий в прокатной компании.",
+            "Автомобильные права (категория B) помогают меньше, чем думают многие. По директиве ЕС права любой категории дают право и на мопеды категории AM, но выдавшая их страна может это ограничить, так что проверьте, есть ли AM в ваших правах. Некоторые страны ЕС разрешают водителям автомобилей ездить на мотоциклах 125 cc, но по директиве это действует только на их собственной территории, поэтому на Кипр это право с вами не переезжает. Кипрского правила, по которому права категории B покрывали бы мотоцикл 125 cc, мы не нашли.",
+            "Квадроциклы юридически считаются квадрициклами. Директива относит их к категории B1, которая входит в категорию B, а лёгкие квадроциклы — к AM. Багги регистрируют по-разному, поэтому спросите, какая категория нужна для вашего. Рассказывая в 2024 году об аренде квадроциклов в Акамасе, Cyprus Mail писала, что арендатору должно быть не меньше 18 лет и у него должны быть полные права.",
+            "Гости не из Европы могут ездить по своим национальным правам до 30 дней или по действующему международному водительскому удостоверению — так сказано в памятке о безопасности на дорогах от туристической организации и полиции. Памятка выпущена в 2016 году. GOV.UK сообщает, что британские права в виде карточки с фотографией действуют на Кипре."
+          ]
+        },
+        {
+          "h": "Шлемы и пассажиры",
+          "p": [
+            "Правило 59 Правил о моторных транспортных средствах и дорожном движении требует сертифицированного застёгнутого шлема для водителя и пассажира мотоцикла, мопеда, электровелосипеда или транспортного средства класса L6e или L7e — это классы, к которым относятся лёгкие и тяжёлые квадроциклы. Значит, требование о шлеме действует и на квадроцикле.",
+            "Страница ЕС Your Europe о Кипре указывает, что на квадрициклах шлем не обязателен, а это противоречит кипрскому тексту. Полиция руководствуется кипрским правилом: в ходе одной операции в Фамагусте в июне 2024 года она составила протоколы на 21 человека за езду на багги, трициклах и квадроциклах без шлема.",
+            "Пассажиру должно быть больше 12 лет, и сидеть он должен на сиденье, предназначенном для пассажира. В 2021 году суд оштрафовал отца на 1000 € после того, как полиция увидела, что его 11-летний сын ведёт квадроцикл по дороге в Айя-Напе."
+          ]
+        },
+        {
+          "h": "Дороги и автомагистрали",
+          "p": [
+            "Те же правила не пускают некоторые транспортные средства на автомагистрали и дороги с разделительной полосой: велосипеды, электровелосипеды и мопеды, трёхколёсный транспорт, транспорт, регистрация которого исключает езду по автомагистралям, и любой транспорт, который не может держать 65 км/ч на ровной дороге. Мотоциклов в этом списке нет. Квадроцикл или багги, который не держит 65 км/ч или по документам не допускается на автомагистрали, должен держаться от них в стороне.",
+            "Насчёт мотоциклов источники расходятся. В памятке туристической организации 2016 года мотоциклисты перечислены среди тех, кому нельзя на скоростные трассы, в тексте правил названы только мопеды, а Your Europe даёт мотоциклам тот же лимит на автомагистралях, что и автомобилям, — 100 км/ч. Мы считаем этот вопрос неурегулированным. В остальных местах ограничения — 80 км/ч вне населённых пунктов и 50 км/ч в населённых пунктах, если знаки не указывают иное.",
+            "В июле 2023 года муниципалитет Айя-Напы попросил правительство запретить квадроциклы ночью, с 21:00 до 7:00, и весь день на оживлённых главных дорогах. Признаков того, что запрет когда-либо приняли, мы не нашли."
+          ]
+        },
+        {
+          "h": "Пляжи, леса, Акамас и мыс Греко",
+          "p": [
+            "Ездить по пляжу на любом транспортном средстве запрещено — об этом власти напомнили в начале сезона гнездования черепах 2025 года. В государственных лесах, по словам Департамента лесного хозяйства, езда вне дорог и повреждение растительности караются лишением свободы на срок до года, штрафом до 5000 € или и тем и другим, а автомобилям и велосипедам нельзя заезжать на природные тропы.",
+            "Запрета на квадроциклы в Акамасе, который мы могли бы подтвердить, нет. Зелёные потребовали его в августе 2024 года после очередной аварии квадроцикла там. В октябре 2024 года Cyprus Mail писала о неподтверждённых разговорах о решении запретить квадроциклы на дороге между Купальнями Афродиты и Фонтаной-Аморозой. В апреле 2026 года Ревизионная служба установила, что доступ по-прежнему никак не контролируется: на дороге с выбоинами, осыпающимися камнями и крутыми обрывами много квадроциклов, — и рекомендовала поставить шлагбаумы. Правила там пока не определены.",
+            "Для мыса Греко мы не нашли правила, касающегося именно квадроциклов. В августе 2026 года квадроцикл на парковке у морских пещер пробил ограждение и упал в море; 22-летнего водителя доставили в больницу с переломом позвонка."
+          ]
+        },
+        {
+          "h": "Алкоголь и штрафы",
+          "p": [
+            "Для водителей мопедов, мотоциклов, трициклов и квадроциклов допустимый уровень алкоголя ниже, чем для водителей автомобилей: 9 микрограммов на 100 мл выдыхаемого воздуха, или 20 мг на 100 мл крови, против 22 микрограммов для большинства водителей. Этот предел приводят и памятка туристической организации, и Your Europe.",
+            "По сводке внесудебных штрафов, которую в 2020 году составила юридическая фирма AGPLAW, езда без шлема стоит 200 €, а при повторном нарушении в течение трёх лет — 400 €. Штрафы за вождение в нетрезвом виде в этом списке начинаются со 125 € плюс штрафные баллы, а дела с самыми высокими показаниями передают в суд. Езды без прав нужной категории в этом списке нет, и фиксированного штрафа за неё мы не нашли. GOV.UK предупреждает, что штрафы могут быть крупными."
+          ]
+        },
+        {
+          "h": "Страховка",
+          "p": [
+            "По словам GOV.UK, компании, которые сдают на Кипре мопеды и квадроциклы, обычно дают только страховку гражданской ответственности, так что за любые повреждения самого транспорта платите вы, а если не заплатите, вас могут арестовать. В 2024 году Cyprus Mail писала, что арендаторы квадроциклов в Акамасе отвечают за ущерб в пределах до 5000 €.",
+            "У туристической страховки часто свои условия. GOV.UK советует, чтобы этот вид активности был прямо указан в полисе. Например, британские полисы World Nomads покрывают мотоцикл или скутер только объёмом меньше 125 cc, на дороге, со шлемом и действующими мотоциклетными правами и никогда не покрывают квадроциклы и ATV — ни за рулём, ни в качестве пассажира.",
+            "В 2023 году британский финансовый омбудсмен (Financial Ombudsman) встал на сторону страховщика, который отказался оплатить лечение туриста, пострадавшего на арендованном мопеде 125 cc: полис требовал мотоциклетной подготовки, которой у того не было, а автомобильных прав было недостаточно."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Можно ли на Кипре ездить на скутере 125 cc по автомобильным правам?",
+          "a": "Только по автомобильным правам — нет. Департамент дорожного транспорта относит мотоциклы до 125 cc к категории A1. Некоторые страны ЕС разрешают водителям автомобилей ездить на мотоциклах 125 cc, но только у себя; на Кипре такого правила мы не нашли. Автомобильные права обычно покрывают мопеды 50 cc (категория AM), если AM не исключена в ваших правах."
+        },
+        {
+          "q": "Нужен ли шлем на квадроцикле?",
+          "a": "Да. Кипрское правило 59 требует шлем для водителя и пассажира лёгких и тяжёлых квадроциклов, так же как и мотоциклов. Your Europe говорит о квадрициклах иное, но полиция составляет протоколы на водителей квадроциклов и багги, которые едут без шлема."
+        },
+        {
+          "q": "Можно ли выезжать на квадроцикле на автомагистраль?",
+          "a": "Нельзя, если он не держит 65 км/ч на ровной дороге или его регистрация исключает автомагистрали. Мопедам и трёхколёсному транспорту автомагистрали запрещены в любом случае."
+        },
+        {
+          "q": "Можно ли ездить на квадроцикле по пляжу или в Акамасе?",
+          "a": "По пляжу — нет: ездить там на любом транспорте запрещено. Запрета на квадроциклы в Акамасе, который мы могли бы подтвердить, нет, хотя его требуют с 2024 года. Езда вне дорог, повреждающая лесную растительность, — правонарушение."
+        },
+        {
+          "q": "Может ли ребёнок ехать пассажиром?",
+          "a": "Только ребёнок старше 12 лет, на нормальном пассажирском сиденье и в шлеме. Это касается мотоциклов, мопедов и квадроциклов."
+        },
+        {
+          "q": "Какой допустимый уровень алкоголя для мотоциклистов и водителей квадроциклов?",
+          "a": "9 микрограммов на 100 мл выдыхаемого воздуха, или 20 мг на 100 мл крови. Это ниже, чем 22 микрограмма, которые действуют для большинства водителей автомобилей."
+        },
+        {
+          "q": "Заплатит ли туристическая страховка после аварии на скутере или квадроцикле?",
+          "a": "Только если ваш полис это покрывает. Многие полисы покрывают скутеры только до 125 cc, со шлемом и правами нужной категории, а некоторые полностью исключают квадроциклы. Прокатные компании обычно включают только страховку гражданской ответственности."
+        }
+      ]
+    },
+    "el": {
+      "h": "Κανόνες για ενοικίαση μηχανής ή γουρούνας στην Κύπρο",
+      "seoTitle": "Μηχανή και γουρούνα στην Κύπρο: δίπλωμα, κράνος, δρόμοι",
+      "desc": "Τι λέει ο νόμος στην Κύπρο για ενοικίαση σκούτερ, μηχανής, γουρούνας ή buggy: δίπλωμα, κράνος και στη γουρούνα, αυτοκινητόδρομοι, παραλίες, Ακάμας, αλκοόλ.",
+      "lead": "Τι λένε ο νόμος και οι αρχές για την οδήγηση νοικιασμένου σκούτερ, μηχανής, γουρούνας ή buggy στην Κυπριακή Δημοκρατία, με την πηγή για κάθε κανόνα. Όπου οι πηγές διαφωνούν ή ένας κανόνας είναι ακόμη υπό συζήτηση, το λέμε· δεν πρόκειται για νομική συμβουλή.",
+      "stats": [
+        "Νεκροί σε τροχαία στην Κύπρο",
+        "Νεκροί μοτοσικλετιστές (καταμέτρηση της αστυνομίας έως αρχές Δεκεμβρίου)",
+        "Νεκροί μοτοσικλετιστές",
+        "Μοτοσικλετιστές μεταξύ των νεκρών σε τροχαία, 1 Ιανουαρίου έως 24 Αυγούστου",
+        "Θανατηφόρα τροχαία με μοτοσικλετιστές έως το τέλος Οκτωβρίου στα οποία το θύμα δεν φορούσε κράνος",
+        "Εγγεγραμμένες μοτοσικλέτες, τελευταία καταμέτρηση της Στατιστικής Υπηρεσίας (όπως αναφέρθηκε τον Νοέμβριο του 2025)",
+        "Παραβάσεις μοτοσικλετιστών χωρίς κράνος, από τον Ιανουάριο έως τις 5 Οκτωβρίου",
+        "Μεθυσμένοι οδηγοί που κατέγραψε η αστυνομία έως το τέλος Οκτωβρίου",
+        "Άτομα που καταγγέλθηκαν για οδήγηση χωρίς κράνος σε έναν έλεγχο σε buggy, τρίκυκλα και γουρούνες στην Αμμόχωστο",
+        "Εξώδικο πρόστιμο για οδήγηση χωρίς κράνος (υποτροπή εντός 3 ετών: €400)"
+      ],
+      "items": [
+        {
+          "h": "Δίπλωμα οδήγησης",
+          "p": [
+            "Το δίπλωμά σας πρέπει να καλύπτει το όχημα που νοικιάζετε. Μια παρουσίαση του Τμήματος Οδικών Μεταφορών απαριθμεί τις κατηγορίες που ισχύουν στην Κύπρο: AM για μοτοποδήλατα έως 50 cc και 45 χλμ/ώρα και για ελαφριές γουρούνες, από τα 17· A1 για μοτοσικλέτες έως 125 cc και 11 kW, από τα 18· A2 και A για μεγαλύτερες μηχανές, από τα 20 έως τα 24 ανάλογα με την εμπειρία. Η οδηγία της ΕΕ για τις άδειες οδήγησης ορίζει χαμηλότερα κατώτατα όρια (16 για AM και A1), και η διατύπωση της διαφάνειας για τις A2 και A δεν είναι εντελώς σαφής, οπότε ελέγξτε αυτές τις ηλικίες με την εταιρεία.",
+            "Το δίπλωμα αυτοκινήτου (κατηγορία B) βοηθά λιγότερο απ’ όσο νομίζουν πολλοί. Σύμφωνα με την οδηγία της ΕΕ, δίπλωμα οποιασδήποτε κατηγορίας καλύπτει και μοτοποδήλατα AM, όμως η χώρα έκδοσης μπορεί να το περιορίσει, γι’ αυτό ψάξτε την ένδειξη AM στο δικό σας δίπλωμα. Ορισμένες χώρες της ΕΕ επιτρέπουν στους οδηγούς αυτοκινήτου να οδηγούν μηχανές 125 cc, όμως η οδηγία κάνει αυτό το δικαίωμα έγκυρο μόνο στο δικό τους έδαφος, άρα δεν σας ακολουθεί στην Κύπρο. Δεν βρήκαμε κυπριακό κανόνα που να επιτρέπει σε δίπλωμα B να καλύπτει μηχανή 125 cc.",
+            "Οι γουρούνες λογίζονται ως τετράκυκλα. Η οδηγία τις κατατάσσει στην κατηγορία B1, που περιλαμβάνεται στο δίπλωμα B, ενώ οι ελαφριές γουρούνες ανήκουν στην AM. Τα buggy ταξινομούνται με διάφορους τρόπους, οπότε ρωτήστε ποια κατηγορία χρειάζεται το δικό σας. Περιγράφοντας την ενοικίαση γουρούνας στον Ακάμα το 2024, η Cyprus Mail ανέφερε ότι οι ενοικιαστές πρέπει να είναι τουλάχιστον 18 ετών και να έχουν πλήρες δίπλωμα.",
+            "Οι επισκέπτες από χώρες εκτός Ευρώπης μπορούν να οδηγούν με το δίπλωμα της χώρας τους έως 30 ημέρες ή με έγκυρη διεθνή άδεια οδήγησης, σύμφωνα με φυλλάδιο οδικής ασφάλειας του οργανισμού τουρισμού και της αστυνομίας. Το φυλλάδιο είναι του 2016. Το GOV.UK αναφέρει ότι το βρετανικό δίπλωμα-κάρτα με φωτογραφία ισχύει στην Κύπρο."
+          ]
+        },
+        {
+          "h": "Κράνος και συνεπιβάτες",
+          "p": [
+            "Ο Κανονισμός 59 των περί Μηχανοκινήτων Οχημάτων και Οδικής Κυκλοφορίας Κανονισμών απαιτεί εγκεκριμένο, δεμένο κράνος για τον οδηγό και τον συνεπιβάτη μοτοσικλέτας, μοτοποδηλάτου, ηλεκτρικού ποδηλάτου ή οχήματος κατηγορίας L6e ή L7e, δηλαδή των κατηγοριών όπου ανήκουν οι ελαφριές και οι βαριές γουρούνες. Άρα ο κανόνας για το κράνος ισχύει και στη γουρούνα.",
+            "Η σελίδα της ΕΕ Your Europe για την Κύπρο σημειώνει ότι στα τετράκυκλα το κράνος δεν είναι υποχρεωτικό, κάτι που έρχεται σε αντίθεση με το κυπριακό κείμενο. Η αστυνομία ακολουθεί τον κυπριακό κανόνα: σε μία επιχείρηση στην Αμμόχωστο τον Ιούνιο του 2024 κατήγγειλε 21 άτομα που οδηγούσαν buggy, τρίκυκλα και γουρούνες χωρίς κράνος.",
+            "Ο συνεπιβάτης πρέπει να είναι άνω των 12 ετών και να κάθεται σε θέση κατασκευασμένη για συνεπιβάτη. Το 2021 δικαστήριο επέβαλε πρόστιμο €1.000 σε έναν πατέρα, αφού η αστυνομία είδε τον 11χρονο γιο του να οδηγεί γουρούνα σε δρόμο της Αγίας Νάπας."
+          ]
+        },
+        {
+          "h": "Δρόμοι και αυτοκινητόδρομοι",
+          "p": [
+            "Οι ίδιοι κανονισμοί κρατούν ορισμένα οχήματα έξω από τους αυτοκινητόδρομους και τους δρόμους με διαχωριστική νησίδα: ποδήλατα, ηλεκτρικά ποδήλατα και μοτοποδήλατα, τρίτροχα, οχήματα των οποίων η εγγραφή αποκλείει τη χρήση αυτοκινητόδρομου, και κάθε όχημα που δεν μπορεί να διατηρήσει 65 χλμ/ώρα σε επίπεδο δρόμο. Οι μοτοσικλέτες δεν περιλαμβάνονται σε αυτόν τον κατάλογο. Μια γουρούνα ή ένα buggy που δεν μπορεί να κρατήσει 65 χλμ/ώρα ή που τα έγγραφά του αποκλείουν τους αυτοκινητόδρομους πρέπει να μένει μακριά τους.",
+            "Οι πηγές διαφωνούν για τις μοτοσικλέτες. Το φυλλάδιο του οργανισμού τουρισμού του 2016 κατατάσσει τους μοτοσικλετιστές σε όσους απαγορεύεται να μπαίνουν σε αυτοκινητόδρομους, ενώ το κείμενο του κανονισμού αναφέρει μόνο τα μοτοποδήλατα και το Your Europe δίνει στις μοτοσικλέτες το ίδιο όριο των 100 χλμ/ώρα στον αυτοκινητόδρομο με τα αυτοκίνητα. Το θεωρούμε ανοιχτό ζήτημα. Αλλού τα όρια είναι 80 χλμ/ώρα εκτός πόλεων και 50 χλμ/ώρα εντός πόλεων, εκτός αν οι πινακίδες ορίζουν διαφορετικά.",
+            "Τον Ιούλιο του 2023 ο Δήμος Αγίας Νάπας ζήτησε από την κυβέρνηση να απαγορεύσει τις γουρούνες τη νύχτα, από τις 21:00 έως τις 07:00, και όλη τη μέρα στους πολυσύχναστους κεντρικούς δρόμους. Δεν βρήκαμε ένδειξη ότι η απαγόρευση υιοθετήθηκε ποτέ."
+          ]
+        },
+        {
+          "h": "Παραλίες, δάση, Ακάμας και Κάβο Γκρέκο",
+          "p": [
+            "Η οδήγηση οποιουδήποτε οχήματος σε παραλία απαγορεύεται, υπενθύμισαν οι αρχές στην αρχή της περιόδου ωοτοκίας των χελωνών του 2025. Στα κρατικά δάση, σύμφωνα με το Τμήμα Δασών, η οδήγηση εκτός δρόμου και η καταστροφή βλάστησης τιμωρούνται με φυλάκιση έως ενός έτους, πρόστιμο έως €5.000 ή και τα δύο, ενώ αυτοκίνητα και ποδήλατα δεν επιτρέπεται να κινούνται στα μονοπάτια της φύσης.",
+            "Στον Ακάμα δεν υπάρχει απαγόρευση για τις γουρούνες που να μπορέσαμε να επιβεβαιώσουμε. Οι Οικολόγοι ζήτησαν μία τον Αύγουστο του 2024, μετά από ακόμη ένα ατύχημα με γουρούνα εκεί. Τον Οκτώβριο του 2024 η Cyprus Mail ανέφερε ανεπιβεβαίωτες πληροφορίες για απόφαση να απαγορευτούν οι γουρούνες στον δρόμο ανάμεσα στα Λουτρά της Αφροδίτης και τη Φοντάνα Αμορόζα. Τον Απρίλιο του 2026 η Ελεγκτική Υπηρεσία διαπίστωσε ότι η πρόσβαση παρέμενε ανεξέλεγκτη, με πολλές γουρούνες σε δρόμο με λακκούβες, χαλαρές πέτρες και απότομους γκρεμούς, και συνέστησε να τοποθετηθούν μπάρες. Οι κανόνες εκεί δεν έχουν ξεκαθαρίσει.",
+            "Για το Κάβο Γκρέκο δεν βρήκαμε κανόνα που να αφορά ειδικά τις γουρούνες. Τον Αύγουστο του 2026 μια γουρούνα έσπασε το προστατευτικό κιγκλίδωμα σε χώρο στάθμευσης κοντά στις θαλάσσιες σπηλιές και έπεσε στη θάλασσα· ο 22χρονος οδηγός μεταφέρθηκε στο νοσοκομείο με κάταγμα σπονδύλου."
+          ]
+        },
+        {
+          "h": "Αλκοόλ και πρόστιμα",
+          "p": [
+            "Οι οδηγοί μοτοποδηλάτων, μοτοσικλετών, τρίκυκλων και γουρουνών έχουν χαμηλότερο όριο αλκοόλ από τους οδηγούς αυτοκινήτων: 9 μικρογραμμάρια ανά 100 ml εκπνεόμενου αέρα ή 20 mg ανά 100 ml αίματος, έναντι 22 μικρογραμμαρίων για τους περισσότερους οδηγούς. Αυτό το όριο δίνουν τόσο το φυλλάδιο του οργανισμού τουρισμού όσο και το Your Europe.",
+            "Μια σύνοψη των εξώδικων προστίμων του 2020 από τη δικηγορική εταιρεία AGPLAW ορίζει για την οδήγηση χωρίς κράνος €200 ή €400 για υποτροπή εντός τριών ετών. Τα πρόστιμα για οδήγηση υπό την επήρεια αλκοόλ σε αυτόν τον κατάλογο ξεκινούν από €125 συν βαθμούς ποινής, και οι υψηλότερες ενδείξεις πηγαίνουν στο δικαστήριο. Η οδήγηση χωρίς δίπλωμα για το συγκεκριμένο όχημα δεν περιλαμβάνεται στον κατάλογο, και δεν βρήκαμε σταθερό πρόστιμο γι’ αυτήν. Το GOV.UK προειδοποιεί ότι τα πρόστιμα μπορεί να είναι βαριά."
+          ]
+        },
+        {
+          "h": "Ασφάλιση",
+          "p": [
+            "Σύμφωνα με το GOV.UK, οι εταιρείες που νοικιάζουν μοτοποδήλατα και γουρούνες στην Κύπρο συνήθως δίνουν μόνο ασφάλιση έναντι τρίτων, άρα πληρώνετε εσείς κάθε ζημιά στο όχημα, και μπορεί να συλληφθείτε αν δεν πληρώσετε. Το 2024 η Cyprus Mail ανέφερε ότι όσοι νοικιάζουν γουρούνες στον Ακάμα ευθύνονται για ζημιές έως €5.000.",
+            "Η ταξιδιωτική ασφάλιση έχει συχνά τους δικούς της όρους. Το GOV.UK συμβουλεύει η δραστηριότητα να αναφέρεται στο συμβόλαιό σας. Τα βρετανικά συμβόλαια της World Nomads, για παράδειγμα, καλύπτουν μοτοσικλέτα ή σκούτερ μόνο κάτω από 125 cc, στον δρόμο, με κράνος και έγκυρο δίπλωμα μοτοσικλέτας, και δεν καλύπτουν ποτέ γουρούνες ή ATV, είτε οδηγείτε είτε είστε συνεπιβάτης.",
+            "Το 2023 ο βρετανικός Χρηματοοικονομικός Διαμεσολαβητής (Financial Ombudsman) δικαίωσε ασφαλιστική εταιρεία που είχε αρνηθεί να πληρώσει τα ιατρικά έξοδα ενός παραθεριστή που τραυματίστηκε με νοικιασμένο μοτοποδήλατο 125 cc: το συμβόλαιο απαιτούσε εκπαίδευση στη μοτοσικλέτα που εκείνος δεν είχε, και το δίπλωμα αυτοκινήτου του δεν αρκούσε."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Μπορώ να οδηγήσω σκούτερ 125 cc με δίπλωμα αυτοκινήτου στην Κύπρο;",
+          "a": "Όχι μόνο με δίπλωμα αυτοκινήτου. Το Τμήμα Οδικών Μεταφορών κατατάσσει τις μηχανές έως 125 cc στην κατηγορία A1. Ορισμένες χώρες της ΕΕ επιτρέπουν στους οδηγούς αυτοκινήτου να οδηγούν μηχανές 125 cc, αλλά μόνο στη δική τους επικράτεια· στην Κύπρο δεν βρήκαμε τέτοιο κανόνα. Το δίπλωμα αυτοκινήτου συνήθως καλύπτει μοτοποδήλατα 50 cc (κατηγορία AM), εφόσον η AM δεν εξαιρείται στο δίπλωμά σας."
+        },
+        {
+          "q": "Χρειάζομαι κράνος στη γουρούνα;",
+          "a": "Ναι. Ο κυπριακός Κανονισμός 59 απαιτεί κράνος για τον οδηγό και τον συνεπιβάτη των ελαφριών και των βαριών γουρουνών, όπως και των μοτοσικλετών. Το Your Europe λέει άλλα για τα τετράκυκλα, όμως η αστυνομία καταγγέλλει οδηγούς γουρουνών και buggy που κυκλοφορούν χωρίς κράνος."
+        },
+        {
+          "q": "Μπορώ να μπω στον αυτοκινητόδρομο με γουρούνα;",
+          "a": "Όχι, αν δεν μπορεί να κρατήσει 65 χλμ/ώρα σε επίπεδο δρόμο ή αν η εγγραφή της αποκλείει τους αυτοκινητόδρομους. Τα μοτοποδήλατα και τα τρίτροχα απαγορεύονται στους αυτοκινητόδρομους σε κάθε περίπτωση."
+        },
+        {
+          "q": "Μπορώ να οδηγήσω γουρούνα στην παραλία ή στον Ακάμα;",
+          "a": "Στην παραλία όχι: εκεί απαγορεύεται η οδήγηση οποιουδήποτε οχήματος. Στον Ακάμα δεν υπάρχει απαγόρευση για γουρούνες που να μπορέσαμε να επιβεβαιώσουμε, αν και ζητείται από το 2024. Η οδήγηση εκτός δρόμου που καταστρέφει δασική βλάστηση είναι αδίκημα."
+        },
+        {
+          "q": "Μπορεί ένα παιδί να είναι συνεπιβάτης;",
+          "a": "Μόνο παιδί άνω των 12 ετών, σε κανονική θέση συνεπιβάτη και με κράνος. Αυτό ισχύει για μοτοσικλέτες, μοτοποδήλατα και γουρούνες."
+        },
+        {
+          "q": "Ποιο είναι το όριο αλκοόλ για οδηγούς μηχανών και γουρουνών;",
+          "a": "9 μικρογραμμάρια ανά 100 ml εκπνεόμενου αέρα ή 20 mg ανά 100 ml αίματος. Είναι χαμηλότερο από τα 22 μικρογραμμάρια που ισχύουν για τους περισσότερους οδηγούς αυτοκινήτων."
+        },
+        {
+          "q": "Θα πληρώσει η ταξιδιωτική μου ασφάλιση μετά από ατύχημα με σκούτερ ή γουρούνα;",
+          "a": "Μόνο αν το συμβόλαιό σας το καλύπτει. Πολλά συμβόλαια καλύπτουν σκούτερ μόνο έως 125 cc, με κράνος και το σωστό δίπλωμα, και κάποια εξαιρούν εντελώς τις γουρούνες. Οι εταιρείες ενοικίασης συνήθως περιλαμβάνουν μόνο κάλυψη έναντι τρίτων."
+        }
+      ]
+    },
+    "he": {
+      "h": "כללים להשכרת אופנוע או טרקטורון בקפריסין",
+      "seoTitle": "אופנוע וטרקטורון בקפריסין: רישיון, קסדה, כבישים",
+      "desc": "מה אומר החוק בקפריסין על השכרת קטנוע, אופנוע, טרקטורון או באגי: רישיון, קסדה גם בטרקטורון, כבישים מהירים, חופים, אקמאס, אלכוהול וביטוח.",
+      "lead": "מה אומרים החוק והרשויות על רכיבה על קטנוע, אופנוע, טרקטורון או באגי שכורים ברפובליקה של קפריסין, עם המקור לכל כלל. במקומות שבהם המקורות חלוקים או שכלל עדיין שנוי במחלוקת, אנחנו מציינים זאת; אין כאן ייעוץ משפטי.",
+      "stats": [
+        "הרוגים בתאונות דרכים בקפריסין",
+        "רוכבי אופנוע שנהרגו (ספירת המשטרה עד תחילת דצמבר)",
+        "רוכבי אופנוע שנהרגו",
+        "רוכבי אופנוע מתוך ההרוגים בכבישים, 1 בינואר עד 24 באוגוסט",
+        "תאונות קטלניות עם מעורבות רוכבי אופנוע עד סוף אוקטובר, שבהן ההרוג לא חבש קסדה",
+        "אופנועים רשומים, הספירה האחרונה של שירות הסטטיסטיקה (צוטטה בנובמבר 2025)",
+        "עבירות של רוכבי אופנוע ללא קסדה, מינואר עד 5 באוקטובר",
+        "נהגים שיכורים שתיעדה המשטרה עד סוף אוקטובר",
+        "אנשים שקיבלו דו״ח על רכיבה ללא קסדה בבדיקה אחת של באגי, תלת־אופנועים וטרקטורונים בפמגוסטה",
+        "קנס מנהלי (ללא הליך בבית משפט) על רכיבה ללא קסדה (חזרה על העבירה תוך 3 שנים: €400)"
+      ],
+      "items": [
+        {
+          "h": "רישיון נהיגה",
+          "p": [
+            "הרישיון שלכם צריך לכסות את כלי הרכב שאתם שוכרים. מצגת של מחלקת התחבורה בדרכים מפרטת את הקטגוריות שבשימוש בקפריסין: AM לטוסטוסים עד 50 cc ו־45 קמ״ש ולטרקטורונים קלים, מגיל 17; A1 לאופנועים עד 125 cc ו־11 קילוואט, מגיל 18; A2 ו־A לאופנועים גדולים יותר, מגיל 20 עד 24, לפי הוותק. הדירקטיבה האירופית בנושא רישיונות נהיגה קובעת גילי מינימום נמוכים יותר (16 ל־AM ול־A1), והניסוח בשקופית לגבי A2 ו־A אינו ברור לגמרי, לכן כדאי לבדוק את הגילים האלה מול החברה.",
+            "רישיון רכב (קטגוריה B) עוזר פחות ממה שרבים חושבים. לפי הדירקטיבה האירופית, רישיון מכל קטגוריה מכסה גם טוסטוסים בקטגוריה AM, אבל המדינה שהנפיקה אותו רשאית להגביל זאת, ולכן כדאי לחפש את AM ברישיון שלכם. יש מדינות באיחוד האירופי שמתירות לנהגי רכב לרכוב על אופנועי 125 cc, אבל לפי הדירקטיבה ההיתר הזה תקף רק בשטחן, כך שהוא לא עובר איתכם לקפריסין. לא מצאנו כלל קפריסאי שמאפשר לרישיון B לכסות אופנוע 125 cc.",
+            "מבחינה משפטית טרקטורונים מסווגים כ־quadricycles, כלי רכב קלים בעלי ארבעה גלגלים. הדירקטיבה משייכת אותם לקטגוריה B1, שכלולה ברישיון B, וטרקטורונים קלים נכנסים ל־AM. באגי נרשמים בדרכים שונות, לכן כדאי לשאול איזו קטגוריה נדרשת לבאגי שלכם. בכתבה על השכרת טרקטורונים באקמאס ב־2024 דיווח Cyprus Mail שהשוכרים חייבים להיות בני 18 לפחות ולהחזיק ברישיון מלא.",
+            "מבקרים מחוץ לאירופה רשאים לנהוג עם הרישיון שלהם עד 30 יום או עם רישיון נהיגה בינלאומי בתוקף, לפי עלון בטיחות בדרכים של ארגון התיירות והמשטרה. העלון הוא משנת 2016. לפי GOV.UK, רישיון בריטי מסוג כרטיס עם תמונה תקף בקפריסין."
+          ]
+        },
+        {
+          "h": "קסדות ונוסעים",
+          "p": [
+            "תקנה 59 של תקנות כלי הרכב המנועיים והתעבורה בדרכים מחייבת קסדה מאושרת ורכוסה לרוכב ולנוסע באופנוע, בטוסטוס, באופניים חשמליים או בכלי רכב מסוג L6e או L7e, הסוגים שכוללים טרקטורונים קלים וכבדים. כלומר, חובת הקסדה חלה גם בטרקטורון.",
+            "הדף של האיחוד האירופי Your Europe על קפריסין מציין שקסדה אינה חובה ב־quadricycles, וזה סותר את הנוסח הקפריסאי. המשטרה פועלת לפי הכלל הקפריסאי: במבצע אחד בפמגוסטה ביוני 2024 היא רשמה דו״חות ל־21 אנשים שרכבו על באגי, תלת־אופנועים וטרקטורונים בלי קסדה.",
+            "נוסע חייב להיות מעל גיל 12 ולשבת על מושב שנועד לנוסע. ב־2021 קנס בית משפט אב ב־€1,000 אחרי שהמשטרה ראתה את בנו בן ה־11 נוהג בטרקטורון על כביש באיה נאפה."
+          ]
+        },
+        {
+          "h": "כבישים וכבישים מהירים",
+          "p": [
+            "אותן תקנות אוסרות על כמה סוגי כלי רכב לנסוע בכבישים מהירים ובכבישים דו־מסלוליים: אופניים, אופניים חשמליים וטוסטוסים, כלי רכב תלת־גלגליים, כלי רכב שהרישום שלהם אינו מתיר נסיעה בכביש מהיר, וכל כלי רכב שאינו מסוגל לשמור על 65 קמ״ש בכביש מישורי. אופנועים אינם ברשימה. טרקטורון או באגי שאינו מסוגל לשמור על 65 קמ״ש, או שהמסמכים שלו אינם מתירים כביש מהיר, חייב להתרחק מהם.",
+            "המקורות חלוקים לגבי אופנועים. העלון של ארגון התיירות מ־2016 מונה את רוכבי האופנועים בין מי שאסור להם לעלות על כבישים מהירים, בעוד שנוסח התקנות מזכיר רק טוסטוסים, ו־Your Europe נותן לאופנועים את אותה מגבלה של 100 קמ״ש בכביש מהיר כמו למכוניות. אנחנו רואים בזה שאלה פתוחה. בשאר הדרכים המגבלות הן 80 קמ״ש מחוץ לערים ו־50 קמ״ש בערים, אלא אם השלטים מורים אחרת.",
+            "ביולי 2023 ביקשה עיריית איה נאפה מהממשלה לאסור טרקטורונים בלילה, מ־21:00 עד 07:00, ולאורך כל היום בכבישים הראשיים העמוסים. לא מצאנו סימן לכך שהאיסור אומץ אי פעם."
+          ]
+        },
+        {
+          "h": "חופים, יערות, אקמאס וכף גרקו",
+          "p": [
+            "נהיגה בכל סוג של כלי רכב על החוף אסורה, כך הזכירו הרשויות לציבור בתחילת עונת הקינון של הצבים ב־2025. ביערות המדינה, לפי מחלקת היערות, נהיגה מחוץ לדרכים ופגיעה בצמחייה דינן עד שנת מאסר, קנס של עד €5,000, או שניהם, ומכוניות ואופניים אינם רשאים לנסוע בשבילי טבע.",
+            "לא הצלחנו לאשר שקיים איסור על טרקטורונים באקמאס. הירוקים דרשו איסור כזה באוגוסט 2024, אחרי תאונת טרקטורון נוספת שם. באוקטובר 2024 דיווח Cyprus Mail על דיבורים לא מאומתים על החלטה לאסור טרקטורונים בדרך שבין מרחצאות אפרודיטה לפונטנה אמורוזה. באפריל 2026 מצא משרד מבקר המדינה שהגישה עדיין אינה מבוקרת, עם טרקטורונים רבים על דרך עם בורות, אבנים רופפות ומצוקים תלולים, והמליץ להציב שערים. הכללים שם עדיין לא מוסדרים.",
+            "לגבי כף גרקו לא מצאנו כלל שמכוון לטרקטורונים. באוגוסט 2026 פרץ טרקטורון את מעקה הבטיחות בחניון ליד מערות הים ונפל לים, והנהג בן ה־22 פונה לבית החולים עם שבר בחוליה."
+          ]
+        },
+        {
+          "h": "אלכוהול וקנסות",
+          "p": [
+            "לרוכבי טוסטוסים, אופנועים, תלת־אופנועים וטרקטורונים יש מגבלת אלכוהול נמוכה מזו של נהגי רכב: 9 מיקרוגרם ל־100 מ״ל אוויר נשוף, או 20 מ״ג ל־100 מ״ל דם, לעומת 22 מיקרוגרם לרוב הנהגים. את המגבלה הזו מביאים גם העלון של ארגון התיירות וגם Your Europe.",
+            "סיכום של הקנסות המנהליים משנת 2020 מאת משרד עורכי הדין AGPLAW קובע לרכיבה ללא קסדה קנס של €200, או €400 על חזרה על העבירה תוך שלוש שנים. הקנסות על נהיגה בשכרות ברשימה הזו מתחילים ב־€125 ועוד נקודות, והקריאות הגבוהות ביותר מגיעות לבית המשפט. רכיבה ללא רישיון מתאים לכלי הרכב אינה מופיעה ברשימה, ולא מצאנו עליה קנס קבוע. GOV.UK מזהיר שהקנסות עלולים להיות כבדים."
+          ]
+        },
+        {
+          "h": "ביטוח",
+          "p": [
+            "לפי GOV.UK, חברות שמשכירות טוסטוסים וטרקטורונים בקפריסין נותנות בדרך כלל רק ביטוח צד ג׳, כך שאתם משלמים על כל נזק לכלי הרכב, ואם לא תשלמו אתם עלולים להיעצר. ב־2024 דיווח Cyprus Mail ששוכרי טרקטורונים באקמאס אחראים לנזק עד €5,000.",
+            "לביטוח נסיעות יש לא פעם תנאים משלו. GOV.UK ממליץ שהפעילות תופיע בפוליסה. הפוליסות הבריטיות של World Nomads, למשל, מכסות אופנוע או קטנוע רק מתחת ל־125 cc, על הכביש, עם קסדה ורישיון אופנוע בתוקף, ואף פעם לא מכסות טרקטורונים או ATV, בין שאתם נוהגים ובין שאתם נוסעים.",
+            "ב־2023 תמך נציב התלונות הפיננסי הבריטי (Financial Ombudsman) בחברת ביטוח שסירבה לשלם הוצאות רפואיות של נופש שנפצע על טוסטוס שכור של 125 cc: הפוליסה דרשה הכשרת רכיבה על אופנוע, שלא הייתה לו, ורישיון הרכב שלו לא הספיק."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "אפשר לרכוב על קטנוע 125 cc עם רישיון רכב בקפריסין?",
+          "a": "לא עם רישיון רכב בלבד. מחלקת התחבורה בדרכים משייכת אופנועים עד 125 cc לקטגוריה A1. יש מדינות באיחוד האירופי שמתירות לנהגי רכב לרכוב על אופנועי 125 cc, אבל רק בשטחן; בקפריסין לא מצאנו כלל כזה. רישיון רכב מכסה בדרך כלל טוסטוסים של 50 cc (קטגוריה AM), אם AM לא הוחרגה ברישיון שלכם."
+        },
+        {
+          "q": "צריך קסדה בטרקטורון?",
+          "a": "כן. תקנה 59 הקפריסאית מחייבת קסדה לרוכב ולנוסע בטרקטורונים קלים וכבדים, בדיוק כמו באופנועים. Your Europe אומר אחרת לגבי quadricycles, אבל המשטרה רושמת דו״חות לרוכבי טרקטורונים ובאגי שרוכבים בלי קסדה."
+        },
+        {
+          "q": "אפשר לעלות עם טרקטורון על כביש מהיר?",
+          "a": "לא, אם הוא לא מסוגל לשמור על 65 קמ״ש בכביש מישורי או שהרישום שלו אינו מתיר כביש מהיר. טוסטוסים וכלי רכב תלת־גלגליים אסורים בכבישים מהירים בכל מקרה."
+        },
+        {
+          "q": "אפשר לנהוג בטרקטורון על החוף או באקמאס?",
+          "a": "על החוף לא: נהיגה בכל כלי רכב אסורה שם. לא הצלחנו לאשר שקיים איסור על טרקטורונים באקמאס, אף שיש דרישה לכך מאז 2024. נהיגה מחוץ לדרכים שפוגעת בצמחיית היער היא עבירה."
+        },
+        {
+          "q": "ילד יכול לרכוב כנוסע?",
+          "a": "רק ילד מעל גיל 12, על מושב נוסע של ממש ועם קסדה. זה חל על אופנועים, טוסטוסים וטרקטורונים."
+        },
+        {
+          "q": "מהי מגבלת האלכוהול לרוכבים?",
+          "a": "9 מיקרוגרם ל־100 מ״ל אוויר נשוף, או 20 מ״ג ל־100 מ״ל דם. זה פחות מ־22 המיקרוגרם שחלים על רוב נהגי הרכב."
+        },
+        {
+          "q": "ביטוח הנסיעות שלי ישלם אחרי תאונה בקטנוע או בטרקטורון?",
+          "a": "רק אם הפוליסה שלכם מכסה זאת. פוליסות רבות מכסות קטנועים רק עד 125 cc, עם קסדה והרישיון המתאים, ויש שמחריגות טרקטורונים לגמרי. חברות ההשכרה כוללות בדרך כלל רק כיסוי צד ג׳."
+        }
+      ]
+    },
+    "pl": {
+      "h": "Przepisy dotyczące wynajmu motocykla lub quada na Cyprze",
+      "seoTitle": "Motocykl i quad na Cyprze: prawo jazdy, kaski, drogi",
+      "desc": "Co mówi cypryjskie prawo o wynajmie skutera, motocykla, quada lub buggy: prawo jazdy, kask także na quadzie, autostrady, plaże, Akamas, alkohol, ubezpieczenie.",
+      "lead": "Co mówią przepisy i urzędy o jeździe wynajętym skuterem, motocyklem, quadem lub buggy w Republice Cypryjskiej, ze źródłem przy każdej zasadzie. Gdy źródła się nie zgadzają albo przepis wciąż budzi spory, piszemy o tym; to nie jest porada prawna.",
+      "stats": [
+        "Ofiary śmiertelne wypadków drogowych na Cyprze",
+        "Zabici motocykliści (dane policji do początku grudnia)",
+        "Zabici motocykliści",
+        "Motocykliści wśród ofiar śmiertelnych na drogach, od 1 stycznia do 24 sierpnia",
+        "Śmiertelne wypadki z udziałem motocyklistów do końca października, w których ofiara nie miała kasku",
+        "Zarejestrowane motocykle, najnowsze dane Urzędu Statystycznego (przytoczone w listopadzie 2025)",
+        "Wykroczenia motocyklistów jadących bez kasku, od stycznia do 5 października",
+        "Pijani kierowcy odnotowani przez policję do końca października",
+        "Osoby, którym policja zarzuciła jazdę bez kasku podczas jednej kontroli buggy, trójkołowców i quadów w Famaguście",
+        "Grzywna pozasądowa za jazdę bez kasku (powtórnie w ciągu 3 lat: 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Prawo jazdy",
+          "p": [
+            "Twoje prawo jazdy musi obejmować pojazd, który wynajmujesz. Prezentacja cypryjskiego Departamentu Transportu Drogowego wymienia kategorie stosowane na Cyprze: AM – motorowery do 50 cc i 45 km/h oraz lekkie quady, od 17 lat; A1 – motocykle do 125 cc i 11 kW, od 18 lat; A2 i A – większe motocykle, od 20 do 24 lat w zależności od doświadczenia. Unijna dyrektywa w sprawie praw jazdy przewiduje niższe progi wieku (16 lat dla AM i A1), a sformułowanie na slajdzie dotyczące A2 i A nie jest do końca jasne, więc te progi sprawdź w wypożyczalni.",
+            "Prawo jazdy na samochód (kategoria B) pomaga mniej, niż wielu osobom się wydaje. Zgodnie z dyrektywą UE prawo jazdy każdej kategorii obejmuje też motorowery kategorii AM, ale kraj, który je wydał, może to ograniczyć, więc poszukaj AM w swoim dokumencie. Niektóre kraje UE pozwalają kierowcom samochodów jeździć motocyklami 125 cc, ale według dyrektywy takie uprawnienie obowiązuje tylko na ich terytorium, więc nie zabierzesz go ze sobą na Cypr. Nie znaleźliśmy cypryjskiego przepisu, który pozwalałby jeździć motocyklem 125 cc na prawo jazdy kategorii B.",
+            "Quady zalicza się do czterokołowców. Dyrektywa umieszcza je w kategorii B1, którą obejmuje prawo jazdy kategorii B, a lekkie quady podpadają pod AM. Buggy są rejestrowane na różne sposoby, więc zapytaj, jakiej kategorii wymaga twój pojazd. Opisując w 2024 roku wynajem quadów na półwyspie Akamas, dziennik Cyprus Mail podał, że wynajmujący muszą mieć co najmniej 18 lat i pełne prawo jazdy.",
+            "Przyjezdni spoza Europy mogą prowadzić na podstawie własnego prawa jazdy do 30 dni albo na podstawie ważnego międzynarodowego prawa jazdy – tak podaje ulotka o bezpieczeństwie na drogach przygotowana przez organizację turystyczną i policję. Ulotka pochodzi z 2016 roku. GOV.UK podaje, że brytyjskie prawo jazdy w formie karty ze zdjęciem jest ważne na Cyprze."
+          ]
+        },
+        {
+          "h": "Kaski i pasażerowie",
+          "p": [
+            "Przepis 59 rozporządzenia o pojazdach silnikowych i ruchu drogowym nakazuje, by kierujący i pasażer motocykla, motoroweru, roweru elektrycznego lub pojazdu kategorii L6e albo L7e – czyli klas obejmujących lekkie i ciężkie quady – mieli homologowany, zapięty kask. Obowiązek kasku dotyczy więc również quada.",
+            "Unijny portal Your Europe na stronie o Cyprze podaje, że na czterokołowcach kask nie jest wymagany, co przeczy tekstowi cypryjskiemu. Policja stosuje przepis cypryjski: podczas jednej akcji w Famaguście w czerwcu 2024 roku zarzuciła 21 osobom jazdę buggy, trójkołowcami i quadami bez kasku.",
+            "Pasażer musi mieć więcej niż 12 lat i siedzieć na siedzeniu przeznaczonym dla pasażera. W 2021 roku sąd ukarał ojca grzywną w wysokości 1000 € po tym, jak policja zobaczyła jego 11-letniego syna kierującego quadem na drodze w Ayia Napie."
+          ]
+        },
+        {
+          "h": "Drogi i autostrady",
+          "p": [
+            "Te same przepisy zabraniają wjazdu na autostrady i drogi dwujezdniowe niektórym pojazdom: rowerom, rowerom elektrycznym i motorowerom, pojazdom trójkołowym, pojazdom, których rejestracja wyklucza jazdę autostradą, oraz każdemu pojazdowi, który nie jest w stanie utrzymać 65 km/h na płaskiej drodze. Motocykli nie ma na tej liście. Quad lub buggy, który nie utrzyma 65 km/h albo którego dokumenty wykluczają autostrady, musi omijać takie drogi.",
+            "W sprawie motocykli źródła się różnią. Ulotka organizacji turystycznej z 2016 roku wymienia motocyklistów wśród tych, którzy nie mogą wjeżdżać na drogi szybkiego ruchu, tekst rozporządzenia wymienia tylko motorowery, a Your Europe podaje dla motocykli ten sam limit 100 km/h na autostradzie co dla samochodów. Uznajemy tę kwestię za nierozstrzygniętą. Poza tym obowiązuje 80 km/h poza miastami i 50 km/h w miastach, chyba że znaki stanowią inaczej.",
+            "W lipcu 2023 roku władze Ayia Napy zwróciły się do rządu o zakaz jazdy quadami nocą, od 21:00 do 7:00, a na ruchliwych głównych drogach – przez całą dobę. Nie znaleźliśmy śladu, by zakaz kiedykolwiek wprowadzono."
+          ]
+        },
+        {
+          "h": "Plaże, lasy, Akamas i przylądek Greko",
+          "p": [
+            "Jazda jakimkolwiek pojazdem po plaży jest zabroniona – przypomniały władze na początku sezonu lęgowego żółwi w 2025 roku. W lasach państwowych, jak podaje Departament Leśnictwa, jazda poza drogami i niszczenie roślinności grożą karą do roku więzienia, grzywną do 5000 € lub obiema karami naraz, a samochody i rowery nie mogą wjeżdżać na ścieżki przyrodnicze.",
+            "Nie udało nam się potwierdzić zakazu jazdy quadami na półwyspie Akamas. Zieloni domagali się go w sierpniu 2024 roku po kolejnym wypadku quada w tym rejonie. W październiku 2024 roku Cyprus Mail pisał o niepotwierdzonych doniesieniach o decyzji, by zakazać quadów na drodze między Łaźniami Afrodyty a Fontaną Amorosą. W kwietniu 2026 roku cypryjski urząd kontroli państwowej (Audit Office) stwierdził, że dostęp wciąż nie jest kontrolowany, a po drodze z wybojami, luźnymi kamieniami i stromymi urwiskami jeździ wiele quadów, i zalecił postawienie szlabanów. Przepisy w tym rejonie pozostają nierozstrzygnięte.",
+            "Dla przylądka Greko nie znaleźliśmy przepisu wymierzonego w quady. W sierpniu 2026 roku quad przebił barierkę na parkingu w pobliżu morskich jaskiń i wpadł do morza, a 22-letniego kierowcę zabrano do szpitala ze złamanym kręgiem."
+          ]
+        },
+        {
+          "h": "Alkohol i grzywny",
+          "p": [
+            "Kierujących motorowerami, motocyklami, trójkołowcami i quadami obowiązuje niższy limit alkoholu niż kierowców samochodów: 9 mikrogramów na 100 ml wydychanego powietrza albo 20 mg na 100 ml krwi, wobec 22 mikrogramów dla większości kierowców. Taki limit podają zarówno ulotka organizacji turystycznej, jak i Your Europe.",
+            "W zestawieniu grzywien pozasądowych z 2020 roku przygotowanym przez kancelarię AGPLAW jazda bez kasku kosztuje 200 €, a w razie powtórzenia w ciągu trzech lat 400 €. Grzywny za jazdę po alkoholu zaczynają się na tej liście od 125 € plus punkty karne, a sprawy z najwyższymi wynikami trafiają do sądu. Jazdy bez prawa jazdy na dany pojazd nie ma na tej liście i nie znaleźliśmy dla niej stałej grzywny. GOV.UK ostrzega, że kary mogą być wysokie."
+          ]
+        },
+        {
+          "h": "Ubezpieczenie",
+          "p": [
+            "Jak podaje GOV.UK, firmy wynajmujące na Cyprze motorowery i quady zwykle zapewniają tylko ubezpieczenie OC, więc za każde uszkodzenie pojazdu płacisz sam, a jeśli nie zapłacisz, możesz zostać aresztowany. W 2024 roku Cyprus Mail podał, że osoby wynajmujące quady na półwyspie Akamas odpowiadają za szkody do 5000 €.",
+            "Ubezpieczenie podróżne często ma własne warunki. GOV.UK radzi, by dana aktywność była wymieniona w polisie. Na przykład brytyjskie polisy World Nomads obejmują motocykl lub skuter tylko poniżej 125 cc, na drodze, w kasku i z ważnym prawem jazdy na motocykl, a quadów ani ATV nie obejmują nigdy – ani gdy prowadzisz, ani gdy jedziesz jako pasażer.",
+            "W 2023 roku brytyjski rzecznik finansowy (Financial Ombudsman) przyznał rację ubezpieczycielowi, który odmówił pokrycia kosztów leczenia turysty rannego na wypożyczonym motorowerze 125 cc: polisa wymagała szkolenia motocyklowego, którego nie miał, a jego prawo jazdy na samochód nie wystarczało."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy na Cyprze mogę jeździć skuterem 125 cc na prawo jazdy na samochód?",
+          "a": "Nie na samo prawo jazdy na samochód. Departament Transportu Drogowego zalicza motocykle do 125 cc do kategorii A1. Niektóre kraje UE pozwalają kierowcom samochodów jeździć motocyklami 125 cc, ale tylko u siebie; na Cyprze takiego przepisu nie znaleźliśmy. Prawo jazdy na samochód zwykle obejmuje motorowery 50 cc (kategoria AM), jeśli AM nie jest wyłączona w twoim prawie jazdy."
+        },
+        {
+          "q": "Czy na quadzie potrzebny jest kask?",
+          "a": "Tak. Cypryjski przepis 59 wymaga kasku od kierującego i pasażera lekkich i ciężkich quadów, tak samo jak motocykli. Your Europe podaje co innego w sprawie czterokołowców, ale policja zarzuca kierującym quadami i buggy jazdę bez kasku."
+        },
+        {
+          "q": "Czy mogę wjechać quadem na autostradę?",
+          "a": "Nie, jeśli nie utrzyma 65 km/h na płaskiej drodze albo jego rejestracja wyklucza autostrady. Motorowery i pojazdy trójkołowe mają zakaz wjazdu na autostrady bez wyjątków."
+        },
+        {
+          "q": "Czy mogę jeździć quadem po plaży albo na półwyspie Akamas?",
+          "a": "Po plaży nie: jazda jakimkolwiek pojazdem jest tam zabroniona. Zakazu jazdy quadami na półwyspie Akamas nie udało nam się potwierdzić, choć postuluje się go od 2024 roku. Jazda poza drogami, która niszczy roślinność leśną, jest wykroczeniem."
+        },
+        {
+          "q": "Czy dziecko może jechać jako pasażer?",
+          "a": "Tylko dziecko powyżej 12 lat, na prawdziwym siedzeniu dla pasażera i w kasku. Dotyczy to motocykli, motorowerów i quadów."
+        },
+        {
+          "q": "Jaki jest limit alkoholu dla motocyklistów i kierujących quadami?",
+          "a": "9 mikrogramów na 100 ml wydychanego powietrza albo 20 mg na 100 ml krwi. To mniej niż 22 mikrogramy obowiązujące większość kierowców samochodów."
+        },
+        {
+          "q": "Czy ubezpieczenie podróżne zapłaci po wypadku skuterem albo quadem?",
+          "a": "Tylko jeśli twoja polisa to obejmuje. Wiele polis obejmuje skutery tylko do 125 cc, z kaskiem i właściwym prawem jazdy, a niektóre całkowicie wyłączają quady. Wypożyczalnie zwykle zapewniają tylko ubezpieczenie OC."
+        }
+      ]
+    },
+    "de": {
+      "h": "Regeln für die Miete von Motorrad oder Quad auf Zypern",
+      "seoTitle": "Motorrad und Quad auf Zypern: Führerschein, Helm, Straßen",
+      "desc": "Zyperns Regeln für gemietete Roller, Motorräder, Quads und Buggys: Führerschein, Helm auch auf dem Quad, Autobahnen, Strände, Akamas, Alkohol, Versicherung.",
+      "lead": "Was Gesetz und Behörden zum Fahren mit einem gemieteten Roller, Motorrad, Quad oder Buggy in der Republik Zypern sagen, mit der Quelle zu jeder Regel. Wo sich die Quellen widersprechen oder eine Regel noch umstritten ist, sagen wir das; dies ist keine Rechtsberatung.",
+      "stats": [
+        "Verkehrstote auf Zypern",
+        "Getötete Motorradfahrer (Zählung der Polizei bis Anfang Dezember)",
+        "Getötete Motorradfahrer",
+        "Motorradfahrer unter den Verkehrstoten, 1. Januar bis 24. August",
+        "Tödliche Unfälle mit Motorradfahrern bis Ende Oktober, bei denen das Opfer keinen Helm trug",
+        "Zugelassene Motorräder, letzte Zählung des Statistikamts (zitiert im November 2025)",
+        "Verstöße von Motorradfahrern ohne Helm, Januar bis 5. Oktober",
+        "Von der Polizei bis Ende Oktober erfasste betrunkene Fahrer",
+        "Bei einer Kontrolle von Buggys, Trikes und Quads in Famagusta wegen Fahrens ohne Helm angezeigte Personen",
+        "Außergerichtliches Bußgeld für Fahren ohne Helm (Wiederholung binnen 3 Jahren: 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Führerschein",
+          "p": [
+            "Ihr Führerschein muss das gemietete Fahrzeug abdecken. Eine Präsentation der zyprischen Straßenverkehrsbehörde nennt die auf Zypern verwendeten Klassen: AM für Mopeds bis 50 cc und 45 km/h sowie für leichte Quads, ab 17; A1 für Motorräder bis 125 cc und 11 kW, ab 18; A2 und A für größere Maschinen, ab 20 bis 24 je nach Erfahrung. Die EU-Führerscheinrichtlinie setzt niedrigere Mindestalter fest (16 für AM und A1), und die Formulierung der Folie zu A2 und A ist nicht ganz klar, klären Sie diese Altersgrenzen also mit dem Vermieter.",
+            "Ein Autoführerschein (Klasse B) hilft weniger, als viele denken. Nach der EU-Richtlinie gilt ein Führerschein jeder Klasse auch für Mopeds der Klasse AM, doch das Ausstellungsland kann das einschränken; achten Sie also auf AM in Ihrem eigenen Führerschein. Manche EU-Länder erlauben Autofahrern 125-cc-Maschinen, laut Richtlinie gilt das aber nur in ihrem eigenen Hoheitsgebiet, nach Zypern nehmen Sie diese Berechtigung also nicht mit. Eine zyprische Regel, nach der ein B-Führerschein eine 125-cc-Maschine abdeckt, haben wir nicht gefunden.",
+            "Quads gelten rechtlich als vierrädrige Kraftfahrzeuge. Die Richtlinie ordnet sie der Klasse B1 zu, die in Klasse B enthalten ist, während leichte Quads unter AM fallen. Buggys werden unterschiedlich zugelassen, fragen Sie also, welche Klasse Ihr Buggy erfordert. In einem Bericht über die Quadvermietung in Akamas schrieb die Cyprus Mail 2024, dass Mieter mindestens 18 Jahre alt sein und einen vollwertigen Führerschein besitzen müssen.",
+            "Besucher von außerhalb Europas dürfen laut einem Verkehrssicherheits-Faltblatt der Tourismusorganisation und der Polizei bis zu 30 Tage mit ihrem eigenen Führerschein fahren oder mit einem gültigen Internationalen Führerschein. Das Faltblatt stammt von 2016. Laut GOV.UK ist ein britischer Kartenführerschein mit Foto auf Zypern gültig."
+          ]
+        },
+        {
+          "h": "Helm und Mitfahrer",
+          "p": [
+            "Regel 59 der zyprischen Verordnung über Kraftfahrzeuge und Straßenverkehr schreibt für Fahrer und Mitfahrer eines Motorrads, Mopeds, E-Bikes oder eines Fahrzeugs der Klasse L6e oder L7e – das sind die Klassen für leichte und schwere Quads – einen zugelassenen Helm mit geschlossenem Kinnriemen vor. Die Helmpflicht gilt also auch auf dem Quad.",
+            "Die EU-Seite Your Europe zu Zypern gibt an, dass auf vierrädrigen Kraftfahrzeugen kein Helm nötig ist, was dem zyprischen Text widerspricht. Die Polizei hält sich an die zyprische Regel: Bei einer Aktion in Famagusta im Juni 2024 zeigte sie 21 Personen an, die Buggys, Trikes und Quads ohne Helm fuhren.",
+            "Mitfahrer müssen älter als 12 Jahre sein und auf einem Sitz für Mitfahrer sitzen. 2021 verhängte ein Gericht gegen einen Vater eine Geldstrafe von 1.000 €, nachdem die Polizei seinen 11-jährigen Sohn am Steuer eines Quads auf einer Straße in Ayia Napa gesehen hatte."
+          ]
+        },
+        {
+          "h": "Straßen und Autobahnen",
+          "p": [
+            "Dieselbe Verordnung hält einige Fahrzeuge von Autobahnen und Schnellstraßen mit getrennten Fahrbahnen fern: Fahrräder, E-Bikes und Mopeds, dreirädrige Fahrzeuge, Fahrzeuge, deren Zulassung die Autobahn ausschließt, und jedes Fahrzeug, das auf ebener Strecke keine 65 km/h halten kann. Motorräder stehen nicht auf dieser Liste. Ein Quad oder Buggy, das keine 65 km/h halten kann oder dessen Papiere Autobahnen ausschließen, muss diesen Straßen fernbleiben.",
+            "Bei Motorrädern widersprechen sich die Quellen. Das Faltblatt der Tourismusorganisation von 2016 zählt Motorradfahrer zu denen, die nicht auf Schnellstraßen dürfen, der Verordnungstext nennt nur Mopeds, und Your Europe gibt Motorrädern auf der Autobahn dasselbe Limit von 100 km/h wie Autos. Wir betrachten das als ungeklärt. Sonst gelten 80 km/h außerorts und 50 km/h innerorts, sofern Schilder nichts anderes anzeigen.",
+            "Im Juli 2023 bat die Gemeinde Ayia Napa die Regierung, Quads nachts von 21 bis 7 Uhr und auf belebten Hauptstraßen ganztägig zu verbieten. Hinweise darauf, dass das Verbot je beschlossen wurde, haben wir nicht gefunden."
+          ]
+        },
+        {
+          "h": "Strände, Wälder, Akamas und Kap Greko",
+          "p": [
+            "Mit Fahrzeugen jeder Art am Strand zu fahren ist verboten, daran erinnerten die Behörden zu Beginn der Schildkröten-Brutsaison 2025. In Staatswäldern wird laut Forstbehörde das Fahren abseits der Wege und das Beschädigen von Vegetation mit bis zu einem Jahr Haft, einer Geldstrafe von bis zu 5.000 € oder beidem bestraft, und Autos und Fahrräder dürfen keine Naturlehrpfade benutzen.",
+            "Ein Quadverbot in Akamas konnten wir nicht bestätigen. Die Grünen forderten eines im August 2024 nach einem weiteren Quadunfall dort. Im Oktober 2024 berichtete die Cyprus Mail von unbestätigtem Gerede über einen Beschluss, Quads auf der Straße zwischen den Bädern der Aphrodite und Fontana Amorosa zu verbieten. Im April 2026 stellte der Rechnungshof fest, dass der Zugang weiterhin unkontrolliert war, mit vielen Quads auf einer Straße mit Schlaglöchern, losem Gestein und steilen Klippen, und empfahl Schranken. Die Regeln dort sind ungeklärt.",
+            "Für Kap Greko haben wir keine Regel speziell für Quads gefunden. Im August 2026 durchbrach ein Quad auf einem Parkplatz bei den Meereshöhlen die Leitplanke und stürzte ins Meer; der 22-jährige Fahrer kam mit einem Wirbelbruch ins Krankenhaus."
+          ]
+        },
+        {
+          "h": "Alkohol und Bußgelder",
+          "p": [
+            "Für Fahrer von Mopeds, Motorrädern, Trikes und Quads gilt ein niedrigerer Alkoholgrenzwert als für Autofahrer: 9 Mikrogramm pro 100 ml Atemluft bzw. 20 mg pro 100 ml Blut, gegenüber 22 Mikrogramm für die meisten Fahrer. Diesen Grenzwert nennen sowohl das Faltblatt der Tourismusorganisation als auch Your Europe.",
+            "Eine Übersicht der außergerichtlichen Bußgelder von 2020 der Kanzlei AGPLAW setzt für Fahren ohne Helm 200 € an, bei Wiederholung innerhalb von drei Jahren 400 €. Bußgelder für Trunkenheit am Steuer beginnen auf dieser Liste bei 125 € plus Strafpunkten, und die höchsten Messwerte gehen vor Gericht. Fahren ohne Führerschein für das Fahrzeug steht nicht auf dieser Liste, und ein festes Bußgeld dafür haben wir nicht gefunden. GOV.UK warnt, dass die Strafen hoch sein können."
+          ]
+        },
+        {
+          "h": "Versicherung",
+          "p": [
+            "Laut GOV.UK bieten Vermieter von Mopeds und Quads auf Zypern meist nur eine Haftpflichtversicherung, sodass Sie jeden Schaden am Fahrzeug selbst zahlen, und wer nicht zahlt, kann festgenommen werden. 2024 berichtete die Cyprus Mail, dass Quadmieter in Akamas für Schäden bis zu 5.000 € haften.",
+            "Reiseversicherungen haben oft eigene Bedingungen. GOV.UK rät, darauf zu achten, dass die Aktivität in der Police genannt ist. Die britischen Policen von World Nomads etwa decken ein Motorrad oder einen Roller nur unter 125 cc, auf der Straße, mit Helm und gültigem Motorradführerschein, und Quads oder ATVs nie, ob Sie fahren oder mitfahren.",
+            "2023 gab der britische Financial Ombudsman einem Versicherer recht, der die Behandlungskosten eines Urlaubers nicht zahlen wollte, der sich auf einem gemieteten 125-cc-Moped verletzt hatte: Die Police verlangte eine Motorradausbildung, die er nicht hatte, und sein Autoführerschein reichte nicht."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Darf ich auf Zypern mit dem Autoführerschein einen 125-cc-Roller fahren?",
+          "a": "Mit dem Autoführerschein allein nicht. Die Straßenverkehrsbehörde ordnet Maschinen bis 125 cc der Klasse A1 zu. Manche EU-Länder erlauben Autofahrern 125-cc-Maschinen, aber nur im eigenen Land; auf Zypern haben wir keine solche Regel gefunden. Ein Autoführerschein deckt normalerweise 50-cc-Mopeds ab (Klasse AM), sofern AM in Ihrem Führerschein nicht ausgeschlossen ist."
+        },
+        {
+          "q": "Brauche ich auf dem Quad einen Helm?",
+          "a": "Ja. Die zyprische Regel 59 schreibt für Fahrer und Mitfahrer leichter und schwerer Quads ebenso wie bei Motorrädern einen Helm vor. Your Europe sagt zu vierrädrigen Kraftfahrzeugen etwas anderes, doch die Polizei zeigt Quad- und Buggyfahrer ohne Helm an."
+        },
+        {
+          "q": "Darf ich mit dem Quad auf die Autobahn?",
+          "a": "Nicht, wenn es auf ebener Strecke keine 65 km/h halten kann oder seine Zulassung Autobahnen ausschließt. Mopeds und dreirädrige Fahrzeuge sind auf Autobahnen grundsätzlich verboten."
+        },
+        {
+          "q": "Darf ich mit dem Quad am Strand oder in Akamas fahren?",
+          "a": "Am Strand nicht: Dort ist das Fahren mit jedem Fahrzeug verboten. Ein Quadverbot in Akamas konnten wir nicht bestätigen, obwohl seit 2024 eines gefordert wird. Fahren abseits der Wege, das die Waldvegetation beschädigt, ist strafbar."
+        },
+        {
+          "q": "Darf ein Kind mitfahren?",
+          "a": "Nur ein Kind über 12, auf einem richtigen Mitfahrersitz und mit Helm. Das gilt für Motorräder, Mopeds und Quads."
+        },
+        {
+          "q": "Welcher Alkoholgrenzwert gilt für Motorrad- und Quadfahrer?",
+          "a": "9 Mikrogramm pro 100 ml Atemluft bzw. 20 mg pro 100 ml Blut. Das ist weniger als die 22 Mikrogramm, die für die meisten Autofahrer gelten."
+        },
+        {
+          "q": "Zahlt meine Reiseversicherung nach einem Unfall mit Roller oder Quad?",
+          "a": "Nur wenn Ihre Police das abdeckt. Viele Policen decken Roller nur bis 125 cc, mit Helm und passendem Führerschein, und manche schließen Quads ganz aus. Vermieter bieten meist nur eine Haftpflichtversicherung."
+        }
+      ]
+    },
+    "sv": {
+      "h": "Regler för att hyra motorcykel eller fyrhjuling på Cypern",
+      "seoTitle": "MC och fyrhjuling på Cypern: körkort, hjälm, vägar",
+      "desc": "Vad lagen på Cypern säger om att hyra scooter, MC, fyrhjuling eller buggy: körkort, hjälm även på fyrhjuling, motorvägar, stränder, Akamas, alkohol, försäkring.",
+      "lead": "Vad lagen och myndigheterna säger om att köra en hyrd scooter, motorcykel, fyrhjuling eller buggy i Republiken Cypern, med källan till varje regel. Där källorna går isär eller en regel fortfarande är omstridd säger vi det; det här är inte juridisk rådgivning.",
+      "stats": [
+        "Döda i trafiken på Cypern",
+        "Dödade motorcyklister (polisens räkning till början av december)",
+        "Dödade motorcyklister",
+        "Motorcyklister bland de döda i trafiken, 1 januari till 24 augusti",
+        "Dödsolyckor med motorcyklister fram till slutet av oktober där offret inte bar hjälm",
+        "Registrerade motorcyklar, statistikmyndighetens senaste siffra (citerad i november 2025)",
+        "Förseelser av motorcyklister utan hjälm, januari till 5 oktober",
+        "Rattfulla förare som polisen registrerat fram till slutet av oktober",
+        "Personer som anmäldes för att ha kört utan hjälm vid en kontroll av buggyar, trikar och fyrhjulingar i Famagusta",
+        "Böter utan domstol för att köra utan hjälm (upprepat inom 3 år: 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Körkort",
+          "p": [
+            "Ditt körkort måste gälla för fordonet du hyr. En presentation från Cyperns vägtransportmyndighet listar de behörigheter som används på Cypern: AM för mopeder upp till 50 cc och 45 km/h och för lätta fyrhjulingar, från 17 år; A1 för motorcyklar upp till 125 cc och 11 kW, från 18; A2 och A för större motorcyklar, från 20 till 24 beroende på erfarenhet. EU:s körkortsdirektiv anger lägre minimiåldrar (16 för AM och A1), och bildens formulering om A2 och A är inte helt tydlig, så kontrollera de åldrarna med uthyraren.",
+            "Ett bilkörkort (behörighet B) hjälper mindre än många tror. Enligt EU-direktivet gäller ett körkort med vilken behörighet som helst även för AM-mopeder, men utfärdarlandet kan begränsa det, så titta efter AM på ditt eget körkort. Vissa EU-länder låter bilförare köra 125 cc-motorcyklar, men enligt direktivet gäller det bara inom deras eget territorium, så det följer inte med dig till Cypern. Vi hittade ingen cypriotisk regel som låter ett B-körkort gälla för en 125 cc-motorcykel.",
+            "Juridiskt räknas fyrhjulingar som en egen fordonsklass, så kallade quadricycles. Direktivet placerar dem i behörighet B1, som ingår i B, medan lätta fyrhjulingar hör till AM. Buggyar registreras på olika sätt, så fråga vilken behörighet din kräver. När Cyprus Mail 2024 skrev om uthyrning av fyrhjulingar i Akamas uppgav tidningen att hyrestagare måste vara minst 18 år och ha fullt körkort.",
+            "Besökare från länder utanför Europa får köra på sitt eget körkort i upp till 30 dagar eller på ett giltigt internationellt körkort, enligt en trafiksäkerhetsbroschyr från turistorganisationen och polisen. Broschyren är från 2016. GOV.UK skriver att ett brittiskt fotokortskörkort gäller på Cypern."
+          ]
+        },
+        {
+          "h": "Hjälm och passagerare",
+          "p": [
+            "Regel 59 i förordningen om motorfordon och vägtrafik kräver en godkänd, fastspänd hjälm för föraren och passageraren på en motorcykel, moped, elcykel eller ett fordon i klass L6e eller L7e, de klasser som omfattar lätta och tunga fyrhjulingar. Hjälmkravet gäller alltså även på fyrhjuling.",
+            "EU:s sida Your Europe om Cypern anger att hjälm inte krävs på fyrhjulingar, vilket motsäger den cypriotiska texten. Polisen följer den cypriotiska regeln: vid en insats i Famagusta i juni 2024 anmälde de 21 personer för att ha kört buggyar, trikar och fyrhjulingar utan hjälm.",
+            "En passagerare måste vara över 12 år och sitta på en sits avsedd för passagerare. 2021 dömde en domstol en pappa till 1 000 € i böter sedan polisen sett hans 11-årige son köra fyrhjuling på en väg i Ayia Napa."
+          ]
+        },
+        {
+          "h": "Vägar och motorvägar",
+          "p": [
+            "Samma förordning stänger ute vissa fordon från motorvägar och vägar med mittremsa: cyklar, elcyklar och mopeder, trehjuliga fordon, fordon vars registrering utesluter motorvägskörning, och alla fordon som inte klarar att hålla 65 km/h på plan väg. Motorcyklar finns inte på listan. En fyrhjuling eller buggy som inte klarar 65 km/h, eller vars papper utesluter motorväg, måste hålla sig borta från sådana vägar.",
+            "Källorna är oense om motorcyklar. Turistorganisationens broschyr från 2016 räknar motorcyklister bland dem som inte får köra på motorväg, medan förordningstexten bara nämner mopeder och Your Europe ger motorcyklar samma gräns på 100 km/h på motorväg som bilar. Vi ser frågan som olöst. I övrigt gäller 80 km/h utanför tätort och 50 km/h i tätort, om inte skyltar anger annat.",
+            "I juli 2023 bad Ayia Napas kommun regeringen att förbjuda fyrhjulingar nattetid, från kl. 21 till 7, och dygnet runt på trafikerade huvudvägar. Vi har inte hittat något tecken på att förbudet någonsin infördes."
+          ]
+        },
+        {
+          "h": "Stränder, skogar, Akamas och Kap Greko",
+          "p": [
+            "Det är förbjudet att köra någon typ av fordon på stranden, påminde myndigheterna när häckningssäsongen för sköldpaddor började 2025. I statliga skogar kan terrängkörning och skador på växtligheten enligt skogsmyndigheten ge upp till ett års fängelse, böter på upp till 5 000 € eller båda, och bilar och cyklar får inte köra på naturstigar.",
+            "Vi har inte kunnat bekräfta något förbud mot fyrhjulingar i Akamas. De gröna krävde ett i augusti 2024 efter ännu en fyrhjulingsolycka där. I oktober 2024 rapporterade Cyprus Mail om obekräftat prat om ett beslut att förbjuda fyrhjulingar på vägen mellan Afrodites bad och Fontana Amorosa. I april 2026 konstaterade revisionsmyndigheten att tillträdet fortfarande var okontrollerat, med många fyrhjulingar på en väg med gropar, lösa stenar och branta stup, och rekommenderade grindar. Reglerna där är oklara.",
+            "För Kap Greko hittade vi ingen regel som riktar sig mot fyrhjulingar. I augusti 2026 körde en fyrhjuling genom räcket på en parkering nära havsgrottorna och ner i havet, och den 22-årige föraren fördes till sjukhus med en kotfraktur."
+          ]
+        },
+        {
+          "h": "Alkohol och böter",
+          "p": [
+            "Förare av mopeder, motorcyklar, trikar och fyrhjulingar har en lägre alkoholgräns än bilförare: 9 mikrogram per 100 ml utandningsluft, eller 20 mg per 100 ml blod, mot 22 mikrogram för de flesta förare. Både turistorganisationens broschyr och Your Europe anger den gränsen.",
+            "En sammanställning från 2020 av böterna utan domstol, gjord av advokatbyrån AGPLAW, anger 200 € för att köra utan hjälm, eller 400 € vid upprepning inom tre år. Böterna för rattfylleri på den listan börjar på 125 € plus prickar, och de högsta värdena går till domstol. Att köra utan körkort för fordonet finns inte på listan, och vi har inte hittat något fast bötesbelopp för det. GOV.UK varnar för att böterna kan vara höga."
+          ]
+        },
+        {
+          "h": "Försäkring",
+          "p": [
+            "Enligt GOV.UK ger företag som hyr ut mopeder och fyrhjulingar på Cypern oftast bara ansvarsförsäkring mot tredje part, så du betalar själv för alla skador på fordonet, och du kan gripas om du inte betalar. 2024 rapporterade Cyprus Mail att de som hyr fyrhjulingar i Akamas är ansvariga för skador upp till 5 000 €.",
+            "Reseförsäkringar har ofta egna villkor. GOV.UK råder att aktiviteten ska stå med i din försäkring. World Nomads brittiska försäkringar täcker till exempel motorcykel eller scooter bara under 125 cc, på väg, med hjälm och giltigt MC-körkort, och aldrig fyrhjulingar eller ATV, vare sig du kör eller åker med som passagerare.",
+            "2023 gav den brittiska finansombudsmannen (Financial Ombudsman) ett försäkringsbolag rätt som vägrat betala vårdkostnader för en semesterfirare som skadats på en hyrd 125 cc-moped: försäkringen krävde MC-utbildning som han inte hade, och hans bilkörkort räckte inte."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Får jag köra en 125 cc-scooter på bilkörkort på Cypern?",
+          "a": "Inte på enbart bilkörkort. Vägtransportmyndigheten för motorcyklar upp till 125 cc till behörighet A1. Vissa EU-länder låter bilförare köra 125 cc-motorcyklar, men bara hemma; på Cypern hittade vi ingen sådan regel. Ett bilkörkort gäller normalt för 50 cc-mopeder (behörighet AM), om AM inte är undantagen på ditt körkort."
+        },
+        {
+          "q": "Behöver jag hjälm på fyrhjuling?",
+          "a": "Ja. Cyperns regel 59 kräver hjälm för föraren och passageraren på lätta och tunga fyrhjulingar, precis som på motorcyklar. Your Europe säger något annat om fyrhjulingar, men polisen anmäler förare av fyrhjulingar och buggyar som kör utan hjälm."
+        },
+        {
+          "q": "Får jag köra fyrhjuling på motorvägen?",
+          "a": "Inte om den inte klarar 65 km/h på plan väg eller om registreringen utesluter motorväg. Mopeder och trehjuliga fordon är helt förbjudna på motorväg."
+        },
+        {
+          "q": "Får jag köra fyrhjuling på stranden eller i Akamas?",
+          "a": "Inte på stranden: där är det förbjudet att köra med alla fordon. Något förbud mot fyrhjulingar i Akamas har vi inte kunnat bekräfta, även om ett har efterfrågats sedan 2024. Terrängkörning som skadar skogens växtlighet är ett brott."
+        },
+        {
+          "q": "Får ett barn åka med som passagerare?",
+          "a": "Bara ett barn över 12 år, på en riktig passagerarsits och med hjälm. Det gäller motorcyklar, mopeder och fyrhjulingar."
+        },
+        {
+          "q": "Vilken alkoholgräns gäller för motorcyklister och fyrhjulingsförare?",
+          "a": "9 mikrogram per 100 ml utandningsluft, eller 20 mg per 100 ml blod. Det är lägre än de 22 mikrogram som gäller för de flesta bilförare."
+        },
+        {
+          "q": "Betalar min reseförsäkring efter en olycka med scooter eller fyrhjuling?",
+          "a": "Bara om din försäkring täcker det. Många försäkringar täcker scootrar bara upp till 125 cc, med hjälm och rätt körkort, och vissa undantar fyrhjulingar helt. Uthyrningsföretag inkluderar oftast bara ansvarsförsäkring mot tredje part."
+        }
+      ]
+    },
+    "ro": {
+      "h": "Reguli pentru închirierea unei motociclete sau a unui ATV în Cipru",
+      "seoTitle": "Motocicletă și ATV în Cipru: permis, cască, drumuri",
+      "desc": "Ce spune legea în Cipru despre închirierea de scutere, motociclete, ATV-uri și buggy: permis, cască și pe ATV, autostrăzi, plaje, Akamas, alcool, asigurare.",
+      "lead": "Ce spun legea și autoritățile despre condusul unui scuter, al unei motociclete, al unui ATV sau buggy închiriat în Republica Cipru, cu sursa pentru fiecare regulă. Unde sursele nu se potrivesc sau o regulă e încă disputată, spunem asta; nu este un sfat juridic.",
+      "stats": [
+        "Decese în accidente rutiere în Cipru",
+        "Motocicliști decedați (numărătoarea poliției până la începutul lui decembrie)",
+        "Motocicliști decedați",
+        "Motocicliști printre victimele rutiere, între 1 ianuarie și 24 august",
+        "Accidente mortale cu motocicliști până la sfârșitul lui octombrie în care victima nu purta cască",
+        "Motociclete înmatriculate, cea mai recentă numărătoare a Serviciului de Statistică (citată în noiembrie 2025)",
+        "Abateri ale motocicliștilor care circulau fără cască, din ianuarie până pe 5 octombrie",
+        "Șoferi beți înregistrați de poliție până la sfârșitul lui octombrie",
+        "Persoane pentru care s-a întocmit proces-verbal pentru condus fără cască, la un singur control al buggy-urilor, tricicletelor și ATV-urilor în Famagusta",
+        "Amendă extrajudiciară pentru condus fără cască (la repetare în 3 ani: 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Permisul",
+          "p": [
+            "Permisul tău trebuie să acopere vehiculul pe care îl închiriezi. O prezentare a Departamentului de Transport Rutier enumeră categoriile folosite în Cipru: AM pentru mopede până la 50 cc și 45 km/h și pentru ATV-uri ușoare, de la 17 ani; A1 pentru motociclete până la 125 cc și 11 kW, de la 18 ani; A2 și A pentru motociclete mai mari, de la 20 până la 24 de ani, în funcție de experiență. Directiva UE privind permisele de conducere stabilește vârste minime mai mici (16 ani pentru AM și A1), iar formularea de pe slide pentru A2 și A nu e pe deplin clară, așa că verifică aceste vârste cu firma.",
+            "Permisul auto (categoria B) ajută mai puțin decât cred mulți. Potrivit directivei UE, un permis de orice categorie acoperă și mopedele din categoria AM, dar țara emitentă poate limita acest lucru, așa că verifică dacă AM apare pe permisul tău. Unele țări din UE le permit șoferilor de autoturisme să conducă motociclete de 125 cc, însă directiva face ca acest drept să fie valabil doar pe teritoriul lor, deci nu vine cu tine în Cipru. Nu am găsit nicio regulă cipriotă care să permită ca un permis B să acopere o motocicletă de 125 cc.",
+            "Din punct de vedere legal, ATV-urile sunt cvadricicluri. Directiva le încadrează în categoria B1, inclusă în permisul B, în timp ce ATV-urile ușoare intră la AM. Buggy-urile sunt înmatriculate în moduri diferite, așa că întreabă ce categorie cere al tău. Descriind închirierea de ATV-uri în Akamas în 2024, Cyprus Mail scria că cei care închiriază trebuie să aibă cel puțin 18 ani și un permis complet.",
+            "Vizitatorii din afara Europei pot conduce cu propriul permis până la 30 de zile sau cu un permis internațional valabil, potrivit unei broșuri despre siguranța rutieră a organizației de turism și a poliției. Broșura este din 2016. GOV.UK spune că permisul britanic de tip card cu fotografie este valabil în Cipru."
+          ]
+        },
+        {
+          "h": "Căști și pasageri",
+          "p": [
+            "Regula 59 din Regulamentele privind autovehiculele și circulația rutieră cere o cască omologată și prinsă pentru conducătorul și pasagerul unei motociclete, al unui moped, al unei biciclete electrice sau al unui vehicul din clasa L6e sau L7e, clasele în care intră ATV-urile ușoare și grele. Așadar, regula căștii se aplică și pe ATV.",
+            "Pagina UE Your Europe despre Cipru indică faptul că pe cvadricicluri casca nu este obligatorie, ceea ce contrazice textul cipriot. Poliția aplică regula cipriotă: într-o singură acțiune în Famagusta, în iunie 2024, a întocmit procese-verbale pentru 21 de persoane care conduceau buggy-uri, triciclete și ATV-uri fără cască.",
+            "Pasagerul trebuie să aibă peste 12 ani și să stea pe un loc construit pentru pasager. În 2021, o instanță a amendat un tată cu 1.000 € după ce poliția l-a văzut pe fiul lui de 11 ani conducând un ATV pe un drum din Ayia Napa."
+          ]
+        },
+        {
+          "h": "Drumuri și autostrăzi",
+          "p": [
+            "Aceleași regulamente interzic unor vehicule autostrăzile și drumurile cu sensuri separate: bicicletele, bicicletele electrice și mopedele, vehiculele cu trei roți, vehiculele a căror înmatriculare exclude circulația pe autostradă și orice vehicul care nu poate menține 65 km/h pe un drum plat. Motocicletele nu sunt pe această listă. Un ATV sau buggy care nu poate menține 65 km/h sau ale cărui acte exclud autostrăzile trebuie să stea departe de ele.",
+            "Sursele nu se potrivesc în privința motocicletelor. Broșura din 2016 a organizației de turism îi trece pe motocicliști printre cei care nu au voie pe autostrăzi, în timp ce textul regulamentului numește doar mopedele, iar Your Europe dă motocicletelor aceeași limită de 100 km/h pe autostradă ca autoturismelor. Considerăm chestiunea nelămurită. În rest, limitele sunt 80 km/h în afara localităților și 50 km/h în localități, dacă indicatoarele nu arată altceva.",
+            "În iulie 2023, consiliul local din Ayia Napa a cerut guvernului să interzică ATV-urile noaptea, între 21:00 și 7:00, și toată ziua pe drumurile principale aglomerate. Nu am găsit niciun semn că interdicția ar fi fost adoptată vreodată."
+          ]
+        },
+        {
+          "h": "Plaje, păduri, Akamas și Capul Greco",
+          "p": [
+            "Condusul oricărui tip de vehicul pe plajă este interzis, au reamintit autoritățile la începutul sezonului de cuibărit al țestoaselor din 2025. În pădurile de stat, potrivit Departamentului Silvic, condusul în afara drumurilor și distrugerea vegetației se pedepsesc cu până la un an de închisoare, o amendă de până la 5.000 € sau ambele, iar mașinile și bicicletele nu au voie pe traseele tematice din natură.",
+            "Nu am putut confirma nicio interdicție pentru ATV-uri în Akamas. Verzii au cerut una în august 2024, după încă un accident cu ATV acolo. În octombrie 2024, Cyprus Mail relata zvonuri neconfirmate despre o decizie de a interzice ATV-urile pe drumul dintre Băile Afroditei și Fontana Amorosa. În aprilie 2026, Oficiul de Audit a constatat că accesul era în continuare necontrolat, cu multe ATV-uri pe un drum cu gropi, pietre desprinse și stânci abrupte, și a recomandat bariere. Regulile de acolo nu sunt lămurite.",
+            "Pentru Capul Greco nu am găsit nicio regulă care să vizeze ATV-urile. În august 2026, un ATV a trecut prin parapet într-o parcare de lângă peșterile marine și a căzut în mare, iar șoferul de 22 de ani a fost dus la spital cu o vertebră fracturată."
+          ]
+        },
+        {
+          "h": "Alcool și amenzi",
+          "p": [
+            "Conducătorii de mopede, motociclete, triciclete și ATV-uri au o limită de alcool mai mică decât șoferii de autoturisme: 9 micrograme la 100 ml de aer expirat sau 20 mg la 100 ml de sânge, față de 22 de micrograme pentru majoritatea șoferilor. Atât broșura organizației de turism, cât și Your Europe dau această limită.",
+            "Un rezumat din 2020 al amenzilor extrajudiciare, realizat de firma de avocatură AGPLAW, stabilește pentru condusul fără cască 200 €, sau 400 € la repetare în trei ani. Amenzile pentru condus sub influența alcoolului de pe această listă încep de la 125 € plus puncte de penalizare, iar valorile cele mai mari ajung în instanță. Condusul fără permis pentru vehiculul respectiv nu apare pe listă și nu am găsit o amendă fixă pentru asta. GOV.UK avertizează că amenzile pot fi mari."
+          ]
+        },
+        {
+          "h": "Asigurare",
+          "p": [
+            "Potrivit GOV.UK, firmele care închiriază mopede și ATV-uri în Cipru oferă de obicei doar asigurare de răspundere civilă, așa că plătești tu orice daună la vehicul și poți fi arestat dacă nu plătești. În 2024, Cyprus Mail scria că cei care închiriază ATV-uri în Akamas răspund pentru daune de până la 5.000 €.",
+            "Asigurarea de călătorie are adesea condițiile ei. GOV.UK recomandă ca activitatea să fie menționată în poliță. Polițele britanice World Nomads, de exemplu, acoperă o motocicletă sau un scuter doar sub 125 cc, pe drum, cu cască și cu permis de motocicletă valabil, și nu acoperă niciodată ATV-urile, fie că le conduci, fie că mergi ca pasager.",
+            "În 2023, ombudsmanul financiar britanic (Financial Ombudsman) i-a dat dreptate unui asigurător care refuzase să plătească cheltuielile medicale ale unui turist rănit pe un moped de 125 cc închiriat: polița cerea un curs de pregătire pentru motocicletă pe care el nu îl avea, iar permisul auto nu era suficient."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot conduce un scuter de 125 cc cu permisul auto în Cipru?",
+          "a": "Nu doar cu permisul auto. Departamentul de Transport Rutier încadrează motocicletele până la 125 cc la categoria A1. Unele țări din UE le permit șoferilor de autoturisme să conducă motociclete de 125 cc, dar numai la ele acasă; în Cipru nu am găsit o asemenea regulă. Permisul auto acoperă de regulă mopedele de 50 cc (categoria AM), dacă AM nu e exclusă pe permisul tău."
+        },
+        {
+          "q": "Am nevoie de cască pe ATV?",
+          "a": "Da. Regula cipriotă 59 cere cască pentru conducătorul și pasagerul ATV-urilor ușoare și grele, la fel ca pentru motociclete. Your Europe spune altceva despre cvadricicluri, dar poliția întocmește procese-verbale conducătorilor de ATV-uri și buggy-uri care circulă fără cască."
+        },
+        {
+          "q": "Pot intra cu ATV-ul pe autostradă?",
+          "a": "Nu, dacă nu poate menține 65 km/h pe un drum plat sau dacă înmatricularea lui exclude autostrăzile. Mopedele și vehiculele cu trei roți sunt interzise pe autostradă în orice caz."
+        },
+        {
+          "q": "Pot conduce un ATV pe plajă sau în Akamas?",
+          "a": "Pe plajă nu: acolo e interzis condusul oricărui vehicul. Nu am putut confirma o interdicție pentru ATV-uri în Akamas, deși se cere una din 2024. Condusul în afara drumurilor care distruge vegetația pădurii este o infracțiune."
+        },
+        {
+          "q": "Poate un copil să meargă ca pasager?",
+          "a": "Doar un copil de peste 12 ani, pe un loc de pasager adevărat și cu cască. Asta se aplică la motociclete, mopede și ATV-uri."
+        },
+        {
+          "q": "Care e limita de alcool pentru motocicliști și conducătorii de ATV?",
+          "a": "9 micrograme la 100 ml de aer expirat sau 20 mg la 100 ml de sânge. E mai puțin decât cele 22 de micrograme care se aplică majorității șoferilor de autoturisme."
+        },
+        {
+          "q": "Plătește asigurarea mea de călătorie după un accident cu scuterul sau cu ATV-ul?",
+          "a": "Doar dacă polița ta acoperă asta. Multe polițe acoperă scuterele doar până la 125 cc, cu cască și permisul potrivit, iar unele exclud complet ATV-urile. Firmele de închiriere includ de obicei doar asigurarea de răspundere civilă."
+        }
+      ]
+    },
+    "fr": {
+      "h": "Règles pour louer une moto ou un quad à Chypre",
+      "seoTitle": "Moto et quad à Chypre : permis, casque, routes",
+      "desc": "Ce que dit la loi à Chypre sur la location de scooters, motos, quads et buggys : permis, casque même en quad, autoroutes, plages, Akamas, alcool, assurance.",
+      "lead": "Ce que disent la loi et les autorités sur la conduite d'un scooter, d'une moto, d'un quad ou d'un buggy de location en République de Chypre, avec la source de chaque règle. Quand les sources divergent ou qu'une règle fait encore débat, nous le disons ; ceci n'est pas un conseil juridique.",
+      "stats": [
+        "Morts sur les routes à Chypre",
+        "Motards tués (décompte de la police début décembre)",
+        "Motards tués",
+        "Motards parmi les morts sur la route, du 1er janvier au 24 août",
+        "Accidents mortels impliquant des motards jusqu'à fin octobre où la victime ne portait pas de casque",
+        "Motos immatriculées, dernier décompte du Service statistique (cité en novembre 2025)",
+        "Infractions de motards roulant sans casque, de janvier au 5 octobre",
+        "Conducteurs ivres relevés par la police jusqu'à fin octobre",
+        "Personnes verbalisées pour conduite sans casque lors d'un seul contrôle de buggys, trikes et quads à Famagouste",
+        "Amende hors procédure judiciaire pour conduite sans casque (récidive dans les 3 ans : 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Permis",
+          "p": [
+            "Votre permis doit couvrir le véhicule que vous louez. Une présentation du Département des transports routiers énumère les catégories en vigueur à Chypre : AM pour les cyclomoteurs jusqu'à 50 cc et 45 km/h et pour les quads légers, dès 17 ans ; A1 pour les motos jusqu'à 125 cc et 11 kW, dès 18 ans ; A2 et A pour les motos plus puissantes, de 20 à 24 ans selon l'expérience. La directive européenne sur le permis de conduire fixe des âges minimums plus bas (16 ans pour AM et A1), et la formulation de la diapositive pour A2 et A n'est pas tout à fait claire : vérifiez donc ces âges auprès du loueur.",
+            "Le permis voiture (catégorie B) sert moins qu'on ne le croit souvent. Selon la directive européenne, un permis de n'importe quelle catégorie couvre aussi les cyclomoteurs AM, mais le pays de délivrance peut limiter cette équivalence : cherchez donc AM sur votre propre permis. Certains pays de l'UE autorisent les automobilistes à conduire des 125 cc, mais la directive ne rend ce droit valable que sur leur propre territoire : il ne vous suit donc pas à Chypre. Nous n'avons trouvé aucune règle chypriote permettant à un permis B de couvrir une 125 cc.",
+            "Juridiquement, les quads sont des quadricycles. La directive les classe en catégorie B1, comprise dans le permis B, tandis que les quads légers relèvent de l'AM. Les buggys sont immatriculés de différentes manières : demandez quelle catégorie exige le vôtre. Dans un article de 2024 sur la location de quads à Akamas, le Cyprus Mail indiquait que les locataires devaient avoir au moins 18 ans et un permis complet.",
+            "Les visiteurs venant de pays hors d'Europe peuvent conduire avec leur propre permis pendant 30 jours au maximum ou avec un permis international valide, selon une brochure de sécurité routière de l'organisation du tourisme et de la police. La brochure date de 2016. Selon GOV.UK, le permis britannique au format carte avec photo est valable à Chypre."
+          ]
+        },
+        {
+          "h": "Casque et passagers",
+          "p": [
+            "L'article 59 du règlement sur les véhicules à moteur et la circulation routière impose un casque homologué et attaché au conducteur et au passager d'une moto, d'un cyclomoteur, d'un vélo électrique ou d'un véhicule de catégorie L6e ou L7e, les catégories qui couvrent les quads légers et lourds. La règle du casque s'applique donc aussi en quad.",
+            "La page Your Europe de l'UE consacrée à Chypre indique que le casque n'est pas obligatoire sur les quadricycles, ce qui contredit le texte chypriote. La police applique la règle chypriote : lors d'une opération à Famagouste en juin 2024, elle a verbalisé 21 personnes qui conduisaient des buggys, des trikes et des quads sans casque.",
+            "Le passager doit avoir plus de 12 ans et s'asseoir sur une place prévue pour un passager. En 2021, un tribunal a infligé une amende de 1 000 € à un père après que la police a vu son fils de 11 ans conduire un quad sur une route d'Ayia Napa."
+          ]
+        },
+        {
+          "h": "Routes et autoroutes",
+          "p": [
+            "Le même règlement interdit certains véhicules sur les autoroutes et les routes à chaussées séparées : vélos, vélos électriques et cyclomoteurs, véhicules à trois roues, véhicules dont l'immatriculation exclut l'autoroute, et tout véhicule incapable de tenir 65 km/h sur route plate. Les motos ne figurent pas sur cette liste. Un quad ou un buggy qui ne tient pas 65 km/h, ou dont les papiers excluent l'autoroute, doit éviter ces routes.",
+            "Les sources divergent sur les motos. La brochure de 2016 de l'organisation du tourisme range les motards parmi les usagers interdits de voies rapides, alors que le texte du règlement ne cite que les cyclomoteurs et que Your Europe donne aux motos la même limite de 100 km/h sur autoroute qu'aux voitures. Nous considérons la question comme non tranchée. Ailleurs, les limites sont de 80 km/h hors agglomération et de 50 km/h en agglomération, sauf indication contraire des panneaux.",
+            "En juillet 2023, la municipalité d'Ayia Napa a demandé au gouvernement d'interdire les quads la nuit, de 21 h à 7 h, et toute la journée sur les grands axes fréquentés. Nous n'avons trouvé aucun signe que cette interdiction ait jamais été adoptée."
+          ]
+        },
+        {
+          "h": "Plages, forêts, Akamas et cap Greco",
+          "p": [
+            "Il est interdit de rouler sur une plage avec quelque véhicule que ce soit, ont rappelé les autorités au début de la saison de ponte des tortues 2025. Dans les forêts domaniales, selon le Département des forêts, la conduite hors piste et la dégradation de la végétation sont passibles d'un an de prison au plus, d'une amende pouvant atteindre 5 000 €, ou des deux, et les voitures et les vélos n'ont pas le droit d'emprunter les sentiers nature.",
+            "Nous n'avons pu confirmer aucune interdiction des quads à Akamas. Les Verts en ont réclamé une en août 2024 après un nouvel accident de quad sur place. En octobre 2024, le Cyprus Mail évoquait des rumeurs non confirmées d'une décision d'interdire les quads sur la route entre les Bains d'Aphrodite et Fontana Amorosa. En avril 2026, la Cour des comptes chypriote a constaté que l'accès n'était toujours pas contrôlé, avec de nombreux quads sur une route pleine de nids-de-poule et de pierres instables, au bord de falaises abruptes, et a recommandé d'installer des barrières. Les règles y restent incertaines.",
+            "Pour le cap Greco, nous n'avons trouvé aucune règle visant les quads. En août 2026, un quad a traversé la glissière de sécurité d'un parking près des grottes marines et est tombé dans la mer ; le conducteur de 22 ans a été hospitalisé avec une vertèbre fracturée."
+          ]
+        },
+        {
+          "h": "Alcool et amendes",
+          "p": [
+            "Les conducteurs de cyclomoteurs, de motos, de trikes et de quads ont une limite d'alcool plus basse que les automobilistes : 9 microgrammes pour 100 ml d'air expiré, ou 20 mg pour 100 ml de sang, contre 22 microgrammes pour la plupart des conducteurs. La brochure de l'organisation du tourisme comme Your Europe donnent cette limite.",
+            "Un récapitulatif des amendes hors procédure judiciaire établi en 2020 par le cabinet d'avocats AGPLAW fixe à 200 € la conduite sans casque, ou à 400 € en cas de récidive dans les trois ans. Sur cette liste, les amendes pour conduite en état d'ivresse commencent à 125 € plus des points de pénalité, et les taux les plus élevés passent devant le tribunal. La conduite sans le permis requis pour le véhicule ne figure pas sur cette liste, et nous n'avons trouvé aucune amende fixe pour cette infraction. GOV.UK prévient que les amendes peuvent être lourdes."
+          ]
+        },
+        {
+          "h": "Assurance",
+          "p": [
+            "Selon GOV.UK, les loueurs de cyclomoteurs et de quads à Chypre ne fournissent généralement qu'une assurance responsabilité civile : vous payez donc tout dommage au véhicule, et vous pouvez être arrêté si vous ne payez pas. En 2024, le Cyprus Mail rapportait que les locataires de quads à Akamas sont responsables des dommages jusqu'à 5 000 €.",
+            "L'assurance voyage a souvent ses propres conditions. GOV.UK conseille de faire mentionner l'activité dans votre contrat. Les contrats britanniques de World Nomads, par exemple, ne couvrent une moto ou un scooter que sous 125 cc, sur route, avec casque et permis moto valide, et ne couvrent jamais les quads ni les ATV, que vous conduisiez ou que vous soyez passager.",
+            "En 2023, le médiateur financier britannique (Financial Ombudsman) a donné raison à un assureur qui avait refusé de payer les frais médicaux d'un vacancier blessé sur un cyclomoteur de 125 cc loué : le contrat exigeait une formation moto qu'il n'avait pas, et son permis voiture ne suffisait pas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je conduire un scooter 125 cc avec mon permis voiture à Chypre ?",
+          "a": "Pas avec le seul permis voiture. Le Département des transports routiers classe les deux-roues jusqu'à 125 cc en catégorie A1. Certains pays de l'UE autorisent les automobilistes à conduire des 125 cc, mais seulement chez eux ; nous n'avons trouvé aucune règle de ce type à Chypre. Un permis voiture couvre normalement les cyclomoteurs de 50 cc (catégorie AM), si l'AM n'est pas exclue sur votre permis."
+        },
+        {
+          "q": "Faut-il un casque en quad ?",
+          "a": "Oui. L'article 59 de la réglementation chypriote impose un casque au conducteur et au passager des quads légers et lourds comme des motos. Your Europe dit le contraire pour les quadricycles, mais la police verbalise les conducteurs de quads et de buggys qui roulent sans casque."
+        },
+        {
+          "q": "Puis-je prendre l'autoroute en quad ?",
+          "a": "Pas s'il ne peut pas tenir 65 km/h sur route plate ou si son immatriculation exclut l'autoroute. Les cyclomoteurs et les véhicules à trois roues sont interdits sur autoroute dans tous les cas."
+        },
+        {
+          "q": "Puis-je rouler en quad sur la plage ou à Akamas ?",
+          "a": "Pas sur la plage : il est interdit d'y rouler avec quelque véhicule que ce soit. Nous n'avons pu confirmer aucune interdiction des quads à Akamas, même si elle est réclamée depuis 2024. Rouler hors piste en abîmant la végétation forestière est une infraction."
+        },
+        {
+          "q": "Un enfant peut-il monter comme passager ?",
+          "a": "Seulement un enfant de plus de 12 ans, sur une vraie place passager et avec un casque. Cela vaut pour les motos, les cyclomoteurs et les quads."
+        },
+        {
+          "q": "Quelle est la limite d'alcool pour les motards et les conducteurs de quad ?",
+          "a": "9 microgrammes pour 100 ml d'air expiré, ou 20 mg pour 100 ml de sang. C'est moins que les 22 microgrammes applicables à la plupart des automobilistes."
+        },
+        {
+          "q": "Mon assurance voyage paiera-t-elle après un accident de scooter ou de quad ?",
+          "a": "Seulement si votre contrat le prévoit. Beaucoup de contrats ne couvrent les scooters que jusqu'à 125 cc, avec casque et le bon permis, et certains excluent complètement les quads. Les loueurs n'incluent généralement que la responsabilité civile."
+        }
+      ]
+    },
+    "hu": {
+      "h": "Szabályok motor és quad bérléséhez Cipruson",
+      "seoTitle": "Motor és quad Cipruson: jogosítvány, bukósisak, utak",
+      "desc": "Mit mond a ciprusi jog a robogó, motor, quad vagy buggy bérléséről: jogosítvány, bukósisak quadon is, autópályák, strandok, Akamas, alkohol, biztosítás.",
+      "lead": "Mit mondanak a törvények és a hatóságok a bérelt robogóval, motorral, quaddal vagy buggyval való közlekedésről a Ciprusi Köztársaságban, minden szabálynál a forrással. Ahol a források eltérnek, vagy egy szabályról még vita folyik, azt jelezzük; ez nem jogi tanácsadás.",
+      "stats": [
+        "Közúti halálos áldozatok Cipruson",
+        "Elhunyt motorosok (rendőrségi adat december elejéig)",
+        "Elhunyt motorosok",
+        "Motorosok a közúti halálos áldozatok között, január 1. és augusztus 24. között",
+        "Motorosokat érintő halálos balesetek október végéig, amelyekben az áldozaton nem volt bukósisak",
+        "Forgalomba helyezett motorkerékpárok, a Statisztikai Hivatal legutóbbi adata (2025 novemberében idézve)",
+        "Bukósisak nélkül közlekedő motorosok szabálysértései, januártól október 5-ig",
+        "A rendőrség által október végéig rögzített ittas vezetők",
+        "Bukósisak nélküli vezetés miatt feljelentett személyek egyetlen buggy-, trike- és quadellenőrzésen Famagusta körzetében",
+        "Bíróságon kívüli bírság bukósisak nélküli vezetésért (3 éven belüli ismétlésnél: 400 €)"
+      ],
+      "items": [
+        {
+          "h": "Jogosítvány",
+          "p": [
+            "A jogosítványának le kell fednie a bérelt járművet. A ciprusi Közúti Közlekedési Hivatal egyik prezentációja felsorolja a Cipruson használt kategóriákat: AM az 50 cc-ig és 45 km/h-ig terjedő segédmotoros kerékpárokra és a könnyű quadokra, 17 éves kortól; A1 a 125 cc-ig és 11 kW-ig terjedő motorokra, 18 éves kortól; A2 és A a nagyobb motorokra, 20 és 24 éves kor között, a vezetési gyakorlattól függően. Az uniós jogosítványirányelv alacsonyabb korhatárokat ír elő (AM-nél és A1-nél 16 év), és a dia megfogalmazása az A2 és A kategóriánál nem teljesen egyértelmű, ezért ezeket a korhatárokat egyeztesse a céggel.",
+            "Az autós jogosítvány (B kategória) kevesebbet ér, mint sokan gondolják. Az uniós irányelv szerint bármely kategóriájú jogosítvány az AM kategóriájú segédmotoros kerékpárokra is érvényes, ezt azonban a kiállító ország korlátozhatja, ezért nézze meg, szerepel-e az AM a saját jogosítványán. Egyes uniós országok megengedik az autósoknak, hogy 125 cc-s motort vezessenek, de az irányelv szerint ez csak az adott ország területén érvényes, így Ciprusra nem viheti magával. Nem találtunk olyan ciprusi szabályt, amely szerint a B kategóriás jogosítvány 125 cc-s motorra is érvényes lenne.",
+            "Jogilag a quadok négykerekű járműnek (quadricycle) számítanak. Az irányelv a B1 kategóriába sorolja őket, amelyet a B kategória magában foglal, a könnyű quadok pedig az AM alá tartoznak. A buggykat többféleképpen helyezik forgalomba, ezért kérdezze meg, az Önéhez melyik kategória kell. A Cyprus Mail 2024-ben, az Akamas-félszigeti quadbérlésről írva, arról számolt be, hogy a bérlőknek legalább 18 évesnek kell lenniük, és teljes jogosítvánnyal kell rendelkezniük.",
+            "Az Európán kívülről érkezők a turisztikai szervezet és a rendőrség közlekedésbiztonsági tájékoztatója szerint legfeljebb 30 napig vezethetnek a saját jogosítványukkal, vagy érvényes nemzetközi vezetői engedéllyel. A tájékoztató 2016-ból való. A GOV.UK szerint a brit fényképes kártyajogosítvány érvényes Cipruson."
+          ]
+        },
+        {
+          "h": "Bukósisak és utasok",
+          "p": [
+            "A gépjárművekről és a közúti közlekedésről szóló rendelet 59. cikke jóváhagyott, becsatolt bukósisakot ír elő a motor, a segédmotoros kerékpár, az elektromos kerékpár vagy az L6e és L7e kategóriájú jármű vezetőjének és utasának – ez utóbbi kategóriákba tartoznak a könnyű és nehéz quadok. A bukósisak-kötelezettség tehát quadon is érvényes.",
+            "Az EU Your Europe oldala Ciprusról azt jelzi, hogy négykerekű járművön nem kötelező a bukósisak, ami ellentmond a ciprusi szövegnek. A rendőrség a ciprusi szabályt követi: egy 2024 júniusában Famagusta körzetében tartott akció során 21 embert jelentett fel, mert bukósisak nélkül vezetett buggyt, trike-ot vagy quadot.",
+            "Az utasnak 12 évesnél idősebbnek kell lennie, és utas számára kialakított ülésen kell ülnie. 2021-ben egy bíróság 1000 € pénzbírságot szabott ki egy apára, miután a rendőrök látták, hogy 11 éves fia quadot vezet Ayia Napa egyik útján."
+          ]
+        },
+        {
+          "h": "Utak és autópályák",
+          "p": [
+            "Ugyanez a rendelet egyes járműveket kitilt az autópályákról és az osztott pályás utakról: a kerékpárokat, az elektromos kerékpárokat és a segédmotoros kerékpárokat, a háromkerekű járműveket, azokat a járműveket, amelyek forgalmi engedélye kizárja az autópálya-használatot, valamint minden olyan járművet, amely sík úton nem képes tartani a 65 km/h-t. A motorok nincsenek a listán. Az a quad vagy buggy, amely nem tudja tartani a 65 km/h-t, vagy amelynek papírjai kizárják az autópályát, nem hajthat fel ezekre az utakra.",
+            "A motorokról eltérnek a források. A turisztikai szervezet 2016-os tájékoztatója a motorosokat is azok közé sorolja, akiknek tilos a gyorsforgalmi utakon közlekedni, a rendelet szövege viszont csak a segédmotoros kerékpárokat említi, a Your Europe pedig a motorokra ugyanazt a 100 km/h-s autópálya-sebességhatárt adja meg, mint az autókra. Ezt nyitott kérdésnek tekintjük. Máshol a sebességhatár lakott területen kívül 80 km/h, lakott területen 50 km/h, ha a táblák mást nem jeleznek.",
+            "2023 júliusában Ayia Napa önkormányzata azt kérte a kormánytól, hogy tiltsa be a quadokat éjszaka, 21 és 7 óra között, a forgalmas főutakon pedig egész nap. Nem találtunk jelet arra, hogy a tilalmat valaha is bevezették volna."
+          ]
+        },
+        {
+          "h": "Strandok, erdők, Akamas és Cape Greko",
+          "p": [
+            "Bármilyen járművel tilos a strandon közlekedni – erre a hatóságok a teknősök 2025-ös fészkelési szezonjának kezdetén emlékeztettek. Az állami erdőkben az Erdészeti Hivatal szerint az úton kívüli vezetés és a növényzet károsítása legfeljebb egyévi szabadságvesztéssel, legfeljebb 5000 € pénzbírsággal vagy mindkettővel büntethető, és autóval vagy kerékpárral nem szabad a tanösvényekre hajtani.",
+            "Az Akamas-félszigeten nem tudtunk quadtilalmat megerősíteni. A Zöldek 2024 augusztusában követeltek egyet, miután ott újabb quadbaleset történt. 2024 októberében a Cyprus Mail meg nem erősített szóbeszédről írt, amely szerint döntés született a quadok kitiltásáról az Aphrodité fürdője és a Fontana Amorosa közötti útról. 2026 áprilisában a Számvevőszék megállapította, hogy a hozzáférés továbbra is ellenőrizetlen, sok quaddal egy kátyús, laza kövekkel teli, meredek sziklák melletti úton, és sorompók felállítását javasolta. Az ottani szabályok nem tisztázottak.",
+            "Cape Greko térségére nem találtunk kifejezetten quadokra vonatkozó szabályt. 2026 augusztusában egy quad a tengeri barlangok közelében lévő parkolóban átszakította a szalagkorlátot és a tengerbe zuhant; a 22 éves vezetőt csigolyatöréssel szállították kórházba."
+          ]
+        },
+        {
+          "h": "Alkohol és bírságok",
+          "p": [
+            "A segédmotoros kerékpárok, motorok, trike-ok és quadok vezetőire alacsonyabb alkoholhatár vonatkozik, mint az autósokra: 100 ml kilélegzett levegőben 9 mikrogramm, illetve 100 ml vérben 20 mg, szemben a legtöbb vezetőre vonatkozó 22 mikrogrammal. Ezt a határt a turisztikai szervezet tájékoztatója és a Your Europe is megadja.",
+            "Az AGPLAW ügyvédi iroda 2020-as összefoglalója szerint a bíróságon kívüli bírság bukósisak nélküli vezetésért 200 €, három éven belüli ismétlésnél 400 €. Az ittas vezetésért járó bírság ezen a listán legalább 125 € plusz büntetőpontok, a legmagasabb mért értékek pedig bíróság elé kerülnek. A járműhöz szükséges jogosítvány nélküli vezetés nem szerepel a listán, és rögzített bírságot sem találtunk rá. A GOV.UK figyelmeztet, hogy a bírságok súlyosak lehetnek."
+          ]
+        },
+        {
+          "h": "Biztosítás",
+          "p": [
+            "A GOV.UK szerint a segédmotoros kerékpárokat és quadokat bérbe adó ciprusi cégek általában csak felelősségbiztosítást adnak, így a járműben keletkezett minden kárt Ön fizeti, és ha nem fizet, letartóztathatják. A Cyprus Mail 2024-ben arról írt, hogy az Akamas-félszigeten quadot bérlők legfeljebb 5000 € összegig felelnek a károkért.",
+            "Az utasbiztosításnak gyakran saját feltételei vannak. A GOV.UK azt tanácsolja, hogy az adott tevékenység szerepeljen a kötvényben. A World Nomads brit kötvényei például csak 125 cc alatti motorra vagy robogóra, közúton, bukósisakkal és érvényes motoros jogosítvánnyal nyújtanak fedezetet, quadra vagy ATV-re pedig soha, akár Ön vezet, akár utasként ül rajta.",
+            "2023-ban a brit pénzügyi ombudsman (Financial Ombudsman) egy biztosítónak adott igazat, amely nem volt hajlandó kifizetni egy bérelt, 125 cc-s segédmotoros kerékpáron megsérült nyaraló orvosi költségeit: a kötvény motoros képzést írt elő, ami neki nem volt meg, az autós jogosítványa pedig nem volt elég."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Vezethetek 125 cc-s robogót autós jogosítvánnyal Cipruson?",
+          "a": "Csak autós jogosítvánnyal nem. A Közúti Közlekedési Hivatal a 125 cc-ig terjedő motorokat az A1 kategóriába sorolja. Egyes uniós országok megengedik az autósoknak a 125 cc-s motorok vezetését, de csak otthon; Cipruson nem találtunk ilyen szabályt. Az autós jogosítvány általában érvényes az 50 cc-s segédmotoros kerékpárokra (AM kategória), ha az AM nincs kizárva a jogosítványán."
+        },
+        {
+          "q": "Kell bukósisak quadon?",
+          "a": "Igen. A ciprusi rendelet 59. cikke a motorokhoz hasonlóan a könnyű és nehéz quadok vezetőjének és utasának is előírja a bukósisakot. A Your Europe a négykerekű járművekről mást mond, de a rendőrség feljelenti a bukósisak nélkül közlekedő quadosokat és buggysokat."
+        },
+        {
+          "q": "Mehetek quaddal autópályára?",
+          "a": "Nem, ha sík úton nem tudja tartani a 65 km/h-t, vagy ha a forgalmi engedélye kizárja az autópályát. A segédmotoros kerékpárok és a háromkerekű járművek eleve ki vannak tiltva az autópályákról."
+        },
+        {
+          "q": "Mehetek quaddal a strandon vagy az Akamas-félszigeten?",
+          "a": "A strandon nem: ott bármilyen járművel tilos közlekedni. Az Akamas-félszigeten nem tudtunk quadtilalmat megerősíteni, bár 2024 óta követelik. Az erdei növényzetet károsító, úton kívüli vezetés büntetendő."
+        },
+        {
+          "q": "Ülhet gyerek utasként?",
+          "a": "Csak 12 évesnél idősebb gyerek, rendes utasülésen és bukósisakban. Ez a motorokra, a segédmotoros kerékpárokra és a quadokra is vonatkozik."
+        },
+        {
+          "q": "Mennyi az alkoholhatár motorosoknak és quadosoknak?",
+          "a": "100 ml kilélegzett levegőben 9 mikrogramm, illetve 100 ml vérben 20 mg. Ez alacsonyabb, mint a legtöbb autósra vonatkozó 22 mikrogramm."
+        },
+        {
+          "q": "Fizet az utasbiztosításom egy robogós vagy quados baleset után?",
+          "a": "Csak ha a kötvénye fedezi. Sok kötvény csak 125 cc-ig fedezi a robogókat, bukósisakkal és megfelelő jogosítvánnyal, egyesek pedig teljesen kizárják a quadokat. A bérbeadók általában csak felelősségbiztosítást adnak."
+        }
+      ]
+    }
+  }
+}

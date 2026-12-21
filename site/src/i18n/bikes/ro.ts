@@ -1,0 +1,65 @@
+// Motorbike, scooter and quad rental, Romanian. Same keys and signatures as en.ts.
+// Company names, Instagram handles and street names stay in Latin script.
+import type { BikesDict, S } from "./en";
+
+export const bikesRo = {
+  nav: "Motociclete și ATV-uri",
+  /** /bike-and-quad-rental/: towns, a pointer to the rules page and how the pages are made */
+  index: {
+    h1: "Închirieri de motociclete și ATV-uri în Cipru",
+    seoTitle: "Închirieri de scutere, motociclete și ATV-uri în Cipru",
+    desc: "Închirieri de scutere, motociclete, ATV-uri și buggy-uri în Cipru, oraș cu oraș: prețuri, garanții, permisul cerut de fiecare firmă și regulile.",
+    lead: "Câte o pagină pentru fiecare firmă de închirieri, pe orașe: ce închiriază, prețurile și garanțiile așa cum le publică, ce permis cere și dacă e deschisă iarna. Regulile pentru șoferi sunt pe o pagină separată.",
+    listH: "Firme de închirieri",
+    townsH: "Orașe",
+    count: (n: S) => `Firme: ${n}`,
+    rulesCta: "Permis, cască și unde au voie ATV-urile: regulile",
+    howH: "Cum sunt făcute aceste pagini",
+    how: [
+      "Nu am închiriat de la aceste firme în numele portalului și nu le dăm note. Fiecare pagină adună ce publică firma despre sine, ce au postat clienții ei, precum și recenziile publicate, iar toate sursele sunt listate în josul paginii.",
+      "Prețurile se schimbă în funcție de sezon. Fiecare preț de pe aceste pagini are data și sursa lui; înainte să rezervi, verifică site-ul firmei.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+    ],
+  },
+  rules: {
+    crumb: "Reguli",
+    statsH: "În cifre",
+    faqH: "Reguli: întrebări",
+    checked: (d: S) => `Verificat pe ${d}.`,
+    note: "Acesta e un rezumat a ceea ce spun legea, autoritățile și asigurătorii, nu un sfat juridic. Regulile se schimbă: verifică sursele înainte să pornești la drum.",
+  },
+  ui: {
+    factsH: "Pe scurt",
+    since: "Din anul",
+    vehicles: "Închiriază",
+    prices: "Prețuri",
+    licence: "Permis",
+    season: "Deschis",
+    address: "Adresă",
+    map: "Deschide în Google Maps",
+    website: "Site",
+    phone: "Telefon",
+    checked: (d: S) => `Verificat pe ${d}. Prețurile și programul se schimbă: uită-te pe site-ul sau pe Instagramul firmei înainte să mergi.`,
+    checkedNoIg: (d: S) => `Verificat pe ${d}. Prețurile și programul se schimbă: sună la firmă înainte să mergi.`,
+    photosH: (n: S) => `${n} pe Instagram`,
+    own: "Postarea firmei",
+    guest: "Postarea unui client",
+    load: "Arată fotografiile",
+    frame: (by: S) => `Postare pe Instagram de la @${by}`,
+    faqH: (n: S) => `${n}: întrebări`,
+    sourcesH: "Surse",
+    notesH: "Bine de știut",
+    sourcesNote: "Nu am închiriat noi aici. Pagina e alcătuită din sursele de mai jos, cu cuvintele noastre.",
+    kind: {
+      own: "Instagramul sau Facebookul firmei", site: "site-ul firmei", instagram: "postarea unui client pe Instagram", review: "recenzie",
+      guide: "ghid de călătorie", listing: "fișă în catalog", news: "articol de presă", law: "lege", authority: "pagină oficială", insurer: "asigurător", stats: "statistici",
+    } as Record<S, S>,
+    veh: { scooter: "Scutere", motorbike: "Motociclete", quad: "ATV-uri", buggy: "Buggy-uri", "e-bike": "Biciclete electrice", bicycle: "Biciclete" } as Record<S, S>,
+    weatherLink: (n: S) => `Vremea în ${n} pe luni`,
+    rentLink: (n: S) => `Închirieri auto în ${n}`,
+    foodLink: (n: S) => `Restaurante în ${n}`,
+    rulesLink: "Reguli pentru motocicliști în Cipru: permis, cască, ATV-uri",
+    allYear: "Deschis tot anul",
+    seasonal: "Închis iarna",
+  },
+} satisfies BikesDict;

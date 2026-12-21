@@ -1,0 +1,9 @@
+---
+import BikesView from "../../views/BikesView.astro";
+import { BIKE_PAGES, type BikePage } from "../../lib/bikes";
+export function getStaticPaths() {
+  return BIKE_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: BikePage };
+---
+<BikesView lang="en" page={page} />

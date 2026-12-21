@@ -6,6 +6,7 @@ import { LANGS } from "../i18n";
 import { urlMethod, urlSea, urlBest } from "../lib/pages";
 import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor, deepFor } from "../lib/rental";
 import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR } from "../lib/food";
+import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { pt } from "../lib/portal";
 
 export const GET: APIRoute = ({ site }) => {
@@ -50,6 +51,16 @@ export const GET: APIRoute = ({ site }) => {
       `- [${tt(q, "en").h1}](${a(urlTown("en", q.slug))}): ${tt(q, "en").desc}`,
       ...inTown(q.slug).map((r) => `  - [${r.name}](${a(urlR("en", r))}): ${rt(r, "en").kicker}`),
     ]),
+    ...(BTOWNS.length ? [
+      "",
+      "## Motorbike, scooter and quad rental",
+      `- [${B.en.index.h1}](${a(urlBikes("en"))}): ${B.en.index.desc}`,
+      ...(RULES ? [`- [${rlt("en").h}](${a(urlRules("en"))}): ${rlt("en").desc}`] : []),
+      ...BTOWNS.flatMap((q) => [
+        `- [${bt(q, "en").h1}](${a(urlBTown("en", q.slug))}): ${bt(q, "en").desc}`,
+        ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
+      ]),
+    ] : []),
     "",
     "## Data",
     `- [cyprus-climate.csv](${a(`${base}/data/cyprus-climate.csv`)}): typical weather by month for every place (ODbL; values from Open-Meteo/ECMWF, CC BY 4.0)`,

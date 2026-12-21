@@ -1,0 +1,65 @@
+// Motorbike, scooter and quad rental, German. Same keys and signatures as en.ts.
+// Company names, Instagram handles and street names stay in Latin script.
+import type { BikesDict, S } from "./en";
+
+export const bikesDe = {
+  nav: "Motorräder & Quads",
+  /** /bike-and-quad-rental/: towns, a pointer to the rules page and how the pages are made */
+  index: {
+    h1: "Motorrad- und Quadverleih auf Zypern",
+    seoTitle: "Roller, Motorrad und Quad mieten auf Zypern, nach Orten",
+    desc: "Roller, Motorrad, Quad oder Buggy auf Zypern mieten, Ort für Ort: Preise, Kautionen, welchen Führerschein jeder Verleih verlangt, und die Regeln.",
+    lead: "Eine Seite pro Verleih, nach Orten geordnet: was er vermietet, Preise und Kautionen, wie er sie veröffentlicht, welchen Führerschein er verlangt und ob er im Winter offen hat. Die Regeln für Fahrer stehen auf einer eigenen Seite.",
+    listH: "Verleihe",
+    townsH: "Orte",
+    count: (n: S) => `Verleihe: ${n}`,
+    rulesCta: "Führerschein, Helmpflicht und wo Quads fahren dürfen: die Regeln",
+    howH: "Wie diese Seiten entstehen",
+    how: [
+      "Wir haben bei diesen Firmen nicht im Auftrag des Portals gemietet und bewerten sie nicht. Jede Seite trägt zusammen, was die Firma über sich selbst veröffentlicht, was ihre Kunden gepostet haben und was in veröffentlichten Bewertungen steht; alle Quellen sind unten auf der Seite aufgeführt.",
+      "Die Preise ändern sich mit der Saison. Jeder Preis auf diesen Seiten trägt Datum und Quelle; vor der Buchung am besten auf der Website des Verleihs selbst nachsehen.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+    ],
+  },
+  rules: {
+    crumb: "Regeln",
+    statsH: "In Zahlen",
+    faqH: "Regeln: Fragen",
+    checked: (d: S) => `Stand: ${d}.`,
+    note: "Dies ist eine Zusammenfassung dessen, was Gesetz, Behörden und Versicherer sagen, keine Rechtsberatung. Regeln ändern sich: vor der Fahrt am besten die Quellen prüfen.",
+  },
+  ui: {
+    factsH: "Auf einen Blick",
+    since: "Seit",
+    vehicles: "Fahrzeuge",
+    prices: "Preise",
+    licence: "Führerschein",
+    season: "Geöffnet",
+    address: "Adresse",
+    map: "In Google Maps öffnen",
+    website: "Website",
+    phone: "Telefon",
+    checked: (d: S) => `Stand: ${d}. Preise und Öffnungszeiten ändern sich: vor dem Besuch am besten auf der Website oder dem Instagram-Konto des Verleihs nachsehen.`,
+    checkedNoIg: (d: S) => `Stand: ${d}. Preise und Öffnungszeiten ändern sich: vor dem Besuch am besten beim Verleih anrufen.`,
+    photosH: (n: S) => `${n} auf Instagram`,
+    own: "Beitrag des Verleihs",
+    guest: "Beitrag eines Kunden",
+    load: "Fotos anzeigen",
+    frame: (by: S) => `Instagram-Beitrag von @${by}`,
+    faqH: (n: S) => `${n}: Fragen`,
+    sourcesH: "Quellen",
+    notesH: "Gut zu wissen",
+    sourcesNote: "Wir haben hier nicht selbst gemietet. Diese Seite ist aus den unten genannten Quellen zusammengestellt, in eigenen Worten.",
+    kind: {
+      own: "Instagram oder Facebook des Verleihs", site: "Website des Verleihs", instagram: "Instagram-Beitrag eines Kunden", review: "Bewertung",
+      guide: "Reiseführer", listing: "Verzeichniseintrag", news: "Zeitungsartikel", law: "Gesetz", authority: "Behördenseite", insurer: "Versicherer", stats: "Statistik",
+    } as Record<S, S>,
+    veh: { scooter: "Roller", motorbike: "Motorräder", quad: "Quads", buggy: "Buggys", "e-bike": "E-Bikes", bicycle: "Fahrräder" } as Record<S, S>,
+    weatherLink: (n: S) => `Wetter in ${n} nach Monaten`,
+    rentLink: (n: S) => `Mietwagen in ${n}`,
+    foodLink: (n: S) => `Restaurants in ${n}`,
+    rulesLink: "Regeln für Motorrad- und Quadfahrer auf Zypern: Führerschein, Helm, Quads",
+    allYear: "Ganzjährig geöffnet",
+    seasonal: "Im Winter geschlossen",
+  },
+} satisfies BikesDict;

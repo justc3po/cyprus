@@ -1,0 +1,232 @@
+---
+// Motorbike, scooter and quad rental: the section's front page (towns), the rules page, a town page (its companies)
+// and one page per company. Same layout and rules as the restaurant pages (FoodView): our own text from the facts in
+// src/data/bikes/ and their sources, photos on Instagram only after a click, no ratings. Schema: AutoRental without
+// ratings or reviews, FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { B, BIKE_LANGS, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules, bikeOg, bikeMaps, type BikePage } from "../lib/bikes";
+import { R as RENT, urlRent } from "../lib/rental";
+import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: BikePage }
+const { lang, page } = Astro.props;
+const t = T[lang], b = B[lang], u = b.ui, ix = b.index;
+const town = page.kind === "town" || page.kind === "c" ? page.town : null;
+const c = page.kind === "c" ? page.c : null;
+const x = c ? ct(c, lang) : null;
+const tx = town ? bt(town, lang) : null;
+const rx = page.kind === "rules" && RULES ? rlt(lang) : null;
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" });
+const day = (iso: string) => dateFmt.format(new Date(iso));
+const place = town?.weather ? BY_SLUG.get(town.weather) : undefined;
+const list = town ? inBTown(town.slug) : [];
+
+const h1 = c ? c.name : tx ? tx.h1 : rx ? rx.h : ix.h1;
+const title = x ? x.seoTitle : tx ? tx.seoTitle : rx ? rx.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : tx ? tx.desc : rx ? rx.desc : ix.desc;
+const lead = x ? x.lead : tx ? tx.lead : rx ? rx.lead : ix.lead;
+const clean = (q: { q: string; a: string }) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() });
+const faq = x ? x.faq.map(clean) : rx ? rx.faq.map(clean) : [];
+
+const alt = Object.fromEntries(BIKE_LANGS.map((l) => [l, urlBikes(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlBikes(lang) },
+  ...(rx ? [{ name: b.rules.crumb, path: urlRules(lang) }] : []),
+  ...(town && tx ? [{ name: tx.crumb, path: urlBTown(lang, town.slug) }] : []),
+  ...(c ? [{ name: h1, path: urlC(lang, c) }] : []),
+];
+const companyLd = c && town && {
+  "@context": "https://schema.org", "@type": "AutoRental", name: c.name,
+  address: { "@type": "PostalAddress", streetAddress: c.street, addressLocality: town.name, ...((c.postcode ?? town.postcode) ? { postalCode: c.postcode ?? town.postcode } : {}), addressCountry: "CY" },
+  ...(c.since ? { foundingDate: String(c.since) } : {}),
+  ...(c.site ? { url: c.site } : {}),
+  ...(c.phone ? { telephone: c.phone } : {}),
+  ...(c.ig ? { sameAs: [`https://www.instagram.com/${c.ig}/`] } : {}),
+  hasMap: bikeMaps(c, town),
+};
+const listLd = (page.kind === "index" || page.kind === "town") && {
+  "@context": "https://schema.org", "@type": "ItemList", name: h1,
+  itemListElement: (town ? list.map((q) => ({ name: q.name, url: urlC(lang, q) })) : BTOWNS.map((q) => ({ name: bt(q, lang).h1, url: urlBTown(lang, q.slug) })))
+    .map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, q.url) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(companyLd ? [companyLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const og = `${BASE}/og/${lang}/${bikeOg(page)}.png`;
+const others = c ? list.filter((q) => q.slug !== c.slug) : [];
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const postcode = c ? (c.postcode ?? town?.postcode ?? "") : "";
+const foodTown = town && FOOD[lang] ? FOOD_TOWN.get(town.slug) : undefined;
+const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), ...(q.season === "unknown" ? [] : [q.season === "all-year" ? u.allYear : u.seasonal])];
+---
+<Base lang={lang} title={title} description={desc} path={urlBikes(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  <header class="top">
+    <div>
+      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+        <ol>
+          {crumbs.map((q, i) => <li><a href={q.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{q.name}</a></li>)}
+        </ol>
+      </nav>
+      {x && <div class="eyebrow">{x.kicker}</div>}
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+    </div>
+  </header>
+
+  {c && x && town ? <>
+    <div class="grid2 bk">
+      <article class="card pad prose">
+        {x.body.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+      </article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <dl>
+          {c.since && <><dt>{u.since}</dt><dd>{c.since}</dd></>}
+          <dt>{u.vehicles}</dt><dd>{x.vehicles}</dd>
+          <dt>{u.prices}</dt><dd>{x.prices}</dd>
+          <dt>{u.licence}</dt><dd>{x.licence}</dd>
+          <dt>{u.season}</dt><dd>{x.season}</dd>
+          <dt>{u.address}</dt><dd>{c.street}, {c.area ? `${c.area}, ` : ""}{town.name}{postcode ? ` ${postcode}` : ""}<br /><a href={bikeMaps(c, town)} target="_blank" rel="noopener">{u.map}</a></dd>
+          {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}>{c.phone}</a></dd></>}
+          {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
+        </dl>
+        <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
+        {RULES && <p class="meta"><a href={urlRules(lang)}>{u.rulesLink}</a></p>}
+      </aside>
+    </div>
+
+    {c.posts.length > 0 && <section class="card pad photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(c.name)}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      <ul class="iggrid" hidden>
+        {c.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}
+      </ul>
+    </section>}
+
+    {faq.length > 0 && <Faq title={u.faqH(c.name)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+    </section>
+  </> : rx && RULES ? <>
+    {RULES.stats.length > 0 && <section class="card pad" aria-labelledby="stats-h">
+      <h2 id="stats-h">{b.rules.statsH}</h2>
+      <ul class="stats">
+        {RULES.stats.map((s, i) => <li><b>{s.value}</b><span>{rx.stats[i]}{s.year ? `, ${s.year}` : ""}</span><a href={RULES.sources[s.source]?.url} target="_blank" rel="noopener" class="meta">{RULES.sources[s.source]?.name}</a></li>)}
+      </ul>
+    </section>}
+    <article class="card pad prose">
+      {rx.items.map((s) => <>
+        <h2>{s.h}</h2>
+        {s.p.map((para) => <p>{para}</p>)}
+      </>)}
+      <p class="meta">{b.rules.note}</p>
+    </article>
+    {faq.length > 0 && <Faq title={b.rules.faqH} items={faq} />}
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <ul class="sources">
+        {RULES.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+      <p class="meta">{b.rules.checked(day(RULES.checked))}</p>
+    </section>
+  </> : town && tx ? <>
+    <section aria-labelledby="list-h" class="hub">
+      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
+      <ul class="rlist">
+        {list.map((q) => (
+          <li class="card pad">
+            <div class="eyebrow">{ct(q, lang).kicker}</div>
+            <h3><a href={urlC(lang, q)}>{q.name}</a></h3>
+            <p>{ct(q, lang).desc}</p>
+            <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    {(tx.notes || RULES) && <section class="card pad prose" aria-labelledby="notes-h">
+      <h2 id="notes-h">{u.notesH}</h2>
+      {tx.notes && <p>{tx.notes}</p>}
+      {town.sources && town.sources.length > 0 && <ul class="sources">{town.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}</ul>}
+      {RULES && <p><a class="cta" href={urlRules(lang)}>{ix.rulesCta}</a></p>}
+    </section>}
+  </> : <>
+    <section aria-labelledby="towns-h" class="hub">
+      <h2 id="towns-h">{ix.townsH}</h2>
+      <ul class="rlist">
+        {BTOWNS.map((q) => (
+          <li class="card pad">
+            <h3><a href={urlBTown(lang, q.slug)}>{bt(q, lang).h1}</a></h3>
+            <p>{bt(q, lang).desc}</p>
+            <p class="chips"><span class="chip">{ix.count(String(inBTown(q.slug).length))}</span></p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    {RULES && <section class="card pad rulescard">
+      <h2><a href={urlRules(lang)}>{rlt(lang).h}</a></h2>
+      <p>{rlt(lang).desc}</p>
+      <p><a class="cta" href={urlRules(lang)}>{ix.rulesCta}</a></p>
+    </section>}
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+  </>}
+
+  {town && tx && <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{c ? tx.more : tx.near}</h2>
+    <ul>
+      {others.map((q) => <li><a href={urlC(lang, q)}>{q.name}</a> <span class="meta">{ct(q, lang).kicker}</span></li>)}
+      {c && <li><a href={urlBTown(lang, town.slug)}>{tx.h1}</a></li>}
+      {RULES && <li><a href={urlRules(lang)}>{u.rulesLink}</a></li>}
+      {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}
+      {RENT[lang] && town.rent && <li><a href={urlRent(lang, town.rent)}>{u.rentLink(nm(BY_SLUG.get(town.rent) ?? place!, lang))}</a></li>}
+      {foodTown && <li><a href={urlFoodTown(lang, foodTown.slug)}>{u.foodLink(place && town.weather === town.slug ? nm(place, lang) : town.name)}</a></li>}
+      <li><a href={urlBikes(lang)}>{ix.h1}</a></li>
+    </ul>
+  </nav>}
+</Base>
+<style>
+  .bk { align-items: start }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 68px }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
+  .facts dt { color: var(--muted); font-size: 13px }
+  .facts dd { margin: 0; overflow-wrap: anywhere }
+  .facts .meta { margin: 0 }
+  .photos { display: flex; flex-direction: column; gap: 12px }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
+  .sources { padding-inline-start: 20px }
+  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
+  .rlist li { display: flex; flex-direction: column; gap: 6px }
+  .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
+  .rlist h3 a, .rulescard h2 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover, .rulescard h2 a:hover { color: var(--accent) }
+  .rlist p { margin: 0; font-size: 14.5px }
+  .rulescard { display: flex; flex-direction: column; gap: 8px } .rulescard h2, .rulescard p { margin: 0 }
+  .cta { font-weight: 600 }
+  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 14px; margin: 10px 0 0; padding: 0; list-style: none }
+  .stats li { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; background: var(--sand) }
+  .stats b { font: 800 30px/1.05 var(--font-display) }
+  .stats span { font-size: 14.5px }
+  .stats a { font-size: 12.5px }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static } }
+</style>

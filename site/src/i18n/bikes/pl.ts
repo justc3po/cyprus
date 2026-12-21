@@ -1,0 +1,65 @@
+// Motorbike, scooter and quad rental, Polish. Same keys and signatures as en.ts.
+// Company names, Instagram handles and street names stay in Latin script.
+import type { BikesDict, S } from "./en";
+
+export const bikesPl = {
+  nav: "Motocykle i quady",
+  /** /bike-and-quad-rental/: towns, a pointer to the rules page and how the pages are made */
+  index: {
+    h1: "Wynajem motocykli i quadów na Cyprze",
+    seoTitle: "Wynajem skuterów, motocykli i quadów na Cyprze – miasta",
+    desc: "Wynajem skutera, motocykla, quada lub buggy na Cyprze, miasto po mieście: ceny, kaucje, prawo jazdy, którego wymaga każda firma, i przepisy.",
+    lead: "Osobna strona dla każdej wypożyczalni, według miast: co wynajmuje, ceny i kaucje w takiej postaci, w jakiej je publikuje, jakiego prawa jazdy wymaga i czy działa zimą. Przepisy dla kierowców jednośladów i quadów są na osobnej stronie.",
+    listH: "Wypożyczalnie",
+    townsH: "Miasta",
+    count: (n: S) => `Wypożyczalnie: ${n}`,
+    rulesCta: "Prawo jazdy, kaski i gdzie wolno jeździć quadem: przepisy",
+    howH: "Jak powstają te strony",
+    how: [
+      "Nie wynajmowaliśmy niczego w tych firmach w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co firma publikuje o sobie, co publikowali jej klienci, oraz opublikowane opinie, a wszystkie źródła są wymienione na dole strony.",
+      "Ceny zmieniają się w zależności od sezonu. Każda cena na tych stronach ma datę i źródło; przed rezerwacją sprawdź stronę samej firmy.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+    ],
+  },
+  rules: {
+    crumb: "Przepisy",
+    statsH: "W liczbach",
+    faqH: "Przepisy: pytania",
+    checked: (d: S) => `Sprawdzono: ${d}.`,
+    note: "To podsumowanie tego, co mówią przepisy, urzędy i ubezpieczyciele, a nie porada prawna. Przepisy się zmieniają – przed jazdą sprawdź źródła.",
+  },
+  ui: {
+    factsH: "W skrócie",
+    since: "Działa od",
+    vehicles: "Wynajmuje",
+    prices: "Ceny",
+    licence: "Prawo jazdy",
+    season: "Otwarte",
+    address: "Adres",
+    map: "Otwórz w Mapach Google",
+    website: "Strona internetowa",
+    phone: "Telefon",
+    checked: (d: S) => `Sprawdzono: ${d}. Ceny i godziny otwarcia się zmieniają – przed wizytą zajrzyj na stronę lub Instagram firmy.`,
+    checkedNoIg: (d: S) => `Sprawdzono: ${d}. Ceny i godziny otwarcia się zmieniają – przed wizytą zadzwoń do firmy.`,
+    photosH: (n: S) => `${n} na Instagramie`,
+    own: "Post firmy",
+    guest: "Post klienta",
+    load: "Pokaż zdjęcia",
+    frame: (by: S) => `Post @${by} na Instagramie`,
+    faqH: (n: S) => `${n}: pytania`,
+    sourcesH: "Źródła",
+    notesH: "Warto wiedzieć",
+    sourcesNote: "Sami tu niczego nie wynajmowaliśmy. Ta strona powstała na podstawie poniższych źródeł, opisanych własnymi słowami.",
+    kind: {
+      own: "Instagram lub Facebook firmy", site: "strona firmy", instagram: "post klienta na Instagramie", review: "opinia",
+      guide: "przewodnik turystyczny", listing: "wpis w katalogu", news: "artykuł prasowy", law: "ustawa", authority: "strona urzędowa", insurer: "ubezpieczyciel", stats: "statystyki",
+    } as Record<S, S>,
+    veh: { scooter: "Skutery", motorbike: "Motocykle", quad: "Quady", buggy: "Buggy", "e-bike": "Rowery elektryczne", bicycle: "Rowery" } as Record<S, S>,
+    weatherLink: (n: S) => `Pogoda ${n} miesiąc po miesiącu`,
+    rentLink: (n: S) => `Wynajem samochodów ${n}`,
+    foodLink: (n: S) => `Restauracje ${n}`,
+    rulesLink: "Przepisy dla motocyklistów na Cyprze: prawo jazdy, kaski, quady",
+    allYear: "Otwarte cały rok",
+    seasonal: "Zamknięte zimą",
+  },
+} satisfies BikesDict;

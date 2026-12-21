@@ -1,0 +1,10 @@
+---
+import BikesView from "../../../views/BikesView.astro";
+import { BIKE_PAGES, BIKE_LANGS, type BikePage } from "../../../lib/bikes";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return BIKE_LANGS.filter((l) => l !== "en").flatMap((lang) => BIKE_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: BikePage };
+---
+<BikesView lang={Astro.params.lang as Lang} page={page} />
