@@ -318,7 +318,7 @@ export const pl = {
 <p>Serwis nie używa plików cookie, analityki, reklam, formularzy ani kont. Nie zbieramy ani nie przechowujemy danych osobowych.</p>
 <h2>Co się dzieje podczas przeglądania</h2>
 <ul>
-<li><strong>Hosting.</strong> Serwis działa na GitHub Pages. GitHub może ze względów bezpieczeństwa zapisywać adresy IP odwiedzających; zob. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">oświadczenie GitHub o prywatności</a>.</li>
+<li><strong>Hosting.</strong> Serwis działa na Cloudflare Pages. Cloudflare może ze względów bezpieczeństwa zapisywać adresy IP odwiedzających; zob. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">oświadczenie Cloudflare o prywatności</a>.</li>
 <li><strong>Prognoza pogody.</strong> Karty „Teraz” pobierają prognozę z <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> bezpośrednio z Twojej przeglądarki, więc Open-Meteo widzi Twój adres IP. Przekazujemy tylko współrzędne otwartej miejscowości.</li>
 <li><strong>Pamięć przeglądarki.</strong> Aby nie wczytywać prognozy dwa razy, przeglądarka przechowuje ją do 10 minut w sessionStorage. Dane zostają na Twoim urządzeniu i są usuwane po zamknięciu karty.</li>
 <li><strong>Czcionki</strong> wczytują się z naszego serwisu, a nie z serwerów zewnętrznych.</li>

@@ -305,7 +305,7 @@ export const fr = {
 <p>Le site n'utilise ni cookies, ni outils d'analyse, ni publicité, ni formulaires, ni comptes. Nous ne collectons ni ne conservons aucune donnée personnelle.</p>
 <h2>Ce qui se passe pendant votre visite</h2>
 <ul>
-<li><strong>Hébergement.</strong> Le site est hébergé sur GitHub Pages. GitHub peut enregistrer l'adresse IP des visiteurs à des fins de sécurité ; voir la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">déclaration de confidentialité de GitHub</a>.</li>
+<li><strong>Hébergement.</strong> Le site est hébergé sur Cloudflare Pages. Cloudflare peut enregistrer l'adresse IP des visiteurs à des fins de sécurité ; voir la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">déclaration de confidentialité de Cloudflare</a>.</li>
 <li><strong>Prévisions météo.</strong> Les blocs « En ce moment » demandent les prévisions à <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> directement depuis votre navigateur : Open-Meteo voit donc votre adresse IP. Nous n'envoyons que les coordonnées du lieu que vous avez ouvert.</li>
 <li><strong>Stockage du navigateur.</strong> Pour éviter de charger deux fois les prévisions, votre navigateur les garde jusqu'à 10 minutes dans le sessionStorage. Elles restent sur votre appareil et sont effacées à la fermeture de l'onglet.</li>
 <li><strong>Les polices</strong> sont chargées depuis notre propre site, et non depuis des serveurs tiers.</li>

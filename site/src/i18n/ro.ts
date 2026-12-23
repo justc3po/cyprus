@@ -314,7 +314,7 @@ export const ro = {
 <p>Site-ul nu folosește cookie-uri, statistici de trafic, reclame, formulare sau conturi. Nu colectăm și nu stocăm date personale.</p>
 <h2>Ce se întâmplă când navighezi</h2>
 <ul>
-<li><strong>Găzduire.</strong> Site-ul rulează pe GitHub Pages. GitHub poate înregistra adresele IP ale vizitatorilor din motive de securitate; vezi <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declarația de confidențialitate GitHub</a>.</li>
+<li><strong>Găzduire.</strong> Site-ul rulează pe Cloudflare Pages. Cloudflare poate înregistra adresele IP ale vizitatorilor din motive de securitate; vezi <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">declarația de confidențialitate Cloudflare</a>.</li>
 <li><strong>Prognoza meteo.</strong> Cardurile „Acum” cer prognoza de la <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> direct din browserul tău, așa că Open-Meteo îți vede adresa IP. Trimitem doar coordonatele localității pe care ai deschis-o.</li>
 <li><strong>Stocarea în browser.</strong> Ca să nu încarce prognoza de două ori, browserul o păstrează până la 10 minute în sessionStorage. Datele rămân pe dispozitivul tău și se șterg când închizi fila.</li>
 <li><strong>Fonturile</strong> se încarcă de pe site-ul nostru, nu de pe servere terțe.</li>

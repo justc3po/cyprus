@@ -303,7 +303,7 @@ export const he = {
 <p>באתר אין עוגיות, כלי ניתוח, פרסומות, טפסים או חשבונות משתמש. אנחנו לא אוספים ולא שומרים מידע אישי.</p>
 <h2>מה קורה כשאתם גולשים</h2>
 <ul>
-<li><strong>אחסון.</strong> האתר פועל על GitHub Pages. GitHub עשויה לתעד את כתובות ה־IP של המבקרים לצורכי אבטחה; ראו את <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">הצהרת הפרטיות של GitHub</a>.</li>
+<li><strong>אחסון.</strong> האתר פועל על Cloudflare Pages. Cloudflare עשויה לתעד את כתובות ה־IP של המבקרים לצורכי אבטחה; ראו את <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">הצהרת הפרטיות של Cloudflare</a>.</li>
 <li><strong>תחזית מזג האוויר.</strong> כרטיסי "עכשיו" מבקשים את התחזית מ־<a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> ישירות מהדפדפן שלכם, ולכן Open-Meteo רואה את כתובת ה־IP שלכם. אנחנו שולחים רק את הקואורדינטות של המקום שפתחתם.</li>
 <li><strong>אחסון בדפדפן.</strong> כדי לא לטעון את התחזית פעמיים, הדפדפן שומר אותה עד 10 דקות ב־sessionStorage. היא נשארת במכשיר שלכם ונמחקת כשסוגרים את הלשונית.</li>
 <li><strong>גופנים</strong> נטענים מהאתר שלנו, לא משרתים של צד שלישי.</li>

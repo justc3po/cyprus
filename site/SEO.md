@@ -131,16 +131,17 @@
 
 - `sitemap-index.xml` (`@astrojs/sitemap`): все индексируемые страницы с EN/RU-альтернативами, **без `<lastmod>`**
   (дата сборки на всех URL — шум, TZ-11). Попадают главные (`/`, `/<lang>/`) и разделы; не попадают 404 и «Конфиденциальность».
-- `robots.txt` и `llms.txt` генерируются (`src/pages/*.txt.ts`). **Пока сайт живёт на `justc3po.github.io/cyprus/`,
-  robots.txt не работает** — поисковики читают его только в корне домена. Карту сайта отправлять в Search Console вручную.
+- `robots.txt` и `llms.txt` генерируются (`src/pages/*.txt.ts`). Сайт живёт в корне
+  `https://locals.cy/` (Cloudflare Pages), поэтому robots.txt работает; карту сайта всё равно отправить в Search Console и Bing.
+  Копии на GitHub Pages нет и быть не должно: второй индексируемый адрес с тем же текстом спорит с locals.cy.
 - `llms.txt` — карта всего портала (погода, аренда, рестораны, данные) **с главными цифрами прямо в строках ссылок**
   (машины, цена от, доли — с датой снимка), ссылки на обе методики и CSV.
 - `robots.txt` — поисковые и ИИ-боты перечислены по имени (GPTBot, ClaudeBot, PerplexityBot, Google-Extended…), всем `Allow`.
 - **Данные для скачивания** (`src/pages/data/*.csv.ts`, вне карты сайта): `cyprus-climate.csv` — все места × 12 месяцев
   (ODbL, т. к. список мест из OSM; значения Open-Meteo/ECMWF CC BY 4.0), `Dataset` + кнопка на методике погоды;
   `cyprus-car-rental.csv` — снимок аренды по городам и аэропортам.
-- `404.html` — `noindex, follow`, GitHub Pages отдаёт её со статусом 404 (не soft 404).
-- Слэш в конце: `trailingSlash: "always"`; GitHub Pages сам отдаёт 301 с `/weather/paphos` на `/weather/paphos/`.
+- `404.html` — `noindex, follow`, Cloudflare Pages отдаёт её со статусом 404 (не soft 404).
+- Слэш в конце: `trailingSlash: "always"`; Cloudflare Pages сам отдаёт 308 с `/weather/paphos` на `/weather/paphos/`.
 
 ## Служебные страницы
 

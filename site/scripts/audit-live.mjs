@@ -2,7 +2,7 @@
 // The praslinrent.com SEO audit (Praslin/Audit/14.08.2026/audit.md, TZ-01…15, plus later Praslin fixes TZ-18, LCP,
 // anti-clustering, 404) run against the LIVE Cyprus site. Usage: node scripts/audit-live.mjs [origin+base]
 // Prints one line per check: PASS / FAIL / N/A, with the evidence.
-const ROOT = (process.argv[2] ?? "https://justc3po.github.io/cyprus").replace(/\/$/, "");
+const ROOT = (process.argv[2] ?? "https://locals.cy").replace(/\/$/, "");
 const origin = new URL(ROOT).origin;
 const out = [];
 const res = (id, status, what, evidence) => out.push({ id, status, what, evidence });

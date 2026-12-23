@@ -41,6 +41,8 @@ To render pages on each request instead of at build time, add an adapter such as
 
 ## Deploy
 
-Every push to `main` on GitHub (`justc3po/cyprus`) runs `.github/workflows/pages.yml`, which builds the site and
-publishes it to GitHub Pages at <https://justc3po.github.io/cyprus/>. The workflow passes `SITE_URL` and
-`BASE_PATH` (`/cyprus`) from the Pages settings; locally both default to `http://localhost:4321` and `/`.
+Every push to `main` on GitHub (`justc3po/cyprus`) is built by Cloudflare Pages (project `locals-cy`) and served at
+<https://locals.cy/>. Build settings: root `site`, command `npx astro build && node scripts/seo-check.mjs`, output
+`dist`, with `SITE_URL=https://locals.cy`, `BASE_PATH=/` and `NODE_VERSION=22`. Locally both URL settings default to
+`http://localhost:4321` and `/`. The site is not published on GitHub Pages: a second copy there would compete with
+locals.cy in search.

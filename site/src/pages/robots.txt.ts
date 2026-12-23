@@ -1,5 +1,4 @@
-// robots.txt. Crawlers read it only at the host root, so it takes effect once the site runs on its own domain
-// (on justc3po.github.io/cyprus/ it sits under a sub-path and is ignored; submit the sitemap in Search Console instead).
+// robots.txt, served at the root of https://locals.cy/ (crawlers read it only at the host root).
 // Search and AI crawlers are named one by one so the welcome is explicit; everything else is allowed too.
 import type { APIRoute } from "astro";
 

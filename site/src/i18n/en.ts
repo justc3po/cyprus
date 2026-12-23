@@ -366,7 +366,7 @@ export const en = {
 <p>The site has no cookies, analytics, ads, forms or accounts. We don't collect or store personal data.</p>
 <h2>What happens when you browse</h2>
 <ul>
-<li><strong>Hosting.</strong> The site runs on GitHub Pages. GitHub may log visitors' IP addresses for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</li>
+<li><strong>Hosting.</strong> The site runs on Cloudflare Pages. Cloudflare may log visitors' IP addresses for security; see the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare privacy statement</a>.</li>
 <li><strong>Weather forecast.</strong> The "Now" cards request the forecast from <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> directly from your browser, so Open-Meteo sees your IP address. We send only the coordinates of the place you opened.</li>
 <li><strong>Browser storage.</strong> To avoid loading the forecast twice, your browser keeps it for up to 10 minutes in sessionStorage. It stays on your device and is cleared when you close the tab.</li>
 <li><strong>Fonts</strong> load from our own site, not from third-party servers.</li>

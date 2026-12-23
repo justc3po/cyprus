@@ -314,7 +314,7 @@ export const hu = {
 <p>Az oldalon nincsenek sütik, analitika, hirdetések, űrlapok vagy felhasználói fiókok. Személyes adatokat nem gyűjtünk és nem tárolunk.</p>
 <h2>Mi történik böngészés közben</h2>
 <ul>
-<li><strong>Hoszting.</strong> Az oldal a GitHub Pages szolgáltatáson fut. A GitHub biztonsági okokból naplózhatja a látogatók IP-címét; lásd a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub adatvédelmi nyilatkozatát</a>.</li>
+<li><strong>Hoszting.</strong> Az oldal a Cloudflare Pages szolgáltatáson fut. A Cloudflare biztonsági okokból naplózhatja a látogatók IP-címét; lásd a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare adatvédelmi nyilatkozatát</a>.</li>
 <li><strong>Időjárás-előrejelzés.</strong> A „Most” kártyák közvetlenül az Ön böngészőjéből kérik le az előrejelzést az <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> szolgáltatástól, így az Open-Meteo látja az Ön IP-címét. Csak a megnyitott hely koordinátáit küldjük el.</li>
 <li><strong>Böngészőtárhely.</strong> Hogy az előrejelzést ne kelljen kétszer betölteni, a böngésző legfeljebb 10 percig tárolja a sessionStorage-ban. Az adat az Ön eszközén marad, és a lap bezárásakor törlődik.</li>
 <li><strong>A betűtípusok</strong> a saját oldalunkról töltődnek be, nem külső szerverekről.</li>

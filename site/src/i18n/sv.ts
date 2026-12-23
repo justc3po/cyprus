@@ -302,7 +302,7 @@ export const sv = {
 <p>Webbplatsen har inga kakor, ingen analys, inga annonser, formulär eller konton. Vi samlar inte in och lagrar inte några personuppgifter.</p>
 <h2>Vad som händer när du besöker webbplatsen</h2>
 <ul>
-<li><strong>Webbhotell.</strong> Webbplatsen körs på GitHub Pages. GitHub kan logga besökarnas IP-adresser av säkerhetsskäl; se <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHubs integritetspolicy</a>.</li>
+<li><strong>Webbhotell.</strong> Webbplatsen körs på Cloudflare Pages. Cloudflare kan logga besökarnas IP-adresser av säkerhetsskäl; se <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflares integritetspolicy</a>.</li>
 <li><strong>Väderprognos.</strong> Korten ”Just nu” hämtar prognosen från <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> direkt från din webbläsare, så Open-Meteo ser din IP-adress. Vi skickar bara koordinaterna för den ort du har öppnat.</li>
 <li><strong>Lagring i webbläsaren.</strong> För att prognosen inte ska laddas två gånger sparar din webbläsare den i upp till 10 minuter i sessionStorage. Den stannar på din enhet och raderas när du stänger fliken.</li>
 <li><strong>Typsnitt</strong> laddas från vår egen webbplats, inte från externa servrar.</li>

@@ -307,7 +307,7 @@ export const ru = {
 <p>На сайте нет cookies, аналитики, рекламы, форм и аккаунтов. Мы не собираем и не храним персональные данные.</p>
 <h2>Что происходит при просмотре</h2>
 <ul>
-<li><strong>Хостинг.</strong> Сайт размещён на GitHub Pages. GitHub может записывать IP-адрес посетителей в технические журналы для безопасности, см. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">политику GitHub</a>.</li>
+<li><strong>Хостинг.</strong> Сайт размещён на Cloudflare Pages. Cloudflare может записывать IP-адрес посетителей в технические журналы для безопасности, см. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">политику Cloudflare</a>.</li>
 <li><strong>Прогноз погоды.</strong> Блоки «Погода сейчас» запрашивают прогноз прямо из вашего браузера у <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a>, поэтому им виден ваш IP-адрес. Мы передаём только координаты места, которое вы открыли.</li>
 <li><strong>Хранилище браузера.</strong> Чтобы не загружать прогноз повторно, браузер хранит его до 10 минут в sessionStorage. Эти данные остаются на вашем устройстве и удаляются при закрытии вкладки.</li>
 <li><strong>Шрифты</strong> загружаются с нашего сайта, а не со сторонних серверов.</li>

@@ -302,7 +302,7 @@ export const de = {
 <p>Die Website verwendet keine Cookies, keine Analyse-Tools, keine Werbung, keine Formulare und keine Benutzerkonten. Wir erheben und speichern keine personenbezogenen Daten.</p>
 <h2>Was beim Besuch passiert</h2>
 <ul>
-<li><strong>Hosting.</strong> Die Website läuft auf GitHub Pages. GitHub kann zur Sicherheit die IP-Adressen der Besucher protokollieren; siehe die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</li>
+<li><strong>Hosting.</strong> Die Website läuft auf Cloudflare Pages. Cloudflare kann zur Sicherheit die IP-Adressen der Besucher protokollieren; siehe die <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Datenschutzerklärung von Cloudflare</a>.</li>
 <li><strong>Wettervorhersage.</strong> Die Karten „Jetzt“ rufen die Vorhersage direkt im Browser bei <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> ab, daher sieht Open-Meteo die IP-Adresse. Wir übermitteln nur die Koordinaten des aufgerufenen Ortes.</li>
 <li><strong>Speicher im Browser.</strong> Damit die Vorhersage nicht doppelt geladen wird, bewahrt der Browser sie bis zu 10 Minuten im sessionStorage auf. Die Daten bleiben auf dem Gerät und werden beim Schließen des Tabs gelöscht.</li>
 <li><strong>Schriften</strong> werden von unserer eigenen Website geladen, nicht von Servern Dritter.</li>
