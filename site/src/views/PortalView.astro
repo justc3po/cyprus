@@ -9,7 +9,11 @@ import { T, PLACES, BASE, islandMonth, fmt, nm, val, urlHome, urlMonth, urlPlace
 import { websiteLd, when, islandVerdicts } from "../lib/seo";
 import { urlBest, urlSea } from "../lib/pages";
 import { R as RENT, CITIES, money, urlRent } from "../lib/rental";
-import { F as FOOD, RESTAURANTS, urlFood } from "../lib/food";
+import { F as FOOD, RESTAURANTS, STATS_ON, STATS_PATH, urlFood } from "../lib/food";
+import { FS } from "../lib/foodStats";
+import { B, BIKE_PAGES, COMPANIES, urlBikes } from "../lib/bikes";
+import { DP, DP_PAGES, HOTELS, eur, urlDp } from "../lib/daypass";
+import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
 
@@ -24,7 +28,8 @@ const photo = (slug: string) => ({ src: img(slug), alt: h.alt[slug] ?? "" });
 const F = (v: number | null, d = 0) => fmt(v, lang, d);
 const iv = islandVerdicts();
 const swimM = iv.filter((x) => (x.i.sea ?? 0) >= 22).map((x) => x.m);
-const welcome = h.welcome({ julTx: F(islandMonth(6).tx), janTx: F(islandMonth(0).tx), swim: when(lang, swimM), n: F(PLACES.length) });
+const welcome = h.welcome({ julTx: F(islandMonth(6).tx), janTx: F(islandMonth(0).tx), swim: when(lang, swimM), n: F(PLACES.length), food: F(RESTAURANTS.length), dp: F(HOTELS.length), bikes: F(COMPANIES.length) });
+const dpFrom = Math.min(...HOTELS.map((x) => x.price.adult).filter((v): v is number => v != null));
 const rentFrom = Math.min(...Object.values(CITIES).map((c) => c.minDay));
 
 // Seasons: winter, spring, summer, autumn; the build month opens first, the script switches to the visitor's month.
@@ -41,10 +46,13 @@ const now = new Date().getMonth(), cur = SEASONS.findIndex((ms) => ms.includes(n
 const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
-  ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].index.h1, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
+  ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
+  ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
+  ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
 ];
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
-  .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p);
+  .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
+  .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
 const hero = photo("hero-petra-tou-romiou");
 const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPortal(lang), Astro.site).href };
 ---
@@ -70,11 +78,11 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
 
     <section class="plan" aria-labelledby="plan-h">
       <h2 id="plan-h" class="big">{h.planH}</h2>
-      <ul class="tiles">
+      <ul class="tiles five">
         {entries.map((e) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes="(max-width: 700px) 100vw, 33vw" />
+              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes="(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw" />
               <h3>{e.title}</h3>
               <p>{e.desc}</p>
             </a>
@@ -84,6 +92,7 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
       <p class="more">
         <a class="btn" href={urlBest(lang)}>{h.entries.best} {fwd}</a>
         <a class="btn line" href={urlSea(lang)}>{h.entries.sea} {fwd}</a>
+        {STATS_ON && FS[lang] && <a class="btn line" href={urlFood(lang, STATS_PATH)}>{FS[lang]!.h1} {fwd}</a>}
       </p>
     </section>
   </div>
@@ -129,12 +138,13 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
       <h2 id="town-h" class="big">{h.townsH}</h2>
       <p class="meta">{h.townsLead}</p>
       <ul class="tiles six">
-        {towns.map(({ p, photo: ph }) => (
+        {towns.map(({ p, photo: ph, counts }) => (
           <li>
             <a class="tile" href={urlPlace(lang, p)}>
               <Picture class="tile-img" src={ph.src} alt={ph.alt} formats={["avif", "webp"]} widths={[320, 480, 720]} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
               <h3>{nm(p, lang)}</h3>
               <p class="tt"><span>{t.months[6]} <b>{F(val(p, 6, "tx"))}°</b></span><span>{t.months[0]} <b>{F(val(p, 0, "tx"))}°</b></span></p>
+              {counts && <p class="tc">{counts}</p>}
             </a>
           </li>
         ))}
@@ -181,6 +191,10 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
   /* Photo cards */
   .plan, .towns { display: flex; flex-direction: column; gap: 18px; padding-bottom: 32px }
   .tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 22px }
+  .tiles.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px }
+  @media (max-width: 1000px) { .tiles.five { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
+  @media (max-width: 640px) { .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .five .tile h3 { font-size: 19px } }
+  .five .tile h3 { font-size: 22px }
   .tiles.six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px }
   @media (max-width: 1000px) { .tiles.six { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
   @media (max-width: 560px) { .tiles.six { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
@@ -192,6 +206,7 @@ const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPor
   .six .tile h3 { font-size: 19px }
   .tile:hover h3 { color: var(--green) }
   .tile p { margin: 0; font-size: 15px; color: var(--muted) }
+  .tile p.tc { font-size: 13px; line-height: 1.35 }
   .tt { display: flex; gap: 12px; font-size: 13.5px } .tt b { color: var(--ink); font: 800 16px var(--font-caps) }
   .more { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 0 }
 

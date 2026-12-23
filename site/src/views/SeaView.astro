@@ -1,5 +1,6 @@
 ---
 // Guide: sea temperature in Cyprus by month and beach (TZ-13 content landing for "cyprus sea temperature").
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import Faq from "../components/Faq.astro";
@@ -66,6 +67,7 @@ const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path
   </div>
 
   <Faq title={sp.faqTitle} items={faq} />
+  <Explore lang={lang} here="weather" />
 </Base>
 <style>
   .seat th a { color: inherit; text-decoration: none }

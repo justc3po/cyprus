@@ -3,23 +3,30 @@
 import type { PortalDict } from "./en";
 
 type S = string;
+/** Exactly 1, for singular nouns («1 restaurang», «2 restauranger»). */
+const one = (s: S) => Number(s.replace(/\D/g, "")) === 1;
 
 export const portalSv = {
-  seoTitle: "Guide till Cypern: väder, hyrbil, restauranger",
-  desc: (n: S) => `Cypern månad för månad: vädret just nu och per månad i ${n} städer och byar, vattentemperatur, hyrbilspriser och restauranger.`,
+  seoTitle: "Guide till Cypern: väder, hyrbil, restauranger, dagspass",
+  desc: (n: S) => `Cypern månad för månad: vädret i ${n} städer och byar, vattentemperatur, hyrbilspriser, restauranger, dagspass på hotell och uthyrning av fyrhjulingar.`,
   heroKicker: "Guide till ön",
-  heroSub: "Väder för varje stad och by, hyrbil till verkliga priser och var du kan äta.",
+  heroSub: "Väder för varje stad och by, hyrbil till verkliga priser, var du kan äta och hotellpooler som du kan använda under en dag.",
   heroCta: "Vädret nu",
   welcomeH: "Välkommen till Cypern",
-  welcome: (o: { julTx: S; janTx: S; swim: S; n: S }) => [
+  /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
+  welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Cypern är Medelhavets tredje största ö. Vid kusten blir det omkring ${o.julTx} °C en dag i juli och omkring ${o.janTx} °C en dag i januari, och havet är tillräckligt varmt för bad ${o.swim}.`,
-    `Här samlas det praktiska på ett ställe: vädret i alla ${o.n} städer och byar, just nu och månad för månad; hyrbilspriser från en sökning i realtid; och restaurangsidor skrivna utifrån flera källor, med källorna angivna.`,
+    `Här samlas det praktiska på ett ställe: vädret i alla ${o.n} städer och byar, just nu och månad för månad; hyrbilspriser från en sökning i realtid; ${o.food} ${one(o.food) ? "restaurangsida skriven" : "restaurangsidor skrivna"} utifrån flera källor, med källorna angivna; ${o.dp} hotell som säljer dagspass till sina pooler, med de priser vi fick per telefon; och ${o.bikes} ${one(o.bikes) ? "ställe" : "ställen"} där du kan hyra scooter, motorcykel eller fyrhjuling, med trafikreglerna.`,
   ],
   planH: "Planera resan",
   entries: {
     weather: { t: "Väder månad för månad", d: (n: S) => `Just nu och per månad för ${n} orter, med vattentemperatur, regn och UV-index.` },
     rent: { t: "Hyrbil", d: (from: S) => `Bilar från ${from} per dag i städerna och på båda flygplatserna.` },
     food: { d: (n: S) => `${n} restauranger: historien, vad folk beställer, säsongen och bilder.` },
+    /** n: rental companies */
+    bikes: { d: (n: S) => `${n} ${one(n) ? "firma" : "firmor"} som hyr ut scootrar, motorcyklar, fyrhjulingar och buggyar: priser, depositioner och vilket körkort som krävs.` },
+    /** n: hotels; from: the lowest adult price */
+    daypass: { d: (n: S, from: S) => `${n} hotell där du kan tillbringa en dag vid poolen eller på stranden, från ${from} per vuxen.` },
     best: "Bästa restiden",
     sea: "Vattentemperatur",
   },
@@ -39,6 +46,20 @@ export const portalSv = {
   seeMonth: (m: S) => `Vädret i ${m.toLowerCase()}`,
   townsH: "Städer och orter",
   townsLead: "Normal eftermiddagstemperatur i juli och i januari.",
+  /** Line under a town tile and on the "More for your trip" links. Each value is optional; the ones given are joined
+   *  with " · ". food: restaurants; dp: hotels with a day pass; bikes: rental companies. */
+  counts: (o: { food?: S; dp?: S; bikes?: S }) => [
+    o.food && `${o.food} ${one(o.food) ? "restaurang" : "restauranger"}`,
+    o.dp && `${o.dp} dagspass`,
+    o.bikes && `${o.bikes} ${one(o.bikes) ? "MC-uthyrning" : "MC-uthyrningar"}`,
+  ].filter(Boolean).join(" · "),
+  /** "More for your trip" block. n: town name in the nominative, as the site shows it; p: a price. */
+  explore: {
+    h: "Mer för resan",
+    weatherIn: (n: S) => `Vädret i ${n} månad för månad`,
+    dpIn: (n: S) => `Dagspass på hotell i ${n}`,
+    dpFrom: (p: S) => `från ${p} per vuxen`,
+  },
   monthsH: "Planera efter månad",
   monthsLead: "Varje månad: karta över ön, de varmaste platserna, havet och vad du kan vänta dig.",
   photosH: "Bilder",
@@ -58,5 +79,7 @@ export const portalSv = {
     "town-ayia-napa": "Fiskebåtar i hamnen i Ayia Napa",
     "town-omodos": "En kyrka och stenhus i byn Omodos",
     "cape-greco-caves": "Havsgrottor vid Kap Greko",
+    "daypass-coral-bay-pool": "En hotellpool med palmer vid havet i Coral Bay nära Pafos",
+    "bikes-akamas-track": "En grusväg genom Akamashalvön, med havet i bakgrunden",
   } as Record<string, S>,
 } satisfies PortalDict;

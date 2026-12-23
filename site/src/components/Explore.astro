@@ -1,0 +1,31 @@
+---
+// "More for your trip": links to the other sections at the foot of a section page (see lib/explore.ts).
+// With a place, the links go to that town (or the nearest one a section covers); otherwise to each section's front page.
+import { explore, type Section } from "../lib/explore";
+import { pt } from "../lib/portal";
+import { LI } from "../i18n";
+import type { Lang } from "../lib/climate";
+
+interface Props { lang: Lang; here: Section | null; place?: string; skip?: Section[] }
+const { lang, here, place, skip = [] } = Astro.props;
+const links = explore(lang, here, place).filter((l) => !skip.includes(l.section));
+const fwd = LI[lang].dir === "rtl" ? "←" : "→";
+---
+{links.length > 0 && <nav class="explore" aria-labelledby="explore-h">
+  <h2 id="explore-h">{pt(lang).explore.h}</h2>
+  <ul>
+    {links.map((l) => (
+      <li><a href={l.href} data-s={l.section}><b>{l.title} <span aria-hidden="true">{fwd}</span></b><span class="meta">{l.desc}</span></a></li>
+    ))}
+  </ul>
+</nav>}
+<style>
+  .explore { margin-top: 8px }
+  .explore h2 { margin: 0 0 12px }
+  .explore ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px }
+  .explore a { display: flex; flex-direction: column; gap: 6px; height: 100%; box-sizing: border-box; padding: 16px 18px; border-radius: 18px; background: var(--sand); color: var(--ink); text-decoration: none; border: 1.5px solid transparent; transition: border-color .2s ease }
+  .explore a:hover { border-color: var(--green) }
+  .explore b { font: 800 18px/1.2 var(--font-serif); color: var(--ink) }
+  .explore a:hover b { color: var(--green) }
+  .explore .meta { font-size: 14px }
+</style>

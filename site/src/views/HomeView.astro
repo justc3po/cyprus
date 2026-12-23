@@ -1,4 +1,5 @@
 ---
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
@@ -85,6 +86,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
     </ul>
   </section>
   <Faq title={h.faqTitle} items={faq} />
+  <Explore lang={lang} here="weather" />
 </Base>
 <style>
   .brief { max-width: none } .brief p { max-width: 75ch }

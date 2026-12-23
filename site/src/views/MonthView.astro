@@ -1,4 +1,5 @@
 ---
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import IslandMap from "../components/IslandMap.astro";
@@ -48,6 +49,7 @@ const prev = (month + 11) % 12, next = (month + 1) % 12;
     <a href={urlHome(lang)}>{t.homeTitle}</a>
     <a href={urlMonth(lang, next)} rel="next">{t.monthName[next]} {fwd}</a>
   </nav>
+  <Explore lang={lang} here="weather" />
 </Base>
 <style>
   .side { display: flex; flex-direction: column; gap: 10px }

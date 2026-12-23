@@ -3,6 +3,7 @@
 // Weather-site layout (header, cards, footer). Texts are ours, written from the facts in src/data/restaurants/ and
 // their sources; photos stay on Instagram and load only on a click (IgPost). Schema: Restaurant without ratings or
 // reviews (we have none of our own), FAQ = visible text.
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -186,6 +187,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       <li><a href={urlFood(lang)}>{ix.h1}</a></li>
     </ul>
   </nav>}
+  <Explore lang={lang} here="food" place={town?.weather} skip={town ? ["weather", ...(town.rent ? ["rent" as const] : [])] : []} />
 </Base>
 <style>
   .food { align-items: start }

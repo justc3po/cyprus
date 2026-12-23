@@ -4,8 +4,9 @@
 import Base from "../layouts/Base.astro";
 import { BASE, T, KEY_PLACES, nm, urlPortal, urlPlace } from "../lib/climate";
 import { LANGS } from "../i18n";
+import Explore from "../components/Explore.astro";
 ---
-<Base lang="en" title="Page not found · Cyprus" description="This page does not exist. Open the Cyprus guide: weather for every town, car rental and restaurants." path={`${BASE}/404/`} robots="noindex, follow">
+<Base lang="en" title="Page not found · Cyprus" description="This page does not exist. Open the Cyprus guide: weather for every town, car rental, restaurants, hotel day passes and quad rental." path={`${BASE}/404/`} robots="noindex, follow">
   <section class="card pad nf">
     <div class="eyebrow">404</div>
     <h1>Page not found</h1>
@@ -14,6 +15,7 @@ import { LANGS } from "../i18n";
     </ul>
     <ul class="chips">{KEY_PLACES.slice(0, 12).map((p) => <li><a class="chip" href={urlPlace("en", p)}>{nm(p, "en")}</a></li>)}</ul>
   </section>
+  <Explore lang="en" here={null} />
 </Base>
 <style>
   .nf { display: flex; flex-direction: column; gap: 10px; max-width: 720px }

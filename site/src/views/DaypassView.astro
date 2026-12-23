@@ -3,6 +3,7 @@
 // one page per hotel. Same layout and rules as the restaurant and bike pages: our own text from the facts in
 // src/data/daypass/ and their sources, photos on Instagram only after a click, no ratings. Schema: Hotel (no ratings)
 // with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -160,7 +161,7 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
     <section aria-labelledby="towns-h" class="hub">
       <h2 id="towns-h">{ix.townsH}</h2>
       {towns.map((s) => <>
-        <h3 class="townh">{townName(s, lang)}</h3>
+        <h3 class="townh" id={`town-${s}`}>{townName(s, lang)}</h3>
         <ul class="rlist">
           {inDpTown(s).map((q) => (
             <li class="card pad">
@@ -181,6 +182,7 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
   </>}
+  <Explore lang={lang} here="dp" place={h?.town} skip={h ? ["weather", ...(foodTown ? ["food" as const] : [])] : []} />
 </Base>
 <style>
   .dp { align-items: start }

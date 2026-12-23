@@ -4,6 +4,11 @@
 import type { PortalDict } from "./en";
 
 type S = string;
+/** A count with its noun: singular for 1, otherwise plural, with "de" by the same rule as `de`; the number may contain spaces. */
+const nr = (s: S, one: S, many: S) => {
+  const n = Number(s.replace(/\D/g, "")), r = n % 100;
+  return n === 1 ? `${s} ${one}` : `${s}${n !== 0 && (r === 0 || r >= 20) ? " de" : ""} ${many}`;
+};
 /** Romanian puts "de" between a number and its noun when the last two digits are 00 or 20–99: "504 sate", "640 de sate". */
 const de = (x: S) => {
   if (!/^\d+$/.test(x)) return x;
@@ -12,21 +17,26 @@ const de = (x: S) => {
 };
 
 export const portalRo = {
-  seoTitle: "Ghidul Ciprului: vremea, închirieri auto, restaurante",
-  desc: (n: S) => `Ciprul lună de lună: vremea acum și pe luni în ${de(n)} orașe și sate, temperatura mării, prețuri la închirieri auto și restaurante.`,
+  seoTitle: "Cipru: vremea, închirieri auto, restaurante, day pass",
+  desc: (n: S) => `Ciprul lună de lună: vremea în ${de(n)} orașe și sate, temperatura mării, prețuri la închirieri auto, restaurante, day pass la hoteluri și ATV-uri.`,
   heroKicker: "Ghidul insulei",
-  heroSub: "Vremea în fiecare oraș și sat, închirieri auto la prețuri reale și unde să mănânci.",
+  heroSub: "Vremea în fiecare oraș și sat, închirieri auto la prețuri reale, unde să mănânci și piscine de hotel pe care le poți folosi o zi.",
   heroCta: "Vremea acum",
   welcomeH: "Bine ai venit în Cipru",
-  welcome: (o: { julTx: S; janTx: S; swim: S; n: S }) => [
+  /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
+  welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Ciprul este a treia insulă ca mărime din Mediterana. Pe litoral, ziua sunt circa ${o.julTx} °C în iulie și circa ${o.janTx} °C în ianuarie, iar marea e destul de caldă pentru înot ${o.swim}.`,
-    `Site-ul adună lucrurile practice într-un singur loc: vremea în toate cele ${de(o.n)} orașe și sate, acum și lună de lună; prețuri la închirieri auto dintr-o căutare în timp real; și pagini despre restaurante scrise din mai multe surse, cu sursele listate.`,
+    `Site-ul adună lucrurile practice într-un singur loc: vremea în toate cele ${de(o.n)} orașe și sate, acum și lună de lună; prețuri la închirieri auto dintr-o căutare în timp real; pagini despre ${nr(o.food, "restaurant", "restaurante")}, scrise din mai multe surse, cu sursele listate; ${nr(o.dp, "hotel care vinde", "hoteluri care vând")} day pass la piscine, cu prețurile pe care ni le-au spus la telefon; și ${nr(o.bikes, "loc", "locuri")} de unde poți închiria scuter, motocicletă sau ATV, împreună cu regulile de circulație.`,
   ],
   planH: "Planifică-ți călătoria",
   entries: {
     weather: { t: "Vremea pe luni", d: (n: S) => `Acum și pe luni în ${de(n)} localități, cu temperatura mării, ploile și indicele UV.` },
     rent: { t: "Închirieri auto", d: (from: S) => `Mașini de la ${from} pe zi în orașe și la ambele aeroporturi.` },
     food: { d: (n: S) => `${de(n)} restaurante: povestea lor, ce să comanzi, sezonul și fotografii.` },
+    /** n: rental companies */
+    bikes: { d: (n: S) => `${nr(n, "firmă care închiriază", "firme care închiriază")} scutere, motociclete, ATV-uri și buggy-uri: prețuri, garanții și permisul cerut.` },
+    /** n: hotels; from: the lowest adult price */
+    daypass: { d: (n: S, from: S) => `${nr(n, "hotel", "hoteluri")} unde poți petrece o zi la piscină sau pe plajă, de la ${from} de adult.` },
     best: "Cea mai bună perioadă",
     sea: "Temperatura mării",
   },
@@ -46,6 +56,20 @@ export const portalRo = {
   seeMonth: (m: S) => `Vremea în ${m.toLowerCase()}`,
   townsH: "Orașe și sate",
   townsLead: "Temperatura obișnuită după-amiaza, în iulie și în ianuarie.",
+  /** Line under a town tile and on the "More for your trip" links. Each value is optional; the ones given are joined
+   *  with " · ". food: restaurants; dp: hotels with a day pass; bikes: rental companies. */
+  counts: (o: { food?: S; dp?: S; bikes?: S }) => [
+    o.food && nr(o.food, "restaurant", "restaurante"),
+    o.dp && nr(o.dp, "day pass", "day pass-uri"),
+    o.bikes && nr(o.bikes, "închiriere moto", "închirieri moto"),
+  ].filter(Boolean).join(" · "),
+  /** "More for your trip" block. n: town name in the nominative, as the site shows it; p: a price. */
+  explore: {
+    h: "Util pentru călătorie",
+    weatherIn: (n: S) => `Vremea în ${n} pe luni`,
+    dpIn: (n: S) => `Day pass la hotelurile din ${n}`,
+    dpFrom: (p: S) => `de la ${p} de adult`,
+  },
   monthsH: "Planifică pe luni",
   monthsLead: "Pentru fiecare lună: harta insulei, cele mai calde locuri, marea și la ce să te aștepți.",
   photosH: "Fotografii",
@@ -65,5 +89,7 @@ export const portalRo = {
     "town-ayia-napa": "Bărci de pescuit în portul din Ayia Napa",
     "town-omodos": "O biserică și case de piatră în satul Omodos",
     "cape-greco-caves": "Peșteri marine la Capul Greco",
+    "daypass-coral-bay-pool": "O piscină de hotel cu palmieri lângă mare, în Coral Bay, aproape de Paphos",
+    "bikes-akamas-track": "Un drum de pământ prin peninsula Akamas, cu marea în depărtare",
   } as Record<string, S>,
 } satisfies PortalDict;

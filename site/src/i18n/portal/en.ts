@@ -4,23 +4,28 @@ type S = string;
 
 export const portalEn = {
   /** <title> (≤ 60 characters) and meta description (≤ 160). */
-  seoTitle: "Cyprus guide: weather, car rental, restaurants",
-  desc: (n: S) => `Cyprus month by month: weather now and by month for ${n} towns and villages, sea temperature, car rental prices and restaurants.`,
+  seoTitle: "Cyprus guide: weather, car rental, restaurants, day passes",
+  desc: (n: S) => `Cyprus month by month: weather for ${n} towns and villages, sea temperature, car rental prices, restaurants, hotel day passes and quad rental.`,
   /** Small line over the big CYPRUS word on the photo. */
   heroKicker: "Island guide",
-  heroSub: "Weather for every town and village, car rental at real prices, and where to eat.",
+  heroSub: "Weather for every town and village, car rental at real prices, where to eat, and hotel pools you can use for a day.",
   heroCta: "Weather now",
   welcomeH: "Welcome to Cyprus",
-  /** o.julTx, o.janTx: island coast averages, °C; o.swim: "from June to November"; o.n: number of places. */
-  welcome: (o: { julTx: S; janTx: S; swim: S; n: S }) => [
+  /** o.julTx, o.janTx: island coast averages, °C; o.swim: "from June to November"; o.n: number of places;
+   *  o.food: restaurants, o.dp: day-pass hotels, o.bikes: bike and quad rental companies. */
+  welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Cyprus is the third-largest island in the Mediterranean. On the coast a July day reaches about ${o.julTx} °C and a January day about ${o.janTx} °C, and the sea is warm enough for swimming ${o.swim}.`,
-    `This site keeps the practical things in one place: the weather of all ${o.n} towns and villages, right now and month by month; car rental prices from a live search; and restaurant pages written from several sources, with the sources listed.`,
+    `This site keeps the practical things in one place: the weather of all ${o.n} towns and villages, right now and month by month; car rental prices from a live search; ${o.food} restaurant pages written from several sources, with the sources listed; ${o.dp} hotels that sell a day at their pools, with the prices they gave us by phone; and ${o.bikes} places to rent a scooter, motorbike or quad, with the rules of the road.`,
   ],
   planH: "Plan your trip",
   entries: {
     weather: { t: "Weather by month", d: (n: S) => `Now and by month for ${n} places, with sea temperature, rain and UV.` },
     rent: { t: "Car rental", d: (from: S) => `Cars from ${from} a day in the towns and at both airports.` },
     food: { d: (n: S) => `${n} restaurants: their story, what to order, the season and photos.` },
+    /** n: rental companies */
+    bikes: { d: (n: S) => `${n} companies renting scooters, motorbikes, quads and buggies: prices, deposits and the licence they ask for.` },
+    /** n: hotels; from: the lowest adult price, "€25" */
+    daypass: { d: (n: S, from: S) => `${n} hotels where you can spend a day at the pool or on the beach, from ${from} per adult.` },
     best: "Best time to visit",
     sea: "Sea temperature",
   },
@@ -41,6 +46,22 @@ export const portalEn = {
   seeMonth: (m: S) => `Weather in ${m}`,
   townsH: "Towns and places",
   townsLead: "Typical afternoon temperature in July and in January.",
+  /** Line under a town tile and on the "More for your trip" links: what the site has in the town. Every value is
+   *  optional; join the ones given with " · ". food: restaurants; dp: hotels with a day pass; bikes: rental companies. */
+  counts: (o: { food?: S; dp?: S; bikes?: S }) => [
+    o.food && `${o.food} ${o.food === "1" ? "restaurant" : "restaurants"}`,
+    o.dp && `${o.dp} ${o.dp === "1" ? "day pass" : "day passes"}`,
+    o.bikes && `${o.bikes} bike ${o.bikes === "1" ? "rental" : "rentals"}`,
+  ].filter(Boolean).join(" · "),
+  /** "More for your trip" block at the foot of section pages, and the town lines of a weather place page. */
+  explore: {
+    h: "More for your trip",
+    /** n: town name in the nominative, as the site shows it ("Paphos") */
+    weatherIn: (n: S) => `Weather in ${n} by month`,
+    dpIn: (n: S) => `Hotel day passes in ${n}`,
+    /** p: "€25" */
+    dpFrom: (p: S) => `from ${p} per adult`,
+  },
   monthsH: "Plan by month",
   monthsLead: "Each month: the island map, the warmest places, the sea and what to expect.",
   photosH: "Photos",
@@ -61,6 +82,8 @@ export const portalEn = {
     "town-ayia-napa": "Fishing boats in Ayia Napa harbour",
     "town-omodos": "A church and stone houses in Omodos village",
     "cape-greco-caves": "Sea caves at Cape Greco",
+    "daypass-coral-bay-pool": "A hotel pool with palm trees by the sea at Coral Bay near Paphos",
+    "bikes-akamas-track": "A dirt track through the Akamas Peninsula, with the sea beyond",
   } as Record<string, S>,
 };
 export type PortalDict = typeof portalEn;

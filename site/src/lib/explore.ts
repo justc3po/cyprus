@@ -1,0 +1,91 @@
+// Links between the sections: "More for your trip" at the foot of every section page, and the town lines in the
+// "Nearby" box of a weather place page. With a place (a weather slug), each section links to that town, or to the
+// nearest town it covers within NEAR of the place; without one, or when no town is near, to the section's front page.
+import { BY_SLUG, PLACES, T, fmt, nm, val, urlHome, urlPlace, type Lang, type Place } from "./climate";
+import { R as RENT, CITIES, money, nearestRentCity, urlRent } from "./rental";
+import { F as FOOD, RESTAURANTS, TOWNS, inTown, tt, urlFood, urlTown } from "./food";
+import { B, BIKE_PAGES, BTOWNS, COMPANIES, bt, inBTown, urlBikes, urlBTown } from "./bikes";
+import { DP, DP_PAGES, DP_TOWNS, HOTELS, eur, inDpTown, urlDp } from "./daypass";
+import { pt } from "./portal";
+
+export type Section = "weather" | "rent" | "food" | "bikes" | "dp";
+export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
+
+/** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
+const NEAR = 70;
+const dist = (a: Place, b: Place) => Math.hypot(a.x - b.x, a.y - b.y);
+/** The nearest of the given towns (by their weather place) within NEAR of the place. */
+function nearest<X>(p: Place, xs: X[], at: (x: X) => string | undefined): X | undefined {
+  let best: X | undefined, bd = Infinity;
+  for (const x of xs) {
+    const slug = at(x), q = slug ? BY_SLUG.get(slug) : undefined;
+    if (!q) continue;
+    const d = dist(p, q);
+    if (d <= NEAR && d < bd) { bd = d; best = x; }
+  }
+  return best;
+}
+
+const minPrice = (hs: { price: { adult: number | null } }[]) => {
+  const v = hs.map((h) => h.price.adult).filter((x): x is number => x != null);
+  return v.length ? Math.min(...v) : null;
+};
+
+/** One link per section, except `here`. `localOnly` drops sections that have no town near the place. */
+export function explore(lang: Lang, here: Section | null, placeSlug?: string, localOnly = false): Link[] {
+  const h = pt(lang), t = T[lang], F2 = (v: number) => fmt(v, lang);
+  const p = placeSlug ? BY_SLUG.get(placeSlug) : undefined;
+  const out: Link[] = [];
+  const push = (l: Link | null) => { if (l && l.section !== here && (!localOnly || l.local)) out.push(l); };
+
+  // Weather
+  push(p
+    ? { section: "weather", href: urlPlace(lang, p), title: h.explore.weatherIn(nm(p, lang)), desc: `${t.months[6]} ${F2(val(p, 6, "tx")!)}° · ${t.months[0]} ${F2(val(p, 0, "tx")!)}°`, local: true }
+    : { section: "weather", href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F2(PLACES.length)), local: false });
+
+  // Car rental
+  if (RENT[lang]) {
+    const rc = p ? (CITIES[p.slug] ? p.slug : nearestRentCity(p)) : null, rcPlace = rc ? BY_SLUG.get(rc) : undefined;
+    const from = Math.min(...Object.values(CITIES).map((c) => c.minDay));
+    push(p && rc && rcPlace
+      ? { section: "rent", href: urlRent(lang, rc), title: RENT[lang].ui.rentNear(nm(p, lang)), desc: RENT[lang].ui.rentFrom(nm(rcPlace, lang), fmt(CITIES[rc].minDay, lang, CITIES[rc].minDay < 20 && CITIES[rc].minDay % 1 ? 2 : 0)), local: true }
+      : { section: "rent", href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(from, lang)), local: false });
+  }
+
+  // Restaurants
+  if (FOOD[lang] && RESTAURANTS.length) {
+    const town = p ? nearest(p, TOWNS, (x) => x.weather) : undefined;
+    push(town
+      ? { section: "food", href: urlTown(lang, town.slug), title: tt(town, lang).h1, desc: h.counts({ food: String(inTown(town.slug).length) }), local: true }
+      : { section: "food", href: urlFood(lang), title: FOOD[lang].index.h1, desc: h.entries.food.d(F2(RESTAURANTS.length)), local: false });
+  }
+
+  // Motorbikes and quads
+  if (B[lang] && BIKE_PAGES.length) {
+    const town = p ? nearest(p, BTOWNS, (x) => x.weather) : undefined;
+    push(town
+      ? { section: "bikes", href: urlBTown(lang, town.slug), title: bt(town, lang).h1, desc: h.counts({ bikes: String(inBTown(town.slug).length) }), local: true }
+      : { section: "bikes", href: urlBikes(lang), title: B[lang].index.h1, desc: h.entries.bikes.d(F2(COMPANIES.length)), local: false });
+  }
+
+  // Hotel day passes (hotel towns are weather slugs)
+  if (DP[lang] && DP_PAGES.length) {
+    const town = p ? nearest(p, DP_TOWNS.filter((s) => inDpTown(s).length), (s) => s) : undefined;
+    const hs = town ? inDpTown(town) : HOTELS, min = minPrice(hs), tp = town ? BY_SLUG.get(town) : undefined;
+    push(town && tp
+      ? { section: "dp", href: `${urlDp(lang)}#town-${town}`, title: h.explore.dpIn(nm(tp, lang)), desc: [h.counts({ dp: String(hs.length) }), min != null ? h.explore.dpFrom(eur(min, lang)) : ""].filter(Boolean).join(" · "), local: true }
+      : { section: "dp", href: urlDp(lang), title: DP[lang].index.h1, desc: h.entries.daypass.d(F2(HOTELS.length), eur(min ?? 0, lang)), local: false });
+  }
+  return out;
+}
+
+/** Counts for a town tile on the home page: restaurants, day-pass hotels and bike rentals in the town itself. */
+export function townCounts(placeSlug: string) {
+  const food = TOWNS.find((x) => x.weather === placeSlug), bikes = BTOWNS.find((x) => x.weather === placeSlug);
+  const dp = inDpTown(placeSlug).length;
+  return {
+    food: food ? String(inTown(food.slug).length) : undefined,
+    dp: dp ? String(dp) : undefined,
+    bikes: bikes ? String(inBTown(bikes.slug).length) : undefined,
+  };
+}

@@ -6,23 +6,33 @@ const plMN: readonly string[] = plWeather.monthName;
 const plIn = (i: number) => plWeather.inM(i);
 
 type S = string;
+/** Polish plural for a formatted number: 1 / 2–4, 22–24… (not 12–14) / everything else («5 hoteli», «21 hoteli»). */
+const pl = (s: S, one: S, few: S, many: S) => {
+  const n = Number(s.replace(/\D/g, "")), a = n % 10, b = n % 100;
+  return n === 1 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many;
+};
 
 export const portalPl = {
-  seoTitle: "Przewodnik po Cyprze: pogoda, wynajem auta, restauracje",
-  desc: (n: S) => `Cypr miesiąc po miesiącu: pogoda teraz i w każdym miesiącu w ${n} miejscowościach, temperatura wody, ceny wynajmu samochodów i restauracje.`,
+  seoTitle: "Cypr: pogoda, wynajem auta, restauracje, day pass w hotelu",
+  desc: (n: S) => `Cypr miesiąc po miesiącu: pogoda w ${n} miejscowościach, temperatura wody, ceny wynajmu aut, restauracje, karnety dzienne w hotelach i wynajem quadów.`,
   heroKicker: "Przewodnik po wyspie",
-  heroSub: "Pogoda w każdym mieście i każdej wsi, wynajem samochodów po prawdziwych cenach i miejsca, gdzie zjeść.",
+  heroSub: "Pogoda w każdym mieście i każdej wsi, wynajem samochodów po prawdziwych cenach, miejsca, gdzie zjeść, i hotelowe baseny, z których można skorzystać przez jeden dzień.",
   heroCta: "Pogoda teraz",
   welcomeH: "Witamy na Cyprze",
-  welcome: (o: { julTx: S; janTx: S; swim: S; n: S }) => [
+  /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
+  welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Cypr jest trzecią co do wielkości wyspą Morza Śródziemnego. Na wybrzeżu w lipcu jest w dzień około ${o.julTx} °C, w styczniu około ${o.janTx} °C, a morze jest wystarczająco ciepłe do kąpieli ${o.swim}.`,
-    `Ten serwis zbiera praktyczne informacje w jednym miejscu: pogodę we wszystkich ${o.n} miejscowościach, teraz i w poszczególnych miesiącach; ceny wynajmu samochodów z aktualnego wyszukiwania; oraz strony restauracji napisane na podstawie kilku źródeł, z ich listą.`,
+    `Ten serwis zbiera praktyczne informacje w jednym miejscu: pogodę we wszystkich ${o.n} miejscowościach, teraz i w poszczególnych miesiącach; ceny wynajmu samochodów z aktualnego wyszukiwania; opisy ${o.food} restauracji napisane na podstawie kilku źródeł, z ich listą; ${o.dp} ${pl(o.dp, "hotel, który sprzedaje", "hotele, które sprzedają", "hoteli, które sprzedają")} karnety dzienne na swoje baseny, z cenami podanymi nam telefonicznie; oraz ${o.bikes} ${pl(o.bikes, "wypożyczalnię", "wypożyczalnie", "wypożyczalni")} skuterów, motocykli i quadów, wraz z przepisami ruchu drogowego.`,
   ],
   planH: "Zaplanuj podróż",
   entries: {
     weather: { t: "Pogoda miesiąc po miesiącu", d: (n: S) => `Teraz i w każdym miesiącu dla ${n} miejscowości, z temperaturą wody, opadami i indeksem UV.` },
     rent: { t: "Wynajem samochodów", d: (from: S) => `Samochody od ${from} za dzień w miastach i na obu lotniskach.` },
     food: { d: (n: S) => `Opisy ${n} restauracji: historia, co zamówić, kiedy są otwarte, zdjęcia.` },
+    /** n: rental companies */
+    bikes: { d: (n: S) => `${n} ${pl(n, "wypożyczalnia", "wypożyczalnie", "wypożyczalni")} skuterów, motocykli, quadów i buggy: ceny, kaucje i wymagane prawo jazdy.` },
+    /** n: hotels; from: the lowest adult price */
+    daypass: { d: (n: S, from: S) => `${n} ${pl(n, "hotel, w którym", "hotele, w których", "hoteli, w których")} można spędzić dzień na basenie lub na plaży, od ${from} za osobę dorosłą.` },
     best: "Kiedy jechać na Cypr",
     sea: "Temperatura wody",
   },
@@ -43,6 +53,20 @@ export const portalPl = {
   seeMonth: (m: S) => { const i = plMN.indexOf(m); return i < 0 ? `Pogoda: ${m}` : `Pogoda ${plIn(i)}`; },
   townsH: "Miasta i miejsca",
   townsLead: "Typowa temperatura po południu w lipcu i w styczniu.",
+  /** Line under a town tile and on the "More for your trip" links. Each value is optional; the ones given are joined
+   *  with " · ". food: restaurants; dp: hotels with a day pass; bikes: rental companies. */
+  counts: (o: { food?: S; dp?: S; bikes?: S }) => [
+    o.food && `${o.food} ${pl(o.food, "restauracja", "restauracje", "restauracji")}`,
+    o.dp && `${o.dp} ${pl(o.dp, "karnet dzienny", "karnety dzienne", "karnetów dziennych")}`,
+    o.bikes && `${o.bikes} ${pl(o.bikes, "wypożyczalnia motocykli", "wypożyczalnie motocykli", "wypożyczalni motocykli")}`,
+  ].filter(Boolean).join(" · "),
+  /** "More for your trip" block. n: town name in the nominative, as the site shows it; p: a price. */
+  explore: {
+    h: "Przyda się w podróży",
+    weatherIn: (n: S) => `Pogoda ${n} miesiąc po miesiącu`,
+    dpIn: (n: S) => `${n}: karnety dzienne w hotelach`,
+    dpFrom: (p: S) => `od ${p} za osobę dorosłą`,
+  },
   monthsH: "Planuj według miesięcy",
   monthsLead: "Każdy miesiąc: mapa wyspy, najcieplejsze miejsca, morze i czego się spodziewać.",
   photosH: "Zdjęcia",
@@ -62,5 +86,7 @@ export const portalPl = {
     "town-ayia-napa": "Łodzie rybackie w porcie w Ayia Napie",
     "town-omodos": "Kościół i kamienne domy we wsi Omodos",
     "cape-greco-caves": "Morskie jaskinie na przylądku Greko",
+    "daypass-coral-bay-pool": "Hotelowy basen z palmami nad morzem w Coral Bay koło Pafos",
+    "bikes-akamas-track": "Polna droga przez półwysep Akamas, w tle morze",
   } as Record<string, S>,
 } satisfies PortalDict;

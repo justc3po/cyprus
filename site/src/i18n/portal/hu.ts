@@ -9,21 +9,26 @@ import type { PortalDict } from "./en";
 type S = string;
 
 export const portalHu = {
-  seoTitle: "Ciprusi útikalauz: időjárás, autóbérlés, éttermek",
-  desc: (n: S) => `Ciprus hónapról hónapra: aktuális és havi időjárás ${n} városban és faluban, vízhőmérséklet, autóbérlési árak és éttermek.`,
+  seoTitle: "Ciprus: időjárás, autóbérlés, éttermek, szállodai napijegyek",
+  desc: (n: S) => `Ciprus hónapról hónapra: időjárás ${n} városban és faluban, vízhőmérséklet, autóbérlési árak, éttermek, szállodai napijegyek és quadbérlés.`,
   heroKicker: "Szigetkalauz",
-  heroSub: "Időjárás minden városban és faluban, autóbérlés valós árakon, és hogy hol érdemes enni.",
+  heroSub: "Időjárás minden városban és faluban, autóbérlés valós árakon, hogy hol érdemes enni, és szállodai medencék, amelyeket egy napra is igénybe vehet.",
   heroCta: "Időjárás most",
   welcomeH: "Üdvözöljük Cipruson",
-  welcome: (o: { julTx: S; janTx: S; swim: S; n: S }) => [
+  /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
+  welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Ciprus a Földközi-tenger harmadik legnagyobb szigete. A parton júliusban nappal kb. ${o.julTx} °C, januárban kb. ${o.janTx} °C van, a tenger pedig ${o.swim} elég meleg a fürdéshez.`,
-    `Ez az oldal egy helyen gyűjti össze a gyakorlati tudnivalókat: az itt szereplő ${o.n} város és falu mindegyikének időjárását, most és hónapról hónapra; az autóbérlési árakat egy élő keresésből; valamint éttermi oldalakat, amelyek több forrásból készültek, a források felsorolásával.`,
+    `Ez az oldal egy helyen gyűjti össze a gyakorlati tudnivalókat: az itt szereplő ${o.n} város és falu mindegyikének időjárását, most és hónapról hónapra; az autóbérlési árakat egy élő keresésből; ${o.food} étterem több forrásból készült leírását, a források felsorolásával; ${o.dp} szálloda napijegyét, amely egy napra szól a medencékhez, a telefonon kapott árakkal; valamint ${o.bikes} céget, ahol robogót, motort vagy quadot lehet bérelni, a közlekedési szabályokkal együtt.`,
   ],
   planH: "Tervezze meg az útját",
   entries: {
     weather: { t: "Időjárás havonta", d: (n: S) => `Aktuális és havi időjárás ${n} helyen, vízhőmérséklettel, csapadékkal és UV-indexszel.` },
     rent: { t: "Autóbérlés", d: (from: S) => `Bérautók napi ${from}-tól a városokban és mindkét repülőtéren.` },
     food: { d: (n: S) => `${n} étterem: történetük, mit érdemes rendelni, szezonjuk és fotók.` },
+    /** n: rental companies */
+    bikes: { d: (n: S) => `${n} cég, amely robogót, motort, quadot vagy buggyt ad bérbe: árak, kauciók és a kért jogosítvány.` },
+    /** n: hotels; from: the lowest adult price ("25 €"), so it takes "-tól" */
+    daypass: { d: (n: S, from: S) => `${n} szálloda, ahol egy napot tölthet a medencénél vagy a strandon, felnőttenként ${from}-tól.` },
     best: "Mikor érdemes utazni",
     sea: "Vízhőmérséklet",
   },
@@ -44,6 +49,21 @@ export const portalHu = {
   seeMonth: (m: S) => `${m}i időjárás`,
   townsH: "Városok és falvak",
   townsLead: "Jellemző délutáni hőmérséklet júliusban és januárban.",
+  /** Line under a town tile and on the "More for your trip" links. Each value is optional; the ones given are joined
+   *  with " · ". food: restaurants; dp: hotels with a day pass; bikes: rental companies. */
+  // A noun after a number stays singular in Hungarian («1 étterem», «12 étterem»).
+  counts: (o: { food?: S; dp?: S; bikes?: S }) => [
+    o.food && `${o.food} étterem`,
+    o.dp && `${o.dp} napijegy`,
+    o.bikes && `${o.bikes} motorkölcsönző`,
+  ].filter(Boolean).join(" · "),
+  /** "More for your trip" block. n: town name in the nominative, as the site shows it; p: a price. */
+  explore: {
+    h: "Hasznos az utazáshoz",
+    weatherIn: (n: S) => `${n} időjárása havonta`,
+    dpIn: (n: S) => `Szállodai napijegyek: ${n}`,
+    dpFrom: (p: S) => `felnőttenként ${p}-tól`,
+  },
   monthsH: "Hónapról hónapra",
   monthsLead: "Minden hónaphoz: a sziget térképe, a legmelegebb helyek, a tenger és hogy mire lehet számítani.",
   photosH: "Fotók",
@@ -63,5 +83,7 @@ export const portalHu = {
     "town-ayia-napa": "Halászhajók Ayia Napa kikötőjében",
     "town-omodos": "Templom és kőházak Omodos faluban",
     "cape-greco-caves": "Cape Greko tengeri barlangjai",
+    "daypass-coral-bay-pool": "Szállodai medence pálmafákkal a tengerparton: Coral Bay, Paphos közelében",
+    "bikes-akamas-track": "Földút az Akamas-félszigeten, háttérben a tenger",
   } as Record<string, S>,
 } satisfies PortalDict;

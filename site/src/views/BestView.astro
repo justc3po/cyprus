@@ -1,5 +1,6 @@
 ---
 // Guide: best time to visit Cyprus (TZ-13 content landing for "best time to visit cyprus").
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import Faq from "../components/Faq.astro";
@@ -75,6 +76,7 @@ const yes = "✓";
   </section>
 
   <Faq title={bp.faqTitle} items={faq} />
+  <Explore lang={lang} here="weather" />
 </Base>
 <style>
   td.ok { text-align: center; color: var(--accent); font-weight: 600 }

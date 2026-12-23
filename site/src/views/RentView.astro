@@ -5,6 +5,7 @@
 // alternating cream and sand bands (wave edges, caps eyebrow, big caps title), bar charts for prices, an accordion FAQ
 // and a closing band with links to every rental page (the site header and footer come from Base).
 // Numbers come from the Localrent search snapshot, texts from the rental dictionary.
+import Explore from "../components/Explore.astro";
 import "../styles/rent.css";
 import Base from "../layouts/Base.astro";
 import RentWidget from "../components/rent/RentWidget.astro";
@@ -401,4 +402,5 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
       </div>
     </div>
   </section>
+  <Explore lang={lang} here="rent" place={p.place ?? p.city} />
 </Base>

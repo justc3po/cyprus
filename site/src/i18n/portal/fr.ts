@@ -4,23 +4,30 @@
 import type { PortalDict } from "./en";
 
 type S = string;
+/** French singular for 0 and 1 («1 hôtel», «2 hôtels»). */
+const sg = (s: S) => Number(s.replace(/\D/g, "")) < 2;
 
 export const portalFr = {
-  seoTitle: "Guide de Chypre : météo, location de voiture, restaurants",
-  desc: (n: S) => `Chypre mois par mois : météo actuelle et par mois dans ${n} villes et villages, température de la mer, prix de location de voiture et restaurants.`,
+  seoTitle: "Chypre : météo, location de voiture, restaurants, day pass",
+  desc: (n: S) => `Chypre mois par mois : météo de ${n} villes et villages, température de la mer, prix de location de voiture, restaurants, day pass d'hôtel et quads à louer.`,
   heroKicker: "Guide de l'île",
-  heroSub: "La météo de chaque ville et de chaque village, la location de voiture aux prix réels, et où manger.",
+  heroSub: "La météo de chaque ville et de chaque village, la location de voiture aux prix réels, où manger, et les piscines d'hôtel ouvertes pour la journée.",
   heroCta: "Météo actuelle",
   welcomeH: "Bienvenue à Chypre",
-  welcome: (o: { julTx: S; janTx: S; swim: S; n: S }) => [
+  /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
+  welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Chypre est la troisième plus grande île de la Méditerranée. Sur la côte, une journée de juillet atteint environ ${o.julTx} °C et une journée de janvier environ ${o.janTx} °C, et la mer est assez chaude pour se baigner ${o.swim}.`,
-    `Ce site réunit l'essentiel au même endroit : la météo des ${o.n} villes et villages, en ce moment et mois par mois ; les prix de location de voiture tirés d'une recherche en temps réel ; et des pages de restaurants rédigées à partir de plusieurs sources, avec la liste des sources.`,
+    `Ce site réunit l'essentiel au même endroit : la météo des ${o.n} villes et villages, en ce moment et mois par mois ; les prix de location de voiture tirés d'une recherche en temps réel ; ${o.food} ${sg(o.food) ? "page de restaurant rédigée" : "pages de restaurants rédigées"} à partir de plusieurs sources, avec la liste des sources ; ${o.dp} ${sg(o.dp) ? "hôtel qui vend un day pass pour ses piscines" : "hôtels qui vendent un day pass pour leurs piscines"}, avec les prix donnés par téléphone ; et ${o.bikes} ${sg(o.bikes) ? "loueur" : "loueurs"} de scooters, de motos et de quads, avec le code de la route.`,
   ],
   planH: "Préparez votre voyage",
   entries: {
     weather: { t: "Météo par mois", d: (n: S) => `En ce moment et mois par mois pour ${n} localités, avec la température de la mer, la pluie et l'indice UV.` },
     rent: { t: "Location de voiture", d: (from: S) => `Voitures dès ${from} par jour, en ville et dans les deux aéroports.` },
     food: { d: (n: S) => `${n} restaurants : leur histoire, quoi commander, la saison et des photos.` },
+    /** n: rental companies */
+    bikes: { d: (n: S) => `${n} ${sg(n) ? "loueur" : "loueurs"} de scooters, motos, quads et buggys : prix, cautions et permis demandé.` },
+    /** n: hotels; from: the lowest adult price */
+    daypass: { d: (n: S, from: S) => `${n} ${sg(n) ? "hôtel" : "hôtels"} où passer une journée à la piscine ou à la plage, dès ${from} par adulte.` },
     best: "Quand partir",
     sea: "Température de la mer",
   },
@@ -40,6 +47,20 @@ export const portalFr = {
   seeMonth: (m: S) => `Météo en ${m.toLowerCase()}`,
   townsH: "Villes et villages",
   townsLead: "Température habituelle l'après-midi, en juillet et en janvier.",
+  /** Line under a town tile and on the "More for your trip" links. Each value is optional; the ones given are joined
+   *  with " · ". food: restaurants; dp: hotels with a day pass; bikes: rental companies. */
+  counts: (o: { food?: S; dp?: S; bikes?: S }) => [
+    o.food && `${o.food} ${sg(o.food) ? "restaurant" : "restaurants"}`,
+    o.dp && `${o.dp} day pass`,
+    o.bikes && `${o.bikes} ${sg(o.bikes) ? "loueur de motos" : "loueurs de motos"}`,
+  ].filter(Boolean).join(" · "),
+  /** "More for your trip" block. n: town name in the nominative, as the site shows it; p: a price. */
+  explore: {
+    h: "Utile pour votre voyage",
+    weatherIn: (n: S) => `Météo à ${n} mois par mois`,
+    dpIn: (n: S) => `Day pass d'hôtel à ${n}`,
+    dpFrom: (p: S) => `dès ${p} par adulte`,
+  },
   monthsH: "Choisir son mois",
   monthsLead: "Pour chaque mois : la carte de l'île, les endroits les plus chauds, la mer et à quoi s'attendre.",
   photosH: "Photos",
@@ -59,5 +80,7 @@ export const portalFr = {
     "town-ayia-napa": "Bateaux de pêche dans le port d'Ayia Napa",
     "town-omodos": "Une église et des maisons en pierre dans le village d'Omodos",
     "cape-greco-caves": "Grottes marines au cap Greco",
+    "daypass-coral-bay-pool": "Une piscine d'hôtel bordée de palmiers au bord de la mer, à Coral Bay près de Paphos",
+    "bikes-akamas-track": "Une piste en terre à travers la péninsule d'Akamas, avec la mer au loin",
   } as Record<string, S>,
 } satisfies PortalDict;

@@ -3,6 +3,7 @@
 // and one page per company. Same layout and rules as the restaurant pages (FoodView): our own text from the facts in
 // src/data/bikes/ and their sources, photos on Instagram only after a click, no ratings. Schema: AutoRental without
 // ratings or reviews, FAQ = visible text.
+import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -199,6 +200,7 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
       <li><a href={urlBikes(lang)}>{ix.h1}</a></li>
     </ul>
   </nav>}
+  <Explore lang={lang} here="bikes" place={town?.weather} skip={town ? ["weather", ...(town.rent ? ["rent" as const] : []), ...(foodTown ? ["food" as const] : [])] : []} />
 </Base>
 <style>
   .bk { align-items: start }
