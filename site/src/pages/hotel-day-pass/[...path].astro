@@ -1,0 +1,9 @@
+---
+import DaypassView from "../../views/DaypassView.astro";
+import { DP_PAGES, type DaypassPage } from "../../lib/daypass";
+export function getStaticPaths() {
+  return DP_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: DaypassPage };
+---
+<DaypassView lang="en" page={page} />

@@ -129,7 +129,12 @@ export async function rentCard(p: import("./rental").RentPage, lang: Lang) {
 export async function foodCard(p: import("./food").FoodPage, lang: Lang) {
   const { F, RESTAURANTS, inTown, rt, tt } = await import("./food");
   const { BY_SLUG } = await import("./climate");
-  const f = F[lang], r = p.kind === "r" ? p.r : null, town = p.kind === "index" ? null : p.town;
+  const f = F[lang], r = p.kind === "r" ? p.r : null, town = p.kind === "town" || p.kind === "r" ? p.town : null;
+  if (p.kind === "stats") {
+    const { FS, SOUTH, num } = await import("./foodStats");
+    const x = FS[lang]!;
+    return render(frame(lang, `${T[lang].country} · ${f.nav}`, x.h1, "OpenStreetMap", h("div", { gap: 28 }, stat(num(SOUTH.places, lang), x.tiles.places, BAND), stat(num(SOUTH.restaurant, lang), x.tiles.restaurant, SEA))));
+  }
   const dot = town?.weather ? BY_SLUG.get(town.weather) : undefined;
   const where = town ? (dot && town.weather === town.slug ? nm(dot, lang) : town.name) : T[lang].country;
   const bottom = r
@@ -137,6 +142,19 @@ export async function foodCard(p: import("./food").FoodPage, lang: Lang) {
     : h("div", { gap: 28 }, stat(String(town ? inTown(town.slug).length : RESTAURANTS.length), f.nav, BAND));
   const title = r ? r.name : town ? tt(town, lang).h1 : f.index.h1;
   return render(frame(lang, `${where} · ${f.nav}`, title, r ? rt(r, lang).kicker : f.index.listH, bottom, dot));
+}
+
+/** Hotel day pass pages: hotel name (or the section title) and the adult price. */
+export async function daypassCard(p: import("./daypass").DaypassPage, lang: Lang) {
+  const { DP, HOTELS, ht, townName, eur } = await import("./daypass");
+  const { BY_SLUG } = await import("./climate");
+  const d = DP[lang], ho = p.kind === "h" ? p.h : null;
+  const dot = ho ? BY_SLUG.get(ho.town) : undefined;
+  const where = ho ? townName(ho.town, lang) : T[lang].country;
+  const bottom = ho
+    ? h("div", { gap: 28 }, stat(ho.price.adult != null ? eur(ho.price.adult, lang) : "—", d.ui.price, BAND))
+    : h("div", { gap: 28 }, stat(String(HOTELS.length), d.index.cols.hotel, BAND));
+  return render(frame(lang, `${where} · ${d.nav}`, ho ? ho.name : d.index.h1, ho ? ht(ho, lang).kicker : d.index.tableH, bottom, dot));
 }
 
 /** Bike and quad rental pages: name (or the town / rules title), what the company rents and since when. */

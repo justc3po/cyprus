@@ -25,6 +25,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "daypass": "Hotel day passes: 28 hotels in Paphos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras and Nicosia with the prices they gave by phone in December 2026, and a page for each hotel.",
+      "food-stats": "Restaurants in Cyprus in numbers: places to eat and drink on OpenStreetMap by town, cuisine and chain, with a CSV; each restaurant town page shows its own numbers.",
       "bikes": "Scooter, motorbike, quad and buggy rental: 21 companies in Ayia Napa, Protaras, Paphos, Limassol and Latchi, and a page on what the law asks of riders.",
       "food-nicosia-troodos": "Restaurants in Nicosia and in the Troodos villages, 10 in each; Limassol now has 30.",
       "food-four-towns": "Restaurants in Ayia Napa, Paphos, Limassol and Latchi: what to order, winter hours and photos from the restaurants' Instagram on request.",
@@ -46,6 +48,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "daypass": "Дневные пропуска в отели: 28 отелей в Пафосе, Лимасоле, Писсури, Ларнаке, Айя-Напе, Протарасе и Никосии с ценами, которые они назвали по телефону в декабре 2026 года, и страница для каждого отеля.",
+      "food-stats": "Рестораны Кипра в цифрах: заведения на OpenStreetMap по городам, кухням и сетям, с таблицей в CSV; на странице ресторанов каждого города — его собственные цифры.",
       "bikes": "Прокат скутеров, мотоциклов, квадроциклов и багги: 21 компания в Айя-Напе, Протарасе, Пафосе, Лимасоле и Латчи и страница о том, что закон требует от водителей.",
       "food-nicosia-troodos": "Рестораны Никосии и деревень Троодоса, по 10 в каждом; в Лимасоле теперь 30.",
       "food-four-towns": "Рестораны Айя-Напы, Пафоса, Лимасола и Латчи: что заказать, часы работы зимой и фото из инстаграма ресторанов по кнопке.",
@@ -67,6 +71,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "daypass": "Ημερήσια πάσα ξενοδοχείων: 28 ξενοδοχεία σε Πάφο, Λεμεσό, Πισσούρι, Λάρνακα, Αγία Νάπα, Πρωταρά και Λευκωσία, με τις τιμές που έδωσαν τηλεφωνικά τον Δεκέμβριο του 2026, και μια σελίδα για κάθε ξενοδοχείο.",
+      "food-stats": "Τα εστιατόρια της Κύπρου σε αριθμούς: χώροι εστίασης στο OpenStreetMap ανά πόλη, κουζίνα και αλυσίδα, με αρχείο CSV· κάθε σελίδα πόλης με εστιατόρια δείχνει τους δικούς της αριθμούς.",
       "bikes": "Ενοικίαση σκούτερ, μηχανής, γουρούνας και buggy: 21 εταιρείες σε Αγία Νάπα, Πρωταρά, Πάφο, Λεμεσό και Λατσί, και μια σελίδα για το τι ζητά ο νόμος από τους οδηγούς.",
       "food-nicosia-troodos": "Εστιατόρια στη Λευκωσία και στα χωριά του Τροόδους, 10 σε καθένα· η Λεμεσός έχει πλέον 30.",
       "food-four-towns": "Εστιατόρια σε Αγία Νάπα, Πάφο, Λεμεσό και Λατσί: τι να παραγγείλετε, ωράριο τον χειμώνα και, αν θέλετε, φωτογραφίες από το Instagram των εστιατορίων.",
@@ -88,6 +94,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "daypass": "כרטיסים יומיים למלונות: 28 מלונות בפאפוס, בלימסול, בפיסורי, בלרנקה, באיה נאפה, בפרוטרס ובניקוסיה, עם המחירים שמסרו בטלפון בדצמבר 2026, ועמוד לכל מלון.",
+      "food-stats": "מסעדות בקפריסין במספרים: מקומות אוכל ושתייה ב־OpenStreetMap לפי עיר, מטבח ורשת, עם קובץ CSV; כל עמוד עיר של המסעדות מציג את המספרים שלה.",
       "bikes": "השכרת קטנועים, אופנועים, טרקטורונים ובאגי: 21 חברות באיה נאפה, בפרוטרס, בפאפוס, בלימסול ובלאצ'י, ועמוד על מה שהחוק דורש מהרוכבים.",
       "food-nicosia-troodos": "מסעדות בניקוסיה ובכפרי הרי טרודוס, 10 בכל אחד מהם; בלימסול יש עכשיו 30.",
       "food-four-towns": "מסעדות באיה נאפה, בפאפוס, בלימסול ובלאצ'י: מה להזמין, שעות פתיחה בחורף ותמונות מהאינסטגרם של המסעדות בלחיצת כפתור.",
@@ -109,6 +117,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "daypass": "Karnety dzienne w hotelach: 28 hoteli w Pafos, Limassolu, Pissouri, Larnace, Ayia Napie, Protaras i Nikozji z cenami podanymi telefonicznie w grudniu 2026 oraz osobna strona dla każdego hotelu.",
+      "food-stats": "Restauracje na Cyprze w liczbach: lokale w OpenStreetMap według miast, kuchni i sieci, z plikiem CSV; każda strona miasta z restauracjami pokazuje własne liczby.",
       "bikes": "Wynajem skuterów, motocykli, quadów i buggy: 21 firm w Ayia Napie, Protaras, Pafos, Limassolu i Latchi oraz strona o tym, czego prawo wymaga od kierowców.",
       "food-nicosia-troodos": "Restauracje w Nikozji i w wioskach w górach Troodos, po 10 w każdym miejscu; w Limassolu jest ich teraz 30.",
       "food-four-towns": "Restauracje w Ayia Napie, Pafos, Limassolu i Latchi: co zamówić, godziny otwarcia zimą i zdjęcia z Instagrama restauracji po kliknięciu przycisku.",
@@ -130,6 +140,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "daypass": "Day Passes für Hotels: 28 Hotels in Paphos, Limassol, Pissouri, Larnaka, Ayia Napa, Protaras und Nikosia mit den Preisen, die sie im Dezember 2026 am Telefon genannt haben, und eine Seite für jedes Hotel.",
+      "food-stats": "Restaurants auf Zypern in Zahlen: Lokale auf OpenStreetMap nach Ort, Küche und Kette, mit CSV-Datei; jede Restaurant-Ortsseite zeigt ihre eigenen Zahlen.",
       "bikes": "Roller-, Motorrad-, Quad- und Buggyverleih: 21 Firmen in Ayia Napa, Protaras, Paphos, Limassol und Latchi und eine Seite dazu, was das Gesetz von Fahrern verlangt.",
       "food-nicosia-troodos": "Restaurants in Nikosia und in den Dörfern des Troodos-Gebirges, jeweils 10; in Limassol sind es jetzt 30.",
       "food-four-towns": "Restaurants in Ayia Napa, Paphos, Limassol und Latchi: was man bestellen sollte, Öffnungszeiten im Winter und auf Wunsch Fotos aus dem Instagram der Restaurants.",
@@ -151,6 +163,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "daypass": "Dagspass på hotell: 28 hotell i Pafos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras och Nicosia med de priser de uppgav per telefon i december 2026, och en sida för varje hotell.",
+      "food-stats": "Restauranger på Cypern i siffror: ställen att äta och dricka i OpenStreetMap per ort, kök och kedja, med en CSV-fil; varje restaurangorts sida visar sina egna siffror.",
       "bikes": "Uthyrning av scooter, motorcykel, fyrhjuling och buggy: 21 företag i Ayia Napa, Protaras, Pafos, Limassol och Latchi, och en sida om vad lagen kräver av förarna.",
       "food-nicosia-troodos": "Restauranger i Nicosia och i byarna i Troodosbergen, 10 på varje ställe; Limassol har nu 30.",
       "food-four-towns": "Restauranger i Ayia Napa, Pafos, Limassol och Latchi: vad man ska beställa, öppettider på vintern och, om man vill, bilder från restaurangernas Instagram.",
@@ -172,6 +186,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "daypass": "Day pass la hoteluri: 28 de hoteluri din Paphos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras și Nicosia, cu prețurile spuse la telefon în decembrie 2026, și câte o pagină pentru fiecare hotel.",
+      "food-stats": "Restaurantele din Cipru în cifre: localurile de pe OpenStreetMap pe orașe, bucătării și lanțuri, cu un fișier CSV; pagina fiecărui oraș din secțiunea de restaurante își arată propriile cifre.",
       "bikes": "Închirieri de scutere, motociclete, ATV-uri și buggy: 21 de firme în Ayia Napa, Protaras, Paphos, Limassol și Latchi și o pagină despre ce cere legea celor care le conduc.",
       "food-nicosia-troodos": "Restaurante în Nicosia și în satele din munții Troodos, câte 10 în fiecare; în Limassol sunt acum 30.",
       "food-four-towns": "Restaurante în Ayia Napa, Paphos, Limassol și Latchi: ce să comanzi, programul de iarnă și, dacă vrei, fotografii de pe Instagramul restaurantelor.",
@@ -193,6 +209,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "daypass": "Day pass dans les hôtels : 28 hôtels à Paphos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras et Nicosie, avec les prix donnés par téléphone en décembre 2026, et une page pour chaque hôtel.",
+      "food-stats": "Les restaurants de Chypre en chiffres : lieux où manger et boire sur OpenStreetMap par ville, cuisine et chaîne, avec un CSV ; chaque page de ville des restaurants affiche ses propres chiffres.",
       "bikes": "Location de scooters, motos, quads et buggys : 21 sociétés à Ayia Napa, Protaras, Paphos, Limassol et Latchi, et une page sur ce que la loi exige des conducteurs.",
       "food-nicosia-troodos": "Restaurants à Nicosie et dans les villages du Troodos, 10 dans chacun ; Limassol en compte désormais 30.",
       "food-four-towns": "Restaurants à Ayia Napa, Paphos, Limassol et Latchi : quoi commander, horaires d'hiver et, sur demande, photos de l'Instagram des restaurants.",
@@ -214,6 +232,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "daypass": "Szállodai napijegyek: 28 szálloda Páfoszban, Limassolban, Pissouriban, Larnacában, Ayia Napán, Protarasban és Nicosiában, a 2026 decemberében telefonon közölt árakkal; minden szálloda külön oldalt kapott.",
+      "food-stats": "Ciprus éttermei számokban: vendéglátóhelyek az OpenStreetMapen városonként, konyha és lánc szerint, CSV-fájllal; minden éttermi városoldal a saját számait is mutatja.",
       "bikes": "Robogó-, motor-, quad- és buggybérlés: 21 cég Ayia Napán, Protarasban, Páfoszban, Limassolban és Latchiban, valamint egy oldal arról, mit vár el a törvény a vezetőktől.",
       "food-nicosia-troodos": "Éttermek Nicosiában és a Troodosz-hegység falvaiban, mindkét helyen 10; Limassolban már 30.",
       "food-four-towns": "Éttermek Ayia Napán, Páfoszban, Limassolban és Latchiban: mit érdemes rendelni, téli nyitvatartás és gombnyomásra fotók az éttermek Instagramjáról.",

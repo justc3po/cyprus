@@ -1,0 +1,73 @@
+// Hotel day passes, Romanian. Same keys and signatures as en.ts.
+// The term is „day pass” (articulated „day pass-ul”, plural „day pass-uri”), as Romanian travel sites write it.
+// Romanian uses the English spellings for Cypriot towns. Hotel names, Instagram handles and street names stay in
+// Latin script.
+import type { DaypassDict, IndexV, QA, S } from "./en";
+
+export const daypassRo = {
+  nav: "Day pass la hoteluri",
+  index: {
+    h1: "Day pass la hotelurile din Cipru",
+    seoTitle: "Day pass la hotelurile din Cipru: prețuri pe orașe",
+    desc: (v: IndexV) => `Day pass la hotelurile din Cipru, cu prețuri date chiar de hoteluri (${v.month}): piscine, plajă, all inclusive, spa și hoteluri doar pentru adulți.`,
+    lead: (v: IndexV) => `Un day pass îți permite să folosești o zi întreagă piscinele, plaja și șezlongurile unui hotel fără să rămâi peste noapte. Mai jos găsești hoteluri din Limassol, Paphos, Ayia Napa, Protaras, Larnaca, Pissouri și Nicosia, cu prețurile pe care ni le-au spus la telefon în ${v.month}.`,
+    tableH: "Toate hotelurile și prețurile",
+    tableNote: (v: IndexV) => `Prețul de persoană pentru o zi, în euro, așa cum l-a spus hotelul la telefon în ${v.month}. Întreabă la hotel ce vârste sunt considerate copii. O liniuță în coloana „Copii” înseamnă că nu s-a dat un preț pentru copii, adesea pentru că hotelul e doar pentru adulți.`,
+    cols: { hotel: "Hotel", town: "Oraș", stars: "Stele", adult: "Adulți", child: "Copii", ai: "All inclusive", spa: "Spa", adultsOnly: "Doar adulți" },
+    yes: "Da",
+    no: "—",
+    onRequest: "La cerere",
+    townsH: "Pe orașe",
+    howH: "Cum sunt făcute aceste pagini",
+    how: [
+      "Prețurile ni le-a spus fiecare hotel la telefon în decembrie 2026. Hotelurile le schimbă în funcție de sezon, așa că sună sau scrie un e-mail hotelului înainte să mergi; cele mai multe cer rezervare cu o zi înainte, iar unele vând doar câteva day pass-uri pe zi.",
+      "Informațiile despre ce include un day pass, despre program și reguli provin de pe paginile hotelurilor, de la vânzătorii de day pass-uri, din recenzii și din ghiduri locale. Toate sursele sunt listate în josul paginii fiecărui hotel. Nu am folosit aceste day pass-uri în numele portalului și nu dăm note hotelurilor.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+    ],
+    faqH: "Day pass: întrebări",
+    faq: (v: IndexV): QA[] => [
+      { q: "Ce este un day pass la hotel?", a: "Un bilet pentru o zi la un hotel în care nu ești cazat: ai acces la piscine și de obicei la un șezlong și un prosop, uneori și la plajă, prânz, băuturi sau spa. Ajungi dimineața și pleci seara, fără cameră." },
+      { q: "Cât costă un day pass în Cipru?", a: `Pe această listă, de la ${v.cheapest} la ${v.dearest} de adult; prețul obișnuit e ${v.median}. Prețurile le-au comunicat hotelurile la telefon în ${v.month}.` },
+      { q: "Ce hoteluri vând day pass all inclusive?", a: `${v.allInclusive}. În acest caz, mâncarea și băuturile sunt incluse în preț.` },
+      { q: "Ce day pass-uri sunt doar pentru adulți?", a: `${v.adultsOnly}. Aceste hoteluri nu vând day pass-uri copiilor.` },
+    ],
+  },
+  ui: {
+    factsH: "Pe scurt",
+    stars: "Categorie",
+    starsN: (n: S) => `Hotel de ${n} stele`,
+    price: "Preț",
+    includes: "Include",
+    hours: "Program",
+    booking: "Rezervare",
+    season: "Când",
+    address: "Adresă",
+    map: "Deschide în Google Maps",
+    website: "Site",
+    phone: "Telefon",
+    perAdult: "de adult, pentru toată ziua",
+    adult: (p: S) => `Adulți ${p}`,
+    child: (p: S) => `copii ${p}`,
+    checked: (d: S) => `Verificat pe ${d}. Prețurile și regulile se schimbă: sună la hotel sau uită-te pe Instagramul lui înainte să mergi.`,
+    checkedNoIg: (d: S) => `Verificat pe ${d}. Prețurile și regulile se schimbă: sună la hotel înainte să mergi.`,
+    photosH: (n: S) => `${n} pe Instagram`,
+    own: "Postarea hotelului",
+    guest: "Postarea unui oaspete",
+    load: "Arată fotografiile",
+    frame: (by: S) => `Postare pe Instagram de la @${by}`,
+    faqH: (n: S) => `${n}: întrebări`,
+    sourcesH: "Surse",
+    sourcesNote: "Nu am folosit noi acest day pass. Pagina e alcătuită din sursele de mai jos, cu cuvintele noastre.",
+    kind: {
+      phone: "preț spus de hotel la telefon", own: "Instagramul sau Facebookul hotelului", site: "site-ul hotelului", review: "recenzie",
+      guide: "ghid de călătorie", listing: "fișă în catalog", news: "articol de presă", reseller: "vânzător de day pass-uri", instagram: "postarea unui oaspete pe Instagram",
+    } as Record<S, S>,
+    allInclusive: "All inclusive",
+    spa: "Spa inclus",
+    adultsOnly: "Doar adulți",
+    moreH: (n: S) => `Alte day pass-uri în ${n}`,
+    moreAll: "Toate day pass-urile la hotelurile din Cipru",
+    weatherLink: (n: S) => `Vremea în ${n} pe luni`,
+    foodLink: (n: S) => `Restaurante în ${n}`,
+  },
+} satisfies DaypassDict;

@@ -1,0 +1,6 @@
+[out:json][timeout:180];
+area["ISO3166-1"="CY"][admin_level=2]->.cy;
+(
+  nwr["amenity"~"^(restaurant|cafe|fast_food|bar|pub|ice_cream|food_court|biergarten)$"](area.cy);
+);
+out tags center;

@@ -1,0 +1,215 @@
+---
+// Hotel day passes: the section's front page (every hotel with its phone price in one table, then cards by town) and
+// one page per hotel. Same layout and rules as the restaurant and bike pages: our own text from the facts in
+// src/data/daypass/ and their sources, photos on Instagram only after a click, no ratings. Schema: Hotel (no ratings)
+// with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import { T, urlPlace, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { DP, DP_LANGS, DP_TOWNS, HOTELS, inDpTown, ht, townName, urlDp, urlHotel, dpOg, hotelMaps, eur, indexVals, priceMonth, type DaypassPage } from "../lib/daypass";
+import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: DaypassPage }
+const { lang, page } = Astro.props;
+const t = T[lang], d = DP[lang], u = d.ui, ix = d.index;
+const h = page.kind === "h" ? page.h : null;
+const x = h ? ht(h, lang) : null;
+const v = indexVals(lang);
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric" });
+const day = (iso: string) => (iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric" }).format(new Date(`${iso}-01`)) : dateFmt.format(new Date(iso)));
+const place = h ? BY_SLUG.get(h.town) : undefined;
+const town = h ? townName(h.town, lang) : "";
+
+const h1 = h ? h.name : ix.h1;
+const title = x ? x.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : ix.desc(v);
+const lead = x ? x.lead : ix.lead(v);
+const clean = (q: { q: string; a: string }) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() });
+const faq = (x ? x.faq : ix.faq(v)).map(clean);
+
+const alt = Object.fromEntries(DP_LANGS.map((l) => [l, urlDp(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlDp(lang) },
+  ...(h ? [{ name: h1, path: urlHotel(lang, h) }] : []),
+];
+const hotelLd = h && {
+  "@context": "https://schema.org", "@type": "Hotel", name: h.name, starRating: { "@type": "Rating", ratingValue: String(h.stars) },
+  address: { "@type": "PostalAddress", ...(h.street ? { streetAddress: h.street } : {}), addressLocality: townName(h.town, "en"), ...(h.postcode ? { postalCode: h.postcode } : {}), addressCountry: "CY" },
+  ...(h.site ? { url: h.site } : {}),
+  ...(h.phone ? { telephone: h.phone } : {}),
+  ...(h.ig ? { sameAs: [`https://www.instagram.com/${h.ig}/`] } : {}),
+  hasMap: hotelMaps(h),
+  ...(h.price.adult != null ? { makesOffer: { "@type": "Offer", name: `${h.name} day pass`, price: String(h.price.adult), priceCurrency: "EUR" } } : {}),
+};
+const listLd = !h && {
+  "@context": "https://schema.org", "@type": "ItemList", name: h1,
+  itemListElement: HOTELS.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlHotel(lang, q)) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(hotelLd ? [hotelLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const og = `${BASE}/og/${lang}/${dpOg(page)}.png`;
+const others = h ? inDpTown(h.town).filter((q) => q.slug !== h.slug) : [];
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const cell = (p: number | null) => (p == null ? ix.onRequest : eur(p, lang));
+const chips = (q: typeof HOTELS[number]) => [
+  q.price.adult != null ? u.adult(eur(q.price.adult, lang)) + (q.price.child != null ? `, ${u.child(eur(q.price.child, lang))}` : "") : ix.onRequest,
+  ...(q.allInclusive ? [u.allInclusive] : []), ...(q.spa ? [u.spa] : []), ...(q.adultsOnly ? [u.adultsOnly] : []),
+];
+const foodTown = h && FOOD[lang] ? FOOD_TOWN.get(h.town) : undefined;
+const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
+---
+<Base lang={lang} title={title} description={desc} path={urlDp(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  <header class="top">
+    <div>
+      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+        <ol>
+          {crumbs.map((q, i) => <li><a href={q.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{q.name}</a></li>)}
+        </ol>
+      </nav>
+      {x && <div class="eyebrow">{x.kicker}</div>}
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+      {h && <a class="mapbtn" href={hotelMaps(h)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>}
+    </div>
+  </header>
+
+  {h && x ? <>
+    <div class="grid2 dp">
+      <article class="card pad prose">
+        {x.body.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+      </article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <p class="bigprice">{h.price.adult != null ? <><b>{eur(h.price.adult, lang)}</b> <span>{u.perAdult}{h.price.child != null ? ` · ${u.child(eur(h.price.child, lang))}` : ""}</span></> : <b>{ix.onRequest}</b>}</p>
+        <p class="chips">{chips(h).slice(1).map((s) => <span class="chip">{s}</span>)}</p>
+        <dl>
+          <dt>{u.stars}</dt><dd>{u.starsN(String(h.stars))}</dd>
+          <dt>{u.price}</dt><dd>{x.price}</dd>
+          <dt>{u.includes}</dt><dd>{x.includes}</dd>
+          <dt>{u.hours}</dt><dd>{x.hours}</dd>
+          <dt>{u.booking}</dt><dd>{x.booking}</dd>
+          <dt>{u.season}</dt><dd>{x.season}</dd>
+          <dt>{u.address}</dt><dd>{h.street ? `${h.street}, ` : ""}{h.area ? `${h.area}, ` : ""}{town}{h.postcode ? ` ${h.postcode}` : ""}<br /><a href={hotelMaps(h)} target="_blank" rel="noopener">{u.map}</a></dd>
+          {h.site && <><dt>{u.website}</dt><dd><a href={h.site} target="_blank" rel="noopener">{new URL(h.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          {h.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${h.phone.replace(/\s+/g, "")}`}>{h.phone}</a></dd></>}
+          {h.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${h.ig}/`} target="_blank" rel="noopener">@{h.ig}</a></dd></>}
+        </dl>
+        <p class="meta">{(h.ig ? u.checked : u.checkedNoIg)(day(h.checked))}</p>
+      </aside>
+    </div>
+
+    {h.posts.length > 0 && <section class="card pad photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(h.name)}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      <ul class="iggrid" hidden>
+        {h.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}
+      </ul>
+    </section>}
+
+    {faq.length > 0 && <Faq title={u.faqH(h.name)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {h.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener">{s.name}</a> : s.name} — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+    </section>
+
+    <nav class="card pad more" aria-labelledby="more-h">
+      <h2 id="more-h">{others.length ? u.moreH(town) : u.moreAll}</h2>
+      <ul>
+        {others.map((q) => <li><a href={urlHotel(lang, q)}>{q.name}</a> <span class="meta">{chips(q)[0]}</span></li>)}
+        <li><a href={urlDp(lang)}>{u.moreAll}</a></li>
+        {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(town)}</a></li>}
+        {foodTown && <li><a href={urlFoodTown(lang, foodTown.slug)}>{u.foodLink(town)}</a></li>}
+      </ul>
+    </nav>
+  </> : <>
+    <section class="card tablecard" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote(v)}</p>
+      <div class="tscroll">
+        <table class="dptable">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr>
+            <th scope="col">{ix.cols.hotel}</th><th scope="col">{ix.cols.town}</th><th scope="col">{ix.cols.stars}</th><th scope="col">{ix.cols.adult}</th><th scope="col">{ix.cols.child}</th>
+            <th scope="col">{ix.cols.ai}</th><th scope="col">{ix.cols.spa}</th><th scope="col">{ix.cols.adultsOnly}</th>
+          </tr></thead>
+          <tbody>
+            {HOTELS.map((q) => (
+              <tr>
+                <th scope="row"><a href={urlHotel(lang, q)}>{q.name}</a></th>
+                <td>{townName(q.town, lang)}</td><td>{"★".repeat(Math.floor(q.stars))}{q.stars % 1 ? "½" : ""}</td>
+                <td><b>{cell(q.price.adult)}</b></td><td>{q.price.child != null ? eur(q.price.child, lang) : "—"}</td>
+                <td>{q.allInclusive ? ix.yes : ix.no}</td><td>{q.spa ? ix.yes : ix.no}</td><td>{q.adultsOnly ? ix.yes : ix.no}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="towns-h" class="hub">
+      <h2 id="towns-h">{ix.townsH}</h2>
+      {towns.map((s) => <>
+        <h3 class="townh">{townName(s, lang)}</h3>
+        <ul class="rlist">
+          {inDpTown(s).map((q) => (
+            <li class="card pad">
+              <div class="eyebrow">{ht(q, lang).kicker}</div>
+              <h4><a href={urlHotel(lang, q)}>{q.name}</a></h4>
+              <p>{ht(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((c) => <span class="chip">{c}</span>)}</p>
+            </li>
+          ))}
+        </ul>
+      </>)}
+    </section>
+
+    <Faq title={ix.faqH} items={faq} />
+
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+  </>}
+</Base>
+<style>
+  .dp { align-items: start }
+  .top .eyebrow { margin-top: 10px }
+  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
+  .mapbtn:hover { filter: brightness(1.08) }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 68px }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
+  .facts dt { color: var(--muted); font-size: 13px }
+  .facts dd { margin: 0; overflow-wrap: anywhere }
+  .facts .meta, .facts .chips, .bigprice { margin: 0 }
+  .bigprice b { font: 800 34px/1 var(--font-caps); color: var(--green) }
+  .bigprice span { color: var(--muted); font-size: 14px }
+  .photos { display: flex; flex-direction: column; gap: 12px }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
+  .sources { padding-inline-start: 20px }
+  .dptable td b { font-weight: 700 }
+  .dptable th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .townh { font: 800 15px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px }
+  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
+  .rlist li { display: flex; flex-direction: column; gap: 6px }
+  .rlist h4 { font: 700 21px/1.2 var(--font-display); margin: 0 }
+  .rlist h4 a { color: var(--ink); text-decoration: none } .rlist h4 a:hover { color: var(--accent) }
+  .rlist p { margin: 0; font-size: 14.5px }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static } }
+</style>

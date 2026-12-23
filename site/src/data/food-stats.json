@@ -1,0 +1,597 @@
+{
+ "osmBase": "2026-12-22T16:27:21Z",
+ "dupesMerged": 8,
+ "island": {
+  "places": 5152,
+  "restaurant": 2365,
+  "cafe": 1501,
+  "fastFood": 539,
+  "bar": 633,
+  "other": 114,
+  "withCuisine": 1068,
+  "cuisine": {
+   "local": 437,
+   "seafood": 121,
+   "italian": 166,
+   "asian": 111,
+   "indian": 42,
+   "grill": 94,
+   "burger": 62,
+   "middleEast": 134,
+   "mediterranean": 90,
+   "international": 48
+  },
+  "chain": 315,
+  "cafeChain": 151,
+  "hours": 825,
+  "website": 560,
+  "phone": 977,
+  "cuisineTagged": 1887
+ },
+ "south": {
+  "places": 4051,
+  "restaurant": 1841,
+  "cafe": 1173,
+  "fastFood": 403,
+  "bar": 536,
+  "other": 98,
+  "withCuisine": 891,
+  "cuisine": {
+   "local": 405,
+   "seafood": 101,
+   "italian": 139,
+   "asian": 100,
+   "indian": 32,
+   "grill": 81,
+   "burger": 46,
+   "middleEast": 55,
+   "mediterranean": 83,
+   "international": 31
+  },
+  "chain": 292,
+  "cafeChain": 140,
+  "hours": 712,
+  "website": 488,
+  "phone": 841,
+  "cuisineTagged": 1567
+ },
+ "north": {
+  "places": 1096,
+  "restaurant": 521,
+  "cafe": 327,
+  "fastFood": 136,
+  "bar": 96,
+  "other": 16,
+  "withCuisine": 175,
+  "cuisine": {
+   "local": 32,
+   "seafood": 19,
+   "italian": 27,
+   "asian": 11,
+   "indian": 10,
+   "grill": 13,
+   "burger": 15,
+   "middleEast": 79,
+   "mediterranean": 7,
+   "international": 17
+  },
+  "chain": 23,
+  "cafeChain": 11,
+  "hours": 110,
+  "website": 72,
+  "phone": 136,
+  "cuisineTagged": 317
+ },
+ "areas": {
+  "ayia-napa": {
+   "name": "Ayia Napa",
+   "hub": "ayia-napa",
+   "relations": [
+    17728783
+   ],
+   "places": 291,
+   "restaurant": 144,
+   "cafe": 42,
+   "fastFood": 14,
+   "bar": 79,
+   "other": 12,
+   "withCuisine": 67,
+   "cuisine": {
+    "local": 27,
+    "seafood": 10,
+    "italian": 11,
+    "asian": 8,
+    "indian": 1,
+    "grill": 7,
+    "burger": 7,
+    "middleEast": 2,
+    "mediterranean": 5,
+    "international": 2
+   },
+   "chain": 10,
+   "cafeChain": 3,
+   "hours": 45,
+   "website": 31,
+   "phone": 45,
+   "cuisineTagged": 90
+  },
+  "protaras": {
+   "name": "Paralimni–Deryneia (Protaras)",
+   "hub": null,
+   "relations": [
+    17728784
+   ],
+   "places": 317,
+   "restaurant": 147,
+   "cafe": 51,
+   "fastFood": 22,
+   "bar": 84,
+   "other": 13,
+   "withCuisine": 81,
+   "cuisine": {
+    "local": 37,
+    "seafood": 7,
+    "italian": 18,
+    "asian": 7,
+    "indian": 2,
+    "grill": 5,
+    "burger": 2,
+    "middleEast": 5,
+    "mediterranean": 4,
+    "international": 5
+   },
+   "chain": 13,
+   "cafeChain": 6,
+   "hours": 87,
+   "website": 103,
+   "phone": 106,
+   "cuisineTagged": 112
+  },
+  "larnaca": {
+   "name": "Larnaca",
+   "hub": null,
+   "relations": [
+    17728788
+   ],
+   "places": 388,
+   "restaurant": 159,
+   "cafe": 123,
+   "fastFood": 52,
+   "bar": 43,
+   "other": 11,
+   "withCuisine": 75,
+   "cuisine": {
+    "local": 17,
+    "seafood": 13,
+    "italian": 11,
+    "asian": 9,
+    "indian": 2,
+    "grill": 12,
+    "burger": 8,
+    "middleEast": 10,
+    "mediterranean": 7,
+    "international": 1
+   },
+   "chain": 39,
+   "cafeChain": 20,
+   "hours": 66,
+   "website": 36,
+   "phone": 73,
+   "cuisineTagged": 149
+  },
+  "nicosia": {
+   "name": "Nicosia",
+   "hub": "nicosia",
+   "relations": [
+    17716182
+   ],
+   "places": 502,
+   "restaurant": 203,
+   "cafe": 180,
+   "fastFood": 49,
+   "bar": 62,
+   "other": 8,
+   "withCuisine": 109,
+   "cuisine": {
+    "local": 39,
+    "seafood": 2,
+    "italian": 20,
+    "asian": 16,
+    "indian": 6,
+    "grill": 12,
+    "burger": 7,
+    "middleEast": 9,
+    "mediterranean": 9,
+    "international": 4
+   },
+   "chain": 52,
+   "cafeChain": 30,
+   "hours": 86,
+   "website": 48,
+   "phone": 88,
+   "cuisineTagged": 214
+  },
+  "strovolos": {
+   "name": "Strovolos",
+   "hub": null,
+   "relations": [
+    17732262
+   ],
+   "places": 165,
+   "restaurant": 64,
+   "cafe": 59,
+   "fastFood": 27,
+   "bar": 9,
+   "other": 6,
+   "withCuisine": 32,
+   "cuisine": {
+    "local": 9,
+    "seafood": 2,
+    "italian": 7,
+    "asian": 6,
+    "indian": 3,
+    "grill": 4,
+    "burger": 4,
+    "middleEast": 2,
+    "mediterranean": 1,
+    "international": 0
+   },
+   "chain": 28,
+   "cafeChain": 16,
+   "hours": 16,
+   "website": 23,
+   "phone": 38,
+   "cuisineTagged": 85
+  },
+  "limassol": {
+   "name": "Limassol",
+   "hub": "limassol",
+   "relations": [
+    17716603
+   ],
+   "places": 501,
+   "restaurant": 147,
+   "cafe": 205,
+   "fastFood": 82,
+   "bar": 48,
+   "other": 19,
+   "withCuisine": 77,
+   "cuisine": {
+    "local": 25,
+    "seafood": 7,
+    "italian": 14,
+    "asian": 14,
+    "indian": 4,
+    "grill": 5,
+    "burger": 3,
+    "middleEast": 3,
+    "mediterranean": 5,
+    "international": 0
+   },
+   "chain": 49,
+   "cafeChain": 18,
+   "hours": 131,
+   "website": 71,
+   "phone": 125,
+   "cuisineTagged": 215
+  },
+  "east-limassol": {
+   "name": "East Limassol (Germasogeia, Agios Tychonas)",
+   "hub": null,
+   "relations": [
+    17716602
+   ],
+   "places": 180,
+   "restaurant": 89,
+   "cafe": 36,
+   "fastFood": 20,
+   "bar": 29,
+   "other": 6,
+   "withCuisine": 43,
+   "cuisine": {
+    "local": 8,
+    "seafood": 8,
+    "italian": 9,
+    "asian": 9,
+    "indian": 2,
+    "grill": 2,
+    "burger": 1,
+    "middleEast": 1,
+    "mediterranean": 4,
+    "international": 1
+   },
+   "chain": 14,
+   "cafeChain": 5,
+   "hours": 29,
+   "website": 21,
+   "phone": 28,
+   "cuisineTagged": 72
+  },
+  "paphos": {
+   "name": "Paphos",
+   "hub": "paphos",
+   "relations": [
+    533386
+   ],
+   "places": 407,
+   "restaurant": 188,
+   "cafe": 98,
+   "fastFood": 40,
+   "bar": 77,
+   "other": 4,
+   "withCuisine": 90,
+   "cuisine": {
+    "local": 33,
+    "seafood": 14,
+    "italian": 16,
+    "asian": 17,
+    "indian": 6,
+    "grill": 5,
+    "burger": 2,
+    "middleEast": 6,
+    "mediterranean": 14,
+    "international": 8
+   },
+   "chain": 26,
+   "cafeChain": 12,
+   "hours": 107,
+   "website": 57,
+   "phone": 98,
+   "cuisineTagged": 159
+  },
+  "akamas": {
+   "name": "Akamas (Peyia, Coral Bay)",
+   "hub": null,
+   "relations": [
+    17728786
+   ],
+   "places": 130,
+   "restaurant": 75,
+   "cafe": 21,
+   "fastFood": 9,
+   "bar": 22,
+   "other": 3,
+   "withCuisine": 33,
+   "cuisine": {
+    "local": 14,
+    "seafood": 3,
+    "italian": 4,
+    "asian": 5,
+    "indian": 1,
+    "grill": 1,
+    "burger": 2,
+    "middleEast": 2,
+    "mediterranean": 3,
+    "international": 2
+   },
+   "chain": 2,
+   "cafeChain": 0,
+   "hours": 22,
+   "website": 10,
+   "phone": 35,
+   "cuisineTagged": 40
+  },
+  "latchi": {
+   "name": "Polis Chrysochous (Polis, Latchi)",
+   "hub": "latchi",
+   "relations": [
+    17728787
+   ],
+   "places": 96,
+   "restaurant": 58,
+   "cafe": 22,
+   "fastFood": 5,
+   "bar": 7,
+   "other": 4,
+   "withCuisine": 30,
+   "cuisine": {
+    "local": 21,
+    "seafood": 6,
+    "italian": 3,
+    "asian": 1,
+    "indian": 0,
+    "grill": 2,
+    "burger": 1,
+    "middleEast": 2,
+    "mediterranean": 6,
+    "international": 0
+   },
+   "chain": 2,
+   "cafeChain": 2,
+   "hours": 14,
+   "website": 8,
+   "phone": 25,
+   "cuisineTagged": 42
+  },
+  "troodos": {
+   "name": "Troodos villages",
+   "hub": "troodos",
+   "relations": [
+    19730863,
+    19730862,
+    18006224,
+    18006225,
+    18006221
+   ],
+   "places": 171,
+   "restaurant": 92,
+   "cafe": 65,
+   "fastFood": 7,
+   "bar": 7,
+   "other": 0,
+   "withCuisine": 30,
+   "cuisine": {
+    "local": 27,
+    "seafood": 2,
+    "italian": 2,
+    "asian": 0,
+    "indian": 0,
+    "grill": 1,
+    "burger": 1,
+    "middleEast": 1,
+    "mediterranean": 0,
+    "international": 1
+   },
+   "chain": 0,
+   "cafeChain": 0,
+   "hours": 15,
+   "website": 9,
+   "phone": 24,
+   "cuisineTagged": 40
+  }
+ },
+ "topCuisines": [
+  {
+   "tag": "greek",
+   "n": 273
+  },
+  {
+   "tag": "regional",
+   "n": 134
+  },
+  {
+   "tag": "mediterranean",
+   "n": 83
+  },
+  {
+   "tag": "pizza",
+   "n": 75
+  },
+  {
+   "tag": "seafood",
+   "n": 71
+  },
+  {
+   "tag": "italian",
+   "n": 67
+  },
+  {
+   "tag": "fish",
+   "n": 59
+  },
+  {
+   "tag": "grill",
+   "n": 51
+  },
+  {
+   "tag": "local",
+   "n": 45
+  },
+  {
+   "tag": "kebab",
+   "n": 38
+  },
+  {
+   "tag": "asian",
+   "n": 34
+  },
+  {
+   "tag": "indian",
+   "n": 31
+  },
+  {
+   "tag": "chinese",
+   "n": 28
+  },
+  {
+   "tag": "burger",
+   "n": 27
+  },
+  {
+   "tag": "international",
+   "n": 24
+  }
+ ],
+ "topBrands": [
+  {
+   "name": "Coffee Island",
+   "n": 34,
+   "kind": "cafe"
+  },
+  {
+   "name": "Pizza Hut",
+   "n": 27,
+   "kind": "restaurant"
+  },
+  {
+   "name": "Costa",
+   "n": 23,
+   "kind": "cafe"
+  },
+  {
+   "name": "McDonald's",
+   "n": 23,
+   "kind": "fastFood"
+  },
+  {
+   "name": "Caffè Nero",
+   "n": 22,
+   "kind": "cafe"
+  },
+  {
+   "name": "KFC",
+   "n": 22,
+   "kind": "fastFood"
+  },
+  {
+   "name": "Starbucks",
+   "n": 18,
+   "kind": "cafe"
+  },
+  {
+   "name": "Gloria Jean's",
+   "n": 10,
+   "kind": "cafe"
+  },
+  {
+   "name": "Ocean Basket",
+   "n": 10,
+   "kind": "restaurant"
+  },
+  {
+   "name": "TGI Fridays",
+   "n": 9,
+   "kind": "restaurant"
+  },
+  {
+   "name": "Burger King",
+   "n": 9,
+   "kind": "fastFood"
+  },
+  {
+   "name": "Mikel",
+   "n": 8,
+   "kind": "cafe"
+  }
+ ],
+ "guideCheck": {
+  "found": 49,
+  "listed": 83,
+  "byTown": {
+   "ayia-napa": [
+    10,
+    13
+   ],
+   "limassol": [
+    13,
+    30
+   ],
+   "troodos": [
+    8,
+    10
+   ],
+   "latchi": [
+    6,
+    10
+   ],
+   "paphos": [
+    7,
+    10
+   ],
+   "nicosia": [
+    5,
+    10
+   ]
+  }
+ }
+}

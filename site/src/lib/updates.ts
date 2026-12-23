@@ -5,6 +5,7 @@ import { urlMethod } from "./pages";
 import { R as RENT, urlRent } from "./rental";
 import { F as FOOD, urlFood } from "./food";
 import { B as BIKES, RULES, urlBikes, urlRules } from "./bikes";
+import { DP, DP_PAGES, urlDp } from "./daypass";
 import { LANGS } from "../i18n";
 import { UPDATES_TEXT, type UpdatesDict } from "../i18n/updates";
 import { UPDATES, type Update, type UpdateLink } from "../data/updates";
@@ -23,6 +24,7 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "rent": return RENT[lang] ? { href: urlRent(lang), label: RENT[lang].nav } : null;
       case "food": return FOOD[lang] ? { href: urlFood(lang), label: FOOD[lang].nav } : null;
       case "bikes": return BIKES[lang] ? { href: urlBikes(lang), label: BIKES[lang].nav } : null;
+      case "daypass": return DP[lang] && DP_PAGES.length ? { href: urlDp(lang), label: DP[lang].nav } : null;
       case "rules": return BIKES[lang] && RULES ? { href: urlRules(lang), label: BIKES[lang].rules.crumb } : null;
     }
   };

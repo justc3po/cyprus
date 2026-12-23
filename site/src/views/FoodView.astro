@@ -6,16 +6,21 @@
 import Base from "../layouts/Base.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
+import FoodStats from "../components/food/FoodStats.astro";
+import TownNumbers from "../components/food/TownNumbers.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { F, FOOD_LANGS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, type FoodPage } from "../lib/food";
+import { F, FOOD_LANGS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
+import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
 import { R as RENT, urlRent } from "../lib/rental";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: FoodPage }
 const { lang, page } = Astro.props;
 const t = T[lang], f = F[lang], u = f.ui, ix = f.index;
-const town = page.kind === "index" ? null : page.town;
+const town = page.kind === "town" || page.kind === "r" ? page.town : null;
+const stats = page.kind === "stats" ? FS[lang]! : null;
+const sv = stats ? vals(lang) : null;
 const r = page.kind === "r" ? page.r : null;
 const x = r ? rt(r, lang) : null;
 const tx = town ? tt(town, lang) : null;
@@ -24,11 +29,11 @@ const day = (iso: string) => dateFmt.format(new Date(iso));
 const place = town?.weather ? BY_SLUG.get(town.weather) : undefined;
 const list = town ? inTown(town.slug) : [];
 
-const h1 = r ? r.name : tx ? tx.h1 : ix.h1;
-const title = x ? x.seoTitle : tx ? tx.seoTitle : ix.seoTitle;
-const desc = x ? x.desc : tx ? tx.desc : ix.desc;
-const lead = x ? x.lead : tx ? tx.lead : ix.lead;
-const faq = x ? x.faq.map((q) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() })) : [];
+const h1 = r ? r.name : tx ? tx.h1 : stats ? stats.h1 : ix.h1;
+const title = x ? x.seoTitle : tx ? tx.seoTitle : stats ? stats.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : tx ? tx.desc : stats ? stats.desc(sv!) : ix.desc;
+const lead = x ? x.lead : tx ? tx.lead : stats ? stats.lead(sv!) : ix.lead;
+const faq = (x ? x.faq : stats ? stats.faq(sv!) : []).map((q) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() }));
 
 const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.path)]));
 const crumbs = [
@@ -36,6 +41,7 @@ const crumbs = [
   { name: ix.h1, path: urlFood(lang) },
   ...(town && tx ? [{ name: tx.crumb, path: urlTown(lang, town.slug) }] : []),
   ...(r ? [{ name: h1, path: urlR(lang, r) }] : []),
+  ...(stats ? [{ name: stats.crumb, path: urlFood(lang, STATS_PATH) }] : []),
 ];
 const restaurantLd = r && town && {
   "@context": "https://schema.org", "@type": "Restaurant", name: r.name, servesCuisine: r.cuisine,
@@ -46,12 +52,18 @@ const restaurantLd = r && town && {
   ...(r.ig ? { sameAs: [`https://www.instagram.com/${r.ig}/`] } : {}),
   hasMap: mapsUrl(r, town),
 };
-const listLd = !r && {
+const datasetLd = stats && {
+  "@context": "https://schema.org", "@type": "Dataset", name: stats.h1, description: desc, url: abs(Astro.site, urlFood(lang, STATS_PATH)),
+  temporalCoverage: OSM_DATE, spatialCoverage: { "@type": "Place", name: "Cyprus" }, license: "https://opendatacommons.org/licenses/odbl/1-0/",
+  creditText: "© OpenStreetMap contributors", isBasedOn: "https://www.openstreetmap.org/",
+  distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: abs(Astro.site, csvUrl) },
+};
+const listLd = !r && !stats && {
   "@context": "https://schema.org", "@type": "ItemList", name: h1,
   itemListElement: (town ? list.map((q) => ({ name: q.name, url: urlR(lang, q) })) : TOWNS.map((q) => ({ name: tt(q, lang).h1, url: urlTown(lang, q.slug) })))
     .map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, q.url) })),
 };
-const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(datasetLd ? [datasetLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
 const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
 const others = r ? list.filter((q) => q.slug !== r.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
@@ -66,12 +78,14 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         </ol>
       </nav>
       {x && <div class="eyebrow">{x.kicker}</div>}
+      {stats && <div class="eyebrow">{stats.eyebrow(sv!)}</div>}
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
+      {r && town && <a class="mapbtn" href={mapsUrl(r, town)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>}
     </div>
   </header>
 
-  {r && x && town ? <>
+  {stats ? <FoodStats lang={lang} faq={faq} /> : r && x && town ? <>
     <div class="grid2 food">
       <article class="card pad prose">
         {x.body.map((s) => <>
@@ -126,6 +140,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         ))}
       </ul>
     </section>
+    {STATS_ON && AREA_BY_HUB.has(town.slug) && <TownNumbers lang={lang} hub={town.slug} />}
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
@@ -143,6 +158,10 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         ))}
       </ul>
     </section>
+    {STATS_ON && <section class="card pad statcta" aria-labelledby="st-h">
+      <h2 id="st-h"><a href={urlFood(lang, STATS_PATH)}>{FS[lang]!.h1}</a></h2>
+      <p>{FS[lang]!.indexText}</p>
+    </section>}
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
@@ -156,6 +175,14 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       {r && <li><a href={urlTown(lang, town.slug)}>{tx.h1}</a></li>}
       {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}
       {RENT[lang] && town.rent && <li><a href={urlRent(lang, town.rent)}>{u.rentLink(nm(BY_SLUG.get(town.rent) ?? place!, lang))}</a></li>}
+      <li><a href={urlFood(lang)}>{ix.h1}</a></li>
+    </ul>
+  </nav>}
+
+  {stats && <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{stats.moreH}</h2>
+    <ul>
+      {TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}
       <li><a href={urlFood(lang)}>{ix.h1}</a></li>
     </ul>
   </nav>}
@@ -181,5 +208,9 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
   .rlist p { margin: 0; font-size: 14.5px }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
+  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
+  .mapbtn:hover { filter: brightness(1.08) }
+  .statcta { display: flex; flex-direction: column; gap: 6px } .statcta p { margin: 0 }
+  .statcta h2 a { color: var(--ink); text-decoration: none } .statcta h2 a:hover { color: var(--accent) }
   @media (max-width: 900px) { .facts { position: static } }
 </style>

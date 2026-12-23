@@ -1,0 +1,73 @@
+// Hotel day passes, French. Same keys and signatures as en.ts.
+// The term is « day pass » (invariable: « les day pass »); all inclusive is « tout compris ». A narrow no-break space
+// (U+202F) goes inside guillemets and before : ; ? !. Hotel names, Instagram handles and street names stay in Latin
+// script.
+import type { DaypassDict, IndexV, QA, S } from "./en";
+
+export const daypassFr = {
+  nav: "Day pass à l'hôtel",
+  index: {
+    h1: "Day pass dans les hôtels de Chypre",
+    seoTitle: "Day pass dans les hôtels de Chypre : prix par ville",
+    desc: (v: IndexV) => `Day pass dans les hôtels de Chypre, avec les prix donnés par les hôtels eux-mêmes (${v.month}) : piscines, plage, tout compris et spa, hôtels pour adultes.`,
+    lead: (v: IndexV) => `Un day pass permet de profiter pendant une journée des piscines, de la plage et des transats d'un hôtel sans y passer la nuit. Voici des hôtels à Limassol, Paphos, Ayia Napa, Protaras, Larnaca, Pissouri et Nicosie, avec les prix qu'ils nous ont donnés par téléphone en ${v.month}.`,
+    tableH: "Tous les hôtels et leurs prix",
+    tableNote: (v: IndexV) => `Prix par personne pour la journée, en euros, tel que l'hôtel l'a donné par téléphone en ${v.month}. Demandez à l'hôtel jusqu'à quel âge s'applique le tarif enfant. Un tiret dans la colonne « Enfants » signifie qu'aucun prix enfant n'a été donné, souvent parce que l'hôtel est réservé aux adultes.`,
+    cols: { hotel: "Hôtel", town: "Ville", stars: "Étoiles", adult: "Adultes", child: "Enfants", ai: "Tout compris", spa: "Spa", adultsOnly: "Adultes uniquement" },
+    yes: "Oui",
+    no: "—",
+    onRequest: "Sur demande",
+    townsH: "Par ville",
+    howH: "Comment ces pages sont faites",
+    how: [
+      "Les prix nous ont été donnés par chaque hôtel par téléphone en décembre 2026. Les hôtels les modifient selon la saison : appelez l'hôtel ou écrivez-lui avant d'y aller ; la plupart demandent de réserver la veille, et certains ne vendent que quelques day pass par jour.",
+      "Le contenu du day pass, les horaires et les règles proviennent des pages des hôtels eux-mêmes, de revendeurs de day pass, d'avis et de guides locaux. Toutes les sources sont listées en bas de la page de chaque hôtel. Nous n'avons pas utilisé ces day pass au nom du portail, et nous ne notons pas les hôtels.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+    ],
+    faqH: "Day pass : questions",
+    faq: (v: IndexV): QA[] => [
+      { q: "Qu'est-ce qu'un day pass d'hôtel ?", a: "Un billet pour une journée dans un hôtel où vous ne séjournez pas : vous avez accès aux piscines et en général à un transat et une serviette, parfois à la plage, au déjeuner, aux boissons ou au spa. Vous arrivez le matin et repartez le soir, sans chambre." },
+      { q: "Combien coûte un day pass à Chypre ?", a: `Sur cette liste, entre ${v.cheapest} et ${v.dearest} par adulte ; le prix typique est de ${v.median}. Les prix ont été donnés par les hôtels par téléphone en ${v.month}.` },
+      { q: "Quels hôtels proposent un day pass tout compris ?", a: `${v.allInclusive}. Les repas et les boissons sont alors compris dans le prix.` },
+      { q: "Quels day pass sont réservés aux adultes ?", a: `${v.adultsOnly}. Ces hôtels ne vendent pas de day pass aux enfants.` },
+    ],
+  },
+  ui: {
+    factsH: "En bref",
+    stars: "Catégorie",
+    starsN: (n: S) => `Hôtel ${n} étoiles`,
+    price: "Prix",
+    includes: "Compris",
+    hours: "Horaires",
+    booking: "Réservation",
+    season: "Quand",
+    address: "Adresse",
+    map: "Ouvrir dans Google Maps",
+    website: "Site web",
+    phone: "Téléphone",
+    perAdult: "par adulte, pour la journée",
+    adult: (p: S) => `Adultes ${p}`,
+    child: (p: S) => `enfants ${p}`,
+    checked: (d: S) => `Vérifié le ${d}. Les prix et les règles changent : appelez l'hôtel ou consultez son Instagram avant d'y aller.`,
+    checkedNoIg: (d: S) => `Vérifié le ${d}. Les prix et les règles changent : appelez l'hôtel avant d'y aller.`,
+    photosH: (n: S) => `${n} sur Instagram`,
+    own: "Publication de l'hôtel",
+    guest: "Publication d'un client",
+    load: "Afficher les photos",
+    frame: (by: S) => `Publication Instagram de @${by}`,
+    faqH: (n: S) => `${n} : questions`,
+    sourcesH: "Sources",
+    sourcesNote: "Nous n'avons pas utilisé ce day pass nous-mêmes. Cette page est rédigée à partir des sources ci-dessous, avec nos propres mots.",
+    kind: {
+      phone: "prix donné par l'hôtel par téléphone", own: "Instagram ou Facebook de l'hôtel", site: "site de l'hôtel", review: "avis",
+      guide: "guide de voyage", listing: "fiche d'annuaire", news: "article de presse", reseller: "revendeur de day pass", instagram: "publication Instagram d'un client",
+    } as Record<S, S>,
+    allInclusive: "Tout compris",
+    spa: "Spa compris",
+    adultsOnly: "Adultes uniquement",
+    moreH: (n: S) => `Autres day pass à ${n}`,
+    moreAll: "Tous les day pass d'hôtel à Chypre",
+    weatherLink: (n: S) => `Météo à ${n} mois par mois`,
+    foodLink: (n: S) => `Restaurants à ${n}`,
+  },
+} satisfies DaypassDict;

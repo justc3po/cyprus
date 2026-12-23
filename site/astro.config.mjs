@@ -22,7 +22,7 @@ export default defineConfig({
       filter: (page) => {
         const path = new URL(page).pathname.slice(base.length);
         if (/\/404\/?$/.test(path) || /\/privacy\/$/.test(path)) return false;
-        return /^\/([a-z]{2}\/)?$/.test(path) || /\/(weather|car-rental|restaurants|bike-and-quad-rental)\//.test(path) || /^\/([a-z]{2}\/)?updates\/$/.test(path);
+        return /^\/([a-z]{2}\/)?$/.test(path) || /\/(weather|car-rental|restaurants|bike-and-quad-rental|hotel-day-pass)\//.test(path) || /^\/([a-z]{2}\/)?updates\/$/.test(path);
       },
     }),
   ],

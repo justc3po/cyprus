@@ -1,0 +1,141 @@
+---
+// /restaurants/statistics/: the body of the statistics article (tiles, findings, town table, bar lists, chains, how
+// complete the map is, the north, method, data, FAQ). Numbers: lib/foodStats.ts; texts: i18n/foodstats/<lang>.ts.
+// Bars are one series each (one colour, value written next to the bar), so no legend; the table above holds every
+// number of the bars too.
+import Faq from "../Faq.astro";
+import type { Lang } from "../../lib/climate";
+import { fmt } from "../../lib/climate";
+import { FS, AREAS, SOUTH, FAMILIES, TOP_BRANDS, derive, pct, num, vals, areaName, csvUrl, OSM_COPYRIGHT } from "../../lib/foodStats";
+import { TOWN, urlTown } from "../../lib/food";
+
+interface Props { lang: Lang; faq: { q: string; a: string }[] }
+const { lang, faq } = Astro.props;
+const x = FS[lang]!, v = vals(lang);
+const rows = AREAS.map((a) => ({ a, d: derive(a), name: areaName(a, lang), href: a.hub && TOWN.has(a.hub) ? urlTown(lang, a.hub) : null }))
+  .sort((p, q) => q.a.places - p.a.places);
+const sd = derive(SOUTH);
+const perCafe = rows.filter((r) => r.d.perCafe != null).sort((p, q) => q.d.perCafe! - p.d.perCafe!);
+const pcMax = Math.max(...perCafe.map((r) => r.d.perCafe!));
+const fam = FAMILIES.map((f) => ({ f, v: (100 * SOUTH.cuisine[f]) / SOUTH.withCuisine }));
+const famMax = Math.max(...fam.map((r) => r.v));
+const chains = rows.filter((r) => r.d.chainPct != null).sort((p, q) => q.d.chainPct! - p.d.chainPct!);
+const chMax = Math.max(...chains.map((r) => r.d.chainPct!));
+const w = (val: number, max: number) => `width:${Math.max(1.5, (100 * val) / max).toFixed(1)}%`;
+const script = "https://github.com/justc3po/cyprus/blob/main/site/scripts/food/osm-stats.py";
+---
+<section class="card pad" aria-labelledby="tiles-h">
+  <h2 id="tiles-h" class="sr-only">{x.tiles.places}</h2>
+  <ul class="stats tiles">
+    <li class="stat"><b>{v.s.places}</b><span>{x.tiles.places}</span></li>
+    <li class="stat"><b>{v.s.restaurant}</b><span>{x.tiles.restaurant}</span></li>
+    <li class="stat"><b>{v.s.cafe}</b><span>{x.tiles.cafe}</span></li>
+    <li class="stat"><b>{v.s.bar}</b><span>{x.tiles.bar}</span></li>
+    <li class="stat"><b>{v.s.fastFood}</b><span>{x.tiles.fastFood}</span></li>
+  </ul>
+  <p class="meta">{x.tilesNote(v)}</p>
+</section>
+
+<section class="card pad prose" aria-labelledby="find-h">
+  <h2 id="find-h">{x.findingsH}</h2>
+  <ul class="finds">{x.findings(v).map((s) => <li>{s}</li>)}</ul>
+</section>
+
+<section class="card tablecard" aria-labelledby="tbl-h">
+  <h2 id="tbl-h">{x.tableH}</h2>
+  <p>{x.tableNote}</p>
+  <div class="tscroll">
+    <table class="areas">
+      <caption class="sr-only">{x.tableH}</caption>
+      <thead><tr>
+        <th scope="col">{x.cols.area}</th><th scope="col">{x.cols.places}</th><th scope="col">{x.cols.restaurant}</th><th scope="col">{x.cols.cafe}</th>
+        <th scope="col">{x.cols.bar}</th><th scope="col">{x.cols.fastFood}</th><th scope="col">{x.cols.perCafe}</th><th scope="col">{x.cols.chain}</th><th scope="col">{x.cols.local}</th>
+      </tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <th scope="row">{r.href ? <a href={r.href}>{r.name}</a> : r.name}</th>
+            <td>{num(r.a.places, lang)}</td><td>{num(r.a.restaurant, lang)}</td><td>{num(r.a.cafe, lang)}</td><td>{num(r.a.bar, lang)}</td><td>{num(r.a.fastFood, lang)}</td>
+            <td>{r.d.perCafe == null ? "—" : fmt(r.d.perCafe, lang, 1)}</td><td>{pct(r.d.chainPct, lang)}</td><td>{pct(r.d.localPct, lang)}</td>
+          </tr>
+        ))}
+        <tr class="cur">
+          <th scope="row">{x.south}</th>
+          <td>{v.s.places}</td><td>{v.s.restaurant}</td><td>{v.s.cafe}</td><td>{v.s.bar}</td><td>{v.s.fastFood}</td>
+          <td>{v.s.perCafe}</td><td>{pct(sd.chainPct, lang)}</td><td>{pct(sd.localPct, lang)}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="grid2 charts">
+  <section class="card pad" aria-labelledby="pc-h">
+    <h2 id="pc-h">{x.perCafeH}</h2>
+    <p class="meta">{x.perCafeNote}</p>
+    <ol class="hbars">
+      {perCafe.map((r) => <li title={`${r.name}: ${fmt(r.d.perCafe!, lang, 1)}`}><span class="hl">{r.name}</span><span class="ht"><span class="hf" style={w(r.d.perCafe!, pcMax)}></span></span><span class="hv">{fmt(r.d.perCafe!, lang, 1)}</span></li>)}
+    </ol>
+  </section>
+  <section class="card pad" aria-labelledby="cu-h">
+    <h2 id="cu-h">{x.cuisineH}</h2>
+    <p class="meta">{x.cuisineNote(v)}</p>
+    <ol class="hbars">
+      {fam.map((r) => <li title={`${x.family[r.f]}: ${pct(r.v, lang)}`}><span class="hl">{x.family[r.f]}</span><span class="ht"><span class="hf" style={w(r.v, famMax)}></span></span><span class="hv">{pct(r.v, lang)}</span></li>)}
+    </ol>
+  </section>
+  <section class="card pad" aria-labelledby="ch-h">
+    <h2 id="ch-h">{x.chainsH}</h2>
+    <p class="meta">{x.chainsNote}</p>
+    <ol class="hbars">
+      {chains.map((r) => <li title={`${r.name}: ${pct(r.d.chainPct, lang)}`}><span class="hl">{r.name}</span><span class="ht"><span class="hf" style={w(r.d.chainPct!, chMax)}></span></span><span class="hv">{pct(r.d.chainPct, lang)}</span></li>)}
+    </ol>
+  </section>
+  <section class="card tablecard" aria-labelledby="br-h">
+    <h2 id="br-h">{x.brandsH}</h2>
+    <div class="tscroll">
+      <table class="narrow">
+        <caption class="sr-only">{x.brandsH}</caption>
+        <thead><tr><th scope="col">{x.brandCols.brand}</th><th scope="col">{x.brandCols.places}</th><th scope="col">{x.brandCols.kind}</th></tr></thead>
+        <tbody>{TOP_BRANDS.map((b) => <tr><th scope="row">{b.name}</th><td>{num(b.n, lang)}</td><td>{x.kind[b.kind]}</td></tr>)}</tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<section class="card pad prose" aria-labelledby="map-h">
+  <h2 id="map-h">{x.mapH}</h2>
+  {x.map(v).map((p) => <p>{p}</p>)}
+  <h2>{x.northH}</h2>
+  <p>{x.northText(v)}</p>
+</section>
+
+<section class="card pad prose" aria-labelledby="m-h" id="method">
+  <h2 id="m-h">{x.methodH}</h2>
+  {x.method(v).map((p) => <p>{p}</p>)}
+  <p><a href={script} target="_blank" rel="noopener">{x.scriptLink}</a></p>
+  <h2 id="data">{x.dataH}</h2>
+  <p>{x.dataText}</p>
+  <p><a href={csvUrl} download>{x.dataLink}</a> · <a href={OSM_COPYRIGHT} target="_blank" rel="noopener">{x.licence}</a></p>
+</section>
+
+<Faq title={x.faqH} items={faq} />
+<style>
+  .tiles { list-style: none; margin: 0; padding: 0 }
+  .finds { padding-inline-start: 20px; display: flex; flex-direction: column; gap: 8px }
+  .charts { align-items: start }
+  .charts > section { display: flex; flex-direction: column; gap: 10px }
+  .charts .meta { margin: 0 }
+  .hbars { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 7px }
+  .hbars li { display: grid; grid-template-columns: minmax(0, 12.5em) 1fr 3.2em; gap: 10px; align-items: center; font-size: 14px }
+  .hl { line-height: 1.25 }
+  .ht { height: 14px; display: flex }
+  .hf { display: block; height: 100%; background: var(--green); border-radius: 0 4px 4px 0 }
+  [dir="rtl"] .hf { border-radius: 4px 0 0 4px }
+  .hbars li:hover .hf { filter: brightness(1.25) }
+  .hv { text-align: end; font-variant-numeric: tabular-nums; font-weight: 600 }
+  table.narrow { min-width: 0 }
+  .areas th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .areas { min-width: 760px }
+  @media (max-width: 560px) { .hbars li { grid-template-columns: minmax(0, 8.5em) 1fr 3em; font-size: 13px } }
+</style>

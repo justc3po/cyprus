@@ -38,6 +38,8 @@ export interface Restaurant {
   /** Instagram handle; "" when the place has no account (no Instagram row, no photos block) */
   ig: string;
   site?: string;
+  /** Google Maps place (CID, the decimal number of maps.google.com/?cid=…), found by hand; without it the map link is a search */
+  gmaps?: string;
   /** €–€€€€ as shown by the sources; leave out if no source gives prices */
   price?: "€" | "€€" | "€€€";
   postcode?: string;

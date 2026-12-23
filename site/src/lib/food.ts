@@ -6,6 +6,7 @@ import { prefix, type Lang } from "./climate";
 import { D, LANGS, type Lang as L } from "../i18n";
 import type { FoodDict, RestaurantText } from "../i18n/food/en";
 import { ALL_RESTAURANTS, ALL_TOWNS, type Restaurant, type Town, type TownText } from "../data/food";
+import { FS } from "./foodStats";
 
 const mods = import.meta.glob<Record<string, FoodDict>>("../i18n/food/[a-z][a-z].ts", { eager: true });
 export const F = {} as Record<Lang, FoodDict>;
@@ -31,9 +32,14 @@ export const inTown = (town: string) => RESTAURANTS.filter((r) => r.town === tow
 export const rt = (r: Restaurant, lang: Lang) => r.text[lang] as RestaurantText;
 export const tt = (t: Town, lang: Lang) => t.text[lang] as TownText;
 
-export type FoodPage = { kind: "index"; path: "" } | { kind: "town"; path: string; town: Town } | { kind: "r"; path: string; town: Town; r: Restaurant };
+/** The statistics page (/restaurants/statistics/) and the town blocks exist when every language has its texts. */
+export const STATS_ON = FOOD_LANGS.every((l) => FS[l]);
+export const STATS_PATH = "statistics";
+
+export type FoodPage = { kind: "index"; path: "" } | { kind: "stats"; path: typeof STATS_PATH } | { kind: "town"; path: string; town: Town } | { kind: "r"; path: string; town: Town; r: Restaurant };
 export const FOOD_PAGES: FoodPage[] = [
   { kind: "index", path: "" },
+  ...(STATS_ON ? [{ kind: "stats", path: STATS_PATH } as FoodPage] : []),
   ...TOWNS.flatMap((town): FoodPage[] => [
     { kind: "town", path: town.slug, town },
     ...inTown(town.slug).map((r): FoodPage => ({ kind: "r", path: `${town.slug}/${r.slug}`, town, r })),
@@ -43,5 +49,6 @@ export const urlFood = (lang: Lang, path = "") => `${prefix(lang)}/restaurants/$
 export const urlTown = (lang: Lang, town: string) => urlFood(lang, town);
 export const urlR = (lang: Lang, r: Restaurant) => urlFood(lang, `${r.town}/${r.slug}`);
 /** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const ogName = (p: FoodPage) => `food-${p.kind === "index" ? "cyprus" : p.kind === "town" ? p.town.slug : `${p.town.slug}-${p.r.slug}`}`;
-export const mapsUrl = (r: Restaurant, town: Town) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${r.name}, ${r.street}, ${town.name}`)}`;
+export const ogName = (p: FoodPage) => `food-${p.kind === "index" ? "cyprus" : p.kind === "stats" ? "statistics" : p.kind === "town" ? p.town.slug : `${p.town.slug}-${p.r.slug}`}`;
+/** The restaurant on Google Maps: its own place card when we know its CID, otherwise a search by name and address. */
+export const mapsUrl = (r: Restaurant, town: Town) => r.gmaps ? `https://www.google.com/maps?cid=${r.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${r.name}, ${r.street}, ${town.name}`)}`;

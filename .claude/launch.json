@@ -4,8 +4,20 @@
     {
       "name": "weather-preview",
       "runtimeExecutable": "bash",
-      "runtimeArgs": ["-c", "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm use 22 >/dev/null; cd \"/Users/mariasamortseva/SashaWork/Cyprus web-site/site\" && npx astro preview --port 4321"],
+      "runtimeArgs": [
+        "-c",
+        "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm use 22 >/dev/null; cd \"/Users/mariasamortseva/SashaWork/Cyprus web-site/site\" && npx astro preview --port 4321"
+      ],
       "port": 4321
+    },
+    {
+      "name": "site-dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm use 22 >/dev/null; cd \"/Users/mariasamortseva/SashaWork/Cyprus web-site/site\" && npx astro dev --port 4322"
+      ],
+      "port": 4322
     }
   ]
 }

@@ -5,7 +5,9 @@ import { T, KEY_PLACES, PLACES, PERIOD, nm, urlHome, urlMonth, urlPlace, urlPort
 import { LANGS } from "../i18n";
 import { urlMethod, urlSea, urlBest } from "../lib/pages";
 import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor, deepFor } from "../lib/rental";
-import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR } from "../lib/food";
+import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, STATS_ON, STATS_PATH } from "../lib/food";
+import { FS, vals, OSM_DATE } from "../lib/foodStats";
+import { DP, HOTELS, ht, townName, urlDp, urlHotel, eur, indexVals } from "../lib/daypass";
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { pt } from "../lib/portal";
 import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
@@ -48,6 +50,7 @@ export const GET: APIRoute = ({ site }) => {
     "",
     "## Restaurants",
     `- [${f.index.h1}](${a(urlFood("en"))}): ${f.index.desc}`,
+    ...(STATS_ON ? (() => { const v = vals("en"); return [`- [${FS.en!.h1}](${a(urlFood("en", STATS_PATH))}): OpenStreetMap on ${OSM_DATE}, south of the island: ${v.s.places} places (${v.s.restaurant} restaurants, ${v.s.cafe} cafés, ${v.s.bar} bars and pubs, ${v.s.fastFood} fast food); towns compared, restaurants per café (Ayia Napa ${v.a.napa.perCafe}, Limassol ${v.a.limassol.perCafe}), chains (Strovolos ${v.a.strovolos.chainPct}), Greek or Cypriot food (Troodos villages ${v.a.troodos.localPct}); the map misses places, so totals are low`]; })() : []),
     ...TOWNS.flatMap((q) => [
       `- [${tt(q, "en").h1}](${a(urlTown("en", q.slug))}): ${tt(q, "en").desc}`,
       ...inTown(q.slug).map((r) => `  - [${r.name}](${a(urlR("en", r))}): ${rt(r, "en").kicker}`),
@@ -62,10 +65,17 @@ export const GET: APIRoute = ({ site }) => {
         ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
       ]),
     ] : []),
+    ...(HOTELS.length ? [
+      "",
+      "## Hotel day passes",
+      `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
+      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : "price on request"} (by phone, ${h.price.checked}); ${ht(h, "en").kicker}`),
+    ] : []),
     "",
     "## Data",
     `- [cyprus-climate.csv](${a(`${base}/data/cyprus-climate.csv`)}): typical weather by month for every place (ODbL; values from Open-Meteo/ECMWF, CC BY 4.0)`,
     `- [cyprus-car-rental.csv](${a(`${base}/data/cyprus-car-rental.csv`)}): car rental snapshot by town and airport`,
+    ...(STATS_ON ? [`- [cyprus-restaurants-osm.csv](${a(`${base}/data/cyprus-restaurants-osm.csv`)}): places to eat and drink on OpenStreetMap by area: kinds, cuisines, chains (ODbL, © OpenStreetMap contributors)`] : []),
     "",
     "## Optional",
     ...(UPDATES_ON ? [`- [${U.en.title}](${a(urlUpdates("en"))}): what was added and when, newest first; last update ${UPDATE_DAYS[0].date}`] : []),

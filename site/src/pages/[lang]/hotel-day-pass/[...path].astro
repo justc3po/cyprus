@@ -1,0 +1,10 @@
+---
+import DaypassView from "../../../views/DaypassView.astro";
+import { DP_PAGES, DP_LANGS, type DaypassPage } from "../../../lib/daypass";
+import type { Lang } from "../../../lib/climate";
+export function getStaticPaths() {
+  return DP_LANGS.filter((l) => l !== "en").flatMap((lang) => DP_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: DaypassPage };
+---
+<DaypassView lang={Astro.params.lang as Lang} page={page} />
