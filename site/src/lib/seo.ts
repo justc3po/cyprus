@@ -29,11 +29,14 @@ export const faqLd = (items: QA[]) => ({
   mainEntity: items.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
 });
 
+/** Brand shown by Google as the site name. One per domain, so every language home points at the root. */
+export const BRAND = "locals.cy";
 export const websiteLd = (site: URL | undefined, lang: Lang) => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: T[lang].home,
-  url: abs(site, urlPortal(lang)),
+  name: BRAND,
+  alternateName: ["Locals CY", "Locals Cyprus"],
+  url: abs(site, "/"),
   inLanguage: lang,
 });
 

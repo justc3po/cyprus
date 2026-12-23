@@ -54,7 +54,7 @@ const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larn
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
 const hero = photo("hero-petra-tou-romiou");
-const site = { ...websiteLd(Astro.site, lang), name: t.home, url: new URL(urlPortal(lang), Astro.site).href };
+const site = websiteLd(Astro.site, lang);
 ---
 <Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site]} shell="home">
   <section class="hero" aria-labelledby="hero-h">
