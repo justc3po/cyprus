@@ -4,6 +4,7 @@
 // The language menu is a <details> disclosure: it works without JavaScript; the place page script keeps the month hash on its links.
 import { T, urlPortal, urlHome, ISLAND_MINI, type Lang } from "../lib/climate";
 import { LANGS, LI } from "../i18n";
+import { BRAND } from "../lib/seo";
 import { R, urlRent } from "../lib/rental";
 import { F, urlFood } from "../lib/food";
 import { B, BIKE_PAGES, urlBikes } from "../lib/bikes";
@@ -18,9 +19,9 @@ const inRent = path.includes("/car-rental/"), inFood = path.includes("/restauran
 ---
 <header class:list={["site", { over }]}>
   <div class="bar">
-    <a class="brand" href={urlPortal(lang)} aria-label={t.home}>
+    <a class="brand" href={urlPortal(lang)} aria-label={BRAND}>
       <svg viewBox={`-4 -4 ${ISLAND_MINI.w + 8} ${ISLAND_MINI.h + 8}`} width="30" height={Math.round((30 * (ISLAND_MINI.h + 8)) / (ISLAND_MINI.w + 8))} aria-hidden="true"><path d={ISLAND_MINI.d} fill="var(--mustard)" stroke="var(--mustard)" stroke-width="6" stroke-linejoin="round" /></svg>
-      <span>{t.home}</span>
+      <span>{BRAND}</span>
     </a>
     <nav class="sect" aria-label={t.ui.sections}>
       <a href={urlHome(lang)} aria-current={inWeather ? "true" : undefined}>{t.weather}</a>
@@ -53,7 +54,7 @@ const inRent = path.includes("/car-rental/"), inFood = path.includes("/restauran
   .site.over { position: absolute; inset-inline: 0; background: linear-gradient(rgba(10, 8, 6, .45), transparent); -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; color: #fff }
   .bar { max-width: 1272px; margin: 0 auto; display: flex; align-items: center; gap: 22px; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); min-height: 60px }
   .over .bar { min-height: 76px }
-  .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font: 800 25px/1 var(--font-caps); text-transform: uppercase; letter-spacing: .02em }
+  .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font: 800 25px/1 var(--font-caps); letter-spacing: .01em }
   .over .brand { color: #fff }
   /* Sections scroll sideways on narrow phones instead of widening the page. */
   .sect { display: flex; gap: 2px; margin-inline-end: auto; min-width: 0; overflow-x: auto; scrollbar-width: none }

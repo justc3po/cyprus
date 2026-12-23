@@ -1,5 +1,5 @@
 ---
-// Site-wide footer: a wave into a deep-green band, the CYPRUS wordmark, links by section and the data credits.
+// Site-wide footer: a wave into a deep-green band, the locals.cy wordmark, links by section and the data credits.
 import { T, PERIOD, SEA_PERIOD, UV_PERIOD, urlHome, urlPortal, type Lang } from "../lib/climate";
 import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
 import { R as RENT, urlRent } from "../lib/rental";
@@ -8,6 +8,7 @@ import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { pt } from "../lib/portal";
+import { BRAND } from "../lib/seo";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang];
@@ -16,7 +17,7 @@ const t = T[lang];
   <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C240 8 480 8 720 32s480 32 720 0v32H0Z" fill="var(--green-deep)" /></svg>
   <div class="fband">
     <div class="fin">
-      <a class="fbrand" href={urlPortal(lang)}>{t.home}</a>
+      <a class="fbrand" href={urlPortal(lang)}>{BRAND}</a>
       <nav class="fcols" aria-label={t.ui.about}>
         <div>
           <p class="fh"><a href={urlHome(lang)}>{t.weather}</a></p>
@@ -59,7 +60,7 @@ const t = T[lang];
   .foot .wave { margin-bottom: -1px }
   .fband { background: var(--green-deep); color: var(--green-ink) }
   .fin { max-width: 1272px; margin: 0 auto; padding: 18px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 26px }
-  .fbrand { font: 800 clamp(64px, 13vw, 168px)/.82 var(--font-caps); text-transform: uppercase; color: var(--sun); text-decoration: none; letter-spacing: -.005em }
+  .fbrand { font: 800 clamp(64px, 13vw, 168px)/.82 var(--font-caps); color: var(--sun); text-decoration: none; letter-spacing: -.005em }
   .fcols { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px 28px }
   .fcols .fh { font-family: var(--font-caps); font-weight: 800; text-transform: uppercase; line-height: 1.1; font-size: 17px; letter-spacing: .06em; margin: 0 0 8px; color: var(--sun) }
   .fcols .fh a { color: inherit; text-decoration: none }
