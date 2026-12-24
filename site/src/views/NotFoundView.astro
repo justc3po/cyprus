@@ -1,0 +1,30 @@
+---
+// Not found: Cloudflare Pages serves the nearest 404.html with status 404 for a missing URL (/ru/… gets ru/404.html,
+// written by the build hook in astro.config.mjs). noindex, outside the sitemap. The page's own language first, then a
+// line and a home link in every other language.
+import Base from "../layouts/Base.astro";
+import { T, KEY_PLACES, nm, prefix, urlPortal, urlPlace, type Lang } from "../lib/climate";
+import { LANGS } from "../i18n";
+import Explore from "../components/Explore.astro";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+---
+<Base lang={lang} title={`${t.notFound.title} · ${t.home}`} description={t.notFound.text} path={`${prefix(lang)}/404/`} robots="noindex, follow">
+  <section class="card pad nf">
+    <div class="eyebrow">404</div>
+    <h1>{t.notFound.title}</h1>
+    <p>{t.notFound.text} <a href={urlPortal(lang)}>{t.home}</a></p>
+    <ul class="nfl">
+      {LANGS.filter((l) => l.code !== lang).map((l) => <li lang={l.code} dir={l.dir}>{T[l.code].notFound.text} <a href={urlPortal(l.code)}>{T[l.code].home}</a></li>)}
+    </ul>
+    <ul class="chips">{KEY_PLACES.slice(0, 12).map((p) => <li><a class="chip" href={urlPlace(lang, p)}>{nm(p, lang)}</a></li>)}</ul>
+  </section>
+  <Explore lang={lang} here={null} />
+</Base>
+<style>
+  .nf { display: flex; flex-direction: column; gap: 10px; max-width: 720px }
+  .nf ul { list-style: none; margin: 6px 0 0; padding: 0 }
+  .nfl li { padding: 3px 0 }
+  .nf .chip { text-decoration: none; display: inline-block }
+</style>

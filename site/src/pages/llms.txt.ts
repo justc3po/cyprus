@@ -3,11 +3,13 @@
 import type { APIRoute } from "astro";
 import { T, KEY_PLACES, PLACES, PERIOD, nm, urlHome, urlMonth, urlPlace, urlPortal, islandMonth, fmt } from "../lib/climate";
 import { LANGS } from "../i18n";
-import { urlMethod, urlSea, urlBest } from "../lib/pages";
+import { urlMethod, urlSea, urlBest, urlAbout } from "../lib/pages";
+import { A as ABOUT, ABOUT_ON } from "../lib/about";
 import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor, deepFor } from "../lib/rental";
 import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, STATS_ON, STATS_PATH } from "../lib/food";
 import { FS, vals, OSM_DATE } from "../lib/foodStats";
 import { DP, HOTELS, ht, townName, urlDp, urlHotel, eur, indexVals } from "../lib/daypass";
+import { PL, SPOTS_PUB, REGIONS, inRegion, st, urlPlaces, spotMaps, indexV } from "../lib/places";
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { pt } from "../lib/portal";
 import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
@@ -21,15 +23,16 @@ export const GET: APIRoute = ({ site }) => {
   const dIsl = deepFor(RENT_PAGES[0]);
   const jul = islandMonth(6), jan = islandMonth(0);
   const lines = [
-    "# Cyprus guide",
+    "# locals.cy: Cyprus guide",
     "",
-    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, and restaurant pages for Ayia Napa. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
     `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day, typically (median) €${dIsl?.median} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
     "",
     "## Start here",
     `- [${pt("en").seoTitle}](${a(urlPortal("en"))}): the portal home`,
     ...LANGS.filter((l) => l.code !== "en").map((l) => `- [${pt(l.code).seoTitle}](${a(urlPortal(l.code))}): the same in ${l.name}`),
+    ...(ABOUT_ON ? [`- [${ABOUT.en.title}](${a(urlAbout("en"))}): ${ABOUT.en.desc}`] : []),
     "",
     "## Weather",
     `- [Cyprus weather by month](${a(urlHome("en"))}): island map, month-by-month table, FAQ`,
@@ -70,6 +73,12 @@ export const GET: APIRoute = ({ site }) => {
       "## Hotel day passes",
       `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
       ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : "price on request"} (by phone, ${h.price.checked}); ${ht(h, "en").kicker}`),
+    ] : []),
+    ...(SPOTS_PUB.length ? [
+      "",
+      "## Places to visit",
+      `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
+      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(`${urlPlaces("en")}#${s.id}`)}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
     ] : []),
     "",
     "## Data",

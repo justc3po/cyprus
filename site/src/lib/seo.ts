@@ -31,6 +31,16 @@ export const faqLd = (items: QA[]) => ({
 
 /** Brand shown by Google as the site name. One per domain, so every language home points at the root. */
 export const BRAND = "locals.cy";
+/** The site as an organisation: one @id on the root that WebSite.publisher, Dataset.creator and the About page point at. */
+export const orgId = (site: URL | undefined) => abs(site, "/#organization");
+export const orgRef = (site: URL | undefined) => ({ "@type": "Organization", "@id": orgId(site), name: BRAND, url: abs(site, "/") });
+export const orgLd = (site: URL | undefined) => ({
+  "@context": "https://schema.org",
+  ...orgRef(site),
+  alternateName: ["Locals CY", "Locals Cyprus"],
+  logo: { "@type": "ImageObject", url: abs(site, `${BASE}/apple-touch-icon.png`), width: 180, height: 180 },
+  sameAs: ["https://github.com/justc3po/cyprus"],
+});
 export const websiteLd = (site: URL | undefined, lang: Lang) => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -38,6 +48,7 @@ export const websiteLd = (site: URL | undefined, lang: Lang) => ({
   alternateName: ["Locals CY", "Locals Cyprus"],
   url: abs(site, "/"),
   inLanguage: lang,
+  publisher: { "@id": orgId(site) },
 });
 
 export const placeLd = (site: URL | undefined, p: Place, lang: Lang) => ({

@@ -1,0 +1,8 @@
+---
+// Built to <lang>/404/index.html, moved to <lang>/404.html by the build hook in astro.config.mjs.
+import NotFoundView from "../../views/NotFoundView.astro";
+import { otherLangs } from "./_langs";
+import type { Lang } from "../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<NotFoundView lang={Astro.params.lang as Lang} />

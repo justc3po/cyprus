@@ -6,9 +6,10 @@ import { R as RENT, CITIES, money, nearestRentCity, urlRent } from "./rental";
 import { F as FOOD, RESTAURANTS, TOWNS, inTown, tt, urlFood, urlTown } from "./food";
 import { B, BIKE_PAGES, BTOWNS, COMPANIES, bt, inBTown, urlBikes, urlBTown } from "./bikes";
 import { DP, DP_PAGES, DP_TOWNS, HOTELS, eur, inDpTown, urlDp } from "./daypass";
+import { PL, SPOTS_PUB, inRegion, regionNear, urlPlaces } from "./places";
 import { pt } from "./portal";
 
-export type Section = "weather" | "rent" | "food" | "bikes" | "dp";
+export type Section = "weather" | "places" | "rent" | "food" | "bikes" | "dp";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -42,6 +43,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
   push(p
     ? { section: "weather", href: urlPlace(lang, p), title: h.explore.weatherIn(nm(p, lang)), desc: `${t.months[6]} ${F2(val(p, 6, "tx")!)}° · ${t.months[0]} ${F2(val(p, 0, "tx")!)}°`, local: true }
     : { section: "weather", href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F2(PLACES.length)), local: false });
+
+  // Places to visit (an area of the page when the place is near one)
+  if (PL[lang] && SPOTS_PUB.length) {
+    const r = p ? regionNear(p) : undefined;
+    push(p && r
+      ? { section: "places", href: `${urlPlaces(lang)}#area-${r}`, title: h.explore.placesIn(PL[lang].ui.regions[r]), desc: PL[lang].index.count(F2(inRegion(r).length)), local: true }
+      : { section: "places", href: urlPlaces(lang), title: PL[lang].index.h1, desc: h.entries.places.d(F2(SPOTS_PUB.length)), local: false });
+  }
 
   // Car rental
   if (RENT[lang]) {

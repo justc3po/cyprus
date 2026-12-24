@@ -10,7 +10,7 @@ import "../styles/rent.css";
 import Base from "../layouts/Base.astro";
 import RentWidget from "../components/rent/RentWidget.astro";
 import { T, fmt, nm, story, urlHome, urlPlace, latOf, lonOf, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
-import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
 import { urlBest, urlSea, urlMethod, urlPrivacy } from "../lib/pages";
 import { R, money, RENT_PAGES, RENT_LANGS, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, urlRent, statsFor, deepFor, monthsFor, classesFor, carsFor, pageNames, townRows, isInfo, type RentPage } from "../lib/rental";
 import { LI } from "../i18n";
@@ -112,7 +112,7 @@ const rentDataset = p.kind === "method" ? [{
   name: "Cyprus car rental by town: cars, prices and conditions",
   description: `Cars in the search, cheapest price per day and the share of offers with no deposit, no credit card, automatic gearbox and free cancellation for ${TOWN_SLUGS.length} towns and 2 airports in Cyprus. Localrent search on ${FETCHED} for a ${WINDOW.days}-day rental from ${WINDOW.pickup}.`,
   url: abs(Astro.site, urlRent(lang, "methodology")), isAccessibleForFree: true, dateModified: FETCHED,
-  creator: { "@type": "Organization", name: t.home, url: abs(Astro.site, urlPortal(lang)) },
+  creator: orgRef(Astro.site),
   spatialCoverage: { "@type": "Place", name: "Cyprus" },
   distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: abs(Astro.site, csvUrl) },
 }] : [];
@@ -124,6 +124,9 @@ const bands = [p.kind === "hub" && "ct", !info && "sp", st && "st", deepText && 
 const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band sand" : "band");
 ---
 <Base lang={lang} title={seoTitle} description={desc} path={urlRent(lang, p.slug)} alt={alt} og={og} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq), ...carsLd, ...pageLd, ...rentDataset]} shell="rent">
+  {/* the widget's loader and the car photos (ours and the widget's) come from these hosts: open the connections early */}
+  {p.widget && <link slot="head" rel="preconnect" href="https://static.localrent.com" />}
+  {p.widget && <link slot="head" rel="preconnect" href="https://s3-eu-west-1.amazonaws.com" />}
   <header class="hero">
     <div class="hero-frame">
       <h1 class="hero-title">{h1}</h1>

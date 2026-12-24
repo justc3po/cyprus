@@ -29,6 +29,8 @@ export const portalHu = {
     bikes: { d: (n: S) => `${n} cég, amely robogót, motort, quadot vagy buggyt ad bérbe: árak, kauciók és a kért jogosítvány.` },
     /** n: hotels; from: the lowest adult price ("25 €"), so it takes "-tól" */
     daypass: { d: (n: S, from: S) => `${n} szálloda, ahol egy napot tölthet a medencénél vagy a strandon, felnőttenként ${from}-tól.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} hely a Ciprusról szóló legnézettebb reelekből: strandok, szurdokok, romok és falvak, a térképen megjelölt ponttal.` },
     best: "Mikor érdemes utazni",
     sea: "Vízhőmérséklet",
   },
@@ -62,6 +64,8 @@ export const portalHu = {
     h: "Hasznos az utazáshoz",
     weatherIn: (n: S) => `${n} időjárása havonta`,
     dpIn: (n: S) => `Szállodai napijegyek: ${n}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `Látnivalók: ${n}`,
     dpFrom: (p: S) => `felnőttenként ${p}-tól`,
   },
   monthsH: "Hónapról hónapra",
@@ -82,6 +86,7 @@ export const portalHu = {
     "town-larnaca": "Larnaca középkori erődje a tengerparton",
     "town-ayia-napa": "Halászhajók Ayia Napa kikötőjében",
     "town-omodos": "Templom és kőházak Omodos faluban",
+    "places-kourion": "Kourion ókori színháza a tenger fölött, Limassol közelében",
     "cape-greco-caves": "Cape Greko tengeri barlangjai",
     "daypass-coral-bay-pool": "Szállodai medence pálmafákkal a tengerparton: Coral Bay, Paphos közelében",
     "bikes-akamas-track": "Földút az Akamas-félszigeten, háttérben a tenger",

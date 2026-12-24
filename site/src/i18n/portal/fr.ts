@@ -28,6 +28,8 @@ export const portalFr = {
     bikes: { d: (n: S) => `${n} ${sg(n) ? "loueur" : "loueurs"} de scooters, motos, quads et buggys : prix, cautions et permis demandé.` },
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} ${sg(n) ? "hôtel" : "hôtels"} où passer une journée à la piscine ou à la plage, dès ${from} par adulte.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} lieux tirés des reels les plus vus sur Chypre : plages, gorges, ruines et villages, avec le point sur la carte.` },
     best: "Quand partir",
     sea: "Température de la mer",
   },
@@ -59,6 +61,8 @@ export const portalFr = {
     h: "Utile pour votre voyage",
     weatherIn: (n: S) => `Météo à ${n} mois par mois`,
     dpIn: (n: S) => `Day pass d'hôtel à ${n}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `À voir : ${n}`,
     dpFrom: (p: S) => `dès ${p} par adulte`,
   },
   monthsH: "Choisir son mois",
@@ -79,6 +83,7 @@ export const portalFr = {
     "town-larnaca": "Le fort médiéval de Larnaca, au bord de la mer",
     "town-ayia-napa": "Bateaux de pêche dans le port d'Ayia Napa",
     "town-omodos": "Une église et des maisons en pierre dans le village d'Omodos",
+    "places-kourion": "Le théâtre antique de Kourion au-dessus de la mer, près de Limassol",
     "cape-greco-caves": "Grottes marines au cap Greco",
     "daypass-coral-bay-pool": "Une piscine d'hôtel bordée de palmiers au bord de la mer, à Coral Bay près de Paphos",
     "bikes-akamas-track": "Une piste en terre à travers la péninsule d'Akamas, avec la mer au loin",

@@ -1,6 +1,8 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+import { existsSync, renameSync, rmdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import langs from "./src/i18n/langs.json" with { type: "json" };
 
 // HTML for every weather page is rendered on the server at build time.
@@ -15,14 +17,33 @@ export default defineConfig({
   outDir: process.env.OUT_DIR ?? "./dist",
   build: { format: "directory", inlineStylesheets: "auto" },
   integrations: [
+    // Cloudflare Pages serves the nearest 404.html: move <lang>/404/index.html to <lang>/404.html after the build.
+    {
+      name: "lang-404",
+      hooks: {
+        "astro:build:done": ({ dir }) => {
+          const out = fileURLToPath(dir);
+          for (const l of langs) {
+            const from = `${out}${l.code}/404/index.html`;
+            if (l.code !== "en" && existsSync(from)) { renameSync(from, `${out}${l.code}/404.html`); rmdirSync(`${out}${l.code}/404`); }
+          }
+        },
+      },
+    },
     // sitemap-index.xml with every language's alternate per URL; no <lastmod> (a build date on every URL is noise, see SEO.md).
     sitemap({
       i18n: { defaultLocale: "en", locales: Object.fromEntries(langs.map((l) => [l.code, l.code])) },
       // keep out: the 404 page and noindex pages (privacy); keep the portal homes (/ and /<lang>/) and the sections
+      // x-default = the English page, as in the HTML <head> (the integration writes only the language alternates)
+      serialize: (item) => {
+        const en = item.links?.find((l) => l.lang === "en");
+        if (en && item.links) item.links = [...item.links, { lang: "x-default", url: en.url }];
+        return item;
+      },
       filter: (page) => {
         const path = new URL(page).pathname.slice(base.length);
         if (/\/404\/?$/.test(path) || /\/privacy\/$/.test(path)) return false;
-        return /^\/([a-z]{2}\/)?$/.test(path) || /\/(weather|car-rental|restaurants|bike-and-quad-rental|hotel-day-pass)\//.test(path) || /^\/([a-z]{2}\/)?updates\/$/.test(path);
+        return /^\/([a-z]{2}\/)?$/.test(path) || /\/(weather|car-rental|restaurants|bike-and-quad-rental|hotel-day-pass|places-to-visit)\//.test(path) || /^\/([a-z]{2}\/)?(updates|about)\/$/.test(path);
       },
     }),
   ],

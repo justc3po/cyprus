@@ -1,0 +1,7 @@
+---
+import AboutView from "../../views/AboutView.astro";
+import { otherLangs } from "./_langs";
+import type { Lang } from "../../i18n";
+export const getStaticPaths = otherLangs;
+---
+<AboutView lang={Astro.params.lang as Lang} />

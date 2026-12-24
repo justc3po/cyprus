@@ -6,13 +6,14 @@ import { Picture } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import Base from "../layouts/Base.astro";
 import { T, PLACES, BASE, islandMonth, fmt, nm, val, urlHome, urlMonth, urlPlace, urlPortal, placeByName, type Lang, type Place } from "../lib/climate";
-import { websiteLd, when, islandVerdicts } from "../lib/seo";
+import { websiteLd, orgLd, when, islandVerdicts } from "../lib/seo";
 import { urlBest, urlSea } from "../lib/pages";
 import { R as RENT, CITIES, money, urlRent } from "../lib/rental";
 import { F as FOOD, RESTAURANTS, STATS_ON, STATS_PATH, urlFood } from "../lib/food";
 import { FS } from "../lib/foodStats";
 import { B, BIKE_PAGES, COMPANIES, urlBikes } from "../lib/bikes";
 import { DP, DP_PAGES, HOTELS, eur, urlDp } from "../lib/daypass";
+import { PL, SPOTS_PUB, urlPlaces } from "../lib/places";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -45,6 +46,7 @@ const now = new Date().getMonth(), cur = SEASONS.findIndex((ms) => ms.includes(n
 // Section cards and towns
 const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
+  ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
@@ -56,7 +58,7 @@ const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larn
 const hero = photo("hero-petra-tou-romiou");
 const site = websiteLd(Astro.site, lang);
 ---
-<Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site]} shell="home">
+<Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site, orgLd(Astro.site)]} shell="home">
   <section class="hero" aria-labelledby="hero-h">
     <Picture class="hero-img" src={hero.src} alt={hero.alt} formats={["avif", "webp"]} widths={[640, 960, 1280, 1600, 2000, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
     <div class="hero-in">

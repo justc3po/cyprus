@@ -27,6 +27,8 @@ export const portalDe = {
     bikes: { d: (n: S) => `${n} ${one(n) ? "Verleih" : "Verleihe"} für Roller, Motorräder, Quads und Buggys: Preise, Kautionen und der verlangte Führerschein.` },
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} ${one(n) ? "Hotel, in dem" : "Hotels, in denen"} man einen Tag am Pool oder am Strand verbringen kann, ab ${from} pro Erwachsenem.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} Orte aus den meistgesehenen Reels über Zypern: Strände, Schluchten, Ruinen und Dörfer, mit dem Punkt auf der Karte.` },
     best: "Beste Reisezeit",
     sea: "Wassertemperatur",
   },
@@ -58,6 +60,8 @@ export const portalDe = {
     h: "Mehr für die Reise",
     weatherIn: (n: S) => `Wetter in ${n} nach Monaten`,
     dpIn: (n: S) => `Day Passes für Hotels in ${n}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `Sehenswertes: ${n}`,
     dpFrom: (p: S) => `ab ${p} pro Erwachsenem`,
   },
   monthsH: "Nach Monaten planen",
@@ -78,6 +82,7 @@ export const portalDe = {
     "town-larnaca": "Die mittelalterliche Festung von Larnaka an der Uferpromenade",
     "town-ayia-napa": "Fischerboote im Hafen von Ayia Napa",
     "town-omodos": "Eine Kirche und Steinhäuser im Dorf Omodos",
+    "places-kourion": "Das antike Theater von Kourion über dem Meer bei Limassol",
     "cape-greco-caves": "Meereshöhlen am Kap Greko",
     "daypass-coral-bay-pool": "Ein Hotelpool mit Palmen am Meer in Coral Bay bei Paphos",
     "bikes-akamas-track": "Eine Schotterpiste über die Akamas-Halbinsel, dahinter das Meer",

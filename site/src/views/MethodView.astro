@@ -3,7 +3,7 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 import { T, PERIOD, SEA_PERIOD, UV_PERIOD, PLACES, SEA_POINTS, BASE, urlHome, type Lang, urlPortal } from "../lib/climate";
-import { breadcrumbLd, abs } from "../lib/seo";
+import { breadcrumbLd, abs, orgRef } from "../lib/seo";
 import { urlMethod } from "../lib/pages";
 import { alts } from "../i18n";
 
@@ -25,6 +25,7 @@ const dataset = {
   license: "https://opendatacommons.org/licenses/odbl/1-0/",
   creditText: "Open-Meteo (ECMWF, CC BY 4.0), Cyprus Department of Meteorology, OpenStreetMap contributors",
   isAccessibleForFree: true,
+  creator: orgRef(Astro.site),
   temporalCoverage: PERIOD.replace("–", "/"),
   spatialCoverage: { "@type": "Place", name: "Cyprus", geo: { "@type": "GeoShape", box: "34.55 32.25 35.70 34.60" } },
   variableMeasured: ["day temperature (°C)", "night temperature (°C)", "sea temperature (°C)", "rain days", "rainfall (mm)", "relative humidity (%)", "UV index"],

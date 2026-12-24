@@ -4,8 +4,14 @@ import type { APIRoute } from "astro";
 
 const BOTS = ["Googlebot", "Google-Extended", "Bingbot", "GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended", "CCBot", "Meta-ExternalAgent", "DuckDuckBot", "YandexBot"];
 
+// The Localrent white-label widget (car rental pages) writes car deep links and search parameters into the address
+// bar (/…/cars/<model>/?car_id=…, pickup/dropoff city ids, lr_* state). No page exists under them (they 404), so keep
+// crawlers off them: no wasted crawl budget, no 404s and duplicates in Search Console. Same rules in every group,
+// since a crawler reads only the group that names it. The site itself links to no URL with a query string.
+const BLOCK = ["/*/cars/", "/*car_id=", "/*pickup_city_id=", "/*dropoff_city_id=", "/*?*lr_"].map((p) => `Disallow: ${p}`).join("\n");
+
 export const GET: APIRoute = ({ site }) => {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-  const body = [...BOTS.map((b) => `User-agent: ${b}\nAllow: /\n`), "User-agent: *\nAllow: /\n", `Sitemap: ${new URL(`${base}/sitemap-index.xml`, site).href}`, ""].join("\n");
+  const body = [...BOTS.map((b) => `User-agent: ${b}\nAllow: /\n${BLOCK}\n`), `User-agent: *\nAllow: /\n${BLOCK}\n`, `Sitemap: ${new URL(`${base}/sitemap-index.xml`, site).href}`, ""].join("\n");
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 };

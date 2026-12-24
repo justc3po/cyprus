@@ -37,6 +37,8 @@ export const portalRo = {
     bikes: { d: (n: S) => `${nr(n, "firmă care închiriază", "firme care închiriază")} scutere, motociclete, ATV-uri și buggy-uri: prețuri, garanții și permisul cerut.` },
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${nr(n, "hotel", "hoteluri")} unde poți petrece o zi la piscină sau pe plajă, de la ${from} de adult.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${nr(n, "loc", "locuri")} din cele mai văzute reels despre Cipru: plaje, chei, ruine și sate, cu punctul pe hartă.` },
     best: "Cea mai bună perioadă",
     sea: "Temperatura mării",
   },
@@ -68,6 +70,8 @@ export const portalRo = {
     h: "Util pentru călătorie",
     weatherIn: (n: S) => `Vremea în ${n} pe luni`,
     dpIn: (n: S) => `Day pass la hotelurile din ${n}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `Ce să vezi: ${n}`,
     dpFrom: (p: S) => `de la ${p} de adult`,
   },
   monthsH: "Planifică pe luni",
@@ -88,6 +92,7 @@ export const portalRo = {
     "town-larnaca": "Fortul medieval din Larnaca, pe malul mării",
     "town-ayia-napa": "Bărci de pescuit în portul din Ayia Napa",
     "town-omodos": "O biserică și case de piatră în satul Omodos",
+    "places-kourion": "Teatrul antic din Kourion, deasupra mării, lângă Limassol",
     "cape-greco-caves": "Peșteri marine la Capul Greco",
     "daypass-coral-bay-pool": "O piscină de hotel cu palmieri lângă mare, în Coral Bay, aproape de Paphos",
     "bikes-akamas-track": "Un drum de pământ prin peninsula Akamas, cu marea în depărtare",

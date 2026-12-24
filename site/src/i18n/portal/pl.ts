@@ -33,6 +33,8 @@ export const portalPl = {
     bikes: { d: (n: S) => `${n} ${pl(n, "wypożyczalnia", "wypożyczalnie", "wypożyczalni")} skuterów, motocykli, quadów i buggy: ceny, kaucje i wymagane prawo jazdy.` },
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} ${pl(n, "hotel, w którym", "hotele, w których", "hoteli, w których")} można spędzić dzień na basenie lub na plaży, od ${from} za osobę dorosłą.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} ${pl(n, "miejsce", "miejsca", "miejsc")} z najpopularniejszych rolek o Cyprze: plaże, wąwozy, ruiny i wioski, z punktem na mapie.` },
     best: "Kiedy jechać na Cypr",
     sea: "Temperatura wody",
   },
@@ -65,6 +67,8 @@ export const portalPl = {
     h: "Przyda się w podróży",
     weatherIn: (n: S) => `Pogoda ${n} miesiąc po miesiącu`,
     dpIn: (n: S) => `${n}: karnety dzienne w hotelach`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `Co zobaczyć: ${n}`,
     dpFrom: (p: S) => `od ${p} za osobę dorosłą`,
   },
   monthsH: "Planuj według miesięcy",
@@ -85,6 +89,7 @@ export const portalPl = {
     "town-larnaca": "Średniowieczny fort na nabrzeżu w Larnace",
     "town-ayia-napa": "Łodzie rybackie w porcie w Ayia Napie",
     "town-omodos": "Kościół i kamienne domy we wsi Omodos",
+    "places-kourion": "Antyczny teatr w Kourion nad morzem koło Limassolu",
     "cape-greco-caves": "Morskie jaskinie na przylądku Greko",
     "daypass-coral-bay-pool": "Hotelowy basen z palmami nad morzem w Coral Bay koło Pafos",
     "bikes-akamas-track": "Polna droga przez półwysep Akamas, w tle morze",

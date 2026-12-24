@@ -56,14 +56,16 @@ export interface RentPage {
   widget?: { city: number; placeIds?: number[]; filters?: string };
 }
 const WIDGET_COUNTRY = 117;
-export const AFFILIATE = "2777";
+/** Localrent partner id of the site owner (partner.localrent.com, Dec 2026) */
+export const AFFILIATE = "19883";
 export { WIDGET_COUNTRY };
 const CITY_SLUGS = ["larnaca", "paphos", "limassol", "ayia-napa", "protaras", "nicosia"];
 export const RENT_PAGES: RentPage[] = [
   { slug: "", kind: "hub", widget: { city: CITIES.larnaca?.id ?? 136221 } },
   ...CITY_SLUGS.filter((c) => CITIES[c]).map((c): RentPage => ({ slug: c, kind: "city", city: c, place: c, widget: { city: CITIES[c].id } })),
   ...["larnaca", "paphos"].filter((c) => CITIES[c]?.airport).map((c): RentPage => ({ slug: `${c}-airport`, kind: "airport", city: c, place: c, widget: { city: CITIES[c].id, placeIds: [CITIES[c].airport!.placeId] } })),
-  { slug: "no-deposit", kind: "landing", widget: { city: CITIES.larnaca?.id ?? 136221, filters: "without_deposit%5B0%5D=without_extra" } },
+  // no deposit: the widget opens on Larnaca Airport (most arrivals land there), pickup and return at the same place
+  { slug: "no-deposit", kind: "landing", widget: { city: CITIES.larnaca?.id ?? 136221, placeIds: CITIES.larnaca?.airport ? [CITIES.larnaca.airport.placeId] : undefined, filters: "without_deposit%5B0%5D=without_extra" } },
   { slug: "no-credit-card", kind: "landing", widget: { city: CITIES.larnaca?.id ?? 136221, filters: "no_credit_card=true" } },
   { slug: "automatic", kind: "landing", widget: { city: CITIES.larnaca?.id ?? 136221, filters: "gearbox%5B0%5D=automatic" } },
   { slug: "driving-in-cyprus", kind: "guide" },

@@ -29,6 +29,8 @@ export const portalHe = {
     bikes: { d: (n: S) => `${one(n) ? "חברה אחת שמשכירה" : `${n} חברות שמשכירות`} קטנועים, אופנועים, טרקטורונים ובאגי: מחירים, פיקדונות והרישיון הנדרש.` },
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${one(n) ? "מלון אחד שבו" : `${n} מלונות שבהם`} אפשר לבלות יום בבריכה או בחוף, החל ${pre("מ", from)} למבוגר.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} מקומות מהסרטונים הנצפים ביותר על קפריסין: חופים, ערוצים, עתיקות וכפרים, עם הנקודה על המפה.` },
     best: "מתי לטוס לקפריסין",
     sea: "טמפרטורת הים",
   },
@@ -60,6 +62,8 @@ export const portalHe = {
     h: "עוד לטיול שלכם",
     weatherIn: (n: S) => `מזג האוויר ${pre("ב", n)} לפי חודשים`,
     dpIn: (n: S) => `כרטיסים יומיים למלונות ${pre("ב", n)}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `מה לראות: ${n}`,
     dpFrom: (p: S) => `החל ${pre("מ", p)} למבוגר`,
   },
   monthsH: "חודש אחר חודש",
@@ -80,6 +84,7 @@ export const portalHe = {
     "town-larnaca": "מבצר לרנקה מימי הביניים על שפת הים",
     "town-ayia-napa": "סירות דייגים בנמל איה נאפה",
     "town-omodos": "כנסייה ובתי אבן בכפר אומודוס",
+    "places-kourion": "התיאטרון העתיק של קוריון מעל הים ליד לימסול",
     "cape-greco-caves": "מערות ים בכף גרקו",
     "daypass-coral-bay-pool": "בריכת מלון עם דקלים על שפת הים בקורל ביי ליד פאפוס",
     "bikes-akamas-track": "דרך עפר בחצי האי אקמאס, והים ברקע",

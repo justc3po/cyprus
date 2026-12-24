@@ -13,7 +13,7 @@ const u = R[lang].ui;
   <ul class="fleet-grid">
     {cars.map((c, i) => (
       <li class="fleet-card">
-        {c.photo && <div class="fleet-image"><img src={c.photo} alt={c.name} width="320" height="200" loading={i === 0 ? "eager" : "lazy"} decoding="async" /></div>}
+        {c.photo && <div class="fleet-image"><img src={c.photo} alt={c.name} width="320" height="200" loading={i === 0 ? "eager" : "lazy"} fetchpriority={i === 0 ? "high" : undefined} decoding="async" /></div>}
         <div class="fleet-body">
           <b class="fleet-name">{c.name}{c.year ? <span> {c.year}</span> : null}</b>
           <span class="fleet-specs">{[c.transmission === "automatic" ? u.auto : c.transmission === "manual" ? u.manual : "", c.seats ? u.seats(c.seats) : ""].filter(Boolean).join(" · ")}</span>

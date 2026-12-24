@@ -10,7 +10,7 @@ import Faq from "../components/Faq.astro";
 import FoodStats from "../components/food/FoodStats.astro";
 import TownNumbers from "../components/food/TownNumbers.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
-import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
 import { F, FOOD_LANGS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
 import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
 import { R as RENT, urlRent } from "../lib/rental";
@@ -56,7 +56,7 @@ const restaurantLd = r && town && {
 const datasetLd = stats && {
   "@context": "https://schema.org", "@type": "Dataset", name: stats.h1, description: desc, url: abs(Astro.site, urlFood(lang, STATS_PATH)),
   temporalCoverage: OSM_DATE, spatialCoverage: { "@type": "Place", name: "Cyprus" }, license: "https://opendatacommons.org/licenses/odbl/1-0/",
-  creditText: "© OpenStreetMap contributors", isBasedOn: "https://www.openstreetmap.org/",
+  creditText: "© OpenStreetMap contributors", creator: orgRef(Astro.site), isBasedOn: "https://www.openstreetmap.org/",
   distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: abs(Astro.site, csvUrl) },
 };
 const listLd = !r && !stats && {

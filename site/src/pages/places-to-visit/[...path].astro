@@ -1,0 +1,8 @@
+---
+import PlacesView from "../../views/PlacesView.astro";
+import { SPOTS_PUB } from "../../lib/places";
+export function getStaticPaths() {
+  return SPOTS_PUB.length ? [{ params: { path: undefined } }] : [];
+}
+---
+<PlacesView lang="en" />

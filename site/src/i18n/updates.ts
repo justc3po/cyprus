@@ -25,6 +25,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "places": "Places to visit: 23 places from the most-watched Cyprus reels on Instagram, from Akamas to Cape Greco and the Troodos villages, with filters by area and kind, a point on Google Maps and checked facts for each.",
       "daypass": "Hotel day passes: 28 hotels in Paphos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras and Nicosia with the prices they gave by phone in December 2026, and a page for each hotel.",
       "food-stats": "Restaurants in Cyprus in numbers: places to eat and drink on OpenStreetMap by town, cuisine and chain, with a CSV; each restaurant town page shows its own numbers.",
       "bikes": "Scooter, motorbike, quad and buggy rental: 21 companies in Ayia Napa, Protaras, Paphos, Limassol and Latchi, and a page on what the law asks of riders.",
@@ -48,6 +49,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "places": "Что посмотреть: 23 места из самых популярных роликов о Кипре в Instagram, от Акамаса до мыса Греко и деревень Троодоса, с фильтрами по местности и типу, точкой на Google Maps и проверенными фактами для каждого.",
       "daypass": "Дневные пропуска в отели: 28 отелей в Пафосе, Лимасоле, Писсури, Ларнаке, Айя-Напе, Протарасе и Никосии с ценами, которые они назвали по телефону в декабре 2026 года, и страница для каждого отеля.",
       "food-stats": "Рестораны Кипра в цифрах: заведения на OpenStreetMap по городам, кухням и сетям, с таблицей в CSV; на странице ресторанов каждого города — его собственные цифры.",
       "bikes": "Прокат скутеров, мотоциклов, квадроциклов и багги: 21 компания в Айя-Напе, Протарасе, Пафосе, Лимасоле и Латчи и страница о том, что закон требует от водителей.",
@@ -71,6 +73,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "places": "Τι να δείτε: 23 μέρη από τα πιο δημοφιλή βίντεο για την Κύπρο στο Instagram, από τον Ακάμα ως το Κάβο Γκρέκο και τα χωριά του Τροόδους, με φίλτρα ανά περιοχή και είδος, σημείο στο Google Maps και ελεγμένα στοιχεία για το καθένα.",
       "daypass": "Ημερήσια πάσα ξενοδοχείων: 28 ξενοδοχεία σε Πάφο, Λεμεσό, Πισσούρι, Λάρνακα, Αγία Νάπα, Πρωταρά και Λευκωσία, με τις τιμές που έδωσαν τηλεφωνικά τον Δεκέμβριο του 2026, και μια σελίδα για κάθε ξενοδοχείο.",
       "food-stats": "Τα εστιατόρια της Κύπρου σε αριθμούς: χώροι εστίασης στο OpenStreetMap ανά πόλη, κουζίνα και αλυσίδα, με αρχείο CSV· κάθε σελίδα πόλης με εστιατόρια δείχνει τους δικούς της αριθμούς.",
       "bikes": "Ενοικίαση σκούτερ, μηχανής, γουρούνας και buggy: 21 εταιρείες σε Αγία Νάπα, Πρωταρά, Πάφο, Λεμεσό και Λατσί, και μια σελίδα για το τι ζητά ο νόμος από τους οδηγούς.",
@@ -94,6 +97,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "places": "מה לראות: 23 מקומות מהסרטונים הנצפים ביותר על קפריסין באינסטגרם, מאקמס ועד כף גרקו וכפרי הטרודוס, עם סינון לפי אזור וסוג, נקודה ב-Google Maps ועובדות שנבדקו לכל מקום.",
       "daypass": "כרטיסים יומיים למלונות: 28 מלונות בפאפוס, בלימסול, בפיסורי, בלרנקה, באיה נאפה, בפרוטרס ובניקוסיה, עם המחירים שמסרו בטלפון בדצמבר 2026, ועמוד לכל מלון.",
       "food-stats": "מסעדות בקפריסין במספרים: מקומות אוכל ושתייה ב־OpenStreetMap לפי עיר, מטבח ורשת, עם קובץ CSV; כל עמוד עיר של המסעדות מציג את המספרים שלה.",
       "bikes": "השכרת קטנועים, אופנועים, טרקטורונים ובאגי: 21 חברות באיה נאפה, בפרוטרס, בפאפוס, בלימסול ובלאצ'י, ועמוד על מה שהחוק דורש מהרוכבים.",
@@ -117,6 +121,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "places": "Co zobaczyć: 23 miejsca z najpopularniejszych rolek o Cyprze na Instagramie, od Akamas po przylądek Greko i wioski Troodos, z filtrami według okolicy i rodzaju, punktem w Google Maps i sprawdzonymi faktami o każdym.",
       "daypass": "Karnety dzienne w hotelach: 28 hoteli w Pafos, Limassolu, Pissouri, Larnace, Ayia Napie, Protaras i Nikozji z cenami podanymi telefonicznie w grudniu 2026 oraz osobna strona dla każdego hotelu.",
       "food-stats": "Restauracje na Cyprze w liczbach: lokale w OpenStreetMap według miast, kuchni i sieci, z plikiem CSV; każda strona miasta z restauracjami pokazuje własne liczby.",
       "bikes": "Wynajem skuterów, motocykli, quadów i buggy: 21 firm w Ayia Napie, Protaras, Pafos, Limassolu i Latchi oraz strona o tym, czego prawo wymaga od kierowców.",
@@ -140,6 +145,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "places": "Sehenswertes: 23 Orte aus den meistgesehenen Zypern-Reels auf Instagram, von Akamas bis Kap Greko und den Dörfern im Troodos, mit Filtern nach Gegend und Art, einem Punkt auf Google Maps und geprüften Fakten zu jedem Ort.",
       "daypass": "Day Passes für Hotels: 28 Hotels in Paphos, Limassol, Pissouri, Larnaka, Ayia Napa, Protaras und Nikosia mit den Preisen, die sie im Dezember 2026 am Telefon genannt haben, und eine Seite für jedes Hotel.",
       "food-stats": "Restaurants auf Zypern in Zahlen: Lokale auf OpenStreetMap nach Ort, Küche und Kette, mit CSV-Datei; jede Restaurant-Ortsseite zeigt ihre eigenen Zahlen.",
       "bikes": "Roller-, Motorrad-, Quad- und Buggyverleih: 21 Firmen in Ayia Napa, Protaras, Paphos, Limassol und Latchi und eine Seite dazu, was das Gesetz von Fahrern verlangt.",
@@ -163,6 +169,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "places": "Sevärt: 23 platser från de mest sedda reelsen om Cypern på Instagram, från Akamas till Kap Greco och byarna i Troodos, med filter efter område och typ, en punkt på Google Maps och kontrollerade fakta om varje plats.",
       "daypass": "Dagspass på hotell: 28 hotell i Pafos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras och Nicosia med de priser de uppgav per telefon i december 2026, och en sida för varje hotell.",
       "food-stats": "Restauranger på Cypern i siffror: ställen att äta och dricka i OpenStreetMap per ort, kök och kedja, med en CSV-fil; varje restaurangorts sida visar sina egna siffror.",
       "bikes": "Uthyrning av scooter, motorcykel, fyrhjuling och buggy: 21 företag i Ayia Napa, Protaras, Pafos, Limassol och Latchi, och en sida om vad lagen kräver av förarna.",
@@ -186,6 +193,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "places": "Ce să vezi: 23 de locuri din cele mai văzute reels despre Cipru de pe Instagram, de la Akamas la Capul Greco și satele din Troodos, cu filtre după zonă și tip, punctul pe Google Maps și informații verificate pentru fiecare.",
       "daypass": "Day pass la hoteluri: 28 de hoteluri din Paphos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras și Nicosia, cu prețurile spuse la telefon în decembrie 2026, și câte o pagină pentru fiecare hotel.",
       "food-stats": "Restaurantele din Cipru în cifre: localurile de pe OpenStreetMap pe orașe, bucătării și lanțuri, cu un fișier CSV; pagina fiecărui oraș din secțiunea de restaurante își arată propriile cifre.",
       "bikes": "Închirieri de scutere, motociclete, ATV-uri și buggy: 21 de firme în Ayia Napa, Protaras, Paphos, Limassol și Latchi și o pagină despre ce cere legea celor care le conduc.",
@@ -209,6 +217,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "places": "À voir : 23 lieux tirés des reels les plus vus sur Chypre sur Instagram, de l'Akamas au cap Greco et aux villages du Troodos, avec des filtres par secteur et par type, le point sur Google Maps et des faits vérifiés pour chacun.",
       "daypass": "Day pass dans les hôtels : 28 hôtels à Paphos, Limassol, Pissouri, Larnaca, Ayia Napa, Protaras et Nicosie, avec les prix donnés par téléphone en décembre 2026, et une page pour chaque hôtel.",
       "food-stats": "Les restaurants de Chypre en chiffres : lieux où manger et boire sur OpenStreetMap par ville, cuisine et chaîne, avec un CSV ; chaque page de ville des restaurants affiche ses propres chiffres.",
       "bikes": "Location de scooters, motos, quads et buggys : 21 sociétés à Ayia Napa, Protaras, Paphos, Limassol et Latchi, et une page sur ce que la loi exige des conducteurs.",
@@ -232,6 +241,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "places": "Látnivalók: 23 hely a Ciprusról szóló legnézettebb Instagram-reelekből, az Akamas-félszigettől a Cape Greko nevű fokig és a Troodos-hegység falvaiig, terület és típus szerinti szűrőkkel, Google Maps-ponttal és ellenőrzött tényekkel mindegyikhez.",
       "daypass": "Szállodai napijegyek: 28 szálloda Páfoszban, Limassolban, Pissouriban, Larnacában, Ayia Napán, Protarasban és Nicosiában, a 2026 decemberében telefonon közölt árakkal; minden szálloda külön oldalt kapott.",
       "food-stats": "Ciprus éttermei számokban: vendéglátóhelyek az OpenStreetMapen városonként, konyha és lánc szerint, CSV-fájllal; minden éttermi városoldal a saját számait is mutatja.",
       "bikes": "Robogó-, motor-, quad- és buggybérlés: 21 cég Ayia Napán, Protarasban, Páfoszban, Limassolban és Latchiban, valamint egy oldal arról, mit vár el a törvény a vezetőktől.",

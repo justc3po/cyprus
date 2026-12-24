@@ -49,7 +49,7 @@ const LANGS = ["en", ...readdirSync(DIST).filter((d) => /^[a-z]{2}$/.test(d) && 
 
 for (const p of pages) {
   const { rel, h } = p;
-  if (rel === "404.html") { if (p.index) err(rel, "404 page must be noindex"); continue; }
+  if (/(^|\/)404\.html$/.test(rel)) { if (p.index) err(rel, "404 page must be noindex"); continue; }
   // title / description
   if (!p.title) err(rel, "no <title>");
 
@@ -151,7 +151,7 @@ const smFiles = files.filter((f) => /sitemap-\d+\.xml$/.test(f));
 if (!smFiles.length) err("sitemap", "no sitemap-*.xml");
 const sm = new Set(smFiles.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])));
 for (const u of sm) { const p = byUrl.get(u); if (!p) err("sitemap", `lists missing page ${u}`); else if (!p.index) err("sitemap", `lists noindex page ${u}`); }
-for (const p of pages) if (p.index && p.rel !== "404.html" && !sm.has(p.url)) err("sitemap", `missing ${p.url}`);
+for (const p of pages) if (p.index && !/(^|\/)404\.html$/.test(p.rel) && !sm.has(p.url)) err("sitemap", `missing ${p.url}`);
 if (smFiles.some((f) => /<lastmod>/.test(readFileSync(f, "utf8")))) warn("sitemap", "has <lastmod> (build dates are noise)");
 
 for (const f of ["robots.txt", "llms.txt", "favicon.svg", "apple-touch-icon.png", "sitemap-index.xml"]) if (!existsSync(join(DIST, f))) err(f, "missing");

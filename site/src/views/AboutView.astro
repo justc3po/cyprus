@@ -1,0 +1,34 @@
+---
+// About (/about/): who makes the site, where the facts come from, how it pays for itself, how to report a mistake.
+// Carries the Organization record (the same @id as WebSite.publisher and every Dataset.creator) and an AboutPage.
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { T, urlPortal, type Lang } from "../lib/climate";
+import { A, ISSUES, urlAbout } from "../lib/about";
+import { urlMethod, urlPrivacy } from "../lib/pages";
+import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
+import { abs, breadcrumbLd, orgId, orgLd } from "../lib/seo";
+import { alts } from "../i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = A[lang], t = T[lang];
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.title, path: urlAbout(lang) }];
+const page = { "@context": "https://schema.org", "@type": "AboutPage", url: abs(Astro.site, urlAbout(lang)), name: d.seoTitle, inLanguage: lang, about: { "@id": orgId(Astro.site) }, publisher: { "@id": orgId(Astro.site) } };
+---
+<Base lang={lang} title={d.seoTitle} description={d.desc} path={urlAbout(lang)} alt={alts(urlAbout)} jsonld={[orgLd(Astro.site), page, breadcrumbLd(Astro.site, crumbs)]}>
+  <PageHead lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlAbout(lang), label: d.title }]} noMonths noSection />
+  <article class="card pad prose">
+    <h2>{d.dataH}</h2>
+    {d.data.map((p) => <p>{p}</p>)}
+    <p><a href={urlMethod(lang)}>{t.ui.links.method}</a></p>
+    <h2>{d.notH}</h2>
+    {d.no.map((p) => <p>{p}</p>)}
+    <p><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></p>
+    <h2>{d.moneyH}</h2>
+    {d.money.map((p) => <p>{p}</p>)}
+    <h2>{d.fixH}</h2>
+    <p>{d.fix}</p>
+    <p><a href={ISSUES} rel="noopener">{d.fixLink}</a>{UPDATES_ON && <> · <a href={urlUpdates(lang)}>{UPD[lang].nav}</a></>}</p>
+  </article>
+</Base>

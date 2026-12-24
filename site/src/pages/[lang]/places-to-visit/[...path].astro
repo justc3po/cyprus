@@ -1,0 +1,9 @@
+---
+import PlacesView from "../../../views/PlacesView.astro";
+import { PL_LANGS, SPOTS_PUB } from "../../../lib/places";
+import type { Lang } from "../../../lib/climate";
+export function getStaticPaths() {
+  return SPOTS_PUB.length ? PL_LANGS.filter((l) => l !== "en").map((lang) => ({ params: { lang, path: undefined } })) : [];
+}
+---
+<PlacesView lang={Astro.params.lang as Lang} />

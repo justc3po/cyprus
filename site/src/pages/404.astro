@@ -1,25 +1,4 @@
 ---
-// Not found: Cloudflare Pages serves this with status 404 for any missing URL under the site. noindex, outside the sitemap.
-// One page for all languages: a line and a home link in each.
-import Base from "../layouts/Base.astro";
-import { BASE, T, KEY_PLACES, nm, urlPortal, urlPlace } from "../lib/climate";
-import { LANGS } from "../i18n";
-import Explore from "../components/Explore.astro";
+import NotFoundView from "../views/NotFoundView.astro";
 ---
-<Base lang="en" title="Page not found · Cyprus" description="This page does not exist. Open the Cyprus guide: weather for every town, car rental, restaurants, hotel day passes and quad rental." path={`${BASE}/404/`} robots="noindex, follow">
-  <section class="card pad nf">
-    <div class="eyebrow">404</div>
-    <h1>Page not found</h1>
-    <ul class="nfl">
-      {LANGS.map((l) => <li lang={l.code} dir={l.dir}>{T[l.code].notFound.text} <a href={urlPortal(l.code)}>{T[l.code].home}</a></li>)}
-    </ul>
-    <ul class="chips">{KEY_PLACES.slice(0, 12).map((p) => <li><a class="chip" href={urlPlace("en", p)}>{nm(p, "en")}</a></li>)}</ul>
-  </section>
-  <Explore lang="en" here={null} />
-</Base>
-<style>
-  .nf { display: flex; flex-direction: column; gap: 10px; max-width: 720px }
-  .nf ul { list-style: none; margin: 6px 0 0; padding: 0 }
-  .nfl li { padding: 3px 0 }
-  .nf .chip { text-decoration: none; display: inline-block }
-</style>
+<NotFoundView lang="en" />

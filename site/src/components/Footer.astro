@@ -6,7 +6,9 @@ import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWNS, tt, urlFood, urlTown } from "../lib/food";
 import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
+import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
+import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
 import { BRAND } from "../lib/seo";
 interface Props { lang: Lang }
@@ -28,6 +30,10 @@ const t = T[lang];
             <li><a href={urlMethod(lang)}>{t.ui.links.method}</a></li>
           </ul>
         </div>
+        {PL[lang] && SPOTS_PUB.length > 0 && <div>
+          <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
+          <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
+        </div>}
         {RENT[lang] && <div>
           <p class="fh"><a href={urlRent(lang)}>{RENT[lang].nav}</a></p>
           <ul><li><a href={urlRent(lang)}>{RENT[lang].hub.h1}</a></li></ul>
@@ -46,7 +52,7 @@ const t = T[lang];
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>
-          <ul>{UPDATES_ON && <li><a href={urlUpdates(lang)}>{UPD[lang].nav}</a></li>}{UPDATES_ON && <li><a href={`${urlUpdates(lang)}#photos`}>{pt(lang).photosH}</a></li>}<li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li></ul>
+          <ul>{ABOUT_ON && <li><a href={urlAbout(lang)}>{ABOUT[lang].nav}</a></li>}{UPDATES_ON && <li><a href={urlUpdates(lang)}>{UPD[lang].nav}</a></li>}{UPDATES_ON && <li><a href={`${urlUpdates(lang)}#photos`}>{pt(lang).photosH}</a></li>}<li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li></ul>
         </div>
       </nav>
       <p class="fsrc">{t.source(PERIOD, SEA_PERIOD)} {t.uvSource(UV_PERIOD)}

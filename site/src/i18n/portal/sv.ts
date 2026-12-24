@@ -27,6 +27,8 @@ export const portalSv = {
     bikes: { d: (n: S) => `${n} ${one(n) ? "firma" : "firmor"} som hyr ut scootrar, motorcyklar, fyrhjulingar och buggyar: priser, depositioner och vilket körkort som krävs.` },
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} hotell där du kan tillbringa en dag vid poolen eller på stranden, från ${from} per vuxen.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} platser från de mest sedda reelsen om Cypern: stränder, raviner, ruiner och byar, med punkten på kartan.` },
     best: "Bästa restiden",
     sea: "Vattentemperatur",
   },
@@ -58,6 +60,8 @@ export const portalSv = {
     h: "Mer för resan",
     weatherIn: (n: S) => `Vädret i ${n} månad för månad`,
     dpIn: (n: S) => `Dagspass på hotell i ${n}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `Sevärt: ${n}`,
     dpFrom: (p: S) => `från ${p} per vuxen`,
   },
   monthsH: "Planera efter månad",
@@ -78,6 +82,7 @@ export const portalSv = {
     "town-larnaca": "Det medeltida fortet vid strandpromenaden i Larnaca",
     "town-ayia-napa": "Fiskebåtar i hamnen i Ayia Napa",
     "town-omodos": "En kyrka och stenhus i byn Omodos",
+    "places-kourion": "Den antika teatern i Kourion ovanför havet nära Limassol",
     "cape-greco-caves": "Havsgrottor vid Kap Greko",
     "daypass-coral-bay-pool": "En hotellpool med palmer vid havet i Coral Bay nära Pafos",
     "bikes-akamas-track": "En grusväg genom Akamashalvön, med havet i bakgrunden",

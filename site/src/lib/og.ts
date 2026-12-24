@@ -157,6 +157,14 @@ export async function daypassCard(p: import("./daypass").DaypassPage, lang: Lang
   return render(frame(lang, `${where} · ${d.nav}`, ho ? ho.name : d.index.h1, ho ? ht(ho, lang).kicker : d.index.tableH, bottom, dot));
 }
 
+/** Places to visit: the page title, its areas and the number of places. */
+export async function placesCard(lang: Lang) {
+  const { PL, SPOTS_PUB, REGIONS, inRegion } = await import("./places");
+  const d = PL[lang];
+  const bottom = h("div", { gap: 28 }, stat(String(SPOTS_PUB.length), d.nav, BAND), stat(String(REGIONS.filter((r) => inRegion(r).length).length), d.index.regionLabel, SEA));
+  return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.index.lead({ n: String(SPOTS_PUB.length) }).split(". ")[0] + ".", bottom));
+}
+
 /** Bike and quad rental pages: name (or the town / rules title), what the company rents and since when. */
 export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
   const { B, COMPANIES, inBTown, ct, bt, rlt } = await import("./bikes");

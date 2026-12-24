@@ -26,6 +26,8 @@ export const portalEn = {
     bikes: { d: (n: S) => `${n} companies renting scooters, motorbikes, quads and buggies: prices, deposits and the licence they ask for.` },
     /** n: hotels; from: the lowest adult price, "€25" */
     daypass: { d: (n: S, from: S) => `${n} hotels where you can spend a day at the pool or on the beach, from ${from} per adult.` },
+    /** n: places on the places-to-visit page */
+    places: { d: (n: S) => `${n} places that the most-watched Cyprus reels are about: beaches, gorges, ruins and villages, with the point on the map.` },
     best: "Best time to visit",
     sea: "Sea temperature",
   },
@@ -59,6 +61,8 @@ export const portalEn = {
     /** n: town name in the nominative, as the site shows it ("Paphos") */
     weatherIn: (n: S) => `Weather in ${n} by month`,
     dpIn: (n: S) => `Hotel day passes in ${n}`,
+    /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
+    placesIn: (n: S) => `Places to visit: ${n}`,
     /** p: "€25" */
     dpFrom: (p: S) => `from ${p} per adult`,
   },
@@ -81,6 +85,7 @@ export const portalEn = {
     "town-larnaca": "Larnaca's medieval fort on the seafront",
     "town-ayia-napa": "Fishing boats in Ayia Napa harbour",
     "town-omodos": "A church and stone houses in Omodos village",
+    "places-kourion": "The ancient theatre of Kourion above the sea near Limassol",
     "cape-greco-caves": "Sea caves at Cape Greco",
     "daypass-coral-bay-pool": "A hotel pool with palm trees by the sea at Coral Bay near Paphos",
     "bikes-akamas-track": "A dirt track through the Akamas Peninsula, with the sea beyond",
