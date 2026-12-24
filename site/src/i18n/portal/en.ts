@@ -18,6 +18,22 @@ export const portalEn = {
     `This site keeps the practical things in one place: the weather of all ${o.n} towns and villages, right now and month by month; car rental prices from a live search; ${o.food} restaurant pages written from several sources, with the sources listed; ${o.dp} hotels that sell a day at their pools, with the prices they gave us by phone; and ${o.bikes} places to rent a scooter, motorbike or quad, with the rules of the road.`,
   ],
   planH: "Plan your trip",
+  /** Blocks below the section tiles, one per section. Numbers: n, towns, areas: counts; from: "€9"; nd: "32%". */
+  deep: {
+    rent: { k: "Car rental", h: "Pick up at the airport or in town", s: (_n: S) => "car offers", cta: "Search cars",
+      p: (o: { n: S; towns: S; from: S; nd: S }) => `${o.n} offers in ${o.towns} towns from one search, from ${o.from} a day; ${o.nd} of them ask for no deposit. Larnaca and Paphos airports have pages of their own, with the cars you can pick up on arrival.` },
+    places: { k: "Places to visit", h: "Where the reels are filmed", s: (_n: S) => "places", cta: "All places",
+      p: (o: { n: S; areas: S }) => `${o.n} places from the most-watched Cyprus reels on Instagram, in ${o.areas} areas: what you find there, entrance fees, the point on Google Maps and the reels themselves.` },
+    food: { k: "Restaurants", h: "Where to eat, town by town", s: (_n: S) => "restaurants", cta: "All restaurants",
+      p: (o: { n: S; towns: S }) => `${o.n} restaurants in ${o.towns} towns, each written from several sources: its story, what to order, the season, the exact pin on Google Maps and photos from Instagram.` },
+    daypass: { k: "Hotel day passes", h: "A hotel pool for a day", s: (_n: S) => "hotels", cta: "All day passes",
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} hotels in ${o.towns} towns sell a day at their pool or beach without a room, from ${o.from} per adult. The hotels gave us their prices by phone; some quote only on request.` },
+    bikes: { k: "Bikes & quads", h: "Scooters, quads and buggies", s: (_n: S) => "companies", cta: "All companies",
+      p: (o: { n: S; towns: S }) => `${o.n} rental companies in ${o.towns} towns: prices, deposits and the licence they ask for, plus the rules for riding in Cyprus.` },
+    byTown: "By town",
+    byArea: "By area",
+    from: (x: S) => `from ${x}`,
+  },
   entries: {
     weather: { t: "Weather by month", d: (n: S) => `Now and by month for ${n} places, with sea temperature, rain and UV.` },
     rent: { t: "Car rental", d: (from: S) => `Cars from ${from} a day in the towns and at both airports.` },

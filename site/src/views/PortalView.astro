@@ -8,12 +8,12 @@ import Base from "../layouts/Base.astro";
 import { T, PLACES, BASE, islandMonth, fmt, nm, val, urlHome, urlMonth, urlPlace, urlPortal, placeByName, type Lang, type Place } from "../lib/climate";
 import { websiteLd, orgLd, when, islandVerdicts } from "../lib/seo";
 import { urlBest, urlSea } from "../lib/pages";
-import { R as RENT, CITIES, money, urlRent } from "../lib/rental";
-import { F as FOOD, RESTAURANTS, STATS_ON, STATS_PATH, urlFood } from "../lib/food";
+import { R as RENT, CITIES, OFFERS, RENT_PAGES, money, urlRent } from "../lib/rental";
+import { F as FOOD, RESTAURANTS, TOWNS as FOOD_TOWNS, STATS_ON, STATS_PATH, inTown, urlFood, urlTown } from "../lib/food";
 import { FS } from "../lib/foodStats";
-import { B, BIKE_PAGES, COMPANIES, urlBikes } from "../lib/bikes";
-import { DP, DP_PAGES, HOTELS, eur, urlDp } from "../lib/daypass";
-import { PL, SPOTS_PUB, urlPlaces } from "../lib/places";
+import { B, BIKE_PAGES, BTOWNS, COMPANIES, RULES, inBTown, rlt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
+import { DP, DP_PAGES, DP_TOWNS, HOTELS, inDpTown, townName, eur, urlDp } from "../lib/daypass";
+import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -46,12 +46,59 @@ const now = new Date().getMonth(), cur = SEASONS.findIndex((ms) => ms.includes(n
 // Section cards and towns
 const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
-  ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
+  ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
 ];
+// One block per section under the tiles, in the tiles' order: what the section holds, one big number, and links
+// straight into its towns, airports or areas (so crawlers and people reach every landing from the home page).
+type Link = { href: string; label: string; note?: string; air?: boolean };
+type Block = { id: string; k: string; title: string; text: string; stat: string; statLabel: string; href: string; cta: string; groups: { h: string; links: Link[] }[] };
+const dd = h.deep, pctOf = (a: number, b: number) => `${Math.round((100 * a) / b)}%`;
+const blocks: Block[] = [];
+// Latchi has restaurant and bike pages but no weather page of its own (its weather is Polis): its name per language,
+// as the section pages write it.
+const LATCHI: Record<Lang, string> = { en: "Latchi", el: "Λατσί", ru: "Латчи", he: "לאצ'י", pl: "Latchi", de: "Latchi", sv: "Latchi", ro: "Latchi", fr: "Latchi", hu: "Latchi" };
+const secTown = (x: { slug: string; name: string; weather?: string }) => (x.slug === "latchi" ? LATCHI[lang] : x.weather ? townName(x.weather, lang) : x.name);
+if (RENT[lang]) {
+  const r = RENT[lang], label = (slug: string) => r.landing[slug]?.name ?? r.guide[slug]?.name ?? slug;
+  const noDep = Object.values(CITIES).reduce((a, c) => a + (c.counts.noDeposit?.count ?? 0), 0);
+  blocks.push({ id: "rent", k: dd.rent.k, title: dd.rent.h, stat: F(OFFERS), statLabel: dd.rent.s(F(OFFERS)), href: urlRent(lang), cta: dd.rent.cta,
+    text: dd.rent.p({ n: F(OFFERS), towns: F(RENT_PAGES.filter((x) => x.kind === "city").length), from: money(rentFrom, lang), nd: pctOf(noDep, OFFERS) }),
+    groups: [
+      { h: r.ui.airportsH, links: RENT_PAGES.filter((x) => x.kind === "airport").map((x) => ({ href: urlRent(lang, x.slug), label: r.airport[x.slug].name, note: dd.from(money(CITIES[x.city!].airport!.minDay, lang)), air: true })) },
+      { h: dd.byTown, links: RENT_PAGES.filter((x) => x.kind === "city").map((x) => ({ href: urlRent(lang, x.slug), label: townName(x.city!, lang), note: dd.from(money(CITIES[x.city!].minDay, lang)) })) },
+      { h: r.ui.moreH, links: RENT_PAGES.filter((x) => x.kind === "landing" || x.kind === "guide").map((x) => ({ href: urlRent(lang, x.slug), label: label(x.slug) })) },
+    ] });
+}
+if (PL[lang] && SPOTS_PUB.length) {
+  const areas = REGIONS.filter((r) => inRegion(r).length);
+  blocks.push({ id: "places", k: dd.places.k, title: dd.places.h, stat: F(SPOTS_PUB.length), statLabel: dd.places.s(F(SPOTS_PUB.length)), href: urlPlaces(lang), cta: dd.places.cta,
+    text: dd.places.p({ n: F(SPOTS_PUB.length), areas: F(areas.length) }),
+    groups: [{ h: dd.byArea, links: areas.map((r) => ({ href: `${urlPlaces(lang)}#area-${r}`, label: PL[lang].ui.regions[r], note: F(inRegion(r).length) })) }] });
+}
+if (FOOD[lang] && RESTAURANTS.length) {
+  blocks.push({ id: "food", k: dd.food.k, title: dd.food.h, stat: F(RESTAURANTS.length), statLabel: dd.food.s(F(RESTAURANTS.length)), href: urlFood(lang), cta: dd.food.cta,
+    text: dd.food.p({ n: F(RESTAURANTS.length), towns: F(FOOD_TOWNS.length) }),
+    groups: [{ h: dd.byTown, links: [...FOOD_TOWNS.map((x) => ({ href: urlTown(lang, x.slug), label: secTown(x), note: F(inTown(x.slug).length) })),
+      ...(STATS_ON && FS[lang] ? [{ href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 }] : [])] }] });
+}
+if (DP[lang] && DP_PAGES.length) {
+  const dpTowns = DP_TOWNS.filter((x) => inDpTown(x).length);
+  const minIn = (x: string) => { const v = inDpTown(x).map((q) => q.price.adult).filter((n): n is number => n != null); return v.length ? dd.from(eur(Math.min(...v), lang)) : F(inDpTown(x).length); };
+  blocks.push({ id: "daypass", k: dd.daypass.k, title: dd.daypass.h, stat: F(HOTELS.length), statLabel: dd.daypass.s(F(HOTELS.length)), href: urlDp(lang), cta: dd.daypass.cta,
+    text: dd.daypass.p({ n: F(HOTELS.length), towns: F(dpTowns.length), from: eur(dpFrom, lang) }),
+    groups: [{ h: dd.byTown, links: dpTowns.map((x) => ({ href: `${urlDp(lang)}#town-${x}`, label: townName(x, lang), note: minIn(x) })) }] });
+}
+if (B[lang] && BIKE_PAGES.length) {
+  blocks.push({ id: "bikes", k: dd.bikes.k, title: dd.bikes.h, stat: F(COMPANIES.length), statLabel: dd.bikes.s(F(COMPANIES.length)), href: urlBikes(lang), cta: dd.bikes.cta,
+    text: dd.bikes.p({ n: F(COMPANIES.length), towns: F(BTOWNS.length) }),
+    groups: [{ h: dd.byTown, links: [...BTOWNS.map((x) => ({ href: urlBTown(lang, x.slug), label: secTown(x), note: F(inBTown(x.slug).length) })),
+      ...(RULES ? [{ href: urlRules(lang), label: rlt(lang).h }] : [])] }] });
+}
+
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
@@ -80,11 +127,11 @@ const site = websiteLd(Astro.site, lang);
 
     <section class="plan" aria-labelledby="plan-h">
       <h2 id="plan-h" class="big">{h.planH}</h2>
-      <ul class="tiles five">
+      <ul class:list={["tiles", entries.length === 6 ? "three" : "five"]}>
         {entries.map((e) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes="(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw" />
+              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={entries.length === 6 ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
               <h3>{e.title}</h3>
               <p>{e.desc}</p>
             </a>
@@ -97,6 +144,33 @@ const site = websiteLd(Astro.site, lang);
         {STATS_ON && FS[lang] && <a class="btn line" href={urlFood(lang, STATS_PATH)}>{FS[lang]!.h1} {fwd}</a>}
       </p>
     </section>
+
+    {blocks.map((b, i) => (
+      <section class="deep" id={`more-${b.id}`} aria-labelledby={`deep-${b.id}`}>
+        <div class="deep-head">
+          <p class="deep-k"><span class="deep-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>{b.k}</p>
+          <h2 id={`deep-${b.id}`} class="deep-h">{b.title}</h2>
+          <p class="deep-stat"><b>{b.stat}</b> <span>{b.statLabel}</span></p>
+          <p class="deep-p">{b.text}</p>
+          <a class="btn" href={b.href}>{b.cta} {fwd}</a>
+        </div>
+        <div class="deep-links">
+          {b.groups.map((g) => (
+            <nav aria-label={`${b.k}: ${g.h}`}>
+              <p class="deep-gh">{g.h}</p>
+              <ul class:list={["chips2", g.links.some((x) => x.air) && "air"]}>
+                {g.links.map((x) => (
+                  <li><a href={x.href}>
+                    {x.air && <svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z" fill="currentColor" /></svg>}
+                    <span class="cl">{x.label}</span>{x.note && <span class="cn">{x.note}</span>}
+                  </a></li>
+                ))}
+              </ul>
+            </nav>
+          ))}
+        </div>
+      </section>
+    ))}
   </div>
 
   <section class="seasons" aria-labelledby="sea-h">
@@ -197,6 +271,8 @@ const site = websiteLd(Astro.site, lang);
   @media (max-width: 1000px) { .tiles.five { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
   @media (max-width: 640px) { .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .five .tile h3 { font-size: 19px } }
   .five .tile h3 { font-size: 22px }
+  .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
+  @media (max-width: 640px) { .tiles.three { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .three .tile h3 { font-size: 19px } }
   .tiles.six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px }
   @media (max-width: 1000px) { .tiles.six { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
   @media (max-width: 560px) { .tiles.six { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
@@ -211,6 +287,35 @@ const site = websiteLd(Astro.site, lang);
   .tile p.tc { font-size: 13px; line-height: 1.35 }
   .tt { display: flex; gap: 12px; font-size: 13.5px } .tt b { color: var(--ink); font: 800 16px var(--font-caps) }
   .more { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 0 }
+
+  /* Section blocks: one row per section, text on one side and its towns/airports as links on the other. */
+  .deep { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 22px 56px; padding: clamp(28px, 4vw, 48px) 0; border-top: 2px solid var(--ink) }
+  .deep:first-of-type { margin-top: 24px }
+  @media (max-width: 860px) { .deep { grid-template-columns: 1fr } }
+  .deep-head { display: flex; flex-direction: column; align-items: flex-start; gap: 12px }
+  .deep-k { margin: 0; display: flex; align-items: center; gap: 10px; font: 800 14px/1 var(--font-caps); letter-spacing: .12em; text-transform: uppercase; color: var(--green) }
+  .deep-n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--sun); color: var(--ink); letter-spacing: 0 }
+  .deep-h { margin: 0; font: 800 clamp(30px, 3.6vw, 46px)/1.04 var(--font-serif); text-transform: none; letter-spacing: -.01em; color: var(--ink) }
+  .deep-stat { margin: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap }
+  .deep-stat b { font: 800 clamp(40px, 4.4vw, 56px)/1 var(--font-caps); color: var(--green); font-variant-numeric: tabular-nums }
+  .deep-stat span { font-size: 15px; color: var(--muted) }
+  .deep-p { margin: 0; font-size: 17px; max-width: 52ch }
+  .deep-head .btn { margin-top: 4px }
+  .deep-links { display: flex; flex-direction: column; gap: 22px; align-self: center }
+  .deep-gh { margin: 0 0 10px; font: 800 13px/1 var(--font-caps); letter-spacing: .12em; text-transform: uppercase; color: var(--muted) }
+  .chips2 { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px }
+  .chips2 a { display: inline-flex; align-items: baseline; gap: 8px; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; transition: background .2s ease, color .2s ease }
+  .chips2 a:hover { background: var(--ink); color: var(--bg) }
+  .chips2 .cn { font-size: 13px; font-weight: 500; color: var(--muted) }
+  .chips2 a:hover .cn { color: inherit; opacity: .8 }
+  .chips2.air { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px }
+  .chips2.air a { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border-radius: 18px; border: 0; background: var(--green); color: var(--green-ink); font: 800 18px/1.15 var(--font-serif) }
+  .chips2.air a:hover { background: var(--ink); color: var(--bg) }
+  .chips2.air .cl { flex: 1 }
+  .chips2.air .cn { font: 600 13px/1 var(--font-body, inherit); color: var(--sun); white-space: nowrap }
+  .plane { width: 26px; height: 26px; flex: none; transform: rotate(45deg); color: var(--sun) }
+  [dir="rtl"] .plane { transform: rotate(-45deg) }
+  [dir="rtl"] .deep-k, [dir="rtl"] .deep-gh { letter-spacing: 0 }
 
   /* Seasons (Kelowna): sand band, switch, photo with a yellow circle, big season word. */
   .seasons { margin-top: 12px }
