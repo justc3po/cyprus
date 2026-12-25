@@ -62,6 +62,8 @@ const others = c ? list.filter((q) => q.slug !== c.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const postcode = c ? (c.postcode ?? town?.postcode ?? "") : "";
 const foodTown = town && FOOD[lang] ? FOOD_TOWN.get(town.slug) : undefined;
+// Town column of the index table: the weather section's name of the town in this language (Latchi has none: its area's)
+const townLabel = (slug: string) => { const tw = STOWNS.find((x) => x.slug === slug); const p = BY_SLUG.get(slug) ?? (tw?.weather ? BY_SLUG.get(tw.weather) : undefined); return p ? nm(p, lang) : tw?.name ?? slug; };
 const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ...(q.price ? [q.price] : []), ...(q.season === "unknown" ? [] : [q.season === "all-year" ? u.allYear : u.seasonal])];
 ---
 <Base lang={lang} title={title} description={desc} path={urlSpa(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
@@ -138,6 +140,29 @@ const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ..
       </ul>
     </section>
   </> : <>
+    <section class="card tablecard" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote}</p>
+      <div class="tscroll">
+        <table class="sptable">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr>
+            <th scope="col">{ix.cols.place}</th><th scope="col">{ix.cols.town}</th><th scope="col">{ix.cols.type}</th><th scope="col">{ix.cols.price}</th><th scope="col">{ix.cols.season}</th>
+          </tr></thead>
+          <tbody>
+            {STOWNS.flatMap((tw) => inSTown(tw.slug)).map((q) => (
+              <tr>
+                <th scope="row"><a href={urlS(lang, q)}>{q.name}</a></th>
+                <td>{townLabel(q.town)}</td><td>{q.kinds.map((k) => u.kinds[k]).join(", ")}</td>
+                <td class="pr">{st(q, lang).price || q.price || "—"}</td>
+                <td>{q.season === "all-year" ? u.allYear : q.season === "seasonal" ? u.seasonal : "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section aria-labelledby="towns-h" class="hub">
       <h2 id="towns-h">{ix.townsH}</h2>
       <ul class="rlist">
@@ -199,6 +224,10 @@ const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ..
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
   @media (max-width: 900px) { .facts { position: static } }
+  .sptable th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .sptable td, .sptable th[scope="col"] { text-align: start }
+  .sptable tbody :is(th, td) { vertical-align: top }
+  .sptable td.pr { white-space: normal; min-width: 200px; max-width: 300px; font-size: 13.5px; line-height: 1.4 }
 </style>
 <script>
   // "Show photos" next to the map button: loads the Instagram posts of the photos block below (its own button does the

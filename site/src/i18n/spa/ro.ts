@@ -28,6 +28,9 @@ export const spaRo = {
       "Prețurile și programul se schimbă. Fiecare preț de pe aceste pagini are data și sursa lui; înainte să mergi, verifică direct cu locul respectiv și rezervă dacă ți se cere.",
       "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
+    tableH: "Toate spa-urile și saunele, pe scurt",
+    tableNote: "Prețurile sunt cele publicate de fiecare loc, cu data lor. Verifică la locul respectiv înainte să mergi.",
+    cols: { place: "Loc", town: "Oraș", type: "Tip", price: "Prețuri", season: "Deschis" },
   },
   /** home page tile and block */
   portal: {

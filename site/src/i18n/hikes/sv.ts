@@ -39,6 +39,10 @@ export const hikesSv = {
     ],
     sourcesH: "Källor",
     credit: "Leddata: Skogsdepartementet, Republiken Cypern; Cyperns biträdande turistministerium.",
+    tableH: "Alla leder i en tabell",
+    tableNote: "Officiell längd, gångtid och svårighetsgrad från Skogsdepartementet och turistministeriet. Tryck på en led för att öppna dess kort.",
+    tableJump: "Jämför alla leder i en tabell",
+    cols: { trail: "Led", area: "Område", length: "Längd", time: "Tid", level: "Svårighet", route: "Typ", status: "Status" },
   },
   ui: {
     regions: { paphos: "Pafos", latchi: "Akamas och Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nicosia", larnaca: "Larnaca", "ayia-napa": "Ayia Napa och Kap Greco" } as Record<S, S>,

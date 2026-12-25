@@ -47,6 +47,10 @@ export const hikesRo = {
     ],
     sourcesH: "Surse",
     credit: "Date despre trasee: Departamentul Silvic, Republica Cipru; Ministerul Adjunct al Turismului din Cipru.",
+    tableH: "Toate traseele, pe scurt",
+    tableNote: "Lungimea, durata și dificultatea oficiale, de la Departamentul Silvic și Ministerul Adjunct al Turismului. Apasă pe un traseu ca să-i deschizi fișa.",
+    tableJump: "Compară toate traseele într-un singur tabel",
+    cols: { trail: "Traseu", area: "Zonă", length: "Lungime", time: "Durată", level: "Dificultate", route: "Tip", status: "Stare" },
   },
   ui: {
     regions: { paphos: "Paphos", latchi: "Akamas și Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nicosia", larnaca: "Larnaca", "ayia-napa": "Ayia Napa și Capul Greco" } as Record<S, S>,

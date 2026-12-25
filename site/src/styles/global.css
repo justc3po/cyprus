@@ -139,7 +139,12 @@ main:focus { outline: none }
 }
 /* Row headers (first column) look like ordinary first cells. */
 tbody th[scope="row"] { font: 500 14.5px var(--font-body); letter-spacing: 0; text-transform: none; color: var(--ink); text-align: start; border-top: 1px solid var(--line); white-space: nowrap }
-tbody th[scope="row"] a { color: var(--ink); text-decoration: none; font-weight: 500 } tbody th[scope="row"] a:hover { color: var(--green); text-decoration: underline }
+/* Linked names in tables are green with an arrow, so they read as links. */
+tbody th[scope="row"] a { color: var(--green); text-decoration: none; font-weight: 600 } tbody th[scope="row"] a:hover { text-decoration: underline }
+tbody th[scope="row"] a::after { content: "→"; display: inline-block; margin-inline-start: .35em; transition: transform .15s }
+tbody th[scope="row"] a:hover::after { transform: translateX(2px) }
+[dir="rtl"] tbody th[scope="row"] a::after { content: "←" }
+[dir="rtl"] tbody th[scope="row"] a:hover::after { transform: translateX(-2px) }
 tr.cur th[scope="row"] { background: var(--bg); box-shadow: inset 4px 0 0 var(--mustard) }
 /* Anchored targets stop below the sticky site header. */
 [id], .mpanels { scroll-margin-top: 76px }

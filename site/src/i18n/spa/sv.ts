@@ -23,6 +23,9 @@ export const spaSv = {
       "Priser och öppettider ändras. Varje pris på de här sidorna har datum och källa; kontrollera med stället innan du går dit, och boka om de ber om det.",
       "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
     ],
+    tableH: "Alla spa och bastur i en tabell",
+    tableNote: "Priserna är de som varje ställe självt har publicerat, med datum. Kontrollera med stället innan du åker.",
+    cols: { place: "Ställe", town: "Stad", type: "Typ", price: "Priser", season: "Öppet" },
   },
   /** home page tile and block */
   portal: {

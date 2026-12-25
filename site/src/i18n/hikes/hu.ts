@@ -42,6 +42,10 @@ export const hikesHu = {
     ],
     sourcesH: "Források",
     credit: "Az útvonalak adatai: Erdészeti Hivatal, Ciprusi Köztársaság; Ciprusi Turisztikai Helyettes Minisztérium.",
+    tableH: "Az összes túraútvonal egy táblázatban",
+    tableNote: "Hivatalos hossz, menetidő és nehézség az Erdészeti Hivatal és a Turisztikai Helyettes Minisztérium adatai szerint. Egy útvonalra koppintva megnyílik a kártyája.",
+    tableJump: "Az összes útvonal összehasonlítása egy táblázatban",
+    cols: { trail: "Útvonal", area: "Terület", length: "Hossz", time: "Idő", level: "Nehézség", route: "Típus", status: "Állapot" },
   },
   ui: {
     regions: { paphos: "Paphos", latchi: "Akamas és Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nicosia", larnaca: "Larnaca", "ayia-napa": "Ayia Napa és Cape Greko" } as Record<S, S>,

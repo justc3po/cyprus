@@ -40,6 +40,9 @@ export const spaEn = {
       "Prices and hours change. Every price on these pages carries the date and the source it comes from; check with the place before you go, and book where it asks you to.",
       "Photos stay on Instagram. The posts appear on the page only when you press “Show photos”; until then the page loads nothing from Instagram.",
     ],
+    tableH: "All spas and saunas at a glance",
+    tableNote: "Prices as each place published them, with the date. Check with the place before you go.",
+    cols: { place: "Place", town: "Town", type: "Type", price: "Prices", season: "Open" },
   },
   /** home page tile and block */
   portal: {

@@ -24,6 +24,9 @@ export const spaFr = {
       "Les prix et les horaires changent. Chaque prix sur ces pages est accompagné de sa date et de sa source ; vérifiez auprès de l'établissement avant d'y aller, et réservez s'il le demande.",
       "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
+    tableH: "Tous les spas et saunas en un coup d’œil",
+    tableNote: "Les prix tels que chaque lieu les a publiés, avec leur date. Vérifiez auprès du lieu avant d’y aller.",
+    cols: { place: "Lieu", town: "Ville", type: "Type", price: "Prix", season: "Ouverture" },
   },
   /** home page tile and block */
   portal: {

@@ -51,6 +51,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
       <h1>{ix.h1}</h1>
       <p class="lead">{ix.lead(v)}</p>
       {anyClosed && <p class="meta closed-note">{ix.closedNote}</p>}
+      <p class="tjump"><a href="#all-trails">{ix.tableJump} ↓</a></p>
     </div>
   </header>
 
@@ -105,6 +106,33 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
   ))}
   <p class="none card pad" hidden>{ix.none}</p>
 
+  <section class="card tablecard" id="all-trails" aria-labelledby="tbl-h">
+    <h2 id="tbl-h">{ix.tableH}</h2>
+    <p>{ix.tableNote}</p>
+    <div class="tscroll">
+      <table class="htable">
+        <caption class="sr-only">{ix.tableH}</caption>
+        <thead><tr>
+          <th scope="col">{ix.cols.trail}</th><th scope="col">{ix.cols.area}</th><th scope="col">{ix.cols.length}</th><th scope="col">{ix.cols.time}</th>
+          <th scope="col">{ix.cols.level}</th><th scope="col">{ix.cols.route}</th><th scope="col">{ix.cols.status}</th>
+        </tr></thead>
+        <tbody>
+          {regions.flatMap((r) => hikesIn(r)).map((h) => {
+            const [a, b] = hours(h.minutes, lang);
+            return (
+              <tr>
+                <th scope="row"><a href={`#${h.id}`}>{ht(h, lang).name}</a></th>
+                <td>{u.regions[h.region]}</td><td class="n">{u.km(nf.format(h.km))}</td><td class="n">{u.time(a, b)}</td>
+                <td>{u.levels[h.difficulty]}</td><td>{h.loop ? u.loop : u.linear}</td>
+                <td class:list={["st", h.status.kind !== "open" && "shut"]}>{status(h) ?? u.open}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   {faq.length > 0 && <Faq title={ix.faqH} items={faq} />}
 
   <section class="card pad prose" aria-labelledby="how-h">
@@ -158,6 +186,12 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
   .none[hidden] { display: none }
   .sources { padding-inline-start: 20px; font-size: 14.5px }
   @media (max-width: 700px) { .filters { position: static } }
+  .tjump { margin: 10px 0 0; font-weight: 600 } .tjump a { color: var(--green); text-decoration: none } .tjump a:hover { text-decoration: underline }
+  .htable th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .htable td, .htable th[scope="col"] { text-align: start }
+  .htable tbody :is(th, td) { vertical-align: top }
+  .htable td.st { white-space: normal; min-width: 150px; font-size: 13.5px; line-height: 1.4 }
+  .htable td.shut { color: var(--muted) }
 </style>
 <script>
   // Area and difficulty filters: they only hide cards; the hash keeps the chosen area (#area-troodos) so the view can be shared.
@@ -191,6 +225,8 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
       apply();
       if (b.dataset.f === "region") history.replaceState(null, "", st.region === "all" ? location.pathname : `#area-${st.region}`);
     });
+    // A trail picked in the table is shown even if the filters hide its card.
+    document.querySelectorAll<HTMLAnchorElement>(".htable a").forEach((a) => a.addEventListener("click", () => { st.region = "all"; st.level = "all"; apply(); }));
     const m = location.hash.match(/^#area-([a-z-]+)$/);
     if (m && regions.some((r) => r.dataset.region === m[1])) { st.region = m[1]; apply(); }
   }

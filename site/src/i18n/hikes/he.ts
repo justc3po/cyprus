@@ -43,6 +43,10 @@ export const hikesHe = {
     ],
     sourcesH: "מקורות",
     credit: "נתוני השבילים: מחלקת היערות, הרפובליקה של קפריסין; משרד התיירות של קפריסין (Deputy Ministry of Tourism).",
+    tableH: "כל השבילים בטבלה אחת",
+    tableNote: "אורך, זמן הליכה ודרגת קושי רשמיים לפי מחלקת היערות ומשרד התיירות של קפריסין. לחצו על שביל כדי לפתוח את הכרטיס שלו.",
+    tableJump: "השוואת כל השבילים בטבלה אחת",
+    cols: { trail: "שביל", area: "אזור", length: "אורך", time: "זמן", level: "קושי", route: "סוג", status: "מצב" },
   },
   ui: {
     regions: { paphos: "פאפוס", latchi: "אקמאס ופוליס", limassol: "לימסול", troodos: "טרודוס", nicosia: "ניקוסיה", larnaca: "לרנקה", "ayia-napa": "איה נאפה וכף גרקו" } as Record<S, S>,

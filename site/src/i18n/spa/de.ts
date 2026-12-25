@@ -23,6 +23,9 @@ export const spaDe = {
       "Preise und Öffnungszeiten ändern sich. Jeder Preis auf diesen Seiten trägt Datum und Quelle; vor dem Besuch am besten direkt beim Haus nachfragen und buchen, wo das verlangt wird.",
       "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
+    tableH: "Alle Spas und Saunen auf einen Blick",
+    tableNote: "Preise so, wie der jeweilige Ort sie veröffentlicht hat, mit Datum. Vor dem Besuch am besten beim Ort nachfragen.",
+    cols: { place: "Ort", town: "Stadt", type: "Art", price: "Preise", season: "Geöffnet" },
   },
   /** home page tile and block */
   portal: {

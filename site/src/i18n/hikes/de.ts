@@ -39,6 +39,10 @@ export const hikesDe = {
     ],
     sourcesH: "Quellen",
     credit: "Wegdaten: Forstbehörde der Republik Zypern; Vizeministerium für Tourismus der Republik Zypern.",
+    tableH: "Alle Wanderwege auf einen Blick",
+    tableNote: "Offizielle Länge, Gehzeit und Schwierigkeit laut Forstbehörde und Vizeministerium für Tourismus. Ein Tipp auf einen Weg öffnet seine Karte.",
+    tableJump: "Alle Wege in einer Tabelle vergleichen",
+    cols: { trail: "Weg", area: "Gebiet", length: "Länge", time: "Zeit", level: "Schwierigkeit", route: "Verlauf", status: "Status" },
   },
   ui: {
     regions: { paphos: "Paphos", latchi: "Akamas & Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nikosia", larnaca: "Larnaka", "ayia-napa": "Ayia Napa & Kap Greco" } as Record<S, S>,

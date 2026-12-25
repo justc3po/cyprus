@@ -40,6 +40,10 @@ export const hikesFr = {
     ],
     sourcesH: "Sources",
     credit: "Données des sentiers : Département des forêts, République de Chypre ; Vice-ministère du Tourisme de Chypre.",
+    tableH: "Tous les sentiers en un coup d’œil",
+    tableNote: "Longueur, durée de marche et difficulté officielles, selon le Département des forêts et le Vice-ministère du Tourisme. Touchez un sentier pour ouvrir sa fiche.",
+    tableJump: "Comparer tous les sentiers dans un tableau",
+    cols: { trail: "Sentier", area: "Zone", length: "Longueur", time: "Durée", level: "Difficulté", route: "Parcours", status: "État" },
   },
   ui: {
     regions: { paphos: "Paphos", latchi: "Akamas et Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nicosie", larnaca: "Larnaca", "ayia-napa": "Ayia Napa et cap Greco" } as Record<S, S>,

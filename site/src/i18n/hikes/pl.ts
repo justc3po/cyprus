@@ -47,6 +47,10 @@ export const hikesPl = {
     ],
     sourcesH: "Źródła",
     credit: "Dane o szlakach: Departament Leśnictwa Republiki Cypryjskiej; cypryjskie Wiceministerstwo Turystyki.",
+    tableH: "Wszystkie szlaki w jednej tabeli",
+    tableNote: "Oficjalna długość, czas przejścia i trudność według Departamentu Leśnictwa i Wiceministerstwa Turystyki. Kliknij szlak, aby otworzyć jego kartę.",
+    tableJump: "Porównaj wszystkie szlaki w jednej tabeli",
+    cols: { trail: "Szlak", area: "Obszar", length: "Długość", time: "Czas", level: "Trudność", route: "Trasa", status: "Stan" },
   },
   ui: {
     regions: { paphos: "Pafos", latchi: "Akamas i Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nikozja", larnaca: "Larnaka", "ayia-napa": "Ayia Napa i Greco" } as Record<S, S>,

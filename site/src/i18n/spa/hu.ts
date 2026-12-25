@@ -23,6 +23,9 @@ export const spaHu = {
       "Az árak és a nyitvatartás változhatnak. Ezeken az oldalakon minden árnál ott a dátum és a forrás; indulás előtt érdemes magánál a helynél érdeklődni, és foglalni, ha ezt kérik.",
       "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
+    tableH: "Az összes spa és szauna egy táblázatban",
+    tableNote: "Az árak úgy szerepelnek, ahogy az adott hely közzétette, dátummal. Indulás előtt érdemes rákérdezni a helyen.",
+    cols: { place: "Hely", town: "Város", type: "Típus", price: "Árak", season: "Nyitva" },
   },
   /** home page tile and block */
   portal: {

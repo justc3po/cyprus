@@ -58,6 +58,10 @@ export const hikesEn = {
     ],
     sourcesH: "Sources",
     credit: "Trail data: Department of Forests, Republic of Cyprus; Cyprus Deputy Ministry of Tourism.",
+    tableH: "All trails at a glance",
+    tableNote: "Official length, walking time and difficulty from the Department of Forests and Cyprus Tourism. Tap a trail to open its card.",
+    tableJump: "Compare all trails in one table",
+    cols: { trail: "Trail", area: "Area", length: "Length", time: "Time", level: "Difficulty", route: "Route", status: "Status" },
   },
   ui: {
     regions: { paphos: "Paphos", latchi: "Akamas & Polis", limassol: "Limassol", troodos: "Troodos", nicosia: "Nicosia", larnaca: "Larnaca", "ayia-napa": "Ayia Napa & Cape Greco" } as Record<S, S>,
