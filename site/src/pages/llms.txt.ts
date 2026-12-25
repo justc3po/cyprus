@@ -13,6 +13,8 @@ import { DP, HOTELS, ht, townName, urlDp, urlHotel, eur, indexVals } from "../li
 import { PL, SPOTS_PUB, REGIONS, inRegion, st, urlPlaces, spotMaps, indexV } from "../lib/places";
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { SP, STOWNS, inSTown, st as spt, stt, urlSpa, urlSTown, urlS } from "../lib/spa";
+import { BE, BAREAS, inBArea, bet, bat, urlBeaches, urlBArea, urlBeach, beachMaps } from "../lib/beaches";
+import { WI, WAREAS, inWArea, wit, wat, urlWineries, urlWArea, urlWinery } from "../lib/wineries";
 import { pt } from "../lib/portal";
 import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
 
@@ -27,7 +29,7 @@ export const GET: APIRoute = ({ site }) => {
   const lines = [
     "# locals.cy: Cyprus guide",
     "",
-    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}${BAREAS.length ? "beaches, " : ""}${WAREAS.length ? "wineries, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
     `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day, typically (median) €${dIsl?.median} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
     "",
@@ -77,6 +79,24 @@ export const GET: APIRoute = ({ site }) => {
       ...STOWNS.flatMap((q) => [
         `- [${stt(q, "en").h1}](${a(urlSTown("en", q.slug))}): ${stt(q, "en").desc}`,
         ...inSTown(q.slug).map((c) => `  - [${c.name}](${a(urlS("en", c))}): ${spt(c, "en").kicker}`),
+      ]),
+    ] : []),
+    ...(BAREAS.length ? [
+      "",
+      "## Beaches",
+      `- [${BE.en.index.h1}](${a(urlBeaches("en"))}): ${BE.en.index.desc}`,
+      ...BAREAS.flatMap((q) => [
+        `- [${bat(q, "en").h1}](${a(urlBArea("en", q.slug))}): ${bat(q, "en").desc}`,
+        ...inBArea(q.slug).map((b) => `  - [${b.name}](${a(urlBeach("en", b))}): ${bet(b, "en").kicker}; ${BE.en.ui.surfaces[b.surface].toLowerCase()}${b.blueFlag ? `, Blue Flag ${b.blueFlag}` : ""} ([map](${beachMaps(b)}))`),
+      ]),
+    ] : []),
+    ...(WAREAS.length ? [
+      "",
+      "## Wineries",
+      `- [${WI.en.index.h1}](${a(urlWineries("en"))}): ${WI.en.index.desc}`,
+      ...WAREAS.flatMap((q) => [
+        `- [${wat(q, "en").h1}](${a(urlWArea("en", q.slug))}): ${wat(q, "en").desc}`,
+        ...inWArea(q.slug).map((w) => `  - [${w.name}](${a(urlWinery("en", w))}): ${wit(w, "en").kicker}`),
       ]),
     ] : []),
     ...(HOTELS.length ? [

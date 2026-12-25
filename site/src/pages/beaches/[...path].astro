@@ -1,0 +1,9 @@
+---
+import BeachesView from "../../views/BeachesView.astro";
+import { BEACH_PAGES, type BeachPage } from "../../lib/beaches";
+export function getStaticPaths() {
+  return BEACH_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: BeachPage };
+---
+<BeachesView lang="en" page={page} />

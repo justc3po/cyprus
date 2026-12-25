@@ -1,0 +1,9 @@
+---
+import WineriesView from "../../views/WineriesView.astro";
+import { WINERY_PAGES, type WineryPage } from "../../lib/wineries";
+export function getStaticPaths() {
+  return WINERY_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: WineryPage };
+---
+<WineriesView lang="en" page={page} />

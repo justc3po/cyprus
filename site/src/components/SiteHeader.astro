@@ -12,13 +12,17 @@ import { SP, SPA_PAGES, urlSpa } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { PL, SPOTS_PUB, urlPlaces } from "../lib/places";
 import { HK, HIKES_PUB, urlHikes } from "../lib/hikes";
+import { BE, BEACH_PAGES, urlBeaches } from "../lib/beaches";
+import { WI, WINERY_PAGES, urlWineries } from "../lib/wineries";
 
 interface Props { lang: Lang; alt: Partial<Record<Lang, string>>; over?: boolean }
 const { lang, alt, over = false } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
-const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/");
+const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/");
+// With nine or more sections the links take the compact size at every width, so they still fit on a wide screen.
+const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, HK[lang] && HIKES_PUB.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
 ---
 <header class:list={["site", { over }]}>
   <div class="bar">
@@ -26,12 +30,14 @@ const inRent = path.includes("/car-rental/"), inFood = path.includes("/restauran
       <svg viewBox={`-4 -4 ${ISLAND_MINI.w + 8} ${ISLAND_MINI.h + 8}`} width="30" height={Math.round((30 * (ISLAND_MINI.h + 8)) / (ISLAND_MINI.w + 8))} aria-hidden="true"><path d={ISLAND_MINI.d} fill="var(--mustard)" stroke="var(--mustard)" stroke-width="6" stroke-linejoin="round" /></svg>
       <span>{BRAND}</span>
     </a>
-    <nav class="sect" aria-label={t.ui.sections}>
+    <nav class:list={["sect", { many }]} aria-label={t.ui.sections}>
       {R[lang] && <a href={urlRent(lang)} aria-current={inRent ? "true" : undefined}>{R[lang].nav}</a>}
       <a href={urlHome(lang)} aria-current={inWeather ? "true" : undefined}>{t.weather}</a>
       {PL[lang] && SPOTS_PUB.length > 0 && <a href={urlPlaces(lang)} aria-current={inPl ? "true" : undefined}>{PL[lang].nav}</a>}
+      {BE[lang] && BEACH_PAGES.length > 0 && <a href={urlBeaches(lang)} aria-current={inBe ? "true" : undefined}>{BE[lang].nav}</a>}
       {HK[lang] && HIKES_PUB.length > 0 && <a href={urlHikes(lang)} aria-current={inHk ? "true" : undefined}>{HK[lang].nav}</a>}
       {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
+      {WI[lang] && WINERY_PAGES.length > 0 && <a href={urlWineries(lang)} aria-current={inWi ? "true" : undefined}>{WI[lang].nav}</a>}
       {B[lang] && BIKE_PAGES.length > 0 && <a href={urlBikes(lang)} aria-current={inBikes ? "true" : undefined}>{B[lang].nav}</a>}
       {DP[lang] && DP_PAGES.length > 0 && <a href={urlDp(lang)} aria-current={inDp ? "true" : undefined}>{DP[lang].nav}</a>}
       {SP[lang] && SPA_PAGES.length > 0 && <a href={urlSpa(lang)} aria-current={inSpa ? "true" : undefined}>{SP[lang].nav}</a>}
@@ -68,6 +74,7 @@ const inRent = path.includes("/car-rental/"), inFood = path.includes("/restauran
   .sect a { font: 800 15px/1 var(--font-caps); text-transform: uppercase; letter-spacing: .06em; color: var(--ink); text-decoration: none; padding: 10px 12px; border-radius: 999px; white-space: nowrap }
   .sect a:hover { background: var(--sand) }
   @media (max-width: 1400px) { .sect a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em } }
+  @media (min-width: 1401px) { .sect.many a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em } }
   .sect a[aria-current] { background: var(--green); color: var(--green-ink) }
   .over .sect a { color: #fff } .over .sect a:hover { background: rgba(255, 255, 255, .16) }
   .langmenu { position: relative }

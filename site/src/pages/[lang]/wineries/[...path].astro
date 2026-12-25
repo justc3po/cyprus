@@ -1,0 +1,10 @@
+---
+import WineriesView from "../../../views/WineriesView.astro";
+import { WINERY_PAGES, WINERY_LANGS, type WineryPage } from "../../../lib/wineries";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return WINERY_LANGS.filter((l) => l !== "en").flatMap((lang) => WINERY_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: WineryPage };
+---
+<WineriesView lang={Astro.params.lang as Lang} page={page} />
