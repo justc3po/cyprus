@@ -65,6 +65,8 @@ export const hikesSv = {
       desc: "En av de mest kända vandringarna på Cypern: en 3 km lång stig nerför dalen längs Kryos Potamos, Kalla floden, som rinner året runt, mellan den gamla vägen Troodos – Platres och Psilo Dentro ovanför Pano Platres. På vägen passerar den Kalidoniafallet. Från den övre starten till vattenfallet är den en del av den europeiska vandringsleden E4.",
       see: ["Bäcken Kryos Potamos", "Kalidoniafallet (Caledonia)", "Tät skog i en smal dal", "Överfarter över bäcken på stenar"],
       tip: `${WINTER} När den är öppen: börja uppe, 2–3 km från Troodostorget vid den gamla vägen nedanför presidentens sommarresidens, eller nere vid Psilo Dentro nära Pano Platres. Det finns inget dricksvatten och stenarna i bäcken är hala; bäst mars till november.`,
+      photos: "Två reels från promenaden längs bäcken upp till vattenfallet, den ena efter en blöt vinter.",
+      posts: { "DbfWGotIN2A": "Uppför den skuggiga stigen längs bäcken till vattenfallet.", "DYZr9p6MsTh": "Skogsstigen som slutar vid ett vattenfall i full kraft efter en blöt vinter." },
     },
     atalanti: {
       name: "Atalantileden",
@@ -72,6 +74,8 @@ export const hikesSv = {
       desc: "En 14 km lång slinga runt Chionistra, toppen av berget Olympos, på ungefär 1 700–1 800 m, med start och mål vid Troodostorget. Den går genom svarttallar och troodosenar med utsikt över en stor del av ön och är en av geolederna i Troodos geopark.",
       see: ["En en som är ungefär 800 år gammal, en av de största på ön", "Ingången till en stoll i en kromgruva, stängd sedan 1982", "Svarttallskog", "Utsikt åt nästan alla håll"],
       tip: `${WINTER} När den är öppen är mars till november de bästa månaderna. Det finns en kran med dricksvatten 3 km från starten. Efter ungefär 9 km möter stigen vägen Troodos – Prodromos: gå över den och följ skogsvägen ungefär 200 m mot Agios Nikolaos tis Stegis, där en träskylt visar vägen tillbaka till torget.`,
+      photos: "Två reels från tallskogen längs leden, en regnig dag och i snö.",
+      posts: { "DdMYA4sug7o": "Stigen genom tallarna en regnig dag.", "DWl8xG5Ccwn": "Samma del av leden i snö och när allt är grönt." },
     },
     artemis: {
       name: "Artemisleden",
@@ -79,6 +83,8 @@ export const hikesSv = {
       desc: "Cyperns högst belägna led: en 7 km lång slinga runt Chionistra, toppen av berget Olympos, på ungefär 1 850 m. Den är nästan plan och går genom svarttallskog ovanför Atalantileden, och de två går att kombinera där de kommer nära varandra. Den är en geoled i Troodos geopark.",
       see: ["Två svarttallar som är ungefär 500 år gamla", "Rester av provisoriska befästningar som venetianska officerare byggde 1571", "Sällsynta bergsväxter och bergarter", "Utsikt åt alla håll"],
       tip: `${WINTER} Starten ligger vid vägen till Chionistra, 300 m från vägen Troodos – Prodromos. Inget dricksvatten längs vägen; bäst mars till november.`,
+      photos: "En reel från slingan runt toppen, med tallar och vida vyer.",
+      posts: { "C5TOQjBMzoZ": "Slingan runt toppen av Olympos, med tallar och vida vyer." },
     },
     persephone: {
       name: "Persephoneleden",
@@ -86,6 +92,8 @@ export const hikesSv = {
       desc: "En 3 km lång stig som börjar 150 m söder om Troodostorget, i riktning mot polisstationen, och slutar vid en utsiktsplats som heter Makria Kontarka. De första 2 km går genom tät svarttallskog. Den är en del av den europeiska vandringsleden E4.",
       see: ["Svarttallskog", "Vidsträckt utsikt mot söder och sydväst från slutet", "Anslutningar till Pouziaris- och Kalidonialederna"],
       tip: `${WINTER} Den är en enkel sträcka, så räkna med ungefär 2 timmar fram och tillbaka. Svaga lutningar, inget dricksvatten; bäst mars till november.`,
+      photos: "En gruppvandring med hundar och en serie foton från leden.",
+      posts: { "DZVGBYXurUM": "En gruppvandring med hundar och bergsutsikten på vägen.", "DfFg4_vEaiB": "Foton tagna längs leden." },
     },
     "millomeris-waterfall": {
       name: "Leden till Millomerisfallet",
@@ -93,6 +101,8 @@ export const hikesSv = {
       desc: "En 1,2 km lång kommunal stig från Pano Platres ner till Millomerisfallet. Första halvan följer Kryos Potamos genom tät växtlighet; den andra korsar en öppen sluttning med låga buskar och utsikt mot söder.",
       see: ["Millomerisfallet", "Frodig växtlighet längs bäcken", "Öppen bergsbuskmark med utsikt mot söder"],
       tip: "Starten ligger mellan Faneromenikyrkan och centrum av Pano Platres, närmare kyrkan. En grusväg från vägen Platres – Limassol leder också fram till strax före vattenfallet. Brant, med bäcköverfarter och hala stenar, och inget dricksvatten. Den finns inte med på vinterlistan över stängda leder från 17 december 2026.",
+      photos: "Två reels från vattenfallet och den gröna ravinen runt det.",
+      posts: { "Dd6tQgjKz0_": "Det höga vattenfallet nedanför Pano Platres.", "DZFmbDtI2ok": "Vattenfallet och den gröna ravinen runt det." },
     },
     "psilo-dentro-pouziaris": {
       name: "Leden Psilo Dentro – Pouziaris",
@@ -107,6 +117,8 @@ export const hikesSv = {
       desc: "Fyra sammanlänkade leder bildar en 13 km lång slinga längs Madariåsen, mest på 1 400–1 600 m, med utsikt över Troodos, bergskedjan Pentadaktylos, Morfoubukten och sydkusten. Den går genom gyllene ek, cypernceder och kalabrisk tall i Mavra Dasi, de Svarta skogarna, en av de minst påverkade skogarna på ön. Två av lederna ingår i E4.",
       see: ["Utsikt åt alla håll från åsen", "Toppen Adelfoi (1 613 m) och brandtornet på Madari", "Gyllene ek, ett träd som bara växer på Cypern, och cypernceder", "En jättelik kermesek vid en kort sidostig"],
       tip: "Sträckan Doxa soi o Theos – brandtornet på Madari är stängd över vintern sedan 17 december 2026, så hela slingan går inte att gå förrän den öppnar igen. Startpunkter: Doxa soi o Theos vid vägen Kyperounta – Spilia, med en kran med dricksvatten; Moutti tis Choras ovanför Spilia; Selladi tou Karamanli; eller brandtornet. Svår, ungefär 5,5 timmar för hela slingan.",
+      photos: "En reel från en dag på den klippiga åsen.",
+      posts: { "C1v9buTIsLI": "En dag på slingans klippiga ås." },
     },
     "teisia-tis-madaris": {
       name: "Leden Teisia tis Madaris",
@@ -114,6 +126,8 @@ export const hikesSv = {
       desc: "En 3 km lång slinga som börjar strax nedanför brandtornet på Madari på toppen Adelfoi (1 613 m). Den går förbi höga klippväggar och ovanliga bergarter och är en geoled i Troodos geopark.",
       see: ["Höga klippväggar längs stigen", "Geologiskt intressanta bergarter", "Utsikt över Mesaoriaslätten och Morfoubukten", "Brandtornet på Madari"],
       tip: `${WINTER} Med bil tar du vägen Chandria – Polystypos mot toppen Adelfoi, 3 km; de sista 800 m till starten är grusväg. Skogsdepartementet klassar den som medelsvår, Cyprus Tourism som svår.`,
+      photos: "En reel från slingans smala, klippiga början, dess bänkar och utsiktsplatser.",
+      posts: { "Dg9sbBPoaQq": "Den smala, klippiga början, bänkarna och utsiktsplatserna." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – brandtornet på Madari",
@@ -121,6 +135,8 @@ export const hikesSv = {
       desc: "En 3,8 km lång stig som stiger ungefär 270 m från Doxa soi o Theos, mellan Kyperounta och Spilia, till brandtornet på Madari. Den är en av de fyra lederna i slingan längs Madariåsen och en del av E4.",
       see: ["Madariåsen och utsikten därifrån", "Gyllene ek och tallskog", "Brandtornet nära toppen Adelfoi"],
       tip: `${WINTER} Doxa soi o Theos ligger 2 km från Kyperounta och 5 km från Spilia och har en kran med dricksvatten. Leden är en enkel sträcka: gå tillbaka samma väg eller ordna med upphämtning nära brandtornet.`,
+      photos: "Två reels från brandtornet på toppen, den ena i solnedgången ovanför molnen.",
+      posts: { "DP6m_l-ClOE": "Solnedgång ovanför molnen vid brandtornet.", "DDVF7AxsO_2": "Utsikten från brandtornet på toppen." },
     },
     livadi: {
       name: "Livadileden",
@@ -170,6 +186,8 @@ export const hikesSv = {
       desc: "En 4,3 km lång nedstigning från trakten av Trooditissaklostret till byn Foini, ungefär 400 m lägre, mest längs en skogsväg. Ungefär 3 km från klostret passerar den Chantarafallet.",
       see: ["Chantarafallet", "Rik bergsvegetation", "Utsikt över Foini"],
       tip: "Starten ligger vid vägen Platres – Prodromos nära Trooditissaklostret, eller så går du leden uppför från Foini. Skogsvägen är öppen för bilar, så se upp för trafik. Inget dricksvatten; bäst mars till november. Den finns inte med på vinterlistan över stängda leder från 17 december 2026.",
+      photos: "En vandring från Prodromos till Foini och ett foto av Chantarafallet, som leden passerar.",
+      posts: { "DZQPsyZsT1g": "En vandring från Prodromos förbi Trooditissa till Foini, med ett dopp vid Chantarafallet.", "Db20VvLiFus": "Chantarafallet nära Foini." },
     },
     chrysovrysi: {
       name: "Chrysovrysileden",
@@ -184,6 +202,8 @@ export const hikesSv = {
       desc: "En 2,5 km lång stig som korsar en sluttning väster om Kato Amiantos och följer floden genom tät växtlighet till parken i Amiantos. Den passerar ett restaurerat gömställe för EOKA-krigare.",
       see: ["Bäcken Loumata ton Aeton", "Ett restaurerat EOKA-gömställe", "Frodig växtlighet längs bäcken"],
       tip: `${WINTER} Starten ligger vid vägen mellan Kato Amiantos och SEK:s semesterläger; byvägarna gör att du kan gå en slinga. Leden korsar floden, som har högt vatten på vintern; bäst april till november.`,
+      photos: "Två reels från den gröna bäckdalen, dess vatten och stenar.",
+      posts: { "DWRjLKRCGwj": "Den gröna bäckdalen vid Amiantos.", "DerAOedoSmb": "Vatten, stenar och skog längs leden." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Leden Panagia tou Araka – Stavros tou Agiasmati",
@@ -191,6 +211,8 @@ export const hikesSv = {
       desc: "En 7 km lång stig mellan två av de målade kyrkorna i Unescovärldsarvet i Troodos: Panagia tou Araka vid Lagoudera, från 1192, och Stavros tou Agiasmati, från 1494. Den går genom tallskog, vinodlingar och mandellundar längs gamla kallmurar.",
       see: ["Panagia tou Araka och dess fresker från 1100-talet", "En ek som är ungefär 700 år gammal vid kyrkans ingång", "Stavros tou Agiasmati, 8 km från Platanistasa", "Utsikt över Kionia, Morfouslätten, Pentadaktylos, Olympos och Madari"],
       tip: "Enkel sträcka, ungefär 3 timmar; börja vid vilken kyrka du vill. Stavros tou Agiasmati har öppet 10.00–17.00 varje dag enligt Skogsdepartementet. Stigen ansluter till lederna Lagoudera – Agros – Madari.",
+      photos: "En reel från den lugna stigen mellan de två målade kyrkorna.",
+      posts: { "DVwkwnbCW-l": "Den lugna stigen mellan de två målade kyrkorna." },
     },
     "agia-eirini-limeria": {
       name: "Leden Agia Eirini – Limeria",
@@ -205,6 +227,8 @@ export const hikesSv = {
       desc: "En 3,8 km lång slinga runt Xyliatosdammen, ungefär 2 km söder om byn, längs reservoarens högsta vattenlinje.",
       see: ["Reservoaren från alla håll", "Dammens rastplats, som nås via trappor"],
       tip: "Börja ovanför dammens bräddavlopp eller vid rastplatsen. Den finns inte med på vinterlistan över stängda leder från 17 december 2026.",
+      photos: "Två reels från reservoaren: när den svämmar över efter vårregnen och när den är låg och sedan full igen.",
+      posts: { "DWv7BsaDYWr": "Dammen svämmar över i ett stort vattenfall efter vårregnen.", "DfUqkO8gw1Y": "Reservoaren låg och sedan full igen, med stigen längs stranden och skogen." },
     },
 
     // ───── Akamas & Polis ─────
@@ -214,6 +238,8 @@ export const hikesSv = {
       desc: "En 7,5 km lång slinga från Afrodites bad, väster om Latchi, upp i Akamasskogen och tillbaka. Den stiger ungefär 300 m, passerar Moutti tis Sotiras och ruinerna av Pyrgos tis Rigainas, Drottningens torn, och har utsikt över Chrysochoubukten.",
       see: ["Afrodites bad och Akamas botaniska trädgård vid starten", "Pyrgos tis Rigainas, ruiner som kan ha hört till ett medeltida kloster", "En flera hundra år gammal ek nära ruinerna", "Utsikt över Kap Arnaoutis, Polis och Pafosskogen"],
       tip: "Från 9 november till 31 december 2026 är sträckan från Moutti tis Sotiras via Kakoskali till badet stängd för arbeten på skogsvägen; kolla om det finns ett nytt meddelande innan du går i januari. Kranarna längs vägen har inte dricksvatten, så ta med eget. Stenigt på sina ställen; går att vandra året runt.",
+      photos: "Två reels från slingan och dess utsikt över Akamaskusten.",
+      posts: { "DZb4FIDIzf3": "Slingan från Afrodites bad med utsikt över kusten.", "DZmx9bANFA2": "Kustutsikt och utsiktsplatsen med bänken på vägen." },
     },
     adonis: {
       name: "Adonisleden",
@@ -221,6 +247,8 @@ export const hikesSv = {
       desc: "En 7,5 km lång slinga som börjar 400 m före Afrodites bad på vägen från Latchi och stiger ungefär 280 m upp i Akamasskogen. Sträckan till Pyrgos tis Rigainas delar den med Aphroditeleden, och den är en del av E4.",
       see: ["Pyrgos tis Rigainas, ruinerna av Drottningens torn", "En flera hundra år gammal ek vid ruinerna", "Källan Kefalovrysia", "Utsikt över Polis, Pafosskogen och Akamas"],
       tip: "De sista 400 m följer vägen tillbaka till starten. Kranen vid Kefalovrysia har inte dricksvatten. Stenigt och halt på sina ställen. Den närliggande Aphroditeleden är delvis stängd till 31 december 2026.",
+      photos: "En reel från slingan med en avstickare till utsiktsplatsen Moutti tis Sotiras.",
+      posts: { "DWBuZL3jdA0": "Slingan med en avstickare till utsiktsplatsen Moutti tis Sotiras." },
     },
     "avakas-gorge": {
       name: "Leden genom Avakasravinen",
@@ -228,6 +256,8 @@ export const hikesSv = {
       desc: "En ravin som bäcken Avgas har skurit ut i kalkstenen i sydvästra Akamas, nära Toxeftrabukten. Den markerade vandringen går ungefär 1,1 km in i ravinen, där väggarna sluter sig över huvudet.",
       see: ["Lodräta kalkstensväggar", "Bäckfåran som du går i", "Akamasklint, en sällsynt växt som bara finns här", "Toxeftrabukten nära starten"],
       tip: "Stängd sedan 6 december 2025 efter stenras och högt vattenstånd, och fortfarande stängd. Den som går in gör det på egen risk: i mars 2026 fick 31 vandrare räddas där. När den öppnar igen, kolla vädret först, eftersom vattnet stiger snabbt vid oväder.",
+      photos: "Två reels inifrån ravinen, filmade innan den stängdes.",
+      posts: { "DNGEdEZo6PB": "Promenad mellan ravinens höga kalkstensväggar.", "DcX0KRIob1t": "Vägen från parkeringen in i ravinen." },
     },
     smigies: {
       name: "Smigiesleden",
@@ -235,6 +265,8 @@ export const hikesSv = {
       desc: "Två slingor från rastplatsen Smigies, 2,5 km väster om Neo Chorio: en kort på 2,5 km och en lång på 7,5 km. Båda passerar brandtornet Piana och har utsikt över Larabukten i väster och Chrysochoubukten i öster. Leden är en del av E4.",
       see: ["Utsikt över Larabukten, Latchi, Polis och Pafosskogen", "Gamla gruvor och övergivna brännugnar på den långa slingan", "Tät Akamasskog", "Brandtornet Piana"],
       tip: "Dricksvatten vid rastplatsen; kranen vid Kefalovrysia på den långa slingan har inte dricksvatten. Källorna anger den långa slingan till 6 eller 7,5 km och 2 till 3 timmar. Stenigt och halt på sina ställen; går att vandra året runt.",
+      photos: "En reel från en promenad med hund på den korta slingan.",
+      posts: { "DaTBuGTMKEP": "En promenad med hund på den korta slingan." },
     },
     pissouromoutti: {
       name: "Pissouromouttileden",
@@ -251,6 +283,8 @@ export const hikesSv = {
       desc: "En 17 km lång stig på sex timmar genom Pafosskogen från Kaminaria till Vretsia, som förbinder tre medeltida stenbroar: Elia, Kelefos och Roudias. Utsikten är vidsträckt nästan hela vägen.",
       see: ["Broarna Elia, Kelefos och Roudias", "Arminoudammen", "Rastplatsen Pera Vasa, där en del av stammen från en jättetall visas", "Saouris, en gård som tillhör Kykkosklostret, och dess grotta", "En utsiktsplats för gamar"],
       tip: "Lång och svår, och källorna nämner inget dricksvatten, så ta med gott om vatten. Du kan gå den i etapper: Kaminaria – Eliabron 3,2 km (1 tim), Elia – Kelefos 3,9 km (2 tim), Kelefos – Roudias 6,9 km (2 tim), Roudias – Vretsia 3 km (1 tim). Den är en enkel sträcka, så ordna transport.",
+      photos: "En reel från Eliabron och infraröda foton av två av broarna.",
+      posts: { "DXEQRACCPma": "Den enbågiga Eliabron över floden.", "DafwFO8DIFZ": "Infraröda foton av broarna Kelefos och Elia i skogen." },
     },
     "vouni-panagias": {
       name: "Leden Vouni Panagias",
@@ -265,6 +299,8 @@ export const hikesSv = {
       desc: "En 7,1 km lång stig genom nationalskogsparken ovanför Petra tou Romiou, mest på skogsvägar, med klippan i sikte nästan hela vägen. Den slutar vid en parkering i parkens västra kant.",
       see: ["Petra tou Romiou, enligt legenden platsen där Afrodite föddes", "Kustbuskmark och Skogsdepartementets nya planteringar", "Parkens rastplats, med dricksvatten och toaletter"],
       tip: "Börja vid turistpaviljongen vid klippan på kustvägen. Skogsvägarna gör att du kan gå kortare eller längre slingor, och parken nås också från grannanläggningen Aphrodite Hills.",
+      photos: "En reel från Afrodites klippa och kusten nedanför leden.",
+      posts: { "DWlFCCoAZ3M": "Afrodites klippa och kusten." },
     },
     ezousa: {
       name: "Ezousaleden",
@@ -288,6 +324,8 @@ export const hikesSv = {
       desc: "En 11 km lång stig i Limassolskogen som börjar i bergen vid vägen Parekklisia – Kellaki och går ner ungefär 550 m till Germasogeiadammen. Den går en kort bit längs floden Kyparissia och genom sällsynta naturliga bestånd av cypresser med utbredda grenar.",
       see: ["Naturlig cypresskog", "En kort sträcka längs floden Kyparissia", "Utsikt över Germasogeiadammen och Limassol"],
       tip: "Starten nås via grus- och skogsvägar från vägen Parekklisia – Kellaki. Mycket brant nedför i början. Till dammen är den en enkel sträcka, så ordna transport tillbaka; en 3,7 km lång slinga från samma start tar ungefär 1,5 timme.",
+      photos: "Ett foto från toppen över reservoaren, hamnen och saltsjön.",
+      posts: { "DItqbLhozXT": "Utsikten från toppen över reservoaren, Limassols hamn och saltsjön." },
     },
     "apollon-hylates-kourion": {
       name: "Leden Apollon Hylates, Kourion",
@@ -295,6 +333,8 @@ export const hikesSv = {
       desc: "En 2 km lång stig som börjar mitt emot Apollon Hylates helgedom, väster om Kourion, korsar buskmark med mastixbuskar, en och enstaka tallar och passerar Kourions antika stadion. Den slutar på en kulle bredvid basilikan utanför stadsmuren.",
       see: ["Kourions antika stadion", "Utsikt över den antika staden på sluttningen mittemot", "Episkopistranden nedanför", "Mastixbuskar, en och enstaka tallar"],
       tip: "Stigen är gratis; helgedomen och Kourion har egna biljetter och öppettider. Ungefär 40 minuter enkel väg.",
+      photos: "Foton från Apollon Hylates helgedom, där leden går.",
+      posts: { "DPqmsYCjCsu": "Ruinerna av Apollon Hylates helgedom." },
     },
 
     // ───── Nicosia ─────
@@ -311,6 +351,8 @@ export const hikesSv = {
       desc: "En 3 km lång kommunal stig som börjar 500 m från Machairasklostret och går ner till byn Lazanias, över floden Pedieos. Den är en del av E4 och fortsätter som den 2 km långa leden Lazanias – Fikardou.",
       see: ["Floden Pedieos och dess växter", "Machairasklostret nära starten", "Byn Fikardou, 2 km längre fram på E4"],
       tip: "Skogsdepartementet klassar den som svår. Enkel sträcka, ungefär 1 timme; lägg till leden Lazanias – Fikardou för en längre vandring.",
+      photos: "En reel från en klubbvandring från Machairas ner till Lazanias.",
+      posts: { "DT8fkixDZle": "En klubbvandring från Machairas ner till Lazanias, över floden." },
     },
 
     // ───── Larnaca ─────
@@ -320,6 +362,8 @@ export const hikesSv = {
       desc: "En 3 km lång stig som börjar vid kyrkan Agia Varvara vid foten av Stavrovouni och leder uppför berget mot klostret på toppen. Den ingår i ett nät av sammanlänkade leder på ungefär 20 km runt berget.",
       see: ["Utsikt över Mesaoriaslätten, Larnaca och Nicosia", "Rikt växt- och fågelliv", "Anslutningen till leden Stavrovouni – Anglisides, med utsikt över Larnacas flygplats och saltsjön"],
       tip: "Stavrovouniklostret släpper bara in män. Enkel sträcka, ungefär 1 timme; gå tillbaka samma väg eller via en annan led i nätet.",
+      photos: "En reel från tallsluttningarna nedanför Stavrovouniklostret i gyllene timmen.",
+      posts: { "DYl3VINFOhR": "Tallsluttningar och utsikt i gyllene timmen nedanför klostret." },
     },
     oroklini: {
       name: "Oroklinileden",
@@ -334,6 +378,8 @@ export const hikesSv = {
       desc: "En 2 km lång kommunal stig mellan den arkeologiska platsen Choirokoitia, en av de viktigaste neolitiska bosättningarna och ett Unescovärldsarv, och byn med samma namn.",
       see: ["Den neolitiska bosättningen Choirokoitia", "Byn Choirokoitia", "Kyrkorna Agios Fanourios och Agios Nektarios nära starten"],
       tip: "Börja vid vägen till Choirokoitia strax efter den arkeologiska platsens parkering, eller gå åt andra hållet från byn. Själva platsen kräver biljett.",
+      photos: "Ett foto från leden vid den neolitiska bosättningen.",
+      posts: { "DdJht3ViKoc": "Leden vid den neolitiska bosättningen." },
     },
     "lefkara-metamorfosis": {
       name: "Leden Lefkara – Metamorfosis tou Sotiros",
@@ -350,6 +396,8 @@ export const hikesSv = {
       desc: "En 4 km lång stig längs den klippiga kusten i nationalskogsparken Kap Greco, mellan kyrkan Agioi Anargyroi och havsgrottorna i Ayia Napa. Den passerar det naturliga valvet Kamara tou Koraka och går nedanför kullen Kavos.",
       see: ["Kamara tou Koraka, Korpens valv", "Havsgrottorna, med fossil av havsdjur", "Kyrkan Agioi Anargyroi, byggd över en havsgrotta", "Vilda orkidéer på vintern och våren"],
       tip: "Börja i vilken ände du vill; leden är en enkel sträcka. Lätt och mestadels plan, stenig på sina ställen, med lite skugga och inget dricksvatten. Går att vandra året runt.",
+      photos: "Reels från de vita klipporna och havsgrottorna och från kapellet Agioi Anargyroi.",
+      posts: { "DKo-V-WImgV": "De vita klipporna och havsgrottorna.", "DeRvG5DKs_8": "Det vita och blå kapellet Agioi Anargyroi på klipporna." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Leden Konnoi – Agioi Anargyroi",
@@ -357,6 +405,8 @@ export const hikesSv = {
       desc: "En 4,8 km lång slinga från Konnosbukten längs kusten till kyrkan Agioi Anargyroi och besökscentret vid Kap Greco, och tillbaka. Den ansluter till nationalskogsparkens andra leder.",
       see: ["Utsikt över Konnosbukten", "Kyrkan Agioi Anargyroi och dess havsgrotta", "Valvet Kamara tou Koraka", "Vilda orkidéer på vintern och våren"],
       tip: "Börja vid Konnosbukten, vid kyrkan Agioi Anargyroi eller på besökscentrets parkering. Lätt, ungefär 2 timmar; inget dricksvatten och lite skugga.",
+      photos: "Foton från kuststigen från Konnosbukten till kapellet.",
+      posts: { "DfuHWiNDDxV": "Kuststigen från Konnosbukten till kapellet Agioi Anargyroi." },
     },
     "konnoi-cyclops-cave": {
       name: "Leden Konnoi – Cyclops Cave",
@@ -364,6 +414,8 @@ export const hikesSv = {
       desc: "En 1,7 km lång slinga från parkeringen vid Konnosbukten längs den karga kusten till Kyklopens grotta, tillbaka på en parallell stig.",
       see: ["Kyklopens grotta", "Utsikt över Konnosbukten och kyrkan Agioi Anargyroi", "En sträcka längs stranden"],
       tip: "Lätt, ungefär 45 minuter. Inget dricksvatten.",
+      photos: "En reel från den korta stigen över klipporna och ett foto av Kyklopens grotta.",
+      posts: { "DcMGFzvAlua": "Den korta stigen från Konnosbukten över klipporna till grottan.", "CQtkepBtzDF": "Klippformationen Kyklopens grotta." },
     },
     "aphrodite-cape-greco": {
       name: "Aphroditeleden (Kap Greco)",
@@ -371,6 +423,8 @@ export const hikesSv = {
       desc: "En 2 km lång promenad från besökscentret i nationalskogsparken Kap Greco runt en låg kulle mot udden. Skogsdepartementet anger den som en enkel sträcka; Cyprus Tourism beskriver den som en slinga.",
       see: ["Naturliga grottor med gamla kallmurar, förr använda som fållor för djur", "Utsikt mot Kap Grecos udde", "Vilda orkidéer på vintern och våren", "Valvet Kamara tou Koraka"],
       tip: "Börja på besökscentrets parkering. Lätt, ungefär 1 timme; inget dricksvatten.",
+      photos: "Foton från leden i parken vid Kap Greco.",
+      posts: { "DQZ1hLxCLLf": "Foton från leden i parken." },
     },
     "kavos-cape-greco": {
       name: "Kavosleden (Kap Greco)",

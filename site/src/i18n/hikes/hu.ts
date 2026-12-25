@@ -68,6 +68,8 @@ export const hikesHu = {
       desc: "Ciprus egyik legismertebb túrája: 3 km-es ösvény a Kryos Potamos, vagyis a Hideg-folyó egész évben vizes völgyében lefelé, a régi Troodos – Platres út és a Pano Platres falu fölötti Psilo Dentro között. Útközben elhalad a Kalidonia-vízesés mellett. A felső kiindulóponttól a vízesésig az E4 európai távolsági útvonal része.",
       see: ["A Kryos Potamos patak", "A Kalidonia (Caledonia) vízesés", "Sűrű erdő egy szűk völgyben", "Átkelések a patakon, kőről kőre lépve"],
       tip: `${WINTER} Amikor nyitva van: indulhat fentről, a Troodos tértől 2–3 km-re, a régi úton az elnöki nyári rezidencia alatt, vagy lentről, Psilo Dentro felől, Pano Platres falu közelében. Ivóvíz nincs, a patak kövei csúszósak; márciustól novemberig a legjobb.`,
+      photos: "Két reel a patak menti sétáról fel a vízeséshez, az egyik egy csapadékos tél után.",
+      posts: { "DbfWGotIN2A": "Fel az árnyas patak menti ösvényen a vízeséshez.", "DYZr9p6MsTh": "Az erdei ösvény egy bővizű vízesésnél ér véget egy csapadékos tél után." },
     },
     atalanti: {
       name: "Atalanti tanösvény",
@@ -75,6 +77,8 @@ export const hikesHu = {
       desc: "14 km-es körút a Chionistra, az Olympos-hegy csúcsa körül, kb. 1700–1800 m magasan; a Troodos téren kezdődik és ott is ér véget. Feketefenyő- és Troodos-hegységi borókaerdőn vezet át, a sziget nagy részére nyíló kilátással, és a Troodos Geopark egyik geotúra-útvonala.",
       see: ["Egy kb. 800 éves boróka, a sziget egyik legnagyobbja", "Egy 1982 óta bezárt krómbánya tárójának bejárata", "Feketefenyő-erdő", "Kilátás szinte minden irányba"],
       tip: `${WINTER} Amikor nyitva van, márciustól novemberig a legjobb. A kiindulóponttól 3 km-re ivóvizes csap van. Kb. 9 km után az ösvény eléri a Troodos – Prodromos utat: keljen át rajta, és menjen kb. 200 m-t az erdei úton az Agios Nikolaos tis Stegis templom felé, ahol fa útjelző tábla mutatja a visszautat a térre.`,
+      photos: "Két reel az ösvény menti fenyőerdőből, egy esős napon és hóban.",
+      posts: { "DdMYA4sug7o": "Az ösvény a fenyők között egy esős napon.", "DWl8xG5Ccwn": "Ugyanaz az ösvényszakasz hóban és a zöld évszakban." },
     },
     artemis: {
       name: "Artemis tanösvény",
@@ -82,6 +86,8 @@ export const hikesHu = {
       desc: "Ciprus legmagasabban fekvő túraútvonala: 7 km-es körút a Chionistra, az Olympos-hegy csúcsa körül, kb. 1850 m magasan. Szinte végig sík, feketefenyő-erdőben halad az Atalanti tanösvény fölött, és ahol a kettő közel kerül egymáshoz, össze is köthetők. A Troodos Geopark geotúra-útvonala.",
       see: ["Két kb. 500 éves feketefenyő", "Velencei tisztek által 1571-ben emelt rögtönzött erődítések maradványai", "Ritka hegyi növények és kőzetek", "Kilátás minden irányba"],
       tip: `${WINTER} A kiindulópont a Chionistra csúcsra vezető úton van, 300 m-re a Troodos – Prodromos úttól. Útközben nincs ivóvíz; márciustól novemberig a legjobb.`,
+      photos: "Egy reel a csúcs körüli körútról, fenyőkkel és széles kilátással.",
+      posts: { "C5TOQjBMzoZ": "Körút az Olympos csúcsa körül, fenyőkkel és széles kilátással." },
     },
     persephone: {
       name: "Persephone tanösvény",
@@ -89,6 +95,8 @@ export const hikesHu = {
       desc: "3 km-es ösvény, amely a Troodos tértől 150 m-re délre, a rendőrség felé indul, és a Makria Kontarka nevű kilátópontnál ér véget. Az első 2 km sűrű feketefenyő-erdőn vezet át. Az E4 európai távolsági útvonal része.",
       see: ["Feketefenyő-erdő", "Széles kilátás délre és délnyugatra az ösvény végéről", "Csatlakozás a Pouziaris és a Kalidonia tanösvényhez"],
       tip: `${WINTER} Egyirányú, ezért oda-vissza kb. 2 órával érdemes számolni. Enyhe emelkedők, ivóvíz nincs; márciustól novemberig a legjobb.`,
+      photos: "Csoportos túra kutyákkal és egy fotósorozat az ösvényről.",
+      posts: { "DZVGBYXurUM": "Csoportos túra kutyákkal és útközben a hegyi kilátás.", "DfFg4_vEaiB": "Fotók az ösvény mentén." },
     },
     "millomeris-waterfall": {
       name: "Millomeris vízesés tanösvény",
@@ -96,6 +104,8 @@ export const hikesHu = {
       desc: "1,2 km-es községi ösvény Pano Platres falutól le a Millomeris-vízeséshez. Első fele a Kryos Potamos patakot követi sűrű növényzetben, a második nyílt, alacsony bozóttal benőtt hegyoldalon halad, déli kilátással.",
       see: ["A Millomeris-vízesés", "Buja patakparti növényzet", "Nyílt hegyi bozótos, déli kilátással"],
       tip: "A kiindulópont a Faneromeni templom és Pano Platres falu központja között van, közelebb a templomhoz. A Platres – Limassol útról egy földút is a vízesés közelébe vezet. Meredek, patakátkelésekkel és csúszós kövekkel, ivóvíz nincs. Nem szerepel a 2026. december 17-i téli lezárási listán.",
+      photos: "Két reel a vízesésről és a körülötte lévő zöld szurdokról.",
+      posts: { "Dd6tQgjKz0_": "A magas vízesés Pano Platres falu alatt.", "DZFmbDtI2ok": "A vízesés és a körülötte lévő zöld szurdok." },
     },
     "psilo-dentro-pouziaris": {
       name: "Psilo Dentro – Pouziaris tanösvény",
@@ -110,6 +120,8 @@ export const hikesHu = {
       desc: "Négy összekapcsolt ösvény 13 km-es körutat alkot a Madari-gerincen, többnyire 1400–1600 m magasan, kilátással a Troodos-hegységre, a Pentadaktylos-hegységre, a Morphou-öbölre és a déli partra. Aranytölgy, ciprusi cédrus és kalábriai fenyő között halad a Mavra Dasi, vagyis a Fekete-erdők területén, a sziget egyik legérintetlenebb erdejében. Két szakasza az E4 része.",
       see: ["Körpanoráma a gerincről", "Az Adelfoi-csúcs (1613 m) és a Madari tűzfigyelő torony", "Az aranytölgy, amely csak Cipruson nő, és a ciprusi cédrus", "Egy óriás kermesztölgy egy rövid mellékösvényen"],
       tip: "A Doxa soi o Theos – Madari tűzfigyelő torony szakasz 2026. december 17-e óta a tél idejére le van zárva, így a teljes kör az újranyitásig nem járható be. Kiindulópontok: Doxa soi o Theos a Kyperounta – Spilia úton, ivóvizes csappal; Moutti tis Choras Spilia falu fölött; Selladi tou Karamanli; vagy a tűzfigyelő torony. Nehéz, a teljes kör kb. 5,5 óra.",
+      photos: "Egy reel egy napról a sziklás gerincen.",
+      posts: { "C1v9buTIsLI": "Egy nap a körút sziklás gerincén." },
     },
     "teisia-tis-madaris": {
       name: "Teisia tis Madaris tanösvény",
@@ -117,6 +129,8 @@ export const hikesHu = {
       desc: "3 km-es körút, amely közvetlenül a Madari tűzfigyelő torony alól indul az Adelfoi-csúcson (1613 m). Magas sziklafalak és különleges kőzetek mellett halad, és a Troodos Geopark geotúra-útvonala.",
       see: ["Magas sziklafalak az ösvény mentén", "Geológiailag érdekes kőzetek", "Kilátás a Mesaoria-síkságra és a Morphou-öbölre", "A Madari tűzfigyelő torony"],
       tip: `${WINTER} Autóval a Chandria – Polystypos úton kell az Adelfoi-csúcs felé menni 3 km-t; a kiindulópontig vezető utolsó 800 m földút. Az Erdészeti Hivatal közepesnek, a Cyprus Tourism nehéznek minősíti.`,
+      photos: "Egy reel a körút keskeny, sziklás kezdetéről, padjairól és kilátópontjairól.",
+      posts: { "Dg9sbBPoaQq": "A keskeny, sziklás kezdet, a padok és a kilátópontok." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – Madari tűzfigyelő torony",
@@ -124,6 +138,8 @@ export const hikesHu = {
       desc: "3,8 km-es ösvény, amely kb. 270 m-t emelkedik a Kyperounta és Spilia között fekvő Doxa soi o Theos nevű helytől a Madari tűzfigyelő toronyig. A Madari-gerinc körút négy ösvényének egyike, és az E4 része.",
       see: ["A Madari-gerinc és kilátása", "Aranytölgy- és fenyőerdő", "A tűzfigyelő torony az Adelfoi-csúcs közelében"],
       tip: `${WINTER} Doxa soi o Theos 2 km-re van Kyperounta falutól és 5 km-re Spilia falutól, és ivóvizes csap is van itt. Egyirányú: ugyanazon az ösvényen lehet visszajönni, vagy érdemes megszervezni, hogy a torony közelében autóval várják.`,
+      photos: "Két reel a csúcson álló tűzfigyelő toronytól, az egyik naplementében a felhők fölött.",
+      posts: { "DP6m_l-ClOE": "Naplemente a felhők fölött a tűzfigyelő toronynál.", "DDVF7AxsO_2": "A kilátás a csúcson álló tűzfigyelő toronyból." },
     },
     livadi: {
       name: "Livadi tanösvény",
@@ -173,6 +189,8 @@ export const hikesHu = {
       desc: "4,3 km-es ereszkedő a Trooditissa-kolostor közeléből Foini faluig, kb. 400 m-rel lejjebb, többnyire erdei úton. A kolostortól kb. 3 km-re elhalad a Chantara-vízesés mellett.",
       see: ["A Chantara-vízesés", "Gazdag hegyi növényzet", "Kilátás Foini falura"],
       tip: "A kiindulópont a Platres – Prodromos úton, a Trooditissa-kolostor közelében van, de Foini falu felől felfelé is bejárható. Az erdei úton autók is közlekednek, ezért figyeljen a forgalomra. Ivóvíz nincs; márciustól novemberig a legjobb. Nem szerepel a 2026. december 17-i téli lezárási listán.",
+      photos: "Túra Prodromos falutól Foini faluig és egy fotó a Chantara-vízesésről, amely mellett az ösvény elhalad.",
+      posts: { "DZQPsyZsT1g": "Túra Prodromos falutól Trooditissa érintésével Foini faluig, egy fürdéssel a Chantara-vízesésnél.", "Db20VvLiFus": "A Chantara-vízesés Foini falu közelében." },
     },
     chrysovrysi: {
       name: "Chrysovrysi tanösvény",
@@ -187,6 +205,8 @@ export const hikesHu = {
       desc: "2,5 km-es ösvény, amely Kato Amiantos falutól nyugatra keresztezi a hegyoldalt, majd sűrű növényzetben követi a folyót Amiantos falu parkjáig. Elhalad az EOKA harcosainak egyik helyreállított rejtekhelye mellett.",
       see: ["A Loumata ton Aeton patak", "Egy helyreállított EOKA-rejtekhely", "Buja patakparti növényzet"],
       tip: `${WINTER} A kiindulópont a Kato Amiantos és a SEK üdülőtábor közötti úton van; a falu útjain körúttá lehet bővíteni. Az ösvény átkel a folyón, amelynek télen magas a vízállása; áprilistól novemberig a legjobb.`,
+      photos: "Két reel a zöld patakvölgyről, a vizéről és a szikláiról.",
+      posts: { "DWRjLKRCGwj": "A zöld patakvölgy Amiantos falunál.", "DerAOedoSmb": "Víz, sziklák és erdő az ösvény mentén." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Panagia tou Araka – Stavros tou Agiasmati tanösvény",
@@ -194,6 +214,8 @@ export const hikesHu = {
       desc: "7 km-es ösvény a Troodos-hegység UNESCO-világörökségi festett templomai közül kettő között: a Lagoudera faluban álló, 1192-ből való Panagia tou Araka és az 1494-ből való Stavros tou Agiasmati között. Fenyőerdőn, szőlőkön és mandulaligeteken halad át, régi szárazkő falak mentén.",
       see: ["A Panagia tou Araka és 12. századi freskói", "Egy kb. 700 éves tölgy a templom bejáratánál", "A Stavros tou Agiasmati, 8 km-re Platanistasa falutól", "Kilátás a Kionia-hegyre, a Morphou-síkságra, a Pentadaktylos-hegységre, az Olympos-hegyre és a Madari-gerincre"],
       tip: "Egyirányú, kb. 3 óra; bármelyik templomtól indulhat. Az Erdészeti Hivatal szerint a Stavros tou Agiasmati naponta 10:00 és 17:00 között tart nyitva. Az ösvény csatlakozik a Lagoudera – Agros – Madari útvonalakhoz.",
+      photos: "Egy reel a két festett templom közötti csendes ösvényről.",
+      posts: { "DVwkwnbCW-l": "A csendes ösvény a két festett templom között." },
     },
     "agia-eirini-limeria": {
       name: "Agia Eirini – Limeria tanösvény",
@@ -208,6 +230,8 @@ export const hikesHu = {
       desc: "3,8 km-es körút a Xyliatos-gát körül, a falutól kb. 2 km-re délre, amely a víztározó legmagasabb vízszintjének vonalát követi.",
       see: ["A víztározó minden oldalról", "A gát lépcsőn megközelíthető piknikezőhelye"],
       tip: "A kiindulópont a gát túlfolyója fölött vagy a piknikezőhelynél van. Nem szerepel a 2026. december 17-i téli lezárási listán.",
+      photos: "Két reel a víztározóról: ahogy a tavaszi esők után túlcsordul, és ahogy apad, majd újra megtelik.",
+      posts: { "DWv7BsaDYWr": "A gát a tavaszi esők után nagy vízesésként csordul túl.", "DfUqkO8gw1Y": "A víztározó alacsony vízszinttel, majd újra telve, a tóparti ösvénnyel és az erdővel." },
     },
 
     // ───── Akamas & Polis ─────
@@ -217,6 +241,8 @@ export const hikesHu = {
       desc: "7,5 km-es körút Aphrodité fürdőjétől, Latchi falutól nyugatra, fel az Akamas-félsziget erdejébe és vissza. Kb. 300 m-t emelkedik, érinti a Moutti tis Sotiras nevű helyet és a Pyrgos tis Rigainas, vagyis a Királyné tornya romjait, és kilátás nyílik róla a Chrysochou-öbölre.",
       see: ["Aphrodité fürdője és az Akamas-félsziget botanikus kertje a kiindulópontnál", "A Pyrgos tis Rigainas romjai, amelyek talán egy középkori kolostorhoz tartoztak", "Egy több száz éves tölgy a romok közelében", "Kilátás az Arnaoutis-fokra, Polis városára és a Paphos-erdőre"],
       tip: "2026. november 9-től december 31-ig a Moutti tis Sotiras – Kakoskali – Aphrodité fürdője szakasz erdeiút-építés miatt le van zárva; januárban indulás előtt érdemes megnézni, van-e új közlemény. Az útközbeni csapokból nem ivóvíz folyik, ezért vigyen magával vizet. Helyenként sziklás; egész évben bejárható.",
+      photos: "Két reel a körútról és az Akamas-félsziget partjára nyíló kilátásról.",
+      posts: { "DZb4FIDIzf3": "A körút Aphrodité fürdőjétől, kilátással a partra.", "DZmx9bANFA2": "Kilátás a partra és a pados kilátópont útközben." },
     },
     adonis: {
       name: "Adonis tanösvény",
@@ -224,6 +250,8 @@ export const hikesHu = {
       desc: "7,5 km-es körút, amely a Latchi felől érkező úton 400 m-rel Aphrodité fürdője előtt indul, és kb. 280 m-t emelkedik az Akamas-félsziget erdejébe. A Pyrgos tis Rigainas romjaiig tartó szakasz közös az Aphrodite tanösvénnyel, és az útvonal az E4 része.",
       see: ["A Pyrgos tis Rigainas, a Királyné tornyának romjai", "Egy több száz éves tölgy a romok mellett", "A Kefalovrysia-forrás", "Kilátás Polis városára, a Paphos-erdőre és az Akamas-félszigetre"],
       tip: "Az utolsó 400 m az úton vezet vissza a kiindulópontra. A Kefalovrysia-forrásnál lévő csapból nem ivóvíz folyik. Helyenként sziklás és csúszós. A szomszédos Aphrodite tanösvény 2026. december 31-ig részben le van zárva.",
+      photos: "Egy reel a körútról, kitérővel a Moutti tis Sotiras kilátóponthoz.",
+      posts: { "DWBuZL3jdA0": "A körút kitérővel a Moutti tis Sotiras kilátóponthoz." },
     },
     "avakas-gorge": {
       name: "Avakas-szurdok tanösvény",
@@ -231,6 +259,8 @@ export const hikesHu = {
       desc: "Az Avgas patak által az Akamas-félsziget délnyugati részének mészkövébe vágott szurdok, a Toxeftra-öböl közelében. A jelzett útvonal kb. 1,1 km mélyen vezet be a szurdokba, ahol a falak a fej fölött összezárulnak.",
       see: ["Függőleges mészkőfalak", "A patakmeder, amelyben halad az ösvény", "Az Akamas-félszigeti imola, egy ritka növény, amely csak itt nő", "A Toxeftra-öböl a kiindulópont közelében"],
       tip: "2025. december 6-a óta lezárva kőomlások és magas vízállás miatt, és továbbra is zárva van. Aki bemegy, saját felelősségére teszi: 2026 márciusában 31 túrázót kellett onnan kimenteni. Ha újra megnyitják, előbb nézze meg az időjárást, mert vihar idején a víz gyorsan megárad.",
+      photos: "Két reel a szurdok belsejéből, a lezárás előtt forgatva.",
+      posts: { "DNGEdEZo6PB": "Séta a szurdok magas mészkőfalai között.", "DcX0KRIob1t": "Az út a parkolótól a szurdokba." },
     },
     smigies: {
       name: "Smigies tanösvény",
@@ -238,6 +268,8 @@ export const hikesHu = {
       desc: "Két körút a Smigies piknikezőhelytől, Neo Chorio falutól 2,5 km-re nyugatra: egy rövid, 2,5 km-es és egy hosszú, 7,5 km-es. Mindkettő érinti a Piana tűzfigyelő tornyot, és nyugatra a Lara-öbölre, keletre a Chrysochou-öbölre néz. Az útvonal az E4 része.",
       see: ["Kilátás a Lara-öbölre, Latchi falura, Polis városára és a Paphos-erdőre", "Régi bányák és elhagyott égetőkemencék a hosszú körön", "Az Akamas-félsziget sűrű erdeje", "A Piana tűzfigyelő torony"],
       tip: "Ivóvíz a piknikezőhelyen; a hosszú körön, a Kefalovrysia-forrásnál lévő csap vize nem iható. A források a hosszú kört 6 vagy 7,5 km-esnek és 2–3 órásnak adják meg. Helyenként sziklás és csúszós; egész évben bejárható.",
+      photos: "Egy reel a rövid körútról, kutyával bejárva.",
+      posts: { "DaTBuGTMKEP": "A rövid körút, kutyával bejárva." },
     },
     pissouromoutti: {
       name: "Pissouromoutti tanösvény",
@@ -254,6 +286,8 @@ export const hikesHu = {
       desc: "17 km-es, hatórás ösvény a Paphos-erdőn át Kaminaria falutól Vretsia faluig, amely három középkori kőhidat köt össze: az Elia, a Kelefos és a Roudias hidat. Az út nagy részén széles a kilátás.",
       see: ["Az Elia, a Kelefos és a Roudias híd", "Az Arminou-gát", "A Pera Vasa piknikezőhely, ahol egy óriásfenyő törzsének egy darabja látható", "Saouris, a Kykkos-kolostor tanyája és barlangja", "Keselyű-megfigyelőhely"],
       tip: "Hosszú és nehéz, és a források nem említenek ivóvizet, ezért vigyen bőven. Szakaszokban is bejárható: Kaminaria – Elia híd 3,2 km (1 óra), Elia – Kelefos 3,9 km (2 óra), Kelefos – Roudias 6,9 km (2 óra), Roudias – Vretsia 3 km (1 óra). Egyirányú, ezért érdemes megszervezni a szállítást.",
+      photos: "Egy reel az Elia hídról és infravörös fotók a hidak közül kettőről.",
+      posts: { "DXEQRACCPma": "Az egyívű Elia híd a folyó fölött.", "DafwFO8DIFZ": "Infravörös fotók a Kelefos és az Elia hídról az erdőben." },
     },
     "vouni-panagias": {
       name: "Vouni Panagias tanösvény",
@@ -268,6 +302,8 @@ export const hikesHu = {
       desc: "7,1 km-es ösvény a Petra tou Romiou fölötti nemzeti erdőparkban, többnyire erdei utakon, ahonnan a szikla szinte végig látszik. A park nyugati szélén lévő parkolónál ér véget.",
       see: ["A Petra tou Romiou, a legenda szerint Aphrodité születésének helye", "Part menti bozótos és az Erdészeti Hivatal új telepítései", "A park piknikezőhelye ivóvízzel és mosdókkal"],
       tip: "A kiindulópont a szikla melletti turisztikai pavilonnál van, a parti úton. Az erdei utakon rövidebb vagy hosszabb körök is tehetők, és a park a szomszédos Aphrodite Hills üdülőtelep felől is megközelíthető.",
+      photos: "Egy reel az Aphrodité-szikláról és az ösvény alatti partról.",
+      posts: { "DWlFCCoAZ3M": "Az Aphrodité-szikla és a part." },
     },
     ezousa: {
       name: "Ezousa túraútvonal",
@@ -291,6 +327,8 @@ export const hikesHu = {
       desc: "11 km-es ösvény a Limassol-erdőben, amely a Parekklisia – Kellaki út menti dombokról indul, és kb. 550 m-t ereszkedik a Germasogeia-gátig. Rövid ideig a Kyparissia folyó mentén halad, és szétterülő ágú ciprusfák ritka természetes állományain vezet át.",
       see: ["Természetes ciprusfaerdő", "Rövid szakasz a Kyparissia folyó mentén", "Kilátás a Germasogeia-gátra és Limassol városára"],
       tip: "A kiindulópont a Parekklisia – Kellaki útról letérve földutakon és erdei utakon érhető el. Az elején nagyon meredek lejtő. A gátig egyirányú, ezért érdemes megszervezni a visszautat; ugyanonnan egy 3,7 km-es körút is indul, kb. 1,5 óra.",
+      photos: "Egy fotó a csúcsról a víztározóra, a kikötőre és a sóstóra.",
+      posts: { "DItqbLhozXT": "Kilátás a csúcsról a víztározóra, Limassol kikötőjére és a sóstóra." },
     },
     "apollon-hylates-kourion": {
       name: "Apollon Hylates tanösvény, Kourion",
@@ -298,6 +336,8 @@ export const hikesHu = {
       desc: "2 km-es ösvény, amely Kourion romvárosától nyugatra, az Apollon Hylates-szentéllyel szemben indul, masztixfás, borókás bozótoson és szórványos fenyők között halad át, és elhalad Kourion ókori stadionja mellett. A városfalakon kívüli bazilika melletti dombon ér véget.",
       see: ["Kourion ókori stadionja", "Kilátás a szemközti lejtőn fekvő ókori városra", "Az Episkopi strand odalent", "Masztixfa, boróka és szórványos fenyők"],
       tip: "Az ösvény ingyenes; a szentélynek és Kourion romvárosának saját jegye és nyitvatartása van. Egy irányban kb. 40 perc.",
+      photos: "Fotók az Apollon Hylates-szentélyről, amely mellett az ösvény halad.",
+      posts: { "DPqmsYCjCsu": "Az Apollon Hylates-szentély romjai." },
     },
 
     // ───── Nicosia ─────
@@ -314,6 +354,8 @@ export const hikesHu = {
       desc: "3 km-es községi ösvény, amely a Machairas-kolostortól 500 m-re indul, és a Pedieos folyón átkelve lemegy Lazanias faluig. Az E4 része, és a 2 km-es Lazanias – Fikardou tanösvényként folytatódik.",
       see: ["A Pedieos folyó és növényzete", "A Machairas-kolostor a kiindulópont közelében", "Fikardou falu, 2 km-rel tovább az E4-en"],
       tip: "Az Erdészeti Hivatal nehéznek minősíti. Egyirányú, kb. 1 óra; hosszabb túrához hozzá lehet venni a Lazanias – Fikardou tanösvényt.",
+      photos: "Egy reel egy klubtúráról Machairas felől le Lazanias faluig.",
+      posts: { "DT8fkixDZle": "Klubtúra Machairas felől le Lazanias faluig, átkelve a folyón." },
     },
 
     // ───── Larnaca ─────
@@ -323,6 +365,8 @@ export const hikesHu = {
       desc: "3 km-es ösvény, amely a Stavrovouni-domb lábánál álló Agia Varvara templomtól indul, és felfelé vezet a csúcson álló kolostor felé. A domb körüli, mintegy 20 km-es összefüggő ösvényhálózat része.",
       see: ["Kilátás a Mesaoria-síkságra, Larnaca és Nicosia városára", "Gazdag vadon élő növény- és madárvilág", "Csatlakozás a Stavrovouni – Anglisides tanösvényhez, kilátással Larnaca repülőterére és a sóstóra"],
       tip: "A Stavrovouni-kolostorba csak férfiak léphetnek be. Egyirányú, kb. 1 óra; ugyanazon az úton vagy a hálózat egy másik ösvényén lehet visszajönni.",
+      photos: "Egy reel a Stavrovouni-kolostor alatti fenyves lejtőkről az aranyórában.",
+      posts: { "DYl3VINFOhR": "Fenyves lejtők és kilátás az aranyórában a kolostor alatt." },
     },
     oroklini: {
       name: "Oroklini tanösvény",
@@ -337,6 +381,8 @@ export const hikesHu = {
       desc: "2 km-es községi ösvény Choirokoitia régészeti lelőhelye, az egyik legjelentősebb neolitikus település és UNESCO-világörökségi helyszín, valamint az azonos nevű falu között.",
       see: ["A Choirokoitia neolitikus település", "Choirokoitia falu", "Az Agios Fanourios és az Agios Nektarios templom a kiindulópont közelében"],
       tip: "A kiindulópont a Choirokoitia felé vezető úton van, közvetlenül a régészeti lelőhely parkolója után, de a falu felől fordítva is bejárható. Magához a lelőhelyhez jegy kell.",
+      photos: "Egy fotó az ösvényről a neolitikus település mellett.",
+      posts: { "DdJht3ViKoc": "Az ösvény a neolitikus település mellett." },
     },
     "lefkara-metamorfosis": {
       name: "Lefkara – Metamorfosis tou Sotiros tanösvény",
@@ -353,6 +399,8 @@ export const hikesHu = {
       desc: "4 km-es ösvény a Cape Greko nemzeti erdőpark sziklás partján, az Agioi Anargyroi templom és Ayia Napa tengeri barlangjai között. Elhalad a Kamara tou Koraka természetes sziklaív mellett, és a Kavos-domb alatt vezet.",
       see: ["A Kamara tou Koraka, vagyis a Holló-ív", "A tengeri barlangok, tengeri élőlények kövületeivel", "Az Agioi Anargyroi templom, amely egy tengeri barlang fölé épült", "Vadorchideák télen és tavasszal"],
       tip: "Bármelyik végéről indulhat; egyirányú. Könnyű és többnyire sík, helyenként sziklás, kevés árnyékkal, ivóvíz nincs. Egész évben bejárható.",
+      photos: "Reelek a fehér sziklákról és a tengeri barlangokról, valamint az Agioi Anargyroi kápolnáról.",
+      posts: { "DKo-V-WImgV": "A fehér sziklák és a tengeri barlangok.", "DeRvG5DKs_8": "A fehér-kék Agioi Anargyroi kápolna a sziklákon." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Konnoi – Agioi Anargyroi tanösvény",
@@ -360,6 +408,8 @@ export const hikesHu = {
       desc: "4,8 km-es körút a Konnos-öböltől a part mentén az Agioi Anargyroi templomig és a Cape Greko látogatóközpontjáig, majd vissza. Csatlakozik a nemzeti erdőpark többi ösvényéhez.",
       see: ["Kilátás a Konnos-öbölre", "Az Agioi Anargyroi templom és tengeri barlangja", "A Kamara tou Koraka sziklaív", "Vadorchideák télen és tavasszal"],
       tip: "Indulhat a Konnos-öböltől, az Agioi Anargyroi templomtól vagy a látogatóközpont parkolójától. Könnyű, kb. 2 óra; ivóvíz nincs, árnyék kevés.",
+      photos: "Fotók a part menti ösvényről a Konnos-öböltől a kápolnáig.",
+      posts: { "DfuHWiNDDxV": "A part menti ösvény a Konnos-öböltől az Agioi Anargyroi kápolnáig." },
     },
     "konnoi-cyclops-cave": {
       name: "Konnoi – Küklopsz-barlang tanösvény",
@@ -367,6 +417,8 @@ export const hikesHu = {
       desc: "1,7 km-es körút a Konnos-öböl parkolójától a tagolt parton át a Küklopsz-barlangig, visszafelé egy párhuzamos ösvényen.",
       see: ["A Küklopsz-barlang", "Kilátás a Konnos-öbölre és az Agioi Anargyroi templomra", "Egy szakasz a strand mentén"],
       tip: "Könnyű, kb. 45 perc. Ivóvíz nincs.",
+      photos: "Egy reel a sziklákon át vezető rövid ösvényről és egy fotó a Küklopsz-barlangról.",
+      posts: { "DcMGFzvAlua": "A rövid ösvény a Konnos-öböltől a sziklákon át a barlangig.", "CQtkepBtzDF": "A Küklopsz-barlang sziklaképződménye." },
     },
     "aphrodite-cape-greco": {
       name: "Aphrodite tanösvény (Cape Greko)",
@@ -374,6 +426,8 @@ export const hikesHu = {
       desc: "2 km-es séta a Cape Greko nemzeti erdőpark látogatóközpontjától egy alacsony domb körül a fok csúcsa felé. Az Erdészeti Hivatal egyirányúként tartja nyilván, a Cyprus Tourism körútként írja le.",
       see: ["Természetes barlangok régi szárazkő falakkal, amelyeket egykor állatkarámként használtak", "Kilátás a Cape Greko csúcsára", "Vadorchideák télen és tavasszal", "A Kamara tou Koraka sziklaív"],
       tip: "A kiindulópont a látogatóközpont parkolója. Könnyű, kb. 1 óra; ivóvíz nincs.",
+      photos: "Fotók az ösvényről a Cape Greko parkban.",
+      posts: { "DQZ1hLxCLLf": "Fotók az ösvényről a parkban." },
     },
     "kavos-cape-greco": {
       name: "Kavos tanösvény (Cape Greko)",

@@ -73,6 +73,8 @@ export const hikesPl = {
       desc: "Jedna z najbardziej znanych tras na Cyprze: 3-kilometrowa ścieżka w dół doliny Kryos Potamos, Zimnej Rzeki, która płynie przez cały rok, między starą drogą Troodos – Platres a Psilo Dentro nad Pano Platres. Po drodze mija wodospad Kalidonia. Od górnego startu do wodospadu jest częścią europejskiego szlaku E4.",
       see: ["Potok Kryos Potamos", "Wodospad Kalidonia (Caledonia)", "Gęsty las w wąskiej dolinie", "Przejścia przez potok po kamieniach"],
       tip: `${WINTER} Gdy jest otwarty: start na górze, 2–3 km od placu Troodos przy starej drodze poniżej letniej rezydencji prezydenta, albo na dole, w Psilo Dentro koło Pano Platres. Nie ma wody pitnej, a kamienie w potoku są śliskie; najlepiej od marca do listopada.`,
+      photos: "Dwie rolki z wędrówki wzdłuż potoku do wodospadu, jedna po deszczowej zimie.",
+      posts: { "DbfWGotIN2A": "Podejście zacienioną ścieżką wzdłuż potoku do wodospadu.", "DYZr9p6MsTh": "Leśna ścieżka kończy się przy pełnym wody wodospadzie po deszczowej zimie." },
     },
     atalanti: {
       name: "Szlak Atalanti",
@@ -80,6 +82,8 @@ export const hikesPl = {
       desc: "14-kilometrowa pętla wokół Chionistry, szczytu góry Olimp, na wysokości około 1700–1800 m, z początkiem i końcem na placu Troodos. Prowadzi przez lasy sosny czarnej i jałowca troodoskiego z widokami na dużą część wyspy i jest jednym ze szlaków geologicznych Geoparku Troodos.",
       see: ["Jałowiec liczący około 800 lat, jeden z największych na wyspie", "Wejście do sztolni kopalni chromu, zamkniętej od 1982 roku", "Las sosny czarnej", "Widoki niemal we wszystkich kierunkach"],
       tip: `${WINTER} Gdy jest otwarty, najlepsze miesiące to marzec–listopad. Kran z wodą pitną jest 3 km od startu. Po około 9 km ścieżka dochodzi do drogi Troodos – Prodromos: przejdź przez nią i idź około 200 m drogą leśną w stronę Agios Nikolaos tis Stegis, gdzie drewniany drogowskaz pokazuje drogę z powrotem na plac.`,
+      photos: "Dwie rolki z sosnowego lasu na szlaku: w deszczowy dzień i w śniegu.",
+      posts: { "DdMYA4sug7o": "Ścieżka wśród sosen w deszczowy dzień.", "DWl8xG5Ccwn": "Ten sam odcinek szlaku w śniegu i w zielonej porze roku." },
     },
     artemis: {
       name: "Szlak Artemis",
@@ -87,6 +91,8 @@ export const hikesPl = {
       desc: "Najwyżej położony szlak na Cyprze: 7-kilometrowa pętla wokół Chionistry, wierzchołka góry Olimp, na wysokości około 1850 m. Jest niemal płaska i biegnie przez las sosny czarnej powyżej szlaku Atalanti; w miejscach, gdzie oba szlaki się zbliżają, można je połączyć. To szlak geologiczny Geoparku Troodos.",
       see: ["Dwie sosny czarne liczące około 500 lat", "Pozostałości prowizorycznych umocnień zbudowanych przez weneckich oficerów w 1571 roku", "Rzadkie rośliny górskie i skały", "Widoki we wszystkich kierunkach"],
       tip: `${WINTER} Start przy drodze na Chionistrę, 300 m od drogi Troodos – Prodromos. Po drodze nie ma wody pitnej; najlepiej od marca do listopada.`,
+      photos: "Rolka z pętli wokół szczytu, z sosnami i rozległymi widokami.",
+      posts: { "C5TOQjBMzoZ": "Pętla wokół szczytu Olimpu, z sosnami i rozległymi widokami." },
     },
     persephone: {
       name: "Szlak Persephone",
@@ -94,6 +100,8 @@ export const hikesPl = {
       desc: "3-kilometrowa ścieżka, która zaczyna się 150 m na południe od placu Troodos, w stronę posterunku policji, i kończy w punkcie widokowym Makria Kontarka. Pierwsze 2 km biegną przez gęsty las sosny czarnej. Jest częścią europejskiego szlaku E4.",
       see: ["Las sosny czarnej", "Szerokie widoki na południe i południowy zachód z końca szlaku", "Połączenia ze szlakami Pouziaris i Kalidonia"],
       tip: `${WINTER} To szlak w jedną stronę, więc tam i z powrotem licz około 2 godzin. Łagodne nachylenia, brak wody pitnej; najlepiej od marca do listopada.`,
+      photos: "Grupowa wędrówka z psami i seria zdjęć ze szlaku.",
+      posts: { "DZVGBYXurUM": "Grupowa wędrówka z psami i górskie widoki po drodze.", "DfFg4_vEaiB": "Zdjęcia zrobione na szlaku." },
     },
     "millomeris-waterfall": {
       name: "Szlak do wodospadu Millomeris",
@@ -101,6 +109,8 @@ export const hikesPl = {
       desc: "1,2-kilometrowa ścieżka gminna z Pano Platres w dół do wodospadu Millomeris. Pierwsza połowa biegnie wzdłuż Kryos Potamos przez gęstą roślinność, druga przecina otwarte zbocze z niskimi zaroślami i widokami na południe.",
       see: ["Wodospad Millomeris", "Bujna roślinność nad potokiem", "Otwarte górskie zarośla z widokiem na południe"],
       tip: "Start między kościołem Faneromeni a centrum Pano Platres, bliżej kościoła. Do miejsca tuż przed wodospadem prowadzi też droga gruntowa od drogi Platres – Limassol. Stromo, z przejściami przez potok i śliskimi kamieniami, bez wody pitnej. Szlaku nie ma na liście zimowych zamknięć z 17 grudnia 2026 roku.",
+      photos: "Dwie rolki z wodospadu i otaczającego go zielonego wąwozu.",
+      posts: { "Dd6tQgjKz0_": "Wysoki wodospad poniżej Pano Platres.", "DZFmbDtI2ok": "Wodospad i otaczający go zielony wąwóz." },
     },
     "psilo-dentro-pouziaris": {
       name: "Szlak Psilo Dentro – Pouziaris",
@@ -115,6 +125,8 @@ export const hikesPl = {
       desc: "Cztery połączone szlaki tworzą 13-kilometrową pętlę wzdłuż grzbietu Madari, głównie na wysokości 1400–1600 m, z widokami na Troodos, pasmo Pentadaktylos, zatokę Morfou i południowe wybrzeże. Prowadzi przez dąb złoty, cedr cypryjski i sosnę kalabryjską w Mavra Dasi, Czarnych Lasach, jednych z najmniej przekształconych lasów wyspy. Dwa z jej szlaków są częścią E4.",
       see: ["Widoki dookoła z grzbietu", "Szczyt Adelfoi (1613 m) i wieża obserwacyjna przeciwpożarowa Madari", "Dąb złoty, drzewo rosnące tylko na Cyprze, i cedr cypryjski", "Ogromny dąb kermesowy przy krótkiej ścieżce bocznej"],
       tip: "Odcinek Doxa soi o Theos – wieża Madari jest zamknięty na zimę od 17 grudnia 2026 roku, więc do jego otwarcia nie da się przejść całej pętli. Starty: Doxa soi o Theos przy drodze Kyperounta – Spilia, z kranem z wodą pitną; Moutti tis Choras nad Spilią; Selladi tou Karamanli; albo wieża obserwacyjna. Trudny, około 5,5 godziny na całą pętlę.",
+      photos: "Rolka z jednego dnia na skalistym grzbiecie.",
+      posts: { "C1v9buTIsLI": "Dzień na skalistym grzbiecie, którym biegnie pętla." },
     },
     "teisia-tis-madaris": {
       name: "Szlak Teisia tis Madaris",
@@ -122,6 +134,8 @@ export const hikesPl = {
       desc: "3-kilometrowa pętla, która zaczyna się tuż poniżej wieży obserwacyjnej przeciwpożarowej Madari na szczycie Adelfoi (1613 m). Biegnie obok wysokich urwisk i nietypowych skał i jest szlakiem geologicznym Geoparku Troodos.",
       see: ["Wysokie urwiska wzdłuż ścieżki", "Skały interesujące pod względem geologicznym", "Widoki na równinę Mesaoria i zatokę Morfou", "Wieża obserwacyjna przeciwpożarowa Madari"],
       tip: `${WINTER} Samochodem jedź drogą Chandria – Polystypos w stronę szczytu Adelfoi, 3 km; ostatnie 800 m do startu to droga gruntowa. Departament Leśnictwa ocenia szlak jako średni, Cyprus Tourism jako trudny.`,
+      photos: "Rolka z wąskiego, skalistego początku pętli, jej ławek i punktów widokowych.",
+      posts: { "Dg9sbBPoaQq": "Wąski, skalisty początek, ławki i punkty widokowe." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – wieża Madari",
@@ -129,6 +143,8 @@ export const hikesPl = {
       desc: "3,8-kilometrowa ścieżka, która wspina się o około 270 m z Doxa soi o Theos, między Kyperountą a Spilią, do wieży obserwacyjnej przeciwpożarowej na Madari. To jeden z czterech szlaków pętli grzbietem Madari i część E4.",
       see: ["Grzbiet Madari i widoki z niego", "Dąb złoty i las sosnowy", "Wieża obserwacyjna koło szczytu Adelfoi"],
       tip: `${WINTER} Doxa soi o Theos leży 2 km od Kyperounty i 5 km od Spilii i ma kran z wodą pitną. To szlak w jedną stronę: wróć tą samą ścieżką albo umów się na odbiór koło wieży.`,
+      photos: "Dwie rolki z wieży obserwacyjnej na szczycie, w tym jedna o zachodzie słońca nad chmurami.",
+      posts: { "DP6m_l-ClOE": "Zachód słońca nad chmurami przy wieży obserwacyjnej.", "DDVF7AxsO_2": "Widok z wieży obserwacyjnej na szczycie." },
     },
     livadi: {
       name: "Szlak Livadi",
@@ -178,6 +194,8 @@ export const hikesPl = {
       desc: "4,3-kilometrowe zejście spod klasztoru Trooditissa do wioski Foini, położonej około 400 m niżej, głównie drogą leśną. Około 3 km od klasztoru mija wodospad Chantara.",
       see: ["Wodospad Chantara", "Bujna roślinność górska", "Widoki na Foini"],
       tip: "Start przy drodze Platres – Prodromos koło klasztoru Trooditissa; można też iść pod górę od Foini. Droga leśna jest otwarta dla samochodów, więc uważaj na ruch. Brak wody pitnej; najlepiej od marca do listopada. Szlaku nie ma na liście zimowych zamknięć z 17 grudnia 2026 roku.",
+      photos: "Wędrówka z Prodromos do Foini i zdjęcie wodospadu Chantara, obok którego biegnie szlak.",
+      posts: { "DZQPsyZsT1g": "Wędrówka z Prodromos obok Trooditissy do Foini, z kąpielą przy wodospadzie Chantara.", "Db20VvLiFus": "Wodospad Chantara koło Foini." },
     },
     chrysovrysi: {
       name: "Szlak Chrysovrysi",
@@ -192,6 +210,8 @@ export const hikesPl = {
       desc: "2,5-kilometrowa ścieżka, która przecina zbocze na zachód od Kato Amiantos i biegnie wzdłuż rzeki przez gęstą roślinność do parku w Amiantos. Mija odrestaurowaną kryjówkę bojowników EOKA.",
       see: ["Potok Loumata ton Aeton", "Odrestaurowana kryjówka EOKA", "Bujna roślinność nad potokiem"],
       tip: `${WINTER} Start przy drodze między Kato Amiantos a ośrodkiem wypoczynkowym SEK; drogami we wsi można zrobić pętlę. Szlak przechodzi przez rzekę, która zimą ma wysoki stan wody; najlepiej od kwietnia do listopada.`,
+      photos: "Dwie rolki z zielonej doliny potoku, jej wody i skał.",
+      posts: { "DWRjLKRCGwj": "Zielona dolina potoku w Amiantos.", "DerAOedoSmb": "Woda, skały i las wzdłuż szlaku." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Szlak Panagia tou Araka – Stavros tou Agiasmati",
@@ -199,6 +219,8 @@ export const hikesPl = {
       desc: "7-kilometrowa ścieżka między dwoma malowanymi kościołami z obiektu UNESCO w Troodos: Panagia tou Araka w Lagouderze, z 1192 roku, i Stavros tou Agiasmati, z 1494 roku. Prowadzi przez las sosnowy, winnice i sady migdałowe wzdłuż starych murków z kamienia układanego na sucho.",
       see: ["Panagia tou Araka i jej XII-wieczne freski", "Dąb liczący około 700 lat przy wejściu do kościoła", "Stavros tou Agiasmati, 8 km od Platanistasy", "Widoki na Kionię, równinę Morfou, Pentadaktylos, Olimp i Madari"],
       tip: "W jedną stronę, około 3 godzin; start przy dowolnym z kościołów. Według Departamentu Leśnictwa Stavros tou Agiasmati jest otwarty codziennie 10:00–17:00. Ścieżka łączy się ze szlakami Lagoudera – Agros – Madari.",
+      photos: "Rolka z cichej ścieżki między dwoma malowanymi kościołami.",
+      posts: { "DVwkwnbCW-l": "Cicha ścieżka między dwoma malowanymi kościołami." },
     },
     "agia-eirini-limeria": {
       name: "Szlak Agia Eirini – Limeria",
@@ -213,6 +235,8 @@ export const hikesPl = {
       desc: "3,8-kilometrowa pętla wokół zapory Xyliatos, około 2 km na południe od wioski, wzdłuż najwyższej linii wody zbiornika.",
       see: ["Zbiornik widziany ze wszystkich stron", "Miejsce piknikowe przy zaporze, do którego prowadzą schody"],
       tip: "Start nad przelewem zapory lub przy miejscu piknikowym. Szlaku nie ma na liście zimowych zamknięć z 17 grudnia 2026 roku.",
+      photos: "Dwie rolki o zbiorniku: jak przelewa się po wiosennych deszczach i jak opada, a potem znów się napełnia.",
+      posts: { "DWv7BsaDYWr": "Woda przelewa się przez zaporę wielkim wodospadem po wiosennych deszczach.", "DfUqkO8gw1Y": "Zbiornik z niskim stanem wody, a potem znów pełny, ze ścieżką nad brzegiem i lasem." },
     },
 
     // ───── Akamas & Polis ─────
@@ -222,6 +246,8 @@ export const hikesPl = {
       desc: "7,5-kilometrowa pętla od Łaźni Afrodyty, na zachód od Latchi, w górę do lasu Akamas i z powrotem. Wspina się o około 300 m, mija Moutti tis Sotiras i ruiny Pyrgos tis Rigainas, Wieży Królowej, i ma widok na zatokę Chrysochou.",
       see: ["Łaźnie Afrodyty i ogród botaniczny Akamas na starcie", "Pyrgos tis Rigainas, ruiny, które mogą należeć do średniowiecznego klasztoru", "Wielowiekowy dąb koło ruin", "Widoki na przylądek Arnaoutis, Polis i las Pafos"],
       tip: "Od 9 listopada do 31 grudnia 2026 roku odcinek od Moutti tis Sotiras przez Kakoskali do Łaźni jest zamknięty z powodu prac na drodze leśnej; w styczniu przed wyjściem sprawdź, czy nie ma nowego komunikatu. Woda z kranów po drodze nie nadaje się do picia, więc zabierz własną. Miejscami kamieniście; dostępny przez cały rok.",
+      photos: "Dwie rolki z pętli i jej widoków na wybrzeże Akamas.",
+      posts: { "DZb4FIDIzf3": "Pętla od Łaźni Afrodyty z widokami na wybrzeże.", "DZmx9bANFA2": "Widoki na wybrzeże i punkt widokowy z ławką po drodze." },
     },
     adonis: {
       name: "Szlak Adonis",
@@ -229,6 +255,8 @@ export const hikesPl = {
       desc: "7,5-kilometrowa pętla, która zaczyna się 400 m przed Łaźniami Afrodyty na drodze z Latchi i wspina się o około 280 m do lasu Akamas. Odcinek do Pyrgos tis Rigainas dzieli ze szlakiem Aphrodite i jest częścią E4.",
       see: ["Pyrgos tis Rigainas, ruiny Wieży Królowej", "Wielowiekowy dąb przy ruinach", "Źródło Kefalovrysia", "Widoki na Polis, las Pafos i Akamas"],
       tip: "Ostatnie 400 m prowadzą drogą z powrotem do startu. Woda z kranu w Kefalovrysii nie nadaje się do picia. Miejscami kamieniście i ślisko. Sąsiedni szlak Aphrodite jest częściowo zamknięty do 31 grudnia 2026 roku.",
+      photos: "Rolka z pętli z odbiciem do punktu widokowego Moutti tis Sotiras.",
+      posts: { "DWBuZL3jdA0": "Pętla z odbiciem do punktu widokowego Moutti tis Sotiras." },
     },
     "avakas-gorge": {
       name: "Szlak wąwozem Avakas",
@@ -236,6 +264,8 @@ export const hikesPl = {
       desc: "Wąwóz wyżłobiony przez potok Avgas w wapieniach południowo-zachodniej części Akamas, niedaleko zatoki Toxeftra. Wyznakowana trasa prowadzi około 1,1 km w głąb wąwozu, gdzie ściany zbliżają się nad głową.",
       see: ["Pionowe wapienne ściany", "Koryto potoku, którym się idzie", "Chaber z Akamas, rzadka roślina rosnąca tylko tutaj", "Zatoka Toxeftra koło startu"],
       tip: "Zamknięty od 6 grudnia 2025 roku po obrywach skalnych i wysokim stanie wody i nadal zamknięty. Kto wchodzi, robi to na własne ryzyko: w marcu 2026 roku trzeba było tam ratować 31 turystów. Gdy zostanie otwarty, najpierw sprawdź pogodę, bo w czasie burzy woda szybko się podnosi.",
+      photos: "Dwie rolki z wnętrza wąwozu, nakręcone przed jego zamknięciem.",
+      posts: { "DNGEdEZo6PB": "Marsz między wysokimi wapiennymi ścianami wąwozu.", "DcX0KRIob1t": "Droga z parkingu w głąb wąwozu." },
     },
     smigies: {
       name: "Szlak Smigies",
@@ -243,6 +273,8 @@ export const hikesPl = {
       desc: "Dwie pętle od miejsca piknikowego Smigies, 2,5 km na zachód od Neo Chorio: krótka, 2,5 km, i długa, 7,5 km. Obie mijają wieżę obserwacyjną przeciwpożarową Piana i mają widok na zatokę Lara na zachodzie i zatokę Chrysochou na wschodzie. Szlak jest częścią E4.",
       see: ["Widoki na zatokę Lara, Latchi, Polis i las Pafos", "Stare kopalnie i opuszczone piece na długiej pętli", "Gęsty las Akamas", "Wieża obserwacyjna przeciwpożarowa Piana"],
       tip: "Woda pitna na miejscu piknikowym; woda z kranu w Kefalovrysii na długiej pętli nie nadaje się do picia. Źródła podają dla długiej pętli 6 lub 7,5 km i od 2 do 3 godzin. Miejscami kamieniście i ślisko; dostępny przez cały rok.",
+      photos: "Rolka z krótkiej pętli przebytej z psem.",
+      posts: { "DaTBuGTMKEP": "Krótka pętla przebyta z psem." },
     },
     pissouromoutti: {
       name: "Szlak Pissouromoutti",
@@ -259,6 +291,8 @@ export const hikesPl = {
       desc: "17-kilometrowa, sześciogodzinna ścieżka przez las Pafos z Kaminarii do Vretsii, łącząca trzy średniowieczne kamienne mosty: Elia, Kelefos i Roudias. Przez większość drogi widoki są rozległe.",
       see: ["Mosty Elia, Kelefos i Roudias", "Zapora Arminou", "Miejsce piknikowe Pera Vasa z wystawionym fragmentem pnia olbrzymiej sosny", "Saouris, gospodarstwo klasztoru Kykkos, i jego jaskinia", "Punkt obserwacji sępów"],
       tip: "Długi i trudny, a źródła nie wspominają o wodzie pitnej, więc zabierz jej dużo. Można go przejść etapami: Kaminaria – most Elia 3,2 km (1 godz.), Elia – Kelefos 3,9 km (2 godz.), Kelefos – Roudias 6,9 km (2 godz.), Roudias – Vretsia 3 km (1 godz.). To szlak w jedną stronę, więc zorganizuj transport.",
+      photos: "Rolka z mostu Elia i zdjęcia dwóch mostów w podczerwieni.",
+      posts: { "DXEQRACCPma": "Jednołukowy most Elia nad rzeką.", "DafwFO8DIFZ": "Zdjęcia mostów Kelefos i Elia w lesie, zrobione w podczerwieni." },
     },
     "vouni-panagias": {
       name: "Szlak Vouni Panagias",
@@ -273,6 +307,8 @@ export const hikesPl = {
       desc: "7,1-kilometrowa ścieżka przez narodowy park leśny nad Petra tou Romiou, głównie drogami leśnymi, ze skałą w zasięgu wzroku niemal przez całą drogę. Kończy się na parkingu na zachodnim skraju parku.",
       see: ["Petra tou Romiou, według legendy miejsce narodzin Afrodyty", "Nadmorskie zarośla i nowe nasadzenia Departamentu Leśnictwa", "Miejsce piknikowe w parku, z wodą pitną i toaletami"],
       tip: "Start przy pawilonie turystycznym koło skały, przy drodze nadmorskiej. Drogi leśne pozwalają zrobić krótsze lub dłuższe pętle, a do parku można też dojść z sąsiedniego ośrodka Aphrodite Hills.",
+      photos: "Rolka ze Skałą Afrodyty i wybrzeżem poniżej szlaku.",
+      posts: { "DWlFCCoAZ3M": "Skała Afrodyty i wybrzeże." },
     },
     ezousa: {
       name: "Szlak Ezousa",
@@ -296,6 +332,8 @@ export const hikesPl = {
       desc: "11-kilometrowa ścieżka w lesie Limassolu, która zaczyna się na wzgórzach przy drodze Parekklisia – Kellaki i schodzi o około 550 m do zapory Germasogeia. Biegnie krótko wzdłuż rzeki Kyparissia i przez rzadkie naturalne skupiska cyprysów o rozłożystych gałęziach.",
       see: ["Naturalny las cyprysowy", "Krótki odcinek wzdłuż rzeki Kyparissia", "Widoki na zaporę Germasogeia i Limassol"],
       tip: "Do startu dojeżdża się drogami gruntowymi i leśnymi od drogi Parekklisia – Kellaki. Na początku bardzo strome zejście. Do zapory szlak prowadzi w jedną stronę, więc zorganizuj transport powrotny; 3,7-kilometrowa pętla z tego samego startu zajmuje około 1,5 godziny.",
+      photos: "Zdjęcie ze szczytu na zbiornik, port i słone jezioro.",
+      posts: { "DItqbLhozXT": "Widok ze szczytu na zbiornik, port w Limassolu i słone jezioro." },
     },
     "apollon-hylates-kourion": {
       name: "Szlak Apollon Hylates, Kourion",
@@ -303,6 +341,8 @@ export const hikesPl = {
       desc: "2-kilometrowa ścieżka, która zaczyna się naprzeciwko sanktuarium Apollina Hylatesa, na zachód od Kourion, przecina zarośla lentyszków, jałowców i pojedynczych sosen i mija starożytny stadion Kourion. Kończy się na wzgórzu obok bazyliki za murami miasta.",
       see: ["Starożytny stadion Kourion", "Widoki na starożytne miasto na przeciwległym zboczu", "Plaża Episkopi w dole", "Lentyszki, jałowce i pojedyncze sosny"],
       tip: "Ścieżka jest bezpłatna; sanktuarium i Kourion mają własne bilety i godziny otwarcia. Około 40 minut w jedną stronę.",
+      photos: "Zdjęcia sanktuarium Apollina Hylatesa, przy którym biegnie szlak.",
+      posts: { "DPqmsYCjCsu": "Ruiny sanktuarium Apollina Hylatesa." },
     },
 
     // ───── Nicosia ─────
@@ -319,6 +359,8 @@ export const hikesPl = {
       desc: "3-kilometrowa ścieżka gminna, która zaczyna się 500 m od klasztoru Machairas i schodzi do wioski Lazanias, przekraczając rzekę Pedieos. Jest częścią E4 i przechodzi w 2-kilometrowy szlak Lazanias – Fikardou.",
       see: ["Rzeka Pedieos i jej roślinność", "Klasztor Machairas koło startu", "Wioska Fikardou, 2 km dalej szlakiem E4"],
       tip: "Departament Leśnictwa ocenia go jako trudny. W jedną stronę, około 1 godziny; na dłuższą wędrówkę dołącz szlak Lazanias – Fikardou.",
+      photos: "Rolka z klubowej wędrówki z Machairas w dół do Lazanias.",
+      posts: { "DT8fkixDZle": "Klubowa wędrówka z Machairas w dół do Lazanias, z przejściem przez rzekę." },
     },
 
     // ───── Larnaca ─────
@@ -328,6 +370,8 @@ export const hikesPl = {
       desc: "3-kilometrowa ścieżka, która zaczyna się przy kościele Agia Varvara u stóp Stavrovouni i prowadzi pod górę w stronę klasztoru na szczycie. Jest częścią sieci połączonych szlaków o długości około 20 km wokół wzgórza.",
       see: ["Widoki na równinę Mesaoria, Larnakę i Nikozję", "Bogactwo dzikich roślin i ptaków", "Połączenie ze szlakiem Stavrovouni – Anglisides, z widokiem na lotnisko w Larnace i słone jezioro"],
       tip: "Do klasztoru Stavrovouni wpuszczani są tylko mężczyźni. W jedną stronę, około 1 godziny; wróć tą samą drogą albo innym szlakiem z sieci.",
+      photos: "Rolka z sosnowych zboczy poniżej klasztoru Stavrovouni w złotej godzinie.",
+      posts: { "DYl3VINFOhR": "Sosnowe zbocza i widok w złotej godzinie poniżej klasztoru." },
     },
     oroklini: {
       name: "Szlak Oroklini",
@@ -342,6 +386,8 @@ export const hikesPl = {
       desc: "2-kilometrowa ścieżka gminna między stanowiskiem archeologicznym Choirokoitia, jedną z najważniejszych osad neolitycznych i obiektem światowego dziedzictwa UNESCO, a wioską o tej samej nazwie.",
       see: ["Neolityczna osada Choirokoitia", "Wioska Choirokoitia", "Kościoły Agios Fanourios i Agios Nektarios koło startu"],
       tip: "Start przy drodze do Choirokoitii, zaraz za parkingiem stanowiska archeologicznego; można też iść w przeciwną stronę od wioski. Na samo stanowisko obowiązuje bilet.",
+      photos: "Zdjęcie ze szlaku przy neolitycznej osadzie.",
+      posts: { "DdJht3ViKoc": "Szlak przy neolitycznej osadzie." },
     },
     "lefkara-metamorfosis": {
       name: "Szlak Lefkara – Metamorfosis tou Sotiros",
@@ -358,6 +404,8 @@ export const hikesPl = {
       desc: "4-kilometrowa ścieżka wzdłuż skalistego wybrzeża narodowego parku leśnego na przylądku Greco, między kościołem Agioi Anargyroi a morskimi jaskiniami Ayia Napy. Mija naturalny łuk Kamara tou Koraka i biegnie poniżej wzgórza Kavos.",
       see: ["Kamara tou Koraka, Łuk Kruka", "Morskie jaskinie ze skamieniałościami morskich stworzeń", "Kościół Agioi Anargyroi, zbudowany nad morską jaskinią", "Dzikie storczyki zimą i wiosną"],
       tip: "Start z dowolnego końca; szlak prowadzi w jedną stronę. Łatwy i przeważnie płaski, miejscami kamienisty, z niewielką ilością cienia i bez wody pitnej. Dostępny przez cały rok.",
+      photos: "Rolki z białymi klifami i morskimi jaskiniami oraz z kaplicą Agioi Anargyroi.",
+      posts: { "DKo-V-WImgV": "Białe klify i morskie jaskinie.", "DeRvG5DKs_8": "Biało-niebieska kaplica Agioi Anargyroi na klifach." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Szlak Konnoi – Agioi Anargyroi",
@@ -365,6 +413,8 @@ export const hikesPl = {
       desc: "4,8-kilometrowa pętla od zatoki Konnos wzdłuż wybrzeża do kościoła Agioi Anargyroi i centrum dla odwiedzających na przylądku Greco, i z powrotem. Łączy się z innymi szlakami narodowego parku leśnego.",
       see: ["Widoki na zatokę Konnos", "Kościół Agioi Anargyroi i jego morska jaskinia", "Łuk Kamara tou Koraka", "Dzikie storczyki zimą i wiosną"],
       tip: "Start w zatoce Konnos, przy kościele Agioi Anargyroi lub na parkingu centrum dla odwiedzających. Łatwy, około 2 godzin; brak wody pitnej i mało cienia.",
+      photos: "Zdjęcia nadmorskiej ścieżki z zatoki Konnos do kaplicy.",
+      posts: { "DfuHWiNDDxV": "Nadmorska ścieżka z zatoki Konnos do kaplicy Agioi Anargyroi." },
     },
     "konnoi-cyclops-cave": {
       name: "Szlak Konnoi – Cyclops Cave",
@@ -372,6 +422,8 @@ export const hikesPl = {
       desc: "1,7-kilometrowa pętla od parkingu w zatoce Konnos wzdłuż skalistego wybrzeża do Jaskini Cyklopa, z powrotem równoległą ścieżką.",
       see: ["Jaskinia Cyklopa", "Widoki na zatokę Konnos i kościół Agioi Anargyroi", "Odcinek wzdłuż plaży"],
       tip: "Łatwy, około 45 minut. Brak wody pitnej.",
+      photos: "Rolka z krótkiej ścieżki po skałach i zdjęcie Jaskini Cyklopa.",
+      posts: { "DcMGFzvAlua": "Krótka ścieżka z zatoki Konnos po skałach do jaskini.", "CQtkepBtzDF": "Formacja skalna Jaskini Cyklopa." },
     },
     "aphrodite-cape-greco": {
       name: "Szlak Aphrodite (przylądek Greco)",
@@ -379,6 +431,8 @@ export const hikesPl = {
       desc: "2-kilometrowy spacer od centrum dla odwiedzających narodowego parku leśnego na przylądku Greco, wokół niskiego wzgórza w stronę cypla. Departament Leśnictwa podaje go jako szlak w jedną stronę, Cyprus Tourism opisuje go jako pętlę.",
       see: ["Naturalne jaskinie ze starymi murkami z kamienia, dawniej zagrody dla zwierząt", "Widoki na koniec przylądka Greco", "Dzikie storczyki zimą i wiosną", "Łuk Kamara tou Koraka"],
       tip: "Start na parkingu centrum dla odwiedzających. Łatwy, około 1 godziny; brak wody pitnej.",
+      photos: "Zdjęcia ze szlaku w parku na przylądku Greco.",
+      posts: { "DQZ1hLxCLLf": "Zdjęcia ze szlaku w parku." },
     },
     "kavos-cape-greco": {
       name: "Szlak Kavos (przylądek Greco)",

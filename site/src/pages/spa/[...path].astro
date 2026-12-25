@@ -1,0 +1,9 @@
+---
+import SpaView from "../../views/SpaView.astro";
+import { SPA_PAGES, type SpaPage } from "../../lib/spa";
+export function getStaticPaths() {
+  return SPA_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: SpaPage };
+---
+<SpaView lang="en" page={page} />

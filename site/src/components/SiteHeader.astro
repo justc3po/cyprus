@@ -8,6 +8,7 @@ import { BRAND } from "../lib/seo";
 import { R, urlRent } from "../lib/rental";
 import { F, urlFood } from "../lib/food";
 import { B, BIKE_PAGES, urlBikes } from "../lib/bikes";
+import { SP, SPA_PAGES, urlSpa } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { PL, SPOTS_PUB, urlPlaces } from "../lib/places";
 import { HK, HIKES_PUB, urlHikes } from "../lib/hikes";
@@ -17,7 +18,7 @@ const { lang, alt, over = false } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
-const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/");
+const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/");
 ---
 <header class:list={["site", { over }]}>
   <div class="bar">
@@ -33,6 +34,7 @@ const inRent = path.includes("/car-rental/"), inFood = path.includes("/restauran
       {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
       {B[lang] && BIKE_PAGES.length > 0 && <a href={urlBikes(lang)} aria-current={inBikes ? "true" : undefined}>{B[lang].nav}</a>}
       {DP[lang] && DP_PAGES.length > 0 && <a href={urlDp(lang)} aria-current={inDp ? "true" : undefined}>{DP[lang].nav}</a>}
+      {SP[lang] && SPA_PAGES.length > 0 && <a href={urlSpa(lang)} aria-current={inSpa ? "true" : undefined}>{SP[lang].nav}</a>}
     </nav>
     <details class="langmenu">
       <summary aria-label={`${t.ui.language}: ${LI[lang].name}`}>

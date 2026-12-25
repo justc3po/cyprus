@@ -7,7 +7,7 @@ export const foodPl = {
   index: {
     h1: "Restauracje na Cyprze",
     seoTitle: "Restauracje na Cyprze: tawerny, meze i ryby według miast",
-    desc: "Restauracje na Cyprze według miast: Ayia Napa, Pafos, Limassol, Latchi, Nikozja i wioski Troodos. Co się zamawia, czy działają zimą, i zdjęcia z Instagrama.",
+    desc: "Restauracje na Cyprze według miast: Ayia Napa, Pafos, Limassol, Larnaka, Latchi, Nikozja i wioski Troodos. Co się zamawia, zimowe godziny, zdjęcia z Instagrama.",
     lead: "Osobna strona dla każdej restauracji, według miast: jak długo działa, co się tam zamawia, czy jest otwarta zimą, oraz zdjęcia z jej Instagrama i od gości.",
     listH: "Restauracje",
     townsH: "Miasta",

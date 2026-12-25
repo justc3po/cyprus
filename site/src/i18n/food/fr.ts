@@ -7,7 +7,7 @@ export const foodFr = {
   index: {
     h1: "Restaurants à Chypre",
     seoTitle: "Restaurants à Chypre : tavernes, meze et poisson par ville",
-    desc: "Les restaurants de Chypre ville par ville : Ayia Napa, Paphos, Limassol, Latchi, Nicosie et les villages du Troodos. Plats commandés, hiver, photos Instagram.",
+    desc: "Restaurants de Chypre ville par ville : Ayia Napa, Paphos, Limassol, Larnaca, Latchi, Nicosie, villages du Troodos. Plats commandés, hiver, photos Instagram.",
     lead: "Une page par restaurant, classées par ville : depuis quand il existe, ce qu'on y commande, s'il est ouvert en hiver, et des photos de son Instagram et de ses clients.",
     listH: "Restaurants",
     townsH: "Villes",

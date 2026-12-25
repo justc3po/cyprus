@@ -173,6 +173,19 @@ export async function hikesCard(lang: Lang) {
 }
 
 /** Bike and quad rental pages: name (or the town / rules title), what the company rents and since when. */
+export async function spaCard(p: import("./spa").SpaPage, lang: Lang) {
+  const { SP, SPAS, inSTown, st, stt } = await import("./spa");
+  const { BY_SLUG } = await import("./climate");
+  const b = SP[lang], c = p.kind === "s" ? p.s : null, town = p.kind === "town" || p.kind === "s" ? p.town : null;
+  const dot = town?.weather ? BY_SLUG.get(town.weather) : undefined;
+  const where = town ? (dot && town.weather === town.slug ? nm(dot, lang) : town.name) : T[lang].country;
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(c.since ? [stat(String(c.since), b.ui.since, BAND)] : []), ...(c.price ? [stat(c.price, b.ui.price, SEA)] : []))
+    : h("div", { gap: 28 }, stat(String(town ? inSTown(town.slug).length : SPAS.length), b.index.listH, BAND));
+  const title = c ? c.name : town ? stt(town, lang).h1 : b.index.h1;
+  const sub = c ? st(c, lang).kicker : b.index.listH;
+  return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
+}
 export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
   const { B, COMPANIES, inBTown, ct, bt, rlt } = await import("./bikes");
   const { BY_SLUG } = await import("./climate");

@@ -7,7 +7,7 @@ export const foodRo = {
   index: {
     h1: "Restaurante în Cipru",
     seoTitle: "Restaurante în Cipru: taverne, meze și pește, pe orașe",
-    desc: "Restaurante din Cipru pe orașe: Ayia Napa, Paphos, Limassol, Latchi, Nicosia și satele din Troodos. Ce se comandă, program de iarnă, fotografii Instagram.",
+    desc: "Restaurante din Cipru pe orașe: Ayia Napa, Paphos, Limassol, Larnaca, Latchi, Nicosia și satele din Troodos. Ce se comandă, program de iarnă, poze Instagram.",
     lead: "Câte o pagină pentru fiecare restaurant, pe orașe: de când există, ce se comandă acolo, dacă e deschis iarna și fotografii de pe Instagramul lui și de la clienți.",
     listH: "Restaurante",
     townsH: "Orașe",

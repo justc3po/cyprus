@@ -5,6 +5,7 @@ import { urlMethod } from "./pages";
 import { R as RENT, urlRent } from "./rental";
 import { F as FOOD, urlFood } from "./food";
 import { B as BIKES, RULES, urlBikes, urlRules } from "./bikes";
+import { SP, SPA_PAGES, urlSpa } from "./spa";
 import { DP, DP_PAGES, urlDp } from "./daypass";
 import { PL, SPOTS_PUB, urlPlaces } from "./places";
 import { HK, HIKES_PUB, urlHikes } from "./hikes";
@@ -30,6 +31,7 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "places": return PL[lang] && SPOTS_PUB.length ? { href: urlPlaces(lang), label: PL[lang].nav } : null;
       case "hikes": return HK[lang] && HIKES_PUB.length ? { href: urlHikes(lang), label: HK[lang].nav } : null;
       case "rules": return BIKES[lang] && RULES ? { href: urlRules(lang), label: BIKES[lang].rules.crumb } : null;
+      case "spa": return SP[lang] && SPA_PAGES.length ? { href: urlSpa(lang), label: SP[lang].nav } : null;
     }
   };
   return u.links.map(one).filter((x): x is { href: string; label: string } => !!x);

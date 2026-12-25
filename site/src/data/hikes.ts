@@ -71,6 +71,7 @@ export const HIKES: Hike[] = [
     id: "kalidonia-caledonia-waterfall", forestryNo: 22, region: "troodos", km: 3, minutes: [90, 90], difficulty: "hard", loop: false,
     start: { lat: 34.91467, lng: 32.87057 }, alt: [1238, 1571], water: false, popular: true, status: WINTER_2026,
     sources: [GOV_IN, vc("Kalidonia", "kalidonia-linear-lemesos-limassol-district-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DbfWGotIN2A", "estella.ch_", "2026-08-01", true), ig("DYZr9p6MsTh", "christinasots", "2026-05-16", true)],
   },
   {
     // Length: gov.cy detail section, visitcyprus, map and brochure 14 km; the gov.cy summary table says 13.5 km
@@ -78,18 +79,21 @@ export const HIKES: Hike[] = [
     id: "atalanti", forestryNo: 20, region: "troodos", km: 14, minutes: [240, 300], difficulty: "moderate", loop: true,
     start: { lat: 34.92424, lng: 32.88088 }, alt: [1720, 1820], water: true, popular: true, status: WINTER_2026,
     sources: [GOV_IN, vc("Atalanti", "atalanti-circular-lemesos-limassol-lefkosia-nicosia-districts-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DdMYA4sug7o", "sotirisc_", "2026-09-12", true), ig("DWl8xG5Ccwn", "worlditout", "2026-04-01", true)],
   },
   {
     // 7 km, 2.5–3 h, difficulty 1/4 (1/3 on visitcyprus). Altitude from the 2026 map. No drinking water (brochure).
     id: "artemis", forestryNo: 19, region: "troodos", km: 7, minutes: [150, 180], difficulty: "easy", loop: true,
     start: { lat: 34.93317, lng: 32.87199 }, alt: [1820, 1860], water: false, popular: true, status: WINTER_2026,
     sources: [GOV_IN, vc("Artemis", "artemis-circular-lemesos-limassol-district-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
+    posts: [ig("C5TOQjBMzoZ", "_christospan_2017", "2024-04-03", true)],
   },
   {
     // 3 km one way, 1 h, difficulty 1/4. The brochure gives 2 h (there and back). No drinking water (brochure).
     id: "persephone", forestryNo: 21, region: "troodos", km: 3, minutes: [60, 60], difficulty: "easy", loop: false,
     start: { lat: 34.92045, lng: 32.8812 }, alt: [1660, 1720], water: false, popular: true, status: WINTER_2026,
     sources: [GOV_IN, vc("Persephone", "persephone-linear-lemesos-limassol-district-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DZVGBYXurUM", "sona_the_friendly_dog", "2026-06-08", true), ig("DfFg4_vEaiB", "viktoriia.photography", "2026-10-29", false)],
   },
   {
     // Community trail (Kato Platres). gov.cy 1.2 km, 0.5 h, difficulty 3/3, as on the 2026 map; the 2023 brochure says
@@ -98,6 +102,7 @@ export const HIKES: Hike[] = [
     id: "millomeris-waterfall", forestryNo: 621, region: "troodos", km: 1.2, minutes: [30, 30], difficulty: "hard", loop: false,
     start: { lat: 34.88614, lng: 32.86387 }, alt: [980, 1070], water: false, popular: true, status: OPEN,
     sources: [GOV_OUT, MAP_2026, BROCHURE, GIS],
+    posts: [ig("Dd6tQgjKz0_", "nniikoleta", "2026-09-30", true), ig("DZFmbDtI2ok", "natura_escape.cy", "2026-06-02", true)],
   },
   {
     // 9 km, 3–4 h, difficulty 3/4 (GIS line 7.5 km). Altitude from visitcyprus; the map gives 1190–1690 m.
@@ -114,12 +119,14 @@ export const HIKES: Hike[] = [
     start: { lat: 34.95588, lng: 32.96325 }, alt: [1030, 1610], water: true, popular: true,
     status: { kind: "partly", since: "2026-12-17", source: CLOSED_TROODOS_URL },
     sources: [GOV_IN, MAP_2026, GIS, CLOSED_TROODOS],
+    posts: [ig("C1v9buTIsLI", "prettierway", "2024-01-05", true)],
   },
   {
     // gov.cy 3 km, 1.5 h, difficulty 2/4; visitcyprus 3 km, difficulty 3/3; the 2026 map 3.5 km, difficulty 3/3.
     id: "teisia-tis-madaris", forestryNo: 36, region: "troodos", km: 3, minutes: [90, 90], difficulty: "moderate", loop: true,
     start: { lat: 34.9513, lng: 32.99918 }, alt: [1470, 1630], popular: true, status: WINTER_2026,
     sources: [GOV_IN, vc("Teisia tis Madaris", "teisia-tis-madaris-circular-lefkosia-nicosia-lemesos-limassol-districts-adelfoi-forest-nature-trail"), MAP_2026, CLOSED_TROODOS],
+    posts: [ig("Dg9sbBPoaQq", "_.devera._a", "2026-12-15", true)],
   },
   {
     // Segment (d) of the Madari loop (GIS PathNo 035, so no forestryNo of its own). gov.cy table 3.8 km, linear;
@@ -127,6 +134,7 @@ export const HIKES: Hike[] = [
     id: "doxa-soi-o-theos-madari", region: "troodos", km: 3.8, minutes: [120, 120], difficulty: "hard", loop: false,
     start: { lat: 34.95588, lng: 32.96325 }, alt: [1338, 1609], water: true, popular: false, status: WINTER_2026,
     sources: [GOV_IN, vc("Doxa soi o Theos – Madari fire lookout", "doxa-soi-o-theos-pyrofylakio-fire-lookout-station-madaris-linear-lefkosia-nicosia-district-adelfoi-forest-nature-trail"), CLOSED_TROODOS],
+    posts: [ig("DP6m_l-ClOE", "chooseyourcyprus", "2025-10-17", true), ig("DDVF7AxsO_2", "thesimplylivingfamily", "2024-12-08", true)],
   },
   {
     // Wheelchair-accessible loop. 1.5 km, 0.5 h, difficulty 1/4; best April–October, no drinking water (brochure).
@@ -172,6 +180,7 @@ export const HIKES: Hike[] = [
     id: "trooditissa-foini", forestryNo: 16, region: "troodos", km: 4.3, minutes: [90, 120], difficulty: "easy", loop: false,
     start: { lat: 34.91218, lng: 32.83717 }, alt: [944, 1330], water: false, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Trooditissa – Foini", "trooditissa-foini-linear-lemesos-limassol-district-troodos-forest-nature-trail"), BROCHURE],
+    posts: [ig("DZQPsyZsT1g", "maral_ceulen", "2026-06-06", true), ig("Db20VvLiFus", "cyprusfaq", "2026-08-10", false)],
   },
   {
     // gov.cy table 1.5 km, linear (no detail section); 1 h and difficulty 2/3 from visitcyprus. The brochure's "8 km" is a
@@ -186,12 +195,14 @@ export const HIKES: Hike[] = [
     id: "loumata-ton-aeton", forestryNo: 28, region: "troodos", km: 2.5, minutes: [60, 60], difficulty: "moderate", loop: false,
     start: { lat: 34.9154, lng: 32.932 }, alt: [1012, 1106], water: false, popular: false, status: WINTER_2026,
     sources: [GOV_IN, vc("Loumata ton Aeton", "loumata-ton-aeton-linear-lemesos-limassol-district-troodos-forest-nature-trail"), BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DWRjLKRCGwj", "cyprustourism", "2026-03-24", true), ig("DerAOedoSmb", "lostinhorizons.pm", "2026-10-19", true)],
   },
   {
     // 7 km, 3 h, difficulty 3/4. Start (a) at Panagia tou Araka, Lagoudera.
     id: "panagia-tou-araka-stavros-tou-agiasmati", forestryNo: 38, region: "troodos", km: 7, minutes: [180, 180], difficulty: "hard", loop: false,
     start: { lat: 34.96533, lng: 33.00692 }, alt: [854, 1164], popular: false, status: OPEN,
     sources: [GOV_IN, vc("Panagia tou Araka – Stavros tou Agiasmati", "panagia-tou-araka-stavros-tou-agiasmati-linear-lefkosia-nicosia-district-adelfoi-forest-nature-trail"), MAP_2026],
+    posts: [ig("DVwkwnbCW-l", "worlditout", "2026-03-11", true)],
   },
   {
     // gov.cy detail 5 km (table 5.1 km), 2.5 h, difficulty 3/4 ("steep uphill").
@@ -204,6 +215,7 @@ export const HIKES: Hike[] = [
     id: "xyliatos-dam", forestryNo: 39, region: "troodos", km: 3.8, minutes: [90, 90], difficulty: "moderate", loop: true,
     start: { lat: 35.00871, lng: 33.03809 }, alt: [543, 601], popular: false, status: OPEN,
     sources: [GOV_IN, vc("Xyliatos", "xyliatos-circular-lefkosia-nicosia-district-adelfoi-forest-nature-trail"), MAP_2026],
+    posts: [ig("DWv7BsaDYWr", "natasha.makar0va", "2026-04-05", true), ig("DfUqkO8gw1Y", "xufoxy", "2026-11-04", true)],
   },
 
   // ───────────── Akamas & Polis ─────────────
@@ -215,6 +227,7 @@ export const HIKES: Hike[] = [
     start: { lat: 35.05611, lng: 32.34595 }, alt: [35, 333], water: false, popular: true,
     status: { kind: "partly", since: "2026-11-09", until: "2026-12-31", source: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-pafos-paphos-district-akamas-forest-nature-trail/" },
     sources: [GOV_IN, vc("Aphrodite (Akamas)", "aphrodite-circular-pafos-paphos-district-akamas-forest-nature-trail"), MAP_2026, BROCHURE],
+    posts: [ig("DZb4FIDIzf3", "claudia.tafel", "2026-06-10", true), ig("DZmx9bANFA2", "thegingerwanderlust", "2026-06-15", true)],
   },
   {
     // gov.cy 7.5 km, 3–4 h, difficulty 3/4, circular with the last 400 m on the road. Start 400 m before the Baths
@@ -222,6 +235,7 @@ export const HIKES: Hike[] = [
     id: "adonis", forestryNo: 2, region: "latchi", km: 7.5, minutes: [180, 240], difficulty: "hard", loop: true,
     start: { lat: 35.05261, lng: 32.34783 }, alt: [35, 319], water: false, popular: true, status: OPEN,
     sources: [GOV_IN, vc("Adonis", "adonis-circular-pafos-paphos-district-akamas-forest-nature-trail"), MAP_2026, BROCHURE],
+    posts: [ig("DWBuZL3jdA0", "robmowe", "2026-03-18", true)],
   },
   {
     // gov.cy detail 1.1 km, 0.5–1 h, difficulty 2/4; visitcyprus 1.2 km, 45 min, 1–2/3; the gov.cy table says 4 km
@@ -231,6 +245,7 @@ export const HIKES: Hike[] = [
     start: { lat: 34.9205, lng: 32.3377 }, popular: true,
     status: { kind: "closed", since: "2025-12-06", source: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/" },
     sources: [GOV_IN, vc("Avakas Gorge", "avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail"), BROCHURE, { name: "Cyprus Mail — Avakas gorge trail closed due to bad weather (2026-03-30)", url: "https://cyprus-mail.com/2026/03/30/avakas-gorge-trail-closed-due-to-bad-weather-conditions" }],
+    posts: [ig("DNGEdEZo6PB", "mickavass", "2025-08-08", true), ig("DcX0KRIob1t", "adventure_with_liv", "2026-08-22", true)],
   },
   {
     // Long route: gov.cy table 7.5 km, 2 h (gov.cy detail), difficulty 2/4; the brochure says 7.5 km and 3 h, visitcyprus
@@ -238,6 +253,7 @@ export const HIKES: Hike[] = [
     id: "smigies", forestryNo: 3, region: "latchi", km: 7.5, minutes: [120, 120], difficulty: "moderate", loop: true,
     start: { lat: 35.024, lng: 32.33318 }, alt: [273, 388], water: true, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Smigies", "smigies-circular-pafos-paphos-district-akamas-forest-nature-trail", ""), MAP_2026, BROCHURE],
+    posts: [ig("DaTBuGTMKEP", "gonewithpaws", "2026-07-02", true)],
   },
   {
     // gov.cy 3 km, 1.5 h, difficulty 2/4 (visitcyprus and map 2 h). Drinking water at the Smigies picnic site (brochure).
@@ -254,6 +270,7 @@ export const HIKES: Hike[] = [
     id: "venetian-bridges", forestryNo: 11, region: "paphos", km: 17, minutes: [360, 360], difficulty: "hard", loop: false,
     start: { lat: 34.91914, lng: 32.7841 }, popular: true, status: OPEN,
     sources: [GOV_IN, GIS],
+    posts: [ig("DXEQRACCPma", "cyprus_nature_nikolas_pachipis", "2026-04-13", true), ig("DafwFO8DIFZ", "longimarus", "2026-07-07", false)],
   },
   {
     // Community trail (Pano Panagia). gov.cy 9.8 km, 3 h, difficulty 3/3 (GIS line 11.3 km).
@@ -267,6 +284,7 @@ export const HIKES: Hike[] = [
     id: "petra-tou-romiou", forestryNo: 14, region: "paphos", km: 7.1, minutes: [120, 150], difficulty: "easy", loop: false,
     start: { lat: 34.66631, lng: 32.6279 }, water: true, popular: false, status: OPEN,
     sources: [GOV_IN, GIS],
+    posts: [ig("DWlFCCoAZ3M", "_destinationdelights", "2026-03-31", true)],
   },
   {
     // Not in the Forestry lists. visitcyprus: 7.6 km, 3 h, difficulty 2/3, start at the Environmental Information
@@ -289,12 +307,14 @@ export const HIKES: Hike[] = [
     id: "kyparissia-germasogeia-dam", forestryNo: 31, region: "limassol", km: 11, minutes: [180, 210], difficulty: "hard", loop: false,
     start: { lat: 34.79501, lng: 33.13658 }, alt: [140, 692], popular: false, status: OPEN,
     sources: [GOV_IN, vc("Kyparissia – Germasogeia dam", "kyparissia-ydatofraktis-dam-germasogeias-linear-lemesos-limassol-district-lemesos-forest-nature-trail")],
+    posts: [ig("DItqbLhozXT", "xenia_hadj", "2025-04-21", false)],
   },
   {
     // Kourion. gov.cy 2 km, 40 min, difficulty 1/4. Start opposite the Sanctuary of Apollo Hylates (GIS trailhead).
     id: "apollon-hylates-kourion", forestryNo: 30, region: "limassol", km: 2, minutes: [40, 40], difficulty: "easy", loop: false,
     start: { lat: 34.67309, lng: 32.86489 }, popular: false, status: OPEN,
     sources: [GOV_IN, GIS],
+    posts: [ig("DPqmsYCjCsu", "moments_i_n_history", "2025-10-11", false)],
   },
 
   // ───────────── Nicosia (Machairas forest) ─────────────
@@ -311,6 +331,7 @@ export const HIKES: Hike[] = [
     id: "machairas-lazanias", forestryNo: 706, region: "nicosia", km: 3, minutes: [60, 60], difficulty: "hard", loop: false,
     start: { lat: 34.94153, lng: 33.18746 }, popular: false, status: OPEN,
     sources: [GOV_OUT, GIS],
+    posts: [ig("DT8fkixDZle", "vadomonshikers", "2026-01-25", true)],
   },
 
   // ───────────── Larnaca ─────────────
@@ -320,6 +341,7 @@ export const HIKES: Hike[] = [
     id: "agia-varvara-stavrovouni", forestryNo: 48, region: "larnaca", km: 3, minutes: [60, 60], difficulty: "moderate", loop: false,
     start: { lat: 34.89559, lng: 33.42661 }, popular: false, status: OPEN,
     sources: [GOV_IN, GIS],
+    posts: [ig("DYl3VINFOhR", "visitcypruscom", "2026-05-21", true)],
   },
   {
     // gov.cy 8.2 km, 2–2.5 h, difficulty 1/4. Start at the Oroklini picnic site (GIS trailhead).
@@ -333,6 +355,7 @@ export const HIKES: Hike[] = [
     id: "choirokoitia", forestryNo: 704, region: "larnaca", km: 2, minutes: [45, 45], difficulty: "moderate", loop: false,
     start: { lat: 34.79545, lng: 33.34324 }, popular: false, status: OPEN,
     sources: [GOV_OUT, GIS],
+    posts: [ig("DdJht3ViKoc", "dkg159", "2026-09-11", false)],
   },
   {
     // Community trail "Lefkara – Metamorfoseos tou Sotiros church" (GIS PathNo 707 "Lefkara" also holds the Lefkara –
@@ -349,6 +372,7 @@ export const HIKES: Hike[] = [
     id: "sea-caves-agioi-anargyroi", forestryNo: 62, region: "ayia-napa", km: 4, minutes: [90, 90], difficulty: "easy", loop: false,
     start: { lat: 34.97545, lng: 34.0759 }, alt: [13, 30], water: false, popular: true, status: OPEN,
     sources: [GOV_IN, vc("Sea Caves – Agioi Anargyroi", "sea-caves-agioi-anargyroi-linear-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), MAP_2026, BROCHURE],
+    posts: [ig("DKo-V-WImgV", "kulcsarzoltan69", "2025-06-08", true), ig("DeRvG5DKs_8", "chooseyourcyprus", "2026-10-09", true)],
   },
   {
     // gov.cy table 4.8 km, circular (the gov.cy detail section describes only the 1.4 km coastal link, 0.5 h);
@@ -356,6 +380,7 @@ export const HIKES: Hike[] = [
     id: "konnoi-agioi-anargyroi", forestryNo: 63, region: "ayia-napa", km: 4.8, minutes: [120, 120], difficulty: "easy", loop: true,
     start: { lat: 34.98299, lng: 34.06942 }, alt: [3, 28], water: false, popular: true, status: OPEN,
     sources: [GOV_IN, vc("Konnoi – Agioi Anargyroi", "konnoi-agioi-anargyroi-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), MAP_2026, BROCHURE],
+    posts: [ig("DfuHWiNDDxV", "evgeni.fab", "2026-11-14", false)],
   },
   {
     // gov.cy table 1.7 km (as visitcyprus, brochure, GIS 1.8 km); the gov.cy detail section says 2.4 km. 45 min,
@@ -363,6 +388,7 @@ export const HIKES: Hike[] = [
     id: "konnoi-cyclops-cave", forestryNo: 59, region: "ayia-napa", km: 1.7, minutes: [45, 45], difficulty: "easy", loop: true,
     start: { lat: 34.98377, lng: 34.06772 }, alt: [0, 30], water: false, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Konnoi – Cyclops Cave", "konnoi-cyclops-cave-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), BROCHURE],
+    posts: [ig("DcMGFzvAlua", "constantinos_odysseos", "2026-08-18", true), ig("CQtkepBtzDF", "lostincyprus", "2021-06-29", false)],
   },
   {
     // gov.cy table 2 km, LINEAR; visitcyprus, the brochure and the 2026 map call it circular around the hill.
@@ -371,6 +397,7 @@ export const HIKES: Hike[] = [
     id: "aphrodite-cape-greco", forestryNo: 61, region: "ayia-napa", km: 2, minutes: [60, 60], difficulty: "easy", loop: false,
     start: { lat: 34.97048, lng: 34.071 }, alt: [10, 60], water: false, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Aphrodite (Cape Greco)", "aphrodite-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), MAP_2026, BROCHURE],
+    posts: [ig("DQZ1hLxCLLf", "just.debbie.sophie", "2025-10-29", false)],
   },
   {
     // gov.cy 2.5 km, 45 min, difficulty 2/4; visitcyprus and brochure 1.2 km, difficulty 1/3 (GIS line 1.2 km).

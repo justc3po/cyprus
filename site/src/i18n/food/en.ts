@@ -30,7 +30,7 @@ export const foodEn = {
   index: {
     h1: "Restaurants in Cyprus",
     seoTitle: "Restaurants in Cyprus: tavernas, meze and fish by town",
-    desc: "Cyprus restaurants town by town: Ayia Napa, Paphos, Limassol, Latchi, Nicosia and the Troodos villages. What to order, winter hours and Instagram photos.",
+    desc: "Cyprus restaurants town by town: Ayia Napa, Paphos, Limassol, Larnaca, Latchi, Nicosia and Troodos villages. What to order, winter hours, Instagram photos.",
     lead: "One page per restaurant, grouped by town: how long each place has been around, what people order, whether it opens in winter, and photos from its Instagram and its guests.",
     listH: "Restaurants",
     townsH: "Towns",

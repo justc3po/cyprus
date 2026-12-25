@@ -66,6 +66,8 @@ export const hikesFr = {
       desc: "L'une des balades les plus connues de Chypre : un sentier de 3 km qui descend la vallée du Kryos Potamos, la « rivière froide », qui coule toute l'année, entre l'ancienne route Troodos – Platres et Psilo Dentro, au-dessus de Pano Platres. En chemin, il passe devant la cascade de Kalidonia. Du départ du haut jusqu'à la cascade, il fait partie du sentier européen E4.",
       see: ["Le ruisseau Kryos Potamos", "La cascade de Kalidonia (Caledonia)", "Une forêt dense dans une vallée étroite", "Des passages du ruisseau sur des pierres"],
       tip: `${WINTER} Quand il est ouvert : départ en haut, à 2–3 km de la place de Troodos, sur l'ancienne route sous la résidence d'été présidentielle, ou en bas à Psilo Dentro, près de Pano Platres. Il n'y a pas d'eau potable et les pierres du ruisseau sont glissantes ; idéal de mars à novembre.`,
+      photos: "Deux reels de la montée le long du ruisseau jusqu'à la cascade, dont un après un hiver pluvieux.",
+      posts: { "DbfWGotIN2A": "La montée par le sentier ombragé du ruisseau jusqu'à la cascade.", "DYZr9p6MsTh": "Le sentier forestier qui débouche sur une cascade abondante après un hiver pluvieux." },
     },
     atalanti: {
       name: "Sentier Atalanti",
@@ -73,6 +75,8 @@ export const hikesFr = {
       desc: "Une boucle de 14 km autour du Chionistra, le sommet du mont Olympe, vers 1 700–1 800 m d'altitude, avec départ et arrivée à la place de Troodos. Elle traverse des pins noirs et des genévriers du Troodos, avec des vues sur une grande partie de l'île, et c'est l'un des géosentiers du Géoparc du Troodos.",
       see: ["Un genévrier d'environ 800 ans, l'un des plus grands de l'île", "L'entrée d'une galerie de mine de chrome, fermée depuis 1982", "Une forêt de pins noirs", "Des vues dans presque toutes les directions"],
       tip: `${WINTER} Quand il est ouvert, les meilleurs mois vont de mars à novembre. Un robinet d'eau potable se trouve à 3 km du départ. Après environ 9 km, le sentier rejoint la route Troodos – Prodromos : traversez-la et suivez la piste forestière sur environ 200 m en direction d'Agios Nikolaos tis Stegis, où un panneau en bois indique le chemin du retour vers la place.`,
+      photos: "Deux reels tournés dans la pinède du sentier, un jour de pluie et sous la neige.",
+      posts: { "DdMYA4sug7o": "Le sentier à travers les pins un jour de pluie.", "DWl8xG5Ccwn": "Le même tronçon du sentier sous la neige et à la saison verte." },
     },
     artemis: {
       name: "Sentier Artemis",
@@ -80,6 +84,8 @@ export const hikesFr = {
       desc: "Le sentier le plus haut de Chypre : une boucle de 7 km autour du Chionistra, le sommet du mont Olympe, vers 1 850 m. Presque plat, il traverse une forêt de pins noirs au-dessus du sentier Atalanti, et les deux peuvent se rejoindre là où ils se rapprochent. C'est un géosentier du Géoparc du Troodos.",
       see: ["Deux pins noirs d'environ 500 ans", "Les restes de fortifications de fortune construites par des officiers vénitiens en 1571", "Des plantes et des roches de montagne rares", "Des vues dans toutes les directions"],
       tip: `${WINTER} Le départ se trouve sur la route du Chionistra, à 300 m de la route Troodos – Prodromos. Pas d'eau potable en chemin ; idéal de mars à novembre.`,
+      photos: "Un reel de la boucle autour du sommet, avec des pins et de larges vues.",
+      posts: { "C5TOQjBMzoZ": "La boucle autour du sommet de l'Olympe, avec des pins et de larges vues." },
     },
     persephone: {
       name: "Sentier Persephone",
@@ -87,6 +93,8 @@ export const hikesFr = {
       desc: "Un sentier de 3 km qui part à 150 m au sud de la place de Troodos, en direction du poste de police, et se termine à un belvédère appelé Makria Kontarka. Les 2 premiers kilomètres traversent une forêt dense de pins noirs. Il fait partie du sentier européen E4.",
       see: ["Une forêt de pins noirs", "De larges vues vers le sud et le sud-ouest au bout du sentier", "Des liaisons avec les sentiers Pouziaris et Kalidonia"],
       tip: `${WINTER} C'est un aller simple : comptez environ 2 heures aller-retour. Pentes douces, pas d'eau potable ; idéal de mars à novembre.`,
+      photos: "Une randonnée en groupe avec des chiens et une série de photos du sentier.",
+      posts: { "DZVGBYXurUM": "Une randonnée en groupe avec des chiens et les vues sur la montagne en chemin.", "DfFg4_vEaiB": "Des photos prises le long du sentier." },
     },
     "millomeris-waterfall": {
       name: "Sentier de la cascade de Millomeris",
@@ -94,6 +102,8 @@ export const hikesFr = {
       desc: "Un sentier communal de 1,2 km qui descend de Pano Platres jusqu'à la cascade de Millomeris. La première moitié suit le Kryos Potamos dans une végétation épaisse ; la seconde traverse un versant dégagé couvert de broussailles basses, avec des vues vers le sud.",
       see: ["La cascade de Millomeris", "Une végétation luxuriante au bord du ruisseau", "Des broussailles de montagne dégagées, avec vue au sud"],
       tip: "Départ entre l'église Faneromeni et le centre de Pano Platres, plus près de l'église. Un chemin de terre partant de la route Platres – Limassol mène aussi jusqu'à peu avant la cascade. Raide, avec des passages de ruisseau et des pierres glissantes, et sans eau potable. Il ne figure pas sur la liste des fermetures hivernales du 17 décembre 2026.",
+      photos: "Deux reels de la cascade et de la gorge verdoyante qui l'entoure.",
+      posts: { "Dd6tQgjKz0_": "La haute cascade en contrebas de Pano Platres.", "DZFmbDtI2ok": "La cascade et la gorge verdoyante qui l'entoure." },
     },
     "psilo-dentro-pouziaris": {
       name: "Sentier Psilo Dentro – Pouziaris",
@@ -108,6 +118,8 @@ export const hikesFr = {
       desc: "Quatre sentiers reliés forment une boucle de 13 km sur la crête de Madari, surtout entre 1 400 et 1 600 m, avec des vues sur le Troodos, la chaîne du Pentadaktylos, la baie de Morphou et la côte sud. Elle traverse des chênes dorés, des cèdres de Chypre et des pins de Calabre dans la Mavra Dasi, les « forêts noires », l'une des forêts les moins perturbées de l'île. Deux de ses sentiers font partie de l'E4.",
       see: ["Des vues tout autour depuis la crête", "Le pic Adelfoi (1 613 m) et la tour de guet anti-incendie de Madari", "Le chêne doré, un arbre qu'on ne trouve qu'à Chypre, et le cèdre de Chypre", "Un chêne kermès géant sur un court sentier annexe"],
       tip: "Le tronçon Doxa soi o Theos – tour de guet de Madari est fermé depuis le 17 décembre 2026 pour l'hiver : la boucle complète n'est donc pas possible avant sa réouverture. Départs : Doxa soi o Theos, sur la route Kyperounta – Spilia, avec un robinet d'eau potable ; Moutti tis Choras, au-dessus de Spilia ; Selladi tou Karamanli ; ou la tour de guet. Difficile, environ 5,5 heures pour toute la boucle.",
+      photos: "Un reel d'une journée sur la crête rocheuse.",
+      posts: { "C1v9buTIsLI": "Une journée sur la crête rocheuse de la boucle." },
     },
     "teisia-tis-madaris": {
       name: "Sentier Teisia tis Madaris",
@@ -115,6 +127,8 @@ export const hikesFr = {
       desc: "Une boucle de 3 km qui part juste en dessous de la tour de guet anti-incendie de Madari, sur le pic Adelfoi (1 613 m). Elle longe de hautes falaises et des roches singulières, et c'est un géosentier du Géoparc du Troodos.",
       see: ["De hautes falaises le long du sentier", "Des roches d'intérêt géologique", "Des vues sur la plaine de la Mesaoria et la baie de Morphou", "La tour de guet anti-incendie de Madari"],
       tip: `${WINTER} En voiture, prenez la route Chandria – Polystypos en direction du pic Adelfoi, sur 3 km ; les 800 derniers mètres jusqu'au départ se font sur un chemin de terre. Le Département des forêts le classe moyen, Cyprus Tourism difficile.`,
+      photos: "Un reel du départ étroit et rocheux de la boucle, de ses bancs et de ses points de vue.",
+      posts: { "Dg9sbBPoaQq": "Le départ étroit et rocheux, les bancs et les points de vue." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – tour de guet de Madari",
@@ -122,6 +136,8 @@ export const hikesFr = {
       desc: "Un sentier de 3,8 km qui monte d'environ 270 m depuis Doxa soi o Theos, entre Kyperounta et Spilia, jusqu'à la tour de guet anti-incendie de Madari. C'est l'un des quatre sentiers de la boucle de la crête de Madari, et il fait partie de l'E4.",
       see: ["La crête de Madari et ses vues", "Une forêt de chênes dorés et de pins", "La tour de guet près du pic Adelfoi"],
       tip: `${WINTER} Doxa soi o Theos se trouve à 2 km de Kyperounta et à 5 km de Spilia, et dispose d'un robinet d'eau potable. C'est un aller simple : revenez par le même chemin ou prévoyez qu'on vienne vous chercher près de la tour de guet.`,
+      photos: "Deux reels tournés à la tour de guet anti-incendie du sommet, dont un au coucher du soleil au-dessus des nuages.",
+      posts: { "DP6m_l-ClOE": "Coucher de soleil au-dessus des nuages à la tour de guet.", "DDVF7AxsO_2": "La vue depuis la tour de guet au sommet." },
     },
     livadi: {
       name: "Sentier Livadi",
@@ -171,6 +187,8 @@ export const hikesFr = {
       desc: "Une descente de 4,3 km depuis les environs du monastère de Trooditissa jusqu'au village de Foini, environ 400 m plus bas, surtout sur une piste forestière. À environ 3 km du monastère, elle passe devant la cascade de Chantara.",
       see: ["La cascade de Chantara", "Une riche végétation de montagne", "Des vues sur Foini"],
       tip: "Départ sur la route Platres – Prodromos près du monastère de Trooditissa, ou en montée depuis Foini. La piste forestière est ouverte aux voitures : attention à la circulation. Pas d'eau potable ; idéal de mars à novembre. Il ne figure pas sur la liste des fermetures hivernales du 17 décembre 2026.",
+      photos: "Une randonnée de Prodromos à Foini et une photo de la cascade de Chantara, devant laquelle passe le sentier.",
+      posts: { "DZQPsyZsT1g": "Une randonnée de Prodromos à Foini en passant par Trooditissa, avec une baignade à la cascade de Chantara.", "Db20VvLiFus": "La cascade de Chantara près de Foini." },
     },
     chrysovrysi: {
       name: "Sentier Chrysovrysi",
@@ -185,6 +203,8 @@ export const hikesFr = {
       desc: "Un sentier de 2,5 km qui traverse un versant à l'ouest de Kato Amiantos et suit la rivière dans une végétation dense jusqu'au parc d'Amiantos. Il passe devant une cache restaurée de combattants de l'EOKA.",
       see: ["Le ruisseau Loumata ton Aeton", "Une cache de l'EOKA restaurée", "Une végétation luxuriante au bord de l'eau"],
       tip: `${WINTER} Départ sur la route entre Kato Amiantos et le camp de vacances SEK ; les routes du village permettent d'en faire une boucle. Le sentier traverse la rivière, qui est haute en hiver ; idéal d'avril à novembre.`,
+      photos: "Deux reels de la vallée verdoyante du ruisseau, de son eau et de ses rochers.",
+      posts: { "DWRjLKRCGwj": "La vallée verdoyante du ruisseau à Amiantos.", "DerAOedoSmb": "L'eau, les rochers et la forêt le long du sentier." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Sentier Panagia tou Araka – Stavros tou Agiasmati",
@@ -192,6 +212,8 @@ export const hikesFr = {
       desc: "Un sentier de 7 km entre deux des églises peintes du site UNESCO du Troodos : Panagia tou Araka à Lagoudera, de 1192, et Stavros tou Agiasmati, de 1494. Il traverse des pinèdes, des vignes et des amandaies le long de vieux murets de pierre sèche.",
       see: ["Panagia tou Araka et ses fresques du XIIe siècle", "Un chêne d'environ 700 ans à l'entrée de l'église", "Stavros tou Agiasmati, à 8 km de Platanistasa", "Des vues sur Kionia, la plaine de Morphou, le Pentadaktylos, l'Olympe et Madari"],
       tip: "Aller simple, environ 3 heures ; départ de l'une ou l'autre église. Stavros tou Agiasmati est ouverte tous les jours de 10h à 17h selon le Département des forêts. Le sentier rejoint les sentiers Lagoudera – Agros – Madari.",
+      photos: "Un reel du sentier paisible entre les deux églises peintes.",
+      posts: { "DVwkwnbCW-l": "Le sentier paisible entre les deux églises peintes." },
     },
     "agia-eirini-limeria": {
       name: "Sentier Agia Eirini – Limeria",
@@ -206,6 +228,8 @@ export const hikesFr = {
       desc: "Une boucle de 3,8 km autour du barrage de Xyliatos, à environ 2 km au sud du village, qui suit la ligne des plus hautes eaux du réservoir.",
       see: ["Le réservoir vu de tous les côtés", "L'aire de pique-nique du barrage, accessible par des marches"],
       tip: "Départ au-dessus du déversoir du barrage ou à l'aire de pique-nique. Il ne figure pas sur la liste des fermetures hivernales du 17 décembre 2026.",
+      photos: "Deux reels du réservoir : débordant après les pluies de printemps, puis bas et de nouveau plein.",
+      posts: { "DWv7BsaDYWr": "Le barrage déborde en une grande cascade après les pluies de printemps.", "DfUqkO8gw1Y": "Le réservoir bas puis de nouveau plein, avec le sentier au bord du lac et la forêt." },
     },
 
     // ───── Akamas & Polis ─────
@@ -215,6 +239,8 @@ export const hikesFr = {
       desc: "Une boucle de 7,5 km depuis les Bains d'Aphrodite, à l'ouest de Latchi, qui monte dans la forêt de l'Akamas puis redescend. Elle grimpe d'environ 300 m, passe par Moutti tis Sotiras et par les ruines de Pyrgos tis Rigainas, la tour de la Reine, et offre des vues sur la baie de Chrysochou.",
       see: ["Les Bains d'Aphrodite et le jardin botanique de l'Akamas au départ", "Pyrgos tis Rigainas, des ruines qui pourraient appartenir à un monastère médiéval", "Un chêne plusieurs fois centenaire près des ruines", "Des vues sur le cap Arnaoutis, Polis et la forêt de Paphos"],
       tip: "Du 9 novembre au 31 décembre 2026, le tronçon allant de Moutti tis Sotiras aux Bains par Kakoskali est fermé pour des travaux sur la piste forestière ; en janvier, vérifiez s'il y a un nouvel avis avant de partir. Les robinets du parcours ne donnent pas d'eau potable : emportez la vôtre. Rocailleux par endroits ; praticable toute l'année.",
+      photos: "Deux reels de la boucle et de ses vues sur la côte de l'Akamas.",
+      posts: { "DZb4FIDIzf3": "La boucle depuis les Bains d'Aphrodite, avec des vues sur la côte.", "DZmx9bANFA2": "Des vues sur la côte et le point de vue avec un banc en chemin." },
     },
     adonis: {
       name: "Sentier Adonis",
@@ -222,6 +248,8 @@ export const hikesFr = {
       desc: "Une boucle de 7,5 km qui part 400 m avant les Bains d'Aphrodite sur la route venant de Latchi et monte d'environ 280 m dans la forêt de l'Akamas. Elle partage avec le sentier Aphrodite le tronçon jusqu'à Pyrgos tis Rigainas et fait partie de l'E4.",
       see: ["Pyrgos tis Rigainas, les ruines de la tour de la Reine", "Un chêne plusieurs fois centenaire près des ruines", "La source de Kefalovrysia", "Des vues sur Polis, la forêt de Paphos et l'Akamas"],
       tip: "Les 400 derniers mètres suivent la route pour revenir au départ. Le robinet de Kefalovrysia ne donne pas d'eau potable. Rocailleux et glissant par endroits. Le sentier voisin Aphrodite est partiellement fermé jusqu'au 31 décembre 2026.",
+      photos: "Un reel de la boucle avec un détour par le point de vue de Moutti tis Sotiras.",
+      posts: { "DWBuZL3jdA0": "La boucle avec un détour par le point de vue de Moutti tis Sotiras." },
     },
     "avakas-gorge": {
       name: "Sentier des gorges d'Avakas",
@@ -229,6 +257,8 @@ export const hikesFr = {
       desc: "Une gorge creusée par le ruisseau Avgas dans le calcaire du sud-ouest de l'Akamas, près de la baie de Toxeftra. Le parcours balisé s'enfonce d'environ 1,1 km dans la gorge, là où les parois se resserrent au-dessus de la tête.",
       see: ["Des parois calcaires à pic", "Le lit du ruisseau dans lequel on marche", "La centaurée de l'Akamas, une plante rare qui ne pousse qu'ici", "La baie de Toxeftra près du départ"],
       tip: "Fermé depuis le 6 décembre 2025 après des chutes de pierres et une montée des eaux, et toujours fermé. Ceux qui y entrent le font à leurs risques : en mars 2026, 31 randonneurs ont dû y être secourus. À la réouverture, consultez d'abord la météo, car l'eau monte vite en cas d'orage.",
+      photos: "Deux reels tournés dans la gorge, avant sa fermeture.",
+      posts: { "DNGEdEZo6PB": "La marche entre les hautes parois calcaires de la gorge.", "DcX0KRIob1t": "La marche du parking jusque dans la gorge." },
     },
     smigies: {
       name: "Sentier Smigies",
@@ -236,6 +266,8 @@ export const hikesFr = {
       desc: "Deux boucles depuis l'aire de pique-nique de Smigies, à 2,5 km à l'ouest de Neo Chorio : une courte de 2,5 km et une longue de 7,5 km. Toutes deux passent par la tour de guet anti-incendie de Piana et donnent sur la baie de Lara à l'ouest et la baie de Chrysochou à l'est. Le sentier fait partie de l'E4.",
       see: ["Des vues sur la baie de Lara, Latchi, Polis et la forêt de Paphos", "D'anciennes mines et des fours abandonnés sur la grande boucle", "La forêt dense de l'Akamas", "La tour de guet de Piana"],
       tip: "Eau potable à l'aire de pique-nique ; le robinet de Kefalovrysia, sur la grande boucle, n'est pas potable. Selon les sources, la grande boucle fait 6 ou 7,5 km et prend 2 à 3 heures. Rocailleux et glissant par endroits ; praticable toute l'année.",
+      photos: "Un reel de la petite boucle, parcourue avec un chien.",
+      posts: { "DaTBuGTMKEP": "La petite boucle, parcourue avec un chien." },
     },
     pissouromoutti: {
       name: "Sentier Pissouromoutti",
@@ -252,6 +284,8 @@ export const hikesFr = {
       desc: "Un sentier de 17 km et six heures à travers la forêt de Paphos, de Kaminaria à Vretsia, qui relie trois ponts médiévaux en pierre : Elia, Kelefos et Roudias. Les vues sont dégagées sur la majeure partie du parcours.",
       see: ["Les ponts d'Elia, de Kelefos et de Roudias", "Le barrage d'Arminou", "L'aire de pique-nique de Pera Vasa, où est exposée une partie du tronc d'un pin géant", "Saouris, une ferme du monastère de Kykkos, et sa grotte", "Un point d'observation des vautours"],
       tip: "Long et difficile, et les sources ne mentionnent pas d'eau potable : emportez-en beaucoup. Vous pouvez le faire par étapes : Kaminaria – pont d'Elia 3,2 km (1 h), Elia – Kelefos 3,9 km (2 h), Kelefos – Roudias 6,9 km (2 h), Roudias – Vretsia 3 km (1 h). C'est un aller simple : prévoyez un moyen de transport.",
+      photos: "Un reel du pont d'Elia et des photos infrarouges de deux des ponts.",
+      posts: { "DXEQRACCPma": "Le pont d'Elia, à une seule arche, au-dessus de la rivière.", "DafwFO8DIFZ": "Des photos infrarouges des ponts de Kelefos et d'Elia dans la forêt." },
     },
     "vouni-panagias": {
       name: "Sentier Vouni Panagias",
@@ -266,6 +300,8 @@ export const hikesFr = {
       desc: "Un sentier de 7,1 km à travers le parc forestier national qui domine Petra tou Romiou, surtout sur des pistes forestières, avec le rocher en vue presque tout du long. Il se termine sur un parking à la limite ouest du parc.",
       see: ["Petra tou Romiou, lieu de naissance d'Aphrodite selon la légende", "Une garrigue côtière et de nouvelles plantations du Département des forêts", "L'aire de pique-nique du parc, avec eau potable et toilettes"],
       tip: "Départ au pavillon touristique près du rocher, sur la route côtière. Les pistes forestières permettent de faire des boucles plus courtes ou plus longues, et on peut aussi rejoindre le parc depuis le complexe Aphrodite Hills voisin.",
+      photos: "Un reel du rocher d'Aphrodite et de la côte en contrebas du sentier.",
+      posts: { "DWlFCCoAZ3M": "Le rocher d'Aphrodite et la côte." },
     },
     ezousa: {
       name: "Sentier de randonnée d'Ezousa",
@@ -289,6 +325,8 @@ export const hikesFr = {
       desc: "Un sentier de 11 km dans la forêt de Limassol, qui part des collines au bord de la route Parekklisia – Kellaki et descend d'environ 550 m jusqu'au barrage de Germasogeia. Il longe brièvement la rivière Kyparissia et traverse de rares peuplements naturels de cyprès aux branches étalées.",
       see: ["Une forêt naturelle de cyprès", "Un court tronçon le long de la rivière Kyparissia", "Des vues sur le barrage de Germasogeia et Limassol"],
       tip: "On rejoint le départ par des chemins de terre et des pistes forestières depuis la route Parekklisia – Kellaki. Descente très raide au début. C'est un aller simple jusqu'au barrage : prévoyez un moyen de retour ; une boucle de 3,7 km au même départ prend environ 1,5 heure.",
+      photos: "Une photo prise du sommet sur le réservoir, le port et le lac salé.",
+      posts: { "DItqbLhozXT": "La vue depuis le sommet sur le réservoir, le port de Limassol et le lac salé." },
     },
     "apollon-hylates-kourion": {
       name: "Sentier Apollon Hylates, Kourion",
@@ -296,6 +334,8 @@ export const hikesFr = {
       desc: "Un sentier de 2 km qui part en face du sanctuaire d'Apollon Hylates, à l'ouest de Kourion, traverse une garrigue de lentisques, de genévriers et de pins épars, et passe devant le stade antique de Kourion. Il se termine sur une colline à côté de la basilique située hors des remparts.",
       see: ["Le stade antique de Kourion", "Des vues sur la cité antique, sur le versant opposé", "La plage d'Episkopi en contrebas", "Lentisques, genévriers et pins épars"],
       tip: "Le sentier est gratuit ; le sanctuaire et Kourion ont leurs propres billets et horaires. Environ 40 minutes l'aller.",
+      photos: "Des photos du sanctuaire d'Apollon Hylates, où passe le sentier.",
+      posts: { "DPqmsYCjCsu": "Les ruines du sanctuaire d'Apollon Hylates." },
     },
 
     // ───── Nicosia ─────
@@ -312,6 +352,8 @@ export const hikesFr = {
       desc: "Un sentier communal de 3 km qui part à 500 m du monastère de Machairas et descend jusqu'au village de Lazanias en franchissant la rivière Pedieos. Il fait partie de l'E4 et se prolonge par le sentier Lazanias – Fikardou, long de 2 km.",
       see: ["La rivière Pedieos et sa végétation", "Le monastère de Machairas près du départ", "Le village de Fikardou, 2 km plus loin sur l'E4"],
       tip: "Classé difficile par le Département des forêts. Aller simple, environ 1 heure ; ajoutez le sentier Lazanias – Fikardou pour une randonnée plus longue.",
+      photos: "Un reel d'une sortie de club qui descend de Machairas à Lazanias.",
+      posts: { "DT8fkixDZle": "Une sortie de club qui descend de Machairas à Lazanias en traversant la rivière." },
     },
 
     // ───── Larnaca ─────
@@ -321,6 +363,8 @@ export const hikesFr = {
       desc: "Un sentier de 3 km qui part de l'église d'Agia Varvara, au pied du Stavrovouni, et monte vers le monastère au sommet de la colline. Il fait partie d'un réseau de sentiers reliés d'environ 20 km autour de la colline.",
       see: ["Des vues sur la plaine de la Mesaoria, Larnaca et Nicosie", "Une flore sauvage riche et de nombreux oiseaux", "La liaison avec le sentier Stavrovouni – Anglisides, avec vue sur l'aéroport de Larnaca et le lac salé"],
       tip: "Le monastère de Stavrovouni n'accueille que les hommes. Aller simple, environ 1 heure ; revenez par le même chemin ou par un autre sentier du réseau.",
+      photos: "Un reel des pentes couvertes de pins sous le monastère de Stavrovouni, à l'heure dorée.",
+      posts: { "DYl3VINFOhR": "Des pentes couvertes de pins et une vue à l'heure dorée sous le monastère." },
     },
     oroklini: {
       name: "Sentier Oroklini",
@@ -335,6 +379,8 @@ export const hikesFr = {
       desc: "Un sentier communal de 2 km entre le site archéologique de Choirokoitia, l'un des plus importants sites néolithiques et inscrit au patrimoine mondial de l'UNESCO, et le village du même nom.",
       see: ["Le site néolithique de Choirokoitia", "Le village de Choirokoitia", "Les églises Agios Fanourios et Agios Nektarios près du départ"],
       tip: "Départ sur la route de Choirokoitia, juste après le parking du site archéologique, ou dans l'autre sens depuis le village. L'entrée du site lui-même est payante.",
+      photos: "Une photo du sentier près du site néolithique.",
+      posts: { "DdJht3ViKoc": "Le sentier près du site néolithique." },
     },
     "lefkara-metamorfosis": {
       name: "Sentier Lefkara – Metamorfosis tou Sotiros",
@@ -351,6 +397,8 @@ export const hikesFr = {
       desc: "Un sentier de 4 km sur la côte rocheuse du parc forestier national du cap Greco, entre l'église d'Agioi Anargyroi et les grottes marines d'Ayia Napa. Il passe devant l'arche naturelle de Kamara tou Koraka et longe le pied de la colline de Kavos.",
       see: ["Kamara tou Koraka, l'arche du Corbeau", "Les grottes marines, avec des fossiles d'animaux marins", "L'église d'Agioi Anargyroi, bâtie au-dessus d'une grotte marine", "Des orchidées sauvages en hiver et au printemps"],
       tip: "Départ à l'une ou l'autre extrémité ; c'est un aller simple. Facile et surtout plat, rocailleux par endroits, peu ombragé et sans eau potable. Praticable toute l'année.",
+      photos: "Des reels des falaises blanches et des grottes marines, et de la chapelle d'Agioi Anargyroi.",
+      posts: { "DKo-V-WImgV": "Les falaises blanches et les grottes marines.", "DeRvG5DKs_8": "La chapelle blanc et bleu d'Agioi Anargyroi sur les falaises." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Sentier Konnoi – Agioi Anargyroi",
@@ -358,6 +406,8 @@ export const hikesFr = {
       desc: "Une boucle de 4,8 km depuis la baie de Konnos, le long de la côte jusqu'à l'église d'Agioi Anargyroi et au centre d'accueil du cap Greco, puis retour. Elle rejoint les autres sentiers du parc forestier national.",
       see: ["Des vues sur la baie de Konnos", "L'église d'Agioi Anargyroi et sa grotte marine", "L'arche de Kamara tou Koraka", "Des orchidées sauvages en hiver et au printemps"],
       tip: "Départ à la baie de Konnos, à l'église d'Agioi Anargyroi ou au parking du centre d'accueil. Facile, environ 2 heures ; pas d'eau potable et peu d'ombre.",
+      photos: "Des photos du sentier côtier de la baie de Konnos jusqu'à la chapelle.",
+      posts: { "DfuHWiNDDxV": "Le sentier côtier de la baie de Konnos jusqu'à la chapelle d'Agioi Anargyroi." },
     },
     "konnoi-cyclops-cave": {
       name: "Sentier Konnoi – Grotte du Cyclope",
@@ -365,6 +415,8 @@ export const hikesFr = {
       desc: "Une boucle de 1,7 km depuis le parking de la baie de Konnos, le long de la côte découpée jusqu'à la grotte du Cyclope, avec retour par un sentier parallèle.",
       see: ["La grotte du Cyclope", "Des vues sur la baie de Konnos et l'église d'Agioi Anargyroi", "Un tronçon le long de la plage"],
       tip: "Facile, environ 45 minutes. Pas d'eau potable.",
+      photos: "Un reel du court sentier sur les rochers et une photo de la grotte du Cyclope.",
+      posts: { "DcMGFzvAlua": "Le court sentier de la baie de Konnos jusqu'à la grotte, par les rochers.", "CQtkepBtzDF": "La formation rocheuse de la grotte du Cyclope." },
     },
     "aphrodite-cape-greco": {
       name: "Sentier Aphrodite (cap Greco)",
@@ -372,6 +424,8 @@ export const hikesFr = {
       desc: "Une balade de 2 km depuis le centre d'accueil du parc forestier national du cap Greco, autour d'une colline basse, vers la pointe du cap. Le Département des forêts l'indique comme un aller simple ; Cyprus Tourism la décrit comme une boucle.",
       see: ["Des grottes naturelles avec de vieux murets de pierre sèche, jadis utilisées comme enclos à bêtes", "Des vues sur la pointe du cap Greco", "Des orchidées sauvages en hiver et au printemps", "L'arche de Kamara tou Koraka"],
       tip: "Départ au parking du centre d'accueil. Facile, environ 1 heure ; pas d'eau potable.",
+      photos: "Des photos du sentier dans le parc du cap Greco.",
+      posts: { "DQZ1hLxCLLf": "Des photos du sentier dans le parc." },
     },
     "kavos-cape-greco": {
       name: "Sentier Kavos (cap Greco)",

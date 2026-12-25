@@ -65,6 +65,8 @@ export const hikesDe = {
       desc: "Eine der bekanntesten Wanderungen auf Zypern: ein 3 km langer Pfad hinunter durch das Tal des Kryos Potamos, des Kalten Flusses, der das ganze Jahr Wasser führt, zwischen der alten Straße Troodos – Platres und Psilo Dentro oberhalb von Pano Platres. Unterwegs kommt er am Kalidonia-Wasserfall vorbei. Vom oberen Start bis zum Wasserfall ist er Teil des Europäischen Fernwanderwegs E4.",
       see: ["Der Bach Kryos Potamos", "Der Kalidonia-Wasserfall (Caledonia)", "Dichter Wald in einem engen Tal", "Bachquerungen über Trittsteine"],
       tip: `${WINTER} Wenn geöffnet: Start oben, 2–3 km vom Troodos-Platz an der alten Straße unterhalb der Sommerresidenz des Präsidenten, oder unten bei Psilo Dentro nahe Pano Platres. Kein Trinkwasser, und die Steine im Bach sind rutschig; am besten März bis November.`,
+      photos: "Zwei Reels vom Weg am Bach entlang hinauf zum Wasserfall, eines nach einem nassen Winter.",
+      posts: { "DbfWGotIN2A": "Auf dem schattigen Pfad am Bach hinauf zum Wasserfall.", "DYZr9p6MsTh": "Der Waldweg endet an einem wasserreichen Wasserfall nach einem nassen Winter." },
     },
     atalanti: {
       name: "Atalanti-Pfad",
@@ -72,6 +74,8 @@ export const hikesDe = {
       desc: "Ein 14 km langer Rundweg um den Chionistra, den Gipfel des Olymp, auf etwa 1.700–1.800 m, mit Start und Ziel am Troodos-Platz. Er führt durch Schwarzkiefern und Troodos-Wacholder mit Blick über einen großen Teil der Insel und ist einer der Geopfade des Troodos-Geoparks.",
       see: ["Ein etwa 800 Jahre alter Wacholder, einer der größten der Insel", "Der Eingang eines Chromerzstollens, seit 1982 geschlossen", "Schwarzkiefernwald", "Aussicht in fast alle Richtungen"],
       tip: `${WINTER} Wenn geöffnet, sind März bis November die besten Monate. 3 km nach dem Start gibt es einen Trinkwasserhahn. Nach etwa 9 km trifft der Pfad auf die Straße Troodos – Prodromos: sie überqueren und etwa 200 m auf der Forststraße Richtung Agios Nikolaos tis Stegis gehen, wo ein Holzschild den Weg zurück zum Platz zeigt.`,
+      photos: "Zwei Reels aus dem Kiefernwald am Pfad, an einem Regentag und im Schnee.",
+      posts: { "DdMYA4sug7o": "Der Pfad durch die Kiefern an einem Regentag.", "DWl8xG5Ccwn": "Derselbe Wegabschnitt im Schnee und in der grünen Jahreszeit." },
     },
     artemis: {
       name: "Artemis-Pfad",
@@ -79,6 +83,8 @@ export const hikesDe = {
       desc: "Der höchste Wanderweg Zyperns: ein 7 km langer Rundweg um den Chionistra, den Gipfel des Olymp, auf etwa 1.850 m. Er verläuft fast eben durch Schwarzkiefernwald oberhalb des Atalanti-Pfads; wo beide nahe beieinander liegen, lassen sie sich verbinden. Er ist ein Geopfad des Troodos-Geoparks.",
       see: ["Zwei etwa 500 Jahre alte Schwarzkiefern", "Reste behelfsmäßiger Befestigungen, 1571 von venezianischen Offizieren errichtet", "Seltene Bergpflanzen und Gesteine", "Aussicht in alle Richtungen"],
       tip: `${WINTER} Der Start liegt an der Chionistra-Straße, 300 m von der Straße Troodos – Prodromos. Unterwegs kein Trinkwasser; am besten März bis November.`,
+      photos: "Ein Reel vom Rundweg um den Gipfel, mit Kiefern und weiter Aussicht.",
+      posts: { "C5TOQjBMzoZ": "Der Rundweg um den Gipfel des Olymp, mit Kiefern und weiter Aussicht." },
     },
     persephone: {
       name: "Persephone-Pfad",
@@ -86,6 +92,8 @@ export const hikesDe = {
       desc: "Ein 3 km langer Pfad, der 150 m südlich des Troodos-Platzes Richtung Polizeistation beginnt und an einem Aussichtspunkt namens Makria Kontarka endet. Die ersten 2 km führen durch dichten Schwarzkiefernwald. Er ist Teil des Europäischen Fernwanderwegs E4.",
       see: ["Schwarzkiefernwald", "Weite Aussicht nach Süden und Südwesten vom Endpunkt", "Anschluss an den Pouziaris- und den Kalidonia-Pfad"],
       tip: `${WINTER} Es ist ein Streckenweg, hin und zurück also etwa 2 Stunden. Sanfte Steigungen, kein Trinkwasser; am besten März bis November.`,
+      photos: "Eine Gruppenwanderung mit Hunden und eine Fotoserie vom Pfad.",
+      posts: { "DZVGBYXurUM": "Eine Gruppenwanderung mit Hunden und die Bergblicke unterwegs.", "DfFg4_vEaiB": "Fotos, die entlang des Pfads entstanden sind." },
     },
     "millomeris-waterfall": {
       name: "Pfad zum Millomeris-Wasserfall",
@@ -93,6 +101,8 @@ export const hikesDe = {
       desc: "Ein 1,2 km langer Gemeindeweg von Pano Platres hinunter zum Millomeris-Wasserfall. Die erste Hälfte folgt dem Kryos Potamos durch dichte Vegetation, die zweite quert einen offenen Hang mit niedrigem Buschwerk und Blick nach Süden.",
       see: ["Der Millomeris-Wasserfall", "Üppige Vegetation am Bach", "Offenes Bergbuschland mit Blick nach Süden"],
       tip: "Start zwischen der Kirche Faneromeni und dem Zentrum von Pano Platres, näher an der Kirche. Ein Feldweg von der Straße Platres – Limassol führt ebenfalls bis kurz vor den Wasserfall. Steil, mit Bachquerungen und rutschigen Steinen, ohne Trinkwasser. Er steht nicht auf der Liste der Wintersperrungen vom 17. Dezember 2026.",
+      photos: "Zwei Reels vom Wasserfall und der grünen Schlucht um ihn herum.",
+      posts: { "Dd6tQgjKz0_": "Der hohe Wasserfall unterhalb von Pano Platres.", "DZFmbDtI2ok": "Der Wasserfall und die grüne Schlucht um ihn herum." },
     },
     "psilo-dentro-pouziaris": {
       name: "Pfad Psilo Dentro – Pouziaris",
@@ -107,6 +117,8 @@ export const hikesDe = {
       desc: "Vier verbundene Wege bilden einen 13 km langen Rundweg über den Madari-Kamm, meist auf 1.400–1.600 m, mit Blick über den Troodos, das Pentadaktylos-Gebirge, die Bucht von Morphou und die Südküste. Er führt durch Goldeichen, Zypern-Zedern und Kalabrische Kiefern im Mavra Dasi, den Schwarzen Wäldern, einem der am wenigsten gestörten Wälder der Insel. Zwei seiner Wege gehören zum E4.",
       see: ["Rundumblick vom Kamm", "Der Gipfel Adelfoi (1.613 m) und der Feuerwachturm Madari", "Goldeiche, ein Baum, der nur auf Zypern wächst, und Zypern-Zeder", "Eine riesige Kermeseiche an einem kurzen Seitenpfad"],
       tip: "Der Abschnitt Doxa soi o Theos – Feuerwachturm Madari ist seit dem 17. Dezember 2026 über den Winter gesperrt, die ganze Runde ist also erst nach der Wiederöffnung möglich. Startpunkte: Doxa soi o Theos an der Straße Kyperounta – Spilia, mit Trinkwasserhahn; Moutti tis Choras oberhalb von Spilia; Selladi tou Karamanli; oder der Feuerwachturm. Schwer, etwa 5,5 Stunden für die ganze Runde.",
+      photos: "Ein Reel von einem Tag auf dem felsigen Kamm.",
+      posts: { "C1v9buTIsLI": "Ein Tag auf dem felsigen Kamm des Rundwegs." },
     },
     "teisia-tis-madaris": {
       name: "Pfad Teisia tis Madaris",
@@ -114,6 +126,8 @@ export const hikesDe = {
       desc: "Ein 3 km langer Rundweg, der knapp unterhalb des Feuerwachturms Madari auf dem Gipfel Adelfoi (1.613 m) beginnt. Er führt an hohen Felswänden und ungewöhnlichem Gestein vorbei und ist ein Geopfad des Troodos-Geoparks.",
       see: ["Hohe Felswände am Weg", "Geologisch interessante Gesteine", "Blick über die Mesaoria-Ebene und die Bucht von Morphou", "Der Feuerwachturm Madari"],
       tip: `${WINTER} Mit dem Auto über die Straße Chandria – Polystypos Richtung Gipfel Adelfoi, 3 km; die letzten 800 m bis zum Start sind Schotterstraße. Die Forstbehörde stuft ihn als mittel ein, Cyprus Tourism als schwer.`,
+      photos: "Ein Reel vom schmalen, felsigen Anfang des Rundwegs, seinen Bänken und Aussichtspunkten.",
+      posts: { "Dg9sbBPoaQq": "Der schmale, felsige Anfang, die Bänke und die Aussichtspunkte." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – Feuerwachturm Madari",
@@ -121,6 +135,8 @@ export const hikesDe = {
       desc: "Ein 3,8 km langer Pfad, der von Doxa soi o Theos zwischen Kyperounta und Spilia etwa 270 m zum Feuerwachturm auf dem Madari ansteigt. Er ist einer der vier Wege des Rundwegs über den Madari-Kamm und Teil des E4.",
       see: ["Der Madari-Kamm und seine Aussicht", "Goldeichen- und Kiefernwald", "Der Feuerwachturm nahe dem Gipfel Adelfoi"],
       tip: `${WINTER} Doxa soi o Theos liegt 2 km von Kyperounta und 5 km von Spilia entfernt und hat einen Trinkwasserhahn. Es ist ein Streckenweg: auf demselben Pfad zurück oder eine Abholung nahe dem Feuerwachturm vereinbaren.`,
+      photos: "Zwei Reels vom Feuerwachturm auf dem Gipfel, eines bei Sonnenuntergang über den Wolken.",
+      posts: { "DP6m_l-ClOE": "Sonnenuntergang über den Wolken am Feuerwachturm.", "DDVF7AxsO_2": "Die Aussicht vom Feuerwachturm auf dem Gipfel." },
     },
     livadi: {
       name: "Livadi-Pfad",
@@ -170,6 +186,8 @@ export const hikesDe = {
       desc: "Ein 4,3 km langer Abstieg von der Nähe des Klosters Trooditissa ins etwa 400 m tiefer gelegene Dorf Foini, größtenteils auf einer Forststraße. Etwa 3 km nach dem Kloster kommt er am Chantara-Wasserfall vorbei.",
       see: ["Der Chantara-Wasserfall", "Üppige Bergvegetation", "Blick auf Foini"],
       tip: "Start an der Straße Platres – Prodromos nahe dem Kloster Trooditissa, oder bergauf von Foini aus. Die Forststraße ist für Autos offen, also auf Verkehr achten. Kein Trinkwasser; am besten März bis November. Er steht nicht auf der Liste der Wintersperrungen vom 17. Dezember 2026.",
+      photos: "Eine Wanderung von Prodromos nach Foini und ein Foto des Chantara-Wasserfalls, an dem der Pfad vorbeiführt.",
+      posts: { "DZQPsyZsT1g": "Eine Wanderung von Prodromos an Trooditissa vorbei nach Foini, mit einem Bad am Chantara-Wasserfall.", "Db20VvLiFus": "Der Chantara-Wasserfall bei Foini." },
     },
     chrysovrysi: {
       name: "Chrysovrysi-Pfad",
@@ -184,6 +202,8 @@ export const hikesDe = {
       desc: "Ein 2,5 km langer Pfad, der einen Hang westlich von Kato Amiantos quert und dem Fluss durch dichte Vegetation bis zum Park von Amiantos folgt. Er kommt an einem restaurierten Versteck von EOKA-Kämpfern vorbei.",
       see: ["Der Bach Loumata ton Aeton", "Ein restauriertes EOKA-Versteck", "Üppige Vegetation am Bach"],
       tip: `${WINTER} Start an der Straße zwischen Kato Amiantos und dem SEK-Ferienlager; über Dorfstraßen lässt sich eine Runde daraus machen. Der Pfad quert den Fluss, der im Winter viel Wasser führt; am besten April bis November.`,
+      photos: "Zwei Reels vom grünen Bachtal, seinem Wasser und seinen Felsen.",
+      posts: { "DWRjLKRCGwj": "Das grüne Bachtal bei Amiantos.", "DerAOedoSmb": "Wasser, Felsen und Wald am Pfad entlang." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Pfad Panagia tou Araka – Stavros tou Agiasmati",
@@ -191,6 +211,8 @@ export const hikesDe = {
       desc: "Ein 7 km langer Pfad zwischen zwei der bemalten Kirchen des UNESCO-Welterbes im Troodos: Panagia tou Araka bei Lagoudera, von 1192, und Stavros tou Agiasmati, von 1494. Er führt durch Kiefernwald, Weinberge und Mandelhaine entlang alter Trockenmauern.",
       see: ["Panagia tou Araka und ihre Fresken aus dem 12. Jahrhundert", "Eine etwa 700 Jahre alte Eiche am Kircheneingang", "Stavros tou Agiasmati, 8 km von Platanistasa", "Blick auf Kionia, die Morphou-Ebene, den Pentadaktylos, den Olymp und den Madari"],
       tip: "Ein Streckenweg, etwa 3 Stunden; Start an einer der beiden Kirchen. Stavros tou Agiasmati ist laut Forstbehörde täglich 10:00–17:00 Uhr geöffnet. Der Pfad hat Anschluss an die Wege Lagoudera – Agros – Madari.",
+      photos: "Ein Reel vom stillen Weg zwischen den beiden bemalten Kirchen.",
+      posts: { "DVwkwnbCW-l": "Der stille Weg zwischen den beiden bemalten Kirchen." },
     },
     "agia-eirini-limeria": {
       name: "Pfad Agia Eirini – Limeria",
@@ -205,6 +227,8 @@ export const hikesDe = {
       desc: "Ein 3,8 km langer Rundweg um den Xyliatos-Staudamm, etwa 2 km südlich des Dorfes, entlang der höchsten Wasserlinie des Stausees.",
       see: ["Der Stausee von allen Seiten", "Der Picknickplatz am Damm, über Stufen erreichbar"],
       tip: "Start oberhalb des Überlaufs oder am Picknickplatz. Er steht nicht auf der Liste der Wintersperrungen vom 17. Dezember 2026.",
+      photos: "Zwei Reels vom Stausee: wie er nach dem Frühjahrsregen überläuft und wie er erst niedrig steht und dann wieder voll ist.",
+      posts: { "DWv7BsaDYWr": "Der Damm läuft nach dem Frühjahrsregen als großer Wasserfall über.", "DfUqkO8gw1Y": "Der Stausee erst niedrig, dann wieder voll, mit dem Uferweg und dem Wald." },
     },
 
     // ───── Akamas & Polis ─────
@@ -214,6 +238,8 @@ export const hikesDe = {
       desc: "Ein 7,5 km langer Rundweg von den Bädern der Aphrodite westlich von Latchi hinauf in den Akamas-Wald und zurück. Er steigt etwa 300 m an, führt an Moutti tis Sotiras und den Ruinen von Pyrgos tis Rigainas, dem Turm der Königin, vorbei und bietet Blick über die Bucht von Chrysochou.",
       see: ["Die Bäder der Aphrodite und der Botanische Garten von Akamas am Start", "Pyrgos tis Rigainas, Ruinen, die zu einem mittelalterlichen Kloster gehören könnten", "Eine jahrhundertealte Eiche bei den Ruinen", "Blick auf Kap Arnaoutis, Polis und den Paphos-Wald"],
       tip: "Vom 9. November bis 31. Dezember 2026 ist der Abschnitt von Moutti tis Sotiras über Kakoskali bis zu den Bädern wegen Arbeiten an der Forststraße gesperrt; im Januar vor dem Aufbruch nach einer neuen Mitteilung sehen. Die Hähne unterwegs liefern kein Trinkwasser, also eigenes mitnehmen. Stellenweise felsig; ganzjährig begehbar.",
+      photos: "Zwei Reels vom Rundweg und seinen Ausblicken über die Küste von Akamas.",
+      posts: { "DZb4FIDIzf3": "Der Rundweg ab den Bädern der Aphrodite mit Blick über die Küste.", "DZmx9bANFA2": "Küstenblicke und der Aussichtspunkt mit Bank unterwegs." },
     },
     adonis: {
       name: "Adonis-Pfad",
@@ -221,6 +247,8 @@ export const hikesDe = {
       desc: "Ein 7,5 km langer Rundweg, der 400 m vor den Bädern der Aphrodite an der Straße von Latchi beginnt und etwa 280 m in den Akamas-Wald ansteigt. Den Abschnitt bis Pyrgos tis Rigainas teilt er mit dem Aphrodite-Pfad, und er ist Teil des E4.",
       see: ["Pyrgos tis Rigainas, die Ruinen des Turms der Königin", "Eine jahrhundertealte Eiche bei den Ruinen", "Die Quelle Kefalovrysia", "Blick auf Polis, den Paphos-Wald und Akamas"],
       tip: "Die letzten 400 m führen auf der Straße zurück zum Start. Der Hahn bei Kefalovrysia liefert kein Trinkwasser. Stellenweise felsig und rutschig. Der benachbarte Aphrodite-Pfad ist bis zum 31. Dezember 2026 teilweise gesperrt.",
+      photos: "Ein Reel vom Rundweg mit einem Abstecher zum Aussichtspunkt Moutti tis Sotiras.",
+      posts: { "DWBuZL3jdA0": "Der Rundweg mit einem Abstecher zum Aussichtspunkt Moutti tis Sotiras." },
     },
     "avakas-gorge": {
       name: "Pfad durch die Avakas-Schlucht",
@@ -228,6 +256,8 @@ export const hikesDe = {
       desc: "Eine Schlucht, die der Bach Avgas in den Kalkstein im Südwesten von Akamas gegraben hat, nahe der Bucht von Toxeftra. Der markierte Weg führt etwa 1,1 km in die Schlucht hinein, wo sich die Wände über dem Kopf schließen.",
       see: ["Senkrechte Kalksteinwände", "Das Bachbett, in dem man geht", "Die Akamas-Flockenblume, eine seltene Pflanze, die nur hier wächst", "Die Bucht von Toxeftra nahe dem Start"],
       tip: "Seit dem 6. Dezember 2025 nach Steinschlägen und Hochwasser gesperrt, und weiterhin geschlossen. Wer trotzdem hineingeht, tut es auf eigene Gefahr: Im März 2026 mussten dort 31 Wanderer gerettet werden. Nach der Wiederöffnung zuerst das Wetter prüfen, denn bei Gewitter steigt das Wasser schnell.",
+      photos: "Zwei Reels aus dem Inneren der Schlucht, gedreht vor der Sperrung.",
+      posts: { "DNGEdEZo6PB": "Unterwegs zwischen den hohen Kalksteinwänden der Schlucht.", "DcX0KRIob1t": "Der Weg vom Parkplatz in die Schlucht." },
     },
     smigies: {
       name: "Smigies-Pfad",
@@ -235,6 +265,8 @@ export const hikesDe = {
       desc: "Zwei Rundwege ab dem Picknickplatz Smigies, 2,5 km westlich von Neo Chorio: ein kurzer mit 2,5 km und ein langer mit 7,5 km. Beide führen am Feuerwachturm Piana vorbei und blicken im Westen auf die Lara-Bucht und im Osten auf die Bucht von Chrysochou. Der Weg ist Teil des E4.",
       see: ["Blick auf die Lara-Bucht, Latchi, Polis und den Paphos-Wald", "Alte Minen und verlassene Brennöfen auf der langen Runde", "Dichter Akamas-Wald", "Der Feuerwachturm Piana"],
       tip: "Trinkwasser am Picknickplatz; der Hahn bei Kefalovrysia auf der langen Runde liefert kein Trinkwasser. Die Quellen geben für die lange Runde 6 oder 7,5 km und 2 bis 3 Stunden an. Stellenweise felsig und rutschig; ganzjährig begehbar.",
+      photos: "Ein Reel von der kurzen Runde mit Hund.",
+      posts: { "DaTBuGTMKEP": "Die kurze Runde mit Hund." },
     },
     pissouromoutti: {
       name: "Pissouromoutti-Pfad",
@@ -251,6 +283,8 @@ export const hikesDe = {
       desc: "Ein 17 km langer, sechsstündiger Pfad durch den Paphos-Wald von Kaminaria nach Vretsia, der drei mittelalterliche Steinbrücken verbindet: Elia, Kelefos und Roudias. Die Aussicht ist fast auf der ganzen Strecke weit.",
       see: ["Die Brücken Elia, Kelefos und Roudias", "Der Arminou-Staudamm", "Der Picknickplatz Pera Vasa, wo ein Teil des Stamms einer riesigen Kiefer ausgestellt ist", "Saouris, ein Hof des Klosters Kykkos, und seine Höhle", "Ein Aussichtspunkt zur Geierbeobachtung"],
       tip: "Lang und schwer, und die Quellen erwähnen kein Trinkwasser, also reichlich mitnehmen. Er lässt sich in Etappen gehen: Kaminaria – Elia-Brücke 3,2 km (1 Std.), Elia – Kelefos 3,9 km (2 Std.), Kelefos – Roudias 6,9 km (2 Std.), Roudias – Vretsia 3 km (1 Std.). Ein Streckenweg, also Transport organisieren.",
+      photos: "Ein Reel von der Elia-Brücke und Infrarotfotos von zwei der Brücken.",
+      posts: { "DXEQRACCPma": "Die einbogige Elia-Brücke über den Fluss.", "DafwFO8DIFZ": "Infrarotfotos der Brücken Kelefos und Elia im Wald." },
     },
     "vouni-panagias": {
       name: "Pfad Vouni Panagias",
@@ -265,6 +299,8 @@ export const hikesDe = {
       desc: "Ein 7,1 km langer Pfad durch den Nationalen Waldpark oberhalb von Petra tou Romiou, meist auf Forststraßen, fast die ganze Zeit mit dem Felsen im Blick. Er endet an einem Parkplatz am Westrand des Parks.",
       see: ["Petra tou Romiou, der Legende nach der Geburtsort der Aphrodite", "Küstenbuschland und neue Aufforstungen der Forstbehörde", "Der Picknickplatz des Parks, mit Trinkwasser und Toiletten"],
       tip: "Start am Touristenpavillon beim Felsen an der Küstenstraße. Über die Forststraßen lassen sich kürzere oder längere Runden gehen, und der Park ist auch vom benachbarten Resort Aphrodite Hills aus erreichbar.",
+      photos: "Ein Reel vom Aphrodite-Felsen und der Küste unterhalb des Pfads.",
+      posts: { "DWlFCCoAZ3M": "Der Aphrodite-Felsen und die Küste." },
     },
     ezousa: {
       name: "Ezousa-Wanderweg",
@@ -288,6 +324,8 @@ export const hikesDe = {
       desc: "Ein 11 km langer Pfad im Limassol-Wald, der in den Hügeln abseits der Straße Parekklisia – Kellaki beginnt und etwa 550 m zum Germasogeia-Staudamm absteigt. Er verläuft kurz am Fluss Kyparissia entlang und durch seltene natürliche Bestände von Zypressen mit ausladenden Ästen.",
       see: ["Natürlicher Zypressenwald", "Ein kurzes Stück am Fluss Kyparissia", "Blick auf den Germasogeia-Staudamm und Limassol"],
       tip: "Der Start ist über Schotter- und Forststraßen von der Straße Parekklisia – Kellaki aus erreichbar. Zu Beginn sehr steil bergab. Bis zum Damm ist es ein Streckenweg, also die Rückfahrt organisieren; eine 3,7 km lange Runde vom selben Start dauert etwa 1,5 Stunden.",
+      photos: "Ein Foto vom Gipfel über den Stausee, den Hafen und den Salzsee.",
+      posts: { "DItqbLhozXT": "Der Blick vom Gipfel über den Stausee, den Hafen von Limassol und den Salzsee." },
     },
     "apollon-hylates-kourion": {
       name: "Apollon-Hylates-Pfad, Kourion",
@@ -295,6 +333,8 @@ export const hikesDe = {
       desc: "Ein 2 km langer Pfad, der gegenüber dem Heiligtum des Apollon Hylates westlich von Kourion beginnt, durch Buschland aus Mastixsträuchern, Wacholder und vereinzelten Kiefern führt und am antiken Stadion von Kourion vorbeikommt. Er endet auf einem Hügel neben der Basilika außerhalb der Stadtmauern.",
       see: ["Das antike Stadion von Kourion", "Blick auf die antike Stadt am gegenüberliegenden Hang", "Der Strand von Episkopi unterhalb", "Mastixsträucher, Wacholder und vereinzelte Kiefern"],
       tip: "Der Pfad ist kostenlos; das Heiligtum und Kourion haben eigene Eintrittskarten und Öffnungszeiten. Etwa 40 Minuten pro Strecke.",
+      photos: "Fotos vom Heiligtum des Apollon Hylates, an dem der Pfad vorbeiführt.",
+      posts: { "DPqmsYCjCsu": "Die Ruinen des Heiligtums des Apollon Hylates." },
     },
 
     // ───── Nicosia ─────
@@ -311,6 +351,8 @@ export const hikesDe = {
       desc: "Ein 3 km langer Gemeindeweg, der 500 m vom Kloster Machairas beginnt und ins Dorf Lazanias hinunterführt, wobei er den Fluss Pedieos überquert. Er ist Teil des E4 und geht in den 2 km langen Pfad Lazanias – Fikardou über.",
       see: ["Der Fluss Pedieos und seine Pflanzen", "Das Kloster Machairas nahe dem Start", "Das Dorf Fikardou, 2 km weiter auf dem E4"],
       tip: "Von der Forstbehörde als schwer eingestuft. Ein Streckenweg, etwa 1 Stunde; für eine längere Wanderung den Pfad Lazanias – Fikardou anhängen.",
+      photos: "Ein Reel von einer Vereinswanderung von Machairas hinunter nach Lazanias.",
+      posts: { "DT8fkixDZle": "Eine Vereinswanderung von Machairas hinunter nach Lazanias, über den Fluss." },
     },
 
     // ───── Larnaca ─────
@@ -320,6 +362,8 @@ export const hikesDe = {
       desc: "Ein 3 km langer Pfad, der an der Kirche Agia Varvara am Fuß des Stavrovouni beginnt und den Hügel hinauf Richtung Kloster auf dem Gipfel führt. Er gehört zu einem Netz verbundener Wege von etwa 20 km rund um den Hügel.",
       see: ["Blick über die Mesaoria-Ebene, Larnaka und Nikosia", "Viele Wildpflanzen und Vögel", "Der Anschluss an den Pfad Stavrovouni – Anglisides, mit Blick auf den Flughafen Larnaka und den Salzsee"],
       tip: "Das Kloster Stavrovouni lässt nur Männer ein. Ein Streckenweg, etwa 1 Stunde; zurück auf demselben Weg oder über einen anderen Weg des Netzes.",
+      photos: "Ein Reel von den Kiefernhängen unterhalb des Klosters Stavrovouni zur goldenen Stunde.",
+      posts: { "DYl3VINFOhR": "Kiefernhänge und ein Ausblick zur goldenen Stunde unterhalb des Klosters." },
     },
     oroklini: {
       name: "Oroklini-Pfad",
@@ -334,6 +378,8 @@ export const hikesDe = {
       desc: "Ein 2 km langer Gemeindeweg zwischen der Ausgrabungsstätte Choirokoitia, einer der bedeutendsten jungsteinzeitlichen Siedlungen und UNESCO-Welterbe, und dem gleichnamigen Dorf.",
       see: ["Die jungsteinzeitliche Siedlung Choirokoitia", "Das Dorf Choirokoitia", "Die Kirchen Agios Fanourios und Agios Nektarios nahe dem Start"],
       tip: "Start an der Straße nach Choirokoitia direkt hinter dem Parkplatz der Ausgrabungsstätte, oder in umgekehrter Richtung vom Dorf aus. Für die Stätte selbst braucht man ein Ticket.",
+      photos: "Ein Foto vom Pfad an der jungsteinzeitlichen Siedlung.",
+      posts: { "DdJht3ViKoc": "Der Pfad an der jungsteinzeitlichen Siedlung." },
     },
     "lefkara-metamorfosis": {
       name: "Pfad Lefkara – Metamorfosis tou Sotiros",
@@ -350,6 +396,8 @@ export const hikesDe = {
       desc: "Ein 4 km langer Pfad entlang der felsigen Küste des Nationalen Waldparks Kap Greco, zwischen der Kirche Agioi Anargyroi und den Meereshöhlen von Ayia Napa. Er führt am natürlichen Felsbogen Kamara tou Koraka vorbei und verläuft unterhalb des Hügels Kavos.",
       see: ["Kamara tou Koraka, der Rabenbogen", "Die Meereshöhlen mit Fossilien von Meerestieren", "Die Kirche Agioi Anargyroi, über einer Meereshöhle gebaut", "Wilde Orchideen im Winter und Frühjahr"],
       tip: "Start an einem der beiden Enden; es ist ein Streckenweg. Leicht und meist flach, stellenweise felsig, mit wenig Schatten und ohne Trinkwasser. Ganzjährig begehbar.",
+      photos: "Reels von den weißen Klippen und Meereshöhlen und von der Kapelle Agioi Anargyroi.",
+      posts: { "DKo-V-WImgV": "Die weißen Klippen und die Meereshöhlen.", "DeRvG5DKs_8": "Die weiß-blaue Kapelle Agioi Anargyroi auf den Klippen." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Pfad Konnoi – Agioi Anargyroi",
@@ -357,6 +405,8 @@ export const hikesDe = {
       desc: "Ein 4,8 km langer Rundweg von der Konnos-Bucht an der Küste entlang zur Kirche Agioi Anargyroi und zum Besucherzentrum von Kap Greco und zurück. Er hat Anschluss an die anderen Wege des Nationalen Waldparks.",
       see: ["Blick auf die Konnos-Bucht", "Die Kirche Agioi Anargyroi und ihre Meereshöhle", "Der Felsbogen Kamara tou Koraka", "Wilde Orchideen im Winter und Frühjahr"],
       tip: "Start an der Konnos-Bucht, an der Kirche Agioi Anargyroi oder am Parkplatz des Besucherzentrums. Leicht, etwa 2 Stunden; kein Trinkwasser und wenig Schatten.",
+      photos: "Fotos vom Küstenpfad von der Konnos-Bucht zur Kapelle.",
+      posts: { "DfuHWiNDDxV": "Der Küstenpfad von der Konnos-Bucht zur Kapelle Agioi Anargyroi." },
     },
     "konnoi-cyclops-cave": {
       name: "Pfad Konnoi – Cyclops Cave",
@@ -364,6 +414,8 @@ export const hikesDe = {
       desc: "Ein 1,7 km langer Rundweg vom Parkplatz an der Konnos-Bucht entlang der zerklüfteten Küste zur Zyklopenhöhle, zurück auf einem parallelen Pfad.",
       see: ["Die Zyklopenhöhle", "Blick auf die Konnos-Bucht und die Kirche Agioi Anargyroi", "Ein Stück am Strand entlang"],
       tip: "Leicht, etwa 45 Minuten. Kein Trinkwasser.",
+      photos: "Ein Reel vom kurzen Pfad über die Felsen und ein Foto der Zyklopenhöhle.",
+      posts: { "DcMGFzvAlua": "Der kurze Pfad von der Konnos-Bucht über die Felsen zur Höhle.", "CQtkepBtzDF": "Die Felsformation der Zyklopenhöhle." },
     },
     "aphrodite-cape-greco": {
       name: "Aphrodite-Pfad (Kap Greco)",
@@ -371,6 +423,8 @@ export const hikesDe = {
       desc: "Ein 2 km langer Weg vom Besucherzentrum des Nationalen Waldparks Kap Greco um einen niedrigen Hügel Richtung Spitze des Kaps. Die Forstbehörde führt ihn als Streckenweg, Cyprus Tourism beschreibt ihn als Rundweg.",
       see: ["Natürliche Höhlen mit alten Trockenmauern, früher als Tierpferche genutzt", "Blick zur Spitze von Kap Greco", "Wilde Orchideen im Winter und Frühjahr", "Der Felsbogen Kamara tou Koraka"],
       tip: "Start am Parkplatz des Besucherzentrums. Leicht, etwa 1 Stunde; kein Trinkwasser.",
+      photos: "Fotos vom Pfad im Park von Kap Greco.",
+      posts: { "DQZ1hLxCLLf": "Fotos vom Pfad im Park." },
     },
     "kavos-cape-greco": {
       name: "Kavos-Pfad (Kap Greco)",

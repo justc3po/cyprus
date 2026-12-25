@@ -7,7 +7,7 @@ export const foodHu = {
   index: {
     h1: "Éttermek Cipruson",
     seoTitle: "Éttermek Cipruson: tavernák, meze és hal városonként",
-    desc: "Ciprusi éttermek városonként: Ayia Napa, Páfosz, Limassol, Latchi, Nicosia és a Tróodosz falvai. Mit rendelnek, nyitva vannak-e télen, és Instagram-fotók.",
+    desc: "Ciprusi éttermek városonként: Ayia Napa, Páfosz, Limassol, Larnaca, Latchi, Nicosia és a Tróodosz falvai. Mit rendelnek, téli nyitvatartás, Instagram-fotók.",
     lead: "Minden étteremnek saját oldala van, városonként: mióta működik, mit rendelnek ott, nyitva van-e télen, és fotók az Instagramjáról és a vendégeitől.",
     listH: "Éttermek",
     townsH: "Városok",

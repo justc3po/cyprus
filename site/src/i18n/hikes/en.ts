@@ -84,6 +84,8 @@ export const hikesEn = {
       desc: "One of the best-known walks in Cyprus: a 3 km path down the valley of the Kryos Potamos, the Cold River, which flows all year, between the old Troodos – Platres road and Psilo Dentro above Pano Platres. On the way it passes the Kalidonia waterfall. From the upper start to the waterfall it is part of the E4 European path.",
       see: ["The Kryos Potamos stream", "The Kalidonia (Caledonia) waterfall", "Dense forest in a narrow valley", "Stepping-stone crossings of the stream"],
       tip: `${WINTER} When open: start at the top, 2–3 km from Troodos Square on the old road below the Presidential summer residence, or at the bottom at Psilo Dentro near Pano Platres. There is no drinking water, and the stones in the stream are slippery; best March to November.`,
+      photos: "Two reels of the walk up the stream to the waterfall, one after a wet winter.",
+      posts: { "DbfWGotIN2A": "Walking up the shaded stream path to the waterfall.", "DYZr9p6MsTh": "The forest path ending at a full waterfall after a wet winter." },
     },
     atalanti: {
       name: "Atalanti trail",
@@ -91,6 +93,8 @@ export const hikesEn = {
       desc: "A 14 km loop around Chionistra, the summit of Mount Olympos, at about 1,700–1,800 m, starting and ending at Troodos Square. It runs through black pine and Troodos juniper with views over much of the island, and it is one of the Troodos Geopark geotrails.",
       see: ["A juniper about 800 years old, one of the largest on the island", "The entrance of a chrome mine gallery, closed since 1982", "Black pine forest", "Views in almost every direction"],
       tip: `${WINTER} When open, the best months are March to November. There is a drinking-water tap 3 km from the start. After about 9 km the path meets the Troodos – Prodromos road: cross it and walk about 200 m along the forest road towards Agios Nikolaos tis Stegis, where a wooden sign shows the way back to the square.`,
+      photos: "Two reels from the pine forest on the trail, on a rainy day and in snow.",
+      posts: { "DdMYA4sug7o": "The path through the pines on a rainy day.", "DWl8xG5Ccwn": "The same stretch of the trail in snow and in the green season." },
     },
     artemis: {
       name: "Artemis trail",
@@ -98,6 +102,8 @@ export const hikesEn = {
       desc: "The highest trail in Cyprus: a 7 km loop around Chionistra, the top of Mount Olympos, at about 1,850 m. It stays almost level and runs through black pine forest above the Atalanti trail, and the two can be joined where they come close. It is a Troodos Geopark geotrail.",
       see: ["Two black pines about 500 years old", "Remains of makeshift fortifications built by Venetian officers in 1571", "Rare mountain plants and rocks", "Views in every direction"],
       tip: `${WINTER} The start is on the Chionistra road, 300 m from the Troodos – Prodromos road. No drinking water on the way; best March to November.`,
+      photos: "A reel of the loop around the summit, with pines and wide views.",
+      posts: { "C5TOQjBMzoZ": "The loop around the Olympos summit, with pines and wide views." },
     },
     persephone: {
       name: "Persephone trail",
@@ -105,6 +111,8 @@ export const hikesEn = {
       desc: "A 3 km path that starts 150 m south of Troodos Square, towards the police station, and ends at a viewpoint called Makria Kontarka. The first 2 km run through dense black pine forest. It is part of the E4 European path.",
       see: ["Black pine forest", "Wide views to the south and south-west from the end", "Links to the Pouziaris and Kalidonia trails"],
       tip: `${WINTER} It is one way, so count about 2 hours there and back. Gentle gradients, no drinking water; best March to November.`,
+      photos: "A group walk with dogs and a set of photos from the trail.",
+      posts: { "DZVGBYXurUM": "A group walk with dogs and the mountain views on the way.", "DfFg4_vEaiB": "Photos taken along the trail." },
     },
     "millomeris-waterfall": {
       name: "Millomeris Waterfall trail",
@@ -112,6 +120,8 @@ export const hikesEn = {
       desc: "A 1.2 km community path from Pano Platres down to the Millomeris waterfall. The first half follows the Kryos Potamos through thick vegetation; the second crosses open hillside with low scrub and views to the south.",
       see: ["The Millomeris waterfall", "Lush stream-side vegetation", "Open mountain scrub with views south"],
       tip: "Start between the Faneromeni church and the centre of Pano Platres, closer to the church. A dirt road from the Platres – Limassol road also leads to just before the waterfall. Steep, with stream crossings and slippery stones, and no drinking water. It is not on the winter closure list of 17 December 2026.",
+      photos: "Two reels of the waterfall and the green gorge around it.",
+      posts: { "Dd6tQgjKz0_": "The tall waterfall below Pano Platres.", "DZFmbDtI2ok": "The waterfall and the green gorge around it." },
     },
     "psilo-dentro-pouziaris": {
       name: "Psilo Dentro – Pouziaris trail",
@@ -126,6 +136,8 @@ export const hikesEn = {
       desc: "Four linked trails make a 13 km loop along the Madari ridge, mostly at 1,400–1,600 m, with views over Troodos, the Pentadaktylos range, Morphou Bay and the south coast. It passes through golden oak, Cyprus cedar and Calabrian pine in the Mavra Dasi, the Black Forests, one of the least disturbed forests on the island. Two of its trails are part of the E4.",
       see: ["All-round views from the ridge", "Adelfoi peak (1,613 m) and the Madari fire lookout", "Golden oak, a tree found only in Cyprus, and Cyprus cedar", "A giant kermes oak on a short side path"],
       tip: "The Doxa soi o Theos – Madari lookout stretch has been closed since 17 December 2026 for the winter, so the full loop is not possible until it reopens. Starts: Doxa soi o Theos on the Kyperounta – Spilia road, with a drinking-water tap; Moutti tis Choras above Spilia; Selladi tou Karamanli; or the lookout. Hard, about 5.5 hours for the whole loop.",
+      photos: "A reel of a day on the rocky ridge.",
+      posts: { "C1v9buTIsLI": "A day on the rocky ridge of the loop." },
     },
     "teisia-tis-madaris": {
       name: "Teisia tis Madaris trail",
@@ -133,6 +145,8 @@ export const hikesEn = {
       desc: "A 3 km loop from just below the Madari fire lookout on Adelfoi peak (1,613 m). It runs past tall cliffs and unusual rock and is a Troodos Geopark geotrail.",
       see: ["High cliffs along the path", "Rocks of geological interest", "Views over the Mesaoria plain and Morphou Bay", "The Madari fire lookout tower"],
       tip: `${WINTER} By car, take the Chandria – Polystypos road towards Adelfoi peak, 3 km; the last 800 m to the start are on a dirt road. The Forestry Department rates it moderate, Cyprus Tourism hard.`,
+      photos: "A reel of the loop's narrow rocky start, its benches and viewpoints.",
+      posts: { "Dg9sbBPoaQq": "The narrow rocky start, the benches and the viewpoints." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – Madari lookout",
@@ -140,6 +154,8 @@ export const hikesEn = {
       desc: "A 3.8 km path that climbs about 270 m from Doxa soi o Theos, between Kyperounta and Spilia, to the fire lookout on Madari. It is one of the four trails of the Madari ridge loop and part of the E4.",
       see: ["The Madari ridge and its views", "Golden oak and pine forest", "The fire lookout near Adelfoi peak"],
       tip: `${WINTER} Doxa soi o Theos is 2 km from Kyperounta and 5 km from Spilia, and has a drinking-water tap. It is one way: walk back the same path or arrange a pick-up near the lookout.`,
+      photos: "Two reels from the fire lookout at the top, one at sunset above the clouds.",
+      posts: { "DP6m_l-ClOE": "Sunset above the clouds at the fire lookout.", "DDVF7AxsO_2": "The view from the fire lookout at the top." },
     },
     livadi: {
       name: "Livadi trail",
@@ -189,6 +205,8 @@ export const hikesEn = {
       desc: "A 4.3 km descent from near Trooditissa Monastery to the village of Foini, about 400 m lower, mostly along a forest road. About 3 km from the monastery it passes the Chantara waterfall.",
       see: ["The Chantara waterfall", "Rich mountain vegetation", "Views over Foini"],
       tip: "Start on the Platres – Prodromos road near Trooditissa Monastery, or walk it uphill from Foini. The forest road is open to cars, so watch for traffic. No drinking water; best March to November. It is not on the winter closure list of 17 December 2026.",
+      photos: "A hike from Prodromos to Foini and a photo of Chantara waterfall, which the trail passes.",
+      posts: { "DZQPsyZsT1g": "A hike from Prodromos past Trooditissa to Foini, with a dip at Chantara waterfall.", "Db20VvLiFus": "Chantara waterfall near Foini." },
     },
     chrysovrysi: {
       name: "Chrysovrysi trail",
@@ -203,6 +221,8 @@ export const hikesEn = {
       desc: "A 2.5 km path that crosses a hillside west of Kato Amiantos and follows the river through thick vegetation to Amiantos park. It passes a restored hideout of EOKA fighters.",
       see: ["The Loumata ton Aeton stream", "A restored EOKA hideout", "Lush stream-side vegetation"],
       tip: `${WINTER} Start on the road between Kato Amiantos and the SEK holiday camp; village roads let you make it a loop. It crosses the river, which runs high in winter; best April to November.`,
+      photos: "Two reels of the green stream valley, its water and rocks.",
+      posts: { "DWRjLKRCGwj": "The green stream valley at Amiantos.", "DerAOedoSmb": "Water, rocks and forest along the trail." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Panagia tou Araka – Stavros tou Agiasmati trail",
@@ -210,6 +230,8 @@ export const hikesEn = {
       desc: "A 7 km path between two of the painted churches of the Troodos UNESCO site: Panagia tou Araka at Lagoudera, from 1192, and Stavros tou Agiasmati, from 1494. It crosses pine forest, vineyards and almond groves along old dry-stone walls.",
       see: ["Panagia tou Araka and its 12th-century frescoes", "An oak about 700 years old at the church entrance", "Stavros tou Agiasmati, 8 km from Platanistasa", "Views of Kionia, the Morphou plain, Pentadaktylos, Olympos and Madari"],
       tip: "One way, about 3 hours; start at either church. Stavros tou Agiasmati is open 10:00–17:00 daily according to the Forestry Department. The path links with the Lagoudera – Agros – Madari trails.",
+      photos: "A reel of the quiet path between the two painted churches.",
+      posts: { "DVwkwnbCW-l": "The quiet path between the two painted churches." },
     },
     "agia-eirini-limeria": {
       name: "Agia Eirini – Limeria trail",
@@ -224,6 +246,8 @@ export const hikesEn = {
       desc: "A 3.8 km loop around Xyliatos dam, about 2 km south of the village, following the highest water line of the reservoir.",
       see: ["The reservoir from all sides", "The dam's picnic site, reached by steps"],
       tip: "Start above the dam's overflow or at the picnic site. It is not on the winter closure list of 17 December 2026.",
+      photos: "Two reels of the reservoir: overflowing after the spring rains, and low and full again.",
+      posts: { "DWv7BsaDYWr": "The dam overflowing into a big waterfall after the spring rains.", "DfUqkO8gw1Y": "The reservoir low and then full again, with the lakeside path and forest." },
     },
 
     // ───── Akamas & Polis ─────
@@ -233,6 +257,8 @@ export const hikesEn = {
       desc: "A 7.5 km loop from the Baths of Aphrodite, west of Latchi, up into the Akamas forest and back. It climbs about 300 m, passes Moutti tis Sotiras and the ruins of Pyrgos tis Rigainas, the Queen's Tower, and looks out across Chrysochou Bay.",
       see: ["The Baths of Aphrodite and the Akamas botanical garden at the start", "Pyrgos tis Rigainas, ruins that may belong to a medieval monastery", "A centuries-old oak near the ruins", "Views of Cape Arnaoutis, Polis and the Paphos forest"],
       tip: "From 9 November to 31 December 2026 the section from Moutti tis Sotiras through Kakoskali to the Baths is closed for forest-road works; check for a new notice before you go in January. The taps on the way are not drinking water, so carry your own. Rocky in places; walkable all year.",
+      photos: "Two reels of the loop and its views over the Akamas coast.",
+      posts: { "DZb4FIDIzf3": "The loop from the Baths of Aphrodite with views over the coast.", "DZmx9bANFA2": "Coastal views and the bench viewpoint on the way." },
     },
     adonis: {
       name: "Adonis trail",
@@ -240,6 +266,8 @@ export const hikesEn = {
       desc: "A 7.5 km loop that starts 400 m before the Baths of Aphrodite on the road from Latchi and climbs about 280 m into the Akamas forest. It shares the stretch to Pyrgos tis Rigainas with the Aphrodite trail and is part of the E4.",
       see: ["Pyrgos tis Rigainas, the Queen's Tower ruins", "A centuries-old oak by the ruins", "The Kefalovrysia spring", "Views of Polis, the Paphos forest and Akamas"],
       tip: "The last 400 m follow the road back to the start. The tap at Kefalovrysia is not drinking water. Rocky and slippery in places. The neighbouring Aphrodite trail is partly closed until 31 December 2026.",
+      photos: "A reel of the loop with a detour to the Moutti tis Sotiras viewpoint.",
+      posts: { "DWBuZL3jdA0": "The loop with a detour to the Moutti tis Sotiras viewpoint." },
     },
     "avakas-gorge": {
       name: "Avakas Gorge trail",
@@ -247,6 +275,8 @@ export const hikesEn = {
       desc: "A gorge cut by the Avgas stream in the limestone of south-west Akamas, near Toxeftra Bay. The marked walk goes about 1.1 km into the gorge, where the walls close in overhead.",
       see: ["Sheer limestone walls", "The stream bed you walk in", "The Akamas centaury, a rare plant that grows only here", "Toxeftra Bay near the start"],
       tip: "Closed since 6 December 2025 after rockfalls and high water, and still closed. Anyone who goes in does so at their own risk: 31 hikers had to be rescued there in March 2026. When it reopens, check the weather first, as the water rises fast in a storm.",
+      photos: "Two reels from inside the gorge, filmed before the closure.",
+      posts: { "DNGEdEZo6PB": "Walking between the tall limestone walls of the gorge.", "DcX0KRIob1t": "The walk from the car park into the gorge." },
     },
     smigies: {
       name: "Smigies trail",
@@ -254,6 +284,8 @@ export const hikesEn = {
       desc: "Two loops from the Smigies picnic site, 2.5 km west of Neo Chorio: a short one of 2.5 km and a long one of 7.5 km. Both pass the Piana fire lookout and look over Lara Bay to the west and Chrysochou Bay to the east. The trail is part of the E4.",
       see: ["Views of Lara Bay, Latchi, Polis and the Paphos forest", "Old mines and abandoned kilns on the long loop", "Dense Akamas forest", "The Piana fire lookout"],
       tip: "Drinking water at the picnic site; the tap at Kefalovrysia on the long loop is not drinkable. Sources give the long loop as 6 or 7.5 km and 2 to 3 hours. Rocky and slippery in places; walkable all year.",
+      photos: "A reel of the short loop walked with a dog.",
+      posts: { "DaTBuGTMKEP": "The short loop walked with a dog." },
     },
     pissouromoutti: {
       name: "Pissouromoutti trail",
@@ -270,6 +302,8 @@ export const hikesEn = {
       desc: "A 17 km, six-hour path through the Paphos forest from Kaminaria to Vretsia that links three medieval stone bridges: Elia, Kelefos and Roudias. The views are wide for most of the way.",
       see: ["The Elia, Kelefos and Roudias bridges", "Arminou dam", "The Pera Vasa picnic site, with part of the trunk of a giant pine on show", "Saouris, a farm of Kykkos Monastery, and its cave", "A vulture viewing point"],
       tip: "Long and hard, and the sources mention no drinking water, so carry plenty. You can walk it in stages: Kaminaria – Elia bridge 3.2 km (1 h), Elia – Kelefos 3.9 km (2 h), Kelefos – Roudias 6.9 km (2 h), Roudias – Vretsia 3 km (1 h). It is one way, so arrange transport.",
+      photos: "A reel of the Elia bridge and infrared photos of two of the bridges.",
+      posts: { "DXEQRACCPma": "The single-arch Elia bridge over the river.", "DafwFO8DIFZ": "Infrared photos of the Kelefos and Elia bridges in the forest." },
     },
     "vouni-panagias": {
       name: "Vouni Panagias trail",
@@ -284,6 +318,8 @@ export const hikesEn = {
       desc: "A 7.1 km path through the national forest park above Petra tou Romiou, mostly on forest roads, with the rock in sight almost all the way. It ends at a car park on the park's western edge.",
       see: ["Petra tou Romiou, Aphrodite's birthplace in legend", "Coastal scrub and new Forestry plantings", "The park's picnic site, with drinking water and toilets"],
       tip: "Start at the tourist pavilion by the rock on the coastal road. The forest roads let you make shorter or longer loops, and the park can also be reached from the Aphrodite Hills resort next to it.",
+      photos: "A reel of Aphrodite's Rock and the coast below the trail.",
+      posts: { "DWlFCCoAZ3M": "Aphrodite's Rock and the coast." },
     },
     ezousa: {
       name: "Ezousa walking trail",
@@ -307,6 +343,8 @@ export const hikesEn = {
       desc: "An 11 km path in the Limassol forest that starts in the hills off the Parekklisia – Kellaki road and drops about 550 m to Germasogeia dam. It runs briefly along the Kyparissia river and through rare natural stands of cypress with spreading branches.",
       see: ["Natural cypress forest", "A short stretch along the Kyparissia river", "Views of Germasogeia dam and Limassol"],
       tip: "The start is reached by dirt and forest roads off the Parekklisia – Kellaki road. Very steep downhill at the start. It is one way to the dam, so arrange transport back; a 3.7 km loop from the same start takes about 1.5 hours.",
+      photos: "A photo from the top over the reservoir, the port and the salt lake.",
+      posts: { "DItqbLhozXT": "The view from the peak over the reservoir, Limassol port and the salt lake." },
     },
     "apollon-hylates-kourion": {
       name: "Apollon Hylates trail, Kourion",
@@ -314,6 +352,8 @@ export const hikesEn = {
       desc: "A 2 km path that starts opposite the Sanctuary of Apollo Hylates, west of Kourion, crosses scrub of lentisk, juniper and scattered pines and passes the ancient stadium of Kourion. It ends on a hill next to the basilica outside the city walls.",
       see: ["The ancient stadium of Kourion", "Views of the ancient city on the opposite slope", "Episkopi beach below", "Lentisk, juniper and scattered pines"],
       tip: "The path is free; the Sanctuary and Kourion have their own tickets and opening hours. About 40 minutes one way.",
+      photos: "Photos of the Sanctuary of Apollo Hylates, where the trail runs.",
+      posts: { "DPqmsYCjCsu": "The ruins of the Sanctuary of Apollo Hylates." },
     },
 
     // ───── Nicosia ─────
@@ -330,6 +370,8 @@ export const hikesEn = {
       desc: "A 3 km community path that starts 500 m from Machairas Monastery and goes down to the village of Lazanias, crossing the Pedieos river. It is part of the E4 and continues as the 2 km Lazanias – Fikardou trail.",
       see: ["The Pedieos river and its plants", "Machairas Monastery near the start", "The village of Fikardou, 2 km further on the E4"],
       tip: "Rated hard by the Forestry Department. One way, about 1 hour; add the Lazanias – Fikardou trail for a longer walk.",
+      photos: "A reel of a club hike from Machairas down to Lazanias.",
+      posts: { "DT8fkixDZle": "A club hike from Machairas down to Lazanias, crossing the river." },
     },
 
     // ───── Larnaca ─────
@@ -339,6 +381,8 @@ export const hikesEn = {
       desc: "A 3 km path that starts at the church of Agia Varvara at the foot of Stavrovouni and leads up the hill towards the monastery on the summit. It is part of a network of linked trails of about 20 km around the hill.",
       see: ["Views over the Mesaoria plain, Larnaca and Nicosia", "Rich wild plants and birds", "The link to the Stavrovouni – Anglisides trail, with views of Larnaca airport and the salt lake"],
       tip: "Stavrovouni Monastery admits men only. One way, about 1 hour; come back the same way or on another trail of the network.",
+      photos: "A reel of the pine slopes below Stavrovouni monastery at golden hour.",
+      posts: { "DYl3VINFOhR": "Pine slopes and a golden-hour view below the monastery." },
     },
     oroklini: {
       name: "Oroklini trail",
@@ -353,6 +397,8 @@ export const hikesEn = {
       desc: "A 2 km community path between the archaeological site of Choirokoitia, one of the most important Neolithic settlements and a UNESCO World Heritage Site, and the village of the same name.",
       see: ["The Neolithic settlement of Choirokoitia", "The village of Choirokoitia", "The churches of Agios Fanourios and Agios Nektarios near the start"],
       tip: "Start on the road to Choirokoitia just after the archaeological site's car park, or walk it the other way from the village. The site itself has a ticket.",
+      photos: "A photo from the trail by the Neolithic settlement.",
+      posts: { "DdJht3ViKoc": "The trail by the Neolithic settlement." },
     },
     "lefkara-metamorfosis": {
       name: "Lefkara – Metamorfosis tou Sotiros trail",
@@ -369,6 +415,8 @@ export const hikesEn = {
       desc: "A 4 km path along the rocky coast of the Cape Greco national forest park, between the church of Agioi Anargyroi and the Ayia Napa sea caves. It passes the natural arch of Kamara tou Koraka and runs below Kavos hill.",
       see: ["Kamara tou Koraka, the Raven's Arch", "The sea caves, with fossils of sea creatures", "Agioi Anargyroi church, built over a sea cave", "Wild orchids in winter and spring"],
       tip: "Start at either end; it is one way. Easy and mostly flat, rocky in places, with little shade and no drinking water. Walkable all year.",
+      photos: "Reels of the white cliffs and sea caves and of the Agioi Anargyroi chapel.",
+      posts: { "DKo-V-WImgV": "The white cliffs and the sea caves.", "DeRvG5DKs_8": "The white and blue Agioi Anargyroi chapel on the cliffs." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Konnoi – Agioi Anargyroi trail",
@@ -376,6 +424,8 @@ export const hikesEn = {
       desc: "A 4.8 km loop from Konnos Bay along the coast to the church of Agioi Anargyroi and the Cape Greco visitor centre, and back. It links with the other trails of the national forest park.",
       see: ["Views of Konnos Bay", "Agioi Anargyroi church and its sea cave", "The Kamara tou Koraka arch", "Wild orchids in winter and spring"],
       tip: "Start at Konnos Bay, at Agioi Anargyroi church or at the visitor centre car park. Easy, about 2 hours; no drinking water and little shade.",
+      photos: "Photos of the coastal path from Konnos Bay to the chapel.",
+      posts: { "DfuHWiNDDxV": "The coastal path from Konnos Bay to the Agioi Anargyroi chapel." },
     },
     "konnoi-cyclops-cave": {
       name: "Konnoi – Cyclops Cave trail",
@@ -383,6 +433,8 @@ export const hikesEn = {
       desc: "A 1.7 km loop from the Konnos Bay car park along the rugged coast to the Cyclops Cave, coming back by a parallel path.",
       see: ["Cyclops Cave", "Views of Konnos Bay and Agioi Anargyroi church", "A stretch along the beach"],
       tip: "Easy, about 45 minutes. No drinking water.",
+      photos: "A reel of the short path over the rocks and a photo of Cyclops Cave.",
+      posts: { "DcMGFzvAlua": "The short path from Konnos Bay over the rocks to the cave.", "CQtkepBtzDF": "The Cyclops Cave rock formation." },
     },
     "aphrodite-cape-greco": {
       name: "Aphrodite trail (Cape Greco)",
@@ -390,6 +442,8 @@ export const hikesEn = {
       desc: "A 2 km walk from the visitor centre of the Cape Greco national forest park around a low hill towards the tip of the cape. The Forestry Department lists it as one way; Cyprus Tourism describes it as a loop.",
       see: ["Natural caves with old dry-stone walls, once used as animal pens", "Views to the tip of Cape Greco", "Wild orchids in winter and spring", "The Kamara tou Koraka arch"],
       tip: "Start at the visitor centre car park. Easy, about 1 hour; no drinking water.",
+      photos: "Photos from the trail in Cape Greco park.",
+      posts: { "DQZ1hLxCLLf": "Photos from the trail in the park." },
     },
     "kavos-cape-greco": {
       name: "Kavos trail (Cape Greco)",

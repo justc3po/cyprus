@@ -25,6 +25,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "food-larnaca": "Restaurants: Larnaca joins with a bakery on Finikoudes, two old-town places and fish at Pervolia, plus 10 more restaurants in Limassol, Nicosia, Paphos and Polis; now 97 in seven areas.",
+      "hikes-photos": "Hiking trails: Instagram photos and reels on 27 trail cards, loaded only when you click.",
       "hikes": "Hiking trails: 45 nature trails from the lists of the Department of Forests and Cyprus Tourism, from Troodos to Akamas and Cape Greco, with length, walking time, difficulty, the start on Google Maps and which trails are closed.",
       "places-more": "Places to visit: 82 more places, now 105. Besides beaches, villages and ruins the list now has tavernas, wineries, hotels, waterparks and beach clubs from the most-watched reels, the picks of @uniquecyprus_, new filters for them and links to our restaurant and day-pass pages.",
       "places-covers": "Places to visit: photos on the cards, free photos from Wikimedia Commons with their authors credited.",
@@ -52,6 +54,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "food-larnaca": "Рестораны: добавилась Ларнака — пекарня на Финикудесе, два места в старом городе и рыба в Перволии, и ещё 10 ресторанов в Лимасоле, Никосии, Пафосе и Полисе; теперь их 97 в семи районах.",
+      "hikes-photos": "Тропы: фото и рилсы из Instagram на 27 карточках троп, загружаются только по клику.",
       "hikes": "Хайкинг: 45 экологических троп из списков Департамента лесов и Минтуризма Кипра, от Троодоса до Акамаса и мыса Греко, с длиной, временем в пути, сложностью, стартом на Google Maps и отметкой, какие тропы закрыты.",
       "places-more": "Что посмотреть: ещё 82 места, теперь их 105. Кроме пляжей, деревень и руин в списке теперь таверны, винодельни, отели, аквапарки и бич-клубы из самых популярных роликов, места из подборки @uniquecyprus_, новые фильтры для них и ссылки на наши страницы ресторанов и day pass.",
       "places-covers": "Что посмотреть: фото на карточках, свободные снимки с Wikimedia Commons с указанием авторов.",
@@ -79,6 +83,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "food-larnaca": "Εστιατόρια: προστέθηκε η Λάρνακα, με φούρνο στις Φοινικούδες, δύο μέρη στην παλιά πόλη και ψάρι στην Περβόλια, και άλλα 10 εστιατόρια σε Λεμεσό, Λευκωσία, Πάφο και Πόλη Χρυσοχούς· τώρα 97 σε επτά περιοχές.",
+      "hikes-photos": "Μονοπάτια: φωτογραφίες και reels από το Instagram σε 27 κάρτες μονοπατιών, που φορτώνουν μόνο με ένα κλικ.",
       "hikes": "Πεζοπορία: 45 μονοπάτια της φύσης από τους καταλόγους του Τμήματος Δασών και του Υφυπουργείου Τουρισμού, από το Τρόοδος ως τον Ακάμα και τον Κάβο Γκρέκο, με μήκος, χρόνο, δυσκολία, αφετηρία στο Google Maps και ποια είναι κλειστά.",
       "places-more": "Τι να δείτε: 82 ακόμη μέρη, συνολικά 105. Εκτός από παραλίες, χωριά και αρχαία, η λίστα έχει πλέον ταβέρνες, οινοποιεία, ξενοδοχεία, υδάτινα πάρκα και beach clubs από τα πιο δημοφιλή βίντεο, τις επιλογές του @uniquecyprus_, νέα φίλτρα και συνδέσμους προς τις σελίδες μας για εστιατόρια και ημερήσια πάσα.",
       "places-covers": "Τι να δείτε: φωτογραφίες στις κάρτες, ελεύθερες φωτογραφίες από το Wikimedia Commons με αναφορά στους δημιουργούς.",
@@ -106,6 +112,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "food-larnaca": "מסעדות: נוספה לרנקה, עם מאפייה בפיניקודס, שני מקומות בעיר העתיקה ודגים בפרבוליה, ועוד 10 מסעדות בלימסול, ניקוסיה, פאפוס ופוליס; עכשיו 97 בשבעה אזורים.",
+      "hikes-photos": "מסלולי הליכה: תמונות ורילסים מאינסטגרם ב־27 כרטיסי מסלולים, שנטענים רק בלחיצה.",
       "hikes": "טיולים רגליים: 45 שבילי טבע מהרשימות של מחלקת היערות ומשרד התיירות של קפריסין, מטרודוס ועד אקמאס וכף גרקו, עם אורך, זמן הליכה, דרגת קושי, נקודת התחלה ב-Google Maps ואילו שבילים סגורים.",
       "places-more": "מקומות לבקר: עוד 82 מקומות, וכעת 105. מלבד חופים, כפרים ועתיקות, ברשימה יש עכשיו גם טברנות, יקבים, מלונות, פארקי מים ומועדוני חוף מהסרטונים הנצפים ביותר, את הבחירות של ‎@uniquecyprus_‎, מסננים חדשים וקישורים לעמודי המסעדות וה־day pass שלנו.",
       "places-covers": "מקומות לבקר: תמונות על הכרטיסים, תמונות חופשיות מוויקישיתוף עם קרדיט לצלמים.",
@@ -133,6 +141,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "food-larnaca": "Restauracje: doszła Larnaka z piekarnią na Finikoudes, dwoma lokalami na starym mieście i rybą w Pervolii oraz 10 kolejnych restauracji w Limassolu, Nikozji, Pafos i Polis; teraz 97 w siedmiu rejonach.",
+      "hikes-photos": "Szlaki: zdjęcia i rolki z Instagrama na 27 kartach szlaków, ładowane dopiero po kliknięciu.",
       "hikes": "Wędrówki: 45 szlaków z list Departamentu Leśnictwa i Ministerstwa Turystyki Cypru, od Troodos po Akamas i przylądek Greco, z długością, czasem przejścia, trudnością, startem w Mapach Google i informacją, które są zamknięte.",
       "places-more": "Co zobaczyć: 82 nowe miejsca, razem 105. Oprócz plaż, wiosek i ruin lista ma teraz tawerny, winnice, hotele, parki wodne i beach cluby z najpopularniejszych rolek, propozycje @uniquecyprus_, nowe filtry i linki do naszych stron restauracji i day passów.",
       "places-covers": "Co zobaczyć: zdjęcia na kartach, wolne zdjęcia z Wikimedia Commons z podanymi autorami.",
@@ -160,6 +170,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "food-larnaca": "Restaurants: Neu ist Larnaka mit einer Bäckerei an der Finikoudes, zwei Lokalen in der Altstadt und Fisch in Pervolia, dazu 10 weitere Restaurants in Limassol, Nikosia, Paphos und Polis; jetzt 97 in sieben Gegenden.",
+      "hikes-photos": "Wanderwege: Instagram-Fotos und Reels auf 27 Wegkarten, die erst nach einem Klick laden.",
       "hikes": "Wandern: 45 Naturpfade aus den Listen des Forstamts und des Tourismusministeriums Zyperns, vom Troodos bis Akamas und Kap Greco, mit Länge, Gehzeit, Schwierigkeit, dem Start auf Google Maps und welche Wege gesperrt sind.",
       "places-more": "Sehenswürdigkeiten: 82 weitere Orte, jetzt 105. Neben Stränden, Dörfern und Ruinen gibt es nun Tavernen, Weingüter, Hotels, Wasserparks und Beach Clubs aus den meistgesehenen Reels, die Auswahl von @uniquecyprus_, neue Filter dafür und Links zu unseren Restaurant- und Day-Pass-Seiten.",
       "places-covers": "Sehenswürdigkeiten: Fotos auf den Karten, freie Bilder von Wikimedia Commons mit Nennung der Urheber.",
@@ -187,6 +199,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "food-larnaca": "Restauranger: Larnaca är nytt, med ett bageri vid Finikoudes, två ställen i gamla stan och fisk i Pervolia, plus 10 nya restauranger i Limassol, Nicosia, Pafos och Polis; nu 97 i sju områden.",
+      "hikes-photos": "Vandringsleder: bilder och reels från Instagram på 27 ledkort, som laddas först när du klickar.",
       "hikes": "Vandring: 45 naturstigar från Cyperns skogsdepartement och turistministerium, från Troodos till Akamas och Kap Greco, med längd, gångtid, svårighetsgrad, starten på Google Maps och vilka leder som är stängda.",
       "places-more": "Sevärdheter: 82 nya platser, nu 105. Utöver stränder, byar och ruiner finns nu tavernor, vingårdar, hotell, vattenparker och beach clubs från de mest sedda reelsen, @uniquecyprus_ val, nya filter för dem och länkar till våra sidor om restauranger och dagspass.",
       "places-covers": "Sevärdheter: bilder på korten, fria bilder från Wikimedia Commons med fotograferna angivna.",
@@ -214,6 +228,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "food-larnaca": "Restaurante: s-a adăugat Larnaca, cu o brutărie pe Finikoudes, două localuri în orașul vechi și pește la Pervolia, plus încă 10 restaurante în Limassol, Nicosia, Paphos și Polis; acum 97 în șapte zone.",
+      "hikes-photos": "Trasee: fotografii și reels de pe Instagram pe 27 de carduri de trasee, încărcate doar la un clic.",
       "hikes": "Drumeții: 45 de trasee din listele Departamentului Pădurilor și ale Ministerului Turismului din Cipru, de la Troodos la Akamas și Capul Greco, cu lungime, durată, dificultate, punctul de plecare pe Google Maps și care trasee sunt închise.",
       "places-more": "Locuri de vizitat: încă 82 de locuri, acum 105. Pe lângă plaje, sate și ruine, lista are acum taverne, crame, hoteluri, parcuri acvatice și beach cluburi din cele mai văzute reels, alegerile @uniquecyprus_, filtre noi și linkuri către paginile noastre de restaurante și day pass.",
       "places-covers": "Locuri de vizitat: fotografii pe carduri, imagini libere de pe Wikimedia Commons, cu autorii menționați.",
@@ -241,6 +257,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "food-larnaca": "Restaurants : Larnaca fait son entrée avec une boulangerie sur Finikoudes, deux adresses dans la vieille ville et du poisson à Pervolia, plus 10 nouveaux restaurants à Limassol, Nicosie, Paphos et Polis ; 97 en tout dans sept secteurs.",
+      "hikes-photos": "Sentiers : photos et reels Instagram sur 27 fiches de sentiers, chargés seulement après un clic.",
       "hikes": "Randonnées\u202f: 45 sentiers nature tirés des listes du Département des forêts et du ministère du Tourisme de Chypre, du Troodos à Akamas et au cap Greco, avec longueur, durée, difficulté, départ sur Google Maps et sentiers fermés signalés.",
       "places-more": "Lieux à visiter\u202f: 82 lieux de plus, 105 en tout. En plus des plages, villages et ruines, la liste compte désormais des tavernes, domaines viticoles, hôtels, parcs aquatiques et beach clubs tirés des reels les plus vus, la sélection de @uniquecyprus_, de nouveaux filtres et des liens vers nos pages restaurants et day pass.",
       "places-covers": "Lieux à visiter\u202f: des photos sur les fiches, des images libres de Wikimedia Commons avec le nom de leurs auteurs.",
@@ -268,6 +286,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "food-larnaca": "Éttermek: bekerült Larnaca egy pékséggel a Finikoudes sétányon, két hellyel az óvárosban és halétteremmel Pervoliában, valamint további 10 étterem Limassolban, Nicosiában, Páfoszban és Polisban; most 97, hét területen.",
+      "hikes-photos": "Túraútvonalak: Instagram-fotók és reelek 27 útvonalkártyán, amelyek csak kattintásra töltődnek be.",
       "hikes": "Túrázás: 45 tanösvény a ciprusi Erdészeti Hivatal és a Turisztikai Minisztérium listáiról, a Troodos-hegységtől az Akamas-félszigetig és Cape Greko környékéig, hosszal, menetidővel, nehézséggel, a kiindulóponttal a Google Térképen, és hogy melyik van lezárva.",
       "places-more": "Látnivalók: 82 új hely, összesen 105. A strandok, falvak és romok mellett most tavernák, borászatok, szállodák, élményfürdők és strandklubok is szerepelnek a legnézettebb reelekből, a @uniquecyprus_ ajánlásai, új szűrők és hivatkozások az étterem- és napijegy-oldalainkra.",
       "places-covers": "Látnivalók: fotók a kártyákon, szabad képek a Wikimedia Commonsról, a szerzők feltüntetésével.",

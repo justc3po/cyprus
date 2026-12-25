@@ -7,7 +7,7 @@ export const foodDe = {
   index: {
     h1: "Restaurants auf Zypern",
     seoTitle: "Restaurants auf Zypern: Tavernen, Meze und Fisch nach Orten",
-    desc: "Restaurants auf Zypern nach Orten: Ayia Napa, Paphos, Limassol, Latchi, Nikosia und die Troodos-Dörfer. Was bestellt wird, Öffnung im Winter, Instagram-Fotos.",
+    desc: "Restaurants auf Zypern nach Orten: Ayia Napa, Paphos, Limassol, Larnaka, Latchi, Nikosia, Troodos-Dörfer. Was bestellt wird, Winteröffnung, Instagram-Fotos.",
     lead: "Eine Seite pro Restaurant, nach Orten geordnet: wie lange es das Lokal gibt, was man dort bestellt, ob es im Winter offen hat, und Fotos von seinem Instagram und von Gästen.",
     listH: "Restaurants",
     townsH: "Orte",

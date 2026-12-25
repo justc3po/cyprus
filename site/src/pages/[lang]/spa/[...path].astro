@@ -1,0 +1,10 @@
+---
+import SpaView from "../../../views/SpaView.astro";
+import { SPA_PAGES, SPA_LANGS, type SpaPage } from "../../../lib/spa";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return SPA_LANGS.filter((l) => l !== "en").flatMap((lang) => SPA_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: SpaPage };
+---
+<SpaView lang={Astro.params.lang as Lang} page={page} />

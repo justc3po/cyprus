@@ -15,6 +15,7 @@ import { B, BIKE_PAGES, BTOWNS, COMPANIES, RULES, inBTown, rlt, urlBikes, urlBTo
 import { DP, DP_PAGES, DP_TOWNS, HOTELS, inDpTown, townName, eur, urlDp } from "../lib/daypass";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
+import { SP, SPA_PAGES, SPAS, STOWNS, inSTown, urlSpa, urlSTown } from "../lib/spa";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -53,6 +54,7 @@ const entries = [
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
+  ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
 ];
 // One block per section under the tiles, in the tiles' order: what the section holds, one big number, and links
 // straight into its towns, airports or areas (so crawlers and people reach every landing from the home page).
@@ -106,9 +108,16 @@ if (B[lang] && BIKE_PAGES.length) {
     groups: [{ h: dd.byTown, links: [...BTOWNS.map((x) => ({ href: urlBTown(lang, x.slug), label: secTown(x), note: F(inBTown(x.slug).length) })),
       ...(RULES ? [{ href: urlRules(lang), label: rlt(lang).h }] : [])] }] });
 }
+if (SP[lang] && SPA_PAGES.length) {
+  const sp = SP[lang].portal;
+  blocks.push({ id: "spa", k: sp.k, title: sp.h, stat: F(SPAS.length), statLabel: sp.s(F(SPAS.length)), href: urlSpa(lang), cta: sp.cta,
+    text: sp.p({ n: F(SPAS.length), towns: F(STOWNS.length) }),
+    groups: [{ h: dd.byTown, links: STOWNS.map((x) => ({ href: urlSTown(lang, x.slug), label: secTown(x), note: F(inSTown(x.slug).length) })) }] });
+}
 
-// Tile grid by count: 7 = four columns with the first (weather) tile two wide; 6 or 9 = three columns; else five.
-const grid = entries.length === 7 ? "four" : entries.length % 3 === 0 && entries.length > 5 ? "three" : "five";
+// Tile grid by count: 7 = four columns with the first (car rental) tile two wide; 8 = two rows of four; 6 or 9 = three
+// columns; else five.
+const grid = entries.length === 7 ? "four" : entries.length === 8 ? "quad" : entries.length % 3 === 0 && entries.length > 5 ? "three" : "five";
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
@@ -141,7 +150,7 @@ const site = websiteLd(Astro.site, lang);
         {entries.map((e, i) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
+              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
               <h3>{e.title}</h3>
               <p>{e.desc}</p>
             </a>
@@ -283,7 +292,8 @@ const site = websiteLd(Astro.site, lang);
   .five .tile h3 { font-size: 22px }
   .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
   @media (max-width: 640px) { .tiles.three { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .three .tile h3 { font-size: 19px } }
-  .tiles.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px }
+  .tiles.four, .tiles.quad { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px }
+  @media (max-width: 640px) { .tiles.quad { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .quad .tile h3 { font-size: 19px } }
   .tiles.four > li:first-child { grid-column: span 2 }
   .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 8 / 3 }
   @media (max-width: 640px) { .tiles.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .four .tile h3 { font-size: 19px } .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 16 / 9 } }

@@ -73,6 +73,8 @@ export const hikesRo = {
       desc: "Una dintre cele mai cunoscute drumeții din Cipru: o potecă de 3 km care coboară pe valea râului Kryos Potamos, Râul Rece, care curge tot anul, între vechiul drum Troodos – Platres și Psilo Dentro, deasupra localității Pano Platres. Pe drum trece pe lângă cascada Kalidonia. De la startul de sus până la cascadă face parte din traseul european E4.",
       see: ["Pârâul Kryos Potamos", "Cascada Kalidonia (Caledonia)", "Pădure deasă într-o vale îngustă", "Treceri peste pârâu pe pietre"],
       tip: `${WINTER} Când e deschis: pornești de sus, la 2–3 km de piața Troodos, pe drumul vechi, sub reședința de vară a președintelui, sau de jos, de la Psilo Dentro, lângă Pano Platres. Nu există apă potabilă, iar pietrele din pârâu sunt alunecoase; cel mai bine între martie și noiembrie.`,
+      photos: "Două reels de pe poteca de-a lungul pârâului până la cascadă, unul după o iarnă ploioasă.",
+      posts: { "DbfWGotIN2A": "Urcând pe poteca umbrită de-a lungul pârâului spre cascadă.", "DYZr9p6MsTh": "Poteca prin pădure se termină la o cascadă bogată în apă, după o iarnă ploioasă." },
     },
     atalanti: {
       name: "Traseul Atalanti",
@@ -80,6 +82,8 @@ export const hikesRo = {
       desc: "O buclă de 14 km în jurul vârfului Chionistra, cel mai înalt punct al muntelui Olimp, la circa 1.700–1.800 m, cu start și sosire în piața Troodos. Trece prin păduri de pin negru și ienupăr de Troodos, cu priveliști peste o mare parte a insulei, și este unul dintre geotraseele Geoparcului Troodos.",
       see: ["Un ienupăr de circa 800 de ani, unul dintre cei mai mari de pe insulă", "Intrarea în galeria unei mine de crom, închisă din 1982", "Pădure de pin negru", "Priveliști în aproape toate direcțiile"],
       tip: `${WINTER} Când e deschis, cele mai bune luni sunt martie–noiembrie. Există un robinet cu apă potabilă la 3 km de start. După circa 9 km poteca ajunge la drumul Troodos – Prodromos: traversează-l și mergi circa 200 m pe drumul forestier spre Agios Nikolaos tis Stegis, unde un indicator din lemn arată drumul înapoi spre piață.`,
+      photos: "Două reels din pădurea de pin de pe traseu, într-o zi ploioasă și pe zăpadă.",
+      posts: { "DdMYA4sug7o": "Poteca printre pini, într-o zi ploioasă.", "DWl8xG5Ccwn": "Aceeași porțiune a traseului pe zăpadă și în sezonul verde." },
     },
     artemis: {
       name: "Traseul Artemis",
@@ -87,6 +91,8 @@ export const hikesRo = {
       desc: "Cel mai înalt traseu din Cipru: o buclă de 7 km în jurul vârfului Chionistra, punctul cel mai înalt al muntelui Olimp, la circa 1.850 m. Rămâne aproape plat și trece prin pădure de pin negru, deasupra traseului Atalanti, iar cele două se pot lega acolo unde se apropie. Este un geotraseu al Geoparcului Troodos.",
       see: ["Doi pini negri de circa 500 de ani", "Rămășițele unor fortificații improvizate ridicate de ofițeri venețieni în 1571", "Plante și roci montane rare", "Priveliști în toate direcțiile"],
       tip: `${WINTER} Startul este pe drumul spre Chionistra, la 300 m de drumul Troodos – Prodromos. Fără apă potabilă pe traseu; cel mai bine între martie și noiembrie.`,
+      photos: "Un reel cu bucla din jurul vârfului, cu pini și priveliști largi.",
+      posts: { "C5TOQjBMzoZ": "Bucla din jurul vârfului Olimp, cu pini și priveliști largi." },
     },
     persephone: {
       name: "Traseul Persephone",
@@ -94,6 +100,8 @@ export const hikesRo = {
       desc: "O potecă de 3 km care pornește la 150 m sud de piața Troodos, spre secția de poliție, și se termină la un punct de belvedere numit Makria Kontarka. Primii 2 km trec prin pădure deasă de pin negru. Face parte din traseul european E4.",
       see: ["Pădure de pin negru", "Priveliști largi spre sud și sud-vest de la capăt", "Legături cu traseele Pouziaris și Kalidonia"],
       tip: `${WINTER} Este într-un singur sens, așa că socotește circa 2 ore dus-întors. Pante line, fără apă potabilă; cel mai bine între martie și noiembrie.`,
+      photos: "O drumeție de grup cu câini și o serie de fotografii de pe traseu.",
+      posts: { "DZVGBYXurUM": "O drumeție de grup cu câini și priveliștile montane de pe drum.", "DfFg4_vEaiB": "Fotografii făcute de-a lungul traseului." },
     },
     "millomeris-waterfall": {
       name: "Traseul Cascada Millomeris",
@@ -101,6 +109,8 @@ export const hikesRo = {
       desc: "O potecă comunitară de 1,2 km din Pano Platres până jos, la cascada Millomeris. Prima jumătate urmează râul Kryos Potamos prin vegetație deasă; a doua traversează un versant deschis, cu tufișuri joase și priveliști spre sud.",
       see: ["Cascada Millomeris", "Vegetație bogată pe malul pârâului", "Tufărișuri montane deschise, cu priveliști spre sud"],
       tip: "Startul e între biserica Faneromeni și centrul localității Pano Platres, mai aproape de biserică. Un drum de pământ de pe șoseaua Platres – Limassol duce și el până aproape de cascadă. Abrupt, cu treceri peste pârâu și pietre alunecoase, fără apă potabilă. Nu se află pe lista închiderilor de iarnă din 17 decembrie 2026.",
+      photos: "Două reels cu cascada și cheile verzi din jurul ei.",
+      posts: { "Dd6tQgjKz0_": "Cascada înaltă de sub localitatea Pano Platres.", "DZFmbDtI2ok": "Cascada și cheile verzi din jurul ei." },
     },
     "psilo-dentro-pouziaris": {
       name: "Traseul Psilo Dentro – Pouziaris",
@@ -115,6 +125,8 @@ export const hikesRo = {
       desc: "Patru trasee legate între ele formează o buclă de 13 km pe creasta Madari, mai ales la 1.400–1.600 m, cu priveliști spre Troodos, lanțul Pentadaktylos, golful Morphou și coasta de sud. Trece prin stejar auriu, cedru de Cipru și pin de Calabria în Mavra Dasi, Pădurile Negre, una dintre cele mai puțin atinse păduri de pe insulă. Două dintre traseele sale fac parte din E4.",
       see: ["Priveliști de jur împrejur de pe creastă", "Vârful Adelfoi (1.613 m) și foișorul de pază contra incendiilor de pe Madari", "Stejarul auriu, un arbore care crește doar în Cipru, și cedrul de Cipru", "Un stejar kermes uriaș, pe o potecă laterală scurtă"],
       tip: "Porțiunea Doxa soi o Theos – foișorul Madari este închisă din 17 decembrie 2026 pe timpul iernii, așa că bucla completă nu se poate face până la redeschidere. Puncte de start: Doxa soi o Theos, pe drumul Kyperounta – Spilia, cu robinet de apă potabilă; Moutti tis Choras, deasupra localității Spilia; Selladi tou Karamanli; sau foișorul. Dificil, circa 5,5 ore pentru toată bucla.",
+      photos: "Un reel cu o zi pe creasta stâncoasă.",
+      posts: { "C1v9buTIsLI": "O zi pe creasta stâncoasă a buclei." },
     },
     "teisia-tis-madaris": {
       name: "Traseul Teisia tis Madaris",
@@ -122,6 +134,8 @@ export const hikesRo = {
       desc: "O buclă de 3 km care pornește chiar de sub foișorul de pază contra incendiilor de pe vârful Adelfoi (1.613 m). Trece pe lângă stânci înalte și roci neobișnuite și este un geotraseu al Geoparcului Troodos.",
       see: ["Stânci înalte de-a lungul potecii", "Roci de interes geologic", "Priveliști spre câmpia Mesaoria și golful Morphou", "Foișorul de pază contra incendiilor de pe Madari"],
       tip: `${WINTER} Cu mașina, ia drumul Chandria – Polystypos spre vârful Adelfoi, 3 km; ultimii 800 m până la start sunt pe drum de pământ. Departamentul Silvic îl consideră mediu, Cyprus Tourism dificil.`,
+      photos: "Un reel cu începutul îngust și stâncos al buclei, cu băncile și punctele ei de belvedere.",
+      posts: { "Dg9sbBPoaQq": "Începutul îngust și stâncos, băncile și punctele de belvedere." },
     },
     "doxa-soi-o-theos-madari": {
       name: "Doxa soi o Theos – foișorul Madari",
@@ -129,6 +143,8 @@ export const hikesRo = {
       desc: "O potecă de 3,8 km care urcă circa 270 m de la Doxa soi o Theos, între Kyperounta și Spilia, până la foișorul de pază contra incendiilor de pe Madari. Este unul dintre cele patru trasee ale buclei de pe creasta Madari și face parte din E4.",
       see: ["Creasta Madari și priveliștile ei", "Pădure de stejar auriu și pin", "Foișorul de pază de lângă vârful Adelfoi"],
       tip: `${WINTER} Doxa soi o Theos se află la 2 km de Kyperounta și la 5 km de Spilia și are un robinet cu apă potabilă. Traseul e într-un singur sens: întoarce-te pe aceeași potecă sau aranjează să fii luat cu mașina de lângă foișor.`,
+      photos: "Două reels de la foișorul de pază contra incendiilor din vârf, unul la apus, deasupra norilor.",
+      posts: { "DP6m_l-ClOE": "Apus deasupra norilor, la foișorul de pază.", "DDVF7AxsO_2": "Priveliștea de la foișorul de pază din vârf." },
     },
     livadi: {
       name: "Traseul Livadi",
@@ -178,6 +194,8 @@ export const hikesRo = {
       desc: "O coborâre de 4,3 km de lângă Mănăstirea Trooditissa până în satul Foini, cu circa 400 m mai jos, mai ales pe un drum forestier. La circa 3 km de mănăstire trece pe lângă cascada Chantara.",
       see: ["Cascada Chantara", "Vegetație montană bogată", "Priveliști asupra satului Foini"],
       tip: "Startul e pe drumul Platres – Prodromos, lângă Mănăstirea Trooditissa, dar îl poți face și la urcare, din Foini. Drumul forestier e deschis mașinilor, așa că fii atent la trafic. Fără apă potabilă; cel mai bine între martie și noiembrie. Nu se află pe lista închiderilor de iarnă din 17 decembrie 2026.",
+      photos: "O drumeție de la Prodromos la Foini și o fotografie cu cascada Chantara, pe lângă care trece traseul.",
+      posts: { "DZQPsyZsT1g": "O drumeție de la Prodromos, pe lângă Trooditissa, până la Foini, cu o baie la cascada Chantara.", "Db20VvLiFus": "Cascada Chantara, lângă Foini." },
     },
     chrysovrysi: {
       name: "Traseul Chrysovrysi",
@@ -192,6 +210,8 @@ export const hikesRo = {
       desc: "O potecă de 2,5 km care traversează un versant la vest de Kato Amiantos și urmează râul prin vegetație deasă până la parcul din Amiantos. Trece pe lângă o ascunzătoare restaurată a luptătorilor EOKA.",
       see: ["Pârâul Loumata ton Aeton", "O ascunzătoare EOKA restaurată", "Vegetație bogată pe malul pârâului"],
       tip: `${WINTER} Startul e pe drumul dintre Kato Amiantos și tabăra de vacanță SEK; drumurile din sat îți permit să faci o buclă. Traseul traversează râul, care iarna are ape mari; cel mai bine între aprilie și noiembrie.`,
+      photos: "Două reels cu valea verde a pârâului, cu apa și stâncile ei.",
+      posts: { "DWRjLKRCGwj": "Valea verde a pârâului de la Amiantos.", "DerAOedoSmb": "Apă, stânci și pădure de-a lungul traseului." },
     },
     "panagia-tou-araka-stavros-tou-agiasmati": {
       name: "Traseul Panagia tou Araka – Stavros tou Agiasmati",
@@ -199,6 +219,8 @@ export const hikesRo = {
       desc: "O potecă de 7 km între două dintre bisericile pictate din situl UNESCO din Troodos: Panagia tou Araka de la Lagoudera, din 1192, și Stavros tou Agiasmati, din 1494. Trece prin pădure de pin, vii și livezi de migdali, de-a lungul unor vechi ziduri din piatră seacă.",
       see: ["Panagia tou Araka și frescele ei din secolul al XII-lea", "Un stejar de circa 700 de ani la intrarea în biserică", "Stavros tou Agiasmati, la 8 km de Platanistasa", "Priveliști spre Kionia, câmpia Morphou, Pentadaktylos, Olimp și Madari"],
       tip: "Într-un singur sens, circa 3 ore; poți porni de la oricare dintre biserici. Stavros tou Agiasmati e deschisă zilnic între 10:00 și 17:00, potrivit Departamentului Silvic. Poteca se leagă de traseele Lagoudera – Agros – Madari.",
+      photos: "Un reel cu poteca liniștită dintre cele două biserici pictate.",
+      posts: { "DVwkwnbCW-l": "Poteca liniștită dintre cele două biserici pictate." },
     },
     "agia-eirini-limeria": {
       name: "Traseul Agia Eirini – Limeria",
@@ -213,6 +235,8 @@ export const hikesRo = {
       desc: "O buclă de 3,8 km în jurul barajului Xyliatos, la circa 2 km sud de sat, care urmează cel mai înalt nivel al apei din lacul de acumulare.",
       see: ["Lacul de acumulare văzut din toate părțile", "Locul de picnic al barajului, la care se ajunge pe trepte"],
       tip: "Startul e deasupra deversorului barajului sau la locul de picnic. Nu se află pe lista închiderilor de iarnă din 17 decembrie 2026.",
+      photos: "Două reels cu lacul de acumulare: unul cu apa revărsându-se după ploile de primăvară, altul cu lacul scăzut și apoi din nou plin.",
+      posts: { "DWv7BsaDYWr": "Barajul se revarsă într-o cascadă mare după ploile de primăvară.", "DfUqkO8gw1Y": "Lacul de acumulare scăzut și apoi din nou plin, cu poteca de pe mal și pădurea." },
     },
 
     // ───── Akamas & Polis ─────
@@ -222,6 +246,8 @@ export const hikesRo = {
       desc: "O buclă de 7,5 km de la Băile Afroditei, la vest de Latchi, sus în pădurea Akamas și înapoi. Urcă circa 300 m, trece pe la Moutti tis Sotiras și pe lângă ruinele Pyrgos tis Rigainas, Turnul Reginei, și are priveliști peste golful Chrysochou.",
       see: ["Băile Afroditei și grădina botanică Akamas, la start", "Pyrgos tis Rigainas, ruine care ar putea fi ale unei mănăstiri medievale", "Un stejar secular lângă ruine", "Priveliști spre Capul Arnaoutis, Polis și pădurea Paphos"],
       tip: "Între 9 noiembrie și 31 decembrie 2026, porțiunea de la Moutti tis Sotiras prin Kakoskali până la Băi e închisă pentru lucrări la drumul forestier; în ianuarie, verifică dacă a apărut un anunț nou înainte să pleci. Robinetele de pe drum nu au apă potabilă, așa că ia-ți apă. Stâncos pe alocuri; se poate parcurge tot anul.",
+      photos: "Două reels cu bucla și priveliștile ei spre coasta Akamas.",
+      posts: { "DZb4FIDIzf3": "Bucla de la Băile Afroditei, cu priveliști spre coastă.", "DZmx9bANFA2": "Priveliști spre coastă și punctul de belvedere cu bancă de pe drum." },
     },
     adonis: {
       name: "Traseul Adonis",
@@ -229,6 +255,8 @@ export const hikesRo = {
       desc: "O buclă de 7,5 km care pornește cu 400 m înainte de Băile Afroditei, pe drumul dinspre Latchi, și urcă circa 280 m în pădurea Akamas. Porțiunea până la Pyrgos tis Rigainas e comună cu traseul Aphrodite, iar traseul face parte din E4.",
       see: ["Pyrgos tis Rigainas, ruinele Turnului Reginei", "Un stejar secular lângă ruine", "Izvorul Kefalovrysia", "Priveliști spre Polis, pădurea Paphos și Akamas"],
       tip: "Ultimii 400 m urmează șoseaua înapoi la start. Robinetul de la Kefalovrysia nu are apă potabilă. Stâncos și alunecos pe alocuri. Traseul vecin Aphrodite e închis parțial până pe 31 decembrie 2026.",
+      photos: "Un reel cu bucla și un ocol până la punctul de belvedere Moutti tis Sotiras.",
+      posts: { "DWBuZL3jdA0": "Bucla, cu un ocol până la punctul de belvedere Moutti tis Sotiras." },
     },
     "avakas-gorge": {
       name: "Traseul Cheile Avakas",
@@ -236,6 +264,8 @@ export const hikesRo = {
       desc: "Chei săpate de pârâul Avgas în calcarul din sud-vestul peninsulei Akamas, lângă golful Toxeftra. Traseul marcat intră circa 1,1 km în chei, acolo unde pereții se strâng deasupra capului.",
       see: ["Pereți abrupți de calcar", "Albia pârâului, pe care mergi", "Centaureea de Akamas, o plantă rară care crește doar aici", "Golful Toxeftra, lângă start"],
       tip: "Închis din 6 decembrie 2025 după căderi de pietre și ape mari, și încă închis. Cine intră o face pe propriul risc: în martie 2026, 31 de drumeți au trebuit salvați acolo. Când se redeschide, verifică mai întâi vremea, pentru că apa crește repede la furtună.",
+      photos: "Două reels din interiorul cheilor, filmate înainte de închidere.",
+      posts: { "DNGEdEZo6PB": "Mergând printre pereții înalți de calcar ai cheilor.", "DcX0KRIob1t": "Drumul de la parcare până în chei." },
     },
     smigies: {
       name: "Traseul Smigies",
@@ -243,6 +273,8 @@ export const hikesRo = {
       desc: "Două bucle de la locul de picnic Smigies, la 2,5 km vest de Neo Chorio: una scurtă, de 2,5 km, și una lungă, de 7,5 km. Ambele trec pe la foișorul de pază contra incendiilor Piana și privesc spre golful Lara la vest și golful Chrysochou la est. Traseul face parte din E4.",
       see: ["Priveliști spre golful Lara, Latchi, Polis și pădurea Paphos", "Mine vechi și cuptoare abandonate pe bucla lungă", "Pădurea deasă din Akamas", "Foișorul de pază Piana"],
       tip: "Apă potabilă la locul de picnic; robinetul de la Kefalovrysia, pe bucla lungă, nu e potabil. Sursele dau pentru bucla lungă 6 sau 7,5 km și 2–3 ore. Stâncos și alunecos pe alocuri; se poate parcurge tot anul.",
+      photos: "Un reel cu bucla scurtă, parcursă cu un câine.",
+      posts: { "DaTBuGTMKEP": "Bucla scurtă, parcursă cu un câine." },
     },
     pissouromoutti: {
       name: "Traseul Pissouromoutti",
@@ -259,6 +291,8 @@ export const hikesRo = {
       desc: "O potecă de 17 km, de șase ore, prin pădurea Paphos, de la Kaminaria la Vretsia, care leagă trei poduri medievale din piatră: Elia, Kelefos și Roudias. Priveliștile sunt largi aproape tot drumul.",
       see: ["Podurile Elia, Kelefos și Roudias", "Barajul Arminou", "Locul de picnic Pera Vasa, unde e expusă o parte din trunchiul unui pin uriaș", "Saouris, o fermă a Mănăstirii Kykkos, și peștera ei", "Un punct de observare a vulturilor"],
       tip: "Lung și dificil, iar sursele nu menționează apă potabilă, așa că ia multă. Îl poți parcurge pe etape: Kaminaria – podul Elia 3,2 km (1 oră), Elia – Kelefos 3,9 km (2 ore), Kelefos – Roudias 6,9 km (2 ore), Roudias – Vretsia 3 km (1 oră). E într-un singur sens, așa că aranjează transportul.",
+      photos: "Un reel cu podul Elia și fotografii în infraroșu cu două dintre poduri.",
+      posts: { "DXEQRACCPma": "Podul Elia, cu o singură arcadă, peste râu.", "DafwFO8DIFZ": "Fotografii în infraroșu cu podurile Kelefos și Elia, în pădure." },
     },
     "vouni-panagias": {
       name: "Traseul Vouni Panagias",
@@ -273,6 +307,8 @@ export const hikesRo = {
       desc: "O potecă de 7,1 km prin parcul forestier național de deasupra Petra tou Romiou, mai ales pe drumuri forestiere, cu stânca la vedere aproape tot timpul. Se termină la o parcare de la marginea de vest a parcului.",
       see: ["Petra tou Romiou, locul nașterii Afroditei după legendă", "Tufărișuri de coastă și plantații noi ale Departamentului Silvic", "Locul de picnic al parcului, cu apă potabilă și toalete"],
       tip: "Startul e la pavilionul turistic de lângă stâncă, pe șoseaua de coastă. Drumurile forestiere îți permit bucle mai scurte sau mai lungi, iar în parc se poate intra și dinspre complexul Aphrodite Hills, aflat alături.",
+      photos: "Un reel cu Stânca Afroditei și coasta de sub traseu.",
+      posts: { "DWlFCCoAZ3M": "Stânca Afroditei și coasta." },
     },
     ezousa: {
       name: "Traseul de drumeție Ezousa",
@@ -296,6 +332,8 @@ export const hikesRo = {
       desc: "O potecă de 11 km în pădurea Limassol, care pornește din dealurile de lângă drumul Parekklisia – Kellaki și coboară circa 550 m până la barajul Germasogeia. Merge puțin pe lângă râul Kyparissia și prin rare pâlcuri naturale de chiparoși cu ramuri întinse.",
       see: ["Pădure naturală de chiparoși", "O porțiune scurtă de-a lungul râului Kyparissia", "Priveliști spre barajul Germasogeia și Limassol"],
       tip: "La start se ajunge pe drumuri de pământ și forestiere de pe drumul Parekklisia – Kellaki. Coborâre foarte abruptă la început. Până la baraj e într-un singur sens, așa că aranjează transportul înapoi; o buclă de 3,7 km din același start durează circa 1,5 ore.",
+      photos: "O fotografie din vârf spre lacul de acumulare, port și lacul sărat.",
+      posts: { "DItqbLhozXT": "Priveliștea din vârf spre lacul de acumulare, portul Limassol și lacul sărat." },
     },
     "apollon-hylates-kourion": {
       name: "Traseul Apollon Hylates, Kourion",
@@ -303,6 +341,8 @@ export const hikesRo = {
       desc: "O potecă de 2 km care pornește vizavi de Sanctuarul lui Apollo Hylates, la vest de Kourion, traversează tufărișuri de fistic de mastic, ienupăr și pini răzleți și trece pe lângă stadionul antic din Kourion. Se termină pe un deal de lângă bazilica din afara zidurilor orașului.",
       see: ["Stadionul antic din Kourion", "Priveliști spre orașul antic, pe versantul opus", "Plaja Episkopi, dedesubt", "Fistic de mastic, ienupăr și pini răzleți"],
       tip: "Poteca e gratuită; Sanctuarul și Kourion au bilete și program proprii. Circa 40 de minute într-un sens.",
+      photos: "Fotografii cu Sanctuarul lui Apollo Hylates, pe lângă care trece traseul.",
+      posts: { "DPqmsYCjCsu": "Ruinele Sanctuarului lui Apollo Hylates." },
     },
 
     // ───── Nicosia ─────
@@ -319,6 +359,8 @@ export const hikesRo = {
       desc: "O potecă comunitară de 3 km care pornește la 500 m de Mănăstirea Machairas și coboară până în satul Lazanias, traversând râul Pedieos. Face parte din E4 și continuă cu traseul Lazanias – Fikardou, de 2 km.",
       see: ["Râul Pedieos și vegetația lui", "Mănăstirea Machairas, lângă start", "Satul Fikardou, cu 2 km mai departe pe E4"],
       tip: "Considerat dificil de Departamentul Silvic. Într-un singur sens, circa 1 oră; adaugă traseul Lazanias – Fikardou pentru o drumeție mai lungă.",
+      photos: "Un reel cu o drumeție de club de la Machairas până jos la Lazanias.",
+      posts: { "DT8fkixDZle": "O drumeție de club de la Machairas până jos la Lazanias, cu traversarea râului." },
     },
 
     // ───── Larnaca ─────
@@ -328,6 +370,8 @@ export const hikesRo = {
       desc: "O potecă de 3 km care pornește de la biserica Agia Varvara, la poalele dealului Stavrovouni, și urcă spre mănăstirea de pe vârf. Face parte dintr-o rețea de trasee legate între ele, de circa 20 km, în jurul dealului.",
       see: ["Priveliști asupra câmpiei Mesaoria, spre Larnaca și Nicosia", "Plante sălbatice și păsări din belșug", "Legătura cu traseul Stavrovouni – Anglisides, cu priveliști spre aeroportul din Larnaca și lacul sărat"],
       tip: "În Mănăstirea Stavrovouni au acces doar bărbații. Într-un singur sens, circa 1 oră; te întorci pe același drum sau pe alt traseu din rețea.",
+      photos: "Un reel cu versanții cu pini de sub Mănăstirea Stavrovouni, la ora de aur.",
+      posts: { "DYl3VINFOhR": "Versanți cu pini și o priveliște la ora de aur, sub mănăstire." },
     },
     oroklini: {
       name: "Traseul Oroklini",
@@ -342,6 +386,8 @@ export const hikesRo = {
       desc: "O potecă comunitară de 2 km între situl arheologic Choirokoitia, una dintre cele mai importante așezări neolitice și sit al Patrimoniului Mondial UNESCO, și satul cu același nume.",
       see: ["Așezarea neolitică Choirokoitia", "Satul Choirokoitia", "Bisericile Agios Fanourios și Agios Nektarios, lângă start"],
       tip: "Startul e pe drumul spre Choirokoitia, imediat după parcarea sitului arheologic, sau îl poți parcurge invers, din sat. Pentru sit trebuie bilet.",
+      photos: "O fotografie de pe traseul de lângă așezarea neolitică.",
+      posts: { "DdJht3ViKoc": "Traseul de lângă așezarea neolitică." },
     },
     "lefkara-metamorfosis": {
       name: "Traseul Lefkara – Metamorfosis tou Sotiros",
@@ -358,6 +404,8 @@ export const hikesRo = {
       desc: "O potecă de 4 km pe coasta stâncoasă a parcului forestier național Capul Greco, între biserica Agioi Anargyroi și peșterile marine din Ayia Napa. Trece pe lângă arcada naturală Kamara tou Koraka și pe sub dealul Kavos.",
       see: ["Kamara tou Koraka, Arcada Corbului", "Peșterile marine, cu fosile de viețuitoare marine", "Biserica Agioi Anargyroi, construită deasupra unei peșteri marine", "Orhidee sălbatice iarna și primăvara"],
       tip: "Poți porni de la oricare capăt; e într-un singur sens. Ușor și mai ales plat, stâncos pe alocuri, cu puțină umbră și fără apă potabilă. Se poate parcurge tot anul.",
+      photos: "Reels cu falezele albe și peșterile marine și cu capela Agioi Anargyroi.",
+      posts: { "DKo-V-WImgV": "Falezele albe și peșterile marine.", "DeRvG5DKs_8": "Capela Agioi Anargyroi, albă cu albastru, pe faleze." },
     },
     "konnoi-agioi-anargyroi": {
       name: "Traseul Konnoi – Agioi Anargyroi",
@@ -365,6 +413,8 @@ export const hikesRo = {
       desc: "O buclă de 4,8 km din golful Konnos, de-a lungul coastei, până la biserica Agioi Anargyroi și centrul de vizitatori de la Capul Greco, și înapoi. Se leagă de celelalte trasee ale parcului forestier național.",
       see: ["Priveliști spre golful Konnos", "Biserica Agioi Anargyroi și peștera ei marină", "Arcada Kamara tou Koraka", "Orhidee sălbatice iarna și primăvara"],
       tip: "Startul e în golful Konnos, la biserica Agioi Anargyroi sau la parcarea centrului de vizitatori. Ușor, circa 2 ore; fără apă potabilă și cu puțină umbră.",
+      photos: "Fotografii cu poteca de coastă din golful Konnos până la capelă.",
+      posts: { "DfuHWiNDDxV": "Poteca de coastă din golful Konnos până la capela Agioi Anargyroi." },
     },
     "konnoi-cyclops-cave": {
       name: "Traseul Konnoi – Peștera Ciclopului",
@@ -372,6 +422,8 @@ export const hikesRo = {
       desc: "O buclă de 1,7 km de la parcarea din golful Konnos, de-a lungul coastei accidentate, până la Peștera Ciclopului, cu întoarcere pe o potecă paralelă.",
       see: ["Peștera Ciclopului", "Priveliști spre golful Konnos și biserica Agioi Anargyroi", "O porțiune pe plajă"],
       tip: "Ușor, circa 45 de minute. Fără apă potabilă.",
+      photos: "Un reel cu poteca scurtă peste stânci și o fotografie cu Peștera Ciclopului.",
+      posts: { "DcMGFzvAlua": "Poteca scurtă din golful Konnos, peste stânci, până la peșteră.", "CQtkepBtzDF": "Formațiunea stâncoasă a Peșterii Ciclopului." },
     },
     "aphrodite-cape-greco": {
       name: "Traseul Aphrodite (Capul Greco)",
@@ -379,6 +431,8 @@ export const hikesRo = {
       desc: "O drumeție de 2 km de la centrul de vizitatori al parcului forestier național Capul Greco, în jurul unui deal scund, spre vârful capului. Departamentul Silvic îl listează ca traseu într-un singur sens; Cyprus Tourism îl descrie ca buclă.",
       see: ["Peșteri naturale cu ziduri vechi din piatră seacă, folosite cândva ca țarcuri pentru animale", "Priveliști spre vârful Capului Greco", "Orhidee sălbatice iarna și primăvara", "Arcada Kamara tou Koraka"],
       tip: "Startul e la parcarea centrului de vizitatori. Ușor, circa 1 oră; fără apă potabilă.",
+      photos: "Fotografii de pe traseul din parcul de la Capul Greco.",
+      posts: { "DQZ1hLxCLLf": "Fotografii de pe traseul din parc." },
     },
     "kavos-cape-greco": {
       name: "Traseul Kavos (Capul Greco)",

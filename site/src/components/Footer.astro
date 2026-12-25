@@ -5,6 +5,7 @@ import { urlMethod, urlPrivacy, urlSea, urlBest } from "../lib/pages";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWNS, tt, urlFood, urlTown } from "../lib/food";
 import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
+import { SP, STOWNS, stt, urlSpa, urlSTown } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
@@ -54,6 +55,10 @@ const t = T[lang];
         {DP[lang] && DP_PAGES.length > 0 && <div>
           <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
           <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
+        </div>}
+        {SP[lang] && STOWNS.length > 0 && <div>
+          <p class="fh"><a href={urlSpa(lang)}>{SP[lang].nav}</a></p>
+          <ul>{STOWNS.map((q) => <li><a href={urlSTown(lang, q.slug)}>{stt(q, lang).h1}</a></li>)}</ul>
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>

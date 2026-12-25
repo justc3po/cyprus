@@ -12,6 +12,7 @@ import { FS, vals, OSM_DATE } from "../lib/foodStats";
 import { DP, HOTELS, ht, townName, urlDp, urlHotel, eur, indexVals } from "../lib/daypass";
 import { PL, SPOTS_PUB, REGIONS, inRegion, st, urlPlaces, spotMaps, indexV } from "../lib/places";
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
+import { SP, STOWNS, inSTown, st as spt, stt, urlSpa, urlSTown, urlS } from "../lib/spa";
 import { pt } from "../lib/portal";
 import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
 
@@ -26,7 +27,7 @@ export const GET: APIRoute = ({ site }) => {
   const lines = [
     "# locals.cy: Cyprus guide",
     "",
-    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
     `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day, typically (median) €${dIsl?.median} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
     "",
@@ -67,6 +68,15 @@ export const GET: APIRoute = ({ site }) => {
       ...BTOWNS.flatMap((q) => [
         `- [${bt(q, "en").h1}](${a(urlBTown("en", q.slug))}): ${bt(q, "en").desc}`,
         ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
+      ]),
+    ] : []),
+    ...(STOWNS.length ? [
+      "",
+      "## Spas, hammams, banyas and saunas",
+      `- [${SP.en.index.h1}](${a(urlSpa("en"))}): ${SP.en.index.desc}`,
+      ...STOWNS.flatMap((q) => [
+        `- [${stt(q, "en").h1}](${a(urlSTown("en", q.slug))}): ${stt(q, "en").desc}`,
+        ...inSTown(q.slug).map((c) => `  - [${c.name}](${a(urlS("en", c))}): ${spt(c, "en").kicker}`),
       ]),
     ] : []),
     ...(HOTELS.length ? [
