@@ -7,6 +7,7 @@ import { F as FOOD, TOWNS, tt, urlFood, urlTown } from "../lib/food";
 import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
+import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
@@ -33,6 +34,10 @@ const t = T[lang];
         {PL[lang] && SPOTS_PUB.length > 0 && <div>
           <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
           <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
+        </div>}
+        {HK[lang] && HIKES_PUB.length > 0 && <div>
+          <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
+          <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
         </div>}
         {RENT[lang] && <div>
           <p class="fh"><a href={urlRent(lang)}>{RENT[lang].nav}</a></p>

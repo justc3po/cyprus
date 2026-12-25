@@ -36,6 +36,8 @@ export const portalPl = {
       p: (o: { n: S; towns: S; from: S }) => `${o.n} ${pl(o.n, "hotel", "hotele", "hoteli")} w ${o.towns} miastach: dzień przy basenie lub na plaży bez pokoju, od ${o.from} za osobę dorosłą. Ceny hotele podały nam telefonicznie; niektóre tylko na zapytanie.` },
     bikes: { k: "Skutery i quady", h: "Skutery, quady i buggy", s: (n: S) => pl(n, "wypożyczalnia", "wypożyczalnie", "wypożyczalni"), cta: "Wszystkie firmy",
       p: (o: { n: S; towns: S }) => `${o.n} ${pl(o.n, "wypożyczalnia", "wypożyczalnie", "wypożyczalni")} w ${o.towns} miastach: ceny, kaucje i wymagane prawo jazdy, a do tego zasady jazdy na Cyprze.` },
+    hikes: { k: "Wędrówki", h: "Szlaki od lasu po morze", s: (n: S) => pl(n, "szlak", "szlaki", "szlaków"), cta: "Wszystkie szlaki",
+      p: (o: { n: S; areas: S; open: S }) => `${o.n} ${pl(o.n, "szlak", "szlaki", "szlaków")} z list Departamentu Leśnictwa i Ministerstwa Turystyki Cypru, w ${o.areas} regionach: długość, czas przejścia, trudność i start w Mapach Google. Teraz otwartych jest ${o.open}; większość szlaków w Troodos zamyka się na zimę.` },
     byTown: "Według miast",
     byArea: "Według regionów",
     from: (x: S) => `od ${x}`,
@@ -49,7 +51,9 @@ export const portalPl = {
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} ${pl(n, "hotel, w którym", "hotele, w których", "hoteli, w których")} można spędzić dzień na basenie lub na plaży, od ${from} za osobę dorosłą.` },
     /** n: places on the places-to-visit page */
-    places: { d: (n: S) => `${n} ${pl(n, "miejsce", "miejsca", "miejsc")} z najpopularniejszych rolek o Cyprze: plaże, wąwozy, ruiny i wioski, z punktem na mapie.` },
+    places: { d: (n: S) => `${n} ${pl(n, "miejsce", "miejsca", "miejsc")} z najpopularniejszych rolek o Cyprze: plaże, wioski, ruiny, tawerny, hotele i beach cluby, z punktem na mapie.` },
+    /** n: trails on the hikes page */
+    hikes: { d: (n: S) => `${n} ${pl(n, "szlak", "szlaki", "szlaków")} od Troodos po przylądek Greco: długość, czas, trudność i które są otwarte.` },
     best: "Kiedy jechać na Cypr",
     sea: "Temperatura wody",
   },
@@ -84,6 +88,7 @@ export const portalPl = {
     dpIn: (n: S) => `${n}: karnety dzienne w hotelach`,
     /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
     placesIn: (n: S) => `Co zobaczyć: ${n}`,
+    hikesIn: (n: S) => `Wędrówki: ${n}`,
     dpFrom: (p: S) => `od ${p} za osobę dorosłą`,
   },
   monthsH: "Planuj według miesięcy",
@@ -104,6 +109,7 @@ export const portalPl = {
     "town-larnaca": "Średniowieczny fort na nabrzeżu w Larnace",
     "town-ayia-napa": "Łodzie rybackie w porcie w Ayia Napie",
     "town-omodos": "Kościół i kamienne domy we wsi Omodos",
+    "hikes-akamas": "Wybrzeże Akamas widziane ze szlaku nad morzem",
     "places-kourion": "Antyczny teatr w Kourion nad morzem koło Limassolu",
     "cape-greco-caves": "Morskie jaskinie na przylądku Greko",
     "daypass-coral-bay-pool": "Hotelowy basen z palmami nad morzem w Coral Bay koło Pafos",

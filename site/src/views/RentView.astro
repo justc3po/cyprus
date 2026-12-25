@@ -112,6 +112,8 @@ const rentDataset = p.kind === "method" ? [{
   name: "Cyprus car rental by town: cars, prices and conditions",
   description: `Cars in the search, cheapest price per day and the share of offers with no deposit, no credit card, automatic gearbox and free cancellation for ${TOWN_SLUGS.length} towns and 2 airports in Cyprus. Localrent search on ${FETCHED} for a ${WINDOW.days}-day rental from ${WINDOW.pickup}.`,
   url: abs(Astro.site, urlRent(lang, "methodology")), isAccessibleForFree: true, dateModified: FETCHED,
+  // Our own counts and shares from the search snapshot: free to reuse with a credit.
+  license: "https://creativecommons.org/licenses/by/4.0/", creditText: "locals.cy",
   creator: orgRef(Astro.site),
   spatialCoverage: { "@type": "Place", name: "Cyprus" },
   distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: abs(Astro.site, csvUrl) },

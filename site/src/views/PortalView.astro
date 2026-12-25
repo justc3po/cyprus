@@ -14,6 +14,7 @@ import { FS } from "../lib/foodStats";
 import { B, BIKE_PAGES, BTOWNS, COMPANIES, RULES, inBTown, rlt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
 import { DP, DP_PAGES, DP_TOWNS, HOTELS, inDpTown, townName, eur, urlDp } from "../lib/daypass";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
+import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -48,6 +49,7 @@ const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
   ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
+  ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
@@ -79,6 +81,12 @@ if (PL[lang] && SPOTS_PUB.length) {
     text: dd.places.p({ n: F(SPOTS_PUB.length), areas: F(areas.length) }),
     groups: [{ h: dd.byArea, links: areas.map((r) => ({ href: `${urlPlaces(lang)}#area-${r}`, label: PL[lang].ui.regions[r], note: F(inRegion(r).length) })) }] });
 }
+if (HK[lang] && HIKES_PUB.length) {
+  const areas = HREGIONS.filter((r) => hikesIn(r).length), open = HIKES_PUB.filter((x) => x.status.kind === "open").length;
+  blocks.push({ id: "hikes", k: dd.hikes.k, title: dd.hikes.h, stat: F(HIKES_PUB.length), statLabel: dd.hikes.s(F(HIKES_PUB.length)), href: urlHikes(lang), cta: dd.hikes.cta,
+    text: dd.hikes.p({ n: F(HIKES_PUB.length), areas: F(areas.length), open: F(open) }),
+    groups: [{ h: dd.byArea, links: areas.map((r) => ({ href: `${urlHikes(lang)}#area-${r}`, label: HK[lang].ui.regions[r], note: F(hikesIn(r).length) })) }] });
+}
 if (FOOD[lang] && RESTAURANTS.length) {
   blocks.push({ id: "food", k: dd.food.k, title: dd.food.h, stat: F(RESTAURANTS.length), statLabel: dd.food.s(F(RESTAURANTS.length)), href: urlFood(lang), cta: dd.food.cta,
     text: dd.food.p({ n: F(RESTAURANTS.length), towns: F(FOOD_TOWNS.length) }),
@@ -99,6 +107,8 @@ if (B[lang] && BIKE_PAGES.length) {
       ...(RULES ? [{ href: urlRules(lang), label: rlt(lang).h }] : [])] }] });
 }
 
+// Tile grid by count: 7 = four columns with the first (weather) tile two wide; 6 or 9 = three columns; else five.
+const grid = entries.length === 7 ? "four" : entries.length % 3 === 0 && entries.length > 5 ? "three" : "five";
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
@@ -127,11 +137,11 @@ const site = websiteLd(Astro.site, lang);
 
     <section class="plan" aria-labelledby="plan-h">
       <h2 id="plan-h" class="big">{h.planH}</h2>
-      <ul class:list={["tiles", entries.length === 6 ? "three" : "five"]}>
-        {entries.map((e) => (
+      <ul class:list={["tiles", grid]}>
+        {entries.map((e, i) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={entries.length === 6 ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
+              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
               <h3>{e.title}</h3>
               <p>{e.desc}</p>
             </a>
@@ -273,6 +283,10 @@ const site = websiteLd(Astro.site, lang);
   .five .tile h3 { font-size: 22px }
   .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
   @media (max-width: 640px) { .tiles.three { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .three .tile h3 { font-size: 19px } }
+  .tiles.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px }
+  .tiles.four > li:first-child { grid-column: span 2 }
+  .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 8 / 3 }
+  @media (max-width: 640px) { .tiles.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .four .tile h3 { font-size: 19px } .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 16 / 9 } }
   .tiles.six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px }
   @media (max-width: 1000px) { .tiles.six { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
   @media (max-width: 560px) { .tiles.six { grid-template-columns: repeat(2, minmax(0, 1fr)) } }

@@ -12,7 +12,7 @@ import { LI, type Lang } from "../i18n";
 interface Props { post: IgPost; lang: Lang; note: string; words: { own: string; guest: string; frame: (by: string) => string } }
 const { post: p, lang, note, words: w } = Astro.props;
 const url = `https://www.instagram.com/${p.reel ? "reel" : "p"}/${p.id}/`;
-const date = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "short", year: "numeric" }).format(new Date(p.date));
+const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "short", year: "numeric" }).format(new Date(p.date)) : "";
 ---
 <li class="ig" data-src={p.embed === false ? undefined : `https://www.instagram.com/p/${p.id}/embed/`} data-title={w.frame(p.by)}>
   <a class="ig-tile" href={url} target="_blank" rel="noopener">
@@ -21,7 +21,7 @@ const date = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "
       <b>@{p.by}</b>
     </span>
     <span class="ig-note">{note}</span>
-    <span class="ig-meta">{p.own ? w.own : w.guest} · <time datetime={p.date}>{date}</time></span>
+    <span class="ig-meta">{p.own ? w.own : w.guest}{date && <> · <time datetime={p.date}>{date}</time></>}</span>
   </a>
 </li>
 <style>

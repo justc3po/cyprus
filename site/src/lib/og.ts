@@ -165,6 +165,13 @@ export async function placesCard(lang: Lang) {
   return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.index.lead({ n: String(SPOTS_PUB.length) }).split(". ")[0] + ".", bottom));
 }
 
+export async function hikesCard(lang: Lang) {
+  const { HK, HIKES_PUB, HREGIONS, hikesIn } = await import("./hikes");
+  const d = HK[lang];
+  const bottom = h("div", { gap: 28 }, stat(String(HIKES_PUB.length), d.nav, BAND), stat(String(HREGIONS.filter((r) => hikesIn(r).length).length), d.index.regionLabel, SEA));
+  return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.index.lead({ n: String(HIKES_PUB.length) }).split(". ")[0] + ".", bottom));
+}
+
 /** Bike and quad rental pages: name (or the town / rules title), what the company rents and since when. */
 export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
   const { B, COMPANIES, inBTown, ct, bt, rlt } = await import("./bikes");

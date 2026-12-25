@@ -5,7 +5,7 @@
 import type { IgPost } from "./food";
 
 export type Region = "paphos" | "latchi" | "limassol" | "troodos" | "nicosia" | "larnaca" | "ayia-napa";
-export type SpotType = "beach" | "nature" | "history" | "village" | "church";
+export type SpotType = "beach" | "nature" | "history" | "village" | "church" | "town" | "food" | "stay" | "nightlife" | "activity";
 export interface Source { name: string; url: string }
 export interface Spot {
   id: string;
@@ -17,6 +17,10 @@ export interface Spot {
   fee: "free" | number | null;
   posts: IgPost[];
   sources: Source[];
+  /** the site's own page for the place: a restaurant ("<town>/<slug>") or a day-pass hotel ("<slug>") */
+  link?: { kind: "food" | "dp"; path: string };
+  /** taken from @uniquecyprus_, an account the site owner picked places from (round 2) */
+  uc?: true;
 }
 
 /** a visitor's post (the places have no accounts of their own here); embed=false when the author turned embedding off */
@@ -78,7 +82,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free",
-    posts: [ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true)],
+    posts: [ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
     sources: [
       { name: "Visit Cyprus — Blue Lagoon (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/blue-lagoon/" },
       { name: "Wikipedia — Latchi", url: "https://en.wikipedia.org/wiki/Latchi" },
@@ -231,6 +235,736 @@ export const SPOTS: Spot[] = [
     sources: [
       { name: "Visit Cyprus — Green Bay (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/diving/green-bay/" },
       { name: "Wikipedia — Protaras", url: "https://en.wikipedia.org/wiki/Protaras" },
+    ],
+  },
+  // Round 2 (25 December 2026): more reels, any place a visitor can go (food, hotels, nightlife), and @uniquecyprus_ picks.
+  {
+    id: "hasampoulia-rocks", region: "paphos", types: ["nature"], lat: 34.79583, lng: 32.70244, fee: "free", uc: true,
+    posts: [ig("CYrJ8kHtNav", "uniquecyprus_", "2022-01-13", false)],
+    sources: [
+      { name: "Cyprus Alive — Rock of Hasampoulia", url: "https://www.cyprusalive.com/location/rock-of-xasampoulia" },
+      { name: "cyprusisland.net — Hasampoulia Rocks", url: "https://cyprusisland.net/attractions/hasampoulia-rocks" },
+      { name: "OpenStreetMap — Hazampoulia Rocks", url: "https://www.openstreetmap.org/#map=17/34.79583/32.70244" },
+    ],
+  },
+  {
+    id: "olive-tree-beach-cap-st-georges", region: "paphos", types: ["beach"], lat: 34.89324, lng: 32.32505, fee: null, link: { kind: "dp", path: "cap-st-georges" },
+    posts: [ig("DO0D-hZir97", "chooseyourcyprus", "2025-09-19", true), ig("DJDzjpeMeJi", "kipr_ekskursii", "2025-04-29", true), ig("DR6bu4_Cr95", "chooseyourcyprus", "2025-12-05", true)],
+    sources: [
+      { name: "Cap St Georges — leisure and activities", url: "https://www.capstgeorges.com/leisure-and-activities/" },
+      { name: "Visit Cyprus — Kafizis Beach", url: "https://www.visitcyprus.com/?p=477712" },
+      { name: "OpenStreetMap — Cap St Georges resort and Kafizis Beach", url: "https://www.openstreetmap.org/way/404142266" },
+    ],
+  },
+  {
+    id: "paphos-harbour", region: "paphos", types: ["town", "history"], lat: 34.75366, lng: 32.40695, fee: "free",
+    posts: [ig("C_UtrGeNodB", "chooseyourcyprus", "2024-08-30", true)],
+    sources: [
+      { name: "Visit Cyprus — Pafos (Paphos) Castle", url: "https://www.visitcyprus.com/?p=469295" },
+      { name: "Wikipedia — Paphos Castle", url: "https://en.wikipedia.org/wiki/Paphos_Castle" },
+      { name: "OpenStreetMap — Paphos Castle", url: "https://www.openstreetmap.org/way/8052789" },
+    ],
+  },
+  {
+    id: "sofia-andreas-house-letymvou", region: "paphos", types: ["food", "village"], lat: 34.85556, lng: 32.51361, fee: null,
+    posts: [ig("DFS6EusMAUV", "kipr_ekskursii", "2025-01-26", true)],
+    sources: [
+      { name: "Cyprus Mail — Letymbou pushing its way on to the visitor map (2018)", url: "https://archive.cyprus-mail.com/2018/02/25/letymbou-pushing-way-visitor-map/" },
+      { name: "Spaghetti Traveller — visit to Sofia and Andreas's home (2025)", url: "https://spaghettitraveller.com/?p=12731" },
+      { name: "Wikipedia — Letymvou", url: "https://en.wikipedia.org/wiki/Letymvou" },
+    ],
+  },
+  {
+    id: "white-river-beach", region: "paphos", types: ["beach"], lat: 34.91201, lng: 32.32602, fee: "free",
+    posts: [ig("C_4tsptMfWa", "kipr_ekskursii", "2024-09-13", true)],
+    sources: [
+      { name: "Paphos Life — White River Beach", url: "https://www.paphoslife.com/blog/white-river-beach" },
+      { name: "Plizio — White River Beach", url: "https://www.plizio.com/en/cyprus/beaches/white-river-beach/" },
+      { name: "OpenStreetMap — Paralia Aspropotamou (White River Beach)", url: "https://www.openstreetmap.org/way/330709516" },
+    ],
+  },
+  {
+    id: "tala-cat-park", region: "paphos", types: ["activity"], lat: 34.84347, lng: 32.44321, fee: null,
+    posts: [ig("C_Kcsf4MWDG", "kipr_ekskursii", "2024-08-26", true)],
+    sources: [
+      { name: "The Irish Times — No pause for Paphos cat sanctuary despite pandemic challenges (2021)", url: "https://www.irishtimes.com/news/world/europe/no-pause-for-paphos-cat-sanctuary-despite-pandemic-challenges-1.4710095" },
+      { name: "Cyprus Mail — Tala cat park marks the rehoming of 1,000 strays", url: "https://archive.cyprus-mail.com/?p=352760" },
+      { name: "OpenStreetMap — Agios Neofytos Cat Park", url: "https://www.openstreetmap.org/?mlat=34.84347&mlon=32.44321#map=17/34.84347/32.44321" },
+    ],
+  },
+  {
+    id: "serbellas-boutique-hotel", region: "paphos", types: ["stay"], lat: 34.82819, lng: 32.40708, fee: null,
+    posts: [ig("DbujT2VO1GJ", "kipr_ekskursii", "2026-08-06", true)],
+    sources: [
+      { name: "Serbellas Boutique Hotel — official site", url: "https://serbellashotel.com/" },
+      { name: "Hotels.com — Serbellas Boutique Hotel", url: "https://uk.hotels.com/ho3699167872/serbellas-boutique-hotel/" },
+      { name: "Expedia — Serbellas Boutique Hotel", url: "https://www.expedia.co.uk/Kissonerga-Hotels-Serbellas-Boutique-Hotel.h115567746.Hotel-Information" },
+    ],
+  },
+  {
+    id: "st-george-beach-hotel", region: "paphos", types: ["stay", "beach"], lat: 34.80376, lng: 32.39555, fee: null, link: { kind: "dp", path: "st-george-paphos" },
+    posts: [ig("DbNIz7Tql--", "chooseyourcyprus", "2026-07-24", true)],
+    sources: [
+      { name: "St. George Beach Hotel — official site", url: "https://www.stgeorge-hotel.com/" },
+      { name: "St. George Beach Hotel — location", url: "https://www.stgeorge-hotel.com/location-chlorakas-paphos-cyprus" },
+      { name: "OpenStreetMap — St. George hotel, Chlorakas", url: "https://www.openstreetmap.org/?mlat=34.80376&mlon=32.39555#map=17/34.80376/32.39555" },
+    ],
+  },
+  {
+    id: "paphos-aphrodite-waterpark", region: "paphos", types: ["activity"], lat: 34.74226, lng: 32.44137, fee: null,
+    posts: [ig("DbfLT7fKqsk", "chooseyourcyprus", "2026-07-31", true)],
+    sources: [
+      { name: "Paphos Aphrodite Waterpark — official site", url: "https://www.aphroditewaterpark.com/en" },
+      { name: "Paphos Aphrodite Waterpark — location and directions", url: "https://www.aphroditewaterpark.com/en/location-directions" },
+      { name: "OpenStreetMap — Paphos Aphrodite Waterpark", url: "https://www.openstreetmap.org/?mlat=34.74226&mlon=32.44137#map=17/34.74226/32.44137" },
+    ],
+  },
+  {
+    id: "kritou-terra-waterfalls", region: "latchi", types: ["nature"], lat: 34.96115, lng: 32.42966, fee: null, uc: true,
+    posts: [ig("CUxjqOiNvRk", "uniquecyprus_", "2021-10-08", false)],
+    sources: [
+      { name: "The Paphos Post — Kritou Terra waterfalls and visitor numbers (2020)", url: "https://thepaphospost.com/?p=1062" },
+      { name: "in-cyprus via Tala News — Kritou Terra waterfall entrance fee (2021)", url: "https://talanews.blogspot.com/2021/06/community-leader-dismisses-reaction.html" },
+      { name: "Cyprus Island — Kremmioti waterfall, Kritou Terra", url: "https://cyprusisland.net/cyprus-waterfalls/kremmioti-waterfall-kritou-terra" },
+      { name: "OpenStreetMap — Kremiotis waterfalls and car park", url: "https://www.openstreetmap.org/?mlat=34.96115&mlon=32.42966#map=16/34.96115/32.42966" },
+    ],
+  },
+  {
+    id: "limni-pier", region: "latchi", types: ["history"], lat: 35.05752, lng: 32.45439, fee: "free", uc: true,
+    posts: [ig("CUurv0KDMH-", "uniquecyprus_", "2021-10-07", true)],
+    sources: [
+      { name: "Cyprus Mail — Neglected pier at Limni still awaiting repair (August 2025)", url: "https://www.cyprus-mail.com/2025/08/02/neglected-pier-at-limni-still-awaiting-repair-says-mayor" },
+      { name: "Wikipedia — Marion, Cyprus", url: "https://en.wikipedia.org/wiki/Marion,_Cyprus" },
+      { name: "Paphos Life — From Polis to Limni Pier", url: "https://www.paphoslife.com/blog/from-polis-to-limni-pier/6" },
+      { name: "OpenStreetMap — Limni Pier", url: "https://www.openstreetmap.org/?mlat=35.05752&mlon=32.45439#map=17/35.05752/32.45439" },
+    ],
+  },
+  {
+    id: "baths-of-aphrodite", region: "latchi", types: ["nature", "beach"], lat: 35.05598, lng: 32.34689, fee: "free",
+    posts: [ig("DbAwPQ0oMUC", "claudia.tafel", "2026-07-20", true), ig("DgFwMVqI5yP", "claudia.tafel", "2026-11-23", true)],
+    sources: [
+      { name: "Visit Cyprus — Baths of Aphrodite", url: "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/baths-of-aphrodite-2/" },
+      { name: "Visit Cyprus — Aphrodite (circular) nature trail", url: "https://www.visitcyprus.com/?p=468298" },
+      { name: "OpenStreetMap — Baths of Aphrodite and car park", url: "https://www.openstreetmap.org/way/42687303" },
+    ],
+  },
+  {
+    id: "kato-pyrgos", region: "latchi", types: ["village", "beach"], lat: 35.18111, lng: 32.68556, fee: "free",
+    posts: [ig("DHfh2pBtg8q", "chooseyourcyprus", "2025-03-22", true)],
+    sources: [
+      { name: "Visit Cyprus — Kato Pyrgos village", url: "https://www.visitcyprus.com/?p=472744" },
+      { name: "Visit Nicosia — Nicosia's beach in Kato Pyrgos", url: "https://visitnicosia.com.cy/nicosia-beach-in-kato-pyrgos/" },
+      { name: "Wikipedia — Kato Pyrgos", url: "https://en.wikipedia.org/wiki/Kato_Pyrgos" },
+    ],
+  },
+  {
+    id: "argaka", region: "latchi", types: ["village", "beach"], lat: 35.06556, lng: 32.49111, fee: "free",
+    posts: [ig("C5-PKFONu_1", "chooseyourcyprus", "2024-04-19", true)],
+    sources: [
+      { name: "Wikipedia — Argaka", url: "https://en.wikipedia.org/wiki/Argaka" },
+      { name: "Cyprus Island — Argaka dam", url: "https://cyprusisland.net/cyprus-dams/argaka-dam" },
+      { name: "OpenStreetMap — Argaka", url: "https://www.openstreetmap.org/?mlat=35.06556&mlon=32.49111#map=15/35.06556/32.49111" },
+    ],
+  },
+  {
+    id: "periyiali-beach-latchi", region: "latchi", types: ["food", "beach"], lat: 35.04098, lng: 32.38579, fee: null, link: { kind: "food", path: "latchi/periyiali-beach" },
+    posts: [ig("DeXEqmcoF3e", "claudia.tafel", "2026-10-11", true)],
+    sources: [
+      { name: "Periyiali Beach — official site", url: "https://www.periyialibeach.com/" },
+      { name: "Periyiali Beach — menu", url: "https://www.periyialibeach.com/menu" },
+      { name: "OpenStreetMap — Periyiali", url: "https://www.openstreetmap.org/?mlat=35.04098&mlon=32.38579#map=17/35.04098/32.38579" },
+    ],
+  },
+  {
+    id: "governors-beach", region: "limassol", types: ["beach"], lat: 34.71225, lng: 33.27196, fee: "free", uc: true,
+    posts: [ig("DAKxYWuNVNS", "chooseyourcyprus", "2024-09-20", true), ig("COGhZrynQSs", "uniquecyprus_", "2021-04-25", false), ig("CTckE3Ot2B_", "uniquecyprus_", "2021-09-05", false)],
+    sources: [
+      { name: "Wikipedia — Governor's Beach, Limassol", url: "https://en.wikipedia.org/wiki/Governor%27s_Beach,_Limassol" },
+      { name: "Cyprus Alive — Governor's Beach", url: "https://www.cyprusalive.com/location/governors-beach" },
+      { name: "OpenStreetMap — Governor's Beach", url: "https://www.openstreetmap.org/way/1015426657" },
+    ],
+  },
+  {
+    id: "amathus", region: "limassol", types: ["history"], lat: 34.71064, lng: 33.14262, fee: 2.5, uc: true,
+    posts: [ig("DOQBfWvCucO", "chooseyourcyprus", "2025-09-05", true), ig("CLUmhyfH5nW", "uniquecyprus_", "2021-02-15", false)],
+    sources: [
+      { name: "Visit Cyprus — Amathous Archaeological Site", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/" },
+      { name: "Wikipedia — Amathus", url: "https://en.wikipedia.org/wiki/Amathus" },
+      { name: "Visit Cyprus — Amathus Archaeological Site (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/amathus-archaeological-site/" },
+    ],
+  },
+  {
+    id: "molos-limassol", region: "limassol", types: ["town"], lat: 34.67529, lng: 33.04811, fee: "free", uc: true,
+    posts: [ig("DHwGw5atECu", "chooseyourcyprus", "2025-03-28", true), ig("CVmuK9ftnC1", "uniquecyprus_", "2021-10-29", false)],
+    sources: [
+      { name: "Visit Cyprus — Multifunctional Seaside Park", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/multifunctional-seaside-park/" },
+      { name: "Wikipedia — Limassol Molos", url: "https://en.wikipedia.org/wiki/Limassol_Molos" },
+      { name: "Limassol Municipality — Sculpture Park", url: "https://www.limassol.org.cy/en/parko-gliptikis" },
+      { name: "Wikipedia — Limassol Castle", url: "https://en.wikipedia.org/wiki/Limassol_Castle" },
+    ],
+  },
+  {
+    id: "kouris-dam", region: "limassol", types: ["nature"], lat: 34.72706, lng: 32.91841, fee: "free", uc: true,
+    posts: [ig("CUW3IhZtpcG", "uniquecyprus_", "2021-09-28", false)],
+    sources: [
+      { name: "Wikipedia — Kouris Dam", url: "https://en.wikipedia.org/wiki/Kouris_Dam" },
+      { name: "Water Development Department — Dams of Cyprus (2001)", url: "https://moi.gov.cy/moa/wdd/wdd.nsf/All/C2222DC8B06E274AC2258385002E81F5/$file/Dams%20of%20Cyprus%202001.pdf" },
+      { name: "Cyprus Mail — Reservoir levels over double from same time last year (2026-08-24)", url: "https://cyprus-mail.com/2026/08/24/reservoir-levels-over-double-from-same-time-last-year" },
+    ],
+  },
+  {
+    id: "st-raphael-beach", region: "limassol", types: ["beach", "stay"], lat: 34.71283, lng: 33.16739, fee: null, link: { kind: "dp", path: "st-raphael" }, uc: true,
+    posts: [ig("CSpCVX2Ngcr", "uniquecyprus_", "2021-08-16", false)],
+    sources: [
+      { name: "straphael.com — St Raphael Resort", url: "https://www.straphael.com/" },
+      { name: "St Raphael online shop — Day Pass", url: "https://shop.straphael.com/hotel-services/p/day-pass" },
+      { name: "Oyster — St Raphael Resort", url: "https://www.oyster.com/cyprus/hotels/st-raphael-resort/" },
+    ],
+  },
+  {
+    id: "avdimou", region: "limassol", types: ["village", "beach"], lat: 34.69585, lng: 32.76208, fee: "free", uc: true,
+    posts: [ig("CKrfjOen0cl", "uniquecyprus_", "2021-01-30", false)],
+    sources: [
+      { name: "Wikipedia — Avdimou", url: "https://en.wikipedia.org/wiki/Avdimou" },
+      { name: "Cyprus Alive — Avdimou", url: "https://cyprusalive.com/village/limassol-avdimou" },
+    ],
+  },
+  {
+    id: "eptagoneia", region: "limassol", types: ["village"], lat: 34.84675, lng: 33.15839, fee: "free", uc: true,
+    posts: [ig("CKmHFkmH18h", "uniquecyprus_", "2021-01-28", false)],
+    sources: [
+      { name: "Wikipedia — Eptagoneia", url: "https://en.wikipedia.org/wiki/Eptagoneia" },
+      { name: "Cyprus Alive — Eptagoneia", url: "https://www.cyprusalive.com/village/limassol-eptagoneia" },
+      { name: "OpenStreetMap — Eptagoneia", url: "https://www.openstreetmap.org/node/268703931" },
+    ],
+  },
+  {
+    id: "ladys-mile", region: "limassol", types: ["beach"], lat: 34.62042, lng: 33.00427, fee: "free", uc: true,
+    posts: [ig("CKJ-DnBhjus", "uniquecyprus_", "2021-01-17", false)],
+    sources: [
+      { name: "Visit Cyprus — Lady's Mile Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/lady-s-mile-beach/" },
+      { name: "Wikipedia — Limassol Salt Lake", url: "https://en.wikipedia.org/wiki/Limassol_Salt_Lake" },
+    ],
+  },
+  {
+    id: "moni", region: "limassol", types: ["village", "church"], lat: 34.73799, lng: 33.202, fee: "free", uc: true,
+    posts: [ig("CKD1wwmhZRW", "uniquecyprus_", "2021-01-15", false)],
+    sources: [
+      { name: "Wikipedia — Moni, Cyprus", url: "https://en.wikipedia.org/wiki/Moni,_Cyprus" },
+      { name: "Cyprus Alive — Moni", url: "https://cyprusalive.com/village/limassol-moni" },
+    ],
+  },
+  {
+    id: "episkopi-limassol", region: "limassol", types: ["village"], lat: 34.67043, lng: 32.90186, fee: "free", uc: true,
+    posts: [ig("CKBo4fnhdPU", "uniquecyprus_", "2021-01-14", false)],
+    sources: [
+      { name: "Wikipedia — Episkopi, Limassol", url: "https://en.wikipedia.org/wiki/Episkopi,_Limassol" },
+      { name: "Visit Cyprus — Kourion Archaeological Site", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/" },
+      { name: "Department of Antiquities — News", url: "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLnews_en/DMLnews_en?OpenDocument" },
+    ],
+  },
+  {
+    id: "amara-limassol", region: "limassol", types: ["stay"], lat: 34.71356, lng: 33.1554, fee: null, link: { kind: "dp", path: "amara" }, uc: true,
+    posts: [ig("CW5MLMuDue4", "uniquecyprus_", "2021-11-30", true)],
+    sources: [
+      { name: "amarahotel.com — leisure and pools", url: "https://www.amarahotel.com/leisure/" },
+      { name: "amarahotel.com — contact us", url: "https://www.amarahotel.com/contact-us/" },
+    ],
+  },
+  {
+    id: "zero-sei-limassol", region: "limassol", types: ["food"], lat: 34.68641, lng: 33.0588, fee: null,
+    posts: [ig("DIijuKQtNBJ", "natasha.makar0va", "2025-04-17", true)],
+    sources: [
+      { name: "Wolt — Zero Sei Trattoria", url: "https://wolt.com/en/cyp/limassol/restaurant/zero-sei-trattoria" },
+      { name: "Tripadvisor — Zero Sei Trattoria", url: "https://www.tripadvisor.com/Restaurant_Review-d27811792" },
+    ],
+  },
+  {
+    id: "pissouri", region: "limassol", types: ["village"], lat: 34.67116, lng: 32.70203, fee: "free",
+    posts: [ig("C8gdNittVAG", "chooseyourcyprus", "2024-06-21", true)],
+    sources: [
+      { name: "Visit Cyprus — Pissouri village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pissouri-village-2/" },
+      { name: "Wikipedia — Pissouri", url: "https://en.wikipedia.org/wiki/Pissouri" },
+      { name: "Visit Cyprus — Pissouri Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pissouri-beach-blue-flag/" },
+    ],
+  },
+  {
+    id: "limassol-saturday-market", region: "limassol", types: ["food"], lat: 34.66941, lng: 33.02565, fee: "free",
+    posts: [ig("DaHja8GsFVp", "kipr_ekskursii", "2026-06-27", true), ig("C3wrUSuCudw", "kipr_ekskursii", "2024-02-24", true), ig("DEt1LwOMYK0", "kipr_ekskursii", "2025-01-11", true)],
+    sources: [
+      { name: "Tala News (from Philenews) — Limassol market change of location from 7 January 2023", url: "https://talanews.blogspot.com/2023/01/limassol-market-change-of-location-wef.html" },
+      { name: "CyLaw — Limassol Municipality market regulations (2022)", url: "https://www.cylaw.org/KDP/data/2022_1_489.pdf" },
+      { name: "OpenStreetMap — Limassol Saturday Market", url: "https://www.openstreetmap.org/node/12683712563" },
+    ],
+  },
+  {
+    id: "agios-epiktitos-tavern", region: "limassol", types: ["food"], lat: 34.74302, lng: 33.13129, fee: null,
+    posts: [ig("DKlr0dKN_0N", "chooseyourcyprus", "2025-06-06", true)],
+    sources: [
+      { name: "Cyprus Mail — Restaurant review: Ayios Epiktitos tavern, Limassol (2024-05-15)", url: "https://cyprus-mail.com/2024/05/15/restaurant-review-ayios-epiktitos-tavern-limassol" },
+      { name: "OpenStreetMap — Agios Epiktitos", url: "https://www.openstreetmap.org/node/11343167469" },
+      { name: "Wikipedia — Armenochori, Cyprus", url: "https://en.wikipedia.org/wiki/Armenochori,_Cyprus" },
+    ],
+  },
+  {
+    id: "leila-limassol", region: "limassol", types: ["food"], lat: 34.6863, lng: 33.05495, fee: null,
+    posts: [ig("DGm0daQM2zz", "kipr_ekskursii", "2025-02-27", true)],
+    sources: [
+      { name: "leila.cy — Leila, modern Georgian restaurant in Limassol", url: "https://leila.cy/" },
+      { name: "OpenStreetMap — Leila", url: "https://www.openstreetmap.org/node/2739109452" },
+    ],
+  },
+  {
+    id: "novikov-limassol", region: "limassol", types: ["food"], lat: 34.70341, lng: 33.10864, fee: null,
+    posts: [ig("DNnzNHbs4yg", "kipr_ekskursii", "2025-08-21", true)],
+    sources: [
+      { name: "novikovlimassol.com — Novikov Limassol", url: "https://novikovlimassol.com/" },
+      { name: "Cyprus Mail — Novikov Limassol celebrates Cypriot Easter traditions (2026-04-09)", url: "https://cyprus-mail.com/2026/04/09/novikov-limassol-celebrates-cypriot-easter-traditionswith-chef-elleni-katalanos" },
+      { name: "OpenStreetMap — Novikov", url: "https://www.openstreetmap.org/node/13279159850" },
+    ],
+  },
+  {
+    id: "tea-gallery-limassol", region: "limassol", types: ["food"], lat: 34.68003, lng: 33.05275, fee: null,
+    posts: [ig("DVAp9ybDGz2", "kipr_ekskursii", "2026-02-20", true)],
+    sources: [
+      { name: "teagallery.cy — About Tea Gallery Cyprus", url: "https://teagallery.cy/pages/about-us" },
+      { name: "OpenStreetMap — 28 Oktovriou 277 (Marina Court)", url: "https://www.openstreetmap.org/way/166683995" },
+    ],
+  },
+  {
+    id: "salone-limassol", region: "limassol", types: ["food"], lat: 34.68779, lng: 33.04648, fee: null,
+    posts: [ig("DZaS8r-M4io", "kipr_ekskursii", "2026-06-10", true)],
+    sources: [
+      { name: "Cyprus Mail — Restaurant review: Salone, Limassol (2024-08-07)", url: "https://cyprus-mail.com/2024/08/07/restaurant-review-salone-limassol" },
+      { name: "Wolt — Salone Pizza Pasta Bar", url: "https://wolt.com/en/cyp/limassol/restaurant/salone-pizza-pasta-bar" },
+      { name: "OpenStreetMap — Salone", url: "https://www.openstreetmap.org/node/13566584601" },
+    ],
+  },
+  {
+    id: "amathus-beach-hotel", region: "limassol", types: ["stay"], lat: 34.70919, lng: 33.13289, fee: null, link: { kind: "dp", path: "amathus-beach-hotel" },
+    posts: [ig("DZzAs4YKFBB", "chooseyourcyprus", "2026-06-19", true)],
+    sources: [
+      { name: "amathuslimassol.com — facilities and services", url: "https://www.amathuslimassol.com/luxury-facilities-services/" },
+      { name: "amathuslimassol.com — family beach, pool and waterslides", url: "https://www.amathuslimassol.com/family-vacations-cyprus/family-pool-waterslides/" },
+      { name: "Oyster — Amathus Beach Hotel Limassol", url: "https://oyster.com/cyprus/hotels/amathus-beach-hotel-limassol" },
+    ],
+  },
+  {
+    id: "cyprus-classic-motor-museum", region: "limassol", types: ["activity"], lat: 34.66561, lng: 32.99301, fee: 13,
+    posts: [ig("C3W50jUKKXB", "kipr_ekskursii", "2024-02-14", true)],
+    sources: [
+      { name: "Visit Cyprus — Cyprus Historic and Classic Motor Museum", url: "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-historic-and-classic-motor-museum/" },
+      { name: "OpenStreetMap — Cyprus Historic & Classic Motor Museum", url: "https://www.openstreetmap.org/node/4841547321" },
+    ],
+  },
+  {
+    id: "zapallo-bay", region: "limassol", types: ["beach", "nature"], lat: 34.66968, lng: 32.8524, fee: "free", uc: true,
+    posts: [ig("CKPGlxvhaPH", "uniquecyprus_", "2021-01-19", false)],
+    sources: [
+      { name: "Cyprus Mail — A path to the sea: trekking to tucked-away Zapalo beach (2021-05-27)", url: "https://cyprus-mail.com/2021/05/27/a-path-to-the-sea-trekking-to-tucked-away-zapalo-beach" },
+      { name: "Pissouri Bay Divers — Zapallo Bay", url: "https://pissouribaydivers.com/dives-packages/zapallo-bay" },
+      { name: "OpenStreetMap — Zapalo bay", url: "https://www.openstreetmap.org/node/9069994217" },
+    ],
+  },
+  {
+    id: "vouni", region: "troodos", types: ["village"], lat: 34.82436, lng: 32.83384, fee: "free", uc: true,
+    posts: [ig("Ca4zsketjXm", "uniquecyprus_", "2022-03-09", false), ig("CTufjRCtJJd", "uniquecyprus_", "2021-09-12", false)],
+    sources: [
+      { name: "Cyprus Alive — Vouni", url: "https://cyprusalive.com/village/limassol-vouni" },
+      { name: "OpenStreetMap — Vouni", url: "https://www.openstreetmap.org/node/292225161" },
+    ],
+  },
+  {
+    id: "gerovasa", region: "troodos", types: ["village", "nature"], lat: 34.81348, lng: 32.74641, fee: "free", uc: true,
+    posts: [ig("CKecAuBHbs7", "uniquecyprus_", "2021-01-25", false)],
+    sources: [
+      { name: "Wikipedia — Gerovasa", url: "https://en.wikipedia.org/wiki/Gerovasa" },
+      { name: "Cyprus Alive — Gerovasa", url: "https://cyprusalive.com/village/limassol-gerovasa" },
+      { name: "Cyprus Mail — Terra Cypria claims works continue at Trozena (2026-07-25)", url: "https://cyprus-mail.com/2026/07/25/terra-cypria-claims-works-continue-at-trozena-local-authority-says-construction-stopped" },
+    ],
+  },
+  {
+    id: "vasa-koilaniou", region: "troodos", types: ["village"], lat: 34.83368, lng: 32.79173, fee: "free",
+    posts: [ig("DJLhQNFsRVw", "chooseyourcyprus", "2025-05-02", true)],
+    sources: [
+      { name: "Visit Cyprus — Vasa Koilaniou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/vasa-koilaniou-village-2/" },
+      { name: "Wikipedia — Vasa Koilaniou", url: "https://en.wikipedia.org/wiki/Vasa_Koilaniou" },
+    ],
+  },
+  {
+    id: "lofou", region: "troodos", types: ["village"], lat: 34.8159, lng: 32.87542, fee: "free",
+    posts: [ig("C_CrHaJN_RW", "chooseyourcyprus", "2024-08-23", true)],
+    sources: [
+      { name: "Visit Cyprus — Lofou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/lofou-village-2/" },
+      { name: "Wikipedia — Lofou", url: "https://en.wikipedia.org/wiki/Lofou" },
+    ],
+  },
+  {
+    id: "alona", region: "troodos", types: ["village"], lat: 34.93378, lng: 33.04003, fee: "free", uc: true,
+    posts: [ig("CY6Vnact1ln", "uniquecyprus_", "2022-01-19", false)],
+    sources: [
+      { name: "Visit Cyprus — Alona village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/alona-village-2/" },
+      { name: "Wikipedia — Alona, Cyprus", url: "https://en.wikipedia.org/wiki/Alona,_Cyprus" },
+    ],
+  },
+  {
+    id: "platres", region: "troodos", types: ["village"], lat: 34.88862, lng: 32.86486, fee: "free", uc: true,
+    posts: [ig("CY3r9PBNszZ", "uniquecyprus_", "2022-01-18", false)],
+    sources: [
+      { name: "Visit Cyprus — Platres village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/platres-village-2/" },
+      { name: "Wikipedia — Platres", url: "https://en.wikipedia.org/wiki/Platres" },
+      { name: "Department of Forests — Closed nature trails in Troodos from 17 December 2026 (gov.cy, in Greek)", url: "https://www.gov.cy/georgia-agrotiki-anaptyxi-perivallon/anakoinosi-tou-tmimatos-dason-anaforika-me-kleista-monopatia-meletis-tis-fysis/" },
+    ],
+  },
+  {
+    id: "pedoulas", region: "troodos", types: ["village", "church"], lat: 34.96739, lng: 32.82877, fee: "free", uc: true,
+    posts: [ig("CYZLowNNV0p", "uniquecyprus_", "2022-01-06", false)],
+    sources: [
+      { name: "Visit Cyprus — Pedoulas village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pedoulas-village-2/" },
+      { name: "Wikipedia — Pedoulas", url: "https://en.wikipedia.org/wiki/Pedoulas" },
+      { name: "Wikipedia — Painted Churches in the Troodos Region", url: "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region" },
+    ],
+  },
+  {
+    id: "corner-mill-kakopetria", region: "troodos", types: ["food", "history"], lat: 34.9894, lng: 32.90162, fee: null, link: { kind: "food", path: "troodos/mylos-the-mill" }, uc: true,
+    posts: [ig("CU4vj2QNTnK", "uniquecyprus_", "2021-10-11", false)],
+    sources: [
+      { name: "CyprusNet — The Mill Hotel (history of the mill)", url: "https://cyprusnet.com/the-mill-hotel" },
+      { name: "The Mill Hotel, Kakopetria", url: "http://www.millhotelcyprus.com/" },
+      { name: "Cyprus Island — Kakopetria watermills", url: "https://cyprusisland.net/attractions/kakopetria-watermills" },
+    ],
+  },
+  {
+    id: "elia-bridge", region: "troodos", types: ["history", "nature"], lat: 34.89589, lng: 32.77425, fee: "free", uc: true,
+    posts: [ig("CNINzP0HX0G", "uniquecyprus_", "2021-04-01", false)],
+    sources: [
+      { name: "Department of Forests — Nature trails in state forests (gov.cy, in Greek)", url: "https://www.gov.cy/moa-fd/documents/forests-department-monopatia/" },
+      { name: "Department of Forests — Recreation sites map (trails and trailheads)", url: "https://experience.arcgis.com/experience/f1cebf423e374f6c8d948b265ccbd3ca" },
+      { name: "OpenStreetMap — Elia Medieval Bridge", url: "https://www.openstreetmap.org/node/291862793" },
+    ],
+  },
+  {
+    id: "tzelefos-bridge", region: "troodos", types: ["history", "nature"], lat: 34.88986, lng: 32.7472, fee: "free", uc: true,
+    posts: [ig("CKhB6hInUMs", "uniquecyprus_", "2021-01-26", false), ig("CKbvE5GHPQD", "uniquecyprus_", "2021-01-24", false)],
+    sources: [
+      { name: "Wikipedia — Diarizos River", url: "https://en.wikipedia.org/wiki/Diarizos_River" },
+      { name: "Visit Cyprus — Proposed itineraries (Deputy Ministry of Tourism, PDF)", url: "https://www.visitcyprus.com/wp-content/uploads/files/cruises/CYPRUS_ITINERARIES.pdf" },
+      { name: "Wikipedia (Greek) — Diarizos river", url: "https://el.wikipedia.org/wiki/%CE%94%CE%B9%CE%B1%CF%81%CE%AF%CE%B6%CE%BF%CF%82_%CF%80%CE%BF%CF%84%CE%B1%CE%BC%CF%8C%CF%82" },
+      { name: "Department of Forests — Nature trails in state forests (gov.cy, in Greek)", url: "https://www.gov.cy/moa-fd/documents/forests-department-monopatia/" },
+    ],
+  },
+  {
+    id: "linos-winery-omodos", region: "troodos", types: ["food"], lat: 34.8384, lng: 32.80941, fee: null,
+    posts: [ig("C5i62SaCd5z", "kipr_ekskursii", "2024-04-09", true)],
+    sources: [
+      { name: "Linos Winery — About us", url: "https://linoswinery.com/about-us/" },
+      { name: "Linos Winery — Visit us", url: "https://linoswinery.com/visit-us/" },
+      { name: "OpenStreetMap — Linos winery", url: "https://www.openstreetmap.org/way/1109015187" },
+    ],
+  },
+  {
+    id: "casale-panayiotis", region: "troodos", types: ["stay"], lat: 34.99326, lng: 32.82935, fee: null, link: { kind: "food", path: "troodos/byzantino-casale-panayiotis" },
+    posts: [ig("Da0HScXIz3b", "claudia.tafel", "2026-07-15", true), ig("DdY1cvEIJ7g", "claudia.tafel", "2026-09-17", true)],
+    sources: [
+      { name: "Casale Panayiotis — Myrianthousa Spa", url: "https://www.casalepanayiotis.com/spa" },
+      { name: "Casale Panayiotis — About us", url: "https://www.casalepanayiotis.com/our-story-1.md" },
+      { name: "Visit Cyprus — Kalopanagiotis village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/kalopanagiotis-village-2/" },
+    ],
+  },
+  {
+    id: "xyliatos-dam", region: "troodos", types: ["nature"], lat: 35.01051, lng: 33.03767, fee: "free",
+    posts: [ig("DXKMuSvxpg8", "estella.ch_", "2026-04-15", true), ig("DWs7mpiih-G", "chooseyourcyprus", "2026-04-04", true)],
+    sources: [
+      { name: "Visit Cyprus — Xyliatos nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/xyliatos-circular-lefkosia-nicosia-district-adelfoi-forest-nature-trail/" },
+      { name: "Department of Forests — Nature trails in state forests (gov.cy, in Greek)", url: "https://www.gov.cy/moa-fd/documents/forests-department-monopatia/" },
+      { name: "Wikipedia — Xyliatos", url: "https://en.wikipedia.org/wiki/Xyliatos" },
+    ],
+  },
+  {
+    id: "palaichori", region: "troodos", types: ["village", "church"], lat: 34.92276, lng: 33.09318, fee: "free",
+    posts: [ig("DUco8DfirAF", "chooseyourcyprus", "2026-02-06", true)],
+    sources: [
+      { name: "Visit Cyprus — Palaichori village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/palaichori-village-2/" },
+      { name: "Wikipedia — Palaichori Oreinis", url: "https://en.wikipedia.org/wiki/Palaichori_Oreinis" },
+      { name: "Wikipedia — Painted Churches in the Troodos Region", url: "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region" },
+    ],
+  },
+  {
+    id: "cyprus-railway-museum", region: "troodos", types: ["activity", "history"], lat: 35.04176, lng: 32.8936, fee: "free",
+    posts: [ig("C-mURL8Mwl5", "kipr_ekskursii", "2024-08-12", true)],
+    sources: [
+      { name: "Wikipedia — Evrychou (Cyprus Railway Museum)", url: "https://en.wikipedia.org/wiki/Evrychou" },
+      { name: "Cyprus Mail — Last stop Evrychou (2021-12-07)", url: "https://cyprus-mail.com/2021/12/07/last-stop-evrychou" },
+      { name: "Visit Cyprus — Cyprus Railway Museum (accessibility)", url: "https://www.visitcyprus.com/disabled-access-2/cyprus-railway-museum/" },
+      { name: "Wikipedia — Cyprus Government Railway", url: "https://en.wikipedia.org/wiki/Cyprus_Government_Railway" },
+    ],
+  },
+  {
+    id: "troodos-observatory", region: "troodos", types: ["activity"], lat: 34.92627, lng: 32.99894, fee: null,
+    posts: [ig("DBQQPzyM-wk", "kipr_ekskursii", "2024-10-17", true)],
+    sources: [
+      { name: "Wikipedia — Troodos Observatory", url: "https://en.wikipedia.org/wiki/Troodos_Observatory" },
+      { name: "Cyprus Mail — Cypriots are reaching for the stars at last (2026-03-01)", url: "https://cyprus-mail.com/2026/03/01/cypriots-are-reaching-for-the-stars-at-last" },
+      { name: "OpenStreetMap — Troodos Observatory", url: "https://www.openstreetmap.org/way/1321477435" },
+    ],
+  },
+  {
+    id: "agros", region: "troodos", types: ["village"], lat: 34.91651, lng: 33.01964, fee: "free",
+    posts: [ig("DScxTK8Ck4v", "chooseyourcyprus", "2025-12-19", true)],
+    sources: [
+      { name: "Visit Cyprus — Agros village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/agros-village-2/" },
+      { name: "Wikipedia — Agros, Cyprus", url: "https://en.wikipedia.org/wiki/Agros,_Cyprus" },
+    ],
+  },
+  {
+    id: "madari-fire-lookout", region: "troodos", types: ["nature"], lat: 34.95683, lng: 32.99561, fee: "free",
+    posts: [ig("DP6m_l-ClOE", "chooseyourcyprus", "2025-10-17", true)],
+    sources: [
+      { name: "Visit Cyprus — Doxa soi o Theos – Madari fire lookout nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/doxa-soi-o-theos-pyrofylakio-fire-lookout-station-madaris-linear-lefkosia-nicosia-district-adelfoi-forest-nature-trail/" },
+      { name: "Visit Cyprus — Teisia tis Madaris nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/teisia-tis-madaris-circular-lefkosia-nicosia-lemesos-limassol-districts-adelfoi-forest-nature-trail/" },
+      { name: "Department of Forests — Closed nature trails in Troodos from 17 December 2026 (gov.cy, in Greek)", url: "https://www.gov.cy/georgia-agrotiki-anaptyxi-perivallon/anakoinosi-tou-tmimatos-dason-anaforika-me-kleista-monopatia-meletis-tis-fysis/" },
+      { name: "OpenStreetMap — Madari Fire Lookout Station", url: "https://www.openstreetmap.org/node/2701249714" },
+    ],
+  },
+  {
+    id: "adventure-mountain-park", region: "troodos", types: ["activity"], lat: 34.95398, lng: 32.96328, fee: null,
+    posts: [ig("DcDUQatKRkj", "chooseyourcyprus", "2026-08-15", true)],
+    sources: [
+      { name: "Adventure Mountain Park", url: "https://www.adventuremountainpark.com/" },
+      { name: "Choose Your Cyprus — Adventure Mountain Park", url: "https://chooseyourcyprus.com/adventure-mountain-park-2/" },
+      { name: "Politis — Outdoor adventure parks in Cyprus (2025-12-22)", url: "https://www.en.politis.com.cy/culture/974305/outdoor-adventure-parks-in-cyprus-where-to-go-with-kids-beyond-the-beach" },
+    ],
+  },
+  {
+    id: "analiontas", region: "nicosia", types: ["village"], lat: 35.00748, lng: 33.29117, fee: "free", uc: true,
+    posts: [ig("CNk0noiHN1t", "uniquecyprus_", "2021-04-12", false)],
+    sources: [
+      { name: "Wikipedia — Analiontas", url: "https://en.wikipedia.org/wiki/Analiontas" },
+      { name: "Cyprus Highlights — Analiondas", url: "https://www.cyprushighlights.com/en/analiondas/" },
+      { name: "Wikipedia — Politiko (Tamassos)", url: "https://en.wikipedia.org/wiki/Politiko" },
+    ],
+  },
+  {
+    id: "agios-sozomenos", region: "nicosia", types: ["history", "church"], lat: 35.06526, lng: 33.4384, fee: "free", uc: true,
+    posts: [ig("CKuJx_fnHMF", "uniquecyprus_", "2021-01-31", false)],
+    sources: [
+      { name: "Wikipedia — Agios Sozomenos", url: "https://en.wikipedia.org/wiki/Agios_Sozomenos" },
+      { name: "Cyprus Island — Agios Mamas Church, Agios Sozomenos", url: "https://www.cyprusisland.net/cyprus-churches/agios-mamas-church-agios-sozomenos-village" },
+      { name: "OpenStreetMap — Agios Mamas (ruins)", url: "https://www.openstreetmap.org/way/1362058994" },
+    ],
+  },
+  {
+    id: "lazanias", region: "nicosia", types: ["village"], lat: 34.94893, lng: 33.17462, fee: "free",
+    posts: [ig("DM14yDLNuhV", "chooseyourcyprus", "2025-08-01", true)],
+    sources: [
+      { name: "Wikipedia — Lazanias", url: "https://en.wikipedia.org/wiki/Lazanias" },
+      { name: "Visit Nicosia — Machairas villages (PDF)", url: "https://www.visitnicosia.com.cy/wp-content/uploads/2024/02/Maxairoxoria-FINAL-revised.pdf" },
+      { name: "Department of Forests — Nature trails outside state forests (gov.cy)", url: "https://www.gov.cy/moa-fd/en/documents/forests-department-monopatia/" },
+    ],
+  },
+  {
+    id: "fikardou", region: "nicosia", types: ["village", "history"], lat: 34.95927, lng: 33.17148, fee: "free",
+    posts: [ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
+    sources: [
+      { name: "Visit Cyprus — Fikardou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/" },
+      { name: "Wikipedia — Fikardou", url: "https://en.wikipedia.org/wiki/Fikardou" },
+      { name: "Visit Nicosia — Machairas villages (PDF)", url: "https://www.visitnicosia.com.cy/wp-content/uploads/2024/02/Maxairoxoria-FINAL-revised.pdf" },
+    ],
+  },
+  {
+    id: "pattichio-park-larnaca", region: "larnaca", types: ["activity", "nature"], lat: 34.90605, lng: 33.62543, fee: "free",
+    posts: [ig("DcX7k6PtYj-", "natasha.makar0va", "2026-08-23", true)],
+    sources: [
+      { name: "Cyprus Mail — Larnaca's upgraded Pattichio Park opens to the public (2026-08-18)", url: "https://cyprus-mail.com/2026/08/18/larnacas-upgraded-pattichio-park-opens-to-the-public" },
+      { name: "OpenStreetMap — Pattihio Forest Park", url: "https://www.openstreetmap.org/way/21164138" },
+    ],
+  },
+  {
+    id: "ktima-erotokritos", region: "larnaca", types: ["food"], lat: 34.81148, lng: 33.32312, fee: null,
+    posts: [ig("DB-p6XvM8AQ", "kipr_ekskursii", "2024-11-04", true), ig("DShBQYOjcnz", "kipr_ekskursii", "2025-12-20", true)],
+    sources: [
+      { name: "Larnaka Region — Experience traditional olive oil production", url: "https://larnakaregion.com/news/experience-traditional-olive-oil-production" },
+      { name: "Cyprus Food Museum — Erotokritos Olive Oil", url: "https://www.cyprusfoodmuseum.com/en/products/erotokritos-olive-oil" },
+      { name: "Taste Cyprus — Erotokritos Olive Oil", url: "https://tastecyprus.com.cy/?p=2419" },
+    ],
+  },
+  {
+    id: "piyale-pasha-mackenzie", region: "larnaca", types: ["town", "beach"], lat: 34.89067, lng: 33.63801, fee: "free",
+    posts: [ig("C5aMF82t2Tz", "chooseyourcyprus", "2024-04-05", true), ig("DMj3CvCNHfX", "chooseyourcyprus", "2025-07-25", true)],
+    sources: [
+      { name: "Visit Cyprus — Mckenzie Beach (Blue Flag)", url: "https://www.visitcyprus.com/?p=470596" },
+      { name: "Politis — Four Blue Flags awarded to Larnaca beaches in 2026", url: "https://www.en.politis.com.cy/news/environment/1012007/four-blue-flags-awarded-to-larnaca-beaches-in-2026" },
+      { name: "OpenStreetMap — Mackenzie Beach", url: "https://www.openstreetmap.org/way/330714315" },
+    ],
+  },
+  {
+    id: "foinikoudes-larnaca", region: "larnaca", types: ["town", "beach"], lat: 34.9129, lng: 33.63868, fee: "free",
+    posts: [ig("DI5iqcttsJT", "chooseyourcyprus", "2025-04-25", true), ig("Dd_6dVbK2Xo", "chooseyourcyprus", "2026-10-02", true), ig("DPYG7vXikNZ", "chooseyourcyprus", "2025-10-03", true)],
+    sources: [
+      { name: "Visit Cyprus — Foinikoudes Beach (Blue Flag)", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/foinikoudes-beach-blue-flag/" },
+      { name: "Larnaka Region — Foinikoudes (Palm Tree) Promenade", url: "https://larnakaregion.com/foinikoudes-promenade" },
+      { name: "Politis — Four Blue Flags awarded to Larnaca beaches in 2026", url: "https://www.en.politis.com.cy/news/environment/1012007/four-blue-flags-awarded-to-larnaca-beaches-in-2026" },
+    ],
+  },
+  {
+    id: "camel-park-mazotos", region: "larnaca", types: ["activity"], lat: 34.80009, lng: 33.50758, fee: 8,
+    posts: [ig("DaFDTRiqgyc", "chooseyourcyprus", "2026-06-26", true)],
+    sources: [
+      { name: "Camel Park Mazotos — home", url: "https://camel-park.com/" },
+      { name: "Camel Park Mazotos — tickets", url: "https://camel-park.com/tickets/" },
+      { name: "Camel Park Mazotos — opening hours", url: "https://camel-park.com/opening-hours/" },
+    ],
+  },
+  {
+    id: "theta-mediterranean", region: "larnaca", types: ["food"], lat: 34.81671, lng: 33.60257, fee: null,
+    posts: [ig("C8d0Z3QCWZa", "kipr_ekskursii", "2024-06-20", true)],
+    sources: [
+      { name: "Theta Mediterranean — official site", url: "https://www.thetamediterranean.com/" },
+      { name: "Cyprus Mail — Restaurant review: Theta, Pervolia, Larnaca (2023)", url: "https://cyprus-mail.com/2023/06/15/restaurant-review-theta-pervolia-larnaca" },
+      { name: "OpenStreetMap — Theta Mediterranean", url: "https://www.openstreetmap.org/?mlat=34.81671&mlon=33.60257#map=17/34.81671/33.60257" },
+    ],
+  },
+  {
+    id: "agios-georgios-mavrovouniou", region: "larnaca", types: ["church"], lat: 35.01513, lng: 33.63299, fee: "free",
+    posts: [ig("DPGE7DqCnN9", "chooseyourcyprus", "2025-09-26", true)],
+    sources: [
+      { name: "Cyprus Highlights — Holy Monastery of Ayios George at Mavrovouni", url: "https://www.cyprushighlights.com/en/?p=31656" },
+      { name: "Cyprus 1833 (Harokopio University) — Ottoman survey entry", url: "https://cyprus1833.hua.gr/en/geographicObject/5667/" },
+      { name: "OpenStreetMap — Monastery of Saint George (Mavrovouni)", url: "https://www.openstreetmap.org/node/6868603938" },
+    ],
+  },
+  {
+    id: "skarinou", region: "larnaca", types: ["village"], lat: 34.82111, lng: 33.35583, fee: "free",
+    posts: [ig("Dc5WyDosMAV", "chooseyourcyprus", "2026-09-04", true)],
+    sources: [
+      { name: "Wikipedia — Skarinou", url: "https://en.wikipedia.org/wiki/Skarinou" },
+      { name: "Cyprus Island — Skarinou", url: "https://cyprusisland.net/cyprus-villages/larnaca/skarinou" },
+      { name: "Larnaka Region — Golden Donkeys Farm", url: "https://larnakaregion.com/news/golden-donkeys-farm-furry-friends-family-fun-tradition" },
+    ],
+  },
+  {
+    id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true,
+    posts: [ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
+    sources: [
+      { name: "MUSAN — official site, FAQ", url: "https://musan.com.cy/faq/" },
+      { name: "MUSAN — Snorkelling & freediving", url: "https://musan.com.cy/snorkeling-freediving/" },
+      { name: "Jason deCaires Taylor — Museum of Underwater Sculpture Ayia Napa", url: "https://underwatersculpture.com/projects/ayia-napa-musan/" },
+      { name: "OpenStreetMap — MUSAN visitor point", url: "https://www.openstreetmap.org/node/9091715417" },
+    ],
+  },
+  {
+    id: "potamos-liopetriou", region: "ayia-napa", types: ["town", "nature"], lat: 34.97065, lng: 33.89988, fee: "free", uc: true,
+    posts: [ig("CMDCtWFHCv3", "uniquecyprus_", "2021-03-05", false), ig("CX8kEipte58", "uniquecyprus_", "2021-12-26", false)],
+    sources: [
+      { name: "Visit Cyprus — Fishing Shelters & Small Harbours", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/marinas-fishing-harbors/fishing-shelters-small-harbours/" },
+      { name: "Visit Cyprus — Liopetri village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/liopetri-village-2/" },
+      { name: "Department of Fisheries — The fishing shelters of Cyprus (2017, PDF)", url: "https://publications.gov.cy/assets/user/publications/2017/2017_135/GEORG_ALIEIAS_Ta%20alieutika%20katafygia%20tis%20Kiprou_GR_EN.pdf" },
+      { name: "Cyprus Mail — Liopetri fishing shelter and an old familiar story (2026-05-18)", url: "https://cyprus-mail.com/2026/05/18/liopetri-fishing-shelter-and-an-old-familiar-story" },
+    ],
+  },
+  {
+    id: "makronissos-beach", region: "ayia-napa", types: ["beach", "history"], lat: 34.98285, lng: 33.95507, fee: "free",
+    posts: [ig("C6QRg3bNPzN", "chooseyourcyprus", "2024-04-26", true), ig("DYY2eg2O2rs", "kipr_ekskursii", "2026-05-15", true)],
+    sources: [
+      { name: "Visit Cyprus — Makronisos Beach – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/makronisos-beach-blue-flag/" },
+      { name: "Visit Cyprus — Makronissos Tombs", url: "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/" },
+      { name: "OpenStreetMap — Makronissos Beach", url: "https://www.openstreetmap.org/way/244069500" },
+    ],
+  },
+  {
+    id: "skoutari-beach", region: "ayia-napa", types: ["beach"], lat: 35.05504, lng: 34.0162, fee: "free",
+    posts: [ig("DKBp59yNzUm", "chooseyourcyprus", "2025-05-23", true)],
+    sources: [
+      { name: "Visit Cyprus — Skoutarospilioi Beach – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/skoutarospilioi-beach-blue-flag/" },
+      { name: "OpenStreetMap — Skoutari Beach", url: "https://www.openstreetmap.org/relation/8311055" },
+    ],
+  },
+  {
+    id: "cavo-maris-protaras", region: "ayia-napa", types: ["stay", "food"], lat: 35.00073, lng: 34.06391, fee: null,
+    posts: [ig("DLJuuzgtMW3", "chooseyourcyprus", "2025-06-20", true), ig("C96k4uQNRUc", "chooseyourcyprus", "2024-07-26", true), ig("DbxM2kyq8Mb", "chooseyourcyprus", "2026-08-07", true)],
+    sources: [
+      { name: "Cavo Maris Beach Hotel — official site", url: "https://www.cavomaris.com/" },
+      { name: "Cavo Maris — Wine & Dine", url: "https://cavomaris.com/wine-dine/" },
+      { name: "Cavo Maris — Our location", url: "https://cavomaris.com/our-location/" },
+      { name: "Cyprus Mail — Cavo Maris reopening March 24 (2026-03-09)", url: "https://cyprus-mail.com/2026/03/09/cavo-maris-reopening-march-24" },
+    ],
+  },
+  {
+    id: "cliff-bar-konnos", region: "ayia-napa", types: ["nightlife"], lat: 34.98476, lng: 34.06858, fee: null,
+    posts: [ig("DcsbyLKI8kc", "claudia.tafel", "2026-08-30", true)],
+    sources: [
+      { name: "OpenStreetMap — Cliff Bar", url: "https://www.openstreetmap.org/way/444663084" },
+      { name: "Visit Cyprus — Konnos Bay – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/" },
+    ],
+  },
+  {
+    id: "ocean-aquarium-protaras", region: "ayia-napa", types: ["activity"], lat: 35.04763, lng: 34.01844, fee: null,
+    posts: [ig("Da7G15KqFyv", "chooseyourcyprus", "2026-07-17", true)],
+    sources: [
+      { name: "Protaras Ocean Aquarium — opening hours", url: "https://protarasaquarium.com/opening-hours/" },
+      { name: "Protaras Ocean Aquarium — our animals", url: "https://protarasaquarium.com/our-animals/" },
+      { name: "Protaras Ocean Aquarium — location and directions", url: "https://protarasaquarium.com/location-directions/" },
+      { name: "OpenStreetMap — Protaras Ocean Aquarium", url: "https://www.openstreetmap.org/way/81256976" },
+    ],
+  },
+  {
+    id: "waterworld-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98598, lng: 33.94303, fee: null,
+    posts: [ig("C8yemDFtgFi", "chooseyourcyprus", "2024-06-28", true)],
+    sources: [
+      { name: "WaterWorld Waterpark — official site", url: "https://www.waterworldwaterpark.com/" },
+      { name: "OpenStreetMap — WaterWorld", url: "https://www.openstreetmap.org/way/76372599" },
+    ],
+  },
+  {
+    id: "landa-beach", region: "ayia-napa", types: ["beach"], lat: 34.98743, lng: 33.95833, fee: "free",
+    posts: [ig("C_4vv7WtAP1", "chooseyourcyprus", "2024-09-13", true)],
+    sources: [
+      { name: "Visit Cyprus — Landa Beach – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/landa-beach-blue-flag/" },
+      { name: "OpenStreetMap — Landa Golden Beach", url: "https://www.openstreetmap.org/way/5918217" },
+    ],
+  },
+  {
+    id: "ayia-napa-sculpture-park", region: "ayia-napa", types: ["activity"], lat: 34.98568, lng: 34.017, fee: "free",
+    posts: [ig("C7YWzjPIjsZ", "chooseyourcyprus", "2024-05-24", true)],
+    sources: [
+      { name: "Visit Cyprus — Agia Napa Sculpture Park / Park of Mediterranean Plants, Cacti and Succulents", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agia-napa-sculpture-park-park-of-mediterranean-plants-cacti-and-succulents/" },
+      { name: "OpenStreetMap — Ayia Napa Municipality Sculpture Park", url: "https://www.openstreetmap.org/node/4464814997" },
+    ],
+  },
+  {
+    id: "fish-house-ayia-napa", region: "ayia-napa", types: ["food"], lat: 34.9815, lng: 34.00197, fee: null, link: { kind: "food", path: "ayia-napa/fish-house-ayia-napa" },
+    posts: [ig("DLtx4U6tMc9", "chooseyourcyprus", "2025-07-04", true)],
+    sources: [
+      { name: "CyprusAlive — Fish House Ayia Napa", url: "https://www.cyprusalive.com/town/fish-house-ayia-napa" },
+      { name: "What's On Cyprus — Fish House Restaurant (2025-08-13)", url: "https://whatsoncy.com/2025/08/13/fish-house-restaurant-ayia-napa-2025/" },
+      { name: "OpenStreetMap — Fish House", url: "https://www.openstreetmap.org/node/6515454285" },
+    ],
+  },
+  {
+    id: "konnos-bay", region: "ayia-napa", types: ["beach"], lat: 34.98378, lng: 34.06916, fee: "free",
+    posts: [ig("DZg-2ODq6br", "chooseyourcyprus", "2026-06-12", true)],
+    sources: [
+      { name: "Visit Cyprus — Konnos Bay – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/" },
+      { name: "Visit Cyprus — Konnoi — Cyclops Cave trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/konnoi-cyclops-cave-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/" },
+      { name: "OpenStreetMap — Konnos beach", url: "https://www.openstreetmap.org/way/974127539" },
+    ],
+  },
+  {
+    id: "riva-beachouse", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.97831, lng: 33.94069, fee: null,
+    posts: [{ ...ig("Da4WBjzI3V5", "rivabeachouse", "", true), own: true }],
+    sources: [
+      { name: "Riva Beachouse — official site", url: "https://www.rivabeachouse.com/" },
+      { name: "Ayia Napa Marina — Dining & entertainment", url: "https://marinaayianapa.com/commercial-village/dining-entertainment/" },
+      { name: "Cyprus Mail — Riva Beach House by Frame reopens for summer 2025 (2025-05-27)", url: "https://cyprus-mail.com/2025/05/27/riva-beach-house-by-frame-reopens-for-the-summer-season-2025-in-ayia-napa-marina-on-may-29" },
+    ],
+  },
+  {
+    id: "kavo-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.98459, lng: 34.01276, fee: null,
+    posts: [{ ...ig("DfrsrckRcY9", "kavo.ayianapa", "", true), own: true }],
+    sources: [
+      { name: "Kavo Beach Bar — official site", url: "https://kavoayianapa.com/" },
+      { name: "CyprusAlive — The ultimate summer hotspot in Ayia Napa", url: "https://www.cyprusalive.com/to-apolyto-kalokairino-hotspot-sthn-agia-napa" },
+      { name: "OpenStreetMap — KAVO", url: "https://www.openstreetmap.org/node/4934404122" },
     ],
   },
 ];

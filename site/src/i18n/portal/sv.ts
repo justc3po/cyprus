@@ -30,6 +30,8 @@ export const portalSv = {
       p: (o: { n: S; towns: S; from: S }) => `${o.n} hotell i ${o.towns} städer säljer en dag vid poolen eller stranden utan rum, från ${o.from} per vuxen. Hotellen gav oss priserna per telefon; en del bara på förfrågan.` },
     bikes: { k: "Skoter & fyrhjulingar", h: "Skotrar, fyrhjulingar och buggies", s: (_n: S) => "uthyrare", cta: "Alla uthyrare",
       p: (o: { n: S; towns: S }) => `${o.n} uthyrare i ${o.towns} städer: priser, depositioner och vilket körkort de kräver, plus reglerna för att köra på Cypern.` },
+    hikes: { k: "Vandring", h: "Leder från skogen till havet", s: (_n: S) => "leder", cta: "Alla leder",
+      p: (o: { n: S; areas: S; open: S }) => `${o.n} naturstigar från listorna hos Cyperns skogsdepartement och turistministerium, i ${o.areas} områden: längd, gångtid, svårighetsgrad och starten på Google Maps. Just nu är ${o.open} öppna; de flesta lederna i Troodos stänger över vintern.` },
     byTown: "Per stad",
     byArea: "Per område",
     from: (x: S) => `från ${x}`,
@@ -43,7 +45,9 @@ export const portalSv = {
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} hotell där du kan tillbringa en dag vid poolen eller på stranden, från ${from} per vuxen.` },
     /** n: places on the places-to-visit page */
-    places: { d: (n: S) => `${n} platser från de mest sedda reelsen om Cypern: stränder, raviner, ruiner och byar, med punkten på kartan.` },
+    places: { d: (n: S) => `${n} platser från de mest sedda reelsen om Cypern: stränder, byar, ruiner, tavernor, hotell och beach clubs, med punkten på kartan.` },
+    /** n: trails on the hikes page */
+    hikes: { d: (n: S) => `${n} naturstigar från Troodos till Kap Greco: längd, tid, svårighetsgrad och vilka som är öppna.` },
     best: "Bästa restiden",
     sea: "Vattentemperatur",
   },
@@ -77,6 +81,7 @@ export const portalSv = {
     dpIn: (n: S) => `Dagspass på hotell i ${n}`,
     /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
     placesIn: (n: S) => `Sevärt: ${n}`,
+    hikesIn: (n: S) => `Vandring: ${n}`,
     dpFrom: (p: S) => `från ${p} per vuxen`,
   },
   monthsH: "Planera efter månad",
@@ -97,6 +102,7 @@ export const portalSv = {
     "town-larnaca": "Det medeltida fortet vid strandpromenaden i Larnaca",
     "town-ayia-napa": "Fiskebåtar i hamnen i Ayia Napa",
     "town-omodos": "En kyrka och stenhus i byn Omodos",
+    "hikes-akamas": "Akamaskusten sedd från en vandringsled ovanför havet",
     "places-kourion": "Den antika teatern i Kourion ovanför havet nära Limassol",
     "cape-greco-caves": "Havsgrottor vid Kap Greko",
     "daypass-coral-bay-pool": "En hotellpool med palmer vid havet i Coral Bay nära Pafos",

@@ -32,6 +32,8 @@ export const portalHu = {
       p: (o: { n: S; towns: S; from: S }) => `${o.n} szálloda ${o.towns} városban árul egy napot a medencéjénél vagy a strandján szoba nélkül, felnőttenként ${o.from}-tól. Az árakat a szállodák telefonon adták meg; néhány csak kérésre.` },
     bikes: { k: "Motorok és quadok", h: "Robogók, quadok és buggyk", s: (_n: S) => "kölcsönző", cta: "Az összes kölcsönző",
       p: (o: { n: S; towns: S }) => `${o.n} kölcsönző ${o.towns} városban: árak, kauciók és a kért jogosítvány, valamint a ciprusi közlekedés szabályai.` },
+    hikes: { k: "Túrázás", h: "Ösvények az erdőtől a tengerig", s: (_n: S) => "ösvény", cta: "Az összes ösvény",
+      p: (o: { n: S; areas: S; open: S }) => `${o.n} tanösvény a ciprusi Erdészeti Hivatal és a Turisztikai Minisztérium listáiról, ${o.areas} tájegységben: hossz, menetidő, nehézség és a kiindulópont a Google Térképen. Most ${o.open} van nyitva; a Troodos ösvényeinek többségét télen lezárják.` },
     byTown: "Városonként",
     byArea: "Tájegységenként",
     from: (x: S) => `${x}-tól`,
@@ -45,7 +47,9 @@ export const portalHu = {
     /** n: hotels; from: the lowest adult price ("25 €"), so it takes "-tól" */
     daypass: { d: (n: S, from: S) => `${n} szálloda, ahol egy napot tölthet a medencénél vagy a strandon, felnőttenként ${from}-tól.` },
     /** n: places on the places-to-visit page */
-    places: { d: (n: S) => `${n} hely a Ciprusról szóló legnézettebb reelekből: strandok, szurdokok, romok és falvak, a térképen megjelölt ponttal.` },
+    places: { d: (n: S) => `${n} hely a Ciprusról szóló legnézettebb reelekből: strandok, falvak, romok, tavernák, szállodák és strandklubok, a térképen megjelölt ponttal.` },
+    /** n: trails on the hikes page */
+    hikes: { d: (n: S) => `${n} tanösvény a Troodos-hegységtől Cape Greko környékéig: hossz, menetidő, nehézség és hogy melyik van nyitva.` },
     best: "Mikor érdemes utazni",
     sea: "Vízhőmérséklet",
   },
@@ -81,6 +85,7 @@ export const portalHu = {
     dpIn: (n: S) => `Szállodai napijegyek: ${n}`,
     /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
     placesIn: (n: S) => `Látnivalók: ${n}`,
+    hikesIn: (n: S) => `Túrázás: ${n}`,
     dpFrom: (p: S) => `felnőttenként ${p}-tól`,
   },
   monthsH: "Hónapról hónapra",
@@ -101,6 +106,7 @@ export const portalHu = {
     "town-larnaca": "Larnaca középkori erődje a tengerparton",
     "town-ayia-napa": "Halászhajók Ayia Napa kikötőjében",
     "town-omodos": "Templom és kőházak Omodos faluban",
+    "hikes-akamas": "Az Akamas-félsziget partja egy tenger fölötti túraösvényről",
     "places-kourion": "Kourion ókori színháza a tenger fölött, Limassol közelében",
     "cape-greco-caves": "Cape Greko tengeri barlangjai",
     "daypass-coral-bay-pool": "Szállodai medence pálmafákkal a tengerparton: Coral Bay, Paphos közelében",

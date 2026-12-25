@@ -1,0 +1,8 @@
+---
+import HikesView from "../../views/HikesView.astro";
+import { HIKES_PUB } from "../../lib/hikes";
+export function getStaticPaths() {
+  return HIKES_PUB.length ? [{ params: { path: undefined } }] : [];
+}
+---
+<HikesView lang="en" />

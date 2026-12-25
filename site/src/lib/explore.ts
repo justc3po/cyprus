@@ -7,9 +7,10 @@ import { F as FOOD, RESTAURANTS, TOWNS, inTown, tt, urlFood, urlTown } from "./f
 import { B, BIKE_PAGES, BTOWNS, COMPANIES, bt, inBTown, urlBikes, urlBTown } from "./bikes";
 import { DP, DP_PAGES, DP_TOWNS, HOTELS, eur, inDpTown, urlDp } from "./daypass";
 import { PL, SPOTS_PUB, inRegion, regionNear, urlPlaces } from "./places";
+import { HK, HIKES_PUB, hikesIn, hikeRegionNear, urlHikes } from "./hikes";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "rent" | "food" | "bikes" | "dp";
+export type Section = "weather" | "places" | "hikes" | "rent" | "food" | "bikes" | "dp";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -50,6 +51,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(p && r
       ? { section: "places", href: `${urlPlaces(lang)}#area-${r}`, title: h.explore.placesIn(PL[lang].ui.regions[r]), desc: PL[lang].index.count(F2(inRegion(r).length)), local: true }
       : { section: "places", href: urlPlaces(lang), title: PL[lang].index.h1, desc: h.entries.places.d(F2(SPOTS_PUB.length)), local: false });
+  }
+
+  // Hikes (an area of the page when a trail starts near the place)
+  if (HK[lang] && HIKES_PUB.length) {
+    const r = p ? hikeRegionNear(p) : undefined;
+    push(p && r
+      ? { section: "hikes", href: `${urlHikes(lang)}#area-${r}`, title: h.explore.hikesIn(HK[lang].ui.regions[r]), desc: HK[lang].index.count(F2(hikesIn(r).length)), local: true }
+      : { section: "hikes", href: urlHikes(lang), title: HK[lang].index.h1, desc: h.entries.hikes.d(F2(HIKES_PUB.length)), local: false });
   }
 
   // Car rental

@@ -30,6 +30,8 @@ export const portalDe = {
       p: (o: { n: S; towns: S; from: S }) => `${o.n} Hotels in ${o.towns} Städten verkaufen einen Tag am Pool oder Strand ohne Zimmer, ab ${o.from} pro Erwachsenem. Die Preise nannten uns die Hotels am Telefon; manche nur auf Anfrage.` },
     bikes: { k: "Roller & Quads", h: "Roller, Quads und Buggys", s: (_n: S) => "Verleiher", cta: "Alle Verleiher",
       p: (o: { n: S; towns: S }) => `${o.n} Verleiher in ${o.towns} Städten: Preise, Kautionen und der verlangte Führerschein, dazu die Regeln für das Fahren auf Zypern.` },
+    hikes: { k: "Wandern", h: "Wege vom Wald bis ans Meer", s: (_n: S) => "Wanderwege", cta: "Alle Wanderwege",
+      p: (o: { n: S; areas: S; open: S }) => `${o.n} Naturpfade aus den Listen des Forstamts und des Tourismusministeriums Zyperns, in ${o.areas} Regionen: Länge, Gehzeit, Schwierigkeit und der Start auf Google Maps. Geöffnet sind derzeit ${o.open}; die meisten Wege im Troodos sind im Winter gesperrt.` },
     byTown: "Nach Städten",
     byArea: "Nach Regionen",
     from: (x: S) => `ab ${x}`,
@@ -43,7 +45,9 @@ export const portalDe = {
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${n} ${one(n) ? "Hotel, in dem" : "Hotels, in denen"} man einen Tag am Pool oder am Strand verbringen kann, ab ${from} pro Erwachsenem.` },
     /** n: places on the places-to-visit page */
-    places: { d: (n: S) => `${n} Orte aus den meistgesehenen Reels über Zypern: Strände, Schluchten, Ruinen und Dörfer, mit dem Punkt auf der Karte.` },
+    places: { d: (n: S) => `${n} Orte aus den meistgesehenen Reels über Zypern: Strände, Dörfer, Ruinen, Tavernen, Hotels und Beach Clubs, mit dem Punkt auf der Karte.` },
+    /** n: trails on the hikes page */
+    hikes: { d: (n: S) => `${n} Naturpfade vom Troodos bis Kap Greco: Länge, Gehzeit, Schwierigkeit und welche offen sind.` },
     best: "Beste Reisezeit",
     sea: "Wassertemperatur",
   },
@@ -77,6 +81,7 @@ export const portalDe = {
     dpIn: (n: S) => `Day Passes für Hotels in ${n}`,
     /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
     placesIn: (n: S) => `Sehenswertes: ${n}`,
+    hikesIn: (n: S) => `Wandern: ${n}`,
     dpFrom: (p: S) => `ab ${p} pro Erwachsenem`,
   },
   monthsH: "Nach Monaten planen",
@@ -97,6 +102,7 @@ export const portalDe = {
     "town-larnaca": "Die mittelalterliche Festung von Larnaka an der Uferpromenade",
     "town-ayia-napa": "Fischerboote im Hafen von Ayia Napa",
     "town-omodos": "Eine Kirche und Steinhäuser im Dorf Omodos",
+    "hikes-akamas": "Die Küste von Akamas, von einem Wanderweg über dem Meer gesehen",
     "places-kourion": "Das antike Theater von Kourion über dem Meer bei Limassol",
     "cape-greco-caves": "Meereshöhlen am Kap Greko",
     "daypass-coral-bay-pool": "Ein Hotelpool mit Palmen am Meer in Coral Bay bei Paphos",

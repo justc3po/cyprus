@@ -1,0 +1,9 @@
+---
+import HikesView from "../../../views/HikesView.astro";
+import { HK_LANGS, HIKES_PUB } from "../../../lib/hikes";
+import type { Lang } from "../../../lib/climate";
+export function getStaticPaths() {
+  return HIKES_PUB.length ? HK_LANGS.filter((l) => l !== "en").map((lang) => ({ params: { lang, path: undefined } })) : [];
+}
+---
+<HikesView lang={Astro.params.lang as Lang} />

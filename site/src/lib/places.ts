@@ -16,7 +16,7 @@ export const PL_LANGS = LANGS.filter((l) => PL[l.code]).map((l) => l.code);
 
 /** Areas west to east along the coast, then the mountains and the capital, as the filter buttons show them. */
 export const REGIONS: Region[] = ["latchi", "paphos", "troodos", "limassol", "larnaca", "nicosia", "ayia-napa"];
-export const TYPES: SpotType[] = ["beach", "nature", "history", "village", "church"];
+export const TYPES: SpotType[] = ["beach", "nature", "history", "village", "church", "town", "food", "stay", "nightlife", "activity"];
 export const SPOTS_PUB: Spot[] = PL_LANGS.length ? SPOTS.filter((s) => PL_LANGS.every((l) => PL[l].spots[s.id])) : [];
 export const inRegion = (r: Region) => SPOTS_PUB.filter((s) => s.region === r);
 export const st = (s: Spot, lang: Lang) => PL[lang].spots[s.id] as SpotText;

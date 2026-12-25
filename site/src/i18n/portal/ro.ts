@@ -40,6 +40,8 @@ export const portalRo = {
       p: (o: { n: S; towns: S; from: S }) => `${nr(o.n, "hotel", "hoteluri")} în ${o.towns} orașe vând o zi la piscină sau pe plajă fără cameră, de la ${o.from} de adult. Prețurile ni le-au dat hotelurile la telefon; unele doar la cerere.` },
     bikes: { k: "Moto și ATV", h: "Scutere, ATV-uri și buggy", s: (_n: S) => "companii", cta: "Toate companiile",
       p: (o: { n: S; towns: S }) => `${nr(o.n, "companie", "companii")} de închiriere în ${o.towns} orașe: prețuri, garanții și permisul cerut, plus regulile de condus în Cipru.` },
+    hikes: { k: "Drumeții", h: "Trasee din pădure până la mare", s: (_n: S) => "trasee", cta: "Toate traseele",
+      p: (o: { n: S; areas: S; open: S }) => `${nr(o.n, "traseu", "trasee")} din listele Departamentului Pădurilor și ale Ministerului Turismului din Cipru, în ${o.areas} zone: lungime, durată, dificultate și punctul de plecare pe Google Maps. Acum ${nr(o.open, "traseu este deschis", "trasee sunt deschise")}; majoritatea traseelor din Troodos se închid iarna.` },
     byTown: "Pe orașe",
     byArea: "Pe zone",
     from: (x: S) => `de la ${x}`,
@@ -53,7 +55,9 @@ export const portalRo = {
     /** n: hotels; from: the lowest adult price */
     daypass: { d: (n: S, from: S) => `${nr(n, "hotel", "hoteluri")} unde poți petrece o zi la piscină sau pe plajă, de la ${from} de adult.` },
     /** n: places on the places-to-visit page */
-    places: { d: (n: S) => `${nr(n, "loc", "locuri")} din cele mai văzute reels despre Cipru: plaje, chei, ruine și sate, cu punctul pe hartă.` },
+    places: { d: (n: S) => `${nr(n, "loc", "locuri")} din cele mai văzute reels despre Cipru: plaje, sate, ruine, taverne, hoteluri și beach cluburi, cu punctul pe hartă.` },
+    /** n: trails on the hikes page */
+    hikes: { d: (n: S) => `${nr(n, "traseu", "trasee")} de drumeție de la Troodos la Capul Greco: lungime, durată, dificultate și care sunt deschise.` },
     best: "Cea mai bună perioadă",
     sea: "Temperatura mării",
   },
@@ -87,6 +91,7 @@ export const portalRo = {
     dpIn: (n: S) => `Day pass la hotelurile din ${n}`,
     /** n: area name as the places page shows it ("Paphos", "Latchi & Akamas") */
     placesIn: (n: S) => `Ce să vezi: ${n}`,
+    hikesIn: (n: S) => `Drumeții: ${n}`,
     dpFrom: (p: S) => `de la ${p} de adult`,
   },
   monthsH: "Planifică pe luni",
@@ -107,6 +112,7 @@ export const portalRo = {
     "town-larnaca": "Fortul medieval din Larnaca, pe malul mării",
     "town-ayia-napa": "Bărci de pescuit în portul din Ayia Napa",
     "town-omodos": "O biserică și case de piatră în satul Omodos",
+    "hikes-akamas": "Coasta Akamas văzută de pe un traseu de drumeție deasupra mării",
     "places-kourion": "Teatrul antic din Kourion, deasupra mării, lângă Limassol",
     "cape-greco-caves": "Peșteri marine la Capul Greco",
     "daypass-coral-bay-pool": "O piscină de hotel cu palmieri lângă mare, în Coral Bay, aproape de Paphos",

@@ -11,7 +11,7 @@ export interface IgPost {
   id: string;
   /** account that posted it */
   by: string;
-  /** ISO date of the post */
+  /** ISO date of the post; empty when it is not known (the date is then not shown) */
   date: string;
   /** the restaurant's own account (true) or a guest / blogger (false) */
   own: boolean;

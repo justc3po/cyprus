@@ -5,6 +5,7 @@ import { T, KEY_PLACES, PLACES, PERIOD, nm, urlHome, urlMonth, urlPlace, urlPort
 import { LANGS } from "../i18n";
 import { urlMethod, urlSea, urlBest, urlAbout } from "../lib/pages";
 import { A as ABOUT, ABOUT_ON } from "../lib/about";
+import { HK, HREGIONS, HIKES_PUB, hikesIn, ht as hkt, hikeMaps, urlHikes, indexV as hkV } from "../lib/hikes";
 import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, statsFor, deepFor } from "../lib/rental";
 import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, STATS_ON, STATS_PATH } from "../lib/food";
 import { FS, vals, OSM_DATE } from "../lib/foodStats";
@@ -79,6 +80,12 @@ export const GET: APIRoute = ({ site }) => {
       "## Places to visit",
       `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
       ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(`${urlPlaces("en")}#${s.id}`)}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
+    ] : []),
+    ...(HIKES_PUB.length ? [
+      "",
+      "## Hiking trails",
+      `- [${HK.en.index.h1}](${a(urlHikes("en"))}): ${HK.en.index.desc(hkV("en"))}`,
+      ...HREGIONS.flatMap((r) => hikesIn(r).map((x) => `  - [${hkt(x, "en").name}](${a(`${urlHikes("en")}#${x.id}`)}): ${HK.en.ui.regions[r]}; ${x.km} km, ${x.difficulty}${x.status.kind === "open" ? "" : `, ${x.status.kind} since ${x.status.since}`} ([start](${hikeMaps(x)}))`)),
     ] : []),
     "",
     "## Data",
