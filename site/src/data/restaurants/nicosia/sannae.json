@@ -14,7 +14,29 @@
   "ig": "sannae_restaurant",
   "phone": "+357 22 255258",
   "price": "€€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhQTxSRocmL",
+      "by": "sannae_restaurant",
+      "date": "2026-12-22",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "Dfo2zBSCAze",
+      "by": "sannae_restaurant",
+      "date": "2026-11-12",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DfWzDEWIXQ3",
+      "by": "sannae_restaurant",
+      "date": "2026-11-05",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "review",
@@ -45,6 +67,12 @@
       "name": "CyprusEats",
       "url": "https://cypruseats.com/venue/sannae-restaurant",
       "date": "2026-12-25"
+    },
+    {
+      "kind": "own",
+      "name": "Sannae on Instagram",
+      "url": "https://www.instagram.com/sannae_restaurant/",
+      "date": "2026-12"
     }
   ],
   "checked": "2026-12-25",
@@ -55,7 +83,7 @@
       "desc": "Sannae, central Nicosia: Latin American dishes with Japanese touches, grilled over charcoal on a robata, in a courtyard hidden from the street. Since 2025.",
       "lead": "A restaurant on Andrea Michalakopoulou Street in central Nicosia, opened in late 2025 by the team behind Ivory All Day Concept, with chef Caesar Sidorencu. The cooking starts from Latin America, borrows from Japan and the Mediterranean, and much of it is done over charcoal on a robata grill.",
       "cuisine": "Latin American with Japanese touches; robata grill",
-      "season": "All year; dinner, days vary",
+      "season": "All year; dinner, days vary; lunch on Sundays",
       "body": [
         {
           "h": "Who is behind it",
@@ -79,13 +107,17 @@
         {
           "h": "Prices, hours and wine dinners",
           "p": [
-            "In December 2025 starters cost €6–18 and mains €13–36.50. At first Sannae served dinner Monday to Saturday from 7 to 11:30 pm and lunch on Sundays from noon to 5 pm; a 2026 listing on CyprusEats shows dinner Tuesday to Saturday only, so check by phone on 22 255258.",
+            "In December 2025 starters cost €6–18 and mains €13–36.50. At first Sannae served dinner Monday to Saturday from 7 to 11:30 pm and lunch on Sundays from noon to 5 pm; a 2026 listing on CyprusEats shows dinner Tuesday to Saturday only. According to its own Instagram, Sunday lunch has been back since 1 November 2026; listings still differ on Mondays, so check by phone on 22 255258.",
             "On 1 December 2026 the restaurant held its first wine dinner: steaks and robata-grilled meats with Greek wines chosen with the wine merchant Alithinos, at €80 a head (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "A bowl of lobster ramen set on the wooden table, with noodles lifted from the broth.",
+        "Dfo2zBSCAze": "Sliced picanha from the robata grill on a wooden board, with charred broccolini.",
+        "DfWzDEWIXQ3": "A split-screen reel of the kitchen at work: cooks at the grill, plating at the pass and the street front."
+      },
+      "photosText": "The restaurant posts a lobster ramen for the table, picanha from the robata and its kitchen at work.",
       "faq": [
         {
           "q": "What is a robata grill?",
@@ -97,7 +129,7 @@
         },
         {
           "q": "When is Sannae open?",
-          "a": "It serves dinner from 7 pm to 11:30 pm. Listings differ on Mondays and Sunday lunch, so call 22 255258 before going."
+          "a": "It serves dinner from 7 pm to 11:30 pm, and according to its own Instagram, Sunday lunch has been back since November 2026. Listings differ on Mondays, so call 22 255258 before going."
         },
         {
           "q": "Where is Sannae?",
@@ -111,7 +143,7 @@
       "desc": "Sannae в центре Никосии: латиноамериканские блюда с японскими нотами, приготовленные на углях на гриле робата, во дворике, скрытом от улицы. С 2025 года.",
       "lead": "Ресторан на улице Andrea Michalakopoulou в центре Никосии, который в конце 2025 года открыла команда Ivory All Day Concept вместе с шефом Цезарем Сидоренку. Кухня отталкивается от Латинской Америки, заимствует у Японии и Средиземноморья, и многое здесь готовят на углях на гриле робата.",
       "cuisine": "Латиноамериканская с японскими нотами; гриль робата",
-      "season": "Круглый год; ужин, дни работы различаются",
+      "season": "Круглый год; ужин, дни работы различаются; по воскресеньям обед",
       "body": [
         {
           "h": "Кто стоит за рестораном",
@@ -135,13 +167,17 @@
         {
           "h": "Цены, часы работы и винные ужины",
           "p": [
-            "В декабре 2025 года закуски стоили 6–18 €, основные блюда — 13–36,50 €. Сначала Sannae подавал ужины с понедельника по субботу с 19:00 до 23:30 и обеды по воскресеньям с 12:00 до 17:00; в каталоге CyprusEats 2026 года указаны только ужины со вторника по субботу, так что уточните по телефону 22 255258.",
+            "В декабре 2025 года закуски стоили 6–18 €, основные блюда — 13–36,50 €. Сначала Sannae подавал ужины с понедельника по субботу с 19:00 до 23:30 и обеды по воскресеньям с 12:00 до 17:00; в каталоге CyprusEats 2026 года указаны только ужины со вторника по субботу. По данным собственного Instagram ресторана, воскресные обеды вернулись с 1 ноября 2026 года; насчёт понедельников каталоги по-прежнему расходятся, так что уточните по телефону 22 255258.",
             "1 декабря 2026 года ресторан провёл первый винный ужин: стейки и мясо с робаты с греческими винами, подобранными вместе с виноторговцем Alithinos, по 80 € с человека (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Миска рамена с лобстером на деревянном столе; лапшу поднимают из бульона.",
+        "Dfo2zBSCAze": "Нарезанная пиканья с гриля робата на деревянной доске с брокколини, обожжённым на огне.",
+        "DfWzDEWIXQ3": "Рилс на разделённом экране о работе кухни: повара у гриля, сборка блюд на раздаче и фасад со стороны улицы."
+      },
+      "photosText": "Ресторан выкладывает рамен с лобстером на компанию, пиканью с робаты и свою кухню за работой.",
       "faq": [
         {
           "q": "Что такое гриль робата?",
@@ -153,7 +189,7 @@
         },
         {
           "q": "Когда работает Sannae?",
-          "a": "Ужин подают с 19:00 до 23:30. Данные о понедельниках и воскресных обедах в каталогах расходятся, так что перед визитом позвоните по телефону 22 255258."
+          "a": "Ужин подают с 19:00 до 23:30, а по данным собственного Instagram ресторана, с ноября 2026 года вернулись воскресные обеды. Данные о понедельниках в каталогах расходятся, так что перед визитом позвоните по телефону 22 255258."
         },
         {
           "q": "Где находится Sannae?",
@@ -167,7 +203,7 @@
       "desc": "Sannae i centrala Nicosia: latinamerikanska rätter med japanska inslag, grillade över träkol på en robata, på en gård som inte syns från gatan. Sedan 2025.",
       "lead": "En restaurang på Andrea Michalakopoulou Street i centrala Nicosia, öppnad i slutet av 2025 av teamet bakom Ivory All Day Concept, med kocken Caesar Sidorencu. Matlagningen utgår från Latinamerika och lånar från Japan och Medelhavet, och mycket av den sker över träkol på en robatagrill.",
       "cuisine": "Latinamerikanskt med japanska inslag; robatagrill",
-      "season": "Året runt; middag, dagarna varierar",
+      "season": "Året runt; middag, dagarna varierar; lunch på söndagar",
       "body": [
         {
           "h": "Vem som står bakom",
@@ -191,13 +227,17 @@
         {
           "h": "Priser, öppettider och vinmiddagar",
           "p": [
-            "I december 2025 kostade förrätterna 6–18 € och huvudrätterna 13–36,50 €. I början serverade Sannae middag måndag till lördag kl. 19–23.30 och lunch på söndagar kl. 12–17; en listning från 2026 på CyprusEats visar middag bara tisdag till lördag, så ring och kontrollera på 22 255258.",
+            "I december 2025 kostade förrätterna 6–18 € och huvudrätterna 13–36,50 €. I början serverade Sannae middag måndag till lördag kl. 19–23.30 och lunch på söndagar kl. 12–17; en listning från 2026 på CyprusEats visar middag bara tisdag till lördag. Enligt restaurangens eget Instagram är söndagslunchen tillbaka sedan den 1 november 2026; om måndagar skiljer sig listningarna fortfarande, så ring och kontrollera på 22 255258.",
             "Den 1 december 2026 höll restaurangen sin första vinmiddag: biffar och robatagrillat kött med grekiska viner utvalda tillsammans med vinhandlaren Alithinos, för 80 € per person (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "En skål hummerramen på träbordet, med nudlar som lyfts ur buljongen.",
+        "Dfo2zBSCAze": "Skivad picanha från robatagrillen på en träbräda, med svedd broccolini.",
+        "DfWzDEWIXQ3": "En reel med delad skärm från köket i arbete: kockar vid grillen, upplägg vid passet och fasaden mot gatan."
+      },
+      "photosText": "Restaurangen lägger upp en hummerramen för hela bordet, picanha från robatan och köket i arbete.",
       "faq": [
         {
           "q": "Vad är en robatagrill?",
@@ -209,7 +249,7 @@
         },
         {
           "q": "När har Sannae öppet?",
-          "a": "Middag serveras kl. 19–23.30. Listningarna skiljer sig åt om måndagar och söndagslunch, så ring 22 255258 innan du går dit."
+          "a": "Middag serveras kl. 19–23.30, och enligt restaurangens eget Instagram är söndagslunchen tillbaka sedan november 2026. Listningarna skiljer sig åt om måndagar, så ring 22 255258 innan du går dit."
         },
         {
           "q": "Var ligger Sannae?",
@@ -223,7 +263,7 @@
       "desc": "Sannae, în centrul Nicosiei: preparate latino-americane cu accente japoneze, gătite pe cărbuni la robata, într-o curte ascunsă de stradă. Deschis din 2025.",
       "lead": "Un restaurant pe strada Andrea Michalakopoulou, în centrul Nicosiei, deschis la sfârșitul lui 2025 de echipa din spatele Ivory All Day Concept, cu bucătarul-șef Caesar Sidorencu. Bucătăria pornește din America Latină, împrumută din Japonia și din Mediterana, iar mare parte din ea se face pe cărbuni, pe un grătar robata.",
       "cuisine": "Latino-americană cu accente japoneze; grătar robata",
-      "season": "Tot anul; cină, zilele variază",
+      "season": "Tot anul; cină, zilele variază; prânz duminica",
       "body": [
         {
           "h": "Cine e în spate",
@@ -247,13 +287,17 @@
         {
           "h": "Prețuri, program și cine cu vin",
           "p": [
-            "În decembrie 2025, aperitivele costau 6–18 €, iar felurile principale 13–36,50 €. La început, Sannae servea cina de luni până sâmbătă, de la 19:00 la 23:30, și prânzul duminica, de la 12:00 la 17:00; o fișă din 2026 de pe CyprusEats arată cină doar de marți până sâmbătă, așa că verifică la telefon, la 22 255258.",
+            "În decembrie 2025, aperitivele costau 6–18 €, iar felurile principale 13–36,50 €. La început, Sannae servea cina de luni până sâmbătă, de la 19:00 la 23:30, și prânzul duminica, de la 12:00 la 17:00; o fișă din 2026 de pe CyprusEats arată cină doar de marți până sâmbătă. Potrivit Instagramului propriu al restaurantului, prânzul de duminică a revenit din 1 noiembrie 2026; în privința zilei de luni fișele diferă în continuare, așa că verifică la telefon, la 22 255258.",
             "Pe 1 decembrie 2026, restaurantul a organizat prima cină cu vin: fripturi și carne la robata, cu vinuri grecești alese împreună cu negustorul de vinuri Alithinos, la 80 € de persoană (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Un bol de ramen cu homar pus pe masa de lemn, cu tăiței ridicați din supă.",
+        "Dfo2zBSCAze": "Picanha feliată de pe grătarul robata, pe un platou de lemn, cu broccolini rumeniți la flacără.",
+        "DfWzDEWIXQ3": "Un reel cu ecran împărțit din bucătăria în plin serviciu: bucătari la grătar, farfurii aranjate la pass și fațada dinspre stradă."
+      },
+      "photosText": "Restaurantul postează un ramen cu homar pentru toată masa, picanha de pe robata și bucătăria în plin serviciu.",
       "faq": [
         {
           "q": "Ce e un grătar robata?",
@@ -265,7 +309,7 @@
         },
         {
           "q": "Când e deschis Sannae?",
-          "a": "Servește cina de la 19:00 la 23:30. Fișele diferă în privința zilei de luni și a prânzului de duminică, așa că sună la 22 255258 înainte să mergi."
+          "a": "Servește cina de la 19:00 la 23:30, iar potrivit propriului Instagram, prânzul de duminică a revenit din noiembrie 2026. Fișele diferă în privința zilei de luni, așa că sună la 22 255258 înainte să mergi."
         },
         {
           "q": "Unde se află Sannae?",
@@ -279,7 +323,7 @@
       "desc": "Sannae, centre de Nicosie : plats latino-américains aux touches japonaises, grillés au charbon sur un robata, dans une cour cachée de la rue. Depuis 2025.",
       "lead": "Un restaurant de la rue Andrea Michalakopoulou, au centre de Nicosie, ouvert fin 2025 par l'équipe d'Ivory All Day Concept, avec le chef Caesar Sidorencu. La cuisine part de l'Amérique latine, emprunte au Japon et à la Méditerranée, et une grande partie se fait au charbon de bois sur un grill robata.",
       "cuisine": "Latino-américaine aux touches japonaises ; grill robata",
-      "season": "Toute l'année ; dîner, jours variables",
+      "season": "Toute l'année ; dîner, jours variables ; déjeuner le dimanche",
       "body": [
         {
           "h": "Qui est derrière",
@@ -303,13 +347,17 @@
         {
           "h": "Prix, horaires et dîners vins",
           "p": [
-            "En décembre 2025, les entrées coûtaient 6–18 € et les plats 13–36,50 €. Au départ, Sannae servait le dîner du lundi au samedi de 19 h à 23 h 30 et le déjeuner le dimanche de midi à 17 h ; une fiche CyprusEats de 2026 n'indique que le dîner, du mardi au samedi : vérifiez par téléphone au 22 255258.",
+            "En décembre 2025, les entrées coûtaient 6–18 € et les plats 13–36,50 €. Au départ, Sannae servait le dîner du lundi au samedi de 19 h à 23 h 30 et le déjeuner le dimanche de midi à 17 h ; une fiche CyprusEats de 2026 n'indique que le dîner, du mardi au samedi. D'après son propre Instagram, le déjeuner du dimanche est de retour depuis le 1er novembre 2026 ; pour le lundi, les fiches divergent toujours : vérifiez par téléphone au 22 255258.",
             "Le 1er décembre 2026, le restaurant a organisé son premier dîner vins : steaks et viandes grillées au robata avec des vins grecs choisis avec le caviste Alithinos, à 80 € par personne (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Un bol de ramen au homard posé sur la table en bois, avec des nouilles qu'on soulève du bouillon.",
+        "Dfo2zBSCAze": "De la picanha tranchée, cuite au grill robata, sur une planche en bois avec des broccolini saisis à la flamme.",
+        "DfWzDEWIXQ3": "Un reel en écran partagé de la cuisine en plein service : cuisiniers au grill, dressage au passe et façade côté rue."
+      },
+      "photosText": "Le restaurant publie un ramen au homard à partager, de la picanha au robata et sa cuisine en plein service.",
       "faq": [
         {
           "q": "Qu'est-ce qu'un grill robata ?",
@@ -321,7 +369,7 @@
         },
         {
           "q": "Quand Sannae est-il ouvert ?",
-          "a": "Il sert le dîner de 19 h à 23 h 30. Les fiches diffèrent pour le lundi et le déjeuner du dimanche : appelez le 22 255258 avant d'y aller."
+          "a": "Il sert le dîner de 19 h à 23 h 30 et, d'après son propre Instagram, le déjeuner du dimanche est de retour depuis novembre 2026. Les fiches diffèrent pour le lundi : appelez le 22 255258 avant d'y aller."
         },
         {
           "q": "Où se trouve Sannae ?",
@@ -335,7 +383,7 @@
       "desc": "Sannae, Nicosia központja: latin-amerikai ételek japán beütéssel, faszénen, robatán grillezve, egy az utcáról nem látható udvarban. 2025 óta.",
       "lead": "Étterem az Andrea Michalakopoulou utcában, Nicosia központjában, amelyet 2025 végén nyitott az Ivory All Day Concept mögött álló csapat, Caesar Sidorencu séffel. A konyha Latin-Amerikából indul, japán és mediterrán elemeket kölcsönöz, és sok étel faszénen, robatagrillen készül.",
       "cuisine": "Latin-amerikai japán beütéssel; robatagrill",
-      "season": "Egész évben; vacsora, változó napokon",
+      "season": "Egész évben; vacsora, változó napokon; vasárnap ebéd",
       "body": [
         {
           "h": "Kik állnak mögötte",
@@ -359,13 +407,17 @@
         {
           "h": "Árak, nyitvatartás és borvacsorák",
           "p": [
-            "2025 decemberében az előételek 6–18 €, a főételek 13–36,50 € között voltak. Kezdetben a Sannae hétfőtől szombatig 19-től 23:30-ig szolgált fel vacsorát, vasárnap pedig déltől 17 óráig ebédet; a CyprusEats egy 2026-os adatlapja csak keddtől szombatig mutat vacsorát, ezért érdemes telefonon ellenőrizni a 22 255258-as számon.",
+            "2025 decemberében az előételek 6–18 €, a főételek 13–36,50 € között voltak. Kezdetben a Sannae hétfőtől szombatig 19-től 23:30-ig szolgált fel vacsorát, vasárnap pedig déltől 17 óráig ebédet; a CyprusEats egy 2026-os adatlapja csak keddtől szombatig mutat vacsorát. Az étterem saját Instagramja szerint 2026. november 1-je óta ismét van vasárnapi ebéd; a hétfőről továbbra is eltérnek az adatlapok, ezért érdemes telefonon ellenőrizni a 22 255258-as számon.",
             "2026. december 1-jén az étterem megtartotta első borvacsoráját: steakek és robatán grillezett húsok az Alithinos borkereskedővel közösen kiválasztott görög borokkal, fejenként 80 €-ért (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Egy tál homáros ramen a faasztalon, a levesből kiemelt tésztával.",
+        "Dfo2zBSCAze": "Szeletelt picanha a robatagrillről fatálon, lángon pirított broccolinivel.",
+        "DfWzDEWIXQ3": "Osztott képernyős reel a működő konyháról: szakácsok a grillnél, tálalás a kiadópultnál és az utcai homlokzat."
+      },
+      "photosText": "Az étterem posztol egy egész asztalnak szánt homáros rament, picanhát a robatáról és a működő konyháját.",
       "faq": [
         {
           "q": "Mi az a robatagrill?",
@@ -377,7 +429,7 @@
         },
         {
           "q": "Mikor van nyitva a Sannae?",
-          "a": "Vacsorát 19-től 23:30-ig szolgál fel. A hétfőről és a vasárnapi ebédről eltérnek az adatlapok, ezért indulás előtt hívja a 22 255258-as számot."
+          "a": "Vacsorát 19-től 23:30-ig szolgál fel, és saját Instagramja szerint 2026 novembere óta ismét van vasárnapi ebéd. A hétfőről eltérnek az adatlapok, ezért indulás előtt hívja a 22 255258-as számot."
         },
         {
           "q": "Hol található a Sannae?",
@@ -391,7 +443,7 @@
       "desc": "Sannae w centrum Nikozji: dania latynoamerykańskie z japońskimi akcentami, z węglowego grilla robata, na dziedzińcu ukrytym przed ulicą. Od 2025 roku.",
       "lead": "Restauracja przy ulicy Andrea Michalakopoulou w centrum Nikozji, otwarta pod koniec 2025 roku przez zespół stojący za Ivory All Day Concept; szefem kuchni jest Caesar Sidorencu. Kuchnia wychodzi od Ameryki Łacińskiej, czerpie z Japonii i basenu Morza Śródziemnego, a wiele dań przygotowuje się na węglu drzewnym na grillu robata.",
       "cuisine": "Latynoamerykańska z japońskimi akcentami; grill robata",
-      "season": "Cały rok; kolacje, dni otwarcia się różnią",
+      "season": "Cały rok; kolacje, dni otwarcia się różnią; w niedziele lunch",
       "body": [
         {
           "h": "Kto za nią stoi",
@@ -415,13 +467,17 @@
         {
           "h": "Ceny, godziny i kolacje z winem",
           "p": [
-            "W grudniu 2025 roku przystawki kosztowały 6–18 €, a dania główne 13–36,50 €. Na początku Sannae podawała kolacje od poniedziałku do soboty od 19:00 do 23:30, a w niedziele lunch od 12:00 do 17:00; wpis z 2026 roku w serwisie CyprusEats podaje kolacje tylko od wtorku do soboty, więc lepiej zadzwonić pod numer 22 255258.",
+            "W grudniu 2025 roku przystawki kosztowały 6–18 €, a dania główne 13–36,50 €. Na początku Sannae podawała kolacje od poniedziałku do soboty od 19:00 do 23:30, a w niedziele lunch od 12:00 do 17:00; wpis z 2026 roku w serwisie CyprusEats podaje kolacje tylko od wtorku do soboty. Według własnego Instagrama restauracji niedzielny lunch wrócił od 1 listopada 2026 roku; co do poniedziałków katalogi nadal się różnią, więc lepiej zadzwonić pod numer 22 255258.",
             "1 grudnia 2026 roku restauracja zorganizowała swoją pierwszą kolację z winem: steki i mięsa z robaty z greckimi winami dobranymi wspólnie z dystrybutorem win Alithinos, za 80 € od osoby (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Miska ramenu z homarem na drewnianym stole, z makaronem uniesionym z bulionu.",
+        "Dfo2zBSCAze": "Pokrojona picanha z grilla robata na drewnianej desce, z opalanym broccolini.",
+        "DfWzDEWIXQ3": "Rolka z podzielonym ekranem pokazująca kuchnię przy pracy: kucharzy przy grillu, wydawanie talerzy na passie i front lokalu od ulicy."
+      },
+      "photosText": "Restauracja publikuje ramen z homarem na cały stół, picanhę z robaty i swoją kuchnię przy pracy.",
       "faq": [
         {
           "q": "Co to jest grill robata?",
@@ -433,7 +489,7 @@
         },
         {
           "q": "W jakich godzinach otwarta jest Sannae?",
-          "a": "Kolacje podaje od 19:00 do 23:30. Katalogi różnią się co do poniedziałków i niedzielnego lunchu, więc przed wizytą zadzwoń pod numer 22 255258."
+          "a": "Kolacje podaje od 19:00 do 23:30, a według jej własnego Instagrama od listopada 2026 roku wrócił niedzielny lunch. Katalogi różnią się co do poniedziałków, więc przed wizytą zadzwoń pod numer 22 255258."
         },
         {
           "q": "Gdzie jest Sannae?",
@@ -447,7 +503,7 @@
       "desc": "Sannae im Zentrum von Nikosia: lateinamerikanische Gerichte mit japanischen Akzenten vom Holzkohle-Robata, in einem von der Straße verborgenen Hof. Seit 2025.",
       "lead": "Ein Restaurant in der Andrea Michalakopoulou Street im Zentrum von Nikosia, Ende 2025 vom Team hinter Ivory All Day Concept eröffnet; Küchenchef ist Caesar Sidorencu. Die Küche geht von Lateinamerika aus, borgt bei Japan und dem Mittelmeer, und vieles wird über Holzkohle auf einem Robata-Grill gegart.",
       "cuisine": "Lateinamerikanisch mit japanischen Akzenten; Robata-Grill",
-      "season": "Ganzjährig; Abendessen, Tage unterschiedlich",
+      "season": "Ganzjährig; Abendessen, Tage unterschiedlich; sonntags Mittagessen",
       "body": [
         {
           "h": "Wer dahintersteht",
@@ -471,13 +527,17 @@
         {
           "h": "Preise, Öffnungszeiten und Weindinner",
           "p": [
-            "Im Dezember 2025 kosteten Vorspeisen 6–18 € und Hauptgerichte 13–36,50 €. Anfangs servierte das Sannae Abendessen Montag bis Samstag von 19 bis 23:30 Uhr und sonntags Mittagessen von 12 bis 17 Uhr; ein Eintrag von 2026 auf CyprusEats nennt nur Abendessen von Dienstag bis Samstag, also besser unter 22 255258 anrufen.",
+            "Im Dezember 2025 kosteten Vorspeisen 6–18 € und Hauptgerichte 13–36,50 €. Anfangs servierte das Sannae Abendessen Montag bis Samstag von 19 bis 23:30 Uhr und sonntags Mittagessen von 12 bis 17 Uhr; ein Eintrag von 2026 auf CyprusEats nennt nur Abendessen von Dienstag bis Samstag. Laut dem eigenen Instagram des Restaurants gibt es seit dem 1. November 2026 wieder sonntags Mittagessen; beim Montag unterscheiden sich die Verzeichnisse weiterhin, also besser unter 22 255258 anrufen.",
             "Am 1. Dezember 2026 veranstaltete das Restaurant sein erstes Weindinner: Steaks und Fleisch vom Robata mit griechischen Weinen, ausgewählt zusammen mit dem Weinhändler Alithinos, für 80 € pro Person (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Eine Schüssel Hummer-Ramen auf dem Holztisch, die Nudeln aus der Brühe gehoben.",
+        "Dfo2zBSCAze": "Aufgeschnittene Picanha vom Robata-Grill auf einem Holzbrett, mit angekohltem Broccolini.",
+        "DfWzDEWIXQ3": "Ein Split-Screen-Reel der Küche bei der Arbeit: Köche am Grill, Anrichten am Pass und die Fassade zur Straße."
+      },
+      "photosText": "Das Restaurant postet ein Hummer-Ramen für den ganzen Tisch, Picanha vom Robata und seine Küche bei der Arbeit.",
       "faq": [
         {
           "q": "Was ist ein Robata-Grill?",
@@ -489,7 +549,7 @@
         },
         {
           "q": "Wann hat das Sannae geöffnet?",
-          "a": "Abendessen gibt es von 19 bis 23:30 Uhr. Bei Montagen und dem Mittagessen am Sonntag unterscheiden sich die Verzeichnisse, daher vor dem Besuch unter 22 255258 anrufen."
+          "a": "Abendessen gibt es von 19 bis 23:30 Uhr, und laut seinem eigenen Instagram gibt es seit November 2026 wieder sonntags Mittagessen. Bei Montagen unterscheiden sich die Verzeichnisse, daher vor dem Besuch unter 22 255258 anrufen."
         },
         {
           "q": "Wo liegt das Sannae?",
@@ -503,7 +563,7 @@
       "desc": "Sannae στο κέντρο της Λευκωσίας: λατινοαμερικανικά πιάτα με ιαπωνικές πινελιές, στα κάρβουνα της robata, σε αυλή κρυμμένη από τον δρόμο. Από το 2025.",
       "lead": "Εστιατόριο στην οδό Andrea Michalakopoulou, στο κέντρο της Λευκωσίας, που άνοιξε στα τέλη του 2025 η ομάδα του Ivory All Day Concept, με σεφ τον Caesar Sidorencu. Η κουζίνα ξεκινά από τη Λατινική Αμερική, δανείζεται από την Ιαπωνία και τη Μεσόγειο, και μεγάλο μέρος της μαγειρεύεται στα κάρβουνα, σε ψησταριά robata.",
       "cuisine": "Λατινοαμερικανική με ιαπωνικές πινελιές· ψησταριά robata",
-      "season": "Όλο τον χρόνο· βραδινό, οι μέρες διαφέρουν",
+      "season": "Όλο τον χρόνο· βραδινό, οι μέρες διαφέρουν· μεσημεριανό την Κυριακή",
       "body": [
         {
           "h": "Ποιοι είναι πίσω του",
@@ -527,13 +587,17 @@
         {
           "h": "Τιμές, ωράριο και δείπνα κρασιού",
           "p": [
-            "Τον Δεκέμβριο του 2025 τα ορεκτικά κόστιζαν 6–18 € και τα κυρίως 13–36,50 €. Στην αρχή το Sannae σέρβιρε δείπνο Δευτέρα ως Σάββατο 19:00–23:30 και μεσημεριανό την Κυριακή 12:00–17:00· μια καταχώριση του 2026 στο CyprusEats δείχνει δείπνο μόνο Τρίτη ως Σάββατο, οπότε ρωτήστε στο τηλέφωνο 22 255258.",
+            "Τον Δεκέμβριο του 2025 τα ορεκτικά κόστιζαν 6–18 € και τα κυρίως 13–36,50 €. Στην αρχή το Sannae σέρβιρε δείπνο Δευτέρα ως Σάββατο 19:00–23:30 και μεσημεριανό την Κυριακή 12:00–17:00· μια καταχώριση του 2026 στο CyprusEats δείχνει δείπνο μόνο Τρίτη ως Σάββατο. Σύμφωνα με το ίδιο το Instagram του εστιατορίου, το κυριακάτικο μεσημεριανό επέστρεψε από την 1η Νοεμβρίου 2026· για τη Δευτέρα οι καταχωρίσεις εξακολουθούν να διαφέρουν, οπότε ρωτήστε στο τηλέφωνο 22 255258.",
             "Την 1η Δεκεμβρίου 2026 το εστιατόριο έκανε το πρώτο του δείπνο κρασιού: μπριζόλες και κρέατα ψημένα στη robata με ελληνικά κρασιά που επέλεξε μαζί με τον έμπορο κρασιών Alithinos, στα 80 € το άτομο (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "Ένα μπολ ράμεν με αστακό στο ξύλινο τραπέζι, με τα νουντλς να σηκώνονται από τον ζωμό.",
+        "Dfo2zBSCAze": "Πικάνια σε φέτες από τη σχάρα ρομπάτα σε ξύλινο πλατό, με καψαλισμένο μπροκολίνι.",
+        "DfWzDEWIXQ3": "Ένα reel σε διαιρεμένη οθόνη με την κουζίνα σε δράση: μάγειρες στη σχάρα, στήσιμο πιάτων στο πάσο και η πρόσοψη στον δρόμο."
+      },
+      "photosText": "Το εστιατόριο ανεβάζει ένα ράμεν με αστακό για όλο το τραπέζι, πικάνια από τη ρομπάτα και την κουζίνα του σε δράση.",
       "faq": [
         {
           "q": "Τι είναι η ψησταριά robata;",
@@ -545,7 +609,7 @@
         },
         {
           "q": "Πότε είναι ανοιχτό το Sannae;",
-          "a": "Σερβίρει δείπνο από τις 19:00 ως τις 23:30. Οι καταχωρίσεις διαφέρουν για τη Δευτέρα και το μεσημεριανό της Κυριακής, οπότε τηλεφωνήστε στο 22 255258 πριν πάτε."
+          "a": "Σερβίρει δείπνο από τις 19:00 ως τις 23:30 και, σύμφωνα με το δικό του Instagram, από τον Νοέμβριο του 2026 έχει ξανά μεσημεριανό την Κυριακή. Οι καταχωρίσεις διαφέρουν για τη Δευτέρα, οπότε τηλεφωνήστε στο 22 255258 πριν πάτε."
         },
         {
           "q": "Πού βρίσκεται το Sannae;",
@@ -559,7 +623,7 @@
       "desc": "Sannae במרכז ניקוסיה: מנות לטינו־אמריקאיות עם נגיעות יפניות, צלויות על גחלים ברובטה, בחצר שמוסתרת מהרחוב. מאז 2025.",
       "lead": "מסעדה ברחוב Andrea Michalakopoulou במרכז ניקוסיה, שפתח בסוף 2025 הצוות של Ivory All Day Concept, עם השף סזאר סידורנקו. הבישול יוצא מאמריקה הלטינית, שואל מיפן ומהים התיכון, וחלק גדול ממנו נעשה על גחלים, בגריל רובטה.",
       "cuisine": "לטינו־אמריקאי עם נגיעות יפניות; גריל רובטה",
-      "season": "כל השנה; ארוחות ערב, הימים משתנים",
+      "season": "כל השנה; ארוחות ערב, הימים משתנים; ארוחת צהריים בימי ראשון",
       "body": [
         {
           "h": "מי עומד מאחוריה",
@@ -583,13 +647,17 @@
         {
           "h": "מחירים, שעות וארוחות יין",
           "p": [
-            "בדצמבר 2025 מנות ראשונות עלו €6–18 ועיקריות €13–36.50. בהתחלה הגישה Sannae ארוחות ערב משני עד שבת 19:00–23:30 וארוחת צהריים בימי ראשון 12:00–17:00; רישום מ־2026 ב־CyprusEats מציג ארוחות ערב רק משלישי עד שבת, אז כדאי לברר בטלפון ⁦22 255258⁩.",
+            "בדצמבר 2025 מנות ראשונות עלו €6–18 ועיקריות €13–36.50. בהתחלה הגישה Sannae ארוחות ערב משני עד שבת 19:00–23:30 וארוחת צהריים בימי ראשון 12:00–17:00; רישום מ־2026 ב־CyprusEats מציג ארוחות ערב רק משלישי עד שבת. לפי האינסטגרם של המסעדה עצמה, ארוחת הצהריים של יום ראשון חזרה החל מ־1 בנובמבר 2026; לגבי ימי שני הרישומים עדיין חלוקים, אז כדאי לברר בטלפון ⁦22 255258⁩.",
             "ב־1 בדצמבר 2026 ערכה המסעדה את ארוחת היין הראשונה שלה: סטייקים ובשרים צלויים ברובטה עם יינות יווניים שנבחרו יחד עם סוחר היין Alithinos, ב־€80 לסועד (Sigmalive)."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhQTxSRocmL": "קערת ראמן לובסטר על שולחן העץ, ואטריות מורמות מהציר.",
+        "Dfo2zBSCAze": "פיקניה פרוסה מגריל הרובטה על קרש עץ, עם ברוקוליני חרוך.",
+        "DfWzDEWIXQ3": "רילס במסך מפוצל של המטבח בעבודה: טבחים ליד הגריל, הרכבת מנות בפס ההגשה והחזית מהרחוב."
+      },
+      "photosText": "המסעדה מעלה ראמן לובסטר לכל השולחן, פיקניה מהרובטה ואת המטבח שלה בעבודה.",
       "faq": [
         {
           "q": "מה זה גריל רובטה?",
@@ -601,7 +669,7 @@
         },
         {
           "q": "מתי Sannae פתוחה?",
-          "a": "היא מגישה ארוחות ערב מ־19:00 עד 23:30. הרישומים חלוקים לגבי ימי שני וארוחת הצהריים של יום ראשון, אז כדאי להתקשר ל־⁦22 255258⁩ לפני שהולכים."
+          "a": "היא מגישה ארוחות ערב מ־19:00 עד 23:30, ולפי האינסטגרם שלה, ארוחת הצהריים של יום ראשון חזרה מנובמבר 2026. הרישומים חלוקים לגבי ימי שני, אז כדאי להתקשר ל־⁦22 255258⁩ לפני שהולכים."
         },
         {
           "q": "איפה נמצאת Sannae?",

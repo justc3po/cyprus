@@ -14,7 +14,36 @@
   "site": "https://thetamediterranean.com/",
   "phone": "+357 99 774433",
   "price": "€€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DZmibDrteOq",
+      "by": "thetamediterranean",
+      "date": "2026-06-15",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DZM5qtZiEu2",
+      "by": "thetamediterranean",
+      "date": "2026-06-05",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DJD73LvoH0T",
+      "by": "thetamediterranean",
+      "date": "2025-04-30",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DHVuhIURZO-",
+      "by": "thetamediterranean",
+      "date": "2025-03-18",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -95,8 +124,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "The long terrace under a reed pergola, with set tables and cushioned benches facing the sea.",
+        "DZM5qtZiEu2": "The Pervolia lighthouse seen between the terrace's wooden pergola posts.",
+        "DJD73LvoH0T": "Grilled squid with olive oil and lemon sauce, fennel and chilli in a shallow bowl.",
+        "DHVuhIURZO-": "Slices of dry-aged bluefin tuna belly carpaccio dotted with chilli, mayo and salmon roe."
+      },
+      "photosText": "The restaurant posts its sea-view terrace under the pergola, the lighthouse next door, grilled squid and a tuna carpaccio.",
       "faq": [
         {
           "q": "Where is Theta Mediterranean?",
@@ -150,8 +184,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "Длинная терраса под тростниковой перголой: накрытые столы и скамьи с подушками, обращённые к морю.",
+        "DZM5qtZiEu2": "Маяк Перволии между деревянными столбами перголы на террасе.",
+        "DJD73LvoH0T": "Кальмар на гриле с соусом из оливкового масла и лимона, фенхелем и чили в неглубокой миске.",
+        "DHVuhIURZO-": "Ломтики карпаччо из брюшка голубого тунца сухой выдержки с точками чили, майонеза и лососёвой икры."
+      },
+      "photosText": "Ресторан выкладывает свою террасу с видом на море под перголой, соседний маяк, кальмара на гриле и карпаччо из тунца.",
       "faq": [
         {
           "q": "Где находится Theta Mediterranean?",
@@ -205,8 +244,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "Den långa terrassen under en pergola av vass, med dukade bord och bänkar med dynor vända mot havet.",
+        "DZM5qtZiEu2": "Fyren i Pervolia sedd mellan terrassens pergolastolpar i trä.",
+        "DJD73LvoH0T": "Grillad kalmar med en sås på olivolja och citron, fänkål och chili i en grund skål.",
+        "DHVuhIURZO-": "Skivor av carpaccio på torrlagrad buk av blåfenad tonfisk, prickad med chili, majonnäs och laxrom."
+      },
+      "photosText": "Restaurangen lägger upp sin terrass med havsutsikt under pergolan, fyren intill, grillad kalmar och en tonfiskcarpaccio.",
       "faq": [
         {
           "q": "Var ligger Theta Mediterranean?",
@@ -260,8 +304,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "Terasa lungă sub o pergolă de stuf, cu mese aranjate și bănci cu perne, cu fața spre mare.",
+        "DZM5qtZiEu2": "Farul din Pervolia, văzut printre stâlpii de lemn ai pergolei de pe terasă.",
+        "DJD73LvoH0T": "Calamar la grătar cu sos de ulei de măsline și lămâie, fenicul și ardei iute, într-un bol puțin adânc.",
+        "DHVuhIURZO-": "Felii de carpaccio din burtă de ton roșu maturat, presărate cu ardei iute, maioneză și icre de somon."
+      },
+      "photosText": "Restaurantul postează terasa cu vedere la mare de sub pergolă, farul de alături, calamar la grătar și un carpaccio de ton.",
       "faq": [
         {
           "q": "Unde se află Theta Mediterranean?",
@@ -315,8 +364,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "La longue terrasse sous une pergola en roseaux, avec ses tables dressées et ses banquettes à coussins face à la mer.",
+        "DZM5qtZiEu2": "Le phare de Pervolia, vu entre les poteaux en bois de la pergola de la terrasse.",
+        "DJD73LvoH0T": "Des calamars grillés avec une sauce à l'huile d'olive et au citron, du fenouil et du piment, dans une assiette creuse.",
+        "DHVuhIURZO-": "Des tranches de carpaccio de ventrèche de thon rouge maturé, parsemées de piment, de mayonnaise et d'œufs de saumon."
+      },
+      "photosText": "Le restaurant publie sa terrasse face à la mer sous la pergola, le phare voisin, des calamars grillés et un carpaccio de thon.",
       "faq": [
         {
           "q": "Où se trouve Theta Mediterranean ?",
@@ -370,8 +424,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "A hosszú terasz nádpergola alatt, megterített asztalokkal és párnás padokkal, szemben a tengerrel.",
+        "DZM5qtZiEu2": "A pervoliai világítótorony a terasz fából készült pergolaoszlopai között.",
+        "DJD73LvoH0T": "Grillezett kalmár olívaolajos-citromos szósszal, édesköménnyel és csilivel, lapos tálban.",
+        "DHVuhIURZO-": "Szárazon érlelt kékúszójú tonhalhasból készült carpaccio szeletei, csilivel, majonézzel és lazacikrával pöttyözve."
+      },
+      "photosText": "Az étterem posztolja a pergola alatti, tengerre néző teraszát, a szomszédos világítótornyot, grillezett kalmárt és egy tonhal-carpacciót.",
       "faq": [
         {
           "q": "Hol található a Theta Mediterranean?",
@@ -425,8 +484,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "Długi taras pod trzcinową pergolą, z nakrytymi stołami i ławami z poduszkami zwróconymi ku morzu.",
+        "DZM5qtZiEu2": "Latarnia morska w Pervolii widziana między drewnianymi słupami pergoli na tarasie.",
+        "DJD73LvoH0T": "Grillowane kalmary z sosem z oliwy i cytryny, koprem włoskim i chili w płytkiej misce.",
+        "DHVuhIURZO-": "Plastry carpaccio z dojrzewającego na sucho brzuszka tuńczyka błękitnopłetwego z kropkami chili, majonezu i ikry łososia."
+      },
+      "photosText": "Restauracja publikuje taras z widokiem na morze pod pergolą, sąsiednią latarnię morską, grillowane kalmary i carpaccio z tuńczyka.",
       "faq": [
         {
           "q": "Gdzie jest Theta Mediterranean?",
@@ -480,8 +544,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "Die lange Terrasse unter einer Schilfpergola, mit gedeckten Tischen und gepolsterten Bänken mit Blick aufs Meer.",
+        "DZM5qtZiEu2": "Der Leuchtturm von Pervolia, gesehen zwischen den hölzernen Pergolapfosten der Terrasse.",
+        "DJD73LvoH0T": "Gegrillter Kalmar mit Olivenöl-Zitronen-Soße, Fenchel und Chili in einer flachen Schale.",
+        "DHVuhIURZO-": "Carpaccio-Scheiben vom trocken gereiften Bauch des Blauflossen-Thunfischs, getupft mit Chili, Mayo und Lachsrogen."
+      },
+      "photosText": "Das Restaurant postet seine Terrasse mit Meerblick unter der Pergola, den Leuchtturm nebenan, gegrillten Kalmar und ein Thunfisch-Carpaccio.",
       "faq": [
         {
           "q": "Wo liegt Theta Mediterranean?",
@@ -535,8 +604,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "Η μακριά βεράντα κάτω από πέργκολα με καλάμια, με στρωμένα τραπέζια και πάγκους με μαξιλάρια που βλέπουν στη θάλασσα.",
+        "DZM5qtZiEu2": "Ο φάρος των Περβολιών ανάμεσα στους ξύλινους στύλους της πέργκολας της βεράντας.",
+        "DJD73LvoH0T": "Καλαμάρι σχάρας με λαδολέμονο, μάραθο και τσίλι σε ρηχό μπολ.",
+        "DHVuhIURZO-": "Φέτες καρπάτσιο από dry-aged κοιλιά ερυθρού τόνου, με τελίτσες από τσίλι, μαγιονέζα και αυγά σολομού."
+      },
+      "photosText": "Το εστιατόριο ανεβάζει τη βεράντα του με θέα στη θάλασσα κάτω από την πέργκολα, τον διπλανό φάρο, καλαμάρι σχάρας και ένα καρπάτσιο τόνου.",
       "faq": [
         {
           "q": "Πού βρίσκεται το Theta Mediterranean;",
@@ -590,8 +664,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DZmibDrteOq": "המרפסת הארוכה תחת פרגולת קנים, עם שולחנות ערוכים וספסלים מרופדים בכריות מול הים.",
+        "DZM5qtZiEu2": "המגדלור של פרבוליה בין עמודי העץ של הפרגולה במרפסת.",
+        "DJD73LvoH0T": "קלמרי בגריל עם רוטב שמן זית ולימון, שומר וצ'ילי בקערה רדודה.",
+        "DHVuhIURZO-": "פרוסות קרפצ'יו מבטן של טונה כחולת סנפיר ביישון יבש, מנוקדות בצ'ילי, מיונז וביצי סלמון."
+      },
+      "photosText": "המסעדה מעלה את המרפסת שלה עם הנוף לים תחת הפרגולה, את המגדלור הסמוך, קלמרי בגריל וקרפצ'יו טונה.",
       "faq": [
         {
           "q": "איפה נמצאת Theta Mediterranean?",

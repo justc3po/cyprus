@@ -15,7 +15,29 @@
   "gmaps": "13795189136667508409",
   "phone": "+357 99 988600",
   "price": "€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhSXPf4nICK",
+      "by": "fishhouse.ayianapa",
+      "date": "2026-12-23",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DhLSD2hwe2S",
+      "by": "fishhouse.ayianapa",
+      "date": "2026-12-20",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DhDjrYopxdX",
+      "by": "fishhouse.ayianapa",
+      "date": "2026-12-17",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "listing",
@@ -116,8 +138,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "A table spread with fish meze plates on the white terrace, with the sea behind.",
+        "DhLSD2hwe2S": "A waiter in a Fish House shirt carrying plates across the terrace under the palms.",
+        "DhDjrYopxdX": "A row of small whole fresh fish laid out on a metal platter."
+      },
+      "photosText": "The tavern posts a meze table on its seafront terrace, service under the palms and fresh fish on a platter.",
       "faq": [
         {
           "q": "Is Fish House in Ayia Napa open in winter?",
@@ -173,8 +199,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Стол, уставленный тарелками рыбного мезе, на белой террасе, позади — море.",
+        "DhLSD2hwe2S": "Официант в рубашке Fish House несёт тарелки по террасе под пальмами.",
+        "DhDjrYopxdX": "Ряд небольших свежих рыб целиком на металлическом блюде."
+      },
+      "photosText": "Таверна выкладывает стол с мезе на своей террасе у моря, обслуживание под пальмами и свежую рыбу на блюде.",
       "faq": [
         {
           "q": "Работает ли Fish House в Айя-Напе зимой?",
@@ -230,8 +260,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Ένα τραπέζι γεμάτο πιάτα με ψαρομεζέ στη λευκή βεράντα, με τη θάλασσα στο βάθος.",
+        "DhLSD2hwe2S": "Ένας σερβιτόρος με μπλούζα Fish House περνά με πιάτα από τη βεράντα, κάτω από τους φοίνικες.",
+        "DhDjrYopxdX": "Μια σειρά από μικρά ολόκληρα φρέσκα ψάρια σε μεταλλική πιατέλα."
+      },
+      "photosText": "Η ταβέρνα ανεβάζει ένα τραπέζι με μεζέδες στη βεράντα της δίπλα στη θάλασσα, το σερβίρισμα κάτω από τους φοίνικες και φρέσκα ψάρια σε πιατέλα.",
       "faq": [
         {
           "q": "Είναι ανοιχτό το Fish House στην Αγία Νάπα τον χειμώνα;",
@@ -287,8 +321,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "שולחן ערוך בצלחות מזה דגים על המרפסת הלבנה, והים ברקע.",
+        "DhLSD2hwe2S": "מלצר בחולצת Fish House נושא צלחות לאורך המרפסת מתחת לעצי הדקל.",
+        "DhDjrYopxdX": "שורה של דגים קטנים, שלמים וטריים, על מגש מתכת."
+      },
+      "photosText": "הטברנה מעלה שולחן מזה על המרפסת שלה מול הים, הגשה מתחת לעצי הדקל ודגים טריים על מגש.",
       "faq": [
         {
           "q": "האם Fish House באיה נאפה פתוחה בחורף?",
@@ -344,8 +382,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Stół zastawiony talerzami rybnego meze na białym tarasie, w tle morze.",
+        "DhLSD2hwe2S": "Kelner w koszulce Fish House niesie talerze przez taras pod palmami.",
+        "DhDjrYopxdX": "Rząd małych, całych świeżych ryb ułożonych na metalowym półmisku."
+      },
+      "photosText": "Tawerna publikuje stół z meze na tarasie nad morzem, obsługę pod palmami i świeże ryby na półmisku.",
       "faq": [
         {
           "q": "Czy Fish House w Ayia Napie jest otwarty zimą?",
@@ -401,8 +443,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Ein Tisch voller Teller mit Fisch-Meze auf der weißen Terrasse, dahinter das Meer.",
+        "DhLSD2hwe2S": "Ein Kellner im Fish-House-Shirt trägt Teller über die Terrasse unter den Palmen.",
+        "DhDjrYopxdX": "Eine Reihe kleiner, ganzer frischer Fische auf einer Metallplatte."
+      },
+      "photosText": "Die Taverne postet einen Meze-Tisch auf ihrer Terrasse am Meer, den Service unter den Palmen und frischen Fisch auf einer Platte.",
       "faq": [
         {
           "q": "Hat Fish House in Ayia Napa im Winter geöffnet?",
@@ -458,8 +504,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Ett bord dukat med tallrikar fiskmeze på den vita terrassen, med havet i bakgrunden.",
+        "DhLSD2hwe2S": "En servitör i Fish House-skjorta bär tallrikar över terrassen under palmerna.",
+        "DhDjrYopxdX": "En rad små hela färska fiskar upplagda på ett metallfat."
+      },
+      "photosText": "Tavernan lägger upp ett mezebord på terrassen vid havet, servering under palmerna och färsk fisk på ett fat.",
       "faq": [
         {
           "q": "Har Fish House i Ayia Napa öppet på vintern?",
@@ -515,8 +565,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "O masă plină cu farfurii de meze de pește pe terasa albă, cu marea în fundal.",
+        "DhLSD2hwe2S": "Un ospătar cu cămașă Fish House traversează terasa cu farfurii, sub palmieri.",
+        "DhDjrYopxdX": "Un șir de pești mici, întregi și proaspeți, așezați pe un platou de metal."
+      },
+      "photosText": "Taverna postează o masă cu meze pe terasa de pe malul mării, servirea sub palmieri și pește proaspăt pe un platou.",
       "faq": [
         {
           "q": "Fish House din Ayia Napa e deschis iarna?",
@@ -572,8 +626,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Une table couverte d'assiettes de meze de poisson sur la terrasse blanche, avec la mer derrière.",
+        "DhLSD2hwe2S": "Un serveur en chemise Fish House traverse la terrasse sous les palmiers, des assiettes à la main.",
+        "DhDjrYopxdX": "De petits poissons frais entiers alignés sur un plateau en métal."
+      },
+      "photosText": "La taverne publie une table de meze sur sa terrasse en bord de mer, le service sous les palmiers et du poisson frais sur un plateau.",
       "faq": [
         {
           "q": "Fish House à Ayia Napa est-il ouvert en hiver ?",
@@ -629,8 +687,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhSXPf4nICK": "Halas mezetányérokkal megrakott asztal a fehér teraszon, háttérben a tengerrel.",
+        "DhLSD2hwe2S": "Egy Fish House feliratú inges pincér tányérokat visz át a teraszon, a pálmák alatt.",
+        "DhDjrYopxdX": "Kis, egész friss halak sorakoznak egy fémtálon."
+      },
+      "photosText": "A taverna posztol egy mezés asztalt a tengerparti teraszán, a felszolgálást a pálmák alatt és friss halat egy tálon.",
       "faq": [
         {
           "q": "Nyitva van télen a Fish House Ayia Napa kikötőjében?",

@@ -14,7 +14,36 @@
   "site": "https://ayacooks.cy/",
   "phone": "+357 97 999091",
   "price": "€€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhFfUsLn3y7",
+      "by": "aya.cooks.cy",
+      "date": "2026-12-18",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DgHeeVBjvSE",
+      "by": "aya.cooks.cy",
+      "date": "2026-11-24",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Df9QhCmjrMl",
+      "by": "aya.cooks.cy",
+      "date": "2026-11-20",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Dfb-HFGDoZB",
+      "by": "aya.cooks.cy",
+      "date": "2026-11-07",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -95,8 +124,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Two new cocktails, one deep red with a beetroot crisp and one orange with a tall foam top.",
+        "DgHeeVBjvSE": "A slab of caramelised French toast with fruit compote, thick cream and fried sage leaves.",
+        "Df9QhCmjrMl": "Leafy mandarins next to a bowl of seafood crudo in a citrus dressing with herbs.",
+        "Dfb-HFGDoZB": "White fish with a chopped relish over an orange sauce, on a floral vintage platter."
+      },
+      "photosText": "The restaurant posts its new cocktails, a French toast dessert, a seasonal mandarin and seafood crudo plate and a fish dish.",
       "faq": [
         {
           "q": "Who is the chef at Aya Cooks?",
@@ -150,8 +184,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Два новых коктейля: тёмно-красный с чипсом из свёклы и оранжевый с высокой пенной шапкой.",
+        "DgHeeVBjvSE": "Толстый ломоть карамелизированного французского тоста с томлёными фруктами, густыми сливками и жареными листьями шалфея.",
+        "Df9QhCmjrMl": "Мандарины с листьями рядом с миской крудо из морепродуктов в цитрусовой заправке с травами.",
+        "Dfb-HFGDoZB": "Белая рыба с рубленым релишем на оранжевом соусе, на винтажном блюде с цветочным узором."
+      },
+      "photosText": "Ресторан выкладывает новые коктейли, десерт из французского тоста, сезонное блюдо с мандаринами и крудо из морепродуктов, а также рыбное блюдо.",
       "faq": [
         {
           "q": "Кто шеф-повар Aya Cooks?",
@@ -205,8 +244,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Två nya cocktails, en djupröd med ett rödbetschips och en orange med en hög skumtopp.",
+        "DgHeeVBjvSE": "En tjock skiva karamelliserad french toast med fruktkompott, tjock grädde och friterade salviablad.",
+        "Df9QhCmjrMl": "Mandariner med blad bredvid en skål skaldjurscrudo i citrusdressing med örter.",
+        "Dfb-HFGDoZB": "Vit fisk med hackad relish över en apelsinsås, på ett blommigt vintagefat."
+      },
+      "photosText": "Restaurangen lägger upp sina nya cocktails, en efterrätt på french toast, en säsongsrätt med mandarin och skaldjurscrudo och en fiskrätt.",
       "faq": [
         {
           "q": "Vem är kock på Aya Cooks?",
@@ -260,8 +304,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Două cocktailuri noi, unul roșu închis cu un chips de sfeclă și unul portocaliu cu un strat înalt de spumă.",
+        "DgHeeVBjvSE": "O felie groasă de frigănea caramelizată cu compot de fructe, smântână groasă și frunze de salvie prăjite.",
+        "Df9QhCmjrMl": "Mandarine cu frunze lângă un bol de crudo de fructe de mare, cu dressing de citrice și ierburi aromatice.",
+        "Dfb-HFGDoZB": "Pește alb cu un relish tocat, peste un sos portocaliu, pe un platou vintage cu flori."
+      },
+      "photosText": "Restaurantul postează cocktailurile noi, un desert din frigănea, o farfurie de sezon cu mandarine și crudo de fructe de mare, precum și un fel de pește.",
       "faq": [
         {
           "q": "Cine gătește la Aya Cooks?",
@@ -315,8 +364,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Deux nouveaux cocktails, l'un rouge profond avec une chips de betterave, l'autre orange coiffé d'une haute mousse.",
+        "DgHeeVBjvSE": "Une épaisse tranche de pain perdu caramélisé avec une compote de fruits, de la crème épaisse et des feuilles de sauge frites.",
+        "Df9QhCmjrMl": "Des mandarines avec leurs feuilles à côté d'un bol de crudo de fruits de mer, en vinaigrette aux agrumes et aux herbes.",
+        "Dfb-HFGDoZB": "Un poisson blanc surmonté d'un condiment haché, sur une sauce orange, dans un plat vintage à fleurs."
+      },
+      "photosText": "Le restaurant publie ses nouveaux cocktails, un dessert au pain perdu, une assiette de saison avec mandarines et crudo de fruits de mer, et un plat de poisson.",
       "faq": [
         {
           "q": "Qui est en cuisine chez Aya Cooks ?",
@@ -370,8 +424,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Két új koktél, egy mélyvörös céklachipsszel és egy narancssárga magas habkoronával.",
+        "DgHeeVBjvSE": "Egy vastag szelet karamellizált bundás kenyér gyümölcskompóttal, sűrű tejszínnel és sült zsályalevelekkel.",
+        "Df9QhCmjrMl": "Leveles mandarinok egy tál tenger gyümölcsei crudo mellett, citrusos-fűszernövényes öntettel.",
+        "Dfb-HFGDoZB": "Fehér húsú hal apróra vágott relish-sel, narancssárga szószon, virágmintás vintage tálon."
+      },
+      "photosText": "Az étterem posztolja az új koktéljait, egy bundáskenyér-desszertet, egy szezonális tányért mandarinnal és tenger gyümölcsei crudóval, valamint egy halételt.",
       "faq": [
         {
           "q": "Ki a séf az Aya Cooksban?",
@@ -425,8 +484,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Dwa nowe koktajle: jeden ciemnoczerwony z chipsem z buraka, drugi pomarańczowy z wysoką pianką.",
+        "DgHeeVBjvSE": "Gruby kawałek karmelizowanego tosta francuskiego z duszonymi owocami, gęstą śmietaną i smażonymi liśćmi szałwii.",
+        "Df9QhCmjrMl": "Mandarynki z liśćmi obok miski crudo z owoców morza w cytrusowym dressingu z ziołami.",
+        "Dfb-HFGDoZB": "Biała ryba z siekanym relishem na sosie pomarańczowym, na kwiecistym półmisku vintage."
+      },
+      "photosText": "Restauracja publikuje nowe koktajle, deser z tosta francuskiego, sezonowe danie z mandarynkami i crudo z owoców morza oraz danie rybne.",
       "faq": [
         {
           "q": "Kto jest szefem kuchni w Aya Cooks?",
@@ -480,8 +544,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Zwei neue Cocktails: einer tiefrot mit einem Rote-Bete-Chip, einer orange mit hoher Schaumkrone.",
+        "DgHeeVBjvSE": "Karamellisierter French Toast, dick geschnitten, mit Fruchtkompott, fester Sahne und frittierten Salbeiblättern.",
+        "Df9QhCmjrMl": "Mandarinen mit Blättern neben einer Schale Meeresfrüchte-Crudo in Zitrusdressing mit Kräutern.",
+        "Dfb-HFGDoZB": "Weißer Fisch mit gehacktem Relish auf einer Orangensoße, auf einer geblümten Vintage-Platte."
+      },
+      "photosText": "Das Restaurant postet seine neuen Cocktails, ein French-Toast-Dessert, einen saisonalen Teller mit Mandarinen und Meeresfrüchte-Crudo und ein Fischgericht.",
       "faq": [
         {
           "q": "Wer ist Küchenchef im Aya Cooks?",
@@ -535,8 +604,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "Δύο νέα κοκτέιλ: ένα βαθυκόκκινο με τσιπ παντζαριού κι ένα πορτοκαλί με ψηλό αφρό.",
+        "DgHeeVBjvSE": "Ένα χοντρό κομμάτι καραμελωμένο French toast με κομπόστα φρούτων, πηχτή κρέμα και τηγανητά φύλλα φασκόμηλου.",
+        "Df9QhCmjrMl": "Μανταρίνια με τα φύλλα τους δίπλα σε ένα μπολ crudo θαλασσινών με σάλτσα εσπεριδοειδών και μυρωδικά.",
+        "Dfb-HFGDoZB": "Λευκό ψάρι με ψιλοκομμένο relish πάνω σε πορτοκαλί σάλτσα, σε vintage πιατέλα με λουλούδια."
+      },
+      "photosText": "Το εστιατόριο ανεβάζει τα νέα του κοκτέιλ, ένα γλυκό με French toast, ένα εποχικό πιάτο με μανταρίνι και crudo θαλασσινών, και ένα πιάτο με ψάρι.",
       "faq": [
         {
           "q": "Ποιοι είναι οι σεφ του Aya Cooks;",
@@ -590,8 +664,13 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhFfUsLn3y7": "שני קוקטיילים חדשים: אחד אדום כהה עם צ'יפס סלק ואחד כתום עם כתר קצף גבוה.",
+        "DgHeeVBjvSE": "פרוסה עבה של פרנץ' טוסט מקורמל עם לפתן פירות, שמנת סמיכה ועלי מרווה מטוגנים.",
+        "Df9QhCmjrMl": "מנדרינות עם עלים ליד קערת קרודו פירות ים ברוטב הדרים ועשבי תיבול.",
+        "Dfb-HFGDoZB": "דג לבן עם רליש קצוץ מעל רוטב כתום, על מגש וינטג' פרחוני."
+      },
+      "photosText": "המסעדה מעלה את הקוקטיילים החדשים שלה, קינוח פרנץ' טוסט, מנה עונתית של מנדרינות וקרודו פירות ים ומנת דג.",
       "faq": [
         {
           "q": "מי מבשל ב־Aya Cooks?",

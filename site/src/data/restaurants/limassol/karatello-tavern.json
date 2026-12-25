@@ -15,7 +15,29 @@
   "gmaps": "13519426051469160970",
   "phone": "+357 25 820464",
   "price": "€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DdbeUZCqtAZ",
+      "by": "carob_mill_restaurants",
+      "date": "2026-09-18",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DcaZV11KC_E",
+      "by": "carob_mill_restaurants",
+      "date": "2026-08-24",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "Dg0hYh9jZpV",
+      "by": "pp_wien",
+      "date": "2026-12-11",
+      "own": false,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -90,8 +112,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Pan-fried fish on greens with baby potatoes, a plate of croquettes and a glass of red wine.",
+        "DcaZV11KC_E": "Rose syrup poured over mahalepi, the chilled milk pudding, served with rose ice cream.",
+        "Dg0hYh9jZpV": "The start of a meze: bread, dips, olives and a village salad on the wooden table."
+      },
+      "photosText": "The tavern's group posts a fish plate and its mahalepi with rose ice cream, and a guest posts the opening round of a meze.",
       "faq": [
         {
           "q": "How much is the meze at Karatello?",
@@ -146,8 +172,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Рыба, обжаренная на сковороде, на зелени с молодым картофелем, тарелка крокетов и бокал красного вина.",
+        "DcaZV11KC_E": "Махалепи, охлаждённый молочный пудинг, поливают сиропом из розы и подают с мороженым со вкусом розы.",
+        "Dg0hYh9jZpV": "Начало мезе: хлеб, дипы, оливки и деревенский салат на деревянном столе."
+      },
+      "photosText": "Ресторанная группа, в которую входит таверна, выкладывает рыбное блюдо и махалепи с мороженым со вкусом розы, а гость — первую подачу мезе.",
       "faq": [
         {
           "q": "Сколько стоит мезе в Karatello?",
@@ -202,8 +232,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Ψάρι στο τηγάνι πάνω σε πράσινα φύλλα με πατάτες baby, ένα πιάτο κροκέτες και ένα ποτήρι κόκκινο κρασί.",
+        "DcaZV11KC_E": "Σιρόπι τριαντάφυλλου χύνεται πάνω στο μαχαλεπί, την κρύα κρέμα γάλακτος, που σερβίρεται με παγωτό τριαντάφυλλο.",
+        "Dg0hYh9jZpV": "Η αρχή ενός μεζέ: ψωμί, αλοιφές, ελιές και χωριάτικη σαλάτα στο ξύλινο τραπέζι."
+      },
+      "photosText": "Ο όμιλος εστιατορίων στον οποίο ανήκει η ταβέρνα ανεβάζει ένα πιάτο με ψάρι και το μαχαλεπί της με παγωτό τριαντάφυλλο, και ένας πελάτης τον πρώτο γύρο ενός μεζέ.",
       "faq": [
         {
           "q": "Πόσο κοστίζει ο μεζές στην Karatello;",
@@ -258,8 +292,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "דג צרוב במחבת על מצע עלים ירוקים עם תפוחי אדמה קטנים, צלחת קרוקטים וכוס יין אדום.",
+        "DcaZV11KC_E": "סירופ ורדים נשפך על מהלבייה, פודינג החלב הצונן, שמוגשת עם גלידת ורדים.",
+        "Dg0hYh9jZpV": "תחילתו של מזה: לחם, מטבלים, זיתים וסלט כפרי על שולחן העץ."
+      },
+      "photosText": "קבוצת המסעדות שהטברנה שייכת אליה מעלה מנת דג ואת המהלבייה שלה עם גלידת ורדים, ואורח מעלה את הסבב הראשון של מזה.",
       "faq": [
         {
           "q": "כמה עולה המזה ב־Karatello?",
@@ -314,8 +352,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Ryba smażona na patelni, na zieleninie z młodymi ziemniakami, talerz krokietów i kieliszek czerwonego wina.",
+        "DcaZV11KC_E": "Syrop różany polewany na mahalepi, schłodzony budyń mleczny, podany z lodami różanymi.",
+        "Dg0hYh9jZpV": "Początek meze: chleb, dipy, oliwki i sałatka wiejska na drewnianym stole."
+      },
+      "photosText": "Grupa restauracyjna, do której należy tawerna, publikuje talerz z rybą i mahalepi z lodami różanymi, a gość – pierwszą rundę meze.",
       "faq": [
         {
           "q": "Ile kosztuje meze w Karatello?",
@@ -370,8 +412,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "In der Pfanne gebratener Fisch auf Blattgemüse mit Drillingen, ein Teller Kroketten und ein Glas Rotwein.",
+        "DcaZV11KC_E": "Rosensirup wird über Mahalepi gegossen, den gekühlten Milchpudding, dazu Rosen-Eis.",
+        "Dg0hYh9jZpV": "Der Auftakt eines Meze: Brot, Dips, Oliven und ein Bauernsalat auf dem Holztisch."
+      },
+      "photosText": "Die Restaurantgruppe der Taverne postet einen Fischteller und das Mahalepi mit Rosen-Eis, ein Gast die erste Runde eines Meze.",
       "faq": [
         {
           "q": "Was kostet das Meze im Karatello?",
@@ -426,8 +472,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Panstekt fisk på grönt med färskpotatis, en tallrik kroketter och ett glas rött vin.",
+        "DcaZV11KC_E": "Rosensirap hälls över mahalepi, den kylda mjölkpuddingen, som serveras med rosenglass.",
+        "Dg0hYh9jZpV": "Början på en meze: bröd, röror, oliver och en bysallad på träbordet."
+      },
+      "photosText": "Restauranggruppen som äger tavernan lägger upp en fiskrätt och mahalepi med rosenglass, och en gäst första omgången av en meze.",
       "faq": [
         {
           "q": "Vad kostar mezen på Karatello?",
@@ -482,8 +532,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Pește la tigaie pe un pat de verdețuri, cu cartofi noi, o farfurie de crochete și un pahar de vin roșu.",
+        "DcaZV11KC_E": "Sirop de trandafiri turnat peste mahalepi, budinca de lapte servită rece, alături de înghețată de trandafiri.",
+        "Dg0hYh9jZpV": "Începutul unui meze: pâine, dipuri, măsline și o salată țărănească pe masa de lemn."
+      },
+      "photosText": "Grupul din care face parte taverna postează o farfurie cu pește și mahalepi cu înghețată de trandafiri, iar un client postează primele feluri ale unui meze.",
       "faq": [
         {
           "q": "Cât costă meze-ul la Karatello?",
@@ -538,8 +592,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Du poisson poêlé sur un lit de verdure avec des pommes de terre grenaille, une assiette de croquettes et un verre de vin rouge.",
+        "DcaZV11KC_E": "Du sirop de rose versé sur le mahalepi, entremets au lait servi frais, accompagné d'une glace à la rose.",
+        "Dg0hYh9jZpV": "Le début d'un meze : du pain, des dips, des olives et une salade villageoise sur la table en bois."
+      },
+      "photosText": "Le groupe auquel appartient la taverne publie une assiette de poisson et son mahalepi à la glace à la rose, et un client publie les premiers plats d'un meze.",
       "faq": [
         {
           "q": "Combien coûte le meze chez Karatello ?",
@@ -594,8 +652,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdbeUZCqtAZ": "Serpenyőben sült hal zöld leveleken újburgonyával, egy tányér krokett és egy pohár vörösbor.",
+        "DcaZV11KC_E": "Rózsaszirupot öntenek a mahalepire, a hidegen tálalt tejpudingra, mellé rózsafagylalt jár.",
+        "Dg0hYh9jZpV": "Egy meze kezdete: kenyér, mártogatósok, olajbogyó és falusi saláta a faasztalon."
+      },
+      "photosText": "A taverna vendéglátócsoportja egy halételt és a mahalepit rózsafagylalttal posztolja, egy vendég pedig egy meze első körét.",
       "faq": [
         {
           "q": "Mennyibe kerül a meze a Karatellóban?",
