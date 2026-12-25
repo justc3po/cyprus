@@ -9,6 +9,8 @@ import { SP, STOWNS, stt, urlSpa, urlSTown } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
+import { BE, BAREAS, bat, urlBeaches, urlBArea } from "../lib/beaches";
+import { WI, WAREAS, wat, urlWineries, urlWArea } from "../lib/wineries";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
@@ -40,6 +42,10 @@ const t = T[lang];
           <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
           <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
         </div>}
+        {BE[lang] && BAREAS.length > 0 && <div>
+          <p class="fh"><a href={urlBeaches(lang)}>{BE[lang].nav}</a></p>
+          <ul>{BAREAS.map((q) => <li><a href={urlBArea(lang, q.slug)}>{bat(q, lang).h1}</a></li>)}</ul>
+        </div>}
         {HK[lang] && HIKES_PUB.length > 0 && <div>
           <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
           <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
@@ -47,6 +53,10 @@ const t = T[lang];
         {FOOD[lang] && <div>
           <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
           <ul>{TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {WI[lang] && WAREAS.length > 0 && <div>
+          <p class="fh"><a href={urlWineries(lang)}>{WI[lang].nav}</a></p>
+          <ul>{WAREAS.map((q) => <li><a href={urlWArea(lang, q.slug)}>{wat(q, lang).h1}</a></li>)}</ul>
         </div>}
         {BIKES[lang] && BTOWNS.length > 0 && <div>
           <p class="fh"><a href={urlBikes(lang)}>{BIKES[lang].nav}</a></p>

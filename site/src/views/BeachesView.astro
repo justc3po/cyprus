@@ -1,0 +1,255 @@
+---
+// Beaches: the section's front page (areas, every beach in one table, how the pages are made, general questions), an
+// area page (its beaches) and one page per beach. Same layout and rules as the spa pages (SpaView): our own text from
+// the facts in src/data/beaches/ and their sources, photos on Instagram only after a click, no ratings. Schema: Beach
+// with its coordinates (no ratings or reviews), ItemList on the front and area pages, FAQ = visible text.
+import Explore from "../components/Explore.astro";
+import Base from "../layouts/Base.astro";
+import CardActs from "../components/CardActs.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { urlSea } from "../lib/pages";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { BE, BEACH_LANGS, BAREAS, BEACHES, BAREA, inBArea, bet, bat, bareaName, urlBeaches, urlBArea, urlBeach, beachOg, beachMaps, type BeachPage } from "../lib/beaches";
+import type { Beach } from "../data/beaches";
+import { R as RENT, urlRent } from "../lib/rental";
+import { F as FOOD, TOWN as FOOD_TOWN, tt as foodTt, urlTown as urlFoodTown } from "../lib/food";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: BeachPage }
+const { lang, page } = Astro.props;
+const t = T[lang], d = BE[lang], u = d.ui, ix = d.index;
+const area = page.kind === "area" || page.kind === "b" ? page.area : null;
+const c = page.kind === "b" ? page.b : null;
+const x = c ? bet(c, lang) : null;
+const tx = area ? bat(area, lang) : null;
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+/** "2026-12-25" → a full date, "2026-05" → month and year, "2007" → the year: no more precision than the source gives. */
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const place = area?.weather ? BY_SLUG.get(area.weather) : undefined;
+const list = area ? inBArea(area.slug) : [];
+const F = (v: number) => fmt(v, lang);
+const fwd = LI[lang].dir === "rtl" ? "←" : "→";
+
+const h1 = c ? c.name : tx ? tx.h1 : ix.h1;
+const title = x ? x.seoTitle : tx ? tx.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : tx ? tx.desc : ix.desc;
+const lead = x ? x.lead : tx ? tx.lead : ix.lead;
+const clean = (q: { q: string; a: string }) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() });
+const faq = (x ? x.faq : page.kind === "index" ? ix.faq : []).map(clean);
+
+const alt = Object.fromEntries(BEACH_LANGS.map((l) => [l, urlBeaches(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlBeaches(lang) },
+  ...(area && tx ? [{ name: tx.crumb, path: urlBArea(lang, area.slug) }] : []),
+  ...(c ? [{ name: h1, path: urlBeach(lang, c) }] : []),
+];
+const beachLd = c && x && {
+  "@context": "https://schema.org", "@type": "Beach", name: c.name, description: x.desc,
+  address: { "@type": "PostalAddress", addressLocality: c.place.split(",")[0].trim(), addressCountry: "CY" },
+  geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng },
+  ...(c.ig ? { sameAs: [`https://www.instagram.com/${c.ig}/`] } : {}),
+  hasMap: beachMaps(c),
+};
+const listLd = (page.kind === "index" || page.kind === "area") && {
+  "@context": "https://schema.org", "@type": "ItemList", name: h1,
+  itemListElement: (area ? list : BEACHES).map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlBeach(lang, q)) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(beachLd ? [beachLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const og = `${BASE}/og/${lang}/${beachOg(page)}.png`;
+const others = c ? list.filter((q) => q.slug !== c.slug) : [];
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const foodTown = area && FOOD[lang] ? FOOD_TOWN.get(area.slug) : undefined;
+const rentPlace = area?.rent ? BY_SLUG.get(area.rent) ?? place : undefined;
+const goods = (q: Beach) => q.goodFor.map((g) => u.good[g]).filter(Boolean);
+const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlagChip(String(q.blueFlag))] : []), ...(q.lifeguard === "summer" ? [u.lifeguardChip] : []), ...goods(q)];
+---
+<Base lang={lang} title={title} description={desc} path={urlBeaches(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  <header class="top">
+    <div>
+      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+        <ol>
+          {crumbs.map((q, i) => <li><a href={q.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{q.name}</a></li>)}
+        </ol>
+      </nav>
+      {x && <div class="eyebrow">{x.kicker}</div>}
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+      {c && <div class="topacts"><a class="mapbtn" href={beachMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
+    </div>
+  </header>
+
+  {c && x && area ? <>
+    <div class="grid2 bk">
+      <article class="card pad prose">
+        {x.body.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+      </article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <dl>
+          <dt>{u.place}</dt><dd>{c.place}</dd>
+          <dt>{u.surface}</dt><dd>{x.surface || u.surfaces[c.surface]}</dd>
+          <dt>{u.blueFlag}</dt><dd>{c.blueFlag ? u.blueFlagYear(String(c.blueFlag)) : u.noBlueFlag}</dd>
+          <dt>{u.lifeguard}</dt><dd>{x.season || u.lifeguards[c.lifeguard]}</dd>
+          {(x.facilities || c.facilities.length > 0) && <><dt>{u.facilities}</dt><dd>{x.facilities || c.facilities.map((f) => u.facility[f]).join(" · ")}</dd></>}
+          {goods(c).length > 0 && <><dt>{u.goodFor}</dt><dd>{goods(c).join(" · ")}</dd></>}
+          <dt>{u.coords}</dt><dd>{c.lat.toFixed(5)}, {c.lng.toFixed(5)}<br /><a href={beachMaps(c)} target="_blank" rel="noopener">{u.map}</a></dd>
+          {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
+        </dl>
+        <p class="meta">{u.checked(day(c.checked))}</p>
+      </aside>
+    </div>
+
+    {c.posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(c.name)}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      <ul class="iggrid" hidden>
+        {c.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id] ?? ""} words={igWords} />)}
+      </ul>
+    </section>}
+
+    {faq.length > 0 && <Faq title={u.faqH(c.name)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+    </section>
+  </> : area && tx ? <>
+    <section aria-labelledby="list-h" class="hub">
+      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
+      <ul class="rlist">
+        {list.map((q) => (
+          <li class="card pad linkcard">
+            <div class="eyebrow">{bet(q, lang).kicker}</div>
+            <h3><a href={urlBeach(lang, q)}>{q.name}</a></h3>
+            <p>{bet(q, lang).desc}</p>
+            <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
+            <CardActs mapHref={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  </> : <>
+    <section aria-labelledby="areas-h" class="hub">
+      <h2 id="areas-h">{ix.areasH}</h2>
+      <ul class="rlist">
+        {BAREAS.map((q) => (
+          <li class="card pad linkcard">
+            <h3><a href={urlBArea(lang, q.slug)}>{bat(q, lang).h1}</a></h3>
+            <p>{bat(q, lang).desc}</p>
+            <p class="chips"><span class="chip">{ix.count(F(inBArea(q.slug).length))}</span></p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="card tablecard" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote(F(BEACHES.length))}</p>
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr>
+            <th scope="col">{ix.cols.beach}</th><th scope="col">{ix.cols.area}</th><th scope="col">{ix.cols.surface}</th>
+            <th scope="col">{ix.cols.blueFlag}</th><th scope="col">{ix.cols.lifeguard}</th><th scope="col">{ix.cols.goodFor}</th>
+          </tr></thead>
+          <tbody>
+            {BEACHES.map((q) => (
+              <tr>
+                <th scope="row"><a href={urlBeach(lang, q)}>{q.name}<span class="arr" aria-hidden="true">{fwd}</span></a></th>
+                <td><a href={urlBArea(lang, q.area)}>{bareaName(BAREA.get(q.area)!, lang)}</a></td>
+                <td>{u.surfaces[q.surface]}</td>
+                <td>{q.blueFlag ? <b>{q.blueFlag}</b> : "—"}</td>
+                <td>{q.lifeguard === "unknown" ? "—" : u.lifeguards[q.lifeguard]}</td>
+                <td class="long">{goods(q).join(" · ") || "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+
+    <Faq title={ix.faqH} items={faq} />
+  </>}
+
+  {area && tx && <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{c ? tx.more : tx.near}</h2>
+    <ul>
+      {others.map((q) => <li><a href={urlBeach(lang, q)}>{q.name}</a> <span class="meta">{bet(q, lang).kicker}</span></li>)}
+      {c && <li><a href={urlBArea(lang, area.slug)}>{tx.h1}</a></li>}
+      {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}
+      <li><a href={urlSea(lang)}>{u.seaLink}</a></li>
+      {RENT[lang] && area.rent && <li><a href={urlRent(lang, area.rent)}>{u.rentLink(rentPlace ? nm(rentPlace, lang) : area.name)}</a></li>}
+      {foodTown && <li><a href={urlFoodTown(lang, foodTown.slug)}>{foodTt(foodTown, lang).h1}</a></li>}
+      <li><a href={urlBeaches(lang)}>{ix.h1}</a></li>
+    </ul>
+  </nav>}
+  <Explore lang={lang} here="beaches" place={area?.weather} skip={area ? ["weather", ...(area.rent ? ["rent" as const] : []), ...(foodTown ? ["food" as const] : [])] : []} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
+  .mapbtn:hover { filter: brightness(1.08) }
+  .topacts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px }
+  .topacts .mapbtn { margin-top: 0 }
+  .igjump { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--ink); background: var(--sand); border-radius: 999px; padding: 12px 18px; text-decoration: none }
+  .igjump:hover { filter: brightness(1.04) }
+  .photos { scroll-margin-top: 84px }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 68px }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
+  .facts dt { color: var(--muted); font-size: 13px }
+  .facts dd { margin: 0; overflow-wrap: anywhere }
+  .facts .meta { margin: 0 }
+  .photos { display: flex; flex-direction: column; gap: 12px }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
+  .sources { padding-inline-start: 20px }
+  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
+  .rlist li { display: flex; flex-direction: column; gap: 6px }
+  .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
+  .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
+  .rlist p { margin: 0; font-size: 14.5px }
+  /* Comparison table: text columns start-aligned; the beach name is a visible link with an arrow (it opens the page). */
+  .cmp td { text-align: start }
+  .cmp tbody th, .cmp tbody td { vertical-align: baseline }
+  .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .cmp td.long { white-space: normal; min-width: 170px }
+  .cmp td b { font-weight: 700 }
+  .cmp tbody th[scope="row"] a { display: inline-flex; align-items: baseline; gap: 6px; color: var(--green); font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--green) 35%, transparent); text-decoration-thickness: 1.5px; text-underline-offset: .22em }
+  .cmp tbody th[scope="row"] a:hover { text-decoration-color: currentColor }
+  .cmp .arr { display: inline-block; text-decoration: none; transition: transform .15s }
+  .cmp tbody th[scope="row"] a:hover .arr { transform: translateX(3px) }
+  [dir="rtl"] .cmp tbody th[scope="row"] a:hover .arr { transform: translateX(-3px) }
+  .cmp td a { color: var(--ink) }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static } }
+</style>
+<script>
+  // "Show photos" next to the map button: loads the Instagram posts of the photos block below (its own button does the
+  // loading, components/IgPost.astro) and scrolls there. Without JavaScript it is a plain link to the block.
+  document.querySelectorAll<HTMLAnchorElement>(".igjump").forEach((a) => a.addEventListener("click", (e) => {
+    const sec = document.getElementById("photos"), b = sec?.querySelector<HTMLButtonElement>(".ig-all");
+    if (!sec) return;
+    e.preventDefault();
+    if (b && !b.hidden && b.isConnected) b.click();
+    sec.scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
+</script>

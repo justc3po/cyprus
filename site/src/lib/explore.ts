@@ -9,9 +9,11 @@ import { DP, DP_PAGES, DP_TOWNS, HOTELS, eur, inDpTown, urlDp } from "./daypass"
 import { PL, SPOTS_PUB, inRegion, regionNear, urlPlaces } from "./places";
 import { HK, HIKES_PUB, hikesIn, hikeRegionNear, urlHikes } from "./hikes";
 import { SP, SPA_PAGES, SPAS, STOWNS, stt, inSTown, urlSpa, urlSTown } from "./spa";
+import { BE, BEACH_PAGES, BEACHES, BAREAS, bat, inBArea, urlBeaches, urlBArea } from "./beaches";
+import { WI, WINERY_PAGES, WINERIES, WAREAS, wat, inWArea, urlWineries, urlWArea } from "./wineries";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "hikes" | "rent" | "food" | "bikes" | "dp" | "spa";
+export type Section = "weather" | "places" | "beaches" | "hikes" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -63,6 +65,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
       : { section: "places", href: urlPlaces(lang), title: PL[lang].index.h1, desc: h.entries.places.d(F2(SPOTS_PUB.length)), local: false });
   }
 
+  // Beaches (the area page when its town is near the place)
+  if (BE[lang] && BEACH_PAGES.length) {
+    const a = p ? nearest(p, BAREAS, (x) => x.weather) : undefined;
+    push(a
+      ? { section: "beaches", href: urlBArea(lang, a.slug), title: bat(a, lang).h1, desc: BE[lang].index.count(F2(inBArea(a.slug).length)), local: true }
+      : { section: "beaches", href: urlBeaches(lang), title: BE[lang].index.h1, desc: BE[lang].portal.d(F2(BEACHES.length)), local: false });
+  }
+
   // Hikes (an area of the page when a trail starts near the place)
   if (HK[lang] && HIKES_PUB.length) {
     const r = p ? hikeRegionNear(p) : undefined;
@@ -77,6 +87,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(town
       ? { section: "food", href: urlTown(lang, town.slug), title: tt(town, lang).h1, desc: h.counts({ food: String(inTown(town.slug).length) }), local: true }
       : { section: "food", href: urlFood(lang), title: FOOD[lang].index.h1, desc: h.entries.food.d(F2(RESTAURANTS.length)), local: false });
+  }
+
+  // Wineries (the wine area page when its town is near the place)
+  if (WI[lang] && WINERY_PAGES.length) {
+    const a = p ? nearest(p, WAREAS, (x) => x.weather) : undefined;
+    push(a
+      ? { section: "wineries", href: urlWArea(lang, a.slug), title: wat(a, lang).h1, desc: WI[lang].index.count(F2(inWArea(a.slug).length)), local: true }
+      : { section: "wineries", href: urlWineries(lang), title: WI[lang].index.h1, desc: WI[lang].portal.d(F2(WINERIES.length)), local: false });
   }
 
   // Motorbikes and quads

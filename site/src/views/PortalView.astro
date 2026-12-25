@@ -16,6 +16,8 @@ import { DP, DP_PAGES, DP_TOWNS, HOTELS, inDpTown, townName, eur, urlDp } from "
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { SP, SPA_PAGES, SPAS, STOWNS, inSTown, urlSpa, urlSTown } from "../lib/spa";
+import { BE, BEACH_PAGES, BEACHES, BAREAS, inBArea, urlBeaches, urlBArea } from "../lib/beaches";
+import { WI, WINERY_PAGES, WINERIES, WAREAS, inWArea, urlWineries, urlWArea } from "../lib/wineries";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -50,8 +52,10 @@ const entries = [
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
+  ...(BE[lang] && BEACH_PAGES.length && img("beaches-fig-tree-bay") ? [{ href: urlBeaches(lang), title: BE[lang].nav, desc: BE[lang].portal.d(F(BEACHES.length)), photo: { src: img("beaches-fig-tree-bay"), alt: BE[lang].portal.alt } }] : []),
   ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
+  ...(WI[lang] && WINERY_PAGES.length && img("wineries-vineyard") ? [{ href: urlWineries(lang), title: WI[lang].nav, desc: WI[lang].portal.d(F(WINERIES.length)), photo: { src: img("wineries-vineyard"), alt: WI[lang].portal.alt } }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
   ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
@@ -83,6 +87,12 @@ if (PL[lang] && SPOTS_PUB.length) {
     text: dd.places.p({ n: F(SPOTS_PUB.length), areas: F(areas.length) }),
     groups: [{ h: dd.byArea, links: areas.map((r) => ({ href: `${urlPlaces(lang)}#area-${r}`, label: PL[lang].ui.regions[r], note: F(inRegion(r).length) })) }] });
 }
+if (BE[lang] && BEACH_PAGES.length) {
+  const be = BE[lang].portal;
+  blocks.push({ id: "beaches", k: be.k, title: be.h, stat: F(BEACHES.length), statLabel: be.s(F(BEACHES.length)), href: urlBeaches(lang), cta: be.cta,
+    text: be.p({ n: F(BEACHES.length), areas: F(BAREAS.length) }),
+    groups: [{ h: dd.byArea, links: BAREAS.map((x) => ({ href: urlBArea(lang, x.slug), label: secTown(x), note: F(inBArea(x.slug).length) })) }] });
+}
 if (HK[lang] && HIKES_PUB.length) {
   const areas = HREGIONS.filter((r) => hikesIn(r).length), open = HIKES_PUB.filter((x) => x.status.kind === "open").length;
   blocks.push({ id: "hikes", k: dd.hikes.k, title: dd.hikes.h, stat: F(HIKES_PUB.length), statLabel: dd.hikes.s(F(HIKES_PUB.length)), href: urlHikes(lang), cta: dd.hikes.cta,
@@ -94,6 +104,12 @@ if (FOOD[lang] && RESTAURANTS.length) {
     text: dd.food.p({ n: F(RESTAURANTS.length), towns: F(FOOD_TOWNS.length) }),
     groups: [{ h: dd.byTown, links: [...FOOD_TOWNS.map((x) => ({ href: urlTown(lang, x.slug), label: secTown(x), note: F(inTown(x.slug).length) })),
       ...(STATS_ON && FS[lang] ? [{ href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 }] : [])] }] });
+}
+if (WI[lang] && WINERY_PAGES.length) {
+  const wi = WI[lang].portal;
+  blocks.push({ id: "wineries", k: wi.k, title: wi.h, stat: F(WINERIES.length), statLabel: wi.s(F(WINERIES.length)), href: urlWineries(lang), cta: wi.cta,
+    text: wi.p({ n: F(WINERIES.length), areas: F(WAREAS.length) }),
+    groups: [{ h: dd.byArea, links: WAREAS.map((x) => ({ href: urlWArea(lang, x.slug), label: secTown(x), note: F(inWArea(x.slug).length) })) }] });
 }
 if (DP[lang] && DP_PAGES.length) {
   const dpTowns = DP_TOWNS.filter((x) => inDpTown(x).length);
@@ -116,8 +132,8 @@ if (SP[lang] && SPA_PAGES.length) {
 }
 
 // Tile grid by count: 7 = four columns with the first (car rental) tile two wide; 8 = two rows of four; 6 or 9 = three
-// columns; else five.
-const grid = entries.length === 7 ? "four" : entries.length === 8 ? "quad" : entries.length % 3 === 0 && entries.length > 5 ? "three" : "five";
+// columns; 10 = two rows of five (two columns on tablets, so no tile is left alone in a row); else five.
+const grid = entries.length === 7 ? "four" : entries.length === 8 ? "quad" : entries.length % 3 === 0 && entries.length > 5 ? "three" : entries.length === 10 ? "five ten" : "five";
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
@@ -152,7 +168,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {entries.map((e, i) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
+              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : grid === "five ten" ? "(max-width: 1000px) 50vw, 20vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
               <h3>{tail(e.title)[0]}<span class="lw">{tail(e.title)[1]}</span></h3>
               <p>{e.desc}</p>
             </a>
@@ -290,6 +306,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 22px }
   .tiles.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px }
   @media (max-width: 1000px) { .tiles.five { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
+  @media (max-width: 1000px) { .tiles.ten { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
   @media (max-width: 640px) { .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .five .tile h3 { font-size: 19px } }
   .five .tile h3 { font-size: 22px }
   .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }

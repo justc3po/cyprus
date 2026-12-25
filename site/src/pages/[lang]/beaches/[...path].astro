@@ -1,0 +1,10 @@
+---
+import BeachesView from "../../../views/BeachesView.astro";
+import { BEACH_PAGES, BEACH_LANGS, type BeachPage } from "../../../lib/beaches";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return BEACH_LANGS.filter((l) => l !== "en").flatMap((lang) => BEACH_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: BeachPage };
+---
+<BeachesView lang={Astro.params.lang as Lang} page={page} />

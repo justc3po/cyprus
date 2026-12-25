@@ -5,7 +5,7 @@ import satori from "satori";
 import sharp from "sharp";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
-import { T, ISLAND_MINI as I, PLACES, val, fmt, nm, colorFor, islandMonth, type Lang, type Place } from "./climate";
+import { T, ISLAND_MINI as I, PLACES, val, fmt, nm, colorFor, islandMonth, latOf, lonOf, type Lang, type Place } from "./climate";
 
 const require = createRequire(import.meta.url);
 const font = (pkg: string, file: string) => readFileSync(require.resolve(`${pkg}/files/${file}`));
@@ -184,6 +184,39 @@ export async function spaCard(p: import("./spa").SpaPage, lang: Lang) {
     : h("div", { gap: 28 }, stat(String(town ? inSTown(town.slug).length : SPAS.length), b.index.listH, BAND));
   const title = c ? c.name : town ? stt(town, lang).h1 : b.index.h1;
   const sub = c ? st(c, lang).kicker : b.index.listH;
+  return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
+}
+/** The weather place nearest to a point: the island card marks it (a beach or a winery has its own coordinates). */
+function placeNear(lat: number, lng: number) {
+  const k = Math.cos((lat * Math.PI) / 180);
+  return PLACES.reduce((best, q) => (Math.hypot((lonOf(q) - lng) * k, latOf(q) - lat) < Math.hypot((lonOf(best) - lng) * k, latOf(best) - lat) ? q : best));
+}
+/** Beach pages: name (or the area / section title), what it is like, its Blue Flag year and sand or pebbles. */
+export async function beachesCard(p: import("./beaches").BeachPage, lang: Lang) {
+  const { BE, BEACHES, BAREAS, inBArea, bet, bat, bareaName } = await import("./beaches");
+  const { BY_SLUG } = await import("./climate");
+  const b = BE[lang], c = p.kind === "b" ? p.b : null, area = p.kind === "area" || p.kind === "b" ? p.area : null;
+  const dot = c ? placeNear(c.lat, c.lng) : area?.weather ? BY_SLUG.get(area.weather) : undefined;
+  const where = area ? bareaName(area, lang) : T[lang].country;
+  const bottom = c
+    ? h("div", { gap: 28 }, stat(b.ui.surfaces[c.surface], b.ui.surface, BAND), ...(c.blueFlag ? [stat(String(c.blueFlag), b.ui.blueFlag, SEA)] : []))
+    : h("div", { gap: 28 }, stat(String(area ? inBArea(area.slug).length : BEACHES.length), b.index.listH, BAND), ...(area ? [] : [stat(String(BAREAS.length), b.index.areasH, SEA)]));
+  const title = c ? c.name : area ? bat(area, lang).h1 : b.index.h1;
+  const sub = c ? bet(c, lang).kicker : b.portal.h;
+  return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
+}
+/** Winery pages: name (or the area / section title), what it is like, since when and the tasting price level. */
+export async function wineriesCard(p: import("./wineries").WineryPage, lang: Lang) {
+  const { WI, WINERIES, WAREAS, inWArea, wit, wat, wareaName } = await import("./wineries");
+  const { BY_SLUG } = await import("./climate");
+  const b = WI[lang], c = p.kind === "w" ? p.w : null, area = p.kind === "area" || p.kind === "w" ? p.area : null;
+  const dot = c && c.lat != null && c.lng != null ? placeNear(c.lat, c.lng) : area?.weather ? BY_SLUG.get(area.weather) : undefined;
+  const where = area ? wareaName(area, lang) : T[lang].country;
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(c.since ? [stat(String(c.since), b.ui.since, BAND)] : []), ...(c.price ? [stat(c.price, b.ui.price, SEA)] : []))
+    : h("div", { gap: 28 }, stat(String(area ? inWArea(area.slug).length : WINERIES.length), b.index.listH, BAND), ...(area ? [] : [stat(String(WAREAS.length), b.index.areasH, SEA)]));
+  const title = c ? c.name : area ? wat(area, lang).h1 : b.index.h1;
+  const sub = c ? wit(c, lang).kicker : b.portal.h;
   return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
 }
 export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
