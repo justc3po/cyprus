@@ -73,4 +73,13 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
       b.remove();
     });
   });
+  // Arrived from a list card's "Show photos" (components/CardActs.astro): that click was the visitor's go-ahead, so the
+  // posts load at once and the page scrolls to them. Only the card's flag for this very page does it.
+  let fromCard = false;
+  try { fromCard = location.hash === "#photos" && sessionStorage.getItem("ig-open") === location.pathname; if (fromCard) sessionStorage.removeItem("ig-open"); } catch { /* storage off */ }
+  if (fromCard) {
+    const sec = document.getElementById("photos");
+    sec?.querySelector<HTMLButtonElement>(".ig-all")?.click();
+    sec?.scrollIntoView({ block: "start" });
+  }
 </script>

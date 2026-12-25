@@ -5,6 +5,7 @@
 // sauna) without ratings or reviews, FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
@@ -131,6 +132,7 @@ const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ..
             <h3><a href={urlS(lang, q)}>{q.name}</a></h3>
             <p>{st(q, lang).desc}</p>
             <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <CardActs mapHref={spaMaps(q, town)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} />
           </li>
         ))}
       </ul>

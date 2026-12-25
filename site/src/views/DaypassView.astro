@@ -5,6 +5,7 @@
 // with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
@@ -169,6 +170,7 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
               <h4><a href={urlHotel(lang, q)}>{q.name}</a></h4>
               <p>{ht(q, lang).desc}</p>
               <p class="chips">{chips(q).map((c) => <span class="chip">{c}</span>)}</p>
+              <CardActs mapHref={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </li>
           ))}
         </ul>

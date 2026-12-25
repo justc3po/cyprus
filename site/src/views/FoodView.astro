@@ -5,6 +5,7 @@
 // reviews (we have none of our own), FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import FoodStats from "../components/food/FoodStats.astro";
@@ -137,6 +138,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
             <h3><a href={urlR(lang, q)}>{q.name}</a></h3>
             <p>{rt(q, lang).desc}</p>
             <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <CardActs mapHref={mapsUrl(q, town)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
           </li>
         ))}
       </ul>
