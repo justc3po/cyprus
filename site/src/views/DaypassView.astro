@@ -164,7 +164,7 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
         <h3 class="townh" id={`town-${s}`}>{townName(s, lang)}</h3>
         <ul class="rlist">
           {inDpTown(s).map((q) => (
-            <li class="card pad">
+            <li class="card pad linkcard">
               <div class="eyebrow">{ht(q, lang).kicker}</div>
               <h4><a href={urlHotel(lang, q)}>{q.name}</a></h4>
               <p>{ht(q, lang).desc}</p>

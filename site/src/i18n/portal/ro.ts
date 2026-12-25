@@ -17,7 +17,7 @@ const de = (x: S) => {
 };
 
 export const portalRo = {
-  seoTitle: "Cipru: vremea, închirieri auto, restaurante, day pass",
+  seoTitle: "Cipru: închirieri auto, vremea, restaurante, day pass",
   desc: (n: S) => `Ciprul lună de lună: vremea în ${de(n)} orașe și sate, temperatura mării, prețuri la închirieri auto, restaurante, day pass la hoteluri și ATV-uri.`,
   heroKicker: "Ghidul insulei",
   heroSub: "Vremea în fiecare oraș și sat, închirieri auto la prețuri reale, unde să mănânci și piscine de hotel pe care le poți folosi o zi.",

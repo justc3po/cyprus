@@ -13,7 +13,7 @@ const pl = (s: S, one: S, few: S, many: S) => {
 };
 
 export const portalPl = {
-  seoTitle: "Cypr: pogoda, wynajem auta, restauracje, day pass w hotelu",
+  seoTitle: "Cypr: wynajem auta, pogoda, restauracje, day pass w hotelu",
   desc: (n: S) => `Cypr miesiąc po miesiącu: pogoda w ${n} miejscowościach, temperatura wody, ceny wynajmu aut, restauracje, karnety dzienne w hotelach i wynajem quadów.`,
   heroKicker: "Przewodnik po wyspie",
   heroSub: "Pogoda w każdym mieście i każdej wsi, wynajem samochodów po prawdziwych cenach, miejsca, gdzie zjeść, i hotelowe baseny, z których można skorzystać przez jeden dzień.",

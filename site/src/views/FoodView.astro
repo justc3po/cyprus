@@ -132,7 +132,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       <h2 id="list-h" class="sr-only">{ix.listH}</h2>
       <ul class="rlist">
         {list.map((q) => (
-          <li class="card pad">
+          <li class="card pad linkcard">
             <div class="eyebrow">{rt(q, lang).kicker}</div>
             <h3><a href={urlR(lang, q)}>{q.name}</a></h3>
             <p>{rt(q, lang).desc}</p>
@@ -151,7 +151,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       <h2 id="towns-h">{ix.townsH}</h2>
       <ul class="rlist">
         {TOWNS.map((q) => (
-          <li class="card pad">
+          <li class="card pad linkcard">
             <h3><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></h3>
             <p>{tt(q, lang).desc}</p>
             <p class="chips"><span class="chip">{ix.count(String(inTown(q.slug).length))}</span></p>
@@ -159,7 +159,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         ))}
       </ul>
     </section>
-    {STATS_ON && <section class="card pad statcta" aria-labelledby="st-h">
+    {STATS_ON && <section class="card pad statcta linkcard" aria-labelledby="st-h">
       <h2 id="st-h"><a href={urlFood(lang, STATS_PATH)}>{FS[lang]!.h1}</a></h2>
       <p>{FS[lang]!.indexText}</p>
     </section>}

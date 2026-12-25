@@ -46,8 +46,8 @@ const now = new Date().getMonth(), cur = SEASONS.findIndex((ms) => ms.includes(n
 
 // Section cards and towns
 const entries = [
-  { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
+  { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
   ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),

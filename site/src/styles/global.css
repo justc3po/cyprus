@@ -101,6 +101,14 @@ tr.cur td { background: var(--bg) } tr.cur td:first-child { box-shadow: inset 4p
 a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px }
 
 [hidden] { display: none !important }
+/* Cards that lead to one page (.linkcard: towns, restaurants, rentals, hotels, the month card) open on a click anywhere:
+   the heading link stretches over the whole card (its ::after covers it), so each card still has one link for screen
+   readers and crawlers. Cards with several actions (places, trails) keep their own buttons. */
+.linkcard { position: relative; transition: box-shadow .15s, transform .15s }
+.linkcard :is(h2, h3, h4) > a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1 }
+.linkcard:hover { box-shadow: 0 6px 22px rgba(0, 0, 0, .08); transform: translateY(-1px) }
+.linkcard:has(a:focus-visible) { outline: 2px solid var(--green); outline-offset: 2px }
+.linkcard a:focus-visible { outline: none }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0 }
 .skip { position: absolute; inset-inline-start: 12px; top: -60px; z-index: 50; background: var(--ink); color: var(--bg); padding: 10px 14px; border-radius: 8px; font-weight: 600 }
 .skip:focus { top: 12px }

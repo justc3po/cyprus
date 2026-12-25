@@ -7,7 +7,7 @@ type S = string;
 const one = (s: S) => Number(s.replace(/\D/g, "")) === 1;
 
 export const portalDe = {
-  seoTitle: "Zypern-Ratgeber: Wetter, Mietwagen, Restaurants, Day Passes",
+  seoTitle: "Zypern-Ratgeber: Mietwagen, Wetter, Restaurants, Day Passes",
   desc: (n: S) => `Zypern Monat für Monat: Wetter für ${n} Städte und Dörfer, Wassertemperatur, Mietwagenpreise, Restaurants, Day Passes für Hotels und Quadverleih.`,
   heroKicker: "Inselführer",
   heroSub: "Wetter für jede Stadt und jedes Dorf, Mietwagen zu echten Preisen, wo man essen kann, und Hotelpools, die man für einen Tag nutzen kann.",

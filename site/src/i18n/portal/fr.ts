@@ -8,7 +8,7 @@ type S = string;
 const sg = (s: S) => Number(s.replace(/\D/g, "")) < 2;
 
 export const portalFr = {
-  seoTitle: "Chypre : météo, location de voiture, restaurants, day pass",
+  seoTitle: "Chypre : location de voiture, météo, restaurants, day pass",
   desc: (n: S) => `Chypre mois par mois : météo de ${n} villes et villages, température de la mer, prix de location de voiture, restaurants, day pass d'hôtel et quads à louer.`,
   heroKicker: "Guide de l'île",
   heroSub: "La météo de chaque ville et de chaque village, la location de voiture aux prix réels, où manger, et les piscines d'hôtel ouvertes pour la journée.",

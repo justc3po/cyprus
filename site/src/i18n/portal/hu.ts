@@ -9,7 +9,7 @@ import type { PortalDict } from "./en";
 type S = string;
 
 export const portalHu = {
-  seoTitle: "Ciprus: időjárás, autóbérlés, éttermek, szállodai napijegyek",
+  seoTitle: "Ciprus: autóbérlés, időjárás, éttermek, szállodai napijegyek",
   desc: (n: S) => `Ciprus hónapról hónapra: időjárás ${n} városban és faluban, vízhőmérséklet, autóbérlési árak, éttermek, szállodai napijegyek és quadbérlés.`,
   heroKicker: "Szigetkalauz",
   heroSub: "Időjárás minden városban és faluban, autóbérlés valós árakon, hogy hol érdemes enni, és szállodai medencék, amelyeket egy napra is igénybe vehet.",

@@ -149,7 +149,7 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
       <h2 id="list-h" class="sr-only">{ix.listH}</h2>
       <ul class="rlist">
         {list.map((q) => (
-          <li class="card pad">
+          <li class="card pad linkcard">
             <div class="eyebrow">{ct(q, lang).kicker}</div>
             <h3><a href={urlC(lang, q)}>{q.name}</a></h3>
             <p>{ct(q, lang).desc}</p>
@@ -169,7 +169,7 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
       <h2 id="towns-h">{ix.townsH}</h2>
       <ul class="rlist">
         {BTOWNS.map((q) => (
-          <li class="card pad">
+          <li class="card pad linkcard">
             <h3><a href={urlBTown(lang, q.slug)}>{bt(q, lang).h1}</a></h3>
             <p>{bt(q, lang).desc}</p>
             <p class="chips"><span class="chip">{ix.count(String(inBTown(q.slug).length))}</span></p>
@@ -177,7 +177,7 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
         ))}
       </ul>
     </section>
-    {RULES && <section class="card pad rulescard">
+    {RULES && <section class="card pad rulescard linkcard">
       <h2><a href={urlRules(lang)}>{rlt(lang).h}</a></h2>
       <p>{rlt(lang).desc}</p>
       <p><a class="cta" href={urlRules(lang)}>{ix.rulesCta}</a></p>

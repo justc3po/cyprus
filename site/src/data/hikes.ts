@@ -16,6 +16,7 @@
 // Credit on the page: "Trail data: Department of Forests, Republic of Cyprus; Cyprus Deputy Ministry of Tourism".
 // Texts are in i18n/hikes/<lang>.ts; a hike is published only when every language has its text.
 import type { Region } from "./places";
+import type { IgPost } from "./food";
 
 export type Difficulty = "easy" | "moderate" | "hard";
 export type HikeStatus =
@@ -42,6 +43,8 @@ export interface Hike {
   popular: boolean;
   status: HikeStatus;
   sources: Source[];
+  /** public Instagram posts of this trail (shown only after "Show photos"); popularity research, see research/hikes/instagram.md */
+  posts?: IgPost[];
 }
 
 export const HIKES_CHECKED = "2026-12-25";
@@ -56,6 +59,7 @@ const CLOSED_TROODOS: Source = { name: "Department of Forests — Closed nature 
 /** the 15 Troodos-area trails closed "until further notice" (snow, frost, erosion, landslides) */
 const WINTER_2026: HikeStatus = { kind: "closed", since: "2026-12-17", source: CLOSED_TROODOS_URL };
 const OPEN: HikeStatus = { kind: "open" };
+const ig = (id: string, by: string, date: string, reel: boolean, embed = true): IgPost => ({ id, by, date, own: false, reel, ...(embed ? {} : { embed: false }) });
 const vc = (name: string, slug: string, path = "nature/nature-trails-2/"): Source =>
   ({ name: `Visit Cyprus — ${name} nature trail`, url: `https://www.visitcyprus.com/discover-cyprus/${path}${slug}/` });
 

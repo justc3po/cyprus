@@ -7,7 +7,7 @@ type S = string;
 const one = (s: S) => Number(s.replace(/\D/g, "")) === 1;
 
 export const portalSv = {
-  seoTitle: "Guide till Cypern: väder, hyrbil, restauranger, dagspass",
+  seoTitle: "Guide till Cypern: hyrbil, väder, restauranger, dagspass",
   desc: (n: S) => `Cypern månad för månad: vädret i ${n} städer och byar, vattentemperatur, hyrbilspriser, restauranger, dagspass på hotell och uthyrning av fyrhjulingar.`,
   heroKicker: "Guide till ön",
   heroSub: "Väder för varje stad och by, hyrbil till verkliga priser, var du kan äta och hotellpooler som du kan använda under en dag.",

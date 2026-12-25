@@ -40,6 +40,15 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
   const out: Link[] = [];
   const push = (l: Link | null) => { if (l && l.section !== here && (!localOnly || l.local)) out.push(l); };
 
+  // Car rental
+  if (RENT[lang]) {
+    const rc = p ? (CITIES[p.slug] ? p.slug : nearestRentCity(p)) : null, rcPlace = rc ? BY_SLUG.get(rc) : undefined;
+    const from = Math.min(...Object.values(CITIES).map((c) => c.minDay));
+    push(p && rc && rcPlace
+      ? { section: "rent", href: urlRent(lang, rc), title: RENT[lang].ui.rentNear(nm(p, lang)), desc: RENT[lang].ui.rentFrom(nm(rcPlace, lang), fmt(CITIES[rc].minDay, lang, CITIES[rc].minDay < 20 && CITIES[rc].minDay % 1 ? 2 : 0)), local: true }
+      : { section: "rent", href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(from, lang)), local: false });
+  }
+
   // Weather
   push(p
     ? { section: "weather", href: urlPlace(lang, p), title: h.explore.weatherIn(nm(p, lang)), desc: `${t.months[6]} ${F2(val(p, 6, "tx")!)}° · ${t.months[0]} ${F2(val(p, 0, "tx")!)}°`, local: true }
@@ -59,15 +68,6 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(p && r
       ? { section: "hikes", href: `${urlHikes(lang)}#area-${r}`, title: h.explore.hikesIn(HK[lang].ui.regions[r]), desc: HK[lang].index.count(F2(hikesIn(r).length)), local: true }
       : { section: "hikes", href: urlHikes(lang), title: HK[lang].index.h1, desc: h.entries.hikes.d(F2(HIKES_PUB.length)), local: false });
-  }
-
-  // Car rental
-  if (RENT[lang]) {
-    const rc = p ? (CITIES[p.slug] ? p.slug : nearestRentCity(p)) : null, rcPlace = rc ? BY_SLUG.get(rc) : undefined;
-    const from = Math.min(...Object.values(CITIES).map((c) => c.minDay));
-    push(p && rc && rcPlace
-      ? { section: "rent", href: urlRent(lang, rc), title: RENT[lang].ui.rentNear(nm(p, lang)), desc: RENT[lang].ui.rentFrom(nm(rcPlace, lang), fmt(CITIES[rc].minDay, lang, CITIES[rc].minDay < 20 && CITIES[rc].minDay % 1 ? 2 : 0)), local: true }
-      : { section: "rent", href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(from, lang)), local: false });
   }
 
   // Restaurants

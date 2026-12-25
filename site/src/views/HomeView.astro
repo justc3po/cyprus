@@ -32,7 +32,7 @@ const az = [...PLACES].sort((a, b) => nm(a, lang).localeCompare(nm(b, lang), lan
   </PageHead>
   <div class="grid2">
     <IslandMap lang={lang} month={month} selected={placeByName("Paphos")} />
-    <aside class="card pad side">
+    <aside class="card pad side linkcard">
       <div class="eyebrow">{t.monthName[month]}</div>
       <h2><a href={urlMonth(lang, month)}>{t.monthTitle(month)}</a></h2>
       <div class="stats">

@@ -7,11 +7,13 @@
 import Base from "../layouts/Base.astro";
 import Explore from "../components/Explore.astro";
 import Faq from "../components/Faq.astro";
+import IgPost from "../components/IgPost.astro";
 import { T, BASE, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { HK, HK_LANGS, HREGIONS, LEVELS, HIKES_PUB, hikesIn, ht, urlHikes, hikeMaps, indexV, num, hours, day } from "../lib/hikes";
 import { HIKES_CHECKED, type Hike } from "../data/hikes";
 import { LI } from "../i18n";
+import { PL } from "../lib/places";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -35,6 +37,9 @@ const levels = LEVELS.filter((l) => HIKES_PUB.some((h) => h.difficulty === l));
 const nf = new Intl.NumberFormat(LI[lang].locale);
 const status = (h: Hike) => h.status.kind === "open" ? null : h.status.kind === "closed" ? u.closed(day(h.status.since, lang)) : u.partly(day(h.status.since, lang), h.status.until ? day(h.status.until, lang) : "");
 const pin = '<path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" />';
+// The Instagram block reuses the places page words ("Show photos", "Visitor's post").
+const pu = PL[lang].ui, igWords = { own: pu.own, guest: pu.guest, frame: pu.frame };
+const igIcon = '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" />';
 const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
 ---
 <Base lang={lang} title={ix.seoTitle} description={ix.desc(v)} path={urlHikes(lang)} alt={alt} og={og} jsonld={jsonld}>
@@ -68,7 +73,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
       <h2 id={`h-${r}`}>{u.regions[r]}</h2>
       <div class="spots">
         {hikesIn(r).map((h) => {
-          const x = ht(h, lang), s = status(h), [a, b] = hours(h.minutes, lang);
+          const x = ht(h, lang), s = status(h), [a, b] = hours(h.minutes, lang), ig = !!h.posts?.length && !!x.photos;
           return (
             <section class:list={["card pad spot", s && "shut"]} id={h.id} data-level={h.difficulty} aria-labelledby={`n-${h.id}`}>
               <div class="eyebrow">{x.kicker}</div>
@@ -86,9 +91,12 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
               <h4>{u.seeH}</h4>
               <ul class="find">{x.see.map((i) => <li>{i}</li>)}</ul>
               <p class="tip">{h.water && <span class="chip">{u.water}</span>} {x.tip}</p>
+              {ig && <p class="igtext">{x.photos}</p>}
               <div class="acts">
                 <a class="mapbtn" href={hikeMaps(h)} target="_blank" rel="noopener" aria-label={u.startLabel(x.name)}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" set:html={pin} />{u.start}</a>
+                {ig && <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" set:html={igIcon} />{pu.load}</button>}
               </div>
+              {ig && <ul class="iggrid" hidden>{h.posts!.map((p) => <IgPost post={p} lang={lang} note={x.posts![p.id]} words={igWords} />)}</ul>}
             </section>
           );
         })}
@@ -142,7 +150,11 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
   .tip .chip { margin-inline-end: 4px; font-weight: 600 }
   .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px }
   .mapbtn { display: inline-flex; align-items: center; gap: 8px; font: 600 14.5px/1 var(--font-body); border-radius: 999px; padding: 11px 18px; text-decoration: none; color: var(--accent-ink); background: var(--accent) }
-  .mapbtn:hover { filter: brightness(1.06) }
+  .mapbtn:hover, .ig-all:hover { filter: brightness(1.06) }
+  .ig-all { display: inline-flex; align-items: center; gap: 8px; font: 600 14.5px/1 var(--font-body); border-radius: 999px; padding: 11px 18px; cursor: pointer; border: 0; color: var(--ink); background: var(--sand) }
+  .igtext { font-size: 14px !important; color: var(--muted) }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0 }
+  .iggrid[hidden] { display: none }
   .none[hidden] { display: none }
   .sources { padding-inline-start: 20px; font-size: 14.5px }
   @media (max-width: 700px) { .filters { position: static } }

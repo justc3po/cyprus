@@ -22,6 +22,10 @@ const t = T[lang];
     <div class="fin">
       <a class="fbrand" href={urlPortal(lang)}>{BRAND}</a>
       <nav class="fcols" aria-label={t.ui.about}>
+        {RENT[lang] && <div>
+          <p class="fh"><a href={urlRent(lang)}>{RENT[lang].nav}</a></p>
+          <ul><li><a href={urlRent(lang)}>{RENT[lang].hub.h1}</a></li></ul>
+        </div>}
         <div>
           <p class="fh"><a href={urlHome(lang)}>{t.weather}</a></p>
           <ul>
@@ -38,10 +42,6 @@ const t = T[lang];
         {HK[lang] && HIKES_PUB.length > 0 && <div>
           <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
           <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
-        </div>}
-        {RENT[lang] && <div>
-          <p class="fh"><a href={urlRent(lang)}>{RENT[lang].nav}</a></p>
-          <ul><li><a href={urlRent(lang)}>{RENT[lang].hub.h1}</a></li></ul>
         </div>}
         {FOOD[lang] && <div>
           <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>

@@ -4,7 +4,7 @@ type S = string;
 
 export const portalEn = {
   /** <title> (≤ 60 characters) and meta description (≤ 160). */
-  seoTitle: "Cyprus guide: weather, car rental, restaurants, day passes",
+  seoTitle: "Cyprus guide: car rental, weather, restaurants, day passes",
   desc: (n: S) => `Cyprus month by month: weather for ${n} towns and villages, sea temperature, car rental prices, restaurants, hotel day passes and quad rental.`,
   /** Small line over the big CYPRUS word on the photo. */
   heroKicker: "Island guide",
