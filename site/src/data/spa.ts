@@ -20,7 +20,7 @@ export interface Spa {
   /** the hotel, for a spa inside one */
   hotel?: string;
   since?: number;
-  street: string;
+  street?: string;
   postcode?: string;
   /** part of town, or distance from it */
   area?: string;

@@ -94,7 +94,7 @@ const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ..
           {c.hotel && <><dt>{u.hotel}</dt><dd>{c.hotel}</dd></>}
           {x.price && <><dt>{u.price}</dt><dd>{x.price}</dd></>}
           <dt>{u.season}</dt><dd>{x.season}</dd>
-          <dt>{u.address}</dt><dd>{c.street}, {c.area ? `${c.area}, ` : ""}{town.name}{postcode ? ` ${postcode}` : ""}<br /><a href={spaMaps(c, town)} target="_blank" rel="noopener">{u.map}</a></dd>
+          <dt>{u.address}</dt><dd>{c.street ? `${c.street}, ` : ""}{c.area ? `${c.area}, ` : ""}{town.name}{postcode ? ` ${postcode}` : ""}<br /><a href={spaMaps(c, town)} target="_blank" rel="noopener">{u.map}</a></dd>
           {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
           {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}>{c.phone}</a></dd></>}
           {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}

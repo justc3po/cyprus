@@ -123,6 +123,8 @@ const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larn
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
 const hero = photo("hero-petra-tou-romiou");
 const site = websiteLd(Astro.site, lang);
+// Tile titles: the last word and the arrow after it stay on one line.
+const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", s] : [s.slice(0, i + 1), s.slice(i + 1)] };
 ---
 <Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site, orgLd(Astro.site)]} shell="home">
   <section class="hero" aria-labelledby="hero-h">
@@ -151,7 +153,7 @@ const site = websiteLd(Astro.site, lang);
           <li>
             <a class="tile" href={e.href}>
               <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
-              <h3>{e.title}</h3>
+              <h3>{tail(e.title)[0]}<span class="lw">{tail(e.title)[1]}</span></h3>
               <p>{e.desc}</p>
             </a>
           </li>
@@ -237,7 +239,7 @@ const site = websiteLd(Astro.site, lang);
           <li>
             <a class="tile" href={urlPlace(lang, p)}>
               <Picture class="tile-img" src={ph.src} alt={ph.alt} formats={["avif", "webp"]} widths={[320, 480, 720]} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
-              <h3>{nm(p, lang)}</h3>
+              <h3>{tail(nm(p, lang))[0]}<span class="lw">{tail(nm(p, lang))[1]}</span></h3>
               <p class="tt"><span>{t.months[6]} <b>{F(val(p, 6, "tx"))}°</b></span><span>{t.months[0]} <b>{F(val(p, 0, "tx"))}°</b></span></p>
               {counts && <p class="tc">{counts}</p>}
             </a>
@@ -307,6 +309,12 @@ const site = websiteLd(Astro.site, lang);
   .tile h3 { margin: 4px 0 0; font: 800 24px/1.1 var(--font-serif); color: var(--ink) }
   .six .tile h3 { font-size: 19px }
   .tile:hover h3 { color: var(--green) }
+  /* The same round arrow as on link cards, after the tile's title. */
+  .tile .lw { white-space: nowrap }
+  .tile .lw::after { content: ""; display: inline-block; width: 1.15em; height: 1.15em; margin-inline-start: .35em; vertical-align: -.2em; border-radius: 50%; background: var(--green) var(--arrow) center / 60% no-repeat; transition: transform .15s }
+  .tile:hover .lw::after { transform: translateX(3px) }
+  :global([dir="rtl"]) .tile .lw::after { transform: scaleX(-1) }
+  :global([dir="rtl"]) .tile:hover .lw::after { transform: scaleX(-1) translateX(3px) }
   .tile p { margin: 0; font-size: 15px; color: var(--muted) }
   .tile p.tc { font-size: 13px; line-height: 1.35 }
   .tt { display: flex; gap: 12px; font-size: 13.5px } .tt b { color: var(--ink); font: 800 16px var(--font-caps) }
