@@ -311,17 +311,18 @@ export const pl = {
 
   privacy: {
     title: "Prywatność",
-    desc: "Co zbiera locals.cy: bez własnych plików cookie i bez kont, a odwiedziny są liczone bez identyfikowania odwiedzających.",
+    desc: "Co zbiera locals.cy: bez kont i reklam, odwiedziny liczone bez plików cookie, a Google Analytics tylko za Twoją zgodą.",
     body: (issues: S) => `
 <p><strong>Obowiązuje od 26 grudnia 2026 r.</strong></p>
 <h2>Czego nie zbieramy</h2>
-<p>Serwis nie zapisuje własnych plików cookie i nie ma reklam, formularzy ani kont. Nie zbieramy ani nie przechowujemy danych osobowych.</p>
+<p>Serwis nie ma reklam, formularzy ani kont i nigdy nie pytamy o imię ani dane kontaktowe. Bez Twojej zgody serwis nie zapisuje własnych plików cookie.</p>
 <h2>Co się dzieje podczas przeglądania</h2>
 <ul>
 <li><strong>Hosting.</strong> Serwis działa na Cloudflare Pages. Cloudflare może ze względów bezpieczeństwa zapisywać adresy IP odwiedzających; zob. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">oświadczenie Cloudflare o prywatności</a>.</li>
 <li><strong>Licznik odwiedzin.</strong> Odsłony stron liczy <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a>. Mały skrypt Cloudflare przekazuje, która strona została otwarta, z jakiego serwisu przychodzisz, Twój kraj, typ urządzenia, przeglądarkę i system operacyjny oraz to, jak szybko wczytała się strona. Według Cloudflare nie używa się do tego plików cookie ani pamięci przeglądarki i nie identyfikuje się poszczególnych odwiedzających. Jeśli bloker reklam zatrzyma skrypt, serwis działa jak zwykle.</li>
+<li><strong>Google Analytics, tylko za Twoją zgodą.</strong> Jeśli w komunikacie o plikach cookie wybierzesz „Akceptuję”, wczyta się także Google Analytics. Zapisuje on pliki cookie na Twoim urządzeniu (_ga, do 6 miesięcy) i przekazuje Google, które strony otwierasz i z jakich linków korzystasz, jak trafiasz do serwisu, Twoją przybliżoną lokalizację oraz urządzenie i przeglądarkę. Przeglądarka dostaje losowy numer, aby kolejna wizyta nie liczyła się jako nowy odwiedzający. Funkcje reklamowe są wyłączone. Google może przetwarzać te dane poza UE i przechowuje szczegółowe zapisy do 14 miesięcy od Twojej ostatniej wizyty; zob. <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">jak Google wykorzystuje te dane</a>. Jeśli odmówisz, z Google Analytics nic się nie wczytuje. Decyzję możesz zmienić linkiem „Ustawienia cookie” na dole każdej strony: jeśli tam odmówisz, pliki cookie zostaną usunięte.</li>
 <li><strong>Prognoza pogody.</strong> Karty „Teraz” pobierają prognozę z <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> bezpośrednio z Twojej przeglądarki, więc Open-Meteo widzi Twój adres IP. Przekazujemy tylko współrzędne otwartej miejscowości.</li>
-<li><strong>Pamięć przeglądarki.</strong> Aby nie wczytywać prognozy dwa razy, przeglądarka przechowuje ją do 10 minut w sessionStorage. Dane zostają na Twoim urządzeniu i są usuwane po zamknięciu karty.</li>
+<li><strong>Pamięć przeglądarki.</strong> Aby nie wczytywać prognozy dwa razy, przeglądarka przechowuje ją do 10 minut w sessionStorage. Dane zostają na Twoim urządzeniu i są usuwane po zamknięciu karty. Twoja odpowiedź na pytanie o pliki cookie jest przechowywana w localStorage przez 6 miesięcy, abyśmy nie pytali na każdej stronie.</li>
 <li><strong>Czcionki</strong> wczytują się z naszego serwisu, a nie z serwerów zewnętrznych.</li>
 </ul>
 <h2>Linki do innych serwisów</h2>

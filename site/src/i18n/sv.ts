@@ -295,17 +295,18 @@ export const sv = {
 
   privacy: {
     title: "Integritet",
-    desc: "Vad locals.cy samlar in: inga egna kakor, inga konton och en besöksräkning som inte identifierar någon.",
+    desc: "Vad locals.cy samlar in: inga konton eller annonser, besök räknas utan kakor och Google Analytics används bara om du godkänner det.",
     body: (issues: S) => `
 <p><strong>Gäller från den 26 december 2026.</strong></p>
 <h2>Vad vi inte samlar in</h2>
-<p>Webbplatsen sätter inga egna kakor och har inga annonser, formulär eller konton. Vi samlar inte in och lagrar inte några personuppgifter.</p>
+<p>Webbplatsen har inga annonser, formulär eller konton, och vi frågar aldrig efter namn eller kontaktuppgifter. Utan ditt samtycke sätter webbplatsen inga egna kakor.</p>
 <h2>Vad som händer när du besöker webbplatsen</h2>
 <ul>
 <li><strong>Webbhotell.</strong> Webbplatsen körs på Cloudflare Pages. Cloudflare kan logga besökarnas IP-adresser av säkerhetsskäl; se <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflares integritetspolicy</a>.</li>
 <li><strong>Besöksräknare.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> räknar sidvisningar. Ett litet skript från Cloudflare rapporterar vilken sida som öppnades, vilken webbplats du kom från, ditt land, typ av enhet, webbläsare och operativsystem samt hur snabbt sidan laddades. Enligt Cloudflare används varken kakor eller webbläsarens lagring för detta, och enskilda besökare identifieras inte. Om en annonsblockerare stoppar skriptet fungerar webbplatsen som vanligt.</li>
+<li><strong>Google Analytics, bara om du godkänner det.</strong> Om du trycker på ”Godkänn” i rutan om kakor laddas även Google Analytics. Det sparar kakor på din enhet (_ga, i upp till 6 månader) och talar om för Google vilka sidor du öppnar och vilka länkar du följer, hur du hittade hit, din ungefärliga plats samt din enhet och webbläsare. Webbläsaren får ett slumpmässigt nummer, så att ett andra besök inte räknas som en ny besökare. Annonsfunktionerna är avstängda. Google kan behandla uppgifterna utanför EU och sparar detaljerade poster i upp till 14 månader efter ditt senaste besök; se <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">hur Google använder uppgifterna</a>. Om du nekar laddas ingenting från Google Analytics. Du kan ändra dig via länken ”Inställningar för kakor” längst ned på varje sida: nekar du där raderas kakorna.</li>
 <li><strong>Väderprognos.</strong> Korten ”Just nu” hämtar prognosen från <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> direkt från din webbläsare, så Open-Meteo ser din IP-adress. Vi skickar bara koordinaterna för den ort du har öppnat.</li>
-<li><strong>Lagring i webbläsaren.</strong> För att prognosen inte ska laddas två gånger sparar din webbläsare den i upp till 10 minuter i sessionStorage. Den stannar på din enhet och raderas när du stänger fliken.</li>
+<li><strong>Lagring i webbläsaren.</strong> För att prognosen inte ska laddas två gånger sparar din webbläsare den i upp till 10 minuter i sessionStorage. Den stannar på din enhet och raderas när du stänger fliken. Ditt svar om kakor sparas i localStorage i 6 månader, så att vi inte frågar på varje sida.</li>
 <li><strong>Typsnitt</strong> laddas från vår egen webbplats, inte från externa servrar.</li>
 </ul>
 <h2>Länkar till andra webbplatser</h2>

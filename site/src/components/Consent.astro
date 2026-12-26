@@ -1,0 +1,84 @@
+---
+// Google Analytics, only after a yes. A small notice at the bottom of the page asks once; until the visitor accepts,
+// nothing is requested from Google. The answer is kept in localStorage for 6 months, as long as the _ga cookies live.
+// The "Cookie settings" link in the footer (.ck-open) opens the notice again; a no there deletes the cookies. Browsers
+// that send Global Privacy Control are not asked. Ad features stay off. Only the live site counts: previews and the
+// dev server don't match `data-host`. Texts: i18n/consent.ts; the privacy page describes the same facts.
+import { CONSENT } from "../i18n/consent";
+import { T, type Lang } from "../lib/climate";
+import { urlPrivacy } from "../lib/pages";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = CONSENT[lang];
+---
+<div class="ck" role="region" aria-label={c.open} tabindex="-1" data-ga="G-ZHC0VV53RB" data-host="locals.cy" data-nosnippet hidden>
+  <p>{c.text} <a href={urlPrivacy(lang)}>{T[lang].ui.links.privacy}</a></p>
+  <div><button type="button" class="btn green" data-v="yes">{c.yes}</button><button type="button" class="btn dark" data-v="no">{c.no}</button></div>
+</div>
+<style>
+  .ck { position: fixed; z-index: 40; inset-inline-start: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: min(400px, calc(100vw - 32px));
+    display: grid; gap: 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 12px 34px -10px rgba(34, 26, 23, .4) }
+  .ck[hidden] { display: none }
+  .ck:focus { outline: none }
+  .ck p { margin: 0; font-size: 14px; line-height: 1.45 }
+  .ck div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+  .ck button { justify-content: center; cursor: pointer }
+  @media print { .ck { display: none } }
+</style>
+<script>
+  const bar = document.querySelector<HTMLElement>(".ck");
+  if (bar) {
+    const id = bar.dataset.ga!, KEY = "ga-consent", DAYS = 180;
+    const w = window as unknown as Record<string, unknown> & { dataLayer?: unknown[] };
+    let loaded = false, opener: HTMLElement | null = null;
+
+    const read = (): string | undefined => {
+      try { const c = JSON.parse(localStorage.getItem(KEY) || "null"); if (c && Date.now() - c.at < DAYS * 864e5) return c.v; } catch { /* storage off */ }
+    };
+    const start = () => {
+      w[`ga-disable-${id}`] = false;
+      if (loaded || location.hostname !== bar.dataset.host) return;
+      loaded = true;
+      const layer = (w.dataLayer ??= []);
+      // gtag.js reads the `arguments` object itself, not an array.
+      function gtag(..._a: unknown[]) { layer.push(arguments); }
+      gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      gtag("js", new Date());
+      gtag("config", id, { cookie_expires: DAYS * 86400, cookie_update: false, cookie_flags: "SameSite=Lax;Secure", allow_google_signals: false, allow_ad_personalization_signals: false });
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+      document.head.append(s);
+    };
+    const stop = () => {
+      w[`ga-disable-${id}`] = true;
+      for (const c of document.cookie.split("; ")) {
+        const n = c.split("=")[0];
+        if (/^_ga(_|$)/.test(n)) for (const d of ["", `; domain=${location.hostname}`, `; domain=.${location.hostname}`]) document.cookie = `${n}=; path=/; max-age=0${d}`;
+      }
+    };
+
+    bar.addEventListener("click", (e) => {
+      const v = (e.target as HTMLElement).closest<HTMLElement>("[data-v]")?.dataset.v;
+      if (!v) return;
+      try { localStorage.setItem(KEY, JSON.stringify({ v, at: Date.now() })); } catch { /* storage off: asked again on the next page */ }
+      bar.hidden = true;
+      if (v === "yes") start(); else stop();
+      opener?.focus();
+      opener = null;
+    });
+    document.querySelectorAll<HTMLButtonElement>(".ck-open").forEach((b) => {
+      b.closest("li")!.hidden = false;
+      b.addEventListener("click", () => { opener = b; bar.hidden = false; bar.focus(); });
+    });
+
+    // After the page itself has loaded, so neither the notice nor Google's script delays it.
+    const go = () => {
+      const v = read();
+      if (v === "yes") start();
+      else if (!v && !(navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) bar.hidden = false;
+    };
+    if (document.readyState === "complete") go(); else addEventListener("load", go);
+  }
+</script>

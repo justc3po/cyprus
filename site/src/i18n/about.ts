@@ -41,7 +41,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "What we don't do",
     no: [
       "We don't publish ratings or reviews of our own. Instagram posts on our pages belong to their authors and load only when you ask for them.",
-      "The site sets no cookies and shows no ads. We count visits with Cloudflare Web Analytics, which works without cookies and does not identify visitors.",
+      "The site shows no ads. We count visits with Cloudflare Web Analytics, which works without cookies. Google Analytics, which does use cookies, turns on only if you accept it.",
     ],
     moneyH: "How the site pays for itself",
     money: ["The car rental search on the site is run by Localrent. When you book a car through it, Localrent may pay locals.cy a commission."],
@@ -64,7 +64,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Чего мы не делаем",
     no: [
       "Мы не публикуем собственных оценок и отзывов. Посты из Instagram на наших страницах принадлежат их авторам и загружаются, только когда вы об этом попросите.",
-      "Сайт не ставит cookie и не показывает рекламу. Посещения считает Cloudflare Web Analytics, без cookie и без распознавания посетителей.",
+      "Сайт не показывает рекламу. Посещения считает Cloudflare Web Analytics, без cookie. Google Analytics использует cookie и включается, только если вы согласитесь.",
     ],
     moneyH: "На что живёт сайт",
     money: ["Поиск машин в аренду на сайте работает на Localrent. Если вы бронируете машину через него, Localrent может платить locals.cy комиссию."],
@@ -87,7 +87,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Τι δεν κάνουμε",
     no: [
       "Δεν δημοσιεύουμε δικές μας βαθμολογίες ή κριτικές. Οι αναρτήσεις του Instagram στις σελίδες μας ανήκουν στους δημιουργούς τους και φορτώνουν μόνο όταν το ζητήσετε.",
-      "Ο ιστότοπος δεν αποθηκεύει cookies και δεν προβάλλει διαφημίσεις. Τις επισκέψεις μετρά το Cloudflare Web Analytics, χωρίς cookies και χωρίς ταυτοποίηση των επισκεπτών.",
+      "Ο ιστότοπος δεν προβάλλει διαφημίσεις. Τις επισκέψεις μετρά το Cloudflare Web Analytics, χωρίς cookies. Το Google Analytics, που χρησιμοποιεί cookies, ενεργοποιείται μόνο αν το δεχτείτε.",
     ],
     moneyH: "Πώς χρηματοδοτείται ο ιστότοπος",
     money: ["Η αναζήτηση ενοικίασης αυτοκινήτων στον ιστότοπο λειτουργεί μέσω της Localrent. Όταν κλείνετε αυτοκίνητο μέσω αυτής, η Localrent μπορεί να καταβάλει προμήθεια στο locals.cy."],
@@ -110,7 +110,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "מה אנחנו לא עושים",
     no: [
       "אנחנו לא מפרסמים דירוגים או ביקורות משלנו. הפוסטים מאינסטגרם בעמודים שלנו שייכים ליוצריהם ונטענים רק כשמבקשים אותם.",
-      "האתר לא משתמש בעוגיות ולא מציג פרסומות. את הביקורים סופר Cloudflare Web Analytics, בלי עוגיות ובלי לזהות את המבקרים.",
+      "אין באתר פרסומות. את הביקורים סופר Cloudflare Web Analytics, בלי עוגיות. Google Analytics, שכן משתמש בעוגיות, מופעל רק אם תאשרו.",
     ],
     moneyH: "איך האתר מתממן",
     money: ["חיפוש השכרת הרכב באתר מופעל על ידי Localrent. כשמזמינים דרכו רכב, Localrent עשויה לשלם ל־locals.cy עמלה."],
@@ -133,7 +133,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Czego nie robimy",
     no: [
       "Nie publikujemy własnych ocen ani recenzji. Posty z Instagrama na naszych stronach należą do ich autorów i ładują się dopiero wtedy, gdy o to poprosisz.",
-      "Serwis nie używa plików cookie i nie wyświetla reklam. Odwiedziny liczy Cloudflare Web Analytics, bez plików cookie i bez identyfikowania odwiedzających.",
+      "Serwis nie wyświetla reklam. Odwiedziny liczy Cloudflare Web Analytics, bez plików cookie. Google Analytics, który ich używa, włącza się tylko za Twoją zgodą.",
     ],
     moneyH: "Z czego utrzymuje się serwis",
     money: ["Wyszukiwarkę wynajmu samochodów w serwisie prowadzi Localrent. Gdy rezerwujesz przez nią samochód, Localrent może wypłacić locals.cy prowizję."],
@@ -156,7 +156,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Was wir nicht tun",
     no: [
       "Wir veröffentlichen keine eigenen Bewertungen oder Rezensionen. Instagram-Beiträge auf unseren Seiten gehören ihren Urhebern und werden erst geladen, wenn man sie anfordert.",
-      "Die Seite setzt keine Cookies und zeigt keine Werbung. Besuche zählt Cloudflare Web Analytics, ohne Cookies und ohne Besucher zu identifizieren.",
+      "Die Seite zeigt keine Werbung. Besuche zählt Cloudflare Web Analytics, ohne Cookies. Google Analytics verwendet Cookies und wird nur nach Zustimmung eingeschaltet.",
     ],
     moneyH: "Wie sich die Seite finanziert",
     money: ["Die Mietwagensuche auf der Seite wird von Localrent betrieben. Wird darüber ein Auto gebucht, kann Localrent locals.cy eine Provision zahlen."],
@@ -179,7 +179,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Vad vi inte gör",
     no: [
       "Vi publicerar inga egna betyg eller recensioner. Instagraminläggen på våra sidor tillhör sina upphovspersoner och laddas först när du ber om dem.",
-      "Sajten använder inga kakor och visar inga annonser. Besöken räknas av Cloudflare Web Analytics, utan kakor och utan att identifiera besökarna.",
+      "Sajten visar inga annonser. Besöken räknas av Cloudflare Web Analytics, utan kakor. Google Analytics, som använder kakor, slås på bara om du godkänner det.",
     ],
     moneyH: "Hur sajten finansieras",
     money: ["Biluthyrningssökningen på sajten drivs av Localrent. När du bokar en bil där kan Localrent betala provision till locals.cy."],
@@ -202,7 +202,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Ce nu facem",
     no: [
       "Nu publicăm note sau recenzii proprii. Postările de pe Instagram de pe paginile noastre aparțin autorilor lor și se încarcă doar când le ceri.",
-      "Site-ul nu folosește cookie-uri și nu afișează reclame. Vizitele sunt numărate de Cloudflare Web Analytics, fără cookie-uri și fără a identifica vizitatorii.",
+      "Site-ul nu afișează reclame. Vizitele sunt numărate de Cloudflare Web Analytics, fără cookie-uri. Google Analytics, care folosește cookie-uri, pornește doar dacă îl accepți.",
     ],
     moneyH: "Din ce se întreține site-ul",
     money: ["Căutarea de mașini de închiriat de pe site este oferită de Localrent. Când rezervi o mașină prin ea, Localrent poate plăti un comision către locals.cy."],
@@ -225,7 +225,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Ce que nous ne faisons pas",
     no: [
       "Nous ne publions ni notes ni avis de notre part. Les publications Instagram de nos pages appartiennent à leurs auteurs et ne se chargent que si vous le demandez.",
-      "Le site n'utilise pas de cookies et n'affiche pas de publicité. Les visites sont comptées par Cloudflare Web Analytics, sans cookies et sans identifier les visiteurs.",
+      "Le site n'affiche pas de publicité. Les visites sont comptées par Cloudflare Web Analytics, sans cookies. Google Analytics, qui en utilise, ne s'active que si vous l'acceptez.",
     ],
     moneyH: "Comment le site se finance",
     money: ["La recherche de voitures de location du site est fournie par Localrent. Si vous réservez une voiture par ce biais, Localrent peut verser une commission à locals.cy."],
@@ -248,7 +248,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     notH: "Amit nem teszünk",
     no: [
       "Nem teszünk közzé saját értékeléseket vagy véleményeket. Az oldalainkon szereplő Instagram-bejegyzések szerzőik tulajdonában vannak, és csak akkor töltődnek be, ha kéri őket.",
-      "Az oldal nem használ sütiket, és nem jelenít meg hirdetéseket. A látogatásokat a Cloudflare Web Analytics számolja, sütik nélkül és a látogatók azonosítása nélkül.",
+      "Az oldal nem jelenít meg hirdetéseket. A látogatásokat a Cloudflare Web Analytics számolja, sütik nélkül. A sütiket használó Google Analytics csak akkor kapcsol be, ha elfogadja.",
     ],
     moneyH: "Miből tartja fenn magát az oldal",
     money: ["Az oldalon az autóbérlés keresőjét a Localrent működteti. Ha ezen keresztül foglal autót, a Localrent jutalékot fizethet a locals.cy-nak."],

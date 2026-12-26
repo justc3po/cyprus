@@ -1,6 +1,6 @@
 ---
 // Every page's <head>: title/description, self-canonical, hreflang (+x-default), Open Graph + Twitter Card, JSON-LD.
-// Rules: SEO.md. Fonts are self-hosted (no requests to Google from the visitor's browser).
+// Rules: SEO.md. Fonts are self-hosted; the browser contacts Google only if the visitor accepts Analytics (Consent.astro).
 import "@fontsource/fira-sans-condensed/800.css";
 import "@fontsource-variable/literata/wght.css";
 import "@fontsource-variable/inter/index.css";
@@ -22,6 +22,7 @@ import { BASE, T, type Lang } from "../lib/climate";
 import { LANGS, LI } from "../i18n";
 import SiteHeader from "../components/SiteHeader.astro";
 import Footer from "../components/Footer.astro";
+import Consent from "../components/Consent.astro";
 
 interface Props {
   title: string; description: string; lang: Lang; path: string;
@@ -94,6 +95,7 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
     <SiteHeader lang={lang} alt={alt ?? homes} over={shell === "home"} />
     {shell === "site" ? <main id="main" class="wrap" tabindex="-1"><slot /></main> : <main id="main" tabindex="-1"><slot /></main>}
     <Footer lang={lang} />
+    <Consent lang={lang} />
     <script>
       // Phones: the "← section" link above a page title (global.css, .crumbs) goes back in history when the visitor came
       // from that section's list, so the list opens as they left it: same area chosen, same place on the page. Otherwise

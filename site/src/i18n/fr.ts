@@ -298,17 +298,18 @@ export const fr = {
 
   privacy: {
     title: "Confidentialité",
-    desc: "Ce que collecte locals.cy : aucun cookie propre au site, aucun compte et un comptage des visites qui n'identifie personne.",
+    desc: "Ce que collecte locals.cy : ni comptes ni publicité, des visites comptées sans cookies et Google Analytics seulement si vous l'acceptez.",
     body: (issues: S) => `
 <p><strong>En vigueur à partir du 26 décembre 2026.</strong></p>
 <h2>Ce que nous ne collectons pas</h2>
-<p>Le site ne dépose aucun cookie qui lui soit propre et n'a ni publicité, ni formulaires, ni comptes. Nous ne collectons ni ne conservons aucune donnée personnelle.</p>
+<p>Le site n'a ni publicité, ni formulaires, ni comptes, et nous ne demandons jamais votre nom ni vos coordonnées. Sans votre accord, il ne dépose aucun cookie qui lui soit propre.</p>
 <h2>Ce qui se passe pendant votre visite</h2>
 <ul>
 <li><strong>Hébergement.</strong> Le site est hébergé sur Cloudflare Pages. Cloudflare peut enregistrer l'adresse IP des visiteurs à des fins de sécurité ; voir la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">déclaration de confidentialité de Cloudflare</a>.</li>
 <li><strong>Compteur de visites.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> compte les pages vues. Un petit script de Cloudflare indique quelle page a été ouverte, de quel site vous venez, votre pays, le type d'appareil, le navigateur et le système d'exploitation, ainsi que le temps de chargement de la page. Selon Cloudflare, aucun cookie ni stockage du navigateur n'est utilisé pour cela et les visiteurs ne sont pas identifiés individuellement. Si un bloqueur de publicités arrête le script, le site fonctionne normalement.</li>
+<li><strong>Google Analytics, seulement si vous l'acceptez.</strong> Si vous appuyez sur « Accepter » dans le message sur les cookies, Google Analytics se charge aussi. Il enregistre des cookies sur votre appareil (_ga, 6 mois au maximum) et indique à Google les pages que vous ouvrez et les liens que vous suivez, comment vous avez trouvé le site, votre position approximative, ainsi que votre appareil et votre navigateur. Votre navigateur reçoit un numéro aléatoire, pour qu'une deuxième visite ne soit pas comptée comme un nouveau visiteur. Les fonctions publicitaires sont désactivées. Google peut traiter ces données hors de l'UE et conserve les données détaillées jusqu'à 14 mois après votre dernière visite ; voir <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">comment Google utilise ces données</a>. Si vous refusez, rien n'est chargé depuis Google Analytics. Pour changer d'avis, utilisez le lien « Gestion des cookies » en bas de chaque page : si vous y refusez, les cookies sont supprimés.</li>
 <li><strong>Prévisions météo.</strong> Les blocs « En ce moment » demandent les prévisions à <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> directement depuis votre navigateur : Open-Meteo voit donc votre adresse IP. Nous n'envoyons que les coordonnées du lieu que vous avez ouvert.</li>
-<li><strong>Stockage du navigateur.</strong> Pour éviter de charger deux fois les prévisions, votre navigateur les garde jusqu'à 10 minutes dans le sessionStorage. Elles restent sur votre appareil et sont effacées à la fermeture de l'onglet.</li>
+<li><strong>Stockage du navigateur.</strong> Pour éviter de charger deux fois les prévisions, votre navigateur les garde jusqu'à 10 minutes dans le sessionStorage. Elles restent sur votre appareil et sont effacées à la fermeture de l'onglet. Votre réponse au message sur les cookies est gardée 6 mois dans le localStorage, pour ne pas vous poser la question à chaque page.</li>
 <li><strong>Les polices</strong> sont chargées depuis notre propre site, et non depuis des serveurs tiers.</li>
 </ul>
 <h2>Liens vers d'autres sites</h2>

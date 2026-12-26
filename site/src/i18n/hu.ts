@@ -307,17 +307,18 @@ export const hu = {
 
   privacy: {
     title: "Adatvédelem",
-    desc: "Mit gyűjt a locals.cy: nincsenek saját sütik és felhasználói fiókok, a látogatásokat pedig azonosítás nélkül számoljuk.",
+    desc: "Mit gyűjt a locals.cy: nincsenek fiókok és hirdetések, a látogatásokat sütik nélkül számoljuk, Google Analytics csak hozzájárulással.",
     body: (issues: S) => `
 <p><strong>Hatályos 2026. december 26-tól.</strong></p>
 <h2>Amit nem gyűjtünk</h2>
-<p>Az oldal nem helyez el saját sütiket, és nincsenek rajta hirdetések, űrlapok vagy felhasználói fiókok. Személyes adatokat nem gyűjtünk és nem tárolunk.</p>
+<p>Az oldalon nincsenek hirdetések, űrlapok vagy felhasználói fiókok, és soha nem kérjük a nevét vagy az elérhetőségét. Hozzájárulása nélkül az oldal nem helyez el saját sütiket.</p>
 <h2>Mi történik böngészés közben</h2>
 <ul>
 <li><strong>Hoszting.</strong> Az oldal a Cloudflare Pages szolgáltatáson fut. A Cloudflare biztonsági okokból naplózhatja a látogatók IP-címét; lásd a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare adatvédelmi nyilatkozatát</a>.</li>
 <li><strong>Látogatásszámláló.</strong> Az oldalmegtekintéseket a <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> számolja. A Cloudflare egy kis szkriptje jelzi, melyik oldalt nyitották meg, melyik webhelyről érkezett, az Ön országát, az eszköz típusát, a böngészőt és az operációs rendszert, valamint azt, milyen gyorsan töltődött be az oldal. A Cloudflare szerint ehhez nem használnak sütiket vagy böngészőtárhelyet, és az egyes látogatókat nem azonosítják. Ha egy reklámblokkoló leállítja a szkriptet, az oldal ugyanúgy működik.</li>
+<li><strong>Google Analytics, csak ha elfogadja.</strong> Ha a sütikről szóló üzenetben az „Elfogadom” gombra kattint, a Google Analytics is betöltődik. Sütiket tárol az eszközén (_ga, legfeljebb 6 hónapig), és közli a Google-lel, mely oldalakat nyitja meg és mely linkekre kattint, hogyan talált ide, az Ön hozzávetőleges helyét, valamint az eszközét és a böngészőjét. A böngésző véletlenszerű számot kap, hogy a második látogatás ne számítson új látogatónak. A hirdetési funkciók ki vannak kapcsolva. A Google az EU-n kívül is kezelheti az adatokat, és a részletes bejegyzéseket az utolsó látogatása után legfeljebb 14 hónapig őrzi meg; lásd: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">hogyan használja a Google ezeket az adatokat</a>. Ha elutasítja, semmi sem töltődik be a Google Analyticsből. Döntését bármelyik oldal alján a „Sütibeállítások” linkkel módosíthatja: ha ott elutasítja, a sütik törlődnek.</li>
 <li><strong>Időjárás-előrejelzés.</strong> A „Most” kártyák közvetlenül az Ön böngészőjéből kérik le az előrejelzést az <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> szolgáltatástól, így az Open-Meteo látja az Ön IP-címét. Csak a megnyitott hely koordinátáit küldjük el.</li>
-<li><strong>Böngészőtárhely.</strong> Hogy az előrejelzést ne kelljen kétszer betölteni, a böngésző legfeljebb 10 percig tárolja a sessionStorage-ban. Az adat az Ön eszközén marad, és a lap bezárásakor törlődik.</li>
+<li><strong>Böngészőtárhely.</strong> Hogy az előrejelzést ne kelljen kétszer betölteni, a böngésző legfeljebb 10 percig tárolja a sessionStorage-ban. Az adat az Ön eszközén marad, és a lap bezárásakor törlődik. A sütikre adott válaszát 6 hónapig a localStorage tárolja, hogy ne kérdezzük meg minden oldalon.</li>
 <li><strong>A betűtípusok</strong> a saját oldalunkról töltődnek be, nem külső szerverekről.</li>
 </ul>
 <h2>Más oldalakra mutató linkek</h2>

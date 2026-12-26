@@ -307,17 +307,18 @@ export const ro = {
 
   privacy: {
     title: "Confidențialitate",
-    desc: "Ce colectează locals.cy: fără cookie-uri proprii, fără conturi, iar vizitele se numără fără a identifica pe nimeni.",
+    desc: "Ce colectează locals.cy: fără conturi și reclame, vizite numărate fără cookie-uri și Google Analytics doar dacă îl accepți.",
     body: (issues: S) => `
 <p><strong>În vigoare din 26 decembrie 2026.</strong></p>
 <h2>Ce nu colectăm</h2>
-<p>Site-ul nu setează cookie-uri proprii și nu are reclame, formulare sau conturi. Nu colectăm și nu stocăm date personale.</p>
+<p>Site-ul nu are reclame, formulare sau conturi și nu îți cerem niciodată numele sau datele de contact. Fără acordul tău, site-ul nu setează cookie-uri proprii.</p>
 <h2>Ce se întâmplă când navighezi</h2>
 <ul>
 <li><strong>Găzduire.</strong> Site-ul rulează pe Cloudflare Pages. Cloudflare poate înregistra adresele IP ale vizitatorilor din motive de securitate; vezi <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">declarația de confidențialitate Cloudflare</a>.</li>
 <li><strong>Contor de vizite.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> numără afișările de pagini. Un mic script Cloudflare transmite ce pagină a fost deschisă, de pe ce site ai venit, țara ta, tipul de dispozitiv, browserul și sistemul de operare, precum și cât de repede s-a încărcat pagina. Potrivit Cloudflare, pentru asta nu se folosesc cookie-uri sau stocarea din browser, iar vizitatorii nu sunt identificați individual. Dacă un program de blocare a reclamelor oprește scriptul, site-ul funcționează ca de obicei.</li>
+<li><strong>Google Analytics, doar dacă îl accepți.</strong> Dacă apeși „Accept” în mesajul despre cookie-uri, se încarcă și Google Analytics. Acesta salvează cookie-uri pe dispozitivul tău (_ga, până la 6 luni) și transmite către Google ce pagini deschizi și ce linkuri urmezi, cum ai găsit site-ul, locația ta aproximativă, dispozitivul și browserul. Browserul primește un număr aleatoriu, ca o a doua vizită să nu fie numărată drept vizitator nou. Funcțiile de publicitate sunt dezactivate. Google poate prelucra datele în afara UE și păstrează înregistrările detaliate până la 14 luni după ultima ta vizită; vezi <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cum folosește Google aceste date</a>. Dacă refuzi, nu se încarcă nimic din Google Analytics. Te poți răzgândi prin linkul „Setări cookie-uri” din josul fiecărei pagini: dacă refuzi acolo, cookie-urile se șterg.</li>
 <li><strong>Prognoza meteo.</strong> Cardurile „Acum” cer prognoza de la <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> direct din browserul tău, așa că Open-Meteo îți vede adresa IP. Trimitem doar coordonatele localității pe care ai deschis-o.</li>
-<li><strong>Stocarea în browser.</strong> Ca să nu încarce prognoza de două ori, browserul o păstrează până la 10 minute în sessionStorage. Datele rămân pe dispozitivul tău și se șterg când închizi fila.</li>
+<li><strong>Stocarea în browser.</strong> Ca să nu încarce prognoza de două ori, browserul o păstrează până la 10 minute în sessionStorage. Datele rămân pe dispozitivul tău și se șterg când închizi fila. Răspunsul tău despre cookie-uri se păstrează în localStorage timp de 6 luni, ca să nu întrebăm pe fiecare pagină.</li>
 <li><strong>Fonturile</strong> se încarcă de pe site-ul nostru, nu de pe servere terțe.</li>
 </ul>
 <h2>Linkuri către alte site-uri</h2>

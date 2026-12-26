@@ -295,17 +295,18 @@ export const de = {
 
   privacy: {
     title: "Datenschutz",
-    desc: "Was locals.cy erfasst: keine eigenen Cookies, keine Benutzerkonten und eine Besuchszählung, die niemanden identifiziert.",
+    desc: "Was locals.cy erfasst: keine Konten, keine Werbung, eine Besuchszählung ohne Cookies und Google Analytics nur nach Zustimmung.",
     body: (issues: S) => `
 <p><strong>Gültig ab 26. Dezember 2026.</strong></p>
 <h2>Was wir nicht erfassen</h2>
-<p>Die Website setzt keine eigenen Cookies und hat keine Werbung, keine Formulare und keine Benutzerkonten. Wir erheben und speichern keine personenbezogenen Daten.</p>
+<p>Die Website hat keine Werbung, keine Formulare und keine Benutzerkonten, und wir fragen nie nach Namen oder Kontaktdaten. Ohne Zustimmung setzt die Website keine eigenen Cookies.</p>
 <h2>Was beim Besuch passiert</h2>
 <ul>
 <li><strong>Hosting.</strong> Die Website läuft auf Cloudflare Pages. Cloudflare kann zur Sicherheit die IP-Adressen der Besucher protokollieren; siehe die <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Datenschutzerklärung von Cloudflare</a>.</li>
 <li><strong>Besuchszähler.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> zählt die Seitenaufrufe. Ein kleines Skript von Cloudflare meldet, welche Seite geöffnet wurde, von welcher Website der Besuch kam, das Land, Gerätetyp, Browser und Betriebssystem sowie die Ladezeit der Seite. Laut Cloudflare kommen dabei weder Cookies noch Browserspeicher zum Einsatz, und einzelne Besucher werden nicht identifiziert. Blockiert ein Werbeblocker das Skript, funktioniert die Website wie gewohnt.</li>
+<li><strong>Google Analytics, nur nach Zustimmung.</strong> Nach einem Klick auf „Akzeptieren“ im Cookie-Hinweis wird auch Google Analytics geladen. Es speichert Cookies auf dem Gerät (_ga, bis zu 6 Monate) und meldet an Google, welche Seiten geöffnet und welche Links angeklickt werden, wie der Besuch zustande kam, den ungefähren Standort sowie Gerät und Browser. Der Browser erhält eine zufällige Nummer, damit ein zweiter Besuch nicht als neuer Besucher zählt. Werbefunktionen sind ausgeschaltet. Google kann die Daten außerhalb der EU verarbeiten und bewahrt detaillierte Einträge bis zu 14 Monate nach dem letzten Besuch auf; siehe <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">wie Google diese Daten verwendet</a>. Nach einer Ablehnung wird nichts von Google Analytics geladen. Die Entscheidung lässt sich über den Link „Cookie-Einstellungen“ unten auf jeder Seite ändern: Wer dort ablehnt, löscht damit auch die Cookies.</li>
 <li><strong>Wettervorhersage.</strong> Die Karten „Jetzt“ rufen die Vorhersage direkt im Browser bei <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> ab, daher sieht Open-Meteo die IP-Adresse. Wir übermitteln nur die Koordinaten des aufgerufenen Ortes.</li>
-<li><strong>Speicher im Browser.</strong> Damit die Vorhersage nicht doppelt geladen wird, bewahrt der Browser sie bis zu 10 Minuten im sessionStorage auf. Die Daten bleiben auf dem Gerät und werden beim Schließen des Tabs gelöscht.</li>
+<li><strong>Speicher im Browser.</strong> Damit die Vorhersage nicht doppelt geladen wird, bewahrt der Browser sie bis zu 10 Minuten im sessionStorage auf. Die Daten bleiben auf dem Gerät und werden beim Schließen des Tabs gelöscht. Die Antwort auf den Cookie-Hinweis bleibt 6 Monate im localStorage, damit wir nicht auf jeder Seite fragen.</li>
 <li><strong>Schriften</strong> werden von unserer eigenen Website geladen, nicht von Servern Dritter.</li>
 </ul>
 <h2>Links zu anderen Websites</h2>

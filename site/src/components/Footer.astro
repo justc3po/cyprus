@@ -17,6 +17,7 @@ import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
 import { BRAND } from "../lib/seo";
+import { CONSENT } from "../i18n/consent";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang];
@@ -82,7 +83,7 @@ const t = T[lang];
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>
-          <ul>{ABOUT_ON && <li><a href={urlAbout(lang)}>{ABOUT[lang].nav}</a></li>}{UPDATES_ON && <li><a href={urlUpdates(lang)}>{UPD[lang].nav}</a></li>}{UPDATES_ON && <li><a href={`${urlUpdates(lang)}#photos`}>{pt(lang).photosH}</a></li>}<li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li></ul>
+          <ul>{ABOUT_ON && <li><a href={urlAbout(lang)}>{ABOUT[lang].nav}</a></li>}{UPDATES_ON && <li><a href={urlUpdates(lang)}>{UPD[lang].nav}</a></li>}{UPDATES_ON && <li><a href={`${urlUpdates(lang)}#photos`}>{pt(lang).photosH}</a></li>}<li><a href={urlPrivacy(lang)}>{t.ui.links.privacy}</a></li><li hidden><button type="button" class="ck-open">{CONSENT[lang].open}</button></li></ul>
         </div>
       </nav>
       <p class="fsrc">{t.source(PERIOD, SEA_PERIOD)} {t.uvSource(UV_PERIOD)}
@@ -102,6 +103,7 @@ const t = T[lang];
   .fcols .fh a { color: inherit; text-decoration: none }
   .fcols ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .fcols a { color: var(--green-ink); text-decoration: none; font-size: 15px } .fcols a:hover { text-decoration: underline }
+  .ck-open { padding: 0; border: 0; background: none; font: inherit; font-size: 15px; color: inherit; text-align: start; cursor: pointer } .ck-open:hover { text-decoration: underline }
   .fsrc { margin: 0; font-size: 13px; opacity: .8; max-width: 90ch }
   .fsrc a { color: inherit }
   [dir="rtl"] .fcols .fh { letter-spacing: 0 }
