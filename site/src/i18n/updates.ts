@@ -25,6 +25,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "food-top": "Restaurants: a Top 10 filter and mark for every town, for the places with the highest Google Maps ratings among those with Instagram photos here. New pages: Antasia by the beach in Paphos, and in Larnaca To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden and Zephyros.",
       "clubs": "Beach clubs: a new section with 35 beach clubs and beach bars that have their own sunbeds, from Ayia Napa and Protaras to Latchi, with the last sunbed prices we found and their year, pools, music, booking and season.",
       "parks": "Water parks: a new section with the three big water parks, parks on the sea and nine hotels with slides that let day visitors in, compared by ticket price, height limits and season.",
       "beaches-photos": "Beaches: Instagram photos on 31 beach pages and photos on 26 winery pages, loaded only when you click.",
@@ -62,6 +63,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "food-top": "Рестораны: фильтр и метка «Топ-10» для каждого города — места с самыми высокими оценками в Google Maps среди тех, у которых на сайте есть фото из Instagram. Новые страницы: Antasia у пляжа в Пафосе, а в Ларнаке — To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden и Zephyros.",
       "clubs": "Бич-клубы: новый раздел — 35 бич-клубов и пляжных баров со своими лежаками, от Айя-Напы и Протараса до Латчи, с последними ценами на лежаки, которые мы нашли, и их годом, бассейнами, музыкой, бронированием и сезоном.",
       "parks": "Аквапарки: новый раздел — три больших аквапарка, парки на море и девять отелей с горками, куда пускают гостей на день, в сравнении по цене билета, ограничениям по росту и сезону.",
       "beaches-photos": "Пляжи: фото из Instagram на 31 странице пляжей и на 26 страницах виноделен; загружаются только по клику.",
@@ -99,6 +101,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "food-top": "Εστιατόρια: φίλτρο και σήμα Top 10 για κάθε πόλη, για τα μέρη με τις υψηλότερες βαθμολογίες στο Google Maps ανάμεσα σε όσα έχουν εδώ φωτογραφίες από το Instagram. Νέες σελίδες: Antasia δίπλα στην παραλία στην Πάφο και, στη Λάρνακα, To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden και Zephyros.",
       "clubs": "Beach club: νέα ενότητα με 35 beach club και beach bar που έχουν δικές τους ξαπλώστρες, από την Αγία Νάπα και τον Πρωταρά ως το Λατσί, με τις τελευταίες τιμές που βρήκαμε για ξαπλώστρες και τη χρονιά τους, πισίνες, μουσική, κρατήσεις και σεζόν.",
       "parks": "Υδάτινα πάρκα: νέα ενότητα με τα τρία μεγάλα υδάτινα πάρκα, πάρκα στη θάλασσα και εννέα ξενοδοχεία με τσουλήθρες που δέχονται επισκέπτες για μία μέρα, σε σύγκριση ως προς την τιμή του εισιτηρίου, τα όρια ύψους και τη σεζόν.",
       "beaches-photos": "Παραλίες: φωτογραφίες από το Instagram σε 31 σελίδες παραλιών και σε 26 σελίδες οινοποιείων· φορτώνουν μόνο όταν πατήσετε.",
@@ -136,6 +139,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "food-top": "מסעדות: מסנן ותווית טופ 10 לכל עיר, למקומות עם הדירוגים הגבוהים ביותר ב־Google Maps מבין אלה שיש להם כאן תמונות מאינסטגרם. דפים חדשים: Antasia ליד החוף בפאפוס, ובלרנקה To Edesma tou Paradisou, ‏Maqam Al-Sultan, ‏Ithaki Garden ו־Zephyros.",
       "clubs": "מועדוני חוף: מדור חדש עם 35 מועדוני חוף וברי חוף שיש להם מיטות שיזוף משלהם, מאיה נאפה ופרוטרס ועד לאצ'י, עם מחירי המיטות האחרונים שמצאנו והשנה שלהם, בריכות, מוזיקה, הזמנה ועונה.",
       "parks": "פארקי מים: מדור חדש עם שלושת פארקי המים הגדולים, פארקים בים ותשעה מלונות עם מגלשות שמקבלים מבקרי יום, בהשוואה לפי מחירי כרטיסים, מגבלות גובה ועונה.",
       "beaches-photos": "חופים: תמונות מאינסטגרם ב־31 דפי חופים וב־26 דפי יקבים; הן נטענות רק בלחיצה.",
@@ -173,6 +177,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "food-top": "Restauracje: filtr i oznaczenie Top 10 dla każdego miasta, dla miejsc z najwyższymi ocenami w Mapach Google spośród tych, które mają u nas zdjęcia z Instagrama. Nowe strony: Antasia przy plaży w Pafos, a w Larnace To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden i Zephyros.",
       "clubs": "Beach cluby: nowy dział z 35 beach clubami i barami plażowymi z własnymi leżakami, od Ayia Napy i Protaras po Latchi: ostatnie ceny leżaków, jakie znaleźliśmy, z rokiem, baseny, muzyka, rezerwacja i sezon.",
       "parks": "Parki wodne: nowy dział z trzema dużymi parkami wodnymi, parkami na morzu i dziewięcioma hotelami ze zjeżdżalniami, które wpuszczają gości jednodniowych: porównanie cen biletów, limitów wzrostu i sezonu.",
       "beaches-photos": "Plaże: zdjęcia z Instagrama na 31 stronach plaż i 26 stronach winiarni; ładują się dopiero po kliknięciu.",
@@ -210,6 +215,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "food-top": "Restaurants: ein Filter und ein Zeichen „Top 10“ für jeden Ort, für die Lokale mit den höchsten Bewertungen bei Google Maps unter denen, zu denen es hier Instagram-Fotos gibt. Neue Seiten: Antasia am Strand in Paphos und in Larnaka To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden und Zephyros.",
       "clubs": "Beachclubs: ein neuer Bereich mit 35 Beachclubs und Strandbars mit eigenen Liegen, von Ayia Napa und Protaras bis Latchi, mit den letzten Liegenpreisen, die wir gefunden haben, und ihrem Jahr, Pools, Musik, Buchung und Saison.",
       "parks": "Wasserparks: ein neuer Bereich mit den drei großen Wasserparks, Parks auf dem Meer und neun Hotels mit Rutschen, die Tagesgäste aufnehmen, im Vergleich nach Ticketpreis, Mindestgröße und Saison.",
       "beaches-photos": "Strände: Instagram-Fotos auf 31 Strandseiten und 26 Weingutseiten; sie laden erst nach einem Klick.",
@@ -247,6 +253,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "food-top": "Restauranger: ett filter och en märkning för Topp 10 på varje ort, för ställena med högst betyg på Google Maps bland dem som har Instagrambilder här. Nya sidor: Antasia vid stranden i Paphos och i Larnaca To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden och Zephyros.",
       "clubs": "Strandklubbar: en ny avdelning med 35 strandklubbar och strandbarer som har egna solstolar, från Ayia Napa och Protaras till Latchi, med de senaste solstolspriserna vi hittade och vilket år de gäller, pooler, musik, bokning och säsong.",
       "parks": "Vattenparker: en ny avdelning med de tre stora vattenparkerna, parker på havet och nio hotell med rutschbanor som släpper in daggäster, jämförda efter biljettpris, längdgränser och säsong.",
       "beaches-photos": "Stränder: Instagrambilder på 31 strandsidor och 26 vinerisidor; de laddas först när du klickar.",
@@ -284,6 +291,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "food-top": "Restaurante: un filtru și un marcaj Top 10 pentru fiecare oraș, pentru localurile cu cele mai mari note pe Google Maps dintre cele care au aici fotografii de pe Instagram. Pagini noi: Antasia, lângă plajă, în Paphos, iar în Larnaca To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden și Zephyros.",
       "clubs": "Beach cluburi: o secțiune nouă cu 35 de beach cluburi și baruri de plajă care au șezlonguri proprii, de la Ayia Napa și Protaras până la Latchi, cu ultimele prețuri găsite pentru șezlonguri și anul lor, piscine, muzică, rezervare și sezon.",
       "parks": "Parcuri acvatice: o secțiune nouă cu cele trei parcuri acvatice mari, parcuri pe mare și nouă hoteluri cu tobogane care primesc vizitatori de o zi, comparate după prețul biletului, limitele de înălțime și sezon.",
       "beaches-photos": "Plaje: fotografii de pe Instagram pe 31 de pagini de plaje și pe 26 de pagini de crame; se încarcă doar când dai clic.",
@@ -321,6 +329,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "food-top": "Restaurants : un filtre et une mention Top 10 pour chaque ville, pour les adresses les mieux notées sur Google Maps parmi celles qui ont ici des photos Instagram. Nouvelles pages : Antasia près de la plage à Paphos et, à Larnaca, To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden et Zephyros.",
       "clubs": "Beach clubs : une nouvelle rubrique avec 35 beach clubs et bars de plage qui ont leurs propres transats, d’Ayia Napa et Protaras à Latchi, avec les derniers prix de transats trouvés et leur année, les piscines, la musique, la réservation et la saison.",
       "parks": "Parcs aquatiques : une nouvelle rubrique avec les trois grands parcs aquatiques, des parcs en mer et neuf hôtels à toboggans qui accueillent des visiteurs à la journée, comparés selon le prix des billets, la taille minimale et la saison.",
       "beaches-photos": "Plages : photos Instagram sur 31 pages de plages et 26 pages de domaines viticoles ; elles ne se chargent qu’après un clic.",
@@ -358,6 +367,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "food-top": "Éttermek: Top 10 szűrő és jelölés minden városhoz, a Google Térképen legmagasabbra értékelt helyeknek azok közül, amelyekhez itt Instagram-fotók is vannak. Új oldalak: Antasia a strand mellett Páfoszban, Larnacában pedig To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden és Zephyros.",
       "clubs": "Strandklubok: új rovat 35 strandklubbal és strandbárral, amelyeknek saját napozóágyaik vannak, Ayia Napától és Protarastól Latchiig, a napozóágyak legutóbb talált árával és annak évével, medencékkel, zenével, foglalással és szezonnal.",
       "parks": "Vízi parkok: új rovat a három nagy vízi parkkal, a tengeren úszó parkokkal és kilenc csúszdás szállodával, amely napi vendégeket is fogad, jegyár, magassághatárok és szezon szerint összehasonlítva.",
       "beaches-photos": "Strandok: Instagram-fotók 31 strandoldalon és 26 pincészetoldalon; csak kattintásra töltődnek be.",
