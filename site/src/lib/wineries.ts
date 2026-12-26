@@ -1,8 +1,9 @@
 // Wineries: dictionaries, wine areas, pages and URLs. Facts and texts: src/data/wineries/ (see data/wineries.ts).
-// URLs: /wineries/ (areas and the table of every winery), /wineries/<area>/ (area page), /wineries/<area>/<slug>/
+// URLs: /wineries/ (every winery, with area buttons, and the table), /wineries/<area>/ (area page), /wineries/<area>/<slug>/
 // (one winery). As on the spa pages, a language exists once its dictionary (i18n/wineries/<lang>.ts) does, and a page
 // is published only when it has a text in every such language, so a half-translated page never reaches the site.
-import { prefix, BY_SLUG, nm, type Lang } from "./climate";
+import { prefix, type Lang } from "./climate";
+import { areaLabel } from "./areas";
 import { D, LANGS, type Lang as L } from "../i18n";
 import type { WineriesDict, WineryText } from "../i18n/wineries/en";
 import type { TownText } from "../data/food";
@@ -37,8 +38,8 @@ export const wit = (w: Winery, lang: Lang) => w.text[lang] as WineryText;
 export const wPlace = (w: Winery, lang: Lang) => wit(w, lang)?.place || w.place;
 export const wVillage = (w: Winery, lang: Lang) => wPlace(w, lang).split(",")[0].trim();
 export const wat = (a: Area, lang: Lang) => a.text[lang] as TownText;
-/** Short name of a wine area for chips: its weather town as the site writes it in the language, else its name. */
-export const wareaName = (a: Area, lang: Lang) => { const p = a.weather ? BY_SLUG.get(a.weather) : undefined; return p ? nm(p, lang) : a.name; };
+/** Short name of a wine area for chips; the Larnaca hills take in Nicosia's. */
+export const wareaName = (a: Area, lang: Lang) => areaLabel(a, lang, a.slug === "larnaca" ? ["nicosia"] : []);
 /** The winery's village: the first part of `place` ("Kyperounta, Pitsilia, …" → "Kyperounta"). */
 export const village = (w: Winery) => w.place.split(",")[0].trim();
 

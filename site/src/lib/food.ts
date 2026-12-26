@@ -1,5 +1,5 @@
 // Restaurants section: dictionaries, towns, pages and URLs. Facts and texts: src/data/restaurants/ (see data/food.ts).
-// URLs: /restaurants/ (towns), /restaurants/<town>/ (town hub), /restaurants/<town>/<slug>/ (one restaurant).
+// URLs: /restaurants/ (every restaurant, with town buttons), /restaurants/<town>/ (town hub), /restaurants/<town>/<slug>/ (one restaurant).
 // A restaurant or a town hub is published only when it has a text in every language of the section, so a half-
 // translated page never reaches the site (the SEO check needs every hreflang).
 import { prefix, type Lang } from "./climate";

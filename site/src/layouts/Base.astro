@@ -94,5 +94,19 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
     <SiteHeader lang={lang} alt={alt ?? homes} over={shell === "home"} />
     {shell === "site" ? <main id="main" class="wrap" tabindex="-1"><slot /></main> : <main id="main" tabindex="-1"><slot /></main>}
     <Footer lang={lang} />
+    <script>
+      // Phones: the "← section" link above a page title (global.css, .crumbs) goes back in history when the visitor came
+      // from that section's list, so the list opens as they left it: same area chosen, same place on the page. Otherwise
+      // (from a search result, after opening other pages) it is the plain link it looks like.
+      const depth = history.length;
+      document.querySelector(".crumbs")?.addEventListener("click", (ev) => {
+        const e = ev as MouseEvent, a = (e.target as HTMLElement).closest("a");
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || !document.referrer || history.length !== depth || !matchMedia("(max-width: 720px)").matches) return;
+        const from = new URL(document.referrer);
+        if (from.origin !== location.origin || from.pathname === location.pathname || !from.pathname.startsWith(a.pathname) || !location.pathname.startsWith(from.pathname)) return;
+        e.preventDefault();
+        history.back();
+      });
+    </script>
   </body>
 </html>

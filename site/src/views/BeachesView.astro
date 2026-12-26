@@ -1,10 +1,11 @@
 ---
-// Beaches: the section's front page (areas, every beach in one table, how the pages are made, general questions), an
-// area page (its beaches) and one page per beach. Same layout and rules as the spa pages (SpaView): our own text from
+// Beaches: the section's front page (every beach as a card, grouped by area and filtered by the area buttons, then one
+// table, how the pages are made, general questions), an area page (its beaches) and one page per beach. Same layout and rules as the spa pages (SpaView): our own text from
 // the facts in src/data/beaches/ and their sources, photos on Instagram only after a click, no ratings. Schema: Beach
 // with its coordinates (no ratings or reviews), ItemList on the front and area pages, FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -30,7 +31,6 @@ const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new In
 const place = area?.weather ? BY_SLUG.get(area.weather) : undefined;
 const list = area ? inBArea(area.slug) : [];
 const F = (v: number) => fmt(v, lang);
-const fwd = LI[lang].dir === "rtl" ? "←" : "→";
 
 const h1 = c ? c.name : tx ? tx.h1 : ix.h1;
 const title = x ? x.seoTitle : tx ? tx.seoTitle : ix.seoTitle;
@@ -43,7 +43,7 @@ const alt = Object.fromEntries(BEACH_LANGS.map((l) => [l, urlBeaches(l, page.pat
 const crumbs = [
   { name: t.home, path: urlPortal(lang) },
   { name: ix.h1, path: urlBeaches(lang) },
-  ...(area && tx ? [{ name: tx.crumb, path: urlBArea(lang, area.slug) }] : []),
+  ...(area && tx && !c ? [{ name: tx.crumb, path: urlBArea(lang, area.slug) }] : []),
   ...(c ? [{ name: h1, path: urlBeach(lang, c) }] : []),
 ];
 const beachLd = c && x && {
@@ -123,35 +123,27 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
         {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
       </ul>
     </section>
-  </> : area && tx ? <>
-    <section aria-labelledby="list-h" class="hub">
-      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
-      <ul class="rlist">
-        {list.map((q) => (
-          <li class="card pad linkcard">
-            <div class="eyebrow">{bet(q, lang).kicker}</div>
-            <h3><a href={urlBeach(lang, q)}>{q.name}</a></h3>
-            <p>{bet(q, lang).desc}</p>
-            <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
-            <CardActs mapHref={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
-          </li>
-        ))}
-      </ul>
-    </section>
   </> : <>
-    <section aria-labelledby="areas-h" class="hub">
-      <h2 id="areas-h">{ix.areasH}</h2>
-      <ul class="rlist">
-        {BAREAS.map((q) => (
-          <li class="card pad linkcard">
-            <h3><a href={urlBArea(lang, q.slug)}>{bat(q, lang).h1}</a></h3>
-            <p>{bat(q, lang).desc}</p>
-            <p class="chips"><span class="chip">{ix.count(F(inBArea(q.slug).length))}</span></p>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <AreaNav lang={lang} label={ix.areasH} all={urlBeaches(lang)} total={BEACHES.length} allWord={{ fr: "Toutes", el: "Όλες" }} current={area?.slug}
+      items={BAREAS.map((q) => ({ slug: q.slug, name: bareaName(q, lang), href: urlBArea(lang, q.slug), n: inBArea(q.slug).length }))} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />
+    {(area ? [area] : BAREAS).map((g) => (
+      <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
+        <h2 id={`h-${g.slug}`} class={area ? "sr-only" : undefined}>{area ? ix.listH : bat(g, lang).h1}</h2>
+        <ul class="rlist">
+          {inBArea(g.slug).map((q) => (
+            <li class="card pad linkcard">
+              <div class="eyebrow">{bet(q, lang).kicker}</div>
+              <h3><a href={urlBeach(lang, q)}>{q.name}</a></h3>
+              <p>{bet(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
+              <CardActs mapHref={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
 
+    {!area && <>
     <section class="card tablecard" aria-labelledby="tbl-h">
       <h2 id="tbl-h">{ix.tableH}</h2>
       <p>{ix.tableNote(F(BEACHES.length))}</p>
@@ -165,7 +157,7 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
           <tbody>
             {BEACHES.map((q) => (
               <tr>
-                <th scope="row"><a href={urlBeach(lang, q)}>{q.name}<span class="arr" aria-hidden="true">{fwd}</span></a></th>
+                <th scope="row"><a href={urlBeach(lang, q)}>{q.name}</a></th>
                 <td><a href={urlBArea(lang, q.area)}>{bareaName(BAREA.get(q.area)!, lang)}</a></td>
                 <td>{u.surfaces[q.surface]}</td>
                 <td>{q.blueFlag ? <b>{q.blueFlag}</b> : "—"}</td>
@@ -184,6 +176,7 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
     </section>
 
     <Faq title={ix.faqH} items={faq} />
+    </>}
   </>}
 
   {area && tx && <nav class="card pad more" aria-labelledby="more-h">
@@ -226,17 +219,12 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
   .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
   .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
   .rlist p { margin: 0; font-size: 14.5px }
-  /* Comparison table: text columns start-aligned; the beach name is a visible link with an arrow (it opens the page). */
+  /* Comparison table: text columns start-aligned; the name's link and arrow come from global.css. */
   .cmp td { text-align: start }
   .cmp tbody th, .cmp tbody td { vertical-align: baseline }
   .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }
   .cmp td.long { white-space: normal; min-width: 170px }
   .cmp td b { font-weight: 700 }
-  .cmp tbody th[scope="row"] a { display: inline-flex; align-items: baseline; gap: 6px; color: var(--green); font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--green) 35%, transparent); text-decoration-thickness: 1.5px; text-underline-offset: .22em }
-  .cmp tbody th[scope="row"] a:hover { text-decoration-color: currentColor }
-  .cmp .arr { display: inline-block; text-decoration: none; transition: transform .15s }
-  .cmp tbody th[scope="row"] a:hover .arr { transform: translateX(3px) }
-  [dir="rtl"] .cmp tbody th[scope="row"] a:hover .arr { transform: translateX(-3px) }
   .cmp td a { color: var(--ink) }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }

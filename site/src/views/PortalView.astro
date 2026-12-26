@@ -16,8 +16,9 @@ import { DP, DP_PAGES, DP_TOWNS, HOTELS, inDpTown, townName, eur, urlDp } from "
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { SP, SPA_PAGES, SPAS, STOWNS, inSTown, urlSpa, urlSTown } from "../lib/spa";
-import { BE, BEACH_PAGES, BEACHES, BAREAS, inBArea, urlBeaches, urlBArea } from "../lib/beaches";
-import { WI, WINERY_PAGES, WINERIES, WAREAS, inWArea, urlWineries, urlWArea } from "../lib/wineries";
+import { areaLabel } from "../lib/areas";
+import { BE, BEACH_PAGES, BEACHES, BAREAS, bareaName, inBArea, urlBeaches, urlBArea } from "../lib/beaches";
+import { WI, WINERY_PAGES, WINERIES, WAREAS, wareaName, inWArea, urlWineries, urlWArea } from "../lib/wineries";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -66,10 +67,7 @@ type Link = { href: string; label: string; note?: string; air?: boolean };
 type Block = { id: string; k: string; title: string; text: string; stat: string; statLabel: string; href: string; cta: string; groups: { h: string; links: Link[] }[] };
 const dd = h.deep, pctOf = (a: number, b: number) => `${Math.round((100 * a) / b)}%`;
 const blocks: Block[] = [];
-// Latchi has restaurant and bike pages but no weather page of its own (its weather is Polis): its name per language,
-// as the section pages write it.
-const LATCHI: Record<Lang, string> = { en: "Latchi", el: "Λατσί", ru: "Латчи", he: "לאצ'י", pl: "Latchi", de: "Latchi", sv: "Latchi", ro: "Latchi", fr: "Latchi", hu: "Latchi" };
-const secTown = (x: { slug: string; name: string; weather?: string }) => (x.slug === "latchi" ? LATCHI[lang] : x.weather ? townName(x.weather, lang) : x.name);
+const secTown = (x: { slug: string; name: string }) => areaLabel(x, lang);
 if (RENT[lang]) {
   const r = RENT[lang], label = (slug: string) => r.landing[slug]?.name ?? r.guide[slug]?.name ?? slug;
   const noDep = Object.values(CITIES).reduce((a, c) => a + (c.counts.noDeposit?.count ?? 0), 0);
@@ -91,7 +89,7 @@ if (BE[lang] && BEACH_PAGES.length) {
   const be = BE[lang].portal;
   blocks.push({ id: "beaches", k: be.k, title: be.h, stat: F(BEACHES.length), statLabel: be.s(F(BEACHES.length)), href: urlBeaches(lang), cta: be.cta,
     text: be.p({ n: F(BEACHES.length), areas: F(BAREAS.length) }),
-    groups: [{ h: dd.byArea, links: BAREAS.map((x) => ({ href: urlBArea(lang, x.slug), label: secTown(x), note: F(inBArea(x.slug).length) })) }] });
+    groups: [{ h: dd.byArea, links: BAREAS.map((x) => ({ href: urlBArea(lang, x.slug), label: bareaName(x, lang), note: F(inBArea(x.slug).length) })) }] });
 }
 if (HK[lang] && HIKES_PUB.length) {
   const areas = HREGIONS.filter((r) => hikesIn(r).length), open = HIKES_PUB.filter((x) => x.status.kind === "open").length;
@@ -109,7 +107,7 @@ if (WI[lang] && WINERY_PAGES.length) {
   const wi = WI[lang].portal;
   blocks.push({ id: "wineries", k: wi.k, title: wi.h, stat: F(WINERIES.length), statLabel: wi.s(F(WINERIES.length)), href: urlWineries(lang), cta: wi.cta,
     text: wi.p({ n: F(WINERIES.length), areas: F(WAREAS.length) }),
-    groups: [{ h: dd.byArea, links: WAREAS.map((x) => ({ href: urlWArea(lang, x.slug), label: secTown(x), note: F(inWArea(x.slug).length) })) }] });
+    groups: [{ h: dd.byArea, links: WAREAS.map((x) => ({ href: urlWArea(lang, x.slug), label: wareaName(x, lang), note: F(inWArea(x.slug).length) })) }] });
 }
 if (DP[lang] && DP_PAGES.length) {
   const dpTowns = DP_TOWNS.filter((x) => inDpTown(x).length);

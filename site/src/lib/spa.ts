@@ -1,5 +1,5 @@
 // Spas, hammams, banyas and saunas: dictionaries, towns, pages and URLs. Facts and texts: src/data/spa/ (see data/spa.ts).
-// URLs: /spa/ (towns), /spa/<town>/ (town page), /spa/<town>/<slug>/ (one place). A page is published only when it
+// URLs: /spa/ (every place, with town buttons), /spa/<town>/ (town page), /spa/<town>/<slug>/ (one place). A page is published only when it
 // has a text in every language of the section, so a half-translated page never reaches the site.
 import { prefix, type Lang } from "./climate";
 import { D, LANGS, type Lang as L } from "../i18n";

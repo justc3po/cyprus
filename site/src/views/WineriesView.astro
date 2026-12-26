@@ -1,17 +1,18 @@
 ---
-// Wineries: the section's front page (wine areas, every winery in one table, how the pages are made, general
-// questions), an area page (its wineries) and one page per winery. Same layout and rules as the spa pages (SpaView):
+// Wineries: the section's front page (every winery as a card, grouped by area and filtered by the area buttons, then
+// one table, how the pages are made, general questions), an area page (its wineries) and one page per winery. Same layout and rules as the spa pages (SpaView):
 // our own text from the facts in src/data/wineries/ and their sources, photos on Instagram only after a click, no
 // ratings. Schema: Winery (address, coordinates and phone where known; no ratings or reviews), ItemList on the front
 // and area pages, FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { WI, WINERY_LANGS, WAREAS, WINERIES, inWArea, wit, wat, village, wPlace, wVillage, urlWineries, urlWArea, urlWinery, wineryOg, wineryMaps, type WineryPage } from "../lib/wineries";
+import { WI, WINERY_LANGS, WAREAS, WINERIES, inWArea, wit, wat, village, wPlace, wVillage, wareaName, urlWineries, urlWArea, urlWinery, wineryOg, wineryMaps, type WineryPage } from "../lib/wineries";
 import type { Winery } from "../data/wineries";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, tt as foodTt, urlTown as urlFoodTown } from "../lib/food";
@@ -30,7 +31,6 @@ const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new In
 const place = area?.weather ? BY_SLUG.get(area.weather) : undefined;
 const list = area ? inWArea(area.slug) : [];
 const F = (v: number) => fmt(v, lang);
-const fwd = LI[lang].dir === "rtl" ? "←" : "→";
 
 const h1 = c ? c.name : tx ? tx.h1 : ix.h1;
 const title = x ? x.seoTitle : tx ? tx.seoTitle : ix.seoTitle;
@@ -43,7 +43,7 @@ const alt = Object.fromEntries(WINERY_LANGS.map((l) => [l, urlWineries(l, page.p
 const crumbs = [
   { name: t.home, path: urlPortal(lang) },
   { name: ix.h1, path: urlWineries(lang) },
-  ...(area && tx ? [{ name: tx.crumb, path: urlWArea(lang, area.slug) }] : []),
+  ...(area && tx && !c ? [{ name: tx.crumb, path: urlWArea(lang, area.slug) }] : []),
   ...(c ? [{ name: h1, path: urlWinery(lang, c) }] : []),
 ];
 const wineryLd = c && x && {
@@ -132,35 +132,27 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
         {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
       </ul>
     </section>
-  </> : area && tx ? <>
-    <section aria-labelledby="list-h" class="hub">
-      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
-      <ul class="rlist">
-        {list.map((q) => (
-          <li class="card pad linkcard">
-            <div class="eyebrow">{wit(q, lang).kicker}</div>
-            <h3><a href={urlWinery(lang, q)}>{q.name}</a></h3>
-            <p>{wit(q, lang).desc}</p>
-            <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
-            <CardActs mapHref={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
-          </li>
-        ))}
-      </ul>
-    </section>
   </> : <>
-    <section aria-labelledby="areas-h" class="hub">
-      <h2 id="areas-h">{ix.areasH}</h2>
-      <ul class="rlist">
-        {WAREAS.map((q) => (
-          <li class="card pad linkcard">
-            <h3><a href={urlWArea(lang, q.slug)}>{wat(q, lang).h1}</a></h3>
-            <p>{wat(q, lang).desc}</p>
-            <p class="chips"><span class="chip">{ix.count(F(inWArea(q.slug).length))}</span></p>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <AreaNav lang={lang} label={ix.areasH} all={urlWineries(lang)} total={WINERIES.length} current={area?.slug}
+      items={WAREAS.map((q) => ({ slug: q.slug, name: wareaName(q, lang), href: urlWArea(lang, q.slug), n: inWArea(q.slug).length }))} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />
+    {(area ? [area] : WAREAS).map((g) => (
+      <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
+        <h2 id={`h-${g.slug}`} class={area ? "sr-only" : undefined}>{area ? ix.listH : wat(g, lang).h1}</h2>
+        <ul class="rlist">
+          {inWArea(g.slug).map((q) => (
+            <li class="card pad linkcard">
+              <div class="eyebrow">{wit(q, lang).kicker}</div>
+              <h3><a href={urlWinery(lang, q)}>{q.name}</a></h3>
+              <p>{wit(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+              <CardActs mapHref={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
 
+    {!area && <>
     <section class="card tablecard" aria-labelledby="tbl-h">
       <h2 id="tbl-h">{ix.tableH}</h2>
       <p>{ix.tableNote(F(WINERIES.length))}</p>
@@ -174,7 +166,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
           <tbody>
             {WINERIES.map((q) => (
               <tr>
-                <th scope="row"><a href={urlWinery(lang, q)}>{q.name}<span class="arr" aria-hidden="true">{fwd}</span></a></th>
+                <th scope="row"><a href={urlWinery(lang, q)}>{q.name}</a></th>
                 <td><a href={urlWArea(lang, q.area)}>{wVillage(q, lang)}</a></td>
                 <td class="long">{visits(q).join(" · ") || "—"}</td>
                 <td>{q.booking === "unknown" ? "—" : u.bookings[q.booking]}</td>
@@ -193,6 +185,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
     </section>
 
     <Faq title={ix.faqH} items={faq} />
+    </>}
   </>}
 
   {area && tx && <nav class="card pad more" aria-labelledby="more-h">
@@ -234,17 +227,12 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
   .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
   .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
   .rlist p { margin: 0; font-size: 14.5px }
-  /* Comparison table: text columns start-aligned; the winery name is a visible link with an arrow (it opens the page). */
+  /* Comparison table: text columns start-aligned; the name's link and arrow come from global.css. */
   .cmp td { text-align: start }
   .cmp tbody th, .cmp tbody td { vertical-align: baseline }
   .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }
   .cmp td.long { white-space: normal; min-width: 150px }
   .cmp td b { font-weight: 700 }
-  .cmp tbody th[scope="row"] a { display: inline-flex; align-items: baseline; gap: 6px; color: var(--green); font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--green) 35%, transparent); text-decoration-thickness: 1.5px; text-underline-offset: .22em }
-  .cmp tbody th[scope="row"] a:hover { text-decoration-color: currentColor }
-  .cmp .arr { display: inline-block; text-decoration: none; transition: transform .15s }
-  .cmp tbody th[scope="row"] a:hover .arr { transform: translateX(3px) }
-  [dir="rtl"] .cmp tbody th[scope="row"] a:hover .arr { transform: translateX(-3px) }
   .cmp td a { color: var(--ink) }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }

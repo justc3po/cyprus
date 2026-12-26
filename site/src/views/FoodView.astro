@@ -1,10 +1,12 @@
 ---
-// Restaurants: the section's front page (towns), a town hub (its restaurants) and one page per restaurant.
+// Restaurants: the section's front page (every restaurant as a card, grouped by town and filtered by the town buttons),
+// a town hub (its restaurants) and one page per restaurant.
 // Weather-site layout (header, cards, footer). Texts are ours, written from the facts in src/data/restaurants/ and
 // their sources; photos stay on Instagram and load only on a click (IgPost). Schema: Restaurant without ratings or
 // reviews (we have none of our own), FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -12,8 +14,10 @@ import FoodStats from "../components/food/FoodStats.astro";
 import TownNumbers from "../components/food/TownNumbers.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
-import { F, FOOD_LANGS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
+import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
+import type { Restaurant, Town } from "../data/food";
 import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
+import { areaLabel } from "../lib/areas";
 import { R as RENT, urlRent } from "../lib/rental";
 import { LI } from "../i18n";
 
@@ -30,6 +34,8 @@ const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month
 const day = (iso: string) => dateFmt.format(new Date(iso));
 const place = town?.weather ? BY_SLUG.get(town.weather) : undefined;
 const list = town ? inTown(town.slug) : [];
+// Two branches of one restaurant share a name: the list of the whole island adds the town to tell them apart.
+const nameIn = (q: Restaurant, w: Town) => !town && RESTAURANTS.some((o) => o !== q && o.name === q.name) ? `${q.name} · ${areaLabel(w, lang)}` : q.name;
 
 const h1 = r ? r.name : tx ? tx.h1 : stats ? stats.h1 : ix.h1;
 const title = x ? x.seoTitle : tx ? tx.seoTitle : stats ? stats.seoTitle : ix.seoTitle;
@@ -41,7 +47,7 @@ const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.path)])
 const crumbs = [
   { name: t.home, path: urlPortal(lang) },
   { name: ix.h1, path: urlFood(lang) },
-  ...(town && tx ? [{ name: tx.crumb, path: urlTown(lang, town.slug) }] : []),
+  ...(town && tx && !r ? [{ name: tx.crumb, path: urlTown(lang, town.slug) }] : []),
   ...(r ? [{ name: h1, path: urlR(lang, r) }] : []),
   ...(stats ? [{ name: stats.crumb, path: urlFood(lang, STATS_PATH) }] : []),
 ];
@@ -62,8 +68,7 @@ const datasetLd = stats && {
 };
 const listLd = !r && !stats && {
   "@context": "https://schema.org", "@type": "ItemList", name: h1,
-  itemListElement: (town ? list.map((q) => ({ name: q.name, url: urlR(lang, q) })) : TOWNS.map((q) => ({ name: tt(q, lang).h1, url: urlTown(lang, q.slug) })))
-    .map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, q.url) })),
+  itemListElement: (town ? [town] : TOWNS).flatMap((w) => inTown(w.slug).map((q) => ({ name: nameIn(q, w), url: abs(Astro.site, urlR(lang, q)) }))).map((q, i) => ({ "@type": "ListItem", position: i + 1, ...q })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(datasetLd ? [datasetLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
 const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
@@ -128,40 +133,28 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         {r.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
       </ul>
     </section>
-  </> : town && tx ? <>
-    <section aria-labelledby="list-h" class="hub">
-      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
-      <ul class="rlist">
-        {list.map((q) => (
-          <li class="card pad linkcard">
-            <div class="eyebrow">{rt(q, lang).kicker}</div>
-            <h3><a href={urlR(lang, q)}>{q.name}</a></h3>
-            <p>{rt(q, lang).desc}</p>
-            <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
-            <CardActs mapHref={mapsUrl(q, town)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
-          </li>
-        ))}
-      </ul>
-    </section>
-    {STATS_ON && AREA_BY_HUB.has(town.slug) && <TownNumbers lang={lang} hub={town.slug} />}
-    <section class="card pad prose" aria-labelledby="how-h">
-      <h2 id="how-h">{ix.howH}</h2>
-      {ix.how.map((p) => <p>{p}</p>)}
-    </section>
   </> : <>
-    <section aria-labelledby="towns-h" class="hub">
-      <h2 id="towns-h">{ix.townsH}</h2>
-      <ul class="rlist">
-        {TOWNS.map((q) => (
-          <li class="card pad linkcard">
-            <h3><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></h3>
-            <p>{tt(q, lang).desc}</p>
-            <p class="chips"><span class="chip">{ix.count(String(inTown(q.slug).length))}</span></p>
-          </li>
-        ))}
-      </ul>
-    </section>
-    {STATS_ON && <section class="card pad statcta linkcard" aria-labelledby="st-h">
+    <AreaNav lang={lang} label={ix.townsH} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
+      items={TOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlTown(lang, q.slug), n: inTown(q.slug).length }))} jump={STATS_ON && !town ? { href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 } : undefined} />
+    {(town ? [town] : TOWNS).map((g) => (
+      <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
+        <h2 id={`h-${g.slug}`} class={town ? "sr-only" : undefined}>{town ? ix.listH : tt(g, lang).h1}</h2>
+        <ul class="rlist">
+          {inTown(g.slug).map((q) => (
+            <li class="card pad linkcard">
+              <div class="eyebrow">{rt(q, lang).kicker}</div>
+              <h3><a href={urlR(lang, q)}>{nameIn(q, g)}</a></h3>
+              <p>{rt(q, lang).desc}</p>
+              <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+              <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {town && STATS_ON && AREA_BY_HUB.has(town.slug) && <TownNumbers lang={lang} hub={town.slug} />}
+    {!town && STATS_ON && <section class="card pad statcta linkcard" aria-labelledby="st-h">
       <h2 id="st-h"><a href={urlFood(lang, STATS_PATH)}>{FS[lang]!.h1}</a></h2>
       <p>{FS[lang]!.indexText}</p>
     </section>}

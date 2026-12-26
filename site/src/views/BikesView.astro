@@ -1,16 +1,19 @@
 ---
-// Motorbike, scooter and quad rental: the section's front page (towns), the rules page, a town page (its companies)
+// Motorbike, scooter and quad rental: the section's front page (every company as a card, grouped by
+// town and filtered by the town buttons), the rules page, a town page (its companies)
 // and one page per company. Same layout and rules as the restaurant pages (FoodView): our own text from the facts in
 // src/data/bikes/ and their sources, photos on Instagram only after a click, no ratings. Schema: AutoRental without
 // ratings or reviews, FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
+import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { B, BIKE_LANGS, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules, bikeOg, bikeMaps, type BikePage } from "../lib/bikes";
+import { B, BIKE_LANGS, BTOWNS, RULES, COMPANIES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules, bikeOg, bikeMaps, type BikePage } from "../lib/bikes";
+import { areaLabel } from "../lib/areas";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
@@ -40,7 +43,7 @@ const crumbs = [
   { name: t.home, path: urlPortal(lang) },
   { name: ix.h1, path: urlBikes(lang) },
   ...(rx ? [{ name: b.rules.crumb, path: urlRules(lang) }] : []),
-  ...(town && tx ? [{ name: tx.crumb, path: urlBTown(lang, town.slug) }] : []),
+  ...(town && tx && !c ? [{ name: tx.crumb, path: urlBTown(lang, town.slug) }] : []),
   ...(c ? [{ name: h1, path: urlC(lang, c) }] : []),
 ];
 const companyLd = c && town && {
@@ -54,8 +57,7 @@ const companyLd = c && town && {
 };
 const listLd = (page.kind === "index" || page.kind === "town") && {
   "@context": "https://schema.org", "@type": "ItemList", name: h1,
-  itemListElement: (town ? list.map((q) => ({ name: q.name, url: urlC(lang, q) })) : BTOWNS.map((q) => ({ name: bt(q, lang).h1, url: urlBTown(lang, q.slug) })))
-    .map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, q.url) })),
+  itemListElement: (town ? list : BTOWNS.flatMap((w) => inBTown(w.slug))).map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlC(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(companyLd ? [companyLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
 const og = `${BASE}/og/${lang}/${bikeOg(page)}.png`;
@@ -146,40 +148,35 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
       </ul>
       <p class="meta">{b.rules.checked(day(RULES.checked))}</p>
     </section>
-  </> : town && tx ? <>
-    <section aria-labelledby="list-h" class="hub">
-      <h2 id="list-h" class="sr-only">{ix.listH}</h2>
-      <ul class="rlist">
-        {list.map((q) => (
-          <li class="card pad linkcard">
-            <div class="eyebrow">{ct(q, lang).kicker}</div>
-            <h3><a href={urlC(lang, q)}>{q.name}</a></h3>
-            <p>{ct(q, lang).desc}</p>
-            <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
-            <CardActs mapHref={bikeMaps(q, town)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlC(lang, q)}#photos` : undefined} photosLabel={u.load} />
-          </li>
-        ))}
-      </ul>
-    </section>
+  </> : <>
+    <AreaNav lang={lang} label={ix.townsH} all={urlBikes(lang)} total={COMPANIES.length} allWord={{ el: "Όλες" }} current={town?.slug}
+      items={BTOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlBTown(lang, q.slug), n: inBTown(q.slug).length }))} jump={RULES ? { href: urlRules(lang), label: ix.rulesCta } : undefined} />
+    {(town ? [town] : BTOWNS).map((g) => (
+      <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
+        <h2 id={`h-${g.slug}`} class={town ? "sr-only" : undefined}>{town ? ix.listH : bt(g, lang).h1}</h2>
+        <ul class="rlist">
+          {inBTown(g.slug).map((q) => (
+            <li class="card pad linkcard">
+              <div class="eyebrow">{ct(q, lang).kicker}</div>
+              <h3><a href={urlC(lang, q)}>{q.name}</a></h3>
+              <p>{ct(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+              <CardActs mapHref={bikeMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlC(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {town && tx && <>
     {(tx.notes || RULES) && <section class="card pad prose" aria-labelledby="notes-h">
       <h2 id="notes-h">{u.notesH}</h2>
       {tx.notes && <p>{tx.notes}</p>}
       {town.sources && town.sources.length > 0 && <ul class="sources">{town.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}</ul>}
       {RULES && <p><a class="cta" href={urlRules(lang)}>{ix.rulesCta}</a></p>}
     </section>}
-  </> : <>
-    <section aria-labelledby="towns-h" class="hub">
-      <h2 id="towns-h">{ix.townsH}</h2>
-      <ul class="rlist">
-        {BTOWNS.map((q) => (
-          <li class="card pad linkcard">
-            <h3><a href={urlBTown(lang, q.slug)}>{bt(q, lang).h1}</a></h3>
-            <p>{bt(q, lang).desc}</p>
-            <p class="chips"><span class="chip">{ix.count(String(inBTown(q.slug).length))}</span></p>
-          </li>
-        ))}
-      </ul>
-    </section>
+    </>}
+    {!town && <>
     {RULES && <section class="card pad rulescard linkcard">
       <h2><a href={urlRules(lang)}>{rlt(lang).h}</a></h2>
       <p>{rlt(lang).desc}</p>
@@ -189,6 +186,7 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
+    </>}
   </>}
 
   {town && tx && <nav class="card pad more" aria-labelledby="more-h">

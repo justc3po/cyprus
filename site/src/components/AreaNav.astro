@@ -1,0 +1,61 @@
+---
+// Area buttons above a section's list (beaches, wineries, spas, rentals). Each one is a plain link to the area's page,
+// so crawlers and visitors without JavaScript reach it. On the section's front page, which lists every place grouped by
+// area, a click does not leave the page: it hides the other areas' groups ([data-area] sections). The hash keeps the
+// choice (#area-paphos), so the view can be shared and is still there after going back from a place.
+import { fmt, type Lang } from "../lib/climate";
+import { PL } from "../lib/places";
+interface Props {
+  lang: Lang; label: string; all: string; total: number; current?: string;
+  items: { slug: string; name: string; href: string; n: number }[];
+  /** "All" where the language needs another gender than the shared word ("Toutes" for plages). */
+  allWord?: Partial<Record<Lang, string>>;
+  /** A link at the end of the row to something below the list (the comparison table) or beside it (the rules). */
+  jump?: { href: string; label: string };
+}
+const { lang, label, all, total, current, items, allWord, jump } = Astro.props;
+const ix = PL[lang].index;
+---
+<nav class="areanav card pad" aria-label={ix.filterH} data-live={current ? undefined : ""}>
+  <span class="flabel">{label}</span>
+  <a class="fchip" href={all} data-to="" aria-current={current ? undefined : "true"}>{allWord?.[lang] ?? ix.all} <small>{fmt(total, lang)}</small></a>
+  {items.map((a) => <a class="fchip" href={a.href} data-to={a.slug} aria-current={current === a.slug ? "true" : undefined}>{a.name} <small>{fmt(a.n, lang)}</small></a>)}
+  {jump && <a class="fjump" href={jump.href}>{jump.label}</a>}
+</nav>
+<style>
+  .areanav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding-block: 14px }
+  .flabel { font: 800 12px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-inline-end: 6px }
+  .fchip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; font: 500 14.5px/1 var(--font-body); color: var(--ink); background: var(--sand); border: 1.5px solid transparent; border-radius: 999px; padding: 0 14px; text-decoration: none }
+  .fchip:hover { border-color: var(--green) }
+  .fchip small { font-size: 12.5px; opacity: .65 }
+  .fchip[aria-current="true"] { background: var(--green); color: #fff }
+  .fchip[aria-current="true"] small { opacity: .85 }
+  .fjump { margin-inline-start: auto; font: 600 14.5px/1.3 var(--font-body); color: var(--green); padding: 8px 4px }
+  :global(.areasec > h2:not(.sr-only)) { margin: 4px 0 14px }
+  @media (min-width: 701px) { .areanav { position: sticky; top: calc(var(--hdr) + 4px); z-index: 5 } :global(.areasec) { scroll-margin-top: calc(var(--hdr) + 84px) } }
+  @media (max-width: 700px) { .flabel { flex-basis: 100% } .fchip { min-height: 40px } .fjump { margin-inline-start: 0; padding-inline: 0; flex-basis: 100% } }
+</style>
+<script>
+  const nav = document.querySelector<HTMLElement>(".areanav[data-live]");
+  const groups = [...document.querySelectorAll<HTMLElement>("section[data-area]")];
+  if (nav && groups.length) {
+    const chips = [...nav.querySelectorAll<HTMLAnchorElement>("a[data-to]")];
+    const show = (slug: string) => {
+      for (const g of groups) g.hidden = !!slug && g.dataset.area !== slug;
+      for (const c of chips) if (c.dataset.to === slug) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
+    };
+    nav.addEventListener("click", (e) => {
+      const c = (e.target as HTMLElement).closest<HTMLAnchorElement>("a[data-to]");
+      if (!c || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const slug = c.dataset.to!;
+      show(slug);
+      history.replaceState(null, "", slug ? `#area-${slug}` : location.pathname + location.search);
+      // Chosen from the middle of a long list: go to the start of what is left, just under the buttons.
+      const top = groups.find((g) => !g.hidden)!.getBoundingClientRect().top;
+      if (top < nav.getBoundingClientRect().bottom) scrollBy({ top: top - nav.getBoundingClientRect().bottom - 12 });
+    });
+    const m = location.hash.match(/^#area-([a-z-]+)$/);
+    if (m && groups.some((g) => g.dataset.area === m[1])) show(m[1]);
+  }
+</script>

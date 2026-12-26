@@ -1,5 +1,5 @@
 // Motorbike, scooter and quad rental: dictionaries, towns, pages and URLs. Facts and texts: src/data/bikes/ (see data/bikes.ts).
-// URLs: /bike-and-quad-rental/ (towns), /bike-and-quad-rental/rules/, /bike-and-quad-rental/<town>/ (town page),
+// URLs: /bike-and-quad-rental/ (every company, with town buttons), /bike-and-quad-rental/rules/, /bike-and-quad-rental/<town>/ (town page),
 // /bike-and-quad-rental/<town>/<slug>/ (one company). A page is published only when it has a text in every language
 // of the section, so a half-translated page never reaches the site (the SEO check needs every hreflang).
 import { prefix, type Lang } from "./climate";

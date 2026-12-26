@@ -1,8 +1,9 @@
 // Beaches: dictionaries, areas, pages and URLs. Facts and texts: src/data/beaches/ (see data/beaches.ts).
-// URLs: /beaches/ (areas and the table of every beach), /beaches/<area>/ (area page), /beaches/<area>/<slug>/ (one
+// URLs: /beaches/ (every beach, with area buttons, and the table), /beaches/<area>/ (area page), /beaches/<area>/<slug>/ (one
 // beach). As on the spa pages, a language exists once its dictionary (i18n/beaches/<lang>.ts) does, and a page is
 // published only when it has a text in every such language, so a half-translated page never reaches the site.
-import { prefix, BY_SLUG, nm, type Lang } from "./climate";
+import { prefix, type Lang } from "./climate";
+import { areaLabel } from "./areas";
 import { D, LANGS, type Lang as L } from "../i18n";
 import type { BeachesDict, BeachText } from "../i18n/beaches/en";
 import type { TownText } from "../data/food";
@@ -36,8 +37,9 @@ export const bet = (b: Beach, lang: Lang) => b.text[lang] as BeachText;
 /** Where the beach is, in this language (falls back to the English `place`). */
 export const bPlace = (b: Beach, lang: Lang) => bet(b, lang)?.place || b.place;
 export const bat = (a: Area, lang: Lang) => a.text[lang] as TownText;
-/** Short name of an area for tables and chips: its weather town as the site writes it in the language, else its name. */
-export const bareaName = (a: Area, lang: Lang) => { const p = a.weather ? BY_SLUG.get(a.weather) : undefined; return p ? nm(p, lang) : a.name; };
+/** Short name of an area for tables and chips; two areas take in a second town. */
+const ALSO: Record<string, string[]> = { latchi: ["polis"], "ayia-napa": ["protaras"] };
+export const bareaName = (a: Area, lang: Lang) => areaLabel(a, lang, ALSO[a.slug]);
 
 export type BeachPage = { kind: "index"; path: "" } | { kind: "area"; path: string; area: Area } | { kind: "b"; path: string; area: Area; b: Beach };
 export const BEACH_PAGES: BeachPage[] = BEACHES.length ? [
