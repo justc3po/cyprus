@@ -69,7 +69,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const foodTown = area && FOOD[lang] ? FOOD_TOWN.get(area.slug) : undefined;
 const rentPlace = area?.rent ? BY_SLUG.get(area.rent) ?? place : undefined;
 const beach = c?.beach && BE[lang] ? BEACHES.find((b) => b.slug === c.beach) : undefined;
-const alsoFood = c && FOOD[lang] ? RESTAURANTS.find((r) => r.town === c.area && r.slug === c.slug) : undefined;
+const alsoFood = c && FOOD[lang] ? RESTAURANTS.find((r) => r.town === c.area && (r.club ?? r.slug) === c.slug) : undefined;
 const extras = (q: Club) => q.features.map((v) => u.feature[v]).filter(Boolean);
 const seasonOf = (q: Club) => (q.season === "all-year" ? u.allYear : q.season === "seasonal" ? u.seasonal : "");
 const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.free ? bedPrice(q, lang) : u.bedChip(bedPrice(q, lang))] : []), ...q.features.filter((v) => v === "pool" || v === "dj" || v === "kids").map((v) => u.feature[v]), ...(q.season === "all-year" ? [u.allYear] : [])];
@@ -199,7 +199,7 @@ const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.fre
     <ul>
       {others.map((q) => <li><a href={urlClub(lang, q)}>{q.name}</a> <span class="meta">{clt(q, lang).kicker}</span></li>)}
       {beach && <li><a href={urlBeach(lang, beach)}>{u.beachLink(beach.name)}</a></li>}
-      {alsoFood && <li><a href={urlR(lang, alsoFood)}>{u.foodPageLink(alsoFood.name)}</a></li>}
+      {alsoFood && <li><a href={urlR(lang, alsoFood)}>{u.foodPageLink(c!.name)}</a></li>}
       {c && <li><a href={urlCArea(lang, area.slug)}>{tx.h1}</a></li>}
       {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}
       {RENT[lang] && area.rent && <li><a href={urlRent(lang, area.rent)}>{u.rentLink(rentPlace ? nm(rentPlace, lang) : area.name)}</a></li>}

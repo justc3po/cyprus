@@ -40,6 +40,8 @@ export interface Restaurant {
   site?: string;
   /** its own Facebook page, for a place that has no website: the website button then leads there */
   fb?: string;
+  /** slug of its beach club page in the same area, when the restaurant's own slug is different (Antasia) */
+  club?: string;
   /** Google Maps place (CID, the decimal number of maps.google.com/?cid=…), found by hand; without it the map link is a search */
   gmaps?: string;
   /** €–€€€€ as shown by the sources; leave out if no source gives prices */

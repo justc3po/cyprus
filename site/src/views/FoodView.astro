@@ -75,8 +75,8 @@ const listLd = !r && !stats && {
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(datasetLd ? [datasetLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
 const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
 const others = r ? list.filter((q) => q.slug !== r.slug) : [];
-/** The beach club page of the same place (Nammos), when there is one. */
-const club = r && BC[lang] ? clubAt(r.town, r.slug) : undefined;
+/** The beach club page of the same place (Nammos, Antasia), when there is one. */
+const club = r && BC[lang] ? clubAt(r.town, r.club ?? r.slug) : undefined;
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 ---
