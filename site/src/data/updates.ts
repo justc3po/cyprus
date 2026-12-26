@@ -5,7 +5,7 @@ export type UpdateLink = "weather" | "method" | "rent" | "food" | "bikes" | "rul
 export interface Update { id: string; date: string; links: UpdateLink[] }
 
 export const UPDATES: Update[] = [
-  { id: "rooftops", date: "2026-12-27", links: ["places", "clubs", "food"] },
+  { id: "rooftops", date: "2026-12-27", links: ["places", "clubs", "parks", "food"] },
   { id: "food-top", date: "2026-12-26", links: ["food"] },
   { id: "clubs", date: "2026-12-26", links: ["clubs"] },
   { id: "parks", date: "2026-12-26", links: ["parks"] },

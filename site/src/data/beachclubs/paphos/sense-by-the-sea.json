@@ -18,16 +18,37 @@
   },
   "booking": "advised",
   "season": "unknown",
-  "ig": "",
+  "ig": "sense_btb",
   "fb": "https://www.facebook.com/p/Sense-by-the-beach-61576698960855/",
   "phone": "+357 26 621200",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DgzveO5tnja",
+      "by": "sense_btb",
+      "date": "2026-12-11",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DgCqwastVOR",
+      "by": "sense_btb",
+      "date": "2026-11-22",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "news",
       "name": "Cyprus Mail: Sense by the Sea, Paphos",
       "url": "https://cyprus-mail.com/2026/07/31/cyprus-best-beachfront-dining-spot",
       "date": "2026-07-31"
+    },
+    {
+      "kind": "own",
+      "name": "Sense by the Beach on Instagram: December event with the booking phone",
+      "url": "https://www.instagram.com/p/DgsOGL1Cy7f/",
+      "date": "2026-12-08"
     },
     {
       "kind": "guide",
@@ -51,7 +72,7 @@
       "desc": "Sense by the Sea on Potima Bay in Kissonerga: beach beds with umbrellas for €10 a day in July 2026, cabanas, brunch, sushi and service to your sunbed.",
       "lead": "Sense by the Sea opened in July 2025 on Potima Bay in Kissonerga, where the Sea You beach bar used to be. It is a large, mostly shaded restaurant just above the beach, with beds, umbrellas and cabanas on the sand below. Staff bring food and drinks down to the sunbeds.",
       "kind": "Beach restaurant and bar with sunbeds and cabanas",
-      "season": "Opened in July 2025; no source for winter opening, so call ahead",
+      "season": "Opened in July 2025; open in December 2026 too, with evening events (own Instagram)",
       "hours": "9:00–23:00 daily (Cyprus Mail, July 2026)",
       "sunbeds": "Beach beds with umbrellas at €10 a day (Cyprus Mail, July 2026)",
       "body": [
@@ -77,8 +98,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Tables under the palms, from a December reel about the quiz night.",
+        "DgCqwastVOR": "A glass of mulled wine on the terrace, with the sea behind it."
+      },
+      "photosText": "The restaurant's own posts from the winter show the terrace under the palms.",
       "faq": [
         {
           "q": "How much are the beach beds at Sense by the Sea?",
@@ -101,7 +125,7 @@
       "desc": "Sense by the Sea στο Potima Bay, Κισσόνεργα: ξαπλώστρες με ομπρέλα 10 € τη μέρα τον Ιούλιο του 2026, cabanas, brunch, σούσι και σερβίρισμα στην ξαπλώστρα.",
       "lead": "Το Sense by the Sea άνοιξε τον Ιούλιο του 2025 στο Potima Bay στην Κισσόνεργα, εκεί όπου ήταν παλιά το beach bar Sea You. Είναι ένα μεγάλο εστιατόριο, κυρίως με σκιά, λίγο πάνω από την παραλία, με ξαπλώστρες, ομπρέλες και cabanas στην άμμο από κάτω. Το προσωπικό φέρνει φαγητό και ποτά ως τις ξαπλώστρες.",
       "kind": "Εστιατόριο και μπαρ παραλίας με ξαπλώστρες και cabanas",
-      "season": "Άνοιξε τον Ιούλιο του 2025· καμία πηγή για το αν ανοίγει τον χειμώνα, οπότε τηλεφωνήστε από πριν",
+      "season": "Άνοιξε τον Ιούλιο του 2025· ανοιχτό και τον Δεκέμβριο του 2026, με βραδινές εκδηλώσεις (Instagram του εστιατορίου)",
       "hours": "9:00–23:00 καθημερινά (Cyprus Mail, Ιούλιος 2026)",
       "sunbeds": "Ξαπλώστρες με ομπρέλα 10 € τη μέρα (Cyprus Mail, Ιούλιος 2026)",
       "body": [
@@ -127,8 +151,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Τραπέζια κάτω από τους φοίνικες, από ένα reel του Δεκεμβρίου για τη βραδιά κουίζ.",
+        "DgCqwastVOR": "Ένα ποτήρι ζεστό κρασί στη βεράντα, με τη θάλασσα πίσω του."
+      },
+      "photosText": "Οι χειμωνιάτικες αναρτήσεις του εστιατορίου δείχνουν τη βεράντα κάτω από τους φοίνικες.",
       "faq": [
         {
           "q": "Πόσο κοστίζουν οι ξαπλώστρες στο Sense by the Sea;",
@@ -151,7 +178,7 @@
       "desc": "Sense by the Sea на Potima Bay в Киссонерге: лежаки с зонтиками за 10 € в день в июле 2026 года, шатры, бранч, суши и обслуживание у лежака.",
       "lead": "Sense by the Sea открылся в июле 2025 года на Potima Bay в Киссонерге, на месте пляжного бара Sea You. Это большой, в основном затенённый ресторан над самым пляжем, а внизу на песке — лежаки, зонтики и шатры. Еду и напитки приносят прямо к лежакам.",
       "kind": "Пляжный ресторан и бар с лежаками и шатрами",
-      "season": "Открылся в июле 2025 года; о работе зимой данных нет, поэтому заранее позвоните",
+      "season": "Открылся в июле 2025 года; работал и в декабре 2026 года, с вечерними событиями (Instagram ресторана)",
       "hours": "9:00–23:00 ежедневно (Cyprus Mail, июль 2026)",
       "sunbeds": "Лежаки с зонтиками по 10 € в день (Cyprus Mail, июль 2026)",
       "body": [
@@ -177,8 +204,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Столики под пальмами — из декабрьского рилса о квизе.",
+        "DgCqwastVOR": "Бокал глинтвейна на террасе, позади море."
+      },
+      "photosText": "Зимние посты ресторана показывают террасу под пальмами.",
       "faq": [
         {
           "q": "Сколько стоят лежаки в Sense by the Sea?",
@@ -201,7 +231,7 @@
       "desc": "Sense by the Sea במפרץ פוטימה בקיסונרגה: מיטות חוף עם שמשיות ב־€10 ליום ביולי 2026, קבנות, בראנץ', סושי ושירות עד מיטת השיזוף.",
       "lead": "Sense by the Sea נפתחה ביולי 2025 במפרץ פוטימה בקיסונרגה, במקום שבו היה פעם בר החוף Sea You. זו מסעדה גדולה ומוצלת ברובה, ממש מעל החוף, ועל החול שמתחתיה יש מיטות, שמשיות וקבנות. הצוות מוריד אוכל ומשקאות אל מיטות השיזוף.",
       "kind": "מסעדה ובר על החוף עם מיטות שיזוף וקבנות",
-      "season": "נפתחה ביולי 2025; אין מקור לגבי פתיחה בחורף, אז כדאי להתקשר מראש",
+      "season": "נפתחה ביולי 2025; פתוחה גם בדצמבר 2026, עם אירועי ערב (האינסטגרם של המסעדה)",
       "hours": "9:00–23:00 כל יום (Cyprus Mail, יולי 2026)",
       "sunbeds": "מיטות חוף עם שמשיות ב־€10 ליום (Cyprus Mail, יולי 2026)",
       "body": [
@@ -227,8 +257,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "שולחנות מתחת לדקלים, מרילס של דצמבר על ערב החידונים.",
+        "DgCqwastVOR": "כוס יין חם במרפסת, ומאחוריה הים."
+      },
+      "photosText": "הפוסטים של המסעדה מהחורף מראים את המרפסת שמתחת לדקלים.",
       "faq": [
         {
           "q": "כמה עולות מיטות החוף ב־Sense by the Sea?",
@@ -251,7 +284,7 @@
       "desc": "Sense by the Sea nad zatoką Potima (Kissonerga): w lipcu 2026 leżaki z parasolami za 10 € dziennie, cabany, brunch, sushi i obsługa przy leżaku.",
       "lead": "Sense by the Sea otworzyło się w lipcu 2025 roku nad zatoką Potima w miejscowości Kissonerga, w miejscu dawnego baru plażowego Sea You. To duża, w większości zacieniona restauracja tuż nad plażą, a na piasku poniżej stoją leżaki, parasole i cabany. Obsługa przynosi jedzenie i napoje do leżaków.",
       "kind": "Restauracja i bar na plaży z leżakami i cabanami",
-      "season": "Otwarte w lipcu 2025; żadne źródło nie mówi o zimie, więc zadzwoń wcześniej",
+      "season": "Otwarte w lipcu 2025; czynne także w grudniu 2026, z wieczornymi wydarzeniami (Instagram restauracji)",
       "hours": "Codziennie 9:00–23:00 (Cyprus Mail, lipiec 2026)",
       "sunbeds": "Leżaki z parasolami po 10 € dziennie (Cyprus Mail, lipiec 2026)",
       "body": [
@@ -277,8 +310,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Stoliki pod palmami, z grudniowej rolki o wieczorze z quizem.",
+        "DgCqwastVOR": "Kieliszek grzanego wina na tarasie, w tle morze."
+      },
+      "photosText": "Zimowe posty restauracji pokazują taras pod palmami.",
       "faq": [
         {
           "q": "Ile kosztują leżaki w Sense by the Sea?",
@@ -301,7 +337,7 @@
       "desc": "Sense by the Sea an der Potima Bay in Kissonerga: Strandliegen mit Sonnenschirm für 10 € am Tag im Juli 2026, Cabanas, Brunch, Sushi und Service am Strand.",
       "lead": "Sense by the Sea eröffnete im Juli 2025 an der Potima Bay in Kissonerga, wo früher die Strandbar Sea You war. Es ist ein großes, überwiegend schattiges Restaurant gleich oberhalb des Strandes, mit Liegen, Sonnenschirmen und Cabanas unten im Sand. Das Personal bringt Essen und Getränke an die Liegen.",
       "kind": "Strandrestaurant und Bar mit Liegen und Cabanas",
-      "season": "Im Juli 2025 eröffnet; keine Quelle zur Öffnung im Winter, also vorher anrufen",
+      "season": "Im Juli 2025 eröffnet; auch im Dezember 2026 geöffnet, mit Abendveranstaltungen (eigenes Instagram)",
       "hours": "Täglich 9:00–23:00 Uhr (Cyprus Mail, Juli 2026)",
       "sunbeds": "Strandliegen mit Sonnenschirm für 10 € am Tag (Cyprus Mail, Juli 2026)",
       "body": [
@@ -327,8 +363,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Tische unter Palmen, aus einem Dezember-Reel zum Quizabend.",
+        "DgCqwastVOR": "Ein Glas Glühwein auf der Terrasse, dahinter das Meer."
+      },
+      "photosText": "Die Winterbeiträge des Restaurants zeigen die Terrasse unter den Palmen.",
       "faq": [
         {
           "q": "Was kosten die Strandliegen im Sense by the Sea?",
@@ -351,7 +390,7 @@
       "desc": "Sense by the Sea vid Potima Bay i Kissonerga: solstolar med parasoll för 10 € om dagen i juli 2026, cabanas, brunch, sushi och servering vid solstolen.",
       "lead": "Sense by the Sea öppnade i juli 2025 vid Potima Bay i Kissonerga, där strandbaren Sea You låg tidigare. Det är en stor restaurang, till största delen i skugga, strax ovanför stranden, med solstolar, parasoll och cabanas på sanden nedanför. Personalen kommer ner med mat och dryck till solstolarna.",
       "kind": "Strandrestaurang och bar med solstolar och cabanas",
-      "season": "Öppnade i juli 2025; ingen källa om vinteröppet, så ring i förväg",
+      "season": "Öppnade i juli 2025; öppet även i december 2026, med kvällsevenemang (egen Instagram)",
       "hours": "9.00–23.00 dagligen (Cyprus Mail, juli 2026)",
       "sunbeds": "Solstolar med parasoll för 10 € om dagen (Cyprus Mail, juli 2026)",
       "body": [
@@ -377,8 +416,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Bord under palmerna, från en decemberreel om quizkvällen.",
+        "DgCqwastVOR": "Ett glas glögg på terrassen, med havet bakom."
+      },
+      "photosText": "Restaurangens vinterinlägg visar terrassen under palmerna.",
       "faq": [
         {
           "q": "Vad kostar solstolarna på Sense by the Sea?",
@@ -401,7 +443,7 @@
       "desc": "Sense by the Sea la golful Potima, în Kissonerga: șezlonguri cu umbrele la 10 € pe zi în iulie 2026, baldachine, brunch, sushi și servire la șezlong.",
       "lead": "Sense by the Sea s-a deschis în iulie 2025 la golful Potima, în Kissonerga, acolo unde era înainte barul de plajă Sea You. E un restaurant mare, în bună parte la umbră, chiar deasupra plajei, cu șezlonguri, umbrele și baldachine pe nisipul de jos. Personalul aduce mâncarea și băuturile la șezlonguri.",
       "kind": "Restaurant și bar pe plajă, cu șezlonguri și baldachine",
-      "season": "Deschis în iulie 2025; nicio sursă despre programul de iarnă, așa că sună dinainte",
+      "season": "Deschis în iulie 2025; deschis și în decembrie 2026, cu evenimente de seară (Instagramul restaurantului)",
       "hours": "Zilnic 9:00–23:00 (Cyprus Mail, iulie 2026)",
       "sunbeds": "Șezlonguri cu umbrele la 10 € pe zi (Cyprus Mail, iulie 2026)",
       "body": [
@@ -427,8 +469,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Mese sub palmieri, dintr-un reel din decembrie despre seara de quiz.",
+        "DgCqwastVOR": "Un pahar de vin fiert pe terasă, cu marea în spate."
+      },
+      "photosText": "Postările de iarnă ale restaurantului arată terasa de sub palmieri.",
       "faq": [
         {
           "q": "Cât costă șezlongurile la Sense by the Sea?",
@@ -451,7 +496,7 @@
       "desc": "Sense by the Sea sur la baie de Potima, à Kissonerga : transats avec parasols à 10 € la journée en juillet 2026, cabanas, brunch, sushis et service au transat.",
       "lead": "Sense by the Sea a ouvert en juillet 2025 sur la baie de Potima, à Kissonerga, à l'emplacement de l'ancien bar de plage Sea You. C'est un grand restaurant, en grande partie ombragé, juste au-dessus de la plage, avec des transats, des parasols et des cabanas sur le sable en contrebas. Le personnel descend les plats et les boissons jusqu'aux transats.",
       "kind": "Restaurant et bar de plage avec transats et cabanas",
-      "season": "Ouvert en juillet 2025 ; aucune source sur l'ouverture en hiver, appelez avant de venir",
+      "season": "Ouvert en juillet 2025 ; ouvert aussi en décembre 2026, avec des soirées (Instagram du restaurant)",
       "hours": "Tous les jours 9 h–23 h (Cyprus Mail, juillet 2026)",
       "sunbeds": "Transats avec parasols à 10 € la journée (Cyprus Mail, juillet 2026)",
       "body": [
@@ -477,8 +522,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Des tables sous les palmiers, dans un reel de décembre sur la soirée quiz.",
+        "DgCqwastVOR": "Un verre de vin chaud en terrasse, avec la mer derrière."
+      },
+      "photosText": "Les publications d'hiver du restaurant montrent la terrasse sous les palmiers.",
       "faq": [
         {
           "q": "Combien coûtent les transats au Sense by the Sea ?",
@@ -501,7 +549,7 @@
       "desc": "Sense by the Sea, Potima-öböl, Kissonerga: strandi ágyak napernyővel napi 10 €-ért (2026. július), pavilonok, brunch, sushi és kiszolgálás a napozóágynál.",
       "lead": "A Sense by the Sea 2025 júliusában nyílt meg Kissonerga községben, a Potima-öbölben, a korábbi Sea You strandbár helyén. Nagy, többnyire árnyékos étterem közvetlenül a strand fölött, alatta a homokon ágyakkal, napernyőkkel és pavilonokkal. Az ételt és az italt a személyzet leviszi a napozóágyakhoz.",
       "kind": "Strandétterem és bár napozóágyakkal és pavilonokkal",
-      "season": "2025 júliusában nyílt; a téli nyitvatartásról nincs forrás, ezért telefonáljon előre",
+      "season": "2025 júliusában nyílt; 2026 decemberében is nyitva, esti programokkal (az étterem Instagramja)",
       "hours": "Naponta 9:00–23:00 (Cyprus Mail, 2026. július)",
       "sunbeds": "Strandi ágyak napernyővel napi 10 € (Cyprus Mail, 2026. július)",
       "body": [
@@ -527,8 +575,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgzveO5tnja": "Asztalok a pálmák alatt, egy kvízestről szóló decemberi reelből.",
+        "DgCqwastVOR": "Egy pohár forralt bor a teraszon, mögötte a tenger."
+      },
+      "photosText": "Az étterem téli posztjai a pálmák alatti teraszt mutatják.",
       "faq": [
         {
           "q": "Mennyibe kerülnek a strandi ágyak a Sense by the Sea étteremnél?",

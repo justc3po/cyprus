@@ -22,18 +22,39 @@
     "year": 2026
   },
   "booking": "unknown",
-  "season": "all-year",
+  "season": "unknown",
   "ig": "malindilimassol",
   "site": "https://malindi.eu/",
   "phone": "+357 25 379500",
   "gmaps": "13335881086176224727",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhNco4fAMVK",
+      "by": "malindilimassol",
+      "date": "2026-12-21",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Dfm01eyDGMR",
+      "by": "malindilimassol",
+      "date": "2026-11-11",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "own",
       "name": "Malindi: opening hours and menus with prices",
       "url": "https://malindi.eu/",
       "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Malindi on Instagram: closing for a refresh, reopening in spring 2027",
+      "url": "https://www.instagram.com/p/DhNco4fAMVK/",
+      "date": "2026-12-21"
     },
     {
       "kind": "review",
@@ -69,12 +90,12 @@
   "text": {
     "en": {
       "place": "Parekklisia beach, east of Limassol, next to St Raphael Marina",
-      "kicker": "All-year beach bar on the sandy Blue Flag beach at Parekklisia",
+      "kicker": "Beach bar on the sandy Blue Flag beach at Parekklisia",
       "seoTitle": "Malindi Beach Bar, Limassol: sunbeds, menu and prices",
       "desc": "Malindi on Parekklisia beach, Limassol: sunbeds from €3.50, shallow water, a playground and a full menu. Prices and winter hours for 2026.",
-      "lead": "Malindi is a beach bar and restaurant on the sandy Blue Flag beach at Parekklisia, beside St Raphael Marina. The water is shallow for a long way out and there is a playground, so families come here from breakfast on. It is open all year, and the sunbeds are cheap even if the food is not.",
+      "lead": "Malindi is a beach bar and restaurant on the sandy Blue Flag beach at Parekklisia, beside St Raphael Marina. The water is shallow for a long way out and there is a playground, so families come here from breakfast on. It usually works all year, but it closes for a refresh from the end of 2026 until early spring 2027. The sunbeds are cheap even if the food is not.",
       "kind": "Beach bar and restaurant with sunbeds and a playground",
-      "season": "Open all year",
+      "season": "Usually open all year; closed for a refresh from the end of 2026 to early spring 2027 (own Instagram)",
       "hours": "08:00–17:00 daily in December 2026 (own site)",
       "sunbeds": "€3.50 a bed in November 2026 (guest review), the same as the 2026 official maximum",
       "body": [
@@ -96,12 +117,15 @@
           "h": "Prices, parking and season",
           "p": [
             "A guest paid €3.50 for each sunbed in November 2026. That equals the official maximum for organised beaches in 2026; umbrellas are capped at €3. Ask whether there is a front-row price in summer.",
-            "There is a car park by the beach, and the seaside path makes it easy to walk from the hotels nearby. In December 2026 the bar opened daily from 08:00 to 17:00 and closed only on Christmas Day."
+            "There is a car park by the beach, and the seaside path makes it easy to walk from the hotels nearby. In December 2026 the bar opened daily from 08:00 to 17:00 and closed only on Christmas Day. After that it closes for a refresh until early spring 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "The restaurant terrace, in the post announcing the winter closure.",
+        "Dfm01eyDGMR": "Avocado toast with salmon and egg."
+      },
+      "photosText": "The bar's own posts show its terrace and a brunch plate.",
       "faq": [
         {
           "q": "How much is a sunbed at Malindi?",
@@ -113,18 +137,18 @@
         },
         {
           "q": "Is Malindi open in winter?",
-          "a": "Yes. In December 2026 it was open every day from 08:00 to 17:00, except on 25 December."
+          "a": "Usually, yes: in December 2026 it was open every day from 08:00 to 17:00, except on 25 December. This winter is different. The bar closes for a refresh at the end of 2026 and plans to reopen in early spring 2027."
         }
       ]
     },
     "el": {
       "place": "Παραλία Παρεκκλησιάς, ανατολικά της Λεμεσού, δίπλα στη St Raphael Marina",
-      "kicker": "Beach bar για όλο τον χρόνο στην αμμουδιά με Γαλάζια Σημαία της Παρεκκλησιάς",
+      "kicker": "Beach bar στην αμμουδιά με Γαλάζια Σημαία της Παρεκκλησιάς",
       "seoTitle": "Malindi Beach Bar, Λεμεσός: ξαπλώστρες, μενού και τιμές",
       "desc": "Malindi στην παραλία της Παρεκκλησιάς, Λεμεσός: ξαπλώστρες από 3,50 €, ρηχά νερά, παιδική χαρά και πλήρες μενού. Τιμές και χειμερινό ωράριο για το 2026.",
-      "lead": "Το Malindi είναι beach bar και εστιατόριο στην αμμουδιά με Γαλάζια Σημαία της Παρεκκλησιάς, δίπλα στη St Raphael Marina. Τα νερά είναι ρηχά για μεγάλη απόσταση και υπάρχει παιδική χαρά, οπότε οι οικογένειες έρχονται εδώ από το πρωινό. Είναι ανοιχτό όλο τον χρόνο, και οι ξαπλώστρες είναι φτηνές, έστω κι αν το φαγητό δεν είναι.",
+      "lead": "Το Malindi είναι beach bar και εστιατόριο στην αμμουδιά με Γαλάζια Σημαία της Παρεκκλησιάς, δίπλα στη St Raphael Marina. Τα νερά είναι ρηχά για μεγάλη απόσταση και υπάρχει παιδική χαρά, οπότε οι οικογένειες έρχονται εδώ από το πρωινό. Συνήθως λειτουργεί όλο τον χρόνο, αλλά κλείνει για ανακαίνιση από τα τέλη του 2026 ως τις αρχές της άνοιξης του 2027. Οι ξαπλώστρες είναι φτηνές, έστω κι αν το φαγητό δεν είναι.",
       "kind": "Beach bar και εστιατόριο με ξαπλώστρες και παιδική χαρά",
-      "season": "Ανοιχτό όλο τον χρόνο",
+      "season": "Συνήθως ανοιχτό όλο τον χρόνο· κλειστό για ανακαίνιση από τα τέλη του 2026 ως τις αρχές της άνοιξης του 2027 (Instagram του μπαρ)",
       "hours": "08:00–17:00 καθημερινά τον Δεκέμβριο του 2026 (ιστότοπός του)",
       "sunbeds": "3,50 € η ξαπλώστρα τον Νοέμβριο του 2026 (κριτική επισκέπτη), όσο και η επίσημη ανώτατη τιμή του 2026",
       "body": [
@@ -146,12 +170,15 @@
           "h": "Τιμές, πάρκινγκ και σεζόν",
           "p": [
             "Ένας επισκέπτης πλήρωσε 3,50 € για κάθε ξαπλώστρα τον Νοέμβριο του 2026. Τόση είναι και η επίσημη ανώτατη τιμή για τις οργανωμένες παραλίες το 2026· για τις ομπρέλες το ανώτατο όριο είναι 3 €. Ρωτήστε αν το καλοκαίρι υπάρχει άλλη τιμή για την πρώτη σειρά.",
-            "Δίπλα στην παραλία υπάρχει χώρος στάθμευσης, και από τα κοντινά ξενοδοχεία πηγαίνετε εύκολα με τα πόδια από το παραλιακό μονοπάτι. Τον Δεκέμβριο του 2026 το μπαρ άνοιγε καθημερινά 08:00 με 17:00 και έκλεισε μόνο ανήμερα τα Χριστούγεννα."
+            "Δίπλα στην παραλία υπάρχει χώρος στάθμευσης, και από τα κοντινά ξενοδοχεία πηγαίνετε εύκολα με τα πόδια από το παραλιακό μονοπάτι. Τον Δεκέμβριο του 2026 το μπαρ άνοιγε καθημερινά 08:00 με 17:00 και έκλεισε μόνο ανήμερα τα Χριστούγεννα. Μετά κλείνει για ανακαίνιση ως τις αρχές της άνοιξης του 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Η βεράντα του εστιατορίου, στην ανάρτηση για το χειμερινό κλείσιμο.",
+        "Dfm01eyDGMR": "Τοστ με αβοκάντο, σολομό και αυγό."
+      },
+      "photosText": "Οι αναρτήσεις του μπαρ δείχνουν τη βεράντα του και ένα πιάτο brunch.",
       "faq": [
         {
           "q": "Πόσο κοστίζει μια ξαπλώστρα στο Malindi;",
@@ -163,18 +190,18 @@
         },
         {
           "q": "Είναι ανοιχτό το Malindi τον χειμώνα;",
-          "a": "Ναι. Τον Δεκέμβριο του 2026 ήταν ανοιχτό κάθε μέρα 08:00 με 17:00, εκτός από τις 25 Δεκεμβρίου."
+          "a": "Συνήθως ναι: τον Δεκέμβριο του 2026 ήταν ανοιχτό κάθε μέρα 08:00 με 17:00, εκτός από τις 25 Δεκεμβρίου. Φέτος τον χειμώνα όμως κλείνει για ανακαίνιση στα τέλη του 2026 και σκοπεύει να ανοίξει ξανά στις αρχές της άνοιξης του 2027."
         }
       ]
     },
     "ru": {
       "place": "Пляж Пареклисии, к востоку от Лимасола, рядом с St Raphael Marina",
-      "kicker": "Круглогодичный пляжный бар на песчаном пляже с «Голубым флагом» в Пареклисии",
+      "kicker": "Пляжный бар на песчаном пляже с «Голубым флагом» в Пареклисии",
       "seoTitle": "Malindi Beach Bar, Лимасол: лежаки, меню и цены",
       "desc": "Malindi на пляже Пареклисии в Лимасоле: лежаки от 3,50 €, мелкая вода, детская площадка и полноценное меню. Цены и зимние часы работы за 2026 год.",
-      "lead": "Malindi — пляжный бар и ресторан на песчаном пляже с «Голубым флагом» в Пареклисии, рядом с St Raphael Marina. Мелководье тянется далеко, есть детская площадка, поэтому семьи приходят сюда уже с завтрака. Бар открыт весь год, и лежаки здесь дешёвые, хотя о еде этого не скажешь.",
+      "lead": "Malindi — пляжный бар и ресторан на песчаном пляже с «Голубым флагом» в Пареклисии, рядом с St Raphael Marina. Мелководье тянется далеко, есть детская площадка, поэтому семьи приходят сюда уже с завтрака. Обычно бар работает весь год, но с конца 2026 года до ранней весны 2027 закрывается на обновление. Лежаки здесь дешёвые, хотя о еде этого не скажешь.",
       "kind": "Пляжный бар и ресторан с лежаками и детской площадкой",
-      "season": "Открыт круглый год",
+      "season": "Обычно открыт круглый год; с конца 2026 года до ранней весны 2027 закрыт на обновление (Instagram бара)",
       "hours": "08:00–17:00 ежедневно в декабре 2026 (сайт бара)",
       "sunbeds": "3,50 € за лежак в ноябре 2026 (отзыв гостя), столько же, сколько официальный максимум на 2026 год",
       "body": [
@@ -196,12 +223,15 @@
           "h": "Цены, парковка и сезон",
           "p": [
             "В ноябре 2026 года гость заплатил по 3,50 € за каждый лежак. Это равно официальному максимуму для благоустроенных пляжей на 2026 год; для зонтика он 3 €. Спросите, не дороже ли летом первый ряд.",
-            "У пляжа есть парковка, а по прибрежной дорожке сюда легко дойти пешком из ближайших отелей. В декабре 2026 года бар работал ежедневно с 08:00 до 17:00 и закрывался только на Рождество."
+            "У пляжа есть парковка, а по прибрежной дорожке сюда легко дойти пешком из ближайших отелей. В декабре 2026 года бар работал ежедневно с 08:00 до 17:00 и закрывался только на Рождество. После этого он закрывается на обновление до ранней весны 2027 года."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Терраса ресторана — пост о закрытии на зиму.",
+        "Dfm01eyDGMR": "Тост с авокадо, лососем и яйцом."
+      },
+      "photosText": "В постах бара — терраса и бранч.",
       "faq": [
         {
           "q": "Сколько стоит лежак в Malindi?",
@@ -213,18 +243,18 @@
         },
         {
           "q": "Открыт ли Malindi зимой?",
-          "a": "Да. В декабре 2026 года бар работал каждый день с 08:00 до 17:00, кроме 25 декабря."
+          "a": "Обычно да: в декабре 2026 года бар работал каждый день с 08:00 до 17:00, кроме 25 декабря. Но эта зима особенная: в конце 2026 года он закрывается на обновление и обещает открыться ранней весной 2027 года."
         }
       ]
     },
     "he": {
       "place": "החוף של פרקליסיה, מזרחית ללימסול, ליד St Raphael Marina",
-      "kicker": "בר חוף שפתוח כל השנה בחוף החולי עם הדגל הכחול בפרקליסיה",
+      "kicker": "בר חוף בחוף החולי עם הדגל הכחול בפרקליסיה",
       "seoTitle": "Malindi Beach Bar, לימסול: מיטות שיזוף, תפריט ומחירים",
       "desc": "Malindi בחוף של פרקליסיה, לימסול: מיטות שיזוף מ־€3.50, מים רדודים, מגרש משחקים ותפריט מלא. מחירים ושעות החורף של 2026.",
-      "lead": "Malindi הוא בר חוף ומסעדה בחוף החולי עם הדגל הכחול בפרקליסיה, לצד St Raphael Marina. המים רדודים עד רחוק ויש מגרש משחקים, ולכן משפחות מגיעות לכאן כבר מארוחת הבוקר. הוא פתוח כל השנה, ומיטות השיזוף זולות גם אם האוכל לא.",
+      "lead": "Malindi הוא בר חוף ומסעדה בחוף החולי עם הדגל הכחול בפרקליסיה, לצד St Raphael Marina. המים רדודים עד רחוק ויש מגרש משחקים, ולכן משפחות מגיעות לכאן כבר מארוחת הבוקר. בדרך כלל הוא פועל כל השנה, אבל הוא נסגר לשיפוץ מסוף 2026 עד תחילת אביב 2027. מיטות השיזוף זולות גם אם האוכל לא.",
       "kind": "בר חוף ומסעדה עם מיטות שיזוף ומגרש משחקים",
-      "season": "פתוח כל השנה",
+      "season": "בדרך כלל פתוח כל השנה; סגור לשיפוץ מסוף 2026 עד תחילת אביב 2027 (האינסטגרם של הבר)",
       "hours": "08:00–17:00 כל יום בדצמבר 2026 (אתר המקום)",
       "sunbeds": "€3.50 למיטה בנובמבר 2026 (ביקורת של אורח), כמו המחיר המרבי הרשמי ל־2026",
       "body": [
@@ -246,12 +276,15 @@
           "h": "מחירים, חניה ועונה",
           "p": [
             "אורח שילם €3.50 על כל מיטת שיזוף בנובמבר 2026. זה בדיוק המחיר המרבי הרשמי לחופים מוסדרים ב־2026; לשמשייה התקרה היא €3. כדאי לשאול אם בקיץ יש מחיר אחר לשורה הראשונה.",
-            "ליד החוף יש חניון, ובשביל שלאורך הים קל להגיע ברגל מהמלונות הסמוכים. בדצמבר 2026 הבר היה פתוח כל יום מ־08:00 עד 17:00 ונסגר רק ביום חג המולד."
+            "ליד החוף יש חניון, ובשביל שלאורך הים קל להגיע ברגל מהמלונות הסמוכים. בדצמבר 2026 הבר היה פתוח כל יום מ־08:00 עד 17:00 ונסגר רק ביום חג המולד. אחר כך הוא נסגר לשיפוץ עד תחילת אביב 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "מרפסת המסעדה, בפוסט שמודיע על הסגירה לחורף.",
+        "Dfm01eyDGMR": "טוסט אבוקדו עם סלמון וביצה."
+      },
+      "photosText": "בפוסטים של הבר רואים את המרפסת וצלחת בראנץ׳.",
       "faq": [
         {
           "q": "כמה עולה מיטת שיזוף ב־Malindi?",
@@ -263,18 +296,18 @@
         },
         {
           "q": "Malindi פתוח בחורף?",
-          "a": "כן. בדצמבר 2026 הוא היה פתוח כל יום מ־08:00 עד 17:00, חוץ מ־25 בדצמבר."
+          "a": "בדרך כלל כן: בדצמבר 2026 הוא היה פתוח כל יום מ־08:00 עד 17:00, חוץ מ־25 בדצמבר. החורף הזה שונה: הבר נסגר לשיפוץ בסוף 2026 ומתכנן להיפתח מחדש בתחילת אביב 2027."
         }
       ]
     },
     "pl": {
       "place": "Plaża w Parekklisii, na wschód od Limassolu, obok St Raphael Marina",
-      "kicker": "Całoroczny bar plażowy na piaszczystej plaży z Błękitną Flagą w Parekklisii",
+      "kicker": "Bar plażowy na piaszczystej plaży z Błękitną Flagą w Parekklisii",
       "seoTitle": "Malindi Beach Bar, Limassol: leżaki, menu i ceny",
       "desc": "Malindi na plaży w Parekklisii, Limassol: leżaki od 3,50 €, płytka woda, plac zabaw i pełne menu. Ceny i zimowe godziny w 2026 roku.",
-      "lead": "Malindi to bar plażowy i restauracja na piaszczystej plaży z Błękitną Flagą w Parekklisii, obok St Raphael Marina. Woda jest płytka daleko od brzegu i jest plac zabaw, więc rodziny przychodzą tu już od śniadania. Miejsce działa przez cały rok, a leżaki są tanie, nawet jeśli jedzenie nie jest.",
+      "lead": "Malindi to bar plażowy i restauracja na piaszczystej plaży z Błękitną Flagą w Parekklisii, obok St Raphael Marina. Woda jest płytka daleko od brzegu i jest plac zabaw, więc rodziny przychodzą tu już od śniadania. Zwykle działa przez cały rok, ale od końca 2026 do wczesnej wiosny 2027 zamyka się na odświeżenie. Leżaki są tanie, nawet jeśli jedzenie nie jest.",
       "kind": "Bar plażowy i restauracja z leżakami i placem zabaw",
-      "season": "Otwarte cały rok",
+      "season": "Zwykle otwarte cały rok; od końca 2026 do wczesnej wiosny 2027 zamknięte na odświeżenie (Instagram baru)",
       "hours": "W grudniu 2026 codziennie 08:00–17:00 (strona własna)",
       "sunbeds": "3,50 € za leżak w listopadzie 2026 (opinia gościa), tyle, ile wynosi urzędowa cena maksymalna na 2026 rok",
       "body": [
@@ -296,12 +329,15 @@
           "h": "Ceny, parking i sezon",
           "p": [
             "W listopadzie 2026 roku jeden z gości zapłacił po 3,50 € za leżak. To tyle, ile wynosi urzędowa cena maksymalna na plażach zorganizowanych w 2026 roku; za parasol można pobrać najwyżej 3 €. Zapytaj, czy latem za pierwszy rząd płaci się więcej.",
-            "Przy plaży jest parking, a nadmorską ścieżką łatwo dojść z pobliskich hoteli. W grudniu 2026 roku bar był otwarty codziennie od 08:00 do 17:00, a zamknięty tylko w Boże Narodzenie."
+            "Przy plaży jest parking, a nadmorską ścieżką łatwo dojść z pobliskich hoteli. W grudniu 2026 roku bar był otwarty codziennie od 08:00 do 17:00, a zamknięty tylko w Boże Narodzenie. Potem zamyka się na odświeżenie do wczesnej wiosny 2027 roku."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Taras restauracji, w poście o zimowym zamknięciu.",
+        "Dfm01eyDGMR": "Tost z awokado, łososiem i jajkiem."
+      },
+      "photosText": "Na postach baru widać taras i talerz brunchowy.",
       "faq": [
         {
           "q": "Ile kosztuje leżak w Malindi?",
@@ -313,18 +349,18 @@
         },
         {
           "q": "Czy Malindi jest otwarte zimą?",
-          "a": "Tak. W grudniu 2026 roku działało codziennie od 08:00 do 17:00, z wyjątkiem 25 grudnia."
+          "a": "Zwykle tak: w grudniu 2026 roku działało codziennie od 08:00 do 17:00, z wyjątkiem 25 grudnia. Ta zima jest inna: pod koniec 2026 roku bar zamyka się na odświeżenie i planuje otwarcie wczesną wiosną 2027 roku."
         }
       ]
     },
     "de": {
       "place": "Strand von Parekklisia, östlich von Limassol, neben der St Raphael Marina",
-      "kicker": "Ganzjährige Strandbar am Sandstrand mit Blauer Flagge in Parekklisia",
+      "kicker": "Strandbar am Sandstrand mit Blauer Flagge in Parekklisia",
       "seoTitle": "Malindi Beach Bar, Limassol: Liegen, Karte und Preise",
       "desc": "Malindi am Strand von Parekklisia, Limassol: Liegen ab 3,50 €, flaches Wasser, Spielplatz und volle Speisekarte. Preise und Winterzeiten für 2026.",
-      "lead": "Malindi ist eine Strandbar mit Restaurant am Sandstrand mit Blauer Flagge in Parekklisia, neben der St Raphael Marina. Das Wasser ist weit hinaus flach und es gibt einen Spielplatz, deshalb kommen Familien schon zum Frühstück. Geöffnet ist das ganze Jahr, und die Liegen sind günstig, auch wenn das Essen es nicht ist.",
+      "lead": "Malindi ist eine Strandbar mit Restaurant am Sandstrand mit Blauer Flagge in Parekklisia, neben der St Raphael Marina. Das Wasser ist weit hinaus flach und es gibt einen Spielplatz, deshalb kommen Familien schon zum Frühstück. Normalerweise ist das ganze Jahr geöffnet, doch von Ende 2026 bis zum frühen Frühjahr 2027 schließt die Bar für eine Renovierung. Die Liegen sind günstig, auch wenn das Essen es nicht ist.",
       "kind": "Strandbar und Restaurant mit Liegen und Spielplatz",
-      "season": "Ganzjährig geöffnet",
+      "season": "Normalerweise ganzjährig geöffnet; von Ende 2026 bis zum frühen Frühjahr 2027 wegen Renovierung geschlossen (eigenes Instagram)",
       "hours": "Täglich 08:00–17:00 Uhr im Dezember 2026 (eigene Website)",
       "sunbeds": "3,50 € pro Liege im November 2026 (Gästebewertung), so viel wie der amtliche Höchstpreis 2026",
       "body": [
@@ -346,12 +382,15 @@
           "h": "Preise, Parken und Saison",
           "p": [
             "Ein Gast zahlte im November 2026 3,50 € pro Liege. Das entspricht dem amtlichen Höchstpreis für organisierte Strände im Jahr 2026; für Sonnenschirme liegt die Obergrenze bei 3 €. Im Sommer am besten fragen, ob für die erste Reihe ein eigener Preis gilt.",
-            "Am Strand gibt es einen Parkplatz, und über den Uferweg kommt man von den Hotels in der Nähe leicht zu Fuß her. Im Dezember 2026 hatte die Bar täglich von 08:00 bis 17:00 Uhr geöffnet und nur am ersten Weihnachtstag geschlossen."
+            "Am Strand gibt es einen Parkplatz, und über den Uferweg kommt man von den Hotels in der Nähe leicht zu Fuß her. Im Dezember 2026 hatte die Bar täglich von 08:00 bis 17:00 Uhr geöffnet und nur am ersten Weihnachtstag geschlossen. Danach schließt sie für eine Renovierung bis zum frühen Frühjahr 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Die Terrasse des Restaurants, im Beitrag zur Winterpause.",
+        "Dfm01eyDGMR": "Avocado-Toast mit Lachs und Ei."
+      },
+      "photosText": "Die Beiträge der Bar zeigen die Terrasse und einen Brunchteller.",
       "faq": [
         {
           "q": "Was kostet eine Liege im Malindi?",
@@ -363,18 +402,18 @@
         },
         {
           "q": "Hat Malindi im Winter geöffnet?",
-          "a": "Ja. Im Dezember 2026 war jeden Tag von 08:00 bis 17:00 Uhr geöffnet, außer am 25. Dezember."
+          "a": "Normalerweise ja: Im Dezember 2026 war jeden Tag von 08:00 bis 17:00 Uhr geöffnet, außer am 25. Dezember. Dieser Winter ist anders: Ende 2026 schließt die Bar für eine Renovierung und will im frühen Frühjahr 2027 wieder öffnen."
         }
       ]
     },
     "sv": {
       "place": "Parekklisias strand, öster om Limassol, bredvid St Raphael Marina",
-      "kicker": "Strandbar med öppet året runt på sandstranden med Blå flagg i Parekklisia",
+      "kicker": "Strandbar på sandstranden med Blå flagg i Parekklisia",
       "seoTitle": "Malindi Beach Bar, Limassol: solstolar, meny och priser",
       "desc": "Malindi på stranden i Parekklisia, Limassol: solstolar från 3,50 €, grunt vatten, lekplats och en fullständig meny. Priser och vintertider för 2026.",
-      "lead": "Malindi är en strandbar och restaurang på sandstranden med Blå flagg i Parekklisia, bredvid St Raphael Marina. Vattnet är grunt långt ut och det finns en lekplats, så barnfamiljer kommer hit från frukost och framåt. Det är öppet året runt, och solstolarna är billiga även om maten inte är det.",
+      "lead": "Malindi är en strandbar och restaurang på sandstranden med Blå flagg i Parekklisia, bredvid St Raphael Marina. Vattnet är grunt långt ut och det finns en lekplats, så barnfamiljer kommer hit från frukost och framåt. Vanligtvis är det öppet året runt, men från slutet av 2026 till tidig vår 2027 stänger baren för uppfräschning. Solstolarna är billiga även om maten inte är det.",
       "kind": "Strandbar och restaurang med solstolar och lekplats",
-      "season": "Öppet året runt",
+      "season": "Vanligtvis öppet året runt; stängt för uppfräschning från slutet av 2026 till tidig vår 2027 (egen Instagram)",
       "hours": "08.00–17.00 dagligen i december 2026 (egen webbplats)",
       "sunbeds": "3,50 € per solstol i november 2026 (gästrecension), samma som det officiella maxpriset för 2026",
       "body": [
@@ -396,12 +435,15 @@
           "h": "Priser, parkering och säsong",
           "p": [
             "En gäst betalade 3,50 € för varje solstol i november 2026. Det är lika mycket som det officiella maxpriset på ordnade stränder 2026; för parasoll är taket 3 €. Fråga om det finns ett särskilt pris för första raden på sommaren.",
-            "Det finns en parkering vid stranden, och strandpromenaden gör det lätt att gå hit från hotellen i närheten. I december 2026 hade baren öppet varje dag från 08.00 till 17.00 och stängde bara på juldagen."
+            "Det finns en parkering vid stranden, och strandpromenaden gör det lätt att gå hit från hotellen i närheten. I december 2026 hade baren öppet varje dag från 08.00 till 17.00 och stängde bara på juldagen. Därefter stänger den för uppfräschning till tidig vår 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Restaurangens terrass, i inlägget om vinterstängningen.",
+        "Dfm01eyDGMR": "Avokadotoast med lax och ägg."
+      },
+      "photosText": "Barens egna inlägg visar terrassen och en brunchtallrik.",
       "faq": [
         {
           "q": "Vad kostar en solstol på Malindi?",
@@ -413,18 +455,18 @@
         },
         {
           "q": "Har Malindi öppet på vintern?",
-          "a": "Ja. I december 2026 var det öppet varje dag från 08.00 till 17.00, utom den 25 december."
+          "a": "Vanligtvis ja: i december 2026 var det öppet varje dag från 08.00 till 17.00, utom den 25 december. Den här vintern är annorlunda: baren stänger för uppfräschning i slutet av 2026 och planerar att öppna igen tidigt på våren 2027."
         }
       ]
     },
     "ro": {
       "place": "Plaja Parekklisia, la est de Limassol, lângă St Raphael Marina",
-      "kicker": "Bar de plajă deschis tot anul, pe plaja cu nisip și Steagul Albastru din Parekklisia",
+      "kicker": "Bar de plajă pe plaja cu nisip și Steagul Albastru din Parekklisia",
       "seoTitle": "Malindi Beach Bar, Limassol: șezlonguri, meniu și prețuri",
       "desc": "Malindi pe plaja Parekklisia, Limassol: șezlonguri de la 3,50 €, apă mică, loc de joacă și un meniu complet. Prețuri și program de iarnă pentru 2026.",
-      "lead": "Malindi este un bar de plajă cu restaurant pe plaja cu nisip și Steagul Albastru din Parekklisia, lângă St Raphael Marina. Apa rămâne mică pe o distanță mare și există un loc de joacă, așa că familiile vin aici încă de la micul dejun. E deschis tot anul, iar șezlongurile sunt ieftine, chiar dacă mâncarea nu e.",
+      "lead": "Malindi este un bar de plajă cu restaurant pe plaja cu nisip și Steagul Albastru din Parekklisia, lângă St Raphael Marina. Apa rămâne mică pe o distanță mare și există un loc de joacă, așa că familiile vin aici încă de la micul dejun. De obicei e deschis tot anul, dar se închide pentru renovare de la sfârșitul lui 2026 până la începutul primăverii 2027. Șezlongurile sunt ieftine, chiar dacă mâncarea nu e.",
       "kind": "Bar de plajă și restaurant cu șezlonguri și loc de joacă",
-      "season": "Deschis tot anul",
+      "season": "De obicei deschis tot anul; închis pentru renovare de la sfârșitul lui 2026 până la începutul primăverii 2027 (Instagramul barului)",
       "hours": "Zilnic 08:00–17:00 în decembrie 2026 (site-ul propriu)",
       "sunbeds": "3,50 € șezlongul în noiembrie 2026 (recenzia unui client), cât maximul oficial din 2026",
       "body": [
@@ -446,12 +488,15 @@
           "h": "Prețuri, parcare și sezon",
           "p": [
             "Un client a plătit 3,50 € pentru fiecare șezlong în noiembrie 2026. Atât e și maximul oficial pentru plajele organizate în 2026; pentru umbrele plafonul e de 3 €. Întreabă dacă vara există un preț special pentru primul rând.",
-            "Lângă plajă e o parcare, iar datorită aleii de pe malul mării se ajunge ușor pe jos de la hotelurile din apropiere. În decembrie 2026, barul era deschis zilnic între 08:00 și 17:00 și închis doar în ziua de Crăciun."
+            "Lângă plajă e o parcare, iar datorită aleii de pe malul mării se ajunge ușor pe jos de la hotelurile din apropiere. În decembrie 2026, barul era deschis zilnic între 08:00 și 17:00 și închis doar în ziua de Crăciun. Apoi se închide pentru renovare până la începutul primăverii 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Terasa restaurantului, în postarea despre închiderea de iarnă.",
+        "Dfm01eyDGMR": "Toast cu avocado, somon și ou."
+      },
+      "photosText": "Postările barului arată terasa și o farfurie de brunch.",
       "faq": [
         {
           "q": "Cât costă un șezlong la Malindi?",
@@ -463,18 +508,18 @@
         },
         {
           "q": "E deschis Malindi iarna?",
-          "a": "Da. În decembrie 2026 era deschis în fiecare zi între 08:00 și 17:00, în afară de 25 decembrie."
+          "a": "De obicei, da: în decembrie 2026 era deschis în fiecare zi între 08:00 și 17:00, în afară de 25 decembrie. Iarna aceasta e altfel: barul se închide pentru renovare la sfârșitul lui 2026 și vrea să redeschidă la începutul primăverii 2027."
         }
       ]
     },
     "fr": {
       "place": "Plage de Parekklisia, à l'est de Limassol, à côté de St Raphael Marina",
-      "kicker": "Bar de plage ouvert toute l'année sur la plage de sable Pavillon bleu de Parekklisia",
+      "kicker": "Bar de plage sur la plage de sable Pavillon bleu de Parekklisia",
       "seoTitle": "Malindi Beach Bar, Limassol : transats, carte et prix",
       "desc": "Malindi sur la plage de Parekklisia, à Limassol : transats dès 3,50 €, eau peu profonde, aire de jeux et carte complète. Prix et horaires d'hiver 2026.",
-      "lead": "Malindi est un bar de plage et restaurant sur la plage de sable Pavillon bleu de Parekklisia, à côté de St Raphael Marina. L'eau reste peu profonde loin du bord et il y a une aire de jeux : les familles y viennent donc dès le petit-déjeuner. Il est ouvert toute l'année, et les transats sont bon marché, même si la cuisine ne l'est pas.",
+      "lead": "Malindi est un bar de plage et restaurant sur la plage de sable Pavillon bleu de Parekklisia, à côté de St Raphael Marina. L'eau reste peu profonde loin du bord et il y a une aire de jeux : les familles y viennent donc dès le petit-déjeuner. D'ordinaire, il est ouvert toute l'année, mais il ferme pour rafraîchissement de fin 2026 au début du printemps 2027. Les transats sont bon marché, même si la cuisine ne l'est pas.",
       "kind": "Bar de plage et restaurant avec transats et aire de jeux",
-      "season": "Ouvert toute l'année",
+      "season": "D'ordinaire ouvert toute l'année ; fermé pour rafraîchissement de fin 2026 au début du printemps 2027 (Instagram du bar)",
       "hours": "Tous les jours 8 h–17 h en décembre 2026 (site du bar)",
       "sunbeds": "3,50 € le transat en novembre 2026 (avis d'un client), soit le maximum officiel de 2026",
       "body": [
@@ -496,12 +541,15 @@
           "h": "Prix, parking et saison",
           "p": [
             "En novembre 2026, un client a payé 3,50 € par transat. C'est le maximum officiel pour les plages aménagées en 2026 ; pour les parasols, le plafond est de 3 €. Demandez s'il y a un prix différent au premier rang en été.",
-            "Il y a un parking près de la plage, et le sentier du bord de mer permet de venir facilement à pied des hôtels voisins. En décembre 2026, le bar ouvrait tous les jours de 8 h à 17 h et ne fermait que le jour de Noël."
+            "Il y a un parking près de la plage, et le sentier du bord de mer permet de venir facilement à pied des hôtels voisins. En décembre 2026, le bar ouvrait tous les jours de 8 h à 17 h et ne fermait que le jour de Noël. Il ferme ensuite pour rafraîchissement jusqu'au début du printemps 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "La terrasse du restaurant, dans la publication annonçant la fermeture hivernale.",
+        "Dfm01eyDGMR": "Un toast à l'avocat, au saumon et à l'œuf."
+      },
+      "photosText": "Les publications du bar montrent sa terrasse et une assiette de brunch.",
       "faq": [
         {
           "q": "Combien coûte un transat au Malindi ?",
@@ -513,18 +561,18 @@
         },
         {
           "q": "Malindi est-il ouvert en hiver ?",
-          "a": "Oui. En décembre 2026, il était ouvert tous les jours de 8 h à 17 h, sauf le 25 décembre."
+          "a": "D'ordinaire, oui : en décembre 2026, il était ouvert tous les jours de 8 h à 17 h, sauf le 25 décembre. Cet hiver est différent : le bar ferme pour rafraîchissement fin 2026 et prévoit de rouvrir au début du printemps 2027."
         }
       ]
     },
     "hu": {
       "place": "Parekklisia strandja, Limassol városától keletre, a St Raphael Marina mellett",
-      "kicker": "Egész évben nyitva tartó strandbár Parekklisia homokos, Kék Zászlós strandján",
+      "kicker": "Strandbár Parekklisia homokos, Kék Zászlós strandján",
       "seoTitle": "Malindi Beach Bar, Limassol: napozóágyak, étlap és árak",
       "desc": "Malindi, Parekklisia strandja, Limassol: napozóágyak 3,50 €-tól, sekély víz, játszótér és teljes étlap. Árak és téli nyitvatartás 2026-ban.",
-      "lead": "A Malindi strandbár és étterem Parekklisia homokos, Kék Zászlós strandján, a St Raphael Marina mellett. A víz messzire sekély, és játszótér is van, ezért a családok már a reggelihez megérkeznek. Egész évben nyitva van, és a napozóágyak olcsók, még ha az ételek nem is azok.",
+      "lead": "A Malindi strandbár és étterem Parekklisia homokos, Kék Zászlós strandján, a St Raphael Marina mellett. A víz messzire sekély, és játszótér is van, ezért a családok már a reggelihez megérkeznek. Általában egész évben nyitva van, de 2026 végétől 2027 kora tavaszáig felújítás miatt bezár. A napozóágyak olcsók, még ha az ételek nem is azok.",
       "kind": "Strandbár és étterem napozóágyakkal és játszótérrel",
-      "season": "Egész évben nyitva",
+      "season": "Általában egész évben nyitva; 2026 végétől 2027 kora tavaszáig felújítás miatt zárva (a bár Instagramja)",
       "hours": "2026 decemberében naponta 08:00–17:00 (saját weboldal)",
       "sunbeds": "2026 novemberében 3,50 € egy ágy (vendégértékelés), ugyanannyi, mint a 2026-os hivatalos legmagasabb ár",
       "body": [
@@ -546,12 +594,15 @@
           "h": "Árak, parkolás és szezon",
           "p": [
             "Egy vendég 2026 novemberében ágyanként 3,50 €-t fizetett. Ez megegyezik a szervezett strandok 2026-os hivatalos legmagasabb árával; a napernyőért legfeljebb 3 €-t lehet kérni. Nyáron kérdezze meg, van-e külön ára az első sornak.",
-            "A strand mellett parkoló van, a közeli szállodákból pedig a tengerparti sétányon gyalog is könnyen ide lehet jutni. 2026 decemberében a bár naponta 08:00 és 17:00 között volt nyitva, és csak karácsony napján zárt be."
+            "A strand mellett parkoló van, a közeli szállodákból pedig a tengerparti sétányon gyalog is könnyen ide lehet jutni. 2026 decemberében a bár naponta 08:00 és 17:00 között volt nyitva, és csak karácsony napján zárt be. Ezután 2027 kora tavaszáig felújítás miatt zárva tart."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhNco4fAMVK": "Az étterem terasza a téli bezárást bejelentő posztban.",
+        "Dfm01eyDGMR": "Avokádós pirítós lazaccal és tojással."
+      },
+      "photosText": "A bár posztjain a terasz és egy villásreggeli látható.",
       "faq": [
         {
           "q": "Mennyibe kerül egy napozóágy a Malindi bárnál?",
@@ -563,7 +614,7 @@
         },
         {
           "q": "Nyitva van télen a Malindi?",
-          "a": "Igen. 2026 decemberében minden nap 08:00 és 17:00 között nyitva volt, december 25. kivételével."
+          "a": "Általában igen: 2026 decemberében minden nap 08:00 és 17:00 között nyitva volt, december 25. kivételével. Ez a tél más: a bár 2026 végén felújítás miatt bezár, és 2027 kora tavaszán tervez újranyitni."
         }
       ]
     }

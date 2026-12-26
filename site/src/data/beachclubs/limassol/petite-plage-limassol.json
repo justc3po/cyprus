@@ -16,18 +16,45 @@
     "kids"
   ],
   "booking": "unknown",
-  "season": "all-year",
+  "season": "unknown",
   "ig": "petiteplage_limassol",
   "site": "https://petiteplage-limassol.com/",
   "phone": "+357 25 755555",
   "gmaps": "10353595010658724612",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhK8V_eRwCP",
+      "by": "petiteplage_limassol",
+      "date": "2026-12-20",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DhDAuJoRaO4",
+      "by": "petiteplage_limassol",
+      "date": "2026-12-17",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
       "name": "Petite Plage: beach packages",
       "url": "https://petiteplage-limassol.com/Beach/",
       "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Petite Plage on Instagram: winter opening hours",
+      "url": "https://www.instagram.com/p/DgE3jddR93w/",
+      "date": "2026-11-23"
+    },
+    {
+      "kind": "own",
+      "name": "Petite Plage on Instagram: farewell evening on 29 December",
+      "url": "https://www.instagram.com/p/DhQWlydR1dP/",
+      "date": "2026-12-22"
     },
     {
       "kind": "own",
@@ -79,8 +106,8 @@
       "desc": "Petite Plage in Agios Tychonas, Limassol: sunbed packages with towels and water, a Peter Pan playground, sushi and weekend DJs by the sea.",
       "lead": "Petite Plage is a beachfront restaurant in Agios Tychonas with 112 sunbeds of its own and a Peter Pan playground next to the tables. A beach package covers the bed, umbrella, towel and water. It is a calm choice for families by day, with DJs at sunset at weekends.",
       "kind": "Beach restaurant with sunbed packages, a playground and weekend DJs",
-      "season": "Restaurant taking bookings in December 2026; the beach is for the warm months",
-      "hours": "08:00–00:00 daily in its map listing; online bookings 11:00–23:30 (December 2026)",
+      "season": "Farewell evening announced for 29 December 2026; call before you go in 2027 (own Instagram)",
+      "hours": "Mon and Wed–Fri 08:00–19:00, Sat–Sun 08:00–22:00, closed on Tuesdays (own Instagram, November 2026)",
       "sunbeds": "Packages for one or two people with umbrella, towels and water; the price is not published",
       "body": [
         {
@@ -101,12 +128,15 @@
           "h": "Booking and practical details",
           "p": [
             "The site describes the packages but not the prices, so ask when you call. Online you can book a table inside, outside, in the kids' zone or in the beach bar area. The manager confirms by phone, a table is yours for up to three hours, and it is given away if you are more than an hour late.",
-            "There is parking nearby, according to a guest in October 2025. If you come in winter for the playground, check first that it is open."
+            "There is parking nearby, according to a guest in October 2025. If you come in winter for the playground, check first that it is open. On 22 December 2026 the restaurant announced a farewell evening for 29 December, before what it calls a new chapter. It did not say what comes next, so call before you go in 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Ribbon pasta finished with slices of truffle.",
+        "DhDAuJoRaO4": "Sushi rolls with prawn, picked up with chopsticks."
+      },
+      "photosText": "The restaurant's own reels from December show its pasta and sushi.",
       "faq": [
         {
           "q": "What is included in a sunbed package at Petite Plage?",
@@ -129,8 +159,8 @@
       "desc": "Petite Plage στον Άγιο Τύχωνα, Λεμεσός: πακέτα για ξαπλώστρες με πετσέτες και νερό, παιδική χαρά Peter Pan, σούσι και DJ το Σαββατοκύριακο δίπλα στη θάλασσα.",
       "lead": "Το Petite Plage είναι ένα εστιατόριο πάνω στην παραλία στον Άγιο Τύχωνα, με 112 δικές του ξαπλώστρες και μια παιδική χαρά Peter Pan δίπλα στα τραπέζια. Το πακέτο παραλίας καλύπτει ξαπλώστρα, ομπρέλα, πετσέτα και νερό. Τη μέρα είναι μια ήρεμη επιλογή για οικογένειες, με DJ στο ηλιοβασίλεμα τα Σαββατοκύριακα.",
       "kind": "Εστιατόριο παραλίας με πακέτα για ξαπλώστρες, παιδική χαρά και DJ το Σαββατοκύριακο",
-      "season": "Το εστιατόριο δεχόταν κρατήσεις τον Δεκέμβριο του 2026· η παραλία είναι για τους ζεστούς μήνες",
-      "hours": "08:00–00:00 καθημερινά στην καταχώρισή του στον χάρτη· online κρατήσεις 11:00–23:30 (Δεκέμβριος 2026)",
+      "season": "Ανακοινώθηκε αποχαιρετιστήρια βραδιά στις 29 Δεκεμβρίου 2026· το 2027 τηλεφωνήστε πριν πάτε (Instagram του εστιατορίου)",
+      "hours": "Δευ. και Τετ.–Παρ. 08:00–19:00, Σάβ.–Κυρ. 08:00–22:00, κλειστά την Τρίτη (Instagram του εστιατορίου, Νοέμβριος 2026)",
       "sunbeds": "Πακέτα για ένα ή δύο άτομα με ομπρέλα, πετσέτες και νερό· η τιμή δεν δημοσιεύεται",
       "body": [
         {
@@ -151,12 +181,15 @@
           "h": "Κράτηση και πρακτικά",
           "p": [
             "Ο ιστότοπος περιγράφει τα πακέτα αλλά όχι τις τιμές, οπότε ρωτήστε όταν τηλεφωνήσετε. Online μπορείτε να κλείσετε τραπέζι μέσα, έξω, στην παιδική ζώνη ή στον χώρο του beach bar. Ο υπεύθυνος επιβεβαιώνει τηλεφωνικά, το τραπέζι είναι δικό σας για έως τρεις ώρες και δίνεται αλλού αν αργήσετε πάνω από μία ώρα.",
-            "Εκεί κοντά υπάρχει πάρκινγκ, σύμφωνα με έναν επισκέπτη τον Οκτώβριο του 2025. Αν έρθετε τον χειμώνα για την παιδική χαρά, ρωτήστε πρώτα αν είναι ανοιχτή."
+            "Εκεί κοντά υπάρχει πάρκινγκ, σύμφωνα με έναν επισκέπτη τον Οκτώβριο του 2025. Αν έρθετε τον χειμώνα για την παιδική χαρά, ρωτήστε πρώτα αν είναι ανοιχτή. Στις 22 Δεκεμβρίου 2026 το εστιατόριο ανακοίνωσε αποχαιρετιστήρια βραδιά για τις 29 Δεκεμβρίου, πριν από ένα «νέο κεφάλαιο». Δεν είπε τι ακολουθεί, οπότε το 2027 τηλεφωνήστε πριν πάτε."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Φαρδιά ζυμαρικά με φέτες τρούφας.",
+        "DhDAuJoRaO4": "Ρολά σούσι με γαρίδα, με τα ξυλάκια έτοιμα."
+      },
+      "photosText": "Τα reels του εστιατορίου από τον Δεκέμβριο δείχνουν τα ζυμαρικά και το σούσι του.",
       "faq": [
         {
           "q": "Τι περιλαμβάνει το πακέτο για ξαπλώστρες στο Petite Plage;",
@@ -179,8 +212,8 @@
       "desc": "Petite Plage в Агиос-Тихонасе, Лимасол: пакеты на лежаки с полотенцами и водой, площадка в духе Питера Пэна, суши и диджеи у моря по выходным.",
       "lead": "Petite Plage — ресторан у самого пляжа в Агиос-Тихонасе, со 112 собственными лежаками и детской площадкой в духе Питера Пэна рядом со столиками. В пляжный пакет входят лежак, зонтик, полотенце и вода. Днём это спокойный вариант для семей, а по выходным на закате играют диджеи.",
       "kind": "Пляжный ресторан с пакетами на лежаки, детской площадкой и диджеями по выходным",
-      "season": "Ресторан принимал бронь в декабре 2026 года; пляж — для тёплых месяцев",
-      "hours": "08:00–00:00 ежедневно в карточке на карте; бронь онлайн 11:00–23:30 (декабрь 2026)",
+      "season": "На 29 декабря 2026 года объявлен прощальный вечер; в 2027 году перед поездкой позвоните (Instagram ресторана)",
+      "hours": "Пн и ср–пт 08:00–19:00, сб–вс 08:00–22:00, вторник — выходной (Instagram ресторана, ноябрь 2026)",
       "sunbeds": "Пакеты на одного или двоих с зонтиком, полотенцами и водой; цена не опубликована",
       "body": [
         {
@@ -201,12 +234,15 @@
           "h": "Бронирование и практические детали",
           "p": [
             "На сайте описаны пакеты, но не цены, поэтому спросите по телефону. Онлайн можно забронировать столик в зале, на улице, в детской зоне или в зоне пляжного бара. Менеджер подтверждает бронь по телефону, столик ваш до трёх часов, а если опоздать больше чем на час, его отдадут другим.",
-            "Рядом есть парковка, писал гость в октябре 2025 года. Если вы едете зимой ради детской площадки, сначала уточните, открыта ли она."
+            "Рядом есть парковка, писал гость в октябре 2025 года. Если вы едете зимой ради детской площадки, сначала уточните, открыта ли она. 22 декабря 2026 года ресторан объявил на 29 декабря прощальный вечер перед «новой главой». Что будет дальше, он не сообщил, поэтому в 2027 году перед поездкой позвоните."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Широкая паста с ломтиками трюфеля.",
+        "DhDAuJoRaO4": "Роллы с креветкой, которые берут палочками."
+      },
+      "photosText": "Декабрьские рилсы ресторана показывают пасту и суши.",
       "faq": [
         {
           "q": "Что входит в пакет на лежаки в Petite Plage?",
@@ -229,8 +265,8 @@
       "desc": "Petite Plage באגיוס טיחונאס, לימסול: חבילות מיטות שיזוף עם מגבות ומים, מגרש משחקים של פיטר פן, סושי ותקליטנים בסופי שבוע ליד הים.",
       "lead": "Petite Plage היא מסעדה על קו החוף באגיוס טיחונאס, עם 112 מיטות שיזוף משלה ומגרש משחקים בנושא פיטר פן ליד השולחנות. חבילת חוף כוללת את המיטה, שמשייה, מגבת ומים. ביום זו בחירה רגועה למשפחות, ובסופי שבוע מנגנים תקליטנים בשקיעה.",
       "kind": "מסעדת חוף עם חבילות של מיטות שיזוף, מגרש משחקים ותקליטנים בסופי שבוע",
-      "season": "המסעדה קיבלה הזמנות בדצמבר 2026; החוף הוא לחודשים החמים",
-      "hours": "08:00–00:00 כל יום לפי הדף שלה במפות; הזמנות באינטרנט 11:00–23:30 (דצמבר 2026)",
+      "season": "הוכרז ערב פרידה ב־29 בדצמבר 2026; ב־2027 כדאי להתקשר לפני שיוצאים (האינסטגרם של המסעדה)",
+      "hours": "שני ורביעי–שישי 08:00–19:00, שבת–ראשון 08:00–22:00, סגור בשלישי (האינסטגרם של המסעדה, נובמבר 2026)",
       "sunbeds": "חבילות לאדם אחד או לשניים עם שמשייה, מגבות ומים; המחיר לא פורסם",
       "body": [
         {
@@ -251,12 +287,15 @@
           "h": "הזמנה ופרטים מעשיים",
           "p": [
             "באתר מתוארות החבילות אבל לא המחירים, אז כדאי לשאול כשמתקשרים. באינטרנט אפשר להזמין שולחן בפנים, בחוץ, באזור הילדים או באזור בר החוף. המנהל מאשר בטלפון, השולחן שלכם לעד שלוש שעות, ומי שמאחר ביותר משעה מאבד אותו.",
-            "לפי אורח מאוקטובר 2025 יש חניה בסביבה. מי שמגיע בחורף בשביל מגרש המשחקים צריך לבדוק קודם שהוא פתוח."
+            "לפי אורח מאוקטובר 2025 יש חניה בסביבה. מי שמגיע בחורף בשביל מגרש המשחקים צריך לבדוק קודם שהוא פתוח. ב־22 בדצמבר 2026 הודיעה המסעדה על ערב פרידה ב־29 בדצמבר, לפני מה שהיא מכנה פרק חדש. היא לא אמרה מה יבוא אחר כך, ולכן ב־2027 כדאי להתקשר לפני שיוצאים."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "פסטה רחבה עם פרוסות כמהין.",
+        "DhDAuJoRaO4": "רולים של סושי עם שרימפס, בין מקלות האכילה."
+      },
+      "photosText": "הרילסים של המסעדה מדצמבר מראים את הפסטה ואת הסושי.",
       "faq": [
         {
           "q": "מה כוללת חבילת מיטות שיזוף ב־Petite Plage?",
@@ -279,8 +318,8 @@
       "desc": "Petite Plage w Agios Tychonas w Limassolu: pakiety leżaków z ręcznikami i wodą, plac zabaw w stylu Piotrusia Pana, sushi i w weekendy DJ-e nad morzem.",
       "lead": "Petite Plage to restauracja przy samej plaży w Agios Tychonas, ze 112 własnymi leżakami i placem zabaw z motywem Piotrusia Pana obok stolików. Pakiet plażowy obejmuje leżak, parasol, ręcznik i wodę. Za dnia to spokojne miejsce dla rodzin, a w weekendy o zachodzie słońca grają DJ-e.",
       "kind": "Restauracja na plaży z pakietami leżaków, placem zabaw i DJ-ami w weekendy",
-      "season": "W grudniu 2026 restauracja przyjmowała rezerwacje; plaża jest na ciepłe miesiące",
-      "hours": "Codziennie 08:00–00:00 według wpisu na mapie; rezerwacje online 11:00–23:30 (grudzień 2026)",
+      "season": "Na 29 grudnia 2026 zapowiedziano wieczór pożegnalny; w 2027 roku zadzwoń przed wizytą (Instagram restauracji)",
+      "hours": "Pon. i śr.–pt. 08:00–19:00, sob.–nd. 08:00–22:00, we wtorki zamknięte (Instagram restauracji, listopad 2026)",
       "sunbeds": "Pakiety dla jednej lub dwóch osób z parasolem, ręcznikami i wodą; ceny nie podano",
       "body": [
         {
@@ -301,12 +340,15 @@
           "h": "Rezerwacja i informacje praktyczne",
           "p": [
             "Strona opisuje pakiety, ale nie podaje cen, więc zapytaj o nie telefonicznie. Online można zarezerwować stolik w środku, na zewnątrz, w strefie dla dzieci albo przy barze plażowym. Menedżer potwierdza rezerwację telefonicznie, stolik jest twój najwyżej na trzy godziny, a po ponad godzinie spóźnienia przepada.",
-            "Według gościa z października 2025 roku w pobliżu jest parking. Jeśli zimą przyjeżdżasz ze względu na plac zabaw, najpierw sprawdź, czy jest otwarty."
+            "Według gościa z października 2025 roku w pobliżu jest parking. Jeśli zimą przyjeżdżasz ze względu na plac zabaw, najpierw sprawdź, czy jest otwarty. 22 grudnia 2026 roku restauracja zapowiedziała na 29 grudnia wieczór pożegnalny przed „nowym rozdziałem”. Nie podała, co będzie dalej, więc w 2027 roku zadzwoń przed wizytą."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Szeroki makaron z plasterkami trufli.",
+        "DhDAuJoRaO4": "Rolki sushi z krewetką, podnoszone pałeczkami."
+      },
+      "photosText": "Grudniowe rolki restauracji pokazują makaron i sushi.",
       "faq": [
         {
           "q": "Co obejmuje pakiet z leżakami w Petite Plage?",
@@ -329,8 +371,8 @@
       "desc": "Petite Plage in Agios Tychonas, Limassol: Liegenpakete mit Handtüchern und Wasser, ein Peter-Pan-Spielplatz, Sushi und DJs am Wochenende direkt am Meer.",
       "lead": "Petite Plage ist ein Strandrestaurant in Agios Tychonas mit 112 eigenen Liegen und einem Peter-Pan-Spielplatz neben den Tischen. Ein Strandpaket umfasst Liege, Sonnenschirm, Handtuch und Wasser. Tagsüber ist es eine ruhige Wahl für Familien, am Wochenende legen zum Sonnenuntergang DJs auf.",
       "kind": "Strandrestaurant mit Liegenpaketen, Spielplatz und DJs am Wochenende",
-      "season": "Das Restaurant nahm im Dezember 2026 Buchungen an; der Strand ist für die warmen Monate",
-      "hours": "Täglich 08:00–00:00 Uhr laut Karteneintrag; Online-Buchungen 11:00–23:30 Uhr (Dezember 2026)",
+      "season": "Abschiedsabend für den 29. Dezember 2026 angekündigt; 2027 vor dem Besuch anrufen (eigenes Instagram)",
+      "hours": "Mo und Mi–Fr 08:00–19:00 Uhr, Sa–So 08:00–22:00 Uhr, dienstags geschlossen (eigenes Instagram, November 2026)",
       "sunbeds": "Pakete für eine oder zwei Personen mit Sonnenschirm, Handtüchern und Wasser; der Preis ist nicht veröffentlicht",
       "body": [
         {
@@ -351,12 +393,15 @@
           "h": "Buchung und Praktisches",
           "p": [
             "Die Website beschreibt die Pakete, aber nicht die Preise, also beim Anruf danach fragen. Online kann man einen Tisch drinnen, draußen, in der Kinderzone oder im Bereich der Strandbar buchen. Der Manager bestätigt telefonisch, der Tisch gilt für bis zu drei Stunden und wird bei mehr als einer Stunde Verspätung weitergegeben.",
-            "In der Nähe gibt es Parkplätze, laut einem Gast im Oktober 2025. Wer im Winter wegen des Spielplatzes kommt, fragt am besten vorher, ob er geöffnet ist."
+            "In der Nähe gibt es Parkplätze, laut einem Gast im Oktober 2025. Wer im Winter wegen des Spielplatzes kommt, fragt am besten vorher, ob er geöffnet ist. Am 22. Dezember 2026 kündigte das Restaurant für den 29. Dezember einen Abschiedsabend vor einem „neuen Kapitel“ an. Was danach kommt, sagte es nicht, also 2027 vor dem Besuch anrufen."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Bandnudeln mit Trüffelscheiben.",
+        "DhDAuJoRaO4": "Sushi-Rollen mit Garnele, mit Stäbchen gegriffen."
+      },
+      "photosText": "Die Dezember-Reels des Restaurants zeigen Pasta und Sushi.",
       "faq": [
         {
           "q": "Was ist im Liegenpaket von Petite Plage enthalten?",
@@ -379,8 +424,8 @@
       "desc": "Petite Plage i Agios Tychonas, Limassol: solstolspaket med handdukar och vatten, en Peter Pan-lekplats, sushi och dj:ar på helgerna vid havet.",
       "lead": "Petite Plage är en strandrestaurang i Agios Tychonas med 112 egna solstolar och en Peter Pan-lekplats intill borden. Ett strandpaket omfattar solstol, parasoll, handduk och vatten. Det är ett lugnt val för barnfamiljer på dagen, med dj:ar vid solnedgången på helgerna.",
       "kind": "Strandrestaurang med solstolspaket, lekplats och dj:ar på helgerna",
-      "season": "Restaurangen tog emot bokningar i december 2026; stranden hör till de varma månaderna",
-      "hours": "08.00–00.00 dagligen i kartans uppgifter; onlinebokning 11.00–23.30 (december 2026)",
+      "season": "Avskedskväll utlyst till den 29 december 2026; ring innan du åker dit 2027 (egen Instagram)",
+      "hours": "Mån och ons–fre 08.00–19.00, lör–sön 08.00–22.00, stängt på tisdagar (egen Instagram, november 2026)",
       "sunbeds": "Paket för en eller två personer med parasoll, handdukar och vatten; priset är inte publicerat",
       "body": [
         {
@@ -401,12 +446,15 @@
           "h": "Bokning och praktiska detaljer",
           "p": [
             "Webbplatsen beskriver paketen men inte priserna, så fråga när du ringer. Online kan du boka bord inne, ute, i barnzonen eller i strandbarens område. Restaurangchefen bekräftar per telefon, bordet är ditt i upp till tre timmar, och det ges bort om du är mer än en timme sen.",
-            "Det finns parkering i närheten, enligt en gäst i oktober 2025. Kommer du på vintern för lekplatsens skull, hör först efter att den är öppen."
+            "Det finns parkering i närheten, enligt en gäst i oktober 2025. Kommer du på vintern för lekplatsens skull, hör först efter att den är öppen. Den 22 december 2026 utlyste restaurangen en avskedskväll den 29 december inför ett ”nytt kapitel”. Vad som händer sedan sades inte, så ring innan du åker dit 2027."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Bred pasta med tryffelskivor.",
+        "DhDAuJoRaO4": "Sushirullar med räka, lyfta med pinnar."
+      },
+      "photosText": "Restaurangens reels från december visar pasta och sushi.",
       "faq": [
         {
           "q": "Vad ingår i ett solstolspaket på Petite Plage?",
@@ -429,8 +477,8 @@
       "desc": "Petite Plage din Agios Tychonas, Limassol: pachete de șezlonguri cu prosoape și apă, un loc de joacă Peter Pan, sushi și DJ-i în weekend, lângă mare.",
       "lead": "Petite Plage este un restaurant pe malul mării în Agios Tychonas, cu 112 șezlonguri proprii și un loc de joacă Peter Pan lângă mese. Pachetul de plajă acoperă șezlongul, umbrela, prosopul și apa. Ziua e o alegere liniștită pentru familii, iar în weekend, la apus, mixează DJ-i.",
       "kind": "Restaurant de plajă cu pachete de șezlonguri, loc de joacă și DJ-i în weekend",
-      "season": "Restaurantul primea rezervări în decembrie 2026; plaja e pentru lunile calde",
-      "hours": "Zilnic 08:00–00:00 în fișa de pe hartă; rezervări online 11:00–23:30 (decembrie 2026)",
+      "season": "Seară de rămas-bun anunțată pentru 29 decembrie 2026; în 2027 sună înainte să mergi (Instagramul restaurantului)",
+      "hours": "Lun. și mie.–vin. 08:00–19:00, sâm.–dum. 08:00–22:00, marți închis (Instagramul restaurantului, noiembrie 2026)",
       "sunbeds": "Pachete pentru una sau două persoane, cu umbrelă, prosoape și apă; prețul nu e publicat",
       "body": [
         {
@@ -451,12 +499,15 @@
           "h": "Rezervare și detalii practice",
           "p": [
             "Site-ul descrie pachetele, dar nu și prețurile, așa că întreabă când suni. Online poți rezerva o masă în interior, afară, în zona pentru copii sau în zona barului de plajă. Managerul confirmă la telefon, masa e a ta cel mult trei ore și e dată altcuiva dacă întârzii mai mult de o oră.",
-            "În apropiere se poate parca, potrivit unui client din octombrie 2025. Dacă vii iarna pentru locul de joacă, verifică întâi dacă e deschis."
+            "În apropiere se poate parca, potrivit unui client din octombrie 2025. Dacă vii iarna pentru locul de joacă, verifică întâi dacă e deschis. Pe 22 decembrie 2026, restaurantul a anunțat pentru 29 decembrie o seară de rămas-bun, înaintea unui „nou capitol”. Nu a spus ce urmează, așa că în 2027 sună înainte să mergi."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Paste late cu felii de trufe.",
+        "DhDAuJoRaO4": "Rulouri de sushi cu crevete, luate cu bețișoarele."
+      },
+      "photosText": "Reelurile restaurantului din decembrie arată pastele și sushiul.",
       "faq": [
         {
           "q": "Ce include un pachet de șezlonguri la Petite Plage?",
@@ -479,8 +530,8 @@
       "desc": "Petite Plage à Agios Tychonas, Limassol : formules transats avec serviettes et eau, aire de jeux Peter Pan, sushis et DJ le week-end face à la mer.",
       "lead": "Petite Plage est un restaurant de plage à Agios Tychonas, avec 112 transats à lui et une aire de jeux Peter Pan à côté des tables. Une formule plage comprend le transat, le parasol, la serviette et l'eau. En journée, c'est un choix calme pour les familles, avec des DJ au coucher du soleil le week-end.",
       "kind": "Restaurant de plage avec formules transats, aire de jeux et DJ le week-end",
-      "season": "Le restaurant prenait des réservations en décembre 2026 ; la plage est pour les mois chauds",
-      "hours": "Tous les jours 8 h–minuit sur sa fiche cartographique ; réservations en ligne 11 h–23 h 30 (décembre 2026)",
+      "season": "Soirée d'adieu annoncée pour le 29 décembre 2026 ; en 2027, appelez avant de venir (Instagram du restaurant)",
+      "hours": "Lundi et mercredi–vendredi 8 h–19 h, samedi–dimanche 8 h–22 h, fermé le mardi (Instagram du restaurant, novembre 2026)",
       "sunbeds": "Formules pour une ou deux personnes avec parasol, serviettes et eau ; le prix n'est pas publié",
       "body": [
         {
@@ -501,12 +552,15 @@
           "h": "Réservation et détails pratiques",
           "p": [
             "Le site décrit les formules mais pas les prix : demandez-les en appelant. En ligne, on peut réserver une table à l'intérieur, à l'extérieur, dans l'espace enfants ou dans la partie bar de plage. Le responsable confirme par téléphone, la table est à vous pour trois heures au maximum, et elle est attribuée à d'autres si vous avez plus d'une heure de retard.",
-            "Il y a un parking à proximité, selon un client en octobre 2025. Si vous venez en hiver pour l'aire de jeux, vérifiez d'abord qu'elle est ouverte."
+            "Il y a un parking à proximité, selon un client en octobre 2025. Si vous venez en hiver pour l'aire de jeux, vérifiez d'abord qu'elle est ouverte. Le 22 décembre 2026, le restaurant a annoncé pour le 29 décembre une soirée d'adieu avant un « nouveau chapitre ». Il n'a pas dit ce qui suivra : en 2027, appelez avant de venir."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Des pâtes larges garnies de lamelles de truffe.",
+        "DhDAuJoRaO4": "Des rouleaux de sushi à la crevette, saisis avec des baguettes."
+      },
+      "photosText": "Les reels de décembre du restaurant montrent ses pâtes et ses sushis.",
       "faq": [
         {
           "q": "Que comprend une formule transats au Petite Plage ?",
@@ -529,8 +583,8 @@
       "desc": "Petite Plage, Agios Tychonas, Limassol: napozóágycsomagok törölközővel és vízzel, Pán Péter-játszótér, sushi és hétvégi DJ-k a tenger mellett.",
       "lead": "A Petite Plage tengerparti étterem Agios Tychonas községben, 112 saját napozóággyal, az asztalok mellett Pán Péter-játszótérrel. A strandcsomag az ágyat, a napernyőt, a törölközőt és a vizet tartalmazza. Napközben nyugodt választás családoknak, hétvégén naplementekor DJ-kkel.",
       "kind": "Strandétterem napozóágycsomagokkal, játszótérrel és hétvégi DJ-kkel",
-      "season": "Az étterem 2026 decemberében is fogadott foglalást; a strand a meleg hónapokra szól",
-      "hours": "A térképes adatlap szerint naponta 08:00–00:00; online foglalás 11:00–23:30 (2026. december)",
+      "season": "2026. december 29-re búcsúestet hirdettek; 2027-ben indulás előtt telefonáljon (az étterem Instagramja)",
+      "hours": "Hétfő és szerda–péntek 08:00–19:00, szombat–vasárnap 08:00–22:00, kedden zárva (az étterem Instagramja, 2026. november)",
       "sunbeds": "Egy- vagy kétfős csomagok napernyővel, törölközőkkel és vízzel; az árat nem teszik közzé",
       "body": [
         {
@@ -551,12 +605,15 @@
           "h": "Foglalás és gyakorlati tudnivalók",
           "p": [
             "A weboldal leírja a csomagokat, de az árakat nem, ezért telefonáláskor kérdezze meg. Online asztalt lehet foglalni bent, kint, a gyerekzónában vagy a strandbár részén. A menedzser telefonon visszaigazolja, az asztal legfeljebb három órára az Öné, és ha több mint egy órát késik, másnak adják.",
-            "Egy vendég 2025 októberében azt írta, hogy a közelben van parkoló. Ha télen a játszótér miatt jönne, előbb kérdezze meg, nyitva van-e."
+            "Egy vendég 2025 októberében azt írta, hogy a közelben van parkoló. Ha télen a játszótér miatt jönne, előbb kérdezze meg, nyitva van-e. 2026. december 22-én az étterem búcsúestet hirdetett december 29-re, egy „új fejezet” előtt. Azt nem közölte, mi következik, ezért 2027-ben indulás előtt telefonáljon."
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhK8V_eRwCP": "Széles tészta szarvasgombaszeletekkel.",
+        "DhDAuJoRaO4": "Garnélás sushitekercsek evőpálcikával."
+      },
+      "photosText": "Az étterem decemberi reeljei a tésztát és a sushit mutatják.",
       "faq": [
         {
           "q": "Mit tartalmaz egy napozóágycsomag a Petite Plage étteremnél?",
