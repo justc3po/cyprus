@@ -11,9 +11,11 @@ import { HK, HIKES_PUB, hikesIn, hikeRegionNear, urlHikes } from "./hikes";
 import { SP, SPA_PAGES, SPAS, STOWNS, stt, inSTown, urlSpa, urlSTown } from "./spa";
 import { BE, BEACH_PAGES, BEACHES, BAREAS, bat, inBArea, urlBeaches, urlBArea } from "./beaches";
 import { WI, WINERY_PAGES, WINERIES, WAREAS, wat, inWArea, urlWineries, urlWArea } from "./wineries";
+import { BC, CLUB_PAGES, CLUBS, CAREAS, cat, inCArea, urlClubs, urlCArea } from "./beachclubs";
+import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "beaches" | "hikes" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa";
+export type Section = "weather" | "places" | "beaches" | "clubs" | "parks" | "hikes" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -72,6 +74,17 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
       ? { section: "beaches", href: urlBArea(lang, a.slug), title: bat(a, lang).h1, desc: BE[lang].index.count(F2(inBArea(a.slug).length)), local: true }
       : { section: "beaches", href: urlBeaches(lang), title: BE[lang].index.h1, desc: BE[lang].portal.d(F2(BEACHES.length)), local: false });
   }
+
+  // Beach clubs (the area page when its town is near the place)
+  if (BC[lang] && CLUB_PAGES.length) {
+    const a = p ? nearest(p, CAREAS, (x) => x.weather) : undefined;
+    push(a
+      ? { section: "clubs", href: urlCArea(lang, a.slug), title: cat(a, lang).h1, desc: BC[lang].index.count(F2(inCArea(a.slug).length)), local: true }
+      : { section: "clubs", href: urlClubs(lang), title: BC[lang].index.h1, desc: BC[lang].portal.d(F2(CLUBS.length)), local: false });
+  }
+
+  // Water parks (one page for the island)
+  if (WP[lang] && PARK_PAGES.length) push({ section: "parks", href: urlParks(lang), title: WP[lang].index.h1, desc: WP[lang].portal.d(F2(PARKS.length + LINKED.length)), local: false });
 
   // Hikes (an area of the page when a trail starts near the place)
   if (HK[lang] && HIKES_PUB.length) {

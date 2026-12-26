@@ -16,6 +16,7 @@ import { BE, BEACH_LANGS, BAREAS, BEACHES, BAREA, inBArea, bet, bat, bPlace, bar
 import type { Beach } from "../data/beaches";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, tt as foodTt, urlTown as urlFoodTown } from "../lib/food";
+import { BC, clt, clubsOnBeach, urlClub } from "../lib/beachclubs";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: BeachPage }
@@ -182,6 +183,7 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
   {area && tx && <nav class="card pad more" aria-labelledby="more-h">
     <h2 id="more-h">{c ? tx.more : tx.near}</h2>
     <ul>
+      {c && BC[lang] && clubsOnBeach(c.slug).map((q) => <li><a href={urlClub(lang, q)}>{q.name}</a> <span class="meta">{clt(q, lang).kicker}</span></li>)}
       {others.map((q) => <li><a href={urlBeach(lang, q)}>{q.name}</a> <span class="meta">{bet(q, lang).kicker}</span></li>)}
       {c && <li><a href={urlBArea(lang, area.slug)}>{tx.h1}</a></li>}
       {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}

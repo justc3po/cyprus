@@ -1,0 +1,259 @@
+---
+// Beach clubs: the section's front page (every club as a card, grouped by area and filtered by the area buttons, then one
+// table, how the pages are made, general questions), an area page (its clubs) and one page per club. Same layout and
+// rules as the wineries pages (WineriesView): our own text from the facts in src/data/beachclubs/ and their sources,
+// photos on Instagram only after a click, no ratings. Schema: BarOrPub at a beach (address, coordinates and phone where
+// known; no ratings or reviews), ItemList on the front and area pages, FAQ = visible text.
+import Explore from "../components/Explore.astro";
+import Base from "../layouts/Base.astro";
+import AreaNav from "../components/AreaNav.astro";
+import CardActs from "../components/CardActs.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { BC, CLUB_LANGS, CAREAS, CLUBS, inCArea, clt, cat, cPlace, cBeach, careaName, bedPrice, urlClubs, urlCArea, urlClub, clubOg, clubMaps, type ClubPage } from "../lib/beachclubs";
+import type { Club } from "../data/beachclubs";
+import { BE, BEACHES, urlBeach } from "../lib/beaches";
+import { R as RENT, urlRent } from "../lib/rental";
+import { F as FOOD, RESTAURANTS, TOWN as FOOD_TOWN, tt as foodTt, urlR, urlTown as urlFoodTown } from "../lib/food";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: ClubPage }
+const { lang, page } = Astro.props;
+const t = T[lang], d = BC[lang], u = d.ui, ix = d.index;
+const area = page.kind === "area" || page.kind === "c" ? page.area : null;
+const c = page.kind === "c" ? page.c : null;
+const x = c ? clt(c, lang) : null;
+const tx = area ? cat(area, lang) : null;
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+/** "2026-12-25" → a full date, "2026-05" → month and year, "2007" → the year: no more precision than the source gives. */
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const place = area?.weather ? BY_SLUG.get(area.weather) : undefined;
+const list = area ? inCArea(area.slug) : [];
+const F = (v: number) => fmt(v, lang);
+
+const h1 = c ? c.name : tx ? tx.h1 : ix.h1;
+const title = x ? x.seoTitle : tx ? tx.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : tx ? tx.desc : ix.desc;
+const lead = x ? x.lead : tx ? tx.lead : ix.lead;
+const clean = (q: { q: string; a: string }) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() });
+const faq = (x ? x.faq : page.kind === "index" ? ix.faq : []).map(clean);
+
+const alt = Object.fromEntries(CLUB_LANGS.map((l) => [l, urlClubs(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlClubs(lang) },
+  ...(area && tx && !c ? [{ name: tx.crumb, path: urlCArea(lang, area.slug) }] : []),
+  ...(c ? [{ name: h1, path: urlClub(lang, c) }] : []),
+];
+const clubLd = c && x && {
+  "@context": "https://schema.org", "@type": "BarOrPub", name: c.name, description: x.desc,
+  address: { "@type": "PostalAddress", ...(c.street ? { streetAddress: c.street } : {}), addressLocality: c.town, ...(c.postcode ? { postalCode: c.postcode } : {}), addressCountry: "CY" },
+  ...(c.lat != null && c.lng != null ? { geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng } } : {}),
+  ...(c.since ? { foundingDate: String(c.since) } : {}),
+  ...(c.site ? { url: c.site } : {}),
+  ...(c.phone ? { telephone: c.phone } : {}),
+  ...(c.ig ? { sameAs: [`https://www.instagram.com/${c.ig}/`] } : {}),
+  hasMap: clubMaps(c),
+};
+const listLd = (page.kind === "index" || page.kind === "area") && {
+  "@context": "https://schema.org", "@type": "ItemList", name: h1,
+  itemListElement: (area ? list : CLUBS).map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlClub(lang, q)) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(clubLd ? [clubLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const og = `${BASE}/og/${lang}/${clubOg(page)}.png`;
+const others = c ? list.filter((q) => q.slug !== c.slug) : [];
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const foodTown = area && FOOD[lang] ? FOOD_TOWN.get(area.slug) : undefined;
+const rentPlace = area?.rent ? BY_SLUG.get(area.rent) ?? place : undefined;
+const beach = c?.beach && BE[lang] ? BEACHES.find((b) => b.slug === c.beach) : undefined;
+const alsoFood = c && FOOD[lang] ? RESTAURANTS.find((r) => r.town === c.area && r.slug === c.slug) : undefined;
+const extras = (q: Club) => q.features.map((v) => u.feature[v]).filter(Boolean);
+const seasonOf = (q: Club) => (q.season === "all-year" ? u.allYear : q.season === "seasonal" ? u.seasonal : "");
+const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.free ? bedPrice(q, lang) : u.bedChip(bedPrice(q, lang))] : []), ...q.features.filter((v) => v === "pool" || v === "dj" || v === "kids").map((v) => u.feature[v]), ...(q.season === "all-year" ? [u.allYear] : [])];
+---
+<Base lang={lang} title={title} description={desc} path={urlClubs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  <header class="top">
+    <div>
+      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+        <ol>
+          {crumbs.map((q, i) => <li><a href={q.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{q.name}</a></li>)}
+        </ol>
+      </nav>
+      {x && <div class="eyebrow">{x.kicker}</div>}
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+      {c && <div class="topacts"><a class="mapbtn" href={clubMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
+    </div>
+  </header>
+
+  {c && x && area ? <>
+    <div class="grid2 bk">
+      <article class="card pad prose">
+        {x.body.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+      </article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <dl>
+          <dt>{u.kind}</dt><dd>{x.kind || u.kinds[c.kind]}</dd>
+          <dt>{u.beds}</dt><dd>{x.sunbeds || bedPrice(c, lang) || "—"}</dd>
+          <dt>{u.booking}</dt><dd>{u.bookings[c.booking]}</dd>
+          {x.hours && <><dt>{u.hours}</dt><dd>{x.hours}</dd></>}
+          {(x.season || seasonOf(c)) && <><dt>{u.season}</dt><dd>{x.season || seasonOf(c)}</dd></>}
+          {c.minAge && <><dt>{u.minAge}</dt><dd>{u.minAgeV(F(c.minAge))}</dd></>}
+          <dt>{u.place}</dt><dd>{cPlace(c, lang)}{!c.street && <><br /><a href={clubMaps(c)} target="_blank" rel="noopener">{u.map}</a></>}</dd>
+          {c.street && <><dt>{u.address}</dt><dd>{c.street}{c.postcode ? `, ${c.postcode}` : ""}<br /><a href={clubMaps(c)} target="_blank" rel="noopener">{u.map}</a></dd></>}
+          {c.hotel && <><dt>{u.hotel}</dt><dd>{c.hotel}</dd></>}
+          {c.since && <><dt>{u.since}</dt><dd>{c.since}</dd></>}
+          {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}>{c.phone}</a></dd></>}
+          {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
+        </dl>
+        <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
+      </aside>
+    </div>
+
+    {c.posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(c.name)}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      <ul class="iggrid" hidden>
+        {c.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id] ?? ""} words={igWords} />)}
+      </ul>
+    </section>}
+
+    {faq.length > 0 && <Faq title={u.faqH(c.name)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+    </section>
+  </> : <>
+    <AreaNav lang={lang} label={ix.areasH} all={urlClubs(lang)} total={CLUBS.length} current={area?.slug}
+      items={CAREAS.map((q) => ({ slug: q.slug, name: careaName(q, lang), href: urlCArea(lang, q.slug), n: inCArea(q.slug).length }))} allWord={{ el: "Όλα" }} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />
+    {(area ? [area] : CAREAS).map((g) => (
+      <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
+        <h2 id={`h-${g.slug}`} class={area ? "sr-only" : undefined}>{area ? ix.listH : cat(g, lang).h1}</h2>
+        <ul class="rlist">
+          {inCArea(g.slug).map((q) => (
+            <li class="card pad linkcard">
+              <div class="eyebrow">{clt(q, lang).kicker}</div>
+              <h3><a href={urlClub(lang, q)}>{q.name}</a></h3>
+              <p>{clt(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+              <CardActs mapHref={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {!area && <>
+    <section class="card tablecard" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote(F(CLUBS.length))}</p>
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr>
+            <th scope="col">{ix.cols.club}</th><th scope="col">{ix.cols.beds}</th><th scope="col">{ix.cols.place}</th><th scope="col">{ix.cols.kind}</th>
+            <th scope="col">{ix.cols.extras}</th><th scope="col">{ix.cols.booking}</th><th scope="col">{ix.cols.season}</th>
+          </tr></thead>
+          <tbody>
+            {CLUBS.map((q) => (
+              <tr>
+                <th scope="row"><a href={urlClub(lang, q)}>{q.name}</a></th>
+                <td class="mid">{bedPrice(q, lang) ? <>{q.bed!.free ? bedPrice(q, lang) : <b>{bedPrice(q, lang)}</b>}{q.bed!.year && <small>{q.bed!.year}</small>}</> : "—"}</td>
+                <td class="mid">{cBeach(q, lang)}<br /><a href={urlCArea(lang, q.area)}>{careaName(CAREAS.find((a) => a.slug === q.area)!, lang)}</a></td>
+                <td>{u.kinds[q.kind]}</td>
+                <td class="long">{extras(q).join(" · ") || "—"}</td>
+                <td>{q.booking === "unknown" ? "—" : u.bookings[q.booking]}</td>
+                <td>{seasonOf(q) || "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+
+    <Faq title={ix.faqH} items={faq} />
+    </>}
+  </>}
+
+  {area && tx && <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{c ? tx.more : tx.near}</h2>
+    <ul>
+      {others.map((q) => <li><a href={urlClub(lang, q)}>{q.name}</a> <span class="meta">{clt(q, lang).kicker}</span></li>)}
+      {beach && <li><a href={urlBeach(lang, beach)}>{u.beachLink(beach.name)}</a></li>}
+      {alsoFood && <li><a href={urlR(lang, alsoFood)}>{u.foodPageLink(alsoFood.name)}</a></li>}
+      {c && <li><a href={urlCArea(lang, area.slug)}>{tx.h1}</a></li>}
+      {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}
+      {RENT[lang] && area.rent && <li><a href={urlRent(lang, area.rent)}>{u.rentLink(rentPlace ? nm(rentPlace, lang) : area.name)}</a></li>}
+      {foodTown && <li><a href={urlFoodTown(lang, foodTown.slug)}>{foodTt(foodTown, lang).h1}</a></li>}
+      <li><a href={urlClubs(lang)}>{ix.h1}</a></li>
+    </ul>
+  </nav>}
+  <Explore lang={lang} here="clubs" place={area?.weather} skip={area ? ["weather", ...(area.rent ? ["rent" as const] : []), ...(foodTown ? ["food" as const] : [])] : []} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
+  .mapbtn:hover { filter: brightness(1.08) }
+  .topacts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px }
+  .topacts .mapbtn { margin-top: 0 }
+  .igjump { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--ink); background: var(--sand); border-radius: 999px; padding: 12px 18px; text-decoration: none }
+  .igjump:hover { filter: brightness(1.04) }
+  .photos { scroll-margin-top: calc(var(--hdr) + 24px) }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
+  .facts dt { color: var(--muted); font-size: 13px }
+  .facts dd { margin: 0; overflow-wrap: anywhere }
+  .facts .meta { margin: 0 }
+  .photos { display: flex; flex-direction: column; gap: 12px }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
+  .sources { padding-inline-start: 20px }
+  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
+  .rlist li { display: flex; flex-direction: column; gap: 6px }
+  .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
+  .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
+  .rlist p { margin: 0; font-size: 14.5px }
+  /* Comparison table: text columns start-aligned; the name's link and arrow come from global.css. */
+  .cmp td { text-align: start }
+  .cmp tbody th, .cmp tbody td { vertical-align: baseline }
+  .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .cmp td.long { white-space: normal; min-width: 170px }
+  .cmp td.mid { white-space: normal; min-width: 130px }
+  .cmp td small { display: block; color: var(--muted); font-size: 12.5px }
+  .cmp td b { font-weight: 700 }
+  .cmp td a { color: var(--ink) }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static } }
+</style>
+<script>
+  // "Show photos" next to the map button: loads the Instagram posts of the photos block below (its own button does the
+  // loading, components/IgPost.astro) and scrolls there. Without JavaScript it is a plain link to the block.
+  document.querySelectorAll<HTMLAnchorElement>(".igjump").forEach((a) => a.addEventListener("click", (e) => {
+    const sec = document.getElementById("photos"), b = sec?.querySelector<HTMLButtonElement>(".ig-all");
+    if (!sec) return;
+    e.preventDefault();
+    if (b && !b.hidden && b.isConnected) b.click();
+    sec.scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
+</script>

@@ -1,0 +1,9 @@
+---
+import ClubsView from "../../views/ClubsView.astro";
+import { CLUB_PAGES, type ClubPage } from "../../lib/beachclubs";
+export function getStaticPaths() {
+  return CLUB_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: ClubPage };
+---
+<ClubsView lang="en" page={page} />

@@ -1,10 +1,12 @@
 // Site updates, newest first: what was added and when. The texts are in i18n/updates.ts (one per id and language);
 // `links` name the sections an update points to (see lib/updates.ts). Only real additions go here: new sections,
 // towns, data and languages, not fixes.
-export type UpdateLink = "weather" | "method" | "rent" | "food" | "bikes" | "rules" | "daypass" | "places" | "hikes" | "spa" | "beaches" | "wineries";
+export type UpdateLink = "weather" | "method" | "rent" | "food" | "bikes" | "rules" | "daypass" | "places" | "hikes" | "spa" | "beaches" | "wineries" | "clubs" | "parks";
 export interface Update { id: string; date: string; links: UpdateLink[] }
 
 export const UPDATES: Update[] = [
+  { id: "clubs", date: "2026-12-26", links: ["clubs"] },
+  { id: "parks", date: "2026-12-26", links: ["parks"] },
   { id: "beaches-photos", date: "2026-12-26", links: ["beaches", "wineries"] },
   { id: "beaches", date: "2026-12-26", links: ["beaches"] },
   { id: "wineries", date: "2026-12-26", links: ["wineries"] },

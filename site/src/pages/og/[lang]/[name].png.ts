@@ -2,7 +2,7 @@
 import type { APIRoute, GetStaticPaths } from "astro";
 import { PLACES, MONTH_SLUGS, type Lang, type Place } from "../../../lib/climate";
 import { LANGS } from "../../../i18n";
-import { portalCard, homeCard, monthCard, placeCard, guideCard, rentCard, foodCard, bikesCard, spaCard, beachesCard, wineriesCard, daypassCard, placesCard, hikesCard } from "../../../lib/og";
+import { portalCard, homeCard, monthCard, placeCard, guideCard, rentCard, foodCard, bikesCard, spaCard, beachesCard, wineriesCard, clubsCard, parksCard, daypassCard, placesCard, hikesCard } from "../../../lib/og";
 import { HK_LANGS, HIKES_PUB } from "../../../lib/hikes";
 import { PL_LANGS, SPOTS_PUB } from "../../../lib/places";
 import { DP_PAGES, DP_LANGS, dpOg, type DaypassPage } from "../../../lib/daypass";
@@ -10,10 +10,12 @@ import { BIKE_PAGES, BIKE_LANGS, bikeOg, type BikePage } from "../../../lib/bike
 import { SPA_PAGES, SPA_LANGS, spaOg, type SpaPage } from "../../../lib/spa";
 import { BEACH_PAGES, BEACH_LANGS, beachOg, type BeachPage } from "../../../lib/beaches";
 import { WINERY_PAGES, WINERY_LANGS, wineryOg, type WineryPage } from "../../../lib/wineries";
+import { CLUB_PAGES, CLUB_LANGS, clubOg, type ClubPage } from "../../../lib/beachclubs";
+import { PARK_PAGES, PARK_LANGS, parkOg, type ParkPage } from "../../../lib/waterparks";
 import { FOOD_PAGES, FOOD_LANGS, ogName, type FoodPage } from "../../../lib/food";
 import { RENT_PAGES, RENT_LANGS, type RentPage } from "../../../lib/rental";
 
-type Props = { kind: "portal" } | { kind: "places" } | { kind: "hikes" } | { kind: "dp"; p: DaypassPage } | { kind: "bikes"; p: BikePage } | { kind: "spa"; p: SpaPage } | { kind: "beaches"; p: BeachPage } | { kind: "wineries"; p: WineryPage } | { kind: "food"; p: FoodPage } | { kind: "rent"; p: RentPage } | { kind: "home" } | { kind: "guide"; key: "sea-temperature" | "best-time" } | { kind: "month"; m: number } | { kind: "place"; p: Place };
+type Props = { kind: "portal" } | { kind: "places" } | { kind: "hikes" } | { kind: "dp"; p: DaypassPage } | { kind: "bikes"; p: BikePage } | { kind: "spa"; p: SpaPage } | { kind: "beaches"; p: BeachPage } | { kind: "wineries"; p: WineryPage } | { kind: "clubs"; p: ClubPage } | { kind: "parks"; p: ParkPage } | { kind: "food"; p: FoodPage } | { kind: "rent"; p: RentPage } | { kind: "home" } | { kind: "guide"; key: "sea-temperature" | "best-time" } | { kind: "month"; m: number } | { kind: "place"; p: Place };
 export const getStaticPaths = (() =>
   LANGS.map((l) => l.code).flatMap((lang) => [
     { params: { lang, name: "portal" }, props: { kind: "portal" } },
@@ -27,6 +29,8 @@ export const getStaticPaths = (() =>
     ...(SPA_LANGS.includes(lang) ? SPA_PAGES.map((p) => ({ params: { lang, name: spaOg(p) }, props: { kind: "spa", p } })) : []),
     ...(BEACH_LANGS.includes(lang) ? BEACH_PAGES.map((p) => ({ params: { lang, name: beachOg(p) }, props: { kind: "beaches", p } })) : []),
     ...(WINERY_LANGS.includes(lang) ? WINERY_PAGES.map((p) => ({ params: { lang, name: wineryOg(p) }, props: { kind: "wineries", p } })) : []),
+    ...(CLUB_LANGS.includes(lang) ? CLUB_PAGES.map((p) => ({ params: { lang, name: clubOg(p) }, props: { kind: "clubs", p } })) : []),
+    ...(PARK_LANGS.includes(lang) ? PARK_PAGES.map((p) => ({ params: { lang, name: parkOg(p) }, props: { kind: "parks", p } })) : []),
     ...(PL_LANGS.includes(lang) && SPOTS_PUB.length ? [{ params: { lang, name: "places" }, props: { kind: "places" } }] : []),
     ...(HK_LANGS.includes(lang) && HIKES_PUB.length ? [{ params: { lang, name: "hikes" }, props: { kind: "hikes" } }] : []),
     ...(DP_LANGS.includes(lang) ? DP_PAGES.map((p) => ({ params: { lang, name: dpOg(p) }, props: { kind: "dp", p } })) : []),
@@ -35,6 +39,6 @@ export const getStaticPaths = (() =>
 
 export const GET: APIRoute = async ({ params, props }) => {
   const lang = params.lang as Lang, x = props as Props;
-  const png = x.kind === "portal" ? await portalCard(lang) : x.kind === "places" ? await placesCard(lang) : x.kind === "hikes" ? await hikesCard(lang) : x.kind === "food" ? await foodCard(x.p, lang) : x.kind === "bikes" ? await bikesCard(x.p, lang) : x.kind === "spa" ? await spaCard(x.p, lang) : x.kind === "beaches" ? await beachesCard(x.p, lang) : x.kind === "wineries" ? await wineriesCard(x.p, lang) : x.kind === "dp" ? await daypassCard(x.p, lang) : x.kind === "rent" ? await rentCard(x.p, lang) : x.kind === "home" ? await homeCard(lang) : x.kind === "guide" ? await guideCard(x.key, lang) : x.kind === "month" ? await monthCard(x.m, lang) : await placeCard(x.p, lang);
+  const png = x.kind === "portal" ? await portalCard(lang) : x.kind === "places" ? await placesCard(lang) : x.kind === "hikes" ? await hikesCard(lang) : x.kind === "food" ? await foodCard(x.p, lang) : x.kind === "bikes" ? await bikesCard(x.p, lang) : x.kind === "spa" ? await spaCard(x.p, lang) : x.kind === "beaches" ? await beachesCard(x.p, lang) : x.kind === "wineries" ? await wineriesCard(x.p, lang) : x.kind === "clubs" ? await clubsCard(x.p, lang) : x.kind === "parks" ? await parksCard(x.p, lang) : x.kind === "dp" ? await daypassCard(x.p, lang) : x.kind === "rent" ? await rentCard(x.p, lang) : x.kind === "home" ? await homeCard(lang) : x.kind === "guide" ? await guideCard(x.key, lang) : x.kind === "month" ? await monthCard(x.m, lang) : await placeCard(x.p, lang);
   return new Response(new Uint8Array(png), { headers: { "Content-Type": "image/png" } });
 };

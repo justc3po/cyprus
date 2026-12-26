@@ -14,6 +14,8 @@ import { PL, SPOTS_PUB, REGIONS, inRegion, st, urlPlaces, spotMaps, indexV } fro
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { SP, STOWNS, inSTown, st as spt, stt, urlSpa, urlSTown, urlS } from "../lib/spa";
 import { BE, BAREAS, inBArea, bet, bat, urlBeaches, urlBArea, urlBeach, beachMaps } from "../lib/beaches";
+import { BC, CAREAS, clt, cat, inCArea, bedPrice, urlClubs, urlCArea, urlClub } from "../lib/beachclubs";
+import { WP, PARKS, LINKED, pat, linkedLine, urlParks, urlPark } from "../lib/waterparks";
 import { WI, WAREAS, inWArea, wit, wat, urlWineries, urlWArea, urlWinery } from "../lib/wineries";
 import { pt } from "../lib/portal";
 import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
@@ -29,7 +31,7 @@ export const GET: APIRoute = ({ site }) => {
   const lines = [
     "# locals.cy: Cyprus guide",
     "",
-    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}${BAREAS.length ? "beaches, " : ""}${WAREAS.length ? "wineries, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}${BAREAS.length ? "beaches, " : ""}${CAREAS.length ? "beach clubs, " : ""}${PARKS.length ? "water parks, " : ""}${WAREAS.length ? "wineries, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
     `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day, typically (median) €${dIsl?.median} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
     "",
@@ -89,6 +91,22 @@ export const GET: APIRoute = ({ site }) => {
         `- [${bat(q, "en").h1}](${a(urlBArea("en", q.slug))}): ${bat(q, "en").desc}`,
         ...inBArea(q.slug).map((b) => `  - [${b.name}](${a(urlBeach("en", b))}): ${bet(b, "en").kicker}; ${BE.en.ui.surfaces[b.surface].toLowerCase()}${b.blueFlag ? `, Blue Flag ${b.blueFlag}` : ""} ([map](${beachMaps(b)}))`),
       ]),
+    ] : []),
+    ...(CAREAS.length ? [
+      "",
+      "## Beach clubs",
+      `- [${BC.en.index.h1}](${a(urlClubs("en"))}): ${BC.en.index.desc}`,
+      ...CAREAS.flatMap((q) => [
+        `- [${cat(q, "en").h1}](${a(urlCArea("en", q.slug))}): ${cat(q, "en").desc}`,
+        ...inCArea(q.slug).map((c) => `  - [${c.name}](${a(urlClub("en", c))}): ${clt(c, "en").kicker}${bedPrice(c, "en") ? `; sunbeds ${bedPrice(c, "en")}${c.bed?.year ? ` (${c.bed.year})` : ""}` : ""}`),
+      ]),
+    ] : []),
+    ...(PARKS.length ? [
+      "",
+      "## Water parks",
+      `- [${WP.en.index.h1}](${a(urlParks("en"))}): ${WP.en.index.desc}`,
+      ...PARKS.map((q) => `- [${q.name}](${a(urlPark("en", q))}): ${pat(q, "en").kicker}. ${pat(q, "en").tickets}`),
+      ...LINKED.map((q) => `- [${q.name}](${a(q.href("en"))}): ${linkedLine(q, "en")}`),
     ] : []),
     ...(WAREAS.length ? [
       "",

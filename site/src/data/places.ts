@@ -18,7 +18,7 @@ export interface Spot {
   posts: IgPost[];
   sources: Source[];
   /** the site's own page for the place: a restaurant ("<town>/<slug>") or a day-pass hotel ("<slug>") */
-  link?: { kind: "food" | "dp"; path: string };
+  link?: { kind: "food" | "dp" | "club" | "park"; path: string };
   /** taken from @uniquecyprus_, an account the site owner picked places from (round 2) */
   uc?: true;
 }
@@ -311,7 +311,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "paphos-aphrodite-waterpark", region: "paphos", types: ["activity"], lat: 34.74226, lng: 32.44137, fee: null,
+    id: "paphos-aphrodite-waterpark", region: "paphos", types: ["activity"], lat: 34.74226, lng: 32.44137, fee: null, link: { kind: "park", path: "paphos-aphrodite-waterpark" },
     posts: [ig("DbfLT7fKqsk", "chooseyourcyprus", "2026-07-31", true)],
     sources: [
       { name: "Paphos Aphrodite Waterpark — official site", url: "https://www.aphroditewaterpark.com/en" },
@@ -908,7 +908,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "waterworld-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98598, lng: 33.94303, fee: null,
+    id: "waterworld-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98598, lng: 33.94303, fee: null, link: { kind: "park", path: "waterworld-ayia-napa" },
     posts: [ig("C8yemDFtgFi", "chooseyourcyprus", "2024-06-28", true)],
     sources: [
       { name: "WaterWorld Waterpark — official site", url: "https://www.waterworldwaterpark.com/" },
@@ -950,7 +950,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "riva-beachouse", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.97831, lng: 33.94069, fee: null,
+    id: "riva-beachouse", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.97831, lng: 33.94069, fee: null, link: { kind: "club", path: "ayia-napa/riva-beachouse" },
     posts: [{ ...ig("Da4WBjzI3V5", "rivabeachouse", "", true), own: true }],
     sources: [
       { name: "Riva Beachouse — official site", url: "https://www.rivabeachouse.com/" },
@@ -959,7 +959,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "kavo-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.98459, lng: 34.01276, fee: null,
+    id: "kavo-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.98459, lng: 34.01276, fee: null, link: { kind: "club", path: "ayia-napa/kavo-ayia-napa" },
     posts: [{ ...ig("DfrsrckRcY9", "kavo.ayianapa", "", true), own: true }],
     sources: [
       { name: "Kavo Beach Bar — official site", url: "https://kavoayianapa.com/" },

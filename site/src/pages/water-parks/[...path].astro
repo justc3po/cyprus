@@ -1,0 +1,9 @@
+---
+import ParksView from "../../views/ParksView.astro";
+import { PARK_PAGES, type ParkPage } from "../../lib/waterparks";
+export function getStaticPaths() {
+  return PARK_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: ParkPage };
+---
+<ParksView lang="en" page={page} />

@@ -1,0 +1,10 @@
+---
+import ClubsView from "../../../views/ClubsView.astro";
+import { CLUB_PAGES, CLUB_LANGS, type ClubPage } from "../../../lib/beachclubs";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return CLUB_LANGS.filter((l) => l !== "en").flatMap((lang) => CLUB_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: ClubPage };
+---
+<ClubsView lang={Astro.params.lang as Lang} page={page} />

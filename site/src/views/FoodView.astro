@@ -19,6 +19,7 @@ import type { Restaurant, Town } from "../data/food";
 import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
 import { areaLabel } from "../lib/areas";
 import { R as RENT, urlRent } from "../lib/rental";
+import { BC, clubAt, urlClub } from "../lib/beachclubs";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: FoodPage }
@@ -73,6 +74,8 @@ const listLd = !r && !stats && {
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(datasetLd ? [datasetLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
 const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
 const others = r ? list.filter((q) => q.slug !== r.slug) : [];
+/** The beach club page of the same place (Nammos), when there is one. */
+const club = r && BC[lang] ? clubAt(r.town, r.slug) : undefined;
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 ---
@@ -167,6 +170,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
   {town && tx && <nav class="card pad more" aria-labelledby="more-h">
     <h2 id="more-h">{r ? tx.more : tx.near}</h2>
     <ul>
+      {club && <li><a href={urlClub(lang, club)}>{BC[lang].ui.clubPageLink(club.name)}</a></li>}
       {others.map((q) => <li><a href={urlR(lang, q)}>{q.name}</a> <span class="meta">{rt(q, lang).kicker}</span></li>)}
       {r && <li><a href={urlTown(lang, town.slug)}>{tx.h1}</a></li>}
       {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(nm(place, lang))}</a></li>}

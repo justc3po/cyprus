@@ -19,6 +19,8 @@ import { SP, SPA_PAGES, SPAS, STOWNS, inSTown, urlSpa, urlSTown } from "../lib/s
 import { areaLabel } from "../lib/areas";
 import { BE, BEACH_PAGES, BEACHES, BAREAS, bareaName, inBArea, urlBeaches, urlBArea } from "../lib/beaches";
 import { WI, WINERY_PAGES, WINERIES, WAREAS, wareaName, inWArea, urlWineries, urlWArea } from "../lib/wineries";
+import { BC, CLUB_PAGES, CLUBS, CAREAS, careaName, inCArea, urlClubs, urlCArea } from "../lib/beachclubs";
+import { WP, PARK_PAGES, PARKS, LINKED, urlParks, urlPark } from "../lib/waterparks";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -54,6 +56,8 @@ const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
   ...(BE[lang] && BEACH_PAGES.length && img("beaches-fig-tree-bay") ? [{ href: urlBeaches(lang), title: BE[lang].nav, desc: BE[lang].portal.d(F(BEACHES.length)), photo: { src: img("beaches-fig-tree-bay"), alt: BE[lang].portal.alt } }] : []),
+  ...(BC[lang] && CLUB_PAGES.length && img("clubs-beach") ? [{ href: urlClubs(lang), title: BC[lang].nav, desc: BC[lang].portal.d(F(CLUBS.length)), photo: { src: img("clubs-beach"), alt: BC[lang].portal.alt } }] : []),
+  ...(WP[lang] && PARK_PAGES.length && img("parks-slides") ? [{ href: urlParks(lang), title: WP[lang].nav, desc: WP[lang].portal.d(F(PARKS.length + LINKED.length)), photo: { src: img("parks-slides"), alt: WP[lang].portal.alt } }] : []),
   ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(WI[lang] && WINERY_PAGES.length && img("wineries-vineyard") ? [{ href: urlWineries(lang), title: WI[lang].nav, desc: WI[lang].portal.d(F(WINERIES.length)), photo: { src: img("wineries-vineyard"), alt: WI[lang].portal.alt } }] : []),
@@ -90,6 +94,20 @@ if (BE[lang] && BEACH_PAGES.length) {
   blocks.push({ id: "beaches", k: be.k, title: be.h, stat: F(BEACHES.length), statLabel: be.s(F(BEACHES.length)), href: urlBeaches(lang), cta: be.cta,
     text: be.p({ n: F(BEACHES.length), areas: F(BAREAS.length) }),
     groups: [{ h: dd.byArea, links: BAREAS.map((x) => ({ href: urlBArea(lang, x.slug), label: bareaName(x, lang), note: F(inBArea(x.slug).length) })) }] });
+}
+if (BC[lang] && CLUB_PAGES.length) {
+  const bc = BC[lang].portal;
+  blocks.push({ id: "clubs", k: bc.k, title: bc.h, stat: F(CLUBS.length), statLabel: bc.s(F(CLUBS.length)), href: urlClubs(lang), cta: bc.cta,
+    text: bc.p({ n: F(CLUBS.length), areas: F(CAREAS.length) }),
+    groups: [{ h: dd.byArea, links: CAREAS.map((x) => ({ href: urlCArea(lang, x.slug), label: careaName(x, lang), note: F(inCArea(x.slug).length) })) }] });
+}
+if (WP[lang] && PARK_PAGES.length) {
+  const wp = WP[lang].portal, n = PARKS.length + LINKED.length, hotels = LINKED.filter((x) => x.kind === "hotel").length;
+  blocks.push({ id: "parks", k: wp.k, title: wp.h, stat: F(n), statLabel: wp.s(F(n)), href: urlParks(lang), cta: wp.cta,
+    text: wp.p({ n: F(n), hotels: F(hotels) }),
+    groups: [{ h: WP[lang].index.groups.park, links: PARKS.filter((x) => x.kind === "park").map((x) => ({ href: urlPark(lang, x), label: x.name })) },
+      { h: WP[lang].index.groups.sea, links: PARKS.filter((x) => x.kind === "sea-park").map((x) => ({ href: urlPark(lang, x), label: x.name })) },
+      { h: WP[lang].index.groups.hotel, links: [{ href: `${urlParks(lang)}#hotels`, label: WP[lang].index.groups.hotel, note: F(hotels) }] }] });
 }
 if (HK[lang] && HIKES_PUB.length) {
   const areas = HREGIONS.filter((r) => hikesIn(r).length), open = HIKES_PUB.filter((x) => x.status.kind === "open").length;

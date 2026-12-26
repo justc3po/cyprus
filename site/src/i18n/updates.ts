@@ -25,6 +25,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "clubs": "Beach clubs: a new section with 35 beach clubs and beach bars that have their own sunbeds, from Ayia Napa and Protaras to Latchi, with the last sunbed prices we found and their year, pools, music, booking and season.",
+      "parks": "Water parks: a new section with the three big water parks, parks on the sea and nine hotels with slides that let day visitors in, compared by ticket price, height limits and season.",
       "beaches-photos": "Beaches: Instagram photos on 31 beach pages and photos on 26 winery pages, loaded only when you click.",
       "beaches": "Beaches: a new section with 45 beaches from Latchi and the Akamas to Ayia Napa and Protaras, with sand or pebbles, how quickly the water gets deep, the 2026 Blue Flag list, lifeguards, what is on the beach and how to get there.",
       "wineries": "Wineries: a new section with 29 wineries you can visit for a tasting, from the Commandaria villages and Omodos to Pitsilia and the Paphos hills, with booking, prices where the winery publishes them, and sources.",
@@ -60,6 +62,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "clubs": "Бич-клубы: новый раздел — 35 бич-клубов и пляжных баров со своими лежаками, от Айя-Напы и Протараса до Латчи, с последними ценами на лежаки, которые мы нашли, и их годом, бассейнами, музыкой, бронированием и сезоном.",
+      "parks": "Аквапарки: новый раздел — три больших аквапарка, парки на море и девять отелей с горками, куда пускают гостей на день, в сравнении по цене билета, ограничениям по росту и сезону.",
       "beaches-photos": "Пляжи: фото из Instagram на 31 странице пляжей и на 26 страницах виноделен; загружаются только по клику.",
       "beaches": "Пляжи: новый раздел — 45 пляжей от Лачи и Акамаса до Айя-Напы и Протараса: песок или галька, как быстро растёт глубина, «Голубой флаг» 2026 года, спасатели, что есть на пляже и как туда добраться.",
       "wineries": "Винодельни: новый раздел — 29 виноделен, куда можно приехать на дегустацию, от деревень коммандарии и Омодоса до Пицилии и холмов Пафоса, с бронированием, ценами, если винодельня их публикует, и источниками.",
@@ -95,6 +99,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "clubs": "Beach club: νέα ενότητα με 35 beach club και beach bar που έχουν δικές τους ξαπλώστρες, από την Αγία Νάπα και τον Πρωταρά ως το Λατσί, με τις τελευταίες τιμές που βρήκαμε για ξαπλώστρες και τη χρονιά τους, πισίνες, μουσική, κρατήσεις και σεζόν.",
+      "parks": "Υδάτινα πάρκα: νέα ενότητα με τα τρία μεγάλα υδάτινα πάρκα, πάρκα στη θάλασσα και εννέα ξενοδοχεία με τσουλήθρες που δέχονται επισκέπτες για μία μέρα, σε σύγκριση ως προς την τιμή του εισιτηρίου, τα όρια ύψους και τη σεζόν.",
       "beaches-photos": "Παραλίες: φωτογραφίες από το Instagram σε 31 σελίδες παραλιών και σε 26 σελίδες οινοποιείων· φορτώνουν μόνο όταν πατήσετε.",
       "beaches": "Παραλίες: νέα ενότητα με 45 παραλίες από το Λατσί και τον Ακάμα ως την Αγία Νάπα και τον Πρωταρά, με άμμο ή βότσαλο, πόσο γρήγορα βαθαίνει το νερό, τη λίστα Γαλάζιας Σημαίας 2026, ναυαγοσώστες, τι υπάρχει στην παραλία και πώς θα φτάσετε.",
       "wineries": "Οινοποιεία: νέα ενότητα με 29 οινοποιεία που δέχονται επισκέπτες για γευσιγνωσία, από τα χωριά της Κουμανδαρίας και το Όμοδος ως την Πιτσιλιά και τους λόφους της Πάφου, με κρατήσεις, τιμές όπου το οινοποιείο τις δημοσιεύει, και πηγές.",
@@ -130,6 +136,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "clubs": "מועדוני חוף: מדור חדש עם 35 מועדוני חוף וברי חוף שיש להם מיטות שיזוף משלהם, מאיה נאפה ופרוטרס ועד לאצ'י, עם מחירי המיטות האחרונים שמצאנו והשנה שלהם, בריכות, מוזיקה, הזמנה ועונה.",
+      "parks": "פארקי מים: מדור חדש עם שלושת פארקי המים הגדולים, פארקים בים ותשעה מלונות עם מגלשות שמקבלים מבקרי יום, בהשוואה לפי מחירי כרטיסים, מגבלות גובה ועונה.",
       "beaches-photos": "חופים: תמונות מאינסטגרם ב־31 דפי חופים וב־26 דפי יקבים; הן נטענות רק בלחיצה.",
       "beaches": "חופים: מדור חדש עם 45 חופים מלאצ'י ואקמאס ועד איה נאפה ופרוטרס, עם חול או חלוקים, כמה מהר המים מעמיקים, רשימת הדגל הכחול של 2026, מצילים, מה יש בחוף ואיך מגיעים.",
       "wineries": "יקבים: מדור חדש עם 29 יקבים שאפשר לבקר בהם לטעימות, מכפרי הקומנדריה ואומודוס ועד פיציליה וגבעות פאפוס, עם הזמנה, מחירים כשהיקב מפרסם אותם, ומקורות.",
@@ -165,6 +173,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "clubs": "Beach cluby: nowy dział z 35 beach clubami i barami plażowymi z własnymi leżakami, od Ayia Napy i Protaras po Latchi: ostatnie ceny leżaków, jakie znaleźliśmy, z rokiem, baseny, muzyka, rezerwacja i sezon.",
+      "parks": "Parki wodne: nowy dział z trzema dużymi parkami wodnymi, parkami na morzu i dziewięcioma hotelami ze zjeżdżalniami, które wpuszczają gości jednodniowych: porównanie cen biletów, limitów wzrostu i sezonu.",
       "beaches-photos": "Plaże: zdjęcia z Instagrama na 31 stronach plaż i 26 stronach winiarni; ładują się dopiero po kliknięciu.",
       "beaches": "Plaże: nowy dział z 45 plażami od Latchi i Akamasu po Ayia Napę i Protaras: piasek czy kamyki, jak szybko robi się głęboko, lista Błękitnej Flagi 2026, ratownicy, co jest na plaży i jak dojechać.",
       "wineries": "Winiarnie: nowy dział z 29 winiarniami, które przyjmują na degustacje, od wiosek Commandarii i Omodos po Pitsilię i wzgórza Pafos, z rezerwacją, cenami tam, gdzie winiarnia je podaje, i źródłami.",
@@ -200,6 +210,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "clubs": "Beachclubs: ein neuer Bereich mit 35 Beachclubs und Strandbars mit eigenen Liegen, von Ayia Napa und Protaras bis Latchi, mit den letzten Liegenpreisen, die wir gefunden haben, und ihrem Jahr, Pools, Musik, Buchung und Saison.",
+      "parks": "Wasserparks: ein neuer Bereich mit den drei großen Wasserparks, Parks auf dem Meer und neun Hotels mit Rutschen, die Tagesgäste aufnehmen, im Vergleich nach Ticketpreis, Mindestgröße und Saison.",
       "beaches-photos": "Strände: Instagram-Fotos auf 31 Strandseiten und 26 Weingutseiten; sie laden erst nach einem Klick.",
       "beaches": "Strände: ein neuer Bereich mit 45 Stränden von Latchi und der Akamas bis Ayia Napa und Protaras, mit Sand oder Kies, wie schnell das Wasser tief wird, der Liste der Blauen Flagge 2026, Rettungsschwimmern, Ausstattung und Anfahrt.",
       "wineries": "Weingüter: ein neuer Bereich mit 29 Weingütern, die Weinproben anbieten, von den Commandaria-Dörfern und Omodos bis Pitsilia und in die Hügel von Paphos, mit Buchung, Preisen, wo das Weingut sie veröffentlicht, und Quellen.",
@@ -235,6 +247,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "clubs": "Strandklubbar: en ny avdelning med 35 strandklubbar och strandbarer som har egna solstolar, från Ayia Napa och Protaras till Latchi, med de senaste solstolspriserna vi hittade och vilket år de gäller, pooler, musik, bokning och säsong.",
+      "parks": "Vattenparker: en ny avdelning med de tre stora vattenparkerna, parker på havet och nio hotell med rutschbanor som släpper in daggäster, jämförda efter biljettpris, längdgränser och säsong.",
       "beaches-photos": "Stränder: Instagrambilder på 31 strandsidor och 26 vinerisidor; de laddas först när du klickar.",
       "beaches": "Stränder: en ny avdelning med 45 stränder från Latchi och Akamas till Ayia Napa och Protaras, med sand eller småsten, hur snabbt det blir djupt, Blå flagg-listan 2026, livräddare, vad som finns på stranden och hur du tar dig dit.",
       "wineries": "Vinerier: en ny avdelning med 29 vinerier som tar emot besökare för provning, från Commandariabyarna och Omodos till Pitsilia och bergen kring Pafos, med bokning, priser där vineriet anger dem och källor.",
@@ -270,6 +284,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "clubs": "Beach cluburi: o secțiune nouă cu 35 de beach cluburi și baruri de plajă care au șezlonguri proprii, de la Ayia Napa și Protaras până la Latchi, cu ultimele prețuri găsite pentru șezlonguri și anul lor, piscine, muzică, rezervare și sezon.",
+      "parks": "Parcuri acvatice: o secțiune nouă cu cele trei parcuri acvatice mari, parcuri pe mare și nouă hoteluri cu tobogane care primesc vizitatori de o zi, comparate după prețul biletului, limitele de înălțime și sezon.",
       "beaches-photos": "Plaje: fotografii de pe Instagram pe 31 de pagini de plaje și pe 26 de pagini de crame; se încarcă doar când dai clic.",
       "beaches": "Plaje: o secțiune nouă cu 45 de plaje, de la Latchi și Akamas până la Ayia Napa și Protaras, cu nisip sau pietriș, cât de repede se adâncește apa, lista Steagul Albastru 2026, salvamari, ce găsești pe plajă și cum ajungi.",
       "wineries": "Crame: o secțiune nouă cu 29 de crame care primesc vizitatori la degustări, de la satele Commandariei și Omodos până în Pitsilia și dealurile din Paphos, cu rezervare, prețuri acolo unde crama le publică și surse.",
@@ -305,6 +321,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "clubs": "Beach clubs : une nouvelle rubrique avec 35 beach clubs et bars de plage qui ont leurs propres transats, d’Ayia Napa et Protaras à Latchi, avec les derniers prix de transats trouvés et leur année, les piscines, la musique, la réservation et la saison.",
+      "parks": "Parcs aquatiques : une nouvelle rubrique avec les trois grands parcs aquatiques, des parcs en mer et neuf hôtels à toboggans qui accueillent des visiteurs à la journée, comparés selon le prix des billets, la taille minimale et la saison.",
       "beaches-photos": "Plages : photos Instagram sur 31 pages de plages et 26 pages de domaines viticoles ; elles ne se chargent qu’après un clic.",
       "beaches": "Plages : une nouvelle rubrique avec 45 plages, de Latchi et l’Akamas à Ayia Napa et Protaras, avec sable ou galets, la vitesse à laquelle l’eau devient profonde, la liste Pavillon bleu 2026, les sauveteurs, ce qu’on trouve sur la plage et comment y aller.",
       "wineries": "Domaines viticoles : une nouvelle rubrique avec 29 domaines ouverts aux dégustations, des villages de la Commandaria et d’Omodos à Pitsilia et aux collines de Paphos, avec réservation, prix quand le domaine les publie, et sources.",
@@ -340,6 +358,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "clubs": "Strandklubok: új rovat 35 strandklubbal és strandbárral, amelyeknek saját napozóágyaik vannak, Ayia Napától és Protarastól Latchiig, a napozóágyak legutóbb talált árával és annak évével, medencékkel, zenével, foglalással és szezonnal.",
+      "parks": "Vízi parkok: új rovat a három nagy vízi parkkal, a tengeren úszó parkokkal és kilenc csúszdás szállodával, amely napi vendégeket is fogad, jegyár, magassághatárok és szezon szerint összehasonlítva.",
       "beaches-photos": "Strandok: Instagram-fotók 31 strandoldalon és 26 pincészetoldalon; csak kattintásra töltődnek be.",
       "beaches": "Strandok: új rovat 45 stranddal Latchitól és az Akamastól Ayia Napáig és Protarasig: homok vagy kavics, milyen gyorsan mélyül a víz, a 2026-os Kék Zászló lista, vízimentők, mi van a strandon és hogyan lehet odajutni.",
       "wineries": "Pincészetek: új rovat 29 pincészettel, ahol kóstolóra lehet menni, a Commandaria-falvaktól és Omodostól Pitsiliáig és a páfoszi dombokig, foglalással, árakkal, ahol a pincészet közzéteszi őket, és forrásokkal.",

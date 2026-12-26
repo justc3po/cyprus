@@ -219,6 +219,32 @@ export async function wineriesCard(p: import("./wineries").WineryPage, lang: Lan
   const sub = c ? wit(c, lang).kicker : b.portal.h;
   return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
 }
+/** Beach club pages: name (or the area / section title), what it is like, the last sunbed price and since when. */
+export async function clubsCard(p: import("./beachclubs").ClubPage, lang: Lang) {
+  const { BC, CLUBS, CAREAS, inCArea, clt, cat, careaName, euro } = await import("./beachclubs");
+  const { BY_SLUG } = await import("./climate");
+  const b = BC[lang], c = p.kind === "c" ? p.c : null, area = p.kind === "area" || p.kind === "c" ? p.area : null;
+  const dot = c && c.lat != null && c.lng != null ? placeNear(c.lat, c.lng) : area?.weather ? BY_SLUG.get(area.weather) : undefined;
+  const where = area ? careaName(area, lang) : T[lang].country;
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(c.bed?.eur != null ? [stat(euro(lang, c.bed.eur, c.bed.to), b.ui.beds, BAND)] : []), ...(c.since ? [stat(String(c.since), b.ui.since, SEA)] : []))
+    : h("div", { gap: 28 }, stat(String(area ? inCArea(area.slug).length : CLUBS.length), b.index.listH, BAND), ...(area ? [] : [stat(String(CAREAS.length), b.index.areasH, SEA)]));
+  const title = c ? c.name : area ? cat(area, lang).h1 : b.index.h1;
+  const sub = c ? clt(c, lang).kicker : b.portal.h;
+  return render(frame(lang, `${where} · ${b.nav}`, title, sub, bottom, dot));
+}
+/** Water park pages: name (or the section title), what it is like, the adult ticket and since when. */
+export async function parksCard(p: import("./waterparks").ParkPage, lang: Lang) {
+  const { WP, PARKS, LINKED, pat } = await import("./waterparks");
+  const { euro } = await import("./beachclubs");
+  const { BY_SLUG } = await import("./climate");
+  const b = WP[lang], c = p.kind === "p" ? p.p : null, area = c ? BY_SLUG.get(c.area) : undefined;
+  const dot = c && c.lat != null && c.lng != null ? placeNear(c.lat, c.lng) : undefined;
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(c.tickets && !c.tickets.halfHour ? [stat(euro(lang, c.tickets.adult), b.index.cols.adult, BAND)] : []), ...(c.since ? [stat(String(c.since), b.ui.since, SEA)] : []))
+    : h("div", { gap: 28 }, stat(String(PARKS.length + LINKED.length), b.nav, BAND));
+  return render(frame(lang, `${area ? nm(area, lang) : T[lang].country} · ${b.nav}`, c ? c.name : b.index.h1, c ? pat(c, lang).kicker : b.portal.h, bottom, dot));
+}
 export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
   const { B, COMPANIES, inBTown, ct, bt, rlt } = await import("./bikes");
   const { BY_SLUG } = await import("./climate");

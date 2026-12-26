@@ -11,6 +11,8 @@ import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { BE, BAREAS, bat, urlBeaches, urlBArea } from "../lib/beaches";
 import { WI, WAREAS, wat, urlWineries, urlWArea } from "../lib/wineries";
+import { BC, CAREAS, cat, urlClubs, urlCArea } from "../lib/beachclubs";
+import { WP, PARKS, urlParks, urlPark } from "../lib/waterparks";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
@@ -45,6 +47,14 @@ const t = T[lang];
         {BE[lang] && BAREAS.length > 0 && <div>
           <p class="fh"><a href={urlBeaches(lang)}>{BE[lang].nav}</a></p>
           <ul>{BAREAS.map((q) => <li><a href={urlBArea(lang, q.slug)}>{bat(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {BC[lang] && CAREAS.length > 0 && <div>
+          <p class="fh"><a href={urlClubs(lang)}>{BC[lang].nav}</a></p>
+          <ul>{CAREAS.map((q) => <li><a href={urlCArea(lang, q.slug)}>{cat(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {WP[lang] && PARKS.length > 0 && <div>
+          <p class="fh"><a href={urlParks(lang)}>{WP[lang].nav}</a></p>
+          <ul>{PARKS.map((q) => <li><a href={urlPark(lang, q)}>{q.name}</a></li>)}</ul>
         </div>}
         {HK[lang] && HIKES_PUB.length > 0 && <div>
           <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>

@@ -43,7 +43,7 @@ export default defineConfig({
       filter: (page) => {
         const path = new URL(page).pathname.slice(base.length);
         if (/\/404\/?$/.test(path) || /\/privacy\/$/.test(path)) return false;
-        return /^\/([a-z]{2}\/)?$/.test(path) || /\/(weather|car-rental|restaurants|bike-and-quad-rental|hotel-day-pass|places-to-visit|hiking-trails|spa|beaches|wineries)\//.test(path) || /^\/([a-z]{2}\/)?(updates|about)\/$/.test(path);
+        return /^\/([a-z]{2}\/)?$/.test(path) || /\/(weather|car-rental|restaurants|bike-and-quad-rental|hotel-day-pass|places-to-visit|hiking-trails|spa|beaches|wineries|beach-clubs|water-parks)\//.test(path) || /^\/([a-z]{2}\/)?(updates|about)\/$/.test(path);
       },
     }),
   ],

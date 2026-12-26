@@ -14,15 +14,17 @@ import { PL, SPOTS_PUB, urlPlaces } from "../lib/places";
 import { HK, HIKES_PUB, urlHikes } from "../lib/hikes";
 import { BE, BEACH_PAGES, urlBeaches } from "../lib/beaches";
 import { WI, WINERY_PAGES, urlWineries } from "../lib/wineries";
+import { BC, CLUB_PAGES, urlClubs } from "../lib/beachclubs";
+import { WP, PARK_PAGES, urlParks } from "../lib/waterparks";
 
 interface Props { lang: Lang; alt: Partial<Record<Lang, string>>; over?: boolean }
 const { lang, alt, over = false } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
-const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/");
+const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/");
 // With nine or more sections they get a row of their own under the logo and language menu, so none is cut off.
-const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, HK[lang] && HIKES_PUB.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
+const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
 ---
 <header class:list={["site", { over, many }]}>
   <div class="bar">
@@ -35,6 +37,8 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
       <a href={urlHome(lang)} aria-current={inWeather ? "true" : undefined}>{t.weather}</a>
       {PL[lang] && SPOTS_PUB.length > 0 && <a href={urlPlaces(lang)} aria-current={inPl ? "true" : undefined}>{PL[lang].nav}</a>}
       {BE[lang] && BEACH_PAGES.length > 0 && <a href={urlBeaches(lang)} aria-current={inBe ? "true" : undefined}>{BE[lang].nav}</a>}
+      {BC[lang] && CLUB_PAGES.length > 0 && <a href={urlClubs(lang)} aria-current={inBc ? "true" : undefined}>{BC[lang].nav}</a>}
+      {WP[lang] && PARK_PAGES.length > 0 && <a href={urlParks(lang)} aria-current={inWp ? "true" : undefined}>{WP[lang].nav}</a>}
       {HK[lang] && HIKES_PUB.length > 0 && <a href={urlHikes(lang)} aria-current={inHk ? "true" : undefined}>{HK[lang].nav}</a>}
       {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
       {WI[lang] && WINERY_PAGES.length > 0 && <a href={urlWineries(lang)} aria-current={inWi ? "true" : undefined}>{WI[lang].nav}</a>}
@@ -77,6 +81,12 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
   .many .bar { flex-wrap: wrap; row-gap: 0; padding-bottom: 6px }
   .many .sect { order: 3; flex: 1 0 100%; margin-inline-end: 0 }
   .many .langmenu { margin-inline-start: auto }
+  /* Twelve sections in one row: the small size on any desktop width, one step smaller where the words are longest. */
+  @media (min-width: 1000px) {
+    .many .sect a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em }
+    :global(:lang(el)) .many .sect, :global(:lang(fr)) .many .sect { gap: 0 }
+    :global(:lang(el)) .many .sect a, :global(:lang(fr)) .many .sect a { padding: 10px 5px; font-size: 13px; letter-spacing: 0 }
+  }
   .sect a[aria-current] { background: var(--green); color: var(--green-ink) }
   .over .sect a { color: #fff } .over .sect a:hover { background: rgba(255, 255, 255, .16) }
   .langmenu { position: relative }
@@ -94,6 +104,9 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
   [dir="rtl"] .sect a, [dir="rtl"] .brand, [dir="rtl"] .langmenu summary { letter-spacing: 0 }
 </style>
 <script>
+  // The section row scrolls sideways on phones and narrow windows: bring the current section into view.
+  const row = document.querySelector<HTMLElement>(".site .sect"), cur = row?.querySelector<HTMLElement>('a[aria-current="true"]');
+  if (row && cur && row.scrollWidth > row.clientWidth) row.scrollLeft += cur.getBoundingClientRect().left - row.getBoundingClientRect().left - (row.clientWidth - cur.offsetWidth) / 2;
   // Close the language menu on a click outside it or on Escape.
   const menu = document.querySelector<HTMLDetailsElement>(".langmenu");
   if (menu) {
