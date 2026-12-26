@@ -2,7 +2,7 @@
   "slug": "dafermou-winery",
   "name": "Ktima Dafermou",
   "area": "larnaca",
-  "place": "Above the Lefkara valley, Pano Lefkara, Larnaca district",
+  "place": "Pano Lefkara, above the Lefkara valley, Larnaca district",
   "since": 2007,
   "lat": 34.8550159,
   "lng": 33.3199676,
@@ -28,7 +28,29 @@
   "phone": "+357 97 810777",
   "price": "€",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DdOse1Lu8uh",
+      "by": "dafermouwinery",
+      "date": "2026-09-13",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "Dcd9_ufNmru",
+      "by": "dafermouwinery",
+      "date": "2026-08-25",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DTQNnvuDbXt",
+      "by": "dafermouwinery",
+      "date": "2026-01-08",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -76,7 +98,7 @@
   "checked": "2026-12-26",
   "text": {
     "en": {
-      "place": "Above the Lefkara valley, Pano Lefkara, Larnaca district",
+      "place": "Pano Lefkara, above the Lefkara valley, Larnaca district",
       "kicker": "A modern stone-and-glass winery on a hilltop above the Lefkara valley",
       "seoTitle": "Ktima Dafermou, Lefkara: wine tastings from €7",
       "desc": "Ktima Dafermou above the Lefkara valley: a winery since 2007 with tastings from €7, a Cypriot tasting with a platter, and vineyards up to 1,150 m.",
@@ -113,8 +135,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdOse1Lu8uh": "Harvest day, from the terraced hillside vineyard at dawn to crates of dark red grapes in the afternoon.",
+        "Dcd9_ufNmru": "Sealing bottles of the Selection Shiraz–Malbec by hand in the barrel hall, with barrels stacked against a stone wall.",
+        "DTQNnvuDbXt": "A drone view at dusk of the hilltop winery, its lit outdoor terrace and the hills around Lefkara."
+      },
+      "photosText": "The winery posts its harvest in the terraced vineyard, bottling in the barrel hall and a dusk drone view of the hilltop.",
       "faq": [
         {
           "q": "How much is a tasting at Ktima Dafermou?",
@@ -131,6 +157,573 @@
         {
           "q": "How do I get there?",
           "a": "Leave the Nicosia–Limassol motorway at Skarinou and drive about 7 km up towards Lefkara; it is about 25 minutes from Larnaca."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Пано-Лефкара, над долиной Лефкары, район Ларнаки",
+      "kicker": "Современная винодельня из камня и стекла на вершине холма над долиной Лефкары",
+      "seoTitle": "Ktima Dafermou, Лефкара: дегустации вина от 7 €",
+      "desc": "Ktima Dafermou над долиной Лефкары: винодельня с 2007 года, дегустации от 7 €, кипрская дегустация с тарелкой закусок и виноградники на высоте до 1150 м.",
+      "lead": "Винодельня на террасированной вершине холма над долиной Лефкары, примерно в 7 км вверх от съезда на Скарину с трассы Никосия – Лимасол. Основанная в 2007 году, она выпускает около 100 000 бутылок в год с виноградников на высоте от 800 до 1150 м вокруг Лефкары и Вавациньи. Дегустации по будням — от 7 €; бронировать рекомендуется, но можно прийти и без записи.",
+      "visits": "Дегустации и тарелки закусок по будням; бронируйте заранее, можно и без записи",
+      "hours": "Пн–пт 10:30–16:30 (сайт, декабрь 2026)",
+      "price": "Дегустация от 7 €; Cypriot Experience с тарелкой закусок от 20 € (сайт, декабрь 2026)",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Ktima Dafermou основали в 2007 году с тремя этикетками — белым, розовым и красным. Её здание 2009 года сочетает бетон, стекло и сталь с природным камнем и традиционными строительными приёмами Лефкары; оно стоит на террасированном склоне, а бочковый зал тянется вдоль каменной стены. В 2019 году появилась линейка Paparouna, и сейчас винодельня выпускает около 100 000 бутылок в год под семью этикетками.",
+            "В 2024 году Cyprus Mail называла владельцем, управляющим и энологом Савваса Факукакиса с Крита."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "Виноградники лежат вокруг Пано-Лефкары, Вавациньи и Агии Вавациниас на высоте примерно от 800 до 1150 м. Местные сорта — Xynisteri, Morokanella, Giannoudi и Maratheftiko, международные — Sauvignon Blanc, Assyrtiko, Shiraz и Malbec. В линейку Selection входят Assyrtiko с одного виноградника, Shiraz–Malbec и Giannoudi с одного виноградника.",
+            "В апреле 2024 года Cyprus Mail приводила цены вин Paparouna от 7,40 до 7,90 € и вин Selection от 15 до 19 € и писала, что виноградники обрабатывают по принципам устойчивого и органического земледелия."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Винодельня предлагает две дегустации (декабрь 2026). Wine Tasting, от 7 € с человека, — от трёх до восьми вин, от 20 до 90 минут, по желанию с сырной, смешанной или кипрской тарелкой. Cypriot Experience, от 20 € с человека, минимум на двоих, посвящена Xynisteri, Morokanella, Giannoudi и Maratheftiko и включает тарелку местных сыров и деликатесов.",
+            "Дегустации проходят с понедельника по пятницу, с 10:30 до 16:30. Бронируйте по телефону, в WhatsApp или по почте для групп от двух до 40 человек; можно прийти и без записи. Дегустацию и закуски выбирают на месте и оплачивают на винодельне. В зале и саду также проводят свадьбы и мероприятия — до 550 гостей под открытым небом."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Съезжайте с трассы Никосия – Лимасол на Скарину и поднимайтесь около 7 км в сторону Лефкары. По данным винодельни, от Ларнаки и Лимасола около 25 минут, от Никосии — 30 минут. Ktima Christoudia в Като-Дрисе — примерно в 3 км по прямой, а деревня Лефкара — прямо внизу. На обратную дорогу по трассе заранее договоритесь, кто будет за рулём и не будет пить."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "День сбора урожая: от террасного виноградника на склоне на рассвете до ящиков с тёмно-красным виноградом после полудня.",
+        "Dcd9_ufNmru": "В бочковом зале вручную запечатывают бутылки Shiraz–Malbec из линейки Selection, а у каменной стены сложены бочки.",
+        "DTQNnvuDbXt": "Вид с дрона в сумерках: винодельня на вершине холма, её освещённая открытая терраса и холмы вокруг Лефкары."
+      },
+      "photosText": "Винодельня выкладывает сбор урожая на террасном винограднике, розлив в бочковом зале и вид с дрона на вершину холма в сумерках.",
+      "faq": [
+        {
+          "q": "Сколько стоит дегустация в Ktima Dafermou?",
+          "a": "От 7 € с человека за Wine Tasting и от 20 € за Cypriot Experience с тарелкой закусок (декабрь 2026)."
+        },
+        {
+          "q": "Открыта ли Dafermou по выходным?",
+          "a": "На сайте винодельни указаны часы дегустаций с понедельника по пятницу, с 10:30 до 16:30, а о выходных ничего не сказано. Спросите по телефону или в WhatsApp."
+        },
+        {
+          "q": "Нужно ли записываться?",
+          "a": "Бронировать рекомендуется, но можно прийти и без записи. Записаться можно по телефону, в WhatsApp или по почте."
+        },
+        {
+          "q": "Как добраться?",
+          "a": "Съезжайте с трассы Никосия – Лимасол у Скарину и поднимайтесь около 7 км в сторону Лефкары; от Ларнаки около 25 минут."
+        }
+      ]
+    },
+    "el": {
+      "place": "Πάνω Λεύκαρα, πάνω από την κοιλάδα των Λευκάρων, επαρχία Λάρνακας",
+      "kicker": "Σύγχρονο οινοποιείο από πέτρα και γυαλί σε λόφο πάνω από την κοιλάδα των Λευκάρων",
+      "seoTitle": "Ktima Dafermou, Λεύκαρα: γευσιγνωσίες κρασιού από 7 €",
+      "desc": "Ktima Dafermou πάνω από την κοιλάδα των Λευκάρων: οινοποιείο από το 2007 με γευσιγνωσίες από 7 €, κυπριακή γευσιγνωσία με πιατέλα και αμπέλια έως τα 1.150 μ.",
+      "lead": "Οινοποιείο σε λόφο με αναβαθμίδες πάνω από την κοιλάδα των Λευκάρων, περίπου 7 χλμ. ανηφόρα από την έξοδο Σκαρίνου του αυτοκινητόδρομου Λευκωσίας–Λεμεσού. Ιδρύθηκε το 2007 και βγάζει περίπου 100.000 φιάλες τον χρόνο από αμπέλια στα 800 έως 1.150 μ. γύρω από τα Λεύκαρα και τη Βαβατσινιά. Οι γευσιγνωσίες ξεκινούν από 7 € τις καθημερινές· συνιστάται κράτηση, αλλά δέχονται και επισκέπτες χωρίς κράτηση.",
+      "visits": "Γευσιγνωσίες και πιατέλες τις καθημερινές· κλείστε από πριν, δεκτοί και χωρίς κράτηση",
+      "hours": "Δευτ.–Παρ. 10:30–16:30 (ιστότοπος, Δεκέμβριος 2026)",
+      "price": "Γευσιγνωσία από 7 €· Cypriot Experience με πιατέλα από 20 € (ιστότοπος, Δεκέμβριος 2026)",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Το Ktima Dafermou ξεκίνησε το 2007 με τρεις ετικέτες, ένα λευκό, ένα ροζέ και ένα ερυθρό. Το κτίριό του, του 2009, συνδυάζει μπετόν, γυαλί και ατσάλι με φυσική πέτρα και τις παραδοσιακές οικοδομικές τεχνικές των Λευκάρων, σε μια πλαγιά με αναβαθμίδες, με αίθουσα βαρελιών κατά μήκος ενός πέτρινου τοίχου. Η σειρά Paparouna ακολούθησε το 2019, και σήμερα το οινοποιείο βγάζει περίπου 100.000 φιάλες τον χρόνο με επτά ετικέτες.",
+            "Το 2024 η Cyprus Mail ανέφερε ως ιδιοκτήτη, διευθυντή και οινολόγο τον Σάββα Φακουκάκη από την Κρήτη."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Τα αμπέλια βρίσκονται γύρω από τα Πάνω Λεύκαρα, τη Βαβατσινιά και τους Αγίους Βαβατσινιάς, σε υψόμετρο περίπου 800 έως 1.150 μ. Οι ντόπιες ποικιλίες είναι Xynisteri, Morokanella, Giannoudi και Maratheftiko· οι διεθνείς Sauvignon Blanc, Assyrtiko, Shiraz και Malbec. Η σειρά Selection περιλαμβάνει ένα Assyrtiko από έναν μόνο αμπελώνα, ένα Shiraz–Malbec και ένα Giannoudi από έναν μόνο αμπελώνα.",
+            "Τον Απρίλιο του 2024 η Cyprus Mail έδινε τα κρασιά Paparouna στα 7,40 έως 7,90 € και τα Selection στα 15 έως 19 €, και περιέγραφε τα αμπέλια ως καλλιεργούμενα με αρχές αειφορίας και βιολογικής γεωργίας."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Το οινοποιείο προσφέρει δύο γευσιγνωσίες (Δεκέμβριος 2026). Το Wine Tasting, από 7 € το άτομο, περιλαμβάνει τρία έως οκτώ κρασιά και διαρκεί 20 έως 90 λεπτά, με προαιρετική πιατέλα τυριών, ανάμεικτη ή κυπριακή. Το Cypriot Experience, από 20 € το άτομο για τουλάχιστον δύο, εστιάζει στα Xynisteri, Morokanella, Giannoudi και Maratheftiko και περιλαμβάνει πιατέλα με ντόπια τυριά και εδέσματα.",
+            "Οι γευσιγνωσίες γίνονται Δευτέρα έως Παρασκευή, 10:30 έως 16:30. Κλείστε τηλεφωνικά, μέσω WhatsApp ή με email, για ομάδες από δύο έως 40 άτομα· δεκτοί και επισκέπτες χωρίς κράτηση. Τη γευσιγνωσία και τις πιατέλες τις επιλέγετε όταν φτάσετε και πληρώνετε στο οινοποιείο. Η αίθουσα και ο κήπος φιλοξενούν επίσης γάμους και εκδηλώσεις έως 550 ατόμων σε εξωτερικό χώρο."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Βγείτε από τον αυτοκινητόδρομο Λευκωσίας–Λεμεσού στην έξοδο Σκαρίνου και ανεβείτε περίπου 7 χλμ. προς τα Λεύκαρα. Το οινοποιείο υπολογίζει περίπου 25 λεπτά από τη Λάρνακα και τη Λεμεσό και 30 λεπτά από τη Λευκωσία. Το Ktima Christoudia στην Κάτω Δρυ απέχει περίπου 3 χλμ. σε ευθεία γραμμή, και το χωριό των Λευκάρων βρίσκεται ακριβώς από κάτω. Για την επιστροφή από τον αυτοκινητόδρομο, ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "Μέρα τρύγου, από τον αμπελώνα με τις αναβαθμίδες στην πλαγιά την αυγή ως τα τελάρα με τα σκούρα κόκκινα σταφύλια το απόγευμα.",
+        "Dcd9_ufNmru": "Σφράγισμα φιαλών Shiraz–Malbec της σειράς Selection με το χέρι στην αίθουσα βαρελιών, όπου τα βαρέλια είναι στοιβαγμένα σε έναν πέτρινο τοίχο.",
+        "DTQNnvuDbXt": "Λήψη από drone το σούρουπο: το οινοποιείο στην κορυφή του λόφου, η φωτισμένη υπαίθρια βεράντα του και οι λόφοι γύρω από τα Λεύκαρα."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει τον τρύγο στον αμπελώνα με τις αναβαθμίδες, την εμφιάλωση στην αίθουσα βαρελιών και μια λήψη από drone της κορυφής του λόφου το σούρουπο.",
+      "faq": [
+        {
+          "q": "Πόσο κοστίζει μια γευσιγνωσία στο Ktima Dafermou;",
+          "a": "Από 7 € το άτομο για το Wine Tasting και από 20 € για το Cypriot Experience με πιατέλα (Δεκέμβριος 2026)."
+        },
+        {
+          "q": "Είναι το Dafermou ανοιχτό τα Σαββατοκύριακα;",
+          "a": "Ο ιστότοπος του οινοποιείου δίνει ωράριο γευσιγνωσιών Δευτέρα έως Παρασκευή, 10:30 έως 16:30, και δεν αναφέρει Σαββατοκύριακα. Ρωτήστε τηλεφωνικά ή μέσω WhatsApp."
+        },
+        {
+          "q": "Χρειάζεται κράτηση;",
+          "a": "Συνιστάται κράτηση, αλλά δέχονται και επισκέπτες χωρίς κράτηση. Κλείστε τηλεφωνικά, μέσω WhatsApp ή με email."
+        },
+        {
+          "q": "Πώς θα πάω;",
+          "a": "Βγείτε από τον αυτοκινητόδρομο Λευκωσίας–Λεμεσού στη Σκαρίνου και ανεβείτε περίπου 7 χλμ. προς τα Λεύκαρα· από τη Λάρνακα είναι περίπου 25 λεπτά."
+        }
+      ]
+    },
+    "he": {
+      "place": "פאנו לפקרה, מעל עמק לפקרה, מחוז לרנקה",
+      "kicker": "יקב מודרני מאבן וזכוכית על ראש גבעה מעל עמק לפקרה",
+      "seoTitle": "Ktima Dafermou, לפקרה: טעימות יין מ־€7",
+      "desc": "Ktima Dafermou מעל עמק לפקרה: יקב מ־2007 עם טעימות מ־€7, טעימה קפריסאית עם מגש מוצרים מקומיים, וכרמים בגובה של עד 1,150 מטר.",
+      "lead": "יקב על ראש גבעה מדורגת מעל עמק לפקרה, כ־7 ק״מ במעלה הדרך מהיציאה לסקרינו בכביש המהיר ניקוסיה–לימסול. הוא נוסד ב־2007 ומייצר כ־100,000 בקבוקים בשנה מכרמים בגובה 800 עד 1,150 מטר סביב לפקרה וּואבציניה. טעימות מתחילות ב־€7 בימים שני–שישי; מומלץ להזמין מראש, אבל אפשר להגיע גם בלי הזמנה.",
+      "visits": "טעימות ומגשי מוצרים מקומיים בימים שני–שישי; כדאי להזמין מראש, אפשר להגיע גם בלי הזמנה",
+      "hours": "שני–שישי 10:30–16:30 (אתר היקב, דצמבר 2026)",
+      "price": "טעימה מ־€7; Cypriot Experience עם מגש מ־€20 (אתר היקב, דצמבר 2026)",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "Ktima Dafermou הוקם ב־2007 עם שלוש תוויות: לבן, רוזה ואדום. הבניין שלו, מ־2009, משלב בטון, זכוכית ופלדה עם אבן טבעית ועם שיטות הבנייה המסורתיות של לפקרה, על צלע גבעה מדורגת, עם אולם חביות לאורך קיר אבן. סדרת Paparouna הצטרפה ב־2019, והיום היקב מייצר כ־100,000 בקבוקים בשנה בשבע תוויות.",
+            "ב־2024 ציין ה־Cyprus Mail את סאבאס פקוקאקיס, מכרתים, כבעלים, כמנהל וכיינן של היקב."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "הכרמים נמצאים סביב פאנו לפקרה, ואבציניה ואגיוי ואבציניאס, בגובה של כ־800 עד 1,150 מטר. הזנים המקומיים הם Xynisteri, Morokanella, Giannoudi ו־Maratheftiko; הזנים הבינלאומיים הם Sauvignon Blanc, Assyrtiko, Shiraz ו־Malbec. בסדרת Selection יש Assyrtiko מכרם יחיד, Shiraz–Malbec ו־Giannoudi מכרם יחיד.",
+            "באפריל 2024 פרסם ה־Cyprus Mail את מחירי יינות Paparouna ב־€7.40 עד €7.90 ואת יינות Selection ב־€15 עד €19, ותיאר את הכרמים כמעובדים לפי עקרונות בני־קיימא ואורגניים."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "היקב מציע שתי טעימות (דצמבר 2026). ה־Wine Tasting, מ־€7 לאדם, כוללת שלושה עד שמונה יינות ונמשכת 20 עד 90 דקות, ואפשר להוסיף לה מגש גבינות, מגש מעורב או מגש קפריסאי. ה־Cypriot Experience, מ־€20 לאדם, לשניים לפחות, מתמקדת ב־Xynisteri, Morokanella, Giannoudi ו־Maratheftiko וכוללת מגש של גבינות ומעדנים מקומיים.",
+            "הטעימות מתקיימות בימים שני עד שישי, 10:30 עד 16:30. מזמינים בטלפון, בוואטסאפ או באימייל, לקבוצות של שניים עד 40 איש; אפשר להגיע גם בלי הזמנה. את הטעימה ואת המגשים בוחרים במקום ומשלמים ביקב. באולם ובגן נערכים גם חתונות ואירועים של עד 550 אורחים בחוץ."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "יוצאים ביציאה לסקרינו בכביש המהיר ניקוסיה–לימסול ונוסעים כ־7 ק״מ במעלה הדרך לכיוון לפקרה. לפי היקב, הנסיעה מלרנקה ומלימסול אורכת כ־25 דקות, ומניקוסיה כ־30 דקות. Ktima Christoudia בקאטו דריס נמצא כ־3 ק״מ משם בקו אווירי, והכפר לפקרה נמצא ממש למטה. לנסיעה חזרה בכביש המהיר כדאי לקבוע נהג תורן."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "יום בציר, מהכרם המדורג על צלע הגבעה עם שחר ועד ארגזים של ענבים אדומים כהים אחר הצהריים.",
+        "Dcd9_ufNmru": "חותמים ביד בקבוקים של Shiraz–Malbec מסדרת Selection באולם החביות, וחביות מוערמות לאורך קיר אבן.",
+        "DTQNnvuDbXt": "צילום רחפן בשעת בין ערביים של היקב שבראש הגבעה, של המרפסת הפתוחה והמוארת שלו ושל הגבעות סביב לפקרה."
+      },
+      "photosText": "היקב מעלה את הבציר בכרם המדורג, ביקבוק באולם החביות וצילום רחפן של ראש הגבעה בשעת בין ערביים.",
+      "faq": [
+        {
+          "q": "כמה עולה טעימה ב־Ktima Dafermou?",
+          "a": "מ־€7 לאדם ל־Wine Tasting ומ־€20 ל־Cypriot Experience עם מגש (דצמבר 2026)."
+        },
+        {
+          "q": "האם Dafermou פתוח בסופי שבוע?",
+          "a": "באתר היקב מופיעות שעות טעימה בימים שני עד שישי, 10:30 עד 16:30, וסופי שבוע לא מוזכרים. כדאי לשאול בטלפון או בוואטסאפ."
+        },
+        {
+          "q": "צריך להזמין מראש?",
+          "a": "מומלץ להזמין מראש, אבל אפשר להגיע גם בלי הזמנה. מזמינים בטלפון, בוואטסאפ או באימייל."
+        },
+        {
+          "q": "איך מגיעים?",
+          "a": "יוצאים מהכביש המהיר ניקוסיה–לימסול בסקרינו ונוסעים כ־7 ק״מ במעלה הדרך לכיוון לפקרה; מלרנקה זה כ־25 דקות נסיעה."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Pano Lefkara, nad doliną Lefkary, dystrykt Larnaki",
+      "kicker": "Nowoczesna winiarnia z kamienia i szkła na wzgórzu nad doliną Lefkary",
+      "seoTitle": "Ktima Dafermou, Lefkara: degustacje wina od 7 €",
+      "desc": "Ktima Dafermou nad doliną Lefkary: winiarnia od 2007 roku, degustacje od 7 €, cypryjska degustacja z deską przekąsek i winnice na wysokości do 1150 m.",
+      "lead": "Winiarnia na tarasowym wzgórzu nad doliną Lefkary, około 7 km pod górę od zjazdu Skarinou z autostrady Nikozja–Limassol. Założona w 2007 roku, robi około 100 000 butelek rocznie z winnic położonych na wysokości od 800 do 1150 m wokół Lefkary i Vavatsinii. Degustacje w dni powszednie zaczynają się od 7 €; zalecana jest rezerwacja, ale można też przyjść bez niej.",
+      "visits": "Degustacje i deski przekąsek w dni powszednie; zarezerwuj wcześniej, można też przyjść bez rezerwacji",
+      "hours": "Pon.–pt. 10:30–16:30 (strona, grudzień 2026)",
+      "price": "Degustacja od 7 €; Cypriot Experience z deską przekąsek od 20 € (strona, grudzień 2026)",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Ktima Dafermou powstała w 2007 roku z trzema etykietami: białym, różowym i czerwonym. Jej budynek z 2009 roku łączy beton, szkło i stal z naturalnym kamieniem i tradycyjnymi technikami budowlanymi Lefkary; stoi na tarasowym zboczu, a hala beczek ciągnie się wzdłuż kamiennego muru. W 2019 roku doszła linia Paparouna, a dziś winiarnia robi około 100 000 butelek rocznie pod siedmioma etykietami.",
+            "W 2024 roku Cyprus Mail podał, że właścicielem, kierownikiem i enologiem jest pochodzący z Krety Savvas Fakoukakis."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "Winnice leżą wokół Pano Lefkara, Vavatsinii i Agioi Vavatsinias, na wysokości około 800–1150 m. Szczepy lokalne to Xynisteri, Morokanella, Giannoudi i Maratheftiko, a międzynarodowe – Sauvignon Blanc, Assyrtiko, Shiraz i Malbec. W linii Selection są Assyrtiko z jednej winnicy, Shiraz–Malbec i Giannoudi z jednej winnicy.",
+            "W kwietniu 2024 roku Cyprus Mail podawał ceny win Paparouna od 7,40 do 7,90 €, a win Selection od 15 do 19 €, i pisał, że winnice są uprawiane według zrównoważonych, ekologicznych zasad."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Winiarnia proponuje dwie degustacje (grudzień 2026). Wine Tasting, od 7 € od osoby, obejmuje od trzech do ośmiu win i trwa od 20 do 90 minut, z deską serów, mieszaną lub cypryjską do wyboru. Cypriot Experience, od 20 € od osoby, dla co najmniej dwóch osób, skupia się na Xynisteri, Morokanelli, Giannoudi i Maratheftiko i obejmuje deskę lokalnych serów i przysmaków.",
+            "Degustacje odbywają się od poniedziałku do piątku w godzinach 10:30–16:30. Grupy od dwóch do 40 osób rezerwują telefonicznie, przez WhatsApp lub e-mailem; można też przyjść bez rezerwacji. Degustację i deski wybiera się na miejscu i płaci w winiarni. W sali i ogrodzie odbywają się też wesela i wydarzenia, na zewnątrz dla maksymalnie 550 gości."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Zjedź z autostrady Nikozja–Limassol na zjeździe Skarinou i jedź około 7 km pod górę w stronę Lefkary. Winiarnia podaje, że z Larnaki i Limassolu jedzie się około 25 minut, a z Nikozji 30 minut. Ktima Christoudia w Kato Drys leży w linii prostej około 3 km dalej, a wioska Lefkara jest tuż poniżej. Na powrót autostradą zaplanuj kierowcę, który nie pije."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "Dzień winobrania: od tarasowej winnicy na zboczu o świcie po skrzynki ciemnoczerwonych winogron po południu.",
+        "Dcd9_ufNmru": "Ręczne zamykanie butelek Shiraz–Malbec z linii Selection w hali beczek, z beczkami ułożonymi pod kamiennym murem.",
+        "DTQNnvuDbXt": "Ujęcie z drona o zmierzchu: winiarnia na szczycie wzgórza, jej oświetlony taras i wzgórza wokół Lefkary."
+      },
+      "photosText": "Winiarnia publikuje winobranie w tarasowej winnicy, butelkowanie w hali beczek i ujęcie wzgórza z drona o zmierzchu.",
+      "faq": [
+        {
+          "q": "Ile kosztuje degustacja w Ktima Dafermou?",
+          "a": "Od 7 € od osoby za Wine Tasting i od 20 € za Cypriot Experience z deską przekąsek (grudzień 2026)."
+        },
+        {
+          "q": "Czy Dafermou jest otwarta w weekendy?",
+          "a": "Strona winiarni podaje godziny degustacji od poniedziałku do piątku, 10:30–16:30, i nie wspomina o weekendach. Zapytaj telefonicznie lub przez WhatsApp."
+        },
+        {
+          "q": "Czy trzeba rezerwować?",
+          "a": "Rezerwacja jest zalecana, ale można też przyjść bez niej. Zarezerwujesz telefonicznie, przez WhatsApp lub e-mailem."
+        },
+        {
+          "q": "Jak dojechać?",
+          "a": "Zjedź z autostrady Nikozja–Limassol w Skarinou i jedź około 7 km pod górę w stronę Lefkary; z Larnaki to około 25 minut."
+        }
+      ]
+    },
+    "de": {
+      "place": "Pano Lefkara, oberhalb des Lefkara-Tals, Bezirk Larnaka",
+      "kicker": "Ein modernes Weingut aus Stein und Glas auf einem Hügel über dem Lefkara-Tal",
+      "seoTitle": "Ktima Dafermou, Lefkara: Weinverkostungen ab 7 €",
+      "desc": "Ktima Dafermou über dem Lefkara-Tal: ein Weingut seit 2007 mit Verkostungen ab 7 €, einer zyprischen Verkostung mit Platte und Weinbergen bis 1.150 m.",
+      "lead": "Ein Weingut auf einer terrassierten Hügelkuppe über dem Lefkara-Tal, etwa 7 km bergauf von der Ausfahrt Skarinou der Autobahn Nikosia–Limassol. Es wurde 2007 gegründet und macht etwa 100.000 Flaschen im Jahr aus Weinbergen auf 800 bis 1.150 m rund um Lefkara und Vavatsinia. Verkostungen gibt es montags bis freitags ab 7 €; eine Buchung wird empfohlen, aber auch spontane Besucher sind willkommen.",
+      "visits": "Verkostungen und Platten Mo–Fr; vorher buchen, spontane Besucher willkommen",
+      "hours": "Mo–Fr 10:30–16:30 Uhr (Website, Dez. 2026)",
+      "price": "Verkostung ab 7 €; Cypriot Experience mit Platte ab 20 € (Website, Dez. 2026)",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Ktima Dafermou wurde 2007 mit drei Etiketten gegründet, einem Weißwein, einem Rosé und einem Rotwein. Das Gebäude von 2009 verbindet Beton, Glas und Stahl mit Naturstein und den traditionellen Bautechniken von Lefkara, auf einem terrassierten Hang mit einer Fasshalle entlang einer Steinmauer. 2019 kam die Linie Paparouna hinzu, und heute macht das Weingut etwa 100.000 Flaschen im Jahr unter sieben Etiketten.",
+            "2024 nannte die Cyprus Mail Savvas Fakoukakis aus Kreta als Eigentümer, Geschäftsführer und Önologen."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Die Weinberge liegen rund um Pano Lefkara, Vavatsinia und Agioi Vavatsinias auf etwa 800 bis 1.150 m. Die heimischen Rebsorten sind Xynisteri, Morokanella, Giannoudi und Maratheftiko, die internationalen Sauvignon Blanc, Assyrtiko, Shiraz und Malbec. Zur Linie Selection gehören ein Assyrtiko aus einer Einzellage, ein Shiraz–Malbec und ein Giannoudi aus einer Einzellage.",
+            "Im April 2024 nannte die Cyprus Mail für die Paparouna-Weine 7,40 bis 7,90 € und für die Selection-Weine 15 bis 19 € und beschrieb die Weinberge als nach nachhaltigen, ökologischen Grundsätzen bewirtschaftet."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Das Weingut bietet zwei Verkostungen an (Dezember 2026). Das Wine Tasting, ab 7 € pro Person, umfasst drei bis acht Weine und dauert 20 bis 90 Minuten, auf Wunsch mit Käse-, gemischten oder zyprischen Platten. Die Cypriot Experience, ab 20 € pro Person bei mindestens zwei Personen, konzentriert sich auf Xynisteri, Morokanella, Giannoudi und Maratheftiko und umfasst eine Platte mit regionalen Käsesorten und Spezialitäten.",
+            "Verkostungen gibt es Montag bis Freitag, 10:30 bis 16:30 Uhr. Gebucht wird per Telefon, WhatsApp oder E-Mail für Gruppen von zwei bis 40 Personen; spontane Besucher sind willkommen. Verkostung und Platten wählt man vor Ort und bezahlt im Weingut. Saal und Garten dienen auch für Hochzeiten und Veranstaltungen mit bis zu 550 Gästen im Freien."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "An der Autobahn Nikosia–Limassol die Ausfahrt Skarinou nehmen und etwa 7 km bergauf Richtung Lefkara fahren. Das Weingut gibt etwa 25 Minuten von Larnaka und Limassol und 30 Minuten von Nikosia an. Ktima Christoudia in Kato Drys liegt etwa 3 km Luftlinie entfernt, das Dorf Lefkara direkt darunter. Für die Rückfahrt auf der Autobahn einen Fahrer einplanen, der nicht trinkt."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "Ein Lesetag, vom terrassierten Weinberg am Hang im Morgengrauen bis zu Kisten dunkelroter Trauben am Nachmittag.",
+        "Dcd9_ufNmru": "Flaschen des Shiraz–Malbec aus der Linie Selection werden in der Fasshalle von Hand versiegelt, dahinter an einer Steinmauer gestapelte Fässer.",
+        "DTQNnvuDbXt": "Eine Drohnenaufnahme in der Abenddämmerung vom Weingut auf der Hügelkuppe, seiner beleuchteten Außenterrasse und den Hügeln um Lefkara."
+      },
+      "photosText": "Das Weingut postet seine Lese im terrassierten Weinberg, die Abfüllung in der Fasshalle und eine Drohnenaufnahme der Hügelkuppe in der Abenddämmerung.",
+      "faq": [
+        {
+          "q": "Was kostet eine Verkostung bei Ktima Dafermou?",
+          "a": "Ab 7 € pro Person für das Wine Tasting und ab 20 € für die Cypriot Experience mit Platte (Dezember 2026)."
+        },
+        {
+          "q": "Hat Dafermou am Wochenende geöffnet?",
+          "a": "Die Website des Weinguts nennt Verkostungszeiten von Montag bis Freitag, 10:30 bis 16:30 Uhr, und erwähnt das Wochenende nicht. Am besten per Telefon oder WhatsApp nachfragen."
+        },
+        {
+          "q": "Muss man buchen?",
+          "a": "Eine Buchung wird empfohlen, aber auch spontane Besucher sind willkommen. Gebucht wird per Telefon, WhatsApp oder E-Mail."
+        },
+        {
+          "q": "Wie kommt man hin?",
+          "a": "Die Autobahn Nikosia–Limassol bei Skarinou verlassen und etwa 7 km bergauf Richtung Lefkara fahren; von Larnaka sind es etwa 25 Minuten."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Pano Lefkara, ovanför Lefkaradalen, distriktet Larnaca",
+      "kicker": "Ett modernt vineri i sten och glas på en kulle ovanför Lefkaradalen",
+      "seoTitle": "Ktima Dafermou, Lefkara: vinprovning från 7 €",
+      "desc": "Ktima Dafermou ovanför Lefkaradalen: vineri sedan 2007 med provningar från 7 €, en cypriotisk provning med bricka och vinodlingar upp till 1 150 m.",
+      "lead": "Ett vineri på en terrasserad kulle ovanför Lefkaradalen, cirka 7 km uppför från avfarten mot Skarinou på motorvägen Nicosia–Limassol. Det grundades 2007 och gör ungefär 100 000 flaskor om året från vinodlingar på 800–1 150 m kring Lefkara och Vavatsinia. Provningar finns från 7 € på vardagar; bokning rekommenderas, men du är välkommen även utan.",
+      "visits": "Provningar och brickor på vardagar; boka i förväg, välkommen även utan bokning",
+      "hours": "Mån–fre 10.30–16.30 (webbplatsen, december 2026)",
+      "price": "Provning från 7 €; Cypriot Experience med bricka från 20 € (webbplatsen, december 2026)",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Ktima Dafermou grundades 2007 med tre etiketter: ett vitt, ett rosé och ett rött vin. Byggnaden från 2009 blandar betong, glas och stål med natursten och den traditionella byggtekniken i Lefkara, på en terrasserad sluttning med en fathall längs en stenmur. Serien Paparouna kom 2019, och i dag gör vineriet ungefär 100 000 flaskor om året under sju etiketter.",
+            "År 2024 uppgav Cyprus Mail att Savvas Fakoukakis, från Kreta, är vineriets ägare, chef och önolog."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Vinodlingarna ligger kring Pano Lefkara, Vavatsinia och Agioi Vavatsinias på ungefär 800–1 150 m. De lokala druvorna är Xynisteri, Morokanella, Giannoudi och Maratheftiko, de internationella Sauvignon Blanc, Assyrtiko, Shiraz och Malbec. I serien Selection finns en Assyrtiko från en enda vinodling, en Shiraz–Malbec och en Giannoudi från en enda vinodling.",
+            "I april 2024 listade Cyprus Mail vinerna i serien Paparouna till 7,40–7,90 € och vinerna i serien Selection till 15–19 €, och beskrev vinodlingarna som skötta enligt hållbara, ekologiska principer."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Vineriet erbjuder två provningar (december 2026). Wine Tasting, från 7 € per person, omfattar tre till åtta viner och tar 20–90 minuter, med bricka med ost, blandad bricka eller cypriotisk bricka som tillval. Cypriot Experience, från 20 € per person för minst två, är inriktad på Xynisteri, Morokanella, Giannoudi och Maratheftiko och innehåller en bricka med lokala ostar och delikatesser.",
+            "Provningarna hålls måndag till fredag, 10.30–16.30. Boka per telefon, WhatsApp eller e-post för grupper på två till 40 personer; du är också välkommen utan bokning. Du väljer provning och brickor på plats och betalar på vineriet. Salen och trädgården används också för bröllop och evenemang med upp till 550 gäster utomhus."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Ta avfarten mot Skarinou på motorvägen Nicosia–Limassol och kör cirka 7 km uppför mot Lefkara. Enligt vineriet tar det ungefär 25 minuter från Larnaca och Limassol och 30 minuter från Nicosia. Ktima Christoudia i Kato Drys ligger ungefär 3 km bort fågelvägen, och byn Lefkara ligger strax nedanför. Planera för en nykter chaufför på motorvägen hem."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "Skördedagen, från den terrasserade vinodlingen på sluttningen i gryningen till lådor med mörkröda druvor på eftermiddagen.",
+        "Dcd9_ufNmru": "Flaskor av Shiraz–Malbec i serien Selection förseglas för hand i fathallen, med fat staplade mot en stenmur.",
+        "DTQNnvuDbXt": "En drönarbild i skymningen av vineriet på kullen, dess upplysta uteterrass och kullarna runt Lefkara."
+      },
+      "photosText": "Vineriet lägger upp skörden i den terrasserade vinodlingen, buteljeringen i fathallen och en drönarbild av kullen i skymningen.",
+      "faq": [
+        {
+          "q": "Vad kostar en provning på Ktima Dafermou?",
+          "a": "Från 7 € per person för Wine Tasting och från 20 € för Cypriot Experience med bricka (december 2026)."
+        },
+        {
+          "q": "Har Dafermou öppet på helgerna?",
+          "a": "Vineriets webbplats anger provningstider måndag till fredag, 10.30–16.30, och nämner inte helgerna. Fråga per telefon eller på WhatsApp."
+        },
+        {
+          "q": "Behöver jag boka?",
+          "a": "Bokning rekommenderas, men du är välkommen även utan. Boka per telefon, WhatsApp eller e-post."
+        },
+        {
+          "q": "Hur tar jag mig dit?",
+          "a": "Lämna motorvägen Nicosia–Limassol vid Skarinou och kör cirka 7 km uppför mot Lefkara; från Larnaca tar det ungefär 25 minuter."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Pano Lefkara, deasupra văii Lefkara, districtul Larnaca",
+      "kicker": "O cramă modernă din piatră și sticlă, pe un deal deasupra văii Lefkara",
+      "seoTitle": "Ktima Dafermou, Lefkara: degustări de vin de la 7 €",
+      "desc": "Ktima Dafermou, deasupra văii Lefkara: cramă din 2007, cu degustări de la 7 €, o degustare cipriotă cu platou și vii aflate la până la 1.150 m.",
+      "lead": "O cramă pe un deal cu terase deasupra văii Lefkara, la circa 7 km în urcare de la ieșirea Skarinou de pe autostrada Nicosia–Limassol. Fondată în 2007, face circa 100.000 de sticle pe an din vii aflate la 800–1.150 m, în jurul localităților Lefkara și Vavatsinia. Degustările încep de la 7 € în zilele lucrătoare; rezervarea e recomandată, dar poți veni și fără.",
+      "visits": "Degustări și platouri în zilele lucrătoare; rezervă din timp, dar poți veni și fără rezervare",
+      "hours": "Luni–vineri 10:30–16:30 (site-ul cramei, decembrie 2026)",
+      "price": "Degustare de la 7 €; Cypriot Experience cu platou de la 20 € (site-ul cramei, decembrie 2026)",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Ktima Dafermou a fost înființată în 2007 cu trei etichete: un alb, un roze și un roșu. Clădirea, din 2009, îmbină betonul, sticla și oțelul cu piatra naturală și tehnicile tradiționale de construcție din Lefkara, pe un deal cu terase, cu o sală a butoaielor de-a lungul unui zid de piatră. Gama Paparouna a urmat în 2019, iar astăzi crama face circa 100.000 de sticle pe an, sub șapte etichete.",
+            "În 2024, Cyprus Mail îl numea pe Savvas Fakoukakis, din Creta, drept proprietar, manager și oenolog."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Viile se află în jurul localităților Pano Lefkara, Vavatsinia și Agioi Vavatsinias, la circa 800–1.150 m. Soiurile locale sunt Xynisteri, Morokanella, Giannoudi și Maratheftiko; cele internaționale sunt Sauvignon Blanc, Assyrtiko, Shiraz și Malbec. Gama Selection include un Assyrtiko dintr-o singură vie, un Shiraz–Malbec și un Giannoudi dintr-o singură vie.",
+            "În aprilie 2024, Cyprus Mail dădea vinurile Paparouna la 7,40–7,90 € și vinurile Selection la 15–19 € și descria viile ca fiind lucrate după principii sustenabile, organice."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Crama oferă două degustări (decembrie 2026). Wine Tasting, de la 7 € de persoană, cuprinde trei până la opt vinuri și durează între 20 și 90 de minute, cu platouri opționale de brânzeturi, mixte sau cipriote. Cypriot Experience, de la 20 € de persoană, pentru minimum două persoane, se concentrează pe Xynisteri, Morokanella, Giannoudi și Maratheftiko și include un platou cu brânzeturi și delicatese locale.",
+            "Degustările au loc de luni până vineri, între 10:30 și 16:30. Rezervă la telefon, pe WhatsApp sau prin e-mail, pentru grupuri de două până la 40 de persoane; poți veni și fără rezervare. Alegi degustarea și platourile la sosire și plătești la cramă. Sala și grădina găzduiesc și nunți și evenimente cu până la 550 de invitați în aer liber."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Ieși de pe autostrada Nicosia–Limassol la Skarinou și urcă circa 7 km spre Lefkara. Crama socotește circa 25 de minute de la Larnaca și de la Limassol și 30 de minute de la Nicosia. Ktima Christoudia din Kato Drys e la circa 3 km în linie dreaptă, iar satul Lefkara e chiar dedesubt. Plănuiește un șofer desemnat pentru drumul înapoi pe autostradă."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "O zi de cules, de la via în terase de pe coasta dealului, în zori, până la lăzile cu struguri roșu-închis de după-amiază.",
+        "Dcd9_ufNmru": "Sticle de Shiraz–Malbec din gama Selection sigilate manual în sala butoaielor, cu butoaie stivuite lângă un zid de piatră.",
+        "DTQNnvuDbXt": "Imagine de la dronă, la amurg, cu crama de pe vârful dealului, terasa ei exterioară luminată și dealurile din jurul satului Lefkara."
+      },
+      "photosText": "Crama postează culesul din via în terase, îmbutelierea din sala butoaielor și o imagine de la dronă a dealului, la amurg.",
+      "faq": [
+        {
+          "q": "Cât costă o degustare la Ktima Dafermou?",
+          "a": "De la 7 € de persoană pentru Wine Tasting și de la 20 € pentru Cypriot Experience cu platou (decembrie 2026)."
+        },
+        {
+          "q": "Este Dafermou deschisă în weekend?",
+          "a": "Site-ul cramei dă pentru degustări programul luni–vineri, 10:30–16:30, și nu pomenește weekendul. Întreabă la telefon sau pe WhatsApp."
+        },
+        {
+          "q": "Trebuie să rezerv?",
+          "a": "Rezervarea e recomandată, dar poți veni și fără. Rezervă la telefon, pe WhatsApp sau prin e-mail."
+        },
+        {
+          "q": "Cum ajung acolo?",
+          "a": "Ieși de pe autostrada Nicosia–Limassol la Skarinou și urcă circa 7 km spre Lefkara; de la Larnaca faci circa 25 de minute."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Pano Lefkara, au-dessus de la vallée de Lefkara, district de Larnaca",
+      "kicker": "Un domaine moderne de pierre et de verre au sommet d'une colline, au-dessus de la vallée de Lefkara",
+      "seoTitle": "Ktima Dafermou, Lefkara : dégustations de vin dès 7 €",
+      "desc": "Ktima Dafermou, au-dessus de la vallée de Lefkara : un domaine fondé en 2007, dégustations dès 7 €, dégustation chypriote avec planche, vignes jusqu'à 1 150 m.",
+      "lead": "Un domaine sur une colline en terrasses au-dessus de la vallée de Lefkara, à environ 7 km de montée depuis la sortie Skarinou de l'autoroute Nicosie–Limassol. Fondé en 2007, il produit environ 100 000 bouteilles par an à partir de vignes situées entre 800 et 1 150 m autour de Lefkara et de Vavatsinia. Les dégustations commencent à 7 € en semaine ; la réservation est conseillée, mais on peut aussi venir sans rendez-vous.",
+      "visits": "Dégustations et planches en semaine ; réservez, mais on peut venir sans rendez-vous",
+      "hours": "Du lundi au vendredi, 10 h 30–16 h 30 (site, décembre 2026)",
+      "price": "Dégustation dès 7 € ; Cypriot Experience avec planche dès 20 € (site, décembre 2026)",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "Ktima Dafermou a été créé en 2007 avec trois étiquettes : un blanc, un rosé et un rouge. Son bâtiment, de 2009, mêle béton, verre et acier à la pierre naturelle et aux techniques de construction traditionnelles de Lefkara, sur une colline en terrasses, avec un chai à barriques le long d'un mur de pierre. La gamme Paparouna a suivi en 2019, et le domaine produit aujourd'hui environ 100 000 bouteilles par an sous sept étiquettes.",
+            "En 2024, le Cyprus Mail présentait le Crétois Savvas Fakoukakis comme propriétaire, gérant et œnologue."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "Les vignes s'étendent autour de Pano Lefkara, Vavatsinia et Agioi Vavatsinias, entre 800 et 1 150 m environ. Les cépages locaux sont le Xynisteri, le Morokanella, le Giannoudi et le Maratheftiko ; les cépages internationaux, le Sauvignon Blanc, l'Assyrtiko, le Shiraz et le Malbec. La gamme Selection comprend un Assyrtiko parcellaire, un Shiraz–Malbec et un Giannoudi parcellaire.",
+            "En avril 2024, le Cyprus Mail indiquait de 7,40 à 7,90 € pour les vins Paparouna et de 15 à 19 € pour les vins Selection, et décrivait des vignes cultivées selon des principes durables et biologiques."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "Le domaine propose deux dégustations (décembre 2026). La Wine Tasting, dès 7 € par personne, comprend de trois à huit vins et dure de 20 à 90 minutes, avec en option des planches de fromages, mixtes ou chypriotes. La Cypriot Experience, dès 20 € par personne pour deux au minimum, est consacrée au Xynisteri, au Morokanella, au Giannoudi et au Maratheftiko et comprend une planche de fromages et de spécialités locales.",
+            "Les dégustations ont lieu du lundi au vendredi, de 10 h 30 à 16 h 30. Réservez par téléphone, WhatsApp ou e-mail pour des groupes de deux à 40 personnes ; on peut aussi venir sans rendez-vous. On choisit la dégustation et les planches sur place et l'on paie au domaine. La salle et le jardin accueillent aussi mariages et événements, jusqu'à 550 invités en plein air."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Prenez la sortie Skarinou sur l'autoroute Nicosie–Limassol et montez environ 7 km en direction de Lefkara. Le domaine indique environ 25 minutes depuis Larnaca et Limassol et 30 minutes depuis Nicosie. Ktima Christoudia, à Kato Drys, est à environ 3 km à vol d'oiseau, et le village de Lefkara est juste en contrebas. Prévoyez un conducteur qui ne boit pas pour le retour par l'autoroute."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "Un jour de vendanges, du vignoble en terrasses à flanc de colline à l'aube jusqu'aux caisses de raisin rouge foncé l'après-midi.",
+        "Dcd9_ufNmru": "Des bouteilles du Shiraz–Malbec de la gamme Selection scellées à la main dans le chai à barriques, avec des fûts empilés contre un mur de pierre.",
+        "DTQNnvuDbXt": "Vue de drone, au crépuscule, du domaine perché sur sa colline, de sa terrasse extérieure éclairée et des collines autour de Lefkara."
+      },
+      "photosText": "Le domaine publie ses vendanges dans le vignoble en terrasses, la mise en bouteille dans le chai à barriques et une vue de drone de la colline au crépuscule.",
+      "faq": [
+        {
+          "q": "Combien coûte une dégustation chez Ktima Dafermou ?",
+          "a": "Dès 7 € par personne pour la Wine Tasting et dès 20 € pour la Cypriot Experience avec planche (décembre 2026)."
+        },
+        {
+          "q": "Dafermou est-il ouvert le week-end ?",
+          "a": "Le site du domaine indique des horaires de dégustation du lundi au vendredi, de 10 h 30 à 16 h 30, et ne mentionne pas le week-end. Renseignez-vous par téléphone ou sur WhatsApp."
+        },
+        {
+          "q": "Faut-il réserver ?",
+          "a": "La réservation est conseillée, mais on peut venir sans rendez-vous. Réservez par téléphone, WhatsApp ou e-mail."
+        },
+        {
+          "q": "Comment y aller ?",
+          "a": "Quittez l'autoroute Nicosie–Limassol à Skarinou et montez environ 7 km en direction de Lefkara ; comptez environ 25 minutes depuis Larnaca."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Pano Lefkara, a Lefkara-völgy fölött, Larnaca kerület",
+      "kicker": "Modern, kőből és üvegből épült pincészet egy dombtetőn a Lefkara-völgy fölött",
+      "seoTitle": "Ktima Dafermou, Lefkara: borkóstolók 7 €-tól",
+      "desc": "A Ktima Dafermou a Lefkara-völgy fölött: 2007 óta működő pincészet, kóstolók 7 €-tól, ciprusi kóstoló hidegtállal és 1150 m-ig felkúszó szőlők.",
+      "lead": "Pincészet egy teraszos dombtetőn a Lefkara-völgy fölött, körülbelül 7 km-re felfelé a Nicosia–Limassol autópálya Skarinou lehajtójától. 2007-ben alapították, és évente mintegy 100 000 palack bort készít Lefkara és Vavatsinia környéki, 800–1150 m magasan fekvő szőlőkből. A kóstolók hétköznap 7 €-tól indulnak; foglalás ajánlott, de bejelentkezés nélkül is fogadnak.",
+      "visits": "Kóstolók és hidegtálak hétköznap; érdemes foglalni, de bejelentkezés nélkül is fogadnak",
+      "hours": "Hétfőtől péntekig 10:30–16:30 (honlap, 2026. december)",
+      "price": "Kóstoló 7 €-tól; Cypriot Experience hidegtállal 20 €-tól (honlap, 2026. december)",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "A Ktima Dafermou 2007-ben indult három címkével: egy fehér-, egy rozé- és egy vörösborral. A 2009-ben épült épület a betont, az üveget és az acélt ötvözi a terméskővel és Lefkara hagyományos építési technikáival, egy teraszos domboldalon, ahol a hordós csarnok egy kőfal mentén húzódik. 2019-ben a Paparouna sorozat következett, és a pincészet ma hét címke alatt évente mintegy 100 000 palackot készít.",
+            "2024-ben a Cyprus Mail a krétai Savvas Fakoukakist nevezte meg tulajdonosként, ügyvezetőként és borászként."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A szőlők Pano Lefkara, Vavatsinia és Agioi Vavatsinias környékén, körülbelül 800–1150 m magasan fekszenek. A helyi fajták a Xynisteri, a Morokanella, a Giannoudi és a Maratheftiko, a nemzetköziek a Sauvignon Blanc, az Assyrtiko, a Shiraz és a Malbec. A Selection sorozatban van egy egydűlős Assyrtiko, egy Shiraz–Malbec és egy egydűlős Giannoudi.",
+            "2024 áprilisában a Cyprus Mail a Paparouna borokat 7,40–7,90 €-ért, a Selection borokat 15–19 €-ért sorolta fel, és azt írta, hogy a szőlőket fenntartható, ökológiai elvek szerint művelik."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A pincészet kétféle kóstolót kínál (2026. december). A Wine Tasting fejenként 7 €-tól három–nyolc bort tartalmaz, 20–90 percig tart, és sajttál, vegyes tál vagy ciprusi tál is kérhető hozzá. A Cypriot Experience fejenként 20 €-tól, legalább két főnek, a Xynisteri, a Morokanella, a Giannoudi és a Maratheftiko fajtára összpontosít, és helyi sajtokból és ínyencségekből álló tál is jár hozzá.",
+            "A kóstolók hétfőtől péntekig, 10:30 és 16:30 között zajlanak. 2–40 fős csoportoknak telefonon, WhatsAppon vagy e-mailben lehet foglalni; bejelentkezés nélkül is fogadnak. A kóstolót és a tálakat érkezéskor lehet kiválasztani, és a pincészetben kell fizetni. A terem és a kert esküvőknek és rendezvényeknek is helyet ad, a szabadban akár 550 vendégnek."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A Nicosia–Limassol autópályán hajtson le a Skarinou kijáratnál, és autózzon körülbelül 7 km-t felfelé Lefkara irányába. A pincészet szerint Larnacától és Limassoltól körülbelül 25, Nicosiától 30 percre van. A Kato Drys faluban álló Ktima Christoudia légvonalban körülbelül 3 km-re van, Lefkara falu pedig közvetlenül alatta fekszik. Az autópályás visszaúthoz legyen kijelölt sofőr, aki nem iszik."
+          ]
+        }
+      ],
+      "posts": {
+        "DdOse1Lu8uh": "Szüreti nap a hajnali teraszos domboldali szőlőtől a délutáni, sötétvörös szőlővel teli ládákig.",
+        "Dcd9_ufNmru": "A Selection sorozat Shiraz–Malbec borának palackjait kézzel zárják le a hordós csarnokban, egy kőfalnál egymásra rakott hordók mellett.",
+        "DTQNnvuDbXt": "Alkonyati drónfelvétel a dombtetőn álló pincészetről, kivilágított kültéri teraszáról és a Lefkara körüli dombokról."
+      },
+      "photosText": "A pincészet a teraszos szőlőben zajló szüretet, a hordós csarnokbeli palackozást és egy alkonyati drónfelvételt posztol a dombtetőről.",
+      "faq": [
+        {
+          "q": "Mennyibe kerül egy kóstoló a Ktima Dafermou pincészetben?",
+          "a": "A Wine Tasting fejenként 7 €-tól, a hidegtálas Cypriot Experience 20 €-tól kapható (2026. december)."
+        },
+        {
+          "q": "Nyitva van a Dafermou hétvégén?",
+          "a": "A pincészet honlapja hétfőtől péntekig, 10:30 és 16:30 közötti kóstolási időt ad meg, a hétvégét nem említi. Érdeklődjön telefonon vagy WhatsAppon."
+        },
+        {
+          "q": "Kell foglalni?",
+          "a": "A foglalás ajánlott, de bejelentkezés nélkül is fogadnak. Telefonon, WhatsAppon vagy e-mailben lehet foglalni."
+        },
+        {
+          "q": "Hogyan lehet odajutni?",
+          "a": "A Nicosia–Limassol autópályáról hajtson le a Skarinou kijáratnál, és autózzon körülbelül 7 km-t felfelé Lefkara irányába; Larnacától körülbelül 25 perc."
         }
       ]
     }

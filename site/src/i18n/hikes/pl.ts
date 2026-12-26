@@ -122,6 +122,8 @@ export const hikesPl = {
       desc: "9-kilometrowa pętla z Psilo Dentro nad Pano Platres na grzbiet Pouziaris i z powrotem, z różnicą około 500 m między najniższym a najwyższym punktem. Pierwszy kilometr biegnie przez las sosny kalabryjskiej, wyżej szlak przecina gęsty, wysoki las sosny czarnej.",
       see: ["Lasy sosny kalabryjskiej i sosny czarnej", "Panoramiczne widoki na południowe wybrzeże z najwyższych punktów", "Połączenie ze szlakiem Kalidonia koło Psilo Dentro"],
       tip: `${WINTER} Start w miejscu, gdzie droga leśna Platres – Mesa Potamos łączy się z drogą Moniatis – Platres – Troodos. Strome podejścia i zejścia, brak wody pitnej; najlepiej od marca do listopada.`,
+      photos: "Klub turystyczny i dwóch wędrowców publikują pętlę: postój grupy przy wiacie na szczycie wzgórza, sosnowy las i skalisty punkt widokowy.",
+      posts: { "DgErY1wCPtG": "Duża grupa z klubu turystycznego pod sosnami, a potem odpoczynek przy wiacie na szczycie wzgórza z szerokim widokiem.", "DOLRH06DXAR": "Wędrowiec odpoczywa na skale pod wysokimi sosnami i dębami na leśnej pętli.", "DNQCMHRo5QL": "Wędrowiec przy postrzępionym skalnym występie, a za nim wzgórza opadające ku wybrzeżu." },
     },
     "madari-ridge-loop": {
       name: "Pętla grzbietem Madari",
@@ -163,6 +165,8 @@ export const hikesPl = {
       desc: "3-kilometrowa pętla odchodząca od drogi do miejsca piknikowego Kampos tou Livadiou, 1,5 km od placu Troodos w stronę Karvounas. Mija wiele bardzo starych sosen czarnych i łączy się ze szlakami Livadi i Mnimata Piskopon.",
       see: ["Wielowiekowe sosny czarne", "Zarośla jałowca", "Widoki na dolinę Solea", "Miejsce piknikowe Kampos tou Livadiou"],
       tip: `${WINTER} Na początku ścieżka przecina drogi leśne, więc trzymaj się oznakowania. Brak wody pitnej; najlepiej od marca do listopada.`,
+      photos: "Rolka lokalnego przewodnika z domkami krasnoludków na pętli i widok wędrowca na sosnowe doliny.",
+      posts: { "DgcaWSQoh5m": "Maleńkie drewniane domki krasnoludków wśród sosen na Gnomes Hill – mała niespodzianka na pętli.", "DgGFnVrkYe_": "Wędrowiec patrzy ze szlaku na porośnięte sosnami doliny, nad które nadciągają niskie chmury." },
     },
     "mnimata-piskopon": {
       name: "Szlak Mnimata Piskopon",
@@ -177,6 +181,8 @@ export const hikesPl = {
       desc: "9-kilometrowe zejście o prawie 800 m od źródeł rzeki Karkotis, 1 km przed placem Troodos przy drodze do Karvounas, w dół doliny do kościoła Agios Nikolaos tis Stegis. Stamtąd można przejść jeszcze około 3 km drogą do Kakopetrii.",
       see: ["Źródło rzeki Karkotis", "Nietknięty las w dolinie Karkotis", "Zamknięta kopalnia chromu", "XI-wieczny malowany kościół Agios Nikolaos tis Stegis, obiekt UNESCO"],
       tip: `${WINTER} Strome zejście w jedną stronę z częstymi przejściami przez potok, więc umów się na odbiór na dole. Brak wody pitnej.`,
+      photos: "Wędrowcy publikują zejście: deszczową rolkę wzdłuż koryta potoku, porośnięte sosnami grzbiety i słoneczne dno doliny.",
+      posts: { "DghOfH_h0zm": "Wędrowcy w pelerynach przeciwdeszczowych ostrożnie idą kamienistym korytem potoku w zamglonej sosnowej dolinie.", "DfxEVnciiFF": "Porośnięte sosnami grzbiety i skaliste zbocza wzdłuż doliny na zejściu w stronę Agios Nikolaos.", "DQSJ6sNDApZ": "Słoneczna, kamienista dolina potoku z wysokimi sosnami, widok w dół szlaku." },
     },
     "prodromos-dam-stavroulia": {
       name: "Szlak Prodromos Dam – Stavroulia",

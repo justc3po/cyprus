@@ -22,7 +22,29 @@
   "phone": "+357 97 536910",
   "price": "€€",
   "season": "unknown",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DazwhawjIHI",
+      "by": "revecca_winery",
+      "date": "2026-07-15",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DVimHUEDLGh",
+      "by": "revecca_winery",
+      "date": "2026-03-06",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DU-r0DmjEBO",
+      "by": "revecca_winery",
+      "date": "2026-02-20",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -53,6 +75,12 @@
       "name": "visitcyprus.com: Commandaria wine route",
       "url": "https://www.visitcyprus.com/discover-cyprus/routes/wine-routes/commandaria-wine-route/",
       "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Revecca Winery on Instagram (profile)",
+      "url": "https://www.instagram.com/revecca_winery/",
+      "date": "2026-12"
     }
   ],
   "checked": "2026-12-26",
@@ -64,7 +92,7 @@
       "desc": "Revecca Winery and Museum in Agios Mamas: a one-hour Commandaria tour and tasting for €10 in a restored family house, Wednesday to Sunday, walk-ins welcome.",
       "lead": "A small family winery in Agios Mamas, one of the 14 Commandaria villages, set in a restored village house that doubles as a folk museum. The family has farmed vines here for generations and began bottling in 2015, with Commandaria at the centre. The one-hour introduction, with three styles to taste, costs €10, and small groups can walk in.",
       "visits": "Commandaria tour and tasting, walk-ins welcome for up to four",
-      "hours": "Wed–Sun 10:00–16:00 (winery FAQ, Dec 2026); the tour listing says 11:00–16:00",
+      "hours": "Wed–Sat 11:00–16:00 (Instagram profile, Dec 2026); the winery FAQ says Wed–Sun 10:00–16:00, the tour listing 11:00–16:00; call ahead",
       "price": "Introduction to Commandaria €10, about 1 hour (winery site, Dec 2026)",
       "body": [
         {
@@ -82,7 +110,7 @@
         {
           "h": "Visiting",
           "p": [
-            "Introduction to Commandaria is a guided tour of the old house with a tasting of three styles. It runs Wednesday to Sunday, takes about an hour and costs €10 per person. Groups of up to four can walk in; larger groups or visits at other times should be arranged ahead, and online booking is available. You can also see the museum or have a drink without a tasting, and there are non-alcoholic options.",
+            "Introduction to Commandaria is a guided tour of the old house with a tasting of three styles. It runs Wednesday to Sunday, takes about an hour and costs €10 per person. The winery's Instagram profile, however, gives Wednesday to Saturday, 11:00 to 16:00 (December 2026), so call before a Sunday visit. Groups of up to four can walk in; larger groups or visits at other times should be arranged ahead, and online booking is available. You can also see the museum or have a drink without a tasting, and there are non-alcoholic options.",
             "A Day with Us, by appointment, lasts about four hours and costs €275 plus €20 per person. It includes a family-style meal, Commandaria cocktails and a look at the fermentation shed, the cellar and whatever work the season brings. Children are welcome, but tastings are for adults only. Pets may stay in the courtyard, and the old house is not wheelchair accessible."
           ]
         },
@@ -96,7 +124,7 @@
       "faq": [
         {
           "q": "Do I need to book at Revecca Winery?",
-          "a": "Not for up to four people: walk-ins are welcome Wednesday to Sunday. Larger groups should contact the winery in advance."
+          "a": "Not for up to four people. Walk-ins are welcome Wednesday to Saturday on its Instagram profile (December 2026) and Wednesday to Sunday on its site, so call before a Sunday visit. Larger groups should contact the winery in advance."
         },
         {
           "q": "How much is the Commandaria tasting?",
@@ -111,8 +139,561 @@
           "a": "In the free public car park behind the church of Agios Mamas; the winery asks visitors not to park in the village lanes."
         }
       ],
-      "posts": {},
-      "photosText": ""
+      "posts": {
+        "DazwhawjIHI": "A worker leaning into a giant clay wine jar to clean it, in a brick-walled store room.",
+        "DVimHUEDLGh": "Hands filling bottles of 2021 Commandaria at the filler, with barrels and racked bottles behind.",
+        "DU-r0DmjEBO": "An almond tree in blossom over freshly pruned bush vines in the Commandaria hills near Agios Mamas."
+      },
+      "photosText": "The winery posts its giant clay jars, hand-bottling the 2021 Commandaria and almond blossom over its winter vines."
+    },
+    "ru": {
+      "place": "Агиос Мамас, деревни Commandaria",
+      "kicker": "Дегустации Commandaria в отреставрированном деревенском доме, который заодно и этнографический музей",
+      "seoTitle": "Revecca Winery, Агиос Мамас: дегустации Commandaria",
+      "desc": "Revecca Winery and Museum в Агиос Мамасе: часовая экскурсия с дегустацией Commandaria за 10 € в старом семейном доме, ср–вс, можно без записи.",
+      "lead": "Небольшая семейная винодельня в Агиос Мамасе, одной из 14 деревень Commandaria, в отреставрированном деревенском доме, который служит и этнографическим музеем. Семья поколениями возделывает здесь виноградники, а разливать вино по бутылкам начала в 2015 году, и главное вино здесь — Commandaria. Часовое знакомство с дегустацией трёх стилей стоит 10 €, небольшие группы могут прийти без записи.",
+      "visits": "Экскурсия и дегустация Commandaria, до четырёх человек можно без записи",
+      "hours": "Ср–сб 11:00–16:00 (профиль в Instagram, декабрь 2026); в FAQ винодельни — ср–вс 10:00–16:00, в описании экскурсии — 11:00–16:00; звоните заранее",
+      "price": "Introduction to Commandaria — 10 €, около часа (сайт винодельни, декабрь 2026)",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Винодельня названа в честь Ревекки, женщины, которая когда-то жила в этом доме. Семья отреставрировала дом в память о ней и перенесла туда винодельню в 2015 году — в тот же год, когда начался коммерческий розлив. Часть из примерно 10 гектаров лоз обрабатывают так давно, что никто уже не помнит, с каких пор. Комнаты внутри обставлены как музей деревенской жизни."
+          ]
+        },
+        {
+          "h": "Commandaria и сорта",
+          "p": [
+            "Commandaria — сладкое вино с PDO из 14 деревень на южных склонах Троодоса, которое делают из местных Xynisteri и Mavro. В Revecca виноград провяливают на солнце и сбраживают так, чтобы в вине осталась большая часть сахара, а потом вино не меньше двух лет выдерживают в дубе. В материале Decanter 2025 года о выходных в краю Commandaria семья описана как небольшие органические производители с виноградниками на высоте 600–800 м: виноград собирают вручную, давят в корзинном прессе, а вино выдерживают в старом европейском дубе."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Introduction to Commandaria — экскурсия с гидом по старому дому с дегустацией трёх стилей. Она проходит со среды по воскресенье, длится около часа и стоит 10 € с человека. Однако в профиле винодельни в Instagram указаны дни со среды по субботу, с 11:00 до 16:00 (декабрь 2026), так что перед поездкой в воскресенье лучше позвонить. Группы до четырёх человек могут прийти без записи; визит большой группы или в другое время нужно согласовать заранее, есть онлайн-бронирование. Можно также просто осмотреть музей или выпить что-нибудь без дегустации, есть и безалкогольные варианты.",
+            "A Day with Us, по предварительной договорённости, длится около четырёх часов и стоит 275 € плюс 20 € с человека. В программу входят обед в семейном духе, коктейли с Commandaria и знакомство с бродильней, погребом и теми работами, которые идут в этот сезон. Детям рады, но дегустации — только для взрослых. Домашние животные могут остаться во дворе; старый дом не приспособлен для инвалидных колясок."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "От Лимасола до Агиос Мамаса около 30 минут на машине. Между деревней и городом ходит автобус № 65, но рейсов немного. Машину оставляйте на бесплатной общественной парковке за церковью Агиос Мамас, а не в деревенских переулках. Tsiakkas Winery в Пелендри — примерно в 11 км к северу. Если собираетесь на несколько дегустаций, заранее договоритесь, кто будет за рулём и не будет пить, или закажите такси."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Нужно ли записываться в Revecca Winery?",
+          "a": "Если вас не больше четырёх, нет. Без записи принимают со среды по субботу по данным профиля в Instagram (декабрь 2026) и со среды по воскресенье по данным сайта, так что перед поездкой в воскресенье лучше позвонить. Большим группам стоит связаться с винодельней заранее."
+        },
+        {
+          "q": "Сколько стоит дегустация Commandaria?",
+          "a": "10 € с человека за часовую Introduction to Commandaria с дегустацией трёх стилей (сайт винодельни, декабрь 2026)."
+        },
+        {
+          "q": "Можно ли прийти с детьми?",
+          "a": "Да. Детям рады в доме и во дворе, но дегустации — только для взрослых."
+        },
+        {
+          "q": "Где припарковаться?",
+          "a": "На бесплатной общественной парковке за церковью Агиос Мамас; винодельня просит не парковаться в деревенских переулках."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Работник, наклонившись внутрь огромного глиняного кувшина для вина, чистит его в кладовой с кирпичными стенами.",
+        "DVimHUEDLGh": "Руки наполняют бутылки Commandaria 2021 года на разливочном аппарате, а позади — бочки и бутылки на стеллажах.",
+        "DU-r0DmjEBO": "Цветущий миндаль над только что обрезанными кустовыми лозами в холмах Commandaria у Агиос Мамаса."
+      },
+      "photosText": "Винодельня выкладывает свои огромные глиняные кувшины, ручной розлив Commandaria 2021 года и цветущий миндаль над зимними лозами."
+    },
+    "el": {
+      "place": "Άγιος Μάμας, χωριά της Κουμανδαρίας",
+      "kicker": "Γευσιγνωσίες Κουμανδαρίας σε αναστηλωμένο σπίτι του χωριού που είναι και λαογραφικό μουσείο",
+      "seoTitle": "Revecca Winery, Άγιος Μάμας: γευσιγνωσίες Κουμανδαρίας",
+      "desc": "Revecca Winery and Museum στον Άγιο Μάμα: ωριαία ξενάγηση και γευσιγνωσία Κουμανδαρίας με 10 € σε αναστηλωμένο σπίτι, Τετάρτη–Κυριακή, και χωρίς κράτηση.",
+      "lead": "Μικρό οικογενειακό οινοποιείο στον Άγιο Μάμα, ένα από τα 14 χωριά της Κουμανδαρίας, σε ένα αναστηλωμένο σπίτι του χωριού που λειτουργεί και ως λαογραφικό μουσείο. Η οικογένεια καλλιεργεί αμπέλια στο χωριό εδώ και γενιές και άρχισε να εμφιαλώνει το 2015, με την Κουμανδαρία στο επίκεντρο. Η ωριαία εισαγωγή, με τρεις τύπους για δοκιμή, κοστίζει 10 €, και μικρές ομάδες μπορούν να έρθουν χωρίς κράτηση.",
+      "visits": "Ξενάγηση και γευσιγνωσία Κουμανδαρίας, έως τέσσερα άτομα και χωρίς κράτηση",
+      "hours": "Τετ.–Σάβ. 11:00–16:00 (προφίλ στο Instagram, Δεκέμβριος 2026)· οι συχνές ερωτήσεις του οινοποιείου γράφουν Τετ.–Κυρ. 10:00–16:00 και η καταχώριση της ξενάγησης 11:00–16:00· τηλεφωνήστε από πριν",
+      "price": "Introduction to Commandaria 10 €, περίπου 1 ώρα (ιστότοπος οινοποιείου, Δεκέμβριος 2026)",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Το οινοποιείο πήρε το όνομά του από τη Ρεβέκκα, μια γυναίκα που έζησε κάποτε στο σπίτι· η οικογένεια το αναστήλωσε στη μνήμη της και μετέφερε εκεί το οινοποιείο το 2015, τη χρονιά που ξεκίνησε η εμφιάλωση για πώληση. Κάποια από τα περίπου 10 εκτάρια αμπέλια της καλλιεργούνται από τόσο παλιά που κανείς δεν μπορεί να το εντοπίσει. Μέσα, τα δωμάτια είναι στημένα ως μουσείο της ζωής του χωριού."
+          ]
+        },
+        {
+          "h": "Η Κουμανδαρία και οι ποικιλίες",
+          "p": [
+            "Η Κουμανδαρία είναι γλυκό κρασί ΠΟΠ από 14 χωριά στις νότιες πλαγιές του Τροόδους, από τις γηγενείς ποικιλίες Xynisteri και Mavro. Στο Revecca τα σταφύλια λιάζονται και ζυμώνονται έτσι ώστε να μένει μεγάλο μέρος της ζάχαρης, και στη συνέχεια το κρασί παλαιώνει σε δρύινο βαρέλι τουλάχιστον δύο χρόνια. Ο οδηγός του Decanter για ένα Σαββατοκύριακο Κουμανδαρίας, το 2025, περιγράφει την οικογένεια ως μικρούς βιολογικούς παραγωγούς που δουλεύουν στα 600–800 μ., τρυγούν με το χέρι, πατούν τα σταφύλια σε πιεστήριο καλαθιού και παλαιώνουν το κρασί σε παλιά ευρωπαϊκή δρυ."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Το Introduction to Commandaria είναι ξενάγηση στο παλιό σπίτι με γευσιγνωσία τριών τύπων. Γίνεται Τετάρτη έως Κυριακή, διαρκεί περίπου μία ώρα και κοστίζει 10 € το άτομο. Το προφίλ του οινοποιείου στο Instagram, πάντως, δίνει Τετάρτη έως Σάββατο, 11:00 έως 16:00 (Δεκέμβριος 2026), οπότε τηλεφωνήστε πριν από επίσκεψη την Κυριακή. Ομάδες έως τεσσάρων ατόμων μπορούν να έρθουν χωρίς κράτηση· για μεγαλύτερες ομάδες ή επισκέψεις άλλες ώρες κανονίστε από πριν, και υπάρχει ηλεκτρονική κράτηση. Μπορείτε επίσης να δείτε μόνο το μουσείο ή να πιείτε ένα ποτό χωρίς γευσιγνωσία, και υπάρχουν μη αλκοολούχες επιλογές.",
+            "Το A Day with Us, κατόπιν ραντεβού, διαρκεί περίπου τέσσερις ώρες και κοστίζει 275 € συν 20 € το άτομο. Περιλαμβάνει οικογενειακό γεύμα, κοκτέιλ με Κουμανδαρία και μια ματιά στον χώρο ζύμωσης, στο κελάρι και σε όποια δουλειά φέρνει η εποχή. Τα παιδιά είναι ευπρόσδεκτα, αλλά οι γευσιγνωσίες είναι μόνο για ενήλικες. Τα κατοικίδια μπορούν να μείνουν στην αυλή, και το παλιό σπίτι δεν είναι προσβάσιμο με αναπηρικό αμαξίδιο."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Ο Άγιος Μάμας απέχει περίπου 30 λεπτά οδήγηση από τη Λεμεσό. Το λεωφορείο 65 συνδέει το χωριό με την πόλη, αλλά τα δρομολόγια είναι λίγα. Παρκάρετε στον δωρεάν δημόσιο χώρο στάθμευσης πίσω από την εκκλησία του Αγίου Μάμαντος και όχι στα σοκάκια του χωριού. Το Tsiakkas Winery στο Πελένδρι είναι περίπου 11 χλμ. βορειότερα. Αν σκοπεύετε να κάνετε περισσότερες από μία γευσιγνωσίες, ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει ή κλείστε ταξί."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Χρειάζεται κράτηση στο Revecca Winery;",
+          "a": "Όχι για έως τέσσερα άτομα. Δέχονται επισκέπτες χωρίς κράτηση Τετάρτη έως Σάββατο σύμφωνα με το προφίλ στο Instagram (Δεκέμβριος 2026) και Τετάρτη έως Κυριακή σύμφωνα με τον ιστότοπο, οπότε τηλεφωνήστε πριν από επίσκεψη την Κυριακή. Οι μεγαλύτερες ομάδες καλό είναι να επικοινωνήσουν με το οινοποιείο από πριν."
+        },
+        {
+          "q": "Πόσο κοστίζει η γευσιγνωσία Κουμανδαρίας;",
+          "a": "10 € το άτομο για το ωριαίο Introduction to Commandaria, με τρεις τύπους για δοκιμή (ιστότοπος οινοποιείου, Δεκέμβριος 2026)."
+        },
+        {
+          "q": "Μπορούν να έρθουν παιδιά;",
+          "a": "Ναι. Τα παιδιά είναι ευπρόσδεκτα στο σπίτι και στην αυλή, αλλά οι γευσιγνωσίες είναι μόνο για ενήλικες."
+        },
+        {
+          "q": "Πού να παρκάρω;",
+          "a": "Στον δωρεάν δημόσιο χώρο στάθμευσης πίσω από την εκκλησία του Αγίου Μάμαντος· το οινοποιείο ζητά από τους επισκέπτες να μην παρκάρουν στα σοκάκια του χωριού."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Ένας εργάτης σκύβει μέσα σε ένα τεράστιο πιθάρι κρασιού για να το καθαρίσει, σε μια αποθήκη με τοίχους από τούβλα.",
+        "DVimHUEDLGh": "Χέρια γεμίζουν φιάλες Κουμανδαρίας του 2021 στο μηχάνημα εμφιάλωσης, με βαρέλια και φιάλες στα ράφια πίσω.",
+        "DU-r0DmjEBO": "Μια ανθισμένη αμυγδαλιά πάνω από φρεσκοκλαδεμένα κλήματα σε κύπελλο, στους λόφους της Κουμανδαρίας κοντά στον Άγιο Μάμα."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει τα τεράστια πιθάρια του, την εμφιάλωση της Κουμανδαρίας του 2021 με το χέρι και μια ανθισμένη αμυγδαλιά πάνω από τα χειμωνιάτικα κλήματά του."
+    },
+    "he": {
+      "place": "אגיוס מאמאס, כפרי ה־Commandaria",
+      "kicker": "טעימות Commandaria בבית כפרי משוחזר שהוא גם מוזיאון פולקלור",
+      "seoTitle": "Revecca Winery, אגיוס מאמאס: טעימות Commandaria",
+      "desc": "Revecca Winery and Museum באגיוס מאמאס: סיור וטעימת Commandaria של שעה ב־€10 בבית משפחה משוחזר, רביעי עד ראשון, אפשר בלי הזמנה.",
+      "lead": "יקב משפחתי קטן באגיוס מאמאס, אחד מ־14 כפרי ה־Commandaria, בבית כפרי משוחזר שמשמש גם מוזיאון פולקלור. המשפחה מעבדת כאן גפנים כבר דורות, והתחילה לבקבק ב־2015, עם Commandaria במרכז. ההיכרות של שעה, עם שלושה סגנונות לטעימה, עולה €10, וקבוצות קטנות יכולות להגיע בלי הזמנה.",
+      "visits": "סיור וטעימת Commandaria, אפשר להגיע בלי הזמנה עד ארבעה אנשים",
+      "hours": "רביעי–שבת 11:00–16:00 (פרופיל האינסטגרם, דצמבר 2026); בשאלות הנפוצות של היקב מופיע רביעי–ראשון 10:00–16:00, ובדף הסיור 11:00–16:00; כדאי להתקשר מראש",
+      "price": "Introduction to Commandaria €10, כשעה (אתר היקב, דצמבר 2026)",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "היקב קרוי על שם רבקה, אישה שגרה פעם בבית; המשפחה שיקמה אותו לזכרה והעבירה אליו את היקב ב־2015, השנה שבה התחיל הביקבוק המסחרי. בחלק מכ־10 ההקטרים של הגפנים שלה עובדים כבר יותר זמן ממה שמישהו זוכר. בפנים, החדרים מסודרים כמוזיאון של חיי הכפר."
+          ]
+        },
+        {
+          "h": "ה־Commandaria והענבים",
+          "p": [
+            "Commandaria היא יין מתוק בעל כינוי מקור מוגן (PDO) מ־14 כפרים על המדרונות הדרומיים של הטרודוס, שמייצרים מהזנים המקומיים Xynisteri ו־Mavro. ב־Revecca מייבשים את הענבים בשמש ומתסיסים אותם כך שחלק גדול מהסוכר נשאר, ואחר כך היין מתיישן בעץ אלון לפחות שנתיים. בסוף השבוע של ה־Commandaria של Decanter ב־2025 מתוארת המשפחה כיצרנים אורגניים בקנה מידה קטן שעובדים בגובה 600–800 מטר, קוטפים ביד, סוחטים במכבש סלים ומיישנים את היין בעץ אלון אירופי ישן."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "Introduction to Commandaria הוא סיור מודרך בבית הישן עם טעימה של שלושה סגנונות. הוא מתקיים בימים רביעי עד ראשון, נמשך כשעה ועולה €10 לאדם. עם זאת, בפרופיל האינסטגרם של היקב מופיעים הימים רביעי עד שבת, 11:00 עד 16:00 (דצמבר 2026), אז לפני ביקור ביום ראשון כדאי להתקשר. קבוצות של עד ארבעה אנשים יכולות להגיע בלי הזמנה; קבוצות גדולות יותר או ביקורים בשעות אחרות צריך לתאם מראש, ואפשר להזמין באינטרנט. אפשר גם לראות את המוזיאון או לשתות משהו בלי טעימה, ויש גם אפשרויות בלי אלכוהול.",
+            "A Day with Us, בתיאום מראש, נמשך כארבע שעות ועולה €275 ועוד €20 לאדם. הוא כולל ארוחה משפחתית, קוקטיילים של Commandaria והצצה לסככת התסיסה, למרתף ולכל עבודה שהעונה מביאה. ילדים מוזמנים, אבל הטעימות למבוגרים בלבד. חיות מחמד יכולות להישאר בחצר, והבית הישן לא נגיש לכיסאות גלגלים."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "אגיוס מאמאס נמצא כ־30 דקות נסיעה מלימסול. קו אוטובוס 65 נוסע בין הכפר לעיר, אבל התדירות מוגבלת. כדאי לחנות בחניון הציבורי החינמי שמאחורי כנסיית אגיוס מאמאס ולא בסמטאות הכפר. Tsiakkas Winery בפלנדרי נמצא כ־11 ק״מ צפונה. אם מתכננים יותר מטעימה אחת, כדאי לקבוע נהג תורן או להזמין מונית."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "צריך להזמין מראש ב־Revecca Winery?",
+          "a": "לא, עד ארבעה אנשים. לפי פרופיל האינסטגרם אפשר להגיע בלי הזמנה בימים רביעי עד שבת (דצמבר 2026), ולפי האתר בימים רביעי עד ראשון, אז לפני ביקור ביום ראשון כדאי להתקשר. קבוצות גדולות יותר צריכות לפנות ליקב מראש."
+        },
+        {
+          "q": "כמה עולה טעימת ה־Commandaria?",
+          "a": "€10 לאדם ל־Introduction to Commandaria של שעה, עם שלושה סגנונות לטעימה (אתר היקב, דצמבר 2026)."
+        },
+        {
+          "q": "אפשר לבוא עם ילדים?",
+          "a": "כן. ילדים מוזמנים לבית ולחצר, אבל הטעימות למבוגרים בלבד."
+        },
+        {
+          "q": "איפה חונים?",
+          "a": "בחניון הציבורי החינמי שמאחורי כנסיית אגיוס מאמאס; היקב מבקש מהמבקרים לא לחנות בסמטאות הכפר."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "עובד רוכן לתוך כד יין ענקי מחרס כדי לנקות אותו, במחסן שקירותיו בנויים לבנים.",
+        "DVimHUEDLGh": "ידיים ממלאות בקבוקי Commandaria משנת 2021 במכונת המילוי, ומאחור חביות ובקבוקים על מדפים.",
+        "DU-r0DmjEBO": "עץ שקד פורח מעל גפני שיח שזה עתה נגזמו, בגבעות ה־Commandaria ליד אגיוס מאמאס."
+      },
+      "photosText": "היקב מעלה את כדי החרס הענקיים שלו, ביקבוק ידני של ה־Commandaria משנת 2021 ועץ שקד פורח מעל הגפנים שלו בחורף."
+    },
+    "pl": {
+      "place": "Agios Mamas, wioski Commandarii",
+      "kicker": "Degustacje Commandarii w odnowionym wiejskim domu, który jest też muzeum etnograficznym",
+      "seoTitle": "Revecca Winery, Agios Mamas: degustacje Commandarii",
+      "desc": "Revecca Winery and Museum w Agios Mamas: godzinne zwiedzanie z degustacją Commandarii za 10 € w odnowionym rodzinnym domu, śr.–nd., także bez rezerwacji.",
+      "lead": "Mała rodzinna winiarnia w Agios Mamas, jednej z 14 wiosek Commandarii, w odnowionym wiejskim domu, który jest zarazem muzeum etnograficznym. Rodzina od pokoleń uprawia tu winorośl, a butelkować zaczęła w 2015 roku, z Commandarią w centrum uwagi. Godzinne wprowadzenie z degustacją trzech stylów kosztuje 10 €, a małe grupy mogą przyjść bez rezerwacji.",
+      "visits": "Zwiedzanie z degustacją Commandarii, do czterech osób bez rezerwacji",
+      "hours": "Śr.–sob. 11:00–16:00 (profil na Instagramie, grudzień 2026); FAQ winiarni podaje śr.–nd. 10:00–16:00, opis zwiedzania 11:00–16:00; zadzwoń wcześniej",
+      "price": "Introduction to Commandaria 10 €, około 1 godziny (strona winiarni, grudzień 2026)",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Winiarnia nosi imię Revekki, kobiety, która kiedyś mieszkała w tym domu; rodzina odnowiła go dla upamiętnienia jej i przeniosła tu winiarnię w 2015 roku, w którym zaczęło się butelkowanie na sprzedaż. Część z mniej więcej 10 hektarów winorośli uprawiana jest dłużej, niż ktokolwiek potrafi ustalić. Wnętrza urządzono jako muzeum wiejskiego życia."
+          ]
+        },
+        {
+          "h": "Commandaria i szczepy",
+          "p": [
+            "Commandaria to słodkie wino z chronioną nazwą pochodzenia z 14 wiosek na południowych zboczach Troodos, robione z rodzimych szczepów Xynisteri i Mavro. W Revecce winogrona suszy się na słońcu i fermentuje tak, by zostało w nich dużo cukru, a potem wino dojrzewa w dębie co najmniej dwa lata. Opis weekendu z Commandarią w Decanterze z 2025 roku przedstawia rodzinę jako małych ekologicznych producentów pracujących na wysokości 600–800 m, którzy zbierają ręcznie, tłoczą w prasie koszowej i leżakują wino w starym dębie europejskim."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Introduction to Commandaria to zwiedzanie starego domu z przewodnikiem i degustacją trzech stylów. Odbywa się od środy do niedzieli, trwa około godziny i kosztuje 10 € od osoby. Profil winiarni na Instagramie podaje jednak od środy do soboty, 11:00–16:00 (grudzień 2026), więc przed wizytą w niedzielę zadzwoń. Grupy do czterech osób mogą przyjść bez rezerwacji; większe grupy i wizyty w innych terminach trzeba ustalić wcześniej, można też zarezerwować online. Można również obejrzeć samo muzeum albo wypić coś bez degustacji, są też napoje bezalkoholowe.",
+            "A Day with Us, po umówieniu się, trwa około czterech godzin i kosztuje 275 € plus 20 € od osoby. Obejmuje rodzinny posiłek, koktajle z Commandarią i zajrzenie do fermentowni, piwnicy i prac, które akurat przynosi pora roku. Dzieci są mile widziane, ale degustacje są tylko dla dorosłych. Zwierzęta mogą zostać na dziedzińcu, a stary dom nie jest dostępny dla wózków."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Agios Mamas leży około 30 minut jazdy od Limassolu. Między wioską a miastem kursuje autobus 65, ale rzadko. Zaparkuj na bezpłatnym parkingu publicznym za kościołem Agios Mamas, a nie w wiejskich uliczkach. Tsiakkas Winery w Pelendri leży około 11 km na północ. Jeśli planujesz więcej niż jedną degustację, ustalcie, kto prowadzi i nie pije, albo zamów taksówkę."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy do Revecca Winery trzeba rezerwować?",
+          "a": "Nie w przypadku do czterech osób. Bez rezerwacji można przyjść od środy do soboty według profilu na Instagramie (grudzień 2026) albo od środy do niedzieli według strony, więc przed wizytą w niedzielę zadzwoń. Większe grupy powinny wcześniej skontaktować się z winiarnią."
+        },
+        {
+          "q": "Ile kosztuje degustacja Commandarii?",
+          "a": "10 € od osoby za godzinne Introduction to Commandaria z degustacją trzech stylów (strona winiarni, grudzień 2026)."
+        },
+        {
+          "q": "Czy można przyjść z dziećmi?",
+          "a": "Tak. Dzieci są mile widziane w domu i na dziedzińcu, ale degustacje są tylko dla dorosłych."
+        },
+        {
+          "q": "Gdzie zaparkować?",
+          "a": "Na bezpłatnym parkingu publicznym za kościołem Agios Mamas; winiarnia prosi, by nie parkować w wiejskich uliczkach."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Pracownik pochyla się do wnętrza ogromnego glinianego dzbana na wino, żeby go wyczyścić, w magazynie o ceglanych ścianach.",
+        "DVimHUEDLGh": "Dłonie napełniają butelki Commandarii z 2021 roku przy nalewaku, a w tle beczki i butelki na stojakach.",
+        "DU-r0DmjEBO": "Kwitnący migdałowiec nad świeżo przyciętymi krzaczastymi winoroślami na wzgórzach Commandarii koło Agios Mamas."
+      },
+      "photosText": "Winiarnia publikuje swoje ogromne gliniane dzbany, ręczne butelkowanie Commandarii z 2021 roku i kwitnący migdałowiec nad zimowymi winoroślami."
+    },
+    "de": {
+      "place": "Agios Mamas, Commandaria-Dörfer",
+      "kicker": "Commandaria-Verkostungen in einem restaurierten Dorfhaus, das zugleich Volkskundemuseum ist",
+      "seoTitle": "Revecca Winery, Agios Mamas: Commandaria-Verkostungen",
+      "desc": "Revecca Winery and Museum in Agios Mamas: einstündige Commandaria-Führung mit Verkostung für 10 € in einem restaurierten Familienhaus, Mi–So, ohne Anmeldung.",
+      "lead": "Ein kleines Familienweingut in Agios Mamas, einem der 14 Commandaria-Dörfer, in einem restaurierten Dorfhaus, das zugleich Volkskundemuseum ist. Die Familie baut hier seit Generationen Wein an und begann 2015 mit dem Abfüllen, mit Commandaria im Mittelpunkt. Die einstündige Einführung mit drei Stilen zum Probieren kostet 10 €, und kleine Gruppen können ohne Anmeldung kommen.",
+      "visits": "Commandaria-Führung und Verkostung, bis zu vier Personen ohne Anmeldung willkommen",
+      "hours": "Mi–Sa 11:00–16:00 Uhr (Instagram-Profil, Dez. 2026); die FAQ-Seite des Weinguts nennt Mi–So 10:00–16:00 Uhr, der Eintrag für die Führung 11:00–16:00 Uhr; vorher anrufen",
+      "price": "Introduction to Commandaria 10 €, etwa 1 Stunde (Website des Weinguts, Dez. 2026)",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Das Weingut ist nach Revecca benannt, einer Frau, die einst in dem Haus lebte; die Familie restaurierte es in Erinnerung an sie und verlegte das Weingut 2015 dorthin, im selben Jahr, in dem die kommerzielle Abfüllung begann. Einige ihrer rund 10 Hektar Reben werden schon länger bewirtschaftet, als sich zurückverfolgen lässt. Drinnen sind die Räume als Museum des Dorflebens eingerichtet."
+          ]
+        },
+        {
+          "h": "Commandaria und die Rebsorten",
+          "p": [
+            "Commandaria ist ein Süßwein mit geschützter Ursprungsbezeichnung aus 14 Dörfern an den Südhängen des Troodos-Gebirges, gemacht aus den heimischen Sorten Xynisteri und Mavro. Bei Revecca werden die Trauben in der Sonne getrocknet und so vergoren, dass ein Großteil des Zuckers erhalten bleibt; danach reift der Wein mindestens zwei Jahre in Eiche. Decanters Commandaria-Wochenende von 2025 beschreibt die Familie als kleine Bio-Erzeuger auf 600–800 m, die von Hand lesen, in einer Korbpresse keltern und den Wein in altem europäischem Eichenholz ausbauen."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Introduction to Commandaria ist eine Führung durch das alte Haus mit einer Verkostung von drei Stilen. Sie findet Mittwoch bis Sonntag statt, dauert etwa eine Stunde und kostet 10 € pro Person. Das Instagram-Profil des Weinguts nennt allerdings Mittwoch bis Samstag, 11:00 bis 16:00 Uhr (Dezember 2026), also vor einem Besuch am Sonntag anrufen. Gruppen bis zu vier Personen können ohne Anmeldung kommen; größere Gruppen oder Besuche zu anderen Zeiten sollten vorher vereinbart werden, und eine Online-Buchung ist möglich. Man kann auch nur das Museum ansehen oder etwas trinken, ohne zu verkosten, und es gibt alkoholfreie Getränke.",
+            "A Day with Us, nach Vereinbarung, dauert etwa vier Stunden und kostet 275 € plus 20 € pro Person. Dazu gehören ein gemeinsames Essen wie in der Familie, Commandaria-Cocktails und ein Blick in den Gärschuppen, den Keller und die Arbeit, die die Jahreszeit gerade mit sich bringt. Kinder sind willkommen, Verkostungen aber nur für Erwachsene. Haustiere dürfen im Hof bleiben, und das alte Haus ist nicht rollstuhlgerecht."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Agios Mamas liegt etwa 30 Minuten Fahrt von Limassol entfernt. Der Bus 65 fährt zwischen dem Dorf und der Stadt, aber nur selten. Am besten auf dem kostenlosen öffentlichen Parkplatz hinter der Kirche Agios Mamas parken statt in den Gassen des Dorfes. Tsiakkas Winery in Pelendri liegt etwa 11 km nördlich. Wer mehr als eine Verkostung plant, sollte einen Fahrer bestimmen, der nicht trinkt, oder ein Taxi buchen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Muss man bei Revecca Winery buchen?",
+          "a": "Nicht für bis zu vier Personen. Ohne Anmeldung sind Besucher laut Instagram-Profil von Mittwoch bis Samstag willkommen (Dezember 2026), laut Website von Mittwoch bis Sonntag, also vor einem Besuch am Sonntag anrufen. Größere Gruppen sollten sich vorher beim Weingut melden."
+        },
+        {
+          "q": "Was kostet die Commandaria-Verkostung?",
+          "a": "10 € pro Person für die einstündige Introduction to Commandaria mit drei Stilen zum Probieren (Website des Weinguts, Dezember 2026)."
+        },
+        {
+          "q": "Dürfen Kinder mitkommen?",
+          "a": "Ja. Kinder sind im Haus und im Hof willkommen, Verkostungen gibt es aber nur für Erwachsene."
+        },
+        {
+          "q": "Wo parkt man?",
+          "a": "Auf dem kostenlosen öffentlichen Parkplatz hinter der Kirche Agios Mamas; das Weingut bittet darum, nicht in den Gassen des Dorfes zu parken."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Ein Arbeiter beugt sich in einen riesigen Tonkrug für Wein, um ihn zu reinigen, in einem Lagerraum mit Ziegelwänden.",
+        "DVimHUEDLGh": "Hände füllen an der Abfüllanlage Flaschen mit Commandaria 2021, dahinter Fässer und Flaschen in Regalen.",
+        "DU-r0DmjEBO": "Ein blühender Mandelbaum über frisch geschnittenen Buschreben in den Commandaria-Hügeln bei Agios Mamas."
+      },
+      "photosText": "Das Weingut postet seine riesigen Tonkrüge, die Abfüllung der Commandaria 2021 von Hand und Mandelblüte über seinen winterlichen Reben."
+    },
+    "sv": {
+      "place": "Agios Mamas, Commandariabyarna",
+      "kicker": "Provningar av Commandaria i ett restaurerat byhus som också är folklivsmuseum",
+      "seoTitle": "Revecca Winery, Agios Mamas: provningar av Commandaria",
+      "desc": "Revecca Winery and Museum i Agios Mamas: en timmes rundtur med provning av Commandaria för 10 € i ett restaurerat familjehus, ons–sön, även utan bokning.",
+      "lead": "Ett litet familjevineri i Agios Mamas, en av de 14 Commandariabyarna, inrymt i ett restaurerat byhus som också är folklivsmuseum. Familjen har odlat vin här i generationer och började buteljera 2015, med Commandaria i centrum. Den timslånga introduktionen, med tre stilar att prova, kostar 10 €, och små sällskap kan komma utan bokning.",
+      "visits": "Rundtur och provning av Commandaria, välkommen utan bokning upp till fyra personer",
+      "hours": "Ons–lör 11.00–16.00 (Instagramprofilen, december 2026); vineriets FAQ anger ons–sön 10.00–16.00 och annonsen för rundturen 11.00–16.00; ring i förväg",
+      "price": "Introduction to Commandaria 10 €, ungefär 1 timme (vineriets webbplats, december 2026)",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Vineriet har fått sitt namn efter Revecca, en kvinna som en gång bodde i huset; familjen restaurerade det till hennes minne och flyttade vineriet dit 2015, samma år som den kommersiella buteljeringen började. En del av familjens ungefär 10 hektar vinstockar har brukats längre än någon kan spåra. Inne i huset är rummen inredda som ett museum över livet i byn."
+          ]
+        },
+        {
+          "h": "Commandaria och druvorna",
+          "p": [
+            "Commandaria är ett sött vin med skyddad ursprungsbeteckning från 14 byar på de södra sluttningarna av Troodos, gjort av de inhemska druvorna Xynisteri och Mavro. Hos Revecca torkas druvorna i solen och jäses så att mycket av sockret blir kvar, och vinet lagras sedan på ek i minst två år. Decanters artikel om en Commandariahelg 2025 beskriver familjen som småskaliga ekologiska producenter på 600–800 m, som plockar för hand, pressar i en korgpress och lagrar vinet på gamla europeiska ekfat."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Introduction to Commandaria är en guidad rundtur i det gamla huset med provning av tre stilar. Den hålls onsdag till söndag, tar ungefär en timme och kostar 10 € per person. Vineriets Instagramprofil anger däremot onsdag till lördag, 11.00–16.00 (december 2026), så ring innan du åker dit en söndag. Sällskap på upp till fyra personer kan komma utan bokning; större grupper eller besök på andra tider bör ordnas i förväg, och det går att boka på nätet. Du kan också titta på museet eller ta en drink utan provning, och det finns alkoholfria alternativ.",
+            "A Day with Us, efter överenskommelse, tar ungefär fyra timmar och kostar 275 € plus 20 € per person. I den ingår en måltid i familjestil, Commandariacocktails och en titt på jäsningsskjulet, källaren och det arbete som årstiden för med sig. Barn är välkomna, men provningarna är bara för vuxna. Husdjur får vara på innergården, och det gamla huset är inte tillgängligt med rullstol."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Agios Mamas ligger ungefär 30 minuters bilresa från Limassol. Buss 65 går mellan byn och staden, men turerna är få. Parkera på den kostnadsfria allmänna parkeringen bakom kyrkan Agios Mamas i stället för i bygränderna. Tsiakkas Winery i Pelendri ligger ungefär 11 km norrut. Om du planerar mer än en provning, kom överens om en nykter chaufför eller boka taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Behöver jag boka på Revecca Winery?",
+          "a": "Inte om ni är högst fyra personer. Enligt Instagramprofilen är ni välkomna utan bokning onsdag till lördag (december 2026), enligt webbplatsen onsdag till söndag, så ring innan ni åker dit en söndag. Större grupper bör kontakta vineriet i förväg."
+        },
+        {
+          "q": "Vad kostar provningen av Commandaria?",
+          "a": "10 € per person för den timslånga Introduction to Commandaria, med tre stilar att prova (vineriets webbplats, december 2026)."
+        },
+        {
+          "q": "Får barn följa med?",
+          "a": "Ja. Barn är välkomna i huset och på innergården, men provningarna är bara för vuxna."
+        },
+        {
+          "q": "Var parkerar jag?",
+          "a": "På den kostnadsfria allmänna parkeringen bakom kyrkan Agios Mamas; vineriet ber besökare att inte parkera i bygränderna."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "En arbetare lutar sig ner i en jättelik lerkruka för vin för att rengöra den, i ett förråd med tegelväggar.",
+        "DVimHUEDLGh": "Händer fyller flaskor med Commandaria från 2021 vid tappmaskinen, med fat och flaskor i ställ bakom.",
+        "DU-r0DmjEBO": "Ett blommande mandelträd över nyss beskurna vinstockar i buskform i Commandariakullarna nära Agios Mamas."
+      },
+      "photosText": "Vineriet lägger upp sina jättelika lerkrukor, buteljeringen för hand av 2021 års Commandaria och mandelblom över sina vinstockar på vintern."
+    },
+    "ro": {
+      "place": "Agios Mamas, satele de Commandaria",
+      "kicker": "Degustări de Commandaria într-o casă de sat restaurată, care e și muzeu etnografic",
+      "seoTitle": "Revecca Winery, Agios Mamas: degustări de Commandaria",
+      "desc": "Revecca Winery and Museum din Agios Mamas: tur și degustare de Commandaria de o oră, la 10 €, într-o casă de familie restaurată, de miercuri până duminică.",
+      "lead": "O cramă mică de familie în Agios Mamas, unul dintre cele 14 sate de Commandaria, într-o casă de sat restaurată care e totodată muzeu etnografic. Familia lucrează aici vița de generații și a început să îmbutelieze în 2015, cu Commandaria în centrul atenției. Introducerea de o oră, cu trei stiluri de degustat, costă 10 €, iar grupurile mici pot veni fără rezervare.",
+      "visits": "Tur și degustare de Commandaria; grupurile de până la patru pot veni fără rezervare",
+      "hours": "Miercuri–sâmbătă 11:00–16:00 (profilul de Instagram, decembrie 2026); întrebările frecvente ale cramei dau miercuri–duminică 10:00–16:00, iar fișa turului 11:00–16:00; sună dinainte",
+      "price": "Introduction to Commandaria 10 €, circa 1 oră (site-ul cramei, decembrie 2026)",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Crama își ia numele de la Revecca, o femeie care a locuit cândva în casă; familia a restaurat-o în memoria ei și a mutat crama aici în 2015, anul în care a început îmbutelierea comercială. Unele dintre cele circa 10 hectare de vie sunt lucrate de mai multă vreme decât își poate aminti cineva. Înăuntru, camerele sunt amenajate ca un muzeu al vieții de la sat."
+          ]
+        },
+        {
+          "h": "Commandaria și soiurile",
+          "p": [
+            "Commandaria este un vin dulce DOP din 14 sate de pe versanții sudici ai munților Troodos, făcut din soiurile autohtone Xynisteri și Mavro. La Revecca, strugurii se usucă la soare și fermentează astfel încât să rămână mult zahăr, iar vinul se învechește apoi cel puțin doi ani în stejar. Ghidul Decanter pentru un weekend de Commandaria, din 2025, descrie familia ca producători organici, la scară mică, care lucrează la 600–800 m, culeg manual, presează cu o presă cu coș și învechesc vinul în stejar european vechi."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Introduction to Commandaria este un tur ghidat al casei vechi, cu o degustare de trei stiluri. Are loc de miercuri până duminică, durează circa o oră și costă 10 € de persoană. Profilul de Instagram al cramei dă însă de miercuri până sâmbătă, 11:00–16:00 (decembrie 2026), așa că sună înainte de o vizită duminica. Grupurile de până la patru persoane pot veni fără rezervare; grupurile mai mari sau vizitele în alte momente trebuie aranjate dinainte, iar rezervarea online e disponibilă. Poți și doar să vezi muzeul sau să bei ceva fără degustare, iar pentru cine nu bea există și variante fără alcool.",
+            "A Day with Us, cu programare, durează circa patru ore și costă 275 € plus 20 € de persoană. Include o masă în familie, cocktailuri cu Commandaria și o privire în șopronul de fermentare, în pivniță și la lucrările pe care le aduce sezonul. Copiii sunt bineveniți, dar degustările sunt doar pentru adulți. Animalele de companie pot sta în curte, iar casa veche nu este accesibilă cu scaunul cu rotile."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Agios Mamas e la circa 30 de minute cu mașina de Limassol. Autobuzul 65 circulă între sat și oraș, dar cursele sunt puține. Parchează în parcarea publică gratuită din spatele bisericii Agios Mamas, nu pe ulițele satului. Tsiakkas Winery, în Pelendri, e la circa 11 km spre nord. Dacă plănuiești mai multe degustări, alege dinainte un șofer desemnat sau rezervă un taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Trebuie să rezerv la Revecca Winery?",
+          "a": "Nu, dacă sunteți cel mult patru. Poți veni fără rezervare de miercuri până sâmbătă, după profilul de Instagram (decembrie 2026), sau de miercuri până duminică, după site, așa că sună înainte de o vizită duminica. Grupurile mai mari ar trebui să contacteze crama dinainte."
+        },
+        {
+          "q": "Cât costă degustarea de Commandaria?",
+          "a": "10 € de persoană pentru Introduction to Commandaria, de o oră, cu trei stiluri de degustat (site-ul cramei, decembrie 2026)."
+        },
+        {
+          "q": "Pot veni copiii?",
+          "a": "Da. Copiii sunt bineveniți în casă și în curte, dar degustările sunt doar pentru adulți."
+        },
+        {
+          "q": "Unde parchez?",
+          "a": "În parcarea publică gratuită din spatele bisericii Agios Mamas; crama îi roagă pe vizitatori să nu parcheze pe ulițele satului."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Un muncitor aplecat într-un vas uriaș de lut pentru vin, ca să-l curețe, într-o magazie cu pereți de cărămidă.",
+        "DVimHUEDLGh": "Mâini care umplu sticle de Commandaria 2021 la mașina de îmbuteliat, cu butoaie și sticle în rafturi în fundal.",
+        "DU-r0DmjEBO": "Un migdal înflorit deasupra unor butuci în tufă proaspăt tăiați, pe dealurile zonei Commandaria, lângă Agios Mamas."
+      },
+      "photosText": "Crama postează vasele ei uriașe de lut, îmbutelierea manuală a Commandariei 2021 și migdali înfloriți deasupra viilor ei iarna."
+    },
+    "fr": {
+      "place": "Agios Mamas, villages de la Commandaria",
+      "kicker": "Des dégustations de Commandaria dans une maison de village restaurée qui est aussi un musée des traditions",
+      "seoTitle": "Revecca Winery, Agios Mamas : dégustations de Commandaria",
+      "desc": "Revecca Winery and Museum, Agios Mamas : 1 h de visite-dégustation de Commandaria à 10 € dans une maison restaurée, du mercredi au dimanche, sans rendez-vous.",
+      "lead": "Un petit domaine familial à Agios Mamas, l'un des 14 villages de la Commandaria, installé dans une maison de village restaurée qui sert aussi de musée des traditions. La famille cultive la vigne ici depuis des générations et a commencé à embouteiller en 2015, avec la Commandaria au centre. L'introduction d'une heure, avec trois styles à goûter, coûte 10 €, et les petits groupes peuvent venir sans réservation.",
+      "visits": "Visite et dégustation de Commandaria, sans réservation jusqu'à quatre personnes",
+      "hours": "Du mercredi au samedi, 11 h–16 h (profil Instagram, décembre 2026) ; la FAQ du domaine indique du mercredi au dimanche, 10 h–16 h, et la fiche de la visite 11 h–16 h ; appelez avant",
+      "price": "Introduction to Commandaria 10 €, environ 1 h (site du domaine, décembre 2026)",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "Le domaine tient son nom de Revecca, une femme qui vivait autrefois dans la maison ; la famille l'a restaurée en sa mémoire et y a installé le domaine en 2015, l'année où a commencé l'embouteillage commercial. Une partie de ses quelque 10 hectares de vignes est cultivée depuis si longtemps que personne n'en connaît l'origine. À l'intérieur, les pièces sont aménagées en musée de la vie au village."
+          ]
+        },
+        {
+          "h": "La Commandaria et ses cépages",
+          "p": [
+            "La Commandaria est un vin doux AOP de 14 villages des versants sud du Troodos, élaboré à partir des cépages indigènes Xynisteri et Mavro. Chez Revecca, le raisin est séché au soleil puis fermenté de façon à garder une bonne partie du sucre, et le vin vieillit ensuite au moins deux ans en fût de chêne. Le week-end Commandaria de Decanter, en 2025, présente la famille comme de petits producteurs bio travaillant entre 600 et 800 m, qui vendangent à la main, pressent dans un pressoir à panier et élèvent le vin dans du vieux chêne européen."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "Introduction to Commandaria est une visite guidée de la vieille maison avec une dégustation de trois styles. Elle a lieu du mercredi au dimanche, dure environ une heure et coûte 10 € par personne. Le profil Instagram du domaine indique toutefois du mercredi au samedi, de 11 h à 16 h (décembre 2026) : appelez avant de venir un dimanche. Les groupes jusqu'à quatre personnes peuvent venir sans réservation ; les groupes plus nombreux, ou les visites à d'autres moments, s'organisent à l'avance, et la réservation en ligne est possible. On peut aussi simplement voir le musée ou prendre un verre sans dégustation, et il existe des boissons sans alcool.",
+            "A Day with Us, sur rendez-vous, dure environ quatre heures et coûte 275 € plus 20 € par personne. La journée comprend un repas en famille, des cocktails à la Commandaria et un passage par le hangar de fermentation, la cave et les travaux de la saison. Les enfants sont les bienvenus, mais les dégustations sont réservées aux adultes. Les animaux peuvent rester dans la cour, et la vieille maison n'est pas accessible en fauteuil roulant."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Agios Mamas est à environ 30 minutes de route de Limassol. Le bus 65 relie le village à la ville, mais les passages sont rares. Garez-vous au parking public gratuit derrière l'église d'Agios Mamas plutôt que dans les ruelles du village. Tsiakkas Winery, à Pelendri, est à environ 11 km au nord. Si vous prévoyez plusieurs dégustations, désignez un conducteur qui ne boit pas ou réservez un taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Faut-il réserver chez Revecca Winery ?",
+          "a": "Pas jusqu'à quatre personnes. On peut venir sans réservation du mercredi au samedi selon le profil Instagram (décembre 2026), du mercredi au dimanche selon le site : appelez avant de venir un dimanche. Les groupes plus nombreux doivent contacter le domaine à l'avance."
+        },
+        {
+          "q": "Combien coûte la dégustation de Commandaria ?",
+          "a": "10 € par personne pour l'Introduction to Commandaria d'une heure, avec trois styles à goûter (site du domaine, décembre 2026)."
+        },
+        {
+          "q": "Peut-on venir avec des enfants ?",
+          "a": "Oui. Les enfants sont les bienvenus dans la maison et la cour, mais les dégustations sont réservées aux adultes."
+        },
+        {
+          "q": "Où se garer ?",
+          "a": "Au parking public gratuit derrière l'église d'Agios Mamas ; le domaine demande aux visiteurs de ne pas se garer dans les ruelles du village."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Un ouvrier penché dans une jarre à vin géante en terre cuite pour la nettoyer, dans une réserve aux murs de brique.",
+        "DVimHUEDLGh": "Des mains remplissent des bouteilles de Commandaria 2021 à la tireuse, avec des fûts et des bouteilles en casier en arrière-plan.",
+        "DU-r0DmjEBO": "Un amandier en fleurs au-dessus de ceps en gobelet fraîchement taillés, dans les collines de la Commandaria près d'Agios Mamas."
+      },
+      "photosText": "Le domaine publie ses jarres géantes en terre cuite, la mise en bouteille à la main de la Commandaria 2021 et des amandiers en fleurs au-dessus de ses vignes en hiver."
+    },
+    "hu": {
+      "place": "Agios Mamas, Commandaria-falvak",
+      "kicker": "Commandaria-kóstolók egy felújított falusi házban, amely néprajzi múzeum is",
+      "seoTitle": "Revecca Winery, Agios Mamas: Commandaria-kóstolók",
+      "desc": "Revecca Winery and Museum, Agios Mamas: egyórás Commandaria-túra kóstolóval 10 €-ért, felújított családi házban, szerdától vasárnapig, bejelentkezés nélkül is.",
+      "lead": "Kis családi pincészet Agios Mamas faluban, a 14 Commandaria-falu egyikében, egy felújított falusi házban, amely néprajzi múzeumként is működik. A család nemzedékek óta műveli itt a szőlőt, 2015-ben kezdett palackozni, és nála a Commandaria áll a középpontban. Az egyórás bevezető három stílus kóstolójával 10 €, kis csoportok bejelentkezés nélkül is jöhetnek.",
+      "visits": "Commandaria-túra és kóstoló, legfeljebb négy főig bejelentkezés nélkül is",
+      "hours": "Szerdától szombatig 11:00–16:00 (Instagram-profil, 2026. december); a pincészet GYIK-oldala szerint szerdától vasárnapig 10:00–16:00, a túra adatlapja szerint 11:00–16:00; előtte érdemes telefonálni",
+      "price": "Introduction to Commandaria 10 €, kb. 1 óra (a pincészet honlapja, 2026. december)",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "A pincészet nevét Reveccáról kapta, egy asszonyról, aki egykor a házban élt; a család az ő emlékére újította fel az épületet, és 2015-ben, a kereskedelmi palackozás kezdetének évében ide költöztette a pincészetet. Mintegy 10 hektárnyi szőlőjük egy részét régebb óta művelik, mint ameddig bárki vissza tudná követni. Belül a szobákat a falusi életet bemutató múzeumként rendezték be."
+          ]
+        },
+        {
+          "h": "A Commandaria és a szőlőfajták",
+          "p": [
+            "A Commandaria oltalom alatt álló eredetmegjelölésű (PDO) édes bor, amely a Troodosz déli lejtőinek 14 falujában készül az őshonos Xynisteri és Mavro szőlőből. A Revecca pincészetben a szőlőt napon szárítják, és úgy erjesztik, hogy a cukor nagy része megmaradjon, majd a bor legalább két évig tölgyfahordóban érlelődik. A Decanter 2025-ös, Commandaria-hétvégét ajánló cikke a családot kis léptékű, ökológiai termelőként írja le, akik 600–800 m magasan dolgoznak, kézzel szüretelnek, kosaras présben préselnek, és régi európai tölgyfahordókban érlelik a bort."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "Az Introduction to Commandaria vezetett túra a régi házban, három stílus kóstolójával. Szerdától vasárnapig tartják, körülbelül egy óráig tart, és fejenként 10 €-ba kerül. A pincészet Instagram-profilja viszont szerdától szombatig, 11:00 és 16:00 között ad meg nyitvatartást (2026. december), ezért vasárnapi látogatás előtt telefonáljon. Legfeljebb négyfős csoportok bejelentkezés nélkül is jöhetnek; nagyobb csoportoknak vagy más időpontokra előre kell egyeztetni, és online foglalás is lehetséges. A múzeum kóstoló nélkül is megtekinthető, egy italra is be lehet ülni, és alkoholmentes választék is van.",
+            "Az előzetes egyeztetéssel elérhető A Day with Us körülbelül négyórás, ára 275 € plusz fejenként 20 €. Része egy családias étkezés, Commandaria-koktélok, valamint bepillantás az erjesztő színbe, a pincébe és az évszakhoz tartozó munkákba. Gyerekeket szívesen látnak, de a kóstolók csak felnőtteknek szólnak. A háziállatok az udvaron maradhatnak, a régi ház pedig kerekesszékkel nem akadálymentes."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "Agios Mamas Limassolból körülbelül 30 perc autóval. A falu és a város között a 65-ös busz jár, de ritkán. Ne a falu szűk utcáiban parkoljon, hanem az Agios Mamas-templom mögötti ingyenes nyilvános parkolóban. A Pelendri faluban működő Tsiakkas Winery körülbelül 11 km-re északra van. Ha több kóstolót is tervez, előre egyezzenek meg egy sofőrben, aki nem iszik, vagy rendeljen taxit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kell foglalni a Revecca pincészetbe?",
+          "a": "Legfeljebb négy főnek nem. Bejelentkezés nélkül az Instagram-profil szerint szerdától szombatig (2026. december), a honlap szerint szerdától vasárnapig fogadnak, ezért vasárnapi látogatás előtt telefonáljon. Nagyobb csoportok előre vegyék fel a kapcsolatot a pincészettel."
+        },
+        {
+          "q": "Mennyibe kerül a Commandaria-kóstoló?",
+          "a": "Az egyórás Introduction to Commandaria fejenként 10 €, három stílus kóstolójával (a pincészet honlapja, 2026. december)."
+        },
+        {
+          "q": "Jöhetnek gyerekek?",
+          "a": "Igen. A gyerekeket szívesen látják a házban és az udvaron, de a kóstolók csak felnőtteknek szólnak."
+        },
+        {
+          "q": "Hol lehet parkolni?",
+          "a": "Az Agios Mamas-templom mögötti ingyenes nyilvános parkolóban; a pincészet arra kéri a látogatókat, hogy ne a falu szűk utcáiban parkoljanak."
+        }
+      ],
+      "posts": {
+        "DazwhawjIHI": "Egy munkás egy óriási boros agyagedénybe hajol, hogy kitisztítsa, egy téglafalú raktárhelyiségben.",
+        "DVimHUEDLGh": "Kezek töltik a 2021-es Commandaria palackjait a töltőgépnél, háttérben hordókkal és polcokon sorakozó palackokkal.",
+        "DU-r0DmjEBO": "Virágzó mandulafa frissen metszett bakművelésű tőkék fölött a Commandaria-vidék dombjain, Agios Mamas mellett."
+      },
+      "photosText": "A pincészet óriási agyagedényeit, a 2021-es Commandaria kézi palackozását és a téli tőkéi fölött virágzó mandulafát posztolja."
     }
   }
 }

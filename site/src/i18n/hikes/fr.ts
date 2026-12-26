@@ -115,6 +115,8 @@ export const hikesFr = {
       desc: "Une boucle de 9 km depuis Psilo Dentro, au-dessus de Pano Platres, qui monte jusqu'à la crête de Pouziaris et redescend, avec environ 500 m d'écart entre ses points le plus bas et le plus haut. Le premier kilomètre traverse des pins de Calabre ; plus haut, le sentier passe dans une haute forêt dense de pins noirs.",
       see: ["Des forêts de pins de Calabre et de pins noirs", "Des vues panoramiques vers la côte sud depuis les points les plus hauts", "La liaison avec le sentier Kalidonia près de Psilo Dentro"],
       tip: `${WINTER} Le départ se trouve là où la piste forestière Platres – Mesa Potamos rejoint la route Moniatis – Platres – Troodos. Montées et descentes raides, pas d'eau potable ; idéal de mars à novembre.`,
+      photos: "Un club de randonnée et deux randonneurs publient la boucle : une halte en groupe à un abri au sommet d'une colline, la forêt de pins et un point de vue rocheux.",
+      posts: { "DgErY1wCPtG": "Un grand groupe d'un club de randonnée sous les pins, puis en pause à un abri au sommet d'une colline, avec une vue dégagée.", "DOLRH06DXAR": "Un randonneur se repose sur un rocher sous de grands pins et des chênes, sur la boucle forestière.", "DNQCMHRo5QL": "Un randonneur à côté d'un affleurement rocheux déchiqueté, avec derrière lui les collines qui ondulent jusqu'à la côte." },
     },
     "madari-ridge-loop": {
       name: "Boucle de la crête de Madari",
@@ -156,6 +158,8 @@ export const hikesFr = {
       desc: "Une boucle de 3 km qui part de la route de l'aire de pique-nique de Kampos tou Livadiou, à 1,5 km de la place de Troodos en direction de Karvounas. Elle passe devant de nombreux pins noirs très anciens et rejoint les sentiers Livadi et Mnimata Piskopon.",
       see: ["Des pins noirs plusieurs fois centenaires", "Des fourrés de genévriers", "Des vues sur la vallée de la Solea", "L'aire de pique-nique de Kampos tou Livadiou"],
       tip: `${WINTER} Au début, le sentier croise des pistes forestières : suivez les panneaux. Pas d'eau potable ; idéal de mars à novembre.`,
+      photos: "Le reel d'un guide local sur les petites maisons de gnomes de la boucle, et la vue d'un randonneur sur les vallées de pins.",
+      posts: { "DgcaWSQoh5m": "De minuscules maisons de gnomes en bois parmi les pins, à Gnomes Hill, une petite surprise sur la boucle.", "DgGFnVrkYe_": "Un randonneur contemple depuis le sentier les vallées couvertes de pins, tandis que des nuages bas arrivent." },
     },
     "mnimata-piskopon": {
       name: "Sentier Mnimata Piskopon",
@@ -170,6 +174,8 @@ export const hikesFr = {
       desc: "Une descente de 9 km et de près de 800 m de dénivelé depuis la source de la rivière Karkotis, 1 km avant la place de Troodos sur la route de Karvounas, jusqu'à l'église d'Agios Nikolaos tis Stegis, en bas de la vallée. De là, vous pouvez continuer à pied sur environ 3 km par la route jusqu'à Kakopetria.",
       see: ["La source de la rivière Karkotis", "Une forêt intacte dans la vallée de la Karkotis", "La mine de chrome fermée", "L'église peinte d'Agios Nikolaos tis Stegis, du XIe siècle, classée par l'UNESCO"],
       tip: `${WINTER} Une descente raide en aller simple, avec de fréquents passages de ruisseau : prévoyez qu'on vienne vous chercher en bas. Pas d'eau potable.`,
+      photos: "Des randonneurs publient la descente : un reel sous la pluie le long du lit du ruisseau, les crêtes couvertes de pins et le fond de vallée ensoleillé.",
+      posts: { "DghOfH_h0zm": "Des randonneurs en ponchos de pluie avancent avec précaution dans le lit rocheux d'un ruisseau, au fond d'une vallée de pins dans la brume.", "DfxEVnciiFF": "Des crêtes couvertes de pins et des pentes rocheuses le long de la vallée, en descendant vers Agios Nikolaos.", "DQSJ6sNDApZ": "Une vallée ensoleillée au ruisseau caillouteux, bordée de grands pins, vue depuis le sentier vers l'aval." },
     },
     "prodromos-dam-stavroulia": {
       name: "Sentier Barrage de Prodromos – Stavroulia",

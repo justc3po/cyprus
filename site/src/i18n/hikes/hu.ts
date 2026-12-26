@@ -117,6 +117,8 @@ export const hikesHu = {
       desc: "9 km-es körút a Pano Platres falu fölötti Psilo Dentro nevű helytől fel a Pouziaris-gerincre és vissza; legalacsonyabb és legmagasabb pontja között kb. 500 m a szintkülönbség. Az első kilométer kalábriai fenyvesben halad, feljebb sűrű, magas feketefenyő-erdőn vezet át.",
       see: ["Kalábriai fenyő- és feketefenyő-erdő", "Panorámás kilátás a déli partra a legmagasabb pontokról", "Csatlakozás a Kalidonia tanösvényhez Psilo Dentro közelében"],
       tip: `${WINTER} A kiindulópont ott van, ahol a Platres – Mesa Potamos erdei út a Moniatis – Platres – Troodos útba torkollik. Meredek emelkedők és lejtők, ivóvíz nincs; márciustól novemberig a legjobb.`,
+      photos: "Egy túraegyesület és két túrázó posztolja a körutat: a csoport pihenőjét egy dombtetői esőbeállónál, a fenyőerdőt és egy sziklás kilátópontot.",
+      posts: { "DgErY1wCPtG": "Egy túraegyesület nagy csoportja a fenyők alatt, majd pihenő egy dombtetői esőbeállónál, széles kilátással.", "DOLRH06DXAR": "Egy túrázó pihen egy sziklán magas fenyők és tölgyek alatt, az erdei körúton.", "DNQCMHRo5QL": "Egy túrázó egy csipkés sziklakibúvás mellett, mögötte a part felé hullámzó dombokkal." },
     },
     "madari-ridge-loop": {
       name: "Madari-gerinc körút",
@@ -158,6 +160,8 @@ export const hikesHu = {
       desc: "3 km-es körút, amely a Kampos tou Livadiou piknikezőhelyhez vezető útról ágazik le, a Troodos tértől 1,5 km-re Karvounas felé. Sok nagyon öreg feketefenyő mellett halad el, és csatlakozik a Livadi és a Mnimata Piskopon tanösvényhez.",
       see: ["Több száz éves feketefenyők", "Borókabozótok", "Kilátás a Solea-völgyre", "A Kampos tou Livadiou piknikezőhely"],
       tip: `${WINTER} Az elején az ösvény erdei utakat keresztez, ezért kövesse a táblákat. Ivóvíz nincs; márciustól novemberig a legjobb.`,
+      photos: "Egy helyi túravezető reelje a körút kis törpeházikóiról és egy túrázó kilátása a fenyves völgyekre.",
+      posts: { "DgcaWSQoh5m": "Apró fa törpeházikók a fenyők között a Gnomes Hill nevű helyen, kis meglepetés a körúton.", "DgGFnVrkYe_": "Egy túrázó az ösvényről nézi a fenyővel borított völgyeket, miközben alacsony felhők gördülnek be." },
     },
     "mnimata-piskopon": {
       name: "Mnimata Piskopon tanösvény",
@@ -172,6 +176,8 @@ export const hikesHu = {
       desc: "9 km-es, csaknem 800 m szintkülönbségű ereszkedő a Karkotis folyó forrásától, amely a Karvounas felé vezető úton 1 km-rel a Troodos tér előtt van, le a völgyön az Agios Nikolaos tis Stegis templomig. Innen kb. 3 km-t lehet még gyalogolni az úton Kakopetria faluig.",
       see: ["A Karkotis folyó forrása", "Érintetlen erdő a Karkotis-völgyben", "A bezárt krómbánya", "Az Agios Nikolaos tis Stegis 11. századi festett temploma, UNESCO-világörökségi helyszín"],
       tip: `${WINTER} Meredek, egyirányú ereszkedő gyakori patakátkelésekkel, ezért érdemes megszervezni, hogy lent autóval várják. Ivóvíz nincs.`,
+      photos: "Túrázók posztolják az ereszkedőt: egy esős reelt a patakmeder mentén, a fenyővel borított gerinceket és a napos völgytalpat.",
+      posts: { "DghOfH_h0zm": "Esőponcsós túrázók óvatosan haladnak egy köves patakmederben, egy ködös fenyves völgyben.", "DfxEVnciiFF": "Fenyővel borított gerincek és sziklás lejtők a völgy mentén, lefelé menet Agios Nikolaos irányába.", "DQSJ6sNDApZ": "Napos, köves patakvölgy magas fenyőkkel szegélyezve, lefelé nézve az ösvényen." },
     },
     "prodromos-dam-stavroulia": {
       name: "Prodromos-gát – Stavroulia tanösvény",

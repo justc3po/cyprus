@@ -31,7 +31,29 @@
   "site": "https://sterna-winery.com/",
   "phone": "+357 99 170699",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "Dgrs6UsT_23",
+      "by": "sterna_winery_1995",
+      "date": "2026-12-08",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DgZfY_GBIli",
+      "by": "sterna_winery_1995",
+      "date": "2026-12-01",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DgR87y7hQv0",
+      "by": "sterna_winery_1995",
+      "date": "2026-11-28",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -116,8 +138,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dgrs6UsT_23": "A drone view over rows of vines and a winding lane on the Kathikas plateau under a cloudy sky.",
+        "DgZfY_GBIli": "Bottles racked in the niches of a rock-cut cellar, with a text overlay for Maratheftiko Day.",
+        "DgR87y7hQv0": "A wooden table at the winery laid with a cheese and charcuterie board, salad and bread."
+      },
+      "photosText": "The winery posts a drone view of its Kathikas vineyards, bottles in its rock-cut cellar and a shared table laid with a food board.",
       "faq": [
         {
           "q": "Do I need to book at Sterna Winery?",
@@ -134,6 +160,573 @@
         {
           "q": "Is Sterna open on Sundays?",
           "a": "The winery's site gives Monday to Saturday hours only, so plan your visit for a weekday or Saturday."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Катикас, Лаона – Акамас, на высоте 650–700 м",
+      "kicker": "Семейная винодельня в Катикасе с винным музеем и погребом в старой пещере",
+      "seoTitle": "Sterna Winery, Катикас: дегустации, музей и пещера",
+      "desc": "Sterna Winery в Катикасе, Пафос: семейная бутиковая винодельня с 1995 года — винный музей, погреб в пещере, дегустации с закусками, можно без записи.",
+      "lead": "Бутиковая винодельня сразу за Катикасом, которой с 1995 года управляет семья Хрисанфу. Кроме дегустационного зала здесь есть небольшой музей старых винодельческих инструментов и пещера — одна из многих вокруг винодельни, — где до сих пор выдерживают вино. В часы работы можно зайти без записи; группам больше десяти человек лучше сначала позвонить.",
+      "visits": "Дегустации с закусками, музей и погреб в пещере; можно без записи",
+      "hours": "Пн–сб 08:00–17:00 (сайт, декабрь 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Семья Хрисанфу основала Sterna в 1995 году, а сейчас ею руководит второе поколение — Менелаос и Йотис Хрисанфу. Название отсылает к старым колодцам, в которые жители деревни собирали воду, а сама винодельня стоит на старых источниках сразу за Катикасом. По данным Cyprus Mail, хозяйство занимает 55 гектаров и окружено 31 пещерой, одна из которых до сих пор служит для хранения вина.",
+            "Семья построила современную винодельню с погребами с контролем температуры, а потом добавила дегустационный зал и центр для гостей из камня, дерева и терракоты в духе деревенского дома."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "Sterna выращивает местные и международные сорта бок о бок. В списке дегустационного зала в декабре 2026 года было шесть белых, два красных и одно розовое: Koralli Xynisteri, Spourtiko и Morokanella из серии Akamas, Assyrtiko, Sauvignon Blanc и Sémillon; купажи Shiraz–Cabernet Sauvignon и Merlot–Maratheftiko; и розовое из Syrah. Отдельная серия Artist Series включает Pinot Noir, Chardonnay и Nebbiolo.",
+            "В апреле 2026 года Cyprus Mail приводила цены бутылок от 7,50 € за белое и красное Koralli до 16 € за Assyrtiko и Morokanella."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Визит состоит из трёх частей: дегустационный зал среди лоз, музей старого оборудования и инструментов, где показано, как раньше делали вино, и погреб в пещере, которой, по словам винодельни, 3000 лет. На экскурсиях с гидом рассказывают обо всём пути от лозы до бутылки. К вину можно заказать тарелки местных сыров и мясных деликатесов с салатом или горячий сэндвич, а в магазине продают оливковое масло, мёд и местные продукты.",
+            "На сайте указаны часы работы с понедельника по субботу, с 08:00 до 17:00 (декабрь 2026). Можно зайти без записи; группам больше десяти человек нужно забронировать визит по телефону 99 170699 или 97 690231. Цен на дегустации на сайте нет."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Винодельня находится по адресу Sternas 50 на краю Катикаса, на винном маршруте Лаона – Акамас. Сайт советует ехать на такси или автобусе из Пафоса или Полиса. Vasilikon Winery — в той же деревне; если собираетесь в обе, позаботьтесь о водителе, который не будет пить."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Вид с дрона на ряды лоз и извилистую дорожку на плато Катикаса под облачным небом.",
+        "DgZfY_GBIli": "Бутылки в нишах высеченного в скале погреба и надпись ко Дню Maratheftiko.",
+        "DgR87y7hQv0": "Деревянный стол в винодельне, накрытый доской с сырами и мясными деликатесами, салатом и хлебом."
+      },
+      "photosText": "Винодельня выкладывает вид с дрона на свои виноградники в Катикасе, бутылки в высеченном в скале погребе и общий стол с доской закусок.",
+      "faq": [
+        {
+          "q": "Нужно ли записываться в Sterna Winery?",
+          "a": "Нет, можно зайти с понедельника по субботу с 08:00 до 17:00. Группам больше десяти человек нужно забронировать визит по телефону."
+        },
+        {
+          "q": "Что в винном музее Sterna?",
+          "a": "Старое винодельческое оборудование и инструменты со стендами о том, как виноград превращается в вино, а также погреб в пещере, где вино выдерживают до сих пор."
+        },
+        {
+          "q": "Можно ли поесть в Sterna?",
+          "a": "Да, к дегустации подают тарелки местных сыров и мясных деликатесов с салатом или горячий сэндвич."
+        },
+        {
+          "q": "Открыта ли Sterna по воскресеньям?",
+          "a": "На сайте винодельни указаны часы только с понедельника по субботу, так что планируйте визит на будний день или субботу."
+        }
+      ]
+    },
+    "el": {
+      "place": "Κάθικας, Λαόνα – Ακάμα, στα 650–700 μ.",
+      "kicker": "Οικογενειακό οινοποιείο στην Κάθικα με μουσείο κρασιού και κάβα σε παλιά σπηλιά",
+      "seoTitle": "Sterna Winery, Κάθικας: γευσιγνωσίες, μουσείο και σπηλιά",
+      "desc": "Sterna Winery στην Κάθικα της Πάφου: οικογενειακό boutique οινοποιείο από το 1995 με μουσείο κρασιού, κάβα σε σπηλιά, γευσιγνωσίες με πιατέλες, χωρίς κράτηση.",
+      "lead": "Boutique οινοποιείο της οικογένειας Χρυσάνθου λίγο έξω από την Κάθικα, από το 1995. Εκτός από την αίθουσα γευσιγνωσίας, υπάρχει ένα μικρό μουσείο με παλιά εργαλεία οινοποίησης και μια σπηλιά, μία από τις πολλές γύρω από το οινοποιείο, που χρησιμοποιείται ακόμη για την παλαίωση του κρασιού. Μπορείτε να περάσετε χωρίς κράτηση τις ώρες λειτουργίας· ομάδες άνω των δέκα ατόμων καλό είναι να τηλεφωνήσουν πρώτα.",
+      "visits": "Γευσιγνωσίες με πιατέλες, μουσείο και κάβα σε σπηλιά· χωρίς κράτηση",
+      "hours": "Δευτ.–Σάβ. 08:00–17:00 (ιστότοπος, Δεκέμβριος 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Η οικογένεια Χρυσάνθου ίδρυσε το Sterna το 1995, και σήμερα το διευθύνει η δεύτερη γενιά, ο Μενέλαος και ο Γιώτης Χρυσάνθου. Το όνομα παραπέμπει στις παλιές στέρνες όπου οι χωριανοί μάζευαν το νερό, και το οινοποιείο είναι χτισμένο πάνω σε παλιές πηγές λίγο έξω από την Κάθικα. Σύμφωνα με την Cyprus Mail, το κτήμα καλύπτει 55 εκτάρια και το περιβάλλουν 31 σπηλιές, μία από τις οποίες χρησιμοποιείται ακόμη για την αποθήκευση κρασιού.",
+            "Η οικογένεια έχτισε ένα σύγχρονο οινοποιείο με κάβες ελεγχόμενης θερμοκρασίας και στη συνέχεια πρόσθεσε αίθουσα γευσιγνωσίας και κέντρο επισκεπτών από πέτρα, ξύλο και τερακότα, στο ύφος ενός χωριάτικου σπιτιού."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Το Sterna καλλιεργεί ντόπιες και διεθνείς ποικιλίες δίπλα δίπλα. Ο κατάλογος της αίθουσας γευσιγνωσίας τον Δεκέμβριο του 2026 είχε έξι λευκά, δύο ερυθρά και ένα ροζέ: Koralli Xynisteri, Spourtiko και Morokanella στη σειρά Akamas, ένα Assyrtiko, ένα Sauvignon Blanc και ένα Sémillon· ένα χαρμάνι Shiraz–Cabernet Sauvignon και ένα Merlot–Maratheftiko· και ένα ροζέ Syrah. Μια χωριστή σειρά, η Artist Series, περιλαμβάνει Pinot Noir, Chardonnay και Nebbiolo.",
+            "Τον Απρίλιο του 2026 η Cyprus Mail έδινε τιμές φιάλης από 7,50 € για το λευκό και το ερυθρό Koralli έως 16 € για το Assyrtiko και το Morokanella."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Η επίσκεψη έχει τρία μέρη: την αίθουσα γευσιγνωσίας ανάμεσα στα αμπέλια, ένα μουσείο με παλιό εξοπλισμό και εργαλεία που δείχνει πώς φτιαχνόταν παλιά το κρασί, και την κάβα στη σπηλιά, που το οινοποιείο λέει ότι είναι 3.000 ετών. Οι ξεναγήσεις καλύπτουν όλη τη διαδρομή από το κλήμα ως τη φιάλη. Με το κρασί μπορείτε να παραγγείλετε πιατέλες με ντόπια τυριά και αλλαντικά με σαλάτα ή ένα ζεστό σάντουιτς, και ένα πωλητήριο διαθέτει ελαιόλαδο, μέλι και τοπικά προϊόντα.",
+            "Ο ιστότοπος δίνει ωράριο Δευτέρα έως Σάββατο, 08:00 έως 17:00 (Δεκέμβριος 2026). Μπορείτε να περάσετε χωρίς κράτηση· ομάδες άνω των δέκα ατόμων καλό είναι να κλείσουν τηλεφωνικά στο 99 170699 ή στο 97 690231. Ο ιστότοπος δεν δίνει τιμές γευσιγνωσίας."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το οινοποιείο βρίσκεται στην οδό Sternas 50, στην άκρη της Κάθικας, στον οινικό δρόμο «Λαόνα – Ακάμα». Ο ιστότοπος προτείνει ταξί ή το λεωφορείο από την Πάφο ή την Πόλη. Το Vasilikon Winery είναι στο ίδιο χωριό· αν επισκεφθείτε και τα δύο, ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Λήψη από drone πάνω από σειρές κλημάτων και έναν φιδωτό δρόμο στο οροπέδιο της Κάθικας, κάτω από συννεφιασμένο ουρανό.",
+        "DgZfY_GBIli": "Φιάλες στις κόγχες μιας κάβας λαξευμένης στον βράχο, με κείμενο για την Ημέρα του Maratheftiko.",
+        "DgR87y7hQv0": "Ένα ξύλινο τραπέζι στο οινοποιείο, στρωμένο με πιατέλα με τυριά και αλλαντικά, σαλάτα και ψωμί."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει μια λήψη από drone των αμπελώνων του στην Κάθικα, φιάλες στη λαξευμένη στον βράχο κάβα του και ένα κοινό τραπέζι στρωμένο με πιατέλα.",
+      "faq": [
+        {
+          "q": "Χρειάζεται κράτηση στο Sterna Winery;",
+          "a": "Όχι, μπορείτε να περάσετε χωρίς κράτηση Δευτέρα έως Σάββατο από 08:00 έως 17:00. Ομάδες άνω των δέκα ατόμων καλό είναι να κλείσουν τηλεφωνικά."
+        },
+        {
+          "q": "Τι υπάρχει στο μουσείο κρασιού του Sterna;",
+          "a": "Παλιός εξοπλισμός και εργαλεία οινοποίησης με εκθέματα για το πώς το σταφύλι γίνεται κρασί, και μια κάβα σε σπηλιά όπου το κρασί παλαιώνει ακόμη."
+        },
+        {
+          "q": "Υπάρχει φαγητό στο Sterna;",
+          "a": "Ναι, πιατέλες με ντόπια τυριά και αλλαντικά με σαλάτα ή ζεστό σάντουιτς, που σερβίρονται με τη γευσιγνωσία."
+        },
+        {
+          "q": "Είναι το Sterna ανοιχτό τις Κυριακές;",
+          "a": "Ο ιστότοπος του οινοποιείου δίνει ωράριο μόνο Δευτέρα έως Σάββατο, οπότε προγραμματίστε την επίσκεψή σας καθημερινή ή Σάββατο."
+        }
+      ]
+    },
+    "he": {
+      "place": "קתיקאס, לאונה–אקמאס, בגובה 650–700 מטר",
+      "kicker": "יקב משפחתי בקתיקאס עם מוזיאון יין ומרתף במערה עתיקה",
+      "seoTitle": "Sterna Winery, קתיקאס: טעימות, מוזיאון ומערה",
+      "desc": "Sterna Winery בקתיקאס, פאפוס: יקב בוטיק משפחתי מ־1995 עם מוזיאון יין, מרתף במערה, טעימות עם מגשים וביקורים בלי הזמנה.",
+      "lead": "יקב בוטיק שמנהלת משפחת כריסנתו ממש מחוץ לקתיקאס מאז 1995. מלבד חדר הטעימות יש בו מוזיאון קטן של כלי ייצור יין ישנים ומערה, אחת מרבות שמסביב ליקב, שעדיין משמשת ליישון יין. אפשר לקפוץ בשעות הפתיחה; קבוצות של יותר מעשרה אנשים צריכות להתקשר קודם.",
+      "visits": "טעימות עם מגשים, מוזיאון ומרתף במערה; אפשר להגיע בלי הזמנה",
+      "hours": "שני–שבת 08:00–17:00 (אתר היקב, דצמבר 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "משפחת כריסנתו ייסדה את Sterna ב־1995, והדור השני, מנלאוס ויוטיס כריסנתו, מנהל אותו היום. השם מתייחס לבורות המים הישנים שבהם אספו תושבי הכפר מים, והיקב עומד על מעיינות עתיקים ממש מחוץ לקתיקאס. לפי ה־Cyprus Mail, האחוזה משתרעת על 55 הקטרים ומוקפת ב־31 מערות, ואחת מהן עדיין משמשת לאחסון יין.",
+            "המשפחה בנתה יקב מודרני עם מרתפים בבקרת טמפרטורה, ואחר כך הוסיפה חדר טעימות ומרכז מבקרים מאבן, מעץ ומטרקוטה, בסגנון של בית כפרי."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "Sterna מגדל זנים מקומיים ובינלאומיים זה לצד זה. ברשימה של חדר הטעימות בדצמבר 2026 היו שישה לבנים, שני אדומים ורוזה אחד: Koralli Xynisteri, Spourtiko ו־Morokanella בסדרת Akamas, Assyrtiko, Sauvignon Blanc ו־Sémillon; בלנד Shiraz–Cabernet Sauvignon ו־Merlot–Maratheftiko; ורוזה מ־Syrah. סדרה נפרדת, Artist Series, כוללת Pinot Noir, Chardonnay ו־Nebbiolo.",
+            "באפריל 2026 פרסם ה־Cyprus Mail מחירי בקבוקים מ־€7.50 ל־Koralli הלבן והאדום ועד €16 ל־Assyrtiko ול־Morokanella."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "לביקור שלושה חלקים: חדר הטעימות בין הגפנים, מוזיאון של ציוד וכלים ישנים שמראה איך ייצרו פעם יין, ומרתף המערה, שלפי היקב הוא בן 3,000 שנה. סיורים מודרכים עוברים על התהליך מהגפן ועד הבקבוק. עם היין אפשר להזמין מגשים של גבינות ונקניקים מקומיים עם סלט או כריך חם, ובחנות נמכרים שמן זית, דבש ומוצרים מקומיים.",
+            "באתר מופיעות שעות פתיחה בימים שני עד שבת, 08:00 עד 17:00 (דצמבר 2026). אפשר לקפוץ בלי הזמנה; קבוצות של יותר מעשרה אנשים צריכות להזמין בטלפון ⁦99 170699⁩ או ⁦97 690231⁩. באתר אין מחירי טעימות."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "היקב נמצא ב־Sternas 50 בקצה קתיקאס, על דרך היין לאונה–אקמאס. האתר מציע מונית או אוטובוס מפאפוס או מפוליס. Vasilikon Winery נמצא באותו כפר; אם מבקרים בשניהם, כדאי לקבוע נהג תורן."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "צילום רחפן מעל שורות גפנים ודרך מתפתלת ברמת קתיקאס, תחת שמיים מעוננים.",
+        "DgZfY_GBIli": "בקבוקים בגומחות של מרתף חצוב בסלע, עם כיתוב לכבוד יום ה־Maratheftiko.",
+        "DgR87y7hQv0": "שולחן עץ ביקב ערוך עם קרש גבינות ונקניקים, סלט ולחם."
+      },
+      "photosText": "היקב מעלה צילום רחפן של הכרמים שלו בקתיקאס, בקבוקים במרתף החצוב בסלע ושולחן משותף ערוך עם קרש אוכל.",
+      "faq": [
+        {
+          "q": "צריך להזמין מראש ב־Sterna Winery?",
+          "a": "לא, אפשר לקפוץ בימים שני עד שבת, 08:00 עד 17:00. קבוצות של יותר מעשרה אנשים צריכות להזמין בטלפון."
+        },
+        {
+          "q": "מה יש במוזיאון היין של Sterna?",
+          "a": "ציוד וכלים ישנים לייצור יין עם תצוגות שמסבירות איך ענבים הופכים ליין, וגם מרתף במערה שבו עדיין מיישנים יין."
+        },
+        {
+          "q": "יש אוכל ב־Sterna?",
+          "a": "כן, מגשים של גבינות ונקניקים מקומיים עם סלט או כריך חם, שמוגשים עם הטעימה."
+        },
+        {
+          "q": "האם Sterna פתוח בימי ראשון?",
+          "a": "באתר היקב מופיעות שעות לימים שני עד שבת בלבד, אז כדאי לתכנן את הביקור לאחד הימים שני עד שבת."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Kathikas, Laona–Akamas, na wysokości 650–700 m",
+      "kicker": "Rodzinna winiarnia w Kathikas z muzeum wina i piwnicą w starej grocie",
+      "seoTitle": "Sterna Winery, Kathikas: degustacje, muzeum i grota",
+      "desc": "Sterna Winery w Kathikas, Pafos: butikowa winiarnia rodzinna od 1995 roku z muzeum wina, piwnicą w grocie i degustacjami z deskami przekąsek, bez rezerwacji.",
+      "lead": "Butikowa winiarnia prowadzona przez rodzinę Chrysanthou tuż za Kathikas od 1995 roku. Oprócz sali degustacyjnej jest tu małe muzeum dawnych narzędzi winiarskich i grota, jedna z wielu wokół winiarni, w której wciąż dojrzewa wino. W godzinach otwarcia można przyjść bez zapowiedzi; grupy powyżej dziesięciu osób powinny najpierw zadzwonić.",
+      "visits": "Degustacje z deskami przekąsek, muzeum i piwnica w grocie; bez rezerwacji",
+      "hours": "Pon.–sob. 08:00–17:00 (strona, grudzień 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Rodzina Chrysanthou założyła Sternę w 1995 roku, a dziś prowadzi ją drugie pokolenie, Menelaos i Yiotis Chrysanthou. Nazwa nawiązuje do dawnych studni, w których mieszkańcy zbierali wodę, a winiarnia stoi na starych źródłach tuż za Kathikas. Według Cyprus Mail posiadłość zajmuje 55 hektarów i otacza ją 31 grot, z których jedna wciąż służy do przechowywania wina.",
+            "Rodzina zbudowała nowoczesną winiarnię z piwnicami z kontrolą temperatury, a potem dodała salę degustacyjną i centrum dla gości z kamienia, drewna i terakoty w stylu wiejskiego domu."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "Sterna uprawia obok siebie szczepy lokalne i międzynarodowe. W grudniu 2026 roku na liście sali degustacyjnej było sześć win białych, dwa czerwone i jedno różowe: Koralli Xynisteri, Spourtiko i Morokanella z serii Akamas, Assyrtiko, Sauvignon Blanc i Sémillon; kupaż Shiraz–Cabernet Sauvignon i Merlot–Maratheftiko oraz różowe Syrah. Osobna Artist Series obejmuje Pinot Noir, Chardonnay i Nebbiolo.",
+            "W kwietniu 2026 roku Cyprus Mail podawał ceny butelek od 7,50 € za białe i czerwone Koralli do 16 € za Assyrtiko i Morokanellę."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Wizyta ma trzy części: salę degustacyjną wśród winorośli, muzeum dawnego sprzętu i narzędzi, które pokazuje, jak kiedyś robiono wino, oraz piwnicę w grocie, którą winiarnia określa jako liczącą 3000 lat. Zwiedzanie z przewodnikiem obejmuje cały proces od krzewu do butelki. Do wina można zamówić deski lokalnych serów i wędlin z sałatką albo ciepłą kanapką, a w sklepie są oliwa, miód i lokalne produkty.",
+            "Strona podaje godziny otwarcia od poniedziałku do soboty, 08:00–17:00 (grudzień 2026). Można przyjść bez rezerwacji; grupy powyżej dziesięciu osób powinny zarezerwować telefonicznie pod numerem 99 170699 lub 97 690231. Strona nie podaje cen degustacji."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Winiarnia mieści się przy Sternas 50 na skraju Kathikas, na szlaku wina Laona–Akamas. Strona proponuje taksówkę albo autobus z Pafos lub Polis. W tej samej wiosce jest Vasilikon Winery; jeśli odwiedzasz obie, niech prowadzi ktoś, kto nie pije."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Ujęcie z drona nad rzędami winorośli i krętą drogą na płaskowyżu Kathikas pod zachmurzonym niebem.",
+        "DgZfY_GBIli": "Butelki ułożone w niszach wykutej w skale piwnicy, z napisem na Dzień Maratheftiko.",
+        "DgR87y7hQv0": "Drewniany stół w winiarni nakryty deską serów i wędlin, sałatką i chlebem."
+      },
+      "photosText": "Winiarnia publikuje ujęcie z drona swoich winnic w Kathikas, butelki w wykutej w skale piwnicy i wspólny stół z deską przekąsek.",
+      "faq": [
+        {
+          "q": "Czy do Sterna Winery trzeba rezerwować?",
+          "a": "Nie, od poniedziałku do soboty w godzinach 08:00–17:00 można przyjść bez rezerwacji. Grupy powyżej dziesięciu osób powinny zarezerwować telefonicznie."
+        },
+        {
+          "q": "Co jest w muzeum wina Sterna?",
+          "a": "Dawny sprzęt i narzędzia winiarskie z ekspozycją o tym, jak winogrona stają się winem, a także piwnica w grocie, w której wciąż dojrzewa wino."
+        },
+        {
+          "q": "Czy w Sternie można coś zjeść?",
+          "a": "Tak, deski lokalnych serów i wędlin z sałatką albo ciepłą kanapką, podawane do degustacji."
+        },
+        {
+          "q": "Czy Sterna jest otwarta w niedziele?",
+          "a": "Strona winiarni podaje godziny tylko od poniedziałku do soboty, więc zaplanuj wizytę w dzień powszedni lub w sobotę."
+        }
+      ]
+    },
+    "de": {
+      "place": "Kathikas, Laona–Akamas, auf 650–700 m",
+      "kicker": "Ein Familienweingut in Kathikas mit Weinmuseum und einem Keller in einer alten Höhle",
+      "seoTitle": "Sterna Winery, Kathikas: Verkostungen, Museum und Höhle",
+      "desc": "Sterna Winery in Kathikas bei Paphos: Boutique-Familienweingut seit 1995 mit Weinmuseum, Höhlenkeller, Verkostungen mit Platten und Besuchen ohne Anmeldung.",
+      "lead": "Ein Boutique-Weingut, das die Familie Chrysanthou seit 1995 gleich außerhalb von Kathikas betreibt. Neben dem Verkostungsraum gibt es ein kleines Museum alter Werkzeuge der Weinbereitung und eine Höhle, eine von vielen rund um das Weingut, in der noch heute Wein reift. Während der Öffnungszeiten kann man einfach vorbeikommen; Gruppen von mehr als zehn Personen sollten vorher anrufen.",
+      "visits": "Verkostungen mit Platten, Museum und Höhlenkeller; ohne Anmeldung",
+      "hours": "Mo–Sa 08:00–17:00 Uhr (Website, Dez. 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Die Familie Chrysanthou gründete Sterna 1995, und heute führt es die zweite Generation, Menelaos und Yiotis Chrysanthou. Der Name bezieht sich auf die alten Brunnen, in denen die Dorfbewohner Wasser sammelten, und das Weingut steht auf alten Quellen gleich außerhalb von Kathikas. Laut der Cyprus Mail umfasst das Gut 55 Hektar und ist von 31 Höhlen umgeben, von denen eine noch zur Lagerung von Wein dient.",
+            "Die Familie baute ein modernes Weingut mit temperaturgeregelten Kellern und ergänzte dann einen Verkostungsraum und ein Besucherzentrum aus Stein, Holz und Terrakotta im Stil eines Dorfhauses."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Sterna baut heimische und internationale Rebsorten nebeneinander an. Die Liste des Verkostungsraums nannte im Dezember 2026 sechs Weiße, zwei Rote und einen Rosé: Koralli Xynisteri, Spourtiko und Morokanella aus der Akamas-Serie, einen Assyrtiko, einen Sauvignon Blanc und einen Sémillon; eine Cuvée aus Shiraz und Cabernet Sauvignon und eine aus Merlot und Maratheftiko; und einen Rosé aus Syrah. Eine eigene Artist Series umfasst Pinot Noir, Chardonnay und Nebbiolo.",
+            "Im April 2026 nannte die Cyprus Mail Flaschenpreise von 7,50 € für den weißen und den roten Koralli bis 16 € für den Assyrtiko und den Morokanella."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Der Besuch hat drei Teile: den Verkostungsraum zwischen den Reben, ein Museum mit alten Geräten und Werkzeugen, das zeigt, wie früher Wein gemacht wurde, und den Höhlenkeller, den das Weingut als 3.000 Jahre alt bezeichnet. Führungen erklären den Weg vom Rebstock zur Flasche. Zum Wein kann man Platten mit regionalem Käse und Wurstwaren mit Salat oder einem warmen Sandwich bestellen, und ein Laden verkauft Olivenöl, Honig und regionale Produkte.",
+            "Die Website nennt Öffnungszeiten von Montag bis Samstag, 08:00 bis 17:00 Uhr (Dezember 2026). Man kann einfach vorbeikommen; Gruppen von mehr als zehn Personen sollten telefonisch unter 99 170699 oder 97 690231 buchen. Verkostungspreise nennt die Website nicht."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Das Weingut liegt in der Sternas 50 am Rand von Kathikas, an der Weinstraße Laona–Akamas. Die Website empfiehlt ein Taxi oder den Bus aus Paphos oder Polis. Vasilikon Winery liegt im selben Dorf; wer beide besucht, braucht einen Fahrer, der nicht trinkt."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Eine Drohnenaufnahme über Rebzeilen und einen gewundenen Weg auf der Hochebene von Kathikas unter bewölktem Himmel.",
+        "DgZfY_GBIli": "Flaschen in den Nischen eines in den Fels gehauenen Kellers, mit einer Texteinblendung zum Maratheftiko-Tag.",
+        "DgR87y7hQv0": "Ein Holztisch im Weingut, gedeckt mit einer Käse- und Wurstplatte, Salat und Brot."
+      },
+      "photosText": "Das Weingut postet eine Drohnenaufnahme seiner Weinberge bei Kathikas, Flaschen in seinem in den Fels gehauenen Keller und einen gemeinsamen Tisch mit einer Platte.",
+      "faq": [
+        {
+          "q": "Muss man bei Sterna Winery buchen?",
+          "a": "Nein, man kann Montag bis Samstag von 08:00 bis 17:00 Uhr einfach vorbeikommen. Gruppen von mehr als zehn Personen sollten telefonisch buchen."
+        },
+        {
+          "q": "Was zeigt das Weinmuseum von Sterna?",
+          "a": "Alte Geräte und Werkzeuge der Weinbereitung mit Erklärungen dazu, wie aus Trauben Wein wird, außerdem einen Höhlenkeller, in dem noch heute Wein reift."
+        },
+        {
+          "q": "Gibt es bei Sterna etwas zu essen?",
+          "a": "Ja, Platten mit regionalem Käse und Wurstwaren mit Salat oder einem warmen Sandwich, serviert zur Verkostung."
+        },
+        {
+          "q": "Hat Sterna sonntags geöffnet?",
+          "a": "Die Website des Weinguts nennt nur Öffnungszeiten von Montag bis Samstag, den Besuch also an einem dieser Tage einplanen."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Kathikas, Laona–Akamas, på 650–700 m",
+      "kicker": "Ett familjevineri i Kathikas med vinmuseum och en källare i en gammal grotta",
+      "seoTitle": "Sterna Winery, Kathikas: provningar, museum och grotta",
+      "desc": "Sterna Winery i Kathikas nära Pafos: familjeägt boutiquevineri sedan 1995 med vinmuseum, grottkällare, provningar med brickor och besök utan bokning.",
+      "lead": "Ett boutiquevineri som familjen Chrysanthou har drivit strax utanför Kathikas sedan 1995. Förutom provningsrummet finns ett litet museum med gamla redskap för vinframställning och en grotta, en av många runt vineriet, som fortfarande används för att lagra vin. Du kan komma utan bokning under öppettiderna; grupper på fler än tio bör ringa först.",
+      "visits": "Provningar med brickor, museum och grottkällare; kom utan bokning",
+      "hours": "Mån–lör 08.00–17.00 (webbplatsen, december 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Familjen Chrysanthou grundade Sterna 1995, och den andra generationen, Menelaos och Yiotis Chrysanthou, driver det i dag. Namnet syftar på de gamla brunnar som byborna samlade vatten i, och vineriet står på gamla källor strax utanför Kathikas. Enligt Cyprus Mail omfattar egendomen 55 hektar och omges av 31 grottor, av vilka en fortfarande används för att lagra vin.",
+            "Familjen byggde ett modernt vineri med temperaturstyrda källare och lade sedan till ett provningsrum och besökscenter i sten, trä och terrakotta i stil med ett byhus."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Sterna odlar lokala och internationella druvor sida vid sida. Provningsrummets lista i december 2026 hade sex vita, två röda och en rosé: Koralli Xynisteri, Spourtiko och Morokanella i serien Akamas, en Assyrtiko, en Sauvignon Blanc och en Sémillon; en blandning av Shiraz och Cabernet Sauvignon och en Merlot–Maratheftiko; och en rosé på Syrah. En separat serie, Artist Series, omfattar Pinot Noir, Chardonnay och Nebbiolo.",
+            "I april 2026 listade Cyprus Mail flaskpriser från 7,50 € för Koralli i vitt och rött till 16 € för Assyrtiko och Morokanella."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Besöket har tre delar: provningsrummet bland vinstockarna, ett museum med gammal utrustning och gamla redskap som visar hur vin gjordes förr, och grottkällaren, som vineriet säger är 3 000 år gammal. Guidade rundturer följer processen från vinstock till flaska. Till vinet kan du beställa brickor med lokal ost och charkuterier med en sallad eller en varm smörgås, och en butik säljer olivolja, honung och lokala produkter.",
+            "Webbplatsen anger öppettider måndag till lördag 08.00–17.00 (december 2026). Du kan komma utan bokning; grupper på fler än tio personer bör boka per telefon på 99 170699 eller 97 690231. Webbplatsen anger inga priser för provningar."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vineriet ligger på Sternas 50 i utkanten av Kathikas, på vinrutten Laona–Akamas. Webbplatsen föreslår taxi eller buss från Pafos eller Polis. Vasilikon Winery ligger i samma by; om du besöker båda, ha en nykter chaufför."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "En drönarbild över rader av vinstockar och en slingrande väg på platån vid Kathikas under en molnig himmel.",
+        "DgZfY_GBIli": "Flaskor i nischerna i en källare uthuggen i berget, med en text inför Maratheftikodagen.",
+        "DgR87y7hQv0": "Ett träbord på vineriet dukat med en ost- och charkbricka, sallad och bröd."
+      },
+      "photosText": "Vineriet lägger upp en drönarbild av sina vinodlingar vid Kathikas, flaskor i sin källare uthuggen i berget och ett gemensamt bord med en plockbricka.",
+      "faq": [
+        {
+          "q": "Behöver jag boka på Sterna Winery?",
+          "a": "Nej, du kan komma utan bokning måndag till lördag 08.00–17.00. Grupper på fler än tio bör boka per telefon."
+        },
+        {
+          "q": "Vad finns i vinmuseet på Sterna?",
+          "a": "Gammal utrustning och gamla redskap för vinframställning med utställningar om hur druvor blir vin, plus en grottkällare där vin fortfarande lagras."
+        },
+        {
+          "q": "Finns det mat på Sterna?",
+          "a": "Ja, brickor med lokal ost och charkuterier med en sallad eller en varm smörgås, som serveras till provningen."
+        },
+        {
+          "q": "Har Sterna öppet på söndagar?",
+          "a": "Vineriets webbplats anger bara öppettider måndag till lördag, så planera besöket till en vardag eller en lördag."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Kathikas, Laona–Akamas, la 650–700 m",
+      "kicker": "O cramă de familie în Kathikas, cu un muzeu al vinului și o pivniță într-o peșteră veche",
+      "seoTitle": "Sterna Winery, Kathikas: degustări, muzeu și peșteră",
+      "desc": "Sterna Winery în Kathikas, Paphos: cramă boutique de familie din 1995, cu muzeu al vinului, pivniță în peșteră, degustări cu platouri, fără rezervare.",
+      "lead": "O cramă boutique condusă de familia Chrysanthou chiar lângă Kathikas, din 1995. Pe lângă sala de degustare, există un mic muzeu cu unelte vechi de făcut vin și o peșteră, una dintre multele din jurul cramei, folosită și azi pentru învechirea vinului. Poți trece pe acolo în timpul programului; grupurile de peste zece persoane ar trebui să sune mai întâi.",
+      "visits": "Degustări cu platouri, muzeu și pivniță în peșteră; fără rezervare",
+      "hours": "Luni–sâmbătă 08:00–17:00 (site-ul cramei, decembrie 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Familia Chrysanthou a fondat Sterna în 1995, iar a doua generație, Menelaos și Yiotis Chrysanthou, o conduce acum. Numele se referă la fântânile vechi în care sătenii strângeau apa, iar crama stă pe izvoare vechi, chiar la marginea satului Kathikas. Potrivit Cyprus Mail, domeniul are 55 de hectare și e înconjurat de 31 de peșteri, dintre care una e folosită și azi pentru păstrarea vinului.",
+            "Familia a construit o cramă modernă, cu pivnițe cu temperatură controlată, apoi a adăugat o sală de degustare și un centru pentru vizitatori din piatră, lemn și teracotă, în stilul unei case de sat."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Sterna cultivă soiuri locale și internaționale unele lângă altele. Lista sălii de degustare din decembrie 2026 avea șase vinuri albe, două roșii și un roze: Koralli Xynisteri, Spourtiko și Morokanella din seria Akamas, un Assyrtiko, un Sauvignon Blanc și un Sémillon; un cupaj Shiraz–Cabernet Sauvignon și un Merlot–Maratheftiko; și un roze din Syrah. O serie separată, Artist Series, cuprinde Pinot Noir, Chardonnay și Nebbiolo.",
+            "În aprilie 2026, Cyprus Mail dădea prețuri pe sticlă de la 7,50 € pentru Koralli alb și roșu până la 16 € pentru Assyrtiko și Morokanella."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Vizita are trei părți: sala de degustare dintre vii, un muzeu cu echipamente și unelte vechi care arată cum se făcea vinul pe vremuri și pivnița din peșteră, pe care crama o socotește veche de 3.000 de ani. Tururile ghidate urmăresc drumul de la viță la sticlă. La vin poți comanda platouri cu brânzeturi și mezeluri locale, cu o salată sau un sandviș cald, iar un magazin vinde ulei de măsline, miere și produse locale.",
+            "Site-ul dă programul luni–sâmbătă, 08:00–17:00 (decembrie 2026). Poți veni fără rezervare; grupurile de peste zece persoane ar trebui să rezerve la telefon, la 99 170699 sau 97 690231. Site-ul nu dă prețuri pentru degustări."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Crama e pe Sternas 50, la marginea satului Kathikas, pe ruta vinului Laona–Akamas. Site-ul recomandă un taxi sau autobuzul de la Paphos ori de la Polis. Vasilikon Winery e în același sat; dacă le vizitezi pe amândouă, ai grijă să ai un șofer desemnat."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Imagine de la dronă asupra rândurilor de vie și a unui drumeag șerpuit de pe platoul Kathikas, sub un cer înnorat.",
+        "DgZfY_GBIli": "Sticle așezate în nișele unei pivnițe săpate în stâncă, cu un text suprapus pentru Ziua Maratheftiko.",
+        "DgR87y7hQv0": "O masă de lemn la cramă, cu un platou cu brânzeturi și mezeluri, salată și pâine."
+      },
+      "photosText": "Crama postează o imagine de la dronă cu viile din Kathikas, sticle în pivnița săpată în stâncă și o masă comună cu un platou.",
+      "faq": [
+        {
+          "q": "Trebuie să rezerv la Sterna Winery?",
+          "a": "Nu, poți veni fără rezervare de luni până sâmbătă, între 08:00 și 17:00. Grupurile de peste zece persoane ar trebui să rezerve la telefon."
+        },
+        {
+          "q": "Ce găsești în muzeul vinului de la Sterna?",
+          "a": "Echipamente și unelte vechi de făcut vin, cu explicații despre cum devin strugurii vin, plus o pivniță în peșteră unde vinul se învechește și azi."
+        },
+        {
+          "q": "Se poate mânca la Sterna?",
+          "a": "Da, platouri cu brânzeturi și mezeluri locale, cu o salată sau un sandviș cald, servite la degustare."
+        },
+        {
+          "q": "Este Sterna deschisă duminica?",
+          "a": "Site-ul cramei dă program doar de luni până sâmbătă, așa că plănuiește vizita într-o zi lucrătoare sau sâmbăta."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Kathikas, Laona–Akamas, entre 650 et 700 m",
+      "kicker": "Un domaine familial à Kathikas avec un musée du vin et une cave dans une ancienne grotte",
+      "seoTitle": "Sterna Winery, Kathikas : dégustations, musée et grotte",
+      "desc": "Sterna Winery à Kathikas, Paphos : petit domaine familial depuis 1995, musée du vin, cave dans une grotte, dégustations avec planches, accueil sans rendez-vous.",
+      "lead": "Un domaine-boutique tenu par la famille Chrysanthou juste à la sortie de Kathikas depuis 1995. Outre la salle de dégustation, il y a un petit musée d'anciens outils de vinification et une grotte, l'une des nombreuses qui entourent le domaine, toujours utilisée pour faire vieillir le vin. On peut passer pendant les heures d'ouverture ; les groupes de plus de dix personnes doivent appeler avant.",
+      "visits": "Dégustations avec planches, musée et cave dans une grotte ; sans rendez-vous",
+      "hours": "Du lundi au samedi, 8 h–17 h (site, décembre 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "La famille Chrysanthou a fondé Sterna en 1995, et la deuxième génération, Menelaos et Yiotis Chrysanthou, le dirige aujourd'hui. Le nom renvoie aux anciens puits dont les villageois se servaient pour recueillir l'eau, et le domaine se dresse sur d'anciennes sources, juste à la sortie de Kathikas. D'après le Cyprus Mail, le domaine couvre 55 hectares et est entouré de 31 grottes, dont l'une sert encore à stocker le vin.",
+            "La famille a construit une cave moderne aux chais climatisés, puis a ajouté une salle de dégustation et un centre d'accueil en pierre, bois et terre cuite, dans le style d'une maison de village."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "Sterna cultive côte à côte cépages locaux et internationaux. La carte de la salle de dégustation, en décembre 2026, comptait six blancs, deux rouges et un rosé : Xynisteri Koralli, Spourtiko et Morokanella dans la série Akamas, un Assyrtiko, un Sauvignon Blanc et un Sémillon ; un assemblage Shiraz–Cabernet Sauvignon et un Merlot–Maratheftiko ; et un rosé de Syrah. Une Artist Series à part comprend Pinot Noir, Chardonnay et Nebbiolo.",
+            "En avril 2026, le Cyprus Mail indiquait des prix allant de 7,50 € pour le Koralli blanc et rouge à 16 € pour l'Assyrtiko et le Morokanella."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "La visite comporte trois étapes : la salle de dégustation au milieu des vignes, un musée d'anciens équipements et outils qui montre comment on faisait le vin autrefois, et la cave dans la grotte, que le domaine dit vieille de 3 000 ans. Les visites guidées couvrent tout le processus, de la vigne à la bouteille. Avec le vin, on peut commander des planches de fromages et de charcuterie locaux avec une salade ou un sandwich chaud, et une boutique vend huile d'olive, miel et produits locaux.",
+            "Le site indique une ouverture du lundi au samedi, de 8 h à 17 h (décembre 2026). On peut passer sans rendez-vous ; les groupes de plus de dix personnes doivent réserver par téléphone au 99 170699 ou au 97 690231. Le site n'indique pas de prix de dégustation."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Le domaine est à l'adresse Sternas 50, en bordure de Kathikas, sur la route des vins Laona–Akamas. Le site suggère un taxi ou le bus depuis Paphos ou Polis. Vasilikon Winery est dans le même village ; si vous visitez les deux, désignez un conducteur qui ne boit pas."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Vue de drone sur des rangs de vigne et un chemin sinueux du plateau de Kathikas, sous un ciel nuageux.",
+        "DgZfY_GBIli": "Des bouteilles rangées dans les niches d'une cave creusée dans la roche, avec un texte en surimpression pour la Journée du Maratheftiko.",
+        "DgR87y7hQv0": "Une table en bois au domaine, garnie d'une planche de fromages et de charcuterie, d'une salade et de pain."
+      },
+      "photosText": "Le domaine publie une vue de drone de ses vignes de Kathikas, des bouteilles dans sa cave creusée dans la roche et une table à partager garnie d'une planche.",
+      "faq": [
+        {
+          "q": "Faut-il réserver chez Sterna Winery ?",
+          "a": "Non, on peut passer sans rendez-vous du lundi au samedi, de 8 h à 17 h. Les groupes de plus de dix personnes doivent réserver par téléphone."
+        },
+        {
+          "q": "Que trouve-t-on au musée du vin de Sterna ?",
+          "a": "D'anciens équipements et outils de vinification, avec des panneaux qui expliquent comment le raisin devient vin, ainsi qu'une cave dans une grotte où le vin vieillit encore."
+        },
+        {
+          "q": "Peut-on manger chez Sterna ?",
+          "a": "Oui, des planches de fromages et de charcuterie locaux avec une salade ou un sandwich chaud, servies avec la dégustation."
+        },
+        {
+          "q": "Sterna est-il ouvert le dimanche ?",
+          "a": "Le site du domaine ne donne que des horaires du lundi au samedi : prévoyez votre visite en semaine ou le samedi."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Kathikas, Laona–Akamas, 650–700 m magasan",
+      "kicker": "Családi pincészet Kathikas faluban bormúzeummal és egy régi barlangban kialakított pincével",
+      "seoTitle": "Sterna Winery, Kathikas: kóstolók, múzeum és barlang",
+      "desc": "A Sterna Winery Kathikas faluban, Páfosz mellett: családi butikpincészet 1995 óta bormúzeummal, barlangpincével, hidegtálas kóstolókkal, bejelentkezés nélkül.",
+      "lead": "A Chrysanthou család 1995 óta vezeti ezt a butikpincészetet közvetlenül Kathikas falu mellett. A kóstolóterem mellett van egy kis múzeum régi borászati eszközökkel, és egy barlang – egy a pincészet körüli sok közül –, amelyet ma is bor érlelésére használnak. Nyitvatartási időben bejelentkezés nélkül is be lehet térni; tíz főnél nagyobb csoportok előbb telefonáljanak.",
+      "visits": "Kóstolók hidegtállal, múzeum és barlangpince; bejelentkezés nélkül",
+      "hours": "Hétfőtől szombatig 08:00–17:00 (honlap, 2026. december)",
+      "price": "",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "A Chrysanthou család 1995-ben alapította a Sternát, ma a második nemzedék, Menelaos és Yiotis Chrysanthou vezeti. A név a régi kutakra utal, amelyekben a falusiak a vizet gyűjtötték, és a pincészet régi források fölött áll, közvetlenül Kathikas falu mellett. A Cyprus Mail szerint a birtok 55 hektáros, és 31 barlang veszi körül, amelyek közül az egyikben ma is bort tárolnak.",
+            "A család modern pincészetet épített hőmérséklet-szabályozott pincékkel, majd kőből, fából és terrakottából, egy falusi ház stílusában kóstolótermet és látogatóközpontot is emelt."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A Sterna egymás mellett termeszt helyi és nemzetközi fajtákat. A kóstolóterem 2026. decemberi listáján hat fehérbor, két vörösbor és egy rozé szerepelt: az Akamas sorozatban Koralli Xynisteri, Spourtiko és Morokanella, továbbá egy Assyrtiko, egy Sauvignon Blanc és egy Sémillon; egy Shiraz–Cabernet Sauvignon és egy Merlot–Maratheftiko házasítás; valamint egy Syrah rozé. A különálló Artist Series sorozatban Pinot Noir, Chardonnay és Nebbiolo készül.",
+            "2026 áprilisában a Cyprus Mail a palackárakat a Koralli fehér- és vörösbor 7,50 €-jától az Assyrtiko és a Morokanella 16 €-jáig sorolta fel."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A látogatás három részből áll: a szőlők között álló kóstolóterem, a régi felszereléseket és eszközöket bemutató múzeum, amely megmutatja, hogyan készült egykor a bor, és a barlangpince, amelyet a pincészet 3000 évesnek nevez. A vezetett túrák a tőkétől a palackig mutatják be a folyamatot. A borhoz helyi sajtokból és felvágottakból álló tálat lehet rendelni salátával vagy meleg szendviccsel, a boltban pedig olívaolajat, mézet és helyi termékeket árulnak.",
+            "A honlap szerint hétfőtől szombatig 08:00 és 17:00 között van nyitva (2026. december). Bejelentkezés nélkül is be lehet térni; tíz főnél nagyobb csoportok telefonon foglaljanak: 99 170699 vagy 97 690231. A honlap nem közöl kóstolóárakat."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A pincészet Kathikas szélén, a Sternas 50. szám alatt található, a Laona–Akamas borúton. A honlap taxit vagy buszt javasol Páfoszból vagy Polisból. A Vasilikon Winery ugyanebben a faluban van; ha mindkettőt meglátogatja, legyen kijelölt sofőr, aki nem iszik."
+          ]
+        }
+      ],
+      "posts": {
+        "Dgrs6UsT_23": "Drónfelvétel szőlősorokról és egy kanyargós dűlőútról a Kathikas-fennsíkon, felhős ég alatt.",
+        "DgZfY_GBIli": "Palackok egy sziklába vájt pince fülkéiben, a Maratheftiko napjára szóló felirattal.",
+        "DgR87y7hQv0": "Fa asztal a pincészetben, rajta sajt- és felvágotttál, saláta és kenyér."
+      },
+      "photosText": "A pincészet drónfelvételt posztol a Kathikas környéki szőlőiről, palackokat a sziklába vájt pincéjéből és egy közös asztalt egy tállal.",
+      "faq": [
+        {
+          "q": "Kell foglalni a Sterna pincészetbe?",
+          "a": "Nem, hétfőtől szombatig 08:00 és 17:00 között bejelentkezés nélkül is be lehet térni. Tíz főnél nagyobb csoportok telefonon foglaljanak."
+        },
+        {
+          "q": "Mi látható a Sterna bormúzeumában?",
+          "a": "Régi borászati felszerelések és eszközök, amelyek bemutatják, hogyan lesz a szőlőből bor, valamint egy barlangpince, ahol ma is érlelnek bort."
+        },
+        {
+          "q": "Lehet enni a Sterna pincészetben?",
+          "a": "Igen, helyi sajtokból és felvágottakból álló tálat salátával vagy meleg szendviccsel, a kóstolóhoz."
+        },
+        {
+          "q": "Nyitva van a Sterna vasárnap?",
+          "a": "A pincészet honlapja csak hétfőtől szombatig ad meg nyitvatartást, ezért hétköznapra vagy szombatra tervezze a látogatást."
         }
       ]
     }

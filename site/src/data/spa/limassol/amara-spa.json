@@ -14,7 +14,29 @@
   "site": "https://www.amarahotel.com/",
   "phone": "+357 25 442222",
   "price": "€€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "Dd_wlhHDWnP",
+      "by": "amarahotelcy",
+      "date": "2026-10-02",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Db5RNrMiaE0",
+      "by": "amarahotelcy",
+      "date": "2026-08-11",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DZh93-ACTMS",
+      "by": "amarahotelcy",
+      "date": "2026-06-13",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -91,8 +113,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "The spa's indoor pool under a glass-panelled ceiling, with loungers along one side.",
+        "Db5RNrMiaE0": "A reel from the relaxation room, with white daybeds, cushions and candles on low tables.",
+        "DZh93-ACTMS": "A guest in a white robe walking through the spa's stone-and-wood hall, past an armchair."
+      },
+      "photosText": "The hotel posts its indoor spa pool, the relaxation room and a guest in the spa's hall.",
       "faq": [
         {
           "q": "Can non-residents use AMARA Spa?",
@@ -148,8 +174,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "Spats inomhuspool under ett tak av glaspaneler, med vilstolar längs ena sidan.",
+        "Db5RNrMiaE0": "En reel från vilrummet, med vita dagbäddar, kuddar och ljus på låga bord.",
+        "DZh93-ACTMS": "En gäst i vit badrock går genom spats hall i sten och trä, förbi en fåtölj."
+      },
+      "photosText": "Hotellet lägger upp spats inomhuspool, vilrummet och en gäst i spats hall.",
       "faq": [
         {
           "q": "Kan utomstående använda AMARA Spa?",
@@ -205,8 +235,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "La piscine couverte du spa sous un plafond à panneaux de verre, avec des chaises longues sur un côté.",
+        "Db5RNrMiaE0": "Un reel tourné dans la salle de repos, avec des lits de repos blancs, des coussins et des bougies sur des tables basses.",
+        "DZh93-ACTMS": "Un client en peignoir blanc traverse le hall en pierre et en bois du spa, en passant devant un fauteuil."
+      },
+      "photosText": "L'hôtel publie la piscine couverte de son spa, la salle de repos et un client dans le hall du spa.",
       "faq": [
         {
           "q": "Les non-résidents peuvent-ils profiter d'AMARA Spa ?",
@@ -262,8 +296,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "Крытый бассейн спа под потолком из стеклянных панелей, вдоль одной стороны лежаки.",
+        "Db5RNrMiaE0": "Рилс из комнаты отдыха: белые кушетки, подушки и свечи на низких столиках.",
+        "DZh93-ACTMS": "Гость в белом халате проходит по холлу спа из камня и дерева мимо кресла."
+      },
+      "photosText": "Отель выкладывает крытый бассейн спа, комнату отдыха и гостя в холле спа.",
       "faq": [
         {
           "q": "Можно ли пойти в AMARA Spa, не живя в отеле?",
@@ -319,8 +357,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "Piscina interioară a spa-ului, sub un tavan din panouri de sticlă, cu șezlonguri pe o parte.",
+        "Db5RNrMiaE0": "Un reel din camera de relaxare, cu paturi albe de odihnă, perne și lumânări pe mese joase.",
+        "DZh93-ACTMS": "Un client în halat alb trece prin holul din piatră și lemn al spa-ului, pe lângă un fotoliu."
+      },
+      "photosText": "Hotelul postează piscina interioară a spa-ului, camera de relaxare și un client în holul spa-ului.",
       "faq": [
         {
           "q": "Pot folosi AMARA Spa cei care nu sunt cazați la hotel?",
@@ -376,8 +418,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "Der Innenpool des Spas unter einer Decke aus Glaspaneelen, mit Liegen an einer Seite.",
+        "Db5RNrMiaE0": "Ein Reel aus dem Ruheraum mit weißen Daybeds, Kissen und Kerzen auf niedrigen Tischen.",
+        "DZh93-ACTMS": "Ein Gast im weißen Bademantel geht durch die Halle des Spas aus Stein und Holz, an einem Sessel vorbei."
+      },
+      "photosText": "Das Hotel postet den Innenpool seines Spas, den Ruheraum und einen Gast in der Halle des Spas.",
       "faq": [
         {
           "q": "Können Gäste von außen das AMARA Spa nutzen?",
@@ -433,8 +479,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "Kryty basen spa pod przeszklonym sufitem, a wzdłuż jednego boku leżanki.",
+        "Db5RNrMiaE0": "Rolka z pokoju relaksu: białe leżanki, poduszki i świece na niskich stolikach.",
+        "DZh93-ACTMS": "Gość w białym szlafroku idzie przez hol spa z kamienia i drewna, mijając fotel."
+      },
+      "photosText": "Hotel publikuje kryty basen spa, pokój relaksu i gościa w holu spa.",
       "faq": [
         {
           "q": "Czy osoby spoza hotelu mogą korzystać z AMARA Spa?",
@@ -490,8 +540,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "A spa fedett medencéje üvegpaneles mennyezet alatt, az egyik oldalán pihenőágyakkal.",
+        "Db5RNrMiaE0": "Reel a pihenőszobából fehér heverőkkel, párnákkal és alacsony asztalokon álló gyertyákkal.",
+        "DZh93-ACTMS": "Egy fehér köntösös vendég sétál át a spa kőből és fából kialakított csarnokán, egy fotel mellett."
+      },
+      "photosText": "A szálloda a fedett spa-medencéjét, a pihenőszobát és egy vendéget posztol a spa csarnokában.",
       "faq": [
         {
           "q": "Használhatják az AMARA Spát azok, akik nem a szállodában laknak?",
@@ -547,8 +601,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "הבריכה המקורה של הספא מתחת לתקרה של לוחות זכוכית, עם מיטות מנוחה לאורך צד אחד.",
+        "Db5RNrMiaE0": "רילס מחדר המנוחה, עם ספות לבנות, כריות ונרות על שולחנות נמוכים.",
+        "DZh93-ACTMS": "אורח בחלוק לבן עובר באולם האבן והעץ של הספא, ליד כורסה."
+      },
+      "photosText": "המלון מעלה את הבריכה המקורה של הספא, את חדר המנוחה ואורח באולם הספא.",
       "faq": [
         {
           "q": "מי שלא מתארח במלון יכול להשתמש ב־AMARA Spa?",
@@ -604,8 +662,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dd_wlhHDWnP": "Η εσωτερική πισίνα του spa κάτω από οροφή με γυάλινα πάνελ, με ξαπλώστρες στη μία πλευρά.",
+        "Db5RNrMiaE0": "Ένα reel από τον χώρο χαλάρωσης, με λευκά ανάκλιντρα, μαξιλάρια και κεριά σε χαμηλά τραπεζάκια.",
+        "DZh93-ACTMS": "Ένας επισκέπτης με λευκό μπουρνούζι περπατά στο χολ του spa από πέτρα και ξύλο, δίπλα σε μια πολυθρόνα."
+      },
+      "photosText": "Το ξενοδοχείο ανεβάζει την εσωτερική πισίνα του spa, τον χώρο χαλάρωσης και έναν επισκέπτη στο χολ του spa.",
       "faq": [
         {
           "q": "Μπορούν οι μη διαμένοντες να χρησιμοποιήσουν το AMARA Spa;",

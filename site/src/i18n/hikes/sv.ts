@@ -114,6 +114,8 @@ export const hikesSv = {
       desc: "En 9 km lång slinga från Psilo Dentro ovanför Pano Platres upp till Pouziarisåsen och tillbaka, med ungefär 500 m mellan lägsta och högsta punkten. Den första kilometern går genom kalabrisk tall; högre upp korsar leden en tät, hög svarttallskog.",
       see: ["Skog av kalabrisk tall och svarttall", "Panoramautsikt mot sydkusten från de högsta punkterna", "Anslutningen till Kalidonialeden nära Psilo Dentro"],
       tip: `${WINTER} Starten ligger där skogsvägen Platres – Mesa Potamos möter vägen Moniatis – Platres – Troodos. Branta upp- och nedförsbackar, inget dricksvatten; bäst mars till november.`,
+      photos: "En vandringsklubb och två vandrare lägger upp slingan: gruppens paus vid vindskyddet på kullen, tallskogen och en klippig utsiktsplats.",
+      posts: { "DgErY1wCPtG": "En stor grupp från en vandringsklubb under tallarna och sedan en paus vid ett vindskydd uppe på en kulle med vid utsikt.", "DOLRH06DXAR": "En vandrare vilar på en sten under höga tallar och ekar på skogsslingan.", "DNQCMHRo5QL": "En vandrare bredvid en taggig klippformation, med kullarna som sluttar ner mot kusten bakom." },
     },
     "madari-ridge-loop": {
       name: "Slingan längs Madariåsen",
@@ -155,6 +157,8 @@ export const hikesSv = {
       desc: "En 3 km lång slinga som utgår från vägen till rastplatsen Kampos tou Livadiou, 1,5 km från Troodostorget mot Karvounas. Den passerar många mycket gamla svarttallar och ansluter till lederna Livadi och Mnimata Piskopon.",
       see: ["Svarttallar som är flera hundra år gamla", "Snår av en", "Utsikt över Soleadalen", "Rastplatsen Kampos tou Livadiou"],
       tip: `${WINTER} I början korsar stigen skogsvägar, så följ skyltarna. Inget dricksvatten; bäst mars till november.`,
+      photos: "En lokal guides reel med de små tomtehusen längs slingan och en vandrares utsikt över de tallklädda dalarna.",
+      posts: { "DgcaWSQoh5m": "Små tomtehus i trä bland tallarna på Gnomes Hill, en liten överraskning längs slingan.", "DgGFnVrkYe_": "En vandrare blickar ut från leden över tallklädda dalar medan låga moln drar in." },
     },
     "mnimata-piskopon": {
       name: "Leden Mnimata Piskopon",
@@ -169,6 +173,8 @@ export const hikesSv = {
       desc: "En 9 km lång nedstigning på nästan 800 m från källan till floden Karkotis, 1 km före Troodostorget på vägen mot Karvounas, ner genom dalen till kyrkan Agios Nikolaos tis Stegis. Därifrån kan du gå ungefär 3 km till på vägen till Kakopetria.",
       see: ["Källan till floden Karkotis", "Orörd skog i Karkotisdalen", "Den nedlagda kromgruvan", "Den målade kyrkan Agios Nikolaos tis Stegis från 1000-talet, ett Unescovärldsarv"],
       tip: `${WINTER} En brant nedstigning som enkel sträcka med täta bäcköverfarter, så ordna med upphämtning nere. Inget dricksvatten.`,
+      photos: "Vandrare lägger upp nedstigningen: en regnig reel längs bäckfåran, de tallklädda åsarna och den soliga dalbotten.",
+      posts: { "DghOfH_h0zm": "Vandrare i regnponchos tar sig fram längs en stenig bäckfåra i en dimmig talldal.", "DfxEVnciiFF": "Tallklädda åsar och klippiga sluttningar längs dalen på väg ner mot Agios Nikolaos.", "DQSJ6sNDApZ": "En solig, stenig bäckdal kantad av höga tallar, med blicken nerför leden." },
     },
     "prodromos-dam-stavroulia": {
       name: "Leden Prodromos Dam – Stavroulia",

@@ -13,7 +13,22 @@
   "ig": "georgesmotorbikescyprus",
   "site": "https://gpmoto.com.cy/",
   "phone": "+357 99 658462",
-  "posts": [],
+  "posts": [
+    {
+      "id": "CsEMSbRuUNf",
+      "by": "georgesmotorbikescyprus",
+      "date": "2023-05-10",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "CrszX-AvFwx",
+      "by": "georgesmotorbikescyprus",
+      "date": "2023-05-01",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -98,8 +113,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "The George's shop front in Pernera, with a row of buggies parked outside under the palms.",
+        "CrszX-AvFwx": "Riding in the shop's Polaris RZR four-seat buggy behind a quad on a country road at sunset."
+      },
+      "photosText": "The shop posts its front in Pernera with buggies lined up outside and a ride in its Polaris RZR buggy.",
       "faq": [
         {
           "q": "How much is a scooter at George's Motorbikes?",
@@ -157,8 +175,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "Фасад проката George's в Пернере, перед ним под пальмами стоит ряд багги.",
+        "CrszX-AvFwx": "Поездка на четырёхместном багги Polaris RZR из проката за квадроциклом по загородной дороге на закате."
+      },
+      "photosText": "Прокат выкладывает свой фасад в Пернере с рядом багги перед входом и поездку на своём багги Polaris RZR.",
       "faq": [
         {
           "q": "Сколько стоит скутер в George's Motorbikes?",
@@ -216,8 +237,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "Η πρόσοψη του George's στην Περνέρα, με μια σειρά από buggy παρκαρισμένα απέξω κάτω από τους φοίνικες.",
+        "CrszX-AvFwx": "Βόλτα με το τετραθέσιο buggy Polaris RZR του καταστήματος πίσω από μια γουρούνα, σε επαρχιακό δρόμο στο ηλιοβασίλεμα."
+      },
+      "photosText": "Το κατάστημα ανεβάζει την πρόσοψή του στην Περνέρα, με buggy στη σειρά απέξω, και μια βόλτα με το buggy Polaris RZR του.",
       "faq": [
         {
           "q": "Πόσο κοστίζει ένα σκούτερ στο George's Motorbikes;",
@@ -275,8 +299,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "חזית החנות של George's בפרנרה, עם שורת באגים שחונים בחוץ מתחת לעצי הדקל.",
+        "CrszX-AvFwx": "נסיעה בבאגי ה־Polaris RZR בן ארבעת המושבים של החנות, מאחורי טרקטורון בדרך כפרית בשקיעה."
+      },
+      "photosText": "החנות מעלה את החזית שלה בפרנרה, עם באגים בשורה בחוץ, ונסיעה בבאגי ה־Polaris RZR שלה.",
       "faq": [
         {
           "q": "כמה עולה קטנוע ב־George's Motorbikes?",
@@ -334,8 +361,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "Wejście do wypożyczalni George's w Pernera, a przed nim rząd buggy zaparkowanych pod palmami.",
+        "CrszX-AvFwx": "Jazda czteroosobowym buggy Polaris RZR z wypożyczalni za quadem po wiejskiej drodze o zachodzie słońca."
+      },
+      "photosText": "Wypożyczalnia publikuje swój lokal w Pernera z rzędem buggy przed wejściem i przejażdżkę swoim buggy Polaris RZR.",
       "faq": [
         {
           "q": "Ile kosztuje skuter w George's Motorbikes?",
@@ -393,8 +423,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "Die Ladenfront von George's in Pernera, davor eine Reihe Buggys unter den Palmen.",
+        "CrszX-AvFwx": "Fahrt im viersitzigen Polaris-RZR-Buggy des Verleihs hinter einem Quad auf einer Landstraße bei Sonnenuntergang."
+      },
+      "photosText": "Der Verleih postet seine Ladenfront in Pernera mit Buggys davor und eine Fahrt in seinem Polaris-RZR-Buggy.",
       "faq": [
         {
           "q": "Was kostet ein Roller bei George's Motorbikes?",
@@ -452,8 +485,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "George's butik i Pernera, med en rad buggyar parkerade utanför under palmerna.",
+        "CrszX-AvFwx": "En tur i firmans fyrsitsiga Polaris RZR-buggy bakom en fyrhjuling på en landsväg i solnedgången."
+      },
+      "photosText": "Firman lägger upp sin butik i Pernera med buggyar på rad utanför och en tur i sin Polaris RZR-buggy.",
       "faq": [
         {
           "q": "Vad kostar en scooter hos George's Motorbikes?",
@@ -511,8 +547,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "Fațada magazinului George's din Pernera, cu un șir de buggy-uri parcate afară, sub palmieri.",
+        "CrszX-AvFwx": "O tură în buggy-ul Polaris RZR cu patru locuri al magazinului, în urma unui ATV, pe un drum de țară, la apus."
+      },
+      "photosText": "Magazinul postează fațada din Pernera, cu buggy-uri aliniate afară, și o tură în buggy-ul său Polaris RZR.",
       "faq": [
         {
           "q": "Cât costă un scuter la George's Motorbikes?",
@@ -570,8 +609,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "La devanture de George's à Pernera, avec une rangée de buggys garés dehors sous les palmiers.",
+        "CrszX-AvFwx": "En balade dans le buggy Polaris RZR quatre places de la boutique, derrière un quad, sur une route de campagne au coucher du soleil."
+      },
+      "photosText": "La boutique publie sa devanture à Pernera, avec des buggys alignés dehors, et une balade dans son buggy Polaris RZR.",
       "faq": [
         {
           "q": "Combien coûte un scooter chez George's Motorbikes ?",
@@ -629,8 +671,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "CsEMSbRuUNf": "A George's üzlet homlokzata Pernerában, előtte a pálmák alatt parkoló buggyk sorával.",
+        "CrszX-AvFwx": "Út az üzlet négyüléses Polaris RZR buggyjában egy quad mögött, vidéki úton, naplementekor."
+      },
+      "photosText": "Az üzlet a pernerai homlokzatát posztolja az előtte sorakozó buggykkal, valamint egy utat a Polaris RZR buggyjában.",
       "faq": [
         {
           "q": "Mennyibe kerül egy robogó a George's Motorbikesnál?",

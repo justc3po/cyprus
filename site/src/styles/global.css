@@ -2,6 +2,8 @@
    section titles, a heavy serif for page titles, rounded photo cards, pill buttons, deep green and mustard accents.
    Light theme only. */
 :root {
+  /* height of the sticky site header; sticky boxes and anchor jumps sit below it (two rows when the menu has its own row) */
+  --hdr: 61px;
   --bg: #f7f3ea; --surface: #fffdf8; --sand: #ede5d3; --ink: #221a17; --muted: #6a6058; --line: #e2d9c6;
   --green: #1f6b5c; --green-deep: #174f44; --green-ink: #f7f3ea;
   --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f7f3ea' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E");
@@ -147,7 +149,7 @@ tbody th[scope="row"] a:hover::after { transform: translateX(2px) }
 [dir="rtl"] tbody th[scope="row"] a:hover::after { transform: translateX(-2px) }
 tr.cur th[scope="row"] { background: var(--bg); box-shadow: inset 4px 0 0 var(--mustard) }
 /* Anchored targets stop below the sticky site header. */
-[id], .mpanels { scroll-margin-top: 76px }
+[id], .mpanels { scroll-margin-top: calc(var(--hdr) + 16px) }
 
 td .sm, th .sm { display: none }
 @media (max-width: 560px) {
@@ -170,3 +172,4 @@ td .sm, th .sm { display: none }
 /* Uppercase letter-spaced labels have no meaning in Hebrew script. */
 [dir="rtl"] .crumbs, [dir="rtl"] th, [dir="rtl"] .eyebrow, [dir="rtl"] h2, [dir="rtl"] .btn, [dir="rtl"] .months a, [dir="rtl"] .pager a { letter-spacing: 0 }
 [dir="rtl"] .mapcard .legend { direction: ltr }
+:root:has(.site.many) { --hdr: 86px }

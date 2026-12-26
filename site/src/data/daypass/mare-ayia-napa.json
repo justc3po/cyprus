@@ -19,7 +19,29 @@
   "spa": false,
   "adultsOnly": false,
   "season": "seasonal",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DfJo5Tcj50o",
+      "by": "revbull",
+      "date": "2026-10-31",
+      "own": false,
+      "reel": false
+    },
+    {
+      "id": "DeTu_hmFfEc",
+      "by": "ppaterson7",
+      "date": "2026-10-10",
+      "own": false,
+      "reel": false
+    },
+    {
+      "id": "DZ6_rF-Mdch",
+      "by": "mare_resorts",
+      "date": "2026-06-23",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "phone",
@@ -105,8 +127,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "A guest's view of the resort beach, with thatched umbrellas and sunbeds on sand by low rocks.",
+        "DeTu_hmFfEc": "A guest's view over a pool with a palm island, sunbeds behind and the sea beyond.",
+        "DZ6_rF-Mdch": "A short reel of a swim-up room whose terrace opens straight onto a palm-lined pool."
+      },
+      "photosText": "Guests post the resort's beach with thatched umbrellas and a palm-island pool; the resort adds a swim-up room reel.",
       "faq": [
         {
           "q": "How much is a day pass at Mare Ayia Napa?",
@@ -166,8 +192,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "Пляж курорта глазами гостя: соломенные зонтики и шезлонги на песке у невысоких скал.",
+        "DeTu_hmFfEc": "Бассейн с пальмовым островком глазами гостя: позади шезлонги, дальше море.",
+        "DZ6_rF-Mdch": "Короткий рилс о номере swim-up: с его террасы можно сразу шагнуть в бассейн среди пальм."
+      },
+      "photosText": "Гости выкладывают пляж курорта с соломенными зонтиками и бассейн с пальмовым островком, а сам курорт — рилс о номере swim-up.",
       "faq": [
         {
           "q": "Сколько стоит дневной пропуск в Mare Ayia Napa?",
@@ -227,8 +257,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "Η παραλία του θερέτρου όπως τη βλέπει ένας επισκέπτης, με ψάθινες ομπρέλες και ξαπλώστρες στην άμμο δίπλα σε χαμηλά βράχια.",
+        "DeTu_hmFfEc": "Η θέα ενός επισκέπτη σε μια πισίνα με νησάκι με φοίνικες, ξαπλώστρες πίσω και τη θάλασσα πιο πέρα.",
+        "DZ6_rF-Mdch": "Ένα σύντομο reel από ένα δωμάτιο swim-up, που η βεράντα του ανοίγει κατευθείαν σε μια πισίνα με φοίνικες γύρω."
+      },
+      "photosText": "Οι επισκέπτες ανεβάζουν την παραλία του θερέτρου με τις ψάθινες ομπρέλες και μια πισίνα με νησάκι με φοίνικες· το θέρετρο προσθέτει ένα reel από δωμάτιο swim-up.",
       "faq": [
         {
           "q": "Πόσο κοστίζει το ημερήσιο πάσο στο Mare Ayia Napa;",
@@ -288,8 +322,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "החוף של אתר הנופש מנקודת המבט של אורח, עם שמשיות קש וכיסאות נוח על החול ליד סלעים נמוכים.",
+        "DeTu_hmFfEc": "מבט של אורח על בריכה עם אי של עצי דקל, כיסאות נוח מאחור והים מעבר להם.",
+        "DZ6_rF-Mdch": "רילס קצר של חדר swim-up, שהמרפסת שלו נפתחת ישר אל בריכה מוקפת עצי דקל."
+      },
+      "photosText": "אורחים מעלים את החוף של אתר הנופש עם שמשיות הקש ובריכה עם אי דקלים; אתר הנופש מוסיף רילס של חדר swim-up.",
       "faq": [
         {
           "q": "כמה עולה כרטיס יומי ב־Mare Ayia Napa?",
@@ -349,8 +387,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "Plaża ośrodka oczami gościa: słomiane parasole i leżaki na piasku przy niskich skałach.",
+        "DeTu_hmFfEc": "Basen z palmową wysepką oczami gościa, za nim leżaki, a dalej morze.",
+        "DZ6_rF-Mdch": "Krótka rolka z pokoju typu swim-up, którego taras wychodzi prosto na basen otoczony palmami."
+      },
+      "photosText": "Goście publikują plażę ośrodka ze słomianymi parasolami i basen z palmową wysepką, a ośrodek dodaje rolkę z pokoju swim-up.",
       "faq": [
         {
           "q": "Ile kosztuje karnet dzienny w Mare Ayia Napa?",
@@ -410,8 +452,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "Der Blick eines Gastes auf den Strand des Resorts mit Strohschirmen und Liegen auf dem Sand neben flachen Felsen.",
+        "DeTu_hmFfEc": "Der Blick eines Gastes über einen Pool mit Palmeninsel, dahinter Liegen und weiter hinten das Meer.",
+        "DZ6_rF-Mdch": "Ein kurzes Reel von einem Swim-up-Zimmer, dessen Terrasse direkt in einen palmengesäumten Pool übergeht."
+      },
+      "photosText": "Gäste posten den Strand des Resorts mit Strohschirmen und einen Pool mit Palmeninsel; das Resort steuert ein Reel von einem Swim-up-Zimmer bei.",
       "faq": [
         {
           "q": "Was kostet ein Day Pass im Mare Ayia Napa?",
@@ -471,8 +517,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "En gästs bild av resortens strand, med halmparasoller och solstolar på sanden vid låga klippor.",
+        "DeTu_hmFfEc": "En gästs bild över en pool med en palmö, solstolar bakom och havet bortom.",
+        "DZ6_rF-Mdch": "En kort reel från ett swim up-rum vars terrass leder rakt ut i en palmkantad pool."
+      },
+      "photosText": "Gäster lägger upp resortens strand med halmparasoller och en pool med en palmö; resorten bidrar med en reel från ett swim up-rum.",
       "faq": [
         {
           "q": "Vad kostar ett dagspass på Mare Ayia Napa?",
@@ -532,8 +582,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "Plaja resortului văzută de un oaspete, cu umbrele de stuf și șezlonguri pe nisip, lângă niște stânci joase.",
+        "DeTu_hmFfEc": "O piscină cu o insuliță cu palmieri, văzută de un oaspete, cu șezlonguri în spate și marea dincolo.",
+        "DZ6_rF-Mdch": "Un reel scurt cu o cameră swim-up, a cărei terasă dă direct într-o piscină mărginită de palmieri."
+      },
+      "photosText": "Oaspeții postează plaja resortului cu umbrele de stuf și piscina cu insuliță cu palmieri; resortul adaugă un reel cu o cameră swim-up.",
       "faq": [
         {
           "q": "Cât costă un day pass la Mare Ayia Napa?",
@@ -593,8 +647,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "La plage du resort vue par un client, avec des parasols en paille et des transats sur le sable, près de rochers bas.",
+        "DeTu_hmFfEc": "Une piscine avec un îlot de palmiers, vue par un client, des transats derrière et la mer au loin.",
+        "DZ6_rF-Mdch": "Un court reel d'une chambre swim-up dont la terrasse donne directement sur une piscine bordée de palmiers."
+      },
+      "photosText": "Des clients publient la plage du resort, avec ses parasols en paille, et une piscine à îlot de palmiers ; le resort ajoute un reel d'une chambre swim-up.",
       "faq": [
         {
           "q": "Combien coûte un day pass au Mare Ayia Napa ?",
@@ -654,8 +712,12 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DfJo5Tcj50o": "Egy vendég felvétele az üdülő strandjáról, nádernyőkkel és napozóágyakkal a homokon, alacsony sziklák mellett.",
+        "DeTu_hmFfEc": "Egy vendég felvétele egy pálmás szigetes medencéről, mögötte napozóágyak, azon túl a tenger.",
+        "DZ6_rF-Mdch": "Rövid reel egy swim-up szobáról, amelynek terasza egyenesen egy pálmákkal szegélyezett medencére nyílik."
+      },
+      "photosText": "Vendégek posztolják az üdülő nádernyős strandját és pálmás szigetes medencéjét; az üdülő egy reelt tesz hozzá egy swim-up szobáról.",
       "faq": [
         {
           "q": "Mennyibe kerül a napijegy a Mare Ayia Napában?",

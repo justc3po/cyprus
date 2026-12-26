@@ -2,7 +2,7 @@
   "slug": "ktima-gerolemo",
   "name": "Ktima Gerolemo",
   "area": "limassol",
-  "place": "Just outside Omodos, Limassol wine villages",
+  "place": "Omodos, just outside the village, Limassol wine villages",
   "since": 2009,
   "postcode": "4760",
   "lat": 34.8641851,
@@ -24,7 +24,15 @@
   "phone": "+357 99 696025",
   "price": "€€",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DgasnXqJqt7",
+      "by": "ktima_gerolemo",
+      "date": "2026-12-01",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -79,18 +87,24 @@
       "name": "OpenStreetMap node 4583543392",
       "url": "https://www.openstreetmap.org/node/4583543392",
       "date": "2026-12-26"
+    },
+    {
+      "kind": "own",
+      "name": "Ktima Gerolemo on Instagram (profile)",
+      "url": "https://www.instagram.com/ktima_gerolemo/",
+      "date": "2026-12"
     }
   ],
   "checked": "2026-12-26",
   "text": {
     "en": {
-      "place": "Just outside Omodos, Limassol wine villages",
+      "place": "Omodos, just outside the village, Limassol wine villages",
       "kicker": "An Omodos family estate with cellar tastings and Sunday wine brunches",
       "seoTitle": "Ktima Gerolemo, Omodos: wine tastings and Sunday brunch",
       "desc": "Ktima Gerolemo outside Omodos: estate tastings from €15 on Fridays to Sundays by reservation, Sunday wine brunches, Commandaria and oak-aged Zivania.",
       "lead": "A family winery in the hills just north of Omodos that sells its wines under the Ktima Gerolemo name. Tastings of three or six estate wines with a small platter run on Fridays, Saturdays and Sundays by reservation, and on Sundays there is a set-menu wine brunch. Decanter recommended it in 2025 for its brunches and cellar tastings.",
       "visits": "Estate tastings with platters and Sunday brunch, reservation required",
-      "hours": "Tastings Fri–Sun by reservation (winery site, Nov 2026)",
+      "hours": "Daily 11:00–15:30 (Instagram profile, Dec 2026); the winery site gives tastings Fri–Sun by reservation (Nov 2026); call ahead",
       "price": "Tastings €15 (3 wines) or €20 (6 wines) (winery menu, Nov 2026)",
       "body": [
         {
@@ -109,7 +123,7 @@
         {
           "h": "Visiting",
           "p": [
-            "According to the November 2026 menu, Estate Wine Discovery pours three estate wines with a small platter for €15, and the Signature Wine Experience pours six for €20. A single glass with olives and halloumi costs €7, and cheese or charcuterie boards cost €20 and €25. Tastings run on Fridays, Saturdays and Sundays and are only by prior reservation, through the contact form, by phone or on WhatsApp. An older line on the About page still gives Monday to Saturday, so check when you book.",
+            "According to the November 2026 menu, Estate Wine Discovery pours three estate wines with a small platter for €15, and the Signature Wine Experience pours six for €20. A single glass with olives and halloumi costs €7, and cheese or charcuterie boards cost €20 and €25. Tastings run on Fridays, Saturdays and Sundays and are only by prior reservation, through the contact form, by phone or on WhatsApp. The winery's Instagram profile, checked in December 2026, gives daily hours of 11:00 to 15:30. An older line on the About page still gives Monday to Saturday, so check when you book.",
             "Wine Brunching Sundays, in summer and winter editions, is a set menu of Cypriot dishes such as grilled Paphos pitta and arkatena, the chickpea-leavened bread of Omodos, with a guided masterclass by the producer. Decanter listed the brunch as running from 11:00 to 16:00 in 2025. The estate also hosts weddings and private events."
           ]
         },
@@ -123,7 +137,7 @@
       "faq": [
         {
           "q": "When can I do a tasting at Ktima Gerolemo?",
-          "a": "On Fridays, Saturdays and Sundays, by prior reservation only (winery site, November 2026)."
+          "a": "Its Instagram profile gives daily hours of 11:00–15:30 (December 2026), while the winery site lists tastings on Fridays, Saturdays and Sundays by prior reservation only (November 2026). Call ahead to check."
         },
         {
           "q": "How much does a tasting cost?",
@@ -138,8 +152,550 @@
           "a": "Yes. Linos tou Charilaou, near the monastery in the village centre, is a medieval wine press kept as a museum."
         }
       ],
-      "posts": {},
-      "photosText": ""
+      "posts": {
+        "DgasnXqJqt7": "A Sunday wine brunch spread of cheeses, halloumi, eggs and cured meats, with a bottle of the estate's Morokanella."
+      },
+      "photosText": "The estate posts a reel of its Sunday wine brunch, with sharing boards and its Morokanella white."
+    },
+    "ru": {
+      "place": "Омодос, сразу за деревней, винные деревни Лимасола",
+      "kicker": "Семейное хозяйство в Омодосе с дегустациями в погребе и винными бранчами по воскресеньям",
+      "seoTitle": "Ktima Gerolemo, Омодос: дегустации и воскресный бранч",
+      "desc": "Ktima Gerolemo у Омодоса: дегустации от 15 € с пятницы по воскресенье по записи, винные бранчи по воскресеньям, Commandaria и зивания из дубовых бочек.",
+      "lead": "Семейная винодельня в холмах сразу к северу от Омодоса, которая продаёт свои вина под маркой Ktima Gerolemo. Дегустации трёх или шести вин хозяйства с небольшой тарелкой закусок проходят по пятницам, субботам и воскресеньям по записи, а по воскресеньям здесь устраивают винный бранч с фиксированным меню. В 2025 году Decanter рекомендовал её за бранчи и дегустации в погребе.",
+      "visits": "Дегустации вин хозяйства с закусками и воскресный бранч, только по записи",
+      "hours": "Ежедневно 11:00–15:30 (профиль в Instagram, декабрь 2026); на сайте винодельни — дегустации пт–вс по записи (ноябрь 2026); звоните заранее",
+      "price": "Дегустации 15 € (3 вина) или 20 € (6 вин) (меню винодельни, ноябрь 2026)",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Брошюра «Винные маршруты Кипра» 2015 года описывает винодельню, которая тогда называлась Profitis Elias Winery: её основали в 2009 году братья Афинодорос и Харис Афинодору на дороге из Омодоса в сторону Агиос Николаоса, у неё было 13 гектаров собственных виноградников, а вина продавались под маркой Ktima Yerolemos.",
+            "Сегодня, по словам винодельни, она выпускает больше 200 000 бутылок в год и ждёт свыше 10 000 гостей ежегодно. Её вина продаются на самой винодельне, в старой винодавильне в Омодосе и в винных магазинах по всему Кипру."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "В линейке — белые, розовые, красные и сладкие вина, а также зивания, шесть месяцев выдержанная в дубе. Брошюра 2015 года рекомендовала розовое и красное из Maratheftiko и сладкие вина из провяленного на солнце Muscat of Alexandria. В материале Decanter 2025 года о выходных в краю Commandaria описана дегустация в погребе, где наливают Commandaria и выдержанную зиванию с оливками и сыром."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Согласно меню на ноябрь 2026 года, на Estate Wine Discovery наливают три вина хозяйства с небольшой тарелкой закусок за 15 €, а на Signature Wine Experience — шесть вин за 20 €. Бокал вина с оливками и халлуми стоит 7 €, сырная тарелка и мясная нарезка — 20 и 25 €. Дегустации проходят по пятницам, субботам и воскресеньям и только по предварительной записи — через форму на сайте, по телефону или в WhatsApp. В профиле винодельни в Instagram (проверено в декабре 2026) указаны часы ежедневно с 11:00 до 15:30. В одной из старых строк на странице About до сих пор указаны дни с понедельника по субботу, так что уточните это при записи.",
+            "Wine Brunching Sundays, в летнем и зимнем вариантах, — это фиксированное меню кипрских блюд, например пафосской питы с гриля и аркатены, омодосского хлеба на нутовой закваске, с мастер-классом от самого производителя. По данным Decanter, в 2025 году бранч шёл с 11:00 до 16:00. Хозяйство также принимает свадьбы и частные мероприятия."
+          ]
+        },
+        {
+          "h": "Рядом",
+          "p": [
+            "В центре деревни, у монастыря Тимиос Ставрос, находится Linos tou Charilaou — средневековая винодавильня, превращённая в небольшой музей, где показывают, как раньше делали вино. Decanter также советовал Gerolemo Vini Bar Café на главной площади, чтобы пообедать и купить бутылки с собой. Если собираетесь на несколько дегустаций, заранее договоритесь, кто будет за рулём и не будет пить, или закажите такси."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Когда можно попасть на дегустацию в Ktima Gerolemo?",
+          "a": "В профиле в Instagram указано: ежедневно 11:00–15:30 (декабрь 2026), а на сайте винодельни — дегустации по пятницам, субботам и воскресеньям, только по предварительной записи (ноябрь 2026). Уточните по телефону."
+        },
+        {
+          "q": "Сколько стоит дегустация?",
+          "a": "15 € за три вина хозяйства или 20 € за шесть, в обоих случаях с небольшой тарелкой закусок (меню на ноябрь 2026)."
+        },
+        {
+          "q": "Что такое Wine Brunching Sundays?",
+          "a": "Воскресное фиксированное меню кипрских блюд, в том числе омодосского хлеба аркатена, с винным мастер-классом от производителя. Бронируйте заранее."
+        },
+        {
+          "q": "Стоит ли посмотреть старую винодавильню в Омодосе?",
+          "a": "Да. Linos tou Charilaou у монастыря в центре деревни — средневековая винодавильня, которую сохранили как музей."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Стол воскресного винного бранча: сыры, халлуми, яйца и мясные деликатесы, а к ним бутылка Morokanella хозяйства."
+      },
+      "photosText": "Хозяйство выкладывает рилс о своём воскресном винном бранче, с досками закусок на компанию и белым Morokanella."
+    },
+    "el": {
+      "place": "Όμοδος, λίγο έξω από το χωριό, κρασοχώρια Λεμεσού",
+      "kicker": "Οικογενειακό κτήμα στο Όμοδος με γευσιγνωσίες στην κάβα και κυριακάτικα brunch με κρασί",
+      "seoTitle": "Ktima Gerolemo, Όμοδος: γευσιγνωσίες και brunch Κυριακής",
+      "desc": "Ktima Gerolemo έξω από το Όμοδος: γευσιγνωσίες από 15 € Παρασκευή–Κυριακή με κράτηση, κυριακάτικα brunch με κρασί, Κουμανδαρία και ζιβανία από δρύινο βαρέλι.",
+      "lead": "Οικογενειακό οινοποιείο στους λόφους λίγο βόρεια του Ομόδους, που πουλά τα κρασιά του με το όνομα Ktima Gerolemo. Γευσιγνωσίες τριών ή έξι κρασιών του κτήματος με μια μικρή πιατέλα γίνονται Παρασκευή, Σάββατο και Κυριακή με κράτηση, και τις Κυριακές υπάρχει brunch με κρασί και σταθερό μενού. Το Decanter το πρότεινε το 2025 για τα brunch και τις γευσιγνωσίες του στην κάβα.",
+      "visits": "Γευσιγνωσίες του κτήματος με πιατέλες και brunch την Κυριακή, απαραίτητη κράτηση",
+      "hours": "Καθημερινά 11:00–15:30 (προφίλ στο Instagram, Δεκέμβριος 2026)· ο ιστότοπος του οινοποιείου δίνει γευσιγνωσίες Παρ.–Κυρ. με κράτηση (Νοέμβριος 2026)· τηλεφωνήστε από πριν",
+      "price": "Γευσιγνωσίες 15 € (3 κρασιά) ή 20 € (6 κρασιά) (μενού οινοποιείου, Νοέμβριος 2026)",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Το φυλλάδιο «Οινικοί Δρόμοι της Κύπρου» του 2015 περιγράφει το οινοποιείο, που τότε λεγόταν Profitis Elias Winery, ως ιδρυμένο το 2009 από τους αδελφούς Αθηνόδωρο και Χάρη Αθηνοδώρου στον δρόμο από το Όμοδος προς τον Άγιο Νικόλαο, με 13 εκτάρια δικών τους αμπελώνων και κρασιά με την ετικέτα Ktima Yerolemos.",
+            "Σήμερα το οινοποιείο αναφέρει ότι βγάζει περισσότερες από 200.000 φιάλες τον χρόνο και περιμένει πάνω από 10.000 επισκέπτες ετησίως. Τα κρασιά του πωλούνται στο οινοποιείο, στον παλιό ληνό του Ομόδους και σε κάβες σε όλη την Κύπρο."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Η γκάμα περιλαμβάνει λευκά, ροζέ, ερυθρά και γλυκά κρασιά, καθώς και ζιβανία παλαιωμένη έξι μήνες σε δρύινο βαρέλι. Το φυλλάδιο του 2015 πρότεινε το ροζέ και το ερυθρό από Maratheftiko και τα γλυκά κρασιά από λιαστό Muscat of Alexandria. Ο οδηγός του Decanter για ένα Σαββατοκύριακο Κουμανδαρίας, το 2025, περιγράφει μια γευσιγνωσία στην κάβα που περιλαμβάνει Κουμανδαρία και παλαιωμένη ζιβανία με ελιές και τυρί."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Σύμφωνα με το μενού του Νοεμβρίου 2026, το Estate Wine Discovery περιλαμβάνει τρία κρασιά του κτήματος με μια μικρή πιατέλα για 15 €, και το Signature Wine Experience έξι κρασιά για 20 €. Ένα ποτήρι με ελιές και χαλλούμι κοστίζει 7 €, και οι πιατέλες τυριών ή αλλαντικών 20 € και 25 €. Οι γευσιγνωσίες γίνονται Παρασκευή, Σάββατο και Κυριακή και μόνο με προηγούμενη κράτηση, μέσω της φόρμας επικοινωνίας, τηλεφωνικά ή μέσω WhatsApp. Το προφίλ του οινοποιείου στο Instagram, όπως το είδαμε τον Δεκέμβριο του 2026, δίνει ωράριο 11:00 έως 15:30 κάθε μέρα. Μια παλαιότερη αναφορά στη σελίδα About δίνει ακόμη Δευτέρα έως Σάββατο, οπότε επιβεβαιώστε όταν κλείνετε.",
+            "Το Wine Brunching Sundays, σε καλοκαιρινή και χειμερινή εκδοχή, είναι σταθερό μενού με κυπριακά πιάτα, όπως ψητή πίτα Πάφου και αρκατένα, το ψωμί του Ομόδους με προζύμι από ρεβίθια, μαζί με masterclass από τον ίδιο τον παραγωγό. Το Decanter έδινε για το brunch ωράριο 11:00 έως 16:00 το 2025. Το κτήμα φιλοξενεί επίσης γάμους και ιδιωτικές εκδηλώσεις."
+          ]
+        },
+        {
+          "h": "Κοντά",
+          "p": [
+            "Στο κέντρο του χωριού, κοντά στη μονή του Τιμίου Σταυρού, βρίσκεται ο Λινός του Χαρίλαου, ένας μεσαιωνικός ληνός που έγινε μικρό μουσείο και δείχνει πώς φτιαχνόταν παλιά το κρασί. Το Decanter πρότεινε επίσης το Gerolemo Vini Bar Café στην κεντρική πλατεία για μεσημεριανό και φιάλες για το σπίτι. Αν σκοπεύετε να κάνετε περισσότερες από μία γευσιγνωσίες, ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει ή κλείστε ταξί."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Πότε μπορώ να κάνω γευσιγνωσία στο Ktima Gerolemo;",
+          "a": "Το προφίλ στο Instagram δίνει ωράριο 11:00–15:30 κάθε μέρα (Δεκέμβριος 2026), ενώ ο ιστότοπος του οινοποιείου δίνει γευσιγνωσίες Παρασκευή, Σάββατο και Κυριακή, μόνο με προηγούμενη κράτηση (Νοέμβριος 2026). Τηλεφωνήστε για να επιβεβαιώσετε."
+        },
+        {
+          "q": "Πόσο κοστίζει μια γευσιγνωσία;",
+          "a": "15 € για τρία κρασιά του κτήματος ή 20 € για έξι, και στις δύο περιπτώσεις με μικρή πιατέλα (μενού Νοεμβρίου 2026)."
+        },
+        {
+          "q": "Τι είναι το Wine Brunching Sundays;",
+          "a": "Κυριακάτικο σταθερό μενού με κυπριακά πιάτα, ανάμεσά τους η αρκατένα του Ομόδους, με masterclass κρασιού από τον ίδιο τον παραγωγό. Κλείστε από πριν."
+        },
+        {
+          "q": "Αξίζει να δω τον παλιό ληνό στο Όμοδος;",
+          "a": "Ναι. Ο Λινός του Χαρίλαου, κοντά στη μονή στο κέντρο του χωριού, είναι μεσαιωνικός ληνός που διατηρείται ως μουσείο."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Κυριακάτικο brunch με κρασί: τυριά, χαλλούμι, αυγά και αλλαντικά, με μια φιάλη Morokanella του κτήματος."
+      },
+      "photosText": "Το κτήμα ανεβάζει ένα reel από το κυριακάτικο brunch με κρασί, με πιατέλες για μοίρασμα και το λευκό Morokanella του."
+    },
+    "he": {
+      "place": "אומודוס, ממש מחוץ לכפר, כפרי היין של לימסול",
+      "kicker": "אחוזה משפחתית באומודוס עם טעימות במרתף ובראנץ' יין בימי ראשון",
+      "seoTitle": "Ktima Gerolemo, אומודוס: טעימות יין ובראנץ' בראשון",
+      "desc": "Ktima Gerolemo ליד אומודוס: טעימות מ־€15 בימים שישי עד ראשון בהזמנה, בראנץ' יין בימי ראשון, Commandaria וזיבניה שהתיישנה בעץ אלון.",
+      "lead": "יקב משפחתי בגבעות שממש מצפון לאומודוס, שמוכר את היינות שלו בשם Ktima Gerolemo. טעימות של שלושה או שישה יינות של האחוזה עם מגש קטן מתקיימות בימי שישי, שבת וראשון בהזמנה מראש, ובימי ראשון יש בראנץ' יין בתפריט קבוע. Decanter המליץ עליו ב־2025 בזכות הבראנצ'ים והטעימות במרתף.",
+      "visits": "טעימות של יינות האחוזה עם מגשים ובראנץ' בימי ראשון, חובה להזמין מראש",
+      "hours": "כל יום 11:00–15:30 (פרופיל האינסטגרם, דצמבר 2026); באתר היקב מופיעות טעימות בימים שישי–ראשון בהזמנה מראש (נובמבר 2026); כדאי להתקשר מראש",
+      "price": "טעימות €15 (3 יינות) או €20 (6 יינות) (תפריט היקב, נובמבר 2026)",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "חוברת Cyprus Wine Routes מ־2015 מתארת את היקב, שנקרא אז Profitis Elias Winery, כמי שנוסד ב־2009 בידי האחים אתינודורוס וחאריס אתינודורו, בדרך מאומודוס לכיוון אגיוס ניקולאוס, עם 13 הקטרים של כרמים משלהם ויינות שנמכרו בתווית Ktima Yerolemos.",
+            "היום היקב מציין שהוא מייצר יותר מ־200,000 בקבוקים בשנה ומצפה ליותר מ־10,000 מבקרים בשנה. היינות שלו נמכרים ביקב, בגת הישנה של אומודוס ובחנויות יין ברחבי קפריסין."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "הסדרה כוללת לבנים, רוזה, אדומים ויינות מתוקים, וגם זיבניה שהתיישנה שישה חודשים בעץ אלון. החוברת מ־2015 המליצה על הרוזה ועל האדום מ־Maratheftiko ועל היינות המתוקים מ־Muscat of Alexandria שיובש בשמש. בסוף השבוע של ה־Commandaria של Decanter ב־2025 מתוארת טעימה במרתף שכוללת Commandaria וזיבניה מיושנת עם זיתים וגבינה."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "לפי התפריט של נובמבר 2026, ב־Estate Wine Discovery מוזגים שלושה יינות של האחוזה עם מגש קטן ב־€15, וב־Signature Wine Experience שישה יינות ב־€20. כוס אחת עם זיתים וחלומי עולה €7, ומגשי גבינות או נקניקים עולים €20 ו־€25. הטעימות מתקיימות בימי שישי, שבת וראשון ורק בהזמנה מראש, דרך טופס יצירת הקשר, בטלפון או בוואטסאפ. בפרופיל האינסטגרם של היקב (נבדק בדצמבר 2026) מופיעות שעות פתיחה מ־11:00 עד 15:30 כל יום. בעמוד „אודות” עדיין מופיעה שורה ישנה יותר עם הימים שני עד שבת, אז כדאי לוודא כשמזמינים.",
+            "Wine Brunching Sundays, במהדורת קיץ ובמהדורת חורף, הוא תפריט קבוע של מנות קפריסאיות כמו פיתה של פאפוס על הגריל וארקטנה, לחם מחמצת החומוס של אומודוס, עם כיתת אמן מודרכת מפי היצרן. לפי Decanter, ב־2025 הבראנץ' התקיים בין 11:00 ל־16:00. באחוזה נערכים גם חתונות ואירועים פרטיים."
+          ]
+        },
+        {
+          "h": "בסביבה",
+          "p": [
+            "במרכז הכפר, ליד מנזר טימיוס סטברוס, נמצא Linos tou Charilaou, גת מימי הביניים שהפכה למוזיאון קטן שמראה איך ייצרו פעם יין. Decanter הציע גם את Gerolemo Vini Bar Café שבכיכר המרכזית לארוחת צהריים ולבקבוקים הביתה. אם מתכננים יותר מטעימה אחת, כדאי לקבוע נהג תורן או להזמין מונית."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "מתי אפשר לעשות טעימה ב־Ktima Gerolemo?",
+          "a": "בפרופיל האינסטגרם מופיע כל יום 11:00–15:30 (דצמבר 2026), ובאתר היקב מופיעות טעימות בימי שישי, שבת וראשון, ורק בהזמנה מראש (נובמבר 2026). כדאי להתקשר ולוודא."
+        },
+        {
+          "q": "כמה עולה טעימה?",
+          "a": "€15 לשלושה יינות של האחוזה או €20 לשישה, בשני המקרים עם מגש קטן (התפריט של נובמבר 2026)."
+        },
+        {
+          "q": "מה זה Wine Brunching Sundays?",
+          "a": "תפריט קבוע של מנות קפריסאיות בימי ראשון, כולל לחם ארקטנה של אומודוס, עם כיתת אמן מודרכת ביין מפי היצרן. צריך להזמין מראש."
+        },
+        {
+          "q": "שווה לראות את הגת הישנה באומודוס?",
+          "a": "כן. Linos tou Charilaou, ליד המנזר שבמרכז הכפר, היא גת מימי הביניים שנשמרה כמוזיאון."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "שולחן בראנץ' יין של יום ראשון עם גבינות, חלומי, ביצים ונקניקים, ובקבוק Morokanella של האחוזה."
+      },
+      "photosText": "האחוזה מעלה רילס של בראנץ' היין שלה בימי ראשון, עם קרשים לחלוק ועם ה־Morokanella הלבן שלה."
+    },
+    "pl": {
+      "place": "Omodos, tuż za wsią, wioski winiarskie Limassolu",
+      "kicker": "Rodzinna posiadłość pod Omodos z degustacjami w piwnicy i niedzielnymi brunchami z winem",
+      "seoTitle": "Ktima Gerolemo, Omodos: degustacje i niedzielny brunch",
+      "desc": "Ktima Gerolemo pod Omodos: degustacje od 15 € od piątku do niedzieli po rezerwacji, niedzielne brunche z winem, Commandaria i Zivania dojrzewająca w dębie.",
+      "lead": "Rodzinna winiarnia na wzgórzach tuż na północ od Omodos, która sprzedaje swoje wina pod marką Ktima Gerolemo. Degustacje trzech lub sześciu win z posiadłości z małą deską przekąsek odbywają się w piątki, soboty i niedziele po rezerwacji, a w niedziele jest brunch z winem i stałym menu. Decanter polecał ją w 2025 roku za brunche i degustacje w piwnicy.",
+      "visits": "Degustacje win z posiadłości z deskami przekąsek i niedzielny brunch, wymagana rezerwacja",
+      "hours": "Codziennie 11:00–15:30 (profil na Instagramie, grudzień 2026); strona winiarni podaje degustacje pt.–nd. po rezerwacji (listopad 2026); zadzwoń wcześniej",
+      "price": "Degustacje 15 € (3 wina) lub 20 € (6 win) (menu winiarni, listopad 2026)",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Broszura Cyprus Wine Routes z 2015 roku opisuje winiarnię, nazywaną wtedy Profitis Elias Winery, jako założoną w 2009 roku przez braci Athinodorosa i Harisa Athinodorou przy drodze z Omodos w stronę Agios Nikolaos, z 13 hektarami własnych winnic i winami sprzedawanymi pod etykietą Ktima Yerolemos.",
+            "Dziś winiarnia podaje, że robi ponad 200 000 butelek rocznie i spodziewa się ponad 10 000 gości w roku. Jej wina można kupić w winiarni, przy starej tłoczni wina w Omodos i w sklepach z winem na całym Cyprze."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "W ofercie są wina białe, różowe, czerwone i słodkie, a także Zivania dojrzewająca sześć miesięcy w dębie. Broszura z 2015 roku polecała różowe i czerwone wino z Maratheftiko oraz wina słodkie z suszonego na słońcu Muscata aleksandryjskiego. Opis weekendu z Commandarią w Decanterze z 2025 roku wspomina degustację w piwnicy z Commandarią i leżakowaną Zivanią, z oliwkami i serem."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Według menu z listopada 2026 roku Estate Wine Discovery to trzy wina z posiadłości z małą deską przekąsek za 15 €, a Signature Wine Experience – sześć win za 20 €. Jeden kieliszek z oliwkami i halloumi kosztuje 7 €, a deski serów lub wędlin 20 € i 25 €. Degustacje odbywają się w piątki, soboty i niedziele, wyłącznie po wcześniejszej rezerwacji przez formularz kontaktowy, telefonicznie lub przez WhatsApp. Profil winiarni na Instagramie (sprawdzony w grudniu 2026 roku) podaje godziny 11:00–15:30 codziennie. Starsza linijka na stronie „O nas” wciąż podaje od poniedziałku do soboty, więc upewnij się przy rezerwacji.",
+            "Wine Brunching Sundays, w wersji letniej i zimowej, to stałe menu cypryjskich dań, takich jak grillowana pita z Pafos czy arkatena, chleb z Omodos na zakwasie z ciecierzycy, z masterclassem prowadzonym przez producenta. Decanter podawał w 2025 roku, że brunch trwa od 11:00 do 16:00. Posiadłość organizuje też wesela i imprezy prywatne."
+          ]
+        },
+        {
+          "h": "W pobliżu",
+          "p": [
+            "W centrum wioski, niedaleko klasztoru Timios Stavros, jest Linos tou Charilaou, średniowieczna tłocznia wina zamieniona w małe muzeum, które pokazuje, jak dawniej robiono wino. Decanter polecał też Gerolemo Vini Bar Café na głównym placu na lunch i butelki na wynos. Jeśli planujesz więcej niż jedną degustację, ustalcie, kto prowadzi i nie pije, albo zamów taksówkę."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kiedy można przyjść na degustację do Ktima Gerolemo?",
+          "a": "Profil na Instagramie podaje codziennie 11:00–15:30 (grudzień 2026), a strona winiarni – degustacje w piątki, soboty i niedziele, wyłącznie po wcześniejszej rezerwacji (listopad 2026). Zadzwoń i upewnij się."
+        },
+        {
+          "q": "Ile kosztuje degustacja?",
+          "a": "15 € za trzy wina z posiadłości lub 20 € za sześć, w obu przypadkach z małą deską przekąsek (menu z listopada 2026)."
+        },
+        {
+          "q": "Czym jest Wine Brunching Sundays?",
+          "a": "To niedzielne stałe menu cypryjskich dań, w tym chleba arkatena z Omodos, z masterclassem winiarskim prowadzonym przez producenta. Zarezerwuj wcześniej."
+        },
+        {
+          "q": "Czy warto zobaczyć starą tłocznię wina w Omodos?",
+          "a": "Tak. Linos tou Charilaou, niedaleko klasztoru w centrum wioski, to średniowieczna tłocznia wina zachowana jako muzeum."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Niedzielny brunch z winem: sery, halloumi, jajka i wędliny, a do tego butelka Morokanelli z posiadłości."
+      },
+      "photosText": "Posiadłość publikuje rolkę ze swojego niedzielnego brunchu z winem, z deskami do dzielenia się i własną białą Morokanellą."
+    },
+    "de": {
+      "place": "Omodos, gleich außerhalb des Dorfes, Weindörfer von Limassol",
+      "kicker": "Ein Familiengut bei Omodos mit Kellerverkostungen und Wein-Brunch am Sonntag",
+      "seoTitle": "Ktima Gerolemo, Omodos: Weinverkostungen und Sonntagsbrunch",
+      "desc": "Ktima Gerolemo bei Omodos: Verkostungen ab 15 € Freitag bis Sonntag nach Reservierung, Wein-Brunch am Sonntag, Commandaria und Zivania aus dem Eichenfass.",
+      "lead": "Ein Familienweingut in den Hügeln gleich nördlich von Omodos, das seine Weine unter dem Namen Ktima Gerolemo verkauft. Verkostungen von drei oder sechs Weinen des Guts mit einer kleinen Platte gibt es freitags, samstags und sonntags nach Reservierung, und sonntags einen Wein-Brunch mit festem Menü. Decanter empfahl das Gut 2025 für seine Brunches und Kellerverkostungen.",
+      "visits": "Verkostungen mit Platten und Sonntagsbrunch, Reservierung erforderlich",
+      "hours": "Täglich 11:00–15:30 Uhr (Instagram-Profil, Dez. 2026); die Website des Weinguts nennt Verkostungen Fr–So nach Reservierung (Nov. 2026); vorher anrufen",
+      "price": "Verkostungen 15 € (3 Weine) oder 20 € (6 Weine) (Karte des Weinguts, Nov. 2026)",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Die Broschüre Cyprus Wine Routes von 2015 beschreibt das Weingut, das damals Profitis Elias Winery hieß, als 2009 von den Brüdern Athinodoros und Haris Athinodorou gegründet, an der Straße von Omodos Richtung Agios Nikolaos, mit 13 Hektar eigenen Weinbergen und Weinen unter dem Etikett Ktima Yerolemos.",
+            "Heute macht das Weingut nach eigenen Angaben über 200.000 Flaschen im Jahr und erwartet jährlich mehr als 10.000 Besucher. Seine Weine werden im Weingut, an der alten Weinpresse in Omodos und in Weinhandlungen auf ganz Zypern verkauft."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Das Sortiment umfasst Weiß-, Rosé-, Rot- und Süßweine sowie Zivania, die sechs Monate im Eichenfass reift. Die Broschüre von 2015 empfahl den Rosé und den Rotwein aus Maratheftiko und die Süßweine aus sonnengetrocknetem Muskat von Alexandria. Decanters Commandaria-Wochenende von 2025 beschreibt eine Kellerverkostung mit Commandaria und gereifter Zivania zu Oliven und Käse."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Laut der Karte vom November 2026 schenkt die Estate Wine Discovery drei Weine des Guts mit einer kleinen Platte für 15 € aus, die Signature Wine Experience sechs für 20 €. Ein einzelnes Glas mit Oliven und Halloumi kostet 7 €, Käse- oder Wurstplatten 20 € und 25 €. Verkostungen gibt es freitags, samstags und sonntags, nur nach vorheriger Reservierung über das Kontaktformular, telefonisch oder per WhatsApp. Das Instagram-Profil des Weinguts (Stand Dezember 2026) nennt tägliche Öffnungszeiten von 11:00 bis 15:30 Uhr. Eine ältere Zeile auf der About-Seite nennt noch Montag bis Samstag, also bei der Buchung nachfragen.",
+            "Wine Brunching Sundays, in einer Sommer- und einer Winterausgabe, ist ein festes Menü zyprischer Gerichte wie gegrillter Paphos-Pitta und Arkatena, dem mit Kichererbsen-Sauerteig gebackenen Brot aus Omodos, mit einer geführten Masterclass des Erzeugers. Decanter gab für den Brunch 2025 die Zeit von 11:00 bis 16:00 Uhr an. Das Gut richtet auch Hochzeiten und private Feiern aus."
+          ]
+        },
+        {
+          "h": "In der Nähe",
+          "p": [
+            "Im Dorfzentrum, nahe dem Kloster Timios Stavros, steht Linos tou Charilaou, eine mittelalterliche Weinpresse, die heute als kleines Museum zeigt, wie früher Wein gemacht wurde. Decanter empfahl außerdem Gerolemo Vini Bar Café am Hauptplatz für ein Mittagessen und Flaschen zum Mitnehmen. Wer mehr als eine Verkostung plant, sollte einen Fahrer bestimmen, der nicht trinkt, oder ein Taxi buchen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wann kann man bei Ktima Gerolemo verkosten?",
+          "a": "Das Instagram-Profil nennt täglich 11:00–15:30 Uhr (Dezember 2026), die Website des Weinguts Verkostungen freitags, samstags und sonntags, nur nach vorheriger Reservierung (November 2026). Vorher anrufen und nachfragen."
+        },
+        {
+          "q": "Was kostet eine Verkostung?",
+          "a": "15 € für drei Weine des Guts oder 20 € für sechs, beide mit einer kleinen Platte (Karte vom November 2026)."
+        },
+        {
+          "q": "Was ist Wine Brunching Sundays?",
+          "a": "Ein festes Sonntagsmenü zyprischer Gerichte, darunter Arkatena-Brot aus Omodos, mit einer geführten Wein-Masterclass des Erzeugers. Vorher buchen."
+        },
+        {
+          "q": "Lohnt sich die alte Weinpresse in Omodos?",
+          "a": "Ja. Linos tou Charilaou nahe dem Kloster im Dorfzentrum ist eine mittelalterliche Weinpresse, die als Museum erhalten ist."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Der Wein-Brunch am Sonntag mit Käse, Halloumi, Eiern und Wurstwaren, dazu eine Flasche Morokanella des Guts."
+      },
+      "photosText": "Das Gut postet ein Reel von seinem Wein-Brunch am Sonntag, mit Platten zum Teilen und seinem weißen Morokanella."
+    },
+    "sv": {
+      "place": "Omodos, strax utanför byn, vinbyarna kring Limassol",
+      "kicker": "En familjegård vid Omodos med provningar i källaren och vinbrunch på söndagar",
+      "seoTitle": "Ktima Gerolemo, Omodos: vinprovning och söndagsbrunch",
+      "desc": "Ktima Gerolemo utanför Omodos: provningar från 15 € fredag till söndag efter bokning, vinbrunch på söndagar, Commandaria och ekfatslagrad zivania.",
+      "lead": "Ett familjevineri i kullarna strax norr om Omodos som säljer sina viner under namnet Ktima Gerolemo. Provningar av tre eller sex av gårdens viner med en liten bricka hålls fredagar, lördagar och söndagar efter bokning, och på söndagar finns en vinbrunch med fast meny. Decanter rekommenderade gården 2025 för brunchen och källarprovningarna.",
+      "visits": "Provningar av gårdens viner med brickor och söndagsbrunch, bokning krävs",
+      "hours": "Alla dagar 11.00–15.30 (Instagramprofilen, december 2026); vineriets webbplats anger provningar fre–sön efter bokning (november 2026); ring i förväg",
+      "price": "Provningar 15 € (3 viner) eller 20 € (6 viner) (vineriets meny, november 2026)",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Broschyren Cyprus Wine Routes från 2015 beskriver vineriet, som då hette Profitis Elias Winery, som grundat 2009 av bröderna Athinodoros och Haris Athinodorou vid vägen från Omodos mot Agios Nikolaos, med 13 hektar egna vinodlingar och viner som såldes under etiketten Ktima Yerolemos.",
+            "I dag uppger vineriet att det gör mer än 200 000 flaskor om året och räknar med över 10 000 besökare årligen. Vinerna säljs på vineriet, vid den gamla vinpressen i Omodos och i vinbutiker runt om på Cypern."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Sortimentet omfattar vita viner, roséer, röda och söta viner, och dessutom en zivania som har lagrats sex månader på ek. Broschyren från 2015 rekommenderade rosén och det röda vinet på Maratheftiko och de söta vinerna av soltorkad Muscat of Alexandria. Decanters artikel om en Commandariahelg 2025 beskriver en källarprovning med Commandaria och lagrad zivania, med oliver och ost till."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Enligt menyn från november 2026 serveras tre av gårdens viner med en liten bricka för 15 € i Estate Wine Discovery, och sex viner för 20 € i Signature Wine Experience. Ett enstaka glas med oliver och halloumi kostar 7 €, och ost- eller charkbrickor kostar 20 € respektive 25 €. Provningar hålls fredagar, lördagar och söndagar och bara efter förhandsbokning, via kontaktformuläret, per telefon eller på WhatsApp. Vineriets Instagramprofil (kontrollerad i december 2026) anger öppet alla dagar 11.00–15.30. En äldre rad på sidan About anger fortfarande måndag till lördag, så fråga när du bokar.",
+            "Wine Brunching Sundays, i en sommar- och en vinterversion, är en fast meny med cypriotiska rätter som grillad pitta från Pafos och arkatena, det kikärtsjästa brödet från Omodos, med en guidad masterclass av producenten. Decanter angav att brunchen pågick 11.00–16.00 under 2025. Gården ordnar också bröllop och privata evenemang."
+          ]
+        },
+        {
+          "h": "I närheten",
+          "p": [
+            "I bykärnan, nära klostret Timios Stavros, ligger Linos tou Charilaou, en medeltida vinpress som har gjorts om till ett litet museum som visar hur vin gjordes förr. Decanter föreslog också Gerolemo Vini Bar Café vid stora torget för lunch och flaskor att ta med hem. Om du planerar mer än en provning, kom överens om en nykter chaufför eller boka taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "När kan jag göra en provning på Ktima Gerolemo?",
+          "a": "Instagramprofilen anger alla dagar 11.00–15.30 (december 2026), medan vineriets webbplats anger provningar fredagar, lördagar och söndagar, bara efter förhandsbokning (november 2026). Ring och kontrollera i förväg."
+        },
+        {
+          "q": "Vad kostar en provning?",
+          "a": "15 € för tre av gårdens viner eller 20 € för sex, båda med en liten bricka (menyn från november 2026)."
+        },
+        {
+          "q": "Vad är Wine Brunching Sundays?",
+          "a": "En fast söndagsmeny med cypriotiska rätter, bland annat arkatenabröd från Omodos, med en guidad vinmasterclass av producenten. Boka i förväg."
+        },
+        {
+          "q": "Är den gamla vinpressen i Omodos värd ett besök?",
+          "a": "Ja. Linos tou Charilaou, nära klostret i bykärnan, är en medeltida vinpress som bevaras som museum."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Söndagens vinbrunch med ostar, halloumi, ägg och charkuterier, och en flaska av gårdens Morokanella."
+      },
+      "photosText": "Gården lägger upp en reel från sin vinbrunch på söndagar, med brickor att dela och sin vita Morokanella."
+    },
+    "ro": {
+      "place": "Omodos, chiar lângă sat, satele viticole din zona Limassol",
+      "kicker": "Un domeniu de familie din Omodos, cu degustări în pivniță și brunchuri cu vin duminica",
+      "seoTitle": "Ktima Gerolemo, Omodos: degustări și brunch duminica",
+      "desc": "Ktima Gerolemo, lângă Omodos: degustări de la 15 €, vineri–duminică, cu rezervare, brunchuri cu vin duminica, Commandaria și Zivania învechită în stejar.",
+      "lead": "O cramă de familie pe dealurile de chiar la nord de Omodos, care își vinde vinurile sub numele Ktima Gerolemo. Degustările de trei sau șase vinuri ale domeniului, cu un platou mic, au loc vinerea, sâmbăta și duminica, cu rezervare, iar duminica există un brunch cu vin, cu meniu fix. Decanter a recomandat-o în 2025 pentru brunchuri și pentru degustările din pivniță.",
+      "visits": "Degustări cu platouri și brunch duminica, rezervare obligatorie",
+      "hours": "Zilnic 11:00–15:30 (profilul de Instagram, decembrie 2026); site-ul cramei dă degustări vineri–duminică, cu rezervare (noiembrie 2026); sună dinainte",
+      "price": "Degustări 15 € (3 vinuri) sau 20 € (6 vinuri) (meniul cramei, noiembrie 2026)",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Broșura Cyprus Wine Routes din 2015 descrie crama, numită atunci Profitis Elias Winery, ca fondată în 2009 de frații Athinodoros și Haris Athinodorou, pe drumul de la Omodos spre Agios Nikolaos, cu 13 hectare de vie proprie și vinuri vândute sub eticheta Ktima Yerolemos.",
+            "Astăzi crama spune că face peste 200.000 de sticle pe an și se așteaptă la peste 10.000 de vizitatori anual. Vinurile ei se vând la cramă, la vechea presă de vin din Omodos și în magazinele de vinuri din tot Ciprul."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Gama cuprinde vinuri albe, roze, roșii și dulci, plus o Zivania învechită șase luni în stejar. Broșura din 2015 recomanda roze-ul și roșul din Maratheftiko și vinurile dulci din Muscat de Alexandria uscat la soare. Ghidul Decanter pentru un weekend de Commandaria, din 2025, descrie o degustare în pivniță cu Commandaria și Zivania învechită, cu măsline și brânză."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Potrivit meniului din noiembrie 2026, Estate Wine Discovery înseamnă trei vinuri ale domeniului cu un platou mic, la 15 €, iar Signature Wine Experience, șase vinuri, la 20 €. Un singur pahar cu măsline și halloumi costă 7 €, iar platourile cu brânzeturi sau cu mezeluri costă 20 €, respectiv 25 €. Degustările au loc vinerea, sâmbăta și duminica și doar cu rezervare prealabilă, prin formularul de contact, la telefon sau pe WhatsApp. Profilul de Instagram al cramei (verificat în decembrie 2026) dă programul zilnic 11:00–15:30. Un rând mai vechi de pe pagina About încă dă programul de luni până sâmbătă, așa că verifică atunci când rezervi.",
+            "Wine Brunching Sundays, în ediție de vară și de iarnă, este un meniu fix cu preparate cipriote, cum ar fi pitta de Paphos la grătar și arkatena, pâinea din Omodos dospită cu năut, plus un masterclass ghidat de producător. Decanter dădea pentru brunch intervalul 11:00–16:00 în 2025. Domeniul găzduiește și nunți și evenimente private."
+          ]
+        },
+        {
+          "h": "Prin apropiere",
+          "p": [
+            "În centrul satului, lângă mănăstirea Timios Stavros, se află Linos tou Charilaou, o presă de vin medievală transformată într-un mic muzeu, care arată cum se făcea vinul pe vremuri. Decanter recomanda și Gerolemo Vini Bar Café, în piața principală, pentru prânz și pentru sticle de luat acasă. Dacă plănuiești mai multe degustări, alege dinainte un șofer desemnat sau rezervă un taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Când pot face o degustare la Ktima Gerolemo?",
+          "a": "Profilul de Instagram dă programul zilnic 11:00–15:30 (decembrie 2026), iar site-ul cramei, degustări vinerea, sâmbăta și duminica, doar cu rezervare prealabilă (noiembrie 2026). Sună dinainte ca să verifici."
+        },
+        {
+          "q": "Cât costă o degustare?",
+          "a": "15 € pentru trei vinuri ale domeniului sau 20 € pentru șase, ambele cu un platou mic (meniul din noiembrie 2026)."
+        },
+        {
+          "q": "Ce este Wine Brunching Sundays?",
+          "a": "Un meniu fix de duminică, cu preparate cipriote, printre care pâinea arkatena din Omodos, și un masterclass de vin ghidat de producător. Rezervă din timp."
+        },
+        {
+          "q": "Merită văzută vechea presă de vin din Omodos?",
+          "a": "Da. Linos tou Charilaou, lângă mănăstirea din centrul satului, e o presă de vin medievală păstrată ca muzeu."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Masa de la brunchul cu vin de duminică, cu brânzeturi, halloumi, ouă și mezeluri, plus o sticlă de Morokanella a domeniului."
+      },
+      "photosText": "Domeniul postează un reel cu brunchul cu vin de duminică, cu platouri de împărțit și vinul alb Morokanella."
+    },
+    "fr": {
+      "place": "Omodos, juste à la sortie du village, villages viticoles de Limassol",
+      "kicker": "Un domaine familial d'Omodos avec dégustations en cave et brunchs du dimanche",
+      "seoTitle": "Ktima Gerolemo, Omodos : dégustations et brunch du dimanche",
+      "desc": "Ktima Gerolemo près d'Omodos : dégustations dès 15 € du vendredi au dimanche sur réservation, brunchs du dimanche, Commandaria et Zivania élevée en fût.",
+      "lead": "Un domaine familial dans les collines juste au nord d'Omodos, qui vend ses vins sous le nom de Ktima Gerolemo. Les dégustations de trois ou six vins du domaine avec une petite planche ont lieu le vendredi, le samedi et le dimanche sur réservation, et le dimanche il y a un brunch œnologique à menu fixe. Decanter l'a recommandé en 2025 pour ses brunchs et ses dégustations en cave.",
+      "visits": "Dégustations avec planches et brunch du dimanche, réservation obligatoire",
+      "hours": "Tous les jours, 11 h–15 h 30 (profil Instagram, décembre 2026) ; le site du domaine indique des dégustations du vendredi au dimanche sur réservation (novembre 2026) ; appelez avant",
+      "price": "Dégustations 15 € (3 vins) ou 20 € (6 vins) (carte du domaine, novembre 2026)",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "La brochure Cyprus Wine Routes de 2015 décrit le domaine, qui s'appelait alors Profitis Elias Winery, comme fondé en 2009 par les frères Athinodoros et Haris Athinodorou sur la route d'Omodos vers Agios Nikolaos, avec 13 hectares de vignes en propre et des vins vendus sous l'étiquette Ktima Yerolemos.",
+            "Aujourd'hui, le domaine dit produire plus de 200 000 bouteilles par an et attendre plus de 10 000 visiteurs chaque année. Ses vins sont vendus au domaine, à l'ancien pressoir d'Omodos et chez des cavistes partout à Chypre."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "La gamme comprend blancs, rosés, rouges et vins doux, ainsi qu'une Zivania élevée six mois en fût de chêne. La brochure de 2015 recommandait le rosé et le rouge de Maratheftiko et les vins doux de Muscat d'Alexandrie séché au soleil. Le week-end Commandaria de Decanter, en 2025, décrit une dégustation en cave qui comprend de la Commandaria et de la Zivania vieillie, avec olives et fromage."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "D'après la carte de novembre 2026, l'Estate Wine Discovery propose trois vins du domaine avec une petite planche pour 15 €, et la Signature Wine Experience six vins pour 20 €. Un verre avec olives et halloumi coûte 7 €, et les planches de fromages ou de charcuterie 20 et 25 €. Les dégustations ont lieu le vendredi, le samedi et le dimanche, uniquement sur réservation préalable, via le formulaire de contact, par téléphone ou sur WhatsApp. Le profil Instagram du domaine (vérifié en décembre 2026) indique une ouverture tous les jours de 11 h à 15 h 30. Une ligne plus ancienne de la page de présentation indique encore du lundi au samedi : vérifiez en réservant.",
+            "Les Wine Brunching Sundays, en éditions d'été et d'hiver, proposent un menu fixe de plats chypriotes, comme la pitta de Paphos grillée et l'arkatena, le pain au levain de pois chiches d'Omodos, avec une masterclass guidée par le producteur. Decanter indiquait un brunch de 11 h à 16 h en 2025. Le domaine accueille aussi mariages et événements privés."
+          ]
+        },
+        {
+          "h": "À proximité",
+          "p": [
+            "Au centre du village, près du monastère de Timios Stavros, se trouve Linos tou Charilaou, un pressoir médiéval transformé en petit musée qui montre comment on faisait le vin autrefois. Decanter suggérait aussi le Gerolemo Vini Bar Café, sur la place principale, pour déjeuner et acheter des bouteilles à emporter. Si vous prévoyez plusieurs dégustations, désignez un conducteur qui ne boit pas ou réservez un taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quand peut-on faire une dégustation chez Ktima Gerolemo ?",
+          "a": "Le profil Instagram indique tous les jours de 11 h à 15 h 30 (décembre 2026), le site du domaine des dégustations le vendredi, le samedi et le dimanche, uniquement sur réservation préalable (novembre 2026). Appelez avant pour vérifier."
+        },
+        {
+          "q": "Combien coûte une dégustation ?",
+          "a": "15 € pour trois vins du domaine ou 20 € pour six, avec une petite planche dans les deux cas (carte de novembre 2026)."
+        },
+        {
+          "q": "Que sont les Wine Brunching Sundays ?",
+          "a": "Un menu fixe du dimanche de plats chypriotes, dont le pain arkatena d'Omodos, avec une masterclass de dégustation guidée par le producteur. Réservez à l'avance."
+        },
+        {
+          "q": "L'ancien pressoir d'Omodos vaut-il le détour ?",
+          "a": "Oui. Linos tou Charilaou, près du monastère au centre du village, est un pressoir médiéval conservé comme musée."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Un brunch œnologique du dimanche, avec fromages, halloumi, œufs et charcuterie, et une bouteille de Morokanella du domaine."
+      },
+      "photosText": "Le domaine publie un reel de son brunch œnologique du dimanche, avec des planches à partager et son blanc de Morokanella."
+    },
+    "hu": {
+      "place": "Omodos, közvetlenül a falu mellett, limassoli borfalvak",
+      "kicker": "Családi birtok Omodos mellett pincebeli kóstolókkal és vasárnapi boros villásreggelivel",
+      "seoTitle": "Ktima Gerolemo, Omodos: kóstolók és vasárnapi brunch",
+      "desc": "A Ktima Gerolemo Omodos mellett: kóstolók 15 €-tól péntektől vasárnapig foglalással, vasárnapi boros villásreggeli, Commandaria és tölgyfában érlelt Zivania.",
+      "lead": "Családi pincészet a dombok között, közvetlenül Omodostól északra, amely Ktima Gerolemo néven árulja borait. Három vagy hat birtokbor kóstolója kis hidegtállal pénteken, szombaton és vasárnap van, foglalással, vasárnaponként pedig fix menüs boros villásreggelit is tartanak. A Decanter 2025-ben villásreggelijei és pincebeli kóstolói miatt ajánlotta.",
+      "visits": "Birtokbor-kóstolók hidegtállal és vasárnapi villásreggeli, foglalás kötelező",
+      "hours": "Minden nap 11:00–15:30 (Instagram-profil, 2026. december); a pincészet honlapja szerint kóstolók péntektől vasárnapig, foglalással (2026. november); előtte érdemes telefonálni",
+      "price": "Kóstolók 15 € (3 bor) vagy 20 € (6 bor) (a pincészet étlapja, 2026. november)",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "A Cyprus Wine Routes 2015-ös kiadványa szerint a pincészetet, amely akkor Profitis Elias Winery néven működött, 2009-ben alapították az Athinodorou fivérek, Athinodoros és Haris, az Omodosból Agios Nikolaos felé vezető úton; 13 hektár saját szőlőjük volt, a borokat pedig Ktima Yerolemos címkével árulták.",
+            "Ma a pincészet saját közlése szerint évente több mint 200 000 palackot készít, és évente több mint 10 000 látogatóra számít. Borait a pincészetben, az omodosi régi borprésnél és Ciprus-szerte borboltokban árulják."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A kínálatban fehér-, rozé-, vörös- és édes borok mellett egy hat hónapig tölgyfában érlelt Zivania is szerepel. A 2015-ös kiadvány a Maratheftiko rozét és vörösbort, valamint a napon aszalt alexandriai muskotályból (Muscat of Alexandria) készült édes borokat ajánlotta. A Decanter 2025-ös, Commandaria-hétvégét ajánló cikke olyan pincebeli kóstolót ír le, amelyen Commandaria és érlelt Zivania is szerepel olajbogyóval és sajttal."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A 2026. novemberi étlap szerint az Estate Wine Discovery három birtokbort kínál kis hidegtállal 15 €-ért, a Signature Wine Experience pedig hatot 20 €-ért. Egy pohár bor olajbogyóval és halloumival 7 €, a sajttál 20 €, a felvágotttál 25 €. A kóstolók pénteken, szombaton és vasárnap vannak, kizárólag előzetes foglalással, a kapcsolatfelvételi űrlapon, telefonon vagy WhatsAppon. A pincészet Instagram-profilja (2026. decemberi állapot) minden napra 11:00–15:30 közötti nyitvatartást ad meg. A Rólunk oldalon egy régebbi sor még hétfőtől szombatig tartó nyitvatartást említ, ezért foglaláskor kérdezzen rá.",
+            "A Wine Brunching Sundays nyári és téli változatban kínál fix menüt ciprusi ételekből, például grillezett páfoszi pitával és arkatenával, Omodos csicseriborsós kovásszal készült kenyerével, a termelő által vezetett borkóstolóval (masterclass). A Decanter 2025-ben 11:00 és 16:00 közé tette a villásreggelit. A birtok esküvőknek és zártkörű rendezvényeknek is otthont ad."
+          ]
+        },
+        {
+          "h": "A közelben",
+          "p": [
+            "A falu központjában, a Timios Stavros-kolostor közelében áll a Linos tou Charilaou, egy kis múzeummá alakított középkori borprés, amely bemutatja, hogyan készült régen a bor. A Decanter a főtéren lévő Gerolemo Vini Bar Café-t is ajánlotta ebédre és hazavihető palackokért. Ha több kóstolót is tervez, előre egyezzenek meg egy sofőrben, aki nem iszik, vagy rendeljen taxit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mikor lehet kóstolni a Ktima Gerolemo pincészetben?",
+          "a": "Az Instagram-profil szerint minden nap 11:00–15:30 (2026. december), a pincészet honlapja szerint viszont kóstolók pénteken, szombaton és vasárnap vannak, kizárólag előzetes foglalással (2026. november). Előtte érdemes telefonon érdeklődni."
+        },
+        {
+          "q": "Mennyibe kerül egy kóstoló?",
+          "a": "Három birtokbor 15 €, hat 20 €, mindkettő kis hidegtállal (2026. novemberi étlap)."
+        },
+        {
+          "q": "Mi az a Wine Brunching Sundays?",
+          "a": "Vasárnapi fix menü ciprusi ételekből, köztük az omodosi arkatena kenyérrel, a termelő által vezetett borkóstolóval. Előre kell foglalni."
+        },
+        {
+          "q": "Érdemes megnézni a régi omodosi borprést?",
+          "a": "Igen. A falu központjában, a kolostor közelében álló Linos tou Charilaou egy múzeumként megőrzött középkori borprés."
+        }
+      ],
+      "posts": {
+        "DgasnXqJqt7": "Vasárnapi boros villásreggeli sajtokkal, halloumival, tojással és felvágottakkal, mellette egy palack a birtok Morokanellájából."
+      },
+      "photosText": "A birtok egy reelt posztol a vasárnapi boros villásreggelijéről, közös tálakkal és Morokanella fehérborával."
     }
   }
 }

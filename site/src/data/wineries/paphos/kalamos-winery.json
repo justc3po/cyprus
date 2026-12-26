@@ -18,11 +18,26 @@
     "Cabernet Sauvignon",
     "Merlot"
   ],
-  "ig": "",
+  "ig": "winerykalamos",
   "site": "https://www.kalamoswinery.com/",
   "phone": "+357 26 723224",
   "season": "unknown",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DejfZBzMqnD",
+      "by": "winerykalamos",
+      "date": "2026-10-16",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DeOZLTHIrgK",
+      "by": "winerykalamos",
+      "date": "2026-10-08",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -94,8 +109,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DejfZBzMqnD": "The 2026 Xynisteri harvest in the Amargeti vineyard and the grapes' arrival among the winery's steel tanks.",
+        "DeOZLTHIrgK": "A tractor working between rows of vines in the autumn sun after the harvest."
+      },
+      "photosText": "The winery posts reels of its 2026 Xynisteri harvest and the winery tanks, and of autumn work in the vineyard.",
       "faq": [
         {
           "q": "Is the tasting at Kalamos free?",
@@ -108,6 +126,519 @@
         {
           "q": "Does Kalamos make anything besides wine?",
           "a": "Yes, sweet Commandaria and zivania, the Cypriot grape spirit, plain and oak-aged."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Амаргети, Вуни-Панагиас – Амбелитис, около 20 минут езды от Пафоса",
+      "kicker": "Семейная винодельня в Амаргети, где делают вино, Commandaria и зиванию",
+      "seoTitle": "Kalamos Winery, Амаргети: семейные вина, зивания, дегустации",
+      "desc": "Kalamos Winery в Амаргети, Пафос: винодельня семьи Игнатиу — вина, Commandaria и зивания, а дегустации гости описывают как радушные и бесплатные.",
+      "lead": "Винодельня семьи Игнатиу в Амаргети — винной деревне на маршруте Вуни-Панагиас – Амбелитис, примерно в 20 минутах езды от Пафоса. Кроме сухих и полусладких вин здесь делают Commandaria и зиванию, обычную и выдержанную в дубе. В отзывах гости пишут о бесплатных дегустациях, которые проводит сама семья, особенно Танасис Игнатиу, и о недорогих винах.",
+      "visits": "Дегустации и магазин; в отзывах пишут о бесплатных дегустациях",
+      "hours": "Пн–сб 08:00–16:00, в воскресенье закрыто (карточка Google через Wanderlog, проверено в декабре 2026)",
+      "price": "Бесплатные дегустации, по отзывам гостей (Google и Tripadvisor через Wanderlog, проверено в декабре 2026)",
+      "body": [
+        {
+          "h": "Семья и винодельня",
+          "p": [
+            "Kalamos — семейное дело: его начал Никос Игнатиу с сыновьями Танасисом и Михалисом, а виноград в Амаргети семья выращивала и до этого. По данным Cyprus Mail за август 2025 года, главная фигура сейчас — Танасис, который работает с вином с юности, а его племянник Панайотис, выпускник афинской школы энологии, должен присоединиться после стажировки на Санторини.",
+            "Винодельня начинала с ограниченных выпусков, а сейчас делает полную линейку — около 120 000 бутылок в год. Та же статья пишет, что стиль сместился к меньшему вмешательству и более чистому фрукту, а этикетки стали новыми."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "Виноградники находятся в Амаргети. В линейке — Xynisteri, в том числе Alios, выдержанный в акации и дубе; розовое из Cabernet Sauvignon и полусладкое розовое Demetra; Mataro, Merlot и Maratheftiko примерно с 10% Ofthalmo, 12 месяцев выдержанный во французском дубе. В августе 2025 года Cyprus Mail указывала цены большинства бутылок от 8,50 до 10 €, Merlot — 12,50 €, Maratheftiko — 15 €.",
+            "Kalamos делает и сладкую Commandaria, и зиванию — кипрский виноградный дистиллят, обычную и выдержанную в дубе."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "В карточке Google указано: с понедельника по субботу, с 08:00 до 16:00, в воскресенье закрыто (проверено в декабре 2026). В отзывах, собранных на Wanderlog, гости хвалят тёплую, дружелюбную и бесплатную дегустацию, разумные цены и объяснения семьи. На собственном сайте винодельни нет сведений о визитах, так что перед поездкой позвоните по номеру 26 723224."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Винодельня находится по адресу Kyra Eleni 6 в Амаргети, деревне на винном маршруте Вуни-Панагиас – Амбелитис к востоку от Пафоса. До дегустации договоритесь, кто будет за рулём и не будет пить, особенно если собираетесь попробовать зиванию."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Сбор Xynisteri 2026 года на винограднике в Амаргети, а затем виноград привозят к стальным резервуарам винодельни.",
+        "DeOZLTHIrgK": "Трактор работает между рядами лоз под осенним солнцем после сбора урожая."
+      },
+      "photosText": "Винодельня выкладывает рилсы о сборе Xynisteri 2026 года и о своих резервуарах, а также об осенних работах на винограднике.",
+      "faq": [
+        {
+          "q": "Дегустация в Kalamos бесплатная?",
+          "a": "В отзывах гости пишут о бесплатных дегустациях. Винодельня цены не публикует, так что спросите, когда будете звонить."
+        },
+        {
+          "q": "Когда открыта Kalamos Winery?",
+          "a": "В карточке Google указано: с понедельника по субботу, с 08:00 до 16:00. Уточните по телефону 26 723224."
+        },
+        {
+          "q": "Делает ли Kalamos что-то кроме вина?",
+          "a": "Да, сладкую Commandaria и зиванию — кипрский виноградный дистиллят, обычную и выдержанную в дубе."
+        }
+      ]
+    },
+    "el": {
+      "place": "Αμαργέτη, Βουνί Παναγιάς – Αμπελίτη, περίπου 20 λεπτά με το αυτοκίνητο από την Πάφο",
+      "kicker": "Οικογενειακό οινοποιείο στην Αμαργέτη που φτιάχνει κρασί, Κουμανδαρία και ζιβανία",
+      "seoTitle": "Kalamos Winery, Αμαργέτη: κρασιά, ζιβανία, γευσιγνωσίες",
+      "desc": "Kalamos Winery, Αμαργέτη Πάφου: οινοποιείο της οικογένειας Ιγνατίου με κρασιά, Κουμανδαρία, ζιβανία και γευσιγνωσίες που οι επισκέπτες βρίσκουν ζεστές, δωρεάν.",
+      "lead": "Το οινοποιείο της οικογένειας Ιγνατίου στην Αμαργέτη, κρασοχώρι στον δρόμο «Βουνί Παναγιάς – Αμπελίτη», περίπου 20 λεπτά με το αυτοκίνητο από την Πάφο. Εκτός από ξηρά και ημίγλυκα κρασιά, φτιάχνει Κουμανδαρία και ζιβανία, απλή και παλαιωμένη σε δρύινο βαρέλι. Οι κριτικές των επισκεπτών περιγράφουν δωρεάν γευσιγνωσίες με την ίδια την οικογένεια, κυρίως τον Θανάση Ιγνατίου, και κρασιά σε λογικές τιμές.",
+      "visits": "Γευσιγνωσίες και πωλητήριο· οι κριτικές αναφέρουν δωρεάν γευσιγνωσίες",
+      "hours": "Δευτ.–Σάβ. 08:00–16:00, κλειστό Κυριακή (καταχώριση Google μέσω Wanderlog, έλεγχος Δεκέμβριος 2026)",
+      "price": "Δωρεάν γευσιγνωσίες κατά τις κριτικές επισκεπτών (Google και Tripadvisor μέσω Wanderlog, έλεγχος Δεκέμβριος 2026)",
+      "body": [
+        {
+          "h": "Η οικογένεια και το οινοποιείο",
+          "p": [
+            "Το Kalamos είναι οικογενειακή επιχείρηση: το ξεκίνησε ο Νίκος Ιγνατίου με τους γιους του Θανάση και Μιχάλη, και η οικογένεια καλλιεργούσε αμπέλια στην Αμαργέτη ήδη από πριν. Σύμφωνα με την Cyprus Mail τον Αύγουστο του 2025, κεντρικό πρόσωπο είναι σήμερα ο Θανάσης, που ασχολείται με το κρασί από έφηβος, και ο ανιψιός του Παναγιώτης, απόφοιτος της σχολής οινολογίας της Αθήνας, πρόκειται να μπει στην επιχείρηση μετά από μαθητεία στη Σαντορίνη.",
+            "Το οινοποιείο ξεκίνησε με περιορισμένες εκδόσεις και σήμερα βγάζει πλήρη γκάμα, περίπου 120.000 φιάλες τον χρόνο. Το ίδιο άρθρο αναφέρει ότι το ύφος έχει στραφεί προς λιγότερες παρεμβάσεις και καθαρότερο φρούτο, με νέες ετικέτες."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Οι αμπελώνες βρίσκονται στην Αμαργέτη. Η γκάμα περιλαμβάνει Xynisteri, ανάμεσά τους το Alios, παλαιωμένο σε ακακία και δρυ· ένα ροζέ Cabernet Sauvignon και το ημίγλυκο ροζέ Demetra· Mataro, Merlot και ένα Maratheftiko με περίπου 10% Ofthalmo, παλαιωμένο 12 μήνες σε γαλλική δρυ. Τον Αύγουστο του 2025 η Cyprus Mail έδινε τις περισσότερες φιάλες στα 8,50 έως 10 €, το Merlot στα 12,50 € και το Maratheftiko στα 15 €.",
+            "Το Kalamos φτιάχνει επίσης γλυκιά Κουμανδαρία και ζιβανία, το κυπριακό απόσταγμα σταφυλιού, απλή και παλαιωμένη σε δρύινο βαρέλι."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Η καταχώριση στο Google δίνει Δευτέρα έως Σάββατο, 08:00 έως 16:00, κλειστό την Κυριακή (έλεγχος Δεκέμβριος 2026). Οι κριτικές επισκεπτών που συνοψίζει το Wanderlog επαινούν μια ζεστή, φιλική γευσιγνωσία χωρίς χρέωση, τις λογικές τιμές και τις εξηγήσεις της οικογένειας. Ο ιστότοπος του ίδιου του οινοποιείου δεν δίνει στοιχεία για επισκέψεις, οπότε τηλεφωνήστε στο 26 723224 πριν πάτε."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το οινοποιείο βρίσκεται στην οδό Kyra Eleni 6 στην Αμαργέτη, χωριό στον οινικό δρόμο «Βουνί Παναγιάς – Αμπελίτη» ανατολικά της Πάφου. Ορίστε πριν από τη γευσιγνωσία ποιος θα οδηγήσει χωρίς να πιει, ιδίως αν σκοπεύετε να δοκιμάσετε τη ζιβανία."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Ο τρύγος του Xynisteri το 2026 στον αμπελώνα της Αμαργέτης και η άφιξη των σταφυλιών ανάμεσα στις χαλύβδινες δεξαμενές του οινοποιείου.",
+        "DeOZLTHIrgK": "Ένα τρακτέρ δουλεύει ανάμεσα στις σειρές των κλημάτων στον φθινοπωρινό ήλιο, μετά τον τρύγο."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει reels από τον τρύγο του Xynisteri το 2026 και τις δεξαμενές του, και από τις φθινοπωρινές δουλειές στον αμπελώνα.",
+      "faq": [
+        {
+          "q": "Είναι δωρεάν η γευσιγνωσία στο Kalamos;",
+          "a": "Οι κριτικές επισκεπτών περιγράφουν δωρεάν γευσιγνωσίες. Το οινοποιείο δεν δημοσιεύει τιμές, οπότε ρωτήστε όταν τηλεφωνήσετε."
+        },
+        {
+          "q": "Πότε είναι ανοιχτό το Kalamos Winery;",
+          "a": "Η καταχώριση στο Google δίνει Δευτέρα έως Σάββατο, 08:00 έως 16:00. Τηλεφωνήστε στο 26 723224 για επιβεβαίωση."
+        },
+        {
+          "q": "Φτιάχνει το Kalamos κάτι εκτός από κρασί;",
+          "a": "Ναι, γλυκιά Κουμανδαρία και ζιβανία, το κυπριακό απόσταγμα σταφυλιού, απλή και παλαιωμένη σε δρύινο βαρέλι."
+        }
+      ]
+    },
+    "he": {
+      "place": "אמרגטי, וואוני פנאגיאס – אמבליטיס, כ־20 דקות נסיעה מפאפוס",
+      "kicker": "יקב משפחתי באמרגטי שמייצר יין, Commandaria וזיבניה",
+      "seoTitle": "Kalamos Winery, אמרגטי: יינות משפחתיים, זיבניה, טעימות",
+      "desc": "Kalamos Winery באמרגטי, פאפוס: היקב של משפחת איגנטיו, עם יינות, Commandaria וזיבניה, וטעימות שהמבקרים מתארים כחמות וחינמיות.",
+      "lead": "היקב של משפחת איגנטיו באמרגטי, כפר יין על דרך וואוני פנאגיאס – אמבליטיס, כ־20 דקות נסיעה מפאפוס. מלבד יינות יבשים וחצי־מתוקים הוא מייצר Commandaria וזיבניה, רגילה ומיושנת בעץ אלון. בביקורות של מבקרים מתוארות טעימות חינם בהנחיית המשפחה, במיוחד של תנסיס איגנטיו, ויינות במחירים צנועים.",
+      "visits": "טעימות וחנות; לפי ביקורות, הטעימות בחינם",
+      "hours": "שני–שבת 08:00–16:00, סגור בימי ראשון (הדף ב־Google דרך Wanderlog, נבדק בדצמבר 2026)",
+      "price": "טעימות חינם, לפי ביקורות של מבקרים (Google ו־Tripadvisor דרך Wanderlog, נבדק בדצמבר 2026)",
+      "body": [
+        {
+          "h": "המשפחה והיקב",
+          "p": [
+            "Kalamos הוא עסק משפחתי: ניקוס איגנטיו הקים אותו עם בניו תנסיס ומיכאליס, והמשפחה גידלה גפנים באמרגטי עוד לפני כן. לפי ה־Cyprus Mail מאוגוסט 2025, תנסיס, שעוסק ביין מגיל העשרה, הוא היום הדמות המרכזית, והאחיין שלו פנאיוטיס, בוגר בית הספר לאנולוגיה באתונה, אמור להצטרף אחרי התמחות בסנטוריני.",
+            "היקב התחיל במהדורות מוגבלות, והיום הוא מייצר סדרה מלאה של כ־120,000 בקבוקים בשנה. לפי אותה כתבה, הסגנון עבר לפחות התערבות ולפרי טהור יותר, עם תוויות חדשות."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "הכרמים נמצאים באמרגטי. בסדרה יש Xynisteri, כולל Alios שמתיישן בעץ שיטה ובעץ אלון; רוזה מ־Cabernet Sauvignon ורוזה חצי־מתוק בשם Demetra; Mataro, Merlot, ו־Maratheftiko עם כ־10% Ofthalmo, שמתיישן 12 חודשים בעץ אלון צרפתי. באוגוסט 2025 פרסם ה־Cyprus Mail את מחירי רוב הבקבוקים ב־€8.50 עד €10, את ה־Merlot ב־€12.50 ואת ה־Maratheftiko ב־€15.",
+            "Kalamos מייצר גם Commandaria מתוקה וזיבניה, משקה הענבים החריף של קפריסין, גם רגילה וגם מיושנת בעץ אלון."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "בדף ב־Google מופיעים הימים שני עד שבת, 08:00 עד 16:00, ובימי ראשון סגור (נבדק בדצמבר 2026). הביקורות של המבקרים שמסוכמות ב־Wanderlog משבחות טעימה חמה וידידותית, בחינם, מחירים סבירים וההסברים של המשפחה. באתר של היקב עצמו אין פרטים על ביקורים, אז כדאי להתקשר למספר ⁦26 723224⁩ לפני שיוצאים."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "היקב נמצא ב־Kyra Eleni 6 באמרגטי, כפר על דרך היין וואוני פנאגיאס – אמבליטיס, מזרחית לפאפוס. כדאי לקבוע נהג תורן לפני הטעימה, במיוחד אם מתכננים לטעום את הזיבניה."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "בציר ה־Xynisteri של 2026 בכרם באמרגטי, והענבים מגיעים אל בין מכלי הפלדה של היקב.",
+        "DeOZLTHIrgK": "טרקטור עובד בין שורות הגפנים בשמש של הסתיו, אחרי הבציר."
+      },
+      "photosText": "היקב מעלה רילסים של בציר ה־Xynisteri של 2026 ושל מכלי היקב, ושל עבודות הסתיו בכרם.",
+      "faq": [
+        {
+          "q": "האם הטעימה ב־Kalamos בחינם?",
+          "a": "בביקורות של מבקרים מתוארות טעימות חינם. היקב לא מפרסם מחירים, אז כדאי לשאול כשמתקשרים."
+        },
+        {
+          "q": "מתי Kalamos Winery פתוח?",
+          "a": "בדף ב־Google מופיעים הימים שני עד שבת, 08:00 עד 16:00. כדי לוודא, אפשר להתקשר למספר ⁦26 723224⁩."
+        },
+        {
+          "q": "האם Kalamos מייצר עוד משהו מלבד יין?",
+          "a": "כן, Commandaria מתוקה וזיבניה, משקה הענבים החריף של קפריסין, רגילה ומיושנת בעץ אלון."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Amargeti, Vouni Panagias – Ambelitis, około 20 minut jazdy od Pafos",
+      "kicker": "Rodzinna winiarnia w Amargeti, która robi wino, Commandarię i zivanię",
+      "seoTitle": "Kalamos Winery, Amargeti: rodzinne wina, zivania, degustacje",
+      "desc": "Kalamos Winery w Amargeti koło Pafos: winiarnia rodziny Ignatiou z winami, Commandarią i zivanią; goście opisują degustacje jako serdeczne i bezpłatne.",
+      "lead": "Winiarnia rodziny Ignatiou w Amargeti, wiosce winiarskiej na szlaku Vouni Panagias – Ambelitis, około 20 minut jazdy od Pafos. Oprócz win wytrawnych i półsłodkich robi Commandarię i zivanię, zwykłą i leżakowaną w dębie. Opinie gości opisują bezpłatne degustacje prowadzone przez rodzinę, zwłaszcza przez Thanasisa Ignatiou, i wina w umiarkowanych cenach.",
+      "visits": "Degustacje i sklep; w opiniach mowa o bezpłatnych degustacjach",
+      "hours": "Pon.–sob. 08:00–16:00, w niedziele zamknięte (wpis Google przez Wanderlog, sprawdzono w grudniu 2026)",
+      "price": "Bezpłatne degustacje wspominane w opiniach gości (Google i Tripadvisor przez Wanderlog, sprawdzono w grudniu 2026)",
+      "body": [
+        {
+          "h": "Rodzina i winiarnia",
+          "p": [
+            "Kalamos to rodzinna firma: założył ją Nicos Ignatiou z synami Thanasisem i Michalisem, a rodzina uprawiała winorośl w Amargeti już wcześniej. Według Cyprus Mail z sierpnia 2025 roku główną postacią jest dziś Thanasis, który zajmuje się winem od nastoletnich lat, a jego bratanek Panayiotis, absolwent ateńskiej szkoły enologii, ma dołączyć po praktyce na Santorini.",
+            "Winiarnia zaczynała od limitowanych edycji, a dziś robi pełną gamę, około 120 000 butelek rocznie. Ten sam artykuł podaje, że styl przesunął się w stronę mniejszej ingerencji i czystszego owocu, z nowymi etykietami."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "Winnice są w Amargeti. W ofercie jest Xynisteri, w tym Alios, leżakowane w akacji i dębie; różowe Cabernet Sauvignon i półsłodkie różowe Demetra; Mataro, Merlot oraz Maratheftiko z około 10% Ofthalmo, dojrzewające 12 miesięcy w dębie francuskim. W sierpniu 2025 roku Cyprus Mail podawał ceny większości butelek od 8,50 do 10 €, Merlota za 12,50 €, a Maratheftiko za 15 €.",
+            "Kalamos robi też słodką Commandarię i zivanię, cypryjski destylat z winogron, zarówno zwykłą, jak i leżakowaną w dębie."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Wpis w Google podaje godziny od poniedziałku do soboty, 08:00–16:00, w niedziele zamknięte (sprawdzono w grudniu 2026). Opinie gości zebrane na Wanderlog chwalą serdeczną, przyjazną i bezpłatną degustację, rozsądne ceny i wyjaśnienia rodziny. Strona winiarni nie podaje informacji o wizytach, więc przed wyjazdem zadzwoń pod numer 26 723224."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Winiarnia mieści się przy Kyra Eleni 6 w Amargeti, wiosce na szlaku wina Vouni Panagias – Ambelitis na wschód od Pafos. Przed degustacją ustalcie, kto prowadzi i nie pije, zwłaszcza jeśli chcecie spróbować zivanii."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Zbiór Xynisteri w 2026 roku w winnicy w Amargeti i przyjazd winogron między stalowe zbiorniki winiarni.",
+        "DeOZLTHIrgK": "Traktor pracuje między rzędami winorośli w jesiennym słońcu po winobraniu."
+      },
+      "photosText": "Winiarnia publikuje rolki ze zbioru Xynisteri w 2026 roku i ze swoich zbiorników oraz z jesiennych prac w winnicy.",
+      "faq": [
+        {
+          "q": "Czy degustacja w Kalamos jest bezpłatna?",
+          "a": "Opinie gości mówią o bezpłatnych degustacjach. Winiarnia nie publikuje cen, więc zapytaj przez telefon."
+        },
+        {
+          "q": "Kiedy Kalamos Winery jest otwarta?",
+          "a": "Wpis w Google podaje od poniedziałku do soboty, 08:00–16:00. Potwierdź pod numerem 26 723224."
+        },
+        {
+          "q": "Czy Kalamos robi coś oprócz wina?",
+          "a": "Tak, słodką Commandarię i zivanię, cypryjski destylat z winogron, zwykłą i leżakowaną w dębie."
+        }
+      ]
+    },
+    "de": {
+      "place": "Amargeti, Vouni Panagias – Ambelitis, etwa 20 Autominuten von Paphos",
+      "kicker": "Ein Familienweingut in Amargeti, das Wein, Commandaria und Zivania macht",
+      "seoTitle": "Kalamos Winery, Amargeti: Wein, Zivania, Verkostungen",
+      "desc": "Kalamos Winery in Amargeti bei Paphos: Weingut der Familie Ignatiou mit Wein, Commandaria und Zivania; Besucher beschreiben herzliche, kostenlose Verkostungen.",
+      "lead": "Das Weingut der Familie Ignatiou in Amargeti, einem Weindorf an der Route Vouni Panagias – Ambelitis, etwa 20 Autominuten von Paphos. Neben trockenen und halbsüßen Weinen macht es Commandaria und Zivania, klar und im Eichenfass gereift. Bewertungen von Besuchern beschreiben kostenlose Verkostungen, geführt von der Familie, vor allem von Thanasis Ignatiou, und Weine zu moderaten Preisen.",
+      "visits": "Verkostungen und Laden; Bewertungen beschreiben kostenlose Verkostungen",
+      "hours": "Mo–Sa 08:00–16:00 Uhr, sonntags geschlossen (Google-Eintrag über Wanderlog, geprüft im Dez. 2026)",
+      "price": "Kostenlose Verkostungen laut Bewertungen von Besuchern (Google und Tripadvisor über Wanderlog, geprüft im Dez. 2026)",
+      "body": [
+        {
+          "h": "Die Familie und das Weingut",
+          "p": [
+            "Kalamos ist ein Familienbetrieb: Nicos Ignatiou gründete ihn mit seinen Söhnen Thanasis und Michalis, und schon davor baute die Familie in Amargeti Wein an. Laut der Cyprus Mail vom August 2025 ist heute Thanasis, der seit seiner Jugend mit Wein arbeitet, die zentrale Figur, und sein Neffe Panayiotis, Absolvent der Önologieschule in Athen, soll nach einer Lehrzeit auf Santorini einsteigen.",
+            "Das Weingut begann mit limitierten Abfüllungen und macht heute ein volles Sortiment von etwa 120.000 Flaschen im Jahr. Laut demselben Artikel hat sich der Stil zu weniger Eingriffen und reinerer Frucht hin entwickelt, mit neuen Etiketten."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Die Weinberge liegen in Amargeti. Das Sortiment umfasst Xynisteri, darunter Alios, ausgebaut in Akazie und Eiche; einen Rosé aus Cabernet Sauvignon und den halbsüßen Rosé Demetra; Mataro, Merlot und einen Maratheftiko mit etwa 10 % Ofthalmo, 12 Monate in französischer Eiche gereift. Im August 2025 nannte die Cyprus Mail für die meisten Flaschen 8,50 bis 10 €, für den Merlot 12,50 € und für den Maratheftiko 15 €.",
+            "Kalamos macht außerdem süße Commandaria und Zivania, den zyprischen Traubenbrand, klar und im Eichenfass gereift."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Der Google-Eintrag nennt Montag bis Samstag, 08:00 bis 16:00 Uhr, sonntags geschlossen (geprüft im Dezember 2026). Die auf Wanderlog zusammengefassten Bewertungen loben eine herzliche, freundliche und kostenlose Verkostung, vernünftige Preise und die Erklärungen der Familie. Die eigene Website des Weinguts macht keine Angaben zu Besuchen, also vorher unter 26 723224 anrufen."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Das Weingut liegt in der Kyra Eleni 6 in Amargeti, einem Dorf an der Weinstraße Vouni Panagias – Ambelitis östlich von Paphos. Vor der Verkostung einen Fahrer bestimmen, der nicht trinkt, besonders wenn auch die Zivania probiert werden soll."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Die Xynisteri-Lese 2026 im Weinberg bei Amargeti und die Ankunft der Trauben zwischen den Stahltanks des Weinguts.",
+        "DeOZLTHIrgK": "Ein Traktor arbeitet nach der Lese in der Herbstsonne zwischen den Rebzeilen."
+      },
+      "photosText": "Das Weingut postet Reels von seiner Xynisteri-Lese 2026 und den Tanks im Weingut sowie von der Herbstarbeit im Weinberg.",
+      "faq": [
+        {
+          "q": "Ist die Verkostung bei Kalamos kostenlos?",
+          "a": "Bewertungen von Besuchern beschreiben kostenlose Verkostungen. Das Weingut veröffentlicht keine Preise, also beim Anruf fragen."
+        },
+        {
+          "q": "Wann hat Kalamos Winery geöffnet?",
+          "a": "Der Google-Eintrag nennt Montag bis Samstag, 08:00 bis 16:00 Uhr. Zur Bestätigung unter 26 723224 anrufen."
+        },
+        {
+          "q": "Macht Kalamos noch etwas anderes als Wein?",
+          "a": "Ja, süße Commandaria und Zivania, den zyprischen Traubenbrand, klar und im Eichenfass gereift."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Amargeti, Vouni Panagias – Ambelitis, ungefär 20 minuters bilresa från Pafos",
+      "kicker": "Ett familjevineri i Amargeti som gör vin, Commandaria och zivania",
+      "seoTitle": "Kalamos Winery, Amargeti: vin, zivania och provningar",
+      "desc": "Kalamos Winery i Amargeti nära Pafos: familjen Ignatiou gör viner, Commandaria och zivania, och besökare beskriver provningarna som varma och gratis.",
+      "lead": "Vineriet som familjen Ignatiou driver i Amargeti, en vinby på rutten Vouni Panagias – Ambelitis, ungefär 20 minuters bilresa från Pafos. Förutom torra och halvsöta viner gör det Commandaria och zivania, både olagrad och ekfatslagrad. Besökares recensioner beskriver gratis provningar som leds av familjen, särskilt av Thanasis Ignatiou, och viner till måttliga priser.",
+      "visits": "Provningar och butik; recensioner beskriver gratis provningar",
+      "hours": "Mån–lör 08.00–16.00, stängt söndagar (uppgifter på Google via Wanderlog, kontrollerat december 2026)",
+      "price": "Gratis provningar enligt besökares recensioner (Google och Tripadvisor via Wanderlog, kontrollerat december 2026)",
+      "body": [
+        {
+          "h": "Familjen och vineriet",
+          "p": [
+            "Kalamos är ett familjeföretag: Nicos Ignatiou startade det med sina söner Thanasis och Michalis, och familjen odlade vin i Amargeti redan innan dess. Enligt Cyprus Mail i augusti 2025 är det nu Thanasis, som har arbetat med vin sedan tonåren, som är den ledande kraften, och hans nevö Panayiotis, utbildad vid önologiskolan i Aten, ska komma in i företaget efter en lärlingstid på Santorini.",
+            "Vineriet började med begränsade upplagor och gör nu ett helt sortiment på ungefär 120 000 flaskor om året. Enligt samma artikel har stilen rört sig mot mindre ingrepp och renare frukt, med nya etiketter."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Vinodlingarna ligger i Amargeti. Sortimentet omfattar Xynisteri, bland annat Alios, som lagras på akacia och ek; en rosé på Cabernet Sauvignon och den halvsöta rosén Demetra; Mataro, Merlot och en Maratheftiko med ungefär 10 % Ofthalmo, lagrad 12 månader på fransk ek. I augusti 2025 listade Cyprus Mail de flesta flaskorna till 8,50–10 €, med Merlot för 12,50 € och Maratheftiko för 15 €.",
+            "Kalamos gör också söt Commandaria och zivania, den cypriotiska druvspriten, både olagrad och ekfatslagrad."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Enligt uppgifterna på Google har vineriet öppet måndag till lördag 08.00–16.00 och stängt på söndagar (kontrollerat december 2026). Besökares recensioner som sammanfattas på Wanderlog berömmer en varm och vänlig provning utan kostnad, rimliga priser och familjens förklaringar. Vineriets egen webbplats ger inga uppgifter om besök, så ring 26 723224 innan du åker."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vineriet ligger på Kyra Eleni 6 i Amargeti, en by på vinrutten Vouni Panagias – Ambelitis öster om Pafos. Kom överens om en nykter chaufför före provningen, särskilt om du tänker smaka på zivanian."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Skörden av Xynisteri 2026 i vinodlingen i Amargeti och druvornas ankomst bland vineriets ståltankar.",
+        "DeOZLTHIrgK": "En traktor arbetar mellan raderna av vinstockar i höstsolen efter skörden."
+      },
+      "photosText": "Vineriet lägger upp reels från skörden av Xynisteri 2026 och vineriets tankar, och från höstarbetet i vinodlingen.",
+      "faq": [
+        {
+          "q": "Är provningen på Kalamos gratis?",
+          "a": "Besökares recensioner beskriver gratis provningar. Vineriet publicerar inga priser, så fråga när du ringer."
+        },
+        {
+          "q": "När har Kalamos Winery öppet?",
+          "a": "Enligt uppgifterna på Google måndag till lördag, 08.00–16.00. Ring 26 723224 och kontrollera."
+        },
+        {
+          "q": "Gör Kalamos något annat än vin?",
+          "a": "Ja, söt Commandaria och zivania, den cypriotiska druvspriten, både olagrad och ekfatslagrad."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Amargeti, Vouni Panagias – Ambelitis, la circa 20 de minute cu mașina de Paphos",
+      "kicker": "O cramă de familie care face vin, Commandaria și zivania în Amargeti",
+      "seoTitle": "Kalamos Winery, Amargeti: vin de familie, zivania, degustări",
+      "desc": "Kalamos Winery din Amargeti, Paphos: crama familiei Ignatiou, cu vin, Commandaria și zivania; vizitatorii descriu degustări primitoare și gratuite.",
+      "lead": "Crama familiei Ignatiou din Amargeti, un sat viticol de pe ruta Vouni Panagias – Ambelitis, la circa 20 de minute cu mașina de Paphos. Pe lângă vinuri seci și demidulci, face Commandaria și zivania, simplă și învechită în stejar. Recenziile vizitatorilor descriu degustări gratuite conduse de familie, mai ales de Thanasis Ignatiou, și vinuri la prețuri modeste.",
+      "visits": "Degustări și magazin; recenziile descriu degustări gratuite",
+      "hours": "Luni–sâmbătă 08:00–16:00, închis duminica (fișa Google, prin Wanderlog, verificat în decembrie 2026)",
+      "price": "Degustări gratuite, potrivit recenziilor vizitatorilor (Google și Tripadvisor, prin Wanderlog, verificat în decembrie 2026)",
+      "body": [
+        {
+          "h": "Familia și crama",
+          "p": [
+            "Kalamos e o afacere de familie: Nicos Ignatiou a pornit-o împreună cu fiii lui, Thanasis și Michalis, iar familia cultiva vița în Amargeti și înainte de asta. Potrivit Cyprus Mail din august 2025, Thanasis, care lucrează cu vinul din adolescență, este acum figura principală, iar nepotul lui, Panayiotis, absolvent al școlii de oenologie din Atena, urmează să li se alăture după o ucenicie în Santorini.",
+            "Crama a început cu ediții limitate și face acum o gamă completă, de circa 120.000 de sticle pe an. Același articol spune că stilul s-a îndreptat spre mai puțină intervenție și fruct mai pur, cu etichete noi."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Viile sunt în Amargeti. Gama cuprinde Xynisteri, inclusiv Alios, învechit în salcâm și stejar; un roze din Cabernet Sauvignon și roze-ul demidulce Demetra; Mataro, Merlot și un Maratheftiko cu circa 10% Ofthalmo, învechit 12 luni în stejar francez. În august 2025, Cyprus Mail dădea majoritatea sticlelor la 8,50–10 €, Merlot-ul la 12,50 € și Maratheftiko-ul la 15 €.",
+            "Kalamos face și Commandaria dulce și zivania, distilatul cipriot din struguri, atât simplă, cât și învechită în stejar."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Fișa Google arată programul luni–sâmbătă, 08:00–16:00, cu duminica închis (verificat în decembrie 2026). Recenziile vizitatorilor rezumate pe Wanderlog laudă o degustare caldă, prietenoasă și gratuită, prețurile rezonabile și explicațiile familiei. Site-ul cramei nu dă detalii despre vizite, așa că sună la 26 723224 înainte să mergi."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Crama e pe Kyra Eleni 6, în Amargeti, un sat de pe ruta vinului Vouni Panagias – Ambelitis, la est de Paphos. Alege un șofer desemnat înainte de degustare, mai ales dacă vrei să încerci zivania."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Culesul de Xynisteri din 2026 în via din Amargeti și sosirea strugurilor printre rezervoarele de oțel ale cramei.",
+        "DeOZLTHIrgK": "Un tractor care lucrează printre rândurile de vie, în soarele de toamnă, după cules."
+      },
+      "photosText": "Crama postează reeluri cu culesul de Xynisteri din 2026 și rezervoarele cramei, precum și cu lucrările de toamnă din vie.",
+      "faq": [
+        {
+          "q": "Este gratuită degustarea la Kalamos?",
+          "a": "Recenziile vizitatorilor descriu degustări gratuite. Crama nu publică prețuri, așa că întreabă când suni."
+        },
+        {
+          "q": "Când e deschisă Kalamos Winery?",
+          "a": "Fișa Google arată programul luni–sâmbătă, 08:00–16:00. Sună la 26 723224 ca să confirmi."
+        },
+        {
+          "q": "Face Kalamos și altceva în afară de vin?",
+          "a": "Da: Commandaria dulce și zivania, distilatul cipriot din struguri, simplă și învechită în stejar."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Amargeti, Vouni Panagias – Ambelitis, à environ 20 minutes de route de Paphos",
+      "kicker": "Un domaine familial qui produit vin, Commandaria et zivania à Amargeti",
+      "seoTitle": "Kalamos Winery, Amargeti : vins, zivania et dégustations",
+      "desc": "Kalamos Winery, Amargeti (Paphos) : le domaine de la famille Ignatiou, vins, Commandaria et zivania, et des dégustations dites chaleureuses et gratuites.",
+      "lead": "Le domaine de la famille Ignatiou à Amargeti, un village viticole de la route Vouni Panagias – Ambelitis, à une vingtaine de minutes de route de Paphos. Outre des vins secs et demi-doux, il produit de la Commandaria et de la zivania, nature et vieillie en fût de chêne. Les avis des visiteurs décrivent des dégustations gratuites menées par la famille, en particulier par Thanasis Ignatiou, et des vins à prix modestes.",
+      "visits": "Dégustations et boutique ; les avis parlent de dégustations gratuites",
+      "hours": "Du lundi au samedi, 8 h–16 h, fermé le dimanche (fiche Google via Wanderlog, vérifié en décembre 2026)",
+      "price": "Dégustations gratuites selon les avis des visiteurs (Google et Tripadvisor via Wanderlog, vérifié en décembre 2026)",
+      "body": [
+        {
+          "h": "La famille et le domaine",
+          "p": [
+            "Kalamos est une affaire familiale : Nicos Ignatiou l'a lancée avec ses fils Thanasis et Michalis, et la famille cultivait déjà la vigne à Amargeti auparavant. D'après le Cyprus Mail d'août 2025, Thanasis, qui travaille le vin depuis l'adolescence, en est aujourd'hui la figure principale, et son neveu Panayiotis, diplômé de l'école d'œnologie d'Athènes, doit les rejoindre après un apprentissage à Santorin.",
+            "Le domaine a commencé par des éditions limitées et produit aujourd'hui une gamme complète d'environ 120 000 bouteilles par an. Le même article indique que le style a évolué vers moins d'interventions et un fruit plus pur, avec de nouvelles étiquettes."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "Les vignes sont à Amargeti. La gamme comprend du Xynisteri, dont l'Alios, élevé en acacia et en chêne ; un rosé de Cabernet Sauvignon et le rosé demi-doux Demetra ; du Mataro, du Merlot et un Maratheftiko avec environ 10 % d'Ofthalmo, élevé 12 mois en chêne français. En août 2025, le Cyprus Mail indiquait la plupart des bouteilles entre 8,50 et 10 €, le Merlot à 12,50 € et le Maratheftiko à 15 €.",
+            "Kalamos produit aussi de la Commandaria, vin doux, et de la zivania, l'eau-de-vie de raisin chypriote, nature et vieillie en fût."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "La fiche Google indique du lundi au samedi, de 8 h à 16 h, fermé le dimanche (vérifié en décembre 2026). Les avis des visiteurs résumés sur Wanderlog saluent une dégustation chaleureuse et conviviale, gratuite, des prix raisonnables et les explications de la famille. Le site du domaine ne donne aucune information sur les visites : appelez le 26 723224 avant d'y aller."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Le domaine est à l'adresse Kyra Eleni 6, à Amargeti, un village de la route des vins Vouni Panagias – Ambelitis, à l'est de Paphos. Désignez un conducteur qui ne boit pas avant la dégustation, surtout si vous comptez goûter la zivania."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "Les vendanges 2026 du Xynisteri dans le vignoble d'Amargeti et l'arrivée du raisin au milieu des cuves en inox du domaine.",
+        "DeOZLTHIrgK": "Un tracteur au travail entre les rangs de vigne, sous le soleil d'automne, après les vendanges."
+      },
+      "photosText": "Le domaine publie des reels de ses vendanges 2026 de Xynisteri et de ses cuves, ainsi que des travaux d'automne dans le vignoble.",
+      "faq": [
+        {
+          "q": "La dégustation est-elle gratuite chez Kalamos ?",
+          "a": "Les avis des visiteurs parlent de dégustations gratuites. Le domaine ne publie pas de prix : demandez en appelant."
+        },
+        {
+          "q": "Quand Kalamos Winery est-il ouvert ?",
+          "a": "La fiche Google indique du lundi au samedi, de 8 h à 16 h. Appelez le 26 723224 pour confirmer."
+        },
+        {
+          "q": "Kalamos produit-il autre chose que du vin ?",
+          "a": "Oui : de la Commandaria, vin doux, et de la zivania, l'eau-de-vie de raisin chypriote, nature et vieillie en fût."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Amargeti, Vouni Panagias – Ambelitis, Páfosztól körülbelül 20 perc autóval",
+      "kicker": "Családi pincészet Amargeti faluban, amely bort, Commandariát és zivaniát készít",
+      "seoTitle": "Kalamos Winery, Amargeti: családi borok, zivania, kóstolók",
+      "desc": "Kalamos Winery, Amargeti (Páfosz): az Ignatiou család pincészete borokkal, Commandariával és zivaniával; a látogatók szerint kedves, ingyenes kóstolók.",
+      "lead": "Az Ignatiou család pincészete Amargeti borfaluban, a Vouni Panagias – Ambelitis borút mentén, Páfosztól körülbelül 20 perc autóval. Száraz és félédes borok mellett Commandariát és zivaniát is készít, simát és tölgyfában érleltet egyaránt. A látogatók értékelései ingyenes kóstolókról írnak, amelyeket a család, különösen Thanasis Ignatiou vezet, és mérsékelt árú borokról.",
+      "visits": "Kóstolók és bolt; az értékelések ingyenes kóstolókról írnak",
+      "hours": "Hétfőtől szombatig 08:00–16:00, vasárnap zárva (Google-adatlap a Wanderlogon keresztül, ellenőrizve: 2026. december)",
+      "price": "Ingyenes kóstolók a látogatói értékelések szerint (Google és Tripadvisor a Wanderlogon keresztül, ellenőrizve: 2026. december)",
+      "body": [
+        {
+          "h": "A család és a pincészet",
+          "p": [
+            "A Kalamos családi vállalkozás: Nicos Ignatiou indította fiaival, Thanasisszal és Michalisszal, a család pedig már korábban is termesztett szőlőt Amargeti faluban. A Cyprus Mail 2025. augusztusi cikke szerint ma a kamaszkora óta borral foglalkozó Thanasis a fő alak, unokaöccse, Panayiotis, az athéni borászati iskola végzettje pedig egy santorini gyakornokság után csatlakozik majd.",
+            "A pincészet limitált kiadásokkal kezdte, ma pedig teljes kínálatot készít, évente mintegy 120 000 palackot. Ugyanez a cikk azt írja, hogy a stílus a kevesebb beavatkozás és a tisztább gyümölcsösség felé mozdult el, új címkékkel."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A szőlők Amargeti faluban vannak. A kínálatban Xynisteri borok, köztük az akác- és tölgyfahordóban érlelt Alios, egy Cabernet Sauvignon rozé és a félédes Demetra rozé, Mataro, Merlot, valamint egy körülbelül 10% Ofthalmo fajtát tartalmazó, 12 hónapig francia tölgyben érlelt Maratheftiko szerepel. 2025 augusztusában a Cyprus Mail a legtöbb palackot 8,50 és 10 € közötti áron sorolta fel, a Merlot 12,50 €, a Maratheftiko 15 € volt.",
+            "A Kalamos édes Commandariát és zivaniát, a ciprusi szőlőpárlatot is készít, simát és tölgyfában érleltet egyaránt."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A Google-adatlap szerint hétfőtől szombatig 08:00 és 16:00 között van nyitva, vasárnap zárva (ellenőrizve: 2026. december). A Wanderlogon összefoglalt látogatói értékelések a barátságos, ingyenes kóstolót, a mérsékelt árakat és a család magyarázatait dicsérik. A pincészet saját honlapja nem ad meg látogatási tudnivalókat, ezért indulás előtt telefonáljon: 26 723224."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A pincészet Amargeti faluban, a Kyra Eleni 6. szám alatt található; a falu a Vouni Panagias – Ambelitis borút mentén fekszik, Páfosztól keletre. A kóstoló előtt egyezzenek meg egy sofőrben, aki nem iszik, különösen ha a zivaniát is meg akarják kóstolni."
+          ]
+        }
+      ],
+      "posts": {
+        "DejfZBzMqnD": "A 2026-os Xynisteri szüret az amargeti szőlőben, és a szőlő megérkezése a pincészet acéltartályai közé.",
+        "DeOZLTHIrgK": "Traktor dolgozik a szőlősorok között az őszi napsütésben, a szüret után."
+      },
+      "photosText": "A pincészet reeleket posztol a 2026-os Xynisteri szüretről és a pincészet tartályairól, valamint az őszi szőlőmunkákról.",
+      "faq": [
+        {
+          "q": "Ingyenes a kóstoló a Kalamos pincészetben?",
+          "a": "A látogatói értékelések ingyenes kóstolókról írnak. A pincészet nem tesz közzé árakat, ezért telefonáláskor kérdezzen rá."
+        },
+        {
+          "q": "Mikor van nyitva a Kalamos Winery?",
+          "a": "A Google-adatlap szerint hétfőtől szombatig, 08:00 és 16:00 között. A megerősítéshez hívja ezt a számot: 26 723224."
+        },
+        {
+          "q": "Készít a Kalamos mást is a boron kívül?",
+          "a": "Igen, édes Commandariát és zivaniát, a ciprusi szőlőpárlatot, simát és tölgyfában érleltet is."
         }
       ]
     }

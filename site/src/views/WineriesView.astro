@@ -216,8 +216,8 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
   .topacts .mapbtn { margin-top: 0 }
   .igjump { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--ink); background: var(--sand); border-radius: 999px; padding: 12px 18px; text-decoration: none }
   .igjump:hover { filter: brightness(1.04) }
-  .photos { scroll-margin-top: 84px }
-  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 68px }
+  .photos { scroll-margin-top: calc(var(--hdr) + 24px) }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 8px) }
   .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
   .facts dt { color: var(--muted); font-size: 13px }
   .facts dd { margin: 0; overflow-wrap: anywhere }

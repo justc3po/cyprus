@@ -114,6 +114,8 @@ export const hikesDe = {
       desc: "Ein 9 km langer Rundweg von Psilo Dentro oberhalb von Pano Platres hinauf zum Pouziaris-Kamm und zurück, mit etwa 500 m Unterschied zwischen dem tiefsten und dem höchsten Punkt. Der erste Kilometer führt durch Kalabrische Kiefern, weiter oben durch dichten, hohen Schwarzkiefernwald.",
       see: ["Wald aus Kalabrischer Kiefer und Schwarzkiefer", "Panoramablick zur Südküste von den höchsten Punkten", "Der Anschluss an den Kalidonia-Pfad bei Psilo Dentro"],
       tip: `${WINTER} Der Start liegt dort, wo die Forststraße Platres – Mesa Potamos auf die Straße Moniatis – Platres – Troodos trifft. Steile Auf- und Abstiege, kein Trinkwasser; am besten März bis November.`,
+      photos: "Ein Wanderverein und zwei Wanderer posten den Rundweg: eine Gruppenrast am Unterstand auf der Anhöhe, den Kiefernwald und einen felsigen Aussichtspunkt.",
+      posts: { "DgErY1wCPtG": "Eine große Gruppe eines Wandervereins unter Kiefern, danach eine Rast an einem Unterstand auf einer Anhöhe mit weiter Aussicht.", "DOLRH06DXAR": "Ein Wanderer rastet auf einem Felsen unter hohen Kiefern und Eichen auf dem Waldrundweg.", "DNQCMHRo5QL": "Ein Wanderer neben einem zerklüfteten Felsvorsprung, dahinter Hügel, die zur Küste hin abfallen." },
     },
     "madari-ridge-loop": {
       name: "Rundweg über den Madari-Kamm",
@@ -155,6 +157,8 @@ export const hikesDe = {
       desc: "Ein 3 km langer Rundweg, der von der Straße zum Picknickplatz Kampos tou Livadiou abgeht, 1,5 km vom Troodos-Platz Richtung Karvounas. Er führt an vielen sehr alten Schwarzkiefern vorbei und hat Anschluss an den Livadi- und den Mnimata-Piskopon-Pfad.",
       see: ["Jahrhundertealte Schwarzkiefern", "Wacholderdickichte", "Blick über das Solea-Tal", "Der Picknickplatz Kampos tou Livadiou"],
       tip: `${WINTER} Am Anfang kreuzt der Pfad Forststraßen, also auf die Schilder achten. Kein Trinkwasser; am besten März bis November.`,
+      photos: "Ein Reel eines einheimischen Guides von den kleinen Zwergenhäuschen am Rundweg und der Blick eines Wanderers über die Kieferntäler.",
+      posts: { "DgcaWSQoh5m": "Winzige hölzerne Zwergenhäuschen zwischen den Kiefern am Gnomes Hill, eine kleine Überraschung auf dem Rundweg.", "DgGFnVrkYe_": "Ein Wanderer blickt vom Pfad über kieferbewachsene Täler, während tiefe Wolken heranziehen." },
     },
     "mnimata-piskopon": {
       name: "Pfad Mnimata Piskopon",
@@ -169,6 +173,8 @@ export const hikesDe = {
       desc: "Ein 9 km langer Abstieg über fast 800 m von der Quelle des Flusses Karkotis, 1 km vor dem Troodos-Platz an der Straße nach Karvounas, das Tal hinunter zur Kirche Agios Nikolaos tis Stegis. Von dort sind es noch etwa 3 km auf der Straße bis Kakopetria.",
       see: ["Die Quelle des Karkotis", "Unberührter Wald im Karkotis-Tal", "Das stillgelegte Chromerzbergwerk", "Die bemalte Kirche Agios Nikolaos tis Stegis aus dem 11. Jahrhundert, UNESCO-Welterbe"],
       tip: `${WINTER} Ein steiler Abstieg ohne Rückweg mit häufigen Bachquerungen, also eine Abholung unten vereinbaren. Kein Trinkwasser.`,
+      photos: "Wanderer posten den Abstieg: ein verregnetes Reel entlang des Bachbetts, die kieferbewachsenen Kämme und die sonnige Talsohle.",
+      posts: { "DghOfH_h0zm": "Wanderer in Regenponchos suchen sich ihren Weg durch ein felsiges Bachbett in einem nebligen Kieferntal.", "DfxEVnciiFF": "Kieferbewachsene Kämme und felsige Hänge entlang des Tals auf dem Weg hinunter nach Agios Nikolaos.", "DQSJ6sNDApZ": "Ein sonniges, steiniges Bachtal mit hohen Kiefern, der Blick den Pfad hinunter." },
     },
     "prodromos-dam-stavroulia": {
       name: "Pfad Prodromos Dam – Stavroulia",

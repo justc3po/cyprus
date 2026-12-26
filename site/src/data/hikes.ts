@@ -109,6 +109,7 @@ export const HIKES: Hike[] = [
     id: "psilo-dentro-pouziaris", forestryNo: 23, region: "troodos", km: 9, minutes: [180, 240], difficulty: "hard", loop: true,
     start: { lat: 34.89596, lng: 32.86915 }, alt: [1178, 1718], water: false, popular: true, status: WINTER_2026,
     sources: [GOV_IN, vc("Psilondentro (Tall Tree) – Pouziaris", "psilondentro-tall-tree-pouziaris-circular-lemesos-limassol-district-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DgErY1wCPtG", "mountainexpeditionscyprus", "2026-11-23", false), ig("DOLRH06DXAR", "zhanna_genz", "2025-09-04", false), ig("DNQCMHRo5QL", "michaelides_alexis", "2025-08-12", false)],
   },
   {
     // The Madari ridge network: four linear trails that make one loop. Length = the four segments in the gov.cy table
@@ -147,6 +148,7 @@ export const HIKES: Hike[] = [
     id: "kampos-tou-livadiou", forestryNo: 24, region: "troodos", km: 3, minutes: [60, 60], difficulty: "easy", loop: true,
     start: { lat: 34.93624, lng: 32.88913 }, alt: [1680, 1700], water: false, popular: false, status: WINTER_2026,
     sources: [GOV_IN, vc("Kampos tou Livadiou", "kampos-tou-livadiou-circular-lemesos-limassol-lefkosia-nicosia-district-troodos-forest-nature-trail"), BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DgcaWSQoh5m", "cypruslikealocal", "2026-12-02", true), ig("DgGFnVrkYe_", "scherbakovakaterina", "2026-11-23", false)],
   },
   {
     // 8 km, 3 h to the Platania – Agios Nikolaos dirt road, difficulty 3/4. Altitude from visitcyprus (map: 1115–1495 m).
@@ -159,6 +161,7 @@ export const HIKES: Hike[] = [
     id: "kannoures-agios-nikolaos-tis-stegis", forestryNo: 27, region: "troodos", km: 9, minutes: [180, 180], difficulty: "hard", loop: false,
     start: { lat: 34.93606, lng: 32.88369 }, alt: [872, 1654], water: false, popular: false, status: WINTER_2026,
     sources: [GOV_IN, vc("Kannoures – Agios Nikolaos tis Stegis", "kannoures-agios-nikolaos-tis-stegis-linear-lemesos-limassol-lefkosia-nicosia-districts-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
+    posts: [ig("DghOfH_h0zm", "lena_kukharenk0", "2026-12-04", true), ig("DfxEVnciiFF", "sunchargedlife", "2026-11-15", false), ig("DQSJ6sNDApZ", "stefaniespyrou", "2025-10-26", false)],
   },
   {
     // gov.cy detail: two finishes, 4.5 or 5.5 km, 1.5–2 h, difficulty 3/4 ("very steep downhill"). The gov.cy summary

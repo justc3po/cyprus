@@ -21,10 +21,10 @@ const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
 const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/");
-// With nine or more sections the links take the compact size at every width, so they still fit on a wide screen.
+// With nine or more sections they get a row of their own under the logo and language menu, so none is cut off.
 const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, HK[lang] && HIKES_PUB.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
 ---
-<header class:list={["site", { over }]}>
+<header class:list={["site", { over, many }]}>
   <div class="bar">
     <a class="brand" href={urlPortal(lang)} aria-label={BRAND}>
       <svg viewBox={`-4 -4 ${ISLAND_MINI.w + 8} ${ISLAND_MINI.h + 8}`} width="30" height={Math.round((30 * (ISLAND_MINI.h + 8)) / (ISLAND_MINI.w + 8))} aria-hidden="true"><path d={ISLAND_MINI.d} fill="var(--mustard)" stroke="var(--mustard)" stroke-width="6" stroke-linejoin="round" /></svg>
@@ -74,7 +74,9 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
   .sect a { font: 800 15px/1 var(--font-caps); text-transform: uppercase; letter-spacing: .06em; color: var(--ink); text-decoration: none; padding: 10px 12px; border-radius: 999px; white-space: nowrap }
   .sect a:hover { background: var(--sand) }
   @media (max-width: 1400px) { .sect a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em } }
-  @media (min-width: 1401px) { .sect.many a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em } }
+  .many .bar { flex-wrap: wrap; row-gap: 0; padding-bottom: 6px }
+  .many .sect { order: 3; flex: 1 0 100%; margin-inline-end: 0 }
+  .many .langmenu { margin-inline-start: auto }
   .sect a[aria-current] { background: var(--green); color: var(--green-ink) }
   .over .sect a { color: #fff } .over .sect a:hover { background: rgba(255, 255, 255, .16) }
   .langmenu { position: relative }

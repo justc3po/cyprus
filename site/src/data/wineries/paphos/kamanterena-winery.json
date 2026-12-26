@@ -2,7 +2,7 @@
   "slug": "kamanterena-winery",
   "name": "Kamanterena Winery (SODAP)",
   "area": "paphos",
-  "place": "Between Stroumbi and Polemi, Paphos hills",
+  "place": "Stroumbi, towards Polemi, Paphos hills",
   "since": 1947,
   "street": "Kamanterenas 1, Stroumbi",
   "postcode": "8550",
@@ -28,7 +28,15 @@
   "site": "https://sodap.com.cy/",
   "phone": "+357 26 633000",
   "season": "unknown",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DeeGnkQj120",
+      "by": "kamanterena.winery",
+      "date": "2026-10-14",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -52,7 +60,7 @@
       "kind": "guide",
       "name": "Cyprus Highlights: Kamanterena Winery (SODAP)",
       "url": "https://www.cyprushighlights.com/en/?p=10345",
-      "date": "c. 2011"
+      "date": "2011"
     },
     {
       "kind": "review",
@@ -76,7 +84,7 @@
   "checked": "2026-12-26",
   "text": {
     "en": {
-      "place": "Between Stroumbi and Polemi, Paphos hills",
+      "place": "Stroumbi, towards Polemi, Paphos hills",
       "kicker": "The big growers' co-operative winery of Paphos, in the hills above Stroumbi",
       "seoTitle": "Kamanterena Winery (SODAP), Stroumbi: tastings and shop",
       "desc": "Kamanterena, the SODAP co-operative winery between Stroumbi and Polemi: weekday tastings, a shop with wine, zivania and Commandaria, and coach-tour stops.",
@@ -106,8 +114,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DeeGnkQj120": "The winemaker in the barrel cellar, among oak barrels and steel tanks, talking about how the harvest date is chosen."
+      },
+      "photosText": "The winery posts a reel with its winemaker in the barrel cellar, talking about timing the harvest.",
       "faq": [
         {
           "q": "What is SODAP?",
@@ -124,6 +134,492 @@
         {
           "q": "What can I buy there?",
           "a": "Wines from the Kamanterena range, plus Commandaria and zivania, which the co-operative also makes."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Струмби, в сторону Полеми, холмы Пафоса",
+      "kicker": "Большая кооперативная винодельня виноградарей Пафоса в холмах над Струмби",
+      "seoTitle": "Kamanterena Winery (SODAP), Струмби: дегустации и магазин",
+      "desc": "Kamanterena, кооперативная винодельня SODAP между Струмби и Полеми: дегустации по будням, магазин с вином, зиванией и Commandaria, остановка автобусных туров.",
+      "lead": "SODAP — винодельческий кооператив, который кипрские виноградари создали в 1947 году, а Kamanterena — его винодельня в холмах Пафоса между Струмби и Полеми. В отличие от семейных виноделен вокруг, она принадлежит кооперативу виноградарей, и, судя по отзывам гостей, это постоянная остановка автобусных экскурсий, с дегустационной стойкой и магазином. Открыто по будням, так что перед поездкой позвоните.",
+      "visits": "Дегустационная стойка и магазин, по будням; группы приезжают с автобусными турами",
+      "hours": "Пн–пт 08:30–15:00 (карточка Google через Wanderlog, проверено в декабре 2026)",
+      "price": "Бесплатные дегустации, по словам гостей (отзывы в Google, 2022)",
+      "body": [
+        {
+          "h": "Кооператив и его винодельня",
+          "p": [
+            "Виноградари основали SODAP как кооператив в 1947 году, после Второй мировой войны, чтобы защитить свои доходы. На собственной странице с историей кооператива сказано, что он обслуживал около 10 000 семей в 144 винных деревнях. Kamanterena — винодельня кооператива в горах Пафоса, между Струмби и Полеми.",
+            "Виноград поступает от многих виноградарей, поэтому выбор широкий: сухие вина, Commandaria, зивания и другие крепкие напитки. Сайт винодельни среди местных сортов называет Xynisteri, Maratheftiko, Mavro, Lefkada и Mataro, а среди международных — Shiraz, Carignan, Cabernet Sauvignon и Sémillon."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Сайт приглашает гостей посмотреть винодельню, но подробностей о визитах не даёт. В карточке Google указано: с понедельника по пятницу, с 08:30 до 15:00, в выходные закрыто (проверено в декабре 2026). Старый путеводитель Cyprus Highlights добавляет, что другое время и выходные можно согласовать заранее и что здесь есть магазин, парковка и доступ для инвалидных колясок.",
+            "Гости, оставившие отзывы в Google в 2022 году, описывали бесплатные дегустации с хлебом и оливковым маслом, короткий рассказ об истории винодельни и большой выбор вин, ликёров и бренди по низким ценам. Многие приезжали с автобусными турами, а один заметил, что персонал не справлялся, когда разом приехала группа человек в 50."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Адрес винодельни — Kamanterenas 1, Stroumbi, на горной дороге между Струмби и Полеми. Струмби лежит сразу на двух винных маршрутах — Лаона – Акамас и Вуни-Панагиас – Амбелитис, так что Kamanterena легко вписать в день с винодельнями Катикаса или с деревнями в сторону Панагии. Перед выездом позвоните по номеру 26 633000 и позаботьтесь о водителе, который в этот день не будет пить."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "Винодел в бочковом погребе, среди дубовых бочек и стальных резервуаров, рассказывает, как выбирают дату сбора урожая."
+      },
+      "photosText": "Винодельня выкладывает рилс, где её винодел в бочковом погребе рассказывает, когда начинать сбор урожая.",
+      "faq": [
+        {
+          "q": "Что такое SODAP?",
+          "a": "Винодельческий кооператив, основанный кипрскими виноградарями в 1947 году. Kamanterena — его винодельня у Струмби в холмах Пафоса."
+        },
+        {
+          "q": "Когда открыта Kamanterena?",
+          "a": "В карточке Google указано: с понедельника по пятницу, с 08:30 до 15:00, в выходные закрыто. Уточните по телефону 26 633000: на сайте винодельни часов работы нет."
+        },
+        {
+          "q": "Дегустация бесплатная?",
+          "a": "Гости в 2022 году описывали дегустацию как бесплатную. На сайте винодельни о ценах ничего не сказано, так что спросите, когда будете звонить."
+        },
+        {
+          "q": "Что там можно купить?",
+          "a": "Вина линейки Kamanterena, а также Commandaria и зиванию, которые кооператив тоже делает."
+        }
+      ]
+    },
+    "el": {
+      "place": "Στρουμπί, προς το Πολέμι, λόφοι της Πάφου",
+      "kicker": "Το μεγάλο συνεταιριστικό οινοποιείο των αμπελουργών της Πάφου, στους λόφους πάνω από το Στρουμπί",
+      "seoTitle": "Kamanterena Winery (ΣΟΔΑΠ), Στρουμπί: γευσιγνωσίες",
+      "desc": "Kamanterena, οινοποιείο της ΣΟΔΑΠ ανάμεσα σε Στρουμπί και Πολέμι: γευσιγνωσίες τις καθημερινές, πωλητήριο με κρασί, ζιβανία και Κουμανδαρία, στάση εκδρομών.",
+      "lead": "Η ΣΟΔΑΠ είναι ο οινικός συνεταιρισμός που ίδρυσαν οι Κύπριοι αμπελουργοί το 1947, και το Kamanterena είναι το οινοποιείο της στους λόφους της Πάφου, ανάμεσα στο Στρουμπί και το Πολέμι. Σε αντίθεση με τα οικογενειακά οινοποιεία γύρω του, ανήκει σε συνεταιρισμό αμπελουργών, και οι κριτικές επισκεπτών δείχνουν ότι είναι συχνή στάση για οργανωμένες εκδρομές με πούλμαν, με μπαρ γευσιγνωσίας και πωλητήριο. Λειτουργεί τις καθημερινές, γι' αυτό τηλεφωνήστε πριν πάτε.",
+      "visits": "Μπαρ γευσιγνωσίας και πωλητήριο, καθημερινές· ομάδες έρχονται με εκδρομές με πούλμαν",
+      "hours": "Δευτ.–Παρ. 08:30–15:00 (καταχώριση Google μέσω Wanderlog, έλεγχος Δεκέμβριος 2026)",
+      "price": "Δωρεάν γευσιγνωσίες κατά τους επισκέπτες (κριτικές Google, 2022)",
+      "body": [
+        {
+          "h": "Ο συνεταιρισμός και το οινοποιείο του",
+          "p": [
+            "Οι αμπελουργοί ίδρυσαν τη ΣΟΔΑΠ ως συνεταιρισμό το 1947, μετά τον Β' Παγκόσμιο Πόλεμο, για να προστατέψουν το εισόδημά τους. Η σελίδα με την ιστορία της ΣΟΔΑΠ αναφέρει ότι ο συνεταιρισμός εξυπηρετούσε περίπου 10.000 οικογένειες σε 144 κρασοχώρια. Το Kamanterena είναι το οινοποιείο του συνεταιρισμού στα βουνά της Πάφου, ανάμεσα στο Στρουμπί και το Πολέμι.",
+            "Επειδή τα σταφύλια έρχονται από πολλούς αμπελουργούς, η γκάμα είναι μεγάλη: ξηρά κρασιά, Κουμανδαρία, ζιβανία και άλλα αποστάγματα. Ο ιστότοπος του οινοποιείου αναφέρει ανάμεσα στις ντόπιες ποικιλίες Xynisteri, Maratheftiko, Mavro, Lefkada και Mataro και ανάμεσα στις διεθνείς Shiraz, Carignan, Cabernet Sauvignon και Sémillon."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Ο ιστότοπος καλεί τους επισκέπτες να έρθουν να δουν το οινοποιείο, αλλά δεν δίνει λεπτομέρειες για την επίσκεψη. Η καταχώριση στο Google δίνει Δευτέρα έως Παρασκευή, 08:30 έως 15:00, και κλειστό τα Σαββατοκύριακα (έλεγχος Δεκέμβριος 2026). Ένας παλαιότερος οδηγός του Cyprus Highlights προσθέτει ότι άλλες ώρες και Σαββατοκύριακα κανονίζονται κατόπιν ραντεβού και ότι υπάρχουν πωλητήριο, χώρος στάθμευσης και πρόσβαση για αναπηρικά αμαξίδια.",
+            "Επισκέπτες που έγραψαν κριτικές στο Google το 2022 περιέγραψαν δωρεάν γευσιγνωσίες με ψωμί και ελαιόλαδο, μια σύντομη αναφορά στην ιστορία του οινοποιείου και μεγάλη επιλογή κρασιών, λικέρ και μπράντι σε χαμηλές τιμές. Αρκετοί ήρθαν με οργανωμένες εκδρομές με πούλμαν, και ένας σημείωσε ότι το προσωπικό δυσκολευόταν όταν έφτασε μια ομάδα περίπου 50 ατόμων ταυτόχρονα."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Η διεύθυνση του οινοποιείου είναι Kamanterenas 1, Στρουμπί, στον ορεινό δρόμο ανάμεσα στο Στρουμπί και το Πολέμι. Το Στρουμπί βρίσκεται και στον οινικό δρόμο «Λαόνα – Ακάμα» και στον «Βουνί Παναγιάς – Αμπελίτη», οπότε το Kamanterena χωρά σε μια μέρα μαζί με τα οινοποιεία της Κάθικας ή με τα χωριά προς την Παναγιά. Τηλεφωνήστε στο 26 633000 πριν ξεκινήσετε και ορίστε από πριν ποιος θα οδηγεί όλη τη μέρα χωρίς να πιει."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "Ο οινοποιός στην κάβα, ανάμεσα σε δρύινα βαρέλια και χαλύβδινες δεξαμενές, εξηγεί πώς επιλέγεται η ημερομηνία του τρύγου."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει ένα reel με τον οινοποιό του στην κάβα, που μιλά για το πότε πρέπει να γίνει ο τρύγος.",
+      "faq": [
+        {
+          "q": "Τι είναι η ΣΟΔΑΠ;",
+          "a": "Οινικός συνεταιρισμός που ίδρυσαν οι Κύπριοι αμπελουργοί το 1947. Το Kamanterena είναι το οινοποιείο της κοντά στο Στρουμπί, στους λόφους της Πάφου."
+        },
+        {
+          "q": "Πότε είναι ανοιχτό το Kamanterena;",
+          "a": "Η καταχώριση στο Google δίνει Δευτέρα έως Παρασκευή, 08:30 έως 15:00, και κλειστό τα Σαββατοκύριακα. Τηλεφωνήστε στο 26 633000 για επιβεβαίωση, γιατί ο ιστότοπος του οινοποιείου δεν δίνει ωράριο."
+        },
+        {
+          "q": "Είναι δωρεάν η γευσιγνωσία;",
+          "a": "Επισκέπτες το 2022 περιέγραψαν τη γευσιγνωσία ως δωρεάν. Ο ιστότοπος του οινοποιείου δεν αναφέρει τιμές, οπότε ρωτήστε όταν τηλεφωνήσετε."
+        },
+        {
+          "q": "Τι μπορώ να αγοράσω εκεί;",
+          "a": "Κρασιά της σειράς Kamanterena, καθώς και Κουμανδαρία και ζιβανία, που φτιάχνει επίσης ο συνεταιρισμός."
+        }
+      ]
+    },
+    "he": {
+      "place": "סטרומבי, בדרך ההררית לפולמי, גבעות פאפוס",
+      "kicker": "יקב הקואופרטיב הגדול של הכורמים בפאפוס, בגבעות שמעל סטרומבי",
+      "seoTitle": "Kamanterena Winery (SODAP), סטרומבי: טעימות וחנות",
+      "desc": "Kamanterena, יקב הקואופרטיב SODAP בין סטרומבי לפולמי: טעימות בימים שני–שישי, חנות עם יין, זיבניה ו־Commandaria, ותחנה של טיולים מאורגנים.",
+      "lead": "SODAP הוא קואופרטיב היין שהקימו כורמים קפריסאים ב־1947, ו־Kamanterena הוא היקב שלו בגבעות פאפוס, בין סטרומבי לפולמי. בניגוד ליקבים המשפחתיים שסביבו, הוא שייך לקואופרטיב של כורמים, ולפי ביקורות של מבקרים הוא תחנה קבועה של טיולים מאורגנים באוטובוסים, עם בר טעימות וחנות. הוא פתוח בימים שני עד שישי, אז כדאי להתקשר לפני שיוצאים.",
+      "visits": "בר טעימות וחנות, בימים שני–שישי; קבוצות מגיעות בטיולים מאורגנים",
+      "hours": "שני–שישי 08:30–15:00 (הדף ב־Google דרך Wanderlog, נבדק בדצמבר 2026)",
+      "price": "טעימות חינם, לפי מבקרים (ביקורות ב־Google, 2022)",
+      "body": [
+        {
+          "h": "הקואופרטיב והיקב שלו",
+          "p": [
+            "כורמים ייסדו את SODAP כקואופרטיב ב־1947, אחרי מלחמת העולם השנייה, כדי להגן על ההכנסה שלהם. לפי עמוד ההיסטוריה שלו, הקואופרטיב שירת כ־10,000 משפחות ב־144 כפרי יין. Kamanterena הוא היקב של הקואופרטיב בהרי פאפוס, בין סטרומבי לפולמי.",
+            "מכיוון שהענבים מגיעים מכורמים רבים, הסדרה רחבה: יינות יבשים, Commandaria, זיבניה ומשקאות חריפים אחרים. באתר היקב מופיעים בין הזנים המקומיים Xynisteri, Maratheftiko, Mavro, Lefkada ו־Mataro, ובין הבינלאומיים Shiraz, Carignan, Cabernet Sauvignon ו־Sémillon."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "האתר מזמין מבקרים לבוא ולראות את היקב, אבל לא נותן פרטים על ביקורים. בדף ב־Google מופיעים הימים שני עד שישי, 08:30 עד 15:00, וסגור בסופי שבוע (נבדק בדצמבר 2026). מדריך ישן יותר של Cyprus Highlights מוסיף שאפשר לתאם מראש שעות אחרות וסופי שבוע, ושיש במקום חנות, חניה ונגישות לכיסאות גלגלים.",
+            "מבקרים שכתבו עליו ביקורות ב־Google ב־2022 תיארו טעימות חינם עם לחם ושמן זית, הרצאה קצרה על ההיסטוריה של היקב ומבחר גדול של יינות, ליקרים וברנדי במחירים נמוכים. כמה מהם הגיעו בטיולים מאורגנים, ואחד ציין שהצוות היה עמוס כשקבוצה של כ־50 איש הגיעה בבת אחת."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "הכתובת של היקב היא Kamanterenas 1, סטרומבי, על הכביש ההררי בין סטרומבי לפולמי. סטרומבי נמצאת גם על דרך היין לאונה–אקמאס וגם על דרך היין וואוני פנאגיאס – אמבליטיס, כך ש־Kamanterena משתלב ביום עם היקבים של קתיקאס או עם הכפרים שבכיוון פנאגיה. כדאי להתקשר למספר ⁦26 633000⁩ לפני היציאה, ולקבוע נהג תורן ליום הזה."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "היינן במרתף החביות, בין חביות אלון ומכלי פלדה, מסביר איך בוחרים את מועד הבציר."
+      },
+      "photosText": "היקב מעלה רילס עם היינן שלו במרתף החביות, שמדבר על תזמון הבציר.",
+      "faq": [
+        {
+          "q": "מה זה SODAP?",
+          "a": "קואופרטיב יין שהקימו כורמים קפריסאים ב־1947. Kamanterena הוא היקב שלו ליד סטרומבי, בגבעות פאפוס."
+        },
+        {
+          "q": "מתי Kamanterena פתוח?",
+          "a": "בדף ב־Google מופיעים הימים שני עד שישי, 08:30 עד 15:00, וסגור בסופי שבוע. כדאי לוודא בטלפון ⁦26 633000⁩, כי באתר של היקב עצמו אין שעות."
+        },
+        {
+          "q": "האם הטעימה בחינם?",
+          "a": "מבקרים ב־2022 תיארו את הטעימה כחינמית. באתר היקב לא מוזכרים מחירים, אז כדאי לשאול כשמתקשרים."
+        },
+        {
+          "q": "מה אפשר לקנות שם?",
+          "a": "יינות מהסדרה של Kamanterena, וגם Commandaria וזיבניה, שהקואופרטיב מייצר גם כן."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Stroumbi, w stronę Polemi, wzgórza Pafos",
+      "kicker": "Duża spółdzielcza winiarnia plantatorów z Pafos, na wzgórzach nad Stroumbi",
+      "seoTitle": "Kamanterena Winery (SODAP), Stroumbi: degustacje i sklep",
+      "desc": "Kamanterena, spółdzielcza winiarnia SODAP między Stroumbi a Polemi: degustacje w dni powszednie, sklep z winem, zivanią i Commandarią, przystanek autokarów.",
+      "lead": "SODAP to spółdzielnia winiarska, którą cypryjscy plantatorzy winorośli założyli w 1947 roku, a Kamanterena to jej winiarnia na wzgórzach Pafos między Stroumbi a Polemi. W odróżnieniu od okolicznych rodzinnych winiarni należy do spółdzielni plantatorów, a opinie gości pokazują, że to stały przystanek wycieczek autokarowych, z barem degustacyjnym i sklepem. Jest otwarta w dni powszednie, więc przed wyjazdem zadzwoń.",
+      "visits": "Bar degustacyjny i sklep, w dni powszednie; grupy przyjeżdżają z wycieczkami autokarowymi",
+      "hours": "Pon.–pt. 08:30–15:00 (wpis Google przez Wanderlog, sprawdzono w grudniu 2026)",
+      "price": "Bezpłatne degustacje według gości (opinie Google, 2022)",
+      "body": [
+        {
+          "h": "Spółdzielnia i jej winiarnia",
+          "p": [
+            "Plantatorzy winorośli założyli SODAP jako spółdzielnię w 1947 roku, po drugiej wojnie światowej, by chronić swoje dochody. Strona z jej historią podaje, że spółdzielnia obsługiwała około 10 000 rodzin w 144 wioskach winiarskich. Kamanterena to winiarnia spółdzielni w górach Pafos, między Stroumbi a Polemi.",
+            "Ponieważ winogrona przywozi wielu plantatorów, oferta jest szeroka: wina wytrawne, Commandaria, zivania i inne trunki. Strona winiarni wymienia wśród szczepów lokalnych Xynisteri, Maratheftiko, Mavro, Lefkadę i Mataro, a wśród międzynarodowych Shiraz, Carignan, Cabernet Sauvignon i Sémillon."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Strona zaprasza gości do odwiedzenia winiarni, ale nie podaje szczegółów wizyt. Wpis w Google podaje od poniedziałku do piątku, 08:30–15:00, a w weekendy zamknięte (sprawdzono w grudniu 2026). Starszy przewodnik Cyprus Highlights dodaje, że inne godziny i weekendy można ustalić po umówieniu się, i że jest sklep, parking i dostęp dla wózków.",
+            "Goście, którzy oceniali ją w Google w 2022 roku, opisywali bezpłatne degustacje z chlebem i oliwą, krótką opowieść o historii winiarni i duży wybór win, likierów i brandy w niskich cenach. Kilka osób przyjechało z wycieczkami autokarowymi, a jedna zauważyła, że obsługa nie nadążała, gdy naraz przyjechała grupa około 50 osób."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Adres winiarni to Kamanterenas 1, Stroumbi, przy górskiej drodze między Stroumbi a Polemi. Stroumbi leży zarówno na szlaku wina Laona–Akamas, jak i Vouni Panagias – Ambelitis, więc Kamanterenę łatwo połączyć z winiarniami w Kathikas albo z wioskami w stronę Panagii. Przed wyjazdem zadzwoń pod numer 26 633000 i na cały dzień wyznacz kierowcę, który nie pije."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "Winiarz w piwnicy z beczkami, wśród dębowych beczek i stalowych zbiorników, opowiada, jak wybiera się termin winobrania."
+      },
+      "photosText": "Winiarnia publikuje rolkę, w której jej winiarz w piwnicy z beczkami mówi o wyborze terminu winobrania.",
+      "faq": [
+        {
+          "q": "Czym jest SODAP?",
+          "a": "To spółdzielnia winiarska założona przez cypryjskich plantatorów winorośli w 1947 roku. Kamanterena to jej winiarnia koło Stroumbi na wzgórzach Pafos."
+        },
+        {
+          "q": "Kiedy Kamanterena jest otwarta?",
+          "a": "Wpis w Google podaje od poniedziałku do piątku, 08:30–15:00, a w weekendy zamknięte. Sprawdź pod numerem 26 633000, bo strona winiarni nie podaje godzin."
+        },
+        {
+          "q": "Czy degustacja jest bezpłatna?",
+          "a": "Goście w 2022 roku opisywali degustację jako bezpłatną. Strona winiarni nie wspomina o cenach, więc zapytaj przez telefon."
+        },
+        {
+          "q": "Co można tam kupić?",
+          "a": "Wina z oferty Kamanterena, a także Commandarię i zivanię, które spółdzielnia również produkuje."
+        }
+      ]
+    },
+    "de": {
+      "place": "Stroumbi, Richtung Polemi, Hügel von Paphos",
+      "kicker": "Die große Genossenschaftskellerei der Winzer von Paphos, in den Hügeln oberhalb von Stroumbi",
+      "seoTitle": "Kamanterena Winery (SODAP), Stroumbi: Verkostungen, Laden",
+      "desc": "Kamanterena, Genossenschaftskellerei von SODAP zwischen Stroumbi und Polemi: Verkostungen Mo–Fr, Laden mit Wein, Zivania und Commandaria, Halt für Bustouren.",
+      "lead": "SODAP ist die Weingenossenschaft, die zyprische Winzer 1947 gegründet haben, und Kamanterena ist ihre Kellerei in den Hügeln von Paphos zwischen Stroumbi und Polemi. Anders als die Familienweingüter ringsum gehört sie einer Winzergenossenschaft, und Bewertungen von Besuchern zeigen, dass sie ein regelmäßiger Halt für Bustouren ist, mit Verkostungstheke und Laden. Geöffnet ist montags bis freitags, also vor dem Besuch anrufen.",
+      "visits": "Verkostungstheke und Laden, Mo–Fr; Gruppen kommen mit Bustouren",
+      "hours": "Mo–Fr 08:30–15:00 Uhr (Google-Eintrag über Wanderlog, geprüft im Dez. 2026)",
+      "price": "Kostenlose Verkostungen laut Besuchern (Google-Bewertungen, 2022)",
+      "body": [
+        {
+          "h": "Die Genossenschaft und ihre Kellerei",
+          "p": [
+            "Winzer gründeten SODAP 1947, nach dem Zweiten Weltkrieg, als Genossenschaft, um ihr Einkommen zu sichern. Laut der eigenen Seite zur Geschichte diente die Genossenschaft rund 10.000 Familien in 144 Weindörfern. Kamanterena ist die Kellerei der Genossenschaft in den Bergen von Paphos, zwischen Stroumbi und Polemi.",
+            "Weil die Trauben von vielen Winzern kommen, ist das Sortiment breit: trockene Weine, Commandaria, Zivania und andere Spirituosen. Die Website der Kellerei nennt Xynisteri, Maratheftiko, Mavro, Lefkada und Mataro unter den heimischen Rebsorten und Shiraz, Carignan, Cabernet Sauvignon und Sémillon unter den internationalen."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Die Website lädt Besucher ein, die Kellerei zu besichtigen, nennt aber keine Einzelheiten. Der Google-Eintrag zeigt Montag bis Freitag, 08:30 bis 15:00 Uhr, und am Wochenende geschlossen (geprüft im Dezember 2026). Ein älterer Führer von Cyprus Highlights ergänzt, dass andere Zeiten und Wochenenden nach Vereinbarung möglich sind und dass es einen Laden, Parkplätze und einen rollstuhlgerechten Zugang gibt.",
+            "Besucher, die 2022 auf Google Bewertungen schrieben, beschrieben kostenlose Verkostungen mit Brot und Olivenöl, einen kurzen Vortrag zur Geschichte der Kellerei und eine große Auswahl an Weinen, Likören und Brandys zu niedrigen Preisen. Mehrere kamen mit Bustouren, und einer bemerkte, dass das Personal überlastet war, als eine Gruppe von etwa 50 Leuten auf einmal ankam."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Die Adresse der Kellerei ist Kamanterenas 1, Stroumbi, an der Bergstraße zwischen Stroumbi und Polemi. Stroumbi liegt sowohl an der Weinstraße Laona–Akamas als auch an der Route Vouni Panagias – Ambelitis, sodass Kamanterena gut in einen Tag mit den Weingütern von Kathikas oder mit den Dörfern Richtung Panagia passt. Vor der Abfahrt unter 26 633000 anrufen und für den Tag einen Fahrer bestimmen, der nicht trinkt."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "Der Kellermeister im Fasskeller, zwischen Eichenfässern und Stahltanks, erklärt, wie der Lesetermin gewählt wird."
+      },
+      "photosText": "Das Weingut postet ein Reel mit seinem Kellermeister im Fasskeller, der über den richtigen Zeitpunkt der Lese spricht.",
+      "faq": [
+        {
+          "q": "Was ist SODAP?",
+          "a": "Eine Weingenossenschaft, 1947 von zyprischen Winzern gegründet. Kamanterena ist ihre Kellerei bei Stroumbi in den Hügeln von Paphos."
+        },
+        {
+          "q": "Wann hat Kamanterena geöffnet?",
+          "a": "Der Google-Eintrag zeigt Montag bis Freitag, 08:30 bis 15:00 Uhr, und am Wochenende geschlossen. Zur Sicherheit unter 26 633000 anrufen, denn die eigene Website der Kellerei nennt keine Zeiten."
+        },
+        {
+          "q": "Ist die Verkostung kostenlos?",
+          "a": "Besucher beschrieben die Verkostung 2022 als kostenlos. Die Website der Kellerei erwähnt keine Preise, also beim Anruf fragen."
+        },
+        {
+          "q": "Was kann man dort kaufen?",
+          "a": "Weine aus dem Kamanterena-Sortiment, dazu Commandaria und Zivania, die die Genossenschaft ebenfalls herstellt."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Stroumbi, mot Polemi, bergen kring Pafos",
+      "kicker": "Odlarkooperativets stora vineri i Pafos, i bergen ovanför Stroumbi",
+      "seoTitle": "Kamanterena Winery (SODAP), Stroumbi: provningar och butik",
+      "desc": "Kamanterena, kooperativet SODAP:s vineri mellan Stroumbi och Polemi: provningar på vardagar, butik med vin, zivania och Commandaria, och stopp för bussturer.",
+      "lead": "SODAP är det vinkooperativ som cypriotiska vinodlare bildade 1947, och Kamanterena är dess vineri i bergen kring Pafos, mellan Stroumbi och Polemi. Till skillnad från familjevinerierna runt omkring ägs det av ett odlarkooperativ, och besökares recensioner visar att det är ett vanligt stopp för bussturer, med provningsbar och butik. Det har öppet på vardagar, så ring innan du åker.",
+      "visits": "Provningsbar och butik, vardagar; grupper kommer med bussturer",
+      "hours": "Mån–fre 08.30–15.00 (uppgifter på Google via Wanderlog, kontrollerat december 2026)",
+      "price": "Gratis provningar enligt besökare (recensioner på Google, 2022)",
+      "body": [
+        {
+          "h": "Kooperativet och dess vineri",
+          "p": [
+            "Vinodlare grundade SODAP som ett kooperativ 1947, efter andra världskriget, för att skydda sina inkomster. Enligt kooperativets egen historiksida betjänade det omkring 10 000 familjer i 144 vinbyar. Kamanterena är kooperativets vineri i bergen i Pafosdistriktet, mellan Stroumbi och Polemi.",
+            "Eftersom druvorna kommer från många odlare är sortimentet brett: torra viner, Commandaria, zivania och annan sprit. Vineriets webbplats räknar upp Xynisteri, Maratheftiko, Mavro, Lefkada och Mataro bland de lokala druvorna, och Shiraz, Carignan, Cabernet Sauvignon och Sémillon bland de internationella."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Webbplatsen bjuder in besökare att komma och se vineriet men ger inga uppgifter om besök. Enligt uppgifterna på Google har det öppet måndag till fredag 08.30–15.00 och stängt på helgerna (kontrollerat december 2026). En äldre guide från Cyprus Highlights tillägger att andra tider och helger kan ordnas efter överenskommelse, och att det finns butik, parkering och tillgänglighet för rullstol.",
+            "Besökare som recenserade vineriet på Google 2022 beskrev gratis provningar med bröd och olivolja, ett kort föredrag om vineriets historia och ett stort urval av viner, likörer och brandy till låga priser. Flera kom med bussturer, och en noterade att personalen hade fullt upp när en grupp på ungefär 50 personer kom på en gång."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vineriets adress är Kamanterenas 1, Stroumbi, vid bergsvägen mellan Stroumbi och Polemi. Stroumbi ligger på både vinrutten Laona–Akamas och vinrutten Vouni Panagias – Ambelitis, så Kamanterena passar in på en dag med vinerierna i Kathikas eller med byarna mot Panagia. Ring 26 633000 innan du åker, och ha en nykter chaufför för dagen."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "Vinmakaren i fatkällaren, bland ekfat och ståltankar, berättar hur man väljer datum för skörden."
+      },
+      "photosText": "Vineriet lägger upp en reel där vinmakaren i fatkällaren berättar om hur man väljer tidpunkt för skörden.",
+      "faq": [
+        {
+          "q": "Vad är SODAP?",
+          "a": "Ett vinkooperativ som cypriotiska vinodlare grundade 1947. Kamanterena är dess vineri nära Stroumbi i bergen kring Pafos."
+        },
+        {
+          "q": "När har Kamanterena öppet?",
+          "a": "Enligt uppgifterna på Google måndag till fredag, 08.30–15.00, och stängt på helgerna. Ring 26 633000 och kontrollera, eftersom vineriets egen webbplats inte anger några tider."
+        },
+        {
+          "q": "Är provningen gratis?",
+          "a": "Besökare 2022 beskrev provningen som gratis. Vineriets webbplats nämner inga priser, så fråga när du ringer."
+        },
+        {
+          "q": "Vad kan jag köpa där?",
+          "a": "Viner ur sortimentet Kamanterena, plus Commandaria och zivania, som kooperativet också gör."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Stroumbi, spre Polemi, dealurile din Paphos",
+      "kicker": "Marea cramă cooperativă a viticultorilor din Paphos, pe dealurile de deasupra satului Stroumbi",
+      "seoTitle": "Kamanterena Winery (SODAP), Stroumbi: degustări, magazin",
+      "desc": "Kamanterena, crama cooperativei SODAP dintre Stroumbi și Polemi: degustări în zilele lucrătoare, magazin cu vin, zivania și Commandaria, tururi cu autocarul.",
+      "lead": "SODAP este cooperativa vinului înființată de viticultorii ciprioți în 1947, iar Kamanterena este crama ei de pe dealurile din Paphos, între Stroumbi și Polemi. Spre deosebire de cramele de familie din jur, aparține unei cooperative de viticultori, iar recenziile vizitatorilor arată că e o oprire obișnuită pentru tururile cu autocarul, cu un bar de degustare și un magazin. E deschisă doar în zilele lucrătoare, așa că sună înainte să mergi.",
+      "visits": "Bar de degustare și magazin, în zilele lucrătoare; grupurile vin cu tururi cu autocarul",
+      "hours": "Luni–vineri 08:30–15:00 (fișa Google, prin Wanderlog, verificat în decembrie 2026)",
+      "price": "Degustări gratuite, potrivit vizitatorilor (recenzii Google, 2022)",
+      "body": [
+        {
+          "h": "Cooperativa și crama ei",
+          "p": [
+            "Viticultorii au fondat SODAP ca cooperativă în 1947, după al Doilea Război Mondial, ca să-și apere veniturile. Pagina de istorie a cooperativei spune că aceasta deservea circa 10.000 de familii din 144 de sate viticole. Kamanterena este crama cooperativei din munții din zona Paphos, între Stroumbi și Polemi.",
+            "Pentru că strugurii vin de la mulți viticultori, gama e largă: vinuri seci, Commandaria, zivania și alte distilate. Site-ul cramei enumeră Xynisteri, Maratheftiko, Mavro, Lefkada și Mataro printre soiurile locale, iar Shiraz, Carignan, Cabernet Sauvignon și Sémillon printre cele internaționale."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Site-ul îi invită pe vizitatori să vină să vadă crama, dar nu dă detalii despre vizite. Fișa Google arată programul luni–vineri, 08:30–15:00, cu weekendul închis (verificat în decembrie 2026). Un ghid mai vechi Cyprus Highlights adaugă că alte ore și weekendurile se pot aranja cu programare și că există magazin, parcare și acces pentru scaunul cu rotile.",
+            "Vizitatorii care au scris recenzii pe Google în 2022 descriau degustări gratuite cu pâine și ulei de măsline, o scurtă prezentare a istoriei cramei și o mare alegere de vinuri, lichioruri și brandy la prețuri mici. Mai mulți veniseră cu tururi cu autocarul, iar unul nota că personalul abia făcea față când a sosit deodată un grup de circa 50 de persoane."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Adresa cramei este Kamanterenas 1, Stroumbi, pe drumul de deal dintre Stroumbi și Polemi. Stroumbi se află atât pe ruta vinului Laona–Akamas, cât și pe Vouni Panagias – Ambelitis, așa că Kamanterena încape într-o zi cu cramele din Kathikas sau cu satele dinspre Panagia. Sună la 26 633000 înainte să pornești și ia cu tine un șofer desemnat pentru toată ziua."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "Vinificatorul, în pivnița cu butoaie, printre butoaie de stejar și rezervoare de oțel, vorbește despre cum se alege data culesului."
+      },
+      "photosText": "Crama postează un reel cu vinificatorul ei în pivnița cu butoaie, despre alegerea momentului pentru cules.",
+      "faq": [
+        {
+          "q": "Ce este SODAP?",
+          "a": "O cooperativă a vinului fondată de viticultorii ciprioți în 1947. Kamanterena este crama ei de lângă Stroumbi, pe dealurile din Paphos."
+        },
+        {
+          "q": "Când e deschisă Kamanterena?",
+          "a": "Fișa Google arată programul luni–vineri, 08:30–15:00, cu weekendul închis. Sună la 26 633000 ca să verifici, pentru că site-ul cramei nu dă program."
+        },
+        {
+          "q": "Este degustarea gratuită?",
+          "a": "Vizitatorii din 2022 descriau degustarea ca gratuită. Site-ul cramei nu pomenește prețuri, așa că întreabă când suni."
+        },
+        {
+          "q": "Ce pot cumpăra de acolo?",
+          "a": "Vinuri din gama Kamanterena, plus Commandaria și zivania, pe care cooperativa le face și ea."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Stroumbi, en direction de Polemi, collines de Paphos",
+      "kicker": "La grande cave coopérative des viticulteurs de Paphos, dans les collines au-dessus de Stroumbi",
+      "seoTitle": "Kamanterena (SODAP), Stroumbi : dégustations et boutique",
+      "desc": "Kamanterena, cave coopérative SODAP entre Stroumbi et Polemi : dégustations en semaine, boutique de vins, zivania et Commandaria, étape des circuits en autocar.",
+      "lead": "SODAP est la coopérative viticole fondée en 1947 par les viticulteurs chypriotes, et Kamanterena est sa cave dans les collines de Paphos, entre Stroumbi et Polemi. Contrairement aux domaines familiaux des environs, elle appartient à une coopérative de viticulteurs, et les avis des visiteurs montrent que c'est une étape habituelle des excursions en autocar, avec un bar de dégustation et une boutique. Elle ouvre en semaine : appelez avant d'y aller.",
+      "visits": "Bar de dégustation et boutique, en semaine ; groupes en excursion en autocar",
+      "hours": "Du lundi au vendredi, 8 h 30–15 h (fiche Google via Wanderlog, vérifié en décembre 2026)",
+      "price": "Dégustations gratuites selon les visiteurs (avis Google, 2022)",
+      "body": [
+        {
+          "h": "La coopérative et sa cave",
+          "p": [
+            "Les viticulteurs ont fondé SODAP en coopérative en 1947, après la Seconde Guerre mondiale, pour protéger leurs revenus. Sa propre page historique indique que la coopérative servait quelque 10 000 familles dans 144 villages viticoles. Kamanterena est la cave de la coopérative dans les montagnes de Paphos, entre Stroumbi et Polemi.",
+            "Comme le raisin vient de nombreux viticulteurs, la gamme est large : vins secs, Commandaria, zivania et autres spiritueux. Le site de la cave cite le Xynisteri, le Maratheftiko, le Mavro, le Lefkada et le Mataro parmi les cépages locaux, et le Shiraz, le Carignan, le Cabernet Sauvignon et le Sémillon parmi les internationaux."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "Le site invite les visiteurs à venir découvrir la cave, mais ne donne aucune information pratique. La fiche Google indique du lundi au vendredi, de 8 h 30 à 15 h, et une fermeture le week-end (vérifié en décembre 2026). Un ancien guide Cyprus Highlights ajoute que d'autres horaires et le week-end sont possibles sur rendez-vous, et qu'il y a une boutique, un parking et un accès en fauteuil roulant.",
+            "Les visiteurs qui ont laissé un avis sur Google en 2022 décrivaient des dégustations gratuites avec pain et huile d'olive, une courte présentation de l'histoire de la cave et un grand choix de vins, liqueurs et brandys à petits prix. Plusieurs étaient venus en excursion en autocar, et l'un d'eux notait que le personnel était débordé quand un groupe d'une cinquantaine de personnes arrivait d'un coup."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "L'adresse de la cave est Kamanterenas 1, Stroumbi, sur la route de colline entre Stroumbi et Polemi. Stroumbi se trouve à la fois sur la route des vins Laona–Akamas et sur la route Vouni Panagias – Ambelitis : Kamanterena s'intègre donc dans une journée avec les domaines de Kathikas ou avec les villages vers Panagia. Appelez le 26 633000 avant de partir, et prévoyez un conducteur qui ne boit pas pour la journée."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "L'œnologue dans le chai à barriques, entre fûts de chêne et cuves en inox, explique comment on choisit la date des vendanges."
+      },
+      "photosText": "Le domaine publie un reel où son œnologue, dans le chai à barriques, parle du bon moment pour vendanger.",
+      "faq": [
+        {
+          "q": "Qu'est-ce que SODAP ?",
+          "a": "Une coopérative viticole fondée par des viticulteurs chypriotes en 1947. Kamanterena est sa cave près de Stroumbi, dans les collines de Paphos."
+        },
+        {
+          "q": "Quels sont les horaires de Kamanterena ?",
+          "a": "La fiche Google indique du lundi au vendredi, de 8 h 30 à 15 h, et une fermeture le week-end. Appelez le 26 633000 pour vérifier, car le site de la cave ne donne pas d'horaires."
+        },
+        {
+          "q": "La dégustation est-elle gratuite ?",
+          "a": "Les visiteurs de 2022 décrivaient une dégustation gratuite. Le site de la cave ne mentionne pas de prix : demandez en appelant."
+        },
+        {
+          "q": "Que peut-on y acheter ?",
+          "a": "Les vins de la gamme Kamanterena, ainsi que de la Commandaria et de la zivania, que la coopérative produit aussi."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Stroumbi, a Polemi felé vezető úton, a páfoszi dombokon",
+      "kicker": "Páfosz nagy termelői szövetkezeti pincészete a Stroumbi fölötti dombokon",
+      "seoTitle": "Kamanterena Winery (SODAP), Stroumbi: kóstolók és bolt",
+      "desc": "A Kamanterena, a SODAP szövetkezet pincészete Stroumbi és Polemi között: hétköznapi kóstolók, bolt borral, zivaniával és Commandariával, buszos túrák megállója.",
+      "lead": "A SODAP a ciprusi szőlőtermelők által 1947-ben alapított borászati szövetkezet, a Kamanterena pedig a pincészete a páfoszi dombok között, Stroumbi és Polemi között. A környező családi pincészetekkel szemben egy termelői szövetkezet tulajdona, és a látogatói értékelések szerint a buszos túrák rendszeres megállója, kóstolópulttal és bolttal. Hétköznap van nyitva, ezért indulás előtt telefonáljon.",
+      "visits": "Kóstolópult és bolt hétköznap; csoportok buszos túrákkal érkeznek",
+      "hours": "Hétfőtől péntekig 08:30–15:00 (Google-adatlap a Wanderlogon keresztül, ellenőrizve: 2026. december)",
+      "price": "A látogatók szerint ingyenes kóstolók (Google-értékelések, 2022)",
+      "body": [
+        {
+          "h": "A szövetkezet és pincészete",
+          "p": [
+            "A szőlőtermelők 1947-ben, a második világháború után alapították szövetkezetként a SODAP-ot, hogy megvédjék jövedelmüket. Saját történeti oldala szerint a szövetkezet mintegy 10 000 családot szolgált ki 144 borfaluban. A Kamanterena a szövetkezet pincészete a páfoszi hegyekben, Stroumbi és Polemi között.",
+            "Mivel a szőlő sok termelőtől érkezik, a kínálat széles: száraz borok, Commandaria, zivania és más párlatok. A pincészet honlapja a helyi fajták között a Xynisteri, a Maratheftiko, a Mavro, a Lefkada és a Mataro, a nemzetköziek között a Shiraz, a Carignan, a Cabernet Sauvignon és a Sémillon fajtát sorolja fel."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A honlap hívja a látogatókat, hogy nézzék meg a pincészetet, de látogatási tudnivalókat nem közöl. A Google-adatlap szerint hétfőtől péntekig 08:30 és 15:00 között van nyitva, hétvégén zárva (ellenőrizve: 2026. december). Egy régebbi Cyprus Highlights-kalauz hozzáteszi, hogy más időpontokban és hétvégén előzetes egyeztetéssel is lehet menni, és hogy van bolt, parkoló és akadálymentes bejárás.",
+            "A Google-on 2022-ben értékelést író látogatók ingyenes kóstolóról írtak kenyérrel és olívaolajjal, rövid ismertetőről a pincészet történetéről, valamint borok, likőrök és brandyk nagy és olcsó választékáról. Többen buszos túrával érkeztek, és egyikük megjegyezte, hogy a személyzet nehezen győzte, amikor egyszerre mintegy 50 fős csoport érkezett."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A pincészet címe Kamanterenas 1, Stroumbi, a Stroumbi és Polemi közötti dombi úton. Stroumbi a Laona–Akamas és a Vouni Panagias – Ambelitis borútnak is része, így a Kamanterena egy napba összeköthető a kathikasi pincészetekkel vagy a Panagia felé eső falvakkal. Indulás előtt telefonáljon (26 633000), és legyen kijelölt sofőr a napra."
+          ]
+        }
+      ],
+      "posts": {
+        "DeeGnkQj120": "A borász a hordós pincében, tölgyfahordók és acéltartályok között arról beszél, hogyan választják ki a szüret időpontját."
+      },
+      "photosText": "A pincészet egy reelt posztol, amelyben a borásza a hordós pincében a szüret időzítéséről beszél.",
+      "faq": [
+        {
+          "q": "Mi a SODAP?",
+          "a": "Ciprusi szőlőtermelők által 1947-ben alapított borászati szövetkezet. A Kamanterena a pincészete Stroumbi mellett, a páfoszi dombok között."
+        },
+        {
+          "q": "Mikor van nyitva a Kamanterena?",
+          "a": "A Google-adatlap szerint hétfőtől péntekig 08:30 és 15:00 között, hétvégén zárva. Ellenőrizze telefonon (26 633000), mert a pincészet saját honlapja nem közöl nyitvatartást."
+        },
+        {
+          "q": "Ingyenes a kóstoló?",
+          "a": "2022-ben a látogatók ingyenesnek írták le a kóstolót. A pincészet honlapja nem említ árakat, ezért telefonáláskor kérdezzen rá."
+        },
+        {
+          "q": "Mit lehet ott vásárolni?",
+          "a": "A Kamanterena borait, valamint Commandariát és zivaniát, amelyet szintén a szövetkezet készít."
         }
       ]
     }

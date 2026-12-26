@@ -27,7 +27,29 @@
   "site": "https://vasilikon.com/",
   "phone": "+357 26 633999",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "Dg5QNroTkpo",
+      "by": "vasilikon_winery",
+      "date": "2026-12-13",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "Detsi7wznYV",
+      "by": "vasilikon_winery",
+      "date": "2026-10-20",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DMxpMw8N_xL",
+      "by": "vasilikon_winery",
+      "date": "2025-07-31",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -64,6 +86,12 @@
       "name": "OpenStreetMap: Vasilikon (node 3095377358)",
       "url": "https://www.openstreetmap.org/node/3095377358",
       "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Vasilikon Winery on Instagram (profile)",
+      "url": "https://www.instagram.com/vasilikon_winery/",
+      "date": "2026-12"
     }
   ],
   "checked": "2026-12-26",
@@ -75,7 +103,7 @@
       "desc": "Vasilikon Winery in Kathikas, Paphos: a family winery since 1993 with daily tastings, a small wine museum and a lunch restaurant on the Laona–Akamas route.",
       "lead": "One of the first private wineries in Cyprus, set up in 1993 by three brothers in Kathikas, the main wine village of the Laona–Akamas route. You taste on a terrace above the vineyards with a cheese platter, walk through a small wine museum and can stay for lunch in the rustic restaurant.",
       "visits": "Tastings with cheese, museum and lunch restaurant; no booking needed",
-      "hours": "Tastings daily 09:30–16:30; restaurant 10:00–16:00, closed Sundays (site, Dec 2026)",
+      "hours": "Mon–Sat 08:30–18:00, closed Sundays (Instagram profile, Dec 2026); the site gives tastings daily 09:30–16:30 and the restaurant 10:00–16:00, closed Sundays; call ahead",
       "price": "",
       "body": [
         {
@@ -96,7 +124,7 @@
           "h": "Visiting",
           "p": [
             "The tasting is served on the terrace with local cheese, looking out over the Akamas–Laona hills, and there is a small museum on the history of winemaking. The restaurant cooks daily dishes for lunch; its menu is on the winery's site.",
-            "The site gives tasting hours of 09:30 to 16:30 every day, with the winery itself open 08:30 to 17:30, and restaurant hours of 10:00 to 16:00, closed on Sundays and public holidays (December 2026). It does not mention booking or tasting prices, so call 26 633999 if you come as a group."
+            "The site gives tasting hours of 09:30 to 16:30 every day, with the winery itself open 08:30 to 17:30, and restaurant hours of 10:00 to 16:00, closed on Sundays and public holidays (December 2026). Its Instagram profile, however, gives Monday to Saturday, 08:30 to 18:00, and says the winery is closed on Sundays (December 2026), so call before a Sunday visit. It does not mention booking or tasting prices, so call 26 633999 if you come as a group."
           ]
         },
         {
@@ -106,12 +134,16 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "Dg5QNroTkpo": "A bottle of the winery's red and two filled glasses on a table in front of a lit Christmas tree.",
+        "Detsi7wznYV": "A bunch of white grapes tossed up above the vine rows during the 2026 harvest.",
+        "DMxpMw8N_xL": "Two of the winemaking family walking through the green vineyard at the start of the 2025 harvest."
+      },
+      "photosText": "The winery posts its vineyards at harvest, with the family walking the rows, and its red served by the Christmas tree.",
       "faq": [
         {
           "q": "Do I need to book a tasting at Vasilikon?",
-          "a": "The winery's site gives daily tasting hours, 09:30 to 16:30, and does not ask for a booking. Groups should call 26 633999 first."
+          "a": "The winery's site gives daily tasting hours, 09:30 to 16:30, and does not ask for a booking. Its Instagram profile, however, gives Monday to Saturday, closed on Sundays (December 2026). Groups should call 26 633999 first."
         },
         {
           "q": "Can I eat at Vasilikon Winery?",
@@ -124,6 +156,573 @@
         {
           "q": "Is there anything to see besides the tasting?",
           "a": "There is a small wine museum on the history of winemaking, and the terrace looks over the Laona and Akamas hills."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Катикас, Лаона – Акамас, на высоте около 650 м",
+      "kicker": "Семейная винодельня в Катикасе с винным музеем и террасой над холмами Лаоны",
+      "seoTitle": "Vasilikon Winery, Катикас: дегустации, музей, обед",
+      "desc": "Vasilikon Winery в Катикасе, Пафос: семейная винодельня с 1993 года — ежедневные дегустации, небольшой винный музей и ресторан на маршруте Лаона – Акамас.",
+      "lead": "Одна из первых частных виноделен Кипра: её основали в 1993 году три брата в Катикасе, главной винной деревне маршрута Лаона – Акамас. Здесь дегустируют вино на террасе над виноградниками с сырной тарелкой, проходят по небольшому винному музею и могут остаться на обед в ресторане в деревенском стиле.",
+      "visits": "Дегустации с сыром, музей и ресторан с обедами; запись не нужна",
+      "hours": "Пн–сб 08:30–18:00, в воскресенье закрыто (профиль в Instagram, декабрь 2026); на сайте — дегустации ежедневно 09:30–16:30, ресторан 10:00–16:00, в воскресенье закрыт; звоните заранее",
+      "price": "",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Vasilikon основали в 1993 году братья Ираклис, Георгиос и Яннис Кириакидис, чья семья поколениями возделывала землю вокруг Катикаса. Их первыми винами были Xynisteri и красное под названием Agios Onoufrios. В 2010 году производство переехало в новую современную винодельню.",
+            "На странице с историей винодельни перечислены последующие этапы: 100% Cabernet Sauvignon под названием Methy в 1999 году, Aeon — 100% Maratheftiko — в 2014-м и вина из редких местных сортов Lefkada и Vasilissa в 2015 и 2016 годах. Винодельня находится примерно в 8 км от моря, и Кипрская компания агротуризма включает её в число фермерских и гастрономических остановок района Лаона – Акамас."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "Виноградники лежат на высоте около 650–700 м на известняковой почве, и некоторым лозам от 50 до 110 лет. По данным Кипрской компании агротуризма, их не поливают и обрабатывают без гербицидов. Xynisteri — главное белое хозяйства: с 2016 года винодельня выпускает его под PDO Laona Akamas, а с 2018 года есть и Xynisteri с отдельного виноградника Василика, посаженного в 1964 году.",
+            "Из местных сортов в линейке также Maratheftiko, Giannoudi, Morokanella и Lefkada, из международных — Cabernet Sauvignon, Syrah и Sauvignon Blanc."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Дегустацию подают на террасе с местным сыром, с видом на холмы Акамаса и Лаоны, а ещё здесь есть небольшой музей истории виноделия. Ресторан готовит блюда дня на обед; меню есть на сайте винодельни.",
+            "На сайте указаны часы дегустаций с 09:30 до 16:30 ежедневно (сама винодельня открыта с 08:30 до 17:30) и часы ресторана с 10:00 до 16:00, в воскресенье и государственные праздники закрыто (декабрь 2026). Однако в профиле винодельни в Instagram указано: с понедельника по субботу с 08:30 до 18:00, в воскресенье закрыто (декабрь 2026), так что перед поездкой в воскресенье лучше позвонить. О записи и ценах на дегустации там ничего не сказано, так что, если едете группой, позвоните по номеру 26 633999."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Vasilikon находится по адресу Vasilika 6 в Катикасе — остановке на официальном винном маршруте Лаона – Акамас, который идёт из Пафоса через Месоги, Цаду и Струмби в Катикас и дальше на Ародес, Инию, Друсию и Полис. Sterna Winery — в той же деревне, так что две винодельни легко совместить. Если дегустируете в обеих, позаботьтесь о водителе, который не будет пить, или о такси."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "Бутылка красного вина этой винодельни и два наполненных бокала на столе перед рождественской ёлкой в огнях.",
+        "Detsi7wznYV": "Гроздь белого винограда подбрасывают над рядами лоз во время сбора урожая 2026 года.",
+        "DMxpMw8N_xL": "Двое из семьи виноделов идут по зелёному винограднику в начале сбора урожая 2025 года."
+      },
+      "photosText": "Винодельня выкладывает свои виноградники во время сбора урожая, где семья идёт вдоль рядов, и своё красное вино у рождественской ёлки.",
+      "faq": [
+        {
+          "q": "Нужно ли записываться на дегустацию в Vasilikon?",
+          "a": "На сайте винодельни указаны ежедневные часы дегустаций, с 09:30 до 16:30, и о записи ничего не сказано. Однако в профиле в Instagram указаны дни с понедельника по субботу, в воскресенье закрыто (декабрь 2026). Группам лучше сначала позвонить по номеру 26 633999."
+        },
+        {
+          "q": "Можно ли поесть в Vasilikon Winery?",
+          "a": "Да. К дегустации подают тарелку местных сыров, а ресторан кормит обедом с 10:00 до 16:00, кроме воскресений и государственных праздников."
+        },
+        {
+          "q": "Каким сортом известна Vasilikon?",
+          "a": "Xynisteri. Винодельня выпускает его под PDO Laona Akamas, а также разливает Xynisteri с отдельного виноградника, посаженного в 1964 году."
+        },
+        {
+          "q": "Есть ли что посмотреть кроме дегустации?",
+          "a": "Есть небольшой винный музей истории виноделия, а с террасы видны холмы Лаоны и Акамаса."
+        }
+      ]
+    },
+    "el": {
+      "place": "Κάθικας, Λαόνα – Ακάμα, σε υψόμετρο περίπου 650 μ.",
+      "kicker": "Οικογενειακό οινοποιείο στην Κάθικα με μουσείο κρασιού και βεράντα πάνω από τους λόφους της Λαόνας",
+      "seoTitle": "Vasilikon Winery, Κάθικας: γευσιγνωσίες, μουσείο, γεύμα",
+      "desc": "Vasilikon Winery στην Κάθικα: οικογενειακό οινοποιείο από το 1993 με καθημερινές γευσιγνωσίες, μουσείο κρασιού και μεσημεριανό, στον δρόμο Λαόνα – Ακάμα.",
+      "lead": "Ένα από τα πρώτα ιδιωτικά οινοποιεία της Κύπρου, που ίδρυσαν το 1993 τρία αδέλφια στην Κάθικα, το κύριο κρασοχώρι του δρόμου «Λαόνα – Ακάμα». Η γευσιγνωσία γίνεται σε μια βεράντα πάνω από τους αμπελώνες με πιατέλα τυριών, μπορείτε να δείτε ένα μικρό μουσείο κρασιού και να μείνετε για μεσημεριανό στο ρουστίκ εστιατόριο.",
+      "visits": "Γευσιγνωσίες με τυρί, μουσείο και εστιατόριο για μεσημεριανό· δεν χρειάζεται κράτηση",
+      "hours": "Δευτ.–Σάβ. 08:30–18:00, κλειστό Κυριακή (προφίλ στο Instagram, Δεκέμβριος 2026)· ο ιστότοπος δίνει γευσιγνωσίες καθημερινά 09:30–16:30 και εστιατόριο 10:00–16:00, κλειστό Κυριακή· τηλεφωνήστε από πριν",
+      "price": "",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Το Vasilikon ιδρύθηκε το 1993 από τους αδελφούς Ηρακλή, Γεώργιο και Γιάννη Κυριακίδη, η οικογένεια των οποίων καλλιεργεί τη γη γύρω από την Κάθικα εδώ και γενιές. Τα πρώτα τους κρασιά ήταν ένα Xynisteri και ένα ερυθρό με το όνομα Agios Onoufrios. Το 2010 μετέφεραν την παραγωγή σε ένα νέο, σύγχρονο οινοποιείο.",
+            "Η σελίδα του οινοποιείου με την ιστορία του καταγράφει τα βήματα από τότε: ένα 100% Cabernet Sauvignon με το όνομα Methy το 1999, το Aeon, 100% Maratheftiko, το 2014, και κρασιά από τις σπάνιες ντόπιες ποικιλίες Lefkada και Vasilissa το 2015 και το 2016. Το οινοποιείο απέχει περίπου 8 χλμ. από τη θάλασσα, και η Κυπριακή Εταιρεία Αγροτουρισμού το περιλαμβάνει στις στάσεις αγροτικών προϊόντων και φαγητού της περιοχής Λαόνας–Ακάμα."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Οι αμπελώνες βρίσκονται σε υψόμετρο περίπου 650–700 μ. σε ασβεστολιθικό έδαφος, και μερικά κλήματα είναι 50 έως 110 ετών. Η Κυπριακή Εταιρεία Αγροτουρισμού αναφέρει ότι δεν ποτίζονται και καλλιεργούνται χωρίς ζιζανιοκτόνα. Το Xynisteri είναι το λευκό του σπιτιού: από το 2016 το οινοποιείο το κυκλοφορεί ως ΠΟΠ Λαόνα Ακάμα, και από το 2018 υπάρχει επίσης ένα Xynisteri μονού αμπελώνα από το αγροτεμάχιο Vasilika, που φυτεύτηκε το 1964.",
+            "Άλλες ποικιλίες της γκάμας είναι τα Maratheftiko, Giannoudi, Morokanella και Lefkada από τις ντόπιες και τα Cabernet Sauvignon, Syrah και Sauvignon Blanc από τις διεθνείς."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Η γευσιγνωσία σερβίρεται στη βεράντα με ντόπιο τυρί, με θέα στους λόφους Ακάμα–Λαόνας, και υπάρχει ένα μικρό μουσείο για την ιστορία της οινοποίησης. Το εστιατόριο μαγειρεύει φαγητά ημέρας για μεσημεριανό· το μενού του είναι στον ιστότοπο του οινοποιείου.",
+            "Ο ιστότοπος δίνει ωράριο γευσιγνωσίας 09:30 έως 16:30 κάθε μέρα, με το ίδιο το οινοποιείο ανοιχτό 08:30 έως 17:30, και ωράριο εστιατορίου 10:00 έως 16:00, κλειστό τις Κυριακές και τις επίσημες αργίες (Δεκέμβριος 2026). Το προφίλ του οινοποιείου στο Instagram, πάντως, δίνει Δευτέρα έως Σάββατο, 08:30 έως 18:00, με την Κυριακή κλειστή (Δεκέμβριος 2026), οπότε τηλεφωνήστε πριν από επίσκεψη την Κυριακή. Δεν αναφέρει κράτηση ούτε τιμές γευσιγνωσίας, οπότε αν έρθετε ως ομάδα τηλεφωνήστε στο 26 633999."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το Vasilikon βρίσκεται στην οδό Vasilika 6 στην Κάθικα, στάση του επίσημου οινικού δρόμου «Λαόνα – Ακάμα», που ξεκινά από την Πάφο, περνά από τη Μεσόγη, την Τσάδα και το Στρουμπί ως την Κάθικα και συνεχίζει προς τις Αρόδες, την Ίνεια, τη Δρούσεια και την Πόλη. Το Sterna Winery είναι στο ίδιο χωριό, οπότε τα δύο συνδυάζονται εύκολα. Αν κάνετε γευσιγνωσία και στα δύο, ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει ή κλείστε ταξί."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "Μια φιάλη από το ερυθρό του οινοποιείου και δύο γεμάτα ποτήρια σε ένα τραπέζι μπροστά σε φωτισμένο χριστουγεννιάτικο δέντρο.",
+        "Detsi7wznYV": "Ένα τσαμπί λευκά σταφύλια πετιέται ψηλά πάνω από τις σειρές των κλημάτων, στον τρύγο του 2026.",
+        "DMxpMw8N_xL": "Δύο μέλη της οικογένειας των οινοποιών περπατούν στον πράσινο αμπελώνα στην αρχή του τρύγου του 2025."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει τους αμπελώνες του στον τρύγο, με την οικογένεια να περπατά ανάμεσα στις σειρές, και το ερυθρό του σερβιρισμένο δίπλα στο χριστουγεννιάτικο δέντρο.",
+      "faq": [
+        {
+          "q": "Χρειάζεται κράτηση για γευσιγνωσία στο Vasilikon;",
+          "a": "Ο ιστότοπος του οινοποιείου δίνει καθημερινό ωράριο γευσιγνωσίας, 09:30 έως 16:30, και δεν ζητά κράτηση. Το προφίλ στο Instagram, πάντως, δίνει Δευτέρα έως Σάββατο, με την Κυριακή κλειστή (Δεκέμβριος 2026). Οι ομάδες καλό είναι να τηλεφωνήσουν πρώτα στο 26 633999."
+        },
+        {
+          "q": "Μπορώ να φάω στο Vasilikon Winery;",
+          "a": "Ναι. Οι γευσιγνωσίες συνοδεύονται από πιατέλα με ντόπιο τυρί, και το εστιατόριο σερβίρει μεσημεριανό από 10:00 έως 16:00, εκτός από Κυριακές και επίσημες αργίες."
+        },
+        {
+          "q": "Για ποια ποικιλία είναι γνωστό το Vasilikon;",
+          "a": "Για το Xynisteri. Το οινοποιείο το φτιάχνει ως ΠΟΠ Λαόνα Ακάμα και εμφιαλώνει επίσης ένα Xynisteri μονού αμπελώνα από κλήματα που φυτεύτηκαν το 1964."
+        },
+        {
+          "q": "Υπάρχει κάτι να δω εκτός από τη γευσιγνωσία;",
+          "a": "Υπάρχει ένα μικρό μουσείο κρασιού για την ιστορία της οινοποίησης, και η βεράντα έχει θέα στους λόφους της Λαόνας και του Ακάμα."
+        }
+      ]
+    },
+    "he": {
+      "place": "קתיקאס, לאונה–אקמאס, בגובה של כ־650 מטר",
+      "kicker": "יקב משפחתי בקתיקאס עם מוזיאון יין ומרפסת מעל גבעות לאונה",
+      "seoTitle": "Vasilikon Winery, קתיקאס: טעימות, מוזיאון וצהריים",
+      "desc": "Vasilikon Winery בקתיקאס, פאפוס: יקב משפחתי מ־1993 עם טעימות כל יום, מוזיאון יין קטן ומסעדת צהריים על דרך היין לאונה–אקמאס.",
+      "lead": "אחד היקבים הפרטיים הראשונים בקפריסין, שהקימו ב־1993 שלושה אחים בקתיקאס, כפר היין המרכזי של דרך לאונה–אקמאס. טועמים במרפסת מעל הכרמים עם מגש גבינות, עוברים במוזיאון יין קטן, ואפשר להישאר לארוחת צהריים במסעדה הכפרית.",
+      "visits": "טעימות עם גבינות, מוזיאון ומסעדת צהריים; אין צורך להזמין מראש",
+      "hours": "שני–שבת 08:30–18:00, סגור בימי ראשון (פרופיל האינסטגרם, דצמבר 2026); באתר היקב: טעימות כל יום 09:30–16:30, המסעדה 10:00–16:00, סגורה בימי ראשון; כדאי להתקשר מראש",
+      "price": "",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "Vasilikon נוסד ב־1993 בידי האחים הרקלס, גאורגיוס ויאניס קיריאקידס, שמשפחתם מעבדת את האדמות סביב קתיקאס כבר דורות. היינות הראשונים שלהם היו Xynisteri ויין אדום בשם Agios Onoufrios. ב־2010 הם העבירו את הייצור ליקב חדש ומודרני.",
+            "בעמוד ההיסטוריה של היקב עצמו מפורטים הצעדים מאז: 100% Cabernet Sauvignon בשם Methy ב־1999, Aeon, 100% Maratheftiko, ב־2014, ויינות מהזנים המקומיים הנדירים Lefkada ו־Vasilissa ב־2015 וב־2016. היקב נמצא כ־8 ק״מ מהים, ו־Cyprus Agrotourism מונה אותו בין תחנות החקלאות והאוכל של אזור לאונה–אקמאס."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "הכרמים נמצאים בגובה של כ־650–700 מטר על קרקע גירית, וחלק מהגפנים בנות 50 עד 110 שנה. לפי Cyprus Agrotourism, הם לא מושקים ומעובדים בלי קוטלי עשבים. Xynisteri הוא הלבן של הבית: מ־2016 היקב מוציא אותו תחת כינוי המקור המוגן לאונה אקמאס (PDO), ומ־2018 יש גם Xynisteri מכרם יחיד מהחלקה Vasilika, שניטעה ב־1964.",
+            "זנים נוספים בסדרה הם Maratheftiko, Giannoudi, Morokanella ו־Lefkada בין המקומיים, ו־Cabernet Sauvignon, Syrah ו־Sauvignon Blanc בין הבינלאומיים."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "הטעימה מוגשת במרפסת עם גבינה מקומית, מול גבעות אקמאס–לאונה, ויש מוזיאון קטן על ההיסטוריה של ייצור היין. המסעדה מבשלת מנות יומיות לארוחת צהריים; התפריט שלה מופיע באתר היקב.",
+            "באתר מופיעות שעות טעימה מ־09:30 עד 16:30 כל יום, כשהיקב עצמו פתוח מ־08:30 עד 17:30, ושעות המסעדה מ־10:00 עד 16:00, סגורה בימי ראשון ובחגים (דצמבר 2026). עם זאת, בפרופיל האינסטגרם של היקב מופיעים הימים שני עד שבת, 08:30 עד 18:00, וסגור בימי ראשון (דצמבר 2026), אז לפני ביקור ביום ראשון כדאי להתקשר. לא מוזכרים הזמנה מראש או מחירי טעימות, אז מי שמגיע בקבוצה כדאי שיתקשר למספר ⁦26 633999⁩."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "Vasilikon נמצא ב־Vasilika 6 בקתיקאס, תחנה על דרך היין הרשמית לאונה–אקמאס, שעוברת מפאפוס דרך מסוגי, צאדה וסטרומבי לקתיקאס, וממשיכה לארודס, איניה, דרוסיה ופוליס. Sterna Winery נמצא באותו כפר, כך שקל לשלב את שניהם. אם טועמים בשניהם, כדאי לתכנן נהג תורן או מונית."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "בקבוק של היין האדום של היקב ושתי כוסות מלאות על שולחן מול עץ חג מולד מואר.",
+        "Detsi7wznYV": "אשכול ענבים לבנים מושלך באוויר מעל שורות הגפנים בבציר 2026.",
+        "DMxpMw8N_xL": "שניים מבני משפחת הייננים הולכים בכרם הירוק בתחילת בציר 2025."
+      },
+      "photosText": "היקב מעלה את הכרמים שלו בבציר, עם המשפחה שהולכת בין השורות, ואת היין האדום שלו, שמוגש ליד עץ חג המולד.",
+      "faq": [
+        {
+          "q": "צריך להזמין מראש טעימה ב־Vasilikon?",
+          "a": "באתר היקב מופיעות שעות טעימה יומיות, 09:30 עד 16:30, ולא מתבקשת הזמנה מראש. עם זאת, בפרופיל האינסטגרם מופיעים הימים שני עד שבת, וסגור בימי ראשון (דצמבר 2026). קבוצות כדאי שיתקשרו קודם למספר ⁦26 633999⁩."
+        },
+        {
+          "q": "אפשר לאכול ב־Vasilikon Winery?",
+          "a": "כן. הטעימות מגיעות עם מגש גבינות מקומיות, והמסעדה מגישה ארוחת צהריים מ־10:00 עד 16:00, חוץ מימי ראשון וחגים."
+        },
+        {
+          "q": "באיזה זן Vasilikon מתמחה?",
+          "a": "Xynisteri. היקב מייצר אותו תחת כינוי המקור המוגן לאונה אקמאס (PDO), ומבקבק גם Xynisteri מכרם יחיד מגפנים שניטעו ב־1964."
+        },
+        {
+          "q": "יש מה לראות מלבד הטעימה?",
+          "a": "יש מוזיאון יין קטן על ההיסטוריה של ייצור היין, והמרפסת משקיפה על גבעות לאונה ואקמאס."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Kathikas, Laona–Akamas, na wysokości około 650 m",
+      "kicker": "Rodzinna winiarnia w Kathikas z muzeum wina i tarasem nad wzgórzami Laona",
+      "seoTitle": "Vasilikon Winery, Kathikas: degustacje, muzeum, lunch",
+      "desc": "Vasilikon Winery w Kathikas, Pafos: rodzinna winiarnia od 1993 roku z codziennymi degustacjami, małym muzeum wina i restauracją na szlaku Laona–Akamas.",
+      "lead": "Jedna z pierwszych prywatnych winiarni na Cyprze, założona w 1993 roku przez trzech braci w Kathikas, głównej wiosce winiarskiej szlaku Laona–Akamas. Degustuje się na tarasie nad winnicami z deską serów, można przejść przez małe muzeum wina i zostać na lunch w rustykalnej restauracji.",
+      "visits": "Degustacje z serami, muzeum i restauracja na lunch; bez rezerwacji",
+      "hours": "Pon.–sob. 08:30–18:00, w niedziele zamknięte (profil na Instagramie, grudzień 2026); strona podaje degustacje codziennie 09:30–16:30, restaurację 10:00–16:00, w niedziele zamkniętą; zadzwoń wcześniej",
+      "price": "",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Vasilikon założyli w 1993 roku bracia Heracles, Georgios i Giannis Kyriakides, których rodzina od pokoleń uprawia ziemię wokół Kathikas. Ich pierwszymi winami były Xynisteri i czerwone o nazwie Agios Onoufrios. W 2010 roku przenieśli produkcję do nowej, nowoczesnej winiarni.",
+            "Strona z historią winiarni wymienia kolejne etapy: w 1999 roku w 100% Cabernet Sauvignon o nazwie Methy, w 2014 roku Aeon, w 100% z Maratheftiko, a w latach 2015 i 2016 wina z rzadkich lokalnych szczepów Lefkada i Vasilissa. Winiarnia leży około 8 km od morza, a Cyprus Agrotourism wymienia ją wśród gospodarstw i miejsc z lokalnym jedzeniem w okolicy Laona–Akamas."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "Winnice leżą na wysokości około 650–700 m na glebie wapiennej, a część krzewów ma od 50 do 110 lat. Cyprus Agrotourism podaje, że nie są nawadniane i uprawia się je bez herbicydów. Xynisteri to białe wino domu: od 2016 roku winiarnia wypuszcza je z chronioną nazwą pochodzenia Laona Akamas, a od 2018 roku jest też Xynisteri z pojedynczej winnicy Vasilika, posadzonej w 1964 roku.",
+            "Inne szczepy w ofercie to Maratheftiko, Giannoudi, Morokanella i Lefkada wśród odmian lokalnych oraz Cabernet Sauvignon, Syrah i Sauvignon Blanc wśród międzynarodowych."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Degustację podaje się na tarasie z lokalnym serem, z widokiem na wzgórza Akamas–Laona, a w małym muzeum można poznać historię winiarstwa. Restauracja gotuje codzienne dania na lunch; jej menu jest na stronie winiarni.",
+            "Strona podaje godziny degustacji 09:30–16:30 codziennie, przy czym sama winiarnia jest otwarta 08:30–17:30, a restauracja 10:00–16:00, w niedziele i święta państwowe zamknięta (grudzień 2026). Profil winiarni na Instagramie podaje jednak od poniedziałku do soboty, 08:30–18:00, a w niedziele zamknięte (grudzień 2026), więc przed wizytą w niedzielę zadzwoń. Nie wspomina o rezerwacji ani cenach degustacji, więc jeśli przyjeżdżasz z grupą, zadzwoń pod numer 26 633999."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Vasilikon mieści się przy Vasilika 6 w Kathikas, przystanku na oficjalnym szlaku wina Laona–Akamas, który biegnie z Pafos przez Mesogi, Tsadę i Stroumbi do Kathikas, a dalej do Arodes, Ineii, Drouseii i Polis. W tej samej wiosce jest Sterna Winery, więc łatwo połączyć obie wizyty. Jeśli degustujesz w obu, zaplanuj kierowcę, który nie pije, albo taksówkę."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "Butelka czerwonego wina z winiarni i dwa napełnione kieliszki na stole przed rozświetloną choinką.",
+        "Detsi7wznYV": "Kiść białych winogron podrzucona nad rzędami winorośli podczas winobrania 2026.",
+        "DMxpMw8N_xL": "Dwie osoby z rodziny winiarzy idą przez zieloną winnicę na początku winobrania 2025."
+      },
+      "photosText": "Winiarnia publikuje swoje winnice w czasie winobrania, z rodziną przechadzającą się między rzędami, i swoje czerwone wino podane przy choince.",
+      "faq": [
+        {
+          "q": "Czy degustację w Vasilikon trzeba rezerwować?",
+          "a": "Strona winiarni podaje codzienne godziny degustacji, 09:30–16:30, i nie wymaga rezerwacji. Profil na Instagramie podaje jednak od poniedziałku do soboty, w niedziele zamknięte (grudzień 2026). Grupy powinny najpierw zadzwonić pod numer 26 633999."
+        },
+        {
+          "q": "Czy w Vasilikon Winery można zjeść?",
+          "a": "Tak. Do degustacji podaje się deskę lokalnych serów, a restauracja serwuje lunch w godzinach 10:00–16:00, z wyjątkiem niedziel i świąt państwowych."
+        },
+        {
+          "q": "Z jakiego szczepu słynie Vasilikon?",
+          "a": "Z Xynisteri. Winiarnia robi je z chronioną nazwą pochodzenia Laona Akamas, a butelkuje też Xynisteri z pojedynczej winnicy z krzewów posadzonych w 1964 roku."
+        },
+        {
+          "q": "Czy oprócz degustacji jest coś do zobaczenia?",
+          "a": "Jest małe muzeum wina poświęcone historii winiarstwa, a z tarasu widać wzgórza Laona i Akamas."
+        }
+      ]
+    },
+    "de": {
+      "place": "Kathikas, Laona–Akamas, auf etwa 650 m",
+      "kicker": "Ein Familienweingut in Kathikas mit Weinmuseum und einer Terrasse über den Hügeln von Laona",
+      "seoTitle": "Vasilikon Winery, Kathikas: Verkostung, Museum, Mittagessen",
+      "desc": "Vasilikon Winery in Kathikas bei Paphos: Familienweingut seit 1993, tägliche Verkostungen, kleines Weinmuseum und Mittagsrestaurant an der Route Laona–Akamas.",
+      "lead": "Eines der ersten privaten Weingüter Zyperns, 1993 von drei Brüdern in Kathikas gegründet, dem wichtigsten Weindorf an der Route Laona–Akamas. Verkostet wird auf einer Terrasse über den Weinbergen mit einer Käseplatte; dazu gibt es ein kleines Weinmuseum, und zum Mittagessen kann man im rustikalen Restaurant bleiben.",
+      "visits": "Verkostungen mit Käse, Museum und Mittagsrestaurant; keine Buchung nötig",
+      "hours": "Mo–Sa 08:30–18:00 Uhr, sonntags geschlossen (Instagram-Profil, Dez. 2026); die Website nennt Verkostungen täglich 09:30–16:30 Uhr, Restaurant 10:00–16:00 Uhr, sonntags geschlossen; vorher anrufen",
+      "price": "",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Vasilikon wurde 1993 von den Brüdern Heracles, Georgios und Giannis Kyriakides gegründet, deren Familie das Land um Kathikas seit Generationen bewirtschaftet. Ihre ersten Weine waren ein Xynisteri und ein Rotwein namens Agios Onoufrios. 2010 verlegten sie die Produktion in ein neues, modernes Weingut.",
+            "Die Seite des Weinguts zu seiner Geschichte nennt die Schritte seitdem: 1999 Methy, zu 100 % Cabernet Sauvignon, 2014 Aeon, zu 100 % Maratheftiko, und 2015 und 2016 Weine aus den seltenen heimischen Rebsorten Lefkada und Vasilissa. Das Weingut liegt etwa 8 km vom Meer entfernt, und Cyprus Agrotourism führt es unter den Stationen für Landwirtschaft und Essen in der Gegend Laona–Akamas."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Die Weinberge liegen auf etwa 650–700 m auf Kalkboden, und manche Reben sind 50 bis 110 Jahre alt. Laut Cyprus Agrotourism werden sie nicht bewässert und ohne Herbizide bewirtschaftet. Xynisteri ist der Hausweißwein: Seit 2016 bringt das Weingut ihn unter der g.U. Laona Akamas heraus, und seit 2018 gibt es auch einen Lagen-Xynisteri aus der 1964 bepflanzten Parzelle Vasilika.",
+            "Weitere Rebsorten im Sortiment sind Maratheftiko, Giannoudi, Morokanella und Lefkada unter den heimischen Sorten und Cabernet Sauvignon, Syrah und Sauvignon Blanc unter den internationalen."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Die Verkostung wird auf der Terrasse mit regionalem Käse serviert, mit Blick über die Hügel von Akamas und Laona, und es gibt ein kleines Museum zur Geschichte der Weinbereitung. Das Restaurant kocht täglich wechselnde Gerichte zum Mittagessen; die Karte steht auf der Website des Weinguts.",
+            "Die Website nennt Verkostungszeiten von 09:30 bis 16:30 Uhr an jedem Tag, wobei das Weingut selbst von 08:30 bis 17:30 Uhr geöffnet ist, und für das Restaurant 10:00 bis 16:00 Uhr, sonntags und an Feiertagen geschlossen (Dezember 2026). Das Instagram-Profil des Weinguts nennt allerdings Montag bis Samstag, 08:30 bis 18:00 Uhr, sonntags geschlossen (Dezember 2026), also vor einem Besuch am Sonntag anrufen. Buchung und Verkostungspreise erwähnt sie nicht, also als Gruppe vorher unter 26 633999 anrufen."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Vasilikon liegt in der Vasilika 6 in Kathikas, einer Station der offiziellen Weinstraße Laona–Akamas, die von Paphos über Mesogi, Tsada und Stroumbi nach Kathikas und weiter nach Arodes, Ineia, Drouseia und Polis führt. Sterna Winery liegt im selben Dorf, sodass sich beide leicht verbinden lassen. Wer bei beiden verkostet, sollte einen Fahrer, der nicht trinkt, oder ein Taxi einplanen."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "Eine Flasche Rotwein des Weinguts und zwei gefüllte Gläser auf einem Tisch vor einem beleuchteten Weihnachtsbaum.",
+        "Detsi7wznYV": "Eine weiße Traube, bei der Lese 2026 über die Rebzeilen hochgeworfen.",
+        "DMxpMw8N_xL": "Zwei Mitglieder der Winzerfamilie gehen zu Beginn der Lese 2025 durch den grünen Weinberg."
+      },
+      "photosText": "Das Weingut postet seine Weinberge zur Lese, mit der Familie zwischen den Zeilen, und seinen Rotwein am Weihnachtsbaum.",
+      "faq": [
+        {
+          "q": "Muss man eine Verkostung bei Vasilikon buchen?",
+          "a": "Die Website des Weinguts nennt tägliche Verkostungszeiten von 09:30 bis 16:30 Uhr und verlangt keine Buchung. Das Instagram-Profil nennt allerdings Montag bis Samstag, sonntags geschlossen (Dezember 2026). Gruppen sollten vorher unter 26 633999 anrufen."
+        },
+        {
+          "q": "Kann man bei Vasilikon Winery essen?",
+          "a": "Ja. Zu den Verkostungen gibt es eine Platte mit regionalem Käse, und das Restaurant serviert Mittagessen von 10:00 bis 16:00 Uhr, außer sonntags und an Feiertagen."
+        },
+        {
+          "q": "Für welche Rebsorte ist Vasilikon bekannt?",
+          "a": "Für Xynisteri. Das Weingut macht ihn unter der g.U. Laona Akamas und füllt außerdem einen Lagen-Xynisteri von 1964 gepflanzten Reben ab."
+        },
+        {
+          "q": "Gibt es neben der Verkostung etwas zu sehen?",
+          "a": "Es gibt ein kleines Weinmuseum zur Geschichte der Weinbereitung, und die Terrasse blickt über die Hügel von Laona und Akamas."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Kathikas, Laona–Akamas, på ungefär 650 m",
+      "kicker": "Ett familjevineri i Kathikas med vinmuseum och en terrass med utsikt över kullarna i Laona",
+      "seoTitle": "Vasilikon Winery, Kathikas: provningar, museum, lunch",
+      "desc": "Vasilikon Winery i Kathikas nära Pafos: familjevineri sedan 1993 med provningar alla dagar, ett litet vinmuseum och lunchrestaurang på rutten Laona–Akamas.",
+      "lead": "Ett av de första privata vinerierna på Cypern, grundat 1993 av tre bröder i Kathikas, den viktigaste vinbyn på rutten Laona–Akamas. Du provar på en terrass ovanför vinodlingarna med en ostbricka, går genom ett litet vinmuseum och kan stanna och äta lunch i den rustika restaurangen.",
+      "visits": "Provningar med ost, museum och lunchrestaurang; ingen bokning behövs",
+      "hours": "Mån–lör 08.30–18.00, stängt söndagar (Instagramprofilen, december 2026); webbplatsen anger provningar alla dagar 09.30–16.30 och restaurangen 10.00–16.00, stängt söndagar; ring i förväg",
+      "price": "",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Vasilikon grundades 1993 av bröderna Heracles, Georgios och Giannis Kyriakides, vars familj har brukat jorden kring Kathikas i generationer. De första vinerna var en Xynisteri och ett rött vin som hette Agios Onoufrios. År 2010 flyttade bröderna produktionen till ett nytt, modernt vineri.",
+            "Vineriets egen historiksida räknar upp stegen sedan dess: en Cabernet Sauvignon till 100 % som hette Methy 1999, Aeon, en Maratheftiko till 100 %, 2014, och viner av de sällsynta lokala druvorna Lefkada och Vasilissa 2015 och 2016. Vineriet ligger ungefär 8 km från havet, och Cyprus Agrotourism listar det bland gårdarna och matställena att stanna vid i området Laona–Akamas."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Vinodlingarna ligger på ungefär 650–700 m på kalkjord, och en del vinstockar är 50 till 110 år gamla. Enligt Cyprus Agrotourism bevattnas de inte och sköts utan ogräsmedel. Xynisteri är husets vita druva: sedan 2016 har vineriet släppt vinet under den skyddade ursprungsbeteckningen Laona Akamas, och sedan 2018 finns också en Xynisteri från en enda vinodling, Vasilika, planterad 1964.",
+            "Andra druvor i sortimentet är Maratheftiko, Giannoudi, Morokanella och Lefkada bland de lokala sorterna, och Cabernet Sauvignon, Syrah och Sauvignon Blanc bland de internationella."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Provningen serveras på terrassen med lokal ost och utsikt över kullarna i Akamas och Laona, och det finns ett litet museum om vinmakeriets historia. Restaurangen lagar dagens rätter till lunch; menyn finns på vineriets webbplats.",
+            "Webbplatsen anger provningstider 09.30–16.30 alla dagar, med själva vineriet öppet 08.30–17.30, och restaurangens öppettider 10.00–16.00, stängt söndagar och allmänna helgdagar (december 2026). Vineriets Instagramprofil anger däremot måndag till lördag, 08.30–18.00, stängt söndagar (december 2026), så ring innan du åker dit en söndag. Den nämner inte bokning eller provningspriser, så ring 26 633999 om ni kommer som grupp."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vasilikon ligger på Vasilika 6 i Kathikas, ett stopp på den officiella vinrutten Laona–Akamas, som går från Pafos genom Mesogi, Tsada och Stroumbi till Kathikas och vidare till Arodes, Ineia, Drouseia och Polis. Sterna Winery ligger i samma by, så de två är lätta att kombinera. Om du provar på båda, planera för en nykter chaufför eller en taxi."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "En flaska av vineriets röda vin och två fyllda glas på ett bord framför en upplyst julgran.",
+        "Detsi7wznYV": "En klase vita druvor kastas upp över raderna av vinstockar under skörden 2026.",
+        "DMxpMw8N_xL": "Två ur vinmakarfamiljen går genom den gröna vinodlingen i början av skörden 2025."
+      },
+      "photosText": "Vineriet lägger upp sina vinodlingar vid skörden, med familjen som går mellan raderna, och sitt röda vin serverat vid julgranen.",
+      "faq": [
+        {
+          "q": "Behöver jag boka en provning på Vasilikon?",
+          "a": "Vineriets webbplats anger provningstider alla dagar, 09.30–16.30, och ber inte om bokning. Instagramprofilen anger däremot måndag till lördag, stängt söndagar (december 2026). Grupper bör ringa 26 633999 först."
+        },
+        {
+          "q": "Kan jag äta på Vasilikon Winery?",
+          "a": "Ja. Till provningarna serveras en bricka med lokal ost, och restaurangen serverar lunch 10.00–16.00, utom på söndagar och allmänna helgdagar."
+        },
+        {
+          "q": "Vilken druva är Vasilikon känt för?",
+          "a": "Xynisteri. Vineriet gör vinet under den skyddade ursprungsbeteckningen Laona Akamas och buteljerar också en Xynisteri från en enda vinodling med vinstockar planterade 1964."
+        },
+        {
+          "q": "Finns det något att se förutom provningen?",
+          "a": "Det finns ett litet vinmuseum om vinmakeriets historia, och terrassen har utsikt över kullarna i Laona och Akamas."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Kathikas, Laona–Akamas, la circa 650 m",
+      "kicker": "O cramă de familie în Kathikas, cu un muzeu al vinului și o terasă deasupra dealurilor Laona",
+      "seoTitle": "Vasilikon Winery, Kathikas: degustări, muzeu, prânz",
+      "desc": "Vasilikon Winery în Kathikas, Paphos: cramă de familie din 1993, cu degustări zilnic, un mic muzeu al vinului și restaurant de prânz, pe ruta Laona–Akamas.",
+      "lead": "Una dintre primele crame private din Cipru, înființată în 1993 de trei frați în Kathikas, principalul sat viticol de pe ruta Laona–Akamas. Degusti pe o terasă deasupra viilor, cu un platou de brânzeturi, treci printr-un mic muzeu al vinului și poți rămâne la prânz în restaurantul rustic.",
+      "visits": "Degustări cu brânză, muzeu și restaurant de prânz; nu e nevoie de rezervare",
+      "hours": "Luni–sâmbătă 08:30–18:00, închis duminica (profilul de Instagram, decembrie 2026); site-ul cramei dă degustări zilnic 09:30–16:30 și restaurant 10:00–16:00, închis duminica; sună dinainte",
+      "price": "",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Vasilikon a fost fondată în 1993 de frații Heracles, Georgios și Giannis Kyriakides, a căror familie lucrează pământul din jurul satului Kathikas de generații. Primele lor vinuri au fost un Xynisteri și un roșu numit Agios Onoufrios. În 2010 și-au mutat producția într-o cramă nouă, modernă.",
+            "Pagina cu istoria cramei enumeră pașii de atunci încoace: un Cabernet Sauvignon 100% numit Methy, în 1999, Aeon, un Maratheftiko 100%, în 2014, și vinuri din rarele soiuri locale Lefkada și Vasilissa, în 2015 și 2016. Crama e la circa 8 km de mare, iar Cyprus Agrotourism o trece printre opririle de fermă și gastronomie din zona Laona–Akamas."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Viile se află la circa 650–700 m, pe sol calcaros, iar unele vițe au între 50 și 110 ani. Cyprus Agrotourism spune că nu sunt irigate și sunt lucrate fără erbicide. Xynisteri este vinul alb al casei: din 2016 crama îl lansează sub DOP Laona Akamas, iar din 2018 există și un Xynisteri dintr-o singură vie, din parcela Vasilika, plantată în 1964.",
+            "Printre celelalte soiuri din gamă sunt Maratheftiko, Giannoudi, Morokanella și Lefkada, dintre cele locale, și Cabernet Sauvignon, Syrah și Sauvignon Blanc, dintre cele internaționale."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Degustarea se servește pe terasă, cu brânză locală, cu vedere spre dealurile Akamas–Laona, și există un mic muzeu despre istoria vinificației. Restaurantul gătește la prânz preparate ale zilei; meniul e pe site-ul cramei.",
+            "Site-ul dă pentru degustări programul 09:30–16:30 în fiecare zi, crama fiind deschisă între 08:30 și 17:30, iar pentru restaurant 10:00–16:00, închis duminica și în zilele de sărbătoare legală (decembrie 2026). Profilul de Instagram al cramei dă însă de luni până sâmbătă, 08:30–18:00, cu duminica închis (decembrie 2026), așa că sună înainte de o vizită duminica. Nu pomenește rezervări sau prețuri pentru degustare, așa că sună la 26 633999 dacă veniți în grup."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Vasilikon e pe Vasilika 6, în Kathikas, o oprire pe ruta oficială a vinului Laona–Akamas, care merge de la Paphos prin Mesogi, Tsada și Stroumbi până la Kathikas și mai departe spre Arodes, Ineia, Drouseia și Polis. Sterna Winery e în același sat, așa că cele două se vizitează ușor împreună. Dacă degusti la amândouă, plănuiește un șofer desemnat sau un taxi."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "O sticlă din vinul roșu al cramei și două pahare pline pe o masă, în fața unui brad de Crăciun luminat.",
+        "Detsi7wznYV": "Un ciorchine de struguri albi aruncat în aer deasupra rândurilor de vie, la culesul din 2026.",
+        "DMxpMw8N_xL": "Doi membri ai familiei de vinificatori se plimbă prin via verde la începutul culesului din 2025."
+      },
+      "photosText": "Crama postează viile la cules, cu familia plimbându-se printre rânduri, și vinul roșu servit lângă bradul de Crăciun.",
+      "faq": [
+        {
+          "q": "Trebuie să rezerv o degustare la Vasilikon?",
+          "a": "Site-ul cramei dă un program zilnic pentru degustări, 09:30–16:30, și nu cere rezervare. Profilul de Instagram dă însă luni–sâmbătă, cu duminica închis (decembrie 2026). Grupurile ar trebui să sune mai întâi la 26 633999."
+        },
+        {
+          "q": "Pot mânca la Vasilikon Winery?",
+          "a": "Da. Degustările vin cu un platou de brânzeturi locale, iar restaurantul servește prânzul între 10:00 și 16:00, cu excepția duminicilor și a sărbătorilor legale."
+        },
+        {
+          "q": "Pentru ce soi e cunoscută Vasilikon?",
+          "a": "Pentru Xynisteri. Crama îl face sub DOP Laona Akamas și îmbuteliază și un Xynisteri dintr-o singură vie, din vițe plantate în 1964."
+        },
+        {
+          "q": "Mai e ceva de văzut în afară de degustare?",
+          "a": "Există un mic muzeu al vinului despre istoria vinificației, iar terasa are vedere spre dealurile Laona și Akamas."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Kathikas, Laona–Akamas, à environ 650 m",
+      "kicker": "Un domaine familial à Kathikas avec un musée du vin et une terrasse face aux collines de Laona",
+      "seoTitle": "Vasilikon Winery, Kathikas : dégustations, musée, déjeuner",
+      "desc": "Vasilikon Winery à Kathikas, Paphos : domaine familial depuis 1993, dégustations tous les jours, petit musée du vin et déjeuner, sur la route Laona–Akamas.",
+      "lead": "L'un des premiers domaines privés de Chypre, fondé en 1993 par trois frères à Kathikas, le principal village viticole de la route Laona–Akamas. On déguste sur une terrasse au-dessus des vignes avec une planche de fromages, on parcourt un petit musée du vin et l'on peut rester déjeuner au restaurant rustique.",
+      "visits": "Dégustations avec fromage, musée et restaurant le midi ; sans réservation",
+      "hours": "Du lundi au samedi, 8 h 30–18 h, fermé le dimanche (profil Instagram, décembre 2026) ; le site indique des dégustations tous les jours 9 h 30–16 h 30 et le restaurant 10 h–16 h, fermé le dimanche ; appelez avant",
+      "price": "",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "Vasilikon a été fondé en 1993 par les frères Heracles, Georgios et Giannis Kyriakides, dont la famille cultive les terres autour de Kathikas depuis des générations. Leurs premiers vins étaient un Xynisteri et un rouge baptisé Agios Onoufrios. En 2010, ils ont transféré la production dans une nouvelle cave moderne.",
+            "La page consacrée à l'histoire du domaine retrace les étapes suivantes : un 100 % Cabernet Sauvignon baptisé Methy en 1999, Aeon, un 100 % Maratheftiko, en 2014, et des vins des rares cépages locaux Lefkada et Vasilissa en 2015 et 2016. Le domaine est à environ 8 km de la mer, et Cyprus Agrotourism le cite parmi les étapes agricoles et gourmandes de la région de Laona–Akamas."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "Les vignes s'étendent entre 650 et 700 m environ sur sol calcaire, et certains pieds ont de 50 à 110 ans. Selon Cyprus Agrotourism, elles ne sont pas irriguées et sont cultivées sans herbicides. Le Xynisteri est le blanc de la maison : depuis 2016, le domaine le commercialise sous l'AOP Laona Akamas, et depuis 2018 il existe aussi un Xynisteri parcellaire de la parcelle Vasilika, plantée en 1964.",
+            "Les autres cépages de la gamme sont le Maratheftiko, le Giannoudi, le Morokanella et le Lefkada parmi les variétés locales, et le Cabernet Sauvignon, la Syrah et le Sauvignon Blanc parmi les internationales."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "La dégustation est servie sur la terrasse avec du fromage local, face aux collines d'Akamas et de Laona, et un petit musée retrace l'histoire de la vinification. Le restaurant prépare chaque jour des plats pour le déjeuner ; sa carte est sur le site du domaine.",
+            "Le site indique des horaires de dégustation de 9 h 30 à 16 h 30 tous les jours, le domaine lui-même étant ouvert de 8 h 30 à 17 h 30, et des horaires de restaurant de 10 h à 16 h, fermé le dimanche et les jours fériés (décembre 2026). Le profil Instagram du domaine indique toutefois du lundi au samedi, de 8 h 30 à 18 h, fermé le dimanche (décembre 2026) : appelez avant de venir un dimanche. Il ne parle ni de réservation ni de prix de dégustation : appelez le 26 633999 si vous venez en groupe."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Vasilikon est à l'adresse Vasilika 6, à Kathikas, une étape de la route des vins officielle Laona–Akamas, qui va de Paphos à Kathikas par Mesogi, Tsada et Stroumbi, puis continue vers Arodes, Ineia, Drouseia et Polis. Sterna Winery est dans le même village : les deux se combinent facilement. Si vous dégustez dans les deux, prévoyez un conducteur qui ne boit pas ou un taxi."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "Une bouteille du rouge du domaine et deux verres remplis sur une table, devant un sapin de Noël illuminé.",
+        "Detsi7wznYV": "Une grappe de raisin blanc lancée en l'air au-dessus des rangs de vigne, pendant les vendanges 2026.",
+        "DMxpMw8N_xL": "Deux membres de la famille de vignerons marchent dans le vignoble verdoyant au début des vendanges 2025."
+      },
+      "photosText": "Le domaine publie ses vignes au moment des vendanges, avec la famille entre les rangs, et son rouge servi près du sapin de Noël.",
+      "faq": [
+        {
+          "q": "Faut-il réserver une dégustation chez Vasilikon ?",
+          "a": "Le site du domaine indique des horaires de dégustation quotidiens, de 9 h 30 à 16 h 30, et ne demande pas de réservation. Le profil Instagram indique toutefois du lundi au samedi, fermé le dimanche (décembre 2026). Les groupes doivent d'abord appeler le 26 633999."
+        },
+        {
+          "q": "Peut-on manger chez Vasilikon Winery ?",
+          "a": "Oui. Les dégustations sont servies avec une planche de fromages locaux, et le restaurant sert le déjeuner de 10 h à 16 h, sauf le dimanche et les jours fériés."
+        },
+        {
+          "q": "Quel cépage fait la réputation de Vasilikon ?",
+          "a": "Le Xynisteri. Le domaine le produit sous l'AOP Laona Akamas et met aussi en bouteille un Xynisteri parcellaire issu de vignes plantées en 1964."
+        },
+        {
+          "q": "Y a-t-il autre chose à voir que la dégustation ?",
+          "a": "Il y a un petit musée sur l'histoire de la vinification, et la terrasse donne sur les collines de Laona et d'Akamas."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Kathikas, Laona–Akamas, körülbelül 650 m magasan",
+      "kicker": "Családi pincészet Kathikas faluban bormúzeummal és a Laona-dombokra néző terasszal",
+      "seoTitle": "Vasilikon Winery, Kathikas: kóstolók, múzeum, ebéd",
+      "desc": "A Vasilikon Winery Kathikas faluban, Páfosz mellett: családi pincészet 1993 óta, napi kóstolókkal, kis bormúzeummal és étteremmel a Laona–Akamas borúton.",
+      "lead": "Ciprus egyik első magánpincészete, amelyet 1993-ban három fivér alapított Kathikas faluban, a Laona–Akamas borút legfontosabb borfalujában. A kóstoló a szőlők fölötti teraszon zajlik, sajttállal, utána végig lehet sétálni egy kis bormúzeumon, és ebédre is maradhat a rusztikus étteremben.",
+      "visits": "Kóstolók sajttal, múzeum és ebédet kínáló étterem; foglalás nem szükséges",
+      "hours": "Hétfőtől szombatig 08:30–18:00, vasárnap zárva (Instagram-profil, 2026. december); a honlap szerint kóstolók minden nap 09:30–16:30, étterem 10:00–16:00, vasárnap zárva; előtte érdemes telefonálni",
+      "price": "",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "A Vasilikont 1993-ban alapította Heracles, Georgios és Giannis Kyriakides, akiknek családja nemzedékek óta műveli a Kathikas körüli földeket. Első boraik egy Xynisteri és egy Agios Onoufrios nevű vörösbor voltak. 2010-ben új, modern pincészetbe költöztették a termelést.",
+            "A pincészet saját történeti oldala sorolja fel az azóta megtett lépéseket: 1999-ben a 100% Cabernet Sauvignon Methy, 2014-ben a 100% Maratheftiko Aeon, 2015-ben és 2016-ban pedig a ritka helyi Lefkada és Vasilissa szőlőből készült borok következtek. A pincészet körülbelül 8 km-re van a tengertől, és a Cyprus Agrotourism a Laona–Akamas vidék mezőgazdasági és gasztronómiai megállói között tartja számon."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A szőlők körülbelül 650–700 m magasan, mészkőtalajon fekszenek, egyes tőkék 50–110 évesek. A Cyprus Agrotourism szerint nem öntözik őket, és gyomirtó nélkül művelik. A ház fehérbora a Xynisteri: 2016 óta a pincészet Laona Akamas PDO eredetmegjelöléssel hozza forgalomba, 2018 óta pedig a Vasilika parcella 1964-ben telepített tőkéiről egydűlős Xynisteri is készül.",
+            "A kínálat további szőlőfajtái a helyiek közül a Maratheftiko, a Giannoudi, a Morokanella és a Lefkada, a nemzetköziek közül a Cabernet Sauvignon, a Syrah és a Sauvignon Blanc."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A kóstolót a teraszon szolgálják fel helyi sajttal, kilátással az Akamas–Laona-dombokra, és van egy kis múzeum is a borkészítés történetéről. Az étterem ebédre napi ételeket főz; étlapja a pincészet honlapján olvasható.",
+            "A honlap szerint a kóstolók minden nap 09:30 és 16:30 között vannak, maga a pincészet 08:30 és 17:30 között van nyitva, az étterem pedig 10:00 és 16:00 között, vasárnap és ünnepnapokon zárva (2026. december). A pincészet Instagram-profilja viszont hétfőtől szombatig 08:30 és 18:00 közötti nyitvatartást ad meg, vasárnap zárva (2026. december), ezért vasárnapi látogatás előtt telefonáljon. Foglalásról és kóstolóárakról nem ír, ezért ha csoporttal érkezik, telefonáljon: 26 633999."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A Vasilikon Kathikas faluban, a Vasilika 6. szám alatt található, a hivatalos Laona–Akamas borút egyik állomásán; a borút Páfoszból Mesogi, Tsada és Stroumbi falvakon át vezet Kathikasig, majd tovább Arodes, Ineia, Drouseia és Polis felé. A Sterna Winery ugyanebben a faluban van, így a kettő könnyen összekapcsolható. Ha mindkettőben kóstol, legyen kijelölt sofőr, aki nem iszik, vagy menjen taxival."
+          ]
+        }
+      ],
+      "posts": {
+        "Dg5QNroTkpo": "Egy palack a pincészet vörösborából és két teli pohár egy asztalon, kivilágított karácsonyfa előtt.",
+        "Detsi7wznYV": "Egy fehér szőlőfürt a levegőbe dobva a szőlősorok fölött, a 2026-os szüret idején.",
+        "DMxpMw8N_xL": "A borászcsalád két tagja sétál a zöldellő szőlőben a 2025-ös szüret kezdetén."
+      },
+      "photosText": "A pincészet a szüreti szőlőit posztolja a sorok között sétáló családdal, valamint a karácsonyfa mellett felszolgált vörösborát.",
+      "faq": [
+        {
+          "q": "Kell foglalni kóstolót a Vasilikon pincészetbe?",
+          "a": "A pincészet honlapja minden napra megadja a kóstolási időt (09:30–16:30), és nem kér foglalást. Az Instagram-profil szerint viszont hétfőtől szombatig van nyitva, vasárnap zárva (2026. december). Csoportok előbb telefonáljanak: 26 633999."
+        },
+        {
+          "q": "Lehet enni a Vasilikon pincészetben?",
+          "a": "Igen. A kóstolóhoz helyi sajttál jár, az étterem pedig 10:00 és 16:00 között szolgál fel ebédet, vasárnap és ünnepnapokon kivételével."
+        },
+        {
+          "q": "Melyik szőlőfajtáról ismert a Vasilikon?",
+          "a": "A Xynisteri fajtáról. A pincészet Laona Akamas PDO eredetmegjelöléssel készíti, és egy 1964-ben telepített tőkékről származó egydűlős Xynisteri bort is palackoz."
+        },
+        {
+          "q": "Van más látnivaló is a kóstolón kívül?",
+          "a": "Van egy kis bormúzeum a borkészítés történetéről, a teraszról pedig a Laona- és Akamas-dombokra látni."
         }
       ]
     }

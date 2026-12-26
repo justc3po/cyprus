@@ -2,7 +2,7 @@
   "slug": "tsiakkas-winery",
   "name": "Tsiakkas Winery",
   "area": "troodos",
-  "place": "Just outside Pelendri, Pitsilia, at about 1,000 m",
+  "place": "Pelendri, just outside the village, Pitsilia, at about 1,000 m",
   "since": 1988,
   "postcode": "4878",
   "lat": 34.8842148,
@@ -29,7 +29,29 @@
   "phone": "+357 96 844111",
   "price": "€€",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DfpWtdAgDV8",
+      "by": "tsiakkas.winery",
+      "date": "2026-11-12",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "DeTdtAWAJVK",
+      "by": "tsiakkas.winery",
+      "date": "2026-10-10",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DWHKJYqCOLH",
+      "by": "tsiakkas.winery",
+      "date": "2026-03-20",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -83,7 +105,7 @@
   "checked": "2026-12-26",
   "text": {
     "en": {
-      "place": "Just outside Pelendri, Pitsilia, at about 1,000 m",
+      "place": "Pelendri, just outside the village, Pitsilia, at about 1,000 m",
       "kicker": "A Pitsilia family winery with a stone tasting tower above the vines",
       "seoTitle": "Tsiakkas Winery, Pelendri: tours, tastings and views",
       "desc": "Tsiakkas Winery near Pelendri: a family winery since 1988 with vineyards up to 1,440 m, a stone tasting tower and guided tours from €15, Monday to Saturday.",
@@ -138,8 +160,579 @@
           "a": "Xynisteri, Promara, Yiannoudi and Vamvakada, along with international varieties."
         }
       ],
-      "posts": {},
-      "photosText": ""
+      "posts": {
+        "DfpWtdAgDV8": "Pickers in sun hats bent over the vines on a stony hillside during the 2026 harvest, shot on film.",
+        "DeTdtAWAJVK": "Crates of freshly picked white grapes stamped with the winery's name being unloaded at harvest.",
+        "DWHKJYqCOLH": "The founding couple talking in the tasting room in front of shelves of bottles and wooden wine cases."
+      },
+      "photosText": "The winery posts its 2026 harvest on the mountain slopes and at the winery, and the founding couple in the tasting room."
+    },
+    "ru": {
+      "place": "Пелендри, сразу за деревней, Пицилия, на высоте около 1000 м",
+      "kicker": "Семейная винодельня Пицилии с каменной дегустационной башней над виноградниками",
+      "seoTitle": "Tsiakkas Winery, Пелендри: экскурсии, дегустации, виды",
+      "desc": "Tsiakkas Winery у Пелендри: семейная винодельня с 1988 года, виноградники до 1440 м, каменная дегустационная башня и экскурсии с гидом от 15 €, пн–сб.",
+      "lead": "Костас и Марина Цьяккас основали эту винодельню у Пелендри в 1988 году, вернувшись к вину, которое его дед делал в глиняных кувшинах в семейном подвале. Теперь вино делают их сыновья; они же ухаживают за виноградниками, которые поднимаются до 1440 м, с кипрскими сортами вроде Yiannoudi, Promara и Vamvakada. Дегустационный зал и магазин принимают гостей без записи с понедельника по субботу, а экскурсии с гидом стоят от 15 €.",
+      "visits": "Экскурсии с гидом, дегустации, винный бар и магазин, лучше записаться",
+      "hours": "Пн–пт 10:00–16:00 (ноябрь–апрель) или 11:00–17:00 (май–октябрь); сб 11:00–17:00; в воскресенье закрыта (сайт винодельни, декабрь 2026)",
+      "price": "Экскурсия с гидом и дегустация от 15 € (сайт винодельни, декабрь 2026)",
+      "body": [
+        {
+          "h": "Семья",
+          "p": [
+            "Костас Цьяккас учился виноделию у деда — виноторговца, который делал вино в глиняных кувшинах в подвале своего дома. Спустя годы, уже с дипломом MBA и банковской карьерой за плечами, Костас и его жена Марина, руководившая семейными магазинами одежды, решили возродить тот погреб. Decanter датирует основание винодельни 1988 годом, а DOM LiVE пишет, что первым урожаем стали 500 бутылок красного под названием Tyros.",
+            "Сейчас делом занимается следующее поколение: Орестис Цьяккас — энолог, Экторас Цьяккас отвечает за виноградники, а Андреас Цьяккас — за приём гостей."
+          ]
+        },
+        {
+          "h": "Виноградники и вина",
+          "p": [
+            "Винодельня стоит на высоте около 1000 м, а виноградник Петралона поднимается до 1440 м; Decanter назвал эти лозы одними из самых высоких в Европе. По данным DOM LiVE, виноградники занимают больше 18 гектаров, а производство — около 200 000 бутылок в год под 18 этикетками.",
+            "В линейке кипрские сорта — Xynisteri, Promara, Yiannoudi и Vamvakada — соседствуют с Sauvignon Blanc, Cabernet Sauvignon и Merlot; есть также Commandaria и зивания. Decanter отмечал, что несколько вин возрождают забытые местные сорта, а в 2022 году упоминал оранжевое вино."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Часы работы: с ноября по апрель по будням с 10:00 до 16:00, с мая по октябрь по будням с 11:00 до 17:00, а по субботам круглый год с 11:00 до 17:00. В воскресенье, в государственные праздники и с 1 по 6 января винодельня закрыта. В дегустационный зал и магазин можно прийти без записи, но бронировать рекомендуется, особенно на субботу: звоните по номеру 96 844111 или запишитесь онлайн.",
+            "Двухчасовая экскурсия с гидом проходит по виноградникам и погребу и заканчивается сетом из трёх–пяти вин, от 15 € с человека за три. Она начинается с понедельника по пятницу в 12:00 и 14:00, а в субботу в 11:00, 13:00 и 15:00; нужно минимум четыре гостя, хотя отдельные брони можно объединить. Вино подают и бокалами или бутылками, с кипрскими и европейскими закусками. Частная программа High-Altitude Experience проходит в 12-метровой каменной башне со стеклянной стеной над виноградниками: семь вин с сыром и мясными деликатесами, от 250 € на компанию до трёх человек или 70 € с человека для групп побольше, бронь по почте."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Пелендри стоит на винном маршруте Пицилии, который ведёт из Лимасола через Тримиклини. В маршруте Decanter 2025 года Tsiakkas соседствует с Revecca Winery в Агиос Мамасе, примерно в 11 км к югу. До Kyperounda Winery — совсем недалеко выше в горы. Горные дороги медленные и извилистые, поэтому на день дегустаций договоритесь, кто будет за рулём и не будет пить, или закажите такси."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Нужно ли записываться в Tsiakkas Winery?",
+          "a": "В дегустационный зал и магазин — нет, туда принимают без записи. На экскурсии с гидом нужна запись и минимум четыре гостя, а на субботу бронировать рекомендуется."
+        },
+        {
+          "q": "Сколько стоит экскурсия?",
+          "a": "Двухчасовая экскурсия с гидом и дегустацией — от 15 € с человека за три вина (сайт винодельни, декабрь 2026)."
+        },
+        {
+          "q": "Открыта ли Tsiakkas в воскресенье?",
+          "a": "Нет. Она закрыта по воскресеньям, в государственные праздники и с 1 по 6 января."
+        },
+        {
+          "q": "Какие местные сорта выращивает Tsiakkas?",
+          "a": "Xynisteri, Promara, Yiannoudi и Vamvakada, а также международные сорта."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Сборщики в панамах склонились над лозами на каменистом склоне во время сбора урожая 2026 года; снято на плёнку.",
+        "DeTdtAWAJVK": "Во время сбора урожая разгружают ящики только что собранного белого винограда с названием винодельни.",
+        "DWHKJYqCOLH": "Пара основателей беседует в дегустационном зале на фоне полок с бутылками и деревянных винных ящиков."
+      },
+      "photosText": "Винодельня выкладывает сбор урожая 2026 года на горных склонах и в самой винодельне, а также пару основателей в дегустационном зале."
+    },
+    "el": {
+      "place": "Πελένδρι, λίγο έξω από το χωριό, Πιτσιλιά, σε υψόμετρο περίπου 1.000 μ.",
+      "kicker": "Οικογενειακό οινοποιείο της Πιτσιλιάς με πέτρινο πύργο γευσιγνωσίας πάνω από τα αμπέλια",
+      "seoTitle": "Tsiakkas Winery, Πελένδρι: ξεναγήσεις, γευσιγνωσίες, θέα",
+      "desc": "Tsiakkas Winery, Πελένδρι: οικογενειακό οινοποιείο από το 1988 με αμπέλια έως 1.440 μ., πέτρινο πύργο γευσιγνωσίας, ξεναγήσεις από 15 €, Δευτέρα–Σάββατο.",
+      "lead": "Ο Κώστας και η Μαρίνα Τσιάκκα ξεκίνησαν αυτό το οινοποιείο έξω από το Πελένδρι το 1988, επιστρέφοντας στο κρασί που έφτιαχνε ο παππούς του σε πιθάρια στο υπόγειο του οικογενειακού σπιτιού. Σήμερα οι γιοι τους φτιάχνουν το κρασί και φροντίζουν αμπελώνες που φτάνουν τα 1.440 μ., με κυπριακές ποικιλίες όπως Yiannoudi, Promara και Vamvakada. Η αίθουσα γευσιγνωσίας και το πωλητήριο δέχονται επισκέπτες χωρίς κράτηση Δευτέρα έως Σάββατο, και οι ξεναγήσεις ξεκινούν από 15 €.",
+      "visits": "Ξεναγήσεις, γευσιγνωσίες, wine bar και πωλητήριο, συνιστάται κράτηση",
+      "hours": "Δευτ.–Παρ. 10:00–16:00 (Νοέμ.–Απρ.) ή 11:00–17:00 (Μάιος–Οκτ.)· Σάβ. 11:00–17:00· κλειστό Κυριακή (ιστότοπος οινοποιείου, Δεκέμβριος 2026)",
+      "price": "Ξενάγηση και γευσιγνωσία από 15 € (ιστότοπος οινοποιείου, Δεκέμβριος 2026)",
+      "body": [
+        {
+          "h": "Η οικογένεια",
+          "p": [
+            "Ο Κώστας Τσιάκκας έμαθε την οινοποίηση από τον παππού του, έμπορο κρασιού που έφτιαχνε κρασί σε πιθάρια στο υπόγειο του σπιτιού του. Χρόνια αργότερα, με ένα MBA και μια καριέρα στις τράπεζες πίσω του, ο Κώστας και η σύζυγός του Μαρίνα, που διηύθυνε τα οικογενειακά καταστήματα ρούχων, αποφάσισαν να ξαναζωντανέψουν εκείνο το κελάρι. Το Decanter χρονολογεί το οινοποιείο στο 1988, και το DOM LiVE αναφέρει ότι η πρώτη σοδειά ήταν 500 φιάλες ενός ερυθρού με το όνομα Tyros.",
+            "Τη δουλειά έχει πλέον αναλάβει η επόμενη γενιά: ο Ορέστης Τσιάκκας είναι ο οινολόγος, ο Έκτορας Τσιάκκας φροντίζει τους αμπελώνες και ο Ανδρέας Τσιάκκας έχει την ευθύνη της φιλοξενίας."
+          ]
+        },
+        {
+          "h": "Αμπελώνες και κρασιά",
+          "p": [
+            "Το οινοποιείο βρίσκεται σε υψόμετρο περίπου 1.000 μ., και ο αμπελώνας Petralona φτάνει τα 1.440 μ.· το Decanter χαρακτήρισε αυτά τα κλήματα από τα ψηλότερα της Ευρώπης. Το DOM LiVE δίνει πάνω από 18 εκτάρια αμπελώνων και παραγωγή περίπου 200.000 φιαλών τον χρόνο, σε 18 ετικέτες.",
+            "Η γκάμα συνδυάζει κυπριακές ποικιλίες, Xynisteri, Promara, Yiannoudi και Vamvakada, με Sauvignon Blanc, Cabernet Sauvignon και Merlot, και περιλαμβάνει επίσης μια Κουμανδαρία και μια ζιβανία. Το Decanter σημείωσε ότι αρκετά από τα κρασιά αναβιώνουν παραμελημένες ντόπιες ποικιλίες, και το 2022 ανέφερε ένα πορτοκαλί κρασί."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Το ωράριο είναι 10:00 έως 16:00 τις καθημερινές από Νοέμβριο έως Απρίλιο, 11:00 έως 17:00 τις καθημερινές από Μάιο έως Οκτώβριο και 11:00 έως 17:00 τα Σάββατα όλο τον χρόνο. Το οινοποιείο είναι κλειστό τις Κυριακές, τις επίσημες αργίες και από 1 έως 6 Ιανουαρίου. Στην αίθουσα γευσιγνωσίας και στο πωλητήριο μπορείτε να περάσετε και χωρίς κράτηση, αλλά συνιστάται κράτηση, ιδίως τα Σάββατα· τηλεφωνήστε στο 96 844111 ή κλείστε ηλεκτρονικά.",
+            "Η δίωρη ξενάγηση περνά από τα αμπέλια και την κάβα και κλείνει με μια σειρά τριών έως πέντε κρασιών, από 15 € το άτομο για τρία· ξεκινά Δευτέρα έως Παρασκευή στις 12:00 και στις 14:00 και το Σάββατο στις 11:00, 13:00 και 15:00, και χρειάζεται τουλάχιστον τέσσερα άτομα, αν και χωριστές κρατήσεις μπορούν να ενωθούν. Τα κρασιά σερβίρονται επίσης σε ποτήρι ή φιάλη με κυπριακούς και ευρωπαϊκούς μεζέδες. Το ιδιωτικό High-Altitude Experience γίνεται σε έναν πέτρινο πύργο 12 μέτρων με γυάλινο τοίχο πάνω από τους αμπελώνες: επτά κρασιά με τυριά και αλλαντικά, από 250 € για έως τρία άτομα ή 70 € το άτομο για μεγαλύτερες ομάδες, με κράτηση μέσω email."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το Πελένδρι βρίσκεται στον οινικό δρόμο «Πιτσιλιά», που ξεκινά από τη Λεμεσό και περνά από την Τριμίκλινη. Η διαδρομή του Decanter του 2025 συνδυάζει το Tsiakkas με το Revecca Winery στον Άγιο Μάμα, περίπου 11 χλμ. νοτιότερα. Το Kyperounda Winery είναι λίγο πιο ψηλά, σε μικρή απόσταση με το αυτοκίνητο. Οι ορεινοί δρόμοι είναι αργοί και με πολλές στροφές, γι' αυτό για μια μέρα γευσιγνωσιών ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει ή κλείστε ταξί."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Χρειάζεται κράτηση στο Tsiakkas Winery;",
+          "a": "Όχι για την αίθουσα γευσιγνωσίας και το πωλητήριο, που δέχονται επισκέπτες χωρίς κράτηση. Οι ξεναγήσεις θέλουν κράτηση και τουλάχιστον τέσσερα άτομα, και τα Σάββατα συνιστάται κράτηση."
+        },
+        {
+          "q": "Πόσο κοστίζει μια ξενάγηση;",
+          "a": "Η δίωρη ξενάγηση με γευσιγνωσία ξεκινά από 15 € το άτομο για τρία κρασιά (ιστότοπος οινοποιείου, Δεκέμβριος 2026)."
+        },
+        {
+          "q": "Είναι το Tsiakkas ανοιχτό την Κυριακή;",
+          "a": "Όχι. Είναι κλειστό τις Κυριακές, τις επίσημες αργίες και από 1 έως 6 Ιανουαρίου."
+        },
+        {
+          "q": "Ποιες ντόπιες ποικιλίες καλλιεργεί το Tsiakkas;",
+          "a": "Xynisteri, Promara, Yiannoudi και Vamvakada, μαζί με διεθνείς ποικιλίες."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Τρυγητές με καπέλα ηλίου σκυμμένοι πάνω από τα κλήματα σε μια πετρώδη πλαγιά, στον τρύγο του 2026, σε λήψη με φιλμ.",
+        "DeTdtAWAJVK": "Ξεφόρτωμα στον τρύγο: τελάρα με φρεσκοκομμένα λευκά σταφύλια, με τυπωμένο πάνω τους το όνομα του οινοποιείου.",
+        "DWHKJYqCOLH": "Το ζευγάρι των ιδρυτών συζητά στην αίθουσα γευσιγνωσίας μπροστά σε ράφια με φιάλες και ξύλινα κιβώτια κρασιού."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει τον τρύγο του 2026 στις ορεινές πλαγιές και στο οινοποιείο, και το ζευγάρι των ιδρυτών στην αίθουσα γευσιγνωσίας."
+    },
+    "he": {
+      "place": "פלנדרי, ממש מחוץ לכפר, פיציליה, בגובה של כ־1,000 מטר",
+      "kicker": "יקב משפחתי בפיציליה עם מגדל טעימות מאבן מעל הגפנים",
+      "seoTitle": "Tsiakkas Winery, פלנדרי: סיורים, טעימות ונוף",
+      "desc": "Tsiakkas Winery ליד פלנדרי: יקב משפחתי מ־1988 עם כרמים עד 1,440 מטר, מגדל טעימות מאבן וסיורים מודרכים מ־€15, בימים שני עד שבת.",
+      "lead": "קוסטאס ומרינה ציאקאס הקימו את היקב הזה מחוץ לפלנדרי ב־1988, בהמשך ליין שסבו של קוסטאס ייצר בכדי חרס במרתף של בית המשפחה. היום הבנים שלהם מייצרים את היין ומטפחים כרמים שמגיעים לגובה 1,440 מטר, עם זנים קפריסאיים כמו Yiannoudi, Promara ו־Vamvakada. חדר הטעימות והחנות מקבלים מבקרים בלי הזמנה בימים שני עד שבת, וסיורים מודרכים מתחילים ב־€15.",
+      "visits": "סיורים מודרכים, טעימות, בר יין וחנות, מומלץ להזמין מראש",
+      "hours": "שני–שישי 10:00–16:00 (נובמבר–אפריל) או 11:00–17:00 (מאי–אוקטובר); שבת 11:00–17:00; סגור בימי ראשון (אתר היקב, דצמבר 2026)",
+      "price": "סיור מודרך וטעימה מ־€15 (אתר היקב, דצמבר 2026)",
+      "body": [
+        {
+          "h": "המשפחה",
+          "p": [
+            "קוסטאס ציאקאס למד לייצר יין מסבו, סוחר יין שייצר יין בכדי חרס במרתף ביתו. שנים אחר כך, עם תואר MBA וקריירה בבנקאות מאחוריו, החליטו קוסטאס ואשתו מרינה, שניהלה את חנויות הבגדים של המשפחה, להחיות את המרתף הזה. Decanter מתארך את היקב ל־1988, ולפי DOM LiVE הבציר הראשון היה 500 בקבוקים של יין אדום בשם Tyros.",
+            "הדור הבא מנהל היום את העבודה: אורסטיס ציאקאס הוא היינן, אקטורס ציאקאס אחראי על הכרמים ואנדראס ציאקאס מוביל את האירוח."
+          ]
+        },
+        {
+          "h": "כרמים ויינות",
+          "p": [
+            "היקב עומד בגובה של כ־1,000 מטר, וכרם Petralona מגיע ל־1,440 מטר; Decanter כינה את הגפנים האלה מהגבוהות באירופה. לפי DOM LiVE, הכרמים משתרעים על יותר מ־18 הקטרים והייצור הוא כ־200,000 בקבוקים בשנה, ב־18 תוויות.",
+            "הסדרה משלבת זנים קפריסאיים, Xynisteri, Promara, Yiannoudi ו־Vamvakada, עם Sauvignon Blanc, Cabernet Sauvignon ו־Merlot, וכוללת גם Commandaria וזיבניה. Decanter ציין שכמה מהיינות מחיים זנים מקומיים מוזנחים, וב־2022 הזכיר יין כתום."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "השעות הן 10:00 עד 16:00 בימים שני עד שישי מנובמבר עד אפריל, 11:00 עד 17:00 בימים שני עד שישי ממאי עד אוקטובר, ו־11:00 עד 17:00 בשבת כל השנה. היקב סגור בימי ראשון, בחגים ומ־1 עד 6 בינואר. מבקרים בלי הזמנה מתקבלים בברכה בחדר הטעימות ובחנות, אבל מומלץ להזמין מראש, במיוחד בשבת; מתקשרים למספר ⁦96 844111⁩ או מזמינים באינטרנט.",
+            "הסיור המודרך, של שעתיים, עובר בין הגפנים ובמרתף ומסתיים בסדרה של שלושה עד חמישה יינות, מ־€15 לאדם לשלושה; הוא יוצא בימים שני עד שישי ב־12:00 וב־14:00 ובשבת ב־11:00, ב־13:00 וב־15:00, וצריך לפחות ארבעה משתתפים, אבל אפשר לצרף הזמנות נפרדות. היינות מוגשים גם בכוס או בבקבוק, עם נשנושים קפריסאיים ואירופיים. ה־High-Altitude Experience הפרטית מתקיימת במגדל אבן בגובה 12 מטר עם קיר זכוכית מעל הכרמים: שבעה יינות עם גבינות ונקניקים, מ־€250 לעד שלושה אורחים או €70 לאדם בקבוצות גדולות יותר, בהזמנה באימייל."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "פלנדרי נמצא על דרך היין של פיציליה, שיוצאת מלימסול דרך טרימיקליני. במסלול של Decanter מ־2025 Tsiakkas משולב עם Revecca Winery באגיוס מאמאס, כ־11 ק״מ דרומה. Kyperounda Winery נמצא נסיעה קצרה משם, במעלה הדרך. הכבישים ההרריים איטיים ומפותלים, אז כדאי לקבוע נהג תורן או להזמין מונית ליום של טעימות."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "צריך להזמין מראש ב־Tsiakkas Winery?",
+          "a": "לא לחדר הטעימות ולחנות, שמקבלים מבקרים בלי הזמנה. לסיורים המודרכים צריך הזמנה ולפחות ארבעה משתתפים, ובשבת מומלץ להזמין מראש."
+        },
+        {
+          "q": "כמה עולה סיור?",
+          "a": "הסיור המודרך והטעימה, של שעתיים, מתחילים ב־€15 לאדם לשלושה יינות (אתר היקב, דצמבר 2026)."
+        },
+        {
+          "q": "האם Tsiakkas פתוח ביום ראשון?",
+          "a": "לא. הוא סגור בימי ראשון, בחגים ומ־1 עד 6 בינואר."
+        },
+        {
+          "q": "אילו זנים מקומיים Tsiakkas מגדל?",
+          "a": "Xynisteri, Promara, Yiannoudi ו־Vamvakada, לצד זנים בינלאומיים."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "בוצרים בכובעי שמש רכונים מעל הגפנים על צלע גבעה סלעית בבציר 2026, מצולם בפילם.",
+        "DeTdtAWAJVK": "פורקים בבציר ארגזים של ענבים לבנים שזה עתה נקטפו, ועליהם מוטבע שם היקב.",
+        "DWHKJYqCOLH": "בני הזוג המייסדים מדברים בחדר הטעימות מול מדפים של בקבוקים וארגזי יין מעץ."
+      },
+      "photosText": "היקב מעלה את בציר 2026 על מדרונות ההר וביקב עצמו, ואת בני הזוג המייסדים בחדר הטעימות."
+    },
+    "pl": {
+      "place": "Pelendri, tuż za wsią, Pitsilia, na wysokości około 1000 m",
+      "kicker": "Rodzinna winiarnia w Pitsilii z kamienną wieżą degustacyjną nad winnicami",
+      "seoTitle": "Tsiakkas Winery, Pelendri: zwiedzanie, degustacje, widoki",
+      "desc": "Tsiakkas Winery koło Pelendri: rodzinna winiarnia od 1988 roku z winnicami do 1440 m, kamienną wieżą degustacyjną i zwiedzaniem od 15 €, pon.–sob.",
+      "lead": "Kostas i Marina Tsiakkasowie założyli tę winiarnię pod Pelendri w 1988 roku, nawiązując do wina, które jego dziadek robił w glinianych dzbanach w rodzinnej piwnicy. Dziś wino robią ich synowie, którzy doglądają winnic sięgających 1440 m, z cypryjskimi szczepami, takimi jak Yiannoudi, Promara i Vamvakada. Sala degustacyjna i sklep przyjmują gości bez rezerwacji od poniedziałku do soboty, a zwiedzanie z przewodnikiem kosztuje od 15 €.",
+      "visits": "Zwiedzanie z przewodnikiem, degustacje, bar winny i sklep, zalecana rezerwacja",
+      "hours": "Pon.–pt. 10:00–16:00 (listopad–kwiecień) lub 11:00–17:00 (maj–październik); sob. 11:00–17:00; w niedziele zamknięte (strona winiarni, grudzień 2026)",
+      "price": "Zwiedzanie z przewodnikiem i degustacja od 15 € (strona winiarni, grudzień 2026)",
+      "body": [
+        {
+          "h": "Rodzina",
+          "p": [
+            "Kostas Tsiakkas uczył się robić wino od dziadka, kupca winnego, który robił wino w glinianych dzbanach w piwnicy swojego domu. Wiele lat później, z dyplomem MBA i karierą w bankowości za sobą, Kostas i jego żona Marina, która prowadziła rodzinne sklepy z odzieżą, postanowili wskrzesić tę piwnicę. Decanter datuje winiarnię na 1988 rok, a DOM LiVE podaje, że pierwszy rocznik to 500 butelek czerwonego wina o nazwie Tyros.",
+            "Dziś pracą kieruje następne pokolenie: Orestis Tsiakkas jest enologiem, Ektoras Tsiakkas dba o winnice, a Andreas Tsiakkas zajmuje się przyjmowaniem gości."
+          ]
+        },
+        {
+          "h": "Winnice i wina",
+          "p": [
+            "Winiarnia stoi na wysokości około 1000 m, a winnica Petralona sięga 1440 m; Decanter nazwał te krzewy jednymi z najwyżej rosnących w Europie. DOM LiVE podaje, że winnice zajmują ponad 18 hektarów, a produkcja to około 200 000 butelek rocznie w 18 etykietach.",
+            "Oferta łączy cypryjskie szczepy Xynisteri, Promarę, Yiannoudi i Vamvakadę z Sauvignon Blanc, Cabernet Sauvignon i Merlotem, a obejmuje też Commandarię i Zivanię. Decanter zauważył, że kilka win przywraca zaniedbane lokalne odmiany, a w 2022 roku wspomniał o winie pomarańczowym."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Winiarnia jest otwarta w dni powszednie od listopada do kwietnia w godzinach 10:00–16:00, w dni powszednie od maja do października w godzinach 11:00–17:00, a w soboty przez cały rok w godzinach 11:00–17:00. W niedziele, święta państwowe i od 1 do 6 stycznia jest zamknięta. Do sali degustacyjnej i sklepu można przyjść bez rezerwacji, ale rezerwacja jest zalecana, zwłaszcza w soboty; zadzwoń pod numer 96 844111 albo zarezerwuj online.",
+            "Dwugodzinne zwiedzanie z przewodnikiem prowadzi przez winnice i piwnicę, a kończy się zestawem od trzech do pięciu win, od 15 € od osoby za trzy; startuje od poniedziałku do piątku o 12:00 i 14:00, a w sobotę o 11:00, 13:00 i 15:00, i wymaga co najmniej czterech gości, choć osobne rezerwacje można łączyć. Wino podaje się też na kieliszki lub butelki z cypryjskimi i europejskimi przekąskami. Prywatne High-Altitude Experience odbywa się w 12-metrowej kamiennej wieży ze szklaną ścianą z widokiem na winnice: siedem win z serami i wędlinami, od 250 € dla maksymalnie trzech gości albo 70 € od osoby dla większych grup, z rezerwacją e-mailem."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Pelendri leży na szlaku wina Pitsilia z Limassolu przez Trimiklini. Trasa Decantera z 2025 roku łączy Tsiakkas z Revecca Winery w Agios Mamas, około 11 km na południe. Kyperounda Winery jest kawałek wyżej. Górskie drogi są powolne i kręte, więc na dzień degustacji ustalcie, kto prowadzi i nie pije, albo zamów taksówkę."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy do Tsiakkas Winery trzeba rezerwować?",
+          "a": "Nie do sali degustacyjnej i sklepu, gdzie można przyjść bez rezerwacji. Zwiedzanie z przewodnikiem wymaga rezerwacji i co najmniej czterech gości, a w soboty rezerwacja jest zalecana."
+        },
+        {
+          "q": "Ile kosztuje zwiedzanie?",
+          "a": "Dwugodzinne zwiedzanie z przewodnikiem i degustacją kosztuje od 15 € od osoby za trzy wina (strona winiarni, grudzień 2026)."
+        },
+        {
+          "q": "Czy Tsiakkas jest otwarta w niedzielę?",
+          "a": "Nie. Jest zamknięta w niedziele, w święta państwowe i od 1 do 6 stycznia."
+        },
+        {
+          "q": "Jakie lokalne szczepy uprawia Tsiakkas?",
+          "a": "Xynisteri, Promarę, Yiannoudi i Vamvakadę, a także odmiany międzynarodowe."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Zbieracze w kapeluszach od słońca pochyleni nad winoroślami na kamienistym zboczu podczas winobrania 2026, sfotografowani na kliszy.",
+        "DeTdtAWAJVK": "Rozładunek skrzynek z nadrukiem nazwy winiarni, pełnych świeżo zebranych białych winogron, w czasie winobrania.",
+        "DWHKJYqCOLH": "Para założycieli rozmawia w sali degustacyjnej przed półkami z butelkami i drewnianymi skrzynkami na wino."
+      },
+      "photosText": "Winiarnia publikuje winobranie 2026 na górskich zboczach i w samej winiarni oraz parę założycieli w sali degustacyjnej."
+    },
+    "de": {
+      "place": "Pelendri, gleich außerhalb des Dorfes, Pitsilia, auf etwa 1.000 m",
+      "kicker": "Ein Familienweingut in Pitsilia mit einem steinernen Verkostungsturm über den Reben",
+      "seoTitle": "Tsiakkas Winery, Pelendri: Führungen, Verkostungen, Aussicht",
+      "desc": "Tsiakkas Winery bei Pelendri: Familienweingut seit 1988 mit Weinbergen bis 1.440 m, steinernem Verkostungsturm und Führungen ab 15 €, Montag bis Samstag.",
+      "lead": "Kostas und Marina Tsiakkas gründeten dieses Weingut vor Pelendri 1988 und knüpften an den Wein an, den Kostas' Großvater in Tonkrügen im Keller der Familie gemacht hatte. Ihre Söhne machen heute den Wein und pflegen Weinberge, die bis auf 1.440 m reichen, mit zyprischen Rebsorten wie Yiannoudi, Promara und Vamvakada. Verkostungsraum und Laden empfangen von Montag bis Samstag Besucher ohne Anmeldung, und Führungen gibt es ab 15 €.",
+      "visits": "Führungen, Verkostungen, Weinbar und Laden, Buchung empfohlen",
+      "hours": "Mo–Fr 10:00–16:00 Uhr (Nov.–Apr.) oder 11:00–17:00 Uhr (Mai–Okt.); Sa 11:00–17:00 Uhr; sonntags geschlossen (Website des Weinguts, Dez. 2026)",
+      "price": "Führung mit Verkostung ab 15 € (Website des Weinguts, Dez. 2026)",
+      "body": [
+        {
+          "h": "Die Familie",
+          "p": [
+            "Kostas Tsiakkas lernte das Weinmachen von seinem Großvater, einem Weinhändler, der in Tonkrügen im Keller seines Hauses Wein machte. Jahre später, mit einem MBA und einer Bankkarriere hinter sich, beschlossen Kostas und seine Frau Marina, die die Bekleidungsgeschäfte der Familie geführt hatte, diesen Keller wiederzubeleben. Decanter datiert das Weingut auf 1988, und laut DOM LiVE bestand der erste Jahrgang aus 500 Flaschen eines Rotweins namens Tyros.",
+            "Heute trägt die nächste Generation die Arbeit: Orestis Tsiakkas ist der Önologe, Ektoras Tsiakkas kümmert sich um die Weinberge, und Andreas Tsiakkas leitet den Empfang der Gäste."
+          ]
+        },
+        {
+          "h": "Weinberge und Weine",
+          "p": [
+            "Das Weingut liegt auf etwa 1.000 m, und der Weinberg Petralona reicht bis auf 1.440 m; Decanter nannte diese Reben einige der höchsten Europas. DOM LiVE gibt die Weinberge mit über 18 Hektar und die Produktion mit etwa 200.000 Flaschen im Jahr an, verteilt auf 18 Etiketten.",
+            "Das Sortiment verbindet die zyprischen Sorten Xynisteri, Promara, Yiannoudi und Vamvakada mit Sauvignon Blanc, Cabernet Sauvignon und Merlot und umfasst außerdem eine Commandaria und eine Zivania. Decanter merkte an, dass mehrere der Weine vernachlässigte heimische Sorten wiederbeleben, und erwähnte 2022 einen Orange Wine."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Geöffnet ist von November bis April montags bis freitags von 10:00 bis 16:00 Uhr, von Mai bis Oktober montags bis freitags von 11:00 bis 17:00 Uhr und samstags das ganze Jahr von 11:00 bis 17:00 Uhr. Sonntags, an Feiertagen und vom 1. bis 6. Januar ist das Weingut geschlossen. Im Verkostungsraum und im Laden sind Besucher ohne Anmeldung willkommen, eine Buchung wird aber empfohlen, besonders samstags; unter 96 844111 anrufen oder online buchen.",
+            "Die zweistündige Führung geht durch die Reben und den Keller und endet mit einer Reihe von drei bis fünf Weinen, ab 15 € pro Person für drei; sie beginnt Montag bis Freitag um 12:00 und 14:00 Uhr und samstags um 11:00, 13:00 und 15:00 Uhr und braucht mindestens vier Gäste, wobei einzelne Buchungen zusammengelegt werden können. Weine gibt es auch im Glas oder in der Flasche, mit zyprischen und europäischen Snacks. Das private High-Altitude Experience findet in einem 12 Meter hohen Steinturm mit einer Glaswand über den Weinbergen statt: sieben Weine mit Käse und Wurstwaren, ab 250 € für bis zu drei Gäste oder 70 € pro Person für größere Gruppen, per E-Mail gebucht."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Pelendri liegt an der Weinstraße Pitsilia, die von Limassol über Trimiklini hinaufführt. Die Route von Decanter aus dem Jahr 2025 kombiniert Tsiakkas mit Revecca Winery in Agios Mamas, etwa 11 km südlich. Kyperounda Winery ist ein kurzes Stück weiter bergauf. Bergstraßen sind langsam und kurvenreich, also für einen Tag mit Verkostungen einen Fahrer bestimmen, der nicht trinkt, oder ein Taxi buchen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Muss man bei Tsiakkas Winery buchen?",
+          "a": "Nicht für Verkostungsraum und Laden, die Besucher ohne Anmeldung empfangen. Führungen müssen gebucht werden und brauchen mindestens vier Gäste, und samstags wird eine Buchung empfohlen."
+        },
+        {
+          "q": "Was kostet eine Führung?",
+          "a": "Die zweistündige Führung mit Verkostung kostet ab 15 € pro Person für drei Weine (Website des Weinguts, Dezember 2026)."
+        },
+        {
+          "q": "Hat Tsiakkas am Sonntag geöffnet?",
+          "a": "Nein. Sonntags, an Feiertagen und vom 1. bis 6. Januar ist geschlossen."
+        },
+        {
+          "q": "Welche heimischen Rebsorten baut Tsiakkas an?",
+          "a": "Xynisteri, Promara, Yiannoudi und Vamvakada, dazu internationale Sorten."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Lesehelfer mit Sonnenhüten, an einem steinigen Hang über die Reben gebeugt, bei der Lese 2026, analog fotografiert.",
+        "DeTdtAWAJVK": "Kisten mit frisch gelesenen weißen Trauben, bedruckt mit dem Namen des Weinguts, werden bei der Lese abgeladen.",
+        "DWHKJYqCOLH": "Das Gründerpaar im Gespräch im Verkostungsraum, vor Regalen mit Flaschen und hölzernen Weinkisten."
+      },
+      "photosText": "Das Weingut postet seine Lese 2026 an den Berghängen und im Weingut sowie das Gründerpaar im Verkostungsraum."
+    },
+    "sv": {
+      "place": "Pelendri, strax utanför byn, Pitsilia, på ungefär 1 000 m",
+      "kicker": "Ett familjevineri i Pitsilia med ett provningstorn i sten ovanför vinstockarna",
+      "seoTitle": "Tsiakkas Winery, Pelendri: rundturer, provningar och utsikt",
+      "desc": "Tsiakkas Winery nära Pelendri: familjevineri sedan 1988 med vinodlingar upp till 1 440 m, ett provningstorn i sten och guidade rundturer från 15 €, mån–lör.",
+      "lead": "Kostas och Marina Tsiakkas startade det här vineriet utanför Pelendri 1988, med rötter i det vin som hans farfar gjorde i lerkrukor i familjens källare. Deras söner gör nu vinet och sköter vinodlingar som når upp till 1 440 m, med cypriotiska druvor som Yiannoudi, Promara och Vamvakada. Provningsrummet och butiken tar emot besökare utan bokning måndag till lördag, och guidade rundturer finns från 15 €.",
+      "visits": "Guidade rundturer, provningar, vinbar och butik, bokning rekommenderas",
+      "hours": "Mån–fre 10.00–16.00 (nov–apr) eller 11.00–17.00 (maj–okt); lör 11.00–17.00; stängt söndagar (vineriets webbplats, december 2026)",
+      "price": "Guidad rundtur och provning från 15 € (vineriets webbplats, december 2026)",
+      "body": [
+        {
+          "h": "Familjen",
+          "p": [
+            "Kostas Tsiakkas lärde sig göra vin av sin farfar, en vinhandlare som gjorde vin i lerkrukor i källaren hemma. Många år senare, med en MBA och en bankkarriär bakom sig, bestämde sig Kostas och hans fru Marina, som hade drivit familjens klädbutiker, för att väcka liv i den källaren. Decanter daterar vineriet till 1988, och enligt DOM LiVE var den första årgången 500 flaskor av ett rött vin som hette Tyros.",
+            "Nästa generation sköter nu arbetet: Orestis Tsiakkas är önolog, Ektoras Tsiakkas tar hand om vinodlingarna och Andreas Tsiakkas ansvarar för att ta emot gästerna."
+          ]
+        },
+        {
+          "h": "Vinodlingar och viner",
+          "p": [
+            "Vineriet ligger på ungefär 1 000 m, och vinodlingen Petralona når upp till 1 440 m; Decanter kallade de här vinstockarna några av de högst belägna i Europa. Enligt DOM LiVE omfattar vinodlingarna över 18 hektar och produktionen ungefär 200 000 flaskor om året, fördelat på 18 etiketter.",
+            "Sortimentet blandar cypriotiska druvor, Xynisteri, Promara, Yiannoudi och Vamvakada, med Sauvignon Blanc, Cabernet Sauvignon och Merlot, och där finns också en Commandaria och en zivania. Decanter noterade att flera av vinerna väcker liv i bortglömda lokala sorter, och 2022 nämnde tidningen ett orangevin."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Öppettiderna är 10.00–16.00 på vardagar från november till april, 11.00–17.00 på vardagar från maj till oktober och 11.00–17.00 på lördagar året runt. Vineriet är stängt på söndagar, på allmänna helgdagar och 1–6 januari. Du är välkommen utan bokning i provningsrummet och butiken, men bokning rekommenderas, särskilt på lördagar; ring 96 844111 eller boka på nätet.",
+            "Den två timmar långa guidade rundturen går genom vinodlingen och källaren och avslutas med en provningsserie på tre till fem viner, från 15 € per person för tre; den startar måndag till fredag kl. 12.00 och 14.00 och lördag kl. 11.00, 13.00 och 15.00 och kräver minst fyra gäster, men separata bokningar kan slås ihop. Vin serveras också på glas eller flaska med cypriotiska och europeiska tilltugg. Den privata High-Altitude Experience hålls i ett 12 meter högt stentorn med en glasvägg mot vinodlingarna: sju viner med ost och charkuterier, från 250 € för upp till tre gäster eller 70 € per person för större grupper, och bokas via e-post."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Pelendri ligger på vinrutten Pitsilia från Limassol via Trimiklini. Decanters resplan från 2025 kombinerar Tsiakkas med Revecca Winery i Agios Mamas, ungefär 11 km söderut. Kyperounda Winery ligger en kort bilresa längre upp. Bergsvägarna är långsamma och slingriga, så kom överens om en nykter chaufför eller boka taxi för en dag med provningar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Behöver jag boka på Tsiakkas Winery?",
+          "a": "Inte för provningsrummet och butiken, där du är välkommen utan bokning. Guidade rundturer måste bokas och kräver minst fyra gäster, och på lördagar rekommenderas bokning."
+        },
+        {
+          "q": "Vad kostar en rundtur?",
+          "a": "Den två timmar långa guidade rundturen med provning kostar från 15 € per person för tre viner (vineriets webbplats, december 2026)."
+        },
+        {
+          "q": "Har Tsiakkas öppet på söndagar?",
+          "a": "Nej. Vineriet är stängt på söndagar, på allmänna helgdagar och 1–6 januari."
+        },
+        {
+          "q": "Vilka lokala druvor odlar Tsiakkas?",
+          "a": "Xynisteri, Promara, Yiannoudi och Vamvakada, tillsammans med internationella sorter."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Plockare i solhattar böjda över vinstockarna på en stenig sluttning under skörden 2026, fotograferade på film.",
+        "DeTdtAWAJVK": "Lådor med nyplockade vita druvor, märkta med vineriets namn, lastas av under skörden.",
+        "DWHKJYqCOLH": "Grundarparet samtalar i provningsrummet framför hyllor med flaskor och trälådor för vin."
+      },
+      "photosText": "Vineriet lägger upp skörden 2026 på bergssluttningarna och på vineriet, och grundarparet i provningsrummet."
+    },
+    "ro": {
+      "place": "Pelendri, chiar lângă sat, Pitsilia, la circa 1.000 m",
+      "kicker": "O cramă de familie din Pitsilia, cu un turn de piatră pentru degustări deasupra viilor",
+      "seoTitle": "Tsiakkas Winery, Pelendri: tururi, degustări, priveliști",
+      "desc": "Tsiakkas Winery, lângă Pelendri: cramă de familie din 1988, cu vii până la 1.440 m, turn de piatră pentru degustări și tururi ghidate de la 15 €, luni–sâmbătă.",
+      "lead": "Kostas și Marina Tsiakkas au pornit această cramă lângă Pelendri în 1988, întorcându-se la vinul pe care bunicul lui îl făcea în vase de lut, în subsolul familiei. Fiii lor fac acum vinul și îngrijesc vii care ajung la 1.440 m, cu soiuri cipriote precum Yiannoudi, Promara și Vamvakada. Sala de degustare și magazinul primesc vizitatori fără rezervare de luni până sâmbătă, iar tururile ghidate pornesc de la 15 €.",
+      "visits": "Tururi ghidate, degustări, wine bar și magazin, rezervare recomandată",
+      "hours": "Luni–vineri 10:00–16:00 (noiembrie–aprilie) sau 11:00–17:00 (mai–octombrie); sâmbătă 11:00–17:00; închis duminica (site-ul cramei, decembrie 2026)",
+      "price": "Tur ghidat și degustare de la 15 € (site-ul cramei, decembrie 2026)",
+      "body": [
+        {
+          "h": "Familia",
+          "p": [
+            "Kostas Tsiakkas a învățat să facă vin de la bunicul lui, un negustor de vin care își făcea vinul în vase de lut, în subsolul casei. Ani mai târziu, cu un MBA și o carieră în bănci în spate, Kostas și soția lui, Marina, care condusese magazinele de haine ale familiei, au hotărât să readucă la viață acea pivniță. Decanter datează crama din 1988, iar DOM LiVE spune că prima recoltă a însemnat 500 de sticle dintr-un roșu numit Tyros.",
+            "Generația următoare conduce acum lucrurile: Orestis Tsiakkas e oenologul, Ektoras Tsiakkas se ocupă de vii, iar Andreas Tsiakkas, de primirea oaspeților."
+          ]
+        },
+        {
+          "h": "Viile și vinurile",
+          "p": [
+            "Crama se află la circa 1.000 m, iar via Petralona ajunge la 1.440 m; Decanter a numit aceste vițe unele dintre cele mai înalte din Europa. DOM LiVE dă peste 18 hectare de vie și o producție de circa 200.000 de sticle pe an, în 18 etichete.",
+            "Gama îmbină soiuri cipriote, Xynisteri, Promara, Yiannoudi și Vamvakada, cu Sauvignon Blanc, Cabernet Sauvignon și Merlot și include și o Commandaria și o Zivania. Decanter nota că mai multe dintre vinuri readuc la viață soiuri locale neglijate, iar în 2022 pomenea un vin orange."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Programul e 10:00–16:00 în zilele lucrătoare din noiembrie până în aprilie, 11:00–17:00 în zilele lucrătoare din mai până în octombrie și 11:00–17:00 sâmbăta, tot anul. Crama e închisă duminica, în zilele de sărbătoare legală și între 1 și 6 ianuarie. Poți intra fără rezervare în sala de degustare și în magazin, dar rezervarea e recomandată, mai ales sâmbăta; sună la 96 844111 sau rezervă online.",
+            "Turul ghidat de două ore trece prin vie și prin pivniță și se încheie cu un set de trei până la cinci vinuri, de la 15 € de persoană pentru trei; pornește de luni până vineri la 12:00 și 14:00, iar sâmbăta la 11:00, 13:00 și 15:00, și are nevoie de minimum patru oaspeți, deși rezervările separate pot fi combinate. Vinurile se servesc și la pahar sau la sticlă, cu gustări cipriote și europene. High-Altitude Experience, privată, are loc într-un turn de piatră de 12 metri, cu un perete de sticlă deasupra viilor: șapte vinuri cu brânzeturi și mezeluri, de la 250 € pentru până la trei oaspeți sau 70 € de persoană pentru grupuri mai mari, cu rezervare prin e-mail."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Pelendri e pe ruta vinului Pitsilia, de la Limassol prin Trimiklini. Itinerariul Decanter din 2025 pune în pereche Tsiakkas cu Revecca Winery din Agios Mamas, la circa 11 km spre sud. Kyperounda Winery e la câteva minute cu mașina, mai sus. Drumurile de munte sunt lente și șerpuite, așa că alege dinainte un șofer desemnat sau rezervă un taxi pentru o zi de degustări."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Trebuie să rezerv la Tsiakkas Winery?",
+          "a": "Nu pentru sala de degustare și magazin, unde poți intra și fără rezervare. Tururile ghidate cer rezervare și minimum patru oaspeți, iar sâmbăta rezervarea e recomandată."
+        },
+        {
+          "q": "Cât costă un tur?",
+          "a": "Turul ghidat de două ore, cu degustare, pornește de la 15 € de persoană pentru trei vinuri (site-ul cramei, decembrie 2026)."
+        },
+        {
+          "q": "Este Tsiakkas deschisă duminica?",
+          "a": "Nu. E închisă duminica, în zilele de sărbătoare legală și între 1 și 6 ianuarie."
+        },
+        {
+          "q": "Ce soiuri locale cultivă Tsiakkas?",
+          "a": "Xynisteri, Promara, Yiannoudi și Vamvakada, alături de soiuri internaționale."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Culegători cu pălării de soare, aplecați peste vițe pe un deal pietros, la culesul din 2026, fotografiați pe film.",
+        "DeTdtAWAJVK": "Lăzi cu struguri albi proaspăt culeși, cu numele cramei imprimat pe ele, descărcate la cules.",
+        "DWHKJYqCOLH": "Cuplul fondator stă de vorbă în sala de degustare, în fața rafturilor cu sticle și a lăzilor de lemn pentru vin."
+      },
+      "photosText": "Crama postează culesul din 2026 pe pantele munților și la cramă, precum și cuplul fondator în sala de degustare."
+    },
+    "fr": {
+      "place": "Pelendri, juste à la sortie du village, Pitsilia, à environ 1 000 m",
+      "kicker": "Un domaine familial de la Pitsilia avec une tour de dégustation en pierre au-dessus des vignes",
+      "seoTitle": "Tsiakkas Winery, Pelendri : visites, dégustations et vues",
+      "desc": "Tsiakkas Winery, près de Pelendri : domaine familial depuis 1988, vignes jusqu'à 1 440 m, tour de dégustation en pierre, visite guidée dès 15 €, lundi à samedi.",
+      "lead": "Kostas et Marina Tsiakkas ont lancé ce domaine à la sortie de Pelendri en 1988, dans le prolongement du vin que le grand-père de Kostas faisait dans des jarres en terre cuite, au sous-sol de la maison familiale. Leurs fils font aujourd'hui le vin et soignent des vignes qui montent jusqu'à 1 440 m, avec des cépages chypriotes comme le Yiannoudi, le Promara et le Vamvakada. La salle de dégustation et la boutique accueillent les visiteurs sans rendez-vous du lundi au samedi, et les visites guidées commencent à 15 €.",
+      "visits": "Visites guidées, dégustations, bar à vin et boutique, réservation conseillée",
+      "hours": "Du lundi au vendredi 10 h–16 h (novembre–avril) ou 11 h–17 h (mai–octobre) ; samedi 11 h–17 h ; fermé le dimanche (site du domaine, décembre 2026)",
+      "price": "Visite guidée et dégustation dès 15 € (site du domaine, décembre 2026)",
+      "body": [
+        {
+          "h": "La famille",
+          "p": [
+            "Kostas Tsiakkas a appris à faire le vin avec son grand-père, un négociant qui faisait du vin dans des jarres en terre cuite au sous-sol de sa maison. Des années plus tard, avec un MBA et une carrière dans la banque derrière lui, Kostas et sa femme Marina, qui avait dirigé les magasins de vêtements de la famille, ont décidé de faire revivre cette cave. Decanter date le domaine de 1988, et DOM LiVE indique que le premier millésime comptait 500 bouteilles d'un rouge baptisé Tyros.",
+            "La génération suivante mène aujourd'hui le travail : Orestis Tsiakkas est l'œnologue, Ektoras Tsiakkas s'occupe des vignes et Andreas Tsiakkas dirige l'accueil."
+          ]
+        },
+        {
+          "h": "Vignobles et vins",
+          "p": [
+            "Le domaine se trouve à environ 1 000 m, et le vignoble de Petralona monte jusqu'à 1 440 m ; Decanter a classé ces vignes parmi les plus hautes d'Europe. DOM LiVE évalue le vignoble à plus de 18 hectares et la production à environ 200 000 bouteilles par an, sous 18 étiquettes.",
+            "La gamme associe des cépages chypriotes, Xynisteri, Promara, Yiannoudi et Vamvakada, au Sauvignon Blanc, au Cabernet Sauvignon et au Merlot, et comprend aussi une Commandaria et une Zivania. Decanter notait que plusieurs vins font revivre des cépages locaux délaissés, et mentionnait en 2022 un vin orange."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "Les horaires sont de 10 h à 16 h en semaine de novembre à avril, de 11 h à 17 h en semaine de mai à octobre et de 11 h à 17 h le samedi toute l'année. Le domaine est fermé le dimanche, les jours fériés et du 1er au 6 janvier. On peut venir sans rendez-vous à la salle de dégustation et à la boutique, mais la réservation est conseillée, surtout le samedi ; appelez le 96 844111 ou réservez en ligne.",
+            "La visite guidée de deux heures passe par les vignes et la cave et se termine par une série de trois à cinq vins, dès 15 € par personne pour trois ; elle part du lundi au vendredi à 12 h et 14 h et le samedi à 11 h, 13 h et 15 h, et demande au moins quatre participants, même si des réservations séparées peuvent être regroupées. Les vins se servent aussi au verre ou à la bouteille avec des en-cas chypriotes et européens. La High-Altitude Experience, privée, a lieu dans une tour de pierre de 12 mètres dont une paroi vitrée donne sur les vignes : sept vins avec fromages et charcuterie, dès 250 € jusqu'à trois personnes ou 70 € par personne pour les groupes plus nombreux, sur réservation par e-mail."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Pelendri est sur la route des vins de la Pitsilia, depuis Limassol par Trimiklini. L'itinéraire de Decanter de 2025 associe Tsiakkas à Revecca Winery, à Agios Mamas, à environ 11 km au sud. Kyperounda Winery est à quelques minutes de route plus haut. Les routes de montagne sont lentes et sinueuses : pour une journée de dégustation, désignez un conducteur qui ne boit pas ou réservez un taxi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Faut-il réserver chez Tsiakkas Winery ?",
+          "a": "Pas pour la salle de dégustation et la boutique, qui accueillent sans rendez-vous. Les visites guidées se réservent et demandent au moins quatre participants, et la réservation est conseillée le samedi."
+        },
+        {
+          "q": "Combien coûte une visite ?",
+          "a": "La visite guidée de deux heures avec dégustation commence à 15 € par personne pour trois vins (site du domaine, décembre 2026)."
+        },
+        {
+          "q": "Tsiakkas est-il ouvert le dimanche ?",
+          "a": "Non. Il est fermé le dimanche, les jours fériés et du 1er au 6 janvier."
+        },
+        {
+          "q": "Quels cépages locaux Tsiakkas cultive-t-il ?",
+          "a": "Le Xynisteri, le Promara, le Yiannoudi et le Vamvakada, ainsi que des cépages internationaux."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Des vendangeurs en chapeau de soleil, penchés sur les vignes d'un coteau caillouteux pendant les vendanges 2026, photographiés sur pellicule.",
+        "DeTdtAWAJVK": "Des caisses de raisin blanc fraîchement cueilli, marquées au nom du domaine, déchargées pendant les vendanges.",
+        "DWHKJYqCOLH": "Le couple fondateur discute dans la salle de dégustation, devant des étagères de bouteilles et des caisses de vin en bois."
+      },
+      "photosText": "Le domaine publie ses vendanges 2026 sur les pentes de la montagne et à la cave, et le couple fondateur dans la salle de dégustation."
+    },
+    "hu": {
+      "place": "Pelendri, közvetlenül a falu mellett, Pitsilia, körülbelül 1000 m magasan",
+      "kicker": "Pitsiliai családi pincészet egy kőből épült kóstolótoronnyal a szőlők fölött",
+      "seoTitle": "Tsiakkas Winery, Pelendri: túrák, kóstolók és kilátás",
+      "desc": "A Tsiakkas Winery Pelendri mellett: családi pincészet 1988 óta, szőlők 1440 m-ig, kőből épült kóstolótorony, vezetett túrák 15 €-tól, hétfőtől szombatig.",
+      "lead": "Kostas és Marina Tsiakkas 1988-ban indította ezt a pincészetet Pelendri mellett, visszanyúlva ahhoz a borhoz, amelyet Kostas nagyapja agyagedényekben készített a családi ház pincéjében. Ma fiaik készítik a bort és gondozzák az 1440 m-ig felkúszó szőlőket, olyan ciprusi fajtákkal, mint a Yiannoudi, a Promara és a Vamvakada. A kóstolóterem és a bolt hétfőtől szombatig bejelentkezés nélkül is fogad, a vezetett túrák 15 €-tól indulnak.",
+      "visits": "Vezetett túrák, kóstolók, borbár és bolt, foglalás ajánlott",
+      "hours": "Hétköznap 10:00–16:00 (novembertől áprilisig) vagy 11:00–17:00 (májustól októberig); szombaton 11:00–17:00; vasárnap zárva (a pincészet honlapja, 2026. december)",
+      "price": "Vezetett túra kóstolóval 15 €-tól (a pincészet honlapja, 2026. december)",
+      "body": [
+        {
+          "h": "A család",
+          "p": [
+            "Kostas Tsiakkas a nagyapjától tanulta a borkészítést, aki borkereskedő volt, és otthona pincéjében agyagedényekben készített bort. Évekkel később, MBA-diplomával és banki pályafutással a háta mögött Kostas és felesége, Marina, aki a család ruhaüzleteit vezette, úgy döntött, hogy újraéleszti ezt a pincét. A Decanter 1988-ra teszi a pincészet alapítását, a DOM LiVE szerint pedig az első évjárat 500 palack Tyros nevű vörösbor volt.",
+            "A munkát ma a következő nemzedék vezeti: Orestis Tsiakkas a borász, Ektoras Tsiakkas a szőlőkért felel, Andreas Tsiakkas pedig a vendéglátást irányítja."
+          ]
+        },
+        {
+          "h": "Szőlők és borok",
+          "p": [
+            "A pincészet körülbelül 1000 m magasan áll, a Petralona szőlő pedig 1440 m-ig ér fel; a Decanter Európa legmagasabban fekvő tőkéi közé sorolta őket. A DOM LiVE szerint a szőlők több mint 18 hektáron terülnek el, a termelés pedig évente mintegy 200 000 palack, 18 címke alatt.",
+            "A kínálat ciprusi fajtákat – Xynisteri, Promara, Yiannoudi és Vamvakada – vegyít Sauvignon Blanc, Cabernet Sauvignon és Merlot fajtával, és egy Commandaria és egy Zivania is szerepel benne. A Decanter megjegyezte, hogy több bor elhanyagolt helyi fajtákat éleszt újra, 2022-ben pedig egy narancsbort is említett."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A nyitvatartás novembertől áprilisig hétköznap 10:00–16:00, májustól októberig hétköznap 11:00–17:00, szombaton egész évben 11:00–17:00. A pincészet vasárnap, ünnepnapokon és január 1. és 6. között zárva van. A kóstolóterembe és a boltba bejelentkezés nélkül is be lehet térni, de a foglalás ajánlott, különösen szombaton; telefonáljon (96 844111), vagy foglaljon online.",
+            "A kétórás vezetett túra a szőlőkön és a pincén vezet végig, és három–öt bor kóstolójával zárul, fejenként 15 €-tól három borral; hétfőtől péntekig 12:00-kor és 14:00-kor, szombaton 11:00-kor, 13:00-kor és 15:00-kor indul, és legalább négy vendég kell hozzá, bár a külön foglalások összevonhatók. A borokat pohárra vagy palackra is felszolgálják ciprusi és európai falatokkal. A privát High-Altitude Experience egy 12 méteres kőtoronyban zajlik, amelynek üvegfala a szőlőkre néz: hét bor sajtokkal és pácolt húsokkal, legfeljebb három vendégnek 250 €-tól, nagyobb csoportoknak fejenként 70 €-ért, e-mailes foglalással."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "Pelendri a Limassolból Trimiklini felől felkapaszkodó Pitsilia borúton fekszik. A Decanter 2025-ös útiterve a Tsiakkas pincészetet az Agios Mamas faluban, körülbelül 11 km-rel délebbre fekvő Revecca pincészettel párosítja. A Kyperounda Winery rövid autóútra van feljebb. A hegyi utak lassúak és kanyargósak, ezért egy kóstolós napra egyezzenek meg egy sofőrben, aki nem iszik, vagy rendeljen taxit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kell foglalni a Tsiakkas pincészetbe?",
+          "a": "A kóstolóterembe és a boltba nem, ott bejelentkezés nélkül is fogadnak. A vezetett túrákhoz foglalás és legalább négy vendég kell, szombaton pedig ajánlott foglalni."
+        },
+        {
+          "q": "Mennyibe kerül egy túra?",
+          "a": "A kétórás vezetett túra kóstolóval fejenként 15 €-tól indul, három borral (a pincészet honlapja, 2026. december)."
+        },
+        {
+          "q": "Nyitva van a Tsiakkas vasárnap?",
+          "a": "Nem. Vasárnap, ünnepnapokon és január 1. és 6. között zárva van."
+        },
+        {
+          "q": "Milyen helyi szőlőfajtákat termeszt a Tsiakkas?",
+          "a": "Xynisteri, Promara, Yiannoudi és Vamvakada fajtát, nemzetközi fajták mellett."
+        }
+      ],
+      "posts": {
+        "DfpWtdAgDV8": "Napkalapos szüretelők hajolnak a tőkék fölé egy köves domboldalon a 2026-os szüreten, filmre fényképezve.",
+        "DeTdtAWAJVK": "A pincészet nevével jelölt, frissen szedett fehér szőlővel teli ládákat raknak le szüretkor.",
+        "DWHKJYqCOLH": "Az alapító házaspár beszélget a kóstolóteremben, palackokkal teli polcok és fa borosládák előtt."
+      },
+      "photosText": "A pincészet a 2026-os szüretet posztolja a hegyoldalakon és a pincészetben, valamint az alapító házaspárt a kóstolóteremben."
     }
   }
 }

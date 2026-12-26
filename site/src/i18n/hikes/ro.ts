@@ -122,6 +122,8 @@ export const hikesRo = {
       desc: "O buclă de 9 km de la Psilo Dentro, deasupra localității Pano Platres, până sus pe creasta Pouziaris și înapoi, cu circa 500 m diferență între punctul cel mai jos și cel mai înalt. Primul kilometru trece prin pădure de pin de Calabria; mai sus, traseul traversează o pădure deasă și înaltă de pin negru.",
       see: ["Păduri de pin de Calabria și pin negru", "Priveliști panoramice spre coasta de sud din punctele cele mai înalte", "Legătura cu traseul Kalidonia lângă Psilo Dentro"],
       tip: `${WINTER} Startul e acolo unde drumul forestier Platres – Mesa Potamos întâlnește drumul Moniatis – Platres – Troodos. Urcări și coborâri abrupte, fără apă potabilă; cel mai bine între martie și noiembrie.`,
+      photos: "Un club de drumeție și doi drumeți postează bucla: o oprire a grupului la un adăpost de pe vârful unui deal, pădurea de pini și un punct de belvedere stâncos.",
+      posts: { "DgErY1wCPtG": "Un grup mare dintr-un club de drumeție, sub pini, apoi la odihnă la un adăpost de pe vârful unui deal, cu o priveliște largă.", "DOLRH06DXAR": "Un drumeț se odihnește pe o stâncă sub pini și stejari înalți, pe bucla prin pădure.", "DNQCMHRo5QL": "Un drumeț lângă un colț de stâncă zimțat, cu dealurile care coboară în valuri spre coastă în spate." },
     },
     "madari-ridge-loop": {
       name: "Bucla de pe creasta Madari",
@@ -163,6 +165,8 @@ export const hikesRo = {
       desc: "O buclă de 3 km care pornește din drumul spre locul de picnic Kampos tou Livadiou, la 1,5 km de piața Troodos în direcția Karvounas. Trece pe lângă mulți pini negri foarte bătrâni și se leagă de traseele Livadi și Mnimata Piskopon.",
       see: ["Pini negri seculari", "Desișuri de ienupăr", "Priveliști spre valea Solea", "Locul de picnic Kampos tou Livadiou"],
       tip: `${WINTER} La început poteca traversează drumuri forestiere, așa că urmează indicatoarele. Fără apă potabilă; cel mai bine între martie și noiembrie.`,
+      photos: "Reelul unui ghid local cu căsuțele gnomilor de pe buclă și priveliștea unui drumeț peste văile cu pini.",
+      posts: { "DgcaWSQoh5m": "Căsuțe mici de lemn pentru gnomi printre pini, la Gnomes Hill, o mică surpriză pe buclă.", "DgGFnVrkYe_": "Un drumeț privește de pe traseu văile acoperite de pini, în timp ce se lasă nori joși." },
     },
     "mnimata-piskopon": {
       name: "Traseul Mnimata Piskopon",
@@ -177,6 +181,8 @@ export const hikesRo = {
       desc: "O coborâre de 9 km și de aproape 800 m diferență de nivel de la izvorul râului Karkotis, cu 1 km înainte de piața Troodos pe drumul spre Karvounas, în josul văii până la biserica Agios Nikolaos tis Stegis. De acolo poți merge pe jos încă circa 3 km pe șosea până la Kakopetria.",
       see: ["Izvorul râului Karkotis", "Pădure neatinsă în valea Karkotis", "Mina de crom închisă", "Biserica pictată Agios Nikolaos tis Stegis, din secolul al XI-lea, monument UNESCO"],
       tip: `${WINTER} Coborâre abruptă, într-un singur sens, cu treceri dese peste pârâu, așa că aranjează să fii luat cu mașina jos. Fără apă potabilă.`,
+      photos: "Mai mulți drumeți postează coborârea: un reel pe ploaie de-a lungul albiei pârâului, crestele acoperite de pini și fundul însorit al văii.",
+      posts: { "DghOfH_h0zm": "Drumeți în pelerine de ploaie înaintează cu grijă pe albia stâncoasă a unui pârâu, într-o vale cu pini învăluită în ceață.", "DfxEVnciiFF": "Creste acoperite de pini și versanți stâncoși de-a lungul văii, la coborârea spre Agios Nikolaos.", "DQSJ6sNDApZ": "O vale însorită, cu un pârâu plin de pietre și pini înalți pe margini, cu privirea în josul traseului." },
     },
     "prodromos-dam-stavroulia": {
       name: "Traseul Barajul Prodromos – Stavroulia",

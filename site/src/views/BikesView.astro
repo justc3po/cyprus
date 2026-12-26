@@ -207,7 +207,7 @@ const chips = (q: typeof list[number]) => [...q.vehicles.map((v) => u.veh[v]), .
 </Base>
 <style>
   .bk { align-items: start }
-  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 68px }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 8px) }
   .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
   .facts dt { color: var(--muted); font-size: 13px }
   .facts dd { margin: 0; overflow-wrap: anywhere }

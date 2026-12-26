@@ -26,11 +26,26 @@
     "Cabernet Sauvignon",
     "Chardonnay"
   ],
-  "ig": "",
+  "ig": "tsangarides_winery",
   "site": "https://www.tsangarideswinery.com/",
   "phone": "+357 26 722777",
   "season": "unknown",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DgXsDQ7s1FE",
+      "by": "tsangarides_winery",
+      "date": "2026-11-30",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DejUo3ajsug",
+      "by": "tsangarides_winery",
+      "date": "2026-10-16",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -67,6 +82,12 @@
       "name": "OpenStreetMap: Tsangarides winery (node 4340930989)",
       "url": "https://www.openstreetmap.org/node/4340930989",
       "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Tsangarides Winery on Instagram (profile)",
+      "url": "https://www.instagram.com/tsangarides_winery/",
+      "date": "2026-12"
     }
   ],
   "checked": "2026-12-26",
@@ -78,7 +99,7 @@
       "desc": "Tsangarides Winery in Lemona, Paphos: an organic family winery since 2005 with tastings and platters, cellar tours and apartments above the winery.",
       "lead": "Angelos Tsangarides founded this winery in Lemona in 2005 on vineyards his family has farmed for generations, and the estate is now farmed organically. You taste in a courtyard surrounded by hills, with platters of cheese and charcuterie, and you can stay in one of three apartments above the winery, where a tour and tasting are included.",
       "visits": "Tastings with platters, tours, events and apartments to stay",
-      "hours": "Mon–Sat; listings give 09:00–15:30 or 09:00–17:00, closed Sundays (OSM and Wiz Guide, checked Dec 2026)",
+      "hours": "Daily 11:00–18:00 (Instagram profile, Dec 2026); listings give Mon–Sat 09:00–15:30 or 09:00–17:00, closed Sundays (OSM and Wiz Guide); call ahead",
       "price": "",
       "body": [
         {
@@ -99,7 +120,7 @@
           "h": "Visiting and staying",
           "p": [
             "The Wiz Guide listing describes tastings of the whole range in a sunlit courtyard surrounded by hills, with platters of charcuterie, cheese and fruit, some made in-house. The winery's site also offers tours, vineyard visits, events, an adopt-a-vine scheme and a wine club.",
-            "Above the winery are three apartments: a four-bedroom flat for eight, a studio and a one-bedroom flat with a private hot tub, all with views over the Ezousa valley and booked through Airbnb. Stays are at least three nights, the shared pool is open from May to October, and each booking includes a tour and tasting with a platter. Opening hours differ between listings (Monday to Saturday from 09:00, closing at 15:30 or 17:00), so call 26 722777 before you go."
+            "Above the winery are three apartments: a four-bedroom flat for eight, a studio and a one-bedroom flat with a private hot tub, all with views over the Ezousa valley and booked through Airbnb. Stays are at least three nights, the shared pool is open from May to October, and each booking includes a tour and tasting with a platter. The winery's Instagram profile gives every day from 11:00 to 18:00 (December 2026), while listings give Monday to Saturday from 09:00, closing at 15:30 or 17:00, so call 26 722777 before you go."
           ]
         },
         {
@@ -109,8 +130,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgXsDQ7s1FE": "Compost being spread between rows of autumn vines after the harvest, with hills behind.",
+        "DejUo3ajsug": "Long green rows of vines on pale soil below a scrubby hill at harvest time."
+      },
+      "photosText": "The winery posts its organic vineyard at harvest and in late autumn, when compost is spread between the rows.",
       "faq": [
         {
           "q": "Are Tsangarides wines organic?",
@@ -122,11 +146,569 @@
         },
         {
           "q": "Is Tsangarides open on Sundays?",
-          "a": "Listings show Monday to Saturday only. Call 26 722777 to check the hours."
+          "a": "Its Instagram profile gives every day, 11:00–18:00 (December 2026), but listings show Monday to Saturday only. Call 26 722777 to check the hours."
         },
         {
           "q": "Is there food with the tasting?",
           "a": "Yes, platters of charcuterie, cheese and fruit, some made at the winery."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Лимона, долина Эзусы, Вуни-Панагиас – Амбелитис",
+      "kicker": "Органическая семейная винодельня в деревне Лимона с дегустациями в солнечном дворике и апартаментами наверху",
+      "seoTitle": "Tsangarides Winery, Лимона: органика, дегустации, жильё",
+      "desc": "Tsangarides Winery в деревне Лимона, Пафос: органическая семейная винодельня с 2005 года — дегустации с закусками, экскурсии и апартаменты над винодельней.",
+      "lead": "Ангелос Цангаридис основал эту винодельню в деревне Лимона в 2005 году на виноградниках, которые его семья обрабатывала поколениями; сейчас хозяйство ведётся органически. Дегустируют здесь во дворике в окружении холмов, с тарелками сыров и мясных деликатесов, а остановиться можно в одном из трёх апартаментов над винодельней — экскурсия и дегустация входят в проживание.",
+      "visits": "Дегустации с закусками, экскурсии, мероприятия и апартаменты для проживания",
+      "hours": "Ежедневно 11:00–18:00 (профиль в Instagram, декабрь 2026); в каталогах — пн–сб 09:00–15:30 или 09:00–17:00, в воскресенье закрыто (OSM и Wiz Guide); звоните заранее",
+      "price": "",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Ангелос Цангаридис создал винодельню в 2005 году в деревне Лимона в долине Эзусы, чтобы делать вино с виноградников, которые посадили и возделывали его дед и отец. Винодельня говорит о пяти поколениях земледельцев и виноделов в семье. В июле 2025 года Cyprus Mail описывала его как молодого винодела, ставшего одним из признанных имён винного края Пафоса.",
+            "Хозяйство ведётся органически, и винодельня называет его крупнейшим органическим виноградарским хозяйством Кипра."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "По данным Cyprus Mail, у винодельни 12 гектаров органических виноградников и большинство её этикеток органические; в разных источниках цифры расходятся. Среди сортов — Xynisteri, Vasilissa и Chardonnay для белых вин, Maratheftiko, Mataro (Mourvèdre) и Cabernet Sauvignon для красных и Shiraz для розового. Есть также красный купаж Ayios Efraim и сладкое Moscato.",
+            "В июле 2025 года Cyprus Mail приводила цены бутылок от 6,95 € за Xynisteri и розовое из Shiraz до 14,25 € за Mataro."
+          ]
+        },
+        {
+          "h": "Посещение и проживание",
+          "p": [
+            "Карточка Wiz Guide описывает дегустации всей линейки в залитом солнцем дворике в окружении холмов, с тарелками мясных деликатесов, сыров и фруктов, часть из которых делают сами. На сайте винодельни также предлагают экскурсии, прогулки по виноградникам, мероприятия, программу «усынови лозу» и винный клуб.",
+            "Над винодельней три апартамента: квартира с четырьмя спальнями на восемь человек, студия и квартира с одной спальней и собственной гидромассажной ванной; из всех видна долина Эзусы, а бронируются они через Airbnb. Минимальный срок — три ночи, общий бассейн работает с мая по октябрь, а в каждое бронирование входят экскурсия и дегустация с тарелкой закусок. В профиле винодельни в Instagram указано: ежедневно с 11:00 до 18:00 (декабрь 2026), а в каталогах — с понедельника по субботу с 09:00, до 15:30 или до 17:00, так что перед поездкой позвоните по номеру 26 722777."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Винодельня находится по адресу Archangelou Michael 33 в деревне Лимона, на винном маршруте Вуни-Панагиас – Амбелитис. Makarounas в Летимву — примерно в 4 км по прямой, а Ezousa Winery в Каннавиу — на том же маршруте. Если вы остановились наверху, после дегустации никому не придётся садиться за руль."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "После сбора урожая между рядами осенних лоз раскладывают компост, а позади — холмы.",
+        "DejUo3ajsug": "Длинные зелёные ряды лоз на светлой почве под холмом, поросшим кустарником, во время сбора урожая."
+      },
+      "photosText": "Винодельня выкладывает свой органический виноградник во время сбора урожая и поздней осенью, когда между рядами раскладывают компост.",
+      "faq": [
+        {
+          "q": "Вина Tsangarides органические?",
+          "a": "Хозяйство ведётся органически, и большинство этикеток органические — так говорят винодельня и Cyprus Mail."
+        },
+        {
+          "q": "Можно ли остановиться в Tsangarides Winery?",
+          "a": "Да. Три апартамента над винодельней бронируются через Airbnb, минимум на три ночи, экскурсия и дегустация включены."
+        },
+        {
+          "q": "Открыта ли Tsangarides по воскресеньям?",
+          "a": "В профиле в Instagram указано: ежедневно 11:00–18:00 (декабрь 2026), но в каталогах — только с понедельника по субботу. Часы работы уточняйте по телефону 26 722777."
+        },
+        {
+          "q": "Подают ли еду к дегустации?",
+          "a": "Да, тарелки мясных деликатесов, сыров и фруктов, часть из которых делают на самой винодельне."
+        }
+      ]
+    },
+    "el": {
+      "place": "Λεμώνα, κοιλάδα της Έζουσας, Βουνί Παναγιάς – Αμπελίτη",
+      "kicker": "Βιολογικό οικογενειακό οινοποιείο στη Λεμώνα, με γευσιγνωσίες σε ηλιόλουστη αυλή και διαμερίσματα στον επάνω όροφο",
+      "seoTitle": "Tsangarides Winery, Λεμώνα: βιολογικά κρασιά, διαμονή",
+      "desc": "Tsangarides Winery, Λεμώνα Πάφου: βιολογικό οικογενειακό οινοποιείο από το 2005 με γευσιγνωσίες και πιατέλες, ξεναγήσεις στην κάβα και διαμερίσματα από πάνω.",
+      "lead": "Ο Άγγελος Τσαγγαρίδης ίδρυσε αυτό το οινοποιείο στη Λεμώνα το 2005, σε αμπελώνες που καλλιεργεί η οικογένειά του εδώ και γενιές, και σήμερα το κτήμα καλλιεργείται βιολογικά. Η γευσιγνωσία γίνεται σε μια αυλή που την περιβάλλουν λόφοι, με πιατέλες τυριών και αλλαντικών, και μπορείτε να μείνετε σε ένα από τα τρία διαμερίσματα πάνω από το οινοποιείο, όπου ξενάγηση και γευσιγνωσία περιλαμβάνονται.",
+      "visits": "Γευσιγνωσίες με πιατέλες, ξεναγήσεις, εκδηλώσεις και διαμερίσματα για διαμονή",
+      "hours": "Καθημερινά 11:00–18:00 (προφίλ στο Instagram, Δεκέμβριος 2026)· οι καταχωρίσεις δίνουν Δευτ.–Σάβ. 09:00–15:30 ή 09:00–17:00, κλειστό Κυριακή (OSM και Wiz Guide)· τηλεφωνήστε από πριν",
+      "price": "",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Ο Άγγελος Τσαγγαρίδης έστησε το οινοποιείο το 2005 στη Λεμώνα, χωριό της κοιλάδας της Έζουσας, για να φτιάχνει κρασί από τους αμπελώνες που είχαν φυτέψει και φρόντιζαν ο παππούς και ο πατέρας του. Το οινοποιείο μιλά για πέντε γενιές γεωργίας και οινοποίησης στην οικογένεια. Τον Ιούλιο του 2025 η Cyprus Mail τον περιέγραφε ως νέο οινοποιό που εξελίχθηκε σε ένα από τα καθιερωμένα ονόματα της οινικής περιοχής της Πάφου.",
+            "Το κτήμα καλλιεργείται βιολογικά, και το οινοποιείο το αποκαλεί το μεγαλύτερο βιολογικό αμπελουργικό κτήμα της Κύπρου."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Σύμφωνα με την Cyprus Mail, το οινοποιείο έχει 12 εκτάρια βιολογικών αμπελώνων και οι περισσότερες ετικέτες του είναι βιολογικές· οι αριθμοί διαφέρουν από πηγή σε πηγή. Οι ποικιλίες περιλαμβάνουν Xynisteri, Vasilissa και Chardonnay για λευκά, Maratheftiko, Mataro (Mourvèdre) και Cabernet Sauvignon για ερυθρά και Shiraz για ροζέ. Υπάρχει επίσης ένα ερυθρό χαρμάνι με το όνομα Ayios Efraim και ένα γλυκό Moscato.",
+            "Τον Ιούλιο του 2025 η Cyprus Mail έδινε τιμές φιάλης από 6,95 € για το Xynisteri και το ροζέ Shiraz έως 14,25 € για το Mataro."
+          ]
+        },
+        {
+          "h": "Επίσκεψη και διαμονή",
+          "p": [
+            "Η καταχώριση του Wiz Guide περιγράφει γευσιγνωσίες όλης της γκάμας σε μια ηλιόλουστη αυλή ανάμεσα σε λόφους, με πιατέλες αλλαντικών, τυριών και φρούτων, μερικά φτιαγμένα στο ίδιο το οινοποιείο. Ο ιστότοπος του οινοποιείου προσφέρει επίσης ξεναγήσεις, επισκέψεις στον αμπελώνα, εκδηλώσεις, πρόγραμμα υιοθεσίας κλήματος και λέσχη κρασιού.",
+            "Πάνω από το οινοποιείο υπάρχουν τρία διαμερίσματα: ένα τεσσάρων υπνοδωματίων για οκτώ άτομα, ένα στούντιο και ένα ενός υπνοδωματίου με ιδιωτικό υδρομασάζ, όλα με θέα στην κοιλάδα της Έζουσας, που κλείνονται μέσω Airbnb. Η ελάχιστη διαμονή είναι τρεις νύχτες, η κοινή πισίνα λειτουργεί από Μάιο έως Οκτώβριο, και κάθε κράτηση περιλαμβάνει ξενάγηση και γευσιγνωσία με πιατέλα. Το προφίλ του οινοποιείου στο Instagram δίνει κάθε μέρα 11:00 έως 18:00 (Δεκέμβριος 2026), ενώ οι καταχωρίσεις δίνουν Δευτέρα έως Σάββατο από τις 09:00, με κλείσιμο στις 15:30 ή στις 17:00, οπότε τηλεφωνήστε στο 26 722777 πριν πάτε."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το οινοποιείο βρίσκεται στην οδό Archangelou Michael 33 στη Λεμώνα, στον οινικό δρόμο «Βουνί Παναγιάς – Αμπελίτη». Το Makarounas στη Λετύμβου απέχει περίπου 4 χλμ. σε ευθεία γραμμή, και το Ezousa Winery στην Κανναβιού είναι στον ίδιο δρόμο. Αν μένετε στον επάνω όροφο, κανείς δεν χρειάζεται να οδηγήσει μετά τη γευσιγνωσία."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Άπλωμα κομπόστ ανάμεσα στις σειρές των φθινοπωρινών κλημάτων μετά τον τρύγο, με λόφους στο βάθος.",
+        "DejUo3ajsug": "Μακριές πράσινες σειρές κλημάτων σε ανοιχτόχρωμο χώμα κάτω από έναν θαμνώδη λόφο, την εποχή του τρύγου."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει τον βιολογικό αμπελώνα του στον τρύγο και στα τέλη του φθινοπώρου, όταν απλώνεται κομπόστ ανάμεσα στις σειρές.",
+      "faq": [
+        {
+          "q": "Είναι βιολογικά τα κρασιά Tsangarides;",
+          "a": "Το κτήμα καλλιεργείται βιολογικά, και οι περισσότερες ετικέτες είναι βιολογικές, σύμφωνα με το οινοποιείο και την Cyprus Mail."
+        },
+        {
+          "q": "Μπορώ να μείνω στο Tsangarides Winery;",
+          "a": "Ναι. Τα τρία διαμερίσματα πάνω από το οινοποιείο κλείνονται μέσω Airbnb, με ελάχιστη διαμονή τρεις νύχτες, και περιλαμβάνουν ξενάγηση και γευσιγνωσία."
+        },
+        {
+          "q": "Είναι το Tsangarides ανοιχτό τις Κυριακές;",
+          "a": "Το προφίλ στο Instagram δίνει κάθε μέρα 11:00–18:00 (Δεκέμβριος 2026), αλλά οι καταχωρίσεις μόνο Δευτέρα έως Σάββατο. Τηλεφωνήστε στο 26 722777 για να επιβεβαιώσετε το ωράριο."
+        },
+        {
+          "q": "Υπάρχει φαγητό με τη γευσιγνωσία;",
+          "a": "Ναι, πιατέλες με αλλαντικά, τυριά και φρούτα, μερικά φτιαγμένα στο οινοποιείο."
+        }
+      ]
+    },
+    "he": {
+      "place": "למונה, עמק אזוסה, וואוני פנאגיאס – אמבליטיס",
+      "kicker": "יקב משפחתי אורגני בלמונה, עם טעימות בחצר שטופת שמש ודירות בקומה העליונה",
+      "seoTitle": "Tsangarides Winery, למונה: יין אורגני, טעימות ולינה",
+      "desc": "Tsangarides Winery בלמונה, פאפוס: יקב משפחתי אורגני מ־2005 עם טעימות ומגשים, סיורים במרתף ודירות לינה מעל היקב.",
+      "lead": "אנגלוס צנגרידס ייסד את היקב הזה בלמונה ב־2005, על כרמים שמשפחתו מעבדת כבר דורות, והיום האחוזה מעובדת בחקלאות אורגנית. טועמים בחצר מוקפת גבעות, עם מגשי גבינות ונקניקים, ואפשר ללון באחת משלוש הדירות שמעל היקב, שבהן סיור וטעימה כלולים.",
+      "visits": "טעימות עם מגשים, סיורים, אירועים ודירות ללינה",
+      "hours": "כל יום 11:00–18:00 (פרופיל האינסטגרם, דצמבר 2026); באינדקסים מופיעים הימים שני–שבת 09:00–15:30 או 09:00–17:00, סגור בימי ראשון (OSM ו־Wiz Guide); כדאי להתקשר מראש",
+      "price": "",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "אנגלוס צנגרידס הקים את היקב ב־2005 בלמונה, כפר בעמק אזוסה, כדי לייצר יין מהכרמים שסבו ואביו נטעו וטיפחו. היקב מדבר על חמישה דורות של חקלאות וייצור יין במשפחה. ביולי 2025 תיאר אותו ה־Cyprus Mail כיינן צעיר שהפך לאחד השמות המבוססים של אזור היין של פאפוס.",
+            "האחוזה מעובדת בחקלאות אורגנית, והיקב מכנה אותה אחוזת הכרמים האורגנית הגדולה ביותר בקפריסין."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "לפי ה־Cyprus Mail, ליקב 12 הקטרים של כרמים אורגניים ורוב התוויות שלו אורגניות; המספרים משתנים בין המקורות. בין הזנים: Xynisteri, Vasilissa ו־Chardonnay ללבנים, Maratheftiko, Mataro (Mourvèdre) ו־Cabernet Sauvignon לאדומים, ו־Shiraz לרוזה. יש גם בלנד אדום בשם Ayios Efraim ו־Moscato מתוק.",
+            "ביולי 2025 פרסם ה־Cyprus Mail מחירי בקבוקים מ־€6.95 ל־Xynisteri ולרוזה מ־Shiraz ועד €14.25 ל־Mataro."
+          ]
+        },
+        {
+          "h": "ביקור ולינה",
+          "p": [
+            "בדף של The Wiz Guide מתוארות טעימות של כל הסדרה בחצר שטופת שמש ומוקפת גבעות, עם מגשים של נקניקים, גבינות ופירות, חלקם מתוצרת המקום. באתר היקב מוצעים גם סיורים, ביקורים בכרם, אירועים, תוכנית „אמצו גפן” ומועדון יין.",
+            "מעל היקב יש שלוש דירות: דירה של ארבעה חדרי שינה לשמונה אנשים, סטודיו ודירת חדר שינה אחד עם ג׳קוזי פרטי, כולן עם נוף לעמק אזוסה ובהזמנה דרך Airbnb. מינימום שלושה לילות, הבריכה המשותפת פתוחה ממאי עד אוקטובר, וכל הזמנה כוללת סיור וטעימה עם מגש. בפרופיל האינסטגרם של היקב מופיע כל יום מ־11:00 עד 18:00 (דצמבר 2026), ובאינדקסים שני עד שבת מ־09:00, עם סגירה ב־15:30 או ב־17:00, אז כדאי להתקשר למספר ⁦26 722777⁩ לפני שיוצאים."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "היקב נמצא ב־Archangelou Michael 33 בלמונה, על דרך היין וואוני פנאגיאס – אמבליטיס. Makarounas בלטימבו נמצא כ־4 ק״מ משם בקו אווירי, ו־Ezousa Winery בקנביו נמצא על אותה דרך. למי שלן בקומה העליונה, אף אחד לא צריך לנהוג אחרי הטעימה."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "מפזרים קומפוסט בין שורות הגפנים בסתיו, אחרי הבציר, ומאחור גבעות.",
+        "DejUo3ajsug": "שורות ארוכות וירוקות של גפנים על אדמה בהירה מתחת לגבעה מכוסה שיחים, בעונת הבציר."
+      },
+      "photosText": "היקב מעלה את הכרם האורגני שלו בבציר ובסוף הסתיו, כשמפזרים קומפוסט בין השורות.",
+      "faq": [
+        {
+          "q": "האם היינות של Tsangarides אורגניים?",
+          "a": "האחוזה מעובדת בחקלאות אורגנית, ורוב התוויות אורגניות, לפי היקב וה־Cyprus Mail."
+        },
+        {
+          "q": "אפשר ללון ב־Tsangarides Winery?",
+          "a": "כן. את שלוש הדירות שמעל היקב מזמינים דרך Airbnb, עם מינימום של שלושה לילות, וסיור וטעימה כלולים."
+        },
+        {
+          "q": "האם Tsangarides פתוח בימי ראשון?",
+          "a": "בפרופיל האינסטגרם מופיע כל יום 11:00–18:00 (דצמבר 2026), אבל באינדקסים מופיעים רק הימים שני עד שבת. כדי לבדוק את השעות, אפשר להתקשר למספר ⁦26 722777⁩."
+        },
+        {
+          "q": "יש אוכל עם הטעימה?",
+          "a": "כן, מגשים של נקניקים, גבינות ופירות, חלקם מתוצרת היקב."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Lemona, dolina rzeki Ezousa, Vouni Panagias – Ambelitis",
+      "kicker": "Ekologiczna rodzinna winiarnia w Lemonie, z degustacjami na słonecznym dziedzińcu i apartamentami na piętrze",
+      "seoTitle": "Tsangarides Winery, Lemona: wina ekologiczne i nocleg",
+      "desc": "Tsangarides Winery w Lemonie koło Pafos: ekologiczna rodzinna winiarnia od 2005 roku, degustacje z deskami przekąsek, zwiedzanie i apartamenty nad winiarnią.",
+      "lead": "Angelos Tsangarides założył tę winiarnię w Lemonie w 2005 roku na winnicach, które jego rodzina uprawia od pokoleń, a dziś posiadłość prowadzona jest ekologicznie. Degustuje się na dziedzińcu otoczonym wzgórzami, z deskami serów i wędlin, a przenocować można w jednym z trzech apartamentów nad winiarnią, gdzie zwiedzanie i degustacja są wliczone.",
+      "visits": "Degustacje z deskami przekąsek, zwiedzanie, wydarzenia i apartamenty na nocleg",
+      "hours": "Codziennie 11:00–18:00 (profil na Instagramie, grudzień 2026); katalogi podają pon.–sob. 09:00–15:30 lub 09:00–17:00, w niedziele zamknięte (OSM i Wiz Guide); zadzwoń wcześniej",
+      "price": "",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Angelos Tsangarides założył winiarnię w 2005 roku w Lemonie, wiosce w dolinie rzeki Ezousa, by robić wino z winnic, które posadzili i pielęgnowali jego dziadek i ojciec. Winiarnia mówi o pięciu pokoleniach rolników i winiarzy w rodzinie. W lipcu 2025 roku Cyprus Mail opisał go jako młodego winiarza, który wyrósł na jedno z uznanych nazwisk regionu winiarskiego Pafos.",
+            "Posiadłość jest uprawiana ekologicznie, a winiarnia nazywa ją największą ekologiczną posiadłością winiarską na Cyprze."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "Według Cyprus Mail winiarnia ma 12 hektarów ekologicznych winnic, a większość jej etykiet to wina ekologiczne; liczby różnią się w zależności od źródła. Wśród szczepów są Xynisteri, Vasilissa i Chardonnay na wina białe, Maratheftiko, Mataro (Mourvèdre) i Cabernet Sauvignon na czerwone oraz Shiraz na różowe. Jest też czerwony kupaż Ayios Efraim i słodkie Moscato.",
+            "W lipcu 2025 roku Cyprus Mail podawał ceny butelek od 6,95 € za Xynisteri i różowe Shiraz do 14,25 € za Mataro."
+          ]
+        },
+        {
+          "h": "Wizyta i nocleg",
+          "p": [
+            "Wpis w Wiz Guide opisuje degustacje całej oferty na słonecznym dziedzińcu otoczonym wzgórzami, z deskami wędlin, serów i owoców, częściowo własnej produkcji. Strona winiarni proponuje też zwiedzanie, wizyty w winnicy, wydarzenia, program adopcji krzewu winorośli i klub wina.",
+            "Nad winiarnią są trzy apartamenty: mieszkanie z czterema sypialniami dla ośmiu osób, studio i mieszkanie z jedną sypialnią i prywatną wanną z hydromasażem, wszystkie z widokiem na dolinę rzeki Ezousa i rezerwowane przez Airbnb. Pobyt trwa co najmniej trzy noce, wspólny basen jest otwarty od maja do października, a każda rezerwacja obejmuje zwiedzanie i degustację z deską przekąsek. Profil winiarni na Instagramie podaje codziennie 11:00–18:00 (grudzień 2026), a katalogi od poniedziałku do soboty od 09:00, do 15:30 lub do 17:00, więc przed wyjazdem zadzwoń pod numer 26 722777."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Winiarnia mieści się przy Archangelou Michael 33 w Lemonie, na szlaku wina Vouni Panagias – Ambelitis. Makarounas w Letymvou leży w linii prostej około 4 km dalej, a Ezousa Winery w Kannaviou jest na tym samym szlaku. Jeśli nocujesz na piętrze, po degustacji nikt nie musi prowadzić."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Rozsypywanie kompostu między rzędami jesiennych winorośli po winobraniu, a w tle wzgórza.",
+        "DejUo3ajsug": "Długie zielone rzędy winorośli na jasnej glebie pod porośniętym zaroślami wzgórzem w czasie winobrania."
+      },
+      "photosText": "Winiarnia publikuje swoją ekologiczną winnicę w czasie winobrania i późną jesienią, gdy między rzędy rozsypuje się kompost.",
+      "faq": [
+        {
+          "q": "Czy wina Tsangarides są ekologiczne?",
+          "a": "Według winiarni i Cyprus Mail posiadłość jest uprawiana ekologicznie, a większość etykiet to wina ekologiczne."
+        },
+        {
+          "q": "Czy w Tsangarides Winery można przenocować?",
+          "a": "Tak. Trzy apartamenty nad winiarnią rezerwuje się przez Airbnb, na co najmniej trzy noce, ze zwiedzaniem i degustacją w cenie."
+        },
+        {
+          "q": "Czy Tsangarides jest otwarta w niedziele?",
+          "a": "Profil na Instagramie podaje codziennie 11:00–18:00 (grudzień 2026), ale katalogi tylko od poniedziałku do soboty. Godziny sprawdź pod numerem 26 722777."
+        },
+        {
+          "q": "Czy do degustacji jest jedzenie?",
+          "a": "Tak, deski wędlin, serów i owoców, częściowo przygotowywanych w winiarni."
+        }
+      ]
+    },
+    "de": {
+      "place": "Lemona, Ezousa-Tal, Vouni Panagias – Ambelitis",
+      "kicker": "Ein Bio-Familienweingut in Lemona, mit Verkostungen in einem sonnigen Hof und Wohnungen darüber",
+      "seoTitle": "Tsangarides Winery, Lemona: Bio-Weine, Verkostung, Zimmer",
+      "desc": "Tsangarides Winery in Lemona bei Paphos: Bio-Familienweingut seit 2005 mit Verkostungen und Platten, Kellerführungen und Ferienwohnungen über dem Weingut.",
+      "lead": "Angelos Tsangarides gründete dieses Weingut 2005 in Lemona auf Weinbergen, die seine Familie seit Generationen bewirtschaftet, und heute wird das Gut ökologisch bewirtschaftet. Verkostet wird in einem von Hügeln umgebenen Hof, mit Platten aus Käse und Wurstwaren, und man kann in einer von drei Wohnungen über dem Weingut übernachten; eine Führung und Verkostung sind dann inklusive.",
+      "visits": "Verkostungen mit Platten, Führungen, Veranstaltungen und Wohnungen zum Übernachten",
+      "hours": "Täglich 11:00–18:00 Uhr (Instagram-Profil, Dez. 2026); Verzeichnisse nennen Mo–Sa 09:00–15:30 oder 09:00–17:00 Uhr, sonntags geschlossen (OSM und Wiz Guide); vorher anrufen",
+      "price": "",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Angelos Tsangarides gründete das Weingut 2005 in Lemona, einem Dorf im Ezousa-Tal, um Wein aus den Weinbergen zu machen, die sein Großvater und sein Vater gepflanzt und gepflegt hatten. Das Weingut spricht von fünf Generationen Landwirtschaft und Weinbereitung in der Familie. Im Juli 2025 beschrieb ihn die Cyprus Mail als jungen Winzer, der zu einem der etablierten Namen der Weinregion Paphos geworden ist.",
+            "Das Gut wird ökologisch bewirtschaftet, und das Weingut bezeichnet es als das größte Bio-Weinbaugut Zyperns."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Laut der Cyprus Mail hat das Weingut 12 Hektar Bio-Weinberge, und die meisten seiner Etiketten sind bio; die Angaben unterscheiden sich je nach Quelle. Zu den Rebsorten gehören Xynisteri, Vasilissa und Chardonnay für Weißweine, Maratheftiko, Mataro (Mourvèdre) und Cabernet Sauvignon für Rotweine und Shiraz für Rosé. Außerdem gibt es eine rote Cuvée namens Ayios Efraim und einen süßen Moscato.",
+            "Im Juli 2025 nannte die Cyprus Mail Flaschenpreise von 6,95 € für den Xynisteri und den Shiraz-Rosé bis 14,25 € für den Mataro."
+          ]
+        },
+        {
+          "h": "Besuch und Übernachtung",
+          "p": [
+            "Der Eintrag bei Wiz Guide beschreibt Verkostungen des ganzen Sortiments in einem sonnigen, von Hügeln umgebenen Hof, mit Platten aus Wurstwaren, Käse und Obst, teils hausgemacht. Die Website des Weinguts bietet außerdem Führungen, Besuche im Weinberg, Veranstaltungen, Rebpatenschaften und einen Weinclub an.",
+            "Über dem Weingut liegen drei Wohnungen: eine Wohnung mit vier Schlafzimmern für acht Personen, ein Studio und eine Wohnung mit einem Schlafzimmer und eigenem Whirlpool, alle mit Blick über das Ezousa-Tal und über Airbnb buchbar. Der Mindestaufenthalt beträgt drei Nächte, der gemeinsame Pool ist von Mai bis Oktober geöffnet, und zu jeder Buchung gehören eine Führung und eine Verkostung mit Platte. Das Instagram-Profil des Weinguts nennt täglich 11:00 bis 18:00 Uhr (Dezember 2026), Verzeichnisse dagegen Montag bis Samstag ab 09:00 Uhr, Schluss um 15:30 oder 17:00 Uhr, also vor dem Besuch unter 26 722777 anrufen."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Das Weingut liegt in der Archangelou Michael 33 in Lemona, an der Weinstraße Vouni Panagias – Ambelitis. Makarounas in Letymvou ist etwa 4 km Luftlinie entfernt, und Ezousa Winery in Kannaviou liegt an derselben Route. Wer oben übernachtet, muss nach der Verkostung nicht mehr fahren."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Nach der Lese wird zwischen den herbstlichen Rebzeilen Kompost ausgebracht, dahinter Hügel.",
+        "DejUo3ajsug": "Lange grüne Rebzeilen auf hellem Boden unter einem buschbewachsenen Hügel zur Lesezeit."
+      },
+      "photosText": "Das Weingut postet seinen Bio-Weinberg zur Lese und im Spätherbst, wenn zwischen den Zeilen Kompost ausgebracht wird.",
+      "faq": [
+        {
+          "q": "Sind die Weine von Tsangarides bio?",
+          "a": "Das Gut wird ökologisch bewirtschaftet, und die meisten Etiketten sind bio, laut Weingut und Cyprus Mail."
+        },
+        {
+          "q": "Kann man bei Tsangarides Winery übernachten?",
+          "a": "Ja. Drei Wohnungen über dem Weingut werden über Airbnb gebucht, mit mindestens drei Nächten Aufenthalt und inklusive Führung und Verkostung."
+        },
+        {
+          "q": "Hat Tsangarides sonntags geöffnet?",
+          "a": "Das Instagram-Profil nennt täglich 11:00–18:00 Uhr (Dezember 2026), Verzeichnisse dagegen nur Montag bis Samstag. Die Zeiten unter 26 722777 erfragen."
+        },
+        {
+          "q": "Gibt es etwas zu essen zur Verkostung?",
+          "a": "Ja, Platten mit Wurstwaren, Käse und Obst, teils im Weingut hergestellt."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Lemona, Ezousadalen, Vouni Panagias – Ambelitis",
+      "kicker": "Ett ekologiskt familjevineri i Lemona, med provningar på en solig innergård och rum på övervåningen",
+      "seoTitle": "Tsangarides Winery, Lemona: ekovin, provningar och boende",
+      "desc": "Tsangarides Winery i Lemona nära Pafos: ekologiskt familjevineri sedan 2005 med provningar och brickor, rundturer i källaren och lägenheter ovanför vineriet.",
+      "lead": "Angelos Tsangarides grundade det här vineriet i Lemona 2005 på vinodlingar som hans familj har brukat i generationer, och i dag odlas gården ekologiskt. Du provar på en innergård omgiven av kullar, med brickor med ost och charkuterier, och du kan bo i en av tre lägenheter ovanför vineriet, där en rundtur och provning ingår.",
+      "visits": "Provningar med brickor, rundturer, evenemang och lägenheter att bo i",
+      "hours": "Alla dagar 11.00–18.00 (Instagramprofilen, december 2026); kataloger anger mån–lör 09.00–15.30 eller 09.00–17.00, stängt söndagar (OSM och Wiz Guide); ring i förväg",
+      "price": "",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Angelos Tsangarides startade vineriet 2005 i Lemona, en by i Ezousadalen, för att göra vin på de vinodlingar som hans farfar och far hade planterat och skött. Vineriet talar om fem generationer av odling och vinmakeri i familjen. I juli 2025 beskrev Cyprus Mail honom som en ung vinmakare som hade vuxit till ett av de etablerade namnen i vinregionen kring Pafos.",
+            "Gården odlas ekologiskt, och vineriet kallar den den största ekologiska vinegendomen på Cypern."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Enligt Cyprus Mail har vineriet 12 hektar ekologiska vinodlingar och de flesta etiketterna är ekologiska; uppgifterna skiljer sig mellan källorna. Druvorna är bland annat Xynisteri, Vasilissa och Chardonnay till de vita vinerna, Maratheftiko, Mataro (Mourvèdre) och Cabernet Sauvignon till de röda och Shiraz till rosén. Det finns också en röd blandning som heter Ayios Efraim och en söt Moscato.",
+            "I juli 2025 listade Cyprus Mail flaskor från 6,95 € för Xynisteri och rosén på Shiraz till 14,25 € för Mataro."
+          ]
+        },
+        {
+          "h": "Besök och boende",
+          "p": [
+            "Katalogposten på Wiz Guide beskriver provningar av hela sortimentet på en solig innergård omgiven av kullar, med brickor med charkuterier, ost och frukt, en del gjort på plats. Vineriets webbplats erbjuder också rundturer, besök i vinodlingen, evenemang, ett program där du kan adoptera en vinstock och en vinklubb.",
+            "Ovanför vineriet finns tre lägenheter: en lägenhet med fyra sovrum för åtta personer, en studio och en lägenhet med ett sovrum och egen bubbelpool, alla med utsikt över Ezousadalen och bokningsbara via Airbnb. Man bor minst tre nätter, den gemensamma poolen är öppen från maj till oktober och i varje bokning ingår en rundtur och provning med bricka. Vineriets Instagramprofil anger alla dagar 11.00–18.00 (december 2026), medan katalogerna anger måndag till lördag från 09.00, med stängning 15.30 eller 17.00, så ring 26 722777 innan du åker."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vineriet ligger på Archangelou Michael 33 i Lemona, på vinrutten Vouni Panagias – Ambelitis. Makarounas i Letymvou ligger ungefär 4 km bort fågelvägen, och Ezousa Winery i Kannaviou ligger på samma rutt. Bor du på övervåningen behöver ingen köra efter provningen."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Kompost sprids mellan raderna av höstliga vinstockar efter skörden, med kullar bakom.",
+        "DejUo3ajsug": "Långa gröna rader av vinstockar på ljus jord nedanför en buskbevuxen kulle vid skördetid."
+      },
+      "photosText": "Vineriet lägger upp sin ekologiska vinodling vid skörden och på senhösten, när kompost sprids mellan raderna.",
+      "faq": [
+        {
+          "q": "Är vinerna från Tsangarides ekologiska?",
+          "a": "Gården odlas ekologiskt, och de flesta etiketterna är ekologiska, enligt vineriet och Cyprus Mail."
+        },
+        {
+          "q": "Kan jag bo på Tsangarides Winery?",
+          "a": "Ja. Tre lägenheter ovanför vineriet bokas via Airbnb; man bor minst tre nätter, och en rundtur och provning ingår."
+        },
+        {
+          "q": "Har Tsangarides öppet på söndagar?",
+          "a": "Instagramprofilen anger alla dagar 11.00–18.00 (december 2026), men katalogerna bara måndag till lördag. Ring 26 722777 och kontrollera tiderna."
+        },
+        {
+          "q": "Serveras det mat till provningen?",
+          "a": "Ja, brickor med charkuterier, ost och frukt, en del gjort på vineriet."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Lemona, valea Ezousa, Vouni Panagias – Ambelitis",
+      "kicker": "O cramă organică de familie în Lemona, cu degustări într-o curte însorită și camere la etaj",
+      "seoTitle": "Tsangarides Winery, Lemona: vin organic, degustări, cazare",
+      "desc": "Tsangarides Winery în Lemona, Paphos: cramă organică de familie din 2005, cu degustări și platouri, tururi ale pivniței și apartamente deasupra cramei.",
+      "lead": "Angelos Tsangarides a fondat această cramă în Lemona în 2005, pe viile pe care familia lui le lucrează de generații, iar domeniul e cultivat acum organic. Degustarea are loc într-o curte înconjurată de dealuri, cu platouri cu brânzeturi și mezeluri, și poți rămâne peste noapte într-unul dintre cele trei apartamente de deasupra cramei, unde un tur și o degustare sunt incluse.",
+      "visits": "Degustări cu platouri, tururi, evenimente și apartamente de închiriat",
+      "hours": "Zilnic 11:00–18:00 (profilul de Instagram, decembrie 2026); cataloagele dau luni–sâmbătă 09:00–15:30 sau 09:00–17:00, închis duminica (OSM și Wiz Guide); sună dinainte",
+      "price": "",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Angelos Tsangarides a înființat crama în 2005 în Lemona, un sat din valea Ezousa, ca să facă vin din viile pe care le plantaseră și le îngrijiseră bunicul și tatăl lui. Crama vorbește de cinci generații de agricultori și vinificatori în familie. În iulie 2025, Cyprus Mail îl descria ca pe un vinificator tânăr care ajunsese unul dintre numele consacrate ale regiunii viticole Paphos.",
+            "Domeniul e cultivat organic, iar crama îl numește cel mai mare domeniu viticol organic din Cipru."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Potrivit Cyprus Mail, crama are 12 hectare de vii organice, iar majoritatea etichetelor ei sunt organice; cifrele diferă de la o sursă la alta. Printre soiuri sunt Xynisteri, Vasilissa și Chardonnay pentru albe, Maratheftiko, Mataro (Mourvèdre) și Cabernet Sauvignon pentru roșii și Shiraz pentru roze. Există și un cupaj roșu numit Ayios Efraim și un Moscato dulce.",
+            "În iulie 2025, Cyprus Mail dădea sticlele de la 6,95 € pentru Xynisteri și roze-ul din Shiraz până la 14,25 € pentru Mataro."
+          ]
+        },
+        {
+          "h": "Vizita și cazarea",
+          "p": [
+            "Fișa Wiz Guide descrie degustări din toată gama într-o curte însorită, înconjurată de dealuri, cu platouri cu mezeluri, brânzeturi și fructe, unele făcute în casă. Site-ul cramei oferă și tururi, vizite în vie, evenimente, un program prin care poți adopta o viță și un club al vinului.",
+            "Deasupra cramei sunt trei apartamente: unul cu patru dormitoare pentru opt persoane, o garsonieră și un apartament cu un dormitor și cadă cu hidromasaj privată, toate cu vedere spre valea Ezousa și rezervate prin Airbnb. Șederea minimă e de trei nopți, piscina comună e deschisă din mai până în octombrie, iar fiecare rezervare include un tur și o degustare cu platou. Profilul de Instagram al cramei dă programul zilnic 11:00–18:00 (decembrie 2026), iar cataloagele, de luni până sâmbătă de la 09:00, cu închidere la 15:30 sau la 17:00, așa că sună la 26 722777 înainte să mergi."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Crama e pe Archangelou Michael 33, în Lemona, pe ruta vinului Vouni Panagias – Ambelitis. Makarounas, în Letymvou, e la circa 4 km în linie dreaptă, iar Ezousa Winery, din Kannaviou, e pe aceeași rută. Dacă stai la etaj, nimeni nu trebuie să conducă după degustare."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Compost împrăștiat printre rândurile de vie toamna, după cules, cu dealuri în fundal.",
+        "DejUo3ajsug": "Rânduri lungi și verzi de vie pe un sol deschis la culoare, sub un deal acoperit de tufișuri, la vremea culesului."
+      },
+      "photosText": "Crama postează via organică la cules și la sfârșitul toamnei, când se împrăștie compost între rânduri.",
+      "faq": [
+        {
+          "q": "Sunt organice vinurile Tsangarides?",
+          "a": "Domeniul e cultivat organic, iar majoritatea etichetelor sunt organice, potrivit cramei și Cyprus Mail."
+        },
+        {
+          "q": "Pot sta peste noapte la Tsangarides Winery?",
+          "a": "Da. Trei apartamente de deasupra cramei se rezervă prin Airbnb, cu o ședere minimă de trei nopți și cu un tur și o degustare incluse."
+        },
+        {
+          "q": "Este Tsangarides deschisă duminica?",
+          "a": "Profilul de Instagram dă programul zilnic 11:00–18:00 (decembrie 2026), dar cataloagele arată doar luni–sâmbătă. Sună la 26 722777 ca să verifici programul."
+        },
+        {
+          "q": "Se servește mâncare la degustare?",
+          "a": "Da, platouri cu mezeluri, brânzeturi și fructe, unele făcute la cramă."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Lemona, vallée de l'Ezousa, Vouni Panagias – Ambelitis",
+      "kicker": "Un domaine familial bio à Lemona, avec dégustations dans une cour ensoleillée et logements à l'étage",
+      "seoTitle": "Tsangarides Winery, Lemona : vins bio, dégustations, séjours",
+      "desc": "Tsangarides Winery à Lemona, Paphos : domaine familial bio depuis 2005, dégustations avec planches, visites de la cave et appartements au-dessus du chai.",
+      "lead": "Angelos Tsangarides a fondé ce domaine à Lemona en 2005, sur des vignes que sa famille cultive depuis des générations, et le domaine est aujourd'hui en agriculture biologique. On déguste dans une cour entourée de collines, avec des planches de fromages et de charcuterie, et l'on peut loger dans l'un des trois appartements au-dessus du domaine, où une visite et une dégustation sont comprises.",
+      "visits": "Dégustations avec planches, visites, événements et appartements à louer",
+      "hours": "Tous les jours, 11 h–18 h (profil Instagram, décembre 2026) ; les annuaires indiquent du lundi au samedi, 9 h–15 h 30 ou 9 h–17 h, fermé le dimanche (OSM et Wiz Guide) ; appelez avant",
+      "price": "",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "Angelos Tsangarides a créé le domaine en 2005 à Lemona, un village de la vallée de l'Ezousa, pour faire du vin avec les vignes que son grand-père et son père avaient plantées et entretenues. Le domaine évoque cinq générations d'agriculteurs et de vignerons dans la famille. En juillet 2025, le Cyprus Mail le décrivait comme un jeune vigneron devenu l'un des noms établis de la région viticole de Paphos.",
+            "Le vignoble est cultivé en bio, et le domaine le présente comme le plus grand domaine viticole biologique de Chypre."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "Selon le Cyprus Mail, le domaine compte 12 hectares de vignes bio et la plupart de ses étiquettes sont bio ; les chiffres varient selon les sources. Les cépages comprennent le Xynisteri, le Vasilissa et le Chardonnay pour les blancs, le Maratheftiko, le Mataro (Mourvèdre) et le Cabernet Sauvignon pour les rouges, et le Shiraz pour le rosé. Il y a aussi un assemblage rouge baptisé Ayios Efraim et un Moscato doux.",
+            "En juillet 2025, le Cyprus Mail indiquait des bouteilles allant de 6,95 € pour le Xynisteri et le rosé de Shiraz à 14,25 € pour le Mataro."
+          ]
+        },
+        {
+          "h": "Visiter et séjourner",
+          "p": [
+            "La fiche du Wiz Guide décrit des dégustations de toute la gamme dans une cour ensoleillée entourée de collines, avec des planches de charcuterie, de fromages et de fruits, en partie faits maison. Le site du domaine propose aussi des visites, des balades dans les vignes, des événements, un programme d'adoption de pieds de vigne et un club du vin.",
+            "Au-dessus du domaine se trouvent trois appartements : un appartement de quatre chambres pour huit personnes, un studio et un appartement d'une chambre avec jacuzzi privé, tous avec vue sur la vallée de l'Ezousa et réservables sur Airbnb. Les séjours sont de trois nuits minimum, la piscine commune est ouverte de mai à octobre, et chaque réservation comprend une visite et une dégustation avec planche. Le profil Instagram du domaine indique tous les jours de 11 h à 18 h (décembre 2026), les annuaires du lundi au samedi à partir de 9 h, avec fermeture à 15 h 30 ou 17 h : appelez le 26 722777 avant d'y aller."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Le domaine est à l'adresse Archangelou Michael 33, à Lemona, sur la route des vins Vouni Panagias – Ambelitis. Makarounas, à Letymvou, est à environ 4 km à vol d'oiseau, et Ezousa Winery, à Kannaviou, est sur la même route. Si vous logez sur place, personne n'a besoin de conduire après la dégustation."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Du compost épandu entre les rangs de vigne à l'automne, après les vendanges, avec des collines en arrière-plan.",
+        "DejUo3ajsug": "De longs rangs de vigne verts sur une terre claire, au pied d'une colline broussailleuse, au moment des vendanges."
+      },
+      "photosText": "Le domaine publie son vignoble bio au moment des vendanges et à la fin de l'automne, quand on épand du compost entre les rangs.",
+      "faq": [
+        {
+          "q": "Les vins de Tsangarides sont-ils bio ?",
+          "a": "Le vignoble est cultivé en bio, et la plupart des étiquettes sont bio, selon le domaine et le Cyprus Mail."
+        },
+        {
+          "q": "Peut-on loger chez Tsangarides Winery ?",
+          "a": "Oui. Trois appartements au-dessus du domaine se réservent sur Airbnb, pour trois nuits minimum, visite et dégustation comprises."
+        },
+        {
+          "q": "Tsangarides est-il ouvert le dimanche ?",
+          "a": "Le profil Instagram indique tous les jours de 11 h à 18 h (décembre 2026), mais les annuaires seulement du lundi au samedi. Appelez le 26 722777 pour vérifier les horaires."
+        },
+        {
+          "q": "Y a-t-il à manger avec la dégustation ?",
+          "a": "Oui, des planches de charcuterie, de fromages et de fruits, en partie faits au domaine."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Lemona, Ezousa-völgy, Vouni Panagias – Ambelitis",
+      "kicker": "Ökológiai családi pincészet Lemona faluban, kóstolókkal egy napfényes udvaron és szobákkal az emeleten",
+      "seoTitle": "Tsangarides Winery, Lemona: bioborok, kóstolók, szállás",
+      "desc": "A Tsangarides Winery Lemona faluban, Páfosz mellett: ökológiai családi pincészet 2005 óta, kóstolók hidegtállal, pincetúrák és apartmanok a pincészet fölött.",
+      "lead": "Angelos Tsangarides 2005-ben alapította ezt a pincészetet Lemona faluban, olyan szőlőkön, amelyeket családja nemzedékek óta művel, és a birtokon ma ökológiai gazdálkodás folyik. A kóstoló dombokkal körülvett udvaron zajlik, sajt- és felvágotttálakkal, és meg is lehet szállni a pincészet fölötti három apartman egyikében; a szállás egy túrát és egy kóstolót is tartalmaz.",
+      "visits": "Kóstolók hidegtálakkal, túrák, rendezvények és apartmanok",
+      "hours": "Minden nap 11:00–18:00 (Instagram-profil, 2026. december); az adatlapok szerint hétfőtől szombatig 09:00–15:30 vagy 09:00–17:00, vasárnap zárva (OSM és Wiz Guide); előtte érdemes telefonálni",
+      "price": "",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "Angelos Tsangarides 2005-ben hozta létre a pincészetet Lemona faluban, az Ezousa-völgyben, hogy a nagyapja és apja által telepített és gondozott szőlőkből készítsen bort. A pincészet öt nemzedéknyi családi gazdálkodásról és borkészítésről beszél. 2025 júliusában a Cyprus Mail fiatal borászként írta le, aki a páfoszi borvidék egyik ismert nevévé nőtte ki magát.",
+            "A birtokon ökológiai gazdálkodás folyik, és a pincészet Ciprus legnagyobb ökológiai szőlőbirtokának nevezi."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A Cyprus Mail szerint a pincészetnek 12 hektár ökológiai szőlője van, és címkéinek többsége bio; a források eltérő számokat adnak meg. A fehérborokhoz Xynisteri, Vasilissa és Chardonnay, a vörösekhez Maratheftiko, Mataro (Mourvèdre) és Cabernet Sauvignon, a rozéhoz Shiraz szőlőt használnak. Van egy Ayios Efraim nevű vörös házasítás és egy édes Moscato is.",
+            "2025 júliusában a Cyprus Mail a palackokat a Xynisteri és a Shiraz rozé 6,95 €-s árától a Mataro 14,25 €-s áráig sorolta fel."
+          ]
+        },
+        {
+          "h": "Látogatás és szállás",
+          "p": [
+            "A Wiz Guide adatlapja szerint a teljes kínálatot egy napfényes, dombokkal körülvett udvaron lehet megkóstolni, felvágottakból, sajtokból és gyümölcsökből álló tálakkal, amelyek egy része házi készítésű. A pincészet honlapja túrákat, szőlőlátogatást, rendezvényeket, tőkeörökbefogadási programot és borklubot is kínál.",
+            "A pincészet fölött három apartman van: egy négy hálószobás lakás nyolc főnek, egy stúdió és egy egy hálószobás lakás saját pezsgőfürdővel, mindegyik az Ezousa-völgyre néz, és az Airbnb-n foglalható. Legalább három éjszakára lehet szállást foglalni, a közös medence májustól októberig van nyitva, és minden foglaláshoz jár egy túra és egy kóstoló hidegtállal. A pincészet Instagram-profilja szerint minden nap 11:00 és 18:00 között van nyitva (2026. december), az adatlapok szerint viszont hétfőtől szombatig 09:00-tól, 15:30-ig vagy 17:00-ig, ezért indulás előtt telefonáljon: 26 722777."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A pincészet Lemona faluban, az Archangelou Michael 33. szám alatt található, a Vouni Panagias – Ambelitis borúton. A Letymvou faluban működő Makarounas légvonalban körülbelül 4 km-re van, a Kannaviou faluban álló Ezousa Winery pedig ugyanezen a borúton fekszik. Ha az emeleten száll meg, a kóstoló után senkinek sem kell vezetnie."
+          ]
+        }
+      ],
+      "posts": {
+        "DgXsDQ7s1FE": "Komposztot terítenek az őszi szőlősorok közé a szüret után, háttérben dombokkal.",
+        "DejUo3ajsug": "Hosszú zöld szőlősorok világos talajon, egy bozótos domb alatt, szüret idején."
+      },
+      "photosText": "A pincészet az ökológiai szőlőjét posztolja szüretkor és késő ősszel, amikor komposztot terítenek a sorok közé.",
+      "faq": [
+        {
+          "q": "Ökológiai termesztésűek a Tsangarides borai?",
+          "a": "A pincészet és a Cyprus Mail szerint a birtokon ökológiai gazdálkodás folyik, és a címkék többsége bio."
+        },
+        {
+          "q": "Meg lehet szállni a Tsangarides pincészetben?",
+          "a": "Igen. A pincészet fölötti három apartman az Airbnb-n foglalható, legalább három éjszakára, és a szállás egy túrát és egy kóstolót is tartalmaz."
+        },
+        {
+          "q": "Nyitva van a Tsangarides vasárnap?",
+          "a": "Az Instagram-profil szerint minden nap 11:00 és 18:00 között van nyitva (2026. december), az adatlapok viszont csak hétfőtől szombatig mutatnak nyitvatartást. A pontos időpontokért telefonáljon: 26 722777."
+        },
+        {
+          "q": "Van étel a kóstolóhoz?",
+          "a": "Igen, felvágottakból, sajtokból és gyümölcsökből álló tálak, amelyek egy része a pincészetben készül."
         }
       ]
     }

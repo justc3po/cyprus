@@ -149,7 +149,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
 </Base>
 <style>
   .closed-note { margin: 10px 0 0; max-width: 70ch }
-  .filters { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 64px; z-index: 5 }
+  .filters { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 4px); z-index: 5 }
   .filters[hidden] { display: none }
   .frow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
   .flabel { font: 800 12px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); min-width: 54px }
@@ -160,7 +160,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
   .region h2 { margin: 18px 0 12px }
   .region[hidden], .spot[hidden] { display: none }
   .spots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 16px; align-items: start }
-  .spot { display: flex; flex-direction: column; gap: 8px; scroll-margin-top: 180px }
+  .spot { display: flex; flex-direction: column; gap: 8px; scroll-margin-top: calc(var(--hdr) + 120px) }
   .spot h3 { font: 700 23px/1.2 var(--font-display); margin: 0 }
   .spot h4 { font: 800 12px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 4px 0 0 }
   .spot p { margin: 0; font-size: 15px; line-height: 1.5 }

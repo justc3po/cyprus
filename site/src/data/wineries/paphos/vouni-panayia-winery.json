@@ -28,7 +28,22 @@
   "site": "https://www.vounipanayiawinery.com/",
   "phone": "+357 26 722770",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DdKAe2ZjFMH",
+      "by": "vounipanayia",
+      "date": "2026-09-11",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Da20OePjN6q",
+      "by": "vounipanayia",
+      "date": "2026-07-16",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -113,8 +128,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DdKAe2ZjFMH": "A guide pointing out the old mountain vines to a group of visitors at sunset above Panayia.",
+        "Da20OePjN6q": "A bottle of the winery's oak-aged Mavro rosé standing on stony ground in front of green vines."
+      },
+      "photosText": "The winery posts a sunset walk among its mountain vines with visitors and its own rosé set among the vines.",
       "faq": [
         {
           "q": "Do I need to book at Vouni Panayia?",
@@ -131,6 +149,564 @@
         {
           "q": "Is there food?",
           "a": "Each tasting comes with local goat cheese, and you can order a platter of local products."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Пано-Панагия, Вуни-Панагиас – Амбелитис, виноградники на высоте 900–1150 м",
+      "kicker": "Семейная горная винодельня в Панагии, которая делает вино только из кипрских сортов",
+      "seoTitle": "Vouni Panayia Winery, Панагия: дегустации и виноградники",
+      "desc": "Vouni Panayia Winery в Пано-Панагии, Пафос: семейная винодельня с 1987 года, только кипрские сорта; дегустации, сырные тарелки и экскурсии по виноградникам.",
+      "lead": "Семейная винодельня на въезде в Пано-Панагию, высоко в холмах Пафоса, основанная в 1987 году и названная по винодельческому району Вуни-Панагиас вокруг неё. Она работает только с кипрскими сортами — от Xynisteri и Mavro до более редких Promara, Spourtiko и Giannoudi. К дегустации подают местный козий сыр, можно добавить прогулку по виноградникам; бронируйте заранее.",
+      "visits": "Дегустации с козьим сыром, экскурсии по виноградникам и погребу; бронируйте заранее",
+      "hours": "Пн–чт и сб–вс 10:00–15:30, только по записи (карточка Wiz Guide, проверено в декабре 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Андреас Кириакидис открыл винодельню в 1987 году после многих лет работы в государственном Департаменте виноградарства и энологии; Discover Cyprus Wine называет её первой частной региональной винодельней Кипра. Это по-прежнему семейное дело: в 2025 году Cyprus Mail писала, что Андреас ведёт его с тремя сыновьями, которые учились энологии и гостиничному делу.",
+            "На каждой этикетке — фотографии и рисунки греческих художников, которые рассказывают историю из жизни семьи или о местном пейзаже; пояснение дано на обороте бутылки."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "Vouni Panayia называет себя единственной винодельней Кипра, которая выращивает и перерабатывает только собственные сорта острова. По данным Cyprus Mail, её 12 гектаров виноградников лежат на высоте от 900 до 1150 м и дают Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko и Xynisteri, а Vasilissa и Morokanella идут в вина малых партий.",
+            "Кроме основной линейки белых, розового и красных вин, винодельня каждый год делает небольшую серию микровинификаций."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "Карточка Wiz Guide описывает три варианта дегустации, каждый с традиционным козьим сыром, и тарелку местных продуктов, которую можно добавить. Можно также забронировать экскурсию по виноградникам с дегустацией на открытом воздухе, а в плохую погоду — дегустацию старых урожаев в погребе. Cyprus Mail упоминает двухчасовую экскурсию по виноградникам в зоне PDO Vouni Panayia и экскурсию по винодельне с подземным погребом.",
+            "Часы работы в источниках расходятся. Карточка Wiz Guide даёт понедельник–четверг и субботу–воскресенье, с 10:00 до 15:30, только по записи; Choose Your Cyprus — ежедневно с 09:00 до 16:30 и пишет, что винодельня открыта круглый год. Перед поездкой позвоните по номеру 26 722770. Нынешних цен на дегустации ни один из этих источников не называет."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Винодельня находится по адресу Archbishop Makarios III Avenue 60, на въезде в Пано-Панагию, на винном маршруте Вуни-Панагиас – Амбелитис. На том же маршруте — Kolios Winery у Статоса-Агиос Фотиоса и Ezousa в Каннавиу. Если собираетесь дегустировать больше чем в одной, договоритесь, кто будет за рулём и не будет пить, или возьмите такси."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Гид показывает группе гостей старые горные лозы на закате над Панагией.",
+        "Da20OePjN6q": "Бутылка выдержанного в дубе розового из Mavro этой винодельни стоит на каменистой земле перед зелёными лозами."
+      },
+      "photosText": "Винодельня выкладывает прогулку с гостями среди своих горных лоз на закате и бутылку своего розового среди лоз.",
+      "faq": [
+        {
+          "q": "Нужно ли записываться в Vouni Panayia?",
+          "a": "Да. В карточке Wiz Guide сказано, что нужна запись. Звоните по номеру 26 722770."
+        },
+        {
+          "q": "Какие сорта использует Vouni Panayia?",
+          "a": "Только кипрские: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko и Giannoudi."
+        },
+        {
+          "q": "Можно ли погулять по виноградникам?",
+          "a": "Да, винодельня предлагает экскурсии по виноградникам с дегустацией на открытом воздухе; Cyprus Mail упоминает двухчасовую экскурсию. Бронируйте её заранее."
+        },
+        {
+          "q": "Есть ли еда?",
+          "a": "К каждой дегустации подают местный козий сыр, а ещё можно заказать тарелку местных продуктов."
+        }
+      ]
+    },
+    "el": {
+      "place": "Πάνω Παναγιά, Βουνί Παναγιάς – Αμπελίτη, αμπελώνες στα 900–1.150 μ.",
+      "kicker": "Οικογενειακό ορεινό οινοποιείο στην Παναγιά που φτιάχνει κρασί μόνο από κυπριακές ποικιλίες",
+      "seoTitle": "Vouni Panayia Winery, Παναγιά: γευσιγνωσίες και αμπελώνες",
+      "desc": "Vouni Panayia Winery, Πάνω Παναγιά Πάφου: οικογενειακό οινοποιείο από το 1987, μόνο με κυπριακές ποικιλίες, γευσιγνωσίες, πιατέλες τυριών και ξεναγήσεις.",
+      "lead": "Οικογενειακό οινοποιείο στην είσοδο της Πάνω Παναγιάς, ψηλά στους λόφους της Πάφου, που ιδρύθηκε το 1987 και πήρε το όνομά του από την οινική περιοχή Βουνί Παναγιάς γύρω του. Δουλεύει μόνο με κυπριακές ποικιλίες, από Xynisteri και Mavro ως τις πιο σπάνιες Promara, Spourtiko και Giannoudi. Οι γευσιγνωσίες συνοδεύονται από ντόπιο κατσικίσιο τυρί, και μπορείτε να προσθέσετε μια βόλτα στους αμπελώνες· κλείστε από πριν.",
+      "visits": "Γευσιγνωσίες με κατσικίσιο τυρί, ξεναγήσεις σε αμπελώνες και κάβα· κλείστε από πριν",
+      "hours": "Δευτ.–Πέμ. και Σάβ.–Κυρ. 10:00–15:30, απαραίτητη κράτηση (καταχώριση Wiz Guide, έλεγχος Δεκέμβριος 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Ο Ανδρέας Κυριακίδης ξεκίνησε το οινοποιείο το 1987, μετά από χρόνια στο κυβερνητικό Τμήμα Αμπελουργίας και Οινολογίας· το Discover Cyprus Wine το αποκαλεί το πρώτο ιδιωτικό περιφερειακό οινοποιείο της Κύπρου. Παραμένει οικογενειακή επιχείρηση: το 2025 η Cyprus Mail περιέγραφε τον Ανδρέα να το διευθύνει μαζί με τους τρεις γιους του, που σπούδασαν οινολογία και φιλοξενία.",
+            "Κάθε ετικέτα έχει φωτογραφίες και σχέδια Ελλήνων καλλιτεχνών που αφηγούνται μια ιστορία από την οικογένεια ή το τοπίο, εξηγημένη στο πίσω μέρος της φιάλης."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Το Vouni Panayia αναφέρει ότι είναι το μόνο οινοποιείο της Κύπρου που καλλιεργεί και οινοποιεί αποκλειστικά τις ποικιλίες του νησιού. Σύμφωνα με την Cyprus Mail, τα 12 εκτάρια αμπελώνων του βρίσκονται στα 900 έως 1.150 μ. και δίνουν Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko και Xynisteri, με Vasilissa και Morokanella σε κρασιά μικρών παρτίδων.",
+            "Εκτός από την κανονική γκάμα με λευκά, ένα ροζέ και ερυθρά, το οινοποιείο φτιάχνει κάθε χρόνο μια μικρή σειρά από μικροοινοποιήσεις."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Η καταχώριση του Wiz Guide περιγράφει τρεις επιλογές γευσιγνωσίας, καθεμία με παραδοσιακό κατσικίσιο τυρί, και μια πιατέλα τοπικών προϊόντων που μπορείτε να προσθέσετε. Μπορείτε επίσης να κλείσετε ξενάγηση στους αμπελώνες με γευσιγνωσία στο ύπαιθρο ή, όταν ο καιρός είναι κακός, γευσιγνωσία παλαιότερων σοδειών στην κάβα. Η Cyprus Mail αναφέρει μια δίωρη ξενάγηση στους αμπελώνες της ζώνης ΠΟΠ Βουνί Παναγιάς και μια ξενάγηση στο οινοποιείο που περιλαμβάνει την υπόγεια κάβα.",
+            "Το ωράριο διαφέρει από πηγή σε πηγή. Η καταχώριση του Wiz Guide δίνει Δευτέρα έως Πέμπτη και Σάββατο έως Κυριακή, 10:00 έως 15:30, με απαραίτητη κράτηση· το Choose Your Cyprus δίνει κάθε μέρα 09:00 έως 16:30 και λέει ότι είναι ανοιχτό όλο τον χρόνο. Τηλεφωνήστε στο 26 722770 πριν πάτε. Καμία από αυτές τις πηγές δεν δίνει τρέχουσες τιμές γευσιγνωσίας."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το οινοποιείο βρίσκεται στη διεύθυνση Archbishop Makarios III Avenue 60, στην είσοδο της Πάνω Παναγιάς, στον οινικό δρόμο «Βουνί Παναγιάς – Αμπελίτη». Το Kolios Winery κοντά στον Στατό-Άγιο Φώτιο και το Ezousa στην Κανναβιού είναι στον ίδιο δρόμο. Αν σκοπεύετε να κάνετε γευσιγνωσία σε περισσότερα από ένα, ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει ή πάρτε ταξί."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Ένας ξεναγός δείχνει τα παλιά ορεινά κλήματα σε μια ομάδα επισκεπτών στο ηλιοβασίλεμα, πάνω από την Παναγιά.",
+        "Da20OePjN6q": "Μια φιάλη από το ροζέ Mavro του οινοποιείου, παλαιωμένο σε δρύινο βαρέλι, όρθια σε πετρώδες έδαφος μπροστά σε πράσινα κλήματα."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει έναν περίπατο με επισκέπτες ανάμεσα στα ορεινά κλήματά του στο ηλιοβασίλεμα και το δικό του ροζέ ανάμεσα στα κλήματα.",
+      "faq": [
+        {
+          "q": "Χρειάζεται κράτηση στο Vouni Panayia;",
+          "a": "Ναι. Η καταχώριση του Wiz Guide αναφέρει ότι η κράτηση είναι απαραίτητη. Τηλεφωνήστε στο 26 722770."
+        },
+        {
+          "q": "Ποιες ποικιλίες χρησιμοποιεί το Vouni Panayia;",
+          "a": "Μόνο κυπριακές: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko και Giannoudi."
+        },
+        {
+          "q": "Μπορώ να περπατήσω στους αμπελώνες;",
+          "a": "Ναι, το οινοποιείο προσφέρει ξεναγήσεις στους αμπελώνες με γευσιγνωσία στο ύπαιθρο· η Cyprus Mail αναφέρει δίωρη ξενάγηση. Κλείστε την από πριν."
+        },
+        {
+          "q": "Υπάρχει φαγητό;",
+          "a": "Κάθε γευσιγνωσία συνοδεύεται από ντόπιο κατσικίσιο τυρί, και μπορείτε να παραγγείλετε πιατέλα τοπικών προϊόντων."
+        }
+      ]
+    },
+    "he": {
+      "place": "פאנו פנאגיה, וואוני פנאגיאס – אמבליטיס, כרמים בגובה 900–1,150 מטר",
+      "kicker": "יקב הררי משפחתי בפנאגיה שמייצר יין רק מזנים קפריסאיים",
+      "seoTitle": "Vouni Panayia Winery, פנאגיה: טעימות וסיורים בכרם",
+      "desc": "Vouni Panayia Winery בפאנו פנאגיה, פאפוס: יקב משפחתי מ־1987 שעובד רק עם זנים קפריסאיים, עם טעימות, מגשי גבינות וסיורים בכרם.",
+      "lead": "יקב משפחתי בכניסה לפאנו פנאגיה, גבוה בגבעות פאפוס, שנוסד ב־1987 וקרוי על שם אזור היין וואוני פנאגיאס שמסביבו. הוא עובד רק עם זני ענבים קפריסאיים, מ־Xynisteri ו־Mavro ועד Promara, Spourtiko ו־Giannoudi הנדירים יותר. הטעימות מגיעות עם גבינת עיזים מקומית, ואפשר להוסיף הליכה בכרמים; כדאי להזמין מראש.",
+      "visits": "טעימות עם גבינת עיזים, סיורים בכרם ובמרתף; כדאי להזמין מראש",
+      "hours": "שני–חמישי ושבת–ראשון 10:00–15:30, חובה להזמין מראש (הדף ב־Wiz Guide, נבדק בדצמבר 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "אנדראס קיריאקידס הקים את היקב ב־1987, אחרי שנים במחלקה הממשלתית לגפנות ולאנולוגיה; Discover Cyprus Wine מכנה אותו היקב האזורי הפרטי הראשון בקפריסין. הוא עדיין עסק משפחתי: ב־2025 תיאר ה־Cyprus Mail את אנדראס מנהל אותו עם שלושת בניו, שלמדו אנולוגיה ואירוח.",
+            "על כל תווית יש צילומים ורישומים של אמנים יוונים שמספרים סיפור מהמשפחה או מהנוף, ומוסבר בגב הבקבוק."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "לפי Vouni Panayia, זה היקב היחיד בקפריסין שמגדל ומייצר יין רק מהזנים של האי עצמו. לפי ה־Cyprus Mail, 12 ההקטרים של הכרמים שלו נמצאים בגובה 900 עד 1,150 מטר ונותנים Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko ו־Xynisteri, ו־Vasilissa ו־Morokanella ביינות של אצוות קטנות.",
+            "מלבד הסדרה הקבועה של לבנים, רוזה ואדומים, היקב מייצר בכל שנה סדרה קצרה של מיקרו־ויניפיקציות."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "בדף של The Wiz Guide מתוארות שלוש אפשרויות טעימה, כל אחת מוגשת עם גבינת עיזים מסורתית, ומגש של מוצרים מקומיים שאפשר להוסיף. אפשר גם להזמין סיור בכרמים עם טעימה בחוץ, או, כשמזג האוויר גרוע, טעימה של בצירים ישנים יותר במרתף. ה־Cyprus Mail מזכיר סיור של שעתיים בכרם באזור כינוי המקור המוגן וואוני פנאגיאס (PDO) וסיור ביקב שכולל את המרתף התת־קרקעי.",
+            "השעות שונות בין המקורות. בדף של The Wiz Guide מופיעים הימים שני עד חמישי ושבת עד ראשון, 10:00 עד 15:30, וחובה להזמין מראש; לפי Choose Your Cyprus הוא פתוח כל יום, 09:00 עד 16:30, כל השנה. כדאי להתקשר למספר ⁦26 722770⁩ לפני שיוצאים. אף אחד מהמקורות האלה לא מציין מחירי טעימות עדכניים."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "היקב נמצא ב־Archbishop Makarios III Avenue 60, בכניסה לפאנו פנאגיה, על דרך היין וואוני פנאגיאס – אמבליטיס. Kolios Winery ליד סטטוס-אגיוס פוטיוס ו־Ezousa בקנביו נמצאים על אותה דרך. אם מתכננים לטעום ביותר מיקב אחד, כדאי לקבוע נהג תורן או לנסוע במונית."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "מדריך מראה לקבוצת מבקרים את גפני ההר הוותיקות בשקיעה, מעל פנאגיה.",
+        "Da20OePjN6q": "בקבוק של הרוזה מ־Mavro של היקב, שיושן בעץ אלון, עומד על קרקע אבנית מול גפנים ירוקות."
+      },
+      "photosText": "היקב מעלה הליכה עם מבקרים בין גפני ההר שלו בשקיעה ואת הרוזה שלו בין הגפנים.",
+      "faq": [
+        {
+          "q": "צריך להזמין מראש ב־Vouni Panayia?",
+          "a": "כן. לפי הדף ב־Wiz Guide חובה להזמין מראש. הטלפון: ⁦26 722770⁩."
+        },
+        {
+          "q": "באילו זנים Vouni Panayia משתמש?",
+          "a": "רק בזנים קפריסאיים: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko ו־Giannoudi."
+        },
+        {
+          "q": "אפשר להסתובב בכרמים?",
+          "a": "כן, היקב מציע סיורים בכרם עם טעימה בחוץ; ה־Cyprus Mail מזכיר סיור של שעתיים. צריך להזמין אותו מראש."
+        },
+        {
+          "q": "יש אוכל?",
+          "a": "כל טעימה מגיעה עם גבינת עיזים מקומית, ואפשר להזמין מגש של מוצרים מקומיים."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Pano Panagia, Vouni Panagias – Ambelitis, winnice na wysokości 900–1150 m",
+      "kicker": "Rodzinna górska winiarnia w Panagii, która robi wino wyłącznie z cypryjskich szczepów",
+      "seoTitle": "Vouni Panayia Winery, Panagia: degustacje i winnice",
+      "desc": "Vouni Panayia Winery w Pano Panagia, Pafos: rodzinna winiarnia od 1987 roku, tylko cypryjskie szczepy, degustacje z deskami serów i zwiedzanie winnic.",
+      "lead": "Rodzinna winiarnia przy wjeździe do Pano Panagia, wysoko na wzgórzach Pafos, założona w 1987 roku i nazwana od otaczającego ją regionu winiarskiego Vouni Panagias. Pracuje wyłącznie z cypryjskimi odmianami winorośli, od Xynisteri i Mavro po rzadsze Promarę, Spourtiko i Giannoudi. Do degustacji podaje się lokalny kozi ser, a można też dodać spacer po winnicach; zarezerwuj wcześniej.",
+      "visits": "Degustacje z kozim serem, zwiedzanie winnic i piwnicy; zarezerwuj wcześniej",
+      "hours": "Pon.–czw. i sob.–nd. 10:00–15:30, wymagana rezerwacja (wpis w Wiz Guide, sprawdzono w grudniu 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Andreas Kyriakides założył winiarnię w 1987 roku po latach pracy w rządowym Departamencie Winogrodnictwa i Enologii; Discover Cyprus Wine nazywa ją pierwszą prywatną regionalną winiarnią na Cyprze. Nadal jest to rodzinna firma: w 2025 roku Cyprus Mail opisał, że Andreas prowadzi ją z trzema synami, wykształconymi w enologii i hotelarstwie.",
+            "Na każdej etykiecie są zdjęcia i rysunki greckich artystów, które opowiadają historię z życia rodziny lub z krajobrazu, objaśnioną na odwrocie butelki."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "Vouni Panayia podaje, że jest jedyną winiarnią na Cyprze, która uprawia i przerabia wyłącznie rodzime odmiany wyspy. Według Cyprus Mail jej 12 hektarów winnic leży na wysokości od 900 do 1150 m i daje Mavro, Maratheftiko, Giannoudi, Promarę, Spourtiko i Xynisteri, a Vasilissa i Morokanella trafiają do win z małych partii.",
+            "Oprócz stałej oferty win białych, różowego i czerwonych winiarnia co roku robi krótką serię mikrowinifikacji."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "Wpis w Wiz Guide opisuje trzy warianty degustacji, każdy z tradycyjnym kozim serem, i deskę lokalnych produktów, którą można dobrać. Można też zarezerwować zwiedzanie winnic z degustacją na świeżym powietrzu albo, przy złej pogodzie, degustację starszych roczników w piwnicy. Cyprus Mail wspomina dwugodzinne zwiedzanie winnic w obszarze chronionej nazwy pochodzenia Vouni Panayia i zwiedzanie winiarni z podziemną piwnicą.",
+            "Godziny różnią się w zależności od źródła. Wpis w Wiz Guide podaje od poniedziałku do czwartku oraz od soboty do niedzieli, 10:00–15:30, z wymaganą rezerwacją; Choose Your Cyprus podaje codziennie 09:00–16:30 i pisze, że winiarnia jest otwarta cały rok. Przed wyjazdem zadzwoń pod numer 26 722770. Żadne z tych źródeł nie podaje aktualnych cen degustacji."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Winiarnia mieści się przy Archbishop Makarios III Avenue 60, przy wjeździe do Pano Panagia, na szlaku wina Vouni Panagias – Ambelitis. Kolios Winery koło Statos-Agios Fotios i Ezousa w Kannaviou leżą na tym samym szlaku. Jeśli chcesz degustować w więcej niż jednej, ustalcie, kto prowadzi i nie pije, albo weź taksówkę."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Przewodnik pokazuje grupie gości stare górskie winorośle o zachodzie słońca nad Panagią.",
+        "Da20OePjN6q": "Butelka różowego wina winiarni z Mavro, dojrzewającego w dębie, stoi na kamienistej ziemi przed zielonymi winoroślami."
+      },
+      "photosText": "Winiarnia publikuje spacer z gośćmi wśród swoich górskich winorośli o zachodzie słońca i własne wino różowe ustawione wśród krzewów.",
+      "faq": [
+        {
+          "q": "Czy do Vouni Panayia trzeba rezerwować?",
+          "a": "Tak. Wpis w Wiz Guide podaje, że rezerwacja jest wymagana. Zadzwoń pod numer 26 722770."
+        },
+        {
+          "q": "Jakich szczepów używa Vouni Panayia?",
+          "a": "Wyłącznie odmian cypryjskich: Xynisteri, Promary, Spourtiko, Morokanelli, Vasilissy, Mavro, Maratheftiko i Giannoudi."
+        },
+        {
+          "q": "Czy można pospacerować po winnicach?",
+          "a": "Tak, winiarnia proponuje zwiedzanie winnic z degustacją na świeżym powietrzu; Cyprus Mail wspomina dwugodzinną trasę. Zarezerwuj ją wcześniej."
+        },
+        {
+          "q": "Czy jest coś do jedzenia?",
+          "a": "Do każdej degustacji podaje się lokalny kozi ser, a można też zamówić deskę lokalnych produktów."
+        }
+      ]
+    },
+    "de": {
+      "place": "Pano Panagia, Vouni Panagias – Ambelitis, Weinberge auf 900–1.150 m",
+      "kicker": "Ein Familienweingut in den Bergen von Panagia, das nur zyprische Rebsorten verarbeitet",
+      "seoTitle": "Vouni Panayia Winery, Panagia: Verkostungen, Weinbergtouren",
+      "desc": "Vouni Panayia Winery in Pano Panagia bei Paphos: Familienweingut seit 1987, nur zyprische Rebsorten, Verkostungen mit Käseplatten und Weinbergtouren.",
+      "lead": "Ein Familienweingut am Ortseingang von Pano Panagia, hoch in den Hügeln von Paphos, 1987 gegründet und nach der Weinregion Vouni Panagias ringsum benannt. Es arbeitet nur mit zyprischen Rebsorten, von Xynisteri und Mavro bis zu den selteneren Promara, Spourtiko und Giannoudi. Zu den Verkostungen gibt es regionalen Ziegenkäse, auf Wunsch auch einen Spaziergang durch die Weinberge; vorher buchen.",
+      "visits": "Verkostungen mit Ziegenkäse, Führungen durch Weinberg und Keller; vorher buchen",
+      "hours": "Mo–Do und Sa–So 10:00–15:30 Uhr, Reservierung erforderlich (Eintrag bei Wiz Guide, geprüft im Dez. 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Andreas Kyriakides gründete das Weingut 1987 nach Jahren in der staatlichen Abteilung für Weinbau und Önologie; Discover Cyprus Wine nennt es das erste private regionale Weingut Zyperns. Es ist noch immer ein Familienbetrieb: 2025 beschrieb die Cyprus Mail, wie Andreas es mit seinen drei Söhnen führt, die eine Ausbildung in Önologie und Gastgewerbe haben.",
+            "Jedes Etikett trägt Fotos und Zeichnungen griechischer Künstler, die eine Geschichte aus der Familie oder der Landschaft erzählen, erklärt auf der Rückseite der Flasche."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Vouni Panayia bezeichnet sich als einziges Weingut Zyperns, das ausschließlich die eigenen Sorten der Insel anbaut und keltert. Laut der Cyprus Mail liegen seine 12 Hektar Weinberge auf 900 bis 1.150 m und liefern Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko und Xynisteri, dazu Vasilissa und Morokanella für Weine aus kleinen Chargen.",
+            "Neben dem regulären Sortiment aus Weißweinen, einem Rosé und Rotweinen macht das Weingut jedes Jahr eine kleine Serie von Mikrovinifikationen."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Der Eintrag bei Wiz Guide beschreibt drei Verkostungsvarianten, jeweils mit traditionellem Ziegenkäse, und eine Platte mit regionalen Produkten, die man dazubestellen kann. Man kann auch eine Führung durch die Weinberge mit Verkostung im Freien buchen oder bei schlechtem Wetter eine Verkostung älterer Jahrgänge im Keller. Die Cyprus Mail erwähnt eine zweistündige Weinbergtour im Gebiet der g.U. Vouni Panayia und eine Führung durch das Weingut einschließlich des unterirdischen Kellers.",
+            "Die Zeiten unterscheiden sich je nach Quelle. Der Eintrag bei Wiz Guide nennt Montag bis Donnerstag und Samstag bis Sonntag, 10:00 bis 15:30 Uhr, mit Reservierungspflicht; Choose Your Cyprus nennt täglich 09:00 bis 16:30 Uhr und ganzjährige Öffnung. Vor dem Besuch unter 26 722770 anrufen. Keine dieser Quellen nennt aktuelle Verkostungspreise."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Das Weingut liegt an der Archbishop Makarios III Avenue 60, am Ortseingang von Pano Panagia, an der Weinstraße Vouni Panagias – Ambelitis. Kolios Winery bei Statos-Agios Fotios und Ezousa in Kannaviou liegen an derselben Route. Wer bei mehr als einem Weingut verkosten will, sollte einen Fahrer bestimmen, der nicht trinkt, oder ein Taxi nehmen."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Ein Guide zeigt einer Besuchergruppe bei Sonnenuntergang oberhalb von Panagia die alten Bergreben.",
+        "Da20OePjN6q": "Eine Flasche des im Eichenfass gereiften Mavro-Rosés des Weinguts auf steinigem Boden vor grünen Reben."
+      },
+      "photosText": "Das Weingut postet einen Spaziergang mit Besuchern zwischen seinen Bergreben bei Sonnenuntergang und seinen eigenen Rosé zwischen den Reben.",
+      "faq": [
+        {
+          "q": "Muss man bei Vouni Panayia buchen?",
+          "a": "Ja. Laut dem Eintrag bei Wiz Guide ist eine Reservierung erforderlich. Unter 26 722770 anrufen."
+        },
+        {
+          "q": "Welche Rebsorten verwendet Vouni Panayia?",
+          "a": "Nur zyprische Sorten: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko und Giannoudi."
+        },
+        {
+          "q": "Kann man durch die Weinberge gehen?",
+          "a": "Ja, das Weingut bietet Weinbergtouren mit Verkostung im Freien an; die Cyprus Mail erwähnt eine zweistündige Tour. Vorher buchen."
+        },
+        {
+          "q": "Gibt es etwas zu essen?",
+          "a": "Zu jeder Verkostung gibt es regionalen Ziegenkäse, und man kann eine Platte mit regionalen Produkten bestellen."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Pano Panagia, Vouni Panagias – Ambelitis, vinodlingar på 900–1 150 m",
+      "kicker": "Ett familjevineri i bergen vid Panagia som bara gör vin på cypriotiska druvor",
+      "seoTitle": "Vouni Panayia Winery, Panagia: provningar och rundturer",
+      "desc": "Vouni Panayia Winery i Pano Panagia nära Pafos: familjevineri sedan 1987 som bara använder cypriotiska druvor, med provningar, ostbrickor och vinodlingsturer.",
+      "lead": "Ett familjevineri vid infarten till Pano Panagia, högt upp i bergen kring Pafos, grundat 1987 och uppkallat efter vinregionen Vouni Panagias runt omkring. Det arbetar bara med cypriotiska druvsorter, från Xynisteri och Mavro till de mer sällsynta Promara, Spourtiko och Giannoudi. Till provningarna serveras lokal getost, och du kan lägga till en promenad i vinodlingarna; boka i förväg.",
+      "visits": "Provningar med getost, rundturer i vinodlingen och källaren; boka i förväg",
+      "hours": "Mån–tors och lör–sön 10.00–15.30, bokning krävs (katalogpost på Wiz Guide, kontrollerat december 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Andreas Kyriakides startade vineriet 1987 efter flera år på statens avdelning för vinodling och önologi; Discover Cyprus Wine kallar det det första privata regionala vineriet på Cypern. Det är fortfarande ett familjeföretag: 2025 beskrev Cyprus Mail hur Andreas driver det med sina tre söner, som har utbildat sig inom önologi och besöksnäring.",
+            "Varje etikett har foton och teckningar av grekiska konstnärer som berättar en historia från familjen eller landskapet, och historien förklaras på flaskans baksida."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Vouni Panayia uppger att det är det enda vineriet på Cypern som bara odlar och vinifierar öns egna sorter. Enligt Cyprus Mail ligger dess 12 hektar vinodlingar på 900–1 150 m och ger Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko och Xynisteri, med Vasilissa och Morokanella i viner som görs i små upplagor.",
+            "Förutom det ordinarie sortimentet av vita viner, en rosé och röda viner gör vineriet varje år en kort serie mikrovinifikationer."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "Katalogposten på Wiz Guide beskriver tre provningsalternativ, alla med traditionell getost, och en bricka med lokala produkter som du kan lägga till. Du kan också boka en rundtur i vinodlingarna med provning utomhus, eller, när vädret är dåligt, en provning av äldre årgångar i källaren. Cyprus Mail nämner en två timmar lång rundtur i vinodlingarna inom området med den skyddade ursprungsbeteckningen Vouni Panayia och en rundtur på vineriet som omfattar den underjordiska källaren.",
+            "Öppettiderna skiljer sig mellan källorna. Katalogposten på Wiz Guide anger måndag till torsdag och lördag till söndag, 10.00–15.30, och kräver bokning; Choose Your Cyprus anger alla dagar 09.00–16.30 och säger att det är öppet året runt. Ring 26 722770 innan du åker. Ingen av källorna anger aktuella provningspriser."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vineriet ligger på Archbishop Makarios III Avenue 60, vid infarten till Pano Panagia, på vinrutten Vouni Panagias – Ambelitis. Kolios Winery nära Statos-Agios Fotios och Ezousa i Kannaviou ligger på samma rutt. Om du tänker prova på flera, kom överens om en nykter chaufför eller ta taxi."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "En guide visar en grupp besökare de gamla bergsvinstockarna i solnedgången ovanför Panagia.",
+        "Da20OePjN6q": "En flaska av vineriets ekfatslagrade rosé på Mavro, som står på stenig mark framför gröna vinstockar."
+      },
+      "photosText": "Vineriet lägger upp en promenad med besökare bland sina vinstockar i bergen i solnedgången och sin egen rosé uppställd bland vinstockarna.",
+      "faq": [
+        {
+          "q": "Behöver jag boka på Vouni Panayia?",
+          "a": "Ja. Enligt katalogposten på Wiz Guide krävs bokning. Ring 26 722770."
+        },
+        {
+          "q": "Vilka druvor använder Vouni Panayia?",
+          "a": "Bara cypriotiska sorter: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko och Giannoudi."
+        },
+        {
+          "q": "Kan jag gå i vinodlingarna?",
+          "a": "Ja, vineriet erbjuder rundturer i vinodlingarna med provning utomhus; Cyprus Mail nämner en tur på två timmar. Boka den i förväg."
+        },
+        {
+          "q": "Finns det mat?",
+          "a": "Till varje provning serveras lokal getost, och du kan beställa en bricka med lokala produkter."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Pano Panagia, Vouni Panagias – Ambelitis, vii la 900–1.150 m",
+      "kicker": "O cramă de familie la munte, în Panagia, care face vin doar din soiuri cipriote",
+      "seoTitle": "Vouni Panayia Winery, Panagia: degustări și tururi în vie",
+      "desc": "Vouni Panayia Winery în Pano Panagia, Paphos: cramă de familie din 1987, doar cu soiuri cipriote, cu degustări, platouri cu brânză și tururi în vie.",
+      "lead": "O cramă de familie la intrarea în Pano Panagia, sus pe dealurile din Paphos, fondată în 1987 și numită după regiunea viticolă Vouni Panagias din jurul ei. Lucrează doar cu soiuri cipriote, de la Xynisteri și Mavro la mai rarele Promara, Spourtiko și Giannoudi. Degustările vin cu brânză locală de capră și poți adăuga o plimbare prin vii; rezervă din timp.",
+      "visits": "Degustări cu brânză de capră, tururi prin vie și prin pivniță; rezervă din timp",
+      "hours": "Luni–joi și sâmbătă–duminică 10:00–15:30, rezervare obligatorie (fișa Wiz Guide, verificat în decembrie 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Andreas Kyriakides a pornit crama în 1987, după ani petrecuți la Departamentul de Viticultură și Oenologie al statului; Discover Cyprus Wine o numește prima cramă regională privată din Cipru. E în continuare o afacere de familie: în 2025, Cyprus Mail îl descria pe Andreas conducând-o împreună cu cei trei fii ai lui, care au studiat oenologia și ospitalitatea.",
+            "Fiecare etichetă poartă fotografii și desene ale unor artiști greci care spun o poveste din familie sau din peisaj, explicată pe spatele sticlei."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Vouni Panayia spune că este singura cramă din Cipru care cultivă și vinifică doar soiurile insulei. Potrivit Cyprus Mail, cele 12 hectare de vie se află la 900–1.150 m și dau Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko și Xynisteri, cu Vasilissa și Morokanella în vinuri făcute în loturi mici.",
+            "Pe lângă gama obișnuită de vinuri albe, un roze și vinuri roșii, crama face în fiecare an o serie scurtă de microvinificații."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "Fișa Wiz Guide descrie trei variante de degustare, fiecare servită cu brânză tradițională de capră, și un platou cu produse locale pe care îl poți adăuga. Poți rezerva și un tur prin vii cu degustare în aer liber sau, pe vreme rea, o degustare de recolte mai vechi în pivniță. Cyprus Mail pomenește un tur de două ore prin vii, în zona DOP Vouni Panayia, și un tur al cramei care include pivnița subterană.",
+            "Programul diferă de la o sursă la alta. Fișa Wiz Guide dă luni–joi și sâmbătă–duminică, 10:00–15:30, cu rezervare obligatorie; Choose Your Cyprus dă zilnic 09:00–16:30 și spune că e deschis tot anul. Sună la 26 722770 înainte să mergi. Niciuna dintre aceste surse nu dă prețuri actuale pentru degustări."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Crama e pe Archbishop Makarios III Avenue 60, la intrarea în Pano Panagia, pe ruta vinului Vouni Panagias – Ambelitis. Kolios Winery, lângă Statos-Agios Fotios, și Ezousa, din Kannaviou, sunt pe aceeași rută. Dacă vrei să degusti la mai multe crame, alege dinainte un șofer desemnat sau ia un taxi."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Un ghid arată vițele vechi de munte unui grup de vizitatori, la apus, deasupra satului Panagia.",
+        "Da20OePjN6q": "O sticlă din vinul roze de Mavro al cramei, învechit în stejar, pe un sol pietros, în fața unor vițe verzi."
+      },
+      "photosText": "Crama postează o plimbare la apus cu vizitatori printre vițele ei de munte și propriul roze, așezat printre vițe.",
+      "faq": [
+        {
+          "q": "Trebuie să rezerv la Vouni Panayia?",
+          "a": "Da. Fișa Wiz Guide spune că rezervarea e obligatorie. Sună la 26 722770."
+        },
+        {
+          "q": "Ce soiuri folosește Vouni Panayia?",
+          "a": "Doar soiuri cipriote: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko și Giannoudi."
+        },
+        {
+          "q": "Pot să mă plimb prin vii?",
+          "a": "Da, crama oferă tururi prin vii cu degustare în aer liber; Cyprus Mail pomenește un tur de două ore. Rezervă-l din timp."
+        },
+        {
+          "q": "Se servește mâncare?",
+          "a": "Fiecare degustare vine cu brânză locală de capră și poți comanda un platou cu produse locale."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Pano Panagia, Vouni Panagias – Ambelitis, vignes entre 900 et 1 150 m",
+      "kicker": "Un domaine familial de montagne à Panagia, qui ne fait du vin qu'avec des cépages chypriotes",
+      "seoTitle": "Vouni Panayia, Panagia : dégustations et visite des vignes",
+      "desc": "Vouni Panayia Winery à Pano Panagia, Paphos : domaine familial depuis 1987, uniquement des cépages chypriotes, dégustations, fromage et visites des vignes.",
+      "lead": "Un domaine familial à l'entrée de Pano Panagia, sur les hauteurs de Paphos, fondé en 1987 et baptisé du nom de la région viticole de Vouni Panagias qui l'entoure. Il ne travaille que des cépages chypriotes, du Xynisteri et du Mavro aux plus rares Promara, Spourtiko et Giannoudi. Les dégustations s'accompagnent de fromage de chèvre local, et l'on peut y ajouter une balade dans les vignes ; réservez.",
+      "visits": "Dégustations avec fromage de chèvre, visites des vignes et de la cave ; réservez",
+      "hours": "Du lundi au jeudi et du samedi au dimanche, 10 h–15 h 30, réservation obligatoire (fiche Wiz Guide, vérifié en décembre 2026)",
+      "price": "",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "Andreas Kyriakides a lancé le domaine en 1987 après des années au Département de la viticulture et de l'œnologie de l'État ; Discover Cyprus Wine le présente comme le premier domaine régional privé de Chypre. C'est toujours une affaire de famille : en 2025, le Cyprus Mail décrivait Andreas à sa tête avec ses trois fils, formés à l'œnologie et à l'hôtellerie.",
+            "Chaque étiquette porte des photos et des dessins d'artistes grecs qui racontent une histoire de la famille ou du paysage, expliquée au dos de la bouteille."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "Vouni Panayia se dit le seul domaine de Chypre à ne cultiver et vinifier que les cépages de l'île. Selon le Cyprus Mail, ses 12 hectares de vignes s'étagent entre 900 et 1 150 m et donnent du Mavro, du Maratheftiko, du Giannoudi, du Promara, du Spourtiko et du Xynisteri, avec du Vasilissa et du Morokanella pour des cuvées en petits volumes.",
+            "Outre la gamme habituelle de blancs, d'un rosé et de rouges, le domaine produit chaque année une courte série de micro-vinifications."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "La fiche du Wiz Guide décrit trois formules de dégustation, toutes servies avec du fromage de chèvre traditionnel, et une planche de produits locaux à ajouter. On peut aussi réserver une visite des vignes avec dégustation en plein air, ou, par mauvais temps, une dégustation de vieux millésimes dans la cave. Le Cyprus Mail mentionne une visite de deux heures dans les vignes de l'AOP Vouni Panayia et une visite du domaine qui comprend la cave souterraine.",
+            "Les horaires varient selon les sources. La fiche du Wiz Guide indique du lundi au jeudi et du samedi au dimanche, de 10 h à 15 h 30, réservation obligatoire ; Choose Your Cyprus indique tous les jours de 9 h à 16 h 30 et une ouverture toute l'année. Appelez le 26 722770 avant d'y aller. Aucune de ces sources ne donne de prix de dégustation actuels."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Le domaine est à l'adresse Archbishop Makarios III Avenue 60, à l'entrée de Pano Panagia, sur la route des vins Vouni Panagias – Ambelitis. Kolios Winery, près de Statos-Agios Fotios, et Ezousa, à Kannaviou, sont sur la même route. Si vous comptez déguster dans plusieurs domaines, désignez un conducteur qui ne boit pas ou prenez un taxi."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Un guide montre les vieilles vignes de montagne à un groupe de visiteurs, au coucher du soleil, au-dessus de Panagia.",
+        "Da20OePjN6q": "Une bouteille du rosé de Mavro du domaine, élevé en fût de chêne, posée sur un sol caillouteux devant des vignes vertes."
+      },
+      "photosText": "Le domaine publie une promenade au coucher du soleil avec des visiteurs dans ses vignes de montagne, et son propre rosé posé au milieu des vignes.",
+      "faq": [
+        {
+          "q": "Faut-il réserver chez Vouni Panayia ?",
+          "a": "Oui. La fiche du Wiz Guide indique que la réservation est obligatoire. Appelez le 26 722770."
+        },
+        {
+          "q": "Quels cépages Vouni Panayia utilise-t-il ?",
+          "a": "Uniquement des cépages chypriotes : Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko et Giannoudi."
+        },
+        {
+          "q": "Peut-on se promener dans les vignes ?",
+          "a": "Oui, le domaine propose des visites des vignes avec dégustation en plein air ; le Cyprus Mail mentionne une visite de deux heures. Réservez à l'avance."
+        },
+        {
+          "q": "Y a-t-il à manger ?",
+          "a": "Chaque dégustation est servie avec du fromage de chèvre local, et l'on peut commander une planche de produits locaux."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Pano Panagia, Vouni Panagias – Ambelitis, szőlők 900–1150 m magasan",
+      "kicker": "Családi hegyi pincészet Panagia faluban, amely csak ciprusi szőlőfajtákból készít bort",
+      "seoTitle": "Vouni Panayia Winery, Panagia: kóstolók és szőlőtúrák",
+      "desc": "A Vouni Panayia Winery Pano Panagia faluban, Páfosz mellett: családi pincészet 1987 óta, csak ciprusi fajtákkal, kóstolókkal, sajttálakkal és szőlőtúrákkal.",
+      "lead": "Családi pincészet Pano Panagia falu bejáratánál, magasan a páfoszi dombok között; 1987-ben alapították, és a körülötte fekvő Vouni Panagias borvidékről nevezték el. Kizárólag ciprusi szőlőfajtákkal dolgozik: Xynisteri és Mavro mellett a ritkább Promara, Spourtiko és Giannoudi fajtával is. A kóstolókhoz helyi kecskesajt jár, és séta is kérhető a szőlőkben; foglaljon előre.",
+      "visits": "Kóstolók kecskesajttal, szőlő- és pincetúrák; érdemes előre foglalni",
+      "hours": "Hétfőtől csütörtökig és szombattól vasárnapig 10:00–15:30, foglalás szükséges (Wiz Guide-adatlap, ellenőrizve: 2026. december)",
+      "price": "",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "Andreas Kyriakides 1987-ben indította a pincészetet, miután évekig az állami Szőlészeti és Borászati Osztálynál (Department of Viticulture and Oenology) dolgozott; a Discover Cyprus Wine Ciprus első regionális magánpincészetének nevezi. Ma is családi vállalkozás: 2025-ben a Cyprus Mail azt írta, hogy Andreas három fiával vezeti, akik borászatot és vendéglátást tanultak.",
+            "Minden címkén görög művészek fotói és rajzai szerepelnek, amelyek egy történetet mesélnek el a családról vagy a tájról; ezt a palack hátoldala magyarázza el."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A Vouni Panayia szerint Ciprus egyetlen pincészete, amely kizárólag a sziget saját fajtáit termeszti és dolgozza fel. A Cyprus Mail szerint 12 hektárnyi szőlője 900–1150 m magasan fekszik, és Mavro, Maratheftiko, Giannoudi, Promara, Spourtiko és Xynisteri terem benne, a kis tételben készülő borokhoz pedig Vasilissa és Morokanella.",
+            "A fehérborok, egy rozé és vörösborok állandó kínálata mellett a pincészet minden évben néhány mikrovinifikációs tételt is készít."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "A Wiz Guide adatlapja háromféle kóstolót ír le, mindegyikhez hagyományos kecskesajtot szolgálnak fel, és helyi termékekből álló tál is kérhető hozzá. Foglalható szőlőtúra is kóstolóval a szabadban, rossz idő esetén pedig régebbi évjáratok kóstolója a pincében. A Cyprus Mail egy kétórás szőlőtúrát említ a Vouni Panayia PDO területén, valamint egy pincészeti túrát, amely a föld alatti pincét is érinti.",
+            "A nyitvatartás forrásonként eltér. A Wiz Guide adatlapja hétfőtől csütörtökig és szombattól vasárnapig 10:00 és 15:30 közötti nyitvatartást ad meg, foglalással; a Choose Your Cyprus minden napra 09:00 és 16:30 közötti nyitvatartást közöl, és azt írja, hogy a pincészet egész évben nyitva van. Indulás előtt telefonáljon: 26 722770. Egyik forrás sem közöl aktuális kóstolóárakat."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A pincészet az Archbishop Makarios III Avenue 60. szám alatt található, Pano Panagia falu bejáratánál, a Vouni Panagias – Ambelitis borúton. A Statos-Agios Fotios melletti Kolios Winery és a Kannaviou faluban álló Ezousa ugyanezen a borúton fekszik. Ha több helyen is kóstolni szeretne, egyezzenek meg egy sofőrben, aki nem iszik, vagy menjen taxival."
+          ]
+        }
+      ],
+      "posts": {
+        "DdKAe2ZjFMH": "Egy idegenvezető a régi hegyi tőkéket mutatja egy látogatócsoportnak naplementekor, Panagia fölött.",
+        "Da20OePjN6q": "Egy palack a pincészet tölgyfahordóban érlelt Mavro rozéjából, köves talajon, zöld tőkék előtt."
+      },
+      "photosText": "A pincészet egy naplementés sétát posztol látogatókkal a hegyi szőlői között, valamint a saját rozéját a tőkék között.",
+      "faq": [
+        {
+          "q": "Kell foglalni a Vouni Panayia pincészetbe?",
+          "a": "Igen. A Wiz Guide adatlapja szerint foglalás szükséges. Telefon: 26 722770."
+        },
+        {
+          "q": "Milyen szőlőfajtákat használ a Vouni Panayia?",
+          "a": "Csak ciprusi fajtákat: Xynisteri, Promara, Spourtiko, Morokanella, Vasilissa, Mavro, Maratheftiko és Giannoudi."
+        },
+        {
+          "q": "Lehet sétálni a szőlőkben?",
+          "a": "Igen, a pincészet szőlőtúrákat kínál kóstolóval a szabadban; a Cyprus Mail egy kétórás túrát említ. Előre foglalja le."
+        },
+        {
+          "q": "Van étel?",
+          "a": "Minden kóstolóhoz helyi kecskesajt jár, és helyi termékekből álló tálat is lehet rendelni."
         }
       ]
     }

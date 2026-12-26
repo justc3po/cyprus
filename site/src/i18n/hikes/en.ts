@@ -133,6 +133,8 @@ export const hikesEn = {
       desc: "A 9 km loop from Psilo Dentro above Pano Platres up to the Pouziaris ridge and back, with about 500 m between its lowest and highest points. The first kilometre runs through Calabrian pine; higher up it crosses a dense, tall black pine forest.",
       see: ["Calabrian pine and black pine forest", "Panoramic views towards the south coast from the highest points", "The link to the Kalidonia trail near Psilo Dentro"],
       tip: `${WINTER} The start is where the Platres – Mesa Potamos forest road meets the Moniatis – Platres – Troodos road. Steep ups and downs, no drinking water; best March to November.`,
+      photos: "A hiking club and two walkers post the loop: a group stop at a hilltop shelter, the pine forest and a rocky viewpoint.",
+      posts: { "DgErY1wCPtG": "A big hiking club group under the pines, then resting at a hilltop shelter with a wide view.", "DOLRH06DXAR": "A walker resting on a rock under tall pines and oaks on the forest loop.", "DNQCMHRo5QL": "A hiker beside a jagged rock outcrop, with the hills rolling down towards the coast behind." },
     },
     "madari-ridge-loop": {
       name: "Madari ridge loop",
@@ -174,6 +176,8 @@ export const hikesEn = {
       desc: "A 3 km loop off the road to the Kampos tou Livadiou picnic site, 1.5 km from Troodos Square towards Karvounas. It passes many very old black pines and links with the Livadi and Mnimata Piskopon trails.",
       see: ["Centuries-old black pines", "Juniper thickets", "Views over the Solea valley", "The Kampos tou Livadiou picnic site"],
       tip: `${WINTER} At the start the path crosses forest roads, so follow the signs. No drinking water; best March to November.`,
+      photos: "A local guide's reel of the little gnome houses on the loop, and a walker's view over the pine valleys.",
+      posts: { "DgcaWSQoh5m": "Tiny wooden gnome houses among the pines at Gnomes Hill, a small surprise on the loop.", "DgGFnVrkYe_": "A walker looking out over pine-covered valleys from the trail, with low cloud rolling in." },
     },
     "mnimata-piskopon": {
       name: "Mnimata Piskopon trail",
@@ -188,6 +192,8 @@ export const hikesEn = {
       desc: "A 9 km descent of almost 800 m from the source of the Karkotis river, 1 km before Troodos Square on the Karvounas road, down the valley to the church of Agios Nikolaos tis Stegis. From there you can walk on about 3 km by road to Kakopetria.",
       see: ["The spring of the Karkotis river", "Untouched forest in the Karkotis valley", "The closed chrome mine", "The 11th-century painted church of Agios Nikolaos tis Stegis, a UNESCO site"],
       tip: `${WINTER} A steep one-way descent with frequent stream crossings, so arrange to be picked up below. No drinking water.`,
+      photos: "Walkers post the descent: a rainy reel along the stream bed, the pine-covered ridges and the sunny valley floor.",
+      posts: { "DghOfH_h0zm": "Walkers in rain ponchos picking their way along a rocky stream bed in a misty pine valley.", "DfxEVnciiFF": "Pine-covered ridges and rocky slopes along the valley on the way down towards Agios Nikolaos.", "DQSJ6sNDApZ": "A sunny stony stream valley lined with tall pines, looking down the trail." },
     },
     "prodromos-dam-stavroulia": {
       name: "Prodromos Dam – Stavroulia trail",

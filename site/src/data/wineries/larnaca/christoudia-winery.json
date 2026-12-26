@@ -22,12 +22,27 @@
     "Maratheftiko",
     "Cabernet Sauvignon"
   ],
-  "ig": "",
+  "ig": "christoudia.winery",
   "site": "https://www.christoudia.com/",
   "phone": "+357 99 034828",
   "price": "€",
   "season": "all-year",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DbTSlkMCHCE",
+      "by": "christoudia.winery",
+      "date": "2026-07-27",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Dam3bzMiLX3",
+      "by": "christoudia.winery",
+      "date": "2026-07-10",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "own",
@@ -70,6 +85,12 @@
       "name": "OpenStreetMap: Christoudia Winery (node 5022810522)",
       "url": "https://www.openstreetmap.org/node/5022810522",
       "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Ktima Christoudia on Instagram (profile)",
+      "url": "https://www.instagram.com/christoudia.winery/",
+      "date": "2026-12"
     }
   ],
   "checked": "2026-12-26",
@@ -81,7 +102,7 @@
       "desc": "Ktima Christoudia in Kato Drys, near Lefkara: a family winery since 1992 with tastings from €5, a small museum, platters and a vineyard brunch.",
       "lead": "Yiannis and Alexia Christoudia started making wine from their parents' vineyards in Kato Drys in 1992, and the winery calls itself the closest family winery to Lefkara, 5 km away. A tasting costs €5 to €12 depending on how many wines you try, and you can add a short tour with a small museum of village products, a platter or a vineyard brunch.",
       "visits": "Tastings, tours on request, platters and brunch; booking advised",
-      "hours": "Open daily (site, Mar 2026); OSM lists 09:00–17:00 (checked Dec 2026)",
+      "hours": "Open daily (site, Mar 2026); OSM lists 09:00–17:00 (checked Dec 2026); closed Sundays in August (winery's Instagram post)",
       "price": "Tastings €5 for 2 wines, €8 for 4, €12 for all 9 (site, Dec 2026)",
       "body": [
         {
@@ -101,7 +122,7 @@
           "h": "Visiting",
           "p": [
             "In December 2026 the winery's price list showed tastings of 2 wines for €5, 4 wines for €8 or all 9 for €12. A winery tour costs €5 on request, for at least four people, and includes a small museum of traditional products and a 10-minute behind-the-scenes video. Tastings are booked online; tours by phone on 99 034828 or 99 813075.",
-            "For food there is a brunch at €15 per person, for at least two, with a platter of local products and jams, a salad, a Cypriot shakshuka with wine sausages and eggs, and pancakes; or a platter of village bread, cheese, lountza, olives and shoushoukos for €16 (small) or €30 (large). Platters must be reserved. The winery also hosts weddings, christenings and private events. Its site says it is open daily and advises booking ahead, especially on summer weekends."
+            "For food there is a brunch at €15 per person, for at least two, with a platter of local products and jams, a salad, a Cypriot shakshuka with wine sausages and eggs, and pancakes; or a platter of village bread, cheese, lountza, olives and shoushoukos for €16 (small) or €30 (large). Platters must be reserved. The winery also hosts weddings, christenings and private events. Its site says it is open daily and advises booking ahead, especially on summer weekends. A post on the winery's Instagram says it is closed on Sundays in August."
           ]
         },
         {
@@ -111,8 +132,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DbTSlkMCHCE": "The covered terrace at dusk over the hills, a brunch board with cheese and jams, and a red served at a stone-walled table.",
+        "Dam3bzMiLX3": "A bottle of the winery's dry white Muscat with a glass, crackers and cheese against a stone wall."
+      },
+      "photosText": "The winery posts its terrace over the hills, a brunch board and its wines served on the patio.",
       "faq": [
         {
           "q": "How much is a tasting at Ktima Christoudia?",
@@ -129,6 +153,555 @@
         {
           "q": "How far is it from Lefkara?",
           "a": "About 5 km, roughly 10 minutes' drive. From Larnaca allow about 45 minutes."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Като-Дрис, около 5 км от Лефкары, район Ларнаки",
+      "kicker": "Семейная винодельня в Като-Дрисе, ближайшая к Лефкаре, с дегустациями и бранчем среди виноградников",
+      "seoTitle": "Ktima Christoudia, Като-Дрис: дегустации у Лефкары",
+      "desc": "Ktima Christoudia в Като-Дрисе у Лефкары: семейная винодельня с 1992 года — дегустации от 5 €, небольшой музей, тарелки закусок и бранч среди лоз.",
+      "lead": "Яннис и Алексия Христудиа начали делать вино с виноградников своих родителей в Като-Дрисе в 1992 году, и винодельня называет себя ближайшей к Лефкаре семейной винодельней — до деревни 5 км. Дегустация стоит от 5 до 12 € в зависимости от числа вин, а к ней можно добавить короткую экскурсию с небольшим музеем деревенских продуктов, тарелку закусок или бранч среди виноградников.",
+      "visits": "Дегустации, экскурсии по запросу, тарелки закусок и бранч; лучше записаться",
+      "hours": "Ежедневно (сайт, март 2026); в OSM указано 09:00–17:00 (проверено в декабре 2026); в августе по воскресеньям закрыто (пост винодельни в Instagram)",
+      "price": "Дегустации: 2 вина — 5 €, 4 вина — 8 €, все 9 — 12 € (сайт, декабрь 2026)",
+      "body": [
+        {
+          "h": "Винодельня и её история",
+          "p": [
+            "Яннис и Алексия Христудиа основали винодельню в 1992 году, соединив брак и любовь к вину. Специального образования поначалу у них почти не было: они начали с того, что возделывали виноградники родителей в Като-Дрисе и делали собственное вино. Хозяйство известно также как Ktima Christoudia.",
+            "Сегодня винодельня перерабатывает больше 200 тонн винограда в год, выдерживает вино в десятках дубовых бочек и может разливать до 1000 бутылок в час. Туристический совет Ларнаки называет её одной из двух виноделен региона, которые стоит посетить, а ещё это одна из трёх виноделен на официальном винном маршруте «Горные районы Ларнаки и Никосии»: по данным Cyprus Mail, они находятся в Фармакасе, Като-Дрисе и Лефкаре."
+          ]
+        },
+        {
+          "h": "Вина и сорта",
+          "p": [
+            "В линейке девять вин: белые Xynisteri, Spourtiko и сухой Muscat, Maratheftiko — красное и розовое, Cabernet Sauvignon, красный купаж Armonia, Megas Drys и десертное вино Alexia."
+          ]
+        },
+        {
+          "h": "Посещение",
+          "p": [
+            "В декабре 2026 года в прайс-листе винодельни были дегустации 2 вин за 5 €, 4 вин за 8 € или всех 9 за 12 €. Экскурсия по винодельне стоит 5 € и проводится по запросу для компании от четырёх человек; в неё входят небольшой музей традиционных продуктов и 10-минутный фильм о том, что происходит за кулисами. Дегустации бронируют онлайн, экскурсии — по телефону 99 034828 или 99 813075.",
+            "Из еды есть бранч за 15 € с человека, минимум на двоих: тарелка местных продуктов и варенья, салат, кипрская шакшука с винными колбасками и яйцами и панкейки. Или тарелка с деревенским хлебом, сыром, лунзой, оливками и сушукосом за 16 € (маленькая) или 30 € (большая). Тарелки нужно заказывать заранее. Винодельня также принимает свадьбы, крестины и частные мероприятия. На сайте сказано, что она открыта ежедневно, и советуют бронировать заранее, особенно на летние выходные. В посте винодельни в Instagram сказано, что в августе по воскресеньям она закрыта."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "К винодельне ведут указатели с главной дороги через Като-Дрис; от Лефкары около 5 км, примерно 10 минут по горной дороге. По данным сайта, от Ларнаки до неё около 45 минут, от Лимасола — 40 минут. Ktima Dafermou над долиной Лефкары — примерно в 3 км по прямой. Если в один день две дегустации, возьмите такси или договоритесь, кто будет за рулём и не будет пить."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "Крытая терраса над холмами в сумерках, доска для бранча с сыром и джемами и красное вино, поданное на стол у каменной стены.",
+        "Dam3bzMiLX3": "Бутылка сухого белого Muscat этой винодельни с бокалом, крекерами и сыром на фоне каменной стены."
+      },
+      "photosText": "Винодельня выкладывает террасу над холмами, доску для бранча и свои вина, которые подают во дворике.",
+      "faq": [
+        {
+          "q": "Сколько стоит дегустация в Ktima Christoudia?",
+          "a": "В декабре 2026 года: 5 € за 2 вина, 8 € за 4 вина и 12 € за все 9."
+        },
+        {
+          "q": "Нужно ли записываться?",
+          "a": "Винодельня советует бронировать заранее, особенно на летние выходные. Дегустации бронируют онлайн, экскурсии и тарелки закусок — по телефону."
+        },
+        {
+          "q": "Можно ли поесть на винодельне?",
+          "a": "Да. Есть бранч среди виноградников за 15 € с человека и тарелки местных продуктов от 16 €, и то и другое по предварительному заказу."
+        },
+        {
+          "q": "Далеко ли от Лефкары?",
+          "a": "Около 5 км, примерно 10 минут на машине. Из Ларнаки закладывайте около 45 минут."
+        }
+      ]
+    },
+    "el": {
+      "place": "Κάτω Δρυς, περίπου 5 χλμ. από τα Λεύκαρα, επαρχία Λάρνακας",
+      "kicker": "Οικογενειακό οινοποιείο στην Κάτω Δρυ, το πιο κοντινό στα Λεύκαρα, με γευσιγνωσίες και brunch στο αμπέλι",
+      "seoTitle": "Ktima Christoudia, Κάτω Δρυς: γευσιγνωσίες δίπλα στα Λεύκαρα",
+      "desc": "Ktima Christoudia στην Κάτω Δρυ, κοντά στα Λεύκαρα: οικογενειακό οινοποιείο από το 1992 με γευσιγνωσίες από 5 €, μικρό μουσείο, πιατέλες και brunch στο αμπέλι.",
+      "lead": "Ο Γιάννης και η Αλεξία Χριστούδια άρχισαν να φτιάχνουν κρασί από τα αμπέλια των γονιών τους στην Κάτω Δρυ το 1992, και το οινοποιείο αυτοσυστήνεται ως το πιο κοντινό οικογενειακό οινοποιείο στα Λεύκαρα, σε απόσταση 5 χλμ. Μια γευσιγνωσία κοστίζει από 5 έως 12 €, ανάλογα με το πόσα κρασιά θα δοκιμάσετε, και μπορείτε να προσθέσετε μια σύντομη ξενάγηση με ένα μικρό μουσείο παραδοσιακών προϊόντων του χωριού, μια πιατέλα ή ένα brunch στο αμπέλι.",
+      "visits": "Γευσιγνωσίες, ξεναγήσεις κατόπιν αιτήματος, πιατέλες και brunch· συνιστάται κράτηση",
+      "hours": "Ανοιχτό καθημερινά (ιστότοπος, Μάρτιος 2026)· στο OSM 09:00–17:00 (έλεγχος Δεκέμβριος 2026)· τον Αύγουστο κλειστό τις Κυριακές (ανάρτηση του οινοποιείου στο Instagram)",
+      "price": "Γευσιγνωσία 5 € για 2 κρασιά, 8 € για 4, 12 € και για τα 9 (ιστότοπος, Δεκέμβριος 2026)",
+      "body": [
+        {
+          "h": "Το οινοποιείο και η ιστορία του",
+          "p": [
+            "Ο Γιάννης και η Αλεξία Χριστούδια ίδρυσαν το οινοποιείο το 1992, ενώνοντας τον γάμο τους με την αγάπη τους για το κρασί. Στην αρχή δεν είχαν σχεδόν καμία τυπική εκπαίδευση· ξεκίνησαν καλλιεργώντας τα αμπέλια των γονιών τους στην Κάτω Δρυ και φτιάχνοντας το δικό τους κρασί. Το κτήμα είναι γνωστό και ως Ktima Christoudia.",
+            "Σήμερα το οινοποιείο πατά περισσότερους από 200 τόνους σταφύλια τον χρόνο, παλαιώνει κρασί σε δεκάδες δρύινα βαρέλια και μπορεί να εμφιαλώσει έως 1.000 φιάλες την ώρα. Το Larnaka Tourism Board το αναφέρει ως ένα από τα δύο οινοποιεία που αξίζει να επισκεφθεί κανείς στην περιοχή της Λάρνακας, και είναι ένα από τα τρία οινοποιεία του επίσημου οινικού δρόμου «Ορεινή Λάρνακα – Λευκωσία», τα οποία η Cyprus Mail τοποθετεί στον Φαρμακά, στην Κάτω Δρυ και στα Λεύκαρα."
+          ]
+        },
+        {
+          "h": "Κρασιά και ποικιλίες",
+          "p": [
+            "Η γκάμα έχει εννέα κρασιά: στα λευκά Xynisteri, Spourtiko και ένα ξηρό Muscat, Maratheftiko σε ερυθρό και ροζέ, Cabernet Sauvignon, ένα ερυθρό χαρμάνι με το όνομα Armonia, το Megas Drys και ένα επιδόρπιο κρασί με το όνομα Alexia."
+          ]
+        },
+        {
+          "h": "Η επίσκεψη",
+          "p": [
+            "Τον Δεκέμβριο του 2026 ο τιμοκατάλογος του οινοποιείου έδινε γευσιγνωσία 2 κρασιών με 5 €, 4 κρασιών με 8 € ή και των 9 με 12 €. Η ξενάγηση στο οινοποιείο κοστίζει 5 €, γίνεται κατόπιν αιτήματος για τουλάχιστον τέσσερα άτομα και περιλαμβάνει ένα μικρό μουσείο παραδοσιακών προϊόντων και ένα βίντεο 10 λεπτών από τα παρασκήνια. Οι γευσιγνωσίες κλείνονται ηλεκτρονικά· οι ξεναγήσεις τηλεφωνικά, στο 99 034828 ή στο 99 813075.",
+            "Για φαγητό υπάρχει brunch με 15 € το άτομο, για τουλάχιστον δύο, με πιατέλα τοπικών προϊόντων και μαρμελάδες, σαλάτα, κυπριακή σακσούκα με λουκάνικα κρασάτα και αυγά, και τηγανίτες· ή πιατέλα με χωριάτικο ψωμί, τυρί, λούντζα, ελιές και σουσούκο με 16 € (μικρή) ή 30 € (μεγάλη). Οι πιατέλες θέλουν κράτηση. Το οινοποιείο φιλοξενεί επίσης γάμους, βαφτίσια και ιδιωτικές εκδηλώσεις. Ο ιστότοπός του αναφέρει ότι είναι ανοιχτό καθημερινά και συνιστά κράτηση από πριν, ιδίως τα Σαββατοκύριακα του καλοκαιριού. Σε ανάρτηση στο Instagram, το οινοποιείο αναφέρει ότι τον Αύγουστο είναι κλειστό τις Κυριακές."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Το οινοποιείο έχει πινακίδες από τον κεντρικό δρόμο που διασχίζει την Κάτω Δρυ, περίπου 5 χλμ. και 10 λεπτά οδήγηση σε ορεινό δρόμο από τα Λεύκαρα. Ο ιστότοπος υπολογίζει περίπου 45 λεπτά από τη Λάρνακα και 40 λεπτά από τη Λεμεσό. Το Ktima Dafermou, πάνω από την κοιλάδα των Λευκάρων, απέχει περίπου 3 χλμ. σε ευθεία γραμμή. Αν κάνετε δύο γευσιγνωσίες σε μία μέρα, πάρτε ταξί ή ορίστε από πριν ποιος θα οδηγήσει χωρίς να πιει."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "Η σκεπαστή βεράντα πάνω από τους λόφους το σούρουπο, μια πιατέλα για brunch με τυρί και μαρμελάδες και ένα ερυθρό σερβιρισμένο σε τραπέζι δίπλα σε πέτρινο τοίχο.",
+        "Dam3bzMiLX3": "Μια φιάλη από το ξηρό λευκό Muscat του οινοποιείου με ένα ποτήρι, κράκερ και τυρί, μπροστά σε πέτρινο τοίχο."
+      },
+      "photosText": "Το οινοποιείο ανεβάζει τη βεράντα του πάνω από τους λόφους, μια πιατέλα για brunch και τα κρασιά του σερβιρισμένα στην αυλή.",
+      "faq": [
+        {
+          "q": "Πόσο κοστίζει μια γευσιγνωσία στο Ktima Christoudia;",
+          "a": "Τον Δεκέμβριο του 2026: 5 € για 2 κρασιά, 8 € για 4 κρασιά και 12 € και για τα 9."
+        },
+        {
+          "q": "Χρειάζεται κράτηση;",
+          "a": "Το οινοποιείο συνιστά κράτηση από πριν, ιδίως τα Σαββατοκύριακα του καλοκαιριού. Οι γευσιγνωσίες κλείνονται ηλεκτρονικά, οι ξεναγήσεις και οι πιατέλες τηλεφωνικά."
+        },
+        {
+          "q": "Μπορώ να φάω στο οινοποιείο;",
+          "a": "Ναι. Υπάρχει brunch στο αμπέλι με 15 € το άτομο και πιατέλες τοπικών προϊόντων από 16 €, και τα δύο κατόπιν κράτησης."
+        },
+        {
+          "q": "Πόσο απέχει από τα Λεύκαρα;",
+          "a": "Περίπου 5 χλμ., γύρω στα 10 λεπτά με το αυτοκίνητο. Από τη Λάρνακα υπολογίστε περίπου 45 λεπτά."
+        }
+      ]
+    },
+    "he": {
+      "place": "קאטו דריס, כ־5 ק״מ מלפקרה, מחוז לרנקה",
+      "kicker": "יקב משפחתי בקאטו דריס, הקרוב ביותר ללפקרה, עם טעימות ובראנץ' בכרם",
+      "seoTitle": "Ktima Christoudia, קאטו דריס: טעימות ליד לפקרה",
+      "desc": "Ktima Christoudia בקאטו דריס, ליד לפקרה: יקב משפחתי מ־1992 עם טעימות מ־€5, מוזיאון קטן, מגשי מוצרים מקומיים ובראנץ' בכרם.",
+      "lead": "יאניס ואלכסיה כריסטודיה התחילו ב־1992 לייצר יין מהכרמים של ההורים שלהם בקאטו דריס, והיקב מציג את עצמו כיקב המשפחתי הקרוב ביותר ללפקרה, 5 ק״מ ממנה. טעימה עולה €5 עד €12, לפי מספר היינות, ואפשר להוסיף סיור קצר עם מוזיאון קטן של מוצרי הכפר, מגש מוצרים מקומיים או בראנץ' בכרם.",
+      "visits": "טעימות, סיורים לפי בקשה, מגשי מוצרים מקומיים ובראנץ'; מומלץ להזמין מראש",
+      "hours": "פתוח כל יום (אתר היקב, מרץ 2026); ב־OSM מופיעות השעות 09:00–17:00 (נבדק בדצמבר 2026); באוגוסט סגור בימי ראשון (פוסט של היקב באינסטגרם)",
+      "price": "טעימות: €5 ל־2 יינות, €8 ל־4, €12 לכל 9 היינות (אתר היקב, דצמבר 2026)",
+      "body": [
+        {
+          "h": "היקב והסיפור שלו",
+          "p": [
+            "יאניס ואלכסיה כריסטודיה ייסדו את היקב ב־1992, וחיברו בו את הנישואים שלהם ואת אהבתם ליין. בהתחלה לא הייתה להם כמעט הכשרה מקצועית; הם התחילו לעבד את הכרמים של ההורים בקאטו דריס ולייצר יין משלהם. האחוזה ידועה גם בשם Ktima Christoudia.",
+            "היום היקב סוחט יותר מ־200 טונות ענבים בשנה, מיישן יין בעשרות חביות עץ אלון ויכול לבקבק עד 1,000 בקבוקים בשעה. ה־Larnaka Tourism Board מונה אותו כאחד משני היקבים ששווה לבקר בהם באזור לרנקה, והוא אחד משלושת היקבים בדרך היין הרשמית של הרי לרנקה – ניקוסיה, שה־Cyprus Mail ממקם בפרמקאס, בקאטו דריס ובלפקרה."
+          ]
+        },
+        {
+          "h": "יינות וזני ענבים",
+          "p": [
+            "בסדרה תשעה יינות: Xynisteri, Spourtiko ו־Muscat יבש בין הלבנים, Maratheftiko כיין אדום וכרוזה, Cabernet Sauvignon, בלנד אדום בשם Armonia, Megas Drys, ויין קינוח בשם Alexia."
+          ]
+        },
+        {
+          "h": "ביקור",
+          "p": [
+            "בדצמבר 2026 הופיעו במחירון של היקב טעימות של 2 יינות ב־€5, 4 יינות ב־€8 או כל 9 היינות ב־€12. סיור ביקב עולה €5 לפי בקשה, לארבעה אנשים לפחות, וכולל מוזיאון קטן של מוצרים מסורתיים וסרטון של 10 דקות מאחורי הקלעים. את הטעימות מזמינים באינטרנט; סיורים בטלפון ⁦99 034828⁩ או ⁦99 813075⁩.",
+            "לאוכל יש בראנץ' ב־€15 לאדם, לשניים לפחות, עם מגש של מוצרים מקומיים וריבות, סלט, שקשוקה קפריסאית עם נקניקיות יין וביצים, ופנקייקים; או מגש של לחם כפרי, גבינה, לונזה, זיתים ושושוקוס ב־€16 (קטן) או ב־€30 (גדול). את המגשים צריך להזמין מראש. ביקב נערכים גם חתונות, טבילות ואירועים פרטיים. לפי האתר שלו הוא פתוח כל יום, ומומלץ להזמין מראש, במיוחד בסופי שבוע בקיץ. בפוסט של היקב באינסטגרם נכתב שבאוגוסט הוא סגור בימי ראשון."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "יש שלטים ליקב מהכביש הראשי שעובר בקאטו דריס, כ־5 ק״מ ו־10 דקות נסיעה בכביש הררי מלפקרה. לפי האתר, הנסיעה מלרנקה אורכת כ־45 דקות ומלימסול כ־40 דקות. Ktima Dafermou, שמעל עמק לפקרה, נמצא כ־3 ק״מ משם בקו אווירי. עם שתי טעימות ביום אחד, כדאי לנסוע במונית או לקבוע נהג תורן."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "המרפסת המקורה מעל הגבעות בשעת בין ערביים, קרש בראנץ' עם גבינה וריבות, ויין אדום שמוגש לשולחן ליד קיר אבן.",
+        "Dam3bzMiLX3": "בקבוק של ה־Muscat הלבן היבש של היקב עם כוס, קרקרים וגבינה על רקע קיר אבן."
+      },
+      "photosText": "היקב מעלה את המרפסת שלו מעל הגבעות, קרש בראנץ' ואת היינות שלו, שמוגשים בחצר.",
+      "faq": [
+        {
+          "q": "כמה עולה טעימה ב־Ktima Christoudia?",
+          "a": "בדצמבר 2026: €5 ל־2 יינות, €8 ל־4 יינות ו־€12 לכל 9 היינות."
+        },
+        {
+          "q": "צריך להזמין מראש?",
+          "a": "היקב ממליץ להזמין מראש, במיוחד בסופי שבוע בקיץ. את הטעימות מזמינים באינטרנט, ואת הסיורים והמגשים בטלפון."
+        },
+        {
+          "q": "אפשר לאכול ביקב?",
+          "a": "כן. יש בראנץ' בכרם ב־€15 לאדם ומגשי מוצרים מקומיים מ־€16, ושניהם בהזמנה מראש."
+        },
+        {
+          "q": "כמה רחוק זה מלפקרה?",
+          "a": "כ־5 ק״מ, בערך 10 דקות נסיעה. מלרנקה כדאי לחשב כ־45 דקות."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Kato Drys, około 5 km od Lefkary, dystrykt Larnaki",
+      "kicker": "Rodzinna winiarnia w Kato Drys, najbliższa Lefkary, z degustacjami i brunchem w winnicy",
+      "seoTitle": "Ktima Christoudia, Kato Drys: degustacje koło Lefkary",
+      "desc": "Ktima Christoudia w Kato Drys koło Lefkary: rodzinna winiarnia od 1992 roku, degustacje od 5 €, małe muzeum, deski przekąsek i brunch w winnicy.",
+      "lead": "Yiannis i Alexia Christoudia zaczęli robić wino z winnic swoich rodziców w Kato Drys w 1992 roku, a winiarnia nazywa siebie najbliższą Lefkary rodzinną winiarnią – dzieli je 5 km. Degustacja kosztuje od 5 do 12 €, zależnie od liczby win, a do niej można dodać krótkie zwiedzanie z małym muzeum wiejskich wyrobów, deskę przekąsek albo brunch w winnicy.",
+      "visits": "Degustacje, zwiedzanie na życzenie, deski przekąsek i brunch; zalecana rezerwacja",
+      "hours": "Otwarte codziennie (strona, marzec 2026); OSM podaje 09:00–17:00 (sprawdzono w grudniu 2026); w sierpniu w niedziele zamknięte (post winiarni na Instagramie)",
+      "price": "Degustacje: 5 € za 2 wina, 8 € za 4, 12 € za wszystkie 9 (strona, grudzień 2026)",
+      "body": [
+        {
+          "h": "Winiarnia i jej historia",
+          "p": [
+            "Yiannis i Alexia Christoudia założyli winiarnię w 1992 roku, łącząc małżeństwo z miłością do wina. Na początku nie mieli wiele fachowego przygotowania; zaczęli od uprawy winnic rodziców w Kato Drys i robienia własnego wina. Posiadłość znana jest też jako Ktima Christoudia.",
+            "Dziś winiarnia tłoczy ponad 200 ton winogron rocznie, wino dojrzewa w dziesiątkach dębowych beczek, a linia rozlewnicza napełnia do 1000 butelek na godzinę. Larnaka Tourism Board wymienia ją jako jedną z dwóch winiarni wartych odwiedzenia w regionie Larnaki, a to jedna z trzech winiarni na oficjalnym szlaku wina Mountainous Larnaka – Lefkosia, które Cyprus Mail lokuje w Farmakas, Kato Drys i Lefkarze."
+          ]
+        },
+        {
+          "h": "Wina i szczepy",
+          "p": [
+            "W ofercie jest dziewięć win: wśród białych Xynisteri, Spourtiko i wytrawny Muscat, Maratheftiko jako czerwone i różowe, Cabernet Sauvignon, czerwony kupaż Armonia, Megas Drys oraz wino deserowe o nazwie Alexia."
+          ]
+        },
+        {
+          "h": "Wizyta",
+          "p": [
+            "W grudniu 2026 roku cennik winiarni podawał degustacje 2 win za 5 €, 4 win za 8 € albo wszystkich 9 za 12 €. Zwiedzanie winiarni kosztuje 5 €, na życzenie i dla co najmniej czterech osób; obejmuje małe muzeum tradycyjnych wyrobów i 10-minutowy film zza kulis. Degustacje rezerwuje się przez internet, zwiedzanie telefonicznie pod numerami 99 034828 lub 99 813075.",
+            "Z jedzenia jest brunch za 15 € od osoby, dla co najmniej dwóch, z deską lokalnych produktów i dżemów, sałatką, cypryjską szakszuką z kiełbaskami w winie i jajkami oraz naleśnikami; albo deska z wiejskim chlebem, serem, lountzą, oliwkami i shoushoukos za 16 € (mała) lub 30 € (duża). Deski trzeba zarezerwować. Winiarnia organizuje też wesela, chrzciny i imprezy prywatne. Jej strona podaje, że jest otwarta codziennie, i radzi rezerwować wcześniej, zwłaszcza w letnie weekendy. We wpisie na Instagramie winiarnia podaje, że w sierpniu w niedziele jest zamknięta."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Do winiarni prowadzą drogowskazy z głównej drogi przez Kato Drys; to około 5 km i 10 minut jazdy górską drogą z Lefkary. Strona podaje, że z Larnaki jedzie się około 45 minut, a z Limassolu 40 minut. Ktima Dafermou nad doliną Lefkary leży w linii prostej około 3 km dalej. Przy dwóch degustacjach w ciągu dnia weź taksówkę albo wyznacz kierowcę, który nie pije."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "Zadaszony taras o zmierzchu nad wzgórzami, brunchowa deska z serami i dżemami oraz czerwone wino podane przy stole pod kamiennym murem.",
+        "Dam3bzMiLX3": "Butelka wytrawnego białego Muscata z winiarni z kieliszkiem, krakersami i serem na tle kamiennego muru."
+      },
+      "photosText": "Winiarnia publikuje swój taras nad wzgórzami, brunchową deskę i swoje wina podane na patio.",
+      "faq": [
+        {
+          "q": "Ile kosztuje degustacja w Ktima Christoudia?",
+          "a": "W grudniu 2026 roku: 5 € za 2 wina, 8 € za 4 wina i 12 € za wszystkie 9."
+        },
+        {
+          "q": "Czy trzeba rezerwować?",
+          "a": "Winiarnia radzi rezerwować wcześniej, zwłaszcza w letnie weekendy. Degustacje rezerwuje się przez internet, zwiedzanie i deski przekąsek telefonicznie."
+        },
+        {
+          "q": "Czy w winiarni można zjeść?",
+          "a": "Tak. Jest brunch w winnicy za 15 € od osoby i deski lokalnych produktów od 16 €, jedno i drugie po rezerwacji."
+        },
+        {
+          "q": "Jak daleko jest z Lefkary?",
+          "a": "Około 5 km, mniej więcej 10 minut jazdy. Z Larnaki licz około 45 minut."
+        }
+      ]
+    },
+    "de": {
+      "place": "Kato Drys, etwa 5 km von Lefkara, Bezirk Larnaka",
+      "kicker": "Ein Familienweingut in Kato Drys, Lefkara am nächsten gelegen, mit Verkostungen und Brunch im Weinberg",
+      "seoTitle": "Ktima Christoudia, Kato Drys: Verkostungen bei Lefkara",
+      "desc": "Ktima Christoudia in Kato Drys bei Lefkara: ein Familienweingut seit 1992 mit Verkostungen ab 5 €, kleinem Museum, Platten und Brunch im Weinberg.",
+      "lead": "Yiannis und Alexia Christoudia begannen 1992, aus den Weinbergen ihrer Eltern in Kato Drys Wein zu machen, und das Weingut bezeichnet sich als das Familienweingut, das Lefkara am nächsten liegt, 5 km entfernt. Eine Verkostung kostet 5 bis 12 €, je nachdem, wie viele Weine man probiert; dazu gibt es auf Wunsch eine kurze Führung mit einem kleinen Museum dörflicher Produkte, eine Platte oder einen Brunch im Weinberg.",
+      "visits": "Verkostungen, Führungen auf Anfrage, Platten und Brunch; Buchung empfohlen",
+      "hours": "Täglich geöffnet (Website, März 2026); OSM nennt 09:00–17:00 Uhr (geprüft im Dez. 2026); im August sonntags geschlossen (Instagram-Beitrag des Weinguts)",
+      "price": "Verkostungen: 2 Weine 5 €, 4 Weine 8 €, alle 9 Weine 12 € (Website, Dez. 2026)",
+      "body": [
+        {
+          "h": "Das Weingut und seine Geschichte",
+          "p": [
+            "Yiannis und Alexia Christoudia gründeten das Weingut 1992 und verbanden so ihre Ehe mit ihrer Liebe zum Wein. Eine formale Ausbildung hatten sie anfangs kaum; sie begannen damit, die Weinberge ihrer Eltern in Kato Drys zu bewirtschaften und ihren eigenen Wein zu machen. Das Gut ist auch als Ktima Christoudia bekannt.",
+            "Heute keltert das Weingut über 200 Tonnen Trauben im Jahr, baut Wein in Dutzenden Eichenfässern aus und kann bis zu 1.000 Flaschen pro Stunde abfüllen. Das Larnaka Tourism Board führt es als eines der beiden Weingüter, die man in der Region Larnaka besuchen sollte, und es ist eines der drei Weingüter an der offiziellen Weinstraße „Mountainous Larnaka – Lefkosia“; die Cyprus Mail verortet diese drei in Farmakas, Kato Drys und Lefkara."
+          ]
+        },
+        {
+          "h": "Weine und Rebsorten",
+          "p": [
+            "Das Sortiment umfasst neun Weine: unter den Weißen Xynisteri, Spourtiko und einen trockenen Muskat, dazu Maratheftiko als Rotwein und als Rosé, Cabernet Sauvignon, eine rote Cuvée namens Armonia, Megas Drys und einen Dessertwein namens Alexia."
+          ]
+        },
+        {
+          "h": "Besuch",
+          "p": [
+            "Im Dezember 2026 nannte die Preisliste des Weinguts Verkostungen mit 2 Weinen für 5 €, 4 Weinen für 8 € oder allen 9 für 12 €. Eine Führung durch das Weingut kostet 5 € auf Anfrage, ab vier Personen, und umfasst ein kleines Museum traditioneller Produkte und ein 10-minütiges Video hinter den Kulissen. Verkostungen werden online gebucht, Führungen telefonisch unter 99 034828 oder 99 813075.",
+            "Zum Essen gibt es einen Brunch für 15 € pro Person, ab zwei Personen, mit einer Platte regionaler Produkte und Marmeladen, einem Salat, einer zyprischen Shakshuka mit Weinwürsten und Eiern sowie Pancakes; oder eine Platte mit Dorfbrot, Käse, Lountza, Oliven und Shoushoukos für 16 € (klein) oder 30 € (groß). Platten müssen reserviert werden. Das Weingut richtet auch Hochzeiten, Taufen und private Feiern aus. Laut Website ist es täglich geöffnet und empfiehlt, vorher zu buchen, besonders an Sommerwochenenden. In einem Instagram-Beitrag schreibt das Weingut, dass es im August sonntags geschlossen ist."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Das Weingut ist von der Hauptstraße durch Kato Drys ausgeschildert, etwa 5 km und 10 Minuten Fahrt über eine Bergstraße von Lefkara. Die Website gibt etwa 45 Minuten von Larnaka und 40 Minuten von Limassol an. Ktima Dafermou oberhalb des Lefkara-Tals liegt etwa 3 km Luftlinie entfernt. Bei zwei Verkostungen an einem Tag besser ein Taxi nehmen oder einen Fahrer bestimmen, der nicht trinkt."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "Die überdachte Terrasse in der Abenddämmerung über den Hügeln, ein Brunch-Brett mit Käse und Marmeladen und ein Rotwein, serviert an einem Tisch vor einer Steinmauer.",
+        "Dam3bzMiLX3": "Eine Flasche des trockenen weißen Muskats des Weinguts mit einem Glas, Crackern und Käse vor einer Steinmauer."
+      },
+      "photosText": "Das Weingut postet seine Terrasse über den Hügeln, ein Brunch-Brett und seine Weine, serviert auf dem Patio.",
+      "faq": [
+        {
+          "q": "Was kostet eine Verkostung bei Ktima Christoudia?",
+          "a": "Im Dezember 2026: 5 € für 2 Weine, 8 € für 4 Weine und 12 € für alle 9."
+        },
+        {
+          "q": "Muss man buchen?",
+          "a": "Das Weingut empfiehlt, vorher zu buchen, besonders an Sommerwochenenden. Verkostungen werden online gebucht, Führungen und Platten telefonisch."
+        },
+        {
+          "q": "Kann man auf dem Weingut essen?",
+          "a": "Ja. Es gibt einen Brunch im Weinberg für 15 € pro Person und Platten mit regionalen Produkten ab 16 €, beides auf Reservierung."
+        },
+        {
+          "q": "Wie weit ist es von Lefkara?",
+          "a": "Etwa 5 km, rund 10 Minuten mit dem Auto. Von Larnaka sind etwa 45 Minuten einzuplanen."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Kato Drys, cirka 5 km från Lefkara, distriktet Larnaca",
+      "kicker": "Ett familjevineri i Kato Drys, det som ligger närmast Lefkara, med provningar och brunch i vinodlingen",
+      "seoTitle": "Ktima Christoudia, Kato Drys: vinprovning nära Lefkara",
+      "desc": "Ktima Christoudia i Kato Drys nära Lefkara: familjevineri sedan 1992 med provningar från 5 €, ett litet museum, plockbrickor och brunch i vinodlingen.",
+      "lead": "Yiannis och Alexia Christoudia började göra vin på föräldrarnas vinodlingar i Kato Drys 1992, och vineriet kallar sig det familjevineri som ligger närmast Lefkara, 5 km bort. En provning kostar 5 till 12 € beroende på hur många viner du provar, och du kan lägga till en kort rundtur med ett litet museum över byns produkter, en plockbricka eller en brunch i vinodlingen.",
+      "visits": "Provningar, rundturer på begäran, plockbrickor och brunch; bokning rekommenderas",
+      "hours": "Öppet alla dagar (webbplatsen, mars 2026); OSM anger 09.00–17.00 (kontrollerat december 2026); stängt söndagar i augusti (vineriets Instagraminlägg)",
+      "price": "Provningar 5 € för 2 viner, 8 € för 4, 12 € för alla 9 (webbplatsen, december 2026)",
+      "body": [
+        {
+          "h": "Vineriet och dess historia",
+          "p": [
+            "Yiannis och Alexia Christoudia grundade vineriet 1992 och förenade därmed sitt äktenskap och sin kärlek till vin. Till en början hade de knappt någon formell utbildning; de började med att sköta föräldrarnas vinodlingar i Kato Drys och göra sitt eget vin. Gården kallas också Ktima Christoudia.",
+            "I dag pressar vineriet mer än 200 ton druvor om året, lagrar vin på dussintals ekfat och kan buteljera upp till 1 000 flaskor i timmen. Larnaka Tourism Board nämner det som ett av de två vinerier att besöka i Larnacaregionen, och det är ett av de tre vinerierna på den officiella vinrutten Mountainous Larnaka – Lefkosia, som enligt Cyprus Mail går genom Farmakas, Kato Drys och Lefkara."
+          ]
+        },
+        {
+          "h": "Viner och druvor",
+          "p": [
+            "Sortimentet omfattar nio viner: Xynisteri, Spourtiko och en torr Muscat bland de vita, Maratheftiko både som rött vin och som rosé, Cabernet Sauvignon, en röd blandning som heter Armonia, Megas Drys och ett dessertvin som heter Alexia."
+          ]
+        },
+        {
+          "h": "Besök",
+          "p": [
+            "I december 2026 visade vineriets prislista provningar med 2 viner för 5 €, 4 viner för 8 € eller alla 9 för 12 €. En rundtur på vineriet kostar 5 € och ordnas på begäran för minst fyra personer; i den ingår ett litet museum med traditionella produkter och en 10 minuter lång film bakom kulisserna. Provningar bokas på nätet, rundturer per telefon på 99 034828 eller 99 813075.",
+            "Vill du äta finns en brunch för 15 € per person, för minst två, med en bricka med lokala produkter och sylter, en sallad, en cypriotisk shakshuka med vinmarinerad korv och ägg, och pannkakor; eller en bricka med bybröd, ost, lountza, oliver och shoushoukos för 16 € (liten) eller 30 € (stor). Brickorna måste beställas i förväg. Vineriet ordnar också bröllop, dop och privata fester. Enligt webbplatsen är det öppet alla dagar, och vineriet råder dig att boka i förväg, särskilt på sommarhelgerna. I ett inlägg på Instagram skriver vineriet att det är stängt på söndagar i augusti."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Vägen till vineriet är skyltad från huvudgatan genom Kato Drys, cirka 5 km och 10 minuters bilresa på bergsväg från Lefkara. Enligt webbplatsen tar det ungefär 45 minuter från Larnaca och 40 minuter från Limassol. Ktima Dafermou, ovanför Lefkaradalen, ligger ungefär 3 km bort fågelvägen. Med två provningar på en dag är det bäst att ta taxi eller ha en nykter chaufför."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "Den överbyggda terrassen i skymningen ovanför kullarna, en brunchbricka med ost och sylt och ett rött vin serverat vid ett bord mot en stenmur.",
+        "Dam3bzMiLX3": "En flaska av vineriets torra vita Muscat med ett glas, kex och ost mot en stenmur."
+      },
+      "photosText": "Vineriet lägger upp sin terrass ovanför kullarna, en brunchbricka och sina viner serverade på uteplatsen.",
+      "faq": [
+        {
+          "q": "Vad kostar en provning på Ktima Christoudia?",
+          "a": "I december 2026: 5 € för 2 viner, 8 € för 4 viner och 12 € för alla 9."
+        },
+        {
+          "q": "Behöver jag boka?",
+          "a": "Vineriet rekommenderar att du bokar i förväg, särskilt på sommarhelgerna. Provningar bokas på nätet, rundturer och brickor per telefon."
+        },
+        {
+          "q": "Kan jag äta på vineriet?",
+          "a": "Ja. Det finns en brunch i vinodlingen för 15 € per person och brickor med lokala produkter från 16 €, båda efter förhandsbokning."
+        },
+        {
+          "q": "Hur långt är det från Lefkara?",
+          "a": "Cirka 5 km, ungefär 10 minuter med bil. Från Larnaca bör du räkna med ungefär 45 minuter."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Kato Drys, la circa 5 km de Lefkara, districtul Larnaca",
+      "kicker": "O cramă de familie în Kato Drys, cea mai apropiată de Lefkara, cu degustări și brunch în vie",
+      "seoTitle": "Ktima Christoudia, Kato Drys: degustări lângă Lefkara",
+      "desc": "Ktima Christoudia în Kato Drys, lângă Lefkara: cramă de familie din 1992, cu degustări de la 5 €, un mic muzeu, platouri și brunch în vie.",
+      "lead": "Yiannis și Alexia Christoudia au început în 1992 să facă vin din viile părinților lor din Kato Drys, iar crama se prezintă drept cea mai apropiată cramă de familie de Lefkara, aflată la 5 km. O degustare costă între 5 și 12 €, în funcție de câte vinuri încerci, și poți adăuga un tur scurt cu un mic muzeu de produse ale satului, un platou sau un brunch în vie.",
+      "visits": "Degustări, tururi la cerere, platouri și brunch; rezervare recomandată",
+      "hours": "Deschis zilnic (site-ul cramei, martie 2026); OSM indică 09:00–17:00 (verificat în decembrie 2026); în august, închis duminica (postare a cramei pe Instagram)",
+      "price": "Degustări: 5 € pentru 2 vinuri, 8 € pentru 4, 12 € pentru toate cele 9 (site-ul cramei, decembrie 2026)",
+      "body": [
+        {
+          "h": "Crama și povestea ei",
+          "p": [
+            "Yiannis și Alexia Christoudia au fondat crama în 1992, unindu-și căsnicia cu dragostea pentru vin. La început nu aveau prea multă pregătire de specialitate; au pornit lucrând viile părinților din Kato Drys și făcându-și propriul vin. Domeniul e cunoscut și ca Ktima Christoudia.",
+            "Astăzi crama presează peste 200 de tone de struguri pe an, învechește vinul în zeci de butoaie de stejar și poate îmbutelia până la 1.000 de sticle pe oră. Larnaka Tourism Board o trece printre cele două crame de vizitat din regiunea Larnaca, iar ea este una dintre cele trei crame de pe ruta oficială a vinului Mountainous Larnaka – Lefkosia, pe care Cyprus Mail le situează în Farmakas, Kato Drys și Lefkara."
+          ]
+        },
+        {
+          "h": "Vinuri și soiuri",
+          "p": [
+            "Gama are nouă vinuri: printre albe, Xynisteri, Spourtiko și un Muscat sec, apoi Maratheftiko ca vin roșu și ca roze, Cabernet Sauvignon, un cupaj roșu numit Armonia, Megas Drys și un vin de desert numit Alexia."
+          ]
+        },
+        {
+          "h": "Vizita",
+          "p": [
+            "În decembrie 2026, lista de prețuri a cramei arăta degustări de 2 vinuri la 5 €, de 4 vinuri la 8 € sau ale tuturor celor 9 la 12 €. Un tur al cramei costă 5 €, la cerere, pentru minimum patru persoane, și include un mic muzeu de produse tradiționale și un film de 10 minute din culise. Degustările se rezervă online; tururile, la telefon, la 99 034828 sau 99 813075.",
+            "Pentru mâncare există un brunch la 15 € de persoană, pentru minimum două persoane, cu un platou de produse locale și dulcețuri, o salată, o shakshuka cipriotă cu cârnați de vin și ouă și clătite; sau un platou cu pâine de sat, brânză, lountza, măsline și shoushoukos, la 16 € (mic) sau 30 € (mare). Platourile trebuie rezervate. Crama găzduiește și nunți, botezuri și evenimente private. Site-ul ei spune că e deschisă zilnic și recomandă rezervarea din timp, mai ales în weekendurile de vară. Într-o postare pe Instagram, crama spune că în august e închisă duminica."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Crama e semnalizată de pe drumul principal care traversează Kato Drys, la circa 5 km de Lefkara, adică 10 minute cu mașina pe drum de munte. Site-ul o plasează la circa 45 de minute de Larnaca și 40 de minute de Limassol. Ktima Dafermou, deasupra văii Lefkara, e la circa 3 km în linie dreaptă. Cu două degustări într-o zi, ia un taxi sau ai grijă să ai un șofer desemnat."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "Terasa acoperită la amurg, cu vedere spre dealuri, un platou de brunch cu brânzeturi și dulcețuri și un vin roșu servit la o masă lângă un zid de piatră.",
+        "Dam3bzMiLX3": "O sticlă din Muscatul alb sec al cramei, cu un pahar, biscuiți sărați și brânză, în fața unui zid de piatră."
+      },
+      "photosText": "Crama postează terasa cu vedere spre dealuri, un platou de brunch și vinurile ei servite în patio.",
+      "faq": [
+        {
+          "q": "Cât costă o degustare la Ktima Christoudia?",
+          "a": "În decembrie 2026: 5 € pentru 2 vinuri, 8 € pentru 4 vinuri și 12 € pentru toate cele 9."
+        },
+        {
+          "q": "Trebuie să rezerv?",
+          "a": "Crama recomandă rezervarea din timp, mai ales în weekendurile de vară. Degustările se rezervă online, tururile și platourile la telefon."
+        },
+        {
+          "q": "Pot mânca la cramă?",
+          "a": "Da. Există un brunch în vie la 15 € de persoană și platouri cu produse locale de la 16 €, ambele cu rezervare."
+        },
+        {
+          "q": "Cât de departe e de Lefkara?",
+          "a": "Circa 5 km, adică vreo 10 minute cu mașina. De la Larnaca socotește circa 45 de minute."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Kato Drys, à environ 5 km de Lefkara, district de Larnaca",
+      "kicker": "Un domaine familial à Kato Drys, le plus proche de Lefkara, avec dégustations et brunch dans les vignes",
+      "seoTitle": "Ktima Christoudia, Kato Drys : dégustations près de Lefkara",
+      "desc": "Ktima Christoudia à Kato Drys, près de Lefkara : un domaine familial depuis 1992, dégustations dès 5 €, petit musée, planches et brunch dans les vignes.",
+      "lead": "Yiannis et Alexia Christoudia ont commencé à faire du vin avec les vignes de leurs parents à Kato Drys en 1992, et le domaine se présente comme le domaine familial le plus proche de Lefkara, à 5 km. Une dégustation coûte de 5 à 12 € selon le nombre de vins, et l'on peut y ajouter une courte visite avec un petit musée des produits du village, une planche ou un brunch dans les vignes.",
+      "visits": "Dégustations, visites sur demande, planches et brunch ; réservation conseillée",
+      "hours": "Ouvert tous les jours (site, mars 2026) ; OSM indique 9 h–17 h (vérifié en décembre 2026) ; fermé le dimanche en août (publication Instagram du domaine)",
+      "price": "Dégustations : 5 € pour 2 vins, 8 € pour 4, 12 € pour les 9 (site, décembre 2026)",
+      "body": [
+        {
+          "h": "Le domaine et son histoire",
+          "p": [
+            "Yiannis et Alexia Christoudia ont fondé le domaine en 1992, unissant leur mariage et leur amour du vin. Au départ, ils n'avaient guère de formation : ils ont commencé par cultiver les vignes de leurs parents à Kato Drys et par faire leur propre vin. Le domaine est aussi connu sous le nom de Ktima Christoudia.",
+            "Aujourd'hui, le domaine presse plus de 200 tonnes de raisin par an, élève ses vins dans des dizaines de barriques de chêne et peut embouteiller jusqu'à 1 000 bouteilles à l'heure. Le Larnaka Tourism Board le cite parmi les deux domaines à visiter dans la région de Larnaca, et c'est l'un des trois domaines de la route des vins officielle des montagnes de Larnaka et Lefkosia, que le Cyprus Mail situe à Farmakas, Kato Drys et Lefkara."
+          ]
+        },
+        {
+          "h": "Vins et cépages",
+          "p": [
+            "La gamme compte neuf vins : Xynisteri, Spourtiko et un Muscat sec parmi les blancs, du Maratheftiko en rouge et en rosé, un Cabernet Sauvignon, un assemblage rouge baptisé Armonia, Megas Drys et un vin de dessert nommé Alexia."
+          ]
+        },
+        {
+          "h": "La visite",
+          "p": [
+            "En décembre 2026, la grille tarifaire du domaine proposait des dégustations de 2 vins pour 5 €, de 4 vins pour 8 € ou des 9 vins pour 12 €. Une visite du domaine coûte 5 €, sur demande et pour quatre personnes au moins ; elle comprend un petit musée des produits traditionnels et une vidéo de 10 minutes sur les coulisses. Les dégustations se réservent en ligne, les visites par téléphone au 99 034828 ou au 99 813075.",
+            "Côté cuisine, il y a un brunch à 15 € par personne, pour deux au minimum, avec une planche de produits locaux et de confitures, une salade, une chakchouka chypriote aux saucisses au vin et aux œufs, et des pancakes ; ou une planche de pain de village, fromage, lountza, olives et shoushoukos à 16 € (petite) ou 30 € (grande). Les planches doivent être réservées. Le domaine accueille aussi mariages, baptêmes et événements privés. Son site indique qu'il est ouvert tous les jours et conseille de réserver, surtout le week-end en été. Dans une publication Instagram, le domaine précise qu'il est fermé le dimanche en août."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Le domaine est fléché depuis la route principale qui traverse Kato Drys, à environ 5 km et 10 minutes de route de montagne de Lefkara. Le site le situe à environ 45 minutes de Larnaca et 40 minutes de Limassol. Ktima Dafermou, au-dessus de la vallée de Lefkara, est à environ 3 km à vol d'oiseau. Avec deux dégustations dans la journée, prenez un taxi ou désignez un conducteur qui ne boit pas."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "La terrasse couverte au crépuscule, face aux collines, une planche de brunch avec fromages et confitures, et un rouge servi à une table contre un mur de pierre.",
+        "Dam3bzMiLX3": "Une bouteille du Muscat blanc sec du domaine, avec un verre, des crackers et du fromage, devant un mur de pierre."
+      },
+      "photosText": "Le domaine publie sa terrasse face aux collines, une planche de brunch et ses vins servis dans le patio.",
+      "faq": [
+        {
+          "q": "Combien coûte une dégustation chez Ktima Christoudia ?",
+          "a": "En décembre 2026 : 5 € pour 2 vins, 8 € pour 4 vins et 12 € pour les 9."
+        },
+        {
+          "q": "Faut-il réserver ?",
+          "a": "Le domaine conseille de réserver, surtout le week-end en été. Les dégustations se réservent en ligne, les visites et les planches par téléphone."
+        },
+        {
+          "q": "Peut-on manger au domaine ?",
+          "a": "Oui. Il y a un brunch dans les vignes à 15 € par personne et des planches de produits locaux dès 16 €, sur réservation dans les deux cas."
+        },
+        {
+          "q": "À quelle distance de Lefkara se trouve-t-il ?",
+          "a": "À environ 5 km, soit une dizaine de minutes de route. Depuis Larnaca, comptez environ 45 minutes."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Kato Drys, Lefkarától körülbelül 5 km-re, Larnaca kerület",
+      "kicker": "Családi pincészet Kato Drys faluban, a legközelebbi Lefkarához, kóstolókkal és villásreggelivel a szőlők között",
+      "seoTitle": "Ktima Christoudia, Kato Drys: kóstolók Lefkara mellett",
+      "desc": "A Ktima Christoudia Kato Drys faluban, Lefkara mellett: 1992 óta működő családi pincészet, kóstolók 5 €-tól, kis múzeum, hidegtálak és villásreggeli a szőlőben.",
+      "lead": "Yiannis és Alexia Christoudia 1992-ben kezdett bort készíteni a szüleik szőlőiből Kato Drys faluban, és a pincészet magát a Lefkarához legközelebbi, 5 km-re lévő családi pincészetnek nevezi. Egy kóstoló 5 és 12 € között van, attól függően, hány bort kóstol meg, és kiegészíthető rövid túrával, amelyhez egy kis falusi termékmúzeum is tartozik, hidegtállal vagy villásreggelivel a szőlők között.",
+      "visits": "Kóstolók, túrák kérésre, hidegtálak és villásreggeli; foglalás ajánlott",
+      "hours": "Minden nap nyitva (honlap, 2026. március); az OSM szerint 09:00–17:00 (ellenőrizve: 2026. december); augusztusban vasárnap zárva (a pincészet Instagram-bejegyzése)",
+      "price": "Kóstolók: 2 bor 5 €, 4 bor 8 €, mind a 9 bor 12 € (honlap, 2026. december)",
+      "body": [
+        {
+          "h": "A pincészet és története",
+          "p": [
+            "Yiannis és Alexia Christoudia 1992-ben alapította a pincészetet, összekötve házasságukat és a bor iránti szeretetüket. Eleinte kevés szakmai képzettségük volt: a szüleik Kato Drys falu körüli szőlőinek művelésével és saját boruk készítésével kezdték. A birtok Ktima Christoudia néven is ismert.",
+            "Ma a pincészet évente több mint 200 tonna szőlőt présel, több tucat tölgyfahordóban érleli a bort, és óránként akár 1000 palackot is meg tud tölteni. A Larnacai Turisztikai Hivatal (Larnaka Tourism Board) a Larnaca régió két látogatásra ajánlott pincészete között tartja számon, és egyike annak a három pincészetnek, amely a hivatalos Mountainous Larnaka – Lefkosia borút mentén fekszik; a Cyprus Mail szerint ezek Farmakas, Kato Drys és Lefkara falvakban vannak."
+          ]
+        },
+        {
+          "h": "Borok és szőlőfajták",
+          "p": [
+            "A kínálatban kilenc bor szerepel: a fehérek között Xynisteri, Spourtiko és egy száraz Muscat, Maratheftiko vörösborként és rozéként, Cabernet Sauvignon, egy Armonia nevű vörös házasítás, a Megas Drys, valamint egy Alexia nevű desszertbor."
+          ]
+        },
+        {
+          "h": "Látogatás",
+          "p": [
+            "2026 decemberében a pincészet árlistáján a kóstoló 2 borral 5 €, 4 borral 8 €, mind a 9 borral 12 € volt. Pincetúra kérésre, 5 €-ért, legalább négy főnek szervezhető; ehhez egy kis múzeum tartozik a hagyományos termékekről és egy 10 perces, kulisszák mögé betekintő videó. A kóstolókat online lehet foglalni, a túrákat telefonon: 99 034828 vagy 99 813075.",
+            "Étkezéshez villásreggeli kérhető fejenként 15 €-ért, legalább két főnek: helyi termékekből és lekvárokból álló tál, saláta, ciprusi shakshuka borkolbásszal és tojással, valamint palacsinta; vagy hidegtál falusi kenyérrel, sajttal, lountzával, olajbogyóval és shoushoukosszal 16 €-ért (kicsi) vagy 30 €-ért (nagy). A tálakat előre kell rendelni. A pincészet esküvőknek, kereszteléseknek és zártkörű rendezvényeknek is otthont ad. Honlapja szerint minden nap nyitva van, és előzetes foglalást javasol, különösen nyári hétvégéken. Egy Instagram-bejegyzése szerint augusztusban vasárnap zárva tart."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "A pincészethez táblák vezetnek a Kato Drys falun átmenő főútról; Lefkarától körülbelül 5 km és 10 perc autóval, hegyi úton. A honlap szerint Larnacától körülbelül 45, Limassoltól 40 percre van. A Lefkara-völgy fölötti Ktima Dafermou légvonalban körülbelül 3 km-re fekszik. Ha egy nap két kóstolón is részt vesz, hívjon taxit, vagy legyen kijelölt sofőr, aki nem iszik."
+          ]
+        }
+      ],
+      "posts": {
+        "DbTSlkMCHCE": "A fedett terasz alkonyatkor a dombok fölött, egy villásreggelis tál sajtokkal és lekvárokkal, és egy kőfal melletti asztalnál felszolgált vörösbor.",
+        "Dam3bzMiLX3": "Egy palack a pincészet száraz fehér Muscatjából egy pohárral, sós keksszel és sajttal, kőfal előtt."
+      },
+      "photosText": "A pincészet a dombokra néző teraszát, egy villásreggelis tálat és a patión felszolgált borait posztolja.",
+      "faq": [
+        {
+          "q": "Mennyibe kerül egy kóstoló a Ktima Christoudia pincészetben?",
+          "a": "2026 decemberében: 2 bor 5 €, 4 bor 8 €, mind a 9 bor 12 €."
+        },
+        {
+          "q": "Kell foglalni?",
+          "a": "A pincészet előzetes foglalást javasol, különösen nyári hétvégéken. A kóstolókat online, a túrákat és a hidegtálakat telefonon lehet foglalni."
+        },
+        {
+          "q": "Lehet enni a pincészetben?",
+          "a": "Igen. Van villásreggeli a szőlők között fejenként 15 €-ért és helyi termékekből álló hidegtál 16 €-tól, mindkettő előzetes foglalással."
+        },
+        {
+          "q": "Milyen messze van Lefkarától?",
+          "a": "Körülbelül 5 km-re, nagyjából 10 perc autóval. Larnacától kb. 45 perccel érdemes számolni."
         }
       ]
     }
