@@ -19,6 +19,11 @@ export interface Spot {
   sources: Source[];
   /** the site's own page for the place: a restaurant ("<town>/<slug>") or a day-pass hotel ("<slug>") */
   link?: { kind: "food" | "dp" | "club" | "park"; path: string };
+  /** Google Maps place (CID), when it was found by hand; it wins over the coordinates for the map link */
+  gmaps?: string;
+  /** the place's own website, or its Facebook page when it has none: the website button (components/SiteBtn.astro) */
+  site?: string;
+  fb?: string;
   /** taken from @uniquecyprus_, an account the site owner picked places from (round 2) */
   uc?: true;
 }
@@ -965,6 +970,58 @@ export const SPOTS: Spot[] = [
       { name: "Kavo Beach Bar — official site", url: "https://kavoayianapa.com/" },
       { name: "CyprusAlive — The ultimate summer hotspot in Ayia Napa", url: "https://www.cyprusalive.com/to-apolyto-kalokairino-hotspot-sthn-agia-napa" },
       { name: "OpenStreetMap — KAVO", url: "https://www.openstreetmap.org/node/4934404122" },
+    ],
+  },
+  // 27 December 2026: rooftop bars from a reel by @the_rooftopguide ("8 Beautiful Rooftop Bars, Cyprus"). Two of its
+  // eight are left out: the restaurant in The Icon, Limassol, is closed, and Sky Roof Hotel is in the north.
+  {
+    id: "seline-rooftop", region: "nicosia", types: ["nightlife", "food"], lat: 35.1696257, lng: 33.3595341, fee: null,
+    gmaps: "5511061135192418020", site: "https://seline-rooftop.com/",
+    posts: [ig("Ddqffh4Ej0l", "walkincyprus", "2026-09-24", false), { ...ig("DeXF19IjU6k", "seline_rooftop", "2026-10-11", false), own: true }],
+    sources: [
+      { name: "Seline Rooftop — official site", url: "https://seline-rooftop.com/" },
+      { name: "Music.net.cy — Seline Rooftop Bar returns, May 2026", url: "https://www.music.net.cy/i-epistrofi-tou-seline-rooftop-bar-to-apolyto-hot-spot-tis-protevousas/" },
+      { name: "Check In Cyprus — Seline, the new rooftop in Nicosia, June 2025", url: "https://www.checkincyprus.com/article/80290/pegame-protoi-sto-seline-to-neo-rooftop-tes-leukosias/" },
+      { name: "Cyprus Pulse — Seline, Japanese fusion in Nicosia", url: "https://cypruspulse.com/seline-japanese-fusion-nicosia/" },
+    ],
+  },
+  {
+    id: "glasshouse-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9880601, lng: 33.9665911, fee: null,
+    gmaps: "6305037888932064782", site: "https://www.glasshouse.com.cy/",
+    posts: [ig("Db08NjyoAzd", "worldspreciousplaces", "2026-08-09", true), { ...ig("DeUbdJut-pC", "glasshouseloungerestaurant", "2026-10-10", true), own: true }],
+    sources: [
+      { name: "GlassHouse — official site", url: "https://www.glasshouse.com.cy/" },
+      { name: "Adams Beach Hotel — restaurants and bars", url: "https://www.adams.com.cy/" },
+      { name: "GlassHouse on Instagram", url: "https://www.instagram.com/glasshouseloungerestaurant/" },
+    ],
+  },
+  {
+    id: "helicon-roofbar", region: "larnaca", types: ["nightlife"], lat: 34.9127012, lng: 33.6368022, fee: null,
+    gmaps: "13152175555775922194", fb: "https://www.facebook.com/helicon.roof/",
+    posts: [{ ...ig("De4RpjitVw-", "helicon_roofbar", "2026-10-24", true), own: true }, { ...ig("DcY6IJNNb33", "helicon_roofbar", "2026-08-23", true), own: true }],
+    sources: [
+      { name: "Helicon Roofbar on Facebook", url: "https://www.facebook.com/helicon.roof/" },
+      { name: "CyprusBites — Helicon Roofbar", url: "https://cyprusbites.com/bar/helicon-roofbar" },
+      { name: "Check In Cyprus — 20 rooftops for cocktails with a view", url: "https://www.checkincyprus.com/article/61335/20-uperokha-rooftop-gia-kokteil-me-aparamille-thea/" },
+    ],
+  },
+  {
+    id: "hippocampus-protaras", region: "ayia-napa", types: ["food", "nightlife"], lat: 35.0166387, lng: 34.0504029, fee: null,
+    gmaps: "11813367296080833095", site: "https://www.hippocampus-restaurant.com.cy/",
+    posts: [{ ...ig("De_l--7AXwQ", "hippocampus_protaras_cyprus", "2026-10-27", true), own: true }],
+    sources: [
+      { name: "Hippocampus — official site", url: "https://www.hippocampus-restaurant.com.cy/" },
+      { name: "Ello Cyprus — Hippocampus Lounge Restaurant", url: "https://ellocyprus.com/places/hippocampus/" },
+      { name: "Check In Cyprus — 20 rooftops for cocktails with a view", url: "https://www.checkincyprus.com/article/61335/20-uperokha-rooftop-gia-kokteil-me-aparamille-thea/" },
+    ],
+  },
+  {
+    id: "napa-view-sky-lounge", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9937384, lng: 34.0004915, fee: null,
+    gmaps: "6183345977504057728", site: "https://napaandmore.com/napa-view-skylounge/",
+    posts: [{ ...ig("DgmX_g6QS5k", "napa_view", "2026-12-06", false), own: true }, { ...ig("Dfg2nRWAa3v", "napa_view", "2026-11-09", false), own: true }],
+    sources: [
+      { name: "Napa & More — Napa View Sky Lounge, official page", url: "https://napaandmore.com/napa-view-skylounge/" },
+      { name: "GetAyiaNapa — Best rooftop bars in Ayia Napa", url: "https://getayianapa.com/guides/best-rooftop-bars-ayia-napa/" },
     ],
   },
 ];

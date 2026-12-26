@@ -22,8 +22,8 @@ export const inRegion = (r: Region) => SPOTS_PUB.filter((s) => s.region === r);
 export const st = (s: Spot, lang: Lang) => PL[lang].spots[s.id] as SpotText;
 
 export const urlPlaces = (lang: Lang) => `${prefix(lang)}/places-to-visit/`;
-/** Google Maps at the exact point (a pin on the coordinates, which also lists what Google has there). */
-export const spotMaps = (s: Spot) => `https://www.google.com/maps/search/?api=1&query=${s.lat.toFixed(5)},${s.lng.toFixed(5)}`;
+/** Google Maps: the place's own card when its id is known, else the exact point (a pin on the coordinates). */
+export const spotMaps = (s: Spot) => s.gmaps ? `https://www.google.com/maps?cid=${s.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${s.lat.toFixed(5)},${s.lng.toFixed(5)}`;
 export const indexV = (lang: Lang): IndexV => ({ n: new Intl.NumberFormat(LI[lang].locale).format(SPOTS_PUB.length) });
 export const eur = (v: number, lang: Lang) => new Intl.NumberFormat(LI[lang].locale, { style: "currency", currency: "EUR", maximumFractionDigits: v % 1 ? 2 : 0 }).format(v);
 
