@@ -14,7 +14,22 @@
   "gmaps": "10265891192739004744",
   "phone": "+357 24 400665",
   "price": "€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhAkCvfx2dm",
+      "by": "maqamalsultan",
+      "date": "2026-12-16",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "Dg2CfxHBxtd",
+      "by": "maqamalsultan",
+      "date": "2026-12-12",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -96,8 +111,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Shakshouka, eggs in tomato sauce, served in a clay dish.",
+        "Dg2CfxHBxtd": "A table of Lebanese mezze: tabbouleh, hummus and stuffed vine leaves."
+      },
+      "photosText": "The restaurant's own reels show shakshouka in a clay dish and a table of mezze.",
       "faq": [
         {
           "q": "Where is Maqam Al-Sultan?",
@@ -146,8 +164,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Σακσούκα, αυγά σε σάλτσα ντομάτας, σε πήλινο σκεύος.",
+        "Dg2CfxHBxtd": "Ένα τραπέζι με λιβανέζικους μεζέδες: ταμπουλέ, χούμους και γεμιστά αμπελόφυλλα."
+      },
+      "photosText": "Τα reels του ίδιου του εστιατορίου δείχνουν σακσούκα σε πήλινο και ένα τραπέζι με μεζέδες.",
       "faq": [
         {
           "q": "Πού βρίσκεται το Maqam Al-Sultan;",
@@ -196,8 +217,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Шакшука, яйца в томатном соусе, в глиняной миске.",
+        "Dg2CfxHBxtd": "Стол с ливанскими мезе: табуле, хумус и фаршированные виноградные листья."
+      },
+      "photosText": "Рилсы самого ресторана: шакшука в глиняной миске и стол с мезе.",
       "faq": [
         {
           "q": "Где находится Maqam Al-Sultan?",
@@ -246,8 +270,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "שקשוקה בכלי חרס.",
+        "Dg2CfxHBxtd": "שולחן של מזה לבנוני: טאבולה, חומוס ועלי גפן ממולאים."
+      },
+      "photosText": "הרילסים של המסעדה מראים שקשוקה בכלי חרס ושולחן מזה.",
       "faq": [
         {
           "q": "איפה נמצאת Maqam Al-Sultan?",
@@ -296,8 +323,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Szakszuka, czyli jajka w sosie pomidorowym, w glinianym naczyniu.",
+        "Dg2CfxHBxtd": "Stół z libańskim mezze: tabbouleh, hummus i faszerowane liście winogron."
+      },
+      "photosText": "Rolki restauracji pokazują szakszukę w glinianym naczyniu i stół z mezze.",
       "faq": [
         {
           "q": "Gdzie jest Maqam Al-Sultan?",
@@ -346,8 +376,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Schakschuka, Eier in Tomatensoße, in einer Tonschale.",
+        "Dg2CfxHBxtd": "Ein Tisch mit libanesischer Mezze: Taboulé, Hummus und gefüllte Weinblätter."
+      },
+      "photosText": "Die Reels des Restaurants zeigen Schakschuka in der Tonschale und einen Tisch mit Mezze.",
       "faq": [
         {
           "q": "Wo liegt Maqam Al-Sultan?",
@@ -396,8 +429,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Shakshuka, ägg i tomatsås, i en lerform.",
+        "Dg2CfxHBxtd": "Ett bord med libanesisk meze: tabbouleh, hummus och fyllda vinblad."
+      },
+      "photosText": "Restaurangens egna reels visar shakshuka i lerform och ett bord med meze.",
       "faq": [
         {
           "q": "Var ligger Maqam Al-Sultan?",
@@ -446,8 +482,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Shakshuka, ouă în sos de roșii, într-un vas de lut.",
+        "Dg2CfxHBxtd": "O masă cu mezze libanez: tabbouleh, humus și foi de viță umplute."
+      },
+      "photosText": "Reelurile restaurantului arată shakshuka în vas de lut și o masă cu mezze.",
       "faq": [
         {
           "q": "Unde se află Maqam Al-Sultan?",
@@ -496,8 +535,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Une chakchouka, des œufs à la sauce tomate, dans un plat en terre cuite.",
+        "Dg2CfxHBxtd": "Une table de mezze libanais : taboulé, houmous et feuilles de vigne farcies."
+      },
+      "photosText": "Les reels du restaurant montrent une chakchouka dans son plat en terre cuite et une table de mezze.",
       "faq": [
         {
           "q": "Où se trouve Maqam Al-Sultan ?",
@@ -546,8 +588,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhAkCvfx2dm": "Saksuka, vagyis tojás paradicsomszószban, agyagtálban.",
+        "Dg2CfxHBxtd": "Libanoni mezze az asztalon: tabbulé, humusz és töltött szőlőlevél."
+      },
+      "photosText": "Az étterem saját reeljei agyagtálas saksukát és egy mezzével megterített asztalt mutatnak.",
       "faq": [
         {
           "q": "Hol található a Maqam Al-Sultan?",

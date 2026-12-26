@@ -14,7 +14,22 @@
   "gmaps": "16957144743300273958",
   "phone": "+357 70 001050",
   "price": "€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DhYNH7FuI1p",
+      "by": "firistavern",
+      "date": "2026-12-25",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "DhIOfaSIIei",
+      "by": "firistavern",
+      "date": "2026-12-19",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -90,8 +105,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Wine glasses on a candlelit table.",
+        "DhIOfaSIIei": "A lamb shank on purée, passed over a candlelit table full of shared plates."
+      },
+      "photosText": "The tavern's own posts show a candlelit Christmas table with lamb, shared plates and wine.",
       "faq": [
         {
           "q": "When is there live music at Firis?",
@@ -146,8 +164,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Бокалы на столе при свечах.",
+        "DhIOfaSIIei": "Баранья голяшка на пюре над столом при свечах, где много блюд на всех."
+      },
+      "photosText": "Публикации самой таверны: рождественский стол при свечах с бараниной, общими блюдами и вином.",
       "faq": [
         {
           "q": "Когда в Firis живая музыка?",
@@ -202,8 +223,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Ποτήρια κρασιού σε τραπέζι με κεριά.",
+        "DhIOfaSIIei": "Κότσι αρνιού πάνω σε πουρέ, σε ένα τραπέζι με κεριά γεμάτο πιάτα για τη μέση."
+      },
+      "photosText": "Οι αναρτήσεις της ίδιας της ταβέρνας δείχνουν ένα χριστουγεννιάτικο τραπέζι με κεριά, αρνί, πιάτα για τη μέση και κρασί.",
       "faq": [
         {
           "q": "Πότε έχει ζωντανή μουσική το Firis;",
@@ -258,8 +282,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "כוסות יין על שולחן לאור נרות.",
+        "DhIOfaSIIei": "שוק טלה על פירה, מעל שולחן לאור נרות מלא במנות לחלוקה."
+      },
+      "photosText": "הפוסטים של הטברנה מראים שולחן חג לאור נרות עם טלה, מנות לחלוקה ויין.",
       "faq": [
         {
           "q": "מתי יש מוזיקה חיה ב־Firis?",
@@ -314,8 +341,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Kieliszki do wina na stole przy świecach.",
+        "DhIOfaSIIei": "Golonka jagnięca na purée nad stołem przy świecach, pełnym dań do podziału."
+      },
+      "photosText": "Posty tawerny pokazują świąteczny stół przy świecach z jagnięciną, daniami do podziału i winem.",
       "faq": [
         {
           "q": "Kiedy w Firis gra muzyka na żywo?",
@@ -370,8 +400,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Weingläser auf einem Tisch bei Kerzenlicht.",
+        "DhIOfaSIIei": "Eine Lammhaxe auf Püree über einem Tisch bei Kerzenlicht voller Teller zum Teilen."
+      },
+      "photosText": "Die Beiträge der Taverne zeigen einen Weihnachtstisch bei Kerzenlicht mit Lamm, Tellern zum Teilen und Wein.",
       "faq": [
         {
           "q": "Wann gibt es im Firis Livemusik?",
@@ -426,8 +459,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Vinglas på ett bord i levande ljus.",
+        "DhIOfaSIIei": "En lammlägg på puré över ett bord i levande ljus fullt av rätter att dela."
+      },
+      "photosText": "Tavernans egna inlägg visar ett julbord i levande ljus med lamm, rätter att dela och vin.",
       "faq": [
         {
           "q": "När är det livemusik på Firis?",
@@ -482,8 +518,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Pahare de vin pe o masă la lumina lumânărilor.",
+        "DhIOfaSIIei": "Ciolan de miel pe piure, deasupra unei mese la lumina lumânărilor, plină de feluri de împărțit."
+      },
+      "photosText": "Postările tavernei arată o masă de Crăciun la lumina lumânărilor, cu miel, feluri de împărțit și vin.",
       "faq": [
         {
           "q": "Când e muzică live la Firis?",
@@ -538,8 +577,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Des verres de vin sur une table aux chandelles.",
+        "DhIOfaSIIei": "Une souris d'agneau sur sa purée, au-dessus d'une table aux chandelles couverte de plats à partager."
+      },
+      "photosText": "Les publications de la taverne montrent une table de Noël aux chandelles, avec de l'agneau, des plats à partager et du vin.",
       "faq": [
         {
           "q": "Quand y a-t-il de la musique live chez Firis ?",
@@ -594,8 +636,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DhYNH7FuI1p": "Borospoharak egy gyertyafényes asztalon.",
+        "DhIOfaSIIei": "Báránycsülök pürén, egy közös tálakkal teli, gyertyafényes asztal fölött."
+      },
+      "photosText": "A taverna saját bejegyzései gyertyafényes karácsonyi asztalt mutatnak báránnyal, közös tálakkal és borral.",
       "faq": [
         {
           "q": "Mikor van élőzene a Firisben?",

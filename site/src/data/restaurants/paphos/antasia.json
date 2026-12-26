@@ -18,7 +18,22 @@
   "gmaps": "13127713343835096871",
   "price": "€€€",
   "phone": "+357 26 888002",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DgNYHgVNRAQ",
+      "by": "antasia.beach.club",
+      "date": "2026-11-26",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Df97YSvt_rG",
+      "by": "antasia.beach.club",
+      "date": "2026-11-20",
+      "own": true,
+      "reel": false
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -125,8 +140,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Tables by the glass front at sunset.",
+        "Df97YSvt_rG": "The bar under white canopies shaped like mushrooms."
+      },
+      "photosText": "The venue's own photos show the tables by the glass at sunset and the bar under its white canopies.",
       "faq": [
         {
           "q": "Is Antasia a restaurant or a beach club?",
@@ -183,8 +201,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Τραπέζια δίπλα στην τζαμαρία το ηλιοβασίλεμα.",
+        "Df97YSvt_rG": "Το μπαρ κάτω από λευκά στέγαστρα σε σχήμα μανιταριού."
+      },
+      "photosText": "Οι φωτογραφίες του ίδιου του χώρου δείχνουν τα τραπέζια δίπλα στην τζαμαρία το ηλιοβασίλεμα και το μπαρ κάτω από τα λευκά στέγαστρα.",
       "faq": [
         {
           "q": "Το Antasia είναι εστιατόριο ή beach club;",
@@ -241,8 +262,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Столики у стеклянной стены на закате.",
+        "Df97YSvt_rG": "Бар под белыми навесами в форме грибов."
+      },
+      "photosText": "Фото самого заведения: столики у стекла на закате и бар под белыми навесами.",
       "faq": [
         {
           "q": "Antasia — это ресторан или бич-клуб?",
@@ -299,8 +323,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "שולחנות ליד קיר הזכוכית בשקיעה.",
+        "Df97YSvt_rG": "הבר מתחת לסוככים לבנים בצורת פטרייה."
+      },
+      "photosText": "התמונות של המקום מראות את השולחנות ליד הזכוכית בשקיעה ואת הבר מתחת לסוככים הלבנים.",
       "faq": [
         {
           "q": "Antasia היא מסעדה או מועדון חוף?",
@@ -357,8 +384,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Stoliki przy przeszklonej ścianie o zachodzie słońca.",
+        "Df97YSvt_rG": "Bar pod białymi zadaszeniami w kształcie grzybów."
+      },
+      "photosText": "Zdjęcia lokalu pokazują stoliki przy szybie o zachodzie słońca i bar pod białymi zadaszeniami.",
       "faq": [
         {
           "q": "Antasia to restauracja czy beach club?",
@@ -415,8 +445,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Tische an der Glasfront bei Sonnenuntergang.",
+        "Df97YSvt_rG": "Die Bar unter weißen, pilzförmigen Dächern."
+      },
+      "photosText": "Die Fotos des Hauses zeigen die Tische am Glas bei Sonnenuntergang und die Bar unter den weißen Dächern.",
       "faq": [
         {
           "q": "Ist Antasia ein Restaurant oder ein Beachclub?",
@@ -473,8 +506,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Bord vid glasväggen i solnedgången.",
+        "Df97YSvt_rG": "Baren under vita tak formade som svampar."
+      },
+      "photosText": "Ställets egna bilder visar borden vid glaset i solnedgången och baren under de vita taken.",
       "faq": [
         {
           "q": "Är Antasia en restaurang eller en strandklubb?",
@@ -531,8 +567,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Mese lângă peretele de sticlă, la apus.",
+        "Df97YSvt_rG": "Barul sub copertine albe în formă de ciuperci."
+      },
+      "photosText": "Fotografiile localului arată mesele de lângă geam la apus și barul de sub copertinele albe.",
       "faq": [
         {
           "q": "Antasia e restaurant sau beach club?",
@@ -589,8 +628,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Des tables près de la baie vitrée au coucher du soleil.",
+        "Df97YSvt_rG": "Le bar sous des auvents blancs en forme de champignons."
+      },
+      "photosText": "Les photos du lieu montrent les tables près de la baie vitrée au coucher du soleil et le bar sous ses auvents blancs.",
       "faq": [
         {
           "q": "Antasia, c'est un restaurant ou un beach club ?",
@@ -647,8 +689,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgNYHgVNRAQ": "Asztalok az üvegfal mellett naplementekor.",
+        "Df97YSvt_rG": "A bár fehér, gomba alakú tetők alatt."
+      },
+      "photosText": "A hely saját fotói az üvegfal melletti asztalokat mutatják naplementekor és a bárt a fehér tetők alatt.",
       "faq": [
         {
           "q": "Az Antasia étterem vagy strandklub?",

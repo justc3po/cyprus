@@ -16,7 +16,15 @@
   "gmaps": "549079627398835710",
   "phone": "+357 24 400121",
   "price": "€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DceB4JQMPQR",
+      "by": "cypruseats",
+      "date": "2026-08-25",
+      "own": false,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -86,8 +94,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "A walk through the old house: a wall of vintage clocks, warm lamps and a blue sofa."
+      },
+      "photosText": "A food blog's reel, made with the café, shows the rooms of the old house.",
       "faq": [
         {
           "q": "Is Lavita good for brunch?",
@@ -142,8 +152,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "Прогулка по старому дому: стена с винтажными часами, тёплый свет ламп и синий диван."
+      },
+      "photosText": "Рилс кулинарного блога, снятый вместе с кафе, показывает комнаты старого дома.",
       "faq": [
         {
           "q": "Хороша ли Lavita для бранча?",
@@ -198,8 +210,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "Μια βόλτα στο παλιό σπίτι: ένας τοίχος με παλιά ρολόγια, ζεστά φωτιστικά και ένας μπλε καναπές."
+      },
+      "photosText": "Ένα reel από σελίδα για φαγητό, μαζί με το καφέ, δείχνει τα δωμάτια του παλιού σπιτιού.",
       "faq": [
         {
           "q": "Είναι καλό το Lavita για brunch;",
@@ -254,8 +268,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "סיור בבית הישן: קיר של שעונים עתיקים, מנורות באור חם וספה כחולה."
+      },
+      "photosText": "רילס של בלוג אוכל, יחד עם בית הקפה, מראה את חדרי הבית הישן.",
       "faq": [
         {
           "q": "האם Lavita מתאים לבראנץ'?",
@@ -310,8 +326,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "Spacer po starym domu: ściana z zabytkowymi zegarami, ciepłe lampy i niebieska sofa."
+      },
+      "photosText": "Rolka bloga kulinarnego, nagrana wspólnie z kawiarnią, pokazuje pokoje starego domu.",
       "faq": [
         {
           "q": "Czy Lavita to dobre miejsce na brunch?",
@@ -366,8 +384,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "Ein Rundgang durch das alte Haus: eine Wand voller alter Uhren, warme Lampen und ein blaues Sofa."
+      },
+      "photosText": "Das Reel eines Foodblogs, gemeinsam mit dem Café, zeigt die Räume des alten Hauses.",
       "faq": [
         {
           "q": "Eignet sich Lavita für einen Brunch?",
@@ -422,8 +442,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "En rundtur i det gamla huset: en vägg med gamla klockor, varma lampor och en blå soffa."
+      },
+      "photosText": "En matbloggs reel, gjord tillsammans med kaféet, visar rummen i det gamla huset.",
       "faq": [
         {
           "q": "Är Lavita ett bra brunchställe?",
@@ -478,8 +500,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "O plimbare prin casa veche: un perete cu ceasuri de epocă, lămpi calde și o canapea albastră."
+      },
+      "photosText": "Un reel al unui blog culinar, făcut împreună cu cafeneaua, arată camerele casei vechi.",
       "faq": [
         {
           "q": "E Lavita un loc bun pentru brunch?",
@@ -534,8 +558,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "Une visite de la vieille maison : un mur d'horloges anciennes, des lampes à la lumière chaude et un canapé bleu."
+      },
+      "photosText": "Le reel d'un blog culinaire, réalisé avec le café, montre les pièces de la vieille maison.",
       "faq": [
         {
           "q": "Lavita est-il une bonne adresse pour bruncher ?",
@@ -590,8 +616,10 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DceB4JQMPQR": "Séta a régi házban: egy fal régi órákkal, meleg fényű lámpák és egy kék kanapé."
+      },
+      "photosText": "Egy gasztroblog kávézóval közös reelje a régi ház szobáit mutatja.",
       "faq": [
         {
           "q": "Jó hely a Lavita brunchra?",

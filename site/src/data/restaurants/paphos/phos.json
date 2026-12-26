@@ -17,7 +17,22 @@
   "gmaps": "13774267591880292921",
   "phone": "+357 97 828828",
   "price": "€€€",
-  "posts": [],
+  "posts": [
+    {
+      "id": "DgW0YiIHGOq",
+      "by": "phosrestaurantcyprus",
+      "date": "2026-11-30",
+      "own": true,
+      "reel": false
+    },
+    {
+      "id": "Df9EiDnCW8g",
+      "by": "phosrestaurantcyprus",
+      "date": "2026-11-20",
+      "own": true,
+      "reel": true
+    }
+  ],
   "sources": [
     {
       "kind": "site",
@@ -100,8 +115,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Meat with potatoes and lemon, baked in parchment.",
+        "Df9EiDnCW8g": "A saxophonist playing on the terrace at dusk."
+      },
+      "photosText": "The restaurant's own posts show meat baked in parchment and live saxophone on the terrace.",
       "faq": [
         {
           "q": "Where is PHOS?",
@@ -157,8 +175,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Мясо с картофелем и лимоном в пергаменте.",
+        "Df9EiDnCW8g": "Саксофонист играет на террасе в сумерках."
+      },
+      "photosText": "Публикации самого ресторана: мясо в пергаменте и живой саксофон на террасе.",
       "faq": [
         {
           "q": "Где находится PHOS?",
@@ -214,8 +235,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Κρέας με πατάτες και λεμόνι στη λαδόκολλα.",
+        "Df9EiDnCW8g": "Ένας σαξοφωνίστας παίζει στη βεράντα το σούρουπο."
+      },
+      "photosText": "Οι αναρτήσεις του ίδιου του εστιατορίου δείχνουν κρέας στη λαδόκολλα και ζωντανό σαξόφωνο στη βεράντα.",
       "faq": [
         {
           "q": "Πού βρίσκεται το PHOS;",
@@ -271,8 +295,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "בשר עם תפוחי אדמה ולימון, אפוי בנייר אפייה.",
+        "Df9EiDnCW8g": "סקסופוניסט מנגן במרפסת בשעת דמדומים."
+      },
+      "photosText": "הפוסטים של המסעדה מראים בשר אפוי בנייר ונגינת סקסופון חיה במרפסת.",
       "faq": [
         {
           "q": "איפה נמצאת PHOS?",
@@ -328,8 +355,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Mięso z ziemniakami i cytryną pieczone w pergaminie.",
+        "Df9EiDnCW8g": "Saksofonista gra na tarasie o zmierzchu."
+      },
+      "photosText": "Posty restauracji pokazują mięso pieczone w pergaminie i saksofon na żywo na tarasie.",
       "faq": [
         {
           "q": "Gdzie jest PHOS?",
@@ -385,8 +415,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Fleisch mit Kartoffeln und Zitrone, in Pergament gegart.",
+        "Df9EiDnCW8g": "Ein Saxofonist spielt in der Dämmerung auf der Terrasse."
+      },
+      "photosText": "Die Beiträge des Restaurants zeigen Fleisch im Pergament und Live-Saxofon auf der Terrasse.",
       "faq": [
         {
           "q": "Wo liegt PHOS?",
@@ -442,8 +475,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Kött med potatis och citron, bakat i smörpapper.",
+        "Df9EiDnCW8g": "En saxofonist spelar på terrassen i skymningen."
+      },
+      "photosText": "Restaurangens egna inlägg visar kött i smörpapper och levande saxofonmusik på terrassen.",
       "faq": [
         {
           "q": "Var ligger PHOS?",
@@ -499,8 +535,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Carne cu cartofi și lămâie, coaptă în hârtie de pergament.",
+        "Df9EiDnCW8g": "Un saxofonist cântă pe terasă la amurg."
+      },
+      "photosText": "Postările restaurantului arată carne coaptă în pergament și saxofon live pe terasă.",
       "faq": [
         {
           "q": "Unde se află PHOS?",
@@ -556,8 +595,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "De la viande aux pommes de terre et au citron, cuite en papillote.",
+        "Df9EiDnCW8g": "Un saxophoniste joue sur la terrasse au crépuscule."
+      },
+      "photosText": "Les publications du restaurant montrent une viande en papillote et un saxophone en direct sur la terrasse.",
       "faq": [
         {
           "q": "Où se trouve PHOS ?",
@@ -613,8 +655,11 @@
           ]
         }
       ],
-      "posts": {},
-      "photosText": "",
+      "posts": {
+        "DgW0YiIHGOq": "Hús burgonyával és citrommal, sütőpapírban sütve.",
+        "Df9EiDnCW8g": "Egy szaxofonos játszik a teraszon alkonyatkor."
+      },
+      "photosText": "Az étterem saját bejegyzései sütőpapírban sült húst és élő szaxofonzenét mutatnak a teraszon.",
       "faq": [
         {
           "q": "Hol található a PHOS?",
