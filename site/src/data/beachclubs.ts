@@ -40,6 +40,8 @@ export interface Club {
   /** Instagram handle; "" when the club has none (no Instagram row) */
   ig: string;
   site?: string | null;
+  /** its own Facebook page, for a club that has no website: the website button then leads there */
+  fb?: string;
   phone?: string | null;
   /** Google Maps place (CID), when someone found it by hand; it wins over the coordinates for the map link */
   gmaps?: string;

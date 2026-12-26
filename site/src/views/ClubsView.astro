@@ -55,7 +55,7 @@ const clubLd = c && x && {
   ...(c.since ? { foundingDate: String(c.since) } : {}),
   ...(c.site ? { url: c.site } : {}),
   ...(c.phone ? { telephone: c.phone } : {}),
-  ...(c.ig ? { sameAs: [`https://www.instagram.com/${c.ig}/`] } : {}),
+  ...(c.ig || c.fb ? { sameAs: [...(c.ig ? [`https://www.instagram.com/${c.ig}/`] : []), ...(c.fb ? [c.fb] : [])] } : {}),
   hasMap: clubMaps(c),
 };
 const listLd = (page.kind === "index" || page.kind === "area") && {
@@ -85,7 +85,7 @@ const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.fre
       {x && <div class="eyebrow">{x.kicker}</div>}
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
-      {c && <div class="topacts"><a class="mapbtn" href={clubMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>{c.site && <a class="igjump sitebtn" href={c.site} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>{WEBSITE[lang].full}</a>}{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
+      {c && <div class="topacts"><a class="mapbtn" href={clubMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>{(c.site || c.fb) && <a class="igjump sitebtn" href={c.site || c.fb} target="_blank" rel="noopener">{c.site ? <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> : <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.5-3.2h-3.1V8.3c0-1 .4-1.7 1.8-1.7h1.5V3.8c-.5-.1-1.3-.2-2.2-.2-2.6 0-4.2 1.5-4.2 4.3v2.3H7.7v3.2h2.8V21Z" fill="currentColor" /></svg>}{c.site ? WEBSITE[lang].full : WEBSITE[lang].fb}</a>}{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
     </div>
   </header>
 
@@ -112,6 +112,7 @@ const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.fre
           {c.since && <><dt>{u.since}</dt><dd>{c.since}</dd></>}
           {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}>{c.phone}</a></dd></>}
           {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          {c.fb && <><dt>Facebook</dt><dd><a href={c.fb} target="_blank" rel="noopener">{c.name}</a></dd></>}
           {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
         </dl>
         <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
@@ -149,7 +150,7 @@ const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.fre
               <h3><a href={urlClub(lang, q)}>{q.name}</a></h3>
               <p>{clt(q, lang).desc}</p>
               <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
-              <CardActs mapHref={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} siteHref={q.site || undefined} siteLabel={WEBSITE[lang].short} siteAria={`${WEBSITE[lang].full}: ${q.name}`} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <CardActs mapHref={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} siteHref={q.site || q.fb} siteLabel={q.site ? WEBSITE[lang].short : "Facebook"} siteAria={`${q.site ? WEBSITE[lang].full : WEBSITE[lang].fb}: ${q.name}`} fb={!q.site} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </li>
           ))}
         </ul>
