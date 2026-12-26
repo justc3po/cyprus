@@ -7,6 +7,7 @@
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
+import SiteBtn from "../components/SiteBtn.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
@@ -43,9 +44,9 @@ const crumbs = [
   ...(c ? [{ name: h1, path: urlPark(lang, c) }] : []),
 ];
 // One list of rows for the cards, the table and the ItemList: the parks with their own page, then the linked places.
-interface Row { id: string; name: string; href: string; kind: "park" | "sea-park" | "hotel"; where: string; kicker: string; desc: string; features: ParkFeature[]; adult: number | null; child: number | null; half: boolean; year: string; season: string; map?: string; mapPhotos?: string }
+interface Row { id: string; name: string; href: string; kind: "park" | "sea-park" | "hotel"; where: string; kicker: string; desc: string; features: ParkFeature[]; adult: number | null; child: number | null; half: boolean; year: string; season: string; map?: string; mapPhotos?: string; site?: string | null }
 const own: Row[] = PARKS.map((p) => ({ id: p.slug, name: p.name, href: urlPark(lang, p), kind: p.kind, where: pShort(p, lang), kicker: pat(p, lang).kicker, desc: pat(p, lang).desc, features: p.features,
-  adult: p.tickets?.adult ?? null, child: p.tickets?.child ?? null, half: !!p.tickets?.halfHour, year: p.tickets?.date.slice(0, 4) ?? "", season: p.season, map: parkMaps(p), mapPhotos: p.posts.length ? `${urlPark(lang, p)}#photos` : undefined }));
+  adult: p.tickets?.adult ?? null, child: p.tickets?.child ?? null, half: !!p.tickets?.halfHour, year: p.tickets?.date.slice(0, 4) ?? "", season: p.season, map: parkMaps(p), site: p.site, mapPhotos: p.posts.length ? `${urlPark(lang, p)}#photos` : undefined }));
 const linked: Row[] = LINKED.map((p) => ({ id: p.slug, name: p.name, href: p.href(lang), kind: p.kind, where: p.where(lang), kicker: `${u.kinds[p.kind]} · ${p.where(lang)}`, desc: linkedLine(p, lang), features: p.features,
   adult: p.adult, child: p.child, half: false, year: p.adult != null ? p.year : "", season: p.season }));
 const rows = [...own, ...linked];
@@ -88,7 +89,7 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
       {x && <div class="eyebrow">{x.kicker}</div>}
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
-      {c && <div class="topacts"><a class="mapbtn" href={parkMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
+      {c && <div class="topacts"><a class="mapbtn" href={parkMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a><SiteBtn site={c.site} lang={lang} />{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
     </div>
   </header>
 
@@ -149,7 +150,7 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
               <h3><a href={q.href}>{q.name}</a></h3>
               <p>{q.desc}</p>
               <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
-              {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} photosHref={q.mapPhotos} photosLabel={u.load} />}
+              {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosHref={q.mapPhotos} photosLabel={u.load} />}
             </li>
           ))}
         </ul>

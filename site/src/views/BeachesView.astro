@@ -137,7 +137,7 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
               <h3><a href={urlBeach(lang, q)}>{q.name}</a></h3>
               <p>{bet(q, lang).desc}</p>
               <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
-              <CardActs mapHref={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <CardActs mapHref={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </li>
           ))}
         </ul>

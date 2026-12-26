@@ -8,6 +8,7 @@ import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
+import SiteBtn from "../components/SiteBtn.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
@@ -53,7 +54,7 @@ const wineryLd = c && x && {
   ...(c.since ? { foundingDate: String(c.since) } : {}),
   ...(c.site ? { url: c.site } : {}),
   ...(c.phone ? { telephone: c.phone } : {}),
-  ...(c.ig ? { sameAs: [`https://www.instagram.com/${c.ig}/`] } : {}),
+  ...(c.ig || c.fb ? { sameAs: [...(c.ig ? [`https://www.instagram.com/${c.ig}/`] : []), ...(c.fb ? [c.fb] : [])] } : {}),
   ...(c.price ? { priceRange: c.price } : {}),
   hasMap: wineryMaps(c),
 };
@@ -82,7 +83,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
       {x && <div class="eyebrow">{x.kicker}</div>}
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
-      {c && <div class="topacts"><a class="mapbtn" href={wineryMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a>{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
+      {c && <div class="topacts"><a class="mapbtn" href={wineryMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a><SiteBtn site={c.site} fb={c.fb} lang={lang} />{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
     </div>
   </header>
 
@@ -108,6 +109,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
           {c.grapes && c.grapes.length > 0 && <><dt>{u.grapes}</dt><dd>{c.grapes.join(", ")}</dd></>}
           {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}>{c.phone}</a></dd></>}
           {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          {c.fb && <><dt>Facebook</dt><dd><a href={c.fb} target="_blank" rel="noopener">{c.name}</a></dd></>}
           {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
         </dl>
         <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
@@ -145,7 +147,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
               <h3><a href={urlWinery(lang, q)}>{q.name}</a></h3>
               <p>{wit(q, lang).desc}</p>
               <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
-              <CardActs mapHref={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <CardActs mapHref={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </li>
           ))}
         </ul>

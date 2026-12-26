@@ -10,6 +10,7 @@
   "lng": 32.8376797,
   "visits": [
     "tastings",
+    "tours",
     "food"
   ],
   "booking": "advised",
@@ -24,6 +25,7 @@
     "Syrah"
   ],
   "ig": "lionspiritwd",
+  "site": "https://lionspirit.eu/",
   "phone": "+357 25 422525",
   "season": "unknown",
   "posts": [
@@ -36,6 +38,12 @@
     }
   ],
   "sources": [
+    {
+      "kind": "official",
+      "name": "LionSpirit: tastings, tours and opening hours",
+      "url": "https://lionspirit.eu/visit",
+      "date": "2026-12"
+    },
     {
       "kind": "news",
       "name": "Cyprus Mail (George Kassianos): Lambouri winery has been producing wine for hundreds of years",
@@ -90,12 +98,12 @@
     "en": {
       "place": "Kato Platres, Troodos, at over 1,000 m",
       "kicker": "An old Platres wine family, now pouring its LionSpirit range",
-      "seoTitle": "Lambouri Winery, Kato Platres: tastings and weekend lunch",
-      "desc": "Lambouri Winery in Kato Platres: wines, Commandaria and spirits from vineyards above 1,000 m, open daily 10:00–18:00, with a weekend buffet lunch and tasting.",
-      "lead": "The Lambouri family has made wine in Kato Platres for some 350 years and released its first bottles under the family name in the late 1980s. Roland Wig, who bought into the winery, now sells a LionSpirit range alongside older Lambouri wines, Commandaria and spirits. Listings give daily hours of 10:00 to 18:00, and at weekends a buffet lunch on the roof ends with a free tasting.",
-      "visits": "Tastings, wine bar and weekend lunch, booking advised",
-      "hours": "Daily 10:00–18:00 (CyprusAlive and Hopsa listings, 2024–2026); call ahead",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Kato Platres: tastings and distillery tour",
+      "desc": "Lambouri Winery in Kato Platres: wines, Commandaria and spirits from vineyards above 1,000 m, tastings from €10, distillery tours and a rooftop bistro.",
+      "lead": "The Lambouri family has made wine in Kato Platres for some 350 years and released its first bottles under the family name in the late 1980s. Roland Wig, who bought into the winery, now sells a LionSpirit range alongside older Lambouri wines, Commandaria and spirits. Tastings start at €10, tours go through the working distillery and the barrel cellars, and there is a bistro on the roof.",
+      "visits": "Tastings, distillery tours and a rooftop bistro",
+      "hours": "Nov–Mar: Sun–Thu 10:00–18:00, Fri–Sat 10:00–20:00; Apr–Oct: Tue–Sat 10:00–20:00, Sun 10:00–18:00, Mon 10:00–19:00 (winery site, Dec 2026)",
+      "price": "Tastings €10 (3 wines), €18 (6 wines) or €25 (deluxe) (winery site, Dec 2026)",
       "body": [
         {
           "h": "The winery and its story",
@@ -114,7 +122,8 @@
         {
           "h": "Visiting",
           "p": [
-            "Listings on CyprusAlive and Hopsa give opening hours of 10:00 to 18:00 every day, and Cyprus Mail described a new wine bar where the LionSpirit wines are poured. On Saturdays and Sundays from 12:30 to 15:30 there is lunch on the roof: a glass of prosecco on arrival, a buffet of Cypriot and international dishes made with produce from around Platres, a glass of LionSpirit wine and a free tasting afterwards; CyprusAlive advises booking. No tasting prices are published, and the winery's website did not load in December 2026, so call 25 422525."
+            "The winery's own site gives winter hours, from November to March, of 10:00 to 18:00 from Sunday to Thursday and 10:00 to 20:00 on Friday and Saturday. From April to October it opens 10:00 to 20:00 from Tuesday to Saturday, until 18:00 on Sunday and until 19:00 on Monday. A tasting of three wines costs €10, six wines €18 and a deluxe set of five €25. A tour of the distillery and the barrel cellars with six wines is €25 and has to be booked at least a day ahead (prices from December 2026).",
+            "The rooftop bistro is closed on Tuesdays and serves burgers, salads and vegan plates. CyprusAlive also describes a weekend buffet lunch with a free tasting, but the winery's site does not mention it, so ask on 25 422525."
           ]
         },
         {
@@ -127,11 +136,11 @@
       "faq": [
         {
           "q": "When is Lambouri Winery open?",
-          "a": "Listings give 10:00 to 18:00 every day, but call 25 422525 to check before you go."
+          "a": "From November to March 10:00–18:00, on Friday and Saturday until 20:00. From April to October 10:00–20:00 from Tuesday to Saturday, until 18:00 on Sunday and until 19:00 on Monday."
         },
         {
-          "q": "What is the weekend lunch?",
-          "a": "A buffet lunch on the roof on Saturdays and Sundays from 12:30 to 15:30, with prosecco, a glass of LionSpirit wine and a free tasting. Booking is recommended."
+          "q": "How much does a tasting cost?",
+          "a": "€10 for three wines, €18 for six and €25 for a deluxe set of five, according to the winery's site in December 2026. A tour with six wines is €25."
         },
         {
           "q": "What is Ya'in Kafrisin?",
@@ -146,12 +155,12 @@
     "ru": {
       "place": "Като-Платрес, Троодос, на высоте больше 1000 м",
       "kicker": "Старая винодельческая семья из Платреса, которая теперь наливает линейку LionSpirit",
-      "seoTitle": "Lambouri Winery, Като-Платрес: дегустации и обед в выходные",
-      "desc": "Lambouri Winery в Като-Платресе: вина, Commandaria и крепкие напитки с виноградников выше 1000 м. Ежедневно 10:00–18:00, по выходным обед-буфет с дегустацией.",
-      "lead": "Семья Ламбури делает вино в Като-Платресе около 350 лет, а первые бутылки под семейным именем выпустила в конце 1980-х. Роланд Виг, ставший совладельцем винодельни, сейчас продаёт линейку LionSpirit наряду со старыми винами Lambouri, Commandaria и крепкими напитками. По данным каталогов, винодельня открыта ежедневно с 10:00 до 18:00, а по выходным на крыше устраивают обед-буфет, который заканчивается бесплатной дегустацией.",
-      "visits": "Дегустации, винный бар и обед по выходным, лучше записаться",
-      "hours": "Ежедневно 10:00–18:00 (каталоги CyprusAlive и Hopsa, 2024–2026); звоните заранее",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Като-Платрес: дегустации и дистиллерия",
+      "desc": "Lambouri Winery в Като-Платресе: вина, Commandaria и крепкие напитки с виноградников выше 1000 м, дегустации от 10 €, туры по дистиллерии и бистро на крыше.",
+      "lead": "Семья Ламбури делает вино в Като-Платресе около 350 лет, а первые бутылки под семейным именем выпустила в конце 1980-х. Роланд Виг, ставший совладельцем винодельни, сейчас продаёт линейку LionSpirit наряду со старыми винами Lambouri, Commandaria и крепкими напитками. Дегустации стоят от 10 €, на экскурсиях показывают действующую дистиллерию и погреба с бочками, а на крыше работает бистро.",
+      "visits": "Дегустации, экскурсии по дистиллерии и бистро на крыше",
+      "hours": "Ноябрь–март: вс–чт 10:00–18:00, пт–сб 10:00–20:00; апрель–октябрь: вт–сб 10:00–20:00, вс 10:00–18:00, пн 10:00–19:00 (сайт винодельни, декабрь 2026)",
+      "price": "Дегустации 10 € (3 вина), 18 € (6 вин) или 25 € (Deluxe) (сайт винодельни, декабрь 2026)",
       "body": [
         {
           "h": "Винодельня и её история",
@@ -170,7 +179,8 @@
         {
           "h": "Посещение",
           "p": [
-            "По данным каталогов CyprusAlive и Hopsa, винодельня открыта ежедневно с 10:00 до 18:00, а Cyprus Mail описывала новый винный бар, где наливают вина LionSpirit. По субботам и воскресеньям с 12:30 до 15:30 на крыше подают обед: бокал просекко по приезде, буфет из кипрских и интернациональных блюд из продуктов с окрестностей Платреса, бокал вина LionSpirit и после — бесплатная дегустация; CyprusAlive советует бронировать. Цены на дегустации не опубликованы, а сайт винодельни в декабре 2026 года не открывался, так что звоните по номеру 25 422525."
+            "По данным сайта винодельни, зимой, с ноября по март, она открыта с 10:00 до 18:00 с воскресенья по четверг и с 10:00 до 20:00 в пятницу и субботу. С апреля по октябрь — с 10:00 до 20:00 со вторника по субботу, до 18:00 в воскресенье и до 19:00 в понедельник. Дегустация трёх вин стоит 10 €, шести — 18 €, набор Deluxe из пяти вин — 25 €. Экскурсия по дистиллерии и погребам с шестью винами обойдётся в 25 €, записываться нужно минимум за день (цены на декабрь 2026 года).",
+            "Бистро на крыше закрыто по вторникам, там подают бургеры, салаты и веганские блюда. CyprusAlive пишет ещё про обед-буфет по выходным с бесплатной дегустацией, но на сайте винодельни его нет, так что уточните по номеру 25 422525."
           ]
         },
         {
@@ -183,11 +193,11 @@
       "faq": [
         {
           "q": "Когда открыта Lambouri Winery?",
-          "a": "Каталоги указывают ежедневно с 10:00 до 18:00, но перед поездкой уточните по телефону 25 422525."
+          "a": "С ноября по март 10:00–18:00, в пятницу и субботу до 20:00. С апреля по октябрь 10:00–20:00 со вторника по субботу, в воскресенье до 18:00, в понедельник до 19:00."
         },
         {
-          "q": "Что за обед по выходным?",
-          "a": "Обед-буфет на крыше по субботам и воскресеньям с 12:30 до 15:30, с просекко, бокалом вина LionSpirit и бесплатной дегустацией. Лучше забронировать."
+          "q": "Сколько стоит дегустация?",
+          "a": "10 € за три вина, 18 € за шесть и 25 € за набор Deluxe из пяти вин, по данным сайта винодельни на декабрь 2026 года. Экскурсия с шестью винами стоит 25 €."
         },
         {
           "q": "Что такое Ya'in Kafrisin?",
@@ -202,12 +212,12 @@
     "el": {
       "place": "Κάτω Πλάτρες, Τρόοδος, σε υψόμετρο πάνω από 1.000 μ.",
       "kicker": "Παλιά οικογένεια κρασιού των Πλατρών, που σήμερα σερβίρει τη σειρά LionSpirit",
-      "seoTitle": "Lambouri Winery, Κάτω Πλάτρες: γευσιγνωσίες, γεύμα",
-      "desc": "Lambouri Winery, Κάτω Πλάτρες: κρασιά, Κουμανδαρία, αποστάγματα από αμπέλια άνω των 1.000 μ., καθημερινά 10:00–18:00, γεύμα και γευσιγνωσία Σαββατοκύριακο.",
-      "lead": "Η οικογένεια Λαμπούρη φτιάχνει κρασί στις Κάτω Πλάτρες εδώ και περίπου 350 χρόνια και κυκλοφόρησε τις πρώτες της φιάλες με το οικογενειακό όνομα στα τέλη της δεκαετίας του 1980. Ο Roland Wig, που έγινε συνιδιοκτήτης του οινοποιείου, πουλά σήμερα τη σειρά LionSpirit μαζί με παλαιότερα κρασιά Lambouri, Κουμανδαρία και αποστάγματα. Οι καταχωρίσεις δίνουν καθημερινό ωράριο 10:00 έως 18:00, και τα Σαββατοκύριακα ένα μπουφέ στην ταράτσα για μεσημεριανό κλείνει με δωρεάν γευσιγνωσία.",
-      "visits": "Γευσιγνωσίες, wine bar και γεύμα το Σαββατοκύριακο, συνιστάται κράτηση",
-      "hours": "Καθημερινά 10:00–18:00 (καταχωρίσεις CyprusAlive και Hopsa, 2024–2026)· τηλεφωνήστε από πριν",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Κάτω Πλάτρες: γευσιγνωσίες, ξενάγηση",
+      "desc": "Lambouri Winery, Κάτω Πλάτρες: κρασιά, Κουμανδαρία, αποστάγματα από αμπέλια άνω των 1.000 μ., γευσιγνωσίες από 10 €, ξεναγήσεις και μπιστρό στην ταράτσα.",
+      "lead": "Η οικογένεια Λαμπούρη φτιάχνει κρασί στις Κάτω Πλάτρες εδώ και περίπου 350 χρόνια και κυκλοφόρησε τις πρώτες της φιάλες με το οικογενειακό όνομα στα τέλη της δεκαετίας του 1980. Ο Roland Wig, που έγινε συνιδιοκτήτης του οινοποιείου, πουλά σήμερα τη σειρά LionSpirit μαζί με παλαιότερα κρασιά Lambouri, Κουμανδαρία και αποστάγματα. Οι γευσιγνωσίες ξεκινούν από 10 €, οι ξεναγήσεις περνούν από το αποστακτήριο και τα κελάρια με τα βαρέλια, και στην ταράτσα υπάρχει μπιστρό.",
+      "visits": "Γευσιγνωσίες, ξεναγήσεις στο αποστακτήριο και μπιστρό στην ταράτσα",
+      "hours": "Νοέμβριος–Μάρτιος: Κυρ.–Πέμ. 10:00–18:00, Παρ.–Σάβ. 10:00–20:00· Απρίλιος–Οκτώβριος: Τρ.–Σάβ. 10:00–20:00, Κυρ. 10:00–18:00, Δευτ. 10:00–19:00 (ιστότοπος οινοποιείου, Δεκέμβριος 2026)",
+      "price": "Γευσιγνωσίες 10 € (3 κρασιά), 18 € (6 κρασιά) ή 25 € (Deluxe) (ιστότοπος οινοποιείου, Δεκέμβριος 2026)",
       "body": [
         {
           "h": "Το οινοποιείο και η ιστορία του",
@@ -226,7 +236,8 @@
         {
           "h": "Η επίσκεψη",
           "p": [
-            "Οι καταχωρίσεις στο CyprusAlive και στο Hopsa δίνουν ωράριο 10:00 έως 18:00 κάθε μέρα, και η Cyprus Mail περιέγραψε ένα νέο wine bar όπου σερβίρονται τα κρασιά LionSpirit. Σάββατο και Κυριακή από 12:30 έως 15:30 υπάρχει μεσημεριανό στην ταράτσα: ένα ποτήρι prosecco στην άφιξη, μπουφές με κυπριακά και διεθνή πιάτα από προϊόντα της περιοχής των Πλατρών, ένα ποτήρι κρασί LionSpirit και στη συνέχεια δωρεάν γευσιγνωσία· το CyprusAlive συνιστά κράτηση. Τιμές γευσιγνωσίας δεν δημοσιεύονται, και ο ιστότοπος του οινοποιείου δεν φόρτωνε τον Δεκέμβριο του 2026, οπότε τηλεφωνήστε στο 25 422525."
+            "Σύμφωνα με τον ιστότοπο του οινοποιείου, τον χειμώνα, από Νοέμβριο έως Μάρτιο, είναι ανοιχτό 10:00 έως 18:00 από Κυριακή έως Πέμπτη και 10:00 έως 20:00 Παρασκευή και Σάββατο. Από Απρίλιο έως Οκτώβριο ανοίγει 10:00 έως 20:00 από Τρίτη έως Σάββατο, έως τις 18:00 την Κυριακή και έως τις 19:00 τη Δευτέρα. Η γευσιγνωσία με τρία κρασιά κοστίζει 10 €, με έξι 18 € και η Deluxe με πέντε κρασιά 25 €. Η ξενάγηση στο αποστακτήριο και στα κελάρια με έξι κρασιά κοστίζει 25 € και θέλει κράτηση τουλάχιστον μία μέρα πριν (τιμές Δεκεμβρίου 2026).",
+            "Το μπιστρό στην ταράτσα είναι κλειστό την Τρίτη και σερβίρει μπέργκερ, σαλάτες και vegan πιάτα. Το CyprusAlive αναφέρει και μεσημεριανό μπουφέ τα Σαββατοκύριακα με δωρεάν γευσιγνωσία, αλλά ο ιστότοπος του οινοποιείου δεν τον αναφέρει, οπότε ρωτήστε στο 25 422525."
           ]
         },
         {
@@ -239,11 +250,11 @@
       "faq": [
         {
           "q": "Πότε είναι ανοιχτό το Lambouri Winery;",
-          "a": "Οι καταχωρίσεις δίνουν 10:00 έως 18:00 κάθε μέρα, αλλά τηλεφωνήστε στο 25 422525 για επιβεβαίωση πριν πάτε."
+          "a": "Από Νοέμβριο έως Μάρτιο 10:00–18:00, Παρασκευή και Σάββατο έως τις 20:00. Από Απρίλιο έως Οκτώβριο 10:00–20:00 από Τρίτη έως Σάββατο, Κυριακή έως τις 18:00 και Δευτέρα έως τις 19:00."
         },
         {
-          "q": "Τι είναι το γεύμα του Σαββατοκύριακου;",
-          "a": "Μεσημεριανός μπουφές στην ταράτσα Σάββατο και Κυριακή από 12:30 έως 15:30, με prosecco, ένα ποτήρι κρασί LionSpirit και δωρεάν γευσιγνωσία. Συνιστάται κράτηση."
+          "q": "Πόσο κοστίζει η γευσιγνωσία;",
+          "a": "10 € για τρία κρασιά, 18 € για έξι και 25 € για την Deluxe με πέντε, σύμφωνα με τον ιστότοπο του οινοποιείου τον Δεκέμβριο του 2026. Η ξενάγηση με έξι κρασιά κοστίζει 25 €."
         },
         {
           "q": "Τι είναι το Ya'in Kafrisin;",
@@ -258,12 +269,12 @@
     "he": {
       "place": "קאטו פלטרס, טרודוס, בגובה של יותר מ־1,000 מטר",
       "kicker": "משפחת יין ותיקה מפלטרס, שמוזגת היום את סדרת LionSpirit",
-      "seoTitle": "Lambouri Winery, קאטו פלטרס: טעימות וצהריים בסוף השבוע",
-      "desc": "Lambouri Winery בקאטו פלטרס: יינות, Commandaria ומשקאות חריפים מכרמים מעל 1,000 מטר, פתוח כל יום 10:00–18:00, עם מזנון צהריים וטעימה בסופי שבוע.",
-      "lead": "משפחת למבורי מייצרת יין בקאטו פלטרס כבר כ־350 שנה, ואת הבקבוקים הראשונים בשם המשפחה הוציאה בסוף שנות ה־80. רולנד ויג, שקנה חלק ביקב, מוכר היום את סדרת LionSpirit לצד יינות Lambouri ותיקים יותר, Commandaria ומשקאות חריפים. לפי האינדקסים הוא פתוח כל יום מ־10:00 עד 18:00, ובסופי שבוע מזנון צהריים על הגג מסתיים בטעימה חינם.",
-      "visits": "טעימות, בר יין וארוחת צהריים בסופי שבוע, מומלץ להזמין מראש",
-      "hours": "כל יום 10:00–18:00 (האינדקסים של CyprusAlive ו־Hopsa, 2024–2026); כדאי להתקשר מראש",
-      "price": "",
+      "seoTitle": "Lambouri Winery, קאטו פלטרס: טעימות וסיור במזקקה",
+      "desc": "Lambouri Winery בקאטו פלטרס: יינות, Commandaria ומשקאות חריפים מכרמים מעל 1,000 מטר, טעימות החל מ־€10, סיורים במזקקה וביסטרו על הגג.",
+      "lead": "משפחת למבורי מייצרת יין בקאטו פלטרס כבר כ־350 שנה, ואת הבקבוקים הראשונים בשם המשפחה הוציאה בסוף שנות ה־80. רולנד ויג, שקנה חלק ביקב, מוכר היום את סדרת LionSpirit לצד יינות Lambouri ותיקים יותר, Commandaria ומשקאות חריפים. הטעימות מתחילות ב־€10, הסיורים עוברים במזקקה הפעילה ובמרתפי החביות, ועל הגג יש ביסטרו.",
+      "visits": "טעימות, סיורים במזקקה וביסטרו על הגג",
+      "hours": "נובמבר–מרץ: ראשון–חמישי 10:00–18:00, שישי–שבת 10:00–20:00; אפריל–אוקטובר: שלישי–שבת 10:00–20:00, ראשון 10:00–18:00, שני 10:00–19:00 (אתר היקב, דצמבר 2026)",
+      "price": "טעימות €10 (3 יינות), €18 (6 יינות) או €25 (Deluxe) (אתר היקב, דצמבר 2026)",
       "body": [
         {
           "h": "היקב והסיפור שלו",
@@ -282,7 +293,8 @@
         {
           "h": "ביקור",
           "p": [
-            "באינדקסים של CyprusAlive ו־Hopsa מופיעות שעות פתיחה מ־10:00 עד 18:00 כל יום, וה־Cyprus Mail תיאר בר יין חדש שבו מוזגים את יינות LionSpirit. בשבת ובראשון, מ־12:30 עד 15:30, יש ארוחת צהריים על הגג: כוס פרוסקו בהגעה, מזנון של מנות קפריסאיות ובינלאומיות מתוצרת מסביבת פלטרס, כוס יין LionSpirit וטעימה חינם בסוף; CyprusAlive ממליץ להזמין מראש. מחירי טעימות לא מתפרסמים, והאתר של היקב לא נטען בדצמבר 2026, אז כדאי להתקשר למספר ⁦25 422525⁩."
+            "לפי אתר היקב, בחורף, מנובמבר עד מרץ, הוא פתוח מ־10:00 עד 18:00 בימים ראשון עד חמישי ומ־10:00 עד 20:00 בשישי ובשבת. מאפריל עד אוקטובר הוא פתוח מ־10:00 עד 20:00 משלישי עד שבת, עד 18:00 ביום ראשון ועד 19:00 ביום שני. טעימה של שלושה יינות עולה €10, שישה יינות €18 וסט Deluxe של חמישה יינות €25. סיור במזקקה ובמרתפי החביות עם שישה יינות עולה €25, וצריך להזמין אותו לפחות יום מראש (מחירים מדצמבר 2026).",
+            "הביסטרו על הגג סגור בימי שלישי ומגיש המבורגרים, סלטים ומנות טבעוניות. CyprusAlive מתאר גם מזנון צהריים בסופי שבוע עם טעימה חינם, אבל באתר היקב הוא לא מוזכר, אז כדאי לשאול בטלפון ⁦25 422525⁩."
           ]
         },
         {
@@ -295,11 +307,11 @@
       "faq": [
         {
           "q": "מתי Lambouri Winery פתוח?",
-          "a": "לפי האינדקסים, 10:00 עד 18:00 כל יום, אבל כדאי להתקשר למספר ⁦25 422525⁩ ולוודא לפני שיוצאים."
+          "a": "מנובמבר עד מרץ 10:00–18:00, ובשישי ובשבת עד 20:00. מאפריל עד אוקטובר 10:00–20:00 משלישי עד שבת, ביום ראשון עד 18:00 וביום שני עד 19:00."
         },
         {
-          "q": "מה זו ארוחת הצהריים של סוף השבוע?",
-          "a": "מזנון צהריים על הגג בשבת ובראשון, מ־12:30 עד 15:30, עם פרוסקו, כוס יין LionSpirit וטעימה חינם. מומלץ להזמין מראש."
+          "q": "כמה עולה טעימה?",
+          "a": "€10 לשלושה יינות, €18 לשישה ו־€25 לסט Deluxe של חמישה, לפי אתר היקב בדצמבר 2026. סיור עם שישה יינות עולה €25."
         },
         {
           "q": "מה זה Ya'in Kafrisin?",
@@ -314,12 +326,12 @@
     "pl": {
       "place": "Kato Platres, Troodos, na wysokości ponad 1000 m",
       "kicker": "Stara winiarska rodzina z Platres, dziś z linią win LionSpirit",
-      "seoTitle": "Lambouri Winery, Kato Platres: degustacje i lunch w weekend",
-      "desc": "Lambouri Winery w Kato Platres: wina, Commandaria i mocne trunki z winnic powyżej 1000 m, codziennie 10:00–18:00, w weekendy lunch bufetowy z degustacją.",
-      "lead": "Rodzina Lambouri robi wino w Kato Platres od mniej więcej 350 lat, a pierwsze butelki pod rodzinnym nazwiskiem wypuściła pod koniec lat 80. Roland Wig, który wszedł do winiarni jako udziałowiec, sprzedaje dziś linię LionSpirit obok starszych win Lambouri, Commandarii i mocnych trunków. Katalogi podają codzienne godziny 10:00–18:00, a w weekendy lunch w formie bufetu na dachu kończy się bezpłatną degustacją.",
-      "visits": "Degustacje, winiarnia z barem i lunch w weekendy, zalecana rezerwacja",
-      "hours": "Codziennie 10:00–18:00 (wpisy CyprusAlive i Hopsa, 2024–2026); zadzwoń wcześniej",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Kato Platres: degustacje i destylarnia",
+      "desc": "Lambouri Winery w Kato Platres: wina, Commandaria i mocne trunki z winnic powyżej 1000 m, degustacje od 10 €, zwiedzanie destylarni i bistro na dachu.",
+      "lead": "Rodzina Lambouri robi wino w Kato Platres od mniej więcej 350 lat, a pierwsze butelki pod rodzinnym nazwiskiem wypuściła pod koniec lat 80. Roland Wig, który wszedł do winiarni jako udziałowiec, sprzedaje dziś linię LionSpirit obok starszych win Lambouri, Commandarii i mocnych trunków. Degustacje zaczynają się od 10 €, zwiedzanie prowadzi przez działającą destylarnię i piwnice z beczkami, a na dachu działa bistro.",
+      "visits": "Degustacje, zwiedzanie destylarni i bistro na dachu",
+      "hours": "Listopad–marzec: nd.–czw. 10:00–18:00, pt.–sob. 10:00–20:00; kwiecień–październik: wt.–sob. 10:00–20:00, nd. 10:00–18:00, pon. 10:00–19:00 (strona winiarni, grudzień 2026)",
+      "price": "Degustacje 10 € (3 wina), 18 € (6 win) lub 25 € (Deluxe) (strona winiarni, grudzień 2026)",
       "body": [
         {
           "h": "Winiarnia i jej historia",
@@ -338,7 +350,8 @@
         {
           "h": "Wizyta",
           "p": [
-            "Wpisy na CyprusAlive i Hopsa podają godziny otwarcia 10:00–18:00 codziennie, a Cyprus Mail opisał nowy bar winny, w którym nalewa się wina LionSpirit. W soboty i niedziele w godzinach 12:30–15:30 jest lunch na dachu: kieliszek prosecco na powitanie, bufet z daniami cypryjskimi i międzynarodowymi z produktów z okolic Platres, kieliszek wina LionSpirit i na koniec bezpłatna degustacja; CyprusAlive radzi zarezerwować. Ceny degustacji nie są publikowane, a strona winiarni nie ładowała się w grudniu 2026 roku, więc zadzwoń pod numer 25 422525."
+            "Według strony winiarni zimą, od listopada do marca, jest ona otwarta w godzinach 10:00–18:00 od niedzieli do czwartku oraz 10:00–20:00 w piątki i soboty. Od kwietnia do października działa w godzinach 10:00–20:00 od wtorku do soboty, w niedziele do 18:00, a w poniedziałki do 19:00. Degustacja trzech win kosztuje 10 €, sześciu 18 €, a zestaw Deluxe z pięcioma winami 25 €. Zwiedzanie destylarni i piwnic z sześcioma winami kosztuje 25 € i trzeba je zarezerwować co najmniej dzień wcześniej (ceny z grudnia 2026 roku).",
+            "Bistro na dachu jest nieczynne we wtorki, a w karcie ma burgery, sałatki i dania wegańskie. CyprusAlive opisuje też weekendowy lunch w formie bufetu z bezpłatną degustacją, ale strona winiarni o nim nie wspomina, więc zapytaj pod numerem 25 422525."
           ]
         },
         {
@@ -351,11 +364,11 @@
       "faq": [
         {
           "q": "Kiedy Lambouri Winery jest otwarta?",
-          "a": "Katalogi podają codziennie 10:00–18:00, ale przed wyjazdem sprawdź to pod numerem 25 422525."
+          "a": "Od listopada do marca 10:00–18:00, w piątki i soboty do 20:00. Od kwietnia do października 10:00–20:00 od wtorku do soboty, w niedziele do 18:00, a w poniedziałki do 19:00."
         },
         {
-          "q": "Czym jest weekendowy lunch?",
-          "a": "To lunch w formie bufetu na dachu w soboty i niedziele w godzinach 12:30–15:30, z prosecco, kieliszkiem wina LionSpirit i bezpłatną degustacją. Zalecana jest rezerwacja."
+          "q": "Ile kosztuje degustacja?",
+          "a": "10 € za trzy wina, 18 € za sześć i 25 € za zestaw Deluxe z pięcioma winami, według strony winiarni z grudnia 2026 roku. Zwiedzanie z sześcioma winami kosztuje 25 €."
         },
         {
           "q": "Czym jest Ya'in Kafrisin?",
@@ -370,12 +383,12 @@
     "de": {
       "place": "Kato Platres, Troodos, auf über 1.000 m",
       "kicker": "Eine alte Weinfamilie aus Platres, die heute ihre Linie LionSpirit ausschenkt",
-      "seoTitle": "Lambouri Winery, Kato Platres: Verkostung und Mittagessen",
-      "desc": "Lambouri Winery in Kato Platres: Weine, Commandaria und Spirituosen aus Weinbergen über 1.000 m, täglich 10:00–18:00 Uhr, am Wochenende Buffet mit Verkostung.",
-      "lead": "Die Familie Lambouri macht seit rund 350 Jahren in Kato Platres Wein und brachte Ende der 1980er-Jahre ihre ersten Flaschen unter dem Familiennamen heraus. Roland Wig, der sich in das Weingut eingekauft hat, verkauft heute eine Linie namens LionSpirit neben älteren Lambouri-Weinen, Commandaria und Spirituosen. Verzeichnisse nennen tägliche Öffnungszeiten von 10:00 bis 18:00 Uhr, und am Wochenende endet ein Buffet-Mittagessen auf dem Dach mit einer kostenlosen Verkostung.",
-      "visits": "Verkostungen, Weinbar und Mittagessen am Wochenende, Buchung empfohlen",
-      "hours": "Täglich 10:00–18:00 Uhr (Einträge bei CyprusAlive und Hopsa, 2024–2026); vorher anrufen",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Kato Platres: Verkostung und Brennerei",
+      "desc": "Lambouri Winery in Kato Platres: Weine, Commandaria und Spirituosen aus Weinbergen über 1.000 m, Verkostungen ab 10 €, Brennereiführung und Dachbistro.",
+      "lead": "Die Familie Lambouri macht seit rund 350 Jahren in Kato Platres Wein und brachte Ende der 1980er-Jahre ihre ersten Flaschen unter dem Familiennamen heraus. Roland Wig, der sich in das Weingut eingekauft hat, verkauft heute eine Linie namens LionSpirit neben älteren Lambouri-Weinen, Commandaria und Spirituosen. Verkostungen gibt es ab 10 €, Führungen gehen durch die Brennerei und die Fasskeller, und auf dem Dach ist ein Bistro.",
+      "visits": "Verkostungen, Brennereiführungen und ein Bistro auf dem Dach",
+      "hours": "Nov.–März: So–Do 10:00–18:00, Fr–Sa 10:00–20:00 Uhr; Apr.–Okt.: Di–Sa 10:00–20:00, So 10:00–18:00, Mo 10:00–19:00 Uhr (Website des Weinguts, Dez. 2026)",
+      "price": "Verkostungen 10 € (3 Weine), 18 € (6 Weine) oder 25 € (Deluxe) (Website des Weinguts, Dez. 2026)",
       "body": [
         {
           "h": "Das Weingut und seine Geschichte",
@@ -394,7 +407,8 @@
         {
           "h": "Besuch",
           "p": [
-            "Einträge bei CyprusAlive und Hopsa nennen Öffnungszeiten von 10:00 bis 18:00 Uhr an jedem Tag, und die Cyprus Mail beschrieb eine neue Weinbar, in der die LionSpirit-Weine ausgeschenkt werden. Samstags und sonntags von 12:30 bis 15:30 Uhr gibt es Mittagessen auf dem Dach: ein Glas Prosecco zur Begrüßung, ein Buffet mit zyprischen und internationalen Gerichten aus Produkten aus der Umgebung von Platres, ein Glas LionSpirit-Wein und danach eine kostenlose Verkostung; CyprusAlive empfiehlt eine Buchung. Verkostungspreise sind nicht veröffentlicht, und die Website des Weinguts ließ sich im Dezember 2026 nicht laden, also unter 25 422525 anrufen."
+            "Laut der Website des Weinguts ist im Winter, von November bis März, sonntags bis donnerstags von 10:00 bis 18:00 Uhr und freitags und samstags von 10:00 bis 20:00 Uhr geöffnet. Von April bis Oktober gilt 10:00 bis 20:00 Uhr von Dienstag bis Samstag, sonntags bis 18:00 Uhr und montags bis 19:00 Uhr. Eine Verkostung mit drei Weinen kostet 10 €, mit sechs Weinen 18 € und das Deluxe-Set mit fünf Weinen 25 €. Eine Führung durch Brennerei und Fasskeller mit sechs Weinen kostet 25 € und muss mindestens einen Tag vorher gebucht werden (Preise vom Dezember 2026).",
+            "Das Bistro auf dem Dach hat dienstags geschlossen und serviert Burger, Salate und vegane Gerichte. CyprusAlive beschreibt außerdem ein Buffet-Mittagessen am Wochenende mit kostenloser Verkostung; auf der Website des Weinguts steht davon nichts, also unter 25 422525 nachfragen."
           ]
         },
         {
@@ -407,11 +421,11 @@
       "faq": [
         {
           "q": "Wann hat Lambouri Winery geöffnet?",
-          "a": "Verzeichnisse nennen täglich 10:00 bis 18:00 Uhr, aber vor dem Besuch besser unter 25 422525 nachfragen."
+          "a": "Von November bis März 10:00–18:00 Uhr, freitags und samstags bis 20:00 Uhr. Von April bis Oktober 10:00–20:00 Uhr von Dienstag bis Samstag, sonntags bis 18:00 Uhr und montags bis 19:00 Uhr."
         },
         {
-          "q": "Was ist das Mittagessen am Wochenende?",
-          "a": "Ein Buffet-Mittagessen auf dem Dach, samstags und sonntags von 12:30 bis 15:30 Uhr, mit Prosecco, einem Glas LionSpirit-Wein und einer kostenlosen Verkostung. Eine Buchung wird empfohlen."
+          "q": "Was kostet eine Verkostung?",
+          "a": "10 € für drei Weine, 18 € für sechs und 25 € für das Deluxe-Set mit fünf Weinen, laut Website des Weinguts im Dezember 2026. Eine Führung mit sechs Weinen kostet 25 €."
         },
         {
           "q": "Was ist Ya'in Kafrisin?",
@@ -426,12 +440,12 @@
     "sv": {
       "place": "Kato Platres, Troodos, på över 1 000 m",
       "kicker": "En gammal vinfamilj i Platres, som nu serverar sin serie LionSpirit",
-      "seoTitle": "Lambouri Winery, Kato Platres: provningar och helglunch",
-      "desc": "Lambouri Winery i Kato Platres: viner, Commandaria och sprit från vinodlingar över 1 000 m, öppet alla dagar 10.00–18.00, buffélunch och provning på helgerna.",
-      "lead": "Familjen Lambouri har gjort vin i Kato Platres i omkring 350 år och släppte sina första flaskor under familjenamnet i slutet av 1980-talet. Roland Wig, som köpte in sig i vineriet, säljer nu serien LionSpirit vid sidan av äldre Lambouriviner, Commandaria och sprit. Katalogerna anger öppet alla dagar 10.00–18.00, och på helgerna avslutas en buffélunch på taket med en gratis provning.",
-      "visits": "Provningar, vinbar och helglunch, bokning rekommenderas",
-      "hours": "Alla dagar 10.00–18.00 (katalogposter på CyprusAlive och Hopsa, 2024–2026); ring i förväg",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Kato Platres: provningar och destilleri",
+      "desc": "Lambouri Winery i Kato Platres: viner, Commandaria och sprit från vinodlingar över 1 000 m, provningar från 10 €, visning av destilleriet och takbistro.",
+      "lead": "Familjen Lambouri har gjort vin i Kato Platres i omkring 350 år och släppte sina första flaskor under familjenamnet i slutet av 1980-talet. Roland Wig, som köpte in sig i vineriet, säljer nu serien LionSpirit vid sidan av äldre Lambouriviner, Commandaria och sprit. Provningarna kostar från 10 €, visningarna går genom destilleriet och fatkällarna, och på taket finns en bistro.",
+      "visits": "Provningar, visningar av destilleriet och en bistro på taket",
+      "hours": "November–mars: sön–tors 10.00–18.00, fre–lör 10.00–20.00; april–oktober: tis–lör 10.00–20.00, sön 10.00–18.00, mån 10.00–19.00 (vineriets webbplats, december 2026)",
+      "price": "Provningar 10 € (3 viner), 18 € (6 viner) eller 25 € (Deluxe) (vineriets webbplats, december 2026)",
       "body": [
         {
           "h": "Vineriet och dess historia",
@@ -450,7 +464,8 @@
         {
           "h": "Besök",
           "p": [
-            "Katalogposterna på CyprusAlive och Hopsa anger öppet 10.00–18.00 varje dag, och Cyprus Mail beskrev en ny vinbar där LionSpiritvinerna serveras. På lördagar och söndagar 12.30–15.30 serveras lunch på taket: ett glas prosecco när du kommer, en buffé med cypriotiska och internationella rätter lagade på råvaror från trakten kring Platres, ett glas LionSpiritvin och en gratis provning efteråt; CyprusAlive rekommenderar bokning. Inga provningspriser är publicerade, och vineriets webbplats gick inte att ladda i december 2026, så ring 25 422525."
+            "Enligt vineriets egen webbplats är det på vintern, november till mars, öppet 10.00–18.00 söndag till torsdag och 10.00–20.00 fredag och lördag. Från april till oktober är det öppet 10.00–20.00 tisdag till lördag, till 18.00 på söndagar och till 19.00 på måndagar. En provning med tre viner kostar 10 €, med sex viner 18 € och Deluxe med fem viner 25 €. En visning av destilleriet och fatkällarna med sex viner kostar 25 € och måste bokas minst en dag i förväg (priser från december 2026).",
+            "Bistron på taket har stängt på tisdagar och serverar hamburgare, sallader och veganska rätter. CyprusAlive beskriver också en buffélunch på helgerna med gratis provning, men den nämns inte på vineriets webbplats, så fråga på 25 422525."
           ]
         },
         {
@@ -463,11 +478,11 @@
       "faq": [
         {
           "q": "När har Lambouri Winery öppet?",
-          "a": "Katalogerna anger 10.00–18.00 alla dagar, men ring 25 422525 och kontrollera innan du åker."
+          "a": "November till mars 10.00–18.00, fredag och lördag till 20.00. April till oktober 10.00–20.00 tisdag till lördag, söndag till 18.00 och måndag till 19.00."
         },
         {
-          "q": "Vad är helglunchen?",
-          "a": "En buffélunch på taket lördagar och söndagar 12.30–15.30, med prosecco, ett glas LionSpiritvin och en gratis provning. Bokning rekommenderas."
+          "q": "Vad kostar en provning?",
+          "a": "10 € för tre viner, 18 € för sex och 25 € för Deluxe med fem viner, enligt vineriets webbplats i december 2026. En visning med sex viner kostar 25 €."
         },
         {
           "q": "Vad är Ya'in Kafrisin?",
@@ -482,12 +497,12 @@
     "ro": {
       "place": "Kato Platres, Troodos, la peste 1.000 m",
       "kicker": "O veche familie de vinificatori din Platres, care toarnă acum gama LionSpirit",
-      "seoTitle": "Lambouri Winery, Kato Platres: degustări și prânz în weekend",
-      "desc": "Lambouri Winery, Kato Platres: vin, Commandaria și distilate din vii de peste 1.000 m, deschis zilnic 10:00–18:00, cu prânz-bufet și degustare în weekend.",
-      "lead": "Familia Lambouri face vin în Kato Platres de circa 350 de ani și și-a lansat primele sticle sub numele familiei la sfârșitul anilor 1980. Roland Wig, care a intrat ca asociat în cramă, vinde acum gama LionSpirit alături de vinuri Lambouri mai vechi, Commandaria și distilate. Cataloagele dau un program zilnic de la 10:00 la 18:00, iar în weekend un prânz-bufet pe acoperiș se încheie cu o degustare gratuită.",
-      "visits": "Degustări, wine bar și prânz în weekend, rezervare recomandată",
-      "hours": "Zilnic 10:00–18:00 (fișele CyprusAlive și Hopsa, 2024–2026); sună dinainte",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Kato Platres: degustări și distilerie",
+      "desc": "Lambouri Winery, Kato Platres: vin, Commandaria și distilate din vii de peste 1.000 m, degustări de la 10 €, tururi ale distileriei și bistro pe acoperiș.",
+      "lead": "Familia Lambouri face vin în Kato Platres de circa 350 de ani și și-a lansat primele sticle sub numele familiei la sfârșitul anilor 1980. Roland Wig, care a intrat ca asociat în cramă, vinde acum gama LionSpirit alături de vinuri Lambouri mai vechi, Commandaria și distilate. Degustările pornesc de la 10 €, tururile trec prin distileria în funcțiune și prin pivnițele cu butoaie, iar pe acoperiș e un bistro.",
+      "visits": "Degustări, tururi ale distileriei și bistro pe acoperiș",
+      "hours": "Noiembrie–martie: dum.–joi 10:00–18:00, vin.–sâm. 10:00–20:00; aprilie–octombrie: mar.–sâm. 10:00–20:00, dum. 10:00–18:00, luni 10:00–19:00 (site-ul cramei, decembrie 2026)",
+      "price": "Degustări 10 € (3 vinuri), 18 € (6 vinuri) sau 25 € (Deluxe) (site-ul cramei, decembrie 2026)",
       "body": [
         {
           "h": "Crama și povestea ei",
@@ -506,7 +521,8 @@
         {
           "h": "Vizita",
           "p": [
-            "Fișele de pe CyprusAlive și Hopsa dau programul 10:00–18:00 în fiecare zi, iar Cyprus Mail descria un wine bar nou unde se toarnă vinurile LionSpirit. Sâmbăta și duminica, între 12:30 și 15:30, există prânz pe acoperiș: un pahar de prosecco la sosire, un bufet cu preparate cipriote și internaționale făcute din produse din jurul satului Platres, un pahar de vin LionSpirit și o degustare gratuită la final; CyprusAlive recomandă rezervarea. Nu sunt publicate prețuri pentru degustări, iar site-ul cramei nu se încărca în decembrie 2026, așa că sună la 25 422525."
+            "Potrivit site-ului cramei, iarna, din noiembrie până în martie, e deschis între 10:00 și 18:00 de duminică până joi și între 10:00 și 20:00 vineri și sâmbătă. Din aprilie până în octombrie programul e 10:00–20:00 de marți până sâmbătă, până la 18:00 duminica și până la 19:00 lunea. O degustare de trei vinuri costă 10 €, una de șase 18 €, iar setul Deluxe cu cinci vinuri 25 €. Turul distileriei și al pivnițelor, cu șase vinuri, costă 25 € și se rezervă cu cel puțin o zi înainte (prețuri din decembrie 2026).",
+            "Bistroul de pe acoperiș e închis marțea și servește burgeri, salate și preparate vegane. CyprusAlive descrie și un prânz-bufet în weekend, cu degustare gratuită, dar site-ul cramei nu îl menționează, așa că întreabă la 25 422525."
           ]
         },
         {
@@ -519,11 +535,11 @@
       "faq": [
         {
           "q": "Când e deschisă Lambouri Winery?",
-          "a": "Cataloagele dau 10:00–18:00 în fiecare zi, dar sună la 25 422525 ca să verifici înainte să mergi."
+          "a": "Din noiembrie până în martie 10:00–18:00, vinerea și sâmbăta până la 20:00. Din aprilie până în octombrie 10:00–20:00 de marți până sâmbătă, duminica până la 18:00 și lunea până la 19:00."
         },
         {
-          "q": "Ce este prânzul de weekend?",
-          "a": "Un prânz-bufet pe acoperiș, sâmbăta și duminica, între 12:30 și 15:30, cu prosecco, un pahar de vin LionSpirit și o degustare gratuită. Rezervarea e recomandată."
+          "q": "Cât costă o degustare?",
+          "a": "10 € pentru trei vinuri, 18 € pentru șase și 25 € pentru setul Deluxe cu cinci vinuri, potrivit site-ului cramei în decembrie 2026. Un tur cu șase vinuri costă 25 €."
         },
         {
           "q": "Ce este Ya'in Kafrisin?",
@@ -538,12 +554,12 @@
     "fr": {
       "place": "Kato Platres, Troodos, à plus de 1 000 m",
       "kicker": "Une vieille famille de vignerons de Platres, qui sert aujourd'hui sa gamme LionSpirit",
-      "seoTitle": "Lambouri, Kato Platres : dégustations, déjeuner le week-end",
-      "desc": "Lambouri Winery, Kato Platres : vins, Commandaria et spiritueux de vignes à plus de 1 000 m, ouvert tous les jours 10 h–18 h, buffet et dégustation le week-end.",
-      "lead": "La famille Lambouri fait du vin à Kato Platres depuis quelque 350 ans et a sorti ses premières bouteilles sous son nom à la fin des années 1980. Roland Wig, qui est entré au capital du domaine, vend aujourd'hui une gamme LionSpirit à côté des anciens vins Lambouri, de la Commandaria et des spiritueux. Les annuaires indiquent une ouverture tous les jours de 10 h à 18 h, et le week-end un buffet servi sur le toit se termine par une dégustation gratuite.",
-      "visits": "Dégustations, bar à vin et déjeuner du week-end, réservation conseillée",
-      "hours": "Tous les jours, 10 h–18 h (fiches CyprusAlive et Hopsa, 2024–2026) ; appelez avant",
-      "price": "",
+      "seoTitle": "Lambouri, Kato Platres : dégustations et distillerie",
+      "desc": "Lambouri Winery, Kato Platres : vins, Commandaria et spiritueux de vignes à 1 000 m, dégustations dès 10 €, visite de distillerie, bistrot sur le toit.",
+      "lead": "La famille Lambouri fait du vin à Kato Platres depuis quelque 350 ans et a sorti ses premières bouteilles sous son nom à la fin des années 1980. Roland Wig, qui est entré au capital du domaine, vend aujourd'hui une gamme LionSpirit à côté des anciens vins Lambouri, de la Commandaria et des spiritueux. Les dégustations commencent à 10 €, les visites passent par la distillerie en activité et les chais à barriques, et un bistrot occupe le toit.",
+      "visits": "Dégustations, visites de la distillerie et bistrot sur le toit",
+      "hours": "Novembre–mars : dimanche–jeudi 10 h–18 h, vendredi–samedi 10 h–20 h ; avril–octobre : mardi–samedi 10 h–20 h, dimanche 10 h–18 h, lundi 10 h–19 h (site du domaine, décembre 2026)",
+      "price": "Dégustations 10 € (3 vins), 18 € (6 vins) ou 25 € (Deluxe) (site du domaine, décembre 2026)",
       "body": [
         {
           "h": "Le domaine et son histoire",
@@ -562,7 +578,8 @@
         {
           "h": "La visite",
           "p": [
-            "Les fiches de CyprusAlive et de Hopsa indiquent une ouverture tous les jours de 10 h à 18 h, et le Cyprus Mail décrivait un nouveau bar à vin où l'on sert les vins LionSpirit. Le samedi et le dimanche, de 12 h 30 à 15 h 30, un déjeuner est servi sur le toit : une coupe de prosecco à l'arrivée, un buffet de plats chypriotes et internationaux préparés avec des produits des environs de Platres, un verre de vin LionSpirit et une dégustation gratuite ensuite ; CyprusAlive conseille de réserver. Aucun prix de dégustation n'est publié, et le site du domaine ne s'affichait pas en décembre 2026 : appelez le 25 422525."
+            "Selon le site du domaine, l'hiver, de novembre à mars, il est ouvert de 10 h à 18 h du dimanche au jeudi et de 10 h à 20 h le vendredi et le samedi. D'avril à octobre, il ouvre de 10 h à 20 h du mardi au samedi, jusqu'à 18 h le dimanche et jusqu'à 19 h le lundi. Une dégustation de trois vins coûte 10 €, de six vins 18 €, et la formule Deluxe de cinq vins 25 €. La visite de la distillerie et des chais avec six vins coûte 25 € et se réserve au moins un jour à l'avance (prix de décembre 2026).",
+            "Le bistrot sur le toit est fermé le mardi et sert des burgers, des salades et des plats végans. CyprusAlive décrit aussi un buffet le week-end avec dégustation gratuite, mais le site du domaine n'en parle pas : renseignez-vous au 25 422525."
           ]
         },
         {
@@ -575,11 +592,11 @@
       "faq": [
         {
           "q": "Quand Lambouri Winery est-il ouvert ?",
-          "a": "Les annuaires indiquent tous les jours de 10 h à 18 h, mais appelez le 25 422525 pour vérifier avant d'y aller."
+          "a": "De novembre à mars, 10 h–18 h, jusqu'à 20 h le vendredi et le samedi. D'avril à octobre, 10 h–20 h du mardi au samedi, jusqu'à 18 h le dimanche et 19 h le lundi."
         },
         {
-          "q": "Qu'est-ce que le déjeuner du week-end ?",
-          "a": "Un buffet servi sur le toit le samedi et le dimanche de 12 h 30 à 15 h 30, avec prosecco, un verre de vin LionSpirit et une dégustation gratuite. La réservation est conseillée."
+          "q": "Combien coûte une dégustation ?",
+          "a": "10 € pour trois vins, 18 € pour six et 25 € pour la formule Deluxe de cinq vins, selon le site du domaine en décembre 2026. Une visite avec six vins coûte 25 €."
         },
         {
           "q": "Qu'est-ce que le Ya'in Kafrisin ?",
@@ -594,12 +611,12 @@
     "hu": {
       "place": "Kato Platres, Troodosz, 1000 m fölött",
       "kicker": "Régi platresi borászcsalád, ma LionSpirit sorozatával",
-      "seoTitle": "Lambouri Winery, Kato Platres: kóstolók és hétvégi ebéd",
-      "desc": "A Lambouri Winery Kato Platresben: borok, Commandaria és párlatok 1000 m fölötti szőlőkből, minden nap 10:00–18:00, hétvégén büféebéddel és kóstolóval.",
-      "lead": "A Lambouri család mintegy 350 éve készít bort Kato Platresben, és az 1980-as évek végén adta ki első palackjait a család nevén. Roland Wig, aki tulajdonrészt szerzett a pincészetben, ma a régebbi Lambouri borok, a Commandaria és a párlatok mellett LionSpirit sorozatot is árul. Az adatlapok szerint minden nap 10:00 és 18:00 között van nyitva, hétvégén pedig a tetőn tartott büféebéd ingyenes kóstolóval zárul.",
-      "visits": "Kóstolók, borbár és hétvégi ebéd, foglalás ajánlott",
-      "hours": "Minden nap 10:00–18:00 (CyprusAlive- és Hopsa-adatlapok, 2024–2026); előtte érdemes telefonálni",
-      "price": "",
+      "seoTitle": "Lambouri Winery, Kato Platres: kóstolók és lepárlótúra",
+      "desc": "A Lambouri Winery Kato Platresben: borok, Commandaria és párlatok 1000 m fölötti szőlőkből, kóstolók 10 €-tól, lepárlótúrák és tetőtéri bisztró.",
+      "lead": "A Lambouri család mintegy 350 éve készít bort Kato Platresben, és az 1980-as évek végén adta ki első palackjait a család nevén. Roland Wig, aki tulajdonrészt szerzett a pincészetben, ma a régebbi Lambouri borok, a Commandaria és a párlatok mellett LionSpirit sorozatot is árul. A kóstolók 10 €-tól indulnak, a túrák a működő lepárlón és a hordós pincéken vezetnek át, a tetőn pedig bisztró működik.",
+      "visits": "Kóstolók, lepárlótúrák és bisztró a tetőn",
+      "hours": "November–március: vasárnap–csütörtök 10:00–18:00, péntek–szombat 10:00–20:00; április–október: kedd–szombat 10:00–20:00, vasárnap 10:00–18:00, hétfő 10:00–19:00 (a pincészet honlapja, 2026. december)",
+      "price": "Kóstolók 10 € (3 bor), 18 € (6 bor) vagy 25 € (Deluxe) (a pincészet honlapja, 2026. december)",
       "body": [
         {
           "h": "A pincészet és története",
@@ -618,7 +635,8 @@
         {
           "h": "Látogatás",
           "p": [
-            "A CyprusAlive és a Hopsa adatlapjai minden napra 10:00 és 18:00 közötti nyitvatartást adnak meg, és a Cyprus Mail egy új borbárt írt le, ahol a LionSpirit borokat töltik. Szombaton és vasárnap 12:30 és 15:30 között ebéd van a tetőn: érkezéskor egy pohár prosecco, ciprusi és nemzetközi ételekből álló büfé Platres környéki alapanyagokból, egy pohár LionSpirit bor, utána pedig ingyenes kóstoló; a CyprusAlive foglalást javasol. Kóstolóárakat nem tettek közzé, a pincészet honlapja pedig 2026 decemberében nem töltődött be, ezért telefonáljon: 25 422525."
+            "A pincészet honlapja szerint télen, novembertől márciusig vasárnaptól csütörtökig 10:00 és 18:00, pénteken és szombaton 10:00 és 20:00 között van nyitva. Áprilistól októberig keddtől szombatig 10:00 és 20:00 között tart nyitva, vasárnap 18:00-ig, hétfőn 19:00-ig. A három boros kóstoló 10 €, a hat boros 18 €, az öt boros Deluxe 25 €. A lepárlót és a hordós pincéket bemutató túra hat borral 25 €, és legalább egy nappal előre le kell foglalni (2026. decemberi árak).",
+            "A tetőn lévő bisztró kedden zárva tart, hamburgert, salátákat és vegán ételeket kínál. A CyprusAlive hétvégi büféebédről is ír ingyenes kóstolóval, de a pincészet honlapja ezt nem említi, ezért érdeklődjön telefonon: 25 422525."
           ]
         },
         {
@@ -631,11 +649,11 @@
       "faq": [
         {
           "q": "Mikor van nyitva a Lambouri Winery?",
-          "a": "Az adatlapok szerint minden nap 10:00 és 18:00 között, de indulás előtt ellenőrizze telefonon: 25 422525."
+          "a": "Novembertől márciusig 10:00–18:00, pénteken és szombaton 20:00-ig. Áprilistól októberig keddtől szombatig 10:00–20:00, vasárnap 18:00-ig, hétfőn 19:00-ig."
         },
         {
-          "q": "Mi a hétvégi ebéd?",
-          "a": "Büféebéd a tetőn szombaton és vasárnap 12:30 és 15:30 között, proseccóval, egy pohár LionSpirit borral és ingyenes kóstolóval. Foglalás ajánlott."
+          "q": "Mennyibe kerül egy kóstoló?",
+          "a": "Három bor 10 €, hat bor 18 €, az öt boros Deluxe 25 €, a pincészet honlapja szerint 2026 decemberében. A túra hat borral 25 €."
         },
         {
           "q": "Mi az a Ya'in Kafrisin?",
@@ -647,5 +665,6 @@
       },
       "photosText": "A pincészet tavaszi képet posztol a Platres környéki domboldalak öreg tőkéiről."
     }
-  }
+  },
+  "price": "€€"
 }

@@ -31,6 +31,8 @@ export interface Winery {
   /** Instagram handle; "" when the winery has none (no Instagram row) */
   ig: string;
   site?: string;
+  /** its own Facebook page, for a place that has no website: the website button then leads there */
+  fb?: string;
   phone?: string;
   /** Google Maps place (CID), when someone found it by hand; it wins over the coordinates for the map link */
   gmaps?: string;
