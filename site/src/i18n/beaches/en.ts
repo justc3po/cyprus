@@ -7,6 +7,8 @@
 export type S = string;
 export interface QA { q: string; a: string }
 export interface BeachText {
+  /** where it is, in this language ("Kyperounta, Pitsilia, at about 1,450 m"); the data's `place` is the fallback */
+  place?: S;
   /** shown above the H1 and in lists */
   kicker: S;
   /** <title>, up to 60 characters */

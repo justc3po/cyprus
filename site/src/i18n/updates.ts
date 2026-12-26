@@ -25,6 +25,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "food-instagram": "Restaurants: 13 more places that Instagram talks about, from a meze tavern in Aradippou and three spots on Larnaca's Ermou Square to Firis in Konia and Morokanella in Kalopanagiotis, and Instagram photos on 31 more restaurant pages.",
       "spa": "Spa and sauna: a new section with 23 hammams, Russian banyas and spas that take outside guests, from the Ottoman baths of Nicosia and Limassol to hotel spa days in Paphos, with prices, dates and sources.",
       "food-larnaca": "Restaurants: Larnaca joins with a bakery on Finikoudes, two old-town places and fish at Pervolia, plus 10 more restaurants in Limassol, Nicosia, Paphos and Polis; now 97 in seven areas.",
       "hikes-photos": "Hiking trails: Instagram photos and reels on 27 trail cards, loaded only when you click.",
@@ -55,6 +56,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "food-instagram": "Рестораны: ещё 13 мест, о которых много пишут в Instagram, — от таверны с мезе в Арадиппу и трёх заведений на площади Ermou в Ларнаке до Firis в Конии и Morokanella в Калопанайотисе, а также фото из Instagram ещё на 31 странице ресторанов.",
       "spa": "Спа и бани: новый раздел — 23 хаммама, русские бани и спа, куда пускают гостей не из отеля, от османских бань Никосии и Лимасола до спа-дней в отелях Пафоса, с ценами, датами и источниками.",
       "food-larnaca": "Рестораны: добавилась Ларнака — пекарня на Финикудесе, два места в старом городе и рыба в Перволии, и ещё 10 ресторанов в Лимасоле, Никосии, Пафосе и Полисе; теперь их 97 в семи районах.",
       "hikes-photos": "Тропы: фото и рилсы из Instagram на 27 карточках троп, загружаются только по клику.",
@@ -85,6 +87,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "food-instagram": "Εστιατόρια: 13 ακόμη μέρη που συζητιούνται στο Instagram, από μια ταβέρνα με μεζέ στην Αραδίππου και τρία στέκια στην πλατεία Ερμού της Λάρνακας ως το Firis στην Κονιά και τη Morokanella στον Καλοπαναγιώτη, και φωτογραφίες από το Instagram σε 31 ακόμη σελίδες εστιατορίων.",
       "spa": "Spa και σάουνα: νέα ενότητα με 23 χαμάμ, ρωσικά λουτρά και spa που δέχονται εξωτερικούς επισκέπτες, από τα οθωμανικά λουτρά της Λευκωσίας και της Λεμεσού ως τις ημέρες spa σε ξενοδοχεία της Πάφου, με τιμές, ημερομηνίες και πηγές.",
       "food-larnaca": "Εστιατόρια: προστέθηκε η Λάρνακα, με φούρνο στις Φοινικούδες, δύο μέρη στην παλιά πόλη και ψάρι στην Περβόλια, και άλλα 10 εστιατόρια σε Λεμεσό, Λευκωσία, Πάφο και Πόλη Χρυσοχούς· τώρα 97 σε επτά περιοχές.",
       "hikes-photos": "Μονοπάτια: φωτογραφίες και reels από το Instagram σε 27 κάρτες μονοπατιών, που φορτώνουν μόνο με ένα κλικ.",
@@ -115,6 +118,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "food-instagram": "מסעדות: עוד 13 מקומות שמדברים עליהם באינסטגרם, מטברנת מזה בארדיפו ושלושה מקומות בכיכר Ermou בלרנקה ועד Firis בקוניה ו־Morokanella בקלופנאיוטיס, ותמונות מאינסטגרם בעוד 31 דפי מסעדות.",
       "spa": "ספא וסאונה: מדור חדש עם 23 חמאמים, באניות רוסיות ומכוני ספא שמקבלים אורחים מבחוץ, מהחמאמים העות'מאניים של ניקוסיה ולימסול ועד ימי ספא במלונות בפאפוס, עם מחירים, תאריכים ומקורות.",
       "food-larnaca": "מסעדות: נוספה לרנקה, עם מאפייה בפיניקודס, שני מקומות בעיר העתיקה ודגים בפרבוליה, ועוד 10 מסעדות בלימסול, ניקוסיה, פאפוס ופוליס; עכשיו 97 בשבעה אזורים.",
       "hikes-photos": "מסלולי הליכה: תמונות ורילסים מאינסטגרם ב־27 כרטיסי מסלולים, שנטענים רק בלחיצה.",
@@ -145,6 +149,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "food-instagram": "Restauracje: 13 kolejnych miejsc, o których mówi się na Instagramie, od tawerny z meze w Aradippou i trzech lokali na placu Ermou w Larnace po Firis w Konii i Morokanellę w Kalopanagiotis, a także zdjęcia z Instagrama na 31 kolejnych stronach restauracji.",
       "spa": "Spa i sauny: nowy dział z 23 hammamami, ruskimi baniami i spa, które przyjmują gości z zewnątrz, od osmańskich łaźni Nikozji i Limassolu po dni spa w hotelach Pafos, z cenami, datami i źródłami.",
       "food-larnaca": "Restauracje: doszła Larnaka z piekarnią na Finikoudes, dwoma lokalami na starym mieście i rybą w Pervolii oraz 10 kolejnych restauracji w Limassolu, Nikozji, Pafos i Polis; teraz 97 w siedmiu rejonach.",
       "hikes-photos": "Szlaki: zdjęcia i rolki z Instagrama na 27 kartach szlaków, ładowane dopiero po kliknięciu.",
@@ -175,6 +180,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "food-instagram": "Restaurants: 13 weitere Lokale, über die auf Instagram gesprochen wird, von einer Meze-Taverne in Aradippou und drei Adressen am Ermou-Platz in Larnaka bis zu Firis in Konia und Morokanella in Kalopanagiotis, dazu Instagram-Fotos auf 31 weiteren Restaurantseiten.",
       "spa": "Spa & Sauna: eine neue Rubrik mit 23 Hamams, russischen Banjas und Spas, die auch externe Gäste empfangen, von den osmanischen Bädern in Nikosia und Limassol bis zu Spa-Tagen in Hotels bei Paphos, mit Preisen, Daten und Quellen.",
       "food-larnaca": "Restaurants: Neu ist Larnaka mit einer Bäckerei an der Finikoudes, zwei Lokalen in der Altstadt und Fisch in Pervolia, dazu 10 weitere Restaurants in Limassol, Nikosia, Paphos und Polis; jetzt 97 in sieben Gegenden.",
       "hikes-photos": "Wanderwege: Instagram-Fotos und Reels auf 27 Wegkarten, die erst nach einem Klick laden.",
@@ -205,6 +211,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "food-instagram": "Restauranger: 13 nya ställen som det pratas om på Instagram, från en mezetaverna i Aradippou och tre ställen vid Ermoutorget i Larnaca till Firis i Konia och Morokanella i Kalopanagiotis, plus Instagrambilder på 31 fler restaurangsidor.",
       "spa": "Spa & bastu: en ny avdelning med 23 hammam, ryska banjor och spa som tar emot gäster utifrån, från de osmanska baden i Nicosia och Limassol till spadagar på hotell i Pafos, med priser, datum och källor.",
       "food-larnaca": "Restauranger: Larnaca är nytt, med ett bageri vid Finikoudes, två ställen i gamla stan och fisk i Pervolia, plus 10 nya restauranger i Limassol, Nicosia, Pafos och Polis; nu 97 i sju områden.",
       "hikes-photos": "Vandringsleder: bilder och reels från Instagram på 27 ledkort, som laddas först när du klickar.",
@@ -235,6 +242,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "food-instagram": "Restaurante: încă 13 localuri despre care se vorbește pe Instagram, de la o tavernă cu meze din Aradippou și trei localuri din piața Ermou din Larnaca până la Firis în Konia și Morokanella în Kalopanagiotis, plus fotografii de pe Instagram pe încă 31 de pagini de restaurante.",
       "spa": "Spa și saună: o secțiune nouă cu 23 de hammamuri, băi rusești și centre spa care primesc și oaspeți din afară, de la băile otomane din Nicosia și Limassol la zilele spa din hotelurile din Paphos, cu prețuri, date și surse.",
       "food-larnaca": "Restaurante: s-a adăugat Larnaca, cu o brutărie pe Finikoudes, două localuri în orașul vechi și pește la Pervolia, plus încă 10 restaurante în Limassol, Nicosia, Paphos și Polis; acum 97 în șapte zone.",
       "hikes-photos": "Trasee: fotografii și reels de pe Instagram pe 27 de carduri de trasee, încărcate doar la un clic.",
@@ -265,6 +273,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "food-instagram": "Restaurants : 13 adresses de plus dont on parle sur Instagram, d’une taverne à meze à Aradippou et trois adresses de la place Ermou à Larnaca jusqu’à Firis à Konia et Morokanella à Kalopanagiotis, plus des photos Instagram sur 31 autres pages de restaurants.",
       "spa": "Spa et sauna : une nouvelle rubrique avec 23 hammams, banyas russes et spas ouverts aux clients extérieurs, des bains ottomans de Nicosie et Limassol aux journées spa des hôtels de Paphos, avec prix, dates et sources.",
       "food-larnaca": "Restaurants : Larnaca fait son entrée avec une boulangerie sur Finikoudes, deux adresses dans la vieille ville et du poisson à Pervolia, plus 10 nouveaux restaurants à Limassol, Nicosie, Paphos et Polis ; 97 en tout dans sept secteurs.",
       "hikes-photos": "Sentiers : photos et reels Instagram sur 27 fiches de sentiers, chargés seulement après un clic.",
@@ -295,6 +304,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "food-instagram": "Éttermek: újabb 13 hely, amelyről sokat beszélnek az Instagramon, egy aradippoui mezés tavernától és a larnacai Ermou tér három helyétől a koniai Firisig és a kalopanagiotisi Morokanelláig, valamint Instagram-fotók további 31 étteremoldalon.",
       "spa": "Spa és szauna: új rovat 23 török fürdővel, orosz gőzfürdővel és spával, amelyek külső vendégeket is fogadnak, Nicosia és Limassol oszmán kori fürdőitől a páfoszi szállodák spanapjaiig, árakkal, dátumokkal és forrásokkal.",
       "food-larnaca": "Éttermek: bekerült Larnaca egy pékséggel a Finikoudes sétányon, két hellyel az óvárosban és halétteremmel Pervoliában, valamint további 10 étterem Limassolban, Nicosiában, Páfoszban és Polisban; most 97, hét területen.",
       "hikes-photos": "Túraútvonalak: Instagram-fotók és reelek 27 útvonalkártyán, amelyek csak kattintásra töltődnek be.",

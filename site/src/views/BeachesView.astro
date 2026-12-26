@@ -11,7 +11,7 @@ import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
 import { urlSea } from "../lib/pages";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { BE, BEACH_LANGS, BAREAS, BEACHES, BAREA, inBArea, bet, bat, bareaName, urlBeaches, urlBArea, urlBeach, beachOg, beachMaps, type BeachPage } from "../lib/beaches";
+import { BE, BEACH_LANGS, BAREAS, BEACHES, BAREA, inBArea, bet, bat, bPlace, bareaName, urlBeaches, urlBArea, urlBeach, beachOg, beachMaps, type BeachPage } from "../lib/beaches";
 import type { Beach } from "../data/beaches";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, tt as foodTt, urlTown as urlFoodTown } from "../lib/food";
@@ -92,7 +92,7 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.factsH}</h2>
         <dl>
-          <dt>{u.place}</dt><dd>{c.place}</dd>
+          <dt>{u.place}</dt><dd>{bPlace(c, lang)}</dd>
           <dt>{u.surface}</dt><dd>{x.surface || u.surfaces[c.surface]}</dd>
           <dt>{u.blueFlag}</dt><dd>{c.blueFlag ? u.blueFlagYear(String(c.blueFlag)) : u.noBlueFlag}</dd>
           <dt>{u.lifeguard}</dt><dd>{x.season || u.lifeguards[c.lifeguard]}</dd>

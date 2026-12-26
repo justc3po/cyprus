@@ -20,7 +20,8 @@ export const WINERY_LANGS = LANGS.filter((l) => WI[l.code]).map((l) => l.code);
 /** The Limassol wine villages first (most wineries), then the hills around them; an area not listed here goes last. */
 const AREA_ORDER = ["limassol", "troodos", "paphos", "larnaca"];
 const areaRank = (slug: string) => { const i = AREA_ORDER.indexOf(slug); return i < 0 ? AREA_ORDER.length : i; };
-const complete = (text: Partial<Record<string, unknown>>) => WINERY_LANGS.length > 0 && WINERY_LANGS.every((l) => text[l]);
+// Nothing is published until the section exists in every site language (the 10-language rule).
+const complete = (text: Partial<Record<string, unknown>>) => WINERY_LANGS.length === LANGS.length && WINERY_LANGS.every((l) => text[l]);
 
 /** Published wine areas: a complete text and at least one published winery. */
 export const WAREAS: Area[] = ALL_WAREAS.filter((a) => complete(a.text) && ALL_WINERIES.some((w) => w.area === a.slug && complete(w.text)))
@@ -32,6 +33,9 @@ export const inWArea = (area: string) => WINERIES.filter((w) => w.area === area)
 export const WAREA = new Map(WAREAS.map((a) => [a.slug, a]));
 
 export const wit = (w: Winery, lang: Lang) => w.text[lang] as WineryText;
+/** Where the winery is, in this language (falls back to the English `place`), and its village: the first part. */
+export const wPlace = (w: Winery, lang: Lang) => wit(w, lang)?.place || w.place;
+export const wVillage = (w: Winery, lang: Lang) => wPlace(w, lang).split(",")[0].trim();
 export const wat = (a: Area, lang: Lang) => a.text[lang] as TownText;
 /** Short name of a wine area for chips: its weather town as the site writes it in the language, else its name. */
 export const wareaName = (a: Area, lang: Lang) => { const p = a.weather ? BY_SLUG.get(a.weather) : undefined; return p ? nm(p, lang) : a.name; };

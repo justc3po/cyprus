@@ -20,7 +20,8 @@ export const BEACH_LANGS = LANGS.filter((l) => BE[l.code]).map((l) => l.code);
 /** West to east along the coast; an area not listed here goes last. */
 const AREA_ORDER = ["latchi", "paphos", "limassol", "larnaca", "ayia-napa"];
 const areaRank = (slug: string) => { const i = AREA_ORDER.indexOf(slug); return i < 0 ? AREA_ORDER.length : i; };
-const complete = (text: Partial<Record<string, unknown>>) => BEACH_LANGS.length > 0 && BEACH_LANGS.every((l) => text[l]);
+// Nothing is published until the section exists in every site language (the 10-language rule).
+const complete = (text: Partial<Record<string, unknown>>) => BEACH_LANGS.length === LANGS.length && BEACH_LANGS.every((l) => text[l]);
 
 /** Published areas: a complete text and at least one published beach. */
 export const BAREAS: Area[] = ALL_BAREAS.filter((a) => complete(a.text) && ALL_BEACHES.some((b) => b.area === a.slug && complete(b.text)))
@@ -32,6 +33,8 @@ export const inBArea = (area: string) => BEACHES.filter((b) => b.area === area);
 export const BAREA = new Map(BAREAS.map((a) => [a.slug, a]));
 
 export const bet = (b: Beach, lang: Lang) => b.text[lang] as BeachText;
+/** Where the beach is, in this language (falls back to the English `place`). */
+export const bPlace = (b: Beach, lang: Lang) => bet(b, lang)?.place || b.place;
 export const bat = (a: Area, lang: Lang) => a.text[lang] as TownText;
 /** Short name of an area for tables and chips: its weather town as the site writes it in the language, else its name. */
 export const bareaName = (a: Area, lang: Lang) => { const p = a.weather ? BY_SLUG.get(a.weather) : undefined; return p ? nm(p, lang) : a.name; };

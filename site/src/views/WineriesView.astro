@@ -11,7 +11,7 @@ import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { WI, WINERY_LANGS, WAREAS, WINERIES, inWArea, wit, wat, village, urlWineries, urlWArea, urlWinery, wineryOg, wineryMaps, type WineryPage } from "../lib/wineries";
+import { WI, WINERY_LANGS, WAREAS, WINERIES, inWArea, wit, wat, village, wPlace, wVillage, urlWineries, urlWArea, urlWinery, wineryOg, wineryMaps, type WineryPage } from "../lib/wineries";
 import type { Winery } from "../data/wineries";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, tt as foodTt, urlTown as urlFoodTown } from "../lib/food";
@@ -98,8 +98,8 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
         <h2 id="facts-h">{u.factsH}</h2>
         <dl>
           {c.since && <><dt>{u.since}</dt><dd>{c.since}</dd></>}
-          <dt>{u.village}</dt><dd>{c.place}{!c.street && <><br /><a href={wineryMaps(c)} target="_blank" rel="noopener">{u.map}</a></>}</dd>
-          {c.street && <><dt>{u.address}</dt><dd>{c.street}, {c.postcode ? `${c.postcode} ` : ""}{village(c)}<br /><a href={wineryMaps(c)} target="_blank" rel="noopener">{u.map}</a></dd></>}
+          <dt>{u.village}</dt><dd>{wPlace(c, lang)}{!c.street && <><br /><a href={wineryMaps(c)} target="_blank" rel="noopener">{u.map}</a></>}</dd>
+          {c.street && <><dt>{u.address}</dt><dd>{c.street}, {c.postcode ? `${c.postcode} ` : ""}{wVillage(c, lang)}<br /><a href={wineryMaps(c)} target="_blank" rel="noopener">{u.map}</a></dd></>}
           <dt>{u.visits}</dt><dd>{x.visits || visits(c).join(" · ")}</dd>
           <dt>{u.booking}</dt><dd>{u.bookings[c.booking]}</dd>
           {x.hours && <><dt>{u.hours}</dt><dd>{x.hours}</dd></>}
@@ -175,7 +175,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
             {WINERIES.map((q) => (
               <tr>
                 <th scope="row"><a href={urlWinery(lang, q)}>{q.name}<span class="arr" aria-hidden="true">{fwd}</span></a></th>
-                <td><a href={urlWArea(lang, q.area)}>{village(q)}</a></td>
+                <td><a href={urlWArea(lang, q.area)}>{wVillage(q, lang)}</a></td>
                 <td class="long">{visits(q).join(" · ") || "—"}</td>
                 <td>{q.booking === "unknown" ? "—" : u.bookings[q.booking]}</td>
                 <td>{q.price ? <b>{q.price}</b> : "—"}</td>
