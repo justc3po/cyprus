@@ -358,15 +358,16 @@ export const en = {
   /* ---------- privacy page ---------- */
   privacy: {
     title: "Privacy",
-    desc: "What the Cyprus weather site collects: no cookies, no analytics and no accounts.",
+    desc: "What locals.cy collects: no cookies of its own, no accounts, and visits counted without identifying anyone.",
     /** HTML fragment. issues: link to the contact page. */
     body: (issues: S) => `
-<p><strong>Effective 29 November 2026.</strong></p>
+<p><strong>Effective 26 December 2026.</strong></p>
 <h2>What we don't collect</h2>
-<p>The site has no cookies, analytics, ads, forms or accounts. We don't collect or store personal data.</p>
+<p>The site sets no cookies of its own and has no ads, forms or accounts. We don't collect or store personal data.</p>
 <h2>What happens when you browse</h2>
 <ul>
 <li><strong>Hosting.</strong> The site runs on Cloudflare Pages. Cloudflare may log visitors' IP addresses for security; see the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare privacy statement</a>.</li>
+<li><strong>Visit counter.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> counts page views. A small Cloudflare script reports which page was opened, which site you came from, your country, the type of device, browser and operating system, and how fast the page loaded. Cloudflare says it uses no cookies or browser storage for this and does not identify individual visitors. If an ad blocker stops the script, the site works as usual.</li>
 <li><strong>Weather forecast.</strong> The "Now" cards request the forecast from <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> directly from your browser, so Open-Meteo sees your IP address. We send only the coordinates of the place you opened.</li>
 <li><strong>Browser storage.</strong> To avoid loading the forecast twice, your browser keeps it for up to 10 minutes in sessionStorage. It stays on your device and is cleared when you close the tab.</li>
 <li><strong>Fonts</strong> load from our own site, not from third-party servers.</li>

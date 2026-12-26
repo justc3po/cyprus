@@ -311,14 +311,15 @@ export const pl = {
 
   privacy: {
     title: "Prywatność",
-    desc: "Jakie dane zbiera serwis o pogodzie na Cyprze: bez plików cookie, bez analityki i bez kont.",
+    desc: "Co zbiera locals.cy: bez własnych plików cookie i bez kont, a odwiedziny są liczone bez identyfikowania odwiedzających.",
     body: (issues: S) => `
-<p><strong>Obowiązuje od 29 listopada 2026 r.</strong></p>
+<p><strong>Obowiązuje od 26 grudnia 2026 r.</strong></p>
 <h2>Czego nie zbieramy</h2>
-<p>Serwis nie używa plików cookie, analityki, reklam, formularzy ani kont. Nie zbieramy ani nie przechowujemy danych osobowych.</p>
+<p>Serwis nie zapisuje własnych plików cookie i nie ma reklam, formularzy ani kont. Nie zbieramy ani nie przechowujemy danych osobowych.</p>
 <h2>Co się dzieje podczas przeglądania</h2>
 <ul>
 <li><strong>Hosting.</strong> Serwis działa na Cloudflare Pages. Cloudflare może ze względów bezpieczeństwa zapisywać adresy IP odwiedzających; zob. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">oświadczenie Cloudflare o prywatności</a>.</li>
+<li><strong>Licznik odwiedzin.</strong> Odsłony stron liczy <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a>. Mały skrypt Cloudflare przekazuje, która strona została otwarta, z jakiego serwisu przychodzisz, Twój kraj, typ urządzenia, przeglądarkę i system operacyjny oraz to, jak szybko wczytała się strona. Według Cloudflare nie używa się do tego plików cookie ani pamięci przeglądarki i nie identyfikuje się poszczególnych odwiedzających. Jeśli bloker reklam zatrzyma skrypt, serwis działa jak zwykle.</li>
 <li><strong>Prognoza pogody.</strong> Karty „Teraz” pobierają prognozę z <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> bezpośrednio z Twojej przeglądarki, więc Open-Meteo widzi Twój adres IP. Przekazujemy tylko współrzędne otwartej miejscowości.</li>
 <li><strong>Pamięć przeglądarki.</strong> Aby nie wczytywać prognozy dwa razy, przeglądarka przechowuje ją do 10 minut w sessionStorage. Dane zostają na Twoim urządzeniu i są usuwane po zamknięciu karty.</li>
 <li><strong>Czcionki</strong> wczytują się z naszego serwisu, a nie z serwerów zewnętrznych.</li>

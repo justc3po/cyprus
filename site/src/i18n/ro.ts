@@ -307,14 +307,15 @@ export const ro = {
 
   privacy: {
     title: "Confidențialitate",
-    desc: "Ce colectează site-ul despre vremea din Cipru: fără cookie-uri, fără statistici de trafic și fără conturi.",
+    desc: "Ce colectează locals.cy: fără cookie-uri proprii, fără conturi, iar vizitele se numără fără a identifica pe nimeni.",
     body: (issues: S) => `
-<p><strong>În vigoare din 29 noiembrie 2026.</strong></p>
+<p><strong>În vigoare din 26 decembrie 2026.</strong></p>
 <h2>Ce nu colectăm</h2>
-<p>Site-ul nu folosește cookie-uri, statistici de trafic, reclame, formulare sau conturi. Nu colectăm și nu stocăm date personale.</p>
+<p>Site-ul nu setează cookie-uri proprii și nu are reclame, formulare sau conturi. Nu colectăm și nu stocăm date personale.</p>
 <h2>Ce se întâmplă când navighezi</h2>
 <ul>
 <li><strong>Găzduire.</strong> Site-ul rulează pe Cloudflare Pages. Cloudflare poate înregistra adresele IP ale vizitatorilor din motive de securitate; vezi <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">declarația de confidențialitate Cloudflare</a>.</li>
+<li><strong>Contor de vizite.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> numără afișările de pagini. Un mic script Cloudflare transmite ce pagină a fost deschisă, de pe ce site ai venit, țara ta, tipul de dispozitiv, browserul și sistemul de operare, precum și cât de repede s-a încărcat pagina. Potrivit Cloudflare, pentru asta nu se folosesc cookie-uri sau stocarea din browser, iar vizitatorii nu sunt identificați individual. Dacă un program de blocare a reclamelor oprește scriptul, site-ul funcționează ca de obicei.</li>
 <li><strong>Prognoza meteo.</strong> Cardurile „Acum” cer prognoza de la <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> direct din browserul tău, așa că Open-Meteo îți vede adresa IP. Trimitem doar coordonatele localității pe care ai deschis-o.</li>
 <li><strong>Stocarea în browser.</strong> Ca să nu încarce prognoza de două ori, browserul o păstrează până la 10 minute în sessionStorage. Datele rămân pe dispozitivul tău și se șterg când închizi fila.</li>
 <li><strong>Fonturile</strong> se încarcă de pe site-ul nostru, nu de pe servere terțe.</li>

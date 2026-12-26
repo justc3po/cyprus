@@ -20,3 +20,7 @@ const html = extra ? body.slice(0, cut) + extra + "\n" + body.slice(cut) : body;
   <PageHead lang={lang} title={d.title} crumbs={[{ href: urlPrivacy(lang), label: d.title }]} noMonths noSection />
   <article class="card pad prose" set:html={html} />
 </Base>
+<style>
+  /* One long word in Russian ("Конфиденциальность") is wider than a phone at the usual title size. */
+  @media (max-width: 420px) { :global(h1) { font-size: min(30px, 7.4vw) } }
+</style>

@@ -307,14 +307,15 @@ export const hu = {
 
   privacy: {
     title: "Adatvédelem",
-    desc: "Mit gyűjt a ciprusi időjárás-oldal: nincsenek sütik, nincs analitika és nincsenek felhasználói fiókok.",
+    desc: "Mit gyűjt a locals.cy: nincsenek saját sütik és felhasználói fiókok, a látogatásokat pedig azonosítás nélkül számoljuk.",
     body: (issues: S) => `
-<p><strong>Hatályos 2026. november 29-től.</strong></p>
+<p><strong>Hatályos 2026. december 26-tól.</strong></p>
 <h2>Amit nem gyűjtünk</h2>
-<p>Az oldalon nincsenek sütik, analitika, hirdetések, űrlapok vagy felhasználói fiókok. Személyes adatokat nem gyűjtünk és nem tárolunk.</p>
+<p>Az oldal nem helyez el saját sütiket, és nincsenek rajta hirdetések, űrlapok vagy felhasználói fiókok. Személyes adatokat nem gyűjtünk és nem tárolunk.</p>
 <h2>Mi történik böngészés közben</h2>
 <ul>
 <li><strong>Hoszting.</strong> Az oldal a Cloudflare Pages szolgáltatáson fut. A Cloudflare biztonsági okokból naplózhatja a látogatók IP-címét; lásd a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare adatvédelmi nyilatkozatát</a>.</li>
+<li><strong>Látogatásszámláló.</strong> Az oldalmegtekintéseket a <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> számolja. A Cloudflare egy kis szkriptje jelzi, melyik oldalt nyitották meg, melyik webhelyről érkezett, az Ön országát, az eszköz típusát, a böngészőt és az operációs rendszert, valamint azt, milyen gyorsan töltődött be az oldal. A Cloudflare szerint ehhez nem használnak sütiket vagy böngészőtárhelyet, és az egyes látogatókat nem azonosítják. Ha egy reklámblokkoló leállítja a szkriptet, az oldal ugyanúgy működik.</li>
 <li><strong>Időjárás-előrejelzés.</strong> A „Most” kártyák közvetlenül az Ön böngészőjéből kérik le az előrejelzést az <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> szolgáltatástól, így az Open-Meteo látja az Ön IP-címét. Csak a megnyitott hely koordinátáit küldjük el.</li>
 <li><strong>Böngészőtárhely.</strong> Hogy az előrejelzést ne kelljen kétszer betölteni, a böngésző legfeljebb 10 percig tárolja a sessionStorage-ban. Az adat az Ön eszközén marad, és a lap bezárásakor törlődik.</li>
 <li><strong>A betűtípusok</strong> a saját oldalunkról töltődnek be, nem külső szerverekről.</li>

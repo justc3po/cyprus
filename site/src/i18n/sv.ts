@@ -295,14 +295,15 @@ export const sv = {
 
   privacy: {
     title: "Integritet",
-    desc: "Vad webbplatsen om vädret på Cypern samlar in: inga kakor, ingen analys och inga konton.",
+    desc: "Vad locals.cy samlar in: inga egna kakor, inga konton och en besöksräkning som inte identifierar någon.",
     body: (issues: S) => `
-<p><strong>Gäller från den 29 november 2026.</strong></p>
+<p><strong>Gäller från den 26 december 2026.</strong></p>
 <h2>Vad vi inte samlar in</h2>
-<p>Webbplatsen har inga kakor, ingen analys, inga annonser, formulär eller konton. Vi samlar inte in och lagrar inte några personuppgifter.</p>
+<p>Webbplatsen sätter inga egna kakor och har inga annonser, formulär eller konton. Vi samlar inte in och lagrar inte några personuppgifter.</p>
 <h2>Vad som händer när du besöker webbplatsen</h2>
 <ul>
 <li><strong>Webbhotell.</strong> Webbplatsen körs på Cloudflare Pages. Cloudflare kan logga besökarnas IP-adresser av säkerhetsskäl; se <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflares integritetspolicy</a>.</li>
+<li><strong>Besöksräknare.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> räknar sidvisningar. Ett litet skript från Cloudflare rapporterar vilken sida som öppnades, vilken webbplats du kom från, ditt land, typ av enhet, webbläsare och operativsystem samt hur snabbt sidan laddades. Enligt Cloudflare används varken kakor eller webbläsarens lagring för detta, och enskilda besökare identifieras inte. Om en annonsblockerare stoppar skriptet fungerar webbplatsen som vanligt.</li>
 <li><strong>Väderprognos.</strong> Korten ”Just nu” hämtar prognosen från <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> direkt från din webbläsare, så Open-Meteo ser din IP-adress. Vi skickar bara koordinaterna för den ort du har öppnat.</li>
 <li><strong>Lagring i webbläsaren.</strong> För att prognosen inte ska laddas två gånger sparar din webbläsare den i upp till 10 minuter i sessionStorage. Den stannar på din enhet och raderas när du stänger fliken.</li>
 <li><strong>Typsnitt</strong> laddas från vår egen webbplats, inte från externa servrar.</li>

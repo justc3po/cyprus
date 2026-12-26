@@ -295,14 +295,15 @@ export const de = {
 
   privacy: {
     title: "Datenschutz",
-    desc: "Was die Website zum Wetter auf Zypern erfasst: keine Cookies, keine Analyse-Tools und keine Benutzerkonten.",
+    desc: "Was locals.cy erfasst: keine eigenen Cookies, keine Benutzerkonten und eine Besuchszählung, die niemanden identifiziert.",
     body: (issues: S) => `
-<p><strong>Gültig ab 29. November 2026.</strong></p>
+<p><strong>Gültig ab 26. Dezember 2026.</strong></p>
 <h2>Was wir nicht erfassen</h2>
-<p>Die Website verwendet keine Cookies, keine Analyse-Tools, keine Werbung, keine Formulare und keine Benutzerkonten. Wir erheben und speichern keine personenbezogenen Daten.</p>
+<p>Die Website setzt keine eigenen Cookies und hat keine Werbung, keine Formulare und keine Benutzerkonten. Wir erheben und speichern keine personenbezogenen Daten.</p>
 <h2>Was beim Besuch passiert</h2>
 <ul>
 <li><strong>Hosting.</strong> Die Website läuft auf Cloudflare Pages. Cloudflare kann zur Sicherheit die IP-Adressen der Besucher protokollieren; siehe die <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Datenschutzerklärung von Cloudflare</a>.</li>
+<li><strong>Besuchszähler.</strong> <a href="https://www.cloudflare.com/web-analytics/" rel="noopener">Cloudflare Web Analytics</a> zählt die Seitenaufrufe. Ein kleines Skript von Cloudflare meldet, welche Seite geöffnet wurde, von welcher Website der Besuch kam, das Land, Gerätetyp, Browser und Betriebssystem sowie die Ladezeit der Seite. Laut Cloudflare kommen dabei weder Cookies noch Browserspeicher zum Einsatz, und einzelne Besucher werden nicht identifiziert. Blockiert ein Werbeblocker das Skript, funktioniert die Website wie gewohnt.</li>
 <li><strong>Wettervorhersage.</strong> Die Karten „Jetzt“ rufen die Vorhersage direkt im Browser bei <a href="https://open-meteo.com/en/terms" rel="noopener">Open-Meteo</a> ab, daher sieht Open-Meteo die IP-Adresse. Wir übermitteln nur die Koordinaten des aufgerufenen Ortes.</li>
 <li><strong>Speicher im Browser.</strong> Damit die Vorhersage nicht doppelt geladen wird, bewahrt der Browser sie bis zu 10 Minuten im sessionStorage auf. Die Daten bleiben auf dem Gerät und werden beim Schließen des Tabs gelöscht.</li>
 <li><strong>Schriften</strong> werden von unserer eigenen Website geladen, nicht von Servern Dritter.</li>
