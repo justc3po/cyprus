@@ -19,6 +19,12 @@ export const foodHu = {
       "Sok tengerparti vendéglátóhely télre bezár. Ezt minden oldalon jelezzük, az utolsó ellenőrzés dátumával együtt.",
     ],
   },
+  top: {
+    label: "Top 10",
+    note: (d: S) => `Városonként legfeljebb tíz étterem: a legmagasabb értékelések a Google Térképen (${d}) azok közül, amelyekhez itt Instagram-fotók is vannak.`,
+    fact: (d: S) => `a Google Térkép értékelései alapján, ${d}`,
+    how: (d: S, n: S) => `A „Top 10” jelölést városonként legfeljebb tíz étterem kapja. Azokat a helyeket nézzük, amelyeknek az oldalán vannak Instagram-fotók, és legalább ${n} véleményük van a Google Térképen, majd kiválasztjuk azokat, amelyeknek ott a legmagasabb volt az értékelésük (${d}). Az értékeléseket a Google Térkép felhasználói adják, nem mi, és idővel változnak.`,
+  },
   ui: {
     factsH: "Röviden",
     since: "Alapítva",
@@ -28,9 +34,9 @@ export const foodHu = {
     map: "Megnyitás a Google Térképen",
     website: "Weboldal",
     phone: "Telefon",
-    checked: (d: S) => `Ellenőrizve: ${d}. A nyitvatartás változhat: indulás előtt érdemes megnézni az étterem Instagramját.`,
+    checked: (d: S) => `Ellenőrizve: ${d} A nyitvatartás változhat: indulás előtt érdemes megnézni az étterem Instagramját.`,
     /** the same, for a place without Instagram */
-    checkedNoIg: (d: S) => `Ellenőrizve: ${d}. A nyitvatartás változhat: indulás előtt érdemes felhívni az éttermet.`,
+    checkedNoIg: (d: S) => `Ellenőrizve: ${d} A nyitvatartás változhat: indulás előtt érdemes felhívni az éttermet.`,
     photosH: (n: S) => `${n} az Instagramon`,
     own: "Az étterem bejegyzése",
     guest: "Vendég bejegyzése",

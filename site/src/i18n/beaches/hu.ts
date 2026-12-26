@@ -61,7 +61,7 @@ export const beachesHu = {
     goodFor: "Mire jó",
     coords: "Koordináták",
     map: "Megnyitás a Google Térképen",
-    checked: (d: S) => `Ellenőrizve: ${d}. A zászlók, a vízimentők és a napozóágyak ára szezonról szezonra változik: érkezéskor nézze meg a strandon kitűzött zászlókat.`,
+    checked: (d: S) => `Ellenőrizve: ${d} A zászlók, a vízimentők és a napozóágyak ára szezonról szezonra változik: érkezéskor nézze meg a strandon kitűzött zászlókat.`,
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A strand saját bejegyzése",
     guest: "Látogató bejegyzése",

@@ -15,7 +15,7 @@ import FoodStats from "../components/food/FoodStats.astro";
 import TownNumbers from "../components/food/TownNumbers.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
-import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
+import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, topRank, topCount, TOP_DATE, TOP_MIN_REVIEWS, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
 import type { Restaurant, Town } from "../data/food";
 import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
 import { areaLabel } from "../lib/areas";
@@ -78,6 +78,8 @@ const others = r ? list.filter((q) => q.slug !== r.slug) : [];
 /** The beach club page of the same place (Nammos, Antasia), when there is one. */
 const club = r && BC[lang] ? clubAt(r.town, r.club ?? r.slug) : undefined;
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+/** The mark of a town's Top 10 (lib/food.ts): on the card, above the name of the restaurant and in its facts box. */
+const inTop = r ? topRank(r) > 0 : false;
 const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 ---
 <Base lang={lang} title={title} description={desc} path={urlFood(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
@@ -88,7 +90,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
           {crumbs.map((c, i) => <li><a href={c.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.name}</a></li>)}
         </ol>
       </nav>
-      {x && <div class="eyebrow">{x.kicker}</div>}
+      {x && <div class="eyebrow">{x.kicker}{inTop && <span class="topmark">{f.top.label} · {areaLabel(town!, lang)}</span>}</div>}
       {stats && <div class="eyebrow">{stats.eyebrow(sv!)}</div>}
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
@@ -107,6 +109,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.factsH}</h2>
         <dl>
+          {inTop && <><dt>{f.top.label}</dt><dd><a href={`${urlTown(lang, town.slug)}#top10`}>{areaLabel(town, lang)}</a> · {f.top.fact(day(TOP_DATE))}</dd></>}
           {r.since && <><dt>{u.since}</dt><dd>{r.since}</dd></>}
           <dt>{u.cuisine}</dt><dd>{x.cuisine}</dd>
           <dt>{u.season}</dt><dd>{x.season}</dd>
@@ -139,15 +142,16 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       </ul>
     </section>
   </> : <>
-    <AreaNav lang={lang} label={ix.townsH} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
+    <AreaNav lang={lang} label={ix.townsH} top={{ label: f.top.label, n: topCount }} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
       items={TOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlTown(lang, q.slug), n: inTown(q.slug).length }))} jump={STATS_ON && !town ? { href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 } : undefined} />
+    <p class="topnote" data-topnote hidden>{f.top.note(day(TOP_DATE))}</p>
     {(town ? [town] : TOWNS).map((g) => (
       <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
         <h2 id={`h-${g.slug}`} class={town ? "sr-only" : undefined}>{town ? ix.listH : tt(g, lang).h1}</h2>
         <ul class="rlist">
           {inTown(g.slug).map((q) => (
-            <li class="card pad linkcard">
-              <div class="eyebrow">{rt(q, lang).kicker}</div>
+            <li class="card pad linkcard" data-rank={topRank(q) || undefined}>
+              <div class="eyebrow">{rt(q, lang).kicker}{topRank(q) > 0 && <span class="topmark">{f.top.label}</span>}</div>
               <h3><a href={urlR(lang, q)}>{nameIn(q, g)}</a></h3>
               <p>{rt(q, lang).desc}</p>
               <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
@@ -166,6 +170,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
+      <p>{f.top.how(day(TOP_DATE), String(TOP_MIN_REVIEWS))}</p>
     </section>
   </>}
 
@@ -206,9 +211,16 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
   .sources { padding-inline-start: 20px }
   .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
   .rlist li { display: flex; flex-direction: column; gap: 6px }
+  .rlist li[hidden] { display: none }
+  .rlist .eyebrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px }
   .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
   .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
   .rlist p { margin: 0; font-size: 14.5px }
+  /* A mark, not a button: a small square-cornered label with a star, like the outlined facts below it but filled. */
+  .topmark { flex: none; display: inline-flex; align-items: center; gap: 5px; font: 800 12.5px/1 var(--font-caps); letter-spacing: .05em; white-space: nowrap; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 5px 8px }
+  .topmark::before { content: ""; width: 11px; height: 11px; background: currentColor; clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) }
+  .top .topmark { display: flex; width: max-content; margin: 8px 0 6px }
+  .topnote { margin: 0; font-size: 14.5px; color: var(--muted) } .topnote[hidden] { display: none }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
   .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }

@@ -19,6 +19,12 @@ export const foodRo = {
       "Multe localuri de la mare se închid pe timpul iernii. Notăm asta pe fiecare pagină, împreună cu data ultimei verificări.",
     ],
   },
+  top: {
+    label: "Top 10",
+    note: (d: S) => `Până la zece restaurante în fiecare oraș: cele mai mari note pe Google Maps la ${d}, dintre localurile care au la noi fotografii de pe Instagram.`,
+    fact: (d: S) => `după nota de pe Google Maps, ${d}`,
+    how: (d: S, n: S) => `Marcajul „Top 10” îl primesc până la zece restaurante în fiecare oraș. Luăm localurile care au pe pagina lor fotografii de pe Instagram și cel puțin ${n} de recenzii pe Google Maps și le alegem pe cele care aveau acolo cea mai mare notă la ${d}. Notele sunt date de utilizatorii Google Maps, nu de noi, și se schimbă în timp.`,
+  },
   ui: {
     factsH: "Pe scurt",
     since: "Din anul",

@@ -3,6 +3,8 @@
 // so crawlers and visitors without JavaScript reach it. On the section's front page, which lists every place grouped by
 // area, a click does not leave the page: it hides the other areas' groups ([data-area] sections). The hash keeps the
 // choice (#area-paphos), so the view can be shared and is still there after going back from a place.
+// `top` adds a second, independent button (restaurants: "Top 10"): on the front page and on an area's page it leaves only
+// the cards with data-rank, best first (#top10, #area-paphos&top10), and the links to the other areas keep it on.
 import { fmt, type Lang } from "../lib/climate";
 import { PL } from "../lib/places";
 interface Props {
@@ -12,14 +14,17 @@ interface Props {
   allWord?: Partial<Record<Lang, string>>;
   /** A link at the end of the row to something below the list (the comparison table) or beside it (the rules). */
   jump?: { href: string; label: string };
+  /** The "Top 10" button; `n` is how many such places an area has. */
+  top?: { label: string; n: (slug: string) => number };
 }
-const { lang, label, all, total, current, items, allWord, jump } = Astro.props;
+const { lang, label, all, total, current, items, allWord, jump, top } = Astro.props;
 const ix = PL[lang].index;
 ---
 <nav class="areanav card pad" aria-label={ix.filterH} data-live={current ? undefined : ""}>
+  {top && <button type="button" class="fchip ftop" aria-pressed="false"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="m12 2.6 2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9Z" fill="currentColor" /></svg>{top.label}</button>}
   <span class="flabel">{label}</span>
-  <a class="fchip" href={all} data-to="" aria-current={current ? undefined : "true"}>{allWord?.[lang] ?? ix.all} <small>{fmt(total, lang)}</small></a>
-  {items.map((a) => <a class="fchip" href={a.href} data-to={a.slug} aria-current={current === a.slug ? "true" : undefined}>{a.name} <small>{fmt(a.n, lang)}</small></a>)}
+  <a class="fchip" href={all} data-to="" aria-current={current ? undefined : "true"}>{allWord?.[lang] ?? ix.all} <small data-top={top && fmt(items.reduce((a, q) => a + top.n(q.slug), 0), lang)}>{fmt(total, lang)}</small></a>
+  {items.map((a) => <a class="fchip" href={a.href} data-to={a.slug} aria-current={current === a.slug ? "true" : undefined}>{a.name} <small data-top={top && fmt(top.n(a.slug), lang)}>{fmt(a.n, lang)}</small></a>)}
   {jump && <a class="fjump" href={jump.href}>{jump.label}</a>}
 </nav>
 <style>
@@ -30,32 +35,56 @@ const ix = PL[lang].index;
   .fchip small { font-size: 12.5px; opacity: .65 }
   .fchip[aria-current="true"] { background: var(--green); color: #fff }
   .fchip[aria-current="true"] small { opacity: .85 }
+  button.fchip { cursor: pointer } .ftop { font-weight: 700; margin-inline-end: 10px } .ftop svg { flex: none; color: var(--mustard) }
+  .ftop[aria-pressed="true"] { background: var(--green); color: #fff } .ftop[aria-pressed="true"] svg { color: var(--sun) }
   .fjump { margin-inline-start: auto; font: 600 14.5px/1.3 var(--font-body); color: var(--green); padding: 8px 4px }
   :global(.areasec > h2:not(.sr-only)) { margin: 4px 0 14px }
   @media (min-width: 701px) { .areanav { position: sticky; top: calc(var(--hdr) + 4px); z-index: 5 } :global(.areasec) { scroll-margin-top: calc(var(--hdr) + 84px) } }
-  @media (max-width: 700px) { .flabel { flex-basis: 100% } .fchip { min-height: 40px } .fjump { margin-inline-start: 0; padding-inline: 0; flex-basis: 100% } }
+  @media (max-width: 700px) { .flabel { flex-basis: 100% } .fchip { min-height: 40px } .ftop { margin-bottom: 6px } .fjump { margin-inline-start: 0; padding-inline: 0; flex-basis: 100% } }
 </style>
 <script>
-  const nav = document.querySelector<HTMLElement>(".areanav[data-live]");
+  const nav = document.querySelector<HTMLElement>(".areanav");
   const groups = [...document.querySelectorAll<HTMLElement>("section[data-area]")];
-  if (nav && groups.length) {
+  const topBtn = nav?.querySelector<HTMLButtonElement>(".ftop");
+  // On an area's own page the area buttons stay links; only the front page filters in place.
+  const live = !!nav && "live" in nav.dataset;
+  if (nav && groups.length && (live || topBtn)) {
     const chips = [...nav.querySelectorAll<HTMLAnchorElement>("a[data-to]")];
-    const show = (slug: string) => {
-      for (const g of groups) g.hidden = !!slug && g.dataset.area !== slug;
-      for (const c of chips) if (c.dataset.to === slug) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
+    const hrefs = chips.map((c) => c.href), counts = chips.map((c) => c.querySelector("small")!), total = counts.map((n) => n.textContent);
+    const lists = topBtn ? groups.map((g) => g.querySelector("ul")!).map((ul) => ({ ul, li: [...ul.children] as HTMLElement[] })) : [];
+    const note = document.querySelector<HTMLElement>("[data-topnote]");
+    let area = "", top = false;
+    const show = () => {
+      for (const g of groups) g.hidden = !!area && g.dataset.area !== area;
+      if (live) for (const c of chips) if (c.dataset.to === area) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
+      if (!topBtn) return;
+      topBtn.setAttribute("aria-pressed", String(top));
+      if (note) note.hidden = !top;
+      chips.forEach((c, i) => { c.href = hrefs[i] + (top ? "#top10" : ""); counts[i].textContent = top ? counts[i].dataset.top! : total[i]; });
+      for (const { ul, li } of lists) {
+        for (const c of li) c.hidden = top && !c.dataset.rank;
+        ul.append(...(top ? [...li].sort((a, b) => +(a.dataset.rank ?? 99) - +(b.dataset.rank ?? 99)) : li));
+      }
     };
-    nav.addEventListener("click", (e) => {
+    const change = () => {
+      show();
+      const hash = [area && `area-${area}`, top && "top10"].filter(Boolean).join("&");
+      history.replaceState(null, "", hash ? `#${hash}` : location.pathname + location.search);
+      // Chosen from the middle of a long list: go to the start of what is left, just under the buttons.
+      const y = groups.find((g) => !g.hidden)!.getBoundingClientRect().top, end = nav.getBoundingClientRect().bottom;
+      if (y < end) scrollBy({ top: y - end - 12 });
+    };
+    if (live) nav.addEventListener("click", (e) => {
       const c = (e.target as HTMLElement).closest<HTMLAnchorElement>("a[data-to]");
       if (!c || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
-      const slug = c.dataset.to!;
-      show(slug);
-      history.replaceState(null, "", slug ? `#area-${slug}` : location.pathname + location.search);
-      // Chosen from the middle of a long list: go to the start of what is left, just under the buttons.
-      const top = groups.find((g) => !g.hidden)!.getBoundingClientRect().top;
-      if (top < nav.getBoundingClientRect().bottom) scrollBy({ top: top - nav.getBoundingClientRect().bottom - 12 });
+      area = c.dataset.to!;
+      change();
     });
-    const m = location.hash.match(/^#area-([a-z-]+)$/);
-    if (m && groups.some((g) => g.dataset.area === m[1])) show(m[1]);
+    topBtn?.addEventListener("click", () => { top = !top; change(); });
+    const parts = location.hash.slice(1).split("&"), to = parts.find((q) => q.startsWith("area-"))?.slice(5);
+    if (live && to && groups.some((g) => g.dataset.area === to)) area = to;
+    top = !!topBtn && parts.includes("top10");
+    if (area || top) show();
   }
 </script>

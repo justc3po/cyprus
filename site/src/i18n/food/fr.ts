@@ -19,6 +19,12 @@ export const foodFr = {
       "Beaucoup d'établissements en bord de mer ferment pour l'hiver. Nous l'indiquons sur chaque page, avec la date de notre dernière vérification.",
     ],
   },
+  top: {
+    label: "Top 10",
+    note: (d: S) => `Jusqu'à dix restaurants par ville : les meilleures notes sur Google Maps au ${d}, parmi les établissements qui ont des photos Instagram sur ce site.`,
+    fact: (d: S) => `d'après la note sur Google Maps, ${d}`,
+    how: (d: S, n: S) => `La mention « Top 10 » revient à dix restaurants au plus par ville. Nous partons des établissements qui ont des photos Instagram sur leur page et au moins ${n} avis sur Google Maps, puis nous retenons ceux qui y avaient la meilleure note au ${d}. Ces notes viennent des utilisateurs de Google Maps, pas de nous, et elles évoluent avec le temps.`,
+  },
   ui: {
     factsH: "En bref",
     since: "Depuis",

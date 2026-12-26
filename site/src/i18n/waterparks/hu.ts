@@ -60,7 +60,7 @@ export const parksHu = {
     map: "Megnyitás a Google Térképen",
     website: "Weboldal",
     phone: "Telefon",
-    checked: (d: S) => `Ellenőrizve: ${d}. Az árak és a nyitvatartás minden szezonban változnak: indulás előtt érdemes megnézni a park weboldalát vagy odatelefonálni.`,
+    checked: (d: S) => `Ellenőrizve: ${d} Az árak és a nyitvatartás minden szezonban változnak: indulás előtt érdemes megnézni a park weboldalát vagy odatelefonálni.`,
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A park bejegyzése",
     guest: "Látogató bejegyzése",

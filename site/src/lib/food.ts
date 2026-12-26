@@ -7,6 +7,7 @@ import { D, LANGS, type Lang as L } from "../i18n";
 import type { FoodDict, RestaurantText } from "../i18n/food/en";
 import { ALL_RESTAURANTS, ALL_TOWNS, type Restaurant, type Town, type TownText } from "../data/food";
 import { FS } from "./foodStats";
+import TOP from "../data/foodTop.json";
 
 const mods = import.meta.glob<Record<string, FoodDict>>("../i18n/food/[a-z][a-z].ts", { eager: true });
 export const F = {} as Record<Lang, FoodDict>;
@@ -28,6 +29,16 @@ export const TOWNS: Town[] = ALL_TOWNS.filter((t) => complete(t.text) && RESTAUR
   .sort((a, b) => TOWN_ORDER.indexOf(a.slug) - TOWN_ORDER.indexOf(b.slug));
 export const TOWN = new Map(TOWNS.map((t) => [t.slug, t]));
 export const inTown = (town: string) => RESTAURANTS.filter((r) => r.town === town);
+
+/** "Top 10" of a town (data/foodTop.json, by hand): the restaurants with Instagram posts and enough reviews that had the
+ *  highest Google Maps rating on that day, best first. The ratings themselves are not kept or shown: they go stale. */
+export const TOP_DATE = TOP.checked, TOP_MIN_REVIEWS = TOP.minReviews;
+const TOP_TOWNS: Record<string, string[]> = TOP.towns;
+for (const [town, slugs] of Object.entries(TOP_TOWNS)) for (const slug of slugs)
+  if (!inTown(town).find((r) => r.slug === slug)?.posts.length) throw new Error(`foodTop.json: ${town}/${slug} is not a published restaurant with Instagram posts`);
+/** Place in its town's Top 10 (1–10), 0 when it is not there. */
+export const topRank = (r: Restaurant) => (TOP_TOWNS[r.town] ?? []).indexOf(r.slug) + 1;
+export const topCount = (town: string) => TOP_TOWNS[town]?.length ?? 0;
 
 export const rt = (r: Restaurant, lang: Lang) => r.text[lang] as RestaurantText;
 export const tt = (t: Town, lang: Lang) => t.text[lang] as TownText;

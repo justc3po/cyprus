@@ -19,6 +19,12 @@ export const foodDe = {
       "Viele Lokale am Meer schließen über den Winter. Das steht auf jeder Seite, zusammen mit dem Datum der letzten Prüfung.",
     ],
   },
+  top: {
+    label: "Top 10",
+    note: (d: S) => `Bis zu zehn Restaurants pro Ort: die höchsten Bewertungen bei Google Maps am ${d} unter den Lokalen, zu denen es hier Instagram-Fotos gibt.`,
+    fact: (d: S) => `nach Bewertung bei Google Maps, ${d}`,
+    how: (d: S, n: S) => `Das Zeichen „Top 10“ bekommen bis zu zehn Restaurants pro Ort. Wir nehmen die Lokale, die auf ihrer Seite Instagram-Fotos und bei Google Maps mindestens ${n} Rezensionen haben, und wählen die mit der höchsten Bewertung am ${d}. Die Bewertungen stammen von den Nutzern von Google Maps, nicht von uns, und ändern sich mit der Zeit.`,
+  },
   ui: {
     factsH: "Auf einen Blick",
     since: "Seit",
