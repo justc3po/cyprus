@@ -13,6 +13,9 @@ export interface AboutDict {
   /** Meta description, at most 155 characters */
   desc: string;
   lead: string;
+  /** "Who we are": the people behind the site and how they work, in the owners' own words (Dec 2026) */
+  whoH: string;
+  who: string[];
   dataH: string;
   data: string[];
   notH: string;
@@ -31,7 +34,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "About locals.cy",
     seoTitle: "About locals.cy: who makes the Cyprus guide",
     desc: "Who makes locals.cy, where its figures and facts come from, how the site pays for itself and how to report a mistake.",
-    lead: "locals.cy is an independent guide to Cyprus in ten languages: weather for every place and month, car and bike rental, restaurants, hotel day passes and places to visit.",
+    lead: "locals.cy is a guide to Cyprus made by enthusiasts who live on the island. We gather everything for a trip or a holiday in one place, in ten languages, so it is easy to plan and to find something you will love.",
+    whoH: "Who we are",
+    who: [
+      "We are enthusiasts who live in Cyprus. Good information about the island is scattered across many websites, groups and accounts, so we decided to put together the guide we would want ourselves: one place where everything is easy to find.",
+      "Here you can plan a trip or a holiday from start to finish: the weather for any place and month, car rental, restaurants, beaches, hikes, places to visit, spas and hotel day passes.",
+      "We look at what real people living in Cyprus say about places: their posts, photos and impressions. We attach them to the pages of those places, so you see each place through the eyes of the people who go there. On top of that, we live in Cyprus ourselves and add what we know.",
+    ],
     dataH: "Where the facts come from",
     data: [
       "Weather figures are computed from Open-Meteo data and calibrated with records from weather stations in Cyprus; the method page explains how.",
@@ -54,7 +63,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "О сайте locals.cy",
     seoTitle: "О сайте locals.cy: кто делает гид по Кипру",
     desc: "Кто делает locals.cy, откуда берутся цифры и факты, на что живёт сайт и как сообщить об ошибке.",
-    lead: "locals.cy — независимый гид по Кипру на десяти языках: погода для каждого места и месяца, аренда машин и байков, рестораны, дневные пропуска в отели и места, которые стоит посмотреть.",
+    lead: "locals.cy — гид по Кипру, который делают энтузиасты, живущие на острове. Мы собрали всё для поездки и отдыха в одном месте, на десяти языках: здесь легко спланировать путешествие и найти что-то по душе.",
+    whoH: "Кто мы",
+    who: [
+      "Мы — энтузиасты, которые живут на Кипре. Хорошая информация об острове разбросана по множеству сайтов, групп и аккаунтов, и мы решили собрать гид, какой хотели бы сами: одно место, где всё легко найти.",
+      "Здесь можно спланировать поездку или отдых от начала до конца: погода для любого места и месяца, аренда машины, рестораны, пляжи, тропы, места, которые стоит посмотреть, спа и дневные пропуска в отели.",
+      "Мы изучаем, что пишут о местах реальные люди, живущие на Кипре: их посты, фото и впечатления. Мы прикрепляем их к страницам этих мест, чтобы вы видели каждое место глазами тех, кто туда ходит. Плюс мы сами живём на Кипре и добавляем то, что знаем.",
+    ],
     dataH: "Откуда факты",
     data: [
       "Погодные цифры рассчитаны по данным Open-Meteo и откалиброваны по записям метеостанций Кипра; как именно, рассказано на странице о методике.",
@@ -77,7 +92,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "Σχετικά με το locals.cy",
     seoTitle: "Σχετικά με το locals.cy: ποιος φτιάχνει τον οδηγό",
     desc: "Ποιος φτιάχνει το locals.cy, από πού προέρχονται τα στοιχεία, πώς χρηματοδοτείται ο ιστότοπος και πώς να αναφέρετε ένα λάθος.",
-    lead: "Το locals.cy είναι ένας ανεξάρτητος οδηγός για την Κύπρο σε δέκα γλώσσες: καιρός για κάθε μέρος και μήνα, ενοικίαση αυτοκινήτων και μηχανών, εστιατόρια, ημερήσια πάσα ξενοδοχείων και μέρη για να δείτε.",
+    lead: "Το locals.cy είναι ένας οδηγός για την Κύπρο που φτιάχνουν λάτρεις του νησιού οι οποίοι ζουν εδώ. Συγκεντρώσαμε σε ένα μέρος, σε δέκα γλώσσες, ό,τι χρειάζεται για ένα ταξίδι ή για διακοπές, ώστε να είναι εύκολο να τα οργανώσετε και να βρείτε κάτι που σας ταιριάζει.",
+    whoH: "Ποιοι είμαστε",
+    who: [
+      "Είμαστε λάτρεις της Κύπρου που ζούμε στο νησί. Οι καλές πληροφορίες για την Κύπρο είναι σκορπισμένες σε πολλούς ιστότοπους, ομάδες και λογαριασμούς, γι' αυτό αποφασίσαμε να φτιάξουμε τον οδηγό που θα θέλαμε κι εμείς: ένα μέρος όπου όλα βρίσκονται εύκολα.",
+      "Εδώ μπορείτε να οργανώσετε ένα ταξίδι ή διακοπές από την αρχή ως το τέλος: καιρός για κάθε μέρος και μήνα, ενοικίαση αυτοκινήτου, εστιατόρια, παραλίες, μονοπάτια, αξιοθέατα, σπα και ημερήσια πάσα ξενοδοχείων.",
+      "Μελετάμε τι λένε για τα μέρη πραγματικοί άνθρωποι που ζουν στην Κύπρο: τις αναρτήσεις, τις φωτογραφίες και τις εντυπώσεις τους. Τις προσθέτουμε στις σελίδες αυτών των μερών, ώστε να βλέπετε κάθε μέρος με τα μάτια όσων πηγαίνουν εκεί. Επιπλέον, ζούμε κι εμείς στην Κύπρο και προσθέτουμε όσα ξέρουμε.",
+    ],
     dataH: "Από πού προέρχονται τα στοιχεία",
     data: [
       "Τα στοιχεία του καιρού υπολογίζονται από δεδομένα του Open-Meteo και βαθμονομούνται με καταγραφές μετεωρολογικών σταθμών της Κύπρου· η σελίδα της μεθοδολογίας εξηγεί πώς.",
@@ -100,7 +121,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "אודות locals.cy",
     seoTitle: "אודות locals.cy: מי עומד מאחורי המדריך לקפריסין",
     desc: "מי עומד מאחורי locals.cy, מאיפה מגיעים הנתונים והעובדות, איך האתר מתממן ואיך מדווחים על טעות.",
-    lead: "locals.cy הוא מדריך עצמאי לקפריסין בעשר שפות: מזג אוויר לכל מקום ולכל חודש, השכרת רכב ואופנועים, מסעדות, כרטיסים יומיים למלונות ומקומות שכדאי לראות.",
+    lead: "locals.cy הוא מדריך לקפריסין שיוצרים חובבים שגרים באי. ריכזנו במקום אחד, בעשר שפות, את כל מה שצריך לטיול או לחופשה, כדי שיהיה קל לתכנן ולמצוא משהו שמתאים לכם.",
+    whoH: "מי אנחנו",
+    who: [
+      "אנחנו חובבים שגרים בקפריסין. מידע טוב על האי מפוזר בהרבה אתרים, קבוצות וחשבונות, ולכן החלטנו לבנות את המדריך שהיינו רוצים בעצמנו: מקום אחד שבו קל למצוא הכול.",
+      "כאן אפשר לתכנן טיול או חופשה מההתחלה ועד הסוף: מזג אוויר לכל מקום ולכל חודש, השכרת רכב, מסעדות, חופים, מסלולי הליכה, מקומות שכדאי לראות, ספא וכרטיסים יומיים למלונות.",
+      "אנחנו בודקים מה אנשים אמיתיים שגרים בקפריסין מספרים על מקומות: הפוסטים, התמונות והרשמים שלהם. אנחנו מצרפים אותם לעמודים של המקומות האלה, כדי שתראו כל מקום דרך העיניים של מי שהולך אליו. ובנוסף, גם אנחנו גרים בקפריסין ומוסיפים את מה שאנחנו יודעים.",
+    ],
     dataH: "מאיפה מגיעות העובדות",
     data: [
       "נתוני מזג האוויר מחושבים מנתוני Open-Meteo ומכוילים לפי רישומי תחנות מטאורולוגיות בקפריסין; עמוד השיטה מסביר איך.",
@@ -123,7 +150,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "O serwisie locals.cy",
     seoTitle: "O serwisie locals.cy: kto tworzy przewodnik po Cyprze",
     desc: "Kto tworzy locals.cy, skąd pochodzą liczby i fakty, z czego utrzymuje się serwis i jak zgłosić błąd.",
-    lead: "locals.cy to niezależny przewodnik po Cyprze w dziesięciu językach: pogoda dla każdego miejsca i miesiąca, wynajem samochodów i motocykli, restauracje, karnety dzienne w hotelach i miejsca warte zobaczenia.",
+    lead: "locals.cy to przewodnik po Cyprze tworzony przez pasjonatów, którzy mieszkają na wyspie. Zebraliśmy w jednym miejscu, w dziesięciu językach, wszystko, czego potrzeba na wyjazd lub urlop, żeby łatwo było go zaplanować i znaleźć coś dla siebie.",
+    whoH: "Kim jesteśmy",
+    who: [
+      "Jesteśmy pasjonatami, którzy mieszkają na Cyprze. Dobre informacje o wyspie są rozproszone po wielu stronach, grupach i kontach, więc postanowiliśmy stworzyć przewodnik, jakiego sami byśmy chcieli: jedno miejsce, w którym łatwo wszystko znaleźć.",
+      "Tutaj zaplanujesz wyjazd lub urlop od początku do końca: pogoda dla każdego miejsca i miesiąca, wynajem samochodu, restauracje, plaże, szlaki, miejsca warte zobaczenia, spa i karnety dzienne w hotelach.",
+      "Sprawdzamy, co o miejscach mówią prawdziwi ludzie mieszkający na Cyprze: ich posty, zdjęcia i wrażenia. Dołączamy je do stron tych miejsc, żeby każde z nich można było zobaczyć oczami tych, którzy tam bywają. Do tego sami mieszkamy na Cyprze i dodajemy to, co wiemy.",
+    ],
     dataH: "Skąd pochodzą fakty",
     data: [
       "Dane pogodowe są obliczane na podstawie danych Open-Meteo i kalibrowane według pomiarów cypryjskich stacji meteorologicznych; jak dokładnie, wyjaśnia strona o metodzie.",
@@ -146,7 +179,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "Über locals.cy",
     seoTitle: "Über locals.cy: wer den Zypern-Reiseführer macht",
     desc: "Wer locals.cy macht, woher Zahlen und Fakten stammen, wie sich die Seite finanziert und wie man einen Fehler meldet.",
-    lead: "locals.cy ist ein unabhängiger Reiseführer für Zypern in zehn Sprachen: Wetter für jeden Ort und Monat, Auto- und Motorradverleih, Restaurants, Day Passes für Hotels und Sehenswertes.",
+    lead: "locals.cy ist ein Reiseführer für Zypern, gemacht von Enthusiasten, die auf der Insel leben. Wir haben alles für eine Reise oder einen Urlaub an einem Ort gesammelt, in zehn Sprachen, damit sich alles leicht planen lässt und jeder etwas nach seinem Geschmack findet.",
+    whoH: "Wer wir sind",
+    who: [
+      "Wir sind Enthusiasten, die auf Zypern leben. Gute Informationen über die Insel sind auf viele Websites, Gruppen und Accounts verstreut. Deshalb haben wir den Reiseführer zusammengestellt, den wir uns selbst wünschen: einen Ort, an dem alles leicht zu finden ist.",
+      "Hier lässt sich eine Reise oder ein Urlaub von Anfang bis Ende planen: Wetter für jeden Ort und Monat, Mietwagen, Restaurants, Strände, Wanderwege, Sehenswertes, Spas und Day Passes für Hotels.",
+      "Wir sehen uns an, was echte Menschen, die auf Zypern leben, über Orte erzählen: ihre Posts, Fotos und Eindrücke. Wir verknüpfen sie mit den Seiten dieser Orte, damit man jeden Ort mit den Augen derer sieht, die dort hingehen. Dazu kommt, was wir selbst wissen, denn auch wir leben auf Zypern.",
+    ],
     dataH: "Woher die Fakten stammen",
     data: [
       "Die Wetterwerte werden aus Daten von Open-Meteo berechnet und mit Aufzeichnungen zyprischer Wetterstationen kalibriert; wie genau, erklärt die Seite zur Methode.",
@@ -169,7 +208,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "Om locals.cy",
     seoTitle: "Om locals.cy: vem som gör guiden till Cypern",
     desc: "Vem som gör locals.cy, var siffror och fakta kommer ifrån, hur sajten finansieras och hur du rapporterar ett fel.",
-    lead: "locals.cy är en oberoende guide till Cypern på tio språk: väder för varje plats och månad, bil- och motorcykeluthyrning, restauranger, dagspass på hotell och sevärdheter.",
+    lead: "locals.cy är en guide till Cypern som görs av entusiaster som bor på ön. Vi har samlat allt för en resa eller en semester på ett ställe, på tio språk, så att det är lätt att planera och hitta något som passar dig.",
+    whoH: "Vilka vi är",
+    who: [
+      "Vi är entusiaster som bor på Cypern. Bra information om ön är utspridd över många webbplatser, grupper och konton, så vi bestämde oss för att göra den guide vi själva skulle vilja ha: ett ställe där allt är lätt att hitta.",
+      "Här kan du planera en resa eller semester från början till slut: väder för varje plats och månad, hyrbil, restauranger, stränder, vandringsleder, sevärdheter, spa och dagspass på hotell.",
+      "Vi tittar på vad riktiga människor som bor på Cypern säger om platser: deras inlägg, bilder och intryck. Vi kopplar dem till sidorna om platserna, så att du ser varje plats med ögonen hos dem som går dit. Dessutom bor vi själva på Cypern och lägger till det vi vet.",
+    ],
     dataH: "Var fakta kommer ifrån",
     data: [
       "Vädersiffrorna räknas fram ur data från Open-Meteo och kalibreras mot mätningar från väderstationer på Cypern; metodsidan förklarar hur.",
@@ -192,7 +237,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "Despre locals.cy",
     seoTitle: "Despre locals.cy: cine face ghidul Ciprului",
     desc: "Cine face locals.cy, de unde vin cifrele și informațiile, din ce se întreține site-ul și cum semnalezi o greșeală.",
-    lead: "locals.cy este un ghid independent al Ciprului în zece limbi: vremea pentru fiecare loc și lună, închirieri de mașini și motociclete, restaurante, day pass la hoteluri și locuri de văzut.",
+    lead: "locals.cy este un ghid al Ciprului făcut de entuziaști care locuiesc pe insulă. Am adunat într-un singur loc, în zece limbi, tot ce trebuie pentru o călătorie sau o vacanță, ca să fie ușor să o plănuiești și să găsești ceva pe gustul tău.",
+    whoH: "Cine suntem",
+    who: [
+      "Suntem entuziaști care locuiesc în Cipru. Informațiile bune despre insulă sunt împrăștiate pe multe site-uri, grupuri și conturi, așa că am decis să facem ghidul pe care l-am vrea noi înșine: un singur loc unde totul se găsește ușor.",
+      "Aici poți plănui o călătorie sau o vacanță de la început până la sfârșit: vremea pentru fiecare loc și lună, închirieri de mașini, restaurante, plaje, trasee, locuri de văzut, spa-uri și day pass la hoteluri.",
+      "Urmărim ce spun despre locuri oameni reali care trăiesc în Cipru: postările, fotografiile și impresiile lor. Le atașăm paginilor acelor locuri, ca să vezi fiecare loc prin ochii celor care merg acolo. În plus, locuim și noi în Cipru și adăugăm ce știm.",
+    ],
     dataH: "De unde vin informațiile",
     data: [
       "Cifrele meteo sunt calculate din datele Open-Meteo și calibrate după înregistrările stațiilor meteo din Cipru; pagina despre metodă explică cum.",
@@ -215,7 +266,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "À propos de locals.cy",
     seoTitle: "À propos de locals.cy\u202f: qui fait ce guide de Chypre",
     desc: "Qui fait locals.cy, d'où viennent les chiffres et les faits, comment le site se finance et comment signaler une erreur.",
-    lead: "locals.cy est un guide indépendant de Chypre en dix langues\u202f: la météo de chaque lieu et de chaque mois, la location de voitures et de motos, les restaurants, les day pass d'hôtel et les lieux à voir.",
+    lead: "locals.cy est un guide de Chypre fait par des passionnés qui vivent sur l'île. Nous avons réuni en un seul endroit, en dix langues, tout ce qu'il faut pour un voyage ou des vacances, pour qu'il soit facile de les préparer et de trouver ce qui vous plaît.",
+    whoH: "Qui sommes-nous\u202f?",
+    who: [
+      "Nous sommes des passionnés qui vivent à Chypre. Les bonnes informations sur l'île sont dispersées sur de nombreux sites, groupes et comptes\u202f; nous avons donc décidé de faire le guide que nous aimerions avoir nous-mêmes\u202f: un seul endroit où tout se trouve facilement.",
+      "Ici, vous pouvez préparer un voyage ou des vacances du début à la fin\u202f: la météo de chaque lieu et de chaque mois, la location de voitures, les restaurants, les plages, les randonnées, les lieux à voir, les spas et les day pass d'hôtel.",
+      "Nous regardons ce que de vraies personnes vivant à Chypre disent des lieux\u202f: leurs publications, leurs photos et leurs impressions. Nous les joignons aux pages de ces lieux, pour que vous voyiez chaque lieu avec les yeux de ceux qui y vont. Et comme nous vivons nous aussi à Chypre, nous y ajoutons ce que nous savons.",
+    ],
     dataH: "D'où viennent les faits",
     data: [
       "Les chiffres météo sont calculés à partir des données d'Open-Meteo et calibrés sur les relevés des stations météo de Chypre\u202f; la page sur la méthode explique comment.",
@@ -238,7 +295,13 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     title: "A locals.cy-ról",
     seoTitle: "A locals.cy-ról: ki készíti a ciprusi útikalauzt",
     desc: "Ki készíti a locals.cy-t, honnan származnak a számok és a tények, miből tartja fenn magát az oldal, és hogyan lehet hibát jelezni.",
-    lead: "A locals.cy független ciprusi útikalauz tíz nyelven: időjárás minden helyre és hónapra, autó- és motorbérlés, éttermek, szállodai napijegyek és látnivalók.",
+    lead: "A locals.cy egy ciprusi útikalauz, amelyet a szigeten élő rajongók készítenek. Egy helyre gyűjtöttünk, tíz nyelven, mindent, ami egy utazáshoz vagy nyaraláshoz kell, hogy könnyű legyen megtervezni, és mindenki találjon kedvére valót.",
+    whoH: "Kik vagyunk",
+    who: [
+      "Ciprus rajongói vagyunk, és a szigeten élünk. A jó információk a szigetről sok weboldalon, csoportban és fiókban szétszórva találhatók, ezért úgy döntöttünk, elkészítjük azt az útikalauzt, amilyet mi magunk is szeretnénk: egy helyet, ahol mindent könnyű megtalálni.",
+      "Itt elejétől a végéig megtervezheti az utazást vagy a nyaralást: időjárás minden helyre és hónapra, autóbérlés, éttermek, strandok, túraútvonalak, látnivalók, wellness és szállodai napijegyek.",
+      "Megnézzük, mit mondanak a helyekről a Cipruson élő valódi emberek: a bejegyzéseiket, fotóikat és benyomásaikat. Ezeket a helyek oldalaihoz csatoljuk, hogy minden helyet azok szemével lásson, akik oda járnak. Ráadásul mi magunk is Cipruson élünk, és hozzátesszük, amit tudunk.",
+    ],
     dataH: "Honnan származnak a tények",
     data: [
       "Az időjárási adatokat az Open-Meteo adataiból számítjuk, és ciprusi meteorológiai állomások méréseihez kalibráljuk; a módszertani oldal elmagyarázza, hogyan.",

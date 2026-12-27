@@ -1,5 +1,5 @@
 ---
-// About (/about/): who makes the site, where the facts come from, how it pays for itself, how to report a mistake.
+// About (/about/): who makes the site and how ("Who we are"), where the facts come from, how it pays for itself, how to report a mistake.
 // Carries the Organization record (the same @id as WebSite.publisher and every Dataset.creator) and an AboutPage.
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
@@ -19,6 +19,8 @@ const page = { "@context": "https://schema.org", "@type": "AboutPage", url: abs(
 <Base lang={lang} title={d.seoTitle} description={d.desc} path={urlAbout(lang)} alt={alts(urlAbout)} jsonld={[orgLd(Astro.site), page, breadcrumbLd(Astro.site, crumbs)]}>
   <PageHead slot="top" tone="sand" lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlAbout(lang), label: d.title }]} noMonths noSection />
   <article class="card pad prose">
+    <h2>{d.whoH}</h2>
+    {d.who.map((p) => <p>{p}</p>)}
     <h2>{d.dataH}</h2>
     {d.data.map((p) => <p>{p}</p>)}
     <p><a href={urlMethod(lang)}>{t.ui.links.method}</a></p>
