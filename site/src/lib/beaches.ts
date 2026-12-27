@@ -52,7 +52,5 @@ export const BEACH_PAGES: BeachPage[] = BEACHES.length ? [
 export const urlBeaches = (lang: Lang, path = "") => `${prefix(lang)}/beaches/${path ? `${path}/` : ""}`;
 export const urlBArea = (lang: Lang, area: string) => urlBeaches(lang, area);
 export const urlBeach = (lang: Lang, b: Beach) => urlBeaches(lang, `${b.area}/${b.slug}`);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const beachOg = (p: BeachPage) => `beaches-${p.kind === "index" ? "cyprus" : p.kind === "area" ? p.area.slug : `${p.area.slug}-${p.b.slug}`}`;
 /** Google Maps at the middle of the beach. */
 export const beachMaps = (b: Beach) => `https://www.google.com/maps/search/?api=1&query=${b.lat.toFixed(5)},${b.lng.toFixed(5)}`;

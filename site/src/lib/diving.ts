@@ -45,8 +45,6 @@ export const urlSite = (lang: Lang, s: Site) => (s.link ? urlSpot(lang, s.link) 
 /** The card in the places to visit whose page a site shares. */
 export const spotOf = (s: Site) => (s.link && hasPage(s.link) ? SPOTS_PUB.find((q) => q.id === s.link) : undefined);
 export const urlDiveGuide = (lang: Lang) => urlDiving(lang, "how-to-dive");
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const diveOg = (p: DivePage) => `diving-${p.kind === "index" ? "cyprus" : p.path}`;
 const maps = (x: { gmaps?: string; lat: number; lng: number }) => (x.gmaps ? `https://www.google.com/maps?cid=${x.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${x.lat.toFixed(5)},${x.lng.toFixed(5)}`);
 export const siteMaps = (s: Site) => { const q = spotOf(s); return q ? spotMaps(q) : maps(s); };
 export const centreMaps = (c: Centre) => maps(c);

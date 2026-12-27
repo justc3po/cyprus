@@ -16,7 +16,7 @@ import { pt } from "../lib/portal";
 import Explore from "../components/Explore.astro";
 import Faq from "../components/Faq.astro";
 import IgPost from "../components/IgPost.astro";
-import { T, BASE, urlPortal, type Lang } from "../lib/climate";
+import { T, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { HK, HK_LANGS, HREGIONS, LEVELS, HIKES_PUB, hikesIn, ht, urlHikes, hikeMaps, indexV, num, hours, day } from "../lib/hikes";
 import { HIKES_CHECKED, type Hike } from "../data/hikes";
@@ -24,6 +24,7 @@ import { LI } from "../i18n";
 import { PL } from "../lib/places";
 import GuideLinks from "../components/GuideLinks.astro";
 import { GD, coverBy } from "../lib/guides";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -41,7 +42,7 @@ const listLd = {
   })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/hikes.png`;
+const og = ogOf(sectionPic.hikes);
 const regions = HREGIONS.filter((r) => hikesIn(r).length);
 const levels = LEVELS.filter((l) => HIKES_PUB.some((h) => h.difficulty === l));
 const nf = new Intl.NumberFormat(LI[lang].locale);

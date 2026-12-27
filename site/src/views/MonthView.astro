@@ -7,10 +7,11 @@ import IslandMap from "../components/IslandMap.astro";
 import ResortTable from "../components/ResortTable.astro";
 import Faq from "../components/Faq.astro";
 import { urlSea } from "../lib/pages";
-import { monthFaq, faqLd, breadcrumbLd, ogImagePath } from "../lib/seo";
+import { monthFaq, faqLd, breadcrumbLd } from "../lib/seo";
 import { LI, alts } from "../i18n";
 import { MONTH_SLUGS, islandMonth, urlPortal } from "../lib/climate";
 import { T, PLACES, SEA_POINTS, KEY_PLACES, islandStory, val, fmt, nm, seaName, colorFor, urlHome, urlMonth, urlPlace, type Lang } from "../lib/climate";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; month: number }
 const { lang, month } = Astro.props;
@@ -27,7 +28,7 @@ const seoDesc = mp.seoDesc({ m: month, tx: F(im.tx), tn: F(im.tn), sea: F(im.sea
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: t.monthName[month], path: urlMonth(lang, month) }];
 const prev = (month + 11) % 12, next = (month + 1) % 12;
 ---
-<Base lang={lang} title={seoTitle} description={seoDesc} path={urlMonth(lang, month)} alt={alts((l) => urlMonth(l, month))} og={ogImagePath("month", lang, MONTH_SLUGS[month])} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
+<Base lang={lang} title={seoTitle} description={seoDesc} path={urlMonth(lang, month)} alt={alts((l) => urlMonth(l, month))} og={ogOf(seasonPic(month).pic.img)} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
   <PageHead slot="top" {...seasonPic(month)} lang={lang} title={t.monthTitle(month)} lead={islandStory(month, lang)} month={month} crumbs={[{ href: urlMonth(lang, month), label: t.monthName[month] }]} />
   <div class="grid2">
     <IslandMap lang={lang} month={month} />

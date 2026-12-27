@@ -17,14 +17,15 @@ import { splitLead } from "../lib/lead";
 import { coverOf, clubArts, pickArts, beachPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, fmt, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { BC, CLUB_LANGS, CAREAS, CLUBS, inCArea, clt, cat, cPlace, cBeach, careaName, bedPrice, urlClubs, urlCArea, urlClub, clubOg, clubMaps, type ClubPage } from "../lib/beachclubs";
+import { BC, CLUB_LANGS, CAREAS, CLUBS, inCArea, clt, cat, cPlace, cBeach, careaName, bedPrice, urlClubs, urlCArea, urlClub, clubMaps, type ClubPage } from "../lib/beachclubs";
 import type { Club } from "../data/beachclubs";
 import { BE, BEACHES, urlBeach } from "../lib/beaches";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, RESTAURANTS, TOWN as FOOD_TOWN, tt as foodTt, urlR, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: ClubPage }
 const { lang, page } = Astro.props;
@@ -70,7 +71,7 @@ const listLd = (page.kind === "index" || page.kind === "area") && {
   itemListElement: (area ? list : CLUBS).map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlClub(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(clubLd ? [clubLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/${clubOg(page)}.png`;
+const og = ogOf(area && !c ? beachPic(area.slug).img : sectionPic.clubs, c ? coverOf("beachclubs", c.area, c.slug) : undefined);
 const others = c ? list.filter((q) => q.slug !== c.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const foodTown = area && FOOD[lang] ? FOOD_TOWN.get(area.slug) : undefined;

@@ -18,11 +18,12 @@ import { coverOf, hotelArts, pickArts, townPic, sectionPic } from "../lib/covers
 import { pt } from "../lib/portal";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlPlace, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { DP, DP_LANGS, DP_TOWNS, HOTELS, inDpTown, ht, townName, urlDp, urlHotel, dpOg, hotelMaps, eur, priceLabel, indexVals, priceMonth, type DaypassPage } from "../lib/daypass";
+import { DP, DP_LANGS, DP_TOWNS, HOTELS, inDpTown, ht, townName, urlDp, urlHotel, hotelMaps, eur, priceLabel, indexVals, priceMonth, type DaypassPage } from "../lib/daypass";
 import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: DaypassPage }
 const { lang, page } = Astro.props;
@@ -63,7 +64,7 @@ const listLd = !h && {
   itemListElement: HOTELS.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlHotel(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(hotelLd ? [hotelLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/${dpOg(page)}.png`;
+const og = ogOf(sectionPic.dp, h ? coverOf("daypass", "daypass", h.slug) : undefined);
 const others = h ? inDpTown(h.town).filter((q) => q.slug !== h.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const cell = (q: typeof HOTELS[number]) => (q.price.adult != null ? eur(q.price.adult, lang) : priceLabel(q, lang));

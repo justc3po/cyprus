@@ -41,6 +41,4 @@ export const SPA_PAGES: SpaPage[] = SPAS.length ? [
 export const urlSpa = (lang: Lang, path = "") => `${prefix(lang)}/spa/${path ? `${path}/` : ""}`;
 export const urlSTown = (lang: Lang, town: string) => urlSpa(lang, town);
 export const urlS = (lang: Lang, s: Spa) => urlSpa(lang, `${s.town}/${s.slug}`);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const spaOg = (p: SpaPage) => `spa-${p.kind === "index" ? "cyprus" : p.kind === "town" ? p.town.slug : `${p.town.slug}-${p.s.slug}`}`;
 export const spaMaps = (s: Spa, town: Town) => s.gmaps ? `https://www.google.com/maps?cid=${s.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([s.name, s.street || s.area?.split(",")[0], town.name].filter(Boolean).join(", "))}`;

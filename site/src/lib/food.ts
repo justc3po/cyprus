@@ -53,7 +53,5 @@ export const FOOD_PAGES: FoodPage[] = [
 export const urlFood = (lang: Lang, path = "") => `${prefix(lang)}/restaurants/${path ? `${path}/` : ""}`;
 export const urlTown = (lang: Lang, town: string) => urlFood(lang, town);
 export const urlR = (lang: Lang, r: Restaurant) => urlFood(lang, `${r.town}/${r.slug}`);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const ogName = (p: FoodPage) => `food-${p.kind === "index" ? "cyprus" : p.kind === "stats" ? "statistics" : p.kind === "town" ? p.town.slug : `${p.town.slug}-${p.r.slug}`}`;
 /** The restaurant on Google Maps: its own place card when we know its CID, otherwise a search by name and address. */
 export const mapsUrl = (r: Restaurant, town: Town) => r.gmaps ? `https://www.google.com/maps?cid=${r.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${r.name}, ${r.street}, ${town.name}`)}`;

@@ -3,7 +3,7 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Social preview images are rebuilt with the page; a day in caches is enough.
+# Link preview photos keep their name when the photo changes; a day in caches is enough.
 /og/*
   Cache-Control: public, max-age=86400
 

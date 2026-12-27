@@ -44,6 +44,4 @@ export const urlBikes = (lang: Lang, path = "") => `${prefix(lang)}/bike-and-qua
 export const urlBTown = (lang: Lang, town: string) => urlBikes(lang, town);
 export const urlC = (lang: Lang, c: Company) => urlBikes(lang, `${c.town}/${c.slug}`);
 export const urlRules = (lang: Lang) => urlBikes(lang, "rules");
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const bikeOg = (p: BikePage) => `bikes-${p.kind === "index" ? "cyprus" : p.kind === "rules" ? "rules" : p.kind === "town" ? p.town.slug : `${p.town.slug}-${p.c.slug}`}`;
 export const bikeMaps = (c: Company, town: Town) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${c.name}, ${c.street}, ${town.name}`)}`;

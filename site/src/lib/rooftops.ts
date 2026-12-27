@@ -33,8 +33,6 @@ export type RoofPage = { kind: "index"; path: "" } | { kind: "b"; path: string; 
 export const ROOF_PAGES: RoofPage[] = BARS.length ? [{ kind: "index", path: "" }, ...BARS.map((b): RoofPage => ({ kind: "b", path: b.slug, b }))] : [];
 export const urlRoofs = (lang: Lang, path = "") => `${prefix(lang)}/rooftop-bars/${path ? `${path}/` : ""}`;
 export const urlBar = (lang: Lang, b: Bar) => urlRoofs(lang, b.slug);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const roofOg = (p: RoofPage) => `rooftops-${p.kind === "index" ? "cyprus" : p.path}`;
 export const barMaps = (b: Bar) => (b.gmaps ? `https://www.google.com/maps?cid=${b.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${b.lat.toFixed(5)},${b.lng.toFixed(5)}`);
 /** The area a weather place is in, when it has bars. */
 export const roofAreaNear = (p: Place): RoofArea | undefined => { const r = regionNear(p); return ROOF_AREAS.find((a) => a === r && inRoofArea(a).length); };

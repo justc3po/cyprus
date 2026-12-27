@@ -17,14 +17,15 @@ import { splitLead } from "../lib/lead";
 import { coverOf, bikeArts, pickArts, townPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { B, BIKE_LANGS, BTOWNS, RULES, COMPANIES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules, bikeOg, bikeMaps, type BikePage } from "../lib/bikes";
+import { B, BIKE_LANGS, BTOWNS, RULES, COMPANIES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules, bikeMaps, type BikePage } from "../lib/bikes";
 import { areaLabel } from "../lib/areas";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
 import { pt } from "../lib/portal";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: BikePage }
 const { lang, page } = Astro.props;
@@ -71,7 +72,7 @@ const listLd = (page.kind === "index" || page.kind === "town") && {
   itemListElement: (town ? list : BTOWNS.flatMap((w) => inBTown(w.slug))).map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlC(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(companyLd ? [companyLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/${bikeOg(page)}.png`;
+const og = ogOf(town && !c ? townPic(town.slug).img : sectionPic.bikes, c ? coverOf("bikes", c.town, c.slug) : undefined);
 const others = c ? list.filter((q) => q.slug !== c.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const postcode = c ? (c.postcode ?? town?.postcode ?? "") : "";

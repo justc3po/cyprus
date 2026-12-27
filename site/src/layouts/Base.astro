@@ -19,6 +19,7 @@ import interCyr from "@fontsource-variable/inter/files/inter-cyrillic-wght-norma
 import interGreek from "@fontsource-variable/inter/files/inter-greek-wght-normal.woff2?url";
 import heebo from "@fontsource-variable/heebo/files/heebo-hebrew-wght-normal.woff2?url";
 import { BASE, T, type Lang } from "../lib/climate";
+import { ogOf } from "../lib/og";
 import { LANGS, LI } from "../i18n";
 import SiteHeader from "../components/SiteHeader.astro";
 import Footer from "../components/Footer.astro";
@@ -38,7 +39,7 @@ interface Props {
   /** Font files to preload instead of the weather pages' heading and body fonts. */
   preload?: string[];
 }
-const { title, description, lang, path, alt, robots = "index, follow", og = `${BASE}/og/${lang}/home.png`, jsonld = [], shell = "site", preload } = Astro.props;
+const { title, description, lang, path, alt, robots = "index, follow", og = ogOf(), jsonld = [], shell = "site", preload } = Astro.props;
 const abs = (p: string) => new URL(p, Astro.site).href;
 const env = import.meta.env;
 // "</" inside JSON-LD would close the script tag early.
@@ -75,6 +76,7 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
     <meta property="og:locale" content={info.og} />
     {alt && LANGS.filter((l) => l.code !== lang && alt[l.code]).map((l) => <meta property="og:locale:alternate" content={l.og} />)}
     <meta property="og:image" content={abs(og)} />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={title} />

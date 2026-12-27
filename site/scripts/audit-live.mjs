@@ -104,12 +104,12 @@ const ok = pages.filter((p) => p.status === 200);
 }
 // TZ-11 lastmod
 res("TZ-11", /<lastmod>/.test(sm) ? "FAIL" : "PASS", "No build-date <lastmod> in sitemap", `${(sm.match(/<lastmod>/g) ?? []).length} lastmod tags`);
-// TZ-12 own OG image per page
+// TZ-12 link preview: a photo from /og/, the same file for a page in every language
 {
   const imgs = ok.map((p) => meta(p.text, "property", "og:image"));
   const uniq = new Set(imgs).size;
   const sample = await Promise.all([...new Set(imgs)].slice(0, 5).map((u) => get(u, { method: "HEAD" })));
-  res("TZ-12", uniq >= ok.length - 5 && sample.every((s) => s.status === 200 && /image\/png/.test(s.type)) ? "PASS" : "FAIL", "Own 1200×630 card per page", `${uniq} distinct og:image for ${ok.length} pages; sample ${sample.map((s) => s.status).join(",")}`);
+  res("TZ-12", imgs.every((u) => /\/og\/[^/]+\.jpg$/.test(u ?? "")) && sample.every((s) => s.status === 200 && /image\/jpeg/.test(s.type)) ? "PASS" : "FAIL", "1200×630 preview photo on every page", `${uniq} distinct og:image for ${ok.length} pages; sample ${sample.map((s) => s.status).join(",")}`);
 }
 // TZ-13 content landings (guides)
 {

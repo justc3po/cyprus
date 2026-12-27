@@ -72,8 +72,6 @@ export const CLUB_PAGES: ClubPage[] = CLUBS.length ? [
 export const urlClubs = (lang: Lang, path = "") => `${prefix(lang)}/beach-clubs/${path ? `${path}/` : ""}`;
 export const urlCArea = (lang: Lang, area: string) => urlClubs(lang, area);
 export const urlClub = (lang: Lang, c: Club) => urlClubs(lang, `${c.area}/${c.slug}`);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const clubOg = (p: ClubPage) => `beach-clubs-${p.kind === "index" ? "cyprus" : p.kind === "area" ? p.area.slug : `${p.area.slug}-${p.c.slug}`}`;
 /** Google Maps: the place found by hand (CID), else its coordinates, else a search by name and area. */
 export const clubMaps = (c: Club) => c.gmaps ? `https://www.google.com/maps?cid=${c.gmaps}`
   : c.lat != null && c.lng != null ? `https://www.google.com/maps/search/?api=1&query=${c.lat.toFixed(5)},${c.lng.toFixed(5)}`

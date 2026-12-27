@@ -54,8 +54,6 @@ export const WINERY_PAGES: WineryPage[] = WINERIES.length ? [
 export const urlWineries = (lang: Lang, path = "") => `${prefix(lang)}/wineries/${path ? `${path}/` : ""}`;
 export const urlWArea = (lang: Lang, area: string) => urlWineries(lang, area);
 export const urlWinery = (lang: Lang, w: Winery) => urlWineries(lang, `${w.area}/${w.slug}`);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const wineryOg = (p: WineryPage) => `wineries-${p.kind === "index" ? "cyprus" : p.kind === "area" ? p.area.slug : `${p.area.slug}-${p.w.slug}`}`;
 /** Google Maps: the place found by hand (CID), else the winery's coordinates, else a search by name and village. */
 export const wineryMaps = (w: Winery) => w.gmaps ? `https://www.google.com/maps?cid=${w.gmaps}`
   : w.lat != null && w.lng != null ? `https://www.google.com/maps/search/?api=1&query=${w.lat.toFixed(5)},${w.lng.toFixed(5)}`

@@ -18,15 +18,16 @@ import IgPost from "../components/IgPost.astro";
 import GuideLinks from "../components/GuideLinks.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, fmt, type Lang, urlPortal } from "../lib/climate";
 import { urlSea } from "../lib/pages";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { BE, BEACH_LANGS, BAREAS, BEACHES, BAREA, inBArea, bet, bat, bPlace, bareaName, urlBeaches, urlBArea, urlBeach, beachOg, beachMaps, type BeachPage } from "../lib/beaches";
+import { BE, BEACH_LANGS, BAREAS, BEACHES, BAREA, inBArea, bet, bat, bPlace, bareaName, urlBeaches, urlBArea, urlBeach, beachMaps, type BeachPage } from "../lib/beaches";
 import type { Beach } from "../data/beaches";
 import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, tt as foodTt, urlTown as urlFoodTown } from "../lib/food";
 import { BC, clt, clubsOnBeach, urlClub } from "../lib/beachclubs";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: BeachPage }
 const { lang, page } = Astro.props;
@@ -69,7 +70,7 @@ const listLd = (page.kind === "index" || page.kind === "area") && {
   itemListElement: (area ? list : BEACHES).map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlBeach(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(beachLd ? [beachLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/${beachOg(page)}.png`;
+const og = ogOf(area && !c ? beachPic(area.slug).img : sectionPic.beaches, c ? coverOf("beaches", c.area, c.slug) : undefined);
 const others = c ? list.filter((q) => q.slug !== c.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const foodTown = area && FOOD[lang] ? FOOD_TOWN.get(area.slug) : undefined;

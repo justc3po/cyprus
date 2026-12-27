@@ -13,12 +13,13 @@ import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import GuideBlock from "../components/GuideBlock.astro";
 import Figs from "../components/Figs.astro";
-import { T, fmt, BASE, urlPortal, type Lang } from "../lib/climate";
+import { T, fmt, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgLd } from "../lib/seo";
 import { coverOf, pickArts, sectionPic } from "../lib/covers";
-import { GD, GUIDE_LANGS, GUIDES, gdt, urlGuides, urlGuide, guideOg, itemOf, target, coverBy, refCover, type GuidePage } from "../lib/guides";
+import { GD, GUIDE_LANGS, GUIDES, gdt, urlGuides, urlGuide, itemOf, target, coverBy, refCover, type GuidePage } from "../lib/guides";
 import { GO, urlHowTo, golfMaps, GOLF_PAGES } from "../lib/golf";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: GuidePage }
 const { lang, page } = Astro.props;
@@ -30,7 +31,7 @@ const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new In
 const h1 = x ? x.h1 : ix.h1, title = x ? x.seoTitle : ix.seoTitle, desc = x ? x.desc : ix.desc, lead = x ? x.lead : ix.lead;
 const alt = Object.fromEntries(GUIDE_LANGS.map((l) => [l, urlGuides(l, page.path)]));
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.nav, path: urlGuides(lang) }, ...(g && x ? [{ name: x.crumb, path: urlGuide(lang, g) }] : [])];
-const og = `${BASE}/og/${lang}/${guideOg(page)}.png`;
+const og = ogOf(sectionPic.guides, g ? coverOf(...g.cover) : undefined);
 
 const items = g && x ? g.items.filter((i) => x.items[i.id]).map((i) => { const y = x.items[i.id], q = itemOf(i, lang); return { i, t: y.n ? { ...q, name: y.n } : q, x: y }; }) : [];
 const links = (g?.links ?? []).flatMap((r) => target(r, lang) ?? []);

@@ -46,8 +46,6 @@ export type ParkPage = { kind: "index"; path: "" } | { kind: "p"; path: string; 
 export const PARK_PAGES: ParkPage[] = PARKS.length ? [{ kind: "index", path: "" }, ...PARKS.map((p): ParkPage => ({ kind: "p", path: p.slug, p }))] : [];
 export const urlParks = (lang: Lang, path = "") => `${prefix(lang)}/water-parks/${path ? `${path}/` : ""}`;
 export const urlPark = (lang: Lang, p: Park) => urlParks(lang, p.slug);
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const parkOg = (p: ParkPage) => `water-parks-${p.kind === "index" ? "cyprus" : p.p.slug}`;
 /** Google Maps: the place found by hand (CID), else its coordinates, else a search by name. */
 export const parkMaps = (p: Park) => p.gmaps ? `https://www.google.com/maps?cid=${p.gmaps}`
   : p.lat != null && p.lng != null ? `https://www.google.com/maps/search/?api=1&query=${p.lat.toFixed(5)},${p.lng.toFixed(5)}`

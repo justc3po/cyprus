@@ -34,6 +34,4 @@ export const GOLF_PAGES: GolfPage[] = CLUBS.length ? [{ kind: "index", path: "" 
 export const urlGolf = (lang: Lang, path = "") => `${prefix(lang)}/golf/${path ? `${path}/` : ""}`;
 export const urlGolfClub = (lang: Lang, c: Club) => urlGolf(lang, c.slug);
 export const urlHowTo = (lang: Lang) => urlGolf(lang, "how-to-play");
-/** Name of the OG image of a page (og/<lang>/<name>.png). */
-export const golfOg = (p: GolfPage) => `golf-${p.kind === "index" ? "cyprus" : p.kind === "guide" ? "how-to-play" : p.c.slug}`;
 export const golfMaps = (c: Club) => c.gmaps ? `https://www.google.com/maps?cid=${c.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${c.lat.toFixed(5)},${c.lng.toFixed(5)}`;

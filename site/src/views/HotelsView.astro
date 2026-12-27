@@ -13,12 +13,13 @@ import Explore from "../components/Explore.astro";
 import GuideLinks from "../components/GuideLinks.astro";
 import Faq from "../components/Faq.astro";
 import { hotelArts, pickArts, spotPic, sectionPic } from "../lib/covers";
-import { T, BASE, urlPortal, type Lang } from "../lib/climate";
+import { T, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { fit, longestWord } from "../lib/fit";
 import { HO, HO_LANGS, KINDS, STAYS, STAY_AREAS, card, fill, inStayArea, kindsOf, urlHotels, vals } from "../lib/hotels";
 import { PL } from "../lib/places";
 import { F } from "../lib/food";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -35,7 +36,7 @@ const listLd = {
 const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, faqLd(faq)];
 const n = (k: string) => STAYS.filter((x) => kindsOf(x).includes(k)).length;
 ---
-<Base lang={lang} title={ix.seoTitle} description={fill(ix.desc, v)} path={urlHotels(lang)} alt={alt} og={`${BASE}/og/${lang}/hotels.png`} jsonld={jsonld}>
+<Base lang={lang} title={ix.seoTitle} description={fill(ix.desc, v)} path={urlHotels(lang)} alt={alt} og={ogOf(sectionPic.hotels)} jsonld={jsonld}>
   <SectionTop slot="top" lang={lang} tone="terra" title={ix.h1} lead={fill(ix.lead, v)} crumbs={crumbs} img={sectionPic.hotels} alt={d.portal.alt} />
   <Arts only={STAYS.filter((x) => !cards.get(x)!.cover).map((x) => art.get(x)!.art)} />
 

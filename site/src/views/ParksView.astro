@@ -15,15 +15,16 @@ import Arts from "../components/Arts.astro";
 import { coverOf, parkArts, pickArts, parkPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, fmt, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { WP, PARK_LANGS, PARKS, LINKED, linkedLine, pat, pPlace, pShort, urlParks, urlPark, parkOg, parkMaps, type ParkPage } from "../lib/waterparks";
+import { WP, PARK_LANGS, PARKS, LINKED, linkedLine, pat, pPlace, pShort, urlParks, urlPark, parkMaps, type ParkPage } from "../lib/waterparks";
 import { euro } from "../lib/beachclubs";
 import type { ParkFeature } from "../data/waterparks";
 import type { Cover } from "../lib/covers";
 import { BE, BEACHES, urlBeach } from "../lib/beaches";
 import { R as RENT, urlRent } from "../lib/rental";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: ParkPage }
 const { lang, page } = Astro.props;
@@ -79,7 +80,7 @@ const listLd = !c && {
   itemListElement: rows.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, q.href) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(parkLd ? [parkLd] : []), ...(listLd ? [listLd] : []), faqLd(faq)];
-const og = `${BASE}/og/${lang}/${parkOg(page)}.png`;
+const og = ogOf(sectionPic.parks, mine?.cover);
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const beach = c?.beach && BE[lang] ? BEACHES.find((b) => b.slug === c.beach) : undefined;
 const extras = (f: ParkFeature[]) => f.map((v) => u.feature[v]).filter(Boolean);

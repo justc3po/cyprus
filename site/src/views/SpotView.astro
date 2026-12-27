@@ -12,14 +12,15 @@ import GuideBlock from "../components/GuideBlock.astro";
 import Figs from "../components/Figs.astro";
 import GuideLinks from "../components/GuideLinks.astro";
 import IgPost from "../components/IgPost.astro";
-import { spotCover, spotArts } from "../lib/covers";
-import { T, BASE, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
+import { spotCover, spotArts, sectionPic } from "../lib/covers";
+import { T, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { PL, PL_LANGS, st, spt, spotMaps, spotsNear, urlPlaces, urlSpot, placesOg, eur, km, isInsta, isPick, type PlacesPage } from "../lib/places";
+import { PL, PL_LANGS, st, spt, spotMaps, spotsNear, urlPlaces, urlSpot, eur, km, isInsta, isPick, type PlacesPage } from "../lib/places";
 import { GD, coverBy, target } from "../lib/guides";
 import { GO } from "../lib/golf";
 import { F } from "../lib/food";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: Extract<PlacesPage, { kind: "s" }> }
 const { lang, page } = Astro.props;
@@ -29,14 +30,13 @@ const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month
 const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
 const alt = Object.fromEntries(PL_LANGS.map((l) => [l, urlPlaces(l, page.path)]));
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.index.h1, path: urlPlaces(lang) }, { name: c.name, path: urlSpot(lang, s.id) }];
-const og = `${BASE}/og/${lang}/${placesOg(page)}.png`;
-const cover = spotCover(s), art = spotArts(s)[0], credit = coverBy(`places/places__${s.id}`);
+const cover = spotCover(s), og = ogOf(sectionPic.places, cover), art = spotArts(s)[0], credit = coverBy(`places/places__${s.id}`);
 const ticket = s.fee === "free" ? u.free : s.fee == null ? null : u.fee(eur(s.fee, lang));
 const near = spotsNear(s), more = (p.more ?? []).flatMap((r) => target(r, lang) ?? []);
 const dist = (v: number) => new Intl.NumberFormat(LI[lang].locale, { style: "unit", unit: "kilometer", maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
 const town = PLACES.reduce((a, q) => (km(s.lat, s.lng, latOf(q), lonOf(q)) < km(s.lat, s.lng, latOf(a), lonOf(a)) ? q : a));
 const spotLd = {
-  "@context": "https://schema.org", "@type": "TouristAttraction", name: c.name, description: x.desc, url: abs(Astro.site, urlSpot(lang, s.id)), image: abs(Astro.site, og), hasMap: spotMaps(s),
+  "@context": "https://schema.org", "@type": "TouristAttraction", name: c.name, description: x.desc, url: abs(Astro.site, urlSpot(lang, s.id)), ...(cover ? { image: abs(Astro.site, og) } : {}), hasMap: spotMaps(s),
   geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng }, address: { "@type": "PostalAddress", addressRegion: u.regions[s.region], addressCountry: "CY" },
   ...(s.fee === "free" ? { isAccessibleForFree: true } : {}), ...(s.site || s.fb ? { sameAs: [s.site ?? s.fb] } : {}),
 };

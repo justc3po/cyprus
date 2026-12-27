@@ -40,7 +40,6 @@ export const hasPage = (id: string) => OWN.has(id);
 export const spt = (p: SpotPage, lang: Lang) => (p.text[lang] ?? p.text.en) as SpotPageText;
 /** The place's own page, or its card in the list when it has none. */
 export const urlSpot = (lang: Lang, id: string) => (hasPage(id) ? urlPlaces(lang, id) : `${urlPlaces(lang)}#${id}`);
-export const placesOg = (p: PlacesPage) => (p.kind === "index" ? "places" : `places-${p.path}`);
 /** The nearest other places, for the links at the foot of a place's page. */
 export const spotsNear = (s: Spot, n = 6, max = 25) => SPOTS_PUB.filter((q) => q.id !== s.id).map((q) => ({ q, d: km(s.lat, s.lng, q.lat, q.lng) })).filter((x) => x.d <= max).sort((a, b) => a.d - b.d).slice(0, n);
 /** Google Maps: the place's own card when its id is known, else the exact point (a pin on the coordinates). */

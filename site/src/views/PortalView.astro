@@ -197,7 +197,7 @@ const site = websiteLd(Astro.site, lang);
 // Tile titles: the last word and the arrow after it stay on one line.
 const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", s] : [s.slice(0, i + 1), s.slice(i + 1)] };
 ---
-<Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site, orgLd(Astro.site)]} shell="home">
+<Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} jsonld={[site, orgLd(Astro.site)]} shell="home">
   <section class="hero" aria-labelledby="hero-h">
     <Picture class="hero-img" src={hero.src} alt={hero.alt} formats={["avif"]} fallbackFormat="webp" widths={[640, 960, 1280, 1600, 2000, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
     <div class="hero-in">

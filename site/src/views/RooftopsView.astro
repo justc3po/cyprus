@@ -17,13 +17,14 @@ import Faq from "../components/Faq.astro";
 import Explore from "../components/Explore.astro";
 import { coverOf, roofArts, roofPic, pickArts, sectionPic } from "../lib/covers";
 import { fit, longestWord } from "../lib/fit";
-import { T, BASE, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
+import { T, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { RB, ROOF_LANGS, ROOF_AREAS, ROOF_TAGS, BARS, BAR, inRoofArea, rt, urlRoofs, urlBar, roofOg, barMaps, hoursOf, months, openingLd, type RoofPage } from "../lib/rooftops";
+import { RB, ROOF_LANGS, ROOF_AREAS, ROOF_TAGS, BARS, BAR, inRoofArea, rt, urlRoofs, urlBar, barMaps, hoursOf, months, openingLd, type RoofPage } from "../lib/rooftops";
 import type { Bar } from "../data/rooftops";
 import { km } from "../lib/places";
 import { target } from "../lib/guides";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: RoofPage }
 const { lang, page } = Astro.props;
@@ -66,7 +67,7 @@ const listLd = page.kind === "index" && {
   itemListElement: BARS.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlBar(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(barLd ? [barLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/${roofOg(page)}.png`;
+const og = ogOf(sectionPic.rooftops, b ? cover(b) : undefined);
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={title} description={desc} path={urlRoofs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>

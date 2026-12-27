@@ -12,13 +12,6 @@ export const SITE_NAME = new Proxy({} as Record<Lang, string>, { get: (_, l: str
 /** Absolute URL on the site origin (Astro `site`), keeping the base path that `url*` helpers already include. */
 export const abs = (site: URL | undefined, path: string) => new URL(path, site ?? "http://localhost:4321").href;
 
-export const ogImagePath = (kind: "home" | "month" | "place" | "page", lang: Lang, key = "") =>
-  `${BASE}/og/${lang}/${kind}${key ? "-" + key : ""}.png`;
-
-/** A weather page's preview card: towns have their own, the 460 villages share the weather section's card (the site has a limit on the number of files). */
-export const hasOwnCard = (p: Place) => p.kind > 1;
-export const placeOg = (p: Place, lang: Lang) => (hasOwnCard(p) ? ogImagePath("place", lang, p.slug) : ogImagePath("home", lang));
-
 export interface Crumb { name: string; path: string }
 
 export const breadcrumbLd = (site: URL | undefined, crumbs: Crumb[]) => ({

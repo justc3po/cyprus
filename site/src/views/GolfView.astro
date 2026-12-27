@@ -15,14 +15,15 @@ import Arts from "../components/Arts.astro";
 import { coverOf, golfArts, pickArts, golfPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
-import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, fmt, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { GO, GOLF_LANGS, CLUBS, COURSES, PRACTICE, gt, gPlace, gShort, urlGolf, urlGolfClub, urlHowTo, golfOg, golfMaps, type GolfPage } from "../lib/golf";
+import { GO, GOLF_LANGS, CLUBS, COURSES, PRACTICE, gt, gPlace, gShort, urlGolf, urlGolfClub, urlHowTo, golfMaps, type GolfPage } from "../lib/golf";
 import { GUIDE, type Club } from "../data/golf";
 import { euro } from "../lib/beachclubs";
 import { DP, HOTELS, urlHotel } from "../lib/daypass";
 import { R as RENT, urlRent } from "../lib/rental";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: GolfPage }
 const { lang, page } = Astro.props;
@@ -82,7 +83,7 @@ const listLd = page.kind === "index" && {
   itemListElement: CLUBS.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlGolfClub(lang, q)) })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(clubLd ? [clubLd] : []), ...(listLd ? [listLd] : []), faqLd(faq)];
-const og = `${BASE}/og/${lang}/${golfOg(page)}.png`;
+const og = ogOf(guide ? golfPic("guide").img : sectionPic.golf, c ? cover(c) : undefined);
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const extras = (f: Club["features"]) => f.map((v) => u.feature[v]).filter(Boolean);
 /** The same resort in the day pass section: its pool or spa for a day. */

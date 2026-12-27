@@ -21,7 +21,7 @@ import { SP, SPAS, urlS } from "../lib/spa";
 import IgPost from "../components/IgPost.astro";
 import SiteBtn from "../components/SiteBtn.astro";
 import Faq from "../components/Faq.astro";
-import { T, BASE, urlPortal, type Lang } from "../lib/climate";
+import { T, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import type { Spot } from "../data/places";
 import { LI } from "../i18n";
@@ -31,6 +31,7 @@ import { PL, PL_LANGS, REGIONS, TYPES, SPOTS_PUB, inRegion, st, urlPlaces, urlSp
 import { BE, BEACHES, urlBeach } from "../lib/beaches";
 import GuideLinks from "../components/GuideLinks.astro";
 import { GD, coverBy } from "../lib/guides";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -49,7 +50,7 @@ const listLd = {
   })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/places.png`;
+const og = ogOf(sectionPic.places);
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const regions = REGIONS.filter((r) => inRegion(r).length);
 const types = TYPES.filter((ty) => SPOTS_PUB.some((s) => s.types.includes(ty)));

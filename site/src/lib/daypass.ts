@@ -30,7 +30,6 @@ export type DaypassPage = { kind: "index"; path: "" } | { kind: "h"; path: strin
 export const DP_PAGES: DaypassPage[] = HOTELS.length ? [{ kind: "index", path: "" }, ...HOTELS.map((h): DaypassPage => ({ kind: "h", path: h.slug, h }))] : [];
 export const urlDp = (lang: Lang, path = "") => `${prefix(lang)}/hotel-day-pass/${path ? `${path}/` : ""}`;
 export const urlHotel = (lang: Lang, h: Hotel) => urlDp(lang, h.slug);
-export const dpOg = (p: DaypassPage) => `daypass-${p.kind === "index" ? "cyprus" : p.h.slug}`;
 export const hotelMaps = (h: Hotel) => h.gmaps ? `https://www.google.com/maps?cid=${h.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${h.name}, ${townName(h.town, "en")}, Cyprus`)}`;
 
 /** €95 in the language's format. */

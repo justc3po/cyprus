@@ -20,9 +20,9 @@ import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import FoodStats from "../components/food/FoodStats.astro";
 import TownNumbers from "../components/food/TownNumbers.astro";
-import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
+import { T, urlPlace, BY_SLUG, nm, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
-import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, KINDS, ofKind, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
+import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, mapsUrl, KINDS, ofKind, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
 import type { Restaurant, Town } from "../data/food";
 import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
 import { areaLabel } from "../lib/areas";
@@ -30,6 +30,7 @@ import { R as RENT, urlRent } from "../lib/rental";
 import { BC, clubAt, urlClub } from "../lib/beachclubs";
 import { PL } from "../lib/places";
 import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: FoodPage }
 const { lang, page } = Astro.props;
@@ -82,7 +83,7 @@ const listLd = !r && !stats && {
   itemListElement: (town ? [town] : TOWNS).flatMap((w) => inTown(w.slug).map((q) => ({ name: nameIn(q, w), url: abs(Astro.site, urlR(lang, q)) }))).map((q, i) => ({ "@type": "ListItem", position: i + 1, ...q })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(restaurantLd ? [restaurantLd] : []), ...(listLd ? [listLd] : []), ...(datasetLd ? [datasetLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
-const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
+const og = ogOf(town && !r ? townPic(town.slug).img : sectionPic.food, r ? coverOf("restaurants", r.town, r.slug) : undefined);
 const others = r ? list.filter((q) => q.slug !== r.slug) : [];
 /** The beach club page of the same place (Nammos, Antasia), when there is one. */
 const club = r && BC[lang] ? clubAt(r.town, r.club ?? r.slug) : undefined;

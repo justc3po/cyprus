@@ -34,7 +34,6 @@ export type GuidePage = { kind: "index"; path: "" } | { kind: "g"; path: string;
 export const GUIDE_PAGES: GuidePage[] = GUIDES.length ? [{ kind: "index", path: "" }, ...GUIDES.map((g): GuidePage => ({ kind: "g", path: g.slug, g }))] : [];
 export const urlGuides = (lang: Lang, path = "") => `${prefix(lang)}/guides/${path ? `${path}/` : ""}`;
 export const urlGuide = (lang: Lang, g: Guide) => urlGuides(lang, g.slug);
-export const guideOg = (p: GuidePage) => `guides-${p.kind === "index" ? "cyprus" : p.g.slug}`;
 
 export interface Target { name: string; href: string; map?: string; site?: string; fb?: string; cover?: Cover }
 /** A page of this site by its reference; undefined when it is not published (the link is then left out). */
