@@ -16,7 +16,7 @@ export const DP_LANGS = LANGS.filter((l) => DP[l.code]).map((l) => l.code);
 const complete = (text: Partial<Record<string, unknown>>) => DP_LANGS.length > 0 && DP_LANGS.every((l) => text[l]);
 
 /** Towns, west to east as a visitor meets them along the south coast, then Nicosia. */
-export const DP_TOWNS = ["paphos", "pissouri", "limassol", "larnaca", "pano-lefkara", "ayia-napa", "protaras", "nicosia"];
+export const DP_TOWNS = ["paphos", "neo-chorio-polis", "pissouri", "limassol", "pano-platres", "larnaca", "mazotos", "pano-lefkara", "ayia-napa", "protaras", "nicosia"];
 /** Price per adult, for sorting only: half of a price for two, and last when there is none. */
 const perHead = (h: Hotel) => h.price.adult ?? (h.price.pair != null ? h.price.pair / 2 : 1e9);
 /** Published hotels: by town, then by adult price (hotels without a price last). */
@@ -38,6 +38,7 @@ export const eur = (v: number, lang: Lang) => new Intl.NumberFormat(LI[lang].loc
 export function priceLabel(h: Hotel, lang: Lang): string {
   const u = DP[lang].ui, { adult, child, pair } = h.price;
   if (pair != null) return u.pair(eur(pair, lang));
+  if (h.price.session != null) return u.session(eur(h.price.session, lang));
   if (adult == null) return DP[lang].index.onRequest;
   return u.adult(eur(adult, lang)) + (child != null ? `, ${u.child(eur(child, lang))}` : "");
 }

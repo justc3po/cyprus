@@ -1290,5 +1290,23 @@ export const placesSv = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Klippig topp med den mest kända utsikten över Akamas",
+      desc: "En kulle på omkring 370 m med platt, klippig topp, rakt ovanför Akamashalvöns nordkust. Från kanten ser du hela udden ända till Arnaoutis på ena sidan, och Latchi, Polis och Troodosbergen på den andra.",
+      find: ["Utsikten längs udden, med det blå vattnet nedanför", "Chrysochoubukten och Latchi på andra sidan", "Ruinerna av Pyrgos tis Rigainas och en gammal ek på vägen upp"],
+      tip: "Gå upp från Afrodites bad, omkring 3 km i vardera riktningen, och ta med vatten. Till 31 december 2026 är vägen ner till kusten stängd, så gå tillbaka samma väg som du kom upp.",
+      photos: "Utsikten från toppen, i två reels och en bild.",
+      posts: { "DfkDJtVKI0b": "Utsikten från kullen, av @katja_katinka31", "DJCduMltn6k": "Stigen ner mot havet, av @wandernaufzypern", "C3HvtOBtIyy": "Efter klättringen, av @christoreels" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Stenhus i Omodos som drivs av vineriet intill",
+      desc: "Fjorton studior och hus i gränderna i Omodos, med stenväggar och trämöbler, för två till fem personer. De tillhör vineriet Oenou Yi, och nycklarna hämtar du i dess reception. I priset ingår en frukostkorg.",
+      find: ["Studior för två från omkring 150 € per natt, hus för upp till 250 € (hotellets webbplats, december 2026)", "En frukostkorg i priset", "Torget och klostret några minuter bort till fots"],
+      tip: "Du checkar in mellan 14.00 och 17.00 på vineriet på Dimitri Liperti Street; telefon +357 99 403403. Webbplatsen erbjuder gästerna en gratis rundtur på vineriet och en provning: fråga om det när du bokar. Playia, restaurangen som den fortfarande nämner, har stängt.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

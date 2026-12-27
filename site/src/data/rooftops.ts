@@ -40,6 +40,8 @@ export interface Bar {
   site?: string;
   fb?: string;
   ig?: string;
+  /** editors' choice: picked from the round-ups the site owner collects, not a score (as in data/food.ts) */
+  pick?: true;
   /** pages of ours about the same hotel or place */
   more?: Ref[];
   posts: IgPost[];

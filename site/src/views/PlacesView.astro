@@ -12,6 +12,7 @@ import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
 import CardCover from "../components/CardCover.astro";
+import { michelinOf } from "../lib/hotels";
 import Arts from "../components/Arts.astro";
 import { RB, BAR, urlBar } from "../lib/rooftops";
 import { spotCover, spotArts, pickArts, spotPic, sectionPic } from "../lib/covers";
@@ -91,7 +92,7 @@ const ours = (s: Spot) => {
           const x = st(s, lang), f = fee(s.fee), o = ours(s);
           return (
             <section class="card pad spot" id={s.id} data-types={[...s.types, ...(isPick(s) ? ["pick"] : []), ...(isInsta(s) ? ["insta"] : [])].join(" ")} aria-labelledby={`n-${s.id}`}>
-              <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} />
+              <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)} />
               <h3 id={`n-${s.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{o && o.label === u.more ? <a href={o.href}>{x.name}</a> : x.name}</h3>
               <p class="ck">{x.kicker}</p>
               <p class="cd">{x.desc}</p>

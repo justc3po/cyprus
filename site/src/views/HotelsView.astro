@@ -51,7 +51,7 @@ const n = (k: string) => STAYS.filter((x) => kindsOf(x).includes(k)).length;
       <div class="spots">
         {inStayArea(r).map((x) => { const c = cards.get(x)!; return (
           <section class="card pad spot" id={x.id} data-types={kindsOf(x).join(" ")} aria-labelledby={`n-${x.id}`}>
-            <CardCover img={c.cover} alt={c.name} {...art.get(x)!} mark={x.pick ? mark : undefined} photosHref={c.photos} photosLabel={u.load} />
+            <CardCover img={c.cover} alt={c.name} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} />
             <h3 id={`n-${x.id}`} style={longestWord(c.name, lang) > 9 ? fit(c.name, lang) : undefined}><a href={c.href}>{c.name}</a></h3>
             <p class="ck">{c.k}</p>
             <p class="cd">{c.d}</p>

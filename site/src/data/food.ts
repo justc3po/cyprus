@@ -5,6 +5,7 @@
 // Instagram's own embeds only after a click (components/IgPost.astro), so the page itself makes no requests to Instagram.
 // Research notes: site/research/ (not published).
 import type { RestaurantText } from "../i18n/food/en";
+import type { CafeKind } from "./cafes";
 
 export interface IgPost {
   /** shortcode from instagram.com/p/<id>/ */
@@ -32,6 +33,8 @@ export interface Restaurant {
   cuisine: string[];
   /** what one can eat there, the main thing first: drives the filter above the list and the chips on the card */
   food: FoodKind[];
+  /** also a café or a bakery: the page is then listed in /cafes/ too, under these kinds (data/cafes.ts) */
+  cafe?: CafeKind[];
   /** picked from a round-up the site owner sent (bloggers' lists, the Check In Cyprus awards): the "Editors' choice" mark */
   pick?: true;
   /** the room was made by a named architect or designer and picked out by people of the trade: the "Designer interior" mark;

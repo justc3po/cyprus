@@ -35,10 +35,12 @@
       "Das sind nicht alle Hotels auf Zypern. Auf der Liste stehen die Hotels, über die wir für andere Teile der Website schon gelesen haben: Häuser mit Day Pass, Spas, Hotels, die für ihre Architektur bekannt sind, Hotels mit beheiztem Pool und solche, die auf Instagram beliebt sind. Wir haben dort nicht im Auftrag des Portals übernachtet und bewerten die Hotels nicht.",
       "Das Zeichen „Tipp der Redaktion“ bekommen Hotels, die wir aus Zusammenstellungen von Zypern-Blogs und Reiseseiten ausgewählt haben und aus Videos, die uns aufgefallen sind. Es ist unsere Auswahl und keine Bewertung.",
       "„Beheizter Pool“ bedeutet, dass das Hotel das auf seiner eigenen Website angibt. Die meisten dieser Pools sind Hallenbäder. Die Monate sind je nach Hotel verschieden, also nachfragen, welcher Pool im eigenen Reisezeitraum warm ist.",
+      "„Michelin Key“ ist die Hotelauszeichnung des Guide Michelin. Welche Hotels einen haben, haben wir im Dezember 2026 auf der Website des Guide nachgeschlagen.",
       "Zimmerpreise nennen wir nicht, weil sie sich täglich ändern. Die Sterne sind die eigene Kategorie des Hotels. Die Liste umfasst die Gebiete unter der Kontrolle der Republik Zypern."
     ]
   },
   "kinds": {
+    "michelin": "Michelin Key",
     "dp": "Day Pass",
     "heated": "Beheizter Pool",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, das Geschäftsviertel von Nikosia",
       "d": "Ein 5-Sterne-Stadthotel mit einem Pool im Lagunenstil in den Gärten, betrieben von Louis Hotels. Es ist das frühere Hilton Park, nicht das alte Hilton an der Makarios Avenue."
+    },
+    "adams-beach": {
+      "k": "Nissi Bay, westlich des Zentrums von Ayia Napa",
+      "d": "Ein 5-Sterne-Resort neben einem der bekanntesten Strände der Insel, mit Lazy River, Wasserrutschen, mehreren Pools und einem Spa."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "An der Küste unterhalb von Mazotos, etwa 20 km von Larnaka",
+      "d": "Villen und Apartments an einem ruhigen Ort am Meer, mit einem großen Pool, einem Kinderpool und einem Restaurant. Ein Auto ist hier nützlich."
+    },
+    "landmark-nicosia": {
+      "k": "Makarios Avenue, im Zentrum von Nikosia",
+      "d": "Ein 5-Sterne-Stadthotel mit zwei Außenpools, einem Hallenbad, einem Fitnessraum und einer Sauna. Der Guide Michelin führt es, einen Michelin Key hat es aber nicht."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, an der Küste nördlich von Paphos",
+      "d": "Ein 5-Sterne-Familienresort mit All inclusive, früher Atlantica Mare Village Paphos. Es hat fünf Außenpools und einen Splash-Park und ist nur in der Saison geöffnet."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, am Meer östlich von Limassol",
+      "d": "Ein 4-Sterne-Hotel an einem Strand mit Blauer Flagge, mit einem Außenpool, einem Hallenbad und dem Aquum Spa. Bis April 2027 ist es wegen Renovierung geschlossen."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, im Kiefernwald",
+      "d": "Ein kleines Hotel in den Bergen mit einer Sauna im Freien und einem Hot Tub unter Kiefern. Einen Termin dort kann man auch ohne Zimmer buchen."
     }
   }
 }

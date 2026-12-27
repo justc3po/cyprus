@@ -35,10 +35,12 @@
       "Nu sunt aici toate hotelurile din Cipru. Lista cuprinde hotelurile despre care citisem deja pentru celelalte părți ale site-ului: locuri cu day pass, spa-uri, hoteluri cunoscute pentru arhitectură, hoteluri cu piscină încălzită și cele populare pe Instagram. Nu am stat în ele în numele portalului și nu le dăm note.",
       "Marcajul „Alegerea redacției” îl primesc hoteluri pe care le-am ales din listele bloggerilor și ale paginilor de călătorie din Cipru și din clipuri care ne-au atras atenția. Este selecția noastră, nu o notă.",
       "„Piscină încălzită” înseamnă că hotelul spune asta pe propriul site. Cele mai multe dintre aceste piscine sunt interioare. Lunile diferă de la hotel la hotel, așa că întreabă ce piscină va fi caldă la datele tale.",
+      "„Cheie Michelin” e distincția Ghidului Michelin pentru hoteluri. Am căutat pe site-ul Ghidului, în decembrie 2026, ce hoteluri au una.",
       "Nu dăm prețuri la camere, pentru că se schimbă zilnic. Stelele sunt categoria indicată de hotel. Lista acoperă zonele controlate de Republica Cipru."
     ]
   },
   "kinds": {
+    "michelin": "Cheie Michelin",
     "dp": "Day pass",
     "heated": "Piscină încălzită",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, cartierul de afaceri din Nicosia",
       "d": "Un hotel de oraș de 5 stele, cu o piscină în stil lagună în grădini, administrat de Louis Hotels. E fostul Hilton Park, nu vechiul Hilton de pe bulevardul Makarios."
+    },
+    "adams-beach": {
+      "k": "Golful Nissi, la vest de centrul din Ayia Napa",
+      "d": "Un resort de 5 stele lângă una dintre cele mai cunoscute plaje ale insulei, cu râu leneș, tobogane, mai multe piscine și un spa."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "Pe coasta de sub Mazotos, la circa 20 km de Larnaca",
+      "d": "Vile și apartamente într-un loc liniștit la mare, cu o piscină mare, una pentru copii și un restaurant. Aici e utilă o mașină."
+    },
+    "landmark-nicosia": {
+      "k": "Makarios Avenue, în centrul Nicosiei",
+      "d": "Un hotel de oraș de 5 stele, cu două piscine exterioare, una interioară, sală de fitness și saună. E în Ghidul Michelin, dar nu are o Cheie Michelin."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, pe coasta de la nord de Paphos",
+      "d": "Un resort all inclusive de 5 stele pentru familii, numit înainte Atlantica Mare Village Paphos. Are cinci piscine exterioare și un splash park și e deschis sezonier."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, pe malul mării, la est de Limassol",
+      "d": "Un hotel de 4 stele lângă o plajă cu Steagul Albastru, cu o piscină exterioară, una interioară și Aquum spa. E închis pentru renovare până în aprilie 2027."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, în pădurea de pini",
+      "d": "Un hotel mic la munte, cu saună în aer liber și ciubăr cu apă caldă printre pini. Poți rezerva o ședință acolo și fără cameră."
     }
   }
 }

@@ -10,6 +10,7 @@ import { WINERIES, urlWinery, wineryMaps } from "./wineries";
 import { HOTELS, urlHotel, hotelMaps } from "./daypass";
 import { SPAS, STOWNS, urlS, spaMaps } from "./spa";
 import { RESTAURANTS, TOWN, urlR, mapsUrl } from "./food";
+import { CAFES, urlCafe } from "./cafes";
 import { CLUBS, urlClub, clubMaps } from "./beachclubs";
 import { BEACHES, urlBeach, beachMaps } from "./beaches";
 import { CLUBS as GOLF, urlGolfClub, golfMaps } from "./golf";
@@ -45,6 +46,7 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "dp": { const x = HOTELS.find((q) => q.slug === a); return x && { name: x.name, href: urlHotel(lang, x), map: hotelMaps(x), site: x.site, cover: coverOf("daypass", "daypass", a) }; }
     case "spa": { const x = SPAS.find((q) => q.town === a && q.slug === b); return x && { name: x.name, href: urlS(lang, x), map: spaMaps(x, STOWNS.find((q) => q.slug === a)!), site: x.site, cover: coverOf("spa", a, b) }; }
     case "food": { const x = RESTAURANTS.find((q) => q.town === a && q.slug === b); return x && { name: x.name, href: urlR(lang, x), map: mapsUrl(x, TOWN.get(a)!), site: x.site ?? undefined, cover: coverOf("restaurants", a, b) }; }
+    case "cafe": { const x = CAFES.find((q) => q.town === a && q.slug === b); return x && { name: x.name, href: urlCafe(lang, x), map: mapsUrl(x, TOWN.get(a)!), site: x.site ?? undefined, fb: x.fb, cover: coverOf("cafes", a, b) }; }
     case "club": { const x = CLUBS.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlClub(lang, x), map: clubMaps(x), site: x.site ?? undefined, cover: coverOf("beachclubs", a, b) }; }
     case "beach": { const x = BEACHES.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlBeach(lang, x), map: beachMaps(x), cover: coverOf("beaches", a, b) }; }
     case "golf": { const x = GOLF.find((q) => q.slug === a); return x && { name: x.name, href: urlGolfClub(lang, x), map: golfMaps(x), site: x.site ?? undefined, cover: coverOf("golf", "golf", a) }; }
@@ -61,7 +63,7 @@ export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: str
   return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
 }
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
-export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food" } as Partial<Record<RefKind, string>>)[kind]));
+export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes" } as Partial<Record<RefKind, string>>)[kind]));
 
 /** Who a title photo taken from an Instagram post belongs to (data/covers.json), for the credit on the page. */
 export function coverBy(key: string): { by: string; page: string } | undefined {
@@ -69,5 +71,5 @@ export function coverBy(key: string): { by: string; page: string } | undefined {
   return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
 }
 /** Where the photo of a page lies in lib/covers.ts: [section, town, slug]. */
-const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops" };
+const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops", cafe: "cafes" };
 export const refCover = (r: Ref): [string, string, string] => { const [a, b] = r.path.split("/"), s = REF_SEC[r.kind]; return b ? [s, a, b] : [s, s, a]; };

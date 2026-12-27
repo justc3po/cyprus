@@ -4,6 +4,8 @@
 import { BY_SLUG, PLACES, T, fmt, nm, val, urlHome, urlPlace, type Lang, type Place } from "./climate";
 import { R as RENT, CITIES, money, nearestRentCity, urlRent } from "./rental";
 import { F as FOOD, RESTAURANTS, TOWNS, inTown, tt, urlFood, urlTown } from "./food";
+import { CF, CAFE_PAGES, ITEMS as CAFES, cafeTownNear, inCafeTown, urlCafes } from "./cafes";
+import { areaLabel } from "./areas";
 import { B, BIKE_PAGES, BTOWNS, COMPANIES, bt, inBTown, urlBikes, urlBTown } from "./bikes";
 import { DP, DP_PAGES, DP_TOWNS, HOTELS, eur, inDpTown, urlDp } from "./daypass";
 import { PL, SPOTS_PUB, inRegion, regionNear, urlPlaces } from "./places";
@@ -125,6 +127,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(town
       ? { section: "food", href: urlTown(lang, town.slug), title: tt(town, lang).h1, desc: h.counts({ food: String(inTown(town.slug).length) }), local: true }
       : { section: "food", href: urlFood(lang), title: FOOD[lang].index.h1, desc: h.entries.food.d(F2(RESTAURANTS.length)), local: false });
+  }
+
+  // Cafés and bakeries (an area of the page when the place is near one)
+  if (CF[lang] && CAFE_PAGES.length) {
+    const w = p ? cafeTownNear(p) : undefined;
+    push(w
+      ? { section: "cafes", href: `${urlCafes(lang)}#area-${w.slug}`, title: CF[lang].index.h1, desc: `${areaLabel(w, lang)}: ${CF[lang].index.count(F2(inCafeTown(w.slug).length))}`, local: true }
+      : { section: "cafes", href: urlCafes(lang), title: CF[lang].index.h1, desc: CF[lang].portal.d(F2(CAFES.length)), local: false });
   }
 
   // Wineries (the wine area page when its town is near the place)

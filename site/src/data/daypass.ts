@@ -29,6 +29,8 @@ export interface Hotel {
     adult: number | null; child: number | null;
     /** EUR for two people together, when the hotel sells the day only like that (adult is then null) */
     pair?: number;
+    /** EUR for the cheapest session, when the hotel sells sessions (a sauna, a hot tub) and not a whole day */
+    session?: number;
     /** "site": the price is from the hotel's website; without it, from a phone call */
     from?: "site";
     checked: string;

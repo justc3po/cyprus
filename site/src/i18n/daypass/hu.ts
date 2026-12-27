@@ -22,7 +22,7 @@ export const daypassHu = {
     h1: "Szállodai napijegyek Cipruson",
     seoTitle: "Szállodai napijegyek Cipruson: árak városonként",
     desc: (v: IndexV) => `Napijegyek ciprusi szállodákba, a szállodáktól kapott árakkal (${v.month}): medencék, strand, all inclusive és spa, csak felnőtteknek szóló szállodák.`,
-    lead: (v: IndexV) => `A napijeggyel (day pass) egy napig használhatja egy szálloda medencéit, strandját és napozóágyait anélkül, hogy ott éjszakázna. Alább Limassol, Páfosz, Ayia Napa, Protaras, Larnaca, Lefkara, Pissouri és Nicosia szállodái következnek, a szállodáktól kapott árakkal (${v.month}).`,
+    lead: (v: IndexV) => `A napijeggyel (day pass) egy napig használhatja egy szálloda medencéit, strandját és napozóágyait anélkül, hogy ott éjszakázna. Alább Páfosz, Limassol, Larnaca, Ayia Napa, Protaras, Nicosia és a hegyek szállodái következnek, a szállodáktól kapott árakkal (${v.month}).`,
     tableH: "Az összes szálloda és ár",
     tableNote: (v: IndexV) => `Ár személyenként egy napra, euróban, ahogy a szálloda ${inM(v.month)} telefonon megadta. ${v.fromSite}: az ár a szálloda honlapjáról származik. Hogy milyen életkorig számít valaki gyereknek, azt kérdezze meg a szállodától. A „Gyerek” oszlopban álló kötőjel azt jelenti, hogy gyerekárat nem adtak meg, gyakran azért, mert a szálloda csak felnőtteket fogad.`,
     cols: { hotel: "Szálloda", town: "Város", stars: "Csillag", adult: "Felnőtt", child: "Gyerek", ai: "All inclusive", spa: "Spa", adultsOnly: "Csak felnőtteknek" },
@@ -32,7 +32,7 @@ export const daypassHu = {
     townsH: "Városonként",
     howH: "Hogyan készülnek ezek az oldalak",
     how: [
-      "Az árakat a szállodák 2026 decemberében telefonon adták meg. Az Ayã Resort és a The Agora Hotel árait ugyanebben a hónapban a szálloda honlapjáról vettük. A szállodák szezononként változtatják őket, ezért indulás előtt hívja fel a szállodát vagy írjon neki e-mailt; a legtöbb egy nappal korábbi foglalást kér, és van, amelyik naponta csak néhány napijegyet árul.",
+      "Az árakat a szállodák 2026 decemberében telefonon adták meg. Az Ayã Resort, a The Agora Hotel, a Pendeli Resort és a Semiramis árait ugyanebben a hónapban a szálloda honlapjáról vettük. A szállodák szezononként változtatják őket, ezért indulás előtt hívja fel a szállodát vagy írjon neki e-mailt; a legtöbb egy nappal korábbi foglalást kér, és van, amelyik naponta csak néhány napijegyet árul.",
       "A napijegy tartalmára, a nyitvatartásra és a szabályokra vonatkozó adatok a szállodák saját oldalairól, napijegy-értékesítőktől, értékelésekből és helyi útikalauzokból származnak. Minden forrás fel van sorolva az egyes szállodák oldalának alján. A napijegyeket nem használtuk a portál nevében, és a szállodákat nem értékeljük.",
       "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
@@ -61,6 +61,8 @@ export const daypassHu = {
     perPair: "két főre, egész napra",
     adult: (p: S) => `Felnőtt ${p}`,
     pair: (p: S) => `${p} két főre`,
+    /** the cheapest session of a hotel that sells sessions and not a day */
+    session: (p) => `Program ${p}-tól`,
     child: (p: S) => `gyerek ${p}`,
     checked: (d: S) => `Ellenőrizve: ${d} Az árak és a szabályok változhatnak: indulás előtt érdemes felhívni a szállodát vagy megnézni az Instagramját.`,
     checkedNoIg: (d: S) => `Ellenőrizve: ${d} Az árak és a szabályok változhatnak: indulás előtt érdemes felhívni a szállodát.`,

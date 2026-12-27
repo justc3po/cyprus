@@ -20,6 +20,8 @@ const CUISINE: [RegExp, string[]][] = [
   [/Cypriot|Greek|Meze/, ["meze", "taverna", "olive", "grill"]],
 ];
 export const foodArts = (cuisine: string[]) => CUISINE.find(([re]) => cuisine.some((c) => re.test(c)))?.[1] ?? ["olive", "lemon"];
+/** Cafés and bakeries without a photo of their own. */
+export const cafeArts = (_kinds: string[]) => ["coffee"];
 export const beachArts = (b: { surface: string; goodFor: string[] }) => (b.goodFor.includes("snorkelling") || b.surface === "rocky" ? ["rocks", "waves"] : b.goodFor.includes("wild") ? ["waves"] : ["umbrella", "waves"]);
 export const spaArts = (s: { kinds: string[] }) => (s.kinds.includes("hammam") ? ["hammam"] : s.kinds.some((k) => k === "banya" || k === "sauna") ? ["sauna"] : ["stones", "hammam"]);
 export const clubArts = (c: { features: string[] }) => (c.features.includes("pool") ? ["pool", "cocktail"] : ["cocktail", "umbrella"]);
@@ -70,7 +72,7 @@ export const roofPic = (area: string) => pic(({ nicosia: ["spa-hamam", "50% 45%"
 export const beachPic = (slug: string) => pic(BEACH_PIC[slug] ?? ["hero-petra-tou-romiou"]);
 export const sectionPic: Record<string, ImageMetadata | undefined> = {
   weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), diving: P("diving-wreck"), rooftops: P("rooftops-evening"), rent: P("rent-road-faleia"),
-  food: P("food-meze"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), hotels: P("hotels-terrace"), guides: P("places/agros"),
+  food: P("food-meze"), cafes: P("cafes-coffee"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), hotels: P("hotels-terrace"), guides: P("places/agros"),
 };
 
 // Places to visit and trails (one page each, no page per place).

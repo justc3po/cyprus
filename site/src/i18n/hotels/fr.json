@@ -35,10 +35,12 @@
       "Ce ne sont pas tous les hôtels de Chypre. La liste réunit ceux sur lesquels nous nous étions déjà documentés pour les autres rubriques du site : hôtels avec un day pass, spas, hôtels connus pour leur architecture, hôtels avec une piscine chauffée et hôtels populaires sur Instagram. Nous n'y avons pas séjourné au nom du portail, et nous ne les notons pas.",
       "La mention « Choix de la rédaction » revient à des hôtels que nous avons retenus dans des sélections de blogueurs chypriotes et de pages de voyage, et dans des vidéos qui ont attiré notre regard. C'est notre choix, pas une note.",
       "« Piscine chauffée » signifie que l'hôtel l'indique sur son propre site. La plupart de ces piscines sont couvertes. Les mois varient d'un hôtel à l'autre : demandez quelle piscine sera chaude à vos dates.",
+      "La « Clé Michelin » est la distinction du Guide Michelin pour les hôtels. En décembre 2026, nous avons regardé sur le site du Guide quels hôtels en ont une.",
       "Nous ne donnons pas le prix des chambres, car il change tous les jours. Les étoiles sont la catégorie de l'hôtel lui-même. La liste couvre les zones contrôlées par la République de Chypre."
     ]
   },
   "kinds": {
+    "michelin": "Clé Michelin",
     "dp": "Day pass",
     "heated": "Piscine chauffée",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, le quartier d'affaires de Nicosie",
       "d": "Un hôtel de ville 5 étoiles avec une piscine en forme de lagon dans ses jardins, exploité par Louis Hotels. C'est l'ancien Hilton Park, pas le vieux Hilton de l'avenue Makarios."
+    },
+    "adams-beach": {
+      "k": "Baie de Nissi, à l'ouest du centre d'Ayia Napa",
+      "d": "Un resort 5 étoiles à côté de l'une des plages les plus connues de l'île, avec une rivière lente, des toboggans, plusieurs piscines et un spa."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "Sur la côte en contrebas de Mazotos, à environ 20 km de Larnaca",
+      "d": "Des villas et des appartements dans un endroit calme au bord de la mer, avec une grande piscine, une piscine pour enfants et un restaurant. Une voiture est utile ici."
+    },
+    "landmark-nicosia": {
+      "k": "Avenue Makarios, au centre de Nicosie",
+      "d": "Un hôtel urbain 5 étoiles avec deux piscines extérieures, une piscine intérieure, une salle de sport et un sauna. Il figure dans le Guide Michelin, mais n'a pas de Clé Michelin."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, sur la côte au nord de Paphos",
+      "d": "Un resort familial 5 étoiles tout compris, qui s'appelait avant Atlantica Mare Village Paphos. Il a cinq piscines extérieures et une aire de jeux d'eau et fonctionne par saison."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, en front de mer à l'est de Limassol",
+      "d": "Un hôtel 4 étoiles au bord d'une plage Pavillon bleu, avec une piscine extérieure, une piscine intérieure et l'Aquum spa. Il est fermé pour rénovation jusqu'en avril 2027."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, dans la forêt de pins",
+      "d": "Un petit hôtel de montagne avec un sauna extérieur et un jacuzzi au milieu des pins. On peut y réserver une séance sans prendre de chambre."
     }
   }
 }

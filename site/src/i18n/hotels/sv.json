@@ -35,10 +35,12 @@
       "Det här är inte alla hotell på Cypern. Listan har de hotell som vi redan har läst om för de andra delarna av webbplatsen: ställen med dagspass, spa, hotell som är kända för sin arkitektur, hotell med uppvärmd pool och sådana som är populära på Instagram. Vi har inte bott på dem för portalens räkning, och vi betygsätter dem inte.",
       "Märket ”Redaktionens val” går till hotell som vi har valt ur sammanställningar från Cypernbloggare och resesidor och ur videor som fångade vår uppmärksamhet. Det är vårt urval, inte ett betyg.",
       "”Uppvärmd pool” betyder att hotellet självt säger det på sin webbplats. De flesta av poolerna ligger inomhus. Månaderna skiljer sig från hotell till hotell, så fråga vilken pool som är varm när du reser.",
+      "”Michelin Key” är Michelinguidens utmärkelse för hotell. Vilka hotell som har en slog vi upp på guidens webbplats i december 2026.",
       "Vi anger inga rumspriser, eftersom de ändras varje dag. Stjärnorna är hotellets egen kategori. Listan omfattar de områden som kontrolleras av Republiken Cypern."
     ]
   },
   "kinds": {
+    "michelin": "Michelin Key",
     "dp": "Dagspass",
     "heated": "Uppvärmd pool",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, Nicosias affärskvarter",
       "d": "Ett 5-stjärnigt stadshotell med en lagunliknande pool i trädgården, som drivs av Louis Hotels. Det här är tidigare Hilton Park, inte gamla Hilton på Makarios Avenue."
+    },
+    "adams-beach": {
+      "k": "Nissi Bay, väster om centrala Ayia Napa",
+      "d": "En 5-stjärnig resort intill en av öns mest kända stränder, med lazy river, vattenrutschbanor, flera pooler och ett spa."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "Vid kusten nedanför Mazotos, omkring 20 km från Larnaca",
+      "d": "Villor och lägenheter på en lugn plats vid havet, med en stor pool, en barnpool och en restaurang. Här är det bra att ha bil."
+    },
+    "landmark-nicosia": {
+      "k": "Makarios Avenue, i centrala Nicosia",
+      "d": "Ett 5-stjärnigt stadshotell med två utomhuspooler, en inomhuspool, gym och bastu. Det finns med i Michelinguiden men har ingen Michelin Key."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, vid kusten norr om Pafos",
+      "d": "En 5-stjärnig familjeresort med all inclusive, som tidigare hette Atlantica Mare Village Paphos. Den har fem utomhuspooler och en plaskpark och har öppet under säsongen."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, vid havet öster om Limassol",
+      "d": "Ett 4-stjärnigt hotell vid en strand med Blå flagg, med utomhuspool, inomhuspool och Aquum spa. Det är stängt för renovering till april 2027."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, i tallskogen",
+      "d": "Ett litet hotell i bergen med utomhusbastu och badtunna bland tallarna. Du kan boka ett pass där utan att ha rum."
     }
   }
 }

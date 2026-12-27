@@ -35,10 +35,12 @@
       "Ez nem Ciprus összes szállodája. A listán azok a szállodák vannak, amelyeknek az oldal többi részéhez már utánanéztünk: napijegyet árulók, spák, az építészetükről ismert szállodák, fűtött medencések és olyanok, amelyek népszerűek az Instagramon. Nem laktunk bennük a portál nevében, és nem értékeljük őket.",
       "„A szerkesztőség választása” jelölést olyan szállodák kapják, amelyeket ciprusi bloggerek és utazási oldalak összeállításaiból, illetve olyan videókból választottunk ki, amelyek megragadták a figyelmünket. Ez a mi válogatásunk, nem pontszám.",
       "A „Fűtött medence” azt jelenti, hogy a szálloda ezt írja a saját honlapján. Ezeknek a medencéknek a többsége fedett. A hónapok szállodánként eltérnek, ezért kérdezze meg, melyik medence lesz meleg az utazása idején.",
+      "A „Michelin-kulcs” a Michelin-kalauz szállodáknak járó elismerése. Hogy melyik szállodának van, azt 2026 decemberében a kalauz honlapján néztük meg.",
       "Szobaárakat nem adunk meg, mert naponta változnak. A csillagok a szálloda saját besorolását jelentik. A lista a Ciprusi Köztársaság által ellenőrzött területekre terjed ki."
     ]
   },
   "kinds": {
+    "michelin": "Michelin-kulcs",
     "dp": "Napijegy",
     "heated": "Fűtött medence",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, Nicosia üzleti negyede",
       "d": "5 csillagos városi szálloda lagúnaszerű medencével a kertjében, a Louis Hotels üzemelteti. Ez a korábbi Hilton Park, nem a Makarios sugárúton lévő régi Hilton."
+    },
+    "adams-beach": {
+      "k": "A Nissi-öbölnél, Ayia Napa központjától nyugatra",
+      "d": "5 csillagos üdülő a sziget egyik legismertebb strandja mellett, lassú folyóval, vízicsúszdákkal, több medencével és spával."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "A tengerparton Mazotos alatt, kb. 20 km-re Larnacától",
+      "d": "Villák és apartmanok egy csendes helyen a tengernél, egy nagy medencével, gyerekmedencével és étteremmel. Itt jól jön az autó."
+    },
+    "landmark-nicosia": {
+      "k": "Makarios sugárút, Nicosia központjában",
+      "d": "5 csillagos városi szálloda két kültéri medencével, fedett medencével, edzőteremmel és szaunával. A Michelin-kalauzban szerepel, de Michelin-kulcsa nincs."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, a tengerparton, Paphos városától északra",
+      "d": "5 csillagos all inclusive családi üdülő, amelynek korábban Atlantica Mare Village Paphos volt a neve. Öt kültéri medencéje és vízi játszótere van, és szezonálisan működik."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, a tengerparton, Limassol városától keletre",
+      "d": "4 csillagos szálloda egy Kék Zászlós strandnál, kültéri és fedett medencével és az Aquum spával. Felújítás miatt 2027 áprilisáig zárva van."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, a fenyőerdőben",
+      "d": "Kis hegyi szálloda kültéri szaunával és jakuzzival a fenyők között. Szoba nélkül is lehet oda időpontot foglalni."
     }
   }
 }

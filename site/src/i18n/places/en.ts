@@ -1309,6 +1309,24 @@ export const placesEn = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Rocky hilltop with the best-known view of Akamas",
+      desc: "A hill of about 370 m with a flat rocky top, right above the north coast of the Akamas peninsula. From the edge you see the whole cape as far as Arnaoutis on one side, and Latchi, Polis and the Troodos mountains on the other.",
+      find: ["The view along the cape, with the blue water below", "Chrysochou Bay and Latchi on the other side", "The ruins of Pyrgos tis Rigainas and an old oak on the way up"],
+      tip: "Walk up from the Baths of Aphrodite, about 3 km each way, and bring water. Until 31 December 2026 the way down to the coast is closed, so come back the way you went up.",
+      photos: "The view from the top, in two reels and a photo.",
+      posts: { "DfkDJtVKI0b": "The view from the hill, by @katja_katinka31", "DJCduMltn6k": "The path down to the sea, by @wandernaufzypern", "C3HvtOBtIyy": "After the climb, by @christoreels" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Stone houses in Omodos, run by the winery next door",
+      desc: "Fourteen studios and houses in the lanes of Omodos, with stone walls and wooden furniture, for two to five people. They belong to the Oenou Yi winery, and you collect the keys at its reception. The price includes a breakfast basket.",
+      find: ["Studios for two from about €150 a night, houses up to €250 (hotel's website, December 2026)", "A breakfast basket in the price", "The square and the monastery a few minutes on foot"],
+      tip: "Check-in is from 14:00 to 17:00 at the winery on Dimitri Liperti Street; phone +357 99 403403. The website offers guests a free winery tour and tasting: ask about it when you book. Playia, the restaurant it still mentions, has closed.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 };
 export type PlacesDict = typeof placesEn;

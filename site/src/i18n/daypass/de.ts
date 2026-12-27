@@ -9,7 +9,7 @@ export const daypassDe = {
     h1: "Day Passes für Hotels auf Zypern",
     seoTitle: "Day Pass im Hotel auf Zypern: Preise nach Orten",
     desc: (v: IndexV) => `Day Passes für Hotels auf Zypern mit Preisen direkt von den Hotels (${v.month}): Pools, Strand, All-inclusive- und Spa-Angebote, Hotels nur für Erwachsene.`,
-    lead: (v: IndexV) => `Mit einem Day Pass kann man einen Tag lang die Pools, den Strand und die Liegen eines Hotels nutzen, ohne dort zu übernachten. Unten stehen Hotels in Limassol, Paphos, Ayia Napa, Protaras, Larnaka, Lefkara, Pissouri und Nikosia mit Preisen direkt von den Hotels (${v.month}).`,
+    lead: (v: IndexV) => `Mit einem Day Pass kann man einen Tag lang die Pools, den Strand und die Liegen eines Hotels nutzen, ohne dort zu übernachten. Unten stehen Hotels in Paphos, Limassol, Larnaka, Ayia Napa, Protaras, Nikosia und in den Bergen, mit Preisen von den Hotels selbst (${v.month}).`,
     tableH: "Alle Hotels und Preise",
     tableNote: (v: IndexV) => `Preis pro Person und Tag in Euro, wie ihn das Hotel im ${v.month} am Telefon genannt hat. ${v.fromSite}: Preis von der Website des Hotels. Bis zu welchem Alter der Kinderpreis gilt, erfragt man am besten beim Hotel. Ein Strich in der Spalte „Kinder“ bedeutet, dass kein Kinderpreis genannt wurde, oft weil das Hotel nur Erwachsene aufnimmt.`,
     cols: { hotel: "Hotel", town: "Ort", stars: "Sterne", adult: "Erwachsene", child: "Kinder", ai: "All inclusive", spa: "Spa", adultsOnly: "Nur Erwachsene" },
@@ -19,7 +19,7 @@ export const daypassDe = {
     townsH: "Nach Orten",
     howH: "Wie diese Seiten entstehen",
     how: [
-      "Die Preise haben uns die Hotels im Dezember 2026 am Telefon genannt. Für das Ayã Resort und The Agora Hotel stammen sie aus demselben Monat von der Website des Hotels. Die Hotels ändern sie je nach Saison, deshalb vor dem Besuch am besten beim Hotel anrufen oder eine E-Mail schreiben; die meisten bitten darum, einen Tag vorher zu buchen, und manche verkaufen nur wenige Day Passes pro Tag.",
+      "Die Preise haben uns die Hotels im Dezember 2026 am Telefon genannt. Für das Ayã Resort, The Agora Hotel, Pendeli Resort und Semiramis stammen sie aus demselben Monat von der Website des Hotels. Die Hotels ändern sie je nach Saison, deshalb vor dem Besuch beim Hotel anrufen oder eine E-Mail schreiben; die meisten bitten darum, einen Tag vorher zu buchen, und manche verkaufen nur wenige Day Passes pro Tag.",
       "Die Angaben dazu, was ein Day Pass umfasst, zu Zeiten und Regeln stammen von den Seiten der Hotels selbst, von Day-Pass-Anbietern, aus Bewertungen und lokalen Reiseführern. Alle Quellen stehen unten auf der Seite jedes Hotels. Wir haben die Day Passes nicht im Auftrag des Portals genutzt und bewerten die Hotels nicht.",
       "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
@@ -48,6 +48,8 @@ export const daypassDe = {
     perPair: "für zwei Personen, für den ganzen Tag",
     adult: (p: S) => `Erwachsene ${p}`,
     pair: (p: S) => `${p} für zwei`,
+    /** the cheapest session of a hotel that sells sessions and not a day */
+    session: (p) => `Session ab ${p}`,
     child: (p: S) => `Kinder ${p}`,
     checked: (d: S) => `Stand: ${d}. Preise und Regeln ändern sich: vor dem Besuch am besten beim Hotel anrufen oder auf seinem Instagram-Konto nachsehen.`,
     checkedNoIg: (d: S) => `Stand: ${d}. Preise und Regeln ändern sich: vor dem Besuch am besten beim Hotel anrufen.`,

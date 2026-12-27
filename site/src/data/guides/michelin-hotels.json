@@ -1,0 +1,1405 @@
+{
+  "slug": "michelin-hotels",
+  "section": "dp",
+  "tone": "terra",
+  "art": [
+    "pool",
+    "umbrella"
+  ],
+  "cover": [
+    "daypass",
+    "daypass",
+    "agora-hotel"
+  ],
+  "items": [
+    {
+      "id": "agora",
+      "name": "The Agora",
+      "ref": {
+        "kind": "dp",
+        "path": "agora-hotel"
+      },
+      "more": [
+        {
+          "kind": "place",
+          "path": "agora-hotel-lefkara"
+        },
+        {
+          "kind": "place",
+          "path": "lefkara"
+        }
+      ]
+    },
+    {
+      "id": "amyth",
+      "name": "Amyth of Nicosia",
+      "ref": {
+        "kind": "place",
+        "path": "amyth-nicosia"
+      }
+    },
+    {
+      "id": "amara",
+      "name": "AMARA",
+      "ref": {
+        "kind": "dp",
+        "path": "amara"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "limassol/amara-spa"
+        },
+        {
+          "kind": "food",
+          "path": "limassol/matsuhisa-limassol"
+        },
+        {
+          "kind": "food",
+          "path": "limassol/ristorante-locatelli"
+        }
+      ]
+    },
+    {
+      "id": "m-boutique",
+      "name": "M Boutique Hotel",
+      "ref": {
+        "kind": "place",
+        "path": "m-boutique-paphos"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "place",
+      "path": "anassa"
+    },
+    {
+      "kind": "dp",
+      "path": "almyra"
+    },
+    {
+      "kind": "dp",
+      "path": "minthis"
+    },
+    {
+      "kind": "dp",
+      "path": "columbia-beach-resort"
+    },
+    {
+      "kind": "dp",
+      "path": "parklane"
+    },
+    {
+      "kind": "dp",
+      "path": "landmark-nicosia"
+    }
+  ],
+  "posts": [
+    {
+      "id": "DUH_2EgDLaH",
+      "by": "kipr_ekskursii",
+      "date": "2026-01-30",
+      "own": false,
+      "reel": true
+    }
+  ],
+  "sources": [
+    {
+      "kind": "guide",
+      "name": "Michelin Guide: hotels in Cyprus",
+      "url": "https://guide.michelin.com/en/hotels-stays/cyprus",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "The Agora Hotel: the Michelin Key",
+      "url": "https://theagorahotel.com/michelin-key",
+      "date": "2025-10"
+    },
+    {
+      "kind": "own",
+      "name": "The Agora Hotel: about us",
+      "url": "https://theagorahotel.com/about-us",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Amyth of Nicosia's new menu, with the first Key",
+      "url": "https://cyprus-mail.com/2026/09/24/amyth-of-nicosias-new-menu-comes-to-life-around-the-table",
+      "date": "2026-09-24"
+    },
+    {
+      "kind": "own",
+      "name": "M Boutique Hotel: chosen for the Michelin Guide",
+      "url": "https://m-boutiquehotel.com/michelin",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Michelin Guide: how the Keys are given",
+      "url": "https://guide.michelin.com/en/article/travel/everything-to-know-about-the-michelin-keys-hotels-announcement",
+      "date": "2025-10"
+    },
+    {
+      "kind": "instagram",
+      "name": "kipr_ekskursii: hotels noted by Michelin",
+      "url": "https://www.instagram.com/reel/DUH_2EgDLaH/",
+      "date": "2026-01-30"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "Michelin hotels",
+      "h1": "The first hotel in Cyprus with a Michelin Key",
+      "seoTitle": "Michelin Key hotels in Cyprus: The Agora was first",
+      "desc": "The Agora in Lefkara was the first hotel in Cyprus with a Michelin Key. Which three hotels have one now, what it means and how to visit without a room.",
+      "kicker": "The Agora in Lefkara was first. Now there are three",
+      "lead": "In October 2025 The Agora, a small hotel in the village of Pano Lefkara, received a Michelin Key, the award of the Michelin Guide for hotels. The hotel says it was the first in Cyprus, and we found no earlier one. At the end of 2026 there are three: The Agora still has its Key, and Amyth of Nicosia and Amara in Limassol have one each.",
+      "facts": [
+        {
+          "k": "The first",
+          "v": "The Agora, October 2025"
+        },
+        {
+          "k": "With a Key now",
+          "v": "Three hotels, one Key each"
+        },
+        {
+          "k": "In the Guide",
+          "v": "16 hotels in Cyprus"
+        },
+        {
+          "k": "Levels",
+          "v": "One, Two or Three Keys"
+        },
+        {
+          "k": "New lists",
+          "v": "October 2025 and September 2026, so look for the next one in autumn 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "What a Michelin Key is",
+          "p": [
+            "The Michelin Guide is known for the stars it gives to restaurants. A Key is the same idea for a hotel, and there are One, Two or Three of them. The inspectors look at five things: architecture and interiors, how good and steady the service is, the character of the hotel, whether it is worth its price, and its link with the place around it.",
+            "The first list for the whole world came out on 8 October 2025. There were 2,457 hotels on it."
+          ]
+        },
+        {
+          "h": "How a village hotel came first",
+          "p": [
+            "The Agora opened in December 2022 on the site of a village market of the 1920s. The market had fallen in, so almost all of the building is new, except the front gate. There are 18 rooms around a courtyard with a green terrazzo pool, and only adults stay here. The Key came less than three years after the opening."
+          ]
+        },
+        {
+          "h": "In the Guide, but without a Key",
+          "p": [
+            "These two are easy to mix up. The Guide chooses hotels and writes about them, and only some of them get a Key. Of the 16 hotels in Cyprus 13 have none. Among them are Anassa near Latchi, Almyra, Minthis and M Boutique Hotel in and above Paphos, Columbia Beach Resort in Pissouri, Parklane in Limassol and The Landmark in Nicosia."
+          ]
+        }
+      ],
+      "itemsH": "Three hotels with a Key, and one without",
+      "itemsP": "This page began with a reel by @kipr_ekskursii about The Agora and M Boutique Hotel. In December 2026 we looked up all four on the website of the Michelin Guide.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. One Key since 2025",
+          "p": [
+            "The village is known for its lace and silver, and the hotel stands where its market was. You can come without a room: the restaurant Novél and the bar are open to everyone. A day at the pool costs €120 for two, and you spend that money on food, drinks or a massage."
+          ],
+          "chips": [
+            "Adults only",
+            "Day pass €120 for two"
+          ]
+        },
+        "amyth": {
+          "k": "Old town of Nicosia. First Key in 2026",
+          "p": [
+            "Ten rooms in a mansion of the 1920s that stood empty for 25 years and opened again in March 2025. The painted ceilings were restored by hand. To look inside, book a table at its restaurant, Amyth Kouzina."
+          ],
+          "chips": [
+            "10 rooms",
+            "Restaurant for everyone"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, by the sea. One Key",
+          "p": [
+            "The only big hotel of the three: 207 rooms, all with a view of the sea. Matsuhisa and Locatelli are here, the spa takes visitors, and the hotel sells a day at its pools."
+          ],
+          "chips": [
+            "5 stars",
+            "Day pass €95"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. In the Guide, no Key yet",
+          "p": [
+            "A hotel for adults with 77 rooms, made from the old Daphne Hotel and a new building of raw concrete. It won the State Architecture Award in 2025. The hotel writes on its website that it was chosen for the Guide in 2026. In December 2026 the Guide showed no Key for it."
+          ],
+          "chips": [
+            "Adults only",
+            "State award 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "How to visit without a room",
+          "p": [
+            "The Agora and Amara sell a day at the pool; the prices are on our pages about them. At Amyth of Nicosia and M Boutique Hotel come for a meal, because their restaurants take guests from outside. Book ahead everywhere, above all for a weekend."
+          ]
+        }
+      ],
+      "photosText": "The reel about hotels in Cyprus noted by Michelin.",
+      "posts": {
+        "DUH_2EgDLaH": "Two hotels in the Michelin Guide, by @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Which hotel in Cyprus was the first to get a Michelin Key?",
+          "a": "The Agora in Pano Lefkara, in October 2025. The hotel says so itself, and we found no earlier Key in Cyprus."
+        },
+        {
+          "q": "How many hotels in Cyprus have a Michelin Key?",
+          "a": "Three in December 2026: The Agora, Amyth of Nicosia and Amara. Each has one Key. No hotel in Cyprus has two or three."
+        },
+        {
+          "q": "Is a Michelin Key the same as a Michelin star?",
+          "a": "No. Stars are for the cooking of a restaurant, Keys are for the stay in a hotel."
+        },
+        {
+          "q": "Does M Boutique Hotel in Paphos have a Key?",
+          "a": "Not in December 2026. It is one of the hotels chosen for the Guide."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Ξενοδοχεία Michelin",
+      "h1": "Το πρώτο ξενοδοχείο της Κύπρου με Κλειδί Michelin",
+      "seoTitle": "Κλειδί Michelin στην Κύπρο: πρώτο ήταν το The Agora",
+      "desc": "Το The Agora στα Λεύκαρα ήταν το πρώτο ξενοδοχείο της Κύπρου με Κλειδί Michelin. Ποια τρία έχουν σήμερα, τι σημαίνει και πώς πάτε χωρίς δωμάτιο.",
+      "kicker": "Πρώτο ήταν το The Agora στα Λεύκαρα. Τώρα είναι τρία",
+      "lead": "Τον Οκτώβριο του 2025 το The Agora, ένα μικρό ξενοδοχείο στο χωριό Πάνω Λεύκαρα, πήρε ένα Κλειδί Michelin, τη διάκριση του οδηγού Michelin για ξενοδοχεία. Το ξενοδοχείο λέει ότι ήταν το πρώτο στην Κύπρο, και παλιότερο δεν βρήκαμε. Στα τέλη του 2026 είναι τρία: το The Agora έχει ακόμη το Κλειδί του, και από ένα έχουν το Amyth of Nicosia και το Amara στη Λεμεσό.",
+      "facts": [
+        {
+          "k": "Το πρώτο",
+          "v": "The Agora, Οκτώβριος 2025"
+        },
+        {
+          "k": "Με Κλειδί σήμερα",
+          "v": "Τρία ξενοδοχεία, από ένα Κλειδί"
+        },
+        {
+          "k": "Στον οδηγό",
+          "v": "16 ξενοδοχεία στην Κύπρο"
+        },
+        {
+          "k": "Βαθμίδες",
+          "v": "Ένα, δύο ή τρία Κλειδιά"
+        },
+        {
+          "k": "Νέες λίστες",
+          "v": "Οκτώβριος 2025 και Σεπτέμβριος 2026, οπότε την επόμενη περιμένετέ την το φθινόπωρο του 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "Τι είναι το Κλειδί Michelin",
+          "p": [
+            "Ο οδηγός Michelin είναι γνωστός για τα αστέρια που δίνει σε εστιατόρια. Το Κλειδί είναι η ίδια ιδέα για ένα ξενοδοχείο, και μπορεί να είναι ένα, δύο ή τρία. Οι επιθεωρητές κοιτάζουν πέντε πράγματα: την αρχιτεκτονική και τους εσωτερικούς χώρους, πόσο καλή και σταθερή είναι η εξυπηρέτηση, τον χαρακτήρα του ξενοδοχείου, αν αξίζει την τιμή του, και τη σχέση του με τον τόπο γύρω του.",
+            "Η πρώτη λίστα για όλο τον κόσμο βγήκε στις 8 Οκτωβρίου 2025. Είχε 2.457 ξενοδοχεία."
+          ]
+        },
+        {
+          "h": "Πώς βγήκε πρώτο ένα ξενοδοχείο χωριού",
+          "p": [
+            "Το The Agora άνοιξε τον Δεκέμβριο του 2022 εκεί όπου βρισκόταν μια αγορά του χωριού από τη δεκαετία του 1920. Η αγορά είχε καταρρεύσει, οπότε σχεδόν όλο το κτίριο είναι καινούριο, εκτός από την μπροστινή πύλη. Έχει 18 δωμάτια γύρω από μια αυλή με πισίνα από πράσινο μωσαϊκό, και μένουν εδώ μόνο ενήλικες. Το Κλειδί ήρθε σε λιγότερο από τρία χρόνια από τα εγκαίνια."
+          ]
+        },
+        {
+          "h": "Στον οδηγό, αλλά χωρίς Κλειδί",
+          "p": [
+            "Αυτά τα δύο μπερδεύονται εύκολα. Ο οδηγός διαλέγει ξενοδοχεία και γράφει γι' αυτά, και μόνο μερικά παίρνουν Κλειδί. Από τα 16 ξενοδοχεία της Κύπρου τα 13 δεν έχουν. Ανάμεσά τους είναι το Anassa κοντά στο Λατσί, τα Almyra, Minthis και M Boutique Hotel στην Πάφο και πάνω από αυτήν, το Columbia Beach Resort στο Πισσούρι, το Parklane στη Λεμεσό και το The Landmark στη Λευκωσία."
+          ]
+        }
+      ],
+      "itemsH": "Τρία ξενοδοχεία με Κλειδί και ένα χωρίς",
+      "itemsP": "Αυτή η σελίδα ξεκίνησε από ένα reel από @kipr_ekskursii για το The Agora και το M Boutique Hotel. Τον Δεκέμβριο του 2026 ελέγξαμε και τα τέσσερα στον ιστότοπο του οδηγού Michelin.",
+      "items": {
+        "agora": {
+          "k": "Πάνω Λεύκαρα. Ένα Κλειδί από το 2025",
+          "p": [
+            "Το χωριό είναι γνωστό για τη δαντέλα και το ασήμι του, και το ξενοδοχείο στέκεται εκεί όπου ήταν η αγορά. Μπορείτε να έρθετε χωρίς δωμάτιο: το εστιατόριο Novél και το μπαρ είναι ανοιχτά για όλους. Μια μέρα στην πισίνα κοστίζει 120 € για δύο, και τα χρήματα αυτά τα ξοδεύετε σε φαγητό, ποτά ή μασάζ."
+          ],
+          "chips": [
+            "Μόνο για ενήλικες",
+            "Ημερήσιο πάσο 120 € για δύο"
+          ]
+        },
+        "amyth": {
+          "k": "Παλιά πόλη της Λευκωσίας. Πρώτο Κλειδί το 2026",
+          "p": [
+            "Δέκα δωμάτια σε ένα αρχοντικό της δεκαετίας του 1920, που έμεινε άδειο 25 χρόνια και άνοιξε ξανά τον Μάρτιο του 2025. Οι ζωγραφισμένες οροφές αποκαταστάθηκαν με το χέρι. Για να το δείτε από μέσα, κλείστε τραπέζι στο εστιατόριό του, το Amyth Kouzina."
+          ],
+          "chips": [
+            "10 δωμάτια",
+            "Εστιατόριο για όλους"
+          ]
+        },
+        "amara": {
+          "k": "Λεμεσός, δίπλα στη θάλασσα. Ένα Κλειδί",
+          "p": [
+            "Το μόνο μεγάλο ξενοδοχείο από τα τρία: 207 δωμάτια, όλα με θέα στη θάλασσα. Εδώ είναι το Matsuhisa και το Locatelli, το σπα δέχεται επισκέπτες, και το ξενοδοχείο πουλά μια μέρα στις πισίνες του."
+          ],
+          "chips": [
+            "5 αστέρια",
+            "Ημερήσιο πάσο 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Κάτω Πάφος. Στον οδηγό, χωρίς Κλειδί ακόμη",
+          "p": [
+            "Ξενοδοχείο για ενήλικες με 77 δωμάτια, από το παλιό Daphne Hotel και ένα νέο κτίριο από εμφανές μπετόν. Το 2025 πήρε το Κρατικό Βραβείο Αρχιτεκτονικής. Το ξενοδοχείο γράφει στον ιστότοπό του ότι επιλέχθηκε για τον οδηγό το 2026. Τον Δεκέμβριο του 2026 ο οδηγός δεν έδειχνε Κλειδί γι' αυτό."
+          ],
+          "chips": [
+            "Μόνο για ενήλικες",
+            "Κρατικό βραβείο 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Πώς πάτε χωρίς δωμάτιο",
+          "p": [
+            "Το The Agora και το Amara πουλάνε μια μέρα στην πισίνα· τις τιμές θα τις βρείτε στις σελίδες μας γι' αυτά. Στο Amyth of Nicosia και στο M Boutique Hotel ελάτε για φαγητό, γιατί τα εστιατόριά τους δέχονται κόσμο απ' έξω. Παντού κλείστε από πριν, προπάντων για Σαββατοκύριακο."
+          ]
+        }
+      ],
+      "photosText": "Το reel για ξενοδοχεία της Κύπρου που ξεχώρισε ο οδηγός Michelin.",
+      "posts": {
+        "DUH_2EgDLaH": "Δύο ξενοδοχεία στον οδηγό Michelin, από @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Ποιο ξενοδοχείο στην Κύπρο πήρε πρώτο Κλειδί Michelin;",
+          "a": "Το The Agora στα Πάνω Λεύκαρα, τον Οκτώβριο του 2025. Το λέει το ίδιο το ξενοδοχείο, και παλιότερο Κλειδί στην Κύπρο δεν βρήκαμε."
+        },
+        {
+          "q": "Πόσα ξενοδοχεία στην Κύπρο έχουν Κλειδί Michelin;",
+          "a": "Τρία τον Δεκέμβριο του 2026: το The Agora, το Amyth of Nicosia και το Amara. Το καθένα έχει ένα Κλειδί. Κανένα ξενοδοχείο στην Κύπρο δεν έχει δύο ή τρία."
+        },
+        {
+          "q": "Είναι το Κλειδί Michelin το ίδιο με το αστέρι Michelin;",
+          "a": "Όχι. Τα αστέρια είναι για την κουζίνα ενός εστιατορίου, τα Κλειδιά για τη διαμονή σε ένα ξενοδοχείο."
+        },
+        {
+          "q": "Έχει Κλειδί το M Boutique Hotel στην Πάφο;",
+          "a": "Τον Δεκέμβριο του 2026 όχι. Είναι ένα από τα ξενοδοχεία που διάλεξε ο οδηγός."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Отели Michelin",
+      "h1": "Первый отель Кипра с ключом Michelin",
+      "seoTitle": "Отели Кипра с ключом Michelin: первым был The Agora",
+      "desc": "The Agora в Лефкаре первым на Кипре получил ключ Michelin. У каких трёх отелей он есть сейчас, что он значит и как зайти туда без номера.",
+      "kicker": "Первым был The Agora в Лефкаре. Сейчас таких отелей три",
+      "lead": "В октябре 2025 года The Agora, маленький отель в деревне Пано-Лефкара, получил ключ Michelin — награду, которую гид Michelin даёт отелям. Отель говорит, что стал первым на Кипре, и более ранних ключей мы не нашли. К концу 2026 года таких отелей три: у The Agora ключ остался, и по одному есть у Amyth of Nicosia и у Amara в Лимасоле.",
+      "facts": [
+        {
+          "k": "Первый",
+          "v": "The Agora, октябрь 2025 года"
+        },
+        {
+          "k": "Сейчас с ключом",
+          "v": "Три отеля, у каждого по одному"
+        },
+        {
+          "k": "В гиде",
+          "v": "16 отелей Кипра"
+        },
+        {
+          "k": "Уровни",
+          "v": "Один, два или три ключа"
+        },
+        {
+          "k": "Новые списки",
+          "v": "Октябрь 2025 и сентябрь 2026 года, так что следующего ждите осенью 2027 года"
+        }
+      ],
+      "body": [
+        {
+          "h": "Что такое ключ Michelin",
+          "p": [
+            "Гид Michelin известен звёздами, которые он даёт ресторанам. Ключ — то же самое, только для отеля, и ключей бывает один, два или три. Инспекторы смотрят на пять вещей: архитектуру и интерьеры, качество и стабильность сервиса, характер отеля, стоит ли он своих денег и как он связан с местом вокруг.",
+            "Первый список для всего мира вышел 8 октября 2025 года. В нём было 2457 отелей."
+          ]
+        },
+        {
+          "h": "Как первым стал отель в деревне",
+          "p": [
+            "The Agora открылся в декабре 2022 года на месте деревенского рынка 1920-х годов. Рынок обрушился, поэтому почти всё здание новое, кроме парадных ворот. В отеле 18 номеров вокруг двора с бассейном из зелёного терраццо, и живут здесь только взрослые. Ключ он получил меньше чем через три года после открытия."
+          ]
+        },
+        {
+          "h": "В гиде, но без ключа",
+          "p": [
+            "Эти две вещи легко перепутать. Гид отбирает отели и пишет о них, но ключ получают лишь некоторые. Из 16 отелей Кипра у 13 ключа нет. Среди них Anassa рядом с Латчи, Almyra, Minthis и M Boutique Hotel в Пафосе и над ним, Columbia Beach Resort в Писсури, Parklane в Лимасоле и The Landmark в Никосии."
+          ]
+        }
+      ],
+      "itemsH": "Три отеля с ключом и один без",
+      "itemsP": "Эта страница началась с рилса @kipr_ekskursii о The Agora и M Boutique Hotel. В декабре 2026 года мы нашли все четыре отеля на сайте гида Michelin.",
+      "items": {
+        "agora": {
+          "k": "Пано-Лефкара. Один ключ с 2025 года",
+          "p": [
+            "Деревня известна кружевом и серебром, а отель стоит там, где был её рынок. Приехать можно и без номера: ресторан Novél и бар открыты для всех. День у бассейна стоит 120 € на двоих, и эти деньги вы тратите на еду, напитки или массаж."
+          ],
+          "chips": [
+            "Только для взрослых",
+            "Дневной пропуск 120 € на двоих"
+          ]
+        },
+        "amyth": {
+          "k": "Старый город Никосии. Первый ключ в 2026 году",
+          "p": [
+            "Десять номеров в особняке 1920-х годов, который пустовал 25 лет и снова открылся в марте 2025 года. Расписные потолки восстановили вручную. Чтобы заглянуть внутрь, забронируйте столик в его ресторане Amyth Kouzina."
+          ],
+          "chips": [
+            "10 номеров",
+            "Ресторан для всех"
+          ]
+        },
+        "amara": {
+          "k": "Лимасол, у моря. Один ключ",
+          "p": [
+            "Единственный большой отель из трёх: 207 номеров, все с видом на море. Здесь работают Matsuhisa и Locatelli, спа принимает гостей со стороны, а ещё отель продаёт день у бассейнов."
+          ],
+          "chips": [
+            "5 звёзд",
+            "Дневной пропуск 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Като-Пафос. В гиде есть, ключа пока нет",
+          "p": [
+            "Отель для взрослых на 77 номеров, который собрали из старого Daphne Hotel и нового корпуса из необработанного бетона. В 2025 году он получил Государственную премию по архитектуре. На своём сайте отель пишет, что в 2026 году его отобрали в гид. В декабре 2026 года ключа у него в гиде не было."
+          ],
+          "chips": [
+            "Только для взрослых",
+            "Госпремия 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Как зайти без номера",
+          "p": [
+            "The Agora и Amara продают день у бассейна; цены есть на наших страницах о них. В Amyth of Nicosia и M Boutique Hotel приходите поесть: их рестораны принимают гостей со стороны. Везде бронируйте заранее, прежде всего на выходные."
+          ]
+        }
+      ],
+      "photosText": "Рилс об отелях Кипра, которые отметил Michelin.",
+      "posts": {
+        "DUH_2EgDLaH": "Два отеля из гида Michelin, от @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Какой отель на Кипре первым получил ключ Michelin?",
+          "a": "The Agora в Пано-Лефкаре, в октябре 2025 года. Так говорит сам отель, и более раннего ключа на Кипре мы не нашли."
+        },
+        {
+          "q": "У скольких отелей Кипра есть ключ Michelin?",
+          "a": "В декабре 2026 года у трёх: The Agora, Amyth of Nicosia и Amara. У каждого один ключ. Двух или трёх нет ни у одного отеля на Кипре."
+        },
+        {
+          "q": "Ключ Michelin и звезда Michelin — это одно и то же?",
+          "a": "Нет. Звёзды дают за кухню ресторана, ключи — за то, каково жить в отеле."
+        },
+        {
+          "q": "Есть ли ключ у M Boutique Hotel в Пафосе?",
+          "a": "В декабре 2026 года нет. Это один из отелей, отобранных в гид."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מלונות מישלן",
+      "h1": "המלון הראשון בקפריסין עם מפתח מישלן",
+      "seoTitle": "מלונות עם מפתח מישלן בקפריסין: The Agora היה הראשון",
+      "desc": "The Agora בלפקרה היה המלון הראשון בקפריסין עם מפתח מישלן. לאילו שלושה מלונות יש מפתח היום, מה הוא אומר ואיך מבקרים בלי להזמין חדר.",
+      "kicker": "The Agora בלפקרה היה הראשון. עכשיו יש שלושה",
+      "lead": "באוקטובר 2025 קיבל The Agora, מלון קטן בכפר פאנו לפקרה, מפתח מישלן, הפרס של מדריך מישלן למלונות. לדברי המלון הוא היה הראשון בקפריסין, ואנחנו לא מצאנו מפתח מוקדם יותר. בסוף 2026 יש שלושה: ל־The Agora עדיין יש המפתח שלו, ול־Amyth of Nicosia ול־Amara בלימסול יש מפתח אחד לכל אחד.",
+      "facts": [
+        {
+          "k": "הראשון",
+          "v": "The Agora, אוקטובר 2025"
+        },
+        {
+          "k": "עם מפתח היום",
+          "v": "שלושה מלונות, מפתח אחד לכל אחד"
+        },
+        {
+          "k": "במדריך",
+          "v": "16 מלונות בקפריסין"
+        },
+        {
+          "k": "דרגות",
+          "v": "מפתח אחד, שניים או שלושה"
+        },
+        {
+          "k": "רשימות חדשות",
+          "v": "אוקטובר 2025 וספטמבר 2026, אז חפשו את הבאה בסתיו 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "מה זה מפתח מישלן",
+          "p": [
+            "מדריך מישלן ידוע בכוכבים שהוא נותן למסעדות. מפתח הוא אותו רעיון, רק למלון, ואפשר לקבל אחד, שניים או שלושה. המבקרים של המדריך בוחנים חמישה דברים: האדריכלות ועיצוב הפנים, כמה השירות טוב ויציב, האופי של המלון, אם הוא שווה את מחירו והקשר שלו למקום שסביבו.",
+            "הרשימה הראשונה לעולם כולו פורסמה ב־8 באוקטובר 2025. היו בה 2,457 מלונות."
+          ]
+        },
+        {
+          "h": "איך מלון בכפר הגיע ראשון",
+          "p": [
+            "The Agora נפתח בדצמבר 2022 במקום שבו עמד שוק כפרי משנות ה־1920. השוק התמוטט, ולכן כמעט כל הבניין חדש, חוץ מהשער הקדמי. יש בו 18 חדרים סביב חצר עם בריכת טרצו ירוקה, ומתארחים בו רק מבוגרים. המפתח הגיע פחות משלוש שנים אחרי הפתיחה."
+          ]
+        },
+        {
+          "h": "במדריך, אבל בלי מפתח",
+          "p": [
+            "קל להתבלבל בין שני הדברים. המדריך בוחר מלונות וכותב עליהם, ורק חלק מהם מקבלים מפתח. מתוך 16 המלונות בקפריסין, ל־13 אין. ביניהם Anassa ליד לאצ'י, Almyra, Minthis ו־M Boutique Hotel בפאפוס ומעליה, Columbia Beach Resort בפיסורי, Parklane בלימסול ו־The Landmark בניקוסיה."
+          ]
+        }
+      ],
+      "itemsH": "שלושה מלונות עם מפתח, ואחד בלי",
+      "itemsP": "העמוד הזה התחיל מריל מאת @kipr_ekskursii על The Agora ועל M Boutique Hotel. בדצמבר 2026 בדקנו את כל הארבעה באתר של מדריך מישלן.",
+      "items": {
+        "agora": {
+          "k": "פאנו לפקרה. מפתח אחד מאז 2025",
+          "p": [
+            "הכפר ידוע בתחרה ובכלי הכסף שלו, והמלון עומד במקום שבו היה השוק. אפשר לבוא גם בלי חדר: המסעדה Novél והבר פתוחים לכולם. יום בבריכה עולה €120 לשניים, ואת הסכום הזה מנצלים לאוכל, לשתייה או לעיסוי."
+          ],
+          "chips": [
+            "למבוגרים בלבד",
+            "כרטיס יומי €120 לשניים"
+          ]
+        },
+        "amyth": {
+          "k": "העיר העתיקה של ניקוסיה. מפתח ראשון ב־2026",
+          "p": [
+            "עשרה חדרים בבית מידות משנות ה־1920, שעמד ריק 25 שנה ונפתח שוב במרץ 2025. התקרות המצוירות שוחזרו בעבודת יד. כדי להציץ פנימה, הזמינו שולחן במסעדה של המלון, Amyth Kouzina."
+          ],
+          "chips": [
+            "10 חדרים",
+            "מסעדה פתוחה לכולם"
+          ]
+        },
+        "amara": {
+          "k": "לימסול, על הים. מפתח אחד",
+          "p": [
+            "המלון הגדול היחיד מבין השלושה: 207 חדרים, כולם עם נוף לים. כאן נמצאות Matsuhisa ו־Locatelli, הספא מקבל מבקרים, והמלון מוכר יום בבריכות שלו."
+          ],
+          "chips": [
+            "5 כוכבים",
+            "כרטיס יומי €95"
+          ]
+        },
+        "m-boutique": {
+          "k": "קאטו פאפוס. במדריך, עדיין בלי מפתח",
+          "p": [
+            "מלון למבוגרים עם 77 חדרים, שנוצר מה־Daphne Hotel הישן ומבניין חדש מבטון חשוף. ב־2025 הוא זכה בפרס המדינה לאדריכלות. באתר שלו כתוב שהוא נבחר למדריך ב־2026. בדצמבר 2026 לא הופיע במדריך מפתח לידו."
+          ],
+          "chips": [
+            "למבוגרים בלבד",
+            "פרס המדינה 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "איך מבקרים בלי חדר",
+          "p": [
+            "The Agora ו־Amara מוכרים יום בבריכה; המחירים נמצאים בעמודים שלנו עליהם. ל־Amyth of Nicosia ול־M Boutique Hotel בואו לאכול, כי המסעדות שלהם מקבלות אורחים מבחוץ. בכל המקומות הזמינו מראש, ובעיקר לסוף שבוע."
+          ]
+        }
+      ],
+      "photosText": "הריל על מלונות בקפריסין שמדריך מישלן שם לב אליהם.",
+      "posts": {
+        "DUH_2EgDLaH": "שני מלונות ממדריך מישלן, מאת @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "איזה מלון בקפריסין היה הראשון שקיבל מפתח מישלן?",
+          "a": "The Agora בפאנו לפקרה, באוקטובר 2025. כך אומר המלון עצמו, ואנחנו לא מצאנו מפתח מוקדם יותר בקפריסין."
+        },
+        {
+          "q": "לכמה מלונות בקפריסין יש מפתח מישלן?",
+          "a": "לשלושה, בדצמבר 2026: The Agora, Amyth of Nicosia ו־Amara. לכל אחד מהם יש מפתח אחד. אין בקפריסין מלון עם שניים או שלושה."
+        },
+        {
+          "q": "מפתח מישלן וכוכב מישלן הם אותו דבר?",
+          "a": "לא. כוכבים ניתנים על הבישול במסעדה, מפתחות על האירוח במלון."
+        },
+        {
+          "q": "ל־M Boutique Hotel בפאפוס יש מפתח?",
+          "a": "בדצמבר 2026 לא. הוא אחד המלונות שנבחרו למדריך."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Hotele z Michelin",
+      "h1": "Pierwszy hotel na Cyprze z Kluczem Michelin",
+      "seoTitle": "Klucz Michelin na Cyprze: The Agora była pierwsza",
+      "desc": "The Agora w Lefkarze była pierwszym hotelem na Cyprze z Kluczem Michelin. Które trzy hotele mają go teraz, co oznacza i jak je odwiedzić bez noclegu.",
+      "kicker": "The Agora w Lefkarze była pierwsza. Teraz są trzy",
+      "lead": "W październiku 2025 roku The Agora, mały hotel we wsi Pano Lefkara, otrzymała Klucz Michelin, wyróżnienie Przewodnika Michelin dla hoteli. Hotel podaje, że był pierwszy na Cyprze, a my nie znaleźliśmy wcześniejszego. Pod koniec 2026 roku są trzy: The Agora nadal ma swój Klucz, a po jednym mają też Amyth of Nicosia i Amara w Limassolu.",
+      "facts": [
+        {
+          "k": "Pierwszy",
+          "v": "The Agora, październik 2025"
+        },
+        {
+          "k": "Teraz z Kluczem",
+          "v": "Trzy hotele, każdy ma jeden Klucz"
+        },
+        {
+          "k": "W Przewodniku",
+          "v": "16 hoteli na Cyprze"
+        },
+        {
+          "k": "Poziomy",
+          "v": "Jeden, dwa albo trzy Klucze"
+        },
+        {
+          "k": "Nowe listy",
+          "v": "Październik 2025 i wrzesień 2026, więc następnej wypatruj jesienią 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "Co to jest Klucz Michelin",
+          "p": [
+            "Przewodnik Michelin znany jest z gwiazdek, które przyznaje restauracjom. Klucz to ten sam pomysł, tylko dla hoteli: można dostać jeden, dwa albo trzy. Inspektorzy patrzą na pięć rzeczy: architekturę i wnętrza, jakość i równy poziom obsługi, charakter hotelu, to, czy jest wart swojej ceny, i jego związek z okolicą.",
+            "Pierwsza lista dla całego świata ukazała się 8 października 2025 roku. Było na niej 2457 hoteli."
+          ]
+        },
+        {
+          "h": "Jak pierwszy został hotel na wsi",
+          "p": [
+            "The Agora otworzyła się w grudniu 2022 roku w miejscu wiejskiego targu z lat 20. XX wieku. Targ się zawalił, więc prawie cały budynek jest nowy, oprócz frontowej bramy. Wokół dziedzińca z basenem z zielonego lastryko jest 18 pokoi, a nocują tu tylko dorośli. Klucz przyszedł niecałe trzy lata po otwarciu."
+          ]
+        },
+        {
+          "h": "W Przewodniku, ale bez Klucza",
+          "p": [
+            "Te dwie rzeczy łatwo pomylić. Przewodnik wybiera hotele i pisze o nich, a Klucz dostają tylko niektóre. Z 16 hoteli na Cyprze 13 go nie ma. Są wśród nich Anassa koło Latchi, Almyra, Minthis i M Boutique Hotel w Pafos i nad miastem, Columbia Beach Resort w Pissouri, Parklane w Limassolu i The Landmark w Nikozji."
+          ]
+        }
+      ],
+      "itemsH": "Trzy hotele z Kluczem i jeden bez niego",
+      "itemsP": "Ta strona zaczęła się od rolki @kipr_ekskursii o The Agora i M Boutique Hotel. W grudniu 2026 roku sprawdziliśmy wszystkie cztery hotele na stronie Przewodnika Michelin.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. Jeden Klucz od 2025 roku",
+          "p": [
+            "Wieś słynie z koronek i srebra, a hotel stoi tam, gdzie był jej targ. Można przyjść bez noclegu: restauracja Novél i bar są otwarte dla wszystkich. Dzień przy basenie kosztuje 120 € za dwie osoby, a tę kwotę wydajesz na jedzenie, napoje albo masaż."
+          ],
+          "chips": [
+            "Tylko dla dorosłych",
+            "Karnet dzienny 120 € za dwoje"
+          ]
+        },
+        "amyth": {
+          "k": "Stare miasto w Nikozji. Pierwszy Klucz w 2026 roku",
+          "p": [
+            "Dziesięć pokoi w rezydencji z lat 20. XX wieku, która przez 25 lat stała pusta i znów otworzyła się w marcu 2025 roku. Malowane sufity odnowiono ręcznie. Żeby zajrzeć do środka, zarezerwuj stolik w hotelowej restauracji Amyth Kouzina."
+          ],
+          "chips": [
+            "10 pokoi",
+            "Restauracja dla wszystkich"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, nad morzem. Jeden Klucz",
+          "p": [
+            "Jedyny duży hotel z całej trójki: 207 pokoi, wszystkie z widokiem na morze. Są tu Matsuhisa i Locatelli, spa przyjmuje gości z zewnątrz, a hotel sprzedaje dzień przy basenach."
+          ],
+          "chips": [
+            "5 gwiazdek",
+            "Karnet dzienny 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Pafos. W Przewodniku, na razie bez Klucza",
+          "p": [
+            "Hotel dla dorosłych z 77 pokojami, który powstał z dawnego Daphne Hotel i nowego budynku z surowego betonu. W 2025 roku dostał Państwową Nagrodę Architektoniczną. Hotel pisze na swojej stronie, że w 2026 roku wybrano go do Przewodnika. W grudniu 2026 roku Przewodnik nie pokazywał przy nim Klucza."
+          ],
+          "chips": [
+            "Tylko dla dorosłych",
+            "Nagroda państwowa 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Jak odwiedzić je bez noclegu",
+          "p": [
+            "The Agora i Amara sprzedają dzień przy basenie; ceny są na naszych stronach o tych hotelach. Do Amyth of Nicosia i M Boutique Hotel przyjdź coś zjeść, bo ich restauracje przyjmują gości z zewnątrz. Wszędzie rezerwuj z wyprzedzeniem, zwłaszcza na weekend."
+          ]
+        }
+      ],
+      "photosText": "Rolka o hotelach na Cyprze zauważonych przez Michelin.",
+      "posts": {
+        "DUH_2EgDLaH": "Dwa hotele z Przewodnika Michelin – @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Który hotel na Cyprze jako pierwszy dostał Klucz Michelin?",
+          "a": "The Agora w Pano Lefkara, w październiku 2025 roku. Tak podaje sam hotel, a my nie znaleźliśmy na Cyprze wcześniejszego Klucza."
+        },
+        {
+          "q": "Ile hoteli na Cyprze ma Klucz Michelin?",
+          "a": "W grudniu 2026 roku trzy: The Agora, Amyth of Nicosia i Amara. Każdy ma jeden Klucz. Żaden hotel na Cyprze nie ma dwóch ani trzech."
+        },
+        {
+          "q": "Czy Klucz Michelin to to samo co gwiazdka Michelin?",
+          "a": "Nie. Gwiazdki są za kuchnię restauracji, a Klucze za pobyt w hotelu."
+        },
+        {
+          "q": "Czy M Boutique Hotel w Pafos ma Klucz?",
+          "a": "W grudniu 2026 roku nie. Jest jednym z hoteli wybranych do Przewodnika."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Michelin-Hotels",
+      "h1": "Das erste Hotel auf Zypern mit einem Michelin Key",
+      "seoTitle": "Michelin Key auf Zypern: The Agora war das erste Hotel",
+      "desc": "The Agora in Lefkara war das erste Hotel auf Zypern mit einem Michelin Key. Welche drei heute einen haben, was er bedeutet und wie man ohne Zimmer hineinkommt.",
+      "kicker": "The Agora in Lefkara war das erste. Inzwischen sind es drei",
+      "lead": "Im Oktober 2025 bekam The Agora, ein kleines Hotel im Dorf Pano Lefkara, einen Michelin Key, die Hotelauszeichnung des Guide Michelin. Das Hotel sagt, es sei das erste auf Zypern gewesen, und wir haben kein früheres gefunden. Ende 2026 sind es drei: The Agora hat seinen Key noch immer, und Amyth of Nicosia und Amara in Limassol haben je einen.",
+      "facts": [
+        {
+          "k": "Das erste",
+          "v": "The Agora, Oktober 2025"
+        },
+        {
+          "k": "Heute mit Key",
+          "v": "Drei Hotels, je ein Key"
+        },
+        {
+          "k": "Im Guide",
+          "v": "16 Hotels auf Zypern"
+        },
+        {
+          "k": "Stufen",
+          "v": "Ein, zwei oder drei Keys"
+        },
+        {
+          "k": "Neue Listen",
+          "v": "Oktober 2025 und September 2026, die nächste ist also im Herbst 2027 zu erwarten"
+        }
+      ],
+      "body": [
+        {
+          "h": "Was ein Michelin Key ist",
+          "p": [
+            "Den Guide Michelin kennt man für die Sterne, die er an Restaurants vergibt. Ein Key ist dasselbe für ein Hotel, und es gibt einen, zwei oder drei davon. Geprüft werden fünf Dinge: Architektur und Innenräume, wie gut und beständig der Service ist, der Charakter des Hotels, ob es seinen Preis wert ist und wie es mit dem Ort ringsum verbunden ist.",
+            "Die erste Liste für die ganze Welt erschien am 8. Oktober 2025. Darauf standen 2.457 Hotels."
+          ]
+        },
+        {
+          "h": "Wie ein Dorfhotel das erste wurde",
+          "p": [
+            "The Agora eröffnete im Dezember 2022 dort, wo in den 1920er-Jahren der Dorfmarkt war. Der Markt war eingestürzt, deshalb ist fast das ganze Gebäude neu, nur das Eingangstor nicht. 18 Zimmer liegen um einen Innenhof mit einem Pool aus grünem Terrazzo, und hier übernachten nur Erwachsene. Der Key kam weniger als drei Jahre nach der Eröffnung."
+          ]
+        },
+        {
+          "h": "Im Guide, aber ohne Key",
+          "p": [
+            "Beides verwechselt man leicht. Der Guide wählt Hotels aus und schreibt über sie, und nur einige davon bekommen einen Key. Von den 16 Hotels auf Zypern haben 13 keinen. Dazu gehören Anassa bei Latchi, Almyra, Minthis und M Boutique Hotel in und oberhalb von Paphos, Columbia Beach Resort in Pissouri, Parklane in Limassol und The Landmark in Nikosia."
+          ]
+        }
+      ],
+      "itemsH": "Drei Hotels mit Key und eines ohne",
+      "itemsP": "Am Anfang dieser Seite stand ein Reel von @kipr_ekskursii über The Agora und das M Boutique Hotel. Im Dezember 2026 haben wir alle vier auf der Website des Guide Michelin nachgeschlagen.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. Ein Key seit 2025",
+          "p": [
+            "Das Dorf ist für Spitze und Silber bekannt, und das Hotel steht dort, wo sein Markt war. Man kann auch ohne Zimmer kommen: Das Restaurant Novél und die Bar sind für alle offen. Ein Tag am Pool kostet 120 € für zwei, und dieses Geld gibt man für Essen, Getränke oder eine Massage aus."
+          ],
+          "chips": [
+            "Nur für Erwachsene",
+            "Day Pass 120 € für zwei"
+          ]
+        },
+        "amyth": {
+          "k": "Altstadt von Nikosia. Erster Key 2026",
+          "p": [
+            "Zehn Zimmer in einer Stadtvilla aus den 1920er-Jahren, die 25 Jahre leer stand und im März 2025 wieder öffnete. Die bemalten Decken wurden von Hand restauriert. Wer hineinschauen möchte, reserviert einen Tisch im Restaurant des Hotels, Amyth Kouzina."
+          ],
+          "chips": [
+            "10 Zimmer",
+            "Restaurant für alle"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, am Meer. Ein Key",
+          "p": [
+            "Das einzige große Hotel der drei: 207 Zimmer, alle mit Meerblick. Hier sind Matsuhisa und Locatelli, das Spa nimmt Besucher, und das Hotel verkauft einen Tag an seinen Pools."
+          ],
+          "chips": [
+            "5 Sterne",
+            "Day Pass 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. Im Guide, noch kein Key",
+          "p": [
+            "Ein Hotel für Erwachsene mit 77 Zimmern, entstanden aus dem alten Daphne Hotel und einem Neubau aus Sichtbeton. 2025 gewann es den Staatspreis für Architektur. Auf seiner Website schreibt das Hotel, dass es 2026 in den Guide aufgenommen wurde. Im Dezember 2026 zeigte der Guide keinen Key dafür."
+          ],
+          "chips": [
+            "Nur für Erwachsene",
+            "Staatspreis 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Hineinkommen ohne Zimmer",
+          "p": [
+            "The Agora und Amara verkaufen einen Tag am Pool; die Preise stehen auf unseren Seiten über die beiden. Ins Amyth of Nicosia und ins M Boutique Hotel geht man zum Essen, denn ihre Restaurants nehmen Gäste von außerhalb. Überall vorher reservieren, vor allem fürs Wochenende."
+          ]
+        }
+      ],
+      "photosText": "Das Reel über Hotels auf Zypern, die Michelin aufgefallen sind.",
+      "posts": {
+        "DUH_2EgDLaH": "Zwei Hotels im Guide Michelin, von @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Welches Hotel auf Zypern bekam als erstes einen Michelin Key?",
+          "a": "The Agora in Pano Lefkara, im Oktober 2025. Das sagt das Hotel selbst, und einen früheren Key auf Zypern haben wir nicht gefunden."
+        },
+        {
+          "q": "Wie viele Hotels auf Zypern haben einen Michelin Key?",
+          "a": "Drei im Dezember 2026: The Agora, Amyth of Nicosia und Amara. Jedes hat einen Key. Zwei oder drei Keys hat kein Hotel auf Zypern."
+        },
+        {
+          "q": "Ist ein Michelin Key dasselbe wie ein Michelin-Stern?",
+          "a": "Nein. Sterne gibt es für die Küche eines Restaurants, Keys für den Aufenthalt in einem Hotel."
+        },
+        {
+          "q": "Hat das M Boutique Hotel in Paphos einen Key?",
+          "a": "Im Dezember 2026 nicht. Es gehört zu den Hotels, die für den Guide ausgewählt wurden."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Michelinhotell",
+      "h1": "Det första hotellet på Cypern med en Michelin Key",
+      "seoTitle": "Hotell med Michelin Key på Cypern: The Agora var först",
+      "desc": "The Agora i Lefkara var det första hotellet på Cypern med en Michelin Key. Vilka tre hotell som har en nu, vad den betyder och hur du kommer in utan rum.",
+      "kicker": "The Agora i Lefkara var först. Nu är de tre",
+      "lead": "I oktober 2025 fick The Agora, ett litet hotell i byn Pano Lefkara, en Michelin Key, Michelinguidens utmärkelse för hotell. Hotellet säger att det var det första på Cypern, och vi hittade inget tidigare. I slutet av 2026 är de tre: The Agora har kvar sin Key, och Amyth of Nicosia och Amara i Limassol har en var.",
+      "facts": [
+        {
+          "k": "Först",
+          "v": "The Agora, oktober 2025"
+        },
+        {
+          "k": "Har en Key nu",
+          "v": "Tre hotell, en Key var"
+        },
+        {
+          "k": "Med i guiden",
+          "v": "16 hotell på Cypern"
+        },
+        {
+          "k": "Nivåer",
+          "v": "En, två eller tre Keys"
+        },
+        {
+          "k": "Nya listor",
+          "v": "Oktober 2025 och september 2026, så håll utkik efter nästa hösten 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "Vad en Michelin Key är",
+          "p": [
+            "Michelinguiden är känd för stjärnorna som den ger till restauranger. En Key är samma idé för hotell, och det finns en, två eller tre av dem. Inspektörerna tittar på fem saker: arkitektur och inredning, hur bra och jämn servicen är, hotellets karaktär, om det är värt sitt pris och dess koppling till platsen runt omkring.",
+            "Den första listan för hela världen kom den 8 oktober 2025. På den fanns 2 457 hotell."
+          ]
+        },
+        {
+          "h": "Så kom ett byhotell först",
+          "p": [
+            "The Agora öppnade i december 2022 på platsen för en bymarknad från 1920-talet. Marknaden hade rasat, så nästan hela byggnaden är ny, utom porten på framsidan. Det finns 18 rum runt en innergård med en pool i grön terrazzo, och bara vuxna bor här. Utmärkelsen kom mindre än tre år efter öppningen."
+          ]
+        },
+        {
+          "h": "Med i guiden, men utan Key",
+          "p": [
+            "De här två sakerna är lätta att blanda ihop. Guiden väljer ut hotell och skriver om dem, och bara några av dem får en Key. Av de 16 hotellen på Cypern har 13 ingen. Bland dem finns Anassa nära Latchi, Almyra, Minthis och M Boutique Hotel i och ovanför Pafos, Columbia Beach Resort i Pissouri, Parklane i Limassol och The Landmark i Nicosia."
+          ]
+        }
+      ],
+      "itemsH": "Tre hotell med en Key, och ett utan",
+      "itemsP": "Den här sidan började med en reel av @kipr_ekskursii om The Agora och M Boutique Hotel. I december 2026 slog vi upp alla fyra på Michelinguidens webbplats.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. En Key sedan 2025",
+          "p": [
+            "Byn är känd för sina spetsar och sitt silver, och hotellet står där marknaden låg. Du kan komma hit utan rum: restaurangen Novél och baren är öppna för alla. En dag vid poolen kostar 120 € för två, och de pengarna använder ni till mat, dryck eller massage."
+          ],
+          "chips": [
+            "Bara för vuxna",
+            "Dagspass 120 € för två"
+          ]
+        },
+        "amyth": {
+          "k": "Gamla stan i Nicosia. Första Key 2026",
+          "p": [
+            "Tio rum i ett herrskapshus från 1920-talet som stod tomt i 25 år och öppnade igen i mars 2025. De målade innertaken restaurerades för hand. Vill du se insidan, boka bord på hotellets restaurang, Amyth Kouzina."
+          ],
+          "chips": [
+            "10 rum",
+            "Restaurang för alla"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, vid havet. En Key",
+          "p": [
+            "Det enda stora hotellet av de tre: 207 rum, alla med havsutsikt. Här finns Matsuhisa och Locatelli, spat tar emot besökare, och hotellet säljer en dag vid sina pooler."
+          ],
+          "chips": [
+            "5 stjärnor",
+            "Dagspass 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Pafos. Med i guiden, ingen Key än",
+          "p": [
+            "Ett hotell för vuxna med 77 rum, skapat av det gamla Daphne Hotel och en ny byggnad i rå betong. Det fick det statliga arkitekturpriset 2025. Hotellet skriver på sin webbplats att det valdes ut till guiden 2026. I december 2026 visade guiden ingen Key för det."
+          ],
+          "chips": [
+            "Bara för vuxna",
+            "Statligt pris 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Så besöker du hotellen utan rum",
+          "p": [
+            "The Agora och Amara säljer en dag vid poolen; priserna finns på våra sidor om dem. Till Amyth of Nicosia och M Boutique Hotel kommer du för att äta, eftersom restaurangerna där tar emot gäster utifrån. Boka i förväg överallt, framför allt till en helg."
+          ]
+        }
+      ],
+      "photosText": "Reelen om hotell på Cypern som Michelin har uppmärksammat.",
+      "posts": {
+        "DUH_2EgDLaH": "Två hotell i Michelinguiden, av @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Vilket hotell på Cypern var först med att få en Michelin Key?",
+          "a": "The Agora i Pano Lefkara, i oktober 2025. Hotellet säger det självt, och vi hittade ingen tidigare Key på Cypern."
+        },
+        {
+          "q": "Hur många hotell på Cypern har en Michelin Key?",
+          "a": "Tre i december 2026: The Agora, Amyth of Nicosia och Amara. Vart och ett har en Key. Inget hotell på Cypern har två eller tre."
+        },
+        {
+          "q": "Är en Michelin Key samma sak som en Michelinstjärna?",
+          "a": "Nej. Stjärnor ges för matlagningen på en restaurang, Keys för vistelsen på ett hotell."
+        },
+        {
+          "q": "Har M Boutique Hotel i Pafos en Key?",
+          "a": "Inte i december 2026. Det är ett av hotellen som har valts ut till guiden."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Hoteluri Michelin",
+      "h1": "Primul hotel din Cipru cu o Cheie Michelin",
+      "seoTitle": "Cheie Michelin în Cipru: primul hotel a fost The Agora",
+      "desc": "The Agora din Lefkara a fost primul hotel din Cipru cu o Cheie Michelin. Ce trei hoteluri au acum una, ce înseamnă și cum le vizitezi fără cameră.",
+      "kicker": "The Agora din Lefkara a fost primul. Acum sunt trei",
+      "lead": "În octombrie 2025, The Agora, un hotel mic din satul Pano Lefkara, a primit o Cheie Michelin, distincția Ghidului Michelin pentru hoteluri. Hotelul spune că a fost prima din Cipru, iar noi nu am găsit una mai veche. La sfârșitul lui 2026 sunt trei: The Agora și-a păstrat Cheia, iar Amyth of Nicosia și Amara din Limassol au câte una.",
+      "facts": [
+        {
+          "k": "Primul",
+          "v": "The Agora, octombrie 2025"
+        },
+        {
+          "k": "Cu o Cheie acum",
+          "v": "Trei hoteluri, câte o Cheie fiecare"
+        },
+        {
+          "k": "În Ghid",
+          "v": "16 hoteluri din Cipru"
+        },
+        {
+          "k": "Niveluri",
+          "v": "Una, două sau trei Chei"
+        },
+        {
+          "k": "Liste noi",
+          "v": "Octombrie 2025 și septembrie 2026, așa că următoarea caut-o în toamna lui 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ce este o Cheie Michelin",
+          "p": [
+            "Ghidul Michelin e cunoscut pentru stelele pe care le dă restaurantelor. O Cheie e aceeași idee pentru hoteluri: un hotel poate avea una, două sau trei. Inspectorii se uită la cinci lucruri: arhitectura și interioarele, cât de bun și de constant e serviciul, personalitatea hotelului, dacă merită prețul și legătura lui cu locul din jur.",
+            "Prima listă pentru întreaga lume a apărut pe 8 octombrie 2025. Pe ea erau 2.457 de hoteluri."
+          ]
+        },
+        {
+          "h": "Cum a ajuns primul un hotel de sat",
+          "p": [
+            "The Agora s-a deschis în decembrie 2022, pe locul unei piețe de sat din anii 1920. Piața se prăbușise, așa că aproape toată clădirea e nouă, în afară de poarta din față. Sunt 18 camere în jurul unei curți cu o piscină din terrazzo verde, iar aici stau doar adulți. Cheia a venit la mai puțin de trei ani de la deschidere."
+          ]
+        },
+        {
+          "h": "În Ghid, dar fără Cheie",
+          "p": [
+            "Cele două lucruri se încurcă ușor. Ghidul alege hoteluri și scrie despre ele, dar numai unele primesc o Cheie. Dintre cele 16 hoteluri din Cipru, 13 nu au niciuna. Printre ele sunt Anassa, lângă Latchi, Almyra, Minthis și M Boutique Hotel, în Paphos și pe dealurile de deasupra lui, Columbia Beach Resort din Pissouri, Parklane din Limassol și The Landmark din Nicosia."
+          ]
+        }
+      ],
+      "itemsH": "Trei hoteluri cu o Cheie și unul fără",
+      "itemsP": "Pagina aceasta a pornit de la un reel al lui @kipr_ekskursii despre The Agora și M Boutique Hotel. În decembrie 2026 le-am căutat pe toate patru pe site-ul Ghidului Michelin.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. O Cheie din 2025",
+          "p": [
+            "Satul e cunoscut pentru dantelă și argint, iar hotelul stă pe locul vechii piețe. Poți veni și fără cameră: restaurantul Novél și barul sunt deschise tuturor. O zi la piscină costă 120 € pentru doi, iar banii îi cheltuiești pe mâncare, băuturi sau un masaj."
+          ],
+          "chips": [
+            "Doar pentru adulți",
+            "Day pass 120 € pentru doi"
+          ]
+        },
+        "amyth": {
+          "k": "Orașul vechi din Nicosia. Prima Cheie în 2026",
+          "p": [
+            "Zece camere într-un conac din anii 1920 care a stat gol 25 de ani și s-a redeschis în martie 2025. Tavanele pictate au fost restaurate de mână. Ca să-l vezi pe dinăuntru, rezervă o masă la restaurantul lui, Amyth Kouzina."
+          ],
+          "chips": [
+            "10 camere",
+            "Restaurant deschis tuturor"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, la mare. O Cheie",
+          "p": [
+            "Singurul hotel mare dintre cele trei: 207 camere, toate cu vedere la mare. Aici sunt Matsuhisa și Locatelli, spa-ul primește vizitatori, iar hotelul vinde o zi la piscinele lui."
+          ],
+          "chips": [
+            "5 stele",
+            "Day pass 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. În Ghid, încă fără Cheie",
+          "p": [
+            "Un hotel pentru adulți cu 77 de camere, făcut din vechiul Daphne Hotel și dintr-o clădire nouă din beton brut. În 2025 a câștigat Premiul de Stat pentru Arhitectură. Hotelul scrie pe site că a fost ales pentru Ghid în 2026. În decembrie 2026, Ghidul nu arăta nicio Cheie pentru el."
+          ],
+          "chips": [
+            "Doar pentru adulți",
+            "Premiul de Stat 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Cum le vizitezi fără cameră",
+          "p": [
+            "The Agora și Amara vând o zi la piscină; prețurile sunt pe paginile noastre despre ele. La Amyth of Nicosia și la M Boutique Hotel vino la masă, pentru că restaurantele lor primesc clienți din afară. Rezervă peste tot din timp, mai ales pentru weekend."
+          ]
+        }
+      ],
+      "photosText": "Reel-ul despre hotelurile din Cipru remarcate de Michelin.",
+      "posts": {
+        "DUH_2EgDLaH": "Două hoteluri din Ghidul Michelin, de @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Care a fost primul hotel din Cipru cu o Cheie Michelin?",
+          "a": "The Agora din Pano Lefkara, în octombrie 2025. O spune chiar hotelul, iar noi nu am găsit în Cipru o Cheie mai veche."
+        },
+        {
+          "q": "Câte hoteluri din Cipru au o Cheie Michelin?",
+          "a": "Trei, în decembrie 2026: The Agora, Amyth of Nicosia și Amara. Fiecare are o Cheie. Niciun hotel din Cipru nu are două sau trei."
+        },
+        {
+          "q": "O Cheie Michelin e același lucru cu o stea Michelin?",
+          "a": "Nu. Stelele se dau pentru bucătăria unui restaurant, Cheile pentru șederea la un hotel."
+        },
+        {
+          "q": "M Boutique Hotel din Paphos are o Cheie?",
+          "a": "În decembrie 2026, nu. E unul dintre hotelurile alese pentru Ghid."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Hôtels Michelin",
+      "h1": "Le premier hôtel de Chypre avec une Clé Michelin",
+      "seoTitle": "Clés Michelin à Chypre : The Agora, le premier hôtel",
+      "desc": "The Agora, à Lefkara, a été le premier hôtel de Chypre avec une Clé Michelin. Les trois hôtels qui en ont une, ce que c'est, et comment y aller sans chambre.",
+      "kicker": "The Agora, à Lefkara, a été le premier. Ils sont maintenant trois",
+      "lead": "En octobre 2025, The Agora, un petit hôtel du village de Pano Lefkara, a reçu une Clé Michelin, la distinction du Guide Michelin pour les hôtels. L'hôtel dit avoir été le premier à Chypre, et nous n'en avons pas trouvé de plus ancienne. Fin 2026, ils sont trois : The Agora a toujours sa Clé, et Amyth of Nicosia et l'Amara, à Limassol, en ont une chacun.",
+      "facts": [
+        {
+          "k": "Le premier",
+          "v": "The Agora, octobre 2025"
+        },
+        {
+          "k": "Avec une Clé aujourd'hui",
+          "v": "Trois hôtels, une Clé chacun"
+        },
+        {
+          "k": "Dans le Guide",
+          "v": "16 hôtels à Chypre"
+        },
+        {
+          "k": "Niveaux",
+          "v": "Une, deux ou trois Clés"
+        },
+        {
+          "k": "Nouvelles listes",
+          "v": "Octobre 2025 et septembre 2026 : attendez donc la prochaine à l'automne 2027"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ce qu'est une Clé Michelin",
+          "p": [
+            "Le Guide Michelin est connu pour les étoiles qu'il donne aux restaurants. La Clé, c'est la même idée pour un hôtel, et il y en a une, deux ou trois. Les inspecteurs regardent cinq choses : l'architecture et les intérieurs, la qualité et la régularité du service, le caractère de l'hôtel, s'il vaut son prix, et son lien avec l'endroit qui l'entoure.",
+            "La première liste mondiale est sortie le 8 octobre 2025. Elle comptait 2 457 hôtels."
+          ]
+        },
+        {
+          "h": "Comment un hôtel de village est arrivé le premier",
+          "p": [
+            "The Agora a ouvert en décembre 2022 à l'emplacement d'un marché de village des années 1920. Le marché s'était effondré : presque tout le bâtiment est donc neuf, sauf le portail d'entrée. Il y a 18 chambres autour d'une cour avec une piscine en terrazzo vert, et seuls des adultes y séjournent. La Clé est arrivée moins de trois ans après l'ouverture."
+          ]
+        },
+        {
+          "h": "Dans le Guide, mais sans Clé",
+          "p": [
+            "On confond facilement les deux. Le Guide choisit des hôtels et écrit sur eux, et seuls certains reçoivent une Clé. Sur les 16 hôtels de Chypre, 13 n'en ont pas. Parmi eux : Anassa près de Latchi, Almyra, Minthis et M Boutique Hotel à Paphos et au-dessus de la ville, Columbia Beach Resort à Pissouri, Parklane à Limassol et The Landmark à Nicosie."
+          ]
+        }
+      ],
+      "itemsH": "Trois hôtels avec une Clé, et un sans",
+      "itemsP": "Au départ de cette page, il y a un reel de @kipr_ekskursii sur The Agora et M Boutique Hotel. En décembre 2026, nous avons cherché les quatre hôtels sur le site du Guide Michelin.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. Une Clé depuis 2025",
+          "p": [
+            "Le village est connu pour sa dentelle et son argenterie, et l'hôtel se trouve là où était le marché. On peut venir sans chambre : le restaurant Novél et le bar sont ouverts à tous. Une journée à la piscine coûte 120 € pour deux, et vous dépensez cette somme en repas, en boissons ou pour un massage."
+          ],
+          "chips": [
+            "Réservé aux adultes",
+            "Day pass 120 € pour deux"
+          ]
+        },
+        "amyth": {
+          "k": "Vieille ville de Nicosie. Première Clé en 2026",
+          "p": [
+            "Dix chambres dans une demeure des années 1920, restée vide pendant 25 ans et rouverte en mars 2025. Les plafonds peints ont été restaurés à la main. Pour voir l'intérieur, réservez une table à son restaurant, Amyth Kouzina."
+          ],
+          "chips": [
+            "10 chambres",
+            "Restaurant ouvert à tous"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, au bord de la mer. Une Clé",
+          "p": [
+            "Le seul grand hôtel des trois : 207 chambres, toutes avec vue sur la mer. Matsuhisa et Locatelli sont ici, le spa accueille les visiteurs, et l'hôtel vend une journée à ses piscines."
+          ],
+          "chips": [
+            "5 étoiles",
+            "Day pass 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. Dans le Guide, pas encore de Clé",
+          "p": [
+            "Un hôtel pour adultes de 77 chambres, fait de l'ancien Daphne Hotel et d'un nouveau bâtiment en béton brut. Il a reçu le Prix d'État d'architecture en 2025. L'hôtel écrit sur son site qu'il a été sélectionné pour le Guide en 2026. En décembre 2026, le Guide ne lui indiquait pas de Clé."
+          ],
+          "chips": [
+            "Réservé aux adultes",
+            "Prix d'État 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Comment y aller sans chambre",
+          "p": [
+            "The Agora et l'Amara vendent une journée à la piscine ; les prix sont sur nos pages consacrées à ces hôtels. À Amyth of Nicosia et au M Boutique Hotel, venez pour un repas : leurs restaurants accueillent les clients de l'extérieur. Réservez à l'avance partout, surtout pour un week-end."
+          ]
+        }
+      ],
+      "photosText": "Le reel sur les hôtels de Chypre remarqués par Michelin.",
+      "posts": {
+        "DUH_2EgDLaH": "Deux hôtels du Guide Michelin, par @kipr_ekskursii"
+      },
+      "faq": [
+        {
+          "q": "Quel hôtel de Chypre a reçu le premier une Clé Michelin ?",
+          "a": "The Agora, à Pano Lefkara, en octobre 2025. L'hôtel le dit lui-même, et nous n'avons pas trouvé de Clé plus ancienne à Chypre."
+        },
+        {
+          "q": "Combien d'hôtels de Chypre ont une Clé Michelin ?",
+          "a": "Trois en décembre 2026 : The Agora, Amyth of Nicosia et l'Amara. Chacun a une Clé. Aucun hôtel de Chypre n'en a deux ou trois."
+        },
+        {
+          "q": "Une Clé Michelin, est-ce la même chose qu'une étoile Michelin ?",
+          "a": "Non. Les étoiles récompensent la cuisine d'un restaurant, les Clés le séjour dans un hôtel."
+        },
+        {
+          "q": "Le M Boutique Hotel, à Paphos, a-t-il une Clé ?",
+          "a": "Pas en décembre 2026. Il fait partie des hôtels sélectionnés pour le Guide."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Michelin-szállodák",
+      "h1": "Az első ciprusi szálloda Michelin-kulccsal",
+      "seoTitle": "Michelin-kulcsos szállodák Cipruson: a The Agora az első",
+      "desc": "A lefkarai The Agora volt az első ciprusi szálloda Michelin-kulccsal. Melyik háromnak van most, mit jelent a kulcs, és hogyan nézhet be szoba nélkül.",
+      "kicker": "A lefkarai The Agora volt az első. Ma már három van",
+      "lead": "2025 októberében a The Agora, egy kis szálloda Pano Lefkara faluban, Michelin-kulcsot kapott, vagyis a Michelin-kalauz szállodáknak járó elismerését. A szálloda azt mondja, hogy ő volt az első Cipruson, és mi sem találtunk korábbit. 2026 végén három ilyen szálloda van: a The Agora megtartotta a kulcsát, és egy-egy kulcsa van a nicosiai Amyth of Nicosiának és a limassoli Amarának is.",
+      "facts": [
+        {
+          "k": "Az első",
+          "v": "The Agora, 2025. október"
+        },
+        {
+          "k": "Most kulcsa van",
+          "v": "Három szállodának, egy-egy"
+        },
+        {
+          "k": "A kalauzban",
+          "v": "16 ciprusi szálloda"
+        },
+        {
+          "k": "Fokozatok",
+          "v": "Egy, kettő vagy három kulcs"
+        },
+        {
+          "k": "Új listák",
+          "v": "2025 októberében és 2026 szeptemberében jelentek meg, ezért a következőt 2027 őszén érdemes keresni"
+        }
+      ],
+      "body": [
+        {
+          "h": "Mi az a Michelin-kulcs",
+          "p": [
+            "A Michelin-kalauzt az éttermeknek adott csillagokról ismerik. A kulcs ugyanez a gondolat szállodákra, és egy, kettő vagy három lehet belőle. Az ellenőrök öt dolgot néznek: az építészetet és a belső tereket, a kiszolgálás minőségét és egyenletességét, a szálloda karakterét, azt, hogy megéri-e az árát, és azt, hogyan kapcsolódik a környezetéhez.",
+            "Az első, az egész világra kiterjedő lista 2025. október 8-án jelent meg. 2457 szálloda szerepelt rajta."
+          ]
+        },
+        {
+          "h": "Hogyan lett első egy falusi szálloda",
+          "p": [
+            "A The Agora 2022 decemberében nyílt meg egy 1920-as évekbeli falusi piac helyén. A piac beomlott, ezért a főkapu kivételével szinte az egész épület új. 18 szoba veszi körül az udvart, benne zöld terrazzo medencével, és csak felnőttek szállhatnak meg itt. A kulcsot a nyitás után kevesebb mint három évvel kapta meg."
+          ]
+        },
+        {
+          "h": "A kalauzban, de kulcs nélkül",
+          "p": [
+            "Ezt a kettőt könnyű összekeverni. A kalauz szállodákat válogat és ír le, és közülük csak néhány kap kulcsot. A 16 ciprusi szállodából 13-nak nincs. Köztük van a Latchi melletti Anassa, a páfoszi és Páfosz fölötti Almyra, Minthis és M Boutique Hotel, a pissouri Columbia Beach Resort, a limassoli Parklane és a nicosiai The Landmark."
+          ]
+        }
+      ],
+      "itemsH": "Három szálloda kulccsal, egy pedig anélkül",
+      "itemsP": "Ez az oldal @kipr_ekskursii reeljéből indult, amely a The Agoráról és az M Boutique Hotelről szól. 2026 decemberében mind a négy szállodát megnéztük a Michelin-kalauz honlapján.",
+      "items": {
+        "agora": {
+          "k": "Pano Lefkara. Egy kulcs 2025 óta",
+          "p": [
+            "A falu a csipkéjéről és az ezüstjéről ismert, a szálloda pedig ott áll, ahol egykor a piaca volt. Szoba nélkül is jöhet: a Novél étterem és a bár mindenki előtt nyitva áll. Egy nap a medencénél két főre 120 €, és ezt az összeget ételre, italra vagy masszázsra költi el."
+          ],
+          "chips": [
+            "Csak felnőtteknek",
+            "Napijegy 120 € két főre"
+          ]
+        },
+        "amyth": {
+          "k": "Nicosia óvárosa. Első kulcs 2026-ban",
+          "p": [
+            "Tíz szoba egy 1920-as évekbeli kúriában, amely 25 évig üresen állt, és 2025 márciusában nyitott meg újra. A festett mennyezeteket kézzel restaurálták. Ha be szeretne nézni, foglaljon asztalt az éttermében, az Amyth Kouzinában."
+          ],
+          "chips": [
+            "10 szoba",
+            "Étterem mindenkinek"
+          ]
+        },
+        "amara": {
+          "k": "Limassol, a tengernél. Egy kulcs",
+          "p": [
+            "A három közül az egyetlen nagy szálloda: 207 szobája van, és mindegyik a tengerre néz. Itt van a Matsuhisa és a Locatelli, a spa látogatókat is fogad, és a szálloda egy medencés napot is árul."
+          ],
+          "chips": [
+            "5 csillag",
+            "Napijegy 95 €"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Páfosz. A kalauzban van, kulcsa még nincs",
+          "p": [
+            "Felnőtteknek szóló szálloda 77 szobával, amely a régi Daphne Hotelből és egy új, nyersbeton épületből áll. 2025-ben elnyerte az Állami Építészeti Díjat. A szálloda azt írja a honlapján, hogy 2026-ban beválasztották a kalauzba. 2026 decemberében a kalauz nem mutatott nála kulcsot."
+          ],
+          "chips": [
+            "Csak felnőtteknek",
+            "Állami díj 2025"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Hogyan nézhet be szoba nélkül",
+          "p": [
+            "A The Agora és az Amara medencés napot árul, az árakat a róluk szóló oldalainkon találja. Az Amyth of Nicosiába és az M Boutique Hotelbe enni érdemes menni, mert az éttermeik külső vendégeket is fogadnak. Mindenhová foglaljon előre, főleg hétvégére."
+          ]
+        }
+      ],
+      "photosText": "A reel a Michelin által jegyzett ciprusi szállodákról.",
+      "posts": {
+        "DUH_2EgDLaH": "Két szálloda a Michelin-kalauzban, @kipr_ekskursii bejegyzése"
+      },
+      "faq": [
+        {
+          "q": "Melyik ciprusi szálloda kapott először Michelin-kulcsot?",
+          "a": "A Pano Lefkara-i The Agora, 2025 októberében. A szálloda maga mondja ezt, és mi sem találtunk korábbi kulcsot Cipruson."
+        },
+        {
+          "q": "Hány ciprusi szállodának van Michelin-kulcsa?",
+          "a": "2026 decemberében háromnak: a The Agorának, az Amyth of Nicosiának és az Amarának. Mindegyiknek egy kulcsa van. Olyan ciprusi szálloda nincs, amelynek kettő vagy három lenne."
+        },
+        {
+          "q": "Ugyanaz a Michelin-kulcs, mint a Michelin-csillag?",
+          "a": "Nem. A csillag egy étterem konyhájának szól, a kulcs a szállodai tartózkodásnak."
+        },
+        {
+          "q": "Van kulcsa a páfoszi M Boutique Hotelnek?",
+          "a": "2026 decemberében nincs. A kalauzba beválasztott szállodák egyike."
+        }
+      ]
+    }
+  }
+}

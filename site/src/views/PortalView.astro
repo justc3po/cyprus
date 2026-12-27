@@ -13,6 +13,7 @@ import { urlBest, urlSea } from "../lib/pages";
 import { R as RENT, CITIES, OFFERS, RENT_PAGES, money, urlRent } from "../lib/rental";
 import { F as FOOD, RESTAURANTS, TOWNS as FOOD_TOWNS, STATS_ON, STATS_PATH, inTown, urlFood, urlTown } from "../lib/food";
 import { FS } from "../lib/foodStats";
+import { CF, CAFE_PAGES, CAFE_TOWNS, ITEMS as CAFES, inCafeTown, urlCafes, urlItem } from "../lib/cafes";
 import { B, BIKE_PAGES, BTOWNS, COMPANIES, RULES, inBTown, rlt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
 import { DP, DP_PAGES, DP_TOWNS, HOTELS, inDpTown, townName, eur, urlDp } from "../lib/daypass";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
@@ -62,6 +63,7 @@ const entries = [
   ...(RENT[lang] ? [{ href: urlRent(lang), title: h.entries.rent.t, desc: h.entries.rent.d(money(rentFrom, lang)), photo: photo("rent-road-faleia") }] : []),
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
+  ...(CF[lang] && CAFE_PAGES.length && img("cafes-coffee") ? [{ href: urlCafes(lang), title: CF[lang].nav, desc: CF[lang].portal.d(F(CAFES.length)), photo: { src: img("cafes-coffee"), alt: CF[lang].portal.alt } }] : []),
   ...(HO[lang] && STAYS.length && img("hotels-terrace") ? [{ href: urlHotels(lang), title: HO[lang].nav, desc: fill(HO[lang].portal.d, stayVals(lang)), photo: { src: img("hotels-terrace"), alt: HO[lang].portal.alt } }] : []),
   ...(BE[lang] && BEACH_PAGES.length && img("beaches-fig-tree-bay") ? [{ href: urlBeaches(lang), title: BE[lang].nav, desc: BE[lang].portal.d(F(BEACHES.length)), photo: { src: img("beaches-fig-tree-bay"), alt: BE[lang].portal.alt } }] : []),
   ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
@@ -118,6 +120,13 @@ if (RB[lang] && ROOF_PAGES.length) {
   blocks.push({ id: "rooftops", k: rp.k, title: rp.h, stat: F(BARS.length), statLabel: rp.s(F(BARS.length)), href: urlRoofs(lang), cta: rp.cta,
     text: rp.p({ n: F(BARS.length), winter: F(open.length) }),
     groups: [{ h: dd.byArea, links: ROOF_AREAS.filter((a) => inRoofArea(a).length).map((a) => ({ href: `${urlRoofs(lang)}#area-${a}`, label: rb.ui.areas[a], note: F(inRoofArea(a).length) })) }, { h: rb.ui.tags.winter, links: open.map(link) }] });
+}
+if (CF[lang] && CAFE_PAGES.length) {
+  const cf = CF[lang], cp = cf.portal;
+  blocks.push({ id: "cafes", k: cp.k, title: cp.h, stat: F(CAFES.length), statLabel: cp.s(F(CAFES.length)), href: urlCafes(lang), cta: cp.cta,
+    text: cp.p({ n: F(CAFES.length), bakery: F(CAFES.filter((x) => x.kinds.includes("bakery")).length) }),
+    groups: [{ h: dd.byArea, links: CAFE_TOWNS.map((w) => ({ href: `${urlCafes(lang)}#area-${w.slug}`, label: areaLabel(w, lang), note: F(inCafeTown(w.slug).length) })) },
+      { h: FOOD[lang].pick.label, links: CAFE_TOWNS.flatMap((w) => inCafeTown(w.slug).filter((x) => x.q.pick).slice(0, 2)).map((x) => ({ href: urlItem(lang, x), label: x.q.name })) }] });
 }
 if (WP[lang] && PARK_PAGES.length) {
   const wp = WP[lang].portal, n = PARKS.length + LINKED.length, hotels = LINKED.filter((x) => x.kind === "hotel").length;
@@ -389,6 +398,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   /* Narrow tiles: a long word (Sehenswürdigkeiten) may break instead of running into the next tile. */
   /* Two or three columns: lines break between words only, a long word makes its title smaller (--w is measured in capitals of the condensed font, about as wide as these letters). */
   @media (min-width: 1001px) and (max-width: 1320px) { .quad .tile h3 { font-size: min(var(--ts, 24px), calc(22.9vw / (var(--w) * 1.22 + 1.5))) } }
+  @media (min-width: 1001px) { .five .tile h3 { font-size: min(var(--ts, 24px), calc((min(100vw, 1280px) - 112px) / 5 / (var(--w) * 1.22 + 1.5))) } }
   @media (max-width: 1000px) { .tile h3 { font-size: min(var(--ts, 24px), calc(var(--tw, 30vw) / (var(--w) * 1.22))) } .tile .lw { white-space: normal } }
   @media (max-width: 640px) { .tile { --tw: calc(50vw - 25px) } }
   .tile .lw::after { content: ""; display: inline-block; width: 1.15em; height: 1.15em; margin-inline-start: .35em; vertical-align: -.2em; border-radius: 50%; background: var(--green) var(--arrow) center / 60% no-repeat; transition: transform .15s }

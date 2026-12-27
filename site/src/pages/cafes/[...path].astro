@@ -1,0 +1,9 @@
+---
+import CafesView from "../../views/CafesView.astro";
+import { CAFE_PAGES, type CafePage } from "../../lib/cafes";
+export function getStaticPaths() {
+  return CAFE_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: CafePage };
+---
+<CafesView lang="en" page={page} />

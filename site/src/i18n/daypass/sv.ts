@@ -9,7 +9,7 @@ export const daypassSv = {
     h1: "Dagspass på Cyperns hotell",
     seoTitle: "Dagspass på Cyperns hotell: priser ort för ort",
     desc: (v: IndexV) => `Dagspass på Cyperns hotell med priser från hotellen själva (${v.month}): pooler, strand, all inclusive och spa, hotell endast för vuxna.`,
-    lead: (v: IndexV) => `Med ett dagspass kan du använda ett hotells pooler, strand och solstolar under en dag utan att övernatta. Här nedan finns hotell i Limassol, Pafos, Ayia Napa, Protaras, Larnaca, Lefkara, Pissouri och Nicosia, med priser från hotellen själva (${v.month}).`,
+    lead: (v: IndexV) => `Med ett dagspass kan du använda ett hotells pooler, strand och solstolar under en dag utan att övernatta. Här nedan finns hotell i Pafos, Limassol, Larnaca, Ayia Napa, Protaras, Nicosia och i bergen, med priser från hotellen själva (${v.month}).`,
     tableH: "Alla hotell och priser",
     tableNote: (v: IndexV) => `Pris per person för en dag, i euro, så som hotellet uppgav det per telefon i ${v.month}. ${v.fromSite}: priset kommer från hotellets webbplats. Fråga hotellet vilka åldrar som räknas som barn. Ett streck i kolumnen ”Barn” betyder att inget barnpris uppgavs, ofta för att hotellet bara tar emot vuxna.`,
     cols: { hotel: "Hotell", town: "Ort", stars: "Stjärnor", adult: "Vuxna", child: "Barn", ai: "All inclusive", spa: "Spa", adultsOnly: "Endast vuxna" },
@@ -19,7 +19,7 @@ export const daypassSv = {
     townsH: "Per ort",
     howH: "Så görs de här sidorna",
     how: [
-      "Hotellen gav oss priserna per telefon i december 2026. För Ayã Resort och The Agora Hotel tog vi dem från hotellets webbplats samma månad. Hotellen ändrar dem efter säsong, så ring eller mejla hotellet innan du åker; de flesta vill att du bokar en dag i förväg, och vissa säljer bara ett fåtal pass per dag.",
+      "Hotellen gav oss priserna per telefon i december 2026. För Ayã Resort, The Agora Hotel, Pendeli Resort och Semiramis tog vi dem från hotellets webbplats samma månad. Hotellen ändrar dem efter säsong, så ring eller mejla hotellet innan du åker; de flesta vill att du bokar en dag i förväg, och vissa säljer bara ett fåtal pass per dag.",
       "Vad som ingår i passet, tiderna och reglerna kommer från hotellens egna sidor, säljare av dagspass, recensioner och lokala guider. Alla källor listas längst ner på varje hotells sida. Vi har inte använt passen för portalens räkning, och vi betygsätter inte hotellen.",
       "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
     ],
@@ -48,6 +48,8 @@ export const daypassSv = {
     perPair: "för två personer, för hela dagen",
     adult: (p: S) => `Vuxna ${p}`,
     pair: (p: S) => `${p} för två`,
+    /** the cheapest session of a hotel that sells sessions and not a day */
+    session: (p) => `Session från ${p}`,
     child: (p: S) => `barn ${p}`,
     checked: (d: S) => `Kontrollerat ${d}. Priser och regler ändras: ring hotellet eller titta på dess Instagram innan du åker.`,
     checkedNoIg: (d: S) => `Kontrollerat ${d}. Priser och regler ändras: ring hotellet innan du åker.`,

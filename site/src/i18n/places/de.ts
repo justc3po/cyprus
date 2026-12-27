@@ -1291,5 +1291,23 @@ export const placesDe = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Felsiger Gipfel mit dem bekanntesten Blick über Akamas",
+      desc: "Ein Hügel von etwa 370 m mit flachem, felsigem Gipfel, direkt über der Nordküste der Akamas-Halbinsel. Vom Rand sieht man auf der einen Seite das ganze Kap bis Arnaoutis, auf der anderen Latchi, Polis und das Troodos-Gebirge.",
+      find: ["Der Blick das Kap entlang, darunter das blaue Wasser", "Die Bucht von Chrysochou und Latchi auf der anderen Seite", "Die Ruinen von Pyrgos tis Rigainas und eine alte Eiche auf dem Weg nach oben"],
+      tip: "Ab den Bädern der Aphrodite hinaufgehen, etwa 3 km pro Strecke, und Wasser mitnehmen. Bis zum 31. Dezember 2026 ist der Abstieg zur Küste gesperrt, also auf demselben Weg zurückgehen.",
+      photos: "Der Blick von oben, in zwei Reels und einem Foto.",
+      posts: { "DfkDJtVKI0b": "Der Blick vom Hügel, von @katja_katinka31", "DJCduMltn6k": "Der Pfad hinunter zum Meer, von @wandernaufzypern", "C3HvtOBtIyy": "Nach dem Aufstieg, von @christoreels" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Steinhäuser in Omodos, geführt vom Weingut nebenan",
+      desc: "Vierzehn Studios und Häuser in den Gassen von Omodos, mit Steinwänden und Holzmöbeln, für zwei bis fünf Personen. Sie gehören zum Weingut Oenou Yi, und die Schlüssel holt man an dessen Empfang ab. Ein Frühstückskorb ist im Preis enthalten.",
+      find: ["Studios für zwei ab etwa 150 € pro Nacht, Häuser bis 250 € (Website des Hotels, Dezember 2026)", "Ein Frühstückskorb im Preis", "Platz und Kloster ein paar Minuten zu Fuß"],
+      tip: "Check-in ist von 14:00 bis 17:00 Uhr im Weingut in der Dimitri Liperti Street; Telefon +357 99 403403. Die Website bietet Gästen eine kostenlose Führung durch das Weingut mit Verkostung an: bei der Buchung danach fragen. Das Restaurant Playia, das dort noch erwähnt wird, hat geschlossen.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

@@ -8,6 +8,7 @@ import { BRAND } from "../lib/seo";
 import { R, urlRent } from "../lib/rental";
 import { F, urlFood } from "../lib/food";
 import { B, BIKE_PAGES, urlBikes } from "../lib/bikes";
+import { CF, CAFE_PAGES, urlCafes } from "../lib/cafes";
 import { SP, SPA_PAGES, urlSpa } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
 import { HO, STAYS, urlHotels } from "../lib/hotels";
@@ -26,9 +27,9 @@ const { lang, alt, over = false } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
-const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/"), inGo = path.includes("/golf/"), inDv = path.includes("/diving/"), inRb = path.includes("/rooftop-bars/"), inHo = path.includes("/hotels/");
+const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/"), inGo = path.includes("/golf/"), inDv = path.includes("/diving/"), inRb = path.includes("/rooftop-bars/"), inHo = path.includes("/hotels/"), inCf = path.includes("/cafes/");
 // With nine or more sections they get a row of their own under the logo and language menu, so none is cut off.
-const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, RB[lang] && ROOF_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, GO[lang] && GOLF_PAGES.length, DV[lang] && DIVE_PAGES.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, HO[lang] && STAYS.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
+const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, RB[lang] && ROOF_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, GO[lang] && GOLF_PAGES.length, DV[lang] && DIVE_PAGES.length, F[lang], CF[lang] && CAFE_PAGES.length, WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, HO[lang] && STAYS.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
 ---
 <header class:list={["site", { over, many }]}>
   <div class="bar">
@@ -40,6 +41,7 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
       {R[lang] && <a href={urlRent(lang)} aria-current={inRent ? "true" : undefined}>{R[lang].nav}</a>}
       <a href={urlHome(lang)} aria-current={inWeather ? "true" : undefined}>{t.weather}</a>
       {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
+      {CF[lang] && CAFE_PAGES.length > 0 && <a href={urlCafes(lang)} aria-current={inCf ? "true" : undefined}>{CF[lang].nav}</a>}
       {HO[lang] && STAYS.length > 0 && <a href={urlHotels(lang)} aria-current={inHo ? "true" : undefined}>{HO[lang].nav}</a>}
       {BE[lang] && BEACH_PAGES.length > 0 && <a href={urlBeaches(lang)} aria-current={inBe ? "true" : undefined}>{BE[lang].nav}</a>}
       {PL[lang] && SPOTS_PUB.length > 0 && <a href={urlPlaces(lang)} aria-current={inPl ? "true" : undefined}>{PL[lang].nav}</a>}

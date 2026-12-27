@@ -35,10 +35,12 @@
       "This is not every hotel in Cyprus. The list has the hotels we have already read about for the other parts of the site: places with a day pass, spas, hotels known for their architecture, hotels with a heated pool and those that are popular on Instagram. We have not stayed in them on the portal's behalf, and we do not rate them.",
       "The mark “Editors' choice” goes to hotels we picked from round-ups by Cyprus bloggers and travel pages, and from videos that caught our eye. It is our selection, not a score.",
       "“Heated pool” means that the hotel says so on its own website. Most of these pools are indoor. The months differ from hotel to hotel, so ask which pool will be warm on your dates.",
+      "“Michelin Key” is the award of the Michelin Guide for hotels. We looked up which hotels have one on the website of the Guide in December 2026.",
       "We do not give room prices, because they change every day. Stars are the hotel's own category. The list covers the areas controlled by the Republic of Cyprus."
     ]
   },
   "kinds": {
+    "michelin": "Michelin Key",
     "dp": "Day pass",
     "heated": "Heated pool",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, the business district of Nicosia",
       "d": "A 5-star city hotel with a lagoon-style pool in its gardens, run by Louis Hotels. This is the former Hilton Park, not the old Hilton on Makarios Avenue."
+    },
+    "adams-beach": {
+      "k": "Nissi Bay, west of the centre of Ayia Napa",
+      "d": "A 5-star resort next to one of the best-known beaches of the island, with a lazy river, water slides, several pools and a spa."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "On the coast below Mazotos, about 20 km from Larnaca",
+      "d": "Villas and apartments in a quiet place by the sea, with one large pool, a children's pool and a restaurant. A car is useful here."
+    },
+    "landmark-nicosia": {
+      "k": "Makarios Avenue, in the centre of Nicosia",
+      "d": "A 5-star city hotel with two outdoor pools, an indoor pool, a gym and a sauna. The Michelin Guide lists it, but it has no Michelin Key."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, on the coast north of Paphos",
+      "d": "A 5-star all-inclusive family resort, called Atlantica Mare Village Paphos before. It has five outdoor pools and a splash park and works by season."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, on the seafront east of Limassol",
+      "d": "A 4-star hotel by a Blue Flag beach, with an outdoor pool, an indoor pool and the Aquum spa. It is closed for renovation until April 2027."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, in the pine forest",
+      "d": "A small hotel in the mountains with an outdoor sauna and a hot tub among the pines. You can book a session there without a room."
     }
   }
 }

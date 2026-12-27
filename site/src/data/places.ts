@@ -1299,4 +1299,20 @@ export const SPOTS: Spot[] = [
       { name: "OpenStreetMap — Oroklini Lake, bird hides", url: "https://www.openstreetmap.org/#map=16/34.9673/33.6550" },
     ],
   },
+  {
+    id: "moutti-tis-sotiras", region: "latchi", types: ["nature"], lat: 35.06483, lng: 32.32505, fee: "free", gmaps: "14167575741934894117", pick: true,
+    posts: [ig("DfkDJtVKI0b", "katja_katinka31", "2026-11-10", true), ig("DJCduMltn6k", "wandernaufzypern", "2025-04-29", false), ig("C3HvtOBtIyy", "christoreels", "2024-02-09", true)],
+    sources: [
+      { name: "Visit Cyprus — Aphrodite circular nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-pafos-paphos-district-akamas-forest-nature-trail/" },
+      { name: "SummitPost — Moutti tis Sotiras", url: "https://www.summitpost.org/moutti-tis-sotiras/629859" },
+    ],
+  },
+  {
+    id: "oenou-yi-cottages", region: "troodos", types: ["stay"], lat: 34.8477, lng: 32.8087, fee: null, gmaps: "16804489786022665418", site: "https://oenouyicottages.com.cy/", fb: "https://www.facebook.com/oenouyicottages/", pick: true,
+    posts: [],
+    sources: [
+      { name: "Oenou Yi Cottages — houses, prices and rules", url: "https://oenouyicottages.com.cy/our-rooms/" },
+      { name: "Oenou Yi Winery — contacts", url: "https://oenouyiwine.com/contact/" },
+    ],
+  },
 ];

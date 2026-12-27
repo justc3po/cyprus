@@ -1299,5 +1299,23 @@ export const placesPl = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Skaliste wzgórze z najbardziej znanym widokiem na Akamas",
+      desc: "Wzgórze o wysokości około 370 m z płaskim skalistym szczytem, tuż nad północnym wybrzeżem półwyspu Akamas. Z krawędzi widać z jednej strony cały przylądek aż po Arnaoutis, a z drugiej Latchi, Polis i góry Troodos.",
+      find: ["Widok wzdłuż przylądka, z błękitną wodą w dole", "Zatoka Chrysochou i Latchi po drugiej stronie", "Ruiny Pyrgos tis Rigainas i stary dąb po drodze na górę"],
+      tip: "Wejdź od Łaźni Afrodyty, około 3 km w jedną stronę, i weź wodę. Do 31 grudnia 2026 roku zejście na wybrzeże jest zamknięte, więc wróć tą samą drogą.",
+      photos: "Widok ze szczytu na dwóch rolkach i zdjęciu.",
+      posts: { "DfkDJtVKI0b": "Widok ze wzgórza – @katja_katinka31", "DJCduMltn6k": "Ścieżka w dół, ku morzu – @wandernaufzypern", "C3HvtOBtIyy": "Po wejściu na górę – @christoreels" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Kamienne domy w Omodos, prowadzone przez pobliską winiarnię",
+      desc: "Czternaście studiów i domów w uliczkach Omodos, z kamiennymi ścianami i drewnianymi meblami, dla dwóch do pięciu osób. Należą do winiarni Oenou Yi, a klucze odbiera się w jej recepcji. W cenie jest kosz śniadaniowy.",
+      find: ["Studia dla dwóch osób od około 150 € za noc, domy do 250 € (strona hotelu, grudzień 2026)", "Kosz śniadaniowy w cenie", "Plac i klasztor kilka minut pieszo"],
+      tip: "Zameldowanie od 14:00 do 17:00 w winiarni przy ulicy Dimitri Liperti; telefon +357 99 403403. Strona proponuje gościom bezpłatne zwiedzanie winiarni i degustację: zapytaj o to przy rezerwacji. Playia, restauracja, o której wciąż wspomina, jest już zamknięta.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

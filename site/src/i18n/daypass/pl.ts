@@ -19,7 +19,7 @@ export const daypassPl = {
     h1: "Karnety dzienne w hotelach na Cyprze",
     seoTitle: "Day pass w hotelach na Cyprze: ceny karnetów dziennych",
     desc: (v: IndexV) => `Karnety dzienne w hotelach na Cyprze z cenami podanymi przez same hotele (${v.month}): baseny, plaża, all inclusive i spa, hotele tylko dla dorosłych.`,
-    lead: (v: IndexV) => `Karnet dzienny (day pass) pozwala przez jeden dzień korzystać z basenów, plaży i leżaków hotelu bez nocowania w nim. Poniżej znajdziesz hotele w Limassolu, Pafos, Ayia Napie, Protaras, Larnace, Lefkarze, Pissouri i Nikozji z cenami od samych hoteli (${v.month}).`,
+    lead: (v: IndexV) => `Karnet dzienny (day pass) pozwala przez jeden dzień korzystać z basenów, plaży i leżaków hotelu bez nocowania w nim. Poniżej znajdziesz hotele w Pafos, Limassolu, Larnace, Ayia Napie, Protaras, Nikozji i w górach, z cenami od samych hoteli (${v.month}).`,
     tableH: "Wszystkie hotele i ceny",
     tableNote: (v: IndexV) => `Cena za osobę za jeden dzień, w euro, podana przez hotel telefonicznie ${inM(v.month)}. ${v.fromSite}: cena ze strony hotelu. Zapytaj w hotelu, do jakiego wieku obowiązuje cena dla dzieci. Kreska w kolumnie „Dzieci” oznacza, że hotel nie podał ceny dla dzieci – często dlatego, że przyjmuje tylko dorosłych.`,
     cols: { hotel: "Hotel", town: "Miasto", stars: "Gwiazdki", adult: "Dorośli", child: "Dzieci", ai: "All inclusive", spa: "Spa", adultsOnly: "Tylko dla dorosłych" },
@@ -29,7 +29,7 @@ export const daypassPl = {
     townsH: "Według miast",
     howH: "Jak powstają te strony",
     how: [
-      "Ceny podały nam hotele telefonicznie w grudniu 2026 roku. Dla Ayã Resort i The Agora Hotel wzięliśmy je w tym samym miesiącu ze strony hotelu. Hotele zmieniają je w zależności od sezonu, więc przed wyjazdem zadzwoń do hotelu lub napisz e-mail; większość prosi o rezerwację dzień wcześniej, a niektóre sprzedają tylko kilka karnetów dziennie.",
+      "Ceny podały nam hotele telefonicznie w grudniu 2026 roku. Dla Ayã Resort, The Agora Hotel, Pendeli Resort i Semiramis wzięliśmy je w tym samym miesiącu ze strony hotelu. Hotele zmieniają je w zależności od sezonu, więc przed wyjazdem zadzwoń do hotelu lub napisz e-mail; większość prosi o rezerwację dzień wcześniej, a niektóre sprzedają tylko kilka karnetów dziennie.",
       "Informacje o tym, co obejmuje karnet, o godzinach i zasadach pochodzą ze stron samych hoteli, od sprzedawców karnetów dziennych, z opinii i lokalnych przewodników. Wszystkie źródła są wymienione na dole strony każdego hotelu. Nie korzystaliśmy z tych karnetów w imieniu portalu i nie wystawiamy hotelom ocen.",
       "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
@@ -58,6 +58,8 @@ export const daypassPl = {
     perPair: "za dwie osoby, za cały dzień",
     adult: (p: S) => `Dorośli ${p}`,
     pair: (p: S) => `${p} za dwie osoby`,
+    /** the cheapest session of a hotel that sells sessions and not a day */
+    session: (p) => `Sesja od ${p}`,
     child: (p: S) => `dzieci ${p}`,
     checked: (d: S) => `Sprawdzono: ${d}. Ceny i zasady się zmieniają – przed wizytą zadzwoń do hotelu lub zajrzyj na jego Instagram.`,
     checkedNoIg: (d: S) => `Sprawdzono: ${d}. Ceny i zasady się zmieniają – przed wizytą zadzwoń do hotelu.`,

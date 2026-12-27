@@ -13,6 +13,8 @@ import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { BE, BAREAS, bat, urlBeaches, urlBArea } from "../lib/beaches";
 import { WI, WAREAS, wat, urlWineries, urlWArea } from "../lib/wineries";
 import { BC, CAREAS, cat, urlClubs, urlCArea } from "../lib/beachclubs";
+import { CF, CAFE_TOWNS, urlCafes } from "../lib/cafes";
+import { areaLabel } from "../lib/areas";
 import { WP, PARKS, urlParks, urlPark } from "../lib/waterparks";
 import { GO, CLUBS as GCLUBS, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
 import { RB, ROOF_AREAS, BARS, inRoofArea, urlRoofs } from "../lib/rooftops";
@@ -49,6 +51,10 @@ const t = T[lang];
         {FOOD[lang] && <div>
           <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
           <ul>{TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {CF[lang] && CAFE_TOWNS.length > 0 && <div>
+          <p class="fh"><a href={urlCafes(lang)}>{CF[lang].nav}</a></p>
+          <ul>{CAFE_TOWNS.map((q) => <li><a href={`${urlCafes(lang)}#area-${q.slug}`}>{areaLabel(q, lang)}</a></li>)}</ul>
         </div>}
         {HO[lang] && STAY_AREAS.length > 0 && <div>
           <p class="fh"><a href={urlHotels(lang)}>{HO[lang].nav}</a></p>

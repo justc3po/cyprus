@@ -24,12 +24,14 @@ import { RB, ROOF_LANGS, ROOF_AREAS, ROOF_TAGS, BARS, BAR, inRoofArea, rt, urlRo
 import type { Bar } from "../data/rooftops";
 import { km } from "../lib/places";
 import { target } from "../lib/guides";
+import { F as FOOD } from "../lib/food";
+import { CF } from "../lib/cafes";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang; page: RoofPage }
 const { lang, page } = Astro.props;
-const t = T[lang], d = RB[lang], u = d.ui, ix = d.index;
+const t = T[lang], d = RB[lang], u = d.ui, ix = d.index, mark = FOOD[lang].pick.label;
 const b = page.kind === "b" ? page.b : null, x = b ? rt(b, lang) : null;
 const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
@@ -75,7 +77,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={title} description={desc} path={urlRoofs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {page.kind === "index" && <SectionTop slot="top" lang={lang} tone="coral" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.rooftops} alt={d.portal.alt} pos="50% 62%" jump={{ href: "#tbl-h", label: ix.tableH }} />}
-  {b && x && <SectionTop slot="top" place lang={lang} tone="coral" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
+  {b && x && <SectionTop slot="top" place lang={lang} tone="coral" title={h1} kicker={x.kicker} mark={b.pick ? mark : undefined} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
     <PlaceActs map={barMaps(b)} mapLabel={u.map} site={b.site} fb={b.fb} lang={lang} photos={b.posts.length ? u.load : undefined} />
   </SectionTop>}
   {b && !cover(b) && <Arts only={[art.get(b.slug)!.art]} />}
@@ -133,15 +135,15 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     <div class="listing">
     <FilterBar lang={lang} label={ix.filterH} total={BARS.length} count={ix.count} rows={[
       { key: "region", label: ix.areaLabel, all: ix.all, items: areas.map((a) => ({ v: a, label: u.areas[a], n: inRoofArea(a).length })) },
-      { key: "kind", label: ix.tagLabel, all: ix.all, items: [{ v: "winter", label: u.tags.winter, n: BARS.filter((q) => q.winter === "open").length }, ...tags.map((g) => ({ v: g as string, label: u.tags[g], n: BARS.filter((q) => q.tags.includes(g)).length }))] },
+      { key: "kind", label: ix.tagLabel, all: ix.all, items: [{ v: "pick", label: mark, n: BARS.filter((q) => q.pick).length, star: true }, { v: "winter", label: u.tags.winter, n: BARS.filter((q) => q.winter === "open").length }, ...tags.map((g) => ({ v: g as string, label: u.tags[g], n: BARS.filter((q) => q.tags.includes(g)).length }))] },
     ]} />
     {areas.map((a, ai) => (
       <section class="region" id={`area-${a}`} data-region={a} aria-labelledby={`h-${a}`}>
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inRoofArea(a).length} lang={lang} {...roofPic(a)} eager={ai === 0} />
         <div class="spots">
           {inRoofArea(a).map((q) => { const y = rt(q, lang); return (
-            <section class="card pad spot" id={q.slug} data-kind={[...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q.slug)!} />
+            <section class="card pad spot" id={q.slug} data-kind={[...(q.pick ? ["pick"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
+              <CardCover img={cover(q)} alt={q.name} {...art.get(q.slug)!} mark={q.pick ? mark : undefined} />
               <h3 id={`n-${q.slug}`} style={longestWord(q.name, lang) > 9 ? fit(q.name, lang) : undefined}><a href={urlBar(lang, q)}>{q.name}</a></h3>
               <p class="ck">{y.kicker}</p>
               <p class="cd">{y.desc}</p>
@@ -173,6 +175,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
+      <p>{CF[lang]?.index.pickHow}</p>
     </section>
   </>}
   {b && <GuideLinks lang={lang} kind="roof" path={b.slug} />}

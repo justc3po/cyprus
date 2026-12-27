@@ -35,10 +35,12 @@
       "To nie są wszystkie hotele na Cyprze. Na liście są hotele, o których czytaliśmy już przy pracy nad innymi częściami serwisu: miejsca z karnetem dziennym, spa, hotele znane z architektury, hotele z podgrzewanym basenem i te popularne na Instagramie. Nie nocowaliśmy w nich w imieniu portalu i nie wystawiamy im ocen.",
       "Oznaczenie „Wybór redakcji” dostają hotele, które wybraliśmy z zestawień cypryjskich blogerów i stron podróżniczych oraz z filmów, które zwróciły naszą uwagę. To nasz wybór, a nie ocena.",
       "„Podgrzewany basen” oznacza, że hotel tak pisze na własnej stronie. Większość tych basenów jest kryta. Miesiące różnią się w zależności od hotelu, więc zapytaj, który basen będzie ciepły w twoim terminie.",
+      "„Klucz Michelin” to wyróżnienie Przewodnika Michelin dla hoteli. Które hotele go mają, sprawdziliśmy na stronie Przewodnika w grudniu 2026 roku.",
       "Nie podajemy cen pokoi, bo zmieniają się codziennie. Gwiazdki to kategoria podana przez sam hotel. Lista obejmuje obszary kontrolowane przez Republikę Cypryjską."
     ]
   },
   "kinds": {
+    "michelin": "Klucz Michelin",
     "dp": "Day pass",
     "heated": "Podgrzewany basen",
     "spa": "Spa",
@@ -183,6 +185,30 @@
     "hilton-nicosia": {
       "k": "Engomi, dzielnica biznesowa Nikozji",
       "d": "Miejski hotel 5* z basenem w stylu laguny w ogrodach, prowadzony przez Louis Hotels. To dawny Hilton Park, a nie stary Hilton przy alei Makarios."
+    },
+    "adams-beach": {
+      "k": "Zatoka Nissi, na zachód od centrum Ayia Napy",
+      "d": "Resort 5* przy jednej z najbardziej znanych plaż wyspy, z leniwą rzeką, zjeżdżalniami wodnymi, kilkoma basenami i spa."
+    },
+    "atlantis-gardens-mazotos": {
+      "k": "Na wybrzeżu poniżej Mazotos, około 20 km od Larnaki",
+      "d": "Wille i apartamenty w spokojnym miejscu nad morzem, z jednym dużym basenem, basenem dla dzieci i restauracją. Przydaje się tu samochód."
+    },
+    "landmark-nicosia": {
+      "k": "Aleja Makariosa, w centrum Nikozji",
+      "d": "Miejski hotel 5* z dwoma basenami odkrytymi, basenem krytym, siłownią i sauną. Jest w Przewodniku Michelin, ale nie ma Klucza Michelin."
+    },
+    "mare-paphos": {
+      "k": "Kissonerga, na wybrzeżu na północ od Pafos",
+      "d": "Rodzinny resort 5* all inclusive, dawniej Atlantica Mare Village Paphos. Ma pięć basenów odkrytych i wodny plac zabaw i działa sezonowo."
+    },
+    "mediterranean-beach-hotel": {
+      "k": "Agios Tychonas, nad morzem na wschód od Limassolu",
+      "d": "Hotel 4* przy plaży z Błękitną Flagą, z basenem odkrytym, basenem krytym i spa Aquum. Do kwietnia 2027 roku jest zamknięty z powodu remontu."
+    },
+    "semiramis-platres": {
+      "k": "Pano Platres, w sosnowym lesie",
+      "d": "Mały hotel w górach z sauną na zewnątrz i gorącą balią wśród sosen. Sesję można tam zarezerwować bez noclegu."
     }
   }
 }

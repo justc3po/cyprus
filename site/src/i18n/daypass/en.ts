@@ -45,7 +45,7 @@ export const daypassEn = {
     h1: "Hotel day passes in Cyprus",
     seoTitle: "Hotel day passes in Cyprus: resort prices by town",
     desc: (v: IndexV) => `Day passes at Cyprus hotels with prices from the hotels themselves (${v.month}): pools, beach, all inclusive and spa options, adults-only hotels.`,
-    lead: (v: IndexV) => `A day pass lets you use a hotel's pools, beach and sunbeds for a day without staying the night. Below are hotels in Limassol, Paphos, Ayia Napa, Protaras, Larnaca, Lefkara, Pissouri and Nicosia, with prices from the hotels themselves (${v.month}).`,
+    lead: (v: IndexV) => `A day pass lets you use a hotel's pools, beach and sunbeds for a day without staying the night. Below are hotels in Paphos, Limassol, Larnaca, Ayia Napa, Protaras, Nicosia and in the mountains, with prices from the hotels themselves (${v.month}).`,
     tableH: "All hotels and prices",
     tableNote: (v: IndexV) => `Price per person for a day, in euros, as the hotel gave it by phone in ${v.month}. For ${v.fromSite} the price is from the hotel's website. Ask the hotel which ages count as children. A dash in the children's column means no child price was given, often because the hotel is adults only.`,
     cols: { hotel: "Hotel", town: "Town", stars: "Stars", adult: "Adults", child: "Children", ai: "All inclusive", spa: "Spa", adultsOnly: "Adults only" },
@@ -55,7 +55,7 @@ export const daypassEn = {
     townsH: "By town",
     howH: "How these pages are made",
     how: [
-      "The hotels gave us their prices by phone in December 2026. For Ayã Resort and The Agora Hotel we took them from the hotel's website in the same month. Hotels change them with the season, so phone or email the hotel before you go; most ask you to book a day ahead, and some sell only a few passes a day.",
+      "The hotels gave us their prices by phone in December 2026. For Ayã Resort, The Agora Hotel, Pendeli Resort and Semiramis we took them from the hotel's website in the same month. Hotels change them with the season, so phone or email the hotel before you go; most ask you to book a day ahead, and some sell only a few passes a day.",
       "What a pass includes, the hours and the rules come from the hotels' own pages, day-pass sellers, reviews and local guides. Every source is listed at the bottom of each hotel's page. We have not used the passes on the portal's behalf, and we do not rate the hotels.",
       "Photos stay on Instagram. The posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
     ],
@@ -86,6 +86,8 @@ export const daypassEn = {
     perPair: "for two people, for the day",
     adult: (p: S) => `Adults ${p}`,
     pair: (p: S) => `${p} for two`,
+    /** the cheapest session of a hotel that sells sessions and not a day */
+    session: (p: S) => `Session from ${p}`,
     child: (p: S) => `children ${p}`,
     checked: (d: S) => `Checked on ${d}. Prices and rules change: phone the hotel or look at its Instagram before you go.`,
     checkedNoIg: (d: S) => `Checked on ${d}. Prices and rules change: phone the hotel before you go.`,

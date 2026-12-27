@@ -1290,5 +1290,23 @@ export const placesHu = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Sziklás dombtető Akamas legismertebb kilátásával",
+      desc: "Körülbelül 370 m magas domb lapos, sziklás tetővel, közvetlenül az Akamas-félsziget északi partja fölött. A pereméről az egyik oldalon az egész fokot látni Arnaoutisig, a másikon Latchit, Polist és a Troodos-hegységet.",
+      find: ["Kilátás végig a fokra, alatta a kék vízzel", "A Chrysochou-öböl és Latchi a másik oldalon", "A Pyrgos tis Rigainas romjai és egy öreg tölgy a felfelé vezető úton"],
+      tip: "Aphrodité fürdőjétől induljon felfelé, egy irányban körülbelül 3 km, és vigyen vizet. 2026. december 31-ig a partra levezető út le van zárva, ezért ugyanott jöjjön vissza, ahol felment.",
+      photos: "Kilátás a tetőről, két reel és egy fotó.",
+      posts: { "DfkDJtVKI0b": "Kilátás a dombról, @katja_katinka31 bejegyzése", "DJCduMltn6k": "Ösvény le a tengerhez, @wandernaufzypern bejegyzése", "C3HvtOBtIyy": "A kapaszkodó után, @christoreels bejegyzése" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Kőházak Omodosban, a szomszédos pincészet működtetésében",
+      desc: "Tizennégy stúdió és ház Omodos sikátoraiban, kőfalakkal és fabútorokkal, két-öt főre. Az Oenou Yi pincészethez tartoznak, és a kulcsokat a pincészet recepcióján lehet átvenni. Az árban reggelikosár is van.",
+      find: ["Stúdiók két főre éjszakánként körülbelül 150 €-tól, házak 250 €-ig (a szálloda honlapja, 2026. december)", "Reggelikosár az árban", "A tér és a kolostor gyalog néhány percre"],
+      tip: "Bejelentkezni 14:00 és 17:00 között lehet a pincészetben, a Dimitri Liperti utcában; telefon: +357 99 403403. A honlap ingyenes pincetúrát és kóstolót kínál a vendégeknek: foglaláskor kérdezzen rá. A Playia étterem, amelyet még említ, bezárt.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

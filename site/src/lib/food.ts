@@ -54,4 +54,4 @@ export const urlFood = (lang: Lang, path = "") => `${prefix(lang)}/restaurants/$
 export const urlTown = (lang: Lang, town: string) => urlFood(lang, town);
 export const urlR = (lang: Lang, r: Restaurant) => urlFood(lang, `${r.town}/${r.slug}`);
 /** The restaurant on Google Maps: its own place card when we know its CID, otherwise a search by name and address. */
-export const mapsUrl = (r: Restaurant, town: Town) => r.gmaps ? `https://www.google.com/maps?cid=${r.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${r.name}, ${r.street}, ${town.name}`)}`;
+export const mapsUrl = (r: Pick<Restaurant, "name" | "street" | "gmaps">, town: Town) => r.gmaps ? `https://www.google.com/maps?cid=${r.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${r.name}, ${r.street}, ${town.name}`)}`;

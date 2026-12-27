@@ -1,0 +1,2158 @@
+{
+  "slug": "omodos-24-hours",
+  "section": "places",
+  "tone": "wine",
+  "art": [
+    "grapes",
+    "barrel",
+    "village"
+  ],
+  "cover": [
+    "guides",
+    "guides",
+    "omodos-24-hours"
+  ],
+  "items": [
+    {
+      "id": "kir-yianni",
+      "name": "Stou Kir Yianni",
+      "ref": {
+        "kind": "food",
+        "path": "troodos/stou-kir-yianni"
+      }
+    },
+    {
+      "id": "village",
+      "name": "Omodos",
+      "ref": {
+        "kind": "place",
+        "path": "omodos"
+      }
+    },
+    {
+      "id": "oenou-yi",
+      "name": "Oenou Yi",
+      "ref": {
+        "kind": "winery",
+        "path": "limassol/oenou-yi-winery"
+      }
+    },
+    {
+      "id": "cottages",
+      "name": "Oenou Yi Cottages",
+      "ref": {
+        "kind": "place",
+        "path": "oenou-yi-cottages"
+      }
+    },
+    {
+      "id": "fotini",
+      "name": "Arkatena Fotini",
+      "ref": {
+        "kind": "food",
+        "path": "troodos/arkatena-fotini"
+      }
+    },
+    {
+      "id": "gerolemo",
+      "name": "Ktima Gerolemo",
+      "ref": {
+        "kind": "winery",
+        "path": "limassol/ktima-gerolemo"
+      }
+    },
+    {
+      "id": "katoi",
+      "name": "Katoi",
+      "ref": {
+        "kind": "food",
+        "path": "troodos/katoi"
+      }
+    },
+    {
+      "id": "linos",
+      "name": "Linos Winery",
+      "ref": {
+        "kind": "winery",
+        "path": "limassol/linos-winery"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "place",
+      "path": "platres"
+    },
+    {
+      "kind": "place",
+      "path": "caledonia-waterfall"
+    }
+  ],
+  "posts": [
+    {
+      "id": "C4QCEntInfA",
+      "by": "themos.eatscy",
+      "date": "2024-03-08",
+      "own": false,
+      "reel": true
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Metropolis of Paphos: the monastery of the Holy Cross, Omodos",
+      "url": "https://impaphou.org/ieres-mones/iera-moni-timiou-stafrou-omodous/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: Omodos village",
+      "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/omodos-village-2/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Oenou Yi: hours and booking",
+      "url": "https://oenouyiwine.com/contact/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Oenou Yi Cottages: rooms and prices",
+      "url": "https://oenouyicottages.com.cy/our-rooms/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Ktima Gerolemo: wine brunch on Sundays",
+      "url": "https://www.ktimagerolemo.com/wine-brunching-sundays-winter-edition/",
+      "date": "2026-11-05"
+    },
+    {
+      "kind": "own",
+      "name": "Ktima Gerolemo: tastings",
+      "url": "https://www.ktimagerolemo.com/wine-tastings-masterclasses/",
+      "date": "2026-11-05"
+    },
+    {
+      "kind": "own",
+      "name": "Arkatena Fotini: brunch",
+      "url": "https://arkatenafotini.com/brunch/",
+      "date": "2026-12-25"
+    },
+    {
+      "kind": "own",
+      "name": "Katoi: hours",
+      "url": "https://www.omodosevents.com/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "listing",
+      "name": "Restaurant Guru: Stou Kir Yianni",
+      "url": "https://restaurantguru.com/Stou-Kir-Yianni-Omodos",
+      "date": "2026-12-15"
+    },
+    {
+      "kind": "listing",
+      "name": "Restaurant Guru: Playia, closed",
+      "url": "https://restaurantguru.com/Playia-Restaurant-Omodos",
+      "date": "2026-03-22"
+    },
+    {
+      "kind": "guide",
+      "name": "All About Limassol: Omodos",
+      "url": "https://allaboutlimassol.com/en/omodos",
+      "date": "2026-12"
+    },
+    {
+      "kind": "instagram",
+      "name": "themos.eatscy: 24 hours in Omodos",
+      "url": "https://www.instagram.com/reel/C4QCEntInfA/",
+      "date": "2024-03-08"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "24 hours in Omodos",
+      "h1": "24 hours in Omodos: from Saturday noon to Sunday noon",
+      "seoTitle": "24 hours in Omodos: a weekend in the wine village",
+      "desc": "Omodos hour by hour: a meze lunch, the monastery, a wine tasting, a night in a stone house and brunch with arkatena bread. Prices, hours and phones.",
+      "kicker": "Meze, a monastery, wine and a night in a stone house",
+      "lead": "Omodos is a wine village in the hills above Limassol, 45 to 50 minutes away by car. Most people come at midday, together with the tour buses, and leave after two hours. If you stay the night, you get another village: a quiet square in the evening and warm bread in the morning.",
+      "facts": [
+        {
+          "k": "Best days",
+          "v": "Saturday and Sunday. On Monday much is closed"
+        },
+        {
+          "k": "By car",
+          "v": "45–50 minutes from Limassol, about an hour from Paphos"
+        },
+        {
+          "k": "Parking",
+          "v": "Free, at the entrance to the village"
+        },
+        {
+          "k": "A tasting",
+          "v": "From €15 at Ktima Gerolemo"
+        },
+        {
+          "k": "A night",
+          "v": "From about €150 for a stone studio for two"
+        }
+      ],
+      "body": [
+        {
+          "h": "Saturday",
+          "dl": [
+            {
+              "t": "12:00. A long lunch",
+              "d": "Stou Kir Yianni serves only meze at weekends, about €30–35 a person, sometimes with live music. Book by phone: +357 25 422100. If you want something shorter, Katoi cooks village dishes in an old stone house until 16:00."
+            },
+            {
+              "t": "14:30. The monastery",
+              "d": "The monastery of the Holy Cross, Timios Stavros, stands on the square. In winter it closes at 16:00, in summer at 19:00. Entry is free. Look up at the wooden ceiling of the old meeting hall, and cover your shoulders and knees."
+            },
+            {
+              "t": "15:30. The wine press and the lace",
+              "d": "Near the monastery is Linos tou Charilaou, a stone room with a medieval wine press: two huge beams and a screw. The narrow lace of the village is called pipilla, and there is a lace centre in the monastery buildings."
+            },
+            {
+              "t": "16:30. Wine with a view",
+              "d": "Oenou Yi, at the entrance to the village, is open every day from 10:00 to 18:00, but you have to book: +357 25 446000. The terrace looks out over the vineyards and the red roofs. If you sleep in the Oenou Yi cottages, you get the keys here, from 14:00 to 17:00."
+            },
+            {
+              "t": "Evening. The empty square",
+              "d": "The buses have left, and the lanes are quiet. Not every kitchen is open for dinner in winter, so ask about it when you book lunch."
+            }
+          ]
+        },
+        {
+          "h": "Sunday",
+          "dl": [
+            {
+              "t": "9:00. Warm bread",
+              "d": "At weekends the bakery Arkatena Fotini opens at 9:00. The brunch comes on a warm loaf of arkatena bread: €12–16 a person, for two people or more."
+            },
+            {
+              "t": "12:30. Or brunch with six wines",
+              "d": "Ktima Gerolemo, a winery 1 km north of the village, holds a wine brunch every Sunday: Cypriot food and a tasting of six wines for €20. It starts at 12:30, 13:15, 14:00 and 14:45. You have to book, +357 99 696025, and in winter it is for adults only."
+            }
+          ]
+        },
+        {
+          "h": "Arkatena, the bread of Omodos",
+          "p": [
+            "Arkatena rises on a foam of fermented chickpeas, and the starter takes a whole night. The dough smells of mastic and cinnamon. People eat it soft or dry it into rusks. Since 2015 it has been on the national list of the intangible heritage of Cyprus.",
+            "The family of Arkatena Fotini has baked it since 1935. The bakery also teaches: a workshop takes four hours and costs €65 a person."
+          ]
+        },
+        {
+          "h": "What happened to Playia",
+          "p": [
+            "In the reel that gave us the idea, lunch is at Playia, the restaurant of the Oenou Yi winery. It has closed since then: review sites mark it as permanently closed, and it is gone from the winery's website. So in our plan you have lunch in the village."
+          ]
+        }
+      ],
+      "itemsH": "The stops on this plan",
+      "itemsP": "Each place has a page here with the map, the photos and the phone number.",
+      "items": {
+        "kir-yianni": {
+          "k": "Lunch. Linou 15",
+          "p": [
+            "A family with its own vineyards, a restaurant and guest rooms in stone houses. Meze at weekends."
+          ],
+          "chips": [
+            "Meze",
+            "Book by phone"
+          ]
+        },
+        "village": {
+          "k": "The square, the monastery, the wine press",
+          "p": [
+            "The cobbled square is one of the largest in the villages of Cyprus. Mornings and late afternoons are the quiet hours."
+          ],
+          "chips": [
+            "Free",
+            "About 800 m high"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Wine. At the entrance to the village",
+          "p": [
+            "A large modern winery with local grapes such as Xynisteri and Maratheftiko. With the wine there are packed local snacks, no restaurant."
+          ],
+          "chips": [
+            "Daily 10:00–18:00",
+            "Booking only"
+          ]
+        },
+        "cottages": {
+          "k": "The night. Stone houses in the village",
+          "p": [
+            "Studios and houses for two to five people, run by the winery, €150–250 a night with a breakfast basket. The website offers a free tour and tasting to guests; ask when you book."
+          ],
+          "chips": [
+            "Breakfast basket",
+            "Keys at the winery"
+          ]
+        },
+        "fotini": {
+          "k": "Breakfast. Linou 4",
+          "p": [
+            "The family bakery of arkatena bread, with a café. From Tuesday to Friday it opens at 10:00, at weekends at 9:00."
+          ],
+          "chips": [
+            "Brunch €12–16",
+            "Closed on Monday"
+          ]
+        },
+        "gerolemo": {
+          "k": "Sunday wine brunch. 1 km from the village",
+          "p": [
+            "A family winery that also sells tastings on Fridays, Saturdays and Sundays: three wines for €15, six for €20."
+          ],
+          "chips": [
+            "Booking only",
+            "Adults only in winter"
+          ]
+        },
+        "katoi": {
+          "k": "Another lunch. Linou 25",
+          "p": [
+            "Kleftiko, trout and pork in Commandaria, in a restored house with a cellar. From Tuesday to Sunday, 12:00–16:00."
+          ],
+          "chips": [
+            "Lunch only"
+          ]
+        },
+        "linos": {
+          "k": "Another winery, in the village",
+          "p": [
+            "The Herodotou family makes the first blue wine in Cyprus here. Call before you come: we could not confirm the hours."
+          ],
+          "chips": [
+            "Blue wine"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Before you go",
+          "ul": [
+            "If you plan a tasting, decide who drives. With a room in the village nobody has to.",
+            "Without a car: bus 40 goes from the Leontiou station in Limassol in about 75 minutes. Look up the last bus back before you leave.",
+            "April to June and September to October are the most pleasant months. In December and January it is quiet, and it sometimes snows.",
+            "On 14 September the village celebrates the Holy Cross with a three-day fair. It is lively and very full."
+          ]
+        }
+      ],
+      "photosText": "The reel that gave us the idea for this plan.",
+      "posts": {
+        "C4QCEntInfA": "A day in Omodos, by @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "How much time do I need in Omodos?",
+          "a": "Two hours are enough for the square, the monastery and a coffee. Stay a day and a night if you also want a long lunch, a tasting and a slow morning."
+        },
+        {
+          "q": "Which day is best?",
+          "a": "Saturday to Sunday. Katoi and Arkatena Fotini are closed on Monday, and the wine brunch at Ktima Gerolemo is only on Sunday."
+        },
+        {
+          "q": "Can I get there without a car?",
+          "a": "Yes, by bus 40 from Limassol, about 75 minutes. We found no direct bus from Paphos."
+        },
+        {
+          "q": "Do I have to book the wineries?",
+          "a": "Yes. Oenou Yi and Ktima Gerolemo take visitors only by booking."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "24 ώρες στο Όμοδος",
+      "h1": "24 ώρες στο Όμοδος: από το μεσημέρι του Σαββάτου ως το μεσημέρι της Κυριακής",
+      "seoTitle": "24 ώρες στο Όμοδος: Σαββατοκύριακο στο κρασοχώρι",
+      "desc": "Το Όμοδος ώρα με την ώρα: μεσημεριανός μεζές, μοναστήρι, γευσιγνωσία, νύχτα σε πέτρινο σπίτι και brunch με αρκατένα. Τιμές, ωράρια και τηλέφωνα.",
+      "kicker": "Μεζές, ένα μοναστήρι, κρασί και μια νύχτα σε πέτρινο σπίτι",
+      "lead": "Το Όμοδος είναι κρασοχώρι στους λόφους πάνω από τη Λεμεσό, 45 ως 50 λεπτά με αυτοκίνητο. Οι περισσότεροι έρχονται το μεσημέρι, μαζί με τα τουριστικά λεωφορεία, και φεύγουν μετά από δύο ώρες. Αν μείνετε το βράδυ, βρίσκετε ένα άλλο χωριό: μια ήσυχη πλατεία τη νύχτα και ζεστό ψωμί το πρωί.",
+      "facts": [
+        {
+          "k": "Καλύτερες μέρες",
+          "v": "Σάββατο και Κυριακή. Τη Δευτέρα πολλά είναι κλειστά"
+        },
+        {
+          "k": "Με αυτοκίνητο",
+          "v": "45–50 λεπτά από τη Λεμεσό, περίπου μία ώρα από την Πάφο"
+        },
+        {
+          "k": "Στάθμευση",
+          "v": "Δωρεάν, στην είσοδο του χωριού"
+        },
+        {
+          "k": "Γευσιγνωσία",
+          "v": "Από 15 € στο Ktima Gerolemo"
+        },
+        {
+          "k": "Μια νύχτα",
+          "v": "Από 150 € περίπου για πέτρινο στούντιο για δύο"
+        }
+      ],
+      "body": [
+        {
+          "h": "Σάββατο",
+          "dl": [
+            {
+              "t": "12:00. Ένα μεγάλο μεσημεριανό",
+              "d": "Το Stou Kir Yianni τα Σαββατοκύριακα σερβίρει μόνο μεζέ, περίπου 30–35 € το άτομο, κάποιες φορές με ζωντανή μουσική. Κλείστε τηλεφωνικά: +357 25 422100. Αν θέλετε κάτι πιο σύντομο, το Katoi μαγειρεύει πιάτα του χωριού σε ένα παλιό πέτρινο σπίτι ως τις 16:00."
+            },
+            {
+              "t": "14:30. Το μοναστήρι",
+              "d": "Η Μονή του Τιμίου Σταυρού στέκεται πάνω στην πλατεία. Τον χειμώνα κλείνει στις 16:00, το καλοκαίρι στις 19:00. Η είσοδος είναι δωρεάν. Κοιτάξτε ψηλά, το ξύλινο ταβάνι στην παλιά αίθουσα συνάξεων, και καλύψτε ώμους και γόνατα."
+            },
+            {
+              "t": "15:30. Ο λινός και η δαντέλα",
+              "d": "Κοντά στο μοναστήρι είναι ο Λινός του Χαρίλαου, ένας πέτρινος χώρος με μεσαιωνικό πατητήρι: δύο τεράστια δοκάρια και μια βίδα. Η στενή δαντέλα του χωριού λέγεται πιπίλλα, και στα κτίρια του μοναστηριού υπάρχει κέντρο δαντέλας."
+            },
+            {
+              "t": "16:30. Κρασί με θέα",
+              "d": "Το Oenou Yi, στην είσοδο του χωριού, είναι ανοιχτό κάθε μέρα 10:00–18:00, αλλά πρέπει να κλείσετε: +357 25 446000. Η βεράντα βλέπει στα αμπέλια και στις κόκκινες στέγες. Αν κοιμάστε στα Oenou Yi Cottages, τα κλειδιά τα παίρνετε εδώ, 14:00–17:00."
+            },
+            {
+              "t": "Βράδυ. Η άδεια πλατεία",
+              "d": "Τα λεωφορεία έχουν φύγει και τα σοκάκια είναι ήσυχα. Τον χειμώνα δεν ανοίγει κάθε κουζίνα για βραδινό, γι' αυτό ρωτήστε όταν κλείνετε το μεσημεριανό."
+            }
+          ]
+        },
+        {
+          "h": "Κυριακή",
+          "dl": [
+            {
+              "t": "9:00. Ζεστό ψωμί",
+              "d": "Τα Σαββατοκύριακα ο φούρνος Arkatena Fotini ανοίγει στις 9:00. Το brunch έρχεται πάνω σε ένα ζεστό καρβέλι αρκατένα: 12–16 € το άτομο, για δύο άτομα και πάνω."
+            },
+            {
+              "t": "12:30. Ή brunch με έξι κρασιά",
+              "d": "Το Ktima Gerolemo, οινοποιείο 1 χλμ. βόρεια του χωριού, κάνει κάθε Κυριακή brunch με κρασί: κυπριακό φαγητό και δοκιμή έξι κρασιών με 20 €. Αρχίζει στις 12:30, 13:15, 14:00 και 14:45. Η κράτηση είναι απαραίτητη, +357 99 696025, και τον χειμώνα είναι μόνο για ενήλικες."
+            }
+          ]
+        },
+        {
+          "h": "Η αρκατένα, το ψωμί του Ομόδους",
+          "p": [
+            "Η αρκατένα φουσκώνει με τον αφρό από ρεβίθια που έχουν ζυμωθεί, και το προζύμι θέλει μια ολόκληρη νύχτα. Η ζύμη μυρίζει μαστίχα και κανέλα. Την τρώνε μαλακή ή την ξεραίνουν και γίνεται παξιμάδι. Από το 2015 είναι στον εθνικό κατάλογο άυλης πολιτιστικής κληρονομιάς της Κύπρου.",
+            "Η οικογένεια της Arkatena Fotini την ψήνει από το 1935. Ο φούρνος κάνει και μαθήματα: ένα εργαστήριο κρατά τέσσερις ώρες και κοστίζει 65 € το άτομο."
+          ]
+        },
+        {
+          "h": "Τι έγινε με το Playia",
+          "p": [
+            "Στο reel που μας έδωσε την ιδέα το μεσημεριανό είναι στο Playia, το εστιατόριο του οινοποιείου Oenou Yi. Από τότε έχει κλείσει: οι σελίδες με κριτικές το σημειώνουν μόνιμα κλειστό, και από τον ιστότοπο του οινοποιείου έχει χαθεί. Γι' αυτό στο δικό μας πρόγραμμα τρώτε μεσημεριανό στο χωριό."
+          ]
+        }
+      ],
+      "itemsH": "Οι στάσεις του προγράμματος",
+      "itemsP": "Κάθε μέρος έχει εδώ τη σελίδα του, με χάρτη, φωτογραφίες και τηλέφωνο.",
+      "items": {
+        "kir-yianni": {
+          "k": "Μεσημεριανό. Linou 15",
+          "p": [
+            "Μια οικογένεια με δικά της αμπέλια, ένα εστιατόριο και δωμάτια για επισκέπτες σε πέτρινα σπίτια. Μεζές τα Σαββατοκύριακα."
+          ],
+          "chips": [
+            "Μεζές",
+            "Κράτηση τηλεφωνικά"
+          ]
+        },
+        "village": {
+          "k": "Η πλατεία, το μοναστήρι, ο λινός",
+          "p": [
+            "Η λιθόστρωτη πλατεία είναι από τις μεγαλύτερες στα χωριά της Κύπρου. Οι ήσυχες ώρες είναι τα πρωινά και τα απογεύματα προς το βράδυ."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Υψόμετρο περίπου 800 μ."
+          ]
+        },
+        "oenou-yi": {
+          "k": "Κρασί. Στην είσοδο του χωριού",
+          "p": [
+            "Ένα μεγάλο σύγχρονο οινοποιείο με ντόπιες ποικιλίες όπως Ξυνιστέρι και Μαραθεύτικο. Με το κρασί υπάρχουν συσκευασμένα τοπικά σνακ, εστιατόριο όχι."
+          ],
+          "chips": [
+            "Καθημερινά 10:00–18:00",
+            "Μόνο με κράτηση"
+          ]
+        },
+        "cottages": {
+          "k": "Η νύχτα. Πέτρινα σπίτια στο χωριό",
+          "p": [
+            "Στούντιο και σπίτια για δύο ως πέντε άτομα, που τα έχει το οινοποιείο, 150–250 € τη νύχτα μαζί με ένα καλάθι πρωινού. Ο ιστότοπος προσφέρει στους επισκέπτες δωρεάν ξενάγηση και γευσιγνωσία· ρωτήστε όταν κλείνετε."
+          ],
+          "chips": [
+            "Καλάθι πρωινού",
+            "Κλειδιά στο οινοποιείο"
+          ]
+        },
+        "fotini": {
+          "k": "Πρωινό. Linou 4",
+          "p": [
+            "Ο οικογενειακός φούρνος της αρκατένας, με καφέ. Τρίτη ως Παρασκευή ανοίγει στις 10:00, τα Σαββατοκύριακα στις 9:00."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "Κλειστό τη Δευτέρα"
+          ]
+        },
+        "gerolemo": {
+          "k": "Κυριακάτικο brunch με κρασί. 1 χλμ. από το χωριό",
+          "p": [
+            "Οικογενειακό οινοποιείο που κάνει και γευσιγνωσίες Παρασκευή, Σάββατο και Κυριακή: τρία κρασιά 15 €, έξι 20 €."
+          ],
+          "chips": [
+            "Μόνο με κράτηση",
+            "Τον χειμώνα μόνο ενήλικες"
+          ]
+        },
+        "katoi": {
+          "k": "Άλλο μεσημεριανό. Linou 25",
+          "p": [
+            "Κλέφτικο, πέστροφα και χοιρινό με Κουμανδαρία, σε αναστηλωμένο σπίτι με κελάρι. Τρίτη ως Κυριακή, 12:00–16:00."
+          ],
+          "chips": [
+            "Μόνο μεσημέρι"
+          ]
+        },
+        "linos": {
+          "k": "Άλλο οινοποιείο, μέσα στο χωριό",
+          "p": [
+            "Εδώ η οικογένεια Ηροδότου φτιάχνει το πρώτο μπλε κρασί της Κύπρου. Τηλεφωνήστε πριν έρθετε: το ωράριο δεν μπορέσαμε να το επιβεβαιώσουμε."
+          ],
+          "chips": [
+            "Μπλε κρασί"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Πριν ξεκινήσετε",
+          "ul": [
+            "Αν σκέφτεστε γευσιγνωσία, αποφασίστε ποιος οδηγεί. Με δωμάτιο στο χωριό δεν χρειάζεται να οδηγήσει κανείς.",
+            "Χωρίς αυτοκίνητο: το λεωφορείο 40 φεύγει από τον σταθμό Λεοντίου στη Λεμεσό και κάνει περίπου 75 λεπτά. Δείτε πριν φύγετε πότε είναι το τελευταίο για την επιστροφή.",
+            "Απρίλιος ως Ιούνιος και Σεπτέμβριος ως Οκτώβριος είναι οι πιο ευχάριστοι μήνες. Δεκέμβριο και Ιανουάριο έχει ησυχία, και κάποιες φορές χιονίζει.",
+            "Στις 14 Σεπτεμβρίου το χωριό γιορτάζει τον Τίμιο Σταυρό με τριήμερο πανηγύρι. Έχει ζωντάνια και πάρα πολύ κόσμο."
+          ]
+        }
+      ],
+      "photosText": "Το reel που μας έδωσε την ιδέα για αυτό το πρόγραμμα.",
+      "posts": {
+        "C4QCEntInfA": "Μια μέρα στο Όμοδος, από @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Πόσο χρόνο χρειάζομαι στο Όμοδος;",
+          "a": "Δύο ώρες φτάνουν για την πλατεία, το μοναστήρι και έναν καφέ. Μείνετε μια μέρα και μια νύχτα αν θέλετε και μεγάλο μεσημεριανό, γευσιγνωσία και ένα αργό πρωινό."
+        },
+        {
+          "q": "Ποια μέρα είναι η καλύτερη;",
+          "a": "Σάββατο προς Κυριακή. Το Katoi και το Arkatena Fotini είναι κλειστά τη Δευτέρα, και το brunch με κρασί στο Ktima Gerolemo γίνεται μόνο την Κυριακή."
+        },
+        {
+          "q": "Πάω και χωρίς αυτοκίνητο;",
+          "a": "Ναι, με το λεωφορείο 40 από τη Λεμεσό, περίπου 75 λεπτά. Απευθείας λεωφορείο από την Πάφο δεν βρήκαμε."
+        },
+        {
+          "q": "Πρέπει να κλείσω στα οινοποιεία;",
+          "a": "Ναι. Το Oenou Yi και το Ktima Gerolemo δέχονται επισκέπτες μόνο με κράτηση."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "24 часа в Омодосе",
+      "h1": "24 часа в Омодосе: с субботнего полудня до воскресного",
+      "seoTitle": "24 часа в Омодосе: выходные в винной деревне",
+      "desc": "Омодос по часам: мезе на обед, монастырь, дегустация вина, ночь в каменном доме и бранч с хлебом аркатена. Цены, часы работы и телефоны.",
+      "kicker": "Мезе, монастырь, вино и ночь в каменном доме",
+      "lead": "Омодос — винная деревня в холмах над Лимасолом, в 45–50 минутах езды. Большинство приезжает в полдень, вместе с туристическими автобусами, и через два часа уезжает. Если остаться на ночь, деревня окажется другой: вечером тихая площадь, утром тёплый хлеб.",
+      "facts": [
+        {
+          "k": "Лучшие дни",
+          "v": "Суббота и воскресенье. В понедельник многое закрыто"
+        },
+        {
+          "k": "На машине",
+          "v": "45–50 минут из Лимасола, около часа из Пафоса"
+        },
+        {
+          "k": "Парковка",
+          "v": "Бесплатная, у въезда в деревню"
+        },
+        {
+          "k": "Дегустация",
+          "v": "От 15 € в Ktima Gerolemo"
+        },
+        {
+          "k": "Ночь",
+          "v": "Примерно от 150 € за каменную студию на двоих"
+        }
+      ],
+      "body": [
+        {
+          "h": "Суббота",
+          "dl": [
+            {
+              "t": "12:00. Долгий обед",
+              "d": "По выходным в Stou Kir Yianni подают только мезе, примерно 30–35 € с человека, иногда под живую музыку. Бронируйте по телефону: +357 25 422100. Если хочется короче, Katoi готовит деревенские блюда в старом каменном доме до 16:00."
+            },
+            {
+              "t": "14:30. Монастырь",
+              "d": "Монастырь Святого Креста, Тимиос Ставрос, стоит на площади. Зимой он закрывается в 16:00, летом в 19:00. Вход бесплатный. Посмотрите вверх, на деревянный потолок старого зала собраний, и прикройте плечи и колени."
+            },
+            {
+              "t": "15:30. Винный пресс и кружево",
+              "d": "Рядом с монастырём находится Linos tou Charilaou, каменная комната со средневековым винным прессом: две огромные балки и винт. Узкое кружево этой деревни называется пипилла, и в монастырских постройках есть центр кружева."
+            },
+            {
+              "t": "16:30. Вино с видом",
+              "d": "Oenou Yi у въезда в деревню открыта каждый день с 10:00 до 18:00, но нужно записаться: +357 25 446000. С террасы видны виноградники и красные крыши. Если вы ночуете в Oenou Yi Cottages, ключи выдают здесь же, с 14:00 до 17:00."
+            },
+            {
+              "t": "Вечер. Пустая площадь",
+              "d": "Автобусы уехали, в переулках тихо. Зимой не каждая кухня открыта на ужин, поэтому спросите об этом, когда будете бронировать обед."
+            }
+          ]
+        },
+        {
+          "h": "Воскресенье",
+          "dl": [
+            {
+              "t": "9:00. Тёплый хлеб",
+              "d": "По выходным пекарня Arkatena Fotini открывается в 9:00. Бранч подают на тёплом каравае аркатены: 12–16 € с человека, минимум на двоих."
+            },
+            {
+              "t": "12:30. Или бранч с шестью винами",
+              "d": "Ktima Gerolemo, винодельня в 1 км к северу от деревни, каждое воскресенье проводит винный бранч: кипрская еда и дегустация шести вин за 20 €. Начало в 12:30, 13:15, 14:00 и 14:45. Записываться обязательно, +357 99 696025, а зимой бранч только для взрослых."
+            }
+          ]
+        },
+        {
+          "h": "Аркатена, хлеб Омодоса",
+          "p": [
+            "Аркатена поднимается на пене из забродившего нута, и на закваску уходит целая ночь. Тесто пахнет мастикой и корицей. Хлеб едят мягким или сушат на сухари. С 2015 года он в национальном списке нематериального наследия Кипра.",
+            "Семья Arkatena Fotini печёт его с 1935 года. В пекарне ещё и учат: мастер-класс длится четыре часа и стоит 65 € с человека."
+          ]
+        },
+        {
+          "h": "Что случилось с Playia",
+          "p": [
+            "В рилсе, который подсказал нам идею, обедают в Playia, ресторане винодельни Oenou Yi. С тех пор он закрылся: сайты с отзывами отмечают его закрытым навсегда, и с сайта винодельни он исчез. Поэтому в нашем плане обед в деревне."
+          ]
+        }
+      ],
+      "itemsH": "Остановки этого плана",
+      "itemsP": "У каждого места здесь есть своя страница с картой, фото и телефоном.",
+      "items": {
+        "kir-yianni": {
+          "k": "Обед. Linou, 15",
+          "p": [
+            "Семья со своими виноградниками, рестораном и комнатами для гостей в каменных домах. По выходным мезе."
+          ],
+          "chips": [
+            "Мезе",
+            "Бронь по телефону"
+          ]
+        },
+        "village": {
+          "k": "Площадь, монастырь, винный пресс",
+          "p": [
+            "Мощёная площадь — одна из самых больших в деревнях Кипра. Тихо здесь утром и ближе к вечеру."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Высота около 800 м"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Вино. У въезда в деревню",
+          "p": [
+            "Большая современная винодельня с местными сортами, например Xynisteri и Maratheftiko. К вину дают упакованные местные закуски, ресторана нет."
+          ],
+          "chips": [
+            "Ежедневно 10:00–18:00",
+            "Только по записи"
+          ]
+        },
+        "cottages": {
+          "k": "Ночь. Каменные дома в деревне",
+          "p": [
+            "Студии и дома для компании от двух до пяти человек, ими управляет винодельня; 150–250 € за ночь с корзиной для завтрака. На сайте гостям обещают бесплатную экскурсию и дегустацию, спросите о них при бронировании."
+          ],
+          "chips": [
+            "Корзина для завтрака",
+            "Ключи на винодельне"
+          ]
+        },
+        "fotini": {
+          "k": "Завтрак. Linou, 4",
+          "p": [
+            "Семейная пекарня хлеба аркатена с кафе. Со вторника по пятницу открывается в 10:00, по выходным в 9:00."
+          ],
+          "chips": [
+            "Бранч 12–16 €",
+            "В понедельник закрыто"
+          ]
+        },
+        "gerolemo": {
+          "k": "Воскресный винный бранч. 1 км от деревни",
+          "p": [
+            "Семейная винодельня, где по пятницам, субботам и воскресеньям есть и дегустации: три вина за 15 €, шесть за 20 €."
+          ],
+          "chips": [
+            "Только по записи",
+            "Зимой только взрослые"
+          ]
+        },
+        "katoi": {
+          "k": "Ещё один вариант обеда. Linou, 25",
+          "p": [
+            "Клефтико, форель и свинина в коммандарии, в отреставрированном доме с погребом. Со вторника по воскресенье, 12:00–16:00."
+          ],
+          "chips": [
+            "Только обед"
+          ]
+        },
+        "linos": {
+          "k": "Ещё одна винодельня, в самой деревне",
+          "p": [
+            "Семья Иродоту делает здесь первое голубое вино Кипра. Перед визитом позвоните: подтвердить часы работы нам не удалось."
+          ],
+          "chips": [
+            "Голубое вино"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Перед поездкой",
+          "ul": [
+            "Если планируете дегустацию, решите, кто за рулём. С ночёвкой в деревне за руль садиться не придётся никому.",
+            "Без машины: автобус 40 идёт от станции Leontiou в Лимасоле примерно 75 минут. Перед выездом посмотрите, когда последний автобус обратно.",
+            "Приятнее всего с апреля по июнь и с сентября по октябрь. В декабре и январе тихо, а иногда идёт снег.",
+            "14 сентября в деревне празднуют день Святого Креста, ярмарка длится три дня. Весело и очень многолюдно."
+          ]
+        }
+      ],
+      "photosText": "Рилс, который подсказал нам идею этого плана.",
+      "posts": {
+        "C4QCEntInfA": "День в Омодосе, от @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Сколько времени нужно на Омодос?",
+          "a": "На площадь, монастырь и кофе хватит двух часов. Если хотите ещё долгий обед, дегустацию и неспешное утро, оставайтесь на день и ночь."
+        },
+        {
+          "q": "В какой день лучше приехать?",
+          "a": "С субботы на воскресенье. Katoi и Arkatena Fotini в понедельник закрыты, а винный бранч в Ktima Gerolemo бывает только в воскресенье."
+        },
+        {
+          "q": "Можно ли добраться без машины?",
+          "a": "Да, на автобусе 40 из Лимасола, около 75 минут. Прямого автобуса из Пафоса мы не нашли."
+        },
+        {
+          "q": "Нужно ли записываться на винодельни?",
+          "a": "Да. Oenou Yi и Ktima Gerolemo принимают гостей только по записи."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "24 שעות באומודוס",
+      "h1": "24 שעות באומודוס: משבת בצהריים עד ראשון בצהריים",
+      "seoTitle": "24 שעות באומודוס: סוף שבוע בכפר היין",
+      "desc": "אומודוס שעה אחרי שעה: מזה לצהריים, המנזר, טעימת יין, לילה בבית אבן ובראנץ' עם לחם ארקטנה. עם מחירים, שעות וטלפונים.",
+      "kicker": "מזה, מנזר, יין ולילה בבית אבן",
+      "lead": "אומודוס הוא כפר יין בגבעות שמעל לימסול, 45 עד 50 דקות נסיעה ממנה. רוב האנשים מגיעים בצהריים, יחד עם אוטובוסי הטיולים, ועוזבים אחרי שעתיים. מי שנשארים ללילה מקבלים כפר אחר: כיכר שקטה בערב ולחם חם בבוקר.",
+      "facts": [
+        {
+          "k": "הימים הכי טובים",
+          "v": "שבת וראשון. בשני הרבה מקומות סגורים"
+        },
+        {
+          "k": "ברכב",
+          "v": "45–50 דקות מלימסול, כשעה מפאפוס"
+        },
+        {
+          "k": "חניה",
+          "v": "בחינם, בכניסה לכפר"
+        },
+        {
+          "k": "טעימת יין",
+          "v": "מ־€15 ב־Ktima Gerolemo"
+        },
+        {
+          "k": "לילה",
+          "v": "מ־€150 בערך לסטודיו מאבן לשניים"
+        }
+      ],
+      "body": [
+        {
+          "h": "שבת",
+          "dl": [
+            {
+              "t": "12:00. צהריים ארוכים",
+              "d": "ב־Stou Kir Yianni מגישים בסופי שבוע רק מזה, כ־€30–35 לאדם, לפעמים עם מוזיקה חיה. הזמינו בטלפון: ⁦+357 25 422100⁩. אם אתם רוצים משהו קצר יותר, ב־Katoi מבשלים אוכל כפרי בבית אבן ישן עד 16:00."
+            },
+            {
+              "t": "14:30. המנזר",
+              "d": "מנזר הצלב הקדוש, טימיוס סטברוס, עומד בכיכר. בחורף הוא נסגר ב־16:00, בקיץ ב־19:00. הכניסה חופשית. הרימו מבט אל תקרת העץ של אולם האסיפות הישן, וכסו כתפיים וברכיים."
+            },
+            {
+              "t": "15:30. הגת והתחרה",
+              "d": "ליד המנזר נמצא Linos tou Charilaou, חדר אבן עם גת מימי הביניים: שתי קורות ענקיות ובורג. לתחרה הצרה של הכפר קוראים פיפילה, ובבנייני המנזר יש מרכז תחרה."
+            },
+            {
+              "t": "16:30. יין עם נוף",
+              "d": "Oenou Yi, בכניסה לכפר, פתוח כל יום מ־10:00 עד 18:00, אבל חייבים להזמין מראש: ⁦+357 25 446000⁩. המרפסת משקיפה על הכרמים ועל הגגות האדומים. אם אתם ישנים ב־Oenou Yi Cottages, כאן מקבלים את המפתחות, מ־14:00 עד 17:00."
+            },
+            {
+              "t": "ערב. הכיכר הריקה",
+              "d": "האוטובוסים נסעו, והסמטאות שקטות. בחורף לא כל המטבחים פתוחים בערב, אז שאלו על כך כשאתם מזמינים מקום לצהריים."
+            }
+          ]
+        },
+        {
+          "h": "ראשון",
+          "dl": [
+            {
+              "t": "9:00. לחם חם",
+              "d": "בסופי שבוע המאפייה Arkatena Fotini נפתחת ב־9:00. הבראנץ' מגיע על כיכר חמה של לחם ארקטנה: €12–16 לאדם, לשני אנשים או יותר."
+            },
+            {
+              "t": "12:30. או בראנץ' עם שישה יינות",
+              "d": "ב־Ktima Gerolemo, יקב במרחק 1 ק״מ מצפון לכפר, מתקיים בכל יום ראשון בראנץ' יין: אוכל קפריסאי וטעימה של שישה יינות ב־€20. הוא מתחיל ב־12:30, ב־13:15, ב־14:00 וב־14:45. חייבים להזמין, ⁦+357 99 696025⁩, ובחורף הוא למבוגרים בלבד."
+            }
+          ]
+        },
+        {
+          "h": "ארקטנה, הלחם של אומודוס",
+          "p": [
+            "ארקטנה תופחת על קצף של גרגרי חומוס מותססים, והכנת המחמצת נמשכת לילה שלם. לבצק יש ריח של מסטיק וקינמון. אוכלים אותה רכה או מייבשים אותה לצנימים. מאז 2015 היא ברשימה הלאומית של המורשת הבלתי מוחשית של קפריסין.",
+            "המשפחה של Arkatena Fotini אופה אותה מאז 1935. במאפייה גם מלמדים: הסדנה נמשכת ארבע שעות ועולה €65 לאדם."
+          ]
+        },
+        {
+          "h": "מה קרה ל־Playia",
+          "p": [
+            "בריל שנתן לנו את הרעיון אוכלים צהריים ב־Playia, המסעדה של היקב Oenou Yi. מאז היא נסגרה: אתרי ביקורות מסמנים אותה כסגורה לצמיתות, והיא נעלמה מאתר היקב. לכן בתוכנית שלנו אוכלים צהריים בכפר."
+          ]
+        }
+      ],
+      "itemsH": "התחנות בתוכנית",
+      "itemsP": "לכל מקום יש כאן עמוד עם המפה, התמונות ומספר הטלפון.",
+      "items": {
+        "kir-yianni": {
+          "k": "צהריים. Linou 15",
+          "p": [
+            "משפחה עם כרמים משלה, מסעדה וחדרי אירוח בבתי אבן. בסופי שבוע מגישים מזה."
+          ],
+          "chips": [
+            "מזה",
+            "הזמנה בטלפון"
+          ]
+        },
+        "village": {
+          "k": "הכיכר, המנזר, הגת",
+          "p": [
+            "הכיכר המרוצפת היא אחת הגדולות בכפרי קפריסין. השעות השקטות הן הבוקר ואחר הצהריים המאוחר."
+          ],
+          "chips": [
+            "בחינם",
+            "גובה של כ־800 מטר"
+          ]
+        },
+        "oenou-yi": {
+          "k": "יין. בכניסה לכפר",
+          "p": [
+            "יקב מודרני גדול עם ענבים מקומיים כמו Xynisteri ו־Maratheftiko. ליד היין יש חטיפים מקומיים ארוזים, בלי מסעדה."
+          ],
+          "chips": [
+            "כל יום 10:00–18:00",
+            "רק בהזמנה מראש"
+          ]
+        },
+        "cottages": {
+          "k": "הלילה. בתי אבן בכפר",
+          "p": [
+            "סטודיואים ובתים לשניים עד חמישה אנשים, שהיקב מפעיל, €150–250 ללילה עם סלסלת ארוחת בוקר. באתר מוצעים לאורחים סיור וטעימה בחינם; שאלו על כך כשאתם מזמינים."
+          ],
+          "chips": [
+            "סלסלת ארוחת בוקר",
+            "מפתחות ביקב"
+          ]
+        },
+        "fotini": {
+          "k": "ארוחת בוקר. Linou 4",
+          "p": [
+            "המאפייה המשפחתית של לחם הארקטנה, עם בית קפה. משלישי עד שישי היא נפתחת ב־10:00, בסופי שבוע ב־9:00."
+          ],
+          "chips": [
+            "בראנץ' €12–16",
+            "סגורה ביום שני"
+          ]
+        },
+        "gerolemo": {
+          "k": "בראנץ' יין של יום ראשון. 1 ק״מ מהכפר",
+          "p": [
+            "יקב משפחתי שמוכר גם טעימות בימי שישי, שבת וראשון: שלושה יינות ב־€15, שישה ב־€20."
+          ],
+          "chips": [
+            "רק בהזמנה מראש",
+            "בחורף למבוגרים בלבד"
+          ]
+        },
+        "katoi": {
+          "k": "עוד אפשרות לצהריים. Linou 25",
+          "p": [
+            "קלפטיקו, פורל וחזיר בקומנדריה, בבית משוחזר עם מרתף. משלישי עד ראשון, 12:00–16:00."
+          ],
+          "chips": [
+            "רק צהריים"
+          ]
+        },
+        "linos": {
+          "k": "עוד יקב, בכפר",
+          "p": [
+            "משפחת הרודוטו מייצרת כאן את היין הכחול הראשון בקפריסין. התקשרו לפני שאתם באים: לא הצלחנו לאמת את השעות."
+          ],
+          "chips": [
+            "יין כחול"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "לפני שיוצאים",
+          "ul": [
+            "אם אתם מתכננים טעימה, החליטו מי נוהגים. עם חדר בכפר אף אחד לא צריך.",
+            "בלי רכב: אוטובוס 40 יוצא מתחנת Leontiou בלימסול ומגיע בכ־75 דקות. לפני שאתם יוצאים, בדקו מתי האוטובוס האחרון חזרה.",
+            "אפריל עד יוני וספטמבר עד אוקטובר הם החודשים הנעימים ביותר. בדצמבר ובינואר שקט, ולפעמים יורד שלג.",
+            "ב־14 בספטמבר הכפר חוגג את חג הצלב הקדוש ביריד של שלושה ימים. תוסס שם וצפוף מאוד."
+          ]
+        }
+      ],
+      "photosText": "הריל שנתן לנו את הרעיון לתוכנית הזאת.",
+      "posts": {
+        "C4QCEntInfA": "יום באומודוס, מאת @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "כמה זמן צריך באומודוס?",
+          "a": "שעתיים מספיקות לכיכר, למנזר ולקפה. הישארו יממה אם אתם רוצים גם צהריים ארוכים, טעימת יין ובוקר איטי."
+        },
+        {
+          "q": "איזה יום הכי טוב?",
+          "a": "משבת לראשון. Katoi ו־Arkatena Fotini סגורות ביום שני, ובראנץ' היין ב־Ktima Gerolemo מתקיים רק בראשון."
+        },
+        {
+          "q": "אפשר להגיע לשם בלי רכב?",
+          "a": "כן, באוטובוס 40 מלימסול, כ־75 דקות. אוטובוס ישיר מפאפוס לא מצאנו."
+        },
+        {
+          "q": "צריך להזמין מקום ביקבים?",
+          "a": "כן. Oenou Yi ו־Ktima Gerolemo מקבלים מבקרים רק בהזמנה מראש."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "24 godziny w Omodos",
+      "h1": "24 godziny w Omodos: od soboty w południe do niedzieli w południe",
+      "seoTitle": "24 godziny w Omodos: weekend w winiarskiej wiosce",
+      "desc": "Omodos godzina po godzinie: lunch z meze, klasztor, degustacja wina, noc w kamiennym domu i brunch z chlebem arkatena. Ceny, godziny i telefony.",
+      "kicker": "Meze, klasztor, wino i noc w kamiennym domu",
+      "lead": "Omodos to winiarska wioska na wzgórzach nad Limassolem, 45–50 minut samochodem od miasta. Większość ludzi przyjeżdża w środku dnia, razem z autokarami, i po dwóch godzinach odjeżdża. Jeśli zostaniesz na noc, zobaczysz inną wieś: cichy plac wieczorem i ciepły chleb rano.",
+      "facts": [
+        {
+          "k": "Najlepsze dni",
+          "v": "Sobota i niedziela. W poniedziałki wiele miejsc jest zamkniętych"
+        },
+        {
+          "k": "Samochodem",
+          "v": "45–50 minut z Limassolu, około godziny z Pafos"
+        },
+        {
+          "k": "Parking",
+          "v": "Bezpłatny, przy wjeździe do wsi"
+        },
+        {
+          "k": "Degustacja",
+          "v": "Od 15 € w Ktima Gerolemo"
+        },
+        {
+          "k": "Nocleg",
+          "v": "Od około 150 € za kamienne studio dla dwóch osób"
+        }
+      ],
+      "body": [
+        {
+          "h": "Sobota",
+          "dl": [
+            {
+              "t": "12:00. Długi lunch",
+              "d": "Stou Kir Yianni w weekendy podaje tylko meze, za około 30–35 € od osoby, czasem z muzyką na żywo. Zarezerwuj telefonicznie: +357 25 422100. Jeśli wolisz coś krótszego, Katoi do 16:00 gotuje wiejskie dania w starym kamiennym domu."
+            },
+            {
+              "t": "14:30. Klasztor",
+              "d": "Klasztor Świętego Krzyża, Timios Stavros, stoi przy placu. Zimą zamyka się o 16:00, latem o 19:00. Wstęp jest wolny. Spójrz w górę na drewniany sufit dawnej sali zgromadzeń i zakryj ramiona i kolana."
+            },
+            {
+              "t": "15:30. Tłocznia wina i koronki",
+              "d": "Niedaleko klasztoru jest Linos tou Charilaou, kamienne pomieszczenie ze średniowieczną tłocznią wina: dwie ogromne belki i śruba. Wąska koronka z tej wsi nazywa się pipilla, a w budynkach klasztornych działa centrum koronki."
+            },
+            {
+              "t": "16:30. Wino z widokiem",
+              "d": "Oenou Yi, przy wjeździe do wsi, jest otwarte codziennie od 10:00 do 18:00, ale trzeba zarezerwować: +357 25 446000. Z tarasu widać winnice i czerwone dachy. Jeśli nocujesz w domkach Oenou Yi, klucze odbierasz właśnie tutaj, od 14:00 do 17:00."
+            },
+            {
+              "t": "Wieczór. Pusty plac",
+              "d": "Autokary odjechały, a w uliczkach jest cicho. Zimą nie każda kuchnia podaje kolację, więc zapytaj o to przy rezerwacji lunchu."
+            }
+          ]
+        },
+        {
+          "h": "Niedziela",
+          "dl": [
+            {
+              "t": "9:00. Ciepły chleb",
+              "d": "W weekendy piekarnia Arkatena Fotini otwiera się o 9:00. Brunch podaje się na ciepłym bochenku chleba arkatena: 12–16 € od osoby, dla co najmniej dwóch osób."
+            },
+            {
+              "t": "12:30. Albo brunch z sześcioma winami",
+              "d": "Ktima Gerolemo, winiarnia 1 km na północ od wsi, w każdą niedzielę robi brunch z winem: cypryjskie jedzenie i degustacja sześciu win za 20 €. Zaczyna się o 12:30, 13:15, 14:00 i 14:45. Rezerwacja jest konieczna, +357 99 696025, a zimą brunch jest tylko dla dorosłych."
+            }
+          ]
+        },
+        {
+          "h": "Arkatena, chleb z Omodos",
+          "p": [
+            "Arkatena rośnie na pianie ze sfermentowanej ciecierzycy, a zaczyn potrzebuje całej nocy. Ciasto pachnie mastyksem i cynamonem. Je się ją miękką albo suszy na suchary. Od 2015 roku jest na krajowej liście niematerialnego dziedzictwa Cypru.",
+            "Rodzina Arkatena Fotini piecze ją od 1935 roku. Piekarnia też uczy: warsztaty trwają cztery godziny i kosztują 65 € od osoby."
+          ]
+        },
+        {
+          "h": "Co się stało z Playią",
+          "p": [
+            "W rolce, od której wziął się ten pomysł, lunch jest w Playii, restauracji winiarni Oenou Yi. Od tamtej pory została zamknięta: serwisy z opiniami oznaczają ją jako zamkniętą na stałe, a ze strony winiarni zniknęła. Dlatego w naszym planie lunch jest we wsi."
+          ]
+        }
+      ],
+      "itemsH": "Przystanki tego planu",
+      "itemsP": "Każde z tych miejsc ma u nas stronę z mapą, zdjęciami i numerem telefonu.",
+      "items": {
+        "kir-yianni": {
+          "k": "Lunch. Linou 15",
+          "p": [
+            "Rodzina z własnymi winnicami, restauracją i pokojami gościnnymi w kamiennych domach. W weekendy meze."
+          ],
+          "chips": [
+            "Meze",
+            "Rezerwacja telefoniczna"
+          ]
+        },
+        "village": {
+          "k": "Plac, klasztor, tłocznia wina",
+          "p": [
+            "Brukowany plac to jeden z największych w cypryjskich wsiach. Spokojniej jest rano i późnym popołudniem."
+          ],
+          "chips": [
+            "Za darmo",
+            "Około 800 m n.p.m."
+          ]
+        },
+        "oenou-yi": {
+          "k": "Wino. Przy wjeździe do wsi",
+          "p": [
+            "Duża nowoczesna winiarnia z miejscowymi szczepami, takimi jak Xynisteri i Maratheftiko. Do wina są paczkowane lokalne przekąski, restauracji nie ma."
+          ],
+          "chips": [
+            "Codziennie 10:00–18:00",
+            "Tylko z rezerwacją"
+          ]
+        },
+        "cottages": {
+          "k": "Nocleg. Kamienne domy we wsi",
+          "p": [
+            "Studia i domy dla dwóch do pięciu osób prowadzone przez winiarnię, 150–250 € za noc z koszem śniadaniowym. Strona proponuje gościom bezpłatne zwiedzanie i degustację; zapytaj o to przy rezerwacji."
+          ],
+          "chips": [
+            "Kosz śniadaniowy",
+            "Klucze w winiarni"
+          ]
+        },
+        "fotini": {
+          "k": "Śniadanie. Linou 4",
+          "p": [
+            "Rodzinna piekarnia chleba arkatena z kawiarnią. Od wtorku do piątku otwiera się o 10:00, w weekendy o 9:00."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "W poniedziałki zamknięte"
+          ]
+        },
+        "gerolemo": {
+          "k": "Niedzielny brunch z winem. 1 km od wsi",
+          "p": [
+            "Rodzinna winiarnia, która sprzedaje też degustacje w piątki, soboty i niedziele: trzy wina za 15 €, sześć za 20 €."
+          ],
+          "chips": [
+            "Tylko z rezerwacją",
+            "Zimą tylko dla dorosłych"
+          ]
+        },
+        "katoi": {
+          "k": "Inny lunch. Linou 25",
+          "p": [
+            "Kleftiko, pstrąg i wieprzowina w Commandarii, w odnowionym domu z piwnicą. Od wtorku do niedzieli, 12:00–16:00."
+          ],
+          "chips": [
+            "Tylko lunch"
+          ]
+        },
+        "linos": {
+          "k": "Jeszcze jedna winiarnia, we wsi",
+          "p": [
+            "Rodzina Herodotou robi tu pierwsze niebieskie wino na Cyprze. Przed przyjazdem zadzwoń: godzin otwarcia nie udało nam się potwierdzić."
+          ],
+          "chips": [
+            "Niebieskie wino"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Zanim pojedziesz",
+          "ul": [
+            "Jeśli planujesz degustację, ustalcie, kto prowadzi. Z noclegiem we wsi nie musi nikt.",
+            "Bez samochodu: autobus 40 jedzie z dworca Leontiou w Limassolu około 75 minut. Zanim wyruszysz, sprawdź ostatni kurs powrotny.",
+            "Najprzyjemniejsze miesiące to kwiecień–czerwiec oraz wrzesień i październik. W grudniu i styczniu jest spokojnie, a czasem pada śnieg.",
+            "14 września wieś świętuje dzień Świętego Krzyża trzydniowym jarmarkiem. Jest wesoło i bardzo tłoczno."
+          ]
+        }
+      ],
+      "photosText": "Rolka, od której wziął się pomysł na ten plan.",
+      "posts": {
+        "C4QCEntInfA": "Dzień w Omodos – @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Ile czasu potrzeba na Omodos?",
+          "a": "Na plac, klasztor i kawę wystarczą dwie godziny. Zostań na dzień i noc, jeśli chcesz też długiego lunchu, degustacji i spokojnego poranka."
+        },
+        {
+          "q": "Który dzień jest najlepszy?",
+          "a": "Od soboty do niedzieli. Katoi i Arkatena Fotini są w poniedziałki zamknięte, a brunch z winem w Ktima Gerolemo jest tylko w niedziele."
+        },
+        {
+          "q": "Czy dojadę tam bez samochodu?",
+          "a": "Tak, autobusem 40 z Limassolu, około 75 minut. Bezpośredniego autobusu z Pafos nie znaleźliśmy."
+        },
+        {
+          "q": "Czy winiarnie trzeba rezerwować?",
+          "a": "Tak. Oenou Yi i Ktima Gerolemo przyjmują tylko po rezerwacji."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "24 Stunden in Omodos",
+      "h1": "24 Stunden in Omodos: von Samstagmittag bis Sonntagmittag",
+      "seoTitle": "24 Stunden in Omodos: ein Wochenende im Weindorf",
+      "desc": "Omodos Stunde für Stunde: Meze zum Mittag, Kloster, Weinprobe, eine Nacht im Steinhaus und Brunch mit Arkatena-Brot. Preise, Zeiten und Telefonnummern.",
+      "kicker": "Meze, ein Kloster, Wein und eine Nacht im Steinhaus",
+      "lead": "Omodos ist ein Weindorf in den Hügeln oberhalb von Limassol, mit dem Auto 45 bis 50 Minuten entfernt. Die meisten kommen mittags, zusammen mit den Reisebussen, und fahren nach zwei Stunden wieder. Wer über Nacht bleibt, erlebt ein anderes Dorf: abends einen stillen Platz und morgens warmes Brot.",
+      "facts": [
+        {
+          "k": "Beste Tage",
+          "v": "Samstag und Sonntag. Montags ist vieles geschlossen"
+        },
+        {
+          "k": "Mit dem Auto",
+          "v": "45–50 Minuten ab Limassol, etwa eine Stunde ab Paphos"
+        },
+        {
+          "k": "Parken",
+          "v": "Kostenlos, am Dorfeingang"
+        },
+        {
+          "k": "Eine Weinprobe",
+          "v": "Ab 15 € bei Ktima Gerolemo"
+        },
+        {
+          "k": "Eine Nacht",
+          "v": "Ab etwa 150 € für ein Studio im Steinhaus für zwei"
+        }
+      ],
+      "body": [
+        {
+          "h": "Samstag",
+          "dl": [
+            {
+              "t": "12:00. Ein langes Mittagessen",
+              "d": "Stou Kir Yianni serviert am Wochenende nur Meze, etwa 30–35 € pro Person, manchmal mit Livemusik. Reserviert wird telefonisch: +357 25 422100. Wer es kürzer mag: Katoi kocht bis 16:00 Uhr Dorfgerichte in einem alten Steinhaus."
+            },
+            {
+              "t": "14:30. Das Kloster",
+              "d": "Das Kloster des Heiligen Kreuzes, Timios Stavros, steht am Platz. Im Winter schließt es um 16:00 Uhr, im Sommer um 19:00 Uhr. Der Eintritt ist frei. Im alten Versammlungssaal zur Holzdecke hinaufschauen, und Schultern und Knie bedecken."
+            },
+            {
+              "t": "15:30. Die Weinpresse und die Spitze",
+              "d": "Nahe dem Kloster liegt Linos tou Charilaou, ein Steinraum mit einer mittelalterlichen Weinpresse: zwei riesige Balken und eine Schraube. Die schmale Spitze des Dorfes heißt Pipilla, und in den Klostergebäuden gibt es ein Zentrum für Spitze."
+            },
+            {
+              "t": "16:30. Wein mit Aussicht",
+              "d": "Oenou Yi am Dorfeingang hat täglich von 10:00 bis 18:00 Uhr geöffnet, aber man muss reservieren: +357 25 446000. Die Terrasse blickt über die Weinberge und die roten Dächer. Wer in den Oenou Yi Cottages schläft, bekommt hier die Schlüssel, von 14:00 bis 17:00 Uhr."
+            },
+            {
+              "t": "Abend. Der leere Platz",
+              "d": "Die Busse sind weg, und in den Gassen ist es still. Im Winter hat nicht jede Küche abends geöffnet, also schon bei der Reservierung fürs Mittagessen danach fragen."
+            }
+          ]
+        },
+        {
+          "h": "Sonntag",
+          "dl": [
+            {
+              "t": "9:00. Warmes Brot",
+              "d": "Am Wochenende öffnet die Bäckerei Arkatena Fotini um 9:00 Uhr. Der Brunch kommt auf einem warmen Laib Arkatena-Brot: 12–16 € pro Person, ab zwei Personen."
+            },
+            {
+              "t": "12:30. Oder Brunch mit sechs Weinen",
+              "d": "Ktima Gerolemo, ein Weingut 1 km nördlich des Dorfes, veranstaltet jeden Sonntag einen Wein-Brunch: zyprisches Essen und eine Verkostung von sechs Weinen für 20 €. Beginn ist um 12:30, 13:15, 14:00 und 14:45 Uhr. Man muss reservieren, +357 99 696025, und im Winter ist er nur für Erwachsene."
+            }
+          ]
+        },
+        {
+          "h": "Arkatena, das Brot von Omodos",
+          "p": [
+            "Arkatena geht mit einem Schaum aus fermentierten Kichererbsen auf, und der Ansatz braucht eine ganze Nacht. Der Teig duftet nach Mastix und Zimt. Man isst das Brot weich oder trocknet es zu Zwieback. Seit 2015 steht es auf der nationalen Liste des immateriellen Kulturerbes Zyperns.",
+            "Die Familie von Arkatena Fotini backt es seit 1935. Die Bäckerei gibt auch Kurse: Ein Workshop dauert vier Stunden und kostet 65 € pro Person."
+          ]
+        },
+        {
+          "h": "Was aus Playia geworden ist",
+          "p": [
+            "In dem Reel, das uns auf die Idee brachte, isst man mittags im Playia, dem Restaurant des Weinguts Oenou Yi. Seitdem hat es geschlossen: Bewertungsportale führen es als dauerhaft geschlossen, und von der Website des Weinguts ist es verschwunden. In unserem Plan isst man deshalb im Dorf zu Mittag."
+          ]
+        }
+      ],
+      "itemsH": "Die Stationen dieses Plans",
+      "itemsP": "Zu jedem Ort gibt es hier eine Seite mit Karte, Fotos und Telefonnummer.",
+      "items": {
+        "kir-yianni": {
+          "k": "Mittagessen. Linou 15",
+          "p": [
+            "Eine Familie mit eigenen Weinbergen, einem Restaurant und Gästezimmern in Steinhäusern. Meze am Wochenende."
+          ],
+          "chips": [
+            "Meze",
+            "Telefonisch reservieren"
+          ]
+        },
+        "village": {
+          "k": "Der Platz, das Kloster, die Weinpresse",
+          "p": [
+            "Der gepflasterte Platz ist einer der größten in den Dörfern Zyperns. Ruhig ist es morgens und am späten Nachmittag."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Etwa 800 m hoch"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Wein. Am Dorfeingang",
+          "p": [
+            "Ein großes, modernes Weingut mit einheimischen Rebsorten wie Xynisteri und Maratheftiko. Zum Wein gibt es abgepackte Snacks aus der Gegend, kein Restaurant."
+          ],
+          "chips": [
+            "Täglich 10:00–18:00",
+            "Nur mit Reservierung"
+          ]
+        },
+        "cottages": {
+          "k": "Die Nacht. Steinhäuser im Dorf",
+          "p": [
+            "Studios und Häuser für zwei bis fünf Personen, vom Weingut geführt, 150–250 € pro Nacht mit Frühstückskorb. Die Website bietet Gästen eine kostenlose Führung mit Verkostung an; bei der Buchung danach fragen."
+          ],
+          "chips": [
+            "Frühstückskorb",
+            "Schlüssel im Weingut"
+          ]
+        },
+        "fotini": {
+          "k": "Frühstück. Linou 4",
+          "p": [
+            "Die Familienbäckerei für Arkatena-Brot, mit Café. Dienstags bis freitags öffnet sie um 10:00 Uhr, am Wochenende um 9:00 Uhr."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "Montags geschlossen"
+          ]
+        },
+        "gerolemo": {
+          "k": "Wein-Brunch am Sonntag. 1 km vom Dorf",
+          "p": [
+            "Ein Familienweingut, das freitags, samstags und sonntags auch Weinproben verkauft: drei Weine für 15 €, sechs für 20 €."
+          ],
+          "chips": [
+            "Nur mit Reservierung",
+            "Im Winter nur Erwachsene"
+          ]
+        },
+        "katoi": {
+          "k": "Noch ein Mittagessen. Linou 25",
+          "p": [
+            "Kleftiko, Forelle und Schweinefleisch in Commandaria, in einem restaurierten Haus mit Keller. Dienstags bis sonntags, 12:00–16:00 Uhr."
+          ],
+          "chips": [
+            "Nur mittags"
+          ]
+        },
+        "linos": {
+          "k": "Noch ein Weingut, im Dorf",
+          "p": [
+            "Die Familie Herodotou macht hier den ersten blauen Wein Zyperns. Vor dem Besuch anrufen: Die Zeiten konnten wir nicht bestätigen."
+          ],
+          "chips": [
+            "Blauer Wein"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Vor der Fahrt",
+          "ul": [
+            "Wer eine Weinprobe plant, klärt vorher, wer fährt. Mit einem Zimmer im Dorf muss niemand fahren.",
+            "Ohne Auto: Bus 40 fährt vom Busbahnhof Leontiou in Limassol in etwa 75 Minuten hin. Vor der Abfahrt nachsehen, wann der letzte Bus zurückfährt.",
+            "Am angenehmsten sind April bis Juni und September bis Oktober. Im Dezember und Januar ist es ruhig, und manchmal schneit es.",
+            "Am 14. September feiert das Dorf das Heilige Kreuz mit einem dreitägigen Jahrmarkt. Dann ist es lebhaft und sehr voll."
+          ]
+        }
+      ],
+      "photosText": "Das Reel, das uns auf die Idee zu diesem Plan brachte.",
+      "posts": {
+        "C4QCEntInfA": "Ein Tag in Omodos, von @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Wie viel Zeit braucht man in Omodos?",
+          "a": "Für den Platz, das Kloster und einen Kaffee reichen zwei Stunden. Einen Tag und eine Nacht bleibt man, wenn man auch ein langes Mittagessen, eine Weinprobe und einen ruhigen Morgen möchte."
+        },
+        {
+          "q": "Welcher Tag ist der beste?",
+          "a": "Samstag auf Sonntag. Katoi und Arkatena Fotini sind montags geschlossen, und den Wein-Brunch bei Ktima Gerolemo gibt es nur sonntags."
+        },
+        {
+          "q": "Kommt man ohne Auto hin?",
+          "a": "Ja, mit Bus 40 ab Limassol, etwa 75 Minuten. Einen direkten Bus ab Paphos haben wir nicht gefunden."
+        },
+        {
+          "q": "Muss man bei den Weingütern reservieren?",
+          "a": "Ja. Oenou Yi und Ktima Gerolemo nehmen Besucher nur mit Reservierung."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "24 timmar i Omodos",
+      "h1": "24 timmar i Omodos: från lördag kl. 12 till söndag kl. 12",
+      "seoTitle": "24 timmar i Omodos: en helg i vinbyn",
+      "desc": "Omodos timme för timme: mezelunch, klostret, en vinprovning, en natt i ett stenhus och brunch med arkatenabröd. Priser, öppettider och telefonnummer.",
+      "kicker": "Meze, ett kloster, vin och en natt i ett stenhus",
+      "lead": "Omodos är en vinby i bergen ovanför Limassol, 45 till 50 minuter bort med bil. De flesta kommer mitt på dagen, samtidigt som turistbussarna, och åker efter två timmar. Stannar du över natten får du en annan by: ett tyst torg på kvällen och varmt bröd på morgonen.",
+      "facts": [
+        {
+          "k": "Bästa dagarna",
+          "v": "Lördag och söndag. På måndagar är mycket stängt"
+        },
+        {
+          "k": "Med bil",
+          "v": "45–50 minuter från Limassol, omkring en timme från Pafos"
+        },
+        {
+          "k": "Parkering",
+          "v": "Gratis, vid infarten till byn"
+        },
+        {
+          "k": "En provning",
+          "v": "Från 15 € på Ktima Gerolemo"
+        },
+        {
+          "k": "En natt",
+          "v": "Från omkring 150 € för en studio i ett stenhus för två"
+        }
+      ],
+      "body": [
+        {
+          "h": "Lördag",
+          "dl": [
+            {
+              "t": "12.00. En lång lunch",
+              "d": "Stou Kir Yianni serverar bara meze på helger, omkring 30–35 € per person, ibland med livemusik. Boka per telefon: +357 25 422100. Vill du ha något kortare lagar Katoi byrätter i ett gammalt stenhus till 16.00."
+            },
+            {
+              "t": "14.30. Klostret",
+              "d": "Heliga korsets kloster, Timios Stavros, ligger vid torget. På vintern stänger det 16.00, på sommaren 19.00. Det är gratis att gå in. Titta upp på trätaket i den gamla möteshallen, och täck axlar och knän."
+            },
+            {
+              "t": "15.30. Vinpressen och spetsarna",
+              "d": "Nära klostret ligger Linos tou Charilaou, ett stenrum med en medeltida vinpress: två enorma bjälkar och en skruv. Byns smala spets heter pipilla, och i klostrets byggnader finns ett spetscentrum."
+            },
+            {
+              "t": "16.30. Vin med utsikt",
+              "d": "Oenou Yi, vid infarten till byn, har öppet varje dag 10.00–18.00, men du måste boka: +357 25 446000. Från terrassen ser du ut över vinodlingarna och de röda taken. Sover du i Oenou Yi Cottages får du nycklarna här, mellan 14.00 och 17.00."
+            },
+            {
+              "t": "Kväll. Det tomma torget",
+              "d": "Bussarna har åkt, och gränderna är tysta. På vintern har inte alla kök öppet för middag, så fråga om det när du bokar lunchen."
+            }
+          ]
+        },
+        {
+          "h": "Söndag",
+          "dl": [
+            {
+              "t": "9.00. Varmt bröd",
+              "d": "På helger öppnar bageriet Arkatena Fotini 9.00. Brunchen serveras på en varm limpa arkatenabröd: 12–16 € per person, för minst två personer."
+            },
+            {
+              "t": "12.30. Eller brunch med sex viner",
+              "d": "Ktima Gerolemo, ett vineri 1 km norr om byn, har vinbrunch varje söndag: cypriotisk mat och en provning av sex viner för 20 €. Den börjar 12.30, 13.15, 14.00 och 14.45. Du måste boka, +357 99 696025, och på vintern är den bara för vuxna."
+            }
+          ]
+        },
+        {
+          "h": "Arkatena, brödet från Omodos",
+          "p": [
+            "Arkatena jäser på skummet från fermenterade kikärtor, och jäsningen av grunden tar en hel natt. Degen doftar av mastix och kanel. Man äter brödet mjukt eller torkar det till skorpor. Sedan 2015 står det på Cyperns nationella lista över immateriellt kulturarv.",
+            "Familjen bakom Arkatena Fotini har bakat det sedan 1935. Bageriet håller också kurser: en kurs tar fyra timmar och kostar 65 € per person."
+          ]
+        },
+        {
+          "h": "Vad som hände med Playia",
+          "p": [
+            "I reelen som gav oss idén äter man lunch på Playia, vineriet Oenou Yis restaurang. Den har stängt sedan dess: recensionssajter anger den som permanent stängd, och den finns inte kvar på vineriets webbplats. Därför äter du lunch i byn i vår plan."
+          ]
+        }
+      ],
+      "itemsH": "Stoppen i planen",
+      "itemsP": "Varje ställe har en egen sida här, med karta, bilder och telefonnummer.",
+      "items": {
+        "kir-yianni": {
+          "k": "Lunch. Linou 15",
+          "p": [
+            "En familj med egna vinodlingar, en restaurang och gästrum i stenhus. Meze på helger."
+          ],
+          "chips": [
+            "Meze",
+            "Boka per telefon"
+          ]
+        },
+        "village": {
+          "k": "Torget, klostret, vinpressen",
+          "p": [
+            "Det kullerstensbelagda torget är ett av de största i Cyperns byar. Lugnast är det på morgonen och sent på eftermiddagen."
+          ],
+          "chips": [
+            "Gratis",
+            "På omkring 800 m höjd"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Vin. Vid infarten till byn",
+          "p": [
+            "Ett stort, modernt vineri med lokala druvor som Xynisteri och Maratheftiko. Till vinet finns förpackade lokala tilltugg, ingen restaurang."
+          ],
+          "chips": [
+            "Dagligen 10.00–18.00",
+            "Bara efter bokning"
+          ]
+        },
+        "cottages": {
+          "k": "Natten. Stenhus i byn",
+          "p": [
+            "Studior och hus för två till fem personer som drivs av vineriet, 150–250 € per natt med en frukostkorg. Webbplatsen erbjuder gästerna en gratis rundtur och provning; fråga när du bokar."
+          ],
+          "chips": [
+            "Frukostkorg",
+            "Nycklar på vineriet"
+          ]
+        },
+        "fotini": {
+          "k": "Frukost. Linou 4",
+          "p": [
+            "Familjebageriet för arkatenabröd, med kafé. Tisdag till fredag öppnar det 10.00, på helger 9.00."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "Stängt på måndagar"
+          ]
+        },
+        "gerolemo": {
+          "k": "Vinbrunch på söndagar. 1 km från byn",
+          "p": [
+            "Ett familjevineri som också säljer provningar på fredagar, lördagar och söndagar: tre viner för 15 €, sex för 20 €."
+          ],
+          "chips": [
+            "Bara efter bokning",
+            "Bara vuxna på vintern"
+          ]
+        },
+        "katoi": {
+          "k": "En annan lunch. Linou 25",
+          "p": [
+            "Kleftiko, öring och fläsk i Commandaria, i ett restaurerat hus med källare. Tisdag till söndag 12.00–16.00."
+          ],
+          "chips": [
+            "Bara lunch"
+          ]
+        },
+        "linos": {
+          "k": "Ett vineri till, i byn",
+          "p": [
+            "Här gör familjen Herodotou Cyperns första blå vin. Ring innan du kommer: vi kunde inte bekräfta öppettiderna."
+          ],
+          "chips": [
+            "Blått vin"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Innan du åker",
+          "ul": [
+            "Planerar du en provning, bestäm vem som kör. Med ett rum i byn behöver ingen göra det.",
+            "Utan bil: buss 40 går från stationen Leontiou i Limassol och tar omkring 75 minuter. Ta reda på när den sista bussen går tillbaka innan du åker.",
+            "April till juni och september till oktober är de behagligaste månaderna. I december och januari är det lugnt, och ibland snöar det.",
+            "Den 14 september firar byn det heliga korset med en marknad i tre dagar. Då är det livligt och väldigt fullt."
+          ]
+        }
+      ],
+      "photosText": "Reelen som gav oss idén till den här planen.",
+      "posts": {
+        "C4QCEntInfA": "En dag i Omodos, av @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Hur mycket tid behöver jag i Omodos?",
+          "a": "Två timmar räcker för torget, klostret och en kaffe. Stanna en dag och en natt om du också vill ha en lång lunch, en provning och en långsam morgon."
+        },
+        {
+          "q": "Vilken dag är bäst?",
+          "a": "Lördag till söndag. Katoi och Arkatena Fotini har stängt på måndagar, och vinbrunchen på Ktima Gerolemo hålls bara på söndagar."
+        },
+        {
+          "q": "Kan jag ta mig dit utan bil?",
+          "a": "Ja, med buss 40 från Limassol, omkring 75 minuter. Vi hittade ingen direktbuss från Pafos."
+        },
+        {
+          "q": "Måste jag boka på vinerierna?",
+          "a": "Ja. Oenou Yi och Ktima Gerolemo tar bara emot besökare som har bokat."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "24 de ore în Omodos",
+      "h1": "24 de ore în Omodos: de sâmbătă la prânz până duminică la prânz",
+      "seoTitle": "24 de ore în Omodos: un weekend în satul viticol",
+      "desc": "Omodos, oră cu oră: un prânz cu meze, mănăstirea, o degustare de vin, o noapte într-o casă de piatră și brunch cu pâine arkatena. Prețuri, program, telefoane.",
+      "kicker": "Meze, o mănăstire, vin și o noapte într-o casă de piatră",
+      "lead": "Omodos e un sat viticol pe dealurile de deasupra orașului Limassol, la 45–50 de minute cu mașina. Cei mai mulți vin la prânz, odată cu autocarele de turiști, și pleacă după două ore. Dacă rămâi peste noapte, descoperi alt sat: o piață liniștită seara și pâine caldă dimineața.",
+      "facts": [
+        {
+          "k": "Cele mai bune zile",
+          "v": "Sâmbătă și duminică. Lunea multe sunt închise"
+        },
+        {
+          "k": "Cu mașina",
+          "v": "45–50 de minute din Limassol, circa o oră din Paphos"
+        },
+        {
+          "k": "Parcare",
+          "v": "Gratuită, la intrarea în sat"
+        },
+        {
+          "k": "O degustare",
+          "v": "De la 15 €, la Ktima Gerolemo"
+        },
+        {
+          "k": "O noapte",
+          "v": "De la circa 150 € pentru o garsonieră de piatră pentru doi"
+        }
+      ],
+      "body": [
+        {
+          "h": "Sâmbătă",
+          "dl": [
+            {
+              "t": "12:00. Un prânz lung",
+              "d": "Stou Kir Yianni servește în weekend doar meze, circa 30–35 € de persoană, uneori cu muzică live. Rezervă la telefon: +357 25 422100. Dacă vrei ceva mai scurt, Katoi gătește mâncăruri de sat într-o casă veche de piatră, până la 16:00."
+            },
+            {
+              "t": "14:30. Mănăstirea",
+              "d": "Mănăstirea Sfintei Cruci, Timios Stavros, e în piața satului. Iarna se închide la 16:00, vara la 19:00. Intrarea e gratuită. Uită-te în sus, la tavanul de lemn din vechea sală de adunare, și vino cu umerii și genunchii acoperiți."
+            },
+            {
+              "t": "15:30. Presa de vin și dantela",
+              "d": "Lângă mănăstire e Linos tou Charilaou, o încăpere de piatră cu o presă de vin medievală: două grinzi uriașe și un șurub. Dantela îngustă a satului se numește pipilla, iar în clădirile mănăstirii există un centru al dantelei."
+            },
+            {
+              "t": "16:30. Vin cu priveliște",
+              "d": "Oenou Yi, la intrarea în sat, e deschisă zilnic de la 10:00 la 18:00, dar trebuie să rezervi: +357 25 446000. Terasa dă spre vii și spre acoperișurile roșii. Dacă dormi la Oenou Yi Cottages, de aici iei cheile, între 14:00 și 17:00."
+            },
+            {
+              "t": "Seara. Piața goală",
+              "d": "Autocarele au plecat, iar ulițele sunt liniștite. Iarna nu toate bucătăriile sunt deschise la cină, așa că întreabă de asta când rezervi prânzul."
+            }
+          ]
+        },
+        {
+          "h": "Duminică",
+          "dl": [
+            {
+              "t": "9:00. Pâine caldă",
+              "d": "În weekend, brutăria Arkatena Fotini deschide la 9:00. Brunchul vine pe o pâine arkatena caldă: 12–16 € de persoană, pentru minimum două persoane."
+            },
+            {
+              "t": "12:30. Sau brunch cu șase vinuri",
+              "d": "Ktima Gerolemo, o cramă la 1 km nord de sat, ține în fiecare duminică un brunch cu vin: mâncare cipriotă și o degustare de șase vinuri, la 20 €. Începe la 12:30, 13:15, 14:00 și 14:45. Trebuie să rezervi, la +357 99 696025, iar iarna e doar pentru adulți."
+            }
+          ]
+        },
+        {
+          "h": "Arkatena, pâinea din Omodos",
+          "p": [
+            "Arkatena crește cu o spumă de năut fermentat, iar plămada are nevoie de o noapte întreagă. Aluatul miroase a mastică și scorțișoară. Se mănâncă moale sau se usucă și se face pesmeți. Din 2015 e pe lista națională a patrimoniului imaterial al Ciprului.",
+            "Familia de la Arkatena Fotini o coace din 1935. Brutăria dă și lecții: un atelier durează patru ore și costă 65 € de persoană."
+          ]
+        },
+        {
+          "h": "Ce s-a întâmplat cu Playia",
+          "p": [
+            "În reel-ul care ne-a dat ideea, prânzul e la Playia, restaurantul cramei Oenou Yi. Între timp s-a închis: site-urile de recenzii îl marchează drept închis definitiv și nu mai apare pe site-ul cramei. De aceea, în planul nostru, prânzul se ia în sat."
+          ]
+        }
+      ],
+      "itemsH": "Opririle din acest plan",
+      "itemsP": "Fiecare loc are aici o pagină cu harta, fotografiile și numărul de telefon.",
+      "items": {
+        "kir-yianni": {
+          "k": "Prânzul. Linou 15",
+          "p": [
+            "O familie cu vii proprii, un restaurant și camere de oaspeți în case de piatră. Meze în weekend."
+          ],
+          "chips": [
+            "Meze",
+            "Rezervare la telefon"
+          ]
+        },
+        "village": {
+          "k": "Piața, mănăstirea, presa de vin",
+          "p": [
+            "Piața pavată cu piatră e una dintre cele mai mari din satele Ciprului. Dimineața și spre seară sunt orele liniștite."
+          ],
+          "chips": [
+            "Gratuit",
+            "La circa 800 m altitudine"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Vinul. La intrarea în sat",
+          "p": [
+            "O cramă mare și modernă, cu soiuri locale precum Xynisteri și Maratheftiko. Lângă vin se dau gustări locale ambalate; restaurant nu există."
+          ],
+          "chips": [
+            "Zilnic 10:00–18:00",
+            "Doar cu rezervare"
+          ]
+        },
+        "cottages": {
+          "k": "Noaptea. Case de piatră în sat",
+          "p": [
+            "Garsoniere și case pentru două până la cinci persoane, administrate de cramă, la 150–250 € pe noapte, cu un coș cu micul dejun. Site-ul le oferă oaspeților un tur și o degustare gratuite; întreabă când rezervi."
+          ],
+          "chips": [
+            "Coș cu micul dejun",
+            "Cheile, la cramă"
+          ]
+        },
+        "fotini": {
+          "k": "Micul dejun. Linou 4",
+          "p": [
+            "Brutăria familiei care face pâinea arkatena, cu o cafenea. De marți până vineri deschide la 10:00, în weekend la 9:00."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "Închis lunea"
+          ]
+        },
+        "gerolemo": {
+          "k": "Brunchul cu vin de duminică. La 1 km de sat",
+          "p": [
+            "O cramă de familie care vinde și degustări vinerea, sâmbăta și duminica: trei vinuri la 15 €, șase la 20 €."
+          ],
+          "chips": [
+            "Doar cu rezervare",
+            "Iarna doar pentru adulți"
+          ]
+        },
+        "katoi": {
+          "k": "Alt prânz. Linou 25",
+          "p": [
+            "Kleftiko, păstrăv și porc cu Commandaria, într-o casă restaurată, cu pivniță. De marți până duminică, 12:00–16:00."
+          ],
+          "chips": [
+            "Doar prânz"
+          ]
+        },
+        "linos": {
+          "k": "Altă cramă, chiar în sat",
+          "p": [
+            "Familia Herodotou face aici primul vin albastru din Cipru. Sună înainte să vii: nu am putut confirma programul."
+          ],
+          "chips": [
+            "Vin albastru"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Înainte să pleci",
+          "ul": [
+            "Dacă plănuiești o degustare, hotărâți cine conduce. Cu o cameră în sat, nu trebuie să conducă nimeni.",
+            "Fără mașină: autobuzul 40 pleacă din stația Leontiou din Limassol și face circa 75 de minute. Verifică ultimul autobuz înapoi înainte să pornești.",
+            "Din aprilie până în iunie și din septembrie până în octombrie sunt cele mai plăcute luni. În decembrie și ianuarie e liniște, iar uneori ninge.",
+            "Pe 14 septembrie satul sărbătorește Sfânta Cruce cu un târg de trei zile. E plin de viață și foarte aglomerat."
+          ]
+        }
+      ],
+      "photosText": "Reel-ul care ne-a dat ideea acestui plan.",
+      "posts": {
+        "C4QCEntInfA": "O zi în Omodos, de @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Cât timp îmi trebuie în Omodos?",
+          "a": "Două ore ajung pentru piață, mănăstire și o cafea. Rămâi o zi și o noapte dacă vrei și un prânz lung, o degustare și o dimineață fără grabă."
+        },
+        {
+          "q": "Ce zi e cea mai bună?",
+          "a": "De sâmbătă până duminică. Katoi și Arkatena Fotini sunt închise lunea, iar brunchul cu vin de la Ktima Gerolemo e doar duminica."
+        },
+        {
+          "q": "Pot ajunge fără mașină?",
+          "a": "Da, cu autobuzul 40 din Limassol, circa 75 de minute. Din Paphos nu am găsit un autobuz direct."
+        },
+        {
+          "q": "Trebuie să rezerv la crame?",
+          "a": "Da. Oenou Yi și Ktima Gerolemo primesc vizitatori doar cu rezervare."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "24 heures à Omodos",
+      "h1": "24 heures à Omodos : du samedi midi au dimanche midi",
+      "seoTitle": "24 heures à Omodos : un week-end au village du vin",
+      "desc": "Omodos heure par heure : meze à midi, monastère, dégustation, nuit dans une maison en pierre et brunch au pain arkatena. Prix, horaires et téléphones.",
+      "kicker": "Du meze, un monastère, du vin et une nuit dans une maison en pierre",
+      "lead": "Omodos est un village viticole dans les collines au-dessus de Limassol, à 45 à 50 minutes de voiture. La plupart des gens arrivent à midi, en même temps que les cars de touristes, et repartent au bout de deux heures. Si vous restez la nuit, vous découvrez un autre village : une place tranquille le soir et du pain chaud le matin.",
+      "facts": [
+        {
+          "k": "Meilleurs jours",
+          "v": "Samedi et dimanche. Le lundi, beaucoup de choses sont fermées"
+        },
+        {
+          "k": "En voiture",
+          "v": "45–50 minutes depuis Limassol, environ une heure depuis Paphos"
+        },
+        {
+          "k": "Parking",
+          "v": "Gratuit, à l'entrée du village"
+        },
+        {
+          "k": "Une dégustation",
+          "v": "Dès 15 € au Ktima Gerolemo"
+        },
+        {
+          "k": "Une nuit",
+          "v": "Dès 150 € environ pour un studio en pierre pour deux"
+        }
+      ],
+      "body": [
+        {
+          "h": "Samedi",
+          "dl": [
+            {
+              "t": "12 h. Un long déjeuner",
+              "d": "Le week-end, Stou Kir Yianni ne sert que du meze, environ 30–35 € par personne, parfois avec de la musique live. Réservez par téléphone : +357 25 422100. Si vous voulez quelque chose de plus court, Katoi prépare des plats de village dans une vieille maison en pierre jusqu'à 16 h."
+            },
+            {
+              "t": "14 h 30. Le monastère",
+              "d": "Le monastère de la Sainte-Croix, Timios Stavros, est sur la place. En hiver, il ferme à 16 h, en été à 19 h. L'entrée est gratuite. Levez les yeux vers le plafond en bois de l'ancienne salle de réunion, et couvrez-vous les épaules et les genoux."
+            },
+            {
+              "t": "15 h 30. Le pressoir et la dentelle",
+              "d": "Près du monastère se trouve Linos tou Charilaou, une pièce en pierre avec un pressoir médiéval : deux énormes poutres et une vis. L'étroite dentelle du village s'appelle pipilla, et il y a un centre de la dentelle dans les bâtiments du monastère."
+            },
+            {
+              "t": "16 h 30. Du vin avec vue",
+              "d": "Oenou Yi, à l'entrée du village, est ouvert tous les jours de 10 h à 18 h, mais il faut réserver : +357 25 446000. La terrasse donne sur les vignes et les toits rouges. Si vous dormez dans les cottages d'Oenou Yi, c'est ici qu'on vous remet les clés, de 14 h à 17 h."
+            },
+            {
+              "t": "Le soir. La place vide",
+              "d": "Les cars sont repartis, et les ruelles sont calmes. En hiver, toutes les cuisines ne sont pas ouvertes le soir : renseignez-vous en réservant le déjeuner."
+            }
+          ]
+        },
+        {
+          "h": "Dimanche",
+          "dl": [
+            {
+              "t": "9 h. Du pain chaud",
+              "d": "Le week-end, la boulangerie Arkatena Fotini ouvre à 9 h. Le brunch est servi sur un pain arkatena tout chaud : 12–16 € par personne, à partir de deux personnes."
+            },
+            {
+              "t": "12 h 30. Ou un brunch avec six vins",
+              "d": "Le Ktima Gerolemo, un domaine à 1 km au nord du village, organise un brunch au vin tous les dimanches : cuisine chypriote et dégustation de six vins pour 20 €. Il commence à 12 h 30, 13 h 15, 14 h et 14 h 45. Il faut réserver, +357 99 696025, et en hiver il est réservé aux adultes."
+            }
+          ]
+        },
+        {
+          "h": "L'arkatena, le pain d'Omodos",
+          "p": [
+            "L'arkatena lève grâce à une mousse de pois chiches fermentés, et le levain demande une nuit entière. La pâte sent le mastic et la cannelle. On mange ce pain moelleux ou séché en biscottes. Depuis 2015, il figure à l'inventaire national du patrimoine immatériel de Chypre.",
+            "La famille d'Arkatena Fotini en fait depuis 1935. La boulangerie donne aussi des cours : un atelier dure quatre heures et coûte 65 € par personne."
+          ]
+        },
+        {
+          "h": "Ce qu'est devenu Playia",
+          "p": [
+            "Dans le reel qui nous a donné l'idée, on déjeune au Playia, le restaurant du domaine Oenou Yi. Il a fermé depuis : les sites d'avis l'indiquent définitivement fermé, et il a disparu du site du domaine. Dans notre programme, vous déjeunez donc au village."
+          ]
+        }
+      ],
+      "itemsH": "Les étapes de ce programme",
+      "itemsP": "Chaque endroit a sa page ici, avec le plan, les photos et le numéro de téléphone.",
+      "items": {
+        "kir-yianni": {
+          "k": "Déjeuner. Linou 15",
+          "p": [
+            "Une famille avec ses propres vignes, un restaurant et des chambres dans des maisons en pierre. Meze le week-end."
+          ],
+          "chips": [
+            "Meze",
+            "Réservation par téléphone"
+          ]
+        },
+        "village": {
+          "k": "La place, le monastère, le pressoir",
+          "p": [
+            "La place pavée est l'une des plus grandes des villages de Chypre. Les heures calmes sont le matin et la fin d'après-midi."
+          ],
+          "chips": [
+            "Gratuit",
+            "Environ 800 m d'altitude"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Le vin. À l'entrée du village",
+          "p": [
+            "Un grand domaine moderne avec des cépages locaux comme le Xynisteri et le Maratheftiko. Avec le vin, il y a des en-cas locaux emballés, pas de restaurant."
+          ],
+          "chips": [
+            "Tous les jours 10 h–18 h",
+            "Sur réservation seulement"
+          ]
+        },
+        "cottages": {
+          "k": "La nuit. Des maisons en pierre au village",
+          "p": [
+            "Des studios et des maisons pour deux à cinq personnes, gérés par le domaine, 150–250 € la nuit avec un panier petit-déjeuner. Le site offre aux clients une visite et une dégustation gratuites ; demandez en réservant."
+          ],
+          "chips": [
+            "Panier petit-déjeuner",
+            "Clés au domaine"
+          ]
+        },
+        "fotini": {
+          "k": "Petit-déjeuner. Linou 4",
+          "p": [
+            "La boulangerie familiale du pain arkatena, avec un café. Du mardi au vendredi, elle ouvre à 10 h, le week-end à 9 h."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "Fermé le lundi"
+          ]
+        },
+        "gerolemo": {
+          "k": "Brunch au vin du dimanche. À 1 km du village",
+          "p": [
+            "Un domaine familial qui vend aussi des dégustations le vendredi, le samedi et le dimanche : trois vins pour 15 €, six pour 20 €."
+          ],
+          "chips": [
+            "Sur réservation seulement",
+            "Adultes seulement en hiver"
+          ]
+        },
+        "katoi": {
+          "k": "Un autre déjeuner. Linou 25",
+          "p": [
+            "Kleftiko, truite et porc à la Commandaria, dans une maison restaurée avec une cave. Du mardi au dimanche, 12 h–16 h."
+          ],
+          "chips": [
+            "Déjeuner seulement"
+          ]
+        },
+        "linos": {
+          "k": "Un autre domaine, au village",
+          "p": [
+            "La famille Herodotou y fait le premier vin bleu de Chypre. Appelez avant de venir : nous n'avons pas pu confirmer les horaires."
+          ],
+          "chips": [
+            "Vin bleu"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Avant de partir",
+          "ul": [
+            "Si vous prévoyez une dégustation, décidez qui conduit. Avec une chambre au village, personne n'y est obligé.",
+            "Sans voiture : le bus 40 part de la station Leontiou à Limassol et met environ 75 minutes. Cherchez l'heure du dernier bus de retour avant de partir.",
+            "D'avril à juin et de septembre à octobre, ce sont les mois les plus agréables. En décembre et en janvier, c'est calme, et il neige parfois.",
+            "Le 14 septembre, le village célèbre la Sainte-Croix par une foire de trois jours. C'est animé et il y a beaucoup de monde."
+          ]
+        }
+      ],
+      "photosText": "Le reel qui nous a donné l'idée de ce programme.",
+      "posts": {
+        "C4QCEntInfA": "Une journée à Omodos, par @themos.eatscy"
+      },
+      "faq": [
+        {
+          "q": "Combien de temps faut-il pour Omodos ?",
+          "a": "Deux heures suffisent pour la place, le monastère et un café. Restez une journée et une nuit si vous voulez aussi un long déjeuner, une dégustation et une matinée sans hâte."
+        },
+        {
+          "q": "Quel est le meilleur jour ?",
+          "a": "Du samedi au dimanche. Katoi et Arkatena Fotini sont fermés le lundi, et le brunch au vin du Ktima Gerolemo n'a lieu que le dimanche."
+        },
+        {
+          "q": "Peut-on y aller sans voiture ?",
+          "a": "Oui, avec le bus 40 depuis Limassol, environ 75 minutes. Nous n'avons trouvé aucun bus direct depuis Paphos."
+        },
+        {
+          "q": "Faut-il réserver dans les domaines ?",
+          "a": "Oui. Oenou Yi et le Ktima Gerolemo n'accueillent les visiteurs que sur réservation."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "24 óra Omodosban",
+      "h1": "24 óra Omodosban: szombat déltől vasárnap délig",
+      "seoTitle": "24 óra Omodosban: hétvége a borosfaluban",
+      "desc": "Omodos óráról órára: mezés ebéd, kolostor, borkóstoló, éjszaka egy kőházban és brunch arkatena kenyérrel. Árak, nyitvatartás és telefonszámok.",
+      "kicker": "Meze, egy kolostor, bor és egy éjszaka egy kőházban",
+      "lead": "Omodos borosfalu a Limassol fölötti dombokon, autóval 45–50 percre. A legtöbben délben, a turistabuszokkal egyszerre érkeznek, és két óra múlva mennek is. Ha ott marad éjszakára, egy másik falut kap: este csendes teret, reggel meleg kenyeret.",
+      "facts": [
+        {
+          "k": "A legjobb napok",
+          "v": "Szombat és vasárnap. Hétfőn sok minden zárva van"
+        },
+        {
+          "k": "Autóval",
+          "v": "Limassolból 45–50 perc, Páfoszból körülbelül egy óra"
+        },
+        {
+          "k": "Parkolás",
+          "v": "Ingyenes, a falu bejáratánál"
+        },
+        {
+          "k": "Egy kóstoló",
+          "v": "15 €-tól a Ktima Gerolemo pincészetben"
+        },
+        {
+          "k": "Egy éjszaka",
+          "v": "Körülbelül 150 €-tól, kőházi stúdió két főre"
+        }
+      ],
+      "body": [
+        {
+          "h": "Szombat",
+          "dl": [
+            {
+              "t": "12:00. Hosszú ebéd",
+              "d": "A Stou Kir Yianni hétvégén csak mezét szolgál fel, fejenként körülbelül 30–35 €-ért, néha élő zenével. Foglaljon telefonon: +357 25 422100. Ha rövidebbre vágyik, a Katoi egy régi kőházban 16:00-ig főz falusi ételeket."
+            },
+            {
+              "t": "14:30. A kolostor",
+              "d": "A Szent Kereszt-kolostor (Timios Stavros) a téren áll. Télen 16:00-kor, nyáron 19:00-kor zár. A belépés ingyenes. Nézzen fel a régi tanácsterem famennyezetére, és legyen takarva a válla és a térde."
+            },
+            {
+              "t": "15:30. A borprés és a csipke",
+              "d": "A kolostor közelében van a Linos tou Charilaou, egy kőterem középkori borpréssel: két hatalmas gerenda és egy csavar. A falu keskeny csipkéjét pipillának hívják, és a kolostor épületeiben van egy csipkeközpont."
+            },
+            {
+              "t": "16:30. Bor kilátással",
+              "d": "A falu bejáratánál álló Oenou Yi minden nap 10:00 és 18:00 között van nyitva, de foglalni kell: +357 25 446000. A teraszról a szőlőkre és a piros tetőkre látni. Ha az Oenou Yi Cottages házaiban alszik, itt kapja meg a kulcsokat, 14:00 és 17:00 között."
+            },
+            {
+              "t": "Este. Az üres tér",
+              "d": "A buszok elmentek, a sikátorok csendesek. Télen nem minden konyha van nyitva vacsorára, ezért az ebéd foglalásakor kérdezzen rá."
+            }
+          ]
+        },
+        {
+          "h": "Vasárnap",
+          "dl": [
+            {
+              "t": "9:00. Meleg kenyér",
+              "d": "Hétvégén az Arkatena Fotini pékség 9:00-kor nyit. A brunchot egy meleg arkatena cipón tálalják: fejenként 12–16 €, legalább két főre."
+            },
+            {
+              "t": "12:30. Vagy brunch hat borral",
+              "d": "A Ktima Gerolemo, egy pincészet 1 km-re északra a falutól, minden vasárnap boros brunchot tart: ciprusi ételek és hat bor kóstolója 20 €-ért. 12:30-kor, 13:15-kor, 14:00-kor és 14:45-kor kezdődik. Foglalni kell, +357 99 696025, és télen csak felnőtteknek szól."
+            }
+          ]
+        },
+        {
+          "h": "Arkatena, Omodos kenyere",
+          "p": [
+            "Az arkatena erjesztett csicseriborsó habjától kel meg, és a kovász egy egész éjszakát kíván. A tésztának masztix- és fahéjillata van. Puhán eszik, vagy kétszersültnek szárítják. 2015 óta szerepel Ciprus szellemi kulturális örökségének nemzeti jegyzékében.",
+            "Az Arkatena Fotini családja 1935 óta süti. A pékség tanítja is: egy műhelyfoglalkozás négy óráig tart, és fejenként 65 €-ba kerül."
+          ]
+        },
+        {
+          "h": "Mi lett a Playiával",
+          "p": [
+            "Abban a reelben, amelyből az ötletet vettük, az ebéd a Playiában van, az Oenou Yi pincészet éttermében. Azóta bezárt: az értékelőoldalakon végleg bezártként szerepel, és a pincészet honlapjáról is eltűnt. Ezért a mi tervünkben a faluban ebédel."
+          ]
+        }
+      ],
+      "itemsH": "A terv megállói",
+      "itemsP": "Minden helynek van itt saját oldala térképpel, fotókkal és telefonszámmal.",
+      "items": {
+        "kir-yianni": {
+          "k": "Ebéd. Linou 15",
+          "p": [
+            "Egy család saját szőlőkkel, étteremmel és vendégszobákkal kőházakban. Hétvégén meze."
+          ],
+          "chips": [
+            "Meze",
+            "Foglalás telefonon"
+          ]
+        },
+        "village": {
+          "k": "A tér, a kolostor és a borprés",
+          "p": [
+            "A macskaköves tér az egyik legnagyobb a ciprusi falvakban. Reggel és késő délután a legcsendesebb."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Kb. 800 m magasan"
+          ]
+        },
+        "oenou-yi": {
+          "k": "Bor. A falu bejáratánál",
+          "p": [
+            "Nagy, modern pincészet helyi szőlőfajtákkal, például Xynisterivel és Maratheftikóval. A bor mellé csomagolt helyi falatok vannak, étterem nincs."
+          ],
+          "chips": [
+            "Minden nap 10:00–18:00",
+            "Csak foglalással"
+          ]
+        },
+        "cottages": {
+          "k": "Az éjszaka. Kőházak a faluban",
+          "p": [
+            "A pincészet által működtetett stúdiók és házak két-öt főre, éjszakánként 150–250 €, reggelikosárral. A honlap ingyenes túrát és kóstolót kínál a vendégeknek; foglaláskor kérdezzen rá."
+          ],
+          "chips": [
+            "Reggelikosár",
+            "Kulcs a pincészetben"
+          ]
+        },
+        "fotini": {
+          "k": "Reggeli. Linou 4",
+          "p": [
+            "Az arkatena kenyér családi péksége, kávézóval. Keddtől péntekig 10:00-kor, hétvégén 9:00-kor nyit."
+          ],
+          "chips": [
+            "Brunch 12–16 €",
+            "Hétfőn zárva"
+          ]
+        },
+        "gerolemo": {
+          "k": "Vasárnapi boros brunch. 1 km-re a falutól",
+          "p": [
+            "Családi pincészet, amely pénteken, szombaton és vasárnap kóstolót is árul: három bor 15 €, hat bor 20 €."
+          ],
+          "chips": [
+            "Csak foglalással",
+            "Télen csak felnőtteknek"
+          ]
+        },
+        "katoi": {
+          "k": "Másik ebédlehetőség. Linou 25",
+          "p": [
+            "Kleftiko, pisztráng és sertés Commandariával egy felújított, pincés házban. Keddtől vasárnapig 12:00–16:00."
+          ],
+          "chips": [
+            "Csak ebéd"
+          ]
+        },
+        "linos": {
+          "k": "Másik pincészet, a faluban",
+          "p": [
+            "Itt készíti a Herodotou család Ciprus első kék borát. Előbb telefonáljon: a nyitvatartást nem tudtuk megerősíteni."
+          ],
+          "chips": [
+            "Kék bor"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Mielőtt elindul",
+          "ul": [
+            "Ha kóstolót tervez, döntsék el, ki vezet. Ha a faluban van szobájuk, senkinek sem kell.",
+            "Autó nélkül: a 40-es busz a limassoli Leontiou állomásról körülbelül 75 perc alatt ér ide. Indulás előtt nézze meg, mikor megy vissza az utolsó busz.",
+            "A legkellemesebb hónapok áprilistól júniusig, valamint szeptember és október. Decemberben és januárban csend van, és néha havazik.",
+            "Szeptember 14-én a falu háromnapos vásárral ünnepli a Szent Keresztet. Élénk, és nagyon sokan vannak."
+          ]
+        }
+      ],
+      "photosText": "A reel, amelyből ennek a tervnek az ötlete jött.",
+      "posts": {
+        "C4QCEntInfA": "Egy nap Omodosban, @themos.eatscy bejegyzése"
+      },
+      "faq": [
+        {
+          "q": "Mennyi idő kell Omodosra?",
+          "a": "Két óra elég a térre, a kolostorra és egy kávéra. Egy napra és egy éjszakára maradjon, ha hosszú ebédet, kóstolót és lassú reggelt is szeretne."
+        },
+        {
+          "q": "Melyik nap a legjobb?",
+          "a": "Szombattól vasárnapig. Hétfőn a Katoi és az Arkatena Fotini zárva van, a Ktima Gerolemo boros brunchja pedig csak vasárnap van."
+        },
+        {
+          "q": "El lehet jutni oda autó nélkül?",
+          "a": "Igen, Limassolból a 40-es busszal, körülbelül 75 perc alatt. Páfoszból nem találtunk közvetlen buszt."
+        },
+        {
+          "q": "Kell foglalni a pincészetekbe?",
+          "a": "Igen. Az Oenou Yi és a Ktima Gerolemo csak foglalással fogad látogatókat."
+        }
+      ]
+    }
+  }
+}

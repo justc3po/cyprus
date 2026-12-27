@@ -16,6 +16,10 @@ export const HEATED: Record<string, ("in" | "out")[]> = {
 export const AGE: Record<string, "adults" | "age16"> = {
   "aya-resort": "adults", "agora-hotel": "adults", "m-boutique-paphos": "adults", "euphoria-art-land": "adults", "st-george-paphos": "age16", "leonardo-cypria-maris": "age16",
 };
+/** Hotels with a Michelin Key ("<kind>/<path>" of each page): one Key each in the 2026 selection, guide.michelin.com, read in December 2026. */
+export const MICHELIN_KEY = new Set(["dp/agora-hotel", "place/agora-hotel-lefkara", "dp/amara", "place/amara-limassol", "place/amyth-nicosia"]);
+/** Hotels with a page in the places to visit and another in the day passes that the place does not link to by `link`: one card, the place's. */
+export const DP_OF_PLACE: Record<string, string> = { anassa: "anassa", "pendeli-resort": "pendeli-platres" };
 /** The hotel's spa that takes visitors, with a page in our spa section: "<town>/<slug>". */
 export const SPA_AT: Record<string, string> = {
   almyra: "paphos/almyra-spa", annabelle: "paphos/ouranos-wellbeing-spa", "cap-st-georges": "paphos/cleopatra-spa", elysium: "paphos/opium-health-spa", minthis: "paphos/minthis-spa", amara: "limassol/amara-spa",

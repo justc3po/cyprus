@@ -1295,5 +1295,23 @@ export const placesRo = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Vârf de deal stâncos, cu cea mai cunoscută vedere din Akamas",
+      desc: "Un deal de circa 370 m cu vârf plat și stâncos, chiar deasupra coastei de nord a peninsulei Akamas. De pe margine vezi într-o parte tot promontoriul, până la Capul Arnaoutis, iar în cealaltă Latchi, Polis și munții Troodos.",
+      find: ["Priveliștea de-a lungul promontoriului, cu apa albastră dedesubt", "Golful Chrysochou și Latchi, în partea cealaltă", "Ruinele Pyrgos tis Rigainas și un stejar bătrân, la urcare"],
+      tip: "Urcă de la Băile Afroditei, circa 3 km într-un sens, și ia apă. Până pe 31 decembrie 2026 coborârea spre coastă e închisă, așa că întoarce-te pe unde ai urcat.",
+      photos: "Priveliștea de sus, în două reeluri și o fotografie.",
+      posts: { "DfkDJtVKI0b": "Priveliștea de pe deal, de @katja_katinka31", "DJCduMltn6k": "Poteca spre mare, de @wandernaufzypern", "C3HvtOBtIyy": "După urcuș, de @christoreels" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Case de piatră în Omodos, administrate de crama de alături",
+      desc: "Paisprezece garsoniere și case pe ulițele din Omodos, cu ziduri de piatră și mobilă de lemn, pentru două până la cinci persoane. Aparțin cramei Oenou Yi, iar cheile le iei de la recepția ei. Prețul include un coș cu micul dejun.",
+      find: ["Garsoniere pentru doi de la circa 150 € pe noapte, case până la 250 € (site-ul hotelului, decembrie 2026)", "Un coș cu micul dejun, inclus în preț", "Piața și mănăstirea, la câteva minute pe jos"],
+      tip: "Check-in-ul se face între 14:00 și 17:00, la cramă, pe strada Dimitri Liperti; telefon +357 99 403403. Site-ul le oferă oaspeților un tur al cramei și o degustare gratuite: întreabă de ele când rezervi. Playia, restaurantul pe care site-ul încă îl pomenește, s-a închis.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

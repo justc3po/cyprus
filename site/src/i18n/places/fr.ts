@@ -1288,5 +1288,23 @@ export const placesFr = {
       photos: "",
       posts: {},
     },
+    "moutti-tis-sotiras": {
+      name: "Moutti tis Sotiras",
+      kicker: "Un sommet rocheux avec la vue la plus connue de l'Akamas",
+      desc: "Une colline d'environ 370 m au sommet plat et rocheux, juste au-dessus de la côte nord de la péninsule de l'Akamas. Du bord, on voit d'un côté tout le cap jusqu'à Arnaoutis, de l'autre Latchi, Polis et les montagnes du Troodos.",
+      find: ["La vue le long du cap, avec l'eau bleue en contrebas", "La baie de Chrysochou et Latchi de l'autre côté", "Les ruines de Pyrgos tis Rigainas et un vieux chêne en montant"],
+      tip: "Montez à pied depuis les Bains d'Aphrodite, environ 3 km à l'aller et autant au retour, et emportez de l'eau. Jusqu'au 31 décembre 2026, la descente vers la côte est fermée : revenez par le chemin de la montée.",
+      photos: "La vue d'en haut, en deux reels et une photo.",
+      posts: { "DfkDJtVKI0b": "La vue depuis la colline, par @katja_katinka31", "DJCduMltn6k": "Le sentier qui descend vers la mer, par @wandernaufzypern", "C3HvtOBtIyy": "Après la montée, par @christoreels" },
+    },
+    "oenou-yi-cottages": {
+      name: "Oenou Yi Cottages",
+      kicker: "Des maisons en pierre à Omodos, gérées par le domaine viticole voisin",
+      desc: "Quatorze studios et maisons dans les ruelles d'Omodos, aux murs de pierre et aux meubles en bois, pour deux à cinq personnes. Ils appartiennent au domaine Oenou Yi, et vous récupérez les clés à sa réception. Le prix comprend un panier petit-déjeuner.",
+      find: ["Des studios pour deux dès 150 € environ la nuit, des maisons jusqu'à 250 € (site de l'hôtel, décembre 2026)", "Un panier petit-déjeuner compris dans le prix", "La place et le monastère à quelques minutes à pied"],
+      tip: "L'arrivée se fait de 14h à 17h au domaine, rue Dimitri Liperti ; téléphone +357 99 403403. Le site offre aux clients une visite du domaine et une dégustation gratuites : renseignez-vous en réservant. Le restaurant Playia, que le site mentionne encore, a fermé.",
+      photos: "",
+      posts: {},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;
