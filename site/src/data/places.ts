@@ -209,12 +209,14 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "akrotiri-salt-lake", region: "limassol", types: ["nature", "beach"], lat: 34.62126, lng: 32.97454, fee: "free",
+    id: "akrotiri-salt-lake", region: "limassol", types: ["nature", "beach"], lat: 34.60064, lng: 32.96034, fee: "free",
     posts: [ig("DfrC4CvnHYN", "theswanakrotiri", "2026-11-13", false), ig("DWs3SH4CApN", "cyprus_maps", "2026-04-04", false)],
     sources: [
       { name: "Wikipedia — Limassol Salt Lake", url: "https://en.wikipedia.org/wiki/Limassol_Salt_Lake" },
       { name: "Visit Cyprus — Akrotiri Salt Lake", url: "https://www.visitcyprus.com/discover-cyprus/nature/excursions/akrotiri-salt-lake/" },
       { name: "Visit Cyprus — Lady's Mile Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/lady-s-mile-beach/" },
+      { name: "Visit Akrotiri — Environmental Education Centre", url: "https://visitakrotiri.cy/plan-your-visit/akrotiri-environmental-education-centre-aeec/" },
+      { name: "Cyprus Mail — Flamingos and rare Melani return to Akrotiri (2026-11-12)", url: "https://cyprus-mail.com/2026/11/12/flamingos-and-rare-melani-return-to-akrotiri" },
     ],
   },
   {
@@ -244,7 +246,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "larnaca-salt-lake", region: "larnaca", types: ["nature", "history"], lat: 34.89498, lng: 33.62279, fee: "free",
+    id: "larnaca-salt-lake", region: "larnaca", types: ["nature", "history"], lat: 34.90608, lng: 33.62026, fee: "free",
     posts: [ig("DZ7g-yTIhUm", "thegingerwanderlust", "2026-06-23", true), ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true)],
     sources: [
       { name: "Wikipedia — Larnaca Salt Lake", url: "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake" },
@@ -975,7 +977,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "fikardou", region: "nicosia", types: ["village", "history"], lat: 34.95927, lng: 33.17148, fee: "free",
-    posts: [ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
+    posts: [ig("DgaJxESuJOG", "serenbuga", "2026-12-01", true), ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
     sources: [
       { name: "Visit Cyprus — Fikardou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/" },
       { name: "Wikipedia — Fikardou", url: "https://en.wikipedia.org/wiki/Fikardou" },
@@ -1228,6 +1230,73 @@ export const SPOTS: Spot[] = [
     sources: [
       { name: "Napa & More — Napa View Sky Lounge, official page", url: "https://napaandmore.com/napa-view-skylounge/" },
       { name: "GetAyiaNapa — Best rooftop bars in Ayia Napa", url: "https://getayianapa.com/guides/best-rooftop-bars-ayia-napa/" },
+    ],
+  },
+  // 27 December 2026: the monastery of a reel the site owner sent, the villages of the Christmas season and two flamingo lakes.
+  {
+    id: "machairas-monastery", region: "nicosia", types: ["church", "history"], lat: 34.94049, lng: 33.19053, fee: "free", gmaps: "6103675706596778422", site: "https://machairas.cy/",
+    posts: [ig("DdZDExKtg9C", "cypruslikealocal", "2026-09-17", true)],
+    sources: [
+      { name: "Visit Cyprus — Machairas Monastery", url: "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/machairas-monastery-2/" },
+      { name: "Cyprus Mail — The timeless beauty of Machairas (2023-08-10)", url: "https://cyprus-mail.com/2023/08/10/the-timeless-beauty-of-machairas" },
+      { name: "Wikipedia — Machairas Monastery", url: "https://en.wikipedia.org/wiki/Machairas_Monastery" },
+    ],
+  },
+  {
+    id: "kalopanayiotis", region: "troodos", types: ["village", "church"], lat: 34.9926, lng: 32.83017, fee: "free",
+    posts: [ig("DgaV1mToIjg", "adventure_with_liv", "2026-12-01", true), ig("DgHpcKVRmYC", "nastiaontheisland", "2026-11-24", true)],
+    sources: [
+      { name: "Visit Cyprus — Kalopanagiotis village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/kalopanagiotis-village-2/" },
+      { name: "Visit Cyprus — Agios Ioannis Lampadistis", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-ioannis-lampadistis-church/" },
+      { name: "Wikipedia — Kalopanagiotis", url: "https://en.wikipedia.org/wiki/Kalopanagiotis" },
+      { name: "Visit Cyprus — Christmas village Kalopanayiotis", url: "https://www.visitcyprus.com/christmas/kalopanayiotis/" },
+    ],
+  },
+  {
+    id: "kyperounta", region: "troodos", types: ["village"], lat: 34.93945, lng: 32.97611, fee: "free",
+    posts: [ig("DgUyDRlovEq", "thepear.cy", "2026-11-29", true), ig("DgQHnkOO771", "fest.fan.cy", "2026-11-27", true)],
+    sources: [
+      { name: "Visit Cyprus — Kyperounta village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/kyperounta-village-2/" },
+      { name: "Wikipedia — Kyperounta", url: "https://en.wikipedia.org/wiki/Kyperounta" },
+      { name: "Visit Cyprus — Christmas village Kyperounta", url: "https://www.visitcyprus.com/christmas/kyperounta/" },
+    ],
+  },
+  {
+    id: "statos-agios-fotios", region: "paphos", types: ["village"], lat: 34.88528, lng: 32.62111, fee: "free", site: "https://www.statos-agiosphotios.org/en/",
+    posts: [ig("DgUqWAexeOW", "cyprusadventures.insta", "2026-11-29", true), ig("Dg4u65TMgYt", "world_food360", "2026-12-13", true)],
+    sources: [
+      { name: "Statos-Agios Fotios — community website", url: "https://www.statos-agiosphotios.org/en/" },
+      { name: "Wikipedia — Statos–Agios Fotios", url: "https://en.wikipedia.org/wiki/Statos%E2%80%93Agios_Fotios" },
+      { name: "Visit Cyprus — Vouni Panagias – Ambelitis wine route", url: "https://www.visitcyprus.com/discover-cyprus/routes/wine-routes/vouni-panagias-ambelitis-wine-route/" },
+      { name: "Visit Cyprus — Christmas village Statos-Agios Fotios", url: "https://www.visitcyprus.com/christmas/statos-agios-fotios/" },
+    ],
+  },
+  {
+    id: "deryneia", region: "ayia-napa", types: ["village", "history"], lat: 35.0649, lng: 33.9622, fee: "free",
+    posts: [ig("DhaSCh_gBoW", "christmas_strawberryland", "2026-12-26", false)],
+    sources: [
+      { name: "Visit Cyprus — Deryneia village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/deryneia-village-2/" },
+      { name: "Visit Cyprus — Deryneia Folkloric Museum", url: "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/deryneia-folkloric-museum-open-air-museum-for-traditional-professions/" },
+      { name: "Visit Famagusta — Deryneia", url: "https://visitfamagusta.com.cy/deryneia-3/" },
+      { name: "Visit Cyprus — Christmas village Deryneia", url: "https://www.visitcyprus.com/christmas/deryneia/" },
+    ],
+  },
+  {
+    id: "paralimni-lake", region: "ayia-napa", types: ["nature"], lat: 35.04812, lng: 33.97369, fee: "free",
+    posts: [ig("DhZsaekkxj9", "paralimni.lake.photography2021", "2026-12-26", false)],
+    sources: [
+      { name: "Cyprus Mail — Flamingo numbers plummet (2025-02-21)", url: "https://cyprus-mail.com/2025/02/21/flamingo-numbers-plummet-as-wetlands-deteriorate" },
+      { name: "Cyprus Mail — World Wetlands Day in Paralimni (2026-01-29)", url: "https://cyprus-mail.com/2026/01/29/world-wetlands-day-in-paralimni" },
+      { name: "Cyprus Mail — Flamingos dying of lead poisoning (2026-04-07)", url: "https://cyprus-mail.com/2026/04/07/flamingos-dying-of-lead-poisoning-as-state-turns-blind-eye" },
+    ],
+  },
+  {
+    id: "oroklini-lake", region: "larnaca", types: ["nature"], lat: 34.96389, lng: 33.65535, fee: "free",
+    posts: [],
+    sources: [
+      { name: "BirdLife Cyprus — When the salt lakes turn pink", url: "https://birdlifecyprus.org/when-the-salt-lakes-turn-pink-the-greater-flamingos-of-cyprus/" },
+      { name: "Cyprus Mail — Flamingo numbers plummet (2025-02-21)", url: "https://cyprus-mail.com/2025/02/21/flamingo-numbers-plummet-as-wetlands-deteriorate" },
+      { name: "OpenStreetMap — Oroklini Lake, bird hides", url: "https://www.openstreetmap.org/#map=16/34.9673/33.6550" },
     ],
   },
 ];

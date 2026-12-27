@@ -5,6 +5,7 @@
 // our own text from the facts and their sources, photos on Instagram only after a click, no ratings.
 // Schema: GolfCourse or SportsActivityLocation (no ratings), ItemList, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import GuideLinks from "../components/GuideLinks.astro";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
@@ -300,6 +301,7 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
       <li><a href={urlGolf(lang)}>{gd.cta}</a></li>
     </ul>
   </nav>}
+  {c && <GuideLinks lang={lang} kind="golf" path={c.slug} />}
   <Explore lang={lang} here="golf" place={c?.area} skip={c ? ["weather", "rent"] : []} />
 </Base>
 <style>

@@ -17,10 +17,10 @@ const WINTER = "Zamknięty przez Departament Leśnictwa na zimę od 17 grudnia 2
 export const hikesPl = {
   nav: "Szlaki",
   index: {
-    h1: "Szlaki piesze na Cyprze",
-    seoTitle: "Szlaki piesze na Cyprze: Troodos, Akamas, przylądek Greco",
-    desc: (v: IndexV) => `${trails(v.n)} na Cyprze według Departamentu Leśnictwa i Cyprus Tourism: długość, czas, trudność, zamknięcia i start w Mapach Google.`,
-    lead: (v: IndexV) => `${v.n} ${pl(v.n, "szlak przyrodniczy", "szlaki przyrodnicze", "szlaków przyrodniczych")}, od sosnowych lasów Troodos po półwysep Akamas i morskie jaskinie przylądka Greco. Każda karta podaje oficjalną długość, czas przejścia i trudność, mówi, czy szlak jest otwarty, i otwiera jego początek w Mapach Google.`,
+    h1: "Szlaki piesze i trekking na Cyprze",
+    seoTitle: "Szlaki i trekking na Cyprze: Troodos, Akamas, Greco",
+    desc: (v: IndexV) => `Trekking na Cyprze po oficjalnych szlakach pieszych (${v.n}): długość, czas przejścia, trudność, które szlaki są teraz zamknięte i punkt startu w Mapach Google.`,
+    lead: (v: IndexV) => `Wędrówki po Cyprze szlakami przyrodniczymi (${v.n}), od sosnowych lasów Troodos po półwysep Akamas i morskie jaskinie przylądka Greco. Każda karta podaje oficjalną długość, czas przejścia i trudność, mówi, czy szlak jest otwarty, i otwiera jego początek w Mapach Google.`,
     filterH: "Pokaż szlaki",
     regionLabel: "Region",
     levelLabel: "Trudność",
@@ -256,8 +256,8 @@ export const hikesPl = {
       desc: "7,5-kilometrowa pętla od Łaźni Afrodyty, na zachód od Latchi, w górę do lasu Akamas i z powrotem. Wspina się o około 300 m, mija Moutti tis Sotiras i ruiny Pyrgos tis Rigainas, Wieży Królowej, i ma widok na zatokę Chrysochou.",
       see: ["Łaźnie Afrodyty i ogród botaniczny Akamas na starcie", "Pyrgos tis Rigainas, ruiny, które mogą należeć do średniowiecznego klasztoru", "Wielowiekowy dąb koło ruin", "Widoki na przylądek Arnaoutis, Polis i las Pafos"],
       tip: "Od 9 listopada do 31 grudnia 2026 roku odcinek od Moutti tis Sotiras przez Kakoskali do Łaźni jest zamknięty z powodu prac na drodze leśnej; w styczniu przed wyjściem sprawdź, czy nie ma nowego komunikatu. Woda z kranów po drodze nie nadaje się do picia, więc zabierz własną. Miejscami kamieniście; dostępny przez cały rok.",
-      photos: "Dwie rolki z pętli i jej widoków na wybrzeże Akamas.",
-      posts: { "DZb4FIDIzf3": "Pętla od Łaźni Afrodyty z widokami na wybrzeże.", "DZmx9bANFA2": "Widoki na wybrzeże i punkt widokowy z ławką po drodze." },
+      photos: "Trzy rolki z pętli i jej widoków na wybrzeże Akamas.",
+      posts: { "DT0D1M-DTr8": "Widok ze szlaku na Błękitną Lagunę i wybrzeże.", "DZb4FIDIzf3": "Pętla od Łaźni Afrodyty z widokami na wybrzeże.", "DZmx9bANFA2": "Widoki na wybrzeże i punkt widokowy z ławką po drodze." },
     },
     adonis: {
       name: "Szlak Adonis",

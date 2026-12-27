@@ -10,10 +10,10 @@ const WINTER = "Fermé par le Département des forêts depuis le 17 décembre 20
 export const hikesFr = {
   nav: "Randonnées",
   index: {
-    h1: "Sentiers de randonnée à Chypre",
-    seoTitle: "Randonnées à Chypre : Troodos, Akamas, cap Greco",
-    desc: (v: IndexV) => `${v.n} sentiers de randonnée à Chypre, selon le Département des forêts et Cyprus Tourism : longueur, durée, difficulté, fermetures et départ sur Google Maps.`,
-    lead: (v: IndexV) => `${v.n} sentiers nature, des forêts de pins du Troodos à la péninsule d'Akamas et aux grottes marines du cap Greco. Chaque fiche donne la longueur officielle, la durée de marche et la difficulté, indique si le sentier est ouvert et ouvre son point de départ sur Google Maps.`,
+    h1: "Randonnées à Chypre : sentiers et balades",
+    seoTitle: "Randonnées et sentiers à Chypre : Troodos, Akamas, cap Greco",
+    desc: (v: IndexV) => `${v.n} randonnées à Chypre sur des sentiers officiels : longueur, durée, difficulté, sentiers fermés en ce moment et départ de chaque balade sur Google Maps.`,
+    lead: (v: IndexV) => `${v.n} randonnées sur des sentiers nature, des forêts de pins du Troodos à la péninsule d'Akamas et aux grottes marines du cap Greco. Chaque fiche donne la longueur officielle, la durée de marche et la difficulté, indique si le sentier est ouvert et ouvre son point de départ sur Google Maps.`,
     filterH: "Afficher les sentiers",
     regionLabel: "Région",
     levelLabel: "Difficulté",
@@ -249,8 +249,8 @@ export const hikesFr = {
       desc: "Une boucle de 7,5 km depuis les Bains d'Aphrodite, à l'ouest de Latchi, qui monte dans la forêt de l'Akamas puis redescend. Elle grimpe d'environ 300 m, passe par Moutti tis Sotiras et par les ruines de Pyrgos tis Rigainas, la tour de la Reine, et offre des vues sur la baie de Chrysochou.",
       see: ["Les Bains d'Aphrodite et le jardin botanique de l'Akamas au départ", "Pyrgos tis Rigainas, des ruines qui pourraient appartenir à un monastère médiéval", "Un chêne plusieurs fois centenaire près des ruines", "Des vues sur le cap Arnaoutis, Polis et la forêt de Paphos"],
       tip: "Du 9 novembre au 31 décembre 2026, le tronçon allant de Moutti tis Sotiras aux Bains par Kakoskali est fermé pour des travaux sur la piste forestière ; en janvier, vérifiez s'il y a un nouvel avis avant de partir. Les robinets du parcours ne donnent pas d'eau potable : emportez la vôtre. Rocailleux par endroits ; praticable toute l'année.",
-      photos: "Deux reels de la boucle et de ses vues sur la côte de l'Akamas.",
-      posts: { "DZb4FIDIzf3": "La boucle depuis les Bains d'Aphrodite, avec des vues sur la côte.", "DZmx9bANFA2": "Des vues sur la côte et le point de vue avec un banc en chemin." },
+      photos: "Trois reels de la boucle et de ses vues sur la côte de l'Akamas.",
+      posts: { "DT0D1M-DTr8": "La vue sur le Lagon bleu et la côte depuis le sentier.", "DZb4FIDIzf3": "La boucle depuis les Bains d'Aphrodite, avec des vues sur la côte.", "DZmx9bANFA2": "Des vues sur la côte et le point de vue avec un banc en chemin." },
     },
     adonis: {
       name: "Sentier Adonis",

@@ -9,10 +9,10 @@ const WINTER = "Stängd av Skogsdepartementet över vintern sedan 17 december 20
 export const hikesSv = {
   nav: "Vandring",
   index: {
-    h1: "Vandringsleder på Cypern",
-    seoTitle: "Vandringsleder på Cypern: Troodos, Akamas, Kap Greco",
-    desc: (v: IndexV) => `${v.n} vandringsleder på Cypern från Skogsdepartementet och Cyprus Tourism: längd, tid, svårighet, avstängningar och start på Google Maps.`,
-    lead: (v: IndexV) => `${v.n} naturleder, från tallskogarna i Troodos till Akamashalvön och havsgrottorna vid Kap Greco. Varje kort ger den officiella längden, gångtiden och svårigheten, berättar om leden är öppen och öppnar startpunkten på Google Maps.`,
+    h1: "Vandringsleder och vandringar på Cypern",
+    seoTitle: "Vandringar och leder på Cypern: Troodos, Akamas, Kap Greco",
+    desc: (v: IndexV) => `${v.n} vandringar på Cypern längs officiella leder: längd, gångtid, svårighet, vilka leder som är stängda nu och var varje vandring börjar på Google Maps.`,
+    lead: (v: IndexV) => `${v.n} vandringar på naturleder, från tallskogarna i Troodos till Akamashalvön och havsgrottorna vid Kap Greco. Varje kort ger den officiella längden, gångtiden och svårigheten, berättar om leden är öppen och öppnar startpunkten på Google Maps.`,
     filterH: "Visa leder",
     regionLabel: "Område",
     levelLabel: "Svårighet",
@@ -248,8 +248,8 @@ export const hikesSv = {
       desc: "En 7,5 km lång slinga från Afrodites bad, väster om Latchi, upp i Akamasskogen och tillbaka. Den stiger ungefär 300 m, passerar Moutti tis Sotiras och ruinerna av Pyrgos tis Rigainas, Drottningens torn, och har utsikt över Chrysochoubukten.",
       see: ["Afrodites bad och Akamas botaniska trädgård vid starten", "Pyrgos tis Rigainas, ruiner som kan ha hört till ett medeltida kloster", "En flera hundra år gammal ek nära ruinerna", "Utsikt över Kap Arnaoutis, Polis och Pafosskogen"],
       tip: "Från 9 november till 31 december 2026 är sträckan från Moutti tis Sotiras via Kakoskali till badet stängd för arbeten på skogsvägen; kolla om det finns ett nytt meddelande innan du går i januari. Kranarna längs vägen har inte dricksvatten, så ta med eget. Stenigt på sina ställen; går att vandra året runt.",
-      photos: "Två reels från slingan och dess utsikt över Akamaskusten.",
-      posts: { "DZb4FIDIzf3": "Slingan från Afrodites bad med utsikt över kusten.", "DZmx9bANFA2": "Kustutsikt och utsiktsplatsen med bänken på vägen." },
+      photos: "Tre reels från slingan och dess utsikt över Akamaskusten.",
+      posts: { "DT0D1M-DTr8": "Utsikten över Blå lagunen och kusten från leden.", "DZb4FIDIzf3": "Slingan från Afrodites bad med utsikt över kusten.", "DZmx9bANFA2": "Kustutsikt och utsiktsplatsen med bänken på vägen." },
     },
     adonis: {
       name: "Adonisleden",

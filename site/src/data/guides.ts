@@ -4,7 +4,7 @@
 import type { GuideText } from "../i18n/guides/en";
 import type { IgPost } from "./food";
 
-export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike";
+export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof";
 /** a page (or, for places and hikes, a card) of this site: the path inside its section, "<area>/<slug>", "<slug>" or "<id>" */
 export interface Ref { kind: RefKind; path: string }
 export interface Item {
@@ -28,7 +28,7 @@ export interface Fig { id: string; file: string; after: number; by: string; page
 export interface Guide {
   slug: string;
   /** the section it belongs to: its front page links to the guide */
-  section: "wineries" | "dp" | "places" | "beaches" | "hikes";
+  section: "wineries" | "dp" | "places" | "beaches" | "hikes" | "food";
   tone: string;
   /** drawing for an item without a photo (components/Arts.astro) */
   art: string[];

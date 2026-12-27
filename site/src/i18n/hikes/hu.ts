@@ -12,10 +12,10 @@ const WINTER = "Az Erdészeti Hivatal 2026. december 17-e óta a tél idejére l
 export const hikesHu = {
   nav: "Túrák",
   index: {
-    h1: "Túraútvonalak Cipruson",
-    seoTitle: "Túraútvonalak Cipruson: Troodos, Akamas, Cape Greko",
-    desc: (v: IndexV) => `${v.n} ciprusi túraútvonal az Erdészeti Hivatal és a Cyprus Tourism adataival: hossz, menetidő, nehézség, lezárások és kiindulópont a Google Térképen.`,
-    lead: (v: IndexV) => `${v.n} tanösvény a Troodos-hegység fenyveseitől az Akamas-félszigetig és a Cape Greko tengeri barlangjaiig. Minden kártya megadja a hivatalos hosszt, a menetidőt és a nehézséget, jelzi, hogy nyitva van-e az útvonal, és megnyitja a kiindulópontot a Google Térképen.`,
+    h1: "Túrázás Cipruson: túraútvonalak és ösvények",
+    seoTitle: "Túrázás Cipruson: túraútvonalak, Troodos, Akamas, Cape Greko",
+    desc: (v: IndexV) => `${v.n} ciprusi túra hivatalos útvonalakon: hossz, menetidő, nehézség, melyik ösvény van most lezárva, és hol indul az egyes túra a Google Térképen.`,
+    lead: (v: IndexV) => `${v.n} túra tanösvényeken, a Troodos-hegység fenyveseitől az Akamas-félszigetig és a Cape Greko tengeri barlangjaiig. Minden kártya megadja a hivatalos hosszt, a menetidőt és a nehézséget, jelzi, hogy nyitva van-e az útvonal, és megnyitja a kiindulópontot a Google Térképen.`,
     filterH: "Útvonalak megjelenítése",
     regionLabel: "Terület",
     levelLabel: "Nehézség",
@@ -251,8 +251,8 @@ export const hikesHu = {
       desc: "7,5 km-es körút Aphrodité fürdőjétől, Latchi falutól nyugatra, fel az Akamas-félsziget erdejébe és vissza. Kb. 300 m-t emelkedik, érinti a Moutti tis Sotiras nevű helyet és a Pyrgos tis Rigainas, vagyis a Királyné tornya romjait, és kilátás nyílik róla a Chrysochou-öbölre.",
       see: ["Aphrodité fürdője és az Akamas-félsziget botanikus kertje a kiindulópontnál", "A Pyrgos tis Rigainas romjai, amelyek talán egy középkori kolostorhoz tartoztak", "Egy több száz éves tölgy a romok közelében", "Kilátás az Arnaoutis-fokra, Polis városára és a Paphos-erdőre"],
       tip: "2026. november 9-től december 31-ig a Moutti tis Sotiras – Kakoskali – Aphrodité fürdője szakasz erdeiút-építés miatt le van zárva; januárban indulás előtt érdemes megnézni, van-e új közlemény. Az útközbeni csapokból nem ivóvíz folyik, ezért vigyen magával vizet. Helyenként sziklás; egész évben bejárható.",
-      photos: "Két reel a körútról és az Akamas-félsziget partjára nyíló kilátásról.",
-      posts: { "DZb4FIDIzf3": "A körút Aphrodité fürdőjétől, kilátással a partra.", "DZmx9bANFA2": "Kilátás a partra és a pados kilátópont útközben." },
+      photos: "Három reel a körútról és az Akamas-félsziget partjára nyíló kilátásról.",
+      posts: { "DT0D1M-DTr8": "Kilátás az ösvényről a Kék-lagúnára és a partra.", "DZb4FIDIzf3": "A körút Aphrodité fürdőjétől, kilátással a partra.", "DZmx9bANFA2": "Kilátás a partra és a pados kilátópont útközben." },
     },
     adonis: {
       name: "Adonis tanösvény",

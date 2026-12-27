@@ -23,6 +23,11 @@ export const foodHu = {
     label: "A szerkesztőség választása",
     how: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból, a Check In Cyprus díjazottjai közül és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem értékelés, és mi magunk nem ettünk ezeken a helyeken.",
   },
+  design: {
+    label: "Tervezői enteriőr",
+    how: "„Tervezői enteriőr” jelölést olyan éttermek kapnak, amelyek termét név szerint megnevezett építész vagy tervező alkotta, és amelyeket szakmabeliek emeltek ki. Az ételekről nem mond semmit.",
+    by: "Belsőépítészet",
+  },
   kindsH: "Konyha",
   kinds: { cypriot: "Hagyományos ciprusi", fish: "Hal és tenger gyümölcsei", breakfast: "Reggeli és brunch", modern: "Modern konyha", meat: "Hús és grill", italian: "Olasz", asian: "Ázsiai", world: "A világ konyhái", bar: "Bárok" },
   ui: {

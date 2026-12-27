@@ -48,6 +48,12 @@ export const foodEn = {
     label: "Editors' choice",
     how: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus, from the Check In Cyprus awards and from similar lists. It is our selection, not a score, and we have not eaten there ourselves.",
   },
+  /** the mark and filter of the restaurants with a designer interior (`design` in the data); `by`: the label of the row with the designer */
+  design: {
+    label: "Designer interior",
+    how: "The mark “Designer interior” goes to restaurants whose room was made by a named architect or designer and was picked out by people of the trade. It says nothing about the food.",
+    by: "Interior design",
+  },
   /** what one can eat there (`food` in the data): the second row of buttons above the list and the chips on the cards */
   kindsH: "Food",
   kinds: { cypriot: "Traditional Cypriot", fish: "Fish and seafood", breakfast: "Breakfast and brunch", modern: "Modern cuisine", meat: "Meat and grill", italian: "Italian", asian: "Asian", world: "World cuisines", bar: "Bars" } as Record<S, S>,

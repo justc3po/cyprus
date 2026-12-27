@@ -23,6 +23,11 @@ export const foodFr = {
     label: "Choix de la rédaction",
     how: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans les sélections de blogueurs culinaires de Chypre, dans le palmarès de Check In Cyprus et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y avons pas mangé nous-mêmes.",
   },
+  design: {
+    label: "Intérieur design",
+    how: "La mention « Intérieur design » revient aux restaurants dont la salle est l'œuvre d'un architecte ou d'un designer dont on connaît le nom, et a été distinguée par des gens du métier. Elle ne dit rien de la cuisine.",
+    by: "Architecture d'intérieur",
+  },
   kindsH: "Cuisine",
   kinds: { cypriot: "Chypriote traditionnelle", fish: "Poisson et fruits de mer", breakfast: "Petit-déjeuner et brunch", modern: "Cuisine moderne", meat: "Viandes et grillades", italian: "Italienne", asian: "Asiatique", world: "Cuisines du monde", bar: "Bars" },
   ui: {

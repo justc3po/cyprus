@@ -46,45 +46,49 @@ const t = T[lang];
             <li><a href={urlMethod(lang)}>{t.ui.links.method}</a></li>
           </ul>
         </div>
-        {PL[lang] && SPOTS_PUB.length > 0 && <div>
-          <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
-          <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
+        {FOOD[lang] && <div>
+          <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
+          <ul>{TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {HO[lang] && STAY_AREAS.length > 0 && <div>
+          <p class="fh"><a href={urlHotels(lang)}>{HO[lang].nav}</a></p>
+          <ul>{STAY_AREAS.map((r) => <li><a href={`${urlHotels(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
         </div>}
         {BE[lang] && BAREAS.length > 0 && <div>
           <p class="fh"><a href={urlBeaches(lang)}>{BE[lang].nav}</a></p>
           <ul>{BAREAS.map((q) => <li><a href={urlBArea(lang, q.slug)}>{bat(q, lang).h1}</a></li>)}</ul>
         </div>}
-        {BC[lang] && CAREAS.length > 0 && <div>
-          <p class="fh"><a href={urlClubs(lang)}>{BC[lang].nav}</a></p>
-          <ul>{CAREAS.map((q) => <li><a href={urlCArea(lang, q.slug)}>{cat(q, lang).h1}</a></li>)}</ul>
+        {PL[lang] && SPOTS_PUB.length > 0 && <div>
+          <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
+          <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
         </div>}
-        {RB[lang] && BARS.length > 0 && <div>
-          <p class="fh"><a href={urlRoofs(lang)}>{RB[lang].nav}</a></p>
-          <ul>{ROOF_AREAS.filter((a) => inRoofArea(a).length).map((a) => <li><a href={`${urlRoofs(lang)}#area-${a}`}>{RB[lang].ui.areas[a]}</a></li>)}</ul>
-        </div>}
-        {WP[lang] && PARKS.length > 0 && <div>
-          <p class="fh"><a href={urlParks(lang)}>{WP[lang].nav}</a></p>
-          <ul>{PARKS.map((q) => <li><a href={urlPark(lang, q)}>{q.name}</a></li>)}</ul>
-        </div>}
-        {HK[lang] && HIKES_PUB.length > 0 && <div>
-          <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
-          <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
-        </div>}
-        {DV[lang] && DSITES.length > 0 && <div>
-          <p class="fh"><a href={urlDiving(lang)}>{DV[lang].nav}</a></p>
-          <ul>{DIVE_AREAS.filter((a) => inDiveArea(a).length).map((a) => <li><a href={`${urlDiving(lang)}#area-${a}`}>{DV[lang].ui.areas[a]}</a></li>)}<li><a href={urlDiveGuide(lang)}>{DV[lang].guide.crumb}</a></li></ul>
+        {SP[lang] && STOWNS.length > 0 && <div>
+          <p class="fh"><a href={urlSpa(lang)}>{SP[lang].nav}</a></p>
+          <ul>{STOWNS.map((q) => <li><a href={urlSTown(lang, q.slug)}>{stt(q, lang).h1}</a></li>)}</ul>
         </div>}
         {GO[lang] && GCLUBS.length > 0 && <div>
           <p class="fh"><a href={urlGolf(lang)}>{GO[lang].nav}</a></p>
           <ul>{GCLUBS.map((q) => <li><a href={urlGolfClub(lang, q)}>{q.name}</a></li>)}<li><a href={urlHowTo(lang)}>{GO[lang].guide.crumb}</a></li></ul>
         </div>}
-        {GD[lang] && GUIDES.length > 0 && <div>
-          <p class="fh"><a href={urlGuides(lang)}>{GD[lang].nav}</a></p>
-          <ul>{GUIDES.map((q) => <li><a href={urlGuide(lang, q)}>{gdt(q, lang).crumb}</a></li>)}</ul>
+        {HK[lang] && HIKES_PUB.length > 0 && <div>
+          <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
+          <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
         </div>}
-        {FOOD[lang] && <div>
-          <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
-          <ul>{TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}</ul>
+        {WP[lang] && PARKS.length > 0 && <div>
+          <p class="fh"><a href={urlParks(lang)}>{WP[lang].nav}</a></p>
+          <ul>{PARKS.map((q) => <li><a href={urlPark(lang, q)}>{q.name}</a></li>)}</ul>
+        </div>}
+        {BC[lang] && CAREAS.length > 0 && <div>
+          <p class="fh"><a href={urlClubs(lang)}>{BC[lang].nav}</a></p>
+          <ul>{CAREAS.map((q) => <li><a href={urlCArea(lang, q.slug)}>{cat(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {DV[lang] && DSITES.length > 0 && <div>
+          <p class="fh"><a href={urlDiving(lang)}>{DV[lang].nav}</a></p>
+          <ul>{DIVE_AREAS.filter((a) => inDiveArea(a).length).map((a) => <li><a href={`${urlDiving(lang)}#area-${a}`}>{DV[lang].ui.areas[a]}</a></li>)}<li><a href={urlDiveGuide(lang)}>{DV[lang].guide.crumb}</a></li></ul>
+        </div>}
+        {DP[lang] && DP_PAGES.length > 0 && <div>
+          <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
+          <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
         </div>}
         {WI[lang] && WAREAS.length > 0 && <div>
           <p class="fh"><a href={urlWineries(lang)}>{WI[lang].nav}</a></p>
@@ -94,17 +98,13 @@ const t = T[lang];
           <p class="fh"><a href={urlBikes(lang)}>{BIKES[lang].nav}</a></p>
           <ul>{BTOWNS.map((q) => <li><a href={urlBTown(lang, q.slug)}>{bt(q, lang).h1}</a></li>)}{RULES && <li><a href={urlRules(lang)}>{BIKES[lang].rules.crumb}</a></li>}</ul>
         </div>}
-        {DP[lang] && DP_PAGES.length > 0 && <div>
-          <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
-          <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
+        {RB[lang] && BARS.length > 0 && <div>
+          <p class="fh"><a href={urlRoofs(lang)}>{RB[lang].nav}</a></p>
+          <ul>{ROOF_AREAS.filter((a) => inRoofArea(a).length).map((a) => <li><a href={`${urlRoofs(lang)}#area-${a}`}>{RB[lang].ui.areas[a]}</a></li>)}</ul>
         </div>}
-        {HO[lang] && STAY_AREAS.length > 0 && <div>
-          <p class="fh"><a href={urlHotels(lang)}>{HO[lang].nav}</a></p>
-          <ul>{STAY_AREAS.map((r) => <li><a href={`${urlHotels(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
-        </div>}
-        {SP[lang] && STOWNS.length > 0 && <div>
-          <p class="fh"><a href={urlSpa(lang)}>{SP[lang].nav}</a></p>
-          <ul>{STOWNS.map((q) => <li><a href={urlSTown(lang, q.slug)}>{stt(q, lang).h1}</a></li>)}</ul>
+        {GD[lang] && GUIDES.length > 0 && <div>
+          <p class="fh"><a href={urlGuides(lang)}>{GD[lang].nav}</a></p>
+          <ul>{GUIDES.map((q) => <li><a href={urlGuide(lang, q)}>{gdt(q, lang).crumb}</a></li>)}</ul>
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>

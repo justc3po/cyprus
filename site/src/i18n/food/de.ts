@@ -23,6 +23,11 @@ export const foodDe = {
     label: "Tipp der Redaktion",
     how: "Das Zeichen „Tipp der Redaktion“ bekommen Lokale, die wir aus Zusammenstellungen von Food-Blogs auf Zypern, aus den Check In Cyprus Awards und ähnlichen Listen ausgewählt haben. Es ist unsere Auswahl und keine Bewertung, und wir haben dort nicht selbst gegessen.",
   },
+  design: {
+    label: "Designer-Interieur",
+    how: "Das Zeichen „Designer-Interieur“ bekommen Restaurants, deren Raum von namentlich genannten Architekten oder Designern gestaltet und von Fachleuten ausgewählt wurde. Über das Essen sagt es nichts.",
+    by: "Innengestaltung",
+  },
   kindsH: "Küche",
   kinds: { cypriot: "Traditionell zyprisch", fish: "Fisch und Meeresfrüchte", breakfast: "Frühstück und Brunch", modern: "Moderne Küche", meat: "Fleisch und Grill", italian: "Italienisch", asian: "Asiatisch", world: "Küchen der Welt", bar: "Bars" },
   ui: {

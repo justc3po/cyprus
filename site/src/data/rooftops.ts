@@ -25,6 +25,8 @@ export interface Bar {
   hotel?: string;
   /** floor as the bar or its hotel writes it; null when no source gives it */
   floor: number | null;
+  /** a bar with a view that is not on a roof: the card and the table say so */
+  ground?: true;
   /** is it open in winter: "ask" when no source is clear or it was shut for a while when we looked */
   winter: "open" | "closed" | "ask";
   /** first and last month of the season, when the bar states it */

@@ -9,10 +9,10 @@ const WINTER = "Seit dem 17. Dezember 2026 von der Forstbehörde über den Winte
 export const hikesDe = {
   nav: "Wandern",
   index: {
-    h1: "Wanderwege auf Zypern",
-    seoTitle: "Wanderwege auf Zypern: Troodos, Akamas, Kap Greco",
-    desc: (v: IndexV) => `${v.n} Wanderwege auf Zypern von Forstbehörde und Cyprus Tourism: Länge, Gehzeit, Schwierigkeit, Sperrungen und Start auf Google Maps.`,
-    lead: (v: IndexV) => `${v.n} Naturpfade, von den Kiefernwäldern des Troodos-Gebirges bis zur Akamas-Halbinsel und den Meereshöhlen von Kap Greco. Jede Karte nennt die offizielle Länge, Gehzeit und Schwierigkeit, sagt, ob der Weg geöffnet ist, und öffnet den Startpunkt auf Google Maps.`,
+    h1: "Wandern auf Zypern: Wanderwege und Trails",
+    seoTitle: "Wandern auf Zypern: Trails in Troodos, Akamas, Kap Greco",
+    desc: (v: IndexV) => `${v.n} Wanderungen auf Zypern, auf offiziellen Wegen: Länge, Gehzeit, Schwierigkeit, welche Trails gerade gesperrt sind und wo der Start auf Google Maps liegt.`,
+    lead: (v: IndexV) => `${v.n} Wanderungen auf Naturpfaden, von den Kiefernwäldern des Troodos-Gebirges bis zur Akamas-Halbinsel und den Meereshöhlen von Kap Greco. Jede Karte nennt die offizielle Länge, Gehzeit und Schwierigkeit, sagt, ob der Trail geöffnet ist, und öffnet den Startpunkt auf Google Maps.`,
     filterH: "Wege anzeigen",
     regionLabel: "Gegend",
     levelLabel: "Schwierigkeit",
@@ -248,8 +248,8 @@ export const hikesDe = {
       desc: "Ein 7,5 km langer Rundweg von den Bädern der Aphrodite westlich von Latchi hinauf in den Akamas-Wald und zurück. Er steigt etwa 300 m an, führt an Moutti tis Sotiras und den Ruinen von Pyrgos tis Rigainas, dem Turm der Königin, vorbei und bietet Blick über die Bucht von Chrysochou.",
       see: ["Die Bäder der Aphrodite und der Botanische Garten von Akamas am Start", "Pyrgos tis Rigainas, Ruinen, die zu einem mittelalterlichen Kloster gehören könnten", "Eine jahrhundertealte Eiche bei den Ruinen", "Blick auf Kap Arnaoutis, Polis und den Paphos-Wald"],
       tip: "Vom 9. November bis 31. Dezember 2026 ist der Abschnitt von Moutti tis Sotiras über Kakoskali bis zu den Bädern wegen Arbeiten an der Forststraße gesperrt; im Januar vor dem Aufbruch nach einer neuen Mitteilung sehen. Die Hähne unterwegs liefern kein Trinkwasser, also eigenes mitnehmen. Stellenweise felsig; ganzjährig begehbar.",
-      photos: "Zwei Reels vom Rundweg und seinen Ausblicken über die Küste von Akamas.",
-      posts: { "DZb4FIDIzf3": "Der Rundweg ab den Bädern der Aphrodite mit Blick über die Küste.", "DZmx9bANFA2": "Küstenblicke und der Aussichtspunkt mit Bank unterwegs." },
+      photos: "Drei Reels vom Rundweg und seinen Ausblicken über die Küste von Akamas.",
+      posts: { "DT0D1M-DTr8": "Der Blick vom Weg über die Blaue Lagune und die Küste.", "DZb4FIDIzf3": "Der Rundweg ab den Bädern der Aphrodite mit Blick über die Küste.", "DZmx9bANFA2": "Küstenblicke und der Aussichtspunkt mit Bank unterwegs." },
     },
     adonis: {
       name: "Adonis-Pfad",

@@ -1,0 +1,1816 @@
+{
+  "slug": "flamingos",
+  "section": "places",
+  "tone": "sea",
+  "art": [
+    "waves",
+    "rocks"
+  ],
+  "cover": [
+    "guides",
+    "guides",
+    "flamingos"
+  ],
+  "items": [
+    {
+      "id": "larnaca",
+      "name": "Larnaca Salt Lake",
+      "ref": {
+        "kind": "place",
+        "path": "larnaca-salt-lake"
+      }
+    },
+    {
+      "id": "akrotiri",
+      "name": "Akrotiri Salt Lake",
+      "ref": {
+        "kind": "place",
+        "path": "akrotiri-salt-lake"
+      }
+    },
+    {
+      "id": "paralimni",
+      "name": "Paralimni Lake",
+      "ref": {
+        "kind": "place",
+        "path": "paralimni-lake"
+      }
+    },
+    {
+      "id": "oroklini",
+      "name": "Oroklini Lake",
+      "ref": {
+        "kind": "place",
+        "path": "oroklini-lake"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "place",
+      "path": "pattichio-park-larnaca"
+    },
+    {
+      "kind": "beach",
+      "path": "limassol/ladys-mile-beach"
+    }
+  ],
+  "posts": [
+    {
+      "id": "DSUtHcSDLoE",
+      "by": "visitcyprus.cy",
+      "date": "2025-12-16",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DfrC4CvnHYN",
+      "by": "theswanakrotiri",
+      "date": "2026-11-13",
+      "own": false,
+      "reel": false
+    },
+    {
+      "id": "DgndQxjx0rk",
+      "by": "nastiaontheisland",
+      "date": "2026-12-06",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DWs3SH4CApN",
+      "by": "cyprus_maps",
+      "date": "2026-04-04",
+      "own": false,
+      "reel": false
+    }
+  ],
+  "sources": [
+    {
+      "kind": "guide",
+      "name": "BirdLife Cyprus: when the salt lakes turn pink",
+      "url": "https://birdlifecyprus.org/when-the-salt-lakes-turn-pink-the-greater-flamingos-of-cyprus/",
+      "date": "2025-11-17"
+    },
+    {
+      "kind": "guide",
+      "name": "BirdLife Cyprus: greater flamingo",
+      "url": "https://birdlifecyprus.org/greater-flamingo/"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: flamingo numbers plummet",
+      "url": "https://cyprus-mail.com/2025/02/21/flamingo-numbers-plummet-as-wetlands-deteriorate",
+      "date": "2025-02-21"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: flamingos and rare Melani return to Akrotiri",
+      "url": "https://cyprus-mail.com/2026/11/12/flamingos-and-rare-melani-return-to-akrotiri",
+      "date": "2026-11-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: first flamingos reach Cyprus",
+      "url": "https://cyprus-mail.com/2025/12/08/first-flamingos-reach-cyprus-fewer-expected-this-year",
+      "date": "2025-12-08"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: driver fined €2,000 for entering Larnaca salt lake",
+      "url": "https://cyprus-mail.com/2025/10/10/driver-fined-e2000-for-entering-larnaca-salt-lake",
+      "date": "2025-10-10"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Larnaca salt lake turns pink",
+      "url": "https://cyprus-mail.com/2026/06/28/larnaca-salt-lake-turns-pink",
+      "date": "2026-06-28"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Akrotiri: the Environmental Education Centre",
+      "url": "https://visitakrotiri.cy/plan-your-visit/akrotiri-environmental-education-centre-aeec/",
+      "date": "2026-12-08"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: bird hides and car parks",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "Flamingos",
+      "h1": "Flamingos in Cyprus: where and when to see them",
+      "seoTitle": "Flamingos in Cyprus: four lakes, months, where to stand",
+      "desc": "Where to see flamingos in Cyprus: the salt lakes of Larnaca and Akrotiri, Paralimni and Oroklini. Which months, where to stand and park, what is forbidden.",
+      "kicker": "Four lakes, from November to the end of February",
+      "lead": "Flamingos fly to Cyprus for the winter, when rain fills the shallow lakes near the coast. You can see them on four lakes. Two of them, in Larnaca and near Limassol, are easy to reach and have good places to watch from.",
+      "facts": [
+        {
+          "k": "Season",
+          "v": "November to the end of February, some birds stay into March"
+        },
+        {
+          "k": "Surest places",
+          "v": "Larnaca Salt Lake and Akrotiri Salt Lake"
+        },
+        {
+          "k": "Price",
+          "v": "Free everywhere"
+        },
+        {
+          "k": "Bring",
+          "v": "Binoculars or a long lens"
+        },
+        {
+          "k": "This winter",
+          "v": "More than 1,000 at Akrotiri on 12 November 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "When they come",
+          "p": [
+            "The first birds arrive at the beginning of November. Most leave by the end of February, and some young ones stay longer if there is enough water. They come mainly from Turkey and Iran.",
+            "Everything depends on the depth. If the water is too deep or too low, the birds move to the next lake. So if there are none in Larnaca, try Akrotiri, and the other way round."
+          ]
+        },
+        {
+          "h": "How many there are",
+          "p": [
+            "It changes a lot. In January 2016 BirdLife counted 12,500 flamingos in Larnaca and 2,500 at Akrotiri. In January 2025 there were 1,065 in Larnaca, 1,062 on Paralimni Lake, 95 at Oroklini and about 30 at Akrotiri. Droughts, dirty water and building around the lakes are the reasons.",
+            "This winter began better: more than 1,000 birds had come to Akrotiri by 12 November 2026."
+          ]
+        }
+      ],
+      "itemsH": "Four lakes with flamingos",
+      "itemsP": "The two surest are first. For each lake: where to stand and where to leave the car.",
+      "items": {
+        "larnaca": {
+          "k": "By the airport of Larnaca",
+          "p": [
+            "The easiest one. There is a bird hide on the north shore, about 600 m from the free car park of the Pattichio amphitheatre. You can also watch from the other side, by the mosque of Hala Sultan Tekke, which has its own car park. A 4 km trail follows the shore."
+          ],
+          "chips": [
+            "Bird hide",
+            "Trail",
+            "Free parking"
+          ]
+        },
+        "akrotiri": {
+          "k": "South-west of Limassol",
+          "p": [
+            "Go to the environmental centre in Akrotiri village. It is free and has a deck with four telescopes, which you need, because the birds stand far away. On weekdays it closes at 14:00. The black flamingo Melani comes to this lake."
+          ],
+          "chips": [
+            "Telescopes",
+            "Free parking"
+          ]
+        },
+        "paralimni": {
+          "k": "Between Ayia Napa and Protaras",
+          "p": [
+            "Few people know it, but in January 2025 there were as many flamingos here as in Larnaca. There is no bird hide. Park behind the Lidl store and look from the dirt road along the water. In a dry winter the lake stays empty."
+          ],
+          "chips": [
+            "No hide",
+            "Only after rain"
+          ]
+        },
+        "oroklini": {
+          "k": "9 km from Larnaca",
+          "p": [
+            "Only a few flamingos come here, but the lake is small and the hides are close to the water, so you see other birds well: stilts, ducks, lapwings. Start with the hide on the south side."
+          ],
+          "chips": [
+            "Two hides",
+            "Free parking"
+          ]
+        }
+      },
+      "table": {
+        "h": "The lakes compared",
+        "note": "The numbers are from the count of January 2025. There is no newer full count yet.",
+        "cols": [
+          "Lake",
+          "Nearest town",
+          "Flamingos, January 2025",
+          "Where to stand"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaca",
+            "1,065",
+            "Hide on the north shore, or the mosque"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "About 30",
+            "Environmental centre, telescopes"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1,062",
+            "Dirt road by the water"
+          ],
+          "oroklini": [
+            "Larnaca",
+            "95",
+            "South hide"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "How to behave",
+          "ul": [
+            "Never walk or drive onto the lake, even when it is dry. In Larnaca it is forbidden all year, and in 2025 a driver was fined €2,000.",
+            "Do not go closer to the birds. When they fly up, they lose the energy they need to survive the winter.",
+            "Leave the drone at home. Two of the lakes are next to an airport and a military base.",
+            "Near the British base at Akrotiri do not photograph gates, fences and military buildings."
+          ]
+        },
+        {
+          "h": "Three things about flamingos",
+          "ul": [
+            "Chicks are grey. They turn pink after two to four years, from the colour in the food they eat.",
+            "They feed upside down: they stir up the mud with their feet and strain small shrimps out of the water.",
+            "In summer the eggs of these shrimps lie in the dry mud and wait for rain. That is why footprints and tyres on the lake do harm."
+          ]
+        }
+      ],
+      "photosText": "Flamingos in Larnaca and at Akrotiri, a post that names all four lakes and a map.",
+      "posts": {
+        "DSUtHcSDLoE": "Flamingos in Larnaca; the text names all four lakes.",
+        "DfrC4CvnHYN": "The flamingos are back at Akrotiri, November 2026.",
+        "DgndQxjx0rk": "Winter on the salt lake in Larnaca.",
+        "DWs3SH4CApN": "A map of flamingo places."
+      },
+      "faq": [
+        {
+          "q": "Which month is best for flamingos in Cyprus?",
+          "a": "December, January and February, after good rain. The first birds come in November, and by March most have left."
+        },
+        {
+          "q": "Can I see flamingos in Cyprus in summer?",
+          "a": "Hardly ever. The lakes dry up. In June you may see a pink lake in Larnaca, but that is the colour of the water, not the birds."
+        },
+        {
+          "q": "Where are the flamingos near Ayia Napa?",
+          "a": "On Paralimni Lake, about 10 minutes by car, if the winter is wet. If not, go to Larnaca."
+        },
+        {
+          "q": "What time of day is best?",
+          "a": "Early morning or late afternoon, when the light is soft and the birds are feeding."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Φλαμίνγκο",
+      "h1": "Φλαμίνγκο στην Κύπρο: πού και πότε να τα δείτε",
+      "seoTitle": "Φλαμίνγκο στην Κύπρο: τέσσερις λίμνες, μήνες, σημεία",
+      "desc": "Πού να δείτε φλαμίνγκο στην Κύπρο: αλυκές Λάρνακας και Ακρωτηρίου, Παραλίμνι και Ορόκλινη. Ποιους μήνες, πού στέκεστε και παρκάρετε, τι απαγορεύεται.",
+      "kicker": "Τέσσερις λίμνες, από τον Νοέμβριο ως τα τέλη Φεβρουαρίου",
+      "lead": "Τα φλαμίνγκο έρχονται στην Κύπρο για τον χειμώνα, όταν η βροχή γεμίζει τις ρηχές λίμνες κοντά στις ακτές. Μπορείτε να τα δείτε σε τέσσερις λίμνες. Σε δύο από αυτές, στη Λάρνακα και κοντά στη Λεμεσό, φτάνετε εύκολα και υπάρχουν καλά σημεία για να τα παρατηρήσετε.",
+      "facts": [
+        {
+          "k": "Εποχή",
+          "v": "Νοέμβριος ως τέλη Φεβρουαρίου, μερικά πουλιά μένουν και τον Μάρτιο"
+        },
+        {
+          "k": "Τα πιο σίγουρα μέρη",
+          "v": "Αλυκή Λάρνακας και Αλυκή Ακρωτηρίου"
+        },
+        {
+          "k": "Τιμή",
+          "v": "Παντού δωρεάν"
+        },
+        {
+          "k": "Πάρτε μαζί",
+          "v": "Κιάλια ή τηλεφακό"
+        },
+        {
+          "k": "Αυτόν τον χειμώνα",
+          "v": "Πάνω από 1.000 στο Ακρωτήρι στις 12 Νοεμβρίου 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "Πότε έρχονται",
+          "p": [
+            "Τα πρώτα πουλιά φτάνουν στις αρχές Νοεμβρίου. Τα περισσότερα φεύγουν ως τα τέλη Φεβρουαρίου, και μερικά νεαρά μένουν περισσότερο αν υπάρχει αρκετό νερό. Έρχονται κυρίως από την Τουρκία και το Ιράν.",
+            "Όλα εξαρτώνται από το βάθος. Αν το νερό είναι πολύ βαθύ ή πολύ χαμηλό, τα πουλιά πάνε στην επόμενη λίμνη. Αν λοιπόν δεν έχει στη Λάρνακα, δοκιμάστε το Ακρωτήρι, και το αντίστροφο."
+          ]
+        },
+        {
+          "h": "Πόσα είναι",
+          "p": [
+            "Αλλάζει πολύ. Τον Ιανουάριο του 2016 το BirdLife μέτρησε 12.500 φλαμίνγκο στη Λάρνακα και 2.500 στο Ακρωτήρι. Τον Ιανουάριο του 2025 ήταν 1.065 στη Λάρνακα, 1.062 στη Λίμνη Παραλιμνίου, 95 στην Ορόκλινη και περίπου 30 στο Ακρωτήρι. Αιτίες είναι οι ξηρασίες, τα βρόμικα νερά και το χτίσιμο γύρω από τις λίμνες.",
+            "Αυτός ο χειμώνας ξεκίνησε καλύτερα: ως τις 12 Νοεμβρίου 2026 είχαν έρθει στο Ακρωτήρι πάνω από 1.000 πουλιά."
+          ]
+        }
+      ],
+      "itemsH": "Τέσσερις λίμνες με φλαμίνγκο",
+      "itemsP": "Πρώτες είναι οι δύο πιο σίγουρες. Για κάθε λίμνη: πού να σταθείτε και πού να αφήσετε το αυτοκίνητο.",
+      "items": {
+        "larnaca": {
+          "k": "Δίπλα στο αεροδρόμιο της Λάρνακας",
+          "p": [
+            "Η πιο εύκολη. Στη βόρεια όχθη υπάρχει παρατηρητήριο πουλιών, περίπου 600 μ. από το δωρεάν πάρκινγκ του Παττίχειου αμφιθεάτρου. Μπορείτε να κοιτάξετε και από την άλλη πλευρά, δίπλα στο τέμενος του Τεκέ Χαλά Σουλτάν, που έχει δικό του πάρκινγκ. Ένα μονοπάτι 4 χλμ. ακολουθεί την όχθη."
+          ],
+          "chips": [
+            "Παρατηρητήριο",
+            "Μονοπάτι",
+            "Δωρεάν πάρκινγκ"
+          ]
+        },
+        "akrotiri": {
+          "k": "Νοτιοδυτικά της Λεμεσού",
+          "p": [
+            "Πηγαίνετε στο περιβαλλοντικό κέντρο στο χωριό Ακρωτήρι. Είναι δωρεάν και έχει εξέδρα με τέσσερα τηλεσκόπια, που τα χρειάζεστε, γιατί τα πουλιά στέκονται μακριά. Τις καθημερινές κλείνει στις 14:00. Σε αυτή τη λίμνη έρχεται η Melani, το μαύρο φλαμίνγκο."
+          ],
+          "chips": [
+            "Τηλεσκόπια",
+            "Δωρεάν πάρκινγκ"
+          ]
+        },
+        "paralimni": {
+          "k": "Ανάμεσα στην Αγία Νάπα και τον Πρωταρά",
+          "p": [
+            "Λίγοι τη γνωρίζουν, αλλά τον Ιανουάριο του 2025 είχε όσα φλαμίνγκο είχε και η Λάρνακα. Δεν υπάρχει παρατηρητήριο πουλιών. Παρκάρετε πίσω από το κατάστημα Lidl και κοιτάξτε από τον χωματόδρομο δίπλα στο νερό. Όταν ο χειμώνας είναι ξηρός, η λίμνη μένει άδεια."
+          ],
+          "chips": [
+            "Χωρίς παρατηρητήριο",
+            "Μόνο μετά από βροχές"
+          ]
+        },
+        "oroklini": {
+          "k": "9 χλμ. από τη Λάρνακα",
+          "p": [
+            "Εδώ έρχονται λίγα μόνο φλαμίνγκο, αλλά η λίμνη είναι μικρή και τα παρατηρητήρια είναι κοντά στο νερό, οπότε βλέπετε καλά άλλα πουλιά: καλαμοκανάδες, πάπιες, καλημάνες. Ξεκινήστε από το παρατηρητήριο στη νότια πλευρά."
+          ],
+          "chips": [
+            "Δύο παρατηρητήρια",
+            "Δωρεάν πάρκινγκ"
+          ]
+        }
+      },
+      "table": {
+        "h": "Οι λίμνες σε σύγκριση",
+        "note": "Οι αριθμοί είναι από την καταμέτρηση του Ιανουαρίου 2025. Νεότερη πλήρης καταμέτρηση δεν υπάρχει ακόμη.",
+        "cols": [
+          "Λίμνη",
+          "Κοντινότερη πόλη",
+          "Φλαμίνγκο, Ιανουάριος 2025",
+          "Πού να σταθείτε"
+        ],
+        "rows": {
+          "larnaca": [
+            "Λάρνακα",
+            "1.065",
+            "Παρατηρητήριο στη βόρεια όχθη ή το τέμενος"
+          ],
+          "akrotiri": [
+            "Λεμεσός",
+            "Περίπου 30",
+            "Περιβαλλοντικό κέντρο, τηλεσκόπια"
+          ],
+          "paralimni": [
+            "Παραλίμνι",
+            "1.062",
+            "Χωματόδρομος δίπλα στο νερό"
+          ],
+          "oroklini": [
+            "Λάρνακα",
+            "95",
+            "Νότιο παρατηρητήριο"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Πώς να φερθείτε",
+          "ul": [
+            "Μην μπαίνετε ποτέ στη λίμνη με τα πόδια ή με αυτοκίνητο, ακόμη κι όταν είναι στεγνή. Στη Λάρνακα απαγορεύεται όλο τον χρόνο, και το 2025 μια τέτοια διαδρομή με αυτοκίνητο κόστισε πρόστιμο 2.000 €.",
+            "Μην πλησιάζετε τα πουλιά. Κάθε φορά που σηκώνονται, χάνουν ενέργεια που τη χρειάζονται για να βγάλουν τον χειμώνα.",
+            "Αφήστε το drone στο σπίτι. Δύο από τις λίμνες είναι δίπλα σε αεροδρόμιο και σε στρατιωτική βάση.",
+            "Κοντά στη βρετανική βάση του Ακρωτηρίου μη φωτογραφίζετε πύλες, φράχτες και στρατιωτικά κτίρια."
+          ]
+        },
+        {
+          "h": "Τρία πράγματα για τα φλαμίνγκο",
+          "ul": [
+            "Τα μικρά είναι γκρίζα. Γίνονται ροζ μετά από δύο ως τέσσερα χρόνια, από το χρώμα που έχει η τροφή τους.",
+            "Τρώνε με το κεφάλι ανάποδα: ανακατεύουν τη λάσπη με τα πόδια και φιλτράρουν από το νερό μικρές γαρίδες.",
+            "Το καλοκαίρι τα αυγά αυτών των γαρίδων μένουν στην ξερή λάσπη και περιμένουν τη βροχή. Γι' αυτό οι πατημασιές και τα λάστιχα πάνω στη λίμνη κάνουν ζημιά."
+          ]
+        }
+      ],
+      "photosText": "Φλαμίνγκο στη Λάρνακα και στο Ακρωτήρι, μια ανάρτηση που αναφέρει και τις τέσσερις λίμνες, και ένας χάρτης.",
+      "posts": {
+        "DSUtHcSDLoE": "Φλαμίνγκο στη Λάρνακα· το κείμενο αναφέρει και τις τέσσερις λίμνες.",
+        "DfrC4CvnHYN": "Τα φλαμίνγκο επέστρεψαν στο Ακρωτήρι, Νοέμβριος 2026.",
+        "DgndQxjx0rk": "Χειμώνας στην Αλυκή της Λάρνακας.",
+        "DWs3SH4CApN": "Χάρτης με σημεία για φλαμίνγκο."
+      },
+      "faq": [
+        {
+          "q": "Ποιος μήνας είναι ο καλύτερος για φλαμίνγκο στην Κύπρο;",
+          "a": "Ο Δεκέμβριος, ο Ιανουάριος και ο Φεβρουάριος, μετά από καλές βροχές. Τα πρώτα πουλιά έρχονται τον Νοέμβριο, και ως τον Μάρτιο τα περισσότερα έχουν φύγει."
+        },
+        {
+          "q": "Μπορώ να δω φλαμίνγκο στην Κύπρο το καλοκαίρι;",
+          "a": "Σχεδόν ποτέ. Οι λίμνες στεγνώνουν. Τον Ιούνιο μπορεί να δείτε μια ροζ λίμνη στη Λάρνακα, αλλά αυτό είναι το χρώμα του νερού, όχι τα πουλιά."
+        },
+        {
+          "q": "Πού έχει φλαμίνγκο κοντά στην Αγία Νάπα;",
+          "a": "Στη Λίμνη Παραλιμνίου, περίπου 10 λεπτά με το αυτοκίνητο, αν ο χειμώνας είναι βροχερός. Αν όχι, πηγαίνετε στη Λάρνακα."
+        },
+        {
+          "q": "Ποια ώρα της μέρας είναι η καλύτερη;",
+          "a": "Νωρίς το πρωί ή αργά το απόγευμα, όταν το φως είναι απαλό και τα πουλιά τρέφονται."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Фламинго",
+      "h1": "Фламинго на Кипре: где и когда их увидеть",
+      "seoTitle": "Фламинго на Кипре: четыре озера, месяцы, где встать",
+      "desc": "Где увидеть фламинго на Кипре: солёные озёра Ларнаки и Акротири, Паралимни и Ороклини. В какие месяцы, где встать и припарковаться, что запрещено.",
+      "kicker": "Четыре озера, с ноября до конца февраля",
+      "lead": "Фламинго прилетают на Кипр зимовать, когда дожди наполняют мелкие озёра у побережья. Увидеть их можно на четырёх озёрах. До двух из них, в Ларнаке и у Лимасола, легко добраться, и там есть удобные места для наблюдения.",
+      "facts": [
+        {
+          "k": "Сезон",
+          "v": "С ноября до конца февраля, часть птиц остаётся и на март"
+        },
+        {
+          "k": "Самые надёжные места",
+          "v": "Солёное озеро Ларнаки и Солёное озеро Акротири"
+        },
+        {
+          "k": "Цена",
+          "v": "Везде бесплатно"
+        },
+        {
+          "k": "Взять с собой",
+          "v": "Бинокль или длинный объектив"
+        },
+        {
+          "k": "Этой зимой",
+          "v": "Больше 1000 в Акротири на 12 ноября 2026 года"
+        }
+      ],
+      "body": [
+        {
+          "h": "Когда они прилетают",
+          "p": [
+            "Первые птицы появляются в начале ноября. Большинство улетает к концу февраля, а часть молодых остаётся дольше, если хватает воды. Летят они в основном из Турции и Ирана.",
+            "Всё зависит от глубины. Если воды слишком много или слишком мало, птицы перебираются на соседнее озеро. Так что если их нет в Ларнаке, поезжайте в Акротири, и наоборот."
+          ]
+        },
+        {
+          "h": "Сколько их",
+          "p": [
+            "Число сильно меняется. В январе 2016 года BirdLife насчитала 12 500 фламинго в Ларнаке и 2500 в Акротири. В январе 2025 года в Ларнаке было 1065, на озере Паралимни 1062, в Ороклини 95, а в Акротири около 30. Причины — засухи, грязная вода и стройки вокруг озёр.",
+            "Эта зима началась лучше: к 12 ноября 2026 года в Акротири прилетело больше 1000 птиц."
+          ]
+        }
+      ],
+      "itemsH": "Четыре озера с фламинго",
+      "itemsP": "Первыми идут два самых надёжных. Про каждое озеро: где встать и где оставить машину.",
+      "items": {
+        "larnaca": {
+          "k": "У аэропорта Ларнаки",
+          "p": [
+            "Самое простое. На северном берегу есть домик для наблюдения за птицами, примерно в 600 м от бесплатной парковки у амфитеатра Паттихио. Смотреть можно и с другой стороны, от мечети Хала Султан Текке, у которой своя парковка. Вдоль берега идёт тропа длиной 4 км."
+          ],
+          "chips": [
+            "Домик для наблюдения",
+            "Тропа",
+            "Бесплатная парковка"
+          ]
+        },
+        "akrotiri": {
+          "k": "К юго-западу от Лимасола",
+          "p": [
+            "Поезжайте в экологический центр в деревне Акротири. Он бесплатный, и там есть терраса с четырьмя телескопами. Они пригодятся: птицы стоят далеко. В будни центр закрывается в 14:00. На это озеро прилетает чёрный фламинго по имени Мелани."
+          ],
+          "chips": [
+            "Телескопы",
+            "Бесплатная парковка"
+          ]
+        },
+        "paralimni": {
+          "k": "Между Айя-Напой и Протарасом",
+          "p": [
+            "О нём мало кто знает, но в январе 2025 года фламинго здесь было столько же, сколько в Ларнаке. Домика для наблюдения нет. Припаркуйтесь за магазином Lidl и смотрите с грунтовой дороги вдоль воды. В сухую зиму озеро остаётся пустым."
+          ],
+          "chips": [
+            "Без домика",
+            "Только после дождей"
+          ]
+        },
+        "oroklini": {
+          "k": "В 9 км от Ларнаки",
+          "p": [
+            "Фламинго здесь бывает немного, зато озеро маленькое, а точки наблюдения близко к воде, поэтому хорошо видно других птиц: ходулочников, уток, чибисов. Начните с домика на южной стороне."
+          ],
+          "chips": [
+            "Две точки наблюдения",
+            "Бесплатная парковка"
+          ]
+        }
+      },
+      "table": {
+        "h": "Озёра в сравнении",
+        "note": "Числа взяты из подсчёта в январе 2025 года. Более нового полного подсчёта пока нет.",
+        "cols": [
+          "Озеро",
+          "Ближайший город",
+          "Фламинго, январь 2025 года",
+          "Где встать"
+        ],
+        "rows": {
+          "larnaca": [
+            "Ларнака",
+            "1065",
+            "Домик на северном берегу или мечеть"
+          ],
+          "akrotiri": [
+            "Лимасол",
+            "Около 30",
+            "Экологический центр, телескопы"
+          ],
+          "paralimni": [
+            "Паралимни",
+            "1062",
+            "Грунтовая дорога у воды"
+          ],
+          "oroklini": [
+            "Ларнака",
+            "95",
+            "Южный домик"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Как себя вести",
+          "ul": [
+            "Никогда не заходите и не заезжайте на озеро, даже когда оно сухое. В Ларнаке это запрещено круглый год, и в 2025 году водителя оштрафовали на 2000 €.",
+            "Не подходите к птицам ближе. Взлетая, они тратят силы, которые нужны им, чтобы пережить зиму.",
+            "Дрон оставьте дома. Два из этих озёр находятся рядом с аэропортом и военной базой.",
+            "У британской базы в Акротири не фотографируйте ворота, ограждения и военные здания."
+          ]
+        },
+        {
+          "h": "Три факта о фламинго",
+          "ul": [
+            "Птенцы серые. Розовыми они становятся через два-четыре года, от красящих веществ в корме.",
+            "Едят они вниз головой: взбалтывают лапами ил и процеживают из воды мелких рачков.",
+            "Летом яйца этих рачков лежат в сухом иле и ждут дождя. Поэтому следы ног и колёс на озере вредят."
+          ]
+        }
+      ],
+      "photosText": "Фламинго в Ларнаке и Акротири, пост, где названы все четыре озера, и карта.",
+      "posts": {
+        "DSUtHcSDLoE": "Фламинго в Ларнаке; в тексте названы все четыре озера.",
+        "DfrC4CvnHYN": "Фламинго вернулись в Акротири, ноябрь 2026 года.",
+        "DgndQxjx0rk": "Зима на солёном озере в Ларнаке.",
+        "DWs3SH4CApN": "Карта мест, где бывают фламинго."
+      },
+      "faq": [
+        {
+          "q": "В каком месяце на Кипре лучше всего смотреть фламинго?",
+          "a": "В декабре, январе и феврале, после хороших дождей. Первые птицы прилетают в ноябре, а к марту большинство уже улетает."
+        },
+        {
+          "q": "Можно ли увидеть фламинго на Кипре летом?",
+          "a": "Почти никогда. Озёра пересыхают. В июне в Ларнаке можно застать розовое озеро, но это цвет воды, а не птицы."
+        },
+        {
+          "q": "Где фламинго рядом с Айя-Напой?",
+          "a": "На озере Паралимни, примерно в 10 минутах на машине, если зима дождливая. Если нет, поезжайте в Ларнаку."
+        },
+        {
+          "q": "В какое время дня лучше приехать?",
+          "a": "Рано утром или ближе к вечеру, когда свет мягкий, а птицы кормятся."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "פלמינגו",
+      "h1": "פלמינגו בקפריסין: איפה ומתי רואים אותם",
+      "seoTitle": "פלמינגו בקפריסין: ארבעה אגמים, חודשים ואיפה לעמוד",
+      "desc": "איפה רואים פלמינגו בקפריסין: אגמי המלח של לרנקה ושל אקרוטירי, פאראלימני ואורוקליני. באילו חודשים, איפה לעמוד, איפה לחנות ומה אסור.",
+      "kicker": "ארבעה אגמים, מנובמבר עד סוף פברואר",
+      "lead": "פלמינגו עפים לקפריסין לחורף, כשהגשם ממלא את האגמים הרדודים שליד החוף. אפשר לראות אותם בארבעה אגמים. לשניים מהם, בלרנקה וליד לימסול, קל להגיע, ויש שם מקומות טובים לצפייה.",
+      "facts": [
+        {
+          "k": "עונה",
+          "v": "מנובמבר עד סוף פברואר, חלק מהציפורים נשארות גם במרץ"
+        },
+        {
+          "k": "הכי בטוח",
+          "v": "אגם המלח של לרנקה ואגם המלח של אקרוטירי"
+        },
+        {
+          "k": "מחיר",
+          "v": "בחינם בכל המקומות"
+        },
+        {
+          "k": "מה להביא",
+          "v": "משקפת או עדשה ארוכה"
+        },
+        {
+          "k": "בחורף הזה",
+          "v": "יותר מ־1,000 באקרוטירי ב־12 בנובמבר 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "מתי הם מגיעים",
+          "p": [
+            "הציפורים הראשונות מגיעות בתחילת נובמבר. רובן עוזבות עד סוף פברואר, וכמה צעירות נשארות יותר זמן אם יש מספיק מים. הן מגיעות בעיקר מטורקיה ומאיראן.",
+            "הכול תלוי בעומק. אם המים עמוקים מדי או רדודים מדי, הציפורים עוברות לאגם הבא. לכן אם אין פלמינגו בלרנקה, נסו את אקרוטירי, ולהפך."
+          ]
+        },
+        {
+          "h": "כמה יש",
+          "p": [
+            "זה משתנה מאוד. בינואר 2016 ספר ארגון BirdLife 12,500 פלמינגו בלרנקה ו־2,500 באקרוטירי. בינואר 2025 היו 1,065 בלרנקה, 1,062 באגם פאראלימני, 95 באורוקליני וכ־30 באקרוטירי. הסיבות הן בצורות, מים מזוהמים ובנייה סביב האגמים.",
+            "החורף הזה התחיל טוב יותר: עד 12 בנובמבר 2026 הגיעו לאקרוטירי יותר מ־1,000 ציפורים."
+          ]
+        }
+      ],
+      "itemsH": "ארבעה אגמים עם פלמינגו",
+      "itemsP": "שני האגמים הבטוחים ביותר מופיעים ראשונים. לכל אגם: איפה לעמוד ואיפה להשאיר את הרכב.",
+      "items": {
+        "larnaca": {
+          "k": "ליד שדה התעופה של לרנקה",
+          "p": [
+            "האגם הנוח ביותר. בצד הצפוני יש מסתור צפרות, כ־600 מטר מהחניון החינמי של האמפיתיאטרון פטיכיו. אפשר לצפות גם מהצד השני, ליד מסגד האלה סולטן טקה, שיש לו חניון משלו. לאורך הגדה עובר שביל של 4 ק״מ."
+          ],
+          "chips": [
+            "מסתור צפרות",
+            "שביל",
+            "חניה בחינם"
+          ]
+        },
+        "akrotiri": {
+          "k": "דרום־מערבית ללימסול",
+          "p": [
+            "לכו למרכז הסביבתי בכפר אקרוטירי. הכניסה בחינם, ויש בו מרפסת תצפית עם ארבעה טלסקופים. צריך אותם, כי הציפורים עומדות רחוק. בימי חול הוא נסגר ב־14:00. לאגם הזה מגיעה מלאני, הפלמינגו השחורה."
+          ],
+          "chips": [
+            "טלסקופים",
+            "חניה בחינם"
+          ]
+        },
+        "paralimni": {
+          "k": "בין איה נאפה לפרוטרס",
+          "p": [
+            "מעטים מכירים אותו, אבל בינואר 2025 היו כאן פלמינגו כמו בלרנקה. אין מסתור צפרות. חנו מאחורי הסופרמרקט Lidl והסתכלו מדרך העפר שלאורך המים. בחורף יבש האגם נשאר ריק."
+          ],
+          "chips": [
+            "בלי מסתור",
+            "רק אחרי גשם"
+          ]
+        },
+        "oroklini": {
+          "k": "9 ק״מ מלרנקה",
+          "p": [
+            "לכאן מגיעים רק מעט פלמינגו, אבל האגם קטן והמסתורים קרובים למים, ולכן רואים היטב ציפורים אחרות: תמירונים, ברווזים, סיקסקים. התחילו במסתור שבצד הדרומי."
+          ],
+          "chips": [
+            "שני מסתורים",
+            "חניה בחינם"
+          ]
+        }
+      },
+      "table": {
+        "h": "השוואה בין האגמים",
+        "note": "המספרים הם מהספירה של ינואר 2025. עדיין אין ספירה מלאה חדשה יותר.",
+        "cols": [
+          "אגם",
+          "העיר הקרובה",
+          "פלמינגו, ינואר 2025",
+          "איפה לעמוד"
+        ],
+        "rows": {
+          "larnaca": [
+            "לרנקה",
+            "1,065",
+            "המסתור בצד הצפוני, או ליד המסגד"
+          ],
+          "akrotiri": [
+            "לימסול",
+            "כ־30",
+            "המרכז הסביבתי, טלסקופים"
+          ],
+          "paralimni": [
+            "פאראלימני",
+            "1,062",
+            "דרך העפר ליד המים"
+          ],
+          "oroklini": [
+            "לרנקה",
+            "95",
+            "המסתור הדרומי"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "איך להתנהג",
+          "ul": [
+            "לעולם אל תיכנסו לאגם ברגל או ברכב, גם כשהוא יבש. בלרנקה זה אסור כל השנה, וב־2025 ניתן על נסיעה שם קנס של €2,000.",
+            "אל תתקרבו לציפורים. כשהן מתרוממות לאוויר הן מאבדות את האנרגיה שדרושה להן כדי לשרוד את החורף.",
+            "השאירו את הרחפן בבית. שניים מהאגמים נמצאים ליד שדה תעופה וליד בסיס צבאי.",
+            "ליד הבסיס הבריטי באקרוטירי אל תצלמו שערים, גדרות ומבנים צבאיים."
+          ]
+        },
+        {
+          "h": "שלושה דברים על פלמינגו",
+          "ul": [
+            "הגוזלים אפורים. הם נעשים ורודים אחרי שנתיים עד ארבע שנים, מהצבע שבמזון שלהם.",
+            "הם אוכלים כשהראש הפוך: בוחשים את הבוץ ברגליים ומסננים מהמים חסילונים קטנים.",
+            "בקיץ הביצים של החסילונים האלה מונחות בבוץ היבש ומחכות לגשם. לכן עקבות רגליים וצמיגים על האגם גורמים נזק."
+          ]
+        }
+      ],
+      "photosText": "פלמינגו בלרנקה ובאקרוטירי, פוסט שמזכיר את כל ארבעת האגמים ומפה.",
+      "posts": {
+        "DSUtHcSDLoE": "פלמינגו בלרנקה; בטקסט מוזכרים כל ארבעת האגמים.",
+        "DfrC4CvnHYN": "הפלמינגו חזרו לאקרוטירי, נובמבר 2026.",
+        "DgndQxjx0rk": "חורף על אגם המלח בלרנקה.",
+        "DWs3SH4CApN": "מפה של מקומות לצפייה בפלמינגו."
+      },
+      "faq": [
+        {
+          "q": "באיזה חודש הכי כדאי לראות פלמינגו בקפריסין?",
+          "a": "בדצמבר, בינואר ובפברואר, אחרי גשם טוב. הציפורים הראשונות מגיעות בנובמבר, ועד מרץ רובן כבר עוזבות."
+        },
+        {
+          "q": "אפשר לראות פלמינגו בקפריסין בקיץ?",
+          "a": "כמעט שלא. האגמים מתייבשים. ביוני אולי תראו אגם ורוד בלרנקה, אבל זה הצבע של המים, לא הציפורים."
+        },
+        {
+          "q": "איפה יש פלמינגו ליד איה נאפה?",
+          "a": "באגם פאראלימני, כ־10 דקות נסיעה משם, אם החורף גשום. אם לא, סעו ללרנקה."
+        },
+        {
+          "q": "באיזו שעה ביום הכי טוב?",
+          "a": "מוקדם בבוקר או בשעות אחר הצהריים המאוחרות, כשהאור רך והציפורים אוכלות."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Flamingi",
+      "h1": "Flamingi na Cyprze: gdzie i kiedy je zobaczyć",
+      "seoTitle": "Flamingi na Cyprze: cztery jeziora, miesiące, gdzie stanąć",
+      "desc": "Gdzie zobaczyć flamingi na Cyprze: słone jeziora w Larnace i Akrotiri, Paralimni i Oroklini. W jakich miesiącach, gdzie stanąć i zaparkować, czego nie wolno.",
+      "kicker": "Cztery jeziora, od listopada do końca lutego",
+      "lead": "Flamingi przylatują na Cypr na zimę, kiedy deszcz napełnia płytkie jeziora blisko wybrzeża. Można je zobaczyć na czterech jeziorach. Do dwóch z nich, w Larnace i koło Limassolu, łatwo dotrzeć i są tam dobre miejsca do obserwacji.",
+      "facts": [
+        {
+          "k": "Sezon",
+          "v": "Od listopada do końca lutego, część ptaków zostaje jeszcze w marcu"
+        },
+        {
+          "k": "Najpewniejsze miejsca",
+          "v": "Słone jezioro w Larnace i słone jezioro Akrotiri"
+        },
+        {
+          "k": "Cena",
+          "v": "Wszędzie bezpłatnie"
+        },
+        {
+          "k": "Zabierz",
+          "v": "Lornetkę albo długi obiektyw"
+        },
+        {
+          "k": "Tej zimy",
+          "v": "Ponad 1000 w Akrotiri 12 listopada 2026 roku"
+        }
+      ],
+      "body": [
+        {
+          "h": "Kiedy przylatują",
+          "p": [
+            "Pierwsze ptaki pojawiają się na początku listopada. Większość odlatuje do końca lutego, a część młodych zostaje dłużej, jeśli jest dość wody. Przylatują głównie z Turcji i Iranu.",
+            "Wszystko zależy od głębokości. Jeśli wody jest za dużo albo za mało, ptaki przenoszą się na następne jezioro. Kiedy więc nie ma ich w Larnace, spróbuj w Akrotiri, i odwrotnie."
+          ]
+        },
+        {
+          "h": "Ile ich jest",
+          "p": [
+            "To się bardzo zmienia. W styczniu 2016 roku BirdLife naliczyło 12 500 flamingów w Larnace i 2500 w Akrotiri. W styczniu 2025 roku było ich 1065 w Larnace, 1062 na jeziorze Paralimni, 95 w Oroklini i około 30 w Akrotiri. Powodem są susze, brudna woda i zabudowa wokół jezior.",
+            "Ta zima zaczęła się lepiej: do 12 listopada 2026 roku do Akrotiri przyleciało ponad 1000 ptaków."
+          ]
+        }
+      ],
+      "itemsH": "Cztery jeziora z flamingami",
+      "itemsP": "Dwa najpewniejsze są na początku. Przy każdym jeziorze: gdzie stanąć i gdzie zostawić samochód.",
+      "items": {
+        "larnaca": {
+          "k": "Przy lotnisku w Larnace",
+          "p": [
+            "Najłatwiejsze ze wszystkich. Na północnym brzegu jest czatownia, około 600 m od bezpłatnego parkingu przy amfiteatrze Pattichio. Można też patrzeć z drugiej strony, spod meczetu Hala Sultan Tekke, który ma własny parking. Wzdłuż brzegu biegnie szlak o długości 4 km."
+          ],
+          "chips": [
+            "Czatownia",
+            "Szlak",
+            "Bezpłatny parking"
+          ]
+        },
+        "akrotiri": {
+          "k": "Na południowy zachód od Limassolu",
+          "p": [
+            "Jedź do centrum ekologicznego w wiosce Akrotiri. Jest bezpłatne i ma taras z czterema lunetami, które się przydadzą, bo ptaki stoją daleko. W dni robocze zamyka się o 14:00. Na to jezioro przylatuje Melani, czarna samica flaminga."
+          ],
+          "chips": [
+            "Lunety",
+            "Bezpłatny parking"
+          ]
+        },
+        "paralimni": {
+          "k": "Między Ayia Napą a Protaras",
+          "p": [
+            "Mało kto je zna, a w styczniu 2025 roku było tu tyle flamingów co w Larnace. Nie ma czatowni. Zaparkuj za sklepem Lidl i patrz z drogi gruntowej wzdłuż wody. W suchą zimę jezioro pozostaje puste."
+          ],
+          "chips": [
+            "Bez czatowni",
+            "Tylko po deszczach"
+          ]
+        },
+        "oroklini": {
+          "k": "9 km od Larnaki",
+          "p": [
+            "Flamingów przylatuje tu niewiele, ale jezioro jest małe, a czatownie stoją blisko wody, więc dobrze widać inne ptaki: szczudłaki, kaczki, czajki. Zacznij od czatowni po południowej stronie."
+          ],
+          "chips": [
+            "Dwie czatownie",
+            "Bezpłatny parking"
+          ]
+        }
+      },
+      "table": {
+        "h": "Porównanie jezior",
+        "note": "Liczby pochodzą z liczenia w styczniu 2025 roku. Nowszego pełnego liczenia jeszcze nie ma.",
+        "cols": [
+          "Jezioro",
+          "Najbliższe miasto",
+          "Flamingi, styczeń 2025",
+          "Gdzie stanąć"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaka",
+            "1065",
+            "Czatownia na północnym brzegu albo okolice meczetu"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "Około 30",
+            "Centrum ekologiczne, lunety"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1062",
+            "Droga gruntowa przy wodzie"
+          ],
+          "oroklini": [
+            "Larnaka",
+            "95",
+            "Południowa czatownia"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Jak się zachować",
+          "ul": [
+            "Nigdy nie wchodź ani nie wjeżdżaj na jezioro, nawet gdy jest suche. W Larnace jest to zakazane przez cały rok, a w 2025 roku kierowca dostał 2000 € grzywny.",
+            "Nie podchodź bliżej do ptaków. Kiedy zrywają się do lotu, tracą energię, której potrzebują, żeby przetrwać zimę.",
+            "Drona zostaw w domu. Dwa z tych jezior leżą obok lotniska i bazy wojskowej.",
+            "Koło brytyjskiej bazy w Akrotiri nie fotografuj bram, ogrodzeń ani budynków wojskowych."
+          ]
+        },
+        {
+          "h": "Trzy rzeczy o flamingach",
+          "ul": [
+            "Pisklęta są szare. Różowieją po dwóch–czterech latach, od barwnika w pokarmie.",
+            "Jedzą głową w dół: mącą muł nogami i odcedzają z wody małe krewetki.",
+            "Latem jaja tych krewetek leżą w suchym mule i czekają na deszcz. Dlatego ślady butów i opon na jeziorze szkodzą."
+          ]
+        }
+      ],
+      "photosText": "Flamingi w Larnace i Akrotiri, post, który wymienia wszystkie cztery jeziora, i mapa.",
+      "posts": {
+        "DSUtHcSDLoE": "Flamingi w Larnace; opis wymienia wszystkie cztery jeziora.",
+        "DfrC4CvnHYN": "Flamingi wróciły do Akrotiri, listopad 2026.",
+        "DgndQxjx0rk": "Zima na słonym jeziorze w Larnace.",
+        "DWs3SH4CApN": "Mapa miejsc z flamingami."
+      },
+      "faq": [
+        {
+          "q": "Który miesiąc jest najlepszy na flamingi na Cyprze?",
+          "a": "Grudzień, styczeń i luty, po porządnych deszczach. Pierwsze ptaki przylatują w listopadzie, a do marca większość już odlatuje."
+        },
+        {
+          "q": "Czy latem na Cyprze można zobaczyć flamingi?",
+          "a": "Prawie nigdy. Jeziora wysychają. W czerwcu możesz zobaczyć w Larnace różowe jezioro, ale to kolor wody, a nie ptaki."
+        },
+        {
+          "q": "Gdzie są flamingi koło Ayia Napy?",
+          "a": "Na jeziorze Paralimni, około 10 minut samochodem, jeśli zima jest deszczowa. Jeśli nie, jedź do Larnaki."
+        },
+        {
+          "q": "Jaka pora dnia jest najlepsza?",
+          "a": "Wczesny ranek albo późne popołudnie, kiedy światło jest miękkie, a ptaki żerują."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Flamingos",
+      "h1": "Flamingos auf Zypern: wo und wann man sie sieht",
+      "seoTitle": "Flamingos auf Zypern: vier Seen, Monate, beste Plätze",
+      "desc": "Wo man auf Zypern Flamingos sieht: Salzseen von Larnaka und Akrotiri, Paralimni und Oroklini. Welche Monate, wo man steht und parkt und was verboten ist.",
+      "kicker": "Vier Seen, von November bis Ende Februar",
+      "lead": "Flamingos fliegen für den Winter nach Zypern, wenn der Regen die flachen Seen an der Küste füllt. An vier Seen kann man sie sehen. Zwei davon, in Larnaka und bei Limassol, sind leicht zu erreichen und haben gute Plätze zum Beobachten.",
+      "facts": [
+        {
+          "k": "Saison",
+          "v": "November bis Ende Februar, einige Vögel bleiben bis in den März"
+        },
+        {
+          "k": "Beste Chancen",
+          "v": "Salzsee von Larnaka und Salzsee von Akrotiri"
+        },
+        {
+          "k": "Preis",
+          "v": "Überall kostenlos"
+        },
+        {
+          "k": "Mitnehmen",
+          "v": "Ein Fernglas oder ein langes Teleobjektiv"
+        },
+        {
+          "k": "Diesen Winter",
+          "v": "Mehr als 1.000 in Akrotiri am 12. November 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wann sie kommen",
+          "p": [
+            "Die ersten Vögel treffen Anfang November ein. Die meisten ziehen bis Ende Februar weiter, einige junge bleiben länger, wenn genug Wasser da ist. Sie kommen vor allem aus der Türkei und dem Iran.",
+            "Alles hängt von der Tiefe ab. Ist das Wasser zu tief oder zu niedrig, ziehen die Vögel zum nächsten See. Wenn also in Larnaka keine sind, lohnt sich ein Versuch in Akrotiri, und umgekehrt."
+          ]
+        },
+        {
+          "h": "Wie viele es sind",
+          "p": [
+            "Das schwankt stark. Im Januar 2016 zählte BirdLife 12.500 Flamingos in Larnaka und 2.500 in Akrotiri. Im Januar 2025 waren es 1.065 in Larnaka, 1.062 auf dem See von Paralimni, 95 in Oroklini und etwa 30 in Akrotiri. Die Gründe sind Dürren, verschmutztes Wasser und die Bebauung rund um die Seen.",
+            "Dieser Winter begann besser: Bis zum 12. November 2026 waren mehr als 1.000 Vögel nach Akrotiri gekommen."
+          ]
+        }
+      ],
+      "itemsH": "Vier Seen mit Flamingos",
+      "itemsP": "Die beiden mit den besten Chancen stehen zuerst. Zu jedem See: wo man steht und wo man das Auto lässt.",
+      "items": {
+        "larnaca": {
+          "k": "Beim Flughafen von Larnaka",
+          "p": [
+            "Der einfachste von allen. Am Nordufer steht eine Vogelbeobachtungshütte, etwa 600 m vom kostenlosen Parkplatz des Pattichio-Amphitheaters. Man kann auch von der anderen Seite aus schauen, bei der Moschee Hala Sultan Tekke, die einen eigenen Parkplatz hat. Ein 4 km langer Weg folgt dem Ufer."
+          ],
+          "chips": [
+            "Beobachtungshütte",
+            "Weg am Ufer",
+            "Kostenlos parken"
+          ]
+        },
+        "akrotiri": {
+          "k": "Südwestlich von Limassol",
+          "p": [
+            "Am besten zum Umweltzentrum im Dorf Akrotiri fahren. Es ist kostenlos und hat eine Aussichtsterrasse mit vier Fernrohren. Die braucht man auch, denn die Vögel stehen weit weg. Unter der Woche schließt es um 14:00 Uhr. An diesen See kommt Melani, der schwarze Flamingo."
+          ],
+          "chips": [
+            "Fernrohre",
+            "Kostenlos parken"
+          ]
+        },
+        "paralimni": {
+          "k": "Zwischen Ayia Napa und Protaras",
+          "p": [
+            "Nur wenige kennen ihn, aber im Januar 2025 waren hier so viele Flamingos wie in Larnaka. Eine Beobachtungshütte gibt es nicht. Hinter dem Lidl-Markt parken und von der unbefestigten Straße am Wasser aus schauen. In einem trockenen Winter bleibt der See leer."
+          ],
+          "chips": [
+            "Keine Hütte",
+            "Nur nach Regen"
+          ]
+        },
+        "oroklini": {
+          "k": "9 km von Larnaka",
+          "p": [
+            "Hierher kommen nur wenige Flamingos, aber der See ist klein und die Beobachtungsplätze liegen nah am Wasser. So sieht man andere Vögel gut: Stelzenläufer, Enten, Kiebitze. Am besten mit der Hütte auf der Südseite anfangen."
+          ],
+          "chips": [
+            "Zwei Beobachtungsplätze",
+            "Kostenlos parken"
+          ]
+        }
+      },
+      "table": {
+        "h": "Die Seen im Vergleich",
+        "note": "Die Zahlen stammen von der Zählung im Januar 2025. Eine neuere vollständige Zählung gibt es noch nicht.",
+        "cols": [
+          "See",
+          "Nächste Stadt",
+          "Flamingos, Januar 2025",
+          "Wo man steht"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaka",
+            "1.065",
+            "Hütte am Nordufer oder bei der Moschee"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "Etwa 30",
+            "Umweltzentrum, Fernrohre"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1.062",
+            "Unbefestigte Straße am Wasser"
+          ],
+          "oroklini": [
+            "Larnaka",
+            "95",
+            "Hütte auf der Südseite"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Wie man sich verhält",
+          "ul": [
+            "Den See nie betreten oder befahren, auch wenn er trocken ist. In Larnaka ist das ganzjährig verboten, und 2025 kostete eine Autofahrt auf dem See 2.000 € Strafe.",
+            "Nicht näher an die Vögel herangehen. Wenn sie auffliegen, verlieren sie die Energie, die sie zum Überleben im Winter brauchen.",
+            "Die Drohne zu Hause lassen. Zwei der Seen liegen neben einem Flughafen und einem Militärstützpunkt.",
+            "In der Nähe des britischen Stützpunkts in Akrotiri keine Tore, Zäune und Militärgebäude fotografieren."
+          ]
+        },
+        {
+          "h": "Drei Dinge über Flamingos",
+          "ul": [
+            "Küken sind grau. Rosa werden sie nach zwei bis vier Jahren, durch den Farbstoff in ihrer Nahrung.",
+            "Sie fressen kopfüber: Mit den Füßen wühlen sie den Schlamm auf und seihen dann kleine Krebschen aus dem Wasser.",
+            "Im Sommer liegen die Eier dieser Krebschen im trockenen Schlamm und warten auf Regen. Deshalb richten Fußspuren und Autoreifen auf dem See Schaden an."
+          ]
+        }
+      ],
+      "photosText": "Flamingos in Larnaka und in Akrotiri, ein Beitrag, der alle vier Seen nennt, und eine Karte.",
+      "posts": {
+        "DSUtHcSDLoE": "Flamingos in Larnaka; der Text nennt alle vier Seen.",
+        "DfrC4CvnHYN": "Die Flamingos sind zurück in Akrotiri, November 2026.",
+        "DgndQxjx0rk": "Winter am Salzsee von Larnaka.",
+        "DWs3SH4CApN": "Eine Karte der Flamingo-Plätze."
+      },
+      "faq": [
+        {
+          "q": "Welcher Monat ist für Flamingos auf Zypern der beste?",
+          "a": "Dezember, Januar und Februar, nach ordentlichem Regen. Die ersten Vögel kommen im November, und bis März sind die meisten wieder weg."
+        },
+        {
+          "q": "Sieht man auf Zypern auch im Sommer Flamingos?",
+          "a": "So gut wie nie. Die Seen trocknen aus. Im Juni kann man in Larnaka einen rosa See sehen, aber das ist die Farbe des Wassers, nicht die der Vögel."
+        },
+        {
+          "q": "Wo gibt es Flamingos bei Ayia Napa?",
+          "a": "Auf dem See von Paralimni, etwa 10 Autominuten entfernt, wenn der Winter nass ist. Sonst nach Larnaka fahren."
+        },
+        {
+          "q": "Welche Tageszeit ist die beste?",
+          "a": "Der frühe Morgen oder der späte Nachmittag, wenn das Licht weich ist und die Vögel fressen."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Flamingor",
+      "h1": "Flamingor på Cypern: var och när du ser dem",
+      "seoTitle": "Flamingor på Cypern: fyra sjöar, månader, var du ska stå",
+      "desc": "Var du ser flamingor på Cypern: saltsjöarna i Larnaca och Akrotiri, Paralimni och Oroklini. Vilka månader, var du står och parkerar, vad som är förbjudet.",
+      "kicker": "Fyra sjöar, från november till slutet av februari",
+      "lead": "Flamingorna flyger till Cypern över vintern, när regnet fyller de grunda sjöarna nära kusten. Du kan se dem på fyra sjöar. Två av dem, i Larnaca och nära Limassol, är lätta att nå och har bra platser att titta från.",
+      "facts": [
+        {
+          "k": "Säsong",
+          "v": "November till slutet av februari, en del fåglar stannar in i mars"
+        },
+        {
+          "k": "Säkraste platserna",
+          "v": "Saltsjön i Larnaca och saltsjön vid Akrotiri"
+        },
+        {
+          "k": "Pris",
+          "v": "Gratis överallt"
+        },
+        {
+          "k": "Ta med",
+          "v": "Kikare eller ett långt objektiv"
+        },
+        {
+          "k": "Den här vintern",
+          "v": "Fler än 1 000 vid Akrotiri den 12 november 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "När de kommer",
+          "p": [
+            "De första fåglarna kommer i början av november. De flesta ger sig av till slutet av februari, och en del unga stannar längre om det finns tillräckligt med vatten. De kommer främst från Turkiet och Iran.",
+            "Allt hänger på djupet. Är vattnet för djupt eller för grunt flyttar fåglarna till nästa sjö. Så om det inte finns några i Larnaca, prova Akrotiri, och tvärtom."
+          ]
+        },
+        {
+          "h": "Hur många de är",
+          "p": [
+            "Det varierar mycket. I januari 2016 räknade BirdLife 12 500 flamingor i Larnaca och 2 500 vid Akrotiri. I januari 2025 var de 1 065 i Larnaca, 1 062 på Paralimnisjön, 95 vid Oroklini och ungefär 30 vid Akrotiri. Orsakerna är torka, smutsigt vatten och byggen runt sjöarna.",
+            "Den här vintern började bättre: den 12 november 2026 hade fler än 1 000 fåglar kommit till Akrotiri."
+          ]
+        }
+      ],
+      "itemsH": "Fyra sjöar med flamingor",
+      "itemsP": "De två säkraste kommer först. För varje sjö: var du ska stå och var du ställer bilen.",
+      "items": {
+        "larnaca": {
+          "k": "Vid flygplatsen i Larnaca",
+          "p": [
+            "Den enklaste. På norra stranden finns ett fågelgömsle, ungefär 600 m från den kostnadsfria parkeringen vid amfiteatern Pattichio. Du kan också titta från andra sidan, vid moskén Hala Sultan Tekke, som har en egen parkering. En 4 km lång stig följer stranden."
+          ],
+          "chips": [
+            "Fågelgömsle",
+            "Stig",
+            "Gratis parkering"
+          ]
+        },
+        "akrotiri": {
+          "k": "Sydväst om Limassol",
+          "p": [
+            "Åk till miljöcentret i byn Akrotiri. Det är gratis och har en utsiktsterrass med fyra tubkikare, och dem behöver du, för fåglarna står långt bort. På vardagar stänger det kl. 14.00. Den svarta flamingon Melani kommer till den här sjön."
+          ],
+          "chips": [
+            "Tubkikare",
+            "Gratis parkering"
+          ]
+        },
+        "paralimni": {
+          "k": "Mellan Ayia Napa och Protaras",
+          "p": [
+            "Få känner till den, men i januari 2025 fanns det lika många flamingor här som i Larnaca. Det finns inget fågelgömsle. Parkera bakom Lidl och titta från grusvägen längs vattnet. En torr vinter förblir sjön tom."
+          ],
+          "chips": [
+            "Inget gömsle",
+            "Bara efter regn"
+          ]
+        },
+        "oroklini": {
+          "k": "9 km från Larnaca",
+          "p": [
+            "Hit kommer bara några få flamingor, men sjön är liten och gömslena ligger nära vattnet, så du ser andra fåglar bra: styltlöpare, änder, vipor. Börja med gömslet på södra sidan."
+          ],
+          "chips": [
+            "Två gömslen",
+            "Gratis parkering"
+          ]
+        }
+      },
+      "table": {
+        "h": "Sjöarna i jämförelse",
+        "note": "Siffrorna kommer från räkningen i januari 2025. Någon nyare fullständig räkning finns inte än.",
+        "cols": [
+          "Sjö",
+          "Närmaste stad",
+          "Flamingor, januari 2025",
+          "Var du ska stå"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaca",
+            "1 065",
+            "Gömslet på norra stranden, eller moskén"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "Ungefär 30",
+            "Miljöcentret, tubkikare"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1 062",
+            "Grusvägen vid vattnet"
+          ],
+          "oroklini": [
+            "Larnaca",
+            "95",
+            "Södra gömslet"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Så uppför du dig",
+          "ul": [
+            "Gå eller kör aldrig ut på sjön, inte ens när den är torr. I Larnaca är det förbjudet året runt, och 2025 fick en bilförare böta 2 000 €.",
+            "Gå inte närmare fåglarna. När de flyger upp förlorar de energi som de behöver för att klara vintern.",
+            "Lämna drönaren hemma. Två av sjöarna ligger intill en flygplats respektive en militärbas.",
+            "Nära den brittiska basen vid Akrotiri ska du inte fotografera grindar, stängsel och militära byggnader."
+          ]
+        },
+        {
+          "h": "Tre saker om flamingor",
+          "ul": [
+            "Ungarna är grå. De blir rosa efter två till fyra år, av färgen i maten de äter.",
+            "De äter med huvudet upp och ner: de rör upp leran med fötterna och silar små kräftdjur ur vattnet.",
+            "På sommaren ligger kräftdjurens ägg i den torra leran och väntar på regn. Därför gör fotspår och däckspår på sjön skada."
+          ]
+        }
+      ],
+      "photosText": "Flamingor i Larnaca och vid Akrotiri, ett inlägg som nämner alla fyra sjöarna och en karta.",
+      "posts": {
+        "DSUtHcSDLoE": "Flamingor i Larnaca; texten nämner alla fyra sjöarna.",
+        "DfrC4CvnHYN": "Flamingorna är tillbaka vid Akrotiri, november 2026.",
+        "DgndQxjx0rk": "Vinter på saltsjön i Larnaca.",
+        "DWs3SH4CApN": "En karta över platser med flamingor."
+      },
+      "faq": [
+        {
+          "q": "Vilken månad är bäst för flamingor på Cypern?",
+          "a": "December, januari och februari, efter ordentligt med regn. De första fåglarna kommer i november, och i mars har de flesta gett sig av."
+        },
+        {
+          "q": "Kan jag se flamingor på Cypern på sommaren?",
+          "a": "Nästan aldrig. Sjöarna torkar ut. I juni kan du få se en rosa sjö i Larnaca, men det är vattnets färg, inte fåglarna."
+        },
+        {
+          "q": "Var finns flamingorna nära Ayia Napa?",
+          "a": "På Paralimnisjön, ungefär 10 minuter med bil, om vintern är blöt. Annars åker du till Larnaca."
+        },
+        {
+          "q": "Vilken tid på dagen är bäst?",
+          "a": "Tidigt på morgonen eller sent på eftermiddagen, när ljuset är mjukt och fåglarna äter."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Flamingi",
+      "h1": "Flamingi în Cipru: unde și când îi vezi",
+      "seoTitle": "Flamingi în Cipru: patru lacuri, când și de unde îi vezi",
+      "desc": "Unde vezi flamingi în Cipru: lacurile sărate Larnaca și Akrotiri, Paralimni și Oroklini. În ce luni, de unde privești, unde parchezi și ce e interzis.",
+      "kicker": "Patru lacuri, din noiembrie până la sfârșitul lui februarie",
+      "lead": "Flamingii vin să ierneze în Cipru, când ploile umplu lacurile puțin adânci de lângă coastă. Îi poți vedea pe patru lacuri. La două dintre ele, în Larnaca și lângă Limassol, se ajunge ușor și ai de unde să privești bine.",
+      "facts": [
+        {
+          "k": "Sezon",
+          "v": "Din noiembrie până la sfârșitul lui februarie, unele păsări rămân până în martie"
+        },
+        {
+          "k": "Cele mai sigure locuri",
+          "v": "Lacul sărat Larnaca și Lacul sărat Akrotiri"
+        },
+        {
+          "k": "Preț",
+          "v": "Gratuit peste tot"
+        },
+        {
+          "k": "Ia cu tine",
+          "v": "Un binoclu sau un teleobiectiv"
+        },
+        {
+          "k": "Iarna aceasta",
+          "v": "Peste 1.000 la Akrotiri pe 12 noiembrie 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "Când vin",
+          "p": [
+            "Primele păsări sosesc la începutul lui noiembrie. Cele mai multe pleacă până la sfârșitul lui februarie, iar unele tinere rămân mai mult, dacă e destulă apă. Vin mai ales din Turcia și Iran.",
+            "Totul depinde de adâncime. Dacă apa e prea adâncă sau prea mică, păsările se mută pe lacul următor. Așa că, dacă nu e niciuna în Larnaca, încearcă la Akrotiri, și invers."
+          ]
+        },
+        {
+          "h": "Câți sunt",
+          "p": [
+            "Diferă mult. În ianuarie 2016, BirdLife a numărat 12.500 de flamingi în Larnaca și 2.500 la Akrotiri. În ianuarie 2025 erau 1.065 în Larnaca, 1.062 pe Lacul Paralimni, 95 la Oroklini și circa 30 la Akrotiri. De vină sunt secetele, apa murdară și construcțiile din jurul lacurilor.",
+            "Iarna aceasta a început mai bine: până pe 12 noiembrie 2026, la Akrotiri veniseră peste 1.000 de păsări."
+          ]
+        }
+      ],
+      "itemsH": "Patru lacuri cu flamingi",
+      "itemsP": "Cele mai sigure două sunt primele. Pentru fiecare lac: de unde privești și unde lași mașina.",
+      "items": {
+        "larnaca": {
+          "k": "Lângă aeroportul Larnaca",
+          "p": [
+            "Cel mai la îndemână. Pe malul nordic e un observator de păsări, la circa 600 m de parcarea gratuită a amfiteatrului Pattichio. Poți privi și de pe malul celălalt, de lângă moscheea Hala Sultan Tekke, care are parcarea ei. Un traseu de 4 km merge de-a lungul malului."
+          ],
+          "chips": [
+            "Observator de păsări",
+            "Traseu",
+            "Parcare gratuită"
+          ]
+        },
+        "akrotiri": {
+          "k": "La sud-vest de Limassol",
+          "p": [
+            "Mergi la centrul de mediu din satul Akrotiri. E gratuit și are o terasă de observare cu patru telescoape, de care ai nevoie, pentru că păsările stau departe. În zilele lucrătoare se închide la 14:00. Pe lacul acesta vine Melani, flamingul negru."
+          ],
+          "chips": [
+            "Telescoape",
+            "Parcare gratuită"
+          ]
+        },
+        "paralimni": {
+          "k": "Între Ayia Napa și Protaras",
+          "p": [
+            "Puțină lume îl știe, dar în ianuarie 2025 erau aici la fel de mulți flamingi ca în Larnaca. Nu există observator de păsări. Parchează în spatele magazinului Lidl și privește de pe drumul de pământ de-a lungul apei. Într-o iarnă secetoasă lacul rămâne gol."
+          ],
+          "chips": [
+            "Fără observator",
+            "Doar după ploi"
+          ]
+        },
+        "oroklini": {
+          "k": "La 9 km de Larnaca",
+          "p": [
+            "Aici vin doar câțiva flamingi, dar lacul e mic, iar observatoarele sunt aproape de apă, așa că vezi bine alte păsări: piciorongi, rațe, nagâți. Începe cu observatorul de pe malul sudic."
+          ],
+          "chips": [
+            "Două observatoare",
+            "Parcare gratuită"
+          ]
+        }
+      },
+      "table": {
+        "h": "Lacurile, comparate",
+        "note": "Cifrele sunt de la numărătoarea din ianuarie 2025. Încă nu există o numărătoare completă mai nouă.",
+        "cols": [
+          "Lac",
+          "Cel mai apropiat oraș",
+          "Flamingi, ianuarie 2025",
+          "De unde privești"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaca",
+            "1.065",
+            "Observatorul de pe malul nordic sau moscheea"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "Circa 30",
+            "Centrul de mediu, telescoape"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1.062",
+            "Drumul de pământ de lângă apă"
+          ],
+          "oroklini": [
+            "Larnaca",
+            "95",
+            "Observatorul din sud"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Cum te porți",
+          "ul": [
+            "Nu merge niciodată pe lac, nici pe jos, nici cu mașina, chiar dacă e uscat. În Larnaca e interzis tot anul, iar în 2025 un șofer a primit o amendă de 2.000 €.",
+            "Nu te apropia de păsări. Când își iau zborul, pierd energia de care au nevoie ca să treacă iarna.",
+            "Lasă drona acasă. Două dintre lacuri sunt lângă un aeroport și o bază militară.",
+            "Lângă baza britanică de la Akrotiri nu fotografia porți, garduri și clădiri militare."
+          ]
+        },
+        {
+          "h": "Trei lucruri despre flamingi",
+          "ul": [
+            "Puii sunt cenușii. Devin roz după doi până la patru ani, de la pigmentul din hrana lor.",
+            "Se hrănesc cu capul în jos: răscolesc nămolul cu picioarele și filtrează din apă creveți mici.",
+            "Vara, ouăle acestor creveți stau în nămolul uscat și așteaptă ploaia. De aceea urmele de pași și de roți de pe lac fac rău."
+          ]
+        }
+      ],
+      "photosText": "Flamingi în Larnaca și la Akrotiri, o postare care numește toate cele patru lacuri și o hartă.",
+      "posts": {
+        "DSUtHcSDLoE": "Flamingi în Larnaca; textul numește toate cele patru lacuri.",
+        "DfrC4CvnHYN": "Flamingii s-au întors la Akrotiri, noiembrie 2026.",
+        "DgndQxjx0rk": "Iarnă pe lacul sărat din Larnaca.",
+        "DWs3SH4CApN": "O hartă a locurilor cu flamingi."
+      },
+      "faq": [
+        {
+          "q": "Care e cea mai bună lună pentru flamingi în Cipru?",
+          "a": "Decembrie, ianuarie și februarie, după ploi bune. Primele păsări vin în noiembrie, iar până în martie cele mai multe au plecat."
+        },
+        {
+          "q": "Pot vedea flamingi în Cipru vara?",
+          "a": "Foarte rar. Lacurile seacă. În iunie poți vedea un lac roz în Larnaca, dar aceea e culoarea apei, nu a păsărilor."
+        },
+        {
+          "q": "Unde găsesc flamingi lângă Ayia Napa?",
+          "a": "Pe Lacul Paralimni, la circa 10 minute cu mașina, dacă iarna e ploioasă. Dacă nu, mergi la Larnaca."
+        },
+        {
+          "q": "Care e cel mai bun moment al zilei?",
+          "a": "Dimineața devreme sau după-amiaza târziu, când lumina e blândă, iar păsările se hrănesc."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Flamants roses",
+      "h1": "Flamants roses à Chypre : où et quand les voir",
+      "seoTitle": "Flamants roses à Chypre : quatre lacs, mois, où se placer",
+      "desc": "Où voir des flamants roses à Chypre : lacs salés de Larnaca et d'Akrotiri, Paralimni, Oroklini. Quels mois, où se placer et se garer, ce qui est interdit.",
+      "kicker": "Quatre lacs, de novembre à fin février",
+      "lead": "Les flamants viennent à Chypre pour l'hiver, quand la pluie remplit les lacs peu profonds près de la côte. On peut les voir sur quatre lacs. Deux d'entre eux, à Larnaca et près de Limassol, sont faciles d'accès et ont de bons endroits pour les observer.",
+      "facts": [
+        {
+          "k": "Saison",
+          "v": "De novembre à fin février, quelques oiseaux restent jusqu'en mars"
+        },
+        {
+          "k": "Les lieux les plus sûrs",
+          "v": "Le lac salé de Larnaca et le lac salé d'Akrotiri"
+        },
+        {
+          "k": "Prix",
+          "v": "Gratuit partout"
+        },
+        {
+          "k": "À emporter",
+          "v": "Des jumelles ou un téléobjectif"
+        },
+        {
+          "k": "Cet hiver",
+          "v": "Plus de 1 000 à Akrotiri le 12 novembre 2026"
+        }
+      ],
+      "body": [
+        {
+          "h": "Quand ils viennent",
+          "p": [
+            "Les premiers oiseaux arrivent début novembre. La plupart repartent avant la fin février, et quelques jeunes restent plus longtemps s'il y a assez d'eau. Ils viennent surtout de Turquie et d'Iran.",
+            "Tout dépend de la profondeur. Si l'eau est trop haute ou trop basse, les oiseaux passent au lac suivant. S'il n'y en a pas à Larnaca, essayez donc Akrotiri, et inversement."
+          ]
+        },
+        {
+          "h": "Combien ils sont",
+          "p": [
+            "Leur nombre varie beaucoup. En janvier 2016, BirdLife a compté 12 500 flamants à Larnaca et 2 500 à Akrotiri. En janvier 2025, il y en avait 1 065 à Larnaca, 1 062 sur le lac de Paralimni, 95 à Oroklini et environ 30 à Akrotiri. Les raisons : les sécheresses, l'eau sale et les constructions autour des lacs.",
+            "Cet hiver a mieux commencé : au 12 novembre 2026, plus de 1 000 oiseaux étaient arrivés à Akrotiri."
+          ]
+        }
+      ],
+      "itemsH": "Quatre lacs où voir des flamants",
+      "itemsP": "Les deux plus sûrs d'abord. Pour chaque lac : où se placer et où laisser la voiture.",
+      "items": {
+        "larnaca": {
+          "k": "Près de l'aéroport de Larnaca",
+          "p": [
+            "Le plus facile. Il y a un abri d'observation sur la rive nord, à environ 600 m du parking gratuit de l'amphithéâtre Pattichio. On peut aussi regarder depuis l'autre rive, près de la mosquée Hala Sultan Tekke, qui a son propre parking. Un sentier de 4 km longe la rive."
+          ],
+          "chips": [
+            "Abri d'observation",
+            "Sentier",
+            "Parking gratuit"
+          ]
+        },
+        "akrotiri": {
+          "k": "Au sud-ouest de Limassol",
+          "p": [
+            "Allez au centre environnemental du village d'Akrotiri. Il est gratuit et a une terrasse avec quatre longues-vues, et vous en aurez besoin, car les oiseaux se tiennent loin. En semaine, il ferme à 14 h. C'est sur ce lac que vient Melani, le flamant noir."
+          ],
+          "chips": [
+            "Longues-vues",
+            "Parking gratuit"
+          ]
+        },
+        "paralimni": {
+          "k": "Entre Ayia Napa et Protaras",
+          "p": [
+            "Peu de gens le connaissent, mais en janvier 2025 il y avait ici autant de flamants qu'à Larnaca. Il n'y a pas d'abri d'observation. Garez-vous derrière le magasin Lidl et regardez depuis la piste en terre le long de l'eau. Quand l'hiver est sec, le lac reste vide."
+          ],
+          "chips": [
+            "Pas d'abri",
+            "Seulement après la pluie"
+          ]
+        },
+        "oroklini": {
+          "k": "À 9 km de Larnaca",
+          "p": [
+            "Seuls quelques flamants viennent ici, mais le lac est petit et les abris sont près de l'eau : on voit donc bien les autres oiseaux, comme les échasses, les canards et les vanneaux. Commencez par l'abri du côté sud."
+          ],
+          "chips": [
+            "Deux abris",
+            "Parking gratuit"
+          ]
+        }
+      },
+      "table": {
+        "h": "Les lacs comparés",
+        "note": "Les chiffres viennent du comptage de janvier 2025. Il n'y a pas encore de comptage complet plus récent.",
+        "cols": [
+          "Lac",
+          "Ville la plus proche",
+          "Flamants, janvier 2025",
+          "Où se placer"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaca",
+            "1 065",
+            "Abri sur la rive nord, ou près de la mosquée"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "Environ 30",
+            "Centre environnemental, longues-vues"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1 062",
+            "Piste en terre au bord de l'eau"
+          ],
+          "oroklini": [
+            "Larnaca",
+            "95",
+            "Abri du côté sud"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Comment se comporter",
+          "ul": [
+            "N'allez jamais sur le lac, ni à pied ni en voiture, même quand il est sec. À Larnaca, c'est interdit toute l'année, et en 2025 quelqu'un a reçu une amende de 2 000 € pour y avoir roulé en voiture.",
+            "Ne vous approchez pas davantage des oiseaux. Quand ils s'envolent, ils perdent l'énergie dont ils ont besoin pour survivre à l'hiver.",
+            "Laissez le drone à la maison. Deux des lacs sont à côté d'un aéroport et d'une base militaire.",
+            "Près de la base britannique d'Akrotiri, ne photographiez ni les portails, ni les clôtures, ni les bâtiments militaires."
+          ]
+        },
+        {
+          "h": "Trois choses à savoir sur les flamants",
+          "ul": [
+            "Les petits sont gris. Ils deviennent roses au bout de deux à quatre ans, grâce au colorant contenu dans leur nourriture.",
+            "Ils mangent la tête à l'envers : ils remuent la vase avec leurs pattes et filtrent l'eau pour attraper de petites crevettes.",
+            "En été, les œufs de ces crevettes restent dans la vase sèche et attendent la pluie. C'est pourquoi les traces de pas et de pneus sur le lac font des dégâts."
+          ]
+        }
+      ],
+      "photosText": "Des flamants à Larnaca et à Akrotiri, une publication qui cite les quatre lacs et une carte.",
+      "posts": {
+        "DSUtHcSDLoE": "Des flamants à Larnaca ; le texte cite les quatre lacs.",
+        "DfrC4CvnHYN": "Les flamants sont de retour à Akrotiri, novembre 2026.",
+        "DgndQxjx0rk": "L'hiver sur le lac salé de Larnaca.",
+        "DWs3SH4CApN": "Une carte des sites à flamants."
+      },
+      "faq": [
+        {
+          "q": "Quel est le meilleur mois pour voir des flamants roses à Chypre ?",
+          "a": "Décembre, janvier et février, après de bonnes pluies. Les premiers oiseaux arrivent en novembre, et en mars la plupart sont repartis."
+        },
+        {
+          "q": "Peut-on voir des flamants à Chypre en été ?",
+          "a": "Presque jamais. Les lacs s'assèchent. En juin, vous verrez peut-être un lac rose à Larnaca, mais c'est la couleur de l'eau, pas les oiseaux."
+        },
+        {
+          "q": "Où sont les flamants près d'Ayia Napa ?",
+          "a": "Sur le lac de Paralimni, à environ 10 minutes en voiture, si l'hiver est pluvieux. Sinon, allez à Larnaca."
+        },
+        {
+          "q": "Quel est le meilleur moment de la journée ?",
+          "a": "Tôt le matin ou en fin d'après-midi, quand la lumière est douce et que les oiseaux se nourrissent."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Flamingók",
+      "h1": "Flamingók Cipruson: hol és mikor láthatók",
+      "seoTitle": "Flamingók Cipruson: négy tó, hónapok, hová álljon",
+      "desc": "Hol láthatók flamingók Cipruson: a larnacai és az akrotiri sóstó, Paralimni és Oroklini. Mely hónapokban, hová álljon, hol parkoljon, és mi az, ami tilos.",
+      "kicker": "Négy tó, novembertől február végéig",
+      "lead": "A flamingók télre repülnek Ciprusra, amikor az eső megtölti a part menti sekély tavakat. Négy tavon láthatja őket. Közülük kettő, a larnacai és a Limassol melletti, könnyen elérhető, és jó helyek vannak a megfigyelésükhöz.",
+      "facts": [
+        {
+          "k": "Szezon",
+          "v": "Novembertől február végéig, néhány madár márciusban is marad"
+        },
+        {
+          "k": "A legbiztosabb helyek",
+          "v": "Larnaca-sóstó és Akrotiri-sóstó"
+        },
+        {
+          "k": "Ár",
+          "v": "Mindenhol ingyenes"
+        },
+        {
+          "k": "Mit hozzon",
+          "v": "Távcsövet vagy teleobjektívet"
+        },
+        {
+          "k": "Ezen a télen",
+          "v": "Akrotirinél több mint 1000, 2026. november 12-én"
+        }
+      ],
+      "body": [
+        {
+          "h": "Mikor jönnek",
+          "p": [
+            "Az első madarak november elején érkeznek. A legtöbben február végéig elmennek, néhány fiatal tovább marad, ha van elég víz. Főleg Törökországból és Iránból jönnek.",
+            "Minden a víz mélységén múlik. Ha túl mély vagy túl alacsony, a madarak átmennek a következő tóra. Ha tehát Larnacában nincsenek, próbálja meg Akrotirinél, és fordítva."
+          ]
+        },
+        {
+          "h": "Hányan vannak",
+          "p": [
+            "Ez nagyon változó. 2016 januárjában a BirdLife 12 500 flamingót számolt Larnacában és 2500-at Akrotirinél. 2025 januárjában 1065 volt Larnacában, 1062 a Paralimni-tavon, 95 Oroklininél és kb. 30 Akrotirinél. Az okok az aszályok, a szennyezett víz és a tavak körüli építkezések.",
+            "Ez a tél jobban indult: 2026. november 12-ig több mint 1000 madár érkezett Akrotirihez."
+          ]
+        }
+      ],
+      "itemsH": "Négy tó flamingókkal",
+      "itemsP": "Az első kettő a legbiztosabb. Minden tónál leírjuk, hová álljon, és hol hagyja az autót.",
+      "items": {
+        "larnaca": {
+          "k": "Larnaca repülőtere mellett",
+          "p": [
+            "A legkönnyebben elérhető. Az északi parton madárles van, kb. 600 m-re a Pattichio amfiteátrum ingyenes parkolójától. A túloldalról, a Hala Sultan Tekke mecset mellől is nézheti őket; ennek saját parkolója van. A parton 4 km-es ösvény vezet."
+          ],
+          "chips": [
+            "Madárles",
+            "Ösvény",
+            "Ingyenes parkolás"
+          ]
+        },
+        "akrotiri": {
+          "k": "Limassoltól délnyugatra",
+          "p": [
+            "Menjen az Akrotiri faluban lévő környezetvédelmi központhoz. Ingyenes, és a teraszán négy távcső van; szüksége is lesz rájuk, mert a madarak messze állnak. Hétköznap 14:00-kor zár. Erre a tóra jár Melani, a fekete flamingó."
+          ],
+          "chips": [
+            "Távcsövek",
+            "Ingyenes parkolás"
+          ]
+        },
+        "paralimni": {
+          "k": "Ayia Napa és Protaras között",
+          "p": [
+            "Kevesen ismerik, pedig 2025 januárjában annyi flamingó volt itt, mint Larnacában. Madárles nincs. Parkoljon a Lidl áruház mögött, és a víz menti földútról nézelődjön. Száraz télen a tó üres marad."
+          ],
+          "chips": [
+            "Nincs madárles",
+            "Csak eső után"
+          ]
+        },
+        "oroklini": {
+          "k": "9 km-re Larnacától",
+          "p": [
+            "Csak kevés flamingó jön ide, de a tó kicsi, és a megfigyelőhelyek közel vannak a vízhez, így más madarakat jól láthat: gólyatöcsöket, kacsákat, bíbiceket. A déli oldalon lévő madárlessel kezdje."
+          ],
+          "chips": [
+            "Két megfigyelőhely",
+            "Ingyenes parkolás"
+          ]
+        }
+      },
+      "table": {
+        "h": "A tavak összehasonlítva",
+        "note": "A számok a 2025. januári számlálásból valók. Újabb teljes számlálás még nincs.",
+        "cols": [
+          "Tó",
+          "Legközelebbi város",
+          "Flamingók, 2025. január",
+          "Hová álljon"
+        ],
+        "rows": {
+          "larnaca": [
+            "Larnaca",
+            "1065",
+            "Madárles az északi parton vagy a mecset"
+          ],
+          "akrotiri": [
+            "Limassol",
+            "Kb. 30",
+            "Környezetvédelmi központ, távcsövek"
+          ],
+          "paralimni": [
+            "Paralimni",
+            "1062",
+            "Földút a víz mellett"
+          ],
+          "oroklini": [
+            "Larnaca",
+            "95",
+            "Déli madárles"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Hogyan viselkedjen",
+          "ul": [
+            "Soha ne menjen rá a tóra se gyalog, se autóval, akkor sem, ha száraz. Larnacában ez egész évben tilos, és 2025-ben egy autós 2000 € bírságot kapott.",
+            "Ne menjen közelebb a madarakhoz. Amikor felrebbennek, azt az energiát veszítik el, amelyre a tél túléléséhez van szükségük.",
+            "A drónt hagyja otthon. A tavak közül kettő repülőtér, illetve katonai támaszpont mellett van.",
+            "Az akrotiri brit támaszpont közelében ne fényképezzen kapukat, kerítéseket és katonai épületeket."
+          ]
+        },
+        {
+          "h": "Három dolog a flamingókról",
+          "ul": [
+            "A fiókák szürkék. Két–négy év után lesznek rózsaszínek, a táplálékukban lévő színanyagtól.",
+            "Fejjel lefelé esznek: a lábukkal felkavarják az iszapot, és apró rákokat szűrnek ki a vízből.",
+            "Nyáron ezeknek a rákoknak a petéi a száraz iszapban várják az esőt. Ezért okoznak kárt a tavon a lábnyomok és az autógumik."
+          ]
+        }
+      ],
+      "photosText": "Flamingók Larnacában és Akrotirinél, egy bejegyzés, amely mind a négy tavat megnevezi, és egy térkép.",
+      "posts": {
+        "DSUtHcSDLoE": "Flamingók Larnacában; a szöveg mind a négy tavat megnevezi.",
+        "DfrC4CvnHYN": "Visszatértek a flamingók Akrotirihez, 2026. november.",
+        "DgndQxjx0rk": "Tél a larnacai sóstón.",
+        "DWs3SH4CApN": "Térkép a flamingós helyekről."
+      },
+      "faq": [
+        {
+          "q": "Melyik hónap a legjobb a flamingókhoz Cipruson?",
+          "a": "December, január és február, kiadós eső után. Az első madarak novemberben jönnek, márciusra a legtöbbjük már elment."
+        },
+        {
+          "q": "Láthatok flamingókat Cipruson nyáron?",
+          "a": "Szinte soha. A tavak kiszáradnak. Júniusban láthat egy rózsaszín tavat Larnacában, de az a víz színe, nem a madaraké."
+        },
+        {
+          "q": "Hol vannak flamingók Ayia Napa közelében?",
+          "a": "A Paralimni-tavon, kb. 10 percre autóval, ha csapadékos a tél. Ha nem az, menjen Larnacába."
+        },
+        {
+          "q": "Melyik napszak a legjobb?",
+          "a": "Kora reggel vagy késő délután, amikor lágy a fény, és a madarak táplálkoznak."
+        }
+      ]
+    }
+  }
+}

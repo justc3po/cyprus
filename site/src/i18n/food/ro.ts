@@ -23,6 +23,11 @@ export const foodRo = {
     label: "Alegerea redacției",
     how: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru, din premiile Check In Cyprus și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am mâncat noi înșine acolo.",
   },
+  design: {
+    label: "Interior de designer",
+    how: "Marcajul „Interior de designer” îl primesc restaurantele a căror sală a fost făcută de un arhitect sau designer al cărui nume îl știm și a fost remarcată de oameni din domeniu. Nu spune nimic despre mâncare.",
+    by: "Design interior",
+  },
   kindsH: "Bucătărie",
   kinds: { cypriot: "Cipriotă tradițională", fish: "Pește și fructe de mare", breakfast: "Mic dejun și brunch", modern: "Bucătărie modernă", meat: "Carne și grătar", italian: "Italiană", asian: "Asiatică", world: "Bucătăriile lumii", bar: "Baruri" },
   ui: {

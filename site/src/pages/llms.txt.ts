@@ -69,24 +69,11 @@ export const GET: APIRoute = ({ site }) => {
       `- [${tt(q, "en").h1}](${a(urlTown("en", q.slug))}): ${tt(q, "en").desc}`,
       ...inTown(q.slug).map((r) => `  - [${r.name}](${a(urlR("en", r))}): ${rt(r, "en").kicker}`),
     ]),
-    ...(BTOWNS.length ? [
+    ...(STAYS.length ? [
       "",
-      "## Motorbike, scooter and quad rental",
-      `- [${B.en.index.h1}](${a(urlBikes("en"))}): ${B.en.index.desc}`,
-      ...(RULES ? [`- [${rlt("en").h}](${a(urlRules("en"))}): ${rlt("en").desc}`] : []),
-      ...BTOWNS.flatMap((q) => [
-        `- [${bt(q, "en").h1}](${a(urlBTown("en", q.slug))}): ${bt(q, "en").desc}`,
-        ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
-      ]),
-    ] : []),
-    ...(STOWNS.length ? [
-      "",
-      "## Spas, hammams, banyas and saunas",
-      `- [${SP.en.index.h1}](${a(urlSpa("en"))}): ${SP.en.index.desc}`,
-      ...STOWNS.flatMap((q) => [
-        `- [${stt(q, "en").h1}](${a(urlSTown("en", q.slug))}): ${stt(q, "en").desc}`,
-        ...inSTown(q.slug).map((c) => `  - [${c.name}](${a(urlS("en", c))}): ${spt(c, "en").kicker}`),
-      ]),
+      "## Hotels",
+      `- [${HO.en.index.h1}](${a(urlHotels("en"))}): ${fill(HO.en.index.desc, stayVals("en"))}`,
+      ...STAYS.map((x) => { const c = stayCard(x, "en"); return `- [${c.name}](${a(c.href)}): ${c.k}. ${c.d}${x.heated.length ? ` ${x.heated.map((h) => (h === "in" ? "Heated indoor pool" : "Heated outdoor pool")).join(", ")}.` : ""}`; }),
     ] : []),
     ...(BAREAS.length ? [
       "",
@@ -97,6 +84,41 @@ export const GET: APIRoute = ({ site }) => {
         ...inBArea(q.slug).map((b) => `  - [${b.name}](${a(urlBeach("en", b))}): ${bet(b, "en").kicker}; ${BE.en.ui.surfaces[b.surface].toLowerCase()}${b.blueFlag ? `, Blue Flag ${b.blueFlag}` : ""} ([map](${beachMaps(b)}))`),
       ]),
     ] : []),
+    ...(SPOTS_PUB.length ? [
+      "",
+      "## Places to visit",
+      `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
+      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(urlSpot("en", s.id))}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
+    ] : []),
+    ...(STOWNS.length ? [
+      "",
+      "## Spas, hammams, banyas and saunas",
+      `- [${SP.en.index.h1}](${a(urlSpa("en"))}): ${SP.en.index.desc}`,
+      ...STOWNS.flatMap((q) => [
+        `- [${stt(q, "en").h1}](${a(urlSTown("en", q.slug))}): ${stt(q, "en").desc}`,
+        ...inSTown(q.slug).map((c) => `  - [${c.name}](${a(urlS("en", c))}): ${spt(c, "en").kicker}`),
+      ]),
+    ] : []),
+    ...(GCLUBS.length ? [
+      "",
+      "## Golf",
+      `- [${GO.en.index.h1}](${a(urlGolf("en"))}): ${GO.en.index.desc}`,
+      `- [${GO.en.guide.h1}](${a(urlHowTo("en"))}): ${GO.en.guide.desc}`,
+      ...GCLUBS.map((q) => `- [${q.name}](${a(urlGolfClub("en", q))}): ${gt(q, "en").kicker}. ${gt(q, "en").price}`),
+    ] : []),
+    ...(HIKES_PUB.length ? [
+      "",
+      "## Hiking trails",
+      `- [${HK.en.index.h1}](${a(urlHikes("en"))}): ${HK.en.index.desc(hkV("en"))}`,
+      ...HREGIONS.flatMap((r) => hikesIn(r).map((x) => `  - [${hkt(x, "en").name}](${a(`${urlHikes("en")}#${x.id}`)}): ${HK.en.ui.regions[r]}; ${x.km} km, ${x.difficulty}${x.status.kind === "open" ? "" : `, ${x.status.kind} since ${x.status.since}`} ([start](${hikeMaps(x)}))`)),
+    ] : []),
+    ...(PARKS.length ? [
+      "",
+      "## Water parks",
+      `- [${WP.en.index.h1}](${a(urlParks("en"))}): ${WP.en.index.desc}`,
+      ...PARKS.map((q) => `- [${q.name}](${a(urlPark("en", q))}): ${pat(q, "en").kicker}. ${pat(q, "en").tickets}`),
+      ...LINKED.map((q) => `- [${q.name}](${a(q.href("en"))}): ${linkedLine(q, "en")}`),
+    ] : []),
     ...(CAREAS.length ? [
       "",
       "## Beach clubs",
@@ -106,20 +128,6 @@ export const GET: APIRoute = ({ site }) => {
         ...inCArea(q.slug).map((c) => `  - [${c.name}](${a(urlClub("en", c))}): ${clt(c, "en").kicker}${bedPrice(c, "en") ? `; sunbeds ${bedPrice(c, "en")}${c.bed?.year ? ` (${c.bed.year})` : ""}` : ""}`),
       ]),
     ] : []),
-    ...(PARKS.length ? [
-      "",
-      "## Water parks",
-      `- [${WP.en.index.h1}](${a(urlParks("en"))}): ${WP.en.index.desc}`,
-      ...PARKS.map((q) => `- [${q.name}](${a(urlPark("en", q))}): ${pat(q, "en").kicker}. ${pat(q, "en").tickets}`),
-      ...LINKED.map((q) => `- [${q.name}](${a(q.href("en"))}): ${linkedLine(q, "en")}`),
-    ] : []),
-    ...(BARS.length ? [
-      "## Rooftop bars",
-      "Bars on a roof or a top floor that take guests from outside: floor, hours, food, dress code and whether they are open in winter. Sources are listed on each page; no ratings.",
-      `- [${RB.en.index.h1}](${a(urlRoofs("en"))}): ${RB.en.index.desc(String(BARS.length))}`,
-      ...BARS.map((q) => `- [${q.name}](${a(urlBar("en", q))}): ${roofT(q, "en").kicker}. ${roofT(q, "en").desc}`),
-      "",
-    ] : []),
     ...(DSITES.length ? [
       "",
       "## Diving",
@@ -127,18 +135,11 @@ export const GET: APIRoute = ({ site }) => {
       `- [${DV.en.guide.h1}](${a(urlDiveGuide("en"))}): ${DV.en.guide.desc}`,
       ...DSITES.map((q) => `- [${siteName(q, "en")}](${a(urlSite("en", q))}): ${vt(q, "en").kicker}. ${vt(q, "en").desc}`),
     ] : []),
-    ...(GCLUBS.length ? [
+    ...(HOTELS.length ? [
       "",
-      "## Golf",
-      `- [${GO.en.index.h1}](${a(urlGolf("en"))}): ${GO.en.index.desc}`,
-      `- [${GO.en.guide.h1}](${a(urlHowTo("en"))}): ${GO.en.guide.desc}`,
-      ...GCLUBS.map((q) => `- [${q.name}](${a(urlGolfClub("en", q))}): ${gt(q, "en").kicker}. ${gt(q, "en").price}`),
-    ] : []),
-    ...(GUIDES.length ? [
-      "",
-      "## Guides",
-      `- [${GD.en.index.h1}](${a(urlGuides("en"))}): ${GD.en.index.desc}`,
-      ...GUIDES.map((g) => `- [${gdt(g, "en").h1}](${a(urlGuide("en", g))}): ${gdt(g, "en").desc}`),
+      "## Hotel day passes",
+      `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
+      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : h.price.pair != null ? `${eur(h.price.pair, "en")} for two` : "price on request"} (${h.price.from === "site" ? "hotel's website" : "by phone"}, ${h.price.checked}); ${ht(h, "en").kicker}`),
     ] : []),
     ...(WAREAS.length ? [
       "",
@@ -149,27 +150,28 @@ export const GET: APIRoute = ({ site }) => {
         ...inWArea(q.slug).map((w) => `  - [${w.name}](${a(urlWinery("en", w))}): ${wit(w, "en").kicker}`),
       ]),
     ] : []),
-    ...(HOTELS.length ? [
+    ...(BTOWNS.length ? [
       "",
-      "## Hotels",
-      `- [${HO.en.index.h1}](${a(urlHotels("en"))}): ${fill(HO.en.index.desc, stayVals("en"))}`,
-      ...STAYS.map((x) => { const c = stayCard(x, "en"); return `- [${c.name}](${a(c.href)}): ${c.k}. ${c.d}${x.heated.length ? ` ${x.heated.map((h) => (h === "in" ? "Heated indoor pool" : "Heated outdoor pool")).join(", ")}.` : ""}`; }),
-      "",
-      "## Hotel day passes",
-      `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
-      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : h.price.pair != null ? `${eur(h.price.pair, "en")} for two` : "price on request"} (${h.price.from === "site" ? "hotel's website" : "by phone"}, ${h.price.checked}); ${ht(h, "en").kicker}`),
+      "## Motorbike, scooter and quad rental",
+      `- [${B.en.index.h1}](${a(urlBikes("en"))}): ${B.en.index.desc}`,
+      ...(RULES ? [`- [${rlt("en").h}](${a(urlRules("en"))}): ${rlt("en").desc}`] : []),
+      ...BTOWNS.flatMap((q) => [
+        `- [${bt(q, "en").h1}](${a(urlBTown("en", q.slug))}): ${bt(q, "en").desc}`,
+        ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
+      ]),
     ] : []),
-    ...(SPOTS_PUB.length ? [
+    ...(BARS.length ? [
       "",
-      "## Places to visit",
-      `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
-      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(urlSpot("en", s.id))}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
+      "## Bars with a view",
+      "Bars on a roof, a top floor or a terrace with a wide view that take guests from outside: floor, hours, food, dress code and whether they are open in winter. Sources are listed on each page; no ratings.",
+      `- [${RB.en.index.h1}](${a(urlRoofs("en"))}): ${RB.en.index.desc(String(BARS.length))}`,
+      ...BARS.map((q) => `- [${q.name}](${a(urlBar("en", q))}): ${roofT(q, "en").kicker}. ${roofT(q, "en").desc}`),
     ] : []),
-    ...(HIKES_PUB.length ? [
+    ...(GUIDES.length ? [
       "",
-      "## Hiking trails",
-      `- [${HK.en.index.h1}](${a(urlHikes("en"))}): ${HK.en.index.desc(hkV("en"))}`,
-      ...HREGIONS.flatMap((r) => hikesIn(r).map((x) => `  - [${hkt(x, "en").name}](${a(`${urlHikes("en")}#${x.id}`)}): ${HK.en.ui.regions[r]}; ${x.km} km, ${x.difficulty}${x.status.kind === "open" ? "" : `, ${x.status.kind} since ${x.status.since}`} ([start](${hikeMaps(x)}))`)),
+      "## Guides",
+      `- [${GD.en.index.h1}](${a(urlGuides("en"))}): ${GD.en.index.desc}`,
+      ...GUIDES.map((g) => `- [${gdt(g, "en").h1}](${a(urlGuide("en", g))}): ${gdt(g, "en").desc}`),
     ] : []),
     "",
     "## Data",

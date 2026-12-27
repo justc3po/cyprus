@@ -28,10 +28,10 @@ const WINTER = "Closed by the Department of Forests since 17 December 2026 for t
 export const hikesEn = {
   nav: "Hikes",
   index: {
-    h1: "Hiking trails in Cyprus",
-    seoTitle: "Hiking trails in Cyprus: Troodos, Akamas, Cape Greco",
-    desc: (v: IndexV) => `${v.n} hiking trails in Cyprus from the Forestry Department and Cyprus Tourism: length, time, difficulty, closures and the start on Google Maps.`,
-    lead: (v: IndexV) => `${v.n} nature trails, from the pine forests of Troodos to the Akamas peninsula and the sea caves of Cape Greco. Each card gives the official length, walking time and difficulty, says whether the trail is open, and opens its starting point on Google Maps.`,
+    h1: "Hikes and hiking trails in Cyprus",
+    seoTitle: "Hikes and trails in Cyprus: Troodos, Akamas, Cape Greco",
+    desc: (v: IndexV) => `${v.n} hikes in Cyprus on official trails: length, walking time, difficulty, which trails are closed now and where each hike starts on Google Maps.`,
+    lead: (v: IndexV) => `${v.n} hikes on nature trails, from the pine forests of Troodos to the Akamas peninsula and the sea caves of Cape Greco. Each card gives the official length, walking time and difficulty, says whether the trail is open, and opens its starting point on Google Maps.`,
     filterH: "Show trails",
     regionLabel: "Area",
     levelLabel: "Difficulty",
@@ -267,8 +267,8 @@ export const hikesEn = {
       desc: "A 7.5 km loop from the Baths of Aphrodite, west of Latchi, up into the Akamas forest and back. It climbs about 300 m, passes Moutti tis Sotiras and the ruins of Pyrgos tis Rigainas, the Queen's Tower, and looks out across Chrysochou Bay.",
       see: ["The Baths of Aphrodite and the Akamas botanical garden at the start", "Pyrgos tis Rigainas, ruins that may belong to a medieval monastery", "A centuries-old oak near the ruins", "Views of Cape Arnaoutis, Polis and the Paphos forest"],
       tip: "From 9 November to 31 December 2026 the section from Moutti tis Sotiras through Kakoskali to the Baths is closed for forest-road works; check for a new notice before you go in January. The taps on the way are not drinking water, so carry your own. Rocky in places; walkable all year.",
-      photos: "Two reels of the loop and its views over the Akamas coast.",
-      posts: { "DZb4FIDIzf3": "The loop from the Baths of Aphrodite with views over the coast.", "DZmx9bANFA2": "Coastal views and the bench viewpoint on the way." },
+      photos: "Three reels of the loop and its views over the Akamas coast.",
+      posts: { "DT0D1M-DTr8": "The view over the Blue Lagoon and the coast from the trail.", "DZb4FIDIzf3": "The loop from the Baths of Aphrodite with views over the coast.", "DZmx9bANFA2": "Coastal views and the bench viewpoint on the way." },
     },
     adonis: {
       name: "Adonis trail",

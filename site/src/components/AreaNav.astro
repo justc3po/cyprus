@@ -15,8 +15,8 @@ interface Props {
   allWord?: Partial<Record<Lang, string>>;
   /** A link at the end of the row to something below the list (the comparison table) or beside it (the rules). */
   jump?: { href: string; label: string };
-  /** The second row; `n` is how many such places an area has. A starred button is the editors' choice. */
-  kinds?: { label: string; items: { v: string; label: string; star?: true }[]; n: (slug: string, v: string) => number };
+  /** The second row; `n` is how many such places an area has. A starred button is the editors' choice, a lamp the designer interiors. */
+  kinds?: { label: string; items: { v: string; label: string; star?: true; lamp?: true }[]; n: (slug: string, v: string) => number };
 }
 const { lang, label, all, total, current, items, allWord, jump, kinds } = Astro.props;
 const ix = PL[lang].index;
@@ -24,6 +24,7 @@ const ix = PL[lang].index;
 const table = kinds && Object.fromEntries(items.map((a) => [a.slug, { "": a.n, ...Object.fromEntries(kinds.items.map((k) => [k.v, kinds.n(a.slug, k.v)])) }]));
 const here = (v: string) => (current ? kinds!.n(current, v) : items.reduce((a, q) => a + kinds!.n(q.slug, v), 0));
 const star = '<path d="m12 2.6 2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9Z" fill="currentColor" />';
+const lamp = '<path d="M11 2h2v5.1a8 8 0 0 1 7.4 7.4l.1 1.5H3.5l.1-1.5A8 8 0 0 1 11 7.1ZM9 18h6a3 3 0 0 1-6 0Z" fill="currentColor" />';
 ---
 <nav class:list={["areanav card pad", { two: kinds }]} aria-label={ix.filterH} data-live={current ? undefined : ""} data-n={table && JSON.stringify(table)}>
   <div class="arow">
@@ -35,7 +36,7 @@ const star = '<path d="m12 2.6 2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.
   {kinds && <div class="arow" data-kindrow>
     <span class="flabel">{kinds.label}</span>
     <button type="button" class="fchip" data-kind="" aria-pressed="true">{ix.all} <small>{fmt(current ? items.find((a) => a.slug === current)!.n : total, lang)}</small></button>
-    {kinds.items.map((k) => <button type="button" class:list={["fchip", { fstar: k.star }]} data-kind={k.v} aria-pressed="false">{k.star && <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" set:html={star} />}{k.label} <small>{fmt(here(k.v), lang)}</small></button>)}
+    {kinds.items.map((k) => <button type="button" class:list={["fchip", { fstar: k.star || k.lamp }]} data-kind={k.v} aria-pressed="false">{(k.star || k.lamp) && <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" set:html={k.star ? star : lamp} />}{k.label} <small>{fmt(here(k.v), lang)}</small></button>)}
   </div>}
 </nav>
 {kinds && <noscript><style>[data-kindrow] { display: none !important }</style></noscript>}

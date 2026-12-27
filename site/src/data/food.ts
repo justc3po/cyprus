@@ -34,6 +34,9 @@ export interface Restaurant {
   food: FoodKind[];
   /** picked from a round-up the site owner sent (bloggers' lists, the Check In Cyprus awards): the "Editors' choice" mark */
   pick?: true;
+  /** the room was made by a named architect or designer and picked out by people of the trade: the "Designer interior" mark;
+   *  `by` is shown on the page only when a source other than the round-up names the designer */
+  design?: { by?: string };
   /** year it opened, when a source gives it */
   since?: number;
   /** town slug: the folder under src/data/restaurants/ */

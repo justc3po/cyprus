@@ -22,7 +22,7 @@ const complete = (text: Partial<Record<string, unknown>>) => (import.meta.env.DE
 
 export const ROOF_AREAS: RoofArea[] = ["nicosia", "limassol", "larnaca", "ayia-napa", "paphos"];
 export const ROOF_TAGS: RoofTag[] = ["dinner", "sea", "pool", "music", "shisha"];
-const ORDER = ["seline", "balza", "ethers-nyx-limassol", "amara-rooftop-bar", "marina-roof-bar", "sky-bar-radisson-larnaca", "memories", "helicon", "glasshouse", "napa-view-sky-lounge", "revo", "7-skies", "panorama-asterias", "hippocampus", "ouranos-annabelle", "clouds-paphos", "neos-roof-garden"];
+const ORDER = ["seline", "balza", "ethers-nyx-limassol", "amara-rooftop-bar", "marina-roof-bar", "sky-bar-radisson-larnaca", "memories", "helicon", "glasshouse", "napa-view-sky-lounge", "revo", "7-skies", "panorama-asterias", "hippocampus", "ouranos-annabelle", "clouds-paphos", "bar-m-minthis", "neos-roof-garden"];
 const rank = (b: Bar) => { const i = ORDER.indexOf(b.slug); return i < 0 ? ORDER.length : i; };
 export const BARS: Bar[] = ALL_BARS.filter((b) => complete(b.text)).sort((a, b) => ROOF_AREAS.indexOf(a.area) - ROOF_AREAS.indexOf(b.area) || rank(a) - rank(b) || a.name.localeCompare(b.name));
 export const BAR = new Map(BARS.map((b) => [b.slug, b]));

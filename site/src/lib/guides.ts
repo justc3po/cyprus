@@ -16,6 +16,7 @@ import { CLUBS as GOLF, urlGolfClub, golfMaps } from "./golf";
 import { SITES as DSITES, siteMaps, siteName, urlSite } from "./diving";
 import { PL, SPOTS_PUB, urlSpot, spotMaps } from "./places";
 import { HK, HIKES_PUB, urlHikes } from "./hikes";
+import { BARS, urlBar, barMaps } from "./rooftops";
 import COVERS from "../data/covers.json";
 
 const mods = import.meta.glob<Record<string, GuidesDict>>("../i18n/guides/[a-z][a-z].ts", { eager: true });
@@ -49,6 +50,7 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "golf": { const x = GOLF.find((q) => q.slug === a); return x && { name: x.name, href: urlGolfClub(lang, x), map: golfMaps(x), site: x.site ?? undefined, cover: coverOf("golf", "golf", a) }; }
     case "dive": { const x = DSITES.find((q) => q.slug === a); return x && { name: siteName(x, lang), href: urlSite(lang, x), map: siteMaps(x), cover: coverOf("diving", "diving", a) }; }
     case "place": { const x = SPOTS_PUB.find((q) => q.id === a); return x && { name: PL[lang].spots[a].name, href: urlSpot(lang, a), map: spotMaps(x), site: x.site, fb: x.fb, cover: spotCover(x) }; }
+    case "roof": { const x = BARS.find((q) => q.slug === a); return x && { name: x.name, href: urlBar(lang, x), map: barMaps(x), site: x.site, fb: x.fb, cover: coverOf("rooftops", "rooftops", a) }; }
     case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
   }
 }
@@ -59,7 +61,7 @@ export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: str
   return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
 }
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
-export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes" } as Partial<Record<RefKind, string>>)[kind]));
+export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food" } as Partial<Record<RefKind, string>>)[kind]));
 
 /** Who a title photo taken from an Instagram post belongs to (data/covers.json), for the credit on the page. */
 export function coverBy(key: string): { by: string; page: string } | undefined {
@@ -67,5 +69,5 @@ export function coverBy(key: string): { by: string; page: string } | undefined {
   return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
 }
 /** Where the photo of a page lies in lib/covers.ts: [section, town, slug]. */
-const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes" };
+const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops" };
 export const refCover = (r: Ref): [string, string, string] => { const [a, b] = r.path.split("/"), s = REF_SEC[r.kind]; return b ? [s, a, b] : [s, s, a]; };

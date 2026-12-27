@@ -230,7 +230,7 @@ export const HIKES: Hike[] = [
     start: { lat: 35.05611, lng: 32.34595 }, alt: [35, 333], water: false, popular: true,
     status: { kind: "partly", since: "2026-11-09", until: "2026-12-31", source: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-pafos-paphos-district-akamas-forest-nature-trail/" },
     sources: [GOV_IN, vc("Aphrodite (Akamas)", "aphrodite-circular-pafos-paphos-district-akamas-forest-nature-trail"), MAP_2026, BROCHURE],
-    posts: [ig("DZb4FIDIzf3", "claudia.tafel", "2026-06-10", true), ig("DZmx9bANFA2", "thegingerwanderlust", "2026-06-15", true)],
+    posts: [ig("DT0D1M-DTr8", "cyprusadventures.insta", "2026-01-22", true), ig("DZb4FIDIzf3", "claudia.tafel", "2026-06-10", true), ig("DZmx9bANFA2", "thegingerwanderlust", "2026-06-15", true)],
   },
   {
     // gov.cy 7.5 km, 3–4 h, difficulty 3/4, circular with the last 400 m on the road. Start 400 m before the Baths

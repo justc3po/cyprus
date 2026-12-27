@@ -31,8 +31,8 @@ export const inTown = (town: string) => RESTAURANTS.filter((r) => r.town === tow
 
 /** What one can eat, in the order of the filter buttons; only the kinds some published restaurant has. */
 export const KINDS = (["cypriot", "fish", "breakfast", "modern", "meat", "italian", "asian", "world", "bar"] as const).filter((k) => RESTAURANTS.some((r) => r.food.includes(k)));
-/** Restaurants of a town by filter button: a kind of food, or "pick" for the editors' choice. */
-export const ofKind = (town: string, k: string) => inTown(town).filter((r) => (k === "pick" ? r.pick : r.food.includes(k as FoodKind))).length;
+/** Restaurants of a town by filter button: a kind of food, "pick" for the editors' choice or "design" for the designer interiors. */
+export const ofKind = (town: string, k: string) => inTown(town).filter((r) => (k === "pick" ? r.pick : k === "design" ? r.design : r.food.includes(k as FoodKind))).length;
 
 export const rt = (r: Restaurant, lang: Lang) => r.text[lang] as RestaurantText;
 export const tt = (t: Town, lang: Lang) => t.text[lang] as TownText;

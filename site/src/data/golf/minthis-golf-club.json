@@ -1,746 +1,752 @@
 {
- "slug": "minthis-golf-club",
- "name": "Minthis Golf Club",
- "kind": "course",
- "area": "paphos",
- "weather": "tsada",
- "place": "Tsada, in the hills 13 km north of Paphos",
- "since": 1994,
- "holes": 18,
- "par": 72,
- "metres": 5902,
- "designer": "Donald Steel; Mackenzie & Ebert",
- "street": null,
- "postcode": "8540",
- "lat": 34.8235378,
- "lng": 32.4964635,
- "fee": {
-  "low": 105,
-  "high": 160,
-  "year": "2027"
- },
- "buggy": 45,
- "clubs": 45,
- "hcp": {
-  "men": 36,
-  "ladies": 36
- },
- "cert": "required",
- "features": [
-  "range",
-  "lessons",
-  "academy-course",
-  "food"
- ],
- "ig": "minthisresort",
- "site": "https://www.minthisresort.com/resort/golf-club/",
- "phone": "+357 26 842200",
- "booking": "https://bookgolf.minthisresort.com",
- "gmaps": "13002050233938844107",
- "posts": [
-  {
-   "id": "DBat8kqNcPJ",
-   "by": "engineerfpv",
-   "date": "2024-10-22",
-   "own": false,
-   "reel": true
+  "slug": "minthis-golf-club",
+  "name": "Minthis Golf Club",
+  "kind": "course",
+  "area": "paphos",
+  "weather": "tsada",
+  "place": "Tsada, in the hills 13 km north of Paphos",
+  "since": 1994,
+  "holes": 18,
+  "par": 72,
+  "metres": 5902,
+  "designer": "Donald Steel; Mackenzie & Ebert",
+  "street": null,
+  "postcode": "8540",
+  "lat": 34.8235378,
+  "lng": 32.4964635,
+  "fee": {
+    "low": 105,
+    "high": 160,
+    "year": "2027"
   },
-  {
-   "id": "DetDOlrJcon",
-   "by": "elzaffinitygolftravel",
-   "date": "2026-10-20",
-   "own": false,
-   "reel": true
+  "buggy": 45,
+  "clubs": 45,
+  "hcp": {
+    "men": 36,
+    "ladies": 36
   },
-  {
-   "id": "DHvW63KNl-p",
-   "by": "minthisresort",
-   "date": "2025-03-28",
-   "own": true,
-   "reel": true
+  "cert": "required",
+  "features": [
+    "range",
+    "lessons",
+    "academy-course",
+    "food"
+  ],
+  "ig": "minthisresort",
+  "site": "https://www.minthisresort.com/resort/golf-club/",
+  "phone": "+357 26 842200",
+  "booking": "https://bookgolf.minthisresort.com",
+  "gmaps": "13002050233938844107",
+  "posts": [
+    {
+      "id": "DBat8kqNcPJ",
+      "by": "engineerfpv",
+      "date": "2024-10-22",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DetDOlrJcon",
+      "by": "elzaffinitygolftravel",
+      "date": "2026-10-20",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DHvW63KNl-p",
+      "by": "minthisresort",
+      "date": "2025-03-28",
+      "own": true,
+      "reel": true
+    }
+  ],
+  "sources": [
+    {
+      "kind": "own",
+      "name": "Minthis Golf Club: green fees, hire and lessons",
+      "url": "https://www.minthisresort.com/resort/golf-club/",
+      "date": "2026-12-22"
+    },
+    {
+      "kind": "own",
+      "name": "Minthis: the investment in the clubhouse and the course",
+      "url": "https://www.minthisresort.com/journal/minthis-golf-clubhouse-investment/",
+      "date": "2026-10-29"
+    },
+    {
+      "kind": "own",
+      "name": "Minthis Golf Club: general terms and conditions 2026–2027 (PDF)",
+      "url": "https://www.minthisresort.com/wp-content/uploads/2026/04/MINTHIS-GOLF-CLUB-GENERAL-TERMS-AND-CONDITIONS_2026-2027.pdf",
+      "date": "2026-04"
+    },
+    {
+      "kind": "listing",
+      "name": "OWL Tourism: green fees, buggies and handicap limits, 2026–2028",
+      "url": "https://owltourism.com/EN/green-fee-rates-cyprus-paphos",
+      "date": "2026-12-12"
+    },
+    {
+      "kind": "official",
+      "name": "Deputy Ministry of Tourism: Golf in Cyprus, brochure 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/06/Golf-Brochure-2026-Corrections_web_compressed_compressed.pdf",
+      "date": "2026-06"
+    },
+    {
+      "kind": "guide",
+      "name": "Coral Bay Holiday Villas: golf in Cyprus",
+      "url": "https://coral-bay-holiday.com/cyprus-golf/",
+      "date": "2026-11-10"
+    },
+    {
+      "kind": "guide",
+      "name": "mygolfmedia: four courses near Paphos",
+      "url": "https://mygolfmedia.com/en/golf-cyprus-paphos-four-courses/",
+      "date": "2026-11-27"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Pafos: Holy Stavros Minthis Monastery",
+      "url": "https://www.visitpafos.org.cy/points-of-interest/holy-stavros-minthis-monastery/",
+      "date": "2026-12-27"
+    },
+    {
+      "kind": "news",
+      "name": "Orthodoxia News Agency: Η Ιερά Μονή Τιμίου Σταυρού Μίνθης",
+      "url": "https://www.orthodoxianewsagency.gr/pdf.php?id=230682",
+      "date": "2020-03-24"
+    }
+  ],
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "place": "Tsada, in the hills above Paphos",
+      "kicker": "18-hole course · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada: green fees, handicap, hire",
+      "desc": "Minthis Golf Club above Paphos: green fees of €105 to €160, a certificate up to handicap 36, times for players without one, dress code, buggy and club hire.",
+      "lead": "One of the oldest courses in Cyprus lies at about 550 metres, around a 12th-century monastery, so summer rounds are cooler than on the coast. It asks for a handicap certificate, but it also has set hours for players who do not have one.",
+      "kind": "18-hole course and a three-hole practice course",
+      "hours": "All year; tee times every 9 minutes",
+      "price": "18 holes in 2027: €105 in winter and summer, €160 from mid-February to May and from mid-September to November.",
+      "need": {
+        "handicap": "A current certificate, up to 36 for men and women. With a handicap of 37 to 54, or without a certificate, you can book from 11:30. A marshal watches the first holes and may move you to the forward tees or end the round without a refund.",
+        "book": "Online or by e-mail at golf@minthisresort.com, with the names and handicaps of all players. Pairs and groups of three may be joined by others. The round is paid in full 14 days ahead.",
+        "price": "€105 or €160 for 18 holes. Nine holes after 2 pm cost €55 or €80, the twilight rate is €75 or €85, juniors under 18 pay €45 or €50.",
+        "wear": "A shirt with a collar or a roll neck; women may go without sleeves only if there is a collar. Tailored shorts or trousers. No blue denim or tracksuits. Golf shoes or trainers, no metal spikes.",
+        "clubs": "One bag for each player, sets are not shared. A hire set is €45, a buggy €45, a trolley €10 to €12, an electric one €20, 24 range balls €4. To drive a buggy you must be over 18 and have a driving licence.",
+        "age": "Under 16 only with an adult. The junior academy takes children from 5 to 18.",
+        "cancel": "Free up to 14 days before the round, or 48 hours if you booked less than two weeks ahead. If the weather closes the course, you get a voucher."
+      },
+      "body": [
+        {
+          "h": "The course",
+          "p": [
+            "Donald Steel laid it out in 1994, and Mackenzie & Ebert rebuilt it later: par 72, 5,902 metres, among fruit orchards. The best-known hole is the 15th, with its green on an island.",
+            "The club is spending €6 million on the course and the clubhouse: new irrigation, new bunkers, and works in the clubhouse from January to June 2027. Before you pay, ask whether all 18 holes are open."
+          ]
+        },
+        {
+          "h": "If you are a beginner",
+          "p": [
+            "A 45-minute lesson costs €85 for one and €100 for two. There is also a beginners' clinic: five two-hour lessons with clubs, balls and a certificate of competence for €410 a person, for groups of two to eight.",
+            "To practise, there is a driving range with TrackMan and a short course of three holes."
+          ]
+        },
+        {
+          "h": "The monastery in the middle of the course",
+          "p": [
+            "The Monastery of the Holy Cross of Minthis gave the resort its name. The Paphos tourist board dates it to the 12th century, but the church you see today was built in 1740 and its icon screen was made in 1770. In 2002 the Bishopric of Paphos and the Department of Antiquities restored the church and the old buildings around it.",
+            "The name is linked to mint. The story goes that Greek monks, driven out under Frankish rule, hid the monastery's cross among mint bushes, and the Frankish monks found it and put it back in the church. The feast days are 1 August, 14 September and the third Sunday of Lent. If you do not play golf, ask at the clubhouse how to walk to it.",
+            "In October 2024 the account @engineerfpv posted an 80-second video without a single cut: a drone flies over the fairways, goes through the clubhouse and reaches the monastery. You will find it further down this page, with the photos."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "A drone flight in one shot: the fairways, the clubhouse and the monastery courtyard",
+        "DetDOlrJcon": "A visitor's walk along the fairways in October",
+        "DHvW63KNl-p": "The clubhouse and the course in the hills"
+      },
+      "photosText": "A drone flight over the course in one shot, the fairways in autumn and the clubhouse in the hills.",
+      "faq": [
+        {
+          "q": "Can I play at Minthis without a handicap certificate?",
+          "a": "Yes, from 11:30. The marshal looks at your first holes and can stop the round if you hold others up."
+        },
+        {
+          "q": "Is it cooler at Minthis in summer?",
+          "a": "Usually yes: the course is at about 550 metres. In July and August it is still better to start early or take the twilight rate."
+        },
+        {
+          "q": "Is a buggy compulsory at Minthis?",
+          "a": "No. You can walk with a trolley. A buggy costs €45."
+        }
+      ]
+    },
+    "el": {
+      "place": "Τσάδα, στους λόφους πάνω από την Πάφο",
+      "kicker": "Γήπεδο 18 οπών · Τσάδα",
+      "seoTitle": "Minthis Golf Club, Τσάδα: green fees, χάντικαπ, buggy",
+      "desc": "Minthis Golf Club πάνω από την Πάφο: green fees από 105 έως 160 €, πιστοποιητικό έως χάντικαπ 36, ώρες για όσους δεν έχουν, ενδυμασία, buggy και μπαστούνια.",
+      "lead": "Ένα από τα παλαιότερα γήπεδα της Κύπρου βρίσκεται σε υψόμετρο περίπου 550 μέτρων, γύρω από ένα μοναστήρι του 12ου αιώνα, οπότε το καλοκαίρι παίζετε με πιο δροσερό καιρό από ό,τι στα παράλια. Ζητά πιστοποιητικό χάντικαπ, αλλά έχει και συγκεκριμένες ώρες για όσους δεν έχουν.",
+      "kind": "Γήπεδο 18 οπών και γήπεδο εξάσκησης με τρεις οπές",
+      "hours": "Όλο τον χρόνο· εκκινήσεις κάθε 9 λεπτά",
+      "price": "18 οπές το 2027: 105 € τον χειμώνα και το καλοκαίρι, 160 € από τα μέσα Φεβρουαρίου έως τον Μάιο και από τα μέσα Σεπτεμβρίου έως τον Νοέμβριο.",
+      "need": {
+        "handicap": "Ισχύον πιστοποιητικό, έως 36 για άνδρες και γυναίκες. Με χάντικαπ από 37 έως 54, ή χωρίς πιστοποιητικό, κλείνετε από τις 11:30 και μετά. Ένας επόπτης (marshal) παρακολουθεί τις πρώτες οπές και μπορεί να σας στείλει στα μπροστινά tees ή να σταματήσει τον γύρο χωρίς επιστροφή χρημάτων.",
+        "book": "Online ή με email στο golf@minthisresort.com, με τα ονόματα και τα χάντικαπ όλων των παικτών. Σε ομάδες των δύο ή τριών μπορεί να προστεθούν κι άλλοι. Ο γύρος πληρώνεται ολόκληρος 14 μέρες πριν.",
+        "price": "105 ή 160 € για 18 οπές. Οι εννέα οπές μετά τις 14:00 κοστίζουν 55 ή 80 €, η απογευματινή τιμή (twilight) είναι 75 ή 85 € και οι νεαροί παίκτες κάτω των 18 πληρώνουν 45 ή 50 €.",
+        "wear": "Μπλούζα με γιακά ή ζιβάγκο· οι γυναίκες μπορούν να φορέσουν αμάνικη μόνο αν έχει γιακά. Κλασική βερμούδα ή παντελόνι. Όχι μπλε τζιν ούτε φόρμες. Παπούτσια γκολφ ή αθλητικά, χωρίς μεταλλικά καρφιά.",
+        "clubs": "Μία τσάντα για κάθε παίκτη, τα σετ δεν μοιράζονται. Το σετ προς ενοικίαση κοστίζει 45 €, το buggy 45 €, το καροτσάκι 10 έως 12 €, το ηλεκτρικό 20 €, και 24 μπαλάκια για το driving range 4 €. Για να οδηγήσετε buggy πρέπει να είστε άνω των 18 και να έχετε άδεια οδήγησης.",
+        "age": "Κάτω των 16 μόνο μαζί με ενήλικα. Η ακαδημία για παιδιά δέχεται ηλικίες από 5 έως 18 ετών.",
+        "cancel": "Δωρεάν έως 14 μέρες πριν από τον γύρο, ή έως 48 ώρες αν κλείσατε λιγότερο από δύο εβδομάδες νωρίτερα. Αν το γήπεδο κλείσει λόγω καιρού, παίρνετε κουπόνι."
+      },
+      "body": [
+        {
+          "h": "Το γήπεδο",
+          "p": [
+            "Το χάραξε ο Donald Steel το 1994 και αργότερα το ξαναέφτιαξαν οι Mackenzie & Ebert: par 72, 5.902 μέτρα, ανάμεσα σε οπωρώνες. Η πιο γνωστή οπή είναι η 15η, με το green της πάνω σε νησάκι.",
+            "Η λέσχη δίνει 6 εκατ. € για το γήπεδο και το clubhouse: νέο σύστημα άρδευσης, νέα bunkers και έργα στο clubhouse από τον Ιανουάριο έως τον Ιούνιο του 2027. Πριν πληρώσετε, ρωτήστε αν είναι ανοιχτές και οι 18 οπές."
+          ]
+        },
+        {
+          "h": "Αν είστε αρχάριοι",
+          "p": [
+            "Ένα μάθημα 45 λεπτών κοστίζει 85 € για ένα άτομο και 100 € για δύο. Υπάρχει και σειρά μαθημάτων για αρχάριους: πέντε δίωρα μαθήματα με μπαστούνια, μπαλάκια και βεβαίωση ικανότητας για 410 € το άτομο, σε ομάδες από δύο έως οκτώ.",
+            "Για εξάσκηση υπάρχει driving range με TrackMan και ένα μικρό γήπεδο με τρεις οπές."
+          ]
+        },
+        {
+          "h": "Το μοναστήρι στη μέση του γηπέδου",
+          "p": [
+            "Η Μονή Τιμίου Σταυρού της Μίνθης έδωσε το όνομά της στο θέρετρο. Σύμφωνα με τον φορέα τουρισμού της Πάφου ιδρύθηκε τον 12ο αιώνα, αλλά η σημερινή εκκλησία χτίστηκε το 1740 και το εικονοστάσι της έγινε το 1770. Το 2002 η Μητρόπολη Πάφου και το Τμήμα Αρχαιοτήτων συντήρησαν την εκκλησία και τα παλιά κτίσματα γύρω της.",
+            "Το όνομα συνδέεται με τη μέντα. Κατά την παράδοση, οι Έλληνες μοναχοί που έδιωξαν οι Φράγκοι έκρυψαν τον σταυρό του μοναστηριού μέσα σε μέντες, και οι Φράγκοι μοναχοί τον βρήκαν και τον γύρισαν στην εκκλησία. Το μοναστήρι γιορτάζει την 1η Αυγούστου, τη 14η Σεπτεμβρίου και την τρίτη Κυριακή της Σαρακοστής. Αν δεν παίζετε γκολφ, ρωτήστε στο clubhouse πώς θα πάτε ως εκεί.",
+            "Τον Οκτώβριο του 2024 ο λογαριασμός @engineerfpv ανέβασε ένα βίντεο 80 δευτερολέπτων χωρίς κανένα κόψιμο: ένα drone πετά πάνω από τα fairways, περνά μέσα από το clubhouse και φτάνει στο μοναστήρι. Θα το βρείτε πιο κάτω στη σελίδα, μαζί με τις φωτογραφίες."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Πτήση drone σε ένα πλάνο: τα fairways, το clubhouse και η αυλή του μοναστηριού",
+        "DetDOlrJcon": "Περίπατος ενός επισκέπτη στα fairways τον Οκτώβριο",
+        "DHvW63KNl-p": "Το clubhouse και το γήπεδο στους λόφους"
+      },
+      "photosText": "Πτήση drone πάνω από το γήπεδο σε ένα πλάνο, τα fairways το φθινόπωρο και το clubhouse στους λόφους.",
+      "faq": [
+        {
+          "q": "Μπορώ να παίξω στο Minthis χωρίς πιστοποιητικό χάντικαπ;",
+          "a": "Ναι, από τις 11:30 και μετά. Ο επόπτης βλέπει πώς παίζετε τις πρώτες οπές και μπορεί να σταματήσει τον γύρο αν καθυστερείτε τους άλλους."
+        },
+        {
+          "q": "Έχει πιο δροσιά στο Minthis το καλοκαίρι;",
+          "a": "Συνήθως ναι: το γήπεδο είναι σε υψόμετρο περίπου 550 μέτρων. Τον Ιούλιο και τον Αύγουστο είναι και πάλι καλύτερα να ξεκινάτε νωρίς ή να παίζετε με την απογευματινή τιμή."
+        },
+        {
+          "q": "Είναι υποχρεωτικό το buggy στο Minthis;",
+          "a": "Όχι. Μπορείτε να περπατήσετε με καροτσάκι. Το buggy κοστίζει 45 €."
+        }
+      ]
+    },
+    "ru": {
+      "place": "Цада, в холмах над Пафосом",
+      "kicker": "Поле на 18 лунок · Цада",
+      "seoTitle": "Minthis Golf Club, Цада: грин-фи, гандикап, прокат",
+      "desc": "Minthis Golf Club над Пафосом: грин-фи от 105 до 160 €, сертификат с гандикапом до 36, часы для игроков без него, дресс-код, прокат гольф-каров и клюшек.",
+      "lead": "Одно из старейших полей Кипра лежит на высоте около 550 метров, вокруг монастыря XII века, поэтому летом играть здесь прохладнее, чем на побережье. Клуб просит сертификат гандикапа, но для игроков без него есть отдельные часы.",
+      "kind": "Поле на 18 лунок и тренировочное поле на три лунки",
+      "hours": "Круглый год; старты каждые 9 минут",
+      "price": "18 лунок в 2027 году: 105 € зимой и летом, 160 € с середины февраля по май и с середины сентября по ноябрь.",
+      "need": {
+        "handicap": "Действующий сертификат, до 36 и для мужчин, и для женщин. С гандикапом от 37 до 54 или без сертификата можно бронировать с 11:30. На первых лунках за игрой следит маршал: он может перевести вас на передние ти или остановить раунд без возврата денег.",
+        "book": "Онлайн или по почте golf@minthisresort.com, с именами и гандикапами всех игроков. К двоим или троим могут присоединить других. Раунд оплачивают полностью за 14 дней.",
+        "price": "105 или 160 € за 18 лунок. Девять лунок после 14:00 стоят 55 или 80 €, вечерний тариф 75 или 85 €, юниоры до 18 лет платят 45 или 50 €.",
+        "wear": "Верх с воротником или высоким горлом; женщинам без рукавов можно, только если есть воротник. Шорты или брюки классического кроя. Без синих джинсов и спортивных костюмов. Обувь для гольфа или кроссовки, без металлических шипов.",
+        "clubs": "У каждого игрока своя сумка, один набор на двоих не разрешают. Прокатный набор стоит 45 €, гольф-кар 45 €, тележка от 10 до 12 €, электрическая 20 €, 24 мяча для рейнджа 4 €. Водителю гольф-кара должно быть больше 18 лет, и нужны водительские права.",
+        "age": "До 16 лет только со взрослым. В юниорскую академию берут детей от 5 до 18 лет.",
+        "cancel": "Бесплатно не позже чем за 14 дней до раунда или за 48 часов, если вы бронировали меньше чем за две недели. Если поле закроют из-за погоды, дадут ваучер."
+      },
+      "body": [
+        {
+          "h": "Поле",
+          "p": [
+            "Поле в 1994 году спроектировал Donald Steel, позже его перестроили Mackenzie & Ebert: пар 72, 5902 метра, вокруг фруктовые сады. Самая известная лунка — 15-я, её грин стоит на острове.",
+            "Клуб вкладывает 6 млн € в поле и клубный дом: новая система полива, новые бункеры, а с января по июнь 2027 года ещё и работы в клубном доме. До оплаты спросите, открыты ли все 18 лунок."
+          ]
+        },
+        {
+          "h": "Если вы новичок",
+          "p": [
+            "Урок на 45 минут стоит 85 € для одного и 100 € для двоих. Есть и курс для начинающих: пять двухчасовых занятий с клюшками, мячами и свидетельством о навыках игры за 410 € с человека, в группах от двух до восьми человек.",
+            "Для тренировок есть драйвинг-рейндж с TrackMan и короткое поле на три лунки."
+          ]
+        },
+        {
+          "h": "Монастырь посреди поля",
+          "p": [
+            "Монастырь Честного Креста Минтис (Timios Stavros Minthis) дал курорту имя. По данным туристического офиса Пафоса, его основали в XII веке, но нынешнюю церковь построили в 1740 году, а иконостас сделали в 1770-м. В 2002 году Пафосская митрополия и Департамент древностей отреставрировали церковь и старые постройки вокруг неё.",
+            "Название связывают с мятой. По преданию, греческие монахи, которых изгнали при франках, спрятали крест монастыря в кустах мяты, а франкские монахи нашли его и вернули в церковь. Праздники монастыря — 1 августа, 14 сентября и третье воскресенье Великого поста. Если вы не играете в гольф, спросите в клубном доме, как к нему пройти.",
+            "В октябре 2024 года аккаунт @engineerfpv выложил видео на 80 секунд без единой склейки: дрон летит над фервеями, проносится сквозь клубный дом и добирается до монастыря. Видео — ниже на этой странице, рядом с фото."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Полёт дрона одним кадром: фервеи, клубный дом и двор монастыря",
+        "DetDOlrJcon": "Прогулка гостя по фервеям в октябре",
+        "DHvW63KNl-p": "Клубный дом и поле в холмах"
+      },
+      "photosText": "Полёт дрона над полем одним кадром, фервеи осенью и клубный дом в холмах.",
+      "faq": [
+        {
+          "q": "Можно ли играть в Minthis без сертификата гандикапа?",
+          "a": "Да, с 11:30. Маршал смотрит, как вы играете первые лунки, и может остановить раунд, если вы задерживаете других."
+        },
+        {
+          "q": "Прохладнее ли в Minthis летом?",
+          "a": "Обычно да: поле лежит на высоте около 550 метров. Но в июле и августе всё равно лучше начинать рано или играть по вечернему тарифу."
+        },
+        {
+          "q": "Обязателен ли гольф-кар в Minthis?",
+          "a": "Нет. Можно идти пешком с тележкой. Гольф-кар стоит 45 €."
+        }
+      ]
+    },
+    "he": {
+      "place": "צאדה, בגבעות שמעל פאפוס",
+      "kicker": "מגרש של 18 גומות · צאדה",
+      "seoTitle": "Minthis Golf Club, צאדה: גרין פי, הנדיקפ והשכרה",
+      "desc": "Minthis Golf Club מעל פאפוס: גרין פי של €105 עד €160, תעודה להנדיקפ של עד 36, שעות לשחקנים בלי תעודה, קוד לבוש, השכרת באגי ומקלות.",
+      "lead": "אחד המגרשים הוותיקים בקפריסין נמצא בגובה של כ־550 מטר, סביב מנזר מהמאה ה־12, ולכן בקיץ משחקים כאן במזג אוויר קריר יותר מאשר בחוף. המועדון מבקש תעודת הנדיקפ, אבל יש בו גם שעות קבועות לשחקנים שאין להם תעודה.",
+      "kind": "מגרש של 18 גומות ומגרש אימונים של שלוש גומות",
+      "hours": "כל השנה; קבוצה יוצאת כל 9 דקות",
+      "price": "18 גומות ב־2027: €105 בחורף ובקיץ, €160 מאמצע פברואר עד מאי ומאמצע ספטמבר עד נובמבר.",
+      "need": {
+        "handicap": "תעודה בתוקף, עד 36 לגברים ולנשים. עם הנדיקפ של 37 עד 54, או בלי תעודה, אפשר להזמין משעה 11:30. מרשל, איש הצוות שמשגיח על המגרש, עוקב אחרי הגומות הראשונות ויכול להעביר אתכם לעמדות הפתיחה הקדמיות או לסיים את הסיבוב בלי החזר.",
+        "book": "באינטרנט או באימייל golf@minthisresort.com, עם השמות וההנדיקפ של כל השחקנים. לזוגות ולשלישיות יכולים להצטרף שחקנים אחרים. את כל הסכום משלמים 14 ימים מראש.",
+        "price": "€105 או €160 ל־18 גומות. תשע גומות אחרי 14:00 עולות €55 או €80, מחיר הטווילייט (התחלה מאוחרת) הוא €75 או €85, ובני נוער מתחת לגיל 18 משלמים €45 או €50.",
+        "wear": "חולצה עם צווארון רגיל או צווארון גולף; נשים יכולות לוותר על שרוולים רק אם יש צווארון. מכנסיים מחויטים, קצרים או ארוכים. בלי ג'ינס כחול ובלי טרנינג. נעלי גולף או נעלי ספורט, בלי ספייקים ממתכת.",
+        "clubs": "תיק אחד לכל שחקן, ולא חולקים סטים. סט שכור עולה €45, באגי €45, עגלת תיק (טרולי) €10 עד €12, עגלה חשמלית €20, ו־24 כדורי אימון €4. כדי לנהוג בבאגי צריך להיות מעל גיל 18 ועם רישיון נהיגה.",
+        "age": "מתחת לגיל 16 רק עם מבוגר. אקדמיית הנוער מקבלת ילדים מגיל 5 עד 18.",
+        "cancel": "חינם עד 14 ימים לפני הסיבוב, או עד 48 שעות לפני אם הזמנתם פחות משבועיים מראש. אם המגרש נסגר בגלל מזג האוויר, מקבלים שובר."
+      },
+      "body": [
+        {
+          "h": "המגרש",
+          "p": [
+            "תכנן אותו Donald Steel בשנת 1994, ומאוחר יותר משרד Mackenzie & Ebert בנה אותו מחדש: פאר 72, אורך של 5,902 מטר, בין מטעי פרי. הגומה המוכרת ביותר היא גומה 15, שהגרין שלה נמצא על אי.",
+            "המועדון משקיע €6 מיליון במגרש ובמבנה המועדון: מערכת השקיה חדשה, בורות חול חדשים ועבודות במבנה המועדון מינואר עד יוני 2027. לפני שמשלמים כדאי לשאול אם כל 18 הגומות פתוחות."
+          ]
+        },
+        {
+          "h": "אם אתם מתחילים",
+          "p": [
+            "שיעור של 45 דקות עולה €85 לאדם אחד ו־€100 לשניים. יש גם קורס למתחילים: חמישה שיעורים של שעתיים, עם מקלות, כדורים ותעודת כשירות, ב־€410 לאדם, לקבוצות של שניים עד שמונה.",
+            "להתאמן אפשר במטווח גולף עם TrackMan ובמגרש קצר של שלוש גומות."
+          ]
+        },
+        {
+          "h": "המנזר שבאמצע המגרש",
+          "p": [
+            "מנזר הצלב הקדוש של מינתיס (Timios Stavros Minthis) נתן לריזורט את שמו. לפי לשכת התיירות של פאפוס הוא נוסד במאה ה־12, אבל הכנסייה שרואים היום נבנתה ב־1740, ומחיצת האיקונות שלה נעשתה ב־1770. ב־2002 שיפצו הבישופות של פאפוס ומחלקת העתיקות את הכנסייה ואת המבנים הישנים שסביבה.",
+            "השם קשור לנענע. לפי המסורת, נזירים יוונים שגורשו בימי השלטון הפרנקי הסתירו את צלב המנזר בין שיחי נענע, והנזירים הפרנקים מצאו אותו והחזירו אותו לכנסייה. ימי החג של המנזר הם 1 באוגוסט, 14 בספטמבר ויום ראשון השלישי של הצום הגדול. אם אינכם משחקים גולף, שאלו במבנה המועדון איך מגיעים אליו.",
+            "באוקטובר 2024 פרסם החשבון ⁦@engineerfpv⁩ סרטון של 80 שניות בלי אף חיתוך: רחפן טס מעל מסלולי הדשא, עובר דרך מבנה המועדון ומגיע אל המנזר. הסרטון נמצא בהמשך העמוד, יחד עם התמונות."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "טיסת רחפן בצילום אחד: מסלולי הדשא, מבנה המועדון וחצר המנזר",
+        "DetDOlrJcon": "הליכה של מבקר לאורך מסלולי הדשא באוקטובר",
+        "DHvW63KNl-p": "מבנה המועדון והמגרש בגבעות"
+      },
+      "photosText": "טיסת רחפן מעל המגרש בצילום אחד, מסלולי הדשא בסתיו ומבנה המועדון בגבעות.",
+      "faq": [
+        {
+          "q": "אפשר לשחק ב־Minthis בלי תעודת הנדיקפ?",
+          "a": "כן, משעה 11:30. המרשל מסתכל על הגומות הראשונות שלכם ויכול לעצור את הסיבוב אם אתם מעכבים אחרים."
+        },
+        {
+          "q": "קריר יותר ב־Minthis בקיץ?",
+          "a": "בדרך כלל כן: המגרש נמצא בגובה של כ־550 מטר. ביולי ובאוגוסט בכל זאת עדיף להתחיל מוקדם או לבחור במחיר הטווילייט."
+        },
+        {
+          "q": "חייבים לקחת באגי ב־Minthis?",
+          "a": "לא. אפשר ללכת ברגל עם עגלת תיק. באגי עולה €45."
+        }
+      ]
+    },
+    "pl": {
+      "place": "Tsada, na wzgórzach nad Pafos",
+      "kicker": "Pole 18-dołkowe · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada: green fee, handicap, wynajem",
+      "desc": "Minthis Golf Club nad Pafos: green fee 105–160 €, certyfikat z handicapem do 36, godziny dla graczy bez certyfikatu, dress code, wynajem buggy i kijów.",
+      "lead": "Jedno z najstarszych pól na Cyprze leży na wysokości około 550 metrów, wokół klasztoru z XII wieku, więc latem gra się tu w niższej temperaturze niż na wybrzeżu. Klub wymaga certyfikatu handicapowego, ale ma też wyznaczone godziny dla osób, które go nie mają.",
+      "kind": "Pole 18-dołkowe i trzydołkowe pole treningowe",
+      "hours": "Cały rok; starty co 9 minut",
+      "price": "18 dołków w 2027 roku: 105 € zimą i latem, 160 € od połowy lutego do maja i od połowy września do listopada.",
+      "need": {
+        "handicap": "Aktualny certyfikat z handicapem do 36, dla mężczyzn i kobiet. Z handicapem od 37 do 54 albo bez certyfikatu możesz rezerwować start od 11:30. Marshal, czyli opiekun pola, obserwuje pierwsze dołki i może przenieść cię na przednie tee, bliżej dołka, albo zakończyć rundę bez zwrotu pieniędzy.",
+        "book": "Online lub e-mailem na adres golf@minthisresort.com, z nazwiskami i handicapami wszystkich graczy. Do par i trójek mogą dołączyć inni. Całą kwotę płaci się 14 dni przed rundą.",
+        "price": "105 lub 160 € za 18 dołków. Dziewięć dołków po 14:00 kosztuje 55 lub 80 €, stawka twilight to 75 lub 85 €, juniorzy poniżej 18 lat płacą 45 lub 50 €.",
+        "wear": "Koszulka z kołnierzykiem lub z golfem pod szyję; kobiety mogą grać bez rękawów tylko wtedy, gdy koszulka ma kołnierzyk. Szorty lub spodnie o klasycznym kroju. Bez niebieskiego dżinsu i dresów. Buty do golfa lub sportowe, bez metalowych kolców.",
+        "clubs": "Jedna torba na gracza, zestawów się nie dzieli. Zestaw z wypożyczalni kosztuje 45 €, buggy 45 €, wózek na kije 10–12 €, elektryczny 20 €, 24 piłki treningowe 4 €. Żeby prowadzić buggy, trzeba mieć ponad 18 lat i prawo jazdy.",
+        "age": "Poniżej 16 lat tylko z osobą dorosłą. Akademia juniorów przyjmuje dzieci od 5 do 18 lat.",
+        "cancel": "Bezpłatnie do 14 dni przed rundą albo do 48 godzin, jeśli rezerwujesz na mniej niż dwa tygodnie przed grą. Jeśli pole zostanie zamknięte z powodu pogody, dostaniesz voucher."
+      },
+      "body": [
+        {
+          "h": "Pole",
+          "p": [
+            "Pole wytyczył w 1994 roku Donald Steel, a później przebudowało je biuro Mackenzie & Ebert: par 72, 5902 metry, wśród sadów owocowych. Najbardziej znany jest dołek nr 15 z greenem na wyspie.",
+            "Klub wydaje 6 mln € na pole i budynek klubowy: nowe nawadnianie, nowe bunkry i prace w budynku klubowym od stycznia do czerwca 2027 roku. Zanim zapłacisz, zapytaj, czy wszystkie 18 dołków jest otwartych."
+          ]
+        },
+        {
+          "h": "Jeśli dopiero zaczynasz",
+          "p": [
+            "Lekcja trwa 45 minut i kosztuje 85 € dla jednej osoby i 100 € dla dwóch. Jest też kurs dla początkujących: pięć dwugodzinnych lekcji z kijami, piłkami i zaświadczeniem o umiejętnościach za 410 € od osoby, w grupach od dwóch do ośmiu osób.",
+            "Poćwiczysz na driving range z systemem TrackMan i na krótkim polu z trzema dołkami."
+          ]
+        },
+        {
+          "h": "Klasztor pośrodku pola",
+          "p": [
+            "Klasztor Świętego Krzyża w Minthis (Timios Stavros Minthis) dał nazwę całemu ośrodkowi. Według organizacji turystycznej Pafos założono go w XII wieku, ale dzisiejszy kościół zbudowano w 1740 roku, a jego ikonostas powstał w 1770. W 2002 roku metropolia Pafos i Departament Starożytności odnowiły kościół i stare zabudowania wokół niego.",
+            "Nazwę łączy się z miętą. Według legendy greccy mnisi, wygnani za panowania Franków, ukryli klasztorny krzyż w krzakach mięty, a frankijscy mnisi znaleźli go i odnieśli do kościoła. Święta klasztoru przypadają 1 sierpnia, 14 września i w trzecią niedzielę Wielkiego Postu. Jeśli nie grasz w golfa, zapytaj w budynku klubowym, jak tam dojść.",
+            "W październiku 2024 roku konto @engineerfpv opublikowało 80-sekundowy film nagrany jednym ujęciem: dron leci nad fairwayami, przelatuje przez budynek klubowy i dociera do klasztoru. Film jest niżej na tej stronie, razem ze zdjęciami."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Lot drona w jednym ujęciu: fairwaye, budynek klubowy i dziedziniec klasztoru",
+        "DetDOlrJcon": "Spacer gościa wzdłuż fairwayów w październiku",
+        "DHvW63KNl-p": "Budynek klubowy i pole na wzgórzach"
+      },
+      "photosText": "Lot drona nad polem w jednym ujęciu, fairwaye jesienią i budynek klubowy wśród wzgórz.",
+      "faq": [
+        {
+          "q": "Czy w Minthis można grać bez certyfikatu handicapowego?",
+          "a": "Tak, od 11:30. Marshal obserwuje twoje pierwsze dołki i może przerwać rundę, jeśli wstrzymujesz innych."
+        },
+        {
+          "q": "Czy latem w Minthis jest chłodniej?",
+          "a": "Zwykle tak: pole leży na wysokości około 550 metrów. W lipcu i sierpniu i tak lepiej zacząć wcześnie albo wybrać stawkę twilight."
+        },
+        {
+          "q": "Czy w Minthis buggy jest obowiązkowe?",
+          "a": "Nie. Możesz iść pieszo z wózkiem na kije. Buggy kosztuje 45 €."
+        }
+      ]
+    },
+    "de": {
+      "place": "Tsada, in den Hügeln oberhalb von Paphos",
+      "kicker": "18-Loch-Platz · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada: Greenfees, Handicap, Verleih",
+      "desc": "Minthis Golf Club oberhalb von Paphos: Greenfees von 105 bis 160 €, Nachweis bis Handicap 36, Zeiten für Spieler ohne Nachweis, Dresscode und Verleih.",
+      "lead": "Einer der ältesten Golfplätze Zyperns liegt auf etwa 550 Metern Höhe rund um ein Kloster aus dem 12. Jahrhundert, im Sommer spielt es sich hier deshalb kühler als an der Küste. Er verlangt einen Handicap-Nachweis, hat aber auch feste Zeiten für Spieler, die keinen haben.",
+      "kind": "18-Loch-Platz und ein Übungsplatz mit drei Löchern",
+      "hours": "Ganzjährig; Startzeiten alle 9 Minuten",
+      "price": "18 Löcher 2027: 105 € im Winter und Sommer, 160 € von Mitte Februar bis Mai und von Mitte September bis November.",
+      "need": {
+        "handicap": "Ein aktueller Nachweis, höchstens 36 für Herren und Damen. Mit einem Handicap von 37 bis 54 oder ohne Nachweis kann man ab 11:30 Uhr buchen. Ein Marshal, die Platzaufsicht, beobachtet die ersten Löcher und kann Spieler auf die vorderen Abschläge schicken oder die Runde ohne Erstattung beenden.",
+        "book": "Online oder per E-Mail an golf@minthisresort.com, mit Namen und Handicaps aller Spieler. Zu Zweier- und Dreiergruppen können andere Spieler dazukommen. Die Runde ist 14 Tage vorher vollständig zu bezahlen.",
+        "price": "105 oder 160 € für 18 Löcher. Neun Löcher nach 14 Uhr kosten 55 oder 80 €, der Twilight-Tarif beträgt 75 oder 85 €, Junioren unter 18 zahlen 45 oder 50 €.",
+        "wear": "Oberteil mit Kragen oder Rollkragen; Damen dürfen nur dann ohne Ärmel spielen, wenn ein Kragen da ist. Stoffshorts oder Stoffhose. Kein blauer Jeansstoff, keine Trainingsanzüge. Golfschuhe oder Turnschuhe, keine Metallspikes.",
+        "clubs": "Ein Bag pro Spieler, Schläger werden nicht geteilt. Ein Leihset kostet 45 €, ein Golfcart 45 €, ein Trolley 10 bis 12 €, ein Elektrotrolley 20 €, 24 Rangebälle 4 €. Wer das Golfcart fährt, muss über 18 sein und einen Führerschein haben.",
+        "age": "Unter 16 nur mit einem Erwachsenen. Die Juniorenakademie nimmt Kinder und Jugendliche von 5 bis 18 Jahren auf.",
+        "cancel": "Kostenlos bis 14 Tage vor der Runde, oder bis 48 Stunden, wenn man weniger als zwei Wochen vorher gebucht hat. Muss der Platz wegen des Wetters schließen, gibt es einen Gutschein."
+      },
+      "body": [
+        {
+          "h": "Der Platz",
+          "p": [
+            "Donald Steel hat ihn 1994 angelegt, Mackenzie & Ebert haben ihn später umgebaut: Par 72, 5.902 Meter, zwischen Obstgärten. Das bekannteste Loch ist die 15 mit ihrem Inselgrün.",
+            "Der Club steckt 6 Millionen € in den Platz und das Clubhaus: neue Bewässerung, neue Bunker und von Januar bis Juni 2027 Arbeiten im Clubhaus. Vor dem Bezahlen nachfragen, ob alle 18 Löcher geöffnet sind."
+          ]
+        },
+        {
+          "h": "Für Einsteiger",
+          "p": [
+            "45 Minuten Unterricht kosten 85 € für eine Person und 100 € für zwei. Außerdem gibt es einen Einsteigerkurs: fünf Einheiten zu je zwei Stunden, mit Schlägern, Bällen und einem Befähigungsnachweis, für 410 € pro Person, in Gruppen von zwei bis acht.",
+            "Zum Üben gibt es eine Driving Range mit TrackMan und einen Kurzplatz mit drei Löchern."
+          ]
+        },
+        {
+          "h": "Das Kloster mitten auf dem Platz",
+          "p": [
+            "Das Kloster des Heiligen Kreuzes von Minthis (Timios Stavros Minthis) gab dem Resort seinen Namen. Laut dem Tourismusverband Paphos stammt es aus dem 12. Jahrhundert, die heutige Kirche wurde aber 1740 gebaut und ihre Ikonenwand 1770 geschaffen. 2002 restaurierten das Bistum Paphos und die Antikenverwaltung die Kirche und die alten Gebäude ringsum.",
+            "Der Name wird mit Minze verbunden. Der Legende nach versteckten griechische Mönche, die unter fränkischer Herrschaft vertrieben wurden, das Kreuz des Klosters zwischen Minzsträuchern. Die fränkischen Mönche fanden es und brachten es in die Kirche zurück. Gefeiert wird am 1. August, am 14. September und am dritten Sonntag der Fastenzeit. Wer nicht Golf spielt, fragt im Clubhaus nach dem Weg.",
+            "Im Oktober 2024 veröffentlichte der Account @engineerfpv ein 80 Sekunden langes Video ohne einen einzigen Schnitt: Eine Drohne fliegt über die Fairways, durch das Clubhaus hindurch und bis zum Kloster. Es steht weiter unten auf dieser Seite bei den Fotos."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Drohnenflug ohne Schnitt: die Fairways, das Clubhaus und der Klosterhof",
+        "DetDOlrJcon": "Spaziergang eines Besuchers über die Fairways im Oktober",
+        "DHvW63KNl-p": "Das Clubhaus und der Platz in den Hügeln"
+      },
+      "photosText": "Ein Drohnenflug ohne Schnitt über den Platz, die Fairways im Herbst und das Clubhaus in den Hügeln.",
+      "faq": [
+        {
+          "q": "Kann man in Minthis ohne Handicap-Nachweis spielen?",
+          "a": "Ja, ab 11:30 Uhr. Der Marshal schaut sich die ersten Löcher an und kann die Runde abbrechen, wenn man andere aufhält."
+        },
+        {
+          "q": "Ist es in Minthis im Sommer kühler?",
+          "a": "Meistens ja: Der Platz liegt auf etwa 550 Metern. Im Juli und August ist es trotzdem besser, früh zu starten oder den Twilight-Tarif zu nehmen."
+        },
+        {
+          "q": "Ist ein Golfcart in Minthis Pflicht?",
+          "a": "Nein. Man kann mit einem Trolley zu Fuß gehen. Ein Golfcart kostet 45 €."
+        }
+      ]
+    },
+    "sv": {
+      "place": "Tsada, i kullarna ovanför Pafos",
+      "kicker": "18-hålsbana · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada: greenfee, handicap, uthyrning",
+      "desc": "Minthis Golf Club ovanför Pafos: greenfee 105 till 160 €, intyg upp till handicap 36, tider för spelare utan intyg, klädkod, golfbil och hyrklubbor.",
+      "lead": "En av Cyperns äldsta golfbanor ligger på ungefär 550 meters höjd runt ett kloster från 1100-talet, så sommarrundorna är svalare här än vid kusten. Den kräver handicapintyg, men har också bestämda tider för spelare som inte har något.",
+      "kind": "18-hålsbana och en övningsbana med tre hål",
+      "hours": "Året runt; starttider var 9:e minut",
+      "price": "18 hål 2027: 105 € på vintern och sommaren, 160 € från mitten av februari till maj och från mitten av september till november.",
+      "need": {
+        "handicap": "Ett aktuellt intyg, högst 36 för både herrar och damer. Med handicap 37 till 54, eller utan intyg, kan du boka från kl. 11.30. En banvärd (marshal) tittar på de första hålen och kan flytta dig till främre tee eller avbryta rundan utan återbetalning.",
+        "book": "Online eller via mejl till golf@minthisresort.com, med alla spelares namn och handicap. Är ni två eller tre kan andra spelare få spela med er. Hela rundan betalas 14 dagar i förväg.",
+        "price": "105 eller 160 € för 18 hål. Nio hål efter kl. 14 kostar 55 eller 80 €, twilightpriset är 75 eller 85 € och juniorer under 18 år betalar 45 eller 50 €.",
+        "wear": "Tröja med krage eller polokrage; damer får spela utan ärmar bara om det finns en krage. Propra shorts eller långbyxor. Inget blått jeanstyg och inga träningsoveraller. Golfskor eller sneakers, inga metallspikar.",
+        "clubs": "En bag per spelare, ni får inte dela på ett set. Ett hyrset kostar 45 €, en golfbil 45 €, en golfvagn 10 till 12 €, en elvagn 20 € och 24 rangebollar 4 €. För att köra golfbil måste du vara över 18 och ha körkort.",
+        "age": "Under 16 år bara med en vuxen. Juniorakademin tar emot barn och ungdomar från 5 till 18 år.",
+        "cancel": "Gratis fram till 14 dagar före rundan, eller 48 timmar om du bokade mindre än två veckor i förväg. Om vädret stänger banan får du ett tillgodokvitto."
+      },
+      "body": [
+        {
+          "h": "Banan",
+          "p": [
+            "Donald Steel anlade den 1994, och Mackenzie & Ebert byggde senare om den: par 72, 5 902 meter, bland fruktodlingar. Mest känt är hål 15, där greenen ligger på en ö.",
+            "Klubben lägger 6 miljoner euro på banan och klubbhuset: ny bevattning, nya bunkrar och arbeten i klubbhuset från januari till juni 2027. Fråga om alla 18 hål är öppna innan du betalar."
+          ]
+        },
+        {
+          "h": "För nybörjare",
+          "p": [
+            "En lektion på 45 minuter kostar 85 € för en person och 100 € för två. Det finns också en nybörjarkurs: fem lektioner på två timmar med klubbor, bollar och ett kompetensintyg för 410 € per person, i grupper på två till åtta.",
+            "För träning finns en driving range med TrackMan och en kort bana med tre hål."
+          ]
+        },
+        {
+          "h": "Klostret mitt på banan",
+          "p": [
+            "Heliga korsets kloster i Minthis (Timios Stavros Minthis) har gett resorten dess namn. Enligt turistbyrån i Pafos grundades det på 1100-talet, men kyrkan som står där i dag byggdes 1740 och ikonväggen gjordes 1770. År 2002 restaurerade Pafos stift och antikvitetsmyndigheten kyrkan och de gamla byggnaderna runt den.",
+            "Namnet kopplas till mynta. Enligt sägnen gömde grekiska munkar, som drevs bort under frankernas styre, klostrets kors bland myntabuskar. De frankiska munkarna hittade det och satte tillbaka det i kyrkan. Klostret firar den 1 augusti, den 14 september och den tredje söndagen i fastan. Spelar du inte golf, fråga i klubbhuset hur du går dit.",
+            "I oktober 2024 lade kontot @engineerfpv ut en 80 sekunder lång film utan ett enda klipp: en drönare flyger över fairways, rakt igenom klubbhuset och fram till klostret. Filmen finns längre ner på sidan, bland bilderna."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "En drönarflygning utan klipp: fairways, klubbhuset och klostergården",
+        "DetDOlrJcon": "En besökares promenad längs fairways i oktober",
+        "DHvW63KNl-p": "Klubbhuset och banan bland kullarna"
+      },
+      "photosText": "En drönarflygning utan klipp över banan, fairways på hösten och klubbhuset bland kullarna.",
+      "faq": [
+        {
+          "q": "Kan jag spela på Minthis utan handicapintyg?",
+          "a": "Ja, från kl. 11.30. Banvärden tittar på dina första hål och kan avbryta rundan om du uppehåller andra."
+        },
+        {
+          "q": "Är det svalare på Minthis på sommaren?",
+          "a": "Oftast ja: banan ligger på ungefär 550 meters höjd. I juli och augusti är det ändå bäst att börja tidigt eller välja twilightpriset."
+        },
+        {
+          "q": "Är golfbil obligatorisk på Minthis?",
+          "a": "Nej. Du kan gå med golfvagn. En golfbil kostar 45 €."
+        }
+      ]
+    },
+    "ro": {
+      "place": "Tsada, pe dealurile de deasupra orașului Paphos",
+      "kicker": "Teren cu 18 găuri · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada: green fee, handicap, închirieri",
+      "desc": "Minthis Golf Club, deasupra orașului Paphos: green fee 105–160 €, certificat până la handicap 36, ore pentru cei fără certificat, ținută, buggy și crose.",
+      "lead": "Unul dintre cele mai vechi terenuri din Cipru se află la circa 550 de metri altitudine, în jurul unei mănăstiri din secolul al XII-lea, așa că vara se joacă mai la răcoare decât pe coastă. Cere certificat de handicap, dar are și ore stabilite pentru jucătorii care nu au unul.",
+      "kind": "Teren cu 18 găuri și teren mic de antrenament cu trei găuri",
+      "hours": "Tot anul; start la fiecare 9 minute",
+      "price": "18 găuri în 2027: 105 € iarna și vara, 160 € de la mijlocul lui februarie până în mai și de la mijlocul lui septembrie până în noiembrie.",
+      "need": {
+        "handicap": "Un certificat valabil, cu un handicap de cel mult 36 atât pentru bărbați, cât și pentru femei. Cu un handicap de la 37 la 54 sau fără certificat, poți rezerva de la 11:30. Un supraveghetor de teren (marshal) urmărește primele găuri și te poate trimite la tee-urile din față sau poate opri runda, fără banii înapoi.",
+        "book": "Online sau prin e-mail la golf@minthisresort.com, cu numele și handicapul tuturor jucătorilor. La grupurile de doi sau trei se pot alătura alți jucători. Runda se plătește integral cu 14 zile înainte.",
+        "price": "105 sau 160 € pentru 18 găuri. Nouă găuri după ora 14:00 costă 55 sau 80 €, tariful twilight, pentru startul târziu, e de 75 sau 85 €, iar juniorii sub 18 ani plătesc 45 sau 50 €.",
+        "wear": "Tricou polo, cămașă cu guler sau bluză pe gât. Femeile pot purta un model fără mâneci doar dacă are guler. Pantaloni scurți sau lungi cu croială clasică. Fără denim albastru sau trening. Pantofi de golf sau pantofi sport, fără crampoane metalice.",
+        "clubs": "O geantă pentru fiecare jucător, seturile nu se împart. Un set închiriat costă 45 €, un buggy 45 €, un cărucior 10–12 €, unul electric 20 €, 24 de mingi pentru driving range 4 €. Ca să conduci un buggy, trebuie să ai peste 18 ani și permis de conducere.",
+        "age": "Copiii sub 16 ani, doar cu un adult. Academia de juniori primește copii de la 5 la 18 ani.",
+        "cancel": "Gratuit până cu 14 zile înainte de rundă sau cu 48 de ore, dacă ai rezervat cu mai puțin de două săptămâni înainte. Dacă terenul se închide din cauza vremii, primești un voucher."
+      },
+      "body": [
+        {
+          "h": "Terenul",
+          "p": [
+            "Donald Steel l-a trasat în 1994, iar Mackenzie & Ebert l-au refăcut mai târziu: par 72, 5.902 metri, printre livezi. Cea mai cunoscută e gaura a 15-a, cu green-ul pe o insulă.",
+            "Clubul investește 6 milioane de euro în teren și în clubhouse: irigații noi, bunkere noi și lucrări la clubhouse din ianuarie până în iunie 2027. Înainte să plătești, întreabă dacă sunt deschise toate cele 18 găuri."
+          ]
+        },
+        {
+          "h": "Dacă ești la început",
+          "p": [
+            "O lecție de 45 de minute costă 85 € pentru o persoană și 100 € pentru două. Există și un curs pentru începători: cinci lecții de câte două ore, cu crose, mingi și un certificat de competență, la 410 € de persoană, în grupuri de la doi la opt.",
+            "Pentru exersat sunt un driving range cu TrackMan și un teren mic cu trei găuri."
+          ]
+        },
+        {
+          "h": "Mănăstirea din mijlocul terenului",
+          "p": [
+            "Mănăstirea Sfintei Cruci din Minthis (Timios Stavros Minthis) a dat numele resortului. Potrivit biroului de turism din Paphos, a fost întemeiată în secolul al XII-lea, dar biserica de azi a fost construită în 1740, iar iconostasul ei e din 1770. În 2002, Mitropolia de Paphos și Departamentul de Antichități au restaurat biserica și clădirile vechi din jur.",
+            "Numele e legat de mentă. Legenda spune că niște călugări greci, alungați în timpul stăpânirii francilor, au ascuns crucea mănăstirii printre tufe de mentă, iar călugării franci au găsit-o și au dus-o înapoi în biserică. Hramul se ține pe 1 august, pe 14 septembrie și în a treia duminică din Postul Mare. Dacă nu joci golf, întreabă la clubhouse cum ajungi la ea.",
+            "În octombrie 2024, contul @engineerfpv a publicat un film de 80 de secunde fără nicio tăietură: o dronă zboară peste fairway-uri, trece prin clubhouse și ajunge la mănăstire. Îl găsești mai jos pe pagină, lângă fotografii."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Zbor cu drona într-un singur cadru: fairway-urile, clubhouse-ul și curtea mănăstirii",
+        "DetDOlrJcon": "Plimbarea unui vizitator de-a lungul fairway-urilor, în octombrie",
+        "DHvW63KNl-p": "Clubhouse-ul și terenul, între dealuri"
+      },
+      "photosText": "Un zbor cu drona peste teren într-un singur cadru, fairway-urile toamna și clubhouse-ul dintre dealuri.",
+      "faq": [
+        {
+          "q": "Pot juca la Minthis fără certificat de handicap?",
+          "a": "Da, de la 11:30. Supraveghetorul de teren se uită la primele tale găuri și poate opri runda dacă îi ții pe loc pe ceilalți."
+        },
+        {
+          "q": "E mai răcoare la Minthis vara?",
+          "a": "De obicei da: terenul e la circa 550 de metri altitudine. În iulie și august tot e mai bine să pornești devreme sau să alegi tariful twilight."
+        },
+        {
+          "q": "E obligatoriu buggy-ul la Minthis?",
+          "a": "Nu. Poți merge pe jos cu un cărucior. Un buggy costă 45 €."
+        }
+      ]
+    },
+    "fr": {
+      "place": "Tsada, dans les collines au-dessus de Paphos",
+      "kicker": "Parcours de 18 trous · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada : green fees, index et location",
+      "desc": "Minthis Golf Club au-dessus de Paphos : green fees de 105 à 160 €, certificat jusqu'à l'index 36, horaires pour jouer sans certificat, tenue et location.",
+      "lead": "L'un des plus anciens parcours de Chypre se trouve à environ 550 mètres d'altitude, autour d'un monastère du XIIe siècle. En été, on y joue donc plus au frais que sur la côte. Il demande un certificat d'index, mais il a aussi des horaires prévus pour les joueurs qui n'en ont pas.",
+      "kind": "Parcours de 18 trous et petit parcours d'entraînement de trois trous",
+      "hours": "Toute l'année ; un départ toutes les 9 minutes",
+      "price": "18 trous en 2027 : 105 € en hiver et en été, 160 € de mi-février à mai et de mi-septembre à novembre.",
+      "need": {
+        "handicap": "Un certificat à jour, avec un index de 36 au plus pour les hommes comme pour les femmes. Avec un index de 37 à 54, ou sans certificat, vous pouvez réserver à partir de 11 h 30. Un commissaire de parcours (marshal) observe les premiers trous et peut vous envoyer aux départs avancés ou mettre fin à la partie sans remboursement.",
+        "book": "En ligne ou par e-mail à golf@minthisresort.com, avec les noms et les index de tous les joueurs. Les groupes de deux ou trois peuvent être complétés par d'autres joueurs. La partie se paie en totalité 14 jours à l'avance.",
+        "price": "105 ou 160 € les 18 trous. Neuf trous après 14 h coûtent 55 ou 80 €, le tarif de fin de journée (twilight) est de 75 ou 85 €, et les juniors de moins de 18 ans paient 45 ou 50 €.",
+        "wear": "Un haut à col ou à col roulé. Pour les femmes, un haut sans manches n'est admis que s'il a un col. Short ou pantalon de coupe classique. Ni jean bleu, ni survêtement. Chaussures de golf ou baskets, sans crampons métalliques.",
+        "clubs": "Un sac par joueur, les séries ne se partagent pas. Une série en location coûte 45 €, une voiturette 45 €, un chariot de 10 à 12 €, un chariot électrique 20 €, 24 balles de practice 4 €. Pour conduire une voiturette, il faut avoir plus de 18 ans et le permis de conduire.",
+        "age": "Les moins de 16 ans, uniquement avec un adulte. L'académie junior accueille les enfants de 5 à 18 ans.",
+        "cancel": "Gratuite jusqu'à 14 jours avant la partie, ou jusqu'à 48 heures si vous avez réservé moins de deux semaines à l'avance. Si la météo fait fermer le parcours, vous recevez un bon."
+      },
+      "body": [
+        {
+          "h": "Le parcours",
+          "p": [
+            "Donald Steel l'a tracé en 1994, et Mackenzie & Ebert l'ont refait plus tard : par 72, 5 902 mètres, au milieu des vergers. Le trou le plus connu est le 15, avec son green sur une île.",
+            "Le club investit 6 millions d'euros dans le parcours et le club-house : nouvel arrosage, nouveaux bunkers, et des travaux dans le club-house de janvier à juin 2027. Avant de payer, demandez si les 18 trous sont tous ouverts."
+          ]
+        },
+        {
+          "h": "Si vous débutez",
+          "p": [
+            "Une leçon de 45 minutes coûte 85 € pour une personne et 100 € pour deux. Il existe aussi un stage pour débutants : cinq leçons de deux heures avec clubs, balles et certificat d'aptitude pour 410 € par personne, en groupe de deux à huit.",
+            "Pour s'entraîner, il y a un practice avec TrackMan et un petit parcours de trois trous."
+          ]
+        },
+        {
+          "h": "Le monastère au milieu du parcours",
+          "p": [
+            "Le monastère de la Sainte-Croix de Minthis (Timios Stavros Minthis) a donné son nom au resort. D'après l'office de tourisme de Paphos, il a été fondé au XIIe siècle, mais l'église actuelle date de 1740 et son iconostase de 1770. En 2002, l'évêché de Paphos et le Département des antiquités ont restauré l'église et les vieux bâtiments qui l'entourent.",
+            "Le nom est associé à la menthe. Selon la légende, des moines grecs chassés sous la domination franque ont caché la croix du monastère parmi des pieds de menthe ; les moines francs l'ont retrouvée et remise dans l'église. Les fêtes tombent le 1er août, le 14 septembre et le troisième dimanche de Carême. Si vous ne jouez pas au golf, demandez au club-house comment vous y rendre.",
+            "En octobre 2024, le compte @engineerfpv a publié une vidéo de 80 secondes sans aucune coupe : un drone survole les fairways, traverse le club-house et arrive au monastère. Elle se trouve plus bas sur cette page, avec les photos."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Un vol de drone en un seul plan : les fairways, le club-house et la cour du monastère",
+        "DetDOlrJcon": "La promenade d'un visiteur le long des fairways en octobre",
+        "DHvW63KNl-p": "Le club-house et le parcours dans les collines"
+      },
+      "photosText": "Un vol de drone en un seul plan au-dessus du parcours, les fairways en automne et le club-house dans les collines.",
+      "faq": [
+        {
+          "q": "Peut-on jouer à Minthis sans certificat d'index (handicap) ?",
+          "a": "Oui, à partir de 11 h 30. Le commissaire de parcours regarde vos premiers trous et peut arrêter la partie si vous retardez les autres."
+        },
+        {
+          "q": "Fait-il plus frais à Minthis en été ?",
+          "a": "En général, oui : le parcours est à environ 550 mètres d'altitude. En juillet et en août, mieux vaut quand même partir tôt ou choisir le tarif de fin de journée."
+        },
+        {
+          "q": "La voiturette est-elle obligatoire à Minthis ?",
+          "a": "Non. Vous pouvez marcher avec un chariot. Une voiturette coûte 45 €."
+        }
+      ]
+    },
+    "hu": {
+      "place": "Tsada, a Paphos fölötti dombokon",
+      "kicker": "18 lyukú pálya · Tsada",
+      "seoTitle": "Minthis Golf Club, Tsada: green fee, handicap, bérlés",
+      "desc": "Minthis Golf Club Paphos fölött: green fee 105–160 €, igazolás legfeljebb 36-os handicapről, időpontok igazolás nélkül, öltözék, golfautó és ütőbérlés.",
+      "lead": "Ciprus egyik legrégebbi pályája nagyjából 550 méter magasan, egy 12. századi kolostor körül fekszik, ezért nyáron hűvösebb itt játszani, mint a parton. Handicapigazolást kérnek, de külön időpontok vannak azoknak is, akiknek nincs.",
+      "kind": "18 lyukú pálya és egy három lyukú gyakorlópálya",
+      "hours": "Egész évben; kezdés 9 percenként",
+      "price": "18 lyuk 2027-ben: télen és nyáron 105 €, február közepétől májusig és szeptember közepétől novemberig 160 €.",
+      "need": {
+        "handicap": "Érvényes igazolás kell, férfiaknak és nőknek is legfeljebb 36-os handicapről. 37–54-es handicappel vagy igazolás nélkül 11:30-tól foglalhat. Az első lyukaknál pályafelügyelő figyeli a játékot, és előrébb lévő elütőhelyekre küldheti, vagy visszatérítés nélkül befejeztetheti a kört.",
+        "book": "Online vagy e-mailben a golf@minthisresort.com címen, az összes játékos nevével és handicapjével. A két- és háromfős csoportokhoz másokat is beoszthatnak. A teljes árat 14 nappal a kör előtt kell kifizetni.",
+        "price": "18 lyuk 105 vagy 160 €. Kilenc lyuk 14:00 után 55 vagy 80 €, a késői kezdés (twilight) 75 vagy 85 €, a 18 év alatti juniorok 45 vagy 50 €-t fizetnek.",
+        "wear": "Galléros felső vagy garbó; nők csak akkor viselhetnek ujjatlant, ha van gallérja. Szabott rövid- vagy hosszúnadrág. Kék farmer és melegítő nem megengedett. Golfcipő vagy sportcipő, fémstopli nélkül.",
+        "clubs": "Minden játékosnak külön táska kell, a szetteken nem lehet osztozni. Egy bérelt ütőszett 45 €, a golfautó 45 €, a trolley (húzható táskakocsi) 10–12 €, az elektromos 20 €, 24 gyakorlólabda 4 €. Golfautót az vezethet, aki elmúlt 18 éves, és van jogosítványa.",
+        "age": "16 év alatt csak felnőttel. A juniorakadémia 5–18 éves gyerekeket fogad.",
+        "cancel": "Legalább 14 nappal a kör előtt ingyenes, vagy 48 órával előtte, ha kevesebb mint két héttel előre foglalt. Ha az időjárás miatt bezár a pálya, utalványt kap."
+      },
+      "body": [
+        {
+          "h": "A pálya",
+          "p": [
+            "Donald Steel tervezte 1994-ben, később a Mackenzie & Ebert építette át: par 72, 5902 méter, gyümölcsösök között. A legismertebb lyuk a 15., ennek a greenje egy szigeten van.",
+            "A klub 6 millió €-t költ a pályára és a klubházra: új öntözőrendszer, új bunkerek, 2027 januárjától júniusig pedig munkálatok a klubházban. Fizetés előtt kérdezze meg, hogy mind a 18 lyuk nyitva van-e."
+          ]
+        },
+        {
+          "h": "Ha kezdő",
+          "p": [
+            "Egy 45 perces golfóra egy főnek 85 €, két főnek 100 €. Van kezdő tanfolyam is: öt kétórás foglalkozás ütőkkel, labdákkal és a játéktudást igazoló tanúsítvánnyal, fejenként 410 €, két-nyolc fős csoportoknak.",
+            "Gyakorolni a driving range-en, TrackMan-rendszerrel, és egy három lyukú rövid pályán lehet."
+          ]
+        },
+        {
+          "h": "A kolostor a pálya közepén",
+          "p": [
+            "Az üdülő a minthisi Szent Kereszt-kolostorról (Timios Stavros Minthis) kapta a nevét. A paphosi turisztikai hivatal szerint a 12. században alapították, de a mai templom 1740-ben épült, az ikonosztáza pedig 1770-ben készült. 2002-ben a paphosi püspökség és a Régiségek Hivatala felújította a templomot és a körülötte álló régi épületeket.",
+            "A nevet a mentához kötik. A legenda szerint a frank uralom alatt elűzött görög szerzetesek mentabokrok közé rejtették a kolostor keresztjét, a frank szerzetesek pedig megtalálták, és visszavitték a templomba. A kolostor ünnepei: augusztus 1., szeptember 14. és a nagyböjt harmadik vasárnapja. Ha nem golfozik, kérdezze meg a klubházban, hogyan juthat el oda.",
+            "2024 októberében az @engineerfpv fiók egy 80 másodperces, vágás nélküli videót tett közzé: egy drón elrepül a pálya felett, átszáguld a klubházon, és eljut a kolostorhoz. A videót lejjebb találja ezen az oldalon, a fotóknál."
+          ]
+        }
+      ],
+      "posts": {
+        "DBat8kqNcPJ": "Drónrepülés egyetlen felvételben: a pálya, a klubház és a kolostor udvara",
+        "DetDOlrJcon": "Egy látogató sétája a pályán októberben",
+        "DHvW63KNl-p": "A klubház és a pálya a dombok között"
+      },
+      "photosText": "Drónrepülés a pálya felett egyetlen felvételben, a pálya ősszel és a klubház a dombok között.",
+      "faq": [
+        {
+          "q": "Játszhatok a Minthis pályáján handicapigazolás nélkül?",
+          "a": "Igen, 11:30-tól. A pályafelügyelő megnézi az első lyukait, és leállíthatja a kört, ha feltartja a többieket."
+        },
+        {
+          "q": "Hűvösebb van nyáron a Minthis pályáján?",
+          "a": "Általában igen: a pálya nagyjából 550 méter magasan van. Júliusban és augusztusban így is jobb korán kezdeni, vagy a twilight-díjjal, későn játszani."
+        },
+        {
+          "q": "Kötelező a golfautó a Minthis pályáján?",
+          "a": "Nem. Trolleyval gyalog is játszhat. A golfautó 45 €."
+        }
+      ]
+    }
   }
- ],
- "sources": [
-  {
-   "kind": "own",
-   "name": "Minthis Golf Club: green fees, hire and lessons",
-   "url": "https://www.minthisresort.com/resort/golf-club/",
-   "date": "2026-12-22"
-  },
-  {
-   "kind": "own",
-   "name": "Minthis Golf Club: general terms and conditions 2026–2027 (PDF)",
-   "url": "https://www.minthisresort.com/wp-content/uploads/2026/04/MINTHIS-GOLF-CLUB-GENERAL-TERMS-AND-CONDITIONS_2026-2027.pdf",
-   "date": "2026-04"
-  },
-  {
-   "kind": "listing",
-   "name": "OWL Tourism: green fees, buggies and handicap limits, 2026–2028",
-   "url": "https://owltourism.com/EN/green-fee-rates-cyprus-paphos",
-   "date": "2026-12-12"
-  },
-  {
-   "kind": "official",
-   "name": "Deputy Ministry of Tourism: Golf in Cyprus, brochure 2026",
-   "url": "https://www.visitcyprus.com/wp-content/uploads/2026/06/Golf-Brochure-2026-Corrections_web_compressed_compressed.pdf",
-   "date": "2026-06"
-  },
-  {
-   "kind": "guide",
-   "name": "Coral Bay Holiday Villas: golf in Cyprus",
-   "url": "https://coral-bay-holiday.com/cyprus-golf/",
-   "date": "2026-11-10"
-  },
-  {
-   "kind": "guide",
-   "name": "mygolfmedia: four courses near Paphos",
-   "url": "https://mygolfmedia.com/en/golf-cyprus-paphos-four-courses/",
-   "date": "2026-11-27"
-  },
-  {
-   "kind": "official",
-   "name": "Visit Pafos: Holy Stavros Minthis Monastery",
-   "url": "https://www.visitpafos.org.cy/points-of-interest/holy-stavros-minthis-monastery/",
-   "date": "2026-12-27"
-  },
-  {
-   "kind": "news",
-   "name": "Orthodoxia News Agency: Η Ιερά Μονή Τιμίου Σταυρού Μίνθης",
-   "url": "https://www.orthodoxianewsagency.gr/pdf.php?id=230682",
-   "date": "2020-03-24"
-  }
- ],
- "checked": "2026-12-27",
- "text": {
-  "en": {
-   "place": "Tsada, in the hills above Paphos",
-   "kicker": "18-hole course · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada: green fees, handicap, hire",
-   "desc": "Minthis Golf Club above Paphos: green fees of €105 to €160, a certificate up to handicap 36, times for players without one, dress code, buggy and club hire.",
-   "lead": "One of the oldest courses in Cyprus lies at about 550 metres, around a 12th-century monastery, so summer rounds are cooler than on the coast. It asks for a handicap certificate, but it also has set hours for players who do not have one.",
-   "kind": "18-hole course and a three-hole practice course",
-   "hours": "All year; tee times every 9 minutes",
-   "price": "18 holes in 2027: €105 in winter and summer, €160 from mid-February to May and from mid-September to November.",
-   "need": {
-    "handicap": "A current certificate, up to 36 for men and women. With a handicap of 37 to 54, or without a certificate, you can book from 11:30. A marshal watches the first holes and may move you to the forward tees or end the round without a refund.",
-    "book": "Online or by e-mail at golf@minthisresort.com, with the names and handicaps of all players. Pairs and groups of three may be joined by others. The round is paid in full 14 days ahead.",
-    "price": "€105 or €160 for 18 holes. Nine holes after 2 pm cost €55 or €80, the twilight rate is €75 or €85, juniors under 18 pay €45 or €50.",
-    "wear": "A shirt with a collar or a roll neck; women may go without sleeves only if there is a collar. Tailored shorts or trousers. No blue denim or tracksuits. Golf shoes or trainers, no metal spikes.",
-    "clubs": "One bag for each player, sets are not shared. A hire set is €45, a buggy €45, a trolley €10 to €12, an electric one €20, 24 range balls €4. To drive a buggy you must be over 18 and have a driving licence.",
-    "age": "Under 16 only with an adult. The junior academy takes children from 5 to 18.",
-    "cancel": "Free up to 14 days before the round, or 48 hours if you booked less than two weeks ahead. If the weather closes the course, you get a voucher."
-   },
-   "body": [
-    {
-     "h": "The course",
-     "p": [
-      "Donald Steel laid it out in 1994, and Mackenzie & Ebert rebuilt it later: par 72, 5,902 metres, among fruit orchards. The best-known hole is the 15th, with its green on an island.",
-      "One travel site reported irrigation works on the course from 17 November 2026 to 31 March 2027. We did not find this on the club's own pages, so ask whether all 18 holes are open before you pay."
-     ]
-    },
-    {
-     "h": "If you are a beginner",
-     "p": [
-      "A 45-minute lesson costs €85 for one and €100 for two. There is also a beginners' clinic: five two-hour lessons with clubs, balls and a certificate of competence for €410 a person, for groups of two to eight.",
-      "To practise, there is a driving range with TrackMan and a short course of three holes."
-     ]
-    },
-    {
-     "h": "The monastery in the middle of the course",
-     "p": [
-      "The Monastery of the Holy Cross of Minthis gave the resort its name. The Paphos tourist board dates it to the 12th century, but the church you see today was built in 1740 and its icon screen was made in 1770. In 2002 the Bishopric of Paphos and the Department of Antiquities restored the church and the old buildings around it.",
-      "The name is linked to mint. The story goes that Greek monks, driven out under Frankish rule, hid the monastery's cross among mint bushes, and the Frankish monks found it and put it back in the church. The feast days are 1 August, 14 September and the third Sunday of Lent. If you do not play golf, ask at the clubhouse how to walk to it.",
-      "In October 2024 the account @engineerfpv posted an 80-second video without a single cut: a drone flies over the fairways, goes through the clubhouse and reaches the monastery. You will find it further down this page, with the photos."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "A drone flight in one shot: the fairways, the clubhouse and the monastery courtyard",
-    "DetDOlrJcon": "A visitor's walk along the fairways in October",
-    "DHvW63KNl-p": "The clubhouse and the course in the hills"
-   },
-   "photosText": "A drone flight over the course in one shot, the fairways in autumn and the clubhouse in the hills.",
-   "faq": [
-    {
-     "q": "Can I play at Minthis without a handicap certificate?",
-     "a": "Yes, from 11:30. The marshal looks at your first holes and can stop the round if you hold others up."
-    },
-    {
-     "q": "Is it cooler at Minthis in summer?",
-     "a": "Usually yes: the course is at about 550 metres. In July and August it is still better to start early or take the twilight rate."
-    },
-    {
-     "q": "Is a buggy compulsory at Minthis?",
-     "a": "No. You can walk with a trolley. A buggy costs €45."
-    }
-   ]
-  },
-  "el": {
-   "place": "Τσάδα, στους λόφους πάνω από την Πάφο",
-   "kicker": "Γήπεδο 18 οπών · Τσάδα",
-   "seoTitle": "Minthis Golf Club, Τσάδα: green fees, χάντικαπ, buggy",
-   "desc": "Minthis Golf Club πάνω από την Πάφο: green fees από 105 έως 160 €, πιστοποιητικό έως χάντικαπ 36, ώρες για όσους δεν έχουν, ενδυμασία, buggy και μπαστούνια.",
-   "lead": "Ένα από τα παλαιότερα γήπεδα της Κύπρου βρίσκεται σε υψόμετρο περίπου 550 μέτρων, γύρω από ένα μοναστήρι του 12ου αιώνα, οπότε το καλοκαίρι παίζετε με πιο δροσερό καιρό από ό,τι στα παράλια. Ζητά πιστοποιητικό χάντικαπ, αλλά έχει και συγκεκριμένες ώρες για όσους δεν έχουν.",
-   "kind": "Γήπεδο 18 οπών και γήπεδο εξάσκησης με τρεις οπές",
-   "hours": "Όλο τον χρόνο· εκκινήσεις κάθε 9 λεπτά",
-   "price": "18 οπές το 2027: 105 € τον χειμώνα και το καλοκαίρι, 160 € από τα μέσα Φεβρουαρίου έως τον Μάιο και από τα μέσα Σεπτεμβρίου έως τον Νοέμβριο.",
-   "need": {
-    "handicap": "Ισχύον πιστοποιητικό, έως 36 για άνδρες και γυναίκες. Με χάντικαπ από 37 έως 54, ή χωρίς πιστοποιητικό, κλείνετε από τις 11:30 και μετά. Ένας επόπτης (marshal) παρακολουθεί τις πρώτες οπές και μπορεί να σας στείλει στα μπροστινά tees ή να σταματήσει τον γύρο χωρίς επιστροφή χρημάτων.",
-    "book": "Online ή με email στο golf@minthisresort.com, με τα ονόματα και τα χάντικαπ όλων των παικτών. Σε ομάδες των δύο ή τριών μπορεί να προστεθούν κι άλλοι. Ο γύρος πληρώνεται ολόκληρος 14 μέρες πριν.",
-    "price": "105 ή 160 € για 18 οπές. Οι εννέα οπές μετά τις 14:00 κοστίζουν 55 ή 80 €, η απογευματινή τιμή (twilight) είναι 75 ή 85 € και οι νεαροί παίκτες κάτω των 18 πληρώνουν 45 ή 50 €.",
-    "wear": "Μπλούζα με γιακά ή ζιβάγκο· οι γυναίκες μπορούν να φορέσουν αμάνικη μόνο αν έχει γιακά. Κλασική βερμούδα ή παντελόνι. Όχι μπλε τζιν ούτε φόρμες. Παπούτσια γκολφ ή αθλητικά, χωρίς μεταλλικά καρφιά.",
-    "clubs": "Μία τσάντα για κάθε παίκτη, τα σετ δεν μοιράζονται. Το σετ προς ενοικίαση κοστίζει 45 €, το buggy 45 €, το καροτσάκι 10 έως 12 €, το ηλεκτρικό 20 €, και 24 μπαλάκια για το driving range 4 €. Για να οδηγήσετε buggy πρέπει να είστε άνω των 18 και να έχετε άδεια οδήγησης.",
-    "age": "Κάτω των 16 μόνο μαζί με ενήλικα. Η ακαδημία για παιδιά δέχεται ηλικίες από 5 έως 18 ετών.",
-    "cancel": "Δωρεάν έως 14 μέρες πριν από τον γύρο, ή έως 48 ώρες αν κλείσατε λιγότερο από δύο εβδομάδες νωρίτερα. Αν το γήπεδο κλείσει λόγω καιρού, παίρνετε κουπόνι."
-   },
-   "body": [
-    {
-     "h": "Το γήπεδο",
-     "p": [
-      "Το χάραξε ο Donald Steel το 1994 και αργότερα το ξαναέφτιαξαν οι Mackenzie & Ebert: par 72, 5.902 μέτρα, ανάμεσα σε οπωρώνες. Η πιο γνωστή οπή είναι η 15η, με το green της πάνω σε νησάκι.",
-      "Ένας ταξιδιωτικός ιστότοπος έγραψε για έργα άρδευσης στο γήπεδο από τις 17 Νοεμβρίου 2026 έως τις 31 Μαρτίου 2027. Δεν το βρήκαμε στις σελίδες της ίδιας της λέσχης, γι' αυτό ρωτήστε πριν πληρώσετε αν είναι ανοιχτές και οι 18 οπές."
-     ]
-    },
-    {
-     "h": "Αν είστε αρχάριοι",
-     "p": [
-      "Ένα μάθημα 45 λεπτών κοστίζει 85 € για ένα άτομο και 100 € για δύο. Υπάρχει και σειρά μαθημάτων για αρχάριους: πέντε δίωρα μαθήματα με μπαστούνια, μπαλάκια και βεβαίωση ικανότητας για 410 € το άτομο, σε ομάδες από δύο έως οκτώ.",
-      "Για εξάσκηση υπάρχει driving range με TrackMan και ένα μικρό γήπεδο με τρεις οπές."
-     ]
-    },
-    {
-     "h": "Το μοναστήρι στη μέση του γηπέδου",
-     "p": [
-      "Η Μονή Τιμίου Σταυρού της Μίνθης έδωσε το όνομά της στο θέρετρο. Σύμφωνα με τον φορέα τουρισμού της Πάφου ιδρύθηκε τον 12ο αιώνα, αλλά η σημερινή εκκλησία χτίστηκε το 1740 και το εικονοστάσι της έγινε το 1770. Το 2002 η Μητρόπολη Πάφου και το Τμήμα Αρχαιοτήτων συντήρησαν την εκκλησία και τα παλιά κτίσματα γύρω της.",
-      "Το όνομα συνδέεται με τη μέντα. Κατά την παράδοση, οι Έλληνες μοναχοί που έδιωξαν οι Φράγκοι έκρυψαν τον σταυρό του μοναστηριού μέσα σε μέντες, και οι Φράγκοι μοναχοί τον βρήκαν και τον γύρισαν στην εκκλησία. Το μοναστήρι γιορτάζει την 1η Αυγούστου, τη 14η Σεπτεμβρίου και την τρίτη Κυριακή της Σαρακοστής. Αν δεν παίζετε γκολφ, ρωτήστε στο clubhouse πώς θα πάτε ως εκεί.",
-      "Τον Οκτώβριο του 2024 ο λογαριασμός @engineerfpv ανέβασε ένα βίντεο 80 δευτερολέπτων χωρίς κανένα κόψιμο: ένα drone πετά πάνω από τα fairways, περνά μέσα από το clubhouse και φτάνει στο μοναστήρι. Θα το βρείτε πιο κάτω στη σελίδα, μαζί με τις φωτογραφίες."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Πτήση drone σε ένα πλάνο: τα fairways, το clubhouse και η αυλή του μοναστηριού",
-    "DetDOlrJcon": "Περίπατος ενός επισκέπτη στα fairways τον Οκτώβριο",
-    "DHvW63KNl-p": "Το clubhouse και το γήπεδο στους λόφους"
-   },
-   "photosText": "Πτήση drone πάνω από το γήπεδο σε ένα πλάνο, τα fairways το φθινόπωρο και το clubhouse στους λόφους.",
-   "faq": [
-    {
-     "q": "Μπορώ να παίξω στο Minthis χωρίς πιστοποιητικό χάντικαπ;",
-     "a": "Ναι, από τις 11:30 και μετά. Ο επόπτης βλέπει πώς παίζετε τις πρώτες οπές και μπορεί να σταματήσει τον γύρο αν καθυστερείτε τους άλλους."
-    },
-    {
-     "q": "Έχει πιο δροσιά στο Minthis το καλοκαίρι;",
-     "a": "Συνήθως ναι: το γήπεδο είναι σε υψόμετρο περίπου 550 μέτρων. Τον Ιούλιο και τον Αύγουστο είναι και πάλι καλύτερα να ξεκινάτε νωρίς ή να παίζετε με την απογευματινή τιμή."
-    },
-    {
-     "q": "Είναι υποχρεωτικό το buggy στο Minthis;",
-     "a": "Όχι. Μπορείτε να περπατήσετε με καροτσάκι. Το buggy κοστίζει 45 €."
-    }
-   ]
-  },
-  "ru": {
-   "place": "Цада, в холмах над Пафосом",
-   "kicker": "Поле на 18 лунок · Цада",
-   "seoTitle": "Minthis Golf Club, Цада: грин-фи, гандикап, прокат",
-   "desc": "Minthis Golf Club над Пафосом: грин-фи от 105 до 160 €, сертификат с гандикапом до 36, часы для игроков без него, дресс-код, прокат гольф-каров и клюшек.",
-   "lead": "Одно из старейших полей Кипра лежит на высоте около 550 метров, вокруг монастыря XII века, поэтому летом играть здесь прохладнее, чем на побережье. Клуб просит сертификат гандикапа, но для игроков без него есть отдельные часы.",
-   "kind": "Поле на 18 лунок и тренировочное поле на три лунки",
-   "hours": "Круглый год; старты каждые 9 минут",
-   "price": "18 лунок в 2027 году: 105 € зимой и летом, 160 € с середины февраля по май и с середины сентября по ноябрь.",
-   "need": {
-    "handicap": "Действующий сертификат, до 36 и для мужчин, и для женщин. С гандикапом от 37 до 54 или без сертификата можно бронировать с 11:30. На первых лунках за игрой следит маршал: он может перевести вас на передние ти или остановить раунд без возврата денег.",
-    "book": "Онлайн или по почте golf@minthisresort.com, с именами и гандикапами всех игроков. К двоим или троим могут присоединить других. Раунд оплачивают полностью за 14 дней.",
-    "price": "105 или 160 € за 18 лунок. Девять лунок после 14:00 стоят 55 или 80 €, вечерний тариф 75 или 85 €, юниоры до 18 лет платят 45 или 50 €.",
-    "wear": "Верх с воротником или высоким горлом; женщинам без рукавов можно, только если есть воротник. Шорты или брюки классического кроя. Без синих джинсов и спортивных костюмов. Обувь для гольфа или кроссовки, без металлических шипов.",
-    "clubs": "У каждого игрока своя сумка, один набор на двоих не разрешают. Прокатный набор стоит 45 €, гольф-кар 45 €, тележка от 10 до 12 €, электрическая 20 €, 24 мяча для рейнджа 4 €. Водителю гольф-кара должно быть больше 18 лет, и нужны водительские права.",
-    "age": "До 16 лет только со взрослым. В юниорскую академию берут детей от 5 до 18 лет.",
-    "cancel": "Бесплатно не позже чем за 14 дней до раунда или за 48 часов, если вы бронировали меньше чем за две недели. Если поле закроют из-за погоды, дадут ваучер."
-   },
-   "body": [
-    {
-     "h": "Поле",
-     "p": [
-      "Поле в 1994 году спроектировал Donald Steel, позже его перестроили Mackenzie & Ebert: пар 72, 5902 метра, вокруг фруктовые сады. Самая известная лунка — 15-я, её грин стоит на острове.",
-      "Один туристический сайт писал, что с 17 ноября 2026 года по 31 марта 2027 года на поле идут работы на системе полива. На страницах самого клуба мы этого не нашли, поэтому до оплаты спросите, открыты ли все 18 лунок."
-     ]
-    },
-    {
-     "h": "Если вы новичок",
-     "p": [
-      "Урок на 45 минут стоит 85 € для одного и 100 € для двоих. Есть и курс для начинающих: пять двухчасовых занятий с клюшками, мячами и свидетельством о навыках игры за 410 € с человека, в группах от двух до восьми человек.",
-      "Для тренировок есть драйвинг-рейндж с TrackMan и короткое поле на три лунки."
-     ]
-    },
-    {
-     "h": "Монастырь посреди поля",
-     "p": [
-      "Монастырь Честного Креста Минтис (Timios Stavros Minthis) дал курорту имя. По данным туристического офиса Пафоса, его основали в XII веке, но нынешнюю церковь построили в 1740 году, а иконостас сделали в 1770-м. В 2002 году Пафосская митрополия и Департамент древностей отреставрировали церковь и старые постройки вокруг неё.",
-      "Название связывают с мятой. По преданию, греческие монахи, которых изгнали при франках, спрятали крест монастыря в кустах мяты, а франкские монахи нашли его и вернули в церковь. Праздники монастыря — 1 августа, 14 сентября и третье воскресенье Великого поста. Если вы не играете в гольф, спросите в клубном доме, как к нему пройти.",
-      "В октябре 2024 года аккаунт @engineerfpv выложил видео на 80 секунд без единой склейки: дрон летит над фервеями, проносится сквозь клубный дом и добирается до монастыря. Видео — ниже на этой странице, рядом с фото."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Полёт дрона одним кадром: фервеи, клубный дом и двор монастыря",
-    "DetDOlrJcon": "Прогулка гостя по фервеям в октябре",
-    "DHvW63KNl-p": "Клубный дом и поле в холмах"
-   },
-   "photosText": "Полёт дрона над полем одним кадром, фервеи осенью и клубный дом в холмах.",
-   "faq": [
-    {
-     "q": "Можно ли играть в Minthis без сертификата гандикапа?",
-     "a": "Да, с 11:30. Маршал смотрит, как вы играете первые лунки, и может остановить раунд, если вы задерживаете других."
-    },
-    {
-     "q": "Прохладнее ли в Minthis летом?",
-     "a": "Обычно да: поле лежит на высоте около 550 метров. Но в июле и августе всё равно лучше начинать рано или играть по вечернему тарифу."
-    },
-    {
-     "q": "Обязателен ли гольф-кар в Minthis?",
-     "a": "Нет. Можно идти пешком с тележкой. Гольф-кар стоит 45 €."
-    }
-   ]
-  },
-  "he": {
-   "place": "צאדה, בגבעות שמעל פאפוס",
-   "kicker": "מגרש של 18 גומות · צאדה",
-   "seoTitle": "Minthis Golf Club, צאדה: גרין פי, הנדיקפ והשכרה",
-   "desc": "Minthis Golf Club מעל פאפוס: גרין פי של €105 עד €160, תעודה להנדיקפ של עד 36, שעות לשחקנים בלי תעודה, קוד לבוש, השכרת באגי ומקלות.",
-   "lead": "אחד המגרשים הוותיקים בקפריסין נמצא בגובה של כ־550 מטר, סביב מנזר מהמאה ה־12, ולכן בקיץ משחקים כאן במזג אוויר קריר יותר מאשר בחוף. המועדון מבקש תעודת הנדיקפ, אבל יש בו גם שעות קבועות לשחקנים שאין להם תעודה.",
-   "kind": "מגרש של 18 גומות ומגרש אימונים של שלוש גומות",
-   "hours": "כל השנה; קבוצה יוצאת כל 9 דקות",
-   "price": "18 גומות ב־2027: €105 בחורף ובקיץ, €160 מאמצע פברואר עד מאי ומאמצע ספטמבר עד נובמבר.",
-   "need": {
-    "handicap": "תעודה בתוקף, עד 36 לגברים ולנשים. עם הנדיקפ של 37 עד 54, או בלי תעודה, אפשר להזמין משעה 11:30. מרשל, איש הצוות שמשגיח על המגרש, עוקב אחרי הגומות הראשונות ויכול להעביר אתכם לעמדות הפתיחה הקדמיות או לסיים את הסיבוב בלי החזר.",
-    "book": "באינטרנט או באימייל golf@minthisresort.com, עם השמות וההנדיקפ של כל השחקנים. לזוגות ולשלישיות יכולים להצטרף שחקנים אחרים. את כל הסכום משלמים 14 ימים מראש.",
-    "price": "€105 או €160 ל־18 גומות. תשע גומות אחרי 14:00 עולות €55 או €80, מחיר הטווילייט (התחלה מאוחרת) הוא €75 או €85, ובני נוער מתחת לגיל 18 משלמים €45 או €50.",
-    "wear": "חולצה עם צווארון רגיל או צווארון גולף; נשים יכולות לוותר על שרוולים רק אם יש צווארון. מכנסיים מחויטים, קצרים או ארוכים. בלי ג'ינס כחול ובלי טרנינג. נעלי גולף או נעלי ספורט, בלי ספייקים ממתכת.",
-    "clubs": "תיק אחד לכל שחקן, ולא חולקים סטים. סט שכור עולה €45, באגי €45, עגלת תיק (טרולי) €10 עד €12, עגלה חשמלית €20, ו־24 כדורי אימון €4. כדי לנהוג בבאגי צריך להיות מעל גיל 18 ועם רישיון נהיגה.",
-    "age": "מתחת לגיל 16 רק עם מבוגר. אקדמיית הנוער מקבלת ילדים מגיל 5 עד 18.",
-    "cancel": "חינם עד 14 ימים לפני הסיבוב, או עד 48 שעות לפני אם הזמנתם פחות משבועיים מראש. אם המגרש נסגר בגלל מזג האוויר, מקבלים שובר."
-   },
-   "body": [
-    {
-     "h": "המגרש",
-     "p": [
-      "תכנן אותו Donald Steel בשנת 1994, ומאוחר יותר משרד Mackenzie & Ebert בנה אותו מחדש: פאר 72, אורך של 5,902 מטר, בין מטעי פרי. הגומה המוכרת ביותר היא גומה 15, שהגרין שלה נמצא על אי.",
-      "אתר תיירות אחד דיווח על עבודות השקיה במגרש מ־17 בנובמבר 2026 עד 31 במרץ 2027. לא מצאנו את זה בעמודים של המועדון עצמו, ולכן לפני שמשלמים כדאי לשאול אם כל 18 הגומות פתוחות."
-     ]
-    },
-    {
-     "h": "אם אתם מתחילים",
-     "p": [
-      "שיעור של 45 דקות עולה €85 לאדם אחד ו־€100 לשניים. יש גם קורס למתחילים: חמישה שיעורים של שעתיים, עם מקלות, כדורים ותעודת כשירות, ב־€410 לאדם, לקבוצות של שניים עד שמונה.",
-      "להתאמן אפשר במטווח גולף עם TrackMan ובמגרש קצר של שלוש גומות."
-     ]
-    },
-    {
-     "h": "המנזר שבאמצע המגרש",
-     "p": [
-      "מנזר הצלב הקדוש של מינתיס (Timios Stavros Minthis) נתן לריזורט את שמו. לפי לשכת התיירות של פאפוס הוא נוסד במאה ה־12, אבל הכנסייה שרואים היום נבנתה ב־1740, ומחיצת האיקונות שלה נעשתה ב־1770. ב־2002 שיפצו הבישופות של פאפוס ומחלקת העתיקות את הכנסייה ואת המבנים הישנים שסביבה.",
-      "השם קשור לנענע. לפי המסורת, נזירים יוונים שגורשו בימי השלטון הפרנקי הסתירו את צלב המנזר בין שיחי נענע, והנזירים הפרנקים מצאו אותו והחזירו אותו לכנסייה. ימי החג של המנזר הם 1 באוגוסט, 14 בספטמבר ויום ראשון השלישי של הצום הגדול. אם אינכם משחקים גולף, שאלו במבנה המועדון איך מגיעים אליו.",
-      "באוקטובר 2024 פרסם החשבון ⁦@engineerfpv⁩ סרטון של 80 שניות בלי אף חיתוך: רחפן טס מעל מסלולי הדשא, עובר דרך מבנה המועדון ומגיע אל המנזר. הסרטון נמצא בהמשך העמוד, יחד עם התמונות."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "טיסת רחפן בצילום אחד: מסלולי הדשא, מבנה המועדון וחצר המנזר",
-    "DetDOlrJcon": "הליכה של מבקר לאורך מסלולי הדשא באוקטובר",
-    "DHvW63KNl-p": "מבנה המועדון והמגרש בגבעות"
-   },
-   "photosText": "טיסת רחפן מעל המגרש בצילום אחד, מסלולי הדשא בסתיו ומבנה המועדון בגבעות.",
-   "faq": [
-    {
-     "q": "אפשר לשחק ב־Minthis בלי תעודת הנדיקפ?",
-     "a": "כן, משעה 11:30. המרשל מסתכל על הגומות הראשונות שלכם ויכול לעצור את הסיבוב אם אתם מעכבים אחרים."
-    },
-    {
-     "q": "קריר יותר ב־Minthis בקיץ?",
-     "a": "בדרך כלל כן: המגרש נמצא בגובה של כ־550 מטר. ביולי ובאוגוסט בכל זאת עדיף להתחיל מוקדם או לבחור במחיר הטווילייט."
-    },
-    {
-     "q": "חייבים לקחת באגי ב־Minthis?",
-     "a": "לא. אפשר ללכת ברגל עם עגלת תיק. באגי עולה €45."
-    }
-   ]
-  },
-  "pl": {
-   "place": "Tsada, na wzgórzach nad Pafos",
-   "kicker": "Pole 18-dołkowe · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada: green fee, handicap, wynajem",
-   "desc": "Minthis Golf Club nad Pafos: green fee 105–160 €, certyfikat z handicapem do 36, godziny dla graczy bez certyfikatu, dress code, wynajem buggy i kijów.",
-   "lead": "Jedno z najstarszych pól na Cyprze leży na wysokości około 550 metrów, wokół klasztoru z XII wieku, więc latem gra się tu w niższej temperaturze niż na wybrzeżu. Klub wymaga certyfikatu handicapowego, ale ma też wyznaczone godziny dla osób, które go nie mają.",
-   "kind": "Pole 18-dołkowe i trzydołkowe pole treningowe",
-   "hours": "Cały rok; starty co 9 minut",
-   "price": "18 dołków w 2027 roku: 105 € zimą i latem, 160 € od połowy lutego do maja i od połowy września do listopada.",
-   "need": {
-    "handicap": "Aktualny certyfikat z handicapem do 36, dla mężczyzn i kobiet. Z handicapem od 37 do 54 albo bez certyfikatu możesz rezerwować start od 11:30. Marshal, czyli opiekun pola, obserwuje pierwsze dołki i może przenieść cię na przednie tee, bliżej dołka, albo zakończyć rundę bez zwrotu pieniędzy.",
-    "book": "Online lub e-mailem na adres golf@minthisresort.com, z nazwiskami i handicapami wszystkich graczy. Do par i trójek mogą dołączyć inni. Całą kwotę płaci się 14 dni przed rundą.",
-    "price": "105 lub 160 € za 18 dołków. Dziewięć dołków po 14:00 kosztuje 55 lub 80 €, stawka twilight to 75 lub 85 €, juniorzy poniżej 18 lat płacą 45 lub 50 €.",
-    "wear": "Koszulka z kołnierzykiem lub z golfem pod szyję; kobiety mogą grać bez rękawów tylko wtedy, gdy koszulka ma kołnierzyk. Szorty lub spodnie o klasycznym kroju. Bez niebieskiego dżinsu i dresów. Buty do golfa lub sportowe, bez metalowych kolców.",
-    "clubs": "Jedna torba na gracza, zestawów się nie dzieli. Zestaw z wypożyczalni kosztuje 45 €, buggy 45 €, wózek na kije 10–12 €, elektryczny 20 €, 24 piłki treningowe 4 €. Żeby prowadzić buggy, trzeba mieć ponad 18 lat i prawo jazdy.",
-    "age": "Poniżej 16 lat tylko z osobą dorosłą. Akademia juniorów przyjmuje dzieci od 5 do 18 lat.",
-    "cancel": "Bezpłatnie do 14 dni przed rundą albo do 48 godzin, jeśli rezerwujesz na mniej niż dwa tygodnie przed grą. Jeśli pole zostanie zamknięte z powodu pogody, dostaniesz voucher."
-   },
-   "body": [
-    {
-     "h": "Pole",
-     "p": [
-      "Pole wytyczył w 1994 roku Donald Steel, a później przebudowało je biuro Mackenzie & Ebert: par 72, 5902 metry, wśród sadów owocowych. Najbardziej znany jest dołek nr 15 z greenem na wyspie.",
-      "Jeden z serwisów podróżniczych podał, że od 17 listopada 2026 do 31 marca 2027 na polu trwają prace przy nawadnianiu. Na stronach klubu tego nie znaleźliśmy, więc zanim zapłacisz, zapytaj, czy wszystkie 18 dołków jest otwartych."
-     ]
-    },
-    {
-     "h": "Jeśli dopiero zaczynasz",
-     "p": [
-      "Lekcja trwa 45 minut i kosztuje 85 € dla jednej osoby i 100 € dla dwóch. Jest też kurs dla początkujących: pięć dwugodzinnych lekcji z kijami, piłkami i zaświadczeniem o umiejętnościach za 410 € od osoby, w grupach od dwóch do ośmiu osób.",
-      "Poćwiczysz na driving range z systemem TrackMan i na krótkim polu z trzema dołkami."
-     ]
-    },
-    {
-     "h": "Klasztor pośrodku pola",
-     "p": [
-      "Klasztor Świętego Krzyża w Minthis (Timios Stavros Minthis) dał nazwę całemu ośrodkowi. Według organizacji turystycznej Pafos założono go w XII wieku, ale dzisiejszy kościół zbudowano w 1740 roku, a jego ikonostas powstał w 1770. W 2002 roku metropolia Pafos i Departament Starożytności odnowiły kościół i stare zabudowania wokół niego.",
-      "Nazwę łączy się z miętą. Według legendy greccy mnisi, wygnani za panowania Franków, ukryli klasztorny krzyż w krzakach mięty, a frankijscy mnisi znaleźli go i odnieśli do kościoła. Święta klasztoru przypadają 1 sierpnia, 14 września i w trzecią niedzielę Wielkiego Postu. Jeśli nie grasz w golfa, zapytaj w budynku klubowym, jak tam dojść.",
-      "W październiku 2024 roku konto @engineerfpv opublikowało 80-sekundowy film nagrany jednym ujęciem: dron leci nad fairwayami, przelatuje przez budynek klubowy i dociera do klasztoru. Film jest niżej na tej stronie, razem ze zdjęciami."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Lot drona w jednym ujęciu: fairwaye, budynek klubowy i dziedziniec klasztoru",
-    "DetDOlrJcon": "Spacer gościa wzdłuż fairwayów w październiku",
-    "DHvW63KNl-p": "Budynek klubowy i pole na wzgórzach"
-   },
-   "photosText": "Lot drona nad polem w jednym ujęciu, fairwaye jesienią i budynek klubowy wśród wzgórz.",
-   "faq": [
-    {
-     "q": "Czy w Minthis można grać bez certyfikatu handicapowego?",
-     "a": "Tak, od 11:30. Marshal obserwuje twoje pierwsze dołki i może przerwać rundę, jeśli wstrzymujesz innych."
-    },
-    {
-     "q": "Czy latem w Minthis jest chłodniej?",
-     "a": "Zwykle tak: pole leży na wysokości około 550 metrów. W lipcu i sierpniu i tak lepiej zacząć wcześnie albo wybrać stawkę twilight."
-    },
-    {
-     "q": "Czy w Minthis buggy jest obowiązkowe?",
-     "a": "Nie. Możesz iść pieszo z wózkiem na kije. Buggy kosztuje 45 €."
-    }
-   ]
-  },
-  "de": {
-   "place": "Tsada, in den Hügeln oberhalb von Paphos",
-   "kicker": "18-Loch-Platz · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada: Greenfees, Handicap, Verleih",
-   "desc": "Minthis Golf Club oberhalb von Paphos: Greenfees von 105 bis 160 €, Nachweis bis Handicap 36, Zeiten für Spieler ohne Nachweis, Dresscode und Verleih.",
-   "lead": "Einer der ältesten Golfplätze Zyperns liegt auf etwa 550 Metern Höhe rund um ein Kloster aus dem 12. Jahrhundert, im Sommer spielt es sich hier deshalb kühler als an der Küste. Er verlangt einen Handicap-Nachweis, hat aber auch feste Zeiten für Spieler, die keinen haben.",
-   "kind": "18-Loch-Platz und ein Übungsplatz mit drei Löchern",
-   "hours": "Ganzjährig; Startzeiten alle 9 Minuten",
-   "price": "18 Löcher 2027: 105 € im Winter und Sommer, 160 € von Mitte Februar bis Mai und von Mitte September bis November.",
-   "need": {
-    "handicap": "Ein aktueller Nachweis, höchstens 36 für Herren und Damen. Mit einem Handicap von 37 bis 54 oder ohne Nachweis kann man ab 11:30 Uhr buchen. Ein Marshal, die Platzaufsicht, beobachtet die ersten Löcher und kann Spieler auf die vorderen Abschläge schicken oder die Runde ohne Erstattung beenden.",
-    "book": "Online oder per E-Mail an golf@minthisresort.com, mit Namen und Handicaps aller Spieler. Zu Zweier- und Dreiergruppen können andere Spieler dazukommen. Die Runde ist 14 Tage vorher vollständig zu bezahlen.",
-    "price": "105 oder 160 € für 18 Löcher. Neun Löcher nach 14 Uhr kosten 55 oder 80 €, der Twilight-Tarif beträgt 75 oder 85 €, Junioren unter 18 zahlen 45 oder 50 €.",
-    "wear": "Oberteil mit Kragen oder Rollkragen; Damen dürfen nur dann ohne Ärmel spielen, wenn ein Kragen da ist. Stoffshorts oder Stoffhose. Kein blauer Jeansstoff, keine Trainingsanzüge. Golfschuhe oder Turnschuhe, keine Metallspikes.",
-    "clubs": "Ein Bag pro Spieler, Schläger werden nicht geteilt. Ein Leihset kostet 45 €, ein Golfcart 45 €, ein Trolley 10 bis 12 €, ein Elektrotrolley 20 €, 24 Rangebälle 4 €. Wer das Golfcart fährt, muss über 18 sein und einen Führerschein haben.",
-    "age": "Unter 16 nur mit einem Erwachsenen. Die Juniorenakademie nimmt Kinder und Jugendliche von 5 bis 18 Jahren auf.",
-    "cancel": "Kostenlos bis 14 Tage vor der Runde, oder bis 48 Stunden, wenn man weniger als zwei Wochen vorher gebucht hat. Muss der Platz wegen des Wetters schließen, gibt es einen Gutschein."
-   },
-   "body": [
-    {
-     "h": "Der Platz",
-     "p": [
-      "Donald Steel hat ihn 1994 angelegt, Mackenzie & Ebert haben ihn später umgebaut: Par 72, 5.902 Meter, zwischen Obstgärten. Das bekannteste Loch ist die 15 mit ihrem Inselgrün.",
-      "Eine Reise-Website meldete Arbeiten an der Bewässerung des Platzes vom 17. November 2026 bis 31. März 2027. Auf den Seiten des Clubs haben wir davon nichts gefunden, also vor dem Bezahlen nachfragen, ob alle 18 Löcher geöffnet sind."
-     ]
-    },
-    {
-     "h": "Für Einsteiger",
-     "p": [
-      "45 Minuten Unterricht kosten 85 € für eine Person und 100 € für zwei. Außerdem gibt es einen Einsteigerkurs: fünf Einheiten zu je zwei Stunden, mit Schlägern, Bällen und einem Befähigungsnachweis, für 410 € pro Person, in Gruppen von zwei bis acht.",
-      "Zum Üben gibt es eine Driving Range mit TrackMan und einen Kurzplatz mit drei Löchern."
-     ]
-    },
-    {
-     "h": "Das Kloster mitten auf dem Platz",
-     "p": [
-      "Das Kloster des Heiligen Kreuzes von Minthis (Timios Stavros Minthis) gab dem Resort seinen Namen. Laut dem Tourismusverband Paphos stammt es aus dem 12. Jahrhundert, die heutige Kirche wurde aber 1740 gebaut und ihre Ikonenwand 1770 geschaffen. 2002 restaurierten das Bistum Paphos und die Antikenverwaltung die Kirche und die alten Gebäude ringsum.",
-      "Der Name wird mit Minze verbunden. Der Legende nach versteckten griechische Mönche, die unter fränkischer Herrschaft vertrieben wurden, das Kreuz des Klosters zwischen Minzsträuchern. Die fränkischen Mönche fanden es und brachten es in die Kirche zurück. Gefeiert wird am 1. August, am 14. September und am dritten Sonntag der Fastenzeit. Wer nicht Golf spielt, fragt im Clubhaus nach dem Weg.",
-      "Im Oktober 2024 veröffentlichte der Account @engineerfpv ein 80 Sekunden langes Video ohne einen einzigen Schnitt: Eine Drohne fliegt über die Fairways, durch das Clubhaus hindurch und bis zum Kloster. Es steht weiter unten auf dieser Seite bei den Fotos."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Drohnenflug ohne Schnitt: die Fairways, das Clubhaus und der Klosterhof",
-    "DetDOlrJcon": "Spaziergang eines Besuchers über die Fairways im Oktober",
-    "DHvW63KNl-p": "Das Clubhaus und der Platz in den Hügeln"
-   },
-   "photosText": "Ein Drohnenflug ohne Schnitt über den Platz, die Fairways im Herbst und das Clubhaus in den Hügeln.",
-   "faq": [
-    {
-     "q": "Kann man in Minthis ohne Handicap-Nachweis spielen?",
-     "a": "Ja, ab 11:30 Uhr. Der Marshal schaut sich die ersten Löcher an und kann die Runde abbrechen, wenn man andere aufhält."
-    },
-    {
-     "q": "Ist es in Minthis im Sommer kühler?",
-     "a": "Meistens ja: Der Platz liegt auf etwa 550 Metern. Im Juli und August ist es trotzdem besser, früh zu starten oder den Twilight-Tarif zu nehmen."
-    },
-    {
-     "q": "Ist ein Golfcart in Minthis Pflicht?",
-     "a": "Nein. Man kann mit einem Trolley zu Fuß gehen. Ein Golfcart kostet 45 €."
-    }
-   ]
-  },
-  "sv": {
-   "place": "Tsada, i kullarna ovanför Pafos",
-   "kicker": "18-hålsbana · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada: greenfee, handicap, uthyrning",
-   "desc": "Minthis Golf Club ovanför Pafos: greenfee 105 till 160 €, intyg upp till handicap 36, tider för spelare utan intyg, klädkod, golfbil och hyrklubbor.",
-   "lead": "En av Cyperns äldsta golfbanor ligger på ungefär 550 meters höjd runt ett kloster från 1100-talet, så sommarrundorna är svalare här än vid kusten. Den kräver handicapintyg, men har också bestämda tider för spelare som inte har något.",
-   "kind": "18-hålsbana och en övningsbana med tre hål",
-   "hours": "Året runt; starttider var 9:e minut",
-   "price": "18 hål 2027: 105 € på vintern och sommaren, 160 € från mitten av februari till maj och från mitten av september till november.",
-   "need": {
-    "handicap": "Ett aktuellt intyg, högst 36 för både herrar och damer. Med handicap 37 till 54, eller utan intyg, kan du boka från kl. 11.30. En banvärd (marshal) tittar på de första hålen och kan flytta dig till främre tee eller avbryta rundan utan återbetalning.",
-    "book": "Online eller via mejl till golf@minthisresort.com, med alla spelares namn och handicap. Är ni två eller tre kan andra spelare få spela med er. Hela rundan betalas 14 dagar i förväg.",
-    "price": "105 eller 160 € för 18 hål. Nio hål efter kl. 14 kostar 55 eller 80 €, twilightpriset är 75 eller 85 € och juniorer under 18 år betalar 45 eller 50 €.",
-    "wear": "Tröja med krage eller polokrage; damer får spela utan ärmar bara om det finns en krage. Propra shorts eller långbyxor. Inget blått jeanstyg och inga träningsoveraller. Golfskor eller sneakers, inga metallspikar.",
-    "clubs": "En bag per spelare, ni får inte dela på ett set. Ett hyrset kostar 45 €, en golfbil 45 €, en golfvagn 10 till 12 €, en elvagn 20 € och 24 rangebollar 4 €. För att köra golfbil måste du vara över 18 och ha körkort.",
-    "age": "Under 16 år bara med en vuxen. Juniorakademin tar emot barn och ungdomar från 5 till 18 år.",
-    "cancel": "Gratis fram till 14 dagar före rundan, eller 48 timmar om du bokade mindre än två veckor i förväg. Om vädret stänger banan får du ett tillgodokvitto."
-   },
-   "body": [
-    {
-     "h": "Banan",
-     "p": [
-      "Donald Steel anlade den 1994, och Mackenzie & Ebert byggde senare om den: par 72, 5 902 meter, bland fruktodlingar. Mest känt är hål 15, där greenen ligger på en ö.",
-      "En resesajt uppgav att det pågår arbeten med bevattningen på banan från den 17 november 2026 till den 31 mars 2027. Vi hittade inget om det på klubbens egna sidor, så fråga om alla 18 hål är öppna innan du betalar."
-     ]
-    },
-    {
-     "h": "För nybörjare",
-     "p": [
-      "En lektion på 45 minuter kostar 85 € för en person och 100 € för två. Det finns också en nybörjarkurs: fem lektioner på två timmar med klubbor, bollar och ett kompetensintyg för 410 € per person, i grupper på två till åtta.",
-      "För träning finns en driving range med TrackMan och en kort bana med tre hål."
-     ]
-    },
-    {
-     "h": "Klostret mitt på banan",
-     "p": [
-      "Heliga korsets kloster i Minthis (Timios Stavros Minthis) har gett resorten dess namn. Enligt turistbyrån i Pafos grundades det på 1100-talet, men kyrkan som står där i dag byggdes 1740 och ikonväggen gjordes 1770. År 2002 restaurerade Pafos stift och antikvitetsmyndigheten kyrkan och de gamla byggnaderna runt den.",
-      "Namnet kopplas till mynta. Enligt sägnen gömde grekiska munkar, som drevs bort under frankernas styre, klostrets kors bland myntabuskar. De frankiska munkarna hittade det och satte tillbaka det i kyrkan. Klostret firar den 1 augusti, den 14 september och den tredje söndagen i fastan. Spelar du inte golf, fråga i klubbhuset hur du går dit.",
-      "I oktober 2024 lade kontot @engineerfpv ut en 80 sekunder lång film utan ett enda klipp: en drönare flyger över fairways, rakt igenom klubbhuset och fram till klostret. Filmen finns längre ner på sidan, bland bilderna."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "En drönarflygning utan klipp: fairways, klubbhuset och klostergården",
-    "DetDOlrJcon": "En besökares promenad längs fairways i oktober",
-    "DHvW63KNl-p": "Klubbhuset och banan bland kullarna"
-   },
-   "photosText": "En drönarflygning utan klipp över banan, fairways på hösten och klubbhuset bland kullarna.",
-   "faq": [
-    {
-     "q": "Kan jag spela på Minthis utan handicapintyg?",
-     "a": "Ja, från kl. 11.30. Banvärden tittar på dina första hål och kan avbryta rundan om du uppehåller andra."
-    },
-    {
-     "q": "Är det svalare på Minthis på sommaren?",
-     "a": "Oftast ja: banan ligger på ungefär 550 meters höjd. I juli och augusti är det ändå bäst att börja tidigt eller välja twilightpriset."
-    },
-    {
-     "q": "Är golfbil obligatorisk på Minthis?",
-     "a": "Nej. Du kan gå med golfvagn. En golfbil kostar 45 €."
-    }
-   ]
-  },
-  "ro": {
-   "place": "Tsada, pe dealurile de deasupra orașului Paphos",
-   "kicker": "Teren cu 18 găuri · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada: green fee, handicap, închirieri",
-   "desc": "Minthis Golf Club, deasupra orașului Paphos: green fee 105–160 €, certificat până la handicap 36, ore pentru cei fără certificat, ținută, buggy și crose.",
-   "lead": "Unul dintre cele mai vechi terenuri din Cipru se află la circa 550 de metri altitudine, în jurul unei mănăstiri din secolul al XII-lea, așa că vara se joacă mai la răcoare decât pe coastă. Cere certificat de handicap, dar are și ore stabilite pentru jucătorii care nu au unul.",
-   "kind": "Teren cu 18 găuri și teren mic de antrenament cu trei găuri",
-   "hours": "Tot anul; start la fiecare 9 minute",
-   "price": "18 găuri în 2027: 105 € iarna și vara, 160 € de la mijlocul lui februarie până în mai și de la mijlocul lui septembrie până în noiembrie.",
-   "need": {
-    "handicap": "Un certificat valabil, cu un handicap de cel mult 36 atât pentru bărbați, cât și pentru femei. Cu un handicap de la 37 la 54 sau fără certificat, poți rezerva de la 11:30. Un supraveghetor de teren (marshal) urmărește primele găuri și te poate trimite la tee-urile din față sau poate opri runda, fără banii înapoi.",
-    "book": "Online sau prin e-mail la golf@minthisresort.com, cu numele și handicapul tuturor jucătorilor. La grupurile de doi sau trei se pot alătura alți jucători. Runda se plătește integral cu 14 zile înainte.",
-    "price": "105 sau 160 € pentru 18 găuri. Nouă găuri după ora 14:00 costă 55 sau 80 €, tariful twilight, pentru startul târziu, e de 75 sau 85 €, iar juniorii sub 18 ani plătesc 45 sau 50 €.",
-    "wear": "Tricou polo, cămașă cu guler sau bluză pe gât. Femeile pot purta un model fără mâneci doar dacă are guler. Pantaloni scurți sau lungi cu croială clasică. Fără denim albastru sau trening. Pantofi de golf sau pantofi sport, fără crampoane metalice.",
-    "clubs": "O geantă pentru fiecare jucător, seturile nu se împart. Un set închiriat costă 45 €, un buggy 45 €, un cărucior 10–12 €, unul electric 20 €, 24 de mingi pentru driving range 4 €. Ca să conduci un buggy, trebuie să ai peste 18 ani și permis de conducere.",
-    "age": "Copiii sub 16 ani, doar cu un adult. Academia de juniori primește copii de la 5 la 18 ani.",
-    "cancel": "Gratuit până cu 14 zile înainte de rundă sau cu 48 de ore, dacă ai rezervat cu mai puțin de două săptămâni înainte. Dacă terenul se închide din cauza vremii, primești un voucher."
-   },
-   "body": [
-    {
-     "h": "Terenul",
-     "p": [
-      "Donald Steel l-a trasat în 1994, iar Mackenzie & Ebert l-au refăcut mai târziu: par 72, 5.902 metri, printre livezi. Cea mai cunoscută e gaura a 15-a, cu green-ul pe o insulă.",
-      "Un site de călătorii a anunțat lucrări la irigații pe teren între 17 noiembrie 2026 și 31 martie 2027. Pe paginile clubului nu am găsit informația, așa că întreabă dacă sunt deschise toate cele 18 găuri înainte să plătești."
-     ]
-    },
-    {
-     "h": "Dacă ești la început",
-     "p": [
-      "O lecție de 45 de minute costă 85 € pentru o persoană și 100 € pentru două. Există și un curs pentru începători: cinci lecții de câte două ore, cu crose, mingi și un certificat de competență, la 410 € de persoană, în grupuri de la doi la opt.",
-      "Pentru exersat sunt un driving range cu TrackMan și un teren mic cu trei găuri."
-     ]
-    },
-    {
-     "h": "Mănăstirea din mijlocul terenului",
-     "p": [
-      "Mănăstirea Sfintei Cruci din Minthis (Timios Stavros Minthis) a dat numele resortului. Potrivit biroului de turism din Paphos, a fost întemeiată în secolul al XII-lea, dar biserica de azi a fost construită în 1740, iar iconostasul ei e din 1770. În 2002, Mitropolia de Paphos și Departamentul de Antichități au restaurat biserica și clădirile vechi din jur.",
-      "Numele e legat de mentă. Legenda spune că niște călugări greci, alungați în timpul stăpânirii francilor, au ascuns crucea mănăstirii printre tufe de mentă, iar călugării franci au găsit-o și au dus-o înapoi în biserică. Hramul se ține pe 1 august, pe 14 septembrie și în a treia duminică din Postul Mare. Dacă nu joci golf, întreabă la clubhouse cum ajungi la ea.",
-      "În octombrie 2024, contul @engineerfpv a publicat un film de 80 de secunde fără nicio tăietură: o dronă zboară peste fairway-uri, trece prin clubhouse și ajunge la mănăstire. Îl găsești mai jos pe pagină, lângă fotografii."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Zbor cu drona într-un singur cadru: fairway-urile, clubhouse-ul și curtea mănăstirii",
-    "DetDOlrJcon": "Plimbarea unui vizitator de-a lungul fairway-urilor, în octombrie",
-    "DHvW63KNl-p": "Clubhouse-ul și terenul, între dealuri"
-   },
-   "photosText": "Un zbor cu drona peste teren într-un singur cadru, fairway-urile toamna și clubhouse-ul dintre dealuri.",
-   "faq": [
-    {
-     "q": "Pot juca la Minthis fără certificat de handicap?",
-     "a": "Da, de la 11:30. Supraveghetorul de teren se uită la primele tale găuri și poate opri runda dacă îi ții pe loc pe ceilalți."
-    },
-    {
-     "q": "E mai răcoare la Minthis vara?",
-     "a": "De obicei da: terenul e la circa 550 de metri altitudine. În iulie și august tot e mai bine să pornești devreme sau să alegi tariful twilight."
-    },
-    {
-     "q": "E obligatoriu buggy-ul la Minthis?",
-     "a": "Nu. Poți merge pe jos cu un cărucior. Un buggy costă 45 €."
-    }
-   ]
-  },
-  "fr": {
-   "place": "Tsada, dans les collines au-dessus de Paphos",
-   "kicker": "Parcours de 18 trous · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada : green fees, index et location",
-   "desc": "Minthis Golf Club au-dessus de Paphos : green fees de 105 à 160 €, certificat jusqu'à l'index 36, horaires pour jouer sans certificat, tenue et location.",
-   "lead": "L'un des plus anciens parcours de Chypre se trouve à environ 550 mètres d'altitude, autour d'un monastère du XIIe siècle. En été, on y joue donc plus au frais que sur la côte. Il demande un certificat d'index, mais il a aussi des horaires prévus pour les joueurs qui n'en ont pas.",
-   "kind": "Parcours de 18 trous et petit parcours d'entraînement de trois trous",
-   "hours": "Toute l'année ; un départ toutes les 9 minutes",
-   "price": "18 trous en 2027 : 105 € en hiver et en été, 160 € de mi-février à mai et de mi-septembre à novembre.",
-   "need": {
-    "handicap": "Un certificat à jour, avec un index de 36 au plus pour les hommes comme pour les femmes. Avec un index de 37 à 54, ou sans certificat, vous pouvez réserver à partir de 11 h 30. Un commissaire de parcours (marshal) observe les premiers trous et peut vous envoyer aux départs avancés ou mettre fin à la partie sans remboursement.",
-    "book": "En ligne ou par e-mail à golf@minthisresort.com, avec les noms et les index de tous les joueurs. Les groupes de deux ou trois peuvent être complétés par d'autres joueurs. La partie se paie en totalité 14 jours à l'avance.",
-    "price": "105 ou 160 € les 18 trous. Neuf trous après 14 h coûtent 55 ou 80 €, le tarif de fin de journée (twilight) est de 75 ou 85 €, et les juniors de moins de 18 ans paient 45 ou 50 €.",
-    "wear": "Un haut à col ou à col roulé. Pour les femmes, un haut sans manches n'est admis que s'il a un col. Short ou pantalon de coupe classique. Ni jean bleu, ni survêtement. Chaussures de golf ou baskets, sans crampons métalliques.",
-    "clubs": "Un sac par joueur, les séries ne se partagent pas. Une série en location coûte 45 €, une voiturette 45 €, un chariot de 10 à 12 €, un chariot électrique 20 €, 24 balles de practice 4 €. Pour conduire une voiturette, il faut avoir plus de 18 ans et le permis de conduire.",
-    "age": "Les moins de 16 ans, uniquement avec un adulte. L'académie junior accueille les enfants de 5 à 18 ans.",
-    "cancel": "Gratuite jusqu'à 14 jours avant la partie, ou jusqu'à 48 heures si vous avez réservé moins de deux semaines à l'avance. Si la météo fait fermer le parcours, vous recevez un bon."
-   },
-   "body": [
-    {
-     "h": "Le parcours",
-     "p": [
-      "Donald Steel l'a tracé en 1994, et Mackenzie & Ebert l'ont refait plus tard : par 72, 5 902 mètres, au milieu des vergers. Le trou le plus connu est le 15, avec son green sur une île.",
-      "Un site de voyage a annoncé des travaux d'irrigation sur le parcours du 17 novembre 2026 au 31 mars 2027. Nous n'avons pas trouvé cette information sur les pages du club : demandez si les 18 trous sont tous ouverts avant de payer."
-     ]
-    },
-    {
-     "h": "Si vous débutez",
-     "p": [
-      "Une leçon de 45 minutes coûte 85 € pour une personne et 100 € pour deux. Il existe aussi un stage pour débutants : cinq leçons de deux heures avec clubs, balles et certificat d'aptitude pour 410 € par personne, en groupe de deux à huit.",
-      "Pour s'entraîner, il y a un practice avec TrackMan et un petit parcours de trois trous."
-     ]
-    },
-    {
-     "h": "Le monastère au milieu du parcours",
-     "p": [
-      "Le monastère de la Sainte-Croix de Minthis (Timios Stavros Minthis) a donné son nom au resort. D'après l'office de tourisme de Paphos, il a été fondé au XIIe siècle, mais l'église actuelle date de 1740 et son iconostase de 1770. En 2002, l'évêché de Paphos et le Département des antiquités ont restauré l'église et les vieux bâtiments qui l'entourent.",
-      "Le nom est associé à la menthe. Selon la légende, des moines grecs chassés sous la domination franque ont caché la croix du monastère parmi des pieds de menthe ; les moines francs l'ont retrouvée et remise dans l'église. Les fêtes tombent le 1er août, le 14 septembre et le troisième dimanche de Carême. Si vous ne jouez pas au golf, demandez au club-house comment vous y rendre.",
-      "En octobre 2024, le compte @engineerfpv a publié une vidéo de 80 secondes sans aucune coupe : un drone survole les fairways, traverse le club-house et arrive au monastère. Elle se trouve plus bas sur cette page, avec les photos."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Un vol de drone en un seul plan : les fairways, le club-house et la cour du monastère",
-    "DetDOlrJcon": "La promenade d'un visiteur le long des fairways en octobre",
-    "DHvW63KNl-p": "Le club-house et le parcours dans les collines"
-   },
-   "photosText": "Un vol de drone en un seul plan au-dessus du parcours, les fairways en automne et le club-house dans les collines.",
-   "faq": [
-    {
-     "q": "Peut-on jouer à Minthis sans certificat d'index (handicap) ?",
-     "a": "Oui, à partir de 11 h 30. Le commissaire de parcours regarde vos premiers trous et peut arrêter la partie si vous retardez les autres."
-    },
-    {
-     "q": "Fait-il plus frais à Minthis en été ?",
-     "a": "En général, oui : le parcours est à environ 550 mètres d'altitude. En juillet et en août, mieux vaut quand même partir tôt ou choisir le tarif de fin de journée."
-    },
-    {
-     "q": "La voiturette est-elle obligatoire à Minthis ?",
-     "a": "Non. Vous pouvez marcher avec un chariot. Une voiturette coûte 45 €."
-    }
-   ]
-  },
-  "hu": {
-   "place": "Tsada, a Paphos fölötti dombokon",
-   "kicker": "18 lyukú pálya · Tsada",
-   "seoTitle": "Minthis Golf Club, Tsada: green fee, handicap, bérlés",
-   "desc": "Minthis Golf Club Paphos fölött: green fee 105–160 €, igazolás legfeljebb 36-os handicapről, időpontok igazolás nélkül, öltözék, golfautó és ütőbérlés.",
-   "lead": "Ciprus egyik legrégebbi pályája nagyjából 550 méter magasan, egy 12. századi kolostor körül fekszik, ezért nyáron hűvösebb itt játszani, mint a parton. Handicapigazolást kérnek, de külön időpontok vannak azoknak is, akiknek nincs.",
-   "kind": "18 lyukú pálya és egy három lyukú gyakorlópálya",
-   "hours": "Egész évben; kezdés 9 percenként",
-   "price": "18 lyuk 2027-ben: télen és nyáron 105 €, február közepétől májusig és szeptember közepétől novemberig 160 €.",
-   "need": {
-    "handicap": "Érvényes igazolás kell, férfiaknak és nőknek is legfeljebb 36-os handicapről. 37–54-es handicappel vagy igazolás nélkül 11:30-tól foglalhat. Az első lyukaknál pályafelügyelő figyeli a játékot, és előrébb lévő elütőhelyekre küldheti, vagy visszatérítés nélkül befejeztetheti a kört.",
-    "book": "Online vagy e-mailben a golf@minthisresort.com címen, az összes játékos nevével és handicapjével. A két- és háromfős csoportokhoz másokat is beoszthatnak. A teljes árat 14 nappal a kör előtt kell kifizetni.",
-    "price": "18 lyuk 105 vagy 160 €. Kilenc lyuk 14:00 után 55 vagy 80 €, a késői kezdés (twilight) 75 vagy 85 €, a 18 év alatti juniorok 45 vagy 50 €-t fizetnek.",
-    "wear": "Galléros felső vagy garbó; nők csak akkor viselhetnek ujjatlant, ha van gallérja. Szabott rövid- vagy hosszúnadrág. Kék farmer és melegítő nem megengedett. Golfcipő vagy sportcipő, fémstopli nélkül.",
-    "clubs": "Minden játékosnak külön táska kell, a szetteken nem lehet osztozni. Egy bérelt ütőszett 45 €, a golfautó 45 €, a trolley (húzható táskakocsi) 10–12 €, az elektromos 20 €, 24 gyakorlólabda 4 €. Golfautót az vezethet, aki elmúlt 18 éves, és van jogosítványa.",
-    "age": "16 év alatt csak felnőttel. A juniorakadémia 5–18 éves gyerekeket fogad.",
-    "cancel": "Legalább 14 nappal a kör előtt ingyenes, vagy 48 órával előtte, ha kevesebb mint két héttel előre foglalt. Ha az időjárás miatt bezár a pálya, utalványt kap."
-   },
-   "body": [
-    {
-     "h": "A pálya",
-     "p": [
-      "Donald Steel tervezte 1994-ben, később a Mackenzie & Ebert építette át: par 72, 5902 méter, gyümölcsösök között. A legismertebb lyuk a 15., ennek a greenje egy szigeten van.",
-      "Egy utazási oldal szerint 2026. november 17. és 2027. március 31. között az öntözőrendszeren dolgoznak a pályán. A klub saját oldalain ezt nem találtuk meg, ezért fizetés előtt kérdezze meg, hogy mind a 18 lyuk nyitva van-e."
-     ]
-    },
-    {
-     "h": "Ha kezdő",
-     "p": [
-      "Egy 45 perces golfóra egy főnek 85 €, két főnek 100 €. Van kezdő tanfolyam is: öt kétórás foglalkozás ütőkkel, labdákkal és a játéktudást igazoló tanúsítvánnyal, fejenként 410 €, két-nyolc fős csoportoknak.",
-      "Gyakorolni a driving range-en, TrackMan-rendszerrel, és egy három lyukú rövid pályán lehet."
-     ]
-    },
-    {
-     "h": "A kolostor a pálya közepén",
-     "p": [
-      "Az üdülő a minthisi Szent Kereszt-kolostorról (Timios Stavros Minthis) kapta a nevét. A paphosi turisztikai hivatal szerint a 12. században alapították, de a mai templom 1740-ben épült, az ikonosztáza pedig 1770-ben készült. 2002-ben a paphosi püspökség és a Régiségek Hivatala felújította a templomot és a körülötte álló régi épületeket.",
-      "A nevet a mentához kötik. A legenda szerint a frank uralom alatt elűzött görög szerzetesek mentabokrok közé rejtették a kolostor keresztjét, a frank szerzetesek pedig megtalálták, és visszavitték a templomba. A kolostor ünnepei: augusztus 1., szeptember 14. és a nagyböjt harmadik vasárnapja. Ha nem golfozik, kérdezze meg a klubházban, hogyan juthat el oda.",
-      "2024 októberében az @engineerfpv fiók egy 80 másodperces, vágás nélküli videót tett közzé: egy drón elrepül a pálya felett, átszáguld a klubházon, és eljut a kolostorhoz. A videót lejjebb találja ezen az oldalon, a fotóknál."
-     ]
-    }
-   ],
-   "posts": {
-    "DBat8kqNcPJ": "Drónrepülés egyetlen felvételben: a pálya, a klubház és a kolostor udvara",
-    "DetDOlrJcon": "Egy látogató sétája a pályán októberben",
-    "DHvW63KNl-p": "A klubház és a pálya a dombok között"
-   },
-   "photosText": "Drónrepülés a pálya felett egyetlen felvételben, a pálya ősszel és a klubház a dombok között.",
-   "faq": [
-    {
-     "q": "Játszhatok a Minthis pályáján handicapigazolás nélkül?",
-     "a": "Igen, 11:30-tól. A pályafelügyelő megnézi az első lyukait, és leállíthatja a kört, ha feltartja a többieket."
-    },
-    {
-     "q": "Hűvösebb van nyáron a Minthis pályáján?",
-     "a": "Általában igen: a pálya nagyjából 550 méter magasan van. Júliusban és augusztusban így is jobb korán kezdeni, vagy a twilight-díjjal, későn játszani."
-    },
-    {
-     "q": "Kötelező a golfautó a Minthis pályáján?",
-     "a": "Nem. Trolleyval gyalog is játszhat. A golfautó 45 €."
-    }
-   ]
-  }
- }
 }

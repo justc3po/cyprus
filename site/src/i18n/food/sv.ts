@@ -23,6 +23,11 @@ export const foodSv = {
     label: "Redaktionens val",
     how: "Märket ”Redaktionens val” går till ställen som vi har valt ur listor från matbloggare på Cypern, ur Check In Cyprus utmärkelser och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte ätit där själva.",
   },
+  design: {
+    label: "Designad inredning",
+    how: "Märket ”Designad inredning” går till restauranger där en namngiven arkitekt eller formgivare har gjort lokalen och där folk i branschen har lyft fram den. Det säger ingenting om maten.",
+    by: "Inredning",
+  },
   kindsH: "Kök",
   kinds: { cypriot: "Traditionellt cypriotiskt", fish: "Fisk och skaldjur", breakfast: "Frukost och brunch", modern: "Modernt kök", meat: "Kött och grill", italian: "Italienskt", asian: "Asiatiskt", world: "Världens kök", bar: "Barer" },
   ui: {

@@ -17,10 +17,10 @@ const WINTER = "Închis de Departamentul Silvic din 17 decembrie 2026, pe timpul
 export const hikesRo = {
   nav: "Drumeții",
   index: {
-    h1: "Trasee de drumeție în Cipru",
-    seoTitle: "Trasee de drumeție în Cipru: Troodos, Akamas, Capul Greco",
-    desc: (v: IndexV) => `${de(v.n)} trasee de drumeție în Cipru, după Departamentul Silvic și Cyprus Tourism: lungime, durată, dificultate, închideri, start pe Google Maps.`,
-    lead: (v: IndexV) => `${de(v.n)} trasee prin natură, de la pădurile de pin din Troodos la peninsula Akamas și peșterile marine de la Capul Greco. Fiecare card arată lungimea oficială, timpul de mers și dificultatea, spune dacă traseul e deschis și deschide punctul de plecare pe Google Maps.`,
+    h1: "Drumeții în Cipru: trasee de hiking",
+    seoTitle: "Drumeții în Cipru: trasee în Troodos, Akamas, Capul Greco",
+    desc: (v: IndexV) => `Drumeții în Cipru pe trasee oficiale de hiking, ${v.n} la număr: lungime, durată, dificultate, ce trasee sunt închise acum și de unde pornești, pe Google Maps.`,
+    lead: (v: IndexV) => `Drumeții pe trasee prin natură, ${v.n} la număr, de la pădurile de pin din Troodos la peninsula Akamas și peșterile marine de la Capul Greco. Fiecare card arată lungimea oficială, timpul de mers și dificultatea, spune dacă traseul e deschis și deschide punctul de plecare pe Google Maps.`,
     filterH: "Arată traseele",
     regionLabel: "Zonă",
     levelLabel: "Dificultate",
@@ -256,8 +256,8 @@ export const hikesRo = {
       desc: "O buclă de 7,5 km de la Băile Afroditei, la vest de Latchi, sus în pădurea Akamas și înapoi. Urcă circa 300 m, trece pe la Moutti tis Sotiras și pe lângă ruinele Pyrgos tis Rigainas, Turnul Reginei, și are priveliști peste golful Chrysochou.",
       see: ["Băile Afroditei și grădina botanică Akamas, la start", "Pyrgos tis Rigainas, ruine care ar putea fi ale unei mănăstiri medievale", "Un stejar secular lângă ruine", "Priveliști spre Capul Arnaoutis, Polis și pădurea Paphos"],
       tip: "Între 9 noiembrie și 31 decembrie 2026, porțiunea de la Moutti tis Sotiras prin Kakoskali până la Băi e închisă pentru lucrări la drumul forestier; în ianuarie, verifică dacă a apărut un anunț nou înainte să pleci. Robinetele de pe drum nu au apă potabilă, așa că ia-ți apă. Stâncos pe alocuri; se poate parcurge tot anul.",
-      photos: "Două reels cu bucla și priveliștile ei spre coasta Akamas.",
-      posts: { "DZb4FIDIzf3": "Bucla de la Băile Afroditei, cu priveliști spre coastă.", "DZmx9bANFA2": "Priveliști spre coastă și punctul de belvedere cu bancă de pe drum." },
+      photos: "Trei reels cu bucla și priveliștile ei spre coasta Akamas.",
+      posts: { "DT0D1M-DTr8": "Priveliștea de pe traseu spre Laguna Albastră și coastă.", "DZb4FIDIzf3": "Bucla de la Băile Afroditei, cu priveliști spre coastă.", "DZmx9bANFA2": "Priveliști spre coastă și punctul de belvedere cu bancă de pe drum." },
     },
     adonis: {
       name: "Traseul Adonis",

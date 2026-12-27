@@ -5,6 +5,7 @@
 // click, no ratings. Schema: BarOrPub for a bar, ItemList, FAQ = visible text.
 import Base from "../layouts/Base.astro";
 import SectionTop from "../components/SectionTop.astro";
+import GuideLinks from "../components/GuideLinks.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
@@ -54,6 +55,8 @@ const arts = pickArts(BARS.map(roofArts)), art = new Map(BARS.map((q, i) => [q.s
 const areas = ROOF_AREAS.filter((a) => inRoofArea(a).length), tags = ROOF_TAGS.filter((g) => BARS.some((q) => q.tags.includes(g)));
 const others = b ? BARS.filter((q) => q !== b).map((q) => ({ q, v: km(b.lat, b.lng, q.lat, q.lng) })).sort((p, q) => p.v - q.v).slice(0, 6) : [];
 const dist = (v: number) => new Intl.NumberFormat(LI[lang].locale, { style: "unit", unit: "kilometer", maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
+/** a line of "which bar for what" links to bars by slug, or to a restaurant page as "food:<town>/<slug>" */
+const pickOf = (s: string) => { const z = BAR.get(s); return z ? { name: z.name, href: urlBar(lang, z) } : s.startsWith("food:") ? target({ kind: "food", path: s.slice(5) }, lang) : undefined; };
 const more = b ? (b.more ?? []).flatMap((r) => target(r, lang) ?? []) : [];
 
 const barLd = b && x && {
@@ -83,7 +86,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.factsH}</h2>
         <dl>
-          {b.floor != null && <div><dt>{u.f.floor}</dt><dd>{u.floor(F(b.floor))}</dd></div>}
+          {(b.floor != null || b.ground) && <div><dt>{u.f.floor}</dt><dd>{b.floor != null ? u.floor(F(b.floor)) : u.ground}</dd></div>}
           <div><dt>{u.f.hours}</dt><dd>{b.hours.length ? hoursOf(b, lang).map((q) => <span class="hl">{q}</span>) : u.askHours}{b.hours.length > 0 && b.hoursFrom && <span class="src">{u.hoursFrom[b.hoursFrom]}</span>}</dd></div>
           <div><dt>{u.f.season}</dt><dd>{b.months && <span class="hl">{months(b.months, lang)}</span>}<span class="hl">{u.winter[b.winter]}</span></dd></div>
           <div><dt>{u.f.food}</dt><dd>{x.food}</dd></div>
@@ -124,7 +127,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     <Arts only={BARS.filter((q) => !cover(q)).map((q) => art.get(q.slug)!.art)} />
     <section class="card pad pick" aria-labelledby="p-h">
       <h2 id="p-h">{ix.pickH}</h2>
-      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => BAR.get(s) ?? []).map((z) => <a href={urlBar(lang, z)}>{z.name}</a>)}</span></dd></div>)}</dl>
+      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => pickOf(s) ?? []).map((z) => <a href={z.href}>{z.name}</a>)}</span></dd></div>)}</dl>
     </section>
 
     <div class="listing">
@@ -142,7 +145,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
               <h3 id={`n-${q.slug}`} style={longestWord(q.name, lang) > 9 ? fit(q.name, lang) : undefined}><a href={urlBar(lang, q)}>{q.name}</a></h3>
               <p class="ck">{y.kicker}</p>
               <p class="cd">{y.desc}</p>
-              <p class="chips">{q.floor != null && <span class="chip dep">{u.floor(F(q.floor))}</span>}<span class="chip">{u.winter[q.winter]}</span>{q.tags.filter((g) => g !== "dinner").map((g) => <span class="chip">{u.tags[g]}</span>)}</p>
+              <p class="chips">{q.floor != null && <span class="chip dep">{u.floor(F(q.floor))}</span>}{q.ground && <span class="chip dep">{u.ground}</span>}<span class="chip">{u.winter[q.winter]}</span>{q.tags.filter((g) => g !== "dinner").map((g) => <span class="chip">{u.tags[g]}</span>)}</p>
               <CardActs mapHref={barMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlBar(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </section>); })}
         </div>
@@ -159,7 +162,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
           <caption class="sr-only">{ix.tableH}</caption>
           <thead><tr><th scope="col">{ix.cols.bar}</th><th scope="col">{ix.cols.town}</th><th scope="col">{ix.cols.floor}</th><th scope="col">{ix.cols.hours}</th><th scope="col">{ix.cols.winter}</th><th scope="col">{ix.cols.food}</th></tr></thead>
           <tbody>
-            {BARS.map((q) => <tr><th scope="row"><a href={urlBar(lang, q)}>{q.name}</a></th><td>{town(q)}</td><td class="mid">{q.floor != null ? <b>{F(q.floor)}</b> : "—"}</td><td class="hrs">{q.hours.length ? hoursOf(q, lang).map((z) => <span class="hl">{z}</span>) : "—"}</td><td>{u.winter1[q.winter]}</td><td class="long">{rt(q, lang).food}</td></tr>)}
+            {BARS.map((q) => <tr><th scope="row"><a href={urlBar(lang, q)}>{q.name}</a></th><td>{town(q)}</td><td class="mid">{q.floor != null ? <b>{F(q.floor)}</b> : q.ground ? u.ground : "—"}</td><td class="hrs">{q.hours.length ? hoursOf(q, lang).map((z) => <span class="hl">{z}</span>) : "—"}</td><td>{u.winter1[q.winter]}</td><td class="long">{rt(q, lang).food}</td></tr>)}
           </tbody>
         </table>
       </div>
@@ -172,6 +175,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
   </>}
+  {b && <GuideLinks lang={lang} kind="roof" path={b.slug} />}
   <Explore lang={lang} here="rooftops" place={near?.slug} skip={b ? ["weather"] : []} />
 </Base>
 <style>

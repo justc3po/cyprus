@@ -19,8 +19,9 @@ import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } 
 import { HO, STAYS, inStayArea, urlHotels, fill } from "./hotels";
 import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
 import { pt } from "./portal";
+import { byOrder, type SectionId } from "../data/sections";
 
-export type Section = "weather" | "places" | "beaches" | "clubs" | "rooftops" | "parks" | "hikes" | "golf" | "diving" | "rent" | "food" | "wineries" | "bikes" | "hotels" | "dp" | "spa" | "guides";
+export type Section = SectionId;
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -169,7 +170,7 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
 
   // Guides (longer articles)
   if (GD[lang] && GUIDE_PAGES.length) push({ section: "guides", href: urlGuides(lang), title: GD[lang].index.h1, desc: GD[lang].portal.d(F2(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), local: false });
-  return out;
+  return out.sort((a, b) => byOrder(a.section, b.section));
 }
 
 /** Counts for a town tile on the home page: restaurants, day-pass hotels and bike rentals in the town itself. */
