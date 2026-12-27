@@ -16,10 +16,11 @@ import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, urlGolf } from "./golf";
 import { RB, ROOF_PAGES, BARS, inRoofArea, roofAreaNear, urlRoofs } from "./rooftops";
 import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } from "./diving";
+import { HO, STAYS, inStayArea, urlHotels, fill } from "./hotels";
 import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "beaches" | "clubs" | "rooftops" | "parks" | "hikes" | "golf" | "diving" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa" | "guides";
+export type Section = "weather" | "places" | "beaches" | "clubs" | "rooftops" | "parks" | "hikes" | "golf" | "diving" | "rent" | "food" | "wineries" | "bikes" | "hotels" | "dp" | "spa" | "guides";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -147,6 +148,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(town
       ? { section: "spa", href: urlSTown(lang, town.slug), title: stt(town, lang).h1, desc: SP[lang].index.count(F2(inSTown(town.slug).length)), local: true }
       : { section: "spa", href: urlSpa(lang), title: SP[lang].index.h1, desc: SP[lang].portal.d(F2(SPAS.length)), local: false });
+  }
+
+  // Hotels (an area of the page when the place is near one)
+  if (HO[lang] && STAYS.length) {
+    const r = p ? regionNear(p) : undefined, n = r ? inStayArea(r).length : 0;
+    push(r && n
+      ? { section: "hotels", href: `${urlHotels(lang)}#area-${r}`, title: fill(HO[lang].explore, { area: PL[lang].ui.regions[r] }), desc: fill(HO[lang].index.count, { n: F2(n) }), local: true }
+      : { section: "hotels", href: urlHotels(lang), title: HO[lang].index.h1, desc: fill(HO[lang].portal.d, { n: F2(STAYS.length) }), local: false });
   }
 
   // Hotel day passes (hotel towns are weather slugs)

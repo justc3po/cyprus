@@ -1,0 +1,77 @@
+---
+// Hotels: every hotel the site writes about, as cards by area (lib/hotels.ts). The buttons filter by area and by what a
+// hotel has (editors' choice, heated pool, day pass, a spa for visitors, adults only); they only hide cards, the HTML has
+// them all. A card leads to the hotel's page in the day passes or the places to visit. Schema: ItemList; FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import SectionTop from "../components/SectionTop.astro";
+import FilterBar from "../components/FilterBar.astro";
+import AreaHead from "../components/AreaHead.astro";
+import CardCover from "../components/CardCover.astro";
+import CardActs from "../components/CardActs.astro";
+import Arts from "../components/Arts.astro";
+import Explore from "../components/Explore.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import Faq from "../components/Faq.astro";
+import { hotelArts, pickArts, spotPic, sectionPic } from "../lib/covers";
+import { T, BASE, urlPortal, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { fit, longestWord } from "../lib/fit";
+import { HO, HO_LANGS, KINDS, STAYS, STAY_AREAS, card, fill, inStayArea, kindsOf, urlHotels, vals } from "../lib/hotels";
+import { PL } from "../lib/places";
+import { F } from "../lib/food";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang], d = HO[lang], ix = d.index, u = PL[lang].ui, v = vals(lang), mark = F[lang].pick.label;
+const cards = new Map(STAYS.map((x) => [x, card(x, lang)]));
+const arts = pickArts(STAYS.map(hotelArts)), art = new Map(STAYS.map((x, i) => [x, { art: arts[i], tone: i % 5 }]));
+const alt = Object.fromEntries(HO_LANGS.map((l) => [l, urlHotels(l)]));
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: ix.h1, path: urlHotels(lang) }];
+const faq = ix.faq.map((q) => ({ q: q.q, a: fill(q.a, v) }));
+const listLd = {
+  "@context": "https://schema.org", "@type": "ItemList", name: ix.h1, numberOfItems: STAYS.length,
+  itemListElement: STAYS.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: cards.get(x)!.name, url: abs(Astro.site, cards.get(x)!.href) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, faqLd(faq)];
+const n = (k: string) => STAYS.filter((x) => kindsOf(x).includes(k)).length;
+---
+<Base lang={lang} title={ix.seoTitle} description={fill(ix.desc, v)} path={urlHotels(lang)} alt={alt} og={`${BASE}/og/${lang}/hotels.png`} jsonld={jsonld}>
+  <SectionTop slot="top" lang={lang} tone="terra" title={ix.h1} lead={fill(ix.lead, v)} crumbs={crumbs} img={sectionPic.hotels} alt={d.portal.alt} />
+  <Arts only={STAYS.filter((x) => !cards.get(x)!.cover).map((x) => art.get(x)!.art)} />
+
+  <div class="listing">
+  <FilterBar lang={lang} label={ix.filterH} total={STAYS.length} count={(s) => fill(ix.count, { n: s })} rows={[
+    { key: "region", label: ix.regionLabel, all: ix.all, items: STAY_AREAS.map((r) => ({ v: r, label: u.regions[r], n: inStayArea(r).length })) },
+    { key: "types", label: ix.typeLabel, all: ix.all, items: [{ v: "pick", label: mark, n: n("pick"), star: true }, ...KINDS.map((k) => ({ v: k as string, label: d.kinds[k], n: n(k) }))] },
+  ]} />
+  {STAY_AREAS.map((r, ri) => (
+    <section class="region" id={`area-${r}`} data-region={r} aria-labelledby={`h-${r}`}>
+      <AreaHead id={`h-${r}`} title={u.regions[r]} n={inStayArea(r).length} lang={lang} {...spotPic(r)} eager={ri === 0} />
+      <div class="spots">
+        {inStayArea(r).map((x) => { const c = cards.get(x)!; return (
+          <section class="card pad spot" id={x.id} data-types={kindsOf(x).join(" ")} aria-labelledby={`n-${x.id}`}>
+            <CardCover img={c.cover} alt={c.name} {...art.get(x)!} mark={x.pick ? mark : undefined} photosHref={c.photos} photosLabel={u.load} />
+            <h3 id={`n-${x.id}`} style={longestWord(c.name, lang) > 9 ? fit(c.name, lang) : undefined}><a href={c.href}>{c.name}</a></h3>
+            <p class="ck">{c.k}</p>
+            <p class="cd">{c.d}</p>
+            {c.chips.length > 0 && <p class="chips">{c.chips.map((s) => <span class="chip">{s}</span>)}</p>}
+            <CardActs mapHref={c.map} mapLabel={u.mapLabel(c.name)} site={c.site} fb={c.fb} lang={lang} name={c.name} photosLabel={u.load} />
+          </section>
+        ); })}
+      </div>
+    </section>
+  ))}
+  <p class="none card pad" hidden>{ix.none}</p>
+  </div>
+
+  <GuideLinks lang={lang} kind="dp" />
+
+  <Faq title={ix.faqH} items={faq} />
+
+  <section class="card pad prose" aria-labelledby="how-h">
+    <h2 id="how-h">{ix.howH}</h2>
+    {ix.how.map((p) => <p>{p}</p>)}
+  </section>
+
+  <Explore lang={lang} here="hotels" />
+</Base>

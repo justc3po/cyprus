@@ -16,7 +16,7 @@ import { spotCover, spotArts } from "../lib/covers";
 import { T, BASE, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { PL, PL_LANGS, st, spt, spotMaps, spotsNear, urlPlaces, urlSpot, placesOg, eur, km, isInsta, isPick, type PlacesPage } from "../lib/places";
-import { GD, coverBy } from "../lib/guides";
+import { GD, coverBy, target } from "../lib/guides";
 import { GO } from "../lib/golf";
 import { F } from "../lib/food";
 import { LI } from "../i18n";
@@ -32,7 +32,7 @@ const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.index.h1, pat
 const og = `${BASE}/og/${lang}/${placesOg(page)}.png`;
 const cover = spotCover(s), art = spotArts(s)[0], credit = coverBy(`places/places__${s.id}`);
 const ticket = s.fee === "free" ? u.free : s.fee == null ? null : u.fee(eur(s.fee, lang));
-const near = spotsNear(s);
+const near = spotsNear(s), more = (p.more ?? []).flatMap((r) => target(r, lang) ?? []);
 const dist = (v: number) => new Intl.NumberFormat(LI[lang].locale, { style: "unit", unit: "kilometer", maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
 const town = PLACES.reduce((a, q) => (km(s.lat, s.lng, latOf(q), lonOf(q)) < km(s.lat, s.lng, latOf(a), lonOf(a)) ? q : a));
 const spotLd = {
@@ -51,7 +51,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
   {!cover && <Arts only={[art]} />}
 
   <div class="grid2 bk">
-    <article class="card pad prose">{x.body.map((b, i) => <><GuideBlock b={b} /><Figs figs={p.figs} after={i} captions={x.figs} credit={g.figBy} /></>)}</article>
+    <article class="card pad prose">{x.body.map((b, i) => <><GuideBlock b={b} /><Figs figs={p.figs} after={i} captions={x.figs} credit={g.figBy} /></>)}{more.length > 0 && <p class="onsite"><span class="meta">{g.onSite}</span> {more.map((m, k) => <>{k > 0 && " · "}<a href={m.href}>{m.name}</a></>)}</p>}</article>
     <aside class="card pad facts" aria-labelledby="facts-h">
       <h2 id="facts-h">{g.inShort}</h2>
       <dl>

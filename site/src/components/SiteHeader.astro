@@ -10,6 +10,7 @@ import { F, urlFood } from "../lib/food";
 import { B, BIKE_PAGES, urlBikes } from "../lib/bikes";
 import { SP, SPA_PAGES, urlSpa } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
+import { HO, STAYS, urlHotels } from "../lib/hotels";
 import { PL, SPOTS_PUB, urlPlaces } from "../lib/places";
 import { HK, HIKES_PUB, urlHikes } from "../lib/hikes";
 import { BE, BEACH_PAGES, urlBeaches } from "../lib/beaches";
@@ -25,9 +26,9 @@ const { lang, alt, over = false } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
-const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/"), inGo = path.includes("/golf/"), inDv = path.includes("/diving/"), inRb = path.includes("/rooftop-bars/");
+const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/"), inGo = path.includes("/golf/"), inDv = path.includes("/diving/"), inRb = path.includes("/rooftop-bars/"), inHo = path.includes("/hotels/");
 // With nine or more sections they get a row of their own under the logo and language menu, so none is cut off.
-const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, RB[lang] && ROOF_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, GO[lang] && GOLF_PAGES.length, DV[lang] && DIVE_PAGES.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
+const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, RB[lang] && ROOF_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, GO[lang] && GOLF_PAGES.length, DV[lang] && DIVE_PAGES.length, F[lang], WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, HO[lang] && STAYS.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
 ---
 <header class:list={["site", { over, many }]}>
   <div class="bar">
@@ -49,6 +50,7 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
       {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
       {WI[lang] && WINERY_PAGES.length > 0 && <a href={urlWineries(lang)} aria-current={inWi ? "true" : undefined}>{WI[lang].nav}</a>}
       {B[lang] && BIKE_PAGES.length > 0 && <a href={urlBikes(lang)} aria-current={inBikes ? "true" : undefined}>{B[lang].nav}</a>}
+      {HO[lang] && STAYS.length > 0 && <a href={urlHotels(lang)} aria-current={inHo ? "true" : undefined}>{HO[lang].nav}</a>}
       {DP[lang] && DP_PAGES.length > 0 && <a href={urlDp(lang)} aria-current={inDp ? "true" : undefined}>{DP[lang].nav}</a>}
       {SP[lang] && SPA_PAGES.length > 0 && <a href={urlSpa(lang)} aria-current={inSpa ? "true" : undefined}>{SP[lang].nav}</a>}
     </nav>
@@ -87,11 +89,13 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
   .many .bar { flex-wrap: wrap; row-gap: 0; padding-bottom: 6px }
   .many .sect { order: 3; flex: 1 0 100%; margin-inline-end: 0 }
   .many .langmenu { margin-inline-start: auto }
-  /* Twelve sections in one row: the small size on any desktop width, one step smaller where the words are longest. */
-  @media (min-width: 1000px) {
-    .many .sect a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em }
-    :global(:lang(el)) .many .sect, :global(:lang(fr)) .many .sect { gap: 0 }
-    :global(:lang(el)) .many .sect a, :global(:lang(fr)) .many .sect a { padding: 10px 5px; font-size: 13px; letter-spacing: 0 }
+  /* Sixteen sections do not fit in one row in any language: on wide screens they stand beside the logo in two rows,
+     all in view, in the height the logo and one row took. Narrower windows keep the row that scrolls sideways. */
+  @media (min-width: 1000px) { .many .sect a { padding: 10px 7px; font-size: 14px; letter-spacing: .02em } }
+  @media (min-width: 1200px) {
+    .many .bar { flex-wrap: nowrap; padding-block: 8px }
+    .many .sect { order: 0; flex: 1 1 0; flex-wrap: wrap; overflow: visible; gap: 2px }
+    .many .sect a { padding: 9px 9px }
   }
   .sect a[aria-current] { background: var(--green); color: var(--green-ink) }
   .over .sect a { color: #fff } .over .sect a:hover { background: rgba(255, 255, 255, .16) }

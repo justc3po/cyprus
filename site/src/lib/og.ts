@@ -165,14 +165,14 @@ export async function placesCard(p: import("./places").PlacesPage, lang: Lang) {
     const x = st(p.s, lang), y = p.p.text[lang] ?? p.p.text.en!;
     return render(frame(lang, `${d.nav} · ${d.ui.regions[p.s.region]}`, x.name, x.kicker, h("div", { gap: 28 }, ...y.facts.filter((q) => q.v.length <= 16).slice(0, 3).map((q, i) => stat(q.v, q.k, [BAND, SEA, "#7fa9c9"][i]))), placeNear(p.s.lat, p.s.lng)));
   }
-  const bottom = h("div", { gap: 28 }, stat(String(SPOTS_PUB.length), d.nav, BAND), stat(String(REGIONS.filter((r) => inRegion(r).length).length), d.index.regionLabel, SEA));
+  const bottom = h("div", { gap: 28 }, stat(String(SPOTS_PUB.length), d.nav, BAND), stat(String(REGIONS.filter((r) => inRegion(r).length).length), (await import("./beaches")).BE[lang].index.areasH, SEA));
   return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.index.lead({ n: String(SPOTS_PUB.length) }).split(". ")[0] + ".", bottom));
 }
 
 export async function hikesCard(lang: Lang) {
   const { HK, HIKES_PUB, HREGIONS, hikesIn } = await import("./hikes");
   const d = HK[lang];
-  const bottom = h("div", { gap: 28 }, stat(String(HIKES_PUB.length), d.nav, BAND), stat(String(HREGIONS.filter((r) => hikesIn(r).length).length), d.index.regionLabel, SEA));
+  const bottom = h("div", { gap: 28 }, stat(String(HIKES_PUB.length), d.nav, BAND), stat(String(HREGIONS.filter((r) => hikesIn(r).length).length), (await import("./beaches")).BE[lang].index.areasH, SEA));
   return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.index.lead({ n: String(HIKES_PUB.length) }).split(". ")[0] + ".", bottom));
 }
 
@@ -249,6 +249,14 @@ export async function parksCard(p: import("./waterparks").ParkPage, lang: Lang) 
     : h("div", { gap: 28 }, stat(String(PARKS.length + LINKED.length), b.nav, BAND));
   return render(frame(lang, `${area ? nm(area, lang) : T[lang].country} · ${b.nav}`, c ? c.name : b.index.h1, c ? pat(c, lang).kicker : b.portal.h, bottom, dot));
 }
+/** Hotels: one page, with the number of hotels and areas. */
+export async function hotelsCard(lang: Lang) {
+  const { HO, STAYS, STAY_AREAS } = await import("./hotels");
+  const { BE } = await import("./beaches"); // its word for "areas", in the plural
+  const d = HO[lang], bottom = h("div", { gap: 28 }, stat(String(STAYS.length), d.nav, BAND), stat(String(STAY_AREAS.length), BE[lang].index.areasH, SEA));
+  return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.portal.d.replace("{n}", String(STAYS.length)), bottom));
+}
+
 /** Golf: the club's name and town, the price of 18 holes; the guide page and the section's front page have the count. */
 export async function golfCard(p: import("./golf").GolfPage, lang: Lang) {
   const { GO, CLUBS, gt } = await import("./golf");

@@ -1,0 +1,188 @@
+{
+  "nav": "Hoteluri",
+  "index": {
+    "h1": "Hoteluri în Cipru",
+    "seoTitle": "Hoteluri în Cipru pe zone: piscine, spa-uri, day pass",
+    "desc": "Hoteluri din Cipru pe zone ({n}), de la plajele din Protaras la satele din Troodos: care au piscină încălzită, spa, day pass sau primesc doar adulți.",
+    "lead": "Hotelurile din listă ({n}) merg de la plajele din Paphos și Protaras până în satele din Troodos și sunt grupate pe zone. Filtrele arată care au piscină încălzită, spa sau day pass pentru cei care nu sunt cazați și care primesc doar adulți.",
+    "count": "Hoteluri: {n}",
+    "filterH": "Alege hotelurile",
+    "regionLabel": "Zona",
+    "typeLabel": "Cu",
+    "all": "Toate",
+    "none": "Niciun hotel de aici nu se potrivește cu ambele filtre. Apasă „Toate” pe unul dintre rânduri.",
+    "faqH": "Hoteluri în Cipru: întrebări",
+    "faq": [
+      {
+        "q": "În ce zonă din Cipru e cel mai bine să stai?",
+        "a": "Protaras și Ayia Napa au cele mai cunoscute plaje cu nisip, dar multe hoteluri de acolo se închid iarna. Limassol e un oraș cu restaurante și cu hoteluri înșirate pe coastă, la est de el. Paphos are situri antice chiar lângă hoteluri, iar Latchi e aproape de traseele din Akamas. Troodos e pentru plimbări la munte și nopți de vară mai răcoroase. Larnaca e cea mai aproape de aeroportul principal."
+      },
+      {
+        "q": "Ce hoteluri din Cipru sunt deschise iarna?",
+        "a": "În Paphos, Limassol, Nicosia și la munte, multe hoteluri funcționează toată iarna, printre ele Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort și Casale Panayiotis. Pe malul mării, în est, cele mai multe se închid: Cavo Maris, de exemplu, se redeschide pe 24 martie 2027. Și Anassa, lângă Latchi, e închis până pe la 19 martie 2027, iar Amathus Beach Hotel din Limassol e închis între 4 ianuarie și 21 martie 2027."
+      },
+      {
+        "q": "Pot folosi piscina unui hotel fără să fiu cazat acolo?",
+        "a": "La multe hoteluri, da. Pentru o parte din hotelurile din listă ({dp}) avem și o pagină despre o zi la piscină: prețul, ce include și cum rezervi. Filtrează lista după „Day pass”."
+      },
+      {
+        "q": "Există hoteluri doar pentru adulți?",
+        "a": "Da. Ayã Resort din Ayia Napa, The Agora Hotel din Pano Lefkara și M Boutique Hotel din Paphos primesc doar adulți. St. George din Chlorakas și Leonardo Plaza Cypria Maris din Paphos primesc oaspeți de la 16 ani."
+      }
+    ],
+    "howH": "Cum e făcută lista",
+    "how": [
+      "Nu sunt aici toate hotelurile din Cipru. Lista cuprinde hotelurile despre care citisem deja pentru celelalte părți ale site-ului: locuri cu day pass, spa-uri, hoteluri cunoscute pentru arhitectură, hoteluri cu piscină încălzită și cele populare pe Instagram. Nu am stat în ele în numele portalului și nu le dăm note.",
+      "Marcajul „Alegerea redacției” îl primesc hoteluri pe care le-am ales din listele bloggerilor și ale paginilor de călătorie din Cipru și din clipuri care ne-au atras atenția. Este selecția noastră, nu o notă.",
+      "„Piscină încălzită” înseamnă că hotelul spune asta pe propriul site. Cele mai multe dintre aceste piscine sunt interioare. Lunile diferă de la hotel la hotel, așa că întreabă ce piscină va fi caldă la datele tale.",
+      "Nu dăm prețuri la camere, pentru că se schimbă zilnic. Stelele sunt categoria indicată de hotel. Lista acoperă zonele controlate de Republica Cipru."
+    ]
+  },
+  "kinds": {
+    "dp": "Day pass",
+    "heated": "Piscină încălzită",
+    "spa": "Spa",
+    "adults": "Doar adulți"
+  },
+  "chips": {
+    "heatedIn": "Piscină interioară încălzită",
+    "heatedOut": "Piscină exterioară încălzită",
+    "adults": "Doar adulți",
+    "age16": "De la 16 ani",
+    "spa": "Spa",
+    "dp": "Day pass",
+    "dpFrom": "Day pass {price}"
+  },
+  "explore": "Hoteluri: {area}",
+  "portal": {
+    "k": "Hoteluri",
+    "h": "Unde stai în Cipru",
+    "s": "hoteluri pe zone",
+    "p": "Hoteluri: {n}, zone: {areas}, de la resorturi pe malul mării la case de piatră în sate de munte. Vezi care au piscină încălzită, spa, day pass pentru vizitatori sau primesc doar adulți.",
+    "d": "Hoteluri pe zone ({n}): piscine încălzite, spa-uri, day pass-uri și hoteluri pentru adulți.",
+    "cta": "Toate hotelurile",
+    "alt": "Terasa unei camere de hotel, cu canapele turcoaz, deasupra unei peluze și a mării"
+  },
+  "items": {
+    "almyra": {
+      "k": "Pe faleza din Paphos, aproape de port",
+      "d": "Un hotel de design de 5 stele, cu linii albe și grădini lângă mare. E deschis tot anul, iar până în port faci cam zece minute pe jos."
+    },
+    "annabelle": {
+      "k": "Pe faleza din Paphos, cu fața spre port",
+      "d": "Un hotel de 5 stele condus de aceeași familie din 1985, cu piscine exterioare, o piscină interioară și un spa. Marea e chiar în față; pentru o plajă cu nisip mergi cu mașina la Coral Bay."
+    },
+    "aphrodite-hills": {
+      "k": "Kouklia, pe dealurile de la est de Paphos",
+      "d": "Hotelul de 5 stele al unui resort de golf de deasupra coastei, cu nouă piscine, un parc cu jocuri de apă, un club pentru copii și The Retreat Spa. E pe dealuri, nu pe plajă."
+    },
+    "azia": {
+      "k": "Pe malul mării în Chlorakas, la nord de Paphos",
+      "d": "Un resort all inclusive de 5 stele, cu șase restaurante, o piscină pentru familii, una pentru adulți și cluburi pentru copii de la șase luni. Pe lângă hotel trece o alee pavată, de-a lungul mării."
+    },
+    "cap-st-georges": {
+      "k": "Peyia, lângă portul Agios Georgios",
+      "d": "Un resort de 5 stele din piatră și sticlă, deschis din 2022, cu 202 camere și două zone de plajă. Are parc acvatic propriu, un driving range pentru golf și un spa cu piscină interioară pentru oaspeți de la 16 ani."
+    },
+    "elysium": {
+      "k": "Paphos, lângă Mormintele Regilor",
+      "d": "Un hotel de 5 stele între grădini, cu 287 de camere, o piscină pe mai multe niveluri și un golfuleț adăpostit cu nisip. Are cinci restaurante, o capelă și un mic amfiteatru."
+    },
+    "king-evelthon": {
+      "k": "Golful Chlorakas, la circa 5 km nord de Paphos",
+      "d": "Un resort de plajă pentru familii, al grupului Tsokkos, cu parcul acvatic Aqua Splash, un club pentru copii și ieșire direct pe plajă."
+    },
+    "leonardo-cypria-maris": {
+      "k": "Pe faleza din Paphos, la circa 3 km de port",
+      "d": "Un hotel de 4 stele pentru oaspeți de la 16 ani. Grădinile dau spre o plajă publică, iar piscina interioară funcționează tot anul."
+    },
+    "leonardo-laura-beach-splash": {
+      "k": "Chlorakas, la circa 5,6 km nord de Paphos",
+      "d": "Un resort de 4 stele pentru familii, cu 412 camere, cinci restaurante, un club pentru copii de 3–12 ani și parc acvatic propriu, deschis din aprilie până în octombrie."
+    },
+    "minthis": {
+      "k": "Tsada, pe dealurile de deasupra orașului Paphos",
+      "d": "Un resort de golf de 5 stele printre livezi de măslini, la zece minute cu mașina de Paphos. Terenul cu 18 găuri trece pe lângă o mănăstire din secolul al XII-lea, iar spa-ul are o piscină interioară de 25 de metri."
+    },
+    "st-george-paphos": {
+      "k": "Pe plaja din Chlorakas, la circa 6 km nord de Paphos",
+      "d": "Un resort de 4 stele cu 304 camere, pentru oaspeți de la 16 ani. E pe o plajă cu nisip și pietriș și are o piscină interioară încălzită din noiembrie până în martie."
+    },
+    "columbia-beach-resort": {
+      "k": "Golful Pissouri, la jumătatea drumului dintre Limassol și Paphos",
+      "d": "Un resort de 5 stele deasupra unei plaje liniștite cu pietriș, cu o piscină în stil lagună și un spa. Piscina interioară e încălzită iarna; cele exterioare nu sunt."
+    },
+    "ajax": {
+      "k": "Mesa Geitonia, la circa 1 km de faleza din Limassol",
+      "d": "Un hotel de oraș de 4 stele, departe de plajă, cu un spa, o piscină interioară pentru adulți și două piscine exterioare, una dintre ele pentru copii. Parcarea e gratuită."
+    },
+    "amara": {
+      "k": "Agios Tychonas, la est de Limassol",
+      "d": "Un hotel de 5 stele din 2019, unde toate cele 207 camere au vedere la mare. Are o piscină cu apă de mare pentru adulți, restaurante precum Matsuhisa și Locatelli și o Cheie Michelin."
+    },
+    "amathus-beach-hotel": {
+      "k": "Agios Tychonas, la est de Limassol",
+      "d": "Un hotel de plajă de 5 stele, deschis din 1973, cu două plaje, o piscină pentru familii cu tobogane și piscine pentru adulți. E închis pentru renovare din 4 ianuarie până pe 21 martie 2027."
+    },
+    "atlantica-miramare-beach": {
+      "k": "Potamos Germasogeia, zona hotelurilor din Limassol",
+      "d": "Un hotel de 4 stele la câțiva pași de plajă, cu patru piscine: una pentru adulți, una pentru familii, una pentru copii și una interioară. Magazinele, barurile și restaurantele sunt la circa 400 de metri."
+    },
+    "city-of-dreams-mediterranean": {
+      "k": "La marginea de vest a orașului Limassol, lângă My Mall",
+      "d": "Un resort-cazinou de 5 stele cu aproape 500 de camere, deschis din 2023. Nu e la mare: plaja Lady's Mile e la cinci minute cu mașina. Iarna încălzește două piscine pentru oaspeții săi, una dintre ele exterioară."
+    },
+    "crowne-plaza-limassol": {
+      "k": "La începutul falezei din Limassol",
+      "d": "Un hotel de plajă de 4 stele, cel mai apropiat de centru, după cum spune chiar el: poți merge pe jos până în orașul vechi și la marină. Piscina interioară e ținută la 29–30 °C din noiembrie până în aprilie."
+    },
+    "four-seasons-limassol": {
+      "k": "Pe o plajă cu nisip din Agios Tychonas, la est de Limassol",
+      "d": "Un hotel independent de 5 stele, care nu face parte din lanțul canadian Four Seasons. Are o plajă cu nisip, o piscină principală mare, o piscină pentru adulți și o piscină interioară încălzită tot anul."
+    },
+    "grand-resort-limassol": {
+      "k": "Parekklisia, la circa 11 km est de orașul vechi din Limassol",
+      "d": "Un hotel de plajă de 5 stele cu 255 de camere, piscine în stil lagună, o piscină pentru copii, o plajă privată cu nisip și o piscină interioară încălzită iarna."
+    },
+    "parklane": {
+      "k": "Pe coasta de la est de Limassol",
+      "d": "Un resort de plajă mare, de 5 stele, din Luxury Collection de la Marriott, cu 274 de camere, suite și vile, deschis tot anul. Familiile vin pentru clubul pentru copii cu castel și pentru parcul cu jocuri de apă."
+    },
+    "royal-apollonia": {
+      "k": "Potamos Germasogeia, la 5 km de centrul orașului Limassol",
+      "d": "Un hotel de 5 stele chiar pe plajă, cu 204 camere, o piscină largă în stil lagună, o piscină pentru copii cu tobogane și o piscină interioară încălzită iarna."
+    },
+    "st-raphael": {
+      "k": "Pyrgos, pe coasta de la est de Limassol",
+      "d": "Un resort de plajă de 5 stele cu marină proprie, o plajă largă, două piscine exterioare și una interioară, mică. E unul dintre hotelurile de plajă cele mai îndepărtate de oraș."
+    },
+    "golden-bay": {
+      "k": "Pe plajă, la circa 10 km est de Larnaca",
+      "d": "Un hotel de 5 stele pe o plajă largă cu nisip, la 15 km de aeroport, cu o piscină în stil lagună în grădini și o piscină interioară încălzită iarna. Un autobuz public oprește la intrare."
+    },
+    "agora-hotel": {
+      "k": "Pano Lefkara, pe dealurile dintre Larnaca și Limassol",
+      "d": "Un hotel doar pentru adulți, cu 18 camere în jurul unei curți cu piscină, pe locul pieței satului din anii 1920. Are o Cheie Michelin."
+    },
+    "aya-resort": {
+      "k": "Ayia Thekla, la circa 7 km de centrul stațiunii Ayia Napa",
+      "d": "Un hotel doar pentru adulți, cu 48 de suite în jurul unei piscine de 3.000 m² cu o insulă în mijloc. S-a deschis în 2025 și nu e pe plajă. Vara, la piscină pun muzică DJ-i."
+    },
+    "constantinos-the-great": {
+      "k": "Plaja Vrissi, Protaras",
+      "d": "Un hotel de 5 stele chiar pe plajă, în mijlocul stațiunii Protaras, la mai puțin de un kilometru de Fig Tree Bay. Se închide de la mijlocul lui noiembrie până la sfârșitul lui martie."
+    },
+    "grecian-park": {
+      "k": "Deasupra golfului Konnos, la Capul Greco",
+      "d": "Un hotel de 5 stele pe panta de deasupra unuia dintre cele mai cunoscute golfulețe ale insulei. Cliff Bar, barul său în aer liber, funcționează din aprilie până în noiembrie."
+    },
+    "mare-ayia-napa": {
+      "k": "Pe coastă, între Ayia Napa și Capul Greco",
+      "d": "Un resort all inclusive de 5 stele pentru familii, numit până în 2025 Atlantica Mare Village. Funcționează de la sfârșitul lui martie până la sfârșitul lui octombrie."
+    },
+    "hilton-nicosia": {
+      "k": "Engomi, cartierul de afaceri din Nicosia",
+      "d": "Un hotel de oraș de 5 stele, cu o piscină în stil lagună în grădini, administrat de Louis Hotels. E fostul Hilton Park, nu vechiul Hilton de pe bulevardul Makarios."
+    }
+  }
+}

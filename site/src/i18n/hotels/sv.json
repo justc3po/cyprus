@@ -1,0 +1,188 @@
+{
+  "nav": "Hotell",
+  "index": {
+    "h1": "Hotell på Cypern",
+    "seoTitle": "Hotell på Cypern per område: pooler, spa, dagspass",
+    "desc": "{n} hotell på Cypern per område, från stränderna i Protaras till byarna i Troodos: vilka som har uppvärmd pool, spa eller dagspass eller är endast för vuxna.",
+    "lead": "{n} hotell, från stränderna i Pafos och Protaras till byarna i Troodos, ordnade efter område. Filtren visar vilka som har uppvärmd pool, spa eller dagspass för den som inte bor där, och vilka som bara tar emot vuxna.",
+    "count": "Hotell: {n}",
+    "filterH": "Välj hotell",
+    "regionLabel": "Område",
+    "typeLabel": "Med",
+    "all": "Alla",
+    "none": "Inget hotell här passar båda filtren. Tryck på ”Alla” i en av raderna.",
+    "faqH": "Hotell på Cypern: frågor",
+    "faq": [
+      {
+        "q": "Vilket område på Cypern är bäst att bo i?",
+        "a": "Protaras och Ayia Napa har de mest kända sandstränderna, men många hotell där stänger över vintern. Limassol är en stad med restauranger och hotell längs kusten österut. I Pafos ligger antika platser alldeles intill hotellen, och Latchi ligger nära lederna på Akamas. Troodos är till för bergsvandringar och svalare sommarnätter. Larnaca ligger närmast den största flygplatsen."
+      },
+      {
+        "q": "Vilka hotell på Cypern har öppet på vintern?",
+        "a": "I Pafos, Limassol, Nicosia och bergen har många hotell öppet hela vintern, bland dem Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort och Casale Panayiotis. Vid havet i öster stänger de flesta: Cavo Maris öppnar till exempel igen den 24 mars 2027. Anassa nära Latchi är också stängt till omkring den 19 mars 2027, och Amathus Beach Hotel i Limassol från 4 januari till 21 mars 2027."
+      },
+      {
+        "q": "Kan jag använda en hotellpool utan att bo där?",
+        "a": "På många hotell, ja. För {dp} hotell på den här sidan har vi en egen sida om en dag vid poolen: priset, vad som ingår och hur du bokar. Filtrera listan på ”Dagspass”."
+      },
+      {
+        "q": "Finns det hotell bara för vuxna?",
+        "a": "Ja. Ayã Resort i Ayia Napa, The Agora Hotel i Pano Lefkara och M Boutique Hotel i Pafos tar bara emot vuxna. St. George i Chlorakas och Leonardo Plaza Cypria Maris i Pafos tar emot gäster från 16 år."
+      }
+    ],
+    "howH": "Så är listan gjord",
+    "how": [
+      "Det här är inte alla hotell på Cypern. Listan har de hotell som vi redan har läst om för de andra delarna av webbplatsen: ställen med dagspass, spa, hotell som är kända för sin arkitektur, hotell med uppvärmd pool och sådana som är populära på Instagram. Vi har inte bott på dem för portalens räkning, och vi betygsätter dem inte.",
+      "Märket ”Redaktionens val” går till hotell som vi har valt ur sammanställningar från Cypernbloggare och resesidor och ur videor som fångade vår uppmärksamhet. Det är vårt urval, inte ett betyg.",
+      "”Uppvärmd pool” betyder att hotellet självt säger det på sin webbplats. De flesta av poolerna ligger inomhus. Månaderna skiljer sig från hotell till hotell, så fråga vilken pool som är varm när du reser.",
+      "Vi anger inga rumspriser, eftersom de ändras varje dag. Stjärnorna är hotellets egen kategori. Listan omfattar de områden som kontrolleras av Republiken Cypern."
+    ]
+  },
+  "kinds": {
+    "dp": "Dagspass",
+    "heated": "Uppvärmd pool",
+    "spa": "Spa",
+    "adults": "Endast vuxna"
+  },
+  "chips": {
+    "heatedIn": "Uppvärmd inomhuspool",
+    "heatedOut": "Uppvärmd utomhuspool",
+    "adults": "Endast vuxna",
+    "age16": "Från 16 år",
+    "spa": "Spa",
+    "dp": "Dagspass",
+    "dpFrom": "Dagspass {price}"
+  },
+  "explore": "Hotell: {area}",
+  "portal": {
+    "k": "Hotell",
+    "h": "Var du kan bo på Cypern",
+    "s": "hotell per område",
+    "p": "{n} hotell i {areas} områden, från resorter vid havet till stenhus i bergsbyar. Se vilka som har uppvärmd pool, spa eller dagspass för besökare och vilka som bara tar emot vuxna.",
+    "d": "{n} hotell per område: uppvärmda pooler, spa, dagspass och hotell för vuxna.",
+    "cta": "Alla hotell",
+    "alt": "Terrass till ett hotellrum med turkosa soffor ovanför en gräsmatta och havet"
+  },
+  "items": {
+    "almyra": {
+      "k": "Strandpromenaden i Pafos, nära hamnen",
+      "d": "Ett 5-stjärnigt designhotell med vita linjer och trädgårdar vid havet. Det har öppet året runt, och hamnen ligger omkring tio minuters promenad bort."
+    },
+    "annabelle": {
+      "k": "Strandpromenaden i Pafos, mitt emot hamnen",
+      "d": "Ett 5-stjärnigt hotell som samma familj har drivit sedan 1985, med utomhuspooler, en inomhuspool och ett spa. Havet ligger framför hotellet; till en sandstrand kör man till Coral Bay."
+    },
+    "aphrodite-hills": {
+      "k": "Kouklia, i kullarna öster om Pafos",
+      "d": "Det 5-stjärniga hotellet på en golfresort ovanför kusten, med nio pooler, vattenlekpark, barnklubb och The Retreat Spa. Det ligger uppe i kullarna, inte vid stranden."
+    },
+    "azia": {
+      "k": "Vid havet i Chlorakas, norr om Pafos",
+      "d": "En 5-stjärnig resort med all inclusive, sex restauranger, en familjepool, en vuxenpool och klubbar för barn från sex månaders ålder. En belagd gångväg löper längs havet förbi hotellet."
+    },
+    "cap-st-georges": {
+      "k": "Peyia, vid hamnen i Agios Georgios",
+      "d": "En 5-stjärnig resort i sten och glas, öppen sedan 2022, med 202 rum och två strandområden. Den har egen vattenpark, en driving range och ett spa med inomhuspool för gäster från 16 år."
+    },
+    "elysium": {
+      "k": "Pafos, intill Kungagravarna",
+      "d": "Ett 5-stjärnigt hotell bland trädgårdar med 287 rum, en pool i flera nivåer och en skyddad sandvik. Det har fem restauranger, ett kapell och en liten amfiteater."
+    },
+    "king-evelthon": {
+      "k": "Chlorakasbukten, omkring 5 km norr om Pafos",
+      "d": "En strandresort för familjer i Tsokkosgruppen, med vattenparken Aqua Splash, barnklubb och utgång direkt till stranden."
+    },
+    "leonardo-cypria-maris": {
+      "k": "Vid havet i Pafos, omkring 3 km från hamnen",
+      "d": "Ett 4-stjärnigt hotell för gäster från 16 år. Trädgården leder ner till en allmän strand, och inomhuspoolen har öppet året runt."
+    },
+    "leonardo-laura-beach-splash": {
+      "k": "Chlorakas, omkring 5,6 km norr om Pafos",
+      "d": "En 4-stjärnig familjeresort med 412 rum, fem restauranger, barnklubb för åldrarna 3 till 12 år och egen vattenpark som har öppet från april till oktober."
+    },
+    "minthis": {
+      "k": "Tsada, i kullarna ovanför Pafos",
+      "d": "En 5-stjärnig golfresort bland olivlundar, tio minuter med bil från Pafos. Banan med 18 hål går förbi ett kloster från 1100-talet, och spat har en 25 meter lång inomhuspool."
+    },
+    "st-george-paphos": {
+      "k": "Stranden i Chlorakas, omkring 6 km norr om Pafos",
+      "d": "En 4-stjärnig resort med 304 rum för gäster från 16 år. Den ligger vid en strand med sand och småsten och har en inomhuspool som värms upp från november till mars."
+    },
+    "columbia-beach-resort": {
+      "k": "Pissouribukten, halvvägs mellan Limassol och Pafos",
+      "d": "En 5-stjärnig resort ovanför en lugn stenstrand, med en lagunliknande pool och ett spa. Inomhuspoolen är uppvärmd på vintern, men inte utomhuspoolerna."
+    },
+    "ajax": {
+      "k": "Mesa Geitonia, omkring 1 km från havet i Limassol",
+      "d": "Ett 4-stjärnigt stadshotell en bit från stranden, med spa, en inomhuspool för vuxna och två utomhuspooler, varav en för barn. Parkeringen är gratis."
+    },
+    "amara": {
+      "k": "Agios Tychonas, öster om Limassol",
+      "d": "Ett 5-stjärnigt hotell från 2019 där vart och ett av de 207 rummen vetter mot havet. Det har en havsvattenpool för vuxna, restauranger som Matsuhisa och Locatelli och en Michelin Key."
+    },
+    "amathus-beach-hotel": {
+      "k": "Agios Tychonas, öster om Limassol",
+      "d": "Ett 5-stjärnigt strandhotell, öppet sedan 1973, med två stränder, en familjepool med rutschbanor och pooler för vuxna. Det är stängt för renovering från 4 januari till 21 mars 2027."
+    },
+    "atlantica-miramare-beach": {
+      "k": "Potamos Germasogeia, hotellstråket i Limassol",
+      "d": "Ett 4-stjärnigt hotell några steg från stranden, med fyra pooler: en för vuxna, en för familjer, en för barn och en inomhus. Butiker, barer och restauranger ligger omkring 400 meter bort."
+    },
+    "city-of-dreams-mediterranean": {
+      "k": "Limassols västra utkant, nära My Mall",
+      "d": "En 5-stjärnig kasinoresort med nästan 500 rum, öppen sedan 2023. Den ligger inte vid havet: till Lady's Mile Beach är det fem minuter med bil. För sina egna gäster värmer den upp två pooler på vintern, varav en utomhus."
+    },
+    "crowne-plaza-limassol": {
+      "k": "Där strandpromenaden i Limassol börjar",
+      "d": "Ett 4-stjärnigt strandhotell, enligt egen uppgift det som ligger närmast centrum: du kan gå till gamla stan och marinan. Inomhuspoolen håller 29–30 °C från november till april."
+    },
+    "four-seasons-limassol": {
+      "k": "Vid en sandstrand i Agios Tychonas, öster om Limassol",
+      "d": "Ett fristående 5-stjärnigt hotell som inte hör till den kanadensiska kedjan Four Seasons. Det har sandstrand, en stor huvudpool, en vuxenpool och en inomhuspool som är uppvärmd året runt."
+    },
+    "grand-resort-limassol": {
+      "k": "Parekklisia, omkring 11 km öster om Limassols gamla stad",
+      "d": "Ett 5-stjärnigt strandhotell med 255 rum, lagunliknande pooler, barnpool, privat sandstrand och en inomhuspool som är uppvärmd på vintern."
+    },
+    "parklane": {
+      "k": "Vid kusten öster om Limassol",
+      "d": "En stor 5-stjärnig strandresort i Marriotts Luxury Collection med 274 rum, sviter och villor, öppen året runt. Familjer kommer för barnklubben med ett slott och för vattenlekparken."
+    },
+    "royal-apollonia": {
+      "k": "Potamos Germasogeia, 5 km från centrala Limassol",
+      "d": "Ett 5-stjärnigt hotell precis vid stranden med 204 rum, en vidsträckt lagunliknande pool, en barnpool med rutschbanor och en inomhuspool som är uppvärmd på vintern."
+    },
+    "st-raphael": {
+      "k": "Pyrgos, vid kusten öster om Limassol",
+      "d": "En 5-stjärnig strandresort med egen marina, bred strand, två utomhuspooler och en liten inomhuspool. Det är ett av de strandhotell som ligger längst från stan."
+    },
+    "golden-bay": {
+      "k": "Vid stranden omkring 10 km öster om Larnaca",
+      "d": "Ett 5-stjärnigt hotell vid en bred sandstrand, 15 km från flygplatsen, med en lagunliknande pool i trädgården och en inomhuspool som är uppvärmd på vintern. En linjebuss stannar vid entrén."
+    },
+    "agora-hotel": {
+      "k": "Pano Lefkara, i kullarna mellan Larnaca och Limassol",
+      "d": "Ett hotell endast för vuxna med 18 rum kring en innergård med pool, på platsen för byns marknad från 1920-talet. Det har en Michelin Key."
+    },
+    "aya-resort": {
+      "k": "Ayia Thekla, omkring 7 km från centrala Ayia Napa",
+      "d": "Ett hotell endast för vuxna med 48 sviter kring en pool på 3 000 m² med en ö i mitten. Det öppnade 2025 och ligger inte vid stranden. På sommaren spelar DJ:ar vid poolen."
+    },
+    "constantinos-the-great": {
+      "k": "Vrysistranden, Protaras",
+      "d": "Ett 5-stjärnigt hotell direkt vid stranden mitt i Protaras, mindre än en kilometer från Fig Tree Bay. Det är stängt från mitten av november till slutet av mars."
+    },
+    "grecian-park": {
+      "k": "Ovanför Konnosbukten vid Kap Greco",
+      "d": "Ett 5-stjärnigt hotell på sluttningen ovanför en av öns mest kända vikar. Utomhusbaren Cliff Bar har öppet från april till november."
+    },
+    "mare-ayia-napa": {
+      "k": "Vid kusten mellan Ayia Napa och Kap Greco",
+      "d": "En 5-stjärnig familjeresort med all inclusive, som fram till 2025 hette Atlantica Mare Village. Den har öppet från slutet av mars till slutet av oktober."
+    },
+    "hilton-nicosia": {
+      "k": "Engomi, Nicosias affärskvarter",
+      "d": "Ett 5-stjärnigt stadshotell med en lagunliknande pool i trädgården, som drivs av Louis Hotels. Det här är tidigare Hilton Park, inte gamla Hilton på Makarios Avenue."
+    }
+  }
+}

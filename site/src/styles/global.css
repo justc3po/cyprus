@@ -182,6 +182,7 @@ td .sm, th .sm { display: none }
 [dir="rtl"] .mapcard .legend { direction: ltr }
 :root:has(.site.many) { --hdr: 86px }
 @media (max-width: 720px) { :root:has(.site.many) { --hdr: 79px } }
+@media (min-width: 1200px) { :root:has(.site.many) { --hdr: 83px } }
 
 /* Lists of places (every section): the filter bar sticks only while its .listing is on screen; cards with a photo or a drawing on top. */
 .listing { display: flex; flex-direction: column; gap: 22px }

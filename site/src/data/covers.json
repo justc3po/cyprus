@@ -380,6 +380,11 @@
     "url": "https://hotelcms-production.imgix.net/columbiaresort.com/wp-content/uploads/2026/03/Profitroom-Images-8.jpg",
     "date": "2026-12-27"
   },
+  "daypass/daypass__crowne-plaza-limassol": {
+    "page": "https://limassol.crowneplaza.com/experience/spa-wellness/",
+    "url": "https://limassol.crowneplaza.com/wp-content/uploads/2021/03/spa-indoor-facilities.jpg",
+    "date": "2026-12-27"
+  },
   "daypass/daypass__elysium": {
     "page": "https://www.elysium-hotel.com/",
     "url": "https://www.elysium-hotel.com/api/media/file/elysium-1780998648525-s-pools-beach-530x354-1440x960.avif",
@@ -852,6 +857,11 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "date": "2026-12-27"
   },
+  "places/places__ambelikos-potamitissa": {
+    "page": "https://ambelikos.com/gallery/",
+    "url": "https://ambelikos.com/wp-content/uploads/2022/06/Restaurant_1.jpg",
+    "date": "2026-12-27"
+  },
   "places/places__amirou-monastery": {
     "page": "https://www.instagram.com/p/DYESm2lAnzz/",
     "url": "https://www.instagram.com/p/DYESm2lAnzz/",
@@ -870,12 +880,13 @@
     "date": "2026-12-27"
   },
   "places/places__casale-panayiotis": {
-    "page": "https://commons.wikimedia.org/wiki/File:279Zypern_Ioannis_Lampadistis_(13972884139).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/279Zypern_Ioannis_Lampadistis_%2813972884139%29.jpg",
-    "title": "279Zypern Ioannis Lampadistis (13972884139)",
-    "by": "Rüdiger Stehn from Kiel, Deutschland",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://www.casalepanayiotis.com/",
+    "url": "https://static.guestcentric.net/bin/7a5c00d795d92716/casale-panayiotis-imageLinkddd_68451.jpg",
+    "date": "2026-12-27"
+  },
+  "places/places__cavo-maris-protaras": {
+    "page": "https://cavomaris.com/",
+    "url": "https://cavomaris.com/wp-content/uploads/2025/06/Cavo-Maris-Beach-Hotel-7.jpg",
     "date": "2026-12-27"
   },
   "places/places__cyprus-classic-motor-museum": {
@@ -1069,6 +1080,11 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "date": "2026-12-27"
   },
+  "places/places__pendeli-resort": {
+    "page": "https://www.pendeliresort.com/wellness/pool",
+    "url": "https://www.pendeliresort.com/Resources/PageImages/Pendeli-resort/pool/pool-4.jpg",
+    "date": "2026-12-27"
+  },
   "places/places__platres": {
     "page": "https://commons.wikimedia.org/wiki/File:Panayia_Faneromeni_chapel_at_Platres.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Panayia_Faneromeni_chapel_at_Platres.jpg",
@@ -1081,6 +1097,11 @@
   "places/places__radisson-blu-larnaca": {
     "page": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-larnaca",
     "url": "https://media.radissonhotels.net/image/radisson-blu-hotel-larnaca/exterior/16256-117384-f64634360_4K.jpg",
+    "date": "2026-12-27"
+  },
+  "places/places__serbellas-boutique-hotel": {
+    "page": "https://serbellashotel.com/",
+    "url": "https://serbellashotel.com/wp-content/uploads/2026/11/KZR0323.jpg",
     "date": "2026-12-27"
   },
   "places/places__skarinou": {
@@ -1113,15 +1134,30 @@
     "by": "@kipr_ekskursii",
     "date": "2026-12-27"
   },
+  "restaurants/ayia-napa__cliff-bar": {
+    "page": "https://www.grecianpark.com/en/dine-n-drink/cliff-bar/12",
+    "url": "https://api.grecianhotels.com/tenant_client1/uploads/2022/08/7c2a1262-1-1.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/ayia-napa__de-medici": {
     "page": "https://demedicicy.com/",
     "url": "https://demedicicy.com/wp-content/uploads/2019/05/Salad.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/ayia-napa__glasshouse": {
+    "page": "https://www.glasshouse.com.cy/",
+    "url": "https://cdn.prod.website-files.com/66c459db73dd66db71858fd1/66cae85d9f89ac4f35749cc7_hero.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/ayia-napa__hokkaido": {
     "page": "https://hokkaido.com.cy/",
     "url": "https://hokkaido.com.cy/wp-content/uploads/2019/02/sushi.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/ayia-napa__karas-fish-tavern": {
+    "page": "https://karasfishtavern.com/",
+    "url": "https://karasfishtavern.com/wp-content/uploads/2025/02/featured-img.jpg",
+    "date": "2026-12-27"
   },
   "restaurants/ayia-napa__old-village-tavern": {
     "page": "https://oldvillagetavern.com/",
@@ -1142,6 +1178,42 @@
     "page": "https://tavernanapa1976.com/",
     "url": "https://framerusercontent.com/images/ej2Tb9eTcCvTDx82ODyB8H9PqK4.webp?width=1920&height=1280",
     "date": "2026-12-26"
+  },
+  "restaurants/ayia-napa__vangelis-tavern": {
+    "page": "https://vangelistavern.com/",
+    "url": "https://vangelistavern.com/wp-content/uploads/2023/03/072a3b78-a9b1-11eb-b530-f2946a9e99e4_107m.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/larnaca__famelia": {
+    "page": "https://famelia.com.cy/",
+    "url": "https://assets.cdn.filesafe.space/Fue6k2uC1ybyHctEmZWB/media/6865fadbb89cfb7a67215cbe.jpeg",
+    "date": "2026-12-27"
+  },
+  "restaurants/larnaca__militzis": {
+    "page": "https://militzis.com/",
+    "url": "https://img1.wsimg.com/isteam/ip/112f9b81-819c-434e-92e5-dbe809f91e38/IMG_7805.JPG",
+    "date": "2026-12-27"
+  },
+  "restaurants/larnaca__nippon": {
+    "page": "https://www.nipponjapanese.com/",
+    "url": "https://static.wixstatic.com/media/d6a33b_53d96e7e61a547d39aca3a3a6cb2fab5~mv2_d_3096_1856_s_2.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/larnaca__petros-nikolaou-choirokoitia": {
+    "page": "https://www.instagram.com/reel/DefGheEq-AP/",
+    "url": "https://www.instagram.com/reel/DefGheEq-AP/",
+    "by": "@fest.fan.cy",
+    "date": "2026-12-27"
+  },
+  "restaurants/larnaca__stavris-kitchen": {
+    "page": "https://www.stavriskitchen.com/",
+    "url": "https://assets.cdn.filesafe.space/Zxg7zLttjpIjyBEC8WpI/media/67fe640e11cc7132294df6d2.jpeg",
+    "date": "2026-12-27"
+  },
+  "restaurants/larnaca__to-patrikon": {
+    "page": "https://topatrikon.com/gallery/",
+    "url": "https://topatrikon.com/wp-content/uploads/2026/04/IMG_5201.jpg",
+    "date": "2026-12-27"
   },
   "restaurants/larnaca__valtou-rigani": {
     "page": "https://www.valtourigani.com/",
@@ -1198,10 +1270,25 @@
     "url": "https://d3ru3jp09z7vmo.cloudfront.net/assets/public/styles/wide/public/2026-11/AnaisWinter_Gallery_05.png.webp?VersionId=kUhHUVv7r1nu3SqoyoKFNdjvHpH_OtHJ&itok=WufTMZsK",
     "date": "2026-12-26"
   },
+  "restaurants/limassol__bao-pau": {
+    "page": "https://www.baopau.com/",
+    "url": "https://www.baopau.com/wp-content/uploads/2023/03/DSC06812-e1679606008881.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/limassol__beefbar-limassol": {
     "page": "https://beefbar.com/cyprus/",
     "url": "https://beefbar.com/wp-content/uploads/2024/07/cyprus-architecture-design-restaurant-beefbar-uai-1367x1367.png",
     "date": "2026-12-26"
+  },
+  "restaurants/limassol__cinema": {
+    "page": "https://cinemalimassol.com/gallery",
+    "url": "https://cinemalimassol.com/wp-content/uploads/Gallery.webp",
+    "date": "2026-12-27"
+  },
+  "restaurants/limassol__cor-gastronomy": {
+    "page": "https://cor.cy/",
+    "url": "https://cor.cy/storage/img/1600/site/01KTFC2ETRZS79Z7MBGY1208BJ.jpg.webp",
+    "date": "2026-12-27"
   },
   "restaurants/limassol__dionysus-mansion": {
     "page": "https://dionysusmansion.com/",
@@ -1217,6 +1304,11 @@
     "page": "https://carobmill-restaurants.com/featured-item/karatello-tavern/",
     "url": "https://carobmill-restaurants.com/wp-content/uploads/2020/11/karatello_bg.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/limassol__leila": {
+    "page": "https://leila.cy/",
+    "url": "https://static.tildacdn.com/tila6161-3835-4864-b036-356661323339/photo_4.jpg",
+    "date": "2026-12-27"
   },
   "restaurants/limassol__limanaki": {
     "page": "https://www.amathuslimassol.com/dining-bars/limanaki-fish-restaurant/",
@@ -1248,6 +1340,11 @@
     "url": "https://mostrameze.com/img/terrace.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/limassol__musa": {
+    "page": "https://musa-restaurant.com/",
+    "url": "https://musa-restaurant.com/wp-content/uploads/2024/04/SliderRevolution1.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/limassol__nammos-limassol": {
     "page": "https://nammos.com/limassol",
     "url": "https://nammos.com/sites/default/files/styles/max_2600x2600/public/2026-04/1-nammos_limassol-slider_1.webp?itok=662LfzGW",
@@ -1257,6 +1354,11 @@
     "page": "https://www.neonphaliron.com/gallery",
     "url": "https://www.neonphaliron.com/assets/img/gallery/lounge.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/limassol__nerea": {
+    "page": "https://www.amarahotel.com/restaurants/nerea/",
+    "url": "https://www.amarahotel.com/api/media/file/amara-nerea.webp",
+    "date": "2026-12-27"
   },
   "restaurants/limassol__old-limassol": {
     "page": "https://oldlimassol.com/",
@@ -1283,30 +1385,105 @@
     "url": "https://www.amarahotel.com/api/media/file/ristorante-locatelli-2560x1440.avif",
     "date": "2026-12-26"
   },
+  "restaurants/limassol__roe-and-bone": {
+    "page": "https://roeandbone.com/gallery",
+    "url": "https://roeandbone.com/wp-content/uploads/2024/04/9D3A1934-scaled.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/limassol__salone": {
+    "page": "https://salonehospitality.com/salone-pizza-pasta-bar",
+    "url": "https://static.tildacdn.com/tild6662-6465-4034-a636-633561643965/photo_52422745732762.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/limassol__seasons-oriental": {
+    "page": "https://www.fourseasons.com.cy/dine-in-style",
+    "url": "https://www.fourseasons.com.cy/Resources/PageImages/Thumb/1200x600/restaurants/Seasons_Oriental_1200x600.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/limassol__sera-by-ettore-botrini": {
     "page": "https://fourseasons.com.cy/dine-in-style",
     "url": "https://fourseasons.com.cy/Resources/PageImages/Thumb/1200x600/restaurants/Sera1200x600_.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/limassol__shibui": {
+    "page": "https://salonehospitality.com/shibui-asian-gourmet-club",
+    "url": "https://static.tildacdn.com/tild3631-6632-4732-b939-626162323461/SHIBUI_Intetior3.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/limassol__the-grill-room": {
+    "page": "https://www.amathuslimassol.com/dining-bars/the-grill-room/",
+    "url": "https://www.amathuslimassol.com/wp-content/uploads/2019/12/grillroom-outdoor_1920x1080_acf_cropped.webp",
+    "date": "2026-12-27"
   },
   "restaurants/limassol__the-polo-alasia": {
     "page": "https://www.alasiahotel.com.cy/the-polo-bar-restaurant",
     "url": "https://www.alasiahotel.com.cy/Resources/PageImages/6-DINE-POLO-BAR-RESTAURANT/6-POLO-RESTAURANT-MAIN-TOP-TABLE-WITH-HORSES-small.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/limassol__tropical-four-seasons": {
+    "page": "https://fourseasons.com.cy/dine-in-style",
+    "url": "https://fourseasons.com.cy/Resources/PageImages/Thumb/1200x600/restaurants/tropical_koi_lagoon.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/nicosia__barrio": {
+    "page": "https://barrio.cy/",
+    "url": "https://barrio.fra1.cdn.digitaloceanspaces.com/prod/media/Space/0R2A0707-20261031135659472-05.webp",
+    "date": "2026-12-27"
+  },
   "restaurants/nicosia__gefsikleous-62": {
     "page": "https://geusicleous62.com/",
     "url": "https://geusicleous62.com/cypophoa/2021/06/gef62.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/nicosia__oi-mageirisses": {
+    "page": "https://oimageirisses.com/en/gallery/",
+    "url": "https://oimageirisses.com/wp-content/uploads/2023/12/Professional-serving-1.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/nicosia__palaia-elia": {
+    "page": "https://palaiaelia.com/home-eng",
+    "url": "https://images.squarespace-cdn.com/content/v1/67e0ddb4cfc8ba5dbddd6cf5/b2285457-a63c-4f35-af80-a6abbba470d2/Palaia+Elia+-+other+1920x1080-02.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/nicosia__pralina-experience": {
+    "page": "https://www.pralinacy.com/en/experience",
+    "url": "https://www.pralinacy.com/storage/cache/1920x1080/6319e08b12a46.png",
+    "date": "2026-12-27"
   },
   "restaurants/nicosia__pyxida-nicosia": {
     "page": "https://pyxidafishtavern.com/",
     "url": "https://pyxidafishtavern.com/wp-content/uploads/2025/10/CR5_6739-HDR-scaled.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/nicosia__rous": {
+    "page": "https://rous.com.cy/",
+    "url": "https://www.rous.com.cy/wp-content/uploads/2026/08/hero.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/nicosia__salt-and-fire": {
+    "page": "https://saltandfire.co/en/",
+    "url": "https://saltandfire.co/Cache/Content/Images/60c004edb740e52e4b28d0c1cac05acf.img.png",
+    "date": "2026-12-27"
+  },
+  "restaurants/nicosia__the-royal-goat-farm": {
+    "page": "https://www.theroyalgoatfarm.com/",
+    "url": "https://www.theroyalgoatfarm.com/wp-content/uploads/2023/09/home-estiatorio-04-n-02.jpg?id=2159",
+    "date": "2026-12-27"
+  },
   "restaurants/nicosia__to-anamma": {
     "page": "https://toanamma.com/",
     "url": "https://cdn.b3web.xyz/web/toanamma/optimized2020-11-13.jpg1676548412.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/nicosia__tocayo": {
+    "page": "https://www.cesorogroup.com/tocayo",
+    "url": "https://images.squarespace-cdn.com/content/v1/667ac47284dd555d3e7d31be/beefb233-5ce2-4dbb-b31c-3ca171451604/Copy+of+tocayo_6247+%281%29.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/nicosia__topika-meze-bar": {
+    "page": "https://www.topikamezebar.com/",
+    "url": "https://static.wixstatic.com/media/c56ed5_5684e8530ae047bdbb3fbe66eb4b9198~mv2.jpg",
+    "date": "2026-12-27"
   },
   "restaurants/nicosia__tsipouraki-mezedaki": {
     "page": "https://www.tsipourakimezedaki.com/",
@@ -1333,6 +1510,16 @@
     "url": "https://www.gourmettaverna.com/wp-content/uploads/2019/03/MG_39091.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/paphos__kikas-garden": {
+    "page": "https://www.kikasgarden.com/",
+    "url": "https://www.kikasgarden.com/assets/restaurant-background-8ujT_tzB.webp",
+    "date": "2026-12-27"
+  },
+  "restaurants/paphos__kohili": {
+    "page": "https://www.capstgeorges.com/dining/kohili-restaurant/",
+    "url": "https://www.capstgeorges.com/wp-content/uploads/2022/04/kohili1-scaled.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/paphos__laona": {
     "page": "https://laonarestaurant.com/",
     "url": "https://storage.googleapis.com/msgsndr/cmb6mn8Ol2hbuv75qZYT/media/6995a64d905d471e7c9efe76.jpg",
@@ -1342,6 +1529,11 @@
     "page": "https://www.mandratavern.com/",
     "url": "https://www.mandratavern.com/wp-content/uploads/2018/02/img_0151.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/paphos__onar": {
+    "page": "https://onar.cy/",
+    "url": "https://onar.cy/wp-content/uploads/2024/02/onar-visit.jpg",
+    "date": "2026-12-27"
   },
   "restaurants/paphos__oniro-by-the-sea": {
     "page": "https://www.instagram.com/reel/DaX9EIcNzCL/",
@@ -1359,15 +1551,31 @@
     "url": "https://phosrestaurant.com/wp-content/uploads/2026/01/welcome-image.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/paphos__ristorante-bacco": {
+    "page": "https://www.elysium-hotel.com/dining/ristorante-bacco/",
+    "url": "https://www.elysium-hotel.com/api/media/file/elysium-1780998681280-bacco-2-1120x630.webp",
+    "date": "2026-12-27"
+  },
   "restaurants/paphos__ta-pinakia": {
     "page": "https://tapinakia.com/",
     "url": "https://tapinakia.com/_next/image?url=%2Fimages%2Fterrace-day.webp&w=3840&q=75&dpl=dpl_GzDSeTHxQyKtRFQ465YvFaRy3fPj",
     "date": "2026-12-26"
   },
+  "restaurants/paphos__the-farmyard": {
+    "page": "https://farmyard-restaurant.com/gallery/",
+    "url": "https://farmyard-restaurant.com/wp-content/uploads/2024/02/Gallery-5.jpg",
+    "date": "2026-12-27"
+  },
   "restaurants/paphos__theos-restaurant": {
     "page": "https://www.theos.cy/",
     "url": "https://www.theos.cy/wp-content/uploads/2024/06/305443705_5659638390755542_4914296041162286875_n.jpg",
     "date": "2026-12-26"
+  },
+  "restaurants/troodos__alonia-salonia": {
+    "page": "https://www.instagram.com/reel/DWRJFGOip4p/",
+    "url": "https://www.instagram.com/reel/DWRJFGOip4p/",
+    "by": "@fest.fan.cy",
+    "date": "2026-12-27"
   },
   "restaurants/troodos__katoi": {
     "page": "https://www.omodosevents.com/",
@@ -1389,9 +1597,19 @@
     "url": "https://www.millhotelcyprus.com/assets/img/photo-12.jpg",
     "date": "2026-12-26"
   },
+  "restaurants/troodos__pine-view": {
+    "page": "https://www.pineviewbh.com/en/dining",
+    "url": "https://d2lzjc11jrvyiu.cloudfront.net/documents/pine-view/PineBoutique_Restaurant_0016_2026-08-25_jqj3g0.webp",
+    "date": "2026-12-27"
+  },
   "restaurants/troodos__pyrkos-tavern": {
     "page": "https://pyrkostavern.com/",
     "url": "https://pyrkostavern.com/wp-content/uploads/2024/03/943049_633969999966462_792917360_n.jpg",
+    "date": "2026-12-27"
+  },
+  "restaurants/troodos__skylight-platres": {
+    "page": "https://www.skylight.com.cy/",
+    "url": "https://www.skylight.com.cy/assets/img/slide/slide-3.jpg",
     "date": "2026-12-27"
   },
   "restaurants/troodos__stou-kir-yianni": {

@@ -1,0 +1,2697 @@
+{
+  "slug": "heated-pool-hotels",
+  "section": "dp",
+  "tone": "aqua",
+  "art": [
+    "pool",
+    "lounger",
+    "umbrella"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "pendeli-resort"
+  ],
+  "items": [
+    {
+      "id": "four-seasons",
+      "name": "Four Seasons Hotel Limassol",
+      "ref": {
+        "kind": "dp",
+        "path": "four-seasons-limassol"
+      },
+      "more": [
+        {
+          "kind": "food",
+          "path": "limassol/seasons-oriental"
+        },
+        {
+          "kind": "food",
+          "path": "limassol/tropical-four-seasons"
+        }
+      ]
+    },
+    {
+      "id": "crowne-plaza",
+      "name": "Crowne Plaza Limassol",
+      "ref": {
+        "kind": "dp",
+        "path": "crowne-plaza-limassol"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "limassol/quick-spa-crowne-plaza"
+        }
+      ]
+    },
+    {
+      "id": "cap-st-georges",
+      "name": "Cap St Georges Hotel & Resort",
+      "ref": {
+        "kind": "dp",
+        "path": "cap-st-georges"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "paphos/cleopatra-spa"
+        },
+        {
+          "kind": "food",
+          "path": "paphos/phos"
+        }
+      ]
+    },
+    {
+      "id": "pendeli",
+      "name": "Pendeli Resort",
+      "ref": {
+        "kind": "place",
+        "path": "pendeli-resort"
+      }
+    },
+    {
+      "id": "casale",
+      "name": "Casale Panayiotis",
+      "ref": {
+        "kind": "place",
+        "path": "casale-panayiotis"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "troodos/myrianthousa-spa"
+        },
+        {
+          "kind": "food",
+          "path": "troodos/byzantino-casale-panayiotis"
+        }
+      ],
+      "cover": [
+        "spa",
+        "troodos",
+        "myrianthousa-spa"
+      ]
+    },
+    {
+      "id": "cavo-maris",
+      "name": "Cavo Maris Beach Hotel",
+      "ref": {
+        "kind": "place",
+        "path": "cavo-maris-protaras"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "dp",
+      "path": "city-of-dreams-mediterranean"
+    },
+    {
+      "kind": "dp",
+      "path": "amara"
+    },
+    {
+      "kind": "dp",
+      "path": "grand-resort-limassol"
+    },
+    {
+      "kind": "dp",
+      "path": "royal-apollonia"
+    },
+    {
+      "kind": "dp",
+      "path": "parklane"
+    },
+    {
+      "kind": "dp",
+      "path": "ajax"
+    },
+    {
+      "kind": "dp",
+      "path": "atlantica-miramare-beach"
+    },
+    {
+      "kind": "dp",
+      "path": "columbia-beach-resort"
+    },
+    {
+      "kind": "dp",
+      "path": "elysium"
+    },
+    {
+      "kind": "dp",
+      "path": "st-george-paphos"
+    },
+    {
+      "kind": "dp",
+      "path": "annabelle"
+    },
+    {
+      "kind": "dp",
+      "path": "azia"
+    },
+    {
+      "kind": "dp",
+      "path": "leonardo-cypria-maris"
+    },
+    {
+      "kind": "dp",
+      "path": "aphrodite-hills"
+    },
+    {
+      "kind": "dp",
+      "path": "minthis"
+    },
+    {
+      "kind": "dp",
+      "path": "golden-bay"
+    },
+    {
+      "kind": "dp",
+      "path": "amathus-beach-hotel"
+    }
+  ],
+  "posts": [
+    {
+      "id": "Df2Agv7lpye",
+      "by": "cyprusfaqapp",
+      "date": "2026-11-17",
+      "own": false,
+      "reel": false
+    }
+  ],
+  "sources": [
+    {
+      "kind": "own",
+      "name": "Four Seasons Limassol: facts about the hotel",
+      "url": "https://fourseasons.com.cy/facts",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Crowne Plaza Limassol: spa and wellness",
+      "url": "https://limassol.crowneplaza.com/experience/spa-wellness/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Cap St Georges: leisure and activities",
+      "url": "https://www.capstgeorges.com/leisure-and-activities/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Cap St Georges: spa day",
+      "url": "https://www.capstgeorges.com/spa-day-paphos/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Pendeli Resort: the pool",
+      "url": "https://www.pendeliresort.com/wellness/pool",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Pendeli Resort: questions and answers",
+      "url": "https://www.pendeliresort.com/faq",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Casale Panayiotis: Myrianthousa Spa",
+      "url": "https://www.casalepanayiotis.com/spa",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "i-escape: Casale Panayiotis",
+      "url": "https://www.i-escape.com/casale-panayiotis",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Cavo Maris: questions and answers",
+      "url": "https://cavomaris.com/faq/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Cavo Maris reopens on 24 March",
+      "url": "https://cyprus-mail.com/2026/03/09/cavo-maris-reopening-march-24",
+      "date": "2026-03-09"
+    },
+    {
+      "kind": "own",
+      "name": "City of Dreams Mediterranean: pools",
+      "url": "https://www.cityofdreamsmed.com.cy/en/experiences/pool-complex",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Columbia Beach Resort: questions and answers",
+      "url": "https://columbiaresort.com/faqs/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "AMARA: leisure",
+      "url": "https://www.amarahotel.com/leisure/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Elysium: leisure",
+      "url": "https://www.elysium-hotel.com/leisure/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "St. George: facilities",
+      "url": "https://www.stgeorge-hotel.com/hotel-facilities-paphos",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Leonardo Plaza Cypria Maris: questions and answers",
+      "url": "https://www.leonardo-hotels.com/paphos/leonardo-plaza-cypria-maris-beach-hotel-and-spa/faq",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Golden Bay: questions and answers",
+      "url": "https://www.goldenbay.com.cy/f-a-q/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Amathus Beach Hotel: facilities",
+      "url": "https://www.amathuslimassol.com/luxury-facilities-services/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "CBN: Amathus Beach Hotel announces its renovation",
+      "url": "https://www.cbn.com.cy/article/137230/amathus-beach-hotel-announces-luxury-focused-renovation-for-the-new-year-photos",
+      "date": "2026-12-12"
+    },
+    {
+      "kind": "own",
+      "name": "Mediterranean Beach Hotel: hotel website",
+      "url": "https://www.medbeach.com/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "instagram",
+      "name": "CyprusFAQ: hotels with heated pools",
+      "url": "https://www.instagram.com/p/Df2Agv7lpye/",
+      "date": "2026-11-17"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "Heated pools",
+      "h1": "Hotels with heated pools in Cyprus",
+      "seoTitle": "Hotels with heated pools in Cyprus: months, prices",
+      "desc": "Six hotels in Cyprus with a heated pool, from Limassol to the Troodos mountains: indoor or outdoor, which months, how warm, and can you come for a day.",
+      "kicker": "Which pool is warm, in which months, and can you come without staying",
+      "lead": "The sea around Cyprus cools to about 18 °C by February, so for a winter swim you want a heated pool. Here are six hotels with a heated pool: two in Limassol, one near Paphos, two in the Troodos mountains and one in Protaras. For each we say which pool it is, when it is warm and whether outsiders can use it.",
+      "facts": [
+        {
+          "k": "Heated all year",
+          "v": "Four Seasons, Limassol: indoor pool"
+        },
+        {
+          "k": "Temperature published",
+          "v": "Crowne Plaza, Limassol: 29–30 °C from November to April"
+        },
+        {
+          "k": "Heated outdoors",
+          "v": "Pendeli, about mid-March to mid-November; Cavo Maris, 15 October to 31 May"
+        },
+        {
+          "k": "Closed this winter",
+          "v": "Cavo Maris, until 24 March 2027"
+        },
+        {
+          "k": "Without staying",
+          "v": "Crowne Plaza from €30 a day, Casale Panayiotis €55 for two hours"
+        },
+        {
+          "k": "For adults",
+          "v": "Cap St Georges: indoor pool from the age of 16"
+        }
+      ],
+      "body": [
+        {
+          "h": "A heated pool is usually an indoor one",
+          "p": [
+            "When a hotel in Cyprus writes “heated pool”, it nearly always means the indoor pool, and often only from November to March or April. Outdoor pools are heated at very few hotels, and some of those close for the winter.",
+            "If you want to swim under the open sky in January, we found one hotel that says it heats an outdoor pool all winter: City of Dreams Mediterranean in Limassol, and only for its own guests. Columbia Beach Resort in Pissouri says plainly that its outdoor pools are not heated."
+          ]
+        },
+        {
+          "h": "What to ask before you book",
+          "ul": [
+            "Which pool is heated on my dates, the indoor or the outdoor one?",
+            "What is the water temperature this week?",
+            "At what hours can children use it? Many indoor pools are for adults or have set hours.",
+            "Is the pool in the room price, or is it part of the spa and paid for separately?"
+          ]
+        }
+      ],
+      "itemsH": "Six hotels with a heated pool",
+      "itemsP": "From the coast to the mountains, and then to Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, east of Limassol. Indoor pool, heated all year",
+          "p": [
+            "The hotel says its indoor pool is heated all year and has hydrotherapy jets. Beside it are a sauna, steam rooms and an ice room, open from 8:00 to 20:00. The two outdoor pools are not described as heated.",
+            "By phone the hotel quoted €60 for a day pass, €40 for a child. Ask whether it covers the indoor pool in winter."
+          ],
+          "chips": [
+            "Indoor",
+            "All year",
+            "Sandy beach"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "On the Limassol promenade. Indoor pool, 29–30 °C",
+          "p": [
+            "This is the hotel that tells you the most. The indoor pool measures 13 by 8 metres, is 1.2 metres deep, and is kept at 29–30 °C from November to April. It is open from 6:30 to 21:00; the last three hours are quiet time for guests from the age of 16.",
+            "From September to May a day pass costs €30, €20 for a child. It covers the pools, the sauna, the steam room and the gym, with a towel and a locker."
+          ],
+          "chips": [
+            "Indoor",
+            "November to April",
+            "Day pass €30"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Pegeia, north of Paphos. Indoor pool for adults",
+          "p": [
+            "The heated indoor pool is part of a large spa of 2,585 m² with saunas, steam rooms and cold plunge pools. It is for guests from the age of 16. The hotel does not say how warm the water is or in which months it is heated.",
+            "You can come without staying if you book a spa day: a treatment together with the pool and the saunas."
+          ],
+          "chips": [
+            "Indoor",
+            "From age 16",
+            "Spa day"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, 1,200 metres up in Troodos. Outdoor pool",
+          "p": [
+            "A 20-metre pool in the open among tall pines, and a heated pool for children beside it. The season is from about mid-March to mid-November. The hotel's pages give 22–26 °C and 26–28 °C, so ask what it is on your dates.",
+            "From December to February the hotel is open but the pool is not. A day pass costs €50, €25 for a child."
+          ],
+          "chips": [
+            "Outdoor",
+            "Mid-March to mid-November",
+            "Day pass €50"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, a village in Troodos. Warm indoor spa pool",
+          "p": [
+            "This is a small hydrotherapy pool in Myrianthousa Spa, with warm massage jets and bubble beds and big windows over the valley. It is for lying in warm water, not for swimming lengths.",
+            "You book a two-hour slot: €55 for visitors, €35 for hotel guests. Children under 12 are not admitted."
+          ],
+          "chips": [
+            "Indoor",
+            "Two-hour slots",
+            "€55 for visitors"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, by the sea. Outdoor and indoor pools",
+          "p": [
+            "The only one of the six where both the outdoor pools and the indoor one are heated: the outdoor ones from 15 October to 31 May. The hotel is closed in the middle of winter and reopens on 24 March 2027, so the warm outdoor pool is for spring and late autumn.",
+            "People who are not staying can use the indoor pool, the hot tub and the gym for a fee. The hotel does not publish the price: +357 23 832043."
+          ],
+          "chips": [
+            "Outdoor and indoor",
+            "Closed until 24 March 2027",
+            "Good in spring"
+          ]
+        }
+      },
+      "table": {
+        "h": "The six pools compared",
+        "note": "Checked in December 2026 on the hotels' own websites. A dash means the hotel does not publish it.",
+        "cols": [
+          "Hotel",
+          "Heated pool",
+          "When it is warm",
+          "Water",
+          "Open in January",
+          "Without staying"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Indoor",
+            "All year",
+            "—",
+            "Yes",
+            "Day pass €60, ask about the indoor pool"
+          ],
+          "crowne-plaza": [
+            "Indoor",
+            "November to April",
+            "29–30 °C",
+            "Yes",
+            "Day pass €30"
+          ],
+          "cap-st-georges": [
+            "Indoor, from age 16",
+            "—",
+            "—",
+            "Yes",
+            "With a spa treatment"
+          ],
+          "pendeli": [
+            "Outdoor",
+            "About mid-March to mid-November",
+            "22–28 °C",
+            "Hotel yes, pool no",
+            "Day pass €50"
+          ],
+          "casale": [
+            "Indoor spa pool",
+            "—",
+            "—",
+            "Yes",
+            "€55 for two hours"
+          ],
+          "cavo-maris": [
+            "Outdoor and indoor",
+            "Outdoor: 15 October to 31 May",
+            "—",
+            "No, from 24 March 2027",
+            "Indoor pool for a fee"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "More hotels with a heated indoor pool",
+          "p": [
+            "These hotels also say on their own websites that they heat the indoor pool. The months are given where the hotel names them."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (November to mid-May), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (for adults), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (in winter)."
+            },
+            {
+              "t": "Paphos",
+              "d": "Elysium and St. George in Chlorakas (both November to March), Annabelle, Azia, Leonardo Plaza Cypria Maris, Aphrodite Hills and Minthis in the hills."
+            },
+            {
+              "t": "Larnaca",
+              "d": "Golden Bay Beach Hotel (in winter)."
+            }
+          ]
+        },
+        {
+          "h": "Which of them close this winter",
+          "p": [
+            "Amathus Beach Hotel in Limassol heats its adults' outdoor pools in winter, but in 2027 it is closed from 4 January to 21 March for renovation. Mediterranean Beach Hotel is closed from 1 December 2026 until April 2027. In Ayia Napa and Protaras most hotels work only from spring to autumn, so do not look there for a warm pool in January."
+          ]
+        }
+      ],
+      "photosText": "The post that gave us the idea for this list, with a photo of each hotel.",
+      "posts": {
+        "Df2Agv7lpye": "Six hotels with heated pools in Cyprus, by @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Can you swim in the sea in Cyprus in winter?",
+          "a": "You can, and some people do all year, but it is cool. The sea is about 19 °C in January and 18 °C in February and March. In May it is about 21 °C."
+        },
+        {
+          "q": "Which hotel in Cyprus has a heated outdoor pool in winter?",
+          "a": "City of Dreams Mediterranean in Limassol says it heats its Beach Pool through the winter, for hotel guests only. Pendeli in Platres and Cavo Maris in Protaras heat their outdoor pools too, but not in the middle of winter: Pendeli's pool closes from about mid-November to mid-March, and Cavo Maris is closed until 24 March 2027."
+        },
+        {
+          "q": "Where can I swim in a heated pool without staying at the hotel?",
+          "a": "The clearest offer is at Crowne Plaza Limassol: €30 a day from September to May, with the indoor pool at 29–30 °C from November to April. Casale Panayiotis in Kalopanagiotis sells two hours in the spa for €55. At Cap St Georges the pool comes with a spa treatment."
+        },
+        {
+          "q": "Can children use heated indoor pools?",
+          "a": "It depends on the hotel. Crowne Plaza lets children in until 18:00. Casale Panayiotis takes children from the age of 12, and Cap St Georges only guests from the age of 16. At AMARA and Elysium children have set hours."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Θερμαινόμενες πισίνες",
+      "h1": "Ξενοδοχεία με θερμαινόμενη πισίνα στην Κύπρο",
+      "seoTitle": "Ξενοδοχεία με θερμαινόμενη πισίνα, Κύπρος: μήνες, τιμές",
+      "desc": "Έξι ξενοδοχεία στην Κύπρο με θερμαινόμενη πισίνα, από τη Λεμεσό ως το Τρόοδος: εσωτερική ή εξωτερική, ποιους μήνες, πόσους βαθμούς, και για μία μέρα.",
+      "kicker": "Ποια πισίνα είναι ζεστή, ποιους μήνες, και αν μπορείτε να πάτε χωρίς διαμονή",
+      "lead": "Η θάλασσα γύρω από την Κύπρο πέφτει στους 18 °C περίπου ως τον Φεβρουάριο, οπότε για χειμερινό μπάνιο θέλετε θερμαινόμενη πισίνα. Εδώ είναι έξι ξενοδοχεία που έχουν: δύο στη Λεμεσό, ένα κοντά στην Πάφο, δύο στα βουνά του Τροόδους και ένα στον Πρωταρά. Για το καθένα γράφουμε ποια πισίνα είναι, πότε είναι ζεστή και αν μπορούν να τη χρησιμοποιήσουν και όσοι δεν μένουν εκεί.",
+      "facts": [
+        {
+          "k": "Ζεστή όλο τον χρόνο",
+          "v": "Four Seasons, Λεμεσός: εσωτερική πισίνα"
+        },
+        {
+          "k": "Δημοσιεύει θερμοκρασία",
+          "v": "Crowne Plaza, Λεμεσός: 29–30 °C από τον Νοέμβριο ως τον Απρίλιο"
+        },
+        {
+          "k": "Ζεστή εξωτερική",
+          "v": "Pendeli, περίπου μέσα Μαρτίου ως μέσα Νοεμβρίου· Cavo Maris, 15 Οκτωβρίου ως 31 Μαΐου"
+        },
+        {
+          "k": "Κλειστό αυτόν τον χειμώνα",
+          "v": "Cavo Maris, ως τις 24 Μαρτίου 2027"
+        },
+        {
+          "k": "Χωρίς διαμονή",
+          "v": "Crowne Plaza από 30 € τη μέρα, Casale Panayiotis 55 € για δύο ώρες"
+        },
+        {
+          "k": "Για ενήλικες",
+          "v": "Cap St Georges: εσωτερική πισίνα από 16 ετών"
+        }
+      ],
+      "body": [
+        {
+          "h": "Η θερμαινόμενη πισίνα είναι συνήθως η εσωτερική",
+          "p": [
+            "Όταν ένα ξενοδοχείο στην Κύπρο γράφει «θερμαινόμενη πισίνα», εννοεί σχεδόν πάντα την εσωτερική, και συχνά μόνο από τον Νοέμβριο ως τον Μάρτιο ή τον Απρίλιο. Εξωτερικές πισίνες θερμαίνουν ελάχιστα ξενοδοχεία, και κάποια από αυτά κλείνουν τον χειμώνα.",
+            "Για μπάνιο κάτω από τον ανοιχτό ουρανό τον Ιανουάριο βρήκαμε ένα ξενοδοχείο που λέει ότι θερμαίνει εξωτερική πισίνα όλο τον χειμώνα: το City of Dreams Mediterranean στη Λεμεσό, και μόνο για τους δικούς του πελάτες. Το Columbia Beach Resort στο Πισσούρι λέει ξεκάθαρα ότι οι εξωτερικές πισίνες του δεν θερμαίνονται."
+          ]
+        },
+        {
+          "h": "Τι να ρωτήσετε πριν κλείσετε",
+          "ul": [
+            "Ποια πισίνα θερμαίνεται στις ημερομηνίες μου, η εσωτερική ή η εξωτερική;",
+            "Τι θερμοκρασία έχει το νερό αυτή την εβδομάδα;",
+            "Ποιες ώρες μπορούν να μπουν τα παιδιά; Πολλές εσωτερικές πισίνες είναι για ενήλικες ή έχουν συγκεκριμένες ώρες.",
+            "Είναι η πισίνα μέσα στην τιμή του δωματίου, ή ανήκει στο spa και πληρώνεται χωριστά;"
+          ]
+        }
+      ],
+      "itemsH": "Έξι ξενοδοχεία με θερμαινόμενη πισίνα",
+      "itemsP": "Από την ακτή στα βουνά, και μετά στον Πρωταρά.",
+      "items": {
+        "four-seasons": {
+          "k": "Άγιος Τύχωνας, ανατολικά της Λεμεσού. Εσωτερική πισίνα, θερμαινόμενη όλο τον χρόνο",
+          "p": [
+            "Το ξενοδοχείο λέει ότι η εσωτερική πισίνα του θερμαίνεται όλο τον χρόνο και έχει πίδακες υδροθεραπείας. Δίπλα της είναι σάουνα, ατμόλουτρα και δωμάτιο πάγου, ανοιχτά από τις 8:00 ως τις 20:00. Για τις δύο εξωτερικές πισίνες δεν γράφει ότι θερμαίνονται.",
+            "Τηλεφωνικά το ξενοδοχείο έδωσε 60 € για ημερήσιο πάσο, 40 € για παιδί. Ρωτήστε αν τον χειμώνα καλύπτει και την εσωτερική πισίνα."
+          ],
+          "chips": [
+            "Εσωτερική",
+            "Όλο τον χρόνο",
+            "Αμμουδιά"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "Στον παραλιακό πεζόδρομο της Λεμεσού. Εσωτερική πισίνα, 29–30 °C",
+          "p": [
+            "Αυτό το ξενοδοχείο δίνει τις περισσότερες πληροφορίες. Η εσωτερική πισίνα είναι 13 επί 8 μέτρα, έχει βάθος 1,2 μέτρα και κρατιέται στους 29–30 °C από τον Νοέμβριο ως τον Απρίλιο. Είναι ανοιχτή από τις 6:30 ως τις 21:00· οι τρεις τελευταίες ώρες είναι ώρες ησυχίας για επισκέπτες από 16 ετών.",
+            "Από τον Σεπτέμβριο ως τον Μάιο το ημερήσιο πάσο κοστίζει 30 €, 20 € για παιδί. Καλύπτει τις πισίνες, τη σάουνα, το ατμόλουτρο και το γυμναστήριο, με πετσέτα και ντουλαπάκι."
+          ],
+          "chips": [
+            "Εσωτερική",
+            "Νοέμβριος ως Απρίλιος",
+            "Ημερήσιο πάσο 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Πέγεια, βόρεια της Πάφου. Εσωτερική πισίνα για ενήλικες",
+          "p": [
+            "Η θερμαινόμενη εσωτερική πισίνα είναι μέρος ενός μεγάλου spa 2.585 τ.μ. με σάουνες, ατμόλουτρα και μικρές πισίνες με κρύο νερό. Είναι για επισκέπτες από 16 ετών. Το ξενοδοχείο δεν λέει πόσους βαθμούς έχει το νερό ούτε ποιους μήνες θερμαίνεται.",
+            "Μπορείτε να έρθετε χωρίς διαμονή αν κλείσετε ημέρα spa: μια θεραπεία μαζί με την πισίνα και τις σάουνες."
+          ],
+          "chips": [
+            "Εσωτερική",
+            "Από 16 ετών",
+            "Ημέρα spa"
+          ]
+        },
+        "pendeli": {
+          "k": "Πλάτρες, στα 1.200 μέτρα στο Τρόοδος. Εξωτερική πισίνα",
+          "p": [
+            "Υπαίθρια πισίνα 20 μέτρων ανάμεσα σε ψηλά πεύκα, και δίπλα της μια θερμαινόμενη πισίνα για παιδιά. Η σεζόν κρατά περίπου από τα μέσα Μαρτίου ως τα μέσα Νοεμβρίου. Οι σελίδες του ξενοδοχείου δίνουν 22–26 °C και 26–28 °C, οπότε ρωτήστε πόσους βαθμούς θα έχει στις ημερομηνίες σας.",
+            "Από τον Δεκέμβριο ως τον Φεβρουάριο το ξενοδοχείο είναι ανοιχτό, η πισίνα όμως όχι. Το ημερήσιο πάσο κοστίζει 50 €, 25 € για παιδί."
+          ],
+          "chips": [
+            "Εξωτερική",
+            "Μέσα Μαρτίου ως μέσα Νοεμβρίου",
+            "Ημερήσιο πάσο 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Καλοπαναγιώτης, χωριό του Τροόδους. Ζεστή εσωτερική πισίνα spa",
+          "p": [
+            "Είναι μια μικρή πισίνα υδροθεραπείας στο Myrianthousa Spa, με ζεστούς πίδακες μασάζ, κρεβάτια φυσαλίδων και μεγάλα παράθυρα πάνω από την κοιλάδα. Είναι για να ξαπλώνετε σε ζεστό νερό, όχι για κανονικό κολύμπι.",
+            "Κλείνετε δίωρο: 55 € για επισκέπτες, 35 € για όσους μένουν στο ξενοδοχείο. Παιδιά κάτω των 12 ετών δεν γίνονται δεκτά."
+          ],
+          "chips": [
+            "Εσωτερική",
+            "Δίωρα",
+            "55 € για επισκέπτες"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Πρωταράς, δίπλα στη θάλασσα. Εξωτερικές και εσωτερική πισίνα",
+          "p": [
+            "Το μόνο από τα έξι όπου θερμαίνονται και οι εξωτερικές πισίνες και η εσωτερική: οι εξωτερικές από τις 15 Οκτωβρίου ως τις 31 Μαΐου. Το ξενοδοχείο είναι κλειστό στην καρδιά του χειμώνα και ανοίγει ξανά στις 24 Μαρτίου 2027, οπότε η ζεστή εξωτερική πισίνα είναι για την άνοιξη και το τέλος του φθινοπώρου.",
+            "Όσοι δεν μένουν εκεί μπορούν να χρησιμοποιήσουν την εσωτερική πισίνα, το υδρομασάζ και το γυμναστήριο με χρέωση. Το ξενοδοχείο δεν δημοσιεύει την τιμή: +357 23 832043."
+          ],
+          "chips": [
+            "Εξωτερικές και εσωτερική",
+            "Κλειστό ως τις 24 Μαρτίου 2027",
+            "Καλό την άνοιξη"
+          ]
+        }
+      },
+      "table": {
+        "h": "Οι έξι πισίνες σε σύγκριση",
+        "note": "Έλεγχος τον Δεκέμβριο του 2026 στους ιστότοπους των ίδιων των ξενοδοχείων. Η παύλα σημαίνει ότι το ξενοδοχείο δεν το δημοσιεύει.",
+        "cols": [
+          "Ξενοδοχείο",
+          "Θερμαινόμενη πισίνα",
+          "Πότε είναι ζεστή",
+          "Νερό",
+          "Ανοιχτό τον Ιανουάριο",
+          "Χωρίς διαμονή"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Εσωτερική",
+            "Όλο τον χρόνο",
+            "—",
+            "Ναι",
+            "Ημερήσιο πάσο 60 €, ρωτήστε για την εσωτερική πισίνα"
+          ],
+          "crowne-plaza": [
+            "Εσωτερική",
+            "Νοέμβριος ως Απρίλιος",
+            "29–30 °C",
+            "Ναι",
+            "Ημερήσιο πάσο 30 €"
+          ],
+          "cap-st-georges": [
+            "Εσωτερική, από 16 ετών",
+            "—",
+            "—",
+            "Ναι",
+            "Με θεραπεία spa"
+          ],
+          "pendeli": [
+            "Εξωτερική",
+            "Περίπου μέσα Μαρτίου ως μέσα Νοεμβρίου",
+            "22–28 °C",
+            "Το ξενοδοχείο ναι, η πισίνα όχι",
+            "Ημερήσιο πάσο 50 €"
+          ],
+          "casale": [
+            "Εσωτερική πισίνα spa",
+            "—",
+            "—",
+            "Ναι",
+            "55 € για δύο ώρες"
+          ],
+          "cavo-maris": [
+            "Εξωτερικές και εσωτερική",
+            "Εξωτερικές: 15 Οκτωβρίου ως 31 Μαΐου",
+            "—",
+            "Όχι, από τις 24 Μαρτίου 2027",
+            "Εσωτερική πισίνα με χρέωση"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Άλλα ξενοδοχεία με θερμαινόμενη εσωτερική πισίνα",
+          "p": [
+            "Και αυτά τα ξενοδοχεία λένε στους ιστότοπούς τους ότι θερμαίνουν την εσωτερική πισίνα. Τους μήνες τους γράφουμε όπου τους δίνει το ξενοδοχείο."
+          ],
+          "dl": [
+            {
+              "t": "Λεμεσός",
+              "d": "AMARA (Νοέμβριος ως μέσα Μαΐου), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (για ενήλικες), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Πισσούρι",
+              "d": "Columbia Beach Resort (τον χειμώνα)."
+            },
+            {
+              "t": "Πάφος",
+              "d": "Elysium και St. George στη Χλώρακα (και τα δύο Νοέμβριος ως Μάρτιος), Annabelle, Azia, Leonardo Plaza Cypria Maris, και στους λόφους Aphrodite Hills και Minthis."
+            },
+            {
+              "t": "Λάρνακα",
+              "d": "Golden Bay Beach Hotel (τον χειμώνα)."
+            }
+          ]
+        },
+        {
+          "h": "Ποια από αυτά κλείνουν αυτόν τον χειμώνα",
+          "p": [
+            "Το Amathus Beach Hotel στη Λεμεσό θερμαίνει τον χειμώνα τις εξωτερικές πισίνες του για ενήλικες, αλλά το 2027 είναι κλειστό από τις 4 Ιανουαρίου ως τις 21 Μαρτίου για ανακαίνιση. Το Mediterranean Beach Hotel είναι κλειστό από την 1η Δεκεμβρίου 2026 ως τον Απρίλιο του 2027. Στην Αγία Νάπα και στον Πρωταρά τα περισσότερα ξενοδοχεία λειτουργούν μόνο από την άνοιξη ως το φθινόπωρο, οπότε μην ψάχνετε εκεί ζεστή πισίνα τον Ιανουάριο."
+          ]
+        }
+      ],
+      "photosText": "Η ανάρτηση που μας έδωσε την ιδέα για αυτή τη λίστα, με μια φωτογραφία από κάθε ξενοδοχείο.",
+      "posts": {
+        "Df2Agv7lpye": "Έξι ξενοδοχεία με θερμαινόμενη πισίνα στην Κύπρο, από @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Μπορεί κανείς να κολυμπήσει στη θάλασσα της Κύπρου τον χειμώνα;",
+          "a": "Ναι, και κάποιοι το κάνουν όλο τον χρόνο, αλλά το νερό είναι δροσερό. Η θάλασσα έχει περίπου 19 °C τον Ιανουάριο και 18 °C τον Φεβρουάριο και τον Μάρτιο. Τον Μάιο έχει περίπου 21 °C."
+        },
+        {
+          "q": "Ποιο ξενοδοχείο στην Κύπρο έχει θερμαινόμενη εξωτερική πισίνα τον χειμώνα;",
+          "a": "Το City of Dreams Mediterranean στη Λεμεσό λέει ότι θερμαίνει την Beach Pool όλο τον χειμώνα, μόνο για όσους μένουν στο ξενοδοχείο. Το Pendeli στις Πλάτρες και το Cavo Maris στον Πρωταρά θερμαίνουν κι αυτά τις εξωτερικές τους πισίνες, όχι όμως στην καρδιά του χειμώνα: η πισίνα του Pendeli κλείνει περίπου από τα μέσα Νοεμβρίου ως τα μέσα Μαρτίου, και το Cavo Maris είναι κλειστό ως τις 24 Μαρτίου 2027."
+        },
+        {
+          "q": "Πού μπορώ να κολυμπήσω σε θερμαινόμενη πισίνα χωρίς να μένω στο ξενοδοχείο;",
+          "a": "Η πιο ξεκάθαρη προσφορά είναι στο Crowne Plaza Limassol: 30 € τη μέρα από τον Σεπτέμβριο ως τον Μάιο, με την εσωτερική πισίνα στους 29–30 °C από τον Νοέμβριο ως τον Απρίλιο. Το Casale Panayiotis στον Καλοπαναγιώτη πουλάει δύο ώρες στο spa προς 55 €. Στο Cap St Georges η πισίνα πάει μαζί με μια θεραπεία spa."
+        },
+        {
+          "q": "Μπορούν τα παιδιά να μπουν στις θερμαινόμενες εσωτερικές πισίνες;",
+          "a": "Εξαρτάται από το ξενοδοχείο. Το Crowne Plaza δέχεται παιδιά ως τις 18:00. Το Casale Panayiotis δέχεται παιδιά από 12 ετών, και το Cap St Georges μόνο επισκέπτες από 16 ετών. Στο AMARA και στο Elysium τα παιδιά έχουν συγκεκριμένες ώρες."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Подогреваемые бассейны",
+      "h1": "Отели с подогреваемыми бассейнами на Кипре",
+      "seoTitle": "Отели Кипра с подогреваемыми бассейнами: месяцы и цены",
+      "desc": "Шесть отелей Кипра с подогреваемым бассейном, от Лимасола до гор Троодоса: крытый или открытый, в какие месяцы, сколько градусов и можно ли прийти на день.",
+      "kicker": "Какой бассейн тёплый, в какие месяцы и можно ли прийти, не живя в отеле",
+      "lead": "К февралю море вокруг Кипра остывает примерно до 18 °C, поэтому зимой для плавания нужен подогреваемый бассейн. Вот шесть отелей, где он есть: два в Лимасоле, один под Пафосом, два в горах Троодоса и один в Протарасе. О каждом мы пишем, какой это бассейн, когда он тёплый и пускают ли туда гостей со стороны.",
+      "facts": [
+        {
+          "k": "Подогрев круглый год",
+          "v": "Four Seasons, Лимасол: крытый бассейн"
+        },
+        {
+          "k": "Температура опубликована",
+          "v": "Crowne Plaza, Лимасол: 29–30 °C с ноября по апрель"
+        },
+        {
+          "k": "Подогрев под открытым небом",
+          "v": "Pendeli, примерно с середины марта до середины ноября; Cavo Maris, с 15 октября по 31 мая"
+        },
+        {
+          "k": "Закрыт этой зимой",
+          "v": "Cavo Maris, до 24 марта 2027 года"
+        },
+        {
+          "k": "Без номера",
+          "v": "Crowne Plaza от 30 € в день, Casale Panayiotis 55 € за два часа"
+        },
+        {
+          "k": "Для взрослых",
+          "v": "Cap St Georges: крытый бассейн от 16 лет"
+        }
+      ],
+      "body": [
+        {
+          "h": "Подогреваемый бассейн — это обычно крытый",
+          "p": [
+            "Когда отель на Кипре пишет «подогреваемый бассейн», почти всегда речь о крытом, и часто только с ноября по март или апрель. Открытые бассейны подогревают совсем немногие отели, и часть из них на зиму закрывается.",
+            "Если хочется плавать в январе под открытым небом, мы нашли один отель, который пишет, что подогревает открытый бассейн всю зиму: City of Dreams Mediterranean в Лимасоле, и только для своих гостей. Columbia Beach Resort в Писсури прямо говорит, что его открытые бассейны не подогреваются."
+          ]
+        },
+        {
+          "h": "Что спросить до бронирования",
+          "ul": [
+            "Какой бассейн подогревают в мои даты, крытый или открытый?",
+            "Какая температура воды на этой неделе?",
+            "В какие часы туда пускают детей? Многие крытые бассейны только для взрослых или с отведёнными часами.",
+            "Входит ли бассейн в цену номера или он относится к спа и оплачивается отдельно?"
+          ]
+        }
+      ],
+      "itemsH": "Шесть отелей с подогреваемым бассейном",
+      "itemsP": "От побережья в горы, а потом в Протарас.",
+      "items": {
+        "four-seasons": {
+          "k": "Агиос-Тихонас, к востоку от Лимасола. Крытый бассейн, подогрев круглый год",
+          "p": [
+            "По словам отеля, крытый бассейн подогревают круглый год, и в нём есть гидротерапевтические форсунки. Рядом сауна, паровые бани и ледяная комната, они открыты с 8:00 до 20:00. О двух открытых бассейнах не сказано, что их подогревают.",
+            "По телефону отель назвал 60 € за дневной пропуск, 40 € для ребёнка. Спросите, входит ли в него зимой крытый бассейн."
+          ],
+          "chips": [
+            "Крытый",
+            "Круглый год",
+            "Песчаный пляж"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "На набережной Лимасола. Крытый бассейн, 29–30 °C",
+          "p": [
+            "Этот отель рассказывает о бассейне подробнее всех. Крытый бассейн размером 13 на 8 метров, глубиной 1,2 метра, и с ноября по апрель в нём держат 29–30 °C. Он открыт с 6:30 до 21:00; последние три часа — тихое время для гостей от 16 лет.",
+            "С сентября по май дневной пропуск стоит 30 €, для ребёнка 20 €. В него входят бассейны, сауна, паровая баня и тренажёрный зал, а также полотенце и шкафчик."
+          ],
+          "chips": [
+            "Крытый",
+            "С ноября по апрель",
+            "Дневной пропуск 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Пейя, к северу от Пафоса. Крытый бассейн для взрослых",
+          "p": [
+            "Подогреваемый крытый бассейн — часть большого спа на 2585 м² с саунами, паровыми банями и холодными купелями. Он для гостей от 16 лет. Насколько тёплая вода и в какие месяцы её подогревают, отель не пишет.",
+            "Прийти без номера можно, если забронировать спа-день: процедуру вместе с бассейном и саунами."
+          ],
+          "chips": [
+            "Крытый",
+            "От 16 лет",
+            "Спа-день"
+          ]
+        },
+        "pendeli": {
+          "k": "Платрес, 1200 метров, Троодос. Открытый бассейн",
+          "p": [
+            "Бассейн длиной 20 метров под открытым небом среди высоких сосен, рядом подогреваемый бассейн для детей. Сезон — примерно с середины марта до середины ноября. На страницах отеля указаны 22–26 °C и 26–28 °C, так что спросите, сколько будет в ваши даты.",
+            "С декабря по февраль отель открыт, а бассейн нет. Дневной пропуск стоит 50 €, для ребёнка 25 €."
+          ],
+          "chips": [
+            "Открытый",
+            "С середины марта до середины ноября",
+            "Дневной пропуск 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Калопанайотис, деревня в Троодосе. Тёплый крытый бассейн в спа",
+          "p": [
+            "Это небольшой гидротерапевтический бассейн в Myrianthousa Spa, с тёплыми массажными струями, пузырьковыми лежаками и большими окнами на долину. Здесь лежат в тёплой воде, а не плавают от бортика к бортику.",
+            "Бронируют двухчасовой сеанс: 55 € для гостей со стороны, 35 € для гостей отеля. Детей младше 12 лет не пускают."
+          ],
+          "chips": [
+            "Крытый",
+            "Сеансы по два часа",
+            "55 € для гостей со стороны"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Протарас, у моря. Открытые и крытый бассейны",
+          "p": [
+            "Единственный из шести, где подогревают и открытые бассейны, и крытый: открытые — с 15 октября по 31 мая. В разгар зимы отель закрыт и откроется снова 24 марта 2027 года, так что тёплый бассейн под открытым небом — это для весны и поздней осени.",
+            "Гости со стороны могут за плату пользоваться крытым бассейном, джакузи и тренажёрным залом. Цену отель не публикует: +357 23 832043."
+          ],
+          "chips": [
+            "Открытые и крытый",
+            "Закрыт до 24 марта 2027 года",
+            "Хорош весной"
+          ]
+        }
+      },
+      "table": {
+        "h": "Шесть бассейнов в сравнении",
+        "note": "Проверено в декабре 2026 года на сайтах самих отелей. Прочерк значит, что отель этого не публикует.",
+        "cols": [
+          "Отель",
+          "Подогреваемый бассейн",
+          "Когда тёплый",
+          "Вода",
+          "Открыт в январе",
+          "Без номера"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Крытый",
+            "Круглый год",
+            "—",
+            "Да",
+            "Дневной пропуск 60 €, про крытый бассейн спросите"
+          ],
+          "crowne-plaza": [
+            "Крытый",
+            "С ноября по апрель",
+            "29–30 °C",
+            "Да",
+            "Дневной пропуск 30 €"
+          ],
+          "cap-st-georges": [
+            "Крытый, от 16 лет",
+            "—",
+            "—",
+            "Да",
+            "С процедурой в спа"
+          ],
+          "pendeli": [
+            "Открытый",
+            "Примерно с середины марта до середины ноября",
+            "22–28 °C",
+            "Отель да, бассейн нет",
+            "Дневной пропуск 50 €"
+          ],
+          "casale": [
+            "Крытый, в спа",
+            "—",
+            "—",
+            "Да",
+            "55 € за два часа"
+          ],
+          "cavo-maris": [
+            "Открытые и крытый",
+            "Открытые: с 15 октября по 31 мая",
+            "—",
+            "Нет, с 24 марта 2027 года",
+            "Крытый бассейн за плату"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Ещё отели с подогреваемым крытым бассейном",
+          "p": [
+            "Эти отели тоже пишут на своих сайтах, что подогревают крытый бассейн. Месяцы указаны там, где их называет отель."
+          ],
+          "dl": [
+            {
+              "t": "Лимасол",
+              "d": "AMARA (с ноября до середины мая), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (для взрослых), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Писсури",
+              "d": "Columbia Beach Resort (зимой)."
+            },
+            {
+              "t": "Пафос",
+              "d": "Elysium и St. George в Хлоракасе (оба с ноября по март), Annabelle, Azia, Leonardo Plaza Cypria Maris, а в холмах Aphrodite Hills и Minthis."
+            },
+            {
+              "t": "Ларнака",
+              "d": "Golden Bay Beach Hotel (зимой)."
+            }
+          ]
+        },
+        {
+          "h": "Какие из них закрываются этой зимой",
+          "p": [
+            "Amathus Beach Hotel в Лимасоле зимой подогревает открытые бассейны для взрослых, но в 2027 году он закрыт на ремонт с 4 января по 21 марта. Mediterranean Beach Hotel закрыт с 1 декабря 2026 года до апреля 2027 года. В Айя-Напе и Протарасе большинство отелей работает только с весны до осени, так что тёплого бассейна в январе там не ищите."
+          ]
+        }
+      ],
+      "photosText": "Пост, который подсказал нам идею этого списка, с фото каждого отеля.",
+      "posts": {
+        "Df2Agv7lpye": "Шесть отелей с подогреваемыми бассейнами на Кипре, от @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Можно ли зимой купаться в море на Кипре?",
+          "a": "Можно, и некоторые купаются весь год, но вода прохладная. В январе море около 19 °C, в феврале и марте 18 °C. В мае около 21 °C."
+        },
+        {
+          "q": "В каком отеле Кипра зимой подогревают открытый бассейн?",
+          "a": "City of Dreams Mediterranean в Лимасоле пишет, что подогревает свой Beach Pool всю зиму, только для гостей отеля. Pendeli в Платресе и Cavo Maris в Протарасе тоже подогревают открытые бассейны, но не в разгар зимы: бассейн Pendeli закрыт примерно с середины ноября до середины марта, а Cavo Maris закрыт до 24 марта 2027 года."
+        },
+        {
+          "q": "Где поплавать в подогреваемом бассейне, если не живёшь в отеле?",
+          "a": "Самое понятное предложение у Crowne Plaza Limassol: 30 € в день с сентября по май, а в крытом бассейне с ноября по апрель 29–30 °C. Casale Panayiotis в Калопанайотисе продаёт два часа в спа за 55 €. В Cap St Georges бассейн идёт вместе с процедурой в спа."
+        },
+        {
+          "q": "Пускают ли детей в подогреваемые крытые бассейны?",
+          "a": "Зависит от отеля. В Crowne Plaza дети могут плавать до 18:00. Casale Panayiotis принимает детей с 12 лет, а Cap St Georges — только гостей от 16 лет. В AMARA и Elysium для детей отведены определённые часы."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "בריכות מחוממות",
+      "h1": "מלונות עם בריכות מחוממות בקפריסין",
+      "seoTitle": "מלונות עם בריכה מחוממת בקפריסין: חודשים ומחירים",
+      "desc": "שישה מלונות בקפריסין עם בריכה מחוממת, מלימסול ועד הרי טרודוס: מקורה או חיצונית, באילו חודשים, כמה המים חמים ואם אפשר לבוא ליום אחד.",
+      "kicker": "איזו בריכה חמה, באילו חודשים, ואם אפשר לבוא בלי להתארח",
+      "lead": "הים סביב קפריסין מתקרר לכ־18 °C עד פברואר, ולכן לשחייה בחורף צריך בריכה מחוממת. הנה שישה מלונות עם בריכה כזו: שניים בלימסול, אחד ליד פאפוס, שניים בהרי טרודוס ואחד בפרוטרס. על כל אחד מהם אנחנו כותבים איזו בריכה זו, מתי היא חמה ואם אורחים מבחוץ יכולים להשתמש בה.",
+      "facts": [
+        {
+          "k": "מחוממת כל השנה",
+          "v": "Four Seasons, לימסול: הבריכה המקורה"
+        },
+        {
+          "k": "הטמפרטורה מפורסמת",
+          "v": "Crowne Plaza, לימסול: 29–30 °C מנובמבר עד אפריל"
+        },
+        {
+          "k": "מחוממת בחוץ",
+          "v": "Pendeli, מאמצע מרץ בערך עד אמצע נובמבר; Cavo Maris, מ־15 באוקטובר עד 31 במאי"
+        },
+        {
+          "k": "סגור בחורף הזה",
+          "v": "Cavo Maris, עד 24 במרץ 2027"
+        },
+        {
+          "k": "בלי להתארח",
+          "v": "Crowne Plaza מ־€30 ליום, Casale Panayiotis €55 לשעתיים"
+        },
+        {
+          "k": "למבוגרים",
+          "v": "Cap St Georges: בריכה מקורה מגיל 16"
+        }
+      ],
+      "body": [
+        {
+          "h": "בריכה מחוממת היא בדרך כלל בריכה מקורה",
+          "p": [
+            "כשמלון בקפריסין כותב „בריכה מחוממת”, הוא מתכוון כמעט תמיד לבריכה המקורה, ולעתים קרובות רק מנובמבר עד מרץ או אפריל. בריכות חיצוניות מחוממות במעט מאוד מלונות, וחלק מהם נסגרים לחורף.",
+            "אם אתם רוצים לשחות תחת כיפת השמיים בינואר, מצאנו מלון אחד שכותב שהוא מחמם בריכה חיצונית כל החורף: City of Dreams Mediterranean בלימסול, ורק לאורחים שלו. ב־Columbia Beach Resort בפיסורי כותבים במפורש שהבריכות החיצוניות לא מחוממות."
+          ]
+        },
+        {
+          "h": "מה לשאול לפני שמזמינים",
+          "ul": [
+            "איזו בריכה מחוממת בתאריכים שלי, המקורה או החיצונית?",
+            "מה טמפרטורת המים השבוע?",
+            "באילו שעות ילדים יכולים להשתמש בה? הרבה בריכות מקורות מיועדות למבוגרים או פועלות לילדים בשעות קבועות.",
+            "הבריכה כלולה במחיר החדר, או שהיא חלק מהספא ומשלמים עליה בנפרד?"
+          ]
+        }
+      ],
+      "itemsH": "שישה מלונות עם בריכה מחוממת",
+      "itemsP": "מהחוף אל ההרים, ומשם לפרוטרס.",
+      "items": {
+        "four-seasons": {
+          "k": "אגיוס טיחונאס, ממזרח ללימסול. בריכה מקורה, מחוממת כל השנה",
+          "p": [
+            "המלון כותב שהבריכה המקורה שלו מחוממת כל השנה ושיש בה סילוני הידרותרפיה. לידה יש סאונה, חדרי אדים וחדר קרח, שפתוחים מ־8:00 עד 20:00. על שתי הבריכות החיצוניות לא כתוב שהן מחוממות.",
+            "בטלפון מסר לנו המלון מחיר של €60 לכרטיס יומי, ו־€40 לילד. שאלו אם הוא כולל את הבריכה המקורה בחורף."
+          ],
+          "chips": [
+            "מקורה",
+            "כל השנה",
+            "חוף חולי"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "על הטיילת של לימסול. בריכה מקורה, 29–30 °C",
+          "p": [
+            "זה המלון שמספר הכי הרבה. הבריכה המקורה בגודל 13 על 8 מטר ובעומק 1.2 מטר, והיא נשמרת על 29–30 °C מנובמבר עד אפריל. היא פתוחה מ־6:30 עד 21:00; שלוש השעות האחרונות הן שעות שקט לאורחים מגיל 16.",
+            "מספטמבר עד מאי כרטיס יומי עולה €30, ו־€20 לילד. הוא כולל את הבריכות, את הסאונה, את חדר האדים ואת חדר הכושר, עם מגבת ולוקר."
+          ],
+          "chips": [
+            "מקורה",
+            "נובמבר עד אפריל",
+            "כרטיס יומי €30"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "פגיה, מצפון לפאפוס. בריכה מקורה למבוגרים",
+          "p": [
+            "הבריכה המקורה המחוממת היא חלק מספא גדול של 2,585 מ״ר, עם סאונות, חדרי אדים ובריכות טבילה קרות. היא מיועדת לאורחים מגיל 16. המלון לא כותב כמה המים חמים או באילו חודשים היא מחוממת.",
+            "אפשר לבוא בלי להתארח אם מזמינים יום ספא: טיפול יחד עם הבריכה והסאונות."
+          ],
+          "chips": [
+            "מקורה",
+            "מגיל 16",
+            "יום ספא"
+          ]
+        },
+        "pendeli": {
+          "k": "פלטרס, בגובה 1,200 מטר בטרודוס. בריכה חיצונית",
+          "p": [
+            "בריכה באורך 20 מטר תחת כיפת השמיים, בין אורנים גבוהים, ולידה בריכה מחוממת לילדים. העונה היא מאמצע מרץ בערך עד אמצע נובמבר. בעמודים של המלון מופיעות הטמפרטורות 22–26 °C ו־26–28 °C, אז שאלו מה צפוי בתאריכים שלכם.",
+            "מדצמבר עד פברואר המלון פתוח אבל הבריכה לא. כרטיס יומי עולה €50, ו־€25 לילד."
+          ],
+          "chips": [
+            "חיצונית",
+            "אמצע מרץ עד אמצע נובמבר",
+            "כרטיס יומי €50"
+          ]
+        },
+        "casale": {
+          "k": "קלופנאיוטיס, כפר בטרודוס. בריכת ספא מקורה וחמימה",
+          "p": [
+            "זו בריכת הידרותרפיה קטנה ב־Myrianthousa Spa, עם סילוני עיסוי חמים, מיטות בועות וחלונות גדולים אל העמק. היא נועדה לשכיבה במים חמימים, לא לשחיית בריכות.",
+            "מזמינים משבצת של שעתיים: €55 למבקרים, €35 לאורחי המלון. ילדים מתחת לגיל 12 לא נכנסים."
+          ],
+          "chips": [
+            "מקורה",
+            "משבצות של שעתיים",
+            "€55 למבקרים"
+          ]
+        },
+        "cavo-maris": {
+          "k": "פרוטרס, ליד הים. בריכות חיצוניות ובריכה מקורה",
+          "p": [
+            "היחיד מבין השישה שבו מחוממות גם הבריכות החיצוניות וגם המקורה: החיצוניות מ־15 באוקטובר עד 31 במאי. המלון סגור באמצע החורף ונפתח שוב ב־24 במרץ 2027, ולכן הבריכה החיצונית החמה מתאימה לאביב ולסוף הסתיו.",
+            "מי שלא מתארחים במלון יכולים להשתמש בבריכה המקורה, בג'קוזי ובחדר הכושר בתשלום. המלון לא מפרסם את המחיר: ⁦+357 23 832043⁩."
+          ],
+          "chips": [
+            "חיצונית ומקורה",
+            "סגור עד 24 במרץ 2027",
+            "טוב באביב"
+          ]
+        }
+      },
+      "table": {
+        "h": "השוואה בין שש הבריכות",
+        "note": "נבדק בדצמבר 2026 באתרים של המלונות עצמם. קו פירושו שהמלון לא מפרסם את הנתון.",
+        "cols": [
+          "מלון",
+          "בריכה מחוממת",
+          "מתי היא חמה",
+          "מים",
+          "פתוח בינואר",
+          "בלי להתארח"
+        ],
+        "rows": {
+          "four-seasons": [
+            "מקורה",
+            "כל השנה",
+            "—",
+            "כן",
+            "כרטיס יומי €60, שאלו על הבריכה המקורה"
+          ],
+          "crowne-plaza": [
+            "מקורה",
+            "נובמבר עד אפריל",
+            "29–30 °C",
+            "כן",
+            "כרטיס יומי €30"
+          ],
+          "cap-st-georges": [
+            "מקורה, מגיל 16",
+            "—",
+            "—",
+            "כן",
+            "עם טיפול ספא"
+          ],
+          "pendeli": [
+            "חיצונית",
+            "מאמצע מרץ בערך עד אמצע נובמבר",
+            "22–28 °C",
+            "המלון כן, הבריכה לא",
+            "כרטיס יומי €50"
+          ],
+          "casale": [
+            "בריכת ספא מקורה",
+            "—",
+            "—",
+            "כן",
+            "€55 לשעתיים"
+          ],
+          "cavo-maris": [
+            "חיצונית ומקורה",
+            "החיצונית: 15 באוקטובר עד 31 במאי",
+            "—",
+            "לא, מ־24 במרץ 2027",
+            "הבריכה המקורה בתשלום"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "עוד מלונות עם בריכה מקורה מחוממת",
+          "p": [
+            "גם המלונות האלה כותבים באתרים שלהם שהם מחממים את הבריכה המקורה. החודשים מופיעים במקום שבו המלון מציין אותם."
+          ],
+          "dl": [
+            {
+              "t": "לימסול",
+              "d": "AMARA (נובמבר עד אמצע מאי), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (למבוגרים), Atlantica Miramare Beach."
+            },
+            {
+              "t": "פיסורי",
+              "d": "Columbia Beach Resort (בחורף)."
+            },
+            {
+              "t": "פאפוס",
+              "d": "Elysium ו־St. George בחלורקה (שניהם מנובמבר עד מרץ), Annabelle, Azia, Leonardo Plaza Cypria Maris, וגם Aphrodite Hills ו־Minthis בגבעות."
+            },
+            {
+              "t": "לרנקה",
+              "d": "Golden Bay Beach Hotel (בחורף)."
+            }
+          ]
+        },
+        {
+          "h": "אילו מהם סגורים בחורף הזה",
+          "p": [
+            "Amathus Beach Hotel בלימסול מחמם בחורף את הבריכות החיצוניות שלו למבוגרים, אבל ב־2027 הוא סגור לשיפוצים מ־4 בינואר עד 21 במרץ. Mediterranean Beach Hotel סגור מ־1 בדצמבר 2026 עד אפריל 2027. באיה נאפה ובפרוטרס רוב המלונות עובדים רק מהאביב עד הסתיו, אז אל תחפשו שם בריכה חמה בינואר."
+          ]
+        }
+      ],
+      "photosText": "הפוסט שנתן לנו את הרעיון לרשימה הזו, עם תמונה של כל מלון.",
+      "posts": {
+        "Df2Agv7lpye": "שישה מלונות עם בריכות מחוממות בקפריסין, מאת @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "אפשר לשחות בים בקפריסין בחורף?",
+          "a": "אפשר, ויש מי ששוחים כל השנה, אבל המים קרירים. טמפרטורת הים היא כ־19 °C בינואר ו־18 °C בפברואר ובמרץ. במאי היא כ־21 °C."
+        },
+        {
+          "q": "באיזה מלון בקפריסין יש בריכה חיצונית מחוממת בחורף?",
+          "a": "City of Dreams Mediterranean בלימסול כותב שהוא מחמם את ה־Beach Pool שלו לאורך החורף, רק לאורחי המלון. גם Pendeli בפלטרס ו־Cavo Maris בפרוטרס מחממים את הבריכות החיצוניות שלהם, אבל לא באמצע החורף: הבריכה של Pendeli סגורה מאמצע נובמבר בערך עד אמצע מרץ, ו־Cavo Maris סגור עד 24 במרץ 2027."
+        },
+        {
+          "q": "איפה אפשר לשחות בבריכה מחוממת בלי להתארח במלון?",
+          "a": "ההצעה הברורה ביותר היא ב־Crowne Plaza Limassol: €30 ליום מספטמבר עד מאי, עם בריכה מקורה ב־29–30 °C מנובמבר עד אפריל. Casale Panayiotis בקלופנאיוטיס מוכר שעתיים בספא ב־€55. ב־Cap St Georges הבריכה כלולה עם טיפול ספא."
+        },
+        {
+          "q": "ילדים יכולים להשתמש בבריכות מקורות מחוממות?",
+          "a": "זה תלוי במלון. ב־Crowne Plaza ילדים נכנסים עד 18:00. Casale Panayiotis מקבל ילדים מגיל 12, ו־Cap St Georges רק אורחים מגיל 16. ב־AMARA וב־Elysium יש לילדים שעות קבועות."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Podgrzewane baseny",
+      "h1": "Hotele z podgrzewanym basenem na Cyprze",
+      "seoTitle": "Hotele z podgrzewanym basenem na Cyprze: miesiące, ceny",
+      "desc": "Sześć hoteli na Cyprze z podgrzewanym basenem, od Limassolu po góry Troodos: kryty czy odkryty, w których miesiącach, jak ciepły i czy można wpaść na dzień.",
+      "kicker": "Który basen jest ciepły, w których miesiącach i czy można przyjść bez noclegu",
+      "lead": "Do lutego morze wokół Cypru stygnie do około 18 °C, więc do zimowego pływania przydaje się podgrzewany basen. Oto sześć hoteli, które taki mają: dwa w Limassolu, jeden koło Pafos, dwa w górach Troodos i jeden w Protaras. Przy każdym piszemy, który to basen, kiedy jest ciepły i czy mogą z niego korzystać osoby z zewnątrz.",
+      "facts": [
+        {
+          "k": "Podgrzewany cały rok",
+          "v": "Four Seasons, Limassol: basen kryty"
+        },
+        {
+          "k": "Podana temperatura",
+          "v": "Crowne Plaza, Limassol: 29–30 °C od listopada do kwietnia"
+        },
+        {
+          "k": "Podgrzewany odkryty",
+          "v": "Pendeli, mniej więcej od połowy marca do połowy listopada; Cavo Maris, od 15 października do 31 maja"
+        },
+        {
+          "k": "Zamknięty tej zimy",
+          "v": "Cavo Maris, do 24 marca 2027 roku"
+        },
+        {
+          "k": "Bez noclegu",
+          "v": "Crowne Plaza od 30 € za dzień, Casale Panayiotis 55 € za dwie godziny"
+        },
+        {
+          "k": "Dla dorosłych",
+          "v": "Cap St Georges: basen kryty od 16 lat"
+        }
+      ],
+      "body": [
+        {
+          "h": "Podgrzewany basen to zwykle basen kryty",
+          "p": [
+            "Gdy hotel na Cyprze pisze „podgrzewany basen”, prawie zawsze chodzi o basen kryty, i to często tylko od listopada do marca lub kwietnia. Baseny odkryte podgrzewa bardzo niewiele hoteli, a część z nich zamyka się na zimę.",
+            "Jeśli chcesz pływać w styczniu pod gołym niebem, znaleźliśmy jeden hotel, który pisze, że podgrzewa odkryty basen przez całą zimę: City of Dreams Mediterranean w Limassolu, i to tylko dla swoich gości. Columbia Beach Resort w Pissouri zaznacza wprost, że jego baseny odkryte nie są podgrzewane."
+          ]
+        },
+        {
+          "h": "O co zapytać przed rezerwacją",
+          "ul": [
+            "Który basen jest podgrzewany w moim terminie, kryty czy odkryty?",
+            "Jaka jest temperatura wody w tym tygodniu?",
+            "W jakich godzinach mogą z niego korzystać dzieci? Wiele basenów krytych jest dla dorosłych albo ma dla dzieci wyznaczone godziny.",
+            "Czy basen jest w cenie pokoju, czy należy do spa i płaci się za niego osobno?"
+          ]
+        }
+      ],
+      "itemsH": "Sześć hoteli z podgrzewanym basenem",
+      "itemsP": "Od wybrzeża po góry, a na koniec Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, na wschód od Limassolu. Basen kryty, podgrzewany cały rok",
+          "p": [
+            "Hotel podaje, że jego kryty basen jest podgrzewany przez cały rok i ma dysze do hydroterapii. Obok są sauna, łaźnie parowe i pokój lodowy, otwarte od 8:00 do 20:00. O dwóch basenach odkrytych nie pisze, że są podgrzewane.",
+            "Przez telefon hotel podał cenę karnetu dziennego: 60 €, dla dziecka 40 €. Zapytaj, czy zimą obejmuje on basen kryty."
+          ],
+          "chips": [
+            "Kryty",
+            "Cały rok",
+            "Piaszczysta plaża"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "Przy promenadzie w Limassolu. Basen kryty, 29–30 °C",
+          "p": [
+            "Ten hotel podaje najwięcej szczegółów. Kryty basen ma 13 na 8 metrów i 1,2 metra głębokości, a od listopada do kwietnia woda ma 29–30 °C. Jest otwarty od 6:30 do 21:00; ostatnie trzy godziny to czas ciszy dla gości od 16 lat.",
+            "Od września do maja karnet dzienny kosztuje 30 €, dla dziecka 20 €. Obejmuje baseny, saunę, łaźnię parową i siłownię, z ręcznikiem i szafką."
+          ],
+          "chips": [
+            "Kryty",
+            "Od listopada do kwietnia",
+            "Day pass 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia, na północ od Pafos. Basen kryty dla dorosłych",
+          "p": [
+            "Podgrzewany kryty basen jest częścią dużego spa o powierzchni 2585 m², z saunami, łaźniami parowymi i basenami schładzającymi. Jest dla gości od 16 lat. Hotel nie podaje, jak ciepła jest woda ani w których miesiącach jest podgrzewana.",
+            "Bez noclegu można przyjść, rezerwując dzień w spa: zabieg razem z basenem i saunami."
+          ],
+          "chips": [
+            "Kryty",
+            "Od 16 lat",
+            "Dzień w spa"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, 1200 metrów w górach Troodos. Basen odkryty",
+          "p": [
+            "20-metrowy basen pod gołym niebem wśród wysokich sosen, a obok podgrzewany basen dla dzieci. Sezon trwa mniej więcej od połowy marca do połowy listopada. Strony hotelu podają 22–26 °C i 26–28 °C, więc zapytaj, ile będzie w twoim terminie.",
+            "Od grudnia do lutego hotel jest otwarty, ale basen nie. Karnet dzienny kosztuje 50 €, dla dziecka 25 €."
+          ],
+          "chips": [
+            "Odkryty",
+            "Od połowy marca do połowy listopada",
+            "Day pass 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, wioska w Troodos. Ciepły kryty basen w spa",
+          "p": [
+            "To mały basen do hydroterapii w Myrianthousa Spa, z ciepłymi dyszami do masażu, leżankami z bąbelkami i dużymi oknami na dolinę. Służy do leżenia w ciepłej wodzie, a nie do pływania na dystans.",
+            "Rezerwuje się wejście na dwie godziny: 55 € dla osób z zewnątrz, 35 € dla gości hotelu. Dzieci poniżej 12 lat nie są wpuszczane."
+          ],
+          "chips": [
+            "Kryty",
+            "Wejścia na dwie godziny",
+            "Goście z zewnątrz 55 €"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, nad morzem. Baseny odkryte i kryty",
+          "p": [
+            "Jedyny z tej szóstki, w którym podgrzewane są i baseny odkryte, i kryty: odkryte od 15 października do 31 maja. W środku zimy hotel jest zamknięty i otwiera się ponownie 24 marca 2027 roku, więc ciepły odkryty basen to propozycja na wiosnę i późną jesień.",
+            "Osoby, które nie nocują w hotelu, mogą za opłatą korzystać z krytego basenu, jacuzzi i siłowni. Hotel nie publikuje ceny: +357 23 832043."
+          ],
+          "chips": [
+            "Odkryte i kryty",
+            "Zamknięty do 24 marca 2027",
+            "Dobry na wiosnę"
+          ]
+        }
+      },
+      "table": {
+        "h": "Porównanie sześciu basenów",
+        "note": "Sprawdzone w grudniu 2026 roku na stronach samych hoteli. Kreska oznacza, że hotel tego nie podaje.",
+        "cols": [
+          "Hotel",
+          "Podgrzewany basen",
+          "Kiedy jest ciepły",
+          "Woda",
+          "Otwarty w styczniu",
+          "Bez noclegu"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Kryty",
+            "Cały rok",
+            "—",
+            "Tak",
+            "Day pass 60 €, zapytaj o basen kryty"
+          ],
+          "crowne-plaza": [
+            "Kryty",
+            "Od listopada do kwietnia",
+            "29–30 °C",
+            "Tak",
+            "Day pass 30 €"
+          ],
+          "cap-st-georges": [
+            "Kryty, od 16 lat",
+            "—",
+            "—",
+            "Tak",
+            "Z zabiegiem w spa"
+          ],
+          "pendeli": [
+            "Odkryty",
+            "Mniej więcej od połowy marca do połowy listopada",
+            "22–28 °C",
+            "Hotel tak, basen nie",
+            "Day pass 50 €"
+          ],
+          "casale": [
+            "Kryty basen w spa",
+            "—",
+            "—",
+            "Tak",
+            "55 € za dwie godziny"
+          ],
+          "cavo-maris": [
+            "Odkryte i kryty",
+            "Odkryte: od 15 października do 31 maja",
+            "—",
+            "Nie, od 24 marca 2027",
+            "Basen kryty za opłatą"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Inne hotele z podgrzewanym krytym basenem",
+          "p": [
+            "Te hotele też piszą na swoich stronach, że podgrzewają kryty basen. Miesiące podajemy tam, gdzie hotel je wymienia."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (od listopada do połowy maja), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (dla dorosłych), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (zimą)."
+            },
+            {
+              "t": "Pafos",
+              "d": "Elysium i St. George w Chlorakas (oba od listopada do marca), Annabelle, Azia, Leonardo Plaza Cypria Maris oraz na wzgórzach Aphrodite Hills i Minthis."
+            },
+            {
+              "t": "Larnaka",
+              "d": "Golden Bay Beach Hotel (zimą)."
+            }
+          ]
+        },
+        {
+          "h": "Które z nich zamykają się tej zimy",
+          "p": [
+            "Amathus Beach Hotel w Limassolu podgrzewa zimą odkryte baseny dla dorosłych, ale w 2027 roku jest zamknięty na remont od 4 stycznia do 21 marca. Mediterranean Beach Hotel jest zamknięty od 1 grudnia 2026 roku do kwietnia 2027 roku. W Ayia Napie i Protaras większość hoteli działa tylko od wiosny do jesieni, więc nie szukaj tam ciepłego basenu w styczniu."
+          ]
+        }
+      ],
+      "photosText": "Post, który podsunął nam pomysł na tę listę, ze zdjęciem każdego hotelu.",
+      "posts": {
+        "Df2Agv7lpye": "Sześć hoteli z podgrzewanym basenem na Cyprze – @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Czy zimą na Cyprze można kąpać się w morzu?",
+          "a": "Można, a niektórzy robią to przez cały rok, ale woda jest chłodna. W styczniu morze ma około 19 °C, w lutym i marcu 18 °C. W maju około 21 °C."
+        },
+        {
+          "q": "Który hotel na Cyprze ma zimą podgrzewany odkryty basen?",
+          "a": "City of Dreams Mediterranean w Limassolu podaje, że podgrzewa swój Beach Pool przez całą zimę, tylko dla gości hotelu. Pendeli w Platres i Cavo Maris w Protaras też podgrzewają baseny odkryte, ale nie w środku zimy: basen w Pendeli jest zamknięty mniej więcej od połowy listopada do połowy marca, a Cavo Maris do 24 marca 2027 roku."
+        },
+        {
+          "q": "Gdzie można popływać w podgrzewanym basenie, nie nocując w hotelu?",
+          "a": "Najbardziej przejrzystą ofertę ma Crowne Plaza Limassol: 30 € za dzień od września do maja, z krytym basenem o temperaturze 29–30 °C od listopada do kwietnia. Casale Panayiotis w Kalopanagiotis sprzedaje dwie godziny w spa za 55 €. W Cap St Georges basen jest dostępny razem z zabiegiem w spa."
+        },
+        {
+          "q": "Czy dzieci mogą korzystać z podgrzewanych basenów krytych?",
+          "a": "To zależy od hotelu. Crowne Plaza wpuszcza dzieci do 18:00. Casale Panayiotis przyjmuje dzieci od 12 lat, a Cap St Georges tylko gości od 16 lat. W AMARA i Elysium dzieci mają wyznaczone godziny."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Beheizte Pools",
+      "h1": "Hotels mit beheiztem Pool auf Zypern",
+      "seoTitle": "Hotels mit beheiztem Pool auf Zypern: Monate, Preise",
+      "desc": "Sechs Hotels auf Zypern mit beheiztem Pool, von Limassol bis ins Troodos-Gebirge: drinnen oder draußen, in welchen Monaten, wie warm und ob auch für einen Tag.",
+      "kicker": "Welcher Pool warm ist, in welchen Monaten und ob man ohne Übernachtung kommen kann",
+      "lead": "Das Meer um Zypern kühlt bis Februar auf etwa 18 °C ab, zum Schwimmen im Winter braucht man also einen beheizten Pool. Hier sind sechs Hotels, die einen haben: zwei in Limassol, eines bei Paphos, zwei im Troodos-Gebirge und eines in Protaras. Zu jedem sagen wir, um welchen Pool es geht, wann er warm ist und ob ihn auch Gäste von außerhalb nutzen können.",
+      "facts": [
+        {
+          "k": "Ganzjährig beheizt",
+          "v": "Four Seasons, Limassol: Hallenbad"
+        },
+        {
+          "k": "Temperatur veröffentlicht",
+          "v": "Crowne Plaza, Limassol: 29–30 °C von November bis April"
+        },
+        {
+          "k": "Im Freien beheizt",
+          "v": "Pendeli, etwa Mitte März bis Mitte November; Cavo Maris, 15. Oktober bis 31. Mai"
+        },
+        {
+          "k": "Diesen Winter geschlossen",
+          "v": "Cavo Maris, bis 24. März 2027"
+        },
+        {
+          "k": "Ohne Übernachtung",
+          "v": "Crowne Plaza ab 30 € pro Tag, Casale Panayiotis 55 € für zwei Stunden"
+        },
+        {
+          "k": "Für Erwachsene",
+          "v": "Cap St Georges: Hallenbad ab 16 Jahren"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ein beheizter Pool ist meist ein Hallenbad",
+          "p": [
+            "Wenn ein Hotel auf Zypern „beheizter Pool“ schreibt, ist fast immer das Hallenbad gemeint, und oft nur von November bis März oder April. Außenpools beheizen nur sehr wenige Hotels, und einige davon schließen im Winter.",
+            "Für alle, die im Januar unter freiem Himmel schwimmen möchten, haben wir ein Hotel gefunden, das nach eigenen Angaben einen Außenpool den ganzen Winter über beheizt: City of Dreams Mediterranean in Limassol, und nur für die eigenen Gäste. Das Columbia Beach Resort in Pissouri sagt klar, dass seine Außenpools nicht beheizt sind."
+          ]
+        },
+        {
+          "h": "Was man vor der Buchung fragen sollte",
+          "ul": [
+            "Welcher Pool ist in meinem Reisezeitraum beheizt, das Hallenbad oder der Außenpool?",
+            "Wie warm ist das Wasser diese Woche?",
+            "Zu welchen Zeiten dürfen Kinder hinein? Viele Hallenbäder sind für Erwachsene oder haben feste Zeiten.",
+            "Ist der Pool im Zimmerpreis enthalten, oder gehört er zum Spa und wird extra bezahlt?"
+          ]
+        }
+      ],
+      "itemsH": "Sechs Hotels mit beheiztem Pool",
+      "itemsP": "Von der Küste in die Berge und dann nach Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, östlich von Limassol. Hallenbad, ganzjährig beheizt",
+          "p": [
+            "Laut Hotel ist das Hallenbad das ganze Jahr beheizt und hat Hydrotherapie-Düsen. Daneben liegen eine Sauna, Dampfbäder und ein Eisraum, geöffnet von 8:00 bis 20:00 Uhr. Bei den beiden Außenpools ist von einer Beheizung keine Rede.",
+            "Am Telefon nannte das Hotel 60 € für einen Day Pass und 40 € für Kinder. Nachfragen, ob das Hallenbad im Winter darin enthalten ist."
+          ],
+          "chips": [
+            "Hallenbad",
+            "Ganzjährig",
+            "Sandstrand"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "An der Uferpromenade von Limassol. Hallenbad, 29–30 °C",
+          "p": [
+            "Dieses Hotel verrät am meisten. Das Hallenbad misst 13 mal 8 Meter, ist 1,2 Meter tief und wird von November bis April auf 29–30 °C gehalten. Geöffnet ist es von 6:30 bis 21:00 Uhr; die letzten drei Stunden sind Ruhezeit für Gäste ab 16 Jahren.",
+            "Von September bis Mai kostet ein Day Pass 30 €, für Kinder 20 €. Er gilt für die Pools, die Sauna, das Dampfbad und den Fitnessraum, mit Handtuch und Schließfach."
+          ],
+          "chips": [
+            "Hallenbad",
+            "November bis April",
+            "Day Pass 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia, nördlich von Paphos. Hallenbad für Erwachsene",
+          "p": [
+            "Das beheizte Hallenbad gehört zu einem großen Spa von 2.585 m² mit Saunen, Dampfbädern und Tauchbecken mit kaltem Wasser. Es ist für Gäste ab 16 Jahren. Wie warm das Wasser ist und in welchen Monaten es beheizt wird, sagt das Hotel nicht.",
+            "Ohne Übernachtung kommt man hinein, wenn man einen Spa-Tag bucht: eine Behandlung zusammen mit dem Pool und den Saunen."
+          ],
+          "chips": [
+            "Hallenbad",
+            "Ab 16 Jahren",
+            "Spa-Tag"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, auf 1.200 Metern im Troodos. Außenpool",
+          "p": [
+            "Ein 20 Meter langer Pool im Freien zwischen hohen Kiefern, daneben ein beheizter Pool für Kinder. Die Saison geht etwa von Mitte März bis Mitte November. Die Seiten des Hotels nennen 22–26 °C und 26–28 °C, also für den eigenen Reisezeitraum nachfragen.",
+            "Von Dezember bis Februar hat das Hotel geöffnet, der Pool aber nicht. Ein Day Pass kostet 50 €, für Kinder 25 €."
+          ],
+          "chips": [
+            "Außenpool",
+            "Mitte März bis Mitte November",
+            "Day Pass 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, ein Dorf im Troodos. Warmer Innenpool im Spa",
+          "p": [
+            "Das ist ein kleines Hydrotherapiebecken im Myrianthousa Spa, mit warmen Massagedüsen, Sprudelliegen und großen Fenstern über dem Tal. Man liegt hier im warmen Wasser, zum Bahnenschwimmen ist es nicht gedacht.",
+            "Gebucht wird ein Zeitfenster von zwei Stunden: 55 € für Besucher, 35 € für Hotelgäste. Kinder unter 12 Jahren haben keinen Zutritt."
+          ],
+          "chips": [
+            "Innenpool",
+            "Zeitfenster von zwei Stunden",
+            "55 € für Besucher"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, am Meer. Außenpools und Hallenbad",
+          "p": [
+            "Das einzige der sechs Hotels, in dem sowohl die Außenpools als auch das Hallenbad beheizt werden: die Außenpools vom 15. Oktober bis 31. Mai. Mitten im Winter ist das Hotel geschlossen und öffnet am 24. März 2027 wieder, der warme Außenpool ist also etwas für den Frühling und den Spätherbst.",
+            "Wer nicht im Hotel wohnt, kann das Hallenbad, den Whirlpool und den Fitnessraum gegen Gebühr nutzen. Den Preis veröffentlicht das Hotel nicht: +357 23 832043."
+          ],
+          "chips": [
+            "Außenpools und Hallenbad",
+            "Geschlossen bis 24. März 2027",
+            "Gut im Frühling"
+          ]
+        }
+      },
+      "table": {
+        "h": "Die sechs Pools im Vergleich",
+        "note": "Geprüft im Dezember 2026 auf den Websites der Hotels. Ein Strich bedeutet, dass das Hotel dazu nichts veröffentlicht.",
+        "cols": [
+          "Hotel",
+          "Beheizter Pool",
+          "Wann er warm ist",
+          "Wasser",
+          "Im Januar geöffnet",
+          "Ohne Übernachtung"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Hallenbad",
+            "Ganzjährig",
+            "—",
+            "Ja",
+            "Day Pass 60 €, nach dem Hallenbad fragen"
+          ],
+          "crowne-plaza": [
+            "Hallenbad",
+            "November bis April",
+            "29–30 °C",
+            "Ja",
+            "Day Pass 30 €"
+          ],
+          "cap-st-georges": [
+            "Hallenbad, ab 16 Jahren",
+            "—",
+            "—",
+            "Ja",
+            "Mit einer Spa-Behandlung"
+          ],
+          "pendeli": [
+            "Außenpool",
+            "Etwa Mitte März bis Mitte November",
+            "22–28 °C",
+            "Hotel ja, Pool nein",
+            "Day Pass 50 €"
+          ],
+          "casale": [
+            "Innenpool im Spa",
+            "—",
+            "—",
+            "Ja",
+            "55 € für zwei Stunden"
+          ],
+          "cavo-maris": [
+            "Außenpools und Hallenbad",
+            "Außenpools: 15. Oktober bis 31. Mai",
+            "—",
+            "Nein, ab 24. März 2027",
+            "Hallenbad gegen Gebühr"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Weitere Hotels mit beheiztem Hallenbad",
+          "p": [
+            "Auch diese Hotels geben auf ihren Websites an, dass sie das Hallenbad beheizen. Die Monate stehen dabei, wenn das Hotel sie nennt."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (November bis Mitte Mai), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (für Erwachsene), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (im Winter)."
+            },
+            {
+              "t": "Paphos",
+              "d": "Elysium und St. George in Chlorakas (beide November bis März), Annabelle, Azia, Leonardo Plaza Cypria Maris, dazu Aphrodite Hills und Minthis in den Hügeln."
+            },
+            {
+              "t": "Larnaka",
+              "d": "Golden Bay Beach Hotel (im Winter)."
+            }
+          ]
+        },
+        {
+          "h": "Welche davon diesen Winter schließen",
+          "p": [
+            "Das Amathus Beach Hotel in Limassol beheizt im Winter seine Außenpools für Erwachsene, ist 2027 aber vom 4. Januar bis 21. März wegen Renovierung geschlossen. Das Mediterranean Beach Hotel ist vom 1. Dezember 2026 bis April 2027 geschlossen. In Ayia Napa und Protaras haben die meisten Hotels nur vom Frühling bis zum Herbst geöffnet, einen warmen Pool im Januar sollte man dort also nicht suchen."
+          ]
+        }
+      ],
+      "photosText": "Der Beitrag, der uns auf die Idee zu dieser Liste brachte, mit einem Foto von jedem Hotel.",
+      "posts": {
+        "Df2Agv7lpye": "Sechs Hotels mit beheiztem Pool auf Zypern, von @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Kann man auf Zypern im Winter im Meer schwimmen?",
+          "a": "Ja, und manche tun es das ganze Jahr, aber es ist kühl. Das Meer hat im Januar etwa 19 °C und im Februar und März 18 °C. Im Mai sind es etwa 21 °C."
+        },
+        {
+          "q": "Welches Hotel auf Zypern hat im Winter einen beheizten Außenpool?",
+          "a": "Das City of Dreams Mediterranean in Limassol beheizt nach eigenen Angaben seinen Beach Pool den Winter über, nur für Hotelgäste. Auch das Pendeli in Platres und das Cavo Maris in Protaras beheizen ihre Außenpools, aber nicht mitten im Winter: Der Pool des Pendeli ist etwa von Mitte November bis Mitte März geschlossen, das Cavo Maris bis 24. März 2027."
+        },
+        {
+          "q": "Wo kann man in einem beheizten Pool schwimmen, ohne im Hotel zu wohnen?",
+          "a": "Das klarste Angebot hat das Crowne Plaza Limassol: 30 € pro Tag von September bis Mai, mit einem Hallenbad, das von November bis April 29–30 °C warm ist. Das Casale Panayiotis in Kalopanagiotis verkauft zwei Stunden im Spa für 55 €. Im Cap St Georges gibt es den Pool zusammen mit einer Spa-Behandlung."
+        },
+        {
+          "q": "Dürfen Kinder in beheizte Hallenbäder?",
+          "a": "Das hängt vom Hotel ab. Das Crowne Plaza lässt Kinder bis 18:00 Uhr hinein. Das Casale Panayiotis nimmt Kinder ab 12 Jahren auf, das Cap St Georges nur Gäste ab 16 Jahren. Im AMARA und im Elysium gibt es für Kinder feste Zeiten."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Uppvärmda pooler",
+      "h1": "Hotell med uppvärmd pool på Cypern",
+      "seoTitle": "Hotell med uppvärmd pool på Cypern: månader, priser",
+      "desc": "Sex hotell på Cypern med uppvärmd pool, från Limassol till Troodosbergen: inomhus eller utomhus, vilka månader, hur varmt och om du kan komma för en dag.",
+      "kicker": "Vilken pool är varm, vilka månader, och kan du komma utan att bo där",
+      "lead": "Havet kring Cypern svalnar till omkring 18 °C i februari, så för ett dopp på vintern vill du ha en uppvärmd pool. Här är sex hotell med uppvärmd pool: två i Limassol, ett nära Pafos, två i Troodosbergen och ett i Protaras. För varje hotell anger vi vilken pool det är, när den är varm och om gäster utifrån får använda den.",
+      "facts": [
+        {
+          "k": "Uppvärmd året runt",
+          "v": "Four Seasons, Limassol: inomhuspool"
+        },
+        {
+          "k": "Uppgiven temperatur",
+          "v": "Crowne Plaza, Limassol: 29–30 °C från november till april"
+        },
+        {
+          "k": "Uppvärmd utomhus",
+          "v": "Pendeli, omkring mitten av mars till mitten av november; Cavo Maris, 15 oktober till 31 maj"
+        },
+        {
+          "k": "Stängt i vinter",
+          "v": "Cavo Maris, till den 24 mars 2027"
+        },
+        {
+          "k": "Utan att bo där",
+          "v": "Crowne Plaza från 30 € per dag, Casale Panayiotis 55 € för två timmar"
+        },
+        {
+          "k": "För vuxna",
+          "v": "Cap St Georges: inomhuspool från 16 år"
+        }
+      ],
+      "body": [
+        {
+          "h": "En uppvärmd pool ligger oftast inomhus",
+          "p": [
+            "När ett hotell på Cypern skriver ”uppvärmd pool” menas nästan alltid inomhuspoolen, och ofta bara från november till mars eller april. Utomhuspooler värms upp på mycket få hotell, och några av dem stänger över vintern.",
+            "Vill du bada under bar himmel i januari hittade vi ett hotell som säger att det värmer upp en utomhuspool hela vintern: City of Dreams Mediterranean i Limassol, och bara för sina egna gäster. Columbia Beach Resort i Pissouri säger rakt ut att utomhuspoolerna inte är uppvärmda."
+          ]
+        },
+        {
+          "h": "Vad du bör fråga innan du bokar",
+          "ul": [
+            "Vilken pool är uppvärmd när jag reser, den inomhus eller den utomhus?",
+            "Vilken temperatur har vattnet den här veckan?",
+            "Vilka tider får barn använda den? Många inomhuspooler är för vuxna eller har bestämda tider.",
+            "Ingår poolen i rumspriset, eller hör den till spat och betalas separat?"
+          ]
+        }
+      ],
+      "itemsH": "Sex hotell med uppvärmd pool",
+      "itemsP": "Från kusten till bergen, och sedan till Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, öster om Limassol. Inomhuspool, uppvärmd året runt",
+          "p": [
+            "Hotellet säger att inomhuspoolen är uppvärmd året runt och har hydroterapistrålar. Intill finns bastu, ångbad och isrum, öppet kl. 8.00–20.00. De två utomhuspoolerna beskrivs inte som uppvärmda.",
+            "Per telefon uppgav hotellet 60 € för ett dagspass, 40 € för ett barn. Fråga om inomhuspoolen ingår på vintern."
+          ],
+          "chips": [
+            "Inomhus",
+            "Året runt",
+            "Sandstrand"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "Vid strandpromenaden i Limassol. Inomhuspool, 29–30 °C",
+          "p": [
+            "Det här är hotellet som berättar mest. Inomhuspoolen mäter 13 gånger 8 meter, är 1,2 meter djup och håller 29–30 °C från november till april. Den är öppen kl. 6.30–21.00; de tre sista timmarna är lugn tid för gäster från 16 år.",
+            "Från september till maj kostar ett dagspass 30 €, 20 € för ett barn. Det omfattar poolerna, bastun, ångbadet och gymmet, med handduk och skåp."
+          ],
+          "chips": [
+            "Inomhus",
+            "November till april",
+            "Dagspass 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia, norr om Pafos. Inomhuspool för vuxna",
+          "p": [
+            "Den uppvärmda inomhuspoolen hör till ett stort spa på 2 585 m² med bastur, ångbad och kallbassänger. Den är för gäster från 16 år. Hotellet anger inte hur varmt vattnet är eller vilka månader poolen värms upp.",
+            "Du kan komma utan att bo där om du bokar en spadag: en behandling tillsammans med poolen och basturna."
+          ],
+          "chips": [
+            "Inomhus",
+            "Från 16 år",
+            "Spadag"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, 1 200 meter upp i Troodos. Utomhuspool",
+          "p": [
+            "En 20 meter lång pool under bar himmel bland höga tallar, och en uppvärmd barnpool intill. Säsongen är från omkring mitten av mars till mitten av november. Hotellets sidor anger 22–26 °C och 26–28 °C, så fråga vad som gäller när du reser.",
+            "Från december till februari är hotellet öppet, men inte poolen. Ett dagspass kostar 50 €, 25 € för ett barn."
+          ],
+          "chips": [
+            "Utomhus",
+            "Mitten av mars till mitten av november",
+            "Dagspass 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, en by i Troodos. Varm spapool inomhus",
+          "p": [
+            "Det här är en liten hydroterapipool i Myrianthousa Spa, med varma massagestrålar, bubbelbäddar och stora fönster mot dalen. Den är till för att ligga i varmt vatten, inte för att simma längder.",
+            "Du bokar ett pass på två timmar: 55 € för besökare, 35 € för hotellets gäster. Barn under 12 år släpps inte in."
+          ],
+          "chips": [
+            "Inomhus",
+            "Pass på två timmar",
+            "55 € för besökare"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, vid havet. Pooler utomhus och inomhus",
+          "p": [
+            "Det enda av de sex där både utomhuspoolerna och inomhuspoolen är uppvärmda: de utomhus från 15 oktober till 31 maj. Hotellet är stängt mitt i vintern och öppnar igen den 24 mars 2027, så den varma utomhuspoolen är till för våren och senhösten.",
+            "Den som inte bor där kan använda inomhuspoolen, bubbelpoolen och gymmet mot en avgift. Hotellet publicerar inte priset: +357 23 832043."
+          ],
+          "chips": [
+            "Utomhus och inomhus",
+            "Stängt till den 24 mars 2027",
+            "Bra på våren"
+          ]
+        }
+      },
+      "table": {
+        "h": "De sex poolerna jämförda",
+        "note": "Kontrollerat i december 2026 på hotellens egna webbplatser. Ett streck betyder att hotellet inte anger det.",
+        "cols": [
+          "Hotell",
+          "Uppvärmd pool",
+          "När den är varm",
+          "Vatten",
+          "Öppet i januari",
+          "Utan att bo där"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Inomhus",
+            "Året runt",
+            "—",
+            "Ja",
+            "Dagspass 60 €, fråga om inomhuspoolen"
+          ],
+          "crowne-plaza": [
+            "Inomhus",
+            "November till april",
+            "29–30 °C",
+            "Ja",
+            "Dagspass 30 €"
+          ],
+          "cap-st-georges": [
+            "Inomhus, från 16 år",
+            "—",
+            "—",
+            "Ja",
+            "Med en spabehandling"
+          ],
+          "pendeli": [
+            "Utomhus",
+            "Omkring mitten av mars till mitten av november",
+            "22–28 °C",
+            "Hotellet ja, poolen nej",
+            "Dagspass 50 €"
+          ],
+          "casale": [
+            "Spapool inomhus",
+            "—",
+            "—",
+            "Ja",
+            "55 € för två timmar"
+          ],
+          "cavo-maris": [
+            "Utomhus och inomhus",
+            "Utomhus: 15 oktober till 31 maj",
+            "—",
+            "Nej, från den 24 mars 2027",
+            "Inomhuspoolen mot avgift"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Fler hotell med uppvärmd inomhuspool",
+          "p": [
+            "De här hotellen säger också på sina egna webbplatser att de värmer upp inomhuspoolen. Månaderna står där hotellet anger dem."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (november till mitten av maj), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (för vuxna), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (på vintern)."
+            },
+            {
+              "t": "Pafos",
+              "d": "Elysium och St. George i Chlorakas (båda november till mars), Annabelle, Azia, Leonardo Plaza Cypria Maris, samt Aphrodite Hills och Minthis i kullarna."
+            },
+            {
+              "t": "Larnaca",
+              "d": "Golden Bay Beach Hotel (på vintern)."
+            }
+          ]
+        },
+        {
+          "h": "Vilka av dem som stänger i vinter",
+          "p": [
+            "Amathus Beach Hotel i Limassol värmer upp utomhuspoolerna för vuxna på vintern, men 2027 är det stängt för renovering från 4 januari till 21 mars. Mediterranean Beach Hotel är stängt från 1 december 2026 till april 2027. I Ayia Napa och Protaras har de flesta hotell bara öppet från vår till höst, så leta inte efter en varm pool där i januari."
+          ]
+        }
+      ],
+      "photosText": "Inlägget som gav oss idén till listan, med ett foto av varje hotell.",
+      "posts": {
+        "Df2Agv7lpye": "Sex hotell med uppvärmda pooler på Cypern, av @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Kan man bada i havet på Cypern på vintern?",
+          "a": "Det går, och en del gör det året runt, men det är svalt. Havet håller omkring 19 °C i januari och 18 °C i februari och mars. I maj är det omkring 21 °C."
+        },
+        {
+          "q": "Vilket hotell på Cypern har uppvärmd utomhuspool på vintern?",
+          "a": "City of Dreams Mediterranean i Limassol säger att det värmer upp sin Beach Pool hela vintern, bara för hotellets gäster. Pendeli i Platres och Cavo Maris i Protaras värmer också upp sina utomhuspooler, men inte mitt i vintern: Pendelis pool är stängd från omkring mitten av november till mitten av mars, och Cavo Maris är stängt till den 24 mars 2027."
+        },
+        {
+          "q": "Var kan jag bada i en uppvärmd pool utan att bo på hotellet?",
+          "a": "Det tydligaste erbjudandet har Crowne Plaza Limassol: 30 € per dag från september till maj, med inomhuspoolen på 29–30 °C från november till april. Casale Panayiotis i Kalopanagiotis säljer två timmar i spat för 55 €. På Cap St Georges ingår poolen när du bokar en spabehandling."
+        },
+        {
+          "q": "Får barn använda uppvärmda inomhuspooler?",
+          "a": "Det beror på hotellet. Crowne Plaza släpper in barn till kl. 18.00. Casale Panayiotis tar emot barn från 12 år, och Cap St Georges bara gäster från 16 år. På AMARA och Elysium har barn bestämda tider."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Piscine încălzite",
+      "h1": "Hoteluri cu piscină încălzită în Cipru",
+      "seoTitle": "Hoteluri cu piscină încălzită în Cipru: luni, prețuri",
+      "desc": "Șase hoteluri din Cipru cu piscină încălzită, de la Limassol la munții Troodos: interioară sau exterioară, în ce luni, cât de caldă și dacă poți veni o zi.",
+      "kicker": "Ce piscină e caldă, în ce luni și dacă poți veni fără cazare",
+      "lead": "Până în februarie, marea din jurul Ciprului se răcește la circa 18 °C, așa că pentru o baie de iarnă îți trebuie o piscină încălzită. Iată șase hoteluri care au una: două în Limassol, unul lângă Paphos, două în munții Troodos și unul în Protaras. Pentru fiecare spunem despre ce piscină e vorba, când e caldă și dacă o pot folosi și cei din afară.",
+      "facts": [
+        {
+          "k": "Încălzită tot anul",
+          "v": "Four Seasons, Limassol: piscina interioară"
+        },
+        {
+          "k": "Temperatură publicată",
+          "v": "Crowne Plaza, Limassol: 29–30 °C din noiembrie până în aprilie"
+        },
+        {
+          "k": "Încălzită în aer liber",
+          "v": "Pendeli, cam de la mijlocul lui martie la mijlocul lui noiembrie; Cavo Maris, 15 octombrie – 31 mai"
+        },
+        {
+          "k": "Închis iarna aceasta",
+          "v": "Cavo Maris, până pe 24 martie 2027"
+        },
+        {
+          "k": "Fără cazare",
+          "v": "Crowne Plaza de la 30 € pe zi, Casale Panayiotis 55 € pentru două ore"
+        },
+        {
+          "k": "Pentru adulți",
+          "v": "Cap St Georges: piscină interioară de la 16 ani"
+        }
+      ],
+      "body": [
+        {
+          "h": "O piscină încălzită e de obicei una interioară",
+          "p": [
+            "Când un hotel din Cipru scrie „piscină încălzită”, aproape mereu e vorba de piscina interioară, și adesea doar din noiembrie până în martie sau aprilie. Piscinele exterioare sunt încălzite la foarte puține hoteluri, iar unele dintre ele se închid iarna.",
+            "Dacă vrei să înoți sub cerul liber în ianuarie, am găsit un singur hotel care spune că încălzește o piscină exterioară toată iarna: City of Dreams Mediterranean din Limassol, și doar pentru oaspeții săi. Columbia Beach Resort din Pissouri spune clar că piscinele lui exterioare nu sunt încălzite."
+          ]
+        },
+        {
+          "h": "Ce să întrebi înainte să rezervi",
+          "ul": [
+            "Ce piscină e încălzită la datele mele, cea interioară sau cea exterioară?",
+            "Ce temperatură are apa săptămâna aceasta?",
+            "La ce ore o pot folosi copiii? Multe piscine interioare sunt pentru adulți sau au ore fixe.",
+            "Piscina e inclusă în prețul camerei sau ține de spa și se plătește separat?"
+          ]
+        }
+      ],
+      "itemsH": "Șase hoteluri cu piscină încălzită",
+      "itemsP": "De pe coastă la munte, apoi la Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, la est de Limassol. Piscină interioară, încălzită tot anul",
+          "p": [
+            "Hotelul spune că piscina interioară e încălzită tot anul și are jeturi de hidroterapie. Lângă ea sunt o saună, băi de aburi și o cameră de gheață, deschise de la 8:00 la 20:00. Despre cele două piscine exterioare nu se spune că ar fi încălzite.",
+            "La telefon, hotelul a dat prețul de 60 € pentru un day pass, 40 € pentru un copil. Întreabă dacă iarna include și piscina interioară."
+          ],
+          "chips": [
+            "Interioară",
+            "Tot anul",
+            "Plajă cu nisip"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "Pe faleza din Limassol. Piscină interioară, 29–30 °C",
+          "p": [
+            "E hotelul care îți spune cele mai multe. Piscina interioară măsoară 13 pe 8 metri, are 1,2 metri adâncime și e ținută la 29–30 °C din noiembrie până în aprilie. E deschisă de la 6:30 la 21:00; ultimele trei ore sunt ore de liniște, pentru oaspeți de la 16 ani.",
+            "Din septembrie până în mai, un day pass costă 30 €, 20 € pentru un copil. Include piscinele, sauna, baia de aburi și sala de fitness, cu prosop și dulap."
+          ],
+          "chips": [
+            "Interioară",
+            "Noiembrie–aprilie",
+            "Day pass 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia, la nord de Paphos. Piscină interioară pentru adulți",
+          "p": [
+            "Piscina interioară încălzită face parte dintr-un spa mare, de 2.585 m², cu saune, băi de aburi și bazine cu apă rece. E pentru oaspeți de la 16 ani. Hotelul nu spune cât de caldă e apa și nici în ce luni e încălzită.",
+            "Poți veni fără să fii cazat dacă rezervi o zi la spa: un tratament împreună cu piscina și saunele."
+          ],
+          "chips": [
+            "Interioară",
+            "De la 16 ani",
+            "Zi la spa"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, la 1.200 de metri, în Troodos. Piscină exterioară",
+          "p": [
+            "O piscină de 20 de metri în aer liber, printre pini înalți, și lângă ea o piscină încălzită pentru copii. Sezonul ține cam de la mijlocul lui martie la mijlocul lui noiembrie. Paginile hotelului dau 22–26 °C și 26–28 °C, așa că întreabă cât are la datele tale.",
+            "Din decembrie până în februarie, hotelul e deschis, dar piscina nu. Un day pass costă 50 €, 25 € pentru un copil."
+          ],
+          "chips": [
+            "Exterioară",
+            "Mijloc de martie – mijloc de noiembrie",
+            "Day pass 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, sat din Troodos. Piscină interioară caldă, la spa",
+          "p": [
+            "E o mică piscină de hidroterapie din Myrianthousa Spa, cu jeturi calde de masaj, paturi cu bule și ferestre mari spre vale. E pentru relaxare în apă caldă, nu pentru înot în ture.",
+            "Rezervi un interval de două ore: 55 € pentru vizitatori, 35 € pentru oaspeții hotelului. Copiii sub 12 ani nu sunt primiți."
+          ],
+          "chips": [
+            "Interioară",
+            "Intervale de două ore",
+            "55 € pentru vizitatori"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, lângă mare. Piscine exterioare și interioară",
+          "p": [
+            "Singurul dintre cele șase la care sunt încălzite atât piscinele exterioare, cât și cea interioară: cele exterioare din 15 octombrie până pe 31 mai. Hotelul e închis în toiul iernii și se redeschide pe 24 martie 2027, așa că piscina exterioară caldă e pentru primăvară și toamna târziu.",
+            "Cei care nu sunt cazați pot folosi contra cost piscina interioară, jacuzziul și sala de fitness. Hotelul nu publică prețul: +357 23 832043."
+          ],
+          "chips": [
+            "Exterioare și interioară",
+            "Închis până pe 24 martie 2027",
+            "Bun primăvara"
+          ]
+        }
+      },
+      "table": {
+        "h": "Cele șase piscine comparate",
+        "note": "Verificat în decembrie 2026 pe site-urile hotelurilor. O liniuță înseamnă că hotelul nu publică informația.",
+        "cols": [
+          "Hotel",
+          "Piscină încălzită",
+          "Când e caldă",
+          "Apa",
+          "Deschis în ianuarie",
+          "Fără cazare"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Interioară",
+            "Tot anul",
+            "—",
+            "Da",
+            "Day pass 60 €, întreabă de piscina interioară"
+          ],
+          "crowne-plaza": [
+            "Interioară",
+            "Noiembrie–aprilie",
+            "29–30 °C",
+            "Da",
+            "Day pass 30 €"
+          ],
+          "cap-st-georges": [
+            "Interioară, de la 16 ani",
+            "—",
+            "—",
+            "Da",
+            "Cu un tratament la spa"
+          ],
+          "pendeli": [
+            "Exterioară",
+            "Cam de la mijlocul lui martie la mijlocul lui noiembrie",
+            "22–28 °C",
+            "Hotelul da, piscina nu",
+            "Day pass 50 €"
+          ],
+          "casale": [
+            "Interioară, la spa",
+            "—",
+            "—",
+            "Da",
+            "55 € pentru două ore"
+          ],
+          "cavo-maris": [
+            "Exterioare și interioară",
+            "Exterioare: 15 octombrie – 31 mai",
+            "—",
+            "Nu, din 24 martie 2027",
+            "Piscina interioară, contra cost"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Alte hoteluri cu piscină interioară încălzită",
+          "p": [
+            "Și aceste hoteluri spun pe site-urile lor că încălzesc piscina interioară. Lunile sunt trecute acolo unde hotelul le precizează."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (din noiembrie până la mijlocul lui mai), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (pentru adulți), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (iarna)."
+            },
+            {
+              "t": "Paphos",
+              "d": "Elysium și St. George din Chlorakas (ambele din noiembrie până în martie), Annabelle, Azia, Leonardo Plaza Cypria Maris, iar pe dealuri Aphrodite Hills și Minthis."
+            },
+            {
+              "t": "Larnaca",
+              "d": "Golden Bay Beach Hotel (iarna)."
+            }
+          ]
+        },
+        {
+          "h": "Care dintre ele se închid iarna aceasta",
+          "p": [
+            "Amathus Beach Hotel din Limassol își încălzește iarna piscinele exterioare pentru adulți, dar în 2027 e închis din 4 ianuarie până pe 21 martie, pentru renovare. Mediterranean Beach Hotel e închis din 1 decembrie 2026 până în aprilie 2027. În Ayia Napa și Protaras, cele mai multe hoteluri funcționează doar de primăvara până toamna, așa că nu căuta acolo o piscină caldă în ianuarie."
+          ]
+        }
+      ],
+      "photosText": "Postarea care ne-a dat ideea acestei liste, cu câte o fotografie de la fiecare hotel.",
+      "posts": {
+        "Df2Agv7lpye": "Șase hoteluri cu piscină încălzită din Cipru, de @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Se poate înota iarna în mare, în Cipru?",
+          "a": "Se poate, iar unii o fac tot anul, dar apa e rece. Marea are circa 19 °C în ianuarie și 18 °C în februarie și martie. În mai are circa 21 °C."
+        },
+        {
+          "q": "Ce hotel din Cipru are iarna o piscină exterioară încălzită?",
+          "a": "City of Dreams Mediterranean din Limassol spune că își încălzește Beach Pool toată iarna, doar pentru oaspeții hotelului. Și Pendeli din Platres și Cavo Maris din Protaras își încălzesc piscinele exterioare, dar nu în toiul iernii: piscina de la Pendeli se închide cam de la mijlocul lui noiembrie la mijlocul lui martie, iar Cavo Maris e închis până pe 24 martie 2027."
+        },
+        {
+          "q": "Unde pot înota într-o piscină încălzită fără să fiu cazat la hotel?",
+          "a": "Cea mai clară ofertă e la Crowne Plaza Limassol: 30 € pe zi din septembrie până în mai, cu piscina interioară la 29–30 °C din noiembrie până în aprilie. Casale Panayiotis din Kalopanagiotis vinde două ore la spa cu 55 €. La Cap St Georges, piscina vine împreună cu un tratament la spa."
+        },
+        {
+          "q": "Pot folosi copiii piscinele interioare încălzite?",
+          "a": "Depinde de hotel. Crowne Plaza îi lasă pe copii până la 18:00. Casale Panayiotis primește copii de la 12 ani, iar Cap St Georges doar oaspeți de la 16 ani. La AMARA și Elysium, copiii au ore fixe."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Piscines chauffées",
+      "h1": "Hôtels avec piscine chauffée à Chypre",
+      "seoTitle": "Hôtels avec piscine chauffée à Chypre : mois et prix",
+      "desc": "Six hôtels de Chypre avec piscine chauffée, de Limassol au massif du Troodos : couverte ou en plein air, quels mois, quelle température et accès à la journée.",
+      "kicker": "Quelle piscine est chaude, pendant quels mois, et peut-on venir sans y séjourner",
+      "lead": "Autour de Chypre, la mer descend à environ 18 °C en février : pour nager en hiver, il vaut mieux une piscine chauffée. Voici six hôtels qui en ont une : deux à Limassol, un près de Paphos, deux dans le massif du Troodos et un à Protaras. Pour chacun, nous disons de quelle piscine il s'agit, quand elle est chaude et si les personnes extérieures à l'hôtel y ont accès.",
+      "facts": [
+        {
+          "k": "Chauffée toute l'année",
+          "v": "Four Seasons, Limassol : piscine couverte"
+        },
+        {
+          "k": "Température publiée",
+          "v": "Crowne Plaza, Limassol : 29–30 °C de novembre à avril"
+        },
+        {
+          "k": "Chauffée en plein air",
+          "v": "Pendeli, d'environ mi-mars à mi-novembre ; Cavo Maris, du 15 octobre au 31 mai"
+        },
+        {
+          "k": "Fermé cet hiver",
+          "v": "Cavo Maris, jusqu'au 24 mars 2027"
+        },
+        {
+          "k": "Sans y séjourner",
+          "v": "Crowne Plaza dès 30 € la journée, Casale Panayiotis 55 € les deux heures"
+        },
+        {
+          "k": "Pour adultes",
+          "v": "Cap St Georges : piscine couverte dès 16 ans"
+        }
+      ],
+      "body": [
+        {
+          "h": "Une piscine chauffée est en général une piscine couverte",
+          "p": [
+            "Quand un hôtel de Chypre écrit « piscine chauffée », il s'agit presque toujours de la piscine couverte, et souvent seulement de novembre à mars ou avril. Très peu d'hôtels chauffent leurs piscines extérieures, et certains d'entre eux ferment l'hiver.",
+            "Pour nager à ciel ouvert en janvier, nous avons trouvé un seul hôtel qui dit chauffer une piscine extérieure tout l'hiver : City of Dreams Mediterranean à Limassol, et seulement pour ses propres clients. Columbia Beach Resort, à Pissouri, dit clairement que ses piscines extérieures ne sont pas chauffées."
+          ]
+        },
+        {
+          "h": "Que demander avant de réserver",
+          "ul": [
+            "Quelle piscine est chauffée à mes dates, la couverte ou l'extérieure ?",
+            "Quelle est la température de l'eau cette semaine ?",
+            "À quelles heures les enfants peuvent-ils y aller ? Beaucoup de piscines couvertes sont réservées aux adultes ou ont des horaires fixes.",
+            "La piscine est-elle comprise dans le prix de la chambre, ou fait-elle partie du spa et se paie-t-elle à part ?"
+          ]
+        }
+      ],
+      "itemsH": "Six hôtels avec piscine chauffée",
+      "itemsP": "De la côte à la montagne, puis à Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, à l'est de Limassol. Piscine couverte, chauffée toute l'année",
+          "p": [
+            "L'hôtel dit que sa piscine couverte est chauffée toute l'année et qu'elle a des jets d'hydrothérapie. À côté se trouvent un sauna, des hammams et une salle de glace, ouverts de 8 h à 20 h. Les deux piscines extérieures ne sont pas présentées comme chauffées.",
+            "Par téléphone, l'hôtel a annoncé 60 € pour un day pass, 40 € pour un enfant. Demandez s'il donne accès à la piscine couverte en hiver."
+          ],
+          "chips": [
+            "Couverte",
+            "Toute l'année",
+            "Plage de sable"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "Sur la promenade de Limassol. Piscine couverte, 29–30 °C",
+          "p": [
+            "C'est l'hôtel qui en dit le plus. La piscine couverte mesure 13 mètres sur 8, a 1,2 mètre de profondeur et est maintenue à 29–30 °C de novembre à avril. Elle est ouverte de 6 h 30 à 21 h ; les trois dernières heures sont un temps calme pour les clients dès 16 ans.",
+            "De septembre à mai, le day pass coûte 30 €, 20 € pour un enfant. Il comprend les piscines, le sauna, le hammam et la salle de sport, avec une serviette et un casier."
+          ],
+          "chips": [
+            "Couverte",
+            "De novembre à avril",
+            "Day pass 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Pegeia, au nord de Paphos. Piscine couverte pour adultes",
+          "p": [
+            "La piscine couverte chauffée fait partie d'un grand spa de 2 585 m² avec des saunas, des hammams et des bassins d'eau froide. Elle est réservée aux clients dès 16 ans. L'hôtel ne dit ni quelle est la température de l'eau ni pendant quels mois elle est chauffée.",
+            "On peut venir sans y séjourner en réservant une journée spa : un soin avec l'accès à la piscine et aux saunas."
+          ],
+          "chips": [
+            "Couverte",
+            "Dès 16 ans",
+            "Journée spa"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, à 1 200 m dans le Troodos. Piscine extérieure",
+          "p": [
+            "Une piscine de 20 mètres en plein air au milieu de grands pins et, à côté, une piscine chauffée pour les enfants. La saison va d'environ mi-mars à mi-novembre. Les pages de l'hôtel donnent 22–26 °C et 26–28 °C : demandez ce qu'il en est à vos dates.",
+            "De décembre à février, l'hôtel est ouvert, mais pas la piscine. Le day pass coûte 50 €, 25 € pour un enfant."
+          ],
+          "chips": [
+            "En plein air",
+            "De mi-mars à mi-novembre",
+            "Day pass 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, un village du Troodos. Bassin chaud couvert au spa",
+          "p": [
+            "C'est un petit bassin d'hydrothérapie au Myrianthousa Spa, avec des jets de massage chauds, des lits à bulles et de grandes baies vitrées sur la vallée. On y vient pour se détendre dans l'eau chaude, pas pour faire des longueurs.",
+            "On réserve une séance de deux heures : 55 € pour les visiteurs, 35 € pour les clients de l'hôtel. Les enfants de moins de 12 ans ne sont pas admis."
+          ],
+          "chips": [
+            "Couvert",
+            "Séances de deux heures",
+            "55 € pour les visiteurs"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, au bord de la mer. Piscines extérieures et couverte",
+          "p": [
+            "Le seul des six où les piscines extérieures et la piscine couverte sont toutes chauffées : les extérieures du 15 octobre au 31 mai. L'hôtel est fermé au cœur de l'hiver et rouvre le 24 mars 2027 : la piscine extérieure chaude, c'est donc pour le printemps et la fin de l'automne.",
+            "Les personnes qui ne séjournent pas à l'hôtel peuvent utiliser la piscine couverte, le jacuzzi et la salle de sport moyennant paiement. L'hôtel ne publie pas le prix : +357 23 832043."
+          ],
+          "chips": [
+            "En plein air et couverte",
+            "Fermé jusqu'au 24 mars 2027",
+            "Bien au printemps"
+          ]
+        }
+      },
+      "table": {
+        "h": "Les six piscines comparées",
+        "note": "Vérifié en décembre 2026 sur les sites des hôtels. Un tiret signifie que l'hôtel ne publie pas l'information.",
+        "cols": [
+          "Hôtel",
+          "Piscine chauffée",
+          "Quand elle est chaude",
+          "Eau",
+          "Ouvert en janvier",
+          "Sans y séjourner"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Couverte",
+            "Toute l'année",
+            "—",
+            "Oui",
+            "Day pass 60 €, se renseigner pour la piscine couverte"
+          ],
+          "crowne-plaza": [
+            "Couverte",
+            "De novembre à avril",
+            "29–30 °C",
+            "Oui",
+            "Day pass 30 €"
+          ],
+          "cap-st-georges": [
+            "Couverte, dès 16 ans",
+            "—",
+            "—",
+            "Oui",
+            "Avec un soin au spa"
+          ],
+          "pendeli": [
+            "En plein air",
+            "D'environ mi-mars à mi-novembre",
+            "22–28 °C",
+            "L'hôtel oui, la piscine non",
+            "Day pass 50 €"
+          ],
+          "casale": [
+            "Bassin couvert au spa",
+            "—",
+            "—",
+            "Oui",
+            "55 € les deux heures"
+          ],
+          "cavo-maris": [
+            "En plein air et couverte",
+            "En plein air : du 15 octobre au 31 mai",
+            "—",
+            "Non, ouvre le 24 mars 2027",
+            "Piscine couverte, payante"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "D'autres hôtels avec une piscine couverte chauffée",
+          "p": [
+            "Ces hôtels disent eux aussi, sur leur propre site, qu'ils chauffent la piscine couverte. Les mois sont donnés quand l'hôtel les précise."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (de novembre à mi-mai), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (pour adultes), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (en hiver)."
+            },
+            {
+              "t": "Paphos",
+              "d": "Elysium et St. George à Chlorakas (de novembre à mars pour les deux), Annabelle, Azia, Leonardo Plaza Cypria Maris, ainsi qu'Aphrodite Hills et Minthis dans les collines."
+            },
+            {
+              "t": "Larnaca",
+              "d": "Golden Bay Beach Hotel (en hiver)."
+            }
+          ]
+        },
+        {
+          "h": "Lesquels ferment cet hiver",
+          "p": [
+            "L'Amathus Beach Hotel, à Limassol, chauffe l'hiver ses piscines extérieures pour adultes, mais en 2027 il est fermé pour rénovation du 4 janvier au 21 mars. Mediterranean Beach Hotel est fermé du 1er décembre 2026 à avril 2027. À Ayia Napa et à Protaras, la plupart des hôtels ne fonctionnent que du printemps à l'automne : n'y cherchez pas une piscine chaude en janvier."
+          ]
+        }
+      ],
+      "photosText": "La publication qui nous a donné l'idée de cette liste, avec une photo de chaque hôtel.",
+      "posts": {
+        "Df2Agv7lpye": "Six hôtels avec piscine chauffée à Chypre, par @cyprusfaqapp"
+      },
+      "faq": [
+        {
+          "q": "Peut-on se baigner dans la mer à Chypre en hiver ?",
+          "a": "Oui, et certains le font toute l'année, mais elle est fraîche. La mer est à environ 19 °C en janvier et à 18 °C en février et en mars. En mai, elle est à environ 21 °C."
+        },
+        {
+          "q": "Quel hôtel de Chypre a une piscine extérieure chauffée en hiver ?",
+          "a": "City of Dreams Mediterranean, à Limassol, dit chauffer sa Beach Pool tout l'hiver, pour les clients de l'hôtel seulement. Pendeli à Platres et Cavo Maris à Protaras chauffent aussi leurs piscines extérieures, mais pas au cœur de l'hiver : celle du Pendeli ferme d'environ mi-novembre à mi-mars, et le Cavo Maris est fermé jusqu'au 24 mars 2027."
+        },
+        {
+          "q": "Où nager dans une piscine chauffée sans séjourner à l'hôtel ?",
+          "a": "L'offre la plus claire est celle du Crowne Plaza Limassol : 30 € la journée de septembre à mai, avec la piscine couverte à 29–30 °C de novembre à avril. Casale Panayiotis, à Kalopanagiotis, vend deux heures au spa pour 55 €. Au Cap St Georges, la piscine va avec un soin au spa."
+        },
+        {
+          "q": "Les enfants ont-ils accès aux piscines couvertes chauffées ?",
+          "a": "Cela dépend de l'hôtel. Crowne Plaza accepte les enfants jusqu'à 18 h. Casale Panayiotis les accepte dès 12 ans, et Cap St Georges n'accueille que les clients dès 16 ans. À l'AMARA et à l'Elysium, les enfants ont des horaires fixes."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Fűtött medencék",
+      "h1": "Fűtött medencés szállodák Cipruson",
+      "seoTitle": "Fűtött medencés szállodák Cipruson: hónapok, árak",
+      "desc": "Hat ciprusi szálloda fűtött medencével, Limassoltól a Troodos-hegységig: fedett vagy kültéri, mely hónapokban, milyen meleg, és be lehet-e menni egy napra.",
+      "kicker": "Melyik medence meleg, mely hónapokban, és be lehet-e menni szállás nélkül",
+      "lead": "A Ciprus körüli tenger februárra nagyjából 18 °C-ra hűl, ezért téli úszáshoz fűtött medence kell. Itt van hat szálloda fűtött medencével: kettő Limassolban, egy Paphos közelében, kettő a Troodos-hegységben és egy Protarasban. Mindegyiknél leírjuk, melyik medencéről van szó, mikor meleg, és használhatják-e külső vendégek.",
+      "facts": [
+        {
+          "k": "Egész évben fűtött",
+          "v": "Four Seasons, Limassol: fedett medence"
+        },
+        {
+          "k": "Közzétett hőmérséklet",
+          "v": "Crowne Plaza, Limassol: 29–30 °C novembertől áprilisig"
+        },
+        {
+          "k": "Fűtött kültéri",
+          "v": "Pendeli, nagyjából március közepétől november közepéig; Cavo Maris, október 15-től május 31-ig"
+        },
+        {
+          "k": "Ezen a télen zárva",
+          "v": "Cavo Maris, 2027. március 24-ig"
+        },
+        {
+          "k": "Szállás nélkül",
+          "v": "Crowne Plaza napi 30 €-tól, Casale Panayiotis két órára 55 €"
+        },
+        {
+          "k": "Felnőtteknek",
+          "v": "Cap St Georges: fedett medence 16 éves kortól"
+        }
+      ],
+      "body": [
+        {
+          "h": "A fűtött medence általában fedett",
+          "p": [
+            "Ha egy ciprusi szálloda „heated pool”-t, vagyis fűtött medencét ír, az szinte mindig a fedett medencét jelenti, és gyakran csak novembertől márciusig vagy áprilisig. Kültéri medencét nagyon kevés szálloda fűt, és ezek közül is bezár néhány télre.",
+            "Ha januárban a szabad ég alatt szeretne úszni, egyetlen olyan szállodát találtunk, amely azt írja, hogy egész télen fűt egy kültéri medencét: a limassoli City of Dreams Mediterraneant, és azt is csak a saját vendégeinek. A pissouri Columbia Beach Resort világosan leírja, hogy a kültéri medencéit nem fűtik."
+          ]
+        },
+        {
+          "h": "Mit kérdezzen meg foglalás előtt",
+          "ul": [
+            "Melyik medencét fűtik az utazásom idején, a fedettet vagy a kültérit?",
+            "Hány fokos a víz ezen a héten?",
+            "Mely órákban használhatják a gyerekek? Sok fedett medence felnőtteknek szól, vagy megszabott időben fogad gyerekeket.",
+            "Benne van a medence a szoba árában, vagy a spa része, és külön kell fizetni érte?"
+          ]
+        }
+      ],
+      "itemsH": "Hat szálloda fűtött medencével",
+      "itemsP": "A tengerparttól a hegyekig, végül Protaras.",
+      "items": {
+        "four-seasons": {
+          "k": "Agios Tychonas, Limassol városától keletre. Egész évben fűtött fedett medence",
+          "p": [
+            "A szálloda szerint a fedett medencét egész évben fűtik, és hidroterápiás fúvókák vannak benne. Mellette szauna, gőzkabinok és jégszoba van, 8:00 és 20:00 között nyitva. A két kültéri medencéről nem írják, hogy fűtöttek.",
+            "Telefonon a szálloda 60 €-t mondott egy napijegyre, gyereknek 40 €-t. Kérdezze meg, hogy télen a fedett medence is benne van-e."
+          ],
+          "chips": [
+            "Fedett",
+            "Egész évben",
+            "Homokos strand"
+          ]
+        },
+        "crowne-plaza": {
+          "k": "Limassol tengerparti sétányán. Fedett medence, 29–30 °C",
+          "p": [
+            "Ez a szálloda közli a legtöbbet. A fedett medence 13 × 8 méteres, 1,2 méter mély, és novembertől áprilisig 29–30 °C-on tartják. 6:30 és 21:00 között van nyitva; az utolsó három óra csendes időszak, 16 éves kortól.",
+            "Szeptembertől májusig a napijegy 30 €, gyereknek 20 €. A medencéket, a szaunát, a gőzkabint és az edzőtermet tartalmazza, törölközővel és szekrénnyel."
+          ],
+          "chips": [
+            "Fedett",
+            "Novembertől áprilisig",
+            "Napijegy 30 €"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia, Paphos városától északra. Fedett medence felnőtteknek",
+          "p": [
+            "A fűtött fedett medence egy nagy, 2585 m²-es spa része, szaunákkal, gőzkabinokkal és hideg merülőmedencékkel. 16 éves kortól lehet használni. A szálloda nem írja, milyen meleg a víz, és mely hónapokban fűtik.",
+            "Szállás nélkül is be lehet menni, ha spanapot foglal: egy kezelést a medencével és a szaunákkal együtt."
+          ],
+          "chips": [
+            "Fedett",
+            "16 éves kortól",
+            "Spanap"
+          ]
+        },
+        "pendeli": {
+          "k": "Platres, 1200 méter magasan a Troodos-hegységben. Kültéri medence",
+          "p": [
+            "20 méteres medence a szabad ég alatt, magas fenyők között, mellette fűtött gyerekmedence. A szezon nagyjából március közepétől november közepéig tart. A szálloda oldalai 22–26 °C-ot és 26–28 °C-ot adnak meg, ezért kérdezze meg, mennyi lesz az utazása idején.",
+            "Decembertől februárig a szálloda nyitva van, a medence viszont nem. A napijegy 50 €, gyereknek 25 €."
+          ],
+          "chips": [
+            "Kültéri",
+            "Március közepétől november közepéig",
+            "Napijegy 50 €"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, falu a Troodos-hegységben. Meleg vizű fedett spamedence",
+          "p": [
+            "Ez egy kis hidroterápiás medence a Myrianthousa Spában, meleg masszázsfúvókákkal, buborékos fekvőhelyekkel és a völgyre néző nagy ablakokkal. Meleg vízben pihenni való, nem hosszakat úszni.",
+            "Kétórás időpontot lehet foglalni: külső vendégeknek 55 €, szállóvendégeknek 35 €. 12 év alatti gyerekeket nem engednek be."
+          ],
+          "chips": [
+            "Fedett",
+            "Kétórás időpontok",
+            "55 € külső vendégeknek"
+          ]
+        },
+        "cavo-maris": {
+          "k": "Protaras, a tenger mellett. Kültéri és fedett medencék",
+          "p": [
+            "A hat közül az egyetlen, ahol a kültéri medencéket és a fedettet is fűtik: a kültérieket október 15-től május 31-ig. A szálloda tél közepén zárva van, és 2027. március 24-én nyit újra, így a meleg kültéri medence tavaszra és késő őszre való.",
+            "Aki nem ott lakik, díj ellenében használhatja a fedett medencét, a pezsgőfürdőt és az edzőtermet. A szálloda nem teszi közzé az árat: +357 23 832043."
+          ],
+          "chips": [
+            "Kültéri és fedett",
+            "2027. március 24-ig zárva",
+            "Tavasszal jó"
+          ]
+        }
+      },
+      "table": {
+        "h": "A hat medence összehasonlítva",
+        "note": "Ellenőrizve 2026 decemberében, a szállodák saját honlapján. A kötőjel azt jelenti, hogy a szálloda nem közli.",
+        "cols": [
+          "Szálloda",
+          "Fűtött medence",
+          "Mikor meleg",
+          "Víz",
+          "Januárban nyitva",
+          "Szállás nélkül"
+        ],
+        "rows": {
+          "four-seasons": [
+            "Fedett",
+            "Egész évben",
+            "—",
+            "Igen",
+            "Napijegy 60 €, a fedett medencére kérdezzen rá"
+          ],
+          "crowne-plaza": [
+            "Fedett",
+            "Novembertől áprilisig",
+            "29–30 °C",
+            "Igen",
+            "Napijegy 30 €"
+          ],
+          "cap-st-georges": [
+            "Fedett, 16 éves kortól",
+            "—",
+            "—",
+            "Igen",
+            "Spakezeléssel"
+          ],
+          "pendeli": [
+            "Kültéri",
+            "Nagyjából március közepétől november közepéig",
+            "22–28 °C",
+            "A szálloda igen, a medence nem",
+            "Napijegy 50 €"
+          ],
+          "casale": [
+            "Fedett spamedence",
+            "—",
+            "—",
+            "Igen",
+            "55 € két órára"
+          ],
+          "cavo-maris": [
+            "Kültéri és fedett",
+            "Kültéri: október 15-től május 31-ig",
+            "—",
+            "Nem, 2027. március 24-től",
+            "Fedett medence díj ellenében"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "További szállodák fűtött fedett medencével",
+          "p": [
+            "Ezek a szállodák is azt írják a saját honlapjukon, hogy fűtik a fedett medencét. A hónapokat ott adjuk meg, ahol a szálloda közli őket."
+          ],
+          "dl": [
+            {
+              "t": "Limassol",
+              "d": "AMARA (novembertől május közepéig), City of Dreams Mediterranean, The GrandResort, Royal Apollonia, Parklane, Ajax (felnőtteknek), Atlantica Miramare Beach."
+            },
+            {
+              "t": "Pissouri",
+              "d": "Columbia Beach Resort (télen)."
+            },
+            {
+              "t": "Paphos",
+              "d": "Elysium és a chlorakasi St. George (mindkettő novembertől márciusig), Annabelle, Azia, Leonardo Plaza Cypria Maris, a dombokon pedig az Aphrodite Hills és a Minthis."
+            },
+            {
+              "t": "Larnaca",
+              "d": "Golden Bay Beach Hotel (télen)."
+            }
+          ]
+        },
+        {
+          "h": "Melyik zár be közülük ezen a télen",
+          "p": [
+            "A limassoli Amathus Beach Hotel télen fűti a felnőtteknek szóló kültéri medencéit, 2027-ben azonban január 4-től március 21-ig felújítás miatt zárva van. A Mediterranean Beach Hotel 2026. december 1-jétől 2027 áprilisáig tart zárva. Ayia Napában és Protarasban a legtöbb szálloda csak tavasztól őszig működik, ezért januárban ne ott keressen meleg medencét."
+          ]
+        }
+      ],
+      "photosText": "A bejegyzés, amely a lista ötletét adta, minden szállodáról egy fotóval.",
+      "posts": {
+        "Df2Agv7lpye": "Hat fűtött medencés szálloda Cipruson, @cyprusfaqapp bejegyzése"
+      },
+      "faq": [
+        {
+          "q": "Lehet télen a tengerben úszni Cipruson?",
+          "a": "Lehet, és van, aki egész évben úszik, de a víz hűvös. A tenger januárban kb. 19 °C, februárban és márciusban 18 °C. Májusban kb. 21 °C."
+        },
+        {
+          "q": "Melyik ciprusi szállodának van télen fűtött kültéri medencéje?",
+          "a": "A limassoli City of Dreams Mediterranean azt írja, hogy a Beach Pool nevű medencéjét egész télen fűti, de csak a szállóvendégeknek. A platresi Pendeli és a protarasi Cavo Maris is fűti a kültéri medencéit, de tél közepén nem: a Pendeli medencéje nagyjából november közepétől március közepéig zárva van, a Cavo Maris pedig 2027. március 24-ig tart zárva."
+        },
+        {
+          "q": "Hol úszhatok fűtött medencében, ha nem a szállodában lakom?",
+          "a": "A legvilágosabb ajánlat a Crowne Plaza Limassolé: szeptembertől májusig napi 30 €, a fedett medence novembertől áprilisig 29–30 °C-os. A kalopanagiotisi Casale Panayiotis két órát árul a spában 55 €-ért. A Cap St Georges szállodában a medence spakezeléssel együtt jár."
+        },
+        {
+          "q": "Használhatják a gyerekek a fűtött fedett medencéket?",
+          "a": "Ez a szállodától függ. A Crowne Plaza 18:00-ig enged be gyerekeket. A Casale Panayiotis 12 éves kortól, a Cap St Georges csak 16 éves kortól fogad vendégeket. Az AMARA és az Elysium megszabott órákban engedi be a gyerekeket."
+        }
+      ]
+    }
+  }
+}

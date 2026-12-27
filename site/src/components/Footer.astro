@@ -7,6 +7,7 @@ import { F as FOOD, TOWNS, tt, urlFood, urlTown } from "../lib/food";
 import { B as BIKES, BTOWNS, RULES, bt, urlBikes, urlBTown, urlRules } from "../lib/bikes";
 import { SP, STOWNS, stt, urlSpa, urlSTown } from "../lib/spa";
 import { DP, DP_PAGES, urlDp } from "../lib/daypass";
+import { HO, STAY_AREAS, urlHotels } from "../lib/hotels";
 import { PL, REGIONS, SPOTS_PUB, inRegion, urlPlaces } from "../lib/places";
 import { HK, HREGIONS, HIKES_PUB, hikesIn, urlHikes } from "../lib/hikes";
 import { BE, BAREAS, bat, urlBeaches, urlBArea } from "../lib/beaches";
@@ -96,6 +97,10 @@ const t = T[lang];
         {DP[lang] && DP_PAGES.length > 0 && <div>
           <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
           <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
+        </div>}
+        {HO[lang] && STAY_AREAS.length > 0 && <div>
+          <p class="fh"><a href={urlHotels(lang)}>{HO[lang].nav}</a></p>
+          <ul>{STAY_AREAS.map((r) => <li><a href={`${urlHotels(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
         </div>}
         {SP[lang] && STOWNS.length > 0 && <div>
           <p class="fh"><a href={urlSpa(lang)}>{SP[lang].nav}</a></p>

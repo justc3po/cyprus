@@ -1,0 +1,188 @@
+{
+  "nav": "Hotele",
+  "index": {
+    "h1": "Hotele na Cyprze",
+    "seoTitle": "Hotele na Cyprze według regionów: baseny, spa, day pass",
+    "desc": "Hotele na Cyprze według regionów ({n}), od plaż Protaras po wioski Troodos: z podgrzewanym basenem, spa, karnetem dziennym albo tylko dla dorosłych.",
+    "lead": "Lista hoteli na Cyprze ({n}), od plaż Pafos i Protaras po wioski Troodos, ułożona według regionów. Filtry pokazują, które mają podgrzewany basen, spa lub karnet dzienny (day pass) dla osób, które w nich nie nocują, a które przyjmują tylko dorosłych.",
+    "count": "Liczba hoteli: {n}",
+    "filterH": "Wybierz hotele",
+    "regionLabel": "Region",
+    "typeLabel": "W hotelu",
+    "all": "Wszystkie",
+    "none": "Żaden hotel nie pasuje tu do obu filtrów. Naciśnij „Wszystkie” w jednym z rzędów.",
+    "faqH": "Hotele na Cyprze: pytania",
+    "faq": [
+      {
+        "q": "W którym regionie Cypru najlepiej się zatrzymać?",
+        "a": "Protaras i Ayia Napa mają najbardziej znane piaszczyste plaże, ale wiele tamtejszych hoteli zamyka się na zimę. Limassol to miasto z restauracjami i hotelami wzdłuż wybrzeża na wschód od niego. W Pafos starożytne zabytki są tuż obok hoteli, a z Latchi jest blisko na szlaki Akamas. Troodos to miejsce na górskie wędrówki i chłodniejsze letnie noce. Larnaka leży najbliżej głównego lotniska."
+      },
+      {
+        "q": "Które hotele na Cyprze są otwarte zimą?",
+        "a": "W Pafos, Limassolu, Nikozji i w górach wiele hoteli działa przez całą zimę, między innymi Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort i Casale Panayiotis. Nad morzem na wschodzie większość się zamyka: na przykład Cavo Maris otwiera się ponownie 24 marca 2027 roku. Anassa koło Latchi też jest zamknięta, do około 19 marca 2027 roku, a Amathus Beach Hotel w Limassolu od 4 stycznia do 21 marca 2027 roku."
+      },
+      {
+        "q": "Czy można skorzystać z hotelowego basenu, nie nocując w hotelu?",
+        "a": "W wielu hotelach tak. Mamy osobne strony o dniu przy basenie w hotelach z tej listy ({dp}): z ceną, tym, co obejmuje karnet, i sposobem rezerwacji. Ustaw na liście filtr „Day pass”."
+      },
+      {
+        "q": "Czy są hotele tylko dla dorosłych?",
+        "a": "Tak. Ayã Resort w Ayia Napie, The Agora Hotel w Pano Lefkara i M Boutique Hotel w Pafos przyjmują tylko dorosłych. St. George w Chlorakas i Leonardo Plaza Cypria Maris w Pafos przyjmują gości od 16 lat."
+      }
+    ],
+    "howH": "Jak powstaje ta lista",
+    "how": [
+      "To nie są wszystkie hotele na Cyprze. Na liście są hotele, o których czytaliśmy już przy pracy nad innymi częściami serwisu: miejsca z karnetem dziennym, spa, hotele znane z architektury, hotele z podgrzewanym basenem i te popularne na Instagramie. Nie nocowaliśmy w nich w imieniu portalu i nie wystawiamy im ocen.",
+      "Oznaczenie „Wybór redakcji” dostają hotele, które wybraliśmy z zestawień cypryjskich blogerów i stron podróżniczych oraz z filmów, które zwróciły naszą uwagę. To nasz wybór, a nie ocena.",
+      "„Podgrzewany basen” oznacza, że hotel tak pisze na własnej stronie. Większość tych basenów jest kryta. Miesiące różnią się w zależności od hotelu, więc zapytaj, który basen będzie ciepły w twoim terminie.",
+      "Nie podajemy cen pokoi, bo zmieniają się codziennie. Gwiazdki to kategoria podana przez sam hotel. Lista obejmuje obszary kontrolowane przez Republikę Cypryjską."
+    ]
+  },
+  "kinds": {
+    "dp": "Day pass",
+    "heated": "Podgrzewany basen",
+    "spa": "Spa",
+    "adults": "Tylko dla dorosłych"
+  },
+  "chips": {
+    "heatedIn": "Podgrzewany basen kryty",
+    "heatedOut": "Podgrzewany basen odkryty",
+    "adults": "Tylko dla dorosłych",
+    "age16": "Od 16 lat",
+    "spa": "Spa",
+    "dp": "Day pass",
+    "dpFrom": "Day pass {price}"
+  },
+  "explore": "Hotele: {area}",
+  "portal": {
+    "k": "Hotele",
+    "h": "Gdzie się zatrzymać na Cyprze",
+    "s": "w spisie hoteli",
+    "p": "Lista hoteli ({n}) z {areas} regionów, od nadmorskich resortów po kamienne domy w górskich wioskach. Sprawdź, które mają podgrzewany basen, spa lub karnet dzienny dla gości z zewnątrz, a które przyjmują tylko dorosłych.",
+    "d": "Hotele według regionów ({n}): podgrzewane baseny, spa, karnety dzienne i hotele dla dorosłych.",
+    "cta": "Wszystkie hotele",
+    "alt": "Taras pokoju hotelowego z turkusowymi sofami, nad trawnikiem i morzem"
+  },
+  "items": {
+    "almyra": {
+      "k": "Nabrzeże w Pafos, blisko portu",
+      "d": "Designerski hotel 5* o białych liniach, z ogrodami nad morzem. Jest otwarty przez cały rok, a do portu idzie się około dziesięciu minut."
+    },
+    "annabelle": {
+      "k": "Nabrzeże w Pafos, naprzeciwko portu",
+      "d": "Hotel 5* prowadzony przez tę samą rodzinę od 1985 roku, z basenami odkrytymi, basenem krytym i spa. Morze jest tuż przed nim; na piaszczystą plażę jedzie się do Coral Bay."
+    },
+    "aphrodite-hills": {
+      "k": "Kouklia, na wzgórzach na wschód od Pafos",
+      "d": "Hotel 5* w kurorcie golfowym nad wybrzeżem, z dziewięcioma basenami, wodnym placem zabaw, klubem dla dzieci i The Retreat Spa. Stoi na wzgórzach, a nie przy plaży."
+    },
+    "azia": {
+      "k": "Wybrzeże w Chlorakas, na północ od Pafos",
+      "d": "Resort 5* all inclusive z sześcioma restauracjami, basenem rodzinnym, basenem dla dorosłych i klubami dla dzieci w wieku od sześciu miesięcy. Obok hotelu, wzdłuż morza, biegnie utwardzona ścieżka."
+    },
+    "cap-st-georges": {
+      "k": "Peyia, przy porcie w Agios Georgios",
+      "d": "Resort 5* z kamienia i szkła, otwarty w 2022 roku, z 202 pokojami i dwiema strefami plażowymi. Ma własny park wodny, pole treningowe do golfa i spa z krytym basenem dla gości od 16 lat."
+    },
+    "elysium": {
+      "k": "Pafos, obok Grobów Królewskich",
+      "d": "Hotel 5* w ogrodach, z 287 pokojami, wielopoziomowym basenem i osłoniętą piaszczystą zatoczką. Ma pięć restauracji, kaplicę i mały amfiteatr."
+    },
+    "king-evelthon": {
+      "k": "Zatoka Chlorakas, około 5 km na północ od Pafos",
+      "d": "Rodzinny resort plażowy grupy Tsokkos z parkiem wodnym Aqua Splash, klubem dla dzieci i wyjściem prosto na plażę."
+    },
+    "leonardo-cypria-maris": {
+      "k": "Nabrzeże w Pafos, około 3 km od portu",
+      "d": "Hotel 4* dla gości od 16 lat. Ogrody prowadzą na publiczną plażę, a kryty basen działa przez cały rok."
+    },
+    "leonardo-laura-beach-splash": {
+      "k": "Chlorakas, około 5,6 km na północ od Pafos",
+      "d": "Rodzinny resort 4* z 412 pokojami, pięcioma restauracjami, klubem dla dzieci w wieku od 3 do 12 lat i własnym parkiem wodnym, otwartym od kwietnia do października."
+    },
+    "minthis": {
+      "k": "Tsada, na wzgórzach nad Pafos",
+      "d": "Resort golfowy 5* wśród gajów oliwnych, dziesięć minut jazdy samochodem od Pafos. 18-dołkowe pole biegnie obok klasztoru z XII wieku, a spa ma 25-metrowy kryty basen."
+    },
+    "st-george-paphos": {
+      "k": "Plaża w Chlorakas, około 6 km na północ od Pafos",
+      "d": "Resort 4* z 304 pokojami dla gości od 16 lat. Stoi przy plaży z piasku i kamyków i ma kryty basen podgrzewany od listopada do marca."
+    },
+    "columbia-beach-resort": {
+      "k": "Zatoka Pissouri, w połowie drogi między Limassolem a Pafos",
+      "d": "Resort 5* nad spokojną kamienistą plażą, z basenem w stylu laguny i spa. Kryty basen jest zimą podgrzewany, odkryte nie."
+    },
+    "ajax": {
+      "k": "Mesa Geitonia, około 1 km od nabrzeża w Limassolu",
+      "d": "Miejski hotel 4* z dala od plaży, ze spa, krytym basenem dla dorosłych i dwoma basenami odkrytymi, w tym jednym dla dzieci. Parking jest bezpłatny."
+    },
+    "amara": {
+      "k": "Agios Tychonas, na wschód od Limassolu",
+      "d": "Hotel 5* z 2019 roku, w którym każdy z 207 pokoi wychodzi na morze. Ma basen z wodą morską dla dorosłych, restauracje takie jak Matsuhisa i Locatelli oraz jeden Klucz Michelin."
+    },
+    "amathus-beach-hotel": {
+      "k": "Agios Tychonas, na wschód od Limassolu",
+      "d": "Hotel 5* przy plaży, otwarty od 1973 roku, z dwiema plażami, rodzinnym basenem ze zjeżdżalniami i basenami dla dorosłych. Od 4 stycznia do 21 marca 2027 roku jest zamknięty na remont."
+    },
+    "atlantica-miramare-beach": {
+      "k": "Potamos Germasogeia, hotelowa część Limassolu",
+      "d": "Hotel 4* kilka kroków od plaży, z czterema basenami: jednym dla dorosłych, jednym dla rodzin, jednym dla dzieci i jednym krytym. Sklepy, bary i restauracje są około 400 metrów stąd."
+    },
+    "city-of-dreams-mediterranean": {
+      "k": "Zachodni skraj Limassolu, koło My Mall",
+      "d": "Resort 5* z kasynem i prawie 500 pokojami, otwarty w 2023 roku. Nie leży nad morzem: plaża Lady's Mile jest pięć minut jazdy samochodem stąd. Zimą podgrzewa dla swoich gości dwa baseny, w tym jeden odkryty."
+    },
+    "crowne-plaza-limassol": {
+      "k": "Na początku promenady w Limassolu",
+      "d": "Hotel 4* przy plaży, według własnych słów najbliższy centrum: na stare miasto i do mariny można dojść pieszo. Kryty basen ma od listopada do kwietnia 29–30 °C."
+    },
+    "four-seasons-limassol": {
+      "k": "Na piaszczystej plaży w Agios Tychonas, na wschód od Limassolu",
+      "d": "Niezależny hotel 5*, który nie należy do kanadyjskiej sieci Four Seasons. Ma piaszczystą plażę, duży basen główny, basen dla dorosłych i kryty basen podgrzewany przez cały rok."
+    },
+    "grand-resort-limassol": {
+      "k": "Parekklisia, około 11 km na wschód od starego miasta w Limassolu",
+      "d": "Hotel 5* przy plaży, z 255 pokojami, basenami w stylu laguny, basenem dla dzieci, prywatną piaszczystą plażą i krytym basenem podgrzewanym zimą."
+    },
+    "parklane": {
+      "k": "Na wybrzeżu na wschód od Limassolu",
+      "d": "Duży resort plażowy 5* z kolekcji Luxury Collection sieci Marriott, z 274 pokojami, apartamentami i willami, otwarty przez cały rok. Rodziny przyjeżdżają tu dla klubu dla dzieci z zamkiem i wodnego placu zabaw."
+    },
+    "royal-apollonia": {
+      "k": "Potamos Germasogeia, 5 km od centrum Limassolu",
+      "d": "Hotel 5* przy samej plaży, z 204 pokojami, szerokim basenem w stylu laguny, basenem dla dzieci ze zjeżdżalniami i krytym basenem podgrzewanym zimą."
+    },
+    "st-raphael": {
+      "k": "Pyrgos, na wybrzeżu na wschód od Limassolu",
+      "d": "Resort plażowy 5* z własną mariną, szeroką plażą, dwoma basenami odkrytymi i małym krytym. To jeden z hoteli przy plaży położonych najdalej od miasta."
+    },
+    "golden-bay": {
+      "k": "Przy plaży, około 10 km na wschód od Larnaki",
+      "d": "Hotel 5* przy szerokiej piaszczystej plaży, 15 km od lotniska, z basenem w stylu laguny w ogrodach i krytym basenem podgrzewanym zimą. Przy wejściu zatrzymuje się autobus komunikacji publicznej."
+    },
+    "agora-hotel": {
+      "k": "Pano Lefkara, na wzgórzach między Larnaką a Limassolem",
+      "d": "Hotel tylko dla dorosłych z 18 pokojami wokół dziedzińca z basenem, w miejscu wiejskiego targu z lat 20. XX wieku. Ma jeden Klucz Michelin."
+    },
+    "aya-resort": {
+      "k": "Ayia Thekla, około 7 km od centrum Ayia Napy",
+      "d": "Hotel tylko dla dorosłych z 48 apartamentami wokół basenu o powierzchni 3000 m² z wyspą pośrodku. Otwarto go w 2025 roku i nie leży przy plaży. Latem przy basenie grają DJ-e."
+    },
+    "constantinos-the-great": {
+      "k": "Plaża Vrissi, Protaras",
+      "d": "Hotel 5* przy samej plaży w środku Protaras, niecały kilometr od Fig Tree Bay. Od połowy listopada do końca marca jest zamknięty."
+    },
+    "grecian-park": {
+      "k": "Nad zatoką Konnos, przy przylądku Greco",
+      "d": "Hotel 5* na zboczu nad jedną z najbardziej znanych zatoczek na wyspie. Jego Cliff Bar pod gołym niebem działa od kwietnia do listopada."
+    },
+    "mare-ayia-napa": {
+      "k": "Na wybrzeżu między Ayia Napą a przylądkiem Greco",
+      "d": "Rodzinny resort 5* all inclusive, do 2025 roku pod nazwą Atlantica Mare Village. Działa od końca marca do końca października."
+    },
+    "hilton-nicosia": {
+      "k": "Engomi, dzielnica biznesowa Nikozji",
+      "d": "Miejski hotel 5* z basenem w stylu laguny w ogrodach, prowadzony przez Louis Hotels. To dawny Hilton Park, a nie stary Hilton przy alei Makarios."
+    }
+  }
+}

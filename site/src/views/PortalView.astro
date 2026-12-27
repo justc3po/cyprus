@@ -25,6 +25,7 @@ import { WP, PARK_PAGES, PARKS, LINKED, urlParks, urlPark } from "../lib/waterpa
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, COURSES as GCOURSES, PRACTICE as GPRACTICE, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
 import { RB, ROOF_AREAS, ROOF_PAGES, BARS, inRoofArea, urlRoofs, urlBar } from "../lib/rooftops";
 import { DV, DIVE_AREAS, DIVE_PAGES, SITES as DSITES, inDiveArea, siteName, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
+import { HO, STAYS, STAY_AREAS, fill, inStayArea, urlHotels, vals as stayVals } from "../lib/hotels";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
@@ -69,6 +70,7 @@ const entries = [
   ...(GO[lang] && GOLF_PAGES.length && img("golf-course") ? [{ href: urlGolf(lang), title: GO[lang].nav, desc: GO[lang].portal.d(F(GCLUBS.length)), photo: { src: img("golf-course"), alt: GO[lang].portal.alt } }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(WI[lang] && WINERY_PAGES.length && img("wineries-vineyard") ? [{ href: urlWineries(lang), title: WI[lang].nav, desc: WI[lang].portal.d(F(WINERIES.length)), photo: { src: img("wineries-vineyard"), alt: WI[lang].portal.alt } }] : []),
+  ...(HO[lang] && STAYS.length && img("hotels-terrace") ? [{ href: urlHotels(lang), title: HO[lang].nav, desc: fill(HO[lang].portal.d, stayVals(lang)), photo: { src: img("hotels-terrace"), alt: HO[lang].portal.alt } }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
   ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
@@ -154,6 +156,11 @@ if (WI[lang] && WINERY_PAGES.length) {
     text: wi.p({ n: F(WINERIES.length), areas: F(WAREAS.length) }),
     groups: [{ h: dd.byArea, links: WAREAS.map((x) => ({ href: urlWArea(lang, x.slug), label: wareaName(x, lang), note: F(inWArea(x.slug).length) })) }] });
 }
+if (HO[lang] && STAYS.length) {
+  const ho = HO[lang].portal, v = stayVals(lang);
+  blocks.push({ id: "hotels", k: ho.k, title: ho.h, stat: v.n, statLabel: ho.s, href: urlHotels(lang), cta: ho.cta, text: fill(ho.p, v),
+    groups: [{ h: dd.byArea, links: STAY_AREAS.map((r) => ({ href: `${urlHotels(lang)}#area-${r}`, label: PL[lang].ui.regions[r], note: F(inStayArea(r).length) })) }] });
+}
 if (DP[lang] && DP_PAGES.length) {
   const dpTowns = DP_TOWNS.filter((x) => inDpTown(x).length);
   const minIn = (x: string) => { const v = inDpTown(x).map((q) => q.price.adult).filter((n): n is number => n != null); return v.length ? dd.from(eur(Math.min(...v), lang)) : F(inDpTown(x).length); };
@@ -179,9 +186,9 @@ if (GD[lang] && GUIDES.length) {
     groups: [{ h: GD[lang].nav, links: [...GUIDES.map((g) => ({ href: urlGuide(lang, g), label: gdt(g, lang).h1 })), ...(GOLF_PAGES.length ? [{ href: urlHowTo(lang), label: GO[lang].guide.h1 }] : [])] }] });
 }
 
-// Tile grid by count: 7 = four columns with the first (car rental) tile two wide; 8 = two rows of four; 6 or 9 = three
+// Tile grid by count: 7 = four columns with the first (car rental) tile two wide; 8 or 16 = rows of four; 6 or 9 = three
 // columns; 10 = two rows of five (two columns on tablets, so no tile is left alone in a row); else five.
-const grid = entries.length === 7 ? "four" : entries.length === 8 ? "quad" : entries.length % 3 === 0 && entries.length > 5 ? "three" : entries.length === 10 ? "five ten" : "five";
+const grid = entries.length === 7 ? "four" : entries.length === 8 || entries.length === 16 ? "quad" : entries.length % 3 === 0 && entries.length > 5 ? "three" : entries.length === 10 ? "five ten" : "five";
 const towns = ([["Paphos", "town-paphos"], ["Limassol", "town-limassol"], ["Larnaca", "town-larnaca"], ["Ayia Napa", "town-ayia-napa"], ["Protaras", "cape-greco-caves"], ["Omodos", "town-omodos"]] as const)
   .map(([n, ph]) => ({ p: placeByName(n), photo: photo(ph) })).filter((x): x is { p: Place; photo: ReturnType<typeof photo> } => !!x.p)
   .map((x) => ({ ...x, counts: h.counts(townCounts(x.p.slug)) }));
@@ -360,6 +367,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
   @media (max-width: 640px) { .tiles.three { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .three .tile { --ts: 19px } }
   .tiles.four, .tiles.quad { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px }
+  @media (max-width: 1000px) { .quad .tile { --ts: 21px } }
   @media (max-width: 640px) { .tiles.quad { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .quad .tile { --ts: 19px } }
   .tiles.four > li:first-child { grid-column: span 2 }
   .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 8 / 3 }

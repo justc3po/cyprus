@@ -1,0 +1,188 @@
+{
+  "nav": "Hôtels",
+  "index": {
+    "h1": "Hôtels à Chypre",
+    "seoTitle": "Hôtels à Chypre par région : piscines, spas, day pass",
+    "desc": "{n} hôtels de Chypre par région, des plages de Protaras aux villages du Troodos : lesquels ont une piscine chauffée, un spa, un day pass ou sont pour adultes.",
+    "lead": "{n} hôtels, des plages de Paphos et de Protaras aux villages du Troodos, classés par région. Les filtres montrent lesquels ont une piscine chauffée, un spa ou un day pass pour ceux qui n'y séjournent pas, et lesquels n'accueillent que des adultes.",
+    "count": "Hôtels : {n}",
+    "filterH": "Choisir des hôtels",
+    "regionLabel": "Région",
+    "typeLabel": "Avec",
+    "all": "Tous",
+    "none": "Aucun hôtel ici ne correspond aux deux filtres. Appuyez sur « Tous » dans l'une des lignes.",
+    "faqH": "Hôtels à Chypre : questions",
+    "faq": [
+      {
+        "q": "Dans quelle région de Chypre séjourner ?",
+        "a": "Protaras et Ayia Napa ont les plages de sable les plus connues, mais beaucoup d'hôtels y ferment l'hiver. Limassol est une ville avec des restaurants, et des hôtels le long de la côte à l'est. Paphos a des sites antiques à côté des hôtels, et Latchi est proche des sentiers de l'Akamas. Le Troodos convient aux randonnées en montagne et aux nuits d'été plus fraîches. Larnaca est la plus proche de l'aéroport principal."
+      },
+      {
+        "q": "Quels hôtels de Chypre sont ouverts en hiver ?",
+        "a": "À Paphos, à Limassol, à Nicosie et en montagne, beaucoup d'hôtels fonctionnent tout l'hiver, parmi lesquels Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort et Casale Panayiotis. Au bord de la mer, à l'est, la plupart ferment : le Cavo Maris, par exemple, rouvre le 24 mars 2027. L'Anassa, près de Latchi, est lui aussi fermé jusqu'au 19 mars 2027 environ, et l'Amathus Beach Hotel, à Limassol, du 4 janvier au 21 mars 2027."
+      },
+      {
+        "q": "Peut-on profiter de la piscine d'un hôtel sans y séjourner ?",
+        "a": "Dans beaucoup d'hôtels, oui. {dp} hôtels de cette page ont chez nous une page sur une journée à la piscine : le prix, ce qu'il comprend et comment réserver. Filtrez la liste avec « Day pass »."
+      },
+      {
+        "q": "Y a-t-il des hôtels réservés aux adultes ?",
+        "a": "Oui. Ayã Resort à Ayia Napa, The Agora Hotel à Pano Lefkara et M Boutique Hotel à Paphos n'accueillent que des adultes. St. George à Chlorakas et Leonardo Plaza Cypria Maris à Paphos acceptent les clients à partir de 16 ans."
+      }
+    ],
+    "howH": "Comment cette liste est faite",
+    "how": [
+      "Ce ne sont pas tous les hôtels de Chypre. La liste réunit ceux sur lesquels nous nous étions déjà documentés pour les autres rubriques du site : hôtels avec un day pass, spas, hôtels connus pour leur architecture, hôtels avec une piscine chauffée et hôtels populaires sur Instagram. Nous n'y avons pas séjourné au nom du portail, et nous ne les notons pas.",
+      "La mention « Choix de la rédaction » revient à des hôtels que nous avons retenus dans des sélections de blogueurs chypriotes et de pages de voyage, et dans des vidéos qui ont attiré notre regard. C'est notre choix, pas une note.",
+      "« Piscine chauffée » signifie que l'hôtel l'indique sur son propre site. La plupart de ces piscines sont couvertes. Les mois varient d'un hôtel à l'autre : demandez quelle piscine sera chaude à vos dates.",
+      "Nous ne donnons pas le prix des chambres, car il change tous les jours. Les étoiles sont la catégorie de l'hôtel lui-même. La liste couvre les zones contrôlées par la République de Chypre."
+    ]
+  },
+  "kinds": {
+    "dp": "Day pass",
+    "heated": "Piscine chauffée",
+    "spa": "Spa",
+    "adults": "Adultes uniquement"
+  },
+  "chips": {
+    "heatedIn": "Piscine couverte chauffée",
+    "heatedOut": "Piscine extérieure chauffée",
+    "adults": "Adultes uniquement",
+    "age16": "Dès 16 ans",
+    "spa": "Spa",
+    "dp": "Day pass",
+    "dpFrom": "Day pass {price}"
+  },
+  "explore": "Hôtels : {area}",
+  "portal": {
+    "k": "Hôtels",
+    "h": "Où séjourner à Chypre",
+    "s": "hôtels par région",
+    "p": "{n} hôtels dans {areas} régions, des resorts du front de mer aux maisons de pierre des villages de montagne. Voyez lesquels ont une piscine chauffée, un spa, un day pass pour les visiteurs ou n'accueillent que des adultes.",
+    "d": "{n} hôtels par région : piscines chauffées, spas, day pass et hôtels pour adultes.",
+    "cta": "Tous les hôtels",
+    "alt": "Terrasse d'une chambre d'hôtel avec des canapés turquoise, au-dessus d'une pelouse et de la mer"
+  },
+  "items": {
+    "almyra": {
+      "k": "Front de mer de Paphos, près du port",
+      "d": "Un hôtel design 5 étoiles aux lignes blanches, avec des jardins au bord de la mer. Il est ouvert toute l'année, et le port est à environ dix minutes à pied."
+    },
+    "annabelle": {
+      "k": "Front de mer de Paphos, face au port",
+      "d": "Un hôtel 5 étoiles tenu par la même famille depuis 1985, avec des piscines extérieures, une piscine couverte et un spa. La mer est juste devant ; pour une plage de sable, il faut prendre la voiture jusqu'à Coral Bay."
+    },
+    "aphrodite-hills": {
+      "k": "Kouklia, dans les collines à l'est de Paphos",
+      "d": "L'hôtel 5 étoiles d'un golf resort au-dessus de la côte, avec neuf piscines, une aire de jeux d'eau, un club enfants et The Retreat Spa. Il est sur les collines, pas sur la plage."
+    },
+    "azia": {
+      "k": "Front de mer de Chlorakas, au nord de Paphos",
+      "d": "Un resort 5 étoiles tout compris avec six restaurants, une piscine familiale, une piscine pour adultes et des clubs pour les enfants dès l'âge de six mois. Un chemin pavé longe la mer devant l'hôtel."
+    },
+    "cap-st-georges": {
+      "k": "Pegeia, près du port d'Agios Georgios",
+      "d": "Un resort 5 étoiles de pierre et de verre, ouvert depuis 2022, avec 202 chambres et deux espaces de plage. Il a son propre parc aquatique, un practice de golf et un spa avec une piscine couverte pour les clients dès 16 ans."
+    },
+    "elysium": {
+      "k": "Paphos, à côté des Tombeaux des Rois",
+      "d": "Un hôtel 5 étoiles au milieu de jardins, avec 287 chambres, une piscine à plusieurs niveaux et une crique de sable abritée. Il a cinq restaurants, une chapelle et un petit amphithéâtre."
+    },
+    "king-evelthon": {
+      "k": "Baie de Chlorakas, à environ 5 km au nord de Paphos",
+      "d": "Un resort de plage familial du groupe Tsokkos, avec le parc aquatique Aqua Splash, un club enfants et un accès direct à la plage."
+    },
+    "leonardo-cypria-maris": {
+      "k": "Front de mer de Paphos, à environ 3 km du port",
+      "d": "Un hôtel 4 étoiles pour les clients à partir de 16 ans. Les jardins donnent sur une plage publique, et la piscine couverte fonctionne toute l'année."
+    },
+    "leonardo-laura-beach-splash": {
+      "k": "Chlorakas, à environ 5,6 km au nord de Paphos",
+      "d": "Un resort familial 4 étoiles avec 412 chambres, cinq restaurants, un club enfants pour les 3 à 12 ans et son propre parc aquatique, ouvert d'avril à octobre."
+    },
+    "minthis": {
+      "k": "Tsada, dans les collines au-dessus de Paphos",
+      "d": "Un golf resort 5 étoiles au milieu des oliveraies, à dix minutes en voiture de Paphos. Le parcours de 18 trous passe devant un monastère du XIIe siècle, et le spa a une piscine couverte de 25 mètres."
+    },
+    "st-george-paphos": {
+      "k": "Plage de Chlorakas, à environ 6 km au nord de Paphos",
+      "d": "Un resort 4 étoiles de 304 chambres pour les clients à partir de 16 ans. Il est sur une plage de sable et de galets et a une piscine couverte chauffée de novembre à mars."
+    },
+    "columbia-beach-resort": {
+      "k": "Baie de Pissouri, à mi-chemin entre Limassol et Paphos",
+      "d": "Un resort 5 étoiles au-dessus d'une plage de galets tranquille, avec une piscine en forme de lagon et un spa. La piscine couverte est chauffée l'hiver ; les piscines extérieures ne le sont pas."
+    },
+    "ajax": {
+      "k": "Mesa Geitonia, à environ 1 km du front de mer de Limassol",
+      "d": "Un hôtel de ville 4 étoiles à l'écart de la plage, avec un spa, une piscine couverte pour adultes et deux piscines extérieures, dont une pour enfants. Le parking est gratuit."
+    },
+    "amara": {
+      "k": "Agios Tychonas, à l'est de Limassol",
+      "d": "Un hôtel 5 étoiles de 2019 où chacune des 207 chambres donne sur la mer. Il a une piscine d'eau de mer pour adultes, des restaurants comme Matsuhisa et Locatelli, et une Clé Michelin."
+    },
+    "amathus-beach-hotel": {
+      "k": "Agios Tychonas, à l'est de Limassol",
+      "d": "Un hôtel de plage 5 étoiles, ouvert depuis 1973, avec deux plages, une piscine familiale à toboggans et des piscines pour adultes. Il est fermé pour rénovation du 4 janvier au 21 mars 2027."
+    },
+    "atlantica-miramare-beach": {
+      "k": "Potamos Germasogeia, la zone hôtelière de Limassol",
+      "d": "Un hôtel 4 étoiles à quelques pas de la plage, avec quatre piscines : une pour adultes, une pour les familles, une pour enfants et une couverte. Boutiques, bars et restaurants sont à environ 400 mètres."
+    },
+    "city-of-dreams-mediterranean": {
+      "k": "Limite ouest de Limassol, près de My Mall",
+      "d": "Un resort-casino 5 étoiles de près de 500 chambres, ouvert depuis 2023. Il n'est pas au bord de la mer : la plage de Lady's Mile est à cinq minutes en voiture. Pour ses propres clients, il chauffe deux piscines l'hiver, dont une en plein air."
+    },
+    "crowne-plaza-limassol": {
+      "k": "Au début de la promenade de Limassol",
+      "d": "Un hôtel de plage 4 étoiles, le plus proche du centre selon lui : on peut aller à pied à la vieille ville et à la marina. La piscine couverte est maintenue à 29–30 °C de novembre à avril."
+    },
+    "four-seasons-limassol": {
+      "k": "Sur une plage de sable à Agios Tychonas, à l'est de Limassol",
+      "d": "Un hôtel 5 étoiles indépendant, qui ne fait pas partie de la chaîne canadienne Four Seasons. Il a une plage de sable, une grande piscine principale, une piscine pour adultes et une piscine couverte chauffée toute l'année."
+    },
+    "grand-resort-limassol": {
+      "k": "Parekklisia, à environ 11 km à l'est de la vieille ville de Limassol",
+      "d": "Un hôtel de plage 5 étoiles de 255 chambres, avec des piscines en forme de lagon, une piscine pour enfants, une plage de sable privée et une piscine couverte chauffée l'hiver."
+    },
+    "parklane": {
+      "k": "Sur la côte à l'est de Limassol",
+      "d": "Un grand resort de plage 5 étoiles de la Luxury Collection de Marriott, avec 274 chambres, suites et villas, ouvert toute l'année. Les familles y viennent pour le club enfants avec un château et pour l'aire de jeux d'eau."
+    },
+    "royal-apollonia": {
+      "k": "Potamos Germasogeia, à 5 km du centre de Limassol",
+      "d": "Un hôtel 5 étoiles en bord de plage avec 204 chambres, une large piscine en forme de lagon, une piscine pour enfants à toboggans et une piscine couverte chauffée l'hiver."
+    },
+    "st-raphael": {
+      "k": "Pyrgos, sur la côte à l'est de Limassol",
+      "d": "Un resort de plage 5 étoiles avec sa propre marina, une large plage, deux piscines extérieures et une petite piscine couverte. C'est l'un des hôtels de plage les plus éloignés de la ville."
+    },
+    "golden-bay": {
+      "k": "Sur la plage, à environ 10 km à l'est de Larnaca",
+      "d": "Un hôtel 5 étoiles sur une large plage de sable, à 15 km de l'aéroport, avec une piscine en forme de lagon dans les jardins et une piscine couverte chauffée l'hiver. Un bus public s'arrête devant l'entrée."
+    },
+    "agora-hotel": {
+      "k": "Pano Lefkara, dans les collines entre Larnaca et Limassol",
+      "d": "Un hôtel réservé aux adultes, avec 18 chambres autour d'une cour avec piscine, à l'emplacement du marché du village des années 1920. Il a une Clé Michelin."
+    },
+    "aya-resort": {
+      "k": "Ayia Thekla, à environ 7 km du centre d'Ayia Napa",
+      "d": "Un hôtel réservé aux adultes, avec 48 suites autour d'une piscine de 3 000 m² et une île au milieu. Il a ouvert en 2025 et n'est pas sur la plage. L'été, des DJ jouent au bord de la piscine."
+    },
+    "constantinos-the-great": {
+      "k": "Plage de Vrissi, Protaras",
+      "d": "Un hôtel 5 étoiles directement sur la plage, en plein cœur de Protaras, à moins d'un kilomètre de Fig Tree Bay. Il ferme de la mi-novembre à la fin mars."
+    },
+    "grecian-park": {
+      "k": "Au-dessus de la baie de Konnos, au cap Greco",
+      "d": "Un hôtel 5 étoiles sur la pente au-dessus de l'une des criques les plus connues de l'île. Son Cliff Bar en plein air fonctionne d'avril à novembre."
+    },
+    "mare-ayia-napa": {
+      "k": "Sur la côte, entre Ayia Napa et le cap Greco",
+      "d": "Un resort familial 5 étoiles tout compris, appelé Atlantica Mare Village jusqu'en 2025. Il fonctionne de fin mars à fin octobre."
+    },
+    "hilton-nicosia": {
+      "k": "Engomi, le quartier d'affaires de Nicosie",
+      "d": "Un hôtel de ville 5 étoiles avec une piscine en forme de lagon dans ses jardins, exploité par Louis Hotels. C'est l'ancien Hilton Park, pas le vieux Hilton de l'avenue Makarios."
+    }
+  }
+}

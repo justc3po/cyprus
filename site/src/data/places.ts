@@ -420,7 +420,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "serbellas-boutique-hotel", region: "paphos", types: ["stay"], lat: 34.82819, lng: 32.40708, fee: null,
+    id: "serbellas-boutique-hotel", region: "paphos", types: ["stay"], lat: 34.82819, lng: 32.40708, fee: null, site: "https://serbellashotel.com/",
     posts: [ig("DbujT2VO1GJ", "kipr_ekskursii", "2026-08-06", true)],
     sources: [
       { name: "Serbellas Boutique Hotel — official site", url: "https://serbellashotel.com/" },
@@ -688,7 +688,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "leila-limassol", region: "limassol", types: ["food"], lat: 34.6863, lng: 33.05495, fee: null, pick: true,
+    id: "leila-limassol", region: "limassol", types: ["food"], lat: 34.6863, lng: 33.05495, fee: null, pick: true, link: { kind: "food", path: "limassol/leila" },
     posts: [ig("DGm0daQM2zz", "kipr_ekskursii", "2025-02-27", true)],
     sources: [
       { name: "leila.cy — Leila, modern Georgian restaurant in Limassol", url: "https://leila.cy/" },
@@ -713,7 +713,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "salone-limassol", region: "limassol", types: ["food"], lat: 34.68779, lng: 33.04648, fee: null, pick: true,
+    id: "salone-limassol", region: "limassol", types: ["food"], lat: 34.68779, lng: 33.04648, fee: null, pick: true, link: { kind: "food", path: "limassol/salone" },
     posts: [ig("DZaS8r-M4io", "kipr_ekskursii", "2026-06-10", true)],
     sources: [
       { name: "Cyprus Mail — Restaurant review: Salone, Limassol (2024-08-07)", url: "https://cyprus-mail.com/2024/08/07/restaurant-review-salone-limassol" },
@@ -856,7 +856,25 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "casale-panayiotis", region: "troodos", types: ["stay"], lat: 34.99326, lng: 32.82935, fee: null, link: { kind: "food", path: "troodos/byzantino-casale-panayiotis" },
+    id: "ambelikos-potamitissa", region: "troodos", types: ["stay", "food"], lat: 34.9108771, lng: 32.9886523, fee: null, gmaps: "18410118451934127958", site: "https://ambelikos.com/", fb: "https://www.facebook.com/Ambelikos/", pick: true,
+    posts: [ig("DdvYkagKMRa", "chooseyourcyprus", "2026-09-26", true), ...([["DZ5CcVUKAj0", "2026-06-22"], ["DRXGH6cgmC0", "2025-11-22"], ["DRXFryYAmFc", "2025-11-22"]] as const).map(([id, date]) => ({ ...ig(id, "ambelikos_hotel", date, false), own: true }))],
+    sources: [
+      { name: "Ambelikos: the hotel's website", url: "https://ambelikos.com/" },
+      { name: "Cyprus Agrotourism: Ambelikos Traditional Agrohotel", url: "https://www.agrotourism.com.cy/property/ambelikos-traditional-agrohotel" },
+      { name: "Cyprus-hotel.com: Ambelikos", url: "https://www.cyprus-hotel.com/ambelikos" },
+    ],
+  },
+  {
+    id: "pendeli-resort", region: "troodos", types: ["stay"], lat: 34.888277, lng: 32.8634639, fee: null, gmaps: "2073524930085156534", site: "https://www.pendeliresort.com/", pick: true,
+    posts: ([["DfEjfZoxK9F", "2026-10-29", true], ["DfO0_jPF0hh", "2026-11-02", false], ["Df9LSPuKORg", "2026-11-20", false], ["DgPM29SJn4U", "2026-11-27", false], ["De8zbBNCSWi", "2026-10-26", false]] as const).map(([id, date, reel]) => ({ ...ig(id, "pendeli.resort", date, reel), own: true })),
+    sources: [
+      { name: "Pendeli Resort: questions and answers", url: "https://www.pendeliresort.com/faq" },
+      { name: "CBN: the renovated Pendeli Resort is back open", url: "https://www.cbn.com.cy/article/115820/renovated-pendeli-resort-in-platres-is-back-open-for-business" },
+      { name: "Sunvil: Pendeli Resort", url: "https://www.sunvil.co.uk/holidays/cyprus/troodos-mountains/platres/accommodation/pendeli-resort" },
+    ],
+  },
+  {
+    id: "casale-panayiotis", region: "troodos", types: ["stay"], lat: 34.99326, lng: 32.82935, fee: null, link: { kind: "food", path: "troodos/byzantino-casale-panayiotis" }, site: "https://www.casalepanayiotis.com/",
     posts: [ig("Da0HScXIz3b", "claudia.tafel", "2026-07-15", true), ig("DdY1cvEIJ7g", "claudia.tafel", "2026-09-17", true)],
     sources: [
       { name: "Casale Panayiotis — Myrianthousa Spa", url: "https://www.casalepanayiotis.com/spa" },
@@ -1073,7 +1091,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "cavo-maris-protaras", region: "ayia-napa", types: ["stay", "food"], lat: 35.00073, lng: 34.06391, fee: null,
+    id: "cavo-maris-protaras", region: "ayia-napa", types: ["stay", "food"], lat: 35.00073, lng: 34.06391, fee: null, site: "https://cavomaris.com/",
     posts: [ig("DLJuuzgtMW3", "chooseyourcyprus", "2025-06-20", true), ig("C96k4uQNRUc", "chooseyourcyprus", "2024-07-26", true), ig("DbxM2kyq8Mb", "chooseyourcyprus", "2026-08-07", true)],
     sources: [
       { name: "Cavo Maris Beach Hotel — official site", url: "https://www.cavomaris.com/" },
@@ -1083,7 +1101,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "cliff-bar-konnos", region: "ayia-napa", types: ["nightlife"], lat: 34.98476, lng: 34.06858, fee: null, pick: true,
+    id: "cliff-bar-konnos", region: "ayia-napa", types: ["nightlife"], lat: 34.98476, lng: 34.06858, fee: null, pick: true, link: { kind: "food", path: "ayia-napa/cliff-bar" },
     posts: [ig("DcsbyLKI8kc", "claudia.tafel", "2026-08-30", true)],
     sources: [
       { name: "OpenStreetMap — Cliff Bar", url: "https://www.openstreetmap.org/way/444663084" },

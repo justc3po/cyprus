@@ -16,6 +16,7 @@ import { WP, PARK_PAGES, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, urlGolf, urlHowTo } from "./golf";
 import { RB, ROOF_PAGES, urlRoofs } from "./rooftops";
 import { DV, DIVE_PAGES, urlDiving, urlDiveGuide } from "./diving";
+import { HO, STAYS, urlHotels } from "./hotels";
 import { GD, GUIDES, urlGuides, urlGuide, gdt } from "./guides";
 import { LANGS } from "../i18n";
 import { UPDATES_TEXT, type UpdatesDict } from "../i18n/updates";
@@ -35,6 +36,7 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "rent": return RENT[lang] ? { href: urlRent(lang), label: RENT[lang].nav } : null;
       case "food": return FOOD[lang] ? { href: urlFood(lang), label: FOOD[lang].nav } : null;
       case "bikes": return BIKES[lang] ? { href: urlBikes(lang), label: BIKES[lang].nav } : null;
+      case "hotels": return HO[lang] && STAYS.length ? { href: urlHotels(lang), label: HO[lang].nav } : null;
       case "daypass": return DP[lang] && DP_PAGES.length ? { href: urlDp(lang), label: DP[lang].nav } : null;
       case "places": return PL[lang] && SPOTS_PUB.length ? { href: urlPlaces(lang), label: PL[lang].nav } : null;
       case "hikes": return HK[lang] && HIKES_PUB.length ? { href: urlHikes(lang), label: HK[lang].nav } : null;
@@ -50,7 +52,7 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "dive-guide": return DV[lang] && DIVE_PAGES.length ? { href: urlDiveGuide(lang), label: DV[lang].guide.crumb } : null;
       case "golf-guide": return GO[lang] && GOLF_PAGES.length ? { href: urlHowTo(lang), label: GO[lang].guide.crumb } : null;
       case "guides": return GD[lang] && GUIDES.length ? { href: urlGuides(lang), label: GD[lang].nav } : null;
-      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
+      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": case "heated-pool-hotels": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
     }
   };
   return u.links.map(one).filter((x): x is { href: string; label: string } => !!x);

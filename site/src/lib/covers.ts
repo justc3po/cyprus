@@ -70,7 +70,7 @@ export const roofPic = (area: string) => pic(({ nicosia: ["spa-hamam", "50% 45%"
 export const beachPic = (slug: string) => pic(BEACH_PIC[slug] ?? ["hero-petra-tou-romiou"]);
 export const sectionPic: Record<string, ImageMetadata | undefined> = {
   weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), diving: P("diving-wreck"), rooftops: P("rooftops-evening"), rent: P("rent-road-faleia"),
-  food: P("food-meze"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), guides: P("places/agros"),
+  food: P("food-meze"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), hotels: P("hotels-terrace"), guides: P("places/agros"),
 };
 
 // Places to visit and trails (one page each, no page per place).

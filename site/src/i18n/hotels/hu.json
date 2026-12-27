@@ -1,0 +1,188 @@
+{
+  "nav": "Szállodák",
+  "index": {
+    "h1": "Szállodák Cipruson",
+    "seoTitle": "Szállodák Cipruson tájegységenként: medence, spa",
+    "desc": "{n} ciprusi szálloda tájegységenként, Protaras strandjaitól a Troodos falvaiig: hol van fűtött medence, spa, napijegy, és melyik fogad csak felnőtteket.",
+    "lead": "{n} szálloda tájegységenként, Paphos és Protaras strandjaitól a Troodos-hegység falvaiig. A szűrők megmutatják, hol van fűtött medence, spa vagy napijegy azoknak, akik nem ott szállnak meg, és melyik szálloda fogad csak felnőtteket.",
+    "count": "Szállodák: {n}",
+    "filterH": "Szállodák szűrése",
+    "regionLabel": "Terület",
+    "typeLabel": "Jellemzők",
+    "all": "Mind",
+    "none": "Egyik itteni szálloda sem felel meg mindkét szűrőnek. Nyomja meg a „Mind” gombot az egyik sorban.",
+    "faqH": "Ciprusi szállodák: kérdések",
+    "faq": [
+      {
+        "q": "Ciprus melyik részén érdemes megszállni?",
+        "a": "A legismertebb homokos strandok Protarasban és Ayia Napában vannak, de ott sok szálloda télre bezár. Limassol igazi város éttermekkel, a szállodák a tőle keletre húzódó parton sorakoznak. Paphos városában ókori emlékek vannak a szállodák mellett, Latchi pedig közel van az Akamas ösvényeihez. A Troodos-hegység hegyi sétákra és hűvösebb nyári éjszakákra való. A fő repülőtérhez Larnaca van a legközelebb."
+      },
+      {
+        "q": "Mely ciprusi szállodák vannak nyitva télen?",
+        "a": "Paphos, Limassol, Nicosia és a hegyek sok szállodája egész télen működik, köztük az Almyra, a Parklane, a Crowne Plaza Limassol, a Pendeli Resort és a Casale Panayiotis. A keleti tengerparton a legtöbb bezár: a Cavo Maris például 2027. március 24-én nyit újra. A Latchi melletti Anassa is zárva van nagyjából 2027. március 19-ig, a limassoli Amathus Beach Hotel pedig 2027. január 4-től március 21-ig."
+      },
+      {
+        "q": "Használhatom egy szálloda medencéjét, ha nem ott szállok meg?",
+        "a": "Sok szállodában igen. Ezen az oldalon {dp} szállodához van külön leírásunk a medencénél töltött napról: mennyibe kerül, mit tartalmaz, és hogyan lehet foglalni. Szűrje a listát a „Napijegy” gombbal."
+      },
+      {
+        "q": "Vannak csak felnőtteknek szóló szállodák?",
+        "a": "Igen. Az Ayia Napa-i Ayã Resort, a Pano Lefkara faluban lévő The Agora Hotel és a paphosi M Boutique Hotel csak felnőtteket fogad. A chlorakasi St. George és a paphosi Leonardo Plaza Cypria Maris 16 éves kortól fogad vendégeket."
+      }
+    ],
+    "howH": "Hogyan készül ez a lista",
+    "how": [
+      "Ez nem Ciprus összes szállodája. A listán azok a szállodák vannak, amelyeknek az oldal többi részéhez már utánanéztünk: napijegyet árulók, spák, az építészetükről ismert szállodák, fűtött medencések és olyanok, amelyek népszerűek az Instagramon. Nem laktunk bennük a portál nevében, és nem értékeljük őket.",
+      "„A szerkesztőség választása” jelölést olyan szállodák kapják, amelyeket ciprusi bloggerek és utazási oldalak összeállításaiból, illetve olyan videókból választottunk ki, amelyek megragadták a figyelmünket. Ez a mi válogatásunk, nem pontszám.",
+      "A „Fűtött medence” azt jelenti, hogy a szálloda ezt írja a saját honlapján. Ezeknek a medencéknek a többsége fedett. A hónapok szállodánként eltérnek, ezért kérdezze meg, melyik medence lesz meleg az utazása idején.",
+      "Szobaárakat nem adunk meg, mert naponta változnak. A csillagok a szálloda saját besorolását jelentik. A lista a Ciprusi Köztársaság által ellenőrzött területekre terjed ki."
+    ]
+  },
+  "kinds": {
+    "dp": "Napijegy",
+    "heated": "Fűtött medence",
+    "spa": "Spa",
+    "adults": "Csak felnőtteknek"
+  },
+  "chips": {
+    "heatedIn": "Fűtött fedett medence",
+    "heatedOut": "Fűtött kültéri medence",
+    "adults": "Csak felnőtteknek",
+    "age16": "16 éves kortól",
+    "spa": "Spa",
+    "dp": "Napijegy",
+    "dpFrom": "Napijegy {price}"
+  },
+  "explore": "Szállodák: {area}",
+  "portal": {
+    "k": "Szállodák",
+    "h": "Hol szálljon meg Cipruson",
+    "s": "szálloda tájegységenként",
+    "p": "{n} szálloda {areas} tájegységben, a tengerparti üdülőktől a hegyi falvak kőházaiig. Nézze meg, hol van fűtött medence, spa, napijegy külső vendégeknek, és melyik fogad csak felnőtteket.",
+    "d": "{n} szálloda tájegységenként: fűtött medencék, spák, napijegyek és felnőtteknek szóló szállodák.",
+    "cta": "Az összes szálloda",
+    "alt": "Szállodai szoba terasza türkizkék kanapékkal, alatta gyep és a tenger"
+  },
+  "items": {
+    "almyra": {
+      "k": "Paphos tengerpartján, a kikötő közelében",
+      "d": "5 csillagos dizájnhotel fehér vonalakkal és kertekkel a tenger mellett. Egész évben nyitva van, a kikötő gyalog körülbelül tíz perc."
+    },
+    "annabelle": {
+      "k": "Paphos tengerpartján, a kikötővel szemben",
+      "d": "5 csillagos szálloda, amelyet 1985 óta ugyanaz a család vezet, kültéri medencékkel, fedett medencével és spával. A tenger közvetlenül előtte van, homokos strandért viszont Coral Bay felé kell autózni."
+    },
+    "aphrodite-hills": {
+      "k": "Kouklia, a dombokon, Paphos városától keletre",
+      "d": "Egy golfüdülő 5 csillagos szállodája a part fölött, kilenc medencével, vízi játszótérrel, gyerekklubbal és a The Retreat Spával. A dombokon áll, nem a strandon."
+    },
+    "azia": {
+      "k": "Chlorakas tengerpartján, Paphos városától északra",
+      "d": "5 csillagos all inclusive üdülő hat étteremmel, családi medencével, felnőtteknek szóló medencével és gyerekklubokkal hat hónapos kortól. A szálloda mellett burkolt sétány fut a tenger mentén."
+    },
+    "cap-st-georges": {
+      "k": "Peyia, Agios Georgios kikötőjénél",
+      "d": "5 csillagos üdülő kőből és üvegből, 2022 óta működik, 202 szobával és két strandszakasszal. Saját vízi parkja és golfgyakorló pályája van, a spa fedett medencéjét 16 éves kortól lehet használni."
+    },
+    "elysium": {
+      "k": "Paphos, a Királysírok mellett",
+      "d": "5 csillagos szálloda kertek között, 287 szobával, többszintes medencével és egy védett, homokos öböllel. Öt étterme, egy kápolnája és egy kis amfiteátruma van."
+    },
+    "king-evelthon": {
+      "k": "Chlorakas-öböl, kb. 5 km-re északra Paphos városától",
+      "d": "A Tsokkos-csoport családi tengerparti üdülője az Aqua Splash élményfürdővel, gyerekklubbal és közvetlen lejárattal a strandra."
+    },
+    "leonardo-cypria-maris": {
+      "k": "Paphos tengerpartján, kb. 3 km-re a kikötőtől",
+      "d": "4 csillagos szálloda, amely 16 éves kortól fogad vendégeket. A kertekből egy közstrandra lehet kijutni, a fedett medence egész évben működik."
+    },
+    "leonardo-laura-beach-splash": {
+      "k": "Chlorakas, kb. 5,6 km-re északra Paphos városától",
+      "d": "4 csillagos családi üdülő 412 szobával, öt étteremmel, gyerekklubbal 3–12 éveseknek és saját élményfürdővel, amely áprilistól októberig van nyitva."
+    },
+    "minthis": {
+      "k": "Tsada, a Paphos fölötti dombokon",
+      "d": "5 csillagos golfüdülő olajfaligetek között, autóval tíz percre Paphos városától. A 18 lyukú pálya egy 12. századi kolostor mellett halad el, a spában 25 méteres fedett medence van."
+    },
+    "st-george-paphos": {
+      "k": "Chlorakas strandján, kb. 6 km-re északra Paphos városától",
+      "d": "4 csillagos üdülő 304 szobával, 16 éves kortól fogad vendégeket. Homokos-kavicsos strandon áll, fedett medencéjét novembertől márciusig fűtik."
+    },
+    "columbia-beach-resort": {
+      "k": "Pissouri-öböl, félúton Limassol és Paphos között",
+      "d": "5 csillagos üdülő egy csendes kavicsos strand fölött, lagúnaszerű medencével és spával. A fedett medencét télen fűtik, a kültérieket nem."
+    },
+    "ajax": {
+      "k": "Mesa Geitonia, kb. 1 km-re Limassol tengerpartjától",
+      "d": "4 csillagos városi szálloda, távolabb a strandtól, spával, felnőtteknek szóló fedett medencével és két kültéri medencével, az egyik gyerekeknek való. A parkolás ingyenes."
+    },
+    "amara": {
+      "k": "Agios Tychonas, Limassol városától keletre",
+      "d": "2019-ben nyílt 5 csillagos szálloda, ahol mind a 207 szoba a tengerre néz. Van tengervizes medencéje felnőtteknek, olyan éttermei, mint a Matsuhisa és a Locatelli, és egy Michelin-kulcsa."
+    },
+    "amathus-beach-hotel": {
+      "k": "Agios Tychonas, Limassol városától keletre",
+      "d": "1973 óta működő 5 csillagos strandszálloda két stranddal, csúszdás családi medencével és felnőtteknek szóló medencékkel. 2027. január 4-től március 21-ig felújítás miatt zárva van."
+    },
+    "atlantica-miramare-beach": {
+      "k": "Potamos Germasogeia, Limassol szállodasora",
+      "d": "4 csillagos szálloda pár lépésre a strandtól, négy medencével: egy felnőtteknek, egy családoknak, egy gyerekeknek szól, egy pedig fedett. Üzletek, bárok és éttermek kb. 400 méterre vannak."
+    },
+    "city-of-dreams-mediterranean": {
+      "k": "Limassol nyugati széle, a My Mall közelében",
+      "d": "5 csillagos kaszinóüdülő majdnem 500 szobával, 2023 óta működik. Nem a tengerparton áll: a Lady's Mile strand autóval öt perc. Saját vendégeinek télen két medencét fűt, az egyik kültéri."
+    },
+    "crowne-plaza-limassol": {
+      "k": "Limassol tengerparti sétányának elején",
+      "d": "4 csillagos strandszálloda, saját állítása szerint a központhoz legközelebbi: az óváros és a jachtkikötő gyalog is elérhető. A fedett medencét novembertől áprilisig 29–30 °C-on tartják."
+    },
+    "four-seasons-limassol": {
+      "k": "Homokos strandon, Agios Tychonasban, Limassol városától keletre",
+      "d": "Független 5 csillagos szálloda, nem a kanadai Four Seasons lánc tagja. Homokos strandja, nagy főmedencéje, felnőtteknek szóló medencéje és egész évben fűtött fedett medencéje van."
+    },
+    "grand-resort-limassol": {
+      "k": "Parekklisia, kb. 11 km-re keletre Limassol óvárosától",
+      "d": "5 csillagos strandszálloda 255 szobával, lagúnaszerű medencékkel, gyerekmedencével, saját homokos stranddal és télen fűtött fedett medencével."
+    },
+    "parklane": {
+      "k": "A tengerparton, Limassol városától keletre",
+      "d": "A Marriott Luxury Collection márkájának nagy, 5 csillagos tengerparti üdülője 274 szobával, lakosztállyal és villával, egész évben nyitva. A családok a várral épített gyerekklubért és a vízi játszótérért jönnek ide."
+    },
+    "royal-apollonia": {
+      "k": "Potamos Germasogeia, 5 km-re Limassol központjától",
+      "d": "5 csillagos szálloda közvetlenül a tengerparton, 204 szobával, széles, lagúnaszerű medencével, csúszdás gyerekmedencével és télen fűtött fedett medencével."
+    },
+    "st-raphael": {
+      "k": "Pyrgos, a Limassol városától keletre eső parton",
+      "d": "5 csillagos tengerparti üdülő saját jachtkikötővel, széles stranddal, két kültéri és egy kis fedett medencével. Az egyik legtávolabbi strandszálloda a várostól."
+    },
+    "golden-bay": {
+      "k": "A strandon, kb. 10 km-re keletre Larnaca városától",
+      "d": "5 csillagos szálloda egy széles homokos strandon, 15 km-re a repülőtértől, lagúnaszerű medencével a kertjében, valamint télen fűtött fedett medencével. A bejáratnál megáll a menetrend szerinti busz."
+    },
+    "agora-hotel": {
+      "k": "Pano Lefkara, a Larnaca és Limassol közötti dombokon",
+      "d": "Csak felnőtteket fogadó szálloda 18 szobával egy medencés udvar körül, a falu 1920-as évekbeli piacának helyén. Egy Michelin-kulcsa van."
+    },
+    "aya-resort": {
+      "k": "Ayia Thekla, kb. 7 km-re Ayia Napa központjától",
+      "d": "Csak felnőtteket fogadó szálloda 48 lakosztállyal egy 3000 m²-es medence körül, közepén szigettel. 2025-ben nyílt, és nem a strandon van. Nyáron DJ-k játszanak a medencénél."
+    },
+    "constantinos-the-great": {
+      "k": "Vrysi strand, Protaras",
+      "d": "5 csillagos szálloda közvetlenül a strandon, Protaras közepén, kevesebb mint egy kilométerre a Fig Tree Bay öböltől. November közepétől március végéig zárva van."
+    },
+    "grecian-park": {
+      "k": "A Konnos-öböl fölött, Cape Greko mellett",
+      "d": "5 csillagos szálloda a sziget egyik legismertebb öble fölötti lejtőn. Szabadtéri bárja, a Cliff Bar áprilistól novemberig működik."
+    },
+    "mare-ayia-napa": {
+      "k": "A tengerparton, Ayia Napa és Cape Greko között",
+      "d": "5 csillagos all inclusive családi üdülő, 2025-ig Atlantica Mare Village volt a neve. Március végétől október végéig működik."
+    },
+    "hilton-nicosia": {
+      "k": "Engomi, Nicosia üzleti negyede",
+      "d": "5 csillagos városi szálloda lagúnaszerű medencével a kertjében, a Louis Hotels üzemelteti. Ez a korábbi Hilton Park, nem a Makarios sugárúton lévő régi Hilton."
+    }
+  }
+}
