@@ -41,7 +41,7 @@ const t = T[lang];
 </header>
 <style>
   /* Colour and photo stop 6 px above the edge, under the wave: at a fractional height they would show as a hairline below it. */
-  .stop { position: relative; background: linear-gradient(var(--ta), var(--ta)) 0 0 / 100% calc(100% - 6px) no-repeat; color: var(--ti); overflow: hidden; isolation: isolate }
+  .stop { --ta: #e9dcc0; --ti: #2b221c; position: relative; background: linear-gradient(var(--ta), var(--ta)) 0 0 / 100% calc(100% - 6px) no-repeat; color: var(--ti); overflow: hidden; isolation: isolate }
   .stop[data-tone="sky"] { --ta: #bfe0ec; --ti: #14322c }
   .stop[data-tone="mustard"] { --ta: #dfae4b; --ti: #2b1710 }
   .stop[data-tone="coral"] { --ta: #eda183; --ti: #3a160b }
@@ -52,7 +52,9 @@ const t = T[lang];
   .stop[data-tone="sun"] { --ta: #f3dc62; --ti: #2a2208 }
   .stop[data-tone="green"] { --ta: #1f6b5c; --ti: #f7f3ea }
   .stop[data-tone="olive"] { --ta: #bccb92; --ti: #24300f }
-  .stop[data-tone="sand"] { --ta: #e9dcc0; --ti: #2b221c }
+  .stop[data-tone="sea"] { --ta: #1f6078; --ti: #f0f7f6 }
+  .stop[data-tone="terra"] { --ta: #ac4c34; --ti: #fdf1ea }
+  /* "sand" is the colour of .stop itself, so a tone without a line here still gets a band. */
   .sin { max-width: 1272px; margin: 0 auto; padding: 26px max(16px, env(safe-area-inset-right, 0px)) 92px max(16px, env(safe-area-inset-left, 0px)) }
   .sin > * { max-width: min(48%, 600px) }
   .stop .crumbs { color: inherit } .stop .crumbs a:hover { color: inherit; text-decoration: underline }
@@ -78,7 +80,7 @@ const t = T[lang];
   :global([dir="rtl"]) .sjump svg { transform: scaleX(-1) }
   /* Narrow screens: the photo is the ground of the title and grows with it; the lead sits below on the colour. */
   @media (max-width: 860px) {
-    .sin, .low .sin { padding-block: 0 58px } .sin > *, .bare .sin > * { max-width: none }
+    .sin, .low .sin { padding-block: 0 44px } .sin > *, .bare .sin > * { max-width: none }
     .shead { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 26px; min-height: 232px; margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding: 16px max(16px, env(safe-area-inset-left, 0px)) 24px }
     .low .shead { min-height: 178px; gap: 18px; padding-bottom: 18px }
     .spic { inset: 0; clip-path: none } :global([dir="rtl"]) .spic { clip-path: none }
