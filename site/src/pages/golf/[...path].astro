@@ -1,0 +1,9 @@
+---
+import GolfView from "../../views/GolfView.astro";
+import { GOLF_PAGES, type GolfPage } from "../../lib/golf";
+export function getStaticPaths() {
+  return GOLF_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: GolfPage };
+---
+<GolfView lang="en" page={page} />

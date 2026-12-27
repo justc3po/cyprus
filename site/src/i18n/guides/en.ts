@@ -1,0 +1,63 @@
+// Guides, English (the source language): the texts of the list page and the words around an article. The articles
+// themselves are in src/data/guides/*.json. Common words (map, website, "Show photos", kinds of sources) come from the
+// golf dictionary (GO[lang].ui), so they are not repeated here.
+export type S = string;
+export interface QA { q: S; a: S }
+/** A section of the running text: paragraphs, a list, or terms with a short explanation each. */
+export interface Block { h: S; p?: S[]; ul?: S[]; dl?: { t: S; d: S }[] }
+export interface GuideText {
+  /** short name for the breadcrumbs and links */
+  crumb: S;
+  h1: S;
+  /** ≤ 60 characters */
+  seoTitle: S;
+  /** 70–160 characters */
+  desc: S;
+  /** one line for the card */
+  kicker: S;
+  lead: S;
+  /** the box beside the text: label and value */
+  facts: { k: S; v: S }[];
+  body: Block[];
+  itemsH: S;
+  itemsP: S;
+  /** by item id: a line under the name, paragraphs, short labels */
+  items: Record<S, { k: S; p: S[]; chips: S[] }>;
+  table?: { h: S; note: S; cols: S[]; rows: Record<S, S[]> };
+  after: Block[];
+  photosText: S;
+  posts: Record<S, S>;
+  faq: QA[];
+}
+export const guidesEn = {
+  nav: "Guides",
+  index: {
+    h1: "Cyprus guides",
+    seoTitle: "Cyprus guides: wine regions, hotels and more",
+    desc: "Longer reads about Cyprus with checked facts, maps, photos and links: the mountain vineyards of Pitsilia, luxury hotels by the sea and how to play golf.",
+    lead: "Longer reads for planning a trip: one subject at a time, with checked facts, places on the map and links to their pages.",
+    alt: "Stone houses of a mountain village among trees in Cyprus",
+  },
+  portal: {
+    d: (n: S) => `${n} longer reads: wine, hotels, golf`,
+    k: "Guides",
+    h: "One subject, told properly",
+    s: (_n: S) => "guides",
+    p: "Each guide takes one subject and answers what people ask before they go: what it is, where to go, what it costs and what to book ahead. The facts come from the sources listed at the end of the page.",
+    cta: "All guides",
+  },
+  ui: {
+    read: "Read the guide",
+    inShort: "In short",
+    onSite: "More on our site:",
+    page: (n: S) => `Our page: ${n}`,
+    photosH: "Photos on Instagram",
+    faqH: "Questions and answers",
+    sourcesNote: "The text is ours. The facts come from these sources:",
+    checked: (d: S) => `Facts checked on ${d}`,
+    photoBy: (a: S) => `Title photo: ${a} on Instagram`,
+    moreH: "More guides",
+    linkH: "Read more",
+  },
+};
+export type GuidesDict = typeof guidesEn;

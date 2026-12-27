@@ -245,6 +245,26 @@ export async function parksCard(p: import("./waterparks").ParkPage, lang: Lang) 
     : h("div", { gap: 28 }, stat(String(PARKS.length + LINKED.length), b.nav, BAND));
   return render(frame(lang, `${area ? nm(area, lang) : T[lang].country} · ${b.nav}`, c ? c.name : b.index.h1, c ? pat(c, lang).kicker : b.portal.h, bottom, dot));
 }
+/** Golf: the club's name and town, the price of 18 holes; the guide page and the section's front page have the count. */
+export async function golfCard(p: import("./golf").GolfPage, lang: Lang) {
+  const { GO, CLUBS, gt } = await import("./golf");
+  const { euro } = await import("./beachclubs");
+  const { BY_SLUG } = await import("./climate");
+  const b = GO[lang], c = p.kind === "c" ? p.c : null, area = c ? BY_SLUG.get(c.area) : undefined;
+  const dot = c ? placeNear(c.lat, c.lng) : undefined;
+  const price = c?.fee ? (c.fee.low === c.fee.high ? euro(lang, c.fee.low) : `${euro(lang, c.fee.low)}–${euro(lang, c.fee.high)}`) : c?.from ? euro(lang, c.from.price) : "";
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(price ? [stat(price, c.fee ? b.index.cols.fee : b.index.cols2.from, BAND)] : []), ...(c.since ? [stat(String(c.since), b.ui.since, SEA)] : []))
+    : h("div", { gap: 28 }, stat(String(CLUBS.length), b.nav, BAND));
+  return render(frame(lang, `${area ? nm(area, lang) : T[lang].country} · ${b.nav}`, c ? c.name : p.kind === "guide" ? b.guide.h1 : b.index.h1, c ? gt(c, lang).kicker : b.portal.h, bottom, dot));
+}
+/** Guides: the article's title and its first two facts; the list has the count. */
+export async function guidesCard(p: import("./guides").GuidePage, lang: Lang) {
+  const { GD, GUIDES, gdt } = await import("./guides");
+  const b = GD[lang], g = p.kind === "g" ? p.g : null, x = g ? gdt(g, lang) : null;
+  const bottom = h("div", { gap: 28 }, stat(String(g ? g.items.length : GUIDES.length), x ? x.crumb : b.nav, BAND));
+  return render(frame(lang, `${T[lang].country} · ${b.nav}`, x ? x.h1 : b.index.h1, x ? x.kicker : b.portal.h, bottom));
+}
 export async function bikesCard(p: import("./bikes").BikePage, lang: Lang) {
   const { B, COMPANIES, inBTown, ct, bt, rlt } = await import("./bikes");
   const { BY_SLUG } = await import("./climate");

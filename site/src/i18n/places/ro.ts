@@ -390,6 +390,15 @@ export const placesRo = {
       photos: "Un reel cu satul și coasta lui.",
       posts: { "C5-PKFONu_1": "Satul de coastă Argaka de lângă Polis, de @chooseyourcyprus" },
     },
+    "anassa": {
+      name: "Anassa",
+      kicker: "Hotel de 5 stele ca un sat alb, la marginea peninsulei Akamas",
+      desc: "Un hotel de 5 stele la Neo Chorio, la cinci minute cu mașina de portul Latchi. Casele albe stau pe o pantă deasupra golfului Chrysochou, în jurul unei piețe cu propria capelă. Familia care deține Thanos Hotels l-a deschis în 1998 și a terminat de refăcut 76 dintre camerele, suitele și reședințele lui în 2026.",
+      find: ["Două piscine exterioare deasupra golfului", "Thalassa Spa, cu piscină interioară în stil roman și apă de mare", "Tenis, padel și squash", "Traseele din Akamas și Băile Afroditei, aproape"],
+      tip: "Hotelul e sezonier și ar trebui să se redeschidă pe la 19 martie 2027. Dacă nu ești cazat, îți poți face abonament lunar la spa; prețurile sunt pe pagina noastră despre el.",
+      photos: "Un scurt videoclip de la hotel și o fotografie aeriană a coastei Akamas.",
+      posts: { DghVBazMiTc: "Casele albe și marea la Anassa, de @travelseenofficial", DgzP97PhOBx: "Coasta Akamas văzută de sus, de @anassa_resort" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Restaurant cu pește și bar de plajă pe nisip, lângă Latchi",

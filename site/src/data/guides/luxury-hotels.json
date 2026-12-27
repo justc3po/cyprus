@@ -1,0 +1,2828 @@
+{
+ "slug": "luxury-hotels",
+ "section": "dp",
+ "tone": "aqua",
+ "art": [
+  "umbrella",
+  "waves",
+  "lounger"
+ ],
+ "cover": [
+  "guides",
+  "guides",
+  "anassa"
+ ],
+ "items": [
+  {
+   "id": "amara",
+   "name": "AMARA",
+   "ref": {
+    "kind": "dp",
+    "path": "amara"
+   },
+   "more": [
+    {
+     "kind": "spa",
+     "path": "limassol/amara-spa"
+    },
+    {
+     "kind": "food",
+     "path": "limassol/matsuhisa-limassol"
+    },
+    {
+     "kind": "food",
+     "path": "limassol/ristorante-locatelli"
+    },
+    {
+     "kind": "food",
+     "path": "limassol/beefbar-limassol"
+    }
+   ]
+  },
+  {
+   "id": "parklane",
+   "name": "Parklane",
+   "ref": {
+    "kind": "dp",
+    "path": "parklane"
+   },
+   "more": [
+    {
+     "kind": "spa",
+     "path": "limassol/kalloni-spa"
+    },
+    {
+     "kind": "food",
+     "path": "limassol/nammos-limassol"
+    },
+    {
+     "kind": "food",
+     "path": "limassol/lpm-limassol"
+    }
+   ]
+  },
+  {
+   "id": "amathus",
+   "name": "Amathus Beach Hotel",
+   "ref": {
+    "kind": "dp",
+    "path": "amathus-beach-hotel"
+   },
+   "more": [
+    {
+     "kind": "food",
+     "path": "limassol/limanaki"
+    },
+    {
+     "kind": "place",
+     "path": "amathus"
+    }
+   ]
+  },
+  {
+   "id": "elysium",
+   "name": "Elysium",
+   "ref": {
+    "kind": "dp",
+    "path": "elysium"
+   },
+   "more": [
+    {
+     "kind": "spa",
+     "path": "paphos/opium-health-spa"
+    },
+    {
+     "kind": "place",
+     "path": "tombs-of-the-kings"
+    }
+   ]
+  },
+  {
+   "id": "cap-st-georges",
+   "name": "Cap St Georges Hotel & Resort",
+   "ref": {
+    "kind": "dp",
+    "path": "cap-st-georges"
+   },
+   "more": [
+    {
+     "kind": "spa",
+     "path": "paphos/cleopatra-spa"
+    },
+    {
+     "kind": "golf",
+     "path": "the-range-cap-st-georges"
+    },
+    {
+     "kind": "beach",
+     "path": "paphos/kafizis-beach"
+    }
+   ]
+  },
+  {
+   "id": "anassa",
+   "name": "Anassa",
+   "ref": {
+    "kind": "place",
+    "path": "anassa"
+   },
+   "more": [
+    {
+     "kind": "spa",
+     "path": "latchi/thalassa-spa-anassa"
+    },
+    {
+     "kind": "beach",
+     "path": "latchi/halavron-beach"
+    },
+    {
+     "kind": "place",
+     "path": "baths-of-aphrodite"
+    }
+   ],
+   "site": "https://www.anassa.com/",
+   "cover": [
+    "guides",
+    "guides",
+    "anassa"
+   ]
+  }
+ ],
+ "links": [],
+ "posts": [
+  {
+   "id": "DYEmqngk7rX",
+   "by": "cg21_artoftravel",
+   "date": "2026-05-08",
+   "own": false,
+   "reel": false
+  },
+  {
+   "id": "DghVBazMiTc",
+   "by": "travelseenofficial",
+   "date": "2026-12-04",
+   "own": false,
+   "reel": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "own",
+   "name": "AMARA: hotel website",
+   "url": "https://www.amarahotel.com/",
+   "date": "2026-12"
+  },
+  {
+   "kind": "news",
+   "name": "Cyprus Mail: Parklane confirms year-round operations",
+   "url": "https://cyprus-mail.com/2026/07/09/parklane-a-luxury-collection-resort-spa-confirms-continued-year-round-operations-and-announces-exciting-winter-experiences",
+   "date": "2026-07-09"
+  },
+  {
+   "kind": "guide",
+   "name": "Michelin Guide: hotels in Cyprus",
+   "url": "https://guide.michelin.com/en/hotels-stays/cyprus",
+   "date": "2026-12"
+  },
+  {
+   "kind": "guide",
+   "name": "Forbes Travel Guide: Cyprus",
+   "url": "https://www.forbestravelguide.com/destinations/cyprus-cyprus",
+   "date": "2026"
+  },
+  {
+   "kind": "own",
+   "name": "Amathus Beach Hotel Limassol: hotel website",
+   "url": "https://www.amathuslimassol.com/",
+   "date": "2026-12"
+  },
+  {
+   "kind": "news",
+   "name": "CBN: Amathus Beach Hotel announces its renovation",
+   "url": "https://www.cbn.com.cy/article/137230/amathus-beach-hotel-announces-luxury-focused-renovation-for-the-new-year-photos",
+   "date": "2026-12-12"
+  },
+  {
+   "kind": "own",
+   "name": "Elysium: fact sheet 2026 (PDF)",
+   "url": "https://www.elysium-hotel.com/media/3pcnqrlv/elysium-fact-sheet-2026.pdf",
+   "date": "2026"
+  },
+  {
+   "kind": "own",
+   "name": "Cap St Georges: hotel website",
+   "url": "https://www.capstgeorges.com/",
+   "date": "2026-12"
+  },
+  {
+   "kind": "news",
+   "name": "blooloop: the water park at Cap St Georges",
+   "url": "https://blooloop.com/oveit-cap-st-georges/",
+   "date": "2026-11-19"
+  },
+  {
+   "kind": "own",
+   "name": "Anassa: hotel website",
+   "url": "https://www.anassa.com/",
+   "date": "2026-12"
+  },
+  {
+   "kind": "news",
+   "name": "CBN: the renovation of Anassa",
+   "url": "https://www.cbn.com.cy/article/127397",
+   "date": "2026"
+  },
+  {
+   "kind": "listing",
+   "name": "Wellbeing Escapes: Anassa, dates of the season",
+   "url": "https://www.wellbeingescapes.com/cyprus-retreats/anassa/296",
+   "date": "2026-12"
+  },
+  {
+   "kind": "news",
+   "name": "Cyprus Mail: Blue Flag beaches in Cyprus",
+   "url": "https://cyprus-mail.com/2026/07/17/46-beaches-two-marinas-currently-flying-blue-flag",
+   "date": "2026-07-17"
+  },
+  {
+   "kind": "instagram",
+   "name": "CG21: Luxury Cyprus Collection",
+   "url": "https://www.instagram.com/p/DYEmqngk7rX/",
+   "date": "2026-05-08"
+  }
+ ],
+ "date": "2026-12-27",
+ "checked": "2026-12-27",
+ "text": {
+  "en": {
+   "crumb": "Luxury hotels",
+   "h1": "Six luxury hotels on the coast of Cyprus",
+   "seoTitle": "Luxury hotels in Cyprus: six 5-star resorts compared",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges and Anassa compared: rooms, beaches, pools, children, day passes and which of them close in winter.",
+   "kicker": "What sets them apart, who they suit and which close in winter",
+   "lead": "AMARA, Parklane and Amathus stand on the coast east of Limassol, Elysium in Paphos, Cap St Georges near Pegeia and Anassa on the edge of Akamas. All six call themselves five-star and stand by the sea, but they suit different trips. We compare them by what you can check, without marks of our own.",
+   "facts": [
+    {
+     "k": "Closest to a town",
+     "v": "Elysium, 3 km from Paphos harbour"
+    },
+    {
+     "k": "Most rooms",
+     "v": "Elysium, 287 (Amathus gives no figure)"
+    },
+    {
+     "k": "Quietest place",
+     "v": "Anassa, on the edge of Akamas"
+    },
+    {
+     "k": "Closed in winter",
+     "v": "Anassa until about 19 March 2027; Amathus from 4 January to 21 March 2027"
+    },
+    {
+     "k": "Day pass by phone",
+     "v": "€60 to €95 at four of the six"
+    },
+    {
+     "k": "Michelin Key",
+     "v": "AMARA, one Key"
+    }
+   ],
+   "body": [
+    {
+     "h": "How to choose",
+     "dl": [
+      {
+       "t": "With small children",
+       "d": "Parklane has a children’s club with a castle and a splash park and takes babies from four months. Cap St Georges has a nursery from six months and its own water park from April to October."
+      },
+      {
+       "t": "For peace and nature",
+       "d": "Anassa is built like a white village above the bay, five minutes by car from Latchi harbour and close to the Akamas trails."
+      },
+      {
+       "t": "For food",
+       "d": "AMARA has Matsuhisa, Ristorante Locatelli and Beefbar in one building. Parklane has Nammos on the beach and La Petite Maison."
+      },
+      {
+       "t": "To see things without a car",
+       "d": "Elysium is beside the Tombs of the Kings, and a path along the sea leads from there to Paphos harbour."
+      },
+      {
+       "t": "For a spa weekend",
+       "d": "All six have a spa. The biggest are at AMARA, about 3,000 m², and at Cap St Georges, 2,585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Which hotels are open in winter",
+     "p": [
+      "Two of the six close for part of the winter of 2026/27. Anassa works by season: a tour operator gives the closed period as 8 November to 19 March. Amathus closes for renovation from 4 January to 21 March 2027. Its spa, gym and indoor pool stay open.",
+      "Parklane has confirmed that it works all year. At AMARA, Elysium and Cap St Georges we found no closing dates, and all three sell stays for the Christmas season. In the cooler months some outdoor pools and restaurants close anywhere, so ask what will be open on your dates."
+     ]
+    },
+    {
+     "h": "Awards and flags",
+     "p": [
+      "AMARA is the only hotel here with a Michelin Key, the Michelin Guide’s mark for hotels. It has one. Anassa and Parklane are in the guide without a Key. In the Forbes Travel Guide for 2026 both AMARA and Parklane are listed as Recommended.",
+      "Of the six hotel beaches, only the one at Cap St Georges, Kafizis, is on the 2026 Blue Flag lists we read. That is not a verdict on the water at the others: in Limassol the municipalities did not apply for flags in 2026."
+     ]
+    }
+   ],
+   "itemsH": "The six hotels",
+   "itemsP": "First the three east of Limassol, then the three on the west coast.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, 16 km from Limassol Castle",
+     "p": [
+      "Opened in 2019, with 207 rooms, and every one of them faces the sea. The main pool is a seawater infinity pool for adults only. In winter there is a heated 25-metre indoor pool.",
+      "Part of an ancient city wall is kept inside the spa, and the ruins of Amathus are close by. The children’s club takes ages 4 to 12."
+     ],
+     "chips": [
+      "207 rooms",
+      "Since 2019",
+      "Sandy beach",
+      "Day pass €95"
+     ]
+    },
+    "parklane": {
+     "k": "Luxury Collection resort, 17 km from Limassol Castle",
+     "p": [
+      "A large resort of 222 rooms, 34 suites and 18 villas with private pools, with gardens and about 300 metres of beach. There is a pool for adults, a seawater pool, an indoor pool and a splash park for children.",
+      "You can spend days here without leaving: tennis, padel, mini-football, a spa, several restaurants and even a small shopping village. A block of flats is planned in the grounds, so ask about building work when you book."
+     ],
+     "chips": [
+      "274 rooms",
+      "Since 2019",
+      "Open all year",
+      "Day pass €60"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, 13 km from Limassol Castle",
+     "p": [
+      "The oldest of the six, open since 1973 and run by the same hotel group as the Four Seasons next door. It has two beaches. The family one is shallow and sheltered by a pier, and there is a family pool with slides.",
+      "Two tombs of the ancient city of Amathus can be seen in the grounds. The hotel is closed for renovation from 4 January to 21 March 2027."
+     ],
+     "chips": [
+      "Since 1973",
+      "Two beaches",
+      "Slides for children",
+      "Day pass €60"
+     ]
+    },
+    "elysium": {
+     "k": "Paphos, 3 km from the harbour",
+     "p": [
+      "A hotel in gardens by the sea, with its own chapel, a small amphitheatre and a sheltered sandy cove. After a €10 million renovation it reopened in early 2025 with almost 50 new rooms and suites.",
+      "The Tombs of the Kings are next door, with a way in straight from the gardens. The children’s club is free, for ages 3 to 12, from April to October and in the holidays."
+     ],
+     "chips": [
+      "287 rooms",
+      "Sandy cove",
+      "Next to the Tombs of the Kings",
+      "Day pass €80"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, 20 km from Paphos harbour",
+     "p": [
+      "The newest of the six, open since May 2022, with 202 rooms and suites by the fishing harbour of Agios Georgios. Its bay of sand and pebbles, Kafizis, has a Blue Flag.",
+      "This is the one for people who like to be busy: a golf range, tennis, padel, football pitches and, since late summer 2026, a water park with a wave pool and seven slides. The water park works from April to October."
+     ],
+     "chips": [
+      "202 rooms",
+      "Since 2022",
+      "Water park",
+      "Golf range"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, 3 km from Latchi",
+     "p": [
+      "Open since 1998 and run by the family behind Thanos Hotels. White houses stand on a slope above Chrysochou Bay, around a square with its own chapel. In 2026 the hotel finished redoing 76 of its 166 rooms, suites and residences.",
+      "There are two outdoor pools, an indoor spa pool for adults, tennis and padel. Children are looked after from the age of four months, for a fee. Paphos airport is about an hour away."
+     ],
+     "chips": [
+      "166 rooms",
+      "Since 1998",
+      "Seasonal",
+      "By Akamas"
+     ]
+    }
+   },
+   "table": {
+    "h": "The hotels side by side",
+    "note": "Checked in December 2026. Driving times are our calculation without traffic. Day-pass prices were given to us by phone, for an adult and a child.",
+    "cols": [
+     "Hotel",
+     "Rooms",
+     "Opened",
+     "Winter 2026/27",
+     "Nearest airport",
+     "Day pass"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "No closing dates found",
+      "Larnaca, 45 min",
+      "€95 / €65"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Open all year",
+      "Larnaca, 45 min",
+      "€60 / €40"
+     ],
+     "amathus": [
+      "Not published",
+      "1973",
+      "Closed 4 January to 21 March",
+      "Larnaca, 48 min",
+      "€60 / €40"
+     ],
+     "elysium": [
+      "287",
+      "About 2002",
+      "No closing dates found",
+      "Paphos, 23 min",
+      "€80 / €60"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "No closing dates found",
+      "Paphos, 45 min",
+      "On request; sunbed €7.50"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Closed until about 19 March",
+      "Paphos, 1 h 7 min",
+      "None found; spa membership from €300 a month"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "A day at the hotel without a room",
+     "p": [
+      "You do not have to stay the night. AMARA, Parklane, Amathus and Elysium sell a day pass by phone, and our page for each hotel says what it covers. Amathus is closed from 4 January to 21 March 2027, so call before you plan a winter day there. At Cap St Georges only the price of a sunbed was given to us. The spas at Elysium, Parklane and Cap St Georges sell treatments to outside guests, and Anassa sells spa membership by the month."
+     ]
+    },
+    {
+     "h": "Before you book",
+     "ul": [
+      "Ask which pools are heated and open on your dates, especially from November to April.",
+      "If you want silence, ask about adults-only areas and building work nearby.",
+      "If you travel with children, ask about the age limits of the children’s club and what costs extra.",
+      "We found no fixed price list for 2027 at any of the six. Compare the price for your own dates on the hotel’s website."
+     ]
+    }
+   ],
+   "photosText": "The post that gave us the idea for this list, with a photo of each hotel, and a short video from Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Six luxury hotels in Cyprus, by @cg21_artoftravel",
+    "DghVBazMiTc": "White houses and the sea at Anassa, by @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Which luxury hotels in Cyprus are open all year?",
+     "a": "Of these six, Parklane has confirmed that it works all year. At AMARA, Elysium and Cap St Georges we found no closing dates for the winter of 2026/27. Anassa is seasonal, and Amathus is closed from 4 January to 21 March 2027."
+    },
+    {
+     "q": "Which of these hotels is best for children?",
+     "a": "Parklane has the largest children’s area, with a castle and a splash park. Cap St Georges has a water park from April to October, and Amathus has a pool with slides and a shallow beach."
+    },
+    {
+     "q": "Can I use the pool without staying at the hotel?",
+     "a": "Yes, at AMARA, Parklane, Amathus and Elysium. In December 2026 a day pass for an adult cost €60 to €95 by phone. Call first and ask what it covers on your date."
+    },
+    {
+     "q": "Which hotel in Cyprus has a Michelin Key?",
+     "a": "Of these six, only AMARA in Limassol. It has one Key in the 2026 selection."
+    },
+    {
+     "q": "Which of the six is closest to an airport?",
+     "a": "Elysium: about 23 minutes by car from Paphos airport. The three hotels near Limassol are about 45 minutes from Larnaca airport."
+    }
+   ]
+  },
+  "ru": {
+   "crumb": "Роскошные отели",
+   "h1": "Шесть роскошных отелей на побережье Кипра",
+   "seoTitle": "Роскошные отели Кипра: сравниваем шесть курортов 5*",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges и Anassa в сравнении: номера, пляжи, бассейны, дети, дневные пропуска и кто закрывается зимой.",
+   "kicker": "Чем они отличаются, кому подойдут и какие закрываются на зиму",
+   "lead": "AMARA, Parklane и Amathus стоят на берегу к востоку от Лимасола, Elysium — в Пафосе, Cap St Georges — рядом с Пейей, а Anassa — на краю Акамаса. Все шесть называют себя пятизвёздочными и стоят у моря, но подходят для разных поездок. Мы сравниваем их по тому, что можно проверить, и своих оценок не ставим.",
+   "facts": [
+    {
+     "k": "Ближе всех к городу",
+     "v": "Elysium, 3 км от гавани Пафоса"
+    },
+    {
+     "k": "Больше всего номеров",
+     "v": "Elysium, 287 (Amathus число не публикует)"
+    },
+    {
+     "k": "Самое тихое место",
+     "v": "Anassa, на краю Акамаса"
+    },
+    {
+     "k": "Закрыты зимой",
+     "v": "Anassa примерно до 19 марта 2027 года; Amathus с 4 января по 21 марта 2027 года"
+    },
+    {
+     "k": "Дневной пропуск, цена по телефону",
+     "v": "60–95 € в четырёх отелях из шести"
+    },
+    {
+     "k": "Ключ Michelin",
+     "v": "AMARA, один ключ"
+    }
+   ],
+   "body": [
+    {
+     "h": "Как выбрать",
+     "dl": [
+      {
+       "t": "С маленькими детьми",
+       "d": "В Parklane есть детский клуб с замком и водным городком, туда берут малышей с четырёх месяцев. В Cap St Georges есть ясли для детей с шести месяцев и собственный аквапарк, который работает с апреля по октябрь."
+      },
+      {
+       "t": "За тишиной и природой",
+       "d": "Anassa построен как белая деревня над заливом, в пяти минутах на машине от гавани Латчи и рядом с тропами Акамаса."
+      },
+      {
+       "t": "За едой",
+       "d": "В AMARA в одном здании собрались Matsuhisa, Ristorante Locatelli и Beefbar. В Parklane есть Nammos на пляже и La Petite Maison."
+      },
+      {
+       "t": "Чтобы гулять без машины",
+       "d": "Elysium стоит рядом с Гробницами царей, и оттуда вдоль моря идёт дорожка до гавани Пафоса."
+      },
+      {
+       "t": "За спа на выходные",
+       "d": "Спа есть во всех шести. Самые большие — в AMARA, около 3000 м², и в Cap St Georges, 2585 м²."
+      }
+     ]
+    },
+    {
+     "h": "Какие отели открыты зимой",
+     "p": [
+      "Два отеля из шести закрываются на часть зимы 2026/27. Anassa работает по сезонам: по данным туроператора, он закрыт с 8 ноября по 19 марта. Amathus закрывается на ремонт с 4 января по 21 марта 2027 года. Его спа, тренажёрный зал и крытый бассейн продолжат работать.",
+      "Parklane подтвердил, что работает круглый год. У AMARA, Elysium и Cap St Georges мы не нашли дат закрытия, и все три продают номера на рождественский сезон. В прохладные месяцы часть открытых бассейнов и ресторанов закрывается в любом отеле, поэтому спросите, что будет работать в ваши даты."
+     ]
+    },
+    {
+     "h": "Награды и флаги",
+     "p": [
+      "AMARA — единственный отель в этом списке с ключом Michelin, знаком, который гид Michelin даёт отелям. У него один ключ. Anassa и Parklane есть в гиде, но без ключа. В Forbes Travel Guide на 2026 год и AMARA, и Parklane отмечены как Recommended.",
+      "Из пляжей этих шести отелей в списках «Голубого флага» 2026 года, которые мы прочитали, есть только один — Kafizis у Cap St Georges. Это не приговор воде на остальных пляжах: в Лимасоле муниципалитеты в 2026 году не подавали заявок на флаги."
+     ]
+    }
+   ],
+   "itemsH": "Шесть отелей",
+   "itemsP": "Сначала три отеля к востоку от Лимасола, потом три на западном побережье.",
+   "items": {
+    "amara": {
+     "k": "Агиос-Тихонас, 16 км от Лимасольского замка",
+     "p": [
+      "Открылся в 2019 году. В нём 207 номеров, и каждый смотрит на море. Главный бассейн — инфинити с морской водой, только для взрослых. Зимой есть крытый 25-метровый бассейн с подогревом.",
+      "Внутри спа сохранили часть древней городской стены, а руины Амафунта совсем рядом. В детский клуб берут детей от 4 до 12 лет."
+     ],
+     "chips": [
+      "207 номеров",
+      "С 2019 года",
+      "Песчаный пляж",
+      "Дневной пропуск 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Курорт Luxury Collection, 17 км от Лимасольского замка",
+     "p": [
+      "Большой курорт: 222 номера, 34 сьюта и 18 вилл с собственными бассейнами, сады и около 300 метров пляжа. Есть бассейн для взрослых, бассейн с морской водой, крытый бассейн и водный городок для детей.",
+      "Здесь можно провести несколько дней, никуда не выезжая: теннис, падел, мини-футбол, спа, несколько ресторанов и даже небольшая торговая деревня. На территории планируют построить жилой дом, поэтому при бронировании спросите о стройке."
+     ],
+     "chips": [
+      "274 номера",
+      "С 2019 года",
+      "Открыт круглый год",
+      "Дневной пропуск 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Агиос-Тихонас, 13 км от Лимасольского замка",
+     "p": [
+      "Самый старый из шести: он открыт с 1973 года и им управляет та же компания, что и соседним Four Seasons. У него два пляжа. Семейный неглубокий и прикрыт пирсом, а ещё есть семейный бассейн с горками.",
+      "На территории можно увидеть две гробницы древнего города Амафунт. С 4 января по 21 марта 2027 года отель закрыт на ремонт."
+     ],
+     "chips": [
+      "С 1973 года",
+      "Два пляжа",
+      "Горки для детей",
+      "Дневной пропуск 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Пафос, 3 км от гавани",
+     "p": [
+      "Отель в садах у моря, с собственной часовней, маленьким амфитеатром и укрытой песчаной бухтой. После обновления за 10 млн евро он снова открылся в начале 2025 года, и в нём появилось почти 50 новых номеров и сьютов.",
+      "Гробницы царей — по соседству, и к ним есть вход прямо из садов. Детский клуб бесплатный, для детей от 3 до 12 лет, и работает с апреля по октябрь и в каникулы."
+     ],
+     "chips": [
+      "287 номеров",
+      "Песчаная бухта",
+      "Рядом с Гробницами царей",
+      "Дневной пропуск 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Пейя, 20 км от гавани Пафоса",
+     "p": [
+      "Самый новый из шести: открыт с мая 2022 года, 202 номера и сьюта у рыбацкой гавани Агиос-Георгиос. У его бухты Kafizis с песком и галькой есть «Голубой флаг».",
+      "Это отель для тех, кто не любит сидеть без дела: драйвинг-рейндж для гольфа, теннис, падел, футбольные поля, а с конца лета 2026 года ещё и аквапарк с бассейном с волнами и семью горками. Аквапарк работает с апреля по октябрь."
+     ],
+     "chips": [
+      "202 номера",
+      "С 2022 года",
+      "Аквапарк",
+      "Драйвинг-рейндж"
+     ]
+    },
+    "anassa": {
+     "k": "Нео-Хорио, 3 км от Латчи",
+     "p": [
+      "Открыт с 1998 года, им управляет семья, которой принадлежат Thanos Hotels. Белые дома стоят на склоне над заливом Хрисоху, вокруг площади с собственной часовней. В 2026 году отель закончил обновлять 76 из своих 166 номеров, сьютов и резиденций.",
+      "Здесь два открытых бассейна, крытый бассейн в спа для взрослых, теннис и падел. За детьми присматривают с четырёх месяцев, за отдельную плату. До аэропорта Пафоса около часа езды."
+     ],
+     "chips": [
+      "166 номеров",
+      "С 1998 года",
+      "Работает по сезонам",
+      "Рядом с Акамасом"
+     ]
+    }
+   },
+   "table": {
+    "h": "Отели в одной таблице",
+    "note": "Проверено в декабре 2026 года. Время в пути мы посчитали сами, без учёта пробок. Цены дневных пропусков нам назвали по телефону: для взрослого и для ребёнка.",
+    "cols": [
+     "Отель",
+     "Номера",
+     "Открылся",
+     "Зима 2026/27",
+     "Ближайший аэропорт",
+     "Дневной пропуск"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Дат закрытия не нашли",
+      "Ларнака, 45 мин",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Открыт круглый год",
+      "Ларнака, 45 мин",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Не опубликовано",
+      "1973",
+      "Закрыт с 4 января по 21 марта",
+      "Ларнака, 48 мин",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Около 2002",
+      "Дат закрытия не нашли",
+      "Пафос, 23 мин",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Дат закрытия не нашли",
+      "Пафос, 45 мин",
+      "По запросу; шезлонг 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Закрыт примерно до 19 марта",
+      "Пафос, 1 ч 7 мин",
+      "Не нашли; членство в спа от 300 € в месяц"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "День в отеле без номера",
+     "p": [
+      "Оставаться на ночь не обязательно. AMARA, Parklane, Amathus и Elysium продают дневной пропуск по телефону, а что в него входит, сказано на нашей странице каждого отеля. Amathus закрыт с 4 января по 21 марта 2027 года, поэтому позвоните, прежде чем планировать там зимний день. В Cap St Georges нам назвали только цену шезлонга. В спа отелей Elysium, Parklane и Cap St Georges гости со стороны могут купить процедуры, а Anassa продаёт членство в спа помесячно."
+     ]
+    },
+    {
+     "h": "Перед бронированием",
+     "ul": [
+      "Спросите, какие бассейны подогревают и какие открыты в ваши даты, особенно с ноября по апрель.",
+      "Если хотите тишины, узнайте о зонах только для взрослых и о стройках поблизости.",
+      "Если едете с детьми, спросите, какого возраста детей берут в детский клуб и за что нужно доплачивать.",
+      "Твёрдого прайс-листа на 2027 год мы не нашли ни у одного из шести. Сравните цены на свои даты на сайтах отелей."
+     ]
+    }
+   ],
+   "photosText": "Пост, который подсказал нам идею этого списка, с фото каждого отеля, и короткое видео из Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Шесть роскошных отелей Кипра, от @cg21_artoftravel",
+    "DghVBazMiTc": "Белые дома и море в Anassa, от @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Какие роскошные отели Кипра открыты круглый год?",
+     "a": "Из этих шести Parklane подтвердил, что работает круглый год. У AMARA, Elysium и Cap St Georges мы не нашли дат закрытия на зиму 2026/27. Anassa работает по сезонам, а Amathus закрыт с 4 января по 21 марта 2027 года."
+    },
+    {
+     "q": "Какой из этих отелей лучше для детей?",
+     "a": "В Parklane самая большая детская зона, с замком и водным городком. В Cap St Georges с апреля по октябрь работает аквапарк, а в Amathus есть бассейн с горками и неглубокий пляж."
+    },
+    {
+     "q": "Можно ли пользоваться бассейном, если не живёшь в отеле?",
+     "a": "Да, в AMARA, Parklane, Amathus и Elysium. В декабре 2026 года по телефону называли 60–95 € за дневной пропуск для взрослого. Сначала позвоните и спросите, что в него входит в ваш день."
+    },
+    {
+     "q": "У какого отеля на Кипре есть ключ Michelin?",
+     "a": "Из этих шести только у AMARA в Лимасоле. В подборке 2026 года у него один ключ."
+    },
+    {
+     "q": "Какой из шести отелей ближе всего к аэропорту?",
+     "a": "Elysium: около 23 минут на машине от аэропорта Пафоса. Три отеля у Лимасола — примерно в 45 минутах от аэропорта Ларнаки."
+    }
+   ]
+  },
+  "el": {
+   "crumb": "Πολυτελή ξενοδοχεία",
+   "h1": "Έξι πολυτελή ξενοδοχεία στις ακτές της Κύπρου",
+   "seoTitle": "Πολυτελή ξενοδοχεία Κύπρου: έξι 5 αστέρων σε σύγκριση",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges και Anassa: δωμάτια, παραλίες, πισίνες, παιδιά, ημερήσιο πάσο και ποια κλείνουν τον χειμώνα.",
+   "kicker": "Σε τι διαφέρουν, σε ποιον ταιριάζουν και ποια κλείνουν τον χειμώνα",
+   "lead": "Το AMARA, το Parklane και το Amathus βρίσκονται στην ακτή ανατολικά της Λεμεσού, το Elysium στην Πάφο, το Cap St Georges κοντά στην Πέγεια και το Anassa στην άκρη του Ακάμα. Και τα έξι δηλώνουν πεντάστερα και είναι δίπλα στη θάλασσα, αλλά ταιριάζουν σε διαφορετικά ταξίδια. Τα συγκρίνουμε με όσα μπορεί κανείς να ελέγξει, χωρίς δικούς μας βαθμούς.",
+   "facts": [
+    {
+     "k": "Πιο κοντά σε πόλη",
+     "v": "Elysium, 3 χλμ. από το λιμάνι της Πάφου"
+    },
+    {
+     "k": "Περισσότερα δωμάτια",
+     "v": "Elysium, 287 (το Amathus δεν δίνει αριθμό)"
+    },
+    {
+     "k": "Πιο ήσυχο μέρος",
+     "v": "Anassa, στην άκρη του Ακάμα"
+    },
+    {
+     "k": "Κλειστά τον χειμώνα",
+     "v": "Anassa έως περίπου τις 19 Μαρτίου 2027· Amathus από 4 Ιανουαρίου έως 21 Μαρτίου 2027"
+    },
+    {
+     "k": "Ημερήσιο πάσο, τιμή από το τηλέφωνο",
+     "v": "60 έως 95 € σε τέσσερα από τα έξι"
+    },
+    {
+     "k": "Κλειδί Michelin",
+     "v": "AMARA, ένα κλειδί"
+    }
+   ],
+   "body": [
+    {
+     "h": "Πώς να διαλέξετε",
+     "dl": [
+      {
+       "t": "Με μικρά παιδιά",
+       "d": "Το Parklane έχει παιδικό κλαμπ με κάστρο και splash park και δέχεται μωρά από τεσσάρων μηνών. Το Cap St Georges έχει βρεφικό σταθμό από έξι μηνών και δικό του υδάτινο πάρκο από τον Απρίλιο ως τον Οκτώβριο."
+      },
+      {
+       "t": "Για ησυχία και φύση",
+       "d": "Το Anassa είναι χτισμένο σαν λευκό χωριό πάνω από τον κόλπο, πέντε λεπτά με το αυτοκίνητο από το λιμανάκι του Λατσιού και κοντά στα μονοπάτια του Ακάμα."
+      },
+      {
+       "t": "Για το φαγητό",
+       "d": "Το AMARA έχει το Matsuhisa, το Ristorante Locatelli και το Beefbar στο ίδιο κτίριο. Το Parklane έχει το Nammos στην παραλία και το La Petite Maison."
+      },
+      {
+       "t": "Για βόλτες χωρίς αυτοκίνητο",
+       "d": "Το Elysium είναι δίπλα στους Τάφους των Βασιλέων, και από εκεί ένα μονοπάτι δίπλα στη θάλασσα φτάνει ως το λιμάνι της Πάφου."
+      },
+      {
+       "t": "Για Σαββατοκύριακο με σπα",
+       "d": "Και τα έξι έχουν σπα. Τα μεγαλύτερα είναι στο AMARA, περίπου 3.000 m², και στο Cap St Georges, 2.585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Ποια ξενοδοχεία είναι ανοιχτά τον χειμώνα",
+     "p": [
+      "Δύο από τα έξι κλείνουν για ένα μέρος του χειμώνα 2026/27. Το Anassa δουλεύει με σεζόν: ένας ταξιδιωτικός οργανισμός το δίνει κλειστό από 8 Νοεμβρίου έως 19 Μαρτίου. Το Amathus κλείνει για ανακαίνιση από 4 Ιανουαρίου έως 21 Μαρτίου 2027. Το σπα, το γυμναστήριο και η εσωτερική πισίνα του μένουν ανοιχτά.",
+      "Το Parklane έχει επιβεβαιώσει ότι λειτουργεί όλο τον χρόνο. Για το AMARA, το Elysium και το Cap St Georges δεν βρήκαμε ημερομηνίες κλεισίματος, και τα τρία πουλούν διαμονή για την περίοδο των Χριστουγέννων. Τους πιο δροσερούς μήνες κάποιες εξωτερικές πισίνες και κάποια εστιατόρια κλείνουν παντού, γι' αυτό ρωτήστε τι θα είναι ανοιχτό στις ημερομηνίες σας."
+     ]
+    },
+    {
+     "h": "Διακρίσεις και σημαίες",
+     "p": [
+      "Το AMARA είναι το μόνο ξενοδοχείο εδώ με Κλειδί Michelin, το σήμα του οδηγού Michelin για τα ξενοδοχεία. Έχει ένα. Το Anassa και το Parklane είναι στον οδηγό χωρίς Κλειδί. Στον Forbes Travel Guide για το 2026 το AMARA και το Parklane αναφέρονται και τα δύο ως Recommended.",
+      "Από τις παραλίες των έξι ξενοδοχείων, μόνο αυτή του Cap St Georges, η Kafizis, υπάρχει στις λίστες Γαλάζιας Σημαίας 2026 που διαβάσαμε. Αυτό δεν λέει κάτι για το νερό στις υπόλοιπες: στη Λεμεσό οι δήμοι δεν έκαναν αίτηση για σημαίες το 2026."
+     ]
+    }
+   ],
+   "itemsH": "Τα έξι ξενοδοχεία",
+   "itemsP": "Πρώτα τα τρία ανατολικά της Λεμεσού, μετά τα τρία στη δυτική ακτή.",
+   "items": {
+    "amara": {
+     "k": "Άγιος Τύχωνας, 16 χλμ. από το Κάστρο της Λεμεσού",
+     "p": [
+      "Άνοιξε το 2019, με 207 δωμάτια, και όλα βλέπουν στη θάλασσα. Η κεντρική πισίνα είναι infinity με θαλασσινό νερό, μόνο για ενήλικες. Τον χειμώνα υπάρχει θερμαινόμενη εσωτερική πισίνα 25 μέτρων.",
+      "Μέσα στο σπα διατηρείται ένα κομμάτι από αρχαίο τείχος της πόλης, και τα ερείπια της Αμαθούντας είναι κοντά. Το παιδικό κλαμπ δέχεται παιδιά 4 έως 12 ετών."
+     ],
+     "chips": [
+      "207 δωμάτια",
+      "Από το 2019",
+      "Αμμώδης παραλία",
+      "Ημερήσιο πάσο 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Θέρετρο Luxury Collection, 17 χλμ. από το Κάστρο της Λεμεσού",
+     "p": [
+      "Μεγάλο θέρετρο με 222 δωμάτια, 34 σουίτες και 18 βίλες με ιδιωτική πισίνα, με κήπους και περίπου 300 μέτρα παραλίας. Έχει πισίνα για ενήλικες, πισίνα με θαλασσινό νερό, εσωτερική πισίνα και splash park για τα παιδιά.",
+      "Μπορείτε να περάσετε μέρες εδώ χωρίς να βγείτε: τένις, padel, μίνι ποδόσφαιρο, σπα, αρκετά εστιατόρια, ακόμη και ένα μικρό εμπορικό χωριό. Στον χώρο του σχεδιάζεται πολυκατοικία, γι' αυτό ρωτήστε για οικοδομικές εργασίες όταν κλείνετε."
+     ],
+     "chips": [
+      "274 δωμάτια",
+      "Από το 2019",
+      "Ανοιχτό όλο τον χρόνο",
+      "Ημερήσιο πάσο 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Άγιος Τύχωνας, 13 χλμ. από το Κάστρο της Λεμεσού",
+     "p": [
+      "Το παλαιότερο από τα έξι: λειτουργεί από το 1973 και το διαχειρίζεται ο ίδιος ξενοδοχειακός όμιλος με το διπλανό Four Seasons. Έχει δύο παραλίες. Η οικογενειακή είναι ρηχή και την προστατεύει μια προβλήτα, και υπάρχει και οικογενειακή πισίνα με τσουλήθρες.",
+      "Στον χώρο του μπορείτε να δείτε δύο τάφους της αρχαίας Αμαθούντας. Το ξενοδοχείο είναι κλειστό για ανακαίνιση από 4 Ιανουαρίου έως 21 Μαρτίου 2027."
+     ],
+     "chips": [
+      "Από το 1973",
+      "Δύο παραλίες",
+      "Τσουλήθρες για παιδιά",
+      "Ημερήσιο πάσο 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Πάφος, 3 χλμ. από το λιμάνι",
+     "p": [
+      "Ξενοδοχείο μέσα σε κήπους δίπλα στη θάλασσα, με δικό του παρεκκλήσι, ένα μικρό αμφιθέατρο και έναν προστατευμένο αμμώδη όρμο. Μετά από ανακαίνιση 10 εκατ. ευρώ ξανάνοιξε στις αρχές του 2025 με σχεδόν 50 καινούρια δωμάτια και σουίτες.",
+      "Οι Τάφοι των Βασιλέων είναι ακριβώς δίπλα, με είσοδο κατευθείαν από τους κήπους. Το παιδικό κλαμπ είναι δωρεάν, για παιδιά 3 έως 12 ετών, από τον Απρίλιο ως τον Οκτώβριο και στις διακοπές."
+     ],
+     "chips": [
+      "287 δωμάτια",
+      "Αμμώδης όρμος",
+      "Δίπλα στους Τάφους των Βασιλέων",
+      "Ημερήσιο πάσο 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Πέγεια, 20 χλμ. από το λιμάνι της Πάφου",
+     "p": [
+      "Το νεότερο από τα έξι, ανοιχτό από τον Μάιο του 2022, με 202 δωμάτια και σουίτες δίπλα στο ψαρολίμανο του Αγίου Γεωργίου. Ο κόλπος του με άμμο και βότσαλο, η Kafizis, έχει Γαλάζια Σημαία.",
+      "Είναι για όσους θέλουν συνέχεια κάτι να κάνουν: driving range για γκολφ, τένις, padel, γήπεδα ποδοσφαίρου και, από τα τέλη του καλοκαιριού του 2026, ένα υδάτινο πάρκο με πισίνα με κύματα και επτά τσουλήθρες. Το υδάτινο πάρκο λειτουργεί από τον Απρίλιο ως τον Οκτώβριο."
+     ],
+     "chips": [
+      "202 δωμάτια",
+      "Από το 2022",
+      "Υδάτινο πάρκο",
+      "Driving range"
+     ]
+    },
+    "anassa": {
+     "k": "Νέο Χωριό, 3 χλμ. από το Λατσί",
+     "p": [
+      "Λειτουργεί από το 1998 και το διευθύνει η οικογένεια πίσω από την Thanos Hotels. Λευκά σπίτια στέκονται σε μια πλαγιά πάνω από τον κόλπο της Χρυσοχούς, γύρω από μια πλατεία με δικό της παρεκκλήσι. Το 2026 το ξενοδοχείο ολοκλήρωσε την ανανέωση 76 από τα 166 δωμάτια, σουίτες και κατοικίες του.",
+      "Έχει δύο εξωτερικές πισίνες, μια εσωτερική πισίνα σπα για ενήλικες, τένις και padel. Υπάρχει φύλαξη παιδιών από τεσσάρων μηνών, με χρέωση. Το αεροδρόμιο της Πάφου απέχει περίπου μία ώρα."
+     ],
+     "chips": [
+      "166 δωμάτια",
+      "Από το 1998",
+      "Εποχικό",
+      "Δίπλα στον Ακάμα"
+     ]
+    }
+   },
+   "table": {
+    "h": "Τα ξενοδοχεία δίπλα δίπλα",
+    "note": "Έλεγχος τον Δεκέμβριο του 2026. Οι χρόνοι οδήγησης είναι δικός μας υπολογισμός, χωρίς κίνηση. Τις τιμές για το ημερήσιο πάσο μάς τις έδωσαν τηλεφωνικά, για έναν ενήλικα και ένα παιδί.",
+    "cols": [
+     "Ξενοδοχείο",
+     "Δωμάτια",
+     "Άνοιξε",
+     "Χειμώνας 2026/27",
+     "Κοντινότερο αεροδρόμιο",
+     "Ημερήσιο πάσο"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Δεν βρήκαμε ημερομηνίες κλεισίματος",
+      "Λάρνακα, 45 λεπτά",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Ανοιχτό όλο τον χρόνο",
+      "Λάρνακα, 45 λεπτά",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Δεν δημοσιεύεται",
+      "1973",
+      "Κλειστό 4 Ιανουαρίου έως 21 Μαρτίου",
+      "Λάρνακα, 48 λεπτά",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Περίπου το 2002",
+      "Δεν βρήκαμε ημερομηνίες κλεισίματος",
+      "Πάφος, 23 λεπτά",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Δεν βρήκαμε ημερομηνίες κλεισίματος",
+      "Πάφος, 45 λεπτά",
+      "Κατόπιν ερώτησης· ξαπλώστρα 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Κλειστό έως περίπου τις 19 Μαρτίου",
+      "Πάφος, 1 ώρα και 7 λεπτά",
+      "Δεν βρήκαμε· συνδρομή σπα από 300 € τον μήνα"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Μια μέρα στο ξενοδοχείο χωρίς δωμάτιο",
+     "p": [
+      "Δεν χρειάζεται να μείνετε το βράδυ. Το AMARA, το Parklane, το Amathus και το Elysium πουλούν ημερήσιο πάσο τηλεφωνικά, και η σελίδα μας για κάθε ξενοδοχείο λέει τι καλύπτει. Το Amathus είναι κλειστό από τις 4 Ιανουαρίου έως τις 21 Μαρτίου 2027, γι' αυτό τηλεφωνήστε πριν κανονίσετε εκεί μια χειμωνιάτικη μέρα. Στο Cap St Georges μας έδωσαν μόνο την τιμή για μια ξαπλώστρα. Τα σπα στο Elysium, στο Parklane και στο Cap St Georges πουλούν θεραπείες και σε όσους δεν μένουν εκεί, και το Anassa πουλά συνδρομή στο σπα με τον μήνα."
+     ]
+    },
+    {
+     "h": "Πριν κλείσετε",
+     "ul": [
+      "Ρωτήστε ποιες πισίνες είναι θερμαινόμενες και ανοιχτές στις ημερομηνίες σας, ιδίως από τον Νοέμβριο ως τον Απρίλιο.",
+      "Αν θέλετε ησυχία, ρωτήστε για χώρους μόνο για ενήλικες και για οικοδομικές εργασίες κοντά.",
+      "Αν ταξιδεύετε με παιδιά, ρωτήστε για τα όρια ηλικίας του παιδικού κλαμπ και τι χρεώνεται επιπλέον.",
+      "Δεν βρήκαμε σταθερό τιμοκατάλογο για το 2027 σε κανένα από τα έξι. Συγκρίνετε την τιμή για τις δικές σας ημερομηνίες στον ιστότοπο του ξενοδοχείου."
+     ]
+    }
+   ],
+   "photosText": "Η ανάρτηση που μας έδωσε την ιδέα για αυτή τη λίστα, με μια φωτογραφία από κάθε ξενοδοχείο, και ένα σύντομο βίντεο από το Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Έξι πολυτελή ξενοδοχεία στην Κύπρο, από @cg21_artoftravel",
+    "DghVBazMiTc": "Λευκά σπίτια και θάλασσα στο Anassa, από @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Ποια πολυτελή ξενοδοχεία στην Κύπρο είναι ανοιχτά όλο τον χρόνο;",
+     "a": "Από αυτά τα έξι, το Parklane έχει επιβεβαιώσει ότι λειτουργεί όλο τον χρόνο. Για το AMARA, το Elysium και το Cap St Georges δεν βρήκαμε ημερομηνίες κλεισίματος για τον χειμώνα 2026/27. Το Anassa είναι εποχικό, και το Amathus είναι κλειστό από 4 Ιανουαρίου έως 21 Μαρτίου 2027."
+    },
+    {
+     "q": "Ποιο από αυτά τα ξενοδοχεία είναι καλύτερο για παιδιά;",
+     "a": "Το Parklane έχει τον μεγαλύτερο παιδικό χώρο, με κάστρο και splash park. Το Cap St Georges έχει υδάτινο πάρκο από τον Απρίλιο ως τον Οκτώβριο, και το Amathus έχει πισίνα με τσουλήθρες και ρηχή παραλία."
+    },
+    {
+     "q": "Μπορώ να πάω στην πισίνα χωρίς να μένω στο ξενοδοχείο;",
+     "a": "Ναι, στο AMARA, στο Parklane, στο Amathus και στο Elysium. Τον Δεκέμβριο του 2026 το ημερήσιο πάσο για ενήλικα κόστιζε 60 έως 95 €, όπως μας είπαν στο τηλέφωνο. Τηλεφωνήστε πρώτα και ρωτήστε τι καλύπτει τη μέρα που θέλετε."
+    },
+    {
+     "q": "Ποιο ξενοδοχείο στην Κύπρο έχει Κλειδί Michelin;",
+     "a": "Από αυτά τα έξι, μόνο το AMARA στη Λεμεσό. Έχει ένα Κλειδί στην επιλογή του 2026."
+    },
+    {
+     "q": "Ποιο από τα έξι είναι πιο κοντά σε αεροδρόμιο;",
+     "a": "Το Elysium: περίπου 23 λεπτά με το αυτοκίνητο από το αεροδρόμιο της Πάφου. Τα τρία ξενοδοχεία κοντά στη Λεμεσό απέχουν περίπου 45 λεπτά από το αεροδρόμιο της Λάρνακας."
+    }
+   ]
+  },
+  "he": {
+   "crumb": "מלונות יוקרה",
+   "h1": "שישה מלונות יוקרה על חופי קפריסין",
+   "seoTitle": "מלונות יוקרה בקפריסין: השוואה בין שישה מלונות 5 כוכבים",
+   "desc": "השוואה בין AMARA, Parklane, Amathus, Elysium, Cap St Georges ו־Anassa: חדרים, חופים, בריכות, ילדים, כרטיסים יומיים ומי מהם נסגר בחורף.",
+   "kicker": "במה הם שונים, למי הם מתאימים ומי מהם נסגר בחורף",
+   "lead": "AMARA, Parklane ו־Amathus נמצאים על החוף מזרחית ללימסול, Elysium בפאפוס, Cap St Georges ליד פגיה ו־Anassa בקצה אקמאס. כל השישה מגדירים את עצמם מלונות חמישה כוכבים ועומדים ליד הים, אבל הם מתאימים לחופשות שונות. אנחנו משווים ביניהם לפי מה שאפשר לבדוק, בלי ציונים משלנו.",
+   "facts": [
+    {
+     "k": "הקרוב ביותר לעיר",
+     "v": "Elysium, במרחק 3 ק״מ מנמל פאפוס"
+    },
+    {
+     "k": "הכי הרבה חדרים",
+     "v": "Elysium, עם 287 חדרים (Amathus לא מפרסם מספר)"
+    },
+    {
+     "k": "המקום השקט ביותר",
+     "v": "Anassa, בקצה אקמאס"
+    },
+    {
+     "k": "סגורים בחורף",
+     "v": "Anassa עד 19 במרץ 2027 לערך; Amathus מ־4 בינואר עד 21 במרץ 2027"
+    },
+    {
+     "k": "כרטיס יומי (בטלפון)",
+     "v": "€60 עד €95 בארבעה מתוך השישה"
+    },
+    {
+     "k": "מפתח מישלן",
+     "v": "AMARA, מפתח אחד"
+    }
+   ],
+   "body": [
+    {
+     "h": "איך לבחור",
+     "dl": [
+      {
+       "t": "עם ילדים קטנים",
+       "d": "ב־Parklane יש מועדון ילדים עם טירה ופארק מים קטן, והוא מקבל תינוקות מגיל ארבעה חודשים. ב־Cap St Georges יש פעוטון מגיל שישה חודשים, ומאפריל עד אוקטובר גם פארק מים משלו."
+      },
+      {
+       "t": "לשקט ולטבע",
+       "d": "Anassa בנוי כמו כפר לבן מעל המפרץ, חמש דקות ברכב מנמל לאצ'י וקרוב לשבילים של אקמאס."
+      },
+      {
+       "t": "בשביל האוכל",
+       "d": "ב־AMARA נמצאות Matsuhisa, Ristorante Locatelli ו־Beefbar בבניין אחד. ב־Parklane פועלות Nammos על החוף ו־La Petite Maison."
+      },
+      {
+       "t": "לטייל בלי רכב",
+       "d": "Elysium נמצא ליד קברי המלכים, ומשם יש שביל לאורך הים עד נמל פאפוס."
+      },
+      {
+       "t": "לסוף שבוע של ספא",
+       "d": "בכל השישה יש ספא. הגדולים ביותר הם ב־AMARA, בשטח של כ־3,000 מ״ר, וב־Cap St Georges, בשטח של 2,585 מ״ר."
+      }
+     ]
+    },
+    {
+     "h": "אילו מלונות פתוחים בחורף",
+     "p": [
+      "שניים מהשישה סגורים בחלק מחורף 2026/27. Anassa פועל לפי עונה: לפי חברת נסיעות אחת, הוא סגור מ־8 בנובמבר עד 19 במרץ. Amathus נסגר לשיפוץ מ־4 בינואר עד 21 במרץ 2027. הספא, חדר הכושר והבריכה המקורה שלו נשארים פתוחים.",
+      "Parklane אישר שהוא פועל כל השנה. ב־AMARA, ב־Elysium וב־Cap St Georges לא מצאנו תאריכי סגירה, ושלושתם מוכרים חופשות לתקופת חג המולד. בחודשים הקרירים חלק מהבריכות החיצוניות ומהמסעדות נסגרות בכל מלון, ולכן כדאי לשאול מה יהיה פתוח בתאריכים שלכם."
+     ]
+    },
+    {
+     "h": "פרסים ודגלים",
+     "p": [
+      "AMARA הוא המלון היחיד כאן עם מפתח מישלן, הסימן שמדריך מישלן מעניק למלונות. יש לו מפתח אחד. Anassa ו־Parklane מופיעים במדריך בלי מפתח. ב־Forbes Travel Guide לשנת 2026 מופיעים גם AMARA וגם Parklane בקטגוריה Recommended (מומלצים).",
+      "מבין ששת חופי המלונות, רק זה של Cap St Georges, שנקרא Kafizis, מופיע ברשימות הדגל הכחול של 2026 שקראנו. זה לא אומר דבר על איכות המים בחופים האחרים: בלימסול הרשויות המקומיות לא הגישו בקשה לדגלים ב־2026."
+     ]
+    }
+   ],
+   "itemsH": "ששת המלונות",
+   "itemsP": "קודם שלושת המלונות שמזרחית ללימסול, ואחריהם השלושה שבחוף המערבי.",
+   "items": {
+    "amara": {
+     "k": "אגיוס טיחונאס, 16 ק״מ מטירת לימסול",
+     "p": [
+      "נפתח ב־2019 עם 207 חדרים, וכולם פונים לים. הבריכה הראשית היא בריכת אינסוף של מי ים, למבוגרים בלבד. בחורף יש בריכה מקורה ומחוממת באורך 25 מטר.",
+      "בתוך הספא נשמר קטע של חומת עיר עתיקה, וחורבות אמתוס נמצאות קרוב. מועדון הילדים מיועד לגילי 4 עד 12."
+     ],
+     "chips": [
+      "207 חדרים",
+      "מאז 2019",
+      "חוף חולי",
+      "כרטיס יומי €95"
+     ]
+    },
+    "parklane": {
+     "k": "ריזורט של Luxury Collection, במרחק 17 ק״מ מטירת לימסול",
+     "p": [
+      "ריזורט גדול עם 222 חדרים, 34 סוויטות ו־18 וילות עם בריכות פרטיות, גנים וכ־300 מטר של חוף. יש בריכה למבוגרים, בריכת מי ים, בריכה מקורה ופארק מים קטן לילדים.",
+      "אפשר לבלות כאן ימים שלמים בלי לצאת: טניס, פאדל, מיני־כדורגל, ספא, כמה מסעדות ואפילו כפר קניות קטן. בשטח הריזורט מתוכנן בניין דירות, ולכן כדאי לשאול על עבודות בנייה כשמזמינים."
+     ],
+     "chips": [
+      "274 חדרים",
+      "מאז 2019",
+      "פתוח כל השנה",
+      "כרטיס יומי €60"
+     ]
+    },
+    "amathus": {
+     "k": "אגיוס טיחונאס, 13 ק״מ מטירת לימסול",
+     "p": [
+      "הוותיק מבין השישה: הוא פתוח מאז 1973 ומנוהל בידי אותה קבוצת מלונות כמו Four Seasons הסמוך. יש לו שני חופים. החוף למשפחות רדוד ומוגן על ידי מזח, ויש גם בריכת משפחות עם מגלשות.",
+      "בשטח המלון אפשר לראות שני קברים של העיר העתיקה אמתוס. המלון סגור לשיפוץ מ־4 בינואר עד 21 במרץ 2027."
+     ],
+     "chips": [
+      "מאז 1973",
+      "שני חופים",
+      "מגלשות לילדים",
+      "כרטיס יומי €60"
+     ]
+    },
+    "elysium": {
+     "k": "פאפוס, 3 ק״מ מהנמל",
+     "p": [
+      "מלון בתוך גנים ליד הים, עם קפלה משלו, אמפיתיאטרון קטן ומפרץ חולי מוגן. אחרי שיפוץ של €10 מיליון הוא נפתח מחדש בתחילת 2025, עם כמעט 50 חדרים וסוויטות חדשים.",
+      "קברי המלכים נמצאים ממש ליד, ואפשר להיכנס אליהם ישר מהגנים. מועדון הילדים בחינם, לגילי 3 עד 12, מאפריל עד אוקטובר ובחגים."
+     ],
+     "chips": [
+      "287 חדרים",
+      "מפרץ חולי",
+      "ליד קברי המלכים",
+      "כרטיס יומי €80"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "פגיה, 20 ק״מ מנמל פאפוס",
+     "p": [
+      "החדש מבין השישה, פתוח מאז מאי 2022, עם 202 חדרים וסוויטות ליד נמל הדייגים של אגיוס גאורגיוס. המפרץ שלו, Kafizis, עם חול וחלוקים, נושא דגל כחול.",
+      "זה המלון למי שאוהב להיות עסוק: מטווח גולף, טניס, פאדל, מגרשי כדורגל, ומאז סוף קיץ 2026 גם פארק מים עם בריכת גלים ושבע מגלשות. פארק המים פועל מאפריל עד אוקטובר."
+     ],
+     "chips": [
+      "202 חדרים",
+      "מאז 2022",
+      "פארק מים",
+      "מטווח גולף"
+     ]
+    },
+    "anassa": {
+     "k": "נאו חוריו, 3 ק״מ מלאצ'י",
+     "p": [
+      "פתוח מאז 1998 ומנוהל בידי המשפחה שעומדת מאחורי Thanos Hotels. בתים לבנים עומדים על מדרון מעל מפרץ חריסוחו, סביב כיכר עם קפלה משלה. ב־2026 סיים המלון לחדש 76 מתוך 166 החדרים, הסוויטות והרזידנסים שלו.",
+      "יש שתי בריכות חיצוניות, בריכת ספא מקורה למבוגרים, טניס ופאדל. יש השגחה על ילדים מגיל ארבעה חודשים, בתשלום. הנסיעה משדה התעופה פאפוס נמשכת בערך שעה."
+     ],
+     "chips": [
+      "166 חדרים",
+      "מאז 1998",
+      "עונתי",
+      "ליד אקמאס"
+     ]
+    }
+   },
+   "table": {
+    "h": "המלונות זה לצד זה",
+    "note": "נבדק בדצמבר 2026. זמני הנסיעה הם חישוב שלנו, בלי פקקים. מחירי הכרטיס היומי נמסרו לנו בטלפון, למבוגר ולילד.",
+    "cols": [
+     "מלון",
+     "חדרים",
+     "נפתח",
+     "חורף 2026/27",
+     "שדה התעופה הקרוב",
+     "כרטיס יומי"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "לא מצאנו תאריכי סגירה",
+      "לרנקה, 45 דק׳",
+      "€95 / €65"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "פתוח כל השנה",
+      "לרנקה, 45 דק׳",
+      "€60 / €40"
+     ],
+     "amathus": [
+      "לא פורסם",
+      "1973",
+      "סגור מ־4 בינואר עד 21 במרץ",
+      "לרנקה, 48 דק׳",
+      "€60 / €40"
+     ],
+     "elysium": [
+      "287",
+      "בסביבות 2002",
+      "לא מצאנו תאריכי סגירה",
+      "פאפוס, 23 דק׳",
+      "€80 / €60"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "לא מצאנו תאריכי סגירה",
+      "פאפוס, 45 דק׳",
+      "לפי בקשה; מיטת שיזוף €7.50"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "סגור עד 19 במרץ לערך",
+      "פאפוס, 1 ש׳ ו־7 דק׳",
+      "לא מצאנו; מנוי לספא מ־€300 לחודש"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "יום במלון בלי להזמין חדר",
+     "p": [
+      "לא חייבים להישאר ללילה. AMARA, Parklane, Amathus ו־Elysium מוכרים כרטיס יומי בטלפון, ובעמוד שלנו על כל מלון כתוב מה הוא כולל. Amathus סגור מ־4 בינואר עד 21 במרץ 2027, אז כדאי להתקשר לפני שמתכננים שם יום חורפי. ב־Cap St Georges נמסר לנו רק המחיר של מיטת שיזוף. בתי הספא של Elysium, של Parklane ושל Cap St Georges מוכרים טיפולים לאורחים מבחוץ, ו־Anassa מוכר מנוי חודשי לספא."
+     ]
+    },
+    {
+     "h": "לפני שמזמינים",
+     "ul": [
+      "שאלו אילו בריכות מחוממות ופתוחות בתאריכים שלכם, במיוחד מנובמבר עד אפריל.",
+      "אם אתם רוצים שקט, שאלו על אזורים למבוגרים בלבד ועל עבודות בנייה בסביבה.",
+      "אם אתם נוסעים עם ילדים, שאלו מה מגבלות הגיל במועדון הילדים ועל מה משלמים בנפרד.",
+      "לא מצאנו מחירון קבוע ל־2027 באף אחד מהשישה. השוו את המחיר לתאריכים שלכם באתר של המלון."
+     ]
+    }
+   ],
+   "photosText": "הפוסט שנתן לנו את הרעיון לרשימה הזו, עם תמונה של כל מלון, וסרטון קצר מ־Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "שישה מלונות יוקרה בקפריסין, מאת @cg21_artoftravel",
+    "DghVBazMiTc": "בתים לבנים והים ב־Anassa, מאת @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "אילו מלונות יוקרה בקפריסין פתוחים כל השנה?",
+     "a": "מבין השישה האלה, Parklane אישר שהוא פועל כל השנה. ב־AMARA, ב־Elysium וב־Cap St Georges לא מצאנו תאריכי סגירה לחורף 2026/27. Anassa עונתי, ו־Amathus סגור מ־4 בינואר עד 21 במרץ 2027."
+    },
+    {
+     "q": "איזה מהמלונות האלה הכי מתאים לילדים?",
+     "a": "ב־Parklane נמצא מתחם הילדים הגדול ביותר, עם טירה ופארק מים קטן. ב־Cap St Georges יש פארק מים מאפריל עד אוקטובר, וב־Amathus יש בריכה עם מגלשות וחוף רדוד."
+    },
+    {
+     "q": "אפשר להשתמש בבריכה בלי להתארח במלון?",
+     "a": "כן, ב־AMARA, ב־Parklane, ב־Amathus וב־Elysium. בדצמבר 2026 נמסרו לנו בטלפון מחירים של €60 עד €95 לכרטיס יומי למבוגר. כדאי להתקשר קודם ולשאול מה הוא כולל בתאריך שלכם."
+    },
+    {
+     "q": "לאיזה מלון בקפריסין יש מפתח מישלן?",
+     "a": "מבין השישה האלה, רק ל־AMARA בלימסול. יש לו מפתח אחד ברשימה של 2026."
+    },
+    {
+     "q": "איזה מהשישה הכי קרוב לשדה תעופה?",
+     "a": "Elysium: בערך 23 דקות ברכב משדה התעופה פאפוס. שלושת המלונות שליד לימסול נמצאים בערך 45 דקות משדה התעופה לרנקה."
+    }
+   ]
+  },
+  "pl": {
+   "crumb": "Luksusowe hotele",
+   "h1": "Sześć luksusowych hoteli na wybrzeżu Cypru",
+   "seoTitle": "Luksusowe hotele na Cyprze: porównanie sześciu hoteli 5*",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges i Anassa: porównujemy pokoje, plaże, baseny, atrakcje dla dzieci, karnety dzienne i zimowe przerwy.",
+   "kicker": "Czym się różnią, dla kogo są i które zamykają się na zimę",
+   "lead": "AMARA, Parklane i Amathus stoją na wybrzeżu na wschód od Limassolu, Elysium w Pafos, Cap St Georges koło Pegei, a Anassa na skraju Akamas. Wszystkie określają się jako pięciogwiazdkowe i stoją nad morzem, ale pasują do różnych wyjazdów. Porównujemy je według tego, co da się sprawdzić, i nie wystawiamy własnych ocen.",
+   "facts": [
+    {
+     "k": "Najbliżej miasta",
+     "v": "Elysium, 3 km od portu w Pafos"
+    },
+    {
+     "k": "Najwięcej pokoi",
+     "v": "Elysium, 287 (Amathus nie podaje liczby)"
+    },
+    {
+     "k": "Najspokojniejsze miejsce",
+     "v": "Anassa, na skraju Akamas"
+    },
+    {
+     "k": "Zamknięte zimą",
+     "v": "Anassa do około 19 marca 2027; Amathus od 4 stycznia do 21 marca 2027"
+    },
+    {
+     "k": "Karnet dzienny, cena przez telefon",
+     "v": "Od 60 do 95 € w czterech z sześciu"
+    },
+    {
+     "k": "Klucz Michelin",
+     "v": "AMARA, jeden Klucz"
+    }
+   ],
+   "body": [
+    {
+     "h": "Jak wybrać",
+     "dl": [
+      {
+       "t": "Z małymi dziećmi",
+       "d": "Parklane ma klub dla dzieci z zamkiem i wodnym placem zabaw i przyjmuje niemowlęta od czterech miesięcy. Cap St Georges ma żłobek dla dzieci od sześciu miesięcy, a od kwietnia do października własny park wodny."
+      },
+      {
+       "t": "Dla spokoju i przyrody",
+       "d": "Anassa jest zbudowana jak biała wioska nad zatoką, pięć minut samochodem od portu w Latchi i blisko szlaków Akamas."
+      },
+      {
+       "t": "Dla jedzenia",
+       "d": "AMARA ma w jednym budynku Matsuhisa, Ristorante Locatelli i Beefbar. W Parklane są Nammos na plaży i La Petite Maison."
+      },
+      {
+       "t": "Żeby zwiedzać bez samochodu",
+       "d": "Elysium stoi obok Grobów Królewskich, a stamtąd ścieżka wzdłuż morza prowadzi do portu w Pafos."
+      },
+      {
+       "t": "Na weekend w spa",
+       "d": "Spa jest we wszystkich sześciu. Największe mają AMARA, około 3000 m², i Cap St Georges, 2585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Które hotele działają zimą",
+     "p": [
+      "Dwa z sześciu zamykają się na część zimy 2026/27. Anassa działa sezonowo: według jednego z biur podróży przerwa trwa od 8 listopada do 19 marca. Amathus zamyka się z powodu remontu od 4 stycznia do 21 marca 2027 roku. Jego spa, siłownia i kryty basen pozostają czynne.",
+      "Parklane potwierdził, że działa przez cały rok. W przypadku hoteli AMARA, Elysium i Cap St Georges nie znaleźliśmy dat zamknięcia, a wszystkie trzy sprzedają pobyty na okres Bożego Narodzenia. W chłodniejszych miesiącach w każdym hotelu część basenów zewnętrznych i restauracji jest nieczynna, więc zapytaj, co będzie otwarte w twoim terminie."
+     ]
+    },
+    {
+     "h": "Wyróżnienia i flagi",
+     "p": [
+      "AMARA to jedyny hotel na tej liście z Kluczem Michelin, wyróżnieniem dla hoteli od Przewodnika Michelin. Ma jeden Klucz. Anassa i Parklane są w przewodniku bez Klucza. W Forbes Travel Guide na 2026 rok zarówno AMARA, jak i Parklane mają status Recommended (polecane).",
+      "Z sześciu hotelowych plaż na listach Błękitnej Flagi na 2026 rok, które przeczytaliśmy, jest tylko Kafizis przy Cap St Georges. To nie jest ocena wody przy pozostałych: w Limassolu gminy nie wystąpiły w 2026 roku o flagi."
+     ]
+    }
+   ],
+   "itemsH": "Sześć hoteli",
+   "itemsP": "Najpierw trzy na wschód od Limassolu, potem trzy na zachodnim wybrzeżu.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, 16 km od zamku w Limassolu",
+     "p": [
+      "Otwarta w 2019 roku, ma 207 pokoi i każdy z nich wychodzi na morze. Główny basen to basen infinity z wodą morską, tylko dla dorosłych. Zimą działa podgrzewany kryty basen o długości 25 metrów.",
+      "We wnętrzu spa zachowano fragment starożytnego muru miejskiego, a ruiny Amathus są tuż obok. Klub dla dzieci przyjmuje dzieci od 4 do 12 lat."
+     ],
+     "chips": [
+      "207 pokoi",
+      "Od 2019 roku",
+      "Piaszczysta plaża",
+      "Karnet dzienny 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Resort Luxury Collection, 17 km od zamku w Limassolu",
+     "p": [
+      "Duży resort, w którym są 222 pokoje, 34 apartamenty i 18 willi z prywatnymi basenami, a do tego ogrody i około 300 metrów plaży. Jest basen dla dorosłych, basen z wodą morską, basen kryty i wodny plac zabaw dla dzieci.",
+      "Można tu spędzić kilka dni bez wychodzenia: tenis, padel, minipiłka nożna, spa, kilka restauracji, a nawet mała wioska handlowa. Na terenie resortu planowany jest blok mieszkalny, więc przy rezerwacji zapytaj o prace budowlane."
+     ],
+     "chips": [
+      "274 pokoje",
+      "Od 2019 roku",
+      "Otwarty cały rok",
+      "Karnet dzienny 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, 13 km od zamku w Limassolu",
+     "p": [
+      "Najstarszy z całej szóstki, otwarty od 1973 roku i prowadzony przez tę samą grupę hotelową co sąsiedni Four Seasons. Ma dwie plaże. Rodzinna jest płytka i osłonięta pomostem, jest też basen rodzinny ze zjeżdżalniami.",
+      "Na terenie hotelu można zobaczyć dwa grobowce starożytnego miasta Amathus. Hotel jest zamknięty z powodu remontu od 4 stycznia do 21 marca 2027 roku."
+     ],
+     "chips": [
+      "Od 1973 roku",
+      "Dwie plaże",
+      "Zjeżdżalnie dla dzieci",
+      "Karnet dzienny 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Pafos, 3 km od portu",
+     "p": [
+      "Hotel w ogrodach nad morzem, z własną kaplicą, małym amfiteatrem i osłoniętą piaszczystą zatoczką. Po remoncie za 10 mln € otwarto go ponownie na początku 2025 roku, z prawie 50 nowymi pokojami i apartamentami.",
+      "Groby Królewskie są tuż obok, z wejściem prosto z hotelowych ogrodów. Klub dla dzieci w wieku od 3 do 12 lat jest bezpłatny i działa od kwietnia do października oraz w święta."
+     ],
+     "chips": [
+      "287 pokoi",
+      "Piaszczysta zatoczka",
+      "Obok Grobów Królewskich",
+      "Karnet dzienny 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, 20 km od portu w Pafos",
+     "p": [
+      "Najnowszy z całej szóstki, otwarty od maja 2022 roku, z 202 pokojami i apartamentami przy porcie rybackim Agios Georgios. Jego zatoka Kafizis, z piaskiem i kamykami, ma Błękitną Flagę.",
+      "To hotel dla tych, którzy lubią, gdy coś się dzieje: pole treningowe do golfa, tenis, padel, boiska do piłki nożnej, a od końca lata 2026 roku także park wodny z basenem z falami i siedmioma zjeżdżalniami. Park wodny działa od kwietnia do października."
+     ],
+     "chips": [
+      "202 pokoje",
+      "Od 2022 roku",
+      "Park wodny",
+      "Driving range"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, 3 km od Latchi",
+     "p": [
+      "Otwarta od 1998 roku i prowadzona przez rodzinę, do której należą Thanos Hotels. Białe domy stoją na zboczu nad zatoką Chrysochou, wokół placu z własną kaplicą. W 2026 roku hotel skończył odnawiać 76 ze 166 pokoi, apartamentów i rezydencji.",
+      "Są dwa baseny zewnętrzne, kryty basen w spa dla dorosłych, tenis i padel. Za opłatą hotel zapewnia opiekę nad dziećmi od czterech miesięcy. Z lotniska w Pafos jedzie się mniej więcej godzinę."
+     ],
+     "chips": [
+      "166 pokoi",
+      "Od 1998 roku",
+      "Sezonowy",
+      "Przy Akamas"
+     ]
+    }
+   },
+   "table": {
+    "h": "Porównanie hoteli",
+    "note": "Sprawdzone w grudniu 2026 roku. Czasy przejazdu to nasze obliczenia, bez korków. Ceny karnetów dziennych podano nam przez telefon, za osobę dorosłą i za dziecko.",
+    "cols": [
+     "Hotel",
+     "Pokoje",
+     "Otwarty",
+     "Zima 2026/27",
+     "Najbliższe lotnisko",
+     "Karnet dzienny"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Nie znaleźliśmy dat zamknięcia",
+      "Larnaka, 45 min",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Otwarty cały rok",
+      "Larnaka, 45 min",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Nie podano",
+      "1973",
+      "Zamknięty od 4 stycznia do 21 marca",
+      "Larnaka, 48 min",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Około 2002",
+      "Nie znaleźliśmy dat zamknięcia",
+      "Pafos, 23 min",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Nie znaleźliśmy dat zamknięcia",
+      "Pafos, 45 min",
+      "Na zapytanie; leżak 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Zamknięty do około 19 marca",
+      "Pafos, 1 godz. 7 min",
+      "Nie znaleźliśmy; członkostwo w spa od 300 € miesięcznie"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Dzień w hotelu bez noclegu",
+     "p": [
+      "Nie trzeba zostawać na noc. AMARA, Parklane, Amathus i Elysium sprzedają karnet dzienny przez telefon, a na naszej stronie o każdym z tych hoteli piszemy, co obejmuje. Amathus jest zamknięty od 4 stycznia do 21 marca 2027 roku, więc zadzwoń, zanim zaplanujesz tam zimowy dzień. W Cap St Georges podano nam tylko cenę leżaka. Spa w Elysium, Parklane i Cap St Georges sprzedają zabiegi gościom z zewnątrz, a Anassa sprzedaje miesięczne członkostwo w spa."
+     ]
+    },
+    {
+     "h": "Zanim zarezerwujesz",
+     "ul": [
+      "Zapytaj, które baseny są podgrzewane i otwarte w twoim terminie, zwłaszcza od listopada do kwietnia.",
+      "Jeśli zależy ci na ciszy, zapytaj o strefy tylko dla dorosłych i prace budowlane w okolicy.",
+      "Jeśli jedziesz z dziećmi, zapytaj o limity wieku w klubie dla dzieci i o to, co jest dodatkowo płatne.",
+      "W żadnym z sześciu hoteli nie znaleźliśmy stałego cennika na 2027 rok. Porównaj ceny w swoim terminie na stronie hotelu."
+     ]
+    }
+   ],
+   "photosText": "Post, od którego wziął się pomysł na tę listę, ze zdjęciem każdego hotelu, i krótki film z hotelu Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Sześć luksusowych hoteli na Cyprze – @cg21_artoftravel",
+    "DghVBazMiTc": "Białe domy i morze w hotelu Anassa – @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Które luksusowe hotele na Cyprze działają przez cały rok?",
+     "a": "Z tych sześciu Parklane potwierdził, że działa przez cały rok. W przypadku hoteli AMARA, Elysium i Cap St Georges nie znaleźliśmy dat zamknięcia na zimę 2026/27. Anassa działa sezonowo, a Amathus jest zamknięty od 4 stycznia do 21 marca 2027 roku."
+    },
+    {
+     "q": "Który z tych hoteli jest najlepszy dla dzieci?",
+     "a": "Największą strefę dla dzieci ma Parklane, z zamkiem i wodnym placem zabaw. Cap St Georges ma od kwietnia do października park wodny, a Amathus basen ze zjeżdżalniami i plażę z płytką wodą."
+    },
+    {
+     "q": "Czy można skorzystać z basenu bez noclegu w hotelu?",
+     "a": "Tak, w hotelach AMARA, Parklane, Amathus i Elysium. W grudniu 2026 roku karnet dzienny dla osoby dorosłej kosztował według informacji telefonicznej od 60 do 95 €. Najpierw zadzwoń i zapytaj, co obejmuje w wybranym dniu."
+    },
+    {
+     "q": "Który hotel na Cyprze ma Klucz Michelin?",
+     "a": "Z tych sześciu tylko AMARA w Limassolu. W edycji 2026 ma jeden Klucz."
+    },
+    {
+     "q": "Który z sześciu hoteli jest najbliżej lotniska?",
+     "a": "Elysium: około 23 minut samochodem od lotniska w Pafos. Trzy hotele koło Limassolu są około 45 minut od lotniska w Larnace."
+    }
+   ]
+  },
+  "de": {
+   "crumb": "Luxushotels",
+   "h1": "Sechs Luxushotels an der Küste Zyperns",
+   "seoTitle": "Luxushotels auf Zypern: sechs 5-Sterne-Resorts im Vergleich",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges und Anassa im Vergleich: Zimmer, Strände, Pools, Kinder, Day Passes und wer im Winter schließt.",
+   "kicker": "Was sie unterscheidet, zu wem sie passen und welche im Winter schließen",
+   "lead": "AMARA, Parklane und Amathus stehen an der Küste östlich von Limassol, Elysium in Paphos, Cap St Georges bei Pegeia und Anassa am Rand der Akamas-Halbinsel. Alle sechs nennen sich Fünf-Sterne-Hotels und liegen am Meer, aber sie passen zu unterschiedlichen Reisen. Wir vergleichen, was sich nachprüfen lässt, und vergeben keine eigenen Noten.",
+   "facts": [
+    {
+     "k": "Am nächsten an einer Stadt",
+     "v": "Elysium, 3 km vom Hafen von Paphos"
+    },
+    {
+     "k": "Die meisten Zimmer",
+     "v": "Elysium, 287 (Amathus nennt keine Zahl)"
+    },
+    {
+     "k": "Die ruhigste Lage",
+     "v": "Anassa, am Rand der Akamas-Halbinsel"
+    },
+    {
+     "k": "Im Winter geschlossen",
+     "v": "Anassa bis etwa 19. März 2027; Amathus vom 4. Januar bis 21. März 2027"
+    },
+    {
+     "k": "Day Pass laut Telefonauskunft",
+     "v": "60 bis 95 € in vier der sechs Hotels"
+    },
+    {
+     "k": "Michelin Key",
+     "v": "AMARA, ein Key"
+    }
+   ],
+   "body": [
+    {
+     "h": "Welches Hotel passt",
+     "dl": [
+      {
+       "t": "Mit kleinen Kindern",
+       "d": "Das Parklane hat einen Kinderclub mit Burg und Splash-Park und nimmt Babys ab vier Monaten auf. Das Cap St Georges hat eine Kinderkrippe ab sechs Monaten und von April bis Oktober einen eigenen Wasserpark."
+      },
+      {
+       "t": "Für Ruhe und Natur",
+       "d": "Das Anassa ist wie ein weißes Dorf über der Bucht gebaut, fünf Autominuten vom Hafen von Latchi und nah an den Wanderwegen von Akamas."
+      },
+      {
+       "t": "Wenn es ums Essen geht",
+       "d": "Das AMARA hat Matsuhisa, Ristorante Locatelli und Beefbar in einem Gebäude. Das Parklane hat Nammos am Strand und La Petite Maison."
+      },
+      {
+       "t": "Für Ausflüge ohne Auto",
+       "d": "Das Elysium liegt neben den Königsgräbern, und von dort führt ein Weg am Meer entlang zum Hafen von Paphos."
+      },
+      {
+       "t": "Für ein Spa-Wochenende",
+       "d": "Alle sechs haben ein Spa. Die größten sind im AMARA mit etwa 3.000 m² und im Cap St Georges mit 2.585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Welche Hotels im Winter geöffnet haben",
+     "p": [
+      "Zwei der sechs schließen für einen Teil des Winters 2026/27. Das Anassa ist ein Saisonhotel: Ein Reiseveranstalter nennt als Schließzeit den 8. November bis 19. März. Das Amathus schließt vom 4. Januar bis 21. März 2027 für eine Renovierung. Spa, Fitnessraum und Hallenbad bleiben dort geöffnet.",
+      "Das Parklane hat bestätigt, dass es das ganze Jahr geöffnet ist. Bei AMARA, Elysium und Cap St Georges haben wir keine Schließzeiten gefunden, und alle drei verkaufen Aufenthalte über die Weihnachtszeit. In den kühleren Monaten sind überall einige Außenpools und Restaurants geschlossen, also nachfragen, was im eigenen Reisezeitraum geöffnet ist."
+     ]
+    },
+    {
+     "h": "Auszeichnungen und Blaue Flagge",
+     "p": [
+      "Das AMARA ist das einzige Hotel hier mit einem Michelin Key, der Hotelauszeichnung des Guide Michelin. Es hat einen Key. Anassa und Parklane stehen ohne Key im Guide. Im Forbes Travel Guide für 2026 sind sowohl AMARA als auch Parklane als „Recommended“ aufgeführt.",
+      "Von den sechs Hotelstränden steht nur der des Cap St Georges, Kafizis, auf den Listen der Blauen Flagge für 2026, die wir gelesen haben. Das ist kein Urteil über das Wasser an den anderen Stränden: In Limassol haben sich die Gemeinden 2026 nicht um die Flagge beworben."
+     ]
+    }
+   ],
+   "itemsH": "Die sechs Hotels",
+   "itemsP": "Zuerst die drei östlich von Limassol, dann die drei an der Westküste.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, 16 km von der Burg von Limassol",
+     "p": [
+      "2019 eröffnet, mit 207 Zimmern, die alle zum Meer hin liegen. Der Hauptpool ist ein Infinity-Pool mit Meerwasser nur für Erwachsene. Im Winter gibt es ein beheiztes Hallenbad von 25 Metern Länge.",
+      "Im Spa ist ein Teil einer antiken Stadtmauer erhalten, und die Ruinen von Amathus liegen in der Nähe. Der Kinderclub nimmt Kinder von 4 bis 12 Jahren auf."
+     ],
+     "chips": [
+      "207 Zimmer",
+      "Seit 2019",
+      "Sandstrand",
+      "Day Pass 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Resort der Luxury Collection, 17 km von der Burg von Limassol",
+     "p": [
+      "Ein großes Resort mit 222 Zimmern, 34 Suiten und 18 Villen mit eigenem Pool, dazu Gärten und etwa 300 Meter Strand. Es gibt einen Pool für Erwachsene, einen Meerwasserpool, ein Hallenbad und einen Splash-Park für Kinder.",
+      "Hier kann man Tage verbringen, ohne das Gelände zu verlassen: Tennis, Padel, Minifußball, ein Spa, mehrere Restaurants und sogar ein kleines Einkaufsdorf. Auf dem Gelände ist ein Wohnblock geplant, also bei der Buchung nach Bauarbeiten fragen."
+     ],
+     "chips": [
+      "274 Zimmer",
+      "Seit 2019",
+      "Ganzjährig geöffnet",
+      "Day Pass 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, 13 km von der Burg von Limassol",
+     "p": [
+      "Das älteste der sechs, geöffnet seit 1973 und von derselben Hotelgruppe geführt wie das Four Seasons nebenan. Es hat zwei Strände. Der Familienstrand ist flach und durch einen Steg geschützt, und es gibt einen Familienpool mit Rutschen.",
+      "Auf dem Gelände sind zwei Gräber der antiken Stadt Amathus zu sehen. Vom 4. Januar bis 21. März 2027 ist das Hotel wegen Renovierung geschlossen."
+     ],
+     "chips": [
+      "Seit 1973",
+      "Zwei Strände",
+      "Rutschen für Kinder",
+      "Day Pass 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Paphos, 3 km vom Hafen",
+     "p": [
+      "Ein Hotel in Gärten am Meer, mit eigener Kapelle, einem kleinen Amphitheater und einer geschützten Sandbucht. Nach einer Renovierung für 10 Millionen € öffnete es Anfang 2025 wieder, mit fast 50 neuen Zimmern und Suiten.",
+      "Die Königsgräber liegen gleich nebenan, mit einem Zugang direkt aus den Gärten. Der Kinderclub ist kostenlos, für Kinder von 3 bis 12 Jahren, von April bis Oktober und in den Ferien."
+     ],
+     "chips": [
+      "287 Zimmer",
+      "Sandbucht",
+      "Neben den Königsgräbern",
+      "Day Pass 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, 20 km vom Hafen von Paphos",
+     "p": [
+      "Das neueste der sechs, geöffnet seit Mai 2022, mit 202 Zimmern und Suiten am Fischerhafen von Agios Georgios. Seine Bucht aus Sand und Kies, Kafizis, trägt die Blaue Flagge.",
+      "Hier ist richtig, wer gern etwas unternimmt: Es gibt eine Driving Range, Tennis, Padel, Fußballplätze und seit dem Spätsommer 2026 einen Wasserpark mit Wellenbad und sieben Rutschen. Der Wasserpark ist von April bis Oktober in Betrieb."
+     ],
+     "chips": [
+      "202 Zimmer",
+      "Seit 2022",
+      "Wasserpark",
+      "Driving Range"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, 3 km von Latchi",
+     "p": [
+      "Geöffnet seit 1998 und geführt von der Familie, die hinter Thanos Hotels steht. Weiße Häuser stehen an einem Hang über der Bucht von Chrysochou, rund um einen Platz mit eigener Kapelle. 2026 wurde das Hotel mit der Erneuerung von 76 seiner 166 Zimmer, Suiten und Residenzen fertig.",
+      "Es gibt zwei Außenpools, ein Spa-Hallenbad für Erwachsene, Tennis und Padel. Kinder werden gegen Gebühr ab einem Alter von vier Monaten betreut. Zum Flughafen Paphos fährt man etwa eine Stunde."
+     ],
+     "chips": [
+      "166 Zimmer",
+      "Seit 1998",
+      "Saisonhotel",
+      "Bei Akamas"
+     ]
+    }
+   },
+   "table": {
+    "h": "Die Hotels im Vergleich",
+    "note": "Stand: Dezember 2026. Die Fahrzeiten haben wir selbst berechnet, ohne Verkehr. Die Day-Pass-Preise haben uns die Hotels am Telefon genannt, für Erwachsene und für Kinder.",
+    "cols": [
+     "Hotel",
+     "Zimmer",
+     "Eröffnet",
+     "Winter 2026/27",
+     "Nächster Flughafen",
+     "Day Pass"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Keine Schließzeit gefunden",
+      "Larnaka, 45 Min.",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Ganzjährig geöffnet",
+      "Larnaka, 45 Min.",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Nicht veröffentlicht",
+      "1973",
+      "Geschlossen vom 4. Januar bis 21. März",
+      "Larnaka, 48 Min.",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Um 2002",
+      "Keine Schließzeit gefunden",
+      "Paphos, 23 Min.",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Keine Schließzeit gefunden",
+      "Paphos, 45 Min.",
+      "Auf Anfrage; Liege 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Geschlossen bis etwa 19. März",
+      "Paphos, 1 Std. 7 Min.",
+      "Keiner gefunden; Spa-Mitgliedschaft ab 300 € im Monat"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Ein Tag im Hotel ohne Zimmer",
+     "p": [
+      "Übernachten muss man dafür nicht. AMARA, Parklane, Amathus und Elysium verkaufen telefonisch einen Day Pass, und auf unserer Seite zu jedem dieser Hotels steht, was er umfasst. Das Amathus ist vom 4. Januar bis zum 21. März 2027 geschlossen, also erst anrufen und dann einen Wintertag dort planen. Beim Cap St Georges wurde uns nur der Preis für eine Liege genannt. Die Spas von Elysium, Parklane und Cap St Georges verkaufen Anwendungen auch an Gäste von außen, und das Anassa verkauft Spa-Mitgliedschaften monatsweise."
+     ]
+    },
+    {
+     "h": "Vor der Buchung",
+     "ul": [
+      "Fragen, welche Pools im eigenen Reisezeitraum beheizt und geöffnet sind, besonders von November bis April.",
+      "Wer Ruhe sucht, fragt nach Bereichen nur für Erwachsene und nach Bauarbeiten in der Nähe.",
+      "Wer mit Kindern reist, fragt nach den Altersgrenzen im Kinderclub und danach, was extra kostet.",
+      "Eine feste Preisliste für 2027 haben wir bei keinem der sechs gefunden. Am besten den Preis für die eigenen Reisedaten auf der Website des Hotels vergleichen."
+     ]
+    }
+   ],
+   "photosText": "Der Beitrag, der uns auf die Idee zu dieser Liste gebracht hat, mit einem Foto von jedem Hotel, und ein kurzes Video aus dem Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Sechs Luxushotels auf Zypern, von @cg21_artoftravel",
+    "DghVBazMiTc": "Weiße Häuser und das Meer im Anassa, von @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Welche Luxushotels auf Zypern haben das ganze Jahr geöffnet?",
+     "a": "Von diesen sechs hat das Parklane bestätigt, dass es das ganze Jahr geöffnet ist. Bei AMARA, Elysium und Cap St Georges haben wir für den Winter 2026/27 keine Schließzeiten gefunden. Das Anassa ist ein Saisonhotel, und das Amathus ist vom 4. Januar bis 21. März 2027 geschlossen."
+    },
+    {
+     "q": "Welches dieser Hotels ist am besten für Kinder?",
+     "a": "Das Parklane hat den größten Kinderbereich, mit Burg und Splash-Park. Das Cap St Georges hat von April bis Oktober einen Wasserpark, und das Amathus hat einen Pool mit Rutschen und einen flachen Strand."
+    },
+    {
+     "q": "Kann man den Pool nutzen, ohne im Hotel zu übernachten?",
+     "a": "Ja, bei AMARA, Parklane, Amathus und Elysium. Im Dezember 2026 kostete ein Day Pass für Erwachsene laut Telefonauskunft 60 bis 95 €. Vorher anrufen und fragen, was er am gewünschten Tag umfasst."
+    },
+    {
+     "q": "Welches Hotel auf Zypern hat einen Michelin Key?",
+     "a": "Von diesen sechs nur das AMARA in Limassol. Es hat einen Key in der Auswahl für 2026."
+    },
+    {
+     "q": "Welches der sechs liegt am nächsten an einem Flughafen?",
+     "a": "Das Elysium: etwa 23 Autominuten vom Flughafen Paphos. Die drei Hotels bei Limassol sind etwa 45 Minuten vom Flughafen Larnaka entfernt."
+    }
+   ]
+  },
+  "sv": {
+   "crumb": "Lyxhotell",
+   "h1": "Sex lyxhotell vid Cyperns kust",
+   "seoTitle": "Lyxhotell på Cypern: sex 5-stjärniga resorter jämförda",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges och Anassa jämförda: rum, stränder, pooler, barn, dagspass och vilka av dem som stänger på vintern.",
+   "kicker": "Vad som skiljer dem åt, vem de passar och vilka som stänger på vintern",
+   "lead": "AMARA, Parklane och Amathus ligger på kusten öster om Limassol, Elysium i Pafos, Cap St Georges nära Pegeia och Anassa i utkanten av Akamas. Alla sex kallar sig femstjärniga och ligger vid havet, men de passar olika sorters resor. Vi jämför dem efter det som går att kontrollera, utan egna betyg.",
+   "facts": [
+    {
+     "k": "Närmast en stad",
+     "v": "Elysium, 3 km från hamnen i Pafos"
+    },
+    {
+     "k": "Flest rum",
+     "v": "Elysium, 287 (Amathus anger ingen siffra)"
+    },
+    {
+     "k": "Lugnast läge",
+     "v": "Anassa, i utkanten av Akamas"
+    },
+    {
+     "k": "Stängt på vintern",
+     "v": "Anassa till ungefär den 19 mars 2027; Amathus från 4 januari till 21 mars 2027"
+    },
+    {
+     "k": "Dagspass per telefon",
+     "v": "60 till 95 € på fyra av de sex"
+    },
+    {
+     "k": "Michelin Key",
+     "v": "AMARA, en Key"
+    }
+   ],
+   "body": [
+    {
+     "h": "Så väljer du",
+     "dl": [
+      {
+       "t": "Med små barn",
+       "d": "Parklane har en barnklubb med ett slott och en plaskpark och tar emot bebisar från fyra månader. Cap St Georges har en avdelning för småbarn från sex månader och en egen vattenpark från april till oktober."
+      },
+      {
+       "t": "För lugn och natur",
+       "d": "Anassa är byggt som en vit by ovanför bukten, fem minuter med bil från hamnen i Latchi och nära lederna på Akamas."
+      },
+      {
+       "t": "För maten",
+       "d": "AMARA har Matsuhisa, Ristorante Locatelli och Beefbar i samma byggnad. Parklane har Nammos på stranden och La Petite Maison."
+      },
+      {
+       "t": "För att se sig om utan bil",
+       "d": "Elysium ligger intill Kungagravarna, och därifrån går en gångväg längs havet till hamnen i Pafos."
+      },
+      {
+       "t": "För en spahelg",
+       "d": "Alla sex har spa. De största finns på AMARA, ungefär 3 000 m², och på Cap St Georges, 2 585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Vilka hotell som har öppet på vintern",
+     "p": [
+      "Två av de sex stänger under en del av vintern 2026/27. Anassa har öppet säsongsvis: en researrangör anger att det är stängt från 8 november till 19 mars. Amathus stänger för renovering från 4 januari till 21 mars 2027. Spat, gymmet och inomhuspoolen håller öppet.",
+      "Parklane har bekräftat att det har öppet hela året. För AMARA, Elysium och Cap St Georges hittade vi inga datum då de stänger, och alla tre säljer vistelser under julen. Under de svalare månaderna stänger en del utomhuspooler och restauranger överallt, så fråga vad som är öppet när du ska dit."
+     ]
+    },
+    {
+     "h": "Utmärkelser och Blå flagg",
+     "p": [
+      "AMARA är det enda hotellet här med en Michelin Key, Guide Michelins utmärkelse för hotell. Det har en. Anassa och Parklane finns med i guiden utan Key. I Forbes Travel Guide för 2026 är både AMARA och Parklane listade som ”Recommended”.",
+      "Av de sex hotellstränderna är det bara den vid Cap St Georges, Kafizis, som finns med på de listor över Blå flagg för 2026 som vi har läst. Det säger inget om vattnet vid de andra: i Limassol ansökte kommunerna inte om någon flagg 2026."
+     ]
+    }
+   ],
+   "itemsH": "De sex hotellen",
+   "itemsP": "Först de tre öster om Limassol, sedan de tre på västkusten.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, 16 km från Limassols borg",
+     "p": [
+      "Öppnade 2019, med 207 rum som alla vetter mot havet. Huvudpoolen är en infinitypool med havsvatten bara för vuxna. På vintern finns en uppvärmd inomhuspool på 25 meter.",
+      "Inne i spat är en del av en antik stadsmur bevarad, och ruinerna av Amathus ligger i närheten. Barnklubben tar emot barn från 4 till 12 år."
+     ],
+     "chips": [
+      "207 rum",
+      "Sedan 2019",
+      "Sandstrand",
+      "Dagspass 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Resort i Luxury Collection, 17 km från Limassols borg",
+     "p": [
+      "Ett stort resort med 222 rum, 34 sviter och 18 villor med egen pool, med trädgårdar och ungefär 300 meter strand. Det finns en pool för vuxna, en pool med havsvatten, en inomhuspool och en plaskpark för barn.",
+      "Här kan du vara i flera dagar utan att lämna området: tennis, padel, minifotboll, spa, flera restauranger och till och med en liten shoppingby. Ett flerbostadshus planeras på området, så fråga om byggarbeten när du bokar."
+     ],
+     "chips": [
+      "274 rum",
+      "Sedan 2019",
+      "Öppet hela året",
+      "Dagspass 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, 13 km från Limassols borg",
+     "p": [
+      "Det äldsta av de sex, öppet sedan 1973 och drivet av samma hotellgrupp som Four Seasons intill. Det har två stränder. Familjestranden är grund och skyddad av en pir, och det finns en familjepool med rutschbanor.",
+      "På området kan du se två gravar från den antika staden Amathus. Hotellet är stängt för renovering från 4 januari till 21 mars 2027."
+     ],
+     "chips": [
+      "Sedan 1973",
+      "Två stränder",
+      "Rutschbanor för barn",
+      "Dagspass 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Pafos, 3 km från hamnen",
+     "p": [
+      "Ett hotell i trädgårdar vid havet, med eget kapell, en liten amfiteater och en skyddad sandvik. Efter en renovering för 10 miljoner € öppnade det igen i början av 2025, med nästan 50 nya rum och sviter.",
+      "Kungagravarna ligger alldeles intill, med en ingång direkt från trädgårdarna. Barnklubben är gratis, för barn från 3 till 12 år, från april till oktober och på loven."
+     ],
+     "chips": [
+      "287 rum",
+      "Sandvik",
+      "Intill Kungagravarna",
+      "Dagspass 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, 20 km från hamnen i Pafos",
+     "p": [
+      "Det nyaste av de sex, öppet sedan maj 2022, med 202 rum och sviter vid fiskehamnen i Agios Georgios. Dess vik med sand och småsten, Kafizis, har Blå flagg.",
+      "Det här är hotellet för den som gärna håller i gång: en driving range, tennis, padel, fotbollsplaner och sedan sensommaren 2026 en vattenpark med vågpool och sju rutschbanor. Vattenparken har öppet från april till oktober."
+     ],
+     "chips": [
+      "202 rum",
+      "Sedan 2022",
+      "Vattenpark",
+      "Driving range"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, 3 km från Latchi",
+     "p": [
+      "Öppet sedan 1998 och drivet av familjen bakom Thanos Hotels. Vita hus ligger på en sluttning ovanför Chrysochoubukten, kring ett torg med eget kapell. 2026 blev hotellet klart med att göra om 76 av sina 166 rum, sviter och residens.",
+      "Här finns två utomhuspooler, en inomhuspool i spat för vuxna, tennis och padel. Barn tas om hand från fyra månaders ålder, mot en avgift. Pafos flygplats ligger ungefär en timme bort."
+     ],
+     "chips": [
+      "166 rum",
+      "Sedan 1998",
+      "Säsongsöppet",
+      "Vid Akamas"
+     ]
+    }
+   },
+   "table": {
+    "h": "Hotellen sida vid sida",
+    "note": "Kontrollerat i december 2026. Körtiderna har vi räknat ut själva, utan trafik. Priserna på dagspass fick vi per telefon, för en vuxen och ett barn.",
+    "cols": [
+     "Hotell",
+     "Rum",
+     "Öppnade",
+     "Vintern 2026/27",
+     "Närmaste flygplats",
+     "Dagspass"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Inga stängningsdatum hittade",
+      "Larnaca, 45 min",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Öppet hela året",
+      "Larnaca, 45 min",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Inte publicerat",
+      "1973",
+      "Stängt från 4 januari till 21 mars",
+      "Larnaca, 48 min",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Omkring 2002",
+      "Inga stängningsdatum hittade",
+      "Pafos, 23 min",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Inga stängningsdatum hittade",
+      "Pafos, 45 min",
+      "På förfrågan; solsäng 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Stängt till ungefär den 19 mars",
+      "Pafos, 1 tim 7 min",
+      "Inget hittat; spamedlemskap från 300 € i månaden"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "En dag på hotellet utan rum",
+     "p": [
+      "Du behöver inte övernatta. AMARA, Parklane, Amathus och Elysium säljer dagspass per telefon, och på vår sida om varje hotell står det vad passet omfattar. Amathus är stängt från den 4 januari till den 21 mars 2027, så ring innan du planerar en vinterdag där. På Cap St Georges fick vi bara priset på en solsäng. Spaanläggningarna på Elysium, Parklane och Cap St Georges säljer behandlingar till utomstående, och Anassa säljer spamedlemskap månadsvis."
+     ]
+    },
+    {
+     "h": "Innan du bokar",
+     "ul": [
+      "Fråga vilka pooler som är uppvärmda och öppna när du ska dit, särskilt från november till april.",
+      "Vill du ha tyst omkring dig, fråga om områden bara för vuxna och om byggarbeten i närheten.",
+      "Reser du med barn, fråga om barnklubbens åldersgränser och vad som kostar extra.",
+      "Vi hittade ingen fast prislista för 2027 hos någon av de sex. Jämför priset för dina egna datum på hotellets webbplats."
+     ]
+    }
+   ],
+   "photosText": "Inlägget som gav oss idén till den här listan, med en bild på varje hotell, och en kort video från Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Sex lyxhotell på Cypern, av @cg21_artoftravel",
+    "DghVBazMiTc": "Vita hus och havet på Anassa, av @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Vilka lyxhotell på Cypern har öppet hela året?",
+     "a": "Av de här sex har Parklane bekräftat att det har öppet hela året. För AMARA, Elysium och Cap St Georges hittade vi inga stängningsdatum för vintern 2026/27. Anassa har bara öppet under säsongen, och Amathus är stängt från 4 januari till 21 mars 2027."
+    },
+    {
+     "q": "Vilket av hotellen är bäst för barn?",
+     "a": "Parklane har det största barnområdet, med ett slott och en plaskpark. Cap St Georges har en vattenpark från april till oktober, och Amathus har en pool med rutschbanor och en strand med grunt vatten."
+    },
+    {
+     "q": "Kan jag använda poolen utan att bo på hotellet?",
+     "a": "Ja, på AMARA, Parklane, Amathus och Elysium. I december 2026 kostade ett dagspass för en vuxen 60 till 95 € enligt hotellen per telefon. Ring först och fråga vad det omfattar den dag du vill komma."
+    },
+    {
+     "q": "Vilket hotell på Cypern har en Michelin Key?",
+     "a": "Av de här sex bara AMARA i Limassol. Det har en Key i 2026 års urval."
+    },
+    {
+     "q": "Vilket av de sex ligger närmast en flygplats?",
+     "a": "Elysium: ungefär 23 minuter med bil från Pafos flygplats. De tre hotellen nära Limassol ligger ungefär 45 minuter från Larnaca flygplats."
+    }
+   ]
+  },
+  "ro": {
+   "crumb": "Hoteluri de lux",
+   "h1": "Șase hoteluri de lux pe coasta Ciprului",
+   "seoTitle": "Hoteluri de lux în Cipru: șase de 5 stele, comparate",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges și Anassa, comparate: camere, plaje, piscine, copii, day pass și care dintre ele se închid iarna.",
+   "kicker": "Prin ce diferă, cui i se potrivesc și care se închid iarna",
+   "lead": "AMARA, Parklane și Amathus se află pe coasta de la est de Limassol, Elysium, în Paphos, Cap St Georges, lângă Pegeia, iar Anassa, la marginea peninsulei Akamas. Toate șase se prezintă drept hoteluri de cinci stele și sunt la mare, dar se potrivesc unor vacanțe diferite. Le comparăm după lucruri pe care le poți verifica, fără să le dăm note.",
+   "facts": [
+    {
+     "k": "Cel mai aproape de un oraș",
+     "v": "Elysium, la 3 km de portul Paphos"
+    },
+    {
+     "k": "Cele mai multe camere",
+     "v": "Elysium, 287 (Amathus nu dă un număr)"
+    },
+    {
+     "k": "Cel mai liniștit loc",
+     "v": "Anassa, la marginea peninsulei Akamas"
+    },
+    {
+     "k": "Închise iarna",
+     "v": "Anassa, până pe la 19 martie 2027; Amathus, între 4 ianuarie și 21 martie 2027"
+    },
+    {
+     "k": "Day pass la telefon",
+     "v": "60–95 € la patru dintre cele șase"
+    },
+    {
+     "k": "Cheie Michelin",
+     "v": "AMARA, o Cheie"
+    }
+   ],
+   "body": [
+    {
+     "h": "Cum alegi",
+     "dl": [
+      {
+       "t": "Cu copii mici",
+       "d": "Parklane are un club pentru copii cu castel și splash park și primește bebeluși de la patru luni. Cap St Georges are o creșă de la șase luni și propriul parc acvatic, din aprilie până în octombrie."
+      },
+      {
+       "t": "Pentru liniște și natură",
+       "d": "Anassa e construit ca un sat alb deasupra golfului, la cinci minute cu mașina de portul Latchi și aproape de traseele din Akamas."
+      },
+      {
+       "t": "Pentru mâncare",
+       "d": "AMARA are Matsuhisa, Ristorante Locatelli și Beefbar într-o singură clădire. Parklane are Nammos, pe plajă, și La Petite Maison."
+      },
+      {
+       "t": "Ca să vizitezi fără mașină",
+       "d": "Elysium e lângă Mormintele Regilor, iar de acolo o potecă pe malul mării duce până în portul Paphos."
+      },
+      {
+       "t": "Pentru un weekend la spa",
+       "d": "Toate șase au spa. Cele mai mari sunt la AMARA, circa 3.000 m², și la Cap St Georges, 2.585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Ce hoteluri sunt deschise iarna",
+     "p": [
+      "Două dintre cele șase se închid pentru o parte din iarna 2026/27. Anassa e un hotel sezonier: un turoperator dă ca perioadă de închidere 8 noiembrie–19 martie. Amathus se închide pentru renovare între 4 ianuarie și 21 martie 2027. Spa-ul, sala de fitness și piscina interioară rămân deschise.",
+      "Parklane a confirmat că e deschis tot anul. Pentru AMARA, Elysium și Cap St Georges nu am găsit date de închidere, iar toate trei vând sejururi de Crăciun. În lunile mai răcoroase, unele piscine exterioare și unele restaurante se închid peste tot, așa că întreabă ce va fi deschis la datele tale."
+     ]
+    },
+    {
+     "h": "Premii și steaguri",
+     "p": [
+      "AMARA e singurul dintre aceste hoteluri cu o Cheie Michelin, distincția Ghidului Michelin pentru hoteluri. Are una. Anassa și Parklane sunt în ghid, dar fără Cheie. În Forbes Travel Guide pentru 2026, AMARA și Parklane apar amândouă cu mențiunea „Recommended” (recomandat).",
+      "Dintre plajele celor șase hoteluri, doar cea de la Cap St Georges, Kafizis, apare pe listele Steagul Albastru din 2026 pe care le-am citit. Asta nu spune nimic despre apa de la celelalte: în Limassol, primăriile nu au cerut steaguri în 2026."
+     ]
+    }
+   ],
+   "itemsH": "Cele șase hoteluri",
+   "itemsP": "Întâi cele trei de la est de Limassol, apoi cele trei de pe coasta de vest.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, la 16 km de castelul din Limassol",
+     "p": [
+      "Deschis în 2019, cu 207 camere, toate cu vedere la mare. Piscina principală e una infinity, cu apă de mare, doar pentru adulți. Iarna există o piscină interioară încălzită, de 25 de metri.",
+      "O parte din zidul unei cetăți antice se păstrează în interiorul spa-ului, iar ruinele din Amathus sunt aproape. Clubul pentru copii primește copii între 4 și 12 ani."
+     ],
+     "chips": [
+      "207 camere",
+      "Din 2019",
+      "Plajă cu nisip",
+      "Day pass 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Resort din Luxury Collection, la 17 km de castelul din Limassol",
+     "p": [
+      "Un resort mare, cu 222 de camere, 34 de suite și 18 vile cu piscină privată, cu grădini și circa 300 de metri de plajă. Are o piscină pentru adulți, una cu apă de mare, una interioară și un splash park pentru copii.",
+      "Poți petrece zile întregi aici fără să ieși: tenis, padel, minifotbal, spa, mai multe restaurante și chiar un mic sat cu magazine. În incintă e planificat un bloc de apartamente, așa că întreabă de lucrări când rezervi."
+     ],
+     "chips": [
+      "274 de camere",
+      "Din 2019",
+      "Deschis tot anul",
+      "Day pass 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, la 13 km de castelul din Limassol",
+     "p": [
+      "Cel mai vechi dintre cele șase, deschis din 1973 și administrat de același grup hotelier ca Four Seasons de alături. Are două plaje. Cea pentru familii are apă mică și e ferită de un ponton, iar piscina de familie are tobogane.",
+      "Pe domeniul hotelului se văd două morminte ale cetății antice Amathus. Hotelul e închis pentru renovare între 4 ianuarie și 21 martie 2027."
+     ],
+     "chips": [
+      "Din 1973",
+      "Două plaje",
+      "Tobogane pentru copii",
+      "Day pass 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Paphos, la 3 km de port",
+     "p": [
+      "Un hotel între grădini, la mare, cu propria capelă, un mic amfiteatru și un golfuleț cu nisip, adăpostit. După o renovare de 10 milioane de euro, s-a redeschis la începutul lui 2025 cu aproape 50 de camere și suite noi.",
+      "Mormintele Regilor sunt chiar alături, cu intrare direct din grădini. Clubul pentru copii e gratuit, pentru vârste între 3 și 12 ani, din aprilie până în octombrie și în vacanțe."
+     ],
+     "chips": [
+      "287 de camere",
+      "Golfuleț cu nisip",
+      "Lângă Mormintele Regilor",
+      "Day pass 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, la 20 km de portul Paphos",
+     "p": [
+      "Cel mai nou dintre cele șase, deschis din mai 2022, cu 202 camere și suite lângă portul de pescari Agios Georgios. Golful lui cu nisip și pietricele, Kafizis, are Steagul Albastru.",
+      "E hotelul potrivit pentru cei cărora le place să fie mereu ocupați: driving range pentru golf, tenis, padel, terenuri de fotbal și, de la sfârșitul verii 2026, un parc acvatic cu piscină cu valuri și șapte tobogane. Parcul acvatic funcționează din aprilie până în octombrie."
+     ],
+     "chips": [
+      "202 camere",
+      "Din 2022",
+      "Parc acvatic",
+      "Driving range"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, la 3 km de Latchi",
+     "p": [
+      "Deschis din 1998 și condus de familia care deține Thanos Hotels. Casele albe stau pe o pantă deasupra golfului Chrysochou, în jurul unei piețe cu propria capelă. În 2026, hotelul a terminat de refăcut 76 dintre cele 166 de camere, suite și reședințe.",
+      "Are două piscine exterioare, o piscină interioară la spa, pentru adulți, tenis și padel. Copiii sunt supravegheați de la vârsta de patru luni, contra cost. Aeroportul din Paphos e la circa o oră."
+     ],
+     "chips": [
+      "166 de camere",
+      "Din 1998",
+      "Sezonier",
+      "Lângă Akamas"
+     ]
+    }
+   },
+   "table": {
+    "h": "Hotelurile, comparate",
+    "note": "Verificat în decembrie 2026. Duratele cu mașina sunt calculate de noi, fără trafic. Prețurile pentru day pass ne-au fost date la telefon, pentru un adult și pentru un copil.",
+    "cols": [
+     "Hotel",
+     "Camere",
+     "Deschis în",
+     "Iarna 2026/27",
+     "Cel mai apropiat aeroport",
+     "Day pass"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Nu am găsit date de închidere",
+      "Larnaca, 45 min",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Deschis tot anul",
+      "Larnaca, 45 min",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Nepublicat",
+      "1973",
+      "Închis 4 ianuarie–21 martie",
+      "Larnaca, 48 min",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Circa 2002",
+      "Nu am găsit date de închidere",
+      "Paphos, 23 min",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Nu am găsit date de închidere",
+      "Paphos, 45 min",
+      "La cerere; șezlong 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Închis până pe la 19 martie",
+      "Paphos, 1 h 7 min",
+      "Nu am găsit; abonament la spa de la 300 € pe lună"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "O zi la hotel, fără cazare",
+     "p": [
+      "Nu e nevoie să rămâi peste noapte. AMARA, Parklane, Amathus și Elysium vând day pass-uri la telefon, iar pagina noastră despre fiecare hotel spune ce include. Amathus e închis între 4 ianuarie și 21 martie 2027, așa că sună înainte să plănuiești acolo o zi de iarnă. La Cap St Georges ni s-a dat doar prețul unui șezlong. Spa-urile de la Elysium, Parklane și Cap St Georges vând tratamente și celor care nu sunt cazați, iar Anassa vinde abonament lunar la spa."
+     ]
+    },
+    {
+     "h": "Înainte să rezervi",
+     "ul": [
+      "Întreabă ce piscine sunt încălzite și deschise la datele tale, mai ales din noiembrie până în aprilie.",
+      "Dacă vrei liniște, întreabă de zonele doar pentru adulți și de lucrările din apropiere.",
+      "Dacă mergi cu copii, întreabă ce limite de vârstă are clubul pentru copii și ce se plătește separat.",
+      "Nu am găsit o listă de prețuri fixe pentru 2027 la niciunul dintre cele șase. Compară prețul pentru datele tale pe site-ul fiecărui hotel."
+     ]
+    }
+   ],
+   "photosText": "Postarea care ne-a dat ideea acestei liste, cu câte o fotografie de la fiecare hotel, și un scurt videoclip de la Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Șase hoteluri de lux din Cipru, de @cg21_artoftravel",
+    "DghVBazMiTc": "Casele albe și marea la Anassa, de @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Ce hoteluri de lux din Cipru sunt deschise tot anul?",
+     "a": "Dintre aceste șase hoteluri, Parklane a confirmat că e deschis tot anul. Pentru AMARA, Elysium și Cap St Georges nu am găsit date de închidere în iarna 2026/27. Anassa e sezonier, iar Amathus e închis între 4 ianuarie și 21 martie 2027."
+    },
+    {
+     "q": "Care dintre aceste hoteluri e cel mai bun pentru copii?",
+     "a": "Parklane are cea mai mare zonă pentru copii, cu castel și splash park. Cap St Georges are un parc acvatic din aprilie până în octombrie, iar Amathus, o piscină cu tobogane și o plajă cu apă mică."
+    },
+    {
+     "q": "Pot folosi piscina fără să fiu cazat la hotel?",
+     "a": "Da, la AMARA, Parklane, Amathus și Elysium. În decembrie 2026, un day pass pentru un adult costa 60–95 €, la telefon. Sună mai întâi și întreabă ce include în ziua ta."
+    },
+    {
+     "q": "Ce hotel din Cipru are o Cheie Michelin?",
+     "a": "Dintre aceste șase hoteluri, doar AMARA din Limassol. Are o Cheie în selecția din 2026."
+    },
+    {
+     "q": "Care dintre cele șase e cel mai aproape de un aeroport?",
+     "a": "Elysium: la circa 23 de minute cu mașina de aeroportul din Paphos. Cele trei hoteluri de lângă Limassol sunt la circa 45 de minute de aeroportul din Larnaca."
+    }
+   ]
+  },
+  "fr": {
+   "crumb": "Hôtels de luxe",
+   "h1": "Six hôtels de luxe sur la côte de Chypre",
+   "seoTitle": "Hôtels de luxe à Chypre : six resorts 5 étoiles comparés",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges et Anassa comparés : chambres, plages, piscines, enfants, day pass et ceux qui ferment en hiver.",
+   "kicker": "Ce qui les distingue, à qui ils conviennent et lesquels ferment en hiver",
+   "lead": "L'AMARA, le Parklane et l'Amathus se trouvent sur la côte à l'est de Limassol, l'Elysium à Paphos, le Cap St Georges près de Pegeia et l'Anassa en lisière de l'Akamas. Tous les six se disent cinq étoiles et sont au bord de la mer, mais ils ne conviennent pas aux mêmes voyages. Nous les comparons sur ce que vous pouvez vérifier, sans leur donner de note.",
+   "facts": [
+    {
+     "k": "Le plus proche d'une ville",
+     "v": "Elysium, à 3 km du port de Paphos"
+    },
+    {
+     "k": "Le plus de chambres",
+     "v": "Elysium, 287 (l'Amathus ne donne pas de chiffre)"
+    },
+    {
+     "k": "L'endroit le plus calme",
+     "v": "Anassa, en lisière de l'Akamas"
+    },
+    {
+     "k": "Fermés en hiver",
+     "v": "Anassa jusqu'au 19 mars 2027 environ ; Amathus du 4 janvier au 21 mars 2027"
+    },
+    {
+     "k": "Day pass par téléphone",
+     "v": "De 60 à 95 € dans quatre des six hôtels"
+    },
+    {
+     "k": "Clé Michelin",
+     "v": "AMARA, une Clé"
+    }
+   ],
+   "body": [
+    {
+     "h": "Comment choisir",
+     "dl": [
+      {
+       "t": "Avec de jeunes enfants",
+       "d": "Le Parklane a un club enfants avec un château et une aire de jeux d'eau, et accueille les bébés dès quatre mois. Le Cap St Georges a une crèche dès six mois et son propre parc aquatique, d'avril à octobre."
+      },
+      {
+       "t": "Pour le calme et la nature",
+       "d": "L'Anassa est construit comme un village blanc au-dessus de la baie, à cinq minutes en voiture du port de Latchi et tout près des sentiers de l'Akamas."
+      },
+      {
+       "t": "Pour bien manger",
+       "d": "L'AMARA réunit Matsuhisa, Ristorante Locatelli et Beefbar dans un seul bâtiment. Le Parklane a Nammos sur la plage et La Petite Maison."
+      },
+      {
+       "t": "Pour visiter sans voiture",
+       "d": "L'Elysium est à côté des Tombeaux des Rois, et de là un sentier le long de la mer mène au port de Paphos."
+      },
+      {
+       "t": "Pour un week-end spa",
+       "d": "Tous les six ont un spa. Les plus grands sont ceux de l'AMARA, environ 3 000 m², et du Cap St Georges, 2 585 m²."
+      }
+     ]
+    },
+    {
+     "h": "Quels hôtels sont ouverts en hiver",
+     "p": [
+      "Deux des six hôtels ferment pendant une partie de l'hiver 2026/27. L'Anassa fonctionne par saison : un tour-opérateur indique une fermeture du 8 novembre au 19 mars. L'Amathus ferme pour rénovation du 4 janvier au 21 mars 2027. Son spa, sa salle de sport et sa piscine couverte restent ouverts.",
+      "Le Parklane a confirmé qu'il est ouvert toute l'année. Pour l'AMARA, l'Elysium et le Cap St Georges, nous n'avons trouvé aucune date de fermeture, et tous les trois vendent des séjours pour la période de Noël. Pendant les mois plus frais, certaines piscines extérieures et certains restaurants ferment partout : demandez ce qui sera ouvert à vos dates."
+     ]
+    },
+    {
+     "h": "Distinctions et pavillons",
+     "p": [
+      "L'AMARA est le seul de ces hôtels à avoir une Clé Michelin, la distinction du Guide Michelin pour les hôtels. Il en a une. L'Anassa et le Parklane figurent dans le guide, sans Clé. Dans le Forbes Travel Guide 2026, l'AMARA et le Parklane sont tous deux classés « Recommended » (recommandé).",
+      "Parmi les plages des six hôtels, seule celle du Cap St Georges, Kafizis, figure sur les listes Pavillon bleu 2026 que nous avons lues. Cela ne dit rien de la qualité de l'eau devant les autres : à Limassol, les municipalités n'ont pas demandé de pavillon en 2026."
+     ]
+    }
+   ],
+   "itemsH": "Les six hôtels",
+   "itemsP": "D'abord les trois à l'est de Limassol, puis les trois de la côte ouest.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, à 16 km du château de Limassol",
+     "p": [
+      "Ouvert en 2019, avec 207 chambres qui donnent toutes sur la mer. La piscine principale est une piscine à débordement d'eau de mer, réservée aux adultes. En hiver, il y a une piscine couverte chauffée de 25 mètres.",
+      "Un pan de muraille antique est conservé à l'intérieur du spa, et les ruines d'Amathonte sont toutes proches. Le club enfants accueille les 4 à 12 ans."
+     ],
+     "chips": [
+      "207 chambres",
+      "Depuis 2019",
+      "Plage de sable",
+      "Day pass 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Resort Luxury Collection, à 17 km du château de Limassol",
+     "p": [
+      "Un grand resort de 222 chambres, 34 suites et 18 villas avec piscine privée, entouré de jardins, avec environ 300 mètres de plage. Il y a une piscine pour adultes, une piscine d'eau de mer, une piscine couverte et une aire de jeux d'eau pour les enfants.",
+      "On peut y passer des jours sans sortir : tennis, padel, mini-foot, spa, plusieurs restaurants et même un petit village de boutiques. Un immeuble d'appartements est prévu dans le domaine : renseignez-vous sur les travaux au moment de réserver."
+     ],
+     "chips": [
+      "274 chambres",
+      "Depuis 2019",
+      "Ouvert toute l'année",
+      "Day pass 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, à 13 km du château de Limassol",
+     "p": [
+      "Le plus ancien des six, ouvert depuis 1973 et géré par le même groupe hôtelier que le Four Seasons voisin. Il a deux plages. Celle des familles est peu profonde et abritée par une jetée, et il y a une piscine familiale à toboggans.",
+      "Deux tombes de la cité antique d'Amathonte se voient dans le domaine. L'hôtel est fermé pour rénovation du 4 janvier au 21 mars 2027."
+     ],
+     "chips": [
+      "Depuis 1973",
+      "Deux plages",
+      "Toboggans pour enfants",
+      "Day pass 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Paphos, à 3 km du port",
+     "p": [
+      "Un hôtel au milieu de jardins, au bord de la mer, avec sa propre chapelle, un petit amphithéâtre et une crique de sable abritée. Après une rénovation de 10 millions d'euros, il a rouvert début 2025 avec près de 50 nouvelles chambres et suites.",
+      "Les Tombeaux des Rois sont juste à côté, et on y entre directement depuis les jardins. Le club enfants est gratuit, pour les 3 à 12 ans, d'avril à octobre et pendant les vacances."
+     ],
+     "chips": [
+      "287 chambres",
+      "Crique de sable",
+      "À côté des Tombeaux des Rois",
+      "Day pass 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, à 20 km du port de Paphos",
+     "p": [
+      "Le plus récent des six, ouvert depuis mai 2022, avec 202 chambres et suites près du port de pêche d'Agios Georgios. Sa baie de sable et de galets, Kafizis, a le Pavillon bleu.",
+      "C'est l'hôtel de ceux qui aiment bouger : un practice de golf, du tennis, du padel, des terrains de football et, depuis la fin de l'été 2026, un parc aquatique avec une piscine à vagues et sept toboggans. Le parc aquatique fonctionne d'avril à octobre."
+     ],
+     "chips": [
+      "202 chambres",
+      "Depuis 2022",
+      "Parc aquatique",
+      "Practice de golf"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, à 3 km de Latchi",
+     "p": [
+      "Ouvert depuis 1998 et géré par la famille propriétaire de Thanos Hotels. Ses maisons blanches s'étagent sur une pente au-dessus de la baie de Chrysochou, autour d'une place avec sa propre chapelle. En 2026, l'hôtel a fini de refaire 76 de ses 166 chambres, suites et résidences.",
+      "Il y a deux piscines extérieures, une piscine couverte au spa pour les adultes, du tennis et du padel. Les enfants sont gardés dès l'âge de quatre mois, contre supplément. L'aéroport de Paphos est à environ une heure."
+     ],
+     "chips": [
+      "166 chambres",
+      "Depuis 1998",
+      "Saisonnier",
+      "Près de l'Akamas"
+     ]
+    }
+   },
+   "table": {
+    "h": "Les hôtels comparés",
+    "note": "Vérifié en décembre 2026. Les temps de trajet sont calculés par nous, sans circulation. Les prix des day pass nous ont été donnés par téléphone, pour un adulte et pour un enfant.",
+    "cols": [
+     "Hôtel",
+     "Chambres",
+     "Ouverture",
+     "Hiver 2026/27",
+     "Aéroport le plus proche",
+     "Day pass"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Aucune date de fermeture trouvée",
+      "Larnaca, 45 min",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Ouvert toute l'année",
+      "Larnaca, 45 min",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Non publié",
+      "1973",
+      "Fermé du 4 janvier au 21 mars",
+      "Larnaca, 48 min",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Vers 2002",
+      "Aucune date de fermeture trouvée",
+      "Paphos, 23 min",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Aucune date de fermeture trouvée",
+      "Paphos, 45 min",
+      "Sur demande ; transat 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Fermé jusqu'au 19 mars environ",
+      "Paphos, 1 h 7 min",
+      "Aucun trouvé ; abonnement au spa dès 300 € par mois"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Une journée à l'hôtel sans y dormir",
+     "p": [
+      "Pas besoin d'y passer la nuit. L'AMARA, le Parklane, l'Amathus et l'Elysium vendent un day pass par téléphone, et notre page sur chaque hôtel dit ce qu'il comprend. L'Amathus est fermé du 4 janvier au 21 mars 2027 : appelez avant d'y prévoir une journée d'hiver. Pour le Cap St Georges, on ne nous a donné que le prix d'un transat. Les spas de l'Elysium, du Parklane et du Cap St Georges vendent des soins aux personnes qui ne logent pas à l'hôtel, et l'Anassa vend un abonnement au spa au mois."
+     ]
+    },
+    {
+     "h": "Avant de réserver",
+     "ul": [
+      "Demandez quelles piscines sont chauffées et ouvertes à vos dates, surtout de novembre à avril.",
+      "Si vous cherchez le silence, renseignez-vous sur les espaces réservés aux adultes et sur les travaux dans les environs.",
+      "Si vous voyagez avec des enfants, demandez les limites d'âge du club enfants et ce qui se paie en plus.",
+      "Nous n'avons trouvé de liste de prix fixe pour 2027 dans aucun des six hôtels. Comparez les prix à vos dates sur le site de chaque hôtel."
+     ]
+    }
+   ],
+   "photosText": "La publication qui nous a donné l'idée de cette liste, avec une photo de chaque hôtel, et une courte vidéo de l'Anassa.",
+   "posts": {
+    "DYEmqngk7rX": "Six hôtels de luxe à Chypre, par @cg21_artoftravel",
+    "DghVBazMiTc": "Les maisons blanches et la mer à l'Anassa, par @travelseenofficial"
+   },
+   "faq": [
+    {
+     "q": "Quels hôtels de luxe de Chypre sont ouverts toute l'année ?",
+     "a": "Parmi ces six, le Parklane a confirmé qu'il est ouvert toute l'année. Pour l'AMARA, l'Elysium et le Cap St Georges, nous n'avons trouvé aucune date de fermeture pour l'hiver 2026/27. L'Anassa est saisonnier, et l'Amathus est fermé du 4 janvier au 21 mars 2027."
+    },
+    {
+     "q": "Lequel de ces hôtels est le meilleur pour les enfants ?",
+     "a": "Le Parklane a le plus grand espace pour enfants, avec un château et une aire de jeux d'eau. Le Cap St Georges a un parc aquatique d'avril à octobre, et l'Amathus une piscine à toboggans et une plage peu profonde."
+    },
+    {
+     "q": "Peut-on profiter de la piscine sans loger à l'hôtel ?",
+     "a": "Oui, à l'AMARA, au Parklane, à l'Amathus et à l'Elysium. En décembre 2026, un day pass pour un adulte coûtait de 60 à 95 € par téléphone. Appelez d'abord et demandez ce qu'il comprend à votre date."
+    },
+    {
+     "q": "Quel hôtel de Chypre a une Clé Michelin ?",
+     "a": "Parmi ces six, seulement l'AMARA, à Limassol. Il a une Clé dans la sélection 2026."
+    },
+    {
+     "q": "Lequel des six est le plus proche d'un aéroport ?",
+     "a": "L'Elysium : environ 23 minutes en voiture depuis l'aéroport de Paphos. Les trois hôtels près de Limassol sont à environ 45 minutes de l'aéroport de Larnaca."
+    }
+   ]
+  },
+  "hu": {
+   "crumb": "Luxusszállodák",
+   "h1": "Hat luxusszálloda Ciprus partján",
+   "seoTitle": "Luxusszállodák Cipruson: hat 5 csillagos összehasonlítva",
+   "desc": "AMARA, Parklane, Amathus, Elysium, Cap St Georges és Anassa összehasonlítva: szobák, strandok, medencék, gyerekek, napijegyek, és hogy melyik zár be télen.",
+   "kicker": "Miben mások, kinek valók, és melyik zár be télen",
+   "lead": "Az AMARA, a Parklane és az Amathus a Limassoltól keletre eső parton áll, az Elysium Páfoszban, a Cap St Georges Pegeia közelében, az Anassa pedig az Akamas szélén. Mind a hat ötcsillagosnak nevezi magát, és a tenger mellett van, de más-más utazáshoz illik. Aszerint hasonlítjuk össze őket, amit ellenőrizni lehet, saját pontszámok nélkül.",
+   "facts": [
+    {
+     "k": "Városhoz a legközelebb",
+     "v": "Elysium, 3 km-re a páfoszi kikötőtől"
+    },
+    {
+     "k": "A legtöbb szoba",
+     "v": "Elysium, 287 (az Amathus nem ad meg számot)"
+    },
+    {
+     "k": "A legcsendesebb hely",
+     "v": "Anassa, az Akamas szélén"
+    },
+    {
+     "k": "Télen zárva",
+     "v": "Anassa kb. 2027. március 19-ig, Amathus 2027. január 4-től március 21-ig"
+    },
+    {
+     "k": "Napijegy telefonon",
+     "v": "60–95 €, a hatból négy szállodában"
+    },
+    {
+     "k": "Michelin-kulcs",
+     "v": "AMARA, egy kulcs"
+    }
+   ],
+   "body": [
+    {
+     "h": "Hogyan válasszon",
+     "dl": [
+      {
+       "t": "Kisgyerekkel",
+       "d": "A Parklane gyerekklubjában vár és vízi játszótér is van, és már négy hónapos kortól fogad babákat. A Cap St Georges bölcsődéje hat hónapos kortól várja a gyerekeket, saját vízi parkja pedig áprilistól októberig működik."
+      },
+      {
+       "t": "Ha nyugalmat és természetet keres",
+       "d": "Az Anassa olyan, mint egy fehér falu az öböl fölött, autóval öt percre Latchi kikötőjétől, közel az Akamas túraútvonalaihoz."
+      },
+      {
+       "t": "Az ételek miatt",
+       "d": "Az AMARA egyetlen épületben kínálja a Matsuhisát, a Ristorante Locatellit és a Beefbart. A Parklane-ben a strandon a Nammos működik, és ott van a La Petite Maison is."
+      },
+      {
+       "t": "Látnivalók autó nélkül",
+       "d": "Az Elysium a Királysírok mellett áll, és onnan parti sétaút vezet a páfoszi kikötőig."
+      },
+      {
+       "t": "Spahétvégére",
+       "d": "Mind a hatban van spa. A két legnagyobb az AMARA körülbelül 3000 m²-es és a Cap St Georges 2585 m²-es spája."
+      }
+     ]
+    },
+    {
+     "h": "Melyik szálloda van nyitva télen",
+     "p": [
+      "A hatból kettő bezár a 2026/27-es tél egy részére. Az Anassa szezonálisan működik: egy utazásszervező szerint november 8. és március 19. között zárva van. Az Amathus felújítás miatt 2027. január 4-től március 21-ig zár be. A spája, az edzőterme és a fedett medencéje nyitva marad.",
+      "A Parklane megerősítette, hogy egész évben működik. Az AMARA, az Elysium és a Cap St Georges esetében nem találtunk zárási dátumot, és a karácsonyi időszakra mindhárom árul szállást. A hűvösebb hónapokban bárhol bezár néhány kültéri medence és étterem, ezért kérdezze meg, mi lesz nyitva az utazása idején."
+     ]
+    },
+    {
+     "h": "Díjak és zászlók",
+     "p": [
+      "A hat közül csak az AMARA kapott Michelin-kulcsot, vagyis a Michelin-kalauz szállodáknak járó elismerését. Egy kulcsa van. Az Anassa és a Parklane kulcs nélkül szerepel a kalauzban. A Forbes Travel Guide 2026-os listáján az AMARA és a Parklane is a Recommended, vagyis az ajánlott kategóriában van.",
+      "A hat szállodai strand közül csak a Cap St Georges strandja, a Kafizis szerepel az általunk megnézett 2026-os Kék Zászló-listákon. Ez nem ítélet a többi strand vizéről: Limassolban az önkormányzatok 2026-ban nem pályáztak zászlóra."
+     ]
+    }
+   ],
+   "itemsH": "A hat szálloda",
+   "itemsP": "Előbb a három Limassoltól keletre, aztán a három a nyugati parton.",
+   "items": {
+    "amara": {
+     "k": "Agios Tychonas, 16 km-re Limassol várától",
+     "p": [
+      "2019-ben nyílt 207 szobával, és mindegyik a tengerre néz. A fő medence tengervizes, végtelenített, és csak felnőtteknek szól. Télre van egy fűtött, 25 méteres fedett medence is.",
+      "A spában megőrizték egy ókori városfal egy részét, és Amathus romjai is közel vannak. A gyerekklub 4 és 12 év közötti gyerekeket fogad."
+     ],
+     "chips": [
+      "207 szoba",
+      "2019 óta",
+      "Homokos strand",
+      "Napijegy 95 €"
+     ]
+    },
+    "parklane": {
+     "k": "Luxury Collection üdülő, 17 km-re Limassol várától",
+     "p": [
+      "Nagy üdülő 222 szobával, 34 lakosztállyal és 18 saját medencés villával, kertekkel és körülbelül 300 méter stranddal. Van medence felnőtteknek, tengervizes medence, fedett medence és vízi játszótér a gyerekeknek.",
+      "Napokat el lehet itt tölteni anélkül, hogy kimozdulna: van tenisz, padel, kispályás foci, spa, több étterem, sőt egy kis bevásárlófalu is. A területén egy társasház építését tervezik, ezért foglaláskor kérdezzen rá az építkezésre."
+     ],
+     "chips": [
+      "274 szoba",
+      "2019 óta",
+      "Egész évben nyitva",
+      "Napijegy 60 €"
+     ]
+    },
+    "amathus": {
+     "k": "Agios Tychonas, 13 km-re Limassol várától",
+     "p": [
+      "A hat közül a legrégebbi: 1973 óta fogad vendégeket, és ugyanaz a szállodacsoport üzemelteti, mint a szomszédos Four Seasonst. Két strandja van. A családi strand sekély, móló védi, és van egy csúszdás családi medence is.",
+      "A szálloda területén az ókori Amathus városának két sírja is látható. A szálloda felújítás miatt 2027. január 4-től március 21-ig zárva van."
+     ],
+     "chips": [
+      "1973 óta",
+      "Két strand",
+      "Csúszdák gyerekeknek",
+      "Napijegy 60 €"
+     ]
+    },
+    "elysium": {
+     "k": "Páfosz, 3 km-re a kikötőtől",
+     "p": [
+      "Kertekkel körülvett szálloda a tenger mellett, saját kápolnával, kis amfiteátrummal és védett, homokos öböllel. Egy 10 millió eurós felújítás után 2025 elején nyitott újra, csaknem 50 új szobával és lakosztállyal.",
+      "A Királysírok közvetlenül mellette vannak, és a kertből egyenesen be lehet menni hozzájuk. A gyerekklub ingyenes, 3 és 12 év közötti gyerekeket fogad, áprilistól októberig és a szünidőkben."
+     ],
+     "chips": [
+      "287 szoba",
+      "Homokos öböl",
+      "A Királysírok mellett",
+      "Napijegy 80 €"
+     ]
+    },
+    "cap-st-georges": {
+     "k": "Pegeia, 20 km-re a páfoszi kikötőtől",
+     "p": [
+      "A hat közül a legújabb: 2022 májusában nyílt, 202 szobával és lakosztállyal, Agios Georgios halászkikötője mellett. Homokos-kavicsos öblének, a Kafizisnek Kék Zászlója van.",
+      "Azoknak való, akik szeretik, ha mindig van mit csinálni: van golfgyakorlópálya, tenisz, padel, focipályák, és 2026 nyarának vége óta vízi park is hullámmedencével és hét csúszdával. A vízi park áprilistól októberig működik."
+     ],
+     "chips": [
+      "202 szoba",
+      "2022 óta",
+      "Vízi park",
+      "Golfgyakorlópálya"
+     ]
+    },
+    "anassa": {
+     "k": "Neo Chorio, 3 km-re Latchitól",
+     "p": [
+      "1998 óta fogad vendégeket, és a Thanos Hotels mögött álló család vezeti. Fehér házai a Chrysochou-öböl fölötti lejtőn állnak, egy tér körül, amelynek saját kápolnája van. 2026-ban a szálloda befejezte 166 szobája, lakosztálya és rezidenciája közül 76 felújítását.",
+      "Két kültéri medencéje, felnőtteknek szóló fedett spamedencéje, tenisz- és padelpályája is van. A gyerekekre négy hónapos kortól vigyáznak, külön díjért. A páfoszi repülőtér körülbelül egy órára van."
+     ],
+     "chips": [
+      "166 szoba",
+      "1998 óta",
+      "Szezonális",
+      "Az Akamas mellett"
+     ]
+    }
+   },
+   "table": {
+    "h": "A szállodák egymás mellett",
+    "note": "2026 decemberében ellenőrizve. A menetidőket mi számoltuk ki, forgalom nélkül. A napijegyek árát telefonon mondták meg nekünk, felnőttre és gyerekre.",
+    "cols": [
+     "Szálloda",
+     "Szobák",
+     "Nyitás éve",
+     "2026/27-es tél",
+     "Legközelebbi repülőtér",
+     "Napijegy"
+    ],
+    "rows": {
+     "amara": [
+      "207",
+      "2019",
+      "Zárási dátumot nem találtunk",
+      "Larnaca, 45 perc",
+      "95 € / 65 €"
+     ],
+     "parklane": [
+      "274",
+      "2019",
+      "Egész évben nyitva",
+      "Larnaca, 45 perc",
+      "60 € / 40 €"
+     ],
+     "amathus": [
+      "Nincs közzétéve",
+      "1973",
+      "Január 4-től március 21-ig zárva",
+      "Larnaca, 48 perc",
+      "60 € / 40 €"
+     ],
+     "elysium": [
+      "287",
+      "Kb. 2002",
+      "Zárási dátumot nem találtunk",
+      "Páfosz, 23 perc",
+      "80 € / 60 €"
+     ],
+     "cap-st-georges": [
+      "202",
+      "2022",
+      "Zárási dátumot nem találtunk",
+      "Páfosz, 45 perc",
+      "Érdeklődésre, napozóágy 7,50 €"
+     ],
+     "anassa": [
+      "166",
+      "1998",
+      "Kb. március 19-ig zárva",
+      "Páfosz, 1 óra 7 perc",
+      "Nem találtunk, spatagság havi 300 €-tól"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Egy nap a szállodában, szoba nélkül",
+     "p": [
+      "Nem kell ott aludnia. Az AMARA, a Parklane, az Amathus és az Elysium telefonon árul napijegyet, és az egyes szállodákról szóló oldalaink leírják, mit tartalmaz. Az Amathus 2027. január 4. és március 21. között zárva van, ezért telefonáljon, mielőtt téli napot tervezne oda. A Cap St Georges csak a napozóágy árát mondta meg nekünk. Az Elysium, a Parklane és a Cap St Georges spája külső vendégeknek is árul kezeléseket, az Anassa pedig havi spatagságot."
+     ]
+    },
+    {
+     "h": "Mielőtt foglal",
+     "ul": [
+      "Kérdezze meg, mely medencék fűtöttek és nyitottak az utazása idején, különösen novembertől áprilisig.",
+      "Ha csendet szeretne, kérdezzen rá a csak felnőtteknek szóló részekre és a közeli építkezésekre.",
+      "Ha gyerekekkel utazik, kérdezze meg a gyerekklub korhatárait, és azt, hogy miért kell külön fizetni.",
+      "2027-re a hat közül egyik szállodánál sem találtunk rögzített árlistát. Hasonlítsa össze a saját dátumaira érvényes árakat a szállodák honlapján."
+     ]
+    }
+   ],
+   "photosText": "A bejegyzés, amely a lista ötletét adta, minden szállodáról egy fotóval, és egy rövid videó az Anassából.",
+   "posts": {
+    "DYEmqngk7rX": "Hat luxusszálloda Cipruson, @cg21_artoftravel bejegyzése",
+    "DghVBazMiTc": "Fehér házak és a tenger az Anassában, @travelseenofficial bejegyzése"
+   },
+   "faq": [
+    {
+     "q": "Melyik ciprusi luxusszálloda van nyitva egész évben?",
+     "a": "A hat közül a Parklane erősítette meg, hogy egész évben működik. Az AMARA, az Elysium és a Cap St Georges esetében nem találtunk zárási dátumot a 2026/27-es télre. Az Anassa szezonális, az Amathus pedig 2027. január 4-től március 21-ig zárva van."
+    },
+    {
+     "q": "Melyik szálloda a legjobb gyerekekkel?",
+     "a": "A Parklane-ben van a legnagyobb gyerekrészleg, várral és vízi játszótérrel. A Cap St Georges vízi parkja áprilistól októberig működik, az Amathusnak pedig csúszdás medencéje és sekély strandja van."
+    },
+    {
+     "q": "Használhatom a medencét, ha nem lakom a szállodában?",
+     "a": "Igen, az AMARA, a Parklane, az Amathus és az Elysium szállodában. 2026 decemberében egy felnőtt napijegy telefonon 60–95 € volt. Előbb telefonáljon, és kérdezze meg, mit tartalmaz azon a napon."
+    },
+    {
+     "q": "Melyik ciprusi szállodának van Michelin-kulcsa?",
+     "a": "A hat közül csak a limassoli AMARA szállodának. A 2026-os válogatásban egy kulcsa van."
+    },
+    {
+     "q": "A hat közül melyik van a legközelebb egy repülőtérhez?",
+     "a": "Az Elysium: autóval körülbelül 23 percre van a páfoszi repülőtértől. A három Limassol környéki szálloda körülbelül 45 percre van a larnacai repülőtértől."
+    }
+   ]
+  }
+ }
+}

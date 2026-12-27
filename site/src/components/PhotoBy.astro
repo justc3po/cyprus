@@ -1,0 +1,9 @@
+---
+// A line in a page's list of sources: whose Instagram post the title photo comes from. Nothing for other photos.
+import type { Lang } from "../lib/climate";
+import { GD, coverBy } from "../lib/guides";
+interface Props { lang: Lang; cover: string }
+const { lang, cover } = Astro.props;
+const c = GD[lang] && coverBy(cover);
+---
+{c && <li><a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by)}</a></li>}

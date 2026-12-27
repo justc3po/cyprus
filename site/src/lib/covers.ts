@@ -26,6 +26,8 @@ export const clubArts = (c: { features: string[] }) => (c.features.includes("poo
 export const wineryArts = () => ["grapes", "barrel"];
 export const bikeArts = (c: { vehicles: string[] }) => { const quad = c.vehicles.some((v) => v === "quad" || v === "buggy"), two = c.vehicles.some((v) => v !== "quad" && v !== "buggy"); return quad && two ? ["quad", "scooter"] : quad ? ["quad"] : ["scooter"]; };
 export const parkArts = (kind: string) => (kind === "park" ? ["slide"] : kind === "sea-park" ? ["slide", "waves"] : ["pool", "slide"]);
+/** Golf: a flag on the green for a course or a range, a ball in front of a screen for a simulator. */
+export const golfArts = (c: { features: string[] }) => (c.features.includes("simulator") && !c.features.includes("range") ? ["golfsim"] : ["golf"]);
 export const hotelArts = () => ["pool", "umbrella"];
 /** One drawing per card, never the same as on the card before it when there is a choice. */
 export function pickArts(lists: string[][]): string[] {
@@ -57,10 +59,11 @@ const pic = ([s, pos]: Pic) => ({ img: P(s), pos });
 export const townPic = (slug: string) => pic(TOWN_PIC[slug] ?? ["hero-petra-tou-romiou"]);
 export const winePic = (slug: string) => pic(WINE_PIC[slug] ?? ["wineries-vineyard"]);
 export const parkPic = (group: string) => pic(({ parks: ["parks-slides", "50% 45%"], sea: ["places/konnos-bay", "50% 62%"], hotels: ["daypass-coral-bay-pool", "50% 55%"] } as Record<string, Pic>)[group]);
+export const golfPic = (group: string) => pic(({ courses: ["golf-fairway", "50% 62%"], practice: ["golf-club-ball", "50% 55%"], guide: ["golf-practice", "50% 45%"] } as Record<string, Pic>)[group]);
 export const beachPic = (slug: string) => pic(BEACH_PIC[slug] ?? ["hero-petra-tou-romiou"]);
 export const sectionPic: Record<string, ImageMetadata | undefined> = {
-  weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), rent: P("rent-road-faleia"),
-  food: P("food-meze"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"),
+  weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), rent: P("rent-road-faleia"),
+  food: P("food-meze"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), guides: P("places/agros"),
 };
 
 // Places to visit and trails (one page each, no page per place).
@@ -75,9 +78,9 @@ export const spotPic = (region: string) => pic(REGION_PIC[region] ?? ["places-ko
 export const hikePic = (region: string) => pic(HIKE_PIC[region] ?? ["hikes-akamas"]);
 /** The same place's cover from another section, where the place is listed under another name. */
 const SAME: Record<string, [string, string, string]> = {
-  "ladys-mile": ["beaches", "limassol", "ladys-mile-beach"], "governors-beach": ["beaches", "limassol", "governors-beach"], pissouri: ["beaches", "limassol", "pissouri-bay"], "linos-winery-omodos": ["wineries", "limassol", "linos-winery"],
+  "ladys-mile": ["beaches", "limassol", "ladys-mile-beach"], "governors-beach": ["beaches", "limassol", "governors-beach"], pissouri: ["beaches", "limassol", "pissouri-bay"], "linos-winery-omodos": ["wineries", "limassol", "linos-winery"], anassa: ["guides", "guides", "anassa"],
 };
-const LINK_SEC = { food: "restaurants", dp: "daypass", club: "beachclubs", park: "waterparks" } as const;
+const LINK_SEC = { food: "restaurants", dp: "daypass", club: "beachclubs", park: "waterparks", spa: "spa" } as const;
 export function spotCover(s: { id: string; link?: { kind: keyof typeof LINK_SEC; path: string } }): Cover | undefined {
   const own = coverOf("places", "places", s.id);
   if (own) return own;

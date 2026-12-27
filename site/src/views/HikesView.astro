@@ -1,4 +1,5 @@
 ---
+import { fit, longestWord } from "../lib/fit";
 // Hikes: one static page with every trail as a card, grouped by area (lib/hikes.ts). Each card gives length, walking
 // time, difficulty, loop or one way, what you see on the way, a practical line and the start of the trail on Google Maps;
 // a closed trail says so (winter closures in Troodos come and go, data/hikes.ts keeps the date and the source). The area
@@ -71,7 +72,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
           return (
             <section class="card pad spot" id={h.id} data-level={h.difficulty} aria-labelledby={`n-${h.id}`}>
               <CardCover img={hikeCover(h)} alt={x.name} {...art.get(h)!} mark={h.popular ? u.popular : undefined} />
-              <h3 id={`n-${h.id}`}>{x.name}</h3>
+              <h3 id={`n-${h.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{x.name}</h3>
               <p class="ck">{x.kicker}</p>
               {s && <p class="status"><a href={h.status.kind !== "open" ? h.status.source : undefined} target="_blank" rel="noopener">{s}</a></p>}
               <p class="cd">{x.desc}</p>

@@ -385,6 +385,15 @@ export const placesHu = {
       photos: "Egy reel a faluról és a partjáról.",
       posts: { "C5-PKFONu_1": "Argaka tengerparti falu Polis közelében, @chooseyourcyprus bejegyzése" },
     },
+    "anassa": {
+      name: "Anassa",
+      kicker: "5 csillagos szálloda az Akamas-félsziget szélén, olyan, mint egy fehér falu",
+      desc: "5 csillagos szálloda Neo Chorio falunál, autóval öt percre Latchi kikötőjétől. Fehér házai a Chrysochou-öböl fölötti lejtőn állnak, egy tér körül, amelynek saját kápolnája van. A Thanos Hotels tulajdonos családja 1998-ban nyitotta meg, és 2026-ban fejezte be 76 szobájának, lakosztályának és rezidenciájának felújítását.",
+      find: ["Két kültéri medence az öböl fölött", "A Thalassa Spa római stílusú fedett medencével és tengervízzel", "Tenisz, padel és squash", "Az Akamas-félsziget túraútvonalai és Aphrodité fürdője a közelben"],
+      tip: "A szálloda szezonálisan működik, és várhatóan 2027. március 19. körül nyit újra. Ha nem itt száll meg, havi spatagságot válthat; az árakat a spáról szóló oldalunkon találja.",
+      photos: "Egy rövid videó a szállodáról és egy légi fotó az Akamas-félsziget partjáról.",
+      posts: { DghVBazMiTc: "Fehér házak és a tenger az Anassa szállodánál, @travelseenofficial bejegyzése", DgzP97PhOBx: "Az Akamas-félsziget partja felülről, @anassa_resort bejegyzése" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Halétterem és strandbár a homokon Latchi mellett",

@@ -1,0 +1,37 @@
+// Guides, Swedish. Same keys and signatures as en.ts.
+// As in ../wineries/sv.ts and ../golf/sv.ts: the reader is «du», "Pafos", "Larnaca", "Nicosia", place names are never
+// declined; prices as 15 €, clock times as 11.00, heights as 1 500 m. A guide is «guide» (plural «guider»), always an
+// article here and never a person; a day pass is «dagspass».
+import type { GuidesDict, S } from "./en";
+
+export const guidesSv = {
+  nav: "Guider",
+  index: {
+    h1: "Guider till Cypern",
+    seoTitle: "Guider till Cypern: vinområden, hotell och mer",
+    desc: "Längre artiklar om Cypern med kontrollerade fakta, kartor, bilder och länkar: bergsvinodlingarna i Pitsilia, lyxhotell vid havet och hur du spelar golf.",
+    lead: "Längre artiklar för dig som planerar en resa: ett ämne i taget, med kontrollerade fakta, platser på kartan och länkar till deras sidor.",
+    alt: "Stenhus i en bergsby bland träd på Cypern",
+  },
+  portal: {
+    d: (n: S) => `${n} längre artiklar: vin, hotell, golf`,
+    k: "Guider",
+    h: "Ett ämne, ordentligt förklarat",
+    s: (_n: S) => "guider",
+    p: "Varje guide tar upp ett ämne och svarar på det man undrar före resan: vad det är, vart du ska åka, vad det kostar och vad du bör boka i förväg. Uppgifterna kommer från källorna som listas längst ner på sidan.",
+    cta: "Alla guider",
+  },
+  ui: {
+    read: "Läs guiden",
+    inShort: "I korthet",
+    onSite: "Mer på vår webbplats:",
+    page: (n: S) => `Vår sida: ${n}`,
+    photosH: "Bilder på Instagram",
+    faqH: "Frågor och svar",
+    sourcesNote: "Texten är vår egen. Uppgifterna kommer från de här källorna:",
+    checked: (d: S) => `Uppgifterna kontrollerade ${d}`,
+    photoBy: (a: S) => `Titelbild: ${a} på Instagram`,
+    moreH: "Fler guider",
+    linkH: "Läs mer",
+  },
+} satisfies GuidesDict;

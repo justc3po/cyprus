@@ -4,6 +4,8 @@
 // src/data/daypass/ and their sources, photos on Instagram only after a click, no ratings. Schema: Hotel (no ratings)
 // with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import PhotoBy from "../components/PhotoBy.astro";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
 import AreaNav from "../components/AreaNav.astro";
@@ -125,6 +127,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
       <p>{u.sourcesNote}</p>
       <ul class="sources">
         {h.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener">{s.name}</a> : s.name} — {u.kind[s.kind]}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+        <PhotoBy lang={lang} cover={`daypass/daypass__${h.slug}`} />
       </ul>
     </section>
 
@@ -191,6 +194,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
   </>}
+  <GuideLinks lang={lang} kind="dp" path={h?.slug} />
   <Explore lang={lang} here="dp" place={h?.town} skip={h ? ["weather", ...(foodTown ? ["food" as const] : [])] : []} />
 </Base>
 <style>

@@ -5,6 +5,8 @@
 // ratings. Schema: Winery (address, coordinates and phone where known; no ratings or reviews), ItemList on the front
 // and area pages, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import PhotoBy from "../components/PhotoBy.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
@@ -134,6 +136,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
       <p>{u.sourcesNote}</p>
       <ul class="sources">
         {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+        <PhotoBy lang={lang} cover={`wineries/${c.area}__${c.slug}`} />
       </ul>
     </section>
   </> : <>
@@ -208,6 +211,7 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
       <li><a href={urlWineries(lang)}>{ix.h1}</a></li>
     </ul>
   </nav>}
+  <GuideLinks lang={lang} kind="winery" path={c ? `${c.area}/${c.slug}` : undefined} />
   <Explore lang={lang} here="wineries" place={area?.weather} skip={area ? ["weather", ...(area.rent ? ["rent" as const] : []), ...(foodTown ? ["food" as const] : [])] : []} />
 </Base>
 <style>

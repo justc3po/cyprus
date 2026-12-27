@@ -1,0 +1,9 @@
+---
+import GuidesView from "../../views/GuidesView.astro";
+import { GUIDE_PAGES, type GuidePage } from "../../lib/guides";
+export function getStaticPaths() {
+  return GUIDE_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: GuidePage };
+---
+<GuidesView lang="en" page={page} />

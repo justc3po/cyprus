@@ -1,0 +1,10 @@
+---
+import GolfView from "../../../views/GolfView.astro";
+import { GOLF_PAGES, GOLF_LANGS, type GolfPage } from "../../../lib/golf";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return GOLF_LANGS.filter((l) => l !== "en").flatMap((lang) => GOLF_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: GolfPage };
+---
+<GolfView lang={Astro.params.lang as Lang} page={page} />

@@ -1,0 +1,67 @@
+// Guides: dictionaries, pages and URLs. Texts and facts: src/data/guides/ (see data/guides.ts).
+// URLs: /guides/ (the list) and /guides/<slug>/ (one article). A language exists once its dictionary
+// (i18n/guides/<lang>.ts) does, and an article is published only when it has a text in every site language.
+import { prefix, type Lang } from "./climate";
+import { D, LANGS, type Lang as L } from "../i18n";
+import type { GuidesDict, GuideText } from "../i18n/guides/en";
+import { ALL_GUIDES, type Guide, type Item, type Ref, type RefKind } from "../data/guides";
+import { coverOf, spotCover, hikeCover, type Cover } from "./covers";
+import { WINERIES, urlWinery, wineryMaps } from "./wineries";
+import { HOTELS, urlHotel, hotelMaps } from "./daypass";
+import { SPAS, STOWNS, urlS, spaMaps } from "./spa";
+import { RESTAURANTS, TOWN, urlR, mapsUrl } from "./food";
+import { CLUBS, urlClub, clubMaps } from "./beachclubs";
+import { BEACHES, urlBeach, beachMaps } from "./beaches";
+import { CLUBS as GOLF, urlGolfClub, golfMaps } from "./golf";
+import { PL, SPOTS_PUB, urlPlaces, spotMaps } from "./places";
+import { HK, HIKES_PUB, urlHikes } from "./hikes";
+import COVERS from "../data/covers.json";
+
+const mods = import.meta.glob<Record<string, GuidesDict>>("../i18n/guides/[a-z][a-z].ts", { eager: true });
+export const GD = {} as Record<Lang, GuidesDict>;
+for (const [path, mod] of Object.entries(mods)) {
+  const code = path.match(/\/([a-z]{2})\.ts$/)![1] as L;
+  if (D[code]) GD[code] = mod[`guides${code[0].toUpperCase()}${code[1]}`];
+}
+export const GUIDE_LANGS = LANGS.filter((l) => GD[l.code]).map((l) => l.code);
+const complete = (text: Partial<Record<string, unknown>>) => (import.meta.env.DEV || GUIDE_LANGS.length === LANGS.length) && GUIDE_LANGS.length > 0 && GUIDE_LANGS.every((l) => text[l]);
+/** Published guides, newest first. */
+export const GUIDES: Guide[] = ALL_GUIDES.filter((g) => complete(g.text)).sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+export const gdt = (g: Guide, lang: Lang) => g.text[lang] as GuideText;
+
+export type GuidePage = { kind: "index"; path: "" } | { kind: "g"; path: string; g: Guide };
+export const GUIDE_PAGES: GuidePage[] = GUIDES.length ? [{ kind: "index", path: "" }, ...GUIDES.map((g): GuidePage => ({ kind: "g", path: g.slug, g }))] : [];
+export const urlGuides = (lang: Lang, path = "") => `${prefix(lang)}/guides/${path ? `${path}/` : ""}`;
+export const urlGuide = (lang: Lang, g: Guide) => urlGuides(lang, g.slug);
+export const guideOg = (p: GuidePage) => `guides-${p.kind === "index" ? "cyprus" : p.g.slug}`;
+
+export interface Target { name: string; href: string; map?: string; site?: string; fb?: string; cover?: Cover }
+/** A page of this site by its reference; undefined when it is not published (the link is then left out). */
+export function target(r: Ref, lang: Lang): Target | undefined {
+  const [a, b] = r.path.split("/");
+  switch (r.kind) {
+    case "winery": { const x = WINERIES.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlWinery(lang, x), map: wineryMaps(x), site: x.site, fb: x.fb, cover: coverOf("wineries", a, b) }; }
+    case "dp": { const x = HOTELS.find((q) => q.slug === a); return x && { name: x.name, href: urlHotel(lang, x), map: hotelMaps(x), site: x.site, cover: coverOf("daypass", "daypass", a) }; }
+    case "spa": { const x = SPAS.find((q) => q.town === a && q.slug === b); return x && { name: x.name, href: urlS(lang, x), map: spaMaps(x, STOWNS.find((q) => q.slug === a)!), site: x.site, cover: coverOf("spa", a, b) }; }
+    case "food": { const x = RESTAURANTS.find((q) => q.town === a && q.slug === b); return x && { name: x.name, href: urlR(lang, x), map: mapsUrl(x, TOWN.get(a)!), site: x.site ?? undefined, cover: coverOf("restaurants", a, b) }; }
+    case "club": { const x = CLUBS.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlClub(lang, x), map: clubMaps(x), site: x.site ?? undefined, cover: coverOf("beachclubs", a, b) }; }
+    case "beach": { const x = BEACHES.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlBeach(lang, x), map: beachMaps(x), cover: coverOf("beaches", a, b) }; }
+    case "golf": { const x = GOLF.find((q) => q.slug === a); return x && { name: x.name, href: urlGolfClub(lang, x), map: golfMaps(x), site: x.site ?? undefined, cover: coverOf("golf", "golf", a) }; }
+    case "place": { const x = SPOTS_PUB.find((q) => q.id === a); return x && { name: PL[lang].spots[a].name, href: `${urlPlaces(lang)}#${a}`, map: spotMaps(x), site: x.site, fb: x.fb, cover: spotCover(x) }; }
+    case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
+  }
+}
+/** An item of a guide with the map link, website and photo of its own page, or its own when it has no page here. */
+export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: string; more: Target[] } {
+  const t = i.ref && target(i.ref, lang);
+  const own = i.gmaps ? `https://www.google.com/maps?cid=${i.gmaps}` : i.lat != null && i.lng != null ? `https://www.google.com/maps/search/?api=1&query=${i.lat.toFixed(5)},${i.lng.toFixed(5)}` : undefined;
+  return { name: i.name, href: t?.href, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
+}
+/** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
+export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp" } as Partial<Record<RefKind, string>>)[kind]));
+
+/** Who a title photo taken from an Instagram post belongs to (data/covers.json), for the credit on the page. */
+export function coverBy(key: string): { by: string; page: string } | undefined {
+  const c = (COVERS as Record<string, { page: string; by?: string }>)[key];
+  return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
+}

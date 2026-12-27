@@ -386,6 +386,15 @@ export const placesDe = {
       photos: "Ein Reel vom Dorf und seiner Küste.",
       posts: { "C5-PKFONu_1": "Das Küstendorf Argaka bei Polis, von @chooseyourcyprus" },
     },
+    "anassa": {
+      name: "Anassa",
+      kicker: "5-Sterne-Hotel wie ein weißes Dorf, am Rand der Akamas-Halbinsel",
+      desc: "Ein 5-Sterne-Hotel in Neo Chorio, fünf Autominuten vom Hafen von Latchi. Weiße Häuser stehen an einem Hang über der Bucht von Chrysochou, rund um einen Platz mit eigener Kapelle. Die Familie, der Thanos Hotels gehört, eröffnete es 1998 und wurde 2026 mit der Erneuerung von 76 Zimmern, Suiten und Residenzen fertig.",
+      find: ["Zwei Außenpools über der Bucht", "Das Thalassa Spa mit einem Hallenbad im römischen Stil und Meerwasser", "Tennis, Padel und Squash", "Die Wanderwege von Akamas und die Bäder der Aphrodite in der Nähe"],
+      tip: "Das Hotel hat nur in der Saison geöffnet und soll um den 19. März 2027 wieder aufmachen. Wer nicht im Hotel wohnt, kann monatsweise Mitglied im Spa werden; die Preise stehen auf unserer Seite dazu.",
+      photos: "Ein kurzes Video aus dem Hotel und ein Luftbild der Akamas-Küste.",
+      posts: { DghVBazMiTc: "Weiße Häuser und das Meer im Anassa, von @travelseenofficial", DgzP97PhOBx: "Die Akamas-Küste von oben, von @anassa_resort" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Fischrestaurant und Strandbar am Sand bei Latchi",

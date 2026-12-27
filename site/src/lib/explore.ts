@@ -13,9 +13,11 @@ import { BE, BEACH_PAGES, BEACHES, BAREAS, bat, inBArea, urlBeaches, urlBArea } 
 import { WI, WINERY_PAGES, WINERIES, WAREAS, wat, inWArea, urlWineries, urlWArea } from "./wineries";
 import { BC, CLUB_PAGES, CLUBS, CAREAS, cat, inCArea, urlClubs, urlCArea } from "./beachclubs";
 import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
+import { GO, GOLF_PAGES, CLUBS as GCLUBS, urlGolf } from "./golf";
+import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "beaches" | "clubs" | "parks" | "hikes" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa";
+export type Section = "weather" | "places" | "beaches" | "clubs" | "parks" | "hikes" | "golf" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa" | "guides";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -94,6 +96,9 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
       : { section: "hikes", href: urlHikes(lang), title: HK[lang].index.h1, desc: h.entries.hikes.d(F2(HIKES_PUB.length)), local: false });
   }
 
+  // Golf (one page for the island)
+  if (GO[lang] && GOLF_PAGES.length) push({ section: "golf", href: urlGolf(lang), title: GO[lang].index.h1, desc: GO[lang].portal.d(F2(GCLUBS.length)), local: false });
+
   // Restaurants
   if (FOOD[lang] && RESTAURANTS.length) {
     const town = p ? nearest(p, TOWNS, (x) => x.weather) : undefined;
@@ -134,6 +139,9 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
       ? { section: "dp", href: `${urlDp(lang)}#area-${town}`, title: h.explore.dpIn(nm(tp, lang)), desc: [h.counts({ dp: String(hs.length) }), min != null ? h.explore.dpFrom(eur(min, lang)) : ""].filter(Boolean).join(" · "), local: true }
       : { section: "dp", href: urlDp(lang), title: DP[lang].index.h1, desc: h.entries.daypass.d(F2(HOTELS.length), eur(min ?? 0, lang)), local: false });
   }
+
+  // Guides (longer articles)
+  if (GD[lang] && GUIDE_PAGES.length) push({ section: "guides", href: urlGuides(lang), title: GD[lang].index.h1, desc: GD[lang].portal.d(F2(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), local: false });
   return out;
 }
 

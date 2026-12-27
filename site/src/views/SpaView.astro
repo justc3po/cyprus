@@ -5,6 +5,7 @@
 // sources, photos on Instagram only after a click, no ratings. Schema: DaySpa (or PublicBath for a hammam, banya or
 // sauna) without ratings or reviews, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import GuideLinks from "../components/GuideLinks.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
@@ -194,6 +195,7 @@ const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ..
       <li><a href={urlSpa(lang)}>{ix.h1}</a></li>
     </ul>
   </nav>}
+  <GuideLinks lang={lang} kind="spa" path={c ? `${c.town}/${c.slug}` : undefined} />
   <Explore lang={lang} here="spa" place={town?.weather} skip={town ? ["weather", ...(town.rent ? ["rent" as const] : []), ...(foodTown ? ["food" as const] : [])] : []} />
 </Base>
 <style>

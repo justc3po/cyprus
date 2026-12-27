@@ -394,6 +394,15 @@ export const placesPl = {
       photos: "Rolka z wioski i jej wybrzeża.",
       posts: { "C5-PKFONu_1": "Nadmorska wioska Argaka koło Polis – @chooseyourcyprus" },
     },
+    "anassa": {
+      name: "Anassa",
+      kicker: "5-gwiazdkowy hotel jak biała wioska, na skraju Akamas",
+      desc: "5-gwiazdkowy hotel w Neo Chorio, pięć minut samochodem od portu w Latchi. Białe domy stoją na zboczu nad zatoką Chrysochou, wokół placu z własną kaplicą. Rodzina, do której należą Thanos Hotels, otworzyła go w 1998 roku, a w 2026 skończyła odnawiać 76 pokoi, apartamentów i rezydencji.",
+      find: ["Dwa baseny zewnętrzne nad zatoką", "Thalassa Spa z krytym basenem w stylu rzymskim i wodą morską", "Tenis, padel i squash", "Szlaki Akamas i Łaźnie Afrodyty w pobliżu"],
+      tip: "Hotel działa sezonowo i powinien otworzyć się ponownie około 19 marca 2027 roku. Osoby spoza hotelu mogą wykupić miesięczne członkostwo w spa; ceny są na naszej stronie o tym spa.",
+      photos: "Krótki film z hotelu i zdjęcie wybrzeża Akamas z lotu ptaka.",
+      posts: { DghVBazMiTc: "Białe domy i morze w hotelu Anassa – @travelseenofficial", DgzP97PhOBx: "Wybrzeże Akamas z góry – @anassa_resort" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Restauracja rybna i bar plażowy na piasku w Latchi",

@@ -1,0 +1,13 @@
+---
+// One section of a guide's running text: heading, paragraphs, a list, or terms with an explanation each.
+import type { Block } from "../i18n/guides/en";
+interface Props { b: Block }
+const { b } = Astro.props;
+---
+<h2>{b.h}</h2>
+{b.p?.map((s) => <p>{s}</p>)}
+{b.dl && <dl class="gdl">{b.dl.map((x) => <div><dt>{x.t}</dt><dd>{x.d}</dd></div>)}</dl>}
+{b.ul && <ul>{b.ul.map((s) => <li>{s}</li>)}</ul>}
+<style>
+  .gdl { margin: 12px 0; display: grid; gap: 12px } .gdl dt { font-weight: 700 } .gdl dd { margin: 2px 0 0; line-height: 1.55 }
+</style>

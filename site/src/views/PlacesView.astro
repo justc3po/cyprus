@@ -1,4 +1,5 @@
 ---
+import { fit, longestWord } from "../lib/fit";
 // Places to visit: one static page with every place as a card, grouped by area (lib/places.ts). Each card says what the
 // place is and what you find there, links to the exact point on Google Maps and holds a few Instagram posts that load
 // only after "Show photos" (components/IgPost.astro, the same click-to-load block as the restaurant pages). The area and
@@ -15,6 +16,7 @@ import Arts from "../components/Arts.astro";
 import { spotCover, spotArts, pickArts, spotPic, sectionPic } from "../lib/covers";
 import { pt } from "../lib/portal";
 import Explore from "../components/Explore.astro";
+import { SP, SPAS, urlS } from "../lib/spa";
 import IgPost from "../components/IgPost.astro";
 import SiteBtn from "../components/SiteBtn.astro";
 import Faq from "../components/Faq.astro";
@@ -50,13 +52,14 @@ const arts = pickArts(regions.flatMap(inRegion).map(spotArts)), art = new Map(re
 const pin = '<path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" />';
 const igIcon = '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" />';
 /** Our own page about the same place in another section, when it is published in this language. */
-const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park"; path: string } }) => {
+const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path: string } }) => {
   if (!s.link) return null;
   const { kind, path } = s.link;
   if (kind === "food") return { href: urlFood(lang, path), label: u.linkFood };
   if (kind === "dp") return { href: urlDp(lang, path), label: u.linkDp };
   if (kind === "park") { const p = PARKS.find((x) => x.slug === path); return p && WP[lang] ? { href: urlPark(lang, p), label: WP[lang].ui.kinds.park } : null; }
   const [area, slug] = path.split("/"), c = clubAt(area, slug);
+  if (kind === "spa") { const s = SPAS.find((x) => x.town === area && x.slug === slug); return s && SP[lang] ? { href: urlS(lang, s), label: s.name } : null; }
   return c && BC[lang] ? { href: urlClub(lang, c), label: BC[lang].ui.kinds[c.kind] } : null;
 };
 ---
@@ -78,7 +81,7 @@ const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park"; path: string 
           return (
             <section class="card pad spot" id={s.id} data-types={s.types.join(" ")} aria-labelledby={`n-${s.id}`}>
               <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} />
-              <h3 id={`n-${s.id}`}>{x.name}</h3>
+              <h3 id={`n-${s.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{x.name}</h3>
               <p class="ck">{x.kicker}</p>
               <p class="cd">{x.desc}</p>
               <p class="chips">{f && <span class="chip fee">{f}</span>}{s.types.map((ty) => <span class="chip">{u.types[ty]}</span>)}</p>

@@ -18,7 +18,7 @@ export interface Spot {
   posts: IgPost[];
   sources: Source[];
   /** the site's own page for the place: a restaurant ("<town>/<slug>") or a day-pass hotel ("<slug>") */
-  link?: { kind: "food" | "dp" | "club" | "park"; path: string };
+  link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path: string };
   /** Google Maps place (CID), when it was found by hand; it wins over the coordinates for the map link */
   gmaps?: string;
   /** the place's own website, or its Facebook page when it has none: the website button (components/SiteBtn.astro) */
@@ -369,6 +369,15 @@ export const SPOTS: Spot[] = [
       { name: "Wikipedia — Argaka", url: "https://en.wikipedia.org/wiki/Argaka" },
       { name: "Cyprus Island — Argaka dam", url: "https://cyprusisland.net/cyprus-dams/argaka-dam" },
       { name: "OpenStreetMap — Argaka", url: "https://www.openstreetmap.org/?mlat=35.06556&mlon=32.49111#map=15/35.06556/32.49111" },
+    ],
+  },
+  {
+    id: "anassa", region: "latchi", types: ["stay"], lat: 35.04363, lng: 32.37078, fee: null, link: { kind: "spa", path: "latchi/thalassa-spa-anassa" }, site: "https://www.anassa.com/",
+    posts: [ig("DghVBazMiTc", "travelseenofficial", "2026-12-04", true), { ...ig("DgzP97PhOBx", "anassa_resort", "2026-12-11", false), own: true }],
+    sources: [
+      { name: "anassa.com — the hotel's website", url: "https://www.anassa.com/" },
+      { name: "Wellbeing Escapes — Anassa", url: "https://www.wellbeingescapes.com/cyprus-retreats/anassa/296" },
+      { name: "CBN — the renovation of Anassa", url: "https://www.cbn.com.cy/article/127397" },
     ],
   },
   {

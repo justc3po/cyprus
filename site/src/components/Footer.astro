@@ -13,6 +13,8 @@ import { BE, BAREAS, bat, urlBeaches, urlBArea } from "../lib/beaches";
 import { WI, WAREAS, wat, urlWineries, urlWArea } from "../lib/wineries";
 import { BC, CAREAS, cat, urlClubs, urlCArea } from "../lib/beachclubs";
 import { WP, PARKS, urlParks, urlPark } from "../lib/waterparks";
+import { GO, CLUBS as GCLUBS, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
+import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
@@ -60,6 +62,14 @@ const t = T[lang];
         {HK[lang] && HIKES_PUB.length > 0 && <div>
           <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
           <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
+        </div>}
+        {GO[lang] && GCLUBS.length > 0 && <div>
+          <p class="fh"><a href={urlGolf(lang)}>{GO[lang].nav}</a></p>
+          <ul>{GCLUBS.map((q) => <li><a href={urlGolfClub(lang, q)}>{q.name}</a></li>)}<li><a href={urlHowTo(lang)}>{GO[lang].guide.crumb}</a></li></ul>
+        </div>}
+        {GD[lang] && GUIDES.length > 0 && <div>
+          <p class="fh"><a href={urlGuides(lang)}>{GD[lang].nav}</a></p>
+          <ul>{GUIDES.map((q) => <li><a href={urlGuide(lang, q)}>{gdt(q, lang).crumb}</a></li>)}</ul>
         </div>}
         {FOOD[lang] && <div>
           <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>

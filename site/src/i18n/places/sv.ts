@@ -385,6 +385,15 @@ export const placesSv = {
       photos: "En reel från byn och dess kust.",
       posts: { "C5-PKFONu_1": "Kustbyn Argaka nära Polis, av @chooseyourcyprus" },
     },
+    "anassa": {
+      name: "Anassa",
+      kicker: "5-stjärnigt hotell som en vit by, i utkanten av Akamas",
+      desc: "Ett 5-stjärnigt hotell i Neo Chorio, fem minuter med bil från hamnen i Latchi. Vita hus ligger på en sluttning ovanför Chrysochoubukten, kring ett torg med eget kapell. Familjen som äger Thanos Hotels öppnade det 1998 och blev 2026 klar med att göra om 76 av rummen, sviterna och residensen.",
+      find: ["Två utomhuspooler ovanför bukten", "Thalassa Spa, med en inomhuspool i romersk stil och havsvatten", "Tennis, padel och squash", "Vandringslederna på Akamas och Afrodites bad i närheten"],
+      tip: "Hotellet har bara öppet under säsongen och väntas öppna igen omkring den 19 mars 2027. Den som inte bor på hotellet kan bli medlem i spat månadsvis; priserna står på vår sida om det.",
+      photos: "En kort video från hotellet och en flygbild av Akamaskusten.",
+      posts: { DghVBazMiTc: "Vita hus och havet på Anassa, av @travelseenofficial", DgzP97PhOBx: "Akamaskusten från ovan, av @anassa_resort" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Fiskrestaurang och strandbar på sanden vid Latchi",

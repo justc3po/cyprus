@@ -1,0 +1,3230 @@
+{
+ "slug": "pitsilia-wine",
+ "section": "wineries",
+ "tone": "wine",
+ "art": [
+  "grapes",
+  "barrel"
+ ],
+ "cover": [
+  "wineries",
+  "troodos",
+  "askon-art-winery"
+ ],
+ "items": [
+  {
+   "id": "tsiakkas",
+   "name": "Tsiakkas Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/tsiakkas-winery"
+   }
+  },
+  {
+   "id": "kyperounda",
+   "name": "Kyperounda Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/kyperounda-winery"
+   }
+  },
+  {
+   "id": "xenofontos",
+   "name": "Xenofontos Methynaios Winery",
+   "fb": "https://www.facebook.com/p/xenofontoswinery1-100087332202128/"
+  },
+  {
+   "id": "ekfraseis",
+   "name": "Ekfraseis Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/ekfraseis-winery"
+   }
+  },
+  {
+   "id": "pittali",
+   "name": "Pittali Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/pittali-winery"
+   }
+  },
+  {
+   "id": "askon-art",
+   "name": "Askon Art Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/askon-art-winery"
+   }
+  },
+  {
+   "id": "santa-irene",
+   "name": "Santa Irene Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/santa-irene-winery"
+   }
+  },
+  {
+   "id": "symeon",
+   "name": "Symeon Winery",
+   "ref": {
+    "kind": "winery",
+    "path": "troodos/symeon-winery"
+   }
+  }
+ ],
+ "links": [
+  {
+   "kind": "place",
+   "path": "agros"
+  },
+  {
+   "kind": "place",
+   "path": "palaichori"
+  },
+  {
+   "kind": "place",
+   "path": "alona"
+  },
+  {
+   "kind": "place",
+   "path": "madari-fire-lookout"
+  },
+  {
+   "kind": "place",
+   "path": "troodos-observatory"
+  },
+  {
+   "kind": "hike",
+   "path": "teisia-tis-madaris"
+  },
+  {
+   "kind": "hike",
+   "path": "madari-ridge-loop"
+  }
+ ],
+ "posts": [
+  {
+   "id": "DhAP_3RqRG6",
+   "by": "neofytidis_ms",
+   "date": "2026-12-16",
+   "own": false,
+   "reel": true
+  },
+  {
+   "id": "DeOpjogI-1D",
+   "by": "xenofontoswinery1",
+   "date": "2026-10-08",
+   "own": false,
+   "reel": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "name": "Official Journal of the EU: Pitsilia, protected wine name, rules of 2026",
+   "url": "http://data.europa.eu/eli/C/2026/5638/oj",
+   "date": "2026-10-28"
+  },
+  {
+   "kind": "site",
+   "name": "Vines Above the Clouds: the region and its vineyards",
+   "url": "https://www.vinesabovetheclouds.com/en/ourregion/",
+   "date": "2024"
+  },
+  {
+   "kind": "news",
+   "name": "Cyprus Mail: Vines above the clouds, a vertical culture",
+   "url": "https://cyprus-mail.com/2025/01/23/vines-above-the-clouds-a-vertical-culture",
+   "date": "2025-01-23"
+  },
+  {
+   "kind": "official",
+   "name": "Troodos Geopark: Walking on Ancient Ground",
+   "url": "http://www.troodos-geo.org/cgibin/hweb?-A=178&-V=troodos"
+  },
+  {
+   "kind": "official",
+   "name": "visitcyprus.com: Pitsilia wine route",
+   "url": "https://www.visitcyprus.com/discover-cyprus/routes/wine-routes/pitsilia-wine-route/",
+   "date": "2024-09-17"
+  },
+  {
+   "kind": "official",
+   "name": "Cyprus Tourism Organisation: Cyprus Wine Routes (PDF)",
+   "url": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "date": "2015"
+  },
+  {
+   "kind": "guide",
+   "name": "GuildSomm: The Rise of Cypriot Wine",
+   "url": "https://www.guildsomm.com/public_content/features/articles/b/demetri-walters/posts/the-rise-of-cypriot-wine",
+   "date": "2023-08-11"
+  },
+  {
+   "kind": "guide",
+   "name": "World of Fine Wine: Cyprus, best producers and wines",
+   "url": "https://worldoffinewine.com/travel/cyprus-best-producers-wines",
+   "date": "2024-04-08"
+  },
+  {
+   "kind": "news",
+   "name": "Cyprus Mail: High altitude, new and aged",
+   "url": "https://cyprus-mail.com/2026/01/08/high-altitude-new-and-aged",
+   "date": "2026-01-08"
+  },
+  {
+   "kind": "news",
+   "name": "Cyprus Mail: Snow restricts access on Troodos roads",
+   "url": "https://cyprus-mail.com/2026/01/28/snow-restricts-access-on-troodos-roads",
+   "date": "2026-01-28"
+  },
+  {
+   "kind": "official",
+   "name": "UNESCO in Cyprus: painted churches in the Troodos region",
+   "url": "https://unesco.org.cy/Programmes-Painted_Churches_in_the_Troodos_Region,EN-PROGRAMMES-04-01-03-02,EN"
+  },
+  {
+   "kind": "official",
+   "name": "Your Europe: road rules in Cyprus",
+   "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/cyprus/index_en.htm",
+   "date": "2024-09-18"
+  },
+  {
+   "kind": "listing",
+   "name": "Cyprus Wineries: Xenofontos Methynaios Winery",
+   "url": "https://wineriesofcyprus.com/item/xenofontos-methynaios-winery/"
+  },
+  {
+   "kind": "instagram",
+   "name": "Sotiris Neofytidis: the highest vineyards in Cyprus",
+   "url": "https://www.instagram.com/reel/DhAP_3RqRG6/",
+   "date": "2026-12-16"
+  }
+ ],
+ "date": "2026-12-27",
+ "checked": "2026-12-27",
+ "text": {
+  "en": {
+   "crumb": "Pitsilia wine region",
+   "h1": "Pitsilia, the highest vineyards in Cyprus",
+   "seoTitle": "Pitsilia wine region in Cyprus: wineries and route",
+   "desc": "Pitsilia in the Troodos mountains: vineyards at up to 1,500 m, five grapes, the 2026 wine rules, eight wineries to visit, the wine route and when to go.",
+   "kicker": "Eight mountain wineries, five grapes and the road between them",
+   "lead": "Pitsilia is a cluster of mountain villages in Troodos where vines grow at up to about 1,500 metres, higher than anywhere else in Cyprus. The wine is fresh, the wineries are small and the roads are slow. Here is what makes the place different, what the label tells you and which wineries let you in.",
+   "facts": [
+    {
+     "k": "Where",
+     "v": "Central and eastern Troodos"
+    },
+    {
+     "k": "Wine villages",
+     "v": "32: 20 in the Nicosia district, 11 in Limassol, 1 in Larnaca"
+    },
+    {
+     "k": "Vineyards",
+     "v": "From 600 to about 1,500 m"
+    },
+    {
+     "k": "Main grapes",
+     "v": "Mavro for red, Xynisteri for white"
+    },
+    {
+     "k": "Harvest",
+     "v": "Late September to November"
+    },
+    {
+     "k": "By car to Kyperounta",
+     "v": "About 1 h from Limassol, 1 h 10 min from Nicosia, 1 h 40 min from Larnaca or Paphos"
+    }
+   ],
+   "body": [
+    {
+     "h": "Where Pitsilia is",
+     "p": [
+      "Pitsilia is not a town. It is the central and eastern part of the Troodos mountains, with villages such as Agros, Kyperounta, Pelendri and Palaichori. As a wine zone it has 32 villages in three districts, and the name has been protected in the EU since 2006.",
+      "The vineyards start at about 600 metres and climb to about 1,500, just below the peak of Madari. The official description calls them some of the highest in Europe. Tenerife goes higher still, to about 1,700 metres."
+     ]
+    },
+    {
+     "h": "Why the wine tastes different",
+     "p": [
+      "The reason is the height. On summer days it gets to 28 to 30 °C here, and at night it drops to 17 to 20 °C. The grapes ripen slowly and keep their freshness, so the harvest starts late: at the end of September in many plots, and only in November in the highest ones.",
+      "The soil helps too. Pitsilia lies on rock that was once the floor of an ocean. Around Kyperounta, Agros and Dymes the ground is grey and sandy, from a rock called gabbro. In other parts it is brown and stony, from diabase. Neither has lime in it. Many vines stand on narrow terraces held up by dry stone walls, where most of the work is done by hand."
+     ]
+    },
+    {
+     "h": "The five grapes",
+     "dl": [
+      {
+       "t": "Xynisteri (white)",
+       "d": "light and fresh, with lemon and white flowers"
+      },
+      {
+       "t": "Mavro (red)",
+       "d": "light and juicy, with cherry; it covers around 80% of the vineyards"
+      },
+      {
+       "t": "Maratheftiko (red)",
+       "d": "dark, with black cherry and firm structure; it keeps well, and in Pitsilia it is also called Vamvakada"
+      },
+      {
+       "t": "Giannoudi (red)",
+       "d": "berries, bay leaf and herbs, with fresh acidity"
+      },
+      {
+       "t": "Ofthalmo (red)",
+       "d": "pale and fragrant, best when young, good for rosé"
+      }
+     ]
+    },
+    {
+     "h": "What the word Pitsilia on a label means",
+     "p": [
+      "In 2026 the rules for wines sold under the protected name Pitsilia became stricter. Now they are simple:"
+     ],
+     "ul": [
+      "White wine is 100% Xynisteri.",
+      "Red and rosé wine is made of Mavro, Maratheftiko or Giannoudi. One of them can be used alone, or make up at least 85% with Ofthalmo for the rest.",
+      "A pure Maratheftiko or Giannoudi spends at least six months in wood and six in the bottle.",
+      "The vines are at least five years old, and the wine is made inside the zone."
+     ]
+    },
+    {
+     "h": "No Pitsilia on the label?",
+     "p": [
+      "That does not mean the wine is worse. Many wineries here sell their bottles under the wider names Lemesos (Limassol) or Lefkosia (Nicosia), which also allow international grapes such as Shiraz or Cabernet Sauvignon. If you want a wine made by the strict rules, look for the letters PDO, or ΠΟΠ in Greek, next to the name."
+     ]
+    }
+   ],
+   "itemsH": "Eight wineries to visit",
+   "itemsP": "They follow the road from Limassol up through Pelendri and Kyperounta and then east to Farmakas and Odou. At Tsiakkas you can walk in for a tasting; everywhere else, call or book first.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, at about 1,000 m",
+     "p": [
+      "The easiest one to start with. The tasting room is open from Monday to Saturday, and you can walk in. Guided tours start at €15 and need a booking.",
+      "The family has made wine here since 1988, and its vines grow at up to 1,440 metres. Try the reds from Giannoudi and Maratheftiko, which they call Vamvakada."
+     ],
+     "chips": [
+      "Walk-in tastings",
+      "Tours from €15"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, at about 1,200 m",
+     "p": [
+      "The big name of the region, with more than 300,000 bottles a year. The cellar is built on three levels, and the vineyards climb the slopes of Madari.",
+      "Visits are by appointment, on weekdays. The winery calls itself the highest in Europe. That is its own claim, and we have not seen a ranking that confirms it."
+     ],
+     "chips": [
+      "By appointment",
+      "Weekdays"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "A 45 m² cellar in the village, now in its fourth generation. Oenologist Christodoulos Xenofontos makes 5,000 bottles a year or less: a dry Xynisteri, a rosé mostly from Grenache and two reds.",
+      "It is a working cellar with no fixed hours. Call 99 149307 and agree on a time. Do not mix it up with the large Kyperounda Winery in the same village."
+     ],
+     "chips": [
+      "Call first",
+      "Tiny family cellar"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, below Madari",
+     "p": [
+      "A small winery with a clear choice of visits, from a one-hour first tasting for €12 to a three-hour tour for €55. The vineyards lie at about 1,300 metres.",
+      "Book ahead for any of them. The start of the Madari trails is a short drive away, so a walk and a tasting fit into one day."
+     ],
+     "chips": [
+      "Booking required",
+      "€12 to €55"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, on the slopes of Papoutsa",
+     "p": [
+      "Fanis Pittalis makes wine in the old houses of his family, some of it in clay jars. Each year brings new wines instead of a fixed range.",
+      "The winery opens on Sundays from 11:00 to sunset. A one-hour tour with four wines costs €17."
+     ],
+     "chips": [
+      "Sundays",
+      "Tour €17"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, at about 1,000 m",
+     "p": [
+      "Two brothers run this tiny winery: one makes the wine, the other cooks at Pernia, the family restaurant where you taste it. Four wines and two spirits cost €15.",
+      "For €60 per person they drive two to four guests to the terraced vineyards in a 4x4. Reserve both."
+     ],
+     "chips": [
+      "Tasting €15",
+      "4x4 tour €60"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, on the eastern side",
+     "p": [
+      "The winery brings back very old Mavro vines on steep slopes at up to 1,350 metres and turns them into red, rosé and even white wine.",
+      "Tours are by appointment. The Ierambelos restaurant on the grounds is open from Friday to Sunday, so you can stay for lunch."
+     ],
+     "chips": [
+      "By appointment",
+      "Restaurant"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, in the Larnaca mountains",
+     "p": [
+      "A new winery, built mostly underground, with concrete tanks and egg-shaped vessels. The winery held its opening party in July 2026.",
+      "Tastings run from Friday to Sunday at 11:00, 13:00 and 15:00, by appointment only. Santa Irene is about 3 km away in a straight line."
+     ],
+     "chips": [
+      "Friday to Sunday",
+      "By appointment"
+     ]
+    }
+   },
+   "table": {
+    "h": "The eight wineries side by side",
+    "note": "Prices and hours were checked in December 2026. Call before you drive up, because small wineries change their hours.",
+    "cols": [
+     "Winery",
+     "Village",
+     "When",
+     "Price",
+     "Booking"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Mon to Sat",
+      "Tour from €15",
+      "For tours"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "Weekdays",
+      "Not published",
+      "Call ahead"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "No fixed hours",
+      "Not published",
+      "Call 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11:00 to 17:00, days depend on the visit",
+      "€12 to €55",
+      "Required"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "Sun, 11:00 to sunset",
+      "€17",
+      "Strongly advised"
+     ],
+     "askon-art": [
+      "Askas",
+      "Tue to Fri, 10:00 to 18:00; Sat by arrangement",
+      "€15 or €60",
+      "Required"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "By appointment; restaurant Fri to Sun",
+      "Not published",
+      "Required"
+     ],
+     "symeon": [
+      "Odou",
+      "Fri to Sun, 11:00, 13:00, 15:00",
+      "Not published",
+      "Required"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "The wine route",
+     "p": [
+      "The official Pitsilia wine route is a loop of about 120 km that starts and ends in Limassol. Take the B8 towards Troodos and turn right after Trimiklini. The road then goes through Pelendri, Potamitissa, Dymes, Kyperounta, Chandria, Polystypos, Alona, Agros, Agios Ioannis and Agios Theodoros.",
+      "You can drive it in a day, but not with a tasting in every village. Two wineries and lunch are enough. Farmakas and Odou lie further east, off this route, and make a separate day."
+     ]
+    },
+    {
+     "h": "When to go",
+     "p": [
+      "Autumn is the best season for wine. Late September to November is harvest time, and the villages hold their festivals. In 2026 Kyperounta had its apple festival in October, Platanistasa its wine festival on 1 November and Pelendri its zivania festival a week later. The 2027 dates were not out when we checked.",
+      "In May the roses bloom in Agros, and the village holds a rose festival over two weekends. In winter it snows above 1,000 metres. In January 2026 the police let only 4x4s and cars with chains through between Kyperounta and Chandria, so check the roads before you leave."
+     ]
+    },
+    {
+     "h": "What else to see",
+     "p": [
+      "Four of the ten painted churches of Troodos on the UNESCO list are in this zone: Timios Stavros in Pelendri, Panagia tou Araka in Lagoudera, Timios Stavros tou Agiasmati near Platanistasa and the Church of the Transfiguration in Palaichori.",
+      "Agros is known for rose water and cured meat. For a walk with a view there is the short Teisia tis Madaris loop, about 3 km. It has been closed for the winter since 17 December 2026, so check before you go."
+     ]
+    },
+    {
+     "h": "Wine and the car",
+     "p": [
+      "You need a car here, and somebody has to stay sober. The limit in Cyprus is 0.5 g of alcohol per litre of blood. For people who have held a licence for less than three years, and for riders of motorcycles and quad bikes, it is 0.2. One full tasting can take you over it. Choose a driver before you set off, or book a taxi or a guided tour."
+     ]
+    }
+   ],
+   "photosText": "A master sommelier explains the region on a map in a three-minute video, and a local winery shows its vineyard at 1,350 metres with the sea on the horizon.",
+   "posts": {
+    "DhAP_3RqRG6": "The highest vineyards in Cyprus on a map, by @neofytidis_ms",
+    "DeOpjogI-1D": "Vineyards of Kyperounta at 1,350 m, by @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Where are the highest vineyards in Cyprus?",
+     "a": "In Pitsilia, in the Troodos mountains. The highest plots are at about 1,500 metres, just below the peak of Madari."
+    },
+    {
+     "q": "Which winery in Pitsilia can I visit without booking?",
+     "a": "Tsiakkas in Pelendri: its tasting room is open from Monday to Saturday. The other wineries on this page ask you to call or book first."
+    },
+    {
+     "q": "How much does a wine tasting in Pitsilia cost?",
+     "a": "From €12 for a first tasting at Ekfraseis to €60 for a 4x4 tour with the family of Askon Art. Many tastings cost €15 to €17. Kyperounda, Santa Irene, Symeon and Xenofontos do not publish prices."
+    },
+    {
+     "q": "What wine should I try in Pitsilia?",
+     "a": "A white Xynisteri and a red Mavro, the two main grapes of the region. If you like darker, stronger reds, ask for Maratheftiko or Giannoudi."
+    },
+    {
+     "q": "How long does it take to get to Pitsilia from Limassol?",
+     "a": "About an hour by car to Kyperounta or Pelendri, without traffic. The last part of the road is winding."
+    }
+   ]
+  },
+  "ru": {
+   "crumb": "Винный район Пицилия",
+   "h1": "Пицилия: самые высокие виноградники Кипра",
+   "seoTitle": "Пицилия, винный район Кипра: винодельни и маршрут",
+   "desc": "Пицилия в горах Троодос: виноградники на высоте до 1500 м, пять сортов, винные правила 2026 года, восемь виноделен, винный маршрут и когда ехать.",
+   "kicker": "Восемь горных виноделен, пять сортов винограда и дорога между ними",
+   "lead": "Пицилия — это горные деревни Троодоса, где виноград растёт на высоте примерно до 1500 метров, выше, чем где-либо ещё на Кипре. Вина здесь свежие на вкус, винодельни маленькие, а дороги медленные. Рассказываем, чем это место отличается от других, что можно узнать по этикетке и какие винодельни пускают к себе гостей.",
+   "facts": [
+    {
+     "k": "Где",
+     "v": "Центр и восток гор Троодос"
+    },
+    {
+     "k": "Винные деревни",
+     "v": "32: 20 в районе Никосии, 11 в районе Лимасола, 1 в районе Ларнаки"
+    },
+    {
+     "k": "Виноградники",
+     "v": "На высоте от 600 до примерно 1500 м"
+    },
+    {
+     "k": "Главные сорта",
+     "v": "Mavro для красных вин, Xynisteri для белых"
+    },
+    {
+     "k": "Сбор урожая",
+     "v": "С конца сентября по ноябрь"
+    },
+    {
+     "k": "На машине до Киперунды",
+     "v": "Около 1 ч из Лимасола, 1 ч 10 мин из Никосии, 1 ч 40 мин из Ларнаки или Пафоса"
+    }
+   ],
+   "body": [
+    {
+     "h": "Где находится Пицилия",
+     "p": [
+      "Пицилия — не город, а центральная и восточная часть гор Троодос, где стоят Агрос, Киперунда, Пелендри, Палехори и другие деревни. Как винная зона она объединяет 32 деревни в трёх районах, а её название с 2006 года защищено в Евросоюзе.",
+      "Виноградники начинаются примерно на 600 метрах и поднимаются примерно до 1500, чуть ниже вершины Мадари. Официальное описание называет их одними из самых высоких в Европе. На Тенерифе виноград растёт ещё выше, примерно до 1700 метров."
+     ]
+    },
+    {
+     "h": "Почему у этого вина другой вкус",
+     "p": [
+      "Дело в высоте. Летом днём здесь бывает 28–30 °C, а ночью температура падает до 17–20 °C. Виноград зреет медленно и сохраняет свежесть, поэтому собирать его начинают поздно: на многих участках в конце сентября, а на самых высоких только в ноябре.",
+      "Помогает и почва. Пицилия лежит на породах, которые когда-то были дном океана. Вокруг Киперунды, Агроса и Димеса земля серая и песчаная, она получилась из породы под названием габбро. В других местах она бурая и каменистая, из диабаза. Извести нет ни в той, ни в другой. Многие лозы растут на узких террасах, которые держатся на каменных стенах, сложенных без раствора, и большую часть работы там делают вручную."
+     ]
+    },
+    {
+     "h": "Пять сортов винограда",
+     "dl": [
+      {
+       "t": "Xynisteri (белый)",
+       "d": "лёгкое и свежее вино с нотами лимона и белых цветов"
+      },
+      {
+       "t": "Mavro (красный)",
+       "d": "лёгкое и сочное вино с вишней; этим сортом занято около 80 % виноградников"
+      },
+      {
+       "t": "Maratheftiko (красный)",
+       "d": "тёмное вино с чёрной вишней и плотной структурой; оно хорошо хранится, а сам сорт в Пицилии называют ещё Vamvakada"
+      },
+      {
+       "t": "Giannoudi (красный)",
+       "d": "ягоды, лавровый лист и травы, свежая кислотность"
+      },
+      {
+       "t": "Ofthalmo (красный)",
+       "d": "бледное ароматное вино, лучше всего молодое; хорош для розового"
+      }
+     ]
+    },
+    {
+     "h": "Что значит слово Pitsilia на этикетке",
+     "p": [
+      "В 2026 году правила для вин под защищённым названием Pitsilia стали строже. Теперь они простые:"
+     ],
+     "ul": [
+      "Белое вино на 100 % сделано из Xynisteri.",
+      "Красное и розовое делают из Mavro, Maratheftiko или Giannoudi. Один из этих сортов может быть единственным, или его в вине не меньше 85 %, а остальное — Ofthalmo.",
+      "Вино из одного Maratheftiko или одного Giannoudi проводит не меньше шести месяцев в дереве и шести в бутылке.",
+      "Лозам не меньше пяти лет, а вино сделано внутри зоны."
+     ]
+    },
+    {
+     "h": "На этикетке нет слова Pitsilia?",
+     "p": [
+      "Это не значит, что вино хуже. Многие здешние винодельни продают бутылки под более широкими названиями Lemesos (Лимасол) или Lefkosia (Никосия), где разрешены и международные сорта, например Shiraz или Cabernet Sauvignon. Если хотите вино, сделанное по строгим правилам, ищите рядом с названием буквы PDO, по-гречески ΠΟΠ."
+     ]
+    }
+   ],
+   "itemsH": "Восемь виноделен, куда можно приехать",
+   "itemsP": "Они идут по порядку вдоль дороги из Лимасола: вверх через Пелендри и Киперунду, а потом на восток, к Фармакасу и Оду. В Tsiakkas на дегустацию можно зайти без записи, во все остальные сначала звоните или записывайтесь.",
+   "items": {
+    "tsiakkas": {
+     "k": "Пелендри, на высоте около 1000 м",
+     "p": [
+      "Начать проще всего с неё. Дегустационный зал открыт с понедельника по субботу, и туда можно просто зайти. Экскурсии с гидом стоят от 15 €, на них нужна запись.",
+      "Семья делает здесь вино с 1988 года, а её лозы растут на высоте до 1440 метров. Попробуйте красные из Giannoudi и Maratheftiko, который здесь называют Vamvakada."
+     ],
+     "chips": [
+      "Дегустация без записи",
+      "Экскурсии от 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Киперунда, на высоте около 1200 м",
+     "p": [
+      "Громкое имя этих мест: больше 300 000 бутылок в год. Погреб построен на трёх уровнях, а виноградники поднимаются по склонам Мадари.",
+      "Гостей принимают по записи, в будни. Винодельня называет себя самой высокой в Европе. Так говорит она сама, а рейтинга, который бы это подтверждал, мы не видели."
+     ],
+     "chips": [
+      "По записи",
+      "По будням"
+     ]
+    },
+    "xenofontos": {
+     "k": "Киперунда, Deisis, 52",
+     "p": [
+      "Погреб на 45 м² в самой деревне, где работает уже четвёртое поколение семьи. Энолог Христодулос Ксенофонтос делает 5000 бутылок в год или меньше: сухое Xynisteri, розовое, в основном из Grenache, и два красных.",
+      "Это рабочий погреб без постоянных часов. Позвоните по номеру 99 149307 и договоритесь о времени. Не путайте его с большой Kyperounda Winery в той же деревне."
+     ],
+     "chips": [
+      "Сначала позвоните",
+      "Крошечный семейный погреб"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Хандрия, под вершиной Мадари",
+     "p": [
+      "Небольшая винодельня с понятным выбором программ: от первой дегустации на час за 12 € до экскурсии на три часа за 55 €. Виноградники лежат на высоте около 1300 метров.",
+      "На любую программу записывайтесь заранее. До начала троп Мадари совсем недалеко на машине, так что прогулка и дегустация помещаются в один день."
+     ],
+     "chips": [
+      "Только по записи",
+      "12–55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Агиос Теодорос, на склонах Папуцы",
+     "p": [
+      "Фанис Питталис делает вино в старых домах своей семьи, часть его — в глиняных кувшинах. Постоянной линейки нет: каждый год появляются новые вина.",
+      "Винодельня открыта по воскресеньям с 11:00 до заката. Экскурсия на час с четырьмя винами стоит 17 €."
+     ],
+     "chips": [
+      "По воскресеньям",
+      "Экскурсия 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Аскас, на высоте около 1000 м",
+     "p": [
+      "Эту крошечную винодельню ведут два брата: один делает вино, другой готовит в Pernia, семейном ресторане, где это вино и пробуют. Четыре вина и два крепких напитка стоят 15 €.",
+      "За 60 € с человека братья везут от двух до четырёх гостей на машине 4×4 к виноградникам на террасах. И то и другое нужно бронировать."
+     ],
+     "chips": [
+      "Дегустация 15 €",
+      "Поездка на 4×4 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Фармакас, на восточной стороне",
+     "p": [
+      "Винодельня возвращает к жизни очень старые лозы Mavro на крутых склонах, на высоте до 1350 метров, и делает из них красное, розовое и даже белое вино.",
+      "Экскурсии — по записи. Ресторан Ierambelos на территории винодельни открыт с пятницы по воскресенье, так что можно остаться на обед."
+     ],
+     "chips": [
+      "По записи",
+      "Ресторан"
+     ]
+    },
+    "symeon": {
+     "k": "Оду, в горах района Ларнаки",
+     "p": [
+      "Новая винодельня, построенная в основном под землёй, с бетонными резервуарами и ёмкостями в форме яйца. Праздник в честь открытия здесь устроили в июле 2026 года.",
+      "Дегустации проходят с пятницы по воскресенье в 11:00, 13:00 и 15:00, только по записи. До Santa Irene около 3 км по прямой."
+     ],
+     "chips": [
+      "С пятницы по воскресенье",
+      "По записи"
+     ]
+    }
+   },
+   "table": {
+    "h": "Восемь виноделен в одной таблице",
+    "note": "Цены и часы проверены в декабре 2026 года. Прежде чем ехать в горы, позвоните: маленькие винодельни меняют часы работы.",
+    "cols": [
+     "Винодельня",
+     "Деревня",
+     "Когда",
+     "Цена",
+     "Запись"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Пелендри",
+      "Пн–сб",
+      "Экскурсия от 15 €",
+      "На экскурсию"
+     ],
+     "kyperounda": [
+      "Киперунда",
+      "По будням",
+      "Не опубликована",
+      "Позвоните заранее"
+     ],
+     "xenofontos": [
+      "Киперунда",
+      "Постоянных часов нет",
+      "Не опубликована",
+      "По телефону 99 149307"
+     ],
+     "ekfraseis": [
+      "Хандрия",
+      "11:00–17:00, дни зависят от программы",
+      "12–55 €",
+      "Обязательна"
+     ],
+     "pittali": [
+      "Агиос Теодорос",
+      "Вс, с 11:00 до заката",
+      "17 €",
+      "Очень желательна"
+     ],
+     "askon-art": [
+      "Аскас",
+      "Вт–пт, 10:00–18:00; сб по договорённости",
+      "15 € или 60 €",
+      "Обязательна"
+     ],
+     "santa-irene": [
+      "Фармакас",
+      "По записи; ресторан пт–вс",
+      "Не опубликована",
+      "Обязательна"
+     ],
+     "symeon": [
+      "Оду",
+      "Пт–вс, 11:00, 13:00, 15:00",
+      "Не опубликована",
+      "Обязательна"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Винный маршрут",
+     "p": [
+      "Официальный винный маршрут Пицилии — это кольцо длиной около 120 км, которое начинается и заканчивается в Лимасоле. Езжайте по B8 в сторону Троодоса и после Тримиклини поверните направо. Дальше дорога идёт через Пелендри, Потамитиссу, Димес, Киперунду, Хандрию, Полистипос, Алону, Агрос, Агиос Иоаннис и Агиос Теодорос.",
+      "Проехать его можно за день, но не с дегустацией в каждой деревне. Двух виноделен и обеда достаточно. Фармакас и Оду лежат дальше к востоку, в стороне от этого маршрута, и на них нужен отдельный день."
+     ]
+    },
+    {
+     "h": "Когда ехать",
+     "p": [
+      "Лучшее время для вина — осень. С конца сентября по ноябрь собирают урожай, а в деревнях проходят праздники. В 2026 году в Киперунде праздник яблок был в октябре, в Платанистасе праздник вина — 1 ноября, а в Пелендри праздник зивании, местной виноградной водки, — неделей позже. Дат на 2027 год, когда мы проверяли, ещё не было.",
+      "В мае в Агросе цветут розы, и деревня устраивает праздник роз, который занимает два уикенда. Зимой выше 1000 метров идёт снег. В январе 2026 года между Киперундой и Хандрией полиция пропускала только машины 4×4 и машины с цепями на колёсах, поэтому перед выездом узнайте, открыты ли дороги."
+     ]
+    },
+    {
+     "h": "Что ещё посмотреть",
+     "p": [
+      "Четыре из десяти расписных церквей Троодоса, внесённых в список ЮНЕСКО, стоят в этой зоне: Тимиос Ставрос в Пелендри, Панагия ту Арака в Лагудере, Тимиос Ставрос ту Агиасмати рядом с Платанистасой и церковь Преображения в Палехори.",
+      "Агрос известен розовой водой и вяленым мясом. Для прогулки с видом есть короткое кольцо «Тисия тис Мадарис», около 3 км. С 17 декабря 2026 года оно закрыто на зиму, поэтому перед поездкой проверьте, открыто ли оно."
+     ]
+    },
+    {
+     "h": "Вино и машина",
+     "p": [
+      "Без машины здесь не обойтись, и кто-то должен остаться трезвым. Предел на Кипре — 0,5 г алкоголя на литр крови, то есть 0,5 промилле. Для тех, кто получил права меньше трёх лет назад, и для водителей мотоциклов и квадроциклов он ниже: 0,2. Одной полной дегустации может хватить, чтобы его превысить. Решите, кто за рулём, ещё до выезда или закажите такси либо экскурсию с гидом."
+     ]
+    }
+   ],
+   "photosText": "В трёхминутном видео мастер-сомелье рассказывает о районе по карте, а местная винодельня показывает свой виноградник на высоте 1350 метров с морем на горизонте.",
+   "posts": {
+    "DhAP_3RqRG6": "Самые высокие виноградники Кипра на карте, от @neofytidis_ms",
+    "DeOpjogI-1D": "Виноградники Киперунды на высоте 1350 м, от @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Где на Кипре самые высокие виноградники?",
+     "a": "В Пицилии, в горах Троодос. Самые высокие участки лежат примерно на 1500 метрах, чуть ниже вершины Мадари."
+    },
+    {
+     "q": "В какую винодельню Пицилии можно приехать без записи?",
+     "a": "В Tsiakkas в Пелендри: её дегустационный зал открыт с понедельника по субботу. Остальные винодельни на этой странице просят сначала позвонить или записаться."
+    },
+    {
+     "q": "Сколько стоит дегустация вина в Пицилии?",
+     "a": "От 12 € за первую дегустацию в Ekfraseis до 60 € за поездку на 4×4 с семьёй Askon Art. Многие дегустации стоят 15–17 €. Kyperounda, Santa Irene, Symeon и Xenofontos цены не публикуют."
+    },
+    {
+     "q": "Какое вино попробовать в Пицилии?",
+     "a": "Белое Xynisteri и красное Mavro: это два главных сорта района. Если любите красные темнее и насыщеннее, спросите Maratheftiko или Giannoudi."
+    },
+    {
+     "q": "Сколько ехать до Пицилии из Лимасола?",
+     "a": "Около часа на машине до Киперунды или Пелендри, если нет пробок. Последняя часть дороги извилистая."
+    }
+   ]
+  },
+  "el": {
+   "crumb": "Οινική περιοχή Πιτσιλιάς",
+   "h1": "Πιτσιλιά, οι ψηλότεροι αμπελώνες της Κύπρου",
+   "seoTitle": "Πιτσιλιά Κύπρου: κρασί, οινοποιεία και οινικός δρόμος",
+   "desc": "Πιτσιλιά, στα βουνά του Τροόδους: αμπέλια έως τα 1.500 μ., πέντε ποικιλίες, οι κανόνες του 2026, οκτώ οινοποιεία, ο οινικός δρόμος και πότε να πάτε.",
+   "kicker": "Οκτώ ορεινά οινοποιεία, πέντε ποικιλίες και ο δρόμος που τα ενώνει",
+   "lead": "Η Πιτσιλιά είναι μια ομάδα ορεινών χωριών στο Τρόοδος, όπου τα αμπέλια φτάνουν περίπου τα 1.500 μέτρα, ψηλότερα από οπουδήποτε αλλού στην Κύπρο. Το κρασί είναι δροσερό, τα οινοποιεία μικρά και οι δρόμοι αργοί. Εδώ θα δείτε τι κάνει το μέρος να ξεχωρίζει, τι σας λέει η ετικέτα και ποια οινοποιεία σας ανοίγουν την πόρτα.",
+   "facts": [
+    {
+     "k": "Πού βρίσκεται",
+     "v": "Κεντρικό και ανατολικό Τρόοδος"
+    },
+    {
+     "k": "Χωριά της οινικής ζώνης",
+     "v": "32: 20 στην επαρχία Λευκωσίας, 11 στη Λεμεσό, 1 στη Λάρνακα"
+    },
+    {
+     "k": "Αμπελώνες",
+     "v": "Από τα 600 έως περίπου τα 1.500 μ."
+    },
+    {
+     "k": "Κύριες ποικιλίες",
+     "v": "Mavro για το ερυθρό, Xynisteri για το λευκό"
+    },
+    {
+     "k": "Τρύγος",
+     "v": "Από τα τέλη Σεπτεμβρίου ως τον Νοέμβριο"
+    },
+    {
+     "k": "Με αυτοκίνητο ως την Κυπερούντα",
+     "v": "Περίπου 1 ώρα από τη Λεμεσό, 1 ώρα και 10 λεπτά από τη Λευκωσία, 1 ώρα και 40 λεπτά από τη Λάρνακα ή την Πάφο"
+    }
+   ],
+   "body": [
+    {
+     "h": "Πού είναι η Πιτσιλιά",
+     "p": [
+      "Η Πιτσιλιά δεν είναι πόλη. Είναι το κεντρικό και ανατολικό κομμάτι του Τροόδους, με χωριά όπως ο Αγρός, η Κυπερούντα, το Πελένδρι και το Παλαιχώρι. Ως οινική ζώνη έχει 32 χωριά σε τρεις επαρχίες, και το όνομά της προστατεύεται στην ΕΕ από το 2006.",
+      "Οι αμπελώνες ξεκινούν περίπου στα 600 μέτρα και ανεβαίνουν περίπου ως τα 1.500, λίγο κάτω από την κορυφή της Μαδαρής. Η επίσημη περιγραφή τούς κατατάσσει στους ψηλότερους της Ευρώπης. Στην Τενερίφη τα αμπέλια φτάνουν ακόμη ψηλότερα, περίπου στα 1.700 μέτρα."
+     ]
+    },
+    {
+     "h": "Γιατί το κρασί έχει άλλη γεύση",
+     "p": [
+      "Ο λόγος είναι το υψόμετρο. Το καλοκαίρι η μέρα φτάνει εδώ τους 28 με 30 °C και η νύχτα πέφτει στους 17 με 20 °C. Τα σταφύλια ωριμάζουν αργά και κρατούν τη φρεσκάδα τους, γι' αυτό και ο τρύγος αρχίζει αργά: στα τέλη Σεπτεμβρίου σε πολλά αμπέλια, και μόλις τον Νοέμβριο στα ψηλότερα.",
+      "Βοηθά και το χώμα. Η Πιτσιλιά πατά σε πετρώματα που κάποτε ήταν βυθός ωκεανού. Γύρω από την Κυπερούντα, τον Αγρό και τις Δύμες το έδαφος είναι γκρίζο και αμμώδες, από ένα πέτρωμα που λέγεται γάββρος. Αλλού είναι καφέ και πετρώδες, από διαβάση. Κανένα από τα δύο δεν έχει ασβέστη. Πολλά κλήματα στέκονται σε στενές αναβαθμίδες που τις κρατούν ξερολιθιές, και εκεί η περισσότερη δουλειά γίνεται με τα χέρια."
+     ]
+    },
+    {
+     "h": "Οι πέντε ποικιλίες",
+     "dl": [
+      {
+       "t": "Xynisteri (λευκή)",
+       "d": "ελαφρύ και δροσερό κρασί, με λεμόνι και λευκά άνθη"
+      },
+      {
+       "t": "Mavro (ερυθρή)",
+       "d": "ελαφρύ και ζουμερό κρασί, με κεράσι· πιάνει γύρω στο 80% των αμπελώνων"
+      },
+      {
+       "t": "Maratheftiko (ερυθρή)",
+       "d": "σκούρο κρασί, με μαύρο κεράσι και γερή δομή· αντέχει στον χρόνο, και στην Πιτσιλιά η ποικιλία λέγεται και Vamvakada"
+      },
+      {
+       "t": "Giannoudi (ερυθρή)",
+       "d": "μούρα, δάφνη και βότανα, με δροσερή οξύτητα"
+      },
+      {
+       "t": "Ofthalmo (ερυθρή)",
+       "d": "ανοιχτόχρωμο και αρωματικό κρασί, στα καλύτερά του όταν είναι νέο, καλό για ροζέ"
+      }
+     ]
+    },
+    {
+     "h": "Τι σημαίνει η λέξη Πιτσιλιά στην ετικέτα",
+     "p": [
+      "Το 2026 οι κανόνες για τα κρασιά με την προστατευόμενη ονομασία Πιτσιλιά έγιναν πιο αυστηροί. Τώρα είναι απλοί:"
+     ],
+     "ul": [
+      "Το λευκό κρασί είναι 100% Xynisteri.",
+      "Το ερυθρό και το ροζέ γίνονται από Mavro, Maratheftiko ή Giannoudi. Μία από αυτές τις ποικιλίες μπορεί να είναι μόνη της ή να αποτελεί τουλάχιστον το 85%, με Ofthalmo για το υπόλοιπο.",
+      "Ένα κρασί μόνο από Maratheftiko ή μόνο από Giannoudi μένει τουλάχιστον έξι μήνες σε ξύλο και έξι στη φιάλη.",
+      "Τα κλήματα είναι τουλάχιστον πέντε ετών και το κρασί φτιάχνεται μέσα στη ζώνη."
+     ]
+    },
+    {
+     "h": "Δεν γράφει Πιτσιλιά η ετικέτα;",
+     "p": [
+      "Αυτό δεν σημαίνει ότι το κρασί είναι χειρότερο. Πολλά οινοποιεία της περιοχής πουλούν τις φιάλες τους με τα ευρύτερα ονόματα Λεμεσός (Lemesos) ή Λευκωσία (Lefkosia), που επιτρέπουν και διεθνείς ποικιλίες όπως το Shiraz ή το Cabernet Sauvignon. Αν θέλετε κρασί φτιαγμένο με τους αυστηρούς κανόνες, ψάξτε δίπλα στο όνομα τα γράμματα ΠΟΠ, ή PDO στα αγγλικά."
+     ]
+    }
+   ],
+   "itemsH": "Οκτώ οινοποιεία για επίσκεψη",
+   "itemsP": "Η σειρά ακολουθεί τον δρόμο από τη Λεμεσό προς τα πάνω, μέσα από το Πελένδρι και την Κυπερούντα, και μετά ανατολικά ως τον Φαρμακά και την Οδού. Στο Tsiakkas μπορείτε να δοκιμάσετε κρασιά χωρίς κράτηση· στα υπόλοιπα τηλεφωνήστε ή κλείστε πρώτα.",
+   "items": {
+    "tsiakkas": {
+     "k": "Πελένδρι, περίπου στα 1.000 μ.",
+     "p": [
+      "Το πιο εύκολο για αρχή. Η αίθουσα γευσιγνωσίας είναι ανοιχτή Δευτέρα έως Σάββατο και μπορείτε να μπείτε χωρίς κράτηση. Οι ξεναγήσεις ξεκινούν από 15 € και θέλουν κράτηση.",
+      "Η οικογένεια φτιάχνει κρασί εδώ από το 1988, και τα αμπέλια της φτάνουν τα 1.440 μέτρα. Δοκιμάστε τα ερυθρά από Giannoudi και Maratheftiko, που εδώ το λένε Vamvakada."
+     ],
+     "chips": [
+      "Γευσιγνωσία χωρίς κράτηση",
+      "Ξεναγήσεις από 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Κυπερούντα, περίπου στα 1.200 μ.",
+     "p": [
+      "Το μεγάλο όνομα της περιοχής, με πάνω από 300.000 φιάλες τον χρόνο. Η κάβα είναι χτισμένη σε τρία επίπεδα και οι αμπελώνες ανεβαίνουν στις πλαγιές της Μαδαρής.",
+      "Οι επισκέψεις γίνονται με ραντεβού, τις καθημερινές. Το οινοποιείο λέει ότι είναι το ψηλότερο της Ευρώπης. Αυτό το υποστηρίζει το ίδιο, και εμείς δεν έχουμε δει κατάταξη που να το επιβεβαιώνει."
+     ],
+     "chips": [
+      "Με ραντεβού",
+      "Καθημερινές"
+     ]
+    },
+    "xenofontos": {
+     "k": "Κυπερούντα, Deisis 52",
+     "p": [
+      "Ένα κελάρι 45 m² μέσα στο χωριό, που το κρατά πια η τέταρτη γενιά της οικογένειας. Ο οινολόγος Χριστόδουλος Ξενοφώντος φτιάχνει 5.000 φιάλες τον χρόνο ή και λιγότερες: ένα ξηρό Xynisteri, ένα ροζέ κυρίως από Grenache και δύο ερυθρά.",
+      "Είναι χώρος δουλειάς, χωρίς σταθερό ωράριο. Τηλεφωνήστε στο 99 149307 και συμφωνήστε ώρα. Μην το μπερδέψετε με το μεγάλο Kyperounda Winery στο ίδιο χωριό."
+     ],
+     "chips": [
+      "Τηλεφωνήστε πρώτα",
+      "Μικροσκοπικό οικογενειακό κελάρι"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Χανδριά, κάτω από τη Μαδαρή",
+     "p": [
+      "Μικρό οινοποιείο με ξεκάθαρες επιλογές επίσκεψης, από μια πρώτη γευσιγνωσία μίας ώρας με 12 € έως μια τρίωρη ξενάγηση με 55 €. Οι αμπελώνες βρίσκονται περίπου στα 1.300 μέτρα.",
+      "Όποια κι αν διαλέξετε, κλείστε από πριν. Η αρχή των μονοπατιών της Μαδαρής είναι πολύ κοντά με το αυτοκίνητο, οπότε ένας περίπατος και μια γευσιγνωσία χωρούν στην ίδια μέρα."
+     ],
+     "chips": [
+      "Απαραίτητη κράτηση",
+      "12 έως 55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Άγιος Θεόδωρος, στις πλαγιές της Παπούτσας",
+     "p": [
+      "Ο Φάνης Πιττάλης φτιάχνει κρασί στα παλιά σπίτια της οικογένειάς του, ένα μέρος του σε πιθάρια. Κάθε χρονιά φέρνει καινούρια κρασιά αντί για μια σταθερή σειρά.",
+      "Το οινοποιείο ανοίγει τις Κυριακές από τις 11:00 ως το ηλιοβασίλεμα. Μια ξενάγηση μίας ώρας με τέσσερα κρασιά κοστίζει 17 €."
+     ],
+     "chips": [
+      "Κυριακές",
+      "Ξενάγηση 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Ασκάς, περίπου στα 1.000 μ.",
+     "p": [
+      "Δύο αδέλφια κρατούν αυτό το μικροσκοπικό οινοποιείο: ο ένας φτιάχνει το κρασί και ο άλλος μαγειρεύει στο Pernia, το οικογενειακό εστιατόριο όπου θα το δοκιμάσετε. Τέσσερα κρασιά και δύο αποστάγματα κοστίζουν 15 €.",
+      "Με 60 € το άτομο πηγαίνουν δύο έως τέσσερις επισκέπτες με 4x4 στους αμπελώνες με τις αναβαθμίδες. Και τα δύο θέλουν κράτηση."
+     ],
+     "chips": [
+      "Γευσιγνωσία 15 €",
+      "Βόλτα με 4x4 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Φαρμακάς, στην ανατολική πλευρά",
+     "p": [
+      "Το οινοποιείο ξαναζωντανεύει πολύ παλιά κλήματα Mavro σε απότομες πλαγιές, σε υψόμετρο έως 1.350 μέτρα, και τα κάνει ερυθρό, ροζέ, ακόμη και λευκό κρασί.",
+      "Οι ξεναγήσεις γίνονται με ραντεβού. Το εστιατόριο Ierambelos, μέσα στον χώρο του οινοποιείου, είναι ανοιχτό Παρασκευή έως Κυριακή, οπότε μπορείτε να μείνετε για φαγητό."
+     ],
+     "chips": [
+      "Με ραντεβού",
+      "Εστιατόριο"
+     ]
+    },
+    "symeon": {
+     "k": "Οδού, στην ορεινή Λάρνακα",
+     "p": [
+      "Ένα καινούριο οινοποιείο, χτισμένο κυρίως κάτω από τη γη, με τσιμεντένιες δεξαμενές και δοχεία σε σχήμα αυγού. Τη γιορτή για τα εγκαίνιά του την έκανε τον Ιούλιο του 2026.",
+      "Οι γευσιγνωσίες γίνονται Παρασκευή έως Κυριακή στις 11:00, στις 13:00 και στις 15:00, μόνο με ραντεβού. Το Santa Irene απέχει περίπου 3 χλμ. σε ευθεία γραμμή."
+     ],
+     "chips": [
+      "Παρασκευή έως Κυριακή",
+      "Με ραντεβού"
+     ]
+    }
+   },
+   "table": {
+    "h": "Τα οκτώ οινοποιεία δίπλα δίπλα",
+    "note": "Οι τιμές και τα ωράρια ελέγχθηκαν τον Δεκέμβριο του 2026. Τηλεφωνήστε πριν ανεβείτε, γιατί τα μικρά οινοποιεία αλλάζουν τις ώρες τους.",
+    "cols": [
+     "Οινοποιείο",
+     "Χωριό",
+     "Πότε",
+     "Τιμή",
+     "Κράτηση"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Πελένδρι",
+      "Δευτ.–Σάβ.",
+      "Ξενάγηση από 15 €",
+      "Για ξενάγηση"
+     ],
+     "kyperounda": [
+      "Κυπερούντα",
+      "Καθημερινές",
+      "Δεν δημοσιεύεται",
+      "Τηλεφωνήστε πριν"
+     ],
+     "xenofontos": [
+      "Κυπερούντα",
+      "Χωρίς σταθερό ωράριο",
+      "Δεν δημοσιεύεται",
+      "Τηλέφωνο 99 149307"
+     ],
+     "ekfraseis": [
+      "Χανδριά",
+      "11:00–17:00, οι μέρες εξαρτώνται από την επίσκεψη",
+      "12 έως 55 €",
+      "Απαραίτητη"
+     ],
+     "pittali": [
+      "Άγιος Θεόδωρος",
+      "Κυρ., 11:00 ως το ηλιοβασίλεμα",
+      "17 €",
+      "Συνιστάται θερμά"
+     ],
+     "askon-art": [
+      "Ασκάς",
+      "Τρ.–Παρ., 10:00–18:00· Σάβ. κατόπιν συνεννόησης",
+      "15 € ή 60 €",
+      "Απαραίτητη"
+     ],
+     "santa-irene": [
+      "Φαρμακάς",
+      "Με ραντεβού· εστιατόριο Παρ.–Κυρ.",
+      "Δεν δημοσιεύεται",
+      "Απαραίτητη"
+     ],
+     "symeon": [
+      "Οδού",
+      "Παρ.–Κυρ., 11:00, 13:00, 15:00",
+      "Δεν δημοσιεύεται",
+      "Απαραίτητη"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Ο οινικός δρόμος",
+     "p": [
+      "Ο επίσημος οινικός δρόμος «Πιτσιλιά» είναι μια κυκλική διαδρομή περίπου 120 χλμ. που ξεκινά και τελειώνει στη Λεμεσό. Πάρτε τον B8 προς το Τρόοδος και στρίψτε δεξιά μετά την Τριμίκλινη. Από εκεί ο δρόμος περνά από το Πελένδρι, την Ποταμίτισσα, τις Δύμες, την Κυπερούντα, τη Χανδριά, τον Πολύστυπο, την Άλωνα, τον Αγρό, τον Άγιο Ιωάννη και τον Άγιο Θεόδωρο.",
+      "Γίνεται σε μία μέρα, αλλά όχι με γευσιγνωσία σε κάθε χωριό. Δύο οινοποιεία και ένα μεσημεριανό φτάνουν. Ο Φαρμακάς και η Οδού είναι πιο ανατολικά, έξω από αυτή τη διαδρομή, και θέλουν δική τους μέρα."
+     ]
+    },
+    {
+     "h": "Πότε να πάτε",
+     "p": [
+      "Για το κρασί η καλύτερη εποχή είναι το φθινόπωρο. Από τα τέλη Σεπτεμβρίου ως τον Νοέμβριο γίνεται ο τρύγος και τα χωριά έχουν τις γιορτές τους. Το 2026 η Κυπερούντα έκανε τη γιορτή του μήλου τον Οκτώβριο, η Πλατανιστάσα τη γιορτή του κρασιού την 1η Νοεμβρίου και το Πελένδρι τη γιορτή της ζιβανίας μία εβδομάδα αργότερα. Οι ημερομηνίες για το 2027 δεν είχαν βγει όταν το ελέγξαμε.",
+      "Τον Μάιο ανθίζουν τα τριαντάφυλλα στον Αγρό, και το χωριό τα γιορτάζει με φεστιβάλ σε δύο Σαββατοκύριακα. Τον χειμώνα χιονίζει πάνω από τα 1.000 μέτρα. Τον Ιανουάριο του 2026 η αστυνομία άφηνε να περάσουν από την Κυπερούντα ως τη Χανδριά μόνο 4x4 και αυτοκίνητα με αλυσίδες, γι' αυτό ελέγξτε τους δρόμους πριν ξεκινήσετε."
+     ]
+    },
+    {
+     "h": "Τι άλλο να δείτε",
+     "p": [
+      "Τέσσερις από τις δέκα ζωγραφισμένες εκκλησίες του Τροόδους στον κατάλογο της UNESCO βρίσκονται σε αυτή τη ζώνη: ο Τίμιος Σταυρός στο Πελένδρι, η Παναγία του Άρακα στα Λαγουδερά, ο Τίμιος Σταυρός του Αγιασμάτι κοντά στην Πλατανιστάσα και η Μεταμόρφωση του Σωτήρος στο Παλαιχώρι.",
+      "Ο Αγρός είναι γνωστός για το ροδόσταμο και τα αλλαντικά του. Για περίπατο με θέα υπάρχει η σύντομη κυκλική διαδρομή Τείσια της Μαδαρής, περίπου 3 χλμ. Από τις 17 Δεκεμβρίου 2026 είναι κλειστή για τον χειμώνα, γι' αυτό ελέγξτε πριν πάτε."
+     ]
+    },
+    {
+     "h": "Κρασί και οδήγηση",
+     "p": [
+      "Εδώ χρειάζεστε αυτοκίνητο, και κάποιος πρέπει να μείνει νηφάλιος. Το όριο στην Κύπρο είναι 0,5 γραμμάρια αλκοόλης ανά λίτρο αίματος. Για όσους έχουν άδεια οδήγησης λιγότερο από τρία χρόνια και για όσους οδηγούν μοτοσικλέτα ή γουρούνα είναι 0,2. Μία ολόκληρη γευσιγνωσία μπορεί να σας βγάλει πάνω από το όριο. Ορίστε ποιος θα οδηγήσει πριν ξεκινήσετε ή κλείστε ταξί ή οργανωμένη εκδρομή."
+     ]
+    }
+   ],
+   "photosText": "Ένας master sommelier εξηγεί την περιοχή πάνω στον χάρτη σε ένα βίντεο τριών λεπτών, και ένα τοπικό οινοποιείο δείχνει τον αμπελώνα του στα 1.350 μέτρα, με τη θάλασσα στον ορίζοντα.",
+   "posts": {
+    "DhAP_3RqRG6": "Οι ψηλότεροι αμπελώνες της Κύπρου στον χάρτη, από @neofytidis_ms",
+    "DeOpjogI-1D": "Αμπελώνες της Κυπερούντας στα 1.350 μ., από @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Πού βρίσκονται οι ψηλότεροι αμπελώνες της Κύπρου;",
+     "a": "Στην Πιτσιλιά, στα βουνά του Τροόδους. Τα ψηλότερα αμπέλια είναι περίπου στα 1.500 μέτρα, λίγο κάτω από την κορυφή της Μαδαρής."
+    },
+    {
+     "q": "Ποιο οινοποιείο της Πιτσιλιάς δέχεται επισκέπτες χωρίς κράτηση;",
+     "a": "Το Tsiakkas στο Πελένδρι: η αίθουσα γευσιγνωσίας του είναι ανοιχτή Δευτέρα έως Σάββατο. Τα υπόλοιπα οινοποιεία αυτής της σελίδας ζητούν να τηλεφωνήσετε ή να κλείσετε πρώτα."
+    },
+    {
+     "q": "Πόσο κοστίζει μια γευσιγνωσία στην Πιτσιλιά;",
+     "a": "Από 12 € για μια πρώτη γευσιγνωσία στο Ekfraseis έως 60 € για τη βόλτα με 4x4 με την οικογένεια του Askon Art. Πολλές γευσιγνωσίες κοστίζουν 15 έως 17 €. Τα Kyperounda, Santa Irene, Symeon και Xenofontos δεν δημοσιεύουν τιμές."
+    },
+    {
+     "q": "Ποιο κρασί να δοκιμάσω στην Πιτσιλιά;",
+     "a": "Ένα λευκό Xynisteri και ένα ερυθρό Mavro, από τις δύο κύριες ποικιλίες της περιοχής. Αν σας αρέσουν τα πιο σκούρα και δυνατά ερυθρά, ζητήστε Maratheftiko ή Giannoudi."
+    },
+    {
+     "q": "Πόση ώρα είναι η Πιτσιλιά από τη Λεμεσό;",
+     "a": "Περίπου μία ώρα με το αυτοκίνητο ως την Κυπερούντα ή το Πελένδρι, χωρίς κίνηση. Το τελευταίο κομμάτι του δρόμου έχει πολλές στροφές."
+    }
+   ]
+  },
+  "he": {
+   "crumb": "אזור היין פיציליה",
+   "h1": "פיציליה, הכרמים הגבוהים ביותר בקפריסין",
+   "seoTitle": "אזור היין פיציליה בקפריסין: היקבים ודרך היין",
+   "desc": "פיציליה בהרי טרודוס: כרמים עד גובה 1,500 מטר, חמישה זני ענבים, כללי היין של 2026, שמונה יקבים שאפשר לבקר בהם, דרך היין ומתי כדאי לנסוע.",
+   "kicker": "שמונה יקבים בהרים, חמישה זני ענבים והדרך שמחברת ביניהם",
+   "lead": "פיציליה היא קבוצה של כפרים בהרי טרודוס, שבהם הגפנים גדלות עד גובה של כ־1,500 מטר, יותר מבכל מקום אחר בקפריסין. היין רענן, היקבים קטנים והכבישים איטיים. כאן מוסבר מה מייחד את המקום, מה אפשר ללמוד מהתווית על הבקבוק ואילו יקבים מקבלים מבקרים.",
+   "facts": [
+    {
+     "k": "איפה",
+     "v": "מרכז הטרודוס ומזרחו"
+    },
+    {
+     "k": "כפרי יין",
+     "v": "32 כפרים: 20 במחוז ניקוסיה, 11 במחוז לימסול ו־1 במחוז לרנקה"
+    },
+    {
+     "k": "כרמים",
+     "v": "מגובה 600 מטר עד כ־1,500 מטר"
+    },
+    {
+     "k": "הזנים העיקריים",
+     "v": "Mavro לאדום, Xynisteri ללבן"
+    },
+    {
+     "k": "בציר",
+     "v": "מסוף ספטמבר עד נובמבר"
+    },
+    {
+     "k": "ברכב לקיפרונטה",
+     "v": "כ־1 ש׳ מלימסול, 1 ש׳ ו־10 דק׳ מניקוסיה, 1 ש׳ ו־40 דק׳ מלרנקה או מפאפוס"
+    }
+   ],
+   "body": [
+    {
+     "h": "איפה נמצאת פיציליה",
+     "p": [
+      "פיציליה היא לא עיר. זה החלק המרכזי והמזרחי של הרי טרודוס, עם כפרים כמו אגרוס, קיפרונטה, פלנדרי ופלאיחורי. כאזור יין יש בה 32 כפרים בשלושה מחוזות, והשם מוגן באיחוד האירופי מאז 2006.",
+      "הכרמים מתחילים בגובה של כ־600 מטר ומטפסים עד כ־1,500 מטר, קצת מתחת לפסגת מדרי. בתיאור הרשמי כתוב שהם מהגבוהים באירופה. בטנריף מגדלים גפנים גבוה עוד יותר, עד כ־1,700 מטר."
+     ]
+    },
+    {
+     "h": "למה ליין כאן יש טעם אחר",
+     "p": [
+      "הסיבה היא הגובה. בימי הקיץ חם כאן 28 עד 30 מעלות, ובלילה הטמפרטורה יורדת ל־17 עד 20 מעלות. הענבים מבשילים לאט ושומרים על הרעננות שלהם, ולכן הבציר מתחיל מאוחר: בחלקות רבות בסוף ספטמבר, ובגבוהות ביותר רק בנובמבר.",
+      "גם האדמה עוזרת. פיציליה יושבת על סלע שהיה פעם קרקעית של אוקיינוס. סביב קיפרונטה, אגרוס ודימס האדמה אפורה וחולית, מסלע שנקרא גברו. באזורים אחרים היא חומה ואבנית, מסלע שנקרא דיאבז. בשתיהן אין גיר. גפנים רבות גדלות על טרסות צרות שנתמכות בקירות אבן בלי מלט, ורוב העבודה שם נעשית בידיים."
+     ]
+    },
+    {
+     "h": "חמשת זני הענבים",
+     "dl": [
+      {
+       "t": "Xynisteri (לבן)",
+       "d": "קליל ורענן, עם לימון ופרחים לבנים"
+      },
+      {
+       "t": "Mavro (אדום)",
+       "d": "קליל ועסיסי, עם דובדבן; הוא מכסה כ־80% משטח הכרמים"
+      },
+      {
+       "t": "Maratheftiko (אדום)",
+       "d": "כהה, עם דובדבן שחור ומבנה יציב; הוא מתיישן היטב, ובפיציליה קוראים לו גם Vamvakada"
+      },
+      {
+       "t": "Giannoudi (אדום)",
+       "d": "פירות יער, עלי דפנה ועשבי תיבול, עם חומציות רעננה"
+      },
+      {
+       "t": "Ofthalmo (אדום)",
+       "d": "בהיר וריחני, הכי טוב כשהוא צעיר ומתאים לרוזה"
+      }
+     ]
+    },
+    {
+     "h": "מה אומרת המילה Pitsilia על התווית",
+     "p": [
+      "ב־2026 הוחמרו הכללים ליינות שנמכרים תחת השם המוגן Pitsilia. עכשיו הם פשוטים:"
+     ],
+     "ul": [
+      "יין לבן עשוי 100% Xynisteri.",
+      "יין אדום ורוזה עושים מ־Mavro, מ־Maratheftiko או מ־Giannoudi. זן אחד מהם יכול לעמוד לבדו, או להיות לפחות 85% מהיין, והשאר Ofthalmo.",
+      "יין שעשוי כולו מ־Maratheftiko או מ־Giannoudi מתיישן לפחות שישה חודשים בעץ ושישה בבקבוק.",
+      "הגפנים בנות חמש שנים לפחות, והיין מיוצר בתוך האזור."
+     ]
+    },
+    {
+     "h": "ואם לא כתוב Pitsilia על התווית?",
+     "p": [
+      "זה לא אומר שהיין פחות טוב. יקבים רבים כאן מוכרים את הבקבוקים שלהם תחת שמות של אזורים רחבים יותר, Lemesos (לימסול) או Lefkosia (ניקוסיה), שבהם מותרים גם זנים בינלאומיים כמו Shiraz או Cabernet Sauvignon. מי שרוצה יין שיוצר לפי הכללים המחמירים צריך לחפש ליד השם את האותיות PDO, או ΠΟΠ ביוונית."
+     ]
+    }
+   ],
+   "itemsH": "שמונה יקבים לביקור",
+   "itemsP": "הם מסודרים לאורך הדרך שעולה מלימסול דרך פלנדרי וקיפרונטה וממשיכה מזרחה לפרמקאס ולאודו. ב־Tsiakkas אפשר להיכנס לטעימה בלי הזמנה, ובכל השאר צריך להתקשר או להזמין מראש.",
+   "items": {
+    "tsiakkas": {
+     "k": "פלנדרי, בגובה של כ־1,000 מטר",
+     "p": [
+      "היקב שהכי קל להתחיל בו. חדר הטעימות פתוח בימים שני עד שבת, ואפשר פשוט להיכנס. סיורים מודרכים מתחילים ב־€15, ובהם צריך הזמנה מראש.",
+      "המשפחה מייצרת כאן יין מאז 1988, והגפנים שלה גדלות עד גובה 1,440 מטר. כדאי לטעום את היינות האדומים מ־Giannoudi ומ־Maratheftiko, שבמשפחה קוראים לו Vamvakada."
+     ],
+     "chips": [
+      "טעימה בלי הזמנה",
+      "סיורים מ־€15"
+     ]
+    },
+    "kyperounda": {
+     "k": "קיפרונטה, בגובה של כ־1,200 מטר",
+     "p": [
+      "השם הגדול של האזור, עם יותר מ־300,000 בקבוקים בשנה. המרתף בנוי בשלוש קומות, והכרמים מטפסים על מדרונות מדרי.",
+      "הביקורים בתיאום מראש, בימים שני עד שישי. היקב מציג את עצמו כגבוה ביותר באירופה. זו טענה שלו, ולא ראינו דירוג שמאשר אותה."
+     ],
+     "chips": [
+      "בתיאום מראש",
+      "שני עד שישי"
+     ]
+    },
+    "xenofontos": {
+     "k": "קיפרונטה, רחוב Deisis 52",
+     "p": [
+      "מרתף של 45 מ״ר בתוך הכפר, שכבר עבר לדור הרביעי. היינן כריסטודולוס קסנופונטוס מייצר 5,000 בקבוקים בשנה או פחות: Xynisteri יבש, רוזה שרובו Grenache ושני יינות אדומים.",
+      "זה מרתף עבודה בלי שעות קבועות. מתקשרים למספר ⁦99 149307⁩ וקובעים שעה. לא להתבלבל עם Kyperounda Winery הגדול שבאותו כפר."
+     ],
+     "chips": [
+      "להתקשר קודם",
+      "מרתף משפחתי קטנטן"
+     ]
+    },
+    "ekfraseis": {
+     "k": "חנדריה, למרגלות מדרי",
+     "p": [
+      "יקב קטן עם תפריט ביקורים ברור, מטעימת היכרות של שעה ב־€12 ועד סיור של שלוש שעות ב־€55. הכרמים נמצאים בגובה של כ־1,300 מטר.",
+      "את כל הביקורים מזמינים מראש. תחילת שבילי מדרי נמצאת נסיעה קצרה משם, כך שאפשר לשלב הליכה וטעימה ביום אחד."
+     ],
+     "chips": [
+      "חובה להזמין מראש",
+      "€12 עד €55"
+     ]
+    },
+    "pittali": {
+     "k": "אגיוס תאודורוס, על מדרונות פפוצה",
+     "p": [
+      "פאניס פיטליס מייצר יין בבתים הישנים של משפחתו, וחלק מהיין נעשה בכדי חרס. בכל שנה יוצאים יינות חדשים במקום סדרה קבועה.",
+      "היקב נפתח בימי ראשון מ־11:00 עד השקיעה. סיור של שעה עם ארבעה יינות עולה €17."
+     ],
+     "chips": [
+      "ימי ראשון",
+      "סיור €17"
+     ]
+    },
+    "askon-art": {
+     "k": "אסקאס, בגובה של כ־1,000 מטר",
+     "p": [
+      "שני אחים מנהלים את היקב הקטנטן הזה: אחד מייצר את היין, והשני מבשל ב־Pernia, המסעדה המשפחתית שבה טועמים אותו. ארבעה יינות ושני משקאות חריפים עולים €15.",
+      "ב־€60 לאדם הם לוקחים שניים עד ארבעה אורחים אל הכרמים המדורגים ברכב 4x4. את שתי האפשרויות מזמינים מראש."
+     ],
+     "chips": [
+      "טעימה €15",
+      "סיור 4x4 ב־€60"
+     ]
+    },
+    "santa-irene": {
+     "k": "פרמקאס, בצד המזרחי",
+     "p": [
+      "היקב מחזיר לחיים גפני Mavro ישנות מאוד במדרונות תלולים, עד גובה 1,350 מטר, ועושה מהן יין אדום, רוזה ואפילו לבן.",
+      "הסיורים בתיאום מראש. המסעדה Ierambelos שבשטח היקב פתוחה מיום שישי עד יום ראשון, כך שאפשר להישאר לארוחת צהריים."
+     ],
+     "chips": [
+      "בתיאום מראש",
+      "מסעדה"
+     ]
+    },
+    "symeon": {
+     "k": "אודו, בהרי לרנקה",
+     "p": [
+      "יקב חדש, שרובו בנוי מתחת לאדמה, עם מכלי בטון וכלים בצורת ביצה. מסיבת הפתיחה שלו התקיימה ביולי 2026.",
+      "הטעימות מתקיימות מיום שישי עד יום ראשון ב־11:00, ב־13:00 וב־15:00, רק בתיאום מראש. Santa Irene נמצא כ־3 ק״מ משם בקו אווירי."
+     ],
+     "chips": [
+      "שישי עד ראשון",
+      "בתיאום מראש"
+     ]
+    }
+   },
+   "table": {
+    "h": "שמונת היקבים זה לצד זה",
+    "note": "המחירים והשעות נבדקו בדצמבר 2026. כדאי להתקשר לפני שעולים להרים, כי יקבים קטנים משנים את השעות שלהם.",
+    "cols": [
+     "יקב",
+     "כפר",
+     "מתי",
+     "מחיר",
+     "הזמנה"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "פלנדרי",
+      "שני עד שבת",
+      "סיור מ־€15",
+      "לסיורים"
+     ],
+     "kyperounda": [
+      "קיפרונטה",
+      "שני עד שישי",
+      "לא פורסם",
+      "להתקשר מראש"
+     ],
+     "xenofontos": [
+      "קיפרונטה",
+      "אין שעות קבועות",
+      "לא פורסם",
+      "טלפון ⁦99 149307⁩"
+     ],
+     "ekfraseis": [
+      "חנדריה",
+      "11:00 עד 17:00, הימים תלויים בסוג הביקור",
+      "€12 עד €55",
+      "חובה"
+     ],
+     "pittali": [
+      "אגיוס תאודורוס",
+      "ראשון, מ־11:00 עד השקיעה",
+      "€17",
+      "מומלץ מאוד"
+     ],
+     "askon-art": [
+      "אסקאס",
+      "שלישי עד שישי, 10:00 עד 18:00; שבת בתיאום",
+      "€15 או €60",
+      "חובה"
+     ],
+     "santa-irene": [
+      "פרמקאס",
+      "בתיאום מראש; המסעדה שישי עד ראשון",
+      "לא פורסם",
+      "חובה"
+     ],
+     "symeon": [
+      "אודו",
+      "שישי עד ראשון, 11:00, 13:00, 15:00",
+      "לא פורסם",
+      "חובה"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "דרך היין",
+     "p": [
+      "דרך היין הרשמית של פיציליה היא מסלול מעגלי של כ־120 ק״מ שמתחיל ונגמר בלימסול. נוסעים בכביש B8 לכיוון טרודוס ופונים ימינה אחרי טרימיקליני. משם הדרך עוברת בפלנדרי, פוטמיטיסה, דימס, קיפרונטה, חנדריה, פוליסטיפוס, אלונה, אגרוס, אגיוס יואניס ואגיוס תאודורוס.",
+      "אפשר לעבור את כולה ביום אחד, אבל לא עם טעימה בכל כפר. שני יקבים וארוחת צהריים מספיקים. פרמקאס ואודו נמצאים מזרחה יותר, מחוץ למסלול הזה, ומתאימים ליום נפרד."
+     ]
+    },
+    {
+     "h": "מתי לנסוע",
+     "p": [
+      "הסתיו הוא העונה הטובה ביותר ליין. מסוף ספטמבר עד נובמבר בוצרים את הענבים, ובכפרים נערכים פסטיבלים. ב־2026 התקיימו פסטיבל התפוחים של קיפרונטה באוקטובר, פסטיבל היין של פלטניסטסה ב־1 בנובמבר ופסטיבל הזיבניה של פלנדרי שבוע אחר כך. כשבדקנו, התאריכים של 2027 עוד לא פורסמו.",
+      "במאי פורחים הוורדים באגרוס, והכפר חוגג את פסטיבל הוורדים בשני סופי שבוע. בחורף יורד שלג מעל גובה 1,000 מטר. בינואר 2026 המשטרה אפשרה רק לרכבי 4x4 ולמכוניות עם שרשראות לעבור בין קיפרונטה לחנדריה, ולכן כדאי לבדוק את מצב הכבישים לפני שיוצאים."
+     ]
+    },
+    {
+     "h": "מה עוד לראות",
+     "p": [
+      "ארבע מתוך עשר הכנסיות המצוירות של הטרודוס שברשימת UNESCO נמצאות באזור הזה: טימיוס סטברוס בפלנדרי, פנאגיה טו אראקה בלגודרה, טימיוס סטברוס טו אגיאסמטי ליד פלטניסטסה וכנסיית מטמורפוסיס טו סוטירוס בפלאיחורי.",
+      "אגרוס ידוע במי הוורדים ובבשרים המעושנים שלו. למי שרוצה ללכת קצת ברגל וליהנות מהנוף יש המסלול המעגלי הקצר טייסיה טיס מדריס, כ־3 ק״מ. מאז 17 בדצמבר 2026 הוא סגור לחורף, אז כדאי לבדוק לפני שיוצאים."
+     ]
+    },
+    {
+     "h": "יין ונהיגה",
+     "p": [
+      "כאן צריך רכב, ומישהו חייב להישאר פיכח. הגבול בקפריסין הוא 0.5 גרם אלכוהול לליטר דם. למי שמחזיק ברישיון פחות משלוש שנים, ולרוכבי אופנועים וטרקטורונים, הגבול הוא 0.2. טעימה מלאה אחת יכולה להעביר אתכם את הגבול. החליטו מי נוהג לפני שיוצאים, או הזמינו מונית או סיור מאורגן."
+     ]
+    }
+   ],
+   "photosText": "מאסטר סומלייה מסביר את האזור על מפה בסרטון של שלוש דקות, ויקב מקומי מראה את הכרם שלו בגובה 1,350 מטר, עם הים באופק.",
+   "posts": {
+    "DhAP_3RqRG6": "הכרמים הגבוהים ביותר בקפריסין על המפה, מאת @neofytidis_ms",
+    "DeOpjogI-1D": "הכרמים של קיפרונטה בגובה 1,350 מטר, מאת @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "איפה נמצאים הכרמים הגבוהים ביותר בקפריסין?",
+     "a": "בפיציליה, בהרי טרודוס. החלקות הגבוהות ביותר נמצאות בגובה של כ־1,500 מטר, קצת מתחת לפסגת מדרי."
+    },
+    {
+     "q": "באיזה יקב בפיציליה אפשר לבקר בלי הזמנה?",
+     "a": "ב־Tsiakkas שבפלנדרי: חדר הטעימות שלו פתוח בימים שני עד שבת. שאר היקבים בעמוד הזה מבקשים להתקשר או להזמין קודם."
+    },
+    {
+     "q": "כמה עולה טעימת יין בפיציליה?",
+     "a": "מ־€12 לטעימת היכרות ב־Ekfraseis ועד €60 לסיור 4x4 עם המשפחה של Askon Art. טעימות רבות עולות €15 עד €17. היקבים Kyperounda, Santa Irene, Symeon ו־Xenofontos לא מפרסמים מחירים."
+    },
+    {
+     "q": "איזה יין כדאי לטעום בפיציליה?",
+     "a": "Xynisteri לבן ו־Mavro אדום, שני הזנים העיקריים של האזור. מי שאוהב יינות אדומים כהים וחזקים יותר יכול לבקש Maratheftiko או Giannoudi."
+    },
+    {
+     "q": "כמה זמן נוסעים מלימסול לפיציליה?",
+     "a": "בערך שעה ברכב לקיפרונטה או לפלנדרי, בלי פקקים. החלק האחרון של הדרך מפותל."
+    }
+   ]
+  },
+  "pl": {
+   "crumb": "Region winiarski Pitsilia",
+   "h1": "Pitsilia, najwyżej położone winnice na Cyprze",
+   "seoTitle": "Pitsilia, region winiarski na Cyprze: winiarnie i trasa",
+   "desc": "Pitsilia w górach Troodos: winnice do 1500 m, pięć szczepów, zasady dla win z 2026 roku, osiem winiarni do odwiedzenia, szlak wina i kiedy jechać.",
+   "kicker": "Osiem górskich winiarni, pięć szczepów i droga, która je łączy",
+   "lead": "Pitsilia to grupa górskich wiosek w Troodos, gdzie winorośl rośnie nawet na wysokości około 1500 metrów, wyżej niż gdziekolwiek indziej na Cyprze. Wino jest tu świeże, winiarnie małe, a drogi powolne. Piszemy, czym to miejsce się wyróżnia, co mówi etykieta i które winiarnie przyjmują gości.",
+   "facts": [
+    {
+     "k": "Gdzie",
+     "v": "Środkowa i wschodnia część Troodos"
+    },
+    {
+     "k": "Wioski winiarskie",
+     "v": "32: 20 w dystrykcie Nikozji, 11 w dystrykcie Limassolu, 1 w dystrykcie Larnaki"
+    },
+    {
+     "k": "Winnice",
+     "v": "Od 600 do około 1500 m"
+    },
+    {
+     "k": "Główne szczepy",
+     "v": "Mavro na wina czerwone, Xynisteri na białe"
+    },
+    {
+     "k": "Winobranie",
+     "v": "Od końca września do listopada"
+    },
+    {
+     "k": "Samochodem do Kyperounty",
+     "v": "Około 1 godz. z Limassolu, 1 godz. 10 min z Nikozji, 1 godz. 40 min z Larnaki lub Pafos"
+    }
+   ],
+   "body": [
+    {
+     "h": "Gdzie leży Pitsilia",
+     "p": [
+      "Pitsilia nie jest miastem. To środkowa i wschodnia część gór Troodos z wioskami takimi jak Agros, Kyperounta, Pelendri i Palaichori. Jako strefa winiarska obejmuje 32 wioski w trzech dystryktach, a jej nazwa jest chroniona w UE od 2006 roku.",
+      "Winnice zaczynają się na wysokości około 600 metrów i wspinają się do około 1500, tuż poniżej szczytu Madari. Oficjalny opis zalicza je do najwyżej położonych w Europie. Na Teneryfie winorośl rośnie jeszcze wyżej, do około 1700 metrów."
+     ]
+    },
+    {
+     "h": "Dlaczego wino smakuje tu inaczej",
+     "p": [
+      "Powodem jest wysokość. W letnie dni jest tu od 28 do 30 °C, a nocą temperatura spada do 17–20 °C. Winogrona dojrzewają powoli i zachowują świeżość, dlatego zbiory zaczynają się późno: na wielu działkach pod koniec września, a na najwyższych dopiero w listopadzie.",
+      "Pomaga też gleba. Pitsilia leży na skałach, które kiedyś były dnem oceanu. Wokół Kyperounty, Agros i Dymes ziemia jest szara i piaszczysta, a powstała ze skały zwanej gabro. W innych miejscach jest brązowa i kamienista, z diabazu. Ani jedna, ani druga nie zawiera wapienia. Wiele krzewów rośnie na wąskich tarasach podpartych murkami z kamienia bez zaprawy, gdzie większość prac wykonuje się ręcznie."
+     ]
+    },
+    {
+     "h": "Pięć szczepów",
+     "dl": [
+      {
+       "t": "Xynisteri (biały)",
+       "d": "lekkie i świeże wino z nutą cytryny i białych kwiatów"
+      },
+      {
+       "t": "Mavro (czerwony)",
+       "d": "lekkie i soczyste, z nutą wiśni; ten szczep zajmuje około 80% winnic"
+      },
+      {
+       "t": "Maratheftiko (czerwony)",
+       "d": "ciemne, z nutą czarnej wiśni i mocną strukturą; dobrze się starzeje, a w Pitsilii nazywa się je też Vamvakada"
+      },
+      {
+       "t": "Giannoudi (czerwony)",
+       "d": "owoce jagodowe, liść laurowy i zioła, ze świeżą kwasowością"
+      },
+      {
+       "t": "Ofthalmo (czerwony)",
+       "d": "jasne i pachnące, najlepsze młode, dobre na różowe"
+      }
+     ]
+    },
+    {
+     "h": "Co oznacza słowo Pitsilia na etykiecie",
+     "p": [
+      "W 2026 roku zaostrzono zasady dla win sprzedawanych pod chronioną nazwą Pitsilia. Teraz są proste:"
+     ],
+     "ul": [
+      "Białe wino to w 100% Xynisteri.",
+      "Czerwone i różowe robi się z Mavro, Maratheftiko lub Giannoudi. Jeden z tych szczepów może wystąpić sam albo stanowić co najmniej 85%, a resztę uzupełnia Ofthalmo.",
+      "Wino z samego Maratheftiko lub Giannoudi spędza co najmniej sześć miesięcy w drewnie i sześć w butelce.",
+      "Krzewy mają co najmniej pięć lat, a wino powstaje w granicach strefy."
+     ]
+    },
+    {
+     "h": "Na etykiecie nie ma słowa Pitsilia?",
+     "p": [
+      "To nie znaczy, że wino jest gorsze. Wiele tutejszych winiarni sprzedaje swoje butelki pod nazwami większych obszarów, Lemesos (Limassol) lub Lefkosia (Nikozja), które dopuszczają też szczepy międzynarodowe, na przykład Shiraz czy Cabernet Sauvignon. Jeśli chcesz wina zrobionego według surowych zasad, szukaj obok nazwy liter PDO, po grecku ΠΟΠ."
+     ]
+    }
+   ],
+   "itemsH": "Osiem winiarni do odwiedzenia",
+   "itemsP": "Podajemy je w kolejności wzdłuż drogi z Limassolu w górę przez Pelendri i Kyperountę, a potem na wschód do Farmakas i Odou. W Tsiakkas na degustację wejdziesz bez rezerwacji, do pozostałych najpierw zadzwoń albo zarezerwuj wizytę.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, na wysokości około 1000 m",
+     "p": [
+      "Od niej najłatwiej zacząć. Sala degustacyjna jest otwarta od poniedziałku do soboty i można wejść bez zapowiedzi. Zwiedzanie z przewodnikiem kosztuje od 15 € i wymaga rezerwacji.",
+      "Rodzina robi tu wino od 1988 roku, a jej winnice sięgają 1440 metrów. Spróbuj czerwonych win z Giannoudi i Maratheftiko, które rodzina nazywa Vamvakada."
+     ],
+     "chips": [
+      "Degustacja bez rezerwacji",
+      "Zwiedzanie od 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, na wysokości około 1200 m",
+     "p": [
+      "Najbardziej znana marka regionu, ponad 300 000 butelek rocznie. Piwnica ma trzy poziomy, a winnice wspinają się po zboczach Madari.",
+      "Wizyty odbywają się po umówieniu, w dni powszednie. Winiarnia nazywa siebie najwyżej położoną w Europie. To jej własne słowa, a my nie widzieliśmy rankingu, który by to potwierdzał."
+     ],
+     "chips": [
+      "Po umówieniu",
+      "Dni powszednie"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "Piwnica o powierzchni 45 m² w środku wioski, prowadzona już przez czwarte pokolenie. Enolog Christodoulos Xenofontos robi najwyżej 5000 butelek rocznie: wytrawne Xynisteri, różowe głównie z Grenache i dwa wina czerwone.",
+      "To pracująca piwnica bez stałych godzin. Zadzwoń pod numer 99 149307 i umów się na konkretną porę. Nie pomyl jej z dużą Kyperounda Winery w tej samej wiosce."
+     ],
+     "chips": [
+      "Najpierw zadzwoń",
+      "Maleńka rodzinna piwnica"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, poniżej Madari",
+     "p": [
+      "Mała winiarnia z jasną ofertą wizyt: od godzinnej pierwszej degustacji za 12 € po trzygodzinne zwiedzanie za 55 €. Winnice leżą na wysokości około 1300 metrów.",
+      "Każdą wizytę trzeba zarezerwować wcześniej. Początek szlaków na Madari jest niedaleko, kawałek samochodem, więc spacer i degustacja zmieszczą się w jednym dniu."
+     ],
+     "chips": [
+      "Wymagana rezerwacja",
+      "Od 12 do 55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, na zboczach góry Papoutsa",
+     "p": [
+      "Fanis Pittalis robi wino w starych domach swojej rodziny, część w glinianych dzbanach. Co roku powstają nowe wina zamiast stałej oferty.",
+      "Winiarnia jest otwarta w niedziele od 11:00 do zachodu słońca. Godzinne zwiedzanie z czterema winami kosztuje 17 €."
+     ],
+     "chips": [
+      "Niedziele",
+      "Zwiedzanie 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, na wysokości około 1000 m",
+     "p": [
+      "Tę maleńką winiarnię prowadzą dwaj bracia: jeden robi wino, drugi gotuje w rodzinnej restauracji Pernia, w której się tego wina próbuje. Cztery wina i dwa mocne alkohole kosztują 15 €.",
+      "Za 60 € od osoby zabierają od dwóch do czterech gości samochodem 4x4 do winnic na tarasach. Jedno i drugie trzeba zarezerwować."
+     ],
+     "chips": [
+      "Degustacja 15 €",
+      "Wycieczka 4x4 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, po wschodniej stronie",
+     "p": [
+      "Winiarnia przywraca do życia bardzo stare krzewy Mavro na stromych zboczach, na wysokości do 1350 metrów, i robi z nich wino czerwone, różowe, a nawet białe.",
+      "Zwiedzanie odbywa się po umówieniu. Restauracja Ierambelos na terenie winiarni jest otwarta od piątku do niedzieli, więc można zostać na obiad."
+     ],
+     "chips": [
+      "Po umówieniu",
+      "Restauracja"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, w górach Larnaki",
+     "p": [
+      "Nowa winiarnia, zbudowana w większości pod ziemią, z betonowymi zbiornikami i kadziami w kształcie jaja. Uroczyste otwarcie odbyło się w lipcu 2026 roku.",
+      "Degustacje odbywają się od piątku do niedzieli o 11:00, 13:00 i 15:00, tylko po umówieniu. Do Santa Irene jest stąd w linii prostej około 3 km."
+     ],
+     "chips": [
+      "Od piątku do niedzieli",
+      "Po umówieniu"
+     ]
+    }
+   },
+   "table": {
+    "h": "Porównanie ośmiu winiarni",
+    "note": "Ceny i godziny sprawdziliśmy w grudniu 2026 roku. Zadzwoń, zanim pojedziesz w góry, bo małe winiarnie zmieniają godziny.",
+    "cols": [
+     "Winiarnia",
+     "Wioska",
+     "Kiedy",
+     "Cena",
+     "Rezerwacja"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Pon.–sob.",
+      "Zwiedzanie od 15 €",
+      "Na zwiedzanie"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "Dni powszednie",
+      "Nie podano",
+      "Zadzwoń wcześniej"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "Bez stałych godzin",
+      "Nie podano",
+      "Zadzwoń: 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11:00–17:00, dni zależą od rodzaju wizyty",
+      "12–55 €",
+      "Wymagana"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "Niedz., od 11:00 do zachodu słońca",
+      "17 €",
+      "Zdecydowanie zalecana"
+     ],
+     "askon-art": [
+      "Askas",
+      "Wt.–pt. 10:00–18:00; sob. po uzgodnieniu",
+      "15 € lub 60 €",
+      "Wymagana"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "Po umówieniu; restauracja pt.–niedz.",
+      "Nie podano",
+      "Wymagana"
+     ],
+     "symeon": [
+      "Odou",
+      "Pt.–niedz., 11:00, 13:00, 15:00",
+      "Nie podano",
+      "Wymagana"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Szlak wina",
+     "p": [
+      "Oficjalny szlak wina Pitsilia to pętla o długości około 120 km, która zaczyna się i kończy w Limassolu. Jedź drogą B8 w stronę Troodos i za Trimiklini skręć w prawo. Dalej trasa prowadzi przez Pelendri, Potamitissę, Dymes, Kyperountę, Chandrię, Polystypos, Alonę, Agros, Agios Ioannis i Agios Theodoros.",
+      "Całość da się przejechać w jeden dzień, ale nie z degustacją w każdej wiosce. Dwie winiarnie i obiad wystarczą. Farmakas i Odou leżą dalej na wschód, poza tą trasą, i lepiej przeznaczyć na nie osobny dzień."
+     ]
+    },
+    {
+     "h": "Kiedy jechać",
+     "p": [
+      "Najlepsza pora na wino to jesień. Od końca września do listopada trwa winobranie, a w wioskach odbywają się festyny. W 2026 roku Kyperounta miała święto jabłek w październiku, Platanistasa święto wina 1 listopada, a Pelendri święto zivanii tydzień później. Kiedy to sprawdzaliśmy, terminów na 2027 rok jeszcze nie było.",
+      "W maju w Agros kwitną róże i przez dwa weekendy trwa tu święto róż. Zimą powyżej 1000 metrów pada śnieg. W styczniu 2026 roku policja przepuszczała między Kyperountą a Chandrią tylko samochody 4x4 i auta z łańcuchami, więc przed wyjazdem sprawdź stan dróg."
+     ]
+    },
+    {
+     "h": "Co jeszcze zobaczyć",
+     "p": [
+      "W tej strefie stoją cztery z dziesięciu malowanych kościołów Troodos z listy UNESCO: Timios Stavros w Pelendri, Panagia tou Araka w Lagouderze, Timios Stavros tou Agiasmati koło Platanistasy i kościół Przemienienia Pańskiego (Metamorfosis tou Sotiros) w Palaichori.",
+      "Agros słynie z wody różanej i wędlin. Na spacer z widokiem jest krótka pętla Teisia tis Madaris, około 3 km. Od 17 grudnia 2026 roku jest zamknięta na zimę, więc sprawdź przed wyjazdem."
+     ]
+    },
+    {
+     "h": "Wino i samochód",
+     "p": [
+      "Samochód jest tu potrzebny, a ktoś musi zostać trzeźwy. Limit na Cyprze to 0,5 promila alkoholu we krwi. Dla osób, które mają prawo jazdy krócej niż trzy lata, oraz dla kierujących motocyklami i quadami wynosi 0,2 promila. Jedna pełna degustacja może wystarczyć, żeby go przekroczyć. Przed wyjazdem ustalcie, kto prowadzi, albo zamówcie taksówkę lub wycieczkę z przewodnikiem."
+     ]
+    }
+   ],
+   "photosText": "W trzyminutowym filmie master sommelier objaśnia region na mapie, a miejscowa winiarnia pokazuje swoją winnicę na wysokości 1350 metrów, z morzem na horyzoncie.",
+   "posts": {
+    "DhAP_3RqRG6": "Najwyżej położone winnice Cypru na mapie – @neofytidis_ms",
+    "DeOpjogI-1D": "Winnice Kyperounty na wysokości 1350 m – @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Gdzie są najwyżej położone winnice na Cyprze?",
+     "a": "W Pitsilii, w górach Troodos. Najwyższe działki leżą na wysokości około 1500 metrów, tuż poniżej szczytu Madari."
+    },
+    {
+     "q": "Do której winiarni w Pitsilii można przyjechać bez rezerwacji?",
+     "a": "Do Tsiakkas w Pelendri: jej sala degustacyjna jest otwarta od poniedziałku do soboty. Pozostałe winiarnie z tej strony proszą, żeby najpierw zadzwonić albo zarezerwować."
+    },
+    {
+     "q": "Ile kosztuje degustacja wina w Pitsilii?",
+     "a": "Od 12 € za pierwszą degustację w Ekfraseis do 60 € za wycieczkę samochodem 4x4 z rodziną z Askon Art. Wiele degustacji kosztuje od 15 do 17 €. Kyperounda, Santa Irene, Symeon i Xenofontos nie podają cen."
+    },
+    {
+     "q": "Jakiego wina spróbować w Pitsilii?",
+     "a": "Białego Xynisteri i czerwonego Mavro, czyli win z dwóch głównych szczepów regionu. Jeśli wolisz ciemniejsze i mocniejsze czerwone, poproś o Maratheftiko lub Giannoudi."
+    },
+    {
+     "q": "Ile jedzie się do Pitsilii z Limassolu?",
+     "a": "Około godziny samochodem do Kyperounty lub Pelendri, bez korków. Ostatni odcinek drogi jest kręty."
+    }
+   ]
+  },
+  "de": {
+   "crumb": "Weinregion Pitsilia",
+   "h1": "Pitsilia, die höchsten Weinberge Zyperns",
+   "seoTitle": "Weinregion Pitsilia auf Zypern: Weingüter und Route",
+   "desc": "Pitsilia im Troodos-Gebirge: Weinberge bis auf 1.500 m, fünf Rebsorten, die Weinregeln von 2026, acht Weingüter zum Besuchen, Weinstraße und Reisezeit.",
+   "kicker": "Acht Bergweingüter, fünf Rebsorten und die Straße, die sie verbindet",
+   "lead": "Pitsilia ist eine Gruppe von Bergdörfern im Troodos-Gebirge. Reben wachsen hier auf bis zu etwa 1.500 Metern, höher als irgendwo sonst auf Zypern. Der Wein ist frisch, die Weingüter sind klein, und auf den Straßen kommt man nur langsam voran. Hier steht, was die Gegend besonders macht, was das Etikett verrät und welche Weingüter Besucher empfangen.",
+   "facts": [
+    {
+     "k": "Lage",
+     "v": "Mitte und Osten des Troodos-Gebirges"
+    },
+    {
+     "k": "Weindörfer",
+     "v": "32: 20 im Bezirk Nikosia, 11 im Bezirk Limassol, 1 im Bezirk Larnaka"
+    },
+    {
+     "k": "Weinberge",
+     "v": "Auf 600 bis etwa 1.500 m"
+    },
+    {
+     "k": "Wichtigste Rebsorten",
+     "v": "Mavro für Rotwein, Xynisteri für Weißwein"
+    },
+    {
+     "k": "Weinlese",
+     "v": "Ende September bis November"
+    },
+    {
+     "k": "Mit dem Auto nach Kyperounta",
+     "v": "Etwa 1 Std. ab Limassol, 1 Std. 10 Min. ab Nikosia, 1 Std. 40 Min. ab Larnaka oder Paphos"
+    }
+   ],
+   "body": [
+    {
+     "h": "Wo Pitsilia liegt",
+     "p": [
+      "Pitsilia ist keine Stadt, sondern der mittlere und östliche Teil des Troodos-Gebirges, mit Dörfern wie Agros, Kyperounta, Pelendri und Palaichori. Als Weinbaugebiet umfasst es 32 Dörfer in drei Bezirken, und der Name ist seit 2006 in der EU geschützt.",
+      "Die Weinberge beginnen auf etwa 600 Metern und reichen bis auf etwa 1.500 Meter, knapp unter den Gipfel des Madari. Die offizielle Beschreibung zählt sie zu den höchsten Europas. Auf Teneriffa geht es noch höher hinauf, bis auf etwa 1.700 Meter."
+     ]
+    },
+    {
+     "h": "Warum der Wein anders schmeckt",
+     "p": [
+      "Der Grund ist die Höhe. An Sommertagen wird es hier 28 bis 30 °C warm, nachts kühlt es auf 17 bis 20 °C ab. Die Trauben reifen langsam und behalten ihre Frische. Deshalb beginnt die Lese spät: in vielen Lagen Ende September, in den höchsten erst im November.",
+      "Auch der Boden hilft mit. Pitsilia liegt auf Gestein, das einst der Grund eines Ozeans war. Rund um Kyperounta, Agros und Dymes ist die Erde grau und sandig, sie stammt von einem Gestein namens Gabbro. Anderswo ist sie braun und steinig, dort ist es Diabas. Kalk enthalten beide nicht. Viele Reben stehen auf schmalen Terrassen, die von Trockenmauern gehalten werden, und die meiste Arbeit wird dort von Hand gemacht."
+     ]
+    },
+    {
+     "h": "Die fünf Rebsorten",
+     "dl": [
+      {
+       "t": "Xynisteri (weiß)",
+       "d": "leicht und frisch, mit Zitrone und weißen Blüten"
+      },
+      {
+       "t": "Mavro (rot)",
+       "d": "leicht und saftig, mit Kirsche; wächst auf rund 80 % der Rebfläche"
+      },
+      {
+       "t": "Maratheftiko (rot)",
+       "d": "dunkel, mit Schwarzkirsche und fester Struktur; lässt sich gut lagern und heißt in Pitsilia auch Vamvakada"
+      },
+      {
+       "t": "Giannoudi (rot)",
+       "d": "Beeren, Lorbeer und Kräuter, mit frischer Säure"
+      },
+      {
+       "t": "Ofthalmo (rot)",
+       "d": "hell und duftig, am besten jung getrunken, gut für Rosé"
+      }
+     ]
+    },
+    {
+     "h": "Was das Wort Pitsilia auf dem Etikett bedeutet",
+     "p": [
+      "2026 wurden die Regeln für Weine mit dem geschützten Namen Pitsilia strenger. Jetzt sind sie einfach:"
+     ],
+     "ul": [
+      "Weißwein besteht zu 100 % aus Xynisteri.",
+      "Rotwein und Rosé werden aus Mavro, Maratheftiko oder Giannoudi gemacht. Eine dieser Sorten steht allein, oder sie macht mindestens 85 % aus und der Rest ist Ofthalmo.",
+      "Ein reiner Maratheftiko oder Giannoudi reift mindestens sechs Monate im Holz und sechs in der Flasche.",
+      "Die Reben sind mindestens fünf Jahre alt, und der Wein wird innerhalb des Gebiets gemacht."
+     ]
+    },
+    {
+     "h": "Kein Pitsilia auf dem Etikett?",
+     "p": [
+      "Das heißt nicht, dass der Wein schlechter ist. Viele Weingüter hier verkaufen ihre Flaschen unter den weiter gefassten Namen Lemesos (Limassol) oder Lefkosia (Nikosia), die auch internationale Rebsorten wie Shiraz oder Cabernet Sauvignon erlauben. Wer einen Wein nach den strengen Regeln möchte, achtet neben dem Namen auf die Buchstaben PDO (geschützte Ursprungsbezeichnung), auf Griechisch ΠΟΠ."
+     ]
+    }
+   ],
+   "itemsH": "Acht Weingüter zum Besuchen",
+   "itemsP": "Die Reihenfolge folgt der Straße von Limassol hinauf über Pelendri und Kyperounta und dann nach Osten bis Farmakas und Odou. Bei Tsiakkas kann man ohne Anmeldung verkosten, bei allen anderen gilt: vorher anrufen oder buchen.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, auf etwa 1.000 m",
+     "p": [
+      "Der einfachste Einstieg. Der Verkostungsraum ist von Montag bis Samstag geöffnet, und man kann einfach hineingehen. Führungen gibt es ab 15 €, dafür braucht man eine Buchung.",
+      "Die Familie macht hier seit 1988 Wein, und ihre Reben wachsen auf bis zu 1.440 Metern. Einen Versuch wert sind die Rotweine aus Giannoudi und Maratheftiko, der hier Vamvakada heißt."
+     ],
+     "chips": [
+      "Verkostung ohne Anmeldung",
+      "Führungen ab 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, auf etwa 1.200 m",
+     "p": [
+      "Der große Name der Region, mit mehr als 300.000 Flaschen im Jahr. Der Keller ist auf drei Ebenen gebaut, und die Weinberge ziehen sich die Hänge des Madari hinauf.",
+      "Besuche gibt es nach Vereinbarung, montags bis freitags. Das Weingut bezeichnet sich als das höchstgelegene Europas. Das ist seine eigene Aussage, und eine Rangliste, die sie bestätigt, haben wir nicht gesehen."
+     ],
+     "chips": [
+      "Nach Vereinbarung",
+      "Mo bis Fr"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "Ein 45 m² großer Keller im Dorf, heute in vierter Generation. Der Önologe Christodoulos Xenofontos macht höchstens 5.000 Flaschen im Jahr: einen trockenen Xynisteri, einen Rosé überwiegend aus Grenache und zwei Rotweine.",
+      "In diesem Keller wird gearbeitet, feste Öffnungszeiten gibt es nicht. Am besten unter 99 149307 anrufen und eine Zeit ausmachen. Nicht verwechseln mit der großen Kyperounda Winery im selben Dorf."
+     ],
+     "chips": [
+      "Vorher anrufen",
+      "Winziger Familienkeller"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, unterhalb des Madari",
+     "p": [
+      "Ein kleines Weingut mit einer übersichtlichen Auswahl an Besuchen, von der einstündigen ersten Verkostung für 12 € bis zur dreistündigen Führung für 55 €. Die Weinberge liegen auf etwa 1.300 Metern.",
+      "Jeder Besuch muss vorher gebucht werden. Die Wanderwege am Madari beginnen nur eine kurze Autofahrt entfernt, eine Wanderung und eine Verkostung passen also in einen Tag."
+     ],
+     "chips": [
+      "Buchung erforderlich",
+      "12 bis 55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, an den Hängen des Papoutsa",
+     "p": [
+      "Fanis Pittalis macht Wein in den alten Häusern der Familie, einen Teil davon in Tonkrügen. Statt eines festen Sortiments gibt es jedes Jahr neue Weine.",
+      "Das Weingut öffnet sonntags von 11:00 Uhr bis Sonnenuntergang. Eine einstündige Führung mit vier Weinen kostet 17 €."
+     ],
+     "chips": [
+      "Sonntags",
+      "Führung 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, auf etwa 1.000 m",
+     "p": [
+      "Zwei Brüder führen dieses winzige Weingut: Der eine macht den Wein, der andere kocht im Pernia, dem Restaurant der Familie, in dem man ihn probiert. Vier Weine und zwei Spirituosen kosten 15 €.",
+      "Für 60 € pro Person fahren sie zwei bis vier Gäste im 4x4-Geländewagen zu den Terrassenweinbergen. Beides vorher reservieren."
+     ],
+     "chips": [
+      "Verkostung 15 €",
+      "4x4-Tour 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, auf der Ostseite",
+     "p": [
+      "Das Weingut belebt sehr alte Mavro-Reben an steilen Hängen auf bis zu 1.350 Metern neu und macht daraus Rotwein, Rosé und sogar Weißwein.",
+      "Führungen gibt es nach Vereinbarung. Das Restaurant Ierambelos auf dem Gelände ist von Freitag bis Sonntag geöffnet, man kann also zum Mittagessen bleiben."
+     ],
+     "chips": [
+      "Nach Vereinbarung",
+      "Restaurant"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, in den Bergen des Bezirks Larnaka",
+     "p": [
+      "Ein neues Weingut, größtenteils unter der Erde gebaut, mit Betontanks und eiförmigen Behältern. Sein Eröffnungsfest feierte es im Juli 2026.",
+      "Verkostungen gibt es von Freitag bis Sonntag um 11:00, 13:00 und 15:00 Uhr, nur nach Vereinbarung. Santa Irene liegt etwa 3 km Luftlinie entfernt."
+     ],
+     "chips": [
+      "Freitag bis Sonntag",
+      "Nach Vereinbarung"
+     ]
+    }
+   },
+   "table": {
+    "h": "Die acht Weingüter im Vergleich",
+    "note": "Preise und Zeiten haben wir im Dezember 2026 geprüft. Kleine Weingüter ändern ihre Öffnungszeiten, also vor der Fahrt hinauf anrufen.",
+    "cols": [
+     "Weingut",
+     "Dorf",
+     "Wann",
+     "Preis",
+     "Buchung"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Mo bis Sa",
+      "Führung ab 15 €",
+      "Für Führungen"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "Mo bis Fr",
+      "Nicht veröffentlicht",
+      "Vorher anrufen"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "Keine festen Zeiten",
+      "Nicht veröffentlicht",
+      "Anrufen: 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11:00 bis 17:00 Uhr, Tage je nach Art des Besuchs",
+      "12 bis 55 €",
+      "Erforderlich"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "So, 11:00 Uhr bis Sonnenuntergang",
+      "17 €",
+      "Dringend empfohlen"
+     ],
+     "askon-art": [
+      "Askas",
+      "Di bis Fr, 10:00 bis 18:00 Uhr; Sa nach Absprache",
+      "15 € oder 60 €",
+      "Erforderlich"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "Nach Vereinbarung; Restaurant Fr bis So",
+      "Nicht veröffentlicht",
+      "Erforderlich"
+     ],
+     "symeon": [
+      "Odou",
+      "Fr bis So, 11:00, 13:00, 15:00 Uhr",
+      "Nicht veröffentlicht",
+      "Erforderlich"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Die Weinstraße",
+     "p": [
+      "Die offizielle Weinstraße Pitsilia ist eine Rundstrecke von etwa 120 km, die in Limassol beginnt und endet. Man nimmt die B8 Richtung Troodos und biegt hinter Trimiklini rechts ab. Dann führt die Straße durch Pelendri, Potamitissa, Dymes, Kyperounta, Chandria, Polystypos, Alona, Agros, Agios Ioannis und Agios Theodoros.",
+      "Die Runde ist an einem Tag zu schaffen, aber nicht mit einer Verkostung in jedem Dorf. Zwei Weingüter und ein Mittagessen reichen. Farmakas und Odou liegen weiter östlich, abseits dieser Strecke, und ergeben einen eigenen Tagesausflug."
+     ]
+    },
+    {
+     "h": "Die beste Zeit für einen Besuch",
+     "p": [
+      "Für Wein ist der Herbst die beste Jahreszeit. Von Ende September bis November wird gelesen, und die Dörfer feiern ihre Feste. 2026 hatte Kyperounta im Oktober sein Apfelfest, Platanistasa am 1. November sein Weinfest und Pelendri eine Woche später sein Zivania-Fest. Die Termine für 2027 waren noch nicht veröffentlicht, als wir nachgesehen haben.",
+      "Im Mai blühen in Agros die Rosen, und das Dorf feiert an zwei Wochenenden ein Rosenfest. Im Winter schneit es oberhalb von 1.000 Metern. Im Januar 2026 ließ die Polizei zwischen Kyperounta und Chandria nur 4x4-Fahrzeuge und Autos mit Schneeketten durch, also vor der Abfahrt den Straßenzustand prüfen."
+     ]
+    },
+    {
+     "h": "Was es sonst zu sehen gibt",
+     "p": [
+      "Vier der zehn bemalten Kirchen des Troodos auf der UNESCO-Liste stehen in diesem Gebiet: Timios Stavros in Pelendri, Panagia tou Araka in Lagoudera, Timios Stavros tou Agiasmati bei Platanistasa und die Verklärungskirche in Palaichori.",
+      "Agros ist für sein Rosenwasser und seine Wurstwaren bekannt. Für eine kurze Wanderung mit Aussicht gibt es den Rundweg Teisia tis Madaris, etwa 3 km. Er ist seit dem 17. Dezember 2026 über den Winter gesperrt, also vorher nachsehen."
+     ]
+    },
+    {
+     "h": "Wein und Auto",
+     "p": [
+      "Ohne Auto geht es hier nicht, und jemand muss nüchtern bleiben. Die Grenze liegt auf Zypern bei 0,5 Promille. Wer den Führerschein seit weniger als drei Jahren hat oder Motorrad oder Quad fährt, darf höchstens 0,2 Promille haben. Eine einzige volle Verkostung kann reichen, um darüber zu liegen. Also vor der Abfahrt festlegen, wer fährt, oder ein Taxi oder eine geführte Tour buchen."
+     ]
+    }
+   ],
+   "photosText": "In einem dreiminütigen Video erklärt ein Master Sommelier die Region auf einer Karte, und ein Weingut aus der Gegend zeigt seinen Weinberg auf 1.350 Metern mit dem Meer am Horizont.",
+   "posts": {
+    "DhAP_3RqRG6": "Die höchsten Weinberge Zyperns auf einer Karte, von @neofytidis_ms",
+    "DeOpjogI-1D": "Weinberge von Kyperounta auf 1.350 m, von @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Wo liegen die höchsten Weinberge Zyperns?",
+     "a": "In Pitsilia im Troodos-Gebirge. Die höchsten Lagen befinden sich auf etwa 1.500 Metern, knapp unter dem Gipfel des Madari."
+    },
+    {
+     "q": "Welches Weingut in Pitsilia kann man ohne Buchung besuchen?",
+     "a": "Tsiakkas in Pelendri: Der Verkostungsraum ist von Montag bis Samstag geöffnet. Die anderen Weingüter auf dieser Seite bitten darum, vorher anzurufen oder zu buchen."
+    },
+    {
+     "q": "Was kostet eine Weinverkostung in Pitsilia?",
+     "a": "Von 12 € für eine erste Verkostung bei Ekfraseis bis 60 € für eine 4x4-Tour mit der Familie von Askon Art. Viele Verkostungen kosten 15 bis 17 €. Kyperounda, Santa Irene, Symeon und Xenofontos veröffentlichen keine Preise."
+    },
+    {
+     "q": "Welchen Wein sollte man in Pitsilia probieren?",
+     "a": "Einen weißen Xynisteri und einen roten Mavro, die beiden wichtigsten Rebsorten der Region. Wer dunklere, kräftigere Rotweine mag, fragt nach Maratheftiko oder Giannoudi."
+    },
+    {
+     "q": "Wie lange fährt man von Limassol nach Pitsilia?",
+     "a": "Mit dem Auto etwa eine Stunde bis Kyperounta oder Pelendri, ohne Verkehr. Das letzte Stück der Straße ist kurvenreich."
+    }
+   ]
+  },
+  "sv": {
+   "crumb": "Vinområdet Pitsilia",
+   "h1": "Pitsilia, Cyperns högst belägna vinodlingar",
+   "seoTitle": "Vinområdet Pitsilia på Cypern: vinerier och vinrutt",
+   "desc": "Pitsilia i Troodosbergen: vinodlingar på upp till 1 500 m, fem druvor, vinreglerna från 2026, åtta vinerier att besöka, vinrutten och när du bör åka.",
+   "kicker": "Åtta bergsvinerier, fem druvor och vägen mellan dem",
+   "lead": "Pitsilia är en samling bergsbyar i Troodos där vinstockarna växer på upp till ungefär 1 500 meter, högre än någon annanstans på Cypern. Vinet är friskt, vinerierna är små och vägarna är långsamma. Här får du veta vad som gör trakten speciell, vad etiketten berättar och vilka vinerier som släpper in dig.",
+   "facts": [
+    {
+     "k": "Läge",
+     "v": "Mellersta och östra Troodos"
+    },
+    {
+     "k": "Vinbyar",
+     "v": "32: 20 i distriktet Nicosia, 11 i Limassol, 1 i Larnaca"
+    },
+    {
+     "k": "Vinodlingar",
+     "v": "Från 600 till ungefär 1 500 m"
+    },
+    {
+     "k": "Vanligaste druvorna",
+     "v": "Mavro för rött vin, Xynisteri för vitt"
+    },
+    {
+     "k": "Skörd",
+     "v": "Slutet av september till november"
+    },
+    {
+     "k": "Med bil till Kyperounta",
+     "v": "Ungefär 1 tim från Limassol, 1 tim 10 min från Nicosia, 1 tim 40 min från Larnaca eller Pafos"
+    }
+   ],
+   "body": [
+    {
+     "h": "Var Pitsilia ligger",
+     "p": [
+      "Pitsilia är ingen stad. Det är den mellersta och östra delen av Troodosbergen, med byar som Agros, Kyperounta, Pelendri och Palaichori. Som vinområde omfattar det 32 byar i tre distrikt, och namnet är skyddat i EU sedan 2006.",
+      "Vinodlingarna börjar på ungefär 600 meter och klättrar till ungefär 1 500, strax nedanför toppen av Madari. Den officiella beskrivningen räknar dem till de högst belägna i Europa. På Teneriffa odlas det ännu högre upp, ända till ungefär 1 700 meter."
+     ]
+    },
+    {
+     "h": "Varför vinet smakar annorlunda",
+     "p": [
+      "Förklaringen är höjden. På sommaren blir det 28 till 30 °C här på dagen, och på natten sjunker det till 17 till 20 °C. Druvorna mognar långsamt och behåller sin friskhet, så skörden börjar sent: i slutet av september på många skiften och först i november på de högsta.",
+      "Jorden hjälper också till. Pitsilia ligger på berggrund som en gång var botten av ett hav. Kring Kyperounta, Agros och Dymes är marken grå och sandig och kommer från en bergart som heter gabbro. På andra håll är den brun och stenig och kommer från diabas. Ingen av dem innehåller kalk. Många vinstockar står på smala terrasser med kallmurar, och där görs det mesta av arbetet för hand."
+     ]
+    },
+    {
+     "h": "De fem druvorna",
+     "dl": [
+      {
+       "t": "Xynisteri (vit)",
+       "d": "lätt och frisk, med citron och vita blommor"
+      },
+      {
+       "t": "Mavro (röd)",
+       "d": "lätt och saftig, med körsbär; växer på omkring 80 % av odlingsytan"
+      },
+      {
+       "t": "Maratheftiko (röd)",
+       "d": "mörk, med svarta körsbär och fast struktur; går bra att lagra, och i Pitsilia kallas den också Vamvakada"
+      },
+      {
+       "t": "Giannoudi (röd)",
+       "d": "bär, lagerblad och örter, med frisk syra"
+      },
+      {
+       "t": "Ofthalmo (röd)",
+       "d": "ljus och doftrik, bäst som ung, bra till rosé"
+      }
+     ]
+    },
+    {
+     "h": "Vad ordet Pitsilia på etiketten betyder",
+     "p": [
+      "2026 blev reglerna för viner som säljs under det skyddade namnet Pitsilia strängare. Nu är de enkla:"
+     ],
+     "ul": [
+      "Vitt vin är 100 % Xynisteri.",
+      "Rött vin och rosé görs på Mavro, Maratheftiko eller Giannoudi. En av dem kan användas ensam, eller stå för minst 85 % med Ofthalmo som resten.",
+      "En ren Maratheftiko eller Giannoudi ligger minst sex månader på träfat och sex på flaska.",
+      "Vinstockarna är minst fem år gamla, och vinet görs inom området."
+     ]
+    },
+    {
+     "h": "Står det inte Pitsilia på etiketten?",
+     "p": [
+      "Det betyder inte att vinet är sämre. Många vinerier här säljer sina flaskor under de vidare namnen Lemesos (Limassol) eller Lefkosia (Nicosia), som också tillåter internationella druvor som Shiraz eller Cabernet Sauvignon. Vill du ha ett vin som är gjort efter de stränga reglerna letar du efter bokstäverna PDO (skyddad ursprungsbeteckning), eller ΠΟΠ på grekiska, intill namnet."
+     ]
+    }
+   ],
+   "itemsH": "Åtta vinerier att besöka",
+   "itemsP": "De ligger i ordning längs vägen från Limassol upp genom Pelendri och Kyperounta och sedan österut till Farmakas och Odou. Hos Tsiakkas kan du prova vin utan bokning, till de andra ringer eller bokar du först.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, på ungefär 1 000 m",
+     "p": [
+      "Det enklaste stället att börja på. Provningsrummet har öppet måndag till lördag, och det är bara att stiga in. Guidade rundturer finns från 15 € och måste bokas.",
+      "Familjen har gjort vin här sedan 1988, och vinstockarna växer på upp till 1 440 meter. Prova de röda vinerna på Giannoudi och på Maratheftiko, som de kallar Vamvakada."
+     ],
+     "chips": [
+      "Provning utan bokning",
+      "Rundturer från 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, på ungefär 1 200 m",
+     "p": [
+      "Områdets stora namn, med mer än 300 000 flaskor om året. Källaren är byggd i tre plan, och vinodlingarna klättrar uppför sluttningarna av Madari.",
+      "Besök sker efter överenskommelse, på vardagar. Vineriet kallar sig Europas högst belägna. Det är dess eget påstående, och vi har inte sett någon rangordning som bekräftar det."
+     ],
+     "chips": [
+      "Efter överenskommelse",
+      "Vardagar"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "En källare på 45 m² i byn, nu i fjärde generationen. Önologen Christodoulos Xenofontos gör högst 5 000 flaskor om året: en torr Xynisteri, en rosé som mest består av Grenache och två röda viner.",
+      "Det är en källare i arbete utan fasta öppettider. Ring 99 149307 och kom överens om en tid. Blanda inte ihop den med det stora vineriet Kyperounda Winery i samma by."
+     ],
+     "chips": [
+      "Ring först",
+      "Pytteliten familjekällare"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, nedanför Madari",
+     "p": [
+      "Ett litet vineri med ett tydligt utbud av besök, från en timslång första provning för 12 € till en tre timmar lång rundtur för 55 €. Vinodlingarna ligger på ungefär 1 300 meter.",
+      "Alla besök måste bokas i förväg. Vandringslederna på Madari börjar en kort bilresa bort, så en vandring och en provning ryms på samma dag."
+     ],
+     "chips": [
+      "Bokning krävs",
+      "12 till 55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, på sluttningarna av Papoutsa",
+     "p": [
+      "Fanis Pittalis gör vin i familjens gamla hus, en del av det i lerkrukor. Varje år kommer nya viner i stället för ett fast sortiment.",
+      "Vineriet har öppet på söndagar från 11.00 till solnedgången. En timslång rundtur med fyra viner kostar 17 €."
+     ],
+     "chips": [
+      "Söndagar",
+      "Rundtur 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, på ungefär 1 000 m",
+     "p": [
+      "Två bröder driver det här pyttelilla vineriet: den ena gör vinet, den andra lagar maten på Pernia, familjens restaurang, där du provar det. Fyra viner och två spritsorter kostar 15 €.",
+      "För 60 € per person kör de två till fyra gäster till terrassodlingarna i en 4x4. Boka båda i förväg."
+     ],
+     "chips": [
+      "Provning 15 €",
+      "4x4-tur 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, på östra sidan",
+     "p": [
+      "Vineriet väcker liv i mycket gamla vinstockar av Mavro på branta sluttningar, upp till 1 350 meter, och gör rött, rosé och till och med vitt vin av dem.",
+      "Rundturer sker efter överenskommelse. Restaurangen Ierambelos på området har öppet fredag till söndag, så du kan stanna på lunch."
+     ],
+     "chips": [
+      "Efter överenskommelse",
+      "Restaurang"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, i Larnacabergen",
+     "p": [
+      "Ett nytt vineri, till största delen byggt under jord, med betongtankar och äggformade kärl. Invigningsfesten hölls i juli 2026.",
+      "Provningar hålls fredag till söndag kl. 11.00, 13.00 och 15.00, bara efter överenskommelse. Santa Irene ligger ungefär 3 km bort fågelvägen."
+     ],
+     "chips": [
+      "Fredag till söndag",
+      "Efter överenskommelse"
+     ]
+    }
+   },
+   "table": {
+    "h": "De åtta vinerierna sida vid sida",
+    "note": "Priser och öppettider kontrollerades i december 2026. Ring innan du kör upp, för små vinerier ändrar sina tider.",
+    "cols": [
+     "Vineri",
+     "By",
+     "När",
+     "Pris",
+     "Bokning"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Mån till lör",
+      "Rundtur från 15 €",
+      "För rundturer"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "Vardagar",
+      "Inte publicerat",
+      "Ring i förväg"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "Inga fasta tider",
+      "Inte publicerat",
+      "Ring 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11.00 till 17.00, dagarna beror på typen av besök",
+      "12 till 55 €",
+      "Krävs"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "Sön, 11.00 till solnedgången",
+      "17 €",
+      "Rekommenderas starkt"
+     ],
+     "askon-art": [
+      "Askas",
+      "Tis till fre, 10.00 till 18.00; lör enligt överenskommelse",
+      "15 € eller 60 €",
+      "Krävs"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "Efter överenskommelse; restaurangen fre till sön",
+      "Inte publicerat",
+      "Krävs"
+     ],
+     "symeon": [
+      "Odou",
+      "Fre till sön, 11.00, 13.00, 15.00",
+      "Inte publicerat",
+      "Krävs"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Vinrutten",
+     "p": [
+      "Den officiella vinrutten Pitsilia är en slinga på ungefär 120 km som börjar och slutar i Limassol. Ta B8 mot Troodos och sväng höger efter Trimiklini. Sedan går vägen genom Pelendri, Potamitissa, Dymes, Kyperounta, Chandria, Polystypos, Alona, Agros, Agios Ioannis och Agios Theodoros.",
+      "Du hinner köra den på en dag, men inte med en provning i varje by. Två vinerier och lunch räcker. Farmakas och Odou ligger längre österut, utanför den här rutten, och blir en egen dagsutflykt."
+     ]
+    },
+    {
+     "h": "När du bör åka",
+     "p": [
+      "Hösten är den bästa årstiden för vin. Från slutet av september till november är det skördetid, och byarna håller sina festivaler. 2026 hade Kyperounta sin äppelfestival i oktober, Platanistasa sin vinfestival den 1 november och Pelendri sin zivaniafestival en vecka senare. Datumen för 2027 var inte publicerade när vi tittade.",
+      "I maj blommar rosorna i Agros, och byn håller en rosfestival under två helger. På vintern snöar det ovanför 1 000 meter. I januari 2026 släppte polisen bara fram fyrhjulsdrivna bilar (4x4) och bilar med snökedjor mellan Kyperounta och Chandria, så kontrollera väglaget innan du ger dig av."
+     ]
+    },
+    {
+     "h": "Mer att se",
+     "p": [
+      "Fyra av de tio målade kyrkorna i Troodos på Unescos lista ligger i det här området: Timios Stavros i Pelendri, Panagia tou Araka i Lagoudera, Timios Stavros tou Agiasmati nära Platanistasa och Förklaringskyrkan i Palaichori.",
+      "Agros är känt för rosenvatten och charkuterier. För en promenad med utsikt finns den korta slingan Teisia tis Madaris, ungefär 3 km. Den är stängd för vintern sedan den 17 december 2026, så kolla innan du åker."
+     ]
+    },
+    {
+     "h": "Vinet och bilen",
+     "p": [
+      "Du behöver bil här, och någon måste hålla sig nykter. Gränsen på Cypern är 0,5 promille. För den som har haft körkort i mindre än tre år och för den som kör motorcykel eller fyrhjuling är den 0,2. En enda hel provning kan räcka för att hamna över gränsen. Bestäm vem som kör innan ni ger er av, eller boka taxi eller en guidad tur."
+     ]
+    }
+   ],
+   "photosText": "En master sommelier förklarar området på en karta i en tre minuter lång video, och ett vineri i trakten visar sin vinodling på 1 350 meter med havet vid horisonten.",
+   "posts": {
+    "DhAP_3RqRG6": "Cyperns högst belägna vinodlingar på en karta, av @neofytidis_ms",
+    "DeOpjogI-1D": "Vinodlingar i Kyperounta på 1 350 m, av @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Var ligger Cyperns högst belägna vinodlingar?",
+     "a": "I Pitsilia i Troodosbergen. De högsta skiftena ligger på ungefär 1 500 meter, strax nedanför toppen av Madari."
+    },
+    {
+     "q": "Vilket vineri i Pitsilia kan jag besöka utan bokning?",
+     "a": "Tsiakkas i Pelendri: provningsrummet har öppet måndag till lördag. De andra vinerierna på den här sidan vill att du ringer eller bokar först."
+    },
+    {
+     "q": "Vad kostar en vinprovning i Pitsilia?",
+     "a": "Från 12 € för en första provning på Ekfraseis till 60 € för en 4x4-tur med familjen bakom Askon Art. Många provningar kostar 15 till 17 €. Kyperounda, Santa Irene, Symeon och Xenofontos publicerar inga priser."
+    },
+    {
+     "q": "Vilket vin bör jag prova i Pitsilia?",
+     "a": "En vit Xynisteri och en röd Mavro, områdets två viktigaste druvor. Gillar du mörkare och kraftigare röda viner, fråga efter Maratheftiko eller Giannoudi."
+    },
+    {
+     "q": "Hur lång tid tar det från Limassol till Pitsilia?",
+     "a": "Ungefär en timme med bil till Kyperounta eller Pelendri, utan trafik. Sista biten av vägen är slingrig."
+    }
+   ]
+  },
+  "ro": {
+   "crumb": "Zona viticolă Pitsilia",
+   "h1": "Pitsilia, cele mai înalte vii din Cipru",
+   "seoTitle": "Zona viticolă Pitsilia din Cipru: crame și ruta vinului",
+   "desc": "Pitsilia, în munții Troodos: vii până la 1.500 m, cinci soiuri, regulile din 2026 pentru vin, opt crame de vizitat, ruta vinului și când să mergi.",
+   "kicker": "Opt crame de munte, cinci soiuri și drumul dintre ele",
+   "lead": "Pitsilia este un grup de sate de munte din Troodos, unde vița-de-vie crește până la circa 1.500 de metri, mai sus decât oriunde altundeva în Cipru. Vinurile sunt proaspete, cramele sunt mici, iar pe drumuri se merge încet. Iată ce face locul diferit, ce îți spune eticheta și ce crame te primesc.",
+   "facts": [
+    {
+     "k": "Unde",
+     "v": "Centrul și estul munților Troodos"
+    },
+    {
+     "k": "Sate viticole",
+     "v": "32: 20 în districtul Nicosia, 11 în Limassol, 1 în Larnaca"
+    },
+    {
+     "k": "Vii",
+     "v": "De la 600 la circa 1.500 m"
+    },
+    {
+     "k": "Soiuri principale",
+     "v": "Mavro pentru roșu, Xynisteri pentru alb"
+    },
+    {
+     "k": "Cules",
+     "v": "De la sfârșitul lui septembrie până în noiembrie"
+    },
+    {
+     "k": "Cu mașina la Kyperounta",
+     "v": "Circa 1 h de la Limassol, 1 h 10 min de la Nicosia, 1 h 40 min de la Larnaca sau Paphos"
+    }
+   ],
+   "body": [
+    {
+     "h": "Unde se află Pitsilia",
+     "p": [
+      "Pitsilia nu este un oraș. Este partea centrală și estică a munților Troodos, cu sate precum Agros, Kyperounta, Pelendri și Palaichori. Ca zonă viticolă cuprinde 32 de sate din trei districte, iar numele este protejat în UE din 2006.",
+      "Viile încep la circa 600 de metri și urcă până la circa 1.500, chiar sub vârful Madari. Descrierea oficială le numește unele dintre cele mai înalte din Europa. În Tenerife, viile urcă și mai sus, până la circa 1.700 de metri."
+     ]
+    },
+    {
+     "h": "De ce are vinul alt gust",
+     "p": [
+      "Motivul este altitudinea. În zilele de vară, aici se fac 28–30 °C, iar noaptea temperatura coboară la 17–20 °C. Strugurii se coc încet și își păstrează prospețimea, așa că se culeg târziu: la sfârșitul lui septembrie pe multe parcele și abia în noiembrie pe cele mai înalte.",
+      "Ajută și solul. Pitsilia stă pe o rocă ce a fost cândva fundul unui ocean. În jurul satelor Kyperounta, Agros și Dymes, pământul e cenușiu și nisipos și provine dintr-o rocă numită gabrou. În alte părți e brun și pietros, din diabaz. Niciunul nu conține calcar. Multe vițe cresc pe terase înguste, sprijinite de ziduri din piatră fără mortar, unde cea mai mare parte a muncii se face manual."
+     ]
+    },
+    {
+     "h": "Cele cinci soiuri",
+     "dl": [
+      {
+       "t": "Xynisteri (alb)",
+       "d": "ușor și proaspăt, cu note de lămâie și flori albe"
+      },
+      {
+       "t": "Mavro (roșu)",
+       "d": "ușor și suculent, cu note de cireșe; ocupă circa 80% din vii"
+      },
+      {
+       "t": "Maratheftiko (roșu)",
+       "d": "închis la culoare, cu note de cireșe negre și structură fermă; se păstrează bine, iar în Pitsilia i se spune și Vamvakada"
+      },
+      {
+       "t": "Giannoudi (roșu)",
+       "d": "fructe de pădure, foi de dafin și ierburi aromatice, cu o aciditate proaspătă"
+      },
+      {
+       "t": "Ofthalmo (roșu)",
+       "d": "deschis la culoare și parfumat, cel mai bun când e tânăr, potrivit pentru roze"
+      }
+     ]
+    },
+    {
+     "h": "Ce înseamnă cuvântul Pitsilia pe o etichetă",
+     "p": [
+      "În 2026, regulile pentru vinurile vândute sub numele protejat Pitsilia au devenit mai stricte. Acum sunt simple:"
+     ],
+     "ul": [
+      "Vinul alb este 100% Xynisteri.",
+      "Vinul roșu și cel roze se fac din Mavro, Maratheftiko sau Giannoudi. Unul dintre ele poate fi folosit singur sau poate reprezenta cel puțin 85% din vin, iar restul este Ofthalmo.",
+      "Un Maratheftiko sau un Giannoudi pur stă cel puțin șase luni în lemn și șase în sticlă.",
+      "Vițele au cel puțin cinci ani, iar vinul se face în interiorul zonei."
+     ]
+    },
+    {
+     "h": "Nu scrie Pitsilia pe etichetă?",
+     "p": [
+      "Asta nu înseamnă că vinul e mai slab. Multe crame de aici își vând sticlele sub numele mai largi Lemesos (Limassol) sau Lefkosia (Nicosia), care permit și soiuri internaționale, precum Shiraz sau Cabernet Sauvignon. Dacă vrei un vin făcut după regulile stricte, caută lângă nume literele PDO (DOP în română) sau, în greacă, ΠΟΠ."
+     ]
+    }
+   ],
+   "itemsH": "Opt crame de vizitat",
+   "itemsP": "Le găsești de-a lungul drumului care urcă de la Limassol prin Pelendri și Kyperounta, apoi merge spre est până la Farmakas și Odou. La Tsiakkas poți intra la o degustare fără rezervare, la toate celelalte suni sau rezervi întâi.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, la circa 1.000 m",
+     "p": [
+      "Cea mai simplă pentru început. Sala de degustare e deschisă de luni până sâmbătă și poți intra fără rezervare. Tururile ghidate pornesc de la 15 € și se fac cu rezervare.",
+      "Familia face vin aici din 1988, iar viile ei urcă până la 1.440 de metri. Încearcă vinurile roșii din Giannoudi și din Maratheftiko, căruia aici i se spune Vamvakada."
+     ],
+     "chips": [
+      "Degustare fără rezervare",
+      "Tururi de la 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, la circa 1.200 m",
+     "p": [
+      "Numele mare al regiunii, cu peste 300.000 de sticle pe an. Pivnița e construită pe trei niveluri, iar viile urcă pe versanții Madari.",
+      "Vizitele se fac cu programare, în zilele lucrătoare. Crama spune despre sine că e cea mai înaltă din Europa. Este afirmația ei, iar noi nu am văzut niciun clasament care să o confirme."
+     ],
+     "chips": [
+      "Cu programare",
+      "În zilele lucrătoare"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "O pivniță de 45 m² în sat, ajunsă la a patra generație. Oenologul Christodoulos Xenofontos face cel mult 5.000 de sticle pe an: un Xynisteri sec, un roze mai ales din Grenache și două vinuri roșii.",
+      "Este o pivniță în care se lucrează, fără program fix. Sună la 99 149307 și stabilește o oră. Nu o confunda cu marea Kyperounda Winery din același sat."
+     ],
+     "chips": [
+      "Sună înainte",
+      "Pivniță mică, de familie"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, sub Madari",
+     "p": [
+      "O cramă mică, unde alegi ușor vizita: de la o primă degustare de o oră, cu 12 €, până la un tur de trei ore, cu 55 €. Viile se află la circa 1.300 de metri.",
+      "Rezervă din timp, oricare ar fi vizita. Traseele de pe Madari încep la mică distanță cu mașina, așa că o drumeție și o degustare încap în aceeași zi."
+     ],
+     "chips": [
+      "Rezervare obligatorie",
+      "12–55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, pe versanții muntelui Papoutsa",
+     "p": [
+      "Fanis Pittalis face vin în casele vechi ale familiei, o parte din el în vase de lut. Fiecare an aduce vinuri noi, în locul unei game fixe.",
+      "Crama se deschide duminica, de la 11:00 până la apus. Un tur de o oră cu patru vinuri costă 17 €."
+     ],
+     "chips": [
+      "Duminica",
+      "Tur 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, la circa 1.000 m",
+     "p": [
+      "Doi frați țin această cramă minusculă: unul face vinul, celălalt gătește la Pernia, restaurantul familiei, unde se ține degustarea. Patru vinuri și două băuturi spirtoase costă 15 €.",
+      "Cu 60 € de persoană, duc doi până la patru oaspeți cu un 4x4 la viile în terase. Rezervă în ambele cazuri."
+     ],
+     "chips": [
+      "Degustare 15 €",
+      "Tur cu 4x4 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, în partea de est",
+     "p": [
+      "Crama readuce la viață vițe foarte vechi de Mavro, pe pante abrupte care urcă până la 1.350 de metri, și face din ele vin roșu, roze și chiar alb.",
+      "Tururile se fac cu programare. Restaurantul Ierambelos, din incinta cramei, e deschis de vineri până duminică, așa că poți rămâne la prânz."
+     ],
+     "chips": [
+      "Cu programare",
+      "Restaurant"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, în munții din Larnaca",
+     "p": [
+      "O cramă nouă, construită în mare parte sub pământ, cu rezervoare de beton și vase în formă de ou. Petrecerea de deschidere a avut loc în iulie 2026.",
+      "Degustările se țin de vineri până duminică, la 11:00, 13:00 și 15:00, doar cu programare. Santa Irene e la circa 3 km în linie dreaptă."
+     ],
+     "chips": [
+      "Vineri–duminică",
+      "Cu programare"
+     ]
+    }
+   },
+   "table": {
+    "h": "Cele opt crame, comparate",
+    "note": "Prețurile și programul au fost verificate în decembrie 2026. Sună înainte să urci cu mașina, pentru că cramele mici își schimbă programul.",
+    "cols": [
+     "Cramă",
+     "Sat",
+     "Când",
+     "Preț",
+     "Rezervare"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Luni–sâmbătă",
+      "Tur de la 15 €",
+      "Pentru tururi"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "În zilele lucrătoare",
+      "Nepublicat",
+      "Sună dinainte"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "Fără program fix",
+      "Nepublicat",
+      "Sună la 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11:00–17:00, zilele depind de vizită",
+      "12–55 €",
+      "Obligatorie"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "Duminica, de la 11:00 până la apus",
+      "17 €",
+      "Foarte recomandată"
+     ],
+     "askon-art": [
+      "Askas",
+      "Marți–vineri, 10:00–18:00; sâmbăta, la înțelegere",
+      "15 € sau 60 €",
+      "Obligatorie"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "Cu programare; restaurantul, vineri–duminică",
+      "Nepublicat",
+      "Obligatorie"
+     ],
+     "symeon": [
+      "Odou",
+      "Vineri–duminică, 11:00, 13:00, 15:00",
+      "Nepublicat",
+      "Obligatorie"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "Ruta vinului",
+     "p": [
+      "Ruta oficială a vinului Pitsilia este o buclă de circa 120 km, care începe și se termină în Limassol. Mergi pe B8 spre Troodos și fă dreapta după Trimiklini. Drumul trece apoi prin Pelendri, Potamitissa, Dymes, Kyperounta, Chandria, Polystypos, Alona, Agros, Agios Ioannis și Agios Theodoros.",
+      "O poți parcurge într-o zi, dar nu cu o degustare în fiecare sat. Două crame și un prânz sunt de ajuns. Farmakas și Odou sunt mai la est, în afara acestei rute, și cer o zi separată."
+     ]
+    },
+    {
+     "h": "Când să mergi",
+     "p": [
+      "Toamna este cel mai bun sezon pentru vin. De la sfârșitul lui septembrie până în noiembrie e vremea culesului, iar satele își țin festivalurile. În 2026, Kyperounta a avut festivalul merelor în octombrie, Platanistasa, festivalul vinului pe 1 noiembrie, iar Pelendri, festivalul zivaniei, o săptămână mai târziu. Datele pentru 2027 nu erau anunțate când am verificat.",
+      "În mai înfloresc trandafirii în Agros, iar satul ține un festival al trandafirilor, întins pe două weekenduri. Iarna ninge la peste 1.000 de metri. În ianuarie 2026, poliția lăsa să treacă între Kyperounta și Chandria doar mașinile 4x4 și cele cu lanțuri, așa că verifică starea drumurilor înainte să pleci."
+     ]
+    },
+    {
+     "h": "Ce mai poți vedea",
+     "p": [
+      "Patru dintre cele zece biserici pictate din Troodos aflate pe lista UNESCO sunt în această zonă: Timios Stavros din Pelendri, Panagia tou Araka din Lagoudera, Timios Stavros tou Agiasmati de lângă Platanistasa și Biserica Schimbării la Față din Palaichori.",
+      "Agros e cunoscut pentru apa de trandafiri și pentru mezeluri. Pentru o plimbare cu priveliște există scurta buclă Teisia tis Madaris, de circa 3 km. Din 17 decembrie 2026 e închisă pe timpul iernii, așa că verifică înainte să pleci."
+     ]
+    },
+    {
+     "h": "Vinul și mașina",
+     "p": [
+      "Aici ai nevoie de mașină, iar cineva trebuie să nu bea. Limita în Cipru este de 0,5 g de alcool la litrul de sânge. Pentru cei care au permis de mai puțin de trei ani și pentru cei care conduc motociclete și ATV-uri, limita este 0,2. O singură degustare completă te poate duce peste ea. Alege șoferul înainte să pornești sau rezervă un taxi ori un tur ghidat."
+     ]
+    }
+   ],
+   "photosText": "Un master sommelier explică regiunea pe hartă, într-un videoclip de trei minute, iar o cramă din zonă își arată via de la 1.350 de metri, cu marea la orizont.",
+   "posts": {
+    "DhAP_3RqRG6": "Cele mai înalte vii din Cipru pe hartă, de @neofytidis_ms",
+    "DeOpjogI-1D": "Viile din Kyperounta la 1.350 m, de @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Unde sunt cele mai înalte vii din Cipru?",
+     "a": "În Pitsilia, în munții Troodos. Cele mai înalte parcele sunt la circa 1.500 de metri, chiar sub vârful Madari."
+    },
+    {
+     "q": "Ce cramă din Pitsilia pot vizita fără rezervare?",
+     "a": "Tsiakkas, din Pelendri: sala ei de degustare e deschisă de luni până sâmbătă. Celelalte crame de pe această pagină îți cer să suni sau să rezervi mai întâi."
+    },
+    {
+     "q": "Cât costă o degustare de vin în Pitsilia?",
+     "a": "De la 12 € pentru o primă degustare la Ekfraseis până la 60 € pentru un tur cu 4x4 alături de familia Askon Art. Multe degustări costă 15–17 €. Kyperounda, Santa Irene, Symeon și Xenofontos nu publică prețuri."
+    },
+    {
+     "q": "Ce vin să încerc în Pitsilia?",
+     "a": "Un Xynisteri alb și un Mavro roșu, cele două soiuri principale ale regiunii. Dacă îți plac vinurile roșii mai închise și mai puternice, cere Maratheftiko sau Giannoudi."
+    },
+    {
+     "q": "Cât durează drumul de la Limassol la Pitsilia?",
+     "a": "Circa o oră cu mașina până la Kyperounta sau Pelendri, fără trafic. Ultima parte a drumului e șerpuită."
+    }
+   ]
+  },
+  "fr": {
+   "crumb": "Vignoble de la Pitsilia",
+   "h1": "La Pitsilia, les plus hauts vignobles de Chypre",
+   "seoTitle": "Vins de la Pitsilia à Chypre : domaines et route des vins",
+   "desc": "La Pitsilia, dans le Troodos : des vignes jusqu'à 1 500 m, cinq cépages, les règles de 2026, huit domaines à visiter, la route des vins et quand y aller.",
+   "kicker": "Huit domaines de montagne, cinq cépages et la route qui les relie",
+   "lead": "La Pitsilia est un ensemble de villages de montagne du Troodos où la vigne pousse jusqu'à environ 1 500 mètres, plus haut que partout ailleurs à Chypre. Les vins sont frais, les domaines petits et les routes lentes. Voici ce qui fait la différence ici, ce que dit l'étiquette et quels domaines vous ouvrent leurs portes.",
+   "facts": [
+    {
+     "k": "Où",
+     "v": "Centre et est du Troodos"
+    },
+    {
+     "k": "Villages viticoles",
+     "v": "32 : 20 dans le district de Nicosie, 11 dans celui de Limassol, 1 dans celui de Larnaca"
+    },
+    {
+     "k": "Vignes",
+     "v": "De 600 à environ 1 500 m"
+    },
+    {
+     "k": "Principaux cépages",
+     "v": "Mavro pour le rouge, Xynisteri pour le blanc"
+    },
+    {
+     "k": "Vendanges",
+     "v": "De fin septembre à novembre"
+    },
+    {
+     "k": "En voiture jusqu'à Kyperounta",
+     "v": "Environ 1 h depuis Limassol, 1 h 10 depuis Nicosie, 1 h 40 depuis Larnaca ou Paphos"
+    }
+   ],
+   "body": [
+    {
+     "h": "Où se trouve la Pitsilia",
+     "p": [
+      "La Pitsilia n'est pas une ville. C'est la partie centrale et orientale du massif du Troodos, avec des villages comme Agros, Kyperounta, Pelendri et Palaichori. La zone viticole compte 32 villages répartis sur trois districts, et son nom est protégé dans l'UE depuis 2006.",
+      "Les vignes commencent à environ 600 mètres et montent jusqu'à environ 1 500, juste sous le sommet du Madari. La description officielle les range parmi les plus hautes d'Europe. Tenerife monte encore plus haut, jusqu'à environ 1 700 mètres."
+     ]
+    },
+    {
+     "h": "Pourquoi le vin a un autre goût",
+     "p": [
+      "La raison, c'est l'altitude. En été, il fait de 28 à 30 °C dans la journée, et la nuit la température descend entre 17 et 20 °C. Le raisin mûrit lentement et garde sa fraîcheur, si bien que les vendanges commencent tard : fin septembre dans beaucoup de parcelles, et seulement en novembre dans les plus hautes.",
+      "Le sol y est aussi pour quelque chose. La Pitsilia repose sur une roche qui formait autrefois le fond d'un océan. Autour de Kyperounta, d'Agros et de Dymes, la terre est grise et sableuse : elle vient d'une roche appelée gabbro. Ailleurs, elle est brune et caillouteuse, issue de la diabase. Ni l'une ni l'autre ne contient de calcaire. Beaucoup de vignes poussent sur d'étroites terrasses retenues par des murets de pierres sèches, où presque tout le travail se fait à la main."
+     ]
+    },
+    {
+     "h": "Les cinq cépages",
+     "dl": [
+      {
+       "t": "Xynisteri (blanc)",
+       "d": "léger et frais, avec des notes de citron et de fleurs blanches"
+      },
+      {
+       "t": "Mavro (rouge)",
+       "d": "léger et juteux, sur la cerise ; il couvre environ 80 % du vignoble"
+      },
+      {
+       "t": "Maratheftiko (rouge)",
+       "d": "sombre, avec des notes de cerise noire et une structure ferme ; il se garde bien et, dans la Pitsilia, on l'appelle aussi Vamvakada"
+      },
+      {
+       "t": "Giannoudi (rouge)",
+       "d": "petits fruits, laurier et herbes aromatiques, avec une acidité fraîche"
+      },
+      {
+       "t": "Ofthalmo (rouge)",
+       "d": "pâle et parfumé, meilleur jeune, bien adapté au rosé"
+      }
+     ]
+    },
+    {
+     "h": "Ce que signifie le mot Pitsilia sur une étiquette",
+     "p": [
+      "En 2026, les règles des vins vendus sous le nom protégé Pitsilia sont devenues plus strictes. Elles sont maintenant simples :"
+     ],
+     "ul": [
+      "Le vin blanc est fait à 100 % de Xynisteri.",
+      "Le rouge et le rosé sont faits de Mavro, de Maratheftiko ou de Giannoudi. L'un d'eux peut être utilisé seul, ou représenter au moins 85 % du vin, le reste étant de l'Ofthalmo.",
+      "Un pur Maratheftiko ou un pur Giannoudi passe au moins six mois en bois et six en bouteille.",
+      "Les vignes ont au moins cinq ans, et le vin est élaboré à l'intérieur de la zone."
+     ]
+    },
+    {
+     "h": "Pas de Pitsilia sur l'étiquette ?",
+     "p": [
+      "Cela ne veut pas dire que le vin est moins bon. Beaucoup de domaines d'ici vendent leurs bouteilles sous les noms plus larges de Lemesos (Limassol) ou de Lefkosia (Nicosie), qui autorisent aussi des cépages internationaux comme le Shiraz ou le Cabernet Sauvignon. Si vous voulez un vin élaboré selon les règles strictes, cherchez à côté du nom les lettres PDO (AOP en français), ou ΠΟΠ en grec."
+     ]
+    }
+   ],
+   "itemsH": "Huit domaines à visiter",
+   "itemsP": "Ils se suivent le long de la route qui monte de Limassol par Pelendri et Kyperounta, puis part vers l'est jusqu'à Farmakas et Odou. Chez Tsiakkas, on peut venir déguster sans réserver ; pour tous les autres, appelez ou réservez d'abord.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, à environ 1 000 m",
+     "p": [
+      "Le plus simple pour commencer. La salle de dégustation est ouverte du lundi au samedi, et on peut y venir sans réserver. Les visites guidées commencent à 15 € et se réservent.",
+      "La famille fait du vin ici depuis 1988, et ses vignes montent jusqu'à 1 440 mètres. Goûtez les rouges de Giannoudi et de Maratheftiko, qu'elle appelle Vamvakada."
+     ],
+     "chips": [
+      "Dégustation sans réservation",
+      "Visites dès 15 €"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, à environ 1 200 m",
+     "p": [
+      "Le grand nom de la région, avec plus de 300 000 bouteilles par an. La cave est construite sur trois niveaux, et les vignes grimpent sur les pentes du Madari.",
+      "Les visites se font sur rendez-vous, en semaine. Le domaine se présente comme le plus haut d'Europe. C'est lui qui l'affirme, et nous n'avons vu aucun classement qui le confirme."
+     ],
+     "chips": [
+      "Sur rendez-vous",
+      "En semaine"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "Une cave de 45 m² dans le village, tenue aujourd'hui par la quatrième génération. L'œnologue Christodoulos Xenofontos produit au plus 5 000 bouteilles par an : un Xynisteri sec, un rosé surtout à base de Grenache et deux rouges.",
+      "C'est une cave en activité, sans horaires fixes. Appelez le 99 149307 et convenez d'une heure. Ne la confondez pas avec la grande Kyperounda Winery, dans le même village."
+     ],
+     "chips": [
+      "Appelez d'abord",
+      "Toute petite cave familiale"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, au pied du Madari",
+     "p": [
+      "Un petit domaine où le choix des visites est clair : d'une première dégustation d'une heure à 12 € à une visite de trois heures à 55 €. Les vignes se trouvent à environ 1 300 mètres.",
+      "Réservez à l'avance, quelle que soit la visite. Le départ des sentiers du Madari est tout près en voiture : une randonnée et une dégustation tiennent dans la même journée."
+     ],
+     "chips": [
+      "Réservation obligatoire",
+      "De 12 à 55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, sur les pentes du Papoutsa",
+     "p": [
+      "Fanis Pittalis fait du vin dans les vieilles maisons de sa famille, en partie dans des jarres en terre cuite. Chaque année apporte de nouveaux vins au lieu d'une gamme fixe.",
+      "Le domaine ouvre le dimanche, de 11 h au coucher du soleil. Une visite d'une heure avec quatre vins coûte 17 €."
+     ],
+     "chips": [
+      "Le dimanche",
+      "Visite 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, à environ 1 000 m",
+     "p": [
+      "Deux frères tiennent ce tout petit domaine : l'un fait le vin, l'autre cuisine au Pernia, le restaurant familial où l'on déguste. Quatre vins et deux spiritueux coûtent 15 €.",
+      "Pour 60 € par personne, ils emmènent de deux à quatre visiteurs en 4x4 dans les vignes en terrasses. Dans les deux cas, réservez."
+     ],
+     "chips": [
+      "Dégustation 15 €",
+      "Sortie en 4x4 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, du côté est",
+     "p": [
+      "Le domaine redonne vie à de très vieilles vignes de Mavro, sur des pentes raides qui montent jusqu'à 1 350 mètres, et en tire du rouge, du rosé et même du blanc.",
+      "Les visites se font sur rendez-vous. Le restaurant Ierambelos, sur place, est ouvert du vendredi au dimanche : vous pouvez donc rester déjeuner."
+     ],
+     "chips": [
+      "Sur rendez-vous",
+      "Restaurant"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, dans les montagnes de Larnaca",
+     "p": [
+      "Un nouveau domaine, construit en grande partie sous terre, avec des cuves en béton et d'autres en forme d'œuf. Il a fêté son ouverture en juillet 2026.",
+      "Les dégustations ont lieu du vendredi au dimanche à 11 h, 13 h et 15 h, uniquement sur rendez-vous. Santa Irene est à environ 3 km à vol d'oiseau."
+     ],
+     "chips": [
+      "Vendredi à dimanche",
+      "Sur rendez-vous"
+     ]
+    }
+   },
+   "table": {
+    "h": "Les huit domaines comparés",
+    "note": "Prix et horaires vérifiés en décembre 2026. Appelez avant de monter, car les petits domaines changent leurs horaires.",
+    "cols": [
+     "Domaine",
+     "Village",
+     "Quand",
+     "Prix",
+     "Réservation"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Lundi à samedi",
+      "Visite dès 15 €",
+      "Pour les visites"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "En semaine",
+      "Non publié",
+      "Appelez avant"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "Pas d'horaires fixes",
+      "Non publié",
+      "Appelez le 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11 h–17 h, jours selon la visite",
+      "De 12 à 55 €",
+      "Obligatoire"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "Dimanche, de 11 h au coucher du soleil",
+      "17 €",
+      "Vivement conseillée"
+     ],
+     "askon-art": [
+      "Askas",
+      "Mardi à vendredi, 10 h–18 h ; samedi sur rendez-vous",
+      "15 € ou 60 €",
+      "Obligatoire"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "Sur rendez-vous ; restaurant vendredi à dimanche",
+      "Non publié",
+      "Obligatoire"
+     ],
+     "symeon": [
+      "Odou",
+      "Vendredi à dimanche, 11 h, 13 h, 15 h",
+      "Non publié",
+      "Obligatoire"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "La route des vins",
+     "p": [
+      "La route des vins officielle de la Pitsilia est une boucle d'environ 120 km au départ et à l'arrivée de Limassol. Prenez la B8 en direction de Troodos et tournez à droite après Trimiklini. La route passe ensuite par Pelendri, Potamitissa, Dymes, Kyperounta, Chandria, Polystypos, Alona, Agros, Agios Ioannis et Agios Theodoros.",
+      "Elle se fait en une journée, mais pas avec une dégustation dans chaque village. Deux domaines et un déjeuner suffisent. Farmakas et Odou sont plus à l'est, en dehors de cette route, et demandent une journée à part."
+     ]
+    },
+    {
+     "h": "Quand y aller",
+     "p": [
+      "L'automne est la meilleure saison pour le vin. De fin septembre à novembre, c'est le temps des vendanges, et les villages organisent leurs fêtes. En 2026, Kyperounta a eu sa fête de la pomme en octobre, Platanistasa sa fête du vin le 1er novembre et Pelendri sa fête de la zivania une semaine plus tard. Les dates de 2027 n'étaient pas encore connues au moment de notre vérification.",
+      "En mai, les roses fleurissent à Agros, et le village les fête pendant deux week-ends. En hiver, il neige au-dessus de 1 000 mètres. En janvier 2026, la police ne laissait passer que les 4x4 et les voitures équipées de chaînes entre Kyperounta et Chandria : renseignez-vous sur l'état des routes avant de partir."
+     ]
+    },
+    {
+     "h": "Que voir d'autre",
+     "p": [
+      "Quatre des dix églises peintes du Troodos inscrites au patrimoine mondial de l'UNESCO se trouvent dans cette zone : Timios Stavros à Pelendri, Panagia tou Araka à Lagoudera, Timios Stavros tou Agiasmati près de Platanistasa et l'église de la Transfiguration à Palaichori.",
+      "Agros est connu pour son eau de rose et ses charcuteries. Pour une balade avec vue, il y a la courte boucle Teisia tis Madaris, d'environ 3 km. Elle est fermée pour l'hiver depuis le 17 décembre 2026 : vérifiez avant de partir."
+     ]
+    },
+    {
+     "h": "Le vin et la voiture",
+     "p": [
+      "Ici, il faut une voiture, et quelqu'un doit rester sobre. À Chypre, la limite est de 0,5 g d'alcool par litre de sang. Pour ceux qui ont le permis depuis moins de trois ans, et pour les conducteurs de motos et de quads, elle est de 0,2. Une seule dégustation complète peut suffire à la dépasser. Choisissez un conducteur avant de partir, ou réservez un taxi ou une excursion guidée."
+     ]
+    }
+   ],
+   "photosText": "Un master sommelier explique la région sur une carte dans une vidéo de trois minutes, et un domaine local montre ses vignes à 1 350 mètres, avec la mer à l'horizon.",
+   "posts": {
+    "DhAP_3RqRG6": "Les plus hauts vignobles de Chypre sur une carte, par @neofytidis_ms",
+    "DeOpjogI-1D": "Les vignes de Kyperounta à 1 350 m, par @xenofontoswinery1"
+   },
+   "faq": [
+    {
+     "q": "Où se trouvent les plus hauts vignobles de Chypre ?",
+     "a": "Dans la Pitsilia, dans le massif du Troodos. Les parcelles les plus hautes sont à environ 1 500 mètres, juste sous le sommet du Madari."
+    },
+    {
+     "q": "Quel domaine de la Pitsilia peut-on visiter sans réserver ?",
+     "a": "Tsiakkas, à Pelendri : sa salle de dégustation est ouverte du lundi au samedi. Les autres domaines de cette page demandent d'appeler ou de réserver d'abord."
+    },
+    {
+     "q": "Combien coûte une dégustation de vin dans la Pitsilia ?",
+     "a": "De 12 € pour une première dégustation chez Ekfraseis à 60 € pour une sortie en 4x4 avec la famille d'Askon Art. Beaucoup de dégustations coûtent de 15 à 17 €. Kyperounda, Santa Irene, Symeon et Xenofontos ne publient pas leurs prix."
+    },
+    {
+     "q": "Quel vin goûter dans la Pitsilia ?",
+     "a": "Un Xynisteri blanc et un Mavro rouge, les deux principaux cépages de la région. Si vous aimez les rouges plus sombres et plus puissants, demandez un Maratheftiko ou un Giannoudi."
+    },
+    {
+     "q": "Combien de temps faut-il pour aller de Limassol à la Pitsilia ?",
+     "a": "Environ une heure en voiture jusqu'à Kyperounta ou Pelendri, sans circulation. La dernière partie de la route est sinueuse."
+    }
+   ]
+  },
+  "hu": {
+   "crumb": "Pitsilia borvidék",
+   "h1": "Pitsilia, Ciprus legmagasabban fekvő szőlői",
+   "seoTitle": "Pitsilia borvidék Cipruson: pincészetek és borút",
+   "desc": "Pitsilia a Troodosz-hegységben: szőlők akár 1500 méteren, öt szőlőfajta, a 2026-os borszabályok, nyolc látogatható pincészet, a borút, és mikor érdemes menni.",
+   "kicker": "Nyolc hegyi pincészet, öt szőlőfajta és az út, amely összeköti őket",
+   "lead": "Pitsilia hegyi falvak csoportja a Troodoszban, ahol a szőlő körülbelül 1500 méterig kapaszkodik fel, magasabbra, mint bárhol máshol Cipruson. A bor friss, a pincészetek kicsik, az utak lassúak. Elmondjuk, mitől más ez a vidék, mit árul el a címke, és melyik pincészet fogad vendégeket.",
+   "facts": [
+    {
+     "k": "Hol",
+     "v": "A Troodosz középső és keleti részén"
+    },
+    {
+     "k": "Borfalvak",
+     "v": "32, ebből 20 Nicosia, 11 Limassol, 1 Larnaca kerületben"
+    },
+    {
+     "k": "Szőlők",
+     "v": "600 métertől kb. 1500 méterig"
+    },
+    {
+     "k": "Fő szőlőfajták",
+     "v": "A vörösborhoz Mavro, a fehérhez Xynisteri"
+    },
+    {
+     "k": "Szüret",
+     "v": "Szeptember végétől novemberig"
+    },
+    {
+     "k": "Autóval Kyperountáig",
+     "v": "Limassolból kb. 1 óra, Nicosiából 1 óra 10 perc, Larnacából vagy Páfoszból 1 óra 40 perc"
+    }
+   ],
+   "body": [
+    {
+     "h": "Hol van Pitsilia",
+     "p": [
+      "Pitsilia nem város, hanem a Troodosz-hegység középső és keleti része, olyan falvakkal, mint Agros, Kyperounta, Pelendri és Palaichori. Borvidékként 32 falu tartozik hozzá három kerületben, a neve pedig 2006 óta védett az EU-ban.",
+      "A szőlők körülbelül 600 méteren kezdődnek, és nagyjából 1500 méterig, közvetlenül a Madari csúcsa alá kapaszkodnak fel. A hivatalos leírás Európa legmagasabban fekvő szőlői közé sorolja őket. Tenerifén még feljebb is terem szőlő, körülbelül 1700 méterig."
+     ]
+    },
+    {
+     "h": "Miért más itt a bor íze",
+     "p": [
+      "Az ok a magasság. Nyáron itt nappal 28–30 °C van, éjjel pedig 17–20 °C-ra hűl a levegő. A szőlő lassan érik, és megőrzi a frissességét, ezért a szüret későn kezdődik: sok parcellán szeptember végén, a legmagasabban fekvőkön csak novemberben.",
+      "A talaj is segít. Pitsilia olyan kőzeten fekszik, amely valaha egy óceán feneke volt. Kyperounta, Agros és Dymes környékén a föld szürke és homokos, egy gabbró nevű kőzetből. Máshol barna és köves, diabázból. Egyikben sincs mész. Sok tőke keskeny teraszokon áll, amelyeket szárazon rakott kőfalak tartanak, és ahol a munka nagy részét kézzel végzik."
+     ]
+    },
+    {
+     "h": "Az öt szőlőfajta",
+     "dl": [
+      {
+       "t": "Xynisteri (fehér)",
+       "d": "könnyű és friss, citrommal és fehér virágokkal"
+      },
+      {
+       "t": "Mavro (vörös)",
+       "d": "könnyű és lédús, cseresznyével; a szőlőterület nagyjából 80%-át ez a fajta adja"
+      },
+      {
+       "t": "Maratheftiko (vörös)",
+       "d": "sötét, fekete cseresznyével és feszes szerkezettel; jól eltartható, és Pitsiliában Vamvakada néven is ismerik"
+      },
+      {
+       "t": "Giannoudi (vörös)",
+       "d": "bogyós gyümölcsök, babérlevél és fűszernövények, friss savakkal"
+      },
+      {
+       "t": "Ofthalmo (vörös)",
+       "d": "halvány és illatos, fiatalon a legjobb, rozénak is jó"
+      }
+     ]
+    },
+    {
+     "h": "Mit jelent a címkén a Pitsilia szó",
+     "p": [
+      "2026-ban szigorodtak a védett Pitsilia néven árult borok szabályai. Most már egyszerűek:"
+     ],
+     "ul": [
+      "A fehérbor 100% Xynisteri.",
+      "A vörösbor és a rozé Mavro, Maratheftiko vagy Giannoudi szőlőből készül. Bármelyikük állhat önmagában, vagy legalább 85%-ot tesz ki, a maradék pedig Ofthalmo.",
+      "A tiszta Maratheftiko vagy Giannoudi legalább hat hónapot tölt fában és hatot palackban.",
+      "A tőkék legalább ötévesek, és a bor a borvidéken belül készül."
+     ]
+    },
+    {
+     "h": "Nincs Pitsilia a címkén?",
+     "p": [
+      "Ettől a bor még nem rosszabb. Sok itteni pincészet a tágabb Lemesos (Limassol) vagy Lefkosia (Nicosia) néven árulja a palackjait, és ezekhez nemzetközi fajták, például Shiraz vagy Cabernet Sauvignon is használhatók. Ha a szigorú szabályok szerint készült bort szeretne, keresse a név mellett a PDO, görögül ΠΟΠ betűket."
+     ]
+    }
+   ],
+   "itemsH": "Nyolc látogatható pincészet",
+   "itemsP": "A sorrend a Limassolból felfelé vezető utat követi Pelendrin és Kyperountán át, majd kelet felé Farmakasig és Odouig. A Tsiakkasnál foglalás nélkül is lehet kóstolni, a többi helyen előbb telefonáljon vagy foglaljon.",
+   "items": {
+    "tsiakkas": {
+     "k": "Pelendri, körülbelül 1000 m magasan",
+     "p": [
+      "Itt a legkönnyebb kezdeni. A kóstolóterem hétfőtől szombatig nyitva van, és bejelentkezés nélkül is be lehet térni. A vezetett túrák 15 €-tól indulnak, és foglalni kell rájuk.",
+      "A család 1988 óta készít itt bort, a szőlői pedig 1440 méterig kapaszkodnak fel. Kóstolja meg a Giannoudi és a Maratheftiko szőlőből készült vörösborokat; az utóbbi fajtát itt Vamvakadának hívják."
+     ],
+     "chips": [
+      "Kóstolás foglalás nélkül",
+      "Túrák 15 €-tól"
+     ]
+    },
+    "kyperounda": {
+     "k": "Kyperounta, körülbelül 1200 m magasan",
+     "p": [
+      "A vidék nagy neve, évente több mint 300 000 palackkal. A pince három szintre épült, a szőlők a Madari lejtőin kapaszkodnak fel.",
+      "Látogatni hétköznap, előzetes egyeztetéssel lehet. A pincészet Európa legmagasabban fekvő pincészetének nevezi magát. Ez a saját állítása, és nem láttunk olyan rangsort, amely megerősítené."
+     ],
+     "chips": [
+      "Előzetes egyeztetéssel",
+      "Hétköznap"
+     ]
+    },
+    "xenofontos": {
+     "k": "Kyperounta, Deisis 52",
+     "p": [
+      "45 m²-es pince a faluban, ma már a negyedik nemzedék kezében. Christodoulos Xenofontos borász évente legfeljebb 5000 palackot készít: egy száraz Xynisterit, egy főleg Grenache szőlőből készült rozét és két vörösbort.",
+      "Ez egy működő pince, állandó nyitvatartás nélkül. Hívja a 99 149307-es számot, és egyeztessen időpontot. Ne tévessze össze az ugyanebben a faluban álló, nagy Kyperounda Wineryvel."
+     ],
+     "chips": [
+      "Előbb telefonáljon",
+      "Apró családi pince"
+     ]
+    },
+    "ekfraseis": {
+     "k": "Chandria, a Madari alatt",
+     "p": [
+      "Kis pincészet, ahol könnyű eligazodni a látogatások között: a kínálat az egyórás, 12 €-s első kóstolótól a háromórás, 55 €-s túráig terjed. A szőlők körülbelül 1300 méteren fekszenek.",
+      "Bármelyiket választja, foglaljon előre. A Madari túraútvonalainak kiindulópontja rövid autóútra van, így egy séta és egy kóstoló is belefér egy napba."
+     ],
+     "chips": [
+      "Foglalás kötelező",
+      "12–55 €"
+     ]
+    },
+    "pittali": {
+     "k": "Agios Theodoros, a Papoutsa lejtőin",
+     "p": [
+      "Fanis Pittalis a családja régi házaiban készít bort, egy részét agyagedényekben. Állandó kínálat helyett minden évben új borokkal jelentkezik.",
+      "A pincészet vasárnaponként 11:00-tól naplementéig van nyitva. Az egyórás túra négy borral 17 €."
+     ],
+     "chips": [
+      "Vasárnaponként",
+      "Túra 17 €"
+     ]
+    },
+    "askon-art": {
+     "k": "Askas, körülbelül 1000 m magasan",
+     "p": [
+      "Két fivér viszi ezt az apró pincészetet: egyikük a bort készíti, másikuk a Perniában főz, a család éttermében, ahol a borokat kóstolni lehet. Négy bor és két párlat 15 €.",
+      "Fejenként 60 €-ért két–négy vendéget 4x4-es terepjáróval a teraszos szőlőkbe is elvisznek. Mindkettőre foglaljon előre."
+     ],
+     "chips": [
+      "Kóstoló 15 €",
+      "4x4-es túra 60 €"
+     ]
+    },
+    "santa-irene": {
+     "k": "Farmakas, a keleti oldalon",
+     "p": [
+      "A pincészet nagyon öreg Mavro tőkéket éleszt újra meredek lejtőkön, akár 1350 méter magasan, és vörösbort, rozét, sőt fehérbort is készít belőlük.",
+      "Túrára előzetes egyeztetéssel lehet menni. A pincészet területén működő Ierambelos étterem péntektől vasárnapig nyitva van, így ebédre is maradhat."
+     ],
+     "chips": [
+      "Előzetes egyeztetéssel",
+      "Étterem"
+     ]
+    },
+    "symeon": {
+     "k": "Odou, a larnacai hegyekben",
+     "p": [
+      "Új pincészet, nagyrészt a föld alá építve, betontartályokkal és tojás alakú edényekkel. A megnyitóünnepséget 2026 júliusában tartották.",
+      "Kóstolók péntektől vasárnapig 11:00-kor, 13:00-kor és 15:00-kor vannak, csak előzetes egyeztetéssel. A Santa Irene légvonalban körülbelül 3 km-re van."
+     ],
+     "chips": [
+      "Péntektől vasárnapig",
+      "Előzetes egyeztetéssel"
+     ]
+    }
+   },
+   "table": {
+    "h": "A nyolc pincészet egymás mellett",
+    "note": "Az árakat és a nyitvatartást 2026 decemberében ellenőriztük. Mielőtt felautózna, telefonáljon, mert a kis pincészetek változtatnak a nyitvatartásukon.",
+    "cols": [
+     "Pincészet",
+     "Falu",
+     "Mikor",
+     "Ár",
+     "Foglalás"
+    ],
+    "rows": {
+     "tsiakkas": [
+      "Pelendri",
+      "Hétfőtől szombatig",
+      "Túra 15 €-tól",
+      "Túrákhoz kell"
+     ],
+     "kyperounda": [
+      "Kyperounta",
+      "Hétköznap",
+      "Nincs közzétéve",
+      "Telefonáljon előre"
+     ],
+     "xenofontos": [
+      "Kyperounta",
+      "Nincs állandó nyitvatartás",
+      "Nincs közzétéve",
+      "Hívja: 99 149307"
+     ],
+     "ekfraseis": [
+      "Chandria",
+      "11:00–17:00, a napok a látogatástól függnek",
+      "12–55 €",
+      "Kötelező"
+     ],
+     "pittali": [
+      "Agios Theodoros",
+      "Vasárnap 11:00-tól naplementéig",
+      "17 €",
+      "Erősen ajánlott"
+     ],
+     "askon-art": [
+      "Askas",
+      "Keddtől péntekig 10:00–18:00, szombaton megbeszélés szerint",
+      "15 € vagy 60 €",
+      "Kötelező"
+     ],
+     "santa-irene": [
+      "Farmakas",
+      "Előzetes egyeztetéssel, étterem péntektől vasárnapig",
+      "Nincs közzétéve",
+      "Kötelező"
+     ],
+     "symeon": [
+      "Odou",
+      "Péntektől vasárnapig 11:00, 13:00, 15:00",
+      "Nincs közzétéve",
+      "Kötelező"
+     ]
+    }
+   },
+   "after": [
+    {
+     "h": "A borút",
+     "p": [
+      "A hivatalos Pitsilia borút egy körülbelül 120 km-es kör, amely Limassolban kezdődik és ott is ér véget. Induljon el a B8-as úton Troodosz felé, és Trimiklini után forduljon jobbra. Az út ezután Pelendri, Potamitissa, Dymes, Kyperounta, Chandria, Polystypos, Alona, Agros, Agios Ioannis és Agios Theodoros falvakon halad át.",
+      "Egy nap alatt végig lehet autózni rajta, de úgy nem, hogy minden faluban kóstol is. Két pincészet és egy ebéd elég. Farmakas és Odou keletebbre fekszik, ezen az útvonalon kívül, ezért rájuk külön napot szánjon."
+     ]
+    },
+    {
+     "h": "Mikor érdemes menni",
+     "p": [
+      "A bor miatt az ősz a legjobb időszak. Szeptember végétől novemberig tart a szüret, és a falvak ilyenkor rendezik a fesztiváljaikat. 2026-ban Kyperountában októberben almafesztivál, Platanistasában november 1-jén borfesztivál, Pelendriben pedig egy héttel később zivaniafesztivál volt. A 2027-es dátumok még nem voltak ismertek, amikor utánanéztünk.",
+      "Májusban Agrosban nyílnak a rózsák, és a falu két hétvégén át rózsafesztivált tart. Télen 1000 méter fölött havazik. 2026 januárjában a rendőrség Kyperounta és Chandria között csak 4x4-es és hóláncos autókat engedett át, ezért indulás előtt nézze meg az utak állapotát."
+     ]
+    },
+    {
+     "h": "Mit érdemes még megnézni",
+     "p": [
+      "A Troodosz tíz UNESCO-listás festett templomából négy ezen a borvidéken áll: a Timios Stavros Pelendriben, a Panagia tou Araka Lagouderában, a Timios Stavros tou Agiasmati Platanistasa közelében és Krisztus színeváltozásának temploma (Metamorfosis tou Sotiros) Palaichoriban.",
+      "Agros a rózsavizéről és a pácolt húsairól ismert. Ha szép kilátással sétálna, ott a rövid, körülbelül 3 km-es Teisia tis Madaris körút. 2026. december 17. óta télre lezárták, ezért indulás előtt nézzen utána."
+     ]
+    },
+    {
+     "h": "Bor és autó",
+     "p": [
+      "Itt autóra van szükség, és valakinek józannak kell maradnia. Cipruson a megengedett véralkoholszint 0,5 ezrelék. Azoknak, akiknek három évnél rövidebb ideje van jogosítványuk, valamint a motorosoknak és a quadosoknak 0,2 ezrelék. Egyetlen teljes kóstoló is elég lehet ahhoz, hogy átlépje a határt. Indulás előtt döntsék el, ki vezet, vagy foglaljanak taxit vagy vezetett túrát."
+     ]
+    }
+   ],
+   "photosText": "Egy mestersommelier háromperces videóban, térképen mutatja be a borvidéket, egy helyi pincészet pedig megmutatja 1350 méteren fekvő szőlőjét, a láthatáron a tengerrel.",
+   "posts": {
+    "DhAP_3RqRG6": "Ciprus legmagasabban fekvő szőlői a térképen, @neofytidis_ms bejegyzése",
+    "DeOpjogI-1D": "Kyperounta szőlői 1350 méteren, @xenofontoswinery1 bejegyzése"
+   },
+   "faq": [
+    {
+     "q": "Hol vannak Ciprus legmagasabban fekvő szőlői?",
+     "a": "Pitsiliában, a Troodosz-hegységben. A legmagasabban fekvő parcellák körülbelül 1500 méteren vannak, közvetlenül a Madari csúcsa alatt."
+    },
+    {
+     "q": "Melyik pitsiliai pincészetbe mehetek foglalás nélkül?",
+     "a": "A pelendri Tsiakkasba: a kóstolóterme hétfőtől szombatig nyitva van. Az oldalon szereplő többi pincészet azt kéri, hogy előbb telefonáljon vagy foglaljon."
+    },
+    {
+     "q": "Mennyibe kerül egy borkóstoló Pitsiliában?",
+     "a": "Az Ekfraseis 12 €-s első kóstolójától az Askon Art családjának 60 €-s, 4x4-es túrájáig terjednek az árak. Sok kóstoló 15–17 €. A Kyperounda, a Santa Irene, a Symeon és a Xenofontos nem tesz közzé árakat."
+    },
+    {
+     "q": "Milyen bort kóstoljak meg Pitsiliában?",
+     "a": "Egy fehér Xynisterit és egy vörös Mavrót: ez a vidék két fő fajtája. Ha a sötétebb, erősebb vörösborokat szereti, kérjen Maratheftikót vagy Giannoudit."
+    },
+    {
+     "q": "Mennyi idő alatt lehet Limassolból Pitsiliába érni?",
+     "a": "Autóval, forgalom nélkül körülbelül egy óra Kyperountáig vagy Pelendriig. Az út utolsó szakasza kanyargós."
+    }
+   ]
+  }
+ }
+}

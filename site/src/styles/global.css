@@ -188,7 +188,7 @@ td .sm, th .sm { display: none }
 .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none }
 .rlist > li { display: flex; flex-direction: column; gap: 7px; content-visibility: auto; contain-intrinsic-size: auto 480px }
 .rlist > li[hidden] { display: none }
-.rlist h3 { font: 800 26px/1 var(--font-caps); text-transform: uppercase; margin: 4px 0 0; text-wrap: balance; overflow-wrap: break-word }
+.rlist h3 { font: 800 min(26px, calc(min(100vw - 72px, 296px) / var(--w, 1)))/1 var(--font-caps); text-transform: uppercase; margin: 4px 0 0; text-wrap: balance; overflow-wrap: break-word }
 .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
 .rlist p { margin: 0; font-size: 14.5px }
 .rlist .ck { font: 600 15.5px/1.35 var(--font-body) }

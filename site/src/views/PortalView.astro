@@ -6,6 +6,7 @@ import { Picture } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import Base from "../layouts/Base.astro";
 import { T, PLACES, BASE, islandMonth, fmt, nm, val, urlHome, urlMonth, urlPlace, urlPortal, placeByName, type Lang, type Place } from "../lib/climate";
+import { fit } from "../lib/fit";
 import { websiteLd, orgLd, when, islandVerdicts } from "../lib/seo";
 import { urlBest, urlSea } from "../lib/pages";
 import { R as RENT, CITIES, OFFERS, RENT_PAGES, money, urlRent } from "../lib/rental";
@@ -21,6 +22,8 @@ import { BE, BEACH_PAGES, BEACHES, BAREAS, bareaName, inBArea, urlBeaches, urlBA
 import { WI, WINERY_PAGES, WINERIES, WAREAS, wareaName, inWArea, urlWineries, urlWArea } from "../lib/wineries";
 import { BC, CLUB_PAGES, CLUBS, CAREAS, careaName, inCArea, urlClubs, urlCArea } from "../lib/beachclubs";
 import { WP, PARK_PAGES, PARKS, LINKED, urlParks, urlPark } from "../lib/waterparks";
+import { GO, GOLF_PAGES, CLUBS as GCLUBS, COURSES as GCOURSES, PRACTICE as GPRACTICE, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
+import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
@@ -59,11 +62,13 @@ const entries = [
   ...(BC[lang] && CLUB_PAGES.length && img("clubs-beach") ? [{ href: urlClubs(lang), title: BC[lang].nav, desc: BC[lang].portal.d(F(CLUBS.length)), photo: { src: img("clubs-beach"), alt: BC[lang].portal.alt } }] : []),
   ...(WP[lang] && PARK_PAGES.length && img("parks-slides") ? [{ href: urlParks(lang), title: WP[lang].nav, desc: WP[lang].portal.d(F(PARKS.length + LINKED.length)), photo: { src: img("parks-slides"), alt: WP[lang].portal.alt } }] : []),
   ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
+  ...(GO[lang] && GOLF_PAGES.length && img("golf-course") ? [{ href: urlGolf(lang), title: GO[lang].nav, desc: GO[lang].portal.d(F(GCLUBS.length)), photo: { src: img("golf-course"), alt: GO[lang].portal.alt } }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(WI[lang] && WINERY_PAGES.length && img("wineries-vineyard") ? [{ href: urlWineries(lang), title: WI[lang].nav, desc: WI[lang].portal.d(F(WINERIES.length)), photo: { src: img("wineries-vineyard"), alt: WI[lang].portal.alt } }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
   ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
+  ...(GD[lang] && GUIDES.length && img("places/agros") ? [{ href: urlGuides(lang), title: GD[lang].nav, desc: GD[lang].portal.d(F(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), photo: { src: img("places/agros"), alt: GD[lang].index.alt } }] : []),
 ];
 // One block per section under the tiles, in the tiles' order: what the section holds, one big number, and links
 // straight into its towns, airports or areas (so crawlers and people reach every landing from the home page).
@@ -115,6 +120,12 @@ if (HK[lang] && HIKES_PUB.length) {
     text: dd.hikes.p({ n: F(HIKES_PUB.length), areas: F(areas.length), open: F(open) }),
     groups: [{ h: dd.byArea, links: areas.map((r) => ({ href: `${urlHikes(lang)}#area-${r}`, label: HK[lang].ui.regions[r], note: F(hikesIn(r).length) })) }] });
 }
+if (GO[lang] && GOLF_PAGES.length) {
+  const go = GO[lang], gp = go.portal, link = (x: (typeof GCLUBS)[number]) => ({ href: urlGolfClub(lang, x), label: x.name });
+  blocks.push({ id: "golf", k: gp.k, title: gp.h, stat: F(GCLUBS.length), statLabel: gp.s(F(GCLUBS.length)), href: urlGolf(lang), cta: gp.cta,
+    text: gp.p({ n: F(GCLUBS.length), courses: F(GCOURSES.length) }),
+    groups: [{ h: go.index.groups.course, links: GCOURSES.map(link) }, { h: go.index.groups.practice, links: [...GPRACTICE.map(link), { href: urlHowTo(lang), label: go.guide.crumb }] }] });
+}
 if (FOOD[lang] && RESTAURANTS.length) {
   blocks.push({ id: "food", k: dd.food.k, title: dd.food.h, stat: F(RESTAURANTS.length), statLabel: dd.food.s(F(RESTAURANTS.length)), href: urlFood(lang), cta: dd.food.cta,
     text: dd.food.p({ n: F(RESTAURANTS.length), towns: F(FOOD_TOWNS.length) }),
@@ -146,6 +157,11 @@ if (SP[lang] && SPA_PAGES.length) {
     text: sp.p({ n: F(SPAS.length), towns: F(STOWNS.length) }),
     groups: [{ h: dd.byTown, links: STOWNS.map((x) => ({ href: urlSTown(lang, x.slug), label: secTown(x), note: F(inSTown(x.slug).length) })) }] });
 }
+if (GD[lang] && GUIDES.length) {
+  const gu = GD[lang].portal, n = GUIDES.length + (GOLF_PAGES.length ? 1 : 0);
+  blocks.push({ id: "guides", k: gu.k, title: gu.h, stat: F(n), statLabel: gu.s(F(n)), href: urlGuides(lang), cta: gu.cta, text: gu.p,
+    groups: [{ h: GD[lang].nav, links: [...GUIDES.map((g) => ({ href: urlGuide(lang, g), label: gdt(g, lang).h1 })), ...(GOLF_PAGES.length ? [{ href: urlHowTo(lang), label: GO[lang].guide.h1 }] : [])] }] });
+}
 
 // Tile grid by count: 7 = four columns with the first (car rental) tile two wide; 8 = two rows of four; 6 or 9 = three
 // columns; 10 = two rows of five (two columns on tablets, so no tile is left alone in a row); else five.
@@ -163,7 +179,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
     <Picture class="hero-img" src={hero.src} alt={hero.alt} formats={["avif"]} fallbackFormat="webp" widths={[640, 960, 1280, 1600, 2000, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
     <div class="hero-in">
       <p class="hero-kick">{h.heroKicker}</p>
-      <h1 id="hero-h" class="hero-word">{t.home}</h1>
+      <h1 id="hero-h" class="hero-word" style={fit(t.home, lang)}>{t.home}</h1>
       <div class="hero-row">
         <p class="hero-sub">{h.heroSub}</p>
         <a class="btn" href={urlHome(lang)}>{h.heroCta} {fwd}</a>
@@ -185,7 +201,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
           <li>
             <a class="tile" href={e.href}>
               <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif"]} fallbackFormat="webp" widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : grid === "five ten" ? "(max-width: 1000px) 50vw, 20vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
-              <h3>{tail(e.title)[0]}<span class="lw">{tail(e.title)[1]}</span></h3>
+              <h3 style={fit(e.title, lang)}>{tail(e.title)[0]}<span class="lw">{tail(e.title)[1]}</span></h3>
               <p>{e.desc}</p>
             </a>
           </li>
@@ -271,7 +287,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
           <li>
             <a class="tile" href={urlPlace(lang, p)}>
               <Picture class="tile-img" src={ph.src} alt={ph.alt} formats={["avif"]} fallbackFormat="webp" widths={[320, 480, 720]} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
-              <h3>{tail(nm(p, lang))[0]}<span class="lw">{tail(nm(p, lang))[1]}</span></h3>
+              <h3 style={fit(nm(p, lang), lang)}>{tail(nm(p, lang))[0]}<span class="lw">{tail(nm(p, lang))[1]}</span></h3>
               <p class="tt"><span>{t.months[6]} <b>{F(val(p, 6, "tx"))}°</b></span><span>{t.months[0]} <b>{F(val(p, 0, "tx"))}°</b></span></p>
               {counts && <p class="tc">{counts}</p>}
             </a>
@@ -307,7 +323,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(14, 10, 8, .62), rgba(14, 10, 8, .08) 55%, rgba(14, 10, 8, .2)); pointer-events: none }
   .hero-in { position: relative; z-index: 1; max-width: 1400px; width: 100%; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right, 0px)) clamp(44px, 7vw, 96px) max(16px, env(safe-area-inset-left, 0px)) }
   .hero-kick { margin: 0; font: 800 clamp(14px, 1.5vw, 18px)/1 var(--font-caps); letter-spacing: .14em; text-transform: uppercase; color: var(--sun) }
-  .hero-word { margin: 4px 0 0; font: 800 clamp(96px, 23vw, 340px)/.8 var(--font-caps); text-transform: uppercase; letter-spacing: -.01em; color: #fff; text-wrap: nowrap; white-space: nowrap }
+  .hero-word { margin: 4px 0 0; font: 800 min(clamp(96px, 23vw, 340px), calc((100vw - 32px) / var(--w)))/.8 var(--font-caps); text-transform: uppercase; letter-spacing: -.01em; color: #fff; text-wrap: nowrap; white-space: nowrap }
   .hero-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: clamp(14px, 2vw, 24px) }
   .hero-sub { margin: 0; max-width: 46ch; font-size: clamp(16px, 1.6vw, 20px); line-height: 1.4; text-shadow: 0 1px 12px rgba(0, 0, 0, .35) }
   .hero-wave { position: absolute; inset: auto 0 -1px 0; z-index: 1 }
@@ -323,15 +339,15 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .tiles.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px }
   @media (max-width: 1000px) { .tiles.five { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
   @media (max-width: 1000px) { .tiles.ten { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
-  @media (max-width: 640px) { .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .five .tile h3 { font-size: 19px } }
-  .five .tile h3 { font-size: 22px }
+  .five .tile { --ts: 22px }
+  @media (max-width: 640px) { .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .five .tile { --ts: 19px } }
   .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
-  @media (max-width: 640px) { .tiles.three { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .three .tile h3 { font-size: 19px } }
+  @media (max-width: 640px) { .tiles.three { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .three .tile { --ts: 19px } }
   .tiles.four, .tiles.quad { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px }
-  @media (max-width: 640px) { .tiles.quad { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .quad .tile h3 { font-size: 19px } }
+  @media (max-width: 640px) { .tiles.quad { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .quad .tile { --ts: 19px } }
   .tiles.four > li:first-child { grid-column: span 2 }
   .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 8 / 3 }
-  @media (max-width: 640px) { .tiles.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .four .tile h3 { font-size: 19px } .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 16 / 9 } }
+  @media (max-width: 640px) { .tiles.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px } .four .tile { --ts: 19px } .four > li:first-child .tile :global(.tile-img) { aspect-ratio: 16 / 9 } }
   .tiles.six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px }
   @media (max-width: 1000px) { .tiles.six { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
   @media (max-width: 560px) { .tiles.six { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
@@ -339,13 +355,15 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .tile :global(.tile-img) { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 22px; transition: transform .35s ease, box-shadow .35s ease }
   .six .tile :global(.tile-img) { aspect-ratio: 4 / 5; border-radius: 18px }
   .tile:hover :global(.tile-img) { transform: translateY(-3px); box-shadow: 0 16px 30px -18px rgba(34, 26, 23, .5) }
-  .tile h3 { margin: 4px 0 0; font: 800 24px/1.1 var(--font-serif); color: var(--ink) }
-  .six .tile h3 { font-size: 19px }
+  .tile h3 { margin: 4px 0 0; font: 800 var(--ts, 24px)/1.1 var(--font-serif); color: var(--ink) }
+  .six .tile { --ts: 19px }
   .tile:hover h3 { color: var(--green) }
   /* The same round arrow as on link cards, after the tile's title. */
   .tile .lw { white-space: nowrap }
   /* Narrow tiles: a long word (Sehenswürdigkeiten) may break instead of running into the next tile. */
-  @media (max-width: 1000px) { .tile h3 { hyphens: auto; overflow-wrap: break-word } .tile .lw { white-space: normal } }
+  /* Two or three columns: lines break between words only, a long word makes its title smaller (--w is measured in capitals of the condensed font, about as wide as these letters). */
+  @media (max-width: 1000px) { .tile h3 { font-size: min(var(--ts, 24px), calc(var(--tw, 30vw) / (var(--w) * 1.22))) } .tile .lw { white-space: normal } }
+  @media (max-width: 640px) { .tile { --tw: calc(50vw - 25px) } }
   .tile .lw::after { content: ""; display: inline-block; width: 1.15em; height: 1.15em; margin-inline-start: .35em; vertical-align: -.2em; border-radius: 50%; background: var(--green) var(--arrow) center / 60% no-repeat; transition: transform .15s }
   .tile:hover .lw::after { transform: translateX(3px) }
   :global([dir="rtl"]) .tile .lw::after { transform: scaleX(-1) }

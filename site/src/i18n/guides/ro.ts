@@ -1,0 +1,42 @@
+// Guides, Romanian. Same keys and signatures as en.ts.
+// The section is «Ghiduri», a long read «articol pe larg», a winery «cramă», as in ../wineries/ro.ts; «day pass» stays.
+// The reader is «tu». Numbers take «de» through nr(). Place names are never declined.
+import type { GuidesDict, S } from "./en";
+
+/** Romanian puts "de" between a number and its noun when the last two digits are 00 or 20–99: "5 articole", "20 de articole". */
+const nr = (s: S, one: S, many: S) => {
+  const n = Number(s.replace(/\D/g, "")), r = n % 100;
+  return n === 1 ? `${s} ${one}` : `${s}${n !== 0 && (r === 0 || r >= 20) ? " de" : ""} ${many}`;
+};
+
+export const guidesRo = {
+  nav: "Ghiduri",
+  index: {
+    h1: "Ghiduri despre Cipru",
+    seoTitle: "Ghiduri despre Cipru: zone viticole, hoteluri și altele",
+    desc: "Articole pe larg despre Cipru, cu informații verificate, hărți, fotografii și linkuri: viile de munte din Pitsilia, hoteluri de lux la mare și cum joci golf.",
+    lead: "Articole pe larg, bune când îți plănuiești călătoria: câte un subiect pe rând, cu informații verificate, locuri pe hartă și linkuri spre paginile lor.",
+    alt: "Case de piatră dintr-un sat de munte, printre copaci, în Cipru",
+  },
+  portal: {
+    d: (n: S) => `${nr(n, "articol", "articole")} pe larg: vin, hoteluri, golf`,
+    k: "Ghiduri",
+    h: "Un singur subiect, povestit pe îndelete",
+    s: (_n: S) => "ghiduri",
+    p: "Fiecare ghid ia un singur subiect și răspunde la întrebările pe care ți le pui înainte să pleci: ce este, unde să mergi, cât costă și ce să rezervi din timp. Informațiile provin din sursele trecute la sfârșitul paginii.",
+    cta: "Toate ghidurile",
+  },
+  ui: {
+    read: "Citește ghidul",
+    inShort: "Pe scurt",
+    onSite: "Mai multe pe site-ul nostru:",
+    page: (n: S) => `Pagina noastră: ${n}`,
+    photosH: "Fotografii pe Instagram",
+    faqH: "Întrebări și răspunsuri",
+    sourcesNote: "Textul este al nostru. Informațiile provin din aceste surse:",
+    checked: (d: S) => `Informații verificate pe ${d}`,
+    photoBy: (a: S) => `Fotografia de copertă: ${a} pe Instagram`,
+    moreH: "Alte ghiduri",
+    linkH: "Citește mai departe",
+  },
+} satisfies GuidesDict;

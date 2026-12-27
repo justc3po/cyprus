@@ -1,0 +1,352 @@
+---
+// Golf: the section's front page (the 18-hole courses and the places without a handicap as cards, two tables, how the
+// pages are made, general questions), the page about what one needs to play (/golf/how-to-play/) and one page per place,
+// where "What you need to play here" comes before the description. Same layout and rules as the water parks (ParksView):
+// our own text from the facts and their sources, photos on Instagram only after a click, no ratings.
+// Schema: GolfCourse or SportsActivityLocation (no ratings), ItemList, FAQ = visible text.
+import Explore from "../components/Explore.astro";
+import Base from "../layouts/Base.astro";
+import CardActs from "../components/CardActs.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import AreaHead from "../components/AreaHead.astro";
+import CardCover from "../components/CardCover.astro";
+import Arts from "../components/Arts.astro";
+import { coverOf, golfArts, pickArts, golfPic, sectionPic } from "../lib/covers";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { GO, GOLF_LANGS, CLUBS, COURSES, PRACTICE, gt, gPlace, gShort, urlGolf, urlGolfClub, urlHowTo, golfOg, golfMaps, type GolfPage } from "../lib/golf";
+import { GUIDE, type Club } from "../data/golf";
+import { euro } from "../lib/beachclubs";
+import { DP, HOTELS, urlHotel } from "../lib/daypass";
+import { R as RENT, urlRent } from "../lib/rental";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: GolfPage }
+const { lang, page } = Astro.props;
+const t = T[lang], d = GO[lang], u = d.ui, ix = d.index, gd = d.guide;
+const c = page.kind === "c" ? page.c : null, guide = page.kind === "guide";
+const x = c ? gt(c, lang) : null;
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+/** "2026-12-25" → a full date, "2026-05" → month and year, "2007" → the year: no more precision than the source gives. */
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const F = (v: number) => fmt(v, lang), E = (v: number) => euro(lang, v);
+const near = c ? BY_SLUG.get(c.weather) : undefined, town = c ? BY_SLUG.get(c.area) : undefined;
+
+const h1 = c ? c.name : guide ? gd.h1 : ix.h1;
+const title = x ? x.seoTitle : guide ? gd.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : guide ? gd.desc : ix.desc;
+const lead = x ? x.lead : guide ? gd.lead : ix.lead;
+const clean = (q: { q: string; a: string }) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() });
+const faq = (x ? x.faq : guide ? gd.faq : ix.faq).map(clean);
+
+const alt = Object.fromEntries(GOLF_LANGS.map((l) => [l, urlGolf(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlGolf(lang) },
+  ...(guide ? [{ name: gd.crumb, path: urlHowTo(lang) }] : []),
+  ...(c ? [{ name: h1, path: urlGolfClub(lang, c) }] : []),
+];
+const cover = (q: Club) => coverOf("golf", "golf", q.slug);
+// A drawing for each place without a photo: the same on its card and on its own page.
+const arts = pickArts(CLUBS.map(golfArts)), art = new Map(CLUBS.map((q, i) => [q.slug, { art: arts[i], tone: i % 5 }]));
+const feeOf = (q: Club) => (!q.fee ? "" : q.fee.low === q.fee.high ? E(q.fee.low) : `${E(q.fee.low)}–${E(q.fee.high)}`);
+const fromOf = (q: Club) => (q.from ? u.unit[q.from.unit](E(q.from.price)) : "");
+const hcpOf = (q: Club) => (!q.hcp ? u.hcpAsk : q.hcp === "open" ? u.hcpOpen : u.hcp(F(q.hcp.men), F(q.hcp.ladies)));
+const incl = (v: Club["buggy"]) => (v === "included" ? u.included : v == null ? "—" : E(v));
+const parLen = (q: Club) => (q.par && q.metres ? u.parLen(F(q.par), F(q.metres)) : "—");
+const chips = (q: Club) => (q.kind === "course"
+  ? [u.feeChip(feeOf(q)), ...(q.hcp === "open" ? [u.noHcpChip] : q.hcp ? [u.hcpChip(F(q.hcp.men), F(q.hcp.ladies))] : []), ...(q.buggy === "included" ? [u.buggyChip] : [])]
+  : [fromOf(q), ...(q.clubs === "included" ? [u.clubsChip] : []), ...q.features.filter((f) => ["range", "simulator", "mini-golf"].includes(f)).map((f) => u.feature[f])]);
+const groups = [
+  { id: "courses", h: ix.groups.course, p: "", items: COURSES },
+  { id: "practice", h: ix.groups.practice, p: ix.practiceP, items: PRACTICE },
+].filter((g) => g.items.length);
+const feeYears = [...new Set(COURSES.flatMap((q) => (q.fee ? [q.fee.year] : [])))].sort();
+const NEED = ["handicap", "book", "price", "wear", "clubs", "age", "cancel"] as const;
+
+const clubLd = c && x && {
+  "@context": "https://schema.org", "@type": c.kind === "course" ? "GolfCourse" : "SportsActivityLocation", name: c.name, description: x.desc,
+  address: { "@type": "PostalAddress", ...(c.street ? { streetAddress: c.street } : {}), addressLocality: near ? nm(near, "en") : c.place, ...(c.postcode ? { postalCode: c.postcode } : {}), addressCountry: "CY" },
+  geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng },
+  ...(c.since ? { foundingDate: String(c.since) } : {}),
+  ...(c.site ? { url: c.site } : {}),
+  ...(c.phone ? { telephone: c.phone } : {}),
+  sameAs: [`https://www.instagram.com/${c.ig}/`],
+  hasMap: golfMaps(c),
+};
+const listLd = page.kind === "index" && {
+  "@context": "https://schema.org", "@type": "ItemList", name: h1,
+  itemListElement: CLUBS.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlGolfClub(lang, q)) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(clubLd ? [clubLd] : []), ...(listLd ? [listLd] : []), faqLd(faq)];
+const og = `${BASE}/og/${lang}/${golfOg(page)}.png`;
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const extras = (f: Club["features"]) => f.map((v) => u.feature[v]).filter(Boolean);
+/** The same resort in the day pass section: its pool or spa for a day. */
+const DAY: Record<string, string> = { "aphrodite-hills": "aphrodite-hills", "minthis-golf-club": "minthis", "the-range-cap-st-georges": "cap-st-georges" };
+const hotel = c && DP[lang] ? HOTELS.find((q) => q.slug === DAY[c.slug]) : undefined;
+const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
+---
+<Base lang={lang} title={title} description={desc} path={urlGolf(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  {!c && !guide && <SectionTop slot="top" lang={lang} tone="olive" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.golf} alt={d.portal.alt} jump={{ href: urlHowTo(lang), label: gd.crumb }} />}
+  {guide && <SectionTop slot="top" lang={lang} tone="olive" title={h1} lead={lead} crumbs={crumbs} img={golfPic("guide").img} pos={golfPic("guide").pos} alt="" />}
+  {c && x && <SectionTop slot="top" place lang={lang} tone="olive" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c.slug)!.art} arttone={art.get(c.slug)!.tone}>
+    <PlaceActs map={golfMaps(c)} mapLabel={u.map} site={c.site} lang={lang} photos={c.posts.length ? u.load : undefined} />
+  </SectionTop>}
+  {c && !cover(c) && <Arts only={[art.get(c.slug)!.art]} />}
+
+  {c && x ? <>
+    <section class="card pad need" aria-labelledby="need-h">
+      <h2 id="need-h">{u.needH}</h2>
+      <dl>
+        {NEED.filter((k) => x.need[k]).map((k) => <div><dt>{u.need[k]}</dt><dd>{x.need[k]}</dd></div>)}
+      </dl>
+      <p class="nl">{c.booking && <a class="cta" href={c.booking} target="_blank" rel="noopener">{u.booking}</a>}<a class="cta" href={urlHowTo(lang)}>{u.guideLink}</a></p>
+    </section>
+
+    <div class="grid2 bk">
+      <article class="card pad prose">
+        {x.body.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+      </article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <dl>
+          <dt>{u.kind}</dt><dd>{x.kind}</dd>
+          <dt>{u.price}</dt><dd>{x.price}</dd>
+          <dt>{u.hours}</dt><dd>{x.hours}</dd>
+          {c.par && c.metres && <><dt>{u.par}</dt><dd>{parLen(c)}</dd></>}
+          {c.designer && <><dt>{u.designer}</dt><dd>{c.designer}</dd></>}
+          <dt>{u.extras}</dt><dd>{extras(c.features).join(" · ")}</dd>
+          <dt>{u.place}</dt><dd>{gPlace(c, lang)}{!c.street && <><br /><a href={golfMaps(c)} target="_blank" rel="noopener">{u.map}</a></>}</dd>
+          {c.street && <><dt>{u.address}</dt><dd>{c.street}{c.postcode ? `, ${c.postcode}` : ""}<br /><a href={golfMaps(c)} target="_blank" rel="noopener">{u.map}</a></dd></>}
+          {c.since && <><dt>{u.since}</dt><dd>{c.since}</dd></>}
+          {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}><bdi dir="ltr">{c.phone}</bdi></a></dd></>}
+          {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
+          <dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd>
+        </dl>
+        <p class="meta">{u.checked(day(c.checked))}</p>
+      </aside>
+    </div>
+
+    {c.posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(c.name)}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      <ul class="iggrid" hidden>
+        {c.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id] ?? ""} words={igWords} />)}
+      </ul>
+    </section>}
+
+    {faq.length > 0 && <Faq title={u.faqH(c.name)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+    </section>
+  </> : guide ? <>
+    <div class="grid2 bk">
+      <article class="card pad prose">
+        {gd.steps.map((s) => <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p>{para}</p>)}
+        </>)}
+        <p class="meta">{gd.note}</p>
+      </article>
+      <aside class="card pad facts" aria-labelledby="pack-h">
+        <h2 id="pack-h">{gd.packH}</h2>
+        <ul class="ticks">{gd.pack.map((s) => <li>{s}</li>)}</ul>
+      </aside>
+    </div>
+
+    <section class="card pad" aria-labelledby="first-h">
+      <h2 id="first-h">{gd.firstH}</h2>
+      <p class="gp0">{gd.firstP}</p>
+      <ol class="first">
+        {gd.first.map((s) => { const to = bySlug.get(s.to); return <li><h3>{s.t}</h3><p>{s.p}</p>{to && <p class="fl"><a href={urlGolfClub(lang, to)}>{to.name}</a></p>}</li>; })}
+      </ol>
+    </section>
+
+    <section class="card tablecard" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote(feeYears.join("–"))}</p>
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr><th scope="col">{ix.cols.club}</th><th scope="col">{ix.cols.hcp}</th><th scope="col">{ix.cols.cert}</th><th scope="col">{ix.cols.fee}</th><th scope="col">{ix.cols.buggy}</th><th scope="col">{ix.cols.clubs}</th></tr></thead>
+          <tbody>
+            {COURSES.map((q) => <tr><th scope="row"><a href={urlGolfClub(lang, q)}>{q.name}</a></th><td class="mid">{hcpOf(q)}</td><td>{u.cert[q.cert]}</td><td><b>{feeOf(q)}</b></td><td>{incl(q.buggy)}</td><td>{incl(q.clubs)}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card pad" aria-labelledby="terms-h">
+      <h2 id="terms-h">{gd.termsH}</h2>
+      <dl class="terms">{gd.terms.map((s) => <div><dt>{s.t}</dt><dd>{s.d}</dd></div>)}</dl>
+    </section>
+
+    {faq.length > 0 && <Faq title={gd.faqH} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <ul class="sources">
+        {GUIDE.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+      </ul>
+      <p class="meta">{gd.checked(day(GUIDE.checked))}</p>
+    </section>
+  </> : <>
+    <Arts only={CLUBS.filter((q) => !cover(q)).map((q) => art.get(q.slug)!.art)} />
+    <section class="card pad needcard" aria-labelledby="n-h">
+      <h2 id="n-h"><a href={urlHowTo(lang)}>{ix.needH}</a></h2>
+      <p>{ix.needP}</p>
+      <ul class="ticks">{ix.need.map((s) => <li>{s}</li>)}</ul>
+      <p><a class="cta" href={urlHowTo(lang)}>{ix.needCta}</a></p>
+    </section>
+
+    {groups.map((g, gi) => (
+      <section class="hub" id={g.id} aria-labelledby={`h-${g.id}`}>
+        <AreaHead id={`h-${g.id}`} title={g.h} n={g.items.length} lang={lang} {...golfPic(g.id)} eager={gi === 0} />
+        {g.p && <p class="gp">{g.p}</p>}
+        <ul class="rlist">
+          {g.items.map((q) => (
+            <li class="card pad linkcard">
+              <CardCover img={cover(q)} alt={q.name} {...art.get(q.slug)!} photosHref={q.posts.length ? `${urlGolfClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <h3><a href={urlGolfClub(lang, q)}>{q.name}</a></h3>
+              <p class="ck">{gt(q, lang).kicker}</p>
+              <p class="cd">{gt(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
+              <CardActs mapHref={golfMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <section class="card tablecard" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote(feeYears.join("–"))}</p>
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr>
+            <th scope="col">{ix.cols.club}</th><th scope="col">{ix.cols.fee}</th><th scope="col">{ix.cols.hcp}</th><th scope="col">{ix.cols.cert}</th>
+            <th scope="col">{ix.cols.buggy}</th><th scope="col">{ix.cols.clubs}</th><th scope="col">{ix.cols.place}</th><th scope="col">{ix.cols.par}</th>
+          </tr></thead>
+          <tbody>
+            {COURSES.map((q) => (
+              <tr>
+                <th scope="row"><a href={urlGolfClub(lang, q)}>{q.name}</a></th>
+                <td><b>{feeOf(q)}</b><small>{q.fee?.year}</small></td>
+                <td class="mid">{hcpOf(q)}</td>
+                <td>{u.cert[q.cert]}</td>
+                <td>{incl(q.buggy)}</td>
+                <td>{incl(q.clubs)}</td>
+                <td class="mid">{gShort(q, lang)}</td>
+                <td class="mid">{parLen(q)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {PRACTICE.length > 0 && <section class="card tablecard" aria-labelledby="tbl2-h">
+      <h2 id="tbl2-h">{ix.table2H}</h2>
+      <p>{ix.table2Note}</p>
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{ix.table2H}</caption>
+          <thead><tr><th scope="col">{ix.cols2.club}</th><th scope="col">{ix.cols2.what}</th><th scope="col">{ix.cols2.from}</th><th scope="col">{ix.cols2.clubs}</th><th scope="col">{ix.cols2.place}</th></tr></thead>
+          <tbody>
+            {PRACTICE.map((q) => (
+              <tr>
+                <th scope="row"><a href={urlGolfClub(lang, q)}>{q.name}</a></th>
+                <td class="long">{gt(q, lang).kind}</td>
+                <td class="mid"><b>{fromOf(q)}</b></td>
+                <td>{q.clubs == null ? u.hcpAsk : incl(q.clubs)}</td>
+                <td class="mid">{gShort(q, lang)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>}
+
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+
+    <Faq title={ix.faqH} items={faq} />
+  </>}
+
+  {(c || guide) && <nav class="card pad more" aria-labelledby="more-h">
+    <h2 id="more-h">{u.moreH}</h2>
+    <ul>
+      {CLUBS.filter((q) => q.slug !== c?.slug).map((q) => <li><a href={urlGolfClub(lang, q)}>{q.name}</a> <span class="meta">{gt(q, lang).kicker}</span></li>)}
+      {hotel && <li><a href={urlHotel(lang, hotel)}>{hotel.name}</a> <span class="meta">{DP[lang].nav}</span></li>}
+      {near && <li><a href={urlPlace(lang, near)}>{u.weatherLink(nm(near, lang))}</a></li>}
+      {c && town && RENT[lang] && <li><a href={urlRent(lang, c.area)}>{u.rentLink(nm(town, lang))}</a></li>}
+      <li><a href={urlGolf(lang)}>{gd.cta}</a></li>
+    </ul>
+  </nav>}
+  <Explore lang={lang} here="golf" place={c?.area} skip={c ? ["weather", "rent"] : []} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .photos { scroll-margin-top: calc(var(--hdr) + 24px) }
+  .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
+  .facts dt { color: var(--muted); font-size: 13px }
+  .facts dd { margin: 0; overflow-wrap: anywhere }
+  .facts .meta { margin: 0 }
+  /* The checklist: a question on the left, the club's answer on the right; one under the other on a phone. */
+  .need dl { margin: 12px 0 0; display: grid }
+  .need dl > div { display: grid; grid-template-columns: minmax(130px, 200px) 1fr; gap: 4px 24px; padding: 13px 0; border-top: 1px solid var(--line) }
+  .need dt { font: 800 19px/1.2 var(--font-caps); letter-spacing: .02em }
+  .need dd { margin: 0; line-height: 1.55; max-width: 72ch; overflow-wrap: anywhere }
+  .nl { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0 0 }
+  .needcard { display: flex; flex-direction: column; gap: 10px } .needcard h2, .needcard p { margin: 0 } .needcard p { max-width: 72ch }
+  .needcard .ticks { max-width: none; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 10px 32px }
+  .needcard h2 a { color: var(--ink); text-decoration: none } .needcard h2 a:hover { color: var(--accent) }
+  .ticks { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; max-width: 78ch }
+  .ticks li { position: relative; padding-inline-start: 28px; line-height: 1.5 }
+  .ticks li::before { content: ""; position: absolute; inset-inline-start: 4px; top: .3em; width: 7px; height: 12px; border: solid var(--green-deep); border-width: 0 3px 3px 0; transform: rotate(45deg) }
+  .cta { font-weight: 600 }
+  .gp0 { margin: 6px 0 0; max-width: 68ch }
+  .first { counter-reset: s; margin: 14px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px }
+  .first li { counter-increment: s; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 14px; background: var(--sand) }
+  .first li::before { content: counter(s); font: 800 30px/1 var(--font-caps); color: var(--green-deep) }
+  .first h3 { margin: 0; font: 800 22px/1.1 var(--font-caps); text-transform: uppercase } .first p { margin: 0; line-height: 1.5 } .first .fl { margin-top: auto; font-weight: 600 }
+  .terms { margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px 28px }
+  .terms dt { font-weight: 700 } .terms dd { margin: 0; line-height: 1.5 }
+  .photos { display: flex; flex-direction: column; gap: 12px }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
+  .sources { padding-inline-start: 20px }
+  .hub h2 { margin: 0 0 14px }
+  .gp { margin: -6px 0 14px; max-width: 68ch }
+  .cmp td { text-align: start }
+  .cmp tbody th, .cmp tbody td { vertical-align: baseline }
+  .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .cmp td.long { white-space: normal; min-width: 170px }
+  .cmp td.mid { white-space: normal; min-width: 130px }
+  .cmp td small { display: block; color: var(--muted); font-size: 12.5px }
+  .cmp td b { font-weight: 700 }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
+  .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static } }
+  @media (max-width: 620px) { .need dl > div { grid-template-columns: 1fr } }
+</style>

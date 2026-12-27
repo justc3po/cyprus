@@ -1,0 +1,189 @@
+---
+// Guides: the list (/guides/) and one article (/guides/<slug>/). An article is our own text with a box of facts beside
+// it, the places it names as wide cards (photo, two or three paragraphs, map and website, links to our pages), a table,
+// Instagram posts that load only after a click, questions and the list of sources. No ratings.
+// Schema: Article + ItemList + FAQPage = visible text.
+import Base from "../layouts/Base.astro";
+import Explore from "../components/Explore.astro";
+import SectionTop from "../components/SectionTop.astro";
+import CardCover from "../components/CardCover.astro";
+import Arts from "../components/Arts.astro";
+import SiteBtn from "../components/SiteBtn.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import GuideBlock from "../components/GuideBlock.astro";
+import { T, fmt, BASE, urlPortal, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs, orgLd } from "../lib/seo";
+import { coverOf, pickArts, sectionPic } from "../lib/covers";
+import { GD, GUIDE_LANGS, GUIDES, gdt, urlGuides, urlGuide, guideOg, itemOf, target, coverBy, type GuidePage } from "../lib/guides";
+import { GO, urlHowTo, golfMaps, GOLF_PAGES } from "../lib/golf";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: GuidePage }
+const { lang, page } = Astro.props;
+const t = T[lang], d = GD[lang], u = d.ui, w = GO[lang].ui, ix = d.index;
+const g = page.kind === "g" ? page.g : null, x = g ? gdt(g, lang) : null;
+const fwd = LI[lang].dir === "rtl" ? "←" : "→";
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const h1 = x ? x.h1 : ix.h1, title = x ? x.seoTitle : ix.seoTitle, desc = x ? x.desc : ix.desc, lead = x ? x.lead : ix.lead;
+const alt = Object.fromEntries(GUIDE_LANGS.map((l) => [l, urlGuides(l, page.path)]));
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.nav, path: urlGuides(lang) }, ...(g && x ? [{ name: x.crumb, path: urlGuide(lang, g) }] : [])];
+const og = `${BASE}/og/${lang}/${guideOg(page)}.png`;
+
+const items = g && x ? g.items.filter((i) => x.items[i.id]).map((i) => ({ i, t: itemOf(i, lang), x: x.items[i.id] })) : [];
+const links = (g?.links ?? []).flatMap((r) => target(r, lang) ?? []);
+const arts = pickArts(items.map(() => g?.art ?? []));
+// Photos that came from an Instagram post are credited to its author at the foot of the page.
+const credits = g ? [...new Map([g.cover, ...g.items.flatMap((i) => (i.cover ? [i.cover] : i.ref?.kind === "dp" ? [["daypass", "daypass", i.ref.path]] : i.ref?.kind === "winery" ? [["wineries", ...i.ref.path.split("/")]] : []))]
+  .flatMap(([s, a, b]) => coverBy(`${s}/${a}__${b}`) ?? []).map((c) => [c.page, c])).values()] : [];
+
+const articleLd = g && x && {
+  "@context": "https://schema.org", "@type": "Article", headline: x.h1, description: x.desc, inLanguage: lang, datePublished: g.date, dateModified: g.checked,
+  mainEntityOfPage: abs(Astro.site, urlGuide(lang, g)), image: abs(Astro.site, og), author: orgLd(Astro.site), publisher: orgLd(Astro.site),
+};
+const listLd = { "@context": "https://schema.org", "@type": "ItemList", name: x ? x.itemsH : h1,
+  itemListElement: (g ? items.map(({ i, t: q }) => ({ name: i.name, url: q.href ?? q.site })) : GUIDES.map((q) => ({ name: gdt(q, lang).h1, url: urlGuide(lang, q) })))
+    .map((q, n) => ({ "@type": "ListItem", position: n + 1, name: q.name, ...(q.url ? { url: q.url.startsWith("http") ? q.url : abs(Astro.site, q.url) } : {}) })) };
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(articleLd ? [articleLd] : []), listLd, ...(x?.faq.length ? [faqLd(x.faq)] : [])];
+const igWords = { own: w.own, guest: w.guest, frame: w.frame };
+const golf = GOLF_PAGES.length ? { href: urlHowTo(lang), h: GO[lang].guide.h1, k: GO[lang].guide.desc, cover: coverOf("golf", "golf", "aphrodite-hills") } : null;
+const others = GUIDES.filter((q) => q !== g);
+---
+<Base lang={lang} title={title} description={desc} path={urlGuides(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  {!g && <SectionTop slot="top" lang={lang} tone="sand" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.guides} alt={ix.alt} />}
+  {g && x && <SectionTop slot="top" place lang={lang} tone={g.tone} title={h1} lead={lead} crumbs={crumbs} cover={coverOf(...g.cover)} alt="" />}
+
+  {g && x ? <>
+    {items.some((q) => !q.t.cover) && <Arts only={items.flatMap((q, n) => (q.t.cover ? [] : [arts[n]]))} />}
+    <div class="grid2 bk">
+      <article class="card pad prose">{x.body.map((b) => <GuideBlock b={b} />)}</article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.inShort}</h2>
+        <dl>{x.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v}</dd></div>)}</dl>
+        <p class="meta">{u.checked(day(g.checked))}</p>
+      </aside>
+    </div>
+
+    <section class="hub" id="places" aria-labelledby="it-h">
+      <h2 id="it-h">{x.itemsH}</h2>
+      {x.itemsP && <p class="gp">{x.itemsP}</p>}
+      <ol class="gitems">
+        {items.map(({ i, t: q, x: y }, n) => (
+          <li class="card pad gitem" id={i.id}>
+            <div class="gpic"><CardCover img={q.cover} alt={i.name} art={arts[n]} tone={n % 5} /></div>
+            <div class="gtext">
+              <h3>{q.href ? <a href={q.href}>{i.name}</a> : i.name}</h3>
+              <p class="ck">{y.k}</p>
+              {y.p.map((s) => <p>{s}</p>)}
+              {y.chips.length > 0 && <p class="chips">{y.chips.map((s) => <span class="chip">{s}</span>)}</p>}
+              <p class="gacts">
+                {q.href && <a class="gown" href={q.href}>{u.page(i.name)}</a>}
+                {q.map && <a class="gmap" href={q.map} target="_blank" rel="noopener" aria-label={`${w.map}: ${i.name}`}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>Google Maps</a>}
+                <SiteBtn card site={q.site} fb={q.fb} lang={lang} name={i.name} />
+              </p>
+              {q.more.length > 0 && <p class="gmore"><span class="meta">{u.onSite}</span> {q.more.map((m, k) => <>{k > 0 && " · "}<a href={m.href}>{m.name}</a></>)}</p>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {x.table && <section class="card tablecard" id="table" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{x.table.h}</h2>
+      {x.table.note && <p>{x.table.note}</p>}
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{x.table.h}</caption>
+          <thead><tr>{x.table.cols.map((s) => <th scope="col">{s}</th>)}</tr></thead>
+          <tbody>
+            {items.filter(({ i }) => x.table!.rows[i.id]).map(({ i, t: q }) => <tr><th scope="row">{q.href ? <a href={q.href}>{i.name}</a> : i.name}</th>{x.table!.rows[i.id].map((s) => <td class="long">{s}</td>)}</tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>}
+
+    {x.after.length > 0 && <article class="card pad prose">{x.after.map((b) => <GuideBlock b={b} />)}
+      {links.length > 0 && <p class="gmore"><span class="meta">{u.onSite}</span> {links.map((m, k) => <>{k > 0 && " · "}<a href={m.href}>{m.name}</a></>)}</p>}
+    </article>}
+
+    {g.posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{w.load}</button>
+      <ul class="iggrid" hidden>{g.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id] ?? ""} words={igWords} />)}</ul>
+    </section>}
+
+    {x.faq.length > 0 && <Faq title={u.faqH} items={x.faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{w.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">
+        {g.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {w.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+        {credits.map((c) => <li><a href={c.page} target="_blank" rel="noopener">{u.photoBy(c.by)}</a></li>)}
+      </ul>
+    </section>
+  </> : null}
+
+  {(g ? others.length > 0 || golf : true) && <section class="hub" aria-labelledby="more-h">
+    <h2 id="more-h" class:list={{ "sr-only": !g }}>{g ? u.moreH : d.nav}</h2>
+    <ul class="rlist">
+      {others.map((q) => { const y = gdt(q, lang); return (
+        <li class="card pad linkcard">
+          <CardCover img={coverOf(...q.cover)} alt="" art={q.art[0]} tone={0} />
+          <h3><a href={urlGuide(lang, q)}>{y.h1}</a></h3>
+          <p class="ck">{y.kicker}</p>
+          <p class="cd">{y.desc}</p>
+          <p class="cta">{u.read} {fwd}</p>
+        </li>); })}
+      {golf && <li class="card pad linkcard">
+        <CardCover img={golf.cover} alt="" art="golf" tone={0} />
+        <h3><a href={golf.href}>{golf.h}</a></h3>
+        <p class="cd">{golf.k}</p>
+        <p class="cta">{u.read} {fwd}</p>
+      </li>}
+    </ul>
+  </section>}
+  <Explore lang={lang} here="guides" />
+</Base>
+<style>
+  .bk { align-items: start }
+  .facts { display: flex; flex-direction: column; gap: 12px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: grid; gap: 11px }
+  .facts dl > div { padding-top: 11px; border-top: 1px solid var(--line) }
+  .facts dt { color: var(--muted); font-size: 13px } .facts dd { margin: 2px 0 0; line-height: 1.45; overflow-wrap: anywhere }
+  .facts .meta { margin: 0 }
+  .hub h2 { margin: 0 0 14px }
+  .gp { margin: -4px 0 16px; max-width: 68ch }
+  .gitems { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px }
+  .gitem { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 26px; align-items: start; scroll-margin-top: calc(var(--hdr) + 16px) }
+  .gpic { align-self: stretch; display: grid; margin: -22px 0 -22px -22px }
+  .gpic :global(.cover) { margin: 0; height: 100%; min-height: 260px; aspect-ratio: auto; border-start-start-radius: var(--radius); border-end-start-radius: var(--radius); border-start-end-radius: 0; border-end-end-radius: 0 }
+  :global([dir="rtl"]) .gpic { margin: -22px -22px -22px 0 }
+  .gtext { display: flex; flex-direction: column; gap: 10px } .gtext > * { margin: 0 } .gtext p { line-height: 1.6; max-width: 68ch }
+  .gtext h3 { font-size: clamp(24px, 2.6vw, 34px); line-height: 1 } .gtext h3 a { color: var(--ink); text-decoration: none } .gtext h3 a:hover { color: var(--accent) }
+  .gtext .ck { font-weight: 600 }
+  .gacts { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px }
+  .gacts > a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font: 600 14px/1.15 var(--font-body); border-radius: 999px; padding: 0 14px; text-decoration: none; color: var(--ink); background: var(--sand) }
+  .gacts > a.gown { color: #fffdf8; background: var(--green-deep) }
+  .gacts > a:hover { filter: brightness(1.06) }
+  .gmore { font-size: 15px } .gmore a { font-weight: 500 }
+  .photos { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: calc(var(--hdr) + 24px) }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) }
+  .sources { padding-inline-start: 20px }
+  .cta { font-weight: 600; color: var(--accent); margin-top: auto }
+  .cmp td { text-align: start } .cmp td.long { white-space: normal; min-width: 130px }
+  .cmp tbody th, .cmp tbody td { vertical-align: baseline }
+  .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  @media (max-width: 900px) { .facts { position: static; order: -1 } }
+  @media (max-width: 760px) {
+    .gitem { grid-template-columns: 1fr; gap: 14px }
+    .gpic, :global([dir="rtl"]) .gpic { margin: -18px -18px 0; display: block }
+    .gpic :global(.cover) { min-height: 0; height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius) var(--radius) 0 0 }
+  }
+</style>

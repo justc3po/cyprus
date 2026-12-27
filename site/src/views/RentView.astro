@@ -10,6 +10,7 @@ import "../styles/rent.css";
 import Base from "../layouts/Base.astro";
 import RentWidget from "../components/rent/RentWidget.astro";
 import { T, fmt, nm, story, urlHome, urlPlace, latOf, lonOf, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
+import { fit } from "../lib/fit";
 import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
 import { urlBest, urlSea, urlMethod, urlPrivacy } from "../lib/pages";
 import { R, money, RENT_PAGES, RENT_LANGS, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, urlRent, statsFor, deepFor, monthsFor, classesFor, carsFor, pageNames, townRows, isInfo, type RentPage } from "../lib/rental";
@@ -131,7 +132,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
   {p.widget && <link slot="head" rel="preconnect" href="https://s3-eu-west-1.amazonaws.com" />}
   <header class="hero">
     <div class="hero-frame">
-      <h1 class="hero-title">{h1}</h1>
+      <h1 class="hero-title" style={fit(h1, lang)}>{h1}</h1>
       <div class="hero-badge" aria-hidden="true">
         <div><strong>{stampName}</strong>{stampPlace ? t.home : ""}{stampPlace && <br />}{coords.split(" ")[0]}<br />{coords.split(" ")[1]}</div>
       </div>
@@ -159,7 +160,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("ct")} aria-labelledby="ct-h">
       <div class="box">
         <span class="kicker">{k.towns}</span>
-        <h2 id="ct-h" class="title">{u.citiesH}</h2>
+        <h2 id="ct-h" class="title" style={fit(u.citiesH, lang)}>{u.citiesH}</h2>
         <ul class="tiles">
           {towns.map((x) => <li><a href={urlRent(lang, x.slug)}><span class="tag">{u.from} {money(CITIES[x.city!].minDay, lang)}</span><b>{placeName(x.city!)}</b><span>{fmt(CITIES[x.city!].count, lang)} {u.stats.cars}</span></a></li>)}
         </ul>
@@ -175,7 +176,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("sp")} aria-labelledby="sp-h">
       <div class="box">
         <span class="kicker">{k.steps}</span>
-        <h2 id="sp-h" class="title">{u.stepsH}</h2>
+        <h2 id="sp-h" class="title" style={fit(u.stepsH, lang)}>{u.stepsH}</h2>
         <ol class="steps">
           {r.steps.map((x, i) => (
             <li>
@@ -200,7 +201,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("st")} aria-labelledby="st-h">
       <div class="box">
         <span class="kicker">{k.numbers}</span>
-        <h2 id="st-h" class="title">{u.statsH(place)}</h2>
+        <h2 id="st-h" class="title" style={fit(u.statsH(place), lang)}>{u.statsH(place)}</h2>
         <p class="sub">{sample} <a href={urlRent(lang, "methodology")}>{u.methodLink}</a></p>
         <dl class="cond">
           <div><dt>{u.stats.noDeposit}</dt><dd>{st.noDeposit}</dd></div>
@@ -223,7 +224,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("dp")} aria-labelledby="dp-h">
       <div class="box">
         <span class="kicker">{k.numbers}</span>
-        <h2 id="dp-h" class="title">{u.deepH(place, p.kind === "airport")}</h2>
+        <h2 id="dp-h" class="title" style={fit(u.deepH(place, p.kind === "airport"), lang)}>{u.deepH(place, p.kind === "airport")}</h2>
         <p class="sub">{deepText}</p>
         <dl class="cond three">
           {deepCards.map(([t, v]) => <div><dt>{t}</dt><dd>{v}</dd></div>)}
@@ -237,7 +238,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("cm")} aria-labelledby="cm-h">
       <div class="box">
         <span class="kicker">{k.numbers}</span>
-        <h2 id="cm-h" class="title">{u.compareH}</h2>
+        <h2 id="cm-h" class="title" style={fit(u.compareH, lang)}>{u.compareH}</h2>
         <p class="sub">{u.compareSort[sortKey]} {u.compareNote}</p>
         <div class="ptable wide">
           <table class="cmp">
@@ -262,7 +263,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("cl")} aria-labelledby="cl-h">
       <div class="box">
         <span class="kicker">{k.prices}</span>
-        <h2 id="cl-h" class="title">{u.classesH}</h2>
+        <h2 id="cl-h" class="title" style={fit(u.classesH, lang)}>{u.classesH}</h2>
         <div class="ptable">
           <table>
             <caption class="sr-only">{u.classCap(place)}</caption>
@@ -280,7 +281,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("mo")} aria-labelledby="mo-h">
       <div class="box">
         <span class="kicker">{k.month}</span>
-        <h2 id="mo-h" class="title">{u.monthsH(place)}</h2>
+        <h2 id="mo-h" class="title" style={fit(u.monthsH(place), lang)}>{u.monthsH(place)}</h2>
         <p class="sub">{u.monthsNote}</p>
         <ol class="bars">
           {months.map((x) => (
@@ -298,7 +299,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("dm")} aria-labelledby="dm-h">
       <div class="box">
         <span class="kicker">{k.supply}</span>
-        <h2 id="dm-h" class="title">{r.look.carsMonthH(place)}</h2>
+        <h2 id="dm-h" class="title" style={fit(r.look.carsMonthH(place), lang)}>{r.look.carsMonthH(place)}</h2>
         <p class="sub">{r.look.carsMonthNote}</p>
         <ol class="bars teal">
           {months.map((x) => (
@@ -322,7 +323,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("ru")} aria-labelledby="ru-h">
       <div class="box">
         <span class="kicker">{k.rules}</span>
-        <h2 id="ru-h" class="title">{u.rulesH}</h2>
+        <h2 id="ru-h" class="title" style={fit(u.rulesH, lang)}>{u.rulesH}</h2>
         <ul class="checks">{r.rules.map((x) => <li>{x}</li>)}</ul>
       </div>
     </section>
@@ -332,7 +333,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("dc")} aria-labelledby="dc-h">
       <div class="box">
         <span class="kicker">{k.docs}</span>
-        <h2 id="dc-h" class="title">{u.docsH}</h2>
+        <h2 id="dc-h" class="title" style={fit(u.docsH, lang)}>{u.docsH}</h2>
         <ul class="checks">{r.docs.map((x) => <li>{x}</li>)}</ul>
       </div>
     </section>
@@ -342,7 +343,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("tm")} aria-labelledby="tm-h">
       <div class="box">
         <span class="kicker">{k.terms}</span>
-        <h2 id="tm-h" class="title">{u.termsH}</h2>
+        <h2 id="tm-h" class="title" style={fit(u.termsH, lang)}>{u.termsH}</h2>
         <ul class="checks">{r.terms.map((x) => <li>{x}</li>)}</ul>
       </div>
     </section>
@@ -352,7 +353,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
     <section class={band("we")} aria-labelledby="we-h">
       <div class="box">
         <span class="kicker">{k.weather}</span>
-        <h2 id="we-h" class="title">{u.weatherH(placeName(p.place!))}</h2>
+        <h2 id="we-h" class="title" style={fit(u.weatherH(placeName(p.place!)), lang)}>{u.weatherH(placeName(p.place!))}</h2>
         <p class="sub wide">{story(weatherPlace, now, lang)}</p>
         <p class="btns"><a class="btn green" href={urlPlace(lang, weatherPlace)}>{u.weatherLink(placeName(p.place!))} {fwd}</a><a class="btn" href={urlBest(lang)}>{u.bestLink} {fwd}</a></p>
       </div>
@@ -362,7 +363,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
   <section class={band("faq")} aria-labelledby="faq-h">
     <div class="box narrow">
       <span class="kicker">{k.faq}</span>
-      <h2 id="faq-h" class="title">{u.faqTitle(place)}</h2>
+      <h2 id="faq-h" class="title" style={fit(u.faqTitle(place), lang)}>{u.faqTitle(place)}</h2>
       <div class="faq">
         {faq.map((x, i) => (
           <details open={i === 0}>
@@ -377,7 +378,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
   <section class={`${band("mr")} links`} aria-labelledby="mr-h">
     <div class="box">
       <span class="kicker">{r.crumb}</span>
-      <h2 id="mr-h" class="title">{u.moreH}</h2>
+      <h2 id="mr-h" class="title" style={fit(u.moreH, lang)}>{u.moreH}</h2>
       <p class="sub">{r.look.about}</p>
       <nav class="lpills" aria-label={u.moreH}>
         {landings.map((x) => <a href={urlRent(lang, x.slug)} aria-current={x.slug === p.slug ? "page" : undefined}>{label(x)}</a>)}
