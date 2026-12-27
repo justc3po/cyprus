@@ -323,7 +323,7 @@ export const placesHu = {
       kicker: "Fehér ívek és víz Ayia Thekla településen, Ayia Napa mellett",
       desc: "2025-ben nyílt, csak felnőtteket fogadó szálloda: 48 lakosztály egy fehér faluban, lekerekített falakkal, a bejáratnál három magas ívvel, a házak között vízzel. Kb. 7 km-re van Ayia Napa központjától, és nem a strandon áll.",
       find: ["A bejárat a három ívvel", "3000 m²-es medencés terület szigetekkel és sekély vízzel", "A Mãnna étterem"],
-      tip: "2026 nyarán a nem szállóvendégek napijegyet vehettek a medencéhez: egy napozóágy 20 €, egy vízen úszó ágy vagy egy tipi két főre 40 € volt. Téli nyitvatartást nem találtunk, ezért indulás előtt érdeklődjön.",
+      tip: "A medencénél szállás nélkül is eltölthet egy napot: napozóágy 20 €-tól, 20 éves kortól. A 2027-es naptár első napja április 27. Az összes ár a napijegyről szóló oldalunkon van.",
       photos: "A medence felülről, a szálloda fiókjából.",
       posts: { "DXd-cRwk52J": "A medencés terület felülről, a szálloda saját fiókjából" },
     },

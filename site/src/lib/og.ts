@@ -146,13 +146,13 @@ export async function foodCard(p: import("./food").FoodPage, lang: Lang) {
 
 /** Hotel day pass pages: hotel name (or the section title) and the adult price. */
 export async function daypassCard(p: import("./daypass").DaypassPage, lang: Lang) {
-  const { DP, HOTELS, ht, townName, eur } = await import("./daypass");
+  const { DP, HOTELS, ht, townName, eur, priceLabel } = await import("./daypass");
   const { BY_SLUG } = await import("./climate");
   const d = DP[lang], ho = p.kind === "h" ? p.h : null;
   const dot = ho ? BY_SLUG.get(ho.town) : undefined;
   const where = ho ? townName(ho.town, lang) : T[lang].country;
   const bottom = ho
-    ? h("div", { gap: 28 }, stat(ho.price.adult != null ? eur(ho.price.adult, lang) : "—", d.ui.price, BAND))
+    ? h("div", { gap: 28 }, stat(ho.price.adult != null ? eur(ho.price.adult, lang) : ho.price.pair != null ? priceLabel(ho, lang) : "—", d.ui.price, BAND))
     : h("div", { gap: 28 }, stat(String(HOTELS.length), d.index.cols.hotel, BAND));
   return render(frame(lang, `${where} · ${d.nav}`, ho ? ho.name : d.index.h1, ho ? ht(ho, lang).kicker : d.index.tableH, bottom, dot));
 }

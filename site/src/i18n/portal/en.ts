@@ -15,7 +15,7 @@ export const portalEn = {
    *  o.food: restaurants, o.dp: day-pass hotels, o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Cyprus is the third-largest island in the Mediterranean. On the coast a July day reaches about ${o.julTx} °C and a January day about ${o.janTx} °C, and the sea is warm enough for swimming ${o.swim}.`,
-    `This site keeps the practical things in one place: the weather of all ${o.n} towns and villages, right now and month by month; car rental prices from a live search; ${o.food} restaurant pages written from several sources, with the sources listed; ${o.dp} hotels that sell a day at their pools, with the prices they gave us by phone; and ${o.bikes} places to rent a scooter, motorbike or quad, with the rules of the road.`,
+    `This site keeps the practical things in one place: the weather of all ${o.n} towns and villages, right now and month by month; car rental prices from a live search; ${o.food} restaurant pages written from several sources, with the sources listed; ${o.dp} hotels that sell a day at their pools, with prices from the hotels themselves; and ${o.bikes} places to rent a scooter, motorbike or quad, with the rules of the road.`,
   ],
   planH: "Plan your trip",
   /** Blocks below the section tiles, one per section. Numbers: n, towns, areas: counts; from: "€9"; nd: "32%". */
@@ -27,7 +27,7 @@ export const portalEn = {
     food: { k: "Restaurants", h: "Where to eat, town by town", s: (_n: S) => "restaurants", cta: "All restaurants",
       p: (o: { n: S; towns: S }) => `${o.n} restaurants in ${o.towns} towns, each written from several sources: its story, what to order, the season, the exact pin on Google Maps and photos from Instagram.` },
     daypass: { k: "Hotel day passes", h: "A hotel pool for a day", s: (_n: S) => "hotels", cta: "All day passes",
-      p: (o: { n: S; towns: S; from: S }) => `${o.n} hotels in ${o.towns} towns sell a day at their pool or beach without a room, from ${o.from} per adult. The hotels gave us their prices by phone; some quote only on request.` },
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} hotels in ${o.towns} towns sell a day at their pool or beach without a room, from ${o.from} per adult. The prices come from the hotels, most of them by phone; some quote only on request.` },
     bikes: { k: "Bikes & quads", h: "Scooters, quads and buggies", s: (_n: S) => "companies", cta: "All companies",
       p: (o: { n: S; towns: S }) => `${o.n} rental companies in ${o.towns} towns: prices, deposits and the licence they ask for, plus the rules for riding in Cyprus.` },
     hikes: { k: "Hikes", h: "Trails from the forest to the sea", s: (_n: S) => "trails", cta: "All trails",

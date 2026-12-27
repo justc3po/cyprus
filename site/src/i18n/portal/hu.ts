@@ -18,7 +18,7 @@ export const portalHu = {
   /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Ciprus a Földközi-tenger harmadik legnagyobb szigete. A parton júliusban nappal kb. ${o.julTx} °C, januárban kb. ${o.janTx} °C van, a tenger pedig ${o.swim} elég meleg a fürdéshez.`,
-    `Ez az oldal egy helyen gyűjti össze a gyakorlati tudnivalókat: az itt szereplő ${o.n} város és falu mindegyikének időjárását, most és hónapról hónapra; az autóbérlési árakat egy élő keresésből; ${o.food} étterem több forrásból készült leírását, a források felsorolásával; ${o.dp} szálloda napijegyét, amely egy napra szól a medencékhez, a telefonon kapott árakkal; valamint ${o.bikes} céget, ahol robogót, motort vagy quadot lehet bérelni, a közlekedési szabályokkal együtt.`,
+    `Ez az oldal egy helyen gyűjti össze a gyakorlati tudnivalókat: az itt szereplő ${o.n} város és falu mindegyikének időjárását, most és hónapról hónapra; az autóbérlési árakat egy élő keresésből; ${o.food} étterem több forrásból készült leírását, a források felsorolásával; ${o.dp} szálloda napijegyét, amely egy napra szól a medencékhez, a szállodáktól kapott árakkal; valamint ${o.bikes} céget, ahol robogót, motort vagy quadot lehet bérelni, a közlekedési szabályokkal együtt.`,
   ],
   planH: "Tervezze meg az útját",
   deep: {
@@ -29,7 +29,7 @@ export const portalHu = {
     food: { k: "Éttermek", h: "Hol együnk, városról városra", s: (_n: S) => "étterem", cta: "Az összes étterem",
       p: (o: { n: S; towns: S }) => `${o.n} étterem ${o.towns} városban, mindegyik több forrásból megírva: a története, mit érdemes rendelni, a szezon, a pontos hely a Google Térképen és fotók az Instagramról.` },
     daypass: { k: "Szállodai napijegy", h: "Egy szálloda medencéje egy napra", s: (_n: S) => "szálloda", cta: "Az összes napijegy",
-      p: (o: { n: S; towns: S; from: S }) => `${o.n} szálloda ${o.towns} városban árul egy napot a medencéjénél vagy a strandján szoba nélkül, felnőttenként ${o.from}-tól. Az árakat a szállodák telefonon adták meg; néhány csak kérésre.` },
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} szálloda ${o.towns} városban árul egy napot a medencéjénél vagy a strandján szoba nélkül, felnőttenként ${o.from}-tól. Az árak a szállodáktól származnak, a legtöbb telefonon; néhányan csak kérésre adnak árat.` },
     bikes: { k: "Motorok és quadok", h: "Robogók, quadok és buggyk", s: (_n: S) => "kölcsönző", cta: "Az összes kölcsönző",
       p: (o: { n: S; towns: S }) => `${o.n} kölcsönző ${o.towns} városban: árak, kauciók és a kért jogosítvány, valamint a ciprusi közlekedés szabályai.` },
     hikes: { k: "Túrázás", h: "Ösvények az erdőtől a tengerig", s: (_n: S) => "ösvény", cta: "Az összes ösvény",

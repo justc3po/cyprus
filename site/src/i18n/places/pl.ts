@@ -332,7 +332,7 @@ export const placesPl = {
       kicker: "Białe łuki i woda w Ayia Thekla, Ayia Napa",
       desc: "Hotel dla dorosłych otwarty w 2025 roku: 48 apartamentów w białej wiosce z zaokrąglonymi ścianami, trzema wysokimi łukami przy wejściu i wodą płynącą między domami. Leży około 7 km od centrum Ayia Napy i nie stoi przy plaży.",
       find: ["Wejście z trzema łukami", "Strefa basenowa o powierzchni 3000 m², z wyspami i płytką wodą", "Restauracja Mãnna"],
-      tip: "Latem 2026 roku osoby spoza hotelu mogły kupić karnet dzienny na basen: leżak kosztował 20 €, a pływające łóżko albo tipi 40 € za dwie osoby. Nie znaleźliśmy dat otwarcia zimą, więc sprawdź je przed wyjazdem.",
+      tip: "Dzień przy basenie można spędzić bez noclegu: leżak od 20 €, wstęp dla dorosłych od 20 lat. Pierwszy dzień w kalendarzu na 2027 rok to 27 kwietnia. Wszystkie ceny są na naszej stronie o karnecie dziennym.",
       photos: "Basen z góry, z profilu hotelu.",
       posts: { "DXd-cRwk52J": "Strefa basenowa z góry, z profilu hotelu" },
     },

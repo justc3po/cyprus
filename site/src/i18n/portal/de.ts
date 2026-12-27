@@ -16,7 +16,7 @@ export const portalDe = {
   /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Zypern ist die drittgrößte Insel im Mittelmeer. An der Küste werden es im Juli tagsüber etwa ${o.julTx} °C, im Januar etwa ${o.janTx} °C, und das Meer ist ${o.swim} warm genug zum Baden.`,
-    `Diese Website bündelt das Praktische an einem Ort: das Wetter aller ${o.n} Städte und Dörfer, aktuell und Monat für Monat; Mietwagenpreise aus einer Live-Suche; ${o.food} ${one(o.food) ? "Restaurantseite, die aus mehreren Quellen zusammengestellt ist" : "Restaurantseiten, die aus mehreren Quellen zusammengestellt sind"}, mit Angabe dieser Quellen; ${o.dp} ${one(o.dp) ? "Hotel, das einen Day Pass für seine Pools verkauft" : "Hotels, die Day Passes für ihre Pools verkaufen"}, mit den am Telefon genannten Preisen; und ${o.bikes} ${one(o.bikes) ? "Verleih" : "Verleihe"} für Roller, Motorräder und Quads, dazu die Verkehrsregeln.`,
+    `Diese Website bündelt das Praktische an einem Ort: das Wetter aller ${o.n} Städte und Dörfer, aktuell und Monat für Monat; Mietwagenpreise aus einer Live-Suche; ${o.food} ${one(o.food) ? "Restaurantseite, die aus mehreren Quellen zusammengestellt ist" : "Restaurantseiten, die aus mehreren Quellen zusammengestellt sind"}, mit Angabe dieser Quellen; ${o.dp} ${one(o.dp) ? "Hotel, das einen Day Pass für seine Pools verkauft" : "Hotels, die Day Passes für ihre Pools verkaufen"}, mit Preisen direkt von den Hotels; und ${o.bikes} ${one(o.bikes) ? "Verleih" : "Verleihe"} für Roller, Motorräder und Quads, dazu die Verkehrsregeln.`,
   ],
   planH: "Reise planen",
   deep: {
@@ -27,7 +27,7 @@ export const portalDe = {
     food: { k: "Restaurants", h: "Wo man isst, Stadt für Stadt", s: (_n: S) => "Restaurants", cta: "Alle Restaurants",
       p: (o: { n: S; towns: S }) => `${o.n} Restaurants in ${o.towns} Städten, jedes aus mehreren Quellen beschrieben: Geschichte, was man bestellt, Saison, der genaue Punkt auf Google Maps und Fotos von Instagram.` },
     daypass: { k: "Hotel-Day-Pass", h: "Ein Hotelpool für einen Tag", s: (_n: S) => "Hotels", cta: "Alle Day Passes",
-      p: (o: { n: S; towns: S; from: S }) => `${o.n} Hotels in ${o.towns} Städten verkaufen einen Tag am Pool oder Strand ohne Zimmer, ab ${o.from} pro Erwachsenem. Die Preise nannten uns die Hotels am Telefon; manche nur auf Anfrage.` },
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} Hotels in ${o.towns} Städten verkaufen einen Tag am Pool oder Strand ohne Zimmer, ab ${o.from} pro Erwachsenem. Die Preise kommen von den Hotels, die meisten am Telefon; manche nennen sie nur auf Anfrage.` },
     bikes: { k: "Roller & Quads", h: "Roller, Quads und Buggys", s: (_n: S) => "Verleiher", cta: "Alle Verleiher",
       p: (o: { n: S; towns: S }) => `${o.n} Verleiher in ${o.towns} Städten: Preise, Kautionen und der verlangte Führerschein, dazu die Regeln für das Fahren auf Zypern.` },
     hikes: { k: "Wandern", h: "Wege vom Wald bis ans Meer", s: (_n: S) => "Wanderwege", cta: "Alle Wanderwege",

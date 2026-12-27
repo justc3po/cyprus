@@ -323,7 +323,7 @@ export const placesSv = {
       kicker: "Vita valv och vatten i Ayia Thekla, Ayia Napa",
       desc: "Ett hotell för vuxna som öppnade 2025: 48 sviter i en vit by med rundade väggar, tre höga valv vid entrén och vatten som rinner mellan husen. Det ligger ungefär 7 km från centrala Ayia Napa och inte vid stranden.",
       find: ["Entrén med tre valv", "Ett poolområde på 3 000 m² med öar och grunt vatten", "Restaurangen Mãnna"],
-      tip: "Sommaren 2026 kunde utomstående köpa dagspass till poolen: en solstol kostade 20 €, en flytande säng eller en tipi 40 € för två. Vi hittade inga öppetdatum för vintern, så kontrollera innan du åker.",
+      tip: "Du kan tillbringa en dag vid poolen utan att bo här: solstol från 20 €, för vuxna från 20 år. Första dagen i kalendern för 2027 är 27 april. Alla priser finns på vår sida om dagspasset.",
       photos: "Poolen från ovan, från hotellets konto.",
       posts: { "DXd-cRwk52J": "Poolområdet från ovan, från hotellets eget konto" },
     },

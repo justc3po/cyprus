@@ -33,6 +33,8 @@ export interface IndexV {
   /** names joined as a list */
   allInclusive: S;
   adultsOnly: S;
+  /** hotels whose price is from their website and not from a phone call, joined as a list */
+  fromSite: S;
   /** typical (median) adult price, e.g. "€60" */
   median: S;
 }
@@ -43,9 +45,9 @@ export const daypassEn = {
     h1: "Hotel day passes in Cyprus",
     seoTitle: "Hotel day passes in Cyprus: resort prices by town",
     desc: (v: IndexV) => `Day passes at Cyprus hotels with prices from the hotels themselves (${v.month}): pools, beach, all inclusive and spa options, adults-only hotels.`,
-    lead: (v: IndexV) => `A day pass lets you use a hotel's pools, beach and sunbeds for a day without staying the night. Below are hotels in Limassol, Paphos, Ayia Napa, Protaras, Larnaca, Pissouri and Nicosia, with the prices they gave us by phone in ${v.month}.`,
+    lead: (v: IndexV) => `A day pass lets you use a hotel's pools, beach and sunbeds for a day without staying the night. Below are hotels in Limassol, Paphos, Ayia Napa, Protaras, Larnaca, Lefkara, Pissouri and Nicosia, with prices from the hotels themselves (${v.month}).`,
     tableH: "All hotels and prices",
-    tableNote: (v: IndexV) => `Price per person for a day, in euros, as the hotel gave it by phone in ${v.month}. Ask the hotel which ages count as children. A dash in the children's column means no child price was given, often because the hotel is adults only.`,
+    tableNote: (v: IndexV) => `Price per person for a day, in euros, as the hotel gave it by phone in ${v.month}. For ${v.fromSite} the price is from the hotel's website. Ask the hotel which ages count as children. A dash in the children's column means no child price was given, often because the hotel is adults only.`,
     cols: { hotel: "Hotel", town: "Town", stars: "Stars", adult: "Adults", child: "Children", ai: "All inclusive", spa: "Spa", adultsOnly: "Adults only" },
     yes: "Yes",
     no: "—",
@@ -53,14 +55,14 @@ export const daypassEn = {
     townsH: "By town",
     howH: "How these pages are made",
     how: [
-      "The prices were given by each hotel by phone in December 2026. Hotels change them with the season, so phone or email the hotel before you go; most ask you to book a day ahead, and some sell only a few passes a day.",
+      "The hotels gave us their prices by phone in December 2026. For Ayã Resort and The Agora Hotel we took them from the hotel's website in the same month. Hotels change them with the season, so phone or email the hotel before you go; most ask you to book a day ahead, and some sell only a few passes a day.",
       "What a pass includes, the hours and the rules come from the hotels' own pages, day-pass sellers, reviews and local guides. Every source is listed at the bottom of each hotel's page. We have not used the passes on the portal's behalf, and we do not rate the hotels.",
       "Photos stay on Instagram. The posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Day passes: questions",
     faq: (v: IndexV): QA[] => [
       { q: "What is a hotel day pass?", a: "A ticket for one day at a hotel you are not staying at: you get the pools and usually a sunbed and towel, sometimes the beach, lunch, drinks or the spa. You arrive in the morning and leave in the evening, without a room." },
-      { q: "How much does a day pass cost in Cyprus?", a: `On this list, from ${v.cheapest} to ${v.dearest} per adult; the typical price is ${v.median}. Prices were given by the hotels by phone in ${v.month}.` },
+      { q: "How much does a day pass cost in Cyprus?", a: `On this list, from ${v.cheapest} to ${v.dearest} per adult; the typical price is ${v.median}. The hotels gave their prices by phone or publish them on their websites (${v.month}).` },
       { q: "Which hotels sell an all-inclusive day pass?", a: `${v.allInclusive}. Food and drinks are then part of the price.` },
       { q: "Which day passes are for adults only?", a: `${v.adultsOnly}. These hotels do not sell passes to children.` },
     ],
@@ -80,7 +82,10 @@ export const daypassEn = {
     phone: "Phone",
     /** next to the big price in the facts box */
     perAdult: "per adult, for the day",
+    /** the same for a day sold only to two people */
+    perPair: "for two people, for the day",
     adult: (p: S) => `Adults ${p}`,
+    pair: (p: S) => `${p} for two`,
     child: (p: S) => `children ${p}`,
     checked: (d: S) => `Checked on ${d}. Prices and rules change: phone the hotel or look at its Instagram before you go.`,
     checkedNoIg: (d: S) => `Checked on ${d}. Prices and rules change: phone the hotel before you go.`,

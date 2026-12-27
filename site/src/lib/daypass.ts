@@ -16,10 +16,12 @@ export const DP_LANGS = LANGS.filter((l) => DP[l.code]).map((l) => l.code);
 const complete = (text: Partial<Record<string, unknown>>) => DP_LANGS.length > 0 && DP_LANGS.every((l) => text[l]);
 
 /** Towns, west to east as a visitor meets them along the south coast, then Nicosia. */
-export const DP_TOWNS = ["paphos", "pissouri", "limassol", "larnaca", "ayia-napa", "protaras", "nicosia"];
+export const DP_TOWNS = ["paphos", "pissouri", "limassol", "larnaca", "pano-lefkara", "ayia-napa", "protaras", "nicosia"];
+/** Price per adult, for sorting only: half of a price for two, and last when there is none. */
+const perHead = (h: Hotel) => h.price.adult ?? (h.price.pair != null ? h.price.pair / 2 : 1e9);
 /** Published hotels: by town, then by adult price (hotels without a price last). */
 export const HOTELS: Hotel[] = ALL_HOTELS.filter((h) => complete(h.text))
-  .sort((a, b) => DP_TOWNS.indexOf(a.town) - DP_TOWNS.indexOf(b.town) || (a.price.adult ?? 1e9) - (b.price.adult ?? 1e9) || a.name.localeCompare(b.name));
+  .sort((a, b) => DP_TOWNS.indexOf(a.town) - DP_TOWNS.indexOf(b.town) || perHead(a) - perHead(b) || a.name.localeCompare(b.name));
 export const inDpTown = (town: string) => HOTELS.filter((h) => h.town === town);
 export const ht = (h: Hotel, lang: Lang) => h.text[lang] as HotelText;
 export const townName = (slug: string, lang: Lang) => { const p = BY_SLUG.get(slug); return p ? nm(p, lang) : slug; };
@@ -33,6 +35,13 @@ export const hotelMaps = (h: Hotel) => h.gmaps ? `https://www.google.com/maps?ci
 
 /** €95 in the language's format. */
 export const eur = (v: number, lang: Lang) => new Intl.NumberFormat(LI[lang].locale, { style: "currency", currency: "EUR", maximumFractionDigits: v % 1 ? 2 : 0 }).format(v);
+/** The price as a short label: "Adults €20, children €10", "€120 for two" or "On request". */
+export function priceLabel(h: Hotel, lang: Lang): string {
+  const u = DP[lang].ui, { adult, child, pair } = h.price;
+  if (pair != null) return u.pair(eur(pair, lang));
+  if (adult == null) return DP[lang].index.onRequest;
+  return u.adult(eur(adult, lang)) + (child != null ? `, ${u.child(eur(child, lang))}` : "");
+}
 const monthOf = (iso: string, lang: Lang) => new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric" }).format(new Date(`${iso.slice(0, 7)}-01`));
 
 /** Figures for the front page texts. */
@@ -50,6 +59,7 @@ export function indexVals(lang: Lang): IndexV {
     allInclusive: list(HOTELS.filter((h) => h.allInclusive).map((h) => h.name)),
     adultsOnly: list(HOTELS.filter((h) => h.adultsOnly).map((h) => h.name)),
     median: eur(med, lang),
+    fromSite: list(HOTELS.filter((h) => h.price.from === "site").map((h) => h.name)),
   };
 }
 export const priceMonth = (h: Hotel, lang: Lang) => monthOf(h.price.checked, lang);

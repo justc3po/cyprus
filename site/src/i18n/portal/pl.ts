@@ -22,7 +22,7 @@ export const portalPl = {
   /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Cypr jest trzecią co do wielkości wyspą Morza Śródziemnego. Na wybrzeżu w lipcu jest w dzień około ${o.julTx} °C, w styczniu około ${o.janTx} °C, a morze jest wystarczająco ciepłe do kąpieli ${o.swim}.`,
-    `Ten serwis zbiera praktyczne informacje w jednym miejscu: pogodę we wszystkich ${o.n} miejscowościach, teraz i w poszczególnych miesiącach; ceny wynajmu samochodów z aktualnego wyszukiwania; opisy ${o.food} restauracji napisane na podstawie kilku źródeł, z ich listą; ${o.dp} ${pl(o.dp, "hotel, który sprzedaje", "hotele, które sprzedają", "hoteli, które sprzedają")} karnety dzienne na swoje baseny, z cenami podanymi nam telefonicznie; oraz ${o.bikes} ${pl(o.bikes, "wypożyczalnię", "wypożyczalnie", "wypożyczalni")} skuterów, motocykli i quadów, wraz z przepisami ruchu drogowego.`,
+    `Ten serwis zbiera praktyczne informacje w jednym miejscu: pogodę we wszystkich ${o.n} miejscowościach, teraz i w poszczególnych miesiącach; ceny wynajmu samochodów z aktualnego wyszukiwania; opisy ${o.food} restauracji napisane na podstawie kilku źródeł, z ich listą; ${o.dp} ${pl(o.dp, "hotel, który sprzedaje", "hotele, które sprzedają", "hoteli, które sprzedają")} karnety dzienne na swoje baseny, z cenami od samych hoteli; oraz ${o.bikes} ${pl(o.bikes, "wypożyczalnię", "wypożyczalnie", "wypożyczalni")} skuterów, motocykli i quadów, wraz z przepisami ruchu drogowego.`,
   ],
   planH: "Zaplanuj podróż",
   deep: {
@@ -33,7 +33,7 @@ export const portalPl = {
     food: { k: "Restauracje", h: "Gdzie zjeść, miasto po mieście", s: (n: S) => pl(n, "restauracja", "restauracje", "restauracji"), cta: "Wszystkie restauracje",
       p: (o: { n: S; towns: S }) => `${o.n} ${pl(o.n, "restauracja", "restauracje", "restauracji")} w ${o.towns} miastach, każda opisana na podstawie kilku źródeł: historia, co zamówić, sezon, dokładny punkt w Mapach Google i zdjęcia z Instagrama.` },
     daypass: { k: "Day pass w hotelach", h: "Hotelowy basen na jeden dzień", s: (n: S) => pl(n, "hotel", "hotele", "hoteli"), cta: "Wszystkie day passy",
-      p: (o: { n: S; towns: S; from: S }) => `${o.n} ${pl(o.n, "hotel", "hotele", "hoteli")} w ${o.towns} miastach: dzień przy basenie lub na plaży bez pokoju, od ${o.from} za osobę dorosłą. Ceny hotele podały nam telefonicznie; niektóre tylko na zapytanie.` },
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} ${pl(o.n, "hotel", "hotele", "hoteli")} w ${o.towns} miastach: dzień przy basenie lub na plaży bez pokoju, od ${o.from} za osobę dorosłą. Ceny pochodzą od hoteli, większość z rozmów telefonicznych; niektóre podają je tylko na zapytanie.` },
     bikes: { k: "Skutery i quady", h: "Skutery, quady i buggy", s: (n: S) => pl(n, "wypożyczalnia", "wypożyczalnie", "wypożyczalni"), cta: "Wszystkie firmy",
       p: (o: { n: S; towns: S }) => `${o.n} ${pl(o.n, "wypożyczalnia", "wypożyczalnie", "wypożyczalni")} w ${o.towns} miastach: ceny, kaucje i wymagane prawo jazdy, a do tego zasady jazdy na Cyprze.` },
     hikes: { k: "Wędrówki", h: "Szlaki od lasu po morze", s: (n: S) => pl(n, "szlak", "szlaki", "szlaków"), cta: "Wszystkie szlaki",

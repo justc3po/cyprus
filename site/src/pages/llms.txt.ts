@@ -144,7 +144,7 @@ export const GET: APIRoute = ({ site }) => {
       "",
       "## Hotel day passes",
       `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
-      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : "price on request"} (by phone, ${h.price.checked}); ${ht(h, "en").kicker}`),
+      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : h.price.pair != null ? `${eur(h.price.pair, "en")} for two` : "price on request"} (${h.price.from === "site" ? "hotel's website" : "by phone"}, ${h.price.checked}); ${ht(h, "en").kicker}`),
     ] : []),
     ...(SPOTS_PUB.length ? [
       "",

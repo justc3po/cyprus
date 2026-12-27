@@ -328,7 +328,7 @@ export const placesRo = {
       kicker: "Arcade albe și apă în Ayia Thekla, Ayia Napa",
       desc: "Un hotel pentru adulți, deschis în 2025: 48 de suite într-un sat alb cu pereți rotunjiți, trei arcade înalte la intrare și apă care curge printre case. E la circa 7 km de centrul din Ayia Napa și nu e pe plajă.",
       find: ["Intrarea cu trei arcade", "O zonă de piscină de 3.000 m², cu insule și apă mică", "Restaurantul Mãnna"],
-      tip: "În vara lui 2026, și cei din afară puteau cumpăra un day pass la piscină: un șezlong costa 20 €, iar un pat plutitor sau un tipi, 40 € pentru două persoane. Nu am găsit date de deschidere pentru iarnă, așa că verifică înainte să mergi.",
+      tip: "Poți petrece o zi la piscină fără să fii cazat aici: șezlong de la 20 €, pentru adulți de la 20 de ani. Prima zi din calendarul pentru 2027 e 27 aprilie. Toate prețurile sunt pe pagina noastră despre day pass.",
       photos: "Piscina văzută de sus, de pe contul hotelului.",
       posts: { "DXd-cRwk52J": "Zona piscinei văzută de sus, de pe contul hotelului" },
     },

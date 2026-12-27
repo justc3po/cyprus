@@ -16,7 +16,7 @@ export const portalSv = {
   /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Cypern är Medelhavets tredje största ö. Vid kusten blir det omkring ${o.julTx} °C en dag i juli och omkring ${o.janTx} °C en dag i januari, och havet är tillräckligt varmt för bad ${o.swim}.`,
-    `Här samlas det praktiska på ett ställe: vädret i alla ${o.n} städer och byar, just nu och månad för månad; hyrbilspriser från en sökning i realtid; ${o.food} ${one(o.food) ? "restaurangsida skriven" : "restaurangsidor skrivna"} utifrån flera källor, med källorna angivna; ${o.dp} hotell som säljer dagspass till sina pooler, med de priser vi fick per telefon; och ${o.bikes} ${one(o.bikes) ? "ställe" : "ställen"} där du kan hyra scooter, motorcykel eller fyrhjuling, med trafikreglerna.`,
+    `Här samlas det praktiska på ett ställe: vädret i alla ${o.n} städer och byar, just nu och månad för månad; hyrbilspriser från en sökning i realtid; ${o.food} ${one(o.food) ? "restaurangsida skriven" : "restaurangsidor skrivna"} utifrån flera källor, med källorna angivna; ${o.dp} hotell som säljer dagspass till sina pooler, med priser från hotellen själva; och ${o.bikes} ${one(o.bikes) ? "ställe" : "ställen"} där du kan hyra scooter, motorcykel eller fyrhjuling, med trafikreglerna.`,
   ],
   planH: "Planera resan",
   deep: {
@@ -27,7 +27,7 @@ export const portalSv = {
     food: { k: "Restauranger", h: "Var du äter, stad för stad", s: (_n: S) => "restauranger", cta: "Alla restauranger",
       p: (o: { n: S; towns: S }) => `${o.n} restauranger i ${o.towns} städer, var och en beskriven utifrån flera källor: historia, vad du ska beställa, säsong, den exakta punkten på Google Maps och bilder från Instagram.` },
     daypass: { k: "Dagspass på hotell", h: "En hotellpool för en dag", s: (_n: S) => "hotell", cta: "Alla dagspass",
-      p: (o: { n: S; towns: S; from: S }) => `${o.n} hotell i ${o.towns} städer säljer en dag vid poolen eller stranden utan rum, från ${o.from} per vuxen. Hotellen gav oss priserna per telefon; en del bara på förfrågan.` },
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} hotell i ${o.towns} städer säljer en dag vid poolen eller stranden utan rum, från ${o.from} per vuxen. Priserna kommer från hotellen, de flesta per telefon; en del ger dem bara på förfrågan.` },
     bikes: { k: "Skoter & fyrhjulingar", h: "Skotrar, fyrhjulingar och buggies", s: (_n: S) => "uthyrare", cta: "Alla uthyrare",
       p: (o: { n: S; towns: S }) => `${o.n} uthyrare i ${o.towns} städer: priser, depositioner och vilket körkort de kräver, plus reglerna för att köra på Cypern.` },
     hikes: { k: "Vandring", h: "Leder från skogen till havet", s: (_n: S) => "leder", cta: "Alla leder",

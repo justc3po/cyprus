@@ -36,7 +36,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Weather figures are computed from Open-Meteo data and calibrated with records from weather stations in Cyprus; the method page explains how.",
       "Facts about restaurants, rental companies, hotels and places come from the businesses themselves, official sources such as the Cyprus Tourism Organisation and the Department of Antiquities, OpenStreetMap and Wikipedia. Each page lists its sources.",
-      "Car rental prices and counts come from the Localrent catalogue; hotel day-pass prices were given to us by the hotels by phone.",
+      "Car rental prices and counts come from the Localrent catalogue; hotel day-pass prices were given to us by the hotels by phone, and a few come from the hotels' websites.",
     ],
     notH: "What we don't do",
     no: [
@@ -59,7 +59,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Погодные цифры рассчитаны по данным Open-Meteo и откалиброваны по записям метеостанций Кипра; как именно, рассказано на странице о методике.",
       "Факты о ресторанах, прокатах, отелях и местах берутся у самих заведений, из официальных источников, таких как Кипрская организация по туризму и Департамент древностей, из OpenStreetMap и Википедии. На каждой странице указаны её источники.",
-      "Цены и количество машин в аренду взяты из каталога Localrent; цены дневных пропусков отели назвали нам по телефону.",
+      "Цены и количество машин в аренду взяты из каталога Localrent; цены дневных пропусков отели назвали нам по телефону, а несколько взяты с сайтов отелей.",
     ],
     notH: "Чего мы не делаем",
     no: [
@@ -82,7 +82,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Τα στοιχεία του καιρού υπολογίζονται από δεδομένα του Open-Meteo και βαθμονομούνται με καταγραφές μετεωρολογικών σταθμών της Κύπρου· η σελίδα της μεθοδολογίας εξηγεί πώς.",
       "Τα στοιχεία για εστιατόρια, εταιρείες ενοικίασης, ξενοδοχεία και μέρη προέρχονται από τις ίδιες τις επιχειρήσεις, από επίσημες πηγές όπως ο Κυπριακός Οργανισμός Τουρισμού και το Τμήμα Αρχαιοτήτων, από το OpenStreetMap και τη Wikipedia. Κάθε σελίδα αναφέρει τις πηγές της.",
-      "Οι τιμές και ο αριθμός των αυτοκινήτων προς ενοικίαση προέρχονται από τον κατάλογο της Localrent· τις τιμές των ημερήσιων πάσων μάς τις έδωσαν τα ξενοδοχεία τηλεφωνικά.",
+      "Οι τιμές και ο αριθμός των αυτοκινήτων προς ενοικίαση προέρχονται από τον κατάλογο της Localrent· τις τιμές των ημερήσιων πάσων μάς τις έδωσαν τα ξενοδοχεία τηλεφωνικά, και λίγες είναι από τους ιστότοπους των ξενοδοχείων.",
     ],
     notH: "Τι δεν κάνουμε",
     no: [
@@ -105,7 +105,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "נתוני מזג האוויר מחושבים מנתוני Open-Meteo ומכוילים לפי רישומי תחנות מטאורולוגיות בקפריסין; עמוד השיטה מסביר איך.",
       "העובדות על מסעדות, חברות השכרה, מלונות ומקומות מגיעות מהעסקים עצמם, ממקורות רשמיים כמו ארגון התיירות של קפריסין ומחלקת העתיקות, מ־OpenStreetMap ומוויקיפדיה. בכל עמוד מפורטים המקורות שלו.",
-      "המחירים ומספר המכוניות להשכרה מגיעים מהקטלוג של Localrent; את מחירי הכרטיסים היומיים מסרו לנו המלונות בטלפון.",
+      "המחירים ומספר המכוניות להשכרה מגיעים מהקטלוג של Localrent; את מחירי הכרטיסים היומיים מסרו לנו המלונות בטלפון, ומעטים מהם לקוחים מאתרי המלונות.",
     ],
     notH: "מה אנחנו לא עושים",
     no: [
@@ -128,7 +128,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Dane pogodowe są obliczane na podstawie danych Open-Meteo i kalibrowane według pomiarów cypryjskich stacji meteorologicznych; jak dokładnie, wyjaśnia strona o metodzie.",
       "Fakty o restauracjach, wypożyczalniach, hotelach i miejscach pochodzą od samych firm, ze źródeł oficjalnych, takich jak Cypryjska Organizacja Turystyczna i Departament Starożytności, z OpenStreetMap i z Wikipedii. Każda strona podaje swoje źródła.",
-      "Ceny i liczba samochodów do wynajęcia pochodzą z katalogu Localrent; ceny karnetów dziennych podały nam hotele przez telefon.",
+      "Ceny i liczba samochodów do wynajęcia pochodzą z katalogu Localrent; ceny karnetów dziennych podały nam hotele przez telefon, a kilka pochodzi ze stron hoteli.",
     ],
     notH: "Czego nie robimy",
     no: [
@@ -151,7 +151,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Die Wetterwerte werden aus Daten von Open-Meteo berechnet und mit Aufzeichnungen zyprischer Wetterstationen kalibriert; wie genau, erklärt die Seite zur Methode.",
       "Fakten zu Restaurants, Verleihern, Hotels und Orten stammen von den Betrieben selbst, aus offiziellen Quellen wie der Zyprischen Tourismusorganisation und dem Department of Antiquities, aus OpenStreetMap und Wikipedia. Jede Seite nennt ihre Quellen.",
-      "Preise und Zahl der Mietwagen stammen aus dem Katalog von Localrent; die Preise der Day Passes haben uns die Hotels am Telefon genannt.",
+      "Preise und Zahl der Mietwagen stammen aus dem Katalog von Localrent; die Preise der Day Passes haben uns die Hotels am Telefon genannt, einige stammen von den Websites der Hotels.",
     ],
     notH: "Was wir nicht tun",
     no: [
@@ -174,7 +174,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Vädersiffrorna räknas fram ur data från Open-Meteo och kalibreras mot mätningar från väderstationer på Cypern; metodsidan förklarar hur.",
       "Fakta om restauranger, uthyrare, hotell och platser kommer från företagen själva, från officiella källor som Cyperns turistorganisation och antikvitetsavdelningen, från OpenStreetMap och Wikipedia. Varje sida anger sina källor.",
-      "Priser och antal hyrbilar kommer från Localrents katalog; priserna på dagspass fick vi av hotellen per telefon.",
+      "Priser och antal hyrbilar kommer från Localrents katalog; priserna på dagspass fick vi av hotellen per telefon, och några kommer från hotellens webbplatser.",
     ],
     notH: "Vad vi inte gör",
     no: [
@@ -197,7 +197,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Cifrele meteo sunt calculate din datele Open-Meteo și calibrate după înregistrările stațiilor meteo din Cipru; pagina despre metodă explică cum.",
       "Informațiile despre restaurante, firme de închirieri, hoteluri și locuri vin de la firmele înseși, din surse oficiale precum Organizația de Turism a Ciprului și Departamentul de Antichități, din OpenStreetMap și din Wikipedia. Fiecare pagină își indică sursele.",
-      "Prețurile și numărul mașinilor de închiriat vin din catalogul Localrent; prețurile pentru day pass ni le-au spus hotelurile la telefon.",
+      "Prețurile și numărul mașinilor de închiriat vin din catalogul Localrent; prețurile pentru day pass ni le-au spus hotelurile la telefon, iar câteva sunt de pe site-urile hotelurilor.",
     ],
     notH: "Ce nu facem",
     no: [
@@ -220,7 +220,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Les chiffres météo sont calculés à partir des données d'Open-Meteo et calibrés sur les relevés des stations météo de Chypre\u202f; la page sur la méthode explique comment.",
       "Les faits sur les restaurants, les loueurs, les hôtels et les lieux viennent des établissements eux-mêmes, de sources officielles comme l'Office du tourisme de Chypre et le Département des antiquités, d'OpenStreetMap et de Wikipédia. Chaque page cite ses sources.",
-      "Les prix et le nombre de voitures de location viennent du catalogue de Localrent\u202f; les prix des day pass nous ont été donnés par les hôtels au téléphone.",
+      "Les prix et le nombre de voitures de location viennent du catalogue de Localrent\u202f; les prix des day pass nous ont été donnés par les hôtels au téléphone, et quelques-uns viennent des sites des hôtels.",
     ],
     notH: "Ce que nous ne faisons pas",
     no: [
@@ -243,7 +243,7 @@ export const ABOUT_TEXT: Partial<Record<Lang, AboutDict>> = {
     data: [
       "Az időjárási adatokat az Open-Meteo adataiból számítjuk, és ciprusi meteorológiai állomások méréseihez kalibráljuk; a módszertani oldal elmagyarázza, hogyan.",
       "Az éttermekről, kölcsönzőkről, szállodákról és helyekről szóló tények maguktól a vállalkozásoktól, hivatalos forrásokból, például a Ciprusi Turisztikai Szervezettől és a Régiségügyi Hivataltól, valamint az OpenStreetMapből és a Wikipédiából származnak. Minden oldal feltünteti a forrásait.",
-      "A bérautók árai és száma a Localrent katalógusából származnak; a napijegyek árait a szállodák telefonon közölték velünk.",
+      "A bérautók árai és száma a Localrent katalógusából származnak; a napijegyek árait a szállodák telefonon közölték velünk, néhány pedig a szállodák honlapjáról származik.",
     ],
     notH: "Amit nem teszünk",
     no: [

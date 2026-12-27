@@ -342,7 +342,7 @@ export const placesEn = {
       kicker: "White arches and water in Ayia Thekla, Ayia Napa",
       desc: "A hotel for adults that opened in 2025: 48 suites in a white village with rounded walls, three tall arches at the entrance and water running between the houses. It is about 7 km from the centre of Ayia Napa and not on the beach.",
       find: ["The entrance with three arches", "A pool area of 3,000 m² with islands and shallow water", "The restaurant Mãnna"],
-      tip: "In summer 2026 people from outside could buy a day pass for the pool: a sunbed cost €20, a floating bed or a tipi €40 for two. We found no winter opening dates, so check before you go.",
+      tip: "You can spend a day at the pool without staying here: from €20 for a sunbed, for adults from 20 years old. The first day in the calendar for 2027 is 27 April. Our day-pass page has every price.",
       photos: "The pool from above, from the hotel's account.",
       posts: { "DXd-cRwk52J": "The pool area from above, from the hotel's own account" },
     },

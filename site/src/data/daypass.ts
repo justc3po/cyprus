@@ -1,5 +1,6 @@
 // Hotel day passes: facts and texts, one JSON file per hotel in src/data/daypass/<slug>.json. The price is the one the
-// hotel gave the site owner by phone (`price.checked`, a month); everything else comes from the hotel's own pages or a
+// hotel gave the site owner by phone (`price.checked`, a month) or, with `price.from: "site"`, the one on the hotel's
+// website in that month; everything else comes from the hotel's own pages or a
 // published source listed in `sources`. We have not used the passes ourselves. Photos stay on Instagram and load only
 // after a click (components/IgPost.astro), as on the restaurant pages. Research notes: site/research/daypass/.
 import type { HotelText } from "../i18n/daypass/en";
@@ -10,8 +11,9 @@ export interface Source { kind: SourceKind; name: string; url?: string; date?: s
 export interface Hotel {
   slug: string;
   name: string;
-  stars: number;
-  /** weather place slug of the town (ayia-napa, protaras, larnaca, nicosia, limassol, pissouri, paphos) */
+  /** null when the sources disagree or none gives a category */
+  stars: number | null;
+  /** weather place slug of the town (ayia-napa, protaras, larnaca, pano-lefkara, nicosia, limassol, pissouri, paphos) */
   town: string;
   area?: string;
   street?: string;
@@ -23,7 +25,14 @@ export interface Hotel {
   /** Google Maps place (CID), found by hand; without it the map link is a search */
   gmaps?: string;
   /** EUR per person for a day; null = not given (shown as "on request") */
-  price: { adult: number | null; child: number | null; checked: string };
+  price: {
+    adult: number | null; child: number | null;
+    /** EUR for two people together, when the hotel sells the day only like that (adult is then null) */
+    pair?: number;
+    /** "site": the price is from the hotel's website; without it, from a phone call */
+    from?: "site";
+    checked: string;
+  };
   allInclusive: boolean;
   spa: boolean;
   adultsOnly: boolean;

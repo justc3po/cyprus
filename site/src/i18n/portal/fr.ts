@@ -17,7 +17,7 @@ export const portalFr = {
   /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Chypre est la troisième plus grande île de la Méditerranée. Sur la côte, une journée de juillet atteint environ ${o.julTx} °C et une journée de janvier environ ${o.janTx} °C, et la mer est assez chaude pour se baigner ${o.swim}.`,
-    `Ce site réunit l'essentiel au même endroit : la météo des ${o.n} villes et villages, en ce moment et mois par mois ; les prix de location de voiture tirés d'une recherche en temps réel ; ${o.food} ${sg(o.food) ? "page de restaurant rédigée" : "pages de restaurants rédigées"} à partir de plusieurs sources, avec la liste des sources ; ${o.dp} ${sg(o.dp) ? "hôtel qui vend un day pass pour ses piscines" : "hôtels qui vendent un day pass pour leurs piscines"}, avec les prix donnés par téléphone ; et ${o.bikes} ${sg(o.bikes) ? "loueur" : "loueurs"} de scooters, de motos et de quads, avec le code de la route.`,
+    `Ce site réunit l'essentiel au même endroit : la météo des ${o.n} villes et villages, en ce moment et mois par mois ; les prix de location de voiture tirés d'une recherche en temps réel ; ${o.food} ${sg(o.food) ? "page de restaurant rédigée" : "pages de restaurants rédigées"} à partir de plusieurs sources, avec la liste des sources ; ${o.dp} ${sg(o.dp) ? "hôtel qui vend un day pass pour ses piscines" : "hôtels qui vendent un day pass pour leurs piscines"}, avec les prix des hôtels eux-mêmes ; et ${o.bikes} ${sg(o.bikes) ? "loueur" : "loueurs"} de scooters, de motos et de quads, avec le code de la route.`,
   ],
   planH: "Préparez votre voyage",
   deep: {
@@ -28,7 +28,7 @@ export const portalFr = {
     food: { k: "Restaurants", h: "Où manger, ville par ville", s: (_n: S) => "restaurants", cta: "Tous les restaurants",
       p: (o: { n: S; towns: S }) => `${o.n} restaurants dans ${o.towns} villes, chacun décrit à partir de plusieurs sources\u202f: son histoire, quoi commander, la saison, le point exact sur Google Maps et des photos d’Instagram.` },
     daypass: { k: "Day pass d’hôtel", h: "La piscine d’un hôtel pour une journée", s: (_n: S) => "hôtels", cta: "Tous les day pass",
-      p: (o: { n: S; towns: S; from: S }) => `${o.n} hôtels dans ${o.towns} villes vendent une journée à la piscine ou à la plage sans chambre, à partir de ${o.from} par adulte. Les hôtels nous ont donné leurs prix par téléphone, certains seulement sur demande.` },
+      p: (o: { n: S; towns: S; from: S }) => `${o.n} hôtels dans ${o.towns} villes vendent une journée à la piscine ou à la plage sans chambre, à partir de ${o.from} par adulte. Les prix viennent des hôtels, la plupart par téléphone ; certains ne les donnent que sur demande.` },
     bikes: { k: "Deux-roues et quads", h: "Scooters, quads et buggys", s: (_n: S) => "loueurs", cta: "Tous les loueurs",
       p: (o: { n: S; towns: S }) => `${o.n} loueurs dans ${o.towns} villes\u202f: prix, cautions et permis demandé, ainsi que les règles pour rouler à Chypre.` },
     hikes: { k: "Randonnées", h: "Des sentiers de la forêt à la mer", s: (_n: S) => "sentiers", cta: "Tous les sentiers",

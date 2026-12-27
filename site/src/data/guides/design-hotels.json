@@ -18,7 +18,13 @@
       "ref": {
         "kind": "place",
         "path": "aya-resort"
-      }
+      },
+      "more": [
+        {
+          "kind": "dp",
+          "path": "aya-resort"
+        }
+      ]
     },
     {
       "id": "minthis",
@@ -94,6 +100,10 @@
         "path": "agora-hotel-lefkara"
       },
       "more": [
+        {
+          "kind": "dp",
+          "path": "agora-hotel"
+        },
         {
           "kind": "place",
           "path": "lefkara"

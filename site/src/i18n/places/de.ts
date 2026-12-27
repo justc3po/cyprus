@@ -324,7 +324,7 @@ export const placesDe = {
       kicker: "Weiße Bögen und Wasser in Ayia Thekla, Ayia Napa",
       desc: "Ein Hotel für Erwachsene, 2025 eröffnet: 48 Suiten in einem weißen Dorf mit gerundeten Wänden, drei hohen Bögen am Eingang und Wasser, das zwischen den Häusern fließt. Es liegt etwa 7 km vom Zentrum von Ayia Napa entfernt und nicht am Strand.",
       find: ["Der Eingang mit drei Bögen", "Ein Poolbereich von 3.000 m² mit Inseln und flachem Wasser", "Das Restaurant Mãnna"],
-      tip: "Im Sommer 2026 konnten auch Gäste von außen einen Day Pass für den Pool kaufen: Eine Liege kostete 20 €, ein schwimmendes Bett oder ein Tipi 40 € für zwei. Öffnungszeiten für den Winter haben wir nicht gefunden, also vor der Fahrt nachfragen.",
+      tip: "Einen Tag am Pool kann man auch ohne Übernachtung verbringen: Liege ab 20 €, für Erwachsene ab 20 Jahren. Der erste Tag im Kalender für 2027 ist der 27. April. Alle Preise stehen auf unserer Seite zum Day Pass.",
       photos: "Der Pool von oben, vom Konto des Hotels.",
       posts: { "DXd-cRwk52J": "Der Poolbereich von oben, vom Konto des Hotels" },
     },

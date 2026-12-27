@@ -51,7 +51,7 @@ type Pic = [slug: string, pos?: string];
 const TOWN_PIC: Record<string, Pic> = {
   "ayia-napa": ["town-ayia-napa", "50% 62%"], paphos: ["town-paphos", "50% 60%"], limassol: ["town-limassol", "50% 35%"], larnaca: ["town-larnaca", "50% 60%"],
   latchi: ["autumn-palms", "50% 55%"], nicosia: ["spa-hamam", "50% 45%"], troodos: ["places/kakopetria", "50% 70%"],
-  protaras: ["beaches-fig-tree-bay", "50% 60%"], pissouri: ["places/cape-aspro-pissouri", "50% 45%"],
+  protaras: ["beaches-fig-tree-bay", "50% 60%"], pissouri: ["places/cape-aspro-pissouri", "50% 45%"], "pano-lefkara": ["places/lefkara", "50% 55%"],
 };
 /** Wine areas: the villages and hills, not the towns on the coast. */
 const WINE_PIC: Record<string, Pic> = { larnaca: ["places/lefkara", "50% 55%"], limassol: ["town-omodos", "50% 55%"], paphos: ["spring-akamas", "50% 60%"], troodos: ["places/agros", "50% 55%"] };

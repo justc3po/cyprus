@@ -321,7 +321,7 @@ export const placesFr = {
       kicker: "Des arches blanches et de l'eau à Ayia Thekla, Ayia Napa",
       desc: "Un hôtel réservé aux adultes, ouvert en 2025 : 48 suites dans un village blanc aux murs arrondis, trois hautes arches à l'entrée et de l'eau qui court entre les maisons. Il est à environ 7 km du centre d'Ayia Napa et n'est pas sur la plage.",
       find: ["L'entrée aux trois arches", "Un espace piscine de 3 000 m² avec des îlots et de l'eau peu profonde", "Le restaurant Mãnna"],
-      tip: "À l'été 2026, les non-résidents pouvaient acheter un day pass pour la piscine : un transat coûtait 20 €, un lit flottant ou un tipi 40 € pour deux. Nous n'avons pas trouvé de dates d'ouverture pour l'hiver : vérifiez avant d'y aller.",
+      tip: "On peut passer une journée à la piscine sans dormir ici : transat à partir de 20 €, pour adultes de 20 ans et plus. Le premier jour du calendrier 2027 est le 27 avril. Tous les prix sont sur notre page consacrée au day pass.",
       photos: "La piscine vue d'en haut, sur le compte de l'hôtel.",
       posts: { "DXd-cRwk52J": "L'espace piscine vu d'en haut, sur le compte de l'hôtel" },
     },

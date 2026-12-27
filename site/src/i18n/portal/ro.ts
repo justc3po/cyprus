@@ -26,7 +26,7 @@ export const portalRo = {
   /** o.n: places; o.food: restaurants; o.dp: hotels with a day pass; o.bikes: bike and quad rental companies. */
   welcome: (o: { julTx: S; janTx: S; swim: S; n: S; food: S; dp: S; bikes: S }) => [
     `Ciprul este a treia insulă ca mărime din Mediterana. Pe litoral, ziua sunt circa ${o.julTx} °C în iulie și circa ${o.janTx} °C în ianuarie, iar marea e destul de caldă pentru înot ${o.swim}.`,
-    `Site-ul adună lucrurile practice într-un singur loc: vremea în toate cele ${de(o.n)} orașe și sate, acum și lună de lună; prețuri la închirieri auto dintr-o căutare în timp real; pagini despre ${nr(o.food, "restaurant", "restaurante")}, scrise din mai multe surse, cu sursele listate; ${nr(o.dp, "hotel care vinde", "hoteluri care vând")} day pass la piscine, cu prețurile pe care ni le-au spus la telefon; și ${nr(o.bikes, "loc", "locuri")} de unde poți închiria scuter, motocicletă sau ATV, împreună cu regulile de circulație.`,
+    `Site-ul adună lucrurile practice într-un singur loc: vremea în toate cele ${de(o.n)} orașe și sate, acum și lună de lună; prețuri la închirieri auto dintr-o căutare în timp real; pagini despre ${nr(o.food, "restaurant", "restaurante")}, scrise din mai multe surse, cu sursele listate; ${nr(o.dp, "hotel care vinde", "hoteluri care vând")} day pass la piscine, cu prețuri date chiar de hoteluri; și ${nr(o.bikes, "loc", "locuri")} de unde poți închiria scuter, motocicletă sau ATV, împreună cu regulile de circulație.`,
   ],
   planH: "Planifică-ți călătoria",
   deep: {
@@ -37,7 +37,7 @@ export const portalRo = {
     food: { k: "Restaurante", h: "Unde mănânci, oraș cu oraș", s: (_n: S) => "restaurante", cta: "Toate restaurantele",
       p: (o: { n: S; towns: S }) => `${nr(o.n, "restaurant", "restaurante")} în ${o.towns} orașe, fiecare descris din mai multe surse: povestea lui, ce să comanzi, sezonul, punctul exact pe Google Maps și fotografii de pe Instagram.` },
     daypass: { k: "Day pass la hoteluri", h: "Piscina unui hotel pentru o zi", s: (_n: S) => "hoteluri", cta: "Toate day pass-urile",
-      p: (o: { n: S; towns: S; from: S }) => `${nr(o.n, "hotel", "hoteluri")} în ${o.towns} orașe vând o zi la piscină sau pe plajă fără cameră, de la ${o.from} de adult. Prețurile ni le-au dat hotelurile la telefon; unele doar la cerere.` },
+      p: (o: { n: S; towns: S; from: S }) => `${nr(o.n, "hotel", "hoteluri")} în ${o.towns} orașe vând o zi la piscină sau pe plajă fără cameră, de la ${o.from} de adult. Prețurile vin de la hoteluri, cele mai multe la telefon; unele le dau doar la cerere.` },
     bikes: { k: "Moto și ATV", h: "Scutere, ATV-uri și buggy", s: (_n: S) => "companii", cta: "Toate companiile",
       p: (o: { n: S; towns: S }) => `${nr(o.n, "companie", "companii")} de închiriere în ${o.towns} orașe: prețuri, garanții și permisul cerut, plus regulile de condus în Cipru.` },
     hikes: { k: "Drumeții", h: "Trasee din pădure până la mare", s: (_n: S) => "trasee", cta: "Toate traseele",

@@ -1,5 +1,5 @@
 ---
-// Hotel day passes: the section's front page (cards by town with the town buttons, then every phone price in one table) and
+// Hotel day passes: the section's front page (cards by town with the town buttons, then every price in one table) and
 // one page per hotel. Same layout and rules as the restaurant and bike pages: our own text from the facts in
 // src/data/daypass/ and their sources, photos on Instagram only after a click, no ratings. Schema: Hotel (no ratings)
 // with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
@@ -20,7 +20,7 @@ import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { DP, DP_LANGS, DP_TOWNS, HOTELS, inDpTown, ht, townName, urlDp, urlHotel, dpOg, hotelMaps, eur, indexVals, priceMonth, type DaypassPage } from "../lib/daypass";
+import { DP, DP_LANGS, DP_TOWNS, HOTELS, inDpTown, ht, townName, urlDp, urlHotel, dpOg, hotelMaps, eur, priceLabel, indexVals, priceMonth, type DaypassPage } from "../lib/daypass";
 import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
 
@@ -49,13 +49,14 @@ const crumbs = [
   ...(h ? [{ name: h1, path: urlHotel(lang, h) }] : []),
 ];
 const hotelLd = h && {
-  "@context": "https://schema.org", "@type": "Hotel", name: h.name, starRating: { "@type": "Rating", ratingValue: String(h.stars) },
+  "@context": "https://schema.org", "@type": "Hotel", name: h.name, ...(h.stars != null ? { starRating: { "@type": "Rating", ratingValue: String(h.stars) } } : {}),
   address: { "@type": "PostalAddress", ...(h.street ? { streetAddress: h.street } : {}), addressLocality: townName(h.town, "en"), ...(h.postcode ? { postalCode: h.postcode } : {}), addressCountry: "CY" },
   ...(h.site ? { url: h.site } : {}),
   ...(h.phone ? { telephone: h.phone } : {}),
   ...(h.ig ? { sameAs: [`https://www.instagram.com/${h.ig}/`] } : {}),
   hasMap: hotelMaps(h),
-  ...(h.price.adult != null ? { makesOffer: { "@type": "Offer", name: `${h.name} day pass`, price: String(h.price.adult), priceCurrency: "EUR" } } : {}),
+  ...(h.price.adult != null ? { makesOffer: { "@type": "Offer", name: `${h.name} day pass`, price: String(h.price.adult), priceCurrency: "EUR" } }
+    : h.price.pair != null ? { makesOffer: { "@type": "Offer", name: `${h.name} day pass for two people`, price: String(h.price.pair), priceCurrency: "EUR" } } : {}),
 };
 const listLd = !h && {
   "@context": "https://schema.org", "@type": "ItemList", name: h1,
@@ -65,9 +66,9 @@ const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(hotelLd ? [hotelLd] : []),
 const og = `${BASE}/og/${lang}/${dpOg(page)}.png`;
 const others = h ? inDpTown(h.town).filter((q) => q.slug !== h.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
-const cell = (p: number | null) => (p == null ? ix.onRequest : eur(p, lang));
+const cell = (q: typeof HOTELS[number]) => (q.price.adult != null ? eur(q.price.adult, lang) : priceLabel(q, lang));
 const chips = (q: typeof HOTELS[number]) => [
-  q.price.adult != null ? u.adult(eur(q.price.adult, lang)) + (q.price.child != null ? `, ${u.child(eur(q.price.child, lang))}` : "") : ix.onRequest,
+  priceLabel(q, lang),
   ...(q.allInclusive ? [u.allInclusive] : []), ...(q.spa ? [u.spa] : []), ...(q.adultsOnly ? [u.adultsOnly] : []),
 ];
 const foodTown = h && FOOD[lang] ? FOOD_TOWN.get(h.town) : undefined;
@@ -93,10 +94,10 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
       </article>
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.factsH}</h2>
-        <p class="bigprice">{h.price.adult != null ? <><b>{eur(h.price.adult, lang)}</b> <span>{u.perAdult}{h.price.child != null ? ` · ${u.child(eur(h.price.child, lang))}` : ""}</span></> : <b>{ix.onRequest}</b>}</p>
+        <p class="bigprice">{h.price.adult != null ? <><b>{eur(h.price.adult, lang)}</b> <span>{u.perAdult}{h.price.child != null ? ` · ${u.child(eur(h.price.child, lang))}` : ""}</span></> : h.price.pair != null ? <><b>{eur(h.price.pair, lang)}</b> <span>{u.perPair}</span></> : <b>{ix.onRequest}</b>}</p>
         <p class="chips">{chips(h).slice(1).map((s) => <span class="chip">{s}</span>)}</p>
         <dl>
-          <dt>{u.stars}</dt><dd>{u.starsN(String(h.stars))}</dd>
+          {h.stars != null && <><dt>{u.stars}</dt><dd>{u.starsN(String(h.stars))}</dd></>}
           <dt>{u.price}</dt><dd>{x.price}</dd>
           <dt>{u.includes}</dt><dd>{x.includes}</dd>
           <dt>{u.hours}</dt><dd>{x.hours}</dd>
@@ -177,8 +178,8 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
             {HOTELS.map((q) => (
               <tr>
                 <th scope="row"><a href={urlHotel(lang, q)}>{q.name}</a></th>
-                <td>{townName(q.town, lang)}</td><td>{"★".repeat(Math.floor(q.stars))}{q.stars % 1 ? "½" : ""}</td>
-                <td><b>{cell(q.price.adult)}</b></td><td>{q.price.child != null ? eur(q.price.child, lang) : "—"}</td>
+                <td>{townName(q.town, lang)}</td><td>{q.stars != null ? "★".repeat(Math.floor(q.stars)) + (q.stars % 1 ? "½" : "") : "—"}</td>
+                <td><b>{cell(q)}</b></td><td>{q.price.child != null ? eur(q.price.child, lang) : "—"}</td>
                 <td>{q.allInclusive ? ix.yes : ix.no}</td><td>{q.spa ? ix.yes : ix.no}</td><td>{q.adultsOnly ? ix.yes : ix.no}</td>
               </tr>
             ))}

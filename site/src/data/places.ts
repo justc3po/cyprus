@@ -225,7 +225,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "agora-hotel-lefkara", region: "larnaca", types: ["stay", "food"], lat: 34.8666, lng: 33.30703, fee: null, gmaps: "2466179010646731865", site: "https://www.theagorahotel.com/",
+    id: "agora-hotel-lefkara", region: "larnaca", types: ["stay", "food"], lat: 34.8666, lng: 33.30703, fee: null, link: { kind: "dp", path: "agora-hotel" }, gmaps: "2466179010646731865", site: "https://www.theagorahotel.com/",
     posts: [ig("DQgW8ClCsOJ", "wanderlust.nl", "2025-11-01", true)],
     sources: [
       { name: "The Agora Hotel: official site", url: "https://www.theagorahotel.com/" },
@@ -306,7 +306,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "aya-resort", region: "ayia-napa", types: ["stay"], lat: 34.99183, lng: 33.95084, fee: null, gmaps: "12021332631473417765", site: "https://aya-resort.com/",
+    id: "aya-resort", region: "ayia-napa", types: ["stay"], lat: 34.99183, lng: 33.95084, fee: null, link: { kind: "dp", path: "aya-resort" }, gmaps: "12021332631473417765", site: "https://aya-resort.com/",
     posts: [{ ...ig("DXd-cRwk52J", "aya.resort.cyprus", "2026-04-23", false), own: true }],
     sources: [
       { name: "Ayã Resort: official site", url: "https://aya-resort.com/" },
