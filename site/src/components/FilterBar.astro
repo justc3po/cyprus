@@ -1,0 +1,112 @@
+---
+// The dark filter bar of the one-page lists (places to visit, trails): a row of areas and a row of kinds or levels.
+// Area buttons are links to the area on the same page, so they work without JavaScript; with it, a click leaves only the
+// matching cards. The page marks each area as section.region[data-region] and each card as .spot with data-<row key>
+// (several values split by spaces). Numbers follow the choice: on the buttons, in the area banners (AreaHead) and for
+// screen readers. The hash keeps the area (#area-paphos); a link to one card (#nissi-beach) shows the card opened.
+import { fmt, type Lang } from "../lib/climate";
+interface Row { key: string; label: string; all: string; items: { v: string; label: string; n: number }[] }
+interface Props { lang: Lang; label: string; total: number; rows: Row[]; count: (n: string) => string }
+const { lang, label, total, rows, count } = Astro.props;
+---
+<div class="fbar" role="group" aria-label={label} data-count={count("{n}")}>
+  {rows.map((r) => <div class="frow" data-key={r.key}>
+    <span class="flabel">{r.label}</span>
+    {[{ v: "", label: r.all, n: total }, ...r.items].map((q) => r.key === "region"
+      ? <a class="fbtn" href={q.v ? `#area-${q.v}` : "#main"} data-f={r.key} data-v={q.v} aria-current={q.v ? undefined : "true"}>{q.label} <small>{fmt(q.n, lang)}</small></a>
+      : <button type="button" class="fbtn" data-f={r.key} data-v={q.v} aria-pressed={q.v ? "false" : "true"}>{q.label} <small>{fmt(q.n, lang)}</small></button>)}
+  </div>)}
+  <p class="sr-only" aria-live="polite" data-say></p>
+</div>
+<noscript><style>.fbar .frow:not([data-key="region"]) { display: none }</style></noscript>
+<style is:global>
+  .fbar { display: flex; flex-direction: column; gap: 8px; padding: 12px 16px; border-radius: var(--radius); background: var(--green-deep); color: var(--green-ink); position: sticky; top: calc(var(--hdr) - 1px); z-index: 5 }
+  .fbar .frow { display: flex; gap: 8px; align-items: center; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; scroll-padding-inline: 16px }
+  .fbar .frow::-webkit-scrollbar { display: none } .fbar .frow > * { flex: none }
+  .fbar .flabel { font: 800 12.5px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; opacity: .75; min-width: 62px }
+  .fbtn { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; font: 600 14.5px/1 var(--font-body); color: inherit; background: transparent; border: 1.5px solid rgba(247, 243, 234, .32); border-radius: 999px; padding: 0 15px; text-decoration: none; white-space: nowrap; cursor: pointer }
+  .fbtn small { font-size: 12.5px; opacity: .75 } .fbtn:hover { border-color: var(--sun) } .fbtn[data-none] { opacity: .5 }
+  .fbtn[aria-current="true"], .fbtn[aria-pressed="true"] { background: var(--sun); border-color: var(--sun); color: var(--ink); opacity: 1 }
+  .fbtn:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px }
+  /* On a phone only the area row stays under the site header; the kinds row scrolls away above it. */
+  @media (max-width: 700px) { .fbar { flex-direction: column-reverse; margin-inline: -16px; border-radius: 0; padding-block: 10px; top: calc(var(--hdr) - 49px) } .fbar .flabel { display: none } }
+
+
+  /* A card that tells everything itself (no page of its own): the details open on a click anywhere on the card. */
+  .region, .spot { scroll-margin-top: calc(var(--hdr) + 126px) } .region[hidden], .spot[hidden] { display: none }
+  .spots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 18px }
+  .spots:has(details[open], .igstrip) { align-items: start }
+  .spot { position: relative; display: flex; flex-direction: column; gap: 7px; content-visibility: auto; contain-intrinsic-size: auto 480px; transition: box-shadow .15s }
+  .spot:hover { box-shadow: 0 6px 22px rgba(0, 0, 0, .08) }
+  .spot h3 { font: 800 26px/1 var(--font-caps); text-transform: uppercase; margin: 4px 0 0; text-wrap: balance; overflow-wrap: break-word }
+  .spot p { margin: 0; font-size: 14.5px } .spot .ck { font: 600 15.5px/1.35 var(--font-body) } .spot .cd { color: var(--muted) }
+  .spot details { margin-top: 2px }
+  .spot summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; font: 700 14.5px/1.2 var(--font-body); color: var(--green); cursor: pointer; list-style: none }
+  .spot summary::-webkit-details-marker { display: none }
+  .spot summary::after { content: ""; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--sand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23174f44' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / 17px no-repeat; transition: transform .2s }
+  .spot details[open] summary::after { transform: rotate(180deg) }
+  .spot summary::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit }
+  .spot details[open] summary::before { inset-block-end: auto; height: 100% }
+  .spot summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 8px }
+  .spot .find { margin: 2px 0 10px; padding-inline-start: 18px; font-size: 14.5px; line-height: 1.45; display: flex; flex-direction: column; gap: 4px }
+  .spot details p + p { margin-top: 8px } .spot .igtext { color: var(--muted) }
+  .spot .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line) }
+  .spot .acts > * { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 5px; min-height: 38px; font: 600 13px/1 var(--font-body); border: 0; border-radius: 999px; padding: 0 12px; text-decoration: none; white-space: nowrap; cursor: pointer; color: var(--ink); background: var(--sand) }
+  .spot .acts > [hidden] { display: none } .spot .acts > :hover { filter: brightness(1.06) }
+  .spot .acts > .mapbtn { color: var(--accent-ink); background: var(--accent) }
+  .spot .acts > .ourbtn { color: var(--green); background: transparent; border: 1.5px solid var(--green) }
+  .spot .iggrid, .spot .igstrip { position: relative; z-index: 2 }
+  .spot .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0 } .spot .iggrid[hidden] { display: none }
+  @media (max-width: 700px) { .region, .spot { scroll-margin-top: calc(var(--hdr) + 76px) } }
+  .none[hidden] { display: none }
+</style>
+<script>
+  const box = document.querySelector<HTMLElement>(".fbar");
+  if (box) {
+    const nf = new Intl.NumberFormat(document.documentElement.lang);
+    const regions = [...document.querySelectorAll<HTMLElement>("section.region")].map((el) => ({ el, id: el.dataset.region!, circle: el.querySelector<HTMLElement>("[data-count]"), cards: [...el.querySelectorAll<HTMLElement>(".spot")] }));
+    const btns = [...box.querySelectorAll<HTMLElement>(".fbtn")], none = document.querySelector<HTMLElement>(".none"), say = box.querySelector<HTMLElement>("[data-say]")!;
+    const st: Record<string, string> = Object.fromEntries(btns.map((b) => [b.dataset.f!, ""]));
+    const fits = (r: string, c: HTMLElement, over: Record<string, string> = {}) => Object.entries({ ...st, ...over }).every(([k, v]) => !v || (k === "region" ? r === v : c.dataset[k]!.split(" ").includes(v)));
+    const count = (over: Record<string, string>) => regions.reduce((n, r) => n + r.cards.filter((c) => fits(r.id, c, over)).length, 0);
+    const apply = () => {
+      let n = 0;
+      for (const r of regions) {
+        let k = 0;
+        for (const c of r.cards) { const on = fits(r.id, c); c.hidden = !on; if (on) k++; }
+        r.el.hidden = !k; n += k;
+        if (r.circle) r.circle.textContent = nf.format(k);
+      }
+      if (none) none.hidden = n > 0;
+      for (const b of btns) {
+        const on = st[b.dataset.f!] === b.dataset.v, k = count({ [b.dataset.f!]: b.dataset.v! });
+        if (b.tagName === "A") { if (on) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); } else b.setAttribute("aria-pressed", String(on));
+        b.querySelector("small")!.textContent = nf.format(k); b.toggleAttribute("data-none", !k);
+      }
+      return n;
+    };
+    const areaHash = () => { const m = location.hash.match(/^#area-([a-z-]+)$/); return m && regions.some((r) => r.id === m[1]) ? m[1] : ""; };
+    box.addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>(".fbtn"), m = e as MouseEvent;
+      if (!b || m.metaKey || m.ctrlKey || m.shiftKey || m.altKey) return;
+      e.preventDefault();
+      st[b.dataset.f!] = b.dataset.v!;
+      say.textContent = box.dataset.count!.replace("{n}", nf.format(apply()));
+      b.scrollIntoView({ inline: "center", block: "nearest" });
+      if (b.dataset.f === "region") history.replaceState(null, "", st.region ? `#area-${st.region}` : location.pathname + location.search);
+      // Chosen from the middle of a long list: go to the start of what is left, just under the bar.
+      const y = regions.find((r) => !r.el.hidden)?.el.getBoundingClientRect().top, end = box.getBoundingClientRect().bottom;
+      if (y != null && y < end) scrollBy({ top: y - end - 12 });
+    });
+    // A link to one card (from the table, another page or a search result): the filters let it through and it opens.
+    const one = () => {
+      const c = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (!c || !c.classList.contains("spot")) return;
+      if (c.hidden || c.closest<HTMLElement>(".region")?.hidden) { for (const k in st) st[k] = ""; apply(); }
+      const d = c.querySelector("details"); if (d) d.open = true;
+      c.scrollIntoView({ block: "start" });
+    };
+    addEventListener("hashchange", one);
+    if (areaHash()) { st.region = areaHash(); apply(); } else one();
+  }
+</script>

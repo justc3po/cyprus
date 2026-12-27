@@ -25,6 +25,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "look": "A new look for every section: large photo headers, area banners, filters that stay on the screen and photo covers on the cards. The photos come from Wikimedia Commons and the places’ own websites; where there is none, the card has a drawing.",
       "rooftops": "Places to visit: five rooftop bars, Seline in Nicosia, GlassHouse and Napa View in Ayia Napa, Hippocampus in Protaras and Helicon in Larnaca. Beach clubs: a page about NOA in Limassol. Restaurants: Instagram photos on 18 more pages, so the Top 10 now has ten places in Larnaca and Troodos too. Beach clubs and water parks: Instagram photos for 30 clubs and four parks.",
       "food-top": "Restaurants: a Top 10 filter and mark for every town, for the places with the highest Google Maps ratings among those with Instagram photos here. New pages: Antasia by the beach in Paphos, and in Larnaca To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden and Zephyros.",
       "clubs": "Beach clubs: a new section with 35 beach clubs and beach bars that have their own sunbeds, from Ayia Napa and Protaras to Latchi, with the last sunbed prices we found and their year, pools, music, booking and season.",
@@ -64,6 +65,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "look": "Новый вид всех разделов: крупные фото в шапке, баннеры районов, фильтры, которые остаются на экране, и фотообложки на карточках. Фотографии — с Викисклада и с сайтов самих мест; где фото нет, на карточке рисунок.",
       "rooftops": "Что посмотреть: пять баров на крышах — Seline в Никосии, GlassHouse и Napa View в Айя-Напе, Hippocampus в Протарасе и Helicon в Ларнаке. Бич-клубы: страница о NOA в Лимасоле. Рестораны: фото из Instagram ещё на 18 страницах, и «Топ-10» теперь полный и в Ларнаке, и в Троодосе. Бич-клубы и аквапарки: фото из Instagram у 30 клубов и четырёх парков.",
       "food-top": "Рестораны: фильтр и метка «Топ-10» для каждого города — места с самыми высокими оценками в Google Maps среди тех, у которых на сайте есть фото из Instagram. Новые страницы: Antasia у пляжа в Пафосе, а в Ларнаке — To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden и Zephyros.",
       "clubs": "Бич-клубы: новый раздел — 35 бич-клубов и пляжных баров со своими лежаками, от Айя-Напы и Протараса до Латчи, с последними ценами на лежаки, которые мы нашли, и их годом, бассейнами, музыкой, бронированием и сезоном.",
@@ -103,6 +105,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "look": "Νέα εμφάνιση σε όλες τις ενότητες: μεγάλες φωτογραφίες στην κορυφή, τίτλοι περιοχών με φωτογραφία, φίλτρα που μένουν στην οθόνη και φωτογραφίες στις κάρτες. Οι φωτογραφίες προέρχονται από τα Wikimedia Commons και τους ιστότοπους των ίδιων των χώρων· όπου δεν υπάρχει, η κάρτα έχει σχέδιο.",
       "rooftops": "Τι να δείτε: πέντε rooftop bar, το Seline στη Λευκωσία, το GlassHouse και το Napa View στην Αγία Νάπα, το Hippocampus στον Πρωταρά και το Helicon στη Λάρνακα. Beach club: σελίδα για το NOA στη Λεμεσό. Εστιατόρια: φωτογραφίες από το Instagram σε 18 ακόμη σελίδες, οπότε το Top 10 έχει πλέον δέκα μέρη και στη Λάρνακα και στο Τρόοδος. Beach club και υδάτινα πάρκα: φωτογραφίες από το Instagram για 30 κλαμπ και τέσσερα πάρκα.",
       "food-top": "Εστιατόρια: φίλτρο και σήμα Top 10 για κάθε πόλη, για τα μέρη με τις υψηλότερες βαθμολογίες στο Google Maps ανάμεσα σε όσα έχουν εδώ φωτογραφίες από το Instagram. Νέες σελίδες: Antasia δίπλα στην παραλία στην Πάφο και, στη Λάρνακα, To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden και Zephyros.",
       "clubs": "Beach club: νέα ενότητα με 35 beach club και beach bar που έχουν δικές τους ξαπλώστρες, από την Αγία Νάπα και τον Πρωταρά ως το Λατσί, με τις τελευταίες τιμές που βρήκαμε για ξαπλώστρες και τη χρονιά τους, πισίνες, μουσική, κρατήσεις και σεζόν.",
@@ -142,6 +145,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "look": "מראה חדש לכל המדורים: תמונות גדולות בראש הדף, כותרות אזורים עם תמונה, מסננים שנשארים על המסך ותמונות על הכרטיסים. התמונות מגיעות מוויקישיתוף ומהאתרים של המקומות עצמם; כשאין תמונה, על הכרטיס יש איור.",
       "rooftops": "מקומות לבקר: חמישה ברים על הגג, Seline בניקוסיה, ‏GlassHouse ו־Napa View באיה נאפה, ‏Hippocampus בפרוטרס ו־Helicon בלרנקה. מועדוני חוף: דף על NOA בלימסול. מסעדות: תמונות מאינסטגרם בעוד 18 דפים, כך שגם בלרנקה ובטרודוס יש עכשיו עשרה מקומות בטופ 10. מועדוני חוף ופארקי מים: תמונות מאינסטגרם ל־30 מועדונים ולארבעה פארקים.",
       "food-top": "מסעדות: מסנן ותווית טופ 10 לכל עיר, למקומות עם הדירוגים הגבוהים ביותר ב־Google Maps מבין אלה שיש להם כאן תמונות מאינסטגרם. דפים חדשים: Antasia ליד החוף בפאפוס, ובלרנקה To Edesma tou Paradisou, ‏Maqam Al-Sultan, ‏Ithaki Garden ו־Zephyros.",
       "clubs": "מועדוני חוף: מדור חדש עם 35 מועדוני חוף וברי חוף שיש להם מיטות שיזוף משלהם, מאיה נאפה ופרוטרס ועד לאצ'י, עם מחירי המיטות האחרונים שמצאנו והשנה שלהם, בריכות, מוזיקה, הזמנה ועונה.",
@@ -181,6 +185,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "look": "Nowy wygląd wszystkich działów: duże zdjęcia na górze strony, banery rejonów, filtry, które zostają na ekranie, i zdjęcia na kartach. Zdjęcia pochodzą z Wikimedia Commons i ze stron samych miejsc; gdzie zdjęcia brak, karta ma rysunek.",
       "rooftops": "Co zobaczyć: pięć barów na dachu, Seline w Nikozji, GlassHouse i Napa View w Ayia Napie, Hippocampus w Protaras i Helicon w Larnace. Beach cluby: strona o NOA w Limassolu. Restauracje: zdjęcia z Instagrama na 18 kolejnych stronach, dzięki czemu Top 10 ma teraz dziesięć miejsc także w Larnace i w Troodos. Beach cluby i parki wodne: zdjęcia z Instagrama dla 30 klubów i czterech parków.",
       "food-top": "Restauracje: filtr i oznaczenie Top 10 dla każdego miasta, dla miejsc z najwyższymi ocenami w Mapach Google spośród tych, które mają u nas zdjęcia z Instagrama. Nowe strony: Antasia przy plaży w Pafos, a w Larnace To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden i Zephyros.",
       "clubs": "Beach cluby: nowy dział z 35 beach clubami i barami plażowymi z własnymi leżakami, od Ayia Napy i Protaras po Latchi: ostatnie ceny leżaków, jakie znaleźliśmy, z rokiem, baseny, muzyka, rezerwacja i sezon.",
@@ -220,6 +225,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "look": "Neues Aussehen für alle Bereiche: große Fotos im Seitenkopf, Banner für die Regionen, Filter, die im Bild bleiben, und Fotos auf den Karten. Die Fotos stammen von Wikimedia Commons und von den Websites der Orte selbst; wo es keines gibt, zeigt die Karte eine Zeichnung.",
       "rooftops": "Sehenswürdigkeiten: fünf Rooftop-Bars, Seline in Nikosia, GlassHouse und Napa View in Ayia Napa, Hippocampus in Protaras und Helicon in Larnaka. Beachclubs: eine Seite über NOA in Limassol. Restaurants: Instagram-Fotos auf 18 weiteren Seiten, so hat die Top 10 jetzt auch in Larnaka und im Troodos zehn Lokale. Beachclubs und Wasserparks: Instagram-Fotos zu 30 Clubs und vier Parks.",
       "food-top": "Restaurants: ein Filter und ein Zeichen „Top 10“ für jeden Ort, für die Lokale mit den höchsten Bewertungen bei Google Maps unter denen, zu denen es hier Instagram-Fotos gibt. Neue Seiten: Antasia am Strand in Paphos und in Larnaka To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden und Zephyros.",
       "clubs": "Beachclubs: ein neuer Bereich mit 35 Beachclubs und Strandbars mit eigenen Liegen, von Ayia Napa und Protaras bis Latchi, mit den letzten Liegenpreisen, die wir gefunden haben, und ihrem Jahr, Pools, Musik, Buchung und Saison.",
@@ -259,6 +265,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "look": "Nytt utseende för alla avdelningar: stora foton högst upp, bilder för varje område, filter som stannar kvar på skärmen och foton på korten. Bilderna kommer från Wikimedia Commons och ställenas egna webbplatser; där foto saknas har kortet en teckning.",
       "rooftops": "Sevärdheter: fem takbarer, Seline i Nicosia, GlassHouse och Napa View i Ayia Napa, Hippocampus i Protaras och Helicon i Larnaca. Strandklubbar: en sida om NOA i Limassol. Restauranger: Instagrambilder på 18 sidor till, så Topp 10 har nu tio ställen även i Larnaca och Troodos. Strandklubbar och vattenparker: Instagrambilder för 30 klubbar och fyra parker.",
       "food-top": "Restauranger: ett filter och en märkning för Topp 10 på varje ort, för ställena med högst betyg på Google Maps bland dem som har Instagrambilder här. Nya sidor: Antasia vid stranden i Paphos och i Larnaca To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden och Zephyros.",
       "clubs": "Strandklubbar: en ny avdelning med 35 strandklubbar och strandbarer som har egna solstolar, från Ayia Napa och Protaras till Latchi, med de senaste solstolspriserna vi hittade och vilket år de gäller, pooler, musik, bokning och säsong.",
@@ -298,6 +305,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "look": "Un aspect nou pentru toate secțiunile: fotografii mari în partea de sus, bannere pentru zone, filtre care rămân pe ecran și fotografii pe carduri. Imaginile provin de pe Wikimedia Commons și de pe site-urile locurilor; unde nu există fotografie, cardul are un desen.",
       "rooftops": "Locuri de vizitat: cinci baruri pe acoperiș, Seline în Nicosia, GlassHouse și Napa View în Ayia Napa, Hippocampus în Protaras și Helicon în Larnaca. Beach cluburi: o pagină despre NOA din Limassol. Restaurante: fotografii de pe Instagram pe încă 18 pagini, așa că Top 10 are acum zece localuri și în Larnaca, și în Troodos. Beach cluburi și parcuri acvatice: fotografii de pe Instagram pentru 30 de cluburi și patru parcuri.",
       "food-top": "Restaurante: un filtru și un marcaj Top 10 pentru fiecare oraș, pentru localurile cu cele mai mari note pe Google Maps dintre cele care au aici fotografii de pe Instagram. Pagini noi: Antasia, lângă plajă, în Paphos, iar în Larnaca To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden și Zephyros.",
       "clubs": "Beach cluburi: o secțiune nouă cu 35 de beach cluburi și baruri de plajă care au șezlonguri proprii, de la Ayia Napa și Protaras până la Latchi, cu ultimele prețuri găsite pentru șezlonguri și anul lor, piscine, muzică, rezervare și sezon.",
@@ -337,6 +345,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "look": "Nouvelle présentation de toutes les rubriques : grandes photos en haut de page, bandeaux par zone, filtres qui restent à l’écran et photos sur les fiches. Les photos viennent de Wikimedia Commons et des sites des lieux eux-mêmes ; sans photo, la fiche porte un dessin.",
       "rooftops": "Lieux à visiter : cinq bars sur les toits, Seline à Nicosie, GlassHouse et Napa View à Ayia Napa, Hippocampus à Protaras et Helicon à Larnaca. Beach clubs : une page sur NOA à Limassol. Restaurants : des photos Instagram sur 18 pages de plus ; le Top 10 compte désormais dix adresses à Larnaca et dans le Troodos aussi. Beach clubs et parcs aquatiques : des photos Instagram pour 30 clubs et quatre parcs.",
       "food-top": "Restaurants : un filtre et une mention Top 10 pour chaque ville, pour les adresses les mieux notées sur Google Maps parmi celles qui ont ici des photos Instagram. Nouvelles pages : Antasia près de la plage à Paphos et, à Larnaca, To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden et Zephyros.",
       "clubs": "Beach clubs : une nouvelle rubrique avec 35 beach clubs et bars de plage qui ont leurs propres transats, d’Ayia Napa et Protaras à Latchi, avec les derniers prix de transats trouvés et leur année, les piscines, la musique, la réservation et la saison.",
@@ -376,6 +385,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "look": "Új megjelenés minden rovatban: nagy fotók az oldalak tetején, képes területi sávok, a képernyőn maradó szűrők és fotók a kártyákon. A képek a Wikimedia Commonsból és a helyek saját webhelyeiről származnak; ahol nincs fotó, ott rajz van a kártyán.",
       "rooftops": "Látnivalók: öt tetőbár, a Seline Nicosiában, a GlassHouse és a Napa View Ayia Napában, a Hippocampus Protarasban és a Helicon Larnacában. Strandklubok: oldal a limassoli NOA-ról. Éttermek: Instagram-fotók további 18 oldalon, így a Top 10-ben már Larnacában és a Troodosban is tíz hely van. Strandklubok és vízi parkok: Instagram-fotók 30 klubhoz és négy parkhoz.",
       "food-top": "Éttermek: Top 10 szűrő és jelölés minden városhoz, a Google Térképen legmagasabbra értékelt helyeknek azok közül, amelyekhez itt Instagram-fotók is vannak. Új oldalak: Antasia a strand mellett Páfoszban, Larnacában pedig To Edesma tou Paradisou, Maqam Al-Sultan, Ithaki Garden és Zephyros.",
       "clubs": "Strandklubok: új rovat 35 strandklubbal és strandbárral, amelyeknek saját napozóágyaik vannak, Ayia Napától és Protarastól Latchiig, a napozóágyak legutóbb talált árával és annak évével, medencékkel, zenével, foglalással és szezonnal.",

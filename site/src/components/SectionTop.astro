@@ -1,0 +1,93 @@
+---
+// First screen of a page in a section: a band in the section's own colour with the title over a photo and the lead.
+// On a list page it has a round button that jumps to the table (or another overview). On a place's page (`place`) the
+// photo is the place's own (lib/covers.ts), or its drawing (the page must hold <Arts>), and the slot holds the buttons.
+// Goes into the layout's "top" slot, above the page frame.
+import { Picture } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import type { Cover } from "../lib/covers";
+import { T, type Lang } from "../lib/climate";
+interface Props {
+  lang: Lang; tone: string; title: string; lead?: string; crumbs: { name: string; path: string }[]; kicker?: string;
+  img?: ImageMetadata; alt?: string; pos?: string; jump?: { href: string; label: string };
+  place?: boolean; /** weather and service pages: a lower band, a smaller title */ low?: boolean; cover?: Cover; art?: string; arttone?: number; mark?: string;
+}
+const { lang, tone, title, lead, crumbs, kicker, img, alt = "", pos, jump, place, low, cover, art, arttone = 0, mark } = Astro.props;
+const t = T[lang];
+---
+<header class:list={["stop", { place, low, bare: !cover && !img && !art }]} data-tone={tone}>
+  <div class="sin">
+    <div class="shead">
+      <div class="spic" data-art={!cover && !img && art ? arttone : undefined}>
+        {cover ? <picture><source type="image/avif" srcset={[`${cover.small} 400w`, `${cover.big} 640w`, ...(cover.wide ? [`${cover.wide} 1000w`] : [])].join(", ")} sizes="(max-width: 860px) 72vw, 50vw" /><img src={cover.webp} alt={alt} width="560" height="315" loading="eager" fetchpriority="high" /></picture>
+          : img ? <Picture src={img} alt={alt} formats={["avif"]} fallbackFormat="webp" quality={42} widths={[400, 560, 760, 1000, 1400]} sizes="(max-width: 860px) 72vw, 50vw" loading="eager" fetchpriority="high" style={pos ? `object-position:${pos}` : undefined} />
+          : art && <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href={`#art-${art}`} /></svg>}
+      </div>
+      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
+        <ol>{crumbs.map((c, i) => <li><a href={c.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.name}</a></li>)}</ol>
+      </nav>
+      <h1>{title}</h1>
+      {jump && <a class="sjump" href={jump.href}><span>{jump.label}</span><svg viewBox="0 0 44 14" width="44" height="14" aria-hidden="true"><path d="M1 7h41M36 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>}
+    </div>
+    <div class="slead">
+      {mark && <span class="smark">{mark}</span>}
+      {kicker && <p class="skick">{kicker}</p>}
+      {lead && <p class="lead">{lead}</p>}
+      <slot />
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24C240 56 480 56 720 32S1200 0 1440 24v40H0Z" fill="var(--bg)" /></svg>
+</header>
+<style>
+  /* Colour and photo stop 6 px above the edge, under the wave: at a fractional height they would show as a hairline below it. */
+  .stop { position: relative; background: linear-gradient(var(--ta), var(--ta)) 0 0 / 100% calc(100% - 6px) no-repeat; color: var(--ti); overflow: hidden; isolation: isolate }
+  .stop[data-tone="sky"] { --ta: #bfe0ec; --ti: #14322c }
+  .stop[data-tone="mustard"] { --ta: #dfae4b; --ti: #2b1710 }
+  .stop[data-tone="coral"] { --ta: #eda183; --ti: #3a160b }
+  .stop[data-tone="rose"] { --ta: #ecc9bd; --ti: #3d1c16 }
+  .stop[data-tone="wine"] { --ta: #64243a; --ti: #fbeee4 }
+  .stop[data-tone="clay"] { --ta: #d98a4f; --ti: #2c1308 }
+  .stop[data-tone="aqua"] { --ta: #9fd6cf; --ti: #10332f }
+  .stop[data-tone="sun"] { --ta: #f3dc62; --ti: #2a2208 }
+  .stop[data-tone="green"] { --ta: #1f6b5c; --ti: #f7f3ea }
+  .stop[data-tone="olive"] { --ta: #bccb92; --ti: #24300f }
+  .stop[data-tone="sand"] { --ta: #e9dcc0; --ti: #2b221c }
+  .sin { max-width: 1272px; margin: 0 auto; padding: 26px max(16px, env(safe-area-inset-right, 0px)) 92px max(16px, env(safe-area-inset-left, 0px)) }
+  .sin > * { max-width: min(48%, 600px) }
+  .stop .crumbs { color: inherit } .stop .crumbs a:hover { color: inherit; text-decoration: underline }
+  .stop h1 { font: 800 clamp(46px, 6.6vw, 96px)/.9 var(--font-caps); letter-spacing: -.005em; text-transform: uppercase; color: inherit; margin: 26px 0 0; overflow-wrap: break-word }
+  .place h1 { font-size: clamp(40px, 5vw, 72px); text-wrap: balance }
+  .low h1 { font-size: clamp(38px, 4.6vw, 66px); margin-top: 18px; text-wrap: balance } .low .sin { padding-block: 22px 70px }
+  .bare .sin > * { max-width: 860px } .bare .spic { display: none }
+  .stop .slead { margin-top: 16px }
+  .stop .lead { font-size: 17.5px; color: inherit; opacity: 1; margin: 0 }
+  .skick { font: 700 17px/1.35 var(--font-body); margin: 0 0 8px }
+  .smark { display: inline-flex; align-items: center; gap: 5px; font: 800 13px/1 var(--font-caps); letter-spacing: .05em; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 6px 9px; margin-bottom: 10px }
+  .smark::before { content: ""; width: 11px; height: 11px; background: currentColor; clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) }
+  .spic { position: absolute; z-index: -1; inset-block: 0 6px; inset-inline: 53% 0; clip-path: ellipse(100% 150% at 100% 30%); background: var(--a) }
+  :global([dir="rtl"]) .spic { clip-path: ellipse(100% 150% at 0 30%) }
+  .spic :global(img), .spic svg { width: 100%; height: 100%; max-width: none; object-fit: cover; display: block }
+  .wave { position: absolute; inset-inline: 0; bottom: 0; height: clamp(24px, 4vw, 54px) }
+  .sjump { position: absolute; bottom: clamp(34px, 5vw, 64px); inset-inline-end: max(24px, calc(50% - 612px)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 148px; aspect-ratio: 1; padding: 14px; border-radius: 50%; background: var(--sun); color: var(--ink); font: 700 14.5px/1.2 var(--font-body); text-align: center; text-decoration: none; transition: transform .2s }
+  .stop[data-tone="sun"] .sjump { background: var(--green-deep); color: var(--green-ink) }
+  .sjump:hover { transform: scale(1.05) } .sjump:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+  :global([dir="rtl"]) .sjump svg { transform: scaleX(-1) }
+  /* Narrow screens: the photo is the ground of the title and grows with it; the lead sits below on the colour. */
+  @media (max-width: 860px) {
+    .sin, .low .sin { padding-block: 0 58px } .sin > *, .bare .sin > * { max-width: none }
+    .shead { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 26px; min-height: 232px; margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding: 16px max(16px, env(safe-area-inset-left, 0px)) 24px }
+    .low .shead { min-height: 178px; gap: 18px; padding-bottom: 18px }
+    .spic { inset: 0; clip-path: none } :global([dir="rtl"]) .spic { clip-path: none }
+    .spic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(14, 10, 8, .74), rgba(14, 10, 8, .24) 70%, rgba(14, 10, 8, .42)) }
+    .stop:not(.bare) :is(.crumbs, h1, .crumbs li:nth-last-child(2) a) { color: #fffdf8 }
+    .stop h1 { margin: 0; font-size: clamp(40px, 12.4vw, 72px) }
+    .place h1 { font-size: clamp(36px, 10.4vw, 64px) } .low h1 { font-size: clamp(32px, 9.2vw, 56px) }
+    .stop .slead { margin-top: 18px } .stop .lead { font-size: 17px }
+    .bare .shead { min-height: 0; padding-bottom: 0 } .bare .crumbs li:nth-last-child(2) a { color: inherit }
+    /* A place: the buttons come before the text, so they are on the first screen. */
+    .place .slead { display: flex; flex-direction: column; align-items: flex-start } .place .lead { order: 2; margin-top: 18px; font-size: 16.5px } .place .skick { margin: 0 } .place .slead > :global(.topacts) { margin-top: 14px }
+    .sjump { bottom: -20px; inset-inline-end: 14px; width: 102px; padding: 8px; gap: 5px; font-size: 11.5px; line-height: 1.15 } .sjump svg { width: 30px; height: 10px }
+    .stop:has(.sjump) h1 { padding-inline-end: 106px }
+    .stop:has(.sjump) .slead { margin-top: 30px }
+  }
+</style>

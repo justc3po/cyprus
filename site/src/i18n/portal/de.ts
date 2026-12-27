@@ -88,6 +88,7 @@ export const portalDe = {
   monthsLead: "Jeder Monat: Inselkarte, die wärmsten Orte, das Meer und was einen erwartet.",
   photosH: "Fotos",
   photosNote: "Fotos von Wikimedia Commons, für das Web verkleinert und zugeschnitten.",
+  venuePhotosNote: "Die Fotos auf den Karten von Restaurants, Hotels und anderen Betrieben stammen von deren eigenen Websites; der Link steht auf jeder Karte.",
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, der Felsen der Aphrodite, an der Südküste bei Paphos",
     "weather-konnos": "Die Konnos-Bucht bei Ayia Napa an einem sonnigen Tag",

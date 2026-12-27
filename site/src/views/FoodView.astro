@@ -8,7 +8,14 @@ import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
-import SiteBtn from "../components/SiteBtn.astro";
+import SectionTop from "../components/SectionTop.astro";
+import { splitLead } from "../lib/lead";
+import AreaHead from "../components/AreaHead.astro";
+import CardCover from "../components/CardCover.astro";
+import Arts from "../components/Arts.astro";
+import { coverOf, foodArts, pickArts, townPic, sectionPic } from "../lib/covers";
+import { pt } from "../lib/portal";
+import PlaceActs from "../components/PlaceActs.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import FoodStats from "../components/food/FoodStats.astro";
@@ -43,6 +50,7 @@ const h1 = r ? r.name : tx ? tx.h1 : stats ? stats.h1 : ix.h1;
 const title = x ? x.seoTitle : tx ? tx.seoTitle : stats ? stats.seoTitle : ix.seoTitle;
 const desc = x ? x.desc : tx ? tx.desc : stats ? stats.desc(sv!) : ix.desc;
 const lead = x ? x.lead : tx ? tx.lead : stats ? stats.lead(sv!) : ix.lead;
+const [head, rest] = town && !r ? splitLead(lead, lang) : [lead, ""];
 const faq = (x ? x.faq : stats ? stats.faq(sv!) : []).map((q) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() }));
 
 const alt = Object.fromEntries(FOOD_LANGS.map((l) => [l, urlFood(l, page.path)]));
@@ -77,26 +85,22 @@ const og = `${BASE}/og/${lang}/${ogName(page)}.png`;
 const others = r ? list.filter((q) => q.slug !== r.slug) : [];
 /** The beach club page of the same place (Nammos, Antasia), when there is one. */
 const club = r && BC[lang] ? clubAt(r.town, r.club ?? r.slug) : undefined;
+/** A drawing for each restaurant without a photo, by what it cooks: the same on its card and on its own page. */
+const every = TOWNS.flatMap((w) => inTown(w.slug)), arts = pickArts(every.map((q) => foodArts(q.cuisine))), art = new Map(every.map((q, i) => [q, { art: arts[i], tone: i % 5 }]));
+const cover = (q: (typeof every)[number]) => coverOf("restaurants", q.town, q.slug);
+const listPage = !r && !stats;
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 /** The mark of a town's Top 10 (lib/food.ts): on the card, above the name of the restaurant and in its facts box. */
 const inTop = r ? topRank(r) > 0 : false;
 const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 ---
 <Base lang={lang} title={title} description={desc} path={urlFood(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
-  <header class="top">
-    <div>
-      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
-        <ol>
-          {crumbs.map((c, i) => <li><a href={c.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.name}</a></li>)}
-        </ol>
-      </nav>
-      {x && <div class="eyebrow">{x.kicker}{inTop && <span class="topmark">{f.top.label} · {areaLabel(town!, lang)}</span>}</div>}
-      {stats && <div class="eyebrow">{stats.eyebrow(sv!)}</div>}
-      <h1>{h1}</h1>
-      <p class="lead">{lead}</p>
-      {r && town && <div class="topacts"><a class="mapbtn" href={mapsUrl(r, town)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a><SiteBtn site={r.site} fb={r.fb} lang={lang} />{r.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
-    </div>
-  </header>
+  {listPage && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} lead={head} crumbs={crumbs} img={town ? townPic(town.slug).img : sectionPic.food} pos={town ? townPic(town.slug).pos : "50% 50%"} alt={town ? "" : pt(lang).alt["food-meze"]} jump={STATS_ON && !town ? { href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 } : undefined} />}
+  {stats && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} kicker={stats.eyebrow(sv!)} lead={lead} crumbs={crumbs} img={sectionPic.food} pos="50% 50%" alt={pt(lang).alt["food-meze"]} />}
+  {r && x && town && <SectionTop slot="top" place lang={lang} tone="mustard" title={h1} kicker={x.kicker} mark={inTop ? `${f.top.label} · ${areaLabel(town, lang)}` : undefined} lead={lead} crumbs={crumbs} cover={cover(r)} alt={r.name} art={art.get(r)!.art} arttone={art.get(r)!.tone}>
+    <PlaceActs map={mapsUrl(r, town)} mapLabel={u.map} site={r.site} fb={r.fb} lang={lang} photos={r.posts.length ? u.load : undefined} />
+  </SectionTop>}
+  {r && !cover(r) && <Arts only={[art.get(r)!.art]} />}
 
   {stats ? <FoodStats lang={lang} faq={faq} /> : r && x && town ? <>
     <div class="grid2 food">
@@ -142,25 +146,30 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       </ul>
     </section>
   </> : <>
+    <div class="listing">
     <AreaNav lang={lang} label={ix.townsH} top={{ label: f.top.label, n: topCount }} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
-      items={TOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlTown(lang, q.slug), n: inTown(q.slug).length }))} jump={STATS_ON && !town ? { href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 } : undefined} />
+      items={TOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlTown(lang, q.slug), n: inTown(q.slug).length }))} />
+    <Arts only={(town ? list : every).filter((q) => !cover(q)).map((q) => art.get(q)!.art)} />
     <p class="topnote" data-topnote hidden>{f.top.note(day(TOP_DATE))}</p>
-    {(town ? [town] : TOWNS).map((g) => (
+    {(town ? [town] : TOWNS).map((g, gi) => (
       <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
-        <h2 id={`h-${g.slug}`} class={town ? "sr-only" : undefined}>{town ? ix.listH : tt(g, lang).h1}</h2>
+        {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={tt(g, lang).h1} n={inTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inTown(g.slug).map((q) => (
             <li class="card pad linkcard" data-rank={topRank(q) || undefined}>
-              <div class="eyebrow">{rt(q, lang).kicker}{topRank(q) > 0 && <span class="topmark">{f.top.label}</span>}</div>
+              <CardCover img={cover(q)} alt={nameIn(q, g)} {...art.get(q)!} mark={topRank(q) > 0 ? f.top.label : undefined} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <h3><a href={urlR(lang, q)}>{nameIn(q, g)}</a></h3>
-              <p>{rt(q, lang).desc}</p>
+              <p class="ck">{rt(q, lang).kicker}</p>
+              <p class="cd">{rt(q, lang).desc}</p>
               <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
-              <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} lang={lang} name={nameIn(q, g)} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} lang={lang} name={nameIn(q, g)} photosLabel={u.load} />
             </li>
           ))}
         </ul>
       </section>
     ))}
+    </div>
+    {rest && <div class="card pad prose"><p>{rest}</p></div>}
 
     {town && STATS_ON && AREA_BY_HUB.has(town.slug) && <TownNumbers lang={lang} hub={town.slug} />}
     {!town && STATS_ON && <section class="card pad statcta linkcard" aria-labelledby="st-h">
@@ -209,39 +218,11 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
   .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
-  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
-  .rlist li { display: flex; flex-direction: column; gap: 6px }
-  .rlist li[hidden] { display: none }
-  .rlist .eyebrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px }
-  .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
-  .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
-  .rlist p { margin: 0; font-size: 14.5px }
-  /* A mark, not a button: a small square-cornered label with a star, like the outlined facts below it but filled. */
-  .topmark { flex: none; display: inline-flex; align-items: center; gap: 5px; font: 800 12.5px/1 var(--font-caps); letter-spacing: .05em; white-space: nowrap; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 5px 8px }
-  .topmark::before { content: ""; width: 11px; height: 11px; background: currentColor; clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) }
-  .top .topmark { display: flex; width: max-content; margin: 8px 0 6px }
   .topnote { margin: 0; font-size: 14.5px; color: var(--muted) } .topnote[hidden] { display: none }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
-  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
-  .mapbtn:hover { filter: brightness(1.08) }
-  .topacts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px }
-  .topacts .mapbtn { margin-top: 0 }
-  .igjump { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--ink); background: var(--sand); border-radius: 999px; padding: 12px 18px; text-decoration: none }
-  .igjump:hover { filter: brightness(1.04) }
   .photos { scroll-margin-top: calc(var(--hdr) + 24px) }
   .statcta { display: flex; flex-direction: column; gap: 6px } .statcta p { margin: 0 }
   .statcta h2 a { color: var(--ink); text-decoration: none } .statcta h2 a:hover { color: var(--accent) }
   @media (max-width: 900px) { .facts { position: static } }
 </style>
-<script>
-  // "Show photos" next to the map button: loads the Instagram posts of the photos block below (its own button does the
-  // loading, components/IgPost.astro) and scrolls there. Without JavaScript it is a plain link to the block.
-  document.querySelectorAll<HTMLAnchorElement>(".igjump").forEach((a) => a.addEventListener("click", (e) => {
-    const sec = document.getElementById("photos"), b = sec?.querySelector<HTMLButtonElement>(".ig-all");
-    if (!sec) return;
-    e.preventDefault();
-    if (b && !b.hidden && b.isConnected) b.click();
-    sec.scrollIntoView({ behavior: "smooth", block: "start" });
-  }));
-</script>

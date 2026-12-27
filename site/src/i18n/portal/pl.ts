@@ -95,6 +95,7 @@ export const portalPl = {
   monthsLead: "Każdy miesiąc: mapa wyspy, najcieplejsze miejsca, morze i czego się spodziewać.",
   photosH: "Zdjęcia",
   photosNote: "Zdjęcia z Wikimedia Commons, pomniejszone i przycięte na potrzeby strony.",
+  venuePhotosNote: "Zdjęcia na kartach restauracji, hoteli i innych miejsc pochodzą z ich własnych stron; link do strony jest na każdej karcie.",
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, skała Afrodyty, na południowym wybrzeżu w pobliżu Pafos",
     "weather-konnos": "Zatoka Konnos koło Ayia Napy w słoneczny dzień",

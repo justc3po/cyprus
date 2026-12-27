@@ -1,25 +1,28 @@
 ---
+// First screen of the weather pages and the service pages (about, method, privacy, updates): the same coloured band as
+// in the other sections (SectionTop), lower, with a photo of that place or season, or a drawing where there is no photo;
+// then the months row and what the page puts right under its title. Use it with slot="top".
+import type { ImageMetadata } from "astro";
 import { T, urlHome, urlMonth, urlPortal, type Lang } from "../lib/climate";
+import SectionTop from "./SectionTop.astro";
+import Arts from "./Arts.astro";
 
-interface Props { lang: Lang; title: string; lead?: string; eyebrow?: string; month?: number; monthHref?: (m: number) => string; crumbs?: { href: string; label: string }[]; noMonths?: boolean; noSection?: boolean }
-const { lang, title, lead, eyebrow, month, noMonths, noSection, monthHref = (m: number) => urlMonth(lang, m), crumbs = [] } = Astro.props;
+interface Props {
+  lang: Lang; title: string; lead?: string; month?: number; monthHref?: (m: number) => string; crumbs?: { href: string; label: string }[]; noMonths?: boolean; noSection?: boolean;
+  tone?: string; pic?: { img?: ImageMetadata; pos?: string; art?: string; arttone?: number };
+}
+const { lang, title, lead, month, noMonths, noSection, monthHref = (m: number) => urlMonth(lang, m), crumbs = [], tone = "sky", pic = {} } = Astro.props;
 const t = T[lang];
+const trail = [{ name: t.home, path: urlPortal(lang) }, ...(noSection ? [] : [{ name: t.weather, path: urlHome(lang) }]), ...crumbs.map((c) => ({ name: c.label, path: c.href }))];
 ---
-<header class="top">
-  <div>
-    <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
-      <ol>
-        <li><a href={urlPortal(lang)}>{t.home}</a></li>
-        {!noSection && <li><a href={urlHome(lang)} aria-current={crumbs.length ? undefined : "page"}>{t.weather}</a></li>}
-        {crumbs.map((c, i) => <li><a href={c.href} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{c.label}</a></li>)}
-      </ol>
-    </nav>
-    {eyebrow && <div class="eyebrow">{eyebrow}</div>}
-    <h1>{title}</h1>
-    {lead && <p class="lead">{lead}</p>}
-  </div>
-</header>
-<slot />
-{!noMonths && <nav class="months" aria-label={t.allMonths} data-pick={Astro.props.monthHref ? "" : undefined}>
-  {t.months.map((n, m) => <a href={monthHref(m)} aria-current={m === month ? "page" : undefined} title={t.monthName[m]}>{n}</a>)}
-</nav>}
+<SectionTop low lang={lang} tone={tone} title={title} lead={lead} crumbs={trail} {...pic} />
+{pic.art && <Arts only={[pic.art]} />}
+{(!noMonths || Astro.slots.has("default")) && <div class="wrap phead">
+  <slot />
+  {!noMonths && <nav class="months" aria-label={t.allMonths} data-pick={Astro.props.monthHref ? "" : undefined}>
+    {t.months.map((n, m) => <a href={monthHref(m)} aria-current={m === month ? "page" : undefined} title={t.monthName[m]}>{n}</a>)}
+  </nav>}
+</div>}
+<style>
+  .phead { padding-block: 22px 0 }
+</style>

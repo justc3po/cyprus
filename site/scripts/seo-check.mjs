@@ -119,8 +119,8 @@ for (const p of pages) {
   for (const m of body.matchAll(/<section([^>]*)>([\s\S]*?)<\/section>/g)) {
     if (!/aria-label/.test(m[1]) && !/<h[2-6][\s>]/.test(m[2])) err(rel, `<section${m[1].slice(0, 40)}…> without a heading`);
   }
-  // images and inline SVG: either described or hidden from assistive tech
-  for (const m of body.matchAll(/<img\b[^>]*>/g)) if (!/\balt="/.test(m[0])) err(rel, "<img> without alt");
+  // images and inline SVG: either described or hidden from assistive tech (a bare "alt" is an empty one: a decorative picture)
+  for (const m of body.matchAll(/<img\b[^>]*>/g)) if (!/\salt(="|[\s>])/.test(m[0])) err(rel, "<img> without alt");
   for (const m of body.matchAll(/<svg\b[^>]*>/g)) if (!/aria-hidden="true"|aria-label|aria-labelledby|role="img"/.test(m[0])) err(rel, `<svg> neither labelled nor aria-hidden: ${m[0].slice(0, 60)}`);
   // links: visible text or a label; new-tab links carry rel
   for (const m of body.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)) {

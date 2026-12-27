@@ -7,16 +7,20 @@ import { type Lang } from "../lib/climate";
 import { U, UPDATE_DAYS, updateLinks, urlUpdates } from "../lib/updates";
 import { pt } from "../lib/portal";
 import { PHOTOS } from "../data/photos";
+import COVERS from "../data/covers.json";
 import { LI, alts } from "../i18n";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const d = U[lang], h = pt(lang);
 const date = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-const credits = Object.values(PHOTOS);
+// Card covers under a free licence are credited like the other photos; one file used twice is listed once.
+type CoverSource = { page: string; title?: string; by?: string; license?: string; licenseUrl?: string };
+const free = Object.values(COVERS as Record<string, CoverSource>).flatMap((c) => (c.license ? [{ page: c.page, title: c.title ?? "", author: c.by ?? "", license: c.license, licenseUrl: c.licenseUrl ?? "" }] : []));
+const credits = [...new Map([...Object.values(PHOTOS), ...free].map((c) => [c.page, c])).values()];
 ---
 <Base lang={lang} title={d.seoTitle} description={d.desc} path={urlUpdates(lang)} alt={alts(urlUpdates)}>
-  <PageHead lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlUpdates(lang), label: d.title }]} noMonths noSection />
+  <PageHead slot="top" tone="sand" lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlUpdates(lang), label: d.title }]} noMonths noSection />
   <ol class="days">
     {UPDATE_DAYS.map((day) => (
       <li class="card pad">
@@ -33,6 +37,7 @@ const credits = Object.values(PHOTOS);
   <section id="photos" class="card pad credits" aria-labelledby="cr-h">
     <h2 id="cr-h">{h.photosH}</h2>
     <p>{h.photosNote}</p>
+    <p>{h.venuePhotosNote}</p>
     <ul>
       {credits.map((c) => <li><a href={c.page} rel="noopener">{c.title.replace(/\.(jpe?g|png)$/i, "")}</a> — {c.author}, <a href={c.licenseUrl} rel="noopener license">{c.license}</a></li>)}
     </ul>

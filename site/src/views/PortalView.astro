@@ -132,7 +132,7 @@ if (DP[lang] && DP_PAGES.length) {
   const minIn = (x: string) => { const v = inDpTown(x).map((q) => q.price.adult).filter((n): n is number => n != null); return v.length ? dd.from(eur(Math.min(...v), lang)) : F(inDpTown(x).length); };
   blocks.push({ id: "daypass", k: dd.daypass.k, title: dd.daypass.h, stat: F(HOTELS.length), statLabel: dd.daypass.s(F(HOTELS.length)), href: urlDp(lang), cta: dd.daypass.cta,
     text: dd.daypass.p({ n: F(HOTELS.length), towns: F(dpTowns.length), from: eur(dpFrom, lang) }),
-    groups: [{ h: dd.byTown, links: dpTowns.map((x) => ({ href: `${urlDp(lang)}#town-${x}`, label: townName(x, lang), note: minIn(x) })) }] });
+    groups: [{ h: dd.byTown, links: dpTowns.map((x) => ({ href: `${urlDp(lang)}#area-${x}`, label: townName(x, lang), note: minIn(x) })) }] });
 }
 if (B[lang] && BIKE_PAGES.length) {
   blocks.push({ id: "bikes", k: dd.bikes.k, title: dd.bikes.h, stat: F(COMPANIES.length), statLabel: dd.bikes.s(F(COMPANIES.length)), href: urlBikes(lang), cta: dd.bikes.cta,
@@ -160,7 +160,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
 ---
 <Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} og={`${BASE}/og/${lang}/portal.png`} jsonld={[site, orgLd(Astro.site)]} shell="home">
   <section class="hero" aria-labelledby="hero-h">
-    <Picture class="hero-img" src={hero.src} alt={hero.alt} formats={["avif", "webp"]} widths={[640, 960, 1280, 1600, 2000, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
+    <Picture class="hero-img" src={hero.src} alt={hero.alt} formats={["avif"]} fallbackFormat="webp" widths={[640, 960, 1280, 1600, 2000, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
     <div class="hero-in">
       <p class="hero-kick">{h.heroKicker}</p>
       <h1 id="hero-h" class="hero-word">{t.home}</h1>
@@ -184,7 +184,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {entries.map((e, i) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif", "webp"]} widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : grid === "five ten" ? "(max-width: 1000px) 50vw, 20vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
+              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif"]} fallbackFormat="webp" widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : grid === "five ten" ? "(max-width: 1000px) 50vw, 20vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
               <h3>{tail(e.title)[0]}<span class="lw">{tail(e.title)[1]}</span></h3>
               <p>{e.desc}</p>
             </a>
@@ -242,7 +242,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {seasons.map((s) => (
           <div class="spanel" data-spanel={s.i} hidden={s.i !== cur}>
             <div class="sphoto">
-              <Picture src={s.photo.src} alt={s.photo.alt} formats={["avif", "webp"]} widths={[480, 800, 1200]} sizes="(max-width: 900px) 100vw, 55vw" />
+              <Picture src={s.photo.src} alt={s.photo.alt} formats={["avif"]} fallbackFormat="webp" widths={[480, 800, 1200]} sizes="(max-width: 900px) 100vw, 55vw" />
               <a class="sun" href={urlMonth(lang, s.ms[1])}><span>{h.seeMonth(t.monthName[s.ms[1]])}</span><b aria-hidden="true">{fwd}</b></a>
             </div>
             <div class="stext">
@@ -270,7 +270,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {towns.map(({ p, photo: ph, counts }) => (
           <li>
             <a class="tile" href={urlPlace(lang, p)}>
-              <Picture class="tile-img" src={ph.src} alt={ph.alt} formats={["avif", "webp"]} widths={[320, 480, 720]} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
+              <Picture class="tile-img" src={ph.src} alt={ph.alt} formats={["avif"]} fallbackFormat="webp" widths={[320, 480, 720]} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
               <h3>{tail(nm(p, lang))[0]}<span class="lw">{tail(nm(p, lang))[1]}</span></h3>
               <p class="tt"><span>{t.months[6]} <b>{F(val(p, 6, "tx"))}°</b></span><span>{t.months[0]} <b>{F(val(p, 0, "tx"))}°</b></span></p>
               {counts && <p class="tc">{counts}</p>}
@@ -344,6 +344,8 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .tile:hover h3 { color: var(--green) }
   /* The same round arrow as on link cards, after the tile's title. */
   .tile .lw { white-space: nowrap }
+  /* Narrow tiles: a long word (Sehenswürdigkeiten) may break instead of running into the next tile. */
+  @media (max-width: 1000px) { .tile h3 { hyphens: auto; overflow-wrap: break-word } .tile .lw { white-space: normal } }
   .tile .lw::after { content: ""; display: inline-block; width: 1.15em; height: 1.15em; margin-inline-start: .35em; vertical-align: -.2em; border-radius: 50%; background: var(--green) var(--arrow) center / 60% no-repeat; transition: transform .15s }
   .tile:hover .lw::after { transform: translateX(3px) }
   :global([dir="rtl"]) .tile .lw::after { transform: scaleX(-1) }
@@ -377,7 +379,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
   .chips2.air a { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border-radius: 18px; border: 0; background: var(--green); color: var(--green-ink); font: 800 18px/1.15 var(--font-serif) }
   .chips2.air a:hover { background: var(--ink); color: var(--bg) }
   .chips2.air .cl { flex: 1 }
-  .chips2.air .cn { font: 600 13px/1 var(--font-body, inherit); color: var(--sun); white-space: nowrap }
+  .chips2.air .cn { font: 600 13px/1.2 var(--font-body, inherit); color: var(--sun) }
   .plane { width: 26px; height: 26px; flex: none; transform: rotate(45deg); color: var(--sun) }
   [dir="rtl"] .plane { transform: rotate(-45deg) }
   [dir="rtl"] .deep-k, [dir="rtl"] .deep-gh { letter-spacing: 0 }

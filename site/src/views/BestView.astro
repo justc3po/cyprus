@@ -3,6 +3,7 @@
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
+import { photo } from "../lib/covers";
 import Faq from "../components/Faq.astro";
 import { T, fmt, urlHome, urlMonth, type Lang, urlPortal } from "../lib/climate";
 import { bestFaq, islandVerdicts, faqLd, breadcrumbLd, ogImagePath, when, monthList } from "../lib/seo";
@@ -41,7 +42,7 @@ const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path
 const yes = "✓";
 ---
 <Base lang={lang} title={bp.seoTitle} description={bp.desc} path={urlBest(lang)} alt={alts(urlBest)} og={ogImagePath("page", lang, "best-time")} jsonld={[breadcrumbLd(Astro.site, crumbs), faqLd(faq)]}>
-  <PageHead lang={lang} title={title} lead={lead} crumbs={[{ href: urlBest(lang), label: bp.crumb }]} />
+  <PageHead slot="top" tone="sun" pic={{ img: photo("beaches-fig-tree-bay"), pos: "50% 55%" }} lang={lang} title={title} lead={lead} crumbs={[{ href: urlBest(lang), label: bp.crumb }]} />
 
   <section class="card tablecard" aria-labelledby="tb-h">
     <h2 id="tb-h">{bp.tableH}</h2>

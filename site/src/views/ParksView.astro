@@ -7,7 +7,12 @@
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
-import SiteBtn from "../components/SiteBtn.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import AreaHead from "../components/AreaHead.astro";
+import CardCover from "../components/CardCover.astro";
+import Arts from "../components/Arts.astro";
+import { coverOf, parkArts, pickArts, parkPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
@@ -15,6 +20,7 @@ import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { WP, PARK_LANGS, PARKS, LINKED, linkedLine, pat, pPlace, pShort, urlParks, urlPark, parkOg, parkMaps, type ParkPage } from "../lib/waterparks";
 import { euro } from "../lib/beachclubs";
 import type { ParkFeature } from "../data/waterparks";
+import type { Cover } from "../lib/covers";
 import { BE, BEACHES, urlBeach } from "../lib/beaches";
 import { R as RENT, urlRent } from "../lib/rental";
 import { LI } from "../i18n";
@@ -44,10 +50,10 @@ const crumbs = [
   ...(c ? [{ name: h1, path: urlPark(lang, c) }] : []),
 ];
 // One list of rows for the cards, the table and the ItemList: the parks with their own page, then the linked places.
-interface Row { id: string; name: string; href: string; kind: "park" | "sea-park" | "hotel"; where: string; kicker: string; desc: string; features: ParkFeature[]; adult: number | null; child: number | null; half: boolean; year: string; season: string; map?: string; mapPhotos?: string; site?: string | null }
-const own: Row[] = PARKS.map((p) => ({ id: p.slug, name: p.name, href: urlPark(lang, p), kind: p.kind, where: pShort(p, lang), kicker: pat(p, lang).kicker, desc: pat(p, lang).desc, features: p.features,
+interface Row { id: string; cover?: Cover; name: string; href: string; kind: "park" | "sea-park" | "hotel"; where: string; kicker: string; desc: string; features: ParkFeature[]; adult: number | null; child: number | null; half: boolean; year: string; season: string; map?: string; mapPhotos?: string; site?: string | null }
+const own: Row[] = PARKS.map((p) => ({ id: p.slug, cover: coverOf("waterparks", "waterparks", p.slug), name: p.name, href: urlPark(lang, p), kind: p.kind, where: pShort(p, lang), kicker: pat(p, lang).kicker, desc: pat(p, lang).desc, features: p.features,
   adult: p.tickets?.adult ?? null, child: p.tickets?.child ?? null, half: !!p.tickets?.halfHour, year: p.tickets?.date.slice(0, 4) ?? "", season: p.season, map: parkMaps(p), site: p.site, mapPhotos: p.posts.length ? `${urlPark(lang, p)}#photos` : undefined }));
-const linked: Row[] = LINKED.map((p) => ({ id: p.slug, name: p.name, href: p.href(lang), kind: p.kind, where: p.where(lang), kicker: `${u.kinds[p.kind]} · ${p.where(lang)}`, desc: linkedLine(p, lang), features: p.features,
+const linked: Row[] = LINKED.map((p) => ({ id: p.slug, cover: p.to === "dp" ? coverOf("daypass", "daypass", p.slug) : coverOf("beachclubs", "limassol", p.slug), name: p.name, href: p.href(lang), kind: p.kind, where: p.where(lang), kicker: `${u.kinds[p.kind]} · ${p.where(lang)}`, desc: linkedLine(p, lang), features: p.features,
   adult: p.adult, child: p.child, half: false, year: p.adult != null ? p.year : "", season: p.season }));
 const rows = [...own, ...linked];
 const groups = [
@@ -55,6 +61,9 @@ const groups = [
   { id: "sea", h: ix.groups.sea, items: rows.filter((q) => q.kind === "sea-park") },
   { id: "hotels", h: ix.groups.hotel, p: ix.hotelP, items: rows.filter((q) => q.kind === "hotel") },
 ].filter((g) => g.items.length);
+// A drawing for each place without a photo: the same on its card and on its own page.
+const arts = pickArts(rows.map((q) => parkArts(q.kind))), art = new Map(rows.map((q, i) => [q.id, { art: arts[i], tone: i % 5 }]));
+const mine = own.find((q) => q.id === c?.slug);
 const parkLd = c && x && {
   "@context": "https://schema.org", "@type": "AmusementPark", name: c.name, description: x.desc,
   address: { "@type": "PostalAddress", ...(c.street ? { streetAddress: c.street } : {}), addressLocality: place ? nm(place, "en") : c.place, ...(c.postcode ? { postalCode: c.postcode } : {}), addressCountry: "CY" },
@@ -79,19 +88,11 @@ const price = (q: Row) => (q.adult == null ? "" : q.half ? ix.halfHour(euro(lang
 const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind === "hotel" ? u.dayPass(price(q)) : u.adultChip(price(q))] : []), ...(q.child != null ? [u.childChip(euro(lang, q.child))] : []), ...extras(q.features.filter((v) => ["slides", "wave-pool", "lazy-river", "kids-area"].includes(v)))];
 ---
 <Base lang={lang} title={title} description={desc} path={urlParks(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
-  <header class="top">
-    <div>
-      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
-        <ol>
-          {crumbs.map((q, i) => <li><a href={q.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{q.name}</a></li>)}
-        </ol>
-      </nav>
-      {x && <div class="eyebrow">{x.kicker}</div>}
-      <h1>{h1}</h1>
-      <p class="lead">{lead}</p>
-      {c && <div class="topacts"><a class="mapbtn" href={parkMaps(c)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a><SiteBtn site={c.site} lang={lang} />{c.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
-    </div>
-  </header>
+  {!c && <SectionTop slot="top" lang={lang} tone="sun" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.parks} alt={d.portal.alt} jump={{ href: "#tbl-h", label: ix.tableH }} />}
+  {c && x && <SectionTop slot="top" place lang={lang} tone="sun" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={mine!.cover} alt={c.name} art={art.get(c.slug)!.art} arttone={art.get(c.slug)!.tone}>
+    <PlaceActs map={parkMaps(c)} mapLabel={u.map} site={c.site} lang={lang} photos={c.posts.length ? u.load : undefined} />
+  </SectionTop>}
+  {mine && !mine.cover && <Arts only={[art.get(mine.id)!.art]} />}
 
   {c && x ? <>
     <div class="grid2 bk">
@@ -139,18 +140,20 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
       </ul>
     </section>
   </> : <>
-    {groups.map((g) => (
+    <Arts only={rows.filter((q) => !q.cover).map((q) => art.get(q.id)!.art)} />
+    {groups.map((g, gi) => (
       <section class="hub" id={g.id} aria-labelledby={`h-${g.id}`}>
-        <h2 id={`h-${g.id}`}>{g.h}</h2>
+        <AreaHead id={`h-${g.id}`} title={g.h} n={g.items.length} lang={lang} {...parkPic(g.id)} eager={gi === 0} />
         {g.p && <p class="gp">{g.p}</p>}
         <ul class="rlist">
           {g.items.map((q) => (
             <li class="card pad linkcard">
-              <div class="eyebrow">{q.kicker}</div>
+              <CardCover img={q.cover} alt={q.name} {...art.get(q.id)!} photosHref={q.mapPhotos} photosLabel={u.load} />
               <h3><a href={q.href}>{q.name}</a></h3>
-              <p>{q.desc}</p>
+              <p class="ck">{q.kicker}</p>
+              <p class="cd">{q.desc}</p>
               <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
-              {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosHref={q.mapPhotos} photosLabel={u.load} />}
+              {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />}
             </li>
           ))}
         </ul>
@@ -206,12 +209,6 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
 </Base>
 <style>
   .bk { align-items: start }
-  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
-  .mapbtn:hover { filter: brightness(1.08) }
-  .topacts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px }
-  .topacts .mapbtn { margin-top: 0 }
-  .igjump { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--ink); background: var(--sand); border-radius: 999px; padding: 12px 18px; text-decoration: none }
-  .igjump:hover { filter: brightness(1.04) }
   .photos { scroll-margin-top: calc(var(--hdr) + 24px) }
   .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 8px) }
   .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
@@ -227,11 +224,6 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
   .sources { padding-inline-start: 20px }
   .hub h2 { margin: 0 0 14px }
   .gp { margin: -6px 0 14px; max-width: 68ch }
-  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
-  .rlist li { display: flex; flex-direction: column; gap: 6px }
-  .rlist h3 { font: 700 21px/1.2 var(--font-display); margin: 0 }
-  .rlist h3 a { color: var(--ink); text-decoration: none } .rlist h3 a:hover { color: var(--accent) }
-  .rlist p { margin: 0; font-size: 14.5px }
   /* Comparison table: text columns start-aligned; the name's link and arrow come from global.css. */
   .cmp td { text-align: start }
   .cmp tbody th, .cmp tbody td { vertical-align: baseline }
@@ -245,14 +237,3 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
   .more a { font-weight: 500 }
   @media (max-width: 900px) { .facts { position: static } }
 </style>
-<script>
-  // "Show photos" next to the map button: loads the Instagram posts of the photos block below (its own button does the
-  // loading, components/IgPost.astro) and scrolls there. Without JavaScript it is a plain link to the block.
-  document.querySelectorAll<HTMLAnchorElement>(".igjump").forEach((a) => a.addEventListener("click", (e) => {
-    const sec = document.getElementById("photos"), b = sec?.querySelector<HTMLButtonElement>(".ig-all");
-    if (!sec) return;
-    e.preventDefault();
-    if (b && !b.hidden && b.isConnected) b.click();
-    sec.scrollIntoView({ behavior: "smooth", block: "start" });
-  }));
-</script>

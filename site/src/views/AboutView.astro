@@ -17,7 +17,7 @@ const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.title, path: 
 const page = { "@context": "https://schema.org", "@type": "AboutPage", url: abs(Astro.site, urlAbout(lang)), name: d.seoTitle, inLanguage: lang, about: { "@id": orgId(Astro.site) }, publisher: { "@id": orgId(Astro.site) } };
 ---
 <Base lang={lang} title={d.seoTitle} description={d.desc} path={urlAbout(lang)} alt={alts(urlAbout)} jsonld={[orgLd(Astro.site), page, breadcrumbLd(Astro.site, crumbs)]}>
-  <PageHead lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlAbout(lang), label: d.title }]} noMonths noSection />
+  <PageHead slot="top" tone="sand" lang={lang} title={d.title} lead={d.lead} crumbs={[{ href: urlAbout(lang), label: d.title }]} noMonths noSection />
   <article class="card pad prose">
     <h2>{d.dataH}</h2>
     {d.data.map((p) => <p>{p}</p>)}

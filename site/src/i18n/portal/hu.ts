@@ -92,6 +92,7 @@ export const portalHu = {
   monthsLead: "Minden hónaphoz: a sziget térképe, a legmelegebb helyek, a tenger és hogy mire lehet számítani.",
   photosH: "Fotók",
   photosNote: "Fotók a Wikimedia Commonsról, a webhez átméretezve és körülvágva.",
+  venuePhotosNote: "Az éttermek, szállodák és más helyek kártyáin látható fotók a helyek saját honlapjáról származnak; a hivatkozás minden kártyán ott van.",
   alt: {
     "hero-petra-tou-romiou": "A Petra tou Romiou, Aphrodité sziklája a déli parton, Paphos közelében",
     "weather-konnos": "A Konnos-öböl Ayia Napa közelében egy napsütéses napon",

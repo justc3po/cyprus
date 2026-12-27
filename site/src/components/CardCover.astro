@@ -1,0 +1,25 @@
+---
+// The top of a list card: a photo of that very place (lib/covers.ts), or a flat drawing by type while there is none
+// (Arts.astro). "Show photos" sits on it: the photos on Instagram are one tap away where one looks for a picture.
+import type { Cover } from "../lib/covers";
+interface Props { img?: Cover; alt: string; art: string; tone: number; mark?: string; photosHref?: string; photosLabel?: string; eager?: boolean }
+const { img, alt, art, tone, mark, photosHref, photosLabel, eager } = Astro.props;
+---
+<div class="cover" data-art={img ? undefined : tone}>
+  {img
+    ? <picture><source type="image/avif" srcset={`${img.small} 400w, ${img.big} 640w`} sizes="(max-width: 720px) 92vw, 400px" /><img src={img.webp} alt={alt} width="560" height="315" loading={eager ? "eager" : "lazy"} decoding="async" /></picture>
+    : <svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href={`#art-${art}`} /></svg>}
+  {mark && <span class="topmark">{mark}</span>}
+  {photosHref && <a class="cig" href={photosHref} data-igopen><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{photosLabel}</a>}
+</div>
+<style>
+  .cover { position: relative; margin: -22px -22px 8px; aspect-ratio: 16 / 9; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; background: var(--a, var(--sand)) }
+  .cover img, .art { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform .5s ease }
+  :global(.linkcard:hover) .cover img, :global(.linkcard:hover) .art { transform: scale(1.04) }
+  .cig { position: absolute; z-index: 2; inset-inline-end: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; min-height: 38px; font: 600 13px/1 var(--font-body); color: var(--ink); background: rgba(255, 253, 248, .94); border-radius: 999px; padding: 0 13px; text-decoration: none; white-space: nowrap }
+  .cig:hover { background: #fff }
+  .topmark { position: absolute; inset-inline-start: 12px; top: 12px; display: inline-flex; align-items: center; gap: 5px; font: 800 13px/1 var(--font-caps); letter-spacing: .05em; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 6px 9px }
+  .topmark::before { content: ""; width: 11px; height: 11px; background: currentColor; clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) }
+  @media (max-width: 560px) { .cover { margin: -18px -18px 6px; aspect-ratio: 2 / 1 } }
+  @media (prefers-reduced-motion: reduce) { .cover img, .art { transition: none } }
+</style>

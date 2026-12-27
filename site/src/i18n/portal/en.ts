@@ -91,6 +91,7 @@ export const portalEn = {
   monthsLead: "Each month: the island map, the warmest places, the sea and what to expect.",
   photosH: "Photos",
   photosNote: "Photos from Wikimedia Commons, resized and cropped for the web.",
+  venuePhotosNote: "Photos on the cards of restaurants, hotels and other venues come from the venues' own websites, linked on each card.",
   /** Alt text of every photo, by photo slug (src/data/photos.ts). */
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, the rock of Aphrodite, on the south coast near Paphos",

@@ -17,7 +17,7 @@ const extra = [RENT[lang]?.privacy, FOOD[lang]?.privacy].filter(Boolean).join("\
 const html = extra ? body.slice(0, cut) + extra + "\n" + body.slice(cut) : body;
 ---
 <Base lang={lang} title={`${d.title} · ${t.home}`} description={d.desc} path={urlPrivacy(lang)} alt={alts(urlPrivacy)} robots="noindex, follow">
-  <PageHead lang={lang} title={d.title} crumbs={[{ href: urlPrivacy(lang), label: d.title }]} noMonths noSection />
+  <PageHead slot="top" tone="sand" lang={lang} title={d.title} crumbs={[{ href: urlPrivacy(lang), label: d.title }]} noMonths noSection />
   <article class="card pad prose" set:html={html} />
 </Base>
 <style>

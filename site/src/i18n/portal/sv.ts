@@ -88,6 +88,7 @@ export const portalSv = {
   monthsLead: "Varje månad: karta över ön, de varmaste platserna, havet och vad du kan vänta dig.",
   photosH: "Bilder",
   photosNote: "Bilder från Wikimedia Commons, förminskade och beskurna för webben.",
+  venuePhotosNote: "Bilderna på korten för restauranger, hotell och andra ställen kommer från ställenas egna webbplatser; länken finns på varje kort.",
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, Afroditeklippan, på sydkusten nära Pafos",
     "weather-konnos": "Konnos Bay nära Ayia Napa en solig dag",

@@ -3,6 +3,8 @@
 // With a place, the links go to that town (or the nearest one a section covers); otherwise to each section's front page.
 import { explore, type Section } from "../lib/explore";
 import { pt } from "../lib/portal";
+import { Picture } from "astro:assets";
+import { sectionPic } from "../lib/covers";
 import { LI } from "../i18n";
 import type { Lang } from "../lib/climate";
 
@@ -15,17 +17,19 @@ const fwd = LI[lang].dir === "rtl" ? "←" : "→";
   <h2 id="explore-h">{pt(lang).explore.h}</h2>
   <ul>
     {links.map((l) => (
-      <li><a href={l.href} data-s={l.section}><b>{l.title} <span aria-hidden="true">{fwd}</span></b><span class="meta">{l.desc}</span></a></li>
+      <li><a href={l.href} data-s={l.section}>{sectionPic[l.section] && <Picture src={sectionPic[l.section]!} alt="" formats={["avif"]} fallbackFormat="webp" quality={42} widths={[400, 560, 760]} sizes="(max-width: 640px) 50vw, 300px" loading="lazy" decoding="async" />}<b>{l.title} <span aria-hidden="true">{fwd}</span></b><span class="meta">{l.desc}</span></a></li>
     ))}
   </ul>
 </nav>}
 <style>
   .explore { margin-top: 8px }
-  .explore h2 { margin: 0 0 12px }
-  .explore ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px }
-  .explore a { display: flex; flex-direction: column; gap: 6px; height: 100%; box-sizing: border-box; padding: 16px 18px; border-radius: 18px; background: var(--sand); color: var(--ink); text-decoration: none; border: 1.5px solid transparent; transition: border-color .2s ease }
-  .explore a:hover { border-color: var(--green) }
-  .explore b { font: 800 18px/1.2 var(--font-serif); color: var(--ink) }
-  .explore a:hover b { color: var(--green) }
-  .explore .meta { font-size: 14px }
+  .explore h2 { margin: 0 0 14px; font-size: clamp(30px, 4.4vw, 56px); line-height: .94 }
+  .explore ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px }
+  .explore a { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 230px; height: 100%; box-sizing: border-box; padding: 18px; border-radius: var(--radius); overflow: hidden; background: var(--green-deep); color: #fffdf8; text-decoration: none }
+  .explore a :global(img) { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform .5s ease }
+  .explore a::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(14, 10, 8, .86), rgba(14, 10, 8, .42) 55%, rgba(14, 10, 8, .12)) }
+  .explore a:hover :global(img) { transform: scale(1.05) }
+  .explore b { font: 800 25px/1 var(--font-caps); text-transform: uppercase; text-wrap: balance }
+  .explore .meta { font-size: 13.5px; line-height: 1.4; color: inherit; opacity: .92 }
+  @media (max-width: 640px) { .explore ul { grid-template-columns: 1fr 1fr; gap: 8px } .explore a { min-height: 190px; padding: 13px } .explore b { font-size: 19px } .explore .meta { font-size: 12.5px } }
 </style>

@@ -57,7 +57,8 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    {[...new Set(preload ?? [serifFont, capsFont, bodyFont])].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
+    {/* A page with a header band has no serif text on the first screen: the photo gets that bandwidth. */}
+    {[...new Set(preload ?? (Astro.slots.has("top") ? [capsFont, bodyFont] : [serifFont, capsFont, bodyFont]))].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
@@ -93,7 +94,7 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
   <body class={shell === "site" ? undefined : shell}>
     <a class="skip" href="#main">{T[lang].ui.skip}</a>
     <SiteHeader lang={lang} alt={alt ?? homes} over={shell === "home"} />
-    {shell === "site" ? <main id="main" class="wrap" tabindex="-1"><slot /></main> : <main id="main" tabindex="-1"><slot /></main>}
+    {shell === "site" ? Astro.slots.has("top") ? <main id="main" tabindex="-1"><slot name="top" /><div class="wrap"><slot /></div></main> : <main id="main" class="wrap" tabindex="-1"><slot /></main> : <main id="main" tabindex="-1"><slot /></main>}
     <Footer lang={lang} />
     <Consent lang={lang} />
     <script>

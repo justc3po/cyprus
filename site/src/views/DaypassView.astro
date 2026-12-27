@@ -1,12 +1,19 @@
 ---
-// Hotel day passes: the section's front page (every hotel with its phone price in one table, then cards by town) and
+// Hotel day passes: the section's front page (cards by town with the town buttons, then every phone price in one table) and
 // one page per hotel. Same layout and rules as the restaurant and bike pages: our own text from the facts in
 // src/data/daypass/ and their sources, photos on Instagram only after a click, no ratings. Schema: Hotel (no ratings)
 // with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
 import Explore from "../components/Explore.astro";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
-import SiteBtn from "../components/SiteBtn.astro";
+import AreaNav from "../components/AreaNav.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import AreaHead from "../components/AreaHead.astro";
+import CardCover from "../components/CardCover.astro";
+import Arts from "../components/Arts.astro";
+import { coverOf, hotelArts, pickArts, townPic, sectionPic } from "../lib/covers";
+import { pt } from "../lib/portal";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, BASE, type Lang, urlPortal } from "../lib/climate";
@@ -63,21 +70,16 @@ const chips = (q: typeof HOTELS[number]) => [
 ];
 const foodTown = h && FOOD[lang] ? FOOD_TOWN.get(h.town) : undefined;
 const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
+// A drawing for each hotel without a photo: the same on its card and on its own page.
+const every = towns.flatMap((s) => inDpTown(s)), arts = pickArts(every.map(hotelArts)), art = new Map(every.map((q, i) => [q, { art: arts[i], tone: i % 5 }]));
+const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slug);
 ---
 <Base lang={lang} title={title} description={desc} path={urlDp(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
-  <header class="top">
-    <div>
-      <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
-        <ol>
-          {crumbs.map((q, i) => <li><a href={q.path} aria-current={i === crumbs.length - 1 ? "page" : undefined}>{q.name}</a></li>)}
-        </ol>
-      </nav>
-      {x && <div class="eyebrow">{x.kicker}</div>}
-      <h1>{h1}</h1>
-      <p class="lead">{lead}</p>
-      {h && <div class="topacts"><a class="mapbtn" href={hotelMaps(h)} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>{u.map}</a><SiteBtn site={h.site} lang={lang} />{h.posts.length > 0 && <a class="igjump" href="#photos"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</a>}</div>}
-    </div>
-  </header>
+  {!h && <SectionTop slot="top" lang={lang} tone="aqua" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.dp} alt={pt(lang).alt["daypass-coral-bay-pool"]} jump={{ href: "#tbl-h", label: ix.tableH }} />}
+  {h && x && <SectionTop slot="top" place lang={lang} tone="aqua" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(h)} alt={h.name} art={art.get(h)!.art} arttone={art.get(h)!.tone}>
+    <PlaceActs map={hotelMaps(h)} mapLabel={u.map} site={h.site} lang={lang} photos={h.posts.length ? u.load : undefined} />
+  </SectionTop>}
+  {h && !cover(h) && <Arts only={[art.get(h)!.art]} />}
 
   {h && x ? <>
     <div class="grid2 dp">
@@ -136,6 +138,28 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
       </ul>
     </nav>
   </> : <>
+    <div class="listing">
+    <AreaNav lang={lang} label={ix.townsH} all={urlDp(lang)} total={HOTELS.length} items={towns.map((q) => ({ slug: q, name: townName(q, lang), href: `#area-${q}`, n: inDpTown(q).length }))} />
+    <Arts only={every.filter((q) => !cover(q)).map((q) => art.get(q)!.art)} />
+    {towns.map((g, gi) => (
+      <section class="hub areasec" data-area={g} id={`area-${g}`} aria-labelledby={`h-${g}`}>
+        <AreaHead id={`h-${g}`} title={townName(g, lang)} n={inDpTown(g).length} lang={lang} {...townPic(g)} eager={gi === 0} />
+        <ul class="rlist">
+          {inDpTown(g).map((q) => (
+            <li class="card pad linkcard">
+              <CardCover img={cover(q)} alt={q.name} {...art.get(q)!} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <h3><a href={urlHotel(lang, q)}>{q.name}</a></h3>
+              <p class="ck">{ht(q, lang).kicker}</p>
+              <p class="cd">{ht(q, lang).desc}</p>
+              <p class="chips">{chips(q).map((c, i) => <span class:list={["chip", !i && "price"]}>{c}</span>)}</p>
+              <CardActs mapHref={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    </div>
+
     <section class="card tablecard" aria-labelledby="tbl-h">
       <h2 id="tbl-h">{ix.tableH}</h2>
       <p>{ix.tableNote(v)}</p>
@@ -160,24 +184,6 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
       </div>
     </section>
 
-    <section aria-labelledby="towns-h" class="hub">
-      <h2 id="towns-h">{ix.townsH}</h2>
-      {towns.map((s) => <>
-        <h3 class="townh" id={`town-${s}`}>{townName(s, lang)}</h3>
-        <ul class="rlist">
-          {inDpTown(s).map((q) => (
-            <li class="card pad linkcard">
-              <div class="eyebrow">{ht(q, lang).kicker}</div>
-              <h4><a href={urlHotel(lang, q)}>{q.name}</a></h4>
-              <p>{ht(q, lang).desc}</p>
-              <p class="chips">{chips(q).map((c) => <span class="chip">{c}</span>)}</p>
-              <CardActs mapHref={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
-            </li>
-          ))}
-        </ul>
-      </>)}
-    </section>
-
     <Faq title={ix.faqH} items={faq} />
 
     <section class="card pad prose" aria-labelledby="how-h">
@@ -189,13 +195,6 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
 </Base>
 <style>
   .dp { align-items: start }
-  .top .eyebrow { margin-top: 10px }
-  .mapbtn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 12px 20px; text-decoration: none }
-  .mapbtn:hover { filter: brightness(1.08) }
-  .topacts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px }
-  .topacts .mapbtn { margin-top: 0 }
-  .igjump { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--ink); background: var(--sand); border-radius: 999px; padding: 12px 18px; text-decoration: none }
-  .igjump:hover { filter: brightness(1.04) }
   .photos { scroll-margin-top: calc(var(--hdr) + 24px) }
   .facts { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--hdr) + 8px) }
   .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
@@ -212,25 +211,9 @@ const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
   .dptable td b { font-weight: 700 }
+  .chip.price { color: var(--ink); font-weight: 700; border-color: var(--ink) }
   .dptable th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
-  .townh { font: 800 15px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px }
-  .rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none }
-  .rlist li { display: flex; flex-direction: column; gap: 6px }
-  .rlist h4 { font: 700 21px/1.2 var(--font-display); margin: 0 }
-  .rlist h4 a { color: var(--ink); text-decoration: none } .rlist h4 a:hover { color: var(--accent) }
-  .rlist p { margin: 0; font-size: 14.5px }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
   @media (max-width: 900px) { .facts { position: static } }
 </style>
-<script>
-  // "Show photos" next to the map button: loads the Instagram posts of the photos block below (its own button does the
-  // loading, components/IgPost.astro) and scrolls there. Without JavaScript it is a plain link to the block.
-  document.querySelectorAll<HTMLAnchorElement>(".igjump").forEach((a) => a.addEventListener("click", (e) => {
-    const sec = document.getElementById("photos"), b = sec?.querySelector<HTMLButtonElement>(".ig-all");
-    if (!sec) return;
-    e.preventDefault();
-    if (b && !b.hidden && b.isConnected) b.click();
-    sec.scrollIntoView({ behavior: "smooth", block: "start" });
-  }));
-</script>

@@ -131,7 +131,7 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     const town = p ? nearest(p, DP_TOWNS.filter((s) => inDpTown(s).length), (s) => s) : undefined;
     const hs = town ? inDpTown(town) : HOTELS, min = minPrice(hs), tp = town ? BY_SLUG.get(town) : undefined;
     push(town && tp
-      ? { section: "dp", href: `${urlDp(lang)}#town-${town}`, title: h.explore.dpIn(nm(tp, lang)), desc: [h.counts({ dp: String(hs.length) }), min != null ? h.explore.dpFrom(eur(min, lang)) : ""].filter(Boolean).join(" · "), local: true }
+      ? { section: "dp", href: `${urlDp(lang)}#area-${town}`, title: h.explore.dpIn(nm(tp, lang)), desc: [h.counts({ dp: String(hs.length) }), min != null ? h.explore.dpFrom(eur(min, lang)) : ""].filter(Boolean).join(" · "), local: true }
       : { section: "dp", href: urlDp(lang), title: DP[lang].index.h1, desc: h.entries.daypass.d(F2(HOTELS.length), eur(min ?? 0, lang)), local: false });
   }
   return out;

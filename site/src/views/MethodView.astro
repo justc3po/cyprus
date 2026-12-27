@@ -34,7 +34,7 @@ const dataset = {
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path: urlHome(lang) }, { name: d.crumb, path: urlMethod(lang) }];
 ---
 <Base lang={lang} title={d.seoTitle} description={desc} path={urlMethod(lang)} alt={alts(urlMethod)} jsonld={[breadcrumbLd(Astro.site, crumbs), dataset]}>
-  <PageHead lang={lang} title={d.title} lead={desc} crumbs={[{ href: urlMethod(lang), label: d.crumb }]} noMonths />
+  <PageHead slot="top" tone="sand" lang={lang} title={d.title} lead={desc} crumbs={[{ href: urlMethod(lang), label: d.crumb }]} noMonths />
   <article class="card pad prose" set:html={html} />
   <p class="datalink"><a class="btn green" href={csv} download>{d.dataLink}</a></p>
 </Base>

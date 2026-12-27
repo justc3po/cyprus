@@ -98,6 +98,7 @@ export const portalRo = {
   monthsLead: "Pentru fiecare lună: harta insulei, cele mai calde locuri, marea și la ce să te aștepți.",
   photosH: "Fotografii",
   photosNote: "Fotografii de pe Wikimedia Commons, redimensionate și decupate pentru web.",
+  venuePhotosNote: "Fotografiile de pe cardurile restaurantelor, hotelurilor și ale altor localuri provin de pe site-urile lor proprii; linkul se află pe fiecare card.",
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, stânca Afroditei, pe coasta de sud, lângă Paphos",
     "weather-konnos": "Golful Konnos, lângă Ayia Napa, într-o zi însorită",

@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
+import { weatherPic } from "../lib/covers";
 import YearChart from "../components/YearChart.astro";
 import Locator from "../components/Locator.astro";
 import NowWidget from "../components/NowWidget.astro";
@@ -38,7 +39,7 @@ const cur = new Date().getMonth();
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
 <Base lang={lang} title={seoTitle} description={seoDesc} path={urlPlace(lang, p)} alt={alts((l) => urlPlace(l, p))} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
-  <PageHead lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
+  <PageHead slot="top" pic={weatherPic(p)} lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
     <NowWidget lang={lang} place={p} />
   </PageHead>
   <section class="card pad mpanels" aria-labelledby="mp-h">

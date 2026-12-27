@@ -89,6 +89,7 @@ export const portalFr = {
   monthsLead: "Pour chaque mois : la carte de l'île, les endroits les plus chauds, la mer et à quoi s'attendre.",
   photosH: "Photos",
   photosNote: "Photos de Wikimedia Commons, redimensionnées et recadrées pour le web.",
+  venuePhotosNote: "Les photos des fiches de restaurants, d'hôtels et d'autres établissements proviennent de leurs propres sites ; le lien figure sur chaque fiche.",
   alt: {
     "hero-petra-tou-romiou": "Petra tou Romiou, le rocher d'Aphrodite, sur la côte sud près de Paphos",
     "weather-konnos": "La baie de Konnos près d'Ayia Napa par une journée ensoleillée",
