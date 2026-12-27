@@ -5,6 +5,10 @@
   "cuisine": [
     "Cypriot"
   ],
+  "food": [
+    "cypriot"
+  ],
+  "pick": true,
   "street": "Profiti Ilia, Kalopanagiotis",
   "postcode": "2862",
   "area": "Kalopanagiotis, in the Marathasa valley",
@@ -21,6 +25,13 @@
       "date": "2026-06-26",
       "own": true,
       "reel": false
+    },
+    {
+      "id": "DaVfWUaMnv9",
+      "by": "cypruseats",
+      "date": "2026-07-03",
+      "own": false,
+      "reel": true
     }
   ],
   "sources": [
@@ -112,9 +123,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Tables laid on the terrace, with the valley below."
+        "DaCbXSCNWkf": "Tables laid on the terrace, with the valley below.",
+        "DaVfWUaMnv9": "Milk-fed lamb and the set menu of 13 dishes, in a food blog's reel made with the tavern."
       },
-      "photosText": "The tavern's own photo shows its terrace above the valley.",
+      "photosText": "The tavern's own photo shows its terrace above the valley; a food blog's reel is about the lamb and the set menu.",
       "faq": [
         {
           "q": "How much is the set menu at Morokanella?",
@@ -171,9 +183,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Накрытые столы на террасе, внизу долина."
+        "DaCbXSCNWkf": "Накрытые столы на террасе, внизу долина.",
+        "DaVfWUaMnv9": "Молочный ягнёнок и сет из 13 блюд в ролике фуд-блога, снятом вместе с таверной."
       },
-      "photosText": "Фото самой таверны: терраса над долиной.",
+      "photosText": "Фото самой таверны: терраса над долиной. Ролик фуд-блога рассказывает о ягнёнке и сете.",
       "faq": [
         {
           "q": "Сколько стоит сет-меню в Morokanella?",
@@ -230,9 +243,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Στρωμένα τραπέζια στη βεράντα, με την κοιλάδα από κάτω."
+        "DaCbXSCNWkf": "Στρωμένα τραπέζια στη βεράντα, με την κοιλάδα από κάτω.",
+        "DaVfWUaMnv9": "Αρνάκι γάλακτος και το σταθερό μενού με 13 πιάτα, σε βίντεο food blog μαζί με την ταβέρνα."
       },
-      "photosText": "Η φωτογραφία της ίδιας της ταβέρνας δείχνει τη βεράντα της πάνω από την κοιλάδα.",
+      "photosText": "Η φωτογραφία της ίδιας της ταβέρνας δείχνει τη βεράντα της πάνω από την κοιλάδα· το βίντεο ενός food blog είναι για το αρνάκι και το σταθερό μενού.",
       "faq": [
         {
           "q": "Πόσο κοστίζει το σετ μενού στη Morokanella;",
@@ -289,9 +303,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "שולחנות ערוכים במרפסת, והעמק למטה."
+        "DaCbXSCNWkf": "שולחנות ערוכים במרפסת, והעמק למטה.",
+        "DaVfWUaMnv9": "טלה חלב ותפריט קבוע של 13 מנות, בסרטון של בלוג אוכל שצולם יחד עם הטברנה."
       },
-      "photosText": "התמונה של הטברנה מראה את המרפסת שלה מעל העמק.",
+      "photosText": "התמונה של הטברנה מראה את המרפסת שלה מעל העמק, וסרטון של בלוג אוכל מספר על הטלה ועל התפריט הקבוע.",
       "faq": [
         {
           "q": "כמה עולה התפריט הקבוע ב־Morokanella?",
@@ -348,9 +363,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Nakryte stoły na tarasie, a w dole dolina."
+        "DaCbXSCNWkf": "Nakryte stoły na tarasie, a w dole dolina.",
+        "DaVfWUaMnv9": "Jagnięcina mleczna i zestaw 13 dań w filmie bloga kulinarnego, nagranym razem z tawerną."
       },
-      "photosText": "Zdjęcie samej tawerny pokazuje jej taras nad doliną.",
+      "photosText": "Zdjęcie samej tawerny pokazuje jej taras nad doliną, a film bloga kulinarnego opowiada o jagnięcinie i zestawie dań.",
       "faq": [
         {
           "q": "Ile kosztuje zestaw menu w Morokanelli?",
@@ -407,9 +423,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Gedeckte Tische auf der Terrasse, darunter das Tal."
+        "DaCbXSCNWkf": "Gedeckte Tische auf der Terrasse, darunter das Tal.",
+        "DaVfWUaMnv9": "Milchlamm und das Menü mit 13 Gerichten im Video eines Food-Blogs, gedreht mit der Taverne."
       },
-      "photosText": "Das Foto der Taverne zeigt ihre Terrasse über dem Tal.",
+      "photosText": "Das Foto der Taverne zeigt ihre Terrasse über dem Tal, das Video eines Food-Blogs handelt vom Lamm und vom Menü.",
       "faq": [
         {
           "q": "Was kostet das Menü in der Morokanella?",
@@ -466,9 +483,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Dukade bord på terrassen, med dalen nedanför."
+        "DaCbXSCNWkf": "Dukade bord på terrassen, med dalen nedanför.",
+        "DaVfWUaMnv9": "Dilamm och den fasta menyn med 13 rätter, i en matbloggs video gjord med tavernan."
       },
-      "photosText": "Tavernans egen bild visar terrassen ovanför dalen.",
+      "photosText": "Tavernans egen bild visar terrassen ovanför dalen, och en matbloggs video handlar om lammet och den fasta menyn.",
       "faq": [
         {
           "q": "Vad kostar den fasta menyn på Morokanella?",
@@ -525,9 +543,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Mese pregătite pe terasă, cu valea dedesubt."
+        "DaCbXSCNWkf": "Mese pregătite pe terasă, cu valea dedesubt.",
+        "DaVfWUaMnv9": "Miel de lapte și meniul fix cu 13 feluri, în clipul unui blog culinar făcut împreună cu taverna."
       },
-      "photosText": "Fotografia tavernei arată terasa de deasupra văii.",
+      "photosText": "Fotografia tavernei arată terasa de deasupra văii, iar clipul unui blog culinar e despre miel și meniul fix.",
       "faq": [
         {
           "q": "Cât costă meniul fix la Morokanella?",
@@ -584,9 +603,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Des tables dressées sur la terrasse, avec la vallée en contrebas."
+        "DaCbXSCNWkf": "Des tables dressées sur la terrasse, avec la vallée en contrebas.",
+        "DaVfWUaMnv9": "L'agneau de lait et le menu fixe de 13 plats, dans la vidéo d'un blog culinaire tournée avec la taverne."
       },
-      "photosText": "La photo de la taverne montre sa terrasse au-dessus de la vallée.",
+      "photosText": "La photo de la taverne montre sa terrasse au-dessus de la vallée ; la vidéo d'un blog culinaire parle de l'agneau et du menu fixe.",
       "faq": [
         {
           "q": "Combien coûte le menu fixe chez Morokanella ?",
@@ -643,9 +663,10 @@
         }
       ],
       "posts": {
-        "DaCbXSCNWkf": "Megterített asztalok a teraszon, alattuk a völgy."
+        "DaCbXSCNWkf": "Megterített asztalok a teraszon, alattuk a völgy.",
+        "DaVfWUaMnv9": "Szopós bárány és a 13 fogásos menü egy gasztroblog videóján, amely a tavernával együtt készült."
       },
-      "photosText": "A taverna saját fotója a völgy fölötti teraszt mutatja.",
+      "photosText": "A taverna saját fotója a völgy fölötti teraszt mutatja, egy gasztroblog videója pedig a bárányról és a menüről szól.",
       "faq": [
         {
           "q": "Mennyibe kerül a fix menü a Morokanellában?",

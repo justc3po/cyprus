@@ -3,8 +3,9 @@
 // so crawlers and visitors without JavaScript reach it. On the section's front page, which lists every place grouped by
 // area, a click does not leave the page: it hides the other areas' groups ([data-area] sections). The hash keeps the
 // choice (#area-paphos), so the view can be shared and is still there after going back from a place.
-// `top` adds a second, independent button (restaurants: "Top 10"): on the front page and on an area's page it leaves only
-// the cards with data-rank, best first (#top10, #area-paphos&top10), and the links to the other areas keep it on.
+// `kinds` adds a second row (restaurants: "Editors' choice" and what one can eat): on the front page and on an area's page
+// it leaves only the cards with that word in data-kinds (#food-fish, #area-paphos&food-fish), the numbers on every button
+// follow, and the links to the other areas keep the choice.
 import { fmt, type Lang } from "../lib/climate";
 import { PL } from "../lib/places";
 interface Props {
@@ -14,83 +15,108 @@ interface Props {
   allWord?: Partial<Record<Lang, string>>;
   /** A link at the end of the row to something below the list (the comparison table) or beside it (the rules). */
   jump?: { href: string; label: string };
-  /** The "Top 10" button; `n` is how many such places an area has. */
-  top?: { label: string; n: (slug: string) => number };
+  /** The second row; `n` is how many such places an area has. A starred button is the editors' choice. */
+  kinds?: { label: string; items: { v: string; label: string; star?: true }[]; n: (slug: string, v: string) => number };
 }
-const { lang, label, all, total, current, items, allWord, jump, top } = Astro.props;
+const { lang, label, all, total, current, items, allWord, jump, kinds } = Astro.props;
 const ix = PL[lang].index;
+/** How many places of each kind an area has: the script counts with it, so an area's page knows the other areas too. */
+const table = kinds && Object.fromEntries(items.map((a) => [a.slug, { "": a.n, ...Object.fromEntries(kinds.items.map((k) => [k.v, kinds.n(a.slug, k.v)])) }]));
+const here = (v: string) => (current ? kinds!.n(current, v) : items.reduce((a, q) => a + kinds!.n(q.slug, v), 0));
+const star = '<path d="m12 2.6 2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9Z" fill="currentColor" />';
 ---
-<nav class="areanav card pad" aria-label={ix.filterH} data-live={current ? undefined : ""}>
-  {top && <button type="button" class="fchip ftop" aria-pressed="false"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="m12 2.6 2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9Z" fill="currentColor" /></svg>{top.label}</button>}
-  <span class="flabel">{label}</span>
-  <a class="fchip" href={all} data-to="" aria-current={current ? undefined : "true"}>{allWord?.[lang] ?? ix.all} <small data-top={top && fmt(items.reduce((a, q) => a + top.n(q.slug), 0), lang)}>{fmt(total, lang)}</small></a>
-  {items.map((a) => <a class="fchip" href={a.href} data-to={a.slug} aria-current={current === a.slug ? "true" : undefined}>{a.name} <small data-top={top && fmt(top.n(a.slug), lang)}>{fmt(a.n, lang)}</small></a>)}
-  {jump && <a class="fjump" href={jump.href}>{jump.label}</a>}
+<nav class:list={["areanav card pad", { two: kinds }]} aria-label={ix.filterH} data-live={current ? undefined : ""} data-n={table && JSON.stringify(table)}>
+  <div class="arow">
+    <span class="flabel">{label}</span>
+    <a class="fchip" href={all} data-to="" aria-current={current ? undefined : "true"}>{allWord?.[lang] ?? ix.all} <small>{fmt(total, lang)}</small></a>
+    {items.map((a) => <a class="fchip" href={a.href} data-to={a.slug} aria-current={current === a.slug ? "true" : undefined}>{a.name} <small>{fmt(a.n, lang)}</small></a>)}
+    {jump && <a class="fjump" href={jump.href}>{jump.label}</a>}
+  </div>
+  {kinds && <div class="arow" data-kindrow>
+    <span class="flabel">{kinds.label}</span>
+    <button type="button" class="fchip" data-kind="" aria-pressed="true">{ix.all} <small>{fmt(current ? items.find((a) => a.slug === current)!.n : total, lang)}</small></button>
+    {kinds.items.map((k) => <button type="button" class:list={["fchip", { fstar: k.star }]} data-kind={k.v} aria-pressed="false">{k.star && <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" set:html={star} />}{k.label} <small>{fmt(here(k.v), lang)}</small></button>)}
+  </div>}
 </nav>
+{kinds && <noscript><style>[data-kindrow] { display: none !important }</style></noscript>}
 <style>
   /* A dark bar that stays under the site header while the list scrolls. One row: on narrow screens it slides sideways. */
-  .areanav { display: flex; gap: 8px; align-items: center; padding: 12px 16px; background: var(--green-deep); color: var(--green-ink); position: sticky; top: calc(var(--hdr) - 1px); z-index: 5; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; scroll-padding-inline: 16px }
-  .areanav::-webkit-scrollbar { display: none }
-  .areanav > * { flex: none }
+  .areanav { display: flex; flex-direction: column; gap: 8px; padding: 12px 16px; background: var(--green-deep); color: var(--green-ink); position: sticky; top: calc(var(--hdr) - 1px); z-index: 5 }
+  .arow { display: flex; gap: 8px; align-items: center; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; scroll-padding-inline: 16px }
+  .arow::-webkit-scrollbar { display: none }
+  .arow > * { flex: none }
+  .two .flabel { min-width: 62px }
   .flabel { font: 800 12.5px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; opacity: .75; margin-inline-end: 4px }
   .fchip { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; font: 600 14.5px/1 var(--font-body); color: inherit; background: transparent; border: 1.5px solid rgba(247, 243, 234, .32); border-radius: 999px; padding: 0 15px; text-decoration: none; white-space: nowrap }
   .fchip:hover { border-color: var(--sun) }
   .fchip small { font-size: 12.5px; opacity: .75 }
-  .fchip[aria-current="true"], .ftop[aria-pressed="true"] { background: var(--sun); border-color: var(--sun); color: var(--ink) }
+  .fchip[aria-current="true"], .fchip[aria-pressed="true"] { background: var(--sun); border-color: var(--sun); color: var(--ink) }
   .fchip:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px }
-  button.fchip { cursor: pointer } .ftop { font-weight: 700; margin-inline-end: 6px } .ftop svg { flex: none; color: var(--sun) }
-  .ftop[aria-pressed="true"] svg { color: var(--ink) }
+  button.fchip { cursor: pointer } .fchip[data-none] { opacity: .5 }
+  .fstar { font-weight: 700 } .fstar svg { flex: none; color: var(--sun) } .fstar[aria-pressed="true"] svg { color: var(--ink) }
   .fjump { margin-inline-start: auto; font: 600 14.5px/1.3 var(--font-body); color: var(--sun); padding: 8px 4px; white-space: nowrap }
   :global(.areasec) { scroll-margin-top: calc(var(--hdr) + 84px) }
   :global(.areasec > h2:not(.sr-only)) { margin: 4px 0 14px }
-  @media (max-width: 700px) { .areanav { margin-inline: -16px; border-radius: 0; padding-block: 10px } .flabel { display: none } }
+  :global(.listing:has(.two) .areasec) { scroll-margin-top: calc(var(--hdr) + 132px) }
+  /* On a phone only the area row stays under the site header; the kinds row scrolls away above it. */
+  @media (max-width: 700px) {
+    .areanav { margin-inline: -16px; border-radius: 0; padding-block: 10px } .flabel { display: none }
+    .two { flex-direction: column-reverse; top: calc(var(--hdr) - 49px) }
+    :global(.listing:has(.two) .areasec) { scroll-margin-top: calc(var(--hdr) + 84px) }
+  }
 </style>
 <script>
   const nav = document.querySelector<HTMLElement>(".areanav");
   const groups = [...document.querySelectorAll<HTMLElement>("section[data-area]")];
-  const topBtn = nav?.querySelector<HTMLButtonElement>(".ftop");
-  // On an area's own page the area buttons stay links; only the front page filters in place.
+  // On an area's own page the area buttons stay links; only the front page filters in place. The kinds work on both.
   const live = !!nav && "live" in nav.dataset;
-  if (nav && groups.length && (live || topBtn)) {
-    const chips = [...nav.querySelectorAll<HTMLAnchorElement>("a[data-to]")];
-    const hrefs = chips.map((c) => c.href), counts = chips.map((c) => c.querySelector("small")!), total = counts.map((n) => n.textContent);
-    const lists = topBtn ? groups.map((g) => g.querySelector("ul")!).map((ul) => ({ ul, li: [...ul.children] as HTMLElement[] })) : [];
-    const circles = groups.map((g) => g.querySelector<HTMLElement>("[data-count]")), all = circles.map((b) => b?.textContent ?? "");
-    const note = document.querySelector<HTMLElement>("[data-topnote]");
-    let area = "", top = false;
+  const table: Record<string, Record<string, number>> | null = nav?.dataset.n ? JSON.parse(nav.dataset.n) : null;
+  if (nav && groups.length && (live || table)) {
+    const chips = [...nav.querySelectorAll<HTMLAnchorElement>("a[data-to]")], kindBtns = [...nav.querySelectorAll<HTMLButtonElement>("[data-kind]")];
+    const hrefs = chips.map((c) => c.href), nf = new Intl.NumberFormat(document.documentElement.lang);
+    const cards = groups.map((g) => [...g.querySelectorAll<HTMLElement>("[data-kinds]")]), circles = groups.map((g) => g.querySelector<HTMLElement>("[data-count]"));
+    const none = document.querySelector<HTMLElement>("[data-nothing]");
+    let area = "", kind = "";
+    /** Places in an area ("" is the whole island) of a kind ("" is any). */
+    const n = (a: string, k: string) => (a ? table![a]?.[k] ?? 0 : Object.values(table!).reduce((s, q) => s + (q[k] ?? 0), 0));
+    const num = (b: HTMLElement, v: number) => { b.querySelector("small")!.textContent = nf.format(v); b.toggleAttribute("data-none", !v); };
     const show = () => {
-      for (const g of groups) g.hidden = !!area && g.dataset.area !== area;
       if (live) for (const c of chips) if (c.dataset.to === area) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
-      if (!topBtn) return;
-      topBtn.setAttribute("aria-pressed", String(top));
-      if (note) note.hidden = !top;
-      chips.forEach((c, i) => { c.href = hrefs[i] + (top ? "#top10" : ""); counts[i].textContent = top ? counts[i].dataset.top! : total[i]; });
-      circles.forEach((b, i) => { if (b) b.textContent = top ? chips.find((c) => c.dataset.to === groups[i].dataset.area)?.querySelector("small")?.dataset.top ?? all[i] : all[i]; });
-      for (const { ul, li } of lists) {
-        for (const c of li) c.hidden = top && !c.dataset.rank;
-        ul.append(...(top ? [...li].sort((a, b) => +(a.dataset.rank ?? 99) - +(b.dataset.rank ?? 99)) : li));
-      }
+      groups.forEach((g, i) => {
+        let k = 0;
+        for (const c of cards[i]) { const on = !kind || c.dataset.kinds!.split(" ").includes(kind); c.hidden = !on; if (on) k++; }
+        g.hidden = (!!area && g.dataset.area !== area) || (live && !!kind && !k);
+        if (table && circles[i]) circles[i]!.textContent = nf.format(k);
+      });
+      if (none) none.hidden = groups.some((g, i) => !g.hidden && (!kind || cards[i].some((c) => !c.hidden)));
+      if (!table) return;
+      const at = live ? area : groups[0].dataset.area!;
+      for (const b of kindBtns) { b.setAttribute("aria-pressed", String(b.dataset.kind === kind)); num(b, n(at, b.dataset.kind!)); }
+      chips.forEach((c, i) => { c.href = hrefs[i] + (kind ? `#food-${kind}` : ""); num(c, n(c.dataset.to!, kind)); });
     };
-    const change = () => {
+    const change = (b: HTMLElement) => {
       show();
-      nav.querySelector<HTMLElement>('a[aria-current="true"]')?.scrollIntoView({ inline: "center", block: "nearest" });
-      const hash = [area && `area-${area}`, top && "top10"].filter(Boolean).join("&");
+      b.scrollIntoView({ inline: "center", block: "nearest" });
+      const hash = [area && `area-${area}`, kind && `food-${kind}`].filter(Boolean).join("&");
       history.replaceState(null, "", hash ? `#${hash}` : location.pathname + location.search);
       // Chosen from the middle of a long list: go to the start of what is left, just under the buttons.
-      const y = groups.find((g) => !g.hidden)!.getBoundingClientRect().top, end = nav.getBoundingClientRect().bottom;
-      if (y < end) scrollBy({ top: y - end - 12 });
+      const y = groups.find((g) => !g.hidden)?.getBoundingClientRect().top, end = nav.getBoundingClientRect().bottom;
+      if (y != null && y < end) scrollBy({ top: y - end - 12 });
     };
-    if (live) nav.addEventListener("click", (e) => {
-      const c = (e.target as HTMLElement).closest<HTMLAnchorElement>("a[data-to]");
-      if (!c || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
-      area = c.dataset.to!;
-      change();
+    nav.addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>("a[data-to], [data-kind]");
+      if (!b || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if ("kind" in b.dataset) kind = b.dataset.kind === kind ? "" : b.dataset.kind!;
+      else if (live) { e.preventDefault(); area = b.dataset.to!; }
+      else return;
+      change(b);
     });
-    topBtn?.addEventListener("click", () => { top = !top; change(); });
-    const parts = location.hash.slice(1).split("&"), to = parts.find((q) => q.startsWith("area-"))?.slice(5);
-    if (live && to && groups.some((g) => g.dataset.area === to)) area = to;
-    top = !!topBtn && parts.includes("top10");
-    if (area || top) show();
+    const read = () => {
+      const parts = location.hash.slice(1).split("&"), to = parts.find((q) => q.startsWith("area-"))?.slice(5), k = parts.find((q) => q.startsWith("food-"))?.slice(5);
+      if (live && to && groups.some((g) => g.dataset.area === to)) area = to;
+      if (k && kindBtns.some((b) => b.dataset.kind === k)) kind = k;
+      if (area || kind) { show(); nav.querySelector<HTMLElement>('[data-kindrow] [aria-pressed="true"]')?.scrollIntoView({ inline: "center", block: "nearest" }); }
+    };
+    read();
   }
 </script>

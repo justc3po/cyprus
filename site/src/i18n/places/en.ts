@@ -164,7 +164,7 @@ export const placesEn = {
       find: ["Shells of different turtle species", "A model of the beach at Lara", "Films and games for children", "A small gift shop"],
       tip: "Open Monday to Saturday. From November to February 09:00–14:00; in March and April 10:00–16:00, Saturday 09:30–14:00; from May to October 10:00–14:00 and 15:00–17:30, Saturday 09:30–14:30. We found no ticket price, so ask by phone: +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Blue Lagoon, Akamas",
@@ -244,8 +244,8 @@ export const placesEn = {
       desc: "White chalk cliffs on both sides of Pissouri Bay, about 30 km west of Limassol; aspro means white. West of the bay the Asprorotsos headland drops to small sandy coves, and falcons hunt along the cliffs.",
       find: ["Cliff-top paths with views over the bay", "Pissouri beach: sand and pebbles, Blue Flag, lifeguards from April to October", "Small coves under the cliffs", "Pissouri village on the hill, 3 km away"],
       tip: "A signed path, the Blue Route, runs from Pissouri village along the cliffs to the bay, but some arrows are missing. It is stony, in places right beside the drop, with no shade or water.",
-      photos: "Two videos along the white cliffs, one of them from the air.",
-      posts: { "DQUtWA2Cqcr": "The white cliffs from the air, by @boramarkovicphotography", "CpCOuhDALcn": "The Cape Aspro cliffs, filmed by @lukasz_topa and posted by @myamazingcyprus" },
+      photos: "Three videos along the white cliffs, one of them from the air.",
+      posts: { "De14nHXpYgM": "Sunset on the edge of the white cliffs, by @estella.ch_", "DQUtWA2Cqcr": "The white cliffs from the air, by @boramarkovicphotography", "CpCOuhDALcn": "The Cape Aspro cliffs, filmed by @lukasz_topa and posted by @myamazingcyprus" },
     },
     "akrotiri-salt-lake": {
       name: "Akrotiri Salt Lake",
@@ -523,8 +523,8 @@ export const placesEn = {
       desc: "A 5-star hotel at Neo Chorio, five minutes by car from Latchi harbour. White houses stand on a slope above Chrysochou Bay, around a square with its own chapel. The family that owns Thanos Hotels opened it in 1998 and finished redoing 76 of its rooms, suites and residences in 2026.",
       find: ["Two outdoor pools above the bay", "The Thalassa Spa, with a Roman-style indoor pool and seawater", "Tennis, padel and squash", "Akamas trails and the Baths of Aphrodite close by"],
       tip: "The hotel works by season and should open again around 19 March 2027. If you are not staying, you can join the spa by the month; the prices are on our page about it.",
-      photos: "A short video from the hotel and an aerial photo of the Akamas coast.",
-      posts: { DghVBazMiTc: "White houses and the sea at Anassa, by @travelseenofficial", DgzP97PhOBx: "The Akamas coast from above, by @anassa_resort" },
+      photos: "Two short videos from the hotel and an aerial photo of the Akamas coast.",
+      posts: { "DZmlu6JN_r5": "The hotel terrace above the bay before sunset, by @cypruslikealocal", DghVBazMiTc: "White houses and the sea at Anassa, by @travelseenofficial", DgzP97PhOBx: "The Akamas coast from above, by @anassa_resort" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -595,8 +595,8 @@ export const placesEn = {
       desc: "A working convent in the foothills of Troodos. Legend says that an emir built it after his blind daughter washed her eyes in a spring here and could see. The old church stands next to a new complex, and from the yard you look down to the sea.",
       find: ["The old church with a carved icon screen of the 17th century", "The holy spring", "A bookshop and a garden with fruit trees", "A view of the hills and the coast"],
       tip: "The hours we found are 08:00–13:00 and 16:00–19:00, all day on Sunday, closed on Friday. They come from an old page of the village, so call first: +357 25 542035. Cover your shoulders and knees.",
-      photos: "A post with seven places in the mountains; the convent is on the second photo.",
-      posts: { "DYESm2lAnzz": "Seven mountain places, the convent among them, by @benvanleng" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "St Raphael Resort beach",
@@ -838,8 +838,8 @@ export const placesEn = {
       desc: "A small village about 800 metres up, between Pedoulas and Kalopanayiotis. Its church, Panagia tou Moutoulla, is one of the ten painted churches of Troodos on the UNESCO list, and an inscription says when it was painted: 1280. The village is also known for wooden troughs for kneading bread.",
       find: ["The painted church of Panagia tou Moutoulla", "The large church of Agia Paraskevi in the middle of the village", "Stone lanes above a green valley", "Pedoulas and Kalopanayiotis a few minutes away"],
       tip: "The church is free but locked. Call the keeper before you come: +357 97 733480. It is closed on Mondays. From Troodos Square it is about 20 minutes by car.",
-      photos: "Two reels of the village and a post with seven places in the mountains.",
-      posts: { "Dejb1P4og4l": "Things to do in Moutoullas, by @my_mountain_cyprus", "DdmVIy4tGrI": "The village in the valley, by @cyprusmomentss", "DYESm2lAnzz": "Seven mountain places, the village among them, by @benvanleng" },
+      photos: "Two reels of the village.",
+      posts: { "Dejb1P4og4l": "Things to do in Moutoullas, by @my_mountain_cyprus", "DdmVIy4tGrI": "The village in the valley, by @cyprusmomentss" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

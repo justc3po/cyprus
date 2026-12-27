@@ -143,7 +143,7 @@ export const placesFr = {
       find: ["Des carapaces de différentes espèces de tortues", "Une maquette de la plage de Lara", "Des films et des jeux pour les enfants", "Une petite boutique de souvenirs"],
       tip: "Ouvert du lundi au samedi. De novembre à février, de 9h à 14h ; en mars et avril, de 10h à 16h, le samedi de 9h30 à 14h ; de mai à octobre, de 10h à 14h et de 15h à 17h30, le samedi de 9h30 à 14h30. Nous n'avons trouvé aucun prix d'entrée : demandez par téléphone au +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Lagon bleu, Akamas",
@@ -223,8 +223,8 @@ export const placesFr = {
       desc: "Des falaises de craie blanche de part et d'autre de la baie de Pissouri, à environ 30 km à l'ouest de Limassol ; aspro signifie blanc. À l'ouest de la baie, le promontoire d'Asprorotsos descend vers de petites criques de sable, et des faucons chassent le long des falaises.",
       find: ["Des sentiers en haut des falaises avec vue sur la baie", "La plage de Pissouri : sable et galets, Pavillon bleu, sauveteurs d'avril à octobre", "De petites criques au pied des falaises", "Le village de Pissouri sur la colline, à 3 km"],
       tip: "Un sentier fléché, la Blue Route, va du village de Pissouri à la baie en longeant les falaises, mais certaines flèches manquent. Il est caillouteux et passe par endroits juste au bord du vide, sans ombre ni eau.",
-      photos: "Deux vidéos le long des falaises blanches, dont une filmée du ciel.",
-      posts: { "DQUtWA2Cqcr": "Les falaises blanches vues du ciel, par @boramarkovicphotography", "CpCOuhDALcn": "Les falaises du cap Aspro, filmées par @lukasz_topa et publiées par @myamazingcyprus" },
+      photos: "Trois vidéos le long des falaises blanches, dont une filmée du ciel.",
+      posts: { "De14nHXpYgM": "Coucher de soleil au bord des falaises blanches, par @estella.ch_", "DQUtWA2Cqcr": "Les falaises blanches vues du ciel, par @boramarkovicphotography", "CpCOuhDALcn": "Les falaises du cap Aspro, filmées par @lukasz_topa et publiées par @myamazingcyprus" },
     },
     "akrotiri-salt-lake": {
       name: "Lac salé d'Akrotiri",
@@ -502,8 +502,8 @@ export const placesFr = {
       desc: "Un hôtel 5 étoiles à Neo Chorio, à cinq minutes en voiture du port de Latchi. Ses maisons blanches s'étagent sur une pente au-dessus de la baie de Chrysochou, autour d'une place avec sa propre chapelle. La famille propriétaire de Thanos Hotels l'a ouvert en 1998 et a fini de refaire 76 de ses chambres, suites et résidences en 2026.",
       find: ["Deux piscines extérieures au-dessus de la baie", "Le Thalassa Spa, avec une piscine couverte de style romain et de l'eau de mer", "Du tennis, du padel et du squash", "Les sentiers de l'Akamas et les Bains d'Aphrodite tout proches"],
       tip: "L'hôtel fonctionne par saison et devrait rouvrir vers le 19 mars 2027. Sans y loger, vous pouvez prendre un abonnement au mois au spa ; les prix sont sur notre page consacrée à ce spa.",
-      photos: "Une courte vidéo de l'hôtel et une photo aérienne de la côte de l'Akamas.",
-      posts: { DghVBazMiTc: "Les maisons blanches et la mer à l'Anassa, par @travelseenofficial", DgzP97PhOBx: "La côte de l'Akamas vue du ciel, par @anassa_resort" },
+      photos: "Deux courtes vidéos de l'hôtel et une photo aérienne de la côte de l'Akamas.",
+      posts: { "DZmlu6JN_r5": "La terrasse de l'hôtel au-dessus de la baie avant le coucher du soleil, par @cypruslikealocal", DghVBazMiTc: "Les maisons blanches et la mer à l'Anassa, par @travelseenofficial", DgzP97PhOBx: "La côte de l'Akamas vue du ciel, par @anassa_resort" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -574,8 +574,8 @@ export const placesFr = {
       desc: "Un monastère de femmes en activité, au pied du Troodos. Selon la légende, un émir l'a fait construire après que sa fille aveugle s'est lavé les yeux à une source et s'est mise à voir. La vieille église voisine avec un nouvel ensemble de bâtiments, et de la cour on voit jusqu'à la mer.",
       find: ["La vieille église et son iconostase sculptée du XVIIe siècle", "La source sacrée", "Une librairie et un jardin d'arbres fruitiers", "Une vue sur les collines et la côte"],
       tip: "Les horaires que nous avons trouvés sont de 8h à 13h et de 16h à 19h, toute la journée le dimanche, fermé le vendredi. Ils viennent d'une page ancienne du village : appelez d'abord au +357 25 542035. Couvrez-vous les épaules et les genoux.",
-      photos: "Une publication avec sept lieux de montagne ; le monastère est sur la deuxième photo.",
-      posts: { "DYESm2lAnzz": "Sept lieux de montagne, dont le monastère, par @benvanleng" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "Plage du St Raphael Resort",
@@ -817,8 +817,8 @@ export const placesFr = {
       desc: "Un petit village à environ 800 mètres d'altitude, entre Pedoulas et Kalopanayiotis. Son église, Panagia tou Moutoulla, est l'une des dix églises peintes du Troodos inscrites au patrimoine de l'UNESCO, et une inscription donne la date des peintures : 1280. Le village est aussi connu pour ses auges en bois, où l'on pétrissait le pain.",
       find: ["L'église peinte de Panagia tou Moutoulla", "La grande église d'Agia Paraskevi, au milieu du village", "Des ruelles de pierre au-dessus d'une vallée verte", "Pedoulas et Kalopanayiotis à quelques minutes"],
       tip: "L'église est gratuite mais fermée à clé. Avant de venir, appelez la personne qui en a la garde : +357 97 733480. Elle est fermée le lundi. Depuis la place de Troodos, il faut environ 20 minutes en voiture.",
-      photos: "Deux reels du village et une publication avec sept lieux de montagne.",
-      posts: { "Dejb1P4og4l": "Que faire à Moutoullas, par @my_mountain_cyprus", "DdmVIy4tGrI": "Le village dans la vallée, par @cyprusmomentss", "DYESm2lAnzz": "Sept lieux de montagne, dont le village, par @benvanleng" },
+      photos: "Deux reels du village.",
+      posts: { "Dejb1P4og4l": "Que faire à Moutoullas, par @my_mountain_cyprus", "DdmVIy4tGrI": "Le village dans la vallée, par @cyprusmomentss" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

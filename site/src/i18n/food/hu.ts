@@ -19,12 +19,12 @@ export const foodHu = {
       "Sok tengerparti vendéglátóhely télre bezár. Ezt minden oldalon jelezzük, az utolsó ellenőrzés dátumával együtt.",
     ],
   },
-  top: {
-    label: "Top 10",
-    note: (d: S) => `Városonként legfeljebb tíz étterem: a legmagasabb értékelések a Google Térképen (${d}) azok közül, amelyekhez itt Instagram-fotók is vannak.`,
-    fact: (d: S) => `a Google Térkép értékelései alapján, ${d}`,
-    how: (d: S, n: S) => `A „Top 10” jelölést városonként legfeljebb tíz étterem kapja. Azokat a helyeket nézzük, amelyeknek az oldalán vannak Instagram-fotók, és legalább ${n} véleményük van a Google Térképen, majd kiválasztjuk azokat, amelyeknek ott a legmagasabb volt az értékelésük (${d}). Az értékeléseket a Google Térkép felhasználói adják, nem mi, és idővel változnak.`,
+  pick: {
+    label: "A szerkesztőség választása",
+    how: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból, a Check In Cyprus díjazottjai közül és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem értékelés, és mi magunk nem ettünk ezeken a helyeken.",
   },
+  kindsH: "Konyha",
+  kinds: { cypriot: "Hagyományos ciprusi", fish: "Hal és tenger gyümölcsei", breakfast: "Reggeli és brunch", modern: "Modern konyha", meat: "Hús és grill", italian: "Olasz", asian: "Ázsiai", world: "A világ konyhái", bar: "Bárok" },
   ui: {
     factsH: "Röviden",
     since: "Alapítva",

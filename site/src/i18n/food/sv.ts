@@ -19,12 +19,12 @@ export const foodSv = {
       "Många ställen vid havet stänger över vintern. Det anger vi på varje sida, tillsammans med datumet då vi senast kontrollerade.",
     ],
   },
-  top: {
-    label: "Topp 10",
-    note: (d: S) => `Upp till tio restauranger per ort: de högsta betygen på Google Maps den ${d} bland ställen som har Instagrambilder här på sajten.`,
-    fact: (d: S) => `efter betyg på Google Maps, ${d}`,
-    how: (d: S, n: S) => `Märket ”Topp 10” går till upp till tio restauranger per ort. Vi utgår från ställen som har Instagrambilder på sin sida och minst ${n} recensioner på Google Maps, och väljer dem som hade högst betyg där den ${d}. Betygen kommer från användarna av Google Maps, inte från oss, och de ändras med tiden.`,
+  pick: {
+    label: "Redaktionens val",
+    how: "Märket ”Redaktionens val” går till ställen som vi har valt ur listor från matbloggare på Cypern, ur Check In Cyprus utmärkelser och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte ätit där själva.",
   },
+  kindsH: "Kök",
+  kinds: { cypriot: "Traditionellt cypriotiskt", fish: "Fisk och skaldjur", breakfast: "Frukost och brunch", modern: "Modernt kök", meat: "Kött och grill", italian: "Italienskt", asian: "Asiatiskt", world: "Världens kök", bar: "Barer" },
   ui: {
     factsH: "I korthet",
     since: "Sedan",

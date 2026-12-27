@@ -154,7 +154,7 @@ export const placesPl = {
       find: ["Pancerze różnych gatunków żółwi", "Model plaży Lara", "Filmy i gry dla dzieci", "Mały sklep z pamiątkami"],
       tip: "Otwarte od poniedziałku do soboty. Od listopada do lutego 9:00–14:00; w marcu i kwietniu 10:00–16:00, w sobotę 9:30–14:00; od maja do października 10:00–14:00 i 15:00–17:30, w sobotę 9:30–14:30. Ceny biletu nie znaleźliśmy, więc zapytaj telefonicznie: +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Błękitna Laguna, Akamas",
@@ -234,8 +234,8 @@ export const placesPl = {
       desc: "Białe kredowe klify po obu stronach zatoki Pissouri, około 30 km na zachód od Limassolu; aspro znaczy biały. Na zachód od zatoki cypel Asprorotsos opada ku małym piaszczystym zatoczkom, a wzdłuż klifów polują sokoły.",
       find: ["Ścieżki na szczycie klifów z widokiem na zatokę", "Plaża Pissouri: piasek i kamyki, Błękitna Flaga, ratownicy od kwietnia do października", "Małe zatoczki pod klifami", "Wioska Pissouri na wzgórzu, 3 km dalej"],
       tip: "Oznakowana ścieżka, Blue Route, prowadzi z wioski Pissouri wzdłuż klifów do zatoki, ale części strzałek brakuje. Jest kamienista, miejscami biegnie tuż nad przepaścią, bez cienia i wody.",
-      photos: "Dwa filmy wzdłuż białych klifów, jeden z nich z powietrza.",
-      posts: { "DQUtWA2Cqcr": "Białe klify z lotu ptaka – @boramarkovicphotography", "CpCOuhDALcn": "Klify przylądka Aspro, nagrał @lukasz_topa, opublikował @myamazingcyprus" },
+      photos: "Trzy filmy wzdłuż białych klifów, jeden z nich z powietrza.",
+      posts: { "De14nHXpYgM": "Zachód słońca na skraju białych klifów – @estella.ch_", "DQUtWA2Cqcr": "Białe klify z lotu ptaka – @boramarkovicphotography", "CpCOuhDALcn": "Klify przylądka Aspro, nagrał @lukasz_topa, opublikował @myamazingcyprus" },
     },
     "akrotiri-salt-lake": {
       name: "Słone jezioro Akrotiri",
@@ -513,8 +513,8 @@ export const placesPl = {
       desc: "5-gwiazdkowy hotel w Neo Chorio, pięć minut samochodem od portu w Latchi. Białe domy stoją na zboczu nad zatoką Chrysochou, wokół placu z własną kaplicą. Rodzina, do której należą Thanos Hotels, otworzyła go w 1998 roku, a w 2026 skończyła odnawiać 76 pokoi, apartamentów i rezydencji.",
       find: ["Dwa baseny zewnętrzne nad zatoką", "Thalassa Spa z krytym basenem w stylu rzymskim i wodą morską", "Tenis, padel i squash", "Szlaki Akamas i Łaźnie Afrodyty w pobliżu"],
       tip: "Hotel działa sezonowo i powinien otworzyć się ponownie około 19 marca 2027 roku. Osoby spoza hotelu mogą wykupić miesięczne członkostwo w spa; ceny są na naszej stronie o tym spa.",
-      photos: "Krótki film z hotelu i zdjęcie wybrzeża Akamas z lotu ptaka.",
-      posts: { DghVBazMiTc: "Białe domy i morze w hotelu Anassa – @travelseenofficial", DgzP97PhOBx: "Wybrzeże Akamas z góry – @anassa_resort" },
+      photos: "Dwa krótkie filmy z hotelu i zdjęcie wybrzeża Akamas z lotu ptaka.",
+      posts: { "DZmlu6JN_r5": "Taras hotelu nad zatoką przed zachodem słońca – @cypruslikealocal", DghVBazMiTc: "Białe domy i morze w hotelu Anassa – @travelseenofficial", DgzP97PhOBx: "Wybrzeże Akamas z góry – @anassa_resort" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -585,8 +585,8 @@ export const placesPl = {
       desc: "Czynny klasztor żeński na pogórzu Troodos. Według legendy zbudował go emir, gdy jego niewidoma córka przemyła oczy w tutejszym źródle i zaczęła widzieć. Stary kościół stoi obok nowego zespołu budynków, a z dziedzińca widać w dole morze.",
       find: ["Stary kościół z rzeźbionym ikonostasem z XVII wieku", "Święte źródło", "Księgarnia i ogród z drzewami owocowymi", "Widok na wzgórza i wybrzeże"],
       tip: "Znaleźliśmy godziny 8:00–13:00 i 16:00–19:00, w niedzielę przez cały dzień, w piątek zamknięte. Pochodzą ze starej strony wioski, więc najpierw zadzwoń: +357 25 542035. Zakryj ramiona i kolana.",
-      photos: "Post z siedmioma miejscami w górach; klasztor jest na drugim zdjęciu.",
-      posts: { "DYESm2lAnzz": "Siedem miejsc w górach, wśród nich klasztor – @benvanleng" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "Plaża St Raphael Resort",
@@ -828,8 +828,8 @@ export const placesPl = {
       desc: "Mała wioska na wysokości około 800 metrów, między Pedoulas a Kalopanayiotis. Jej kościół, Panagia tou Moutoulla, jest jednym z dziesięciu malowanych kościołów Troodos z listy UNESCO, a inskrypcja mówi, kiedy powstały malowidła: w 1280 roku. Wioska słynie też z drewnianych niecek do wyrabiania chleba.",
       find: ["Malowany kościół Panagia tou Moutoulla", "Duży kościół Agia Paraskevi w środku wioski", "Kamienne uliczki nad zieloną doliną", "Pedoulas i Kalopanayiotis kilka minut dalej"],
       tip: "Wstęp do kościoła jest bezpłatny, ale drzwi są zamknięte na klucz. Zadzwoń po klucz przed przyjazdem: +357 97 733480. W poniedziałki jest zamknięty. Z placu Troodos jedzie się samochodem około 20 minut.",
-      photos: "Dwie rolki z wioski i post z siedmioma miejscami w górach.",
-      posts: { "Dejb1P4og4l": "Co robić w Moutoullas – @my_mountain_cyprus", "DdmVIy4tGrI": "Wioska w dolinie – @cyprusmomentss", "DYESm2lAnzz": "Siedem miejsc w górach, wśród nich wioska – @benvanleng" },
+      photos: "Dwie rolki z wioski.",
+      posts: { "Dejb1P4og4l": "Co robić w Moutoullas – @my_mountain_cyprus", "DdmVIy4tGrI": "Wioska w dolinie – @cyprusmomentss" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

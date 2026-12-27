@@ -11,9 +11,9 @@ import { fit } from "../lib/fit";
 interface Props {
   lang: Lang; tone: string; title: string; lead?: string; crumbs: { name: string; path: string }[]; kicker?: string;
   img?: ImageMetadata; alt?: string; pos?: string; jump?: { href: string; label: string };
-  place?: boolean; /** weather and service pages: a lower band, a smaller title */ low?: boolean; cover?: Cover; art?: string; arttone?: number; mark?: string; marktype?: "top" | "insta";
+  place?: boolean; /** weather and service pages: a lower band, a smaller title */ low?: boolean; cover?: Cover; art?: string; arttone?: number; /** marks above the lead: editors' choice (a star), Instagram place (a camera) */ mark?: string; insta?: string;
 }
-const { lang, tone, title, lead, crumbs, kicker, img, alt = "", pos, jump, place, low, cover, art, arttone = 0, mark, marktype = "top" } = Astro.props;
+const { lang, tone, title, lead, crumbs, kicker, img, alt = "", pos, jump, place, low, cover, art, arttone = 0, mark, insta } = Astro.props;
 const t = T[lang];
 ---
 <header class:list={["stop", { place, low, bare: !cover && !img && !art }]} data-tone={tone}>
@@ -31,7 +31,7 @@ const t = T[lang];
       {jump && <a class="sjump" href={jump.href}><span>{jump.label}</span><svg viewBox="0 0 44 14" width="44" height="14" aria-hidden="true"><path d="M1 7h41M36 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>}
     </div>
     <div class="slead">
-      {mark && <span class:list={["smark", marktype]}>{mark}</span>}
+      {mark && <span class="smark">{mark}</span>}{insta && <span class="smark insta">{insta}</span>}
       {kicker && <p class="skick">{kicker}</p>}
       {lead && <p class="lead">{lead}</p>}
       <slot />
@@ -67,7 +67,7 @@ const t = T[lang];
   .stop .slead { margin-top: 16px }
   .stop .lead { font-size: 17.5px; color: inherit; opacity: 1; margin: 0 }
   .skick { font: 700 17px/1.35 var(--font-body); margin: 0 0 8px }
-  .smark { display: inline-flex; align-items: center; gap: 5px; font: 800 13px/1 var(--font-caps); letter-spacing: .05em; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 6px 9px; margin-bottom: 10px }
+  .smark { display: inline-flex; align-items: center; gap: 5px; font: 800 13px/1 var(--font-caps); letter-spacing: .05em; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 6px 9px; margin-block-end: 10px; margin-inline-end: 6px }
   .smark::before { content: ""; width: 11px; height: 11px; background: currentColor; clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) }
   .smark.insta::before { width: 14px; height: 14px; clip-path: none; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M8.6 4h6.8l1.7 2.6H20a2.5 2.5 0 0 1 2.5 2.5v8.4A2.5 2.5 0 0 1 20 20H4a2.5 2.5 0 0 1-2.5-2.5V9.1A2.5 2.5 0 0 1 4 6.6h2.9ZM12 8.7a4.3 4.3 0 1 0 0 8.6 4.3 4.3 0 0 0 0-8.6Z'/%3E%3C/svg%3E") center / contain no-repeat }
   .spic { position: absolute; z-index: -1; inset-block: 0 6px; inset-inline: 53% 0; clip-path: ellipse(100% 150% at 100% 30%); background: var(--a) }

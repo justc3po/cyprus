@@ -146,7 +146,7 @@ export const placesDe = {
       find: ["Panzer verschiedener Schildkrötenarten", "Ein Modell des Strandes von Lara", "Filme und Spiele für Kinder", "Ein kleiner Souvenirladen"],
       tip: "Geöffnet Montag bis Samstag. Von November bis Februar 9:00–14:00 Uhr; im März und April 10:00–16:00 Uhr, Samstag 9:30–14:00 Uhr; von Mai bis Oktober 10:00–14:00 und 15:00–17:30 Uhr, Samstag 9:30–14:30 Uhr. Einen Eintrittspreis haben wir nicht gefunden, also telefonisch fragen: +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Blaue Lagune, Akamas",
@@ -226,8 +226,8 @@ export const placesDe = {
       desc: "Weiße Kreideklippen auf beiden Seiten der Bucht von Pissouri, etwa 30 km westlich von Limassol; aspro bedeutet weiß. Westlich der Bucht fällt die Landspitze Asprorotsos zu kleinen Sandbuchten ab, und Falken jagen entlang der Klippen.",
       find: ["Wege oben auf den Klippen mit Blick über die Bucht", "Der Strand von Pissouri: Sand und Kies, Blaue Flagge, Rettungsschwimmer von April bis Oktober", "Kleine Buchten unter den Klippen", "Das Dorf Pissouri auf dem Hügel, 3 km entfernt"],
       tip: "Ein ausgeschilderter Weg, die Blue Route (Blaue Route), führt vom Dorf Pissouri an den Klippen entlang zur Bucht, aber einige Pfeile fehlen. Er ist steinig, verläuft stellenweise direkt am Abgrund und hat weder Schatten noch Wasser.",
-      photos: "Zwei Videos entlang der weißen Klippen, eines davon aus der Luft.",
-      posts: { "DQUtWA2Cqcr": "Die weißen Klippen aus der Luft, von @boramarkovicphotography", "CpCOuhDALcn": "Die Klippen von Kap Aspro, gefilmt von @lukasz_topa und veröffentlicht von @myamazingcyprus" },
+      photos: "Drei Videos entlang der weißen Klippen, eines davon aus der Luft.",
+      posts: { "De14nHXpYgM": "Sonnenuntergang am Rand der weißen Klippen, von @estella.ch_", "DQUtWA2Cqcr": "Die weißen Klippen aus der Luft, von @boramarkovicphotography", "CpCOuhDALcn": "Die Klippen von Kap Aspro, gefilmt von @lukasz_topa und veröffentlicht von @myamazingcyprus" },
     },
     "akrotiri-salt-lake": {
       name: "Salzsee von Akrotiri",
@@ -505,8 +505,8 @@ export const placesDe = {
       desc: "Ein 5-Sterne-Hotel in Neo Chorio, fünf Autominuten vom Hafen von Latchi. Weiße Häuser stehen an einem Hang über der Bucht von Chrysochou, rund um einen Platz mit eigener Kapelle. Die Familie, der Thanos Hotels gehört, eröffnete es 1998 und wurde 2026 mit der Erneuerung von 76 Zimmern, Suiten und Residenzen fertig.",
       find: ["Zwei Außenpools über der Bucht", "Das Thalassa Spa mit einem Hallenbad im römischen Stil und Meerwasser", "Tennis, Padel und Squash", "Die Wanderwege von Akamas und die Bäder der Aphrodite in der Nähe"],
       tip: "Das Hotel hat nur in der Saison geöffnet und soll um den 19. März 2027 wieder aufmachen. Wer nicht im Hotel wohnt, kann monatsweise Mitglied im Spa werden; die Preise stehen auf unserer Seite dazu.",
-      photos: "Ein kurzes Video aus dem Hotel und ein Luftbild der Akamas-Küste.",
-      posts: { DghVBazMiTc: "Weiße Häuser und das Meer im Anassa, von @travelseenofficial", DgzP97PhOBx: "Die Akamas-Küste von oben, von @anassa_resort" },
+      photos: "Zwei kurze Videos aus dem Hotel und ein Luftbild der Akamas-Küste.",
+      posts: { "DZmlu6JN_r5": "Die Hotelterrasse über der Bucht vor Sonnenuntergang, von @cypruslikealocal", DghVBazMiTc: "Weiße Häuser und das Meer im Anassa, von @travelseenofficial", DgzP97PhOBx: "Die Akamas-Küste von oben, von @anassa_resort" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -577,8 +577,8 @@ export const placesDe = {
       desc: "Ein bewohntes Nonnenkloster in den Ausläufern des Troodos. Der Legende nach baute es ein Emir, nachdem seine blinde Tochter sich hier an einer Quelle die Augen gewaschen hatte und sehen konnte. Die alte Kirche steht neben einem neuen Gebäudekomplex, und vom Hof blickt man hinunter bis zum Meer.",
       find: ["Die alte Kirche mit einer geschnitzten Ikonenwand aus dem 17. Jahrhundert", "Die heilige Quelle", "Ein Buchladen und ein Garten mit Obstbäumen", "Ein Blick über die Hügel und die Küste"],
       tip: "Die Zeiten, die wir gefunden haben: 8:00–13:00 und 16:00–19:00 Uhr, sonntags den ganzen Tag, freitags geschlossen. Sie stammen von einer alten Seite des Dorfes, also vorher anrufen: +357 25 542035. Schultern und Knie bedecken.",
-      photos: "Ein Beitrag mit sieben Orten in den Bergen; das Kloster ist auf dem zweiten Foto.",
-      posts: { "DYESm2lAnzz": "Sieben Orte in den Bergen, darunter das Kloster, von @benvanleng" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "Strand des St Raphael Resort",
@@ -820,8 +820,8 @@ export const placesDe = {
       desc: "Ein kleines Dorf auf etwa 800 Metern, zwischen Pedoulas und Kalopanagiotis. Seine Kirche, Panagia tou Moutoulla, ist eine der zehn bemalten Kirchen des Troodos auf der UNESCO-Liste, und eine Inschrift verrät, wann sie ausgemalt wurde: 1280. Bekannt ist das Dorf auch für Holztröge zum Kneten von Brotteig.",
       find: ["Die bemalte Kirche Panagia tou Moutoulla", "Die große Kirche Agia Paraskevi mitten im Dorf", "Steingassen über einem grünen Tal", "Pedoulas und Kalopanagiotis, ein paar Minuten entfernt"],
       tip: "Die Kirche ist kostenlos, aber abgeschlossen. Vorher wegen des Schlüssels anrufen: +357 97 733480. Montags ist sie geschlossen. Vom Troodos-Platz sind es etwa 20 Autominuten.",
-      photos: "Zwei Reels aus dem Dorf und ein Beitrag mit sieben Orten in den Bergen.",
-      posts: { "Dejb1P4og4l": "Was man in Moutoullas unternehmen kann, von @my_mountain_cyprus", "DdmVIy4tGrI": "Das Dorf im Tal, von @cyprusmomentss", "DYESm2lAnzz": "Sieben Orte in den Bergen, darunter das Dorf, von @benvanleng" },
+      photos: "Zwei Reels aus dem Dorf.",
+      posts: { "Dejb1P4og4l": "Was man in Moutoullas unternehmen kann, von @my_mountain_cyprus", "DdmVIy4tGrI": "Das Dorf im Tal, von @cyprusmomentss" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

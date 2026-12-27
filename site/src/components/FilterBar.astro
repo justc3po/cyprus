@@ -5,16 +5,16 @@
 // (several values split by spaces). Numbers follow the choice: on the buttons, in the area banners (AreaHead) and for
 // screen readers. The hash keeps the area (#area-paphos); a link to one card (#nissi-beach) shows the card opened.
 import { fmt, type Lang } from "../lib/climate";
-interface Row { key: string; label: string; all: string; items: { v: string; label: string; n: number }[] }
+interface Row { key: string; label: string; all: string; items: { v: string; label: string; n: number; star?: true }[] }
 interface Props { lang: Lang; label: string; total: number; rows: Row[]; count: (n: string) => string }
 const { lang, label, total, rows, count } = Astro.props;
 ---
 <div class="fbar" role="group" aria-label={label} data-count={count("{n}")}>
   {rows.map((r) => <div class="frow" data-key={r.key}>
     <span class="flabel">{r.label}</span>
-    {[{ v: "", label: r.all, n: total }, ...r.items].map((q) => r.key === "region"
+    {[{ v: "", label: r.all, n: total, star: undefined }, ...r.items].map((q) => r.key === "region"
       ? <a class="fbtn" href={q.v ? `#area-${q.v}` : "#main"} data-f={r.key} data-v={q.v} aria-current={q.v ? undefined : "true"}>{q.label} <small>{fmt(q.n, lang)}</small></a>
-      : <button type="button" class="fbtn" data-f={r.key} data-v={q.v} aria-pressed={q.v ? "false" : "true"}>{q.label} <small>{fmt(q.n, lang)}</small></button>)}
+      : <button type="button" class:list={["fbtn", { star: q.star }]} data-f={r.key} data-v={q.v} aria-pressed={q.v ? "false" : "true"}>{q.label} <small>{fmt(q.n, lang)}</small></button>)}
   </div>)}
   <p class="sr-only" aria-live="polite" data-say></p>
 </div>
@@ -25,6 +25,7 @@ const { lang, label, total, rows, count } = Astro.props;
   .fbar .frow::-webkit-scrollbar { display: none } .fbar .frow > * { flex: none }
   .fbar .flabel { font: 800 12.5px var(--font-caps); letter-spacing: .08em; text-transform: uppercase; opacity: .75; min-width: 62px }
   .fbtn { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; font: 600 14.5px/1 var(--font-body); color: inherit; background: transparent; border: 1.5px solid rgba(247, 243, 234, .32); border-radius: 999px; padding: 0 15px; text-decoration: none; white-space: nowrap; cursor: pointer }
+  .fbtn.star::before { content: ""; width: 12px; height: 12px; background: var(--sun); clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) } .fbtn.star[aria-pressed="true"]::before { background: currentColor }
   .fbtn small { font-size: 12.5px; opacity: .75 } .fbtn:hover { border-color: var(--sun) } .fbtn[data-none] { opacity: .5 }
   .fbtn[aria-current="true"], .fbtn[aria-pressed="true"] { background: var(--sun); border-color: var(--sun); color: var(--ink); opacity: 1 }
   .fbtn:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px }

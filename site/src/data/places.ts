@@ -26,6 +26,8 @@ export interface Spot {
   fb?: string;
   /** an "Instagram place" that the guide to photo spots does not name (lib/places.ts adds the ones it does) */
   insta?: true;
+  /** editors' choice: picked from the round-ups the site owner collects (lib/places.ts adds restaurants with the mark) */
+  pick?: true;
   /** taken from @uniquecyprus_, an account the site owner picked places from (round 2) */
   uc?: true;
 }
@@ -199,7 +201,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "cape-aspro-pissouri", region: "limassol", types: ["nature", "beach"], lat: 34.64156, lng: 32.71663, fee: "free",
-    posts: [ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
+    posts: [ig("De14nHXpYgM", "estella.ch_", "2026-10-23", true), ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
     sources: [
       { name: "Visit Cyprus — Pissouri Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pissouri-beach-blue-flag/" },
       { name: "Visit Cyprus — Pissouri village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pissouri-village-2/" },
@@ -492,8 +494,8 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "anassa", region: "latchi", types: ["stay"], lat: 35.04363, lng: 32.37078, fee: null, link: { kind: "spa", path: "latchi/thalassa-spa-anassa" }, site: "https://www.anassa.com/",
-    posts: [ig("DghVBazMiTc", "travelseenofficial", "2026-12-04", true), { ...ig("DgzP97PhOBx", "anassa_resort", "2026-12-11", false), own: true }],
+    id: "anassa", region: "latchi", types: ["stay"], lat: 35.04363, lng: 32.37078, fee: null, link: { kind: "spa", path: "latchi/thalassa-spa-anassa" }, site: "https://www.anassa.com/", pick: true,
+    posts: [ig("DZmlu6JN_r5", "cypruslikealocal", "2026-06-15", true), ig("DghVBazMiTc", "travelseenofficial", "2026-12-04", true), { ...ig("DgzP97PhOBx", "anassa_resort", "2026-12-11", false), own: true }],
     sources: [
       { name: "anassa.com — the hotel's website", url: "https://www.anassa.com/" },
       { name: "Wellbeing Escapes — Anassa", url: "https://www.wellbeingescapes.com/cyprus-retreats/anassa/296" },
@@ -570,7 +572,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "amirou-monastery", region: "limassol", types: ["church"], lat: 34.79473, lng: 33.04233, fee: "free", gmaps: "11003500106574222977",
-    posts: [ig("DYESm2lAnzz", "benvanleng", "2026-05-08", false)],
+    posts: [],
     sources: [
       { name: "Apsiou community: religious life", url: "https://apsiou.org/en/?p=1669" },
       { name: "Orthodoxia News Agency: the monastery of Panagia Amirou (in Greek)", url: "https://www.orthodoxianewsagency.gr/pdf.php?id=907034" },
@@ -686,7 +688,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "leila-limassol", region: "limassol", types: ["food"], lat: 34.6863, lng: 33.05495, fee: null,
+    id: "leila-limassol", region: "limassol", types: ["food"], lat: 34.6863, lng: 33.05495, fee: null, pick: true,
     posts: [ig("DGm0daQM2zz", "kipr_ekskursii", "2025-02-27", true)],
     sources: [
       { name: "leila.cy — Leila, modern Georgian restaurant in Limassol", url: "https://leila.cy/" },
@@ -711,7 +713,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "salone-limassol", region: "limassol", types: ["food"], lat: 34.68779, lng: 33.04648, fee: null,
+    id: "salone-limassol", region: "limassol", types: ["food"], lat: 34.68779, lng: 33.04648, fee: null, pick: true,
     posts: [ig("DZaS8r-M4io", "kipr_ekskursii", "2026-06-10", true)],
     sources: [
       { name: "Cyprus Mail — Restaurant review: Salone, Limassol (2024-08-07)", url: "https://cyprus-mail.com/2024/08/07/restaurant-review-salone-limassol" },
@@ -806,7 +808,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "moutoullas", region: "troodos", types: ["village", "church"], lat: 34.98404, lng: 32.82466, fee: "free", gmaps: "3375700475403605377",
-    posts: [ig("Dejb1P4og4l", "my_mountain_cyprus", "2026-10-16", true), ig("DdmVIy4tGrI", "cyprusmomentss", "2026-09-22", true), ig("DYESm2lAnzz", "benvanleng", "2026-05-08", false)],
+    posts: [ig("Dejb1P4og4l", "my_mountain_cyprus", "2026-10-16", true), ig("DdmVIy4tGrI", "cyprusmomentss", "2026-09-22", true)],
     sources: [
       { name: "Visit Cyprus: Panagia tou Moutoulla", url: "https://www.visitcyprus.com/?p=469433" },
       { name: "Visit Cyprus: Panagia tou Moutoulla, rural guide", url: "https://www.visitcyprus.com/?p=471895" },
@@ -1081,7 +1083,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "cliff-bar-konnos", region: "ayia-napa", types: ["nightlife"], lat: 34.98476, lng: 34.06858, fee: null,
+    id: "cliff-bar-konnos", region: "ayia-napa", types: ["nightlife"], lat: 34.98476, lng: 34.06858, fee: null, pick: true,
     posts: [ig("DcsbyLKI8kc", "claudia.tafel", "2026-08-30", true)],
     sources: [
       { name: "OpenStreetMap — Cliff Bar", url: "https://www.openstreetmap.org/way/444663084" },
@@ -1161,7 +1163,7 @@ export const SPOTS: Spot[] = [
   // 27 December 2026: rooftop bars from a reel by @the_rooftopguide ("8 Beautiful Rooftop Bars, Cyprus"). Two of its
   // eight are left out: the restaurant in The Icon, Limassol, is closed, and Sky Roof Hotel is in the north.
   {
-    id: "seline-rooftop", region: "nicosia", types: ["nightlife", "food"], lat: 35.1696257, lng: 33.3595341, fee: null,
+    id: "seline-rooftop", region: "nicosia", types: ["nightlife", "food"], lat: 35.1696257, lng: 33.3595341, fee: null, pick: true,
     gmaps: "5511061135192418020", site: "https://seline-rooftop.com/",
     posts: [ig("Ddqffh4Ej0l", "walkincyprus", "2026-09-24", false), { ...ig("DeXF19IjU6k", "seline_rooftop", "2026-10-11", false), own: true }],
     sources: [
@@ -1172,7 +1174,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "glasshouse-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9880601, lng: 33.9665911, fee: null,
+    id: "glasshouse-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9880601, lng: 33.9665911, fee: null, pick: true,
     gmaps: "6305037888932064782", site: "https://www.glasshouse.com.cy/",
     posts: [ig("Db08NjyoAzd", "worldspreciousplaces", "2026-08-09", true), { ...ig("DeUbdJut-pC", "glasshouseloungerestaurant", "2026-10-10", true), own: true }],
     sources: [
@@ -1182,7 +1184,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "helicon-roofbar", region: "larnaca", types: ["nightlife"], lat: 34.9127012, lng: 33.6368022, fee: null,
+    id: "helicon-roofbar", region: "larnaca", types: ["nightlife"], lat: 34.9127012, lng: 33.6368022, fee: null, pick: true,
     gmaps: "13152175555775922194", fb: "https://www.facebook.com/helicon.roof/",
     posts: [{ ...ig("De4RpjitVw-", "helicon_roofbar", "2026-10-24", true), own: true }, { ...ig("DcY6IJNNb33", "helicon_roofbar", "2026-08-23", true), own: true }],
     sources: [
@@ -1192,7 +1194,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "hippocampus-protaras", region: "ayia-napa", types: ["food", "nightlife"], lat: 35.0166387, lng: 34.0504029, fee: null,
+    id: "hippocampus-protaras", region: "ayia-napa", types: ["food", "nightlife"], lat: 35.0166387, lng: 34.0504029, fee: null, pick: true,
     gmaps: "11813367296080833095", site: "https://www.hippocampus-restaurant.com.cy/",
     posts: [{ ...ig("De_l--7AXwQ", "hippocampus_protaras_cyprus", "2026-10-27", true), own: true }],
     sources: [
@@ -1202,7 +1204,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "napa-view-sky-lounge", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9937384, lng: 34.0004915, fee: null,
+    id: "napa-view-sky-lounge", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9937384, lng: 34.0004915, fee: null, pick: true,
     gmaps: "6183345977504057728", site: "https://napaandmore.com/napa-view-skylounge/",
     posts: [{ ...ig("DgmX_g6QS5k", "napa_view", "2026-12-06", false), own: true }, { ...ig("Dfg2nRWAa3v", "napa_view", "2026-11-09", false), own: true }],
     sources: [

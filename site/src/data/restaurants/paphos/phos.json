@@ -7,6 +7,11 @@
     "Greek",
     "Seafood"
   ],
+  "food": [
+    "modern",
+    "fish"
+  ],
+  "pick": true,
   "since": 2025,
   "street": "Agiou Georgiou 224, Agios Georgios",
   "postcode": "8560",
@@ -30,6 +35,13 @@
       "by": "phosrestaurantcyprus",
       "date": "2026-11-20",
       "own": true,
+      "reel": true
+    },
+    {
+      "id": "DboA91qtCgc",
+      "by": "myfoodcase_cy",
+      "date": "2026-08-04",
+      "own": false,
       "reel": true
     }
   ],
@@ -117,9 +129,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Meat with potatoes and lemon, baked in parchment.",
-        "Df9EiDnCW8g": "A saxophonist playing on the terrace at dusk."
+        "Df9EiDnCW8g": "A saxophonist playing on the terrace at dusk.",
+        "DboA91qtCgc": "The dining room under a reed ceiling, filmed by a food blog."
       },
-      "photosText": "The restaurant's own posts show meat baked in parchment and live saxophone on the terrace.",
+      "photosText": "The restaurant's own posts show meat baked in parchment and live saxophone on the terrace; a food blog's reel shows the dining room.",
       "faq": [
         {
           "q": "Where is PHOS?",
@@ -177,9 +190,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Мясо с картофелем и лимоном в пергаменте.",
-        "Df9EiDnCW8g": "Саксофонист играет на террасе в сумерках."
+        "Df9EiDnCW8g": "Саксофонист играет на террасе в сумерках.",
+        "DboA91qtCgc": "Зал с тростниковым потолком в ролике фуд-блога."
       },
-      "photosText": "Публикации самого ресторана: мясо в пергаменте и живой саксофон на террасе.",
+      "photosText": "Публикации самого ресторана: мясо в пергаменте и живой саксофон на террасе. В ролике фуд-блога виден зал.",
       "faq": [
         {
           "q": "Где находится PHOS?",
@@ -237,9 +251,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Κρέας με πατάτες και λεμόνι στη λαδόκολλα.",
-        "Df9EiDnCW8g": "Ένας σαξοφωνίστας παίζει στη βεράντα το σούρουπο."
+        "Df9EiDnCW8g": "Ένας σαξοφωνίστας παίζει στη βεράντα το σούρουπο.",
+        "DboA91qtCgc": "Η αίθουσα με το ταβάνι από καλάμια, σε βίντεο ενός food blog."
       },
-      "photosText": "Οι αναρτήσεις του ίδιου του εστιατορίου δείχνουν κρέας στη λαδόκολλα και ζωντανό σαξόφωνο στη βεράντα.",
+      "photosText": "Οι αναρτήσεις του ίδιου του εστιατορίου δείχνουν κρέας στη λαδόκολλα και ζωντανό σαξόφωνο στη βεράντα· το βίντεο ενός food blog δείχνει την αίθουσα.",
       "faq": [
         {
           "q": "Πού βρίσκεται το PHOS;",
@@ -297,9 +312,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "בשר עם תפוחי אדמה ולימון, אפוי בנייר אפייה.",
-        "Df9EiDnCW8g": "סקסופוניסט מנגן במרפסת בשעת דמדומים."
+        "Df9EiDnCW8g": "סקסופוניסט מנגן במרפסת בשעת דמדומים.",
+        "DboA91qtCgc": "חדר האוכל מתחת לתקרת קנים, בסרטון של בלוג אוכל."
       },
-      "photosText": "הפוסטים של המסעדה מראים בשר אפוי בנייר ונגינת סקסופון חיה במרפסת.",
+      "photosText": "הפוסטים של המסעדה מראים בשר אפוי בנייר ונגינת סקסופון חיה במרפסת, וסרטון של בלוג אוכל מראה את חדר האוכל.",
       "faq": [
         {
           "q": "איפה נמצאת PHOS?",
@@ -357,9 +373,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Mięso z ziemniakami i cytryną pieczone w pergaminie.",
-        "Df9EiDnCW8g": "Saksofonista gra na tarasie o zmierzchu."
+        "Df9EiDnCW8g": "Saksofonista gra na tarasie o zmierzchu.",
+        "DboA91qtCgc": "Sala pod trzcinowym sufitem w filmie bloga kulinarnego."
       },
-      "photosText": "Posty restauracji pokazują mięso pieczone w pergaminie i saksofon na żywo na tarasie.",
+      "photosText": "Posty restauracji pokazują mięso pieczone w pergaminie i saksofon na żywo na tarasie, a film bloga kulinarnego salę.",
       "faq": [
         {
           "q": "Gdzie jest PHOS?",
@@ -417,9 +434,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Fleisch mit Kartoffeln und Zitrone, in Pergament gegart.",
-        "Df9EiDnCW8g": "Ein Saxofonist spielt in der Dämmerung auf der Terrasse."
+        "Df9EiDnCW8g": "Ein Saxofonist spielt in der Dämmerung auf der Terrasse.",
+        "DboA91qtCgc": "Der Gastraum unter einer Schilfdecke, gefilmt von einem Food-Blog."
       },
-      "photosText": "Die Beiträge des Restaurants zeigen Fleisch im Pergament und Live-Saxofon auf der Terrasse.",
+      "photosText": "Die Beiträge des Restaurants zeigen Fleisch im Pergament und Live-Saxofon auf der Terrasse, das Video eines Food-Blogs den Gastraum.",
       "faq": [
         {
           "q": "Wo liegt PHOS?",
@@ -477,9 +495,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Kött med potatis och citron, bakat i smörpapper.",
-        "Df9EiDnCW8g": "En saxofonist spelar på terrassen i skymningen."
+        "Df9EiDnCW8g": "En saxofonist spelar på terrassen i skymningen.",
+        "DboA91qtCgc": "Matsalen under ett vasstak, filmad av en matblogg."
       },
-      "photosText": "Restaurangens egna inlägg visar kött i smörpapper och levande saxofonmusik på terrassen.",
+      "photosText": "Restaurangens egna inlägg visar kött i smörpapper och levande saxofonmusik på terrassen, och en matbloggs video visar matsalen.",
       "faq": [
         {
           "q": "Var ligger PHOS?",
@@ -537,9 +556,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Carne cu cartofi și lămâie, coaptă în hârtie de pergament.",
-        "Df9EiDnCW8g": "Un saxofonist cântă pe terasă la amurg."
+        "Df9EiDnCW8g": "Un saxofonist cântă pe terasă la amurg.",
+        "DboA91qtCgc": "Sala cu tavan din stuf, filmată de un blog culinar."
       },
-      "photosText": "Postările restaurantului arată carne coaptă în pergament și saxofon live pe terasă.",
+      "photosText": "Postările restaurantului arată carne coaptă în pergament și saxofon live pe terasă, iar clipul unui blog culinar arată sala.",
       "faq": [
         {
           "q": "Unde se află PHOS?",
@@ -597,9 +617,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "De la viande aux pommes de terre et au citron, cuite en papillote.",
-        "Df9EiDnCW8g": "Un saxophoniste joue sur la terrasse au crépuscule."
+        "Df9EiDnCW8g": "Un saxophoniste joue sur la terrasse au crépuscule.",
+        "DboA91qtCgc": "La salle sous un plafond de roseaux, filmée par un blog culinaire."
       },
-      "photosText": "Les publications du restaurant montrent une viande en papillote et un saxophone en direct sur la terrasse.",
+      "photosText": "Les publications du restaurant montrent une viande en papillote et un saxophone en direct sur la terrasse ; la vidéo d'un blog culinaire montre la salle.",
       "faq": [
         {
           "q": "Où se trouve PHOS ?",
@@ -657,9 +678,10 @@
       ],
       "posts": {
         "DgW0YiIHGOq": "Hús burgonyával és citrommal, sütőpapírban sütve.",
-        "Df9EiDnCW8g": "Egy szaxofonos játszik a teraszon alkonyatkor."
+        "Df9EiDnCW8g": "Egy szaxofonos játszik a teraszon alkonyatkor.",
+        "DboA91qtCgc": "Az étterem terme a nádmennyezet alatt, egy gasztroblog videóján."
       },
-      "photosText": "Az étterem saját bejegyzései sütőpapírban sült húst és élő szaxofonzenét mutatnak a teraszon.",
+      "photosText": "Az étterem saját bejegyzései sütőpapírban sült húst és élő szaxofonzenét mutatnak a teraszon, egy gasztroblog videója pedig az éttermi termet.",
       "faq": [
         {
           "q": "Hol található a PHOS?",

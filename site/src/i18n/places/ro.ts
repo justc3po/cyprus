@@ -150,7 +150,7 @@ export const placesRo = {
       find: ["Carapace de la diferite specii de țestoase", "O machetă a plajei de la Lara", "Filme și jocuri pentru copii", "Un mic magazin de suveniruri"],
       tip: "Deschis de luni până sâmbătă. Din noiembrie până în februarie 09:00–14:00; în martie și aprilie 10:00–16:00, sâmbăta 09:30–14:00; din mai până în octombrie 10:00–14:00 și 15:00–17:30, sâmbăta 09:30–14:30. Nu am găsit prețul biletului, așa că întreabă la telefon: +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Laguna Albastră, Akamas",
@@ -230,8 +230,8 @@ export const placesRo = {
       desc: "Faleze albe de cretă de ambele părți ale golfului Pissouri, la circa 30 km vest de Limassol; aspro înseamnă alb. La vest de golf, promontoriul Asprorotsos coboară spre mici golfulețe cu nisip, iar șoimii vânează de-a lungul falezelor.",
       find: ["Poteci pe marginea falezelor, cu priveliști asupra golfului", "Plaja din Pissouri: nisip și pietriș, Steag Albastru, salvamari din aprilie până în octombrie", "Golfulețe sub faleze", "Satul Pissouri, pe deal, la 3 km"],
       tip: "O potecă semnalizată, Blue Route (Traseul Albastru), merge din satul Pissouri de-a lungul falezelor până la golf, dar unele săgeți lipsesc. E pietroasă, pe alocuri trece chiar pe lângă prăpastie și nu are umbră sau apă.",
-      photos: "Două videoclipuri de-a lungul falezelor albe, unul dintre ele filmat din aer.",
-      posts: { "DQUtWA2Cqcr": "Falezele albe văzute din aer, de @boramarkovicphotography", "CpCOuhDALcn": "Falezele de la Capul Aspro, filmate de @lukasz_topa și publicate de @myamazingcyprus" },
+      photos: "Trei videoclipuri de-a lungul falezelor albe, unul dintre ele filmat din aer.",
+      posts: { "De14nHXpYgM": "Apus la marginea falezelor albe, de @estella.ch_", "DQUtWA2Cqcr": "Falezele albe văzute din aer, de @boramarkovicphotography", "CpCOuhDALcn": "Falezele de la Capul Aspro, filmate de @lukasz_topa și publicate de @myamazingcyprus" },
     },
     "akrotiri-salt-lake": {
       name: "Lacul sărat Akrotiri",
@@ -509,8 +509,8 @@ export const placesRo = {
       desc: "Un hotel de 5 stele la Neo Chorio, la cinci minute cu mașina de portul Latchi. Casele albe stau pe o pantă deasupra golfului Chrysochou, în jurul unei piețe cu propria capelă. Familia care deține Thanos Hotels l-a deschis în 1998 și a terminat de refăcut 76 dintre camerele, suitele și reședințele lui în 2026.",
       find: ["Două piscine exterioare deasupra golfului", "Thalassa Spa, cu piscină interioară în stil roman și apă de mare", "Tenis, padel și squash", "Traseele din Akamas și Băile Afroditei, aproape"],
       tip: "Hotelul e sezonier și ar trebui să se redeschidă pe la 19 martie 2027. Dacă nu ești cazat, îți poți face abonament lunar la spa; prețurile sunt pe pagina noastră despre el.",
-      photos: "Un scurt videoclip de la hotel și o fotografie aeriană a coastei Akamas.",
-      posts: { DghVBazMiTc: "Casele albe și marea la Anassa, de @travelseenofficial", DgzP97PhOBx: "Coasta Akamas văzută de sus, de @anassa_resort" },
+      photos: "Două videoclipuri scurte de la hotel și o fotografie aeriană a coastei Akamas.",
+      posts: { "DZmlu6JN_r5": "Terasa hotelului deasupra golfului, înainte de apus, de @cypruslikealocal", DghVBazMiTc: "Casele albe și marea la Anassa, de @travelseenofficial", DgzP97PhOBx: "Coasta Akamas văzută de sus, de @anassa_resort" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -581,8 +581,8 @@ export const placesRo = {
       desc: "O mănăstire de maici activă, la poalele munților Troodos. Legenda spune că a construit-o un emir, după ce fiica lui oarbă și-a spălat ochii într-un izvor de aici și a început să vadă. Biserica veche stă lângă un complex nou, iar din curte vezi până la mare.",
       find: ["Biserica veche, cu un iconostas sculptat din secolul al XVII-lea", "Izvorul sfânt", "O librărie și o grădină cu pomi fructiferi", "Priveliște spre dealuri și coastă"],
       tip: "Programul pe care l-am găsit e 08:00–13:00 și 16:00–19:00, duminica toată ziua, închis vinerea. Vine de pe o pagină veche a satului, așa că sună înainte: +357 25 542035. Acoperă-ți umerii și genunchii.",
-      photos: "O postare cu șapte locuri la munte; mănăstirea e în a doua fotografie.",
-      posts: { "DYESm2lAnzz": "Șapte locuri la munte, printre ele mănăstirea, de @benvanleng" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "Plaja St Raphael Resort",
@@ -824,8 +824,8 @@ export const placesRo = {
       desc: "Un sat mic, la circa 800 de metri altitudine, între Pedoulas și Kalopanayiotis. Biserica lui, Panagia tou Moutoulla, e una dintre cele zece biserici pictate din Troodos de pe lista UNESCO, iar o inscripție spune când a fost pictată: în 1280. Satul e cunoscut și pentru copăile de lemn în care se frământa pâinea.",
       find: ["Biserica pictată Panagia tou Moutoulla", "Biserica mare Agia Paraskevi, în mijlocul satului", "Ulițe de piatră deasupra unei văi verzi", "Pedoulas și Kalopanayiotis, la câteva minute"],
       tip: "Biserica e gratuită, dar încuiată. Înainte să vii, sună la persoana care ține cheia: +357 97 733480. E închisă lunea. Din piața Troodos faci circa 20 de minute cu mașina.",
-      photos: "Două reels din sat și o postare cu șapte locuri la munte.",
-      posts: { "Dejb1P4og4l": "Ce poți face în Moutoullas, de @my_mountain_cyprus", "DdmVIy4tGrI": "Satul din vale, de @cyprusmomentss", "DYESm2lAnzz": "Șapte locuri la munte, printre ele satul, de @benvanleng" },
+      photos: "Două reels din sat.",
+      posts: { "Dejb1P4og4l": "Ce poți face în Moutoullas, de @my_mountain_cyprus", "DdmVIy4tGrI": "Satul din vale, de @cyprusmomentss" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

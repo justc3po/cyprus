@@ -15,9 +15,10 @@ import IgPost from "../components/IgPost.astro";
 import { spotCover, spotArts } from "../lib/covers";
 import { T, BASE, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { PL, PL_LANGS, st, spt, spotMaps, spotsNear, urlPlaces, urlSpot, placesOg, eur, km, isInsta, type PlacesPage } from "../lib/places";
+import { PL, PL_LANGS, st, spt, spotMaps, spotsNear, urlPlaces, urlSpot, placesOg, eur, km, isInsta, isPick, type PlacesPage } from "../lib/places";
 import { GD, coverBy } from "../lib/guides";
 import { GO } from "../lib/golf";
+import { F } from "../lib/food";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: Extract<PlacesPage, { kind: "s" }> }
@@ -44,7 +45,7 @@ const jsonld = [breadcrumbLd(Astro.site, crumbs), spotLd, ...(faq.length ? [faqL
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={x.seoTitle} description={x.desc} path={urlPlaces(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
-  <SectionTop slot="top" place lang={lang} tone={p.tone ?? "olive"} title={c.name} kicker={c.kicker} lead={x.lead} crumbs={crumbs} cover={cover} alt={c.name} art={art} mark={isInsta(s) ? u.insta : undefined} marktype="insta">
+  <SectionTop slot="top" place lang={lang} tone={p.tone ?? "olive"} title={c.name} kicker={c.kicker} lead={x.lead} crumbs={crumbs} cover={cover} alt={c.name} art={art} mark={isPick(s) ? F[lang].pick.label : undefined} insta={isInsta(s) ? u.insta : undefined}>
     <PlaceActs map={spotMaps(s)} mapLabel={u.map} site={s.site} fb={s.fb} lang={lang} photos={s.posts.length ? u.load : undefined} />
   </SectionTop>
   {!cover && <Arts only={[art]} />}

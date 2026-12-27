@@ -19,12 +19,12 @@ export const foodPl = {
       "Wiele lokali nad morzem zamyka się na zimę. Zaznaczamy to na każdej stronie wraz z datą ostatniego sprawdzenia.",
     ],
   },
-  top: {
-    label: "Top 10",
-    note: (d: S) => `Do dziesięciu restauracji w każdym mieście: najwyższe oceny w Mapach Google na dzień ${d} spośród miejsc, które mają u nas zdjęcia z Instagrama.`,
-    fact: (d: S) => `według oceny w Mapach Google, ${d}`,
-    how: (d: S, n: S) => `Oznaczenie „Top 10” dostaje do dziesięciu restauracji w każdym mieście. Bierzemy miejsca, które mają na swojej stronie zdjęcia z Instagrama i co najmniej ${n} opinii w Mapach Google, i wybieramy te, które ${d} miały tam najwyższą ocenę. Oceny wystawiają użytkownicy Map Google, nie my, i z czasem się zmieniają.`,
+  pick: {
+    label: "Wybór redakcji",
+    how: "Oznaczenie „Wybór redakcji” dostają miejsca, które wybraliśmy z zestawień cypryjskich blogerów kulinarnych, z nagród Check In Cyprus i podobnych list. To nasz wybór, a nie ocena, i sami tam nie jedliśmy.",
   },
+  kindsH: "Kuchnia",
+  kinds: { cypriot: "Tradycyjna cypryjska", fish: "Ryby i owoce morza", breakfast: "Śniadania i brunche", modern: "Nowoczesna", meat: "Mięso i grill", italian: "Włoska", asian: "Azjatycka", world: "Kuchnie świata", bar: "Bary" },
   ui: {
     factsH: "W skrócie",
     since: "Działa od",

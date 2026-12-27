@@ -145,7 +145,7 @@ export const placesHu = {
       find: ["Különböző teknősfajok páncéljai", "A Lara strand makettje", "Filmek és játékok gyerekeknek", "Kis ajándékbolt"],
       tip: "Hétfőtől szombatig tart nyitva. Novembertől februárig 9:00–14:00; márciusban és áprilisban 10:00–16:00, szombaton 9:30–14:00; májustól októberig 10:00–14:00 és 15:00–17:30, szombaton 9:30–14:30. Jegyárat nem találtunk, ezért érdeklődjön telefonon: +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Kék-lagúna, Akamas",
@@ -225,8 +225,8 @@ export const placesHu = {
       desc: "Fehér krétasziklák a Pissouri-öböl két oldalán, kb. 30 km-re nyugatra Limassol városától; az aspro jelentése fehér. Az öböltől nyugatra az Asprorotsos-fok kis homokos öblökbe ereszkedik, a sziklák mentén pedig sólymok vadásznak.",
       find: ["Ösvények a sziklák tetején, kilátással az öbölre", "Pissouri strandja: homok és kavics, Kék Zászló, vízimentők áprilistól októberig", "Kis öblök a sziklák alatt", "Pissouri falu a dombon, 3 km-re"],
       tip: "Pissouri falutól táblákkal jelzett ösvény, a Blue Route (Kék útvonal) vezet a sziklák mentén az öbölig, de néhány nyíl hiányzik. Köves, helyenként közvetlenül a szakadék mellett halad, és nincs se árnyék, se víz.",
-      photos: "Két videó a fehér sziklák mentén, az egyik a levegőből.",
-      posts: { "DQUtWA2Cqcr": "A fehér sziklák a levegőből, @boramarkovicphotography bejegyzése", "CpCOuhDALcn": "Az Aspro-fok sziklái, @lukasz_topa felvétele, @myamazingcyprus bejegyzése" },
+      photos: "Három videó a fehér sziklák mentén, az egyik a levegőből.",
+      posts: { "De14nHXpYgM": "Naplemente a fehér sziklák peremén, @estella.ch_ bejegyzése", "DQUtWA2Cqcr": "A fehér sziklák a levegőből, @boramarkovicphotography bejegyzése", "CpCOuhDALcn": "Az Aspro-fok sziklái, @lukasz_topa felvétele, @myamazingcyprus bejegyzése" },
     },
     "akrotiri-salt-lake": {
       name: "Akrotiri-sóstó",
@@ -504,8 +504,8 @@ export const placesHu = {
       desc: "5 csillagos szálloda Neo Chorio falunál, autóval öt percre Latchi kikötőjétől. Fehér házai a Chrysochou-öböl fölötti lejtőn állnak, egy tér körül, amelynek saját kápolnája van. A Thanos Hotels tulajdonos családja 1998-ban nyitotta meg, és 2026-ban fejezte be 76 szobájának, lakosztályának és rezidenciájának felújítását.",
       find: ["Két kültéri medence az öböl fölött", "A Thalassa Spa római stílusú fedett medencével és tengervízzel", "Tenisz, padel és squash", "Az Akamas-félsziget túraútvonalai és Aphrodité fürdője a közelben"],
       tip: "A szálloda szezonálisan működik, és várhatóan 2027. március 19. körül nyit újra. Ha nem itt száll meg, havi spatagságot válthat; az árakat a spáról szóló oldalunkon találja.",
-      photos: "Egy rövid videó a szállodáról és egy légi fotó az Akamas-félsziget partjáról.",
-      posts: { DghVBazMiTc: "Fehér házak és a tenger az Anassa szállodánál, @travelseenofficial bejegyzése", DgzP97PhOBx: "Az Akamas-félsziget partja felülről, @anassa_resort bejegyzése" },
+      photos: "Két rövid videó a szállodáról és egy légi fotó az Akamas-félsziget partjáról.",
+      posts: { "DZmlu6JN_r5": "A szálloda terasza az öböl fölött naplemente előtt, @cypruslikealocal bejegyzése", DghVBazMiTc: "Fehér házak és a tenger az Anassa szállodánál, @travelseenofficial bejegyzése", DgzP97PhOBx: "Az Akamas-félsziget partja felülről, @anassa_resort bejegyzése" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -576,8 +576,8 @@ export const placesHu = {
       desc: "Ma is működő apácakolostor a Troodos-hegység lábánál. A legenda szerint egy emír építtette, miután vak lánya megmosta a szemét egy itteni forrásban, és látni kezdett. A régi templom egy új épületegyüttes mellett áll, az udvarról pedig a tengerig lehet látni.",
       find: ["A régi templom 17. századi faragott ikonosztázzal", "A szent forrás", "Könyvesbolt és gyümölcsfás kert", "Kilátás a dombokra és a partra"],
       tip: "Az általunk talált nyitvatartás 8:00–13:00 és 16:00–19:00, vasárnap egész nap, pénteken zárva. A falu egy régi oldaláról származik, ezért előbb telefonáljon: +357 25 542035. Takarja el a vállát és a térdét.",
-      photos: "Bejegyzés hét hegyi helyről; a zárda a második fotón látható.",
-      posts: { "DYESm2lAnzz": "Hét hegyi hely, köztük a zárda, @benvanleng bejegyzése" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "A St Raphael Resort strandja",
@@ -819,8 +819,8 @@ export const placesHu = {
       desc: "Kis falu kb. 800 méter magasan, Pedoulas és Kalopanayiotis között. Temploma, a Panagia tou Moutoulla a Troodos-hegység tíz, UNESCO-listás festett templomának egyike, és felirat őrzi, mikor festették ki: 1280-ban. A falu a kenyérdagasztáshoz használt fateknőiről is ismert.",
       find: ["A Panagia tou Moutoulla festett temploma", "A nagy Agia Paraskevi-templom a falu közepén", "Kőutcák egy zöld völgy fölött", "Pedoulas és Kalopanayiotis néhány percre"],
       tip: "A templom ingyenes, de zárva tartják. Mielőtt odamegy, hívja fel a gondnokot: +357 97 733480. Hétfőn nincs nyitva. A Troodos tértől autóval körülbelül 20 perc.",
-      photos: "Két reel a faluról és egy bejegyzés hét hegyi helyről.",
-      posts: { "Dejb1P4og4l": "Mit érdemes csinálni Moutoullas faluban, @my_mountain_cyprus bejegyzése", "DdmVIy4tGrI": "A falu a völgyben, @cyprusmomentss bejegyzése", "DYESm2lAnzz": "Hét hegyi hely, köztük a falu, @benvanleng bejegyzése" },
+      photos: "Két reel a faluról.",
+      posts: { "Dejb1P4og4l": "Mit érdemes csinálni Moutoullas faluban, @my_mountain_cyprus bejegyzése", "DdmVIy4tGrI": "A falu a völgyben, @cyprusmomentss bejegyzése" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

@@ -22,12 +22,13 @@ import FoodStats from "../components/food/FoodStats.astro";
 import TownNumbers from "../components/food/TownNumbers.astro";
 import { T, urlPlace, BY_SLUG, nm, BASE, type Lang, urlPortal } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgRef } from "../lib/seo";
-import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, topRank, topCount, TOP_DATE, TOP_MIN_REVIEWS, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
+import { F, FOOD_LANGS, RESTAURANTS, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, ogName, mapsUrl, KINDS, ofKind, STATS_ON, STATS_PATH, type FoodPage } from "../lib/food";
 import type { Restaurant, Town } from "../data/food";
 import { FS, AREA_BY_HUB, vals, csvUrl, OSM_DATE } from "../lib/foodStats";
 import { areaLabel } from "../lib/areas";
 import { R as RENT, urlRent } from "../lib/rental";
 import { BC, clubAt, urlClub } from "../lib/beachclubs";
+import { PL } from "../lib/places";
 import { LI } from "../i18n";
 
 interface Props { lang: Lang; page: FoodPage }
@@ -90,14 +91,12 @@ const every = TOWNS.flatMap((w) => inTown(w.slug)), arts = pickArts(every.map((q
 const cover = (q: (typeof every)[number]) => coverOf("restaurants", q.town, q.slug);
 const listPage = !r && !stats;
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
-/** The mark of a town's Top 10 (lib/food.ts): on the card, above the name of the restaurant and in its facts box. */
-const inTop = r ? topRank(r) > 0 : false;
 const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 ---
 <Base lang={lang} title={title} description={desc} path={urlFood(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {listPage && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} lead={head} crumbs={crumbs} img={town ? townPic(town.slug).img : sectionPic.food} pos={town ? townPic(town.slug).pos : "50% 50%"} alt={town ? "" : pt(lang).alt["food-meze"]} jump={STATS_ON && !town ? { href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 } : undefined} />}
   {stats && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} kicker={stats.eyebrow(sv!)} lead={lead} crumbs={crumbs} img={sectionPic.food} pos="50% 50%" alt={pt(lang).alt["food-meze"]} />}
-  {r && x && town && <SectionTop slot="top" place lang={lang} tone="mustard" title={h1} kicker={x.kicker} mark={inTop ? `${f.top.label} · ${areaLabel(town, lang)}` : undefined} lead={lead} crumbs={crumbs} cover={cover(r)} alt={r.name} art={art.get(r)!.art} arttone={art.get(r)!.tone}>
+  {r && x && town && <SectionTop slot="top" place lang={lang} tone="mustard" title={h1} kicker={x.kicker} mark={r.pick ? f.pick.label : undefined} lead={lead} crumbs={crumbs} cover={cover(r)} alt={r.name} art={art.get(r)!.art} arttone={art.get(r)!.tone}>
     <PlaceActs map={mapsUrl(r, town)} mapLabel={u.map} site={r.site} fb={r.fb} lang={lang} photos={r.posts.length ? u.load : undefined} />
   </SectionTop>}
   {r && !cover(r) && <Arts only={[art.get(r)!.art]} />}
@@ -113,7 +112,6 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.factsH}</h2>
         <dl>
-          {inTop && <><dt>{f.top.label}</dt><dd><a href={`${urlTown(lang, town.slug)}#top10`}>{areaLabel(town, lang)}</a> · {f.top.fact(day(TOP_DATE))}</dd></>}
           {r.since && <><dt>{u.since}</dt><dd>{r.since}</dd></>}
           <dt>{u.cuisine}</dt><dd>{x.cuisine}</dd>
           <dt>{u.season}</dt><dd>{x.season}</dd>
@@ -147,27 +145,27 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
     </section>
   </> : <>
     <div class="listing">
-    <AreaNav lang={lang} label={ix.townsH} top={{ label: f.top.label, n: topCount }} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
+    <AreaNav lang={lang} label={ix.townsH} kinds={{ label: f.kindsH, n: ofKind, items: [{ v: "pick", label: f.pick.label, star: true }, ...KINDS.map((k) => ({ v: k, label: f.kinds[k] }))] }} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
       items={TOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlTown(lang, q.slug), n: inTown(q.slug).length }))} />
     <Arts only={(town ? list : every).filter((q) => !cover(q)).map((q) => art.get(q)!.art)} />
-    <p class="topnote" data-topnote hidden>{f.top.note(day(TOP_DATE))}</p>
     {(town ? [town] : TOWNS).map((g, gi) => (
       <section class="hub areasec" data-area={g.slug} id={`area-${g.slug}`} aria-labelledby={`h-${g.slug}`}>
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={tt(g, lang).h1} n={inTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inTown(g.slug).map((q) => (
-            <li class="card pad linkcard" data-rank={topRank(q) || undefined}>
-              <CardCover img={cover(q)} alt={nameIn(q, g)} {...art.get(q)!} mark={topRank(q) > 0 ? f.top.label : undefined} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            <li class="card pad linkcard" data-kinds={[...(q.pick ? ["pick"] : []), ...q.food].join(" ")}>
+              <CardCover img={cover(q)} alt={nameIn(q, g)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <h3><a href={urlR(lang, q)}>{nameIn(q, g)}</a></h3>
               <p class="ck">{rt(q, lang).kicker}</p>
               <p class="cd">{rt(q, lang).desc}</p>
-              <p class="chips">{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+              <p class="chips">{q.food.map((k) => <span class="chip kind">{f.kinds[k]}</span>)}{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
               <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} lang={lang} name={nameIn(q, g)} photosLabel={u.load} />
             </li>
           ))}
         </ul>
       </section>
     ))}
+    <p class="none card pad" data-nothing hidden>{PL[lang].index.none}</p>
     </div>
     {rest && <div class="card pad prose"><p>{rest}</p></div>}
 
@@ -179,7 +177,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
-      <p>{f.top.how(day(TOP_DATE), String(TOP_MIN_REVIEWS))}</p>
+      <p>{f.pick.how}</p>
     </section>
   </>}
 
@@ -218,7 +216,8 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
   .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
-  .topnote { margin: 0; font-size: 14.5px; color: var(--muted) } .topnote[hidden] { display: none }
+  .none[hidden] { display: none }
+  .chip.kind { color: var(--ink); font-weight: 600 }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
   .photos { scroll-margin-top: calc(var(--hdr) + 24px) }

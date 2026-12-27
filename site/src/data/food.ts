@@ -22,11 +22,18 @@ export interface IgPost {
 }
 export type SourceKind = "own" | "site" | "instagram" | "review" | "guide" | "listing";
 export interface Source { kind: SourceKind; name: string; url: string; date?: string }
+/** cypriot: tavernas, meze, home cooking · fish · breakfast: breakfast or brunch is a real part of the menu · modern: modern
+ *  and creative cooking · meat: steak, grill, souvlaki, burgers · italian · asian · world: any other cuisine · bar: drinks first */
+export type FoodKind = "cypriot" | "fish" | "breakfast" | "modern" | "meat" | "italian" | "asian" | "world" | "bar";
 export interface Restaurant {
   slug: string;
   name: string;
   /** schema.org servesCuisine (English, as schema expects plain names) */
   cuisine: string[];
+  /** what one can eat there, the main thing first: drives the filter above the list and the chips on the card */
+  food: FoodKind[];
+  /** picked from a round-up the site owner sent (bloggers' lists, the Check In Cyprus awards): the "Editors' choice" mark */
+  pick?: true;
   /** year it opened, when a source gives it */
   since?: number;
   /** town slug: the folder under src/data/restaurants/ */

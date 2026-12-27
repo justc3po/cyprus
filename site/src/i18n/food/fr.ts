@@ -19,12 +19,12 @@ export const foodFr = {
       "Beaucoup d'établissements en bord de mer ferment pour l'hiver. Nous l'indiquons sur chaque page, avec la date de notre dernière vérification.",
     ],
   },
-  top: {
-    label: "Top 10",
-    note: (d: S) => `Jusqu'à dix restaurants par ville : les meilleures notes sur Google Maps au ${d}, parmi les établissements qui ont des photos Instagram sur ce site.`,
-    fact: (d: S) => `d'après la note sur Google Maps, ${d}`,
-    how: (d: S, n: S) => `La mention « Top 10 » revient à dix restaurants au plus par ville. Nous partons des établissements qui ont des photos Instagram sur leur page et au moins ${n} avis sur Google Maps, puis nous retenons ceux qui y avaient la meilleure note au ${d}. Ces notes viennent des utilisateurs de Google Maps, pas de nous, et elles évoluent avec le temps.`,
+  pick: {
+    label: "Choix de la rédaction",
+    how: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans les sélections de blogueurs culinaires de Chypre, dans le palmarès de Check In Cyprus et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y avons pas mangé nous-mêmes.",
   },
+  kindsH: "Cuisine",
+  kinds: { cypriot: "Chypriote traditionnelle", fish: "Poisson et fruits de mer", breakfast: "Petit-déjeuner et brunch", modern: "Cuisine moderne", meat: "Viandes et grillades", italian: "Italienne", asian: "Asiatique", world: "Cuisines du monde", bar: "Bars" },
   ui: {
     factsH: "En bref",
     since: "Depuis",

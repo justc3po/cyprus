@@ -145,7 +145,7 @@ export const placesSv = {
       find: ["Skal från olika sköldpaddsarter", "En modell av stranden vid Lara", "Filmer och spel för barn", "En liten presentbutik"],
       tip: "Öppet måndag till lördag. Från november till februari 9.00–14.00; i mars och april 10.00–16.00, lördag 9.30–14.00; från maj till oktober 10.00–14.00 och 15.00–17.30, lördag 9.30–14.30. Vi hittade inget biljettpris, så fråga per telefon: +357 26 332002.",
       photos: "",
-      posts: {  },
+      posts: {},
     },
     "blue-lagoon-akamas": {
       name: "Blå lagunen, Akamas",
@@ -225,8 +225,8 @@ export const placesSv = {
       desc: "Vita kritklippor på båda sidor om Pissouribukten, ungefär 30 km väster om Limassol; aspro betyder vit. Väster om bukten sluttar udden Asprorotsos ner mot små sandvikar, och falkar jagar längs klipporna.",
       find: ["Stigar uppe på klipporna med utsikt över bukten", "Pissouristranden: sand och småsten, Blå flagg, livräddare från april till oktober", "Små vikar nedanför klipporna", "Byn Pissouri på kullen, 3 km bort"],
       tip: "En skyltad stig, Blue Route, går från byn Pissouri längs klipporna till bukten, men några av pilarna saknas. Den är stenig och går på sina ställen precis intill stupet, utan skugga och vatten.",
-      photos: "Två videor längs de vita klipporna, en av dem från luften.",
-      posts: { "DQUtWA2Cqcr": "De vita klipporna från luften, av @boramarkovicphotography", "CpCOuhDALcn": "Klipporna vid Kap Aspro, filmade av @lukasz_topa och publicerade av @myamazingcyprus" },
+      photos: "Tre videor längs de vita klipporna, en av dem från luften.",
+      posts: { "De14nHXpYgM": "Solnedgång vid kanten av de vita klipporna, av @estella.ch_", "DQUtWA2Cqcr": "De vita klipporna från luften, av @boramarkovicphotography", "CpCOuhDALcn": "Klipporna vid Kap Aspro, filmade av @lukasz_topa och publicerade av @myamazingcyprus" },
     },
     "akrotiri-salt-lake": {
       name: "Saltsjön vid Akrotiri",
@@ -504,8 +504,8 @@ export const placesSv = {
       desc: "Ett 5-stjärnigt hotell i Neo Chorio, fem minuter med bil från hamnen i Latchi. Vita hus ligger på en sluttning ovanför Chrysochoubukten, kring ett torg med eget kapell. Familjen som äger Thanos Hotels öppnade det 1998 och blev 2026 klar med att göra om 76 av rummen, sviterna och residensen.",
       find: ["Två utomhuspooler ovanför bukten", "Thalassa Spa, med en inomhuspool i romersk stil och havsvatten", "Tennis, padel och squash", "Vandringslederna på Akamas och Afrodites bad i närheten"],
       tip: "Hotellet har bara öppet under säsongen och väntas öppna igen omkring den 19 mars 2027. Den som inte bor på hotellet kan bli medlem i spat månadsvis; priserna står på vår sida om det.",
-      photos: "En kort video från hotellet och en flygbild av Akamaskusten.",
-      posts: { DghVBazMiTc: "Vita hus och havet på Anassa, av @travelseenofficial", DgzP97PhOBx: "Akamaskusten från ovan, av @anassa_resort" },
+      photos: "Två korta videor från hotellet och en flygbild av Akamaskusten.",
+      posts: { "DZmlu6JN_r5": "Hotellets terrass ovanför bukten före solnedgången, av @cypruslikealocal", DghVBazMiTc: "Vita hus och havet på Anassa, av @travelseenofficial", DgzP97PhOBx: "Akamaskusten från ovan, av @anassa_resort" },
     },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
@@ -576,8 +576,8 @@ export const placesSv = {
       desc: "Ett levande nunnekloster vid foten av Troodos. Enligt legenden lät en emir bygga det efter att hans blinda dotter hade tvättat ögonen i en källa här och fått synen. Den gamla kyrkan står intill ett nytt komplex, och från gården ser du ner mot havet.",
       find: ["Den gamla kyrkan med en snidad ikonvägg från 1600-talet", "Den heliga källan", "En bokhandel och en trädgård med fruktträd", "Utsikt över kullarna och kusten"],
       tip: "Tiderna vi hittade är 8.00–13.00 och 16.00–19.00, hela dagen på söndagar, stängt på fredagar. De kommer från en gammal sida om byn, så ring först: +357 25 542035. Täck axlar och knän.",
-      photos: "Ett inlägg med sju platser i bergen; klostret är på det andra fotot.",
-      posts: { "DYESm2lAnzz": "Sju platser i bergen, bland dem klostret, av @benvanleng" },
+      photos: "",
+      posts: {},
     },
     "st-raphael-beach": {
       name: "Stranden vid St Raphael Resort",
@@ -819,8 +819,8 @@ export const placesSv = {
       desc: "En liten by på ungefär 800 meters höjd, mellan Pedoulas och Kalopanayiotis. Dess kyrka, Panagia tou Moutoulla, är en av de tio målade kyrkorna i Troodos på Unescos lista, och en inskrift berättar när den målades: 1280. Byn är också känd för trätråg att knåda bröd i.",
       find: ["Den målade kyrkan Panagia tou Moutoulla", "Den stora kyrkan Agia Paraskevi mitt i byn", "Stenlagda gränder ovanför en grön dal", "Pedoulas och Kalopanayiotis några minuter bort"],
       tip: "Kyrkan är gratis men låst. Ring nyckelvakten innan du kommer: +357 97 733480. Den är stängd på måndagar. Från Troodostorget är det ungefär 20 minuter med bil.",
-      photos: "Två reels från byn och ett inlägg med sju platser i bergen.",
-      posts: { "Dejb1P4og4l": "Saker att göra i Moutoullas, av @my_mountain_cyprus", "DdmVIy4tGrI": "Byn i dalen, av @cyprusmomentss", "DYESm2lAnzz": "Sju platser i bergen, bland dem byn, av @benvanleng" },
+      photos: "Två reels från byn.",
+      posts: { "Dejb1P4og4l": "Saker att göra i Moutoullas, av @my_mountain_cyprus", "DdmVIy4tGrI": "Byn i dalen, av @cyprusmomentss" },
     },
     "corner-mill-kakopetria": {
       name: "The Corner Mill (Mylos tis Gonias), Kakopetria",

@@ -42,14 +42,15 @@ export const foodEn = {
       "Many seaside places close for the winter. We note it on each page, with the date we last checked.",
     ],
   },
-  /** the "Top 10" filter and mark (data/foodTop.json): button and mark, line under the buttons when it is on,
-   *  line in the facts box, paragraph under "How these pages are made" */
-  top: {
-    label: "Top 10",
-    note: (d: S) => `Up to ten restaurants in each town: the highest ratings on Google Maps on ${d}, among places with Instagram photos on this site.`,
-    fact: (d: S) => `by Google Maps rating, ${d}`,
-    how: (d: S, n: S) => `The “Top 10” mark goes to up to ten restaurants in each town. We take the places that have Instagram photos on their page and at least ${n} reviews on Google Maps, and pick the ones with the highest rating there on ${d}. The ratings come from Google Maps users, not from us, and they change over time.`,
+  /** the mark and filter of the places picked from round-ups (`pick` in the data): button and mark, paragraph under
+   *  "How these pages are made" */
+  pick: {
+    label: "Editors' choice",
+    how: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus, from the Check In Cyprus awards and from similar lists. It is our selection, not a score, and we have not eaten there ourselves.",
   },
+  /** what one can eat there (`food` in the data): the second row of buttons above the list and the chips on the cards */
+  kindsH: "Food",
+  kinds: { cypriot: "Traditional Cypriot", fish: "Fish and seafood", breakfast: "Breakfast and brunch", modern: "Modern cuisine", meat: "Meat and grill", italian: "Italian", asian: "Asian", world: "World cuisines", bar: "Bars" } as Record<S, S>,
   ui: {
     factsH: "At a glance",
     since: "Since",

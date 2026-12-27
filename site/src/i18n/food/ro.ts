@@ -19,12 +19,12 @@ export const foodRo = {
       "Multe localuri de la mare se închid pe timpul iernii. Notăm asta pe fiecare pagină, împreună cu data ultimei verificări.",
     ],
   },
-  top: {
-    label: "Top 10",
-    note: (d: S) => `Până la zece restaurante în fiecare oraș: cele mai mari note pe Google Maps la ${d}, dintre localurile care au la noi fotografii de pe Instagram.`,
-    fact: (d: S) => `după nota de pe Google Maps, ${d}`,
-    how: (d: S, n: S) => `Marcajul „Top 10” îl primesc până la zece restaurante în fiecare oraș. Luăm localurile care au pe pagina lor fotografii de pe Instagram și cel puțin ${n} de recenzii pe Google Maps și le alegem pe cele care aveau acolo cea mai mare notă la ${d}. Notele sunt date de utilizatorii Google Maps, nu de noi, și se schimbă în timp.`,
+  pick: {
+    label: "Alegerea redacției",
+    how: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru, din premiile Check In Cyprus și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am mâncat noi înșine acolo.",
   },
+  kindsH: "Bucătărie",
+  kinds: { cypriot: "Cipriotă tradițională", fish: "Pește și fructe de mare", breakfast: "Mic dejun și brunch", modern: "Bucătărie modernă", meat: "Carne și grătar", italian: "Italiană", asian: "Asiatică", world: "Bucătăriile lumii", bar: "Baruri" },
   ui: {
     factsH: "Pe scurt",
     since: "Din anul",
