@@ -25,6 +25,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "paphos-5-days": "A plan for five days in Paphos, with all its places on the site. New pages for Maa-Palaiokastro, the old town of Paphos and Kykkos Monastery with Throni. Also new: the wine bar Passione in Paphos and PAUL by Famagusta Gate in Nicosia.",
+      "more-food": "Twelve more cafés and bakeries and 23 more restaurants and bars, all with the mark Editors' choice: from the listening bar Ukiyo in Nicosia to a village tavern in Palaichori. Each page has prices, hours, a map and, where we found them, posts from Instagram.",
       "cafes": "Cafés and bakeries: a new section with 23 coffee shops, roasters, bakeries and dessert shops, with prices, hours, maps and photos on request.",
       "michelin-omodos": "Restaurants: 32 more places, from tavernas and grills to pizzerias and bars. Eight more hotels with a day pass, a mark for hotels with a Michelin Key, two guides, the first hotel in Cyprus with a Key and 24 hours in Omodos, and the hill Moutti tis Sotiras in the places to visit.",
       "design-restaurants": "A guide to five restaurants worth seeing for their interiors, with a new mark and filter, “Designer interior”, in the list of restaurants. New pages: Novikov in Limassol, Henry's in Nicosia and Elia Taste & More in Ayia Napa. The sections of the site are now ordered by how often people search for them.",
@@ -79,6 +81,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "paphos-5-days": "План на пять дней в Пафосе, и все его места есть на сайте. Новые страницы: Маа-Палеокастро, старый город Пафоса и монастырь Киккос с Трони. Ещё новое: винный бар Passione в Пафосе и PAUL у ворот Фамагусты в Никосии.",
+      "more-food": "Ещё 12 кафе и пекарен и 23 ресторана и бара, все с отметкой «Выбор редакции»: от винилового бара Ukiyo в Никосии до деревенской таверны в Палехори. На каждой странице есть цены, часы работы, карта и, где мы их нашли, посты из Instagram.",
       "cafes": "Кафе и пекарни: новый раздел с кофейнями, обжарочными, пекарнями и десертными (мест в нём: 23), с ценами, часами работы, картами и фото по клику.",
       "michelin-omodos": "Рестораны: ещё 32 места, от таверн и грилей до пиццерий и баров. Ещё восемь отелей с дневным пропуском, отметка для отелей с ключом Michelin, два путеводителя — о первом отеле Кипра с ключом и о 24 часах в Омодосе — и холм Мутти тис Сотирас среди мест, которые стоит посмотреть.",
       "design-restaurants": "Путеводитель по пяти ресторанам, которые стоит увидеть ради интерьера, а в списке ресторанов — новая отметка и фильтр «Дизайнерский интерьер». Новые страницы: Novikov в Лимасоле, Henry's в Никосии и Elia Taste & More в Айя-Напе. Разделы сайта теперь стоят в том порядке, в каком люди их ищут.",
@@ -133,6 +137,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "paphos-5-days": "Ένα πρόγραμμα για πέντε μέρες στην Πάφο, με όλα τα μέρη του στον ιστότοπο. Νέες σελίδες για το Μάα-Παλαιόκαστρο, την παλιά πόλη της Πάφου και τη Μονή Κύκκου με το Θρόνι. Νέα είναι επίσης το wine bar Passione στην Πάφο και το PAUL δίπλα στην Πύλη Αμμοχώστου στη Λευκωσία.",
+      "more-food": "Δώδεκα ακόμη καφέ και φούρνοι και 23 ακόμη εστιατόρια και μπαρ, όλα με το σήμα «Επιλογή της σύνταξης»: από το Ukiyo στη Λευκωσία, ένα μπαρ όπου ο κόσμος ακούει δίσκους, ως μια ταβέρνα χωριού στο Παλαιχώρι. Κάθε σελίδα έχει τιμές, ωράριο, χάρτη και, όπου βρήκαμε, αναρτήσεις από το Instagram.",
       "cafes": "Καφέ και φούρνοι: νέα ενότητα με καφέ, καβουρδιστήρια, φούρνους και ζαχαροπλαστεία, 23 μέρη συνολικά, με τιμές, ωράρια, χάρτες και φωτογραφίες όταν τις ζητήσετε.",
       "michelin-omodos": "Εστιατόρια: 32 ακόμη μέρη, από ταβέρνες και ψησταριές ως πιτσαρίες και μπαρ. Οκτώ ακόμη ξενοδοχεία με ημερήσιο πάσο, σήμα για ξενοδοχεία με Κλειδί Michelin, δύο αφιερώματα, το πρώτο ξενοδοχείο της Κύπρου με Κλειδί και 24 ώρες στο Όμοδος, και ο λόφος Μούττη της Σωτήρας στα μέρη που αξίζει να δείτε.",
       "design-restaurants": "Ένα αφιέρωμα σε πέντε εστιατόρια που αξίζει να δείτε για τον χώρο τους, με νέο σήμα και φίλτρο, «Design με υπογραφή», στη λίστα με τα εστιατόρια. Νέες σελίδες: Novikov στη Λεμεσό, Henry's στη Λευκωσία και Elia Taste & More στην Αγία Νάπα. Οι ενότητες του ιστότοπου είναι πλέον με τη σειρά που τις αναζητά ο κόσμος.",
@@ -187,6 +193,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "paphos-5-days": "תוכנית לחמישה ימים בפאפוס, וכל המקומות שבה נמצאים באתר. עמודים חדשים: מאא־פלאיוקסטרו, העיר העתיקה של פאפוס ומנזר קיקוס עם תרוני. וגם: בר היין Passione בפאפוס ו־PAUL ליד שער פמגוסטה בניקוסיה.",
+      "more-food": "עוד 12 בתי קפה ומאפיות ועוד 23 מסעדות וברים, כולם עם הסימון „בחירת המערכת”: מ־Ukiyo בניקוסיה, בר שבאים אליו להאזין לתקליטים, ועד טברנה כפרית בפלאיחורי. בכל עמוד יש מחירים, שעות, מפה, ובמקומות שמצאנו גם פוסטים מאינסטגרם.",
       "cafes": "בתי קפה ומאפיות: מדור חדש עם בתי קפה, בתי קלייה, מאפיות וקונדיטוריות (23 בסך הכול), עם מחירים, שעות, מפות ותמונות לפי בקשה.",
       "michelin-omodos": "מסעדות: עוד 32 מקומות, מטברנות וגרילים ועד פיצריות וברים. עוד שמונה מלונות עם כרטיס יומי, סימון למלונות עם מפתח מישלן, שני מדריכים, המלון הראשון בקפריסין עם מפתח ו־24 שעות באומודוס, ובמקומות לביקור הגבעה מוטי טיס סוטירס.",
       "design-restaurants": "מדריך לחמש מסעדות ששווה לראות בזכות עיצוב הפנים, עם סימון ומסנן חדשים ברשימת המסעדות: „חלל מעוצב”. עמודים חדשים: Novikov בלימסול, Henry's בניקוסיה ו־Elia Taste & More באיה נאפה. מדורי האתר מסודרים עכשיו לפי מה שמחפשים יותר.",
@@ -241,6 +249,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "paphos-5-days": "Plan na pięć dni w Pafos, a wszystkie jego miejsca są na naszej stronie. Nowe strony mają Maa-Palaiokastro, stare miasto w Pafos i klasztor Kykkos z Throni. Nowości to także bar winny Passione w Pafos i PAUL przy Bramie Famagusty w Nikozji.",
+      "more-food": "Dwanaście kolejnych kawiarni i piekarni oraz 23 kolejne restauracje i bary, wszystkie z oznaczeniem „Wybór redakcji”: od Ukiyo w Nikozji, baru do słuchania muzyki, po wiejską tawernę w Palaichori. Na każdej stronie są ceny, godziny, mapa i, jeśli je znaleźliśmy, posty z Instagrama.",
       "cafes": "Kawiarnie i piekarnie: nowy dział, a w nim kawiarnie, palarnie kawy, piekarnie i lokale z deserami (miejsc: 23), z cenami, godzinami, mapami i zdjęciami po kliknięciu.",
       "michelin-omodos": "Restauracje: 32 kolejne miejsca, od tawern i grilli po pizzerie i bary. Do tego osiem kolejnych hoteli z karnetem dziennym, oznaczenie hoteli z Kluczem Michelin, dwa przewodniki (pierwszy hotel na Cyprze z Kluczem i 24 godziny w Omodos) oraz wzgórze Moutti tis Sotiras w dziale „Co zobaczyć”.",
       "design-restaurants": "Przewodnik po pięciu restauracjach, które warto zobaczyć dla wnętrz, a na liście restauracji nowe oznaczenie i filtr „Designerskie wnętrze”. Nowe strony: Novikov w Limassolu, Henry's w Nikozji i Elia Taste & More w Ayia Napie. Działy serwisu są teraz ułożone w takiej kolejności, w jakiej ludzie ich szukają.",
@@ -295,6 +305,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "paphos-5-days": "Ein Plan für fünf Tage in Paphos, mit allen seinen Orten auf der Website. Neue Seiten zu Maa-Palaiokastro, zur Altstadt von Paphos und zum Kloster Kykkos mit Throni. Ebenfalls neu: die Weinbar Passione in Paphos und PAUL am Famagusta-Tor in Nikosia.",
+      "more-food": "Zwölf weitere Cafés und Bäckereien und 23 weitere Restaurants und Bars, alle mit dem Zeichen „Tipp der Redaktion“: von der Listening Bar Ukiyo in Nikosia, einer Bar zum Musikhören, bis zu einer Dorftaverne in Palaichori. Auf jeder Seite stehen Preise, Öffnungszeiten, eine Karte und, wo wir welche gefunden haben, Beiträge von Instagram.",
       "cafes": "Cafés und Bäckereien: ein neuer Bereich mit 23 Cafés, Röstereien, Bäckereien und Dessertläden, mit Preisen, Öffnungszeiten, Karten und Fotos auf Klick.",
       "michelin-omodos": "Restaurants: 32 weitere Lokale, von Tavernen und Grills bis zu Pizzerien und Bars. Acht weitere Hotels mit Day Pass, ein Zeichen für Hotels mit Michelin Key, zwei Ratgeber, das erste Hotel auf Zypern mit einem Key und 24 Stunden in Omodos, und der Hügel Moutti tis Sotiras bei den Orten.",
       "design-restaurants": "Ein Ratgeber zu fünf Restaurants mit sehenswertem Interieur, dazu in der Restaurantliste das neue Zeichen „Designer-Interieur“ mit einem Filter. Neue Seiten: Novikov in Limassol, Henry's in Nikosia und Elia Taste & More in Ayia Napa. Die Bereiche der Website sind jetzt danach geordnet, wie oft nach ihnen gesucht wird.",
@@ -349,6 +361,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "paphos-5-days": "En plan för fem dagar i Pafos, med alla platserna på webbplatsen. Nya sidor om Maa-Palaiokastro, gamla stan i Pafos och Kykkosklostret med Throni. Också nytt: vinbaren Passione i Pafos och PAUL vid Famagustaporten i Nicosia.",
+      "more-food": "Tolv kaféer och bagerier till och 23 restauranger och barer till, alla med märket Redaktionens val: från lyssningsbaren Ukiyo i Nicosia till en bytaverna i Palaichori. Varje sida har priser, öppettider, karta och, där vi hittade dem, inlägg från Instagram.",
       "cafes": "Kaféer och bagerier: en ny avdelning med 23 kaféer, rosterier, bagerier och dessertställen, med priser, öppettider, kartor och bilder som visas när du vill.",
       "michelin-omodos": "Restauranger: 32 ställen till, från tavernor och grillar till pizzerior och barer. Åtta nya hotell med dagspass, ett märke för hotell med Michelin Key, två guider, det första hotellet på Cypern med en Key och 24 timmar i Omodos, och kullen Moutti tis Sotiras bland platserna att besöka.",
       "design-restaurants": "En guide till fem restauranger som är värda att se för inredningen, med ett nytt märke och filter, ”Designad inredning”, i listan över restauranger. Nya sidor: Novikov i Limassol, Henry's i Nicosia och Elia Taste & More i Ayia Napa. Webbplatsens avdelningar står nu i den ordning som folk söker efter dem.",
@@ -403,6 +417,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "paphos-5-days": "Un plan pentru cinci zile în Paphos, cu toate locurile lui pe site. Pagini noi pentru Maa-Palaiokastro, orașul vechi din Paphos și Mănăstirea Kykkos cu Throni. Tot noi: wine barul Passione din Paphos și PAUL de lângă Poarta Famagusta, în Nicosia.",
+      "more-food": "Încă douăsprezece cafenele și brutării și încă 23 de restaurante și baruri, toate cu marcajul „Alegerea redacției”: de la Ukiyo, un bar din Nicosia unde vii să asculți viniluri, până la o tavernă de sat din Palaichori. Fiecare pagină are prețuri, program, o hartă și, acolo unde le-am găsit, postări de pe Instagram.",
       "cafes": "Cafenele și brutării: o secțiune nouă cu cafenele, prăjitorii, brutării și cofetării (23), cu prețuri, program, hărți și fotografii la cerere.",
       "michelin-omodos": "Restaurante: încă 32 de localuri, de la taverne și grilluri la pizzerii și baruri. Încă opt hoteluri cu day pass, un marcaj pentru hotelurile cu o Cheie Michelin, două ghiduri, primul hotel din Cipru cu o Cheie și 24 de ore în Omodos, și dealul Moutti tis Sotiras la locurile de vizitat.",
       "design-restaurants": "Un ghid cu cinci restaurante care merită văzute pentru interiorul lor, plus un marcaj și un filtru nou, „Interior de designer”, în lista de restaurante. Pagini noi: Novikov în Limassol, Henry's în Nicosia și Elia Taste & More în Ayia Napa. Secțiunile site-ului stau acum în ordinea în care le caută oamenii.",
@@ -457,6 +473,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "paphos-5-days": "Un programme de cinq jours à Paphos, avec tous ses lieux sur le site. De nouvelles pages sur Maa-Palaiokastro, la vieille ville de Paphos et le monastère de Kykkos avec Throni. Autres nouveautés : le bar à vin Passione à Paphos et PAUL près de la porte de Famagouste à Nicosie.",
+      "more-food": "Douze autres cafés et boulangeries et 23 autres restaurants et bars, tous avec la mention « Choix de la rédaction » : du bar d'écoute Ukiyo à Nicosie à une taverne de village à Palaichori. Chaque page donne les prix, les horaires, un plan et, quand nous en avons trouvé, des publications Instagram.",
       "cafes": "Cafés et boulangeries : une nouvelle rubrique avec 23 cafés, torréfacteurs, boulangeries et adresses de desserts, avec prix, horaires, plans et photos à la demande.",
       "michelin-omodos": "Restaurants : 32 adresses de plus, des tavernes et des grills aux pizzerias et aux bars. Huit hôtels de plus avec un day pass, une mention pour les hôtels avec une Clé Michelin, deux guides, le premier hôtel de Chypre avec une Clé et 24 heures à Omodos, et la colline Moutti tis Sotiras parmi les lieux à voir.",
       "design-restaurants": "Un guide de cinq restaurants à voir pour leur intérieur, avec une nouvelle mention et un nouveau filtre, « Intérieur design », dans la liste des restaurants. Nouvelles pages : Novikov à Limassol, Henry's à Nicosie et Elia Taste & More à Ayia Napa. Les rubriques du site sont maintenant rangées dans l'ordre où les gens les recherchent.",
@@ -511,6 +529,8 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "paphos-5-days": "Ötnapos terv Páfoszhoz, amelynek minden helye megtalálható az oldalon. Új oldalak: Maa-Palaiokastro, Páfosz óvárosa és a Kykkos-kolostor Thronival. Szintén új: a páfoszi Passione borbár és a PAUL a nicosiai Famagusta-kapunál.",
+      "more-food": "További tizenkét kávézó és pékség, valamint 23 étterem és bár, mind „A szerkesztőség választása” jelöléssel: az Ukiyo nevű nicosiai zenehallgató bártól (listening bar) egy palaichori falusi tavernáig. Minden oldalon vannak árak, nyitvatartás, térkép, és ahol találtunk, Instagram-bejegyzések is.",
       "cafes": "Kávézók és pékségek: új rovat 23 kávézóval, kávépörkölővel, pékséggel és desszertezővel, árakkal, nyitvatartással, térképpel és kérésre megjelenő fotókkal.",
       "michelin-omodos": "Éttermek: további 32 hely, a tavernáktól és grillezőktől a pizzériákig és bárokig. További nyolc szálloda napijeggyel, jelölés a Michelin-kulcsos szállodáknak, két útmutató (az első ciprusi szálloda Michelin-kulccsal, illetve 24 óra Omodosban), a látnivalók között pedig a Moutti tis Sotiras domb.",
       "design-restaurants": "Útmutató öt étteremről, amelyet a belső tere miatt érdemes megnézni, az éttermek listájában pedig új jelölés és szűrő: „Tervezői enteriőr”. Új oldalak: a limassoli Novikov, a nicosiai Henry's és az Ayia Napa-i Elia Taste & More. Az oldal rovatai mostantól aszerint sorakoznak, hogy mennyien keresik őket.",

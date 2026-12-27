@@ -165,11 +165,13 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "kykkos-monastery", region: "troodos", types: ["church"], lat: 34.98334, lng: 32.7413, fee: "free",
-    posts: [ig("DhRrm4glZrN", "prayerorthodoxy", "2026-12-23", false)],
+    id: "kykkos-monastery", region: "troodos", types: ["church"], lat: 34.98334, lng: 32.7413, fee: "free", gmaps: "14053936189470766770", pick: true,
+    posts: [ig("DMpkUR3JLxQ", "mytroodos", "2025-07-28", true), ig("DhRrm4glZrN", "prayerorthodoxy", "2026-12-23", false)],
     sources: [
       { name: "Wikipedia — Kykkos Monastery", url: "https://en.wikipedia.org/wiki/Kykkos_Monastery" },
       { name: "Visit Cyprus — Kykkos Monastery", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/" },
+      { name: "Visit Cyprus — Museum of Kykkos Monastery", url: "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/museum-of-kykkos-monastery/" },
+      { name: "Cyprus Alive — Throni tis Panagias", url: "https://cyprusalive.com/location/throni-tis-panagias" },
     ],
   },
   {
@@ -977,7 +979,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "fikardou", region: "nicosia", types: ["village", "history"], lat: 34.95927, lng: 33.17148, fee: "free",
-    posts: [ig("DgaJxESuJOG", "serenbuga", "2026-12-01", true), ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
+    posts: [ig("DgaJxESuJOG", "serenbuga", "2026-12-01", true), ig("DgpQMrGKwAe", "cypruslikealocal", "2026-12-07", true), ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
     sources: [
       { name: "Visit Cyprus — Fikardou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/" },
       { name: "Wikipedia — Fikardou", url: "https://en.wikipedia.org/wiki/Fikardou" },
@@ -1313,6 +1315,27 @@ export const SPOTS: Spot[] = [
     sources: [
       { name: "Oenou Yi Cottages — houses, prices and rules", url: "https://oenouyicottages.com.cy/our-rooms/" },
       { name: "Oenou Yi Winery — contacts", url: "https://oenouyiwine.com/contact/" },
+    ],
+  },
+  {
+    id: "maa-palaiokastro", region: "paphos", types: ["history"], lat: 34.85452, lng: 32.36354, fee: 2.5, gmaps: "11243044554112314209", pick: true,
+    posts: [ig("DIHXM3FtdAA", "mr_droner_cy", "2025-04-06", true)],
+    sources: [
+      { name: "Visit Cyprus — Maa-Palaeokastro, hours and ticket", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/maa-palaeokastro-archaeological-site-and-museum/" },
+      { name: "Cyprus Island — Maa-Palaiokastro museum", url: "https://www.cyprusisland.net/cyprus-museums-galleries/maa-palaiokastro-museum" },
+      { name: "Viotopo — Maa-Palaeokastro", url: "https://www.viotopo.com/places/en-archaeological-site-of-maa-palaeokastro-454" },
+      { name: "Wikipedia — Maa Palaeokastro", url: "https://en.wikipedia.org/wiki/Maa_Palaeokastro" },
+    ],
+  },
+  {
+    id: "paphos-old-town", region: "paphos", types: ["town", "history"], lat: 34.77839, lng: 32.41907, fee: "free", gmaps: "3511450763068746979",
+    posts: [],
+    sources: [
+      { name: "Choose Your Cyprus — Paphos old town", url: "https://chooseyourcyprus.com/paphos-old-town/" },
+      { name: "Cyprus Island — old town of Paphos", url: "https://cyprusisland.net/attractions/old-town-paphos" },
+      { name: "Leonardo Hotels — the old market of Paphos", url: "https://leonardo-hotels-cyprus.com/paphos/shopping/old-market" },
+      { name: "Cyprus Traveller Guide — the municipal market", url: "https://cyprustravellerguide.com/my-visit-to-the-municipal-market-in-the-old-town-of-paphos" },
+      { name: "Pafos Buses — route 610", url: "https://www.pafosbuses.com/" },
     ],
   },
 ];

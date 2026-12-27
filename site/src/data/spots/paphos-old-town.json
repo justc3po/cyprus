@@ -1,0 +1,801 @@
+{
+  "id": "paphos-old-town",
+  "tone": "terra",
+  "more": [
+    {
+      "kind": "food",
+      "path": "paphos/laona"
+    },
+    {
+      "kind": "food",
+      "path": "paphos/koutourou-ouzeri"
+    },
+    {
+      "kind": "food",
+      "path": "paphos/passione"
+    },
+    {
+      "kind": "food",
+      "path": "paphos/ta-pinakia"
+    },
+    {
+      "kind": "place",
+      "path": "paphos-harbour"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "guide",
+      "name": "Choose Your Cyprus: Paphos old town",
+      "url": "https://chooseyourcyprus.com/paphos-old-town/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Cyprus Island: old town of Paphos",
+      "url": "https://cyprusisland.net/attractions/old-town-paphos",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Leonardo Hotels: the old market of Paphos",
+      "url": "https://leonardo-hotels-cyprus.com/paphos/shopping/old-market",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Cyprus Traveller Guide: the municipal market",
+      "url": "https://cyprustravellerguide.com/my-visit-to-the-municipal-market-in-the-old-town-of-paphos",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: route 610",
+      "url": "https://www.pafosbuses.com/",
+      "date": "2026-12"
+    }
+  ],
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "seoTitle": "Paphos old town (Ktima): what to see, market hours",
+      "desc": "The old town of Paphos on the hill: the covered market, Ibrahim's Khan, Turkish baths, murals and small restaurants. Hours, bus 610 and where to eat.",
+      "lead": "Most visitors stay by the harbour and never go up the hill. That is a pity: up there is the town where the people of Paphos live, with small squares, a covered market, painted walls and good food. The locals call it Ktima.",
+      "facts": [
+        {
+          "k": "Entry",
+          "v": "Free"
+        },
+        {
+          "k": "Market",
+          "v": "Monday to Saturday, from about 9:00; closed on Sunday"
+        },
+        {
+          "k": "Bus",
+          "v": "610 from the harbour"
+        },
+        {
+          "k": "Car park",
+          "v": "Below the market"
+        },
+        {
+          "k": "Best time",
+          "v": "In the morning for the market, in the evening for dinner"
+        },
+        {
+          "k": "Plan",
+          "v": "Two or three hours"
+        }
+      ],
+      "body": [
+        {
+          "h": "The market",
+          "p": [
+            "The market hall is from the 1920s. In the past farmers sold meat, fish and vegetables in it. Now there are leather bags, lace, jewellery, ceramics, honey and sweets. The fruit and vegetables have moved next door.",
+            "Websites give different closing times, from 13:30 to 18:00, and some shops close earlier than others. So come in the morning."
+          ]
+        },
+        {
+          "h": "Ibrahim's Khan and the baths",
+          "p": [
+            "A khan is an old inn where merchants slept and left their animals. Ibrahim's Khan stood empty from the 1960s and was then repaired. In it there are workshops: painting, silk, wood, ceramics and jewellery.",
+            "A few minutes away are the Ottoman baths with their round domes, built in 1592. People washed there until the 1950s. In the same part of the town, Mouttalos, is the mosque of Ayia Sofia, which was once a church."
+          ]
+        },
+        {
+          "h": "Squares and painted walls",
+          "p": [
+            "In 2017 Paphos was a European Capital of Culture, and before that the centre was repaired. Kennedy Square got trees and benches, and Makariou Avenue became a pleasant shopping street. In the lanes around it you will find large murals. There is no official route, just walk.",
+            "By the park are the town hall, the library and other buildings with columns from the first half of the 20th century."
+          ]
+        },
+        {
+          "h": "Where to eat",
+          "p": [
+            "For lunch go to Laona, a family place with home cooking. In the evening there are Koutourou Ouzeri behind the town hall, Ta Pinakia on Kennedy Square and the wine bar Passione on Makariou Avenue. They are small, so book a table."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the old town of Paphos worth visiting?",
+          "a": "Yes, for half a day. It is quieter and more real than the harbour, and the food is good."
+        },
+        {
+          "q": "How do I get there from Kato Paphos?",
+          "a": "By bus 610 from the harbour, or by car: there is a large car park below the market."
+        },
+        {
+          "q": "Is the market open on Sunday?",
+          "a": "No. Come from Monday to Saturday, best of all in the morning."
+        }
+      ]
+    },
+    "el": {
+      "seoTitle": "Παλιά πόλη της Πάφου (Κτήμα): τι να δείτε, ώρες αγοράς",
+      "desc": "Η παλιά πόλη της Πάφου στον λόφο: σκεπαστή αγορά, Χάνι του Ιμπραήμ, οθωμανικά λουτρά, τοιχογραφίες και μικρά εστιατόρια. Ώρες, λεωφορείο 610, φαγητό.",
+      "lead": "Οι περισσότεροι επισκέπτες μένουν στο λιμάνι και δεν ανεβαίνουν ποτέ στον λόφο. Κρίμα, γιατί εκεί πάνω είναι η πόλη όπου ζουν οι Παφίτες, με μικρές πλατείες, σκεπαστή αγορά, ζωγραφισμένους τοίχους και καλό φαγητό. Οι ντόπιοι τη λένε Κτήμα.",
+      "facts": [
+        {
+          "k": "Είσοδος",
+          "v": "Δωρεάν"
+        },
+        {
+          "k": "Αγορά",
+          "v": "Δευτέρα ως Σάββατο, από τις 9:00 περίπου· κλειστή την Κυριακή"
+        },
+        {
+          "k": "Λεωφορείο",
+          "v": "610 από το λιμάνι"
+        },
+        {
+          "k": "Πάρκινγκ",
+          "v": "Κάτω από την αγορά"
+        },
+        {
+          "k": "Καλύτερη ώρα",
+          "v": "Το πρωί για την αγορά, το βράδυ για φαγητό"
+        },
+        {
+          "k": "Υπολογίστε",
+          "v": "Δύο με τρεις ώρες"
+        }
+      ],
+      "body": [
+        {
+          "h": "Η αγορά",
+          "p": [
+            "Το κτίριο της αγοράς είναι από τη δεκαετία του 1920. Παλιά οι παραγωγοί πουλούσαν μέσα κρέας, ψάρι και λαχανικά. Τώρα υπάρχουν δερμάτινες τσάντες, δαντέλες, κοσμήματα, κεραμικά, μέλι και γλυκά. Τα φρούτα και τα λαχανικά έχουν μεταφερθεί δίπλα.",
+            "Οι ιστότοποι δίνουν διαφορετικές ώρες για το κλείσιμο, από 13:30 ως 18:00, και κάποια μαγαζιά κλείνουν πιο νωρίς από άλλα. Ελάτε λοιπόν το πρωί."
+          ]
+        },
+        {
+          "h": "Το Χάνι του Ιμπραήμ και τα λουτρά",
+          "p": [
+            "Χάνι είναι ένα παλιό πανδοχείο, όπου κοιμόνταν οι έμποροι και άφηναν τα ζώα τους. Το Χάνι του Ιμπραήμ έμεινε άδειο από τη δεκαετία του 1960 και αργότερα επισκευάστηκε. Μέσα υπάρχουν εργαστήρια: ζωγραφική, μετάξι, ξύλο, κεραμική και κόσμημα.",
+            "Λίγα λεπτά πιο πέρα είναι τα οθωμανικά λουτρά με τους στρογγυλούς τρούλους, χτισμένα το 1592. Ο κόσμος πλενόταν εκεί ως τη δεκαετία του 1950. Στην ίδια γειτονιά, στον Μούτταλο, είναι και το τζαμί της Αγίας Σοφίας, που κάποτε ήταν εκκλησία."
+          ]
+        },
+        {
+          "h": "Πλατείες και ζωγραφισμένοι τοίχοι",
+          "p": [
+            "Το 2017 η Πάφος ήταν Πολιτιστική Πρωτεύουσα της Ευρώπης, και πιο πριν το κέντρο ανακαινίστηκε. Η πλατεία Kennedy απέκτησε δέντρα και παγκάκια, και η λεωφόρος Makariou έγινε ένας ευχάριστος δρόμος για ψώνια. Στα σοκάκια γύρω της θα βρείτε μεγάλες τοιχογραφίες. Επίσημη διαδρομή δεν υπάρχει, απλώς περπατήστε.",
+            "Δίπλα στο πάρκο είναι το δημαρχείο, η βιβλιοθήκη και άλλα κτίρια με κίονες από το πρώτο μισό του 20ού αιώνα."
+          ]
+        },
+        {
+          "h": "Πού να φάτε",
+          "p": [
+            "Για μεσημεριανό πηγαίνετε στο Laona, ένα οικογενειακό μαγαζί με σπιτικό φαγητό. Για το βράδυ υπάρχουν το Koutourou Ouzeri πίσω από το δημαρχείο, το Ta Pinakia στην πλατεία Kennedy και το wine bar Passione στη λεωφόρο Makariou. Είναι μικρά, γι' αυτό κλείστε τραπέζι."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Αξίζει να δω την παλιά πόλη της Πάφου;",
+          "a": "Ναι, για μισή μέρα. Είναι πιο ήσυχη και πιο αληθινή από το λιμάνι, και το φαγητό είναι καλό."
+        },
+        {
+          "q": "Πώς πάω εκεί από την Κάτω Πάφο;",
+          "a": "Με το λεωφορείο 610 από το λιμάνι ή με αυτοκίνητο: κάτω από την αγορά υπάρχει μεγάλο πάρκινγκ."
+        },
+        {
+          "q": "Είναι ανοιχτή η αγορά την Κυριακή;",
+          "a": "Όχι. Ελάτε Δευτέρα ως Σάββατο, καλύτερα το πρωί."
+        }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Старый город Пафоса (Ктима): что посмотреть и рынок",
+      "desc": "Старый город Пафоса на холме: крытый рынок, Ibrahim's Khan, турецкая баня, муралы и маленькие рестораны. Часы работы, автобус 610 и где поесть.",
+      "lead": "Большинство приезжих остаётся у гавани и наверх, на холм, так и не поднимается. А жаль: там город, где живут сами пафосцы, с маленькими площадями, крытым рынком, расписанными стенами и хорошей едой. Местные называют его Ктима.",
+      "facts": [
+        {
+          "k": "Вход",
+          "v": "Бесплатно"
+        },
+        {
+          "k": "Рынок",
+          "v": "С понедельника по субботу, примерно с 9:00; в воскресенье закрыт"
+        },
+        {
+          "k": "Автобус",
+          "v": "610 от гавани"
+        },
+        {
+          "k": "Парковка",
+          "v": "Ниже рынка"
+        },
+        {
+          "k": "Лучшее время",
+          "v": "Утро для рынка, вечер для ужина"
+        },
+        {
+          "k": "Сколько времени",
+          "v": "Два-три часа"
+        }
+      ],
+      "body": [
+        {
+          "h": "Рынок",
+          "p": [
+            "Здание рынка построено в 1920-х. Раньше крестьяне продавали в нём мясо, рыбу и овощи. Теперь здесь кожаные сумки, кружево, украшения, керамика, мёд и сладости. Фрукты и овощи переехали в соседнее здание.",
+            "Сайты указывают разное время закрытия, от 13:30 до 18:00, и одни лавки закрываются раньше других. Поэтому приходите утром."
+          ]
+        },
+        {
+          "h": "Ibrahim's Khan и бани",
+          "p": [
+            "Хан — это старый постоялый двор, караван-сарай, где ночевали купцы и оставляли своих животных. Ibrahim's Khan пустовал с 1960-х, а потом его отремонтировали. Теперь в нём мастерские: живопись, шёлк, дерево, керамика и украшения.",
+            "В нескольких минутах отсюда стоят османские бани с круглыми куполами, построенные в 1592 году. Мыться сюда ходили до 1950-х. В той же части города, Мутталосе, находится мечеть Айя-София, которая когда-то была церковью."
+          ]
+        },
+        {
+          "h": "Площади и расписанные стены",
+          "p": [
+            "В 2017 году Пафос был культурной столицей Европы, и перед этим центр привели в порядок. На площади Kennedy появились деревья и скамейки, а проспект Makariou стал приятной торговой улицей. В переулках вокруг вы увидите большие муралы. Официального маршрута нет, просто гуляйте.",
+            "У парка стоят мэрия, библиотека и другие здания с колоннами, построенные в первой половине XX века."
+          ]
+        },
+        {
+          "h": "Где поесть",
+          "p": [
+            "На обед идите в Laona, семейное место с домашней кухней. Вечером есть Koutourou Ouzeri за мэрией, Ta Pinakia на площади Kennedy и винный бар Passione на проспекте Makariou. Они маленькие, так что столик лучше забронировать."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Стоит ли идти в старый город Пафоса?",
+          "a": "Да, на полдня. Здесь спокойнее, чем в гавани, и больше настоящей жизни, а еда хорошая."
+        },
+        {
+          "q": "Как добраться из Като-Пафоса?",
+          "a": "На автобусе 610 от гавани или на машине: ниже рынка есть большая парковка."
+        },
+        {
+          "q": "Открыт ли рынок в воскресенье?",
+          "a": "Нет. Приходите с понедельника по субботу, лучше всего утром."
+        }
+      ]
+    },
+    "he": {
+      "seoTitle": "העיר העתיקה של פאפוס (קטימה): מה לראות ושעות השוק",
+      "desc": "העיר העתיקה של פאפוס על הגבעה: השוק המקורה, החאן של איברהים, מרחצאות טורקיים, ציורי קיר ומסעדות קטנות. שעות, אוטובוס 610 ואיפה לאכול.",
+      "lead": "רוב המבקרים נשארים ליד הנמל ולא עולים אל הגבעה. חבל: שם למעלה נמצאת העיר שבה חיים אנשי פאפוס, עם כיכרות קטנות, שוק מקורה, קירות מצוירים ואוכל טוב. המקומיים קוראים לה קטימה.",
+      "facts": [
+        {
+          "k": "כניסה",
+          "v": "בחינם"
+        },
+        {
+          "k": "השוק",
+          "v": "שני עד שבת, מ־09:00 בערך; סגור בראשון"
+        },
+        {
+          "k": "אוטובוס",
+          "v": "610 מהנמל"
+        },
+        {
+          "k": "חניון",
+          "v": "מתחת לשוק"
+        },
+        {
+          "k": "הזמן הכי טוב",
+          "v": "בבוקר לשוק, בערב לארוחה"
+        },
+        {
+          "k": "כמה זמן",
+          "v": "שעתיים או שלוש"
+        }
+      ],
+      "body": [
+        {
+          "h": "השוק",
+          "p": [
+            "אולם השוק הוא משנות ה־20 של המאה ה־20. בעבר מכרו בו חקלאים בשר, דגים וירקות. היום יש בו תיקי עור, תחרה, תכשיטים, קרמיקה, דבש ומתוקים. הפירות והירקות עברו למבנה הסמוך.",
+            "באתרים שונים מופיעות שעות סגירה שונות, מ־13:30 עד 18:00, וחלק מהחנויות נסגרות מוקדם יותר מאחרות. אז בואו בבוקר."
+          ]
+        },
+        {
+          "h": "החאן של איברהים והמרחצאות",
+          "p": [
+            "חאן הוא אכסניה ישנה, שבה ישנו סוחרים והשאירו את הבהמות שלהם. החאן של איברהים עמד ריק משנות ה־60, ואחר כך שופץ. יש בו סדנאות: ציור, משי, עץ, קרמיקה ותכשיטים.",
+            "במרחק של כמה דקות נמצאים המרחצאות העות'מאניים עם הכיפות העגולות, שנבנו ב־1592. אנשים התרחצו בהם עד שנות ה־50. באותו חלק של העיר, מוטאלוס, עומד המסגד איה סופיה, שהיה פעם כנסייה."
+          ]
+        },
+        {
+          "h": "כיכרות וקירות מצוירים",
+          "p": [
+            "ב־2017 הייתה פאפוס בירת תרבות אירופית, ולפני כן שיפצו את המרכז. בכיכר Kennedy הוסיפו עצים וספסלים, ושדרת Makariou נהייתה רחוב קניות נעים. בסמטאות שמסביב תמצאו ציורי קיר גדולים. אין מסלול רשמי, פשוט הסתובבו.",
+            "ליד הפארק עומדים בניין העירייה, הספרייה ומבנים נוספים עם עמודים מהמחצית הראשונה של המאה ה־20."
+          ]
+        },
+        {
+          "h": "איפה לאכול",
+          "p": [
+            "לצהריים לכו ל־Laona, מקום משפחתי עם בישול ביתי. בערב יש את Koutourou Ouzeri מאחורי בניין העירייה, את Ta Pinakia בכיכר Kennedy ואת בר היין Passione בשדרת Makariou. המקומות קטנים, אז הזמינו שולחן."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "שווה לבקר בעיר העתיקה של פאפוס?",
+          "a": "כן, לחצי יום. היא שקטה ואמיתית יותר מהנמל, והאוכל טוב."
+        },
+        {
+          "q": "איך מגיעים לשם מקאטו פאפוס?",
+          "a": "באוטובוס 610 מהנמל, או ברכב: מתחת לשוק יש חניון גדול."
+        },
+        {
+          "q": "השוק פתוח ביום ראשון?",
+          "a": "לא. בואו משני עד שבת, והכי טוב בבוקר."
+        }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Stare miasto w Pafos (Ktima): co zobaczyć, targ",
+      "desc": "Stare miasto w Pafos na wzgórzu: hala targowa, Ibrahim's Khan, łaźnie tureckie, murale i małe restauracje. Godziny, autobus 610 i gdzie zjeść.",
+      "lead": "Większość przyjezdnych zostaje przy porcie i nigdy nie wjeżdża na wzgórze. Szkoda, bo na górze jest miasto, w którym mieszkają ludzie z Pafos: małe place, hala targowa, malowane ściany i dobre jedzenie. Miejscowi mówią na nie Ktima.",
+      "facts": [
+        {
+          "k": "Wstęp",
+          "v": "Wolny"
+        },
+        {
+          "k": "Targ",
+          "v": "Od poniedziałku do soboty, od około 9:00; w niedziele zamknięty"
+        },
+        {
+          "k": "Autobus",
+          "v": "610 z portu"
+        },
+        {
+          "k": "Parking",
+          "v": "Poniżej targu"
+        },
+        {
+          "k": "Najlepszy czas",
+          "v": "Rano na targ, wieczorem na kolację"
+        },
+        {
+          "k": "Zaplanuj",
+          "v": "Dwie lub trzy godziny"
+        }
+      ],
+      "body": [
+        {
+          "h": "Targ",
+          "p": [
+            "Hala targowa pochodzi z lat 20. XX wieku. Dawniej rolnicy sprzedawali w niej mięso, ryby i warzywa. Teraz są tu skórzane torby, koronki, biżuteria, ceramika, miód i słodycze. Owoce i warzywa przeniosły się obok.",
+            "Strony internetowe podają różne godziny zamknięcia, od 13:30 do 18:00, a niektóre stoiska zamykają się wcześniej niż inne. Dlatego przyjdź rano."
+          ]
+        },
+        {
+          "h": "Ibrahim's Khan i łaźnie",
+          "p": [
+            "Khan to dawny zajazd, w którym kupcy nocowali i zostawiali zwierzęta. Ibrahim's Khan od lat 60. XX wieku stał pusty, a potem go odnowiono. Są w nim pracownie: malarstwo, jedwab, drewno, ceramika i biżuteria.",
+            "Kilka minut dalej są osmańskie łaźnie z okrągłymi kopułami, zbudowane w 1592 roku. Ludzie myli się tam do lat 50. XX wieku. W tej samej części miasta, Mouttalos, stoi meczet Ayia Sofia, który kiedyś był kościołem."
+          ]
+        },
+        {
+          "h": "Place i malowane ściany",
+          "p": [
+            "W 2017 roku Pafos było Europejską Stolicą Kultury i przed tym rokiem odnowiono centrum. Na placu Kennedy pojawiły się drzewa i ławki, a aleja Makariou stała się przyjemną ulicą handlową. W uliczkach dookoła znajdziesz duże murale. Oficjalnej trasy nie ma, po prostu spaceruj.",
+            "Przy parku stoją ratusz, biblioteka i inne budynki z kolumnami z pierwszej połowy XX wieku."
+          ]
+        },
+        {
+          "h": "Gdzie zjeść",
+          "p": [
+            "Na lunch idź do Laony, rodzinnego miejsca z domową kuchnią. Wieczorem są Koutourou Ouzeri za ratuszem, Ta Pinakia przy placu Kennedy i bar winny Passione przy alei Makariou. Są małe, więc zarezerwuj stolik."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy warto zobaczyć stare miasto w Pafos?",
+          "a": "Tak, na pół dnia. Jest spokojniejsze i prawdziwsze niż port, a jedzenie jest dobre."
+        },
+        {
+          "q": "Jak tam dojechać z Kato Pafos?",
+          "a": "Autobusem 610 z portu albo samochodem: poniżej targu jest duży parking."
+        },
+        {
+          "q": "Czy targ jest otwarty w niedziele?",
+          "a": "Nie. Przyjdź od poniedziałku do soboty, najlepiej rano."
+        }
+      ]
+    },
+    "de": {
+      "seoTitle": "Altstadt von Paphos (Ktima): was man sieht, Marktzeiten",
+      "desc": "Die Altstadt von Paphos auf dem Hügel: Markthalle, Ibrahim's Khan, türkische Bäder, Wandbilder und kleine Restaurants. Zeiten, Bus 610 und wo man isst.",
+      "lead": "Die meisten Besucher bleiben am Hafen und fahren nie den Hügel hinauf. Das ist schade: Oben liegt die Stadt, in der die Leute von Paphos leben, mit kleinen Plätzen, einer Markthalle, bemalten Wänden und gutem Essen. Die Einheimischen nennen sie Ktima.",
+      "facts": [
+        {
+          "k": "Eintritt",
+          "v": "Kostenlos"
+        },
+        {
+          "k": "Markt",
+          "v": "Montags bis samstags, ab etwa 9:00 Uhr; sonntags geschlossen"
+        },
+        {
+          "k": "Bus",
+          "v": "610 ab dem Hafen"
+        },
+        {
+          "k": "Parkplatz",
+          "v": "Unterhalb des Marktes"
+        },
+        {
+          "k": "Beste Zeit",
+          "v": "Vormittags für den Markt, abends zum Essen"
+        },
+        {
+          "k": "Einplanen",
+          "v": "Zwei bis drei Stunden"
+        }
+      ],
+      "body": [
+        {
+          "h": "Der Markt",
+          "p": [
+            "Die Markthalle stammt aus den 1920er-Jahren. Früher verkauften hier Bauern Fleisch, Fisch und Gemüse. Heute gibt es Ledertaschen, Spitze, Schmuck, Keramik, Honig und Süßigkeiten. Obst und Gemüse sind nach nebenan gezogen.",
+            "Die Websites nennen verschiedene Schließzeiten, von 13:30 bis 18:00 Uhr, und manche Läden schließen früher als andere. Also am Vormittag kommen."
+          ]
+        },
+        {
+          "h": "Ibrahim's Khan und die Bäder",
+          "p": [
+            "Ein Khan ist eine alte Herberge, in der Händler schliefen und ihre Tiere unterstellten. Ibrahim's Khan stand seit den 1960er-Jahren leer und wurde dann instand gesetzt. Heute gibt es darin Werkstätten: Malerei, Seide, Holz, Keramik und Schmuck.",
+            "Ein paar Minuten weiter stehen die osmanischen Bäder mit ihren runden Kuppeln, erbaut 1592. Bis in die 1950er-Jahre wuschen sich die Leute dort. Im selben Teil der Stadt, in Mouttalos, steht die Moschee Ayia Sofia, die einmal eine Kirche war."
+          ]
+        },
+        {
+          "h": "Plätze und bemalte Wände",
+          "p": [
+            "2017 war Paphos Kulturhauptstadt Europas, und davor wurde das Zentrum erneuert. Der Kennedy Square bekam Bäume und Bänke, und die Makariou Avenue wurde zu einer angenehmen Einkaufsstraße. In den Gassen rundherum findet man große Wandbilder. Eine offizielle Route gibt es nicht, einfach loslaufen.",
+            "Am Park stehen das Rathaus, die Bibliothek und andere Gebäude mit Säulen aus der ersten Hälfte des 20. Jahrhunderts."
+          ]
+        },
+        {
+          "h": "Wo man isst",
+          "p": [
+            "Mittags geht man zu Laona, einem Familienlokal mit Hausmannskost. Abends gibt es Koutourou Ouzeri hinter dem Rathaus, Ta Pinakia am Kennedy Square und die Weinbar Passione an der Makariou Avenue. Sie sind klein, also einen Tisch reservieren."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Lohnt sich die Altstadt von Paphos?",
+          "a": "Ja, für einen halben Tag. Sie ist ruhiger und echter als der Hafen, und das Essen ist gut."
+        },
+        {
+          "q": "Wie kommt man von Kato Paphos hin?",
+          "a": "Mit dem Bus 610 ab dem Hafen oder mit dem Auto: Unterhalb des Marktes gibt es einen großen Parkplatz."
+        },
+        {
+          "q": "Hat der Markt sonntags geöffnet?",
+          "a": "Nein. Montags bis samstags kommen, am besten vormittags."
+        }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Gamla stan i Pafos (Ktima): sevärt och marknadens tider",
+      "desc": "Gamla stan i Pafos uppe på kullen: saluhallen, Ibrahim's Khan, turkiska bad, väggmålningar och små restauranger. Öppettider, buss 610 och var du äter.",
+      "lead": "De flesta besökare stannar vid hamnen och tar sig aldrig upp på kullen. Det är synd: där uppe ligger staden där Pafosborna bor, med små torg, en saluhall, målade väggar och god mat. Lokalbefolkningen kallar den Ktima.",
+      "facts": [
+        {
+          "k": "Inträde",
+          "v": "Gratis"
+        },
+        {
+          "k": "Marknaden",
+          "v": "Måndag till lördag, från omkring 9.00; stängd på söndagar"
+        },
+        {
+          "k": "Buss",
+          "v": "610 från hamnen"
+        },
+        {
+          "k": "Parkering",
+          "v": "Nedanför marknaden"
+        },
+        {
+          "k": "Bästa tiden",
+          "v": "På morgonen för marknaden, på kvällen för middag"
+        },
+        {
+          "k": "Räkna med",
+          "v": "Två eller tre timmar"
+        }
+      ],
+      "body": [
+        {
+          "h": "Marknaden",
+          "p": [
+            "Saluhallen är från 1920-talet. Förr sålde bönder kött, fisk och grönsaker här. Nu finns läderväskor, spetsar, smycken, keramik, honung och sötsaker. Frukten och grönsakerna har flyttat till huset intill.",
+            "Webbplatser anger olika stängningstider, från 13.30 till 18.00, och en del butiker stänger tidigare än andra. Kom därför på morgonen."
+          ]
+        },
+        {
+          "h": "Ibrahim's Khan och baden",
+          "p": [
+            "En khan är ett gammalt värdshus där köpmän sov och lämnade sina djur. Ibrahim's Khan stod tom från 1960-talet och rustades sedan upp. Där finns verkstäder: måleri, siden, trä, keramik och smycken.",
+            "Några minuter bort ligger de osmanska baden med sina runda kupoler, byggda 1592. Folk badade här fram till 1950-talet. I samma del av staden, Mouttalos, ligger moskén Ayia Sofia, som en gång var kyrka."
+          ]
+        },
+        {
+          "h": "Torg och målade väggar",
+          "p": [
+            "2017 var Pafos europeisk kulturhuvudstad, och innan dess rustades centrum upp. Kennedy Square fick träd och bänkar, och Makariou Avenue blev en trevlig shoppinggata. I gränderna runt omkring hittar du stora väggmålningar. Det finns ingen officiell rutt, det är bara att gå.",
+            "Vid parken ligger stadshuset, biblioteket och andra byggnader med kolonner från första halvan av 1900-talet."
+          ]
+        },
+        {
+          "h": "Var du kan äta",
+          "p": [
+            "Till lunch går du till Laona, ett familjeställe med husmanskost. På kvällen finns Koutourou Ouzeri bakom stadshuset, Ta Pinakia på Kennedy Square och vinbaren Passione på Makariou Avenue. De är små, så boka bord."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Är gamla stan i Pafos värd ett besök?",
+          "a": "Ja, en halv dag. Den är lugnare och äktare än hamnen, och maten är god."
+        },
+        {
+          "q": "Hur tar jag mig dit från Kato Pafos?",
+          "a": "Med buss 610 från hamnen eller med bil: nedanför marknaden finns en stor parkering."
+        },
+        {
+          "q": "Har marknaden öppet på söndagar?",
+          "a": "Nej. Kom måndag till lördag, helst på morgonen."
+        }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Orașul vechi din Paphos (Ktima): ce vezi, programul pieței",
+      "desc": "Orașul vechi din Paphos, pe deal: piața acoperită, Hanul lui Ibrahim, băi turcești, picturi murale și restaurante mici. Program, autobuzul 610, unde mănânci.",
+      "lead": "Cei mai mulți vizitatori rămân lângă port și nu urcă niciodată dealul. Păcat: acolo sus e orașul în care trăiesc oamenii din Paphos, cu piețe mici, o hală acoperită, ziduri pictate și mâncare bună. Localnicii îi spun Ktima.",
+      "facts": [
+        {
+          "k": "Intrare",
+          "v": "Gratuită"
+        },
+        {
+          "k": "Piața",
+          "v": "Luni–sâmbătă, de pe la 9:00; duminica închisă"
+        },
+        {
+          "k": "Autobuz",
+          "v": "610 din port"
+        },
+        {
+          "k": "Parcare",
+          "v": "Mai jos de piață"
+        },
+        {
+          "k": "Când e cel mai bine",
+          "v": "Dimineața pentru piață, seara pentru cină"
+        },
+        {
+          "k": "Cât durează",
+          "v": "Două sau trei ore"
+        }
+      ],
+      "body": [
+        {
+          "h": "Piața acoperită",
+          "p": [
+            "Hala pieței e din anii 1920. Pe vremuri, fermierii vindeau în ea carne, pește și legume. Acum sunt genți de piele, dantelă, bijuterii, ceramică, miere și dulciuri. Fructele și legumele s-au mutat alături.",
+            "Site-urile dau ore de închidere diferite, de la 13:30 la 18:00, iar unele magazine închid mai devreme decât altele. Așa că vino dimineața."
+          ]
+        },
+        {
+          "h": "Hanul lui Ibrahim și băile",
+          "p": [
+            "Un khan e un han vechi, unde negustorii dormeau și își lăsau animalele. Hanul lui Ibrahim (Ibrahim's Khan) a stat gol din anii 1960, iar apoi a fost reparat. În el sunt ateliere: pictură, mătase, lemn, ceramică și bijuterii.",
+            "La câteva minute sunt băile otomane, cu cupolele lor rotunde, construite în 1592. Oamenii s-au spălat acolo până în anii 1950. În aceeași parte a orașului, Mouttalos, e moscheea Ayia Sofia, care a fost cândva biserică."
+          ]
+        },
+        {
+          "h": "Piețe și ziduri pictate",
+          "p": [
+            "În 2017, Paphos a fost Capitală Europeană a Culturii, iar înainte de asta centrul a fost refăcut. Piața Kennedy a primit copaci și bănci, iar Makariou Avenue a devenit o stradă comercială plăcută. Pe străduțele din jur vei găsi picturi murale mari. Nu există un traseu oficial, doar plimbă-te.",
+            "Lângă parc sunt primăria, biblioteca și alte clădiri cu coloane din prima jumătate a secolului al XX-lea."
+          ]
+        },
+        {
+          "h": "Unde mănânci",
+          "p": [
+            "La prânz mergi la Laona, un local de familie cu mâncare de casă. Seara sunt Koutourou Ouzeri, în spatele primăriei, Ta Pinakia, în piața Kennedy, și wine barul Passione, pe Makariou Avenue. Sunt mici, așa că rezervă o masă."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Merită vizitat orașul vechi din Paphos?",
+          "a": "Da, pentru o jumătate de zi. E mai liniștit și mai adevărat decât portul, iar mâncarea e bună."
+        },
+        {
+          "q": "Cum ajung acolo din Kato Paphos?",
+          "a": "Cu autobuzul 610 din port sau cu mașina: mai jos de piață e o parcare mare."
+        },
+        {
+          "q": "Piața e deschisă duminica?",
+          "a": "Nu. Vino de luni până sâmbătă, cel mai bine dimineața."
+        }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Vieille ville de Paphos (Ktima) : que voir, marché, horaires",
+      "desc": "La vieille ville de Paphos, sur la colline : marché couvert, khan d'Ibrahim, bains turcs, murs peints et petits restaurants. Horaires, bus 610, où manger.",
+      "lead": "La plupart des visiteurs restent près du port et ne montent jamais sur la colline. C'est dommage : là-haut se trouve la ville où vivent les gens de Paphos, avec de petites places, un marché couvert, des murs peints et de bonnes tables. Les habitants l'appellent Ktima.",
+      "facts": [
+        {
+          "k": "Entrée",
+          "v": "Gratuite"
+        },
+        {
+          "k": "Marché",
+          "v": "Du lundi au samedi, dès 9h environ ; fermé le dimanche"
+        },
+        {
+          "k": "Bus",
+          "v": "610 depuis le port"
+        },
+        {
+          "k": "Parking",
+          "v": "En contrebas du marché"
+        },
+        {
+          "k": "Meilleur moment",
+          "v": "Le matin pour le marché, le soir pour dîner"
+        },
+        {
+          "k": "À prévoir",
+          "v": "Deux ou trois heures"
+        }
+      ],
+      "body": [
+        {
+          "h": "Le marché",
+          "p": [
+            "La halle du marché date des années 1920. Autrefois, les paysans y vendaient de la viande, du poisson et des légumes. Aujourd'hui, on y trouve des sacs en cuir, de la dentelle, des bijoux, de la céramique, du miel et des douceurs. Les fruits et les légumes ont déménagé juste à côté.",
+            "Les sites donnent des heures de fermeture différentes, de 13h30 à 18h, et certaines boutiques ferment plus tôt que d'autres. Venez donc le matin."
+          ]
+        },
+        {
+          "h": "Le khan d'Ibrahim et les bains",
+          "p": [
+            "Un khan est une ancienne auberge où les marchands dormaient et laissaient leurs bêtes. Le khan d'Ibrahim (Ibrahim's Khan) est resté vide à partir des années 1960, puis il a été restauré. On y trouve des ateliers : peinture, soie, bois, céramique et bijoux.",
+            "À quelques minutes se trouvent les bains ottomans aux coupoles rondes, construits en 1592. On s'y est lavé jusque dans les années 1950. Dans la même partie de la ville, à Mouttalos, il y a la mosquée Ayia Sofia, qui était autrefois une église."
+          ]
+        },
+        {
+          "h": "Des places et des murs peints",
+          "p": [
+            "En 2017, Paphos était Capitale européenne de la culture, et avant cela le centre a été rénové. La place Kennedy a reçu des arbres et des bancs, et l'avenue Makariou est devenue une rue commerçante agréable. Dans les ruelles autour, vous trouverez de grandes peintures murales. Il n'y a pas de parcours officiel, promenez-vous simplement.",
+            "Près du parc se trouvent l'hôtel de ville, la bibliothèque et d'autres bâtiments à colonnes de la première moitié du XXe siècle."
+          ]
+        },
+        {
+          "h": "Où manger",
+          "p": [
+            "Pour le déjeuner, allez chez Laona, une adresse familiale à la cuisine maison. Le soir, il y a Koutourou Ouzeri derrière l'hôtel de ville, Ta Pinakia sur la place Kennedy et le bar à vin Passione avenue Makariou. Ils sont petits : réservez une table."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "La vieille ville de Paphos vaut-elle la visite ?",
+          "a": "Oui, pour une demi-journée. C'est plus calme et plus authentique que le port, et on y mange bien."
+        },
+        {
+          "q": "Comment y aller depuis Kato Paphos ?",
+          "a": "Avec le bus 610 depuis le port, ou en voiture : il y a un grand parking en contrebas du marché."
+        },
+        {
+          "q": "Le marché est-il ouvert le dimanche ?",
+          "a": "Non. Venez du lundi au samedi, de préférence le matin."
+        }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Paphos óvárosa (Ktima): látnivalók, piac, nyitvatartás",
+      "desc": "Paphos óvárosa a dombon: a fedett piac, az Ibrahim's Khan, oszmán fürdő, falfestmények és kis éttermek. Nyitvatartás, 610-es busz, és hol érdemes enni.",
+      "lead": "A legtöbb látogató a kikötőnél marad, és soha nem megy fel a dombra. Kár: fent van az a város, ahol a paphosiak élnek, kis terekkel, fedett piaccal, festett falakkal és jó ételekkel. A helyiek Ktimának hívják.",
+      "facts": [
+        {
+          "k": "Belépés",
+          "v": "Ingyenes"
+        },
+        {
+          "k": "Piac",
+          "v": "Hétfőtől szombatig, körülbelül 9:00-tól; vasárnap zárva"
+        },
+        {
+          "k": "Busz",
+          "v": "610-es a kikötőtől"
+        },
+        {
+          "k": "Parkoló",
+          "v": "A piac alatt"
+        },
+        {
+          "k": "A legjobb idő",
+          "v": "Délelőtt a piachoz, este a vacsorához"
+        },
+        {
+          "k": "Számoljon",
+          "v": "Két-három órával"
+        }
+      ],
+      "body": [
+        {
+          "h": "A piac",
+          "p": [
+            "A piaccsarnok az 1920-as években épült. Régen a gazdák húst, halat és zöldséget árultak benne. Most bőrtáskák, csipke, ékszerek, kerámia, méz és édességek vannak ott. A gyümölcs és a zöldség a szomszédba költözött.",
+            "A weboldalak eltérő zárási időket írnak, 13:30-tól 18:00-ig, és egyes boltok korábban zárnak, mint a többi. Ezért délelőtt jöjjön."
+          ]
+        },
+        {
+          "h": "Az Ibrahim's Khan és a fürdő",
+          "p": [
+            "A khan régi fogadó, ahol a kereskedők aludtak, és az állataikat is ott hagyták. Az Ibrahim's Khan az 1960-as évektől üresen állt, aztán felújították. Műhelyek vannak benne: festészet, selyem, fa, kerámia és ékszer.",
+            "Néhány percre van az 1592-ben épült, kerek kupolás oszmán fürdő. Az emberek az 1950-es évekig jártak ide tisztálkodni. A város ugyanezen részén, Mouttalosban áll az Ayia Sofia mecset, amely egykor templom volt."
+          ]
+        },
+        {
+          "h": "Terek és festett falak",
+          "p": [
+            "2017-ben Paphos Európa kulturális fővárosa volt, és előtte felújították a központot. A Kennedy tér fákat és padokat kapott, a Makariou sugárútból pedig kellemes bevásárlóutca lett. A környező sikátorokban nagy falfestményeket talál. Hivatalos útvonal nincs, csak sétáljon.",
+            "A parknál áll a városháza, a könyvtár és más oszlopos épületek a 20. század első feléből."
+          ]
+        },
+        {
+          "h": "Hol érdemes enni",
+          "p": [
+            "Ebédelni menjen a Laonába, ebbe a családi, házikosztos helyre. Este ott van a Koutourou Ouzeri a városháza mögött, a Ta Pinakia a Kennedy téren és a Passione borbár a Makariou sugárúton. Kicsik, ezért foglaljon asztalt."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Érdemes megnézni Paphos óvárosát?",
+          "a": "Igen, egy fél napra. Csendesebb és valódibb, mint a kikötő, és jók az ételek."
+        },
+        {
+          "q": "Hogyan jutok oda Kato Paphosból?",
+          "a": "A 610-es busszal a kikötőtől, vagy autóval: a piac alatt nagy parkoló van."
+        },
+        {
+          "q": "Nyitva van vasárnap a piac?",
+          "a": "Nem. Hétfőtől szombatig jöjjön, a legjobb délelőtt."
+        }
+      ]
+    }
+  }
+}

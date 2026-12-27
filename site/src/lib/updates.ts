@@ -54,7 +54,7 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "dive-guide": return DV[lang] && DIVE_PAGES.length ? { href: urlDiveGuide(lang), label: DV[lang].guide.crumb } : null;
       case "golf-guide": return GO[lang] && GOLF_PAGES.length ? { href: urlHowTo(lang), label: GO[lang].guide.crumb } : null;
       case "guides": return GD[lang] && GUIDES.length ? { href: urlGuides(lang), label: GD[lang].nav } : null;
-      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": case "design-restaurants": case "heated-pool-hotels": case "flamingos": case "christmas-villages": case "minthis": case "michelin-hotels": case "omodos-24-hours": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
+      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": case "design-restaurants": case "heated-pool-hotels": case "flamingos": case "christmas-villages": case "minthis": case "michelin-hotels": case "omodos-24-hours": case "paphos-5-days": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
     }
   };
   return u.links.map(one).filter((x): x is { href: string; label: string } => !!x);
