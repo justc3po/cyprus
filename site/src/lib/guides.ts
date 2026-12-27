@@ -13,7 +13,7 @@ import { RESTAURANTS, TOWN, urlR, mapsUrl } from "./food";
 import { CLUBS, urlClub, clubMaps } from "./beachclubs";
 import { BEACHES, urlBeach, beachMaps } from "./beaches";
 import { CLUBS as GOLF, urlGolfClub, golfMaps } from "./golf";
-import { PL, SPOTS_PUB, urlPlaces, spotMaps } from "./places";
+import { PL, SPOTS_PUB, urlSpot, spotMaps } from "./places";
 import { HK, HIKES_PUB, urlHikes } from "./hikes";
 import COVERS from "../data/covers.json";
 
@@ -47,7 +47,7 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "club": { const x = CLUBS.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlClub(lang, x), map: clubMaps(x), site: x.site ?? undefined, cover: coverOf("beachclubs", a, b) }; }
     case "beach": { const x = BEACHES.find((q) => q.area === a && q.slug === b); return x && { name: x.name, href: urlBeach(lang, x), map: beachMaps(x), cover: coverOf("beaches", a, b) }; }
     case "golf": { const x = GOLF.find((q) => q.slug === a); return x && { name: x.name, href: urlGolfClub(lang, x), map: golfMaps(x), site: x.site ?? undefined, cover: coverOf("golf", "golf", a) }; }
-    case "place": { const x = SPOTS_PUB.find((q) => q.id === a); return x && { name: PL[lang].spots[a].name, href: `${urlPlaces(lang)}#${a}`, map: spotMaps(x), site: x.site, fb: x.fb, cover: spotCover(x) }; }
+    case "place": { const x = SPOTS_PUB.find((q) => q.id === a); return x && { name: PL[lang].spots[a].name, href: urlSpot(lang, a), map: spotMaps(x), site: x.site, fb: x.fb, cover: spotCover(x) }; }
     case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
   }
 }
@@ -55,13 +55,16 @@ export function target(r: Ref, lang: Lang): Target | undefined {
 export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: string; more: Target[] } {
   const t = i.ref && target(i.ref, lang);
   const own = i.gmaps ? `https://www.google.com/maps?cid=${i.gmaps}` : i.lat != null && i.lng != null ? `https://www.google.com/maps/search/?api=1&query=${i.lat.toFixed(5)},${i.lng.toFixed(5)}` : undefined;
-  return { name: i.name, href: t?.href, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
+  return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
 }
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
-export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp" } as Partial<Record<RefKind, string>>)[kind]));
+export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes" } as Partial<Record<RefKind, string>>)[kind]));
 
 /** Who a title photo taken from an Instagram post belongs to (data/covers.json), for the credit on the page. */
 export function coverBy(key: string): { by: string; page: string } | undefined {
   const c = (COVERS as Record<string, { page: string; by?: string }>)[key];
   return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
 }
+/** Where the photo of a page lies in lib/covers.ts: [section, town, slug]. */
+const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", place: "places", hike: "hikes" };
+export const refCover = (r: Ref): [string, string, string] => { const [a, b] = r.path.split("/"), s = REF_SEC[r.kind]; return b ? [s, a, b] : [s, s, a]; };

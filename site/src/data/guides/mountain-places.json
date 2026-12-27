@@ -1,0 +1,1836 @@
+{
+  "slug": "mountain-places",
+  "section": "places",
+  "tone": "green",
+  "art": [
+    "pines",
+    "village"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "moutoullas"
+  ],
+  "items": [
+    {
+      "id": "amirou",
+      "name": "Amirou Monastery",
+      "ref": {
+        "kind": "place",
+        "path": "amirou-monastery"
+      }
+    },
+    {
+      "id": "agros",
+      "name": "Agros",
+      "ref": {
+        "kind": "place",
+        "path": "agros"
+      }
+    },
+    {
+      "id": "observatory",
+      "name": "Troodos Observatory",
+      "ref": {
+        "kind": "place",
+        "path": "troodos-observatory"
+      }
+    },
+    {
+      "id": "madari",
+      "name": "Madari fire lookout",
+      "ref": {
+        "kind": "place",
+        "path": "madari-fire-lookout"
+      },
+      "more": [
+        {
+          "kind": "hike",
+          "path": "teisia-tis-madaris"
+        }
+      ]
+    },
+    {
+      "id": "olympus",
+      "name": "Mount Olympus",
+      "ref": {
+        "kind": "place",
+        "path": "mount-olympus-troodos"
+      },
+      "more": [
+        {
+          "kind": "hike",
+          "path": "artemis"
+        }
+      ]
+    },
+    {
+      "id": "moutoullas",
+      "name": "Moutoullas",
+      "ref": {
+        "kind": "place",
+        "path": "moutoullas"
+      },
+      "more": [
+        {
+          "kind": "place",
+          "path": "pedoulas"
+        }
+      ]
+    },
+    {
+      "id": "marathasa",
+      "name": "Marathasa Wines",
+      "ref": {
+        "kind": "winery",
+        "path": "troodos/marathasa-wines"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "place",
+      "path": "kakopetria"
+    },
+    {
+      "kind": "place",
+      "path": "casale-panayiotis"
+    },
+    {
+      "kind": "place",
+      "path": "kykkos-monastery"
+    }
+  ],
+  "posts": [
+    {
+      "id": "DYESm2lAnzz",
+      "by": "benvanleng",
+      "date": "2026-05-08",
+      "own": false,
+      "reel": false
+    }
+  ],
+  "sources": [
+    {
+      "kind": "instagram",
+      "name": "Ben van Leng: 7 places in the Cyprus mountains worth the drive",
+      "url": "https://www.instagram.com/p/DYESm2lAnzz/",
+      "date": "2026-05-08"
+    },
+    {
+      "kind": "map",
+      "name": "OSRM: driving times on OpenStreetMap roads",
+      "url": "https://project-osrm.org/",
+      "date": "2026-12-27"
+    },
+    {
+      "kind": "official",
+      "name": "Cyprus Ski Club: pistes and roads today",
+      "url": "https://cyprusski.com/piste-road-conditions",
+      "date": "2026-12-27"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides",
+      "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides",
+      "date": "2026-12-15"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Mountain roads partially closed due to snowfall",
+      "url": "https://cyprus-mail.com/2026/12/08/mountain-roads-partially-closed-due-to-snowfall",
+      "date": "2026-12-08"
+    },
+    {
+      "kind": "site",
+      "name": "Troodos Observatory: tickets and calendar",
+      "url": "https://www.troodosobservatory.com/book-your-ticket/",
+      "date": "2026-12-27"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: Panagia tou Moutoulla",
+      "url": "https://www.visitcyprus.com/?p=469433"
+    },
+    {
+      "kind": "official",
+      "name": "Apsiou community: Amirou Monastery",
+      "url": "https://apsiou.org/en/?p=1669"
+    },
+    {
+      "kind": "site",
+      "name": "Marathasa Wines: visit us",
+      "url": "https://www.marathasawines.com/visit-us/",
+      "date": "2026-12-27"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia: Climate of Cyprus (figures of the Meteorological Service)",
+      "url": "https://en.wikipedia.org/wiki/Climate_of_Cyprus"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "Mountain places",
+      "h1": "Seven places in the Cyprus mountains worth the drive",
+      "seoTitle": "Cyprus mountains: 7 places worth the drive, with a route",
+      "desc": "Seven stops in Troodos: a convent, a rose village, an observatory, a fire lookout, Mount Olympus, a painted church and a winery, with a route and hours.",
+      "kicker": "One loop from the coast: convent, stars, a 360° view, frescoes and wine",
+      "lead": "Half an hour from the beach the road starts to climb, and by lunch you are among pines at 1,700 metres. These seven places come from a post by Ben van Leng, who lives in Cyprus. We put them in driving order, checked when each one is open and worked out how to fit them into a day or two.",
+      "facts": [
+        {
+          "k": "The whole loop from Limassol",
+          "v": "176 km, about 4 h 10 min of driving"
+        },
+        {
+          "k": "Better",
+          "v": "Two days with a night in Agros"
+        },
+        {
+          "k": "Good days",
+          "v": "Tuesday, Wednesday, Thursday, Saturday"
+        },
+        {
+          "k": "Cooler than the coast",
+          "v": "By about 5 °C in summer and 11 °C in winter"
+        },
+        {
+          "k": "Snow",
+          "v": "Most likely January to March"
+        },
+        {
+          "k": "Petrol",
+          "v": "Fill up on the coast"
+        }
+      ],
+      "body": [
+        {
+          "h": "The route",
+          "p": [
+            "From Limassol all seven make one loop: the convent, Agros, the observatory, Madari, Olympus, Moutoullas, the winery and back. That is 176 km and a little over four hours at the wheel without stops, so a day is tight, above all in winter when the sun sets at about 16:45.",
+            "Two days are much nicer. On the first take Amirou, Agros, the observatory and Madari: 57 km, less than an hour and a half of driving. Sleep in Agros or Kyperounta; on a Saturday there are usually evening tours at the observatory. On the second day go over Olympus to Moutoullas and the winery, and drive home from there.",
+            "From Nicosia start at the other end, with the winery, and leave out Amirou: 185 km, a little under four hours."
+          ]
+        },
+        {
+          "h": "Which day of the week",
+          "p": [
+            "On Monday the winery, the painted church and the observatory are closed. On Friday the convent is closed. On Sunday the church opens only at 11:00. That leaves Tuesday, Wednesday, Thursday and Saturday for the full loop. The convent also closes for the afternoon break from 13:00 to 16:00, so go there first."
+          ]
+        }
+      ],
+      "itemsH": "Seven stops in driving order",
+      "itemsP": "Distances are from the previous stop. Times are without traffic on a dry road.",
+      "items": {
+        "amirou": {
+          "k": "21 km from Limassol, 32 min",
+          "p": [
+            "A quiet convent in the foothills. Legend says an emir built it after his blind daughter washed her eyes in the spring here and could see. The old church has a carved icon screen of the 17th century.",
+            "The hours we found are 08:00 to 13:00 and 16:00 to 19:00, closed on Friday. They come from an old page, so call first."
+          ],
+          "chips": [
+            "Free",
+            "Closed on Friday"
+          ]
+        },
+        "agros": {
+          "k": "24 km further, 30 min",
+          "p": [
+            "A village 1,100 metres up where roses are grown. In small workshops you can see how rose water is made, and buy sausages, sweets and jam. In May there is a rose festival."
+          ],
+          "chips": [
+            "Village",
+            "Lunch stop"
+          ]
+        },
+        "observatory": {
+          "k": "4.5 km further, 8 min",
+          "p": [
+            "The largest telescope in Cyprus, in an angular building covered with metal. Day tours cost €7 and run from Tuesday to Sunday; evening tours with the big telescope cost €20 and are usually on Fridays and Saturdays. Book online."
+          ],
+          "chips": [
+            "Day tour €7",
+            "Evening €20"
+          ]
+        },
+        "madari": {
+          "k": "7.5 km further, 13 min",
+          "p": [
+            "A fire tower on a bare ridge at 1,613 metres with a view in all directions: the peaks of Troodos, the plain and Morphou Bay. The road up is one lane and the last 800 metres are rough. In snow or ice leave it for another day."
+          ],
+          "chips": [
+            "Free",
+            "Best at sunrise"
+          ]
+        },
+        "olympus": {
+          "n": "Mount Olympus",
+          "k": "25 km further, 39 min",
+          "p": [
+            "The highest mountain in Cyprus, 1,952 metres. The summit itself is closed, because there are radar stations on it, but the road takes you almost to the top, and there are viewpoints just below. With snow, in most winters from January to March, the ski lifts run."
+          ],
+          "chips": [
+            "Free",
+            "Snow in winter"
+          ]
+        },
+        "moutoullas": {
+          "k": "17 km further, 21 min",
+          "p": [
+            "A village in the Marathasa valley with one of the ten painted churches on the UNESCO list. This one was built and painted in 1280. The key is kept by a neighbour, so call before you come. The village is also known for wooden troughs in which bread dough was kneaded."
+          ],
+          "chips": [
+            "UNESCO church",
+            "Free"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "6 km further, 12 min",
+          "p": [
+            "A family winery on a hillside that is bringing the old vineyards of the valley back to life. Tours are at 11:15 and 14:15. It is closed on Mondays. Do not follow the sat-nav onto the dirt road by the church of Agios Nikolaos tis Stegis; use the main road."
+          ],
+          "chips": [
+            "Tastings",
+            "Closed on Monday"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "In winter",
+          "ul": [
+            "Look at the Ski Club page before you leave: it shows which roads around the summit are open and is updated every morning.",
+            "On snowy days the police open some roads only to 4x4 cars or cars with chains. Ask your rental company whether you may use chains.",
+            "Fifteen trails around Troodos have been closed since 17 December 2026, among them Artemis and both trails to Madari. The places in this list can be reached by car.",
+            "Take a jacket in any season: in Prodromos the average January day has 6 °C."
+          ]
+        },
+        {
+          "h": "In summer and autumn",
+          "p": [
+            "In July it is about 28 °C up here when Limassol has 33 °C, and the nights are fresh. In October and November the leaves turn yellow. On public holidays Kakopetria and Troodos Square fill up and the parking is gone by noon."
+          ]
+        }
+      ],
+      "photosText": "The post with the seven places. The title photos of Amirou, Moutoullas and the observatory on our site also come from it, with the author's permission.",
+      "posts": {
+        "DYESm2lAnzz": "Seven mountain places, one photo each, by Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Can you visit Troodos in one day from Limassol?",
+          "a": "Yes. For a relaxed day choose three or four of these stops: for example Agros, the observatory and Madari, or Olympus, Moutoullas and the winery. All seven are 176 km and more than four hours of driving."
+        },
+        {
+          "q": "Can you drive to the top of Mount Olympus?",
+          "a": "Almost. The road ends at a checkpoint a little below the summit, which is closed because of the radar stations. There are viewpoints just before it."
+        },
+        {
+          "q": "Do you need a 4x4 in the Troodos mountains?",
+          "a": "Not for these places on a dry day. The last stretch to Madari is rough and narrow, so drive slowly. In snow some roads are open only to 4x4 cars or cars with chains."
+        },
+        {
+          "q": "When is there snow in Troodos?",
+          "a": "Most likely from January to March, sometimes in December. It does not last all winter: on 27 December 2026 there was none on the pistes."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Места в горах",
+      "h1": "Семь мест в горах Кипра, ради которых стоит ехать",
+      "seoTitle": "Горы Кипра: 7 мест, куда стоит съездить, и маршрут",
+      "desc": "Семь остановок в Троодосе: монастырь, деревня роз, обсерватория, пожарная вышка, гора Олимп, расписная церковь и винодельня, с маршрутом и часами.",
+      "kicker": "Одно кольцо от побережья: монастырь, звёзды, обзор на 360°, фрески и вино",
+      "lead": "Через полчаса после пляжа дорога начинает подниматься, а к обеду вы уже среди сосен на высоте 1700 метров. Эти семь мест взяты из поста, автор которого, Ben van Leng, живёт на Кипре. Мы расставили их по ходу маршрута, проверили, когда каждое открыто, и посчитали, как уложиться в день или два.",
+      "facts": [
+        {
+          "k": "Всё кольцо из Лимасола",
+          "v": "176 км, около 4 ч 10 мин за рулём"
+        },
+        {
+          "k": "А лучше",
+          "v": "Два дня с ночёвкой в Агросе"
+        },
+        {
+          "k": "Подходящие дни",
+          "v": "Вторник, среда, четверг, суббота"
+        },
+        {
+          "k": "Прохладнее, чем у моря",
+          "v": "Примерно на 5 °C летом и на 11 °C зимой"
+        },
+        {
+          "k": "Снег",
+          "v": "Вероятнее всего с января по март"
+        },
+        {
+          "k": "Бензин",
+          "v": "Заправьтесь на побережье"
+        }
+      ],
+      "body": [
+        {
+          "h": "Маршрут",
+          "p": [
+            "Из Лимасола все семь мест складываются в одно кольцо: монастырь, Агрос, обсерватория, Мадари, Олимп, Мутуллас, винодельня и обратно. Это 176 км и чуть больше четырёх часов за рулём без остановок, так что за день успеть трудно, особенно зимой, когда солнце садится около 16:45.",
+            "За два дня гораздо приятнее. В первый поезжайте в Амиру, Агрос, обсерваторию и на Мадари: 57 км, меньше полутора часов езды. Заночуйте в Агросе или Киперунде; по субботам в обсерватории обычно бывают вечерние экскурсии. На второй день поезжайте через Олимп в Мутуллас и на винодельню, а оттуда домой.",
+            "Из Никосии начинайте с другого конца, с винодельни, и пропустите Амиру: 185 км, чуть меньше четырёх часов."
+          ]
+        },
+        {
+          "h": "В какой день недели ехать",
+          "p": [
+            "В понедельник закрыты винодельня, расписная церковь и обсерватория. В пятницу закрыт монастырь. В воскресенье церковь открывается только в 11:00. Значит, для полного кольца остаются вторник, среда, четверг и суббота. А ещё монастырь закрывается на дневной перерыв с 13:00 до 16:00, поэтому начните с него."
+          ]
+        }
+      ],
+      "itemsH": "Семь остановок по порядку",
+      "itemsP": "Расстояния — от предыдущей остановки. Время — без пробок и по сухой дороге.",
+      "items": {
+        "amirou": {
+          "k": "21 км от Лимасола, 32 мин",
+          "p": [
+            "Тихий женский монастырь в предгорьях. По легенде, его построил эмир, когда его слепая дочь умыла глаза в здешнем источнике и прозрела. В старой церкви стоит резной иконостас XVII века.",
+            "Часы, которые мы нашли: с 08:00 до 13:00 и с 16:00 до 19:00, в пятницу закрыто. Они со старой страницы, так что сначала позвоните."
+          ],
+          "chips": [
+            "Бесплатно",
+            "В пятницу закрыто"
+          ]
+        },
+        "agros": {
+          "k": "Ещё 24 км, 30 мин",
+          "p": [
+            "Деревня на высоте 1100 метров, где выращивают розы. В маленьких мастерских можно посмотреть, как делают розовую воду, и купить колбаски, сладости и варенье. В мае здесь праздник роз."
+          ],
+          "chips": [
+            "Деревня",
+            "Остановка на обед"
+          ]
+        },
+        "observatory": {
+          "k": "Ещё 4,5 км, 8 мин",
+          "p": [
+            "Самый большой телескоп Кипра в угловатом здании с металлической обшивкой. Дневные экскурсии стоят 7 € и проходят со вторника по воскресенье. Вечерние, с большим телескопом, стоят 20 € и обычно бывают по пятницам и субботам. Бронируйте онлайн."
+          ],
+          "chips": [
+            "Днём 7 €",
+            "Вечером 20 €"
+          ]
+        },
+        "madari": {
+          "k": "Ещё 7,5 км, 13 мин",
+          "p": [
+            "Пожарная вышка на голом хребте, на высоте 1613 метров, с видом во все стороны: на вершины Троодоса, равнину и залив Морфу. Дорога наверх в одну полосу, а последние 800 метров разбиты. Если лежит снег или лёд, отложите её на другой день."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Лучше на рассвете"
+          ]
+        },
+        "olympus": {
+          "n": "Гора Олимп",
+          "k": "Ещё 25 км, 39 мин",
+          "p": [
+            "Самая высокая гора Кипра, 1952 метра. Сама вершина закрыта, потому что на ней стоят радарные станции, но дорога ведёт почти до верха, а чуть ниже есть смотровые площадки. Когда лежит снег, а это в большинство зим с января по март, работают подъёмники."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Зимой снег"
+          ]
+        },
+        "moutoullas": {
+          "k": "Ещё 17 км, 21 мин",
+          "p": [
+            "Деревня в долине Марафаса с одной из десяти расписных церквей в списке ЮНЕСКО. Эту построили и расписали в 1280 году. Ключ хранится по соседству, поэтому позвоните до приезда. Деревня известна ещё и деревянными корытами, в которых месили тесто для хлеба."
+          ],
+          "chips": [
+            "Церковь ЮНЕСКО",
+            "Бесплатно"
+          ]
+        },
+        "marathasa": {
+          "n": "Винодельня Marathasa",
+          "k": "Ещё 6 км, 12 мин",
+          "p": [
+            "Семейная винодельня на склоне холма, которая возвращает к жизни старые виноградники долины. Экскурсии в 11:15 и 14:15. В понедельник закрыто. Если навигатор ведёт на грунтовку у церкви Агиос Николаос тис Стегис, не сворачивайте: держитесь главной дороги."
+          ],
+          "chips": [
+            "Дегустации",
+            "В понедельник закрыто"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Зимой",
+          "ul": [
+            "Перед выездом загляните на страницу лыжного клуба: там видно, какие дороги вокруг вершины открыты, и её обновляют каждое утро.",
+            "В снежные дни полиция пускает на некоторые дороги только машины 4×4 или машины с цепями. Спросите в прокатной компании, можно ли ставить цепи.",
+            "С 17 декабря 2026 года закрыты пятнадцать троп вокруг Троодоса, среди них «Артемида» и обе тропы к Мадари. До мест из этого списка можно доехать на машине.",
+            "Берите куртку в любое время года: в обычный январский день в Продромосе 6 °C."
+          ]
+        },
+        {
+          "h": "Летом и осенью",
+          "p": [
+            "В июле здесь, наверху, около 28 °C, когда в Лимасоле 33 °C, а ночи свежие. В октябре и ноябре желтеют листья. В праздничные дни в Какопетрии и на площади Троодос многолюдно, и к полудню мест на парковках уже нет."
+          ]
+        }
+      ],
+      "photosText": "Пост с семью местами. Заглавные фото Амиру, Мутулласа и обсерватории на нашем сайте тоже из него, с разрешения автора.",
+      "posts": {
+        "DYESm2lAnzz": "Семь мест в горах, по одному фото на каждое, от Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Можно ли съездить в Троодос из Лимасола на один день?",
+          "a": "Да. Чтобы не спешить, выберите три или четыре остановки: например, Агрос, обсерваторию и Мадари или Олимп, Мутуллас и винодельню. Все семь — это 176 км и больше четырёх часов за рулём."
+        },
+        {
+          "q": "Можно ли доехать на машине до вершины Олимпа?",
+          "a": "Почти. Дорога заканчивается у контрольного поста чуть ниже вершины, которая закрыта из-за радарных станций. Прямо перед ним есть смотровые площадки."
+        },
+        {
+          "q": "Нужен ли в горах Троодос автомобиль 4×4?",
+          "a": "Для этих мест в сухую погоду нет. Последний отрезок к Мадари разбитый и узкий, поэтому езжайте медленно. Когда лежит снег, некоторые дороги открыты только для машин 4×4 или машин с цепями."
+        },
+        {
+          "q": "Когда в Троодосе бывает снег?",
+          "a": "Вероятнее всего с января по март, иногда в декабре. Он не держится всю зиму: 27 декабря 2026 года на лыжных трассах его не было."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Μέρη στα βουνά",
+      "h1": "Επτά μέρη στα βουνά της Κύπρου που αξίζουν τη διαδρομή",
+      "seoTitle": "Βουνά της Κύπρου: 7 μέρη που αξίζουν τη διαδρομή",
+      "desc": "Επτά στάσεις στο Τρόοδος: μοναστήρι, χωριό με τριαντάφυλλα, αστεροσκοπείο, πυροφυλάκιο, Όλυμπος, τοιχογραφημένη εκκλησία, οινοποιείο. Διαδρομή και ωράρια.",
+      "kicker": "Ένας κύκλος από την ακτή: μοναστήρι, άστρα, θέα 360°, τοιχογραφίες και κρασί",
+      "lead": "Μισή ώρα από την παραλία ο δρόμος αρχίζει να ανηφορίζει, και ως το μεσημέρι είστε ανάμεσα σε πεύκα, στα 1.700 μέτρα. Αυτά τα επτά μέρη τα βρήκαμε σε μια ανάρτηση με την υπογραφή Ben van Leng, που ζει στην Κύπρο. Τα βάλαμε στη σειρά που τα συναντά κανείς οδηγώντας, ελέγξαμε πότε είναι ανοιχτό το καθένα και είδαμε πώς χωράνε σε μία ή δύο μέρες.",
+      "facts": [
+        {
+          "k": "Όλος ο κύκλος από τη Λεμεσό",
+          "v": "176 χλμ., περίπου 4 ώρες και 10 λεπτά οδήγηση"
+        },
+        {
+          "k": "Καλύτερα",
+          "v": "Δύο μέρες, με μια νύχτα στον Αγρό"
+        },
+        {
+          "k": "Καλές μέρες",
+          "v": "Τρίτη, Τετάρτη, Πέμπτη, Σάββατο"
+        },
+        {
+          "k": "Πιο δροσερά από την ακτή",
+          "v": "Κατά περίπου 5 °C το καλοκαίρι και 11 °C τον χειμώνα"
+        },
+        {
+          "k": "Χιόνι",
+          "v": "Πιο πιθανό Ιανουάριο με Μάρτιο"
+        },
+        {
+          "k": "Βενζίνη",
+          "v": "Γεμίστε κάτω, στην ακτή"
+        }
+      ],
+      "body": [
+        {
+          "h": "Η διαδρομή",
+          "p": [
+            "Από τη Λεμεσό τα επτά μέρη κάνουν έναν κύκλο: το μοναστήρι, ο Αγρός, το αστεροσκοπείο, η Μαδαρή, ο Όλυμπος, ο Μουτουλλάς, το οινοποιείο και πίσω. Είναι 176 χλμ. και λίγο πάνω από τέσσερις ώρες στο τιμόνι χωρίς στάσεις, οπότε η μία μέρα βγαίνει οριακά, κυρίως τον χειμώνα, που ο ήλιος δύει γύρω στις 16:45.",
+            "Με δύο μέρες είναι πολύ πιο ευχάριστα. Την πρώτη κάντε τη Μονή Αμιρούς, τον Αγρό, το αστεροσκοπείο και τη Μαδαρή: 57 χλμ., λιγότερο από μιάμιση ώρα οδήγηση. Κοιμηθείτε στον Αγρό ή στην Κυπερούντα· το Σάββατο το αστεροσκοπείο έχει συνήθως βραδινές ξεναγήσεις. Τη δεύτερη μέρα πηγαίνετε μέσω Ολύμπου στον Μουτουλλά και στο οινοποιείο, και από εκεί γυρίζετε σπίτι.",
+            "Από τη Λευκωσία ξεκινήστε από την άλλη άκρη, με το οινοποιείο, και αφήστε έξω τη Μονή Αμιρούς: 185 χλμ., λίγο κάτω από τέσσερις ώρες."
+          ]
+        },
+        {
+          "h": "Ποια μέρα της εβδομάδας",
+          "p": [
+            "Τη Δευτέρα είναι κλειστά το οινοποιείο, η τοιχογραφημένη εκκλησία και το αστεροσκοπείο. Την Παρασκευή είναι κλειστό το μοναστήρι. Την Κυριακή η εκκλησία ανοίγει μόλις στις 11:00. Για όλο τον κύκλο μένουν λοιπόν η Τρίτη, η Τετάρτη, η Πέμπτη και το Σάββατο. Το μοναστήρι κλείνει και το μεσημέρι, από τις 13:00 έως τις 16:00, γι' αυτό πηγαίνετε εκεί πρώτα."
+          ]
+        }
+      ],
+      "itemsH": "Επτά στάσεις στη σειρά της διαδρομής",
+      "itemsP": "Οι αποστάσεις είναι από την προηγούμενη στάση. Οι χρόνοι είναι χωρίς κίνηση και με στεγνό δρόμο.",
+      "items": {
+        "amirou": {
+          "k": "21 χλμ. από τη Λεμεσό, 32 λεπτά",
+          "p": [
+            "Ένα ήσυχο γυναικείο μοναστήρι στους πρόποδες. Ο θρύλος λέει ότι το έχτισε ένας εμίρης, όταν η τυφλή κόρη του έπλυνε τα μάτια της στην πηγή που υπάρχει εδώ και βρήκε το φως της. Η παλιά εκκλησία έχει ξυλόγλυπτο τέμπλο του 17ου αιώνα.",
+            "Το ωράριο που βρήκαμε είναι 08:00 έως 13:00 και 16:00 έως 19:00, κλειστό την Παρασκευή. Προέρχεται από μια παλιά σελίδα, γι' αυτό τηλεφωνήστε πρώτα."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Κλειστό την Παρασκευή"
+          ]
+        },
+        "agros": {
+          "k": "24 χλμ. πιο πέρα, 30 λεπτά",
+          "p": [
+            "Ένα χωριό στα 1.100 μέτρα όπου καλλιεργούν τριαντάφυλλα. Σε μικρά εργαστήρια βλέπετε πώς γίνεται το ροδόσταμο και αγοράζετε λουκάνικα, γλυκά και μαρμελάδες. Τον Μάιο γίνεται φεστιβάλ τριαντάφυλλου."
+          ],
+          "chips": [
+            "Χωριό",
+            "Στάση για φαγητό"
+          ]
+        },
+        "observatory": {
+          "k": "4,5 χλμ. πιο πέρα, 8 λεπτά",
+          "p": [
+            "Το μεγαλύτερο τηλεσκόπιο της Κύπρου, σε ένα γωνιώδες κτίριο ντυμένο με μέταλλο. Οι ημερήσιες ξεναγήσεις κοστίζουν 7 € και γίνονται από Τρίτη έως Κυριακή· οι βραδινές με το μεγάλο τηλεσκόπιο κοστίζουν 20 € και γίνονται συνήθως Παρασκευή και Σάββατο. Κλείστε online."
+          ],
+          "chips": [
+            "Ημερήσια ξενάγηση 7 €",
+            "Βραδινή 20 €"
+          ]
+        },
+        "madari": {
+          "k": "7,5 χλμ. πιο πέρα, 13 λεπτά",
+          "p": [
+            "Ένα πυροφυλάκιο σε γυμνή κορυφογραμμή, στα 1.613 μέτρα, με θέα προς κάθε κατεύθυνση: τις κορυφές του Τροόδους, την πεδιάδα και τον κόλπο της Μόρφου. Ο δρόμος ως επάνω έχει μία λωρίδα και τα τελευταία 800 μέτρα είναι ανώμαλα. Με χιόνι ή πάγο αφήστε το για άλλη μέρα."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Καλύτερα στην ανατολή"
+          ]
+        },
+        "olympus": {
+          "n": "Όλυμπος",
+          "k": "25 χλμ. πιο πέρα, 39 λεπτά",
+          "p": [
+            "Το ψηλότερο βουνό της Κύπρου, 1.952 μέτρα. Η ίδια η κορυφή είναι κλειστή, γιατί εκεί υπάρχουν σταθμοί ραντάρ, αλλά ο δρόμος σας ανεβάζει σχεδόν ως επάνω, και λίγο πιο κάτω υπάρχουν σημεία θέας. Όταν έχει χιόνι, τους περισσότερους χειμώνες από τον Ιανουάριο έως τον Μάρτιο, δουλεύουν οι αναβατήρες του σκι."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Χιόνι τον χειμώνα"
+          ]
+        },
+        "moutoullas": {
+          "k": "17 χλμ. πιο πέρα, 21 λεπτά",
+          "p": [
+            "Ένα χωριό στην κοιλάδα της Μαραθάσας, με μία από τις δέκα τοιχογραφημένες εκκλησίες του καταλόγου της UNESCO. Αυτή χτίστηκε και ζωγραφίστηκε το 1280. Το κλειδί το κρατούν στη γειτονιά, γι' αυτό τηλεφωνήστε πριν έρθετε. Το χωριό είναι γνωστό και για τις ξύλινες σκάφες όπου ζύμωναν το ψωμί."
+          ],
+          "chips": [
+            "Εκκλησία UNESCO",
+            "Δωρεάν"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "6 χλμ. πιο πέρα, 12 λεπτά",
+          "p": [
+            "Ένα οικογενειακό οινοποιείο σε πλαγιά, που ξαναδίνει ζωή στους παλιούς αμπελώνες της κοιλάδας. Οι ξεναγήσεις είναι στις 11:15 και στις 14:15. Τη Δευτέρα είναι κλειστό. Μην ακολουθήσετε το GPS στον χωματόδρομο δίπλα στην εκκλησία του Αγίου Νικολάου της Στέγης· πηγαίνετε από τον κεντρικό δρόμο."
+          ],
+          "chips": [
+            "Γευσιγνωσία",
+            "Κλειστό τη Δευτέρα"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Τον χειμώνα",
+          "ul": [
+            "Πριν φύγετε, δείτε τη σελίδα του Cyprus Ski Club: γράφει ποιοι δρόμοι γύρω από την κορυφή είναι ανοιχτοί και ενημερώνεται κάθε πρωί.",
+            "Τις μέρες με χιόνι η αστυνομία ανοίγει κάποιους δρόμους μόνο για 4x4 ή για αυτοκίνητα με αλυσίδες. Ρωτήστε την εταιρεία ενοικίασης αν επιτρέπεται να βάλετε αλυσίδες.",
+            "Δεκαπέντε μονοπάτια γύρω από το Τρόοδος είναι κλειστά από τις 17 Δεκεμβρίου 2026, ανάμεσά τους το Άρτεμις και τα δύο μονοπάτια προς τη Μαδαρή. Στα μέρη αυτής της λίστας φτάνετε με αυτοκίνητο.",
+            "Πάρτε μπουφάν όλες τις εποχές: στον Πρόδρομο μια μέση μέρα του Ιανουαρίου έχει 6 °C."
+          ]
+        },
+        {
+          "h": "Το καλοκαίρι και το φθινόπωρο",
+          "p": [
+            "Τον Ιούλιο εδώ πάνω έχει περίπου 28 °C όταν η Λεμεσός έχει 33 °C, και οι νύχτες είναι δροσερές. Τον Οκτώβριο και τον Νοέμβριο κιτρινίζουν τα φύλλα. Στις αργίες η Κακοπετριά και η πλατεία του Τροόδους γεμίζουν, και ως το μεσημέρι δεν βρίσκετε να παρκάρετε."
+          ]
+        }
+      ],
+      "photosText": "Η ανάρτηση με τα επτά μέρη. Από εκεί είναι και οι κεντρικές φωτογραφίες για τη Μονή Αμιρούς, τον Μουτουλλά και το αστεροσκοπείο στον ιστότοπό μας, με άδεια από Ben van Leng.",
+      "posts": {
+        "DYESm2lAnzz": "Επτά μέρη στα βουνά, μία φωτογραφία για το καθένα, με την υπογραφή Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Γίνεται το Τρόοδος σε μία μέρα από τη Λεμεσό;",
+          "a": "Ναι. Για μια χαλαρή μέρα διαλέξτε τρεις ή τέσσερις από αυτές τις στάσεις: για παράδειγμα τον Αγρό, το αστεροσκοπείο και τη Μαδαρή, ή τον Όλυμπο, τον Μουτουλλά και το οινοποιείο. Και τα επτά μαζί είναι 176 χλμ. και πάνω από τέσσερις ώρες οδήγηση."
+        },
+        {
+          "q": "Ανεβαίνει αυτοκίνητο ως την κορυφή του Ολύμπου;",
+          "a": "Σχεδόν. Ο δρόμος τελειώνει σε ένα σημείο ελέγχου λίγο κάτω από την κορυφή, που είναι κλειστή λόγω των σταθμών ραντάρ. Λίγο πριν από αυτό υπάρχουν σημεία θέας."
+        },
+        {
+          "q": "Χρειάζομαι 4x4 στα βουνά του Τροόδους;",
+          "a": "Για αυτά τα μέρη, σε στεγνή μέρα, όχι. Το τελευταίο κομμάτι προς τη Μαδαρή είναι ανώμαλο και στενό, γι' αυτό οδηγήστε αργά. Με χιόνι κάποιοι δρόμοι ανοίγουν μόνο για 4x4 ή για αυτοκίνητα με αλυσίδες."
+        },
+        {
+          "q": "Πότε έχει χιόνι στο Τρόοδος;",
+          "a": "Πιο πιθανό είναι από τον Ιανουάριο έως τον Μάρτιο, μερικές φορές και τον Δεκέμβριο. Δεν κρατά όλο τον χειμώνα: στις 27 Δεκεμβρίου 2026 στις πίστες δεν υπήρχε καθόλου."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מקומות בהרים",
+      "h1": "שבעה מקומות בהרי קפריסין ששווים את הנסיעה",
+      "seoTitle": "הרי קפריסין: 7 מקומות ששווים את הנסיעה, עם מסלול",
+      "desc": "שבע תחנות בטרודוס: מנזר נשים, כפר של ורדים, מצפה כוכבים, מגדל תצפית לשריפות, הר אולימפוס, כנסייה מצוירת ויקב, עם מסלול ושעות פתיחה.",
+      "kicker": "מסלול מעגלי אחד מהחוף: מנזר, כוכבים, נוף של 360°, ציורי קיר ויין",
+      "lead": "חצי שעה מהחוף הכביש מתחיל לטפס, ובצהריים אתם כבר בין אורנים בגובה 1,700 מטר. את שבעת המקומות האלה מצאנו בפוסט של Ben van Leng, שחי בקפריסין. סידרנו אותם לפי סדר הנסיעה, בדקנו מתי כל אחד מהם פתוח וחישבנו איך להכניס אותם ליום או ליומיים.",
+      "facts": [
+        {
+          "k": "כל המסלול מלימסול",
+          "v": "176 ק״מ, כ־4 ש׳ ו־10 דק׳ נסיעה"
+        },
+        {
+          "k": "עדיף",
+          "v": "יומיים, עם לינה באגרוס"
+        },
+        {
+          "k": "ימים מתאימים",
+          "v": "שלישי, רביעי, חמישי, שבת"
+        },
+        {
+          "k": "קריר יותר מהחוף",
+          "v": "בכ־5 מעלות בקיץ וב־11 מעלות בחורף"
+        },
+        {
+          "k": "שלג",
+          "v": "הסיכוי הגבוה ביותר מינואר עד מרץ"
+        },
+        {
+          "k": "דלק",
+          "v": "למלא עוד באזור החוף"
+        }
+      ],
+      "body": [
+        {
+          "h": "המסלול",
+          "p": [
+            "מלימסול כל שבעת המקומות יוצרים מעגל אחד: המנזר, אגרוס, המצפה, מדרי, אולימפוס, מוטולאס, היקב וחזרה. אלה 176 ק״מ וקצת יותר מארבע שעות נהיגה בלי עצירות, ולכן יום אחד הוא צפוף, במיוחד בחורף, כשהשמש שוקעת בסביבות 16:45.",
+            "יומיים נעימים הרבה יותר. ביום הראשון עברו באמירו, באגרוס, במצפה ובמדרי: 57 ק״מ, פחות משעה וחצי של נהיגה. לנו באגרוס או בקיפרונטה; בשבת יש בדרך כלל במצפה סיורי ערב. ביום השני סעו דרך אולימפוס למוטולאס וליקב, ומשם הביתה.",
+            "מניקוסיה התחילו מהצד השני, ביקב, וותרו על אמירו: 185 ק״מ, קצת פחות מארבע שעות."
+          ]
+        },
+        {
+          "h": "באיזה יום בשבוע",
+          "p": [
+            "ביום שני סגורים היקב, הכנסייה המצוירת והמצפה. ביום שישי סגור המנזר. ביום ראשון הכנסייה נפתחת רק ב־11:00. למסלול המלא נשארים ימי שלישי, רביעי, חמישי ושבת. המנזר גם נסגר להפסקת צהריים מ־13:00 עד 16:00, אז התחילו בו."
+          ]
+        }
+      ],
+      "itemsH": "שבע תחנות לפי סדר הנסיעה",
+      "itemsP": "המרחקים הם מהתחנה הקודמת. הזמנים הם בלי פקקים ובכביש יבש.",
+      "items": {
+        "amirou": {
+          "k": "21 ק״מ מלימסול, 32 דק׳",
+          "p": [
+            "מנזר נשים שקט למרגלות ההרים. לפי האגדה, אמיר אחד בנה אותו אחרי שבתו העיוורת רחצה את עיניה במעיין שכאן והתחילה לראות. בכנסייה הישנה יש קיר איקונות מגולף מהמאה ה־17.",
+            "השעות שמצאנו הן 08:00 עד 13:00 ו־16:00 עד 19:00, סגור ביום שישי. הן לקוחות מעמוד ישן, אז התקשרו קודם."
+          ],
+          "chips": [
+            "בחינם",
+            "סגור ביום שישי"
+          ]
+        },
+        "agros": {
+          "k": "עוד 24 ק״מ, 30 דק׳",
+          "p": [
+            "כפר בגובה 1,100 מטר שמגדלים בו ורדים. בסדנאות קטנות אפשר לראות איך מכינים מי ורדים ולקנות נקניקיות, ממתקים וריבות. במאי נערך כאן פסטיבל ורדים."
+          ],
+          "chips": [
+            "כפר",
+            "עצירה לצהריים"
+          ]
+        },
+        "observatory": {
+          "k": "עוד 4.5 ק״מ, 8 דק׳",
+          "p": [
+            "הטלסקופ הגדול ביותר בקפריסין, בבניין זוויתי מצופה מתכת. סיורי היום עולים €7 ומתקיימים מיום שלישי עד ראשון; סיורי הערב עם הטלסקופ הגדול עולים €20 ומתקיימים בדרך כלל בימי שישי ושבת. מזמינים באינטרנט."
+          ],
+          "chips": [
+            "סיור יום €7",
+            "ערב €20"
+          ]
+        },
+        "madari": {
+          "k": "עוד 7.5 ק״מ, 13 דק׳",
+          "p": [
+            "מגדל תצפית לשריפות על רכס חשוף בגובה 1,613 מטר, עם נוף לכל הכיוונים: פסגות הטרודוס, המישור ומפרץ מורפו. הכביש שעולה אליו הוא של נתיב אחד, ו־800 המטרים האחרונים משובשים. כשיש שלג או קרח, השאירו אותו ליום אחר."
+          ],
+          "chips": [
+            "בחינם",
+            "הכי טוב בזריחה"
+          ]
+        },
+        "olympus": {
+          "n": "הר אולימפוס",
+          "k": "עוד 25 ק״מ, 39 דק׳",
+          "p": [
+            "ההר הגבוה ביותר בקפריסין, 1,952 מטר. הפסגה עצמה סגורה כי יש עליה תחנות מכ״ם, אבל הכביש מגיע כמעט עד למעלה, וקצת מתחתיה יש נקודות תצפית. כשיש שלג, ברוב החורפים מינואר עד מרץ, מעליות הסקי פועלות."
+          ],
+          "chips": [
+            "בחינם",
+            "שלג בחורף"
+          ]
+        },
+        "moutoullas": {
+          "k": "עוד 17 ק״מ, 21 דק׳",
+          "p": [
+            "כפר בעמק מרתסה עם אחת מעשר הכנסיות המצוירות שברשימת UNESCO. זו שכאן נבנתה וצוירה ב־1280. המפתח נמצא אצל שכנים, אז התקשרו לפני שאתם מגיעים. הכפר ידוע גם בעריבות עץ שבהן לשו בצק ללחם."
+          ],
+          "chips": [
+            "כנסיית UNESCO",
+            "בחינם"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "עוד 6 ק״מ, 12 דק׳",
+          "p": [
+            "יקב משפחתי על צלע גבעה שמחזיר לחיים את הכרמים הישנים של העמק. הסיורים יוצאים ב־11:15 וב־14:15. ביום שני הוא סגור. אל תלכו אחרי הניווט לדרך העפר שליד כנסיית אגיוס ניקולאוס טיס סטגיס; סעו בכביש הראשי."
+          ],
+          "chips": [
+            "טעימות",
+            "סגור ביום שני"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "בחורף",
+          "ul": [
+            "לפני היציאה היכנסו לעמוד של מועדון הסקי (Cyprus Ski Club): הוא מראה אילו כבישים סביב הפסגה פתוחים, ומתעדכן בכל בוקר.",
+            "בימי שלג המשטרה פותחת חלק מהכבישים רק לרכבי 4x4 או לרכבים עם שרשראות שלג. שאלו את חברת ההשכרה אם מותר לכם להשתמש בשרשראות.",
+            "חמישה עשר שבילים סביב טרודוס סגורים מאז 17 בדצמבר 2026, ביניהם ארטמיס ושני השבילים למדרי. למקומות שברשימה הזו אפשר להגיע ברכב.",
+            "קחו מעיל בכל עונה: בפרודרומוס הטמפרטורה ביום ינואר ממוצע היא 6 מעלות."
+          ]
+        },
+        {
+          "h": "בקיץ ובסתיו",
+          "p": [
+            "ביולי יש כאן כ־28 מעלות כשבלימסול יש 33, והלילות רעננים. באוקטובר ובנובמבר העלים מצהיבים. בחגים רשמיים קקופטריה וכיכר טרודוס מתמלאות, ועד הצהריים כבר אין איפה לחנות."
+          ]
+        }
+      ],
+      "photosText": "הפוסט עם שבעת המקומות. גם תמונות השער של אמירו, של מוטולאס ושל המצפה באתר שלנו לקוחות ממנו, באישור היוצר.",
+      "posts": {
+        "DYESm2lAnzz": "שבעה מקומות בהרים, תמונה אחת לכל מקום, מאת Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "אפשר לבקר בטרודוס ביום אחד מלימסול?",
+          "a": "כן. ליום רגוע בחרו שלוש או ארבע מהתחנות האלה: למשל אגרוס, המצפה ומדרי, או אולימפוס, מוטולאס והיקב. כל השבע הן 176 ק״מ ויותר מארבע שעות נהיגה."
+        },
+        {
+          "q": "אפשר לנסוע ברכב עד פסגת הר אולימפוס?",
+          "a": "כמעט. הכביש נגמר במחסום קצת מתחת לפסגה, שסגורה בגלל תחנות המכ״ם. ממש לפניו יש נקודות תצפית."
+        },
+        {
+          "q": "צריך רכב 4x4 בהרי טרודוס?",
+          "a": "למקומות האלה לא, ביום יבש. הקטע האחרון למדרי משובש וצר, אז סעו לאט. בשלג חלק מהכבישים פתוחים רק לרכבי 4x4 או לרכבים עם שרשראות."
+        },
+        {
+          "q": "מתי יש שלג בטרודוס?",
+          "a": "הסיכוי הגבוה ביותר הוא מינואר עד מרץ, ולפעמים יש שלג גם בדצמבר. הוא לא נשאר כל החורף: ב־27 בדצמבר 2026 לא היה שלג במסלולי הסקי."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Miejsca w górach",
+      "h1": "Siedem miejsc w górach Cypru, dla których warto ruszyć z wybrzeża",
+      "seoTitle": "Góry Cypru: 7 miejsc wartych drogi i gotowa trasa",
+      "desc": "Siedem przystanków w Troodos: klasztor, wioska róż, obserwatorium, wieża przeciwpożarowa, Olimp, malowany kościół i winiarnia, z trasą i godzinami.",
+      "kicker": "Jedna pętla z wybrzeża: klasztor, gwiazdy, widok na 360°, freski i wino",
+      "lead": "Pół godziny od plaży droga zaczyna się wspinać, a w porze obiadu jesteś już wśród sosen na wysokości 1700 metrów. Te siedem miejsc znaleźliśmy w poście na Instagramie; jego autor, Ben van Leng, mieszka na Cyprze. Ułożyliśmy je w kolejności jazdy, sprawdziliśmy, kiedy każde jest otwarte, i policzyliśmy, jak zmieścić je w jednym lub dwóch dniach.",
+      "facts": [
+        {
+          "k": "Cała pętla z Limassolu",
+          "v": "176 km, około 4 godz. 10 min jazdy"
+        },
+        {
+          "k": "Lepiej",
+          "v": "Dwa dni z noclegiem w Agros"
+        },
+        {
+          "k": "Dobre dni",
+          "v": "Wtorek, środa, czwartek, sobota"
+        },
+        {
+          "k": "Chłodniej niż na wybrzeżu",
+          "v": "O około 5 °C latem i 11 °C zimą"
+        },
+        {
+          "k": "Śnieg",
+          "v": "Najprędzej od stycznia do marca"
+        },
+        {
+          "k": "Paliwo",
+          "v": "Zatankuj na wybrzeżu"
+        }
+      ],
+      "body": [
+        {
+          "h": "Trasa",
+          "p": [
+            "Z Limassolu wszystkie siedem miejsc układa się w jedną pętlę: klasztor, Agros, obserwatorium, Madari, Olimp, Moutoullas, winiarnia i z powrotem. To 176 km i trochę ponad cztery godziny za kierownicą bez postojów, więc jeden dzień to mało, zwłaszcza zimą, gdy słońce zachodzi około 16:45.",
+            "Dwa dni są dużo przyjemniejsze. Pierwszego dnia zobacz Amirou, Agros, obserwatorium i Madari: 57 km, niecałe półtorej godziny jazdy. Przenocuj w Agros albo w wiosce Kyperounta; w sobotę w obserwatorium jest zwykle wieczorne zwiedzanie. Drugiego dnia pojedź przez Olimp do Moutoullas i winiarni, a stamtąd wracaj do domu.",
+            "Z Nikozji zacznij z drugiego końca, od winiarni, i pomiń Amirou: 185 km, trochę mniej niż cztery godziny."
+          ]
+        },
+        {
+          "h": "W który dzień tygodnia",
+          "p": [
+            "W poniedziałek zamknięte są winiarnia, malowany kościół i obserwatorium. W piątek zamknięty jest klasztor. W niedzielę kościół otwiera się dopiero o 11:00. Na całą pętlę zostają więc wtorek, środa, czwartek i sobota. Klasztor ma też popołudniową przerwę od 13:00 do 16:00, dlatego pojedź tam najpierw."
+          ]
+        }
+      ],
+      "itemsH": "Siedem przystanków w kolejności jazdy",
+      "itemsP": "Odległości liczymy od poprzedniego przystanku. Czasy podajemy bez korków, na suchej drodze.",
+      "items": {
+        "amirou": {
+          "k": "21 km z Limassolu, 32 min",
+          "p": [
+            "Cichy klasztor żeński na pogórzu. Według legendy zbudował go emir, gdy jego niewidoma córka przemyła oczy w tutejszym źródle i zaczęła widzieć. W starym kościele jest rzeźbiony ikonostas z XVII wieku.",
+            "Znaleźliśmy godziny od 8:00 do 13:00 i od 16:00 do 19:00, w piątek zamknięte. Pochodzą ze starej strony, więc najpierw zadzwoń."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "W piątek zamknięty"
+          ]
+        },
+        "agros": {
+          "k": "24 km dalej, 30 min",
+          "p": [
+            "Wioska na wysokości 1100 metrów, w której uprawia się róże. W małych pracowniach zobaczysz, jak powstaje woda różana, i kupisz kiełbaski, słodycze i dżem. W maju odbywa się święto róż."
+          ],
+          "chips": [
+            "Wioska",
+            "Przystanek na obiad"
+          ]
+        },
+        "observatory": {
+          "k": "4,5 km dalej, 8 min",
+          "p": [
+            "Największy teleskop na Cyprze, w kanciastym budynku obłożonym metalem. Zwiedzanie w dzień kosztuje 7 € i odbywa się od wtorku do niedzieli; wieczorne, z dużym teleskopem, kosztuje 20 € i zwykle wypada w piątki i soboty. Zarezerwuj przez internet."
+          ],
+          "chips": [
+            "Zwiedzanie w dzień 7 €",
+            "Wieczorem 20 €"
+          ]
+        },
+        "madari": {
+          "k": "7,5 km dalej, 13 min",
+          "p": [
+            "Wieża przeciwpożarowa na nagim grzbiecie, na wysokości 1613 metrów, z widokiem na wszystkie strony: na szczyty Troodos, równinę i zatokę Morphou. Droga na górę ma jeden pas, a ostatnie 800 metrów jest wyboiste. Gdy leży śnieg albo lód, zostaw ją na inny dzień."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Najlepiej o wschodzie słońca"
+          ]
+        },
+        "olympus": {
+          "n": "Góra Olimp",
+          "k": "25 km dalej, 39 min",
+          "p": [
+            "Najwyższa góra Cypru, 1952 metry. Sam wierzchołek jest zamknięty, bo stoją na nim stacje radarowe, ale droga prowadzi prawie na szczyt, a tuż poniżej są punkty widokowe. Gdy leży śnieg, w większość zim od stycznia do marca, działają wyciągi narciarskie."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Zimą śnieg"
+          ]
+        },
+        "moutoullas": {
+          "k": "17 km dalej, 21 min",
+          "p": [
+            "Wioska w dolinie Marathasa z jednym z dziesięciu malowanych kościołów z listy UNESCO. Ten zbudowano i ozdobiono malowidłami w 1280 roku. Klucz ma ktoś z sąsiedztwa, więc zadzwoń przed przyjazdem. Wioska słynie też z drewnianych niecek, w których wyrabiano ciasto na chleb."
+          ],
+          "chips": [
+            "Kościół UNESCO",
+            "Bezpłatnie"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "6 km dalej, 12 min",
+          "p": [
+            "Rodzinna winiarnia na zboczu, która przywraca do życia stare winnice doliny. Zwiedzanie zaczyna się o 11:15 i 14:15. W poniedziałki jest zamknięta. Jeśli nawigacja kieruje cię na drogę gruntową przy kościele Agios Nikolaos tis Stegis, nie słuchaj jej i jedź główną drogą."
+          ],
+          "chips": [
+            "Degustacje",
+            "W poniedziałki zamknięta"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Zimą",
+          "ul": [
+            "Przed wyjazdem zajrzyj na stronę Cyprus Ski Club: pokazuje, które drogi wokół szczytu są otwarte, i jest aktualizowana codziennie rano.",
+            "W śnieżne dni policja wpuszcza na niektóre drogi tylko samochody 4x4 lub z łańcuchami. Zapytaj w wypożyczalni, czy wolno ci założyć łańcuchy.",
+            "Piętnaście szlaków w okolicy Troodos jest zamkniętych od 17 grudnia 2026 roku, w tym Artemis i oba szlaki na Madari. Do miejsc z tej listy można dojechać samochodem.",
+            "Weź kurtkę o każdej porze roku: w Prodromos przeciętny styczniowy dzień ma 6 °C."
+          ]
+        },
+        {
+          "h": "Latem i jesienią",
+          "p": [
+            "W lipcu jest tu około 28 °C, gdy w Limassolu jest 33 °C, a noce są rześkie. W październiku i listopadzie liście żółkną. W święta państwowe w Kakopetrii i na placu Troodos robi się tłoczno i do południa nie ma już gdzie zaparkować."
+          ]
+        }
+      ],
+      "photosText": "Post z siedmioma miejscami. Za zgodą autora pochodzą z niego także zdjęcia tytułowe Amirou, Moutoullas i obserwatorium w naszym serwisie.",
+      "posts": {
+        "DYESm2lAnzz": "Siedem miejsc w górach, każde na jednym zdjęciu, autor: Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Czy z Limassolu można zwiedzić Troodos w jeden dzień?",
+          "a": "Tak. Na spokojny dzień wybierz trzy lub cztery z tych przystanków: na przykład Agros, obserwatorium i Madari albo Olimp, Moutoullas i winiarnię. Wszystkie siedem to 176 km i ponad cztery godziny jazdy."
+        },
+        {
+          "q": "Czy na szczyt Olimpu można wjechać samochodem?",
+          "a": "Prawie. Droga kończy się przy punkcie kontrolnym nieco poniżej wierzchołka, który jest zamknięty z powodu stacji radarowych. Tuż przed nim są punkty widokowe."
+        },
+        {
+          "q": "Czy w górach Troodos potrzebny jest samochód 4x4?",
+          "a": "W suchy dzień do tych miejsc nie. Ostatni odcinek na Madari jest wyboisty i wąski, więc jedź powoli. Gdy leży śnieg, niektóre drogi są otwarte tylko dla samochodów 4x4 lub z łańcuchami."
+        },
+        {
+          "q": "Kiedy w Troodos jest śnieg?",
+          "a": "Najprędzej od stycznia do marca, czasem w grudniu. Nie leży przez całą zimę: 27 grudnia 2026 roku na trasach narciarskich go nie było."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Orte in den Bergen",
+      "h1": "Sieben Orte in den Bergen Zyperns, für die sich die Fahrt lohnt",
+      "seoTitle": "Berge auf Zypern: 7 Orte, die sich lohnen, mit Route",
+      "desc": "Sieben Stopps im Troodos: Kloster, Rosendorf, Sternwarte, Feuerwachturm, Olympos, eine bemalte Kirche und ein Weingut, mit Route und Öffnungszeiten.",
+      "kicker": "Eine Runde ab der Küste: Kloster, Sterne, 360°-Blick, Fresken und Wein",
+      "lead": "Eine halbe Stunde vom Strand entfernt beginnt die Straße zu steigen, und zur Mittagszeit steht man auf 1.700 Metern zwischen Kiefern. Diese sieben Orte stammen aus einem Beitrag von Ben van Leng, zu Hause auf Zypern. Wir haben sie in Fahrtreihenfolge gebracht, geprüft, wann sie geöffnet sind, und ausgerechnet, wie sie in einen oder zwei Tage passen.",
+      "facts": [
+        {
+          "k": "Die ganze Runde ab Limassol",
+          "v": "176 km, etwa 4 Std. 10 Min. Fahrt"
+        },
+        {
+          "k": "Besser",
+          "v": "Zwei Tage mit einer Nacht in Agros"
+        },
+        {
+          "k": "Gute Tage",
+          "v": "Dienstag, Mittwoch, Donnerstag, Samstag"
+        },
+        {
+          "k": "Kühler als an der Küste",
+          "v": "Um etwa 5 °C im Sommer und 11 °C im Winter"
+        },
+        {
+          "k": "Schnee",
+          "v": "Am ehesten Januar bis März"
+        },
+        {
+          "k": "Tanken",
+          "v": "An der Küste volltanken"
+        }
+      ],
+      "body": [
+        {
+          "h": "Die Route",
+          "p": [
+            "Von Limassol aus bilden alle sieben eine Runde: das Kloster, Agros, die Sternwarte, Madari, Olympos, Moutoullas, das Weingut und zurück. Das sind 176 km und etwas mehr als vier Stunden am Steuer ohne Pausen. Für einen Tag ist das knapp, vor allem im Winter, wenn die Sonne gegen 16:45 Uhr untergeht.",
+            "Zwei Tage sind viel schöner. Am ersten Amirou, Agros, die Sternwarte und Madari: 57 km, weniger als anderthalb Stunden Fahrt. Übernachten in Agros oder Kyperounta; samstags gibt es in der Sternwarte meist Abendführungen. Am zweiten Tag über den Olympos nach Moutoullas und zum Weingut, und von dort nach Hause.",
+            "Von Nikosia aus am anderen Ende beginnen, beim Weingut, und Amirou weglassen: 185 km, knapp vier Stunden."
+          ]
+        },
+        {
+          "h": "Welcher Wochentag",
+          "p": [
+            "Am Montag sind das Weingut, die bemalte Kirche und die Sternwarte geschlossen. Am Freitag ist das Kloster geschlossen. Am Sonntag öffnet die Kirche erst um 11:00 Uhr. Für die ganze Runde bleiben also Dienstag, Mittwoch, Donnerstag und Samstag. Das Kloster schließt außerdem über Mittag von 13:00 bis 16:00 Uhr, deshalb zuerst dorthin fahren."
+          ]
+        }
+      ],
+      "itemsH": "Sieben Stopps in Fahrtreihenfolge",
+      "itemsP": "Die Entfernungen gelten ab dem vorigen Stopp. Die Zeiten sind ohne Verkehr und bei trockener Straße gerechnet.",
+      "items": {
+        "amirou": {
+          "k": "21 km von Limassol, 32 Min.",
+          "p": [
+            "Ein stilles Nonnenkloster im Vorgebirge. Der Legende nach baute es ein Emir, nachdem seine blinde Tochter sich an der Quelle hier die Augen gewaschen hatte und sehen konnte. Die alte Kirche hat eine geschnitzte Ikonenwand aus dem 17. Jahrhundert.",
+            "Die Zeiten, die wir gefunden haben: 8:00 bis 13:00 Uhr und 16:00 bis 19:00 Uhr, freitags geschlossen. Sie stammen von einer alten Seite, also vorher anrufen."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Freitags geschlossen"
+          ]
+        },
+        "agros": {
+          "k": "24 km weiter, 30 Min.",
+          "p": [
+            "Ein Dorf auf 1.100 Metern, in dem Rosen angebaut werden. In kleinen Werkstätten sieht man, wie Rosenwasser entsteht, und kann Würste, Süßigkeiten und Marmelade kaufen. Im Mai gibt es ein Rosenfest."
+          ],
+          "chips": [
+            "Dorf",
+            "Mittagspause"
+          ]
+        },
+        "observatory": {
+          "k": "4,5 km weiter, 8 Min.",
+          "p": [
+            "Das größte Teleskop Zyperns, in einem kantigen, mit Metall verkleideten Gebäude. Führungen am Tag kosten 7 € und finden von Dienstag bis Sonntag statt; Abendführungen mit dem großen Teleskop kosten 20 € und sind meist freitags und samstags. Online buchen."
+          ],
+          "chips": [
+            "Führung am Tag 7 €",
+            "Abends 20 €"
+          ]
+        },
+        "madari": {
+          "k": "7,5 km weiter, 13 Min.",
+          "p": [
+            "Ein Feuerwachturm auf einem kahlen Kamm in 1.613 Metern Höhe, mit Blick in alle Richtungen: auf die Gipfel des Troodos, die Ebene und die Bucht von Morfou. Die Straße hinauf ist einspurig, und die letzten 800 Meter sind holprig. Bei Schnee oder Eis auf einen anderen Tag verschieben."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Am besten bei Sonnenaufgang"
+          ]
+        },
+        "olympus": {
+          "n": "Olympos",
+          "k": "25 km weiter, 39 Min.",
+          "p": [
+            "Der höchste Berg Zyperns, 1.952 Meter. Der Gipfel selbst ist gesperrt, weil dort Radarstationen stehen, aber die Straße führt fast bis nach oben, und knapp darunter gibt es Aussichtspunkte. Wenn Schnee liegt, in den meisten Wintern von Januar bis März, laufen die Skilifte."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Im Winter Schnee"
+          ]
+        },
+        "moutoullas": {
+          "k": "17 km weiter, 21 Min.",
+          "p": [
+            "Ein Dorf im Marathasa-Tal mit einer der zehn bemalten Kirchen auf der UNESCO-Liste. Diese wurde 1280 gebaut und ausgemalt. Den Schlüssel hat jemand aus der Nachbarschaft, also vorher anrufen. Bekannt ist das Dorf auch für Holztröge, in denen Brotteig geknetet wurde."
+          ],
+          "chips": [
+            "UNESCO-Kirche",
+            "Kostenlos"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "6 km weiter, 12 Min.",
+          "p": [
+            "Ein Familienweingut am Hang, das die alten Weinberge des Tals wieder zum Leben erweckt. Führungen beginnen um 11:15 und 14:15 Uhr. Montags ist es geschlossen. Nicht dem Navi auf die Schotterpiste bei der Kirche Agios Nikolaos tis Stegis folgen, sondern auf der Hauptstraße bleiben."
+          ],
+          "chips": [
+            "Verkostungen",
+            "Montags geschlossen"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Im Winter",
+          "ul": [
+            "Vor der Abfahrt auf die Seite des Ski Club schauen: Sie zeigt, welche Straßen rund um den Gipfel offen sind, und wird jeden Morgen aktualisiert.",
+            "An Schneetagen lässt die Polizei auf manchen Straßen nur 4x4-Fahrzeuge oder Autos mit Schneeketten durch. Beim Autovermieter fragen, ob man Schneeketten benutzen darf.",
+            "Seit dem 17. Dezember 2026 sind fünfzehn Wanderwege rund um den Troodos gesperrt, darunter Artemis und beide Wege zum Madari. Die Orte auf dieser Liste erreicht man mit dem Auto.",
+            "Zu jeder Jahreszeit eine Jacke mitnehmen: In Prodromos hat ein durchschnittlicher Januartag 6 °C."
+          ]
+        },
+        {
+          "h": "Im Sommer und Herbst",
+          "p": [
+            "Im Juli sind es hier oben etwa 28 °C, wenn Limassol 33 °C hat, und die Nächte sind frisch. Im Oktober und November färben sich die Blätter gelb. An Feiertagen wird es in Kakopetria und am Troodos-Platz voll, und bis Mittag sind alle Parkplätze weg."
+          ]
+        }
+      ],
+      "photosText": "Der Beitrag mit den sieben Orten. Auch die Titelfotos von Amirou, Moutoullas und der Sternwarte auf unserer Website stammen daraus, mit Erlaubnis von Ben van Leng.",
+      "posts": {
+        "DYESm2lAnzz": "Sieben Orte in den Bergen, je ein Foto, von Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Kann man den Troodos an einem Tag ab Limassol besuchen?",
+          "a": "Ja. Für einen entspannten Tag drei oder vier dieser Stopps aussuchen: zum Beispiel Agros, die Sternwarte und Madari, oder Olympos, Moutoullas und das Weingut. Alle sieben sind 176 km und mehr als vier Stunden Fahrt."
+        },
+        {
+          "q": "Kann man mit dem Auto bis auf den Gipfel des Olympos fahren?",
+          "a": "Fast. Die Straße endet an einem Kontrollposten kurz unter dem Gipfel, der wegen der Radarstationen gesperrt ist. Aussichtspunkte gibt es kurz davor."
+        },
+        {
+          "q": "Braucht man im Troodos-Gebirge einen 4x4?",
+          "a": "Für diese Orte an einem trockenen Tag nicht. Das letzte Stück zum Madari ist holprig und schmal, also langsam fahren. Bei Schnee sind manche Straßen nur für 4x4-Fahrzeuge oder Autos mit Schneeketten offen."
+        },
+        {
+          "q": "Wann liegt im Troodos Schnee?",
+          "a": "Am ehesten von Januar bis März, manchmal im Dezember. Er bleibt nicht den ganzen Winter liegen: Am 27. Dezember 2026 lag auf den Pisten keiner."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Platser i bergen",
+      "h1": "Sju platser i Cyperns berg som är värda resan",
+      "seoTitle": "Cyperns berg: 7 platser värda resan, med rutt",
+      "desc": "Sju stopp i Troodos: ett nunnekloster, en rosby, ett observatorium, ett brandtorn, Olympos, en målad kyrka och ett vineri, med rutt och öppettider.",
+      "kicker": "En slinga från kusten: kloster, stjärnor, utsikt i 360°, fresker och vin",
+      "lead": "En halvtimme från stranden börjar vägen klättra, och till lunch är du bland tallar på 1 700 meters höjd. De här sju platserna kommer från ett inlägg av Ben van Leng, som bor på Cypern. Vi har satt dem i körordning, kontrollerat när var och en har öppet och räknat ut hur de får plats på en dag eller två.",
+      "facts": [
+        {
+          "k": "Hela slingan från Limassol",
+          "v": "176 km, ungefär 4 tim 10 min bakom ratten"
+        },
+        {
+          "k": "Bättre",
+          "v": "Två dagar med en natt i Agros"
+        },
+        {
+          "k": "Bra dagar",
+          "v": "Tisdag, onsdag, torsdag, lördag"
+        },
+        {
+          "k": "Svalare än vid kusten",
+          "v": "Ungefär 5 °C på sommaren och 11 °C på vintern"
+        },
+        {
+          "k": "Snö",
+          "v": "Troligast januari till mars"
+        },
+        {
+          "k": "Bensin",
+          "v": "Tanka vid kusten"
+        }
+      ],
+      "body": [
+        {
+          "h": "Rutten",
+          "p": [
+            "Från Limassol blir alla sju en enda slinga: klostret, Agros, observatoriet, Madari, Olympos, Moutoullas, vineriet och tillbaka. Det är 176 km och drygt fyra timmar bakom ratten utan stopp, så en dag är i knappaste laget, framför allt på vintern när solen går ner ungefär kl. 16.45.",
+            "Två dagar är mycket trevligare. Den första dagen tar du Amirou, Agros, observatoriet och Madari: 57 km, mindre än en och en halv timmes körning. Sov i Agros eller Kyperounta. På lördagar har observatoriet oftast kvällsvisningar. Den andra dagen kör du över Olympos till Moutoullas och vineriet och sedan hem därifrån.",
+            "Från Nicosia börjar du i andra änden, med vineriet, och hoppar över Amirou: 185 km, knappt fyra timmar."
+          ]
+        },
+        {
+          "h": "Vilken veckodag",
+          "p": [
+            "På måndagar är vineriet, den målade kyrkan och observatoriet stängda. På fredagar är klostret stängt. På söndagar öppnar kyrkan först kl. 11.00. Då återstår tisdag, onsdag, torsdag och lördag för hela slingan. Klostret har dessutom middagsstängt från 13.00 till 16.00, så börja där."
+          ]
+        }
+      ],
+      "itemsH": "Sju stopp i körordning",
+      "itemsP": "Avstånden är från förra stoppet. Tiderna gäller utan trafik och på torr väg.",
+      "items": {
+        "amirou": {
+          "k": "21 km från Limassol, 32 min",
+          "p": [
+            "Ett stilla nunnekloster vid foten av bergen. Enligt legenden lät en emir bygga det efter att hans blinda dotter hade tvättat ögonen i källan här och fått synen. Den gamla kyrkan har en snidad ikonvägg från 1600-talet.",
+            "Tiderna vi hittade är 8.00 till 13.00 och 16.00 till 19.00, stängt på fredagar. De kommer från en gammal sida, så ring först."
+          ],
+          "chips": [
+            "Gratis",
+            "Stängt på fredagar"
+          ]
+        },
+        "agros": {
+          "k": "24 km till, 30 min",
+          "p": [
+            "En by på 1 100 meters höjd där det odlas rosor. I små verkstäder kan du se hur rosenvatten görs och köpa korv, sötsaker och sylt. I maj hålls en rosfestival."
+          ],
+          "chips": [
+            "By",
+            "Lunchstopp"
+          ]
+        },
+        "observatory": {
+          "k": "4,5 km till, 8 min",
+          "p": [
+            "Cyperns största teleskop, i en kantig byggnad klädd med metall. Dagvisningarna kostar 7 € och hålls tisdag till söndag. Kvällsvisningarna med det stora teleskopet kostar 20 € och hålls oftast på fredagar och lördagar. Boka online."
+          ],
+          "chips": [
+            "Dagvisning 7 €",
+            "Kväll 20 €"
+          ]
+        },
+        "madari": {
+          "k": "7,5 km till, 13 min",
+          "p": [
+            "Ett brandtorn på en kal ås på 1 613 meters höjd, med utsikt åt alla håll: Troodostopparna, slätten och Morfoubukten. Vägen upp har ett enda körfält, och de sista 800 metrarna är gropiga. Vid snö eller is sparar du det till en annan dag."
+          ],
+          "chips": [
+            "Gratis",
+            "Bäst vid soluppgången"
+          ]
+        },
+        "olympus": {
+          "n": "Olympos",
+          "k": "25 km till, 39 min",
+          "p": [
+            "Cyperns högsta berg, 1 952 meter. Själva toppen är stängd eftersom det finns radarstationer där, men vägen tar dig nästan ända upp, och strax nedanför finns utsiktsplatser. När det ligger snö, de flesta vintrar från januari till mars, är skidliftarna i gång."
+          ],
+          "chips": [
+            "Gratis",
+            "Snö på vintern"
+          ]
+        },
+        "moutoullas": {
+          "k": "17 km till, 21 min",
+          "p": [
+            "En by i Marathasadalen med en av de tio målade kyrkorna på Unescos lista. Den här byggdes och målades 1280. En granne har nyckeln, så ring innan du kommer. Byn är också känd för trätråg där man knådade bröddeg."
+          ],
+          "chips": [
+            "Unescokyrka",
+            "Gratis"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "6 km till, 12 min",
+          "p": [
+            "Ett familjevineri på en sluttning som väcker liv i dalens gamla vinodlingar. Rundturerna börjar kl. 11.15 och 14.15. Det är stängt på måndagar. Följ inte gps:en in på grusvägen vid kyrkan Agios Nikolaos tis Stegis, ta den stora vägen."
+          ],
+          "chips": [
+            "Provningar",
+            "Stängt på måndagar"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "På vintern",
+          "ul": [
+            "Titta på skidklubbens sida innan du åker: den visar vilka vägar kring toppen som är öppna och uppdateras varje morgon.",
+            "Snöiga dagar släpper polisen på en del vägar bara fram bilar med fyrhjulsdrift (4x4) eller snökedjor. Fråga uthyraren om du får använda kedjor.",
+            "Femton leder kring Troodos har varit stängda sedan den 17 december 2026, bland dem Artemis och båda lederna till Madari. Platserna på den här listan når du med bil.",
+            "Ta med en jacka oavsett årstid: i Prodromos är det 6 °C en genomsnittlig dag i januari."
+          ]
+        },
+        {
+          "h": "På sommaren och hösten",
+          "p": [
+            "I juli är det ungefär 28 °C här uppe när Limassol har 33 °C, och nätterna är svala. I oktober och november gulnar löven. På helgdagar blir det fullt i Kakopetria och på Troodostorget, och vid lunchtid är parkeringarna slut."
+          ]
+        }
+      ],
+      "photosText": "Inlägget med de sju platserna. Titelbilderna av Amirou, Moutoullas och observatoriet på vår webbplats kommer också därifrån, med upphovspersonens tillstånd.",
+      "posts": {
+        "DYESm2lAnzz": "Sju platser i bergen, ett foto av varje, av Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Hinner man med Troodos på en dag från Limassol?",
+          "a": "Ja. För en lugn dag väljer du tre eller fyra av stoppen: till exempel Agros, observatoriet och Madari, eller Olympos, Moutoullas och vineriet. Alla sju är 176 km och mer än fyra timmars körning."
+        },
+        {
+          "q": "Kan man köra bil till toppen av Olympos?",
+          "a": "Nästan. Vägen slutar vid en kontrollpost strax nedanför toppen, som är stängd på grund av radarstationerna. Precis före kontrollposten finns utsiktsplatser."
+        },
+        {
+          "q": "Behöver jag en 4x4 i Troodosbergen?",
+          "a": "Inte till de här platserna en torr dag. Den sista biten till Madari är gropig och smal, så kör långsamt. När det ligger snö är en del vägar bara öppna för 4x4-bilar eller bilar med snökedjor."
+        },
+        {
+          "q": "När ligger det snö i Troodos?",
+          "a": "Troligast från januari till mars, ibland i december. Den ligger inte kvar hela vintern: den 27 december 2026 fanns det ingen i backarna."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Locuri la munte",
+      "h1": "Șapte locuri din munții Ciprului care merită drumul",
+      "seoTitle": "Munții din Cipru: 7 locuri care merită drumul, cu traseu",
+      "desc": "Șapte opriri în Troodos: o mănăstire, un sat al trandafirilor, un observator, un foișor de foc, muntele Olympus, o biserică pictată și o cramă, cu traseu.",
+      "kicker": "O buclă de pe coastă: mănăstire, stele, priveliște de 360°, fresce și vin",
+      "lead": "La o jumătate de oră de plajă drumul începe să urce, iar până la prânz ești printre pini, la 1.700 de metri. Aceste șapte locuri vin dintr-o postare semnată de Ben van Leng, care locuiește în Cipru. Le-am pus în ordinea drumului, am verificat când e deschis fiecare și am calculat cum încap într-o zi sau două.",
+      "facts": [
+        {
+          "k": "Toată bucla din Limassol",
+          "v": "176 km, circa 4 h 10 min la volan"
+        },
+        {
+          "k": "Mai bine",
+          "v": "Două zile, cu o noapte în Agros"
+        },
+        {
+          "k": "Zile bune",
+          "v": "Marți, miercuri, joi, sâmbătă"
+        },
+        {
+          "k": "Mai răcoare decât pe coastă",
+          "v": "Cu circa 5 °C vara și 11 °C iarna"
+        },
+        {
+          "k": "Zăpadă",
+          "v": "Cel mai probabil din ianuarie până în martie"
+        },
+        {
+          "k": "Benzină",
+          "v": "Fă plinul pe coastă"
+        }
+      ],
+      "body": [
+        {
+          "h": "Traseul",
+          "p": [
+            "Din Limassol, toate șapte se leagă într-o singură buclă: mănăstirea, Agros, observatorul, Madari, Olympus, Moutoullas, crama și înapoi. Sunt 176 km și puțin peste patru ore la volan, fără opriri, așa că o zi e cam puțin, mai ales iarna, când soarele apune pe la 16:45.",
+            "În două zile e mult mai plăcut. În prima, ia Amirou, Agros, observatorul și Madari: 57 km, mai puțin de o oră și jumătate la volan. Dormi în Agros sau Kyperounta; sâmbăta sunt de obicei tururi de seară la observator. În a doua zi treci peste Olympus până în Moutoullas și la cramă, iar de acolo mergi acasă.",
+            "Din Nicosia începe de la celălalt capăt, cu crama, și lasă deoparte Amirou: 185 km, puțin sub patru ore."
+          ]
+        },
+        {
+          "h": "În ce zi a săptămânii",
+          "p": [
+            "Lunea sunt închise crama, biserica pictată și observatorul. Vinerea e închisă mănăstirea. Duminica biserica se deschide abia la 11:00. Pentru toată bucla rămân marțea, miercurea, joia și sâmbăta. Mănăstirea are și pauză de după-amiază, între 13:00 și 16:00, așa că mergi întâi acolo."
+          ]
+        }
+      ],
+      "itemsH": "Șapte opriri, în ordinea drumului",
+      "itemsP": "Distanțele sunt de la oprirea anterioară. Duratele sunt fără trafic, pe drum uscat.",
+      "items": {
+        "amirou": {
+          "k": "La 21 km de Limassol, 32 min",
+          "p": [
+            "O mănăstire de maici liniștită, la poalele munților. Legenda spune că a ridicat-o un emir, după ce fiica lui oarbă și-a spălat ochii în izvorul de aici și a început să vadă. Biserica veche are un iconostas sculptat din secolul al XVII-lea.",
+            "Programul pe care l-am găsit e 08:00–13:00 și 16:00–19:00, închis vinerea. Vine de pe o pagină veche, așa că sună înainte."
+          ],
+          "chips": [
+            "Gratuit",
+            "Închis vinerea"
+          ]
+        },
+        "agros": {
+          "k": "Încă 24 km, 30 min",
+          "p": [
+            "Un sat la 1.100 de metri, unde se cultivă trandafiri. În atelierele mici poți vedea cum se face apa de trandafiri și poți cumpăra cârnați, dulciuri și dulceață. În mai are loc un festival al trandafirilor."
+          ],
+          "chips": [
+            "Sat",
+            "Oprire de prânz"
+          ]
+        },
+        "observatory": {
+          "k": "Încă 4,5 km, 8 min",
+          "p": [
+            "Cel mai mare telescop din Cipru, într-o clădire unghiulară îmbrăcată în metal. Tururile de zi costă 7 € și sunt de marți până duminică; cele de seară, cu telescopul mare, costă 20 € și sunt de obicei vinerea și sâmbăta. Rezervă online."
+          ],
+          "chips": [
+            "Tur de zi 7 €",
+            "Seara 20 €"
+          ]
+        },
+        "madari": {
+          "k": "Încă 7,5 km, 13 min",
+          "p": [
+            "Un foișor de foc pe o creastă golașă, la 1.613 metri, cu priveliște în toate direcțiile: vârfurile din Troodos, câmpia și golful Morphou. Drumul de urcare are o singură bandă, iar ultimii 800 de metri sunt accidentați. Pe zăpadă sau gheață, lasă-l pentru altă zi."
+          ],
+          "chips": [
+            "Gratuit",
+            "Cel mai bine la răsărit"
+          ]
+        },
+        "olympus": {
+          "n": "Muntele Olympus",
+          "k": "Încă 25 km, 39 min",
+          "p": [
+            "Cel mai înalt munte din Cipru, 1.952 de metri. Vârful propriu-zis e închis, pentru că acolo sunt stații radar, dar drumul te duce aproape până sus, iar chiar sub vârf sunt puncte de belvedere. Când e zăpadă, în cele mai multe ierni între ianuarie și martie, funcționează teleschiurile."
+          ],
+          "chips": [
+            "Gratuit",
+            "Zăpadă iarna"
+          ]
+        },
+        "moutoullas": {
+          "k": "Încă 17 km, 21 min",
+          "p": [
+            "Un sat din valea Marathasa, cu una dintre cele zece biserici pictate de pe lista UNESCO. Aceasta a fost construită și pictată în 1280. Cheia e la cineva din vecini, așa că sună înainte să vii. Satul e cunoscut și pentru copăile de lemn în care se frământa aluatul de pâine."
+          ],
+          "chips": [
+            "Biserică UNESCO",
+            "Gratuit"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "Încă 6 km, 12 min",
+          "p": [
+            "O cramă de familie pe un versant, care readuce la viață viile vechi ale văii. Tururile sunt la 11:15 și 14:15. Lunea e închisă. Nu te lua după GPS pe drumul de pământ de lângă biserica Agios Nikolaos tis Stegis; mergi pe drumul principal."
+          ],
+          "chips": [
+            "Degustări",
+            "Închis lunea"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Iarna",
+          "ul": [
+            "Uită-te pe pagina Clubului de Schi înainte să pleci: arată ce drumuri din jurul vârfului sunt deschise și e actualizată în fiecare dimineață.",
+            "În zilele cu zăpadă, poliția deschide unele drumuri doar pentru mașinile 4x4 sau cu lanțuri. Întreabă firma de închirieri dacă ai voie să pui lanțuri.",
+            "Cincisprezece trasee din zona Troodos sunt închise din 17 decembrie 2026, printre ele Artemis și ambele trasee spre Madari. La locurile din această listă poți ajunge cu mașina.",
+            "Ia o jachetă în orice anotimp: în Prodromos, într-o zi medie de ianuarie sunt 6 °C."
+          ]
+        },
+        {
+          "h": "Vara și toamna",
+          "p": [
+            "În iulie sunt circa 28 °C aici sus când în Limassol sunt 33 °C, iar nopțile sunt răcoroase. În octombrie și noiembrie frunzele se îngălbenesc. În zilele de sărbătoare legală, Kakopetria și piața Troodos se umplu, iar la prânz nu mai e loc de parcare."
+          ]
+        }
+      ],
+      "photosText": "Postarea cu cele șapte locuri. Tot de acolo vin fotografiile de copertă de la Amirou, Moutoullas și observator de pe site-ul nostru, cu acordul autorului.",
+      "posts": {
+        "DYESm2lAnzz": "Șapte locuri la munte, câte o fotografie din fiecare, de Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Se poate vizita Troodos într-o zi din Limassol?",
+          "a": "Da. Pentru o zi fără grabă alege trei sau patru dintre aceste opriri: de exemplu Agros, observatorul și Madari sau Olympus, Moutoullas și crama. Toate șapte înseamnă 176 km și peste patru ore la volan."
+        },
+        {
+          "q": "Se poate ajunge cu mașina în vârful muntelui Olympus?",
+          "a": "Aproape. Drumul se termină la un punct de control puțin sub vârf, care e închis din cauza stațiilor radar. Chiar înainte de el sunt puncte de belvedere."
+        },
+        {
+          "q": "Ai nevoie de un 4x4 în munții Troodos?",
+          "a": "Pentru aceste locuri, într-o zi uscată, nu. Ultima porțiune până la Madari e accidentată și îngustă, așa că mergi încet. Pe zăpadă, unele drumuri sunt deschise doar pentru mașinile 4x4 sau cu lanțuri."
+        },
+        {
+          "q": "Când e zăpadă în Troodos?",
+          "a": "Cel mai probabil din ianuarie până în martie, uneori și în decembrie. Nu ține toată iarna: pe 27 decembrie 2026 nu era deloc pe pârtii."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Lieux de montagne",
+      "h1": "Sept lieux des montagnes de Chypre qui valent la route",
+      "seoTitle": "Montagnes de Chypre : 7 lieux qui valent la route",
+      "desc": "Sept étapes dans le Troodos : monastère, village des roses, observatoire, tour de guet, Olympe, église peinte et domaine viticole, avec itinéraire et horaires.",
+      "kicker": "Une boucle depuis la côte : monastère, étoiles, vue à 360°, fresques et vin",
+      "lead": "À une demi-heure de la plage, la route commence à monter, et à midi vous êtes parmi les pins, à 1 700 mètres. Ces sept lieux viennent d'une publication de Ben van Leng, qui vit à Chypre. Nous les avons mis dans l'ordre de la route, nous avons vérifié quand chacun est ouvert et cherché comment les faire tenir en un jour ou deux.",
+      "facts": [
+        {
+          "k": "La boucle entière depuis Limassol",
+          "v": "176 km, environ 4 h 10 de conduite"
+        },
+        {
+          "k": "Encore mieux",
+          "v": "Deux jours, avec une nuit à Agros"
+        },
+        {
+          "k": "Les bons jours",
+          "v": "Mardi, mercredi, jeudi, samedi"
+        },
+        {
+          "k": "Plus frais que la côte",
+          "v": "D'environ 5 °C en été et 11 °C en hiver"
+        },
+        {
+          "k": "Neige",
+          "v": "Surtout de janvier à mars"
+        },
+        {
+          "k": "Essence",
+          "v": "Faites le plein sur la côte"
+        }
+      ],
+      "body": [
+        {
+          "h": "L'itinéraire",
+          "p": [
+            "Depuis Limassol, les sept lieux forment une seule boucle : le monastère, Agros, l'observatoire, Madari, l'Olympe, Moutoullas, le domaine viticole et retour. Cela fait 176 km et un peu plus de quatre heures de volant sans les arrêts. Une journée est donc serrée, surtout en hiver, quand le soleil se couche vers 16 h 45.",
+            "En deux jours, c'est beaucoup plus agréable. Le premier, voyez Amirou, Agros, l'observatoire et Madari : 57 km, moins d'une heure et demie de conduite. Dormez à Agros ou à Kyperounta ; le samedi, il y a en général des visites du soir à l'observatoire. Le deuxième jour, passez par l'Olympe pour aller à Moutoullas et au domaine viticole, puis rentrez de là.",
+            "Depuis Nicosie, commencez par l'autre bout, par le domaine viticole, et laissez Amirou de côté : 185 km, un peu moins de quatre heures."
+          ]
+        },
+        {
+          "h": "Quel jour de la semaine",
+          "p": [
+            "Le lundi, le domaine viticole, l'église peinte et l'observatoire sont fermés. Le vendredi, c'est le monastère. Le dimanche, l'église n'ouvre qu'à 11 h. Restent le mardi, le mercredi, le jeudi et le samedi pour la boucle entière. Le monastère ferme aussi pour la pause de l'après-midi, de 13 h à 16 h : commencez donc par lui."
+          ]
+        }
+      ],
+      "itemsH": "Sept étapes dans l'ordre de la route",
+      "itemsP": "Les distances sont comptées depuis l'étape précédente. Les temps sont donnés sans circulation, sur route sèche.",
+      "items": {
+        "amirou": {
+          "k": "À 21 km de Limassol, 32 min",
+          "p": [
+            "Un monastère de femmes tranquille, au pied des montagnes. Selon la légende, un émir l'a fait construire après que sa fille aveugle s'est lavé les yeux à la source et s'est mise à voir. La vieille église a une iconostase sculptée du XVIIe siècle.",
+            "Les horaires que nous avons trouvés sont de 8 h à 13 h et de 16 h à 19 h, fermé le vendredi. Ils viennent d'une page ancienne : appelez d'abord."
+          ],
+          "chips": [
+            "Gratuit",
+            "Fermé le vendredi"
+          ]
+        },
+        "agros": {
+          "k": "24 km plus loin, 30 min",
+          "p": [
+            "Un village à 1 100 mètres d'altitude où l'on cultive des roses. Dans de petits ateliers, vous pouvez voir comment se fait l'eau de rose, et acheter des saucisses, des douceurs et de la confiture. En mai, il y a une fête de la rose."
+          ],
+          "chips": [
+            "Village",
+            "Pause déjeuner"
+          ]
+        },
+        "observatory": {
+          "k": "4,5 km plus loin, 8 min",
+          "p": [
+            "Le plus grand télescope de Chypre, dans un bâtiment anguleux habillé de métal. Les visites de jour coûtent 7 € et ont lieu du mardi au dimanche. Les visites du soir avec le grand télescope coûtent 20 € et ont lieu en général le vendredi et le samedi. Réservez en ligne."
+          ],
+          "chips": [
+            "Visite de jour 7 €",
+            "Le soir 20 €"
+          ]
+        },
+        "madari": {
+          "k": "7,5 km plus loin, 13 min",
+          "p": [
+            "Une tour de guet anti-incendie sur une crête nue, à 1 613 mètres, avec une vue dans toutes les directions : les sommets du Troodos, la plaine et la baie de Morphou. La route qui y monte n'a qu'une voie, et les 800 derniers mètres sont mauvais. En cas de neige ou de verglas, remettez à un autre jour."
+          ],
+          "chips": [
+            "Gratuit",
+            "Idéal au lever du soleil"
+          ]
+        },
+        "olympus": {
+          "n": "Mont Olympe",
+          "k": "25 km plus loin, 39 min",
+          "p": [
+            "La plus haute montagne de Chypre, 1 952 mètres. Le sommet lui-même est fermé, car il porte des stations radar, mais la route vous mène presque jusqu'en haut, et il y a des belvédères juste en dessous. Quand il y a de la neige, la plupart des hivers de janvier à mars, les remontées mécaniques fonctionnent."
+          ],
+          "chips": [
+            "Gratuit",
+            "Neige en hiver"
+          ]
+        },
+        "moutoullas": {
+          "k": "17 km plus loin, 21 min",
+          "p": [
+            "Un village de la vallée de Marathasa avec l'une des dix églises peintes inscrites au patrimoine de l'UNESCO. Celle-ci a été construite et peinte en 1280. La clé est gardée par quelqu'un du voisinage : appelez avant de venir. Le village est aussi connu pour les auges en bois où l'on pétrissait la pâte à pain."
+          ],
+          "chips": [
+            "Église UNESCO",
+            "Gratuit"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "6 km plus loin, 12 min",
+          "p": [
+            "Un domaine familial à flanc de colline, qui redonne vie aux vieilles vignes de la vallée. Les visites sont à 11 h 15 et à 14 h 15. Il est fermé le lundi. Ne suivez pas le GPS sur la piste en terre près de l'église d'Agios Nikolaos tis Stegis : prenez la route principale."
+          ],
+          "chips": [
+            "Dégustations",
+            "Fermé le lundi"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "En hiver",
+          "ul": [
+            "Avant de partir, regardez la page du Ski Club : elle indique quelles routes sont ouvertes autour du sommet et elle est mise à jour chaque matin.",
+            "Les jours de neige, la police n'ouvre certaines routes qu'aux 4x4 ou aux voitures équipées de chaînes. Demandez à votre loueur si vous pouvez mettre des chaînes.",
+            "Quinze sentiers autour du Troodos sont fermés depuis le 17 décembre 2026, dont celui d'Artémis et les deux sentiers vers Madari. Les lieux de cette liste sont accessibles en voiture.",
+            "Prenez une veste en toute saison : à Prodromos, il fait 6 °C par une journée moyenne de janvier."
+          ]
+        },
+        {
+          "h": "En été et en automne",
+          "p": [
+            "En juillet, il fait environ 28 °C ici quand il en fait 33 °C à Limassol, et les nuits sont fraîches. En octobre et en novembre, les feuilles jaunissent. Les jours fériés, Kakopetria et la place de Troodos se remplissent, et à midi il n'y a plus de place pour se garer."
+          ]
+        }
+      ],
+      "photosText": "La publication aux sept lieux. Sur notre site, les photos d'en-tête d'Amirou, de Moutoullas et de l'observatoire en viennent aussi, avec l'accord de l'auteur.",
+      "posts": {
+        "DYESm2lAnzz": "Sept lieux de montagne, une photo pour chacun, par Ben van Leng."
+      },
+      "faq": [
+        {
+          "q": "Peut-on visiter le Troodos en un jour depuis Limassol ?",
+          "a": "Oui. Pour une journée sans se presser, choisissez trois ou quatre de ces étapes : par exemple Agros, l'observatoire et Madari, ou bien l'Olympe, Moutoullas et le domaine viticole. Les sept ensemble représentent 176 km et plus de quatre heures de conduite."
+        },
+        {
+          "q": "Peut-on monter en voiture au sommet du mont Olympe ?",
+          "a": "Presque. La route s'arrête à un poste de contrôle un peu au-dessous du sommet, qui est fermé à cause des stations radar. Il y a des belvédères juste avant."
+        },
+        {
+          "q": "Faut-il un 4x4 dans le massif du Troodos ?",
+          "a": "Pas pour ces lieux par temps sec. Le dernier tronçon vers Madari est mauvais et étroit : roulez lentement. Quand il neige, certaines routes ne sont ouvertes qu'aux 4x4 ou aux voitures équipées de chaînes."
+        },
+        {
+          "q": "Quand y a-t-il de la neige dans le Troodos ?",
+          "a": "Surtout de janvier à mars, parfois en décembre. Elle ne tient pas tout l'hiver : le 27 décembre 2026, il n'y en avait pas sur les pistes."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Helyek a hegyekben",
+      "h1": "Hét hely a ciprusi hegyekben, amelyért érdemes felautózni",
+      "seoTitle": "Ciprusi hegyek: 7 hely, amelyért érdemes felautózni",
+      "desc": "Hét megálló a Troodoszban: zárda, rózsafalu, csillagvizsgáló, tűzfigyelő torony, Olümposz-hegy, festett templom és pincészet, útvonallal és nyitvatartással.",
+      "kicker": "Egyetlen kör a partról: zárda, csillagok, 360 fokos kilátás, freskók és bor",
+      "lead": "Fél órára a strandtól emelkedni kezd az út, és ebédidőre már fenyők között jár, 1700 méteren. Ez a hét hely a Cipruson élő Ben van Leng bejegyzéséből származik. Olyan sorrendbe tettük őket, ahogy az út halad, megnéztük, mikor vannak nyitva, és kiszámoltuk, hogyan férnek bele egy vagy két napba.",
+      "facts": [
+        {
+          "k": "A teljes kör Limassolból",
+          "v": "176 km, kb. 4 óra 10 perc vezetés"
+        },
+        {
+          "k": "Kényelmesebben",
+          "v": "Két nap, éjszakázással Agrosban"
+        },
+        {
+          "k": "Jó napok",
+          "v": "Kedd, szerda, csütörtök, szombat"
+        },
+        {
+          "k": "Hűvösebb, mint a part",
+          "v": "Nyáron kb. 5 °C-kal, télen 11 °C-kal"
+        },
+        {
+          "k": "Hó",
+          "v": "A legvalószínűbb januártól márciusig"
+        },
+        {
+          "k": "Üzemanyag",
+          "v": "Tankoljon a parton"
+        }
+      ],
+      "body": [
+        {
+          "h": "Az útvonal",
+          "p": [
+            "Limassolból mind a hét egyetlen körbe fűzhető: zárda, Agros, csillagvizsgáló, Madari, Olümposz, Moutoullas, pincészet, majd vissza. Ez 176 km és megállók nélkül valamivel több mint négy óra a volánnál, ezért egy nap szűkös rá, különösen télen, amikor 16:45 körül lemegy a nap.",
+            "Két nap alatt sokkal kellemesebb. Az elsőn jöjjön Amirou, Agros, a csillagvizsgáló és a Madari: 57 km, kevesebb mint másfél óra vezetés. Aludjon Agrosban vagy Kyperountában; szombaton általában esti túrák is vannak a csillagvizsgálóban. A második napon az Olümposzon át menjen Moutoullasba és a pincészetbe, onnan pedig haza.",
+            "Nicosiából kezdje a másik végén, a pincészetnél, és hagyja ki Amirout: 185 km, valamivel kevesebb mint négy óra."
+          ]
+        },
+        {
+          "h": "A hét melyik napján",
+          "p": [
+            "Hétfőn a pincészet, a festett templom és a csillagvizsgáló is zárva van. Pénteken a zárda van zárva. Vasárnap a templom csak 11:00-kor nyit. A teljes körre így a kedd, a szerda, a csütörtök és a szombat marad. A zárda délutáni szünetet is tart: 13:00–16:00. Ezért ezzel kezdje."
+          ]
+        }
+      ],
+      "itemsH": "Hét megálló, az út sorrendjében",
+      "itemsP": "A távolságokat az előző megállótól számoljuk. A menetidők forgalom nélkül, száraz úton érvényesek.",
+      "items": {
+        "amirou": {
+          "k": "21 km Limassoltól, 32 perc",
+          "p": [
+            "Csendes zárda a hegyek lábánál. A legenda szerint egy emír építtette, miután vak lánya megmosta a szemét az itteni forrásban, és látni kezdett. A régi templomban 17. századi faragott ikonosztáz áll.",
+            "Az általunk talált nyitvatartás 8:00–13:00 és 16:00–19:00, pénteken zárva. Egy régi oldalról származik, ezért előbb telefonáljon."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Pénteken zárva"
+          ]
+        },
+        "agros": {
+          "k": "Újabb 24 km, 30 perc",
+          "p": [
+            "Falu 1100 méter magasan, ahol rózsát termesztenek. A kis műhelyekben megnézheti, hogyan készül a rózsavíz, és vehet kolbászt, édességet és lekvárt. Májusban rózsafesztivált tartanak."
+          ],
+          "chips": [
+            "Falu",
+            "Ebédszünethez"
+          ]
+        },
+        "observatory": {
+          "k": "Újabb 4,5 km, 8 perc",
+          "p": [
+            "Ciprus legnagyobb távcsöve egy szögletes, fémmel borított épületben. A nappali túrák 7 €-ba kerülnek, és keddtől vasárnapig vannak; az esti túrák a nagy távcsővel 20 €-ba, és általában péntekre és szombatra esnek. Online foglaljon."
+          ],
+          "chips": [
+            "Nappali túra 7 €",
+            "Este 20 €"
+          ]
+        },
+        "madari": {
+          "k": "Újabb 7,5 km, 13 perc",
+          "p": [
+            "Tűzfigyelő torony egy kopár gerincen, 1613 méteren, ahonnan minden irányba ellátni: a Troodosz csúcsaira, a síkságra és a Morphou-öbölre. A felvezető út egysávos, az utolsó 800 méter pedig rossz. Hóban vagy jégen hagyja más napra."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Napfelkeltekor a legszebb"
+          ]
+        },
+        "olympus": {
+          "n": "Olümposz-hegy",
+          "k": "Újabb 25 km, 39 perc",
+          "p": [
+            "Ciprus legmagasabb hegye, 1952 méter. Maga a csúcs zárva van, mert radarállomások állnak rajta, de az út szinte a tetejéig visz, és közvetlenül alatta kilátópontok vannak. Ha van hó, a legtöbb télen januártól márciusig, a sífelvonók is járnak."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Télen hó"
+          ]
+        },
+        "moutoullas": {
+          "k": "Újabb 17 km, 21 perc",
+          "p": [
+            "Falu a Marathasa-völgyben, ahol az UNESCO-listán szereplő tíz festett templom egyike áll. Ezt 1280-ban építették és festették ki. A kulcs egy szomszédnál van, ezért telefonáljon, mielőtt odamegy. A falu a fateknőiről is ismert, amelyekben kenyértésztát dagasztottak."
+          ],
+          "chips": [
+            "UNESCO-templom",
+            "Ingyenes"
+          ]
+        },
+        "marathasa": {
+          "n": "Marathasa Wines",
+          "k": "Újabb 6 km, 12 perc",
+          "p": [
+            "Domboldali családi pincészet, amely új életre kelti a völgy régi szőlőit. A túrák 11:15-kor és 14:15-kor indulnak. Hétfőn zárva van. Ne kövesse a navigációt az Agios Nikolaos tis Stegis-templom melletti földútra; menjen a főúton."
+          ],
+          "chips": [
+            "Kóstolók",
+            "Hétfőn zárva"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Télen",
+          "ul": [
+            "Indulás előtt nézze meg a Síklub oldalát: kiírják, mely utak járhatók a csúcs környékén, és minden reggel frissítik.",
+            "Havas napokon a rendőrség egyes utakra csak 4x4-es vagy hóláncos autókat enged fel. Kérdezze meg az autókölcsönzőt, hogy használhat-e hóláncot.",
+            "A Troodosz környékén 2026. december 17. óta tizenöt útvonal van lezárva, köztük az Artemis és a Madarira vezető mindkét ösvény. A listánkon szereplő helyek autóval elérhetők.",
+            "Minden évszakban vigyen kabátot: Prodromosban egy átlagos januári napon 6 °C van."
+          ]
+        },
+        {
+          "h": "Nyáron és ősszel",
+          "p": [
+            "Júliusban idefent körülbelül 28 °C van, amikor Limassolban 33 °C, és az éjszakák frissek. Októberben és novemberben sárgulnak a levelek. Munkaszüneti napokon Kakopetria és a Troodosz tér megtelik, és délre már nincs parkolóhely."
+          ]
+        }
+      ],
+      "photosText": "A hét helyet bemutató bejegyzés. Oldalunkon Amirou, Moutoullas és a csillagvizsgáló címképe is ebből származik, a szerző engedélyével.",
+      "posts": {
+        "DYESm2lAnzz": "Hét hegyi hely, mindegyikről egy fotó, Ben van Leng bejegyzése."
+      },
+      "faq": [
+        {
+          "q": "Bejárható a Troodosz egy nap alatt Limassolból?",
+          "a": "Igen. Ha nem szeretne rohanni, válasszon hármat vagy négyet ezek közül a megállók közül: például Agrost, a csillagvizsgálót és a Madarit, vagy az Olümposzt, Moutoullast és a pincészetet. Mind a hét 176 km és több mint négy óra vezetés."
+        },
+        {
+          "q": "Fel lehet autózni az Olümposz-hegy tetejére?",
+          "a": "Majdnem. Az út egy ellenőrzőpontnál ér véget, kicsivel a csúcs alatt, amely a radarállomások miatt zárva van. Közvetlenül előtte kilátópontok vannak."
+        },
+        {
+          "q": "Kell 4x4-es autó a Troodosz-hegységhez?",
+          "a": "Ezekhez a helyekhez száraz napon nem. A Madarira vezető utolsó szakasz rossz és keskeny, ezért lassan vezessen. Hóban egyes utakra csak 4x4-es vagy hóláncos autók hajthatnak fel."
+        },
+        {
+          "q": "Mikor van hó a Troodoszban?",
+          "a": "A legvalószínűbb januártól márciusig, néha decemberben. Nem marad meg egész télen: 2026. december 27-én a pályákon nem volt hó."
+        }
+      ]
+    }
+  }
+}

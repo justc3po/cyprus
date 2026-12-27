@@ -7,13 +7,13 @@ export const guidesHu = {
   nav: "Útmutatók",
   index: {
     h1: "Ciprusi útmutatók",
-    seoTitle: "Ciprusi útmutatók: borvidékek, szállodák és más témák",
-    desc: "Hosszabb cikkek Ciprusról ellenőrzött adatokkal, térképpel, fotókkal és linkekkel: Pitsilia hegyi szőlői, tengerparti luxusszállodák, és hogyan lehet golfozni.",
+    seoTitle: "Ciprusi útmutatók: strandok, naplementék, hegyek, bor",
+    desc: "Hosszabb cikkek Ciprusról ellenőrzött adatokkal, térképpel, fotókkal: teknősök, naplementék, fotós helyek, a legszebb strandok, hegyek, bor és szállodák.",
     lead: "Hosszabb cikkek az utazás tervezéséhez: mindig egy téma, ellenőrzött adatokkal, a helyekkel a térképen és a saját oldalukra mutató linkekkel.",
     alt: "Egy hegyi falu kőházai a fák között Cipruson",
   },
   portal: {
-    d: (n: S) => `${n} hosszabb cikk: bor, szállodák, golf`,
+    d: (n: S) => `${n} hosszabb cikk: teknősök, naplementék, strandok, hegyek, bor`,
     k: "Útmutatók",
     h: "Egy téma, alaposan körüljárva",
     s: (_n: S) => "útmutató",

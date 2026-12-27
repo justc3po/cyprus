@@ -13,13 +13,13 @@ export const guidesRo = {
   nav: "Ghiduri",
   index: {
     h1: "Ghiduri despre Cipru",
-    seoTitle: "Ghiduri despre Cipru: zone viticole, hoteluri și altele",
-    desc: "Articole pe larg despre Cipru, cu informații verificate, hărți, fotografii și linkuri: viile de munte din Pitsilia, hoteluri de lux la mare și cum joci golf.",
+    seoTitle: "Ghiduri despre Cipru: plaje, apusuri, munți, vin",
+    desc: "Articole pe larg despre Cipru, cu informații verificate, hărți și fotografii: țestoase, apusuri, locuri de fotografiat, plaje, munți, vin și hoteluri.",
     lead: "Articole pe larg, bune când îți plănuiești călătoria: câte un subiect pe rând, cu informații verificate, locuri pe hartă și linkuri spre paginile lor.",
     alt: "Case de piatră dintr-un sat de munte, printre copaci, în Cipru",
   },
   portal: {
-    d: (n: S) => `${nr(n, "articol", "articole")} pe larg: vin, hoteluri, golf`,
+    d: (n: S) => `${n} articole pe larg: țestoase, apusuri, plaje, munți, vin`,
     k: "Ghiduri",
     h: "Un singur subiect, povestit pe îndelete",
     s: (_n: S) => "ghiduri",

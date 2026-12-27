@@ -7,7 +7,7 @@ import Locator from "../components/Locator.astro";
 import NowWidget from "../components/NowWidget.astro";
 import Faq from "../components/Faq.astro";
 import { urlBest } from "../lib/pages";
-import { placeFaq, faqLd, breadcrumbLd, placeLd, ogImagePath } from "../lib/seo";
+import { placeFaq, faqLd, breadcrumbLd, placeLd, placeOg } from "../lib/seo";
 import { T, BY_SLUG, MONTH_SLUGS, val, fmt, nm, story, bestMonths, daylight, latOf, seaPoint, seaName, nearestPlaces, urlHome, urlMonth, urlPlace, type Lang, type Place, urlPortal } from "../lib/climate";
 import { LI, alts } from "../i18n";
 import { explore } from "../lib/explore";
@@ -38,7 +38,7 @@ const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: t.weather, path
 const cur = new Date().getMonth();
 const mn = (a: number[]) => (a.length ? a.map((m) => t.months[m]).join(", ") : t.none);
 ---
-<Base lang={lang} title={seoTitle} description={seoDesc} path={urlPlace(lang, p)} alt={alts((l) => urlPlace(l, p))} og={ogImagePath("place", lang, p.slug)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
+<Base lang={lang} title={seoTitle} description={seoDesc} path={urlPlace(lang, p)} alt={alts((l) => urlPlace(l, p))} og={placeOg(p, lang)} jsonld={[breadcrumbLd(Astro.site, crumbs), placeLd(Astro.site, p, lang), faqLd(faq)]}>
   <PageHead slot="top" pic={weatherPic(p)} lang={lang} title={t.placeTitle(name)} lead={meta} month={cur} monthHref={(m) => `#${MONTH_SLUGS[m]}`} crumbs={[{ href: urlPlace(lang, p), label: name }]}>
     <NowWidget lang={lang} place={p} />
   </PageHead>

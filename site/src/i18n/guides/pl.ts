@@ -13,13 +13,13 @@ export const guidesPl = {
   nav: "Przewodniki",
   index: {
     h1: "Przewodniki po Cyprze",
-    seoTitle: "Przewodniki po Cyprze: regiony winiarskie, hotele i więcej",
-    desc: "Dłuższe teksty o Cyprze ze sprawdzonymi faktami, mapami, zdjęciami i linkami: górskie winnice Pitsilii, luksusowe hotele nad morzem i jak zagrać w golfa.",
+    seoTitle: "Przewodniki po Cyprze: plaże, zachody słońca, góry, wino",
+    desc: "Dłuższe teksty o Cyprze ze sprawdzonymi faktami, mapami i zdjęciami: żółwie morskie, zachody słońca, miejsca na zdjęcia, najlepsze plaże, góry, wino i hotele.",
     lead: "Dłuższe teksty, które pomagają zaplanować wyjazd: za każdym razem jeden temat, sprawdzone fakty, miejsca na mapie i linki do ich stron.",
     alt: "Kamienne domy górskiej wioski wśród drzew na Cyprze",
   },
   portal: {
-    d: (n: S) => `${n} ${pl(n, "dłuższy tekst", "dłuższe teksty", "dłuższych tekstów")}: wino, hotele, golf`,
+    d: (n: S) => `Dłuższe teksty (${n}): żółwie, zachody słońca, plaże, góry, wino`,
     k: "Przewodniki",
     h: "Jeden temat, porządnie opisany",
     s: (n: S) => pl(n, "przewodnik", "przewodniki", "przewodników"),

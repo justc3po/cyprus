@@ -1,0 +1,2839 @@
+{
+  "slug": "sea-turtles",
+  "section": "beaches",
+  "tone": "sea",
+  "art": [
+    "waves",
+    "umbrella"
+  ],
+  "cover": [
+    "guides",
+    "guides",
+    "sea-turtles"
+  ],
+  "items": [
+    {
+      "id": "lara",
+      "name": "Lara Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "paphos/lara-beach"
+      }
+    },
+    {
+      "id": "toxeftra",
+      "name": "Toxeftra Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "paphos/toxeftra-beach"
+      }
+    },
+    {
+      "id": "limni",
+      "name": "Limni",
+      "ref": {
+        "kind": "place",
+        "path": "limni-pier"
+      }
+    },
+    {
+      "id": "polis",
+      "name": "Polis Municipal Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "latchi/polis-municipal-beach"
+      },
+      "more": [
+        {
+          "kind": "beach",
+          "path": "latchi/polis-camping-beach"
+        },
+        {
+          "kind": "beach",
+          "path": "latchi/latchi-beach"
+        }
+      ]
+    },
+    {
+      "id": "gialia",
+      "name": "Gialia Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "latchi/gialia-beach"
+      },
+      "more": [
+        {
+          "kind": "place",
+          "path": "argaka"
+        }
+      ]
+    },
+    {
+      "id": "bases",
+      "name": "Lady's Mile",
+      "ref": {
+        "kind": "beach",
+        "path": "limassol/ladys-mile-beach"
+      },
+      "more": [
+        {
+          "kind": "beach",
+          "path": "limassol/kourion-beach"
+        },
+        {
+          "kind": "beach",
+          "path": "limassol/avdimou-beach"
+        }
+      ]
+    },
+    {
+      "id": "pervolia",
+      "name": "Faros Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "larnaca/faros-beach"
+      }
+    },
+    {
+      "id": "green-bay",
+      "name": "Green Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/green-bay"
+      }
+    },
+    {
+      "id": "konnos",
+      "name": "Konnos Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/konnos-bay"
+      }
+    },
+    {
+      "id": "agios-georgios",
+      "name": "Agios Georgios, Peyia",
+      "ref": {
+        "kind": "place",
+        "path": "agios-georgios-pegeias"
+      }
+    },
+    {
+      "id": "museum",
+      "name": "Innia-Lara Turtle Museum",
+      "ref": {
+        "kind": "place",
+        "path": "turtle-museum-ineia"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "id": "DZMtSlig7qj",
+      "by": "cyprusadventures.insta",
+      "date": "2026-06-05",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "C-92h5KtPXe",
+      "by": "leonova_irina_lv",
+      "date": "2024-08-22",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "De4k948I5Hs",
+      "by": "aquanaut_diving_school",
+      "date": "2026-10-24",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DPoq5YTiJVA",
+      "by": "aquanaut_diving_school",
+      "date": "2025-10-10",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DhDzMgahp11",
+      "by": "medtracs",
+      "date": "2026-12-17",
+      "own": false,
+      "reel": false
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Republic of Cyprus: rules on protected marine species, KDP 139/2026 (in Greek)",
+      "url": "http://faolex.fao.org/docs/pdf/cyp243681.pdf",
+      "date": "2026-03-20"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Sea turtles nesting, public urged to be considerate",
+      "url": "https://cyprus-mail.com/2025/05/16/sea-turtles-nesting-public-urged-to-be-considerate",
+      "date": "2025-05-16"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Fines up to €20,000 for harassing protected marine species",
+      "url": "https://cyprus-mail.com/2026/03/31/fines-up-to-e20000-introduced-for-harassing-protected-marine-species",
+      "date": "2026-03-31"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Bathers flout Lara beach turtle nesting rules",
+      "url": "https://cyprus-mail.com/2026/08/19/bathers-flout-lara-beach-turtle-nesting-rules",
+      "date": "2026-08-19"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Turtle births booming in Cyprus",
+      "url": "https://archive.cyprus-mail.com/?p=640087",
+      "date": "2009-09-05"
+    },
+    {
+      "kind": "site",
+      "name": "MedTRACS: About turtles",
+      "url": "https://www.medtracs.org/about-turtles"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Dedicating their life to turtle conservation",
+      "url": "https://cyprus-mail.com/2023/12/10/dedicating-their-life-to-turtle-conservation",
+      "date": "2023-12-10"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: More than 2,000 turtle nests in Cyprus",
+      "url": "https://cyprus-mail.com/2022/08/10/MORE-THAN-2000-TURTLE-NESTS-IN-CYPRUS/",
+      "date": "2022-08-10"
+    },
+    {
+      "kind": "news",
+      "name": "AP: Endangered green, loggerhead turtles make comeback in Cyprus",
+      "url": "https://www.foxnews.com/world/endangered-green-loggerhead-turtles-make-comeback-in-cyprus",
+      "date": "2018-08-16"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Turtle hatching season in full swing",
+      "url": "https://cyprus-mail.com/2023/07/27/turtle-hatching-season-in-full-swing",
+      "date": "2023-07-27"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Sea turtles begin annual nesting season",
+      "url": "https://cyprus-mail.com/2025/05/28/sea-turtles-begin-annual-nesting-season",
+      "date": "2025-05-28"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Very few turtle nests at Lady's Mile",
+      "url": "https://cyprus-mail.com/2022/09/28/very-few-turtle-nests-at-ladys-mile-amid-increasing-human-activity",
+      "date": "2022-09-28"
+    },
+    {
+      "kind": "official",
+      "name": "UK government: turtle population around the bases in Cyprus",
+      "url": "https://www.gov.uk/government/news/turtle-population-thriving-around-armed-forces-bases-in-cyprus",
+      "date": "2022-12-29"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Baby turtles spotted heading to sea at Pervolia beach",
+      "url": "https://cyprus-mail.com/2026/08/16/baby-turtles-spotted-heading-to-sea-at-pervolia-beach",
+      "date": "2026-08-16"
+    },
+    {
+      "kind": "guide",
+      "name": "Snorkeling Report: Cyprus",
+      "url": "https://snorkeling-report.com/destination/snorkeling-cyprus/"
+    },
+    {
+      "kind": "guide",
+      "name": "Snorkel Around the World: snorkelling with turtles in Cyprus",
+      "url": "https://snorkelaroundtheworld.com/?p=18252"
+    },
+    {
+      "kind": "site",
+      "name": "MedTRACS: How you can help",
+      "url": "https://www.medtracs.org/how-you-can-help"
+    },
+    {
+      "kind": "official",
+      "name": "Fisheries Department notice on injured turtles, reposted by the Tala community",
+      "url": "https://talanews.blogspot.com/2026/01/actions-to-be-taken-for-injured-or-dead.html",
+      "date": "2026-01"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Turtles fitted with satellite trackers in Cyprus",
+      "url": "https://cyprus-mail.com/2026/07/29/turtles-fitted-with-satellite-trackers-in-cyprus",
+      "date": "2026-07-29"
+    },
+    {
+      "kind": "instagram",
+      "name": "MedTRACS: Lara's journey from Cyprus to Tunisia",
+      "url": "https://www.instagram.com/p/DhDzMgahp11/",
+      "date": "2026-12-17"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "Sea turtles",
+      "h1": "Sea turtles in Cyprus: where they nest and where to see them",
+      "seoTitle": "Sea turtles in Cyprus: nesting beaches and where to see them",
+      "desc": "Every turtle nesting beach in the Republic of Cyprus, the bays where turtles swim close to shore, when eggs hatch, and the rules with their fines.",
+      "kicker": "Nesting beaches, the best bays for snorkelling and the rules",
+      "lead": "Every summer two kinds of sea turtle lay their eggs on the beaches of Cyprus: the loggerhead and the green turtle. Here are the beaches where nests are counted, the bays where you can meet a turtle in the water, and what is allowed. In short: do not wait for them on the sand at night, look for them in the sea by day.",
+      "facts": [
+        {
+          "k": "Species",
+          "v": "Loggerhead and green turtle"
+        },
+        {
+          "k": "Laying",
+          "v": "Mid-May to late August, at night"
+        },
+        {
+          "k": "Hatching",
+          "v": "From late June to September"
+        },
+        {
+          "k": "Most nests",
+          "v": "Chrysochou Bay near Polis, then the west coast"
+        },
+        {
+          "k": "Nests counted",
+          "v": "More than 2,300 in 2023, about 300 in 1978"
+        },
+        {
+          "k": "Best chance to see one",
+          "v": "In the sea by day, June to October"
+        },
+        {
+          "k": "Fine for harassing or feeding",
+          "v": "Up to €20,000 or a year in prison"
+        }
+      ],
+      "body": [
+        {
+          "h": "Two kinds of turtle, two coasts",
+          "p": [
+            "The loggerhead is the common one here. It has a reddish-brown shell of about 70 cm and a big head, and it nests mostly along Chrysochou Bay, from Polis to Gialia. The green turtle is larger, up to about a metre, and grazes on seagrass. In the Mediterranean it breeds almost only in Cyprus and Turkey, and in the Republic it comes mainly to two beaches: Lara and Toxeftra.",
+            "A female comes ashore at night, digs a hole in the sand and leaves about 80 eggs if she is a loggerhead, or about 120 if she is a green turtle. She does this three or four times in one summer and then skips a year or two. The eggs lie in the warm sand for about seven weeks. The temperature decides the sex: above about 29 °C most of the hatchlings are female.",
+            "Of a thousand hatchlings, one or two live to become adults. That is why every nest is counted."
+          ]
+        },
+        {
+          "h": "Almost fifty years of guarding nests",
+          "p": [
+            "Surveys in 1976 and 1977 found the main beaches, and in 1978 the Fisheries Department started a protection project at Lara. At that time foxes destroyed about 80% of the nests. Today most nests stay where they are, under an aluminium cage: the hatchlings can get out, a fox cannot get in.",
+            "It works. There were about 300 nests in 1978, about 1,100 in 2017 and more than 2,300 in 2023, the last national count we could find."
+          ]
+        },
+        {
+          "h": "The turtle year",
+          "dl": [
+            {
+              "t": "Mid-May",
+              "d": "the first nests, usually around Polis"
+            },
+            {
+              "t": "June and July",
+              "d": "females come ashore night after night; the first eggs hatch at the end of June"
+            },
+            {
+              "t": "Late July and August",
+              "d": "laying and hatching at the same time"
+            },
+            {
+              "t": "September",
+              "d": "the last nests hatch"
+            },
+            {
+              "t": "October to April",
+              "d": "no nests, but there are still turtles in the sea"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Where turtles nest and where they swim",
+      "itemsP": "First the nesting beaches, from the Akamas coast round to Larnaca. Then the bays where turtles often swim close to the shore, and a museum. Other villages see a nest now and then; these are the places where it happens every year.",
+      "items": {
+        "lara": {
+          "k": "Akamas coast. Both species nest here",
+          "p": [
+            "The best known turtle beach on the island, protected since 1989. By day you can walk on the sand and see the cages over the nests. There is a turtle station on the beach, but we found no official visiting hours for it.",
+            "From June to September you have to leave an hour before sunset."
+          ],
+          "chips": [
+            "Nests every year",
+            "Both species"
+          ]
+        },
+        "toxeftra": {
+          "k": "Akamas coast, on the way to Lara. Mostly green turtles",
+          "p": [
+            "The southern half of the same reserve: wild, wide and with nothing built on it. Together with Lara it is the main breeding place of the green turtle in Cyprus. The same rules apply."
+          ],
+          "chips": [
+            "Nests every year",
+            "Green turtle"
+          ]
+        },
+        "limni": {
+          "n": "Limni Beach",
+          "k": "By the old mining pier east of Polis. Loggerheads",
+          "p": [
+            "Since 2026 this beach has its own article in the law: no sunbeds, umbrellas, tents or caravans from 15 May to 30 September. You can still come for a swim. The pier has been fenced off since August 2025, after a storm damaged it."
+          ],
+          "chips": [
+            "Nests every year",
+            "Loggerhead"
+          ]
+        },
+        "polis": {
+          "n": "Polis and Latchi beaches",
+          "k": "Chrysochou Bay. Loggerheads",
+          "p": [
+            "Chrysochou Bay has more nests than any other part of the island. The first ones of 2025 were found at Polis in the middle of May. These are ordinary beaches with sunbeds and swimmers, so look where you put your towel: a nest is marked with a cage or a sign."
+          ],
+          "chips": [
+            "Nests every year",
+            "Loggerhead"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia and Argaka",
+          "k": "Chrysochou Bay, on the road to Pomos. Loggerheads",
+          "p": [
+            "Two village beaches with nests every year. When a nest has hatched, the team opens it in the afternoon to free any hatchlings that got stuck. In July 2023 the Cyprus Mail wrote that people who happen to walk past may see it. Nobody can promise you that day."
+          ],
+          "chips": [
+            "Nests every year",
+            "Loggerhead"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion and Avdimou",
+          "k": "Beaches of the British bases, near Limassol",
+          "p": [
+            "The bases check these beaches, the coves of Akrotiri and Paramali for nests. Lady's Mile usually has only seven or eight a year. All the base beaches together had between about 170 and 300 a year in 2022–2025, by the bases' own figures.",
+            "Dogs, camping, fires, cars and bright lights at night are banned here."
+          ],
+          "chips": [
+            "A few nests every year"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia and Kiti",
+          "k": "South of Larnaca. Loggerheads",
+          "p": [
+            "The shore around the Pervolia lighthouse and Kiti is where turtles nest near Larnaca. More than 50 nests had been counted here by August 2020, and in August 2026 hatchlings were filmed at Pervolia on their way to the sea."
+          ],
+          "chips": [
+            "Nests every year",
+            "Loggerhead"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Turtles in the water",
+          "p": [
+            "The best known place to meet a green turtle. They come to the seagrass in the bay to feed, and the diving schools of Protaras and Ayia Napa keep filming them here. A mask and a snorkel are enough."
+          ],
+          "chips": [
+            "Snorkelling",
+            "Green turtle"
+          ]
+        },
+        "konnos": {
+          "k": "Between Protaras and Cape Greco. Turtles in the water",
+          "p": [
+            "Look by the seagrass next to the small rocky beach beside the main one. A snorkelling guide describes tour boats that feed turtles here. That has been illegal since March 2026, so say no to any trip that offers it."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "agios-georgios": {
+          "k": "North of Coral Bay. Turtles in the water",
+          "p": [
+            "A small fishing harbour below a church, with clear water 3 to 6 metres deep. The author of one snorkelling guide saw turtles here on all four visits."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "museum": {
+          "k": "Ineia village, above the Akamas coast",
+          "p": [
+            "The first turtle museum in Cyprus, open since June 2023: shells of different species, models, films and games about the turtles of Lara and Toxeftra. It is open from Monday to Saturday; the hours change with the season and are on our page."
+          ],
+          "chips": [
+            "Indoors",
+            "Good with children"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "What is not allowed",
+          "ul": [
+            "Lara and Toxeftra, 1 June to 30 September: no umbrellas, sunbeds or tents, and nobody on the beach from an hour before sunset to an hour after dawn. So there is no legal night watching there, whatever an advert says.",
+            "Limni, 15 May to 30 September: no sunbeds, umbrellas, tents or caravans.",
+            "The sea from Polis to Gialia, 15 May to 30 September: no motorboats where the water is less than 10 metres deep.",
+            "Everywhere, all year: no harassing or feeding turtles, no touching nests, cages or signs. On the nesting beaches of Lara, Toxeftra and Polis–Gialia no cars either."
+          ]
+        },
+        {
+          "h": "If you meet a turtle",
+          "ul": [
+            "In the sea: stay at least 10 metres away. Do not chase it, touch it or feed it.",
+            "On the sand: stand back, keep quiet, no torch and no flash. A frightened female goes back to the water without laying.",
+            "A hatchling: do not pick it up, do not light its way and do not stand in front of it.",
+            "A nest: keep 2 metres away and leave the cage alone.",
+            "A hurt or dead turtle: call the fisheries office. Paphos +357 26 821680, Limassol +357 25 306800, Larnaca +357 24 304294, Famagusta district (Ayia Napa, Protaras) +357 23 834172. They answer on weekdays from 07:30 to 15:00."
+          ]
+        },
+        {
+          "h": "A turtle you can follow from home",
+          "p": [
+            "On 24 June 2026 two turtles at Lara were given satellite tags: a loggerhead named Lara and a green turtle named Andrea. By December Lara had swum more than 3,000 km and had spent three months in a lagoon near Djerba in Tunisia. The conservation group MedTRACS posts her route."
+          ]
+        }
+      ],
+      "photosText": "Lara in June and hatchlings there in August, two green turtles filmed by divers in Green Bay, and the map of a tagged turtle's journey to Tunisia.",
+      "posts": {
+        "DZMtSlig7qj": "Lara Bay at the start of the nesting season, June 2026.",
+        "C-92h5KtPXe": "Hatchlings on the sand at Lara, August 2024.",
+        "De4k948I5Hs": "A turtle comes up for air in Green Bay, Protaras.",
+        "DPoq5YTiJVA": "A turtle feeding on the seagrass in Green Bay.",
+        "DhDzMgahp11": "The route of the tagged turtle Lara, by the group that studies her."
+      },
+      "faq": [
+        {
+          "q": "Can I watch turtles lay eggs in Cyprus?",
+          "a": "Not at Lara and Toxeftra: from June to September nobody may be on those beaches from an hour before sunset to an hour after dawn. We found no official night tours on other beaches either. By day you can see the cages over the nests."
+        },
+        {
+          "q": "When do turtles hatch in Cyprus?",
+          "a": "From the end of June to September, about seven weeks after the eggs were laid. August is the most likely month, but nobody can tell you the day."
+        },
+        {
+          "q": "Where can I swim with turtles in Cyprus?",
+          "a": "Green Bay and Konnos near Protaras and the harbour of Agios Georgios north of Coral Bay are the places named most often. Stay at least 10 metres away from the turtle. It is never guaranteed."
+        },
+        {
+          "q": "Is there a turtle beach near Ayia Napa?",
+          "a": "No nesting beach that we could confirm. Turtles swim there, above all in Green Bay, but the nests are on the west coast, in Chrysochou Bay, near Limassol and near Larnaca."
+        },
+        {
+          "q": "Can I visit the turtle hospital?",
+          "a": "The rescue centre at Meneou near Larnaca belongs to the Fisheries Department, and we found no visiting hours for it. The turtle museum in Ineia is the place that is open to visitors."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Морские черепахи",
+      "h1": "Морские черепахи на Кипре: где гнездятся и где их увидеть",
+      "seoTitle": "Черепахи на Кипре: пляжи с гнёздами и где их увидеть",
+      "desc": "Все пляжи Республики Кипр, где гнездятся черепахи, бухты, где они плавают у самого берега, когда выходят черепашата, правила и штрафы.",
+      "kicker": "Пляжи с гнёздами, лучшие бухты для снорклинга и правила",
+      "lead": "Каждое лето на пляжах Кипра откладывают яйца два вида морских черепах: головастая и зелёная. Здесь собраны пляжи, на которых считают гнёзда, и бухты, где черепаху можно встретить в воде, а ещё правила: что можно, а чего нельзя. Если коротко: не ждите черепах ночью на песке, ищите их днём в море.",
+      "facts": [
+        {
+          "k": "Виды",
+          "v": "Головастая и зелёная черепахи"
+        },
+        {
+          "k": "Откладывают яйца",
+          "v": "С середины мая до конца августа, ночью"
+        },
+        {
+          "k": "Черепашата выходят",
+          "v": "С конца июня по сентябрь"
+        },
+        {
+          "k": "Больше всего гнёзд",
+          "v": "Залив Хрисоху у Полиса, затем западное побережье"
+        },
+        {
+          "k": "Сколько гнёзд насчитали",
+          "v": "Больше 2300 в 2023 году, около 300 в 1978-м"
+        },
+        {
+          "k": "Когда легче увидеть",
+          "v": "Днём в море, с июня по октябрь"
+        },
+        {
+          "k": "Если беспокоить или кормить",
+          "v": "Штраф до 20 000 € или год тюрьмы"
+        }
+      ],
+      "body": [
+        {
+          "h": "Два вида черепах, два побережья",
+          "p": [
+            "Чаще здесь встречается головастая черепаха (Caretta caretta), её ещё называют логгерхедом. У неё красновато-коричневый панцирь длиной около 70 см и крупная голова, а гнездится она в основном на заливе Хрисоху, от Полиса до Гиалии. Зелёная черепаха (Chelonia mydas) крупнее, примерно до метра, и пасётся на морской траве. В Средиземном море она размножается почти только на Кипре и в Турции, а в Республике Кипр выходит в основном на два пляжа: Лару и Токсефтру.",
+            "Самка выходит на берег ночью, выкапывает в песке яму и оставляет там около 80 яиц, если это головастая черепаха, или около 120, если зелёная. За одно лето она делает это три-четыре раза, а потом пропускает год или два. Яйца лежат в тёплом песке около семи недель. Пол зависит от температуры: если она выше примерно 29 °C, вылупляются в основном самки.",
+            "Из тысячи черепашат взрослыми становятся один или два. Поэтому на счету каждое гнездо."
+          ]
+        },
+        {
+          "h": "Почти пятьдесят лет под охраной",
+          "p": [
+            "Главные пляжи нашли во время обследований 1976 и 1977 годов, а в 1978 году Департамент рыболовства начал на Ларе программу охраны. Тогда лисы разоряли около 80 % гнёзд. Сегодня большинство гнёзд остаётся на месте, под алюминиевой клеткой: черепашата могут из неё выбраться, а лиса внутрь не попадёт.",
+            "И это работает. В 1978 году гнёзд было около 300, в 2017-м — около 1100, а в 2023-м — больше 2300. Более позднего подсчёта по всей стране мы не нашли."
+          ]
+        },
+        {
+          "h": "Черепаший год",
+          "dl": [
+            {
+              "t": "Середина мая",
+              "d": "первые гнёзда, обычно в районе Полиса"
+            },
+            {
+              "t": "Июнь и июль",
+              "d": "самки выходят на берег ночь за ночью; в конце июня вылупляются первые черепашата"
+            },
+            {
+              "t": "Конец июля и август",
+              "d": "одни черепахи ещё откладывают яйца, а из других гнёзд уже выходят черепашата"
+            },
+            {
+              "t": "Сентябрь",
+              "d": "черепашата покидают последние гнёзда"
+            },
+            {
+              "t": "С октября по апрель",
+              "d": "гнёзд нет, но в море черепахи остаются"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Где черепахи гнездятся и где плавают",
+      "itemsP": "Сначала пляжи с гнёздами, от побережья Акамаса по кругу до Ларнаки. Потом бухты, где черепахи часто плавают у самого берега, и музей. Отдельные гнёзда иногда находят и у других деревень, а здесь собраны места, где они бывают каждый год.",
+      "items": {
+        "lara": {
+          "k": "Побережье Акамаса. Гнездятся оба вида",
+          "p": [
+            "Самый известный черепаший пляж острова, под охраной с 1989 года. Днём можно гулять по песку и смотреть на клетки над гнёздами. На пляже есть станция по охране черепах, но официальных часов посещения мы не нашли.",
+            "С июня по сентябрь уйти с пляжа нужно за час до заката."
+          ],
+          "chips": [
+            "Гнёзда каждый год",
+            "Оба вида"
+          ]
+        },
+        "toxeftra": {
+          "k": "Побережье Акамаса, по дороге на Лару. В основном зелёные черепахи",
+          "p": [
+            "Южная половина той же охраняемой зоны: дикий широкий пляж без единой постройки. Вместе с Ларой это главное место размножения зелёной черепахи на Кипре. Правила те же."
+          ],
+          "chips": [
+            "Гнёзда каждый год",
+            "Зелёная черепаха"
+          ]
+        },
+        "limni": {
+          "n": "Пляж Лимни",
+          "k": "У старого рудничного пирса восточнее Полиса. Головастые черепахи",
+          "p": [
+            "С 2026 года этому пляжу посвящена отдельная статья закона: с 15 мая по 30 сентября здесь нельзя ставить лежаки, зонтики, палатки и дома на колёсах. Приезжать купаться по-прежнему можно. Пирс огорожен с августа 2025 года, после того как его повредил шторм."
+          ],
+          "chips": [
+            "Гнёзда каждый год",
+            "Головастая черепаха"
+          ]
+        },
+        "polis": {
+          "n": "Пляжи Полиса и Латчи",
+          "k": "Залив Хрисоху. Головастые черепахи",
+          "p": [
+            "На заливе Хрисоху гнёзд больше, чем в любой другой части острова. Первые гнёзда 2025 года нашли у Полиса в середине мая. Это обычные пляжи с лежаками и купальщиками, поэтому смотрите, куда стелете полотенце: гнездо отмечено клеткой или табличкой."
+          ],
+          "chips": [
+            "Гнёзда каждый год",
+            "Головастая черепаха"
+          ]
+        },
+        "gialia": {
+          "n": "Гиалия и Аргака",
+          "k": "Залив Хрисоху, по дороге на Помос. Головастые черепахи",
+          "p": [
+            "Два деревенских пляжа, где гнёзда бывают каждый год. Когда черепашата вышли, во второй половине дня команда вскрывает гнездо и освобождает тех, кто застрял. В июле 2023 года Cyprus Mail писала, что это могут увидеть и случайные прохожие. Но обещать вам такой день никто не возьмётся."
+          ],
+          "chips": [
+            "Гнёзда каждый год",
+            "Головастая черепаха"
+          ]
+        },
+        "bases": {
+          "n": "Леди-Майл, Курион и Авдиму",
+          "k": "Пляжи британских баз у Лимасола",
+          "p": [
+            "Базы ищут гнёзда на этих пляжах и в бухтах Акротири и Парамали. На Леди-Майл (Lady's Mile) их обычно всего семь или восемь в год. На всех пляжах баз вместе в 2022–2025 годах их было примерно от 170 до 300 в год, по данным самих баз.",
+            "Собаки, палатки, костры, машины и яркий свет по ночам здесь запрещены."
+          ],
+          "chips": [
+            "Несколько гнёзд каждый год"
+          ]
+        },
+        "pervolia": {
+          "n": "Перволия и Кити",
+          "k": "К югу от Ларнаки. Головастые черепахи",
+          "p": [
+            "У Ларнаки черепахи гнездятся на берегу вокруг маяка Перволии и у Кити. К августу 2020 года здесь насчитали больше 50 гнёзд, а в августе 2026 года в Перволии сняли на видео, как черепашата идут к морю."
+          ],
+          "chips": [
+            "Гнёзда каждый год",
+            "Головастая черепаха"
+          ]
+        },
+        "green-bay": {
+          "k": "Протарас. Черепахи в воде",
+          "p": [
+            "Самое известное место, где можно встретить зелёную черепаху. Черепахи приплывают в бухту кормиться морской травой, и дайв-школы Протараса и Айя-Напы то и дело снимают их здесь на видео. Вам хватит маски и трубки."
+          ],
+          "chips": [
+            "Снорклинг",
+            "Зелёная черепаха"
+          ]
+        },
+        "konnos": {
+          "k": "Между Протарасом и мысом Греко. Черепахи в воде",
+          "p": [
+            "Ищите их над морской травой у маленького каменистого пляжа рядом с главным. В одном путеводителе по снорклингу рассказано о прогулочных лодках, с которых черепах здесь кормят. С марта 2026 года это незаконно, поэтому откажитесь от любой прогулки, где такое предлагают."
+          ],
+          "chips": [
+            "Снорклинг"
+          ]
+        },
+        "agios-georgios": {
+          "k": "К северу от Корал-Бэй. Черепахи в воде",
+          "p": [
+            "Маленькая рыбацкая гавань под церковью, с прозрачной водой глубиной от 3 до 6 метров. Автор одного путеводителя по снорклингу приезжал сюда четыре раза и каждый раз видел черепах."
+          ],
+          "chips": [
+            "Снорклинг"
+          ]
+        },
+        "museum": {
+          "k": "Деревня Иния, над побережьем Акамаса",
+          "p": [
+            "Первый на Кипре музей черепах, открыт с июня 2023 года: панцири разных видов, макеты, фильмы и игры о черепахах Лары и Токсефтры. Работает с понедельника по субботу. Часы меняются по сезонам, они указаны на нашей странице."
+          ],
+          "chips": [
+            "Под крышей",
+            "Хорошо с детьми"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Что запрещено",
+          "ul": [
+            "Лара и Токсефтра, с 1 июня по 30 сентября: никаких зонтиков, лежаков и палаток. Уйти с пляжа нужно за час до заката, вернуться можно не раньше чем через час после рассвета. Так что законно смотреть на черепах ночью там нельзя, что бы ни обещала реклама.",
+            "Лимни, с 15 мая по 30 сентября: никаких лежаков, зонтиков, палаток и домов на колёсах.",
+            "Море от Полиса до Гиалии, с 15 мая по 30 сентября: никаких моторных лодок там, где глубина меньше 10 метров.",
+            "Везде и круглый год: нельзя беспокоить и кормить черепах, трогать гнёзда, клетки и таблички. На Ларе, Токсефтре и пляжах от Полиса до Гиалии нельзя ещё и заезжать на песок на машине."
+          ]
+        },
+        {
+          "h": "Если вы встретили черепаху",
+          "ul": [
+            "В море: держитесь минимум в 10 метрах. Не преследуйте черепаху, не трогайте и не кормите.",
+            "На песке: отойдите подальше, не шумите, не включайте фонарик и вспышку. Испуганная самка вернётся в воду, так и не отложив яйца.",
+            "Черепашонок: не берите его в руки, не светите ему и не стойте у него на пути.",
+            "Гнездо: не подходите ближе 2 метров и не трогайте клетку.",
+            "Раненая или мёртвая черепаха: позвоните в местное отделение Департамента рыболовства. Пафос +357 26 821680, Лимасол +357 25 306800, Ларнака +357 24 304294, район Фамагусты (Айя-Напа, Протарас) +357 23 834172. Там отвечают по будням с 07:30 до 15:00."
+          ]
+        },
+        {
+          "h": "Черепаха, за которой можно следить из дома",
+          "p": [
+            "24 июня 2026 года двум черепахам на Ларе закрепили спутниковые маячки: головастой по имени Лара и зелёной по имени Андреа. К декабрю Лара проплыла больше 3000 км и провела три месяца в лагуне у острова Джерба в Тунисе. Её маршрут публикует природоохранная группа MedTRACS."
+          ]
+        }
+      ],
+      "photosText": "Лара в июне и черепашата там же в августе, две зелёные черепахи, которых дайверы сняли в Грин-Бэй, и карта пути черепахи с маячком до Туниса.",
+      "posts": {
+        "DZMtSlig7qj": "Бухта Лара в начале сезона гнездования, июнь 2026 года.",
+        "C-92h5KtPXe": "Черепашата на песке Лары, август 2024 года.",
+        "De4k948I5Hs": "Черепаха всплывает за воздухом в Грин-Бэй, Протарас.",
+        "DPoq5YTiJVA": "Черепаха кормится морской травой в Грин-Бэй.",
+        "DhDzMgahp11": "Маршрут черепахи Лары со спутниковым маячком, от группы, которая её изучает."
+      },
+      "faq": [
+        {
+          "q": "Можно ли на Кипре увидеть, как черепахи откладывают яйца?",
+          "a": "На Ларе и Токсефтре нет: с июня по сентябрь с этих пляжей нужно уйти за час до заката, а вернуться можно только через час после рассвета. Официальных ночных экскурсий на других пляжах мы тоже не нашли. Днём можно увидеть клетки над гнёздами."
+        },
+        {
+          "q": "Когда на Кипре вылупляются черепахи?",
+          "a": "С конца июня по сентябрь, примерно через семь недель после того, как отложены яйца. Вероятнее всего в августе, но точный день вам никто не назовёт."
+        },
+        {
+          "q": "Где на Кипре можно поплавать с черепахами?",
+          "a": "Чаще всего называют Грин-Бэй и Коннос у Протараса и гавань Агиос Георгиос к северу от Корал-Бэй. Держитесь минимум в 10 метрах от черепахи. Гарантии, что вы её встретите, нет никогда."
+        },
+        {
+          "q": "Есть ли черепаший пляж рядом с Айя-Напой?",
+          "a": "Пляжа с гнёздами, который мы могли бы подтвердить, там нет. Черепахи там плавают, прежде всего в Грин-Бэй, но гнёзда находятся на западном побережье, на заливе Хрисоху, у Лимасола и у Ларнаки."
+        },
+        {
+          "q": "Можно ли побывать в больнице для черепах?",
+          "a": "Центр спасения черепах в Менеу у Ларнаки принадлежит Департаменту рыболовства, и часов посещения мы не нашли. Для посетителей открыт музей черепах в Инии."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Θαλάσσιες χελώνες",
+      "h1": "Θαλάσσιες χελώνες στην Κύπρο: πού γεννούν και πού θα τις δείτε",
+      "seoTitle": "Χελώνες στην Κύπρο: παραλίες ωοτοκίας και πού θα τις δείτε",
+      "desc": "Όλες οι παραλίες ωοτοκίας στην Κυπριακή Δημοκρατία, οι κόλποι όπου κολυμπούν χελώνες κοντά στην ακτή, πότε βγαίνουν τα μικρά, οι κανόνες και τα πρόστιμα.",
+      "kicker": "Παραλίες ωοτοκίας, οι καλύτεροι κόλποι για snorkelling και οι κανόνες",
+      "lead": "Κάθε καλοκαίρι δύο είδη θαλάσσιας χελώνας γεννούν τα αυγά τους στις παραλίες της Κύπρου: η καρέτα (Caretta caretta) και η πράσινη χελώνα (Chelonia mydas). Εδώ θα βρείτε τις παραλίες όπου μετριούνται φωλιές, τους κόλπους όπου μπορεί να συναντήσετε χελώνα στο νερό και τι επιτρέπεται. Με δυο λόγια: μην τις περιμένετε στην άμμο τη νύχτα, ψάξτε τις στη θάλασσα τη μέρα.",
+      "facts": [
+        {
+          "k": "Είδη",
+          "v": "Καρέτα και πράσινη χελώνα"
+        },
+        {
+          "k": "Ωοτοκία",
+          "v": "Μέσα Μαΐου έως τέλη Αυγούστου, τη νύχτα"
+        },
+        {
+          "k": "Εκκόλαψη",
+          "v": "Από τα τέλη Ιουνίου έως τον Σεπτέμβριο"
+        },
+        {
+          "k": "Περισσότερες φωλιές",
+          "v": "Κόλπος της Χρυσοχούς κοντά στην Πόλη, μετά η δυτική ακτή"
+        },
+        {
+          "k": "Φωλιές που μετρήθηκαν",
+          "v": "Πάνω από 2.300 το 2023, περίπου 300 το 1978"
+        },
+        {
+          "k": "Η καλύτερη ευκαιρία να τις δείτε",
+          "v": "Στη θάλασσα τη μέρα, Ιούνιο με Οκτώβριο"
+        },
+        {
+          "k": "Ποινή για ενόχληση ή τάισμα",
+          "v": "Έως 20.000 € ή ένας χρόνος φυλακή"
+        }
+      ],
+      "body": [
+        {
+          "h": "Δύο είδη χελώνας, δύο ακτές",
+          "p": [
+            "Η καρέτα είναι η πιο συνηθισμένη εδώ. Έχει κοκκινοκαφέ καβούκι περίπου 70 εκ. και μεγάλο κεφάλι, και γεννά κυρίως στον κόλπο της Χρυσοχούς, από την Πόλη ως τη Γιαλιά. Η πράσινη χελώνα είναι μεγαλύτερη, φτάνει περίπου το ένα μέτρο, και βόσκει στα θαλάσσια λιβάδια. Στη Μεσόγειο αναπαράγεται σχεδόν μόνο στην Κύπρο και στην Τουρκία, και στην Κυπριακή Δημοκρατία έρχεται κυρίως σε δύο παραλίες: στη Λάρα και στην Τοξεύτρα.",
+            "Το θηλυκό βγαίνει στην ακτή τη νύχτα, σκάβει μια τρύπα στην άμμο και αφήνει περίπου 80 αυγά αν είναι καρέτα ή περίπου 120 αν είναι πράσινη χελώνα. Το κάνει τρεις ή τέσσερις φορές μέσα σε ένα καλοκαίρι και μετά κάνει διάλειμμα ένα ή δύο χρόνια. Τα αυγά μένουν στη ζεστή άμμο περίπου επτά εβδομάδες. Το φύλο το κρίνει η θερμοκρασία: πάνω από τους 29 °C περίπου, τα περισσότερα χελωνάκια βγαίνουν θηλυκά.",
+            "Από τα χίλια χελωνάκια, ένα ή δύο θα ενηλικιωθούν. Γι' αυτό μετριέται κάθε φωλιά."
+          ]
+        },
+        {
+          "h": "Σχεδόν πενήντα χρόνια δίπλα στις φωλιές",
+          "p": [
+            "Έρευνες το 1976 και το 1977 εντόπισαν τις κυριότερες παραλίες, και το 1978 το Τμήμα Αλιείας ξεκίνησε στη Λάρα ένα πρόγραμμα προστασίας. Τότε οι αλεπούδες κατέστρεφαν περίπου το 80% των φωλιών. Σήμερα οι περισσότερες φωλιές μένουν στη θέση τους, κάτω από ένα κλουβί από αλουμίνιο: τα χελωνάκια μπορούν να βγουν, η αλεπού δεν μπορεί να μπει.",
+            "Και το πρόγραμμα αποδίδει. Οι φωλιές ήταν περίπου 300 το 1978, περίπου 1.100 το 2017 και πάνω από 2.300 το 2023, στην τελευταία εθνική καταμέτρηση που μπορέσαμε να βρούμε."
+          ]
+        },
+        {
+          "h": "Ο χρόνος της χελώνας",
+          "dl": [
+            {
+              "t": "Μέσα Μαΐου",
+              "d": "οι πρώτες φωλιές, συνήθως γύρω από την Πόλη"
+            },
+            {
+              "t": "Ιούνιος και Ιούλιος",
+              "d": "τα θηλυκά βγαίνουν στην ακτή τη μία νύχτα μετά την άλλη· τα πρώτα αυγά ανοίγουν στα τέλη Ιουνίου"
+            },
+            {
+              "t": "Τέλη Ιουλίου και Αύγουστος",
+              "d": "ωοτοκία και εκκόλαψη την ίδια περίοδο"
+            },
+            {
+              "t": "Σεπτέμβριος",
+              "d": "ανοίγουν οι τελευταίες φωλιές"
+            },
+            {
+              "t": "Οκτώβριος έως Απρίλιος",
+              "d": "δεν υπάρχουν φωλιές, αλλά στη θάλασσα υπάρχουν ακόμη χελώνες"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Πού γεννούν και πού κολυμπούν οι χελώνες",
+      "itemsP": "Πρώτα οι παραλίες ωοτοκίας, από την ακτή του Ακάμα ως τη Λάρνακα. Μετά οι κόλποι όπου οι χελώνες κολυμπούν συχνά κοντά στην ακτή, και ένα μουσείο. Πότε πότε βρίσκεται φωλιά και σε άλλα χωριά· εδώ είναι τα μέρη όπου αυτό γίνεται κάθε χρόνο.",
+      "items": {
+        "lara": {
+          "k": "Ακτή του Ακάμα. Εδώ γεννούν και τα δύο είδη",
+          "p": [
+            "Η πιο γνωστή παραλία χελωνών του νησιού, προστατευόμενη από το 1989. Τη μέρα μπορείτε να περπατήσετε στην άμμο και να δείτε τα κλουβιά πάνω από τις φωλιές. Στην παραλία υπάρχει σταθμός χελωνών, αλλά δεν βρήκαμε επίσημες ώρες για επισκέψεις.",
+            "Από τον Ιούνιο έως τον Σεπτέμβριο πρέπει να φύγετε μία ώρα πριν από τη δύση."
+          ],
+          "chips": [
+            "Φωλιές κάθε χρόνο",
+            "Και τα δύο είδη"
+          ]
+        },
+        "toxeftra": {
+          "k": "Ακτή του Ακάμα, στον δρόμο για τη Λάρα. Κυρίως πράσινες χελώνες",
+          "p": [
+            "Το νότιο μισό της ίδιας προστατευόμενης περιοχής: άγρια, φαρδιά παραλία χωρίς κανένα κτίσμα. Μαζί με τη Λάρα είναι ο κύριος τόπος αναπαραγωγής της πράσινης χελώνας στην Κύπρο. Ισχύουν οι ίδιοι κανόνες."
+          ],
+          "chips": [
+            "Φωλιές κάθε χρόνο",
+            "Πράσινη χελώνα"
+          ]
+        },
+        "limni": {
+          "n": "Παραλία του Λιμνιού",
+          "k": "Δίπλα στην παλιά προβλήτα του μεταλλείου, ανατολικά της Πόλης. Χελώνες καρέτα",
+          "p": [
+            "Από το 2026 η παραλία αυτή έχει δικό της άρθρο στον νόμο: από τις 15 Μαΐου έως τις 30 Σεπτεμβρίου απαγορεύονται ξαπλώστρες, ομπρέλες, σκηνές και τροχόσπιτα. Για μπάνιο μπορείτε να έρθετε κανονικά. Η προβλήτα είναι περιφραγμένη από τον Αύγουστο του 2025, γιατί έπαθε ζημιές σε καταιγίδα."
+          ],
+          "chips": [
+            "Φωλιές κάθε χρόνο",
+            "Καρέτα"
+          ]
+        },
+        "polis": {
+          "n": "Παραλίες Πόλης και Λατσιού",
+          "k": "Κόλπος της Χρυσοχούς. Χελώνες καρέτα",
+          "p": [
+            "Ο κόλπος της Χρυσοχούς έχει περισσότερες φωλιές από κάθε άλλο μέρος του νησιού. Οι πρώτες του 2025 βρέθηκαν στην Πόλη στα μέσα Μαΐου. Είναι συνηθισμένες παραλίες, με ξαπλώστρες και κόσμο που κολυμπά, γι' αυτό κοιτάξτε πού στρώνετε την πετσέτα σας: κάθε φωλιά έχει για σημάδι ένα κλουβί ή μια πινακίδα."
+          ],
+          "chips": [
+            "Φωλιές κάθε χρόνο",
+            "Καρέτα"
+          ]
+        },
+        "gialia": {
+          "n": "Γιαλιά και Αργάκα",
+          "k": "Κόλπος της Χρυσοχούς, στον δρόμο για τον Πωμό. Χελώνες καρέτα",
+          "p": [
+            "Δύο παραλίες χωριών με φωλιές κάθε χρόνο. Όταν βγουν τα μικρά από μια φωλιά, η ομάδα την ανοίγει το απόγευμα για να ελευθερώσει όσα τυχόν παγιδεύτηκαν. Τον Ιούλιο του 2023 η Cyprus Mail έγραψε ότι όποιος τύχει να περνά μπορεί να το δει. Κανείς δεν μπορεί να σας υποσχεθεί μια τέτοια μέρα."
+          ],
+          "chips": [
+            "Φωλιές κάθε χρόνο",
+            "Καρέτα"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Κούριον και Αυδήμου",
+          "k": "Παραλίες των Βρετανικών Βάσεων, κοντά στη Λεμεσό",
+          "p": [
+            "Οι Βάσεις ελέγχουν για φωλιές αυτές τις παραλίες και τους όρμους στο Ακρωτήρι και στο Παραμάλι. Το Lady's Mile έχει συνήθως μόνο επτά ή οκτώ τον χρόνο. Όλες οι παραλίες των Βάσεων μαζί είχαν από 170 περίπου έως 300 τον χρόνο την περίοδο 2022–2025, σύμφωνα με τα στοιχεία των ίδιων των Βάσεων.",
+            "Εδώ απαγορεύονται οι σκύλοι, η κατασκήνωση, οι φωτιές, τα αυτοκίνητα και τα δυνατά φώτα τη νύχτα."
+          ],
+          "chips": [
+            "Λίγες φωλιές κάθε χρόνο"
+          ]
+        },
+        "pervolia": {
+          "n": "Περβόλια και Κίτι",
+          "k": "Νότια της Λάρνακας. Χελώνες καρέτα",
+          "p": [
+            "Στην περιοχή της Λάρνακας οι χελώνες γεννούν στην ακτή γύρω από τον φάρο των Περβολιών και το Κίτι. Ως τον Αύγουστο του 2020 είχαν μετρηθεί εδώ πάνω από 50 φωλιές, και τον Αύγουστο του 2026 βιντεοσκοπήθηκαν στα Περβόλια χελωνάκια που πήγαιναν προς τη θάλασσα."
+          ],
+          "chips": [
+            "Φωλιές κάθε χρόνο",
+            "Καρέτα"
+          ]
+        },
+        "green-bay": {
+          "k": "Πρωταράς. Χελώνες στο νερό",
+          "p": [
+            "Το πιο γνωστό μέρος για να συναντήσετε πράσινη χελώνα. Έρχονται για να φάνε στα θαλάσσια λιβάδια του κόλπου, και οι σχολές κατάδυσης του Πρωταρά και της Αγίας Νάπας τις βιντεοσκοπούν εδώ συνέχεια. Αρκούν μια μάσκα και ένας αναπνευστήρας."
+          ],
+          "chips": [
+            "Snorkelling",
+            "Πράσινη χελώνα"
+          ]
+        },
+        "konnos": {
+          "k": "Ανάμεσα στον Πρωταρά και το Κάβο Γκρέκο. Χελώνες στο νερό",
+          "p": [
+            "Ψάξτε κοντά στα θαλάσσια λιβάδια, στη μικρή βραχώδη παραλία δίπλα στην κύρια. Ένας οδηγός για snorkelling περιγράφει τουριστικά σκάφη που ταΐζουν εδώ τις χελώνες. Από τον Μάρτιο του 2026 αυτό είναι παράνομο, γι' αυτό πείτε όχι σε όποια εκδρομή το προσφέρει."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "agios-georgios": {
+          "k": "Βόρεια του Κόραλ Μπέι. Χελώνες στο νερό",
+          "p": [
+            "Ένα μικρό ψαρολίμανο κάτω από μια εκκλησία, με καθαρά νερά βάθους 3 έως 6 μέτρων. Όπως γράφει ένας οδηγός για snorkelling, χελώνες φάνηκαν εδώ και στις τέσσερις επισκέψεις."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "museum": {
+          "k": "Χωριό Ίνεια, πάνω από την ακτή του Ακάμα",
+          "p": [
+            "Το πρώτο μουσείο χελωνών στην Κύπρο, ανοιχτό από τον Ιούνιο του 2023: καβούκια διαφορετικών ειδών, μακέτες, ταινίες και παιχνίδια για τις χελώνες της Λάρας και της Τοξεύτρας. Λειτουργεί από Δευτέρα έως Σάββατο· το ωράριο αλλάζει ανάλογα με την εποχή και το δίνουμε στη σελίδα μας."
+          ],
+          "chips": [
+            "Σε εσωτερικό χώρο",
+            "Καλό για παιδιά"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Τι δεν επιτρέπεται",
+          "ul": [
+            "Λάρα και Τοξεύτρα, 1 Ιουνίου έως 30 Σεπτεμβρίου: ούτε ομπρέλες, ούτε ξαπλώστρες, ούτε σκηνές, και κανείς στην παραλία από μία ώρα πριν από τη δύση έως μία ώρα μετά την αυγή. Άρα νόμιμη νυχτερινή παρατήρηση εκεί δεν υπάρχει, ό,τι κι αν λέει μια διαφήμιση.",
+            "Λιμνί, 15 Μαΐου έως 30 Σεπτεμβρίου: ούτε ξαπλώστρες, ούτε ομπρέλες, ούτε σκηνές, ούτε τροχόσπιτα.",
+            "Η θάλασσα από την Πόλη ως τη Γιαλιά, 15 Μαΐου έως 30 Σεπτεμβρίου: όχι μηχανοκίνητα σκάφη εκεί όπου το νερό έχει βάθος κάτω από 10 μέτρα.",
+            "Παντού, όλο τον χρόνο: μην ενοχλείτε και μην ταΐζετε τις χελώνες, μην αγγίζετε φωλιές, κλουβιά ή πινακίδες. Στις παραλίες ωοτοκίας της Λάρας, της Τοξεύτρας και από την Πόλη ως τη Γιαλιά απαγορεύονται και τα αυτοκίνητα."
+          ]
+        },
+        {
+          "h": "Αν συναντήσετε χελώνα",
+          "ul": [
+            "Στη θάλασσα: μείνετε τουλάχιστον 10 μέτρα μακριά. Μην την κυνηγάτε, μην την αγγίζετε και μην την ταΐζετε.",
+            "Στην άμμο: κάντε πίσω και μείνετε ήσυχοι, χωρίς φακό και χωρίς φλας. Αν τρομάξει, η χελώνα γυρίζει στο νερό χωρίς να γεννήσει.",
+            "Χελωνάκι: μην το σηκώσετε, μην του φωτίσετε τον δρόμο και μη σταθείτε μπροστά του.",
+            "Φωλιά: μείνετε 2 μέτρα μακριά και μην πειράξετε το κλουβί.",
+            "Τραυματισμένη ή νεκρή χελώνα: τηλεφωνήστε στο γραφείο αλιείας. Πάφος +357 26 821680, Λεμεσός +357 25 306800, Λάρνακα +357 24 304294, επαρχία Αμμοχώστου (Αγία Νάπα, Πρωταράς) +357 23 834172. Απαντούν τις καθημερινές από τις 07:30 έως τις 15:00."
+          ]
+        },
+        {
+          "h": "Μια χελώνα που την παρακολουθείτε από το σπίτι",
+          "p": [
+            "Στις 24 Ιουνίου 2026 έβαλαν δορυφορικό πομπό σε δύο χελώνες στη Λάρα: σε μια καρέτα που την είπαν Lara και σε μια πράσινη χελώνα που την είπαν Andrea. Ως τον Δεκέμβριο η Lara είχε κολυμπήσει πάνω από 3.000 χλμ. και είχε περάσει τρεις μήνες σε μια λιμνοθάλασσα κοντά στην Τζέρμπα της Τυνησίας. Τη διαδρομή της τη δημοσιεύει η οργάνωση προστασίας MedTRACS."
+          ]
+        }
+      ],
+      "photosText": "Η Λάρα τον Ιούνιο και χελωνάκια στην ίδια παραλία τον Αύγουστο, δύο πράσινες χελώνες που βιντεοσκόπησαν δύτες στο Γκριν Μπέι, και ο χάρτης με το ταξίδι μιας χελώνας με πομπό ως την Τυνησία.",
+      "posts": {
+        "DZMtSlig7qj": "Ο κόλπος της Λάρας στην αρχή της περιόδου ωοτοκίας, Ιούνιος 2026.",
+        "C-92h5KtPXe": "Χελωνάκια στην άμμο της Λάρας, Αύγουστος 2024.",
+        "De4k948I5Hs": "Μια χελώνα ανεβαίνει να πάρει ανάσα στο Γκριν Μπέι, Πρωταράς.",
+        "DPoq5YTiJVA": "Μια χελώνα τρώει στα θαλάσσια λιβάδια του Γκριν Μπέι.",
+        "DhDzMgahp11": "Η διαδρομή της χελώνας Lara με τον πομπό, από την ομάδα που τη μελετά."
+      },
+      "faq": [
+        {
+          "q": "Μπορώ να δω χελώνες να γεννούν στην Κύπρο;",
+          "a": "Στη Λάρα και στην Τοξεύτρα όχι: από τον Ιούνιο έως τον Σεπτέμβριο κανείς δεν επιτρέπεται να είναι σε αυτές τις παραλίες από μία ώρα πριν από τη δύση έως μία ώρα μετά την αυγή. Ούτε σε άλλες παραλίες βρήκαμε επίσημες νυχτερινές ξεναγήσεις. Τη μέρα μπορείτε να δείτε τα κλουβιά πάνω από τις φωλιές."
+        },
+        {
+          "q": "Πότε βγαίνουν τα χελωνάκια στην Κύπρο;",
+          "a": "Από τα τέλη Ιουνίου έως τον Σεπτέμβριο, περίπου επτά εβδομάδες μετά την ωοτοκία. Ο πιο πιθανός μήνας είναι ο Αύγουστος, αλλά τη μέρα δεν μπορεί να σας την πει κανείς."
+        },
+        {
+          "q": "Πού μπορώ να κολυμπήσω με χελώνες στην Κύπρο;",
+          "a": "Τα μέρη που αναφέρονται πιο συχνά είναι το Γκριν Μπέι και ο Κόννος κοντά στον Πρωταρά, και το λιμάνι του Αγίου Γεωργίου βόρεια του Κόραλ Μπέι. Μείνετε τουλάχιστον 10 μέτρα μακριά από τη χελώνα. Σίγουρο δεν είναι ποτέ."
+        },
+        {
+          "q": "Υπάρχει παραλία χελωνών κοντά στην Αγία Νάπα;",
+          "a": "Παραλία ωοτοκίας που να μπορέσαμε να επιβεβαιώσουμε, όχι. Χελώνες κολυμπούν εκεί, κυρίως στο Γκριν Μπέι, αλλά οι φωλιές είναι στη δυτική ακτή, στον κόλπο της Χρυσοχούς, κοντά στη Λεμεσό και κοντά στη Λάρνακα."
+        },
+        {
+          "q": "Μπορώ να επισκεφθώ το νοσοκομείο χελωνών;",
+          "a": "Το κέντρο διάσωσης στη Μενεού, κοντά στη Λάρνακα, ανήκει στο Τμήμα Αλιείας, και δεν βρήκαμε ώρες για επισκέψεις. Για το κοινό είναι ανοιχτό το μουσείο χελωνών στην Ίνεια."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "צבי ים",
+      "h1": "צבי ים בקפריסין: איפה הם מטילים ביצים ואיפה לראות אותם",
+      "seoTitle": "צבי ים בקפריסין: חופי ההטלה ואיפה לראות אותם",
+      "desc": "כל חופי ההטלה של צבי הים ברפובליקה של קפריסין, המפרצים שבהם צבים שוחים קרוב לחוף, מתי הצבונים בוקעים, ומה הכללים והקנסות.",
+      "kicker": "חופי ההטלה, המפרצים הטובים ביותר לשנורקלינג והכללים",
+      "lead": "בכל קיץ שני מינים של צבי ים מטילים ביצים בחופי קפריסין: צב הים החום והצב הירוק. ריכזנו כאן את החופים שבהם סופרים קינים, את המפרצים שבהם אפשר לפגוש צב במים, ומה מותר ומה אסור. בקצרה: אל תחכו להם על החול בלילה, חפשו אותם בים ביום.",
+      "facts": [
+        {
+          "k": "מינים",
+          "v": "צב ים חום וצב ירוק"
+        },
+        {
+          "k": "הטלה",
+          "v": "מאמצע מאי עד סוף אוגוסט, בלילה"
+        },
+        {
+          "k": "בקיעה",
+          "v": "מסוף יוני עד ספטמבר"
+        },
+        {
+          "k": "הכי הרבה קינים",
+          "v": "במפרץ חריסוחו ליד פוליס, ואחריו בחוף המערבי"
+        },
+        {
+          "k": "קינים שנספרו",
+          "v": "יותר מ־2,300 ב־2023, כ־300 ב־1978"
+        },
+        {
+          "k": "הסיכוי הטוב ביותר לראות צב",
+          "v": "בים, ביום, מיוני עד אוקטובר"
+        },
+        {
+          "k": "העונש על הטרדה או האכלה",
+          "v": "קנס של עד €20,000 או שנת מאסר"
+        }
+      ],
+      "body": [
+        {
+          "h": "שני מינים, שני חופים",
+          "p": [
+            "הנפוץ כאן הוא צב הים החום. יש לו שריון חום־אדמדם באורך של כ־70 ס״מ וראש גדול, והוא מטיל בעיקר לאורך מפרץ חריסוחו, מפוליס עד גיאליה. הצב הירוק גדול יותר, עד כמטר, ורועה בעשב הים. בים התיכון הוא מתרבה כמעט רק בקפריסין ובטורקיה, וברפובליקה הוא מגיע בעיקר לשני חופים: לארה וטוקספטרה.",
+            "הנקבה עולה לחוף בלילה, חופרת בור בחול ומטילה בו כ־80 ביצים אם היא צבת ים חומה, או כ־120 אם היא צבה ירוקה. היא עושה זאת שלוש או ארבע פעמים באותו קיץ, ואחר כך מדלגת על שנה או שנתיים. הביצים נשארות בחול החם כשבעה שבועות. הטמפרטורה קובעת אם ייצאו זכרים או נקבות: מעל כ־29 מעלות רוב הצבונים הם נקבות.",
+            "מתוך אלף צבונים, אחד או שניים מגיעים לבגרות. לכן סופרים כל קן."
+          ]
+        },
+        {
+          "h": "כמעט חמישים שנה של שמירה על הקינים",
+          "p": [
+            "סקרים מ־1976 ומ־1977 איתרו את החופים העיקריים, וב־1978 פתחה מחלקת הדיג בפרויקט הגנה בלארה. באותם ימים הרסו שועלים כ־80% מהקינים. היום רוב הקינים נשארים במקומם, מתחת לכלוב אלומיניום: הצבונים יכולים לצאת, ושועל לא יכול להיכנס.",
+            "וזה עובד. ב־1978 היו כ־300 קינים, ב־2017 כ־1,100, וב־2023 יותר מ־2,300. זו הספירה הארצית האחרונה שהצלחנו למצוא."
+          ]
+        },
+        {
+          "h": "השנה של הצבים",
+          "dl": [
+            {
+              "t": "אמצע מאי",
+              "d": "הקינים הראשונים, בדרך כלל סביב פוליס"
+            },
+            {
+              "t": "יוני ויולי",
+              "d": "הנקבות עולות לחוף לילה אחר לילה; הביצים הראשונות בוקעות בסוף יוני"
+            },
+            {
+              "t": "סוף יולי ואוגוסט",
+              "d": "הטלה ובקיעה בעת ובעונה אחת"
+            },
+            {
+              "t": "ספטמבר",
+              "d": "הקינים האחרונים בוקעים"
+            },
+            {
+              "t": "אוקטובר עד אפריל",
+              "d": "אין קינים, אבל בים עדיין יש צבים"
+            }
+          ]
+        }
+      ],
+      "itemsH": "איפה הצבים מטילים ואיפה הם שוחים",
+      "itemsP": "קודם חופי ההטלה, מחוף אקמאס ומסביב לאי עד לרנקה. אחריהם המפרצים שבהם צבים שוחים לעיתים קרובות ליד החוף, וגם מוזיאון אחד. מדי פעם מופיע קן גם בכפרים אחרים; אלה המקומות שבהם זה קורה בכל שנה.",
+      "items": {
+        "lara": {
+          "k": "חוף אקמאס. שני המינים מטילים כאן",
+          "p": [
+            "חוף הצבים המוכר ביותר באי, מוגן מאז 1989. ביום אפשר ללכת על החול ולראות את הכלובים שמעל הקינים. על החוף יש תחנת צבים, אבל לא מצאנו לה שעות ביקור רשמיות.",
+            "מיוני עד ספטמבר צריך לעזוב שעה לפני השקיעה."
+          ],
+          "chips": [
+            "קינים בכל שנה",
+            "שני המינים"
+          ]
+        },
+        "toxeftra": {
+          "k": "חוף אקמאס, בדרך ללארה. בעיקר צבים ירוקים",
+          "p": [
+            "החצי הדרומי של אותה שמורה: חוף פראי ורחב שלא בנוי בו כלום. יחד עם לארה הוא אתר הרבייה העיקרי של הצב הירוק בקפריסין. אותם כללים חלים גם כאן."
+          ],
+          "chips": [
+            "קינים בכל שנה",
+            "צב ירוק"
+          ]
+        },
+        "limni": {
+          "n": "חוף לימני",
+          "k": "ליד מזח המכרה הישן, מזרחית לפוליס. צבי ים חומים",
+          "p": [
+            "מאז 2026 יש לחוף הזה סעיף משלו בחוק: מ־15 במאי עד 30 בספטמבר אסור להציב בו מיטות שיזוף, שמשיות, אוהלים וקרוואנים. לשחות עדיין מותר. המזח מגודר מאז אוגוסט 2025, אחרי שסערה פגעה בו."
+          ],
+          "chips": [
+            "קינים בכל שנה",
+            "צב ים חום"
+          ]
+        },
+        "polis": {
+          "n": "החופים של פוליס ולאצ'י",
+          "k": "מפרץ חריסוחו. צבי ים חומים",
+          "p": [
+            "במפרץ חריסוחו יש יותר קינים מבכל אזור אחר באי. הקינים הראשונים של 2025 נמצאו בפוליס באמצע מאי. אלה חופים רגילים, עם מיטות שיזוף ומתרחצים, אז שימו לב איפה אתם פורשים מגבת: קן מסומן בכלוב או בשלט."
+          ],
+          "chips": [
+            "קינים בכל שנה",
+            "צב ים חום"
+          ]
+        },
+        "gialia": {
+          "n": "גיאליה וארגקה",
+          "k": "מפרץ חריסוחו, על הדרך לפומוס. צבי ים חומים",
+          "p": [
+            "שני חופים כפריים עם קינים בכל שנה. אחרי שקן בקע, הצוות פותח אותו אחר הצהריים כדי לשחרר צבונים שנתקעו. ביולי 2023 כתב ה־Cyprus Mail שמי שעובר שם במקרה עשוי לראות את זה. אף אחד לא יכול להבטיח לכם יום כזה."
+          ],
+          "chips": [
+            "קינים בכל שנה",
+            "צב ים חום"
+          ]
+        },
+        "bases": {
+          "n": "ליידיס מייל, קוריון ואבדימו",
+          "k": "חופים בשטח הבסיסים הבריטיים, ליד לימסול",
+          "p": [
+            "אנשי הבסיסים בודקים אם יש קינים בחופים האלה, במפרצונים של אקרוטירי ובפרמלי. בליידיס מייל יש בדרך כלל רק שבעה או שמונה בשנה. בכל חופי הבסיסים יחד נספרו בין כ־170 ל־300 קינים בשנה ב־2022–2025, לפי הנתונים של הבסיסים עצמם.",
+            "אסור להביא לכאן כלבים, לעשות קמפינג, להבעיר אש, לנסוע ברכב ולהשתמש באורות חזקים בלילה."
+          ],
+          "chips": [
+            "כמה קינים בכל שנה"
+          ]
+        },
+        "pervolia": {
+          "n": "פרבוליה וקיטי",
+          "k": "דרומית ללרנקה. צבי ים חומים",
+          "p": [
+            "באזור לרנקה הצבים מטילים בחוף שסביב המגדלור של פרבוליה וקיטי. עד אוגוסט 2020 נספרו כאן יותר מ־50 קינים, ובאוגוסט 2026 צולמו בפרבוליה צבונים בדרכם אל הים."
+          ],
+          "chips": [
+            "קינים בכל שנה",
+            "צב ים חום"
+          ]
+        },
+        "green-bay": {
+          "k": "פרוטרס. צבים במים",
+          "p": [
+            "המקום המוכר ביותר לפגוש בו צב ירוק. הצבים מגיעים למפרץ כדי לאכול עשב ים, ובתי הספר לצלילה של פרוטרס ואיה נאפה מצלמים אותם כאן שוב ושוב. מספיקים מסכה ושנורקל."
+          ],
+          "chips": [
+            "שנורקלינג",
+            "צב ירוק"
+          ]
+        },
+        "konnos": {
+          "k": "בין פרוטרס לכף גרקו. צבים במים",
+          "p": [
+            "חפשו ליד עשב הים, סמוך לחוף הסלעי הקטן שלצד החוף הראשי. מדריך שנורקלינג אחד מתאר סירות טיולים שמאכילות כאן צבים. מאז מרץ 2026 זה אסור לפי החוק, אז ותרו על כל שיט שמציע את זה."
+          ],
+          "chips": [
+            "שנורקלינג"
+          ]
+        },
+        "agios-georgios": {
+          "k": "צפונית לקורל ביי. צבים במים",
+          "p": [
+            "נמל דייגים קטן מתחת לכנסייה, עם מים צלולים בעומק של 3 עד 6 מטרים. מחבר של מדריך שנורקלינג אחד ראה כאן צבים בכל ארבעת הביקורים שלו."
+          ],
+          "chips": [
+            "שנורקלינג"
+          ]
+        },
+        "museum": {
+          "k": "הכפר איניה, מעל חוף אקמאס",
+          "p": [
+            "מוזיאון הצבים הראשון בקפריסין, פתוח מאז יוני 2023: שריונות של מינים שונים, דגמים, סרטים ומשחקים על הצבים של לארה וטוקספטרה. הוא פתוח מיום שני עד שבת; השעות משתנות לפי העונה ומופיעות בעמוד שלנו."
+          ],
+          "chips": [
+            "מקורה",
+            "מתאים לילדים"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "מה אסור",
+          "ul": [
+            "לארה וטוקספטרה, מ־1 ביוני עד 30 בספטמבר: אסור להציב שמשיות, מיטות שיזוף ואוהלים, ואסור לשהות בחוף משעה לפני השקיעה ועד שעה אחרי הזריחה. לכן אין שם תצפיות לילה חוקיות, לא משנה מה כתוב בפרסומת.",
+            "לימני, מ־15 במאי עד 30 בספטמבר: אסור להציב מיטות שיזוף, שמשיות, אוהלים וקרוואנים.",
+            "הים מפוליס עד גיאליה, מ־15 במאי עד 30 בספטמבר: אסור לשוט בסירות מנוע במקומות שבהם עומק המים פחות מ־10 מטרים.",
+            "בכל מקום, כל השנה: אסור להטריד צבים או להאכיל אותם, ואסור לגעת בקינים, בכלובים ובשלטים. בחופי ההטלה של לארה, של טוקספטרה ושל פוליס–גיאליה אסור גם לנסוע ברכב."
+          ]
+        },
+        {
+          "h": "אם פגשתם צב",
+          "ul": [
+            "בים: שמרו על מרחק של 10 מטרים לפחות. אל תרדפו אחריו, אל תיגעו בו ואל תאכילו אותו.",
+            "על החול: התרחקו, שמרו על שקט, בלי פנס ובלי פלאש. נקבה שנבהלה חוזרת למים בלי להטיל.",
+            "צבון: אל תרימו אותו, אל תאירו לו את הדרך ואל תעמדו לפניו.",
+            "קן: שמרו על מרחק של 2 מטרים ואל תיגעו בכלוב.",
+            "צב פצוע או מת: התקשרו למשרד הדיג. פאפוס ⁦+357 26 821680⁩, לימסול ⁦+357 25 306800⁩, לרנקה ⁦+357 24 304294⁩, מחוז פמגוסטה (איה נאפה, פרוטרס) ⁦+357 23 834172⁩. עונים בימי חול מ־07:30 עד 15:00."
+          ]
+        },
+        {
+          "h": "צבה שאפשר לעקוב אחריה מהבית",
+          "p": [
+            "ב־24 ביוני 2026 הוצמדו בלארה משדרי לוויין לשתי צבות: צבת ים חומה בשם לארה וצבה ירוקה בשם אנדראה. עד דצמבר שחתה לארה יותר מ־3,000 ק״מ ובילתה שלושה חודשים בלגונה ליד ג'רבה שבתוניסיה. ארגון שמירת הטבע MedTRACS מפרסם את המסלול שלה."
+          ]
+        }
+      ],
+      "photosText": "לארה ביוני וצבונים שם באוגוסט, שני צבים ירוקים שצילמו צוללנים בגרין ביי, ומפה של המסע לתוניסיה שעשתה צבה עם משדר.",
+      "posts": {
+        "DZMtSlig7qj": "מפרץ לארה בתחילת עונת ההטלה, יוני 2026.",
+        "C-92h5KtPXe": "צבונים על החול בלארה, אוגוסט 2024.",
+        "De4k948I5Hs": "צב עולה לנשום בגרין ביי, פרוטרס.",
+        "DPoq5YTiJVA": "צב אוכל עשב ים בגרין ביי.",
+        "DhDzMgahp11": "המסלול של הצבה לארה, שנושאת משדר, מאת הקבוצה שחוקרת אותה."
+      },
+      "faq": [
+        {
+          "q": "אפשר לצפות בצבים מטילים ביצים בקפריסין?",
+          "a": "לא בלארה ובטוקספטרה: מיוני עד ספטמבר אסור לשהות בחופים האלה משעה לפני השקיעה ועד שעה אחרי הזריחה. גם בחופים אחרים לא מצאנו סיורי לילה רשמיים. ביום אפשר לראות את הכלובים שמעל הקינים."
+        },
+        {
+          "q": "מתי צבונים בוקעים בקפריסין?",
+          "a": "מסוף יוני עד ספטמבר, כשבעה שבועות אחרי ההטלה. הסיכוי הגבוה ביותר הוא באוגוסט, אבל אף אחד לא יכול לומר לכם באיזה יום."
+        },
+        {
+          "q": "איפה אפשר לשחות עם צבים בקפריסין?",
+          "a": "המקומות שמוזכרים הכי הרבה הם גרין ביי וקונוס ליד פרוטרס, ונמל אגיוס גאורגיוס צפונית לקורל ביי. שמרו על מרחק של 10 מטרים לפחות מהצב. אין אף פעם ודאות שתראו אחד."
+        },
+        {
+          "q": "יש חוף צבים ליד איה נאפה?",
+          "a": "לא מצאנו שם חוף הטלה שיכולנו לאמת. צבים שוחים באזור, בעיקר בגרין ביי, אבל הקינים נמצאים בחוף המערבי, במפרץ חריסוחו, ליד לימסול וליד לרנקה."
+        },
+        {
+          "q": "אפשר לבקר בבית החולים לצבים?",
+          "a": "מרכז ההצלה במנאו, ליד לרנקה, שייך למחלקת הדיג, ולא מצאנו לו שעות ביקור. המקום שפתוח למבקרים הוא מוזיאון הצבים באיניה."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Żółwie morskie",
+      "h1": "Żółwie morskie na Cyprze: gdzie gniazdują i gdzie je zobaczyć",
+      "seoTitle": "Żółwie morskie na Cyprze: plaże lęgowe i gdzie je zobaczyć",
+      "desc": "Wszystkie plaże lęgowe żółwi w Republice Cypryjskiej, zatoki, w których żółwie pływają blisko brzegu, pora wykluwania się młodych, zasady i kary.",
+      "kicker": "Plaże lęgowe, najlepsze zatoki do snorkelingu i zasady",
+      "lead": "Każdego lata na plażach Cypru składają jaja dwa gatunki żółwi morskich: karetta i żółw zielony. Zebraliśmy tu plaże, na których liczy się gniazda, zatoki, w których można spotkać żółwia w wodzie, i zasady, których trzeba przestrzegać. W skrócie: nie czekaj na nie nocą na piasku, szukaj ich za dnia w morzu.",
+      "facts": [
+        {
+          "k": "Gatunki",
+          "v": "Karetta i żółw zielony"
+        },
+        {
+          "k": "Składanie jaj",
+          "v": "Od połowy maja do końca sierpnia, nocą"
+        },
+        {
+          "k": "Wylęg",
+          "v": "Od końca czerwca do września"
+        },
+        {
+          "k": "Najwięcej gniazd",
+          "v": "Zatoka Chrysochou koło Polis, potem zachodnie wybrzeże"
+        },
+        {
+          "k": "Policzone gniazda",
+          "v": "Ponad 2300 w 2023 roku, około 300 w 1978 roku"
+        },
+        {
+          "k": "Największa szansa na spotkanie",
+          "v": "W morzu, za dnia, od czerwca do października"
+        },
+        {
+          "k": "Kara za nękanie lub karmienie",
+          "v": "Do 20 000 € albo rok więzienia"
+        }
+      ],
+      "body": [
+        {
+          "h": "Dwa gatunki, dwa wybrzeża",
+          "p": [
+            "Częściej spotyka się tu żółwia karetta. Ma czerwonobrązowy pancerz długości około 70 cm i dużą głowę, a gniazduje głównie nad zatoką Chrysochou, od Polis po Gialię. Żółw zielony jest większy, dorasta mniej więcej do metra i żywi się trawą morską. W basenie Morza Śródziemnego rozmnaża się prawie wyłącznie na Cyprze i w Turcji, a w Republice Cypryjskiej wychodzi głównie na dwie plaże: Lara i Toxeftra.",
+            "Samica wychodzi na brzeg nocą, wykopuje w piasku dołek i zostawia w nim około 80 jaj, jeśli to karetta, albo około 120, jeśli to żółw zielony. W ciągu jednego lata powtarza to trzy lub cztery razy, a potem robi rok lub dwa przerwy. Jaja leżą w ciepłym piasku mniej więcej siedem tygodni. O płci decyduje temperatura: powyżej około 29 °C większość młodych to samice.",
+            "Z tysiąca młodych dorosłości dożywa jeden lub dwa. Dlatego liczy się każde gniazdo."
+          ]
+        },
+        {
+          "h": "Prawie pięćdziesiąt lat pilnowania gniazd",
+          "p": [
+            "Badania z 1976 i 1977 roku wskazały najważniejsze plaże, a w 1978 roku Departament Rybołówstwa rozpoczął w Lara program ochrony. Lisy niszczyły wtedy około 80% gniazd. Dziś większość gniazd zostaje na swoim miejscu, pod aluminiową klatką: młode mogą się z niej wydostać, a lis nie dostanie się do środka.",
+            "To działa. W 1978 roku było około 300 gniazd, w 2017 roku około 1100, a w 2023 roku ponad 2300. To ostatnie dane dla całego kraju, jakie udało nam się znaleźć."
+          ]
+        },
+        {
+          "h": "Rok z życia żółwi",
+          "dl": [
+            {
+              "t": "Połowa maja",
+              "d": "pierwsze gniazda, zwykle w okolicach Polis"
+            },
+            {
+              "t": "Czerwiec i lipiec",
+              "d": "samice wychodzą na brzeg noc w noc; pod koniec czerwca wykluwają się pierwsze młode"
+            },
+            {
+              "t": "Koniec lipca i sierpień",
+              "d": "składanie jaj i wylęg w tym samym czasie"
+            },
+            {
+              "t": "Wrzesień",
+              "d": "młode wykluwają się w ostatnich gniazdach"
+            },
+            {
+              "t": "Od października do kwietnia",
+              "d": "gniazd nie ma, ale w morzu wciąż są żółwie"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Gdzie żółwie gniazdują, a gdzie pływają",
+      "itemsP": "Najpierw plaże lęgowe, od wybrzeża Akamas aż po Larnakę. Potem zatoki, w których żółwie często pływają blisko brzegu, i muzeum. W innych miejscowościach gniazdo trafia się od czasu do czasu; tu są miejsca, w których pojawiają się co roku.",
+      "items": {
+        "lara": {
+          "k": "Wybrzeże Akamas. Gniazdują tu oba gatunki",
+          "p": [
+            "Najbardziej znana plaża żółwi na wyspie, chroniona od 1989 roku. Za dnia można chodzić po piasku i oglądać klatki nad gniazdami. Na plaży jest stacja ochrony żółwi, ale nie znaleźliśmy oficjalnych godzin zwiedzania.",
+            "Od czerwca do września trzeba zejść z plaży na godzinę przed zachodem słońca."
+          ],
+          "chips": [
+            "Gniazda co roku",
+            "Oba gatunki"
+          ]
+        },
+        "toxeftra": {
+          "k": "Wybrzeże Akamas, po drodze do Lara. Głównie żółwie zielone",
+          "p": [
+            "Południowa połowa tego samego rezerwatu: dzika, szeroka i zupełnie niezabudowana. Razem z Lara to główne miejsce rozrodu żółwi zielonych na Cyprze. Obowiązują tu te same zasady."
+          ],
+          "chips": [
+            "Gniazda co roku",
+            "Żółw zielony"
+          ]
+        },
+        "limni": {
+          "n": "Plaża Limni",
+          "k": "Przy starym molo kopalnianym na wschód od Polis. Żółwie karetta",
+          "p": [
+            "Od 2026 roku ta plaża ma w przepisach osobny artykuł: od 15 maja do 30 września nie wolno tu rozstawiać leżaków, parasoli, namiotów ani przyczep kempingowych. Kąpać się nadal można. Molo jest ogrodzone od sierpnia 2025 roku, bo uszkodził je sztorm."
+          ],
+          "chips": [
+            "Gniazda co roku",
+            "Karetta"
+          ]
+        },
+        "polis": {
+          "n": "Plaże w Polis i Latchi",
+          "k": "Zatoka Chrysochou. Żółwie karetta",
+          "p": [
+            "Nad zatoką Chrysochou jest więcej gniazd niż w jakiejkolwiek innej części wyspy. Pierwsze w 2025 roku znaleziono w Polis w połowie maja. To zwykłe plaże z leżakami i kąpiącymi się ludźmi, więc patrz, gdzie kładziesz ręcznik: gniazdo jest oznaczone klatką albo tabliczką."
+          ],
+          "chips": [
+            "Gniazda co roku",
+            "Karetta"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia i Argaka",
+          "k": "Zatoka Chrysochou, przy drodze do Pomos. Żółwie karetta",
+          "p": [
+            "Dwie wiejskie plaże, na których gniazda są co roku. Gdy młode się wyklują, zespół ochrony otwiera gniazdo po południu, żeby uwolnić te, które w nim utknęły. W lipcu 2023 roku Cyprus Mail pisał, że przypadkowi spacerowicze mogą to zobaczyć. Nikt jednak nie obieca ci, że trafisz na taki dzień."
+          ],
+          "chips": [
+            "Gniazda co roku",
+            "Karetta"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion i Avdimou",
+          "k": "Plaże brytyjskich baz koło Limassolu",
+          "p": [
+            "Bazy szukają gniazd na tych plażach, w zatoczkach Akrotiri i w Paramali. Na Lady's Mile jest ich zwykle tylko siedem lub osiem rocznie. Na wszystkich plażach baz razem było ich w latach 2022–2025 od około 170 do 300 rocznie, według danych samych baz.",
+            "Zakazane są tu psy, nocowanie pod namiotem, ogniska, samochody i jasne światła w nocy."
+          ],
+          "chips": [
+            "Kilka gniazd co roku"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia i Kiti",
+          "k": "Na południe od Larnaki. Żółwie karetta",
+          "p": [
+            "W okolicy Larnaki żółwie gniazdują na brzegu koło latarni morskiej w Pervolii i koło Kiti. Do sierpnia 2020 roku naliczono tu ponad 50 gniazd, a w sierpniu 2026 roku sfilmowano w Pervolii młode żółwiki w drodze do morza."
+          ],
+          "chips": [
+            "Gniazda co roku",
+            "Karetta"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Żółwie w wodzie",
+          "p": [
+            "Najbardziej znane miejsce, w którym można spotkać żółwia zielonego. Żółwie przypływają do zatoki żerować na trawie morskiej, a szkoły nurkowania z Protaras i Ayia Napy wciąż je tu filmują. Wystarczą maska i fajka."
+          ],
+          "chips": [
+            "Snorkeling",
+            "Żółw zielony"
+          ]
+        },
+        "konnos": {
+          "k": "Między Protaras a przylądkiem Greco. Żółwie w wodzie",
+          "p": [
+            "Szukaj ich przy trawie morskiej, obok małej skalistej plaży sąsiadującej z główną. Jeden z przewodników po snorkelingu opisuje łodzie wycieczkowe, z których karmi się tu żółwie. Od marca 2026 roku jest to nielegalne, więc odmów, jeśli ktoś proponuje taki rejs."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "agios-georgios": {
+          "k": "Na północ od Coral Bay. Żółwie w wodzie",
+          "p": [
+            "Mały port rybacki pod kościołem, z przejrzystą wodą o głębokości od 3 do 6 metrów. Autor jednego z przewodników po snorkelingu widział tu żółwie podczas wszystkich czterech wizyt."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "museum": {
+          "k": "Wioska Ineia, nad wybrzeżem Akamas",
+          "p": [
+            "Pierwsze muzeum żółwi na Cyprze, otwarte od czerwca 2023 roku: pancerze różnych gatunków, modele, filmy i gry o żółwiach z plaż Lara i Toxeftra. Jest czynne od poniedziałku do soboty; godziny zmieniają się w zależności od pory roku i podajemy je na naszej stronie."
+          ],
+          "chips": [
+            "Pod dachem",
+            "Dobre dla dzieci"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Czego nie wolno",
+          "ul": [
+            "Lara i Toxeftra, od 1 czerwca do 30 września: żadnych parasoli, leżaków ani namiotów i nikogo na plaży od godziny przed zachodem słońca do godziny po świcie. Legalnego nocnego oglądania żółwi więc tam nie ma, cokolwiek mówi reklama.",
+            "Limni, od 15 maja do 30 września: żadnych leżaków, parasoli, namiotów ani przyczep kempingowych.",
+            "Morze od Polis do Gialii, od 15 maja do 30 września: żadnych łodzi motorowych tam, gdzie woda ma mniej niż 10 metrów głębokości.",
+            "Wszędzie i przez cały rok: nie wolno nękać ani karmić żółwi, dotykać gniazd, klatek ani tabliczek. Na plażach lęgowych Lara, Toxeftra i od Polis do Gialii nie wolno też wjeżdżać samochodem."
+          ]
+        },
+        {
+          "h": "Jeśli spotkasz żółwia",
+          "ul": [
+            "W morzu: trzymaj się co najmniej 10 metrów od niego. Nie goń go, nie dotykaj i nie karm.",
+            "Na piasku: odsuń się, zachowaj ciszę, nie używaj latarki ani lampy błyskowej. Spłoszona samica wraca do wody, nie złożywszy jaj.",
+            "Młody żółwik: nie podnoś go, nie oświetlaj mu drogi i nie stawaj przed nim.",
+            "Gniazdo: trzymaj się 2 metry od niego i nie ruszaj klatki.",
+            "Ranny lub martwy żółw: zadzwoń do biura rybołówstwa. Pafos +357 26 821680, Limassol +357 25 306800, Larnaka +357 24 304294, dystrykt Famagusta (Ayia Napa, Protaras) +357 23 834172. Telefony odbierają w dni powszednie od 7:30 do 15:00."
+          ]
+        },
+        {
+          "h": "Żółw, którego możesz śledzić z domu",
+          "p": [
+            "24 czerwca 2026 roku dwa żółwie w Lara dostały nadajniki satelitarne: karetta o imieniu Lara i żółw zielony o imieniu Andrea. Do grudnia Lara przepłynęła ponad 3000 km i spędziła trzy miesiące w lagunie koło Dżerby w Tunezji. Jej trasę publikuje organizacja ochrony przyrody MedTRACS."
+          ]
+        }
+      ],
+      "photosText": "Lara w czerwcu i młode żółwiki na tej samej plaży w sierpniu, dwa żółwie zielone sfilmowane przez nurków w Green Bay i mapa podróży żółwia z nadajnikiem do Tunezji.",
+      "posts": {
+        "DZMtSlig7qj": "Zatoka Lara na początku sezonu lęgowego, czerwiec 2026.",
+        "C-92h5KtPXe": "Młode żółwiki na piasku w Lara, sierpień 2024.",
+        "De4k948I5Hs": "Żółw wypływa zaczerpnąć powietrza w Green Bay, Protaras.",
+        "DPoq5YTiJVA": "Żółw żeruje na trawie morskiej w Green Bay.",
+        "DhDzMgahp11": "Trasa żółwicy Lara z nadajnikiem, od zespołu, który ją bada."
+      },
+      "faq": [
+        {
+          "q": "Czy na Cyprze można oglądać, jak żółwie składają jaja?",
+          "a": "Nie na plażach Lara i Toxeftra: od czerwca do września nikt nie może tam przebywać od godziny przed zachodem słońca do godziny po świcie. Na innych plażach też nie znaleźliśmy oficjalnych nocnych wycieczek. Za dnia można zobaczyć klatki nad gniazdami."
+        },
+        {
+          "q": "Kiedy na Cyprze wykluwają się żółwie?",
+          "a": "Od końca czerwca do września, około siedmiu tygodni po złożeniu jaj. Najbardziej prawdopodobny miesiąc to sierpień, ale konkretnego dnia nikt ci nie poda."
+        },
+        {
+          "q": "Gdzie na Cyprze można pływać z żółwiami?",
+          "a": "Najczęściej wymienia się Green Bay i Konnos koło Protaras oraz port w Agios Georgios na północ od Coral Bay. Trzymaj się co najmniej 10 metrów od żółwia. Spotkania nikt nie zagwarantuje."
+        },
+        {
+          "q": "Czy koło Ayia Napy jest plaża żółwi?",
+          "a": "Nie znaleźliśmy tam plaży lęgowej, którą dałoby się potwierdzić. Żółwie w tej okolicy pływają, przede wszystkim w Green Bay, ale gniazda są na zachodnim wybrzeżu, nad zatoką Chrysochou, koło Limassolu i koło Larnaki."
+        },
+        {
+          "q": "Czy można odwiedzić szpital dla żółwi?",
+          "a": "Ośrodek ratunkowy w Meneou koło Larnaki należy do Departamentu Rybołówstwa i nie znaleźliśmy dla niego godzin zwiedzania. Dla odwiedzających otwarte jest muzeum żółwi w wiosce Ineia."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Meeresschildkröten",
+      "h1": "Meeresschildkröten auf Zypern: wo sie nisten und wo man sie sieht",
+      "seoTitle": "Schildkröten auf Zypern: Niststrände und wo man sie sieht",
+      "desc": "Alle Niststrände von Schildkröten in der Republik Zypern, die Buchten, in denen sie ufernah schwimmen, wann die Jungen schlüpfen und welche Regeln gelten.",
+      "kicker": "Niststrände, die besten Buchten zum Schnorcheln und die Regeln",
+      "lead": "Jeden Sommer legen zwei Arten von Meeresschildkröten an den Stränden Zyperns ihre Eier ab: die Unechte Karettschildkröte und die Grüne Meeresschildkröte. Hier stehen die Strände, an denen Nester gezählt werden, die Buchten, in denen man einer Schildkröte im Wasser begegnen kann, und was erlaubt ist. Kurz gesagt: nicht nachts am Strand auf sie warten, sondern tagsüber im Meer nach ihnen Ausschau halten.",
+      "facts": [
+        {
+          "k": "Arten",
+          "v": "Unechte Karettschildkröte und Grüne Meeresschildkröte"
+        },
+        {
+          "k": "Eiablage",
+          "v": "Mitte Mai bis Ende August, nachts"
+        },
+        {
+          "k": "Schlüpfzeit",
+          "v": "Ende Juni bis September"
+        },
+        {
+          "k": "Die meisten Nester",
+          "v": "Bucht von Chrysochou bei Polis, danach die Westküste"
+        },
+        {
+          "k": "Gezählte Nester",
+          "v": "Mehr als 2.300 im Jahr 2023, etwa 300 im Jahr 1978"
+        },
+        {
+          "k": "Beste Chance auf eine Begegnung",
+          "v": "Tagsüber im Meer, Juni bis Oktober"
+        },
+        {
+          "k": "Strafe für Bedrängen oder Füttern",
+          "v": "Bis zu 20.000 € oder ein Jahr Haft"
+        }
+      ],
+      "body": [
+        {
+          "h": "Zwei Arten, zwei Küsten",
+          "p": [
+            "Die Unechte Karettschildkröte ist hier die häufigere. Sie hat einen rötlich braunen Panzer von etwa 70 cm Länge und einen großen Kopf und nistet vor allem an der Bucht von Chrysochou, von Polis bis Gialia. Die Grüne Meeresschildkröte wird größer, bis zu etwa einem Meter, und frisst Seegras. Im Mittelmeer pflanzt sie sich fast nur auf Zypern und in der Türkei fort, und in der Republik kommt sie vor allem an zwei Strände: Lara und Toxeftra.",
+            "Das Weibchen kommt nachts an Land, gräbt eine Grube in den Sand und legt seine Eier hinein: etwa 80 sind es bei der Unechten Karettschildkröte, etwa 120 bei der Grünen Meeresschildkröte. Das macht es drei- oder viermal in einem Sommer, dann setzt es ein oder zwei Jahre aus. Die Eier liegen etwa sieben Wochen im warmen Sand. Die Temperatur entscheidet über das Geschlecht: Über etwa 29 °C sind die meisten Jungtiere weiblich.",
+            "Von tausend Jungtieren werden ein oder zwei erwachsen. Deshalb wird jedes Nest gezählt."
+          ]
+        },
+        {
+          "h": "Fast fünfzig Jahre Schutz für die Nester",
+          "p": [
+            "Bei Untersuchungen in den Jahren 1976 und 1977 wurden die wichtigsten Strände gefunden, und 1978 begann die Fischereibehörde in Lara mit einem Schutzprojekt. Damals zerstörten Füchse etwa 80 % der Nester. Heute bleiben die meisten Nester, wo sie sind, unter einem Käfig aus Aluminium: Die Jungtiere kommen heraus, ein Fuchs kommt nicht hinein.",
+            "Der Schutz wirkt. 1978 gab es etwa 300 Nester, 2017 etwa 1.100 und 2023 mehr als 2.300. Eine neuere landesweite Zählung haben wir nicht gefunden."
+          ]
+        },
+        {
+          "h": "Das Jahr der Schildkröten",
+          "dl": [
+            {
+              "t": "Mitte Mai",
+              "d": "die ersten Nester, meist rund um Polis"
+            },
+            {
+              "t": "Juni und Juli",
+              "d": "Nacht für Nacht kommen Weibchen an Land; Ende Juni schlüpfen die ersten Jungtiere"
+            },
+            {
+              "t": "Ende Juli und August",
+              "d": "Eiablage und Schlüpfen zur selben Zeit"
+            },
+            {
+              "t": "September",
+              "d": "in den letzten Nestern schlüpfen die Jungtiere"
+            },
+            {
+              "t": "Oktober bis April",
+              "d": "keine Nester, aber im Meer sind weiterhin Schildkröten unterwegs"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Wo Schildkröten nisten und wo sie schwimmen",
+      "itemsP": "Zuerst die Niststrände, von der Akamas-Küste herum bis Larnaka. Dann die Buchten, in denen Schildkröten oft nah am Ufer schwimmen, und ein Museum. Auch in anderen Dörfern gibt es ab und zu ein Nest, aber an diesen Orten ist es jedes Jahr so.",
+      "items": {
+        "lara": {
+          "k": "Akamas-Küste. Hier nisten beide Arten",
+          "p": [
+            "Der bekannteste Schildkrötenstrand der Insel, seit 1989 geschützt. Tagsüber darf man auf dem Sand laufen und sieht die Käfige über den Nestern. Am Strand steht eine Schildkrötenstation, offizielle Besuchszeiten haben wir für sie aber nicht gefunden.",
+            "Von Juni bis September muss man den Strand eine Stunde vor Sonnenuntergang verlassen."
+          ],
+          "chips": [
+            "Jedes Jahr Nester",
+            "Beide Arten"
+          ]
+        },
+        "toxeftra": {
+          "k": "Akamas-Küste, auf dem Weg nach Lara. Vor allem Grüne Meeresschildkröten",
+          "p": [
+            "Die südliche Hälfte desselben Schutzgebiets: wild, weit und völlig unbebaut. Zusammen mit Lara ist das der wichtigste Brutplatz der Grünen Meeresschildkröte auf Zypern. Es gelten dieselben Regeln."
+          ],
+          "chips": [
+            "Jedes Jahr Nester",
+            "Grüne Meeresschildkröte"
+          ]
+        },
+        "limni": {
+          "n": "Limni Beach",
+          "k": "Am alten Bergwerkspier östlich von Polis. Unechte Karettschildkröten",
+          "p": [
+            "Seit 2026 hat dieser Strand einen eigenen Artikel im Gesetz: keine Liegen, Sonnenschirme, Zelte oder Wohnwagen vom 15. Mai bis 30. September. Zum Schwimmen darf man weiterhin kommen. Der Pier ist seit August 2025 abgezäunt, nachdem ihn ein Sturm beschädigt hat."
+          ],
+          "chips": [
+            "Jedes Jahr Nester",
+            "Unechte Karettschildkröte"
+          ]
+        },
+        "polis": {
+          "n": "Strände von Polis und Latchi",
+          "k": "Bucht von Chrysochou. Unechte Karettschildkröten",
+          "p": [
+            "An der Bucht von Chrysochou gibt es mehr Nester als irgendwo sonst auf der Insel. Die ersten des Jahres 2025 wurden Mitte Mai in Polis gefunden. Das sind ganz normale Strände mit Liegen und Badegästen, also aufpassen, wo man sein Handtuch hinlegt: Ein Nest ist mit einem Käfig oder einem Schild markiert."
+          ],
+          "chips": [
+            "Jedes Jahr Nester",
+            "Unechte Karettschildkröte"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia und Argaka",
+          "k": "Bucht von Chrysochou, an der Straße nach Pomos. Unechte Karettschildkröten",
+          "p": [
+            "Zwei Dorfstrände, an denen es jedes Jahr Nester gibt. Wenn in einem Nest die Jungen geschlüpft sind, öffnet das Schutzteam es am Nachmittag, um stecken gebliebene Jungtiere zu befreien. Im Juli 2023 schrieb die Cyprus Mail, dass Spaziergänger, die zufällig vorbeikommen, dabei zusehen können. Versprechen kann einem das niemand."
+          ],
+          "chips": [
+            "Jedes Jahr Nester",
+            "Unechte Karettschildkröte"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion und Avdimou",
+          "k": "Strände der britischen Basen bei Limassol",
+          "p": [
+            "Die Basen suchen diese Strände und die Buchten von Akrotiri und Paramali nach Nestern ab. An der Lady's Mile sind es meist nur sieben oder acht im Jahr. An allen Stränden der Basen zusammen waren es 2022–2025 nach deren eigenen Angaben zwischen etwa 170 und 300 im Jahr.",
+            "Hunde, Zelten, Feuer, Autos und nachts helles Licht sind hier verboten."
+          ],
+          "chips": [
+            "Jedes Jahr einige Nester"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia und Kiti",
+          "k": "Südlich von Larnaka. Unechte Karettschildkröten",
+          "p": [
+            "Bei Larnaka nisten die Schildkröten am Ufer rund um den Leuchtturm von Pervolia und bei Kiti. Bis August 2020 waren hier mehr als 50 Nester gezählt worden, und im August 2026 wurden in Pervolia Jungtiere auf ihrem Weg ins Meer gefilmt."
+          ],
+          "chips": [
+            "Jedes Jahr Nester",
+            "Unechte Karettschildkröte"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Schildkröten im Wasser",
+          "p": [
+            "Der bekannteste Ort, um einer Grünen Meeresschildkröte zu begegnen. Die Tiere kommen zum Fressen ins Seegras der Bucht, und die Tauchschulen aus Protaras und Ayia Napa filmen sie hier immer wieder. Taucherbrille und Schnorchel reichen."
+          ],
+          "chips": [
+            "Schnorcheln",
+            "Grüne Meeresschildkröte"
+          ]
+        },
+        "konnos": {
+          "k": "Zwischen Protaras und Kap Greco. Schildkröten im Wasser",
+          "p": [
+            "Am besten beim Seegras suchen, vor dem kleinen felsigen Strand neben dem Hauptstrand. Ein Schnorchelführer beschreibt Ausflugsboote, die hier Schildkröten füttern. Das ist seit März 2026 verboten, also jeden Ausflug ablehnen, der so etwas anbietet."
+          ],
+          "chips": [
+            "Schnorcheln"
+          ]
+        },
+        "agios-georgios": {
+          "k": "Nördlich der Coral Bay. Schildkröten im Wasser",
+          "p": [
+            "Ein kleiner Fischerhafen unterhalb einer Kirche, mit klarem, 3 bis 6 Meter tiefem Wasser. Der Autor eines Schnorchelführers hat hier bei allen vier Besuchen Schildkröten gesehen."
+          ],
+          "chips": [
+            "Schnorcheln"
+          ]
+        },
+        "museum": {
+          "k": "Dorf Ineia, oberhalb der Akamas-Küste",
+          "p": [
+            "Das erste Schildkrötenmuseum Zyperns, geöffnet seit Juni 2023: Panzer verschiedener Arten, Modelle, Filme und Spiele rund um die Schildkröten von Lara und Toxeftra. Es ist von Montag bis Samstag geöffnet; die Zeiten wechseln mit der Saison und stehen auf unserer Seite."
+          ],
+          "chips": [
+            "Drinnen",
+            "Gut mit Kindern"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Was nicht erlaubt ist",
+          "ul": [
+            "Lara und Toxeftra, 1. Juni bis 30. September: keine Sonnenschirme, Liegen oder Zelte, und von einer Stunde vor Sonnenuntergang bis eine Stunde nach der Morgendämmerung darf niemand am Strand sein. Eine legale Nachtbeobachtung gibt es dort also nicht, egal was eine Anzeige verspricht.",
+            "Limni, 15. Mai bis 30. September: keine Liegen, Sonnenschirme, Zelte oder Wohnwagen.",
+            "Das Meer von Polis bis Gialia, 15. Mai bis 30. September: keine Motorboote, wo das Wasser weniger als 10 Meter tief ist.",
+            "Überall, das ganze Jahr: Schildkröten nicht bedrängen oder füttern, Nester, Käfige und Schilder nicht anfassen. An den Niststränden von Lara, Toxeftra und Polis–Gialia sind auch Autos verboten."
+          ]
+        },
+        {
+          "h": "Wenn man einer Schildkröte begegnet",
+          "ul": [
+            "Im Meer: mindestens 10 Meter Abstand halten. Nicht verfolgen, nicht anfassen, nicht füttern.",
+            "Am Strand: auf Abstand bleiben, leise sein, keine Taschenlampe und kein Blitz. Ein erschrecktes Weibchen kehrt ins Wasser zurück, ohne Eier zu legen.",
+            "Ein Jungtier: nicht hochheben, ihm nicht den Weg ausleuchten und sich nicht davorstellen.",
+            "Ein Nest: 2 Meter Abstand halten und den Käfig in Ruhe lassen.",
+            "Eine verletzte oder tote Schildkröte: das Fischereiamt anrufen. Paphos +357 26 821680, Limassol +357 25 306800, Larnaka +357 24 304294, Bezirk Famagusta (Ayia Napa, Protaras) +357 23 834172. Die Ämter sind werktags von 7:30 bis 15:00 Uhr erreichbar."
+          ]
+        },
+        {
+          "h": "Eine Schildkröte, der man von zu Hause aus folgen kann",
+          "p": [
+            "Am 24. Juni 2026 bekamen in Lara zwei Schildkröten Satellitensender: eine Unechte Karettschildkröte namens Lara und eine Grüne Meeresschildkröte namens Andrea. Bis Dezember war Lara mehr als 3.000 km geschwommen und hatte drei Monate in einer Lagune bei Djerba in Tunesien verbracht. Die Naturschutzgruppe MedTRACS veröffentlicht ihre Route."
+          ]
+        }
+      ],
+      "photosText": "Lara im Juni und Jungtiere dort im August, zwei Grüne Meeresschildkröten in der Green Bay, von Tauchern gefilmt, und die Karte mit der Reise einer Schildkröte mit Sender nach Tunesien.",
+      "posts": {
+        "DZMtSlig7qj": "Die Lara-Bucht zu Beginn der Nistzeit, Juni 2026.",
+        "C-92h5KtPXe": "Jungtiere auf dem Sand in Lara, August 2024.",
+        "De4k948I5Hs": "Eine Schildkröte taucht in der Green Bay in Protaras zum Atmen auf.",
+        "DPoq5YTiJVA": "Eine Schildkröte frisst Seegras in der Green Bay.",
+        "DhDzMgahp11": "Die Route der Schildkröte Lara mit dem Sender, von der Gruppe, die sie erforscht."
+      },
+      "faq": [
+        {
+          "q": "Kann man auf Zypern Schildkröten bei der Eiablage beobachten?",
+          "a": "Nicht in Lara und Toxeftra: Von Juni bis September darf dort von einer Stunde vor Sonnenuntergang bis eine Stunde nach der Morgendämmerung niemand am Strand sein. Auch für andere Strände haben wir keine offiziellen Nachtführungen gefunden. Tagsüber sieht man die Käfige über den Nestern."
+        },
+        {
+          "q": "Wann schlüpfen auf Zypern die Schildkröten?",
+          "a": "Von Ende Juni bis September, etwa sieben Wochen nach der Eiablage. Am wahrscheinlichsten ist es im August, aber den genauen Tag kann niemand vorhersagen."
+        },
+        {
+          "q": "Wo kann man auf Zypern mit Schildkröten schwimmen?",
+          "a": "Am häufigsten genannt werden die Green Bay und Konnos bei Protaras und der Hafen von Agios Georgios nördlich der Coral Bay. Mindestens 10 Meter Abstand zur Schildkröte halten. Eine Garantie gibt es nie."
+        },
+        {
+          "q": "Gibt es bei Ayia Napa einen Schildkrötenstrand?",
+          "a": "Keinen Niststrand, den wir bestätigen konnten. Schildkröten schwimmen dort, vor allem in der Green Bay, aber die Nester liegen an der Westküste, an der Bucht von Chrysochou, bei Limassol und bei Larnaka."
+        },
+        {
+          "q": "Kann man das Schildkrötenkrankenhaus besuchen?",
+          "a": "Die Rettungsstation in Meneou bei Larnaka gehört zur Fischereibehörde, und Besuchszeiten haben wir für sie nicht gefunden. Für Besucher offen ist das Schildkrötenmuseum in Ineia."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Havssköldpaddor",
+      "h1": "Havssköldpaddor på Cypern: var de lägger ägg och var du kan se dem",
+      "seoTitle": "Havssköldpaddor på Cypern: stränder och var du ser dem",
+      "desc": "Alla stränder i Republiken Cypern där sköldpaddor lägger ägg, vikarna där de simmar nära land, när äggen kläcks och reglerna med böterna.",
+      "kicker": "Stränderna med bon, de bästa vikarna att snorkla i och reglerna",
+      "lead": "Varje sommar lägger två sorters havssköldpaddor ägg på Cyperns stränder: oäkta karettsköldpadda och grön havssköldpadda. Här är stränderna där bona räknas, vikarna där du kan möta en sköldpadda i vattnet och vad som är tillåtet. Kort sagt: vänta inte på dem på sanden om natten, leta efter dem i havet på dagen.",
+      "facts": [
+        {
+          "k": "Arter",
+          "v": "Oäkta karettsköldpadda och grön havssköldpadda"
+        },
+        {
+          "k": "Äggläggning",
+          "v": "Mitten av maj till slutet av augusti, på natten"
+        },
+        {
+          "k": "Kläckning",
+          "v": "Från slutet av juni till september"
+        },
+        {
+          "k": "Flest bon",
+          "v": "Chrysochoubukten vid Polis, därefter västkusten"
+        },
+        {
+          "k": "Räknade bon",
+          "v": "Fler än 2 300 år 2023, omkring 300 år 1978"
+        },
+        {
+          "k": "Bästa chansen att se en",
+          "v": "I havet på dagen, juni till oktober"
+        },
+        {
+          "k": "Straff för att störa eller mata",
+          "v": "Upp till 20 000 € eller ett års fängelse"
+        }
+      ],
+      "body": [
+        {
+          "h": "Två sorters sköldpaddor, två kuster",
+          "p": [
+            "Den oäkta karettsköldpaddan är den vanliga här. Den har ett rödbrunt skal på ungefär 70 cm och ett stort huvud, och den lägger ägg främst längs Chrysochoubukten, från Polis till Gialia. Den gröna havssköldpaddan är större, upp till ungefär en meter, och betar sjögräs. I Medelhavet förökar den sig nästan bara på Cypern och i Turkiet, och i republiken kommer den främst till två stränder: Lara och Toxeftra.",
+            "Honan går i land på natten, gräver en grop i sanden och lämnar ungefär 80 ägg om hon är en oäkta karettsköldpadda och ungefär 120 om hon är en grön havssköldpadda. Det gör hon tre eller fyra gånger under en sommar, och sedan hoppar hon över ett år eller två. Äggen ligger i den varma sanden i ungefär sju veckor. Temperaturen avgör könet: över ungefär 29 °C blir de flesta ungarna honor.",
+            "Av tusen ungar är det en eller två som lever tills de är vuxna. Därför räknas varje bo."
+          ]
+        },
+        {
+          "h": "Bona har vaktats i nästan femtio år",
+          "p": [
+            "Inventeringar 1976 och 1977 visade vilka stränder som var viktigast, och 1978 startade fiskeriavdelningen ett skyddsprojekt vid Lara. På den tiden förstörde rävar ungefär 80 % av bona. I dag får de flesta bon ligga kvar där de är, under en bur av aluminium: ungarna kommer ut, men räven kommer inte in.",
+            "Det fungerar. 1978 fanns det omkring 300 bon, 2017 omkring 1 100 och 2023 fler än 2 300. Det är den senaste räkningen för hela landet som vi har hittat."
+          ]
+        },
+        {
+          "h": "Sköldpaddornas år",
+          "dl": [
+            {
+              "t": "Mitten av maj",
+              "d": "de första bona, oftast kring Polis"
+            },
+            {
+              "t": "Juni och juli",
+              "d": "honorna går i land natt efter natt; de första äggen kläcks i slutet av juni"
+            },
+            {
+              "t": "Slutet av juli och augusti",
+              "d": "äggläggning och kläckning på samma gång"
+            },
+            {
+              "t": "September",
+              "d": "de sista bona kläcks"
+            },
+            {
+              "t": "Oktober till april",
+              "d": "inga bon, men det finns fortfarande sköldpaddor i havet"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Var sköldpaddorna lägger ägg och var de simmar",
+      "itemsP": "Först stränderna där de lägger ägg, från Akamaskusten runt till Larnaca. Sedan vikarna där sköldpaddor ofta simmar nära land, och ett museum. Andra byar får också ett bo då och då; de här är platserna där det händer varje år.",
+      "items": {
+        "lara": {
+          "k": "Akamaskusten. Båda arterna lägger ägg här",
+          "p": [
+            "Öns mest kända sköldpaddsstrand, skyddad sedan 1989. På dagen kan du gå på sanden och se burarna över bona. Det finns en sköldpaddsstation på stranden, men vi hittade inga officiella besökstider för den.",
+            "Från juni till september måste du gå därifrån en timme före solnedgången."
+          ],
+          "chips": [
+            "Bon varje år",
+            "Båda arterna"
+          ]
+        },
+        "toxeftra": {
+          "k": "Akamaskusten, på vägen till Lara. Mest gröna havssköldpaddor",
+          "p": [
+            "Den södra halvan av samma skyddade område: vild, bred och helt utan bebyggelse. Tillsammans med Lara är den här stranden den gröna havssköldpaddans viktigaste häckningsplats på Cypern. Samma regler gäller."
+          ],
+          "chips": [
+            "Bon varje år",
+            "Grön havssköldpadda"
+          ]
+        },
+        "limni": {
+          "n": "Limni Beach",
+          "k": "Vid den gamla gruvpiren öster om Polis. Oäkta karettsköldpaddor",
+          "p": [
+            "Sedan 2026 har den här stranden en egen paragraf i lagen: inga solstolar, parasoll, tält eller husvagnar från 15 maj till 30 september. Du kan fortfarande komma hit och bada. Piren har varit avstängslad sedan augusti 2025, efter att en storm skadat den."
+          ],
+          "chips": [
+            "Bon varje år",
+            "Oäkta karettsköldpadda"
+          ]
+        },
+        "polis": {
+          "n": "Stränderna i Polis och Latchi",
+          "k": "Chrysochoubukten. Oäkta karettsköldpaddor",
+          "p": [
+            "Chrysochoubukten har fler bon än någon annan del av ön. De första 2025 hittades i Polis i mitten av maj. Det här är vanliga stränder med solstolar och badgäster, så se efter var du lägger handduken: ett bo är märkt med en bur eller en skylt."
+          ],
+          "chips": [
+            "Bon varje år",
+            "Oäkta karettsköldpadda"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia och Argaka",
+          "k": "Chrysochoubukten, på vägen mot Pomos. Oäkta karettsköldpaddor",
+          "p": [
+            "Två bystränder med bon varje år. När ett bo har kläckts öppnar skyddsteamet det på eftermiddagen för att få ut ungar som har fastnat. I juli 2023 skrev Cyprus Mail att den som råkar gå förbi kan få se det. Ingen kan lova att det blir just den dag du är där."
+          ],
+          "chips": [
+            "Bon varje år",
+            "Oäkta karettsköldpadda"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion och Avdimou",
+          "k": "De brittiska basernas stränder, nära Limassol",
+          "p": [
+            "Baserna letar efter bon på de här stränderna och i vikarna vid Akrotiri och Paramali. På Lady's Mile blir det oftast bara sju eller åtta om året. Alla basernas stränder tillsammans hade mellan ungefär 170 och 300 om året 2022–2025, enligt basernas egna siffror.",
+            "Hundar, camping, eldar, bilar och starkt ljus på natten är förbjudna här."
+          ],
+          "chips": [
+            "Några bon varje år"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia och Kiti",
+          "k": "Söder om Larnaca. Oäkta karettsköldpaddor",
+          "p": [
+            "Nära Larnaca är det på kusten kring fyren i Pervolia och Kiti som sköldpaddorna lägger ägg. Fler än 50 bon hade räknats här fram till augusti 2020, och i augusti 2026 filmades ungar i Pervolia på väg mot havet."
+          ],
+          "chips": [
+            "Bon varje år",
+            "Oäkta karettsköldpadda"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Sköldpaddor i vattnet",
+          "p": [
+            "Det mest kända stället för att möta en grön havssköldpadda. De kommer till sjögräset i viken för att äta, och dykskolorna i Protaras och Ayia Napa filmar dem här gång på gång. Cyklop och snorkel räcker."
+          ],
+          "chips": [
+            "Snorkling",
+            "Grön havssköldpadda"
+          ]
+        },
+        "konnos": {
+          "k": "Mellan Protaras och Kap Greco. Sköldpaddor i vattnet",
+          "p": [
+            "Titta vid sjögräset utanför den lilla klippiga stranden bredvid huvudstranden. En snorkelguide beskriver turbåtar som matar sköldpaddor här. Det är olagligt sedan mars 2026, så tacka nej till alla turer som erbjuder det."
+          ],
+          "chips": [
+            "Snorkling"
+          ]
+        },
+        "agios-georgios": {
+          "k": "Norr om Coral Bay. Sköldpaddor i vattnet",
+          "p": [
+            "En liten fiskehamn nedanför en kyrka, med klart vatten som är 3 till 6 meter djupt. Författaren till en snorkelguide såg sköldpaddor här vid alla sina fyra besök."
+          ],
+          "chips": [
+            "Snorkling"
+          ]
+        },
+        "museum": {
+          "k": "Byn Ineia, ovanför Akamaskusten",
+          "p": [
+            "Cyperns första sköldpaddsmuseum, öppet sedan juni 2023: skal från olika arter, modeller, filmer och spel om sköldpaddorna vid Lara och Toxeftra. Det har öppet måndag till lördag. Tiderna ändras med säsongen och står på vår sida."
+          ],
+          "chips": [
+            "Inomhus",
+            "Bra med barn"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Vad som inte är tillåtet",
+          "ul": [
+            "Lara och Toxeftra, 1 juni till 30 september: inga parasoll, solstolar eller tält, och ingen får vara på stranden från en timme före solnedgången till en timme efter gryningen. Det finns alltså inget lagligt sätt att titta på sköldpaddor där på natten, vad en annons än säger.",
+            "Limni, 15 maj till 30 september: inga solstolar, parasoll, tält eller husvagnar.",
+            "Havet från Polis till Gialia, 15 maj till 30 september: inga motorbåtar där vattnet är mindre än 10 meter djupt.",
+            "Överallt, hela året: stör eller mata inte sköldpaddor och rör inte bon, burar eller skyltar. På häckningsstränderna Lara, Toxeftra och Polis–Gialia är även bilar förbjudna."
+          ]
+        },
+        {
+          "h": "Om du möter en sköldpadda",
+          "ul": [
+            "I havet: håll minst 10 meters avstånd. Jaga den inte, rör den inte och mata den inte.",
+            "På sanden: stanna på avstånd, var tyst och använd varken ficklampa eller blixt. En skrämd hona går tillbaka till vattnet utan att lägga ägg.",
+            "En unge: lyft inte upp den, lys inte upp vägen för den och ställ dig inte framför den.",
+            "Ett bo: håll 2 meters avstånd och låt buren vara.",
+            "En skadad eller död sköldpadda: ring fiskerikontoret. Pafos +357 26 821680, Limassol +357 25 306800, Larnaca +357 24 304294, distriktet Famagusta (Ayia Napa, Protaras) +357 23 834172. De svarar på vardagar från 7.30 till 15.00."
+          ]
+        },
+        {
+          "h": "En sköldpadda du kan följa hemifrån",
+          "p": [
+            "Den 24 juni 2026 fick två sköldpaddor vid Lara satellitsändare: en oäkta karettsköldpadda som heter Lara och en grön havssköldpadda som heter Andrea. I december hade Lara simmat mer än 3 000 km och tillbringat tre månader i en lagun nära Djerba i Tunisien. Naturskyddsgruppen MedTRACS lägger upp hennes väg."
+          ]
+        }
+      ],
+      "photosText": "Lara i juni och ungar där i augusti, två gröna havssköldpaddor filmade av dykare i Green Bay och kartan över en märkt sköldpaddas resa till Tunisien.",
+      "posts": {
+        "DZMtSlig7qj": "Larabukten i början av äggläggningen, juni 2026.",
+        "C-92h5KtPXe": "Ungar på sanden vid Lara, augusti 2024.",
+        "De4k948I5Hs": "En sköldpadda kommer upp för att andas i Green Bay, Protaras.",
+        "DPoq5YTiJVA": "En sköldpadda äter av sjögräset i Green Bay.",
+        "DhDzMgahp11": "Den märkta sköldpaddan Laras väg, från gruppen som studerar henne."
+      },
+      "faq": [
+        {
+          "q": "Kan jag se sköldpaddor lägga ägg på Cypern?",
+          "a": "Inte vid Lara och Toxeftra: från juni till september får ingen vara på de stränderna från en timme före solnedgången till en timme efter gryningen. Vi hittade inga officiella nattvisningar på andra stränder heller. På dagen kan du se burarna över bona."
+        },
+        {
+          "q": "När kläcks sköldpaddorna på Cypern?",
+          "a": "Från slutet av juni till september, ungefär sju veckor efter att äggen lades. Augusti är den troligaste månaden, men ingen kan säga vilken dag."
+        },
+        {
+          "q": "Var kan jag simma med sköldpaddor på Cypern?",
+          "a": "Green Bay och Konnos nära Protaras och hamnen i Agios Georgios norr om Coral Bay är de platser som nämns oftast. Håll minst 10 meters avstånd till sköldpaddan. Det är aldrig säkert att du får se någon."
+        },
+        {
+          "q": "Finns det en sköldpaddsstrand nära Ayia Napa?",
+          "a": "Ingen strand med bon som vi har kunnat bekräfta. Sköldpaddor simmar där, framför allt i Green Bay, men bona finns på västkusten, i Chrysochoubukten, nära Limassol och nära Larnaca."
+        },
+        {
+          "q": "Kan jag besöka sköldpaddssjukhuset?",
+          "a": "Räddningscentret i Meneou nära Larnaca hör till fiskeriavdelningen, och vi hittade inga besökstider för det. Sköldpaddsmuseet i Ineia är det ställe som är öppet för besökare."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Țestoase marine",
+      "h1": "Țestoasele marine din Cipru: unde cuibăresc și unde le poți vedea",
+      "seoTitle": "Țestoasele marine din Cipru: plaje cu cuiburi, unde le vezi",
+      "desc": "Toate plajele din Republica Cipru unde cuibăresc țestoasele, golfurile unde înoată aproape de mal, când ies puii, ce reguli sunt și ce amenzi riști.",
+      "kicker": "Plajele cu cuiburi, cele mai bune golfuri pentru snorkeling și regulile",
+      "lead": "În fiecare vară, două specii de țestoase marine își depun ouăle pe plajele din Cipru: țestoasa caretta și țestoasa verde. Găsești aici plajele unde se numără cuiburile, golfurile unde poți întâlni o țestoasă în apă și ce ai voie să faci. Pe scurt: nu le aștepta noaptea pe nisip, caută-le ziua în mare.",
+      "facts": [
+        {
+          "k": "Specii",
+          "v": "Țestoasa caretta (Caretta caretta) și țestoasa verde (Chelonia mydas)"
+        },
+        {
+          "k": "Depunerea ouălor",
+          "v": "De la jumătatea lui mai până la sfârșitul lui august, noaptea"
+        },
+        {
+          "k": "Ieșirea puilor",
+          "v": "De la sfârșitul lui iunie până în septembrie"
+        },
+        {
+          "k": "Cele mai multe cuiburi",
+          "v": "Golful Chrysochou, lângă Polis, apoi coasta de vest"
+        },
+        {
+          "k": "Cuiburi numărate",
+          "v": "Peste 2.300 în 2023, circa 300 în 1978"
+        },
+        {
+          "k": "Când ai cele mai mari șanse",
+          "v": "Ziua, în mare, din iunie până în octombrie"
+        },
+        {
+          "k": "Amenda dacă le deranjezi sau le hrănești",
+          "v": "Până la 20.000 € sau un an de închisoare"
+        }
+      ],
+      "body": [
+        {
+          "h": "Două specii, două coaste",
+          "p": [
+            "Țestoasa caretta e cea pe care o întâlnești mai des aici. Are o carapace brun-roșcată de circa 70 cm și un cap mare și cuibărește mai ales de-a lungul golfului Chrysochou, de la Polis la Gialia. Țestoasa verde e mai mare, până pe la un metru, și paște iarbă de mare. În Mediterana se înmulțește aproape numai în Cipru și în Turcia, iar în Republica Cipru vine mai ales pe două plaje: Lara și Toxeftra.",
+            "Femela iese pe mal noaptea, sapă o groapă în nisip și lasă acolo circa 80 de ouă dacă e o caretta sau circa 120 dacă e o țestoasă verde. Face asta de trei sau patru ori într-o vară, apoi sare peste un an sau doi. Ouăle stau în nisipul cald cam șapte săptămâni. Temperatura hotărăște sexul: la peste circa 29 °C, cei mai mulți pui sunt femele.",
+            "Dintr-o mie de pui, unul sau doi ajung adulți. De aceea se numără fiecare cuib."
+          ]
+        },
+        {
+          "h": "Aproape cincizeci de ani de pază la cuiburi",
+          "p": [
+            "Principalele plaje au fost găsite prin cercetări în 1976 și 1977, iar în 1978 Departamentul de Pescuit a pornit la Lara un proiect de protecție. Pe atunci, vulpile distrugeau circa 80% din cuiburi. Astăzi, cele mai multe cuiburi rămân pe loc, sub o cușcă de aluminiu: puii pot ieși, vulpea nu poate intra.",
+            "Metoda dă roade. Erau circa 300 de cuiburi în 1978, circa 1.100 în 2017 și peste 2.300 în 2023, ultima numărătoare națională pe care am găsit-o."
+          ]
+        },
+        {
+          "h": "Anul țestoaselor",
+          "dl": [
+            {
+              "t": "Jumătatea lui mai",
+              "d": "primele cuiburi, de obicei în jurul orașului Polis"
+            },
+            {
+              "t": "Iunie și iulie",
+              "d": "femelele ies pe mal noapte de noapte; din primele ouă ies pui la sfârșitul lui iunie"
+            },
+            {
+              "t": "Sfârșitul lui iulie și august",
+              "d": "unele țestoase încă depun ouă, iar din alte cuiburi ies deja puii"
+            },
+            {
+              "t": "Septembrie",
+              "d": "ies puii din ultimele cuiburi"
+            },
+            {
+              "t": "Din octombrie până în aprilie",
+              "d": "nu sunt cuiburi, dar în mare sunt în continuare țestoase"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Unde cuibăresc și unde înoată țestoasele",
+      "itemsP": "Întâi plajele cu cuiburi, de la coasta Akamas până la Larnaca. Apoi golfurile unde țestoasele înoată des aproape de mal și un muzeu. Din când în când apare câte un cuib și în alte sate; aici sunt locurile unde se întâmplă în fiecare an.",
+      "items": {
+        "lara": {
+          "k": "Coasta Akamas. Aici cuibăresc ambele specii",
+          "p": [
+            "Cea mai cunoscută plajă a țestoaselor de pe insulă, protejată din 1989. Ziua te poți plimba pe nisip și poți vedea cuștile de peste cuiburi. Pe plajă există o stație pentru țestoase, dar nu am găsit un program oficial de vizitare.",
+            "Din iunie până în septembrie trebuie să pleci cu o oră înainte de apus."
+          ],
+          "chips": [
+            "Cuiburi în fiecare an",
+            "Ambele specii"
+          ]
+        },
+        "toxeftra": {
+          "k": "Coasta Akamas, pe drumul spre Lara. Mai ales țestoase verzi",
+          "p": [
+            "Jumătatea de sud a aceleiași rezervații: sălbatică, largă și fără nicio construcție. Împreună cu Lara, e principalul loc din Cipru unde se înmulțește țestoasa verde. Regulile sunt aceleași."
+          ],
+          "chips": [
+            "Cuiburi în fiecare an",
+            "Țestoasa verde"
+          ]
+        },
+        "limni": {
+          "n": "Plaja Limni",
+          "k": "Lângă vechiul debarcader minier de la est de Polis. Țestoase caretta",
+          "p": [
+            "Din 2026, plaja are propriul articol de lege: fără șezlonguri, umbrele, corturi sau rulote între 15 mai și 30 septembrie. La înot poți veni în continuare. Debarcaderul e îngrădit din august 2025, după ce l-a avariat o furtună."
+          ],
+          "chips": [
+            "Cuiburi în fiecare an",
+            "Caretta"
+          ]
+        },
+        "polis": {
+          "n": "Plajele din Polis și Latchi",
+          "k": "Golful Chrysochou. Țestoase caretta",
+          "p": [
+            "Golful Chrysochou are mai multe cuiburi decât orice altă parte a insulei. Primele din 2025 au fost găsite la Polis, la jumătatea lui mai. Sunt plaje obișnuite, cu șezlonguri și oameni la înot, așa că uită-te unde îți întinzi prosopul: cuiburile sunt marcate cu o cușcă sau cu un semn."
+          ],
+          "chips": [
+            "Cuiburi în fiecare an",
+            "Caretta"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia și Argaka",
+          "k": "Golful Chrysochou, pe drumul spre Pomos. Țestoase caretta",
+          "p": [
+            "Două plaje de sat cu cuiburi în fiecare an. După ce puii au ieșit dintr-un cuib, echipa îl deschide după-amiaza, ca să-i elibereze pe cei rămași blocați. În iulie 2023, Cyprus Mail scria că oamenii care se nimeresc pe acolo pot vedea momentul. Nimeni nu-ți poate promite însă ziua aceea."
+          ],
+          "chips": [
+            "Cuiburi în fiecare an",
+            "Caretta"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion și Avdimou",
+          "k": "Plajele bazelor britanice, lângă Limassol",
+          "p": [
+            "Bazele verifică dacă sunt cuiburi pe aceste plaje, în golfulețele de la Akrotiri și la Paramali. La Lady's Mile sunt de obicei doar șapte sau opt pe an. Pe toate plajele bazelor la un loc au fost între circa 170 și 300 pe an în 2022–2025, după cifrele bazelor.",
+            "Aici sunt interzise câinii, campatul, focurile, mașinile și luminile puternice noaptea."
+          ],
+          "chips": [
+            "Câteva cuiburi în fiecare an"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia și Kiti",
+          "k": "La sud de Larnaca. Țestoase caretta",
+          "p": [
+            "Lângă Larnaca, țestoasele cuibăresc pe țărmul din jurul farului din Pervolia și la Kiti. Până în august 2020 se număraseră aici peste 50 de cuiburi, iar în august 2026 au fost filmați la Pervolia pui în drum spre mare."
+          ],
+          "chips": [
+            "Cuiburi în fiecare an",
+            "Caretta"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Țestoase în apă",
+          "p": [
+            "Cel mai cunoscut loc unde poți întâlni o țestoasă verde. Țestoasele vin să se hrănească cu iarba de mare din golf, iar școlile de scufundări din Protaras și Ayia Napa le tot filmează aici. Ai nevoie doar de o mască și un tub."
+          ],
+          "chips": [
+            "Snorkeling",
+            "Țestoasa verde"
+          ]
+        },
+        "konnos": {
+          "k": "Între Protaras și Capul Greco. Țestoase în apă",
+          "p": [
+            "Caută-le lângă iarba de mare de la mica plajă stâncoasă de lângă cea principală. Un ghid de snorkeling descrie bărci cu turiști de pe care se hrănesc țestoasele. Din martie 2026 e ilegal, așa că refuză orice excursie care oferă așa ceva."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "agios-georgios": {
+          "k": "La nord de Coral Bay. Țestoase în apă",
+          "p": [
+            "Un mic port de pescari sub o biserică, cu apă limpede, adâncă de 3 până la 6 metri. Autorul unui ghid de snorkeling a văzut țestoase aici la toate cele patru vizite."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "museum": {
+          "k": "Satul Ineia, deasupra coastei Akamas",
+          "p": [
+            "Primul muzeu al țestoaselor din Cipru, deschis din iunie 2023: carapace de la diferite specii, machete, filme și jocuri despre țestoasele de la Lara și Toxeftra. E deschis de luni până sâmbătă; programul se schimbă după sezon și îl găsești pe pagina noastră."
+          ],
+          "chips": [
+            "În interior",
+            "Bun cu copii"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Ce nu ai voie să faci",
+          "ul": [
+            "Lara și Toxeftra, între 1 iunie și 30 septembrie: fără umbrele, șezlonguri sau corturi și nimeni pe plajă de la o oră înainte de apus până la o oră după ivirea zorilor. Așadar, acolo nu există nicio cale legală să privești țestoasele noaptea, orice ar spune o reclamă.",
+            "Limni, între 15 mai și 30 septembrie: fără șezlonguri, umbrele, corturi sau rulote.",
+            "Marea dintre Polis și Gialia, între 15 mai și 30 septembrie: fără bărci cu motor acolo unde apa are mai puțin de 10 metri adâncime.",
+            "Peste tot, tot anul: nu deranja și nu hrăni țestoasele, nu atinge cuiburile, cuștile sau semnele. Pe plajele cu cuiburi de la Lara, Toxeftra și Polis–Gialia sunt interzise și mașinile."
+          ]
+        },
+        {
+          "h": "Dacă întâlnești o țestoasă",
+          "ul": [
+            "În mare: stai la cel puțin 10 metri. Nu o urmări, nu o atinge și nu o hrăni.",
+            "Pe nisip: stai deoparte, în liniște, fără lanternă și fără bliț. O femelă speriată se întoarce în apă fără să depună ouăle.",
+            "Un pui: nu-l ridica, nu-i lumina drumul și nu te așeza în fața lui.",
+            "Un cuib: păstrează o distanță de 2 metri și nu umbla la cușcă.",
+            "O țestoasă rănită sau moartă: sună la biroul de pescuit. Paphos +357 26 821680, Limassol +357 25 306800, Larnaca +357 24 304294, districtul Famagusta (Ayia Napa, Protaras) +357 23 834172. Răspund în zilele lucrătoare, între 07:30 și 15:00."
+          ]
+        },
+        {
+          "h": "O țestoasă pe care o poți urmări de acasă",
+          "p": [
+            "Pe 24 iunie 2026, două țestoase de la Lara au primit emițătoare urmărite prin satelit: o caretta numită Lara și o țestoasă verde numită Andrea. Până în decembrie, Lara înotase peste 3.000 km și petrecuse trei luni într-o lagună de lângă Djerba, în Tunisia. Organizația de protecție MedTRACS îi publică traseul."
+          ]
+        }
+      ],
+      "photosText": "Lara în iunie și puii de acolo în august, două țestoase verzi filmate de scafandri în Green Bay și harta călătoriei până în Tunisia a unei țestoase cu emițător.",
+      "posts": {
+        "DZMtSlig7qj": "Golful Lara la începutul sezonului de cuibărit, iunie 2026.",
+        "C-92h5KtPXe": "Pui de țestoasă pe nisip, la Lara, august 2024.",
+        "De4k948I5Hs": "O țestoasă iese să respire în Green Bay, Protaras.",
+        "DPoq5YTiJVA": "O țestoasă mănâncă iarbă de mare în Green Bay.",
+        "DhDzMgahp11": "Traseul țestoasei cu emițător Lara, publicat de grupul care o studiază."
+      },
+      "faq": [
+        {
+          "q": "Pot să văd în Cipru cum își depun țestoasele ouăle?",
+          "a": "La Lara și Toxeftra, nu: din iunie până în septembrie nimeni nu are voie pe aceste plaje de la o oră înainte de apus până la o oră după ivirea zorilor. Nici pe alte plaje nu am găsit tururi de noapte oficiale. Ziua poți vedea cuștile de peste cuiburi."
+        },
+        {
+          "q": "Când ies puii de țestoasă în Cipru?",
+          "a": "De la sfârșitul lui iunie până în septembrie, la circa șapte săptămâni după depunerea ouălor. Cele mai mari șanse sunt în august, dar ziua nu ți-o poate spune nimeni."
+        },
+        {
+          "q": "Unde pot înota cu țestoase în Cipru?",
+          "a": "Cel mai des sunt pomenite Green Bay și Konnos, lângă Protaras, și portul Agios Georgios, la nord de Coral Bay. Stai la cel puțin 10 metri de țestoasă. Nu e niciodată garantat că vezi una."
+        },
+        {
+          "q": "Există o plajă a țestoaselor lângă Ayia Napa?",
+          "a": "Nicio plajă cu cuiburi pe care să o putem confirma. Țestoasele înoată acolo, mai ales în Green Bay, dar cuiburile sunt pe coasta de vest, în golful Chrysochou, lângă Limassol și lângă Larnaca."
+        },
+        {
+          "q": "Pot vizita spitalul țestoaselor?",
+          "a": "Centrul de salvare de la Meneou, lângă Larnaca, ține de Departamentul de Pescuit și nu am găsit un program de vizitare. Locul deschis vizitatorilor e muzeul țestoaselor din Ineia."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Tortues marines",
+      "h1": "Tortues marines à Chypre : où elles pondent et où les voir",
+      "seoTitle": "Tortues marines à Chypre : plages de ponte et où les voir",
+      "desc": "Toutes les plages de ponte de la République de Chypre, les baies où les tortues nagent près du bord, la période des éclosions, les règles et les amendes.",
+      "kicker": "Les plages de ponte, les meilleures baies pour le snorkeling et les règles",
+      "lead": "Chaque été, deux espèces de tortues marines pondent sur les plages de Chypre : la caouanne et la tortue verte. Voici les plages où l'on compte les nids, les baies où vous pouvez croiser une tortue dans l'eau, et ce qui est permis. En bref : ne les attendez pas sur le sable la nuit, cherchez-les en mer le jour.",
+      "facts": [
+        {
+          "k": "Espèces",
+          "v": "Caouanne (Caretta caretta) et tortue verte (Chelonia mydas)"
+        },
+        {
+          "k": "Ponte",
+          "v": "De mi-mai à fin août, la nuit"
+        },
+        {
+          "k": "Éclosion",
+          "v": "De fin juin à septembre"
+        },
+        {
+          "k": "Le plus de nids",
+          "v": "La baie de Chrysochou près de Polis, puis la côte ouest"
+        },
+        {
+          "k": "Nids comptés",
+          "v": "Plus de 2 300 en 2023, environ 300 en 1978"
+        },
+        {
+          "k": "Meilleure chance d'en voir une",
+          "v": "En mer, le jour, de juin à octobre"
+        },
+        {
+          "k": "Les harceler ou les nourrir",
+          "v": "Jusqu'à 20 000 € d'amende ou un an de prison"
+        }
+      ],
+      "body": [
+        {
+          "h": "Deux espèces, deux côtes",
+          "p": [
+            "La caouanne est ici la plus courante. Elle a une carapace brun-roux d'environ 70 cm et une grosse tête, et elle pond surtout le long de la baie de Chrysochou, de Polis à Gialia. La tortue verte est plus grande, jusqu'à environ un mètre, et broute les herbiers marins. En Méditerranée, elle ne se reproduit presque qu'à Chypre et en Turquie, et en République de Chypre elle vient surtout sur deux plages : Lara et Toxeftra.",
+            "La femelle sort de l'eau la nuit, creuse un trou dans le sable et y laisse environ 80 œufs si c'est une caouanne, environ 120 si c'est une tortue verte. Elle recommence trois ou quatre fois dans l'été, puis fait une pause d'un an ou deux. Les œufs restent environ sept semaines dans le sable chaud. C'est la température qui décide du sexe : au-dessus de 29 °C environ, la plupart des petits sont des femelles.",
+            "Sur mille bébés tortues, un ou deux arrivent à l'âge adulte. C'est pour cela que chaque nid est compté."
+          ]
+        },
+        {
+          "h": "Près de cinquante ans à garder les nids",
+          "p": [
+            "Des relevés faits en 1976 et 1977 ont permis de repérer les principales plages, et en 1978 le Département des pêches a lancé un projet de protection à Lara. À l'époque, les renards détruisaient environ 80 % des nids. Aujourd'hui, la plupart des nids restent sur place, sous une cage en aluminium : les petits peuvent en sortir, un renard ne peut pas y entrer.",
+            "Et cela marche. Il y avait environ 300 nids en 1978, environ 1 100 en 2017 et plus de 2 300 en 2023, le dernier comptage national que nous ayons trouvé."
+          ]
+        },
+        {
+          "h": "L'année des tortues",
+          "dl": [
+            {
+              "t": "Mi-mai",
+              "d": "les premiers nids, en général autour de Polis"
+            },
+            {
+              "t": "Juin et juillet",
+              "d": "les femelles viennent à terre nuit après nuit ; les premiers œufs éclosent fin juin"
+            },
+            {
+              "t": "Fin juillet et août",
+              "d": "pontes et éclosions en même temps"
+            },
+            {
+              "t": "Septembre",
+              "d": "les derniers nids éclosent"
+            },
+            {
+              "t": "D'octobre à avril",
+              "d": "pas de nids, mais il y a toujours des tortues en mer"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Où les tortues pondent et où elles nagent",
+      "itemsP": "D'abord les plages de ponte, de la côte de l'Akamas jusqu'à Larnaca. Ensuite les baies où les tortues nagent souvent près du bord, et un musée. D'autres villages voient un nid de temps en temps ; ici, cela arrive tous les ans.",
+      "items": {
+        "lara": {
+          "k": "Côte de l'Akamas. Les deux espèces y pondent",
+          "p": [
+            "La plage de tortues la plus connue de l'île, protégée depuis 1989. Le jour, vous pouvez marcher sur le sable et voir les cages posées sur les nids. Il y a une station des tortues sur la plage, mais nous n'avons trouvé aucun horaire de visite officiel.",
+            "De juin à septembre, il faut partir une heure avant le coucher du soleil."
+          ],
+          "chips": [
+            "Nids tous les ans",
+            "Les deux espèces"
+          ]
+        },
+        "toxeftra": {
+          "k": "Côte de l'Akamas, sur la route de Lara. Surtout des tortues vertes",
+          "p": [
+            "La moitié sud de la même réserve : sauvage, large et sans aucune construction. Avec Lara, c'est le principal lieu de reproduction de la tortue verte à Chypre. Les mêmes règles s'appliquent."
+          ],
+          "chips": [
+            "Nids tous les ans",
+            "Tortue verte"
+          ]
+        },
+        "limni": {
+          "n": "Plage de Limni",
+          "k": "Près de l'ancienne jetée minière, à l'est de Polis. Caouannes",
+          "p": [
+            "Depuis 2026, cette plage a son propre article dans la loi : ni transats, ni parasols, ni tentes, ni caravanes du 15 mai au 30 septembre. Vous pouvez toujours venir vous baigner. La jetée est clôturée depuis août 2025, après avoir été abîmée par une tempête."
+          ],
+          "chips": [
+            "Nids tous les ans",
+            "Caouanne"
+          ]
+        },
+        "polis": {
+          "n": "Plages de Polis et de Latchi",
+          "k": "Baie de Chrysochou. Caouannes",
+          "p": [
+            "Aucune autre partie de l'île n'a autant de nids que la baie de Chrysochou. Les premiers de 2025 ont été trouvés à Polis à la mi-mai. Ce sont des plages ordinaires, avec des transats et des baigneurs : regardez donc où vous posez votre serviette. Un nid est signalé par une cage ou un panneau."
+          ],
+          "chips": [
+            "Nids tous les ans",
+            "Caouanne"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia et Argaka",
+          "k": "Baie de Chrysochou, sur la route de Pomos. Caouannes",
+          "p": [
+            "Deux plages de village où il y a des nids tous les ans. Quand un nid a éclos, l'équipe chargée des nids l'ouvre l'après-midi pour libérer les petits restés coincés. En juillet 2023, le Cyprus Mail écrivait que les personnes qui passent par là à ce moment peuvent y assister. Personne ne peut vous promettre que vous tomberez sur le bon jour."
+          ],
+          "chips": [
+            "Nids tous les ans",
+            "Caouanne"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion et Avdimou",
+          "k": "Plages des bases britanniques, près de Limassol",
+          "p": [
+            "Les bases cherchent les nids sur ces plages, dans les criques d'Akrotiri et à Paramali. Lady's Mile n'en a en général que sept ou huit par an. Toutes les plages des bases réunies en comptaient entre 170 et 300 environ par an de 2022 à 2025, selon les chiffres des bases elles-mêmes.",
+            "Les chiens, le camping, les feux, les voitures et les lumières vives la nuit y sont interdits."
+          ],
+          "chips": [
+            "Quelques nids par an"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia et Kiti",
+          "k": "Au sud de Larnaca. Caouannes",
+          "p": [
+            "Près de Larnaca, c'est sur le rivage autour du phare de Pervolia et de Kiti que les tortues pondent. En août 2020, on y avait déjà compté plus de 50 nids, et en août 2026 des bébés tortues ont été filmés à Pervolia en route vers la mer."
+          ],
+          "chips": [
+            "Nids tous les ans",
+            "Caouanne"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Tortues dans l'eau",
+          "p": [
+            "L'endroit le plus connu pour croiser une tortue verte. Elles viennent se nourrir dans les herbiers de la baie, et les écoles de plongée de Protaras et d'Ayia Napa les y filment régulièrement. Un masque et un tuba suffisent."
+          ],
+          "chips": [
+            "Snorkeling",
+            "Tortue verte"
+          ]
+        },
+        "konnos": {
+          "k": "Entre Protaras et le cap Greco. Tortues dans l'eau",
+          "p": [
+            "Cherchez du côté des herbiers, près de la petite plage rocheuse à côté de la principale. Un guide de snorkeling décrit des bateaux d'excursion qui nourrissent les tortues ici. C'est interdit depuis mars 2026 : refusez toute sortie qui le propose."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "agios-georgios": {
+          "k": "Au nord de Coral Bay. Tortues dans l'eau",
+          "p": [
+            "Un petit port de pêche au pied d'une église, avec une eau claire de 3 à 6 mètres de profondeur. L'auteur d'un guide de snorkeling y a vu des tortues à chacune de ses quatre visites."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "museum": {
+          "k": "Village d'Ineia, au-dessus de la côte de l'Akamas",
+          "p": [
+            "Le premier musée des tortues de Chypre, ouvert depuis juin 2023 : des carapaces de plusieurs espèces, des maquettes, des films et des jeux sur les tortues de Lara et de Toxeftra. Il est ouvert du lundi au samedi ; les horaires changent selon la saison et sont sur notre page."
+          ],
+          "chips": [
+            "À l'intérieur",
+            "Adapté aux enfants"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Ce qui est interdit",
+          "ul": [
+            "Lara et Toxeftra, du 1er juin au 30 septembre : ni parasols, ni transats, ni tentes, et personne sur la plage d'une heure avant le coucher du soleil à une heure après l'aube. Aucune observation de nuit n'y est donc légale, quoi qu'en dise une publicité.",
+            "Limni, du 15 mai au 30 septembre : ni transats, ni parasols, ni tentes, ni caravanes.",
+            "La mer de Polis à Gialia, du 15 mai au 30 septembre : pas de bateaux à moteur là où l'eau fait moins de 10 mètres de profondeur.",
+            "Partout et toute l'année : interdit de harceler ou de nourrir les tortues, et de toucher aux nids, aux cages ou aux panneaux. Sur les plages de ponte de Lara, de Toxeftra et de Polis à Gialia, les voitures sont interdites aussi."
+          ]
+        },
+        {
+          "h": "Si vous croisez une tortue",
+          "ul": [
+            "En mer : restez à 10 mètres au moins. Ne la poursuivez pas, ne la touchez pas, ne la nourrissez pas.",
+            "Sur le sable : restez en retrait, sans bruit, sans lampe et sans flash. Une femelle effrayée retourne à l'eau sans pondre.",
+            "Un bébé tortue : ne le prenez pas dans vos mains, n'éclairez pas son chemin et ne vous mettez pas devant lui.",
+            "Un nid : restez à 2 mètres et ne touchez pas à la cage.",
+            "Une tortue blessée ou morte : appelez le bureau des pêches. Paphos +357 26 821680, Limassol +357 25 306800, Larnaca +357 24 304294, district de Famagouste (Ayia Napa, Protaras) +357 23 834172. On vous répond en semaine, de 7 h 30 à 15 h."
+          ]
+        },
+        {
+          "h": "Une tortue à suivre depuis chez vous",
+          "p": [
+            "Le 24 juin 2026, à Lara, deux tortues ont reçu une balise satellite : une caouanne nommée Lara et une tortue verte nommée Andrea. En décembre, Lara avait parcouru plus de 3 000 km à la nage et passé trois mois dans une lagune près de Djerba, en Tunisie. L'association de protection MedTRACS publie son trajet."
+          ]
+        }
+      ],
+      "photosText": "Lara en juin et des bébés tortues au même endroit en août, deux tortues vertes filmées par des plongeurs à Green Bay, et la carte du voyage d'une tortue balisée jusqu'en Tunisie.",
+      "posts": {
+        "DZMtSlig7qj": "La baie de Lara au début de la saison de ponte, en juin 2026.",
+        "C-92h5KtPXe": "Des bébés tortues sur le sable de Lara, en août 2024.",
+        "De4k948I5Hs": "Une tortue remonte respirer à Green Bay, à Protaras.",
+        "DPoq5YTiJVA": "Une tortue se nourrit dans les herbiers de Green Bay.",
+        "DhDzMgahp11": "Le trajet de Lara, la tortue balisée, publié par le groupe qui l'étudie."
+      },
+      "faq": [
+        {
+          "q": "Peut-on voir des tortues pondre à Chypre ?",
+          "a": "Pas à Lara ni à Toxeftra : de juin à septembre, personne n'a le droit d'être sur ces plages d'une heure avant le coucher du soleil à une heure après l'aube. Nous n'avons pas trouvé non plus de visites nocturnes officielles sur d'autres plages. Le jour, vous pouvez voir les cages posées sur les nids."
+        },
+        {
+          "q": "Quand les tortues éclosent-elles à Chypre ?",
+          "a": "De fin juin à septembre, environ sept semaines après la ponte. Août est le mois le plus probable, mais personne ne peut vous dire le jour."
+        },
+        {
+          "q": "Où nager avec des tortues à Chypre ?",
+          "a": "Les endroits les plus souvent cités sont Green Bay et Konnos, près de Protaras, et le port d'Agios Georgios, au nord de Coral Bay. Restez à 10 mètres au moins de la tortue. La rencontre n'est jamais garantie."
+        },
+        {
+          "q": "Y a-t-il une plage de tortues près d'Ayia Napa ?",
+          "a": "Aucune plage de ponte que nous ayons pu confirmer. Des tortues y nagent, surtout à Green Bay, mais les nids sont sur la côte ouest, dans la baie de Chrysochou, près de Limassol et près de Larnaca."
+        },
+        {
+          "q": "Peut-on visiter l'hôpital des tortues ?",
+          "a": "Le centre de soins de Meneou, près de Larnaca, dépend du Département des pêches, et nous n'avons trouvé aucun horaire de visite. Le lieu ouvert au public, c'est le musée des tortues d'Ineia."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Tengeri teknősök",
+      "h1": "Tengeri teknősök Cipruson: hol fészkelnek, és hol láthatók",
+      "seoTitle": "Teknősök Cipruson: fészkelőstrandok, és hol láthatók",
+      "desc": "A Ciprusi Köztársaság összes teknősfészkelő strandja, az öblök, ahol a part közelében úsznak, a kikelés ideje, valamint a szabályok és a bírságok.",
+      "kicker": "Fészkelőstrandok, a legjobb öblök sznorkelezéshez és a szabályok",
+      "lead": "Nyaranta két tengeri teknősfaj rakja le a tojásait Ciprus strandjain: az álcserepes teknős és a levesteknős. Megmutatjuk, mely strandokon számolják a fészkeket, mely öblökben találkozhat teknőssel a vízben, és mit szabad. Röviden: ne éjjel a homokon várjon rájuk, hanem nappal keresse őket a tengerben.",
+      "facts": [
+        {
+          "k": "Fajok",
+          "v": "Álcserepes teknős és levesteknős"
+        },
+        {
+          "k": "Tojásrakás",
+          "v": "Május közepétől augusztus végéig, éjjel"
+        },
+        {
+          "k": "Kikelés",
+          "v": "Június végétől szeptemberig"
+        },
+        {
+          "k": "A legtöbb fészek",
+          "v": "A Chrysochou-öbölben, Polis közelében, utána a nyugati parton"
+        },
+        {
+          "k": "Megszámolt fészkek",
+          "v": "2023-ban több mint 2300, 1978-ban kb. 300"
+        },
+        {
+          "k": "A legjobb esély a találkozásra",
+          "v": "Nappal a tengerben, júniustól októberig"
+        },
+        {
+          "k": "Büntetés zaklatásért vagy etetésért",
+          "v": "Legfeljebb 20 000 € vagy egy év börtön"
+        }
+      ],
+      "body": [
+        {
+          "h": "Két faj, két part",
+          "p": [
+            "Cipruson az álcserepes teknős (Caretta caretta) a gyakoribb. Vörösesbarna páncélja körülbelül 70 cm, a feje nagy, és főleg a Chrysochou-öböl mentén fészkel, Polistól Gialiáig. A levesteknős (Chelonia mydas) nagyobb, akár nagyjából egyméteresre is megnő, és tengerifüvet legel. A Földközi-tengeren szinte csak Cipruson és Törökországban szaporodik, a Ciprusi Köztársaságban pedig főleg két strandra jár: a Larára és a Toxeftrára.",
+            "A nőstény éjjel jön ki a partra, gödröt ás a homokba, és tojásokat rak bele: az álcserepes teknős körülbelül 80-at, a levesteknős körülbelül 120-at. Egy nyáron ezt háromszor-négyszer is megteszi, aztán egy-két évet kihagy. A tojások körülbelül hét hétig fekszenek a meleg homokban. A nemet a hőmérséklet dönti el: nagyjából 29 °C fölött a kikelő kisteknősök többsége nőstény.",
+            "Ezer kisteknősből egy vagy kettő éri meg a felnőttkort. Ezért számít minden fészek."
+          ]
+        },
+        {
+          "h": "Csaknem ötven éve őrzik a fészkeket",
+          "p": [
+            "A legfontosabb strandokat 1976-ban és 1977-ben mérték fel, 1978-ban pedig a Halászati Hivatal védelmi programot indított a Larán. Akkoriban a rókák a fészkek körülbelül 80%-át tönkretették. Ma a legtöbb fészek a helyén marad, alumíniumketrec alatt: a kisteknős ki tud jönni, a róka nem tud bejutni.",
+            "És ez beválik. 1978-ban körülbelül 300 fészek volt, 2017-ben körülbelül 1100, 2023-ban pedig több mint 2300. Ez a legutóbbi országos számlálás, amelyet találtunk."
+          ]
+        },
+        {
+          "h": "A teknősök éve",
+          "dl": [
+            {
+              "t": "Május közepe",
+              "d": "az első fészkek, általában Polis környékén"
+            },
+            {
+              "t": "Június és július",
+              "d": "a nőstények éjszakáról éjszakára kijönnek a partra; június végén kikelnek az első tojások"
+            },
+            {
+              "t": "Július vége és augusztus",
+              "d": "egyszerre zajlik a tojásrakás és a kikelés"
+            },
+            {
+              "t": "Szeptember",
+              "d": "az utolsó fészkekben is kikelnek a kisteknősök"
+            },
+            {
+              "t": "Októbertől áprilisig",
+              "d": "fészek nincs, de a tengerben ilyenkor is vannak teknősök"
+            }
+          ]
+        }
+      ],
+      "itemsH": "Hol fészkelnek, és hol úsznak a teknősök",
+      "itemsP": "Előbb a fészkelőstrandok az Akamas partjától körben Larnacáig. Utánuk az öblök, ahol a teknősök gyakran a part közelében úsznak, és egy múzeum. Időnként más falvaknál is akad egy-egy fészek, ezeken a helyeken viszont minden évben van.",
+      "items": {
+        "lara": {
+          "k": "Az Akamas partja. Mindkét faj fészkel itt",
+          "p": [
+            "A sziget legismertebb teknősstrandja, 1989 óta védett. Nappal sétálhat a homokon, és láthatja a fészkek fölé tett ketreceket. A strandon teknősállomás is van, de hivatalos látogatási időt nem találtunk hozzá.",
+            "Júniustól szeptemberig napnyugta előtt egy órával el kell hagyni a strandot."
+          ],
+          "chips": [
+            "Minden évben fészkelnek",
+            "Mindkét faj"
+          ]
+        },
+        "toxeftra": {
+          "k": "Az Akamas partja, úton a Lara felé. Főleg levesteknősök",
+          "p": [
+            "Ugyanannak a védett területnek a déli fele: vad, széles, és semmi sincs ráépítve. A Larával együtt ez a levesteknős fő szaporodóhelye Cipruson. Ugyanazok a szabályok érvényesek rá."
+          ],
+          "chips": [
+            "Minden évben fészkelnek",
+            "Levesteknős"
+          ]
+        },
+        "limni": {
+          "n": "Limni strandja",
+          "k": "A régi bányászmólónál, Polistól keletre. Álcserepes teknősök",
+          "p": [
+            "2026 óta ennek a strandnak külön cikke van a törvényben: május 15. és szeptember 30. között tilos a napozóágy, a napernyő, a sátor és a lakókocsi. Fürdeni továbbra is szabad. A móló 2025 augusztusa óta el van kerítve, miután egy vihar megrongálta."
+          ],
+          "chips": [
+            "Minden évben fészkelnek",
+            "Álcserepes teknős"
+          ]
+        },
+        "polis": {
+          "n": "Polis és Latchi strandjai",
+          "k": "Chrysochou-öböl. Álcserepes teknősök",
+          "p": [
+            "A Chrysochou-öbölben több fészek van, mint a sziget bármely más részén. 2025-ben az elsőket Polisnál találták, május közepén. Ezek hétköznapi strandok napozóágyakkal és fürdőzőkkel, ezért nézze meg, hová teríti a törölközőjét: a fészket ketrec vagy tábla jelzi."
+          ],
+          "chips": [
+            "Minden évben fészkelnek",
+            "Álcserepes teknős"
+          ]
+        },
+        "gialia": {
+          "n": "Gialia és Argaka",
+          "k": "Chrysochou-öböl, a Pomos felé vezető úton. Álcserepes teknősök",
+          "p": [
+            "Két falusi strand, ahol minden évben vannak fészkek. Amikor egy fészekből már kikeltek a kisteknősök, a teknősvédők délután felbontják, hogy kiszabadítsák azt, amelyik bent rekedt. A Cyprus Mail 2023 júliusában azt írta, hogy aki éppen arra jár, láthatja is. Hogy ez melyik nap lesz, azt senki sem tudja megígérni."
+          ],
+          "chips": [
+            "Minden évben fészkelnek",
+            "Álcserepes teknős"
+          ]
+        },
+        "bases": {
+          "n": "Lady's Mile, Kourion és Avdimou",
+          "k": "A brit támaszpontok strandjai Limassol közelében",
+          "p": [
+            "A támaszpontok munkatársai ezeken a strandokon, valamint Akrotiri és Paramali öbleiben is keresik a fészkeket. A Lady's Mile-on általában csak évi hét-nyolc van. A támaszpontok saját adatai szerint 2022–2025-ben az összes támaszponti strandon együtt évente nagyjából 170 és 300 között volt a fészkek száma.",
+            "Tilos kutyát hozni, kempingezni, tüzet rakni, autóval behajtani és éjjel erős fénnyel világítani."
+          ],
+          "chips": [
+            "Minden évben néhány fészek"
+          ]
+        },
+        "pervolia": {
+          "n": "Pervolia és Kiti",
+          "k": "Larnacától délre. Álcserepes teknősök",
+          "p": [
+            "Larnaca közelében a pervoliai világítótorony és Kiti környékén fészkelnek a teknősök. 2020 augusztusáig több mint 50 fészket számoltak itt össze, 2026 augusztusában pedig Pervoliánál le is filmezték a tenger felé igyekvő kisteknősöket."
+          ],
+          "chips": [
+            "Minden évben fészkelnek",
+            "Álcserepes teknős"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras. Teknősök a vízben",
+          "p": [
+            "A legismertebb hely, ahol levesteknőssel lehet találkozni. Az öböl tengerifüvére járnak táplálkozni, és Protaras és Ayia Napa búváriskolái rendszeresen lefilmezik őket. Elég hozzá egy maszk és egy pipa."
+          ],
+          "chips": [
+            "Sznorkelezés",
+            "Levesteknős"
+          ]
+        },
+        "konnos": {
+          "k": "Protaras és Cape Greko között. Teknősök a vízben",
+          "p": [
+            "A fő strand melletti kis sziklás partnál, a tengerifű közelében keresse őket. Egy sznorkelezős útikalauz kirándulóhajókról ír, amelyek itt teknősöket etetnek. Ez 2026 márciusa óta törvénytelen, ezért ne menjen olyan kirándulásra, ahol ilyet kínálnak."
+          ],
+          "chips": [
+            "Sznorkelezés"
+          ]
+        },
+        "agios-georgios": {
+          "k": "Coral Bay-től északra. Teknősök a vízben",
+          "p": [
+            "Kis halászkikötő egy templom alatt, 3–6 méter mély, tiszta vízzel. Az egyik sznorkelezős útikalauz szerzője négyszer járt itt, és mind a négyszer látott teknőst."
+          ],
+          "chips": [
+            "Sznorkelezés"
+          ]
+        },
+        "museum": {
+          "k": "Ineia falu, az Akamas partja fölött",
+          "p": [
+            "Ciprus első teknősmúzeuma, 2023 júniusa óta van nyitva: különböző fajok páncéljai, modellek, filmek és játékok a Lara és a Toxeftra teknőseiről. Hétfőtől szombatig látogatható; a nyitvatartás évszakonként változik, az oldalunkon megtalálja."
+          ],
+          "chips": [
+            "Fedett helyen",
+            "Gyerekekkel is jó"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Mit nem szabad",
+          "ul": [
+            "Lara és Toxeftra, június 1-től szeptember 30-ig: tilos a napernyő, a napozóágy és a sátor, és napnyugta előtt egy órától hajnal után egy óráig senki sem lehet a strandon. Törvényes éjszakai teknősles tehát itt nincs, bármit ígér is egy hirdetés.",
+            "Limni, május 15-től szeptember 30-ig: tilos a napozóágy, a napernyő, a sátor és a lakókocsi.",
+            "A tenger Polistól Gialiáig, május 15-től szeptember 30-ig: motorcsónakkal tilos ott közlekedni, ahol a víz 10 méternél sekélyebb.",
+            "Mindenhol, egész évben: tilos a teknősöket zaklatni vagy etetni, és tilos a fészkekhez, ketrecekhez, táblákhoz nyúlni. A Lara, a Toxeftra és a Polis–Gialia partszakasz fészkelőstrandjaira autóval sem szabad behajtani."
+          ]
+        },
+        {
+          "h": "Ha teknőssel találkozik",
+          "ul": [
+            "A tengerben: maradjon legalább 10 méterre tőle. Ne üldözze, ne érintse meg, és ne etesse.",
+            "A homokon: álljon távolabb, maradjon csendben, és ne használjon se lámpát, se vakut. A megijesztett nőstény tojásrakás nélkül fordul vissza a vízbe.",
+            "Frissen kikelt kisteknősnél: ne vegye fel, ne világítsa meg az útját, és ne álljon elé.",
+            "Fészeknél: maradjon 2 méterre, és ne nyúljon a ketrechez.",
+            "Ha sérült vagy elpusztult teknőst talál: hívja a halászati hivatalt. Páfosz +357 26 821680, Limassol +357 25 306800, Larnaca +357 24 304294, Famagusta kerület (Ayia Napa, Protaras) +357 23 834172. Hétköznap érhetők el: 7:30–15:00."
+          ]
+        },
+        {
+          "h": "Egy teknős, amelyet otthonról is követhet",
+          "p": [
+            "2026. június 24-én két teknősre tettek műholdas jeladót a Larán: egy Lara nevű álcserepes teknősre és egy Andrea nevű levesteknősre. Lara decemberig több mint 3000 km-t úszott, és három hónapot töltött egy lagúnában a tunéziai Dzserba közelében. Az útját a MedTRACS természetvédő csoport teszi közzé."
+          ]
+        }
+      ],
+      "photosText": "A Lara júniusban, kisteknősök ugyanott augusztusban, két levesteknős búvárok felvételén a Green Bay öbölben, és egy jeladós teknős útja a térképen Tunéziáig.",
+      "posts": {
+        "DZMtSlig7qj": "A Lara-öböl a fészkelési idény elején, 2026 júniusában.",
+        "C-92h5KtPXe": "Kisteknősök a homokon a Larán, 2024 augusztusában.",
+        "De4k948I5Hs": "Egy teknős levegőért jön a felszínre, Green Bay, Protaras.",
+        "DPoq5YTiJVA": "Tengerifüvet legelő teknős a Green Bay öbölben.",
+        "DhDzMgahp11": "A Lara nevű jeladós teknős útja, az őt kutató csoport bejegyzésében."
+      },
+      "faq": [
+        {
+          "q": "Meg lehet nézni Cipruson, ahogy a teknősök tojást raknak?",
+          "a": "A Larán és a Toxeftrán nem: júniustól szeptemberig napnyugta előtt egy órától hajnal után egy óráig senki sem lehet ezeken a strandokon. Hivatalos éjszakai túrát más strandokon sem találtunk. Nappal a fészkek fölé tett ketreceket láthatja."
+        },
+        {
+          "q": "Mikor kelnek ki a teknősök Cipruson?",
+          "a": "Június végétől szeptemberig, körülbelül hét héttel a tojásrakás után. A legvalószínűbb az augusztus, de a napot senki sem tudja megmondani."
+        },
+        {
+          "q": "Hol lehet teknősökkel úszni Cipruson?",
+          "a": "A leggyakrabban a Green Bay és a Konnos öblét említik Protaras közelében, valamint Agios Georgios kikötőjét, Coral Bay-től északra. Maradjon legalább 10 méterre a teknőstől. Garancia sosincs rá."
+        },
+        {
+          "q": "Van teknősstrand Ayia Napa közelében?",
+          "a": "Olyan fészkelőstrandot, amelyet meg tudnánk erősíteni, nem találtunk. Úszni szoktak ott teknősök, főleg a Green Bay öbölben, a fészkek viszont a nyugati parton, a Chrysochou-öbölben, valamint Limassol és Larnaca közelében vannak."
+        },
+        {
+          "q": "Látogatható a teknőskórház?",
+          "a": "A Larnaca melletti Meneouban működő mentőközpont a Halászati Hivatalhoz tartozik, és nem találtunk hozzá látogatási időt. A látogatók előtt nyitva álló hely az ineiai teknősmúzeum."
+        }
+      ]
+    }
+  }
+}

@@ -10,7 +10,7 @@ import { R, CITIES, FETCHED, WINDOW, OFFERS, TOWN_SLUGS, RENT_PAGES, urlRent, st
 import { F, TOWNS, inTown, rt, tt, urlFood, urlTown, urlR, STATS_ON, STATS_PATH } from "../lib/food";
 import { FS, vals, OSM_DATE } from "../lib/foodStats";
 import { DP, HOTELS, ht, townName, urlDp, urlHotel, eur, indexVals } from "../lib/daypass";
-import { PL, SPOTS_PUB, REGIONS, inRegion, st, urlPlaces, spotMaps, indexV } from "../lib/places";
+import { PL, SPOTS_PUB, REGIONS, inRegion, st, urlPlaces, spotMaps, urlSpot, indexV } from "../lib/places";
 import { B, BTOWNS, RULES, inBTown, ct, bt, rlt, urlBikes, urlBTown, urlC, urlRules } from "../lib/bikes";
 import { SP, STOWNS, inSTown, st as spt, stt, urlSpa, urlSTown, urlS } from "../lib/spa";
 import { BE, BAREAS, inBArea, bet, bat, urlBeaches, urlBArea, urlBeach, beachMaps } from "../lib/beaches";
@@ -142,7 +142,7 @@ export const GET: APIRoute = ({ site }) => {
       "",
       "## Places to visit",
       `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
-      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(`${urlPlaces("en")}#${s.id}`)}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
+      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(urlSpot("en", s.id))}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
     ] : []),
     ...(HIKES_PUB.length ? [
       "",

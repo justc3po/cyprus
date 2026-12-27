@@ -25,6 +25,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "guides-more": "Five new guides: sea turtles and their beaches, sunsets in Paphos, photo spots, the most beautiful beaches and seven places in the mountains. Eleven places now have a big page of their own, among them Paphos Lighthouse, the Edro III shipwreck and the Rock of Episkopi. Also new: ten places in the list and three beaches, Corallia, Toxeftra and Gialia.",
       "guides": "Guides: a new section for longer articles. The first two are about Pitsilia, the mountain wine region with eight wineries to visit, and about six luxury hotels on the coast. There are also four new wineries, Pittali, Askon Art, Santa Irene and Symeon, and title photos for Oenou Yi, Parklane and Anassa.",
       "golf": "Golf: a new section with six 18-hole courses and four places to play without a handicap, with green fees for 2027, handicap limits and dress code, and a page about what you need to play: from booking to a plan for complete beginners.",
       "look": "A new look for every section: large photo headers, area banners, filters that stay on the screen and photo covers on the cards. The photos come from Wikimedia Commons and the places’ own websites; where there is none, the card has a drawing.",
@@ -67,6 +68,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "guides-more": "Путеводители: пять новых статей — о морских черепахах и их пляжах, о закатах в Пафосе, о местах для фото, о самых красивых пляжах и о семи местах в горах. У одиннадцати мест теперь есть своя большая страница, среди них маяк Пафоса, корабль Edro III и скала Эпископи. Ещё новое: десять мест в списке и три пляжа — Corallia, Toxeftra и Gialia.",
       "guides": "Путеводители: новый раздел с большими статьями. Первые две — о Пицилии, горном винном районе, где можно приехать в восемь виноделен, и о шести роскошных отелях на побережье. Добавились и четыре новые винодельни: Pittali, Askon Art, Santa Irene и Symeon. У Oenou Yi, Parklane и Anassa теперь есть заглавные фото.",
       "golf": "Гольф: новый раздел, в нём шесть полей на 18 лунок и четыре места, где играют без гандикапа, с грин-фи на 2027 год, лимитами гандикапа и дресс-кодом, а ещё страница о том, что нужно для игры: от бронирования до плана для полных новичков.",
       "look": "Новый вид всех разделов: крупные фото в шапке, баннеры районов, фильтры, которые остаются на экране, и фотообложки на карточках. Фотографии — с Викисклада и с сайтов самих мест; где фото нет, на карточке рисунок.",
@@ -109,6 +111,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "guides-more": "Πέντε νέα αφιερώματα: οι θαλάσσιες χελώνες και οι παραλίες τους, τα ηλιοβασιλέματα στην Πάφο, σημεία για φωτογραφίες, οι πιο όμορφες παραλίες και επτά μέρη στα βουνά. Έντεκα μέρη έχουν πλέον δική τους μεγάλη σελίδα, ανάμεσά τους ο φάρος της Πάφου, το ναυάγιο Edro III και ο Βράχος της Επισκοπής. Νέα είναι και δέκα μέρη στη λίστα και τρεις παραλίες: η Corallia, η Τοξεύτρα και η Γιαλιά.",
       "guides": "Αφιερώματα: νέα ενότητα για μεγαλύτερα κείμενα. Τα δύο πρώτα είναι για την Πιτσιλιά, την ορεινή οινική περιοχή με οκτώ οινοποιεία για επίσκεψη, και για έξι πολυτελή ξενοδοχεία στις ακτές. Προστέθηκαν επίσης τέσσερα νέα οινοποιεία, τα Pittali, Askon Art, Santa Irene και Symeon, και κεντρικές φωτογραφίες για τα Oenou Yi, Parklane και Anassa.",
       "golf": "Γκολφ: νέα ενότητα με έξι γήπεδα 18 οπών και τέσσερα μέρη για παιχνίδι χωρίς χάντικαπ, με green fees για το 2027, όρια χάντικαπ και κώδικα ενδυμασίας, και μια σελίδα για το τι χρειάζεται για να παίξετε: από την κράτηση ως ένα πλάνο για εντελώς αρχάριους.",
       "look": "Νέα εμφάνιση σε όλες τις ενότητες: μεγάλες φωτογραφίες στην κορυφή, τίτλοι περιοχών με φωτογραφία, φίλτρα που μένουν στην οθόνη και φωτογραφίες στις κάρτες. Οι φωτογραφίες προέρχονται από τα Wikimedia Commons και τους ιστότοπους των ίδιων των χώρων· όπου δεν υπάρχει, η κάρτα έχει σχέδιο.",
@@ -151,6 +154,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "guides-more": "חמישה מדריכים חדשים: צבי הים והחופים שלהם, שקיעות בפאפוס, מקומות לצילום, החופים היפים ביותר ושבעה מקומות בהרים. לאחד עשר מקומות יש עכשיו עמוד גדול משלהם, ביניהם המגדלור של פאפוס, הספינה הטרופה Edro III והסלע של אפיסקופי. וגם: עשרה מקומות חדשים ברשימה ושלושה חופים, Corallia, Toxeftra ו־Gialia.",
       "guides": "מדריכים: מדור חדש לכתבות ארוכות. שתי הראשונות הן על פיציליה, אזור היין ההררי עם שמונה יקבים שאפשר לבקר בהם, ועל שישה מלונות יוקרה על החוף. נוספו גם ארבעה יקבים חדשים, Pittali, Askon Art, Santa Irene ו־Symeon, ותמונות שער ל־Oenou Yi, ל־Parklane ול־Anassa.",
       "golf": "גולף: מדור חדש עם שישה מגרשים של 18 גומות וארבעה מקומות לשחק בהם בלי הנדיקפ, עם מחירי גרין פי ל־2027, מגבלות הנדיקפ וקוד לבוש, ועמוד על מה שצריך כדי לשחק: מההזמנה ועד תוכנית למתחילים גמורים.",
       "look": "מראה חדש לכל המדורים: תמונות גדולות בראש הדף, כותרות אזורים עם תמונה, מסננים שנשארים על המסך ותמונות על הכרטיסים. התמונות מגיעות מוויקישיתוף ומהאתרים של המקומות עצמם; כשאין תמונה, על הכרטיס יש איור.",
@@ -193,6 +197,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "guides-more": "Pięć nowych przewodników: żółwie morskie i ich plaże, zachody słońca w Pafos, miejsca na zdjęcia, najpiękniejsze plaże i siedem miejsc w górach. Jedenaście miejsc ma teraz własną dużą stronę, wśród nich latarnia morska w Pafos, wrak Edro III i Skała Episkopi. Nowości to także dziesięć miejsc na liście i trzy plaże: Corallia, Toxeftra i Gialia.",
       "guides": "Przewodniki: nowy dział z dłuższymi tekstami. Pierwsze dwa są o Pitsilii, górskim regionie winiarskim z ośmioma winiarniami do odwiedzenia, i o sześciu luksusowych hotelach na wybrzeżu. Doszły też cztery nowe winiarnie, Pittali, Askon Art, Santa Irene i Symeon, oraz zdjęcia tytułowe dla Oenou Yi, Parklane i hotelu Anassa.",
       "golf": "Golf: nowy dział z sześcioma polami 18-dołkowymi i czterema miejscami do gry bez handicapu, z green fee na 2027 rok, limitami handicapu i dress code'em, oraz strona o tym, co jest potrzebne do gry: od rezerwacji po plan dla zupełnie początkujących.",
       "look": "Nowy wygląd wszystkich działów: duże zdjęcia na górze strony, banery rejonów, filtry, które zostają na ekranie, i zdjęcia na kartach. Zdjęcia pochodzą z Wikimedia Commons i ze stron samych miejsc; gdzie zdjęcia brak, karta ma rysunek.",
@@ -235,6 +240,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "guides-more": "Fünf neue Ratgeber: Meeresschildkröten und ihre Strände, Sonnenuntergänge in Paphos, Fotospots, die schönsten Strände und sieben Orte in den Bergen. Elf Orte haben jetzt eine eigene große Seite, darunter der Leuchtturm von Paphos, das Wrack der Edro III und der Felsen von Episkopi. Ebenfalls neu: zehn Orte in der Liste und drei Strände, Corallia, Toxeftra und Gialia.",
       "guides": "Ratgeber: ein neuer Bereich für längere Artikel. Die ersten zwei handeln von Pitsilia, der Weinregion in den Bergen mit acht Weingütern zum Besuchen, und von sechs Luxushotels an der Küste. Dazu kommen vier neue Weingüter, Pittali, Askon Art, Santa Irene und Symeon, und Titelfotos für Oenou Yi, Parklane und Anassa.",
       "golf": "Golf: ein neuer Bereich mit sechs 18-Loch-Plätzen und vier Anlagen, auf denen man ohne Handicap spielen kann, mit Greenfees für 2027, Handicap-Grenzen und Dresscode. Dazu eine Seite darüber, was man zum Spielen braucht, von der Buchung bis zum Plan für völlige Anfänger.",
       "look": "Neues Aussehen für alle Bereiche: große Fotos im Seitenkopf, Banner für die Regionen, Filter, die im Bild bleiben, und Fotos auf den Karten. Die Fotos stammen von Wikimedia Commons und von den Websites der Orte selbst; wo es keines gibt, zeigt die Karte eine Zeichnung.",
@@ -277,6 +283,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "guides-more": "Fem nya guider: havssköldpaddorna och deras stränder, solnedgångar i Pafos, fotoplatser, de vackraste stränderna och sju platser i bergen. Elva platser har nu en egen stor sida, bland dem fyren i Pafos, vraket Edro III och Episkopiklippan. Också nytt: tio platser i listan och tre stränder, Corallia, Toxeftra och Gialia.",
       "guides": "Guider: en ny avdelning för längre artiklar. De två första handlar om Pitsilia, vinområdet i bergen med åtta vinerier att besöka, och om sex lyxhotell vid kusten. Dessutom fyra nya vinerier, Pittali, Askon Art, Santa Irene och Symeon, och titelbilder för Oenou Yi, Parklane och Anassa.",
       "golf": "Golf: en ny avdelning med sex 18-hålsbanor och fyra ställen där du kan spela utan handicap, med greenfee för 2027, handicapgränser och klädkod, och en sida om vad du behöver för att spela: från bokningen till en plan för rena nybörjare.",
       "look": "Nytt utseende för alla avdelningar: stora foton högst upp, bilder för varje område, filter som stannar kvar på skärmen och foton på korten. Bilderna kommer från Wikimedia Commons och ställenas egna webbplatser; där foto saknas har kortet en teckning.",
@@ -319,6 +326,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "guides-more": "Cinci ghiduri noi: țestoasele marine și plajele lor, apusurile din Paphos, locuri de fotografiat, cele mai frumoase plaje și șapte locuri la munte. Unsprezece locuri au acum propria pagină mare, printre ele farul din Paphos, epava Edro III și Stânca de la Episkopi. Tot noi sunt zece locuri în listă și trei plaje: Corallia, Toxeftra și Gialia.",
       "guides": "Ghiduri: o secțiune nouă pentru articole mai lungi. Primele două sunt despre Pitsilia, zona viticolă de munte cu opt crame de vizitat, și despre șase hoteluri de lux de pe coastă. Mai sunt și patru crame noi, Pittali, Askon Art, Santa Irene și Symeon, și fotografii de copertă pentru Oenou Yi, Parklane și Anassa.",
       "golf": "Golf: o secțiune nouă cu șase terenuri cu 18 găuri și patru locuri unde joci fără handicap, cu green fee pentru 2027, limite de handicap și ținută, și o pagină despre ce îți trebuie ca să joci: de la rezervare la un plan pentru cei care încep de la zero.",
       "look": "Un aspect nou pentru toate secțiunile: fotografii mari în partea de sus, bannere pentru zone, filtre care rămân pe ecran și fotografii pe carduri. Imaginile provin de pe Wikimedia Commons și de pe site-urile locurilor; unde nu există fotografie, cardul are un desen.",
@@ -361,6 +369,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "guides-more": "Cinq nouveaux guides : les tortues marines et leurs plages, les couchers de soleil à Paphos, les lieux à photographier, les plus belles plages et sept lieux de montagne. Onze lieux ont désormais leur propre grande page, parmi lesquels le phare de Paphos, l’épave de l’Edro III et le rocher d’Episkopi. Autres nouveautés : dix lieux dans la liste et trois plages, Corallia, Toxeftra et Gialia.",
       "guides": "Guides : une nouvelle rubrique pour les articles plus longs. Les deux premiers portent sur la Pitsilia, la région viticole de montagne avec huit domaines à visiter, et sur six hôtels de luxe de la côte. Il y a aussi quatre nouveaux domaines, Pittali, Askon Art, Santa Irene et Symeon, et des photos d’en-tête pour Oenou Yi, le Parklane et l’Anassa.",
       "golf": "Golf : une nouvelle rubrique avec six parcours de 18 trous et quatre lieux où jouer sans index (handicap), avec les green fees 2027, l’index maximum et la tenue, et une page sur ce qu’il faut pour jouer : de la réservation au programme pour grands débutants.",
       "look": "Nouvelle présentation de toutes les rubriques : grandes photos en haut de page, bandeaux par zone, filtres qui restent à l’écran et photos sur les fiches. Les photos viennent de Wikimedia Commons et des sites des lieux eux-mêmes ; sans photo, la fiche porte un dessin.",
@@ -403,6 +412,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "guides-more": "Öt új útmutató: a tengeri teknősök és strandjaik, naplementék Páfoszban, fotós helyek, a legszebb strandok és hét hely a hegyekben. Tizenegy látnivaló nagy, saját oldalt kapott, köztük a páfoszi világítótorony, az Edro III hajóroncs és Episkopi sziklája. Szintén új: tíz hely a listán és három strand, a Corallia, a Toxeftra és a Gialia.",
       "guides": "Útmutatók: új rovat hosszabb cikkekkel. Az első kettő Pitsiliáról, a nyolc látogatható pincészetet számláló hegyi borvidékről, illetve hat tengerparti luxusszállodáról szól. Négy új pincészet is felkerült: a Pittali, az Askon Art, a Santa Irene és a Symeon, az Oenou Yi, a Parklane és az Anassa pedig címképet kapott.",
       "golf": "Golf: új rovat hat 18 lyukú pályával és négy hellyel, ahol handicap nélkül is lehet játszani, 2027-es green fee-vel, handicaphatárokkal és öltözködési szabályokkal, valamint egy oldal arról, mi kell a golfozáshoz: a foglalástól a teljesen kezdőknek szóló tervig.",
       "look": "Új megjelenés minden rovatban: nagy fotók az oldalak tetején, képes területi sávok, a képernyőn maradó szűrők és fotók a kártyákon. A képek a Wikimedia Commonsból és a helyek saját webhelyeiről származnak; ahol nincs fotó, ott rajz van a kártyán.",

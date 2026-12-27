@@ -15,6 +15,10 @@ export const abs = (site: URL | undefined, path: string) => new URL(path, site ?
 export const ogImagePath = (kind: "home" | "month" | "place" | "page", lang: Lang, key = "") =>
   `${BASE}/og/${lang}/${kind}${key ? "-" + key : ""}.png`;
 
+/** A weather page's preview card: towns have their own, the 460 villages share the weather section's card (the site has a limit on the number of files). */
+export const hasOwnCard = (p: Place) => p.kind > 1;
+export const placeOg = (p: Place, lang: Lang) => (hasOwnCard(p) ? ogImagePath("place", lang, p.slug) : ogImagePath("home", lang));
+
 export interface Crumb { name: string; path: string }
 
 export const breadcrumbLd = (site: URL | undefined, crumbs: Crumb[]) => ({

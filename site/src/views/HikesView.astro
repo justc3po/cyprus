@@ -22,6 +22,8 @@ import { HK, HK_LANGS, HREGIONS, LEVELS, HIKES_PUB, hikesIn, ht, urlHikes, hikeM
 import { HIKES_CHECKED, type Hike } from "../data/hikes";
 import { LI } from "../i18n";
 import { PL } from "../lib/places";
+import GuideLinks from "../components/GuideLinks.astro";
+import { GD, coverBy } from "../lib/guides";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -126,6 +128,8 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
     </div>
   </section>
 
+  <GuideLinks lang={lang} kind="hike" />
+
   {faq.length > 0 && <Faq title={ix.faqH} items={faq} />}
 
   <section class="card pad prose" aria-labelledby="how-h">
@@ -134,7 +138,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
     <p class="meta">{ix.credit} {day(HIKES_CHECKED, lang)}</p>
     <h3>{ix.sourcesH}</h3>
     <ul class="sources">
-      {HIKES_PUB.map((h) => <li><b>{ht(h, lang).name}:</b> {h.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}</li>)}
+      {HIKES_PUB.map((h) => <li><b>{ht(h, lang).name}:</b> {h.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}{[coverBy(`hikes/hikes__${h.id}`)].map((c) => c && GD[lang] && <>, <a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by)}</a></>)}</li>)}
     </ul>
   </section>
 

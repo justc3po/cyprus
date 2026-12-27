@@ -1,0 +1,2811 @@
+{
+  "slug": "photo-spots",
+  "section": "places",
+  "tone": "sea",
+  "art": [
+    "rocks",
+    "waves"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "love-bridge-ayia-napa"
+  ],
+  "items": [
+    {
+      "id": "white-river",
+      "name": "White River Beach",
+      "ref": {
+        "kind": "place",
+        "path": "white-river-beach"
+      }
+    },
+    {
+      "id": "sea-caves",
+      "name": "Sea Caves",
+      "ref": {
+        "kind": "place",
+        "path": "sea-caves-peyia"
+      },
+      "more": [
+        {
+          "kind": "place",
+          "path": "edro-iii-shipwreck"
+        }
+      ]
+    },
+    {
+      "id": "cap-st-georges",
+      "name": "Cap St Georges",
+      "ref": {
+        "kind": "place",
+        "path": "olive-tree-beach-cap-st-georges"
+      },
+      "more": [
+        {
+          "kind": "beach",
+          "path": "paphos/kafizis-beach"
+        },
+        {
+          "kind": "place",
+          "path": "agios-georgios-pegeias"
+        }
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "name": "Paphos Lighthouse",
+      "ref": {
+        "kind": "place",
+        "path": "paphos-lighthouse"
+      }
+    },
+    {
+      "id": "petra",
+      "name": "Aphrodite's Rock",
+      "ref": {
+        "kind": "place",
+        "path": "aphrodites-rock"
+      },
+      "more": [
+        {
+          "kind": "beach",
+          "path": "paphos/petra-tou-romiou"
+        }
+      ]
+    },
+    {
+      "id": "blue-lagoon",
+      "name": "Blue Lagoon",
+      "ref": {
+        "kind": "beach",
+        "path": "latchi/blue-lagoon-akamas"
+      }
+    },
+    {
+      "id": "anassa",
+      "name": "Anassa",
+      "ref": {
+        "kind": "place",
+        "path": "anassa"
+      }
+    },
+    {
+      "id": "episkopi",
+      "name": "Rock of Episkopi",
+      "ref": {
+        "kind": "place",
+        "path": "episkopi-cliff-paphos"
+      }
+    },
+    {
+      "id": "golf",
+      "name": "Minthis",
+      "ref": {
+        "kind": "golf",
+        "path": "minthis-golf-club"
+      },
+      "more": [
+        {
+          "kind": "golf",
+          "path": "aphrodite-hills"
+        }
+      ]
+    },
+    {
+      "id": "millomeris",
+      "name": "Millomeris",
+      "ref": {
+        "kind": "hike",
+        "path": "millomeris-waterfall"
+      }
+    },
+    {
+      "id": "marina",
+      "name": "Limassol Marina",
+      "ref": {
+        "kind": "place",
+        "path": "limassol-marina"
+      },
+      "more": [
+        {
+          "kind": "place",
+          "path": "molos-limassol"
+        }
+      ]
+    },
+    {
+      "id": "white-rocks",
+      "name": "White Rocks",
+      "ref": {
+        "kind": "place",
+        "path": "white-stones-limassol"
+      },
+      "more": [
+        {
+          "kind": "beach",
+          "path": "limassol/governors-beach"
+        }
+      ]
+    },
+    {
+      "id": "lefkara",
+      "name": "Lefkara",
+      "ref": {
+        "kind": "place",
+        "path": "lefkara"
+      }
+    },
+    {
+      "id": "love-bridge",
+      "name": "Love Bridge",
+      "ref": {
+        "kind": "place",
+        "path": "love-bridge-ayia-napa"
+      }
+    },
+    {
+      "id": "cape-greco",
+      "name": "Cape Greco",
+      "ref": {
+        "kind": "place",
+        "path": "cape-greco"
+      }
+    },
+    {
+      "id": "nissi",
+      "name": "Nissi Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/nissi-beach"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "id": "DZ4Zn7cimaH",
+      "by": "lena_dyomina",
+      "date": "2026-06-22",
+      "own": false,
+      "reel": false
+    },
+    {
+      "id": "Ce0GSZMKPN_",
+      "by": "kipr_ekskursii",
+      "date": "2022-06-15",
+      "own": false,
+      "reel": true
+    }
+  ],
+  "sources": [
+    {
+      "kind": "instagram",
+      "name": "Lena Dyomina: photo spots around Paphos",
+      "url": "https://www.instagram.com/p/DZ4Zn7cimaH/",
+      "date": "2026-06-22"
+    },
+    {
+      "kind": "instagram",
+      "name": "kipr_ekskursii: Instagram locations in Cyprus",
+      "url": "https://www.instagram.com/reel/Ce0GSZMKPN_/"
+    },
+    {
+      "kind": "official",
+      "name": "Department of Civil Aviation: drones in Cyprus",
+      "url": "https://drones.gov.cy/"
+    },
+    {
+      "kind": "guide",
+      "name": "Drohnen.de: flying a drone in Cyprus, the rules",
+      "url": "https://www.drohnen.de/99389/flying-drone-cyprus-rules-en/",
+      "date": "2026-11-18"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Bringing a drone to Cyprus, what travellers need to know",
+      "url": "https://cyprus-mail.com/2026/02/12/bringing-a-drone-to-cyprus-what-travellers-need-to-know",
+      "date": "2026-02-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Tourist dies from fall at Ayia Napa sea caves",
+      "url": "https://cyprus-mail.com/2023/04/30/tourist-dies-from-fall-at-ayia-napa-sea-caves",
+      "date": "2023-04-30"
+    },
+    {
+      "kind": "news",
+      "name": "Politis: Cape Greco sea caves fenced off, cliff diving banned",
+      "url": "https://en.politis.com.cy/news/1007183/cape-greco-cliff-diving-banned",
+      "date": "2026-05-22"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: viewpoints, paths and car parks",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "Photo spots",
+      "h1": "Photo spots in Cyprus: 16 places from the feed",
+      "seoTitle": "Photo spots in Cyprus: 16 places and when to go",
+      "desc": "Sixteen photo spots in Cyprus from Paphos to Ayia Napa: what the picture is, when the light is best, how to get there, and the drone and cliff rules.",
+      "kicker": "From the Sea Caves of Peyia to the Love Bridge of Ayia Napa",
+      "lead": "These are the places you keep seeing in pictures from Cyprus. We took them from two Instagram posts, one about Paphos and one about the whole island, checked where each of them really is and added what the caption leaves out: the light, the parking, the ticket and the edge you should stay away from.",
+      "facts": [
+        {
+          "k": "Places",
+          "v": "16, from Akamas to Ayia Napa"
+        },
+        {
+          "k": "Sunset light",
+          "v": "The west coast from Paphos to Akamas"
+        },
+        {
+          "k": "Morning light",
+          "v": "Ayia Napa, Cape Greco and Protaras"
+        },
+        {
+          "k": "With a ticket",
+          "v": "Paphos Lighthouse (park ticket €4.50); the rest is free or belongs to a hotel or golf club"
+        },
+        {
+          "k": "Drone",
+          "v": "Registration, the official map and 120 m at most"
+        }
+      ],
+      "body": [
+        {
+          "h": "Plan by the light, not by the map",
+          "p": [
+            "Paphos looks west and Protaras looks east. So the coast from Aphrodite's Rock to Akamas is for the evening, and Cape Greco and the bays near Protaras are for the early morning. Limassol faces south and is good at both ends of the day.",
+            "At noon in summer everything is flat and white. Keep those hours for a village, a waterfall in the shade or a swim."
+          ]
+        },
+        {
+          "h": "What people wear, and other small things",
+          "ul": [
+            "White rocks reflect a lot of light. Light clothes disappear on them, a plain bright colour does not.",
+            "Take shoes for rock. Many of these spots are a short walk over sharp stone.",
+            "At hotels and golf clubs you are a guest: come for lunch or a coffee, and ask before you set up for a shoot.",
+            "Do not photograph people on a beach without asking them."
+          ]
+        }
+      ],
+      "itemsH": "Sixteen places around the island",
+      "itemsP": "The first nine are around Paphos, the others along the way to Ayia Napa.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Evening",
+          "p": [
+            "Pebbles, a pale river mouth and an open horizon. Nothing is built on the shore, so there is nothing in the picture but stone, water and sky."
+          ],
+          "chips": [
+            "Free",
+            "Evening"
+          ]
+        },
+        "sea-caves": {
+          "n": "Sea Caves and the Edro III wreck",
+          "k": "Peyia. Evening",
+          "p": [
+            "White arches, caves and a rusty ship on the rocks. For the ship against the sun come half an hour before sunset. The cliffs are undercut: take the picture from a step further back."
+          ],
+          "chips": [
+            "Free",
+            "Evening"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Between Coral Bay and Agios Georgios. Morning or evening",
+          "p": [
+            "A shaded beach under olive trees, run by a large resort. Next to it is Kafizis, a public Blue Flag beach among the rocks, and a little further north the harbour of Agios Georgios with a church on the cliff."
+          ],
+          "chips": [
+            "Resort beach",
+            "Kafizis is free"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Paphos. Late afternoon",
+          "p": [
+            "A white tower from 1888 beside a Roman theatre. The ticket for the archaeological park also covers the mosaics. For the tower at sunset use the coastal path outside the fence, because the park closes early."
+          ],
+          "chips": [
+            "Park ticket €4.50",
+            "Evening"
+          ]
+        },
+        "petra": {
+          "n": "Aphrodite's Rock (Petra tou Romiou)",
+          "k": "Between Paphos and Limassol. Evening",
+          "p": [
+            "The classic view is from above, with the rock in the sea and the waves around it. The coast road is busy, so stop only in the car park and look twice before you cross."
+          ],
+          "chips": [
+            "Free",
+            "Evening"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. Late morning",
+          "p": [
+            "The colour is real: pale sand under clear water. It is strongest when the sun is high, so this is the one place for the middle of the day. Most people come by boat from Latchi."
+          ],
+          "chips": [
+            "By boat",
+            "Midday"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa and the Latchi coast",
+          "k": "Near Latchi. Morning",
+          "p": [
+            "A hotel built like a small white village above the bay. It is a working hotel, so ask before you come in if you are not staying there. In winter it is closed and should open again around 19 March 2027."
+          ],
+          "chips": [
+            "Hotel",
+            "Closed in winter"
+          ]
+        },
+        "episkopi": {
+          "n": "Rock of Episkopi",
+          "k": "Ezousa valley, 25 minutes from Paphos. Morning or evening",
+          "p": [
+            "A single wall of limestone about 70 metres high above a small village, with a church on top. Falcons nest on the rock, so leave the drone in the bag."
+          ],
+          "chips": [
+            "Free"
+          ]
+        },
+        "golf": {
+          "n": "Minthis and Aphrodite Hills",
+          "k": "Golf clubs near Paphos. Morning",
+          "p": [
+            "Green fairways, a 12th-century monastery at Minthis and a gorge across the 7th hole at Aphrodite Hills. Walk only where visitors are allowed: a golf ball flies fast. Ask at the clubhouse."
+          ],
+          "chips": [
+            "Guests of the club"
+          ]
+        },
+        "millomeris": {
+          "n": "Millomeris waterfall",
+          "k": "Platres, Troodos. Any time, best after rain",
+          "p": [
+            "A tall ribbon of water in a green gorge below the village. The path is 1.2 km, steep and slippery, so wear proper shoes. It was not on the list of trails closed in December 2026."
+          ],
+          "chips": [
+            "Free",
+            "Shade"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina and Molos",
+          "k": "Limassol. Blue hour",
+          "p": [
+            "Yachts, low houses on the water and lights that come on after sunset. The seafront park of Molos starts next to it, with walkways over the water and modern sculptures."
+          ],
+          "chips": [
+            "Free walk",
+            "Evening"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks",
+          "k": "East of Limassol. Morning or late afternoon",
+          "p": [
+            "Smooth white chalk that looks like snow next to a blue sea. The name is used for two places, Agios Georgios Alamanos and Governor's Beach, with about 3 km of coast between them. Wet chalk is very slippery."
+          ],
+          "chips": [
+            "Free"
+          ]
+        },
+        "lefkara": {
+          "k": "Between Limassol and Larnaca. Morning",
+          "p": [
+            "Stone lanes, old doors and women making lace. Come before the tour buses, and ask before you photograph people at work."
+          ],
+          "chips": [
+            "Free"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Morning",
+          "p": [
+            "A natural arch over the sea, known for wedding pictures. It is not at Cape Greco, as many captions say, but in the town, near the Sculpture Park. Take the picture of the arch from the side and do not stand on it."
+          ],
+          "chips": [
+            "Free"
+          ]
+        },
+        "cape-greco": {
+          "k": "Between Ayia Napa and Protaras. Sunrise",
+          "p": [
+            "Cliffs, a white chapel by the water and another natural arch, Kamara tou Koraka, which is fenced off. The sea caves have been fenced since May 2026 and jumping from them is banned."
+          ],
+          "chips": [
+            "Free",
+            "Sunrise"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Early morning",
+          "p": [
+            "White sand, shallow water and a small island you can wade to. Come early in the morning or out of season: in summer it is a party beach."
+          ],
+          "chips": [
+            "Free",
+            "Early morning"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "If you bring a drone",
+          "ul": [
+            "EU rules apply. A drone with a camera has to be registered, and the pilot needs an online certificate. A registration from another EU country is valid here.",
+            "Fly no higher than 120 metres, keep the drone in sight and do not fly over groups of people.",
+            "Use the official map at drones.gov.cy. Paphos town is close to the airport, and the zones around the airports and the British bases are closed or need a permit.",
+            "Do not fly over archaeological sites, and not near nesting birds or turtle beaches."
+          ]
+        },
+        {
+          "h": "Edges and arches",
+          "p": [
+            "In April 2023 a tourist died after a fall at the sea caves of Ayia Napa while taking pictures. The rock at Cape Greco, in Peyia and at the White Rocks is soft and eaten away from below. If a place is fenced, there is a reason."
+          ]
+        }
+      ],
+      "photosText": "The two posts this list comes from: a series of photos around Paphos and a reel with places all over the island.",
+      "posts": {
+        "DZ4Zn7cimaH": "Photo spots around Paphos, from the White River to the lighthouse.",
+        "Ce0GSZMKPN_": "Places all over Cyprus, from the Blue Lagoon to Nissi Beach."
+      },
+      "faq": [
+        {
+          "q": "Where is the Love Bridge in Cyprus?",
+          "a": "In Ayia Napa, on Kryou Nerou Avenue near the Sculpture Park. The arch at Cape Greco is a different one, Kamara tou Koraka, and it is fenced off."
+        },
+        {
+          "q": "Where are the white rocks near Limassol?",
+          "a": "East of the city. The point called White Rocks on the map is at Agios Georgios Alamanos; the white cliffs with dark sand are at Governor's Beach, about 3 km further east."
+        },
+        {
+          "q": "Can I fly a drone in Cyprus?",
+          "a": "Yes, with a registration and a pilot certificate valid in the EU, outside the closed zones on the official map at drones.gov.cy. In spring 2026 all civil drone flights were banned for almost two months, so check the news before the trip."
+        },
+        {
+          "q": "What is the best month for photos in Cyprus?",
+          "a": "March and April for green hills and flowers, October and November for clear air and soft light. In summer work early and late."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Места для фото",
+      "h1": "Места для фото на Кипре: 16 точек из ленты",
+      "seoTitle": "Места для фото на Кипре: 16 точек и когда ехать",
+      "desc": "Шестнадцать мест для фото на Кипре, от Пафоса до Айя-Напы: что в кадре, когда лучше свет, как добраться и какие правила у дронов и на скалах.",
+      "kicker": "От Морских пещер Пейи до Моста любви в Айя-Напе",
+      "lead": "Это те самые места, которые то и дело мелькают на снимках с Кипра. Мы взяли их из двух постов в Instagram, одного о Пафосе и другого обо всём острове, проверили, где каждое находится на самом деле, и добавили то, о чём молчат подписи: свет, парковку, билет и край, от которого лучше держаться подальше.",
+      "facts": [
+        {
+          "k": "Сколько мест",
+          "v": "16, от Акамаса до Айя-Напы"
+        },
+        {
+          "k": "Закатный свет",
+          "v": "Западное побережье от Пафоса до Акамаса"
+        },
+        {
+          "k": "Утренний свет",
+          "v": "Айя-Напа, мыс Греко и Протарас"
+        },
+        {
+          "k": "По билету",
+          "v": "Маяк Пафоса (билет в парк 4,50 €); остальные бесплатны или принадлежат отелю либо гольф-клубу"
+        },
+        {
+          "k": "Дрон",
+          "v": "Регистрация, официальная карта и не выше 120 м"
+        }
+      ],
+      "body": [
+        {
+          "h": "Выбирайте по свету, а не по карте",
+          "p": [
+            "Пафос смотрит на запад, а Протарас — на восток. Поэтому на берег от Скалы Афродиты до Акамаса поезжайте вечером, а на мыс Греко и в бухты у Протараса — рано утром. Лимасол обращён на юг и хорош и утром, и вечером.",
+            "Летом в полдень всё выглядит плоским и белым. Оставьте эти часы для деревни, водопада в тени или купания."
+          ]
+        },
+        {
+          "h": "Что надеть и другие мелочи",
+          "ul": [
+            "Белые скалы сильно отражают свет. Светлая одежда на них теряется, а яркая однотонная — нет.",
+            "Возьмите обувь для камней. Ко многим из этих мест нужно немного пройти по острой скале.",
+            "В отелях и гольф-клубах вы в гостях: приезжайте на обед или кофе и спросите разрешения, прежде чем устраивать съёмку.",
+            "Не снимайте людей на пляже без спроса."
+          ]
+        }
+      ],
+      "itemsH": "Шестнадцать мест по всему острову",
+      "itemsP": "Первые девять — вокруг Пафоса, остальные — по пути к Айя-Напе.",
+      "items": {
+        "white-river": {
+          "k": "Пейя. Вечер",
+          "p": [
+            "Галька, светлое устье реки и открытый горизонт. На берегу ничего не построено, так что в кадре только камень, вода и небо."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Вечер"
+          ]
+        },
+        "sea-caves": {
+          "n": "Морские пещеры и корабль Edro III",
+          "k": "Пейя. Вечер",
+          "p": [
+            "Белые арки, пещеры и ржавый корабль на камнях. Чтобы снять корабль против солнца, приезжайте за полчаса до заката. Скалы подмыты снизу: снимайте, отойдя от края на шаг дальше."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Вечер"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Между Корал-Бэй и Агиос Георгиосом. Утро или вечер",
+          "p": [
+            "Тенистый пляж под оливами, которым управляет большой курорт. Рядом Kafizis, общественный пляж с «Голубым флагом» среди скал, а чуть севернее гавань Агиос Георгиос с церковью на скале."
+          ],
+          "chips": [
+            "Пляж курорта",
+            "Kafizis бесплатный"
+          ]
+        },
+        "lighthouse": {
+          "k": "Като-Пафос. Ближе к вечеру",
+          "p": [
+            "Белая башня 1888 года рядом с римским театром. Билет в археологический парк действует и на мозаики. Чтобы снять башню на закате, выйдите на прибрежную дорожку за оградой: парк закрывается рано."
+          ],
+          "chips": [
+            "Билет в парк 4,50 €",
+            "Вечер"
+          ]
+        },
+        "petra": {
+          "n": "Скала Афродиты (Петра-ту-Ромиу)",
+          "k": "Между Пафосом и Лимасолом. Вечер",
+          "p": [
+            "Классический кадр снимают сверху: скала в море и волны вокруг неё. На прибрежной дороге много машин, поэтому останавливайтесь только на парковке и дважды посмотрите по сторонам, прежде чем переходить."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Вечер"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Акамас. Позднее утро",
+          "p": [
+            "Цвет настоящий: светлый песок под прозрачной водой. Ярче всего он, когда солнце высоко, так что это единственное место из списка, куда лучше ехать в середине дня. Большинство приплывает на лодке из Латчи."
+          ],
+          "chips": [
+            "На лодке",
+            "Середина дня"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa и побережье Латчи",
+          "k": "Рядом с Латчи. Утро",
+          "p": [
+            "Отель, построенный как маленькая белая деревня над заливом. Это действующий отель, поэтому, если вы в нём не живёте, сначала спросите, можно ли войти. Зимой он закрыт и должен снова открыться примерно 19 марта 2027 года."
+          ],
+          "chips": [
+            "Отель",
+            "Зимой закрыт"
+          ]
+        },
+        "episkopi": {
+          "n": "Скала Эпископи",
+          "k": "Долина Эзусы, 25 минут от Пафоса. Утро или вечер",
+          "p": [
+            "Цельная стена известняка высотой около 70 метров над маленькой деревней, а на ней церковь. На скале гнездятся соколы, поэтому дрон оставьте в сумке."
+          ],
+          "chips": [
+            "Бесплатно"
+          ]
+        },
+        "golf": {
+          "n": "Minthis и Aphrodite Hills",
+          "k": "Гольф-клубы у Пафоса. Утро",
+          "p": [
+            "Зелёные фервеи, монастырь XII века в Minthis и ущелье поперёк 7-й лунки в Aphrodite Hills. Ходите только там, где можно гостям: мяч для гольфа летит быстро. Спросите в клубном доме."
+          ],
+          "chips": [
+            "Для гостей клуба"
+          ]
+        },
+        "millomeris": {
+          "n": "Водопад Милломерис",
+          "k": "Платрес, Троодос. Любое время, лучше после дождя",
+          "p": [
+            "Высокая лента воды в зелёном ущелье под деревней. Тропа длиной 1,2 км крутая и скользкая, так что нужна нормальная обувь. В списке троп, закрытых в декабре 2026 года, её не было."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Тень"
+          ]
+        },
+        "marina": {
+          "n": "Марина Лимасола и Молос",
+          "k": "Лимасол. Синий час",
+          "p": [
+            "Яхты, невысокие дома на воде и огни, которые зажигаются после заката. Рядом начинается приморский парк Молос с мостками над водой и современными скульптурами."
+          ],
+          "chips": [
+            "Прогулка бесплатная",
+            "Вечер"
+          ]
+        },
+        "white-rocks": {
+          "n": "Белые скалы (White Rocks)",
+          "k": "К востоку от Лимасола. Утро или ближе к вечеру",
+          "p": [
+            "Гладкий белый мел, который рядом с синим морем похож на снег. Так называют два места, Агиос Георгиос Аламанос и Губернаторский пляж, а между ними около 3 км берега. Мокрый мел очень скользкий."
+          ],
+          "chips": [
+            "Бесплатно"
+          ]
+        },
+        "lefkara": {
+          "k": "Между Лимасолом и Ларнакой. Утро",
+          "p": [
+            "Каменные улочки, старые двери и женщины за кружевом. Приезжайте раньше экскурсионных автобусов и спрашивайте, прежде чем снимать людей за работой."
+          ],
+          "chips": [
+            "Бесплатно"
+          ]
+        },
+        "love-bridge": {
+          "k": "Айя-Напа. Утро",
+          "p": [
+            "Природная арка над морем, известная по свадебным фото. Она не на мысе Греко, как пишут во многих подписях, а в самом городе, рядом с Парком скульптур. Снимайте арку сбоку и не вставайте на неё."
+          ],
+          "chips": [
+            "Бесплатно"
+          ]
+        },
+        "cape-greco": {
+          "k": "Между Айя-Напой и Протарасом. Рассвет",
+          "p": [
+            "Скалы, белая часовня у воды и ещё одна природная арка, Камара ту Кораку, она огорожена. Морские пещеры огорожены с мая 2026 года, и прыгать с них запрещено."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Рассвет"
+          ]
+        },
+        "nissi": {
+          "k": "Айя-Напа. Раннее утро",
+          "p": [
+            "Белый песок, мелководье и островок, до которого можно дойти вброд. Приезжайте рано утром или не в сезон: летом здесь вечеринки."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Раннее утро"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Если берёте с собой дрон",
+          "ul": [
+            "Действуют правила ЕС. Дрон с камерой нужно зарегистрировать, а пилоту нужен сертификат, который получают онлайн. Регистрация из другой страны ЕС здесь действует.",
+            "Летайте не выше 120 метров, не выпускайте дрон из виду и не летайте над группами людей.",
+            "Сверяйтесь с официальной картой на drones.gov.cy. Город Пафос стоит близко к аэропорту, а зоны вокруг аэропортов и британских баз закрыты или требуют разрешения.",
+            "Не летайте над археологическими памятниками, рядом с гнездящимися птицами и у черепашьих пляжей."
+          ]
+        },
+        {
+          "h": "Края и арки",
+          "p": [
+            "В апреле 2023 года у морских пещер Айя-Напы турист сорвался, когда фотографировал, и погиб. Камень на мысе Греко, в Пейе и на Белых скалах мягкий и подточен снизу. Если место огорожено, на то есть причина."
+          ]
+        }
+      ],
+      "photosText": "Два поста, из которых взят этот список: серия фото из окрестностей Пафоса и рилс с местами по всему острову.",
+      "posts": {
+        "DZ4Zn7cimaH": "Места для фото вокруг Пафоса, от Белой реки до маяка.",
+        "Ce0GSZMKPN_": "Места по всему Кипру, от Голубой лагуны до пляжа Нисси."
+      },
+      "faq": [
+        {
+          "q": "Где на Кипре находится Мост любви (Love Bridge)?",
+          "a": "В Айя-Напе, на Kryou Nerou Avenue, рядом с Парком скульптур. Арка на мысе Греко — это другая арка, Камара ту Кораку, и она огорожена."
+        },
+        {
+          "q": "Где находятся белые скалы под Лимасолом?",
+          "a": "К востоку от города. Точка, подписанная на карте White Rocks, находится у Агиос Георгиос Аламанос, а белые скалы с тёмным песком — на Губернаторском пляже, примерно в 3 км дальше на восток."
+        },
+        {
+          "q": "Можно ли летать на дроне на Кипре?",
+          "a": "Да, с регистрацией и сертификатом пилота, которые действуют в ЕС, и вне закрытых зон на официальной карте drones.gov.cy. Весной 2026 года все гражданские полёты дронов запретили почти на два месяца, поэтому перед поездкой проверьте новости."
+        },
+        {
+          "q": "В каком месяце на Кипре лучше всего фотографировать?",
+          "a": "В марте и апреле ради зелёных холмов и цветов, в октябре и ноябре ради прозрачного воздуха и мягкого света. Летом снимайте рано утром и ближе к вечеру."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Σημεία για φωτογραφίες",
+      "h1": "Σημεία για φωτογραφίες στην Κύπρο: 16 μέρη από το Instagram",
+      "seoTitle": "Φωτογραφίες στην Κύπρο: 16 σημεία και πότε να πάτε",
+      "desc": "Δεκαέξι σημεία για φωτογραφίες, από την Πάφο ως την Αγία Νάπα: τι δείχνει το κάδρο, πότε έχει το καλύτερο φως, πώς θα πάτε, κανόνες για drone και γκρεμούς.",
+      "kicker": "Από τις Θαλάσσιες Σπηλιές της Πέγειας ως τη Γέφυρα της Αγάπης στην Αγία Νάπα",
+      "lead": "Αυτά είναι τα μέρη που βλέπετε ξανά και ξανά σε φωτογραφίες από την Κύπρο. Τα πήραμε από δύο αναρτήσεις στο Instagram, μία για την Πάφο και μία για όλο το νησί, ελέγξαμε πού βρίσκεται στ' αλήθεια το καθένα και προσθέσαμε όσα δεν λέει η λεζάντα: το φως, το πάρκινγκ, το εισιτήριο και την άκρη του γκρεμού που δεν πρέπει να πλησιάσετε.",
+      "facts": [
+        {
+          "k": "Μέρη",
+          "v": "16, από τον Ακάμα ως την Αγία Νάπα"
+        },
+        {
+          "k": "Φως του δειλινού",
+          "v": "Η δυτική ακτή από την Πάφο ως τον Ακάμα"
+        },
+        {
+          "k": "Πρωινό φως",
+          "v": "Αγία Νάπα, Κάβο Γκρέκο και Πρωταράς"
+        },
+        {
+          "k": "Με εισιτήριο",
+          "v": "Φάρος της Πάφου (εισιτήριο του πάρκου 4,50 €)· τα υπόλοιπα είναι δωρεάν ή ανήκουν σε ξενοδοχείο ή γκολφ κλαμπ"
+        },
+        {
+          "k": "Drone",
+          "v": "Εγγραφή, ο επίσημος χάρτης και το πολύ 120 μ. ύψος"
+        }
+      ],
+      "body": [
+        {
+          "h": "Οδηγός σας το φως, όχι ο χάρτης",
+          "p": [
+            "Η Πάφος κοιτάζει δυτικά και ο Πρωταράς ανατολικά. Άρα η ακτή από την Πέτρα του Ρωμιού ως τον Ακάμα είναι για το απόγευμα προς βράδυ, ενώ το Κάβο Γκρέκο και οι κόλποι κοντά στον Πρωταρά για νωρίς το πρωί. Η Λεμεσός βλέπει νότια και είναι καλή και στις δύο άκρες της μέρας.",
+            "Το καλοκαίρι, το μεσημέρι όλα βγαίνουν επίπεδα και άσπρα. Κρατήστε αυτές τις ώρες για ένα χωριό, έναν καταρράκτη στη σκιά ή ένα μπάνιο."
+          ]
+        },
+        {
+          "h": "Τι να φορέσετε και άλλες μικρές συμβουλές",
+          "ul": [
+            "Οι λευκοί βράχοι αντανακλούν πολύ φως. Τα ανοιχτόχρωμα ρούχα χάνονται πάνω τους, ένα έντονο μονόχρωμο όχι.",
+            "Πάρτε παπούτσια για βράχια. Σε πολλά από αυτά τα σημεία φτάνετε με λίγο περπάτημα πάνω σε κοφτερές πέτρες.",
+            "Στα ξενοδοχεία και στα γκολφ κλαμπ είστε επισκέπτες: ελάτε για φαγητό ή καφέ, και ρωτήστε πριν στήσετε για φωτογράφιση.",
+            "Μη φωτογραφίζετε ανθρώπους στην παραλία χωρίς να τους ρωτήσετε."
+          ]
+        }
+      ],
+      "itemsH": "Δεκαέξι μέρη σε όλο το νησί",
+      "itemsP": "Τα πρώτα εννέα είναι γύρω από την Πάφο, τα υπόλοιπα στον δρόμο ως την Αγία Νάπα.",
+      "items": {
+        "white-river": {
+          "k": "Πέγεια. Απόγευμα προς βράδυ",
+          "p": [
+            "Βότσαλα, οι ανοιχτόχρωμες εκβολές ενός ποταμού και ανοιχτός ορίζοντας. Στην ακτή δεν υπάρχει κανένα κτίσμα, οπότε στο κάδρο μπαίνουν μόνο πέτρα, νερό και ουρανός."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Δειλινό"
+          ]
+        },
+        "sea-caves": {
+          "n": "Θαλάσσιες Σπηλιές και ναυάγιο Edro III",
+          "k": "Πέγεια. Απόγευμα προς βράδυ",
+          "p": [
+            "Λευκές αψίδες, σπηλιές και ένα σκουριασμένο πλοίο πάνω στα βράχια. Για το πλοίο κόντρα στον ήλιο ελάτε μισή ώρα πριν από τη δύση. Οι γκρεμοί είναι φαγωμένοι από κάτω: βγάλτε τη φωτογραφία ένα βήμα πιο πίσω."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Δειλινό"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Ανάμεσα στο Κόραλ Μπέι και τον Άγιο Γεώργιο. Πρωί ή δειλινό",
+          "p": [
+            "Μια παραλία με σκιά κάτω από ελιές, που ανήκει σε μεγάλο θέρετρο. Δίπλα είναι η Kafizis, μια δημόσια παραλία με Γαλάζια Σημαία ανάμεσα στα βράχια, και λίγο πιο βόρεια το λιμάνι του Αγίου Γεωργίου με μια εκκλησία στον γκρεμό."
+          ],
+          "chips": [
+            "Παραλία θερέτρου",
+            "Kafizis δωρεάν"
+          ]
+        },
+        "lighthouse": {
+          "k": "Κάτω Πάφος. Αργά το απόγευμα",
+          "p": [
+            "Ένας λευκός πύργος του 1888 δίπλα σε ένα ρωμαϊκό θέατρο. Το εισιτήριο του αρχαιολογικού πάρκου ισχύει και για τα ψηφιδωτά. Για τον πύργο στο ηλιοβασίλεμα προτιμήστε το παραλιακό μονοπάτι έξω από τον φράχτη, γιατί το πάρκο κλείνει νωρίς."
+          ],
+          "chips": [
+            "Εισιτήριο πάρκου 4,50 €",
+            "Δειλινό"
+          ]
+        },
+        "petra": {
+          "n": "Πέτρα του Ρωμιού (Βράχος της Αφροδίτης)",
+          "k": "Ανάμεσα στην Πάφο και τη Λεμεσό. Απόγευμα προς βράδυ",
+          "p": [
+            "Η κλασική λήψη είναι από ψηλά, με τον βράχο μέσα στη θάλασσα και τα κύματα γύρω του. Ο παραλιακός δρόμος έχει πολλή κίνηση, γι' αυτό σταματήστε μόνο στον χώρο στάθμευσης και κοιτάξτε δύο φορές πριν περάσετε απέναντι."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Δειλινό"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Ακάμας. Αργά το πρωί",
+          "p": [
+            "Το χρώμα είναι αληθινό: ανοιχτόχρωμη άμμος κάτω από καθαρό νερό. Είναι πιο έντονο όταν ο ήλιος είναι ψηλά, οπότε αυτό είναι το μοναδικό μέρος εδώ για τη μέση της μέρας. Οι περισσότεροι έρχονται με σκάφος από το Λατσί."
+          ],
+          "chips": [
+            "Με σκάφος",
+            "Μεσημέρι"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa και η ακτή του Λατσιού",
+          "k": "Κοντά στο Λατσί. Πρωί",
+          "p": [
+            "Ένα ξενοδοχείο χτισμένο σαν μικρό λευκό χωριό πάνω από τον κόλπο. Είναι ξενοδοχείο που λειτουργεί κανονικά, γι' αυτό, αν δεν μένετε εκεί, ρωτήστε πριν μπείτε. Τον χειμώνα είναι κλειστό και αναμένεται να ανοίξει ξανά γύρω στις 19 Μαρτίου 2027."
+          ],
+          "chips": [
+            "Ξενοδοχείο",
+            "Κλειστό τον χειμώνα"
+          ]
+        },
+        "episkopi": {
+          "n": "Βράχος της Επισκοπής",
+          "k": "Κοιλάδα της Έζουσας, 25 λεπτά από την Πάφο. Πρωί ή δειλινό",
+          "p": [
+            "Ένας ενιαίος ασβεστολιθικός τοίχος ύψους περίπου 70 μέτρων πάνω από ένα μικρό χωριό, με μια εκκλησία στην κορυφή. Στον βράχο φωλιάζουν γεράκια, γι' αυτό αφήστε το drone στην τσάντα."
+          ],
+          "chips": [
+            "Δωρεάν"
+          ]
+        },
+        "golf": {
+          "n": "Minthis και Aphrodite Hills",
+          "k": "Γκολφ κλαμπ κοντά στην Πάφο. Πρωί",
+          "p": [
+            "Πράσινα fairway, ένα μοναστήρι του 12ου αιώνα στο Minthis και ένα φαράγγι που κόβει την 7η οπή στο Aphrodite Hills. Περπατήστε μόνο εκεί που επιτρέπεται στους επισκέπτες: το μπαλάκι του γκολφ πάει γρήγορα. Ρωτήστε στο clubhouse."
+          ],
+          "chips": [
+            "Επισκέπτες του κλαμπ"
+          ]
+        },
+        "millomeris": {
+          "n": "Καταρράκτης Μιλλομέρη",
+          "k": "Πλάτρες, Τρόοδος. Οποιαδήποτε ώρα, καλύτερα μετά από βροχή",
+          "p": [
+            "Μια ψηλή κορδέλα νερού σε ένα πράσινο φαράγγι κάτω από το χωριό. Το μονοπάτι είναι 1,2 χλμ., απότομο και γλιστερό, γι' αυτό φορέστε κανονικά παπούτσια. Δεν ήταν στη λίστα με τα μονοπάτια που έκλεισαν τον Δεκέμβριο του 2026."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Σκιά"
+          ]
+        },
+        "marina": {
+          "n": "Μαρίνα Λεμεσού και Μόλος",
+          "k": "Λεμεσός. Μπλε ώρα, λίγο μετά τη δύση",
+          "p": [
+            "Γιοτ, χαμηλά σπίτια πάνω στο νερό και φώτα που ανάβουν μετά τη δύση. Δίπλα της αρχίζει το παραθαλάσσιο πάρκο του Μόλου, με εξέδρες πάνω από το νερό και σύγχρονα γλυπτά."
+          ],
+          "chips": [
+            "Βόλτα δωρεάν",
+            "Βράδυ"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks (Άσπροι Βράχοι)",
+          "k": "Ανατολικά της Λεμεσού. Πρωί ή αργά το απόγευμα",
+          "p": [
+            "Λεία λευκή κιμωλία που μοιάζει με χιόνι δίπλα στη γαλάζια θάλασσα. Με αυτό το όνομα εννοούν δύο μέρη, τον Άγιο Γεώργιο Αλαμάνο και το Governor's Beach, που τα χωρίζουν περίπου 3 χλμ. ακτής. Η βρεγμένη κιμωλία γλιστρά πολύ."
+          ],
+          "chips": [
+            "Δωρεάν"
+          ]
+        },
+        "lefkara": {
+          "k": "Ανάμεσα στη Λεμεσό και τη Λάρνακα. Πρωί",
+          "p": [
+            "Πέτρινα σοκάκια, παλιές πόρτες και γυναίκες που φτιάχνουν δαντέλα. Ελάτε πριν από τα τουριστικά λεωφορεία, και ρωτήστε πριν φωτογραφίσετε ανθρώπους την ώρα που δουλεύουν."
+          ],
+          "chips": [
+            "Δωρεάν"
+          ]
+        },
+        "love-bridge": {
+          "k": "Αγία Νάπα. Πρωί",
+          "p": [
+            "Μια φυσική αψίδα πάνω από τη θάλασσα, γνωστή από τις φωτογραφίες γάμων. Δεν είναι στο Κάβο Γκρέκο, όπως γράφουν πολλές λεζάντες, αλλά μέσα στην Αγία Νάπα, κοντά στο Πάρκο Γλυπτικής. Φωτογραφίστε την αψίδα από το πλάι και μη στέκεστε πάνω της."
+          ],
+          "chips": [
+            "Δωρεάν"
+          ]
+        },
+        "cape-greco": {
+          "k": "Ανάμεσα στην Αγία Νάπα και τον Πρωταρά. Ανατολή",
+          "p": [
+            "Γκρεμοί, ένα λευκό εκκλησάκι δίπλα στο νερό και άλλη μία φυσική αψίδα, η Καμάρα του Κόρακα, που είναι περιφραγμένη. Οι θαλάσσιες σπηλιές έχουν φράχτη από τον Μάιο του 2026 και οι βουτιές από εκεί απαγορεύονται."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Ανατολή"
+          ]
+        },
+        "nissi": {
+          "k": "Αγία Νάπα. Νωρίς το πρωί",
+          "p": [
+            "Λευκή άμμος, ρηχά νερά και ένα νησάκι όπου φτάνετε περπατώντας μέσα στη θάλασσα. Ελάτε νωρίς το πρωί ή εκτός σεζόν: το καλοκαίρι είναι παραλία για πάρτι."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Νωρίς το πρωί"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Αν έχετε μαζί σας drone",
+          "ul": [
+            "Ισχύουν οι κανόνες της ΕΕ. Ένα drone με κάμερα χρειάζεται εγγραφή, και όποιος το πετά χρειάζεται πιστοποιητικό, που βγαίνει online. Η εγγραφή από άλλη χώρα της ΕΕ ισχύει και εδώ.",
+            "Μην πετάτε πάνω από τα 120 μέτρα, κρατήστε το drone στο οπτικό σας πεδίο και μην πετάτε πάνω από συγκεντρωμένο κόσμο.",
+            "Συμβουλευτείτε τον επίσημο χάρτη στο drones.gov.cy. Η πόλη της Πάφου είναι κοντά στο αεροδρόμιο, και οι ζώνες γύρω από τα αεροδρόμια και τις Βρετανικές Βάσεις είναι κλειστές ή χρειάζονται άδεια.",
+            "Μην πετάτε πάνω από αρχαιολογικούς χώρους, ούτε κοντά σε πουλιά που φωλιάζουν ή σε παραλίες χελωνών."
+          ]
+        },
+        {
+          "h": "Γκρεμοί και αψίδες",
+          "p": [
+            "Τον Απρίλιο του 2023 ένας άνθρωπος που ήταν εδώ για διακοπές έπεσε στις θαλάσσιες σπηλιές της Αγίας Νάπας την ώρα που έβγαζε φωτογραφίες, και σκοτώθηκε. Ο βράχος στο Κάβο Γκρέκο, στην Πέγεια και στα White Rocks είναι μαλακός και φαγωμένος από κάτω. Αν ένα μέρος έχει φράχτη, υπάρχει λόγος."
+          ]
+        }
+      ],
+      "photosText": "Οι δύο αναρτήσεις από όπου βγήκε αυτή η λίστα: μια σειρά φωτογραφιών από την περιοχή της Πάφου και ένα reel με μέρη σε όλο το νησί.",
+      "posts": {
+        "DZ4Zn7cimaH": "Σημεία για φωτογραφίες γύρω από την Πάφο, από τον Άσπρο Ποταμό ως τον φάρο.",
+        "Ce0GSZMKPN_": "Μέρη σε όλη την Κύπρο, από τη Γαλάζια Λίμνη ως την Παραλία Νησί."
+      },
+      "faq": [
+        {
+          "q": "Πού βρίσκεται η Γέφυρα της Αγάπης (Love Bridge) στην Κύπρο;",
+          "a": "Στην Αγία Νάπα, στη Λεωφόρο Κρύου Νερού, κοντά στο Πάρκο Γλυπτικής. Η αψίδα στο Κάβο Γκρέκο είναι άλλη, η Καμάρα του Κόρακα, και είναι περιφραγμένη."
+        },
+        {
+          "q": "Πού είναι οι λευκοί βράχοι κοντά στη Λεμεσό;",
+          "a": "Ανατολικά της πόλης. Το σημείο που ο χάρτης ονομάζει White Rocks είναι στον Άγιο Γεώργιο Αλαμάνο· οι λευκοί γκρεμοί με τη σκούρα άμμο είναι στο Governor's Beach, περίπου 3 χλμ. πιο ανατολικά."
+        },
+        {
+          "q": "Μπορώ να πετάξω drone στην Κύπρο;",
+          "a": "Ναι, με εγγραφή και πιστοποιητικό χειριστή που ισχύει στην ΕΕ, έξω από τις κλειστές ζώνες του επίσημου χάρτη στο drones.gov.cy. Την άνοιξη του 2026 απαγορεύτηκαν για σχεδόν δύο μήνες όλες οι πτήσεις πολιτικών drone, γι' αυτό δείτε τις ειδήσεις πριν από το ταξίδι."
+        },
+        {
+          "q": "Ποιος μήνας είναι ο καλύτερος για φωτογραφίες στην Κύπρο;",
+          "a": "Ο Μάρτιος και ο Απρίλιος για πράσινους λόφους και λουλούδια, ο Οκτώβριος και ο Νοέμβριος για καθαρή ατμόσφαιρα και απαλό φως. Το καλοκαίρι βγείτε νωρίς το πρωί και αργά το απόγευμα."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מקומות לצילום",
+      "h1": "מקומות לצילום בקפריסין: 16 מקומות מהפיד",
+      "seoTitle": "מקומות לצילום בקפריסין: 16 נקודות ומתי להגיע",
+      "desc": "שישה עשר מקומות לצילום בקפריסין, מפאפוס עד איה נאפה: מה מצלמים, מתי האור הכי טוב, איך מגיעים, ומה הכללים לגבי רחפנים וצוקים.",
+      "kicker": "ממערות הים של פגיה עד גשר האהבה של איה נאפה",
+      "lead": "אלה המקומות שחוזרים שוב ושוב בתמונות מקפריסין. לקחנו אותם משני פוסטים באינסטגרם, אחד על פאפוס ואחד על כל האי, בדקנו איפה כל אחד מהם באמת נמצא והוספנו את מה שלא כתוב מתחת לתמונה: האור, החניה, הכרטיס והשפה שכדאי להתרחק ממנה.",
+      "facts": [
+        {
+          "k": "מקומות",
+          "v": "16, מאקמאס עד איה נאפה"
+        },
+        {
+          "k": "אור של שקיעה",
+          "v": "החוף המערבי, מפאפוס עד אקמאס"
+        },
+        {
+          "k": "אור של בוקר",
+          "v": "איה נאפה, כף גרקו ופרוטרס"
+        },
+        {
+          "k": "עם כרטיס",
+          "v": "המגדלור של פאפוס (כרטיס לפארק €4.50); השאר בחינם או שייכים למלון או למועדון גולף"
+        },
+        {
+          "k": "רחפן",
+          "v": "רישום, המפה הרשמית וגובה של 120 מטר לכל היותר"
+        }
+      ],
+      "body": [
+        {
+          "h": "תכננו לפי האור, לא לפי המפה",
+          "p": [
+            "פאפוס פונה מערבה ופרוטרס פונה מזרחה. לכן החוף שבין סלע אפרודיטה לאקמאס מתאים לערב, וכף גרקו והמפרצים שליד פרוטרס מתאימים לבוקר המוקדם. לימסול פונה דרומה, והיא טובה בשני קצות היום.",
+            "בצהרי הקיץ הכול נראה שטוח ולבן. את השעות האלה שמרו לכפר, למפל בצל או לשחייה."
+          ]
+        },
+        {
+          "h": "מה ללבוש ועוד כמה דברים קטנים",
+          "ul": [
+            "סלעים לבנים מחזירים הרבה אור. בגדים בהירים נעלמים על הרקע שלהם, צבע חזק וחלק לא.",
+            "קחו נעליים שמתאימות לסלעים. לרבים מהמקומות מגיעים בהליכה קצרה על אבנים חדות.",
+            "במלונות ובמועדוני גולף אתם אורחים: בואו לארוחת צהריים או לקפה, ושאלו לפני שאתם מתחילים צילומים.",
+            "אל תצלמו אנשים בחוף בלי לשאול אותם."
+          ]
+        }
+      ],
+      "itemsH": "שישה עשר מקומות ברחבי האי",
+      "itemsP": "תשעת הראשונים נמצאים סביב פאפוס, והאחרים לאורך הדרך לאיה נאפה.",
+      "items": {
+        "white-river": {
+          "k": "פגיה. ערב",
+          "p": [
+            "חלוקים, שפך נחל בהיר ואופק פתוח. על החוף לא בנוי דבר, ולכן אין בתמונה כלום חוץ מאבן, מים ושמיים."
+          ],
+          "chips": [
+            "בחינם",
+            "ערב"
+          ]
+        },
+        "sea-caves": {
+          "n": "מערות הים והספינה Edro III",
+          "k": "פגיה. ערב",
+          "p": [
+            "קשתות לבנות, מערות וספינה חלודה על הסלעים. כדי לצלם את הספינה מול השמש, הגיעו חצי שעה לפני השקיעה. הצוקים חלולים מלמטה: קחו עוד צעד אחורה לפני שאתם מצלמים."
+          ],
+          "chips": [
+            "בחינם",
+            "ערב"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "בין קורל ביי לאגיוס גאורגיוס. בוקר או ערב",
+          "p": [
+            "חוף מוצל מתחת לעצי זית, בניהול של אתר נופש גדול. לידו נמצא Kafizis, חוף ציבורי עם דגל כחול בין הסלעים, וקצת צפונה משם נמל אגיוס גאורגיוס עם הכנסייה על הצוק."
+          ],
+          "chips": [
+            "חוף של אתר נופש",
+            "Kafizis בחינם"
+          ]
+        },
+        "lighthouse": {
+          "k": "קאטו פאפוס. אחר הצהריים המאוחרים",
+          "p": [
+            "מגדל לבן מ־1888 ליד תיאטרון רומי. הכרטיס לפארק הארכאולוגי כולל גם את הפסיפסים. כדי לצלם את המגדל בשקיעה לכו בשביל החוף שמחוץ לגדר, כי הפארק נסגר מוקדם."
+          ],
+          "chips": [
+            "כרטיס לפארק €4.50",
+            "ערב"
+          ]
+        },
+        "petra": {
+          "n": "סלע אפרודיטה (פטרה טו רומיו)",
+          "k": "בין פאפוס ללימסול. ערב",
+          "p": [
+            "הזווית הקלאסית היא מלמעלה, עם הסלע בים והגלים סביבו. כביש החוף סואן, אז עצרו רק בחניון והסתכלו פעמיים לפני שאתם חוצים."
+          ],
+          "chips": [
+            "בחינם",
+            "ערב"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "אקמאס. בוקר מאוחר",
+          "p": [
+            "הצבע אמיתי: חול בהיר מתחת למים צלולים. הוא הכי חזק כשהשמש גבוהה, ולכן זה המקום היחיד ברשימה שמתאים לאמצע היום. רוב האנשים מגיעים בסירה מלאצ'י."
+          ],
+          "chips": [
+            "בסירה",
+            "צהריים"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa והחוף של לאצ'י",
+          "k": "ליד לאצ'י. בוקר",
+          "p": [
+            "מלון שבנוי כמו כפר לבן קטן מעל המפרץ. זה מלון פעיל, אז אם אתם לא מתארחים בו, שאלו לפני שאתם נכנסים. בחורף הוא סגור, והוא אמור להיפתח שוב בסביבות 19 במרץ 2027."
+          ],
+          "chips": [
+            "מלון",
+            "סגור בחורף"
+          ]
+        },
+        "episkopi": {
+          "n": "הסלע של אפיסקופי",
+          "k": "עמק אזוסה, 25 דקות מפאפוס. בוקר או ערב",
+          "p": [
+            "קיר אחד של אבן גיר, בגובה של כ־70 מטר, מעל כפר קטן, ועל ראשו כנסייה. בזים מקננים בסלע, אז השאירו את הרחפן בתיק."
+          ],
+          "chips": [
+            "בחינם"
+          ]
+        },
+        "golf": {
+          "n": "Minthis ו־Aphrodite Hills",
+          "k": "מועדוני גולף ליד פאפוס. בוקר",
+          "p": [
+            "מסלולי דשא ירוקים, מנזר מהמאה ה־12 ב־Minthis וערוץ שחוצים בגומה ה־7 ב־Aphrodite Hills. לכו רק במקומות שמותרים למבקרים: כדור גולף עף מהר. שאלו בבית המועדון."
+          ],
+          "chips": [
+            "לאורחי המועדון"
+          ]
+        },
+        "millomeris": {
+          "n": "מפל מילומריס",
+          "k": "פלטרס, טרודוס. בכל שעה, הכי טוב אחרי גשם",
+          "p": [
+            "סרט מים גבוה בערוץ ירוק מתחת לכפר. השביל הוא 1.2 ק״מ, תלול וחלקלק, אז נעלו נעליים מתאימות. הוא לא הופיע ברשימת השבילים שנסגרו בדצמבר 2026."
+          ],
+          "chips": [
+            "בחינם",
+            "צל"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina ומולוס",
+          "k": "לימסול. השעה הכחולה",
+          "p": [
+            "יאכטות, בתים נמוכים על המים ואורות שנדלקים אחרי השקיעה. ממש ליד מתחיל מולוס, הפארק שעל קו המים, עם שבילי הליכה מעל הים ופסלים מודרניים."
+          ],
+          "chips": [
+            "הכניסה חופשית",
+            "ערב"
+          ]
+        },
+        "white-rocks": {
+          "n": "הסלעים הלבנים (White Rocks)",
+          "k": "מזרחית ללימסול. בוקר או אחר הצהריים המאוחרים",
+          "p": [
+            "קירטון לבן וחלק שנראה כמו שלג ליד ים כחול. בשם הזה קוראים לשני מקומות, אגיוס גאורגיוס אלמאנוס וחוף המושל (Governor's Beach), וביניהם כ־3 ק״מ של חוף. קירטון רטוב חלקלק מאוד."
+          ],
+          "chips": [
+            "בחינם"
+          ]
+        },
+        "lefkara": {
+          "k": "בין לימסול ללרנקה. בוקר",
+          "p": [
+            "סמטאות אבן, דלתות ישנות ונשים שעושות תחרה. הגיעו לפני אוטובוסי התיירים, ושאלו לפני שאתם מצלמים אנשים בעבודה."
+          ],
+          "chips": [
+            "בחינם"
+          ]
+        },
+        "love-bridge": {
+          "k": "איה נאפה. בוקר",
+          "p": [
+            "קשת טבעית מעל הים, שמוכרת מתמונות חתונה. היא לא בכף גרקו, כמו שכתוב מתחת לתמונות רבות, אלא בעיר עצמה, ליד פארק הפסלים. צלמו את הקשת מהצד ואל תעמדו עליה."
+          ],
+          "chips": [
+            "בחינם"
+          ]
+        },
+        "cape-greco": {
+          "k": "בין איה נאפה לפרוטרס. זריחה",
+          "p": [
+            "צוקים, קפלה לבנה ליד המים ועוד קשת טבעית, קמארה טו קורקה, שמוקפת גדר. מערות הים מגודרות מאז מאי 2026, ואסור לקפוץ מהן."
+          ],
+          "chips": [
+            "בחינם",
+            "זריחה"
+          ]
+        },
+        "nissi": {
+          "k": "איה נאפה. בוקר מוקדם",
+          "p": [
+            "חול לבן, מים רדודים ואי קטן שאפשר להגיע אליו בהליכה במים. הגיעו מוקדם בבוקר או מחוץ לעונה: בקיץ זה חוף של מסיבות."
+          ],
+          "chips": [
+            "בחינם",
+            "בוקר מוקדם"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "אם אתם מביאים רחפן",
+          "ul": [
+            "חלים כאן כללי האיחוד האירופי. רחפן עם מצלמה חייב ברישום, והמטיס צריך תעודה שמוציאים באינטרנט. רישום ממדינה אחרת באיחוד תקף גם כאן.",
+            "אל תטיסו מעל 120 מטר, שמרו על קשר עין עם הרחפן ואל תטיסו אותו מעל קבוצות של אנשים.",
+            "היעזרו במפה הרשמית באתר drones.gov.cy. העיר פאפוס קרובה לשדה התעופה, והאזורים שסביב שדות התעופה והבסיסים הבריטיים סגורים או דורשים אישור.",
+            "אל תטיסו מעל אתרים ארכאולוגיים, ולא ליד ציפורים מקננות או חופי צבים."
+          ]
+        },
+        {
+          "h": "שפת הצוק וקשתות",
+          "p": [
+            "באפריל 2023 נהרג תייר שנפל ליד מערות הים של איה נאפה בזמן שצילם. הסלע בכף גרקו, בפגיה ובסלעים הלבנים רך, והים אוכל אותו מלמטה. אם מקום מגודר, יש לזה סיבה."
+          ]
+        }
+      ],
+      "photosText": "שני הפוסטים שמהם נלקחה הרשימה: סדרת תמונות מסביבות פאפוס ורילס עם מקומות מכל האי.",
+      "posts": {
+        "DZ4Zn7cimaH": "מקומות לצילום סביב פאפוס, מחוף הנהר הלבן עד המגדלור.",
+        "Ce0GSZMKPN_": "מקומות בכל קפריסין, מהלגונה הכחולה עד חוף ניסי."
+      },
+      "faq": [
+        {
+          "q": "איפה נמצא גשר האהבה בקפריסין?",
+          "a": "באיה נאפה, ב־Kryou Nerou Avenue, ליד פארק הפסלים. הקשת שבכף גרקו היא קשת אחרת, קמארה טו קורקה, והיא מגודרת."
+        },
+        {
+          "q": "איפה הסלעים הלבנים ליד לימסול?",
+          "a": "מזרחית לעיר. הנקודה שמופיעה במפה בשם White Rocks נמצאת באגיוס גאורגיוס אלמאנוס; הצוקים הלבנים עם החול הכהה הם בחוף המושל (Governor's Beach), כ־3 ק״מ מזרחה משם."
+        },
+        {
+          "q": "מותר להטיס רחפן בקפריסין?",
+          "a": "כן, עם רישום ותעודת מטיס שתקפים באיחוד האירופי, ומחוץ לאזורים הסגורים שבמפה הרשמית באתר drones.gov.cy. באביב 2026 נאסרו כל טיסות הרחפנים האזרחיות למשך כמעט חודשיים, אז בדקו את החדשות לפני הנסיעה."
+        },
+        {
+          "q": "באיזה חודש הכי כדאי לצלם בקפריסין?",
+          "a": "במרץ ובאפריל בשביל גבעות ירוקות ופרחים, באוקטובר ובנובמבר בשביל אוויר צלול ואור רך. בקיץ צלמו מוקדם בבוקר ולקראת ערב."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Miejsca na zdjęcia",
+      "h1": "Gdzie robić zdjęcia na Cyprze: 16 miejsc z Instagrama",
+      "seoTitle": "Gdzie robić zdjęcia na Cyprze: 16 miejsc i kiedy iść",
+      "desc": "Szesnaście miejsc na zdjęcia na Cyprze, od Pafos po Ayia Napę: co widać w kadrze, kiedy światło jest najlepsze, jak dotrzeć, zasady dla dronów i na klifach.",
+      "kicker": "Od morskich jaskiń w Peyii po Most Miłości w Ayia Napie",
+      "lead": "To miejsca, które wciąż widzisz na zdjęciach z Cypru. Wzięliśmy je z dwóch postów na Instagramie, jednego o Pafos i jednego o całej wyspie, sprawdziliśmy, gdzie naprawdę leżą, i dodaliśmy to, o czym podpisy milczą: światło, parking, bilet i krawędź, od której lepiej trzymać się z daleka.",
+      "facts": [
+        {
+          "k": "Miejsca",
+          "v": "16, od Akamas po Ayia Napę"
+        },
+        {
+          "k": "Światło o zachodzie",
+          "v": "Zachodnie wybrzeże, od Pafos po Akamas"
+        },
+        {
+          "k": "Światło poranne",
+          "v": "Ayia Napa, przylądek Greco i Protaras"
+        },
+        {
+          "k": "Z biletem",
+          "v": "Latarnia morska w Pafos (bilet do parku 4,50 €); pozostałe miejsca są bezpłatne albo należą do hotelu lub klubu golfowego"
+        },
+        {
+          "k": "Dron",
+          "v": "Rejestracja, oficjalna mapa i najwyżej 120 m"
+        }
+      ],
+      "body": [
+        {
+          "h": "Planuj według światła, nie według mapy",
+          "p": [
+            "Pafos patrzy na zachód, a Protaras na wschód. Dlatego wybrzeże od Skały Afrodyty po Akamas jest na wieczór, a przylądek Greco i zatoki koło Protaras na wczesny ranek. Limassol jest zwrócony na południe i dobrze wypada zarówno rano, jak i wieczorem.",
+            "Latem w południe wszystko wygląda płasko i biało. Te godziny zostaw na wioskę, wodospad w cieniu albo kąpiel."
+          ]
+        },
+        {
+          "h": "W co się ubrać i inne drobiazgi",
+          "ul": [
+            "Białe skały odbijają dużo światła. Jasne ubrania na nich giną, gładkie w żywym kolorze nie.",
+            "Weź buty na skały. Do wielu z tych miejsc trzeba kawałek przejść po ostrych kamieniach.",
+            "W hotelach i klubach golfowych jesteś gościem: przyjdź na lunch albo kawę i zapytaj, zanim zaczniesz sesję.",
+            "Nie fotografuj ludzi na plaży bez pytania."
+          ]
+        }
+      ],
+      "itemsH": "Szesnaście miejsc na całej wyspie",
+      "itemsP": "Pierwsze dziewięć leży w okolicach Pafos, pozostałe po drodze do Ayia Napy.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Wieczorem",
+          "p": [
+            "Kamyki, jasne ujście rzeki i otwarty horyzont. Na brzegu nie ma żadnych budynków, więc w kadrze zostają tylko kamień, woda i niebo."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wieczór"
+          ]
+        },
+        "sea-caves": {
+          "n": "Morskie jaskinie i wrak Edro III",
+          "k": "Peyia. Wieczorem",
+          "p": [
+            "Białe łuki, jaskinie i zardzewiały statek na skałach. Jeśli chcesz mieć statek pod słońce, przyjdź pół godziny przed zachodem. Klify są podmyte od spodu: zrób zdjęcie o krok dalej od krawędzi."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wieczór"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Między Coral Bay a Agios Georgios. Rano lub wieczorem",
+          "p": [
+            "Zacieniona plaża pod drzewami oliwnymi, prowadzona przez duży resort. Obok leży Kafizis, publiczna plaża z Błękitną Flagą wśród skał, a nieco dalej na północ port Agios Georgios z kościołem na klifie."
+          ],
+          "chips": [
+            "Plaża resortu",
+            "Kafizis bezpłatnie"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Pafos. Późnym popołudniem",
+          "p": [
+            "Biała wieża z 1888 roku obok rzymskiego teatru. Bilet do parku archeologicznego obejmuje też mozaiki. Wieżę o zachodzie słońca fotografuj z nadmorskiej ścieżki za ogrodzeniem, bo park zamyka się wcześnie."
+          ],
+          "chips": [
+            "Bilet do parku 4,50 €",
+            "Wieczór"
+          ]
+        },
+        "petra": {
+          "n": "Skała Afrodyty (Petra tou Romiou)",
+          "k": "Między Pafos a Limassolem. Wieczorem",
+          "p": [
+            "Klasyczne ujęcie robi się z góry: skała w morzu i fale wokół niej. Nadmorska droga jest ruchliwa, więc zatrzymuj się tylko na parkingu i dobrze się rozejrzyj, zanim przejdziesz na drugą stronę."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wieczór"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. Późnym rankiem",
+          "p": [
+            "Ten kolor jest prawdziwy: jasny piasek pod przejrzystą wodą. Najmocniejszy jest wtedy, gdy słońce stoi wysoko, więc to jedyne miejsce na środek dnia. Większość ludzi przypływa łodzią z Latchi."
+          ],
+          "chips": [
+            "Łodzią",
+            "Południe"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa i wybrzeże Latchi",
+          "k": "Koło Latchi. Rano",
+          "p": [
+            "Hotel zbudowany jak mała biała wioska nad zatoką. To działający hotel, więc jeśli w nim nie mieszkasz, zapytaj, zanim wejdziesz. Zimą jest zamknięty i powinien się znów otworzyć około 19 marca 2027 roku."
+          ],
+          "chips": [
+            "Hotel",
+            "Zimą zamknięty"
+          ]
+        },
+        "episkopi": {
+          "n": "Skała Episkopi",
+          "k": "Dolina Ezousa, 25 minut od Pafos. Rano lub wieczorem",
+          "p": [
+            "Pojedyncza wapienna ściana wysoka na około 70 metrów nad małą wioską, z kościołem na szczycie. Na skale gniazdują sokoły, więc dron niech zostanie w torbie."
+          ],
+          "chips": [
+            "Bezpłatnie"
+          ]
+        },
+        "golf": {
+          "n": "Minthis i Aphrodite Hills",
+          "k": "Kluby golfowe koło Pafos. Rano",
+          "p": [
+            "Zielone fairwaye, klasztor z XII wieku w Minthis i wąwóz w poprzek 7. dołka w Aphrodite Hills. Chodź tylko tam, gdzie wolno wchodzić odwiedzającym: piłka golfowa leci szybko. Zapytaj w budynku klubowym."
+          ],
+          "chips": [
+            "Dla gości klubu"
+          ]
+        },
+        "millomeris": {
+          "n": "Wodospad Millomeris",
+          "k": "Platres, Troodos. O każdej porze, najlepiej po deszczu",
+          "p": [
+            "Wysoka wstęga wody w zielonym wąwozie pod wioską. Ścieżka ma 1,2 km, jest stroma i śliska, więc włóż porządne buty. Nie było jej na liście szlaków zamkniętych w grudniu 2026 roku."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Cień"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina i Molos",
+          "k": "Limassol. O niebieskiej godzinie",
+          "p": [
+            "Jachty, niskie domy na wodzie i światła, które zapalają się po zachodzie słońca. Tuż obok zaczyna się nadmorski park Molos z pomostami nad wodą i nowoczesnymi rzeźbami."
+          ],
+          "chips": [
+            "Bezpłatny spacer",
+            "Wieczór"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks (Białe Skały)",
+          "k": "Na wschód od Limassolu. Rano lub późnym popołudniem",
+          "p": [
+            "Gładka biała kreda, która obok niebieskiego morza wygląda jak śnieg. Tak nazywa się dwa miejsca, Agios Georgios Alamanos i Governor's Beach, które dzieli około 3 km wybrzeża. Mokra kreda jest bardzo śliska."
+          ],
+          "chips": [
+            "Bezpłatnie"
+          ]
+        },
+        "lefkara": {
+          "k": "Między Limassolem a Larnaką. Rano",
+          "p": [
+            "Kamienne uliczki, stare drzwi i kobiety robiące koronki. Przyjedź, zanim dotrą autokary z wycieczkami, i zapytaj, zanim sfotografujesz kogoś przy pracy."
+          ],
+          "chips": [
+            "Bezpłatnie"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Rano",
+          "p": [
+            "Naturalny łuk nad morzem, znany ze ślubnych zdjęć. Nie leży na przylądku Greco, jak głosi wiele podpisów, tylko w mieście, koło Parku Rzeźby. Zdjęcie łuku rób z boku i nie stawaj na nim."
+          ],
+          "chips": [
+            "Bezpłatnie"
+          ]
+        },
+        "cape-greco": {
+          "k": "Między Ayia Napą a Protaras. O wschodzie słońca",
+          "p": [
+            "Klify, biała kapliczka nad wodą i jeszcze jeden naturalny łuk, Kamara tou Koraka, który jest ogrodzony. Morskie jaskinie są ogrodzone od maja 2026 roku, a skakanie z nich jest zakazane."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wschód słońca"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Wczesnym rankiem",
+          "p": [
+            "Biały piasek, płytka woda i wysepka, do której można dojść, brodząc. Przyjdź wcześnie rano albo poza sezonem: latem to plaża imprezowa."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wczesny ranek"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Jeśli zabierasz drona",
+          "ul": [
+            "Obowiązują przepisy unijne. Dron z kamerą musi być zarejestrowany, a pilot potrzebuje certyfikatu, który robi się online. Rejestracja z innego kraju UE jest tu ważna.",
+            "Nie lataj wyżej niż 120 metrów, miej drona w zasięgu wzroku i nie lataj nad grupami ludzi.",
+            "Korzystaj z oficjalnej mapy na drones.gov.cy. Miasto Pafos leży blisko lotniska, a strefy wokół lotnisk i brytyjskich baz są zamknięte lub wymagają pozwolenia.",
+            "Nie lataj nad stanowiskami archeologicznymi ani w pobliżu gniazdujących ptaków i plaż żółwi."
+          ]
+        },
+        {
+          "h": "Krawędzie i łuki",
+          "p": [
+            "W kwietniu 2023 roku przy morskich jaskiniach w Ayia Napie zginął turysta, który spadł podczas robienia zdjęć. Skała na przylądku Greco, w Peyii i przy White Rocks jest miękka i podmyta od spodu. Jeśli jakieś miejsce jest ogrodzone, to nie bez powodu."
+          ]
+        }
+      ],
+      "photosText": "Dwa posty, z których pochodzi ta lista: seria zdjęć z okolic Pafos i rolka z miejscami z całej wyspy.",
+      "posts": {
+        "DZ4Zn7cimaH": "Miejsca na zdjęcia w okolicach Pafos, od White River po latarnię morską.",
+        "Ce0GSZMKPN_": "Miejsca z całego Cypru, od Błękitnej Laguny po plażę Nissi."
+      },
+      "faq": [
+        {
+          "q": "Gdzie na Cyprze jest Most Miłości (Love Bridge)?",
+          "a": "W Ayia Napie, przy alei Kryou Nerou, koło Parku Rzeźby. Łuk na przylądku Greco to inne miejsce, Kamara tou Koraka, i jest ogrodzony."
+        },
+        {
+          "q": "Gdzie są białe skały koło Limassolu?",
+          "a": "Na wschód od miasta. Punkt nazwany na mapie White Rocks leży przy Agios Georgios Alamanos; białe klify z ciemnym piaskiem są na Governor's Beach, około 3 km dalej na wschód."
+        },
+        {
+          "q": "Czy na Cyprze można latać dronem?",
+          "a": "Tak, z rejestracją i certyfikatem pilota ważnymi w UE, poza strefami zamkniętymi na oficjalnej mapie drones.gov.cy. Wiosną 2026 roku przez prawie dwa miesiące obowiązywał zakaz wszystkich cywilnych lotów dronami, więc przed wyjazdem sprawdź wiadomości."
+        },
+        {
+          "q": "Który miesiąc jest na Cyprze najlepszy na zdjęcia?",
+          "a": "Marzec i kwiecień, jeśli chcesz zielonych wzgórz i kwiatów, październik i listopad, jeśli wolisz przejrzyste powietrze i miękkie światło. Latem fotografuj wcześnie i późno."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Fotospots",
+      "h1": "Fotospots auf Zypern: 16 Orte aus dem Feed",
+      "seoTitle": "Fotospots auf Zypern: 16 Orte und die beste Zeit",
+      "desc": "Sechzehn Fotospots auf Zypern von Paphos bis Ayia Napa: was auf dem Bild ist, wann das Licht am besten ist, wie man hinkommt, Regeln für Drohnen und Klippen.",
+      "kicker": "Von den Meereshöhlen von Peyia bis zur Love Bridge in Ayia Napa",
+      "lead": "Das sind die Orte, die man auf Bildern aus Zypern immer wieder sieht. Wir haben sie aus zwei Instagram-Beiträgen übernommen, einem über Paphos und einem über die ganze Insel, haben nachgesehen, wo jeder Ort wirklich liegt, und ergänzt, was in der Bildunterschrift fehlt: das Licht, das Parken, das Ticket und die Kante, von der man wegbleiben sollte.",
+      "facts": [
+        {
+          "k": "Orte",
+          "v": "16, von Akamas bis Ayia Napa"
+        },
+        {
+          "k": "Licht bei Sonnenuntergang",
+          "v": "Die Westküste von Paphos bis Akamas"
+        },
+        {
+          "k": "Morgenlicht",
+          "v": "Ayia Napa, Kap Greco und Protaras"
+        },
+        {
+          "k": "Mit Ticket",
+          "v": "Leuchtturm von Paphos (Parkticket 4,50 €); alles andere ist kostenlos oder gehört zu einem Hotel oder Golfclub"
+        },
+        {
+          "k": "Drohne",
+          "v": "Registrierung, die offizielle Karte und höchstens 120 m"
+        }
+      ],
+      "body": [
+        {
+          "h": "Nach dem Licht planen, nicht nach der Karte",
+          "p": [
+            "Paphos blickt nach Westen, Protaras nach Osten. Die Küste vom Felsen der Aphrodite bis Akamas ist also etwas für den Abend, Kap Greco und die Buchten bei Protaras sind etwas für den frühen Morgen. Limassol liegt nach Süden und ist morgens wie abends gut.",
+            "Im Sommer ist mittags alles flach und weiß. Diese Stunden besser für ein Dorf, einen Wasserfall im Schatten oder zum Schwimmen nutzen."
+          ]
+        },
+        {
+          "h": "Was man anzieht, und andere Kleinigkeiten",
+          "ul": [
+            "Weiße Felsen werfen viel Licht zurück. Helle Kleidung verschwindet darauf, eine kräftige einfarbige nicht.",
+            "Schuhe für felsigen Boden mitnehmen. Zu vielen dieser Orte geht man ein kurzes Stück über scharfkantige Steine.",
+            "In Hotels und Golfclubs ist man zu Gast: zum Mittagessen oder auf einen Kaffee kommen und fragen, bevor man für ein Shooting aufbaut.",
+            "Am Strand niemanden fotografieren, ohne zu fragen."
+          ]
+        }
+      ],
+      "itemsH": "Sechzehn Orte auf der ganzen Insel",
+      "itemsP": "Die ersten neun liegen rund um Paphos, die anderen auf dem Weg nach Ayia Napa.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Abends",
+          "p": [
+            "Kies, eine helle Flussmündung und ein freier Horizont. Am Ufer ist nichts gebaut, deshalb ist auf dem Bild nichts als Stein, Wasser und Himmel."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Abends"
+          ]
+        },
+        "sea-caves": {
+          "n": "Meereshöhlen und das Wrack der Edro III",
+          "k": "Peyia. Abends",
+          "p": [
+            "Weiße Bögen, Höhlen und ein rostiges Schiff auf den Felsen. Für das Schiff im Gegenlicht eine halbe Stunde vor Sonnenuntergang kommen. Die Klippen sind unterspült: das Foto lieber einen Schritt weiter hinten machen."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Abends"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Zwischen Coral Bay und Agios Georgios. Morgens oder abends",
+          "p": [
+            "Ein schattiger Strand unter Olivenbäumen, betrieben von einem großen Resort. Daneben liegt zwischen Felsen Kafizis, ein öffentlicher Strand mit Blauer Flagge, und etwas weiter nördlich der Hafen von Agios Georgios mit einer Kirche auf der Klippe."
+          ],
+          "chips": [
+            "Strand des Resorts",
+            "Kafizis kostenlos"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Paphos. Später Nachmittag",
+          "p": [
+            "Ein weißer Turm von 1888 neben einem römischen Theater. Das Ticket für den archäologischen Park gilt auch für die Mosaiken. Für den Turm bei Sonnenuntergang besser den Küstenweg außerhalb des Zauns nehmen, denn der Park schließt früh."
+          ],
+          "chips": [
+            "Parkticket 4,50 €",
+            "Abends"
+          ]
+        },
+        "petra": {
+          "n": "Felsen der Aphrodite (Petra tou Romiou)",
+          "k": "Zwischen Paphos und Limassol. Abends",
+          "p": [
+            "Der klassische Blick ist der von oben, mit dem Felsen im Meer und den Wellen ringsum. Auf der Küstenstraße ist viel Verkehr, also nur auf dem Parkplatz halten und zweimal schauen, bevor man die Straße überquert."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Abends"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. Später Vormittag",
+          "p": [
+            "Die Farbe ist echt: heller Sand unter klarem Wasser. Am kräftigsten ist sie, wenn die Sonne hoch steht, deshalb ist das der eine Ort für die Tagesmitte. Die meisten kommen mit dem Boot von Latchi."
+          ],
+          "chips": [
+            "Mit dem Boot",
+            "Mittags"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa und die Küste von Latchi",
+          "k": "Bei Latchi. Morgens",
+          "p": [
+            "Ein Hotel, gebaut wie ein kleines weißes Dorf über der Bucht. Hier läuft normaler Hotelbetrieb, also vor dem Hineingehen fragen, wenn man dort nicht wohnt. Im Winter ist es geschlossen und soll um den 19. März 2027 wieder öffnen."
+          ],
+          "chips": [
+            "Hotel",
+            "Im Winter geschlossen"
+          ]
+        },
+        "episkopi": {
+          "n": "Felsen von Episkopi",
+          "k": "Ezousa-Tal, 25 Minuten von Paphos. Morgens oder abends",
+          "p": [
+            "Eine einzelne, etwa 70 Meter hohe Kalksteinwand über einem kleinen Dorf, mit einer Kirche obendrauf. Am Felsen nisten Falken, also die Drohne in der Tasche lassen."
+          ],
+          "chips": [
+            "Kostenlos"
+          ]
+        },
+        "golf": {
+          "n": "Minthis und Aphrodite Hills",
+          "k": "Golfclubs bei Paphos. Morgens",
+          "p": [
+            "Grüne Fairways, in Minthis ein Kloster aus dem 12. Jahrhundert und in Aphrodite Hills eine Schlucht, die an Loch 7 überspielt wird. Nur dort gehen, wo Besucher erlaubt sind: Ein Golfball fliegt schnell. Im Clubhaus fragen."
+          ],
+          "chips": [
+            "Für Gäste des Clubs"
+          ]
+        },
+        "millomeris": {
+          "n": "Millomeris-Wasserfall",
+          "k": "Platres, Troodos. Jederzeit, am besten nach Regen",
+          "p": [
+            "Ein hohes, schmales Band aus Wasser in einer grünen Schlucht unterhalb des Dorfes. Der Weg ist 1,2 km lang, steil und rutschig, also feste Schuhe anziehen. Auf der Liste der im Dezember 2026 gesperrten Wege stand er nicht."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Schatten"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina und Molos",
+          "k": "Limassol. Blaue Stunde",
+          "p": [
+            "Jachten, niedrige Häuser am Wasser und Lichter, die nach Sonnenuntergang angehen. Gleich daneben beginnt der Uferpark Molos mit Stegen über dem Wasser und modernen Skulpturen."
+          ],
+          "chips": [
+            "Kostenloser Spaziergang",
+            "Abends"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks (Weiße Felsen)",
+          "k": "Östlich von Limassol. Morgens oder am späten Nachmittag",
+          "p": [
+            "Glatte weiße Kreide, die neben dem blauen Meer wie Schnee aussieht. Den Namen tragen zwei Orte, Agios Georgios Alamanos und Governor's Beach, dazwischen liegen etwa 3 km Küste. Nasse Kreide ist sehr rutschig."
+          ],
+          "chips": [
+            "Kostenlos"
+          ]
+        },
+        "lefkara": {
+          "k": "Zwischen Limassol und Larnaka. Morgens",
+          "p": [
+            "Steingassen, alte Türen und Frauen, die Spitze sticken. Vor den Reisebussen kommen und fragen, bevor man Menschen bei der Arbeit fotografiert."
+          ],
+          "chips": [
+            "Kostenlos"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Morgens",
+          "p": [
+            "Ein natürlicher Bogen über dem Meer, bekannt von Hochzeitsfotos. Er liegt nicht am Kap Greco, wie es in vielen Bildunterschriften heißt, sondern im Ort, beim Skulpturenpark. Den Bogen von der Seite fotografieren und nicht daraufstellen."
+          ],
+          "chips": [
+            "Kostenlos"
+          ]
+        },
+        "cape-greco": {
+          "k": "Zwischen Ayia Napa und Protaras. Sonnenaufgang",
+          "p": [
+            "Klippen, eine weiße Kapelle am Wasser und ein weiterer natürlicher Bogen, Kamara tou Koraka, der eingezäunt ist. Auch die Meereshöhlen sind seit Mai 2026 eingezäunt, und das Springen von dort ist verboten."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Sonnenaufgang"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Früher Morgen",
+          "p": [
+            "Weißer Sand, flaches Wasser und eine kleine Insel, zu der man hinüberwaten kann. Früh am Morgen oder außerhalb der Saison kommen: Im Sommer ist das ein Partystrand."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Früher Morgen"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Wer eine Drohne mitbringt",
+          "ul": [
+            "Es gelten die EU-Regeln. Eine Drohne mit Kamera muss registriert sein, und wer sie steuert, braucht ein Online-Zertifikat. Eine Registrierung aus einem anderen EU-Land gilt auch hier.",
+            "Nicht höher als 120 Meter fliegen, die Drohne im Blick behalten und nicht über Menschengruppen fliegen.",
+            "Die offizielle Karte auf drones.gov.cy benutzen. Die Stadt Paphos liegt nah am Flughafen, und die Zonen rund um die Flughäfen und die britischen Basen sind gesperrt oder nur mit Genehmigung erlaubt.",
+            "Nicht über archäologische Stätten fliegen und nicht in die Nähe von nistenden Vögeln oder Schildkrötenstränden."
+          ]
+        },
+        {
+          "h": "Kanten und Bögen",
+          "p": [
+            "Im April 2023 starb ein Tourist, der an den Meereshöhlen von Ayia Napa beim Fotografieren abgestürzt war. Der Fels am Kap Greco, in Peyia und an den White Rocks ist weich und von unten ausgehöhlt. Wenn ein Ort eingezäunt ist, hat das einen Grund."
+          ]
+        }
+      ],
+      "photosText": "Die zwei Beiträge, aus denen diese Liste stammt: eine Fotoserie rund um Paphos und ein Reel mit Orten auf der ganzen Insel.",
+      "posts": {
+        "DZ4Zn7cimaH": "Fotospots rund um Paphos, vom White River bis zum Leuchtturm.",
+        "Ce0GSZMKPN_": "Orte auf ganz Zypern, von der Blauen Lagune bis Nissi Beach."
+      },
+      "faq": [
+        {
+          "q": "Wo ist die Love Bridge auf Zypern?",
+          "a": "In Ayia Napa, an der Kryou Nerou Avenue beim Skulpturenpark. Der Bogen am Kap Greco ist ein anderer, Kamara tou Koraka, und er ist eingezäunt."
+        },
+        {
+          "q": "Wo sind die weißen Felsen bei Limassol?",
+          "a": "Östlich der Stadt. Der Punkt, der auf der Karte White Rocks heißt, liegt in Agios Georgios Alamanos; die weißen Klippen mit dem dunklen Sand sind am Governor's Beach, etwa 3 km weiter östlich."
+        },
+        {
+          "q": "Darf man auf Zypern eine Drohne fliegen lassen?",
+          "a": "Ja, mit einer Registrierung und einem Pilotenzertifikat, die in der EU gelten, und außerhalb der gesperrten Zonen auf der offiziellen Karte auf drones.gov.cy. Im Frühjahr 2026 waren alle zivilen Drohnenflüge fast zwei Monate lang verboten, also vor der Reise die Nachrichten prüfen."
+        },
+        {
+          "q": "Welcher Monat ist für Fotos auf Zypern am besten?",
+          "a": "März und April für grüne Hügel und Blumen, Oktober und November für klare Luft und weiches Licht. Im Sommer früh und spät fotografieren."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Fotoplatser",
+      "h1": "Fotoplatser på Cypern: 16 ställen från flödet",
+      "seoTitle": "Fotoplatser på Cypern: 16 ställen och när du ska åka",
+      "desc": "Sexton fotoplatser på Cypern från Pafos till Ayia Napa: vad bilden visar, när ljuset är bäst, hur du tar dig dit och regler för drönare och klippor.",
+      "kicker": "Från havsgrottorna i Peyia till Kärleksbron i Ayia Napa",
+      "lead": "Det här är platserna du ser om och om igen på bilder från Cypern. Vi har hämtat dem från två Instagraminlägg, ett om Pafos och ett om hela ön, kontrollerat var var och en av dem verkligen ligger och lagt till det som bildtexten utelämnar: ljuset, parkeringen, biljetten och kanten du bör hålla dig borta från.",
+      "facts": [
+        {
+          "k": "Platser",
+          "v": "16, från Akamas till Ayia Napa"
+        },
+        {
+          "k": "Ljus vid solnedgången",
+          "v": "Västkusten från Pafos till Akamas"
+        },
+        {
+          "k": "Morgonljus",
+          "v": "Ayia Napa, Kap Greco och Protaras"
+        },
+        {
+          "k": "Med biljett",
+          "v": "Fyren i Pafos (parkbiljett 4,50 €); resten är gratis eller hör till ett hotell eller en golfklubb"
+        },
+        {
+          "k": "Drönare",
+          "v": "Registrering, den officiella kartan och högst 120 m"
+        }
+      ],
+      "body": [
+        {
+          "h": "Planera efter ljuset, inte efter kartan",
+          "p": [
+            "Pafos vetter mot väster och Protaras mot öster. Kusten från Afroditeklippan till Akamas passar därför på kvällen, och Kap Greco och vikarna vid Protaras tidigt på morgonen. Limassol vetter mot söder och är bra både morgon och kväll.",
+            "Mitt på dagen på sommaren är allt platt och vitt. Spara de timmarna till en by, ett vattenfall i skuggan eller ett dopp."
+          ]
+        },
+        {
+          "h": "Kläder och andra småsaker",
+          "ul": [
+            "Vita klippor kastar tillbaka mycket ljus. Ljusa kläder försvinner mot dem, en enda klar färg gör det inte.",
+            "Ta med skor som fungerar på klippor. Till många av platserna är det en kort promenad över vassa stenar.",
+            "På hotell och golfklubbar är du gäst: kom på lunch eller en kaffe, och fråga innan du riggar för en fotografering.",
+            "Fotografera inte människor på en strand utan att fråga dem."
+          ]
+        }
+      ],
+      "itemsH": "Sexton platser runt om på ön",
+      "itemsP": "De nio första ligger kring Pafos, de andra längs vägen till Ayia Napa.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Kväll",
+          "p": [
+            "Småsten, en ljus flodmynning och en öppen horisont. Ingenting är byggt på stranden, så det enda på bilden är sten, vatten och himmel."
+          ],
+          "chips": [
+            "Gratis",
+            "Kväll"
+          ]
+        },
+        "sea-caves": {
+          "n": "Havsgrottorna och vraket Edro III",
+          "k": "Peyia. Kväll",
+          "p": [
+            "Vita valv, grottor och ett rostigt fartyg på klipporna. Vill du ha fartyget mot solen kommer du en halvtimme före solnedgången. Klipporna är urholkade underifrån: ta bilden från ett steg längre bak."
+          ],
+          "chips": [
+            "Gratis",
+            "Kväll"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Mellan Coral Bay och Agios Georgios. Morgon eller kväll",
+          "p": [
+            "En skuggig strand under olivträd som drivs av ett stort resort. Intill ligger Kafizis, en allmän strand med Blå flagg bland klipporna, och lite längre norrut hamnen i Agios Georgios med en kyrka på klippan."
+          ],
+          "chips": [
+            "Resortets strand",
+            "Kafizis är gratis"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Pafos. Sen eftermiddag",
+          "p": [
+            "Ett vitt torn från 1888 bredvid en romersk teater. Biljetten till den arkeologiska parken gäller också för mosaikerna. Vill du ha tornet i solnedgången tar du kuststigen utanför stängslet, för parken stänger tidigt."
+          ],
+          "chips": [
+            "Parkbiljett 4,50 €",
+            "Kväll"
+          ]
+        },
+        "petra": {
+          "n": "Afroditeklippan (Petra tou Romiou)",
+          "k": "Mellan Pafos och Limassol. Kväll",
+          "p": [
+            "Den klassiska bilden tas uppifrån, med klippan i havet och vågorna runt den. Kustvägen är trafikerad, så stanna bara på parkeringen och se dig för två gånger innan du går över."
+          ],
+          "chips": [
+            "Gratis",
+            "Kväll"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. Sen förmiddag",
+          "p": [
+            "Färgen är äkta: ljus sand under klart vatten. Den är starkast när solen står högt, så det här är den enda platsen för mitt på dagen. De flesta kommer med båt från Latchi."
+          ],
+          "chips": [
+            "Med båt",
+            "Mitt på dagen"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa och kusten vid Latchi",
+          "k": "Nära Latchi. Morgon",
+          "p": [
+            "Ett hotell byggt som en liten vit by ovanför bukten. Det är ett hotell i drift, så fråga innan du går in om du inte bor där. På vintern är det stängt och ska öppna igen omkring den 19 mars 2027."
+          ],
+          "chips": [
+            "Hotell",
+            "Stängt på vintern"
+          ]
+        },
+        "episkopi": {
+          "n": "Episkopiklippan",
+          "k": "Ezousadalen, 25 minuter från Pafos. Morgon eller kväll",
+          "p": [
+            "En enda vägg av kalksten, ungefär 70 meter hög, ovanför en liten by, med en kyrka högst upp. Falkar häckar i klippan, så låt drönaren ligga kvar i väskan."
+          ],
+          "chips": [
+            "Gratis"
+          ]
+        },
+        "golf": {
+          "n": "Minthis och Aphrodite Hills",
+          "k": "Golfklubbar nära Pafos. Morgon",
+          "p": [
+            "Gröna fairways, ett kloster från 1100-talet på Minthis och en ravin tvärs över hål 7 på Aphrodite Hills. Gå bara där besökare får gå: en golfboll flyger fort. Fråga i klubbhuset."
+          ],
+          "chips": [
+            "Klubbens gäster"
+          ]
+        },
+        "millomeris": {
+          "n": "Millomerisfallet",
+          "k": "Platres, Troodos. När som helst, bäst efter regn",
+          "p": [
+            "Ett högt, smalt vattenfall i en grön ravin nedanför byn. Stigen är 1,2 km, brant och hal, så ta ordentliga skor. Den fanns inte med på listan över leder som var stängda i december 2026."
+          ],
+          "chips": [
+            "Gratis",
+            "Skugga"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina och Molos",
+          "k": "Limassol. Den blå timmen",
+          "p": [
+            "Yachter, låga hus på vattnet och lampor som tänds efter solnedgången. Molos, parken vid havet, börjar precis intill, med bryggor över vattnet och moderna skulpturer."
+          ],
+          "chips": [
+            "Gratis promenad",
+            "Kväll"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks",
+          "k": "Öster om Limassol. Morgon eller sen eftermiddag",
+          "p": [
+            "Slät vit krita som ser ut som snö intill ett blått hav. Namnet White Rocks, de vita klipporna, används om två platser, Agios Georgios Alamanos och Governor's Beach, med ungefär 3 km kust emellan. Våt krita är mycket hal."
+          ],
+          "chips": [
+            "Gratis"
+          ]
+        },
+        "lefkara": {
+          "k": "Mellan Limassol och Larnaca. Morgon",
+          "p": [
+            "Stenlagda gränder, gamla dörrar och kvinnor som gör spets. Kom före turistbussarna, och fråga innan du fotograferar människor som arbetar."
+          ],
+          "chips": [
+            "Gratis"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Morgon",
+          "p": [
+            "Ett naturligt valv över havet, känt för bröllopsbilder. Det ligger inte vid Kap Greco, som många bildtexter säger, utan i själva Ayia Napa, nära Skulpturparken. Fotografera valvet från sidan och ställ dig inte på det."
+          ],
+          "chips": [
+            "Gratis"
+          ]
+        },
+        "cape-greco": {
+          "k": "Mellan Ayia Napa och Protaras. Soluppgång",
+          "p": [
+            "Klippor, ett vitt kapell vid vattnet och ett annat naturligt valv, Kamara tou Koraka, som är avstängslat. Havsgrottorna är instängslade sedan maj 2026, och det är förbjudet att hoppa från dem."
+          ],
+          "chips": [
+            "Gratis",
+            "Soluppgång"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Tidig morgon",
+          "p": [
+            "Vit sand, grunt vatten och en liten ö som du kan vada ut till. Kom tidigt på morgonen eller utanför säsongen: på sommaren är det en feststrand."
+          ],
+          "chips": [
+            "Gratis",
+            "Tidig morgon"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Om du tar med en drönare",
+          "ul": [
+            "EU:s regler gäller. En drönare med kamera måste vara registrerad, och den som flyger behöver ett drönarkort, ett certifikat som du tar online. En registrering från ett annat EU-land gäller här.",
+            "Flyg högst 120 meter upp, håll drönaren inom synhåll och flyg inte över folksamlingar.",
+            "Använd den officiella kartan på drones.gov.cy. Pafos stad ligger nära flygplatsen, och zonerna runt flygplatserna och de brittiska baserna är stängda eller kräver tillstånd.",
+            "Flyg inte över arkeologiska platser, och inte nära häckande fåglar eller sköldpaddsstränder."
+          ]
+        },
+        {
+          "h": "Kanter och valv",
+          "p": [
+            "I april 2023 dog en turist efter ett fall vid havsgrottorna i Ayia Napa, mitt under fotograferingen. Berget vid Kap Greco, i Peyia och vid White Rocks är mjukt och urholkat underifrån. Om en plats är avstängslad finns det en anledning."
+          ]
+        }
+      ],
+      "photosText": "De två inläggen som listan kommer från: en serie foton från trakten kring Pafos och en reel med platser över hela ön.",
+      "posts": {
+        "DZ4Zn7cimaH": "Fotoplatser kring Pafos, från White River till fyren.",
+        "Ce0GSZMKPN_": "Platser över hela Cypern, från Blå lagunen till Nissi Beach."
+      },
+      "faq": [
+        {
+          "q": "Var ligger Kärleksbron (Love Bridge) på Cypern?",
+          "a": "I Ayia Napa, på Kryou Nerou Avenue nära Skulpturparken. Valvet vid Kap Greco är ett annat, Kamara tou Koraka, och det är avstängslat."
+        },
+        {
+          "q": "Var ligger de vita klipporna nära Limassol?",
+          "a": "Öster om staden. Punkten som heter White Rocks på kartan ligger vid Agios Georgios Alamanos. De vita klipporna med mörk sand finns vid Governor's Beach, ungefär 3 km längre österut."
+        },
+        {
+          "q": "Får jag flyga drönare på Cypern?",
+          "a": "Ja, med en registrering och ett drönarkort som gäller i EU, utanför de stängda zonerna på den officiella kartan på drones.gov.cy. Våren 2026 var all civil drönarflygning förbjuden i nästan två månader, så läs nyheterna före resan."
+        },
+        {
+          "q": "Vilken månad är bäst för att fotografera på Cypern?",
+          "a": "Mars och april för gröna kullar och blommor, oktober och november för klar luft och mjukt ljus. På sommaren fotograferar du tidigt och sent."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Locuri de fotografiat",
+      "h1": "Unde faci fotografii în Cipru: 16 locuri de pe Instagram",
+      "seoTitle": "Locuri de fotografiat în Cipru: 16 idei și când să mergi",
+      "desc": "Șaisprezece locuri de fotografiat în Cipru, din Paphos până în Ayia Napa: ce se vede, când e lumina bună, cum ajungi și regulile pentru drone și faleze.",
+      "kicker": "De la peșterile marine din Peyia la Love Bridge din Ayia Napa",
+      "lead": "Sunt locurile pe care le tot vezi în fotografiile din Cipru. Le-am luat din două postări de pe Instagram, una despre Paphos și una despre toată insula, am verificat unde se află fiecare și am adăugat ce nu scrie în descriere: lumina, parcarea, biletul și marginea de care e bine să stai departe.",
+      "facts": [
+        {
+          "k": "Locuri",
+          "v": "16, din Akamas până în Ayia Napa"
+        },
+        {
+          "k": "Lumina apusului",
+          "v": "Coasta de vest, din Paphos până în Akamas"
+        },
+        {
+          "k": "Lumina dimineții",
+          "v": "Ayia Napa, Capul Greco și Protaras"
+        },
+        {
+          "k": "Cu bilet",
+          "v": "Farul din Paphos (biletul parcului, 4,50 €); restul sunt gratuite sau țin de un hotel ori de un club de golf"
+        },
+        {
+          "k": "Dronă",
+          "v": "Înregistrare, harta oficială și cel mult 120 m înălțime"
+        }
+      ],
+      "body": [
+        {
+          "h": "Fă-ți planul după lumină, nu după hartă",
+          "p": [
+            "Paphos privește spre vest, iar Protaras, spre est. Așa că seara e pentru coasta de la Stânca Afroditei până în Akamas, iar dimineața devreme, pentru Capul Greco și golfurile de lângă Protaras. Limassol e orientat spre sud și arată bine la ambele capete ale zilei.",
+            "Vara, la prânz, totul e plat și alb. Păstrează orele acelea pentru un sat, o cascadă la umbră sau o baie în mare."
+          ]
+        },
+        {
+          "h": "Cu ce te îmbraci și alte lucruri mărunte",
+          "ul": [
+            "Stâncile albe reflectă multă lumină. Hainele deschise la culoare se pierd pe ele, cele într-o culoare vie, fără model, nu.",
+            "Ia încălțări bune pentru stâncă. La multe dintre aceste locuri ajungi mergând puțin pe pietre ascuțite.",
+            "La hoteluri și la cluburile de golf ești oaspete: vino la prânz sau la o cafea și întreabă înainte să te apuci de o ședință foto.",
+            "Nu fotografia oameni pe plajă fără să le ceri voie."
+          ]
+        }
+      ],
+      "itemsH": "Șaisprezece locuri din toată insula",
+      "itemsP": "Primele nouă sunt în jurul orașului Paphos, celelalte, pe drumul spre Ayia Napa.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Seara",
+          "p": [
+            "Pietricele, gura deschisă la culoare a unui râu și un orizont liber. Pe țărm nu e construit nimic, așa că în fotografie rămân doar piatra, apa și cerul."
+          ],
+          "chips": [
+            "Gratuit",
+            "Seara"
+          ]
+        },
+        "sea-caves": {
+          "n": "Peșterile marine și epava Edro III",
+          "k": "Peyia. Seara",
+          "p": [
+            "Arcade albe, peșteri și o navă ruginită pe stânci. Ca să prinzi nava în fața soarelui, vino cu o jumătate de oră înainte de apus. Falezele sunt săpate pe dedesubt: fă fotografia cu un pas mai în spate."
+          ],
+          "chips": [
+            "Gratuit",
+            "Seara"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Între Coral Bay și Agios Georgios. Dimineața sau seara",
+          "p": [
+            "O plajă umbrită, sub măslini, administrată de un resort mare. Alături e Kafizis, o plajă publică între stânci, cu Steagul Albastru, iar puțin mai la nord, portul Agios Georgios, cu biserica de pe faleză."
+          ],
+          "chips": [
+            "Plajă de resort",
+            "Kafizis e gratuită"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Paphos. După-amiaza târziu",
+          "p": [
+            "Un turn alb din 1888, lângă un teatru roman. Biletul la parcul arheologic include și mozaicurile. Ca să prinzi turnul la apus, mergi pe aleea de pe malul mării, din afara gardului, pentru că parcul se închide devreme."
+          ],
+          "chips": [
+            "Biletul parcului 4,50 €",
+            "Seara"
+          ]
+        },
+        "petra": {
+          "n": "Stânca Afroditei (Petra tou Romiou)",
+          "k": "Între Paphos și Limassol. Seara",
+          "p": [
+            "Imaginea clasică e de sus, cu stânca în mare și valurile în jurul ei. Drumul de coastă e aglomerat, așa că oprește doar în parcare și uită-te de două ori înainte să traversezi."
+          ],
+          "chips": [
+            "Gratuit",
+            "Seara"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. Dimineața târziu",
+          "p": [
+            "Culoarea e reală: nisip deschis sub apă limpede. E cea mai intensă când soarele e sus, așa că acesta e singurul loc pentru mijlocul zilei. Cei mai mulți vin cu barca din Latchi."
+          ],
+          "chips": [
+            "Cu barca",
+            "La prânz"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa și coasta din Latchi",
+          "k": "Lângă Latchi. Dimineața",
+          "p": [
+            "Un hotel construit ca un mic sat alb deasupra golfului. E un hotel cu oaspeți, așa că întreabă înainte să intri dacă nu ești cazat acolo. Iarna e închis și ar trebui să se redeschidă pe la 19 martie 2027."
+          ],
+          "chips": [
+            "Hotel",
+            "Închis iarna"
+          ]
+        },
+        "episkopi": {
+          "n": "Stânca de la Episkopi",
+          "k": "Valea Ezousa, la 25 de minute de Paphos. Dimineața sau seara",
+          "p": [
+            "Un singur perete de calcar, înalt de circa 70 de metri, deasupra unui sat mic, cu o biserică în vârf. Pe stâncă își fac cuib șoimii, așa că lasă drona în rucsac."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "golf": {
+          "n": "Minthis și Aphrodite Hills",
+          "k": "Cluburi de golf lângă Paphos. Dimineața",
+          "p": [
+            "Fairway-uri verzi, o mănăstire din secolul al XII-lea la Minthis și o râpă peste care se joacă gaura a 7-a la Aphrodite Hills. Mergi doar pe unde au voie vizitatorii: mingea de golf zboară repede. Întreabă la clubhouse."
+          ],
+          "chips": [
+            "Pentru oaspeții clubului"
+          ]
+        },
+        "millomeris": {
+          "n": "Cascada Millomeris",
+          "k": "Platres, Troodos. Oricând, cel mai bine după ploaie",
+          "p": [
+            "O panglică înaltă de apă într-un defileu verde, sub sat. Poteca are 1,2 km, e abruptă și alunecoasă, așa că ia încălțăminte potrivită. Nu era pe lista traseelor închise în decembrie 2026."
+          ],
+          "chips": [
+            "Gratuit",
+            "Umbră"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina și Molos",
+          "k": "Limassol. La ora albastră",
+          "p": [
+            "Iahturi, case joase pe apă și lumini care se aprind după apus. Alături începe Molos, parcul de pe malul mării, cu pasarele deasupra apei și sculpturi moderne."
+          ],
+          "chips": [
+            "Plimbare gratuită",
+            "Seara"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks (Stâncile Albe)",
+          "k": "La est de Limassol. Dimineața sau după-amiaza târziu",
+          "p": [
+            "Cretă albă și netedă, care arată ca zăpada lângă o mare albastră. Numele e folosit pentru două locuri, Agios Georgios Alamanos și Governor's Beach, cu circa 3 km de coastă între ele. Creta udă e foarte alunecoasă."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "lefkara": {
+          "k": "Între Limassol și Larnaca. Dimineața",
+          "p": [
+            "Ulițe de piatră, uși vechi și femei care fac dantelă. Vino înaintea autocarelor cu turiști și cere voie înainte să fotografiezi oamenii la lucru."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Dimineața",
+          "p": [
+            "O arcadă naturală deasupra mării, cunoscută din fotografiile de nuntă. Nu e la Capul Greco, cum scrie în multe descrieri, ci în oraș, lângă Parcul de sculpturi. Fotografiaz-o din lateral și nu te urca pe ea."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "cape-greco": {
+          "k": "Între Ayia Napa și Protaras. La răsărit",
+          "p": [
+            "Faleze, o capelă albă lângă apă și o altă arcadă naturală, Kamara tou Koraka, care e îngrădită. Peșterile marine sunt îngrădite din mai 2026, iar săriturile de pe ele sunt interzise."
+          ],
+          "chips": [
+            "Gratuit",
+            "Răsărit"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Dimineața devreme",
+          "p": [
+            "Nisip alb, apă mică și un mic ostrov până la care ajungi mergând prin apă. Vino dimineața devreme sau în afara sezonului: vara e o plajă de petreceri."
+          ],
+          "chips": [
+            "Gratuit",
+            "Dimineața devreme"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Dacă vii cu o dronă",
+          "ul": [
+            "Se aplică regulile UE. O dronă cu cameră trebuie înregistrată, iar pilotul are nevoie de un certificat obținut online. O înregistrare făcută în altă țară din UE e valabilă și aici.",
+            "Nu zbura mai sus de 120 de metri, ține drona la vedere și nu zbura deasupra grupurilor de oameni.",
+            "Folosește harta oficială de pe drones.gov.cy. Orașul Paphos e aproape de aeroport, iar zonele din jurul aeroporturilor și al bazelor britanice sunt închise sau cer o autorizație.",
+            "Nu zbura deasupra siturilor arheologice și nici lângă cuiburi de păsări sau plaje ale țestoaselor."
+          ]
+        },
+        {
+          "h": "Margini și arcade",
+          "p": [
+            "În aprilie 2023, un turist a murit după o cădere la peșterile marine din Ayia Napa, în timp ce făcea fotografii. Stânca de la Capul Greco, din Peyia și de la White Rocks e moale și roasă pe dedesubt. Dacă un loc e îngrădit, există un motiv."
+          ]
+        }
+      ],
+      "photosText": "Cele două postări din care vine lista: o serie de fotografii din jurul orașului Paphos și un reel cu locuri de pe toată insula.",
+      "posts": {
+        "DZ4Zn7cimaH": "Locuri de fotografiat în jurul orașului Paphos, de la White River la far.",
+        "Ce0GSZMKPN_": "Locuri din tot Ciprul, de la Blue Lagoon (Laguna Albastră) la plaja Nissi."
+      },
+      "faq": [
+        {
+          "q": "Unde e Love Bridge în Cipru?",
+          "a": "În Ayia Napa, pe Kryou Nerou Avenue, lângă Parcul de sculpturi. Arcada de la Capul Greco e alta, Kamara tou Koraka, și e îngrădită."
+        },
+        {
+          "q": "Unde sunt stâncile albe de lângă Limassol?",
+          "a": "La est de oraș. Punctul numit White Rocks pe hartă e la Agios Georgios Alamanos; falezele albe cu nisip închis la culoare sunt la Governor's Beach, cu circa 3 km mai la est."
+        },
+        {
+          "q": "Am voie să zbor cu drona în Cipru?",
+          "a": "Da, cu înregistrare și cu un certificat de pilot valabil în UE, în afara zonelor închise de pe harta oficială de pe drones.gov.cy. În primăvara lui 2026, toate zborurile civile cu drone au fost interzise aproape două luni, așa că verifică știrile înainte de călătorie."
+        },
+        {
+          "q": "Care e cea mai bună lună pentru fotografii în Cipru?",
+          "a": "Martie și aprilie pentru dealuri verzi și flori, octombrie și noiembrie pentru aer limpede și lumină blândă. Vara, fotografiază devreme și târziu."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Où prendre des photos",
+      "h1": "Où prendre des photos à Chypre : 16 lieux vus sur Instagram",
+      "seoTitle": "Où prendre des photos à Chypre : 16 lieux et quand y aller",
+      "desc": "Seize lieux à photographier à Chypre, de Paphos à Ayia Napa : ce qu'on y voit, la meilleure lumière, l'accès, et les règles pour les drones et les falaises.",
+      "kicker": "Des grottes marines de Peyia au pont des Amoureux d'Ayia Napa",
+      "lead": "Ce sont les lieux qui reviennent sans cesse sur les photos de Chypre. Nous les avons pris dans deux publications Instagram, l'une sur Paphos, l'autre sur toute l'île. Nous avons vérifié où se trouve vraiment chacun d'eux et ajouté ce que la légende ne dit pas : la lumière, le parking, le billet et le bord dont il faut se tenir éloigné.",
+      "facts": [
+        {
+          "k": "Lieux",
+          "v": "16, de l'Akamas à Ayia Napa"
+        },
+        {
+          "k": "Lumière du soir",
+          "v": "La côte ouest, de Paphos à l'Akamas"
+        },
+        {
+          "k": "Lumière du matin",
+          "v": "Ayia Napa, cap Greco et Protaras"
+        },
+        {
+          "k": "Avec un billet",
+          "v": "Le phare de Paphos (billet du parc 4,50 €) ; le reste est gratuit ou appartient à un hôtel ou à un club de golf"
+        },
+        {
+          "k": "Drone",
+          "v": "Enregistrement, carte officielle et 120 m au maximum"
+        }
+      ],
+      "body": [
+        {
+          "h": "Suivez la lumière, pas la carte",
+          "p": [
+            "Paphos regarde vers l'ouest et Protaras vers l'est. Gardez donc le soir pour la côte qui va du rocher d'Aphrodite à l'Akamas, et le petit matin pour le cap Greco et les baies près de Protaras. Limassol est tournée vers le sud et se prête aux deux.",
+            "En été, à midi, tout est plat et blanc. Profitez de ces heures pour un village, une cascade à l'ombre ou une baignade."
+          ]
+        },
+        {
+          "h": "Les vêtements et autres détails",
+          "ul": [
+            "Les rochers blancs renvoient beaucoup de lumière. Des vêtements clairs s'y perdent, une couleur vive et unie ressort.",
+            "Prenez des chaussures qui tiennent sur la roche. Pour beaucoup de ces lieux, il faut marcher un peu sur des pierres coupantes.",
+            "Dans les hôtels et les clubs de golf, vous n'êtes pas chez vous : venez déjeuner ou prendre un café, et demandez avant de vous installer pour une séance photo.",
+            "Ne photographiez pas les gens sur une plage sans leur demander."
+          ]
+        }
+      ],
+      "itemsH": "Seize lieux dans toute l'île",
+      "itemsP": "Les neuf premiers sont autour de Paphos, les autres sur le chemin d'Ayia Napa.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Le soir",
+          "p": [
+            "Des galets, l'embouchure claire d'une rivière et un horizon dégagé. Rien n'est construit sur le rivage : il n'y a donc sur la photo que de la pierre, de l'eau et du ciel."
+          ],
+          "chips": [
+            "Gratuit",
+            "Le soir"
+          ]
+        },
+        "sea-caves": {
+          "n": "Grottes marines et épave de l'Edro III",
+          "k": "Peyia. Le soir",
+          "p": [
+            "Des arches blanches, des grottes et un navire rouillé sur les rochers. Pour avoir le navire à contre-jour, venez une demi-heure avant le coucher du soleil. Les falaises sont creusées par en dessous : prenez la photo un pas plus en arrière."
+          ],
+          "chips": [
+            "Gratuit",
+            "Le soir"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Entre Coral Bay et Agios Georgios. Le matin ou le soir",
+          "p": [
+            "Une plage ombragée sous des oliviers, gérée par un grand resort. Juste à côté, il y a Kafizis, une plage publique Pavillon bleu au milieu des rochers, et un peu plus au nord le port d'Agios Georgios, avec une église sur la falaise."
+          ],
+          "chips": [
+            "Plage de l'hôtel",
+            "Kafizis est gratuite"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Paphos. En fin d'après-midi",
+          "p": [
+            "Une tour blanche de 1888 à côté d'un théâtre romain. Le billet du parc archéologique donne aussi accès aux mosaïques. Pour la tour au coucher du soleil, prenez le sentier côtier à l'extérieur de la clôture, car le parc ferme tôt."
+          ],
+          "chips": [
+            "Billet du parc 4,50 €",
+            "Le soir"
+          ]
+        },
+        "petra": {
+          "n": "Rocher d'Aphrodite (Petra tou Romiou)",
+          "k": "Entre Paphos et Limassol. Le soir",
+          "p": [
+            "La vue classique se prend d'en haut, avec le rocher dans la mer et les vagues autour. La route côtière est fréquentée : arrêtez-vous seulement sur le parking et regardez bien des deux côtés avant de traverser."
+          ],
+          "chips": [
+            "Gratuit",
+            "Le soir"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. En fin de matinée",
+          "p": [
+            "La couleur est vraie : un sable pâle sous une eau claire. Elle est la plus intense quand le soleil est haut. C'est donc le seul lieu de la liste à garder pour le milieu de la journée. La plupart des gens viennent en bateau de Latchi."
+          ],
+          "chips": [
+            "En bateau",
+            "Milieu de journée"
+          ]
+        },
+        "anassa": {
+          "n": "Anassa et la côte de Latchi",
+          "k": "Près de Latchi. Le matin",
+          "p": [
+            "Un hôtel construit comme un petit village blanc au-dessus de la baie. C'est un hôtel en activité : si vous n'y logez pas, demandez avant d'entrer. Il est fermé en hiver et devrait rouvrir vers le 19 mars 2027."
+          ],
+          "chips": [
+            "Hôtel",
+            "Fermé en hiver"
+          ]
+        },
+        "episkopi": {
+          "n": "Rocher d'Episkopi",
+          "k": "Vallée de l'Ezousa, à 25 minutes de Paphos. Le matin ou le soir",
+          "p": [
+            "Une seule paroi de calcaire d'environ 70 mètres de haut au-dessus d'un petit village, avec une église au sommet. Des faucons nichent dans la roche : laissez le drone dans le sac."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "golf": {
+          "n": "Minthis et Aphrodite Hills",
+          "k": "Clubs de golf près de Paphos. Le matin",
+          "p": [
+            "Des fairways verts, un monastère du XIIe siècle à Minthis et une gorge en travers du 7e trou à Aphrodite Hills. Ne marchez que là où les visiteurs sont admis : une balle de golf va vite. Renseignez-vous au club-house."
+          ],
+          "chips": [
+            "Clients du club"
+          ]
+        },
+        "millomeris": {
+          "n": "Cascade de Millomeris",
+          "k": "Platres, Troodos. À toute heure, surtout après la pluie",
+          "p": [
+            "Un haut filet d'eau dans une gorge verte, en contrebas du village. Le sentier fait 1,2 km, il est raide et glissant : mettez de bonnes chaussures. Il ne figurait pas sur la liste des sentiers fermés en décembre 2026."
+          ],
+          "chips": [
+            "Gratuit",
+            "Ombre"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina et Molos",
+          "k": "Limassol. À l'heure bleue",
+          "p": [
+            "Des yachts, des maisons basses sur l'eau et des lumières qui s'allument après le coucher du soleil. Le Molos, le parc du front de mer, commence juste à côté, avec des passerelles au-dessus de l'eau et des sculptures modernes."
+          ],
+          "chips": [
+            "Promenade gratuite",
+            "Le soir"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks (rochers blancs)",
+          "k": "À l'est de Limassol. Le matin ou en fin d'après-midi",
+          "p": [
+            "Une craie blanche et lisse qui ressemble à de la neige à côté d'une mer bleue. Le nom désigne deux endroits, Agios Georgios Alamanos et Governor's Beach, séparés par environ 3 km de côte. La craie mouillée glisse beaucoup."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "lefkara": {
+          "k": "Entre Limassol et Larnaca. Le matin",
+          "p": [
+            "Des ruelles de pierre, de vieilles portes et des femmes qui font de la dentelle. Venez avant les cars de touristes, et demandez avant de photographier les gens au travail."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Le matin",
+          "p": [
+            "Une arche naturelle au-dessus de la mer, connue pour les photos de mariage. Elle n'est pas au cap Greco, comme le disent beaucoup de légendes, mais en ville, près du parc de sculptures. Photographiez l'arche de côté et ne montez pas dessus."
+          ],
+          "chips": [
+            "Gratuit"
+          ]
+        },
+        "cape-greco": {
+          "k": "Entre Ayia Napa et Protaras. Au lever du soleil",
+          "p": [
+            "Des falaises, une chapelle blanche au bord de l'eau et une autre arche naturelle, Kamara tou Koraka, qui est clôturée. Les grottes marines sont clôturées depuis mai 2026, et il est interdit d'y sauter dans la mer."
+          ],
+          "chips": [
+            "Gratuit",
+            "Lever du soleil"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Tôt le matin",
+          "p": [
+            "Du sable blanc, une eau peu profonde et un îlot que l'on rejoint à pied dans l'eau. Venez tôt le matin ou hors saison : en été, c'est une plage de fête."
+          ],
+          "chips": [
+            "Gratuit",
+            "Tôt le matin"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Si vous apportez un drone",
+          "ul": [
+            "Les règles européennes s'appliquent. Un drone avec caméra doit être enregistré, et le pilote a besoin d'un certificat obtenu en ligne. Un enregistrement fait dans un autre pays de l'UE est valable ici.",
+            "Ne montez pas à plus de 120 mètres, gardez le drone en vue et ne survolez pas de groupes de personnes.",
+            "Consultez la carte officielle sur drones.gov.cy. La ville de Paphos est proche de l'aéroport, et les zones autour des aéroports et des bases britanniques sont fermées ou demandent une autorisation.",
+            "Ne survolez pas les sites archéologiques et restez loin des oiseaux qui nichent et des plages de tortues."
+          ]
+        },
+        {
+          "h": "Les bords et les arches",
+          "p": [
+            "En avril 2023, un touriste est mort après une chute aux grottes marines d'Ayia Napa alors qu'il prenait des photos. Au cap Greco, à Peyia et aux White Rocks, la roche est tendre et rongée par en dessous. Si un endroit est clôturé, il y a une raison."
+          ]
+        }
+      ],
+      "photosText": "Les deux publications d'où vient cette liste : une série de photos autour de Paphos et un reel avec des lieux de toute l'île.",
+      "posts": {
+        "DZ4Zn7cimaH": "Des lieux à photographier autour de Paphos, de White River au phare.",
+        "Ce0GSZMKPN_": "Des lieux de tout Chypre, du Lagon bleu à Nissi Beach."
+      },
+      "faq": [
+        {
+          "q": "Où se trouve le pont des Amoureux (Love Bridge) à Chypre ?",
+          "a": "À Ayia Napa, sur Kryou Nerou Avenue, près du parc de sculptures. L'arche du cap Greco en est une autre, Kamara tou Koraka, et elle est clôturée."
+        },
+        {
+          "q": "Où sont les rochers blancs près de Limassol ?",
+          "a": "À l'est de la ville. Le point appelé White Rocks sur la carte se trouve à Agios Georgios Alamanos. Les falaises blanches au sable sombre sont à Governor's Beach, environ 3 km plus à l'est."
+        },
+        {
+          "q": "Peut-on faire voler un drone à Chypre ?",
+          "a": "Oui, avec un enregistrement et un certificat de pilote valables dans l'UE, en dehors des zones fermées de la carte officielle sur drones.gov.cy. Au printemps 2026, tous les vols de drones civils ont été interdits pendant presque deux mois : regardez les nouvelles avant le voyage."
+        },
+        {
+          "q": "Quel est le meilleur mois pour faire des photos à Chypre ?",
+          "a": "Mars et avril pour les collines vertes et les fleurs, octobre et novembre pour l'air limpide et la lumière douce. En été, sortez tôt le matin et en fin de journée."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Fotós helyek",
+      "h1": "Fotós helyek Cipruson: 16 hely az Instagramról",
+      "seoTitle": "Fotós helyek Cipruson: 16 hely, és mikor érdemes menni",
+      "desc": "Tizenhat fotós hely Cipruson Páfosztól Ayia Napáig: mi a kép, mikor a legszebb a fény, hogyan lehet odajutni, és mi a szabály a drónokra és a sziklákra.",
+      "kicker": "Peyia tengeri barlangjaitól Ayia Napáig, a Szerelem hídjáig",
+      "lead": "Ezek azok a helyek, amelyek újra meg újra felbukkannak a ciprusi képeken. Két Instagram-bejegyzésből gyűjtöttük őket: az egyik Páfoszról szól, a másik az egész szigetről. Megnéztük, hol vannak valójában, és hozzátettük, ami a képaláírásból kimarad: a fényt, a parkolást, a jegyet és a peremet, amelytől jobb távol maradni.",
+      "facts": [
+        {
+          "k": "Helyek",
+          "v": "16, az Akamastól Ayia Napáig"
+        },
+        {
+          "k": "Naplementefény",
+          "v": "A nyugati part Páfosztól az Akamasig"
+        },
+        {
+          "k": "Reggeli fény",
+          "v": "Ayia Napa, Cape Greko és Protaras"
+        },
+        {
+          "k": "Jeggyel",
+          "v": "A páfoszi világítótorony (parkbelépő 4,50 €); a többi ingyenes, vagy szállodához, golfklubhoz tartozik"
+        },
+        {
+          "k": "Drón",
+          "v": "Regisztráció, a hivatalos térkép és legfeljebb 120 m"
+        }
+      ],
+      "body": [
+        {
+          "h": "A fényhez tervezzen, ne a térképhez",
+          "p": [
+            "Páfosz nyugatra néz, Protaras keletre. Az Aphrodité sziklájától az Akamasig tartó part ezért estére való, Cape Greko és a Protaras környéki öblök pedig kora reggelre. Limassol délre néz, és a nap elején és végén egyaránt jó.",
+            "Nyáron délben minden lapos és fehér. Ezeket az órákat hagyja egy falura, egy árnyékos vízesésre vagy fürdésre."
+          ]
+        },
+        {
+          "h": "Mit vegyen fel, és más apróságok",
+          "ul": [
+            "A fehér sziklák sok fényt vernek vissza. A világos ruha eltűnik előttük, az élénk, egyszínű nem.",
+            "Hozzon sziklára való cipőt. Sok helyhez éles köveken át vezet egy rövid séta.",
+            "A szállodákban és a golfklubokban Ön vendég: menjen ebédelni vagy kávézni, és kérdezze meg, mielőtt fotózáshoz készülődik.",
+            "A strandon ne fényképezzen le senkit úgy, hogy nem kérdezte meg."
+          ]
+        }
+      ],
+      "itemsH": "Tizenhat hely a sziget minden részéről",
+      "itemsP": "Az első kilenc Páfosz környékén van, a többi az Ayia Napáig vezető úton.",
+      "items": {
+        "white-river": {
+          "k": "Peyia. Este",
+          "p": [
+            "Kavics, világos folyótorkolat és nyílt látóhatár. A parton nincs semmilyen épület, így a képen sem lesz más, csak kő, víz és ég."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Este"
+          ]
+        },
+        "sea-caves": {
+          "n": "Tengeri barlangok és az Edro III roncsa",
+          "k": "Peyia. Este",
+          "p": [
+            "Fehér ívek, barlangok és egy rozsdás hajó a sziklákon. Ha a hajót a nappal szemben szeretné lefotózni, érkezzen fél órával naplemente előtt. A sziklák alja ki van mosva: a képhez lépjen eggyel hátrébb."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Este"
+          ]
+        },
+        "cap-st-georges": {
+          "n": "Cap St Georges",
+          "k": "Coral Bay és Agios Georgios között. Reggel vagy este",
+          "p": [
+            "Árnyékos strand olajfák alatt, egy nagy üdülő kezelésében. Mellette van a Kafizis, egy nyilvános, Kék Zászlós strand a sziklák között, kicsit északabbra pedig Agios Georgios kikötője, templommal a sziklafalon."
+          ],
+          "chips": [
+            "Az üdülő strandja",
+            "A Kafizis ingyenes"
+          ]
+        },
+        "lighthouse": {
+          "k": "Kato Páfosz. Késő délután",
+          "p": [
+            "Fehér torony 1888-ból egy római színház mellett. A régészeti park jegye a mozaikokra is érvényes. Ha naplementében szeretné lefotózni a tornyot, menjen a kerítésen kívüli parti sétányra, mert a park korán bezár."
+          ],
+          "chips": [
+            "Parkbelépő 4,50 €",
+            "Este"
+          ]
+        },
+        "petra": {
+          "n": "Aphrodité sziklája (Petra tou Romiou)",
+          "k": "Páfosz és Limassol között. Este",
+          "p": [
+            "A klasszikus kép fentről készül: a szikla a tengerben, körülötte a hullámok. A parti út forgalmas, ezért csak a parkolóban álljon meg, és nézzen körül kétszer, mielőtt átmegy az úton."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Este"
+          ]
+        },
+        "blue-lagoon": {
+          "k": "Akamas. Késő délelőtt",
+          "p": [
+            "Ez a szín igazi: világos homok a tiszta víz alatt. Akkor a legerősebb, amikor magasan jár a nap, így ez az egyetlen hely a listán, amely a nap közepére való. A legtöbben hajóval jönnek Latchiból."
+          ],
+          "chips": [
+            "Hajóval",
+            "Délben"
+          ]
+        },
+        "anassa": {
+          "n": "Az Anassa és Latchi partja",
+          "k": "Latchi közelében. Reggel",
+          "p": [
+            "Szálloda az öböl fölött, amely olyan, mint egy kis fehér falu. Működő szálloda, ezért ha nem itt lakik, kérdezze meg, mielőtt bemegy. Télen zárva van, és a tervek szerint 2027. március 19. körül nyit újra."
+          ],
+          "chips": [
+            "Szálloda",
+            "Télen zárva"
+          ]
+        },
+        "episkopi": {
+          "n": "Episkopi sziklája",
+          "k": "Ezousa-völgy, 25 percre Páfosztól. Reggel vagy este",
+          "p": [
+            "Egyetlen, körülbelül 70 méter magas mészkőfal egy kis falu fölött, a tetején templommal. A sziklán sólymok fészkelnek, ezért a drón maradjon a táskában."
+          ],
+          "chips": [
+            "Ingyenes"
+          ]
+        },
+        "golf": {
+          "n": "Minthis és Aphrodite Hills",
+          "k": "Golfklubok Páfosz közelében. Reggel",
+          "p": [
+            "Zöld pályák, a Minthisben egy 12. századi kolostor, az Aphrodite Hillsben pedig egy szurdok, amely a 7. lyuk pályáját szeli át. Csak ott sétáljon, ahol a látogatóknak szabad: a golflabda gyorsan repül. Kérdezzen a klubházban."
+          ],
+          "chips": [
+            "A klub vendégeinek"
+          ]
+        },
+        "millomeris": {
+          "n": "Millomeris-vízesés",
+          "k": "Platres, Troodosz. Bármikor, eső után a legszebb",
+          "p": [
+            "Magas, keskeny vízsugár egy zöld szurdokban, a falu alatt. Az ösvény 1,2 km, meredek és csúszós, ezért rendes cipőben induljon el. A 2026 decemberében lezárt útvonalak listáján nem szerepelt."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Árnyék"
+          ]
+        },
+        "marina": {
+          "n": "Limassol Marina és Molos",
+          "k": "Limassol. Kék óra",
+          "p": [
+            "Jachtok, alacsony házak a vízen és fények, amelyek naplemente után gyulladnak ki. Közvetlenül mellette kezdődik a Molos tengerparti park, víz fölötti stégekkel és modern szobrokkal."
+          ],
+          "chips": [
+            "Ingyenes séta",
+            "Este"
+          ]
+        },
+        "white-rocks": {
+          "n": "White Rocks (Fehér sziklák)",
+          "k": "Limassoltól keletre. Reggel vagy késő délután",
+          "p": [
+            "Sima fehér kréta, amely a kék tenger mellett olyan, mint a hó. Két helyet is így hívnak: Agios Georgios Alamanost és a Governor's Beach strandot, köztük körülbelül 3 km partszakasszal. A nedves kréta nagyon csúszik."
+          ],
+          "chips": [
+            "Ingyenes"
+          ]
+        },
+        "lefkara": {
+          "k": "Limassol és Larnaca között. Reggel",
+          "p": [
+            "Kőutcák, régi ajtók és csipkét készítő asszonyok. Érkezzen a turistabuszok előtt, és kérdezze meg az embereket, mielőtt munka közben lefotózza őket."
+          ],
+          "chips": [
+            "Ingyenes"
+          ]
+        },
+        "love-bridge": {
+          "k": "Ayia Napa. Reggel",
+          "p": [
+            "Természetes sziklaív a tenger fölött, az esküvői képekről ismert. Sok képaláírás Cape Grekóra teszi, pedig a városban van, a szoborpark közelében. Az ívet oldalról fotózza, és ne álljon rá."
+          ],
+          "chips": [
+            "Ingyenes"
+          ]
+        },
+        "cape-greco": {
+          "k": "Ayia Napa és Protaras között. Napfelkelte",
+          "p": [
+            "Sziklafalak, egy fehér kápolna a víznél és egy másik természetes ív, a Kamara tou Koraka, amelyet elkerítettek. A tengeri barlangok 2026 májusa óta be vannak kerítve, és tilos róluk a tengerbe ugrani."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Napfelkelte"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa. Kora reggel",
+          "p": [
+            "Fehér homok, sekély víz és egy kis sziget, ahová át lehet gázolni. Kora reggel vagy szezonon kívül érkezzen: nyáron ez bulistrand."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Kora reggel"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Ha drónt hoz",
+          "ul": [
+            "Az uniós szabályok érvényesek. A kamerás drónt regisztrálni kell, a pilótának pedig online megszerezhető bizonyítvány kell. A más EU-országban végzett regisztráció itt is érvényes.",
+            "Ne repüljön 120 méternél magasabban, tartsa szem előtt a drónt, és ne repüljön embercsoportok fölött.",
+            "Használja a hivatalos térképet a drones.gov.cy oldalon. Páfosz városa közel van a repülőtérhez, a repülőterek és a brit támaszpontok körüli zónák pedig zárva vannak, vagy engedély kell hozzájuk.",
+            "Ne repüljön régészeti lelőhelyek fölött, sem fészkelő madarak vagy teknősstrandok közelében."
+          ]
+        },
+        {
+          "h": "Peremek és ívek",
+          "p": [
+            "2023 áprilisában egy turista fotózás közben lezuhant Ayia Napa tengeri barlangjainál, és meghalt. Cape Grekónál, Peyiában és a White Rocks szikláinál a kőzet puha, és alulról kimosta a víz. Ha egy helyet bekerítettek, annak oka van."
+          ]
+        }
+      ],
+      "photosText": "A két bejegyzés, amelyből ez a lista készült: egy képsorozat Páfosz környékéről és egy reel az egész sziget helyeivel.",
+      "posts": {
+        "DZ4Zn7cimaH": "Fotós helyek Páfosz környékén, a White River strandtól a világítótoronyig.",
+        "Ce0GSZMKPN_": "Helyek egész Ciprusról, a Kék-lagúnától a Nissi strandig."
+      },
+      "faq": [
+        {
+          "q": "Hol van Cipruson a Szerelem hídja (Love Bridge)?",
+          "a": "Ayia Napában, a Kryou Nerou sugárúton, a szoborpark közelében. A Cape Grekónál lévő ív egy másik: az a Kamara tou Koraka, és el van kerítve."
+        },
+        {
+          "q": "Hol vannak a fehér sziklák Limassol közelében?",
+          "a": "A várostól keletre. A térképen White Rocks néven jelölt pont Agios Georgios Alamanosnál van; a sötét homok fölötti fehér sziklafalak a Governor's Beach strandnál, körülbelül 3 km-rel keletebbre."
+        },
+        {
+          "q": "Szabad drónozni Cipruson?",
+          "a": "Igen, regisztrációval és az EU-ban érvényes pilótabizonyítvánnyal, a drones.gov.cy hivatalos térképén jelölt zárt zónákon kívül. 2026 tavaszán csaknem két hónapra minden polgári drónrepülést betiltottak, ezért utazás előtt nézze meg a híreket."
+        },
+        {
+          "q": "Melyik hónap a legjobb a fotózáshoz Cipruson?",
+          "a": "Március és április a zöld dombok és a virágok miatt, október és november a tiszta levegő és a lágy fény miatt. Nyáron korán reggel és késő délután fotózzon."
+        }
+      ]
+    }
+  }
+}

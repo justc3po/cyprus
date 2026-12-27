@@ -17,8 +17,8 @@ export interface Spot {
   fee: "free" | number | null;
   posts: IgPost[];
   sources: Source[];
-  /** the site's own page for the place: a restaurant ("<town>/<slug>") or a day-pass hotel ("<slug>") */
-  link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path: string };
+  /** the site's own page for the place in another section: a restaurant, a beach ("<town>/<slug>"), a day-pass hotel ("<slug>") */
+  link?: { kind: "food" | "dp" | "club" | "park" | "spa" | "beach"; path: string };
   /** Google Maps place (CID), when it was found by hand; it wins over the coordinates for the map link */
   gmaps?: string;
   /** the place's own website, or its Facebook page when it has none: the website button (components/SiteBtn.astro) */
@@ -50,7 +50,18 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "aphrodites-rock", region: "paphos", types: ["beach", "history"], lat: 34.66409, lng: 32.62707, fee: "free",
+    id: "paphos-lighthouse", region: "paphos", types: ["history"], lat: 34.7605, lng: 32.40628, fee: 4.5, gmaps: "3905168537001583969",
+    posts: [ig("C-LGjfSpeeR", "visitcypruscom", "2024-08-02", true), ig("Dd6HZ7bttZx", "podrugi_cy", "2026-09-30", true)],
+    sources: [
+      { name: "Visit Cyprus: Archaeological Park of Kato Pafos", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/" },
+      { name: "Cyprus Mail: Restoration of historic Paphos lighthouse continues", url: "https://cyprus-mail.com/2026/09/15/restoration-of-historic-paphos-lighthouse-continues" },
+      { name: "The Lighthouse Directory: Cyprus", url: "https://www.ibiblio.org/lighthouse/cyp.htm" },
+      { name: "Wikipedia: Paphos Lighthouse", url: "https://en.wikipedia.org/wiki/Paphos_Lighthouse" },
+      { name: "OpenStreetMap: the tower and the coastal path", url: "https://www.openstreetmap.org/way/217500442" },
+    ],
+  },
+  {
+    id: "aphrodites-rock", region: "paphos", types: ["beach", "history"], lat: 34.66409, lng: 32.62707, fee: "free", link: { kind: "beach", path: "paphos/petra-tou-romiou" },
     posts: [ig("DgkqIEmHHZh", "about.cyprus", "2026-12-05", false), ig("Dg5ohPNmB96", "hotspotcyprus", "2026-12-13", false, false)],
     sources: [
       { name: "Wikipedia — Petra tou Romiou", url: "https://en.wikipedia.org/wiki/Petra_tou_Romiou" },
@@ -66,6 +77,16 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "edro-iii-shipwreck", region: "paphos", types: ["nature"], lat: 34.87306, lng: 32.33932, fee: "free", gmaps: "13309592639108137967",
+    posts: [ig("DcYyexcMhmd", "theislanderstories", "2026-08-23", true)],
+    sources: [
+      { name: "Wikipedia: Edro III", url: "https://en.wikipedia.org/wiki/EDRO_III" },
+      { name: "Cyprus Mail: Paphos tops list of world's best sunrise and sunset destinations", url: "https://cyprus-mail.com/2026/07/23/paphos-tops-list-of-worlds-best-sunrise-and-sunset-destinations" },
+      { name: "Pafos Buses: line 616B", url: "https://www.pafosbuses.com/pafos-city-suburbs-routes-1/616b" },
+      { name: "OpenStreetMap: the ship and the path", url: "https://www.openstreetmap.org/way/471488134" },
+    ],
+  },
+  {
     id: "avakas-gorge", region: "latchi", types: ["nature"], lat: 34.9205, lng: 32.3377, fee: null,
     posts: [ig("Df9l9zIRik-", "cyprusadventures.insta", "2026-11-20", true)],
     sources: [
@@ -76,7 +97,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "lara-bay", region: "latchi", types: ["beach", "nature"], lat: 34.95822, lng: 32.31086, fee: "free",
+    id: "lara-bay", region: "latchi", types: ["beach", "nature"], lat: 34.95822, lng: 32.31086, fee: "free", link: { kind: "beach", path: "paphos/lara-beach" },
     posts: [ig("DhDzMgahp11", "medtracs", "2026-12-17", false)],
     sources: [
       { name: "Wikipedia — Akamas", url: "https://en.wikipedia.org/wiki/Akamas" },
@@ -86,7 +107,16 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free",
+    id: "turtle-museum-ineia", region: "latchi", types: ["activity"], lat: 34.95578, lng: 32.39321, fee: null, gmaps: "11919491052780196199", site: "https://inniaturtlemuseum.com.cy",
+    posts: [],
+    sources: [
+      { name: "Innia-Lara Turtle Museum: opening hours", url: "https://inniaturtlemuseum.com.cy/contact-us.html" },
+      { name: "Cyprus Mail: Cyprus' first turtle museum opens", url: "https://cyprus-mail.com/2023/06/21/cyprus-first-turtle-museum-opens" },
+      { name: "OpenStreetMap: Ineia", url: "https://www.openstreetmap.org/#map=18/34.95578/32.39321" },
+    ],
+  },
+  {
+    id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free", link: { kind: "beach", path: "latchi/blue-lagoon-akamas" },
     posts: [ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
     sources: [
       { name: "Visit Cyprus — Blue Lagoon (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/blue-lagoon/" },
@@ -207,7 +237,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "nissi-beach", region: "ayia-napa", types: ["beach"], lat: 34.98829, lng: 33.9712, fee: "free",
+    id: "nissi-beach", region: "ayia-napa", types: ["beach"], lat: 34.98829, lng: 33.9712, fee: "free", link: { kind: "beach", path: "ayia-napa/nissi-beach" },
     posts: [ig("DZtpeK4ASn_", "cyprus", "2026-06-18", true)],
     sources: [
       { name: "Wikipedia — Nissi Beach", url: "https://en.wikipedia.org/wiki/Nissi_Beach" },
@@ -228,6 +258,18 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "love-bridge-ayia-napa", region: "ayia-napa", types: ["nature"], lat: 34.98255, lng: 34.01647, fee: "free", gmaps: "3036528444922282868",
+    posts: [ig("C5RSA_eNLNE", "ayianapaofficial", "2024-04-02", false), ig("DLIAcz6oaau", "simonsnopek", "2025-06-20", true)],
+    sources: [
+      { name: "Showcaves: Love Bridge", url: "https://showcaves.com/english/cy/karst/LoveBridge.html" },
+      { name: "Showcaves: Kamara tou Koraka", url: "https://showcaves.com/english/cy/karst/Koraka.html" },
+      { name: "Cyprus Alive: Love Bridge, Ayia Napa", url: "https://cyprusalive.com/location/love-bridge-ayia-napa" },
+      { name: "Cyprus Mail: Tourist dies from fall at Ayia Napa sea caves", url: "https://cyprus-mail.com/2023/04/30/tourist-dies-from-fall-at-ayia-napa-sea-caves" },
+      { name: "OpenStreetMap: Love Bridge", url: "https://www.openstreetmap.org/node/6605072225" },
+      { name: "OpenStreetMap: Kamara tou Koraka", url: "https://www.openstreetmap.org/node/4821054104" },
+    ],
+  },
+  {
     id: "agioi-saranta", region: "ayia-napa", types: ["church", "nature"], lat: 35.00506, lng: 34.03618, fee: "free",
     posts: [ig("C_MtFXoId8_", "myamazingcyprus", "2024-08-28", true)],
     sources: [
@@ -235,7 +277,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "green-bay-protaras", region: "ayia-napa", types: ["beach"], lat: 34.99961, lng: 34.06658, fee: "free",
+    id: "green-bay-protaras", region: "ayia-napa", types: ["beach"], lat: 34.99961, lng: 34.06658, fee: "free", link: { kind: "beach", path: "ayia-napa/green-bay" },
     posts: [ig("DbF45IvKZnG", "chooseyourcyprus", "2026-07-22", true)],
     sources: [
       { name: "Visit Cyprus — Green Bay (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/diving/green-bay/" },
@@ -289,12 +331,37 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "agios-georgios-pegeias", region: "paphos", types: ["church", "history", "beach"], lat: 34.90266, lng: 32.31977, fee: 2.5, gmaps: "13296749905213358738",
+    posts: [ig("Dblb04wsqg8", "cy_aerial", "2026-08-03", true), ig("C719SR9tWg-", "imaura.travels", "2024-06-05", true)],
+    sources: [
+      { name: "Department of Antiquities: Agios Georgios, Pegeia", url: "https://www.culture.gov.cy/dmculture/da/da.nsf/All/969DA3E3446EF4C3C225719B003BF3AB?OpenDocument" },
+      { name: "Visit Cyprus: Agios Georgios Pegeia archaeological site", url: "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/agios-georgios-pegeia-archaeological-site-2/" },
+      { name: "Pafos Buses: line 616B, Coral Bay – Sea Caves – Agios Georgios", url: "https://www.pafosbuses.com/pafos-city-suburbs-routes-1/616b" },
+      { name: "Paphos Life: Agios Georgios harbour", url: "https://www.paphoslife.com/sea/agios-georgios-harbour" },
+      { name: "Snorkel Around the World: turtles in the harbour", url: "https://snorkelaroundtheworld.com/?p=18252" },
+      { name: "Wikipedia: Yeronisos", url: "https://en.wikipedia.org/wiki/Yeronisos" },
+      { name: "Cyprus Mail: PHOS, food that matches stunning location", url: "https://www.cyprus-mail.com/2026/03/04/restaurant-review-food-that-matches-stunning-location" },
+    ],
+  },
+  {
     id: "tala-cat-park", region: "paphos", types: ["activity"], lat: 34.84347, lng: 32.44321, fee: null,
     posts: [ig("C_Kcsf4MWDG", "kipr_ekskursii", "2024-08-26", true)],
     sources: [
       { name: "The Irish Times — No pause for Paphos cat sanctuary despite pandemic challenges (2021)", url: "https://www.irishtimes.com/news/world/europe/no-pause-for-paphos-cat-sanctuary-despite-pandemic-challenges-1.4710095" },
       { name: "Cyprus Mail — Tala cat park marks the rehoming of 1,000 strays", url: "https://archive.cyprus-mail.com/?p=352760" },
       { name: "OpenStreetMap — Agios Neofytos Cat Park", url: "https://www.openstreetmap.org/?mlat=34.84347&mlon=32.44321#map=17/34.84347/32.44321" },
+    ],
+  },
+  {
+    id: "episkopi-cliff-paphos", region: "paphos", types: ["nature", "village"], lat: 34.79418, lng: 32.52572, fee: "free", gmaps: "7179037371069756399",
+    posts: [ig("DQ_mkQsjwks", "pixels_above", "2025-11-13", true), ig("Dd4QCpDDZ6-", "georges_petrides", "2026-09-29", false)],
+    sources: [
+      { name: "Cyprus Mail: The 'Meteora' of Cyprus", url: "https://cyprus-mail.com/2022/03/07/the-meteora-of-cyprus" },
+      { name: "Episkopi Environmental Information Centre: the village and its rock", url: "https://epeicentre.com/episkopi" },
+      { name: "Visit Cyprus: Episkopi Environmental Information Centre", url: "https://www.visitcyprus.com/?p=739392" },
+      { name: "Tala Community News: Episkopi rock regeneration", url: "https://talanews.blogspot.com/2023/07/paphos-episkopi-rock-regeneration-now.html" },
+      { name: "Cyprus Mail: Study Cyprus as it was formed", url: "https://cyprus-mail.com/2023/08/24/study-cyprus-as-it-was-formed/" },
+      { name: "OpenStreetMap: the rock, car park and paths", url: "https://www.openstreetmap.org/way/24984254" },
     ],
   },
   {
@@ -345,7 +412,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "baths-of-aphrodite", region: "latchi", types: ["nature", "beach"], lat: 35.05598, lng: 32.34689, fee: "free",
+    id: "baths-of-aphrodite", region: "latchi", types: ["nature", "beach"], lat: 35.05598, lng: 32.34689, fee: "free", link: { kind: "beach", path: "latchi/baths-of-aphrodite-beach" },
     posts: [ig("DbAwPQ0oMUC", "claudia.tafel", "2026-07-20", true), ig("DgFwMVqI5yP", "claudia.tafel", "2026-11-23", true)],
     sources: [
       { name: "Visit Cyprus — Baths of Aphrodite", url: "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/baths-of-aphrodite-2/" },
@@ -390,12 +457,23 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "governors-beach", region: "limassol", types: ["beach"], lat: 34.71225, lng: 33.27196, fee: "free", uc: true,
+    id: "governors-beach", region: "limassol", types: ["beach"], lat: 34.71225, lng: 33.27196, fee: "free", link: { kind: "beach", path: "limassol/governors-beach" }, uc: true,
     posts: [ig("DAKxYWuNVNS", "chooseyourcyprus", "2024-09-20", true), ig("COGhZrynQSs", "uniquecyprus_", "2021-04-25", false), ig("CTckE3Ot2B_", "uniquecyprus_", "2021-09-05", false)],
     sources: [
       { name: "Wikipedia — Governor's Beach, Limassol", url: "https://en.wikipedia.org/wiki/Governor%27s_Beach,_Limassol" },
       { name: "Cyprus Alive — Governor's Beach", url: "https://www.cyprusalive.com/location/governors-beach" },
       { name: "OpenStreetMap — Governor's Beach", url: "https://www.openstreetmap.org/way/1015426657" },
+    ],
+  },
+  {
+    id: "white-stones-limassol", region: "limassol", types: ["nature", "beach"], lat: 34.70647, lng: 33.23449, fee: "free", gmaps: "10156503879381645314",
+    posts: [ig("C4vrp6QLYPe", "ladroneuse", "2024-03-20", true), ig("C_NqKtUIp8k", "odkrywamycypr", "2024-08-28", true)],
+    sources: [
+      { name: "BeachAtlas: Agios Georgios Alamanou", url: "https://www.beachatlas.com/agios-georgios-alamanou" },
+      { name: "ix-andromeda: Governor's Beach and the shore to the west", url: "https://ix-andromeda.com/en/lemesos/akte-tou-kubernete.html" },
+      { name: "Komoot: White Rocks of Governor's Beach", url: "https://www.komoot.com/highlight/4008602" },
+      { name: "Wikipedia: Governor's Beach, Limassol", url: "https://en.wikipedia.org/wiki/Governor%27s_Beach,_Limassol" },
+      { name: "OpenStreetMap: White Rocks and car parks", url: "https://www.openstreetmap.org/node/4212294394" },
     ],
   },
   {
@@ -418,12 +496,33 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "limassol-marina", region: "limassol", types: ["town"], lat: 34.66756, lng: 33.03901, fee: "free", gmaps: "2282985947163834903", site: "https://www.limassolmarina.com/",
+    posts: [{ ...ig("DhA5fl2BOqq", "limassolmarina", "2026-12-16", false), own: true }, ig("Ce0GSZMKPN_", "kipr_ekskursii", "2022-06-15", true)],
+    sources: [
+      { name: "Limassol Marina: official website", url: "https://www.limassolmarina.com/" },
+      { name: "Limassol Marina: fast entry, fast exit (car park)", url: "https://www.limassolmarina.com/article/fast-entry-fast-exit" },
+      { name: "Limassol Municipality: Limassol Marina", url: "https://www.limassol.org.cy/en/Marina-Lemesou" },
+      { name: "CyprusProfile: Limassol Marina's official opening", url: "https://www.cyprusprofile.com/news/limassol-marinas-official-opening" },
+      { name: "CYMEPA: Blue Flags 2026", url: "https://www.cymepa.org.cy/uploads/8475499772.pdf" },
+    ],
+  },
+  {
     id: "kouris-dam", region: "limassol", types: ["nature"], lat: 34.72706, lng: 32.91841, fee: "free", uc: true,
     posts: [ig("CUW3IhZtpcG", "uniquecyprus_", "2021-09-28", false)],
     sources: [
       { name: "Wikipedia — Kouris Dam", url: "https://en.wikipedia.org/wiki/Kouris_Dam" },
       { name: "Water Development Department — Dams of Cyprus (2001)", url: "https://moi.gov.cy/moa/wdd/wdd.nsf/All/C2222DC8B06E274AC2258385002E81F5/$file/Dams%20of%20Cyprus%202001.pdf" },
       { name: "Cyprus Mail — Reservoir levels over double from same time last year (2026-08-24)", url: "https://cyprus-mail.com/2026/08/24/reservoir-levels-over-double-from-same-time-last-year" },
+    ],
+  },
+  {
+    id: "amirou-monastery", region: "limassol", types: ["church"], lat: 34.79473, lng: 33.04233, fee: "free", gmaps: "11003500106574222977",
+    posts: [ig("DYESm2lAnzz", "benvanleng", "2026-05-08", false)],
+    sources: [
+      { name: "Apsiou community: religious life", url: "https://apsiou.org/en/?p=1669" },
+      { name: "Orthodoxia News Agency: the monastery of Panagia Amirou (in Greek)", url: "https://www.orthodoxianewsagency.gr/pdf.php?id=907034" },
+      { name: "Cyprus Alive: Amirou Monastery", url: "https://cyprusalive.com/iera-moni-panagias-amirous-amirou-holy-monastery-apsiou" },
+      { name: "OpenStreetMap: the convent and its car park", url: "https://www.openstreetmap.org/node/10593985366" },
     ],
   },
   {
@@ -453,7 +552,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "ladys-mile", region: "limassol", types: ["beach"], lat: 34.62042, lng: 33.00427, fee: "free", uc: true,
+    id: "ladys-mile", region: "limassol", types: ["beach"], lat: 34.62042, lng: 33.00427, fee: "free", link: { kind: "beach", path: "limassol/ladys-mile-beach" }, uc: true,
     posts: [ig("CKJ-DnBhjus", "uniquecyprus_", "2021-01-17", false)],
     sources: [
       { name: "Visit Cyprus — Lady's Mile Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/lady-s-mile-beach/" },
@@ -640,6 +739,18 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "moutoullas", region: "troodos", types: ["village", "church"], lat: 34.98404, lng: 32.82466, fee: "free", gmaps: "3375700475403605377",
+    posts: [ig("Dejb1P4og4l", "my_mountain_cyprus", "2026-10-16", true), ig("DdmVIy4tGrI", "cyprusmomentss", "2026-09-22", true), ig("DYESm2lAnzz", "benvanleng", "2026-05-08", false)],
+    sources: [
+      { name: "Visit Cyprus: Panagia tou Moutoulla", url: "https://www.visitcyprus.com/?p=469433" },
+      { name: "Visit Cyprus: Panagia tou Moutoulla, rural guide", url: "https://www.visitcyprus.com/?p=471895" },
+      { name: "Cyprus National Commission for UNESCO: kneading trough carving", url: "https://unesco.org.cy/Programmes-Kneading_trough_carving,EN-PROGRAMMES-04-02-03-45,EN" },
+      { name: "Moutoullas community council", url: "https://moutoullas.com.cy/" },
+      { name: "My Troodos: Marathasa valley villages", url: "https://mytroodos.com/marathasa-valley-villages/" },
+      { name: "Wikipedia: Kykkos watermill", url: "https://en.wikipedia.org/wiki/Kykkos_watermill" },
+    ],
+  },
+  {
     id: "corner-mill-kakopetria", region: "troodos", types: ["food", "history"], lat: 34.9894, lng: 32.90162, fee: null, link: { kind: "food", path: "troodos/mylos-the-mill" }, uc: true,
     posts: [ig("CU4vj2QNTnK", "uniquecyprus_", "2021-10-11", false)],
     sources: [
@@ -803,7 +914,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "piyale-pasha-mackenzie", region: "larnaca", types: ["town", "beach"], lat: 34.89067, lng: 33.63801, fee: "free",
+    id: "piyale-pasha-mackenzie", region: "larnaca", types: ["town", "beach"], lat: 34.89067, lng: 33.63801, fee: "free", link: { kind: "beach", path: "larnaca/mackenzie-beach" },
     posts: [ig("C5aMF82t2Tz", "chooseyourcyprus", "2024-04-05", true), ig("DMj3CvCNHfX", "chooseyourcyprus", "2025-07-25", true)],
     sources: [
       { name: "Visit Cyprus — Mckenzie Beach (Blue Flag)", url: "https://www.visitcyprus.com/?p=470596" },
@@ -812,7 +923,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "foinikoudes-larnaca", region: "larnaca", types: ["town", "beach"], lat: 34.9129, lng: 33.63868, fee: "free",
+    id: "foinikoudes-larnaca", region: "larnaca", types: ["town", "beach"], lat: 34.9129, lng: 33.63868, fee: "free", link: { kind: "beach", path: "larnaca/finikoudes-beach" },
     posts: [ig("DI5iqcttsJT", "chooseyourcyprus", "2025-04-25", true), ig("Dd_6dVbK2Xo", "chooseyourcyprus", "2026-10-02", true), ig("DPYG7vXikNZ", "chooseyourcyprus", "2025-10-03", true)],
     sources: [
       { name: "Visit Cyprus — Foinikoudes Beach (Blue Flag)", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/foinikoudes-beach-blue-flag/" },
@@ -877,7 +988,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "makronissos-beach", region: "ayia-napa", types: ["beach", "history"], lat: 34.98285, lng: 33.95507, fee: "free",
+    id: "makronissos-beach", region: "ayia-napa", types: ["beach", "history"], lat: 34.98285, lng: 33.95507, fee: "free", link: { kind: "beach", path: "ayia-napa/makronissos-beach" },
     posts: [ig("C6QRg3bNPzN", "chooseyourcyprus", "2024-04-26", true), ig("DYY2eg2O2rs", "kipr_ekskursii", "2026-05-15", true)],
     sources: [
       { name: "Visit Cyprus — Makronisos Beach – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/makronisos-beach-blue-flag/" },
@@ -930,7 +1041,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "landa-beach", region: "ayia-napa", types: ["beach"], lat: 34.98743, lng: 33.95833, fee: "free",
+    id: "landa-beach", region: "ayia-napa", types: ["beach"], lat: 34.98743, lng: 33.95833, fee: "free", link: { kind: "beach", path: "ayia-napa/landa-beach" },
     posts: [ig("C_4vv7WtAP1", "chooseyourcyprus", "2024-09-13", true)],
     sources: [
       { name: "Visit Cyprus — Landa Beach – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/landa-beach-blue-flag/" },
@@ -955,7 +1066,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "konnos-bay", region: "ayia-napa", types: ["beach"], lat: 34.98378, lng: 34.06916, fee: "free",
+    id: "konnos-bay", region: "ayia-napa", types: ["beach"], lat: 34.98378, lng: 34.06916, fee: "free", link: { kind: "beach", path: "ayia-napa/konnos-bay" },
     posts: [ig("DZg-2ODq6br", "chooseyourcyprus", "2026-06-12", true)],
     sources: [
       { name: "Visit Cyprus — Konnos Bay – Blue Flag", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/" },

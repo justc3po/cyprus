@@ -1,10 +1,12 @@
-// Places to visit: dictionaries, published places, URLs. One page per language, /places-to-visit/, with every card in
+// Places to visit: dictionaries, published places, URLs. /places-to-visit/ is one page per language with every card in
 // the HTML (robots read it all); the area and kind buttons only hide cards in the browser. A place is published only
-// when every language of the section has its text (the SEO check needs every hreflang).
+// when every language of the section has its text (the SEO check needs every hreflang). A place we have a longer text for
+// (data/spots/<id>.json) also has a page of its own, /places-to-visit/<id>/, and its card links there.
 import { prefix, latOf, lonOf, type Lang, type Place } from "./climate";
 import { D, LANGS, LI, type Lang as L } from "../i18n";
 import type { PlacesDict, SpotText, IndexV } from "../i18n/places/en";
 import { SPOTS, type Region, type Spot, type SpotType } from "../data/places";
+import { ALL_SPOT_PAGES, type SpotPage, type SpotPageText } from "../data/spots";
 
 const mods = import.meta.glob<Record<string, PlacesDict>>("../i18n/places/[a-z][a-z].ts", { eager: true });
 export const PL = {} as Record<Lang, PlacesDict>;
@@ -21,14 +23,25 @@ export const SPOTS_PUB: Spot[] = PL_LANGS.length ? SPOTS.filter((s) => PL_LANGS.
 export const inRegion = (r: Region) => SPOTS_PUB.filter((s) => s.region === r);
 export const st = (s: Spot, lang: Lang) => PL[lang].spots[s.id] as SpotText;
 
-export const urlPlaces = (lang: Lang) => `${prefix(lang)}/places-to-visit/`;
+export const urlPlaces = (lang: Lang, path = "") => `${prefix(lang)}/places-to-visit/${path ? `${path}/` : ""}`;
+/** Places with a page of their own: the longer text exists in every language of the section. */
+const OWN = new Map(ALL_SPOT_PAGES.filter((p) => (import.meta.env.DEV ? p.text.en : PL_LANGS.every((l) => p.text[l]))).map((p) => [p.id, p]));
+export type PlacesPage = { kind: "index"; path: "" } | { kind: "s"; path: string; s: Spot; p: SpotPage };
+export const PLACES_PAGES: PlacesPage[] = SPOTS_PUB.length ? [{ kind: "index", path: "" }, ...SPOTS_PUB.flatMap((s): PlacesPage[] => { const p = OWN.get(s.id); return p ? [{ kind: "s", path: s.id, s, p }] : []; })] : [];
+export const hasPage = (id: string) => OWN.has(id);
+export const spt = (p: SpotPage, lang: Lang) => (p.text[lang] ?? p.text.en) as SpotPageText;
+/** The place's own page, or its card in the list when it has none. */
+export const urlSpot = (lang: Lang, id: string) => (hasPage(id) ? urlPlaces(lang, id) : `${urlPlaces(lang)}#${id}`);
+export const placesOg = (p: PlacesPage) => (p.kind === "index" ? "places" : `places-${p.path}`);
+/** The nearest other places, for the links at the foot of a place's page. */
+export const spotsNear = (s: Spot, n = 6, max = 25) => SPOTS_PUB.filter((q) => q.id !== s.id).map((q) => ({ q, d: km(s.lat, s.lng, q.lat, q.lng) })).filter((x) => x.d <= max).sort((a, b) => a.d - b.d).slice(0, n);
 /** Google Maps: the place's own card when its id is known, else the exact point (a pin on the coordinates). */
 export const spotMaps = (s: Spot) => s.gmaps ? `https://www.google.com/maps?cid=${s.gmaps}` : `https://www.google.com/maps/search/?api=1&query=${s.lat.toFixed(5)},${s.lng.toFixed(5)}`;
 export const indexV = (lang: Lang): IndexV => ({ n: new Intl.NumberFormat(LI[lang].locale).format(SPOTS_PUB.length) });
 export const eur = (v: number, lang: Lang) => new Intl.NumberFormat(LI[lang].locale, { style: "currency", currency: "EUR", maximumFractionDigits: v % 1 ? 2 : 0 }).format(v);
 
 /** Kilometres between two points (equirectangular, fine at the scale of an island). */
-const km = (la1: number, lo1: number, la2: number, lo2: number) => {
+export const km = (la1: number, lo1: number, la2: number, lo2: number) => {
   const r = Math.PI / 180, x = (lo2 - lo1) * r * Math.cos(((la1 + la2) / 2) * r), y = (la2 - la1) * r;
   return Math.hypot(x, y) * 6371;
 };

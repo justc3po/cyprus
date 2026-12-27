@@ -7,13 +7,13 @@ export const guidesFr = {
   nav: "Guides",
   index: {
     h1: "Guides de Chypre",
-    seoTitle: "Guides de Chypre : régions viticoles, hôtels et plus",
-    desc: "Articles de fond sur Chypre, faits vérifiés, cartes, photos et liens : vignes de montagne de la Pitsilia, hôtels de luxe en bord de mer, comment jouer au golf.",
+    seoTitle: "Guides Chypre : plages, couchers de soleil, montagnes, vin",
+    desc: "Articles de fond sur Chypre, avec faits vérifiés, cartes et photos : tortues marines, couchers de soleil, belles plages, montagnes, photos, vin et hôtels.",
     lead: "Des articles de fond pour préparer un voyage : un sujet à la fois, avec des faits vérifiés, les lieux sur la carte et des liens vers leurs pages.",
     alt: "Maisons de pierre d'un village de montagne au milieu des arbres, à Chypre",
   },
   portal: {
-    d: (n: S) => `${n} articles de fond : vin, hôtels, golf`,
+    d: (n: S) => `${n} articles de fond : tortues, couchers de soleil, plages, montagnes, vin`,
     k: "Guides",
     h: "Un sujet, traité à fond",
     s: (_n: S) => "guides",

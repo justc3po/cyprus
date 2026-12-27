@@ -1,9 +1,12 @@
 ---
 import PlacesView from "../../../views/PlacesView.astro";
-import { PL_LANGS, SPOTS_PUB } from "../../../lib/places";
+import SpotView from "../../../views/SpotView.astro";
+import { PL_LANGS, PLACES_PAGES, type PlacesPage } from "../../../lib/places";
 import type { Lang } from "../../../lib/climate";
 export function getStaticPaths() {
-  return SPOTS_PUB.length ? PL_LANGS.filter((l) => l !== "en").map((lang) => ({ params: { lang, path: undefined } })) : [];
+  return PL_LANGS.filter((l) => l !== "en").flatMap((lang) => PLACES_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
 }
+const { page } = Astro.props as { page: PlacesPage };
+const lang = Astro.params.lang as Lang;
 ---
-<PlacesView lang={Astro.params.lang as Lang} />
+{page.kind === "s" ? <SpotView lang={lang} page={page} /> : <PlacesView lang={lang} />}

@@ -15,6 +15,8 @@ import CardCover from "../components/CardCover.astro";
 import Arts from "../components/Arts.astro";
 import { coverOf, beachArts, pickArts, beachPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import PhotoBy from "../components/PhotoBy.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPlace, BY_SLUG, nm, fmt, BASE, type Lang, urlPortal } from "../lib/climate";
 import { urlSea } from "../lib/pages";
@@ -116,6 +118,8 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
       </ul>
     </section>}
 
+    <GuideLinks lang={lang} kind="beach" path={`${c.area}/${c.slug}`} />
+
     {faq.length > 0 && <Faq title={u.faqH(c.name)} items={faq} />}
 
     <section class="card pad prose" aria-labelledby="src-h">
@@ -123,6 +127,7 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
       <p>{u.sourcesNote}</p>
       <ul class="sources">
         {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {u.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
+        <PhotoBy lang={lang} cover={`beaches/${c.area}__${c.slug}`} />
       </ul>
     </section>
   </> : <>
@@ -176,6 +181,8 @@ const chips = (q: Beach) => [u.surfaces[q.surface], ...(q.blueFlag ? [u.blueFlag
         </table>
       </div>
     </section>
+
+    <GuideLinks lang={lang} kind="beach" />
 
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>

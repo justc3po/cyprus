@@ -158,9 +158,13 @@ export async function daypassCard(p: import("./daypass").DaypassPage, lang: Lang
 }
 
 /** Places to visit: the page title, its areas and the number of places. */
-export async function placesCard(lang: Lang) {
-  const { PL, SPOTS_PUB, REGIONS, inRegion } = await import("./places");
+export async function placesCard(p: import("./places").PlacesPage, lang: Lang) {
+  const { PL, SPOTS_PUB, REGIONS, inRegion, st } = await import("./places");
   const d = PL[lang];
+  if (p.kind === "s") {
+    const x = st(p.s, lang), y = p.p.text[lang] ?? p.p.text.en!;
+    return render(frame(lang, `${d.nav} · ${d.ui.regions[p.s.region]}`, x.name, x.kicker, h("div", { gap: 28 }, ...y.facts.filter((q) => q.v.length <= 16).slice(0, 3).map((q, i) => stat(q.v, q.k, [BAND, SEA, "#7fa9c9"][i]))), placeNear(p.s.lat, p.s.lng)));
+  }
   const bottom = h("div", { gap: 28 }, stat(String(SPOTS_PUB.length), d.nav, BAND), stat(String(REGIONS.filter((r) => inRegion(r).length).length), d.index.regionLabel, SEA));
   return render(frame(lang, `${T[lang].country} · ${d.nav}`, d.index.h1, d.index.lead({ n: String(SPOTS_PUB.length) }).split(". ")[0] + ".", bottom));
 }

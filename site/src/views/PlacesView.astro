@@ -22,9 +22,14 @@ import SiteBtn from "../components/SiteBtn.astro";
 import Faq from "../components/Faq.astro";
 import { T, BASE, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import type { Spot } from "../data/places";
+import { LI } from "../i18n";
 import { urlFood } from "../lib/food";
 import { urlDp } from "../lib/daypass";
-import { PL, PL_LANGS, REGIONS, TYPES, SPOTS_PUB, inRegion, st, urlPlaces, spotMaps, indexV, eur } from "../lib/places";
+import { PL, PL_LANGS, REGIONS, TYPES, SPOTS_PUB, inRegion, st, urlPlaces, urlSpot, hasPage, spotMaps, indexV, eur } from "../lib/places";
+import { BE, BEACHES, urlBeach } from "../lib/beaches";
+import GuideLinks from "../components/GuideLinks.astro";
+import { GD, coverBy } from "../lib/guides";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -38,7 +43,7 @@ const listLd = {
   "@context": "https://schema.org", "@type": "ItemList", name: ix.h1, numberOfItems: SPOTS_PUB.length,
   itemListElement: SPOTS_PUB.map((s, i) => ({
     "@type": "ListItem", position: i + 1,
-    item: { "@type": "TouristAttraction", name: st(s, lang).name, description: st(s, lang).desc, url: `${page}#${s.id}`, hasMap: spotMaps(s), geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng }, ...(s.fee === "free" ? { isAccessibleForFree: true } : {}) },
+    item: { "@type": "TouristAttraction", name: st(s, lang).name, description: st(s, lang).desc, url: abs(Astro.site, urlSpot(lang, s.id)), hasMap: spotMaps(s), geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng }, ...(s.fee === "free" ? { isAccessibleForFree: true } : {}) },
   })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, ...(faq.length ? [faqLd(faq)] : [])];
@@ -51,14 +56,16 @@ const fee = (f: "free" | number | null) => (f === "free" ? u.free : f == null ? 
 const arts = pickArts(regions.flatMap(inRegion).map(spotArts)), art = new Map(regions.flatMap(inRegion).map((s, i) => [s, { art: arts[i], tone: i % 5 }]));
 const pin = '<path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" />';
 const igIcon = '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" />';
-/** Our own page about the same place in another section, when it is published in this language. */
-const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path: string } }) => {
+/** The place's own page, or our page about it in another section, when it is published in this language. */
+const ours = (s: Spot) => {
+  if (hasPage(s.id)) return { href: urlSpot(lang, s.id), label: u.more };
   if (!s.link) return null;
   const { kind, path } = s.link;
   if (kind === "food") return { href: urlFood(lang, path), label: u.linkFood };
   if (kind === "dp") return { href: urlDp(lang, path), label: u.linkDp };
   if (kind === "park") { const p = PARKS.find((x) => x.slug === path); return p && WP[lang] ? { href: urlPark(lang, p), label: WP[lang].ui.kinds.park } : null; }
   const [area, slug] = path.split("/"), c = clubAt(area, slug);
+  if (kind === "beach") { const b = BEACHES.find((x) => x.area === area && x.slug === slug); return b && BE[lang] ? { href: urlBeach(lang, b), label: u.more } : null; }
   if (kind === "spa") { const s = SPAS.find((x) => x.town === area && x.slug === slug); return s && SP[lang] ? { href: urlS(lang, s), label: s.name } : null; }
   return c && BC[lang] ? { href: urlClub(lang, c), label: BC[lang].ui.kinds[c.kind] } : null;
 };
@@ -81,7 +88,7 @@ const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path:
           return (
             <section class="card pad spot" id={s.id} data-types={s.types.join(" ")} aria-labelledby={`n-${s.id}`}>
               <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} />
-              <h3 id={`n-${s.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{x.name}</h3>
+              <h3 id={`n-${s.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{o && o.label === u.more ? <a href={o.href}>{x.name}</a> : x.name}</h3>
               <p class="ck">{x.kicker}</p>
               <p class="cd">{x.desc}</p>
               <p class="chips">{f && <span class="chip fee">{f}</span>}{s.types.map((ty) => <span class="chip">{u.types[ty]}</span>)}</p>
@@ -94,7 +101,7 @@ const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path:
               <div class="acts">
                 <a class="mapbtn" href={spotMaps(s)} target="_blank" rel="noopener" aria-label={u.mapLabel(x.name)}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={pin} />{u.map}</a>
                 <SiteBtn card site={s.site} fb={s.fb} lang={lang} name={x.name} />
-                {o && <a class="ourbtn" href={o.href}>{o.label} →</a>}
+                {o && <a class="ourbtn" href={o.href} aria-label={o.label === u.more ? `${o.label}: ${x.name}` : undefined}>{o.label} {LI[lang].dir === "rtl" ? "←" : "→"}</a>}
                 {s.posts.length > 0 && <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={igIcon} />{u.load}</button>}
               </div>
               {s.posts.length > 0 && <ul class="iggrid" hidden>{s.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}</ul>}
@@ -107,6 +114,8 @@ const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path:
   <p class="none card pad" hidden>{ix.none}</p>
   </div>
 
+  <GuideLinks lang={lang} kind="place" />
+
   {faq.length > 0 && <Faq title={ix.faqH} items={faq} />}
 
   <section class="card pad prose" aria-labelledby="how-h">
@@ -114,7 +123,7 @@ const ours = (s: { link?: { kind: "food" | "dp" | "club" | "park" | "spa"; path:
     {ix.how.map((p) => <p>{p}</p>)}
     <h3>{ix.sourcesH}</h3>
     <ul class="sources">
-      {SPOTS_PUB.map((s) => <li><b>{st(s, lang).name}:</b> {s.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}</li>)}
+      {SPOTS_PUB.map((s) => <li><b>{st(s, lang).name}:</b> {s.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}{[coverBy(`places/places__${s.id}`)].map((c) => c && GD[lang] && <>, <a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by)}</a></>)}</li>)}
     </ul>
   </section>
 

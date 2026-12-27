@@ -8,13 +8,13 @@ export const guidesDe = {
   nav: "Ratgeber",
   index: {
     h1: "Zypern-Ratgeber",
-    seoTitle: "Zypern-Ratgeber: Weinregionen, Hotels und mehr",
-    desc: "Längere Artikel über Zypern mit geprüften Fakten, Karten, Fotos und Links: die Bergweinberge von Pitsilia, Luxushotels am Meer und wie man hier Golf spielt.",
+    seoTitle: "Zypern-Ratgeber: Strände, Sonnenuntergänge, Berge, Wein",
+    desc: "Längere Artikel über Zypern mit geprüften Fakten, Karten und Fotos: Schildkröten, Sonnenuntergänge, Fotospots, die schönsten Strände, Berge, Wein und Hotels.",
     lead: "Längere Artikel für die Reiseplanung: immer ein Thema auf einmal, mit geprüften Fakten, Orten auf der Karte und Links zu ihren Seiten.",
     alt: "Steinhäuser eines Bergdorfs zwischen Bäumen auf Zypern",
   },
   portal: {
-    d: (n: S) => `${n} längere Artikel: Wein, Hotels, Golf`,
+    d: (n: S) => `${n} längere Artikel: Schildkröten, Sonnenuntergänge, Strände, Berge, Wein`,
     k: "Ratgeber",
     h: "Ein Thema, gründlich erklärt",
     s: (_n: S) => "Ratgeber",

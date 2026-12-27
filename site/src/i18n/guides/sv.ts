@@ -8,13 +8,13 @@ export const guidesSv = {
   nav: "Guider",
   index: {
     h1: "Guider till Cypern",
-    seoTitle: "Guider till Cypern: vinområden, hotell och mer",
-    desc: "Längre artiklar om Cypern med kontrollerade fakta, kartor, bilder och länkar: bergsvinodlingarna i Pitsilia, lyxhotell vid havet och hur du spelar golf.",
+    seoTitle: "Guider till Cypern: stränder, solnedgångar, berg, vin",
+    desc: "Längre artiklar om Cypern med kontrollerade fakta, kartor och bilder: havssköldpaddor, solnedgångar, fotoplatser, stränder, bergen, vin och hotell.",
     lead: "Längre artiklar för dig som planerar en resa: ett ämne i taget, med kontrollerade fakta, platser på kartan och länkar till deras sidor.",
     alt: "Stenhus i en bergsby bland träd på Cypern",
   },
   portal: {
-    d: (n: S) => `${n} längre artiklar: vin, hotell, golf`,
+    d: (n: S) => `${n} längre artiklar: sköldpaddor, solnedgångar, stränder, berg, vin`,
     k: "Guider",
     h: "Ett ämne, ordentligt förklarat",
     s: (_n: S) => "guider",

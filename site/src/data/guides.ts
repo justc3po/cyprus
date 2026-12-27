@@ -26,7 +26,7 @@ export interface Source { kind: "own" | "official" | "map" | "site" | "guide" | 
 export interface Guide {
   slug: string;
   /** the section it belongs to: its front page links to the guide */
-  section: "wineries" | "dp";
+  section: "wineries" | "dp" | "places" | "beaches" | "hikes";
   tone: string;
   /** drawing for an item without a photo (components/Arts.astro) */
   art: string[];

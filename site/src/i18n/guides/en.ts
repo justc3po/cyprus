@@ -22,7 +22,7 @@ export interface GuideText {
   itemsH: S;
   itemsP: S;
   /** by item id: a line under the name, paragraphs, short labels */
-  items: Record<S, { k: S; p: S[]; chips: S[] }>;
+  items: Record<S, { k: S; p: S[]; chips: S[]; /** the name in this article, when the one of its page does not fit */ n?: S }>;
   table?: { h: S; note: S; cols: S[]; rows: Record<S, S[]> };
   after: Block[];
   photosText: S;
@@ -33,13 +33,13 @@ export const guidesEn = {
   nav: "Guides",
   index: {
     h1: "Cyprus guides",
-    seoTitle: "Cyprus guides: wine regions, hotels and more",
-    desc: "Longer reads about Cyprus with checked facts, maps, photos and links: the mountain vineyards of Pitsilia, luxury hotels by the sea and how to play golf.",
+    seoTitle: "Cyprus guides: beaches, sunsets, mountains, wine",
+    desc: "Longer reads about Cyprus with checked facts, maps and photos: sea turtles, sunsets, photo spots, the best beaches, mountain places, wine and hotels.",
     lead: "Longer reads for planning a trip: one subject at a time, with checked facts, places on the map and links to their pages.",
     alt: "Stone houses of a mountain village among trees in Cyprus",
   },
   portal: {
-    d: (n: S) => `${n} longer reads: wine, hotels, golf`,
+    d: (n: S) => `${n} longer reads: turtles, sunsets, beaches, mountains, wine`,
     k: "Guides",
     h: "One subject, told properly",
     s: (_n: S) => "guides",

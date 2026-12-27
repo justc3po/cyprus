@@ -1,0 +1,109 @@
+---
+// One place to visit with a longer text (data/spots/<id>.json): what it is, how to get there, what it costs, photos on
+// Instagram after a click, questions, sources and the places nearby. Coordinates, ticket, map link, website and posts
+// come from data/places.ts, so the card in the list and this page never differ. Schema: TouristAttraction, FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import Arts from "../components/Arts.astro";
+import Explore from "../components/Explore.astro";
+import Faq from "../components/Faq.astro";
+import GuideBlock from "../components/GuideBlock.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import IgPost from "../components/IgPost.astro";
+import { spotCover, spotArts } from "../lib/covers";
+import { T, BASE, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { PL, PL_LANGS, st, spt, spotMaps, spotsNear, urlPlaces, urlSpot, placesOg, eur, km, type PlacesPage } from "../lib/places";
+import { GD, coverBy } from "../lib/guides";
+import { GO } from "../lib/golf";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: Extract<PlacesPage, { kind: "s" }> }
+const { lang, page } = Astro.props;
+const { s, p } = page;
+const t = T[lang], d = PL[lang], u = d.ui, g = GD[lang].ui, w = GO[lang].ui, c = st(s, lang), x = spt(p, lang);
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const alt = Object.fromEntries(PL_LANGS.map((l) => [l, urlPlaces(l, page.path)]));
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.index.h1, path: urlPlaces(lang) }, { name: c.name, path: urlSpot(lang, s.id) }];
+const og = `${BASE}/og/${lang}/${placesOg(page)}.png`;
+const cover = spotCover(s), art = spotArts(s)[0], credit = coverBy(`places/places__${s.id}`);
+const ticket = s.fee === "free" ? u.free : s.fee == null ? null : u.fee(eur(s.fee, lang));
+const near = spotsNear(s);
+const dist = (v: number) => new Intl.NumberFormat(LI[lang].locale, { style: "unit", unit: "kilometer", maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
+const town = PLACES.reduce((a, q) => (km(s.lat, s.lng, latOf(q), lonOf(q)) < km(s.lat, s.lng, latOf(a), lonOf(a)) ? q : a));
+const spotLd = {
+  "@context": "https://schema.org", "@type": "TouristAttraction", name: c.name, description: x.desc, url: abs(Astro.site, urlSpot(lang, s.id)), image: abs(Astro.site, og), hasMap: spotMaps(s),
+  geo: { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng }, address: { "@type": "PostalAddress", addressRegion: u.regions[s.region], addressCountry: "CY" },
+  ...(s.fee === "free" ? { isAccessibleForFree: true } : {}), ...(s.site || s.fb ? { sameAs: [s.site ?? s.fb] } : {}),
+};
+const faq = x.faq ?? [];
+const jsonld = [breadcrumbLd(Astro.site, crumbs), spotLd, ...(faq.length ? [faqLd(faq)] : [])];
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+---
+<Base lang={lang} title={x.seoTitle} description={x.desc} path={urlPlaces(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  <SectionTop slot="top" place lang={lang} tone={p.tone ?? "olive"} title={c.name} kicker={c.kicker} lead={x.lead} crumbs={crumbs} cover={cover} alt={c.name} art={art}>
+    <PlaceActs map={spotMaps(s)} mapLabel={u.map} site={s.site} fb={s.fb} lang={lang} photos={s.posts.length ? u.load : undefined} />
+  </SectionTop>
+  {!cover && <Arts only={[art]} />}
+
+  <div class="grid2 bk">
+    <article class="card pad prose">{x.body.map((b) => <GuideBlock b={b} />)}</article>
+    <aside class="card pad facts" aria-labelledby="facts-h">
+      <h2 id="facts-h">{g.inShort}</h2>
+      <dl>
+        {x.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v}</dd></div>)}
+        <div><dt>{w.map}</dt><dd><a href={spotMaps(s)} target="_blank" rel="noopener">{s.lat.toFixed(5)}, {s.lng.toFixed(5)}</a></dd></div>
+      </dl>
+      <p class="chips">{ticket && <span class="chip">{ticket}</span>}{s.types.map((ty) => <span class="chip">{u.types[ty]}</span>)}</p>
+      <p class="meta">{g.checked(day(p.checked))}</p>
+    </aside>
+  </div>
+
+  {s.posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+    <h2 id="ig-h">{g.photosH}</h2>
+    <p class="igtext">{c.photos}</p>
+    <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+    <ul class="iggrid" hidden>{s.posts.map((q) => <IgPost post={q} lang={lang} note={c.posts[q.id] ?? ""} words={igWords} />)}</ul>
+  </section>}
+
+  <GuideLinks lang={lang} kind="place" path={s.id} />
+
+  {faq.length > 0 && <Faq title={g.faqH} items={faq} />}
+
+  <section class="card pad prose" aria-labelledby="src-h">
+    <h2 id="src-h">{w.sourcesH}</h2>
+    <p>{g.sourcesNote}</p>
+    <ul class="sources">
+      {p.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {w.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${day(q.date)}` : ""}</li>)}
+      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by)}</a></li>}
+    </ul>
+  </section>
+
+  <nav class="card pad more" aria-labelledby="near-h">
+    <h2 id="near-h">{u.nearH}</h2>
+    <ul>
+      {near.map(({ q, d: v }) => <li><a href={urlSpot(lang, q.id)}>{st(q, lang).name}</a> <span class="meta">{dist(v)} · {st(q, lang).kicker}</span></li>)}
+      <li><a href={urlPlace(lang, town)}>{w.weatherLink(nm(town, lang))}</a></li>
+      <li><a href={urlPlaces(lang)}>{d.index.h1}</a></li>
+    </ul>
+  </nav>
+  <Explore lang={lang} here="places" place={town.slug} skip={["weather"]} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .facts { display: flex; flex-direction: column; gap: 12px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: flex; flex-direction: column; gap: 10px }
+  .facts dt { color: var(--muted); font-size: 13px } .facts dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere }
+  .facts .meta, .facts .chips { margin: 0 }
+  .photos { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: calc(var(--hdr) + 24px) }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) } .ig-all[hidden] { display: none }
+  .sources { padding-inline-start: 20px }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px } .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static; order: -1 } }
+</style>

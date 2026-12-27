@@ -15,7 +15,7 @@ import GuideBlock from "../components/GuideBlock.astro";
 import { T, fmt, BASE, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgLd } from "../lib/seo";
 import { coverOf, pickArts, sectionPic } from "../lib/covers";
-import { GD, GUIDE_LANGS, GUIDES, gdt, urlGuides, urlGuide, guideOg, itemOf, target, coverBy, type GuidePage } from "../lib/guides";
+import { GD, GUIDE_LANGS, GUIDES, gdt, urlGuides, urlGuide, guideOg, itemOf, target, coverBy, refCover, type GuidePage } from "../lib/guides";
 import { GO, urlHowTo, golfMaps, GOLF_PAGES } from "../lib/golf";
 import { LI } from "../i18n";
 
@@ -31,11 +31,11 @@ const alt = Object.fromEntries(GUIDE_LANGS.map((l) => [l, urlGuides(l, page.path
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.nav, path: urlGuides(lang) }, ...(g && x ? [{ name: x.crumb, path: urlGuide(lang, g) }] : [])];
 const og = `${BASE}/og/${lang}/${guideOg(page)}.png`;
 
-const items = g && x ? g.items.filter((i) => x.items[i.id]).map((i) => ({ i, t: itemOf(i, lang), x: x.items[i.id] })) : [];
+const items = g && x ? g.items.filter((i) => x.items[i.id]).map((i) => { const y = x.items[i.id], q = itemOf(i, lang); return { i, t: y.n ? { ...q, name: y.n } : q, x: y }; }) : [];
 const links = (g?.links ?? []).flatMap((r) => target(r, lang) ?? []);
 const arts = pickArts(items.map(() => g?.art ?? []));
 // Photos that came from an Instagram post are credited to its author at the foot of the page.
-const credits = g ? [...new Map([g.cover, ...g.items.flatMap((i) => (i.cover ? [i.cover] : i.ref?.kind === "dp" ? [["daypass", "daypass", i.ref.path]] : i.ref?.kind === "winery" ? [["wineries", ...i.ref.path.split("/")]] : []))]
+const credits = g ? [...new Map([g.cover, ...g.items.flatMap((i): [string, string, string][] => (i.cover ? [i.cover] : i.ref ? [refCover(i.ref)] : []))]
   .flatMap(([s, a, b]) => coverBy(`${s}/${a}__${b}`) ?? []).map((c) => [c.page, c])).values()] : [];
 
 const articleLd = g && x && {
@@ -43,7 +43,7 @@ const articleLd = g && x && {
   mainEntityOfPage: abs(Astro.site, urlGuide(lang, g)), image: abs(Astro.site, og), author: orgLd(Astro.site), publisher: orgLd(Astro.site),
 };
 const listLd = { "@context": "https://schema.org", "@type": "ItemList", name: x ? x.itemsH : h1,
-  itemListElement: (g ? items.map(({ i, t: q }) => ({ name: i.name, url: q.href ?? q.site })) : GUIDES.map((q) => ({ name: gdt(q, lang).h1, url: urlGuide(lang, q) })))
+  itemListElement: (g ? items.map(({ t: q }) => ({ name: q.name, url: q.href ?? q.site })) : GUIDES.map((q) => ({ name: gdt(q, lang).h1, url: urlGuide(lang, q) })))
     .map((q, n) => ({ "@type": "ListItem", position: n + 1, name: q.name, ...(q.url ? { url: q.url.startsWith("http") ? q.url : abs(Astro.site, q.url) } : {}) })) };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(articleLd ? [articleLd] : []), listLd, ...(x?.faq.length ? [faqLd(x.faq)] : [])];
 const igWords = { own: w.own, guest: w.guest, frame: w.frame };
@@ -71,16 +71,16 @@ const others = GUIDES.filter((q) => q !== g);
       <ol class="gitems">
         {items.map(({ i, t: q, x: y }, n) => (
           <li class="card pad gitem" id={i.id}>
-            <div class="gpic"><CardCover img={q.cover} alt={i.name} art={arts[n]} tone={n % 5} /></div>
+            <div class="gpic"><CardCover img={q.cover} alt={q.name} art={arts[n]} tone={n % 5} /></div>
             <div class="gtext">
-              <h3>{q.href ? <a href={q.href}>{i.name}</a> : i.name}</h3>
+              <h3>{q.href ? <a href={q.href}>{q.name}</a> : q.name}</h3>
               <p class="ck">{y.k}</p>
               {y.p.map((s) => <p>{s}</p>)}
               {y.chips.length > 0 && <p class="chips">{y.chips.map((s) => <span class="chip">{s}</span>)}</p>}
               <p class="gacts">
-                {q.href && <a class="gown" href={q.href}>{u.page(i.name)}</a>}
-                {q.map && <a class="gmap" href={q.map} target="_blank" rel="noopener" aria-label={`${w.map}: ${i.name}`}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>Google Maps</a>}
-                <SiteBtn card site={q.site} fb={q.fb} lang={lang} name={i.name} />
+                {q.href && <a class="gown" href={q.href}>{u.page(q.name)}</a>}
+                {q.map && <a class="gmap" href={q.map} target="_blank" rel="noopener" aria-label={`${w.map}: ${q.name}`}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>Google Maps</a>}
+                <SiteBtn card site={q.site} fb={q.fb} lang={lang} name={q.name} />
               </p>
               {q.more.length > 0 && <p class="gmore"><span class="meta">{u.onSite}</span> {q.more.map((m, k) => <>{k > 0 && " · "}<a href={m.href}>{m.name}</a></>)}</p>}
             </div>
@@ -97,7 +97,7 @@ const others = GUIDES.filter((q) => q !== g);
           <caption class="sr-only">{x.table.h}</caption>
           <thead><tr>{x.table.cols.map((s) => <th scope="col">{s}</th>)}</tr></thead>
           <tbody>
-            {items.filter(({ i }) => x.table!.rows[i.id]).map(({ i, t: q }) => <tr><th scope="row">{q.href ? <a href={q.href}>{i.name}</a> : i.name}</th>{x.table!.rows[i.id].map((s) => <td class="long">{s}</td>)}</tr>)}
+            {items.filter(({ i }) => x.table!.rows[i.id]).map(({ i, t: q }) => <tr><th scope="row">{q.href ? <a href={q.href}>{q.name}</a> : q.name}</th>{x.table!.rows[i.id].map((s) => <td class="long">{s}</td>)}</tr>)}
           </tbody>
         </table>
       </div>
