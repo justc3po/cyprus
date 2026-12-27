@@ -7,8 +7,8 @@
     "Grill"
   ],
   "food": [
-    "meat",
-    "cypriot"
+    "cypriot",
+    "meat"
   ],
   "street": "Avakas Gorge road, Peyia",
   "area": "Above the mouth of the Avakas Gorge, on the Peyia coast north of Paphos",
@@ -18,6 +18,13 @@
   "phone": "+357 26 991088",
   "price": "€€",
   "posts": [
+    {
+      "id": "DaQeVhpNypT",
+      "by": "officialtravelmummy",
+      "date": "2026-07-01",
+      "own": false,
+      "reel": true
+    },
     {
       "id": "Dg7ujTXAX1i",
       "by": "cyprusadventures.insta",
@@ -81,9 +88,15 @@
       "name": "Visit Cyprus — Avakas Gorge nature trail (temporarily closed)",
       "url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/",
       "date": "2026-12-25"
+    },
+    {
+      "kind": "instagram",
+      "name": "Travel Mummy: a visit to Viklari",
+      "url": "https://www.instagram.com/reel/DaQeVhpNypT/",
+      "date": "2026-07-01"
     }
   ],
-  "checked": "2026-12-25",
+  "checked": "2026-12-27",
   "text": {
     "en": {
       "kicker": "Souvla under a vine roof above the Avakas Gorge",
@@ -116,15 +129,17 @@
           "h": "Prices, hours and booking",
           "p": [
             "In autumn 2022 three mixed souvlas, three soft drinks and a large bottle of water cost €55, about €16 a plate, which the Paphos Life writer thought slightly steep for souvla but worth it for the meat and the view.",
-            "OpenStreetMap and the June 2026 Airbnb tip give Tuesday to Sunday, 11 am to 5 pm, closed on Mondays; Wiz Guide gives every day. It does not open in the evening. Paphos Life says it closes in the cooler months and that it has turned people away when full, and Letters from Cyprus says a summer lunch table needs booking. Phone 26 991088 before you drive up."
+            "OpenStreetMap and the June 2026 Airbnb tip give Tuesday to Sunday, 11 am to 5 pm, closed on Mondays; Wiz Guide gives every day. It does not open in the evening. Paphos Life says it closes in the cooler months and that it has turned people away when full, and Letters from Cyprus says a summer lunch table needs booking. Phone 26 991088 before you drive up.",
+            "A traveller's reel from July 2026 gives about €15 per person for charcoal-grilled meat with potato wedges, tomato salad and bread, and the same hours: Tuesday to Sunday, 11 am to 5 pm. The advice hasn't changed either: phone to book, don't just turn up."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Tables under the vines and the view in summer 2026.",
         "Dg7ujTXAX1i": "A souvla lunch under the vines, with the sea in view.",
         "DesApsmNZke": "Palms and rocks at the entrance."
       },
-      "photosText": "Two visitors' reels show the souvla lunch under the vines and the way in.",
+      "photosText": "Three visitors' reels show the tables under the vines, the souvla lunch and the way in.",
       "faq": [
         {
           "q": "Do I need to book Viklari?",
@@ -175,15 +190,17 @@
           "h": "Цены, часы работы и бронирование",
           "p": [
             "Осенью 2022 года три смешанные сувлы, три безалкогольных напитка и большая бутылка воды обошлись в 55 €, около 16 € за тарелку; автору Paphos Life это показалось дороговатым для сувлы, но оправданным благодаря мясу и виду.",
-            "OpenStreetMap и совет на Airbnb от июня 2026 года указывают часы со вторника по воскресенье с 11:00 до 17:00, в понедельник закрыто; Wiz Guide — каждый день. Вечером таверна не работает. Paphos Life пишет, что в прохладные месяцы она закрыта и что, когда мест нет, гостям отказывают, а Letters from Cyprus — что летом столик на обед нужно бронировать. Прежде чем ехать наверх, позвоните по номеру 26 991088."
+            "OpenStreetMap и совет на Airbnb от июня 2026 года указывают часы со вторника по воскресенье с 11:00 до 17:00, в понедельник закрыто; Wiz Guide — каждый день. Вечером таверна не работает. Paphos Life пишет, что в прохладные месяцы она закрыта и что, когда мест нет, гостям отказывают, а Letters from Cyprus — что летом столик на обед нужно бронировать. Прежде чем ехать наверх, позвоните по номеру 26 991088.",
+            "В рилсе одного путешественника за июль 2026 года указано около 15 € на человека за мясо на углях с картофельными дольками, салатом из помидоров и хлебом. Часы там те же: со вторника по воскресенье, с 11:00 до 17:00. Не изменился и совет: бронируйте по телефону, а не приезжайте наудачу."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Столики под виноградом и вид, лето 2026 года.",
         "Dg7ujTXAX1i": "Обед с сувлой под виноградом, с видом на море.",
         "DesApsmNZke": "Пальмы и камни у входа."
       },
-      "photosText": "Два рилса гостей: обед с сувлой под виноградом и вход.",
+      "photosText": "Три рилса гостей: столики под виноградом, обед с сувлой и вход.",
       "faq": [
         {
           "q": "Нужно ли бронировать Viklari?",
@@ -234,15 +251,17 @@
           "h": "Τιμές, ωράριο και κρατήσεις",
           "p": [
             "Το φθινόπωρο του 2022 τρεις ανάμεικτες σούβλες, τρία αναψυκτικά και ένα μεγάλο μπουκάλι νερό κόστισαν 55 €, περίπου 16 € το πιάτο, κάτι που ο συντάκτης του Paphos Life βρήκε λίγο τσιμπημένο για σούβλα, αλλά άξιζε για το κρέας και τη θέα.",
-            "Το OpenStreetMap και η συμβουλή στο Airbnb του Ιουνίου 2026 δίνουν Τρίτη ως Κυριακή 11:00–17:00, κλειστό τη Δευτέρα· το Wiz Guide δίνει κάθε μέρα. Το βράδυ δεν ανοίγει. Το Paphos Life λέει ότι κλείνει τους πιο δροσερούς μήνες και ότι έχει αρνηθεί πελάτες όταν ήταν γεμάτο, και το Letters from Cyprus λέει ότι για μεσημεριανό τραπέζι το καλοκαίρι χρειάζεται κράτηση. Τηλεφωνήστε στο 26 991088 πριν ανεβείτε."
+            "Το OpenStreetMap και η συμβουλή στο Airbnb του Ιουνίου 2026 δίνουν Τρίτη ως Κυριακή 11:00–17:00, κλειστό τη Δευτέρα· το Wiz Guide δίνει κάθε μέρα. Το βράδυ δεν ανοίγει. Το Paphos Life λέει ότι κλείνει τους πιο δροσερούς μήνες και ότι έχει αρνηθεί πελάτες όταν ήταν γεμάτο, και το Letters from Cyprus λέει ότι για μεσημεριανό τραπέζι το καλοκαίρι χρειάζεται κράτηση. Τηλεφωνήστε στο 26 991088 πριν ανεβείτε.",
+            "Ένα ταξιδιωτικό reel από τον Ιούλιο του 2026 δίνει περίπου 15 € το άτομο για κρέας στα κάρβουνα με χοντροκομμένες πατάτες, ντοματοσαλάτα και ψωμί, και το ίδιο ωράριο: Τρίτη ως Κυριακή, 11:00–17:00. Ούτε η συμβουλή άλλαξε: κλείστε τραπέζι τηλεφωνικά, μην πάτε απροειδοποίητα."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Τραπέζια κάτω από τα κλήματα και η θέα, καλοκαίρι του 2026.",
         "Dg7ujTXAX1i": "Γεύμα με σούβλα κάτω από τα κλήματα, με θέα στη θάλασσα.",
         "DesApsmNZke": "Φοίνικες και βράχια στην είσοδο."
       },
-      "photosText": "Δύο reels επισκεπτών δείχνουν το γεύμα με σούβλα κάτω από τα κλήματα και την είσοδο.",
+      "photosText": "Τρία reels επισκεπτών δείχνουν τα τραπέζια κάτω από τα κλήματα, το γεύμα με σούβλα και την είσοδο.",
       "faq": [
         {
           "q": "Χρειάζεται κράτηση στο Viklari;",
@@ -293,15 +312,17 @@
           "h": "מחירים, שעות והזמנות",
           "p": [
             "בסתיו 2022 שלוש סובלות מעורבות, שלושה משקאות קלים ובקבוק מים גדול עלו €55, כ־€16 לצלחת; לכותב של Paphos Life זה נראה קצת יקר בשביל סובלה, אבל שווה בזכות הבשר והנוף.",
-            "OpenStreetMap והטיפ מ־Airbnb מיוני 2026 מציינים שלישי עד ראשון, 11:00–17:00, וסגור בימי שני; Wiz Guide מציין כל יום. בערב היא לא נפתחת. Paphos Life כותב שהיא נסגרת בחודשים הקרירים ושכבר החזירה אנשים כשהייתה מלאה, ו־Letters from Cyprus כותב שלשולחן בצהרי הקיץ צריך להזמין מקום. התקשרו ל־⁦26 991088⁩ לפני שאתם עולים לשם."
+            "OpenStreetMap והטיפ מ־Airbnb מיוני 2026 מציינים שלישי עד ראשון, 11:00–17:00, וסגור בימי שני; Wiz Guide מציין כל יום. בערב היא לא נפתחת. Paphos Life כותב שהיא נסגרת בחודשים הקרירים ושכבר החזירה אנשים כשהייתה מלאה, ו־Letters from Cyprus כותב שלשולחן בצהרי הקיץ צריך להזמין מקום. התקשרו ל־⁦26 991088⁩ לפני שאתם עולים לשם.",
+            "רילס טיולים מיולי 2026 מציין כ־€15 לאדם לבשר על הפחמים עם פלחי תפוחי אדמה, סלט עגבניות ולחם, ואת אותן שעות: שלישי עד ראשון, 11:00–17:00. גם העצה לא השתנתה: הזמינו מקום בטלפון, אל תגיעו סתם כך."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "שולחנות מתחת לגפנים והנוף, בקיץ 2026.",
         "Dg7ujTXAX1i": "ארוחת סובלה מתחת לגפנים, עם נוף לים.",
         "DesApsmNZke": "דקלים וסלעים בכניסה."
       },
-      "photosText": "שני רילסים של אורחים מראים את ארוחת הסובלה מתחת לגפנים ואת הכניסה.",
+      "photosText": "שלושה רילסים של אורחים מראים את השולחנות מתחת לגפנים, את ארוחת הסובלה ואת הכניסה.",
       "faq": [
         {
           "q": "צריך להזמין מקום ב־Viklari?",
@@ -352,15 +373,17 @@
           "h": "Ceny, godziny i rezerwacja",
           "p": [
             "Jesienią 2022 roku trzy porcje mieszanej souvli, trzy napoje bezalkoholowe i duża butelka wody kosztowały 55 €, czyli około 16 € za talerz; w ocenie Paphos Life to trochę drogo jak na souvlę, ale warto dla mięsa i widoku.",
-            "OpenStreetMap i wskazówka z Airbnb z czerwca 2026 roku podają od wtorku do niedzieli, 11:00–17:00, w poniedziałki zamknięte; Wiz Guide podaje, że tawerna jest otwarta codziennie. Wieczorem nie działa. Paphos Life pisze, że w chłodniejszych miesiącach jest zamknięta i że zdarzało się jej odprawiać gości, gdy było pełno, a Letters from Cyprus – że na letni lunch trzeba zarezerwować stolik. Zanim pojedziesz pod górę, zadzwoń pod numer 26 991088."
+            "OpenStreetMap i wskazówka z Airbnb z czerwca 2026 roku podają od wtorku do niedzieli, 11:00–17:00, w poniedziałki zamknięte; Wiz Guide podaje, że tawerna jest otwarta codziennie. Wieczorem nie działa. Paphos Life pisze, że w chłodniejszych miesiącach jest zamknięta i że zdarzało się jej odprawiać gości, gdy było pełno, a Letters from Cyprus – że na letni lunch trzeba zarezerwować stolik. Zanim pojedziesz pod górę, zadzwoń pod numer 26 991088.",
+            "Podróżnicza rolka z lipca 2026 roku podaje około 15 € od osoby za mięso z grilla na węglu drzewnym z ćwiartkami ziemniaków, sałatką z pomidorów i chlebem oraz te same godziny: od wtorku do niedzieli, 11:00–17:00. Rada też się nie zmieniła: zarezerwuj telefonicznie, nie przyjeżdżaj w ciemno."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Stoliki pod winoroślą i widok latem 2026 roku.",
         "Dg7ujTXAX1i": "Obiad z souvlą pod winoroślą, z widokiem na morze.",
         "DesApsmNZke": "Palmy i skały przy wejściu."
       },
-      "photosText": "Dwie rolki gości pokazują obiad z souvlą pod winoroślą i wejście.",
+      "photosText": "Trzy rolki gości pokazują stoliki pod winoroślą, obiad z souvlą i wejście.",
       "faq": [
         {
           "q": "Czy w Viklari trzeba rezerwować?",
@@ -411,15 +434,17 @@
           "h": "Preise, Öffnungszeiten und Reservierung",
           "p": [
             "Im Herbst 2022 kosteten dreimal gemischte Souvla, drei Softdrinks und eine große Flasche Wasser 55 €, etwa 16 € pro Teller, was Paphos Life für Souvla etwas teuer, aber wegen des Fleisches und der Aussicht lohnend fand.",
-            "OpenStreetMap und der Airbnb-Tipp vom Juni 2026 nennen Dienstag bis Sonntag, 11 bis 17 Uhr, montags geschlossen; Wiz Guide nennt jeden Tag. Abends ist nicht geöffnet. Laut Paphos Life schließt die Taverne in den kühleren Monaten und hat schon Gäste abgewiesen, wenn sie voll war, und laut Letters from Cyprus muss man für ein Mittagessen im Sommer reservieren. Vor der Fahrt den Hügel hinauf unter 26 991088 anrufen."
+            "OpenStreetMap und der Airbnb-Tipp vom Juni 2026 nennen Dienstag bis Sonntag, 11 bis 17 Uhr, montags geschlossen; Wiz Guide nennt jeden Tag. Abends ist nicht geöffnet. Laut Paphos Life schließt die Taverne in den kühleren Monaten und hat schon Gäste abgewiesen, wenn sie voll war, und laut Letters from Cyprus muss man für ein Mittagessen im Sommer reservieren. Vor der Fahrt den Hügel hinauf unter 26 991088 anrufen.",
+            "Ein Reise-Reel vom Juli 2026 nennt etwa 15 € pro Person für Fleisch vom Holzkohlegrill mit Kartoffelspalten, Tomatensalat und Brot, dazu dieselben Öffnungszeiten: Dienstag bis Sonntag, 11 bis 17 Uhr. Auch der Rat ist der gleiche geblieben: telefonisch reservieren und nicht einfach vorbeikommen."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Tische unter den Weinreben und die Aussicht im Sommer 2026.",
         "Dg7ujTXAX1i": "Mittagessen mit Souvla unter Weinreben, mit Blick aufs Meer.",
         "DesApsmNZke": "Palmen und Felsen am Eingang."
       },
-      "photosText": "Zwei Reels von Gästen zeigen das Souvla-Essen unter den Weinreben und den Eingang.",
+      "photosText": "Drei Reels von Gästen zeigen die Tische unter den Weinreben, das Souvla-Essen und den Eingang.",
       "faq": [
         {
           "q": "Muss man im Viklari reservieren?",
@@ -470,15 +495,17 @@
           "h": "Priser, öppettider och bokning",
           "p": [
             "Hösten 2022 kostade tre blandade souvla, tre läsk och en stor flaska vatten 55 €, omkring 16 € per tallrik, vilket Paphos Life tyckte var lite dyrt för souvla men värt det för köttet och utsikten.",
-            "OpenStreetMap och Airbnbtipset från juni 2026 anger tisdag till söndag kl. 11–17, stängt på måndagar; Wiz Guide anger alla dagar. Den har inte öppet på kvällen. Paphos Life skriver att den stänger under de svalare månaderna och att den har fått avvisa gäster när det varit fullt, och Letters from Cyprus skriver att ett lunchbord på sommaren måste bokas. Ring 26 991088 innan du kör upp."
+            "OpenStreetMap och Airbnbtipset från juni 2026 anger tisdag till söndag kl. 11–17, stängt på måndagar; Wiz Guide anger alla dagar. Den har inte öppet på kvällen. Paphos Life skriver att den stänger under de svalare månaderna och att den har fått avvisa gäster när det varit fullt, och Letters from Cyprus skriver att ett lunchbord på sommaren måste bokas. Ring 26 991088 innan du kör upp.",
+            "En resenärs reel från juli 2026 anger ungefär 15 € per person för kolgrillat kött med klyftpotatis, tomatsallad och bröd, och samma öppettider: tisdag till söndag kl. 11–17. Rådet är också detsamma: ring och boka, dyk inte bara upp."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Borden under vinrankorna och utsikten sommaren 2026.",
         "Dg7ujTXAX1i": "Souvlalunch under vinrankorna, med utsikt över havet.",
         "DesApsmNZke": "Palmer och klippor vid entrén."
       },
-      "photosText": "Två gästers reels visar souvlalunchen under vinrankorna och entrén.",
+      "photosText": "Tre gästers reels visar borden under vinrankorna, souvlalunchen och entrén.",
       "faq": [
         {
           "q": "Behöver jag boka på Viklari?",
@@ -529,15 +556,17 @@
           "h": "Prețuri, program și rezervări",
           "p": [
             "În toamna lui 2022, trei souvla mixte, trei răcoritoare și o sticlă mare de apă au costat 55 €, cam 16 € farfuria, ceea ce autorul de la Paphos Life a găsit cam piperat pentru souvla, dar meritat pentru carne și priveliște.",
-            "OpenStreetMap și sfatul de pe Airbnb din iunie 2026 dau de marți până duminică, 11:00–17:00, cu lunea închis; Wiz Guide dă în fiecare zi. Seara nu e deschisă. Paphos Life spune că se închide în lunile mai răcoroase și că a refuzat clienți când era plin, iar Letters from Cyprus spune că vara trebuie să rezervi masa de prânz. Sună la 26 991088 înainte să urci cu mașina."
+            "OpenStreetMap și sfatul de pe Airbnb din iunie 2026 dau de marți până duminică, 11:00–17:00, cu lunea închis; Wiz Guide dă în fiecare zi. Seara nu e deschisă. Paphos Life spune că se închide în lunile mai răcoroase și că a refuzat clienți când era plin, iar Letters from Cyprus spune că vara trebuie să rezervi masa de prânz. Sună la 26 991088 înainte să urci cu mașina.",
+            "Un reel de călătorie din iulie 2026 dă circa 15 € de persoană pentru carne făcută pe cărbuni, cu felii groase de cartofi, salată de roșii și pâine, și același program: de marți până duminică, 11:00–17:00. Nici sfatul nu s-a schimbat: sună și rezervă, nu veni pe nepusă masă."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Mesele de sub viță și priveliștea, în vara lui 2026.",
         "Dg7ujTXAX1i": "Un prânz cu souvla sub viță, cu vedere la mare.",
         "DesApsmNZke": "Palmieri și stânci la intrare."
       },
-      "photosText": "Două reeluri ale unor vizitatori arată prânzul cu souvla sub viță și intrarea.",
+      "photosText": "Trei reeluri ale unor vizitatori arată mesele de sub viță, prânzul cu souvla și intrarea.",
       "faq": [
         {
           "q": "Trebuie să rezerv la Viklari?",
@@ -588,15 +617,17 @@
           "h": "Prix, horaires et réservation",
           "p": [
             "À l'automne 2022, trois souvlas mixtes, trois sodas et une grande bouteille d'eau ont coûté 55 €, soit environ 16 € l'assiette, ce que l'auteur de Paphos Life a trouvé un peu cher pour de la souvla, mais justifié par la viande et la vue.",
-            "OpenStreetMap et le conseil Airbnb de juin 2026 indiquent du mardi au dimanche, de 11 h à 17 h, fermé le lundi ; Wiz Guide indique tous les jours. La taverne n'ouvre pas le soir. Paphos Life précise qu'elle ferme pendant les mois plus frais et qu'elle a déjà refusé du monde faute de place, et Letters from Cyprus indique qu'en été il faut réserver pour déjeuner. Appelez le 26 991088 avant de monter."
+            "OpenStreetMap et le conseil Airbnb de juin 2026 indiquent du mardi au dimanche, de 11 h à 17 h, fermé le lundi ; Wiz Guide indique tous les jours. La taverne n'ouvre pas le soir. Paphos Life précise qu'elle ferme pendant les mois plus frais et qu'elle a déjà refusé du monde faute de place, et Letters from Cyprus indique qu'en été il faut réserver pour déjeuner. Appelez le 26 991088 avant de monter.",
+            "Un reel de voyage de juillet 2026 indique environ 15 € par personne pour de la viande grillée au charbon de bois avec des quartiers de pommes de terre, une salade de tomates et du pain, et les mêmes horaires : du mardi au dimanche, de 11 h à 17 h. Le conseil n'a pas changé non plus : réservez par téléphone, ne venez pas à l'improviste."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Les tables sous la vigne et la vue, été 2026.",
         "Dg7ujTXAX1i": "Un déjeuner de souvla sous la vigne, avec vue sur la mer.",
         "DesApsmNZke": "Des palmiers et des rochers à l'entrée."
       },
-      "photosText": "Deux reels de visiteurs montrent le déjeuner de souvla sous la vigne et l'entrée.",
+      "photosText": "Trois reels de visiteurs montrent les tables sous la vigne, le déjeuner de souvla et l'entrée.",
       "faq": [
         {
           "q": "Faut-il réserver chez Viklari ?",
@@ -647,15 +678,17 @@
           "h": "Árak, nyitvatartás és foglalás",
           "p": [
             "2022 őszén három vegyes souvla, három üdítő és egy nagy üveg víz 55 €-ba került, tányéronként nagyjából 16 €-ba, amit a Paphos Life szerzője souvláért kissé borsosnak, de a húsért és a kilátásért megérőnek tartott.",
-            "Az OpenStreetMap és a 2026. júniusi Airbnb-tipp keddtől vasárnapig 11-től 17 óráig ad meg nyitvatartást, hétfőn zárva; a Wiz Guide szerint minden nap nyitva van. Este nem nyit ki. A Paphos Life szerint a hűvösebb hónapokban bezár, és telt háznál már küldött el vendégeket, a Letters from Cyprus szerint pedig nyáron az ebédhez asztalt kell foglalni. Mielőtt felautózik, telefonáljon a 26 991088-as számra."
+            "Az OpenStreetMap és a 2026. júniusi Airbnb-tipp keddtől vasárnapig 11-től 17 óráig ad meg nyitvatartást, hétfőn zárva; a Wiz Guide szerint minden nap nyitva van. Este nem nyit ki. A Paphos Life szerint a hűvösebb hónapokban bezár, és telt háznál már küldött el vendégeket, a Letters from Cyprus szerint pedig nyáron az ebédhez asztalt kell foglalni. Mielőtt felautózik, telefonáljon a 26 991088-as számra.",
+            "Egy utazó 2026. júliusi reelje fejenként nagyjából 15 €-t ír a faszénen grillezett húsért burgonyacikkekkel, paradicsomsalátával és kenyérrel, és ugyanezt a nyitvatartást adja meg: keddtől vasárnapig 11-től 17 óráig. A tanács sem változott: foglaljon telefonon, ne csak úgy állítson be."
           ]
         }
       ],
       "posts": {
+        "DaQeVhpNypT": "Asztalok a szőlőlugas alatt és a kilátás 2026 nyarán.",
         "Dg7ujTXAX1i": "Souvla ebédre a szőlőlugas alatt, kilátással a tengerre.",
         "DesApsmNZke": "Pálmák és sziklák a bejáratnál."
       },
-      "photosText": "Két vendég reelje a szőlőlugas alatti souvla-ebédet és a bejáratot mutatja.",
+      "photosText": "Három vendég reelje a szőlőlugas alatti asztalokat, a souvla-ebédet és a bejáratot mutatja.",
       "faq": [
         {
           "q": "Kell asztalt foglalni a Viklariba?",
