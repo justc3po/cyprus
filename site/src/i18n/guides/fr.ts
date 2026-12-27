@@ -30,6 +30,7 @@ export const guidesFr = {
     sourcesNote: "Le texte est de nous. Les faits viennent des sources suivantes :",
     checked: (d: S) => `Faits vérifiés le ${d}`,
     photoBy: (a: S) => `Photo d'en-tête : ${a} sur Instagram`,
+    figBy: (a: S) => `Photo : ${a} sur Instagram`,
     moreH: "Autres guides",
     linkH: "À lire aussi",
   },

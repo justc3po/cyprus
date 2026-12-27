@@ -1,0 +1,2598 @@
+{
+  "slug": "cleanest-water-in-europe",
+  "section": "beaches",
+  "tone": "sea",
+  "art": [
+    "waves",
+    "umbrella"
+  ],
+  "cover": [
+    "guides",
+    "guides",
+    "cleanest-water-in-europe"
+  ],
+  "items": [
+    {
+      "id": "konnos",
+      "name": "Konnos Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/konnos-bay"
+      }
+    },
+    {
+      "id": "fig-tree",
+      "name": "Fig Tree Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/fig-tree-bay"
+      }
+    },
+    {
+      "id": "nissi",
+      "name": "Nissi Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/nissi-beach"
+      }
+    },
+    {
+      "id": "green-bay",
+      "name": "Green Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/green-bay"
+      }
+    },
+    {
+      "id": "kermia",
+      "name": "Kermia Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/kermia-beach"
+      }
+    },
+    {
+      "id": "governors",
+      "name": "Governor's Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "limassol/governors-beach"
+      }
+    },
+    {
+      "id": "pissouri",
+      "name": "Pissouri Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "limassol/pissouri-bay"
+      }
+    },
+    {
+      "id": "coral-bay",
+      "name": "Coral Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "paphos/coral-bay"
+      }
+    },
+    {
+      "id": "kafizis",
+      "name": "Kafizis Beach",
+      "ref": {
+        "kind": "beach",
+        "path": "paphos/kafizis-beach"
+      }
+    },
+    {
+      "id": "aphrodite",
+      "name": "Baths of Aphrodite beach",
+      "ref": {
+        "kind": "beach",
+        "path": "latchi/baths-of-aphrodite-beach"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "beach",
+      "path": "latchi/blue-lagoon-akamas"
+    },
+    {
+      "kind": "beach",
+      "path": "paphos/lara-beach"
+    },
+    {
+      "kind": "place",
+      "path": "cape-greco"
+    },
+    {
+      "kind": "place",
+      "path": "musan-ayia-napa"
+    }
+  ],
+  "figs": [
+    {
+      "id": "caves",
+      "file": "water-caves",
+      "after": 0,
+      "by": "mynextgetaway",
+      "page": "https://www.instagram.com/reel/DHaf5cxCnNl/"
+    },
+    {
+      "id": "rocks",
+      "file": "water-rocks",
+      "after": 2,
+      "by": "mynextgetaway",
+      "page": "https://www.instagram.com/reel/DHaf5cxCnNl/"
+    },
+    {
+      "id": "kayak",
+      "file": "water-kayak",
+      "after": 4,
+      "by": "mynextgetaway",
+      "page": "https://www.instagram.com/reel/DHaf5cxCnNl/"
+    }
+  ],
+  "posts": [
+    {
+      "id": "DHaf5cxCnNl",
+      "by": "visitcyprus.cy",
+      "date": "2025-03-20",
+      "own": false,
+      "reel": true
+    }
+  ],
+  "sources": [
+    {
+      "kind": "instagram",
+      "name": "visitcyprus.cy: the sea at Cape Greco, video by mynextgetaway",
+      "url": "https://www.instagram.com/reel/DHaf5cxCnNl/",
+      "date": "2025-03-20"
+    },
+    {
+      "kind": "official",
+      "name": "European Environment Agency: Cyprus, bathing water in 2025",
+      "url": "https://www.eea.europa.eu/en/topics/in-depth/bathing-water/state-of-bathing-water/bathing-water-country-factsheets-2025/cy-bathing-water-country-factsheet-2025.pdf",
+      "date": "2026-06"
+    },
+    {
+      "kind": "official",
+      "name": "European Environment Agency: European bathing water quality in 2025",
+      "url": "https://www.eea.europa.eu/en/analysis/publications/european-bathing-water-quality-in-2025",
+      "date": "2026-06-16"
+    },
+    {
+      "kind": "news",
+      "name": "Euronews: which countries have the healthiest beach, lake and river water",
+      "url": "https://www.euronews.com/travel/2026/06/17/which-countries-in-europe-have-the-healthiest-beach-lake-and-river-water",
+      "date": "2026-06-17"
+    },
+    {
+      "kind": "official",
+      "name": "European Environment Agency: European bathing water quality in 2021",
+      "url": "https://www.eea.europa.eu/en/analysis/publications/european-bathing-water-quality-in-2021"
+    },
+    {
+      "kind": "official",
+      "name": "Environment Agency Austria: bathing water in 2018",
+      "url": "https://www.umweltbundesamt.at/en/news-reports/news-eaa/en-news-2019/news-en-190606",
+      "date": "2019-06-06"
+    },
+    {
+      "kind": "news",
+      "name": "Politis: the full guide to all 46 Blue Flag beaches of 2026",
+      "url": "https://en.politis.com.cy/in-depth/1019953/blue-flag-beaches-in-cyprus-2026-the-full-guide-to-all-46-award-winning-shores",
+      "date": "2026-07"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: 46 beaches, two marinas currently flying Blue Flag",
+      "url": "https://cyprus-mail.com/2026/07/17/46-beaches-two-marinas-currently-flying-blue-flag",
+      "date": "2026-07-17"
+    },
+    {
+      "kind": "guide",
+      "name": "Limnology and Oceanography, 1991: phosphorus in the eastern Mediterranean",
+      "url": "https://doi.org/10.4319/lo.1991.36.3.0424"
+    },
+    {
+      "kind": "guide",
+      "name": "Limnology and Oceanography, 1989: clarity of the south-eastern Mediterranean",
+      "url": "https://doi.org/10.4319/lo.1989.34.8.1640"
+    },
+    {
+      "kind": "guide",
+      "name": "Remote Sensing, 2021: plankton along the coast of Cyprus",
+      "url": "https://doi.org/10.3390/rs14010012"
+    },
+    {
+      "kind": "news",
+      "name": "Politis: bathing water remains excellent despite foam",
+      "url": "https://en.politis.com.cy/news/cy-news/1029024/cyprus-says-bathing-water-quality-remains-excellent-despite-foam",
+      "date": "2026-08-28"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: committee lambasts government over Limassol sea pollution",
+      "url": "https://cyprus-mail.com/2026/09/10/committee-lambasts-govt-over-limassol-sea-pollution",
+      "date": "2026-09-10"
+    },
+    {
+      "kind": "news",
+      "name": "Politis: elevated bacterial levels near Moni",
+      "url": "https://en.politis.com.cy/news/environment/1029106/environment-department-admits-elevated-bacterial-levels-near-moni",
+      "date": "2026-08-29"
+    },
+    {
+      "kind": "news",
+      "name": "Politis: Paphos beaches flooded with microplastics",
+      "url": "https://en.politis.com.cy/news/environment/1014287/paphos-beaches-flooded-with-microplastics",
+      "date": "2026-06-23"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "The cleanest water",
+      "h1": "Does Cyprus have the cleanest water in Europe?",
+      "seoTitle": "The cleanest sea water in Europe: is it in Cyprus?",
+      "desc": "All 123 official beaches of Cyprus were rated excellent in the latest EU report. What that means, why the sea is so clear, where to swim and what is missing.",
+      "kicker": "All 123 tested beaches rated excellent, and what that does not tell you",
+      "lead": "Yes, by the official measure. In the latest European report all 123 bathing waters in Cyprus got the top mark. No other country managed that. But the mark speaks about bacteria, not about how blue the water looks, so here are both stories, and ten places to see for yourself.",
+      "facts": [
+        {
+          "k": "Rated excellent",
+          "v": "123 of 123 beaches, season 2025"
+        },
+        {
+          "k": "Next in the table",
+          "v": "Greece 97.1%, Bulgaria 96.9%, Austria 96.5%"
+        },
+        {
+          "k": "What is measured",
+          "v": "Two kinds of bacteria, from May to October"
+        },
+        {
+          "k": "Blue Flags in 2026",
+          "v": "46 beaches and 2 marinas"
+        },
+        {
+          "k": "Clearest months",
+          "v": "Summer and autumn"
+        }
+      ],
+      "body": [
+        {
+          "h": "What the European report says",
+          "p": [
+            "Every June the European Environment Agency publishes the results of the past summer for more than 22,000 beaches, lakes and rivers. The report of 16 June 2026 covers the season of 2025. In the European Union 85% of the waters are excellent. In Cyprus it is 100%.",
+            "It was not a lucky year. In seven of the last eight seasons Cyprus had the highest share in the table. The exception was 2021, when eight beaches had just been added and did not have a mark yet."
+          ]
+        },
+        {
+          "h": "Cyprus year by year",
+          "dl": [
+            {
+              "t": "2018 and 2019",
+              "d": "99.1% excellent"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93.3%, eight new beaches without a mark"
+            },
+            {
+              "t": "2022",
+              "d": "99.2%"
+            },
+            {
+              "t": "2023",
+              "d": "97.6%"
+            },
+            {
+              "t": "2024",
+              "d": "99.2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "What the mark means, and what it does not",
+          "p": [
+            "Samples are taken before and during the season and checked for E. coli and enterococci, the bacteria that come with sewage. The mark is worked out from the last four seasons. Excellent means the lowest risk of an upset stomach after a swim.",
+            "It says nothing about plastic, chemicals, jellyfish or clear water. Nobody takes samples in winter. And there is one more honest detail: Cyprus has only sea beaches on the list, while other countries also have lakes and rivers, which are harder to keep clean. If you count the sea alone, Lithuania and Slovenia also had 100%."
+          ]
+        },
+        {
+          "h": "Why the water is so clear",
+          "p": [
+            "Clean and clear are two different things. Clear water has little floating in it, and here the reason is hunger. The eastern Mediterranean is one of the poorest seas in nutrients, so very little plankton grows. In the open sea south-east of here a white disk let down on a rope can be seen on average to a depth of 37 metres.",
+            "There are no big rivers either, and in summer hardly any rain to wash soil into the sea. Plankton along the coast grows from November to April, so the clearest water comes in summer and autumn. Pale sand on the bottom does the rest: it is what makes the water look turquoise."
+          ]
+        },
+        {
+          "h": "What the number hides",
+          "ul": [
+            "Limassol had foam and brown patches in the summers of 2025 and 2026. The city says one sample from August 2026 was contaminated, the state says its tests were clean, and the cause is still not known.",
+            "In August 2026 a fault at the wastewater plant in Moni, east of Limassol, let partly treated water into the sea. Bacteria were high right next to it. Five beaches nearby were tested and were fine.",
+            "In June 2026 small pieces of plastic covered beaches around Paphos. Researchers say most of it comes with the currents from other countries.",
+            "After a storm wait two days, stay away from the mouths of streams and pipes, and do not swim in brown water."
+          ]
+        }
+      ],
+      "itemsH": "Ten beaches to see it",
+      "itemsP": "All ten were rated excellent for 2025. The line under each name says what makes the water look clear there.",
+      "items": {
+        "konnos": {
+          "k": "Between Protaras and Cape Greco",
+          "p": [
+            "A small bay deep under the cliffs, so waves rarely get in. Fine sand and shallow water of a light green that turns blue a few steps out."
+          ],
+          "chips": [
+            "Blue Flag 2026",
+            "Calm"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "An islet in front of the beach breaks the waves. Sand in the north, rocks with fish in the south."
+          ],
+          "chips": [
+            "Blue Flag 2026",
+            "Sand"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Pale sand under a metre of water gives the brightest turquoise on the island. At midday in summer thousands of feet stir it up, so come in the morning."
+          ],
+          "chips": [
+            "Blue Flag 2026",
+            "Shallow"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "Sand in the middle, rocks on both sides, and about 20 metres of visibility under water. This is where people learn to snorkel and dive."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "kermia": {
+          "k": "Towards Cape Greco",
+          "p": [
+            "A small sandy bay with rock pools at the edges, mostly in front of a large hotel."
+          ],
+          "chips": [
+            "Blue Flag 2026",
+            "Rocks"
+          ]
+        },
+        "governors": {
+          "k": "East of Limassol",
+          "p": [
+            "White chalk shelves run out into the sea, and you look straight down from them. The nearest of the five beaches tested after the accident at Moni, and it was clean."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "pissouri": {
+          "k": "Between Limassol and Paphos",
+          "p": [
+            "Sand and small pebbles between white cliffs. Pebbles do not cloud the water the way sand does."
+          ],
+          "chips": [
+            "Blue Flag 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Two arms of limestone keep the bay calm. Soft sand, shallow, with lifeguards in the season."
+          ],
+          "chips": [
+            "Blue Flag 2026",
+            "Calm"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, by Cap St Georges",
+          "p": [
+            "Pebbles and rock, so there is nothing to stir up. It gets deep quickly: a place for people who swim well."
+          ],
+          "chips": [
+            "Blue Flag 2026",
+            "Deep"
+          ]
+        },
+        "aphrodite": {
+          "k": "Where Akamas begins",
+          "p": [
+            "The last beach before the wild coast: sand, a few pebbles, rocks at both ends and no town behind it."
+          ],
+          "chips": [
+            "Quiet"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "The famous places without a mark",
+          "p": [
+            "Lara, Toxeftra, the Blue Lagoon and the sea caves of Cape Greco are not on the official list. Nobody takes samples there, so nobody can give them a mark. That does not make them dirty: it only means there is no number. The nearest tested water to the Blue Lagoon is almost 5 km away."
+          ]
+        },
+        {
+          "h": "And the Blue Flag?",
+          "p": [
+            "It is a different thing. A beach has to apply for it, and besides clean water it needs lifeguards, toilets, bins and information. In July 2026 the flag flew on 46 beaches, against 77 in 2023. Limassol did not apply this time. A beach without a flag is not a dirty beach."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Water at the sea caves of Cape Greco.",
+        "rocks": "The colour of the water depends on the bottom: rock is dark, sand is pale.",
+        "kayak": "On a calm day a kayak seems to hang in the air."
+      },
+      "photosText": "The video these pictures come from: a calm day at Cape Greco.",
+      "posts": {
+        "DHaf5cxCnNl": "The sea at Cape Greco, by @mynextgetaway, posted by @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Which country has the cleanest bathing water in Europe?",
+          "a": "Cyprus, in the report for 2025: all 123 of its bathing waters were rated excellent. Greece came second with 97.1%."
+        },
+        {
+          "q": "Which beach in Cyprus has the clearest water?",
+          "a": "There is no official measurement of clarity. Rocky and sheltered bays look clearest: Konnos, Green Bay, Kermia, Kafizis and the Blue Lagoon."
+        },
+        {
+          "q": "Is the sea in Limassol clean?",
+          "a": "All its official beaches were rated excellent for 2025. In the summers of 2025 and 2026 there were complaints about foam and brown patches, and their cause is not known. If the water looks bad, choose another beach that day."
+        },
+        {
+          "q": "When is the water clearest?",
+          "a": "In summer and autumn, in the morning, after a few days without wind."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Самая чистая вода",
+      "h1": "Правда ли, что на Кипре самая чистая вода в Европе?",
+      "seoTitle": "Самое чистое море в Европе: правда ли, что на Кипре?",
+      "desc": "Все 123 официальных пляжа Кипра получили «отлично» в последнем отчёте ЕС. Что это значит, почему море такое прозрачное, где купаться и чего в отчёте нет.",
+      "kicker": "Все 123 проверенных пляжа получили «отлично», но говорит эта оценка не обо всём",
+      "lead": "Да, если судить по официальной оценке. В последнем европейском отчёте высший балл получили все 123 места для купания на Кипре. Больше такого не удалось ни одной стране. Но оценка говорит о бактериях, а не о том, насколько голубой кажется вода. Поэтому здесь обе истории и десять мест, где всё видно своими глазами.",
+      "facts": [
+        {
+          "k": "Оценка «отлично»",
+          "v": "123 пляжа из 123, сезон 2025 года"
+        },
+        {
+          "k": "Следующие в таблице",
+          "v": "Греция 97,1%, Болгария 96,9%, Австрия 96,5%"
+        },
+        {
+          "k": "Что проверяют",
+          "v": "Два вида бактерий, с мая по октябрь"
+        },
+        {
+          "k": "«Голубые флаги» в 2026 году",
+          "v": "46 пляжей и 2 марины"
+        },
+        {
+          "k": "Когда вода прозрачнее всего",
+          "v": "Летом и осенью"
+        }
+      ],
+      "body": [
+        {
+          "h": "Что говорит европейский отчёт",
+          "p": [
+            "Каждый июнь Европейское агентство по окружающей среде публикует результаты прошлого лета: в них больше 22 000 пляжей, озёр и рек. Отчёт от 16 июня 2026 года — о сезоне 2025 года. В Евросоюзе «отлично» получили 85% мест для купания. На Кипре — 100%.",
+            "Это не разовая удача. В семи из последних восьми сезонов у Кипра была самая высокая доля в таблице. Исключение — 2021 год: тогда в список только что добавили восемь пляжей, и оценки у них ещё не было."
+          ]
+        },
+        {
+          "h": "Кипр по годам",
+          "dl": [
+            {
+              "t": "2018 и 2019",
+              "d": "«Отлично» у 99,1%"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93,3%, восемь новых пляжей ещё без оценки"
+            },
+            {
+              "t": "2022",
+              "d": "99,2%"
+            },
+            {
+              "t": "2023",
+              "d": "97,6%"
+            },
+            {
+              "t": "2024",
+              "d": "99,2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "Что эта оценка значит и чего не значит",
+          "p": [
+            "Пробы берут перед сезоном и во время него. В них ищут кишечную палочку (E. coli) и энтерококки — бактерии, которые попадают в море со сточными водами. Оценку выводят по последним четырём сезонам. «Отлично» значит, что риск расстройства желудка после купания самый низкий.",
+            "О пластике, химии, медузах и прозрачности воды оценка ничего не говорит. Зимой пробы никто не берёт. И ещё одна честная деталь: у Кипра в списке только морские пляжи, а у других стран есть ещё озёра и реки, которые труднее держать в чистоте. Если считать только море, 100% было и у Литвы, и у Словении."
+          ]
+        },
+        {
+          "h": "Почему вода такая прозрачная",
+          "p": [
+            "Чистая и прозрачная — не одно и то же. В прозрачной воде почти ничего не плавает, и здесь причина в голоде. Восточное Средиземноморье — одно из самых бедных питательными веществами морей, поэтому планктона здесь вырастает очень мало. В открытом море к юго-востоку отсюда белый диск, который опускают на верёвке, видно в среднем до глубины 37 метров.",
+            "Больших рек здесь тоже нет, а летом почти не бывает дождей, которые смывали бы землю в море. Планктон у берегов растёт с ноября по апрель, поэтому самая прозрачная вода летом и осенью. Остальное делает светлый песок на дне: благодаря ему вода и кажется бирюзовой."
+          ]
+        },
+        {
+          "h": "Чего за этой цифрой не видно",
+          "ul": [
+            "В Лимасоле летом 2025 и 2026 годов на воде появлялись пена и бурые пятна. Городские власти говорят, что одна проба в августе 2026 года была загрязнённой, государство — что его анализы чистые, а причина до сих пор неизвестна.",
+            "В августе 2026 года из-за аварии на очистной станции в Мони, к востоку от Лимасола, в море попала не полностью очищенная вода. Прямо у этого места бактерий было много. Пять пляжей поблизости проверили, и там всё было в порядке.",
+            "В июне 2026 года пляжи вокруг Пафоса усыпало мелкими кусочками пластика. Исследователи говорят, что большую его часть приносят течения из других стран.",
+            "После шторма подождите два дня, держитесь подальше от устьев ручьёв и от труб и не купайтесь в бурой воде."
+          ]
+        }
+      ],
+      "itemsH": "Десять пляжей, где это видно",
+      "itemsP": "Все десять получили «отлично» за 2025 год. Под каждым названием сказано, почему вода там кажется такой прозрачной.",
+      "items": {
+        "konnos": {
+          "k": "Между Протарасом и мысом Греко",
+          "p": [
+            "Маленькая бухта глубоко под скалами, поэтому волны сюда заходят редко. Тонкий песок и мелководье светло-зелёного цвета, а через несколько шагов вода уже синяя."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026",
+            "Спокойное море"
+          ]
+        },
+        "fig-tree": {
+          "k": "Протарас",
+          "p": [
+            "Островок напротив пляжа гасит волны. На севере песок, на юге камни, у которых держатся рыбы."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026",
+            "Песок"
+          ]
+        },
+        "nissi": {
+          "k": "Айя-Напа",
+          "p": [
+            "Светлый песок под метром воды даёт самую яркую бирюзу на острове. Летом в полдень тысячи ног поднимают его со дна, так что приезжайте утром."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026",
+            "Мелко"
+          ]
+        },
+        "green-bay": {
+          "k": "Протарас",
+          "p": [
+            "Посередине песок, по бокам камни, а под водой видно примерно на 20 метров. Здесь учатся снорклингу и дайвингу."
+          ],
+          "chips": [
+            "Снорклинг"
+          ]
+        },
+        "kermia": {
+          "k": "Ближе к мысу Греко",
+          "p": [
+            "Маленькая песчаная бухта с каменными ваннами по краям, большей частью перед крупным отелем."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026",
+            "Песок"
+          ]
+        },
+        "governors": {
+          "k": "К востоку от Лимасола",
+          "p": [
+            "Плиты белого мела уходят в море, и с них смотришь прямо вниз, в воду. Из пяти пляжей, которые проверили после аварии в Мони, этот ближе всех к станции, и вода здесь была чистой."
+          ],
+          "chips": [
+            "Снорклинг"
+          ]
+        },
+        "pissouri": {
+          "k": "Между Лимасолом и Пафосом",
+          "p": [
+            "Песок и мелкая галька между белыми скалами. Галька не мутит воду так, как песок."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Пейя",
+          "p": [
+            "Два известняковых мыса закрывают бухту от волн. Мягкий песок, мелко, в сезон есть спасатели."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026",
+            "Спокойное море"
+          ]
+        },
+        "kafizis": {
+          "k": "Пейя, рядом с Cap St Georges",
+          "p": [
+            "Галька и камень, так что мутить воду нечему. Глубина начинается быстро: это место для тех, кто хорошо плавает."
+          ],
+          "chips": [
+            "«Голубой флаг» 2026",
+            "Глубоко"
+          ]
+        },
+        "aphrodite": {
+          "k": "Там, где начинается Акамас",
+          "p": [
+            "Последний пляж перед диким берегом: песок, немного гальки, камни с обоих концов и никакого города за спиной."
+          ],
+          "chips": [
+            "Тихо"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Знаменитые места без оценки",
+          "p": [
+            "Лары, Токсефтры, Голубой лагуны и морских пещер мыса Греко в официальном списке нет. Проб там никто не берёт, поэтому и оценку поставить некому. Это не значит, что там грязно: просто цифры нет. От Голубой лагуны до ближайшего места, где воду проверяют, почти 5 км."
+          ]
+        },
+        {
+          "h": "А «Голубой флаг»?",
+          "p": [
+            "Это другое. На флаг пляж должен подать заявку, и кроме чистой воды нужны спасатели, туалеты, урны и информация для отдыхающих. В июле 2026 года флаг развевался на 46 пляжах, а в 2023 году их было 77. Лимасол на этот раз заявку не подавал. Пляж без флага — не значит грязный."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Вода у морских пещер мыса Греко.",
+        "rocks": "Цвет воды зависит от дна: камень тёмный, песок светлый.",
+        "kayak": "В тихий день каяк словно висит в воздухе."
+      },
+      "photosText": "Видео, из которого взяты эти кадры: тихий день на мысе Греко.",
+      "posts": {
+        "DHaf5cxCnNl": "Море у мыса Греко, от @mynextgetaway, опубликовано в @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "В какой стране Европы самая чистая вода для купания?",
+          "a": "По отчёту за 2025 год — на Кипре: «отлично» получили все 123 места для купания. На втором месте Греция, 97,1%."
+        },
+        {
+          "q": "На каком пляже Кипра самая прозрачная вода?",
+          "a": "Официально прозрачность никто не измеряет. Прозрачнее всего вода кажется в каменистых и закрытых от волн бухтах: это Коннос, Green Bay, Kermia, Kafizis и Голубая лагуна."
+        },
+        {
+          "q": "Чистое ли море в Лимасоле?",
+          "a": "Все его официальные пляжи получили «отлично» за 2025 год. Летом 2025 и 2026 годов люди жаловались на пену и бурые пятна, и причина их неизвестна. Если вода выглядит плохо, выберите в этот день другой пляж."
+        },
+        {
+          "q": "Когда вода прозрачнее всего?",
+          "a": "Летом и осенью, утром, после нескольких дней без ветра."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Τα πιο καθαρά νερά",
+      "h1": "Έχει η Κύπρος τα πιο καθαρά νερά στην Ευρώπη;",
+      "seoTitle": "Η πιο καθαρή θάλασσα στην Ευρώπη: είναι στην Κύπρο;",
+      "desc": "Και οι 123 επίσημες παραλίες της Κύπρου βγήκαν εξαιρετικές στην έκθεση της ΕΕ. Τι σημαίνει, γιατί το νερό είναι διάφανο, πού να κολυμπήσετε και τι λείπει.",
+      "kicker": "Εξαιρετικές και οι 123 παραλίες που ελέγχθηκαν, και τι δεν σας λέει αυτό",
+      "lead": "Ναι, με βάση την επίσημη μέτρηση. Στην τελευταία ευρωπαϊκή έκθεση και τα 123 ύδατα κολύμβησης της Κύπρου πήραν τον ανώτατο βαθμό. Καμία άλλη χώρα δεν το κατάφερε. Ο βαθμός όμως μιλά για βακτήρια, όχι για το πόσο γαλάζιο φαίνεται το νερό. Γι' αυτό σας λέμε και τις δύο ιστορίες, και σας δίνουμε δέκα μέρη για να το δείτε με τα μάτια σας.",
+      "facts": [
+        {
+          "k": "Εξαιρετικές",
+          "v": "123 από τις 123 παραλίες, σεζόν 2025"
+        },
+        {
+          "k": "Οι επόμενες στον πίνακα",
+          "v": "Ελλάδα 97,1%, Βουλγαρία 96,9%, Αυστρία 96,5%"
+        },
+        {
+          "k": "Τι μετριέται",
+          "v": "Δύο είδη βακτηρίων, από τον Μάιο έως τον Οκτώβριο"
+        },
+        {
+          "k": "Γαλάζιες Σημαίες το 2026",
+          "v": "46 παραλίες και 2 μαρίνες"
+        },
+        {
+          "k": "Πιο διάφανα νερά",
+          "v": "Καλοκαίρι και φθινόπωρο"
+        }
+      ],
+      "body": [
+        {
+          "h": "Τι λέει η ευρωπαϊκή έκθεση",
+          "p": [
+            "Κάθε Ιούνιο ο Ευρωπαϊκός Οργανισμός Περιβάλλοντος δημοσιεύει τα αποτελέσματα του προηγούμενου καλοκαιριού για περισσότερες από 22.000 παραλίες, λίμνες και ποτάμια. Η έκθεση της 16ης Ιουνίου 2026 αφορά τη σεζόν του 2025. Στην Ευρωπαϊκή Ένωση εξαιρετικό είναι το 85% των νερών. Στην Κύπρο είναι το 100%.",
+            "Δεν ήταν απλώς μια τυχερή χρονιά. Στις επτά από τις οκτώ τελευταίες σεζόν η Κύπρος είχε το υψηλότερο ποσοστό στον πίνακα. Εξαίρεση ήταν το 2021, όταν είχαν μόλις προστεθεί οκτώ παραλίες που δεν είχαν ακόμη βαθμό."
+          ]
+        },
+        {
+          "h": "Η Κύπρος χρονιά με τη χρονιά",
+          "dl": [
+            {
+              "t": "2018 και 2019",
+              "d": "99,1% εξαιρετικά"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93,3%, οκτώ νέες παραλίες χωρίς βαθμό"
+            },
+            {
+              "t": "2022",
+              "d": "99,2%"
+            },
+            {
+              "t": "2023",
+              "d": "97,6%"
+            },
+            {
+              "t": "2024",
+              "d": "99,2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "Τι σημαίνει ο βαθμός και τι δεν σημαίνει",
+          "p": [
+            "Τα δείγματα τα παίρνουν πριν από τη σεζόν και κατά τη διάρκειά της, και τα ελέγχουν για E. coli και εντερόκοκκους, τα βακτήρια που έρχονται με τα λύματα. Ο βαθμός βγαίνει από τις τέσσερις τελευταίες σεζόν. «Εξαιρετικό» σημαίνει ότι έχετε τον μικρότερο κίνδυνο να σας πειράξει το στομάχι μετά το μπάνιο.",
+            "Δεν λέει τίποτα για πλαστικά, χημικά, μέδουσες ή για το πόσο διάφανο είναι το νερό. Τον χειμώνα δεν παίρνει δείγματα κανείς. Και κάτι ακόμη που πρέπει να πούμε: η Κύπρος έχει στη λίστα μόνο παραλίες στη θάλασσα, ενώ άλλες χώρες έχουν και λίμνες και ποτάμια, που κρατιούνται καθαρά πιο δύσκολα. Αν μετρήσετε μόνο τη θάλασσα, 100% είχαν και η Λιθουανία και η Σλοβενία."
+          ]
+        },
+        {
+          "h": "Γιατί το νερό είναι τόσο διάφανο",
+          "p": [
+            "Καθαρό και διάφανο είναι δύο διαφορετικά πράγματα. Διάφανο είναι το νερό όταν δεν αιωρούνται πολλά μέσα του, και εδώ ο λόγος είναι η πείνα. Η ανατολική Μεσόγειος είναι από τις πιο φτωχές θάλασσες σε θρεπτικά συστατικά, γι' αυτό έχει πολύ λίγο πλαγκτόν. Στα ανοιχτά, νοτιοανατολικά από εδώ, ένας λευκός δίσκος που κατεβαίνει με σχοινί φαίνεται κατά μέσο όρο ως τα 37 μέτρα βάθος.",
+            "Μεγάλα ποτάμια δεν υπάρχουν, και το καλοκαίρι σχεδόν δεν πέφτει βροχή που να παρασύρει χώμα στη θάλασσα. Κοντά στην ακτή το πλαγκτόν μεγαλώνει από τον Νοέμβριο έως τον Απρίλιο, γι' αυτό τα πιο διάφανα νερά είναι το καλοκαίρι και το φθινόπωρο. Τη δουλειά την ολοκληρώνει η ανοιχτόχρωμη άμμος του βυθού: από αυτήν το νερό φαίνεται τιρκουάζ."
+          ]
+        },
+        {
+          "h": "Τι κρύβει ο αριθμός",
+          "ul": [
+            "Στη Λεμεσό εμφανίστηκαν αφροί και καφέ κηλίδες τα καλοκαίρια του 2025 και του 2026. Ο δήμος λέει ότι ένα δείγμα του Αυγούστου 2026 ήταν μολυσμένο, το κράτος λέει ότι οι δικοί του έλεγχοι βγήκαν καθαροί, και η αιτία δεν είναι ακόμη γνωστή.",
+            "Τον Αύγουστο του 2026, από μια βλάβη στον σταθμό επεξεργασίας λυμάτων της Μονής, ανατολικά της Λεμεσού, έπεσε στη θάλασσα νερό που δεν είχε καθαριστεί πλήρως. Ακριβώς δίπλα τα βακτήρια ήταν πολλά. Έγιναν έλεγχοι σε πέντε κοντινές παραλίες και ήταν εντάξει.",
+            "Τον Ιούνιο του 2026 μικρά κομμάτια πλαστικού γέμισαν παραλίες γύρω από την Πάφο. Ερευνητές λένε ότι τα περισσότερα έρχονται με τα ρεύματα από άλλες χώρες.",
+            "Μετά από καταιγίδα περιμένετε δύο μέρες, μείνετε μακριά από εκβολές ρεμάτων και από σωλήνες, και μην κολυμπάτε σε καφετί νερό."
+          ]
+        }
+      ],
+      "itemsH": "Δέκα παραλίες για να το δείτε",
+      "itemsP": "Και οι δέκα χαρακτηρίστηκαν εξαιρετικές για το 2025. Κάτω από κάθε όνομα γράφουμε τι κάνει εκεί το νερό να φαίνεται διάφανο.",
+      "items": {
+        "konnos": {
+          "k": "Ανάμεσα στον Πρωταρά και το Κάβο Γκρέκο",
+          "p": [
+            "Ένας μικρός όρμος χωμένος κάτω από τους γκρεμούς, γι' αυτό σπάνια μπαίνει κύμα. Ψιλή άμμος και ρηχό, ανοιχτοπράσινο νερό, που λίγα βήματα πιο μέσα γίνεται γαλάζιο."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026",
+            "Ήρεμα νερά"
+          ]
+        },
+        "fig-tree": {
+          "k": "Πρωταράς",
+          "p": [
+            "Ένα νησάκι μπροστά στην παραλία κόβει το κύμα. Στα βόρεια άμμος, στα νότια βράχια με ψάρια."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026",
+            "Άμμος"
+          ]
+        },
+        "nissi": {
+          "k": "Αγία Νάπα",
+          "p": [
+            "Ανοιχτόχρωμη άμμος κάτω από ένα μέτρο νερό: από εκεί βγαίνει το πιο έντονο τιρκουάζ του νησιού. Τα καλοκαιρινά μεσημέρια την ανακατεύουν χιλιάδες πόδια, γι' αυτό ελάτε το πρωί."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026",
+            "Ρηχά νερά"
+          ]
+        },
+        "green-bay": {
+          "k": "Πρωταράς",
+          "p": [
+            "Άμμος στη μέση, βράχια και από τις δύο πλευρές, και κάτω από το νερό ορατότητα περίπου 20 μέτρα. Εδώ μαθαίνει ο κόσμος snorkelling και κατάδυση."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "kermia": {
+          "k": "Προς το Κάβο Γκρέκο",
+          "p": [
+            "Ένας μικρός αμμώδης κόλπος με λιμνούλες στα βράχια στις άκρες, κυρίως μπροστά από ένα μεγάλο ξενοδοχείο."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026",
+            "Άμμος"
+          ]
+        },
+        "governors": {
+          "k": "Ανατολικά της Λεμεσού",
+          "p": [
+            "Λευκές πλάκες από κιμωλία προχωρούν μέσα στη θάλασσα, και από πάνω τους κοιτάτε κατευθείαν κάτω, στο νερό. Από τις πέντε παραλίες που ελέγχθηκαν μετά το ατύχημα στη Μονή ήταν η πιο κοντινή, και βγήκε καθαρή."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "pissouri": {
+          "k": "Ανάμεσα στη Λεμεσό και την Πάφο",
+          "p": [
+            "Άμμος και μικρά βότσαλα ανάμεσα σε λευκούς γκρεμούς. Τα βότσαλα δεν θολώνουν το νερό όπως η άμμος."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Πέγεια",
+          "p": [
+            "Δύο ασβεστολιθικά ακρωτήρια αγκαλιάζουν τον κόλπο και τον κρατούν ήρεμο. Απαλή άμμος, ρηχά νερά και ναυαγοσώστες στη σεζόν."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026",
+            "Ήρεμα νερά"
+          ]
+        },
+        "kafizis": {
+          "k": "Πέγεια, δίπλα στο Cap St Georges",
+          "p": [
+            "Βότσαλα και βράχος, οπότε δεν υπάρχει τίποτα να θολώσει το νερό. Βαθαίνει γρήγορα: είναι μέρος για όσους κολυμπούν καλά."
+          ],
+          "chips": [
+            "Γαλάζια Σημαία 2026",
+            "Βαθιά νερά"
+          ]
+        },
+        "aphrodite": {
+          "k": "Εκεί που αρχίζει ο Ακάμας",
+          "p": [
+            "Η τελευταία παραλία πριν από την άγρια ακτή: άμμος, λίγα βότσαλα, βράχια στις δύο άκρες και καμία πόλη από πίσω."
+          ],
+          "chips": [
+            "Ήσυχη"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Τα διάσημα μέρη χωρίς βαθμό",
+          "p": [
+            "Η Λάρα, η Τοξεύτρα, η Γαλάζια Λίμνη και οι θαλάσσιες σπηλιές του Κάβο Γκρέκο δεν είναι στην επίσημη λίστα. Κανείς δεν παίρνει δείγματα εκεί, άρα κανείς δεν μπορεί να τους βάλει βαθμό. Αυτό δεν σημαίνει ότι τα νερά τους είναι βρόμικα, μόνο ότι δεν υπάρχει αριθμός. Το πιο κοντινό σημείο ελέγχου απέχει σχεδόν 5 χλμ. από τη Γαλάζια Λίμνη."
+          ]
+        },
+        {
+          "h": "Και η Γαλάζια Σημαία;",
+          "p": [
+            "Είναι άλλο πράγμα. Για να την πάρει μια παραλία πρέπει να γίνει αίτηση, και εκτός από καθαρό νερό χρειάζεται ναυαγοσώστες, τουαλέτες, κάδους και ενημέρωση για τους λουόμενους. Τον Ιούλιο του 2026 η σημαία κυμάτιζε σε 46 παραλίες, ενώ το 2023 σε 77. Η Λεμεσός αυτή τη φορά δεν έκανε αίτηση. Μια παραλία χωρίς σημαία δεν είναι βρόμικη παραλία."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Το νερό στις θαλάσσιες σπηλιές του Κάβο Γκρέκο.",
+        "rocks": "Το χρώμα του νερού εξαρτάται από τον βυθό: ο βράχος είναι σκούρος, η άμμος ανοιχτόχρωμη.",
+        "kayak": "Μια ήρεμη μέρα το καγιάκ μοιάζει να κρέμεται στον αέρα."
+      },
+      "photosText": "Το βίντεο από το οποίο προέρχονται αυτές οι εικόνες: μια ήρεμη μέρα στο Κάβο Γκρέκο.",
+      "posts": {
+        "DHaf5cxCnNl": "Η θάλασσα στο Κάβο Γκρέκο, από @mynextgetaway· ανάρτηση: @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Ποια χώρα έχει τα πιο καθαρά νερά για κολύμπι στην Ευρώπη;",
+          "a": "Η Κύπρος, στην έκθεση για το 2025: και τα 123 ύδατα κολύμβησής της χαρακτηρίστηκαν εξαιρετικά. Δεύτερη ήρθε η Ελλάδα με 97,1%."
+        },
+        {
+          "q": "Ποια παραλία της Κύπρου έχει τα πιο διάφανα νερά;",
+          "a": "Επίσημη μέτρηση της διαύγειας δεν υπάρχει. Πιο διάφανα φαίνονται τα νερά στους βραχώδεις και προστατευμένους κόλπους: στον Κόννο, στο Green Bay, στην Kermia, στην Kafizis και στη Γαλάζια Λίμνη."
+        },
+        {
+          "q": "Είναι καθαρή η θάλασσα στη Λεμεσό;",
+          "a": "Όλες οι επίσημες παραλίες της χαρακτηρίστηκαν εξαιρετικές για το 2025. Τα καλοκαίρια του 2025 και του 2026 υπήρξαν παράπονα για αφρούς και καφέ κηλίδες, και η αιτία τους δεν είναι γνωστή. Αν δεν σας αρέσει η όψη του νερού, διαλέξτε άλλη παραλία εκείνη τη μέρα."
+        },
+        {
+          "q": "Πότε είναι πιο διάφανα τα νερά;",
+          "a": "Το καλοκαίρι και το φθινόπωρο, το πρωί, μετά από λίγες μέρες χωρίς αέρα."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "המים הנקיים ביותר",
+      "h1": "האם המים הנקיים ביותר באירופה נמצאים בקפריסין?",
+      "seoTitle": "מי הים הנקיים ביותר באירופה: האם הם בקפריסין?",
+      "desc": "כל 123 החופים הרשמיים של קפריסין דורגו כמצוינים בדוח האירופי האחרון. מה זה אומר, למה הים כל כך צלול, איפה לשחות ומה חסר בתמונה.",
+      "kicker": "כל 123 החופים שנבדקו קיבלו דירוג מצוין, ומה הדירוג הזה לא מספר",
+      "lead": "כן, לפי המדד הרשמי. בדוח האירופי האחרון קיבלו כל 123 אתרי הרחצה של קפריסין את הדירוג הגבוה ביותר. אף מדינה אחרת לא הגיעה לזה. אבל הדירוג עוסק בחיידקים, ולא בשאלה כמה כחולים המים. לכן תמצאו כאן את שני הסיפורים, ועשרה מקומות שבהם תוכלו לראות את זה בעצמכם.",
+      "facts": [
+        {
+          "k": "דירוג מצוין",
+          "v": "123 מתוך 123 חופים, עונת 2025"
+        },
+        {
+          "k": "הבאות בטבלה",
+          "v": "יוון 97.1%, בולגריה 96.9%, אוסטריה 96.5%"
+        },
+        {
+          "k": "מה בודקים",
+          "v": "שני סוגי חיידקים, ממאי עד אוקטובר"
+        },
+        {
+          "k": "דגל כחול ב־2026",
+          "v": "46 חופים ו־2 מרינות"
+        },
+        {
+          "k": "מתי המים הכי צלולים",
+          "v": "בקיץ ובסתיו"
+        }
+      ],
+      "body": [
+        {
+          "h": "מה כתוב בדוח האירופי",
+          "p": [
+            "בכל יוני מפרסמת הסוכנות האירופית לאיכות הסביבה את תוצאות הקיץ הקודם ליותר מ־22,000 חופים, אגמים ונהרות. הדוח מ־16 ביוני 2026 עוסק בעונת 2025. באיחוד האירופי כולו 85% מאתרי הרחצה מצוינים. בקפריסין 100%.",
+            "זה לא היה מזל של שנה אחת. בשבע מתוך שמונה העונות האחרונות היה לקפריסין השיעור הגבוה ביותר בטבלה. היוצאת מן הכלל הייתה 2021, כשבדיוק נוספו לרשימה שמונה חופים שעוד לא היה להם דירוג."
+          ]
+        },
+        {
+          "h": "קפריסין שנה אחר שנה",
+          "dl": [
+            {
+              "t": "2018 ו־2019",
+              "d": "99.1% מצוינים"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93.3%, שמונה חופים חדשים בלי דירוג"
+            },
+            {
+              "t": "2022",
+              "d": "99.2%"
+            },
+            {
+              "t": "2023",
+              "d": "97.6%"
+            },
+            {
+              "t": "2024",
+              "d": "99.2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "מה הדירוג אומר, ומה לא",
+          "p": [
+            "לפני העונה ובמהלכה לוקחים דגימות ובודקים אם יש בהן E. coli ואנטרוקוקים, החיידקים שמגיעים עם מי ביוב. הדירוג מחושב לפי ארבע העונות האחרונות. „מצוין” פירושו שהסיכון לקלקול קיבה אחרי שחייה הוא הנמוך ביותר.",
+            "הדירוג לא אומר דבר על פלסטיק, על כימיקלים, על מדוזות או על צלילות המים. בחורף אף אחד לא לוקח דגימות. ויש עוד פרט שההגינות מחייבת לציין: ברשימה של קפריסין יש רק חופי ים, ואילו במדינות אחרות יש גם אגמים ונהרות, שקשה יותר לשמור על ניקיונם. אם סופרים רק את הים, גם ליטא וסלובניה הגיעו ל־100%."
+          ]
+        },
+        {
+          "h": "למה המים כל כך צלולים",
+          "p": [
+            "נקי וצלול הם שני דברים שונים. במים צלולים צפים מעט מאוד חלקיקים, וכאן הסיבה היא רעב. מזרח הים התיכון הוא אחד הימים העניים ביותר בחומרי הזנה, ולכן גדל בו מעט מאוד פלנקטון. בים הפתוח, דרום־מזרחית לכאן, אפשר לראות דיסקה לבנה שמורידים בחבל עד לעומק של 37 מטר בממוצע.",
+            "גם אין כאן נהרות גדולים, ובקיץ כמעט לא יורד גשם שישטוף אדמה לים. לאורך החוף הפלנקטון גדל מנובמבר עד אפריל, ולכן המים הכי צלולים בקיץ ובסתיו. את השאר עושה החול הבהיר שבקרקעית: בזכותו המים נראים טורקיז."
+          ]
+        },
+        {
+          "h": "מה המספר מסתיר",
+          "ul": [
+            "בלימסול הופיעו קצף וכתמים חומים בקיץ 2025 ובקיץ 2026. העירייה אומרת שדגימה אחת מאוגוסט 2026 הייתה מזוהמת, המדינה אומרת שהבדיקות שלה היו נקיות, והסיבה עדיין לא ידועה.",
+            "באוגוסט 2026, בגלל תקלה במתקן טיהור השפכים במוני, מזרחית ללימסול, זרמו לים מים שעברו טיפול חלקי בלבד. ממש ליד המתקן נמצאו הרבה חיידקים. חמישה חופים סמוכים נבדקו ונמצאו תקינים.",
+            "ביוני 2026 התכסו חופים סביב פאפוס בפיסות קטנות של פלסטיק. לדברי חוקרים, רוב הפלסטיק מגיע עם הזרמים ממדינות אחרות.",
+            "אחרי סערה חכו יומיים, התרחקו משפכים של נחלים ומצינורות, ואל תשחו במים חומים."
+          ]
+        }
+      ],
+      "itemsH": "עשרה חופים שבהם רואים את זה",
+      "itemsP": "כל העשרה קיבלו דירוג מצוין לעונת 2025. מתחת לכל שם כתוב מה גורם למים להיראות שם צלולים.",
+      "items": {
+        "konnos": {
+          "k": "בין פרוטרס לכף גרקו",
+          "p": [
+            "מפרץ קטן ששוכן עמוק מתחת לצוקים, ולכן גלים כמעט לא נכנסים אליו. חול דק ומים רדודים בירוק בהיר, שהופכים לכחולים אחרי כמה צעדים."
+          ],
+          "chips": [
+            "דגל כחול 2026",
+            "מים שקטים"
+          ]
+        },
+        "fig-tree": {
+          "k": "פרוטרס",
+          "p": [
+            "איון מול החוף שובר את הגלים. בצפון יש חול, ובדרום סלעים עם דגים."
+          ],
+          "chips": [
+            "דגל כחול 2026",
+            "חול"
+          ]
+        },
+        "nissi": {
+          "k": "איה נאפה",
+          "p": [
+            "חול בהיר מתחת למטר של מים נותן את הטורקיז הבוהק ביותר באי. בצהרי הקיץ אלפי רגליים מערבלות את החול, אז בואו בבוקר."
+          ],
+          "chips": [
+            "דגל כחול 2026",
+            "מים רדודים"
+          ]
+        },
+        "green-bay": {
+          "k": "פרוטרס",
+          "p": [
+            "חול באמצע, סלעים משני הצדדים, וראות של כ־20 מטר מתחת למים. לכאן באים ללמוד שנורקלינג וצלילה."
+          ],
+          "chips": [
+            "שנורקלינג"
+          ]
+        },
+        "kermia": {
+          "k": "לכיוון כף גרקו",
+          "p": [
+            "מפרץ חולי קטן עם בריכות סלע בשוליים, רובו לפני מלון גדול."
+          ],
+          "chips": [
+            "דגל כחול 2026",
+            "חול"
+          ]
+        },
+        "governors": {
+          "k": "מזרחית ללימסול",
+          "p": [
+            "מדפים של קירטון לבן נכנסים לתוך הים, ומהם מסתכלים ישר למטה אל המים. מבין חמשת החופים שנבדקו אחרי התקלה במוני זה הקרוב ביותר אליה, והוא נמצא נקי."
+          ],
+          "chips": [
+            "שנורקלינג"
+          ]
+        },
+        "pissouri": {
+          "k": "בין לימסול לפאפוס",
+          "p": [
+            "חול וחלוקים קטנים בין צוקים לבנים. חלוקים לא מעכירים את המים כמו חול."
+          ],
+          "chips": [
+            "דגל כחול 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "פגיה",
+          "p": [
+            "שתי זרועות של אבן גיר שומרות על מים שקטים במפרץ. חול רך, מים רדודים, ומצילים בעונה."
+          ],
+          "chips": [
+            "דגל כחול 2026",
+            "מים שקטים"
+          ]
+        },
+        "kafizis": {
+          "k": "פגיה, ליד Cap St Georges",
+          "p": [
+            "חלוקים וסלע, ולכן אין כאן מה שיעכיר את המים. הם מעמיקים מהר: מקום למי ששוחה היטב."
+          ],
+          "chips": [
+            "דגל כחול 2026",
+            "מים עמוקים"
+          ]
+        },
+        "aphrodite": {
+          "k": "במקום שבו מתחיל אקמאס",
+          "p": [
+            "החוף האחרון לפני קו החוף הפראי: חול, מעט חלוקים, סלעים בשני הקצוות, ובלי עיר מאחור."
+          ],
+          "chips": [
+            "שקט"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "המקומות המפורסמים שאין להם דירוג",
+          "p": [
+            "לארה, טוקספטרה, הלגונה הכחולה ומערות הים של כף גרקו לא נמצאים ברשימה הרשמית. אף אחד לא לוקח שם דגימות, ולכן אף אחד לא יכול לתת להם דירוג. זה לא אומר שהם מלוכלכים, אלא רק שאין מספר. אתר הרחצה הקרוב ביותר ללגונה הכחולה שבו כן בודקים את המים נמצא כמעט 5 ק״מ משם."
+          ]
+        },
+        {
+          "h": "ומה עם הדגל הכחול?",
+          "p": [
+            "זה דבר אחר. כדי לקבל אותו חוף צריך להגיש בקשה, ומלבד מים נקיים הוא צריך מצילים, שירותים, פחי אשפה ומידע למתרחצים. ביולי 2026 התנוסס הדגל ב־46 חופים, לעומת 77 ב־2023. לימסול לא הגישה בקשה הפעם. חוף בלי דגל הוא לא חוף מלוכלך."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "המים ליד מערות הים של כף גרקו.",
+        "rocks": "צבע המים תלוי בקרקעית: הסלע כהה, החול בהיר.",
+        "kayak": "ביום רגוע הקיאק נראה כאילו הוא תלוי באוויר."
+      },
+      "photosText": "הסרטון שממנו לקוחות התמונות האלה: יום רגוע בכף גרקו.",
+      "posts": {
+        "DHaf5cxCnNl": "הים בכף גרקו, צילם @mynextgetaway ופרסם @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "באיזו מדינה באירופה מי הרחצה הכי נקיים?",
+          "a": "בקפריסין, לפי הדוח על 2025: כל 123 אתרי הרחצה שלה קיבלו דירוג מצוין. יוון הגיעה למקום השני עם 97.1%."
+        },
+        {
+          "q": "באיזה חוף בקפריסין המים הכי צלולים?",
+          "a": "אין מדידה רשמית של צלילות. הכי צלולים נראים המים במפרצים סלעיים ומוגנים: קונוס, גרין ביי, Kermia, Kafizis והלגונה הכחולה."
+        },
+        {
+          "q": "האם הים בלימסול נקי?",
+          "a": "כל החופים הרשמיים של העיר קיבלו דירוג מצוין לעונת 2025. בקיץ 2025 ובקיץ 2026 היו תלונות על קצף ועל כתמים חומים, והסיבה להם לא ידועה. אם המים לא נראים טוב, בחרו באותו יום חוף אחר."
+        },
+        {
+          "q": "מתי המים הכי צלולים?",
+          "a": "בקיץ ובסתיו, בבוקר, אחרי כמה ימים בלי רוח."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Najczystsza woda",
+      "h1": "Czy na Cyprze jest najczystsza woda w Europie?",
+      "seoTitle": "Najczystsze morze w Europie: czy to na Cyprze?",
+      "desc": "Wszystkie 123 oficjalne plaże Cypru mają w nowym raporcie UE ocenę doskonałą. Co to znaczy, skąd tak przejrzyste morze, gdzie pływać i co raport pomija.",
+      "kicker": "Wszystkie 123 zbadane plaże z oceną doskonałą i to, czego ona nie mówi",
+      "lead": "Tak, według oficjalnej miary. W najnowszym raporcie europejskim wszystkie 123 kąpieliska na Cyprze dostały najwyższą ocenę. Nie udało się to żadnemu innemu krajowi. Tyle że ta ocena mówi o bakteriach, a nie o tym, jak niebieska jest woda. Dlatego opowiadamy o jednym i o drugim i podajemy dziesięć miejsc, w których zobaczysz to na własne oczy.",
+      "facts": [
+        {
+          "k": "Ocena doskonała",
+          "v": "123 ze 123 plaż, sezon 2025"
+        },
+        {
+          "k": "Następne w tabeli",
+          "v": "Grecja 97,1%, Bułgaria 96,9%, Austria 96,5%"
+        },
+        {
+          "k": "Co się bada",
+          "v": "Dwa rodzaje bakterii, od maja do października"
+        },
+        {
+          "k": "Błękitne Flagi w 2026 roku",
+          "v": "46 plaż i 2 mariny"
+        },
+        {
+          "k": "Najbardziej przejrzysta woda",
+          "v": "Latem i jesienią"
+        }
+      ],
+      "body": [
+        {
+          "h": "Co mówi raport europejski",
+          "p": [
+            "Co roku w czerwcu Europejska Agencja Środowiska publikuje wyniki z poprzedniego lata dla ponad 22 000 plaż, jezior i rzek. Raport z 16 czerwca 2026 roku dotyczy sezonu 2025. W Unii Europejskiej ocenę doskonałą ma 85% kąpielisk. Na Cyprze 100%.",
+            "To nie był jeden szczęśliwy rok. W siedmiu z ostatnich ośmiu sezonów Cypr miał najwyższy odsetek w tabeli. Wyjątkiem był 2021 rok, kiedy na listę właśnie trafiło osiem nowych plaż i nie miały one jeszcze oceny."
+          ]
+        },
+        {
+          "h": "Cypr rok po roku",
+          "dl": [
+            {
+              "t": "2018 i 2019",
+              "d": "99,1% z oceną doskonałą"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93,3%, osiem nowych plaż bez oceny"
+            },
+            {
+              "t": "2022",
+              "d": "99,2%"
+            },
+            {
+              "t": "2023",
+              "d": "97,6%"
+            },
+            {
+              "t": "2024",
+              "d": "99,2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "Co ta ocena znaczy, a czego nie",
+          "p": [
+            "Próbki pobiera się przed sezonem i w jego trakcie i szuka w nich E. coli i enterokoków, czyli bakterii, które trafiają do wody ze ściekami. Ocenę wylicza się z czterech ostatnich sezonów. Doskonała oznacza najmniejsze ryzyko, że po kąpieli rozboli cię brzuch.",
+            "Nie mówi nic o plastiku, chemikaliach, meduzach ani o tym, czy woda jest przejrzysta. Zimą nikt nie pobiera próbek. I jeszcze jedno, żeby było uczciwie: Cypr ma na liście tylko plaże morskie, a inne kraje także jeziora i rzeki, które trudniej utrzymać w czystości. Jeśli liczyć samo morze, 100% miały też Litwa i Słowenia."
+          ]
+        },
+        {
+          "h": "Dlaczego woda jest tak przejrzysta",
+          "p": [
+            "Czysta i przejrzysta to dwie różne rzeczy. W przejrzystej wodzie mało co się unosi, a tutaj powodem jest głód. Wschodnia część Morza Śródziemnego należy do mórz najuboższych w składniki odżywcze, więc planktonu rośnie w niej bardzo mało. Na otwartym morzu na południowy wschód od wyspy biały krążek opuszczany na linie widać średnio do głębokości 37 metrów.",
+            "Nie ma tu też dużych rzek, a latem prawie nie pada, więc deszcz nie spłukuje ziemi do morza. Plankton przy brzegu rośnie od listopada do kwietnia, dlatego woda jest najbardziej przejrzysta latem i jesienią. Resztę robi jasny piasek na dnie: to dzięki niemu woda wydaje się turkusowa."
+          ]
+        },
+        {
+          "h": "Czego ta liczba nie pokazuje",
+          "ul": [
+            "W Limassolu latem 2025 i 2026 roku pojawiały się piana i brązowe plamy. Miasto mówi, że jedna próbka z sierpnia 2026 roku była zanieczyszczona, a państwo, że jego badania wyszły dobrze. Przyczyna wciąż nie jest znana.",
+            "W sierpniu 2026 roku po awarii oczyszczalni w Moni, na wschód od Limassolu, do morza trafiła woda oczyszczona tylko częściowo. Tuż przy tym miejscu było dużo bakterii. Pięć pobliskich plaż zbadano i wyniki były dobre.",
+            "W czerwcu 2026 roku plaże w okolicach Pafos pokryły się drobnymi kawałkami plastiku. Naukowcy mówią, że większość przynoszą prądy z innych krajów.",
+            "Po burzy odczekaj dwa dni, trzymaj się z dala od ujść strumieni i rur i nie wchodź do brązowej wody."
+          ]
+        }
+      ],
+      "itemsH": "Dziesięć plaż, na których to widać",
+      "itemsP": "Wszystkie dziesięć ma ocenę doskonałą za 2025 rok. Pod każdą nazwą piszemy, dlaczego woda wygląda tam na tak przejrzystą.",
+      "items": {
+        "konnos": {
+          "k": "Między Protaras a przylądkiem Greco",
+          "p": [
+            "Mała zatoka schowana głęboko pod klifami, więc fale rzadko tu docierają. Drobny piasek i płytka woda, przy brzegu jasnozielona, a kilka kroków dalej już niebieska."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026",
+            "Spokojna woda"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "Wysepka naprzeciwko plaży zatrzymuje fale. Na północy jest piasek, na południu skały, a wśród nich ryby."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026",
+            "Piasek"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Jasny piasek pod metrem wody daje najbardziej intensywny turkus na wyspie. Latem w południe mącą go tysiące stóp, więc przyjdź rano."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026",
+            "Płytko"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "Na środku piasek, po bokach skały, a pod wodą widać na około 20 metrów. To tutaj ludzie uczą się snorkelingu i nurkowania."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "kermia": {
+          "k": "W stronę przylądka Greco",
+          "p": [
+            "Mała piaszczysta zatoka z nieckami w skałach po bokach, w większości przed dużym hotelem."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026",
+            "Piasek"
+          ]
+        },
+        "governors": {
+          "k": "Na wschód od Limassolu",
+          "p": [
+            "Białe kredowe półki wchodzą w morze i patrzysz z nich prosto w dół. Z pięciu plaż zbadanych po awarii w Moni ta leży najbliżej, a woda była czysta."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "pissouri": {
+          "k": "Między Limassolem a Pafos",
+          "p": [
+            "Piasek i drobne kamyki między białymi klifami. Kamyki nie mącą wody tak jak piasek."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Dwa wapienne cyple osłaniają zatokę, więc woda jest spokojna. Miękki piasek, płytko, w sezonie są ratownicy."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026",
+            "Spokojna woda"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, przy Cap St Georges",
+          "p": [
+            "Kamyki i skały, więc nie ma tu czego zmącić. Szybko robi się głęboko: to miejsce dla tych, którzy dobrze pływają."
+          ],
+          "chips": [
+            "Błękitna Flaga 2026",
+            "Głęboko"
+          ]
+        },
+        "aphrodite": {
+          "k": "Tam, gdzie zaczyna się Akamas",
+          "p": [
+            "Ostatnia plaża przed dzikim wybrzeżem: piasek, trochę kamyków, skały na obu końcach i żadnego miasta za plecami."
+          ],
+          "chips": [
+            "Cicha plaża"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Słynne miejsca bez oceny",
+          "p": [
+            "Lara, Toxeftra, Błękitna Laguna i morskie jaskinie na przylądku Greco nie są na oficjalnej liście. Nikt nie pobiera tam próbek, więc nikt nie może wystawić im oceny. To nie znaczy, że woda jest tam brudna: po prostu nie ma dla nich liczby. Najbliższe Błękitnej Lagunie badane kąpielisko jest prawie 5 km dalej."
+          ]
+        },
+        {
+          "h": "A Błękitna Flaga?",
+          "p": [
+            "To co innego. Plaża musi się o nią ubiegać, a oprócz czystej wody muszą na niej być ratownicy, toalety, kosze i informacje dla odwiedzających. W lipcu 2026 roku flaga powiewała na 46 plażach, a w 2023 roku na 77. Limassol tym razem się nie zgłosił. Plaża bez flagi to nie to samo co brudna plaża."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Woda przy morskich jaskiniach na przylądku Greco.",
+        "rocks": "Kolor wody zależy od dna: skała jest ciemna, piasek jasny.",
+        "kayak": "W spokojny dzień kajak wygląda, jakby wisiał w powietrzu."
+      },
+      "photosText": "Film, z którego pochodzą te zdjęcia: spokojny dzień na przylądku Greco.",
+      "posts": {
+        "DHaf5cxCnNl": "Morze przy przylądku Greco – @mynextgetaway, post na profilu @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Który kraj ma najczystsze kąpieliska w Europie?",
+          "a": "Cypr, według raportu za 2025 rok: wszystkie 123 kąpieliska dostały ocenę doskonałą. Druga była Grecja z wynikiem 97,1%."
+        },
+        {
+          "q": "Na której plaży na Cyprze woda jest najbardziej przejrzysta?",
+          "a": "Oficjalnie nikt tego nie mierzy. Najbardziej przejrzysta wydaje się woda w skalistych i osłoniętych zatokach: Konnos, Green Bay, Kermia, Kafizis i Błękitna Laguna."
+        },
+        {
+          "q": "Czy morze w Limassolu jest czyste?",
+          "a": "Wszystkie oficjalne plaże miasta mają ocenę doskonałą za 2025 rok. Latem 2025 i 2026 roku ludzie skarżyli się na pianę i brązowe plamy, a ich przyczyna nie jest znana. Jeśli woda źle wygląda, wybierz tego dnia inną plażę."
+        },
+        {
+          "q": "Kiedy woda jest najbardziej przejrzysta?",
+          "a": "Latem i jesienią, rano, po kilku dniach bez wiatru."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Das sauberste Wasser",
+      "h1": "Hat Zypern das sauberste Wasser Europas?",
+      "seoTitle": "Hat Zypern das sauberste Meerwasser Europas?",
+      "desc": "Alle 123 offiziellen Strände Zyperns sind laut neuestem EU-Bericht ausgezeichnet. Was das heißt, warum das Meer so klar ist, wo man badet und was fehlt.",
+      "kicker": "Bestnote für alle 123 geprüften Strände, und was sie nicht verrät",
+      "lead": "Nach dem offiziellen Maßstab: ja. Im neuesten europäischen Bericht bekamen alle 123 Badegewässer Zyperns die Bestnote. Das hat kein anderes Land geschafft. Die Note sagt aber etwas über Bakterien aus und nicht darüber, wie blau das Wasser aussieht. Deshalb geht es hier um beides, und dazu gibt es zehn Orte, an denen man sich selbst ein Bild machen kann.",
+      "facts": [
+        {
+          "k": "Ausgezeichnet",
+          "v": "123 von 123 Stränden, Saison 2025"
+        },
+        {
+          "k": "Dahinter folgen",
+          "v": "Griechenland 97,1 %, Bulgarien 96,9 %, Österreich 96,5 %"
+        },
+        {
+          "k": "Was gemessen wird",
+          "v": "Zwei Arten von Bakterien, von Mai bis Oktober"
+        },
+        {
+          "k": "Blaue Flaggen 2026",
+          "v": "46 Strände und 2 Jachthäfen"
+        },
+        {
+          "k": "Klarste Monate",
+          "v": "Sommer und Herbst"
+        }
+      ],
+      "body": [
+        {
+          "h": "Was im europäischen Bericht steht",
+          "p": [
+            "Jedes Jahr im Juni veröffentlicht die Europäische Umweltagentur die Ergebnisse des vergangenen Sommers für mehr als 22.000 Strände, Seen und Flüsse. Der Bericht vom 16. Juni 2026 gilt für die Saison 2025. In der Europäischen Union sind 85 % der Gewässer ausgezeichnet, auf Zypern sind es 100 %.",
+            "Das war kein Glückstreffer. In sieben der letzten acht Saisons hatte Zypern den höchsten Anteil in der Tabelle. Die Ausnahme war 2021: Damals waren gerade acht Strände neu dazugekommen, die noch keine Note hatten."
+          ]
+        },
+        {
+          "h": "Zypern Jahr für Jahr",
+          "dl": [
+            {
+              "t": "2018 und 2019",
+              "d": "99,1 % ausgezeichnet"
+            },
+            {
+              "t": "2020",
+              "d": "100 %"
+            },
+            {
+              "t": "2021",
+              "d": "93,3 %, acht neue Strände ohne Note"
+            },
+            {
+              "t": "2022",
+              "d": "99,2 %"
+            },
+            {
+              "t": "2023",
+              "d": "97,6 %"
+            },
+            {
+              "t": "2024",
+              "d": "99,2 %"
+            },
+            {
+              "t": "2025",
+              "d": "100 %"
+            }
+          ]
+        },
+        {
+          "h": "Was die Note bedeutet und was nicht",
+          "p": [
+            "Vor und während der Saison werden Proben genommen und auf E. coli und Enterokokken untersucht, also auf Bakterien, die mit dem Abwasser kommen. Die Note ergibt sich aus den letzten vier Saisons. „Ausgezeichnet“ heißt: Das Risiko, sich beim Baden den Magen zu verderben, ist am geringsten.",
+            "Über Plastik, Chemikalien, Quallen oder klares Wasser sagt sie nichts. Im Winter nimmt niemand Proben. Und noch etwas gehört ehrlicherweise dazu: Zypern hat nur Meeresstrände auf der Liste, andere Länder haben dort auch Seen und Flüsse, und die sind schwerer sauber zu halten. Zählt man nur das Meer, kamen auch Litauen und Slowenien auf 100 %."
+          ]
+        },
+        {
+          "h": "Warum das Wasser so klar ist",
+          "p": [
+            "Sauber und klar sind zwei verschiedene Dinge. In klarem Wasser schwebt wenig, und das liegt hier am Nahrungsmangel: Das östliche Mittelmeer gehört zu den nährstoffärmsten Meeren überhaupt, deshalb wächst darin nur sehr wenig Plankton. Lässt man auf dem offenen Meer südöstlich von Zypern eine weiße Scheibe an einem Seil hinab, sieht man sie im Durchschnitt bis in 37 Meter Tiefe.",
+            "Außerdem gibt es keine großen Flüsse, und im Sommer fällt kaum Regen, der Erde ins Meer spülen könnte. An der Küste wächst das Plankton von November bis April, am klarsten ist das Wasser also im Sommer und Herbst. Den Rest macht heller Sand am Grund: Er lässt das Wasser türkis aussehen."
+          ]
+        },
+        {
+          "h": "Was die Zahl verschweigt",
+          "ul": [
+            "In Limassol gab es in den Sommern 2025 und 2026 Schaum und braune Flecken im Wasser. Die Stadt sagt, eine Probe vom August 2026 sei belastet gewesen, der Staat sagt, seine Tests seien sauber gewesen, und die Ursache ist bis heute nicht bekannt.",
+            "Im August 2026 floss nach einer Störung in der Kläranlage von Moni östlich von Limassol nur teilweise geklärtes Wasser ins Meer. Direkt daneben waren die Bakterienwerte hoch. Fünf Strände in der Nähe wurden untersucht, dort war alles in Ordnung.",
+            "Im Juni 2026 waren Strände rund um Paphos mit kleinen Plastikteilen bedeckt. Nach Angaben von Forschern kommt das meiste davon mit der Strömung aus anderen Ländern.",
+            "Nach einem Sturm zwei Tage warten, Abstand zu Bachmündungen und Rohren halten und nicht in braunem Wasser baden."
+          ]
+        }
+      ],
+      "itemsH": "Zehn Strände, an denen man es sieht",
+      "itemsP": "Alle zehn wurden für 2025 als ausgezeichnet bewertet. Der Text unter jedem Namen sagt, warum das Wasser dort so klar aussieht.",
+      "items": {
+        "konnos": {
+          "k": "Zwischen Protaras und Kap Greco",
+          "p": [
+            "Eine kleine Bucht tief unter den Klippen, in die selten Wellen hineinkommen. Feiner Sand und flaches Wasser, erst hellgrün und ein paar Schritte weiter blau."
+          ],
+          "chips": [
+            "Blaue Flagge 2026",
+            "Ruhiges Wasser"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "Ein Inselchen vor dem Strand bricht die Wellen. Im Norden Sand, im Süden Felsen mit Fischen."
+          ],
+          "chips": [
+            "Blaue Flagge 2026",
+            "Sand"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Heller Sand unter einem Meter Wasser ergibt das leuchtendste Türkis der Insel. An Sommermittagen wirbeln ihn Tausende Füße auf, also am Morgen kommen."
+          ],
+          "chips": [
+            "Blaue Flagge 2026",
+            "Flach"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "In der Mitte Sand, auf beiden Seiten Felsen und unter Wasser etwa 20 Meter Sicht. Hier lernt man schnorcheln und tauchen."
+          ],
+          "chips": [
+            "Schnorcheln"
+          ]
+        },
+        "kermia": {
+          "k": "Richtung Kap Greco",
+          "p": [
+            "Eine kleine Sandbucht mit Felsbecken an den Rändern, größtenteils vor einem großen Hotel."
+          ],
+          "chips": [
+            "Blaue Flagge 2026",
+            "Sand"
+          ]
+        },
+        "governors": {
+          "k": "Östlich von Limassol",
+          "p": [
+            "Weiße Kreideplatten schieben sich ins Meer hinaus, und von oben schaut man direkt ins Wasser hinunter. Von den fünf Stränden, die nach der Panne in Moni untersucht wurden, liegt dieser am nächsten, und er war sauber."
+          ],
+          "chips": [
+            "Schnorcheln"
+          ]
+        },
+        "pissouri": {
+          "k": "Zwischen Limassol und Paphos",
+          "p": [
+            "Sand und kleine Kiesel zwischen weißen Klippen. Kiesel trüben das Wasser nicht so, wie Sand es tut."
+          ],
+          "chips": [
+            "Blaue Flagge 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Zwei Landzungen aus Kalkstein halten die Bucht ruhig. Weicher Sand, flaches Wasser und in der Saison Rettungsschwimmer."
+          ],
+          "chips": [
+            "Blaue Flagge 2026",
+            "Ruhiges Wasser"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, beim Cap St Georges",
+          "p": [
+            "Kies und Fels, da gibt es nichts aufzuwirbeln. Es wird schnell tief: ein Strand für alle, die gut schwimmen."
+          ],
+          "chips": [
+            "Blaue Flagge 2026",
+            "Tief"
+          ]
+        },
+        "aphrodite": {
+          "k": "Wo Akamas beginnt",
+          "p": [
+            "Der letzte Strand vor der wilden Küste: Sand, ein paar Kiesel, Felsen an beiden Enden und keine Ortschaft dahinter."
+          ],
+          "chips": [
+            "Ruhig"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Die berühmten Orte ohne Note",
+          "p": [
+            "Lara, Toxeftra, die Blaue Lagune und die Meereshöhlen am Kap Greco stehen nicht auf der offiziellen Liste. Dort nimmt niemand Proben, also kann auch niemand eine Note vergeben. Das heißt nicht, dass das Wasser schmutzig ist, sondern nur, dass es keine Zahl gibt. Die nächste untersuchte Stelle liegt fast 5 km von der Blauen Lagune entfernt."
+          ]
+        },
+        {
+          "h": "Und die Blaue Flagge?",
+          "p": [
+            "Das ist etwas anderes. Ein Strand muss sich um sie bewerben, und neben sauberem Wasser braucht er Rettungsschwimmer, Toiletten, Abfalleimer und Informationen für Besucher. Im Juli 2026 wehte die Flagge an 46 Stränden, 2023 waren es 77. Limassol hat sich diesmal nicht beworben. Ein Strand ohne Flagge ist kein schmutziger Strand."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Das Wasser an den Meereshöhlen am Kap Greco.",
+        "rocks": "Die Farbe des Wassers hängt vom Grund ab: Fels ist dunkel, Sand ist hell.",
+        "kayak": "An einem ruhigen Tag scheint ein Kajak in der Luft zu schweben."
+      },
+      "photosText": "Das Video, aus dem diese Bilder stammen: ein ruhiger Tag am Kap Greco.",
+      "posts": {
+        "DHaf5cxCnNl": "Das Meer am Kap Greco, von @mynextgetaway, veröffentlicht von @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Welches Land hat die saubersten Badegewässer Europas?",
+          "a": "Zypern, laut dem Bericht für 2025: Alle 123 Badegewässer wurden als ausgezeichnet bewertet. Griechenland kam mit 97,1 % auf Platz zwei."
+        },
+        {
+          "q": "Welcher Strand auf Zypern hat das klarste Wasser?",
+          "a": "Offiziell gemessen wird das nicht. Am klarsten sieht das Wasser in felsigen und geschützten Buchten aus: Konnos, Green Bay, Kermia, Kafizis und Blaue Lagune."
+        },
+        {
+          "q": "Ist das Meer in Limassol sauber?",
+          "a": "Alle offiziellen Strände der Stadt wurden für 2025 als ausgezeichnet bewertet. In den Sommern 2025 und 2026 gab es Beschwerden über Schaum und braune Flecken, und deren Ursache ist nicht bekannt. Wenn das Wasser schlecht aussieht, an diesem Tag lieber an einen anderen Strand gehen."
+        },
+        {
+          "q": "Wann ist das Wasser am klarsten?",
+          "a": "Im Sommer und Herbst, am Morgen, nach ein paar Tagen ohne Wind."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Det renaste vattnet",
+      "h1": "Har Cypern Europas renaste vatten?",
+      "seoTitle": "Europas renaste havsvatten: finns det på Cypern?",
+      "desc": "Alla 123 officiella stränder på Cypern fick betyget utmärkt i EU:s senaste rapport. Vad det betyder, varför havet är så klart, var du badar och vad som saknas.",
+      "kicker": "Alla 123 kontrollerade stränder fick betyget utmärkt, och vad betyget inte berättar",
+      "lead": "Ja, med det officiella måttet. I den senaste europeiska rapporten fick alla 123 badvatten på Cypern högsta betyg. Det klarade inget annat land. Men betyget handlar om bakterier, inte om hur blått vattnet ser ut. Därför berättar vi om både det ena och det andra, och om tio stränder där du kan se efter själv.",
+      "facts": [
+        {
+          "k": "Betyget utmärkt",
+          "v": "123 av 123 stränder, säsongen 2025"
+        },
+        {
+          "k": "Närmast efter",
+          "v": "Grekland 97,1 %, Bulgarien 96,9 %, Österrike 96,5 %"
+        },
+        {
+          "k": "Det som mäts",
+          "v": "Två sorters bakterier, från maj till oktober"
+        },
+        {
+          "k": "Blå flagg 2026",
+          "v": "46 stränder och 2 marinor"
+        },
+        {
+          "k": "Klarast vatten",
+          "v": "Sommar och höst"
+        }
+      ],
+      "body": [
+        {
+          "h": "Vad den europeiska rapporten säger",
+          "p": [
+            "Varje år i juni publicerar Europeiska miljöbyrån resultaten från förra sommaren för fler än 22 000 stränder, sjöar och floder. Rapporten från den 16 juni 2026 gäller säsongen 2025. I EU som helhet är 85 % av badvattnen utmärkta. På Cypern är det 100 %.",
+            "Det var inte bara ett turår. Under sju av de senaste åtta säsongerna har Cypern haft den högsta andelen i tabellen. Undantaget var 2021, då åtta stränder nyss hade kommit med och ännu inte hade fått något betyg."
+          ]
+        },
+        {
+          "h": "Cypern år för år",
+          "dl": [
+            {
+              "t": "2018 och 2019",
+              "d": "99,1 % utmärkt"
+            },
+            {
+              "t": "2020",
+              "d": "100 %"
+            },
+            {
+              "t": "2021",
+              "d": "93,3 %, åtta nya stränder utan betyg"
+            },
+            {
+              "t": "2022",
+              "d": "99,2 %"
+            },
+            {
+              "t": "2023",
+              "d": "97,6 %"
+            },
+            {
+              "t": "2024",
+              "d": "99,2 %"
+            },
+            {
+              "t": "2025",
+              "d": "100 %"
+            }
+          ]
+        },
+        {
+          "h": "Vad betyget betyder, och vad det inte betyder",
+          "p": [
+            "Prover tas före och under säsongen och kontrolleras för E. coli och enterokocker, de bakterier som följer med avloppsvatten. Betyget räknas fram ur de fyra senaste säsongerna. Utmärkt betyder att risken för att bli magsjuk efter ett dopp är som lägst.",
+            "Det säger ingenting om plast, kemikalier, maneter eller hur klart vattnet är. På vintern tas inga prover. Och för ärlighetens skull en sak till: Cypern har bara havsstränder på listan, medan andra länder också har sjöar och floder, som är svårare att hålla rena. Räknar man bara havet hade även Litauen och Slovenien 100 %."
+          ]
+        },
+        {
+          "h": "Varför vattnet är så klart",
+          "p": [
+            "Rent och klart är två olika saker. Vatten är klart när det inte svävar så mycket i det, och här beror det på brist på näring. Östra Medelhavet är ett av de näringsfattigaste haven, så det växer väldigt lite plankton. Ute på öppet hav sydost om ön kan man se en vit skiva som sänks ner i ett rep i genomsnitt ner till 37 meters djup.",
+            "Det finns inte heller några stora floder, och på sommaren faller knappt något regn som kan spola ut jord i havet. Längs kusten växer planktonet från november till april, så vattnet är klarast på sommaren och hösten. Resten gör den ljusa sanden på botten: det är den som får vattnet att se turkost ut."
+          ]
+        },
+        {
+          "h": "Det som siffran döljer",
+          "ul": [
+            "Limassol hade skum och bruna fläckar i vattnet somrarna 2025 och 2026. Staden säger att ett prov från augusti 2026 var förorenat, staten säger att dess prover var rena, och orsaken är fortfarande okänd.",
+            "I augusti 2026 ledde ett fel på reningsverket i Moni, öster om Limassol, till att delvis renat vatten kom ut i havet. Bakteriehalterna var höga alldeles intill. Fem stränder i närheten testades, och där var allt som det skulle.",
+            "I juni 2026 täcktes stränder runt Pafos av små plastbitar. Forskare säger att det mesta kommer med strömmarna från andra länder.",
+            "Vänta två dagar efter en storm, håll dig borta från ställen där bäckar och rör mynnar i havet, och bada inte i brunt vatten."
+          ]
+        }
+      ],
+      "itemsH": "Tio stränder där du kan se det",
+      "itemsP": "Alla tio fick betyget utmärkt för 2025. Under varje namn står det vad som får vattnet att se klart ut just där.",
+      "items": {
+        "konnos": {
+          "k": "Mellan Protaras och Kap Greco",
+          "p": [
+            "En liten vik djupt nere under klipporna, så vågorna når sällan in. Fin sand och grunt, ljusgrönt vatten som blir blått några steg ut."
+          ],
+          "chips": [
+            "Blå flagg 2026",
+            "Lugnt vatten"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "En holme framför stranden bryter vågorna. Sand i norr, klippor med fisk i söder."
+          ],
+          "chips": [
+            "Blå flagg 2026",
+            "Sand"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Ljus sand under en meter vatten ger den mest lysande turkosa färgen på ön. Mitt på dagen på sommaren rör tusentals fötter upp sanden, så kom på morgonen."
+          ],
+          "chips": [
+            "Blå flagg 2026",
+            "Grunt"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "Sand i mitten, klippor på båda sidor och ungefär 20 meters sikt under vattnet. Det är här folk lär sig snorkla och dyka."
+          ],
+          "chips": [
+            "Snorkling"
+          ]
+        },
+        "kermia": {
+          "k": "Mot Kap Greco",
+          "p": [
+            "En liten sandvik med klippgölar i kanterna, till största delen framför ett stort hotell."
+          ],
+          "chips": [
+            "Blå flagg 2026",
+            "Sand"
+          ]
+        },
+        "governors": {
+          "k": "Öster om Limassol",
+          "p": [
+            "Vita avsatser av krita går ut i havet, och från dem ser du rakt ner i vattnet. Det är den närmaste av de fem stränder som testades efter olyckan i Moni, och den var ren."
+          ],
+          "chips": [
+            "Snorkling"
+          ]
+        },
+        "pissouri": {
+          "k": "Mellan Limassol och Pafos",
+          "p": [
+            "Sand och små stenar mellan vita klippor. Småsten grumlar inte vattnet på samma sätt som sand."
+          ],
+          "chips": [
+            "Blå flagg 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Två armar av kalksten håller viken lugn. Mjuk sand, grunt vatten och livräddare under säsongen."
+          ],
+          "chips": [
+            "Blå flagg 2026",
+            "Lugnt vatten"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, vid Cap St Georges",
+          "p": [
+            "Småsten och klippor, så här finns ingenting som kan grumla vattnet. Det blir snabbt djupt: en strand för den som simmar bra."
+          ],
+          "chips": [
+            "Blå flagg 2026",
+            "Djupt"
+          ]
+        },
+        "aphrodite": {
+          "k": "Där Akamas börjar",
+          "p": [
+            "Den sista stranden före den vilda kusten: sand, lite småsten, klippor i båda ändar och ingen ort bakom."
+          ],
+          "chips": [
+            "Lugn strand"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "De berömda platserna utan betyg",
+          "p": [
+            "Lara, Toxeftra, Blå lagunen och havsgrottorna vid Kap Greco finns inte med på den officiella listan. Ingen tar prover där, så ingen kan ge dem något betyg. Det betyder inte att de är smutsiga, bara att det saknas en siffra. Det närmaste badvattnet som kontrolleras ligger nästan 5 km från Blå lagunen."
+          ]
+        },
+        {
+          "h": "Och Blå flagg då?",
+          "p": [
+            "Det är en annan sak. En strand måste ansöka om flaggan, och förutom rent vatten krävs livräddare, toaletter, papperskorgar och information. I juli 2026 vajade flaggan på 46 stränder, jämfört med 77 stränder 2023. Limassol ansökte inte den här gången. En strand utan flagga är inte en smutsig strand."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Vattnet utanför havsgrottorna vid Kap Greco.",
+        "rocks": "Vattnets färg beror på botten: berg är mörkt, sand är ljus.",
+        "kayak": "En lugn dag ser en kajak ut att sväva i luften."
+      },
+      "photosText": "Videon som bilderna kommer från: en lugn dag vid Kap Greco.",
+      "posts": {
+        "DHaf5cxCnNl": "Havet vid Kap Greco, av @mynextgetaway, publicerat av @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Vilket land har Europas renaste badvatten?",
+          "a": "Cypern, enligt rapporten för 2025: alla 123 badvatten där fick betyget utmärkt. Grekland kom tvåa med 97,1 %."
+        },
+        {
+          "q": "Vilken strand på Cypern har det klaraste vattnet?",
+          "a": "Det finns ingen officiell mätning av hur klart vattnet är. Klippiga och skyddade vikar ser klarast ut: Konnos, Green Bay, Kermia, Kafizis och Blå lagunen."
+        },
+        {
+          "q": "Är havet i Limassol rent?",
+          "a": "Alla officiella stränder där fick betyget utmärkt för 2025. Somrarna 2025 och 2026 kom det klagomål om skum och bruna fläckar, och orsaken är inte känd. Ser vattnet dåligt ut väljer du en annan strand den dagen."
+        },
+        {
+          "q": "När är vattnet klarast?",
+          "a": "På sommaren och hösten, på morgonen, efter några dagar utan vind."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Cea mai curată apă",
+      "h1": "Are Ciprul cea mai curată apă din Europa?",
+      "seoTitle": "Cea mai curată apă de mare din Europa: e în Cipru?",
+      "desc": "Toate cele 123 de plaje oficiale din Cipru au „excelent” în ultimul raport UE. Ce înseamnă asta, de ce e marea atât de limpede, unde înoți și ce lipsește.",
+      "kicker": "Toate cele 123 de plaje testate au primit „excelent”, dar asta nu spune totul",
+      "lead": "Da, după criteriul oficial. În ultimul raport european, toate cele 123 de ape de îmbăiere din Cipru au primit calificativul cel mai bun. Nicio altă țară nu a reușit asta. Numai că acest calificativ se referă la bacterii, nu la cât de albastră e apa, așa că îți spunem ambele povești și îți arătăm zece locuri unde poți vedea cu ochii tăi.",
+      "facts": [
+        {
+          "k": "Calificativ „excelent”",
+          "v": "123 din 123 de plaje, sezonul 2025"
+        },
+        {
+          "k": "Următoarele în clasament",
+          "v": "Grecia 97,1%, Bulgaria 96,9%, Austria 96,5%"
+        },
+        {
+          "k": "Ce se măsoară",
+          "v": "Două tipuri de bacterii, din mai până în octombrie"
+        },
+        {
+          "k": "Steagul Albastru în 2026",
+          "v": "46 de plaje și 2 porturi turistice"
+        },
+        {
+          "k": "Când e apa cea mai limpede",
+          "v": "Vara și toamna"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ce spune raportul european",
+          "p": [
+            "În fiecare iunie, Agenția Europeană de Mediu publică rezultatele verii trecute pentru peste 22.000 de plaje, lacuri și râuri. Raportul din 16 iunie 2026 se referă la sezonul 2025. În Uniunea Europeană, 85% dintre ape sunt excelente. În Cipru, 100%.",
+            "Nu a fost doar un an cu noroc. În șapte dintre ultimele opt sezoane, Ciprul a avut cel mai mare procent din clasament. Excepția a fost 2021, când opt plaje abia fuseseră adăugate pe listă și nu aveau încă un calificativ."
+          ]
+        },
+        {
+          "h": "Ciprul, an de an",
+          "dl": [
+            {
+              "t": "2018 și 2019",
+              "d": "99,1% excelente"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93,3%, cu opt plaje noi fără calificativ"
+            },
+            {
+              "t": "2022",
+              "d": "99,2%"
+            },
+            {
+              "t": "2023",
+              "d": "97,6%"
+            },
+            {
+              "t": "2024",
+              "d": "99,2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "Ce înseamnă calificativul și ce nu",
+          "p": [
+            "Probele se iau înainte de sezon și în timpul lui, iar în ele se caută E. coli și enterococi, bacteriile care vin cu apele de canalizare. Calificativul se calculează din ultimele patru sezoane. „Excelent” înseamnă cel mai mic risc să te doară stomacul după o baie în mare.",
+            "Nu spune nimic despre plastic, substanțe chimice, meduze sau cât de limpede e apa. Iarna nu ia nimeni probe. Și încă un detaliu, ca să fim corecți: Ciprul are pe listă numai plaje la mare, pe când alte țări au și lacuri și râuri, mai greu de ținut curate. Dacă numeri doar marea, și Lituania, și Slovenia au avut 100%."
+          ]
+        },
+        {
+          "h": "De ce e apa atât de limpede",
+          "p": [
+            "Apa curată și apa limpede sunt două lucruri diferite. Într-o apă limpede plutesc puține particule, iar aici motivul e foamea. Estul Mediteranei e una dintre cele mai sărace mări în nutrienți, așa că planctonul crește foarte puțin. În largul mării, la sud-est de insulă, un disc alb coborât cu o frânghie se vede în medie până la 37 de metri adâncime.",
+            "Nu sunt nici râuri mari, iar vara aproape că nu plouă, deci pământul nu prea are cum să ajungă în mare. Lângă coastă, planctonul crește din noiembrie până în aprilie, așa că apa e cea mai limpede vara și toamna. Restul îl face nisipul deschis la culoare de pe fund: datorită lui, apa pare turcoaz."
+          ]
+        },
+        {
+          "h": "Ce ascunde cifra",
+          "ul": [
+            "În Limassol au apărut spumă și pete maronii în verile din 2025 și 2026. Primăria spune că o probă din august 2026 era contaminată, autoritățile de stat spun că probele lor au fost curate, iar cauza nu se știe nici acum.",
+            "În august 2026, o defecțiune la stația de epurare Moni, la est de Limassol, a lăsat să ajungă în mare apă epurată doar parțial. Chiar lângă stație, nivelul bacteriilor era ridicat. Cinci plaje din apropiere au fost testate și erau în regulă.",
+            "În iunie 2026, bucăți mici de plastic au acoperit plaje din jurul orașului Paphos. Cercetătorii spun că cea mai mare parte vine cu curenții din alte țări.",
+            "După o furtună așteaptă două zile, stai departe de gurile pâraielor și ale conductelor și nu înota în apă maronie."
+          ]
+        }
+      ],
+      "itemsH": "Zece plaje unde vezi apa limpede",
+      "itemsP": "Toate zece au primit „excelent” pentru 2025. Sub fiecare nume scrie ce face apa să pară limpede acolo.",
+      "items": {
+        "konnos": {
+          "k": "Între Protaras și Capul Greco",
+          "p": [
+            "Un golf mic, adânc sub faleze, unde valurile ajung rar. Nisip fin și apă mică, de un verde deschis care se face albastru după câțiva pași."
+          ],
+          "chips": [
+            "Steagul Albastru 2026",
+            "Apă liniștită"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "Un ostrov din fața plajei sparge valurile. În nord e nisip, în sud sunt stânci cu pești."
+          ],
+          "chips": [
+            "Steagul Albastru 2026",
+            "Nisip"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Nisipul deschis la culoare, sub un metru de apă, dă cel mai aprins turcoaz de pe insulă. Vara, la prânz, îl răscolesc mii de picioare, așa că vino dimineața."
+          ],
+          "chips": [
+            "Steagul Albastru 2026",
+            "Apă mică"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "Nisip la mijloc, stânci de o parte și de alta și o vizibilitate de circa 20 de metri sub apă. Aici învață lumea să facă snorkeling și scufundări."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "kermia": {
+          "k": "Spre Capul Greco",
+          "p": [
+            "Un golf mic cu nisip și bazine în stâncă pe margini, în mare parte în fața unui hotel mare."
+          ],
+          "chips": [
+            "Steagul Albastru 2026",
+            "Nisip"
+          ]
+        },
+        "governors": {
+          "k": "La est de Limassol",
+          "p": [
+            "Lespezi albe de cretă intră în mare, iar de pe ele privești drept în adânc. E cea mai apropiată dintre cele cinci plaje testate după accidentul de la Moni și era curată."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "pissouri": {
+          "k": "Între Limassol și Paphos",
+          "p": [
+            "Nisip și pietricele între faleze albe. Pietricelele nu tulbură apa așa cum o face nisipul."
+          ],
+          "chips": [
+            "Steagul Albastru 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Două brațe de calcar feresc golful de valuri. Nisip moale, apă mică și salvamari în sezon."
+          ],
+          "chips": [
+            "Steagul Albastru 2026",
+            "Apă liniștită"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, lângă Cap St Georges",
+          "p": [
+            "Pietricele și stâncă, deci nu e nimic de răscolit. Apa se adâncește repede: e un loc pentru cei care înoată bine."
+          ],
+          "chips": [
+            "Steagul Albastru 2026",
+            "Apă adâncă"
+          ]
+        },
+        "aphrodite": {
+          "k": "Acolo unde începe Akamas",
+          "p": [
+            "Ultima plajă înainte de coasta sălbatică: nisip, câteva pietricele, stânci la ambele capete și niciun oraș în spate."
+          ],
+          "chips": [
+            "Liniște"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Locurile celebre fără calificativ",
+          "p": [
+            "Lara, Toxeftra, Blue Lagoon și peșterile marine de la Capul Greco nu sunt pe lista oficială. Nimeni nu ia probe acolo, așa că nimeni nu le poate da un calificativ. Asta nu înseamnă că sunt murdare, ci doar că nu există o cifră. Cel mai apropiat loc testat e la aproape 5 km de Blue Lagoon."
+          ]
+        },
+        {
+          "h": "Dar Steagul Albastru?",
+          "p": [
+            "E altceva. Plaja trebuie să îl ceară, iar pe lângă apă curată îi trebuie salvamari, toalete, coșuri de gunoi și informații pentru vizitatori. În iulie 2026 steagul flutura pe 46 de plaje, față de 77 în 2023. Limassol nu l-a cerut de data asta. O plajă fără steag nu e o plajă murdară."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "Apa la peșterile marine de la Capul Greco.",
+        "rocks": "Culoarea apei depinde de fund: stânca e închisă la culoare, nisipul e deschis.",
+        "kayak": "Într-o zi liniștită, caiacul pare să plutească în aer."
+      },
+      "photosText": "Videoclipul din care sunt aceste imagini: o zi liniștită la Capul Greco.",
+      "posts": {
+        "DHaf5cxCnNl": "Marea la Capul Greco, de @mynextgetaway, pe contul @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Ce țară din Europa are cea mai curată apă de îmbăiere?",
+          "a": "Ciprul, potrivit raportului pentru 2025: toate cele 123 de ape de îmbăiere au primit „excelent”. Pe locul al doilea a fost Grecia, cu 97,1%."
+        },
+        {
+          "q": "Ce plajă din Cipru are cea mai limpede apă?",
+          "a": "Nu există o măsurătoare oficială a limpezimii. Cele mai limpezi par golfurile stâncoase și adăpostite: Konnos, Green Bay, Kermia, Kafizis și Blue Lagoon."
+        },
+        {
+          "q": "E curată marea în Limassol?",
+          "a": "Toate plajele oficiale din Limassol au primit „excelent” pentru 2025. În verile din 2025 și 2026 lumea s-a plâns de spumă și de pete maronii, iar cauza lor nu se știe. Dacă apa arată rău, alege altă plajă în ziua aceea."
+        },
+        {
+          "q": "Când e apa cea mai limpede?",
+          "a": "Vara și toamna, dimineața, după câteva zile fără vânt."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "L'eau la plus propre",
+      "h1": "Chypre a-t-elle l'eau la plus propre d'Europe ?",
+      "seoTitle": "L'eau de mer la plus propre d'Europe est-elle à Chypre ?",
+      "desc": "Dernier rapport de l'UE : les 123 plages officielles de Chypre sont excellentes. Ce que cela veut dire, pourquoi l'eau est si claire, où nager, ce qui manque.",
+      "kicker": "Les 123 plages contrôlées sont classées excellentes, et ce que cela ne dit pas",
+      "lead": "Oui, selon la mesure officielle. Dans le dernier rapport européen, les 123 eaux de baignade de Chypre ont toutes obtenu la meilleure note. Aucun autre pays n'y est arrivé. Mais cette note parle de bactéries, pas du bleu de l'eau. Voici donc les deux histoires, et dix plages pour en juger par vous-même.",
+      "facts": [
+        {
+          "k": "Classées excellentes",
+          "v": "123 plages sur 123, saison 2025"
+        },
+        {
+          "k": "Les suivants au classement",
+          "v": "Grèce 97,1 %, Bulgarie 96,9 %, Autriche 96,5 %"
+        },
+        {
+          "k": "Ce qui est mesuré",
+          "v": "Deux types de bactéries, de mai à octobre"
+        },
+        {
+          "k": "Pavillons bleus en 2026",
+          "v": "46 plages et 2 ports de plaisance"
+        },
+        {
+          "k": "L'eau la plus claire",
+          "v": "En été et en automne"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ce que dit le rapport européen",
+          "p": [
+            "Chaque année en juin, l'Agence européenne pour l'environnement publie les résultats de l'été précédent pour plus de 22 000 plages, lacs et rivières. Le rapport du 16 juin 2026 porte sur la saison 2025. Dans l'Union européenne, 85 % des eaux sont excellentes. À Chypre, c'est 100 %.",
+            "Ce n'était pas un coup de chance. Sur les huit dernières saisons, Chypre est arrivée sept fois en tête du tableau. L'exception est 2021 : huit plages venaient d'être ajoutées et n'avaient pas encore de note."
+          ]
+        },
+        {
+          "h": "Chypre année après année",
+          "dl": [
+            {
+              "t": "2018 et 2019",
+              "d": "99,1 % d'eaux excellentes"
+            },
+            {
+              "t": "2020",
+              "d": "100 %"
+            },
+            {
+              "t": "2021",
+              "d": "93,3 %, huit nouvelles plages sans note"
+            },
+            {
+              "t": "2022",
+              "d": "99,2 %"
+            },
+            {
+              "t": "2023",
+              "d": "97,6 %"
+            },
+            {
+              "t": "2024",
+              "d": "99,2 %"
+            },
+            {
+              "t": "2025",
+              "d": "100 %"
+            }
+          ]
+        },
+        {
+          "h": "Ce que la note veut dire, et ce qu'elle ne dit pas",
+          "p": [
+            "Des échantillons sont prélevés avant et pendant la saison. On y cherche E. coli et les entérocoques, les bactéries qui arrivent avec les eaux usées. La note est calculée sur les quatre dernières saisons. « Excellente » veut dire que le risque d'avoir mal au ventre après une baignade est au plus bas.",
+            "Elle ne dit rien du plastique, des produits chimiques, des méduses ni de la clarté de l'eau. En hiver, personne ne fait de prélèvements. Il faut aussi être honnête sur un autre point : Chypre n'a que des plages de mer sur la liste, alors que d'autres pays ont aussi des lacs et des rivières, plus difficiles à garder propres. Si l'on ne compte que la mer, la Lituanie et la Slovénie ont elles aussi 100 %."
+          ]
+        },
+        {
+          "h": "Pourquoi l'eau est si claire",
+          "p": [
+            "Propre et claire, ce n'est pas la même chose. Dans une eau claire, il y a peu de choses en suspension, et ici cela s'explique par le manque de nourriture. La Méditerranée orientale est l'une des mers les plus pauvres en nutriments : il y pousse donc très peu de plancton. Au large, au sud-est de l'île, un disque blanc descendu au bout d'une corde reste visible en moyenne jusqu'à 37 mètres de profondeur.",
+            "Il n'y a pas non plus de grands fleuves, et en été il ne pleut presque pas : rien n'entraîne la terre vers la mer. Le long de la côte, le plancton se développe de novembre à avril. L'eau est donc la plus claire en été et en automne. Le sable pâle du fond fait le reste : c'est à lui que l'eau doit son turquoise."
+          ]
+        },
+        {
+          "h": "Ce que le chiffre cache",
+          "ul": [
+            "À Limassol, on a vu de la mousse et des taches brunes pendant les étés 2025 et 2026. La ville dit qu'un échantillon d'août 2026 était contaminé, l'État dit que ses analyses étaient bonnes, et la cause n'est toujours pas connue.",
+            "En août 2026, une panne à la station d'épuration de Moni, à l'est de Limassol, a laissé passer dans la mer de l'eau en partie traitée. Le taux de bactéries était élevé juste à côté. Cinq plages proches ont été contrôlées, et les résultats étaient bons.",
+            "En juin 2026, de petits morceaux de plastique ont couvert des plages autour de Paphos. Selon des chercheurs, la plus grande partie vient d'autres pays, portée par les courants.",
+            "Après une tempête, attendez deux jours, restez loin des embouchures de ruisseaux et des tuyaux, et ne vous baignez pas dans une eau brune."
+          ]
+        }
+      ],
+      "itemsH": "Dix plages où voir cette eau",
+      "itemsP": "Les dix ont toutes été classées excellentes pour 2025. Le texte sous chaque nom dit pourquoi l'eau y paraît claire.",
+      "items": {
+        "konnos": {
+          "k": "Entre Protaras et le cap Greco",
+          "p": [
+            "Une petite baie tout en bas des falaises, où les vagues entrent rarement. Du sable fin et une eau peu profonde, d'un vert clair qui passe au bleu à quelques pas du bord."
+          ],
+          "chips": [
+            "Pavillon bleu 2026",
+            "Mer calme"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "Un îlot devant la plage casse les vagues. Du sable au nord, des rochers et des poissons au sud."
+          ],
+          "chips": [
+            "Pavillon bleu 2026",
+            "Sable"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Du sable pâle sous un mètre d'eau donne le turquoise le plus vif de l'île. En été, à midi, des milliers de pieds le remuent : venez le matin."
+          ],
+          "chips": [
+            "Pavillon bleu 2026",
+            "Peu profond"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "Du sable au milieu, des rochers des deux côtés et environ 20 mètres de visibilité sous l'eau. C'est ici que l'on apprend le snorkeling et la plongée."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "kermia": {
+          "k": "Vers le cap Greco",
+          "p": [
+            "Une petite baie de sable avec des cuvettes rocheuses sur les bords, en grande partie devant un grand hôtel."
+          ],
+          "chips": [
+            "Pavillon bleu 2026",
+            "Sable"
+          ]
+        },
+        "governors": {
+          "k": "À l'est de Limassol",
+          "p": [
+            "Des dalles de craie blanche avancent dans la mer, et de là on regarde droit dans l'eau. C'est la plus proche des cinq plages contrôlées après l'accident de Moni, et elle était propre."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "pissouri": {
+          "k": "Entre Limassol et Paphos",
+          "p": [
+            "Du sable et de petits galets entre des falaises blanches. Les galets ne troublent pas l'eau comme le fait le sable."
+          ],
+          "chips": [
+            "Pavillon bleu 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Deux bras de calcaire protègent la baie des vagues. Du sable doux, une eau peu profonde et des sauveteurs en saison."
+          ],
+          "chips": [
+            "Pavillon bleu 2026",
+            "Mer calme"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, près du Cap St Georges",
+          "p": [
+            "Des galets et de la roche : il n'y a donc rien à remuer. L'eau devient vite profonde : c'est un endroit pour ceux qui nagent bien."
+          ],
+          "chips": [
+            "Pavillon bleu 2026",
+            "Profond"
+          ]
+        },
+        "aphrodite": {
+          "k": "Là où commence l'Akamas",
+          "p": [
+            "La dernière plage avant la côte sauvage : du sable, quelques galets, des rochers aux deux bouts et aucune ville derrière."
+          ],
+          "chips": [
+            "Tranquille"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Les lieux célèbres sans note",
+          "p": [
+            "Lara, Toxeftra, le Lagon bleu et les grottes marines du cap Greco ne figurent pas sur la liste officielle. Personne n'y fait de prélèvements, donc personne ne peut leur donner de note. Cela ne veut pas dire que l'eau y est sale : il n'y a simplement pas de chiffre. L'eau contrôlée la plus proche du Lagon bleu est à presque 5 km."
+          ]
+        },
+        {
+          "h": "Et le Pavillon bleu ?",
+          "p": [
+            "C'est autre chose. Une plage doit en faire la demande et, en plus d'une eau propre, il lui faut des sauveteurs, des toilettes, des poubelles et des informations sur place. En juillet 2026, le pavillon flottait sur 46 plages, contre 77 en 2023. Cette fois, Limassol ne l'a pas demandé. Une plage sans pavillon n'est pas une plage sale."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "L'eau aux grottes marines du cap Greco.",
+        "rocks": "La couleur de l'eau dépend du fond : la roche est sombre, le sable est pâle.",
+        "kayak": "Par mer calme, un kayak semble suspendu dans l'air."
+      },
+      "photosText": "La vidéo d'où viennent ces images : une journée calme au cap Greco.",
+      "posts": {
+        "DHaf5cxCnNl": "La mer au cap Greco, par @mynextgetaway, publié par @visitcyprus.cy"
+      },
+      "faq": [
+        {
+          "q": "Quel pays d'Europe a les eaux de baignade les plus propres ?",
+          "a": "Chypre, dans le rapport sur la saison 2025 : ses 123 eaux de baignade ont toutes été classées excellentes. La Grèce est deuxième avec 97,1 %."
+        },
+        {
+          "q": "Quelle plage de Chypre a l'eau la plus claire ?",
+          "a": "Il n'existe pas de mesure officielle de la clarté de l'eau. C'est dans les baies rocheuses et abritées qu'elle paraît la plus claire : Konnos, Green Bay, Kermia, Kafizis et le Lagon bleu."
+        },
+        {
+          "q": "La mer est-elle propre à Limassol ?",
+          "a": "Toutes ses plages officielles ont été classées excellentes pour 2025. Pendant les étés 2025 et 2026, il y a eu des plaintes à cause de mousse et de taches brunes, et leur cause n'est pas connue. Si l'eau a mauvaise mine, choisissez une autre plage ce jour-là."
+        },
+        {
+          "q": "Quand l'eau est-elle la plus claire ?",
+          "a": "En été et en automne, le matin, après quelques jours sans vent."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "A legtisztább víz",
+      "h1": "Cipruson a legtisztább a víz Európában?",
+      "seoTitle": "Európa legtisztább tengervize: Cipruson van?",
+      "desc": "Ciprus mind a 123 hivatalos strandja kiváló lett a legutóbbi uniós jelentésben. Mit jelent ez, miért ilyen átlátszó a tenger, hol fürödjön, és mi hiányzik.",
+      "kicker": "Mind a 123 vizsgált strand kiváló minősítést kapott, de van, amit ez nem árul el",
+      "lead": "A hivatalos mérce szerint igen. A legutóbbi európai jelentésben Ciprus mind a 123 fürdővize a legjobb minősítést kapta. Ez egyetlen más országnak sem sikerült. A minősítés azonban a baktériumokról szól, nem arról, hogy milyen kéknek látszik a víz. Ezért itt mindkét történetet elmondjuk, és mutatunk tíz helyet, ahol a saját szemével is megnézheti.",
+      "facts": [
+        {
+          "k": "Kiváló minősítés",
+          "v": "123 strandból 123, 2025-ös szezon"
+        },
+        {
+          "k": "A következők a táblázatban",
+          "v": "Görögország 97,1%, Bulgária 96,9%, Ausztria 96,5%"
+        },
+        {
+          "k": "Mit mérnek",
+          "v": "Kétféle baktériumot, májustól októberig"
+        },
+        {
+          "k": "Kék Zászló 2026-ban",
+          "v": "46 strand és 2 jachtkikötő"
+        },
+        {
+          "k": "A legátlátszóbb a víz",
+          "v": "Nyáron és ősszel"
+        }
+      ],
+      "body": [
+        {
+          "h": "Mit mond az európai jelentés",
+          "p": [
+            "Az Európai Környezetvédelmi Ügynökség minden júniusban közzéteszi az előző nyár eredményeit, több mint 22 000 strandról, tóról és folyóról. A 2026. június 16-i jelentés a 2025-ös szezonról szól. Az Európai Unióban a fürdővizek 85%-a kiváló. Cipruson 100%.",
+            "Ez nem egyetlen szerencsés év volt. Az utolsó nyolc szezonból hétben Cipruson volt a legmagasabb ez az arány a táblázatban. A kivétel 2021 volt: akkor nyolc strand éppen csak felkerült a listára, és még nem volt minősítése."
+          ]
+        },
+        {
+          "h": "Ciprus évről évre",
+          "dl": [
+            {
+              "t": "2018 és 2019",
+              "d": "99,1% kiváló"
+            },
+            {
+              "t": "2020",
+              "d": "100%"
+            },
+            {
+              "t": "2021",
+              "d": "93,3%, nyolc új strand még minősítés nélkül"
+            },
+            {
+              "t": "2022",
+              "d": "99,2%"
+            },
+            {
+              "t": "2023",
+              "d": "97,6%"
+            },
+            {
+              "t": "2024",
+              "d": "99,2%"
+            },
+            {
+              "t": "2025",
+              "d": "100%"
+            }
+          ]
+        },
+        {
+          "h": "Mit jelent a minősítés, és mit nem",
+          "p": [
+            "A szezon előtt és alatt mintát vesznek a vízből, és E. coli baktériumot meg enterokokkuszt keresnek benne: ezek a szennyvízzel kerülnek a tengerbe. A minősítést az utolsó négy szezon eredményeiből számolják ki. A kiváló azt jelenti, hogy fürdés után a legkisebb az esélye a gyomorrontásnak.",
+            "A műanyagról, a vegyszerekről, a medúzákról és arról, hogy átlátszó-e a víz, semmit sem mond. Télen senki sem vesz mintát. És az igazsághoz tartozik még valami: Ciprusról csak tengeri strandok vannak a listán, más országokból tavak és folyók is, ezeket pedig nehezebb tisztán tartani. Ha csak a tengert nézzük, Litvánia és Szlovénia is elérte a 100%-ot."
+          ]
+        },
+        {
+          "h": "Miért ilyen átlátszó a víz",
+          "p": [
+            "A tiszta és az átlátszó nem ugyanaz. Az átlátszó vízben kevés dolog lebeg, és itt ennek az éhség az oka. A Földközi-tenger keleti része tápanyagban az egyik legszegényebb tenger, ezért nagyon kevés plankton él benne. Innen délkeletre, a nyílt tengeren egy kötélen leengedett fehér korong átlagosan 37 méteres mélységig látszik.",
+            "Nagy folyók sincsenek, és nyáron alig esik eső, amely földet mosna a tengerbe. A part mentén novembertől áprilisig szaporodik a plankton, ezért nyáron és ősszel a legátlátszóbb a víz. A többit a világos homok teszi hozzá a tengerfenéken: ettől látszik türkizkéknek a víz."
+          ]
+        },
+        {
+          "h": "Amit a szám nem mutat meg",
+          "ul": [
+            "Limassolnál 2025 és 2026 nyarán hab és barna foltok jelentek meg a vízen. A város szerint egy 2026. augusztusi minta szennyezett volt, az állam szerint a saját vizsgálatai tiszta vizet mutattak, az okot pedig máig nem tudni.",
+            "2026 augusztusában a Limassoltól keletre fekvő Moni tisztítótelepén történt hiba miatt csak részben tisztított víz jutott a tengerbe. Közvetlenül mellette magas volt a baktériumszám. A közelben öt strandot vizsgáltak meg, és mindegyik rendben volt.",
+            "2026 júniusában apró műanyagdarabok lepték el a Páfosz környéki strandokat. A kutatók szerint a nagy részüket más országokból hozzák ide az áramlatok.",
+            "Vihar után várjon két napot, kerülje a patakok és csövek torkolatát, és ne fürödjön barna vízben."
+          ]
+        }
+      ],
+      "itemsH": "Tíz strand, ahol megnézheti",
+      "itemsP": "A 2025-ös szezonra mind a tíz kiváló minősítést kapott. A név alatti szöveg elmondja, mitől látszik ott átlátszónak a víz.",
+      "items": {
+        "konnos": {
+          "k": "Protaras és Cape Greko között",
+          "p": [
+            "Kis öböl mélyen a sziklafalak alatt, ezért ritkán jutnak be a hullámok. Finom homok és sekély, világoszöld víz, amely néhány lépéssel beljebb kékre vált."
+          ],
+          "chips": [
+            "Kék Zászló 2026",
+            "Nyugodt víz"
+          ]
+        },
+        "fig-tree": {
+          "k": "Protaras",
+          "p": [
+            "A strand előtti szigetecske megtöri a hullámokat. Északon homok van, délen sziklák, köztük halakkal."
+          ],
+          "chips": [
+            "Kék Zászló 2026",
+            "Homok"
+          ]
+        },
+        "nissi": {
+          "k": "Ayia Napa",
+          "p": [
+            "Világos homok egyméternyi víz alatt: ettől itt a legragyogóbb a türkiz az egész szigeten. Nyáron délben több ezer láb kavarja fel, ezért reggel jöjjön."
+          ],
+          "chips": [
+            "Kék Zászló 2026",
+            "Sekély"
+          ]
+        },
+        "green-bay": {
+          "k": "Protaras",
+          "p": [
+            "Középen homok, kétoldalt sziklák, és körülbelül 20 méterre ellátni a víz alatt. Itt szoktak sznorkelezni és búvárkodni tanulni."
+          ],
+          "chips": [
+            "Sznorkelezés"
+          ]
+        },
+        "kermia": {
+          "k": "Cape Greko felé",
+          "p": [
+            "Kis homokos öböl, a szélein sziklamedencékkel, nagyrészt egy nagy szálloda előtt."
+          ],
+          "chips": [
+            "Kék Zászló 2026",
+            "Homok"
+          ]
+        },
+        "governors": {
+          "k": "Limassoltól keletre",
+          "p": [
+            "Fehér krétapadok nyúlnak a tengerbe, és róluk egyenesen a mélybe látni. A Moni melletti üzemzavar után megvizsgált öt strand közül ez van a legközelebb, és tiszta volt."
+          ],
+          "chips": [
+            "Sznorkelezés"
+          ]
+        },
+        "pissouri": {
+          "k": "Limassol és Páfosz között",
+          "p": [
+            "Homok és apró kavics fehér sziklafalak között. A kavics nem zavarosítja meg úgy a vizet, mint a homok."
+          ],
+          "chips": [
+            "Kék Zászló 2026"
+          ]
+        },
+        "coral-bay": {
+          "k": "Peyia",
+          "p": [
+            "Két mészkőnyelv öleli körül az öblöt, ezért nyugodt a víz. Puha homok, sekély tenger, szezonban vízimentők."
+          ],
+          "chips": [
+            "Kék Zászló 2026",
+            "Nyugodt víz"
+          ]
+        },
+        "kafizis": {
+          "k": "Peyia, a Cap St Georges mellett",
+          "p": [
+            "Kavics és szikla, így nincs, ami felkavarodjon. Gyorsan mélyül, ezért annak való, aki jól úszik."
+          ],
+          "chips": [
+            "Kék Zászló 2026",
+            "Mély víz"
+          ]
+        },
+        "aphrodite": {
+          "k": "Ahol az Akamas kezdődik",
+          "p": [
+            "Az utolsó strand a vad part előtt: homok, egy kevés kavics, a két végén sziklák, mögötte pedig nincs város."
+          ],
+          "chips": [
+            "Csendes"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Híres helyek minősítés nélkül",
+          "p": [
+            "A Lara, a Toxeftra, a Kék-lagúna és Cape Greko tengeri barlangjai nincsenek rajta a hivatalos listán. Ott senki sem vesz mintát, így minősítést sem adhat senki. Ettől még nem piszkosak: csak annyit jelent, hogy nincs róluk adat. A Kék-lagúnához legközelebbi vizsgált víz csaknem 5 km-re van."
+          ]
+        },
+        {
+          "h": "És a Kék Zászló?",
+          "p": [
+            "Az más. A strandnak pályáznia kell rá, és a tiszta vízen kívül vízimentő, mosdó, szemetes és tájékoztatás is kell hozzá. 2026 júliusában 46 strandon lengett a zászló, 2023-ban még 77-en. Limassol ezúttal nem pályázott. Attól, hogy egy strandon nincs zászló, még nem piszkos."
+          ]
+        }
+      ],
+      "figs": {
+        "caves": "A víz Cape Greko tengeri barlangjainál.",
+        "rocks": "A víz színe a fenéktől függ: a szikla sötét, a homok világos.",
+        "kayak": "Szélcsendes napon a kajak mintha a levegőben lebegne."
+      },
+      "photosText": "A videó, amelyből ezek a képek származnak: egy szélcsendes nap Cape Grekónál.",
+      "posts": {
+        "DHaf5cxCnNl": "A tenger Cape Grekónál, @mynextgetaway felvétele, @visitcyprus.cy bejegyzése"
+      },
+      "faq": [
+        {
+          "q": "Melyik országban a legtisztább a fürdővíz Európában?",
+          "a": "A 2025-ös szezonról szóló jelentés szerint Cipruson: mind a 123 fürdővize kiváló minősítést kapott. Görögország lett a második 97,1%-kal."
+        },
+        {
+          "q": "Melyik ciprusi strandon a legátlátszóbb a víz?",
+          "a": "Az átlátszóságot hivatalosan nem mérik. A sziklás és védett öblökben látszik a legátlátszóbbnak: ilyen a Konnos, a Green Bay, a Kermia, a Kafizis és a Kék-lagúna."
+        },
+        {
+          "q": "Tiszta a tenger Limassolban?",
+          "a": "A 2025-ös szezonra minden hivatalos strandja kiváló minősítést kapott. 2025 és 2026 nyarán habra és barna foltokra panaszkodtak, és ezek okát nem tudni. Ha rosszul néz ki a víz, aznap válasszon másik strandot."
+        },
+        {
+          "q": "Mikor a legátlátszóbb a víz?",
+          "a": "Nyáron és ősszel, reggel, néhány szélcsendes nap után."
+        }
+      ]
+    }
+  }
+}

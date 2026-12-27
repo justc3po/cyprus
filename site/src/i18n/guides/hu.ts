@@ -30,6 +30,7 @@ export const guidesHu = {
     sourcesNote: "A szöveg a miénk. Az adatok ezekből a forrásokból származnak:",
     checked: (d: S) => `Az adatok ellenőrizve: ${d}`,
     photoBy: (a: S) => `Címkép: ${a}, Instagram`,
+    figBy: (a: S) => `Fotó: ${a} az Instagramon`,
     moreH: "További útmutatók",
     linkH: "Bővebben",
   },

@@ -36,6 +36,7 @@ export const guidesPl = {
     sourcesNote: "Tekst jest nasz. Fakty pochodzą z tych źródeł:",
     checked: (d: S) => `Fakty sprawdzone: ${d}`,
     photoBy: (a: S) => `Zdjęcie tytułowe: ${a} na Instagramie`,
+    figBy: (a: S) => `Zdjęcie: ${a} na Instagramie`,
     moreH: "Więcej przewodników",
     linkH: "Czytaj także",
   },

@@ -23,6 +23,8 @@ export interface Item {
   cover?: [string, string, string];
 }
 export interface Source { kind: "own" | "official" | "map" | "site" | "guide" | "news" | "listing" | "review" | "instagram"; name: string; url: string; date?: string }
+/** a picture inside the text (components/Figs.astro): shown after section number `after`; the caption is in the text */
+export interface Fig { id: string; file: string; after: number; by: string; page: string }
 export interface Guide {
   slug: string;
   /** the section it belongs to: its front page links to the guide */
@@ -35,6 +37,7 @@ export interface Guide {
   items: Item[];
   /** more pages of ours about the same area, listed after the text */
   links?: Ref[];
+  figs?: Fig[];
   posts: IgPost[];
   sources: Source[];
   /** first published, last checked */

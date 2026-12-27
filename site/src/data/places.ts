@@ -24,6 +24,8 @@ export interface Spot {
   /** the place's own website, or its Facebook page when it has none: the website button (components/SiteBtn.astro) */
   site?: string;
   fb?: string;
+  /** an "Instagram place" that the guide to photo spots does not name (lib/places.ts adds the ones it does) */
+  insta?: true;
   /** taken from @uniquecyprus_, an account the site owner picked places from (round 2) */
   uc?: true;
 }
@@ -77,13 +79,21 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "edro-iii-shipwreck", region: "paphos", types: ["nature"], lat: 34.87306, lng: 32.33932, fee: "free", gmaps: "13309592639108137967",
+    id: "edro-iii-shipwreck", region: "paphos", types: ["nature"], lat: 34.87306, lng: 32.33932, fee: "free", gmaps: "13309592639108137967", insta: true,
     posts: [ig("DcYyexcMhmd", "theislanderstories", "2026-08-23", true)],
     sources: [
       { name: "Wikipedia: Edro III", url: "https://en.wikipedia.org/wiki/EDRO_III" },
       { name: "Cyprus Mail: Paphos tops list of world's best sunrise and sunset destinations", url: "https://cyprus-mail.com/2026/07/23/paphos-tops-list-of-worlds-best-sunrise-and-sunset-destinations" },
       { name: "Pafos Buses: line 616B", url: "https://www.pafosbuses.com/pafos-city-suburbs-routes-1/616b" },
       { name: "OpenStreetMap: the ship and the path", url: "https://www.openstreetmap.org/way/471488134" },
+    ],
+  },
+  {
+    id: "oniro-peyia", region: "paphos", types: ["food"], lat: 34.87347, lng: 32.34178, fee: null, link: { kind: "food", path: "paphos/oniro-by-the-sea" }, gmaps: "9939801165652154210", site: "https://www.oniro.cy", insta: true,
+    posts: [ig("DaX9EIcNzCL", "thegingerwanderlust", "2026-07-04", true)],
+    sources: [
+      { name: "Cyprus Mail: Paphos favourite back to the good old days", url: "https://cyprus-mail.com/2026/05/08/restaurant-review-paphos-favourite-back-to-the-good-old-days" },
+      { name: "Oniro by the Sea: official site", url: "https://www.oniro.cy" },
     ],
   },
   {
@@ -172,7 +182,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kourion", region: "limassol", types: ["history"], lat: 34.66418, lng: 32.88799, fee: 4.5,
-    posts: [ig("DTsNRJviApL", "uniquecyprus_", "2026-01-19", true)],
+    posts: [ig("C3ipfI-N-Uw", "gp.hermes", "2024-02-19", true), ig("DTsNRJviApL", "uniquecyprus_", "2026-01-19", true)],
     sources: [
       { name: "Wikipedia — Kourion", url: "https://en.wikipedia.org/wiki/Kourion" },
       { name: "Visit Cyprus — Kourion Archaeological Site", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/" },
@@ -189,7 +199,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "cape-aspro-pissouri", region: "limassol", types: ["nature", "beach"], lat: 34.64156, lng: 32.71663, fee: "free",
-    posts: [ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
+    posts: [ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
     sources: [
       { name: "Visit Cyprus — Pissouri Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pissouri-beach-blue-flag/" },
       { name: "Visit Cyprus — Pissouri village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pissouri-village-2/" },
@@ -215,8 +225,25 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "agora-hotel-lefkara", region: "larnaca", types: ["stay", "food"], lat: 34.8666, lng: 33.30703, fee: null, gmaps: "2466179010646731865", site: "https://www.theagorahotel.com/",
+    posts: [ig("DQgW8ClCsOJ", "wanderlust.nl", "2025-11-01", true)],
+    sources: [
+      { name: "The Agora Hotel: official site", url: "https://www.theagorahotel.com/" },
+      { name: "CBN: the Lefkara landmark that has come back to life", url: "https://www.cbn.com.cy/article/112919/the-agora-hotel-the-lefkara-landmark-that-has-come-back-to-life-pics" },
+      { name: "Michelin Guide: The Agora Hotel", url: "https://guide.michelin.com/en/hotels-stays/pano-lefkara/the-agora-hotel-13555" },
+    ],
+  },
+  {
+    id: "radisson-blu-larnaca", region: "larnaca", types: ["stay"], lat: 34.93161, lng: 33.63699, fee: null, gmaps: "12397379588922134886", site: "https://www.radissonhotels.com/en-us/hotels/radisson-blu-larnaca",
+    posts: [{ ...ig("CzYYsurNiOF", "skybarlarnaca", "2023-11-08", true), own: true }],
+    sources: [
+      { name: "BIG SEE: Radisson Blu Hotel, Larnaca", url: "https://bigsee.eu/?p=26017" },
+      { name: "100% Hotel Design Awards: Radisson Blu Larnaca", url: "https://www.hotelshow.gr/en/design-awards/participation/169" },
+    ],
+  },
+  {
     id: "larnaca-salt-lake", region: "larnaca", types: ["nature", "history"], lat: 34.89498, lng: 33.62279, fee: "free",
-    posts: [ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true)],
+    posts: [ig("DZ7g-yTIhUm", "thegingerwanderlust", "2026-06-23", true), ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true)],
     sources: [
       { name: "Wikipedia — Larnaca Salt Lake", url: "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake" },
       { name: "Wikipedia — Hala Sultan Tekke", url: "https://en.wikipedia.org/wiki/Hala_Sultan_Tekke" },
@@ -234,6 +261,15 @@ export const SPOTS: Spot[] = [
       { name: "Visit Cyprus — The Medieval Walls of Lefkosia", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/the-medieval-walls-of-lefkosia-nicosia/" },
       { name: "Visit Cyprus — Laïki Geitonia", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/laiki-geitonia-traditional-neighbourhood/" },
       { name: "Visit Cyprus — Famagusta Gate", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/" },
+    ],
+  },
+  {
+    id: "amyth-nicosia", region: "nicosia", types: ["stay", "food"], lat: 35.17204, lng: 33.36737, fee: null, gmaps: "18205684738552844030", site: "https://www.amythhotels.com/nicosia",
+    posts: [ig("DJ9g6IrtHl2", "myfoodcase_cy", "2025-05-22", true)],
+    sources: [
+      { name: "Amyth of Nicosia: official site", url: "https://www.amythhotels.com/nicosia" },
+      { name: "Cyprus Mail: A hotel gem in the heart of historic Nicosia", url: "https://cyprus-mail.com/2025/03/30/a-hotel-gem-in-the-heart-of-historic-nicosia" },
+      { name: "Michelin Guide: hotels in Cyprus", url: "https://guide.michelin.com/en/hotels-stays/cyprus" },
     ],
   },
   {
@@ -267,6 +303,14 @@ export const SPOTS: Spot[] = [
       { name: "Cyprus Mail: Tourist dies from fall at Ayia Napa sea caves", url: "https://cyprus-mail.com/2023/04/30/tourist-dies-from-fall-at-ayia-napa-sea-caves" },
       { name: "OpenStreetMap: Love Bridge", url: "https://www.openstreetmap.org/node/6605072225" },
       { name: "OpenStreetMap: Kamara tou Koraka", url: "https://www.openstreetmap.org/node/4821054104" },
+    ],
+  },
+  {
+    id: "aya-resort", region: "ayia-napa", types: ["stay"], lat: 34.99183, lng: 33.95084, fee: null, gmaps: "12021332631473417765", site: "https://aya-resort.com/",
+    posts: [{ ...ig("DXd-cRwk52J", "aya.resort.cyprus", "2026-04-23", false), own: true }],
+    sources: [
+      { name: "Ayã Resort: official site", url: "https://aya-resort.com/" },
+      { name: "Sleeper: Ayã Resort", url: "https://www.sleepermagazine.com/stories/projects/cyprus-to-welcome-aya-resort-in-2026/" },
     ],
   },
   {
@@ -362,6 +406,15 @@ export const SPOTS: Spot[] = [
       { name: "Tala Community News: Episkopi rock regeneration", url: "https://talanews.blogspot.com/2023/07/paphos-episkopi-rock-regeneration-now.html" },
       { name: "Cyprus Mail: Study Cyprus as it was formed", url: "https://cyprus-mail.com/2023/08/24/study-cyprus-as-it-was-formed/" },
       { name: "OpenStreetMap: the rock, car park and paths", url: "https://www.openstreetmap.org/way/24984254" },
+    ],
+  },
+  {
+    id: "m-boutique-paphos", region: "paphos", types: ["stay"], lat: 34.7565, lng: 32.4145, fee: null, gmaps: "15056438166273082540", site: "https://m-boutiquehotel.com/",
+    posts: [{ ...ig("DfRebafSb2g", "mboutiquehotel", "2026-11-03", true), own: true }],
+    sources: [
+      { name: "M Boutique Hotel: official site", url: "https://m-boutiquehotel.com/" },
+      { name: "DOM Live: results of the State Architecture Award 2025", url: "https://dom.com.cy/en/live/digest/cyprus-summed-up-the-results-of-the-state-architectural-award-2025" },
+      { name: "Share Architects: M Boutique Hotel", url: "https://awards.share-architects.com/projects/m-boutique-hotel" },
     ],
   },
   {
@@ -582,6 +635,19 @@ export const SPOTS: Spot[] = [
     sources: [
       { name: "amarahotel.com — leisure and pools", url: "https://www.amarahotel.com/leisure/" },
       { name: "amarahotel.com — contact us", url: "https://www.amarahotel.com/contact-us/" },
+    ],
+  },
+  {
+    id: "euphoria-art-land", region: "limassol", types: ["stay"], lat: 34.72571, lng: 33.18951, fee: null, gmaps: "3513780850476700401", fb: "https://www.facebook.com/euphoriartland/", insta: true,
+    posts: [ig("CrgokDaNxcv", "anthimosmav", "2023-04-26", true), ig("C759ZJYtlsC", "pixels_above", "2024-06-07", true), { ...ig("Bpr_zOnFGkS", "euphoriaartland", "2018-11-02", false), own: true }],
+    sources: [
+      { name: "Cyprus Mail: Euphoria Art Land explodes onto the landscape", url: "https://archive.cyprus-mail.com/2018/05/20/euphoria-art-land-explodes-onto-the-landscape/" },
+      { name: "Welcome Magazine: a wonderland built for a good cause", url: "https://www.welcomemagazinecy.com/welcome-magazine/2018/10/01/euphoria-art-land-a-wonderland-built-for-a-good-cause" },
+      { name: "Limassol Chamber of Commerce: Euphoria Art Land", url: "https://www.limassolchamber.eu/En/articles/899/2019/05/09/Euphoria-Art-Land--A-new--one-of-a-kind-place-created" },
+      { name: "Airbnb: the Blue House", url: "https://www.airbnb.com/rooms/24998772" },
+      { name: "Airbnb: the Color House", url: "https://www.airbnb.com/rooms/25026048" },
+      { name: "Airbnb: the Earth House", url: "https://www.airbnb.com/rooms/25023847" },
+      { name: "OpenStreetMap: the property", url: "https://www.openstreetmap.org/way/772939787" },
     ],
   },
   {
@@ -871,7 +937,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "agios-sozomenos", region: "nicosia", types: ["history", "church"], lat: 35.06526, lng: 33.4384, fee: "free", uc: true,
-    posts: [ig("CKuJx_fnHMF", "uniquecyprus_", "2021-01-31", false)],
+    posts: [ig("DXPM8uAjbnX", "cypruslikealocal", "2026-04-17", true), ig("CKuJx_fnHMF", "uniquecyprus_", "2021-01-31", false)],
     sources: [
       { name: "Wikipedia — Agios Sozomenos", url: "https://en.wikipedia.org/wiki/Agios_Sozomenos" },
       { name: "Cyprus Island — Agios Mamas Church, Agios Sozomenos", url: "https://www.cyprusisland.net/cyprus-churches/agios-mamas-church-agios-sozomenos-village" },
@@ -968,8 +1034,8 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true,
-    posts: [ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
+    id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true, insta: true,
+    posts: [ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
     sources: [
       { name: "MUSAN — official site, FAQ", url: "https://musan.com.cy/faq/" },
       { name: "MUSAN — Snorkelling & freediving", url: "https://musan.com.cy/snorkeling-freediving/" },

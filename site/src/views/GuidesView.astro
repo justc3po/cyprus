@@ -12,6 +12,7 @@ import SiteBtn from "../components/SiteBtn.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import GuideBlock from "../components/GuideBlock.astro";
+import Figs from "../components/Figs.astro";
 import { T, fmt, BASE, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgLd } from "../lib/seo";
 import { coverOf, pickArts, sectionPic } from "../lib/covers";
@@ -57,7 +58,7 @@ const others = GUIDES.filter((q) => q !== g);
   {g && x ? <>
     {items.some((q) => !q.t.cover) && <Arts only={items.flatMap((q, n) => (q.t.cover ? [] : [arts[n]]))} />}
     <div class="grid2 bk">
-      <article class="card pad prose">{x.body.map((b) => <GuideBlock b={b} />)}</article>
+      <article class="card pad prose">{x.body.map((b, i) => <><GuideBlock b={b} /><Figs figs={g.figs} after={i} captions={x.figs} credit={u.figBy} /></>)}</article>
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.inShort}</h2>
         <dl>{x.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v}</dd></div>)}</dl>
@@ -103,7 +104,7 @@ const others = GUIDES.filter((q) => q !== g);
       </div>
     </section>}
 
-    {x.after.length > 0 && <article class="card pad prose">{x.after.map((b) => <GuideBlock b={b} />)}
+    {x.after.length > 0 && <article class="card pad prose">{x.after.map((b, i) => <><GuideBlock b={b} /><Figs figs={g.figs} after={x.body.length + i} captions={x.figs} credit={u.figBy} /></>)}
       {links.length > 0 && <p class="gmore"><span class="meta">{u.onSite}</span> {links.map((m, k) => <>{k > 0 && " · "}<a href={m.href}>{m.name}</a></>)}</p>}
     </article>}
 

@@ -1,0 +1,2810 @@
+{
+  "slug": "design-hotels",
+  "section": "places",
+  "tone": "terra",
+  "art": [
+    "stones",
+    "village"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "aya-resort"
+  ],
+  "items": [
+    {
+      "id": "aya",
+      "name": "Ayã Resort",
+      "ref": {
+        "kind": "place",
+        "path": "aya-resort"
+      }
+    },
+    {
+      "id": "minthis",
+      "name": "Minthis",
+      "ref": {
+        "kind": "dp",
+        "path": "minthis"
+      },
+      "more": [
+        {
+          "kind": "golf",
+          "path": "minthis-golf-club"
+        },
+        {
+          "kind": "spa",
+          "path": "paphos/minthis-spa"
+        }
+      ]
+    },
+    {
+      "id": "amyth",
+      "name": "Amyth of Nicosia",
+      "ref": {
+        "kind": "place",
+        "path": "amyth-nicosia"
+      }
+    },
+    {
+      "id": "amara",
+      "name": "Amara",
+      "ref": {
+        "kind": "dp",
+        "path": "amara"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "limassol/amara-spa"
+        }
+      ]
+    },
+    {
+      "id": "cap-st-georges",
+      "name": "Cap St Georges",
+      "ref": {
+        "kind": "dp",
+        "path": "cap-st-georges"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "paphos/cleopatra-spa"
+        },
+        {
+          "kind": "food",
+          "path": "paphos/phos"
+        }
+      ]
+    },
+    {
+      "id": "m-boutique",
+      "name": "M Boutique Hotel",
+      "ref": {
+        "kind": "place",
+        "path": "m-boutique-paphos"
+      }
+    },
+    {
+      "id": "agora",
+      "name": "The Agora Hotel",
+      "ref": {
+        "kind": "place",
+        "path": "agora-hotel-lefkara"
+      },
+      "more": [
+        {
+          "kind": "place",
+          "path": "lefkara"
+        }
+      ]
+    },
+    {
+      "id": "radisson",
+      "name": "Radisson Blu, Larnaca",
+      "ref": {
+        "kind": "place",
+        "path": "radisson-blu-larnaca"
+      }
+    },
+    {
+      "id": "almyra",
+      "name": "Almyra",
+      "ref": {
+        "kind": "dp",
+        "path": "almyra"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "paphos/almyra-spa"
+        }
+      ]
+    },
+    {
+      "id": "casale",
+      "name": "Casale Panayiotis",
+      "ref": {
+        "kind": "place",
+        "path": "casale-panayiotis"
+      },
+      "more": [
+        {
+          "kind": "food",
+          "path": "troodos/byzantino-casale-panayiotis"
+        },
+        {
+          "kind": "spa",
+          "path": "troodos/myrianthousa-spa"
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "DePVwFTDT2T",
+      "by": "sky.interiors.cyprus",
+      "date": "2026-10-08",
+      "own": false,
+      "reel": false
+    }
+  ],
+  "sources": [
+    {
+      "kind": "instagram",
+      "name": "SKY Interiors: five hotels in Cyprus",
+      "url": "https://www.instagram.com/p/DePVwFTDT2T/",
+      "date": "2026-10-08"
+    },
+    {
+      "kind": "news",
+      "name": "Sleeper: Ayã Resort",
+      "url": "https://www.sleepermagazine.com/stories/projects/cyprus-to-welcome-aya-resort-in-2026/"
+    },
+    {
+      "kind": "guide",
+      "name": "Woods Bagot: Minthis",
+      "url": "https://www.woodsbagot.com/projects/minthis/"
+    },
+    {
+      "kind": "guide",
+      "name": "ArchDaily: Minthis Resort Development",
+      "url": "https://www.archdaily.com/1009606/minthis-resort-development-woods-bagot"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: a hotel gem in the heart of historic Nicosia",
+      "url": "https://cyprus-mail.com/2025/03/30/a-hotel-gem-in-the-heart-of-historic-nicosia",
+      "date": "2025-03-30"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Amara, own the horizon",
+      "url": "https://cyprus-mail.com/2021/04/24/amara-own-the-horizon",
+      "date": "2021-04-24"
+    },
+    {
+      "kind": "own",
+      "name": "Cap St Georges: official site",
+      "url": "https://www.capstgeorges.com/"
+    },
+    {
+      "kind": "news",
+      "name": "DOM Live: results of the State Architecture Award 2025",
+      "url": "https://dom.com.cy/en/live/digest/cyprus-summed-up-the-results-of-the-state-architectural-award-2025"
+    },
+    {
+      "kind": "guide",
+      "name": "LIV Hospitality Design Awards: M Boutique Hotel",
+      "url": "https://livawards.com/winner/liv/2025/1711/0/"
+    },
+    {
+      "kind": "news",
+      "name": "Sleeper: The Agora Hotel",
+      "url": "https://www.sleepermagazine.com/?p=94397",
+      "date": "2024-08-29"
+    },
+    {
+      "kind": "news",
+      "name": "CBN: the Lefkara landmark that has come back to life",
+      "url": "https://www.cbn.com.cy/article/112919/the-agora-hotel-the-lefkara-landmark-that-has-come-back-to-life-pics",
+      "date": "2023-07-30"
+    },
+    {
+      "kind": "guide",
+      "name": "BIG SEE: Radisson Blu Hotel, Larnaca",
+      "url": "https://bigsee.eu/?p=26017"
+    },
+    {
+      "kind": "own",
+      "name": "Almyra: meet the designer",
+      "url": "https://almyra.com/news-press/meet-the-designer"
+    },
+    {
+      "kind": "guide",
+      "name": "Inntravel: more than a hotel, Casale Panayiotis",
+      "url": "https://www.inntravel.co.uk/slow/explore/september-2019/more-than-a-hotel",
+      "date": "2019-09-05"
+    },
+    {
+      "kind": "guide",
+      "name": "Michelin Guide: hotels in Cyprus",
+      "url": "https://guide.michelin.com/en/hotels-stays/cyprus"
+    }
+  ],
+  "date": "2026-12-27",
+  "checked": "2026-12-27",
+  "text": {
+    "en": {
+      "crumb": "Design hotels",
+      "h1": "Hotels in Cyprus worth seeing for their architecture",
+      "seoTitle": "Design hotels in Cyprus: 10 with real architecture",
+      "desc": "Ten hotels in Cyprus that stand out for architecture and interiors: who designed them, what is special, which won awards, and how to get in without staying.",
+      "kicker": "Ten hotels, their architects, and how to look inside without a room",
+      "lead": "Most seaside hotels in Cyprus look alike. These ten do not. Some are new buildings by well-known studios, others are an old market, a mansion or half a village given a second life. The list began with a post by a Limassol interior studio, SKY Interiors, with five hotels. We checked their architects and added five more that have awards or a good story.",
+      "facts": [
+        {
+          "k": "Newest",
+          "v": "Ayã Resort and Amyth of Nicosia, both 2025"
+        },
+        {
+          "k": "State Architecture Award",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Michelin Key",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Smallest",
+          "v": "Amyth of Nicosia, 10 rooms"
+        },
+        {
+          "k": "Adults only",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "New walls",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges and Radisson Blu were built from nothing. Each has one clear idea. Ayã is a white village with water between the houses. At Minthis low houses of local stone follow the hill, so from afar you hardly see them. Amara and Cap St Georges turn everything towards the sea. Radisson Blu stands over the port as two thin towers."
+          ]
+        },
+        {
+          "h": "Old walls, new life",
+          "p": [
+            "The other five began with something that was already there. Amyth is a town mansion that stood empty for 25 years. The Agora was a village market, Casale Panayiotis is seven village houses. M Boutique and Almyra are seaside hotels of the last century, and their architects kept the old frame instead of pulling it down."
+          ]
+        }
+      ],
+      "itemsH": "Ten hotels, new and old",
+      "itemsP": "The first five come from the post, the other five are our additions.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 suites, 2025",
+          "p": [
+            "Architects: MITA & Associates from Ayia Napa. Interiors: AT Design Studio. White rounded walls, three tall arches at the entrance, rough stone, linen and wood, with a touch of Indonesia. The hotel is not on the beach, and it says itself that you do not need the sea view."
+          ],
+          "chips": [
+            "Adults only",
+            "Pool day pass in summer"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, above Paphos. 50 suites and villas, 2023",
+          "p": [
+            "Woods Bagot of London designed all of it, from the master plan to the chairs, together with the local architect Antreas Ioannou. Yellow limestone, dark wood and courtyards like those in the mountain villages. More than 70,000 trees and bushes were planted around the houses. A finalist of ArchDaily's Building of the Year."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Old town of Nicosia. 10 rooms, 2025",
+          "p": [
+            "A mansion of the 1920s, brought back by the architect Eraclis Papachristou, with interiors by Maria Neophytou. The painted ceilings were restored by hand. The blue shutters, the stone frames and the arches of the courtyard are the best of it, and you can see them over lunch."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Restaurant for everyone"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 rooms, 2019",
+          "p": [
+            "The building is by SB Architects, the interiors by Rockwell Group and Wilson Associates. Plain stone blocks, open courtyards, old olive trees and wooden screens. During the digging workers found an ancient wall and a well, and both are now part of the spa."
+          ],
+          "chips": [
+            "Michelin Key",
+            "All rooms face the sea"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 rooms, 2022",
+          "p": [
+            "Low wings of stone and glass that step down towards the sea, with olive trees between them and a tall glass lobby. We did not find who designed the hotel: it does not name its architect. The project won an International Property Award before it opened."
+          ],
+          "chips": [
+            "Architect not named",
+            "All rooms face the sea"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. 77 rooms, 2024",
+          "p": [
+            "The Daphne Hotel stood here from 1977. The architect Andreas Vardas kept its two wings and the round staircases and joined them with a new building of raw concrete and warm wood. In 2025 it won the State Architecture Award."
+          ],
+          "chips": [
+            "Adults only",
+            "State award 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 rooms, 2022",
+          "p": [
+            "The village market of the 1920s had fallen in, so almost all of it is new, except the front gate. The co-owner Emilie Green Novél designed the interiors: striped sunbeds, green terrazzo, oak floors and prints that recall the chickens and donkeys once sold here."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Adults only"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaca. 106 rooms, 2018",
+          "p": [
+            "Panayides Spinazzola Architects put two separate towers, 16 and 12 floors high, on one base and gave the forgotten streets behind the port a landmark. Two BIG SEE awards in 2019."
+          ],
+          "chips": [
+            "City hotel",
+            "Two design awards"
+          ]
+        },
+        "almyra": {
+          "k": "Paphos, on the seafront. Around 190 rooms",
+          "p": [
+            "A hotel of the early 1970s, stripped to white and simple lines in 2003 by the French designer Joëlle Pléot, who came back to redo the rooms in 2020. White sails over the pool and nothing extra."
+          ],
+          "chips": [
+            "Open all year",
+            "Day pass"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 rooms",
+          "p": [
+            "Here the hotel is the village: rooms in seven old houses, with cafés and a spa in between. John Papadouris, an engineer born in the village, restored them in stone and wood together with the Department of Antiquities. A lift joins the sulphur springs with the upper street."
+          ],
+          "chips": [
+            "Mountain village",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "All ten side by side",
+        "note": "Winter 2026/27, as far as we could confirm by the end of December 2026. Prices change every day, so we do not give them.",
+        "cols": [
+          "Hotel",
+          "Architect",
+          "For adults only",
+          "Open this winter",
+          "Without a room"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Yes",
+            "Not confirmed",
+            "Pool day pass in summer, restaurant"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "No",
+            "Not confirmed",
+            "Golf, spa day, restaurant"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Not stated",
+            "No closing dates found",
+            "Restaurant"
+          ],
+          "amara": [
+            "SB Architects",
+            "No",
+            "Yes",
+            "Restaurants, day pass, spa"
+          ],
+          "cap-st-georges": [
+            "Not named",
+            "No",
+            "Yes",
+            "Restaurants, spa treatments"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Yes",
+            "Yes",
+            "Restaurant, roof bar, spa"
+          ],
+          "agora": [
+            "Not named",
+            "Yes",
+            "Yes",
+            "Restaurant, bar, pool day"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "No",
+            "Yes, festive programme",
+            "Bar and restaurant"
+          ],
+          "almyra": [
+            "Sources disagree",
+            "No",
+            "Yes",
+            "Day pass"
+          ],
+          "casale": [
+            "Not named",
+            "No",
+            "Yes",
+            "Restaurants, spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "How to look inside without booking a room",
+          "p": [
+            "The simplest way is lunch or a coffee: all ten have a restaurant or a bar. Some also sell a day by the pool or in the spa; prices for the bigger hotels are on our day pass pages. Call a day ahead, and ask before you take pictures of other guests' tables."
+          ]
+        },
+        {
+          "h": "Hotels that did not fit",
+          "p": [
+            "MAP Boutique Hotel in Nicosia, with its screen of aluminium bars, and Heart Hotel, a restored mansion in Limassol, were close. If you know a building that should be here, write to us."
+          ]
+        }
+      ],
+      "photosText": "The post by SKY Interiors with the first five hotels.",
+      "posts": {
+        "DePVwFTDT2T": "Five hotels chosen by @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Which hotel in Cyprus won an architecture award?",
+          "a": "M Boutique Hotel in Paphos won the State Architecture Award in 2025. Radisson Blu in Larnaca has two BIG SEE awards of 2019, and Minthis was a finalist of ArchDaily's Building of the Year."
+        },
+        {
+          "q": "Are there design hotels in old buildings?",
+          "a": "Yes: Amyth of Nicosia in a mansion of the 1920s, Casale Panayiotis in seven village houses, and The Agora on the site of an old market in Lefkara."
+        },
+        {
+          "q": "Can I visit these hotels without staying?",
+          "a": "Yes, for a meal or a drink, and in some of them for a day by the pool or in the spa. Book ahead."
+        },
+        {
+          "q": "Which are for adults only?",
+          "a": "Ayã Resort, M Boutique Hotel and The Agora."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Дизайн-отели",
+      "h1": "Отели Кипра, которые стоит увидеть ради архитектуры",
+      "seoTitle": "Дизайн-отели Кипра: 10 мест с настоящей архитектурой",
+      "desc": "Десять отелей Кипра, которые выделяются архитектурой и интерьерами: кто их проектировал, что в них особенного, у кого есть награды и как зайти без номера.",
+      "kicker": "Десять отелей, их архитекторы и как заглянуть внутрь, не снимая номер",
+      "lead": "Большинство приморских отелей Кипра похожи друг на друга. Эти десять — нет. Одни построили с нуля известные бюро, другие выросли из старого рынка, особняка или половины деревни, которым дали вторую жизнь. Список начался с поста лимасольской студии интерьеров SKY Interiors, в нём было пять отелей. Мы проверили, кто их архитекторы, и добавили ещё пять: с наградами или с хорошей историей.",
+      "facts": [
+        {
+          "k": "Самые новые",
+          "v": "Ayã Resort и Amyth of Nicosia, оба 2025 года"
+        },
+        {
+          "k": "Госпремия по архитектуре",
+          "v": "M Boutique Hotel, 2025 год"
+        },
+        {
+          "k": "Ключ Michelin",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Самый маленький",
+          "v": "Amyth of Nicosia, 10 номеров"
+        },
+        {
+          "k": "Только для взрослых",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Новые стены",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges и Radisson Blu построены с нуля. В каждом есть одна ясная идея. Ayã — белая деревня, где между домами вода. В Minthis низкие дома из местного камня повторяют изгиб холма, и издалека их почти не видно. В Amara и Cap St Georges всё повёрнуто к морю. Radisson Blu стоит над портом двумя тонкими башнями."
+          ]
+        },
+        {
+          "h": "Старые стены, новая жизнь",
+          "p": [
+            "Остальные пять начались с того, что уже стояло. Amyth — городской особняк, который пустовал 25 лет. The Agora была деревенским рынком, Casale Panayiotis — это семь деревенских домов. M Boutique и Almyra — приморские отели прошлого века: архитекторы не стали их сносить и сохранили старый каркас."
+          ]
+        }
+      ],
+      "itemsH": "Десять отелей, новых и старых",
+      "itemsP": "Первые пять — из поста, остальные пять добавили мы.",
+      "items": {
+        "aya": {
+          "k": "Айя-Текла, Айя-Напа. 48 сьютов, 2025 год",
+          "p": [
+            "Архитекторы — MITA & Associates из Айя-Напы, интерьеры — AT Design Studio. Белые скруглённые стены, три высокие арки у входа, грубый камень, лён, дерево и лёгкий оттенок Индонезии. Отель стоит не на пляже и сам говорит, что вид на море вам здесь не нужен."
+          ],
+          "chips": [
+            "Только для взрослых",
+            "Летом дневной пропуск к бассейну"
+          ]
+        },
+        "minthis": {
+          "k": "Цада, над Пафосом. 50 сьютов и вилл, 2023 год",
+          "p": [
+            "Всё здесь, от генплана до стульев, придумало лондонское бюро Woods Bagot вместе с местным архитектором Антреасом Иоанну. Жёлтый известняк, тёмное дерево и дворики, как в горных деревнях. Вокруг домов посадили больше 70 000 деревьев и кустов. Финалист премии ArchDaily Building of the Year."
+          ],
+          "chips": [
+            "Гольф",
+            "Спа"
+          ]
+        },
+        "amyth": {
+          "k": "Старый город Никосии. 10 номеров, 2025 год",
+          "p": [
+            "Особняк 1920-х годов, который вернул к жизни архитектор Ираклис Папахристу; интерьеры — работа Марии Неофиту. Расписные потолки восстановили вручную. Лучшее здесь — синие ставни, каменные наличники и арки двора, и всё это можно рассмотреть за обедом."
+          ],
+          "chips": [
+            "Ключ Michelin",
+            "Ресторан для всех"
+          ]
+        },
+        "amara": {
+          "k": "Лимасол. 207 номеров, 2019 год",
+          "p": [
+            "Здание спроектировало бюро SB Architects, интерьеры — Rockwell Group и Wilson Associates. Простые каменные объёмы, открытые дворы, старые оливы и деревянные решётки. Когда рыли котлован, нашли древнюю стену и колодец, и теперь они часть спа."
+          ],
+          "chips": [
+            "Ключ Michelin",
+            "Все номера смотрят на море"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Пейя. 202 номера, 2022 год",
+          "p": [
+            "Низкие корпуса из камня и стекла ступенями спускаются к морю, между ними растут оливы, а лобби высокое и стеклянное. Кто проектировал отель, нам выяснить не удалось: имени архитектора он не называет. Проект получил International Property Award ещё до открытия."
+          ],
+          "chips": [
+            "Архитектор не назван",
+            "Все номера смотрят на море"
+          ]
+        },
+        "m-boutique": {
+          "k": "Като-Пафос. 77 номеров, 2024 год",
+          "p": [
+            "С 1977 года здесь стоял Daphne Hotel. Архитектор Андреас Вардас сохранил два его крыла и круглые лестницы и соединил их новым корпусом из необработанного бетона и тёплого дерева. В 2025 году отель получил Государственную премию по архитектуре."
+          ],
+          "chips": [
+            "Только для взрослых",
+            "Госпремия 2025"
+          ]
+        },
+        "agora": {
+          "k": "Пано-Лефкара. 18 номеров, 2022 год",
+          "p": [
+            "Деревенский рынок 1920-х годов обвалился, поэтому почти всё здесь новое, кроме парадных ворот. Интерьеры — работа совладельца отеля, Эмили Грин Новель: полосатые лежаки, зелёный терраццо, дубовые полы и рисунки, напоминающие о курах и осликах, которых здесь когда-то продавали."
+          ],
+          "chips": [
+            "Ключ Michelin",
+            "Только для взрослых"
+          ]
+        },
+        "radisson": {
+          "k": "Ларнака. 106 номеров, 2018 год",
+          "p": [
+            "Бюро Panayides Spinazzola Architects поставило на одно основание две отдельные башни, в 16 и 12 этажей, и у забытых улиц за портом появился свой ориентир. Две премии BIG SEE в 2019 году."
+          ],
+          "chips": [
+            "Городской отель",
+            "Две премии за дизайн"
+          ]
+        },
+        "almyra": {
+          "k": "Пафос, на набережной. Около 190 номеров",
+          "p": [
+            "Отель начала 1970-х. В 2003 году по проекту французского дизайнера Жоэль Плео в нём оставили только белый цвет и простые линии, а обновление номеров в 2020 году — тоже работа Плео. Белые паруса над бассейном и ничего лишнего."
+          ],
+          "chips": [
+            "Открыт круглый год",
+            "Дневной пропуск"
+          ]
+        },
+        "casale": {
+          "k": "Калопанайотис, Троодос. 41 номер",
+          "p": [
+            "Здесь отель и есть деревня: номера в семи старых домах, а между ними кафе и спа. Инженер Джон Пападурис, который родился в этой деревне, восстановил дома в камне и дереве вместе с Департаментом древностей. Лифт соединяет серные источники с верхней улицей."
+          ],
+          "chips": [
+            "Горная деревня",
+            "Спа"
+          ]
+        }
+      },
+      "table": {
+        "h": "Все десять в одной таблице",
+        "note": "Зима 2026/27: всё, что нам удалось подтвердить к концу декабря 2026 года. Цены меняются каждый день, поэтому мы их не приводим.",
+        "cols": [
+          "Отель",
+          "Архитектор",
+          "Только для взрослых",
+          "Открыт этой зимой",
+          "Гостям со стороны"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Да",
+            "Не подтверждено",
+            "Летом дневной пропуск к бассейну, ресторан"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Нет",
+            "Не подтверждено",
+            "Гольф, день в спа, ресторан"
+          ],
+          "amyth": [
+            "Ираклис Папахристу",
+            "Не указано",
+            "Дат закрытия не нашли",
+            "Ресторан"
+          ],
+          "amara": [
+            "SB Architects",
+            "Нет",
+            "Да",
+            "Рестораны, дневной пропуск, спа"
+          ],
+          "cap-st-georges": [
+            "Не назван",
+            "Нет",
+            "Да",
+            "Рестораны, спа-процедуры"
+          ],
+          "m-boutique": [
+            "Андреас Вардас",
+            "Да",
+            "Да",
+            "Ресторан, бар на крыше, спа"
+          ],
+          "agora": [
+            "Не назван",
+            "Да",
+            "Да",
+            "Ресторан, бар, день у бассейна"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Нет",
+            "Да, праздничная программа",
+            "Бар и ресторан"
+          ],
+          "almyra": [
+            "Источники расходятся",
+            "Нет",
+            "Да",
+            "Дневной пропуск"
+          ],
+          "casale": [
+            "Не назван",
+            "Нет",
+            "Да",
+            "Рестораны, спа"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Как заглянуть внутрь, не снимая номер",
+          "p": [
+            "Проще всего прийти на обед или на кофе: ресторан или бар есть во всех десяти. Некоторые продают ещё и день у бассейна или в спа; цены больших отелей есть на наших страницах дневных пропусков. Позвоните за день и спросите разрешения, прежде чем фотографировать чужие столики."
+          ]
+        },
+        {
+          "h": "Кто не вошёл в список",
+          "p": [
+            "Совсем немного не хватило MAP Boutique Hotel в Никосии с его экраном из алюминиевых реек и Heart Hotel, отреставрированному особняку в Лимасоле. Если вы знаете здание, которому здесь место, напишите нам."
+          ]
+        }
+      ],
+      "photosText": "Пост SKY Interiors с первыми пятью отелями.",
+      "posts": {
+        "DePVwFTDT2T": "Пять отелей, выбор @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Какой отель на Кипре получил премию за архитектуру?",
+          "a": "M Boutique Hotel в Пафосе получил Государственную премию по архитектуре в 2025 году. У Radisson Blu в Ларнаке две премии BIG SEE 2019 года, а Minthis был финалистом ArchDaily Building of the Year."
+        },
+        {
+          "q": "Есть ли дизайн-отели в старых зданиях?",
+          "a": "Да: Amyth of Nicosia в особняке 1920-х годов, Casale Panayiotis в семи деревенских домах и The Agora на месте старого рынка в Лефкаре."
+        },
+        {
+          "q": "Можно ли зайти в эти отели, если я там не живу?",
+          "a": "Да, поесть или выпить что-нибудь, а в некоторых и провести день у бассейна или в спа. Бронируйте заранее."
+        },
+        {
+          "q": "Какие из них только для взрослых?",
+          "a": "Ayã Resort, M Boutique Hotel и The Agora."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Design ξενοδοχεία",
+      "h1": "Ξενοδοχεία στην Κύπρο που αξίζει να δείτε για την αρχιτεκτονική τους",
+      "seoTitle": "Design ξενοδοχεία στην Κύπρο: 10 με αληθινή αρχιτεκτονική",
+      "desc": "Δέκα ξενοδοχεία στην Κύπρο που ξεχωρίζουν για την αρχιτεκτονική τους: ποιοι τα σχεδίασαν, τι ιδιαίτερο έχουν, ποια βραβεύτηκαν, πώς μπαίνετε χωρίς διαμονή.",
+      "kicker": "Δέκα ξενοδοχεία, οι αρχιτέκτονές τους και πώς θα τα δείτε από μέσα χωρίς δωμάτιο",
+      "lead": "Τα περισσότερα παραθαλάσσια ξενοδοχεία της Κύπρου μοιάζουν μεταξύ τους. Αυτά τα δέκα όχι. Κάποια είναι καινούρια κτίρια από γνωστά γραφεία, άλλα είναι μια παλιά αγορά, ένα αρχοντικό ή μισό χωριό που απέκτησαν δεύτερη ζωή. Η λίστα ξεκίνησε από μια ανάρτηση με πέντε ξενοδοχεία του SKY Interiors, ενός γραφείου εσωτερικού σχεδιασμού στη Λεμεσό. Ελέγξαμε ποιοι ήταν οι αρχιτέκτονές τους και προσθέσαμε άλλα πέντε, που έχουν βραβεία ή μια καλή ιστορία.",
+      "facts": [
+        {
+          "k": "Πιο καινούρια",
+          "v": "Ayã Resort και Amyth of Nicosia, και τα δύο του 2025"
+        },
+        {
+          "k": "Κρατικό Βραβείο Αρχιτεκτονικής",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Κλειδί Michelin",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Πιο μικρό",
+          "v": "Amyth of Nicosia, 10 δωμάτια"
+        },
+        {
+          "k": "Μόνο για ενήλικες",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Καινούριοι τοίχοι",
+          "p": [
+            "Το Ayã, το Minthis, το Amara, το Cap St Georges και το Radisson Blu χτίστηκαν από το μηδέν. Το καθένα έχει μία ξεκάθαρη ιδέα. Το Ayã είναι ένα λευκό χωριό με νερό ανάμεσα στα σπίτια. Στο Minthis χαμηλά σπίτια από ντόπια πέτρα ακολουθούν τον λόφο, και από μακριά σχεδόν δεν τα βλέπετε. Το Amara και το Cap St Georges στρέφουν τα πάντα προς τη θάλασσα. Το Radisson Blu υψώνεται πάνω από το λιμάνι σαν δύο λεπτοί πύργοι."
+          ]
+        },
+        {
+          "h": "Παλιοί τοίχοι, νέα ζωή",
+          "p": [
+            "Τα άλλα πέντε ξεκίνησαν από κάτι που υπήρχε ήδη. Το Amyth είναι ένα αρχοντικό της πόλης που έμεινε άδειο 25 χρόνια. Το The Agora ήταν η αγορά ενός χωριού, το Casale Panayiotis είναι επτά χωριάτικα σπίτια. Το M Boutique και το Almyra είναι παραθαλάσσια ξενοδοχεία του περασμένου αιώνα, και οι αρχιτέκτονές τους κράτησαν τον παλιό σκελετό αντί να τον γκρεμίσουν."
+          ]
+        }
+      ],
+      "itemsH": "Δέκα ξενοδοχεία, καινούρια και παλιά",
+      "itemsP": "Τα πέντε πρώτα είναι από την ανάρτηση, τα άλλα πέντε τα προσθέσαμε εμείς.",
+      "items": {
+        "aya": {
+          "k": "Αγία Θέκλα, Αγία Νάπα. 48 σουίτες, 2025",
+          "p": [
+            "Αρχιτέκτονες: MITA & Associates από την Αγία Νάπα. Εσωτερικοί χώροι: AT Design Studio. Λευκοί στρογγυλεμένοι τοίχοι, τρεις ψηλές αψίδες στην είσοδο, τραχιά πέτρα, λινό και ξύλο, με μια πινελιά από Ινδονησία. Το ξενοδοχείο δεν είναι πάνω στην παραλία, και το ίδιο λέει ότι τη θέα στη θάλασσα δεν τη χρειάζεστε."
+          ],
+          "chips": [
+            "Μόνο για ενήλικες",
+            "Πάσο πισίνας το καλοκαίρι"
+          ]
+        },
+        "minthis": {
+          "k": "Τσάδα, πάνω από την Πάφο. 50 σουίτες και βίλες, 2023",
+          "p": [
+            "Το γραφείο Woods Bagot από το Λονδίνο τα σχεδίασε όλα, από το γενικό σχέδιο ως τις καρέκλες, μαζί με τον ντόπιο αρχιτέκτονα Antreas Ioannou. Κίτρινος ασβεστόλιθος, σκούρο ξύλο και αυλές σαν αυτές στα χωριά του βουνού. Γύρω από τα σπίτια φυτεύτηκαν περισσότερα από 70.000 δέντρα και θάμνοι. Ήταν ανάμεσα στους φιναλίστ για το Building of the Year του ArchDaily."
+          ],
+          "chips": [
+            "Γκολφ",
+            "Σπα"
+          ]
+        },
+        "amyth": {
+          "k": "Παλιά πόλη της Λευκωσίας. 10 δωμάτια, 2025",
+          "p": [
+            "Ένα αρχοντικό της δεκαετίας του 1920, που το ξαναζωντάνεψε ο αρχιτέκτονας Eraclis Papachristou. Εσωτερικοί χώροι: Maria Neophytou. Οι ζωγραφισμένες οροφές αποκαταστάθηκαν με το χέρι. Τα μπλε παντζούρια, τα πέτρινα πλαίσια και οι καμάρες της αυλής είναι το καλύτερο κομμάτι του, και μπορείτε να τα δείτε τρώγοντας μεσημεριανό."
+          ],
+          "chips": [
+            "Κλειδί Michelin",
+            "Εστιατόριο για όλους"
+          ]
+        },
+        "amara": {
+          "k": "Λεμεσός. 207 δωμάτια, 2019",
+          "p": [
+            "Το κτίριο είναι του γραφείου SB Architects, οι εσωτερικοί χώροι των Rockwell Group και Wilson Associates. Λιτοί όγκοι από πέτρα, ανοιχτές αυλές, γέρικες ελιές και ξύλινα διαχωριστικά. Στις εκσκαφές οι εργάτες βρήκαν ένα αρχαίο τείχος και ένα πηγάδι, και τα δύο είναι σήμερα μέρος του σπα."
+          ],
+          "chips": [
+            "Κλειδί Michelin",
+            "Όλα τα δωμάτια βλέπουν θάλασσα"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Πέγεια. 202 δωμάτια, 2022",
+          "p": [
+            "Χαμηλές πτέρυγες από πέτρα και γυαλί κατεβαίνουν κλιμακωτά προς τη θάλασσα, με ελιές ανάμεσά τους και ένα ψηλό γυάλινο λόμπι. Δεν βρήκαμε ποιος σχεδίασε το ξενοδοχείο: το ίδιο δεν αναφέρει τον αρχιτέκτονά του. Το έργο πήρε ένα International Property Award πριν ανοίξει."
+          ],
+          "chips": [
+            "Δεν αναφέρει αρχιτέκτονα",
+            "Όλα τα δωμάτια βλέπουν θάλασσα"
+          ]
+        },
+        "m-boutique": {
+          "k": "Κάτω Πάφος. 77 δωμάτια, 2024",
+          "p": [
+            "Εδώ βρισκόταν από το 1977 το Daphne Hotel. Ο αρχιτέκτονας Andreas Vardas κράτησε τις δύο πτέρυγες και τις στρογγυλές σκάλες του και τις ένωσε με ένα νέο κτίριο από εμφανές μπετόν και ζεστό ξύλο. Το 2025 πήρε το Κρατικό Βραβείο Αρχιτεκτονικής."
+          ],
+          "chips": [
+            "Μόνο για ενήλικες",
+            "Κρατικό βραβείο 2025"
+          ]
+        },
+        "agora": {
+          "k": "Πάνω Λεύκαρα. 18 δωμάτια, 2022",
+          "p": [
+            "Η αγορά του χωριού, από τη δεκαετία του 1920, είχε καταρρεύσει, γι' αυτό σχεδόν όλα εδώ είναι καινούρια, εκτός από την μπροστινή πύλη. Εσωτερικοί χώροι: Emilie Green Novél, από τους συνιδιοκτήτες του ξενοδοχείου. Ριγέ ξαπλώστρες, πράσινο μωσαϊκό, δρύινα πατώματα και στάμπες που θυμίζουν τις κότες και τα γαϊδούρια που πουλούσαν κάποτε εδώ."
+          ],
+          "chips": [
+            "Κλειδί Michelin",
+            "Μόνο για ενήλικες"
+          ]
+        },
+        "radisson": {
+          "k": "Λάρνακα. 106 δωμάτια, 2018",
+          "p": [
+            "Το γραφείο Panayides Spinazzola Architects έστησε δύο ξεχωριστούς πύργους, 16 και 12 ορόφων, πάνω σε μία βάση και έδωσε στους ξεχασμένους δρόμους πίσω από το λιμάνι ένα σημείο αναφοράς. Δύο βραβεία BIG SEE το 2019."
+          ],
+          "chips": [
+            "Ξενοδοχείο πόλης",
+            "Δύο βραβεία σχεδιασμού"
+          ]
+        },
+        "almyra": {
+          "k": "Πάφος, στην παραλιακή. Περίπου 190 δωμάτια",
+          "p": [
+            "Ένα ξενοδοχείο των αρχών της δεκαετίας του 1970, που το 2003 κράτησε μόνο το λευκό και τις απλές γραμμές, σε σχέδια Joëlle Pléot από τη Γαλλία. Το ίδιο χέρι ξανασχεδίασε τα δωμάτια το 2020. Λευκά πανιά πάνω από την πισίνα και τίποτα περιττό."
+          ],
+          "chips": [
+            "Ανοιχτό όλο τον χρόνο",
+            "Ημερήσιο πάσο"
+          ]
+        },
+        "casale": {
+          "k": "Καλοπαναγιώτης, Τρόοδος. 41 δωμάτια",
+          "p": [
+            "Εδώ ξενοδοχείο είναι το ίδιο το χωριό: δωμάτια σε επτά παλιά σπίτια, με καφετέριες και σπα ανάμεσά τους. Τα αναστήλωσε με πέτρα και ξύλο ένας μηχανικός γεννημένος στο χωριό, John Papadouris, μαζί με το Τμήμα Αρχαιοτήτων. Ένας ανελκυστήρας ενώνει τις θειούχες πηγές με τον πάνω δρόμο."
+          ],
+          "chips": [
+            "Ορεινό χωριό",
+            "Σπα"
+          ]
+        }
+      },
+      "table": {
+        "h": "Και τα δέκα δίπλα δίπλα",
+        "note": "Χειμώνας 2026/27, όσα μπορέσαμε να επιβεβαιώσουμε ως τα τέλη Δεκεμβρίου 2026. Οι τιμές αλλάζουν κάθε μέρα, γι' αυτό δεν τις δίνουμε.",
+        "cols": [
+          "Ξενοδοχείο",
+          "Αρχιτέκτονας",
+          "Μόνο για ενήλικες",
+          "Ανοιχτό φέτος τον χειμώνα",
+          "Χωρίς δωμάτιο"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Ναι",
+            "Δεν επιβεβαιώθηκε",
+            "Πάσο πισίνας το καλοκαίρι, εστιατόριο"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Όχι",
+            "Δεν επιβεβαιώθηκε",
+            "Γκολφ, ημέρα σπα, εστιατόριο"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Δεν αναφέρεται",
+            "Δεν βρήκαμε ημερομηνίες κλεισίματος",
+            "Εστιατόριο"
+          ],
+          "amara": [
+            "SB Architects",
+            "Όχι",
+            "Ναι",
+            "Εστιατόρια, ημερήσιο πάσο, σπα"
+          ],
+          "cap-st-georges": [
+            "Δεν αναφέρεται",
+            "Όχι",
+            "Ναι",
+            "Εστιατόρια, θεραπείες σπα"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Ναι",
+            "Ναι",
+            "Εστιατόριο, rooftop bar, σπα"
+          ],
+          "agora": [
+            "Δεν αναφέρεται",
+            "Ναι",
+            "Ναι",
+            "Εστιατόριο, μπαρ, μέρα στην πισίνα"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Όχι",
+            "Ναι, με εορταστικό πρόγραμμα",
+            "Μπαρ και εστιατόριο"
+          ],
+          "almyra": [
+            "Οι πηγές διαφωνούν",
+            "Όχι",
+            "Ναι",
+            "Ημερήσιο πάσο"
+          ],
+          "casale": [
+            "Δεν αναφέρεται",
+            "Όχι",
+            "Ναι",
+            "Εστιατόρια, σπα"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Πώς θα τα δείτε από μέσα χωρίς να κλείσετε δωμάτιο",
+          "p": [
+            "Το πιο απλό είναι ένα μεσημεριανό ή ένας καφές: και τα δέκα έχουν εστιατόριο ή μπαρ. Μερικά πουλούν και μια μέρα στην πισίνα ή στο σπα. Οι τιμές για τα μεγαλύτερα ξενοδοχεία είναι στις σελίδες μας για το ημερήσιο πάσο. Τηλεφωνήστε μία μέρα πριν, και ρωτήστε πριν φωτογραφίσετε τα τραπέζια άλλων επισκεπτών."
+          ]
+        },
+        {
+          "h": "Ξενοδοχεία που έμειναν έξω",
+          "p": [
+            "Παραλίγο να μπουν στη λίστα το MAP Boutique Hotel στη Λευκωσία, με το πλέγμα του από ράβδους αλουμινίου, και το Heart Hotel, ένα αναπαλαιωμένο αρχοντικό στη Λεμεσό. Αν ξέρετε ένα κτίριο που θα έπρεπε να είναι εδώ, γράψτε μας."
+          ]
+        }
+      ],
+      "photosText": "Η ανάρτηση του SKY Interiors με τα πέντε πρώτα ξενοδοχεία.",
+      "posts": {
+        "DePVwFTDT2T": "Πέντε ξενοδοχεία, επιλογή του @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Ποιο ξενοδοχείο στην Κύπρο έχει βραβείο αρχιτεκτονικής;",
+          "a": "Το M Boutique Hotel στην Πάφο πήρε το Κρατικό Βραβείο Αρχιτεκτονικής το 2025. Το Radisson Blu στη Λάρνακα έχει δύο βραβεία BIG SEE του 2019, και το Minthis ήταν ανάμεσα στους φιναλίστ για το Building of the Year του ArchDaily."
+        },
+        {
+          "q": "Υπάρχουν design ξενοδοχεία σε παλιά κτίρια;",
+          "a": "Ναι: το Amyth of Nicosia σε αρχοντικό της δεκαετίας του 1920, το Casale Panayiotis σε επτά χωριάτικα σπίτια και το The Agora στη θέση μιας παλιάς αγοράς στα Λεύκαρα."
+        },
+        {
+          "q": "Μπορώ να επισκεφθώ αυτά τα ξενοδοχεία χωρίς να μείνω εκεί;",
+          "a": "Ναι, για φαγητό ή ποτό, και σε μερικά για μια μέρα στην πισίνα ή στο σπα. Κάντε κράτηση από πριν."
+        },
+        {
+          "q": "Ποια είναι μόνο για ενήλικες;",
+          "a": "Το Ayã Resort, το M Boutique Hotel και το The Agora."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מלונות מעוצבים",
+      "h1": "מלונות בקפריסין ששווה לראות בזכות האדריכלות",
+      "seoTitle": "מלונות מעוצבים בקפריסין: 10 עם אדריכלות של ממש",
+      "desc": "עשרה מלונות בקפריסין שבולטים באדריכלות ובעיצוב הפנים שלהם: מי תכנן אותם, מה מיוחד בהם, אילו זכו בפרסים ואיך נכנסים בלי ללון שם.",
+      "kicker": "עשרה מלונות, האדריכלים שלהם ואיך להציץ פנימה בלי להזמין חדר",
+      "lead": "רוב מלונות החוף בקפריסין דומים זה לזה. העשרה האלה לא. חלקם בניינים חדשים של משרדים ידועים, ואחרים הם שוק ישן, אחוזה או חצי כפר שקיבלו חיים חדשים. הרשימה התחילה בפוסט של SKY Interiors, סטודיו לעיצוב פנים מלימסול, עם חמישה מלונות. בדקנו מי האדריכלים שלהם והוספנו עוד חמישה, שיש להם פרסים או סיפור טוב.",
+      "facts": [
+        {
+          "k": "החדשים ביותר",
+          "v": "Ayã Resort ו־Amyth of Nicosia, שניהם מ־2025"
+        },
+        {
+          "k": "פרס המדינה לאדריכלות",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "מפתח מישלן",
+          "v": "Amara, Amyth of Nicosia ו־The Agora"
+        },
+        {
+          "k": "הקטן ביותר",
+          "v": "Amyth of Nicosia, 10 חדרים"
+        },
+        {
+          "k": "למבוגרים בלבד",
+          "v": "Ayã, M Boutique ו־The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "קירות חדשים",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges ו־Radisson Blu נבנו מאפס. לכל אחד מהם יש רעיון אחד ברור. Ayã הוא כפר לבן עם מים בין הבתים. ב־Minthis בתים נמוכים מאבן מקומית עוקבים אחרי קו הגבעה, ומרחוק כמעט לא רואים אותם. ב־Amara וב־Cap St Georges הכול פונה אל הים. Radisson Blu עומד מעל הנמל כשני מגדלים דקים."
+          ]
+        },
+        {
+          "h": "קירות ישנים, חיים חדשים",
+          "p": [
+            "חמשת האחרים התחילו ממשהו שכבר היה שם. Amyth הוא אחוזה עירונית שעמדה ריקה 25 שנה. The Agora היה שוק של כפר, ו־Casale Panayiotis הוא שבעה בתי כפר. M Boutique ו־Almyra הם מלונות חוף מהמאה הקודמת, והאדריכלים שלהם שמרו על השלד הישן במקום להרוס אותו."
+          ]
+        }
+      ],
+      "itemsH": "עשרה מלונות, חדשים וישנים",
+      "itemsP": "חמשת הראשונים לקוחים מהפוסט, וחמשת האחרים הם תוספת שלנו.",
+      "items": {
+        "aya": {
+          "k": "איה תקלה, איה נאפה. 48 סוויטות, 2025",
+          "p": [
+            "אדריכלים: MITA & Associates מאיה נאפה. עיצוב פנים: AT Design Studio. קירות לבנים מעוגלים, שלוש קשתות גבוהות בכניסה, אבן מחוספסת, פשתן ועץ, עם נגיעה של אינדונזיה. המלון לא נמצא על החוף, ובמלון עצמו אומרים שלא חייבים נוף לים."
+          ],
+          "chips": [
+            "למבוגרים בלבד",
+            "כרטיס יומי לבריכה בקיץ"
+          ]
+        },
+        "minthis": {
+          "k": "צאדה, מעל פאפוס. 50 סוויטות ווילות, 2023",
+          "p": [
+            "משרד Woods Bagot מלונדון תכנן הכול, מתוכנית האב ועד הכיסאות, יחד עם האדריכל המקומי Antreas Ioannou. אבן גיר צהובה, עץ כהה וחצרות כמו בכפרי ההרים. סביב הבתים נשתלו יותר מ־70,000 עצים ושיחים. המלון הגיע לגמר תחרות Building of the Year של ArchDaily."
+          ],
+          "chips": [
+            "גולף",
+            "ספא"
+          ]
+        },
+        "amyth": {
+          "k": "העיר העתיקה של ניקוסיה. 10 חדרים, 2025",
+          "p": [
+            "אחוזה משנות ה־1920 ששיקם האדריכל Eraclis Papachristou, עם עיצוב פנים של Maria Neophytou. התקרות המצוירות שוחזרו בעבודת יד. הכי יפים כאן התריסים הכחולים, מסגרות האבן והקשתות שבחצר, ואפשר לראות אותם בארוחת צהריים."
+          ],
+          "chips": [
+            "מפתח מישלן",
+            "מסעדה פתוחה לכולם"
+          ]
+        },
+        "amara": {
+          "k": "לימסול. 207 חדרים, 2019",
+          "p": [
+            "הבניין הוא של SB Architects, ועיצוב הפנים של Rockwell Group ושל Wilson Associates. גושי אבן פשוטים, חצרות פתוחות, עצי זית ותיקים ומחיצות עץ. בזמן החפירות מצאו הפועלים חומה עתיקה ובאר, ושתיהן היום חלק מהספא."
+          ],
+          "chips": [
+            "מפתח מישלן",
+            "כל החדרים פונים לים"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "פגיה. 202 חדרים, 2022",
+          "p": [
+            "אגפים נמוכים מאבן ומזכוכית שיורדים במדורג אל הים, עצי זית ביניהם ולובי זכוכית גבוה. לא מצאנו מי תכנן את המלון: הוא לא מציין את שם האדריכל. הפרויקט זכה ב־International Property Award עוד לפני שנפתח."
+          ],
+          "chips": [
+            "שם האדריכל לא צוין",
+            "כל החדרים פונים לים"
+          ]
+        },
+        "m-boutique": {
+          "k": "קאטו פאפוס. 77 חדרים, 2024",
+          "p": [
+            "מ־1977 עמד כאן Daphne Hotel. האדריכל Andreas Vardas שמר על שני האגפים שלו ועל גרמי המדרגות העגולים, וחיבר אותם בבניין חדש מבטון חשוף ומעץ בגוון חם. ב־2025 זכה המלון בפרס המדינה לאדריכלות."
+          ],
+          "chips": [
+            "למבוגרים בלבד",
+            "פרס המדינה 2025"
+          ]
+        },
+        "agora": {
+          "k": "פאנו לפקרה. 18 חדרים, 2022",
+          "p": [
+            "שוק הכפר משנות ה־1920 כבר קרס, ולכן כמעט הכול כאן חדש, מלבד השער הקדמי. עיצוב הפנים הוא של Emilie Green Novél, מבעלי המלון: מיטות שיזוף בפסים, טרצו ירוק, רצפות אלון והדפסים שמזכירים את התרנגולות והחמורים שנמכרו כאן פעם."
+          ],
+          "chips": [
+            "מפתח מישלן",
+            "למבוגרים בלבד"
+          ]
+        },
+        "radisson": {
+          "k": "לרנקה. 106 חדרים, 2018",
+          "p": [
+            "משרד Panayides Spinazzola Architects העמיד על בסיס אחד שני מגדלים נפרדים, של 16 ושל 12 קומות, ונתן סימן היכר לרחובות הנשכחים שמאחורי הנמל. שני פרסי BIG SEE ב־2019."
+          ],
+          "chips": [
+            "מלון עירוני",
+            "שני פרסי עיצוב"
+          ]
+        },
+        "almyra": {
+          "k": "פאפוס, על הטיילת. כ־190 חדרים",
+          "p": [
+            "מלון מתחילת שנות ה־1970. ב־2003 הוא עבר ללבן ולקווים פשוטים, בעיצוב הצרפתי של Joëlle Pléot, ואותה יד עיצבה מחדש את החדרים ב־2020. מפרשים לבנים מעל הבריכה, ושום דבר מיותר."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "כרטיס יומי"
+          ]
+        },
+        "casale": {
+          "k": "קלופנאיוטיס, טרודוס. 41 חדרים",
+          "p": [
+            "כאן המלון הוא הכפר: החדרים נמצאים בשבעה בתים ישנים, וביניהם בתי קפה וספא. John Papadouris, מהנדס שנולד בכפר, שיקם אותם באבן ובעץ יחד עם מחלקת העתיקות. מעלית מחברת בין מעיינות הגופרית לרחוב העליון."
+          ],
+          "chips": [
+            "כפר הררי",
+            "ספא"
+          ]
+        }
+      },
+      "table": {
+        "h": "כל העשרה זה לצד זה",
+        "note": "חורף 2026/27, לפי מה שהצלחנו לאמת עד סוף דצמבר 2026. המחירים משתנים מיום ליום, ולכן אנחנו לא מציינים אותם.",
+        "cols": [
+          "מלון",
+          "אדריכל",
+          "למבוגרים בלבד",
+          "פתוח בחורף הזה",
+          "בלי להזמין חדר"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "כן",
+            "לא אומת",
+            "כרטיס יומי לבריכה בקיץ, מסעדה"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "לא",
+            "לא אומת",
+            "גולף, יום ספא, מסעדה"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "לא צוין",
+            "לא מצאנו תאריכי סגירה",
+            "מסעדה"
+          ],
+          "amara": [
+            "SB Architects",
+            "לא",
+            "כן",
+            "מסעדות, כרטיס יומי, ספא"
+          ],
+          "cap-st-georges": [
+            "לא צוין",
+            "לא",
+            "כן",
+            "מסעדות, טיפולי ספא"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "כן",
+            "כן",
+            "מסעדה, בר על הגג, ספא"
+          ],
+          "agora": [
+            "לא צוין",
+            "כן",
+            "כן",
+            "מסעדה, בר, יום בבריכה"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "לא",
+            "כן, עם תוכנית לחגים",
+            "בר ומסעדה"
+          ],
+          "almyra": [
+            "המקורות חלוקים",
+            "לא",
+            "כן",
+            "כרטיס יומי"
+          ],
+          "casale": [
+            "לא צוין",
+            "לא",
+            "כן",
+            "מסעדות, ספא"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "איך להציץ פנימה בלי להזמין חדר",
+          "p": [
+            "הדרך הפשוטה ביותר היא ארוחת צהריים או קפה: בכל העשרה יש מסעדה או בר. חלקם מוכרים גם יום ליד הבריכה או בספא; המחירים של המלונות הגדולים יותר מופיעים בעמודי הכרטיס היומי שלנו. התקשרו יום מראש, ושאלו לפני שאתם מצלמים שולחנות של אורחים אחרים."
+          ]
+        },
+        {
+          "h": "מלונות שלא נכנסו לרשימה",
+          "p": [
+            "MAP Boutique Hotel בניקוסיה, עם המסך שלו ממוטות אלומיניום, ו־Heart Hotel, אחוזה משוחזרת בלימסול, היו קרובים להיכנס. אם אתם מכירים בניין שצריך להיות כאן, כתבו לנו."
+          ]
+        }
+      ],
+      "photosText": "הפוסט של SKY Interiors עם חמשת המלונות הראשונים.",
+      "posts": {
+        "DePVwFTDT2T": "חמישה מלונות שבחר הסטודיו @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "איזה מלון בקפריסין זכה בפרס אדריכלות?",
+          "a": "M Boutique Hotel בפאפוס זכה בפרס המדינה לאדריכלות ב־2025. ל־Radisson Blu בלרנקה יש שני פרסי BIG SEE מ־2019, ו־Minthis הגיע לגמר תחרות Building of the Year של ArchDaily."
+        },
+        {
+          "q": "יש מלונות מעוצבים בבניינים ישנים?",
+          "a": "כן: Amyth of Nicosia באחוזה משנות ה־1920, Casale Panayiotis בשבעה בתי כפר, ו־The Agora במקום שבו עמד שוק ישן בלפקרה."
+        },
+        {
+          "q": "אפשר לבקר במלונות האלה בלי ללון בהם?",
+          "a": "כן, לארוחה או למשקה, ובחלק מהם גם ליום ליד הבריכה או בספא. הזמינו מראש."
+        },
+        {
+          "q": "אילו מהם למבוגרים בלבד?",
+          "a": "Ayã Resort, M Boutique Hotel ו־The Agora."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Hotele designerskie",
+      "h1": "Hotele na Cyprze, które warto zobaczyć dla architektury",
+      "seoTitle": "Hotele designerskie na Cyprze: 10 z dobrą architekturą",
+      "desc": "Dziesięć hoteli na Cyprze, które wyróżniają się architekturą i wnętrzami: kto je projektował, co w nich ciekawego, jakie mają nagrody i jak wejść bez noclegu.",
+      "kicker": "Dziesięć hoteli, ich architekci i jak zajrzeć do środka bez noclegu",
+      "lead": "Większość nadmorskich hoteli na Cyprze jest do siebie podobna. Te dziesięć nie. Jedne to nowe budynki znanych pracowni, inne to dawny targ, stara rezydencja albo pół wioski, które dostały drugie życie. Lista zaczęła się od posta SKY Interiors, studia wnętrz z Limassolu, w którym było pięć hoteli. Sprawdziliśmy, kto je zaprojektował, i dodaliśmy pięć kolejnych, które mają nagrody albo dobrą historię.",
+      "facts": [
+        {
+          "k": "Najnowsze",
+          "v": "Ayã Resort i Amyth of Nicosia, oba z 2025 roku"
+        },
+        {
+          "k": "Państwowa Nagroda Architektoniczna",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Klucz Michelin",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Najmniejszy",
+          "v": "Amyth of Nicosia, 10 pokoi"
+        },
+        {
+          "k": "Tylko dla dorosłych",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Nowe mury",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges i Radisson Blu zbudowano od zera. Za każdym stoi jeden wyraźny pomysł. Ayã to biała wioska z wodą między domami. W Minthis niskie domy z miejscowego kamienia układają się wzdłuż wzgórza, więc z daleka prawie ich nie widać. W hotelach Amara i Cap St Georges wszystko jest zwrócone ku morzu. Radisson Blu stoi nad portem jako dwie smukłe wieże."
+          ]
+        },
+        {
+          "h": "Stare mury, nowe życie",
+          "p": [
+            "Pozostałe pięć zaczęło się od czegoś, co już stało. Amyth to miejska rezydencja, która przez 25 lat była pusta. The Agora była wiejskim targiem, a Casale Panayiotis to siedem wiejskich domów. M Boutique i Almyra to nadmorskie hotele z ubiegłego wieku, a ich architekci zachowali dawny szkielet, zamiast go burzyć."
+          ]
+        }
+      ],
+      "itemsH": "Dziesięć hoteli, nowych i starych",
+      "itemsP": "Pierwsze pięć pochodzi z posta, pozostałe pięć dodaliśmy sami.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 apartamentów, 2025",
+          "p": [
+            "Architekci: MITA & Associates z Ayia Napy. Wnętrza: AT Design Studio. Białe zaokrąglone ściany, trzy wysokie łuki przy wejściu, surowy kamień, len i drewno, z nutą Indonezji. Hotel nie stoi przy plaży i sam mówi, że widok na morze nie jest tu potrzebny."
+          ],
+          "chips": [
+            "Tylko dla dorosłych",
+            "Latem karnet na basen"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, nad Pafos. 50 apartamentów i willi, 2023",
+          "p": [
+            "Pracownia Woods Bagot z Londynu zaprojektowała wszystko, od planu całego terenu po krzesła, razem z miejscowym architektem Antreasem Ioannou. Żółty wapień, ciemne drewno i dziedzińce takie jak w górskich wioskach. Wokół domów posadzono ponad 70 000 drzew i krzewów. Finalista konkursu Building of the Year serwisu ArchDaily."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Stare miasto w Nikozji. 10 pokoi, 2025",
+          "p": [
+            "Rezydencję z lat 20. XX wieku przywrócił do życia architekt Eraclis Papachristou, a wnętrza zaprojektowała Maria Neophytou. Malowane sufity odnowiono ręcznie. Najładniejsze są niebieskie okiennice, kamienne obramienia i łuki dziedzińca, a obejrzysz je przy lunchu."
+          ],
+          "chips": [
+            "Klucz Michelin",
+            "Restauracja dla wszystkich"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 pokoi, 2019",
+          "p": [
+            "Budynek zaprojektowała pracownia SB Architects, a wnętrza Rockwell Group i Wilson Associates. Proste kamienne bryły, otwarte dziedzińce, stare drzewa oliwne i drewniane przesłony. Podczas wykopów robotnicy trafili na starożytny mur i studnię, a dziś jedno i drugie jest częścią spa."
+          ],
+          "chips": [
+            "Klucz Michelin",
+            "Każdy pokój od strony morza"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 pokoje, 2022",
+          "p": [
+            "Niskie skrzydła z kamienia i szkła schodzą stopniami ku morzu, między nimi rosną drzewa oliwne, a lobby jest wysokie i przeszklone. Nie ustaliliśmy, kto zaprojektował hotel: sam nie podaje, kto był architektem. Projekt dostał nagrodę International Property Award jeszcze przed otwarciem."
+          ],
+          "chips": [
+            "Architekt niepodany",
+            "Każdy pokój od strony morza"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Pafos. 77 pokoi, 2024",
+          "p": [
+            "Od 1977 roku stał tu Daphne Hotel. Architekt Andreas Vardas zachował jego dwa skrzydła i okrągłe klatki schodowe i połączył je nowym budynkiem z surowego betonu i ciepłego drewna. W 2025 roku hotel dostał Państwową Nagrodę Architektoniczną."
+          ],
+          "chips": [
+            "Tylko dla dorosłych",
+            "Nagroda państwowa 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 pokoi, 2022",
+          "p": [
+            "Wiejski targ z lat 20. XX wieku się zawalił, więc prawie wszystko jest tu nowe, oprócz frontowej bramy. Wnętrza zaprojektowała współwłaścicielka Emilie Green Novél: leżaki w paski, zielone lastryko, dębowe podłogi i grafiki, które przypominają o kurach i osłach, jakie tu kiedyś sprzedawano."
+          ],
+          "chips": [
+            "Klucz Michelin",
+            "Tylko dla dorosłych"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaka. 106 pokoi, 2018",
+          "p": [
+            "Pracownia Panayides Spinazzola Architects postawiła na jednej podstawie dwie osobne wieże, wysokie na 16 i 12 pięter, i dała zapomnianym ulicom za portem punkt, który widać z daleka. Dwie nagrody BIG SEE w 2019 roku."
+          ],
+          "chips": [
+            "Hotel miejski",
+            "Dwie nagrody za projekt"
+          ]
+        },
+        "almyra": {
+          "k": "Pafos, nad samym morzem. Około 190 pokoi",
+          "p": [
+            "Hotel z początku lat 70. XX wieku. W 2003 roku francuska projektantka Joëlle Pléot zostawiła w nim tylko biel i proste linie, a w 2020 roku wróciła, żeby na nowo urządzić pokoje. Białe żagle nad basenem i nic zbędnego."
+          ],
+          "chips": [
+            "Otwarty cały rok",
+            "Karnet dzienny"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 pokoi",
+          "p": [
+            "Tutaj hotelem jest wioska: pokoje są w siedmiu starych domach, a między nimi kawiarnie i spa. John Papadouris, inżynier, który urodził się w tej wiosce, odnowił je w kamieniu i drewnie razem z Departamentem Starożytności. Winda łączy źródła siarkowe z górną ulicą."
+          ],
+          "chips": [
+            "Górska wioska",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "Wszystkie dziesięć w jednej tabeli",
+        "note": "Zima 2026/27, według tego, co udało nam się potwierdzić do końca grudnia 2026 roku. Ceny zmieniają się codziennie, więc ich nie podajemy.",
+        "cols": [
+          "Hotel",
+          "Architekt",
+          "Tylko dla dorosłych",
+          "Otwarty tej zimy",
+          "Bez noclegu"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Tak",
+            "Niepotwierdzone",
+            "Latem karnet na basen, restauracja"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Nie",
+            "Niepotwierdzone",
+            "Golf, dzień w spa, restauracja"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Nie podano",
+            "Nie znaleźliśmy dat zamknięcia",
+            "Restauracja"
+          ],
+          "amara": [
+            "SB Architects",
+            "Nie",
+            "Tak",
+            "Restauracje, karnet dzienny, spa"
+          ],
+          "cap-st-georges": [
+            "Nie podano",
+            "Nie",
+            "Tak",
+            "Restauracje, zabiegi w spa"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Tak",
+            "Tak",
+            "Restauracja, bar na dachu, spa"
+          ],
+          "agora": [
+            "Nie podano",
+            "Tak",
+            "Tak",
+            "Restauracja, bar, dzień przy basenie"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Nie",
+            "Tak, program świąteczny",
+            "Bar i restauracja"
+          ],
+          "almyra": [
+            "Źródła podają różnie",
+            "Nie",
+            "Tak",
+            "Karnet dzienny"
+          ],
+          "casale": [
+            "Nie podano",
+            "Nie",
+            "Tak",
+            "Restauracje, spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Jak zajrzeć do środka bez rezerwacji pokoju",
+          "p": [
+            "Najprościej przyjść na lunch albo kawę: w każdym z dziesięciu jest restauracja lub bar. Niektóre sprzedają też dzień przy basenie albo w spa, a ceny większych hoteli są na naszych stronach o karnetach dziennych. Zadzwoń dzień wcześniej i zapytaj, zanim zrobisz zdjęcie stolikom innych gości."
+          ]
+        },
+        {
+          "h": "Hotele, które się nie zmieściły",
+          "p": [
+            "Blisko były MAP Boutique Hotel w Nikozji, z osłoną z aluminiowych prętów, i Heart Hotel, odnowiona rezydencja w Limassolu. Jeśli znasz budynek, który powinien tu być, napisz do nas."
+          ]
+        }
+      ],
+      "photosText": "Post SKY Interiors z pierwszymi pięcioma hotelami.",
+      "posts": {
+        "DePVwFTDT2T": "Pięć hoteli wybranych przez @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Który hotel na Cyprze dostał nagrodę za architekturę?",
+          "a": "M Boutique Hotel w Pafos dostał w 2025 roku Państwową Nagrodę Architektoniczną. Radisson Blu w Larnace ma dwie nagrody BIG SEE z 2019 roku, a Minthis był finalistą konkursu Building of the Year serwisu ArchDaily."
+        },
+        {
+          "q": "Czy są designerskie hotele w starych budynkach?",
+          "a": "Tak: Amyth of Nicosia w rezydencji z lat 20. XX wieku, Casale Panayiotis w siedmiu wiejskich domach i The Agora w miejscu dawnego targu w Lefkarze."
+        },
+        {
+          "q": "Czy można odwiedzić te hotele bez noclegu?",
+          "a": "Tak, na posiłek albo drinka, a w niektórych także na dzień przy basenie lub w spa. Zarezerwuj wcześniej."
+        },
+        {
+          "q": "Które są tylko dla dorosłych?",
+          "a": "Ayã Resort, M Boutique Hotel i The Agora."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Designhotels",
+      "h1": "Hotels auf Zypern mit sehenswerter Architektur",
+      "seoTitle": "Designhotels auf Zypern: 10 Häuser mit echter Architektur",
+      "desc": "Zehn Hotels auf Zypern, die mit Architektur und Innenräumen auffallen: wer sie entwarf, was besonders ist, wer Preise gewann, wie man ohne Zimmer hineinkommt.",
+      "kicker": "Zehn Hotels, ihre Architekten und wie man ohne Zimmer hineinschaut",
+      "lead": "Die meisten Hotels an Zyperns Küste sehen einander ähnlich. Diese zehn nicht. Manche sind Neubauten bekannter Büros, andere waren ein alter Markt, eine Stadtvilla oder ein halbes Dorf und haben ein zweites Leben bekommen. Am Anfang der Liste stand ein Beitrag von SKY Interiors, einem Studio für Innengestaltung in Limassol, mit fünf Hotels. Wir haben nachgesehen, wer sie entworfen hat, und fünf weitere ergänzt, die Preise gewonnen haben oder eine gute Geschichte erzählen.",
+      "facts": [
+        {
+          "k": "Am neuesten",
+          "v": "Ayã Resort und Amyth of Nicosia, beide 2025"
+        },
+        {
+          "k": "Staatspreis für Architektur",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Michelin Key",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Am kleinsten",
+          "v": "Amyth of Nicosia, 10 Zimmer"
+        },
+        {
+          "k": "Nur für Erwachsene",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Neue Mauern",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges und Radisson Blu wurden von Grund auf neu gebaut. Jedes hat eine klare Idee. Das Ayã ist ein weißes Dorf mit Wasser zwischen den Häusern. In Minthis folgen niedrige Häuser aus heimischem Stein dem Hügel, sodass man sie aus der Ferne kaum sieht. Amara und Cap St Georges richten alles zum Meer hin aus. Das Radisson Blu steht mit zwei schmalen Türmen über dem Hafen."
+          ]
+        },
+        {
+          "h": "Alte Mauern, neues Leben",
+          "p": [
+            "Bei den anderen fünf war schon etwas da. Das Amyth ist eine Stadtvilla, die 25 Jahre leer stand. The Agora war ein Dorfmarkt, das Casale Panayiotis besteht aus sieben Dorfhäusern. M Boutique und Almyra sind Hotels am Meer aus dem vergangenen Jahrhundert. Ihre Architekten behielten das alte Gerüst, statt es abzureißen."
+          ]
+        }
+      ],
+      "itemsH": "Zehn Hotels, neu und alt",
+      "itemsP": "Die ersten fünf stammen aus dem Beitrag, die anderen fünf haben wir ergänzt.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 Suiten, 2025",
+          "p": [
+            "Architektur: MITA & Associates aus Ayia Napa. Innenräume: AT Design Studio. Weiße, gerundete Wände, drei hohe Bögen am Eingang, rauer Stein, Leinen und Holz, dazu ein Hauch Indonesien. Das Hotel liegt nicht am Strand und sagt selbst, dass man den Meerblick nicht braucht."
+          ],
+          "chips": [
+            "Nur für Erwachsene",
+            "Day Pass am Pool im Sommer"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, oberhalb von Paphos. 50 Suiten und Villen, 2023",
+          "p": [
+            "Woods Bagot aus London hat alles entworfen, vom Masterplan bis zu den Stühlen, zusammen mit dem einheimischen Architekten Antreas Ioannou. Gelber Kalkstein, dunkles Holz und Innenhöfe wie in den Bergdörfern. Rund um die Häuser wurden mehr als 70.000 Bäume und Sträucher gepflanzt. Finalist beim Preis „Building of the Year“ von ArchDaily."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Altstadt von Nikosia. 10 Zimmer, 2025",
+          "p": [
+            "Eine Stadtvilla aus den 1920er-Jahren, wiederhergestellt vom Architekten Eraclis Papachristou, mit Innenräumen von Maria Neophytou. Die bemalten Decken wurden von Hand restauriert. Am schönsten sind die blauen Fensterläden, die Steinrahmen und die Bögen im Innenhof, und die sieht man auch beim Mittagessen."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Restaurant für alle"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 Zimmer, 2019",
+          "p": [
+            "Das Gebäude stammt von SB Architects, die Innenräume von Rockwell Group und Wilson Associates. Schlichte Steinquader, offene Höfe, alte Olivenbäume und Sichtblenden aus Holz. Bei den Erdarbeiten kamen eine antike Mauer und ein Brunnen zum Vorschein, beide gehören heute zum Spa."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Alle Zimmer zum Meer"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 Zimmer, 2022",
+          "p": [
+            "Niedrige Flügel aus Stein und Glas, die sich zum Meer hin abstufen, dazwischen Olivenbäume und eine hohe gläserne Lobby. Wer das Hotel entworfen hat, haben wir nicht herausgefunden: Es nennt den Namen nicht. Das Projekt gewann noch vor der Eröffnung einen International Property Award."
+          ],
+          "chips": [
+            "Architekt nicht genannt",
+            "Alle Zimmer zum Meer"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. 77 Zimmer, 2024",
+          "p": [
+            "Hier stand seit 1977 das Daphne Hotel. Der Architekt Andreas Vardas behielt die beiden Flügel und die runden Treppenhäuser und verband sie mit einem Neubau aus Sichtbeton und warmem Holz. 2025 gab es dafür den Staatspreis für Architektur."
+          ],
+          "chips": [
+            "Nur für Erwachsene",
+            "Staatspreis 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 Zimmer, 2022",
+          "p": [
+            "Der Dorfmarkt aus den 1920er-Jahren war eingestürzt, deshalb ist fast alles neu, nur das Eingangstor nicht. Die Innenräume hat Emilie Green Novél aus dem Kreis der Eigentümer gestaltet: gestreifte Liegen, grüner Terrazzo, Eichenböden und Drucke, die an die Hühner und Esel erinnern, die hier früher verkauft wurden."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Nur für Erwachsene"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaka. 106 Zimmer, 2018",
+          "p": [
+            "Panayides Spinazzola Architects setzten zwei getrennte Türme mit 16 und 12 Stockwerken auf einen gemeinsamen Sockel und gaben den vergessenen Straßen hinter dem Hafen ein Wahrzeichen. 2019 bekam das Haus zwei BIG SEE Awards."
+          ],
+          "chips": [
+            "Stadthotel",
+            "Zwei Designpreise"
+          ]
+        },
+        "almyra": {
+          "k": "Paphos, an der Uferpromenade. Rund 190 Zimmer",
+          "p": [
+            "Ein Hotel vom Anfang der 1970er-Jahre, 2003 im Design von Joëlle Pléot aus Frankreich auf Weiß und einfache Linien reduziert. Auch die Erneuerung der Zimmer 2020 ist ein Entwurf von Pléot. Weiße Segel über dem Pool und nichts Überflüssiges."
+          ],
+          "chips": [
+            "Ganzjährig geöffnet",
+            "Day Pass"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 Zimmer",
+          "p": [
+            "Hier ist das Hotel das Dorf: Zimmer in sieben alten Häusern, dazwischen Cafés und ein Spa. John Papadouris, Ingenieur und im Dorf geboren, hat sie zusammen mit der Antikenverwaltung in Stein und Holz restauriert. Ein Aufzug verbindet die Schwefelquellen mit der oberen Straße."
+          ],
+          "chips": [
+            "Bergdorf",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "Alle zehn im Vergleich",
+        "note": "Winter 2026/27, soweit wir es bis Ende Dezember 2026 bestätigen konnten. Die Preise ändern sich jeden Tag, deshalb nennen wir keine.",
+        "cols": [
+          "Hotel",
+          "Architekt",
+          "Nur für Erwachsene",
+          "Diesen Winter geöffnet",
+          "Ohne Zimmer"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Ja",
+            "Nicht bestätigt",
+            "Day Pass am Pool im Sommer, Restaurant"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Nein",
+            "Nicht bestätigt",
+            "Golf, Spa-Tag, Restaurant"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Nicht angegeben",
+            "Keine Schließzeit gefunden",
+            "Restaurant"
+          ],
+          "amara": [
+            "SB Architects",
+            "Nein",
+            "Ja",
+            "Restaurants, Day Pass, Spa"
+          ],
+          "cap-st-georges": [
+            "Nicht genannt",
+            "Nein",
+            "Ja",
+            "Restaurants, Spa-Anwendungen"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Ja",
+            "Ja",
+            "Restaurant, Dachbar, Spa"
+          ],
+          "agora": [
+            "Nicht genannt",
+            "Ja",
+            "Ja",
+            "Restaurant, Bar, Tag am Pool"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Nein",
+            "Ja, mit Festprogramm",
+            "Bar und Restaurant"
+          ],
+          "almyra": [
+            "Quellen uneinig",
+            "Nein",
+            "Ja",
+            "Day Pass"
+          ],
+          "casale": [
+            "Nicht genannt",
+            "Nein",
+            "Ja",
+            "Restaurants, Spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Hineinschauen, ohne ein Zimmer zu buchen",
+          "p": [
+            "Am einfachsten geht es mit einem Mittagessen oder einem Kaffee: Alle zehn haben ein Restaurant oder eine Bar. Manche verkaufen auch einen Tag am Pool oder im Spa, und die Preise der größeren Hotels stehen auf unseren Day-Pass-Seiten. Einen Tag vorher anrufen und fragen, bevor man die Tische anderer Gäste fotografiert."
+          ]
+        },
+        {
+          "h": "Hotels, die nicht hineinpassten",
+          "p": [
+            "Das MAP Boutique Hotel in Nikosia mit seinem Vorhang aus Aluminiumstäben und das Heart Hotel, eine restaurierte Villa in Limassol, waren knapp dran. Wer ein Gebäude kennt, das hierher gehört, kann uns gern schreiben."
+          ]
+        }
+      ],
+      "photosText": "Der Beitrag von SKY Interiors mit den ersten fünf Hotels.",
+      "posts": {
+        "DePVwFTDT2T": "Fünf Hotels, ausgewählt von @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Welches Hotel auf Zypern hat einen Architekturpreis gewonnen?",
+          "a": "Das M Boutique Hotel in Paphos bekam 2025 den Staatspreis für Architektur. Das Radisson Blu in Larnaka hat zwei BIG SEE Awards von 2019, und Minthis war Finalist beim Preis „Building of the Year“ von ArchDaily."
+        },
+        {
+          "q": "Gibt es Designhotels in alten Gebäuden?",
+          "a": "Ja: Amyth of Nicosia in einer Stadtvilla aus den 1920er-Jahren, Casale Panayiotis in sieben Dorfhäusern und The Agora an der Stelle eines alten Marktes in Lefkara."
+        },
+        {
+          "q": "Kann man diese Hotels besuchen, ohne dort zu übernachten?",
+          "a": "Ja, zum Essen oder auf ein Getränk, und in einigen auch für einen Tag am Pool oder im Spa. Vorher reservieren."
+        },
+        {
+          "q": "Welche sind nur für Erwachsene?",
+          "a": "Ayã Resort, M Boutique Hotel und The Agora."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Designhotell",
+      "h1": "Hotell på Cypern som är värda att se för arkitekturen",
+      "seoTitle": "Designhotell på Cypern: 10 med riktig arkitektur",
+      "desc": "Tio hotell på Cypern som sticker ut med arkitektur och inredning: vem som ritade dem, vad som är speciellt, vilka som fått pris och hur du kommer in utan rum.",
+      "kicker": "Tio hotell, deras arkitekter och hur du får se insidan utan att boka rum",
+      "lead": "De flesta hotell vid havet på Cypern liknar varandra. De här tio gör det inte. Några är nya byggnader av kända arkitektkontor, andra är en gammal marknad, ett herrskapshus eller en halv by som har fått nytt liv. Listan började med ett inlägg om fem hotell från inredningsstudion SKY Interiors i Limassol. Vi kontrollerade vilka arkitekterna var och lade till fem hotell till som har fått priser eller har en bra historia.",
+      "facts": [
+        {
+          "k": "Nyast",
+          "v": "Ayã Resort och Amyth of Nicosia, båda 2025"
+        },
+        {
+          "k": "Statligt arkitekturpris",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Michelin Key",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Minst",
+          "v": "Amyth of Nicosia, 10 rum"
+        },
+        {
+          "k": "Bara för vuxna",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Nya väggar",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges och Radisson Blu byggdes från grunden. Vart och ett har en tydlig idé. Ayã är en vit by med vatten mellan husen. På Minthis följer låga hus av lokal sten kullens form, så på håll märks de knappt. Amara och Cap St Georges vänder allt mot havet. Radisson Blu reser sig över hamnen som två smala torn."
+          ]
+        },
+        {
+          "h": "Gamla väggar, nytt liv",
+          "p": [
+            "De andra fem utgick från något som redan fanns. Amyth är ett herrskapshus inne i staden som stod tomt i 25 år. The Agora var byns marknad, och Casale Panayiotis är sju byhus. M Boutique och Almyra är hotell vid havet från förra seklet, och där behöll arkitekterna den gamla stommen i stället för att riva den."
+          ]
+        }
+      ],
+      "itemsH": "Tio hotell, nya och gamla",
+      "itemsP": "De fem första kommer från inlägget, de andra fem har vi lagt till.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 sviter, 2025",
+          "p": [
+            "Arkitekter: MITA & Associates från Ayia Napa. Inredning: AT Design Studio. Vita, rundade väggar, tre höga valv vid entrén, grov sten, linne och trä, med en gnutta Indonesien. Hotellet ligger inte vid stranden, och säger självt att man inte behöver havsutsikten."
+          ],
+          "chips": [
+            "Bara för vuxna",
+            "Dagspass till poolen på sommaren"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, ovanför Pafos. 50 sviter och villor, 2023",
+          "p": [
+            "Woods Bagot i London ritade alltihop, från områdesplanen till stolarna, tillsammans med den lokala arkitekten Antreas Ioannou. Gul kalksten, mörkt trä och innergårdar som i bergsbyarna. Fler än 70 000 träd och buskar planterades runt husen. Finalist i ArchDailys Building of the Year."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Gamla stan i Nicosia. 10 rum, 2025",
+          "p": [
+            "Ett herrskapshus från 1920-talet som har fått liv igen genom arkitekten Eraclis Papachristou, med inredning av Maria Neophytou. De målade innertaken restaurerades för hand. Bäst är de blå fönsterluckorna, stenomfattningarna och valven på innergården, och dem kan du titta på medan du äter lunch."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Restaurang för alla"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 rum, 2019",
+          "p": [
+            "Byggnaden är ritad av SB Architects, inredningen av Rockwell Group och Wilson Associates. Enkla stenblock, öppna gårdar, gamla olivträd och träskärmar. Under grävarbetet hittades en antik mur och en brunn, och båda ingår nu i spat."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Alla rum mot havet"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 rum, 2022",
+          "p": [
+            "Låga längor av sten och glas som trappar sig ner mot havet, med olivträd emellan och en hög lobby i glas. Vi hittade inte vem som har ritat hotellet: det uppger inte sin arkitekt. Projektet fick ett International Property Award redan före öppningen."
+          ],
+          "chips": [
+            "Arkitekt anges inte",
+            "Alla rum mot havet"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Pafos. 77 rum, 2024",
+          "p": [
+            "Här låg Daphne Hotel från 1977. Arkitekten Andreas Vardas behöll de två flyglarna och de runda trapporna och band ihop dem med en ny byggnad av rå betong och varmt trä. År 2025 belönades hotellet med det statliga arkitekturpriset."
+          ],
+          "chips": [
+            "Bara för vuxna",
+            "Statligt pris 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 rum, 2022",
+          "p": [
+            "Byns marknad från 1920-talet hade rasat, så nästan allt är nytt utom porten på framsidan. Emilie Green Novél, som är en av ägarna, har formgett inredningen: randiga solstolar, grön terrazzo, ekgolv och tryck som påminner om hönsen och åsnorna som en gång såldes här."
+          ],
+          "chips": [
+            "Michelin Key",
+            "Bara för vuxna"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaca. 106 rum, 2018",
+          "p": [
+            "Panayides Spinazzola Architects ställde två fristående torn, 16 och 12 våningar höga, på en gemensam bas och gav de bortglömda gatorna bakom hamnen ett landmärke. Två priser från BIG SEE 2019."
+          ],
+          "chips": [
+            "Stadshotell",
+            "Två designpriser"
+          ]
+        },
+        "almyra": {
+          "k": "Pafos, vid strandpromenaden. Omkring 190 rum",
+          "p": [
+            "Ett hotell från början av 1970-talet som skalades av till vitt och enkla linjer 2003 av den franska formgivaren Joëlle Pléot, som kom tillbaka 2020 och gjorde om rummen. Vita segel över poolen och ingenting överflödigt."
+          ],
+          "chips": [
+            "Öppet året runt",
+            "Dagspass"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 rum",
+          "p": [
+            "Här är hotellet själva byn: rum i sju gamla hus, med kaféer och ett spa emellan. John Papadouris, ingenjör och född i byn, restaurerade husen i sten och trä tillsammans med Antikvitetsdepartementet. En hiss förbinder svavelkällorna med den övre gatan."
+          ],
+          "chips": [
+            "Bergsby",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "Alla tio sida vid sida",
+        "note": "Vintern 2026/27, så långt vi kunde bekräfta i slutet av december 2026. Priserna ändras varje dag, så vi anger inga.",
+        "cols": [
+          "Hotell",
+          "Arkitekt",
+          "Bara för vuxna",
+          "Öppet i vinter",
+          "Utan rum"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Ja",
+            "Inte bekräftat",
+            "Dagspass till poolen på sommaren, restaurang"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Nej",
+            "Inte bekräftat",
+            "Golf, spadag, restaurang"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Anges inte",
+            "Inga stängningsdatum hittade",
+            "Restaurang"
+          ],
+          "amara": [
+            "SB Architects",
+            "Nej",
+            "Ja",
+            "Restauranger, dagspass, spa"
+          ],
+          "cap-st-georges": [
+            "Anges inte",
+            "Nej",
+            "Ja",
+            "Restauranger, spabehandlingar"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Ja",
+            "Ja",
+            "Restaurang, takbar, spa"
+          ],
+          "agora": [
+            "Anges inte",
+            "Ja",
+            "Ja",
+            "Restaurang, bar, dag vid poolen"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Nej",
+            "Ja, med julprogram",
+            "Bar och restaurang"
+          ],
+          "almyra": [
+            "Källorna går isär",
+            "Nej",
+            "Ja",
+            "Dagspass"
+          ],
+          "casale": [
+            "Anges inte",
+            "Nej",
+            "Ja",
+            "Restauranger, spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Så får du se insidan utan att boka rum",
+          "p": [
+            "Det enklaste är en lunch eller en kaffe: alla tio har en restaurang eller en bar. Några säljer också en dag vid poolen eller i spat. Priserna för de större hotellen finns på våra sidor om dagspass. Ring en dag i förväg, och fråga innan du fotograferar andra gästers bord."
+          ]
+        },
+        {
+          "h": "Hotell som inte kom med",
+          "p": [
+            "MAP Boutique Hotel i Nicosia, med sin skärm av aluminiumstänger, och Heart Hotel, ett restaurerat herrskapshus i Limassol, var nära att komma med. Känner du till en byggnad som borde finnas här får du gärna skriva till oss."
+          ]
+        }
+      ],
+      "photosText": "Inlägget från SKY Interiors med de fem första hotellen.",
+      "posts": {
+        "DePVwFTDT2T": "Fem hotell som @sky.interiors.cyprus har valt ut"
+      },
+      "faq": [
+        {
+          "q": "Vilket hotell på Cypern har fått ett arkitekturpris?",
+          "a": "M Boutique Hotel i Pafos fick det statliga arkitekturpriset 2025. Radisson Blu i Larnaca har två priser från BIG SEE från 2019, och Minthis var finalist i ArchDailys Building of the Year."
+        },
+        {
+          "q": "Finns det designhotell i gamla byggnader?",
+          "a": "Ja: Amyth of Nicosia i ett herrskapshus från 1920-talet, Casale Panayiotis i sju byhus och The Agora på platsen för en gammal marknad i Lefkara."
+        },
+        {
+          "q": "Kan jag besöka hotellen utan att bo där?",
+          "a": "Ja, för att äta eller ta en drink, och på några av dem för en dag vid poolen eller i spat. Boka i förväg."
+        },
+        {
+          "q": "Vilka är bara för vuxna?",
+          "a": "Ayã Resort, M Boutique Hotel och The Agora."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Hoteluri de design",
+      "h1": "Hoteluri din Cipru care merită văzute pentru arhitectura lor",
+      "seoTitle": "Hoteluri de design în Cipru: 10 cu arhitectură adevărată",
+      "desc": "Zece hoteluri din Cipru remarcabile prin arhitectură și interioare: cine le-a proiectat, ce au special, care au premii și cum intri fără să fii cazat.",
+      "kicker": "Zece hoteluri, arhitecții lor și cum le vezi pe dinăuntru fără să iei o cameră",
+      "lead": "Cele mai multe hoteluri de pe malul mării din Cipru seamănă între ele. Acestea zece, nu. Unele sunt clădiri noi, făcute de studiouri cunoscute, altele sunt o piață veche, un conac sau o jumătate de sat care au primit o a doua viață. Lista a pornit de la o postare cu cinci hoteluri a unui studio de design interior din Limassol, SKY Interiors. Am verificat cine sunt arhitecții și am adăugat încă cinci, care au premii sau o poveste bună.",
+      "facts": [
+        {
+          "k": "Cele mai noi",
+          "v": "Ayã Resort și Amyth of Nicosia, ambele din 2025"
+        },
+        {
+          "k": "Premiul de Stat pentru Arhitectură",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Cheie Michelin",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Cel mai mic",
+          "v": "Amyth of Nicosia, 10 camere"
+        },
+        {
+          "k": "Doar pentru adulți",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ziduri noi",
+          "p": [
+            "Ayã, Minthis, Amara, Cap St Georges și Radisson Blu au fost construite de la zero. Fiecare are o idee clară. Ayã e un sat alb cu apă între case. La Minthis, casele joase din piatră locală urmează linia dealului, așa că de departe aproape că nu le vezi. La Amara și la Cap St Georges, totul e întors spre mare. Radisson Blu se ridică deasupra portului ca două turnuri subțiri."
+          ]
+        },
+        {
+          "h": "Ziduri vechi, viață nouă",
+          "p": [
+            "Celelalte cinci au pornit de la ceva ce exista deja. Amyth e un conac de oraș care a stat gol 25 de ani. The Agora era piața unui sat, iar Casale Panayiotis înseamnă șapte case de sat. M Boutique și Almyra sunt hoteluri de pe malul mării din secolul trecut, iar arhitecții lor au păstrat vechea structură în loc să o dărâme."
+          ]
+        }
+      ],
+      "itemsH": "Zece hoteluri, noi și vechi",
+      "itemsP": "Primele cinci sunt din postare, pe celelalte cinci le-am adăugat noi.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 de suite, 2025",
+          "p": [
+            "Arhitecți: MITA & Associates din Ayia Napa. Interioare: AT Design Studio. Pereți albi rotunjiți, trei arcade înalte la intrare, piatră brută, in și lemn, cu o notă indoneziană. Hotelul nu e pe plajă și spune chiar el că nu ai nevoie de vedere la mare."
+          ],
+          "chips": [
+            "Doar pentru adulți",
+            "Day pass la piscină vara"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, deasupra orașului Paphos. 50 de suite și vile, 2023",
+          "p": [
+            "Studioul Woods Bagot din Londra a proiectat totul, de la planul general până la scaune, împreună cu arhitectul local Antreas Ioannou. Calcar galben, lemn închis la culoare și curți ca în satele de munte. În jurul caselor au fost plantați peste 70.000 de copaci și arbuști. Finalist la premiul Building of the Year al site-ului ArchDaily."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Orașul vechi din Nicosia. 10 camere, 2025",
+          "p": [
+            "Un conac din anii 1920, readus la viață de arhitectul Eraclis Papachristou, cu interioare de Maria Neophytou. Tavanele pictate au fost restaurate de mână. Cele mai frumoase sunt obloanele albastre, ancadramentele de piatră și arcadele din curte, iar pe toate le poți vedea luând prânzul acolo."
+          ],
+          "chips": [
+            "Cheie Michelin",
+            "Restaurant deschis tuturor"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 camere, 2019",
+          "p": [
+            "Clădirea e proiectată de SB Architects, interioarele, de Rockwell Group și Wilson Associates. Blocuri simple de piatră, curți deschise, măslini bătrâni și paravane de lemn. La săpături, muncitorii au dat peste un zid antic și o fântână, iar acum ambele fac parte din spa."
+          ],
+          "chips": [
+            "Cheie Michelin",
+            "Toate camerele spre mare"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 camere, 2022",
+          "p": [
+            "Aripi joase de piatră și sticlă care coboară în trepte spre mare, cu măslini între ele și un hol înalt de sticlă. Nu am aflat cine a proiectat hotelul: acesta nu își numește arhitectul. Proiectul a câștigat un International Property Award încă înainte de deschidere."
+          ],
+          "chips": [
+            "Arhitect nemenționat",
+            "Toate camerele spre mare"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. 77 de camere, 2024",
+          "p": [
+            "Din 1977, aici a fost Daphne Hotel. Arhitectul Andreas Vardas a păstrat cele două aripi și scările rotunde și le-a legat printr-o clădire nouă, din beton brut și lemn în tonuri calde. În 2025 hotelul a câștigat Premiul de Stat pentru Arhitectură."
+          ],
+          "chips": [
+            "Doar pentru adulți",
+            "Premiul de Stat 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 camere, 2022",
+          "p": [
+            "Piața satului, din anii 1920, se prăbușise, așa că aproape totul e nou, în afară de poarta din față. Interioarele le-a proiectat Emilie Green Novél, unul dintre proprietari: șezlonguri în dungi, terrazzo verde, podele de stejar și imprimeuri care amintesc de găinile și măgarii vânduți cândva aici."
+          ],
+          "chips": [
+            "Cheie Michelin",
+            "Doar pentru adulți"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaca. 106 camere, 2018",
+          "p": [
+            "Panayides Spinazzola Architects au așezat două turnuri separate, de 16 și 12 etaje, pe aceeași bază și au dat un reper străzilor uitate din spatele portului. Două premii BIG SEE în 2019."
+          ],
+          "chips": [
+            "Hotel de oraș",
+            "Două premii de design"
+          ]
+        },
+        "almyra": {
+          "k": "Paphos, pe faleză. Circa 190 de camere",
+          "p": [
+            "Un hotel de la începutul anilor 1970, redus în 2003 la alb și linii simple de Joëlle Pléot, designer din Franța, care a revenit în 2020 ca să refacă și camerele. Pânze albe deasupra piscinei și nimic în plus."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Day pass"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 de camere",
+          "p": [
+            "Aici hotelul e chiar satul: camere în șapte case vechi, cu cafenele și un spa între ele. John Papadouris, inginer născut în sat, le-a restaurat în piatră și lemn împreună cu Departamentul de Antichități. Un lift leagă izvoarele sulfuroase de strada de sus."
+          ],
+          "chips": [
+            "Sat de munte",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "Cele zece hoteluri, comparate",
+        "note": "Iarna 2026/27, atât cât am putut confirma până la sfârșitul lui decembrie 2026. Prețurile se schimbă în fiecare zi, așa că nu le dăm.",
+        "cols": [
+          "Hotel",
+          "Arhitect",
+          "Doar pentru adulți",
+          "Deschis iarna aceasta",
+          "Fără cameră"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Da",
+            "Neconfirmat",
+            "Day pass la piscină vara, restaurant"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Nu",
+            "Neconfirmat",
+            "Golf, zi la spa, restaurant"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Nu se precizează",
+            "Nu am găsit date de închidere",
+            "Restaurant"
+          ],
+          "amara": [
+            "SB Architects",
+            "Nu",
+            "Da",
+            "Restaurante, day pass, spa"
+          ],
+          "cap-st-georges": [
+            "Nemenționat",
+            "Nu",
+            "Da",
+            "Restaurante, tratamente la spa"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Da",
+            "Da",
+            "Restaurant, bar pe acoperiș, spa"
+          ],
+          "agora": [
+            "Nemenționat",
+            "Da",
+            "Da",
+            "Restaurant, bar, zi la piscină"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Nu",
+            "Da, cu program de sărbători",
+            "Bar și restaurant"
+          ],
+          "almyra": [
+            "Sursele se contrazic",
+            "Nu",
+            "Da",
+            "Day pass"
+          ],
+          "casale": [
+            "Nemenționat",
+            "Nu",
+            "Da",
+            "Restaurante, spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Cum le vezi pe dinăuntru fără să rezervi o cameră",
+          "p": [
+            "Cel mai simplu e să vii la prânz sau la o cafea: toate zece au un restaurant sau un bar. Unele vând și o zi la piscină sau la spa, iar prețurile pentru hotelurile mai mari sunt pe paginile noastre de day pass. Sună cu o zi înainte și cere voie înainte să fotografiezi mesele altor oaspeți."
+          ]
+        },
+        {
+          "h": "Hoteluri care nu au intrat pe listă",
+          "p": [
+            "MAP Boutique Hotel din Nicosia, cu paravanul lui din bare de aluminiu, și Heart Hotel, un conac restaurat din Limassol, au fost aproape să intre. Dacă știi o clădire care ar trebui să fie aici, scrie-ne."
+          ]
+        }
+      ],
+      "photosText": "Postarea SKY Interiors cu primele cinci hoteluri.",
+      "posts": {
+        "DePVwFTDT2T": "Cinci hoteluri alese de @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Ce hotel din Cipru a câștigat un premiu de arhitectură?",
+          "a": "M Boutique Hotel din Paphos a câștigat Premiul de Stat pentru Arhitectură în 2025. Radisson Blu din Larnaca are două premii BIG SEE din 2019, iar Minthis a fost finalist la Building of the Year, premiul site-ului ArchDaily."
+        },
+        {
+          "q": "Există hoteluri de design în clădiri vechi?",
+          "a": "Da: Amyth of Nicosia, într-un conac din anii 1920, Casale Panayiotis, în șapte case de sat, și The Agora, pe locul unei vechi piețe din Lefkara."
+        },
+        {
+          "q": "Pot vizita aceste hoteluri fără să fiu cazat?",
+          "a": "Da, la masă sau la un pahar, iar în unele dintre ele și pentru o zi la piscină sau la spa. Rezervă din timp."
+        },
+        {
+          "q": "Care sunt doar pentru adulți?",
+          "a": "Ayã Resort, M Boutique Hotel și The Agora."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Hôtels design",
+      "h1": "Les hôtels de Chypre à voir pour leur architecture",
+      "seoTitle": "Hôtels design à Chypre : 10 adresses pour l'architecture",
+      "desc": "Dix hôtels de Chypre remarquables par leur architecture et leurs intérieurs : qui les a conçus, ce qui les distingue, lesquels sont primés, comment y entrer.",
+      "kicker": "Dix hôtels, leurs architectes, et comment voir l'intérieur sans prendre de chambre",
+      "lead": "À Chypre, la plupart des hôtels de bord de mer se ressemblent. Pas ces dix-là. Certains sont des bâtiments neufs signés par des agences connues, d'autres un ancien marché, une demeure ou la moitié d'un village qui ont trouvé une seconde vie. Au départ de cette liste, il y a une publication de SKY Interiors, un studio d'architecture d'intérieur de Limassol, avec cinq hôtels. Nous avons vérifié qui les a conçus et ajouté cinq autres hôtels, primés ou avec une belle histoire.",
+      "facts": [
+        {
+          "k": "Les plus récents",
+          "v": "Ayã Resort et Amyth of Nicosia, tous deux en 2025"
+        },
+        {
+          "k": "Prix d'État d'architecture",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Clé Michelin",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Le plus petit",
+          "v": "Amyth of Nicosia, 10 chambres"
+        },
+        {
+          "k": "Réservés aux adultes",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Des murs neufs",
+          "p": [
+            "Ayã, Minthis, l'Amara, le Cap St Georges et le Radisson Blu ont été construits de zéro. Chacun a une idée claire. Ayã est un village blanc avec de l'eau entre les maisons. À Minthis, des maisons basses en pierre locale suivent la colline : de loin, on les voit à peine. L'Amara et le Cap St Georges tournent tout vers la mer. Le Radisson Blu dresse deux tours minces au-dessus du port."
+          ]
+        },
+        {
+          "h": "De vieux murs, une nouvelle vie",
+          "p": [
+            "Les cinq autres sont partis de quelque chose qui existait déjà. Amyth est une demeure de ville restée vide pendant 25 ans. The Agora était un marché de village, le Casale Panayiotis réunit sept maisons villageoises. M Boutique et Almyra sont des hôtels de bord de mer du siècle dernier, et leurs architectes ont gardé l'ancienne structure au lieu de la démolir."
+          ]
+        }
+      ],
+      "itemsH": "Dix hôtels, neufs et anciens",
+      "itemsP": "Les cinq premiers viennent de la publication, les cinq autres sont nos ajouts.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 suites, 2025",
+          "p": [
+            "Architectes : MITA & Associates, d'Ayia Napa. Intérieurs : AT Design Studio. Des murs blancs arrondis, trois hautes arches à l'entrée, de la pierre brute, du lin et du bois, avec une touche d'Indonésie. L'hôtel n'est pas sur la plage, et il dit lui-même que l'on n'a pas besoin de la vue sur la mer."
+          ],
+          "chips": [
+            "Réservé aux adultes",
+            "Day pass piscine en été"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, au-dessus de Paphos. 50 suites et villas, 2023",
+          "p": [
+            "Woods Bagot, de Londres, a tout dessiné, du plan d'ensemble aux chaises, avec l'architecte local Antreas Ioannou. Du calcaire jaune, du bois sombre et des cours comme dans les villages de montagne. Plus de 70 000 arbres et arbustes ont été plantés autour des maisons. Le projet a été finaliste du prix Building of the Year d'ArchDaily."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Vieille ville de Nicosie. 10 chambres, 2025",
+          "p": [
+            "Une demeure des années 1920, ramenée à la vie par l'architecte Eraclis Papachristou, avec des intérieurs de Maria Neophytou. Les plafonds peints ont été restaurés à la main. Les volets bleus, les encadrements de pierre et les arcs de la cour sont ce qu'il y a de plus beau, et vous pouvez les voir en déjeunant."
+          ],
+          "chips": [
+            "Clé Michelin",
+            "Restaurant ouvert à tous"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 chambres, 2019",
+          "p": [
+            "Le bâtiment est de SB Architects, les intérieurs de Rockwell Group et Wilson Associates. Des blocs de pierre tout simples, des cours ouvertes, de vieux oliviers et des écrans de bois. En creusant, les ouvriers ont trouvé un mur antique et un puits, qui font aujourd'hui partie du spa."
+          ],
+          "chips": [
+            "Clé Michelin",
+            "Toutes les chambres face à la mer"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 chambres, 2022",
+          "p": [
+            "Des ailes basses en pierre et en verre qui descendent vers la mer, avec des oliviers entre elles et un haut hall vitré. Nous n'avons pas trouvé qui a conçu l'hôtel : il ne donne pas le nom de son architecte. Le projet a reçu un International Property Award avant l'ouverture."
+          ],
+          "chips": [
+            "Architecte non indiqué",
+            "Toutes les chambres face à la mer"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Paphos. 77 chambres, 2024",
+          "p": [
+            "Depuis 1977, il y avait ici le Daphne Hotel. L'architecte Andreas Vardas a gardé ses deux ailes et ses escaliers ronds et les a reliés par un nouveau bâtiment en béton brut et en bois aux tons chauds. En 2025, l'hôtel a reçu le Prix d'État d'architecture."
+          ],
+          "chips": [
+            "Réservé aux adultes",
+            "Prix d'État 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 chambres, 2022",
+          "p": [
+            "Le marché du village, des années 1920, s'était effondré : presque tout est donc neuf, sauf le portail d'entrée. Emilie Green Novél, copropriétaire, a dessiné les intérieurs : transats rayés, terrazzo vert, sols en chêne et motifs qui rappellent les poules et les ânes vendus ici autrefois."
+          ],
+          "chips": [
+            "Clé Michelin",
+            "Réservé aux adultes"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaca. 106 chambres, 2018",
+          "p": [
+            "Panayides Spinazzola Architects a posé deux tours séparées, de 16 et 12 étages, sur un même socle et a donné un repère aux rues oubliées derrière le port. Deux prix BIG SEE en 2019."
+          ],
+          "chips": [
+            "Hôtel en ville",
+            "Deux prix de design"
+          ]
+        },
+        "almyra": {
+          "k": "Paphos, sur le front de mer. Environ 190 chambres",
+          "p": [
+            "Un hôtel du début des années 1970, ramené en 2003 au blanc et à des lignes simples par la designer française Joëlle Pléot, revenue refaire les chambres en 2020. Des voiles blanches au-dessus de la piscine et rien de trop."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Day pass"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 chambres",
+          "p": [
+            "Ici, l'hôtel, c'est le village : des chambres dans sept vieilles maisons, avec des cafés et un spa entre elles. John Papadouris, ingénieur né au village, les a restaurées en pierre et en bois avec le Département des Antiquités. Un ascenseur relie les sources sulfureuses à la rue du haut."
+          ],
+          "chips": [
+            "Village de montagne",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "Les dix hôtels comparés",
+        "note": "Hiver 2026/27, d'après ce que nous avons pu confirmer à la fin de décembre 2026. Les prix changent tous les jours : nous ne les donnons donc pas.",
+        "cols": [
+          "Hôtel",
+          "Architecte",
+          "Réservé aux adultes",
+          "Ouvert cet hiver",
+          "Sans chambre"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Oui",
+            "Non confirmé",
+            "Day pass piscine en été, restaurant"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Non",
+            "Non confirmé",
+            "Golf, journée spa, restaurant"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Non précisé",
+            "Aucune date de fermeture trouvée",
+            "Restaurant"
+          ],
+          "amara": [
+            "SB Architects",
+            "Non",
+            "Oui",
+            "Restaurants, day pass, spa"
+          ],
+          "cap-st-georges": [
+            "Non indiqué",
+            "Non",
+            "Oui",
+            "Restaurants, soins au spa"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Oui",
+            "Oui",
+            "Restaurant, bar sur le toit, spa"
+          ],
+          "agora": [
+            "Non indiqué",
+            "Oui",
+            "Oui",
+            "Restaurant, bar, journée piscine"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Non",
+            "Oui, programme de fêtes",
+            "Bar et restaurant"
+          ],
+          "almyra": [
+            "Les sources divergent",
+            "Non",
+            "Oui",
+            "Day pass"
+          ],
+          "casale": [
+            "Non indiqué",
+            "Non",
+            "Oui",
+            "Restaurants, spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Voir l'intérieur sans réserver de chambre",
+          "p": [
+            "Le plus simple est d'y déjeuner ou d'y prendre un café : les dix hôtels ont tous un restaurant ou un bar. Certains vendent aussi une journée à la piscine ou au spa ; les prix des plus grands hôtels sont sur nos pages day pass. Appelez la veille, et demandez avant de photographier les tables des autres clients."
+          ]
+        },
+        {
+          "h": "Les hôtels que nous n'avons pas retenus",
+          "p": [
+            "Le MAP Boutique Hotel à Nicosie, avec son écran de barres d'aluminium, et le Heart Hotel, une demeure restaurée à Limassol, n'étaient pas loin d'y figurer. Si vous connaissez un bâtiment qui devrait être ici, écrivez-nous."
+          ]
+        }
+      ],
+      "photosText": "La publication de SKY Interiors avec les cinq premiers hôtels.",
+      "posts": {
+        "DePVwFTDT2T": "Cinq hôtels choisis par @sky.interiors.cyprus"
+      },
+      "faq": [
+        {
+          "q": "Quel hôtel de Chypre a reçu un prix d'architecture ?",
+          "a": "Le M Boutique Hotel, à Paphos, a reçu le Prix d'État d'architecture en 2025. Le Radisson Blu de Larnaca a deux prix BIG SEE de 2019, et Minthis a été finaliste du prix Building of the Year d'ArchDaily."
+        },
+        {
+          "q": "Y a-t-il des hôtels design dans des bâtiments anciens ?",
+          "a": "Oui : Amyth of Nicosia dans une demeure des années 1920, le Casale Panayiotis dans sept maisons villageoises, et The Agora à l'emplacement d'un ancien marché, à Lefkara."
+        },
+        {
+          "q": "Peut-on visiter ces hôtels sans y dormir ?",
+          "a": "Oui, pour un repas ou un verre, et dans certains pour une journée à la piscine ou au spa. Réservez à l'avance."
+        },
+        {
+          "q": "Lesquels sont réservés aux adultes ?",
+          "a": "Ayã Resort, M Boutique Hotel et The Agora."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Dizájnhotelek",
+      "h1": "Ciprusi szállodák, amelyeket az építészetük miatt érdemes megnézni",
+      "seoTitle": "Dizájnhotelek Cipruson: 10 szálloda igazi építészettel",
+      "desc": "Tíz ciprusi szálloda, amely az építészetével és a belső tereivel tűnik ki: ki tervezte, mi a különleges, melyik díjnyertes, és hogyan nézheti meg szoba nélkül.",
+      "kicker": "Tíz szálloda, az építészeik, és hogyan nézhet be szoba nélkül",
+      "lead": "A ciprusi tengerparti szállodák többsége hasonlít egymásra. Ez a tíz nem. Van köztük ismert irodák tervezte új épület, és van régi piac, kúria vagy egy fél falu, amely új életet kapott. A lista egy limassoli belsőépítész stúdió, a SKY Interiors bejegyzéséből indult, amelyben öt szálloda szerepelt. Utánanéztünk az építészeiknek, és hozzátettünk még ötöt, amelynek díja vagy jó története van.",
+      "facts": [
+        {
+          "k": "Legújabb",
+          "v": "Ayã Resort és Amyth of Nicosia, mindkettő 2025"
+        },
+        {
+          "k": "Állami Építészeti Díj",
+          "v": "M Boutique Hotel, 2025"
+        },
+        {
+          "k": "Michelin-kulcs",
+          "v": "Amara, Amyth of Nicosia, The Agora"
+        },
+        {
+          "k": "Legkisebb",
+          "v": "Amyth of Nicosia, 10 szoba"
+        },
+        {
+          "k": "Csak felnőtteknek",
+          "v": "Ayã, M Boutique, The Agora"
+        }
+      ],
+      "body": [
+        {
+          "h": "Új falak",
+          "p": [
+            "Az Ayã, a Minthis, az Amara, a Cap St Georges és a Radisson Blu a semmiből épült fel. Mindegyiknek egyetlen, világos alapötlete van. Az Ayã fehér falu, a házai között vízzel. A Minthisben helyi kőből rakott alacsony házak követik a domb vonalát, ezért messziről alig látszanak. Az Amara és a Cap St Georges mindent a tenger felé fordít. A Radisson Blu két karcsú toronyként áll a kikötő fölött."
+          ]
+        },
+        {
+          "h": "Régi falak, új élet",
+          "p": [
+            "A másik öt olyasmiből indult, ami már ott volt. Az Amyth városi kúria, amely 25 évig üresen állt. Az Agora falusi piac volt, a Casale Panayiotis pedig hét falusi ház. Az M Boutique és az Almyra múlt századi tengerparti szálloda, és az építészeik lebontás helyett megtartották a régi vázat."
+          ]
+        }
+      ],
+      "itemsH": "Tíz szálloda, új és régi",
+      "itemsP": "Az első öt a bejegyzésből való, a másik ötöt mi tettük hozzá.",
+      "items": {
+        "aya": {
+          "k": "Ayia Thekla, Ayia Napa. 48 lakosztály, 2025",
+          "p": [
+            "Építész: az Ayia Napa-i MITA & Associates. Belső terek: AT Design Studio. Lekerekített fehér falak, három magas ív a bejáratnál, durva kő, len és fa, egy csipetnyi Indonéziával. A szálloda nem a strandon van, és maga mondja, hogy itt nincs is szükség tengeri kilátásra."
+          ],
+          "chips": [
+            "Csak felnőtteknek",
+            "Nyáron medencés napijegy"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, Páfosz fölött. 50 lakosztály és villa, 2023",
+          "p": [
+            "Az egészet a londoni Woods Bagot tervezte, a beépítési tervtől a székekig, Antreas Ioannou helyi építésszel közösen. Sárga mészkő, sötét fa és olyan udvarok, mint a hegyi falvakban. A házak köré több mint 70 000 fát és bokrot ültettek. Az ArchDaily Building of the Year díjának döntőse volt."
+          ],
+          "chips": [
+            "Golf",
+            "Spa"
+          ]
+        },
+        "amyth": {
+          "k": "Nicosia óvárosa. 10 szoba, 2025",
+          "p": [
+            "Az 1920-as években épült kúriát Eraclis Papachristou építész keltette új életre, a belső terek Maria Neophytou munkái. A festett mennyezeteket kézzel restaurálták. A legszebbek a kék zsalugáterek, a kőkeretek és az udvar ívei, és ezeket ebéd közben is megnézheti."
+          ],
+          "chips": [
+            "Michelin-kulcs",
+            "Étterem mindenkinek"
+          ]
+        },
+        "amara": {
+          "k": "Limassol. 207 szoba, 2019",
+          "p": [
+            "Az épületet az SB Architects, a belső tereket a Rockwell Group és a Wilson Associates tervezte. Sima kőtömbök, nyitott udvarok, öreg olajfák és fából készült árnyékolók. A földmunkák közben egy ókori falra és egy kútra bukkantak, és ma mindkettő a spa része."
+          ],
+          "chips": [
+            "Michelin-kulcs",
+            "Minden szoba a tengerre néz"
+          ]
+        },
+        "cap-st-georges": {
+          "k": "Peyia. 202 szoba, 2022",
+          "p": [
+            "Kőből és üvegből épült alacsony szárnyak ereszkednek lépcsőzetesen a tenger felé, köztük olajfák, és van egy magas, üvegfalú előcsarnok. Azt nem találtuk meg, ki tervezte a szállodát: nem nevezi meg az építészét. A projekt még a nyitás előtt International Property Award díjat nyert."
+          ],
+          "chips": [
+            "Építész: nincs megadva",
+            "Minden szoba a tengerre néz"
+          ]
+        },
+        "m-boutique": {
+          "k": "Kato Páfosz. 77 szoba, 2024",
+          "p": [
+            "1977-től a Daphne Hotel állt itt. Andreas Vardas építész megtartotta a két szárnyát és a kerek lépcsőházait, és egy nyersbetonból és meleg tónusú fából készült új épülettel kötötte össze őket. 2025-ben elnyerte az Állami Építészeti Díjat."
+          ],
+          "chips": [
+            "Csak felnőtteknek",
+            "Állami díj 2025"
+          ]
+        },
+        "agora": {
+          "k": "Pano Lefkara. 18 szoba, 2022",
+          "p": [
+            "A falu 1920-as évekbeli piaca beomlott, ezért a főkapu kivételével szinte minden új. A belső tereket az egyik társtulajdonos, Emilie Green Novél tervezte: csíkos napozóágyak, zöld terrazzo, tölgyfa padló és nyomatok, amelyek az itt egykor árult csirkéket és szamarakat idézik."
+          ],
+          "chips": [
+            "Michelin-kulcs",
+            "Csak felnőtteknek"
+          ]
+        },
+        "radisson": {
+          "k": "Larnaca. 106 szoba, 2018",
+          "p": [
+            "A Panayides Spinazzola Architects két különálló, 16 és 12 szintes tornyot állított közös alapra, és ezzel jelképet adott a kikötő mögötti elfeledett utcáknak. 2019-ben két BIG SEE díjat kapott."
+          ],
+          "chips": [
+            "Városi szálloda",
+            "Két dizájndíj"
+          ]
+        },
+        "almyra": {
+          "k": "Páfosz, a tengerparton. Körülbelül 190 szoba",
+          "p": [
+            "Az 1970-es évek elején épült szállodát 2003-ban Joëlle Pléot francia tervező fehérre és egyszerű vonalakra csupaszította le, majd 2020-ban visszatért, és átalakította a szobákat. Fehér vitorlák a medence fölött, és semmi fölösleges."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Napijegy"
+          ]
+        },
+        "casale": {
+          "k": "Kalopanagiotis, Troodos. 41 szoba",
+          "p": [
+            "Itt maga a falu a szálloda: a szobák hét régi házban vannak, köztük kávézókkal és egy spával. John Papadouris, a faluban született mérnök kőből és fából állította helyre őket a Régészeti Hivatallal együtt. A kénes forrásokat lift köti össze a felső utcával."
+          ],
+          "chips": [
+            "Hegyi falu",
+            "Spa"
+          ]
+        }
+      },
+      "table": {
+        "h": "Mind a tíz egymás mellett",
+        "note": "A 2026/27-es tél, ahogy azt 2026. december végéig meg tudtuk erősíteni. Az árak naponta változnak, ezért nem adjuk meg őket.",
+        "cols": [
+          "Szálloda",
+          "Építész",
+          "Csak felnőtteknek",
+          "Nyitva ezen a télen",
+          "Szoba nélkül"
+        ],
+        "rows": {
+          "aya": [
+            "MITA & Associates",
+            "Igen",
+            "Nincs megerősítve",
+            "Nyáron medencés napijegy, étterem"
+          ],
+          "minthis": [
+            "Woods Bagot",
+            "Nem",
+            "Nincs megerősítve",
+            "Golf, spanap, étterem"
+          ],
+          "amyth": [
+            "Eraclis Papachristou",
+            "Nincs feltüntetve",
+            "Zárási dátumot nem találtunk",
+            "Étterem"
+          ],
+          "amara": [
+            "SB Architects",
+            "Nem",
+            "Igen",
+            "Éttermek, napijegy, spa"
+          ],
+          "cap-st-georges": [
+            "Nem nevezik meg",
+            "Nem",
+            "Igen",
+            "Éttermek, spakezelések"
+          ],
+          "m-boutique": [
+            "Andreas Vardas",
+            "Igen",
+            "Igen",
+            "Étterem, tetőbár, spa"
+          ],
+          "agora": [
+            "Nem nevezik meg",
+            "Igen",
+            "Igen",
+            "Étterem, bár, medencés nap"
+          ],
+          "radisson": [
+            "Panayides Spinazzola",
+            "Nem",
+            "Igen, ünnepi programmal",
+            "Bár és étterem"
+          ],
+          "almyra": [
+            "A források eltérnek",
+            "Nem",
+            "Igen",
+            "Napijegy"
+          ],
+          "casale": [
+            "Nem nevezik meg",
+            "Nem",
+            "Igen",
+            "Éttermek, spa"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Hogyan nézhet be szobafoglalás nélkül",
+          "p": [
+            "A legegyszerűbb egy ebéd vagy egy kávé: mind a tízben van étterem vagy bár. Némelyik egy napot is árul a medencénél vagy a spában; a nagyobb szállodák árait a napijegyes oldalainkon találja. Egy nappal előbb telefonáljon, és kérdezze meg, mielőtt más vendégek asztalát fényképezi."
+          ]
+        },
+        {
+          "h": "Szállodák, amelyek nem fértek be",
+          "p": [
+            "Kevésen múlt a nicosiai MAP Boutique Hotel, amelyet alumíniumrudakból álló rács takar, és a limassoli Heart Hotel, egy felújított kúria. Ha ismer olyan épületet, amelynek itt lenne a helye, írjon nekünk."
+          ]
+        }
+      ],
+      "photosText": "A SKY Interiors bejegyzése az első öt szállodával.",
+      "posts": {
+        "DePVwFTDT2T": "Öt szálloda @sky.interiors.cyprus válogatásában"
+      },
+      "faq": [
+        {
+          "q": "Melyik ciprusi szálloda nyert építészeti díjat?",
+          "a": "A páfoszi M Boutique Hotel 2025-ben elnyerte az Állami Építészeti Díjat. A larnacai Radisson Blu két BIG SEE díjat kapott 2019-ben, a Minthis pedig az ArchDaily Building of the Year díjának döntőse volt."
+        },
+        {
+          "q": "Vannak dizájnhotelek régi épületekben?",
+          "a": "Igen: az Amyth of Nicosia egy 1920-as évekbeli kúriában, a Casale Panayiotis hét falusi házban, az Agora pedig egy régi piac helyén, Lefkarában."
+        },
+        {
+          "q": "Megnézhetem ezeket a szállodákat, ha nem ott lakom?",
+          "a": "Igen, ha ott eszik vagy iszik valamit, néhányban pedig egy napot is eltölthet a medencénél vagy a spában. Foglaljon előre."
+        },
+        {
+          "q": "Melyik fogad csak felnőtteket?",
+          "a": "Az Ayã Resort, az M Boutique Hotel és az Agora."
+        }
+      ]
+    }
+  }
+}

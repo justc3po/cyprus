@@ -31,6 +31,7 @@ export const guidesSv = {
     sourcesNote: "Texten är vår egen. Uppgifterna kommer från de här källorna:",
     checked: (d: S) => `Uppgifterna kontrollerade ${d}`,
     photoBy: (a: S) => `Titelbild: ${a} på Instagram`,
+    figBy: (a: S) => `Foto: ${a} på Instagram`,
     moreH: "Fler guider",
     linkH: "Läs mer",
   },

@@ -1,0 +1,26 @@
+---
+// Pictures inside a longer text (guides and places): frames of a video or photos used with the author's permission, shown
+// after the section with the number `after` (counted from 0 through the whole text). Files: assets/figs/<file>-*, made by
+// scripts/figs.mjs. The caption is in the page's language, the credit links to the original post or page.
+import type { Fig } from "../data/guides";
+interface Props { figs?: Fig[]; after: number; captions?: Record<string, string>; credit: (by: string) => string }
+const { figs = [], after, captions = {}, credit } = Astro.props;
+const files = import.meta.glob<string>("../assets/figs/*.{avif,webp}", { eager: true, query: "?url", import: "default" });
+const f = (n: string) => files[`../assets/figs/${n}`];
+const here = figs.filter((x) => x.after === after && f(`${x.file}-920.avif`));
+---
+{here.length > 0 && <div class:list={["figs", { two: here.length > 1 }]}>
+  {here.map((x) => <figure>
+    <picture>
+      <source type="image/avif" srcset={`${f(`${x.file}-480.avif`)} 480w, ${f(`${x.file}-920.avif`)} 920w`} sizes={here.length > 1 ? "(max-width: 700px) 92vw, 400px" : "(max-width: 900px) 92vw, 760px"} />
+      <img src={f(`${x.file}-640.webp`)} width="920" height="516" alt={captions[x.id] ?? ""} loading="lazy" decoding="async" />
+    </picture>
+    <figcaption>{captions[x.id]} <a href={x.page} target="_blank" rel="noopener">{credit(x.by)}</a></figcaption>
+  </figure>)}
+</div>}
+<style>
+  .figs { display: grid; gap: 14px; margin: 18px 0 }
+  .figs.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)) }
+  figure { margin: 0 } img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: var(--sand) }
+  figcaption { margin-top: 7px; font-size: 14px; line-height: 1.45; color: var(--muted) }
+</style>

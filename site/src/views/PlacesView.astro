@@ -26,7 +26,7 @@ import type { Spot } from "../data/places";
 import { LI } from "../i18n";
 import { urlFood } from "../lib/food";
 import { urlDp } from "../lib/daypass";
-import { PL, PL_LANGS, REGIONS, TYPES, SPOTS_PUB, inRegion, st, urlPlaces, urlSpot, hasPage, spotMaps, indexV, eur } from "../lib/places";
+import { PL, PL_LANGS, REGIONS, TYPES, SPOTS_PUB, inRegion, st, urlPlaces, urlSpot, hasPage, spotMaps, indexV, eur, isInsta } from "../lib/places";
 import { BE, BEACHES, urlBeach } from "../lib/beaches";
 import GuideLinks from "../components/GuideLinks.astro";
 import { GD, coverBy } from "../lib/guides";
@@ -77,7 +77,7 @@ const ours = (s: Spot) => {
   <div class="listing">
   <FilterBar lang={lang} label={ix.filterH} total={SPOTS_PUB.length} count={ix.count} rows={[
     { key: "region", label: ix.regionLabel, all: ix.all, items: regions.map((r) => ({ v: r, label: u.regions[r], n: inRegion(r).length })) },
-    { key: "types", label: ix.typeLabel, all: ix.all, items: types.map((ty) => ({ v: ty, label: u.types[ty], n: SPOTS_PUB.filter((s) => s.types.includes(ty)).length })) },
+    { key: "types", label: ix.typeLabel, all: ix.all, items: [{ v: "insta", label: u.instaMany, n: SPOTS_PUB.filter(isInsta).length }, ...types.map((ty) => ({ v: ty, label: u.types[ty], n: SPOTS_PUB.filter((s) => s.types.includes(ty)).length }))] },
   ]} />
   {regions.map((r, ri) => (
     <section class="region" id={`area-${r}`} data-region={r} aria-labelledby={`h-${r}`}>
@@ -86,8 +86,8 @@ const ours = (s: Spot) => {
         {inRegion(r).map((s) => {
           const x = st(s, lang), f = fee(s.fee), o = ours(s);
           return (
-            <section class="card pad spot" id={s.id} data-types={s.types.join(" ")} aria-labelledby={`n-${s.id}`}>
-              <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} />
+            <section class="card pad spot" id={s.id} data-types={[...s.types, ...(isInsta(s) ? ["insta"] : [])].join(" ")} aria-labelledby={`n-${s.id}`}>
+              <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} mark={isInsta(s) ? u.insta : undefined} marktype="insta" />
               <h3 id={`n-${s.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{o && o.label === u.more ? <a href={o.href}>{x.name}</a> : x.name}</h3>
               <p class="ck">{x.kicker}</p>
               <p class="cd">{x.desc}</p>

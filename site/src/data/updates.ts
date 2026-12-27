@@ -1,10 +1,11 @@
 // Site updates, newest first: what was added and when. The texts are in i18n/updates.ts (one per id and language);
 // `links` name the sections an update points to (see lib/updates.ts). Only real additions go here: new sections,
 // towns, data and languages, not fixes.
-export type UpdateLink = "weather" | "method" | "rent" | "food" | "bikes" | "rules" | "daypass" | "places" | "hikes" | "spa" | "beaches" | "wineries" | "clubs" | "parks" | "golf" | "golf-guide" | "guides" | "pitsilia-wine" | "luxury-hotels" | "sea-turtles" | "paphos-sunsets" | "photo-spots" | "most-beautiful-beaches" | "mountain-places";
+export type UpdateLink = "weather" | "method" | "rent" | "food" | "bikes" | "rules" | "daypass" | "places" | "hikes" | "spa" | "beaches" | "wineries" | "clubs" | "parks" | "golf" | "golf-guide" | "guides" | "pitsilia-wine" | "luxury-hotels" | "sea-turtles" | "paphos-sunsets" | "photo-spots" | "most-beautiful-beaches" | "mountain-places" | "cleanest-water-in-europe" | "design-hotels";
 export interface Update { id: string; date: string; links: UpdateLink[] }
 
 export const UPDATES: Update[] = [
+  { id: "water-hotels", date: "2026-12-27", links: ["cleanest-water-in-europe", "design-hotels", "photo-spots", "places"] },
   { id: "guides-more", date: "2026-12-27", links: ["sea-turtles", "paphos-sunsets", "photo-spots", "most-beautiful-beaches", "mountain-places", "places", "beaches"] },
   { id: "guides", date: "2026-12-27", links: ["pitsilia-wine", "luxury-hotels", "wineries"] },
   { id: "golf", date: "2026-12-27", links: ["golf", "golf-guide"] },

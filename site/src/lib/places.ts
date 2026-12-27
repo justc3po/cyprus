@@ -6,6 +6,7 @@ import { prefix, latOf, lonOf, type Lang, type Place } from "./climate";
 import { D, LANGS, LI, type Lang as L } from "../i18n";
 import type { PlacesDict, SpotText, IndexV } from "../i18n/places/en";
 import { SPOTS, type Region, type Spot, type SpotType } from "../data/places";
+import photoSpots from "../data/guides/photo-spots.json";
 import { ALL_SPOT_PAGES, type SpotPage, type SpotPageText } from "../data/spots";
 
 const mods = import.meta.glob<Record<string, PlacesDict>>("../i18n/places/[a-z][a-z].ts", { eager: true });
@@ -21,6 +22,9 @@ export const REGIONS: Region[] = ["latchi", "paphos", "troodos", "limassol", "la
 export const TYPES: SpotType[] = ["beach", "nature", "history", "village", "church", "town", "food", "stay", "nightlife", "activity"];
 export const SPOTS_PUB: Spot[] = PL_LANGS.length ? SPOTS.filter((s) => PL_LANGS.every((l) => PL[l].spots[s.id])) : [];
 export const inRegion = (r: Region) => SPOTS_PUB.filter((s) => s.region === r);
+/** "Instagram places", with a mark and a filter of their own: the stops of the guide to photo spots, and `insta` ones. */
+const STOPS = new Set((photoSpots.items as { ref?: { kind: string; path: string } }[]).flatMap((i) => (i.ref ? [`${i.ref.kind}/${i.ref.path}`] : [])));
+export const isInsta = (s: Spot) => !!s.insta || STOPS.has(`place/${s.id}`) || (!!s.link && STOPS.has(`${s.link.kind}/${s.link.path}`));
 export const st = (s: Spot, lang: Lang) => PL[lang].spots[s.id] as SpotText;
 
 export const urlPlaces = (lang: Lang, path = "") => `${prefix(lang)}/places-to-visit/${path ? `${path}/` : ""}`;

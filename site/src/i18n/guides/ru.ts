@@ -37,6 +37,7 @@ export const guidesRu = {
     sourcesNote: "Текст наш, а факты взяты из этих источников:",
     checked: (d: S) => `Факты проверены: ${d}`,
     photoBy: (a: S) => `Заглавное фото: ${a}, Instagram`,
+    figBy: (a: S) => `Фото: ${a}, Instagram`,
     moreH: "Другие путеводители",
     linkH: "Читайте также",
   },

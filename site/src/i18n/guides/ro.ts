@@ -36,6 +36,7 @@ export const guidesRo = {
     sourcesNote: "Textul este al nostru. Informațiile provin din aceste surse:",
     checked: (d: S) => `Informații verificate pe ${d}`,
     photoBy: (a: S) => `Fotografia de copertă: ${a} pe Instagram`,
+    figBy: (a: S) => `Foto: ${a} pe Instagram`,
     moreH: "Alte ghiduri",
     linkH: "Citește mai departe",
   },

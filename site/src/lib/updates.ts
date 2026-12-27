@@ -45,7 +45,7 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "golf": return GO[lang] && GOLF_PAGES.length ? { href: urlGolf(lang), label: GO[lang].nav } : null;
       case "golf-guide": return GO[lang] && GOLF_PAGES.length ? { href: urlHowTo(lang), label: GO[lang].guide.crumb } : null;
       case "guides": return GD[lang] && GUIDES.length ? { href: urlGuides(lang), label: GD[lang].nav } : null;
-      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
+      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
     }
   };
   return u.links.map(one).filter((x): x is { href: string; label: string } => !!x);

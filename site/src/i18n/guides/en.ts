@@ -25,6 +25,8 @@ export interface GuideText {
   items: Record<S, { k: S; p: S[]; chips: S[]; /** the name in this article, when the one of its page does not fit */ n?: S }>;
   table?: { h: S; note: S; cols: S[]; rows: Record<S, S[]> };
   after: Block[];
+  /** captions of the pictures inside the text, by picture id */
+  figs?: Record<S, S>;
   photosText: S;
   posts: Record<S, S>;
   faq: QA[];
@@ -56,6 +58,8 @@ export const guidesEn = {
     sourcesNote: "The text is ours. The facts come from these sources:",
     checked: (d: S) => `Facts checked on ${d}`,
     photoBy: (a: S) => `Title photo: ${a} on Instagram`,
+    /** credit under a picture inside the text */
+    figBy: (a: S) => `Photo: ${a} on Instagram`,
     moreH: "More guides",
     linkH: "Read more",
   },

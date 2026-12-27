@@ -157,6 +157,22 @@
       }
     },
     {
+      "id": "agios-sozomenos",
+      "name": "Agios Sozomenos",
+      "ref": {
+        "kind": "place",
+        "path": "agios-sozomenos"
+      }
+    },
+    {
+      "id": "salt-lake",
+      "name": "Larnaca Salt Lake",
+      "ref": {
+        "kind": "place",
+        "path": "larnaca-salt-lake"
+      }
+    },
+    {
       "id": "love-bridge",
       "name": "Love Bridge",
       "ref": {
@@ -193,6 +209,20 @@
       "id": "Ce0GSZMKPN_",
       "by": "kipr_ekskursii",
       "date": "2022-06-15",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DXPM8uAjbnX",
+      "by": "cypruslikealocal",
+      "date": "2026-04-17",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DZ7g-yTIhUm",
+      "by": "thegingerwanderlust",
+      "date": "2026-06-23",
       "own": false,
       "reel": true
     }
@@ -242,6 +272,18 @@
       "kind": "map",
       "name": "OpenStreetMap: viewpoints, paths and car parks",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "kind": "instagram",
+      "name": "cypruslikealocal: Agios Sozomenos",
+      "url": "https://www.instagram.com/reel/DXPM8uAjbnX/",
+      "date": "2026-04-17"
+    },
+    {
+      "kind": "instagram",
+      "name": "thegingerwanderlust and cypruslikealocal: the pink salt lake",
+      "url": "https://www.instagram.com/reel/DZ7g-yTIhUm/",
+      "date": "2026-06-23"
     }
   ],
   "date": "2026-12-27",
@@ -249,15 +291,15 @@
   "text": {
     "en": {
       "crumb": "Photo spots",
-      "h1": "Photo spots in Cyprus: 16 places from the feed",
-      "seoTitle": "Photo spots in Cyprus: 16 places and when to go",
-      "desc": "Sixteen photo spots in Cyprus from Paphos to Ayia Napa: what the picture is, when the light is best, how to get there, and the drone and cliff rules.",
+      "h1": "Photo spots in Cyprus: 18 places from the feed",
+      "seoTitle": "Photo spots in Cyprus: 18 places and when to go",
+      "desc": "Eighteen photo spots in Cyprus from Paphos to Ayia Napa: what the picture is, when the light is best, how to get there, and the drone and cliff rules.",
       "kicker": "From the Sea Caves of Peyia to the Love Bridge of Ayia Napa",
-      "lead": "These are the places you keep seeing in pictures from Cyprus. We took them from two Instagram posts, one about Paphos and one about the whole island, checked where each of them really is and added what the caption leaves out: the light, the parking, the ticket and the edge you should stay away from.",
+      "lead": "These are the places you keep seeing in pictures from Cyprus. We took them from popular Instagram posts, checked where each of them really is and added what the caption leaves out: the light, the parking, the ticket and the edge you should stay away from.",
       "facts": [
         {
           "k": "Places",
-          "v": "16, from Akamas to Ayia Napa"
+          "v": "18, from Akamas to Ayia Napa"
         },
         {
           "k": "Sunset light",
@@ -294,8 +336,8 @@
           ]
         }
       ],
-      "itemsH": "Sixteen places around the island",
-      "itemsP": "The first nine are around Paphos, the others along the way to Ayia Napa.",
+      "itemsH": "Eighteen places around the island",
+      "itemsP": "The first nine are around Paphos, the others lie further east, as far as Ayia Napa.",
       "items": {
         "white-river": {
           "k": "Peyia. Evening",
@@ -460,6 +502,27 @@
             "Free",
             "Early morning"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "South-east of Nicosia. Last hour before sunset",
+          "p": [
+            "Gothic arches without a roof in a village where nobody lives. Low sun comes through them in the morning and in the evening, and in February and March the fields around are green. Do not climb the walls."
+          ],
+          "chips": [
+            "Free",
+            "Evening"
+          ]
+        },
+        "salt-lake": {
+          "n": "Larnaca Salt Lake",
+          "k": "Beside Larnaca airport. Early morning",
+          "p": [
+            "Pink water for a few weeks in early summer, flamingos from November to March. Take the picture from the path: stepping on the salt is forbidden, and drones are too, because of the airport."
+          ],
+          "chips": [
+            "Free",
+            "Early summer"
+          ]
         }
       },
       "after": [
@@ -479,10 +542,12 @@
           ]
         }
       ],
-      "photosText": "The two posts this list comes from: a series of photos around Paphos and a reel with places all over the island.",
+      "photosText": "The posts this list comes from: photos around Paphos, a reel with places all over the island, the church without a roof and the pink lake.",
       "posts": {
         "DZ4Zn7cimaH": "Photo spots around Paphos, from the White River to the lighthouse.",
-        "Ce0GSZMKPN_": "Places all over Cyprus, from the Blue Lagoon to Nissi Beach."
+        "Ce0GSZMKPN_": "Places all over Cyprus, from the Blue Lagoon to Nissi Beach.",
+        "DXPM8uAjbnX": "Agios Sozomenos in the evening light.",
+        "DZ7g-yTIhUm": "The pink lake in Larnaca in June 2026."
       },
       "faq": [
         {
@@ -505,15 +570,15 @@
     },
     "ru": {
       "crumb": "Места для фото",
-      "h1": "Места для фото на Кипре: 16 точек из ленты",
-      "seoTitle": "Места для фото на Кипре: 16 точек и когда ехать",
-      "desc": "Шестнадцать мест для фото на Кипре, от Пафоса до Айя-Напы: что в кадре, когда лучше свет, как добраться и какие правила у дронов и на скалах.",
+      "h1": "Места для фото на Кипре: 18 точек из ленты",
+      "seoTitle": "Места для фото на Кипре: 18 точек и когда ехать",
+      "desc": "Восемнадцать мест для фото на Кипре, от Пафоса до Айя-Напы: что в кадре, когда лучше свет, как добраться и какие правила у дронов и на скалах.",
       "kicker": "От Морских пещер Пейи до Моста любви в Айя-Напе",
-      "lead": "Это те самые места, которые то и дело мелькают на снимках с Кипра. Мы взяли их из двух постов в Instagram, одного о Пафосе и другого обо всём острове, проверили, где каждое находится на самом деле, и добавили то, о чём молчат подписи: свет, парковку, билет и край, от которого лучше держаться подальше.",
+      "lead": "Это те самые места, которые то и дело мелькают на снимках с Кипра. Мы взяли их из популярных постов в Instagram, проверили, где каждое находится на самом деле, и добавили то, о чём молчат подписи: свет, парковку, билет и край, от которого лучше держаться подальше.",
       "facts": [
         {
           "k": "Сколько мест",
-          "v": "16, от Акамаса до Айя-Напы"
+          "v": "18, от Акамаса до Айя-Напы"
         },
         {
           "k": "Закатный свет",
@@ -550,8 +615,8 @@
           ]
         }
       ],
-      "itemsH": "Шестнадцать мест по всему острову",
-      "itemsP": "Первые девять — вокруг Пафоса, остальные — по пути к Айя-Напе.",
+      "itemsH": "Восемнадцать мест по всему острову",
+      "itemsP": "Первые девять — вокруг Пафоса, остальные — восточнее, вплоть до Айя-Напы.",
       "items": {
         "white-river": {
           "k": "Пейя. Вечер",
@@ -716,6 +781,27 @@
             "Бесплатно",
             "Раннее утро"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "К юго-востоку от Никосии. Последний час перед закатом",
+          "p": [
+            "Готические арки без крыши в деревне, где никто не живёт. Утром и вечером сквозь них светит низкое солнце, а в феврале и марте поля вокруг зелёные. На стены не залезайте."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Вечер"
+          ]
+        },
+        "salt-lake": {
+          "n": "Солёное озеро Ларнаки",
+          "k": "Рядом с аэропортом Ларнаки. Раннее утро",
+          "p": [
+            "Несколько недель в начале лета вода розовая, а с ноября по март здесь фламинго. Снимайте с тропы: ступать на соль запрещено, запускать дроны тоже: рядом аэропорт."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Начало лета"
+          ]
         }
       },
       "after": [
@@ -735,10 +821,12 @@
           ]
         }
       ],
-      "photosText": "Два поста, из которых взят этот список: серия фото из окрестностей Пафоса и рилс с местами по всему острову.",
+      "photosText": "Посты, из которых взят этот список: фото из окрестностей Пафоса, рилс с местами по всему острову, церковь без крыши и розовое озеро.",
       "posts": {
         "DZ4Zn7cimaH": "Места для фото вокруг Пафоса, от Белой реки до маяка.",
-        "Ce0GSZMKPN_": "Места по всему Кипру, от Голубой лагуны до пляжа Нисси."
+        "Ce0GSZMKPN_": "Места по всему Кипру, от Голубой лагуны до пляжа Нисси.",
+        "DXPM8uAjbnX": "Агиос Созоменос в вечернем свете.",
+        "DZ7g-yTIhUm": "Розовое озеро в Ларнаке в июне 2026 года."
       },
       "faq": [
         {
@@ -761,15 +849,15 @@
     },
     "el": {
       "crumb": "Σημεία για φωτογραφίες",
-      "h1": "Σημεία για φωτογραφίες στην Κύπρο: 16 μέρη από το Instagram",
-      "seoTitle": "Φωτογραφίες στην Κύπρο: 16 σημεία και πότε να πάτε",
-      "desc": "Δεκαέξι σημεία για φωτογραφίες, από την Πάφο ως την Αγία Νάπα: τι δείχνει το κάδρο, πότε έχει το καλύτερο φως, πώς θα πάτε, κανόνες για drone και γκρεμούς.",
+      "h1": "Σημεία για φωτογραφίες στην Κύπρο: 18 μέρη από το Instagram",
+      "seoTitle": "Φωτογραφίες στην Κύπρο: 18 σημεία και πότε να πάτε",
+      "desc": "Δεκαοκτώ σημεία για φωτογραφίες, από την Πάφο ως την Αγία Νάπα: τι δείχνει το κάδρο, πότε έχει το καλύτερο φως, πώς θα πάτε, κανόνες για drone και γκρεμούς.",
       "kicker": "Από τις Θαλάσσιες Σπηλιές της Πέγειας ως τη Γέφυρα της Αγάπης στην Αγία Νάπα",
-      "lead": "Αυτά είναι τα μέρη που βλέπετε ξανά και ξανά σε φωτογραφίες από την Κύπρο. Τα πήραμε από δύο αναρτήσεις στο Instagram, μία για την Πάφο και μία για όλο το νησί, ελέγξαμε πού βρίσκεται στ' αλήθεια το καθένα και προσθέσαμε όσα δεν λέει η λεζάντα: το φως, το πάρκινγκ, το εισιτήριο και την άκρη του γκρεμού που δεν πρέπει να πλησιάσετε.",
+      "lead": "Αυτά είναι τα μέρη που βλέπετε ξανά και ξανά σε φωτογραφίες από την Κύπρο. Τα πήραμε από δημοφιλείς αναρτήσεις στο Instagram, ελέγξαμε πού βρίσκεται στ' αλήθεια το καθένα και προσθέσαμε όσα δεν λέει η λεζάντα: το φως, το πάρκινγκ, το εισιτήριο και την άκρη του γκρεμού που δεν πρέπει να πλησιάσετε.",
       "facts": [
         {
           "k": "Μέρη",
-          "v": "16, από τον Ακάμα ως την Αγία Νάπα"
+          "v": "18, από τον Ακάμα ως την Αγία Νάπα"
         },
         {
           "k": "Φως του δειλινού",
@@ -806,8 +894,8 @@
           ]
         }
       ],
-      "itemsH": "Δεκαέξι μέρη σε όλο το νησί",
-      "itemsP": "Τα πρώτα εννέα είναι γύρω από την Πάφο, τα υπόλοιπα στον δρόμο ως την Αγία Νάπα.",
+      "itemsH": "Δεκαοκτώ μέρη σε όλο το νησί",
+      "itemsP": "Τα πρώτα εννέα είναι γύρω από την Πάφο, τα υπόλοιπα πιο ανατολικά, ως την Αγία Νάπα.",
       "items": {
         "white-river": {
           "k": "Πέγεια. Απόγευμα προς βράδυ",
@@ -972,6 +1060,27 @@
             "Δωρεάν",
             "Νωρίς το πρωί"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "Νοτιοανατολικά της Λευκωσίας. Τελευταία ώρα πριν από τη δύση",
+          "p": [
+            "Γοτθικές καμάρες χωρίς στέγη, σε ένα χωριό όπου δεν μένει κανείς. Ο χαμηλός ήλιος περνά από μέσα τους το πρωί και το δειλινό, και τον Φεβρουάριο και τον Μάρτιο τα χωράφια γύρω είναι πράσινα. Μη σκαρφαλώνετε στους τοίχους."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Δειλινό"
+          ]
+        },
+        "salt-lake": {
+          "n": "Αλυκή Λάρνακας",
+          "k": "Δίπλα στο αεροδρόμιο της Λάρνακας. Νωρίς το πρωί",
+          "p": [
+            "Ροζ νερό για λίγες εβδομάδες στις αρχές του καλοκαιριού, φλαμίνγκο από τον Νοέμβριο έως τον Μάρτιο. Βγάλτε τη φωτογραφία από το μονοπάτι: απαγορεύεται να πατάτε στο αλάτι, και απαγορεύονται και τα drone, γιατί δίπλα είναι το αεροδρόμιο."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Αρχές καλοκαιριού"
+          ]
         }
       },
       "after": [
@@ -991,10 +1100,12 @@
           ]
         }
       ],
-      "photosText": "Οι δύο αναρτήσεις από όπου βγήκε αυτή η λίστα: μια σειρά φωτογραφιών από την περιοχή της Πάφου και ένα reel με μέρη σε όλο το νησί.",
+      "photosText": "Οι αναρτήσεις από όπου βγήκε αυτή η λίστα: φωτογραφίες από την περιοχή της Πάφου, ένα reel με μέρη σε όλο το νησί, η εκκλησία χωρίς στέγη και η ροζ λίμνη.",
       "posts": {
         "DZ4Zn7cimaH": "Σημεία για φωτογραφίες γύρω από την Πάφο, από τον Άσπρο Ποταμό ως τον φάρο.",
-        "Ce0GSZMKPN_": "Μέρη σε όλη την Κύπρο, από τη Γαλάζια Λίμνη ως την Παραλία Νησί."
+        "Ce0GSZMKPN_": "Μέρη σε όλη την Κύπρο, από τη Γαλάζια Λίμνη ως την Παραλία Νησί.",
+        "DXPM8uAjbnX": "Ο Άγιος Σωζόμενος στο φως του δειλινού.",
+        "DZ7g-yTIhUm": "Η ροζ λίμνη στη Λάρνακα, τον Ιούνιο του 2026."
       },
       "faq": [
         {
@@ -1017,15 +1128,15 @@
     },
     "he": {
       "crumb": "מקומות לצילום",
-      "h1": "מקומות לצילום בקפריסין: 16 מקומות מהפיד",
-      "seoTitle": "מקומות לצילום בקפריסין: 16 נקודות ומתי להגיע",
-      "desc": "שישה עשר מקומות לצילום בקפריסין, מפאפוס עד איה נאפה: מה מצלמים, מתי האור הכי טוב, איך מגיעים, ומה הכללים לגבי רחפנים וצוקים.",
+      "h1": "מקומות לצילום בקפריסין: 18 מקומות מהפיד",
+      "seoTitle": "מקומות לצילום בקפריסין: 18 נקודות ומתי להגיע",
+      "desc": "שמונה עשר מקומות לצילום בקפריסין, מפאפוס עד איה נאפה: מה מצלמים, מתי האור הכי טוב, איך מגיעים, ומה הכללים לגבי רחפנים וצוקים.",
       "kicker": "ממערות הים של פגיה עד גשר האהבה של איה נאפה",
-      "lead": "אלה המקומות שחוזרים שוב ושוב בתמונות מקפריסין. לקחנו אותם משני פוסטים באינסטגרם, אחד על פאפוס ואחד על כל האי, בדקנו איפה כל אחד מהם באמת נמצא והוספנו את מה שלא כתוב מתחת לתמונה: האור, החניה, הכרטיס והשפה שכדאי להתרחק ממנה.",
+      "lead": "אלה המקומות שחוזרים שוב ושוב בתמונות מקפריסין. לקחנו אותם מפוסטים פופולריים באינסטגרם, בדקנו איפה כל אחד מהם באמת נמצא והוספנו את מה שלא כתוב מתחת לתמונה: האור, החניה, הכרטיס והשפה שכדאי להתרחק ממנה.",
       "facts": [
         {
           "k": "מקומות",
-          "v": "16, מאקמאס עד איה נאפה"
+          "v": "18, מאקמאס עד איה נאפה"
         },
         {
           "k": "אור של שקיעה",
@@ -1062,8 +1173,8 @@
           ]
         }
       ],
-      "itemsH": "שישה עשר מקומות ברחבי האי",
-      "itemsP": "תשעת הראשונים נמצאים סביב פאפוס, והאחרים לאורך הדרך לאיה נאפה.",
+      "itemsH": "שמונה עשר מקומות ברחבי האי",
+      "itemsP": "תשעת הראשונים נמצאים סביב פאפוס, והאחרים מזרחה משם, עד איה נאפה.",
       "items": {
         "white-river": {
           "k": "פגיה. ערב",
@@ -1228,6 +1339,27 @@
             "בחינם",
             "בוקר מוקדם"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "דרום־מזרחית לניקוסיה. השעה האחרונה לפני השקיעה",
+          "p": [
+            "קשתות גותיות בלי גג, בכפר שאיש לא גר בו. בבוקר ובערב השמש הנמוכה חודרת דרכן, ובפברואר ובמרץ השדות מסביב ירוקים. אל תטפסו על הקירות."
+          ],
+          "chips": [
+            "בחינם",
+            "ערב"
+          ]
+        },
+        "salt-lake": {
+          "n": "אגם המלח של לרנקה",
+          "k": "ליד שדה התעופה של לרנקה. בוקר מוקדם",
+          "p": [
+            "מים ורודים במשך כמה שבועות בתחילת הקיץ, ופלמינגו מנובמבר עד מרץ. צלמו מהשביל: אסור לדרוך על המלח, וגם רחפנים אסורים, בגלל שדה התעופה."
+          ],
+          "chips": [
+            "בחינם",
+            "תחילת הקיץ"
+          ]
         }
       },
       "after": [
@@ -1247,10 +1379,12 @@
           ]
         }
       ],
-      "photosText": "שני הפוסטים שמהם נלקחה הרשימה: סדרת תמונות מסביבות פאפוס ורילס עם מקומות מכל האי.",
+      "photosText": "הפוסטים שמהם נלקחה הרשימה: תמונות מסביבות פאפוס, רילס עם מקומות מכל האי, הכנסייה בלי הגג והאגם הוורוד.",
       "posts": {
         "DZ4Zn7cimaH": "מקומות לצילום סביב פאפוס, מחוף הנהר הלבן עד המגדלור.",
-        "Ce0GSZMKPN_": "מקומות בכל קפריסין, מהלגונה הכחולה עד חוף ניסי."
+        "Ce0GSZMKPN_": "מקומות בכל קפריסין, מהלגונה הכחולה עד חוף ניסי.",
+        "DXPM8uAjbnX": "אגיוס סוזומנוס באור הערב.",
+        "DZ7g-yTIhUm": "האגם הוורוד בלרנקה ביוני 2026."
       },
       "faq": [
         {
@@ -1273,15 +1407,15 @@
     },
     "pl": {
       "crumb": "Miejsca na zdjęcia",
-      "h1": "Gdzie robić zdjęcia na Cyprze: 16 miejsc z Instagrama",
-      "seoTitle": "Gdzie robić zdjęcia na Cyprze: 16 miejsc i kiedy iść",
-      "desc": "Szesnaście miejsc na zdjęcia na Cyprze, od Pafos po Ayia Napę: co widać w kadrze, kiedy światło jest najlepsze, jak dotrzeć, zasady dla dronów i na klifach.",
+      "h1": "Gdzie robić zdjęcia na Cyprze: 18 miejsc z Instagrama",
+      "seoTitle": "Gdzie robić zdjęcia na Cyprze: 18 miejsc i kiedy iść",
+      "desc": "Osiemnaście miejsc na zdjęcia na Cyprze, od Pafos po Ayia Napę: co widać w kadrze, kiedy światło jest najlepsze, jak dotrzeć, zasady dla dronów i na klifach.",
       "kicker": "Od morskich jaskiń w Peyii po Most Miłości w Ayia Napie",
-      "lead": "To miejsca, które wciąż widzisz na zdjęciach z Cypru. Wzięliśmy je z dwóch postów na Instagramie, jednego o Pafos i jednego o całej wyspie, sprawdziliśmy, gdzie naprawdę leżą, i dodaliśmy to, o czym podpisy milczą: światło, parking, bilet i krawędź, od której lepiej trzymać się z daleka.",
+      "lead": "To miejsca, które wciąż widzisz na zdjęciach z Cypru. Wzięliśmy je z popularnych postów na Instagramie, sprawdziliśmy, gdzie naprawdę leżą, i dodaliśmy to, o czym podpisy milczą: światło, parking, bilet i krawędź, od której lepiej trzymać się z daleka.",
       "facts": [
         {
           "k": "Miejsca",
-          "v": "16, od Akamas po Ayia Napę"
+          "v": "18, od Akamas po Ayia Napę"
         },
         {
           "k": "Światło o zachodzie",
@@ -1318,8 +1452,8 @@
           ]
         }
       ],
-      "itemsH": "Szesnaście miejsc na całej wyspie",
-      "itemsP": "Pierwsze dziewięć leży w okolicach Pafos, pozostałe po drodze do Ayia Napy.",
+      "itemsH": "Osiemnaście miejsc na całej wyspie",
+      "itemsP": "Pierwsze dziewięć leży w okolicach Pafos, pozostałe dalej na wschód, aż po Ayia Napę.",
       "items": {
         "white-river": {
           "k": "Peyia. Wieczorem",
@@ -1484,6 +1618,27 @@
             "Bezpłatnie",
             "Wczesny ranek"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "Na południowy wschód od Nikozji. W ostatniej godzinie przed zachodem słońca",
+          "p": [
+            "Gotyckie łuki bez dachu w wiosce, w której nikt nie mieszka. Rano i wieczorem wpada przez nie niskie słońce, a w lutym i marcu pola dookoła są zielone. Nie wspinaj się na mury."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wieczór"
+          ]
+        },
+        "salt-lake": {
+          "n": "Słone jezioro w Larnace",
+          "k": "Obok lotniska w Larnace. Wczesnym rankiem",
+          "p": [
+            "Wczesnym latem przez kilka tygodni różowa woda, od listopada do marca flamingi. Zdjęcie rób ze ścieżki: nie wolno wchodzić na sól, a z powodu bliskości lotniska także latać dronem."
+          ],
+          "chips": [
+            "Bezpłatnie",
+            "Wczesne lato"
+          ]
         }
       },
       "after": [
@@ -1503,10 +1658,12 @@
           ]
         }
       ],
-      "photosText": "Dwa posty, z których pochodzi ta lista: seria zdjęć z okolic Pafos i rolka z miejscami z całej wyspy.",
+      "photosText": "Posty, z których pochodzi ta lista: zdjęcia z okolic Pafos, rolka z miejscami z całej wyspy, kościół bez dachu i różowe jezioro.",
       "posts": {
         "DZ4Zn7cimaH": "Miejsca na zdjęcia w okolicach Pafos, od White River po latarnię morską.",
-        "Ce0GSZMKPN_": "Miejsca z całego Cypru, od Błękitnej Laguny po plażę Nissi."
+        "Ce0GSZMKPN_": "Miejsca z całego Cypru, od Błękitnej Laguny po plażę Nissi.",
+        "DXPM8uAjbnX": "Agios Sozomenos w wieczornym świetle.",
+        "DZ7g-yTIhUm": "Różowe jezioro w Larnace w czerwcu 2026 roku."
       },
       "faq": [
         {
@@ -1529,15 +1686,15 @@
     },
     "de": {
       "crumb": "Fotospots",
-      "h1": "Fotospots auf Zypern: 16 Orte aus dem Feed",
-      "seoTitle": "Fotospots auf Zypern: 16 Orte und die beste Zeit",
-      "desc": "Sechzehn Fotospots auf Zypern von Paphos bis Ayia Napa: was auf dem Bild ist, wann das Licht am besten ist, wie man hinkommt, Regeln für Drohnen und Klippen.",
+      "h1": "Fotospots auf Zypern: 18 Orte aus dem Feed",
+      "seoTitle": "Fotospots auf Zypern: 18 Orte und die beste Zeit",
+      "desc": "Achtzehn Fotospots auf Zypern von Paphos bis Ayia Napa: was auf dem Bild ist, wann das Licht am besten ist, wie man hinkommt, Regeln für Drohnen und Klippen.",
       "kicker": "Von den Meereshöhlen von Peyia bis zur Love Bridge in Ayia Napa",
-      "lead": "Das sind die Orte, die man auf Bildern aus Zypern immer wieder sieht. Wir haben sie aus zwei Instagram-Beiträgen übernommen, einem über Paphos und einem über die ganze Insel, haben nachgesehen, wo jeder Ort wirklich liegt, und ergänzt, was in der Bildunterschrift fehlt: das Licht, das Parken, das Ticket und die Kante, von der man wegbleiben sollte.",
+      "lead": "Das sind die Orte, die man auf Bildern aus Zypern immer wieder sieht. Wir haben sie aus beliebten Instagram-Beiträgen übernommen, haben nachgesehen, wo jeder Ort wirklich liegt, und ergänzt, was in der Bildunterschrift fehlt: das Licht, das Parken, das Ticket und die Kante, von der man wegbleiben sollte.",
       "facts": [
         {
           "k": "Orte",
-          "v": "16, von Akamas bis Ayia Napa"
+          "v": "18, von Akamas bis Ayia Napa"
         },
         {
           "k": "Licht bei Sonnenuntergang",
@@ -1574,8 +1731,8 @@
           ]
         }
       ],
-      "itemsH": "Sechzehn Orte auf der ganzen Insel",
-      "itemsP": "Die ersten neun liegen rund um Paphos, die anderen auf dem Weg nach Ayia Napa.",
+      "itemsH": "Achtzehn Orte auf der ganzen Insel",
+      "itemsP": "Die ersten neun liegen rund um Paphos, die anderen weiter östlich, bis nach Ayia Napa.",
       "items": {
         "white-river": {
           "k": "Peyia. Abends",
@@ -1740,6 +1897,27 @@
             "Kostenlos",
             "Früher Morgen"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "Südöstlich von Nikosia. Letzte Stunde vor Sonnenuntergang",
+          "p": [
+            "Gotische Bögen ohne Dach in einem Dorf, in dem niemand mehr wohnt. Morgens und abends scheint die tiefe Sonne durch sie hindurch, und im Februar und März sind die Felder ringsum grün. Nicht auf die Mauern klettern."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Abends"
+          ]
+        },
+        "salt-lake": {
+          "n": "Salzsee von Larnaka",
+          "k": "Neben dem Flughafen Larnaka. Früher Morgen",
+          "p": [
+            "Rosa Wasser für ein paar Wochen im Frühsommer, Flamingos von November bis März. Das Foto vom Weg aus machen: Das Salz darf man nicht betreten, und auch Drohnen sind wegen des Flughafens verboten."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Frühsommer"
+          ]
         }
       },
       "after": [
@@ -1759,10 +1937,12 @@
           ]
         }
       ],
-      "photosText": "Die zwei Beiträge, aus denen diese Liste stammt: eine Fotoserie rund um Paphos und ein Reel mit Orten auf der ganzen Insel.",
+      "photosText": "Die Beiträge, aus denen diese Liste stammt: Fotos rund um Paphos, ein Reel mit Orten auf der ganzen Insel, die Kirche ohne Dach und der rosa See.",
       "posts": {
         "DZ4Zn7cimaH": "Fotospots rund um Paphos, vom White River bis zum Leuchtturm.",
-        "Ce0GSZMKPN_": "Orte auf ganz Zypern, von der Blauen Lagune bis Nissi Beach."
+        "Ce0GSZMKPN_": "Orte auf ganz Zypern, von der Blauen Lagune bis Nissi Beach.",
+        "DXPM8uAjbnX": "Agios Sozomenos im Abendlicht.",
+        "DZ7g-yTIhUm": "Der rosa See in Larnaka im Juni 2026."
       },
       "faq": [
         {
@@ -1785,15 +1965,15 @@
     },
     "sv": {
       "crumb": "Fotoplatser",
-      "h1": "Fotoplatser på Cypern: 16 ställen från flödet",
-      "seoTitle": "Fotoplatser på Cypern: 16 ställen och när du ska åka",
-      "desc": "Sexton fotoplatser på Cypern från Pafos till Ayia Napa: vad bilden visar, när ljuset är bäst, hur du tar dig dit och regler för drönare och klippor.",
+      "h1": "Fotoplatser på Cypern: 18 ställen från flödet",
+      "seoTitle": "Fotoplatser på Cypern: 18 ställen och när du ska åka",
+      "desc": "Arton fotoplatser på Cypern från Pafos till Ayia Napa: vad bilden visar, när ljuset är bäst, hur du tar dig dit och regler för drönare och klippor.",
       "kicker": "Från havsgrottorna i Peyia till Kärleksbron i Ayia Napa",
-      "lead": "Det här är platserna du ser om och om igen på bilder från Cypern. Vi har hämtat dem från två Instagraminlägg, ett om Pafos och ett om hela ön, kontrollerat var var och en av dem verkligen ligger och lagt till det som bildtexten utelämnar: ljuset, parkeringen, biljetten och kanten du bör hålla dig borta från.",
+      "lead": "Det här är platserna du ser om och om igen på bilder från Cypern. Vi har hämtat dem från populära Instagraminlägg, kontrollerat var var och en av dem verkligen ligger och lagt till det som bildtexten utelämnar: ljuset, parkeringen, biljetten och kanten du bör hålla dig borta från.",
       "facts": [
         {
           "k": "Platser",
-          "v": "16, från Akamas till Ayia Napa"
+          "v": "18, från Akamas till Ayia Napa"
         },
         {
           "k": "Ljus vid solnedgången",
@@ -1830,8 +2010,8 @@
           ]
         }
       ],
-      "itemsH": "Sexton platser runt om på ön",
-      "itemsP": "De nio första ligger kring Pafos, de andra längs vägen till Ayia Napa.",
+      "itemsH": "Arton platser runt om på ön",
+      "itemsP": "De nio första ligger kring Pafos, de andra längre österut, ända till Ayia Napa.",
       "items": {
         "white-river": {
           "k": "Peyia. Kväll",
@@ -1996,6 +2176,27 @@
             "Gratis",
             "Tidig morgon"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "Sydost om Nicosia. Sista timmen före solnedgången",
+          "p": [
+            "Gotiska valvbågar utan tak i en by där ingen bor. På morgonen och kvällen lyser den låga solen in genom dem, och i februari och mars är fälten runt om gröna. Klättra inte på murarna."
+          ],
+          "chips": [
+            "Gratis",
+            "Kväll"
+          ]
+        },
+        "salt-lake": {
+          "n": "Saltsjön i Larnaca",
+          "k": "Intill Larnacas flygplats. Tidig morgon",
+          "p": [
+            "Rosa vatten några veckor på försommaren, flamingor från november till mars. Ta bilden från stigen: det är förbjudet att gå på saltet, och drönare är också förbjudna på grund av flygplatsen."
+          ],
+          "chips": [
+            "Gratis",
+            "Försommar"
+          ]
         }
       },
       "after": [
@@ -2015,10 +2216,12 @@
           ]
         }
       ],
-      "photosText": "De två inläggen som listan kommer från: en serie foton från trakten kring Pafos och en reel med platser över hela ön.",
+      "photosText": "Inläggen som listan kommer från: foton från trakten kring Pafos, en reel med platser över hela ön, kyrkan utan tak och den rosa sjön.",
       "posts": {
         "DZ4Zn7cimaH": "Fotoplatser kring Pafos, från White River till fyren.",
-        "Ce0GSZMKPN_": "Platser över hela Cypern, från Blå lagunen till Nissi Beach."
+        "Ce0GSZMKPN_": "Platser över hela Cypern, från Blå lagunen till Nissi Beach.",
+        "DXPM8uAjbnX": "Agios Sozomenos i kvällsljuset.",
+        "DZ7g-yTIhUm": "Den rosa sjön i Larnaca i juni 2026."
       },
       "faq": [
         {
@@ -2041,15 +2244,15 @@
     },
     "ro": {
       "crumb": "Locuri de fotografiat",
-      "h1": "Unde faci fotografii în Cipru: 16 locuri de pe Instagram",
-      "seoTitle": "Locuri de fotografiat în Cipru: 16 idei și când să mergi",
-      "desc": "Șaisprezece locuri de fotografiat în Cipru, din Paphos până în Ayia Napa: ce se vede, când e lumina bună, cum ajungi și regulile pentru drone și faleze.",
+      "h1": "Unde faci fotografii în Cipru: 18 locuri de pe Instagram",
+      "seoTitle": "Locuri de fotografiat în Cipru: 18 idei și când să mergi",
+      "desc": "Optsprezece locuri de fotografiat în Cipru, din Paphos până în Ayia Napa: ce se vede, când e lumina bună, cum ajungi și regulile pentru drone și faleze.",
       "kicker": "De la peșterile marine din Peyia la Love Bridge din Ayia Napa",
-      "lead": "Sunt locurile pe care le tot vezi în fotografiile din Cipru. Le-am luat din două postări de pe Instagram, una despre Paphos și una despre toată insula, am verificat unde se află fiecare și am adăugat ce nu scrie în descriere: lumina, parcarea, biletul și marginea de care e bine să stai departe.",
+      "lead": "Sunt locurile pe care le tot vezi în fotografiile din Cipru. Le-am luat din postări populare de pe Instagram, am verificat unde se află fiecare și am adăugat ce nu scrie în descriere: lumina, parcarea, biletul și marginea de care e bine să stai departe.",
       "facts": [
         {
           "k": "Locuri",
-          "v": "16, din Akamas până în Ayia Napa"
+          "v": "18, din Akamas până în Ayia Napa"
         },
         {
           "k": "Lumina apusului",
@@ -2086,8 +2289,8 @@
           ]
         }
       ],
-      "itemsH": "Șaisprezece locuri din toată insula",
-      "itemsP": "Primele nouă sunt în jurul orașului Paphos, celelalte, pe drumul spre Ayia Napa.",
+      "itemsH": "Optsprezece locuri din toată insula",
+      "itemsP": "Primele nouă sunt în jurul orașului Paphos, celelalte, mai la est, până la Ayia Napa.",
       "items": {
         "white-river": {
           "k": "Peyia. Seara",
@@ -2252,6 +2455,27 @@
             "Gratuit",
             "Dimineața devreme"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "La sud-est de Nicosia. Ultima oră înainte de apus",
+          "p": [
+            "Arcade gotice fără acoperiș, într-un sat în care nu locuiește nimeni. Dimineața și seara, soarele jos trece printre ele, iar în februarie și martie câmpurile din jur sunt verzi. Nu te urca pe ziduri."
+          ],
+          "chips": [
+            "Gratuit",
+            "Seara"
+          ]
+        },
+        "salt-lake": {
+          "n": "Lacul sărat Larnaca",
+          "k": "Lângă aeroportul din Larnaca. Dimineața devreme",
+          "p": [
+            "Apă roz timp de câteva săptămâni la începutul verii, flamingi din noiembrie până în martie. Fă fotografia de pe potecă: e interzis să calci pe sare, iar din cauza aeroportului sunt interzise și dronele."
+          ],
+          "chips": [
+            "Gratuit",
+            "Începutul verii"
+          ]
         }
       },
       "after": [
@@ -2271,10 +2495,12 @@
           ]
         }
       ],
-      "photosText": "Cele două postări din care vine lista: o serie de fotografii din jurul orașului Paphos și un reel cu locuri de pe toată insula.",
+      "photosText": "Postările din care vine lista: fotografii din jurul orașului Paphos, un reel cu locuri de pe toată insula, biserica fără acoperiș și lacul roz.",
       "posts": {
         "DZ4Zn7cimaH": "Locuri de fotografiat în jurul orașului Paphos, de la White River la far.",
-        "Ce0GSZMKPN_": "Locuri din tot Ciprul, de la Blue Lagoon (Laguna Albastră) la plaja Nissi."
+        "Ce0GSZMKPN_": "Locuri din tot Ciprul, de la Blue Lagoon (Laguna Albastră) la plaja Nissi.",
+        "DXPM8uAjbnX": "Agios Sozomenos în lumina serii.",
+        "DZ7g-yTIhUm": "Lacul roz din Larnaca, în iunie 2026."
       },
       "faq": [
         {
@@ -2297,15 +2523,15 @@
     },
     "fr": {
       "crumb": "Où prendre des photos",
-      "h1": "Où prendre des photos à Chypre : 16 lieux vus sur Instagram",
-      "seoTitle": "Où prendre des photos à Chypre : 16 lieux et quand y aller",
-      "desc": "Seize lieux à photographier à Chypre, de Paphos à Ayia Napa : ce qu'on y voit, la meilleure lumière, l'accès, et les règles pour les drones et les falaises.",
+      "h1": "Où prendre des photos à Chypre : 18 lieux vus sur Instagram",
+      "seoTitle": "Où prendre des photos à Chypre : 18 lieux et quand y aller",
+      "desc": "Dix-huit lieux à photographier à Chypre, de Paphos à Ayia Napa : ce qu'on y voit, la meilleure lumière, l'accès, les règles pour les drones et les falaises.",
       "kicker": "Des grottes marines de Peyia au pont des Amoureux d'Ayia Napa",
-      "lead": "Ce sont les lieux qui reviennent sans cesse sur les photos de Chypre. Nous les avons pris dans deux publications Instagram, l'une sur Paphos, l'autre sur toute l'île. Nous avons vérifié où se trouve vraiment chacun d'eux et ajouté ce que la légende ne dit pas : la lumière, le parking, le billet et le bord dont il faut se tenir éloigné.",
+      "lead": "Ce sont les lieux qui reviennent sans cesse sur les photos de Chypre. Nous les avons pris dans des publications Instagram populaires. Nous avons vérifié où se trouve vraiment chacun d'eux et ajouté ce que la légende ne dit pas : la lumière, le parking, le billet et le bord dont il faut se tenir éloigné.",
       "facts": [
         {
           "k": "Lieux",
-          "v": "16, de l'Akamas à Ayia Napa"
+          "v": "18, de l'Akamas à Ayia Napa"
         },
         {
           "k": "Lumière du soir",
@@ -2342,8 +2568,8 @@
           ]
         }
       ],
-      "itemsH": "Seize lieux dans toute l'île",
-      "itemsP": "Les neuf premiers sont autour de Paphos, les autres sur le chemin d'Ayia Napa.",
+      "itemsH": "Dix-huit lieux dans toute l'île",
+      "itemsP": "Les neuf premiers sont autour de Paphos, les autres plus à l'est, jusqu'à Ayia Napa.",
       "items": {
         "white-river": {
           "k": "Peyia. Le soir",
@@ -2508,6 +2734,27 @@
             "Gratuit",
             "Tôt le matin"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "Au sud-est de Nicosie. La dernière heure avant le coucher du soleil",
+          "p": [
+            "Des arcs gothiques sans toit dans un village où plus personne n'habite. Le soleil bas passe au travers le matin et le soir. En février et en mars, les champs alentour sont verts. Ne grimpez pas sur les murs."
+          ],
+          "chips": [
+            "Gratuit",
+            "Le soir"
+          ]
+        },
+        "salt-lake": {
+          "n": "Lac salé de Larnaca",
+          "k": "À côté de l'aéroport de Larnaca. Tôt le matin",
+          "p": [
+            "De l'eau rose pendant quelques semaines au début de l'été, des flamants de novembre à mars. Prenez la photo depuis le sentier : il est interdit de marcher sur le sel, et les drones sont interdits aussi, à cause de l'aéroport."
+          ],
+          "chips": [
+            "Gratuit",
+            "Début de l'été"
+          ]
         }
       },
       "after": [
@@ -2527,10 +2774,12 @@
           ]
         }
       ],
-      "photosText": "Les deux publications d'où vient cette liste : une série de photos autour de Paphos et un reel avec des lieux de toute l'île.",
+      "photosText": "Les publications d'où vient cette liste : des photos autour de Paphos, un reel avec des lieux de toute l'île, l'église sans toit et le lac rose.",
       "posts": {
         "DZ4Zn7cimaH": "Des lieux à photographier autour de Paphos, de White River au phare.",
-        "Ce0GSZMKPN_": "Des lieux de tout Chypre, du Lagon bleu à Nissi Beach."
+        "Ce0GSZMKPN_": "Des lieux de tout Chypre, du Lagon bleu à Nissi Beach.",
+        "DXPM8uAjbnX": "Agios Sozomenos dans la lumière du soir.",
+        "DZ7g-yTIhUm": "Le lac rose de Larnaca en juin 2026."
       },
       "faq": [
         {
@@ -2553,15 +2802,15 @@
     },
     "hu": {
       "crumb": "Fotós helyek",
-      "h1": "Fotós helyek Cipruson: 16 hely az Instagramról",
-      "seoTitle": "Fotós helyek Cipruson: 16 hely, és mikor érdemes menni",
-      "desc": "Tizenhat fotós hely Cipruson Páfosztól Ayia Napáig: mi a kép, mikor a legszebb a fény, hogyan lehet odajutni, és mi a szabály a drónokra és a sziklákra.",
+      "h1": "Fotós helyek Cipruson: 18 hely az Instagramról",
+      "seoTitle": "Fotós helyek Cipruson: 18 hely, és mikor érdemes menni",
+      "desc": "Tizennyolc fotós hely Cipruson Páfosztól Ayia Napáig: mi a kép, mikor a legszebb a fény, hogyan lehet odajutni, és mi a szabály a drónokra és a sziklákra.",
       "kicker": "Peyia tengeri barlangjaitól Ayia Napáig, a Szerelem hídjáig",
-      "lead": "Ezek azok a helyek, amelyek újra meg újra felbukkannak a ciprusi képeken. Két Instagram-bejegyzésből gyűjtöttük őket: az egyik Páfoszról szól, a másik az egész szigetről. Megnéztük, hol vannak valójában, és hozzátettük, ami a képaláírásból kimarad: a fényt, a parkolást, a jegyet és a peremet, amelytől jobb távol maradni.",
+      "lead": "Ezek azok a helyek, amelyek újra meg újra felbukkannak a ciprusi képeken. Népszerű Instagram-bejegyzésekből gyűjtöttük őket, megnéztük, hol vannak valójában, és hozzátettük, ami a képaláírásból kimarad: a fényt, a parkolást, a jegyet és a peremet, amelytől jobb távol maradni.",
       "facts": [
         {
           "k": "Helyek",
-          "v": "16, az Akamastól Ayia Napáig"
+          "v": "18, az Akamastól Ayia Napáig"
         },
         {
           "k": "Naplementefény",
@@ -2598,8 +2847,8 @@
           ]
         }
       ],
-      "itemsH": "Tizenhat hely a sziget minden részéről",
-      "itemsP": "Az első kilenc Páfosz környékén van, a többi az Ayia Napáig vezető úton.",
+      "itemsH": "Tizennyolc hely a sziget minden részéről",
+      "itemsP": "Az első kilenc Páfosz környékén van, a többi keletebbre, egészen Ayia Napáig.",
       "items": {
         "white-river": {
           "k": "Peyia. Este",
@@ -2764,6 +3013,27 @@
             "Ingyenes",
             "Kora reggel"
           ]
+        },
+        "agios-sozomenos": {
+          "k": "Nicosiától délkeletre. A naplemente előtti utolsó órában",
+          "p": [
+            "Tető nélküli gótikus ívek egy faluban, ahol már senki sem él. Reggel és este alacsonyan süt át rajtuk a nap, februárban és márciusban pedig zöldek körülötte a mezők. A falakra ne másszon fel."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Este"
+          ]
+        },
+        "salt-lake": {
+          "n": "Larnaca-sóstó",
+          "k": "A larnacai repülőtér mellett. Kora reggel",
+          "p": [
+            "Nyár elején néhány hétig rózsaszín a víz, novembertől márciusig flamingók vannak itt. Az ösvényről fotózzon: a sóra tilos rálépni, és a repülőtér miatt drónozni sem szabad."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Nyár eleje"
+          ]
         }
       },
       "after": [
@@ -2783,10 +3053,12 @@
           ]
         }
       ],
-      "photosText": "A két bejegyzés, amelyből ez a lista készült: egy képsorozat Páfosz környékéről és egy reel az egész sziget helyeivel.",
+      "photosText": "A bejegyzések, amelyekből ez a lista készült: fotók Páfosz környékéről, egy reel az egész sziget helyeivel, a tető nélküli templom és a rózsaszín tó.",
       "posts": {
         "DZ4Zn7cimaH": "Fotós helyek Páfosz környékén, a White River strandtól a világítótoronyig.",
-        "Ce0GSZMKPN_": "Helyek egész Ciprusról, a Kék-lagúnától a Nissi strandig."
+        "Ce0GSZMKPN_": "Helyek egész Ciprusról, a Kék-lagúnától a Nissi strandig.",
+        "DXPM8uAjbnX": "Agios Sozomenos esti fényben.",
+        "DZ7g-yTIhUm": "A rózsaszín tó Larnacában, 2026 júniusában."
       },
       "faq": [
         {
