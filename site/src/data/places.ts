@@ -18,7 +18,7 @@ export interface Spot {
   posts: IgPost[];
   sources: Source[];
   /** the site's own page for the place in another section: a restaurant, a beach ("<town>/<slug>"), a day-pass hotel ("<slug>") */
-  link?: { kind: "food" | "dp" | "club" | "park" | "spa" | "beach"; path: string };
+  link?: { kind: "food" | "dp" | "club" | "park" | "spa" | "beach" | "roof"; path: string };
   /** Google Maps place (CID), when it was found by hand; it wins over the coordinates for the map link */
   gmaps?: string;
   /** the place's own website, or its Facebook page when it has none: the website button (components/SiteBtn.astro) */
@@ -1163,7 +1163,7 @@ export const SPOTS: Spot[] = [
   // 27 December 2026: rooftop bars from a reel by @the_rooftopguide ("8 Beautiful Rooftop Bars, Cyprus"). Two of its
   // eight are left out: the restaurant in The Icon, Limassol, is closed, and Sky Roof Hotel is in the north.
   {
-    id: "seline-rooftop", region: "nicosia", types: ["nightlife", "food"], lat: 35.1696257, lng: 33.3595341, fee: null, pick: true,
+    id: "seline-rooftop", region: "nicosia", types: ["nightlife", "food"], lat: 35.1696257, lng: 33.3595341, fee: null, link: { kind: "roof", path: "seline" }, pick: true,
     gmaps: "5511061135192418020", site: "https://seline-rooftop.com/",
     posts: [ig("Ddqffh4Ej0l", "walkincyprus", "2026-09-24", false), { ...ig("DeXF19IjU6k", "seline_rooftop", "2026-10-11", false), own: true }],
     sources: [
@@ -1174,7 +1174,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "glasshouse-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9880601, lng: 33.9665911, fee: null, pick: true,
+    id: "glasshouse-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9880601, lng: 33.9665911, fee: null, link: { kind: "roof", path: "glasshouse" }, pick: true,
     gmaps: "6305037888932064782", site: "https://www.glasshouse.com.cy/",
     posts: [ig("Db08NjyoAzd", "worldspreciousplaces", "2026-08-09", true), { ...ig("DeUbdJut-pC", "glasshouseloungerestaurant", "2026-10-10", true), own: true }],
     sources: [
@@ -1184,7 +1184,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "helicon-roofbar", region: "larnaca", types: ["nightlife"], lat: 34.9127012, lng: 33.6368022, fee: null, pick: true,
+    id: "helicon-roofbar", region: "larnaca", types: ["nightlife"], lat: 34.9127012, lng: 33.6368022, fee: null, link: { kind: "roof", path: "helicon" }, pick: true,
     gmaps: "13152175555775922194", fb: "https://www.facebook.com/helicon.roof/",
     posts: [{ ...ig("De4RpjitVw-", "helicon_roofbar", "2026-10-24", true), own: true }, { ...ig("DcY6IJNNb33", "helicon_roofbar", "2026-08-23", true), own: true }],
     sources: [
@@ -1194,7 +1194,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "hippocampus-protaras", region: "ayia-napa", types: ["food", "nightlife"], lat: 35.0166387, lng: 34.0504029, fee: null, pick: true,
+    id: "hippocampus-protaras", region: "ayia-napa", types: ["food", "nightlife"], lat: 35.0166387, lng: 34.0504029, fee: null, link: { kind: "roof", path: "hippocampus" }, pick: true,
     gmaps: "11813367296080833095", site: "https://www.hippocampus-restaurant.com.cy/",
     posts: [{ ...ig("De_l--7AXwQ", "hippocampus_protaras_cyprus", "2026-10-27", true), own: true }],
     sources: [
@@ -1204,7 +1204,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "napa-view-sky-lounge", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9937384, lng: 34.0004915, fee: null, pick: true,
+    id: "napa-view-sky-lounge", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9937384, lng: 34.0004915, fee: null, link: { kind: "roof", path: "napa-view-sky-lounge" }, pick: true,
     gmaps: "6183345977504057728", site: "https://napaandmore.com/napa-view-skylounge/",
     posts: [{ ...ig("DgmX_g6QS5k", "napa_view", "2026-12-06", false), own: true }, { ...ig("Dfg2nRWAa3v", "napa_view", "2026-11-09", false), own: true }],
     sources: [

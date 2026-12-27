@@ -14,6 +14,7 @@ import { WI, WAREAS, wat, urlWineries, urlWArea } from "../lib/wineries";
 import { BC, CAREAS, cat, urlClubs, urlCArea } from "../lib/beachclubs";
 import { WP, PARKS, urlParks, urlPark } from "../lib/waterparks";
 import { GO, CLUBS as GCLUBS, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
+import { RB, ROOF_AREAS, BARS, inRoofArea, urlRoofs } from "../lib/rooftops";
 import { DV, DIVE_AREAS, SITES as DSITES, inDiveArea, urlDiving, urlDiveGuide } from "../lib/diving";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
@@ -55,6 +56,10 @@ const t = T[lang];
         {BC[lang] && CAREAS.length > 0 && <div>
           <p class="fh"><a href={urlClubs(lang)}>{BC[lang].nav}</a></p>
           <ul>{CAREAS.map((q) => <li><a href={urlCArea(lang, q.slug)}>{cat(q, lang).h1}</a></li>)}</ul>
+        </div>}
+        {RB[lang] && BARS.length > 0 && <div>
+          <p class="fh"><a href={urlRoofs(lang)}>{RB[lang].nav}</a></p>
+          <ul>{ROOF_AREAS.filter((a) => inRoofArea(a).length).map((a) => <li><a href={`${urlRoofs(lang)}#area-${a}`}>{RB[lang].ui.areas[a]}</a></li>)}</ul>
         </div>}
         {WP[lang] && PARKS.length > 0 && <div>
           <p class="fh"><a href={urlParks(lang)}>{WP[lang].nav}</a></p>

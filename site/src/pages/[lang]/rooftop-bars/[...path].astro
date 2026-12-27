@@ -1,0 +1,10 @@
+---
+import RooftopsView from "../../../views/RooftopsView.astro";
+import { ROOF_PAGES, ROOF_LANGS, type RoofPage } from "../../../lib/rooftops";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return ROOF_LANGS.filter((l) => l !== "en").flatMap((lang) => ROOF_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: RoofPage };
+---
+<RooftopsView lang={Astro.params.lang as Lang} page={page} />

@@ -1,0 +1,9 @@
+---
+import RooftopsView from "../../views/RooftopsView.astro";
+import { ROOF_PAGES, type RoofPage } from "../../lib/rooftops";
+export function getStaticPaths() {
+  return ROOF_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: RoofPage };
+---
+<RooftopsView lang="en" page={page} />

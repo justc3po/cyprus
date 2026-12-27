@@ -25,6 +25,8 @@ export const spaArts = (s: { kinds: string[] }) => (s.kinds.includes("hammam") ?
 export const clubArts = (c: { features: string[] }) => (c.features.includes("pool") ? ["pool", "cocktail"] : ["cocktail", "umbrella"]);
 export const wineryArts = () => ["grapes", "barrel"];
 export const bikeArts = (c: { vehicles: string[] }) => { const quad = c.vehicles.some((v) => v === "quad" || v === "buggy"), two = c.vehicles.some((v) => v !== "quad" && v !== "buggy"); return quad && two ? ["quad", "scooter"] : quad ? ["quad"] : ["scooter"]; };
+/** Rooftop bars without a photo of their own: sushi where it is the kitchen, a cocktail or a glass of wine elsewhere. */
+export const roofArts = (b: { slug: string }) => (["7-skies", "hippocampus"].includes(b.slug) ? ["sushi"] : ["cocktail", "wine"]);
 export const parkArts = (kind: string) => (kind === "park" ? ["slide"] : kind === "sea-park" ? ["slide", "waves"] : ["pool", "slide"]);
 /** Golf: a flag on the green for a course or a range, a ball in front of a screen for a simulator. */
 export const golfArts = (c: { features: string[] }) => (c.features.includes("simulator") && !c.features.includes("range") ? ["golfsim"] : ["golf"]);
@@ -64,9 +66,10 @@ export const winePic = (slug: string) => pic(WINE_PIC[slug] ?? ["wineries-vineya
 export const parkPic = (group: string) => pic(({ parks: ["parks-slides", "50% 45%"], sea: ["places/konnos-bay", "50% 62%"], hotels: ["daypass-coral-bay-pool", "50% 55%"] } as Record<string, Pic>)[group]);
 export const golfPic = (group: string) => pic(({ courses: ["golf-fairway", "50% 62%"], practice: ["golf-club-ball", "50% 55%"], guide: ["golf-practice", "50% 45%"] } as Record<string, Pic>)[group]);
 export const divePic = (area: string) => pic(({ "ayia-napa": ["places/konnos-bay", "50% 62%"], larnaca: ["diving-divers", "50% 45%"], limassol: ["places/cape-aspro-pissouri", "50% 45%"], paphos: ["diving-geronisos", "50% 55%"], latchi: ["area-blue-lagoon", "50% 50%"], guide: ["diving-divers", "50% 40%"] } as Record<string, Pic>)[area]);
+export const roofPic = (area: string) => pic(({ nicosia: ["spa-hamam", "50% 45%"], limassol: ["rooftops-evening", "50% 62%"], larnaca: ["places/foinikoudes-larnaca", "50% 60%"], "ayia-napa": ["places/konnos-bay", "50% 62%"], paphos: ["places/paphos-harbour", "50% 60%"] } as Record<string, Pic>)[area]);
 export const beachPic = (slug: string) => pic(BEACH_PIC[slug] ?? ["hero-petra-tou-romiou"]);
 export const sectionPic: Record<string, ImageMetadata | undefined> = {
-  weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), diving: P("diving-wreck"), rent: P("rent-road-faleia"),
+  weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), diving: P("diving-wreck"), rooftops: P("rooftops-evening"), rent: P("rent-road-faleia"),
   food: P("food-meze"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), guides: P("places/agros"),
 };
 
@@ -84,7 +87,7 @@ export const hikePic = (region: string) => pic(HIKE_PIC[region] ?? ["hikes-akama
 const SAME: Record<string, [string, string, string]> = {
   "ladys-mile": ["beaches", "limassol", "ladys-mile-beach"], "governors-beach": ["beaches", "limassol", "governors-beach"], pissouri: ["beaches", "limassol", "pissouri-bay"], "linos-winery-omodos": ["wineries", "limassol", "linos-winery"], anassa: ["guides", "guides", "anassa"],
 };
-const LINK_SEC = { food: "restaurants", dp: "daypass", club: "beachclubs", park: "waterparks", spa: "spa", beach: "beaches" } as const;
+const LINK_SEC = { food: "restaurants", dp: "daypass", club: "beachclubs", park: "waterparks", spa: "spa", beach: "beaches", roof: "rooftops" } as const;
 export function spotCover(s: { id: string; link?: { kind: keyof typeof LINK_SEC; path: string } }): Cover | undefined {
   const own = coverOf("places", "places", s.id);
   if (own) return own;

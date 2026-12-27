@@ -1,0 +1,91 @@
+// Rooftop bars, French: keys and signatures as in en.ts.
+// Terms: the section is « bars sur les toits », one bar « bar sur le toit », shisha « chicha », a dress code « tenue »,
+// a day pass « day pass » (invariable). `count` is also filled in on the client with "{n}", so the number goes after a
+// colon. Names of bars, hotels, streets and Instagram handles stay in Latin script. Typography: ’ and a narrow no-break
+// space (U+202F) before : ; ? !, inside « » and in hours (19 h, 18 h 30).
+import type { RoofDict, S } from "./en";
+
+const sg = (s: S) => Number(s.replace(/\D/g, "")) < 2;
+
+export const rooftopsFr = {
+  nav: "Bars sur les toits",
+  index: {
+    h1: "Bars sur les toits à Chypre",
+    seoTitle: "Bars sur les toits à Chypre : vue, horaires, hiver",
+    desc: (n: S) => `${n} bars sur les toits à Chypre, de Nicosie et Limassol à Ayia Napa et Paphos : étage, horaires, cuisine, tenue et ceux qui sont ouverts en hiver.`,
+    lead: (n: S) => `Un verre, le coucher du soleil et, en contrebas, la ville ou la mer. Voici ${n} bars sur les toits de Chypre. Pour chacun : à quelle hauteur il se trouve, quand il ouvre, ce qu’on y mange, comment s’habiller et s’il fonctionne en hiver.`,
+    pickH: "Quel toit pour quelle envie",
+    picks: [
+      { t: "Les plus hauts", p: "Sky Bar, à Larnaca, est au 16e étage ; Ethers, à Limassol, est au 13e.", to: ["sky-bar-radisson-larnaca", "ethers-nyx-limassol"] },
+      { t: "En hiver", p: "Cinq bars restent ouverts en hiver : deux à Larnaca, un à Limassol, un à Ayia Napa et un à Peyia.", to: ["memories", "sky-bar-radisson-larnaca", "ethers-nyx-limassol", "glasshouse", "neos-roof-garden"] },
+      { t: "Avec piscine", p: "À Ayia Napa, vous pouvez passer la journée au bord de la piscine sur le toit et y rester pour la soirée.", to: ["napa-view-sky-lounge", "ethers-nyx-limassol"] },
+      { t: "Des sushis avec vue", p: "Cuisine japonaise ou asiatique sur les toits de Nicosie et de Protaras.", to: ["seline", "7-skies", "hippocampus"] },
+      { t: "Un lieu insolite", p: "Au REVO, à Protaras, le sol tourne lentement : la vue change pendant que vous êtes à table.", to: ["revo"] },
+    ],
+    filterH: "Afficher les bars",
+    count: (n: S) => `Bars sur les toits : ${n}`,
+    all: "Tous",
+    areaLabel: "Secteur",
+    tagLabel: "Vos envies",
+    none: "Pas encore de bar de ce type ici.",
+    tableH: "Les bars sur les toits comparés",
+    tableNote: "Les horaires viennent des sites web des bars, de Google Maps ou d’articles de l’été 2026. Ils changent avec la saison : appelez avant d’y aller. Appuyez sur un nom pour ouvrir sa page.",
+    cols: { bar: "Bar", town: "Ville", floor: "Étage", hours: "Horaires", winter: "En hiver", food: "Cuisine et boissons" },
+    faqH: "Bars sur les toits à Chypre : questions",
+    faq: [
+      { q: "Quelle est la saison des bars sur les toits à Chypre ?", a: "La plupart sont ouverts de mai à octobre. AMARA, à Limassol, fonctionne de mai à novembre, et le bar de l’hôtel Asterias, à Ayia Napa, du 15 mai au 15 octobre. En hiver, beaucoup ferment complètement." },
+      { q: "Quels bars sur les toits sont ouverts en hiver ?", a: "Memories et Sky Bar à Larnaca, Ethers à Limassol, GlassHouse à Ayia Napa et Neo’s à Peyia. Memories a une salle vitrée, Sky Bar a des tables près de grandes fenêtres, et Neo’s installe des chauffages et propose des couvertures." },
+      { q: "Peut-on aller au bar sur le toit d’un hôtel sans y séjourner ?", a: "Oui, tous les bars de cette page accueillent les visiteurs extérieurs. En été, mieux vaut réserver, et pour dîner à l’Ouranos, à Paphos, c’est obligatoire." },
+      { q: "Comment s’habiller ?", a: "Les hôtels sont les plus stricts. AMARA refuse les tongs, les maillots de bain, les hauts sans manches et les jeans déchirés. Ouranos demande de ne pas venir en tenue de plage, mais un short soigné et des sandales conviennent. GlassHouse et Balza demandent une tenue smart casual." },
+      { q: "Peut-on venir avec des enfants ?", a: "Pas partout. AMARA accueille les visiteurs à partir de 16 ans, Napa View est réservé aux adultes, et Balza n’était accessible qu’à partir de 21 ans en 2025. Neo’s, à Peyia, se présente comme un lieu qui convient aussi aux familles." },
+      { q: "À quelle heure venir pour le coucher du soleil ?", a: "En juin, le soleil se couche un peu après 20 h, début octobre vers 18 h 30, en décembre avant 17 h. Certains bars n’ouvrent qu’à 19 h : en automne, vous risquez donc de le manquer. Regardez les horaires dans le tableau." },
+    ],
+    howH: "Comment ces pages sont faites",
+    how: [
+      "Nous n’avons pas testé ces bars au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce qu’indiquent le site web du bar, l’actualité de la dernière saison et Google Maps. Toutes les sources sont listées en bas de page.",
+      "Nous avons vérifié chaque bar en décembre 2026. Nous avons laissé de côté les bars qui ont fermé, ainsi que les lieux pour lesquels nous n’avons pas pu confirmer que le bar est bien sur un toit ou qu’il accueille des visiteurs extérieurs à l’hôtel.",
+      "La liste couvre les zones contrôlées par la République de Chypre.",
+      "Les photos restent sur Instagram. Les publications n’apparaissent sur une page que lorsque vous appuyez sur « Afficher les photos » ; d’ici là, la page ne charge rien depuis Instagram.",
+    ],
+  },
+  portal: {
+    d: (n: S) => `${n} ${sg(n) ? "bar sur le toit" : "bars sur les toits"} : étage, vue, horaires, cuisine et ceux qui sont ouverts en hiver.`,
+    k: "Bars sur les toits",
+    h: "Le coucher du soleil vu du toit",
+    s: (n: S) => (sg(n) ? "bar sur le toit" : "bars sur les toits"),
+    p: (v: { n: S; winter: S }) => `${v.n} bars au-dessus de la ville et de la mer, dont ${v.winter} ouverts toute l’année. Pour chacun : à quel étage il se trouve, quand il ouvre, ce qu’on y mange et comment s’habiller.`,
+    cta: "Tous les bars sur les toits",
+    alt: "La mer près du port de Limassol après le coucher du soleil",
+  },
+  ui: {
+    factsH: "En bref",
+    f: { floor: "Étage", hours: "Horaires", season: "Saison", food: "Cuisine et boissons", dress: "Tenue et âge", phone: "Téléphone", address: "Adresse", hotel: "Hôtel" },
+    floor: (n: S) => (n === "1" ? "1er étage" : `${n}e étage`),
+    daily: "tous les jours",
+    slot: { drinks: "Boissons", dinner: "Dîner", brunch: "Brunch", pool: "Piscine", bar: "Bar" } as Record<S, S>,
+    hoursFrom: { site: "d’après le site web du bar", maps: "d’après Google Maps", summer26: "à l’été 2026" } as Record<S, S>,
+    askHours: "Horaires non publiés, appelez d’abord",
+    winter: { open: "Ouvert toute l’année", closed: "Fermé en hiver", ask: "En hiver : appelez d’abord" } as Record<S, S>,
+    winter1: { open: "Ouvert", closed: "Fermé", ask: "Appelez d’abord" } as Record<S, S>,
+    season: (m: S) => `Saison : ${m}`,
+    checked: (d: S) => `Vérifié le ${d}. Les horaires changent avec la saison : appelez avant d’y aller.`,
+    photosH: (n: S) => `${n} sur Instagram`,
+    load: "Afficher les photos",
+    own: "Publication du bar",
+    guest: "Publication d’un visiteur",
+    frame: (by: S) => `Publication Instagram de @${by}`,
+    faqH: (n: S) => `${n} : questions`,
+    sourcesH: "Sources",
+    sourcesNote: "Nous n’y sommes pas allés nous-mêmes. Cette page est rédigée à partir des sources ci-dessous, avec nos propres mots.",
+    kindSrc: {
+      own: "page du bar ou de l’hôtel", official: "source officielle", map: "carte", site: "site web", instagram: "publication Instagram",
+      review: "avis", guide: "guide de voyage", listing: "fiche d’annuaire", news: "article de presse",
+    } as Record<S, S>,
+    areas: { nicosia: "Nicosie", limassol: "Limassol", larnaca: "Larnaca", "ayia-napa": "Ayia Napa et Protaras", paphos: "Paphos" } as Record<S, S>,
+    tags: { winter: "Ouvert en hiver", dinner: "Dîner", sea: "Vue sur la mer", pool: "Avec piscine", music: "DJ ou musique live", shisha: "Chicha" } as Record<S, S>,
+    map: "Ouvrir dans Google Maps",
+    moreH: "Autres bars sur les toits",
+    allCta: "Tous les bars sur les toits",
+    weatherLink: (n: S) => `Météo à ${n} mois par mois`,
+  },
+} satisfies RoofDict;

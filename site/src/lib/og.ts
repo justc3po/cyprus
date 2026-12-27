@@ -262,6 +262,15 @@ export async function golfCard(p: import("./golf").GolfPage, lang: Lang) {
     : h("div", { gap: 28 }, stat(String(CLUBS.length), b.nav, BAND));
   return render(frame(lang, `${area ? nm(area, lang) : T[lang].country} · ${b.nav}`, c ? c.name : p.kind === "guide" ? b.guide.h1 : b.index.h1, c ? gt(c, lang).kicker : b.portal.h, bottom, dot));
 }
+/** Rooftop bars: the bar's name, its floor and whether it is open in winter; the section's front page has the count. */
+export async function roofCard(p: import("./rooftops").RoofPage, lang: Lang) {
+  const { RB, BARS, rt } = await import("./rooftops");
+  const b = RB[lang], c = p.kind === "b" ? p.b : null, dot = c ? placeNear(c.lat, c.lng) : undefined;
+  const bottom = c
+    ? h("div", { gap: 28 }, ...(c.floor != null ? [stat(String(c.floor), b.ui.f.floor, BAND)] : []), stat(b.ui.winter1[c.winter], b.index.cols.winter, SEA))
+    : h("div", { gap: 28 }, stat(String(BARS.length), b.nav, BAND));
+  return render(frame(lang, `${c ? b.ui.areas[c.area] : T[lang].country} · ${b.nav}`, c ? c.name : b.index.h1, c ? rt(c, lang).kicker : b.portal.h, bottom, dot));
+}
 /** Diving: the site's name, its greatest depth; the guide page and the section's front page have the count. */
 export async function diveCard(p: import("./diving").DivePage, lang: Lang) {
   const { DV, SITES, vt, siteName, levelName } = await import("./diving");

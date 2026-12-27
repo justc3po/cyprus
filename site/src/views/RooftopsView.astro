@@ -1,0 +1,200 @@
+---
+// Rooftop bars: the section's front page (which roof for what, every bar as a card with filters by area and by what one
+// wants, a comparison table, general questions, how the pages are made) and one page per bar. Cards and filters work as
+// on the diving pages (FilterBar). Our own text from the facts and their sources, photos on Instagram only after a
+// click, no ratings. Schema: BarOrPub for a bar, ItemList, FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import FilterBar from "../components/FilterBar.astro";
+import AreaHead from "../components/AreaHead.astro";
+import CardCover from "../components/CardCover.astro";
+import CardActs from "../components/CardActs.astro";
+import Arts from "../components/Arts.astro";
+import GuideBlock from "../components/GuideBlock.astro";
+import IgPost from "../components/IgPost.astro";
+import Faq from "../components/Faq.astro";
+import Explore from "../components/Explore.astro";
+import { coverOf, roofArts, roofPic, pickArts, sectionPic } from "../lib/covers";
+import { fit, longestWord } from "../lib/fit";
+import { T, BASE, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { RB, ROOF_LANGS, ROOF_AREAS, ROOF_TAGS, BARS, BAR, inRoofArea, rt, urlRoofs, urlBar, roofOg, barMaps, hoursOf, months, openingLd, type RoofPage } from "../lib/rooftops";
+import type { Bar } from "../data/rooftops";
+import { km } from "../lib/places";
+import { target } from "../lib/guides";
+import { LI } from "../i18n";
+
+interface Props { lang: Lang; page: RoofPage }
+const { lang, page } = Astro.props;
+const t = T[lang], d = RB[lang], u = d.ui, ix = d.index;
+const b = page.kind === "b" ? page.b : null, x = b ? rt(b, lang) : null;
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const F = (v: number) => fmt(v, lang);
+const town = (q: Bar) => { const p = BY_SLUG.get(q.weather); return p ? nm(p, lang) : u.areas[q.area]; };
+const near = b ? BY_SLUG.get(b.weather) : undefined;
+
+const h1 = b ? b.name : ix.h1;
+const title = x ? x.seoTitle : ix.seoTitle;
+const desc = x ? x.desc : ix.desc(F(BARS.length));
+const lead = x ? x.lead : ix.lead(F(BARS.length));
+const clean = (q: { q: string; a: string }) => ({ q: q.q.replace(/\s+/g, " ").trim(), a: q.a.replace(/\s+/g, " ").trim() });
+const faq = (x ? x.faq : ix.faq).map(clean);
+
+const alt = Object.fromEntries(ROOF_LANGS.map((l) => [l, urlRoofs(l, page.path)]));
+const crumbs = [
+  { name: t.home, path: urlPortal(lang) },
+  { name: ix.h1, path: urlRoofs(lang) },
+  ...(b ? [{ name: h1, path: urlBar(lang, b) }] : []),
+];
+const cover = (q: Bar) => coverOf("rooftops", "rooftops", q.slug);
+const arts = pickArts(BARS.map(roofArts)), art = new Map(BARS.map((q, i) => [q.slug, { art: arts[i], tone: i % 5 }]));
+const areas = ROOF_AREAS.filter((a) => inRoofArea(a).length), tags = ROOF_TAGS.filter((g) => BARS.some((q) => q.tags.includes(g)));
+const others = b ? BARS.filter((q) => q !== b).map((q) => ({ q, v: km(b.lat, b.lng, q.lat, q.lng) })).sort((p, q) => p.v - q.v).slice(0, 6) : [];
+const dist = (v: number) => new Intl.NumberFormat(LI[lang].locale, { style: "unit", unit: "kilometer", maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
+const more = b ? (b.more ?? []).flatMap((r) => target(r, lang) ?? []) : [];
+
+const barLd = b && x && {
+  "@context": "https://schema.org", "@type": "BarOrPub", name: b.name, description: x.desc, url: abs(Astro.site, urlBar(lang, b)), hasMap: barMaps(b), ...(b.phone ? { telephone: b.phone } : {}),
+  geo: { "@type": "GeoCoordinates", latitude: b.lat, longitude: b.lng }, address: { "@type": "PostalAddress", streetAddress: b.street, addressLocality: town(b), addressCountry: "CY" },
+  ...openingLd(b),
+  ...(b.site || b.fb ? { sameAs: [b.site, b.fb].filter(Boolean) } : {}),
+};
+const listLd = page.kind === "index" && {
+  "@context": "https://schema.org", "@type": "ItemList", name: h1, numberOfItems: BARS.length,
+  itemListElement: BARS.map((q, i) => ({ "@type": "ListItem", position: i + 1, name: q.name, url: abs(Astro.site, urlBar(lang, q)) })),
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(barLd ? [barLd] : []), ...(listLd ? [listLd] : []), ...(faq.length ? [faqLd(faq)] : [])];
+const og = `${BASE}/og/${lang}/${roofOg(page)}.png`;
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+---
+<Base lang={lang} title={title} description={desc} path={urlRoofs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
+  {page.kind === "index" && <SectionTop slot="top" lang={lang} tone="coral" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.rooftops} alt={d.portal.alt} pos="50% 62%" jump={{ href: "#tbl-h", label: ix.tableH }} />}
+  {b && x && <SectionTop slot="top" place lang={lang} tone="coral" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
+    <PlaceActs map={barMaps(b)} mapLabel={u.map} site={b.site} fb={b.fb} lang={lang} photos={b.posts.length ? u.load : undefined} />
+  </SectionTop>}
+  {b && !cover(b) && <Arts only={[art.get(b.slug)!.art]} />}
+
+  {b && x ? <>
+    <div class="grid2 bk">
+      <article class="card pad prose">{x.body.map((q) => <GuideBlock b={q} />)}</article>
+      <aside class="card pad facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">{u.factsH}</h2>
+        <dl>
+          {b.floor != null && <div><dt>{u.f.floor}</dt><dd>{u.floor(F(b.floor))}</dd></div>}
+          <div><dt>{u.f.hours}</dt><dd>{b.hours.length ? hoursOf(b, lang).map((q) => <span class="hl">{q}</span>) : u.askHours}{b.hours.length > 0 && b.hoursFrom && <span class="src">{u.hoursFrom[b.hoursFrom]}</span>}</dd></div>
+          <div><dt>{u.f.season}</dt><dd>{b.months && <span class="hl">{months(b.months, lang)}</span>}<span class="hl">{u.winter[b.winter]}</span></dd></div>
+          <div><dt>{u.f.food}</dt><dd>{x.food}</dd></div>
+          {x.dress && <div><dt>{u.f.dress}</dt><dd>{x.dress}</dd></div>}
+          {b.hotel && <div><dt>{u.f.hotel}</dt><dd><bdi>{b.hotel}</bdi></dd></div>}
+          <div><dt>{u.f.address}</dt><dd><a href={barMaps(b)} target="_blank" rel="noopener"><bdi>{b.street}</bdi></a></dd></div>
+          {b.phone && <div><dt>{u.f.phone}</dt><dd><a href={`tel:${b.phone.replace(/\s/g, "")}`}><bdi dir="ltr">{b.phone}</bdi></a></dd></div>}
+        </dl>
+        <p class="meta">{u.checked(day(b.checked)).replace("..", ".")}</p>
+      </aside>
+    </div>
+
+    {b.posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+      <h2 id="ig-h">{u.photosH(h1)}</h2>
+      {x.photosText && <p class="igtext">{x.photosText}</p>}
+      <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+      <ul class="iggrid" hidden>{b.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id] ?? ""} words={igWords} />)}</ul>
+    </section>}
+
+    {faq.length > 0 && <Faq title={u.faqH(h1)} items={faq} />}
+
+    <section class="card pad prose" aria-labelledby="src-h">
+      <h2 id="src-h">{u.sourcesH}</h2>
+      <p>{u.sourcesNote}</p>
+      <ul class="sources">{b.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {u.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${day(q.date)}` : ""}</li>)}</ul>
+    </section>
+
+    <nav class="card pad more" aria-labelledby="more-h">
+      <h2 id="more-h">{u.moreH}</h2>
+      <ul>
+        {others.map(({ q, v }) => <li><a href={urlBar(lang, q)}>{q.name}</a> <span class="meta">{`${dist(v)} · ${rt(q, lang).kicker}`}</span></li>)}
+        {more.map((q) => <li><a href={q.href}>{q.name}</a></li>)}
+        {near && <li><a href={urlPlace(lang, near)}>{u.weatherLink(nm(near, lang))}</a></li>}
+        <li><a href={urlRoofs(lang)}>{u.allCta}</a></li>
+      </ul>
+    </nav>
+  </> : <>
+    <Arts only={BARS.filter((q) => !cover(q)).map((q) => art.get(q.slug)!.art)} />
+    <section class="card pad pick" aria-labelledby="p-h">
+      <h2 id="p-h">{ix.pickH}</h2>
+      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => BAR.get(s) ?? []).map((z) => <a href={urlBar(lang, z)}>{z.name}</a>)}</span></dd></div>)}</dl>
+    </section>
+
+    <div class="listing">
+    <FilterBar lang={lang} label={ix.filterH} total={BARS.length} count={ix.count} rows={[
+      { key: "region", label: ix.areaLabel, all: ix.all, items: areas.map((a) => ({ v: a, label: u.areas[a], n: inRoofArea(a).length })) },
+      { key: "kind", label: ix.tagLabel, all: ix.all, items: [{ v: "winter", label: u.tags.winter, n: BARS.filter((q) => q.winter === "open").length }, ...tags.map((g) => ({ v: g as string, label: u.tags[g], n: BARS.filter((q) => q.tags.includes(g)).length }))] },
+    ]} />
+    {areas.map((a, ai) => (
+      <section class="region" id={`area-${a}`} data-region={a} aria-labelledby={`h-${a}`}>
+        <AreaHead id={`h-${a}`} title={u.areas[a]} n={inRoofArea(a).length} lang={lang} {...roofPic(a)} eager={ai === 0} />
+        <div class="spots">
+          {inRoofArea(a).map((q) => { const y = rt(q, lang); return (
+            <section class="card pad spot" id={q.slug} data-kind={[...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
+              <CardCover img={cover(q)} alt={q.name} {...art.get(q.slug)!} />
+              <h3 id={`n-${q.slug}`} style={longestWord(q.name, lang) > 9 ? fit(q.name, lang) : undefined}><a href={urlBar(lang, q)}>{q.name}</a></h3>
+              <p class="ck">{y.kicker}</p>
+              <p class="cd">{y.desc}</p>
+              <p class="chips">{q.floor != null && <span class="chip dep">{u.floor(F(q.floor))}</span>}<span class="chip">{u.winter[q.winter]}</span>{q.tags.filter((g) => g !== "dinner").map((g) => <span class="chip">{u.tags[g]}</span>)}</p>
+              <CardActs mapHref={barMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlBar(lang, q)}#photos` : undefined} photosLabel={u.load} />
+            </section>); })}
+        </div>
+      </section>
+    ))}
+    <p class="none card pad" hidden>{ix.none}</p>
+    </div>
+
+    <section class="card tablecard" id="table" aria-labelledby="tbl-h">
+      <h2 id="tbl-h">{ix.tableH}</h2>
+      <p>{ix.tableNote}</p>
+      <div class="tscroll">
+        <table class="cmp">
+          <caption class="sr-only">{ix.tableH}</caption>
+          <thead><tr><th scope="col">{ix.cols.bar}</th><th scope="col">{ix.cols.town}</th><th scope="col">{ix.cols.floor}</th><th scope="col">{ix.cols.hours}</th><th scope="col">{ix.cols.winter}</th><th scope="col">{ix.cols.food}</th></tr></thead>
+          <tbody>
+            {BARS.map((q) => <tr><th scope="row"><a href={urlBar(lang, q)}>{q.name}</a></th><td>{town(q)}</td><td class="mid">{q.floor != null ? <b>{F(q.floor)}</b> : "—"}</td><td class="hrs">{q.hours.length ? hoursOf(q, lang).map((z) => <span class="hl">{z}</span>) : "—"}</td><td>{u.winter1[q.winter]}</td><td class="long">{rt(q, lang).food}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <Faq title={ix.faqH} items={faq} />
+
+    <section class="card pad prose" aria-labelledby="how-h">
+      <h2 id="how-h">{ix.howH}</h2>
+      {ix.how.map((p) => <p>{p}</p>)}
+    </section>
+  </>}
+  <Explore lang={lang} here="rooftops" place={near?.slug} skip={b ? ["weather"] : []} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .photos { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: calc(var(--hdr) + 24px) }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch } .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) } .ig-all[hidden] { display: none }
+  .facts { display: flex; flex-direction: column; gap: 12px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: flex; flex-direction: column; gap: 10px }
+  .facts dt { color: var(--muted); font-size: 13px } .facts dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere } .facts .meta { margin: 0 }
+  .hl { display: block } .src { display: block; font-weight: 400; font-size: 14px; color: var(--muted) }
+  .hrs .hl { white-space: nowrap }
+  .pick { display: flex; flex-direction: column; gap: 14px } .pick h2 { margin: 0 }
+  .pick dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px 32px }
+  .pick dt { font: 800 21px/1.1 var(--font-caps); text-transform: uppercase } .pick dd { margin: 5px 0 0; line-height: 1.5 }
+  .to { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-weight: 600 }
+  .dep { color: var(--ink); font-weight: 700; border-color: var(--ink) }
+  .sources { padding-inline-start: 20px }
+  /* Comparison table: text columns start-aligned; the name's link and arrow come from global.css. */
+  .cmp td, .cmp th[scope="col"] { text-align: start } .cmp tbody th, .cmp tbody td { vertical-align: baseline }
+  .cmp th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
+  .cmp td.long { white-space: normal; min-width: 220px } .cmp td b { font-weight: 700 }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px } .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static; order: -1 } }
+</style>

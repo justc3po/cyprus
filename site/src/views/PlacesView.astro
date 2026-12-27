@@ -13,6 +13,7 @@ import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
 import CardCover from "../components/CardCover.astro";
 import Arts from "../components/Arts.astro";
+import { RB, BAR, urlBar } from "../lib/rooftops";
 import { spotCover, spotArts, pickArts, spotPic, sectionPic } from "../lib/covers";
 import { pt } from "../lib/portal";
 import Explore from "../components/Explore.astro";
@@ -65,6 +66,7 @@ const ours = (s: Spot) => {
   if (kind === "food") return { href: urlFood(lang, path), label: u.linkFood };
   if (kind === "dp") return { href: urlDp(lang, path), label: u.linkDp };
   if (kind === "park") { const p = PARKS.find((x) => x.slug === path); return p && WP[lang] ? { href: urlPark(lang, p), label: WP[lang].ui.kinds.park } : null; }
+  if (kind === "roof") { const b = BAR.get(path); return b && RB[lang] ? { href: urlBar(lang, b), label: u.more } : null; }
   const [area, slug] = path.split("/"), c = clubAt(area, slug);
   if (kind === "beach") { const b = BEACHES.find((x) => x.area === area && x.slug === slug); return b && BE[lang] ? { href: urlBeach(lang, b), label: u.more } : null; }
   if (kind === "spa") { const s = SPAS.find((x) => x.town === area && x.slug === slug); return s && SP[lang] ? { href: urlS(lang, s), label: s.name } : null; }

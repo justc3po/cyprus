@@ -17,6 +17,7 @@ import { BE, BAREAS, inBArea, bet, bat, urlBeaches, urlBArea, urlBeach, beachMap
 import { BC, CAREAS, clt, cat, inCArea, bedPrice, urlClubs, urlCArea, urlClub } from "../lib/beachclubs";
 import { WP, PARKS, LINKED, pat, linkedLine, urlParks, urlPark } from "../lib/waterparks";
 import { GO, CLUBS as GCLUBS, gt, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
+import { RB, BARS, rt as roofT, urlRoofs, urlBar } from "../lib/rooftops";
 import { DV, SITES as DSITES, siteName, vt, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { WI, WAREAS, inWArea, wit, wat, urlWineries, urlWArea, urlWinery } from "../lib/wineries";
@@ -34,7 +35,7 @@ export const GET: APIRoute = ({ site }) => {
   const lines = [
     "# locals.cy: Cyprus guide",
     "",
-    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}${BAREAS.length ? "beaches, " : ""}${CAREAS.length ? "beach clubs, " : ""}${PARKS.length ? "water parks, " : ""}${GCLUBS.length ? "golf, " : ""}${DSITES.length ? "dive sites, " : ""}${WAREAS.length ? "wineries, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
+    `> A guide to Cyprus: typical weather by month and live forecasts for ${PLACES.length} towns and villages, car rental prices and terms from a Localrent search snapshot, restaurants by town, bike and quad rental, hotel day passes, ${STOWNS.length ? "spas and saunas, " : ""}${BAREAS.length ? "beaches, " : ""}${CAREAS.length ? "beach clubs, " : ""}${BARS.length ? "rooftop bars, " : ""}${PARKS.length ? "water parks, " : ""}${GCLUBS.length ? "golf, " : ""}${DSITES.length ? "dive sites, " : ""}${WAREAS.length ? "wineries, " : ""}hiking trails and places to visit. In ${LANGS.length} languages: ${LANGS.map((l) => l.name).join(", ")}.`,
     "",
     `Key facts: on the coast July days average about ${fmt(jul.tx, "en")} °C and January days about ${fmt(jan.tx, "en")} °C (ECMWF ${PERIOD} via Open-Meteo, calibrated to Cyprus Met Service stations). Car rental from €${isl.from} a day, typically (median) €${dIsl?.median} a day; ${isl.noDeposit} of offers need no deposit and ${isl.noCard} need no credit card (Localrent search on ${FETCHED}, ${WINDOW.days}-day rental from ${WINDOW.pickup}, ${OFFERS.toLocaleString("en")} offers in ${TOWN_SLUGS.length} towns).`,
     "",
@@ -110,6 +111,13 @@ export const GET: APIRoute = ({ site }) => {
       `- [${WP.en.index.h1}](${a(urlParks("en"))}): ${WP.en.index.desc}`,
       ...PARKS.map((q) => `- [${q.name}](${a(urlPark("en", q))}): ${pat(q, "en").kicker}. ${pat(q, "en").tickets}`),
       ...LINKED.map((q) => `- [${q.name}](${a(q.href("en"))}): ${linkedLine(q, "en")}`),
+    ] : []),
+    ...(BARS.length ? [
+      "## Rooftop bars",
+      "Bars on a roof or a top floor that take guests from outside: floor, hours, food, dress code and whether they are open in winter. Sources are listed on each page; no ratings.",
+      `- [${RB.en.index.h1}](${a(urlRoofs("en"))}): ${RB.en.index.desc(String(BARS.length))}`,
+      ...BARS.map((q) => `- [${q.name}](${a(urlBar("en", q))}): ${roofT(q, "en").kicker}. ${roofT(q, "en").desc}`),
+      "",
     ] : []),
     ...(DSITES.length ? [
       "",

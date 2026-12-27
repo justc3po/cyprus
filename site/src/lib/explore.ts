@@ -14,11 +14,12 @@ import { WI, WINERY_PAGES, WINERIES, WAREAS, wat, inWArea, urlWineries, urlWArea
 import { BC, CLUB_PAGES, CLUBS, CAREAS, cat, inCArea, urlClubs, urlCArea } from "./beachclubs";
 import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, urlGolf } from "./golf";
+import { RB, ROOF_PAGES, BARS, inRoofArea, roofAreaNear, urlRoofs } from "./rooftops";
 import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } from "./diving";
 import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "beaches" | "clubs" | "parks" | "hikes" | "golf" | "diving" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa" | "guides";
+export type Section = "weather" | "places" | "beaches" | "clubs" | "rooftops" | "parks" | "hikes" | "golf" | "diving" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa" | "guides";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -84,6 +85,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(a
       ? { section: "clubs", href: urlCArea(lang, a.slug), title: cat(a, lang).h1, desc: BC[lang].index.count(F2(inCArea(a.slug).length)), local: true }
       : { section: "clubs", href: urlClubs(lang), title: BC[lang].index.h1, desc: BC[lang].portal.d(F2(CLUBS.length)), local: false });
+  }
+
+  // Rooftop bars (an area of the page when the place is near one)
+  if (RB[lang] && ROOF_PAGES.length) {
+    const r = p ? roofAreaNear(p) : undefined;
+    push(r
+      ? { section: "rooftops", href: `${urlRoofs(lang)}#area-${r}`, title: RB[lang].index.h1, desc: `${RB[lang].ui.areas[r]}: ${RB[lang].index.count(F2(inRoofArea(r).length))}`, local: true }
+      : { section: "rooftops", href: urlRoofs(lang), title: RB[lang].index.h1, desc: RB[lang].portal.d(F2(BARS.length)), local: false });
   }
 
   // Water parks (one page for the island)
