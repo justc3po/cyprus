@@ -14,6 +14,7 @@ import { WI, WAREAS, wat, urlWineries, urlWArea } from "../lib/wineries";
 import { BC, CAREAS, cat, urlClubs, urlCArea } from "../lib/beachclubs";
 import { WP, PARKS, urlParks, urlPark } from "../lib/waterparks";
 import { GO, CLUBS as GCLUBS, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
+import { DV, DIVE_AREAS, SITES as DSITES, inDiveArea, urlDiving, urlDiveGuide } from "../lib/diving";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
@@ -62,6 +63,10 @@ const t = T[lang];
         {HK[lang] && HIKES_PUB.length > 0 && <div>
           <p class="fh"><a href={urlHikes(lang)}>{HK[lang].nav}</a></p>
           <ul>{HREGIONS.filter((r) => hikesIn(r).length).map((r) => <li><a href={`${urlHikes(lang)}#area-${r}`}>{HK[lang].ui.regions[r]}</a></li>)}</ul>
+        </div>}
+        {DV[lang] && DSITES.length > 0 && <div>
+          <p class="fh"><a href={urlDiving(lang)}>{DV[lang].nav}</a></p>
+          <ul>{DIVE_AREAS.filter((a) => inDiveArea(a).length).map((a) => <li><a href={`${urlDiving(lang)}#area-${a}`}>{DV[lang].ui.areas[a]}</a></li>)}<li><a href={urlDiveGuide(lang)}>{DV[lang].guide.crumb}</a></li></ul>
         </div>}
         {GO[lang] && GCLUBS.length > 0 && <div>
           <p class="fh"><a href={urlGolf(lang)}>{GO[lang].nav}</a></p>

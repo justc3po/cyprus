@@ -23,6 +23,7 @@ import { WI, WINERY_PAGES, WINERIES, WAREAS, wareaName, inWArea, urlWineries, ur
 import { BC, CLUB_PAGES, CLUBS, CAREAS, careaName, inCArea, urlClubs, urlCArea } from "../lib/beachclubs";
 import { WP, PARK_PAGES, PARKS, LINKED, urlParks, urlPark } from "../lib/waterparks";
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, COURSES as GCOURSES, PRACTICE as GPRACTICE, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
+import { DV, DIVE_AREAS, DIVE_PAGES, SITES as DSITES, inDiveArea, siteName, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
@@ -62,6 +63,7 @@ const entries = [
   ...(BC[lang] && CLUB_PAGES.length && img("clubs-beach") ? [{ href: urlClubs(lang), title: BC[lang].nav, desc: BC[lang].portal.d(F(CLUBS.length)), photo: { src: img("clubs-beach"), alt: BC[lang].portal.alt } }] : []),
   ...(WP[lang] && PARK_PAGES.length && img("parks-slides") ? [{ href: urlParks(lang), title: WP[lang].nav, desc: WP[lang].portal.d(F(PARKS.length + LINKED.length)), photo: { src: img("parks-slides"), alt: WP[lang].portal.alt } }] : []),
   ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
+  ...(DV[lang] && DIVE_PAGES.length && img("diving-wreck") ? [{ href: urlDiving(lang), title: DV[lang].nav, desc: DV[lang].portal.d(F(DSITES.length)), photo: { src: img("diving-wreck"), alt: DV[lang].portal.alt } }] : []),
   ...(GO[lang] && GOLF_PAGES.length && img("golf-course") ? [{ href: urlGolf(lang), title: GO[lang].nav, desc: GO[lang].portal.d(F(GCLUBS.length)), photo: { src: img("golf-course"), alt: GO[lang].portal.alt } }] : []),
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(WI[lang] && WINERY_PAGES.length && img("wineries-vineyard") ? [{ href: urlWineries(lang), title: WI[lang].nav, desc: WI[lang].portal.d(F(WINERIES.length)), photo: { src: img("wineries-vineyard"), alt: WI[lang].portal.alt } }] : []),
@@ -119,6 +121,12 @@ if (HK[lang] && HIKES_PUB.length) {
   blocks.push({ id: "hikes", k: dd.hikes.k, title: dd.hikes.h, stat: F(HIKES_PUB.length), statLabel: dd.hikes.s(F(HIKES_PUB.length)), href: urlHikes(lang), cta: dd.hikes.cta,
     text: dd.hikes.p({ n: F(HIKES_PUB.length), areas: F(areas.length), open: F(open) }),
     groups: [{ h: dd.byArea, links: areas.map((r) => ({ href: `${urlHikes(lang)}#area-${r}`, label: HK[lang].ui.regions[r], note: F(hikesIn(r).length) })) }] });
+}
+if (DV[lang] && DIVE_PAGES.length) {
+  const dv = DV[lang], dp = dv.portal, top = DIVE_AREAS.flatMap((a) => inDiveArea(a).slice(0, 1));
+  blocks.push({ id: "diving", k: dp.k, title: dp.h, stat: F(DSITES.length), statLabel: dp.s(F(DSITES.length)), href: urlDiving(lang), cta: dp.cta,
+    text: dp.p({ n: F(DSITES.length), wrecks: F(DSITES.filter((x) => x.kinds.includes("wreck")).length) }),
+    groups: [{ h: dd.byArea, links: DIVE_AREAS.filter((a) => inDiveArea(a).length).map((a) => ({ href: `${urlDiving(lang)}#area-${a}`, label: dv.ui.areas[a], note: F(inDiveArea(a).length) })) }, { h: dv.nav, links: [...top.map((x) => ({ href: urlSite(lang, x), label: siteName(x, lang) })), { href: urlDiveGuide(lang), label: dv.guide.crumb }] }] });
 }
 if (GO[lang] && GOLF_PAGES.length) {
   const go = GO[lang], gp = go.portal, link = (x: (typeof GCLUBS)[number]) => ({ href: urlGolfClub(lang, x), label: x.name });

@@ -1,0 +1,659 @@
+{
+ "slug": "akrotiri",
+ "name": "Akrotiri",
+ "also": [
+  "Fish Reserve",
+  "Shark's Cove",
+  "Twin Rocks",
+  "Three Stars wreck"
+ ],
+ "kinds": [
+  "reef"
+ ],
+ "area": "limassol",
+ "weather": "akrotiri",
+ "lat": 34.58943,
+ "lng": 32.93308,
+ "point": "about",
+ "depth": {
+  "min": 6,
+  "max": 20
+ },
+ "access": "boat",
+ "level": "open-water",
+ "snorkel": true,
+ "posts": [],
+ "centres": [
+  "crest-dive",
+  "aquatic-centre"
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "name": "Visit Cyprus: Diving Map (PDF)",
+   "url": "https://www.visitcyprus.com/wp-content/uploads/2026/03/Diving-Map.pdf",
+   "date": "2026-03"
+  },
+  {
+   "kind": "own",
+   "name": "Crest Dive: Akrotiri trip",
+   "url": "https://www.crestdive.com/akrotiri-dive-trip"
+  },
+  {
+   "kind": "own",
+   "name": "The Aquatic Centre: dive sites",
+   "url": "https://aquatic-centre.com/dive-sites"
+  },
+  {
+   "kind": "site",
+   "name": "Cyprus Dive Centres Association: Akrotiri Peninsula",
+   "url": "https://cyprusdiving.org.cy/index.php/limassol-diving-sites/item/72-akrotiri-penninsula"
+  }
+ ],
+ "checked": "2026-12-27",
+ "text": {
+  "en": {
+   "kicker": "A helicopter, a fire engine and tunnels in shallow water",
+   "seoTitle": "Diving at Akrotiri: a helicopter at 6 m and tunnels",
+   "desc": "Boat trips from Limassol go to the Akrotiri peninsula for very clear, shallow water: a sunken helicopter and fire engine at 6 m, long tunnels, a blowhole.",
+   "lead": "South of Limassol the Akrotiri peninsula ends in cliffs. The water there is very clear and mostly shallow, and at 6 metres somebody has left a helicopter and a fire engine. It is a good trip for a group where some dive and some only snorkel.",
+   "facts": {
+    "kind": "Reef, tunnels and small sunken objects",
+    "level": "Open Water; snorkellers can join",
+    "access": "By boat from Limassol",
+    "conditions": "Very clear water, often a current",
+    "rules": "The coast belongs to a British base: go with a centre"
+   },
+   "body": [
+    {
+     "h": "The stops on a trip",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "The helicopter and the fire engine lie so high that you can see both from the surface."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "A long tunnel in the rock. The name is the only shark here."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Two rocks above the water and a blowhole."
+      },
+      {
+       "t": "The Tombs, 9 to 13 m",
+       "d": "Caves that look like old graves."
+      }
+     ]
+    },
+    {
+     "h": "On the way",
+     "p": [
+      "On the west side a ship called Three Stars sits on the rocks, half above the water. She was carrying wood and ran aground in the 1970s after a fire and a storm. The point on our map shows this wreck, because the other places are not on public maps."
+     ]
+    },
+    {
+     "h": "What lives here",
+     "p": [
+      "Groupers, moray eels and octopus, sometimes a turtle, and very rarely a monk seal. If you see a seal, keep away and do not follow it into a cave."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Can non-divers come along?",
+     "a": "Yes. One centre in Limassol sells a snorkelling trip here. Ask about the price and the sea on that day."
+    },
+    {
+     "q": "Can I dive here from the shore on my own?",
+     "a": "We do not advise it. The coast is part of a British base, and we did not find its rules for divers."
+    }
+   ]
+  },
+  "ru": {
+   "name": "Акротири",
+   "kicker": "Вертолёт, пожарная машина и туннели на небольшой глубине",
+   "seoTitle": "Дайвинг на Акротири: вертолёт на глубине 6 м и туннели",
+   "desc": "Лодки из Лимасола ходят к полуострову Акротири: прозрачная вода, небольшая глубина, вертолёт и пожарная машина на 6 м, длинные туннели и фонтан из скалы.",
+   "lead": "К югу от Лимасола полуостров Акротири заканчивается обрывами. Вода там очень прозрачная, и в основном неглубоко, а на 6 метрах кто-то оставил вертолёт и пожарную машину. Это хорошая поездка для компании, где одни ныряют, а другие только плавают с маской.",
+   "facts": {
+    "kind": "Риф, туннели и небольшие затопленные объекты",
+    "level": "Open Water; можно и просто с маской",
+    "access": "С лодки из Лимасола",
+    "conditions": "Очень прозрачная вода, часто бывает течение",
+    "rules": "Берег принадлежит британской базе: отправляйтесь с центром"
+   },
+   "body": [
+    {
+     "h": "Остановки в поездке",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 м",
+       "d": "Вертолёт и пожарная машина лежат так неглубоко, что их видно с поверхности."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Длинный туннель в скале. Акула здесь только в названии."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Две скалы над водой и отверстие, из которого бьёт вода."
+      },
+      {
+       "t": "The Tombs, от 9 до 13 м",
+       "d": "Пещеры, похожие на старые гробницы."
+      }
+     ]
+    },
+    {
+     "h": "По дороге",
+     "p": [
+      "На западной стороне на камнях сидит корабль Three Stars, наполовину над водой. Он вёз древесину и сел на мель в 1970-х после пожара и шторма. Точка на нашей карте показывает этот корабль, потому что других мест нет на открытых картах."
+     ]
+    },
+    {
+     "h": "Кто здесь живёт",
+     "p": [
+      "Групперы, мурены и осьминоги, иногда черепаха и очень редко тюлень-монах. Если увидите тюленя, держитесь подальше и не плывите за ним в пещеру."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Можно ли поехать, если я не ныряю?",
+     "a": "Да. Один центр в Лимасоле продаёт сюда поездку для плавания с маской. Спросите о цене и о море в этот день."
+    },
+    {
+     "q": "Можно ли нырять здесь с берега самостоятельно?",
+     "a": "Мы не советуем. Берег — часть британской базы, и её правил для дайверов мы не нашли."
+    }
+   ]
+  },
+  "el": {
+   "name": "Ακρωτήρι",
+   "kicker": "Ένα ελικόπτερο, ένα πυροσβεστικό και τούνελ σε ρηχά νερά",
+   "seoTitle": "Καταδύσεις στο Ακρωτήρι: ελικόπτερο στα 6 μ. και τούνελ",
+   "desc": "Σκάφη από τη Λεμεσό πάνε στη χερσόνησο Ακρωτηρίου για πολύ καθαρά, ρηχά νερά: βυθισμένο ελικόπτερο και πυροσβεστικό στα 6 μ., μακριά τούνελ, πίδακας στα βράχια.",
+   "lead": "Νότια της Λεμεσού η χερσόνησος του Ακρωτηρίου τελειώνει σε γκρεμούς. Το νερό εκεί είναι πολύ καθαρό και κυρίως ρηχό, και στα 6 μέτρα κάποιος άφησε ένα ελικόπτερο και ένα πυροσβεστικό. Είναι καλή εκδρομή για παρέα όπου μερικοί κάνουν κατάδυση και μερικοί μόνο snorkelling.",
+   "facts": {
+    "kind": "Ύφαλος, τούνελ και μικρά βυθισμένα αντικείμενα",
+    "level": "Open Water· μπορούν να έρθουν και όσοι κάνουν snorkelling",
+    "access": "Με σκάφος από τη Λεμεσό",
+    "conditions": "Πολύ καθαρό νερό, συχνά ρεύμα",
+    "rules": "Η ακτή ανήκει σε Βρετανική Βάση: πηγαίνετε με κέντρο"
+   },
+   "body": [
+    {
+     "h": "Οι στάσεις της εκδρομής",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 μ.",
+       "d": "Το ελικόπτερο και το πυροσβεστικό είναι τόσο ψηλά, που τα βλέπετε και τα δύο από την επιφάνεια."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Ένα μακρύ τούνελ μέσα στον βράχο. Το όνομα σημαίνει «όρμος του καρχαρία», και αυτός είναι ο μόνος καρχαρίας εδώ."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Δύο βράχοι πάνω από το νερό και ένα άνοιγμα στην πέτρα απ' όπου πετάγεται η θάλασσα σαν πίδακας."
+      },
+      {
+       "t": "The Tombs, 9 έως 13 μ.",
+       "d": "Σπηλιές που μοιάζουν με παλιούς τάφους."
+      }
+     ]
+    },
+    {
+     "h": "Στον δρόμο",
+     "p": [
+      "Στη δυτική πλευρά ένα πλοίο με το όνομα Three Stars κάθεται πάνω στα βράχια, μισό έξω από το νερό. Μετέφερε ξυλεία και προσάραξε τη δεκαετία του 1970, μετά από φωτιά και καταιγίδα. Το σημείο στον χάρτη μας δείχνει αυτό το ναυάγιο, γιατί τα άλλα μέρη δεν υπάρχουν σε δημόσιους χάρτες."
+     ]
+    },
+    {
+     "h": "Τι ζει εδώ",
+     "p": [
+      "Ροφοί, σμέρνες και χταπόδια, μερικές φορές μια χελώνα και πολύ σπάνια μια μεσογειακή φώκια. Αν δείτε φώκια, μείνετε μακριά και μην την ακολουθήσετε μέσα σε σπηλιά."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Μπορούν να έρθουν μαζί και όσοι δεν κάνουν κατάδυση;",
+     "a": "Ναι. Ένα κέντρο στη Λεμεσό πουλά εκδρομή για snorkelling εδώ. Ρωτήστε για την τιμή και για τη θάλασσα εκείνη τη μέρα."
+    },
+    {
+     "q": "Μπορώ να κάνω κατάδυση εδώ από την ακτή, χωρίς κέντρο;",
+     "a": "Δεν το συνιστούμε. Η ακτή ανήκει σε Βρετανική Βάση, και δεν βρήκαμε τους κανόνες της για δύτες."
+    }
+   ]
+  },
+  "he": {
+   "name": "אקרוטירי",
+   "kicker": "מסוק, כבאית ומנהרות במים רדודים",
+   "seoTitle": "צלילה באקרוטירי: מסוק בעומק 6 מ׳ ומנהרות",
+   "desc": "סירות מלימסול יוצאות לחצי האי אקרוטירי, למים צלולים מאוד ורדודים: מסוק וכבאית שקועים בעומק 6 מ׳, מנהרות ארוכות ופתח בסלע שהים מתיז ממנו מים.",
+   "lead": "מדרום ללימסול חצי האי אקרוטירי מסתיים בצוקים. המים שם צלולים מאוד ורובם רדודים, ובעומק 6 מטר מישהו השאיר מסוק וכבאית. זו יציאה טובה לקבוצה שבה חלק צוללים וחלק רק עם שנורקל.",
+   "facts": {
+    "kind": "שונית, מנהרות וחפצים שקועים קטנים",
+    "level": "Open Water; אפשר להצטרף עם שנורקל",
+    "access": "בסירה מלימסול",
+    "conditions": "מים צלולים מאוד, לעיתים קרובות יש זרם",
+    "rules": "החוף שייך לבסיס בריטי: צאו עם מרכז"
+   },
+   "body": [
+    {
+     "h": "התחנות ביציאה",
+     "dl": [
+      {
+       "t": "האתר Fish Reserve, בעומק 6 מ׳",
+       "d": "המסוק והכבאית נמצאים כל כך קרוב לפני המים שאפשר לראות את שניהם מלמעלה."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "מנהרה ארוכה בסלע. השם הוא הכריש היחיד כאן."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "שני סלעים מעל המים ופתח בסלע שהים מתיז ממנו מים."
+      },
+      {
+       "t": "האתר The Tombs, בעומק 9 עד 13 מ׳",
+       "d": "מערות שנראות כמו קברים עתיקים."
+      }
+     ]
+    },
+    {
+     "h": "בדרך",
+     "p": [
+      "בצד המערבי יושבת על הסלעים ספינה בשם Three Stars, חצייה מעל המים. היא הובילה עץ ועלתה על הסלעים בשנות ה־70, אחרי שריפה וסערה. הנקודה במפה שלנו מראה את הספינה הזאת, כי המקומות האחרים לא מופיעים במפות ציבוריות."
+     ]
+    },
+    {
+     "h": "מי חי כאן",
+     "p": [
+      "דקרים, מורנות ותמנונים, לפעמים צב ים, ולעיתים נדירות מאוד כלב ים נזירי. אם ראיתם כלב ים, שמרו מרחק ואל תלכו אחריו לתוך מערה."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "מי שלא צולל יכול להצטרף?",
+     "a": "כן. מרכז אחד בלימסול מוכר יציאת שנורקלינג לכאן. שאלו על המחיר ועל הים באותו יום."
+    },
+    {
+     "q": "אפשר לצלול כאן לבד מהחוף?",
+     "a": "אנחנו לא ממליצים. החוף הוא חלק מבסיס בריטי, ולא מצאנו את הכללים שלו לצוללים."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Helikopter, wóz strażacki i tunele w płytkiej wodzie",
+   "seoTitle": "Nurkowanie na Akrotiri: helikopter na 6 m i tunele",
+   "desc": "Łodzie z Limassolu płyną na półwysep Akrotiri, do bardzo przejrzystej, płytkiej wody: zatopiony helikopter i wóz strażacki na 6 m, długie tunele, gejzer morski.",
+   "lead": "Na południe od Limassolu półwysep Akrotiri kończy się klifami. Woda jest tam bardzo przejrzysta i przeważnie płytka, a na 6 metrach ktoś zostawił helikopter i wóz strażacki. To dobra wycieczka dla grupy, w której jedni nurkują, a inni tylko snorkelują.",
+   "facts": {
+    "kind": "Rafa, tunele i małe zatopione obiekty",
+    "level": "Open Water; można popłynąć tylko na snorkeling",
+    "access": "Łodzią z Limassolu",
+    "conditions": "Bardzo przejrzysta woda, często prąd",
+    "rules": "Wybrzeże należy do brytyjskiej bazy: płyń z centrum"
+   },
+   "body": [
+    {
+     "h": "Przystanki na trasie",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "Helikopter i wóz strażacki leżą tak płytko, że oba widać z powierzchni."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Długi tunel w skale. Jedyny rekin jest tu w nazwie."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Dwie skały nad wodą i gejzer morski, czyli otwór, z którego tryska woda."
+      },
+      {
+       "t": "The Tombs, 9–13 m",
+       "d": "Jaskinie, które wyglądają jak stare grobowce."
+      }
+     ]
+    },
+    {
+     "h": "Po drodze",
+     "p": [
+      "Po zachodniej stronie na skałach tkwi statek Three Stars, w połowie nad wodą. Wiózł drewno i osiadł na skałach w latach 70. XX wieku po pożarze i sztormie. Punkt na naszej mapie pokazuje ten wrak, bo pozostałych miejsc nie ma na publicznych mapach."
+     ]
+    },
+    {
+     "h": "Kto tu mieszka",
+     "p": [
+      "Graniki, mureny i ośmiornice, czasem żółw, a bardzo rzadko foka mniszka. Jeśli zobaczysz fokę, trzymaj się z daleka i nie płyń za nią do jaskini."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Czy mogą płynąć osoby, które nie nurkują?",
+     "a": "Tak. Jedno z centrów w Limassolu sprzedaje wycieczkę na snorkeling w to miejsce. Zapytaj o cenę i o morze danego dnia."
+    },
+    {
+     "q": "Czy mogę tu nurkować z brzegu na własną rękę?",
+     "a": "Odradzamy. Wybrzeże jest częścią brytyjskiej bazy, a zasad dla nurków, które tam obowiązują, nie znaleźliśmy."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Ein Hubschrauber, ein Feuerwehrauto und Tunnel in flachem Wasser",
+   "seoTitle": "Tauchen bei Akrotiri: Hubschrauber in 6 m und Tunnel",
+   "desc": "Bootstouren ab Limassol zur Halbinsel Akrotiri, in sehr klares, flaches Wasser: ein Hubschrauber und ein Feuerwehrauto in 6 m Tiefe, lange Tunnel, ein Blowhole.",
+   "lead": "Südlich von Limassol endet die Halbinsel Akrotiri in Klippen. Das Wasser dort ist sehr klar und meist flach, und in 6 Metern Tiefe hat jemand einen Hubschrauber und ein Feuerwehrauto hinterlassen. Das ist eine gute Tour für Gruppen, in denen manche tauchen und manche nur schnorcheln.",
+   "facts": {
+    "kind": "Riff, Tunnel und kleine versenkte Objekte",
+    "level": "Open Water; Schnorchler können mitkommen",
+    "access": "Mit dem Boot ab Limassol",
+    "conditions": "Sehr klares Wasser, oft Strömung",
+    "rules": "Die Küste gehört zu einer britischen Militärbasis: mit einer Tauchschule gehen"
+   },
+   "body": [
+    {
+     "h": "Die Stopps einer Tour",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "Der Hubschrauber und das Feuerwehrauto liegen so flach, dass man beide von der Oberfläche aus sieht."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Ein langer Tunnel im Fels. Den Hai gibt es hier nur im Namen."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Zwei Felsen über dem Wasser und ein Blowhole, ein Loch im Fels, aus dem Wasser spritzt."
+      },
+      {
+       "t": "The Tombs, 9 bis 13 m",
+       "d": "Höhlen, die wie alte Gräber aussehen."
+      }
+     ]
+    },
+    {
+     "h": "Unterwegs",
+     "p": [
+      "Auf der Westseite sitzt ein Schiff namens Three Stars auf den Felsen, halb über Wasser. Es hatte Holz geladen und lief in den 1970er-Jahren nach einem Brand und einem Sturm auf Grund. Der Punkt auf unserer Karte zeigt dieses Wrack, weil die anderen Stellen nicht auf öffentlichen Karten stehen."
+     ]
+    },
+    {
+     "h": "Was hier lebt",
+     "p": [
+      "Zackenbarsche, Muränen und Kraken, manchmal eine Schildkröte und sehr selten eine Mönchsrobbe. Wer eine Robbe sieht, hält Abstand und folgt ihr nicht in eine Höhle."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Können Nichttaucher mitkommen?",
+     "a": "Ja. Eine Tauchschule in Limassol verkauft eine Schnorcheltour hierher. Nach dem Preis fragen und danach, wie das Meer an diesem Tag ist."
+    },
+    {
+     "q": "Kann man hier auf eigene Faust vom Ufer aus tauchen?",
+     "a": "Davon raten wir ab. Die Küste gehört zu einer britischen Militärbasis, und ihre Regeln für Taucher haben wir nicht gefunden."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "En helikopter, en brandbil och tunnlar på grunt vatten",
+   "seoTitle": "Dykning vid Akrotiri: en helikopter på 6 m och tunnlar",
+   "desc": "Båtturer från Limassol går till Akrotirihalvön för mycket klart och grunt vatten: en sänkt helikopter och en brandbil på 6 m, långa tunnlar och ett blåshål.",
+   "lead": "Söder om Limassol slutar Akrotirihalvön i klippor. Vattnet där är mycket klart och för det mesta grunt, och på 6 meter har någon lämnat en helikopter och en brandbil. Det är en bra tur för en grupp där några dyker och andra bara snorklar.",
+   "facts": {
+    "kind": "Rev, tunnlar och små sänkta föremål",
+    "level": "Open Water; snorklare kan följa med",
+    "access": "Med båt från Limassol",
+    "conditions": "Mycket klart vatten, ofta ström",
+    "rules": "Kusten tillhör en brittisk bas: åk med ett dykcenter"
+   },
+   "body": [
+    {
+     "h": "Turens stopp",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "Helikoptern och brandbilen ligger så högt att du kan se båda från ytan."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "En lång tunnel i klippan. Namnet är den enda hajen här."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Två klippor ovanför vattnet och ett blåshål."
+      },
+      {
+       "t": "The Tombs, 9 till 13 m",
+       "d": "Grottor som ser ut som gamla gravar."
+      }
+     ]
+    },
+    {
+     "h": "På vägen",
+     "p": [
+      "På västra sidan står ett fartyg som heter Three Stars på klipporna, till hälften ovanför vattnet. Det var lastat med trä och gick på grund på 1970-talet efter en brand och en storm. Punkten på vår karta visar det här vraket, eftersom de andra platserna inte finns på offentliga kartor."
+     ]
+    },
+    {
+     "h": "Vad som lever här",
+     "p": [
+      "Havsabborrar, muränor och åttaarmade bläckfiskar, ibland en sköldpadda och mycket sällan en munksäl. Om du ser en säl, håll avstånd och följ inte efter den in i en grotta."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Kan den som inte dyker följa med?",
+     "a": "Ja. Ett dykcenter i Limassol säljer en snorkeltur hit. Fråga om priset och hur havet är den dagen."
+    },
+    {
+     "q": "Kan jag dyka här från land på egen hand?",
+     "a": "Vi avråder från det. Kusten är en del av en brittisk bas, och vi hittade inte dess regler för dykare."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Un elicopter, o mașină de pompieri și tuneluri în apă puțin adâncă",
+   "seoTitle": "Scufundări la Akrotiri: un elicopter la 6 m și tuneluri",
+   "desc": "Din Limassol, bărcile merg la Akrotiri pentru apă foarte limpede și puțin adâncă: un elicopter și o mașină de pompieri la 6 m, tuneluri lungi, un gheizer marin.",
+   "lead": "La sud de Limassol, peninsula Akrotiri se termină cu faleze. Apa de acolo e foarte limpede și în mare parte puțin adâncă, iar la 6 metri cineva a lăsat un elicopter și o mașină de pompieri. E o ieșire bună pentru un grup în care unii se scufundă, iar alții fac doar snorkeling.",
+   "facts": {
+    "kind": "Recif, tuneluri și mici obiecte scufundate",
+    "level": "Open Water; pot veni și cei care fac snorkeling",
+    "access": "Cu barca din Limassol",
+    "conditions": "Apă foarte limpede, deseori curent",
+    "rules": "Coasta aparține unei baze britanice: mergi cu un centru"
+   },
+   "body": [
+    {
+     "h": "Opririle unei ieșiri",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "Elicopterul și mașina de pompieri sunt la o adâncime atât de mică, încât le vezi pe amândouă de la suprafață."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Un tunel lung în stâncă. „Shark” înseamnă rechin, dar singurul rechin de aici e cel din nume."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Două stânci deasupra apei și o gaură în stâncă prin care țâșnește apa."
+      },
+      {
+       "t": "The Tombs, 9–13 m",
+       "d": "Peșteri care arată ca niște morminte vechi."
+      }
+     ]
+    },
+    {
+     "h": "Pe drum",
+     "p": [
+      "Pe partea de vest, o navă numită Three Stars stă pe stânci, pe jumătate deasupra apei. Transporta lemn și a eșuat în anii 1970, după un incendiu și o furtună. Punctul de pe harta noastră arată această epavă, pentru că celelalte locuri nu apar pe hărți publice."
+     ]
+    },
+    {
+     "h": "Ce trăiește aici",
+     "p": [
+      "Grouperi, murene și caracatițe, uneori o țestoasă și, foarte rar, o focă-călugăr. Dacă vezi o focă, ține distanța și nu o urma într-o peșteră."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Pot veni și cei care nu se scufundă?",
+     "a": "Da. Un centru din Limassol vinde o ieșire de snorkeling aici. Întreabă de preț și cum e marea în ziua aceea."
+    },
+    {
+     "q": "Mă pot scufunda aici de pe mal, pe cont propriu?",
+     "a": "Nu îți recomandăm. Coasta face parte dintr-o bază britanică, iar regulile ei pentru scafandri nu le-am găsit."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Un hélicoptère, un camion de pompiers et des tunnels en eau peu profonde",
+   "seoTitle": "Plongée à Akrotiri : un hélicoptère à 6 m et des tunnels",
+   "desc": "Des bateaux de Limassol vont à Akrotiri pour l'eau très claire et peu profonde : hélicoptère et camion de pompiers à 6 m, longs tunnels, trou souffleur.",
+   "lead": "Au sud de Limassol, la péninsule d'Akrotiri se termine par des falaises. L'eau y est très claire et le plus souvent peu profonde, et à 6 mètres quelqu'un a laissé un hélicoptère et un camion de pompiers. C'est une bonne sortie pour un groupe où certains plongent et d'autres font seulement du snorkeling.",
+   "facts": {
+    "kind": "Récif, tunnels et petits objets coulés",
+    "level": "Open Water ; on peut aussi venir pour le snorkeling",
+    "access": "En bateau depuis Limassol",
+    "conditions": "Eau très claire, souvent du courant",
+    "rules": "La côte appartient à une base britannique : allez-y avec un centre"
+   },
+   "body": [
+    {
+     "h": "Les arrêts d'une sortie",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "L'hélicoptère et le camion de pompiers sont si près de la surface qu'on les voit tous les deux d'en haut."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Un long tunnel dans la roche. Le seul requin ici est dans le nom."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Deux rochers hors de l'eau et un trou souffleur."
+      },
+      {
+       "t": "The Tombs, de 9 à 13 m",
+       "d": "Des grottes qui ressemblent à d'anciennes tombes."
+      }
+     ]
+    },
+    {
+     "h": "En chemin",
+     "p": [
+      "Du côté ouest, un navire appelé Three Stars est posé sur les rochers, à moitié hors de l'eau. Il transportait du bois et s'est échoué dans les années 1970, après un incendie et une tempête. Le point sur notre carte montre cette épave, car les autres endroits ne sont pas sur les cartes publiques."
+     ]
+    },
+    {
+     "h": "Ce qui vit ici",
+     "p": [
+      "Des mérous, des murènes et des poulpes, parfois une tortue et, très rarement, un phoque moine. Si vous voyez un phoque, restez à distance et ne le suivez pas dans une grotte."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Peut-on venir sans plonger ?",
+     "a": "Oui. Un centre de Limassol vend une sortie snorkeling ici. Demandez le prix et l'état de la mer ce jour-là."
+    },
+    {
+     "q": "Peut-on plonger ici depuis le bord par ses propres moyens ?",
+     "a": "Nous le déconseillons. La côte fait partie d'une base britannique, et nous n'avons pas trouvé ses règles pour les plongeurs."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Helikopter, tűzoltóautó és alagutak sekély vízben",
+   "seoTitle": "Akrotiri búvárkodás: helikopter 6 m-en és alagutak",
+   "desc": "Hajós utak Limassol felől az Akrotiri-félszigethez: nagyon tiszta, sekély víz, 6 m-en egy helikopter és egy tűzoltóautó, hosszú alagutak, vízköpő kürtő.",
+   "lead": "Limassol városától délre az Akrotiri-félsziget sziklafalakkal ér véget. A víz ott nagyon tiszta és többnyire sekély, és 6 méteren valaki otthagyott egy helikoptert és egy tűzoltóautót. Jó kirándulás olyan csoportnak, ahol néhányan merülnek, mások csak sznorkeleznek.",
+   "facts": {
+    "kind": "Zátony, alagutak és kis elsüllyesztett tárgyak",
+    "level": "Open Water; sznorkelezők is jöhetnek",
+    "access": "Hajóval Limassol felől",
+    "conditions": "Nagyon tiszta víz, gyakran áramlással",
+    "rules": "A part egy brit támaszponthoz tartozik: menjen központtal"
+   },
+   "body": [
+    {
+     "h": "Az út megállói",
+     "dl": [
+      {
+       "t": "Fish Reserve, 6 m",
+       "d": "A helikopter és a tűzoltóautó olyan magasan van, hogy a felszínről is látja mindkettőt."
+      },
+      {
+       "t": "Shark's Cove",
+       "d": "Hosszú alagút a sziklában. Cápa csak a nevében van."
+      },
+      {
+       "t": "Twin Rocks",
+       "d": "Két szikla a víz fölött és egy kürtő, amelyen a víz felspriccel."
+      },
+      {
+       "t": "The Tombs, 9–13 m",
+       "d": "Barlangok, amelyek régi sírokra hasonlítanak."
+      }
+     ]
+    },
+    {
+     "h": "Útközben",
+     "p": [
+      "A nyugati oldalon a Three Stars nevű hajó ül a sziklákon, félig a víz fölött. Fát szállított, és az 1970-es években egy tűz és egy vihar után futott zátonyra. A térképünkön a pont ezt a roncsot mutatja, mert a többi hely nincs rajta a nyilvános térképeken."
+     ]
+    },
+    {
+     "h": "Mi él itt",
+     "p": [
+      "Fűrészessügérek, murénák és polipok, néha egy teknős, és nagyon ritkán egy barátfóka. Ha fókát lát, maradjon távol tőle, és ne kövesse a barlangba."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Jöhet az is, aki nem merül?",
+     "a": "Igen. Az egyik limassoli központ sznorkeltúrát is árul ide. Kérdezze meg az árat és azt, milyen lesz aznap a tenger."
+    },
+    {
+     "q": "Merülhetek itt önállóan, a partról?",
+     "a": "Nem tanácsoljuk. A part egy brit támaszpont része, és nem találtuk meg a búvárokra vonatkozó szabályait."
+    }
+   ]
+  }
+ }
+}

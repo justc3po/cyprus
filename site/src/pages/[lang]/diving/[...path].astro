@@ -1,0 +1,10 @@
+---
+import DivingView from "../../../views/DivingView.astro";
+import { DIVE_PAGES, DIVE_LANGS, type DivePage } from "../../../lib/diving";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() {
+  return DIVE_LANGS.filter((l) => l !== "en").flatMap((lang) => DIVE_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+}
+const { page } = Astro.props as { page: DivePage };
+---
+<DivingView lang={Astro.params.lang as Lang} page={page} />

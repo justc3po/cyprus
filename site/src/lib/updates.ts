@@ -14,6 +14,7 @@ import { WI, WINERY_PAGES, urlWineries } from "./wineries";
 import { BC, CLUB_PAGES, urlClubs } from "./beachclubs";
 import { WP, PARK_PAGES, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, urlGolf, urlHowTo } from "./golf";
+import { DV, DIVE_PAGES, urlDiving, urlDiveGuide } from "./diving";
 import { GD, GUIDES, urlGuides, urlGuide, gdt } from "./guides";
 import { LANGS } from "../i18n";
 import { UPDATES_TEXT, type UpdatesDict } from "../i18n/updates";
@@ -43,6 +44,8 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "clubs": return BC[lang] && CLUB_PAGES.length ? { href: urlClubs(lang), label: BC[lang].nav } : null;
       case "parks": return WP[lang] && PARK_PAGES.length ? { href: urlParks(lang), label: WP[lang].nav } : null;
       case "golf": return GO[lang] && GOLF_PAGES.length ? { href: urlGolf(lang), label: GO[lang].nav } : null;
+      case "diving": return DV[lang] && DIVE_PAGES.length ? { href: urlDiving(lang), label: DV[lang].nav } : null;
+      case "dive-guide": return DV[lang] && DIVE_PAGES.length ? { href: urlDiveGuide(lang), label: DV[lang].guide.crumb } : null;
       case "golf-guide": return GO[lang] && GOLF_PAGES.length ? { href: urlHowTo(lang), label: GO[lang].guide.crumb } : null;
       case "guides": return GD[lang] && GUIDES.length ? { href: urlGuides(lang), label: GD[lang].nav } : null;
       case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }

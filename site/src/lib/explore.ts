@@ -14,10 +14,11 @@ import { WI, WINERY_PAGES, WINERIES, WAREAS, wat, inWArea, urlWineries, urlWArea
 import { BC, CLUB_PAGES, CLUBS, CAREAS, cat, inCArea, urlClubs, urlCArea } from "./beachclubs";
 import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, urlGolf } from "./golf";
+import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } from "./diving";
 import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
 import { pt } from "./portal";
 
-export type Section = "weather" | "places" | "beaches" | "clubs" | "parks" | "hikes" | "golf" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa" | "guides";
+export type Section = "weather" | "places" | "beaches" | "clubs" | "parks" | "hikes" | "golf" | "diving" | "rent" | "food" | "wineries" | "bikes" | "dp" | "spa" | "guides";
 export interface Link { section: Section; href: string; title: string; desc: string; local: boolean }
 
 /** About 15 km in the units of the climate map (Paphos to Larnaca, about 105 km, is about 495 units). */
@@ -94,6 +95,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(p && r
       ? { section: "hikes", href: `${urlHikes(lang)}#area-${r}`, title: h.explore.hikesIn(HK[lang].ui.regions[r]), desc: HK[lang].index.count(F2(hikesIn(r).length)), local: true }
       : { section: "hikes", href: urlHikes(lang), title: HK[lang].index.h1, desc: h.entries.hikes.d(F2(HIKES_PUB.length)), local: false });
+  }
+
+  // Diving (an area of the page when the place is near one)
+  if (DV[lang] && DIVE_PAGES.length) {
+    const r = p ? diveAreaNear(p) : undefined;
+    push(r
+      ? { section: "diving", href: `${urlDiving(lang)}#area-${r}`, title: DV[lang].index.h1, desc: `${DV[lang].ui.areas[r]}: ${DV[lang].index.count(F2(inDiveArea(r).length))}`, local: true }
+      : { section: "diving", href: urlDiving(lang), title: DV[lang].index.h1, desc: DV[lang].portal.d(F2(DSITES.length)), local: false });
   }
 
   // Golf (one page for the island)

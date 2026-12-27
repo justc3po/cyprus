@@ -262,6 +262,15 @@ export async function golfCard(p: import("./golf").GolfPage, lang: Lang) {
     : h("div", { gap: 28 }, stat(String(CLUBS.length), b.nav, BAND));
   return render(frame(lang, `${area ? nm(area, lang) : T[lang].country} · ${b.nav}`, c ? c.name : p.kind === "guide" ? b.guide.h1 : b.index.h1, c ? gt(c, lang).kicker : b.portal.h, bottom, dot));
 }
+/** Diving: the site's name, its greatest depth; the guide page and the section's front page have the count. */
+export async function diveCard(p: import("./diving").DivePage, lang: Lang) {
+  const { DV, SITES, vt, siteName, levelName } = await import("./diving");
+  const b = DV[lang], c = p.kind === "s" ? p.s : null, dot = c ? placeNear(c.lat, c.lng) : undefined;
+  const bottom = c
+    ? h("div", { gap: 28 }, stat(c.depth.min == null ? b.ui.depthTo(String(c.depth.max)) : b.ui.depth(String(c.depth.min), String(c.depth.max)), b.ui.f.depth, SEA), stat(levelName(c, lang), b.index.cols.level, BAND))
+    : h("div", { gap: 28 }, stat(String(SITES.length), b.nav, SEA));
+  return render(frame(lang, `${c ? b.ui.areas[c.area] : T[lang].country} · ${b.nav}`, c ? siteName(c, lang) : p.kind === "guide" ? b.guide.h1 : b.index.h1, c ? vt(c, lang).kicker : b.portal.h, bottom, dot));
+}
 /** Guides: the article's title and its first two facts; the list has the count. */
 export async function guidesCard(p: import("./guides").GuidePage, lang: Lang) {
   const { GD, GUIDES, gdt } = await import("./guides");

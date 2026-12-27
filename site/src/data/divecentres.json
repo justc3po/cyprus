@@ -1,0 +1,395 @@
+{
+ "checked": "2026-12-27",
+ "order": [
+  "zenobia",
+  "larnaca-reefs",
+  "hms-cricket",
+  "green-bay",
+  "cape-greco-caves",
+  "musan",
+  "de-costa-bay",
+  "chapel",
+  "cyclops-caves",
+  "liberty-nemesis",
+  "cape-greco-canyon",
+  "limassol-wrecks",
+  "jubilee-shoals",
+  "akrotiri",
+  "amathus-harbour",
+  "edro-iii",
+  "amphitheatre-church-bay",
+  "manijin-geronisos",
+  "amphorae-caves-vera-k",
+  "laboe",
+  "achilleas",
+  "airport-reef",
+  "kakoskali",
+  "fontana-amorosa"
+ ],
+ "centres": [
+  {
+   "id": "easy-divers",
+   "name": "Easy Divers",
+   "area": "ayia-napa",
+   "place": "322 Protara–Kavo Gkreko Ave, Protaras",
+   "lat": 35.0201729,
+   "lng": 34.0419457,
+   "gmaps": "3505368963715918370",
+   "site": "https://www.ezdivers.com/",
+   "fb": "https://www.facebook.com/easydiverscyprus",
+   "ig": "easydivers_cyprus",
+   "phone": "+357 99 085054",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "poseidon",
+   "name": "Poseidon Diving Center",
+   "area": "ayia-napa",
+   "place": "469 Kavo Greko Ave, Protaras",
+   "lat": 35.0084739,
+   "lng": 34.0588081,
+   "gmaps": "12886680129560146807",
+   "site": "https://www.poseidoncyprus.com/",
+   "fb": "https://www.facebook.com/poseidoncyprus",
+   "ig": "poseidoncyprus",
+   "agencies": [
+    "SSI"
+   ]
+  },
+  {
+   "id": "sirens",
+   "name": "Sirens Dive Centre",
+   "area": "ayia-napa",
+   "place": "513 Protara–Kavo Gkreko Ave, Paralimni",
+   "lat": 35.0034202,
+   "lng": 34.0597026,
+   "gmaps": "5047507206608559576",
+   "site": "https://sirensdivecentre.com/",
+   "fb": "https://www.facebook.com/Sirensdivecentre",
+   "ig": "sirensdivecentre",
+   "phone": "+357 96 655982",
+   "agencies": [
+    "PADI"
+   ],
+   "since": 2020
+  },
+  {
+   "id": "taba",
+   "name": "Taba Diving",
+   "area": "ayia-napa",
+   "place": "Pernera, Protaras",
+   "lat": 35.0294138,
+   "lng": 34.0411903,
+   "gmaps": "8558851437534882353",
+   "site": "https://tabadiving.com/",
+   "fb": "https://www.facebook.com/Tabadiving",
+   "ig": "tabadiving",
+   "phone": "+357 99 922230",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "cyprus-diving-centre",
+   "name": "Cyprus Diving Centre",
+   "area": "ayia-napa",
+   "place": "13 Aphrodite St, Pernera, Protaras",
+   "lat": 35.0273279,
+   "lng": 34.0412014,
+   "gmaps": "1575025101431895110",
+   "site": "https://www.cyprus-divingcentre.com/",
+   "fb": "https://www.facebook.com/cyprusdivingcenter",
+   "ig": "cyprusdivingcenter",
+   "phone": "+357 99 399404",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "nautilus",
+   "name": "Nautilus Diving Center",
+   "area": "ayia-napa",
+   "place": "Protara–Kavo Gkreko Ave, Protaras",
+   "lat": 35.0202429,
+   "lng": 34.0423602,
+   "gmaps": "17394946168330655791",
+   "site": "https://nautilusdivingcyprus.com/",
+   "phone": "+357 97 712955",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "herbies",
+   "name": "Herbie's Diving Paradise",
+   "area": "ayia-napa",
+   "place": "Protaras",
+   "lat": 35.0289119,
+   "lng": 34.0432731,
+   "gmaps": "7916683578988957338",
+   "site": "https://www.herbiesdiving.com/",
+   "fb": "https://www.facebook.com/herbiesdiving",
+   "ig": "herbiesdiving",
+   "agencies": [
+    "PADI"
+   ],
+   "since": 1994
+  },
+  {
+   "id": "scuba-tech",
+   "name": "Scuba Tech Diving Centre",
+   "area": "ayia-napa",
+   "place": "Protara–Kavo Gkreko Ave, Protaras",
+   "lat": 35.0225417,
+   "lng": 34.0394578,
+   "gmaps": "14211550475351317410",
+   "site": "http://www.scubatechdivers.com/",
+   "fb": "https://www.facebook.com/Scuba.Tech.Diving.Centre.Cyprus",
+   "ig": "scuba_techcyprus",
+   "phone": "+357 99 184002",
+   "agencies": [
+    "PADI",
+    "SDI/TDI"
+   ]
+  },
+  {
+   "id": "rec2techscuba",
+   "name": "Rec2TechScuba",
+   "area": "ayia-napa",
+   "place": "Kavo Gkreko Ave, Protaras",
+   "lat": 35.0102037,
+   "lng": 34.0579418,
+   "gmaps": "3363997212881984788",
+   "site": "https://www.rec2techscuba.com/",
+   "fb": "https://www.facebook.com/Rec2TechScuba",
+   "ig": "rec2techscuba",
+   "phone": "+357 96 039632",
+   "agencies": [
+    "BSAC",
+    "SDI/TDI"
+   ]
+  },
+  {
+   "id": "dive-in-larnaca",
+   "name": "Dive-In Larnaca",
+   "area": "larnaca",
+   "place": "24 Tasos Mitsopoulos Ave, Larnaca",
+   "lat": 34.9011227,
+   "lng": 33.6376845,
+   "gmaps": "7255472121820960106",
+   "site": "https://dive-in.com.cy/",
+   "fb": "https://www.facebook.com/diveinlarnaca",
+   "ig": "diveinlarnaca",
+   "phone": "+357 99 279829",
+   "agencies": [
+    "SDI/TDI"
+   ]
+  },
+  {
+   "id": "alpha-divers",
+   "name": "Alpha Divers",
+   "area": "larnaca",
+   "place": "Larnaca–Dhekelia Rd",
+   "lat": 34.9767528,
+   "lng": 33.6825905,
+   "gmaps": "7285458678291676292",
+   "site": "https://alpha-divers.com/",
+   "fb": "https://www.facebook.com/thealphadiver",
+   "ig": "alphadivers",
+   "phone": "+357 24 647519",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "viking-divers",
+   "name": "Viking Divers",
+   "area": "larnaca",
+   "place": "8 Ithakis St, Larnaca–Dhekelia Rd",
+   "lat": 34.9733299,
+   "lng": 33.6742086,
+   "gmaps": "16467825819832601486",
+   "site": "https://www.viking-divers.com/",
+   "fb": "https://www.facebook.com/vikingdiverscyprus",
+   "ig": "vikingdivers",
+   "phone": "+357 24 644676",
+   "agencies": [
+    "PADI"
+   ],
+   "since": 1993
+  },
+  {
+   "id": "crest-dive",
+   "name": "Crest Dive",
+   "area": "limassol",
+   "place": "St Raphael Marina, Limassol",
+   "lat": 34.7108454,
+   "lng": 33.1667908,
+   "gmaps": "13284199229172248429",
+   "site": "https://www.crestdive.com/",
+   "fb": "https://www.facebook.com/crestdive",
+   "ig": "crestdive",
+   "phone": "+357 99 346633",
+   "agencies": []
+  },
+  {
+   "id": "aquatic-centre",
+   "name": "The Aquatic Centre",
+   "area": "limassol",
+   "place": "4 Georgiou A St, Germasogeia, Limassol",
+   "lat": 34.6926085,
+   "lng": 33.0808693,
+   "gmaps": "6894521226119518754",
+   "site": "https://aquatic-centre.com/",
+   "fb": "https://www.facebook.com/theaquaticcentrecyprus",
+   "ig": "aquaticcentrelim",
+   "phone": "+357 25 313208",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "pissouri-bay-divers",
+   "name": "Pissouri Bay Divers",
+   "area": "limassol",
+   "place": "54 Ampelonon St, Pissouri Bay",
+   "lat": 34.6514706,
+   "lng": 32.7245486,
+   "gmaps": "17125894731834187914",
+   "site": "https://pissouribaydivers.com/",
+   "fb": "https://www.facebook.com/PissouriBayDiving",
+   "ig": "pissouribaydivers",
+   "phone": "+357 96 530761",
+   "agencies": [
+    "PADI"
+   ]
+  },
+  {
+   "id": "cydive",
+   "name": "Cydive",
+   "area": "paphos",
+   "place": "1 Poseidonos Ave, Kato Paphos",
+   "lat": 34.7562764,
+   "lng": 32.4121338,
+   "gmaps": "736034408664557013",
+   "site": "https://www.cydive.com/",
+   "fb": "https://www.facebook.com/CydivePafos",
+   "ig": "cydive.paphos",
+   "phone": "+357 26 934271",
+   "agencies": [
+    "PADI"
+   ],
+   "since": 1978
+  },
+  {
+   "id": "coral-bay-divers",
+   "name": "Coral Bay Divers",
+   "area": "paphos",
+   "place": "20 Laxion St, Coral Bay, Peyia",
+   "lat": 34.857822,
+   "lng": 32.3656222,
+   "gmaps": "2381920268604427004",
+   "site": "https://coralbaydivers.com/",
+   "fb": "https://www.facebook.com/CoralBayDivers",
+   "ig": "coralbaydivers",
+   "phone": "+357 96 100097",
+   "agencies": [
+    "PADI"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "kind": "official",
+   "name": "Port and Marine Police: safe diving leaflet (Press and Information Office)",
+   "url": "https://publications.gov.cy/en/assets/user/publications/2017/2017_053/HTML/4/",
+   "date": "2017"
+  },
+  {
+   "kind": "official",
+   "name": "Decree Κ.Δ.Π. 139/2026: protected sea caves, turtles and seals (FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/cyp243681.pdf",
+   "date": "2026-03-20"
+  },
+  {
+   "kind": "official",
+   "name": "Decree Κ.Δ.Π. 98/2025: Peyia Sea Caves area (FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/cyp234663.pdf",
+   "date": "2025-04-04"
+  },
+  {
+   "kind": "official",
+   "name": "Visit Cyprus: dive centres certified under ISO 24803",
+   "url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/diving/diving_useful_info/diving-enterprises-certified-with-the-iso24803/",
+   "date": "2026-09-24"
+  },
+  {
+   "kind": "official",
+   "name": "Visit Cyprus: Diving Map (PDF)",
+   "url": "https://www.visitcyprus.com/wp-content/uploads/2026/03/Diving-Map.pdf",
+   "date": "2026-03"
+  },
+  {
+   "kind": "official",
+   "name": "State Health Services: hyperbaric clinic in Paralimni",
+   "url": "https://www.shso.org.cy/en/clinic/ypervariko/"
+  },
+  {
+   "kind": "site",
+   "name": "DAN: flying after diving",
+   "url": "https://dan.org/"
+  },
+  {
+   "kind": "site",
+   "name": "DAN Europe: emergency",
+   "url": "https://www.daneurope.org/en/emergency"
+  },
+  {
+   "kind": "site",
+   "name": "Sea temperature in Cyprus by month",
+   "url": "https://seatemperatu.re/europe/cyprus/when.html"
+  },
+  {
+   "kind": "official",
+   "name": "Antiquities Law of Cyprus, English translation (PDF)",
+   "url": "https://www.eui.eu/Projects/InternationalArtHeritageLaw/Documents/NationalLegislation/Cyprus/antiquitieslaw.pdf"
+  },
+  {
+   "kind": "listing",
+   "name": "Cydive: prices",
+   "url": "https://www.cydive.com/shop"
+  },
+  {
+   "kind": "listing",
+   "name": "Coral Bay Divers: prices",
+   "url": "https://coralbaydivers.com/prices"
+  },
+  {
+   "kind": "listing",
+   "name": "Pissouri Bay Divers: price list for 2027",
+   "url": "https://pissouribaydivers.com/dives-packages/price-list"
+  },
+  {
+   "kind": "listing",
+   "name": "Dive-In Larnaca: prices",
+   "url": "https://dive-in.com.cy/divingprices/diving-prices"
+  },
+  {
+   "kind": "listing",
+   "name": "Easy Divers: price list",
+   "url": "https://www.ezdivers.com/price-list"
+  },
+  {
+   "kind": "listing",
+   "name": "Nautilus: prices",
+   "url": "https://nautilusdivingcyprus.com/prices"
+  },
+  {
+   "kind": "listing",
+   "name": "Taba Diving: prices",
+   "url": "https://tabadiving.com/pricing"
+  }
+ ]
+}
