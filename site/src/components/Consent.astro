@@ -3,7 +3,8 @@
 // nothing is requested from Google. The answer is kept in localStorage for 6 months, as long as the _ga cookies live.
 // The "Cookie settings" link in the footer (.ck-open) opens the notice again; a no there deletes the cookies. Browsers
 // that send Global Privacy Control are not asked. Ad features stay off. Only the live site counts: previews and the
-// dev server don't match `data-host`. Texts: i18n/consent.ts; the privacy page describes the same facts.
+// dev server don't match `data-host`. Texts: i18n/consent.ts; the privacy page describes the same facts. After a yes,
+// lib/track.ts reports which blocks, links, filters and buttons are used (events: site/ANALYTICS.md).
 import { CONSENT } from "../i18n/consent";
 import { T, type Lang } from "../lib/climate";
 import { urlPrivacy } from "../lib/pages";
@@ -27,6 +28,7 @@ const c = CONSENT[lang];
   @media print { .ck { display: none } }
 </style>
 <script>
+  import { pageContext, startTracking, teamFlag, debugFlag } from "../lib/track";
   const bar = document.querySelector<HTMLElement>(".ck");
   if (bar) {
     const id = bar.dataset.ga!, KEY = "ga-consent", DAYS = 180;
@@ -38,14 +40,27 @@ const c = CONSENT[lang];
     };
     const start = () => {
       w[`ga-disable-${id}`] = false;
-      if (loaded || location.hostname !== bar.dataset.host) return;
+      const live = location.hostname === bar.dataset.host, debug = debugFlag();
+      if (loaded || (!live && !debug)) return;
       loaded = true;
       const layer = (w.dataLayer ??= []);
       // gtag.js reads the `arguments` object itself, not an array.
-      function gtag(..._a: unknown[]) { layer.push(arguments); }
+      function gtag(..._a: unknown[]) { if (live) layer.push(arguments); }
+      // The page and, on a team member's device, the internal-traffic mark go with every event (lib/track.ts).
+      const ctx = { ...pageContext(), ...(teamFlag() ? { traffic_type: "internal" } : {}) };
+      if (debug) console.info("[track] page", ctx);
       gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
       gtag("js", new Date());
+      gtag("set", ctx);
       gtag("config", id, { cookie_expires: DAYS * 86400, cookie_update: false, cookie_flags: "SameSite=Lax;Secure", allow_google_signals: false, allow_ad_personalization_signals: false });
+      startTracking((name, params) => {
+        gtag("event", name, params);
+        if (!debug) return;
+        console.info("[track]", name, params);
+        // The whole journey across pages, for checking: sessionStorage["lc-track-log"].
+        try { sessionStorage.setItem("lc-track-log", (sessionStorage.getItem("lc-track-log") ?? "") + JSON.stringify([ctx.page_key, name, params]) + "\n"); } catch { /* storage off */ }
+      });
+      if (!live) return;
       const s = document.createElement("script");
       s.async = true;
       s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
