@@ -103,7 +103,8 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
   .langs a, .langs span { display: block; padding: 10px 12px; border-radius: 10px; font: 500 15px/1.2 var(--font-body); color: var(--ink); text-decoration: none; text-align: start; background: none }
   .langs a:hover, .langs a:focus-visible { background: var(--bg); color: var(--green) }
   .langs span[aria-current] { background: var(--bg); font-weight: 600; color: var(--ink) }
-  @media (max-width: 560px) { .brand span { display: none } .bar { gap: 6px } .sect a { padding: 9px 8px; font-size: 13px; letter-spacing: .02em } .langmenu summary { padding: 8px 10px } .langmenu summary span { display: none } }
+  /* The site's name stays next to the map on phones too, so a screenshot shows where it was taken. */
+  @media (max-width: 560px) { .brand { font-size: 23px } .site:not(.many) .brand span { display: none } .bar { gap: 6px } .sect a { padding: 9px 8px; font-size: 13px; letter-spacing: .02em } .langmenu summary { padding: 8px 10px } .langmenu summary span { display: none } }
   @media (max-width: 380px) { .sect a { padding: 8px 6px; font-size: 12px; letter-spacing: 0 } }
   [dir="rtl"] .sect a, [dir="rtl"] .brand, [dir="rtl"] .langmenu summary { letter-spacing: 0 }
 </style>
