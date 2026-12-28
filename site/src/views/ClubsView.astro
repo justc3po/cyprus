@@ -29,7 +29,6 @@ import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, RESTAURANTS, TOWN as FOOD_TOWN, tt as foodTt, urlR, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
-import AtHotel from "../components/AtHotel.astro";
 
 interface Props { lang: Lang; page: ClubPage }
 const { lang, page } = Astro.props;
@@ -123,7 +122,6 @@ const shields = (q: Club) => [...q.features.filter((v) => v === "pool" || v === 
           {c.fb && <><dt>Facebook</dt><dd><a href={c.fb} target="_blank" rel="noopener">{c.name}</a></dd></>}
           {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
         </dl>
-        <AtHotel lang={lang} kind="club" path={`${c.area}/${c.slug}`} />
         <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
       </aside>
     </div>

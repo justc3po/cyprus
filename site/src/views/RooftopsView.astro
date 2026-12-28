@@ -31,7 +31,6 @@ import { F as FOOD } from "../lib/food";
 import { CF } from "../lib/cafes";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
-import AtHotel from "../components/AtHotel.astro";
 
 interface Props { lang: Lang; page: RoofPage }
 const { lang, page } = Astro.props;
@@ -101,7 +100,6 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
           <div><dt>{u.f.address}</dt><dd><a href={barMaps(b)} target="_blank" rel="noopener"><bdi>{b.street}</bdi></a></dd></div>
           {b.phone && <div><dt>{u.f.phone}</dt><dd><a href={`tel:${b.phone.replace(/\s/g, "")}`}><bdi dir="ltr">{b.phone}</bdi></a></dd></div>}
         </dl>
-        <AtHotel lang={lang} kind="roof" path={b.slug} />
         <p class="meta">{u.checked(day(b.checked)).replace("..", ".")}</p>
       </aside>
     </div>

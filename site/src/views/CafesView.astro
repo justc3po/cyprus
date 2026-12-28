@@ -30,7 +30,6 @@ import { target } from "../lib/guides";
 import type { RefKind } from "../data/guides";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
-import AtHotel from "../components/AtHotel.astro";
 
 interface Props { lang: Lang; page: CafePage }
 const { lang, page } = Astro.props;
@@ -102,7 +101,6 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
           {c.fb && <><dt>Facebook</dt><dd><a href={c.fb} target="_blank" rel="noopener">{c.name}</a></dd></>}
           {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
         </dl>
-        <AtHotel lang={lang} kind="cafe" path={`${c.town}/${c.slug}`} />
         <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
       </aside>
     </div>

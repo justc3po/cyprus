@@ -29,7 +29,6 @@ import { R as RENT, urlRent } from "../lib/rental";
 import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
-import AtHotel from "../components/AtHotel.astro";
 
 interface Props { lang: Lang; page: SpaPage }
 const { lang, page } = Astro.props;
@@ -112,7 +111,6 @@ const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season
           {c.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${c.phone.replace(/\s+/g, "")}`}>{c.phone}</a></dd></>}
           {c.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd></>}
         </dl>
-        <AtHotel lang={lang} kind="spa" path={`${c.town}/${c.slug}`} />
         <p class="meta">{(c.ig ? u.checked : u.checkedNoIg)(day(c.checked))}</p>
       </aside>
     </div>

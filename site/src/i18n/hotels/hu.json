@@ -50,7 +50,8 @@
     "dp": "Napijegy",
     "heated": "Fűtött medence",
     "spa": "Spa",
-    "adults": "Csak felnőtteknek"
+    "adults": "Csak felnőtteknek",
+    "retreat": "Feltöltődést kínáló retreatek"
   },
   "chips": {
     "heatedIn": "Fűtött fedett medence",
@@ -61,7 +62,8 @@
     "dp": "Napijegy",
     "dpFrom": "Napijegy {price}",
     "aiOnly": "All inclusive",
-    "aiOption": "All inclusive választható"
+    "aiOption": "All inclusive választható",
+    "retreat": "Feltöltődés"
   },
   "explore": "Szállodák: {area}",
   "portal": {
@@ -225,7 +227,6 @@
     "place": "A látnivalóink között is",
     "nearH": "További szállodák a közelben",
     "all": "Ciprus összes szállodája",
-    "stay": "Megszállnál? Szobák, ellátás és szezon",
-    "at": "A szálloda:"
+    "stay": "Megszállnál? Szobák, ellátás és szezon"
   }
 }
