@@ -1331,6 +1331,15 @@ export const placesRo = {
       photos: "Un video trece de la poartă prin grădină, pe lângă piscină și prin camere.",
       posts: { "Dgc4V2YoaYs": "O plimbare prin casă, de @spacesbyalexa" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Retreat de wellness cu izvoare sulfuroase în Miliou, deasupra orașului Paphos",
+      desc: "Un retreat într-o vale împădurită sub satul Miliou, pe locul unei vechi mănăstiri cu izvoare sulfuroase. Oaspeții stau câteva nopți cu pensiune completă, cu yoga, plimbări și prelegeri în fiecare zi și un spa mare. Cei mai mulți oaspeți vin din Israel, iar programul este mai ales în ebraică.",
+      find: ["Trei bazine calde cu apă sulfuroasă într-un spa interior mare", "Yoga, pilates, meditație și plimbări prin pădure în fiecare zi", "Mâncare cușer cu pește, fără carne; vinul și băuturile sunt incluse", "Capela satului, Agioi Anargyroi, și o veche clădire a mănăstirii"],
+      tip: "Este un loc în care stai, nu unul în care treci doar în vizită: nu se vând abonamente de o zi, iar vizitatorii care au venit recent doar să vadă locul au fost refuzați. Sejururile durează de obicei de duminică până joi sau de joi până duminică. Telefon +357 26 814000.",
+      photos: "Filmele proprii ale stațiunii cu pădurea și camerele, și filmele a doi vizitatori din Israel despre un weekend petrecut aici.",
+      posts: { "DXkFxeHDNws": "Un cuplu la plimbare prin pădure, de @secretfo.rest", "C3LDmZaNOLG": "Pădurea, camerele și piscina văzute de sus, de @secretfo.rest", "C2VVE7btG8x": "Ce înseamnă acest loc, de @secretfo.rest", "Df9aKcJOX64": "Un weekend la retreat, de contul israelian de știri @v1.israel", "Df9NYU_tnuy": "Un al doilea sejur și o prelegere în sală, de @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Ziduri antice și un muzeu sub o cupolă de cupru, lângă Coral Bay",

@@ -1324,6 +1324,15 @@ export const placesFr = {
       photos: "Une vidéo passe du portail au jardin, à la piscine puis aux pièces.",
       posts: { "Dgc4V2YoaYs": "Une visite de la maison, par @spacesbyalexa" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Retraite bien-être aux sources sulfureuses à Miliou, au-dessus de Paphos",
+      desc: "Une retraite dans une vallée boisée sous le village de Miliou, sur le site d'un ancien monastère aux sources sulfureuses. On y reste quelques nuits en pension complète, avec yoga, marches et conférences chaque jour, et un grand spa. La plupart des hôtes viennent d'Israël, et le programme est surtout en hébreu.",
+      find: ["Trois bassins d'eau sulfureuse chaude dans un grand spa couvert", "Yoga, Pilates, méditation et marches en forêt chaque jour", "Cuisine casher avec poisson et sans viande ; vin et boissons compris", "La chapelle du village, Agioi Anargyroi, et un ancien bâtiment du monastère"],
+      tip: "C'est un lieu où l'on séjourne, pas où l'on passe : aucun accès à la journée n'est vendu, et des visiteurs venus récemment jeter un œil ont été refoulés. Les séjours vont en général du dimanche au jeudi ou du jeudi au dimanche. Téléphone +357 26 814000.",
+      photos: "Les vidéos du lieu lui-même sur la forêt et les chambres, et celles de deux visiteurs israéliens sur un week-end passé là-bas.",
+      posts: { "DXkFxeHDNws": "Un couple en promenade dans la forêt, par @secretfo.rest", "C3LDmZaNOLG": "La forêt, les chambres et la piscine vues d'en haut, par @secretfo.rest", "C2VVE7btG8x": "Ce que propose le lieu, par @secretfo.rest", "Df9aKcJOX64": "Un week-end à la retraite, par le compte d'actualités israélien @v1.israel", "Df9NYU_tnuy": "Un deuxième séjour et une conférence dans la salle, par @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Des murs antiques et un musée sous une coupole de cuivre, près de Coral Bay",

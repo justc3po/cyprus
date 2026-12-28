@@ -1336,6 +1336,22 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "secret-forest-miliou", region: "latchi", types: ["stay"], lat: 34.9349073, lng: 32.4651858, fee: null, gmaps: "1598404413229634807", site: "https://secretfo.rest/en/",
+    posts: [
+      { ...ig("DXkFxeHDNws", "secretfo.rest", "2026-04-25", true), own: true },
+      { ...ig("C3LDmZaNOLG", "secretfo.rest", "2024-02-10", true), own: true },
+      { ...ig("C2VVE7btG8x", "secretfo.rest", "2024-01-20", true), own: true },
+      ig("Df9aKcJOX64", "v1.israel", "2026-11-20", true),
+      ig("Df9NYU_tnuy", "meitalgabay", "2026-11-20", true),
+    ],
+    sources: [
+      { name: "Secret Forest: about the retreat", url: "https://secretfo.rest/en/about-2/" },
+      { name: "Secret Forest: the spa", url: "https://secretfo.rest/en/the-spa/" },
+      { name: "Walla: a stay at the Secret Forest (in Hebrew)", url: "https://www.walla.co.il/travel/travelsinworld/3806387" },
+      { name: "The Jerusalem Post: the Secret Forest in Cyprus", url: "https://www.jpost.com/j-spot/article-838123" },
+    ],
+  },
+  {
     id: "maa-palaiokastro", region: "paphos", types: ["history"], lat: 34.85452, lng: 32.36354, fee: 2.5, gmaps: "11243044554112314209", pick: true,
     posts: [ig("DIHXM3FtdAA", "mr_droner_cy", "2025-04-06", true)],
     sources: [

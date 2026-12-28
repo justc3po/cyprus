@@ -1335,6 +1335,15 @@ export const placesPl = {
       photos: "Film prowadzi od furtki przez ogród i basen do pokoi.",
       posts: { "Dgc4V2YoaYs": "Spacer po domu – @spacesbyalexa" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Ośrodek wellness ze źródłami siarkowymi w Miliou, nad Pafos",
+      desc: "Ośrodek w zalesionej dolinie poniżej wioski Miliou, w miejscu dawnego klasztoru przy źródłach siarkowych. Goście zostają na kilka nocy z pełnym wyżywieniem, a każdego dnia mają jogę, spacery, wykłady i duże spa. Większość gości przyjeżdża z Izraela, a program jest głównie po hebrajsku.",
+      find: ["Trzy ciepłe baseny z wodą siarkową w dużym krytym spa", "Codziennie joga, pilates, medytacja i spacery po lesie", "Kuchnia koszerna z rybami, bez mięsa; wino i napoje w cenie", "Wiejska kaplica Agioi Anargyroi i stary budynek klasztoru"],
+      tip: "To miejsce na pobyt, nie na krótką wizytę: nie ma karnetów dziennych, a ostatnio osoby, które przyjechały tylko się rozejrzeć, były odprawiane. Pobyty trwają zwykle od niedzieli do czwartku albo od czwartku do niedzieli. Telefon +357 26 814000.",
+      photos: "Filmy samego ośrodka z lasem i pokojami oraz dwa filmy izraelskich gości z weekendu na miejscu.",
+      posts: { "DXkFxeHDNws": "Para na spacerze w lesie, @secretfo.rest", "C3LDmZaNOLG": "Las, pokoje i basen z góry, @secretfo.rest", "C2VVE7btG8x": "Czym jest to miejsce, @secretfo.rest", "Df9aKcJOX64": "Weekend w ośrodku, izraelskie konto informacyjne @v1.israel", "Df9NYU_tnuy": "Drugi pobyt i wykład w sali, @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Starożytne mury i muzeum pod miedzianą kopułą przy Coral Bay",

@@ -1326,6 +1326,15 @@ export const placesHu = {
       photos: "Egy videó a kaputól a kerten és a medencén át a szobákig vezet.",
       posts: { "Dgc4V2YoaYs": "Séta a házban, @spacesbyalexa bejegyzése" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Wellness-elvonulás kénes forrásokkal Miliouban, Páfosz fölött",
+      desc: "Elvonulási hely egy erdős völgyben Miliou falu alatt, egy kénes forrásoknál álló régi kolostor helyén. A vendégek néhány éjszakát töltenek itt teljes ellátással, minden nap jógával, sétákkal, előadásokkal és egy nagy spával. A vendégek többsége Izraelből érkezik, a program főleg héber nyelvű.",
+      find: ["Három meleg kénes medence egy nagy fedett spában", "Minden nap jóga, pilates, meditáció és erdei séta", "Kóser étkezés hallal, hús nélkül; a bor és az italok benne vannak az árban", "Agioi Anargyroi falusi kápolnája és egy régi kolostorépület"],
+      tip: "Ez szálláshely, nem látogatóhely: napijegyet nem árulnak, és a közelmúltban azokat, akik csak körülnézni jöttek, elküldték. A vendégek jellemzően vasárnaptól csütörtökig vagy csütörtöktől vasárnapig maradnak. Telefon: +357 26 814000.",
+      photos: "Az üdülőhely saját videói az erdőről és a szobákról, valamint két izraeli látogató videója egy ott töltött hétvégéről.",
+      posts: { "DXkFxeHDNws": "Egy pár sétál az erdőben, @secretfo.rest", "C3LDmZaNOLG": "Az erdő, a szobák és a medence felülről, @secretfo.rest", "C2VVE7btG8x": "Miről szól ez a hely, @secretfo.rest", "Df9aKcJOX64": "Egy hétvége az elvonulási helyen, az izraeli hírfiók @v1.israel", "Df9NYU_tnuy": "Második látogatás és egy előadás a teremben, @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Ókori falak és egy múzeum rézkupola alatt, Coral Bay mellett",

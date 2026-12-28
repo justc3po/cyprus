@@ -1327,6 +1327,15 @@ export const placesDe = {
       photos: "Ein Video führt vom Tor durch den Garten, am Pool vorbei und durch die Zimmer.",
       posts: { "Dgc4V2YoaYs": "Ein Gang durchs Haus, von @spacesbyalexa" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Wellness-Retreat mit Schwefelquellen in Miliou, oberhalb von Paphos",
+      desc: "Ein Retreat in einem bewaldeten Tal unterhalb des Dorfes Miliou, auf dem Gelände eines alten Klosters mit Schwefelquellen. Die Gäste bleiben einige Nächte mit Vollpension, mit täglich Yoga, Spaziergängen und Vorträgen und einem großen Spa. Die meisten kommen aus Israel, das Programm läuft überwiegend auf Hebräisch.",
+      find: ["Drei warme Schwefelbecken in einem großen Innen-Spa", "Täglich Yoga, Pilates, Meditation und Waldspaziergänge", "Koscheres Essen mit Fisch, ohne Fleisch; Wein und Getränke inklusive", "Die Dorfkapelle Agioi Anargyroi und ein altes Klostergebäude"],
+      tip: "Hier übernachtet man, für einen kurzen Abstecher ist es nicht gedacht: Tagespässe gibt es nicht, und Besucher, die zuletzt nur schauen wollten, wurden abgewiesen. Aufenthalte laufen meist von Sonntag bis Donnerstag oder von Donnerstag bis Sonntag. Telefon +357 26 814000.",
+      photos: "Videos des Resorts selbst vom Wald und den Zimmern sowie zwei Videos israelischer Gäste von einem Wochenende dort.",
+      posts: { "DXkFxeHDNws": "Ein Paar beim Spaziergang im Wald, von @secretfo.rest", "C3LDmZaNOLG": "Der Wald, die Zimmer und der Pool von oben, von @secretfo.rest", "C2VVE7btG8x": "Worum es hier geht, von @secretfo.rest", "Df9aKcJOX64": "Ein Wochenende im Retreat, vom israelischen Nachrichtenkonto @v1.israel", "Df9NYU_tnuy": "Ein zweiter Aufenthalt und ein Vortrag im Saal, von @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Antike Mauern und ein Museum unter einer Kupferkuppel bei der Coral Bay",

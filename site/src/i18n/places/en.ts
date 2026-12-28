@@ -1345,6 +1345,15 @@ export const placesEn = {
       photos: "A reel walks from the gate through the garden, the pool and the rooms.",
       posts: { "Dgc4V2YoaYs": "A walk through the house, by @spacesbyalexa" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Wellness retreat with sulphur springs in Miliou, above Paphos",
+      desc: "A retreat in a wooded valley below Miliou village, on the site of an old monastery with sulphur springs. Guests stay a few nights on full board, with yoga, walks and talks every day and a big spa. Most guests come from Israel, and the programme is mostly in Hebrew.",
+      find: ["Three warm sulphur pools in a big indoor spa", "Yoga, Pilates, meditation and forest walks every day", "Kosher food with fish and no meat; wine and drinks included", "The village chapel of Agioi Anargyroi and an old monastery building"],
+      tip: "It is a place to stay, not to drop in: no day pass is on sale and recent visitors who came to look were turned away. Stays usually run Sunday to Thursday or Thursday to Sunday. Phone +357 26 814000.",
+      photos: "The resort's own videos of the forest and the rooms, and two Israeli visitors' videos of a weekend there.",
+      posts: { "DXkFxeHDNws": "A couple walking in the forest, by @secretfo.rest", "C3LDmZaNOLG": "The forest, the rooms and the pool from above, by @secretfo.rest", "C2VVE7btG8x": "What the place is about, by @secretfo.rest", "Df9aKcJOX64": "A weekend at the retreat, by the Israeli news account @v1.israel", "Df9NYU_tnuy": "A second stay and a talk in the hall, by @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Ancient walls and a museum under a copper dome by Coral Bay",

@@ -1326,6 +1326,15 @@ export const placesSv = {
       photos: "En video går från grinden genom trädgården, förbi poolen och genom rummen.",
       posts: { "Dgc4V2YoaYs": "En promenad genom huset, av @spacesbyalexa" },
     },
+    "secret-forest-miliou": {
+      name: "Secret Forest",
+      kicker: "Wellnessretreat med svavelkällor i Miliou, ovanför Pafos",
+      desc: "Ett retreat i en skogig dal nedanför byn Miliou, där ett gammalt kloster med svavelkällor låg. Gästerna bor några nätter med helpension och har yoga, promenader och föredrag varje dag och ett stort spa. De flesta gäster kommer från Israel, och programmet är mest på hebreiska.",
+      find: ["Tre varma svavelbassänger i ett stort inomhusspa", "Yoga, pilates, meditation och skogspromenader varje dag", "Kosher mat med fisk och utan kött; vin och dryck ingår", "Byns kapell Agioi Anargyroi och en gammal klosterbyggnad"],
+      tip: "Det är ett ställe att bo på, inte att titta in på: inga dagspass säljs, och besökare som nyligen kom för att se sig omkring blev avvisade. Vistelserna är oftast söndag till torsdag eller torsdag till söndag. Telefon +357 26 814000.",
+      photos: "Anläggningens egna filmer av skogen och rummen, och två israeliska besökares filmer från en helg där.",
+      posts: { "DXkFxeHDNws": "Ett par på promenad i skogen, av @secretfo.rest", "C3LDmZaNOLG": "Skogen, rummen och poolen ovanifrån, av @secretfo.rest", "C2VVE7btG8x": "Vad stället handlar om, av @secretfo.rest", "Df9aKcJOX64": "En helg på retreatet, av det israeliska nyhetskontot @v1.israel", "Df9NYU_tnuy": "En andra vistelse och ett föredrag i salen, av @meitalgabay" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Uråldriga murar och ett museum under en kopparkupol vid Coral Bay",

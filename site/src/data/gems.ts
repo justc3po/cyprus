@@ -4,4 +4,5 @@
 // diving/<slug>, wineries/<slug>, parks/<slug>, hikes/<id>, places/<id> (a place that is also a hotel shows in /hotels/ too).
 export const GEMS = new Set<string>([
   "places/juniper-mountain-retreat", // a 300-year-old village house in Trimiklini, from a reel the editors were sent (28 Dec 2026)
+  "places/secret-forest-miliou", // a retreat on the old sulphur-spring monastery at Miliou, from a reel the editors were sent (28 Dec 2026)
 ]);
