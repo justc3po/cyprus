@@ -90,7 +90,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
               </details>
               <div class="acts">
                 <a class="mapbtn" href={hikeMaps(h)} target="_blank" rel="noopener" aria-label={u.startLabel(x.name)}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={pin} />{u.start}</a>
-                {ig && <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={igIcon} />{pu.load}</button>}
+                {ig && <button type="button" class="ig-all" hidden data-n={x.name} data-q={HK.en.hikes[h.id].name}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={igIcon} />{pu.load}</button>}
               </div>
               {ig && <ul class="iggrid" hidden>{h.posts!.map((p) => <IgPost post={p} lang={lang} note={x.posts![p.id]} words={igWords} />)}</ul>}
             </section>

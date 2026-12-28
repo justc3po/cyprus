@@ -37,12 +37,28 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
   .ig-meta { font-size: 13px; color: var(--muted) }
   :global(.igstrip) { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; align-items: flex-start }
   :global(.ig-solo) { flex: 0 0 min(340px, 86vw); scroll-snap-align: start; width: auto }
+  :global(.ig-more) { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; font: 600 15px/1.25 var(--font-body); color: var(--ink); background: var(--surface); text-decoration: none }
+  :global(.ig-more:hover) { border-color: #c13584; color: #c13584 }
+  :global(.ig-more svg) { flex-shrink: 0; color: #c13584 }
   :global(.ig-frame) { flex: 0 0 min(340px, 86vw); scroll-snap-align: start; height: 560px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; display: block }
 </style>
 <script>
   // Click-to-load for a whole block: the iframes are created only on the visitor's click; Instagram's page inside
   // each one reports its height.
   const frames = new Map<Window, HTMLIFrameElement>();
+  /** The words of the link under the loaded posts, by the page's language. */
+  const MORE: Record<string, (n: string) => string> = {
+    en: (n) => `Explore more about ${n} on Instagram`,
+    ru: (n) => `Ещё про «${n}» в Instagram`,
+    el: (n) => `Περισσότερα για «${n}» στο Instagram`,
+    he: (n) => `עוד על ${n} באינסטגרם`,
+    de: (n) => `Mehr über ${n} auf Instagram`,
+    pl: (n) => `Więcej o „${n}” na Instagramie`,
+    sv: (n) => `Mer om ${n} på Instagram`,
+    ro: (n) => `Mai multe despre ${n} pe Instagram`,
+    fr: (n) => `Découvrir ${n} sur Instagram`,
+    hu: (n) => `Továbbiak: ${n} az Instagramon`,
+  };
   addEventListener("message", (e) => {
     if (e.origin !== "https://www.instagram.com") return;
     let d: { type?: string; details?: { height?: number } } | undefined;
@@ -70,6 +86,19 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
       });
       list.replaceWith(strip);
       strip.querySelectorAll("iframe").forEach((f) => { if (f.contentWindow) frames.set(f.contentWindow, f); });
+      // Under the posts: a search on Instagram for "cyprus <name>" (the English name, without a note in brackets), for
+      // those who want more than our few posts. The button carries the name (data-n, as the page writes it) and the query.
+      const n = b.dataset.n, q = b.dataset.q?.replace(/\s*\([^)]*\)/g, "").trim();
+      if (n && q) {
+        const a = document.createElement("a");
+        a.className = "ig-more";
+        a.href = `https://www.instagram.com/explore/search/keyword/?q=${encodeURIComponent(`cyprus ${q}`)}`;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.innerHTML = b.querySelector("svg")?.outerHTML ?? "";
+        a.append((MORE[document.documentElement.lang] ?? MORE.en)(n));
+        strip.after(a);
+      }
       b.remove();
     });
   });

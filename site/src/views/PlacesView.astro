@@ -115,7 +115,7 @@ const ours = (s: Spot) => {
                 <a class="mapbtn" href={spotMaps(s)} target="_blank" rel="noopener" aria-label={u.mapLabel(x.name)}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={pin} />{u.map}</a>
                 <SiteBtn card site={s.site} fb={s.fb} lang={lang} name={x.name} />
                 {o && <a class="ourbtn" href={o.href} aria-label={o.label === u.more ? `${o.label}: ${x.name}` : undefined}>{o.label} {LI[lang].dir === "rtl" ? "←" : "→"}</a>}
-                {s.posts.length > 0 && <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={igIcon} />{u.load}</button>}
+                {s.posts.length > 0 && <button type="button" class="ig-all" hidden data-n={x.name} data-q={PL.en.spots[s.id].name}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={igIcon} />{u.load}</button>}
               </div>
               {s.posts.length > 0 && <ul class="iggrid" hidden>{s.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}</ul>}
             </section>
