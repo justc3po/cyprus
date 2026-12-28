@@ -4,9 +4,9 @@
 import type { GuideText } from "../i18n/guides/en";
 import type { IgPost } from "./food";
 
-export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof" | "cafe" | "rent" | "hotel";
+export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof" | "cafe" | "rent" | "hotel" | "park";
 /** a page (or, for places and hikes, a card) of this site: the path inside its section, "<area>/<slug>", "<slug>" or "<id>";
- * for "rent", the slug of a car rental page ("larnaca-airport"); for "hotel", the id of a hotel in the hotel list (data/hotels/<id>.json) */
+ * for "park", the slug of a water park page; for "rent", the slug of a car rental page ("larnaca-airport"); for "hotel", the id of a hotel in the hotel list (data/hotels/<id>.json) */
 export interface Ref { kind: RefKind; path: string }
 export interface Item {
   id: string;

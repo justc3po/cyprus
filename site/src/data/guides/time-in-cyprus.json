@@ -1,0 +1,1990 @@
+{
+  "slug": "time-in-cyprus",
+  "section": "places",
+  "tone": "sand",
+  "art": [
+    "plane",
+    "village",
+    "waves"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "nicosia-old-town"
+  ],
+  "items": [
+    {
+      "id": "moscow",
+      "name": "Moscow, Minsk, Istanbul"
+    },
+    {
+      "id": "israel",
+      "name": "Israel"
+    },
+    {
+      "id": "uk",
+      "name": "UK, Ireland, Portugal"
+    },
+    {
+      "id": "central-europe",
+      "name": "Central Europe"
+    },
+    {
+      "id": "same",
+      "name": "Greece, Romania, Ukraine, Finland"
+    },
+    {
+      "id": "gulf",
+      "name": "Dubai and Abu Dhabi"
+    }
+  ],
+  "posts": [],
+  "sources": [
+    {
+      "kind": "site",
+      "name": "timeanddate.com: time zone and clock changes in Cyprus",
+      "url": "https://www.timeanddate.com/time/change/cyprus/nicosia",
+      "date": "2026-12"
+    },
+    {
+      "kind": "site",
+      "name": "timeanddate.com: Northern Cyprus returns to EET (October 2017)",
+      "url": "https://www.timeanddate.com/news/time/northern-cyprus-dst.html",
+      "date": "2017-10"
+    },
+    {
+      "kind": "site",
+      "name": "IANA tz mailing list: Northern Cyprus reinstates winter time",
+      "url": "https://mm.icann.org/pipermail/tz/2017-October/050372.html",
+      "date": "2017-10"
+    },
+    {
+      "kind": "official",
+      "name": "EUR-Lex: Directive 2000/84/EC on summer-time arrangements",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32000L0084",
+      "date": "2001-01"
+    },
+    {
+      "kind": "site",
+      "name": "timeanddate.com: clock changes in Israel",
+      "url": "https://www.timeanddate.com/time/change/israel/jerusalem",
+      "date": "2026-12"
+    },
+    {
+      "kind": "site",
+      "name": "timeanddate.com: Moscow time",
+      "url": "https://www.timeanddate.com/time/zone/russia/moscow",
+      "date": "2026-12"
+    },
+    {
+      "kind": "site",
+      "name": "Wikipedia: Time in Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Time_in_Cyprus",
+      "date": "2026-12"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "Time in Cyprus",
+      "h1": "Time in Cyprus: time zone, clock changes and the difference with home",
+      "seoTitle": "Time in Cyprus now: time zone, clock change, difference",
+      "desc": "What time it is in Cyprus now, its time zone (UTC+2, summer UTC+3), the 2027 clock changes and the difference with Moscow, Israel, the UK and Europe.",
+      "kicker": "UTC+2 in winter, UTC+3 in summer, the same across the island",
+      "lead": "Cyprus lives on Eastern European Time, like Greece: two hours ahead of London in winter and three hours ahead of UTC in summer. The clocks change on the same Sundays as in the rest of the European Union. The north of the island keeps the same time as the south, so you do not need to change your watch at the crossings.",
+      "facts": [
+        {
+          "k": "Time in Cyprus now",
+          "v": "{now}"
+        },
+        {
+          "k": "Time zone",
+          "v": "EET, UTC+2 (winter); EEST, UTC+3 (summer)"
+        },
+        {
+          "k": "Clocks forward",
+          "v": "Sunday 28 March 2027, 03:00 → 04:00"
+        },
+        {
+          "k": "Clocks back",
+          "v": "Sunday 31 October 2027, 04:00 → 03:00"
+        },
+        {
+          "k": "Same time as",
+          "v": "Greece, Romania, Bulgaria, Ukraine, Finland"
+        },
+        {
+          "k": "Time zone name",
+          "v": "Asia/Nicosia (north: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "One time zone, two names",
+          "p": [
+            "Cyprus uses Eastern European Time: UTC+2 from the end of October to the end of March, and Eastern European Summer Time, UTC+3, the rest of the year. Phones, laptops and car clocks switch by themselves.",
+            "In 2016 the north of the island followed Turkey and stayed on summer time all year, so for a year the two halves of Nicosia were an hour apart. In autumn 2017 the north went back to the same time as the south, and it has stayed that way since. Time-zone databases still list the north apart, as Asia/Famagusta, but its clocks show the same time as Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "When the clocks change",
+          "p": [
+            "Like the rest of the EU, Cyprus moves its clocks forward an hour at 03:00 on the last Sunday of March and back an hour at 04:00 on the last Sunday of October. In 2027 that is 28 March and 31 October; in 2028, 26 March and 29 October. The EU talked about ending the clock changes in 2018 and 2019, but no decision has been taken, so they go on."
+          ]
+        },
+        {
+          "h": "Daylight",
+          "p": [
+            "In Nicosia the shortest day, around 21 December, has about 9 hours 50 minutes of daylight: the sun rises at about 06:50 and sets at about 16:40. The longest, around 21 June, has about 14 and a half hours: sunrise about 05:30, sunset about 20:05. On the coast the times differ by a few minutes; in Paphos, further west, the sun rises and sets about 4 minutes later than in Nicosia.",
+            "The change of clocks in March moves sunset from about 18:00 to about 19:00 in one night, and in October from about 18:00 back to about 17:00. Plan sunset walks and boat trips with that in mind."
+          ]
+        }
+      ],
+      "itemsH": "The difference with home",
+      "itemsP": "How many hours Cyprus is ahead of or behind you, in winter and in summer.",
+      "items": {
+        "moscow": {
+          "k": "Moscow, Minsk, Istanbul: winter 1 hour behind, summer the same",
+          "p": [
+            "Russia, Belarus and Turkey keep UTC+3 all year and do not change their clocks. From the end of October to the end of March Cyprus is an hour behind them; from the end of March to the end of October the clocks show the same time."
+          ],
+          "chips": [
+            "Winter −1 h",
+            "Summer 0"
+          ],
+          "n": "Moscow, Minsk, Istanbul"
+        },
+        "israel": {
+          "k": "Israel: the same time almost all year",
+          "p": [
+            "Israel is on UTC+2 in winter and UTC+3 in summer, like Cyprus. Only the spring change differs: Israel moves its clocks on the Friday before the last Sunday of March, so for two days, 26 and 27 March 2027, Israel is an hour ahead. In autumn both change on the same Sunday."
+          ],
+          "chips": [
+            "Same time",
+            "26–27 March 2027: −1 h"
+          ],
+          "n": "Israel"
+        },
+        "uk": {
+          "k": "UK, Ireland, Portugal: Cyprus is 2 hours ahead",
+          "p": [
+            "Britain, Ireland and Portugal change their clocks on the same days as Cyprus, so the difference stays two hours all year: 12:00 in London is 14:00 in Limassol."
+          ],
+          "chips": [
+            "+2 h all year"
+          ],
+          "n": "UK, Ireland, Portugal"
+        },
+        "central-europe": {
+          "k": "Germany, France, Poland, Sweden, Hungary: Cyprus is 1 hour ahead",
+          "p": [
+            "Central European Time is one hour behind Cyprus in winter and in summer, because the clocks change on the same days: 12:00 in Berlin, Paris, Warsaw, Stockholm or Budapest is 13:00 in Cyprus."
+          ],
+          "chips": [
+            "+1 h all year"
+          ],
+          "n": "Central Europe"
+        },
+        "same": {
+          "k": "Greece, Romania, Bulgaria, Ukraine, Finland, the Baltics: the same time",
+          "p": [
+            "These countries are on Eastern European Time like Cyprus and change the clocks on the same Sundays, so there is no difference at any time of the year."
+          ],
+          "chips": [
+            "Same time all year"
+          ],
+          "n": "Greece, Romania, Ukraine, Finland"
+        },
+        "gulf": {
+          "k": "Dubai and Abu Dhabi: Cyprus is 2 hours behind in winter, 1 in summer",
+          "p": [
+            "The United Arab Emirates keep UTC+4 all year. In winter Cyprus is two hours behind, and in summer one hour."
+          ],
+          "chips": [
+            "Winter −2 h",
+            "Summer −1 h"
+          ],
+          "n": "Dubai and Abu Dhabi"
+        }
+      },
+      "table": {
+        "h": "Time difference by country",
+        "note": "Hours to add to your local time to get the time in Cyprus. Checked against the official time-zone database in December 2026.",
+        "cols": [
+          "Where you are",
+          "Winter (end Oct–end Mar)",
+          "Summer (end Mar–end Oct)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Tickets and timetables",
+          "p": [
+            "Airline tickets, bus timetables and opening hours in Cyprus always show local time. Your phone switches to Cyprus time when it finds a local network. If you fly on the night the clocks change, check the departure time again the day before."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "What time zone is Cyprus in?",
+          "a": "Eastern European Time: UTC+2 in winter and UTC+3 in summer (EEST). The whole island, north and south, keeps the same time."
+        },
+        {
+          "q": "Does Cyprus change the clocks?",
+          "a": "Yes, with the rest of the EU: forward on the last Sunday of March and back on the last Sunday of October. In 2027 that is 28 March and 31 October."
+        },
+        {
+          "q": "What is the time difference between Cyprus and Moscow?",
+          "a": "In winter Cyprus is one hour behind Moscow; in summer the time is the same, because Moscow does not change its clocks."
+        },
+        {
+          "q": "Is Cyprus on the same time as Israel?",
+          "a": "Almost always. Only in spring, when Israel moves its clocks two days earlier, is Israel an hour ahead for those two days."
+        },
+        {
+          "q": "Is North Cyprus on a different time?",
+          "a": "No. The north kept Turkish time for a year from 2016, but since autumn 2017 it has had the same time as the south."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Η ώρα στην Κύπρο",
+      "h1": "Η ώρα στην Κύπρο: ζώνη ώρας, αλλαγή ώρας και διαφορά με τη χώρα σας",
+      "seoTitle": "Τι ώρα είναι στην Κύπρο: ζώνη ώρας, αλλαγή ώρας",
+      "desc": "Τι ώρα είναι τώρα στην Κύπρο, η ζώνη ώρας (UTC+2, το καλοκαίρι UTC+3), οι αλλαγές ώρας του 2027 και η διαφορά με Μόσχα, Ισραήλ, Βρετανία και Ευρώπη.",
+      "kicker": "UTC+2 τον χειμώνα, UTC+3 το καλοκαίρι, ίδια ώρα σε όλο το νησί",
+      "lead": "Η Κύπρος ακολουθεί την ώρα Ανατολικής Ευρώπης, όπως η Ελλάδα: τον χειμώνα είναι δύο ώρες μπροστά από το Λονδίνο και το καλοκαίρι τρεις ώρες μπροστά από την UTC. Η ώρα αλλάζει τις ίδιες Κυριακές με την υπόλοιπη Ευρωπαϊκή Ένωση. Ο βορράς του νησιού έχει την ίδια ώρα με τον νότο, οπότε δεν χρειάζεται να αλλάξετε το ρολόι σας στα σημεία διέλευσης.",
+      "facts": [
+        {
+          "k": "Η ώρα στην Κύπρο τώρα",
+          "v": "{now}"
+        },
+        {
+          "k": "Ζώνη ώρας",
+          "v": "EET, UTC+2 (χειμώνας) · EEST, UTC+3 (καλοκαίρι)"
+        },
+        {
+          "k": "Τα ρολόγια πάνε μπροστά",
+          "v": "Κυριακή 28 Μαρτίου 2027, 03:00 → 04:00"
+        },
+        {
+          "k": "Τα ρολόγια πάνε πίσω",
+          "v": "Κυριακή 31 Οκτωβρίου 2027, 04:00 → 03:00"
+        },
+        {
+          "k": "Ίδια ώρα με",
+          "v": "Ελλάδα, Ρουμανία, Βουλγαρία, Ουκρανία, Φινλανδία"
+        },
+        {
+          "k": "Όνομα ζώνης ώρας",
+          "v": "Asia/Nicosia (βορράς: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Μία ζώνη ώρας, δύο ονόματα",
+          "p": [
+            "Η Κύπρος έχει ώρα Ανατολικής Ευρώπης: UTC+2 από τα τέλη Οκτωβρίου ως τα τέλη Μαρτίου και θερινή ώρα Ανατολικής Ευρώπης, UTC+3, τον υπόλοιπο χρόνο. Τα κινητά, οι φορητοί υπολογιστές και τα ρολόγια του αυτοκινήτου αλλάζουν μόνα τους.",
+            "Το 2016 ο βορράς του νησιού ακολούθησε την Τουρκία και έμεινε σε θερινή ώρα όλο τον χρόνο, έτσι για έναν χρόνο τα δύο μέρη της Λευκωσίας είχαν διαφορά μίας ώρας. Το φθινόπωρο του 2017 ο βορράς γύρισε στην ίδια ώρα με τον νότο και έτσι έμεινε από τότε. Οι βάσεις δεδομένων ζωνών ώρας εξακολουθούν να καταγράφουν τον βορρά χωριστά, ως Asia/Famagusta, αλλά τα ρολόγια εκεί δείχνουν την ίδια ώρα με την Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Πότε αλλάζει η ώρα",
+          "p": [
+            "Όπως η υπόλοιπη ΕΕ, η Κύπρος γυρίζει τα ρολόγια μία ώρα μπροστά στις 03:00 την τελευταία Κυριακή του Μαρτίου και μία ώρα πίσω στις 04:00 την τελευταία Κυριακή του Οκτωβρίου. Το 2027 αυτό γίνεται στις 28 Μαρτίου και στις 31 Οκτωβρίου, το 2028 στις 26 Μαρτίου και στις 29 Οκτωβρίου. Η ΕΕ συζήτησε την κατάργηση της αλλαγής ώρας το 2018 και το 2019, αλλά δεν πάρθηκε απόφαση, οπότε η αλλαγή συνεχίζεται."
+          ]
+        },
+        {
+          "h": "Φως της ημέρας",
+          "p": [
+            "Στη Λευκωσία η πιο σύντομη μέρα, γύρω στις 21 Δεκεμβρίου, έχει περίπου 9 ώρες και 50 λεπτά φως: ο ήλιος ανατέλλει γύρω στις 06:50 και δύει γύρω στις 16:40. Η πιο μεγάλη, γύρω στις 21 Ιουνίου, έχει περίπου 14 και μισή ώρες φως: ανατολή γύρω στις 05:30, δύση γύρω στις 20:05. Στα παράλια οι ώρες διαφέρουν λίγα λεπτά. Στην Πάφο, πιο δυτικά, ο ήλιος ανατέλλει και δύει περίπου 4 λεπτά αργότερα από τη Λευκωσία.",
+            "Η αλλαγή ώρας τον Μάρτιο μεταφέρει τη δύση μέσα σε μία νύχτα από περίπου τις 18:00 σε περίπου τις 19:00, και τον Οκτώβριο από περίπου τις 18:00 πίσω σε περίπου τις 17:00. Λάβετε το υπόψη όταν σχεδιάζετε βόλτες στο ηλιοβασίλεμα και εκδρομές με σκάφος."
+          ]
+        }
+      ],
+      "itemsH": "Η διαφορά με τη χώρα σας",
+      "itemsP": "Πόσες ώρες μπροστά ή πίσω από εσάς είναι η Κύπρος, τον χειμώνα και το καλοκαίρι.",
+      "items": {
+        "moscow": {
+          "k": "Μόσχα, Μινσκ, Κωνσταντινούπολη: τον χειμώνα μία ώρα πίσω, το καλοκαίρι ίδια ώρα",
+          "p": [
+            "Η Ρωσία, η Λευκορωσία και η Τουρκία έχουν UTC+3 όλο τον χρόνο και δεν αλλάζουν ώρα. Από τα τέλη Οκτωβρίου ως τα τέλη Μαρτίου η Κύπρος είναι μία ώρα πίσω τους. Από τα τέλη Μαρτίου ως τα τέλη Οκτωβρίου τα ρολόγια δείχνουν την ίδια ώρα."
+          ],
+          "chips": [
+            "Χειμώνας −1 ώρα",
+            "Καλοκαίρι 0"
+          ],
+          "n": "Μόσχα, Μινσκ, Κωνσταντινούπολη"
+        },
+        "israel": {
+          "k": "Ισραήλ: ίδια ώρα σχεδόν όλο τον χρόνο",
+          "p": [
+            "Το Ισραήλ έχει UTC+2 τον χειμώνα και UTC+3 το καλοκαίρι, όπως η Κύπρος. Διαφέρει μόνο η ανοιξιάτικη αλλαγή: το Ισραήλ αλλάζει ώρα την Παρασκευή πριν από την τελευταία Κυριακή του Μαρτίου, οπότε για δύο μέρες, στις 26 και 27 Μαρτίου 2027, το Ισραήλ είναι μία ώρα μπροστά. Το φθινόπωρο αλλάζουν και οι δύο την ίδια Κυριακή."
+          ],
+          "chips": [
+            "Ίδια ώρα",
+            "26–27 Μαρτίου 2027: −1 ώρα"
+          ],
+          "n": "Ισραήλ"
+        },
+        "uk": {
+          "k": "Βρετανία, Ιρλανδία, Πορτογαλία: η Κύπρος είναι 2 ώρες μπροστά",
+          "p": [
+            "Η Βρετανία, η Ιρλανδία και η Πορτογαλία αλλάζουν ώρα τις ίδιες μέρες με την Κύπρο, οπότε η διαφορά μένει δύο ώρες όλο τον χρόνο: οι 12:00 στο Λονδίνο είναι 14:00 στη Λεμεσό."
+          ],
+          "chips": [
+            "+2 ώρες όλο τον χρόνο"
+          ],
+          "n": "Βρετανία, Ιρλανδία, Πορτογαλία"
+        },
+        "central-europe": {
+          "k": "Γερμανία, Γαλλία, Πολωνία, Σουηδία, Ουγγαρία: η Κύπρος είναι 1 ώρα μπροστά",
+          "p": [
+            "Η ώρα Κεντρικής Ευρώπης είναι μία ώρα πίσω από την Κύπρο και τον χειμώνα και το καλοκαίρι, επειδή η ώρα αλλάζει τις ίδιες μέρες: οι 12:00 στο Βερολίνο, στο Παρίσι, στη Βαρσοβία, στη Στοκχόλμη ή στη Βουδαπέστη είναι 13:00 στην Κύπρο."
+          ],
+          "chips": [
+            "+1 ώρα όλο τον χρόνο"
+          ],
+          "n": "Κεντρική Ευρώπη"
+        },
+        "same": {
+          "k": "Ελλάδα, Ρουμανία, Βουλγαρία, Ουκρανία, Φινλανδία, Βαλτικές χώρες: ίδια ώρα",
+          "p": [
+            "Αυτές οι χώρες έχουν ώρα Ανατολικής Ευρώπης όπως η Κύπρος και αλλάζουν ώρα τις ίδιες Κυριακές, οπότε δεν υπάρχει διαφορά σε καμία εποχή του χρόνου."
+          ],
+          "chips": [
+            "Ίδια ώρα όλο τον χρόνο"
+          ],
+          "n": "Ελλάδα, Ρουμανία, Ουκρανία, Φινλανδία"
+        },
+        "gulf": {
+          "k": "Ντουμπάι και Άμπου Ντάμπι: η Κύπρος είναι 2 ώρες πίσω τον χειμώνα, 1 το καλοκαίρι",
+          "p": [
+            "Τα Ηνωμένα Αραβικά Εμιράτα έχουν UTC+4 όλο τον χρόνο. Τον χειμώνα η Κύπρος είναι δύο ώρες πίσω και το καλοκαίρι μία ώρα."
+          ],
+          "chips": [
+            "Χειμώνας −2 ώρες",
+            "Καλοκαίρι −1 ώρα"
+          ],
+          "n": "Ντουμπάι και Άμπου Ντάμπι"
+        }
+      },
+      "table": {
+        "h": "Διαφορά ώρας ανά χώρα",
+        "note": "Οι ώρες που προσθέτετε στην τοπική σας ώρα για να βρείτε την ώρα στην Κύπρο. Ελέγχθηκε με την επίσημη βάση δεδομένων ζωνών ώρας τον Δεκέμβριο του 2026.",
+        "cols": [
+          "Πού βρίσκεστε",
+          "Χειμώνας (τέλη Οκτ.–τέλη Μαρ.)",
+          "Καλοκαίρι (τέλη Μαρ.–τέλη Οκτ.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Εισιτήρια και δρομολόγια",
+          "p": [
+            "Τα αεροπορικά εισιτήρια, τα δρομολόγια των λεωφορείων και τα ωράρια στην Κύπρο δείχνουν πάντα τοπική ώρα. Το κινητό σας γυρίζει σε ώρα Κύπρου όταν βρει τοπικό δίκτυο. Αν πετάτε τη νύχτα της αλλαγής ώρας, ελέγξτε ξανά την ώρα αναχώρησης την προηγούμενη μέρα."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Σε ποια ζώνη ώρας είναι η Κύπρος;",
+          "a": "Στην ώρα Ανατολικής Ευρώπης: UTC+2 τον χειμώνα και UTC+3 το καλοκαίρι (EEST). Όλο το νησί, βορράς και νότος, έχει την ίδια ώρα."
+        },
+        {
+          "q": "Αλλάζει η ώρα στην Κύπρο;",
+          "a": "Ναι, μαζί με την υπόλοιπη ΕΕ: μπροστά την τελευταία Κυριακή του Μαρτίου και πίσω την τελευταία Κυριακή του Οκτωβρίου. Το 2027 αυτό γίνεται στις 28 Μαρτίου και στις 31 Οκτωβρίου."
+        },
+        {
+          "q": "Ποια είναι η διαφορά ώρας ανάμεσα σε Κύπρο και Μόσχα;",
+          "a": "Τον χειμώνα η Κύπρος είναι μία ώρα πίσω από τη Μόσχα. Το καλοκαίρι η ώρα είναι ίδια, επειδή η Μόσχα δεν αλλάζει ώρα."
+        },
+        {
+          "q": "Έχει η Κύπρος την ίδια ώρα με το Ισραήλ;",
+          "a": "Σχεδόν πάντα. Μόνο την άνοιξη, όταν το Ισραήλ αλλάζει ώρα δύο μέρες νωρίτερα, το Ισραήλ είναι μία ώρα μπροστά για αυτές τις δύο μέρες."
+        },
+        {
+          "q": "Έχει άλλη ώρα ο βορράς της Κύπρου;",
+          "a": "Όχι. Ο βορράς κράτησε ώρα Τουρκίας για έναν χρόνο από το 2016, αλλά από το φθινόπωρο του 2017 έχει την ίδια ώρα με τον νότο."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Время на Кипре",
+      "h1": "Время на Кипре: часовой пояс, перевод часов и разница с домом",
+      "seoTitle": "Время на Кипре сейчас: разница с Москвой, перевод часов",
+      "desc": "Который час на Кипре сейчас, часовой пояс (UTC+2, летом UTC+3), перевод часов в 2027 году и разница с Москвой, Израилем, Великобританией и Европой.",
+      "kicker": "UTC+2 зимой, UTC+3 летом, одинаково по всему острову",
+      "lead": "Кипр живёт по восточноевропейскому времени, как Греция: зимой он на два часа впереди Лондона, летом на три часа впереди UTC. Часы переводят в те же воскресенья, что и во всём Евросоюзе. На севере острова то же время, что и на юге, так что на пунктах пропуска часы переводить не нужно.",
+      "facts": [
+        {
+          "k": "Время на Кипре сейчас",
+          "v": "{now}"
+        },
+        {
+          "k": "Часовой пояс",
+          "v": "EET, UTC+2 (зима); EEST, UTC+3 (лето)"
+        },
+        {
+          "k": "Перевод на летнее время",
+          "v": "воскресенье, 28 марта 2027 года, 03:00 → 04:00"
+        },
+        {
+          "k": "Перевод на зимнее время",
+          "v": "воскресенье, 31 октября 2027 года, 04:00 → 03:00"
+        },
+        {
+          "k": "Такое же время",
+          "v": "в Греции, Румынии, Болгарии, Украине, Финляндии"
+        },
+        {
+          "k": "Название пояса",
+          "v": "Asia/Nicosia (север: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Один часовой пояс, два названия",
+          "p": [
+            "На Кипре действует восточноевропейское время: UTC+2 с конца октября до конца марта и восточноевропейское летнее время, UTC+3, в остальную часть года. Телефоны, ноутбуки и часы в машине переходят на новое время сами.",
+            "В 2016 году север острова вслед за Турцией остался на летнем времени круглый год, и целый год две половины Никосии жили с разницей в час. Осенью 2017 года север вернулся ко времени юга и с тех пор его не менял. В базах часовых поясов север до сих пор записан отдельно, как Asia/Famagusta, но часы там показывают то же время, что и Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Когда переводят часы",
+          "p": [
+            "Как и весь ЕС, Кипр переводит часы на час вперёд в 03:00 в последнее воскресенье марта и на час назад в 04:00 в последнее воскресенье октября. В 2027 году это 28 марта и 31 октября, в 2028-м — 26 марта и 29 октября. В 2018 и 2019 годах в ЕС обсуждали отмену перевода часов, но решения так и не приняли, поэтому часы переводят по-прежнему."
+          ]
+        },
+        {
+          "h": "Световой день",
+          "p": [
+            "В Никосии в самый короткий день, около 21 декабря, светло примерно 9 часов 50 минут: солнце встаёт около 06:50 и садится около 16:40. В самый длинный день, около 21 июня, — примерно 14 с половиной часов: восход около 05:30, закат около 20:05. На побережье время отличается на несколько минут; в Пафосе, западнее, солнце встаёт и садится примерно на 4 минуты позже, чем в Никосии.",
+            "Перевод часов в марте за одну ночь сдвигает закат примерно с 18:00 на 19:00, а в октябре — примерно с 18:00 обратно на 17:00. Учитывайте это, когда планируете прогулки на закате и морские прогулки на лодке."
+          ]
+        }
+      ],
+      "itemsH": "Разница с домом",
+      "itemsP": "На сколько часов Кипр впереди или позади вас, зимой и летом.",
+      "items": {
+        "moscow": {
+          "k": "Москва, Минск, Стамбул: зимой на Кипре на час меньше, летом время одинаковое",
+          "p": [
+            "Россия, Беларусь и Турция круглый год живут по UTC+3 и часы не переводят. С конца октября до конца марта на Кипре на час меньше, чем у них; с конца марта до конца октября часы показывают одно и то же время."
+          ],
+          "chips": [
+            "Зимой −1 ч",
+            "Летом 0"
+          ],
+          "n": "Москва, Минск, Стамбул"
+        },
+        "israel": {
+          "k": "Израиль: то же время почти весь год",
+          "p": [
+            "В Израиле зимой UTC+2, а летом UTC+3, как на Кипре. Отличается только весенний перевод: Израиль переводит часы в пятницу перед последним воскресеньем марта, поэтому два дня, 26 и 27 марта 2027 года, в Израиле на час больше. Осенью обе страны переводят часы в одно и то же воскресенье."
+          ],
+          "chips": [
+            "То же время",
+            "26–27 марта 2027: −1 ч"
+          ],
+          "n": "Израиль"
+        },
+        "uk": {
+          "k": "Великобритания, Ирландия, Португалия: на Кипре на 2 часа больше",
+          "p": [
+            "Великобритания, Ирландия и Португалия переводят часы в те же дни, что и Кипр, поэтому разница весь год остаётся два часа: 12:00 в Лондоне — это 14:00 в Лимасоле."
+          ],
+          "chips": [
+            "+2 ч весь год"
+          ],
+          "n": "Великобритания, Ирландия, Португалия"
+        },
+        "central-europe": {
+          "k": "Германия, Франция, Польша, Швеция, Венгрия: на Кипре на 1 час больше",
+          "p": [
+            "Центральноевропейское время на час отстаёт от кипрского и зимой, и летом, потому что часы переводят в одни и те же дни: 12:00 в Берлине, Париже, Варшаве, Стокгольме или Будапеште — это 13:00 на Кипре."
+          ],
+          "chips": [
+            "+1 ч весь год"
+          ],
+          "n": "Центральная Европа"
+        },
+        "same": {
+          "k": "Греция, Румыния, Болгария, Украина, Финляндия, Прибалтика: то же время",
+          "p": [
+            "Эти страны живут по восточноевропейскому времени, как Кипр, и переводят часы в те же воскресенья, так что разницы нет круглый год."
+          ],
+          "chips": [
+            "То же время весь год"
+          ],
+          "n": "Греция, Румыния, Украина, Финляндия"
+        },
+        "gulf": {
+          "k": "Дубай и Абу-Даби: на Кипре зимой на 2 часа меньше, летом на 1",
+          "p": [
+            "В Объединённых Арабских Эмиратах круглый год UTC+4. Зимой на Кипре на два часа меньше, летом — на один."
+          ],
+          "chips": [
+            "Зимой −2 ч",
+            "Летом −1 ч"
+          ],
+          "n": "Дубай и Абу-Даби"
+        }
+      },
+      "table": {
+        "h": "Разница во времени по странам",
+        "note": "Сколько часов прибавить к вашему местному времени, чтобы получить время на Кипре. Сверено с официальной базой часовых поясов в декабре 2026 года.",
+        "cols": [
+          "Где вы",
+          "Зима (конец окт. – конец марта)",
+          "Лето (конец марта – конец окт.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Билеты и расписания",
+          "p": [
+            "В авиабилетах, расписаниях автобусов и часах работы на Кипре всегда указано местное время. Телефон переходит на кипрское время, когда находит местную сеть. Если вы летите в ночь перевода часов, накануне ещё раз проверьте время вылета."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "В каком часовом поясе находится Кипр?",
+          "a": "Восточноевропейское время: UTC+2 зимой и UTC+3 летом (EEST). На всём острове, и на севере, и на юге, одно и то же время."
+        },
+        {
+          "q": "Переводят ли на Кипре часы?",
+          "a": "Да, вместе со всем ЕС: вперёд в последнее воскресенье марта и назад в последнее воскресенье октября. В 2027 году это 28 марта и 31 октября."
+        },
+        {
+          "q": "Какая разница во времени между Кипром и Москвой?",
+          "a": "Зимой на Кипре на час меньше, чем в Москве; летом время одинаковое, потому что Москва часы не переводит."
+        },
+        {
+          "q": "Совпадает ли время на Кипре и в Израиле?",
+          "a": "Почти всегда. Только весной, когда Израиль переводит часы на два дня раньше, в Израиле эти два дня на час больше."
+        },
+        {
+          "q": "На Северном Кипре другое время?",
+          "a": "Нет. С 2016 года север год жил по турецкому времени, но с осени 2017 года время там такое же, как на юге."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "השעה בקפריסין",
+      "h1": "השעה בקפריסין: אזור זמן, שינוי שעון והפרש מהבית",
+      "seoTitle": "השעה בקפריסין עכשיו: הפרש מישראל ושינוי השעון",
+      "desc": "מה השעה בקפריסין עכשיו, אזור הזמן (UTC+2, בקיץ UTC+3), שינויי השעון ב-2027 וההפרש מישראל, ממוסקבה, מבריטניה ומאירופה.",
+      "kicker": "UTC+2 בחורף, UTC+3 בקיץ, אותה שעה בכל האי",
+      "lead": "קפריסין חיה לפי שעון מזרח אירופה, כמו יוון: בחורף היא מקדימה את לונדון בשעתיים, ובקיץ מקדימה את UTC בשלוש שעות. השעון משתנה באותם ימי ראשון כמו בשאר האיחוד האירופי. בצפון האי השעה זהה לדרום, כך שאין צורך לכוון את השעון במעברים.",
+      "facts": [
+        {
+          "k": "השעה בקפריסין עכשיו",
+          "v": "{now}"
+        },
+        {
+          "k": "אזור זמן",
+          "v": "EET, UTC+2 (חורף); EEST, UTC+3 (קיץ)"
+        },
+        {
+          "k": "מעבר לשעון קיץ",
+          "v": "יום ראשון, 28 במרץ 2027, 03:00 → 04:00"
+        },
+        {
+          "k": "מעבר לשעון חורף",
+          "v": "יום ראשון, 31 באוקטובר 2027, 04:00 → 03:00"
+        },
+        {
+          "k": "אותה שעה כמו",
+          "v": "יוון, רומניה, בולגריה, אוקראינה, פינלנד"
+        },
+        {
+          "k": "שם אזור הזמן",
+          "v": "Asia/Nicosia (בצפון: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "אזור זמן אחד, שני שמות",
+          "p": [
+            "בקפריסין נהוג שעון מזרח אירופה: UTC+2 מסוף אוקטובר עד סוף מרץ, ושעון הקיץ של מזרח אירופה, UTC+3, בשאר השנה. טלפונים, מחשבים ניידים ושעוני רכב מתעדכנים לבד.",
+            "ב-2016 הלך צפון האי בעקבות טורקיה ונשאר על שעון קיץ כל השנה, כך שבמשך שנה היה הפרש של שעה בין שני חלקי ניקוסיה. בסתיו 2017 חזר הצפון לאותה שעה כמו הדרום, וכך נשאר מאז. מאגרי אזורי הזמן עדיין רושמים את הצפון בנפרד, כ-Asia/Famagusta, אבל השעונים שם מראים אותה שעה כמו Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "מתי משנים את השעון",
+          "p": [
+            "כמו בשאר האיחוד האירופי, קפריסין מקדימה את השעון בשעה ב-03:00 ביום ראשון האחרון של מרץ ומחזירה אותו בשעה ב-04:00 ביום ראשון האחרון של אוקטובר. ב-2027 אלה 28 במרץ ו-31 באוקטובר; ב-2028, 26 במרץ ו-29 באוקטובר. האיחוד האירופי דן בביטול שינויי השעון ב-2018 וב-2019, אבל לא התקבלה החלטה, ולכן השעון ממשיך להשתנות."
+          ]
+        },
+        {
+          "h": "שעות אור",
+          "p": [
+            "בניקוסיה, ביום הקצר ביותר, סביב 21 בדצמבר, יש כ-9 שעות ו-50 דקות של אור: השמש זורחת בסביבות 06:50 ושוקעת בסביבות 16:40. ביום הארוך ביותר, סביב 21 ביוני, יש כ-14 וחצי שעות אור: זריחה בסביבות 05:30, שקיעה בסביבות 20:05. על החוף הזמנים שונים בכמה דקות; בפאפוס, מערבה יותר, השמש זורחת ושוקעת כ-4 דקות מאוחר יותר מאשר בניקוסיה.",
+            "שינוי השעון במרץ מזיז את השקיעה בלילה אחד מסביבות 18:00 לסביבות 19:00, ובאוקטובר מסביבות 18:00 חזרה לסביבות 17:00. קחו את זה בחשבון כשאתם מתכננים טיולי שקיעה ושיט בסירה."
+          ]
+        }
+      ],
+      "itemsH": "ההפרש מהבית",
+      "itemsP": "בכמה שעות קפריסין מקדימה או מאחרת לעומתכם, בחורף ובקיץ.",
+      "items": {
+        "moscow": {
+          "k": "מוסקבה, מינסק, איסטנבול: בחורף קפריסין מאחרת בשעה, בקיץ אותה שעה",
+          "p": [
+            "רוסיה, בלארוס וטורקיה נמצאות על UTC+3 כל השנה ולא משנות את השעון. מסוף אוקטובר עד סוף מרץ קפריסין מאחרת אחריהן בשעה; מסוף מרץ עד סוף אוקטובר השעונים מראים אותה שעה."
+          ],
+          "chips": [
+            "חורף −1 שעה",
+            "קיץ 0"
+          ],
+          "n": "מוסקבה, מינסק, איסטנבול"
+        },
+        "israel": {
+          "k": "ישראל: אותה שעה כמעט כל השנה",
+          "p": [
+            "בישראל UTC+2 בחורף ו-UTC+3 בקיץ, כמו בקפריסין. רק המעבר באביב שונה: ישראל מקדימה את השעון ביום שישי שלפני יום ראשון האחרון של מרץ, כך שבמשך יומיים, 26 ו-27 במרץ 2027, השעון בישראל מקדים בשעה את השעון בקפריסין. בסתיו שתיהן משנות את השעון באותו יום ראשון."
+          ],
+          "chips": [
+            "אותה שעה",
+            "26–27 במרץ 2027: −1 שעה"
+          ],
+          "n": "ישראל"
+        },
+        "uk": {
+          "k": "בריטניה, אירלנד, פורטוגל: קפריסין מקדימה בשעתיים",
+          "p": [
+            "בריטניה, אירלנד ופורטוגל משנות את השעון באותם ימים כמו קפריסין, ולכן ההפרש נשאר שעתיים כל השנה: 12:00 בלונדון הן 14:00 בלימסול."
+          ],
+          "chips": [
+            "+2 שעות כל השנה"
+          ],
+          "n": "בריטניה, אירלנד, פורטוגל"
+        },
+        "central-europe": {
+          "k": "גרמניה, צרפת, פולין, שוודיה, הונגריה: קפריסין מקדימה בשעה",
+          "p": [
+            "שעון מרכז אירופה מאחר בשעה אחרי קפריסין גם בחורף וגם בקיץ, כי השעון משתנה באותם ימים: 12:00 בברלין, בפריז, בוורשה, בשטוקהולם או בבודפשט הן 13:00 בקפריסין."
+          ],
+          "chips": [
+            "+1 שעה כל השנה"
+          ],
+          "n": "מרכז אירופה"
+        },
+        "same": {
+          "k": "יוון, רומניה, בולגריה, אוקראינה, פינלנד, המדינות הבלטיות: אותה שעה",
+          "p": [
+            "מדינות אלה נמצאות על שעון מזרח אירופה כמו קפריסין ומשנות את השעון באותם ימי ראשון, כך שאין הפרש בשום עונה."
+          ],
+          "chips": [
+            "אותה שעה כל השנה"
+          ],
+          "n": "יוון, רומניה, אוקראינה, פינלנד"
+        },
+        "gulf": {
+          "k": "דובאי ואבו דאבי: קפריסין מאחרת בשעתיים בחורף ובשעה בקיץ",
+          "p": [
+            "איחוד האמירויות הערביות נמצא על UTC+4 כל השנה. בחורף קפריסין מאחרת בשעתיים, ובקיץ בשעה."
+          ],
+          "chips": [
+            "חורף −2 שעות",
+            "קיץ −1 שעה"
+          ],
+          "n": "דובאי ואבו דאבי"
+        }
+      },
+      "table": {
+        "h": "הפרש השעות לפי מדינה",
+        "note": "כמה שעות להוסיף לשעה המקומית שלכם כדי לקבל את השעה בקפריסין. נבדק מול מאגר אזורי הזמן הרשמי בדצמבר 2026.",
+        "cols": [
+          "איפה אתם",
+          "חורף (סוף אוק׳–סוף מרץ)",
+          "קיץ (סוף מרץ–סוף אוק׳)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "כרטיסים ולוחות זמנים",
+          "p": [
+            "כרטיסי טיסה, לוחות זמנים של אוטובוסים ושעות פתיחה בקפריסין מוצגים תמיד לפי השעה המקומית. הטלפון עובר לשעון קפריסין כשהוא מתחבר לרשת מקומית. אם אתם טסים בלילה שבו משתנה השעון, בדקו שוב את שעת ההמראה יום לפני."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "באיזה אזור זמן נמצאת קפריסין?",
+          "a": "שעון מזרח אירופה: UTC+2 בחורף ו-UTC+3 בקיץ (EEST). בכל האי, בצפון ובדרום, אותה שעה."
+        },
+        {
+          "q": "האם בקפריסין משנים את השעון?",
+          "a": "כן, יחד עם שאר האיחוד האירופי: קדימה ביום ראשון האחרון של מרץ ואחורה ביום ראשון האחרון של אוקטובר. ב-2027 אלה 28 במרץ ו-31 באוקטובר."
+        },
+        {
+          "q": "מה הפרש השעות בין קפריסין למוסקבה?",
+          "a": "בחורף קפריסין מאחרת בשעה אחרי מוסקבה; בקיץ השעה זהה, כי במוסקבה לא משנים את השעון."
+        },
+        {
+          "q": "האם בקפריסין אותה שעה כמו בישראל?",
+          "a": "כמעט תמיד. רק באביב, כשישראל מקדימה את השעון יומיים לפני קפריסין, השעון בישראל מקדים בשעה במשך היומיים האלה."
+        },
+        {
+          "q": "האם בצפון קפריסין יש שעה אחרת?",
+          "a": "לא. הצפון היה על שעון טורקיה במשך שנה מ-2016, אבל מאז סתיו 2017 השעה שם זהה לשעה בדרום."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Czas na Cyprze",
+      "h1": "Czas na Cyprze: strefa czasowa, zmiana czasu i różnica czasu",
+      "seoTitle": "Która godzina na Cyprze: strefa czasowa, zmiana czasu",
+      "desc": "Która godzina jest teraz na Cyprze, strefa czasowa (UTC+2, latem UTC+3), zmiany czasu w 2027 roku i różnica z Polską, Moskwą, Izraelem i Wielką Brytanią.",
+      "kicker": "UTC+2 zimą, UTC+3 latem, ten sam czas na całej wyspie",
+      "lead": "Cypr żyje według czasu wschodnioeuropejskiego, jak Grecja: zimą jest dwie godziny przed Londynem, a latem trzy godziny przed UTC. Zegarki zmienia się w te same niedziele co w całej Unii Europejskiej. Północ wyspy ma ten sam czas co południe, więc na przejściach nie trzeba przestawiać zegarka.",
+      "facts": [
+        {
+          "k": "Czas na Cyprze teraz",
+          "v": "{now}"
+        },
+        {
+          "k": "Strefa czasowa",
+          "v": "EET, UTC+2 (zima); EEST, UTC+3 (lato)"
+        },
+        {
+          "k": "Zegarki do przodu",
+          "v": "niedziela, 28 marca 2027, 03:00 → 04:00"
+        },
+        {
+          "k": "Zegarki do tyłu",
+          "v": "niedziela, 31 października 2027, 04:00 → 03:00"
+        },
+        {
+          "k": "Ten sam czas co",
+          "v": "Grecja, Rumunia, Bułgaria, Ukraina, Finlandia"
+        },
+        {
+          "k": "Nazwa strefy",
+          "v": "Asia/Nicosia (północ: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Jedna strefa, dwie nazwy",
+          "p": [
+            "Na Cyprze obowiązuje czas wschodnioeuropejski: UTC+2 od końca października do końca marca i wschodnioeuropejski czas letni, UTC+3, przez resztę roku. Telefony, laptopy i zegary w samochodach przestawiają się same.",
+            "W 2016 roku północ wyspy poszła za Turcją i została na czasie letnim przez cały rok, więc przez rok obie części Nikozji dzieliła godzina. Jesienią 2017 roku północ wróciła do tego samego czasu co południe i tak jest do dziś. Bazy stref czasowych wciąż podają północ osobno, jako Asia/Famagusta, ale zegary pokazują tam ten sam czas co Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Kiedy zmienia się czas",
+          "p": [
+            "Jak cała UE, Cypr przestawia zegarki o godzinę do przodu o 03:00 w ostatnią niedzielę marca i o godzinę do tyłu o 04:00 w ostatnią niedzielę października. W 2027 roku to 28 marca i 31 października, w 2028 – 26 marca i 29 października. UE rozmawiała o zniesieniu zmiany czasu w latach 2018 i 2019, ale decyzji nie podjęto, więc zmiany trwają nadal."
+          ]
+        },
+        {
+          "h": "Światło dzienne",
+          "p": [
+            "W Nikozji najkrótszy dzień, około 21 grudnia, ma około 9 godzin 50 minut światła: słońce wschodzi około 06:50 i zachodzi około 16:40. Najdłuższy, około 21 czerwca, ma około 14 i pół godziny: wschód około 05:30, zachód około 20:05. Na wybrzeżu godziny różnią się o kilka minut; w Pafos, dalej na zachód, słońce wschodzi i zachodzi około 4 minut później niż w Nikozji.",
+            "Zmiana czasu w marcu przesuwa zachód słońca w ciągu jednej nocy z około 18:00 na około 19:00, a w październiku z około 18:00 z powrotem na około 17:00. Warto o tym pamiętać, planując spacery o zachodzie słońca i rejsy łodzią."
+          ]
+        }
+      ],
+      "itemsH": "Różnica czasu względem domu",
+      "itemsP": "O ile godzin czas na Cyprze różni się od czasu w domu, zimą i latem.",
+      "items": {
+        "moscow": {
+          "k": "Moskwa, Mińsk, Stambuł: zimą na Cyprze godzinę wcześniej, latem ten sam czas",
+          "p": [
+            "Rosja, Białoruś i Turcja mają przez cały rok UTC+3 i nie zmieniają czasu. Od końca października do końca marca na Cyprze jest o godzinę wcześniej niż u nich; od końca marca do końca października zegary pokazują ten sam czas."
+          ],
+          "chips": [
+            "Zima −1 godz.",
+            "Lato 0"
+          ],
+          "n": "Moskwa, Mińsk, Stambuł"
+        },
+        "israel": {
+          "k": "Izrael: ten sam czas prawie cały rok",
+          "p": [
+            "Izrael ma zimą UTC+2, a latem UTC+3, jak Cypr. Różni się tylko wiosenna zmiana: Izrael przestawia zegarki w piątek przed ostatnią niedzielą marca, więc przez dwa dni, 26 i 27 marca 2027, w Izraelu jest o godzinę później. Jesienią oba kraje zmieniają czas w tę samą niedzielę."
+          ],
+          "chips": [
+            "Ten sam czas",
+            "26–27 marca 2027: −1 godz."
+          ],
+          "n": "Izrael"
+        },
+        "uk": {
+          "k": "Wielka Brytania, Irlandia, Portugalia: na Cyprze 2 godziny później",
+          "p": [
+            "Wielka Brytania, Irlandia i Portugalia zmieniają czas w te same dni co Cypr, więc różnica przez cały rok wynosi dwie godziny: 12:00 w Londynie to 14:00 w Limassol."
+          ],
+          "chips": [
+            "+2 godz. cały rok"
+          ],
+          "n": "Wielka Brytania, Irlandia, Portugalia"
+        },
+        "central-europe": {
+          "k": "Polska, Niemcy, Francja, Szwecja, Węgry: na Cyprze 1 godzinę później",
+          "p": [
+            "Czas środkowoeuropejski jest o godzinę za Cyprem zimą i latem, bo zegarki zmienia się w te same dni: 12:00 w Warszawie, Berlinie, Paryżu, Sztokholmie czy Budapeszcie to 13:00 na Cyprze."
+          ],
+          "chips": [
+            "+1 godz. cały rok"
+          ],
+          "n": "Europa Środkowa"
+        },
+        "same": {
+          "k": "Grecja, Rumunia, Bułgaria, Ukraina, Finlandia, kraje bałtyckie: ten sam czas",
+          "p": [
+            "Te kraje mają czas wschodnioeuropejski jak Cypr i zmieniają go w te same niedziele, więc o żadnej porze roku nie ma różnicy."
+          ],
+          "chips": [
+            "Ten sam czas cały rok"
+          ],
+          "n": "Grecja, Rumunia, Ukraina, Finlandia"
+        },
+        "gulf": {
+          "k": "Dubaj i Abu Zabi: na Cyprze zimą 2 godziny wcześniej, latem 1",
+          "p": [
+            "Zjednoczone Emiraty Arabskie mają przez cały rok UTC+4. Zimą na Cyprze jest o dwie godziny wcześniej, a latem o godzinę."
+          ],
+          "chips": [
+            "Zima −2 godz.",
+            "Lato −1 godz."
+          ],
+          "n": "Dubaj i Abu Zabi"
+        }
+      },
+      "table": {
+        "h": "Różnica czasu według krajów",
+        "note": "Ile godzin dodać do czasu lokalnego, żeby otrzymać czas na Cyprze. Sprawdzone z oficjalną bazą stref czasowych w grudniu 2026 roku.",
+        "cols": [
+          "Gdzie jesteś",
+          "Zima (koniec paź.–koniec mar.)",
+          "Lato (koniec mar.–koniec paź.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Bilety i rozkłady jazdy",
+          "p": [
+            "Bilety lotnicze, rozkłady autobusów i godziny otwarcia na Cyprze zawsze podają czas lokalny. Telefon przestawia się na czas cypryjski, gdy złapie lokalną sieć. Jeśli lecisz w noc zmiany czasu, dzień wcześniej sprawdź jeszcze raz godzinę odlotu."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "W jakiej strefie czasowej jest Cypr?",
+          "a": "W strefie czasu wschodnioeuropejskiego: UTC+2 zimą i UTC+3 latem (EEST). Cała wyspa, północ i południe, ma ten sam czas."
+        },
+        {
+          "q": "Czy na Cyprze zmienia się czas?",
+          "a": "Tak, razem z resztą UE: do przodu w ostatnią niedzielę marca i do tyłu w ostatnią niedzielę października. W 2027 roku to 28 marca i 31 października."
+        },
+        {
+          "q": "Jaka jest różnica czasu między Cyprem a Moskwą?",
+          "a": "Zimą na Cyprze jest o godzinę wcześniej niż w Moskwie; latem czas jest ten sam, bo Moskwa nie zmienia czasu."
+        },
+        {
+          "q": "Czy na Cyprze jest ten sam czas co w Izraelu?",
+          "a": "Prawie zawsze. Tylko wiosną, gdy Izrael zmienia czas dwa dni wcześniej, w Izraelu przez te dwa dni jest o godzinę później."
+        },
+        {
+          "q": "Czy na Cyprze Północnym jest inny czas?",
+          "a": "Nie. Od 2016 roku północ miała przez rok czas turecki, ale od jesieni 2017 roku ma ten sam czas co południe."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Uhrzeit auf Zypern",
+      "h1": "Uhrzeit auf Zypern: Zeitzone, Zeitumstellung und Zeitunterschied",
+      "seoTitle": "Uhrzeit auf Zypern jetzt: Zeitzone, Zeitumstellung",
+      "desc": "Wie spät es jetzt auf Zypern ist, die Zeitzone (UTC+2, im Sommer UTC+3), die Zeitumstellung 2027 und der Unterschied zu Deutschland, Israel, UK und Moskau.",
+      "kicker": "UTC+2 im Winter, UTC+3 im Sommer, auf der ganzen Insel gleich",
+      "lead": "Zypern hat Osteuropäische Zeit, wie Griechenland: im Winter zwei Stunden vor London, im Sommer drei Stunden vor UTC. Die Uhren werden an denselben Sonntagen umgestellt wie im Rest der Europäischen Union. Der Norden der Insel hat dieselbe Uhrzeit wie der Süden, an den Übergängen müssen Sie die Uhr also nicht umstellen.",
+      "facts": [
+        {
+          "k": "Uhrzeit auf Zypern jetzt",
+          "v": "{now}"
+        },
+        {
+          "k": "Zeitzone",
+          "v": "EET, UTC+2 (Winter); EEST, UTC+3 (Sommer)"
+        },
+        {
+          "k": "Uhren vor",
+          "v": "Sonntag, 28. März 2027, 03:00 → 04:00 Uhr"
+        },
+        {
+          "k": "Uhren zurück",
+          "v": "Sonntag, 31. Oktober 2027, 04:00 → 03:00 Uhr"
+        },
+        {
+          "k": "Gleiche Zeit wie",
+          "v": "Griechenland, Rumänien, Bulgarien, Ukraine, Finnland"
+        },
+        {
+          "k": "Name der Zeitzone",
+          "v": "Asia/Nicosia (Norden: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Eine Zeitzone, zwei Namen",
+          "p": [
+            "Zypern nutzt die Osteuropäische Zeit: UTC+2 von Ende Oktober bis Ende März und die Osteuropäische Sommerzeit, UTC+3, im übrigen Jahr. Handys, Laptops und Autouhren stellen sich von selbst um.",
+            "2016 folgte der Norden der Insel der Türkei und blieb das ganze Jahr auf Sommerzeit, so lag zwischen den beiden Hälften von Nikosia ein Jahr lang eine Stunde. Im Herbst 2017 kehrte der Norden zur Zeit des Südens zurück, und dabei ist es seitdem geblieben. Zeitzonen-Datenbanken führen den Norden noch gesondert als Asia/Famagusta, doch die Uhren dort zeigen dieselbe Zeit wie Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Wann die Uhren umgestellt werden",
+          "p": [
+            "Wie der Rest der EU stellt Zypern die Uhren am letzten Sonntag im März um 03:00 Uhr eine Stunde vor und am letzten Sonntag im Oktober um 04:00 Uhr eine Stunde zurück. 2027 ist das am 28. März und am 31. Oktober, 2028 am 26. März und am 29. Oktober. Die EU hat 2018 und 2019 über ein Ende der Zeitumstellung beraten, aber nichts beschlossen, deshalb geht sie weiter."
+          ]
+        },
+        {
+          "h": "Tageslicht",
+          "p": [
+            "In Nikosia ist es am kürzesten Tag, um den 21. Dezember, etwa 9 Stunden 50 Minuten hell: Die Sonne geht gegen 06:50 Uhr auf und gegen 16:40 Uhr unter. Am längsten Tag, um den 21. Juni, sind es etwa vierzehneinhalb Stunden: Sonnenaufgang gegen 05:30 Uhr, Sonnenuntergang gegen 20:05 Uhr. An der Küste weichen die Zeiten um wenige Minuten ab; in Paphos, weiter westlich, geht die Sonne etwa 4 Minuten später auf und unter als in Nikosia.",
+            "Die Zeitumstellung im März verschiebt den Sonnenuntergang in einer Nacht von etwa 18 auf etwa 19 Uhr, im Oktober von etwa 18 zurück auf etwa 17 Uhr. Denken Sie daran, wenn Sie Spaziergänge zum Sonnenuntergang oder Bootsausflüge planen."
+          ]
+        }
+      ],
+      "itemsH": "Zeitunterschied zur Heimat",
+      "itemsP": "Wie viele Stunden Zypern Ihnen voraus oder hinterher ist, im Winter und im Sommer.",
+      "items": {
+        "moscow": {
+          "k": "Moskau, Minsk, Istanbul: im Winter 1 Stunde zurück, im Sommer gleich",
+          "p": [
+            "Russland, Belarus und die Türkei haben das ganze Jahr UTC+3 und stellen die Uhren nicht um. Von Ende Oktober bis Ende März ist Zypern ihnen eine Stunde hinterher, von Ende März bis Ende Oktober zeigen die Uhren dieselbe Zeit."
+          ],
+          "chips": [
+            "Winter −1 Std.",
+            "Sommer 0"
+          ],
+          "n": "Moskau, Minsk, Istanbul"
+        },
+        "israel": {
+          "k": "Israel: fast das ganze Jahr dieselbe Zeit",
+          "p": [
+            "Israel hat im Winter UTC+2 und im Sommer UTC+3, wie Zypern. Nur die Umstellung im Frühjahr ist anders: Israel stellt die Uhren am Freitag vor dem letzten Sonntag im März um, deshalb ist Israel zwei Tage lang, am 26. und 27. März 2027, eine Stunde voraus. Im Herbst stellen beide am selben Sonntag um."
+          ],
+          "chips": [
+            "Gleiche Zeit",
+            "26.–27. März 2027: −1 Std."
+          ],
+          "n": "Israel"
+        },
+        "uk": {
+          "k": "Großbritannien, Irland, Portugal: Zypern ist 2 Stunden voraus",
+          "p": [
+            "Großbritannien, Irland und Portugal stellen die Uhren an denselben Tagen um wie Zypern, deshalb bleibt der Unterschied das ganze Jahr bei zwei Stunden: 12:00 Uhr in London ist 14:00 Uhr in Limassol."
+          ],
+          "chips": [
+            "+2 Std. ganzjährig"
+          ],
+          "n": "Großbritannien, Irland, Portugal"
+        },
+        "central-europe": {
+          "k": "Deutschland, Frankreich, Polen, Schweden, Ungarn: Zypern ist 1 Stunde voraus",
+          "p": [
+            "Die Mitteleuropäische Zeit liegt im Winter wie im Sommer eine Stunde hinter Zypern, weil die Uhren an denselben Tagen umgestellt werden: 12:00 Uhr in Berlin, Paris, Warschau, Stockholm oder Budapest ist 13:00 Uhr auf Zypern."
+          ],
+          "chips": [
+            "+1 Std. ganzjährig"
+          ],
+          "n": "Mitteleuropa"
+        },
+        "same": {
+          "k": "Griechenland, Rumänien, Bulgarien, Ukraine, Finnland, Baltikum: gleiche Zeit",
+          "p": [
+            "Diese Länder haben wie Zypern Osteuropäische Zeit und stellen die Uhren an denselben Sonntagen um, es gibt also zu keiner Jahreszeit einen Unterschied."
+          ],
+          "chips": [
+            "Ganzjährig gleiche Zeit"
+          ],
+          "n": "Griechenland, Rumänien, Ukraine, Finnland"
+        },
+        "gulf": {
+          "k": "Dubai und Abu Dhabi: Zypern ist im Winter 2 Stunden zurück, im Sommer 1",
+          "p": [
+            "Die Vereinigten Arabischen Emirate haben das ganze Jahr UTC+4. Im Winter ist Zypern zwei Stunden hinterher, im Sommer eine Stunde."
+          ],
+          "chips": [
+            "Winter −2 Std.",
+            "Sommer −1 Std."
+          ],
+          "n": "Dubai und Abu Dhabi"
+        }
+      },
+      "table": {
+        "h": "Zeitunterschied nach Ländern",
+        "note": "Stunden, die Sie zu Ihrer Ortszeit addieren, um die Uhrzeit auf Zypern zu erhalten. Im Dezember 2026 mit der offiziellen Zeitzonen-Datenbank abgeglichen.",
+        "cols": [
+          "Wo Sie sind",
+          "Winter (Ende Okt.–Ende März)",
+          "Sommer (Ende März–Ende Okt.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Tickets und Fahrpläne",
+          "p": [
+            "Flugtickets, Busfahrpläne und Öffnungszeiten auf Zypern zeigen immer die Ortszeit. Ihr Handy stellt sich auf zyprische Zeit um, sobald es ein lokales Netz findet. Wenn Sie in der Nacht der Zeitumstellung fliegen, prüfen Sie die Abflugzeit am Vortag noch einmal."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "In welcher Zeitzone liegt Zypern?",
+          "a": "In der Osteuropäischen Zeit: UTC+2 im Winter und UTC+3 im Sommer (EEST). Die ganze Insel, Norden wie Süden, hat dieselbe Zeit."
+        },
+        {
+          "q": "Stellt Zypern die Uhren um?",
+          "a": "Ja, zusammen mit der übrigen EU: am letzten Sonntag im März vor und am letzten Sonntag im Oktober zurück. 2027 ist das am 28. März und am 31. Oktober."
+        },
+        {
+          "q": "Wie groß ist der Zeitunterschied zwischen Zypern und Moskau?",
+          "a": "Im Winter ist Zypern Moskau eine Stunde hinterher; im Sommer ist die Zeit gleich, weil Moskau die Uhren nicht umstellt."
+        },
+        {
+          "q": "Hat Zypern dieselbe Zeit wie Israel?",
+          "a": "Fast immer. Nur im Frühjahr, wenn Israel die Uhren zwei Tage früher umstellt, ist Israel an diesen zwei Tagen eine Stunde voraus."
+        },
+        {
+          "q": "Hat Nordzypern eine andere Zeit?",
+          "a": "Nein. Der Norden hatte ab 2016 ein Jahr lang türkische Zeit, seit Herbst 2017 aber dieselbe Zeit wie der Süden."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Tid på Cypern",
+      "h1": "Tid på Cypern: tidszon, omställning och tidsskillnad",
+      "seoTitle": "Vad är klockan på Cypern nu? Tidszon och tidsskillnad",
+      "desc": "Vad klockan är på Cypern nu, tidszonen (UTC+2, sommartid UTC+3), omställningarna 2027 och tidsskillnaden mot Sverige, Storbritannien, Israel och Moskva.",
+      "kicker": "UTC+2 på vintern, UTC+3 på sommaren, samma på hela ön",
+      "lead": "Cypern har östeuropeisk tid, precis som Grekland: på vintern två timmar före London och på sommaren tre timmar före UTC. Klockan ställs om samma söndagar som i resten av EU. Norra delen av ön har samma tid som södra, så du behöver inte ställa om klockan vid övergångarna.",
+      "facts": [
+        {
+          "k": "Tid på Cypern nu",
+          "v": "{now}"
+        },
+        {
+          "k": "Tidszon",
+          "v": "EET, UTC+2 (vinter); EEST, UTC+3 (sommar)"
+        },
+        {
+          "k": "Klockan framåt",
+          "v": "söndag 28 mars 2027, 03.00 → 04.00"
+        },
+        {
+          "k": "Klockan bakåt",
+          "v": "söndag 31 oktober 2027, 04.00 → 03.00"
+        },
+        {
+          "k": "Samma tid som",
+          "v": "Grekland, Rumänien, Bulgarien, Ukraina, Finland"
+        },
+        {
+          "k": "Tidszonens namn",
+          "v": "Asia/Nicosia (norra delen: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "En tidszon, två namn",
+          "p": [
+            "Cypern har östeuropeisk tid: UTC+2 från slutet av oktober till slutet av mars och östeuropeisk sommartid, UTC+3, resten av året. Mobiler, datorer och klockor i bilen ställer om sig själva.",
+            "År 2016 följde norra delen av ön Turkiet och stannade på sommartid hela året, så under ett år skilde det en timme mellan Nicosias två halvor. Hösten 2017 gick norr tillbaka till samma tid som söder, och så har det varit sedan dess. Tidszonsdatabaser listar fortfarande norr för sig, som Asia/Famagusta, men klockorna där visar samma tid som Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "När klockan ställs om",
+          "p": [
+            "Liksom resten av EU ställer Cypern fram klockan en timme kl. 03.00 sista söndagen i mars och tillbaka en timme kl. 04.00 sista söndagen i oktober. År 2027 blir det den 28 mars och den 31 oktober, år 2028 den 26 mars och den 29 oktober. EU diskuterade att avskaffa omställningen 2018 och 2019, men inget beslut har fattats, så den fortsätter."
+          ]
+        },
+        {
+          "h": "Dagsljus",
+          "p": [
+            "I Nicosia har den kortaste dagen, runt den 21 december, ungefär 9 timmar och 50 minuter dagsljus: solen går upp ungefär kl. 06.50 och ner ungefär kl. 16.40. Den längsta, runt den 21 juni, har ungefär fjorton och en halv timme: soluppgång ungefär kl. 05.30, solnedgång ungefär kl. 20.05. Vid kusten skiljer sig tiderna med några minuter; i Pafos, längre västerut, går solen upp och ner ungefär 4 minuter senare än i Nicosia.",
+            "Omställningen i mars flyttar solnedgången från ungefär kl. 18 till ungefär kl. 19 på en natt, och i oktober från ungefär kl. 18 tillbaka till ungefär kl. 17. Tänk på det när du planerar promenader i solnedgången och båtturer."
+          ]
+        }
+      ],
+      "itemsH": "Skillnaden mot hemma",
+      "itemsP": "Hur många timmar Cypern ligger före eller efter dig, på vintern och på sommaren.",
+      "items": {
+        "moscow": {
+          "k": "Moskva, Minsk, Istanbul: på vintern en timme efter, på sommaren samma tid",
+          "p": [
+            "Ryssland, Belarus och Turkiet har UTC+3 hela året och ställer inte om klockan. Från slutet av oktober till slutet av mars ligger Cypern en timme efter dem; från slutet av mars till slutet av oktober visar klockorna samma tid."
+          ],
+          "chips": [
+            "Vinter −1 tim",
+            "Sommar 0"
+          ],
+          "n": "Moskva, Minsk, Istanbul"
+        },
+        "israel": {
+          "k": "Israel: samma tid nästan hela året",
+          "p": [
+            "Israel har UTC+2 på vintern och UTC+3 på sommaren, precis som Cypern. Bara vårens omställning skiljer sig: Israel ställer om klockan fredagen före sista söndagen i mars, så under två dagar, den 26 och 27 mars 2027, ligger Israel en timme före. På hösten ställer båda om samma söndag."
+          ],
+          "chips": [
+            "Samma tid",
+            "26–27 mars 2027: −1 tim"
+          ],
+          "n": "Israel"
+        },
+        "uk": {
+          "k": "Storbritannien, Irland, Portugal: Cypern ligger 2 timmar före",
+          "p": [
+            "Storbritannien, Irland och Portugal ställer om klockan samma dagar som Cypern, så skillnaden är två timmar hela året: kl. 12.00 i London är kl. 14.00 i Limassol."
+          ],
+          "chips": [
+            "+2 tim hela året"
+          ],
+          "n": "Storbritannien, Irland, Portugal"
+        },
+        "central-europe": {
+          "k": "Sverige, Tyskland, Frankrike, Polen, Ungern: Cypern ligger 1 timme före",
+          "p": [
+            "Centraleuropeisk tid ligger en timme efter Cypern både vinter och sommar, eftersom klockan ställs om samma dagar: kl. 12.00 i Stockholm, Berlin, Paris, Warszawa eller Budapest är kl. 13.00 på Cypern."
+          ],
+          "chips": [
+            "+1 tim hela året"
+          ],
+          "n": "Sverige och Centraleuropa"
+        },
+        "same": {
+          "k": "Grekland, Rumänien, Bulgarien, Ukraina, Finland, Baltikum: samma tid",
+          "p": [
+            "De här länderna har östeuropeisk tid som Cypern och ställer om klockan samma söndagar, så det finns ingen skillnad någon tid på året."
+          ],
+          "chips": [
+            "Samma tid hela året"
+          ],
+          "n": "Grekland, Rumänien, Ukraina, Finland"
+        },
+        "gulf": {
+          "k": "Dubai och Abu Dhabi: Cypern ligger 2 timmar efter på vintern, 1 på sommaren",
+          "p": [
+            "Förenade Arabemiraten har UTC+4 hela året. På vintern ligger Cypern två timmar efter, på sommaren en timme."
+          ],
+          "chips": [
+            "Vinter −2 tim",
+            "Sommar −1 tim"
+          ],
+          "n": "Dubai och Abu Dhabi"
+        }
+      },
+      "table": {
+        "h": "Tidsskillnad per land",
+        "note": "Antal timmar att lägga till din lokala tid för att få tiden på Cypern. Kontrollerat mot den officiella tidszonsdatabasen i december 2026.",
+        "cols": [
+          "Var du är",
+          "Vinter (slutet av okt.–slutet av mars)",
+          "Sommar (slutet av mars–slutet av okt.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Biljetter och tidtabeller",
+          "p": [
+            "Flygbiljetter, busstidtabeller och öppettider på Cypern anges alltid i lokal tid. Mobilen ställer om till cypriotisk tid när den hittar ett lokalt nät. Om du flyger natten då klockan ställs om, kontrollera avgångstiden igen dagen innan."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Vilken tidszon ligger Cypern i?",
+          "a": "Östeuropeisk tid: UTC+2 på vintern och UTC+3 på sommaren (EEST). Hela ön, norr och söder, har samma tid."
+        },
+        {
+          "q": "Ställer Cypern om klockan?",
+          "a": "Ja, tillsammans med resten av EU: framåt sista söndagen i mars och bakåt sista söndagen i oktober. År 2027 blir det den 28 mars och den 31 oktober."
+        },
+        {
+          "q": "Hur stor är tidsskillnaden mellan Cypern och Moskva?",
+          "a": "På vintern ligger Cypern en timme efter Moskva; på sommaren är tiden densamma, eftersom Moskva inte ställer om klockan."
+        },
+        {
+          "q": "Har Cypern samma tid som Israel?",
+          "a": "Nästan alltid. Bara på våren, när Israel ställer om klockan två dagar tidigare, ligger Israel en timme före under de två dagarna."
+        },
+        {
+          "q": "Har norra Cypern en annan tid?",
+          "a": "Nej. Norr hade turkisk tid i ett år från 2016, men sedan hösten 2017 har det samma tid som söder."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Ora în Cipru",
+      "h1": "Ora în Cipru: fus orar, schimbarea orei și diferența de oră",
+      "seoTitle": "Ora în Cipru acum: fus orar, schimbarea orei, diferență",
+      "desc": "Cât e ora acum în Cipru, fusul orar (UTC+2, vara UTC+3), schimbările de oră din 2027 și diferența față de România, Moscova, Israel și Marea Britanie.",
+      "kicker": "UTC+2 iarna, UTC+3 vara, aceeași oră pe toată insula",
+      "lead": "Ciprul are ora Europei de Est, ca Grecia și România: iarna este cu două ore înaintea Londrei, iar vara cu trei ore înaintea UTC. Ceasurile se schimbă în aceleași duminici ca în restul Uniunii Europene. Nordul insulei are aceeași oră ca sudul, așa că nu trebuie să vă potriviți ceasul la punctele de trecere.",
+      "facts": [
+        {
+          "k": "Ora în Cipru acum",
+          "v": "{now}"
+        },
+        {
+          "k": "Fus orar",
+          "v": "EET, UTC+2 (iarna); EEST, UTC+3 (vara)"
+        },
+        {
+          "k": "Ceasurile se dau înainte",
+          "v": "duminică, 28 martie 2027, 03:00 → 04:00"
+        },
+        {
+          "k": "Ceasurile se dau înapoi",
+          "v": "duminică, 31 octombrie 2027, 04:00 → 03:00"
+        },
+        {
+          "k": "Aceeași oră ca",
+          "v": "Grecia, România, Bulgaria, Ucraina, Finlanda"
+        },
+        {
+          "k": "Numele fusului orar",
+          "v": "Asia/Nicosia (nord: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Un fus orar, două nume",
+          "p": [
+            "Ciprul folosește ora Europei de Est: UTC+2 de la sfârșitul lui octombrie până la sfârșitul lui martie și ora de vară a Europei de Est, UTC+3, în restul anului. Telefoanele, laptopurile și ceasurile mașinilor trec singure la noua oră.",
+            "În 2016 nordul insulei a urmat Turcia și a rămas tot anul la ora de vară, așa că timp de un an cele două jumătăți ale Nicosiei au avut o oră diferență. În toamna lui 2017 nordul a revenit la aceeași oră ca sudul și așa a rămas de atunci. Bazele de date ale fusurilor orare încă trec nordul separat, ca Asia/Famagusta, dar ceasurile de acolo arată aceeași oră ca Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Când se schimbă ora",
+          "p": [
+            "Ca restul UE, Ciprul dă ceasurile cu o oră înainte la 03:00 în ultima duminică din martie și cu o oră înapoi la 04:00 în ultima duminică din octombrie. În 2027 asta înseamnă 28 martie și 31 octombrie, iar în 2028, 26 martie și 29 octombrie. UE a discutat renunțarea la schimbarea orei în 2018 și 2019, dar nu s-a luat nicio decizie, așa că ora se schimbă în continuare."
+          ]
+        },
+        {
+          "h": "Lumina zilei",
+          "p": [
+            "La Nicosia, cea mai scurtă zi, în jur de 21 decembrie, are aproximativ 9 ore și 50 de minute de lumină: soarele răsare pe la 06:50 și apune pe la 16:40. Cea mai lungă, în jur de 21 iunie, are aproximativ 14 ore și jumătate: răsăritul pe la 05:30, apusul pe la 20:05. Pe coastă orele diferă cu câteva minute; la Pafos, mai la vest, soarele răsare și apune cu aproximativ 4 minute mai târziu decât la Nicosia.",
+            "Schimbarea orei din martie mută apusul într-o singură noapte de pe la 18:00 pe la 19:00, iar în octombrie de pe la 18:00 înapoi pe la 17:00. Țineți cont de asta când plănuiți plimbări la apus și ieșiri cu barca."
+          ]
+        }
+      ],
+      "itemsH": "Diferența de oră față de casă",
+      "itemsP": "Cu câte ore este Ciprul înainte sau în urmă față de ora de acasă, iarna și vara.",
+      "items": {
+        "moscow": {
+          "k": "Moscova, Minsk, Istanbul: iarna cu o oră în urmă, vara aceeași oră",
+          "p": [
+            "Rusia, Belarus și Turcia au UTC+3 tot anul și nu schimbă ora. De la sfârșitul lui octombrie până la sfârșitul lui martie Ciprul este cu o oră în urma lor; de la sfârșitul lui martie până la sfârșitul lui octombrie ceasurile arată aceeași oră."
+          ],
+          "chips": [
+            "Iarna −1 oră",
+            "Vara 0"
+          ],
+          "n": "Moscova, Minsk, Istanbul"
+        },
+        "israel": {
+          "k": "Israel: aceeași oră aproape tot anul",
+          "p": [
+            "Israelul are UTC+2 iarna și UTC+3 vara, ca Ciprul. Diferă doar schimbarea de primăvară: Israelul dă ceasurile înainte în vinerea dinaintea ultimei duminici din martie, așa că timp de două zile, 26 și 27 martie 2027, Israelul este cu o oră înainte. Toamna ambele țări schimbă ora în aceeași duminică."
+          ],
+          "chips": [
+            "Aceeași oră",
+            "26–27 martie 2027: −1 oră"
+          ],
+          "n": "Israel"
+        },
+        "uk": {
+          "k": "Marea Britanie, Irlanda, Portugalia: Ciprul e cu 2 ore înainte",
+          "p": [
+            "Marea Britanie, Irlanda și Portugalia schimbă ora în aceleași zile ca Ciprul, așa că diferența rămâne de două ore tot anul: ora 12:00 la Londra este 14:00 la Limassol."
+          ],
+          "chips": [
+            "+2 ore tot anul"
+          ],
+          "n": "Marea Britanie, Irlanda, Portugalia"
+        },
+        "central-europe": {
+          "k": "Germania, Franța, Polonia, Suedia, Ungaria: Ciprul e cu o oră înainte",
+          "p": [
+            "Ora Europei Centrale este cu o oră în urma Ciprului și iarna, și vara, pentru că ceasurile se schimbă în aceleași zile: ora 12:00 la Berlin, Paris, Varșovia, Stockholm sau Budapesta este 13:00 în Cipru."
+          ],
+          "chips": [
+            "+1 oră tot anul"
+          ],
+          "n": "Europa Centrală"
+        },
+        "same": {
+          "k": "România, Grecia, Bulgaria, Ucraina, Finlanda, țările baltice: aceeași oră",
+          "p": [
+            "Aceste țări au ora Europei de Est, ca Ciprul, și schimbă ora în aceleași duminici, așa că nu există nicio diferență în niciun anotimp."
+          ],
+          "chips": [
+            "Aceeași oră tot anul"
+          ],
+          "n": "România, Grecia, Ucraina, Finlanda"
+        },
+        "gulf": {
+          "k": "Dubai și Abu Dhabi: Ciprul e cu 2 ore în urmă iarna, cu 1 vara",
+          "p": [
+            "Emiratele Arabe Unite au UTC+4 tot anul. Iarna Ciprul este cu două ore în urmă, iar vara cu o oră."
+          ],
+          "chips": [
+            "Iarna −2 ore",
+            "Vara −1 oră"
+          ],
+          "n": "Dubai și Abu Dhabi"
+        }
+      },
+      "table": {
+        "h": "Diferența de oră pe țări",
+        "note": "Câte ore adăugați la ora locală ca să aflați ora din Cipru. Verificat cu baza de date oficială a fusurilor orare în decembrie 2026.",
+        "cols": [
+          "Unde sunteți",
+          "Iarna (sfârșit oct.–sfârșit mar.)",
+          "Vara (sfârșit mar.–sfârșit oct.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Bilete și orare",
+          "p": [
+            "Biletele de avion, orarele autobuzelor și programul de funcționare din Cipru arată întotdeauna ora locală. Telefonul trece la ora Ciprului când găsește o rețea locală. Dacă zburați în noaptea în care se schimbă ora, verificați din nou ora plecării cu o zi înainte."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "În ce fus orar este Ciprul?",
+          "a": "În fusul orar al Europei de Est: UTC+2 iarna și UTC+3 vara (EEST). Toată insula, nordul și sudul, are aceeași oră."
+        },
+        {
+          "q": "Se schimbă ora în Cipru?",
+          "a": "Da, odată cu restul UE: înainte în ultima duminică din martie și înapoi în ultima duminică din octombrie. În 2027 asta înseamnă 28 martie și 31 octombrie."
+        },
+        {
+          "q": "Care e diferența de oră dintre Cipru și Moscova?",
+          "a": "Iarna Ciprul este cu o oră în urma Moscovei; vara ora este aceeași, pentru că Moscova nu schimbă ora."
+        },
+        {
+          "q": "Are Ciprul aceeași oră ca Israelul?",
+          "a": "Aproape mereu. Doar primăvara, când Israelul schimbă ora cu două zile mai devreme, Israelul este cu o oră înainte în acele două zile."
+        },
+        {
+          "q": "Are nordul Ciprului altă oră?",
+          "a": "Nu. Nordul a avut ora Turciei timp de un an, din 2016, dar din toamna lui 2017 are aceeași oră ca sudul."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Heure à Chypre",
+      "h1": "Heure à Chypre : fuseau horaire, changement d'heure et décalage horaire",
+      "seoTitle": "Heure à Chypre maintenant : fuseau, changement d'heure",
+      "desc": "L'heure qu'il est à Chypre, le fuseau horaire (UTC+2, l'été UTC+3), les changements d'heure de 2027 et le décalage avec la France, Israël, Londres et Moscou.",
+      "kicker": "UTC+2 en hiver, UTC+3 en été, la même heure sur toute l'île",
+      "lead": "Chypre vit à l'heure d'Europe de l'Est, comme la Grèce : deux heures d'avance sur Londres en hiver et trois heures d'avance sur UTC en été. On change d'heure les mêmes dimanches que dans le reste de l'Union européenne. Le nord de l'île a la même heure que le sud, il n'y a donc pas besoin de régler sa montre aux points de passage.",
+      "facts": [
+        {
+          "k": "Heure à Chypre maintenant",
+          "v": "{now}"
+        },
+        {
+          "k": "Fuseau horaire",
+          "v": "EET, UTC+2 (hiver) ; EEST, UTC+3 (été)"
+        },
+        {
+          "k": "Passage à l'heure d'été",
+          "v": "dimanche 28 mars 2027, 3 h → 4 h"
+        },
+        {
+          "k": "Passage à l'heure d'hiver",
+          "v": "dimanche 31 octobre 2027, 4 h → 3 h"
+        },
+        {
+          "k": "Même heure que",
+          "v": "Grèce, Roumanie, Bulgarie, Ukraine, Finlande"
+        },
+        {
+          "k": "Nom du fuseau",
+          "v": "Asia/Nicosia (nord : Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Un fuseau, deux noms",
+          "p": [
+            "Chypre utilise l'heure d'Europe de l'Est : UTC+2 de fin octobre à fin mars, et l'heure d'été d'Europe de l'Est, UTC+3, le reste de l'année. Les téléphones, les ordinateurs portables et les horloges des voitures changent tout seuls.",
+            "En 2016, le nord de l'île a suivi la Turquie et est resté à l'heure d'été toute l'année : pendant un an, les deux moitiés de Nicosie ont eu une heure d'écart. À l'automne 2017, le nord est revenu à la même heure que le sud, et c'est resté ainsi depuis. Les bases de données des fuseaux horaires listent encore le nord à part, sous le nom Asia/Famagusta, mais ses horloges affichent la même heure qu'Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Quand change-t-on d'heure",
+          "p": [
+            "Comme le reste de l'UE, Chypre avance les horloges d'une heure à 3 h le dernier dimanche de mars et les recule d'une heure à 4 h le dernier dimanche d'octobre. En 2027, ce sera le 28 mars et le 31 octobre ; en 2028, le 26 mars et le 29 octobre. L'UE a discuté de la fin du changement d'heure en 2018 et 2019, mais aucune décision n'a été prise, donc il continue."
+          ]
+        },
+        {
+          "h": "Lumière du jour",
+          "p": [
+            "À Nicosie, le jour le plus court, vers le 21 décembre, compte environ 9 h 50 de jour : le soleil se lève vers 6 h 50 et se couche vers 16 h 40. Le plus long, vers le 21 juin, compte environ 14 h 30 de jour : lever vers 5 h 30, coucher vers 20 h 05. Sur la côte, les horaires varient de quelques minutes ; à Paphos, plus à l'ouest, le soleil se lève et se couche environ 4 minutes plus tard qu'à Nicosie.",
+            "Le changement d'heure de mars fait passer le coucher du soleil d'environ 18 h à environ 19 h en une nuit, et celui d'octobre d'environ 18 h à environ 17 h. Pensez-y pour organiser vos promenades au coucher du soleil et vos sorties en bateau."
+          ]
+        }
+      ],
+      "itemsH": "Le décalage avec chez vous",
+      "itemsP": "Combien d'heures d'avance ou de retard Chypre a sur vous, en hiver et en été.",
+      "items": {
+        "moscow": {
+          "k": "Moscou, Minsk, Istanbul : une heure de retard en hiver, même heure en été",
+          "p": [
+            "La Russie, la Biélorussie et la Turquie restent à UTC+3 toute l'année et ne changent pas d'heure. De fin octobre à fin mars, Chypre a une heure de retard sur elles ; de fin mars à fin octobre, les horloges affichent la même heure."
+          ],
+          "chips": [
+            "Hiver −1 h",
+            "Été 0"
+          ],
+          "n": "Moscou, Minsk, Istanbul"
+        },
+        "israel": {
+          "k": "Israël : la même heure presque toute l'année",
+          "p": [
+            "Israël est à UTC+2 en hiver et à UTC+3 en été, comme Chypre. Seul le changement de printemps diffère : Israël change d'heure le vendredi qui précède le dernier dimanche de mars, donc pendant deux jours, les 26 et 27 mars 2027, Israël a une heure d'avance. En automne, les deux changent le même dimanche."
+          ],
+          "chips": [
+            "Même heure",
+            "26–27 mars 2027 : −1 h"
+          ],
+          "n": "Israël"
+        },
+        "uk": {
+          "k": "Royaume-Uni, Irlande, Portugal : Chypre a 2 heures d'avance",
+          "p": [
+            "Le Royaume-Uni, l'Irlande et le Portugal changent d'heure les mêmes jours que Chypre, donc l'écart reste de deux heures toute l'année : midi à Londres, c'est 14 h à Limassol."
+          ],
+          "chips": [
+            "+2 h toute l'année"
+          ],
+          "n": "Royaume-Uni, Irlande, Portugal"
+        },
+        "central-europe": {
+          "k": "France, Allemagne, Pologne, Suède, Hongrie : Chypre a 1 heure d'avance",
+          "p": [
+            "L'heure d'Europe centrale a une heure de retard sur Chypre en hiver comme en été, car on change d'heure les mêmes jours : midi à Paris, Berlin, Varsovie, Stockholm ou Budapest, c'est 13 h à Chypre."
+          ],
+          "chips": [
+            "+1 h toute l'année"
+          ],
+          "n": "Europe centrale"
+        },
+        "same": {
+          "k": "Grèce, Roumanie, Bulgarie, Ukraine, Finlande, pays baltes : la même heure",
+          "p": [
+            "Ces pays sont à l'heure d'Europe de l'Est comme Chypre et changent d'heure les mêmes dimanches : il n'y a donc aucun décalage, quelle que soit la saison."
+          ],
+          "chips": [
+            "Même heure toute l'année"
+          ],
+          "n": "Grèce, Roumanie, Ukraine, Finlande"
+        },
+        "gulf": {
+          "k": "Dubaï et Abou Dabi : Chypre a 2 heures de retard en hiver, 1 en été",
+          "p": [
+            "Les Émirats arabes unis restent à UTC+4 toute l'année. En hiver, Chypre a deux heures de retard, et en été une heure."
+          ],
+          "chips": [
+            "Hiver −2 h",
+            "Été −1 h"
+          ],
+          "n": "Dubaï et Abou Dabi"
+        }
+      },
+      "table": {
+        "h": "Décalage horaire par pays",
+        "note": "Nombre d'heures à ajouter à votre heure locale pour obtenir l'heure à Chypre. Vérifié avec la base de données officielle des fuseaux horaires en décembre 2026.",
+        "cols": [
+          "Où vous êtes",
+          "Hiver (fin oct.–fin mars)",
+          "Été (fin mars–fin oct.)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Billets et horaires",
+          "p": [
+            "Les billets d'avion, les horaires de bus et les heures d'ouverture à Chypre sont toujours en heure locale. Votre téléphone passe à l'heure de Chypre dès qu'il trouve un réseau local. Si vous prenez l'avion la nuit du changement d'heure, revérifiez l'heure de départ la veille."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Quel est le fuseau horaire de Chypre ?",
+          "a": "L'heure d'Europe de l'Est : UTC+2 en hiver et UTC+3 en été (EEST). Toute l'île, nord et sud, a la même heure."
+        },
+        {
+          "q": "Chypre change-t-elle d'heure ?",
+          "a": "Oui, avec le reste de l'UE : on avance d'une heure le dernier dimanche de mars et on recule d'une heure le dernier dimanche d'octobre. En 2027, ce sera le 28 mars et le 31 octobre."
+        },
+        {
+          "q": "Quel est le décalage horaire entre Chypre et Moscou ?",
+          "a": "En hiver, Chypre a une heure de retard sur Moscou ; en été, c'est la même heure, car Moscou ne change pas d'heure."
+        },
+        {
+          "q": "Chypre a-t-elle la même heure qu'Israël ?",
+          "a": "Presque toujours. Seulement au printemps, quand Israël change d'heure deux jours plus tôt, Israël a une heure d'avance pendant ces deux jours."
+        },
+        {
+          "q": "Le nord de Chypre a-t-il une autre heure ?",
+          "a": "Non. Le nord a gardé l'heure turque pendant un an à partir de 2016, mais depuis l'automne 2017 il a la même heure que le sud."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Idő Cipruson",
+      "h1": "Idő Cipruson: időzóna, óraátállítás és időeltolódás",
+      "seoTitle": "Hány óra van Cipruson? Időzóna, óraátállítás, eltérés",
+      "desc": "Hány óra van most Cipruson, mi az időzóna (UTC+2, nyáron UTC+3), mikor állítják át az órát 2027-ben, és mennyi az eltérés Magyarországhoz és Izraelhez képest.",
+      "kicker": "Télen UTC+2, nyáron UTC+3, az egész szigeten ugyanaz",
+      "lead": "Ciprus a kelet-európai időt használja, mint Görögország: télen két órával jár London előtt, nyáron három órával az UTC előtt. Az órákat ugyanazokon a vasárnapokon állítják át, mint az Európai Unió többi részén. A sziget északi részén ugyanannyi az idő, mint a délin, így az átkelőknél nem kell átállítani az órát.",
+      "facts": [
+        {
+          "k": "Idő Cipruson most",
+          "v": "{now}"
+        },
+        {
+          "k": "Időzóna",
+          "v": "EET, UTC+2 (tél); EEST, UTC+3 (nyár)"
+        },
+        {
+          "k": "Óra előre",
+          "v": "2027. március 28., vasárnap, 03:00 → 04:00"
+        },
+        {
+          "k": "Óra vissza",
+          "v": "2027. október 31., vasárnap, 04:00 → 03:00"
+        },
+        {
+          "k": "Azonos idő",
+          "v": "Görögország, Románia, Bulgária, Ukrajna, Finnország"
+        },
+        {
+          "k": "Az időzóna neve",
+          "v": "Asia/Nicosia (észak: Asia/Famagusta)"
+        }
+      ],
+      "body": [
+        {
+          "h": "Egy időzóna, két név",
+          "p": [
+            "Ciprus a kelet-európai időt használja: október végétől március végéig UTC+2, az év többi részében pedig a kelet-európai nyári időt, UTC+3. A telefonok, laptopok és autóórák maguktól átállnak.",
+            "2016-ban a sziget északi része Törökországot követve egész évben nyári időn maradt, így egy évig Nicosia két fele között egy óra volt a különbség. 2017 őszén az északi rész visszaállt a délivel azonos időre, és azóta is így maradt. Az időzóna-adatbázisok az északi részt még mindig külön tartják nyilván, Asia/Famagusta néven, de az órák ott ugyanazt az időt mutatják, mint az Asia/Nicosia."
+          ]
+        },
+        {
+          "h": "Mikor állítják át az órát",
+          "p": [
+            "Ahogy az EU többi részén, Cipruson is március utolsó vasárnapján 03:00-kor egy órával előre, október utolsó vasárnapján 04:00-kor pedig egy órával vissza állítják az órát. 2027-ben ez március 28. és október 31., 2028-ban március 26. és október 29. Az EU 2018-ban és 2019-ben tárgyalt az óraátállítás megszüntetéséről, de döntés nem született, így az átállítás folytatódik."
+          ]
+        },
+        {
+          "h": "Napfény",
+          "p": [
+            "Nicosiában a legrövidebb napon, december 21. körül, nagyjából 9 óra 50 percig van világos: a nap 06:50 körül kel és 16:40 körül nyugszik. A leghosszabb napon, június 21. körül, nagyjából 14 és fél óráig: napkelte 05:30 körül, napnyugta 20:05 körül. A tengerparton néhány perccel eltérnek az időpontok; a nyugatabbra fekvő Páfoszban a nap körülbelül 4 perccel később kel és nyugszik, mint Nicosiában.",
+            "A márciusi óraátállítás egyetlen éjszaka alatt nagyjából 18:00-ról 19:00-ra tolja a napnyugtát, októberben pedig nagyjából 18:00-ról vissza 17:00-ra. Ezt érdemes figyelembe venni, amikor naplementés sétát vagy hajókirándulást tervez."
+          ]
+        }
+      ],
+      "itemsH": "Eltérés az otthoni időtől",
+      "itemsP": "Hány órával jár előrébb vagy hátrébb Ciprus az Ön idejéhez képest, télen és nyáron.",
+      "items": {
+        "moscow": {
+          "k": "Moszkva, Minszk, Isztambul: télen 1 órával hátrébb, nyáron ugyanannyi",
+          "p": [
+            "Oroszország, Fehéroroszország és Törökország egész évben UTC+3-at használ, és nem állítja át az órát. Október végétől március végéig Ciprus egy órával hátrébb jár náluk; március végétől október végéig az órák ugyanazt mutatják."
+          ],
+          "chips": [
+            "Tél −1 óra",
+            "Nyár 0"
+          ],
+          "n": "Moszkva, Minszk, Isztambul"
+        },
+        "israel": {
+          "k": "Izrael: szinte egész évben azonos idő",
+          "p": [
+            "Izraelben télen UTC+2, nyáron UTC+3 van, mint Cipruson. Csak a tavaszi átállítás más: Izrael a március utolsó vasárnapja előtti pénteken állítja át az órát, így két napig, 2027. március 26-án és 27-én Izrael egy órával előrébb jár. Ősszel mindkét ország ugyanazon a vasárnapon állít át."
+          ],
+          "chips": [
+            "Azonos idő",
+            "2027. március 26–27.: −1 óra"
+          ],
+          "n": "Izrael"
+        },
+        "uk": {
+          "k": "Egyesült Királyság, Írország, Portugália: Ciprus 2 órával előrébb jár",
+          "p": [
+            "Az Egyesült Királyság, Írország és Portugália ugyanazokon a napokon állítja át az órát, mint Ciprus, így a különbség egész évben két óra: a londoni 12:00 Limassolban 14:00."
+          ],
+          "chips": [
+            "+2 óra egész évben"
+          ],
+          "n": "Egyesült Királyság, Írország, Portugália"
+        },
+        "central-europe": {
+          "k": "Magyarország, Németország, Franciaország, Lengyelország, Svédország: Ciprus 1 órával előrébb jár",
+          "p": [
+            "A közép-európai idő télen és nyáron is egy órával jár Ciprus mögött, mert az órákat ugyanazokon a napokon állítják át: a budapesti, berlini, párizsi, varsói vagy stockholmi 12:00 Cipruson 13:00."
+          ],
+          "chips": [
+            "+1 óra egész évben"
+          ],
+          "n": "Közép-Európa"
+        },
+        "same": {
+          "k": "Görögország, Románia, Bulgária, Ukrajna, Finnország, balti államok: azonos idő",
+          "p": [
+            "Ezek az országok Ciprushoz hasonlóan a kelet-európai időt használják, és ugyanazokon a vasárnapokon állítják át az órát, így az év egyetlen szakában sincs eltérés."
+          ],
+          "chips": [
+            "Egész évben azonos idő"
+          ],
+          "n": "Görögország, Románia, Ukrajna, Finnország"
+        },
+        "gulf": {
+          "k": "Dubaj és Abu-Dzabi: Ciprus télen 2, nyáron 1 órával hátrébb jár",
+          "p": [
+            "Az Egyesült Arab Emírségek egész évben UTC+4-et használ. Télen Ciprus két órával, nyáron egy órával jár hátrébb."
+          ],
+          "chips": [
+            "Tél −2 óra",
+            "Nyár −1 óra"
+          ],
+          "n": "Dubaj és Abu-Dzabi"
+        }
+      },
+      "table": {
+        "h": "Időeltolódás országonként",
+        "note": "Hány órát kell hozzáadni a helyi időhöz, hogy megkapja a ciprusi időt. 2026 decemberében ellenőrizve a hivatalos időzóna-adatbázissal.",
+        "cols": [
+          "Ahol Ön van",
+          "Tél (okt. vége–márc. vége)",
+          "Nyár (márc. vége–okt. vége)"
+        ],
+        "rows": {
+          "moscow": [
+            "−1",
+            "0"
+          ],
+          "israel": [
+            "0",
+            "0"
+          ],
+          "uk": [
+            "+2",
+            "+2"
+          ],
+          "central-europe": [
+            "+1",
+            "+1"
+          ],
+          "same": [
+            "0",
+            "0"
+          ],
+          "gulf": [
+            "−2",
+            "−1"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Jegyek és menetrendek",
+          "p": [
+            "A repülőjegyeken, a buszmenetrendekben és a nyitvatartásoknál Cipruson mindig helyi idő szerepel. A telefon átáll a ciprusi időre, amint helyi hálózatot talál. Ha az óraátállítás éjszakáján repül, előző nap ellenőrizze újra az indulási időt."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Melyik időzónában van Ciprus?",
+          "a": "A kelet-európai időzónában: télen UTC+2, nyáron UTC+3 (EEST). Az egész szigeten, északon és délen is ugyanannyi az idő."
+        },
+        {
+          "q": "Van óraátállítás Cipruson?",
+          "a": "Igen, az EU többi részével együtt: március utolsó vasárnapján előre, október utolsó vasárnapján vissza. 2027-ben ez március 28. és október 31."
+        },
+        {
+          "q": "Mennyi az időeltolódás Ciprus és Moszkva között?",
+          "a": "Télen Ciprus egy órával hátrébb jár Moszkvánál; nyáron ugyanannyi az idő, mert Moszkvában nem állítják át az órát."
+        },
+        {
+          "q": "Ugyanannyi az idő Cipruson, mint Izraelben?",
+          "a": "Szinte mindig. Csak tavasszal, amikor Izrael két nappal korábban állítja át az órát, jár Izrael erre a két napra egy órával előrébb."
+        },
+        {
+          "q": "Más az idő Észak-Cipruson?",
+          "a": "Nem. Az északi rész 2016-tól egy évig török időt használt, de 2017 ősze óta ugyanannyi ott az idő, mint délen."
+        }
+      ]
+    }
+  }
+}

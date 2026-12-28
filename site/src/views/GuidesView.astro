@@ -63,7 +63,7 @@ const others = GUIDES.filter((q) => q !== g);
       <article class="card pad prose">{x.body.map((b, i) => <><GuideBlock b={b} /><Figs figs={g.figs} after={i} captions={x.figs} credit={u.figBy} /></>)}</article>
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.inShort}</h2>
-        <dl>{x.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v}</dd></div>)}</dl>
+        <dl>{x.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v === "{now}" ? <time class="now" data-tz="Asia/Nicosia" data-loc={LI[lang].locale}>—</time> : f.v}</dd></div>)}</dl>
         <p class="meta">{u.checked(day(g.checked))}</p>
       </aside>
     </div>
@@ -145,6 +145,14 @@ const others = GUIDES.filter((q) => q !== g);
   </section>}
   <Explore lang={lang} here="guides" place={g?.place} />
 </Base>
+<script>
+  // A fact whose value is "{now}" shows the time in Cyprus now, as a live clock (the time guide).
+  for (const el of document.querySelectorAll<HTMLElement>("time.now")) {
+    const f = new Intl.DateTimeFormat(el.dataset.loc, { timeZone: el.dataset.tz, hour: "2-digit", minute: "2-digit", weekday: "long", day: "numeric", month: "long" });
+    const tick = () => { el.textContent = f.format(new Date()); };
+    tick(); setInterval(tick, 15000);
+  }
+</script>
 <style>
   .bk { align-items: start }
   .facts { display: flex; flex-direction: column; gap: 12px; position: sticky; top: calc(var(--hdr) + 8px) }

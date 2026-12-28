@@ -1,0 +1,3295 @@
+{
+  "slug": "cyprus-with-kids",
+  "section": "places",
+  "tone": "sea",
+  "art": [
+    "waves",
+    "slide",
+    "pool",
+    "umbrella"
+  ],
+  "cover": [
+    "waterparks",
+    "waterparks",
+    "waterworld-ayia-napa"
+  ],
+  "items": [
+    {
+      "id": "coral-bay",
+      "name": "Coral Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "paphos/coral-bay"
+      }
+    },
+    {
+      "id": "fig-tree-bay",
+      "name": "Fig Tree Bay",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/fig-tree-bay"
+      }
+    },
+    {
+      "id": "ladys-mile",
+      "name": "Lady's Mile",
+      "ref": {
+        "kind": "beach",
+        "path": "limassol/ladys-mile-beach"
+      }
+    },
+    {
+      "id": "aphrodite-waterpark",
+      "name": "Paphos Aphrodite Waterpark",
+      "ref": {
+        "kind": "place",
+        "path": "paphos-aphrodite-waterpark"
+      }
+    },
+    {
+      "id": "fasouri",
+      "name": "Fasouri Watermania",
+      "ref": {
+        "kind": "park",
+        "path": "fasouri-watermania"
+      }
+    },
+    {
+      "id": "waterworld",
+      "name": "WaterWorld",
+      "ref": {
+        "kind": "park",
+        "path": "waterworld-ayia-napa"
+      }
+    },
+    {
+      "id": "pafos-zoo",
+      "name": "Pafos Zoo",
+      "lat": 34.89285,
+      "lng": 32.34185,
+      "site": "https://www.pafoszoo.com/",
+      "art": "pines"
+    },
+    {
+      "id": "limassol-zoo",
+      "name": "Limassol Zoo",
+      "lat": 34.68313,
+      "lng": 33.05577,
+      "site": "https://www.limassol.org.cy/en/limassool-zoo",
+      "art": "pines"
+    },
+    {
+      "id": "camel-park",
+      "name": "Camel Park",
+      "ref": {
+        "kind": "place",
+        "path": "camel-park-mazotos"
+      }
+    },
+    {
+      "id": "aquarium",
+      "name": "Ocean Aquarium",
+      "ref": {
+        "kind": "place",
+        "path": "ocean-aquarium-protaras"
+      }
+    },
+    {
+      "id": "tombs-of-the-kings",
+      "name": "Tombs of the Kings",
+      "ref": {
+        "kind": "place",
+        "path": "tombs-of-the-kings"
+      }
+    },
+    {
+      "id": "tala-cats",
+      "name": "Tala Cat Park",
+      "ref": {
+        "kind": "place",
+        "path": "tala-cat-park"
+      }
+    },
+    {
+      "id": "railway-museum",
+      "name": "Cyprus Railway Museum",
+      "ref": {
+        "kind": "place",
+        "path": "cyprus-railway-museum"
+      }
+    },
+    {
+      "id": "olympus",
+      "name": "Mount Olympus",
+      "ref": {
+        "kind": "place",
+        "path": "mount-olympus-troodos"
+      }
+    }
+  ],
+  "posts": [],
+  "links": [
+    {
+      "kind": "hotel",
+      "path": "olympic-lagoon-ayia-napa"
+    },
+    {
+      "kind": "hotel",
+      "path": "leonardo-laura-beach-splash"
+    },
+    {
+      "kind": "hotel",
+      "path": "athena-beach-paphos"
+    },
+    {
+      "kind": "hotel",
+      "path": "grecian-park"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Pafos Zoo: opening times",
+      "url": "https://www.pafoszoo.com/times",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Zoo: shows and animal encounters",
+      "url": "https://www.pafoszoo.com/animal-interactions",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Limassol Municipality: Limassol Zoo, hours and tickets",
+      "url": "https://www.limassol.org.cy/en/limassool-zoo",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Camel Park: tickets",
+      "url": "https://camel-park.com/tickets/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Camel Park: opening hours",
+      "url": "https://camel-park.com/opening-hours/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Ocean Aquarium Protaras: opening hours",
+      "url": "https://www.protarasaquarium.com/opening-hours/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "WaterWorld: 2026 and 2027 opening hours",
+      "url": "https://waterworldwaterpark.com/2026-opening-hours/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Fasouri Watermania: information",
+      "url": "https://www.fasouriwaterpark.com/en/information",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Department of Antiquities: sites, museums and tickets",
+      "url": "http://www.culture.gov.cy/dmculture/da/da.nsf/DMLmuseums_en/DMLmuseums_en?OpenDocument",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Antiquities (Fees) Regulations 2022 (in Greek)",
+      "url": "https://www.parliament.cy/images/media/redirectfile/23.03.059.007-2022.pdf",
+      "date": "2022"
+    },
+    {
+      "kind": "official",
+      "name": "Your Europe: road rules in Cyprus, child seats",
+      "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/cyprus/index_en.htm",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: police call on parents to keep children safe in cars",
+      "url": "https://cyprus-mail.com/2022/10/27/POLICE-CALL-ON-PARENTS-TO-ENSURE-CHILDRENS-SAFETY-IN-VEHICLES/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "official",
+      "name": "Cyprus public transport: tickets and fares",
+      "url": "https://publictransport.com.cy/cms/page/cash-tickets",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: tickets",
+      "url": "https://pafosbuses.com/tickets",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Cyprus Tourism Organisation: let's go to the beach (flags)",
+      "url": "https://www.visitcyprus.com/files/sun_and_sea/Cyprus_lets_go_to_the_beach_11_2015_EN.pdf",
+      "date": "2015-11"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: lifeguard shortages persist at beaches",
+      "url": "https://cyprus-mail.com/2026/06/20/lifeguard-shortages-persist-at-beaches",
+      "date": "2026-06-20"
+    },
+    {
+      "kind": "official",
+      "name": "European Commission: the EHIC in Cyprus",
+      "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/cyprus-european-health-insurance-card_en",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: children's A&E opens at Nicosia General",
+      "url": "https://cyprus-mail.com/2023/02/01/CHILDRENS-AE-AND-NEW-MAMMOGRAPHY-CENTRES-OPENED/",
+      "date": "2023-02-01"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Health Ministry heat advice",
+      "url": "https://cyprus-mail.com/2026/07/14/health-ministry-issues-heat-safety-advice-as-temperatures-soar",
+      "date": "2026-07-14"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: climate",
+      "url": "https://www.visitcyprus.com/en/discovercyprus/climate",
+      "date": "2026-12"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "Cyprus with children",
+      "h1": "Cyprus with children: beaches, water parks, animals and what to know",
+      "seoTitle": "Cyprus with kids: beaches, water parks, zoos, tips",
+      "desc": "Cyprus with children: shallow beaches, water parks, zoos and animal parks, sights kids enjoy, and the rules on car seats, buses, beach flags and health.",
+      "kicker": "Calm sandy beaches, three water parks, animals and practical rules",
+      "lead": "Cyprus is easy with children: short distances, warm sea from June to October, many sandy beaches with shallow water, and people who are kind to small guests. This guide gathers the places on our site that work best for families, from beaches and water parks to zoos and animal farms, and the rules worth knowing before you go: car seats, bus fares, beach flags and doctors.",
+      "facts": [
+        {
+          "k": "Warm sea",
+          "v": "About 21 °C in May, 28–30 °C in August"
+        },
+        {
+          "k": "Water parks",
+          "v": "Spring to October only"
+        },
+        {
+          "k": "Open in winter",
+          "v": "Zoos, Camel Park, aquarium, ancient sites"
+        },
+        {
+          "k": "Car seat",
+          "v": "Required under 150 cm"
+        },
+        {
+          "k": "Antiquities sites",
+          "v": "Free under 12 with an adult"
+        },
+        {
+          "k": "Emergency",
+          "v": "112 or 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Where to stay",
+          "p": [
+            "For small children the east and the west are easiest. Protaras and Ayia Napa have the most sandy, shallow bays with calm water, and big family hotels with clubs and slides. Around Paphos, Coral Bay and the town beaches of Geroskipou are shallow and sandy too, and the Paphos sights are close. Limassol suits families who want a town with a long promenade and Lady's Mile beach nearby. Larnaca is the closest to the main airport, with the town beach of Finikoudes and Mackenzie a short walk away."
+          ]
+        },
+        {
+          "h": "When to go",
+          "p": [
+            "May, June, September and October are the best months: the sea is warm enough and the days are not too hot. In July and August it is often above 33 °C on the coast, and the Ministry of Health advises keeping children out of the sun between 11:00 and 17:00. From November to March the sea is cool, but the zoos, animal parks and ancient sites are open, and in January and February there may be snow on Mount Olympus."
+          ]
+        }
+      ],
+      "itemsH": "Places children enjoy",
+      "itemsP": "Beaches first, then water parks, animals, sights and the mountains. Each links to its own page on our site, where there is one.",
+      "items": {
+        "coral-bay": {
+          "k": "Paphos. A sandy bay with shallow, calm water",
+          "p": [
+            "A wide crescent of sand north of Paphos with gently sloping water, lifeguards in season, sunbeds and cafés behind the beach."
+          ],
+          "chips": [
+            "Sand",
+            "Shallow",
+            "Lifeguards in season"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Clear shallow water and a small island",
+          "p": [
+            "The best-known bay in Protaras, with fine sand and water that stays shallow far out. It is busy in summer; go early."
+          ],
+          "chips": [
+            "Sand",
+            "Shallow",
+            "Busy in August"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. A long, quiet beach with room for everyone",
+          "p": [
+            "Several kilometres of grey sand south of Limassol port, with shallow water and space even in summer. Bring shade: there are few trees."
+          ],
+          "chips": [
+            "Sand",
+            "Shallow",
+            "Space"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Paphos, Geroskipou. Wave pool, lazy river, pirate ship",
+          "p": [
+            "The water park of the Paphos area, with fast slides for older children and a pirate ship with a splash area for the small ones. Open roughly from the end of March to October."
+          ],
+          "chips": [
+            "Summer only",
+            "All ages"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. A Polynesian-style water park",
+          "p": [
+            "The water park of the Limassol area, open since 1999, from May to early October and not every day. In 2026 it ran from 8 May to 11 October."
+          ],
+          "chips": [
+            "Summer only",
+            "Call before you go"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. A big water park named after Greek myths",
+          "p": [
+            "Slides and pools each named after a Greek myth, with sunbeds and parking in the ticket. The 2027 season starts on 26 March."
+          ],
+          "chips": [
+            "From 26 March 2027",
+            "Full day"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, near Agios Georgios. Birds, giraffes and a parrot show",
+          "p": [
+            "A large private zoo in the hills north of Paphos, open every day of the year from 09:00; it closes at 17:00 from November to March. A show with macaws and owls runs three times a day, and meeting the lemurs, giraffes or elephants costs extra, in cash.",
+            "The zoo does not publish its prices on its website; ask on +357 26 813 852."
+          ],
+          "chips": [
+            "Open all year",
+            "Shows"
+          ],
+          "n": "Pafos Zoo"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, in the Municipal Garden. A small town zoo",
+          "p": [
+            "A small zoo run by the city in the public garden on the seafront. Adults pay €5, children aged 5 to 15 €2, under 5 go in free, and a family of two adults and two children pays €12. It opens at 09:00 and closes between 16:00 in winter and 19:00 in summer."
+          ],
+          "chips": [
+            "Open all year",
+            "Cheap",
+            "In town"
+          ],
+          "n": "Limassol Zoo"
+        },
+        "camel-park": {
+          "k": "Mazotos, near Larnaca airport. Camels and a small animal park",
+          "p": [
+            "A family farm with about 60 camels and more than 100 other animals, from ostriches to alpacas and wallabies. Children can ride a camel. Entry is €8 for adults and €5 for children; open in winter from 09:00 to 17:00."
+          ],
+          "chips": [
+            "Open all year",
+            "Camel rides"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Fish, penguins and crocodiles in tropical gardens",
+          "p": [
+            "An aquarium park on the road into Protaras, with stingrays, piranhas, crocodiles and Humboldt penguins. From November to March it opens from 09:00 to 16:00; closed on 24, 25 and 31 December and 1 January."
+          ],
+          "chips": [
+            "Open all year",
+            "Rainy day"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Paphos. Underground tombs children can climb into",
+          "p": [
+            "Rock-cut tombs by the sea, with steps down into underground rooms and courtyards. Children like exploring them more than the mosaics. There is little shade, so go early or late in summer."
+          ],
+          "chips": [
+            "Free under 12",
+            "Little shade"
+          ]
+        },
+        "tala-cats": {
+          "k": "Near Paphos. Hundreds of cats in a sanctuary",
+          "p": [
+            "A cat sanctuary by the monastery of Agios Neophytos, run by volunteers and donations. Children can stroke the friendly ones."
+          ],
+          "chips": [
+            "Donations",
+            "Animals"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. An old station with a short track",
+          "p": [
+            "The western terminus of the island's old narrow-gauge railway, restored with about 100 m of track and old wagons. Free to enter; a good stop on the way to the mountains."
+          ],
+          "chips": [
+            "Free",
+            "Small"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Snow in winter, forest trails in summer",
+          "p": [
+            "The highest point of Cyprus. In January and February, in years with snow, a small ski area opens and families come to sledge. The rest of the year easy trails cross the pine forest, and it is much cooler than the coast."
+          ],
+          "chips": [
+            "Snow in winter",
+            "Cool in summer"
+          ]
+        }
+      },
+      "table": {
+        "h": "Season and price at a glance",
+        "note": "As far as we could confirm by the end of December 2026. Ask the place before you go.",
+        "cols": [
+          "Place",
+          "Season",
+          "Children"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "About end of March–October",
+            "See the park's site"
+          ],
+          "fasouri": [
+            "May–early October",
+            "Not published"
+          ],
+          "waterworld": [
+            "From 26 March 2027",
+            "See the park's site"
+          ],
+          "pafos-zoo": [
+            "All year",
+            "Not published"
+          ],
+          "limassol-zoo": [
+            "All year",
+            "€2 (5–15), under 5 free"
+          ],
+          "camel-park": [
+            "All year",
+            "€5"
+          ],
+          "aquarium": [
+            "All year",
+            "See the aquarium's site"
+          ],
+          "tombs-of-the-kings": [
+            "All year",
+            "Free under 12"
+          ],
+          "railway-museum": [
+            "All year",
+            "Free"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Car seats",
+          "p": [
+            "Children shorter than 150 cm must ride in a seat that suits them: a child seat up to 135 cm and a booster from 135 to 150 cm, the police say. Children under 5 may not sit in the front, and the police advise keeping all under-16s in the back; if a child does sit in front in a rear-facing seat, the airbag must be off. Rental companies rent seats as an extra; book them with the car and check them yourself."
+          ]
+        },
+        {
+          "h": "Buses and tickets",
+          "p": [
+            "On the buses of Nicosia and Larnaca children under 6 ride free and those aged 6 to 18 pay half, with an ID. In Paphos children up to 5 ride free and pay half up to 12. At the sites and museums of the Department of Antiquities children under 12 with an adult go in free."
+          ]
+        },
+        {
+          "h": "At the beach",
+          "p": [
+            "Lifeguards work on organised beaches from spring to October, usually until 17:00 or 18:00, and in 2026 several towers stood empty for lack of staff. A red flag over a yellow one marks the guarded zone, yellow means take care, red means no swimming, and a purple flag means jellyfish. An orange windsock means no inflatables, because the wind can carry them out to sea."
+          ]
+        },
+        {
+          "h": "Doctors and pharmacies",
+          "p": [
+            "The emergency numbers are 112 and 199. The children's hospital of Cyprus is Archbishop Makarios III in Nicosia; its emergency department has worked from Nicosia General Hospital since 2023. With a European Health Insurance Card a visit to a public casualty department costs €10 and to a GP €3. Pharmacies on duty at night are listed every day by town in the Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Heat",
+          "p": [
+            "In summer keep children in the shade at midday, give them water often, use hats and sunscreen, and never leave a child in a parked car, even for a minute."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Which part of Cyprus is best with small children?",
+          "a": "Protaras and Ayia Napa have the most shallow sandy bays and family hotels; Coral Bay and Geroskipou near Paphos are good too."
+        },
+        {
+          "q": "Are the water parks in Cyprus open in winter?",
+          "a": "No. They open from spring: WaterWorld in Ayia Napa from 26 March 2027, the Paphos park from about the end of March, Fasouri in Limassol from May."
+        },
+        {
+          "q": "Do children need a car seat in Cyprus?",
+          "a": "Yes, children under 150 cm must use a child seat or a booster, and children under 5 may not sit in the front."
+        },
+        {
+          "q": "What can we do with children in Cyprus in winter?",
+          "a": "The Pafos and Limassol zoos, the Camel Park at Mazotos and the Protaras aquarium are open all year, the ancient sites too, and in January and February there may be snow on Mount Olympus."
+        },
+        {
+          "q": "Do children pay at museums and ancient sites?",
+          "a": "At the state sites and museums children under 12 with an adult go in free."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Κύπρος με παιδιά",
+      "h1": "Κύπρος με παιδιά: παραλίες, υδάτινα πάρκα, ζώα και τι να ξέρετε",
+      "seoTitle": "Κύπρος με παιδιά: παραλίες, υδάτινα πάρκα, ζωολογικοί",
+      "desc": "Κύπρος με παιδιά: ρηχές παραλίες, υδάτινα πάρκα, ζωολογικοί κήποι, αξιοθέατα για παιδιά και κανόνες για καθίσματα, λεωφορεία, σημαίες και γιατρούς.",
+      "kicker": "Ήρεμες αμμώδεις παραλίες, τρία υδάτινα πάρκα, ζώα και πρακτικοί κανόνες",
+      "lead": "Η Κύπρος είναι εύκολη με παιδιά: μικρές αποστάσεις, ζεστή θάλασσα από τον Ιούνιο ως τον Οκτώβριο, πολλές αμμώδεις παραλίες με ρηχά νερά και άνθρωποι φιλικοί με τους μικρούς επισκέπτες. Ο οδηγός αυτός συγκεντρώνει τα μέρη του ιστότοπού μας που ταιριάζουν καλύτερα σε οικογένειες, από παραλίες και υδάτινα πάρκα ως ζωολογικούς κήπους και φάρμες ζώων, και τους κανόνες που αξίζει να ξέρετε πριν ταξιδέψετε: παιδικά καθίσματα, εισιτήρια λεωφορείων, σημαίες στις παραλίες και γιατρούς.",
+      "facts": [
+        {
+          "k": "Ζεστή θάλασσα",
+          "v": "Περίπου 21 °C τον Μάιο, 28–30 °C τον Αύγουστο"
+        },
+        {
+          "k": "Υδάτινα πάρκα",
+          "v": "Μόνο από την άνοιξη ως τον Οκτώβριο"
+        },
+        {
+          "k": "Ανοιχτά τον χειμώνα",
+          "v": "Ζωολογικοί κήποι, Camel Park, ενυδρείο, αρχαιολογικοί χώροι"
+        },
+        {
+          "k": "Παιδικό κάθισμα",
+          "v": "Υποχρεωτικό κάτω από 150 εκ."
+        },
+        {
+          "k": "Αρχαιολογικοί χώροι",
+          "v": "Δωρεάν κάτω των 12 με ενήλικα"
+        },
+        {
+          "k": "Έκτακτη ανάγκη",
+          "v": "112 ή 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Πού να μείνετε",
+          "p": [
+            "Με μικρά παιδιά το πιο εύκολο είναι η ανατολή και η δύση. Ο Πρωταράς και η Αγία Νάπα έχουν τους περισσότερους αμμώδεις, ρηχούς κόλπους με ήρεμα νερά και μεγάλα οικογενειακά ξενοδοχεία με παιδικά κλαμπ και νεροτσουλήθρες. Γύρω από την Πάφο, το Κοράλ Μπέι και οι παραλίες της Γεροσκήπου είναι κι αυτές ρηχές και αμμώδεις, και τα αξιοθέατα της Πάφου είναι κοντά. Η Λεμεσός ταιριάζει σε οικογένειες που θέλουν πόλη με μεγάλο παραλιακό περίπατο και την παραλία Lady's Mile κοντά. Η Λάρνακα είναι η πιο κοντινή πόλη στο κεντρικό αεροδρόμιο, με την παραλία των Φοινικούδων και το Μακένζι λίγα λεπτά με τα πόδια."
+          ]
+        },
+        {
+          "h": "Πότε να πάτε",
+          "p": [
+            "Ο Μάιος, ο Ιούνιος, ο Σεπτέμβριος και ο Οκτώβριος είναι οι καλύτεροι μήνες: η θάλασσα είναι αρκετά ζεστή και οι μέρες όχι πολύ καυτές. Τον Ιούλιο και τον Αύγουστο η θερμοκρασία στην ακτή ξεπερνά συχνά τους 33 °C, και το Υπουργείο Υγείας συστήνει να μένουν τα παιδιά μακριά από τον ήλιο από τις 11:00 ως τις 17:00. Από τον Νοέμβριο ως τον Μάρτιο η θάλασσα είναι δροσερή, αλλά οι ζωολογικοί κήποι, τα πάρκα ζώων και οι αρχαιολογικοί χώροι είναι ανοιχτοί, και τον Ιανουάριο και τον Φεβρουάριο μπορεί να έχει χιόνι στον Όλυμπο."
+          ]
+        }
+      ],
+      "itemsH": "Μέρη που αρέσουν στα παιδιά",
+      "itemsP": "Πρώτα οι παραλίες, μετά τα υδάτινα πάρκα, τα ζώα, τα αξιοθέατα και τα βουνά. Κάθε μέρος παραπέμπει στη δική του σελίδα στον ιστότοπό μας, όπου υπάρχει.",
+      "items": {
+        "coral-bay": {
+          "k": "Πάφος. Αμμώδης κόλπος με ρηχά, ήρεμα νερά",
+          "p": [
+            "Ένα φαρδύ μισοφέγγαρο άμμου βόρεια της Πάφου, με νερό που βαθαίνει σιγά σιγά, ναυαγοσώστες την περίοδο, ξαπλώστρες και καφέ πίσω από την παραλία."
+          ],
+          "chips": [
+            "Άμμος",
+            "Ρηχά",
+            "Ναυαγοσώστες την περίοδο"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Πρωταράς. Καθαρά ρηχά νερά και ένα μικρό νησάκι",
+          "p": [
+            "Ο πιο γνωστός κόλπος του Πρωταρά, με ψιλή άμμο και νερό που μένει ρηχό μέχρι αρκετά μέσα. Το καλοκαίρι έχει πολύ κόσμο· πηγαίνετε νωρίς."
+          ],
+          "chips": [
+            "Άμμος",
+            "Ρηχά",
+            "Κόσμος τον Αύγουστο"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Λεμεσός. Μεγάλη, ήσυχη παραλία με χώρο για όλους",
+          "p": [
+            "Αρκετά χιλιόμετρα γκρίζας άμμου νότια του λιμανιού της Λεμεσού, με ρηχά νερά και χώρο ακόμη και το καλοκαίρι. Πάρτε μαζί σας ομπρέλα: δέντρα υπάρχουν λίγα."
+          ],
+          "chips": [
+            "Άμμος",
+            "Ρηχά",
+            "Χώρος"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Πάφος, Γεροσκήπου. Πισίνα με κύματα, ήρεμο ποτάμι, πειρατικό πλοίο",
+          "p": [
+            "Το υδάτινο πάρκο της περιοχής της Πάφου, με γρήγορες νεροτσουλήθρες για μεγαλύτερα παιδιά και πειρατικό πλοίο με χώρο παιχνιδιού στο νερό για τα μικρά. Ανοιχτό περίπου από τα τέλη Μαρτίου ως τον Οκτώβριο."
+          ],
+          "chips": [
+            "Μόνο το καλοκαίρι",
+            "Για όλες τις ηλικίες"
+          ]
+        },
+        "fasouri": {
+          "k": "Λεμεσός. Υδάτινο πάρκο σε πολυνησιακό στιλ",
+          "p": [
+            "Το υδάτινο πάρκο της περιοχής της Λεμεσού λειτουργεί από το 1999, από τον Μάιο ως τις αρχές Οκτωβρίου και όχι κάθε μέρα. Το 2026 ήταν ανοιχτό από τις 8 Μαΐου ως τις 11 Οκτωβρίου."
+          ],
+          "chips": [
+            "Μόνο το καλοκαίρι",
+            "Τηλεφωνήστε πριν πάτε"
+          ]
+        },
+        "waterworld": {
+          "k": "Αγία Νάπα. Μεγάλο υδάτινο πάρκο με θέμα τους ελληνικούς μύθους",
+          "p": [
+            "Νεροτσουλήθρες και πισίνες, η καθεμιά με το όνομα ενός ελληνικού μύθου, ενώ οι ξαπλώστρες και η στάθμευση περιλαμβάνονται στο εισιτήριο. Η περίοδος του 2027 αρχίζει στις 26 Μαρτίου."
+          ],
+          "chips": [
+            "Από 26 Μαρτίου 2027",
+            "Όλη μέρα"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Πέγεια, κοντά στον Άγιο Γεώργιο. Πουλιά, καμηλοπαρδάλεις και σόου με παπαγάλους",
+          "p": [
+            "Μεγάλος ιδιωτικός ζωολογικός κήπος στους λόφους βόρεια της Πάφου, ανοιχτός κάθε μέρα του χρόνου από τις 09:00· από τον Νοέμβριο ως τον Μάρτιο κλείνει στις 17:00. Ένα σόου με παπαγάλους αρά και κουκουβάγιες γίνεται τρεις φορές τη μέρα, και η γνωριμία με τους λεμούριους, τις καμηλοπαρδάλεις ή τους ελέφαντες κοστίζει επιπλέον, μόνο σε μετρητά.",
+            "Ο ζωολογικός κήπος δεν δημοσιεύει τις τιμές του στον ιστότοπό του· ρωτήστε στο +357 26 813 852."
+          ],
+          "chips": [
+            "Ανοιχτός όλο τον χρόνο",
+            "Σόου"
+          ],
+          "n": "Ζωολογικός Κήπος Πάφου"
+        },
+        "limassol-zoo": {
+          "k": "Λεμεσός, στον Δημοτικό Κήπο. Μικρός ζωολογικός κήπος της πόλης",
+          "p": [
+            "Μικρός ζωολογικός κήπος του δήμου στον δημόσιο κήπο δίπλα στη θάλασσα. Οι ενήλικες πληρώνουν 5 €, τα παιδιά από 5 ως 15 ετών 2 €, τα παιδιά κάτω των 5 μπαίνουν δωρεάν, και μια οικογένεια με δύο ενήλικες και δύο παιδιά πληρώνει 12 €. Ανοίγει στις 09:00 και κλείνει μεταξύ 16:00 τον χειμώνα και 19:00 το καλοκαίρι."
+          ],
+          "chips": [
+            "Ανοιχτός όλο τον χρόνο",
+            "Φθηνός",
+            "Μέσα στην πόλη"
+          ],
+          "n": "Ζωολογικός Κήπος Λεμεσού"
+        },
+        "camel-park": {
+          "k": "Μαζωτός, κοντά στο αεροδρόμιο της Λάρνακας. Καμήλες και μικρό πάρκο ζώων",
+          "p": [
+            "Οικογενειακή φάρμα με περίπου 60 καμήλες και πάνω από 100 άλλα ζώα, από στρουθοκαμήλους ως αλπάκα και γουαλάμπι. Τα παιδιά μπορούν να κάνουν βόλτα με καμήλα. Η είσοδος κοστίζει 8 € για ενήλικες και 5 € για παιδιά· τον χειμώνα είναι ανοιχτό από τις 09:00 ως τις 17:00."
+          ],
+          "chips": [
+            "Ανοιχτό όλο τον χρόνο",
+            "Βόλτες με καμήλα"
+          ]
+        },
+        "aquarium": {
+          "k": "Πρωταράς. Ψάρια, πιγκουίνοι και κροκόδειλοι σε τροπικούς κήπους",
+          "p": [
+            "Πάρκο-ενυδρείο στον δρόμο προς τον Πρωταρά, με σαλάχια, πιράνχας, κροκόδειλους και πιγκουίνους Χούμπολτ. Από τον Νοέμβριο ως τον Μάρτιο είναι ανοιχτό από τις 09:00 ως τις 16:00· κλειστό στις 24, 25 και 31 Δεκεμβρίου και την 1η Ιανουαρίου."
+          ],
+          "chips": [
+            "Ανοιχτό όλο τον χρόνο",
+            "Για μέρα με βροχή"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Πάφος. Υπόγειοι τάφοι όπου τα παιδιά μπορούν να κατέβουν",
+          "p": [
+            "Λαξευτοί τάφοι δίπλα στη θάλασσα, με σκαλιά που κατεβαίνουν σε υπόγειους θαλάμους και αυλές. Στα παιδιά αρέσει να τους εξερευνούν περισσότερο από τα ψηφιδωτά. Σκιά υπάρχει λίγη, γι' αυτό το καλοκαίρι πηγαίνετε νωρίς ή αργά."
+          ],
+          "chips": [
+            "Δωρεάν κάτω των 12",
+            "Λίγη σκιά"
+          ]
+        },
+        "tala-cats": {
+          "k": "Κοντά στην Πάφο. Εκατοντάδες γάτες σε καταφύγιο",
+          "p": [
+            "Καταφύγιο γατών δίπλα στη μονή του Αγίου Νεοφύτου, που λειτουργεί με εθελοντές και δωρεές. Τα παιδιά μπορούν να χαϊδέψουν τις φιλικές γάτες."
+          ],
+          "chips": [
+            "Δωρεές",
+            "Ζώα"
+          ]
+        },
+        "railway-museum": {
+          "k": "Ευρύχου, Τρόοδος. Παλιός σταθμός με μικρό κομμάτι γραμμής",
+          "p": [
+            "Ο δυτικός τερματικός σταθμός του παλιού στενού σιδηροδρόμου του νησιού, αναπαλαιωμένος, με περίπου 100 μ. γραμμής και παλιά βαγόνια. Η είσοδος είναι δωρεάν· καλή στάση στον δρόμο για τα βουνά."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Μικρό"
+          ]
+        },
+        "olympus": {
+          "k": "Τρόοδος. Χιόνι τον χειμώνα, μονοπάτια στο δάσος το καλοκαίρι",
+          "p": [
+            "Το ψηλότερο σημείο της Κύπρου. Τον Ιανουάριο και τον Φεβρουάριο, τις χρονιές με χιόνι, λειτουργεί ένα μικρό χιονοδρομικό και οι οικογένειες έρχονται για έλκηθρο. Τον υπόλοιπο χρόνο εύκολα μονοπάτια διασχίζουν το πευκοδάσος, και κάνει πολύ πιο δροσιά από ό,τι στην ακτή."
+          ],
+          "chips": [
+            "Χιόνι τον χειμώνα",
+            "Δροσιά το καλοκαίρι"
+          ]
+        }
+      },
+      "table": {
+        "h": "Περίοδος και τιμές με μια ματιά",
+        "note": "Όσο μπορέσαμε να επιβεβαιώσουμε ως τα τέλη Δεκεμβρίου 2026. Ρωτήστε πριν πάτε.",
+        "cols": [
+          "Μέρος",
+          "Περίοδος",
+          "Παιδιά"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Περίπου τέλη Μαρτίου–Οκτώβριος",
+            "Δείτε τον ιστότοπο του πάρκου"
+          ],
+          "fasouri": [
+            "Μάιος–αρχές Οκτωβρίου",
+            "Δεν δημοσιεύονται"
+          ],
+          "waterworld": [
+            "Από 26 Μαρτίου 2027",
+            "Δείτε τον ιστότοπο του πάρκου"
+          ],
+          "pafos-zoo": [
+            "Όλο τον χρόνο",
+            "Δεν δημοσιεύονται"
+          ],
+          "limassol-zoo": [
+            "Όλο τον χρόνο",
+            "2 € (5–15), κάτω των 5 δωρεάν"
+          ],
+          "camel-park": [
+            "Όλο τον χρόνο",
+            "5 €"
+          ],
+          "aquarium": [
+            "Όλο τον χρόνο",
+            "Δείτε τον ιστότοπο του ενυδρείου"
+          ],
+          "tombs-of-the-kings": [
+            "Όλο τον χρόνο",
+            "Δωρεάν κάτω των 12"
+          ],
+          "railway-museum": [
+            "Όλο τον χρόνο",
+            "Δωρεάν"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Παιδικά καθίσματα",
+          "p": [
+            "Τα παιδιά κάτω από 150 εκ. πρέπει να ταξιδεύουν σε κάθισμα που τους ταιριάζει: παιδικό κάθισμα ως 135 εκ. και κάθισμα ανύψωσης από 135 ως 150 εκ., σύμφωνα με την Αστυνομία. Τα παιδιά κάτω των 5 δεν επιτρέπεται να κάθονται μπροστά, και η Αστυνομία συστήνει όλα τα παιδιά κάτω των 16 να κάθονται πίσω· αν ένα παιδί κάθεται μπροστά σε κάθισμα με φορά προς τα πίσω, ο αερόσακος πρέπει να είναι απενεργοποιημένος. Οι εταιρείες ενοικίασης δίνουν καθίσματα με επιπλέον χρέωση· κλείστε τα μαζί με το αυτοκίνητο και ελέγξτε τα μόνοι σας."
+          ]
+        },
+        {
+          "h": "Λεωφορεία και εισιτήρια",
+          "p": [
+            "Στα λεωφορεία της Λευκωσίας και της Λάρνακας τα παιδιά κάτω των 6 ταξιδεύουν δωρεάν και από 6 ως 18 πληρώνουν μισό εισιτήριο, με ταυτότητα. Στην Πάφο τα παιδιά ως 5 ετών ταξιδεύουν δωρεάν και ως 12 πληρώνουν μισό. Στους χώρους και τα μουσεία του Τμήματος Αρχαιοτήτων τα παιδιά κάτω των 12 με ενήλικα μπαίνουν δωρεάν."
+          ]
+        },
+        {
+          "h": "Στην παραλία",
+          "p": [
+            "Οι ναυαγοσώστες εργάζονται στις οργανωμένες παραλίες από την άνοιξη ως τον Οκτώβριο, συνήθως ως τις 17:00 ή τις 18:00, και το 2026 αρκετοί πύργοι έμειναν άδειοι λόγω έλλειψης προσωπικού. Κόκκινη σημαία πάνω από κίτρινη δείχνει τη φυλασσόμενη ζώνη, η κίτρινη σημαίνει προσοχή, η κόκκινη απαγόρευση κολύμβησης και η μωβ σημαία μέδουσες. Ο πορτοκαλί ανεμοδείκτης σημαίνει όχι φουσκωτά, γιατί ο αέρας μπορεί να τα παρασύρει στα ανοιχτά."
+          ]
+        },
+        {
+          "h": "Γιατροί και φαρμακεία",
+          "p": [
+            "Οι αριθμοί έκτακτης ανάγκης είναι 112 και 199. Το παιδιατρικό νοσοκομείο της Κύπρου είναι το Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄ στη Λευκωσία· το τμήμα επειγόντων του λειτουργεί από το 2023 στο Γενικό Νοσοκομείο Λευκωσίας. Με την Ευρωπαϊκή Κάρτα Ασφάλισης Ασθένειας μια επίσκεψη σε δημόσιο τμήμα επειγόντων κοστίζει 10 € και σε προσωπικό γιατρό 3 €. Τα νυχτερινά εφημερεύοντα φαρμακεία ανά πόλη δημοσιεύονται κάθε μέρα στην Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Ζέστη",
+          "p": [
+            "Το καλοκαίρι κρατήστε τα παιδιά στη σκιά το μεσημέρι, δίνετέ τους συχνά νερό, φοράτε καπέλα και αντηλιακό, και μην αφήνετε ποτέ παιδί σε σταθμευμένο αυτοκίνητο, ούτε για ένα λεπτό."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Ποιο μέρος της Κύπρου είναι καλύτερο για μικρά παιδιά;",
+          "a": "Ο Πρωταράς και η Αγία Νάπα έχουν τους περισσότερους ρηχούς αμμώδεις κόλπους και οικογενειακά ξενοδοχεία· καλά είναι επίσης το Κοράλ Μπέι και η Γεροσκήπου κοντά στην Πάφο."
+        },
+        {
+          "q": "Είναι ανοιχτά τα υδάτινα πάρκα της Κύπρου τον χειμώνα;",
+          "a": "Όχι. Ανοίγουν την άνοιξη: το WaterWorld στην Αγία Νάπα από τις 26 Μαρτίου 2027, το πάρκο της Πάφου περίπου από τα τέλη Μαρτίου, το Fasouri στη Λεμεσό από τον Μάιο."
+        },
+        {
+          "q": "Χρειάζονται τα παιδιά παιδικό κάθισμα στην Κύπρο;",
+          "a": "Ναι, τα παιδιά κάτω από 150 εκ. πρέπει να κάθονται σε παιδικό κάθισμα ή κάθισμα ανύψωσης, και τα παιδιά κάτω των 5 δεν επιτρέπεται να κάθονται μπροστά."
+        },
+        {
+          "q": "Τι μπορούμε να κάνουμε με παιδιά στην Κύπρο τον χειμώνα;",
+          "a": "Οι ζωολογικοί κήποι της Πάφου και της Λεμεσού, το Camel Park στον Μαζωτό και το ενυδρείο του Πρωταρά είναι ανοιχτά όλο τον χρόνο, όπως και οι αρχαιολογικοί χώροι, και τον Ιανουάριο και τον Φεβρουάριο μπορεί να έχει χιόνι στον Όλυμπο."
+        },
+        {
+          "q": "Πληρώνουν τα παιδιά στα μουσεία και στους αρχαιολογικούς χώρους;",
+          "a": "Στους κρατικούς χώρους και τα μουσεία τα παιδιά κάτω των 12 με ενήλικα μπαίνουν δωρεάν."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Кипр с детьми",
+      "h1": "Кипр с детьми: пляжи, аквапарки, животные и что нужно знать",
+      "seoTitle": "Кипр с детьми: пляжи, аквапарки, зоопарки, советы",
+      "desc": "Кипр с детьми: мелкие пляжи, аквапарки, зоопарки и парки с животными, места для детей и правила о креслах, автобусах, пляжных флагах и врачах.",
+      "kicker": "Спокойные песчаные пляжи, три аквапарка, животные и практические правила",
+      "lead": "С детьми на Кипре легко: расстояния короткие, море тёплое с июня по октябрь, много песчаных пляжей с мелкой водой, а люди приветливы к маленьким гостям. В этом путеводителе собраны места с нашего сайта, которые лучше всего подходят семьям, от пляжей и аквапарков до зоопарков и ферм с животными, и правила, которые стоит знать до поездки: детские кресла, проезд в автобусах, пляжные флаги и врачи.",
+      "facts": [
+        {
+          "k": "Тёплое море",
+          "v": "Около 21 °C в мае, 28–30 °C в августе"
+        },
+        {
+          "k": "Аквапарки",
+          "v": "Только с весны по октябрь"
+        },
+        {
+          "k": "Открыто зимой",
+          "v": "Зоопарки, Кэмел Парк, аквариум, античные памятники"
+        },
+        {
+          "k": "Детское кресло",
+          "v": "Обязательно при росте ниже 150 см"
+        },
+        {
+          "k": "Античные памятники",
+          "v": "Бесплатно до 12 лет со взрослым"
+        },
+        {
+          "k": "Экстренные службы",
+          "v": "112 или 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Где остановиться",
+          "p": [
+            "С маленькими детьми проще всего на востоке и на западе. В Протарасе и Айя-Напе больше всего песчаных мелких бухт со спокойной водой и большие семейные отели с детскими клубами и горками. Около Пафоса мелкие и песчаные пляжи тоже есть: Корал-Бэй и городские пляжи Героскипу, а достопримечательности Пафоса рядом. Лимассол подойдёт семьям, которым нужен город с длинной набережной и пляжем Леди-Майл неподалёку. Ларнака ближе всего к главному аэропорту, в ней городской пляж Финикудес, а до Маккензи недолго идти пешком."
+          ]
+        },
+        {
+          "h": "Когда ехать",
+          "p": [
+            "Лучшие месяцы — май, июнь, сентябрь и октябрь: море уже достаточно тёплое, а дни не слишком жаркие. В июле и августе на побережье часто выше 33 °C, и Министерство здравоохранения советует не выводить детей на солнце с 11:00 до 17:00. С ноября по март море прохладное, но зоопарки, парки с животными и античные памятники открыты, а в январе и феврале на горе Олимп может лежать снег."
+          ]
+        }
+      ],
+      "itemsH": "Места, которые нравятся детям",
+      "itemsP": "Сначала пляжи, потом аквапарки, животные, достопримечательности и горы. Каждое место ведёт на свою страницу на нашем сайте, если она есть.",
+      "items": {
+        "coral-bay": {
+          "k": "Пафос. Песчаная бухта с мелкой спокойной водой",
+          "p": [
+            "Широкий полумесяц песка к северу от Пафоса с пологим входом в воду, спасателями в сезон, лежаками и кафе за пляжем."
+          ],
+          "chips": [
+            "Песок",
+            "Мелко",
+            "Спасатели в сезон"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Протарас. Прозрачная мелкая вода и маленький остров",
+          "p": [
+            "Самая известная бухта Протараса: мелкий песок и вода, которая остаётся мелкой далеко от берега. Летом здесь многолюдно, приходите пораньше."
+          ],
+          "chips": [
+            "Песок",
+            "Мелко",
+            "Многолюдно в августе"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Лимассол. Длинный тихий пляж, где всем хватит места",
+          "p": [
+            "Несколько километров серого песка к югу от порта Лимассола, мелкая вода и простор даже летом. Возьмите с собой зонт: деревьев мало."
+          ],
+          "chips": [
+            "Песок",
+            "Мелко",
+            "Простор"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Пафос, Героскипу. Волновой бассейн, ленивая река, пиратский корабль",
+          "p": [
+            "Аквапарк в районе Пафоса: быстрые горки для детей постарше и пиратский корабль с водной игровой зоной для малышей. Открыт примерно с конца марта по октябрь."
+          ],
+          "chips": [
+            "Только летом",
+            "Для любого возраста"
+          ]
+        },
+        "fasouri": {
+          "k": "Лимассол. Аквапарк в полинезийском стиле",
+          "p": [
+            "Аквапарк в районе Лимассола работает с 1999 года, с мая до начала октября и не каждый день. В 2026 году он был открыт с 8 мая по 11 октября."
+          ],
+          "chips": [
+            "Только летом",
+            "Позвоните перед поездкой"
+          ]
+        },
+        "waterworld": {
+          "k": "Айя-Напа. Большой аквапарк на тему греческих мифов",
+          "p": [
+            "Каждая горка и каждый бассейн названы в честь греческого мифа, лежаки и парковка входят в билет. Сезон 2027 года начинается 26 марта."
+          ],
+          "chips": [
+            "С 26 марта 2027 года",
+            "На весь день"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Пейя, возле Агиос Георгиос. Птицы, жирафы и шоу попугаев",
+          "p": [
+            "Большой частный зоопарк на холмах к северу от Пафоса, открыт каждый день в году с 09:00; с ноября по март закрывается в 17:00. Шоу с ара и совами идёт три раза в день, а встреча с лемурами, жирафами или слонами оплачивается отдельно, наличными.",
+            "Цены зоопарк на сайте не публикует; уточняйте по телефону +357 26 813 852."
+          ],
+          "chips": [
+            "Открыт круглый год",
+            "Шоу"
+          ],
+          "n": "Зоопарк Пафоса"
+        },
+        "limassol-zoo": {
+          "k": "Лимассол, в Муниципальном саду. Небольшой городской зоопарк",
+          "p": [
+            "Небольшой городской зоопарк в общественном саду на набережной. Взрослые платят 5 €, дети от 5 до 15 лет — 2 €, до 5 лет вход бесплатный, семья из двух взрослых и двух детей платит 12 €. Открывается в 09:00, а закрывается в 16:00 зимой и в 19:00 летом."
+          ],
+          "chips": [
+            "Открыт круглый год",
+            "Недорого",
+            "В городе"
+          ],
+          "n": "Зоопарк Лимассола"
+        },
+        "camel-park": {
+          "k": "Мазотос, около аэропорта Ларнаки. Верблюды и небольшой парк животных",
+          "p": [
+            "Семейная ферма, где живут около 60 верблюдов и больше 100 других животных, от страусов до альпак и валлаби. Дети могут прокатиться на верблюде. Вход 8 € для взрослых и 5 € для детей; зимой открыто с 09:00 до 17:00."
+          ],
+          "chips": [
+            "Открыт круглый год",
+            "Катание на верблюдах"
+          ]
+        },
+        "aquarium": {
+          "k": "Протарас. Рыбы, пингвины и крокодилы в тропическом саду",
+          "p": [
+            "Парк-аквариум на въезде в Протарас: скаты, пираньи, крокодилы и пингвины Гумбольдта. С ноября по март открыт с 09:00 до 16:00; закрыт 24, 25 и 31 декабря и 1 января."
+          ],
+          "chips": [
+            "Открыт круглый год",
+            "На дождливый день"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Пафос. Подземные гробницы, куда могут спуститься дети",
+          "p": [
+            "Высеченные в скале гробницы у моря, со ступенями вниз в подземные залы и дворики. Детям интереснее лазить по ним, чем смотреть мозаики. Тени мало, поэтому летом приходите рано утром или ближе к вечеру."
+          ],
+          "chips": [
+            "Бесплатно до 12 лет",
+            "Мало тени"
+          ]
+        },
+        "tala-cats": {
+          "k": "Около Пафоса. Сотни кошек в приюте",
+          "p": [
+            "Приют для кошек у монастыря Агиос Неофитос, который держится на волонтёрах и пожертвованиях. Дружелюбных кошек дети могут погладить."
+          ],
+          "chips": [
+            "Пожертвования",
+            "Животные"
+          ]
+        },
+        "railway-museum": {
+          "k": "Эврихоу, Троодос. Старая станция с коротким участком пути",
+          "p": [
+            "Западная конечная станция старой узкоколейной железной дороги острова. Её восстановили вместе с участком пути около 100 м и старыми вагонами. Вход бесплатный; хорошая остановка по дороге в горы."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Небольшой"
+          ]
+        },
+        "olympus": {
+          "k": "Троодос. Снег зимой, лесные тропы летом",
+          "p": [
+            "Самая высокая точка Кипра. В январе и феврале, в снежные годы, работает небольшая горнолыжная зона, и семьи приезжают кататься на санках. В остальное время года через сосновый лес идут лёгкие тропы, и здесь намного прохладнее, чем на побережье."
+          ],
+          "chips": [
+            "Снег зимой",
+            "Прохладно летом"
+          ]
+        }
+      },
+      "table": {
+        "h": "Сезон и цены коротко",
+        "note": "Насколько нам удалось подтвердить к концу декабря 2026 года. Перед поездкой уточняйте на месте.",
+        "cols": [
+          "Место",
+          "Сезон",
+          "Дети"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Примерно с конца марта по октябрь",
+            "См. сайт парка"
+          ],
+          "fasouri": [
+            "Май — начало октября",
+            "Не публикуются"
+          ],
+          "waterworld": [
+            "С 26 марта 2027 года",
+            "См. сайт парка"
+          ],
+          "pafos-zoo": [
+            "Круглый год",
+            "Не публикуются"
+          ],
+          "limassol-zoo": [
+            "Круглый год",
+            "2 € (5–15 лет), до 5 лет бесплатно"
+          ],
+          "camel-park": [
+            "Круглый год",
+            "5 €"
+          ],
+          "aquarium": [
+            "Круглый год",
+            "См. сайт аквариума"
+          ],
+          "tombs-of-the-kings": [
+            "Круглый год",
+            "Бесплатно до 12 лет"
+          ],
+          "railway-museum": [
+            "Круглый год",
+            "Бесплатно"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Детские кресла",
+          "p": [
+            "Дети ростом ниже 150 см должны ехать в подходящем им кресле: по словам полиции, в детском кресле до 135 см и в бустере от 135 до 150 см. Детям до 5 лет нельзя сидеть впереди, а всех младше 16 лет полиция советует сажать сзади; если ребёнок всё же едет впереди в кресле против хода движения, подушку безопасности нужно отключить. Прокатные компании дают кресла за доплату; бронируйте их вместе с машиной и проверяйте сами."
+          ]
+        },
+        {
+          "h": "Автобусы и билеты",
+          "p": [
+            "В автобусах Никосии и Ларнаки дети до 6 лет ездят бесплатно, а с 6 до 18 лет платят половину стоимости по документу. В Пафосе дети до 5 лет ездят бесплатно, а до 12 лет платят половину. На памятниках и в музеях Департамента древностей дети до 12 лет со взрослым проходят бесплатно."
+          ]
+        },
+        {
+          "h": "На пляже",
+          "p": [
+            "Спасатели работают на организованных пляжах с весны по октябрь, обычно до 17:00 или 18:00, а в 2026 году несколько вышек пустовали из-за нехватки людей. Красный флаг над жёлтым обозначает охраняемую зону, жёлтый значит «будьте осторожны», красный запрещает купание, а фиолетовый предупреждает о медузах. Оранжевый ветровой конус значит, что надувные круги и матрасы брать нельзя: ветер может унести их в море."
+          ]
+        },
+        {
+          "h": "Врачи и аптеки",
+          "p": [
+            "Номера экстренных служб — 112 и 199. Детская больница Кипра — «Архиепископ Макариос III» в Никосии; её приёмное отделение с 2023 года работает в Никосийской больнице общего профиля. С Европейской картой медицинского страхования визит в государственное отделение неотложной помощи стоит 10 €, к врачу общей практики — 3 €. Ночные дежурные аптеки по городам каждый день публикует Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Жара",
+          "p": [
+            "Летом в полдень держите детей в тени, чаще давайте им воду, не забывайте про панамы и солнцезащитный крем и никогда не оставляйте ребёнка в припаркованной машине, даже на минуту."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Какая часть Кипра лучше всего подходит для маленьких детей?",
+          "a": "Больше всего мелких песчаных бухт и семейных отелей в Протарасе и Айя-Напе; хороши также Корал-Бэй и Героскипу около Пафоса."
+        },
+        {
+          "q": "Работают ли аквапарки на Кипре зимой?",
+          "a": "Нет. Они открываются весной: WaterWorld в Айя-Напе с 26 марта 2027 года, аквапарк Пафоса примерно с конца марта, Фасури в Лимассоле с мая."
+        },
+        {
+          "q": "Нужно ли детское кресло на Кипре?",
+          "a": "Да, детям ростом ниже 150 см нужно детское кресло или бустер, а детям до 5 лет нельзя сидеть впереди."
+        },
+        {
+          "q": "Чем заняться с детьми на Кипре зимой?",
+          "a": "Зоопарки Пафоса и Лимассола, Кэмел Парк в Мазотосе и аквариум в Протарасе открыты круглый год, как и античные памятники, а в январе и феврале на горе Олимп может лежать снег."
+        },
+        {
+          "q": "Платят ли дети в музеях и на античных памятниках?",
+          "a": "На государственных памятниках и в музеях дети до 12 лет со взрослым проходят бесплатно."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "קפריסין עם ילדים",
+      "h1": "קפריסין עם ילדים: חופים, פארקי מים, בעלי חיים ומה כדאי לדעת",
+      "seoTitle": "קפריסין עם ילדים: חופים, פארקי מים, גני חיות וטיפים",
+      "desc": "קפריסין עם ילדים: חופים רדודים, פארקי מים, גני חיות, אתרים שילדים אוהבים, וכללים על מושבי בטיחות, אוטובוסים, דגלים בחוף ורופאים.",
+      "kicker": "חופי חול רגועים, שלושה פארקי מים, בעלי חיים וכללים מעשיים",
+      "lead": "קל לטייל בקפריסין עם ילדים: המרחקים קצרים, הים חם מיוני עד אוקטובר, יש הרבה חופי חול עם מים רדודים, והאנשים חביבים לאורחים הקטנים. המדריך הזה מרכז את המקומות באתר שלנו שמתאימים במיוחד למשפחות, מחופים ופארקי מים ועד גני חיות וחוות של בעלי חיים, ואת הכללים שכדאי להכיר לפני הנסיעה: מושבי בטיחות, מחירי אוטובוסים, דגלים בחוף ורופאים.",
+      "facts": [
+        {
+          "k": "ים חם",
+          "v": "כ־21 °C במאי, 28–30 °C באוגוסט"
+        },
+        {
+          "k": "פארקי מים",
+          "v": "רק מהאביב עד אוקטובר"
+        },
+        {
+          "k": "פתוח בחורף",
+          "v": "גני חיות, פארק הגמלים, אקווריום, אתרים עתיקים"
+        },
+        {
+          "k": "מושב בטיחות",
+          "v": "חובה מתחת ל־150 ס״מ"
+        },
+        {
+          "k": "אתרים עתיקים",
+          "v": "חינם עד גיל 12 עם מבוגר"
+        },
+        {
+          "k": "חירום",
+          "v": "112 או 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "איפה לישון",
+          "p": [
+            "עם ילדים קטנים הכי נוח במזרח ובמערב. בפרוטרס ובאיה נאפה יש הכי הרבה מפרצי חול רדודים עם מים רגועים, ומלונות משפחתיים גדולים עם מועדוני ילדים ומגלשות. ליד פאפוס גם קורל ביי וחופי העיר בירוסקיפו רדודים וחוליים, והאתרים של פאפוס קרובים. לימסול מתאימה למשפחות שרוצות עיר עם טיילת ארוכה וחוף ליידיס מייל בקרבת מקום. לרנקה הכי קרובה לשדה התעופה הראשי, יש בה את חוף העיר פיניקודס, ומקנזי נמצא במרחק הליכה קצר."
+          ]
+        },
+        {
+          "h": "מתי לנסוע",
+          "p": [
+            "מאי, יוני, ספטמבר ואוקטובר הם החודשים הטובים ביותר: הים חם מספיק והימים לא חמים מדי. ביולי ובאוגוסט החום על החוף עולה לעיתים קרובות על 33 °C, ומשרד הבריאות ממליץ להרחיק ילדים מהשמש בין 11:00 ל־17:00. מנובמבר עד מרץ הים קריר, אבל גני החיות, פארקי בעלי החיים והאתרים העתיקים פתוחים, ובינואר ובפברואר עשוי להיות שלג על הר אולימפוס."
+          ]
+        }
+      ],
+      "itemsH": "מקומות שילדים אוהבים",
+      "itemsP": "קודם חופים, אחר כך פארקי מים, בעלי חיים, אתרים וההרים. כל מקום מקושר לעמוד משלו באתר שלנו, אם יש כזה.",
+      "items": {
+        "coral-bay": {
+          "k": "פאפוס. מפרץ חול עם מים רדודים ורגועים",
+          "p": [
+            "קשת רחבה של חול צפונית לפאפוס, עם כניסה הדרגתית למים, מצילים בעונה, מיטות שיזוף ובתי קפה מאחורי החוף."
+          ],
+          "chips": [
+            "חול",
+            "רדוד",
+            "מצילים בעונה"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "פרוטרס. מים צלולים ורדודים ואי קטן",
+          "p": [
+            "המפרץ המוכר ביותר בפרוטרס, עם חול דק ומים שנשארים רדודים הרחק מהחוף. בקיץ הוא עמוס, כדאי להגיע מוקדם."
+          ],
+          "chips": [
+            "חול",
+            "רדוד",
+            "עמוס באוגוסט"
+          ]
+        },
+        "ladys-mile": {
+          "k": "לימסול. חוף ארוך ושקט עם מקום לכולם",
+          "p": [
+            "כמה קילומטרים של חול אפור דרומית לנמל לימסול, עם מים רדודים ומקום גם בקיץ. הביאו שמשייה: יש מעט עצים."
+          ],
+          "chips": [
+            "חול",
+            "רדוד",
+            "מרחב"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "פאפוס, ירוסקיפו. בריכת גלים, נהר עצלן, ספינת פיראטים",
+          "p": [
+            "פארק המים של אזור פאפוס, עם מגלשות מהירות לילדים גדולים וספינת פיראטים עם אזור משחקי מים לקטנים. פתוח בערך מסוף מרץ עד אוקטובר."
+          ],
+          "chips": [
+            "רק בקיץ",
+            "לכל הגילים"
+          ]
+        },
+        "fasouri": {
+          "k": "לימסול. פארק מים בסגנון פולינזי",
+          "p": [
+            "פארק המים של אזור לימסול, פתוח מאז 1999, ממאי עד תחילת אוקטובר ולא בכל יום. ב־2026 הוא פעל מ־8 במאי עד 11 באוקטובר."
+          ],
+          "chips": [
+            "רק בקיץ",
+            "התקשרו לפני שיוצאים"
+          ]
+        },
+        "waterworld": {
+          "k": "איה נאפה. פארק מים גדול בהשראת המיתולוגיה היוונית",
+          "p": [
+            "כל מגלשה וכל בריכה נקראות על שם מיתוס יווני, ומיטות שיזוף וחניה כלולות בכרטיס. עונת 2027 נפתחת ב־26 במרץ."
+          ],
+          "chips": [
+            "מ־26 במרץ 2027",
+            "יום שלם"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "פייה, ליד אגיוס גאורגיוס. ציפורים, ג׳ירפות ומופע תוכים",
+          "p": [
+            "גן חיות פרטי גדול בגבעות צפונית לפאפוס, פתוח כל יום בשנה מ־09:00; מנובמבר עד מרץ הוא נסגר ב־17:00. מופע עם תוכי מקאו וינשופים מתקיים שלוש פעמים ביום, ומפגש עם הלמורים, הג׳ירפות או הפילים עולה בנפרד, במזומן.",
+            "גן החיות לא מפרסם מחירים באתר שלו; אפשר לשאול בטלפון +357 26 813 852."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "מופעים"
+          ],
+          "n": "גן החיות של פאפוס"
+        },
+        "limassol-zoo": {
+          "k": "לימסול, בגן העירוני. גן חיות עירוני קטן",
+          "p": [
+            "גן חיות קטן שמפעילה העירייה בגן הציבורי שעל הטיילת. מבוגרים משלמים 5 אירו, ילדים בני 5 עד 15 משלמים 2 אירו, מתחת לגיל 5 הכניסה חינם, ומשפחה של שני מבוגרים ושני ילדים משלמת 12 אירו. הוא נפתח ב־09:00 ונסגר בין 16:00 בחורף ל־19:00 בקיץ."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "זול",
+            "בתוך העיר"
+          ],
+          "n": "גן החיות של לימסול"
+        },
+        "camel-park": {
+          "k": "מזוטוס, ליד שדה התעופה של לרנקה. גמלים ופארק בעלי חיים קטן",
+          "p": [
+            "חווה משפחתית עם כ־60 גמלים ויותר מ־100 בעלי חיים אחרים, מיענים ועד אלפקות וולביז. ילדים יכולים לרכוב על גמל. הכניסה 8 אירו למבוגרים ו־5 אירו לילדים; בחורף פתוח מ־09:00 עד 17:00."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "רכיבה על גמלים"
+          ]
+        },
+        "aquarium": {
+          "k": "פרוטרס. דגים, פינגווינים ותנינים בגנים טרופיים",
+          "p": [
+            "פארק אקווריום על הכביש שנכנס לפרוטרס, עם טריגונים, פיראניות, תנינים ופינגווינים של הומבולדט. מנובמבר עד מרץ הוא פתוח מ־09:00 עד 16:00; סגור ב־24, 25 ו־31 בדצמבר וב־1 בינואר."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "ליום גשום"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "פאפוס. קברים תת־קרקעיים שילדים יכולים לרדת אליהם",
+          "p": [
+            "קברים חצובים בסלע ליד הים, עם מדרגות שיורדות לחדרים ולחצרות תת־קרקעיים. ילדים נהנים לחקור אותם יותר מאשר להסתכל על הפסיפסים. יש מעט צל, לכן בקיץ כדאי להגיע מוקדם או מאוחר."
+          ],
+          "chips": [
+            "חינם עד גיל 12",
+            "מעט צל"
+          ]
+        },
+        "tala-cats": {
+          "k": "ליד פאפוס. מאות חתולים במקלט",
+          "p": [
+            "מקלט לחתולים ליד מנזר אגיוס ניאופיטוס, שפועל בזכות מתנדבים ותרומות. ילדים יכולים ללטף את החתולים הידידותיים."
+          ],
+          "chips": [
+            "תרומות",
+            "בעלי חיים"
+          ]
+        },
+        "railway-museum": {
+          "k": "אבריחו, טרודוס. תחנה ישנה עם קטע מסילה קצר",
+          "p": [
+            "התחנה הסופית המערבית של מסילת הרכבת הצרה הישנה של האי, משוחזרת, עם כ־100 מטר מסילה וקרונות ישנים. הכניסה חינם; עצירה טובה בדרך להרים."
+          ],
+          "chips": [
+            "חינם",
+            "קטן"
+          ]
+        },
+        "olympus": {
+          "k": "טרודוס. שלג בחורף, שבילי יער בקיץ",
+          "p": [
+            "הנקודה הגבוהה ביותר בקפריסין. בינואר ובפברואר, בשנים שיורד בהן שלג, נפתח אתר סקי קטן ומשפחות מגיעות לגלוש במזחלות. בשאר השנה שבילים קלים חוצים את יער האורנים, והרבה יותר קריר מאשר על החוף."
+          ],
+          "chips": [
+            "שלג בחורף",
+            "קריר בקיץ"
+          ]
+        }
+      },
+      "table": {
+        "h": "עונה ומחיר במבט אחד",
+        "note": "ככל שהצלחנו לאמת עד סוף דצמבר 2026. כדאי לבדוק מול המקום לפני היציאה.",
+        "cols": [
+          "מקום",
+          "עונה",
+          "ילדים"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "בערך סוף מרץ–אוקטובר",
+            "ראו באתר הפארק"
+          ],
+          "fasouri": [
+            "מאי–תחילת אוקטובר",
+            "לא מפורסם"
+          ],
+          "waterworld": [
+            "מ־26 במרץ 2027",
+            "ראו באתר הפארק"
+          ],
+          "pafos-zoo": [
+            "כל השנה",
+            "לא מפורסם"
+          ],
+          "limassol-zoo": [
+            "כל השנה",
+            "2 אירו (5–15), מתחת ל־5 חינם"
+          ],
+          "camel-park": [
+            "כל השנה",
+            "5 אירו"
+          ],
+          "aquarium": [
+            "כל השנה",
+            "ראו באתר האקווריום"
+          ],
+          "tombs-of-the-kings": [
+            "כל השנה",
+            "חינם עד גיל 12"
+          ],
+          "railway-museum": [
+            "כל השנה",
+            "חינם"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "מושבי בטיחות",
+          "p": [
+            "ילדים שגובהם פחות מ־150 ס״מ חייבים לנסוע במושב שמתאים להם: לפי המשטרה, מושב בטיחות עד 135 ס״מ ובוסטר מ־135 עד 150 ס״מ. אסור לילדים מתחת לגיל 5 לשבת מקדימה, והמשטרה ממליצה להושיב מאחור את כל מי שמתחת לגיל 16; אם ילד בכל זאת יושב מקדימה במושב הפונה לאחור, יש לנטרל את כרית האוויר. חברות ההשכרה משכירות מושבים בתוספת תשלום; הזמינו אותם יחד עם הרכב ובדקו אותם בעצמכם."
+          ]
+        },
+        {
+          "h": "אוטובוסים וכרטיסים",
+          "p": [
+            "באוטובוסים של ניקוסיה ולרנקה ילדים מתחת לגיל 6 נוסעים חינם, ובני 6 עד 18 משלמים חצי מחיר עם תעודה מזהה. בפאפוס ילדים עד גיל 5 נוסעים חינם ועד גיל 12 משלמים חצי. באתרים ובמוזיאונים של מחלקת העתיקות ילדים מתחת לגיל 12 עם מבוגר נכנסים חינם."
+          ]
+        },
+        {
+          "h": "בחוף",
+          "p": [
+            "מצילים עובדים בחופים המוסדרים מהאביב עד אוקטובר, בדרך כלל עד 17:00 או 18:00, וב־2026 כמה עמדות הצלה עמדו ריקות בגלל מחסור בעובדים. דגל אדום מעל דגל צהוב מסמן את האזור השמור, צהוב פירושו זהירות, אדום פירושו שאסור לשחות, ודגל סגול מזהיר מפני מדוזות. שרוול רוח כתום פירושו שאסור להשתמש במתנפחים, כי הרוח עלולה לסחוף אותם לים הפתוח."
+          ]
+        },
+        {
+          "h": "רופאים ובתי מרקחת",
+          "p": [
+            "מספרי החירום הם 112 ו־199. בית החולים לילדים של קפריסין הוא בית החולים ארכיבישוף מקריוס השלישי בניקוסיה; חדר המיון שלו פועל מאז 2023 בבית החולים הכללי של ניקוסיה. עם כרטיס ביטוח בריאות אירופי ביקור בחדר מיון ציבורי עולה 10 אירו וביקור אצל רופא משפחה 3 אירו. רשימת בתי המרקחת התורנים בלילה מתפרסמת כל יום לפי עיר ב־Cyprus Mail."
+          ]
+        },
+        {
+          "h": "חום",
+          "p": [
+            "בקיץ השאירו את הילדים בצל בשעות הצהריים, תנו להם לשתות לעיתים קרובות, השתמשו בכובעים ובקרם הגנה, ולעולם אל תשאירו ילד ברכב חונה, אפילו לא לדקה."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "איזה אזור בקפריסין הכי מתאים לילדים קטנים?",
+          "a": "בפרוטרס ובאיה נאפה יש הכי הרבה מפרצי חול רדודים ומלונות משפחתיים; גם קורל ביי וירוסקיפו ליד פאפוס טובים."
+        },
+        {
+          "q": "האם פארקי המים בקפריסין פתוחים בחורף?",
+          "a": "לא. הם נפתחים באביב: WaterWorld באיה נאפה מ־26 במרץ 2027, הפארק של פאפוס בערך מסוף מרץ, ופאסורי בלימסול ממאי."
+        },
+        {
+          "q": "האם ילדים צריכים מושב בטיחות בקפריסין?",
+          "a": "כן, ילדים שגובהם פחות מ־150 ס״מ חייבים לשבת במושב בטיחות או בבוסטר, ואסור לילדים מתחת לגיל 5 לשבת מקדימה."
+        },
+        {
+          "q": "מה אפשר לעשות עם ילדים בקפריסין בחורף?",
+          "a": "גני החיות של פאפוס ולימסול, פארק הגמלים במזוטוס והאקווריום בפרוטרס פתוחים כל השנה, וגם האתרים העתיקים, ובינואר ובפברואר עשוי להיות שלג על הר אולימפוס."
+        },
+        {
+          "q": "האם ילדים משלמים במוזיאונים ובאתרים עתיקים?",
+          "a": "באתרים ובמוזיאונים של המדינה ילדים מתחת לגיל 12 עם מבוגר נכנסים חינם."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Cypr z dziećmi",
+      "h1": "Cypr z dziećmi: plaże, parki wodne, zwierzęta i praktyczne rady",
+      "seoTitle": "Cypr z dziećmi: plaże, parki wodne, zoo, porady",
+      "desc": "Cypr z dziećmi: płytkie plaże, parki wodne, zoo i parki zwierząt, atrakcje dla dzieci oraz zasady o fotelikach, autobusach, flagach i zdrowiu.",
+      "kicker": "Spokojne piaszczyste plaże, trzy parki wodne, zwierzęta i praktyczne zasady",
+      "lead": "Z dziećmi na Cyprze jest łatwo: odległości są krótkie, morze jest ciepłe od czerwca do października, jest wiele piaszczystych plaż z płytką wodą, a ludzie są życzliwi dla małych gości. W tym przewodniku zebraliśmy miejsca z naszej strony, które najlepiej sprawdzają się z rodziną, od plaż i parków wodnych po zoo i farmy ze zwierzętami, oraz zasady, które warto znać przed wyjazdem: foteliki, bilety autobusowe, flagi na plażach i lekarze.",
+      "facts": [
+        {
+          "k": "Ciepłe morze",
+          "v": "Około 21 °C w maju, 28–30 °C w sierpniu"
+        },
+        {
+          "k": "Parki wodne",
+          "v": "Tylko od wiosny do października"
+        },
+        {
+          "k": "Otwarte zimą",
+          "v": "Zoo, Camel Park, akwarium, stanowiska archeologiczne"
+        },
+        {
+          "k": "Fotelik",
+          "v": "Obowiązkowy poniżej 150 cm"
+        },
+        {
+          "k": "Stanowiska archeologiczne",
+          "v": "Do 12 lat za darmo z dorosłym"
+        },
+        {
+          "k": "Numer alarmowy",
+          "v": "112 lub 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Gdzie się zatrzymać",
+          "p": [
+            "Z małymi dziećmi najłatwiej jest na wschodzie i na zachodzie. W Protaras i Ayia Napa jest najwięcej piaszczystych, płytkich zatok ze spokojną wodą oraz duże hotele rodzinne z klubami dla dzieci i zjeżdżalniami. W okolicy Pafos płytkie i piaszczyste są też Coral Bay i miejskie plaże Geroskipou, a zabytki Pafos są blisko. Limassol pasuje rodzinom, które chcą miasta z długą promenadą i plażą Lady's Mile w pobliżu. Larnaka leży najbliżej głównego lotniska, a miejska plaża Finikoudes i plaża Mackenzie są kilka minut pieszo."
+          ]
+        },
+        {
+          "h": "Kiedy jechać",
+          "p": [
+            "Najlepsze miesiące to maj, czerwiec, wrzesień i październik: morze jest wtedy dość ciepłe, a dni nie są zbyt gorące. W lipcu i sierpniu na wybrzeżu często jest ponad 33 °C, a Ministerstwo Zdrowia radzi, by między 11:00 a 17:00 trzymać dzieci z dala od słońca. Od listopada do marca morze jest chłodne, ale zoo, parki zwierząt i stanowiska archeologiczne są otwarte, a w styczniu i lutym na Olimpie może leżeć śnieg."
+          ]
+        }
+      ],
+      "itemsH": "Miejsca, które dzieci lubią",
+      "itemsP": "Najpierw plaże, potem parki wodne, zwierzęta, zabytki i góry. Każde miejsce prowadzi do własnej strony w naszym serwisie, jeśli ją ma.",
+      "items": {
+        "coral-bay": {
+          "k": "Pafos. Piaszczysta zatoka z płytką, spokojną wodą",
+          "p": [
+            "Szeroki półksiężyc piasku na północ od Pafos, z łagodnie opadającym dnem, ratownikami w sezonie, leżakami i kawiarniami za plażą."
+          ],
+          "chips": [
+            "Piasek",
+            "Płytko",
+            "Ratownicy w sezonie"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Czysta, płytka woda i mała wyspa",
+          "p": [
+            "Najbardziej znana zatoka w Protaras, z drobnym piaskiem i wodą, która daleko od brzegu pozostaje płytka. Latem jest tu tłoczno, więc warto przyjść wcześnie."
+          ],
+          "chips": [
+            "Piasek",
+            "Płytko",
+            "Tłoczno w sierpniu"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. Długa, spokojna plaża, na której każdy znajdzie miejsce",
+          "p": [
+            "Kilka kilometrów szarego piasku na południe od portu w Limassolu, z płytką wodą i wolnym miejscem nawet latem. Zabierz parasol: drzew jest niewiele."
+          ],
+          "chips": [
+            "Piasek",
+            "Płytko",
+            "Dużo miejsca"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Pafos, Geroskipou. Basen z falami, leniwa rzeka, statek piracki",
+          "p": [
+            "Park wodny okolic Pafos, z szybkimi zjeżdżalniami dla starszych dzieci i statkiem pirackim ze strefą zabaw wodnych dla najmłodszych. Otwarty mniej więcej od końca marca do października."
+          ],
+          "chips": [
+            "Tylko latem",
+            "Dla każdego wieku"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. Park wodny w stylu polinezyjskim",
+          "p": [
+            "Park wodny okolic Limassolu, działający od 1999 roku, otwarty od maja do początku października i nie codziennie. W 2026 roku działał od 8 maja do 11 października."
+          ],
+          "chips": [
+            "Tylko latem",
+            "Zadzwoń przed wizytą"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. Duży park wodny poświęcony greckim mitom",
+          "p": [
+            "Każda zjeżdżalnia i każdy basen nosi nazwę greckiego mitu, a leżaki i parking są wliczone w bilet. Sezon 2027 zaczyna się 26 marca."
+          ],
+          "chips": [
+            "Od 26 marca 2027",
+            "Na cały dzień"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, niedaleko Agios Georgios. Ptaki, żyrafy i pokaz papug",
+          "p": [
+            "Duże prywatne zoo na wzgórzach na północ od Pafos, otwarte codziennie przez cały rok od 09:00; od listopada do marca zamyka się o 17:00. Pokaz z arami i sowami odbywa się trzy razy dziennie, a spotkanie z lemurami, żyrafami lub słoniami kosztuje dodatkowo i płaci się za nie gotówką.",
+            "Zoo nie podaje cen na swojej stronie; zapytaj pod numerem +357 26 813 852."
+          ],
+          "chips": [
+            "Otwarte cały rok",
+            "Pokazy"
+          ],
+          "n": "Zoo w Pafos"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, w Ogrodzie Miejskim. Małe miejskie zoo",
+          "p": [
+            "Małe zoo prowadzone przez miasto w publicznym ogrodzie nad morzem. Dorośli płacą 5 €, dzieci w wieku od 5 do 15 lat 2 €, dzieci poniżej 5 lat wchodzą za darmo, a rodzina z dwojgiem dorosłych i dwojgiem dzieci płaci 12 €. Zoo otwiera się o 09:00, a zamyka między 16:00 zimą a 19:00 latem."
+          ],
+          "chips": [
+            "Otwarte cały rok",
+            "Tanio",
+            "W mieście"
+          ],
+          "n": "Zoo w Limassolu"
+        },
+        "camel-park": {
+          "k": "Mazotos, niedaleko lotniska w Larnace. Wielbłądy i mały park zwierząt",
+          "p": [
+            "Rodzinna farma z około 60 wielbłądami i ponad 100 innymi zwierzętami, od strusi po alpaki i walabie. Dzieci mogą przejechać się na wielbłądzie. Wstęp kosztuje 8 € dla dorosłych i 5 € dla dzieci; zimą farma jest otwarta od 09:00 do 17:00."
+          ],
+          "chips": [
+            "Otwarte cały rok",
+            "Przejażdżki na wielbłądach"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Ryby, pingwiny i krokodyle wśród tropikalnych ogrodów",
+          "p": [
+            "Park z akwarium przy drodze do Protaras, z płaszczkami, piraniami, krokodylami i pingwinami Humboldta. Od listopada do marca jest otwarty od 09:00 do 16:00; zamknięty 24, 25 i 31 grudnia oraz 1 stycznia."
+          ],
+          "chips": [
+            "Otwarte cały rok",
+            "Na deszczowy dzień"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Pafos. Podziemne grobowce, do których dzieci mogą zejść",
+          "p": [
+            "Wykute w skale grobowce nad morzem, ze schodami prowadzącymi do podziemnych komnat i dziedzińców. Dzieci chętniej je zwiedzają niż mozaiki. Cienia jest mało, więc latem przyjdź wcześnie rano albo późnym popołudniem."
+          ],
+          "chips": [
+            "Do 12 lat za darmo",
+            "Mało cienia"
+          ]
+        },
+        "tala-cats": {
+          "k": "Niedaleko Pafos. Setki kotów w schronisku",
+          "p": [
+            "Schronisko dla kotów przy klasztorze Agios Neophytos, prowadzone przez wolontariuszy i utrzymywane z datków. Dzieci mogą pogłaskać te przyjazne."
+          ],
+          "chips": [
+            "Datki",
+            "Zwierzęta"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. Stara stacja z krótkim torem",
+          "p": [
+            "Zachodnia stacja końcowa dawnej wąskotorowej kolei na wyspie, odnowiona, z około 100 m toru i starymi wagonami. Wstęp wolny; dobry przystanek w drodze w góry."
+          ],
+          "chips": [
+            "Za darmo",
+            "Niewielkie"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Śnieg zimą, leśne szlaki latem",
+          "p": [
+            "Najwyższy punkt Cypru. W styczniu i lutym, w latach, kiedy spadnie śnieg, otwiera się mały ośrodek narciarski, a rodziny przyjeżdżają pojeździć na sankach. Przez resztę roku przez sosnowy las prowadzą łatwe szlaki, a jest tu dużo chłodniej niż na wybrzeżu."
+          ],
+          "chips": [
+            "Śnieg zimą",
+            "Chłodno latem"
+          ]
+        }
+      },
+      "table": {
+        "h": "Sezon i ceny w skrócie",
+        "note": "Według tego, co udało nam się potwierdzić do końca grudnia 2026 roku. Przed wizytą zapytaj w danym miejscu.",
+        "cols": [
+          "Miejsce",
+          "Sezon",
+          "Dzieci"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Mniej więcej koniec marca–październik",
+            "Zobacz stronę parku"
+          ],
+          "fasouri": [
+            "Maj–początek października",
+            "Nie podano"
+          ],
+          "waterworld": [
+            "Od 26 marca 2027",
+            "Zobacz stronę parku"
+          ],
+          "pafos-zoo": [
+            "Cały rok",
+            "Nie podano"
+          ],
+          "limassol-zoo": [
+            "Cały rok",
+            "2 € (5–15 lat), poniżej 5 lat za darmo"
+          ],
+          "camel-park": [
+            "Cały rok",
+            "5 €"
+          ],
+          "aquarium": [
+            "Cały rok",
+            "Zobacz stronę akwarium"
+          ],
+          "tombs-of-the-kings": [
+            "Cały rok",
+            "Do 12 lat za darmo"
+          ],
+          "railway-museum": [
+            "Cały rok",
+            "Za darmo"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Foteliki samochodowe",
+          "p": [
+            "Dzieci poniżej 150 cm wzrostu muszą jechać w odpowiednim dla siebie foteliku: według policji w foteliku do 135 cm, a na podstawce od 135 do 150 cm. Dzieci poniżej 5 lat nie mogą siedzieć z przodu, a policja radzi wozić wszystkich poniżej 16 lat z tyłu; jeśli dziecko siedzi z przodu w foteliku tyłem do kierunku jazdy, poduszka powietrzna musi być wyłączona. Wypożyczalnie oferują foteliki jako dodatek; zarezerwuj je razem z autem i sprawdź je sam."
+          ]
+        },
+        {
+          "h": "Autobusy i bilety",
+          "p": [
+            "W autobusach w Nikozji i Larnace dzieci poniżej 6 lat jeżdżą za darmo, a dzieci w wieku od 6 do 18 lat płacą połowę ceny, z dokumentem tożsamości. W Pafos dzieci do 5 lat jeżdżą za darmo, a do 12 lat płacą połowę. Na stanowiskach i w muzeach Departamentu Starożytności dzieci poniżej 12 lat z dorosłym wchodzą za darmo."
+          ]
+        },
+        {
+          "h": "Na plaży",
+          "p": [
+            "Na zorganizowanych plażach ratownicy pracują od wiosny do października, zwykle do 17:00 lub 18:00, a w 2026 roku kilka wież stało pustych z braku ludzi. Flaga czerwona nad żółtą oznacza strzeżoną strefę, żółta oznacza ostrożność, czerwona zakaz kąpieli, a fioletowa meduzy. Pomarańczowy rękaw wiatrowy oznacza zakaz dmuchanych zabawek, bo wiatr może je znieść na otwarte morze."
+          ]
+        },
+        {
+          "h": "Lekarze i apteki",
+          "p": [
+            "Numery alarmowe to 112 i 199. Szpitalem dziecięcym Cypru jest Szpital Arcybiskupa Makariosa III w Nikozji; jego oddział ratunkowy działa od 2023 roku w Szpitalu Ogólnym w Nikozji. Z Europejską Kartą Ubezpieczenia Zdrowotnego wizyta na publicznym oddziale ratunkowym kosztuje 10 €, a u lekarza rodzinnego 3 €. Listę aptek dyżurujących w nocy, według miast, Cyprus Mail podaje codziennie."
+          ]
+        },
+        {
+          "h": "Upał",
+          "p": [
+            "Latem trzymaj dzieci w południe w cieniu, często dawaj im pić, używaj kapeluszy i kremu z filtrem i nigdy nie zostawiaj dziecka w zaparkowanym samochodzie, nawet na minutę."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Która część Cypru jest najlepsza z małymi dziećmi?",
+          "a": "Najwięcej płytkich piaszczystych zatok i hoteli rodzinnych jest w Protaras i Ayia Napa; dobre są też Coral Bay i Geroskipou koło Pafos."
+        },
+        {
+          "q": "Czy parki wodne na Cyprze są otwarte zimą?",
+          "a": "Nie. Otwierają się wiosną: WaterWorld w Ayia Napa od 26 marca 2027, park w Pafos mniej więcej od końca marca, Fasouri w Limassolu od maja."
+        },
+        {
+          "q": "Czy dzieci na Cyprze muszą jeździć w foteliku?",
+          "a": "Tak, dzieci poniżej 150 cm muszą jechać w foteliku lub na podstawce, a dzieci poniżej 5 lat nie mogą siedzieć z przodu."
+        },
+        {
+          "q": "Co robić z dziećmi na Cyprze zimą?",
+          "a": "Zoo w Pafos i w Limassolu, Camel Park w Mazotos i akwarium w Protaras są otwarte przez cały rok, podobnie jak stanowiska archeologiczne, a w styczniu i lutym na Olimpie może leżeć śnieg."
+        },
+        {
+          "q": "Czy dzieci płacą za wstęp do muzeów i na stanowiska archeologiczne?",
+          "a": "Na państwowych stanowiskach i w muzeach dzieci poniżej 12 lat z dorosłym wchodzą za darmo."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Zypern mit Kindern",
+      "h1": "Zypern mit Kindern: Strände, Wasserparks, Tiere und was man wissen sollte",
+      "seoTitle": "Zypern mit Kindern: Strände, Wasserparks, Zoos, Tipps",
+      "desc": "Zypern mit Kindern: flache Strände, Wasserparks, Zoos und Tierparks, Ziele für Kinder und Regeln zu Kindersitzen, Bussen, Strandflaggen und Ärzten.",
+      "kicker": "Ruhige Sandstrände, drei Wasserparks, Tiere und praktische Regeln",
+      "lead": "Zypern ist mit Kindern einfach: kurze Wege, warmes Meer von Juni bis Oktober, viele Sandstrände mit flachem Wasser und Menschen, die kleinen Gästen freundlich begegnen. Dieser Ratgeber sammelt die Orte auf unserer Seite, die sich am besten für Familien eignen, von Stränden und Wasserparks bis zu Zoos und Tierfarmen, und die Regeln, die man vor der Reise kennen sollte: Kindersitze, Busfahrpreise, Strandflaggen und Ärzte.",
+      "facts": [
+        {
+          "k": "Warmes Meer",
+          "v": "Etwa 21 °C im Mai, 28–30 °C im August"
+        },
+        {
+          "k": "Wasserparks",
+          "v": "Nur vom Frühjahr bis Oktober"
+        },
+        {
+          "k": "Im Winter geöffnet",
+          "v": "Zoos, Camel Park, Aquarium, antike Stätten"
+        },
+        {
+          "k": "Kindersitz",
+          "v": "Pflicht unter 150 cm"
+        },
+        {
+          "k": "Antike Stätten",
+          "v": "Unter 12 Jahren mit Erwachsenen frei"
+        },
+        {
+          "k": "Notruf",
+          "v": "112 oder 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wo wohnen",
+          "p": [
+            "Mit kleinen Kindern sind der Osten und der Westen am einfachsten. Protaras und Ayia Napa haben die meisten flachen Sandbuchten mit ruhigem Wasser und große Familienhotels mit Kinderclubs und Rutschen. Bei Paphos sind auch Coral Bay und die Stadtstrände von Geroskipou flach und sandig, und die Sehenswürdigkeiten von Paphos liegen nah. Limassol passt zu Familien, die eine Stadt mit langer Promenade und dem Strand Lady's Mile in der Nähe suchen. Larnaca liegt dem Hauptflughafen am nächsten, mit dem Stadtstrand Finikoudes, und Mackenzie ist nur einen kurzen Spaziergang entfernt."
+          ]
+        },
+        {
+          "h": "Wann reisen",
+          "p": [
+            "Mai, Juni, September und Oktober sind die besten Monate: Das Meer ist warm genug, und die Tage sind nicht zu heiß. Im Juli und August sind es an der Küste oft über 33 °C, und das Gesundheitsministerium rät, Kinder zwischen 11 und 17 Uhr aus der Sonne zu halten. Von November bis März ist das Meer kühl, aber Zoos, Tierparks und antike Stätten sind geöffnet, und im Januar und Februar kann auf dem Olympos Schnee liegen."
+          ]
+        }
+      ],
+      "itemsH": "Orte, die Kindern gefallen",
+      "itemsP": "Zuerst Strände, dann Wasserparks, Tiere, Sehenswürdigkeiten und die Berge. Jeder Ort verlinkt auf seine eigene Seite bei uns, sofern es eine gibt.",
+      "items": {
+        "coral-bay": {
+          "k": "Paphos. Eine Sandbucht mit flachem, ruhigem Wasser",
+          "p": [
+            "Ein breiter Sandbogen nördlich von Paphos mit sanft abfallendem Wasser, Rettungsschwimmern in der Saison, Liegen und Cafés hinter dem Strand."
+          ],
+          "chips": [
+            "Sand",
+            "Flach",
+            "Rettungsschwimmer in der Saison"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Klares, flaches Wasser und eine kleine Insel",
+          "p": [
+            "Die bekannteste Bucht von Protaras, mit feinem Sand und Wasser, das weit hinaus flach bleibt. Im Sommer ist es voll; kommen Sie früh."
+          ],
+          "chips": [
+            "Sand",
+            "Flach",
+            "Voll im August"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. Ein langer, ruhiger Strand mit Platz für alle",
+          "p": [
+            "Mehrere Kilometer grauer Sand südlich des Hafens von Limassol, mit flachem Wasser und Platz selbst im Sommer. Bringen Sie einen Sonnenschirm mit: Es gibt kaum Bäume."
+          ],
+          "chips": [
+            "Sand",
+            "Flach",
+            "Viel Platz"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Paphos, Geroskipou. Wellenbad, Lazy River, Piratenschiff",
+          "p": [
+            "Der Wasserpark der Gegend um Paphos, mit schnellen Rutschen für größere Kinder und einem Piratenschiff mit Planschbereich für die Kleinen. Geöffnet etwa von Ende März bis Oktober."
+          ],
+          "chips": [
+            "Nur im Sommer",
+            "Für jedes Alter"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. Ein Wasserpark im polynesischen Stil",
+          "p": [
+            "Der Wasserpark der Gegend um Limassol, seit 1999 in Betrieb, von Mai bis Anfang Oktober und nicht an jedem Tag. 2026 war er vom 8. Mai bis 11. Oktober geöffnet."
+          ],
+          "chips": [
+            "Nur im Sommer",
+            "Vorher anrufen"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. Ein großer Wasserpark rund um griechische Mythen",
+          "p": [
+            "Rutschen und Becken sind jeweils nach einem griechischen Mythos benannt, Liegen und Parkplatz sind im Ticket enthalten. Die Saison 2027 beginnt am 26. März."
+          ],
+          "chips": [
+            "Ab 26. März 2027",
+            "Ganzer Tag"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, bei Agios Georgios. Vögel, Giraffen und eine Papageienshow",
+          "p": [
+            "Ein großer privater Zoo in den Hügeln nördlich von Paphos, an jedem Tag des Jahres ab 9 Uhr geöffnet; von November bis März schließt er um 17 Uhr. Eine Show mit Aras und Eulen läuft dreimal täglich, und die Begegnung mit Lemuren, Giraffen oder Elefanten kostet extra und wird bar bezahlt.",
+            "Der Zoo veröffentlicht seine Preise nicht auf seiner Website; fragen Sie unter +357 26 813 852 nach."
+          ],
+          "chips": [
+            "Ganzjährig geöffnet",
+            "Shows"
+          ],
+          "n": "Pafos Zoo"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, im Stadtgarten. Ein kleiner Stadtzoo",
+          "p": [
+            "Ein kleiner Zoo der Stadt im öffentlichen Garten an der Uferpromenade. Erwachsene zahlen 5 €, Kinder von 5 bis 15 Jahren 2 €, unter 5 ist der Eintritt frei, und eine Familie mit zwei Erwachsenen und zwei Kindern zahlt 12 €. Er öffnet um 9 Uhr und schließt je nach Jahreszeit zwischen 16 Uhr im Winter und 19 Uhr im Sommer."
+          ],
+          "chips": [
+            "Ganzjährig geöffnet",
+            "Günstig",
+            "In der Stadt"
+          ],
+          "n": "Zoo Limassol"
+        },
+        "camel-park": {
+          "k": "Mazotos, nahe dem Flughafen Larnaca. Kamele und ein kleiner Tierpark",
+          "p": [
+            "Ein Familienbetrieb mit etwa 60 Kamelen und mehr als 100 anderen Tieren, von Straußen bis zu Alpakas und Wallabys. Kinder können auf einem Kamel reiten. Der Eintritt kostet 8 € für Erwachsene und 5 € für Kinder; im Winter geöffnet von 9 bis 17 Uhr."
+          ],
+          "chips": [
+            "Ganzjährig geöffnet",
+            "Kamelreiten"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Fische, Pinguine und Krokodile in tropischen Gärten",
+          "p": [
+            "Ein Aquariumpark an der Straße nach Protaras, mit Stachelrochen, Piranhas, Krokodilen und Humboldtpinguinen. Von November bis März ist er von 9 bis 16 Uhr geöffnet; geschlossen am 24., 25. und 31. Dezember und am 1. Januar."
+          ],
+          "chips": [
+            "Ganzjährig geöffnet",
+            "Für Regentage"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Paphos. Unterirdische Gräber, in die Kinder hinabsteigen können",
+          "p": [
+            "In den Fels gehauene Gräber am Meer, mit Stufen hinunter in unterirdische Kammern und Höfe. Kinder erkunden sie lieber, als Mosaiken anzuschauen. Schatten gibt es wenig, im Sommer also früh oder spät kommen."
+          ],
+          "chips": [
+            "Unter 12 frei",
+            "Wenig Schatten"
+          ]
+        },
+        "tala-cats": {
+          "k": "Bei Paphos. Hunderte Katzen in einer Auffangstation",
+          "p": [
+            "Eine Katzenauffangstation beim Kloster Agios Neophytos, getragen von Freiwilligen und Spenden. Kinder dürfen die zutraulichen Katzen streicheln."
+          ],
+          "chips": [
+            "Spenden",
+            "Tiere"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. Ein alter Bahnhof mit kurzem Gleis",
+          "p": [
+            "Der westliche Endbahnhof der alten Schmalspurbahn der Insel, restauriert mit etwa 100 m Gleis und alten Waggons. Eintritt frei; ein guter Halt auf dem Weg in die Berge."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Klein"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Schnee im Winter, Waldwege im Sommer",
+          "p": [
+            "Der höchste Punkt Zyperns. Im Januar und Februar öffnet in schneereichen Jahren ein kleines Skigebiet, und Familien kommen zum Rodeln. Den Rest des Jahres führen leichte Wege durch den Kiefernwald, und es ist viel kühler als an der Küste."
+          ],
+          "chips": [
+            "Schnee im Winter",
+            "Kühl im Sommer"
+          ]
+        }
+      },
+      "table": {
+        "h": "Saison und Preise auf einen Blick",
+        "note": "So weit wir es bis Ende Dezember 2026 bestätigen konnten. Fragen Sie vor dem Besuch nach.",
+        "cols": [
+          "Ort",
+          "Saison",
+          "Kinder"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Etwa Ende März bis Oktober",
+            "Siehe Website des Parks"
+          ],
+          "fasouri": [
+            "Mai bis Anfang Oktober",
+            "Nicht veröffentlicht"
+          ],
+          "waterworld": [
+            "Ab 26. März 2027",
+            "Siehe Website des Parks"
+          ],
+          "pafos-zoo": [
+            "Ganzjährig",
+            "Nicht veröffentlicht"
+          ],
+          "limassol-zoo": [
+            "Ganzjährig",
+            "2 € (5–15), unter 5 frei"
+          ],
+          "camel-park": [
+            "Ganzjährig",
+            "5 €"
+          ],
+          "aquarium": [
+            "Ganzjährig",
+            "Siehe Website des Aquariums"
+          ],
+          "tombs-of-the-kings": [
+            "Ganzjährig",
+            "Unter 12 frei"
+          ],
+          "railway-museum": [
+            "Ganzjährig",
+            "Frei"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Kindersitze",
+          "p": [
+            "Kinder unter 150 cm müssen in einem passenden Sitz fahren: laut Polizei in einem Kindersitz bis 135 cm und auf einer Sitzerhöhung von 135 bis 150 cm. Kinder unter 5 Jahren dürfen nicht vorne sitzen, und die Polizei rät, alle unter 16 hinten sitzen zu lassen; sitzt ein Kind doch vorne in einem rückwärtsgerichteten Sitz, muss der Airbag ausgeschaltet sein. Autovermietungen verleihen Sitze gegen Aufpreis; buchen Sie sie mit dem Auto und prüfen Sie sie selbst."
+          ]
+        },
+        {
+          "h": "Busse und Eintritt",
+          "p": [
+            "In den Bussen von Nikosia und Larnaca fahren Kinder unter 6 Jahren kostenlos, von 6 bis 18 zahlen sie mit Ausweis die Hälfte. In Paphos fahren Kinder bis 5 kostenlos und zahlen bis 12 die Hälfte. An den Stätten und Museen der Antikenbehörde haben Kinder unter 12 in Begleitung eines Erwachsenen freien Eintritt."
+          ]
+        },
+        {
+          "h": "Am Strand",
+          "p": [
+            "Rettungsschwimmer arbeiten an organisierten Stränden vom Frühjahr bis Oktober, meist bis 17 oder 18 Uhr, und 2026 blieben mehrere Türme mangels Personal leer. Eine rote Flagge über einer gelben markiert den bewachten Bereich, Gelb heißt Vorsicht, Rot heißt Badeverbot, und eine violette Flagge warnt vor Quallen. Ein orangefarbener Windsack bedeutet: keine aufblasbaren Schwimmhilfen und Spielzeuge, denn der Wind kann sie aufs Meer hinaustreiben."
+          ]
+        },
+        {
+          "h": "Ärzte und Apotheken",
+          "p": [
+            "Die Notrufnummern sind 112 und 199. Das Kinderkrankenhaus Zyperns ist das Krankenhaus Erzbischof Makarios III. in Nikosia; seine Notaufnahme arbeitet seit 2023 im Allgemeinen Krankenhaus Nikosia. Mit der Europäischen Krankenversicherungskarte kostet ein Besuch in einer staatlichen Notaufnahme 10 € und beim Hausarzt 3 €. Die nachts dienstbereiten Apotheken stehen täglich nach Städten geordnet in der Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Hitze",
+          "p": [
+            "Halten Sie Kinder im Sommer mittags im Schatten, geben Sie ihnen oft Wasser, denken Sie an Hüte und Sonnencreme, und lassen Sie ein Kind nie im geparkten Auto, auch nicht für eine Minute."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Welcher Teil Zyperns ist mit kleinen Kindern am besten?",
+          "a": "Protaras und Ayia Napa haben die meisten flachen Sandbuchten und Familienhotels; auch Coral Bay und Geroskipou bei Paphos sind gut."
+        },
+        {
+          "q": "Haben die Wasserparks auf Zypern im Winter geöffnet?",
+          "a": "Nein. Sie öffnen im Frühjahr: WaterWorld in Ayia Napa ab dem 26. März 2027, der Park bei Paphos etwa ab Ende März, Fasouri in Limassol ab Mai."
+        },
+        {
+          "q": "Brauchen Kinder auf Zypern einen Kindersitz?",
+          "a": "Ja, Kinder unter 150 cm brauchen einen Kindersitz oder eine Sitzerhöhung, und Kinder unter 5 Jahren dürfen nicht vorne sitzen."
+        },
+        {
+          "q": "Was kann man im Winter mit Kindern auf Zypern unternehmen?",
+          "a": "Die Zoos von Paphos und Limassol, der Camel Park in Mazotos und das Aquarium in Protaras sind ganzjährig geöffnet, ebenso die antiken Stätten, und im Januar und Februar kann auf dem Olympos Schnee liegen."
+        },
+        {
+          "q": "Zahlen Kinder in Museen und antiken Stätten?",
+          "a": "An den staatlichen Stätten und Museen haben Kinder unter 12 in Begleitung eines Erwachsenen freien Eintritt."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Cypern med barn",
+      "h1": "Cypern med barn: stränder, vattenparker, djur och bra att veta",
+      "seoTitle": "Cypern med barn: stränder, vattenparker, djurparker",
+      "desc": "Cypern med barn: grunda stränder, vattenparker, djurparker, sevärdheter som barn gillar och regler för bilbarnstolar, bussar, strandflaggor och vård.",
+      "kicker": "Lugna sandstränder, tre vattenparker, djur och praktiska regler",
+      "lead": "Cypern är enkelt med barn: korta avstånd, varmt hav från juni till oktober, många sandstränder med grunt vatten och människor som är vänliga mot små gäster. Den här guiden samlar de platser på vår sajt som passar familjer bäst, från stränder och vattenparker till djurparker och djurgårdar, och de regler som är bra att känna till före resan: bilbarnstolar, bussbiljetter, strandflaggor och läkare.",
+      "facts": [
+        {
+          "k": "Varmt hav",
+          "v": "Cirka 21 °C i maj, 28–30 °C i augusti"
+        },
+        {
+          "k": "Vattenparker",
+          "v": "Bara från våren till oktober"
+        },
+        {
+          "k": "Öppet på vintern",
+          "v": "Djurparker, Camel Park, akvarium, antika platser"
+        },
+        {
+          "k": "Bilbarnstol",
+          "v": "Krav under 150 cm"
+        },
+        {
+          "k": "Antika platser",
+          "v": "Gratis under 12 år med en vuxen"
+        },
+        {
+          "k": "Nödnummer",
+          "v": "112 eller 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Var ska man bo",
+          "p": [
+            "Med små barn är öster och väster enklast. Protaras och Ayia Napa har flest sandiga, grunda vikar med lugnt vatten, och stora familjehotell med barnklubbar och vattenrutschbanor. Runt Pafos är även Coral Bay och stadsstränderna i Geroskipou grunda och sandiga, och sevärdheterna i Pafos ligger nära. Limassol passar familjer som vill bo i en stad med en lång strandpromenad och stranden Lady's Mile i närheten. Larnaca ligger närmast den största flygplatsen, med stadsstranden Finikoudes och Mackenzie en kort promenad bort."
+          ]
+        },
+        {
+          "h": "När ska man åka",
+          "p": [
+            "Maj, juni, september och oktober är de bästa månaderna: havet är tillräckligt varmt och dagarna är inte för heta. I juli och augusti är det ofta över 33 °C vid kusten, och hälsoministeriet råder att hålla barn borta från solen mellan 11.00 och 17.00. Från november till mars är havet svalt, men djurparkerna, djurgårdarna och de antika platserna är öppna, och i januari och februari kan det ligga snö på Olympos."
+          ]
+        }
+      ],
+      "itemsH": "Platser som barn gillar",
+      "itemsP": "Först stränder, sedan vattenparker, djur, sevärdheter och bergen. Varje plats länkar till sin egen sida på vår sajt, där en sådan finns.",
+      "items": {
+        "coral-bay": {
+          "k": "Pafos. En sandig vik med grunt, lugnt vatten",
+          "p": [
+            "En bred sandbåge norr om Pafos där botten sluttar svagt, med livräddare under säsongen, solsängar och kaféer bakom stranden."
+          ],
+          "chips": [
+            "Sand",
+            "Grunt",
+            "Livräddare under säsong"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Klart, grunt vatten och en liten ö",
+          "p": [
+            "Den mest kända viken i Protaras, med fin sand och vatten som är grunt långt ut. Det är trångt på sommaren, så kom tidigt."
+          ],
+          "chips": [
+            "Sand",
+            "Grunt",
+            "Trångt i augusti"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. En lång, lugn strand med plats för alla",
+          "p": [
+            "Flera kilometer grå sand söder om Limassols hamn, med grunt vatten och plats även på sommaren. Ta med skugga: det finns få träd."
+          ],
+          "chips": [
+            "Sand",
+            "Grunt",
+            "Gott om plats"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Pafos, Geroskipou. Vågbassäng, lazy river och piratskepp",
+          "p": [
+            "Vattenparken i Pafosområdet, med snabba rutschbanor för större barn och ett piratskepp med plaskområde för de små. Öppet ungefär från slutet av mars till oktober."
+          ],
+          "chips": [
+            "Bara sommartid",
+            "Alla åldrar"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. En vattenpark i polynesisk stil",
+          "p": [
+            "Vattenparken i Limassolområdet, öppen sedan 1999, från maj till början av oktober och inte alla dagar. År 2026 var den öppen från 8 maj till 11 oktober."
+          ],
+          "chips": [
+            "Bara sommartid",
+            "Ring innan ni åker"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. En stor vattenpark med grekiska myter som tema",
+          "p": [
+            "Rutschbanor och bassänger som var och en är uppkallad efter en grekisk myt, med solsängar och parkering i biljetten. Säsongen 2027 börjar den 26 mars."
+          ],
+          "chips": [
+            "Från 26 mars 2027",
+            "Hela dagen"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, nära Agios Georgios. Fåglar, giraffer och papegojshow",
+          "p": [
+            "En stor privat djurpark i bergen norr om Pafos, öppen alla dagar året runt från 09.00; från november till mars stänger den 17.00. En show med aror och ugglor visas tre gånger om dagen, och att träffa lemurerna, girafferna eller elefanterna kostar extra och betalas kontant.",
+            "Djurparken visar inte sina priser på webbplatsen; fråga på +357 26 813 852."
+          ],
+          "chips": [
+            "Öppet året runt",
+            "Shower"
+          ],
+          "n": "Pafos zoo"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, i stadsparken. En liten djurpark i stan",
+          "p": [
+            "En liten djurpark som drivs av staden i den allmänna parken vid strandpromenaden. Vuxna betalar 5 €, barn 5–15 år 2 €, barn under 5 kommer in gratis, och en familj med två vuxna och två barn betalar 12 €. Den öppnar 09.00 och stänger mellan 16.00 på vintern och 19.00 på sommaren."
+          ],
+          "chips": [
+            "Öppet året runt",
+            "Billigt",
+            "I stan"
+          ],
+          "n": "Limassols zoo"
+        },
+        "camel-park": {
+          "k": "Mazotos, nära Larnacas flygplats. Kameler och en liten djurpark",
+          "p": [
+            "En familjegård med ett sextiotal kameler och mer än 100 andra djur, från strutsar till alpackor och wallabyer. Barn kan rida på kamel. Inträdet är 8 € för vuxna och 5 € för barn; på vintern är det öppet 09.00–17.00."
+          ],
+          "chips": [
+            "Öppet året runt",
+            "Kamelridning"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Fiskar, pingviner och krokodiler i tropiska trädgårdar",
+          "p": [
+            "En akvariepark vid vägen in till Protaras, med rockor, pirayor, krokodiler och humboldtpingviner. Från november till mars är den öppen 09.00–16.00; stängt den 24, 25 och 31 december och den 1 januari."
+          ],
+          "chips": [
+            "Öppet året runt",
+            "Regnig dag"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Pafos. Underjordiska gravar som barn kan klättra ner i",
+          "p": [
+            "Klipphuggna gravar vid havet, med trappor ner till underjordiska rum och gårdar. Barn tycker mer om att utforska dem än mosaikerna. Det finns lite skugga, så kom tidigt eller sent på dagen på sommaren."
+          ],
+          "chips": [
+            "Gratis under 12 år",
+            "Lite skugga"
+          ]
+        },
+        "tala-cats": {
+          "k": "Nära Pafos. Hundratals katter på ett katthem",
+          "p": [
+            "Ett katthem vid klostret Agios Neophytos, som drivs av volontärer och med gåvor. Barn kan klappa de tama katterna."
+          ],
+          "chips": [
+            "Gåvor",
+            "Djur"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. En gammal station med ett kort spår",
+          "p": [
+            "Den västra ändstationen för öns gamla smalspåriga järnväg, restaurerad med ungefär 100 m spår och gamla vagnar. Gratis inträde; ett bra stopp på vägen upp i bergen."
+          ],
+          "chips": [
+            "Gratis",
+            "Litet"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Snö på vintern, skogsstigar på sommaren",
+          "p": [
+            "Cyperns högsta punkt. I januari och februari, de år det kommer snö, öppnar ett litet skidområde och familjer kommer hit för att åka pulka. Resten av året går lätta leder genom tallskogen, och det är mycket svalare än vid kusten."
+          ],
+          "chips": [
+            "Snö på vintern",
+            "Svalt på sommaren"
+          ]
+        }
+      },
+      "table": {
+        "h": "Säsong och pris i korthet",
+        "note": "Så långt vi kunnat bekräfta i slutet av december 2026. Fråga stället innan ni åker.",
+        "cols": [
+          "Plats",
+          "Säsong",
+          "Barn"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Ungefär slutet av mars–oktober",
+            "Se parkens webbplats"
+          ],
+          "fasouri": [
+            "Maj–början av oktober",
+            "Inte publicerat"
+          ],
+          "waterworld": [
+            "Från 26 mars 2027",
+            "Se parkens webbplats"
+          ],
+          "pafos-zoo": [
+            "Året runt",
+            "Inte publicerat"
+          ],
+          "limassol-zoo": [
+            "Året runt",
+            "2 € (5–15 år), under 5 gratis"
+          ],
+          "camel-park": [
+            "Året runt",
+            "5 €"
+          ],
+          "aquarium": [
+            "Året runt",
+            "Se akvariets webbplats"
+          ],
+          "tombs-of-the-kings": [
+            "Året runt",
+            "Gratis under 12 år"
+          ],
+          "railway-museum": [
+            "Året runt",
+            "Gratis"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Bilbarnstolar",
+          "p": [
+            "Barn som är kortare än 150 cm ska åka i en stol som passar dem: en bilbarnstol upp till 135 cm och en bälteskudde från 135 till 150 cm, enligt polisen. Barn under 5 år får inte sitta fram, och polisen råder att alla under 16 år sitter bak; om ett barn ändå sitter fram i en bakåtvänd stol måste krockkudden vara avstängd. Biluthyrare hyr ut stolar som tillval; boka dem tillsammans med bilen och kontrollera dem själv."
+          ]
+        },
+        {
+          "h": "Bussar och biljetter",
+          "p": [
+            "På bussarna i Nicosia och Larnaca åker barn under 6 år gratis och barn 6–18 år betalar halva priset, med id-handling. I Pafos åker barn upp till 5 år gratis och betalar halva priset upp till 12 år. På Antikvitetsavdelningens platser och museer går barn under 12 år in gratis med en vuxen."
+          ]
+        },
+        {
+          "h": "På stranden",
+          "p": [
+            "Livräddare arbetar på organiserade stränder från våren till oktober, oftast till 17.00 eller 18.00, och 2026 stod flera torn tomma på grund av personalbrist. En röd flagga över en gul markerar den bevakade zonen, gul betyder var försiktig, röd betyder badförbud och en lila flagga betyder maneter. En orange vindstrut betyder att uppblåsbara leksaker inte är tillåtna, eftersom vinden kan föra ut dem till havs."
+          ]
+        },
+        {
+          "h": "Läkare och apotek",
+          "p": [
+            "Nödnumren är 112 och 199. Cyperns barnsjukhus är Archbishop Makarios III i Nicosia; dess akutmottagning finns sedan 2023 på Nicosia General Hospital. Med ett europeiskt sjukförsäkringskort kostar ett besök på en offentlig akutmottagning 10 € och hos en allmänläkare 3 €. Jourapoteken för natten listas varje dag per stad i Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Hetta",
+          "p": [
+            "Håll barnen i skuggan mitt på dagen på sommaren, ge dem vatten ofta, använd hatt och solkräm, och lämna aldrig ett barn i en parkerad bil, inte ens en minut."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Vilken del av Cypern är bäst med små barn?",
+          "a": "Protaras och Ayia Napa har flest grunda sandvikar och familjehotell; Coral Bay och Geroskipou nära Pafos är också bra."
+        },
+        {
+          "q": "Är vattenparkerna på Cypern öppna på vintern?",
+          "a": "Nej. De öppnar på våren: WaterWorld i Ayia Napa från den 26 mars 2027, parken i Pafos från ungefär slutet av mars och Fasouri i Limassol från maj."
+        },
+        {
+          "q": "Behöver barn bilbarnstol på Cypern?",
+          "a": "Ja, barn under 150 cm ska använda bilbarnstol eller bälteskudde, och barn under 5 år får inte sitta fram."
+        },
+        {
+          "q": "Vad kan man göra med barn på Cypern på vintern?",
+          "a": "Djurparkerna i Pafos och Limassol, Camel Park i Mazotos och akvariet i Protaras är öppna året runt, liksom de antika platserna, och i januari och februari kan det ligga snö på Olympos."
+        },
+        {
+          "q": "Betalar barn på museer och antika platser?",
+          "a": "På statens platser och museer går barn under 12 år in gratis med en vuxen."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Cipru cu copiii",
+      "h1": "Cipru cu copiii: plaje, parcuri acvatice, animale și ce trebuie știut",
+      "seoTitle": "Cipru cu copiii: plaje, aquaparkuri, grădini zoo, sfaturi",
+      "desc": "Cipru cu copiii: plaje cu apă mică, parcuri acvatice, grădini zoologice, locuri pentru copii și regulile pentru scaune auto, autobuze, steaguri și sănătate.",
+      "kicker": "Plaje liniștite cu nisip, trei parcuri acvatice, animale și reguli practice",
+      "lead": "Ciprul e ușor cu copiii: distanțe scurte, mare caldă din iunie până în octombrie, multe plaje cu nisip și apă puțin adâncă și oameni amabili cu micii oaspeți. Acest ghid adună locurile de pe site-ul nostru care se potrivesc cel mai bine familiilor, de la plaje și parcuri acvatice la grădini zoologice și ferme cu animale, plus regulile bune de știut înainte de plecare: scaune auto, bilete de autobuz, steaguri pe plajă și medici.",
+      "facts": [
+        {
+          "k": "Mare caldă",
+          "v": "Circa 21 °C în mai, 28–30 °C în august"
+        },
+        {
+          "k": "Parcuri acvatice",
+          "v": "Doar din primăvară până în octombrie"
+        },
+        {
+          "k": "Deschise iarna",
+          "v": "Grădini zoo, Camel Park, acvariu, situri antice"
+        },
+        {
+          "k": "Scaun auto",
+          "v": "Obligatoriu sub 150 cm"
+        },
+        {
+          "k": "Situri antice",
+          "v": "Gratuit sub 12 ani, cu un adult"
+        },
+        {
+          "k": "Urgențe",
+          "v": "112 sau 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Unde să stați",
+          "p": [
+            "Cu copii mici, estul și vestul sunt cele mai comode. Protaras și Ayia Napa au cele mai multe golfuri cu nisip, puțin adânci și cu apă liniștită, și hoteluri mari pentru familii, cu cluburi pentru copii și tobogane. În jurul orașului Paphos, Coral Bay și plajele din Geroskipou sunt și ele cu nisip și puțin adânci, iar obiectivele din Paphos sunt aproape. Limassol li se potrivește familiilor care vor un oraș cu o promenadă lungă și cu plaja Lady's Mile în apropiere. Larnaca e cel mai aproape de aeroportul principal, cu plaja orașului, Finikoudes, și cu Mackenzie la câțiva pași."
+          ]
+        },
+        {
+          "h": "Când să mergeți",
+          "p": [
+            "Mai, iunie, septembrie și octombrie sunt cele mai bune luni: marea e destul de caldă, iar zilele nu sunt prea fierbinți. În iulie și august, pe coastă sunt des peste 33 °C, iar Ministerul Sănătății recomandă ca între 11:00 și 17:00 copiii să fie ținuți departe de soare. Din noiembrie până în martie marea e rece, dar grădinile zoologice, parcurile cu animale și siturile antice sunt deschise, iar în ianuarie și februarie poate fi zăpadă pe Muntele Olympus."
+          ]
+        }
+      ],
+      "itemsH": "Locuri care le plac copiilor",
+      "itemsP": "Întâi plajele, apoi parcurile acvatice, animalele, obiectivele și munții. Fiecare loc are link către pagina lui de pe site-ul nostru, acolo unde există.",
+      "items": {
+        "coral-bay": {
+          "k": "Paphos. Un golf cu nisip și apă puțin adâncă și liniștită",
+          "p": [
+            "Un semicerc larg de nisip la nord de Paphos, cu fundul în pantă lină, salvamari în sezon, șezlonguri și cafenele în spatele plajei."
+          ],
+          "chips": [
+            "Nisip",
+            "Apă mică",
+            "Salvamari în sezon"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Apă limpede și puțin adâncă și o insuliță",
+          "p": [
+            "Cel mai cunoscut golf din Protaras, cu nisip fin și apă care rămâne mică până departe de mal. Vara e aglomerat; veniți devreme."
+          ],
+          "chips": [
+            "Nisip",
+            "Apă mică",
+            "Aglomerat în august"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. O plajă lungă și liniștită, cu loc pentru toți",
+          "p": [
+            "Câțiva kilometri de nisip gri la sud de portul din Limassol, cu apă puțin adâncă și loc chiar și vara. Luați-vă umbrelă: copacii sunt puțini."
+          ],
+          "chips": [
+            "Nisip",
+            "Apă mică",
+            "Spațiu"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Paphos, Geroskipou. Piscină cu valuri, râu leneș, corabie de pirați",
+          "p": [
+            "Parcul acvatic al zonei Paphos, cu tobogane rapide pentru copiii mai mari și o corabie de pirați cu zonă de joacă în apă pentru cei mici. Deschis cam de la sfârșitul lui martie până în octombrie."
+          ],
+          "chips": [
+            "Doar vara",
+            "Toate vârstele"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. Un parc acvatic în stil polinezian",
+          "p": [
+            "Parcul acvatic al zonei Limassol, deschis din 1999, din mai până la începutul lui octombrie și nu în fiecare zi. În 2026 a funcționat între 8 mai și 11 octombrie."
+          ],
+          "chips": [
+            "Doar vara",
+            "Sunați înainte"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. Un parc acvatic mare, cu teme din mitologia greacă",
+          "p": [
+            "Tobogane și piscine care poartă fiecare numele unui mit grecesc, cu șezlonguri și parcare incluse în bilet. Sezonul 2027 începe pe 26 martie."
+          ],
+          "chips": [
+            "De la 26 martie 2027",
+            "O zi întreagă"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, lângă Agios Georgios. Păsări, girafe și un spectacol cu papagali",
+          "p": [
+            "O grădină zoologică privată mare, pe dealurile de la nord de Paphos, deschisă în fiecare zi a anului de la 09:00; din noiembrie până în martie se închide la 17:00. Un spectacol cu papagali ara și bufnițe are loc de trei ori pe zi, iar întâlnirea cu lemurii, girafele sau elefanții costă în plus și se plătește numerar.",
+            "Grădina zoologică nu își publică prețurile pe site; întrebați la +357 26 813 852."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Spectacole"
+          ],
+          "n": "Grădina Zoologică din Paphos"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, în Grădina Municipală. O mică grădină zoologică în oraș",
+          "p": [
+            "O grădină zoologică mică, administrată de primărie, în grădina publică de pe faleză. Adulții plătesc 5 €, copiii între 5 și 15 ani 2 €, cei sub 5 ani intră gratuit, iar o familie cu doi adulți și doi copii plătește 12 €. Se deschide la 09:00 și se închide între 16:00 iarna și 19:00 vara."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Ieftin",
+            "În oraș"
+          ],
+          "n": "Grădina Zoologică din Limassol"
+        },
+        "camel-park": {
+          "k": "Mazotos, lângă aeroportul din Larnaca. Cămile și un mic parc cu animale",
+          "p": [
+            "O fermă de familie cu vreo 60 de cămile și peste 100 de alte animale, de la struți la alpaca și canguri wallaby. Copiii pot merge pe cămilă. Intrarea costă 8 € pentru adulți și 5 € pentru copii; iarna e deschis între 09:00 și 17:00."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Plimbări cu cămila"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Pești, pinguini și crocodili în grădini tropicale",
+          "p": [
+            "Un parc cu acvariu pe drumul de intrare în Protaras, cu pisici de mare, piranha, crocodili și pinguini Humboldt. Din noiembrie până în martie e deschis între 09:00 și 16:00; închis pe 24, 25 și 31 decembrie și pe 1 ianuarie."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Pentru zile ploioase"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Paphos. Morminte subterane în care copiii pot coborî",
+          "p": [
+            "Morminte săpate în stâncă lângă mare, cu trepte care coboară în camere și curți subterane. Copiilor le place să le exploreze mai mult decât mozaicurile. Umbra e puțină, așa că vara veniți devreme sau spre seară."
+          ],
+          "chips": [
+            "Gratuit sub 12 ani",
+            "Puțină umbră"
+          ]
+        },
+        "tala-cats": {
+          "k": "Lângă Paphos. Sute de pisici într-un adăpost",
+          "p": [
+            "Un adăpost pentru pisici lângă mănăstirea Agios Neophytos, ținut de voluntari, din donații. Copiii le pot mângâia pe cele prietenoase."
+          ],
+          "chips": [
+            "Donații",
+            "Animale"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. O gară veche cu o linie scurtă",
+          "p": [
+            "Capătul de vest al vechii căi ferate înguste a insulei, restaurat, cu circa 100 m de linie și vagoane vechi. Intrarea e gratuită; o oprire bună în drum spre munte."
+          ],
+          "chips": [
+            "Gratuit",
+            "Mic"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Zăpadă iarna, poteci prin pădure vara",
+          "p": [
+            "Cel mai înalt punct al Ciprului. În ianuarie și februarie, în anii cu zăpadă, se deschide o mică zonă de schi, iar familiile vin să se dea cu sania. În restul anului, poteci ușoare traversează pădurea de pini, iar aici e mult mai răcoare decât pe coastă."
+          ],
+          "chips": [
+            "Zăpadă iarna",
+            "Răcoare vara"
+          ]
+        }
+      },
+      "table": {
+        "h": "Sezon și prețuri pe scurt",
+        "note": "Atât cât am putut confirma până la sfârșitul lui decembrie 2026. Întrebați la fața locului înainte să mergeți.",
+        "cols": [
+          "Loc",
+          "Sezon",
+          "Copii"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Cam sfârșitul lui martie–octombrie",
+            "Vedeți site-ul parcului"
+          ],
+          "fasouri": [
+            "Mai–începutul lui octombrie",
+            "Nepublicat"
+          ],
+          "waterworld": [
+            "De la 26 martie 2027",
+            "Vedeți site-ul parcului"
+          ],
+          "pafos-zoo": [
+            "Tot anul",
+            "Nepublicat"
+          ],
+          "limassol-zoo": [
+            "Tot anul",
+            "2 € (5–15 ani), sub 5 ani gratuit"
+          ],
+          "camel-park": [
+            "Tot anul",
+            "5 €"
+          ],
+          "aquarium": [
+            "Tot anul",
+            "Vedeți site-ul acvariului"
+          ],
+          "tombs-of-the-kings": [
+            "Tot anul",
+            "Gratuit sub 12 ani"
+          ],
+          "railway-museum": [
+            "Tot anul",
+            "Gratuit"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Scaune auto",
+          "p": [
+            "Copiii mai scunzi de 150 cm trebuie să călătorească într-un scaun potrivit: un scaun auto până la 135 cm și un înălțător de la 135 la 150 cm, spune poliția. Copiii sub 5 ani nu au voie pe locul din față, iar poliția recomandă ca toți cei sub 16 ani să stea în spate; dacă un copil stă totuși în față într-un scaun orientat spre spate, airbagul trebuie dezactivat. Firmele de închirieri oferă scaune contra cost; rezervați-le odată cu mașina și verificați-le singuri."
+          ]
+        },
+        {
+          "h": "Autobuze și bilete",
+          "p": [
+            "În autobuzele din Nicosia și Larnaca, copiii sub 6 ani circulă gratuit, iar cei între 6 și 18 ani plătesc jumătate, cu un act de identitate. În Paphos, copiii până la 5 ani circulă gratuit, iar până la 12 ani plătesc jumătate. La siturile și muzeele Departamentului de Antichități, copiii sub 12 ani însoțiți de un adult intră gratuit."
+          ]
+        },
+        {
+          "h": "La plajă",
+          "p": [
+            "Salvamarii lucrează pe plajele amenajate din primăvară până în octombrie, de obicei până la 17:00 sau 18:00, iar în 2026 mai multe turnuri au rămas goale din lipsă de personal. Un steag roșu deasupra unuia galben marchează zona supravegheată, galbenul înseamnă atenție, roșul înseamnă scăldat interzis, iar un steag mov înseamnă meduze. O mânecă de vânt portocalie înseamnă că obiectele gonflabile sunt interzise, pentru că vântul le poate duce în larg."
+          ]
+        },
+        {
+          "h": "Medici și farmacii",
+          "p": [
+            "Numerele de urgență sunt 112 și 199. Spitalul de copii al Ciprului este Spitalul Arhiepiscop Makarios III din Nicosia; din 2023, unitatea sa de primiri urgențe funcționează la Spitalul General din Nicosia. Cu Cardul european de asigurări sociale de sănătate, o vizită la o unitate publică de urgențe costă 10 €, iar la un medic de familie 3 €. Farmaciile de gardă pentru noapte sunt publicate zilnic, pe orașe, în Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Căldura",
+          "p": [
+            "Vara, țineți copiii la umbră la prânz, dați-le des apă, folosiți pălării și cremă de protecție solară și nu lăsați niciodată un copil într-o mașină parcată, nici măcar un minut."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Ce zonă a Ciprului e cea mai bună cu copii mici?",
+          "a": "Protaras și Ayia Napa au cele mai multe golfuri cu nisip și apă mică și hoteluri pentru familii; Coral Bay și Geroskipou, lângă Paphos, sunt și ele bune."
+        },
+        {
+          "q": "Sunt deschise iarna parcurile acvatice din Cipru?",
+          "a": "Nu. Se deschid din primăvară: WaterWorld din Ayia Napa de la 26 martie 2027, parcul din Paphos cam de la sfârșitul lui martie, Fasouri din Limassol din mai."
+        },
+        {
+          "q": "Au nevoie copiii de scaun auto în Cipru?",
+          "a": "Da, copiii sub 150 cm trebuie să folosească un scaun auto sau un înălțător, iar copiii sub 5 ani nu au voie pe locul din față."
+        },
+        {
+          "q": "Ce putem face cu copiii în Cipru iarna?",
+          "a": "Grădinile zoologice din Paphos și Limassol, Camel Park din Mazotos și acvariul din Protaras sunt deschise tot anul, la fel și siturile antice, iar în ianuarie și februarie poate fi zăpadă pe Muntele Olympus."
+        },
+        {
+          "q": "Plătesc copiii la muzee și la siturile antice?",
+          "a": "La siturile și muzeele statului, copiii sub 12 ani însoțiți de un adult intră gratuit."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Chypre avec des enfants",
+      "h1": "Chypre avec des enfants : plages, parcs aquatiques, animaux et infos utiles",
+      "seoTitle": "Chypre en famille : plages, parcs aquatiques, zoos",
+      "desc": "Chypre avec des enfants : plages peu profondes, parcs aquatiques, zoos, visites pour les petits et les règles sur sièges auto, bus, drapeaux et santé.",
+      "kicker": "Plages de sable calmes, trois parcs aquatiques, des animaux et des règles pratiques",
+      "lead": "Chypre est facile avec des enfants : les distances sont courtes, la mer est chaude de juin à octobre, beaucoup de plages de sable ont une eau peu profonde, et les gens sont gentils avec les petits visiteurs. Ce guide réunit les lieux de notre site qui conviennent le mieux aux familles, des plages et parcs aquatiques aux zoos et fermes d'animaux, ainsi que les règles à connaître avant de partir : sièges auto, tarifs des bus, drapeaux de plage et médecins.",
+      "facts": [
+        {
+          "k": "Mer chaude",
+          "v": "Environ 21 °C en mai, 28–30 °C en août"
+        },
+        {
+          "k": "Parcs aquatiques",
+          "v": "Du printemps à octobre seulement"
+        },
+        {
+          "k": "Ouvert en hiver",
+          "v": "Zoos, Camel Park, aquarium, sites antiques"
+        },
+        {
+          "k": "Siège auto",
+          "v": "Obligatoire sous 150 cm"
+        },
+        {
+          "k": "Sites antiques",
+          "v": "Gratuit avant 12 ans avec un adulte"
+        },
+        {
+          "k": "Urgences",
+          "v": "112 ou 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Où loger",
+          "p": [
+            "Avec de jeunes enfants, l'est et l'ouest sont les plus simples. Protaras et Ayia Napa ont le plus de criques de sable peu profondes à l'eau calme, et de grands hôtels familiaux avec clubs enfants et toboggans. Autour de Paphos, Coral Bay et les plages de Geroskipou sont elles aussi sablonneuses et peu profondes, et les sites de Paphos sont tout près. Limassol convient aux familles qui veulent une ville avec une longue promenade en bord de mer et la plage de Lady's Mile à proximité. Larnaca est la plus proche du principal aéroport, avec la plage de Finikoudes en ville et Mackenzie à quelques minutes à pied."
+          ]
+        },
+        {
+          "h": "Quand partir",
+          "p": [
+            "Mai, juin, septembre et octobre sont les meilleurs mois : la mer est assez chaude et les journées ne sont pas trop torrides. En juillet et en août, il fait souvent plus de 33 °C sur la côte, et le ministère de la Santé conseille de garder les enfants à l'abri du soleil entre 11:00 et 17:00. De novembre à mars, la mer est fraîche, mais les zoos, les parcs animaliers et les sites antiques sont ouverts, et en janvier et février il peut y avoir de la neige sur le mont Olympe."
+          ]
+        }
+      ],
+      "itemsH": "Les lieux que les enfants aiment",
+      "itemsP": "D'abord les plages, puis les parcs aquatiques, les animaux, les visites et la montagne. Chaque lieu renvoie à sa propre page sur notre site, quand elle existe.",
+      "items": {
+        "coral-bay": {
+          "k": "Paphos. Une baie de sable à l'eau calme et peu profonde",
+          "p": [
+            "Un large croissant de sable au nord de Paphos, où le fond descend en pente douce, avec des sauveteurs en saison, des transats et des cafés derrière la plage."
+          ],
+          "chips": [
+            "Sable",
+            "Peu profond",
+            "Sauveteurs en saison"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Une eau claire et peu profonde, et un îlot",
+          "p": [
+            "La baie la plus connue de Protaras, avec du sable fin et une eau qui reste peu profonde loin du bord. Elle est très fréquentée en été ; venez tôt."
+          ],
+          "chips": [
+            "Sable",
+            "Peu profond",
+            "Bondé en août"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. Une longue plage tranquille, avec de la place pour tous",
+          "p": [
+            "Plusieurs kilomètres de sable gris au sud du port de Limassol, avec une eau peu profonde et de la place même en été. Prévoyez de l'ombre : il y a peu d'arbres."
+          ],
+          "chips": [
+            "Sable",
+            "Peu profond",
+            "De l'espace"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Paphos, Geroskipou. Piscine à vagues, rivière lente, bateau pirate",
+          "p": [
+            "Le parc aquatique de la région de Paphos, avec des toboggans rapides pour les plus grands et un bateau pirate avec une zone de jeux d'eau pour les petits. Ouvert environ de fin mars à octobre."
+          ],
+          "chips": [
+            "Été seulement",
+            "Tous âges"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. Un parc aquatique de style polynésien",
+          "p": [
+            "Le parc aquatique de la région de Limassol, ouvert depuis 1999, de mai à début octobre et pas tous les jours. En 2026, il a fonctionné du 8 mai au 11 octobre."
+          ],
+          "chips": [
+            "Été seulement",
+            "Appelez avant d'y aller"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. Un grand parc aquatique sur le thème des mythes grecs",
+          "p": [
+            "Des toboggans et des piscines qui portent chacun le nom d'un mythe grec, avec transats et parking compris dans le billet. La saison 2027 commence le 26 mars."
+          ],
+          "chips": [
+            "À partir du 26 mars 2027",
+            "Une journée entière"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, près d'Agios Georgios. Oiseaux, girafes et spectacle de perroquets",
+          "p": [
+            "Un grand zoo privé sur les collines au nord de Paphos, ouvert tous les jours de l'année à partir de 09:00 ; de novembre à mars, il ferme à 17:00. Un spectacle avec des aras et des chouettes a lieu trois fois par jour, et la rencontre avec les lémuriens, les girafes ou les éléphants se paie en supplément, en espèces.",
+            "Le zoo ne publie pas ses tarifs sur son site ; renseignez-vous au +357 26 813 852."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Spectacles"
+          ],
+          "n": "Zoo de Paphos"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, dans le Jardin municipal. Un petit zoo en ville",
+          "p": [
+            "Un petit zoo géré par la ville, dans le jardin public du front de mer. Les adultes paient 5 €, les enfants de 5 à 15 ans 2 €, les moins de 5 ans entrent gratuitement, et une famille de deux adultes et deux enfants paie 12 €. Il ouvre à 09:00 et ferme entre 16:00 en hiver et 19:00 en été."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Bon marché",
+            "En ville"
+          ],
+          "n": "Zoo de Limassol"
+        },
+        "camel-park": {
+          "k": "Mazotos, près de l'aéroport de Larnaca. Des chameaux et un petit parc animalier",
+          "p": [
+            "Une ferme familiale avec une soixantaine de chameaux et plus de 100 autres animaux, des autruches aux alpagas et aux wallabies. Les enfants peuvent monter à dos de chameau. L'entrée coûte 8 € pour les adultes et 5 € pour les enfants ; en hiver, c'est ouvert de 09:00 à 17:00."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Balades à dos de chameau"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Poissons, manchots et crocodiles dans des jardins tropicaux",
+          "p": [
+            "Un parc aquarium sur la route qui entre dans Protaras, avec des raies, des piranhas, des crocodiles et des manchots de Humboldt. De novembre à mars, il ouvre de 09:00 à 16:00 ; fermé les 24, 25 et 31 décembre et le 1er janvier."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Jour de pluie"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Paphos. Des tombes souterraines où les enfants peuvent descendre",
+          "p": [
+            "Des tombes taillées dans la roche au bord de la mer, avec des marches qui descendent vers des salles et des cours souterraines. Les enfants préfèrent les explorer plutôt que voir les mosaïques. Il y a peu d'ombre : en été, venez tôt ou en fin de journée."
+          ],
+          "chips": [
+            "Gratuit avant 12 ans",
+            "Peu d'ombre"
+          ]
+        },
+        "tala-cats": {
+          "k": "Près de Paphos. Des centaines de chats dans un refuge",
+          "p": [
+            "Un refuge pour chats près du monastère d'Agios Neophytos, tenu par des bénévoles et financé par des dons. Les enfants peuvent caresser les plus sociables."
+          ],
+          "chips": [
+            "Dons",
+            "Animaux"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. Une ancienne gare avec une courte voie",
+          "p": [
+            "Le terminus ouest de l'ancien chemin de fer à voie étroite de l'île, restauré avec environ 100 m de voie et de vieux wagons. Entrée gratuite ; une bonne halte sur la route de la montagne."
+          ],
+          "chips": [
+            "Gratuit",
+            "Petit"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Neige en hiver, sentiers en forêt en été",
+          "p": [
+            "Le point culminant de Chypre. En janvier et février, les années où il neige, un petit domaine skiable ouvre et les familles viennent faire de la luge. Le reste de l'année, des sentiers faciles traversent la forêt de pins, et il fait bien plus frais que sur la côte."
+          ],
+          "chips": [
+            "Neige en hiver",
+            "Frais en été"
+          ]
+        }
+      },
+      "table": {
+        "h": "Saisons et tarifs en bref",
+        "note": "D'après ce que nous avons pu confirmer fin décembre 2026. Renseignez-vous auprès du lieu avant d'y aller.",
+        "cols": [
+          "Lieu",
+          "Saison",
+          "Enfants"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Environ fin mars–octobre",
+            "Voir le site du parc"
+          ],
+          "fasouri": [
+            "Mai–début octobre",
+            "Non publié"
+          ],
+          "waterworld": [
+            "À partir du 26 mars 2027",
+            "Voir le site du parc"
+          ],
+          "pafos-zoo": [
+            "Toute l'année",
+            "Non publié"
+          ],
+          "limassol-zoo": [
+            "Toute l'année",
+            "2 € (5–15 ans), gratuit avant 5 ans"
+          ],
+          "camel-park": [
+            "Toute l'année",
+            "5 €"
+          ],
+          "aquarium": [
+            "Toute l'année",
+            "Voir le site de l'aquarium"
+          ],
+          "tombs-of-the-kings": [
+            "Toute l'année",
+            "Gratuit avant 12 ans"
+          ],
+          "railway-museum": [
+            "Toute l'année",
+            "Gratuit"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Sièges auto",
+          "p": [
+            "Les enfants de moins de 150 cm doivent voyager dans un siège adapté : un siège auto jusqu'à 135 cm et un rehausseur de 135 à 150 cm, selon la police. Les enfants de moins de 5 ans ne peuvent pas s'asseoir à l'avant, et la police conseille de garder tous les moins de 16 ans à l'arrière ; si un enfant est quand même assis à l'avant dans un siège dos à la route, l'airbag doit être désactivé. Les loueurs proposent des sièges en option ; réservez-les avec la voiture et vérifiez-les vous-même."
+          ]
+        },
+        {
+          "h": "Bus et billets",
+          "p": [
+            "Dans les bus de Nicosie et de Larnaca, les enfants de moins de 6 ans voyagent gratuitement et ceux de 6 à 18 ans paient moitié prix, sur présentation d'une pièce d'identité. À Paphos, les enfants voyagent gratuitement jusqu'à 5 ans et paient moitié prix jusqu'à 12 ans. Sur les sites et dans les musées du Département des Antiquités, les enfants de moins de 12 ans accompagnés d'un adulte entrent gratuitement."
+          ]
+        },
+        {
+          "h": "À la plage",
+          "p": [
+            "Les sauveteurs surveillent les plages aménagées du printemps à octobre, en général jusqu'à 17:00 ou 18:00, et en 2026 plusieurs postes sont restés vides faute de personnel. Un drapeau rouge au-dessus d'un jaune marque la zone surveillée, le jaune signifie prudence, le rouge baignade interdite, et un drapeau violet signale des méduses. Une manche à air orange signifie que les engins gonflables sont interdits, car le vent peut les emporter vers le large."
+          ]
+        },
+        {
+          "h": "Médecins et pharmacies",
+          "p": [
+            "Les numéros d'urgence sont le 112 et le 199. L'hôpital pour enfants de Chypre est l'hôpital Archevêque Makarios III, à Nicosie ; ses urgences fonctionnent depuis 2023 à l'hôpital général de Nicosie. Avec la carte européenne d'assurance maladie, un passage aux urgences publiques coûte 10 € et une consultation chez un généraliste 3 €. Les pharmacies de garde de nuit sont publiées chaque jour, par ville, dans le Cyprus Mail."
+          ]
+        },
+        {
+          "h": "Chaleur",
+          "p": [
+            "En été, gardez les enfants à l'ombre à midi, faites-les boire souvent, utilisez chapeaux et crème solaire, et ne laissez jamais un enfant dans une voiture garée, même une minute."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Quelle partie de Chypre est la meilleure avec de jeunes enfants ?",
+          "a": "Protaras et Ayia Napa ont le plus de criques de sable peu profondes et d'hôtels familiaux ; Coral Bay et Geroskipou, près de Paphos, sont aussi de bons choix."
+        },
+        {
+          "q": "Les parcs aquatiques de Chypre sont-ils ouverts en hiver ?",
+          "a": "Non. Ils ouvrent au printemps : WaterWorld à Ayia Napa à partir du 26 mars 2027, le parc de Paphos vers la fin mars, Fasouri à Limassol à partir de mai."
+        },
+        {
+          "q": "Les enfants ont-ils besoin d'un siège auto à Chypre ?",
+          "a": "Oui, les enfants de moins de 150 cm doivent utiliser un siège auto ou un rehausseur, et les moins de 5 ans ne peuvent pas s'asseoir à l'avant."
+        },
+        {
+          "q": "Que faire avec des enfants à Chypre en hiver ?",
+          "a": "Les zoos de Paphos et de Limassol, le Camel Park de Mazotos et l'aquarium de Protaras sont ouverts toute l'année, tout comme les sites antiques, et en janvier et février il peut y avoir de la neige sur le mont Olympe."
+        },
+        {
+          "q": "Les enfants paient-ils dans les musées et sur les sites antiques ?",
+          "a": "Sur les sites et dans les musées de l'État, les enfants de moins de 12 ans accompagnés d'un adulte entrent gratuitement."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Ciprus gyerekekkel",
+      "h1": "Ciprus gyerekekkel: strandok, víziparkok, állatok és tudnivalók",
+      "seoTitle": "Ciprus gyerekekkel: strandok, víziparkok, állatkertek",
+      "desc": "Ciprus gyerekekkel: sekély vizű strandok, víziparkok, állatkertek, gyerekbarát látnivalók és a szabályok a gyerekülésről, buszokról, zászlókról és orvosokról.",
+      "kicker": "Nyugodt homokos strandok, három vízipark, állatok és gyakorlati szabályok",
+      "lead": "Cipruson könnyű gyerekekkel utazni: rövidek a távolságok, júniustól októberig meleg a tenger, sok a homokos, sekély vizű strand, és az emberek kedvesek a kis vendégekkel. Ez az útmutató összegyűjti oldalunkról a családoknak legjobban megfelelő helyeket, a strandoktól és víziparkoktól az állatkertekig és állatfarmokig, valamint azokat a szabályokat, amelyeket indulás előtt érdemes ismerni: gyerekülés, buszjegyek, strandzászlók és orvosok.",
+      "facts": [
+        {
+          "k": "Meleg tenger",
+          "v": "Májusban kb. 21 °C, augusztusban 28–30 °C"
+        },
+        {
+          "k": "Víziparkok",
+          "v": "Csak tavasztól októberig"
+        },
+        {
+          "k": "Télen is nyitva",
+          "v": "Állatkertek, Camel Park, akvárium, ókori helyszínek"
+        },
+        {
+          "k": "Gyerekülés",
+          "v": "150 cm alatt kötelező"
+        },
+        {
+          "k": "Ókori helyszínek",
+          "v": "12 év alatt ingyenes felnőtt kíséretében"
+        },
+        {
+          "k": "Segélyhívó",
+          "v": "112 vagy 199"
+        }
+      ],
+      "body": [
+        {
+          "h": "Hol szálljon meg",
+          "p": [
+            "Kis gyerekekkel a sziget keleti és nyugati része a legkényelmesebb. Protarasban és Ayia Napában van a legtöbb homokos, sekély, nyugodt vizű öböl, és itt vannak a nagy családi szállodák gyerekklubbal és csúszdákkal. Páfosz környékén Coral Bay és Geroskipou városi strandjai szintén sekélyek és homokosak, és Páfosz látnivalói is közel vannak. Limassol azoknak a családoknak való, akik hosszú tengerparti sétánnyal rendelkező várost szeretnének, a közelben a Lady's Mile stranddal. Larnaca van a legközelebb a fő repülőtérhez, a városi Finikoudes strand és Mackenzie pedig rövid sétára van."
+          ]
+        },
+        {
+          "h": "Mikor utazzon",
+          "p": [
+            "A legjobb hónapok a május, a június, a szeptember és az október: a tenger elég meleg, a napok pedig nem túl forrók. Júliusban és augusztusban a parton gyakran 33 °C fölött van, és az Egészségügyi Minisztérium azt tanácsolja, hogy 11:00 és 17:00 között a gyerekek ne legyenek a napon. Novembertől márciusig hűvös a tenger, de az állatkertek, az állatparkok és az ókori helyszínek nyitva vannak, januárban és februárban pedig hó lehet az Olümposzon."
+          ]
+        }
+      ],
+      "itemsH": "Helyek, amelyeket a gyerekek szeretnek",
+      "itemsP": "Előbb a strandok, aztán a víziparkok, az állatok, a látnivalók és a hegyek. Mindegyik a saját oldalára mutat nálunk, ahol van ilyen.",
+      "items": {
+        "coral-bay": {
+          "k": "Páfosz. Homokos öböl sekély, nyugodt vízzel",
+          "p": [
+            "Széles, félhold alakú homokos part Páfosztól északra, lassan mélyülő vízzel, szezonban vízimentőkkel, napágyakkal és a strand mögött kávézókkal."
+          ],
+          "chips": [
+            "Homok",
+            "Sekély",
+            "Szezonban vízimentők"
+          ]
+        },
+        "fig-tree-bay": {
+          "k": "Protaras. Tiszta, sekély víz és egy kis sziget",
+          "p": [
+            "Protaras legismertebb öble, finom homokkal és messze kifelé is sekély vízzel. Nyáron zsúfolt, ezért menjen korán."
+          ],
+          "chips": [
+            "Homok",
+            "Sekély",
+            "Augusztusban zsúfolt"
+          ]
+        },
+        "ladys-mile": {
+          "k": "Limassol. Hosszú, csendes strand, ahol mindenkinek jut hely",
+          "p": [
+            "Több kilométernyi szürke homok a limassoli kikötőtől délre, sekély vízzel és nyáron is bőven elég hellyel. Vigyen napernyőt: kevés a fa."
+          ],
+          "chips": [
+            "Homok",
+            "Sekély",
+            "Sok hely"
+          ]
+        },
+        "aphrodite-waterpark": {
+          "k": "Páfosz, Geroskipou. Hullámmedence, lassú folyó, kalózhajó",
+          "p": [
+            "Páfosz környékének víziparkja, gyors csúszdákkal a nagyobb gyerekeknek és egy pancsolós kalózhajóval a kicsiknek. Nagyjából március végétől októberig van nyitva."
+          ],
+          "chips": [
+            "Csak nyáron",
+            "Minden korosztálynak"
+          ]
+        },
+        "fasouri": {
+          "k": "Limassol. Polinéziai stílusú vízipark",
+          "p": [
+            "Limassol környékének víziparkja, 1999 óta működik, májustól október elejéig, és nem minden nap. 2026-ban május 8. és október 11. között volt nyitva."
+          ],
+          "chips": [
+            "Csak nyáron",
+            "Indulás előtt telefonáljon"
+          ]
+        },
+        "waterworld": {
+          "k": "Ayia Napa. Nagy vízipark a görög mítoszok jegyében",
+          "p": [
+            "Csúszdák és medencék, mindegyik egy görög mítoszról kapta a nevét; a jegy a napágyat és a parkolást is tartalmazza. A 2027-es szezon március 26-án kezdődik."
+          ],
+          "chips": [
+            "2027. március 26-tól",
+            "Egész napos"
+          ]
+        },
+        "pafos-zoo": {
+          "k": "Peyia, Agios Georgios közelében. Madarak, zsiráfok és papagájbemutató",
+          "p": [
+            "Nagy magánállatkert a Páfosztól északra fekvő dombokon, az év minden napján 9:00-tól van nyitva; novembertől márciusig 17:00-kor zár. Arákkal és baglyokkal naponta háromszor tartanak bemutatót, a makikkal, zsiráfokkal vagy elefántokkal való találkozásért pedig külön kell fizetni, készpénzben.",
+            "Az állatkert nem teszi közzé árait a honlapján; érdeklődjön a +357 26 813 852-es számon."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Bemutatók"
+          ],
+          "n": "Páfoszi állatkert"
+        },
+        "limassol-zoo": {
+          "k": "Limassol, a Városi Kertben. Kis városi állatkert",
+          "p": [
+            "A város által fenntartott kis állatkert a tengerparti közparkban. A felnőttek 5 €-t, az 5–15 éves gyerekek 2 €-t fizetnek, az 5 év alattiak ingyen mennek be, egy két felnőttből és két gyerekből álló család pedig 12 €-t fizet. 9:00-kor nyit, és télen 16:00-kor, nyáron 19:00-kor zár."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Olcsó",
+            "A városban"
+          ],
+          "n": "Limassoli állatkert"
+        },
+        "camel-park": {
+          "k": "Mazotos, a larnacai repülőtér közelében. Tevék és egy kis állatpark",
+          "p": [
+            "Családi farm körülbelül 60 tevével és több mint 100 másik állattal, a struccoktól az alpakákon át a wallabykig. A gyerekek tevén lovagolhatnak. A belépő felnőtteknek 8 €, gyerekeknek 5 €; télen 9:00 és 17:00 között van nyitva."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Tevegelés"
+          ]
+        },
+        "aquarium": {
+          "k": "Protaras. Halak, pingvinek és krokodilok trópusi kertekben",
+          "p": [
+            "Akváriumpark a Protarasba vezető úton, rájákkal, pirájákkal, krokodilokkal és Humboldt-pingvinekkel. Novembertől márciusig 9:00 és 16:00 között van nyitva; december 24-én, 25-én és 31-én, valamint január 1-jén zárva tart."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Esős napra"
+          ]
+        },
+        "tombs-of-the-kings": {
+          "k": "Páfosz. Föld alatti sírok, ahová a gyerekek lemászhatnak",
+          "p": [
+            "Sziklába vájt sírok a tenger mellett, lépcsőkkel, amelyek föld alatti termekbe és udvarokba vezetnek. A gyerekek ezeket szívesebben fedezik fel, mint a mozaikokat. Kevés az árnyék, ezért nyáron korán vagy későn menjen."
+          ],
+          "chips": [
+            "12 év alatt ingyenes",
+            "Kevés árnyék"
+          ]
+        },
+        "tala-cats": {
+          "k": "Páfosz mellett. Több száz macska egy menhelyen",
+          "p": [
+            "Macskamenhely az Agios Neophytos kolostor mellett, amelyet önkéntesek működtetnek adományokból. A gyerekek megsimogathatják a barátságos macskákat."
+          ],
+          "chips": [
+            "Adományok",
+            "Állatok"
+          ]
+        },
+        "railway-museum": {
+          "k": "Evrychou, Troodos. Régi állomás egy rövid sínszakasszal",
+          "p": [
+            "A sziget egykori keskeny nyomtávú vasútjának nyugati végállomása, felújítva, nagyjából 100 m sínnel és régi kocsikkal. A belépés ingyenes; jó megálló a hegyek felé vezető úton."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Kicsi"
+          ]
+        },
+        "olympus": {
+          "k": "Troodos. Télen hó, nyáron erdei ösvények",
+          "p": [
+            "Ciprus legmagasabb pontja. Januárban és februárban, havas években, megnyílik egy kis síterep, és a családok szánkózni jönnek. Az év többi részében könnyű ösvények vezetnek át a fenyőerdőn, és sokkal hűvösebb van, mint a parton."
+          ],
+          "chips": [
+            "Télen hó",
+            "Nyáron hűvös"
+          ]
+        }
+      },
+      "table": {
+        "h": "Szezon és árak röviden",
+        "note": "Amennyire 2026. december végéig meg tudtuk erősíteni. Indulás előtt érdeklődjön a helyszínen.",
+        "cols": [
+          "Hely",
+          "Szezon",
+          "Gyerekek"
+        ],
+        "rows": {
+          "aphrodite-waterpark": [
+            "Kb. március vége–október",
+            "Lásd a park honlapját"
+          ],
+          "fasouri": [
+            "Május–október eleje",
+            "Nincs közzétéve"
+          ],
+          "waterworld": [
+            "2027. március 26-tól",
+            "Lásd a park honlapját"
+          ],
+          "pafos-zoo": [
+            "Egész évben",
+            "Nincs közzétéve"
+          ],
+          "limassol-zoo": [
+            "Egész évben",
+            "2 € (5–15 év), 5 év alatt ingyenes"
+          ],
+          "camel-park": [
+            "Egész évben",
+            "5 €"
+          ],
+          "aquarium": [
+            "Egész évben",
+            "Lásd az akvárium honlapját"
+          ],
+          "tombs-of-the-kings": [
+            "Egész évben",
+            "12 év alatt ingyenes"
+          ],
+          "railway-museum": [
+            "Egész évben",
+            "Ingyenes"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Gyerekülés",
+          "p": [
+            "A 150 cm-nél alacsonyabb gyerekeknek a nekik megfelelő ülésben kell utazniuk: a rendőrség szerint 135 cm-ig gyerekülésben, 135 és 150 cm között ülésmagasítón. 5 év alatti gyerek nem ülhet elöl, és a rendőrség azt tanácsolja, hogy minden 16 év alatti hátul utazzon; ha egy gyerek mégis elöl ül menetiránynak háttal fordított ülésben, a légzsákot ki kell kapcsolni. Az autókölcsönzők felár ellenében adnak ülést; foglalja le az autóval együtt, és ellenőrizze saját maga."
+          ]
+        },
+        {
+          "h": "Buszok és jegyek",
+          "p": [
+            "Nicosia és Larnaca buszain a 6 év alatti gyerekek ingyen utaznak, a 6–18 évesek pedig fél árat fizetnek, személyazonosító igazolvánnyal. Páfoszban 5 éves korig ingyenes az utazás, 12 éves korig fél árat kell fizetni. A Régészeti Hivatal helyszínein és múzeumaiban a 12 év alatti gyerekek felnőtt kíséretében ingyen mennek be."
+          ]
+        },
+        {
+          "h": "A strandon",
+          "p": [
+            "A szervezett strandokon tavasztól októberig dolgoznak vízimentők, általában 17:00-ig vagy 18:00-ig, és 2026-ban több torony üresen állt személyzethiány miatt. A sárga fölötti piros zászló jelzi az őrzött területet, a sárga óvatosságot jelent, a piros fürdési tilalmat, a lila zászló pedig medúzákat. A narancssárga szélzsák azt jelenti, hogy felfújható játékokat nem szabad használni, mert a szél kisodorhatja őket a nyílt tengerre."
+          ]
+        },
+        {
+          "h": "Orvosok és gyógyszertárak",
+          "p": [
+            "A segélyhívó számok: 112 és 199. Ciprus gyermekkórháza a nicosiai III. Makáriosz Érsek Kórház; sürgősségi osztálya 2023 óta a Nicosiai Általános Kórházban működik. Európai egészségbiztosítási kártyával egy állami sürgősségi osztályon tett vizit 10 €, háziorvosnál 3 €. Az éjszaka ügyeletes gyógyszertárakat a Cyprus Mail minden nap városonként közli."
+          ]
+        },
+        {
+          "h": "Hőség",
+          "p": [
+            "Nyáron délben tartsa árnyékban a gyerekeket, adjon nekik gyakran vizet, használjon kalapot és naptejet, és soha ne hagyjon gyereket parkoló autóban, egy percre sem."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Ciprus melyik része a legjobb kisgyerekekkel?",
+          "a": "Protarasban és Ayia Napában van a legtöbb sekély, homokos öböl és családi szálloda; Coral Bay és Geroskipou Páfosz mellett szintén jó választás."
+        },
+        {
+          "q": "Télen nyitva vannak a ciprusi víziparkok?",
+          "a": "Nem. Tavasszal nyitnak: az Ayia Napa-i WaterWorld 2027. március 26-tól, a páfoszi park nagyjából március végétől, a limassoli Fasouri májustól."
+        },
+        {
+          "q": "Kell gyerekülés Cipruson?",
+          "a": "Igen, a 150 cm alatti gyerekeknek gyerekülést vagy ülésmagasítót kell használniuk, és 5 év alatti gyerek nem ülhet elöl."
+        },
+        {
+          "q": "Mit lehet csinálni gyerekekkel Cipruson télen?",
+          "a": "A páfoszi és a limassoli állatkert, a mazotosi Camel Park és a protarasi akvárium egész évben nyitva van, ahogy az ókori helyszínek is, januárban és februárban pedig hó lehet az Olümposzon."
+        },
+        {
+          "q": "Fizetnek a gyerekek a múzeumokban és az ókori helyszíneken?",
+          "a": "Az állami helyszíneken és múzeumokban a 12 év alatti gyerekek felnőtt kíséretében ingyen mennek be."
+        }
+      ]
+    }
+  }
+}
