@@ -25,6 +25,20 @@
   "street": "Nissi Avenue, Ayia Napa",
   "postcode": "5340",
   "phone": "+357 23 840000",
+  "more": [
+    {
+      "kind": "club",
+      "path": "ayia-napa/vala-beach-club"
+    },
+    {
+      "kind": "roof",
+      "path": "glasshouse"
+    },
+    {
+      "kind": "food",
+      "path": "ayia-napa/glasshouse"
+    }
+  ],
   "sources": [
     {
       "kind": "official",

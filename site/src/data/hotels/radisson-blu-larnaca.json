@@ -23,6 +23,16 @@
   "street": "2 Atlantidon Street, Larnaca",
   "postcode": "6058",
   "phone": "+357 24 505800",
+  "more": [
+    {
+      "kind": "club",
+      "path": "larnaca/waves-beach-bar"
+    },
+    {
+      "kind": "roof",
+      "path": "sky-bar-radisson-larnaca"
+    }
+  ],
   "sources": [
     {
       "kind": "official",

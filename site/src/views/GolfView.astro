@@ -28,6 +28,7 @@ import { DP, HOTELS, urlHotel } from "../lib/daypass";
 import { R as RENT, urlRent } from "../lib/rental";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
+import AtHotel from "../components/AtHotel.astro";
 
 interface Props { lang: Lang; page: GolfPage }
 const { lang, page } = Astro.props;
@@ -136,6 +137,7 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
           {c.site && <><dt>{u.website}</dt><dd><a href={c.site} target="_blank" rel="noopener">{new URL(c.site).hostname.replace(/^www\./, "")}</a></dd></>}
           <dt>Instagram</dt><dd><a href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener">@{c.ig}</a></dd>
         </dl>
+        <AtHotel lang={lang} kind="golf" path={c.slug} />
         <p class="meta">{u.checked(day(c.checked))}</p>
       </aside>
     </div>

@@ -23,6 +23,28 @@
   "street": "95 Amathus Avenue, Agios Tychonas, Limassol",
   "postcode": "4533",
   "phone": "+357 25 442222",
+  "more": [
+    {
+      "kind": "food",
+      "path": "limassol/matsuhisa-limassol"
+    },
+    {
+      "kind": "food",
+      "path": "limassol/nerea"
+    },
+    {
+      "kind": "food",
+      "path": "limassol/ristorante-locatelli"
+    },
+    {
+      "kind": "food",
+      "path": "limassol/beefbar-limassol"
+    },
+    {
+      "kind": "roof",
+      "path": "amara-rooftop-bar"
+    }
+  ],
   "sources": [
     {
       "kind": "official",

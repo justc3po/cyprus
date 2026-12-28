@@ -22,6 +22,12 @@
   "street": "3 Alkminis Street, Kato Paphos",
   "postcode": "8041",
   "phone": "+357 26 933 500",
+  "more": [
+    {
+      "kind": "food",
+      "path": "paphos/upon"
+    }
+  ],
   "sources": [
     {
       "kind": "official",
