@@ -6,7 +6,8 @@ import Base from "../layouts/Base.astro";
 import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf } from "../lib/cards";
 import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import Explore from "../components/Explore.astro";
@@ -50,12 +51,8 @@ const n = (k: string) => STAYS.filter((x) => kindsOf(x).includes(k)).length;
       <AreaHead id={`h-${r}`} title={u.regions[r]} n={inStayArea(r).length} lang={lang} {...spotPic(r)} eager={ri === 0} />
       <div class="spots">
         {inStayArea(r).map((x) => { const c = cards.get(x)!; return (
-          <section class="card pad spot" id={x.id} data-types={kindsOf(x).join(" ")} aria-labelledby={`n-${x.id}`}>
-            <CardCover img={c.cover} alt={c.name} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} />
-            <h3 id={`n-${x.id}`} style={longestWord(c.name, lang) > 9 ? fit(c.name, lang) : undefined}><a href={c.href}>{c.name}</a></h3>
-            <p class="ck">{c.k}</p>
-            <p class="cd">{c.d}</p>
-            {c.chips.length > 0 && <p class="chips">{c.chips.map((s) => <span class="chip">{s}</span>)}</p>}
+          <section class="card pad spot mini" id={x.id} data-types={kindsOf(x).join(" ")} aria-labelledby={`n-${x.id}`}>
+            <MiniCard lang={lang} name={c.name} href={c.href} hid={`n-${x.id}`} kicker={c.k} desc={c.d} facts={c.facts} shields={c.shields} img={c.cover} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} />
             <CardActs mapHref={c.map} mapLabel={u.mapLabel(c.name)} site={c.site} fb={c.fb} lang={lang} name={c.name} photosLabel={u.load} />
           </section>
         ); })}

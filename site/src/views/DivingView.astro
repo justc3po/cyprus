@@ -9,7 +9,9 @@ import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import CardActs from "../components/CardActs.astro";
 import SiteBtn from "../components/SiteBtn.astro";
 import Arts from "../components/Arts.astro";
@@ -178,12 +180,10 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inDiveArea(a).length} lang={lang} {...divePic(a)} eager={ai === 0} />
         <div class="spots">
           {inDiveArea(a).map((q) => { const y = vt(q, lang), n = siteName(q, lang); return (
-            <section class="card pad spot" id={q.slug} data-level={q.level} data-kind={[...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <CardCover img={cover(q)} alt={n} {...art.get(q.slug)!} />
-              <h3 id={`n-${q.slug}`} style={longestWord(n, lang) > 9 ? fit(n, lang) : undefined}><a href={urlSite(lang, q)}>{n}</a></h3>
-              <p class="ck">{y.kicker}</p>
-              <p class="cd">{y.desc}</p>
-              <p class="chips"><span class="chip dep">{depth(q)}</span><span class="chip">{levelName(q, lang)}</span><span class="chip">{u.access[q.access]}</span>{q.snorkel && q.level !== "mask" && <span class="chip">{u.snorkelChip}</span>}</p>
+            <section class="card pad spot mini" id={q.slug} data-level={q.level} data-kind={[...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ")} aria-labelledby={`n-${q.slug}`}>
+              <MiniCard lang={lang} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!}
+                facts={factsOf([u.f.depth, depth(q), "strong"], [u.f.level, levelName(q, lang)], [CW[lang].todo, lineOf("diving", q.slug, lang)])}
+                shields={[u.access[q.access], q.snorkel && q.level !== "mask" && u.f.snorkel]} />
               <CardActs mapHref={siteMaps(q)} mapLabel={`${u.map}: ${n}`} site={q.site ?? spotOf(q)?.site} fb={q.fb ?? spotOf(q)?.fb} lang={lang} name={n} photosHref={posts(q) ? `${urlSite(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </section>); })}
         </div>
@@ -251,7 +251,6 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
   .ticks li { position: relative; padding-inline-start: 28px; line-height: 1.5 }
   .ticks li::before { content: ""; position: absolute; inset-inline-start: 4px; top: .3em; width: 7px; height: 12px; border: solid var(--green-deep); border-width: 0 3px 3px 0; transform: rotate(45deg) }
   .cta { font-weight: 600 } .gp0 { margin: 6px 0 0; max-width: 68ch }
-  .dep { color: var(--ink); font-weight: 700; border-color: var(--ink) }
   .first { counter-reset: s; margin: 14px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px }
   .first li { counter-increment: s; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 14px; background: var(--sand) }
   .first li::before { content: counter(s); font: 800 30px/1 var(--font-caps); color: var(--green-deep) }

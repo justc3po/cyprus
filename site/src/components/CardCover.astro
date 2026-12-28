@@ -1,31 +1,21 @@
 ---
-// The top of a list card: a photo of that very place (lib/covers.ts), or a flat drawing by type while there is none
+// The picture of a list card: a photo of that very place (lib/covers.ts), or a flat drawing by type while there is none
 // (Arts.astro). "Show photos" sits on it: the photos on Instagram are one tap away where one looks for a picture.
 import type { Cover } from "../lib/covers";
-interface Props { img?: Cover; alt: string; art: string; tone: number; /** a mark with a star: editors' choice, a popular trail */ mark?: string; /** the mark of an Instagram place, with a camera */ insta?: string; /** the mark of a restaurant with a designer interior, with a lamp */ design?: string; /** the mark of a hotel with a Michelin Key, with a key */ michelin?: string; photosHref?: string; photosLabel?: string; eager?: boolean }
-const { img, alt, art, tone, mark, insta, design, michelin, photosHref, photosLabel, eager } = Astro.props;
+interface Props { img?: Cover; alt: string; art: string; tone: number; photosHref?: string; photosLabel?: string; eager?: boolean }
+const { img, alt, art, tone, photosHref, photosLabel, eager } = Astro.props;
 ---
 <div class="cover" data-art={img ? undefined : tone}>
   {img
     ? <picture><source type="image/avif" srcset={`${img.small} 400w, ${img.big} 640w`} sizes="(max-width: 720px) 92vw, 400px" /><img src={img.webp} alt={alt} width="560" height="315" loading={eager ? "eager" : "lazy"} decoding="async" /></picture>
     : <svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href={`#art-${art}`} /></svg>}
-  {(mark || insta || design || michelin) && <p class="marks">{mark && <span class="topmark">{mark}</span>}{insta && <span class="topmark insta">{insta}</span>}{design && <span class="topmark design">{design}</span>}{michelin && <span class="topmark michelin">{michelin}</span>}</p>}
   {photosHref && <a class="cig" href={photosHref} data-igopen><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{photosLabel}</a>}
 </div>
 <style>
-  .cover { position: relative; margin: -22px -22px 8px; aspect-ratio: 16 / 9; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; background: var(--a, var(--sand)) }
+  .cover { position: relative; aspect-ratio: 10 / 7; border-radius: 4px; overflow: hidden; background: var(--a, var(--sand)) }
   .cover img, .art { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform .5s ease }
   :global(.linkcard:hover) .cover img, :global(.linkcard:hover) .art { transform: scale(1.04) }
   .cig { position: absolute; z-index: 2; inset-inline-end: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; min-height: 38px; font: 600 13px/1 var(--font-body); color: var(--ink); background: rgba(255, 253, 248, .94); border-radius: 999px; padding: 0 13px; text-decoration: none; white-space: nowrap }
   .cig:hover { background: #fff }
-  .marks { position: absolute; inset-inline: 12px; top: 12px; margin: 0; display: flex; flex-wrap: wrap; gap: 6px }
-  .topmark { display: inline-flex; align-items: center; gap: 5px; font: 800 13px/1 var(--font-caps); letter-spacing: .05em; color: var(--mustard-ink); background: var(--sun); border-radius: 5px; padding: 6px 9px }
-  .topmark::before { content: ""; width: 11px; height: 11px; background: currentColor; clip-path: polygon(50% 0, 62% 35%, 98% 35%, 69% 57%, 80% 92%, 50% 71%, 20% 92%, 31% 57%, 2% 35%, 38% 35%) }
-  .topmark.insta::before { width: 14px; height: 14px; clip-path: none; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M8.6 4h6.8l1.7 2.6H20a2.5 2.5 0 0 1 2.5 2.5v8.4A2.5 2.5 0 0 1 20 20H4a2.5 2.5 0 0 1-2.5-2.5V9.1A2.5 2.5 0 0 1 4 6.6h2.9ZM12 8.7a4.3 4.3 0 1 0 0 8.6 4.3 4.3 0 0 0 0-8.6Z'/%3E%3C/svg%3E") center / contain no-repeat }
-  .topmark.design { color: var(--green-ink); background: var(--green-deep) }
-  .topmark.design::before { width: 14px; height: 14px; clip-path: none; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M11 2h2v5.1a8 8 0 0 1 7.4 7.4l.1 1.5H3.5l.1-1.5A8 8 0 0 1 11 7.1ZM9 18h6a3 3 0 0 1-6 0Z'/%3E%3C/svg%3E") center / contain no-repeat }
-  .topmark.michelin { color: #fbeee4; background: #64243a }
-  .topmark.michelin::before { width: 15px; height: 15px; clip-path: none; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M7.5 6a6 6 0 1 0 5.6 8.2H16V18h3.5v-3.8H22v-4.4h-8.9A6 6 0 0 0 7.5 6Zm0 3.6a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8Z'/%3E%3C/svg%3E") center / contain no-repeat }
-  @media (max-width: 560px) { .cover { margin: -18px -18px 6px; aspect-ratio: 2 / 1 } }
   @media (prefers-reduced-motion: reduce) { .cover img, .art { transition: none } }
 </style>

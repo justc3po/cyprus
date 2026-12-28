@@ -2,6 +2,8 @@
 // in the day passes or in the places to visit, so nothing is told twice. Texts: i18n/hotels/<lang>.json (what the hotel is,
 // in a line or two); what the list knows about each hotel: data/hotels.ts, data/daypass/ and data/places.ts.
 import { prefix, type Lang } from "./climate";
+import { factsOf, lineOf, type Fact } from "./cards";
+import { CW } from "../i18n/cards";
 import { D, LANGS, LI } from "../i18n";
 import en from "../i18n/hotels/en.json";
 import { HOTELS, eur, hotelMaps, urlHotel } from "./daypass";
@@ -46,18 +48,19 @@ export const fill = (s: string, v: Record<string, string | number>) => s.replace
 const num = (n: number, lang: Lang) => new Intl.NumberFormat(LI[lang].locale).format(n);
 export const vals = (lang: Lang) => ({ n: num(STAYS.length, lang), dp: num(STAYS.filter((x) => x.dp).length, lang), areas: num(STAY_AREAS.length, lang) });
 
-export interface StayCard { name: string; k: string; d: string; href: string; photos?: string; map: string; site?: string; fb?: string; cover?: Cover; chips: string[] }
+export interface StayCard { name: string; k: string; d: string; href: string; photos?: string; map: string; site?: string; fb?: string; cover?: Cover; facts: Fact[]; shields: (string | false | undefined)[] }
 export function card(x: Stay, lang: Lang): StayCard {
-  const { dp, spot } = x, c = HO[lang].chips, own = spot && hasPage(spot.id), t = dp && !DP_OF_PLACE[x.id] ? HO[lang].items[x.id] : { k: st(spot!, lang).kicker, d: st(spot!, lang).desc };
+  const { dp, spot } = x, c = HO[lang].chips, w = CW[lang], own = spot && hasPage(spot.id), t = dp && !DP_OF_PLACE[x.id] ? HO[lang].items[x.id] : { k: st(spot!, lang).kicker, d: st(spot!, lang).desc };
   const href = own || !dp ? urlSpot(lang, spot!.id) : urlHotel(lang, dp), posts = own ? spot!.posts.length : dp?.posts.length;
   return {
     name: dp?.name ?? st(spot!, lang).name, k: t.k, d: t.d, href, photos: posts ? `${href}#photos` : undefined,
     map: dp ? hotelMaps(dp) : spotMaps(spot!), site: spot?.site ?? dp?.site, fb: spot?.fb,
     cover: (dp && !DP_OF_PLACE[x.id] && coverOf("daypass", "daypass", dp.slug)) || (spot && spotCover(spot)) || (dp && coverOf("daypass", "daypass", dp.slug)),
-    chips: [
-      ...(x.stars ? ["★".repeat(x.stars)] : []), ...(x.age ? [c[x.age]] : []),
-      ...(x.heated.includes("in") ? [c.heatedIn] : []), ...(x.heated.includes("out") ? [c.heatedOut] : []), ...(x.spa ? [c.spa] : []),
-      ...(dp ? [dp.price.adult != null ? fill(c.dpFrom, { price: eur(dp.price.adult, lang) }) : c.dp] : []),
-    ],
+    facts: factsOf(
+      [w.category, x.stars ? "★".repeat(x.stars) : ""],
+      [w.there, [x.heated.includes("in") ? c.heatedIn : "", x.heated.includes("out") ? c.heatedOut : "", x.spa ? c.spa : "", dp && dp!.price.adult == null ? c.dp : ""]],
+      [c.dp, dp && dp!.price.adult != null && eur(dp!.price.adult, lang), "strong"], [w.todo, (spot && lineOf("places", spot.id, lang)) || (dp && lineOf("daypass", dp.slug, lang))],
+    ),
+    shields: [x.age && c[x.age]],
   };
 }

@@ -13,7 +13,9 @@ import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { splitLead } from "../lib/lead";
 import { coverOf, wineryArts, pickArts, winePic, sectionPic } from "../lib/covers";
@@ -83,7 +85,8 @@ const seasonOf = (q: Winery) => (q.season === "all-year" ? u.allYear : q.season 
 // A drawing for each place without a photo: the same on its card and on its own page.
 const every = WINERIES, arts = pickArts(every.map(wineryArts)), art = new Map(every.map((q, i) => [q, { art: arts[i], tone: i % 5 }]));
 const cover = (q: (typeof every)[number]) => coverOf("wineries", q.area, q.slug);
-const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bookingChip[q.booking]] : []), ...(q.price ? [q.price] : []), ...(seasonOf(q) ? [seasonOf(q)] : [])];
+const facts = (q: Winery) => factsOf([u.visits, visits(q)], [u.price, q.price], [CW[lang].todo, lineOf("wineries", q.slug, lang)]);
+const shields = (q: Winery) => [u.bookingChip[q.booking], seasonOf(q), q.since && `${u.since} ${q.since}`];
 ---
 <Base lang={lang} title={title} description={desc} path={urlWineries(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="wine" title={h1} lead={head} crumbs={crumbs} img={area ? winePic(area.slug).img : sectionPic.wineries} pos={area ? winePic(area.slug).pos : undefined} alt={area ? "" : d.portal.alt} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
@@ -150,12 +153,8 @@ const chips = (q: Winery) => [...visits(q), ...(u.bookingChip[q.booking] ? [u.bo
         {area ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={wat(g, lang).h1} n={inWArea(g.slug).length} lang={lang} {...winePic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inWArea(g.slug).map((q) => (
-            <li class="card pad linkcard">
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q)!} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <h3><a href={urlWinery(lang, q)}>{q.name}</a></h3>
-              <p class="ck">{wit(q, lang).kicker}</p>
-              <p class="cd">{wit(q, lang).desc}</p>
-              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <li class="card pad linkcard mini">
+              <MiniCard lang={lang} name={q.name} href={urlWinery(lang, q)} kicker={wit(q, lang).kicker} desc={wit(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

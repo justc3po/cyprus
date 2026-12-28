@@ -10,7 +10,9 @@ import GuideLinks from "../components/GuideLinks.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import IgPost from "../components/IgPost.astro";
@@ -18,7 +20,6 @@ import Faq from "../components/Faq.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import Explore from "../components/Explore.astro";
 import { cafeArts, coverOf, pickArts, sectionPic, townPic } from "../lib/covers";
-import { fit, longestWord } from "../lib/fit";
 import { T, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { CF, CAFE_LANGS, CAFE_KINDS, CAFE_TOWNS, CAFES, ITEMS, cft, inCafeTown, urlCafes, urlCafe, urlItem, type CafePage, type Item } from "../lib/cafes";
@@ -147,12 +148,10 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
         <AreaHead id={`h-${w.slug}`} title={areaLabel(w, lang)} n={inCafeTown(w.slug).length} lang={lang} {...townPic(w.slug)} eager={wi === 0} />
         <div class="spots">
           {inCafeTown(w.slug).map((i) => { const y = cft(i.q, lang); return (
-            <section class="card pad spot" id={i.q.slug} data-kind={[...(i.q.pick ? ["pick"] : []), ...i.kinds].join(" ")} aria-labelledby={`n-${i.q.slug}`}>
-              <CardCover img={cover(i)} alt={i.q.name} {...art.get(i.q)!} mark={i.q.pick ? f.pick.label : undefined} />
-              <h3 id={`n-${i.q.slug}`} style={longestWord(i.q.name, lang) > 9 ? fit(i.q.name, lang) : undefined}><a href={urlItem(lang, i)}>{i.q.name}</a></h3>
-              <p class="ck">{y.kicker}</p>
-              <p class="cd">{y.desc}</p>
-              <p class="chips">{i.kinds.map((k) => <span class="chip kind">{u.kinds[k]}</span>)}{i.q.since && <span class="chip">{fu.since} {i.q.since}</span>}</p>
+            <section class="card pad spot mini" id={i.q.slug} data-kind={[...(i.q.pick ? ["pick"] : []), ...i.kinds].join(" ")} aria-labelledby={`n-${i.q.slug}`}>
+              <MiniCard lang={lang} name={i.q.name} href={urlItem(lang, i)} hid={`n-${i.q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(i)} {...art.get(i.q)!} mark={i.q.pick ? f.pick.label : undefined}
+                facts={factsOf([CW[lang].there, i.kinds.map((k) => u.kinds[k])], [CW[lang].order, lineOf(i.own ? "cafes" : "restaurants", i.q.slug, lang)])}
+                shields={[i.q.since && `${fu.since} ${i.q.since}`]} />
               <CardActs mapHref={maps(i)} mapLabel={`${fu.map}: ${i.q.name}`} site={i.q.site} fb={i.q.fb} lang={lang} name={i.q.name} photosHref={i.q.posts.length ? `${urlItem(lang, i)}#photos` : undefined} photosLabel={fu.load} />
             </section>); })}
         </div>

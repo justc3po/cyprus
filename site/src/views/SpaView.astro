@@ -12,7 +12,9 @@ import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { splitLead } from "../lib/lead";
 import { coverOf, spaArts, pickArts, townPic, sectionPic } from "../lib/covers";
@@ -77,7 +79,8 @@ const foodTown = town && FOOD[lang] ? FOOD_TOWN.get(town.slug) : undefined;
 // A drawing for each place without a photo: the same on its card and on its own page.
 const every = STOWNS.flatMap((w) => inSTown(w.slug)), arts = pickArts(every.map(spaArts)), art = new Map(every.map((q, i) => [q, { art: arts[i], tone: i % 5 }]));
 const cover = (q: (typeof every)[number]) => coverOf("spa", q.town, q.slug);
-const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ...(q.price ? [q.price] : []), ...(q.season === "unknown" ? [] : [q.season === "all-year" ? u.allYear : u.seasonal])];
+const facts = (q: typeof list[number]) => factsOf([u.kind, q.kinds.map((k) => u.kinds[k])], [u.price, q.price], [CW[lang].todo, lineOf("spa", q.slug, lang)]);
+const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season === "all-year" ? u.allYear : u.seasonal), q.since && `${u.since} ${q.since}`];
 ---
 <Base lang={lang} title={title} description={desc} path={urlSpa(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="rose" title={h1} lead={head} crumbs={crumbs} img={town ? townPic(town.slug).img : sectionPic.spa} pos={town ? townPic(town.slug).pos : undefined} alt={town ? "" : b.portal.alt} jump={town ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
@@ -139,12 +142,8 @@ const chips = (q: typeof list[number]) => [...q.kinds.map((k) => u.kinds[k]), ..
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={stt(g, lang).h1} n={inSTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inSTown(g.slug).map((q) => (
-            <li class="card pad linkcard">
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q)!} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <h3><a href={urlS(lang, q)}>{q.name}</a></h3>
-              <p class="ck">{st(q, lang).kicker}</p>
-              <p class="cd">{st(q, lang).desc}</p>
-              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <li class="card pad linkcard mini">
+              <MiniCard lang={lang} name={q.name} href={urlS(lang, q)} kicker={st(q, lang).kicker} desc={st(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={spaMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

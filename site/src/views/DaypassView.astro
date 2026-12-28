@@ -12,7 +12,9 @@ import AreaNav from "../components/AreaNav.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import { michelinOf } from "../lib/hotels";
 import Arts from "../components/Arts.astro";
 import { coverOf, hotelArts, pickArts, townPic, sectionPic } from "../lib/covers";
@@ -69,10 +71,11 @@ const og = ogOf(sectionPic.dp, h ? coverOf("daypass", "daypass", h.slug) : undef
 const others = h ? inDpTown(h.town).filter((q) => q.slug !== h.slug) : [];
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const cell = (q: typeof HOTELS[number]) => (q.price.adult != null ? eur(q.price.adult, lang) : priceLabel(q, lang));
-const chips = (q: typeof HOTELS[number]) => [
-  priceLabel(q, lang),
-  ...(q.allInclusive ? [u.allInclusive] : []), ...(q.spa ? [u.spa] : []), ...(q.adultsOnly ? [u.adultsOnly] : []),
-];
+const perks = (q: typeof HOTELS[number]) => [q.allInclusive && u.allInclusive, q.spa && u.spa, q.adultsOnly && u.adultsOnly].flatMap((s) => s || []);
+const facts = (q: typeof HOTELS[number]) => factsOf(
+  [u.price, priceLabel(q, lang), "strong"],
+  [CW[lang].todo, lineOf("daypass", q.slug, lang)],
+);
 const foodTown = h && FOOD[lang] ? FOOD_TOWN.get(h.town) : undefined;
 const towns = DP_TOWNS.filter((s) => inDpTown(s).length);
 // A drawing for each hotel without a photo: the same on its card and on its own page.
@@ -97,7 +100,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
       <aside class="card pad facts" aria-labelledby="facts-h">
         <h2 id="facts-h">{u.factsH}</h2>
         <p class="bigprice">{h.price.adult != null ? <><b>{eur(h.price.adult, lang)}</b> <span>{u.perAdult}{h.price.child != null ? ` · ${u.child(eur(h.price.child, lang))}` : ""}</span></> : h.price.pair != null ? <><b>{eur(h.price.pair, lang)}</b> <span>{u.perPair}</span></> : <b>{priceLabel(h, lang)}</b>}</p>
-        <p class="chips">{chips(h).slice(1).map((s) => <span class="chip">{s}</span>)}</p>
+        <p class="chips">{perks(h).map((s) => <span class="chip">{s}</span>)}</p>
         <dl>
           {h.stars != null && <><dt>{u.stars}</dt><dd>{u.starsN(String(h.stars))}</dd></>}
           <dt>{u.price}</dt><dd>{x.price}</dd>
@@ -137,7 +140,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
     <nav class="card pad more" aria-labelledby="more-h">
       <h2 id="more-h">{others.length ? u.moreH(town) : u.moreAll}</h2>
       <ul>
-        {others.map((q) => <li><a href={urlHotel(lang, q)}>{q.name}</a> <span class="meta">{chips(q)[0]}</span></li>)}
+        {others.map((q) => <li><a href={urlHotel(lang, q)}>{q.name}</a> <span class="meta">{priceLabel(q, lang)}</span></li>)}
         <li><a href={urlDp(lang)}>{u.moreAll}</a></li>
         {place && <li><a href={urlPlace(lang, place)}>{u.weatherLink(town)}</a></li>}
         {foodTown && <li><a href={urlFoodTown(lang, foodTown.slug)}>{u.foodLink(town)}</a></li>}
@@ -152,12 +155,8 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
         <AreaHead id={`h-${g}`} title={townName(g, lang)} n={inDpTown(g).length} lang={lang} {...townPic(g)} eager={gi === 0} />
         <ul class="rlist">
           {inDpTown(g).map((q) => (
-            <li class="card pad linkcard">
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q)!} michelin={michelinOf("dp", q.slug, lang)} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <h3><a href={urlHotel(lang, q)}>{q.name}</a></h3>
-              <p class="ck">{ht(q, lang).kicker}</p>
-              <p class="cd">{ht(q, lang).desc}</p>
-              <p class="chips">{chips(q).map((c, i) => <span class:list={["chip", !i && "price"]}>{c}</span>)}</p>
+            <li class="card pad linkcard mini">
+              <MiniCard lang={lang} name={q.name} href={urlHotel(lang, q)} kicker={ht(q, lang).kicker} desc={ht(q, lang).desc} facts={facts(q)} shields={perks(q)} img={cover(q)} {...art.get(q)!} michelin={michelinOf("dp", q.slug, lang)} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}
@@ -218,7 +217,6 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
   .dptable td b { font-weight: 700 }
-  .chip.price { color: var(--ink); font-weight: 700; border-color: var(--ink) }
   .dptable th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }

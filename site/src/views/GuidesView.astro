@@ -7,6 +7,7 @@ import Base from "../layouts/Base.astro";
 import Explore from "../components/Explore.astro";
 import SectionTop from "../components/SectionTop.astro";
 import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
 import Arts from "../components/Arts.astro";
 import SiteBtn from "../components/SiteBtn.astro";
 import IgPost from "../components/IgPost.astro";
@@ -132,17 +133,12 @@ const others = GUIDES.filter((q) => q !== g);
     <h2 id="more-h" class:list={{ "sr-only": !g }}>{g ? u.moreH : d.nav}</h2>
     <ul class="rlist">
       {others.map((q) => { const y = gdt(q, lang); return (
-        <li class="card pad linkcard">
-          <CardCover img={coverOf(...q.cover)} alt="" art={q.art[0]} tone={0} />
-          <h3><a href={urlGuide(lang, q)}>{y.h1}</a></h3>
-          <p class="ck">{y.kicker}</p>
-          <p class="cd">{y.desc}</p>
+        <li class="card pad linkcard mini">
+          <MiniCard lang={lang} name={y.h1} href={urlGuide(lang, q)} kicker={y.kicker} desc={y.desc} img={coverOf(...q.cover)} alt="" art={q.art[0]} tone={0} />
           <p class="cta">{u.read} {fwd}</p>
         </li>); })}
-      {golf && <li class="card pad linkcard">
-        <CardCover img={golf.cover} alt="" art="golf" tone={0} />
-        <h3><a href={golf.href}>{golf.h}</a></h3>
-        <p class="cd">{golf.k}</p>
+      {golf && <li class="card pad linkcard mini">
+        <MiniCard lang={lang} name={golf.h} href={golf.href} desc={golf.k} img={golf.cover} alt="" art="golf" tone={0} />
         <p class="cta">{u.read} {fwd}</p>
       </li>}
     </ul>
@@ -178,7 +174,7 @@ const others = GUIDES.filter((q) => q !== g);
   .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
-  .cta { font-weight: 600; color: var(--accent); margin-top: auto }
+  .cta { font-weight: 600; font-size: 14.5px; color: var(--accent); margin: auto 0 0 }
   .cmp td { text-align: start } .cmp td.long { white-space: normal; min-width: 130px }
   .cmp tbody th, .cmp tbody td { vertical-align: baseline }
   .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }

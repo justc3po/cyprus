@@ -13,7 +13,9 @@ import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import { splitLead } from "../lib/lead";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { coverOf, foodArts, pickArts, townPic, sectionPic } from "../lib/covers";
 import { pt } from "../lib/portal";
@@ -158,12 +160,10 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={tt(g, lang).h1} n={inTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inTown(g.slug).map((q) => (
-            <li class="card pad linkcard" data-kinds={[...(q.pick ? ["pick"] : []), ...(q.design ? ["design"] : []), ...q.food].join(" ")}>
-              <CardCover img={cover(q)} alt={nameIn(q, g)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} design={q.design && f.design.label} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <h3><a href={urlR(lang, q)}>{nameIn(q, g)}</a></h3>
-              <p class="ck">{rt(q, lang).kicker}</p>
-              <p class="cd">{rt(q, lang).desc}</p>
-              <p class="chips">{q.food.map((k) => <span class="chip kind">{f.kinds[k]}</span>)}{q.season !== "unknown" && <span class="chip">{q.season === "all-year" ? u.allYear : u.seasonal}</span>}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <li class="card pad linkcard mini" data-kinds={[...(q.pick ? ["pick"] : []), ...(q.design ? ["design"] : []), ...q.food].join(" ")}>
+              <MiniCard lang={lang} name={nameIn(q, g)} href={urlR(lang, q)} kicker={rt(q, lang).kicker} desc={rt(q, lang).desc} img={cover(q)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} design={q.design && f.design.label} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load}
+                facts={factsOf([u.cuisine, q.food.map((k) => f.kinds[k])], [CW[lang].order, lineOf("restaurants", q.slug, lang)])}
+                shields={[q.season !== "unknown" && (q.season === "all-year" ? u.allYear : u.seasonal), q.since && `${u.since} ${q.since}`]} />
               <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} lang={lang} name={nameIn(q, g)} photosLabel={u.load} />
             </li>
           ))}
@@ -224,7 +224,6 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
   .none[hidden] { display: none }
-  .chip.kind { color: var(--ink); font-weight: 600 }
   .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px }
   .more a { font-weight: 500 }
   .photos { scroll-margin-top: calc(var(--hdr) + 24px) }

@@ -11,7 +11,9 @@ import Base from "../layouts/Base.astro";
 import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import { michelinOf } from "../lib/hotels";
 import Arts from "../components/Arts.astro";
 import { RB, BAR, urlBar } from "../lib/rooftops";
@@ -91,12 +93,10 @@ const ours = (s: Spot) => {
         {inRegion(r).map((s) => {
           const x = st(s, lang), f = fee(s.fee), o = ours(s);
           return (
-            <section class="card pad spot" id={s.id} data-types={[...s.types, ...(isPick(s) ? ["pick"] : []), ...(isInsta(s) ? ["insta"] : [])].join(" ")} aria-labelledby={`n-${s.id}`}>
-              <CardCover img={spotCover(s)} alt={x.name} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)} />
-              <h3 id={`n-${s.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{o && o.label === u.more ? <a href={o.href}>{x.name}</a> : x.name}</h3>
-              <p class="ck">{x.kicker}</p>
-              <p class="cd">{x.desc}</p>
-              <p class="chips">{f && <span class="chip fee">{f}</span>}{s.types.map((ty) => <span class="chip">{u.types[ty]}</span>)}</p>
+            <section class="card pad spot mini" id={s.id} data-types={[...s.types, ...(isPick(s) ? ["pick"] : []), ...(isInsta(s) ? ["insta"] : [])].join(" ")} aria-labelledby={`n-${s.id}`}>
+              <MiniCard lang={lang} name={x.name} href={o && o.label === u.more ? o.href : undefined} hid={`n-${s.id}`} kicker={x.kicker} desc={x.desc} img={spotCover(s)} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}
+                facts={factsOf([CW[lang].entry, f, "strong"], [CW[lang].todo, lineOf("places", s.id, lang)])}
+                shields={s.types.map((ty) => u.types[ty])} />
               <details>
                 <summary>{u.findH}</summary>
                 <ul class="find">{x.find.map((i) => <li>{i}</li>)}</ul>
@@ -136,6 +136,5 @@ const ours = (s: Spot) => {
   <Explore lang={lang} here="places" />
 </Base>
 <style>
-  .fee { color: var(--ink); font-weight: 700; border-color: var(--ink) }
   .sources { padding-inline-start: 20px; font-size: 14.5px }
 </style>

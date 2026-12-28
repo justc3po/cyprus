@@ -11,7 +11,9 @@ import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { coverOf, golfArts, pickArts, golfPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
@@ -59,9 +61,10 @@ const fromOf = (q: Club) => (q.from ? u.unit[q.from.unit](E(q.from.price)) : "")
 const hcpOf = (q: Club) => (!q.hcp ? u.hcpAsk : q.hcp === "open" ? u.hcpOpen : u.hcp(F(q.hcp.men), F(q.hcp.ladies)));
 const incl = (v: Club["buggy"]) => (v === "included" ? u.included : v == null ? "—" : E(v));
 const parLen = (q: Club) => (q.par && q.metres ? u.parLen(F(q.par), F(q.metres)) : "—");
-const chips = (q: Club) => (q.kind === "course"
-  ? [u.feeChip(feeOf(q)), ...(q.hcp === "open" ? [u.noHcpChip] : q.hcp ? [u.hcpChip(F(q.hcp.men), F(q.hcp.ladies))] : []), ...(q.buggy === "included" ? [u.buggyChip] : [])]
-  : [fromOf(q), ...(q.clubs === "included" ? [u.clubsChip] : []), ...q.features.filter((f) => ["range", "simulator", "mini-golf"].includes(f)).map((f) => u.feature[f])]);
+const facts = (q: Club) => (q.kind === "course"
+  ? factsOf([ix.cols.fee, feeOf(q), "strong"], [ix.cols.hcp, q.hcp && (q.hcp === "open" ? u.noHcpChip : hcpOf(q))], [CW[lang].todo, lineOf("golf", q.slug, lang)])
+  : factsOf([ix.cols2.from, fromOf(q), "strong"], [CW[lang].todo, lineOf("golf", q.slug, lang)]));
+const shields = (q: Club) => (q.kind === "course" ? [q.buggy === "included" && `${ix.cols.buggy}: ${u.included}`] : [q.clubs === "included" && `${ix.cols2.clubs}: ${u.included}`, ...q.features.filter((f) => ["range", "simulator", "mini-golf"].includes(f)).map((f) => u.feature[f])]);
 const groups = [
   { id: "courses", h: ix.groups.course, p: "", items: COURSES },
   { id: "practice", h: ix.groups.practice, p: ix.practiceP, items: PRACTICE },
@@ -220,12 +223,8 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
         {g.p && <p class="gp">{g.p}</p>}
         <ul class="rlist">
           {g.items.map((q) => (
-            <li class="card pad linkcard">
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q.slug)!} photosHref={q.posts.length ? `${urlGolfClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <h3><a href={urlGolfClub(lang, q)}>{q.name}</a></h3>
-              <p class="ck">{gt(q, lang).kicker}</p>
-              <p class="cd">{gt(q, lang).desc}</p>
-              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
+            <li class="card pad linkcard mini">
+              <MiniCard lang={lang} name={q.name} href={urlGolfClub(lang, q)} kicker={gt(q, lang).kicker} desc={gt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q.slug)!} photosHref={q.posts.length ? `${urlGolfClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={golfMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

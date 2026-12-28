@@ -8,7 +8,9 @@ import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import GuideBlock from "../components/GuideBlock.astro";
@@ -16,7 +18,6 @@ import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
 import Explore from "../components/Explore.astro";
 import { coverOf, beerArts, beerPic, pickArts, sectionPic } from "../lib/covers";
-import { fit, longestWord } from "../lib/fit";
 import { T, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { BB, BEER_LANGS, BEER_AREAS, BEER_TAGS, PUBS, PUB, inBeerArea, bt, urlBeer, urlPub, pubMaps, hoursOf, months, openingLd, type BeerPage } from "../lib/beer";
@@ -141,12 +142,10 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inBeerArea(a).length} lang={lang} {...beerPic(a)} eager={ai === 0} />
         <div class="spots">
           {inBeerArea(a).map((q) => { const y = bt(q, lang); return (
-            <section class="card pad spot" id={q.slug} data-kind={[...(q.sport ? ["sport"] : []), ...(q.pick ? ["pick"] : []), ...(q.own ? ["own"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q.slug)!} mark={q.pick ? mark : undefined} />
-              <h3 id={`n-${q.slug}`} style={longestWord(q.name, lang) > 9 ? fit(q.name, lang) : undefined}><a href={urlPub(lang, q)}>{q.name}</a></h3>
-              <p class="ck">{y.kicker}</p>
-              <p class="cd">{y.desc}</p>
-              <p class="chips"><span class="chip dep">{u.kind[q.kind]}</span>{q.sport && <span class="chip dep">{u.tags.sport}</span>}{q.own && <span class="chip">{u.tags.own}</span>}<span class="chip">{u.winter[q.winter]}</span>{q.tags.map((g) => <span class="chip">{u.tags[g]}</span>)}</p>
+            <section class="card pad spot mini" id={q.slug} data-kind={[...(q.sport ? ["sport"] : []), ...(q.pick ? ["pick"] : []), ...(q.own ? ["own"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
+              <MiniCard lang={lang} name={q.name} href={urlPub(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
+                facts={factsOf([u.f.kind, [u.kind[q.kind]], "strong"], [CW[lang].order, lineOf("beer", q.slug, lang)])}
+                shields={[q.sport && u.tags.sport, q.own && u.tags.own, u.winter[q.winter], ...q.tags.map((g) => u.tags[g])]} />
               <CardActs mapHref={pubMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlPub(lang, q)}#photos` : undefined} photosLabel={u.load} />
             </section>); })}
         </div>
@@ -195,7 +194,6 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
   .pick dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px 32px }
   .pick dt { font: 800 21px/1.1 var(--font-caps); text-transform: uppercase } .pick dd { margin: 5px 0 0; line-height: 1.5 }
   .to { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-weight: 600 }
-  .dep { color: var(--ink); font-weight: 700; border-color: var(--ink) }
   .sources { padding-inline-start: 20px }
   /* Comparison table: text columns start-aligned; the name's link and arrow come from global.css. */
   .cmp td, .cmp th[scope="col"] { text-align: start } .cmp tbody th, .cmp tbody td { vertical-align: baseline }

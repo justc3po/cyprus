@@ -9,7 +9,9 @@ import Base from "../layouts/Base.astro";
 import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { hikeCover, hikeArts, pickArts, hikePic, sectionPic } from "../lib/covers";
 import { pt } from "../lib/portal";
@@ -73,15 +75,12 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
         {hikesIn(r).map((h) => {
           const x = ht(h, lang), s = status(h), [a, b] = hours(h.minutes, lang), ig = !!h.posts?.length && !!x.photos;
           return (
-            <section class="card pad spot" id={h.id} data-level={h.difficulty} aria-labelledby={`n-${h.id}`}>
-              <CardCover img={hikeCover(h)} alt={x.name} {...art.get(h)!} mark={h.popular ? u.popular : undefined} />
-              <h3 id={`n-${h.id}`} style={longestWord(x.name, lang) > 9 ? fit(x.name, lang) : undefined}>{x.name}</h3>
-              <p class="ck">{x.kicker}</p>
-              {s && <p class="status"><a href={h.status.kind !== "open" ? h.status.source : undefined} target="_blank" rel="noopener">{s}</a></p>}
-              <p class="cd">{x.desc}</p>
-              <p class="chips">
-                <span class={`chip lvl ${h.difficulty}`}>{u.levels[h.difficulty]}</span><span class="chip big">{u.km(num(h.km, lang))}</span><span class="chip big">{u.time(a, b)}</span><span class="chip">{h.loop ? u.loop : u.linear}</span>{h.alt && <span class="chip">{u.alt(nf.format(h.alt[0]), nf.format(h.alt[1]))}</span>}{h.water && <span class="chip">{u.water}</span>}
-              </p>
+            <section class="card pad spot mini" id={h.id} data-level={h.difficulty} aria-labelledby={`n-${h.id}`}>
+              <MiniCard lang={lang} name={x.name} hid={`n-${h.id}`} kicker={x.kicker} desc={x.desc} img={hikeCover(h)} {...art.get(h)!} mark={h.popular ? u.popular : undefined}
+                facts={[...(s && h.status.kind !== "open" ? [{ l: ix.cols.status, v: s, c: "shut", href: h.status.source }] : []), ...factsOf(
+                  [ix.cols.level, u.levels[h.difficulty], `lvl ${h.difficulty}`], [ix.cols.length, [u.km(num(h.km, lang)), h.loop ? u.loop : u.linear], "strong"], [ix.cols.time, u.time(a, b), "strong"],
+                  [CW[lang].todo, lineOf("hikes", h.id, lang)], [CW[lang].height, h.alt && u.alt(nf.format(h.alt[0]), nf.format(h.alt[1]))])]}
+                shields={[h.water && u.water]} />
               <details>
                 <summary>{u.seeH}</summary>
                 <ul class="find">{x.see.map((i) => <li>{i}</li>)}</ul>
@@ -147,11 +146,6 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
 </Base>
 <style>
   .closed-note { margin: 14px 0 0; padding-inline-start: 14px; border-inline-start: 3px solid currentColor; font-size: 15px; font-weight: 600; line-height: 1.45 }
-  .chip.big { color: var(--ink); font-weight: 700 }
-  .lvl.easy { background: #dcefdc; border-color: #dcefdc; color: #1d5b2c }
-  .lvl.moderate { background: #fbeccb; border-color: #fbeccb; color: #6b4a07 }
-  .lvl.hard { background: #f6d9d3; border-color: #f6d9d3; color: #7c2717 }
-  .status { font-weight: 700; color: #9a2a17 } .status a { position: relative; z-index: 2; color: inherit }
   .sources { padding-inline-start: 20px; font-size: 14.5px }
   .tablecard { scroll-margin-top: calc(var(--hdr) + 12px) }
   .htable th[scope="col"] { white-space: normal; vertical-align: bottom; line-height: 1.25 }

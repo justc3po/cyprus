@@ -10,7 +10,9 @@ import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { coverOf, parkArts, pickArts, parkPic, sectionPic } from "../lib/covers";
 import IgPost from "../components/IgPost.astro";
@@ -86,7 +88,11 @@ const beach = c?.beach && BE[lang] ? BEACHES.find((b) => b.slug === c.beach) : u
 const extras = (f: ParkFeature[]) => f.map((v) => u.feature[v]).filter(Boolean);
 const seasonOf = (s: string) => (s === "all-year" ? u.allYear : s === "seasonal" ? u.seasonal : "");
 const price = (q: Row) => (q.adult == null ? "" : q.half ? ix.halfHour(euro(lang, q.adult)) : euro(lang, q.adult));
-const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind === "hotel" ? u.dayPass(price(q)) : u.adultChip(price(q))] : []), ...(q.child != null ? [u.childChip(euro(lang, q.child))] : []), ...extras(q.features.filter((v) => ["slides", "wave-pool", "lazy-river", "kids-area"].includes(v)))];
+const facts = (q: Row) => factsOf(
+  [u.tickets, [q.adult != null && (q.half ? price(q) : q.kind === "hotel" ? u.dayPass(price(q)) : u.adultChip(price(q))), q.child != null && u.childChip(euro(lang, q.child))].flatMap((s) => s || [])],
+  [CW[lang].todo, lineOf("waterparks", q.id, lang) || lineOf("daypass", q.id, lang) || lineOf("beachclubs", q.id, lang)],
+);
+const shields = (q: Row) => extras(q.features.filter((v) => ["slides", "wave-pool", "lazy-river", "kids-area"].includes(v)));
 ---
 <Base lang={lang} title={title} description={desc} path={urlParks(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="sun" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.parks} alt={d.portal.alt} jump={{ href: "#tbl-h", label: ix.tableH }} />}
@@ -148,12 +154,8 @@ const chips = (q: Row) => [...(q.adult != null ? [q.half ? price(q) : q.kind ===
         {g.p && <p class="gp">{g.p}</p>}
         <ul class="rlist">
           {g.items.map((q) => (
-            <li class="card pad linkcard">
-              <CardCover img={q.cover} alt={q.name} {...art.get(q.id)!} photosHref={q.mapPhotos} photosLabel={u.load} />
-              <h3><a href={q.href}>{q.name}</a></h3>
-              <p class="ck">{q.kicker}</p>
-              <p class="cd">{q.desc}</p>
-              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}</p>
+            <li class="card pad linkcard mini">
+              <MiniCard lang={lang} name={q.name} href={q.href} kicker={q.kicker} desc={q.desc} facts={facts(q)} shields={shields(q)} img={q.cover} {...art.get(q.id)!} photosHref={q.mapPhotos} photosLabel={u.load} />
               {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />}
             </li>
           ))}

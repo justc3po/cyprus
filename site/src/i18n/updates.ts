@@ -26,6 +26,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
       "beer-bars": "Beer bars: a new section with 37 bars and pubs in five areas, with a filter for live sport, own beer and winter opening, what is on tap, hours and a comparison table.",
+      "cards": "New list cards in every section: the description beside the main facts, a short line on what to order or what to do, written from each place’s own page, and all its labels in one row.",
       "paphos-5-days": "A plan for five days in Paphos, with all its places on the site. New pages for Maa-Palaiokastro, the old town of Paphos and Kykkos Monastery with Throni. Also new: the wine bar Passione in Paphos and PAUL by Famagusta Gate in Nicosia.",
       "more-food": "Twelve more cafés and bakeries and 23 more restaurants and bars, all with the mark Editors' choice: from the listening bar Ukiyo in Nicosia to a village tavern in Palaichori. Each page has prices, hours, a map and, where we found them, posts from Instagram.",
       "cafes": "Cafés and bakeries: a new section with 23 coffee shops, roasters, bakeries and dessert shops, with prices, hours, maps and photos on request.",
@@ -83,6 +84,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
       "beer-bars": "Пивные бары: новый раздел — 37 баров и пабов в пяти районах с фильтром по спортивным трансляциям, своему пиву и работе зимой; что на кранах, часы работы и сравнительная таблица.",
+      "cards": "Новые карточки в списках всех разделов: описание рядом с главными фактами, короткая строка «что заказать» или «чем заняться», написанная по странице самого места, и все метки места в одном ряду.",
       "paphos-5-days": "План на пять дней в Пафосе, и все его места есть на сайте. Новые страницы: Маа-Палеокастро, старый город Пафоса и монастырь Киккос с Трони. Ещё новое: винный бар Passione в Пафосе и PAUL у ворот Фамагусты в Никосии.",
       "more-food": "Ещё 12 кафе и пекарен и 23 ресторана и бара, все с отметкой «Выбор редакции»: от винилового бара Ukiyo в Никосии до деревенской таверны в Палехори. На каждой странице есть цены, часы работы, карта и, где мы их нашли, посты из Instagram.",
       "cafes": "Кафе и пекарни: новый раздел с кофейнями, обжарочными, пекарнями и десертными (мест в нём: 23), с ценами, часами работы, картами и фото по клику.",
@@ -140,6 +142,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
       "beer-bars": "Μπιραρίες: νέα ενότητα με 37 μπαρ και παμπ σε πέντε περιοχές, με φίλτρο για ζωντανούς αγώνες, δική τους μπίρα και ανοιχτά τον χειμώνα, τι έχουν στο βαρέλι, ωράριο και πίνακα σύγκρισης.",
+      "cards": "Νέες κάρτες στις λίστες όλων των ενοτήτων: η περιγραφή δίπλα στα βασικά στοιχεία, μια σύντομη γραμμή για το τι να παραγγείλετε ή τι να κάνετε, γραμμένη από τη σελίδα του κάθε χώρου, και όλες οι ετικέτες του σε μία σειρά.",
       "paphos-5-days": "Ένα πρόγραμμα για πέντε μέρες στην Πάφο, με όλα τα μέρη του στον ιστότοπο. Νέες σελίδες για το Μάα-Παλαιόκαστρο, την παλιά πόλη της Πάφου και τη Μονή Κύκκου με το Θρόνι. Νέα είναι επίσης το wine bar Passione στην Πάφο και το PAUL δίπλα στην Πύλη Αμμοχώστου στη Λευκωσία.",
       "more-food": "Δώδεκα ακόμη καφέ και φούρνοι και 23 ακόμη εστιατόρια και μπαρ, όλα με το σήμα «Επιλογή της σύνταξης»: από το Ukiyo στη Λευκωσία, ένα μπαρ όπου ο κόσμος ακούει δίσκους, ως μια ταβέρνα χωριού στο Παλαιχώρι. Κάθε σελίδα έχει τιμές, ωράριο, χάρτη και, όπου βρήκαμε, αναρτήσεις από το Instagram.",
       "cafes": "Καφέ και φούρνοι: νέα ενότητα με καφέ, καβουρδιστήρια, φούρνους και ζαχαροπλαστεία, 23 μέρη συνολικά, με τιμές, ωράρια, χάρτες και φωτογραφίες όταν τις ζητήσετε.",
@@ -197,6 +200,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
       "beer-bars": "ברי בירה: מדור חדש עם 37 ברים ופאבים בחמישה אזורים, עם סינון לפי ספורט בשידור חי, בירת הבית ופתיחה בחורף, מה יש מהחבית, שעות וטבלת השוואה.",
+      "cards": "כרטיסים חדשים ברשימות של כל המדורים: התיאור לצד העובדות העיקריות, שורה קצרה על מה להזמין או מה לעשות, שנכתבה לפי הדף של כל מקום, וכל התוויות שלו בשורה אחת.",
       "paphos-5-days": "תוכנית לחמישה ימים בפאפוס, וכל המקומות שבה נמצאים באתר. עמודים חדשים: מאא־פלאיוקסטרו, העיר העתיקה של פאפוס ומנזר קיקוס עם תרוני. וגם: בר היין Passione בפאפוס ו־PAUL ליד שער פמגוסטה בניקוסיה.",
       "more-food": "עוד 12 בתי קפה ומאפיות ועוד 23 מסעדות וברים, כולם עם הסימון „בחירת המערכת”: מ־Ukiyo בניקוסיה, בר שבאים אליו להאזין לתקליטים, ועד טברנה כפרית בפלאיחורי. בכל עמוד יש מחירים, שעות, מפה, ובמקומות שמצאנו גם פוסטים מאינסטגרם.",
       "cafes": "בתי קפה ומאפיות: מדור חדש עם בתי קפה, בתי קלייה, מאפיות וקונדיטוריות (23 בסך הכול), עם מחירים, שעות, מפות ותמונות לפי בקשה.",
@@ -254,6 +258,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
       "beer-bars": "Bary piwne: nowy dział z 37 barami i pubami w pięciu rejonach, z filtrem sportu na żywo, własnego piwa i otwarcia zimą: co jest z beczki, godziny i tabela porównawcza.",
+      "cards": "Nowe karty na listach we wszystkich działach: opis obok najważniejszych faktów, krótka linijka o tym, co zamówić albo co robić, napisana na podstawie strony danego miejsca, i wszystkie jego oznaczenia w jednym rzędzie.",
       "paphos-5-days": "Plan na pięć dni w Pafos, a wszystkie jego miejsca są na naszej stronie. Nowe strony mają Maa-Palaiokastro, stare miasto w Pafos i klasztor Kykkos z Throni. Nowości to także bar winny Passione w Pafos i PAUL przy Bramie Famagusty w Nikozji.",
       "more-food": "Dwanaście kolejnych kawiarni i piekarni oraz 23 kolejne restauracje i bary, wszystkie z oznaczeniem „Wybór redakcji”: od Ukiyo w Nikozji, baru do słuchania muzyki, po wiejską tawernę w Palaichori. Na każdej stronie są ceny, godziny, mapa i, jeśli je znaleźliśmy, posty z Instagrama.",
       "cafes": "Kawiarnie i piekarnie: nowy dział, a w nim kawiarnie, palarnie kawy, piekarnie i lokale z deserami (miejsc: 23), z cenami, godzinami, mapami i zdjęciami po kliknięciu.",
@@ -311,6 +316,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
       "beer-bars": "Bierbars: ein neuer Bereich mit 37 Bars und Pubs in fünf Regionen, mit Filter für Live-Sport, eigenes Bier und Öffnung im Winter, mit dem Angebot vom Fass, Öffnungszeiten und einer Vergleichstabelle.",
+      "cards": "Neue Karten in den Listen aller Bereiche: die Beschreibung neben den wichtigsten Fakten, eine kurze Zeile, was man bestellen oder unternehmen kann, geschrieben nach der Seite des jeweiligen Ortes, und alle seine Kennzeichen in einer Reihe.",
       "paphos-5-days": "Ein Plan für fünf Tage in Paphos, mit allen seinen Orten auf der Website. Neue Seiten zu Maa-Palaiokastro, zur Altstadt von Paphos und zum Kloster Kykkos mit Throni. Ebenfalls neu: die Weinbar Passione in Paphos und PAUL am Famagusta-Tor in Nikosia.",
       "more-food": "Zwölf weitere Cafés und Bäckereien und 23 weitere Restaurants und Bars, alle mit dem Zeichen „Tipp der Redaktion“: von der Listening Bar Ukiyo in Nikosia, einer Bar zum Musikhören, bis zu einer Dorftaverne in Palaichori. Auf jeder Seite stehen Preise, Öffnungszeiten, eine Karte und, wo wir welche gefunden haben, Beiträge von Instagram.",
       "cafes": "Cafés und Bäckereien: ein neuer Bereich mit 23 Cafés, Röstereien, Bäckereien und Dessertläden, mit Preisen, Öffnungszeiten, Karten und Fotos auf Klick.",
@@ -368,6 +374,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
       "beer-bars": "Ölbarer: en ny avdelning med 37 barer och pubar i fem områden, med filter för livesport, egen öl och vinteröppet, vad som finns på fat, öppettider och en tabell där du kan jämföra dem.",
+      "cards": "Nya kort i listorna i alla avdelningar: beskrivningen bredvid de viktigaste fakta, en kort rad om vad man kan beställa eller göra, skriven utifrån ställets egen sida, och alla dess märkningar på en rad.",
       "paphos-5-days": "En plan för fem dagar i Pafos, med alla platserna på webbplatsen. Nya sidor om Maa-Palaiokastro, gamla stan i Pafos och Kykkosklostret med Throni. Också nytt: vinbaren Passione i Pafos och PAUL vid Famagustaporten i Nicosia.",
       "more-food": "Tolv kaféer och bagerier till och 23 restauranger och barer till, alla med märket Redaktionens val: från lyssningsbaren Ukiyo i Nicosia till en bytaverna i Palaichori. Varje sida har priser, öppettider, karta och, där vi hittade dem, inlägg från Instagram.",
       "cafes": "Kaféer och bagerier: en ny avdelning med 23 kaféer, rosterier, bagerier och dessertställen, med priser, öppettider, kartor och bilder som visas när du vill.",
@@ -425,6 +432,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
       "beer-bars": "Baruri de bere: o secțiune nouă cu 37 de baruri și puburi din cinci zone, cu un filtru pentru sport în direct, bere proprie și baruri deschise iarna, cu ce e la halbă, programul și un tabel în care le poți compara.",
+      "cards": "Carduri noi în listele tuturor secțiunilor: descrierea alături de faptele principale, un rând scurt despre ce să comandați sau ce să faceți, scris după pagina fiecărui loc, și toate etichetele locului pe un singur rând.",
       "paphos-5-days": "Un plan pentru cinci zile în Paphos, cu toate locurile lui pe site. Pagini noi pentru Maa-Palaiokastro, orașul vechi din Paphos și Mănăstirea Kykkos cu Throni. Tot noi: wine barul Passione din Paphos și PAUL de lângă Poarta Famagusta, în Nicosia.",
       "more-food": "Încă douăsprezece cafenele și brutării și încă 23 de restaurante și baruri, toate cu marcajul „Alegerea redacției”: de la Ukiyo, un bar din Nicosia unde vii să asculți viniluri, până la o tavernă de sat din Palaichori. Fiecare pagină are prețuri, program, o hartă și, acolo unde le-am găsit, postări de pe Instagram.",
       "cafes": "Cafenele și brutării: o secțiune nouă cu cafenele, prăjitorii, brutării și cofetării (23), cu prețuri, program, hărți și fotografii la cerere.",
@@ -482,6 +490,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
       "beer-bars": "Bars à bières : une nouvelle rubrique de 37 bars et pubs dans cinq secteurs, avec un filtre pour le sport en direct, la bière maison et l’ouverture en hiver, ce qu’il y a à la pression, les horaires et un tableau comparatif.",
+      "cards": "Nouvelles fiches dans les listes de toutes les rubriques : la description à côté des faits principaux, une courte ligne sur ce qu’il faut commander ou faire, rédigée d’après la page de chaque lieu, et toutes ses étiquettes sur une seule ligne.",
       "paphos-5-days": "Un programme de cinq jours à Paphos, avec tous ses lieux sur le site. De nouvelles pages sur Maa-Palaiokastro, la vieille ville de Paphos et le monastère de Kykkos avec Throni. Autres nouveautés : le bar à vin Passione à Paphos et PAUL près de la porte de Famagouste à Nicosie.",
       "more-food": "Douze autres cafés et boulangeries et 23 autres restaurants et bars, tous avec la mention « Choix de la rédaction » : du bar d'écoute Ukiyo à Nicosie à une taverne de village à Palaichori. Chaque page donne les prix, les horaires, un plan et, quand nous en avons trouvé, des publications Instagram.",
       "cafes": "Cafés et boulangeries : une nouvelle rubrique avec 23 cafés, torréfacteurs, boulangeries et adresses de desserts, avec prix, horaires, plans et photos à la demande.",
@@ -539,6 +548,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
       "beer-bars": "Sörözők: új rovat 37 bárral és pubbal öt területen, szűrővel az élő sportra, a saját sörre és a téli nyitvatartásra, a csapolt kínálattal, a nyitvatartással és egy összehasonlító táblázattal.",
+      "cards": "Új kártyák minden rovat listáiban: a leírás a fő adatok mellett, egy rövid sor arról, mit érdemes rendelni vagy csinálni, az adott hely saját oldala alapján, és a hely összes címkéje egy sorban.",
       "paphos-5-days": "Ötnapos terv Páfoszhoz, amelynek minden helye megtalálható az oldalon. Új oldalak: Maa-Palaiokastro, Páfosz óvárosa és a Kykkos-kolostor Thronival. Szintén új: a páfoszi Passione borbár és a PAUL a nicosiai Famagusta-kapunál.",
       "more-food": "További tizenkét kávézó és pékség, valamint 23 étterem és bár, mind „A szerkesztőség választása” jelöléssel: az Ukiyo nevű nicosiai zenehallgató bártól (listening bar) egy palaichori falusi tavernáig. Minden oldalon vannak árak, nyitvatartás, térkép, és ahol találtunk, Instagram-bejegyzések is.",
       "cafes": "Kávézók és pékségek: új rovat 23 kávézóval, kávépörkölővel, pékséggel és desszertezővel, árakkal, nyitvatartással, térképpel és kérésre megjelenő fotókkal.",

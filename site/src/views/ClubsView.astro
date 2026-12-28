@@ -11,7 +11,9 @@ import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import CardCover from "../components/CardCover.astro";
+import MiniCard from "../components/MiniCard.astro";
+import { factsOf, lineOf } from "../lib/cards";
+import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
 import { splitLead } from "../lib/lead";
 import { coverOf, clubArts, pickArts, beachPic, sectionPic } from "../lib/covers";
@@ -83,7 +85,8 @@ const seasonOf = (q: Club) => (q.season === "all-year" ? u.allYear : q.season ==
 // A drawing for each place without a photo: the same on its card and on its own page.
 const every = CLUBS, arts = pickArts(every.map(clubArts)), art = new Map(every.map((q, i) => [q, { art: arts[i], tone: i % 5 }]));
 const cover = (q: (typeof every)[number]) => coverOf("beachclubs", q.area, q.slug);
-const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.free ? bedPrice(q, lang) : u.bedChip(bedPrice(q, lang))] : []), ...q.features.filter((v) => v === "pool" || v === "dj" || v === "kids").map((v) => u.feature[v]), ...(q.season === "all-year" ? [u.allYear] : [])];
+const facts = (q: Club) => factsOf([u.kind, u.kinds[q.kind]], [u.beds, bedPrice(q, lang), "strong"], [CW[lang].todo, lineOf("beachclubs", q.slug, lang)]);
+const shields = (q: Club) => [...q.features.filter((v) => v === "pool" || v === "dj" || v === "kids").map((v) => u.feature[v]), q.season === "all-year" && u.allYear, q.since && `${u.since} ${q.since}`];
 ---
 <Base lang={lang} title={title} description={desc} path={urlClubs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="coral" title={h1} lead={head} crumbs={crumbs} img={area ? beachPic(area.slug).img : sectionPic.clubs} pos={area ? beachPic(area.slug).pos : undefined} alt={area ? "" : d.portal.alt} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
@@ -150,12 +153,8 @@ const chips = (q: Club) => [u.kinds[q.kind], ...(bedPrice(q, lang) ? [q.bed!.fre
         {area ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={cat(g, lang).h1} n={inCArea(g.slug).length} lang={lang} {...beachPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inCArea(g.slug).map((q) => (
-            <li class="card pad linkcard">
-              <CardCover img={cover(q)} alt={q.name} {...art.get(q)!} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <h3><a href={urlClub(lang, q)}>{q.name}</a></h3>
-              <p class="ck">{clt(q, lang).kicker}</p>
-              <p class="cd">{clt(q, lang).desc}</p>
-              <p class="chips">{chips(q).map((s) => <span class="chip">{s}</span>)}{q.since && <span class="chip">{u.since} {q.since}</span>}</p>
+            <li class="card pad linkcard mini">
+              <MiniCard lang={lang} name={q.name} href={urlClub(lang, q)} kicker={clt(q, lang).kicker} desc={clt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}
