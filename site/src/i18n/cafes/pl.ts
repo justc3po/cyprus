@@ -39,7 +39,7 @@ export const cafesPl = {
       "Nie odwiedzaliśmy tych miejsc w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co kawiarnia mówi o sobie, opublikowane recenzje i przewodniki oraz menu, które udało się nam znaleźć. Wszystkie źródła są wymienione na dole każdej strony.",
       "Ceny i godziny sprawdziliśmy w grudniu 2026 roku. Wiele cen pochodzi z menu z dostawą, a przy ladzie mogą być niższe.",
       "Na liście są też restauracje, w których najważniejsze są śniadania albo kawa. Ich strony znajdziesz w dziale z restauracjami.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     pickHow: "Oznaczenie „Wybór redakcji” dostają miejsca, które wybraliśmy z zestawień cypryjskich blogerów kulinarnych i podobnych list. To nasz wybór, a nie ocena, i sami tam nie byliśmy.",
   },

@@ -27,7 +27,7 @@ export const wineriesDe = {
       "Wir haben diese Weingüter nicht im Auftrag des Portals besucht und bewerten ihre Weine nicht. Jede Seite trägt zusammen, was das Weingut über sich selbst veröffentlicht, was in den offiziellen Weinstraßen, in Verzeichnissen und in der Weinpresse steht; alle Quellen sind unten auf der Seite aufgeführt.",
       "Öffnungszeiten und Preise ändern sich, und viele kleine Weingüter öffnen nur nach Vereinbarung. Jede Zeit und jeder Preis auf diesen Seiten trägt das Datum der Quelle; vor der Fahrt am besten beim Weingut anrufen oder ihm schreiben.",
       "Der Google-Maps-Button öffnet den Standort des Weinguts selbst, wo eine Karte oder das Weingut ihn angibt, und sonst eine Suche nach Name und Dorf.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     faqH: "Weingüter auf Zypern: Fragen",
     faq: [
@@ -68,7 +68,7 @@ export const wineriesDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Weinguts",
     guest: "Beitrag eines Besuchers",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

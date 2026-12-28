@@ -29,7 +29,7 @@ export const parksFr = {
       "Nous ne sommes pas allés dans ces parcs au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce que le parc publie sur lui-même, la presse et des avis de visiteurs datés, et toutes les sources sont listées en bas de page.",
       "Les prix des hôtels viennent de nos propres appels aux hôtels en décembre 2026. Ceux des parcs sont les derniers que les parcs ont publiés ; la plupart en fixeront de nouveaux pour la saison 2027.",
       "Chaque parc compte ses toboggans à sa manière, souvent en y ajoutant les piscines : nous donnons donc ces chiffres comme les affirmations du parc lui-même.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     faqH: "Parcs aquatiques à Chypre : questions",
     faq: [
@@ -68,7 +68,7 @@ export const parksFr = {
     photosH: (n: S) => `${n} sur Instagram`,
     own: "Publication du parc",
     guest: "Publication d'un visiteur",
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",

@@ -55,7 +55,7 @@ export const divingPl = {
       "Nie nurkowaliśmy w tych miejscach w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera informacje ze stron ministerstwa turystyki, opisów centrów nurkowych, rejestrów statków i prasy. Wszystkie źródła są wymienione na dole strony.",
       "Gdy źródła nie zgadzają się co do głębokości albo położenia, piszemy o tym na stronie. Punkt oznaczony jako przybliżony nie nadaje się do nawigacji.",
       "Lista obejmuje tereny kontrolowane przez Republikę Cypryjską. To informacje, które pomagają wybrać miejsce. Nie zastępują kursu ani odprawy przed nurkowaniem: ostatnie słowo zawsze mają instruktor i morze danego dnia.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
   },
   /** /diving/how-to-dive/ */
@@ -173,7 +173,7 @@ export const divingPl = {
     point: { spot: "Położenie", entry: "Miejsce wejścia do wody", about: "Położenie przybliżone" } as Record<S, S>,
     checked: (d: S) => `Sprawdzono: ${d}. Położenie służy do wyboru miejsca, a nie do nawigacji.`,
     photosH: (n: S) => `${n} na Instagramie`,
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     own: "Post centrum nurkowego",
     guest: "Post nurka",
     frame: (by: S) => `Post @${by} na Instagramie`,

@@ -31,7 +31,7 @@ export const wineriesRo = {
       "Nu am vizitat aceste crame în numele portalului și nu dăm note vinurilor lor. Fiecare pagină adună ce publică crama despre sine, rutele oficiale ale vinului, cataloagele și presa de specialitate, iar toate sursele sunt listate în josul paginii.",
       "Programul și prețurile se schimbă, iar multe crame mici primesc vizitatori doar cu programare. Fiecare oră și fiecare preț de pe aceste pagini poartă data sursei lui; sună sau scrie-i cramei înainte să pornești la drum.",
       "Butonul Google Maps deschide locația cramei, acolo unde o dă o hartă sau crama însăși, iar altfel o căutare după nume și sat.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     faqH: "Crame în Cipru: întrebări",
     faq: [
@@ -72,7 +72,7 @@ export const wineriesRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea cramei",
     guest: "Postarea unui vizitator",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

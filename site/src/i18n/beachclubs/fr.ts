@@ -28,7 +28,7 @@ export const clubsFr = {
       "Nous ne sommes pas allés dans ces lieux au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce que le club publie sur lui-même, la presse locale et des avis de clients datés, et toutes les sources sont listées en bas de page.",
       "Pour figurer ici, un lieu doit avoir ses propres transats, accepter des personnes qui ne séjournent pas à l'hôtel et avoir donné signe de vie pendant la saison 2026. Les hôtels qui vendent une journée au bord de la piscine sont dans la rubrique des day pass d'hôtel.",
       "Les prix changent chaque saison et diffèrent souvent entre la semaine et le week-end. Pour environ un tiers des clubs, nous n'avons trouvé aucun prix ; nous le disons alors, plutôt que de deviner. Appelez ou écrivez avant d'y aller, surtout en juillet et en août.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     faqH: "Beach clubs à Chypre : questions",
     faq: [
@@ -72,7 +72,7 @@ export const clubsFr = {
     photosH: (n: S) => `${n} sur Instagram`,
     own: "Publication du club",
     guest: "Publication d'un visiteur",
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",

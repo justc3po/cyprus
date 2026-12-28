@@ -15,7 +15,7 @@ export interface SpotText {
   find: S[];
   /** practical line: ticket, access, best time, a safety note */
   tip: S;
-  /** one sentence above "Show photos": what the Instagram posts of this card show */
+  /** one sentence above "See Instagram posts": what the Instagram posts of this card show */
   photos: S;
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<S, S>;
@@ -40,7 +40,7 @@ export const placesEn = {
     how: [
       "In December 2026 we looked through the reels of the largest Cyprus accounts on Instagram, among them @cyprus, @visitcypruscom and @myamazingcyprus, sorted them by views and noted which places they show. The places that came up most, together with the island's best-known sights, made this list. A second pass the same month added any place a visitor can go that drew a large audience, restaurants, hotels and beach clubs included, and the places picked by the account @uniquecyprus_.",
       "The facts on each card come from the sources listed at the bottom of the page: the Department of Antiquities, the Cyprus Tourism Organisation, the Forestry Department, Wikipedia, municipalities, the venues' own websites and local guides. Ticket prices and opening hours change, so check before you go. We do not rate the places.",
-      "The Instagram posts belong to their authors and appear only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "The Instagram posts belong to their authors and appear only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
       /* the mark */ "The mark “Instagram place” is on the places people go to for a picture: the ones in our guide to photo spots and a few more that keep coming up on Instagram. There is a filter for them at the top of the list.",
     ],
     faqH: "Places to visit: questions",
@@ -63,7 +63,7 @@ export const placesEn = {
     findH: "What you find there",
     map: "Google Maps",
     mapLabel: (n: S) => `${n} on Google Maps`,
-    load: "Show photos",
+    load: "See Instagram posts",
     own: "Post by the place",
     guest: "Visitor's post",
     frame: (by: S) => `Instagram post by @${by}`,

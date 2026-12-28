@@ -31,7 +31,7 @@ export const wineriesPl = {
       "Nie odwiedzaliśmy tych winiarni w imieniu portalu i nie oceniamy ich win. Każda strona zbiera to, co winiarnia publikuje o sobie, oraz informacje z oficjalnych szlaków wina, katalogów i prasy winiarskiej, a wszystkie źródła są wymienione na dole strony.",
       "Godziny i ceny się zmieniają, a wiele małych winiarni przyjmuje gości tylko po wcześniejszym umówieniu. Każda godzina i cena na tych stronach ma datę swojego źródła; zanim pojedziesz, zadzwoń do winiarni albo do niej napisz.",
       "Przycisk Map Google otwiera lokalizację samej winiarni, jeśli podaje ją mapa lub sama winiarnia, a w innym przypadku wyszukiwanie po nazwie i wiosce.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     faqH: "Winiarnie na Cyprze: pytania",
     faq: [
@@ -72,7 +72,7 @@ export const wineriesPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post winiarni",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",

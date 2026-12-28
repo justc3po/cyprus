@@ -21,7 +21,7 @@ export interface ParkText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -47,7 +47,7 @@ export const parksEn = {
       "We have not visited these parks on the portal's behalf, and we do not rate them. Each page brings together what the park publishes about itself, the press and dated visitor reviews, and every source is listed at the bottom of the page.",
       "Hotel prices come from our own calls to the hotels in December 2026. Park prices are the last ones the parks published; most will set new ones for the 2027 season.",
       "Each park counts its slides in its own way, often together with pools, so we give those numbers as the park's own claim.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Water parks in Cyprus: questions",
     faq: [
@@ -86,7 +86,7 @@ export const parksEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "The park's post",
     guest: "Visitor's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

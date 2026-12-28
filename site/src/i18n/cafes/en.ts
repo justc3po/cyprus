@@ -2,7 +2,7 @@
 // Facts come only from src/data/cafes/, the café pages in src/data/restaurants/ and their sources; we have not been there
 // on the portal's behalf, so no "we tried" and no ratings. Plain text only, no HTML. Names of places, streets and
 // Instagram handles stay in Latin script in every language. Labels that are the same as on the restaurant pages ("At a
-// glance", "Address", "Show photos"…) come from i18n/food/<lang>.ts.
+// glance", "Address", "See Instagram posts"…) come from i18n/food/<lang>.ts.
 import type { QA } from "../rooftops/en";
 
 export type S = string;
@@ -44,7 +44,7 @@ export const cafesEn = {
       "We have not tried these places on the portal's behalf, and we do not rate them. Each page brings together what the café says about itself, published reviews and guides, and the menus we could find. All sources are listed at the bottom of each page.",
       "Prices and hours were checked in December 2026. Many prices come from delivery menus, and at the counter they can be lower.",
       "Restaurants where breakfast or coffee is the main thing are on this list too. Their pages are in the restaurants section.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     pickHow: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus and similar lists. It is our selection, not a score, and we have not been there ourselves.",
   },

@@ -31,7 +31,7 @@ export const beachesPl = {
       "Nie testowaliśmy tych plaż w imieniu portalu i nie wystawiamy im ocen. Każda strona zestawia listę Błękitnej Flagi, oficjalne strony turystyczne, mapy i to, co pisała prasa, a wszystkie źródła są wymienione na dole strony.",
       "Błękitne Flagi i ratownicy zmieniają się z sezonu na sezon. Każda strona podaje rok listy Błękitnej Flagi i datę swoich źródeł; na miejscu liczą się flagi na samej plaży.",
       "Przycisk Map Google otwiera środek plaży, wzięty z OpenStreetMap lub z oficjalnego źródła, a nie najbliższy hotel czy parking.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     faqH: "Plaże na Cyprze: pytania",
     faq: [
@@ -70,7 +70,7 @@ export const beachesPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post samej plaży",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",

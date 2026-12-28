@@ -22,7 +22,7 @@ export const daypassRo = {
     how: [
       "Prețurile ni le-au spus hotelurile la telefon în decembrie 2026. Pentru Ayã Resort, The Agora Hotel, Pendeli Resort și Semiramis le-am luat de pe site-ul hotelului, în aceeași lună. Hotelurile le schimbă în funcție de sezon, așa că sună sau scrie un e-mail hotelului înainte să mergi; cele mai multe cer rezervare cu o zi înainte, iar unele vând doar câteva day pass-uri pe zi.",
       "Informațiile despre ce include un day pass, despre program și reguli provin de pe paginile hotelurilor, de la vânzătorii de day pass-uri, din recenzii și din ghiduri locale. Toate sursele sunt listate în josul paginii fiecărui hotel. Nu am folosit aceste day pass-uri în numele portalului și nu dăm note hotelurilor.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     faqH: "Day pass: întrebări",
     faq: (v: IndexV): QA[] => [
@@ -57,7 +57,7 @@ export const daypassRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea hotelului",
     guest: "Postarea unui oaspete",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

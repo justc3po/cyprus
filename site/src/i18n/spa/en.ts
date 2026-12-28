@@ -18,7 +18,7 @@ export interface SpaText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -38,7 +38,7 @@ export const spaEn = {
     how: [
       "We have not been to these places on the portal's behalf, and we do not rate them. Each page brings together what the place publishes about itself, what guests posted and what the press wrote, and every source is listed at the bottom of the page.",
       "Prices and hours change. Every price on these pages carries the date and the source it comes from; check with the place before you go, and book where it asks you to.",
-      "Photos stay on Instagram. The posts appear on the page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. The posts appear on the page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     tableH: "All spas and saunas at a glance",
     tableNote: "Prices as each place published them, with the date. Check with the place before you go.",
@@ -71,7 +71,7 @@ export const spaEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "The place's post",
     guest: "Guest's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

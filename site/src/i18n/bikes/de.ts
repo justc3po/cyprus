@@ -18,7 +18,7 @@ export const bikesDe = {
     how: [
       "Wir haben bei diesen Firmen nicht im Auftrag des Portals gemietet und bewerten sie nicht. Jede Seite trägt zusammen, was die Firma über sich selbst veröffentlicht, was ihre Kunden gepostet haben und was in veröffentlichten Bewertungen steht; alle Quellen sind unten auf der Seite aufgeführt.",
       "Die Preise ändern sich mit der Saison. Jeder Preis auf diesen Seiten trägt Datum und Quelle; vor der Buchung am besten auf der Website des Verleihs selbst nachsehen.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
   },
   rules: {
@@ -44,7 +44,7 @@ export const bikesDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Verleihs",
     guest: "Beitrag eines Kunden",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

@@ -32,7 +32,7 @@ export const placesPl = {
     how: [
       "W grudniu 2026 roku przejrzeliśmy rolki największych cypryjskich kont na Instagramie, m.in. @cyprus, @visitcypruscom i @myamazingcyprus, posortowaliśmy je według wyświetleń i zanotowaliśmy, jakie miejsca pokazują. Miejsca, które pojawiały się najczęściej, razem z najbardziej znanymi atrakcjami wyspy złożyły się na tę listę. W drugim przejściu, w tym samym miesiącu, dodaliśmy każde miejsce dostępne dla odwiedzających, które zgromadziło dużą widownię, w tym restauracje, hotele i kluby plażowe, a także miejsca wybrane przez konto @uniquecyprus_.",
       "Informacje na każdej karcie pochodzą ze źródeł wymienionych na dole strony: Departamentu Starożytności, Cypryjskiej Organizacji Turystycznej, Departamentu Leśnictwa, Wikipedii, gmin, stron internetowych samych miejsc i lokalnych przewodników. Ceny biletów i godziny otwarcia się zmieniają, więc sprawdź je przed wyjazdem. Nie wystawiamy miejscom ocen.",
-      "Posty na Instagramie należą do ich autorów i pojawiają się dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Posty na Instagramie należą do ich autorów i pojawiają się dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
       /* the mark */ "Oznaczenie „Miejsce z Instagrama” mają miejsca, do których jeździ się po zdjęcie: te z naszego przewodnika po miejscach na zdjęcia i kilka innych, które wciąż pojawiają się na Instagramie. Filtr do nich jest na górze listy.",
     ],
     faqH: "Co zobaczyć: pytania",
@@ -54,7 +54,7 @@ export const placesPl = {
     findH: "Co tam znajdziesz",
     map: "Mapy Google",
     mapLabel: (n: S) => `${n} w Mapach Google`,
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     own: "Post miejsca",
     guest: "Post odwiedzającego",
     frame: (by: S) => `Post @${by} na Instagramie`,

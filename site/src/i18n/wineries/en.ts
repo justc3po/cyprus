@@ -23,7 +23,7 @@ export interface WineryText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -48,7 +48,7 @@ export const wineriesEn = {
       "We have not visited these wineries on the portal's behalf, and we do not rate their wines. Each page brings together what the winery publishes about itself, the official wine routes, listings and the wine press, and every source is listed at the bottom of the page.",
       "Hours and prices change, and many small wineries open by appointment only. Every hour and price on these pages carries the date of its source; phone or message the winery before you drive up.",
       "The Google Maps button opens the winery's own location where a map or the winery gives it, and a search by name and village otherwise.",
-      "Photos stay on Instagram. The posts appear on the page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. The posts appear on the page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Wineries in Cyprus: questions",
     faq: [
@@ -89,7 +89,7 @@ export const wineriesEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "The winery's post",
     guest: "Visitor's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

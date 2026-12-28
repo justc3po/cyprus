@@ -28,7 +28,7 @@ export const parksSv = {
       "Vi har inte besökt de här parkerna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar det parken publicerar om sig själv, pressen och daterade besökarrecensioner, och alla källor listas längst ner på sidan.",
       "Hotellpriserna kommer från våra egna samtal till hotellen i december 2026. Parkpriserna är de senaste som parkerna har publicerat; de flesta sätter nya inför säsongen 2027.",
       "Varje park räknar sina rutschbanor på sitt eget sätt, ofta tillsammans med pooler, så vi återger de siffrorna som parkens egen uppgift.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     faqH: "Vattenparker på Cypern: frågor",
     faq: [
@@ -67,7 +67,7 @@ export const parksSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Parkens inlägg",
     guest: "En besökares inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

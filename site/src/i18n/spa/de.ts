@@ -21,7 +21,7 @@ export const spaDe = {
     how: [
       "Wir waren nicht im Auftrag des Portals in diesen Häusern und bewerten sie nicht. Jede Seite trägt zusammen, was das Haus über sich selbst veröffentlicht, was Gäste gepostet haben und was die Presse geschrieben hat; alle Quellen sind unten auf der Seite aufgeführt.",
       "Preise und Öffnungszeiten ändern sich. Jeder Preis auf diesen Seiten trägt Datum und Quelle; vor dem Besuch am besten direkt beim Haus nachfragen und buchen, wo das verlangt wird.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     tableH: "Alle Spas und Saunen auf einen Blick",
     tableNote: "Preise so, wie der jeweilige Ort sie veröffentlicht hat, mit Datum. Vor dem Besuch am besten beim Ort nachfragen.",
@@ -54,7 +54,7 @@ export const spaDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Hauses",
     guest: "Beitrag eines Gastes",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

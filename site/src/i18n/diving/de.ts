@@ -48,7 +48,7 @@ export const divingDe = {
       "Wir sind an diesen Plätzen nicht im Auftrag des Portals getaucht und bewerten sie nicht. Jede Seite trägt die Seiten des Tourismusministeriums, die eigenen Beschreibungen der Tauchschulen, Schiffsregister und Nachrichten zusammen. Alle Quellen sind unten auf der jeweiligen Seite aufgeführt.",
       "Wo sich die Quellen bei einer Tiefe oder einer Position widersprechen, steht das auf der Seite. Ein Punkt, der als ungefähr gekennzeichnet ist, reicht für die Navigation nicht aus.",
       "Die Liste umfasst die Gebiete unter Kontrolle der Republik Zypern. Diese Seiten helfen bei der Wahl eines Tauchplatzes, ersetzen aber weder einen Kurs noch das Briefing: Das letzte Wort haben immer der Tauchlehrer und das Meer an diesem Tag.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
   },
   guide: {
@@ -162,7 +162,7 @@ export const divingDe = {
     point: { spot: "Position", entry: "Einstiegsstelle", about: "Ungefähre Position" } as Record<S, S>,
     checked: (d: S) => `Stand: ${d}. Die Position hilft bei der Wahl eines Platzes und ist nicht für die Navigation gedacht.`,
     photosH: (n: S) => `${n} auf Instagram`,
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     own: "Beitrag der Tauchschule",
     guest: "Beitrag eines Tauchers",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,

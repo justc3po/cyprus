@@ -26,7 +26,7 @@ export const clubsSv = {
       "Vi har inte besökt de här ställena för portalens räkning, och vi betygsätter dem inte. Varje sida samlar det klubben publicerar om sig själv, lokalpressen och daterade gästomdömen, och alla källor listas längst ner på sidan.",
       "För att komma med ska ett ställe ha egna solstolar, ta emot gäster som inte bor på hotellet och ha visat livstecken under säsongen 2026. Hotell som säljer en dag vid poolen finns i avdelningen om dagspass på hotell.",
       "Priserna ändras varje säsong och skiljer sig ofta mellan vardagar och helger. För ungefär en tredjedel av klubbarna hittade vi inget pris alls; då säger vi det i stället för att gissa. Ring eller skicka ett meddelande innan du åker, särskilt i juli och augusti.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     faqH: "Strandklubbar på Cypern: frågor",
     faq: [
@@ -70,7 +70,7 @@ export const clubsSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Klubbens inlägg",
     guest: "En besökares inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

@@ -18,7 +18,7 @@ export interface HotelText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -57,7 +57,7 @@ export const daypassEn = {
     how: [
       "The hotels gave us their prices by phone in December 2026. For Ayã Resort, The Agora Hotel, Pendeli Resort and Semiramis we took them from the hotel's website in the same month. Hotels change them with the season, so phone or email the hotel before you go; most ask you to book a day ahead, and some sell only a few passes a day.",
       "What a pass includes, the hours and the rules come from the hotels' own pages, day-pass sellers, reviews and local guides. Every source is listed at the bottom of each hotel's page. We have not used the passes on the portal's behalf, and we do not rate the hotels.",
-      "Photos stay on Instagram. The posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. The posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Day passes: questions",
     faq: (v: IndexV): QA[] => [
@@ -94,7 +94,7 @@ export const daypassEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "Hotel's post",
     guest: "Guest's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

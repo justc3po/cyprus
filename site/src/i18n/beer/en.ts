@@ -21,7 +21,7 @@ export interface BeerText {
   /** which sport is shown, a few words; only for bars with `sport` */
   sport?: S;
   body: Block[];
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
@@ -67,7 +67,7 @@ export const beerEn = {
       "We have not tried these bars on the portal's behalf, and we do not rate them. Each page brings together the bar's own website or menu, news, beer databases and what Google Maps shows. All sources are listed at the bottom of each page.",
       "A bar is marked “Live sport” only when the bar itself or another source says that it shows matches. Which matches are on depends on the night: ask the bar before a big game.",
       "We checked every bar in December 2026 and left out places that have closed. The list covers the areas controlled by the Republic of Cyprus.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
   },
   /** home page tile and block */
@@ -96,7 +96,7 @@ export const beerEn = {
     season: (m: S) => `Season: ${m}`,
     checked: (d: S) => `Checked on ${d}. Hours change on match days and with the season, so call before you go.`,
     photosH: (n: S) => `${n} on Instagram`,
-    load: "Show photos",
+    load: "See Instagram posts",
     own: "The bar's post",
     guest: "Guest's post",
     frame: (by: S) => `Instagram post by @${by}`,

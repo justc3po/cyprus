@@ -48,7 +48,7 @@ export const rooftopsDe = {
       "Wir haben diese Bars nicht im Auftrag des Portals besucht und bewerten sie nicht. Jede Seite trägt zusammen, was auf der Website der Bar steht, was in der letzten Saison berichtet wurde und was Google Maps zeigt. Alle Quellen sind unten auf der jeweiligen Seite aufgeführt.",
       "Wir haben jede Bar im Dezember 2026 überprüft. Nicht aufgenommen haben wir Bars, die geschlossen wurden, und Lokale, bei denen wir nicht bestätigen konnten, dass es die Aussicht gibt oder dass die Bar Gäste von außerhalb des Hotels empfängt. Liegt eine Bar nicht auf einem Dach, steht das auf ihrer Seite.",
       "Die Liste umfasst die Gebiete unter Kontrolle der Republik Zypern.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
   },
   /** home page tile and block */
@@ -78,7 +78,7 @@ export const rooftopsDe = {
     season: (m: S) => `Saison: ${m}`,
     checked: (d: S) => `Stand: ${d}. Die Öffnungszeiten ändern sich mit der Saison, also vorher anrufen.`,
     photosH: (n: S) => `${n} auf Instagram`,
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     own: "Beitrag der Bar",
     guest: "Beitrag eines Gastes",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,

@@ -1,5 +1,5 @@
 // Beaches, Hungarian. Same keys and signatures as en.ts. Tone and terms follow ../places/hu.ts and ../hikes/hu.ts:
-// formal or impersonal ("Ön", "érdemes"), "Cipruson", "Kék Zászló", "vízimentő", "Google Térkép", "Fotók megjelenítése".
+// formal or impersonal ("Ön", "érdemes"), "Cipruson", "Kék Zászló", "vízimentő", "Google Térkép", "Instagram-posztok megtekintése".
 // Town, village and beach names never take a suffix: the suffix goes on the word next to them ("Paphos városától",
 // "Latchi kikötőjétől", "a Fig Tree Bay öbölben"). Nouns stay singular after numbers. A year is passed as a number, so
 // `blueFlagYear` uses «A 2026. évi listán», which needs no vowel harmony. Beach names, Instagram handles and
@@ -26,7 +26,7 @@ export const beachesHu = {
       "Ezeket a strandokat nem próbáltuk ki a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, mit mond róluk a Kék Zászló-lista, a hivatalos turisztikai oldalak, a térképek és a sajtó; minden forrás fel van sorolva az oldal alján.",
       "A Kék Zászlók és a vízimentők szezonról szezonra változnak. Minden oldal megadja a Kék Zászló-lista évét és a források dátumát; a helyszínen mindig a strandon kitűzött zászlók a mérvadók.",
       "A Google Térkép gomb a strand közepét nyitja meg, az OpenStreetMap vagy egy hivatalos forrás alapján, nem a legközelebbi szállodát vagy parkolót.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     faqH: "Strandok Cipruson: kérdések",
     faq: [
@@ -65,7 +65,7 @@ export const beachesHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A strand saját bejegyzése",
     guest: "Látogató bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

@@ -43,7 +43,7 @@ export const rooftopsSv = {
       "Vi har inte testat de här barerna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar uppgifter från barens egen webbplats, nyheter från den senaste säsongen och det som Google Maps visar. Alla källor listas längst ner på varje sida.",
       "Vi kontrollerade varje bar i december 2026. Vi har utelämnat barer som har lagts ner och ställen där vi inte kunde bekräfta utsikten eller att baren tar emot gäster som inte bor på hotellet. Om en bar inte ligger på ett tak står det på dess sida.",
       "Listan omfattar de områden som Republiken Cypern kontrollerar.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
   },
   portal: {
@@ -69,7 +69,7 @@ export const rooftopsSv = {
     season: (m: S) => `Säsong: ${m}`,
     checked: (d: S) => `Kontrollerat ${d}. Öppettiderna ändras med säsongen, så ring innan du går dit.`,
     photosH: (n: S) => `${n} på Instagram`,
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     own: "Barens inlägg",
     guest: "En gästs inlägg",
     frame: (by: S) => `Instagraminlägg av @${by}`,

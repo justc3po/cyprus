@@ -25,7 +25,7 @@ export const spaPl = {
     how: [
       "Nie odwiedzaliśmy tych miejsc w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co obiekt publikuje o sobie, co publikowali goście i co pisała prasa, a wszystkie źródła są wymienione na dole strony.",
       "Ceny i godziny otwarcia się zmieniają. Każda cena na tych stronach ma datę i źródło; przed wizytą sprawdź wszystko bezpośrednio w obiekcie i zarezerwuj, jeśli tego wymaga.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     tableH: "Wszystkie spa i sauny w jednej tabeli",
     tableNote: "Ceny w takiej postaci, w jakiej opublikowało je dane miejsce, z datą. Przed wizytą sprawdź je u źródła.",
@@ -58,7 +58,7 @@ export const spaPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post obiektu",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",

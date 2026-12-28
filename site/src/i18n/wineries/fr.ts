@@ -27,7 +27,7 @@ export const wineriesFr = {
       "Nous ne sommes pas allés dans ces domaines au nom du portail, et nous ne notons pas leurs vins. Chaque page rassemble ce que le domaine publie sur lui-même, les routes des vins officielles, les annuaires et la presse spécialisée, et toutes les sources sont listées en bas de page.",
       "Les horaires et les prix changent, et beaucoup de petits domaines ne reçoivent que sur rendez-vous. Chaque horaire et chaque prix sur ces pages porte la date de sa source ; appelez le domaine ou écrivez-lui avant de prendre la route.",
       "Le bouton Google Maps ouvre l'emplacement du domaine lui-même quand une carte ou le domaine le donne, et sinon une recherche par nom et par village.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     faqH: "Domaines viticoles à Chypre : questions",
     faq: [
@@ -68,7 +68,7 @@ export const wineriesFr = {
     photosH: (n: S) => `${n} sur Instagram`,
     own: "Publication du domaine",
     guest: "Publication d'un visiteur",
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",

@@ -31,7 +31,7 @@ export const clubsPl = {
       "Nie odwiedzaliśmy tych miejsc w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co klub publikuje o sobie, doniesienia lokalnej prasy i opinie gości z datami, a wszystkie źródła są wymienione na dole strony.",
       "Żeby trafić na listę, miejsce musi mieć własne leżaki, przyjmować osoby, które nie są gośćmi hotelu, i dawać znaki życia w sezonie 2026. Hotele, które sprzedają dzień przy basenie, są w dziale karnetów dziennych (day pass).",
       "Ceny zmieniają się co sezon i często są inne w dni powszednie, a inne w weekendy. Mniej więcej dla jednej trzeciej klubów nie znaleźliśmy żadnej ceny; wtedy piszemy o tym wprost, zamiast zgadywać. Zanim pojedziesz, zadzwoń albo napisz, zwłaszcza w lipcu i sierpniu.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     faqH: "Beach cluby na Cyprze: pytania",
     faq: [
@@ -75,7 +75,7 @@ export const clubsPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post klubu",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",

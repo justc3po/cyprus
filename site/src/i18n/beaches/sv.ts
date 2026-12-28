@@ -26,7 +26,7 @@ export const beachesSv = {
       "Vi har inte testat de här stränderna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar Blå flagg-listan, de officiella turistsidorna, kartor och det som pressen har skrivit, och alla källor listas längst ner på sidan.",
       "Blå flagg och livräddare ändras från säsong till säsong. Varje sida anger året för Blå flagg-listan och datumet för källorna; på plats är det flaggorna på själva stranden som gäller.",
       "Knappen Google Maps öppnar mitten av stranden, hämtad från OpenStreetMap eller en officiell källa, inte närmaste hotell eller parkering.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     faqH: "Stränder på Cypern: frågor",
     faq: [
@@ -65,7 +65,7 @@ export const beachesSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Strandens eget inlägg",
     guest: "En besökares inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

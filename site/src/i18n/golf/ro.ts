@@ -45,7 +45,7 @@ export const golfRo = {
       "Nu am jucat pe aceste terenuri în numele portalului și nu le dăm note. Fiecare pagină adună regulile și tarifele clubului, broșura de golf a ministerului turismului și liste de prețuri datate ale agențiilor de turism de golf. Toate sursele sunt trecute în josul paginii.",
       "Acolo unde sursele se contrazic, de exemplu la limita de handicap de la Secret Valley, pagina dă ambele răspunsuri și te sfătuiește să întrebi clubul.",
       "Lista acoperă zonele controlate de Republica Cipru. Agențiile de turism de golf vând aceleași runde mai ieftin decât cluburile, așa că merită să compari înainte să rezervi.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     faqH: "Golf în Cipru: întrebări",
     faq: [
@@ -172,7 +172,7 @@ export const golfRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea clubului",
     guest: "Postarea unui vizitator",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

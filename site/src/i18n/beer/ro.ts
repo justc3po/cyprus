@@ -47,7 +47,7 @@ export const beerRo = {
       "Nu am încercat aceste baruri în numele portalului și nu le dăm note. Fiecare pagină adună ce scrie pe site-ul sau în meniul barului, știri, baze de date despre bere și ce arată Google Maps. Toate sursele sunt trecute în josul fiecărei pagini.",
       "Un bar e marcat cu „Sport în direct” doar când barul însuși sau o altă sursă spune că transmite meciuri. Ce meciuri se dau depinde de seară: întreabă la bar înainte de un meci mare.",
       "Am verificat fiecare bar în decembrie 2026 și am lăsat deoparte locurile care s-au închis. Lista acoperă zonele controlate de Republica Cipru.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
   },
   portal: {
@@ -74,7 +74,7 @@ export const beerRo = {
     season: (m: S) => `Sezon: ${m}`,
     checked: (d: S) => `Verificat pe ${d}. Programul se schimbă în zilele cu meci și de la un sezon la altul, așa că sună înainte să mergi.`,
     photosH: (n: S) => `${n} pe Instagram`,
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     own: "Postarea barului",
     guest: "Postarea unui client",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,

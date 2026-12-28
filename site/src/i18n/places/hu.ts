@@ -23,7 +23,7 @@ export const placesHu = {
     how: [
       "2026 decemberében átnéztük a legnagyobb ciprusi Instagram-fiókok reeljeit, köztük a @cyprus, a @visitcypruscom és a @myamazingcyprus fiókét, megtekintések szerint sorba rendeztük őket, és feljegyeztük, milyen helyeket mutatnak. A leggyakrabban felbukkanó helyek a sziget legismertebb nevezetességeivel együtt alkotják ezt a listát. Ugyanebben a hónapban egy második átnézés során bekerült minden olyan látogatható hely is, amely nagy közönséget vonzott, az éttermeket, szállodákat és strandklubokat is beleértve, valamint a @uniquecyprus_ fiók által kiválasztott helyek.",
       "Az egyes kártyákon szereplő adatok az oldal alján felsorolt forrásokból származnak: a Ciprusi Régészeti Hivataltól, a Ciprusi Turisztikai Szervezettől, az Erdészeti Hivataltól, a Wikipédiából, az önkormányzatoktól, a helyek saját honlapjairól és helyi útikalauzokból. A jegyárak és a nyitvatartás változhat, ezért indulás előtt érdemes ellenőrizni őket. A helyeket nem értékeljük.",
-      "Az Instagram-bejegyzések a szerzőik tulajdonában vannak, és csak akkor jelennek meg, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "Az Instagram-bejegyzések a szerzőik tulajdonában vannak, és csak akkor jelennek meg, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
       /* the mark */ "Az „Instagram-helyszín” jelölést azok a helyek kapják, ahová a kép kedvéért mennek az emberek: a fotós helyekről szóló útmutatónk helyei és még néhány, amely újra meg újra felbukkan az Instagramon. A lista tetején külön szűrő van hozzájuk.",
     ],
     faqH: "Látnivalók: kérdések",
@@ -45,7 +45,7 @@ export const placesHu = {
     findH: "Mit talál ott",
     map: "Google Térkép",
     mapLabel: (n: S) => `${n} a Google Térképen`,
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     own: "A hely bejegyzése",
     guest: "Látogató bejegyzése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,

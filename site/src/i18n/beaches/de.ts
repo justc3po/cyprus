@@ -27,7 +27,7 @@ export const beachesDe = {
       "Wir haben diese Strände nicht im Auftrag des Portals getestet und bewerten sie nicht. Jede Seite trägt die Liste der Blauen Flagge, die offiziellen Tourismusseiten, Karten und Presseberichte zusammen; alle Quellen sind unten auf der Seite aufgeführt.",
       "Blaue Flaggen und Rettungsschwimmer ändern sich von Saison zu Saison. Jede Seite nennt das Jahr der Liste der Blauen Flagge und das Datum ihrer Quellen; vor Ort zählen die Flaggen am Strand selbst.",
       "Die Schaltfläche für Google Maps öffnet die Mitte des Strandes, entnommen aus OpenStreetMap oder einer offiziellen Quelle, nicht das nächste Hotel oder den nächsten Parkplatz.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     faqH: "Strände auf Zypern: Fragen",
     faq: [
@@ -66,7 +66,7 @@ export const beachesDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Strandes",
     guest: "Beitrag eines Besuchers",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

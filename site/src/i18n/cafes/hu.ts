@@ -36,7 +36,7 @@ export const cafesHu = {
       "Ezeket a helyeket nem próbáltuk ki a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, amit a kávézó saját magáról mond, a megjelent kritikákat és kalauzokat, valamint az étlapokat, amelyeket megtaláltunk. Minden forrás fel van sorolva az oldalak alján.",
       "Az árakat és a nyitvatartást 2026 decemberében ellenőriztük. Sok ár kiszállítási étlapról származik, a pultnál alacsonyabb is lehet.",
       "Azok az éttermek is rajta vannak a listán, ahol a reggeli vagy a kávé a fő kínálat. Az ő oldaluk az éttermek rovatában van.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     pickHow: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem pontszám, és mi magunk nem jártunk ezeken a helyeken.",
   },

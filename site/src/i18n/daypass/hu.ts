@@ -34,7 +34,7 @@ export const daypassHu = {
     how: [
       "Az árakat a szállodák 2026 decemberében telefonon adták meg. Az Ayã Resort, a The Agora Hotel, a Pendeli Resort és a Semiramis árait ugyanebben a hónapban a szálloda honlapjáról vettük. A szállodák szezononként változtatják őket, ezért indulás előtt hívja fel a szállodát vagy írjon neki e-mailt; a legtöbb egy nappal korábbi foglalást kér, és van, amelyik naponta csak néhány napijegyet árul.",
       "A napijegy tartalmára, a nyitvatartásra és a szabályokra vonatkozó adatok a szállodák saját oldalairól, napijegy-értékesítőktől, értékelésekből és helyi útikalauzokból származnak. Minden forrás fel van sorolva az egyes szállodák oldalának alján. A napijegyeket nem használtuk a portál nevében, és a szállodákat nem értékeljük.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     faqH: "Napijegyek: kérdések",
     faq: (v: IndexV): QA[] => [
@@ -69,7 +69,7 @@ export const daypassHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A szálloda bejegyzése",
     guest: "Vendég bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

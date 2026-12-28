@@ -39,7 +39,7 @@ export const cafesDe = {
       "Wir haben diese Cafés und Bäckereien nicht im Auftrag des Portals ausprobiert und bewerten sie nicht. Jede Seite trägt zusammen, was das Café über sich selbst sagt, was in veröffentlichten Kritiken und Guides steht und welche Karten wir finden konnten. Alle Quellen sind unten auf jeder Seite aufgeführt.",
       "Preise und Öffnungszeiten haben wir im Dezember 2026 geprüft. Viele Preise stammen von Lieferkarten, an der Theke können sie niedriger sein.",
       "Auch Restaurants, in denen es vor allem um Frühstück oder Kaffee geht, stehen auf dieser Liste. Ihre Seiten sind im Bereich Restaurants.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf einer Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf einer Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     pickHow: "Das Zeichen „Tipp der Redaktion“ bekommen Adressen, die wir aus Zusammenstellungen von Food-Blogs auf Zypern und ähnlichen Listen ausgewählt haben. Es ist unsere Auswahl und keine Bewertung, und wir waren dort nicht selbst.",
   },

@@ -44,7 +44,7 @@ export const beerFr = {
       "Nous n’avons pas testé ces bars au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble le site web ou la carte du bar, l’actualité, des bases de données sur la bière et ce qu’indique Google Maps. Toutes les sources sont listées en bas de chaque page.",
       "Un bar n’est marqué « Sport en direct » que si le bar lui-même ou une autre source dit qu’il diffuse des matchs. Les matchs diffusés dépendent du soir : demandez au bar avant un grand match.",
       "Nous avons vérifié chaque bar en décembre 2026 et laissé de côté les lieux qui ont fermé. La liste couvre les zones contrôlées par la République de Chypre.",
-      "Les photos restent sur Instagram. Les publications n’apparaissent sur une page que lorsque vous appuyez sur « Afficher les photos » ; d’ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n’apparaissent sur une page que lorsque vous appuyez sur « Voir les posts Instagram » ; d’ici là, la page ne charge rien depuis Instagram.",
     ],
   },
   portal: {
@@ -71,7 +71,7 @@ export const beerFr = {
     season: (m: S) => `Saison : ${m}`,
     checked: (d: S) => `Vérifié le ${d}. Les horaires changent les jours de match et avec la saison : appelez avant d’y aller.`,
     photosH: (n: S) => `${n} sur Instagram`,
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     own: "Publication du bar",
     guest: "Publication d’un visiteur",
     frame: (by: S) => `Publication Instagram de @${by}`,

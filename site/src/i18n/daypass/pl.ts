@@ -31,7 +31,7 @@ export const daypassPl = {
     how: [
       "Ceny podały nam hotele telefonicznie w grudniu 2026 roku. Dla Ayã Resort, The Agora Hotel, Pendeli Resort i Semiramis wzięliśmy je w tym samym miesiącu ze strony hotelu. Hotele zmieniają je w zależności od sezonu, więc przed wyjazdem zadzwoń do hotelu lub napisz e-mail; większość prosi o rezerwację dzień wcześniej, a niektóre sprzedają tylko kilka karnetów dziennie.",
       "Informacje o tym, co obejmuje karnet, o godzinach i zasadach pochodzą ze stron samych hoteli, od sprzedawców karnetów dziennych, z opinii i lokalnych przewodników. Wszystkie źródła są wymienione na dole strony każdego hotelu. Nie korzystaliśmy z tych karnetów w imieniu portalu i nie wystawiamy hotelom ocen.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     faqH: "Karnety dzienne: pytania",
     faq: (v: IndexV): QA[] => [
@@ -66,7 +66,7 @@ export const daypassPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post hotelu",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",

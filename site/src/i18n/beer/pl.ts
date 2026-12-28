@@ -50,7 +50,7 @@ export const beerPl = {
       "Nie odwiedzaliśmy tych barów w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co podaje strona internetowa albo menu baru, wiadomości, bazy piw i to, co pokazują Mapy Google. Wszystkie źródła są wymienione na dole każdej strony.",
       "Bar dostaje oznaczenie „Sport na żywo” tylko wtedy, gdy on sam albo inne źródło podaje, że pokazuje mecze. To, jakie mecze lecą, zależy od wieczoru: przed wielkim meczem zapytaj w barze.",
       "Każdy bar sprawdziliśmy w grudniu 2026 roku i pominęliśmy miejsca, które się zamknęły. Lista obejmuje tereny kontrolowane przez Republikę Cypryjską.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
   },
   /** home page tile and block */
@@ -79,7 +79,7 @@ export const beerPl = {
     season: (m: S) => `Sezon: ${m}`,
     checked: (d: S) => `Sprawdzono: ${d}. Godziny zmieniają się w dni meczów i wraz z sezonem, więc zanim pójdziesz, zadzwoń.`,
     photosH: (n: S) => `${n} na Instagramie`,
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     own: "Post baru",
     guest: "Post gościa",
     frame: (by: S) => `Post @${by} na Instagramie`,

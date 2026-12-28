@@ -27,7 +27,7 @@ export const beachesFr = {
       "Nous n'avons pas testé ces plages au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble la liste du Pavillon bleu, les pages officielles du tourisme, les cartes et ce qu'a écrit la presse, et toutes les sources sont listées en bas de page.",
       "Le Pavillon bleu et la surveillance changent d'une saison à l'autre. Chaque page indique l'année de la liste du Pavillon bleu et la date de ses sources ; le jour venu, ce sont les drapeaux sur la plage elle-même qui comptent.",
       "Le bouton Google Maps ouvre le milieu de la plage, tiré d'OpenStreetMap ou d'une source officielle, et non l'hôtel ou le parking le plus proche.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     faqH: "Plages de Chypre : questions",
     faq: [
@@ -66,7 +66,7 @@ export const beachesFr = {
     photosH: (n: S) => `${n} sur Instagram`,
     own: "Publication de la plage",
     guest: "Publication d'un visiteur",
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",

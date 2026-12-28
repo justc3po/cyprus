@@ -43,7 +43,7 @@ export const beerDe = {
       "Wir haben diese Bars nicht im Auftrag des Portals besucht und bewerten sie nicht. Jede Seite trägt zusammen, was auf der Website oder der Karte der Bar steht, was Nachrichten und Bierdatenbanken berichten und was Google Maps zeigt. Alle Quellen sind unten auf der jeweiligen Seite aufgeführt.",
       "Als „Live-Sport“ markieren wir eine Bar nur, wenn sie selbst oder eine andere Quelle sagt, dass sie Spiele zeigt. Welche Spiele laufen, hängt vom Abend ab: Vor einem großen Spiel bei der Bar nachfragen.",
       "Wir haben jede Bar im Dezember 2026 überprüft und Lokale weggelassen, die geschlossen wurden. Die Liste umfasst die Gebiete unter Kontrolle der Republik Zypern.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf einer Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf einer Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
   },
   /** home page tile and block */
@@ -72,7 +72,7 @@ export const beerDe = {
     season: (m: S) => `Saison: ${m}`,
     checked: (d: S) => `Stand: ${d}. Die Öffnungszeiten ändern sich an Spieltagen und mit der Saison, also vorher anrufen.`,
     photosH: (n: S) => `${n} auf Instagram`,
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     own: "Beitrag der Bar",
     guest: "Beitrag eines Gastes",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,

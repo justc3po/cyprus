@@ -22,7 +22,7 @@ export interface ClubText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -47,7 +47,7 @@ export const clubsEn = {
       "We have not visited these places on the portal's behalf, and we do not rate them. Each page brings together what the club publishes about itself, the local press and dated guest reports, and every source is listed at the bottom of the page.",
       "To be listed, a place needs its own sunbeds, has to take people who are not hotel guests, and must show a sign of life from the 2026 season. Hotels that sell a day by the pool are in the hotel day pass section.",
       "Prices change every season and often differ between weekdays and weekends. For about a third of the clubs we found no price at all; there we say so instead of guessing. Phone or message before you go, especially in July and August.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Beach clubs in Cyprus: questions",
     faq: [
@@ -91,7 +91,7 @@ export const clubsEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "The club's post",
     guest: "Visitor's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

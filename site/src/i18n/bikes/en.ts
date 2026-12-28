@@ -18,7 +18,7 @@ export interface CompanyText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -49,7 +49,7 @@ export const bikesEn = {
     how: [
       "We have not rented from these companies on the portal's behalf, and we do not rate them. Each page brings together what the company publishes about itself, what its customers posted and published reviews, and every source is listed at the bottom of the page.",
       "Prices change with the season. Every price on these pages carries the date and the source it comes from; check the company's own site before you book.",
-      "Photos stay on Instagram. The posts appear on the page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. The posts appear on the page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
   },
   rules: {
@@ -75,7 +75,7 @@ export const bikesEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "Company's post",
     guest: "Customer's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

@@ -26,7 +26,7 @@ export const clubsDe = {
       "Wir haben diese Clubs nicht im Auftrag des Portals besucht und bewerten sie nicht. Jede Seite trägt zusammen, was der Club über sich selbst veröffentlicht, was in der lokalen Presse steht und was Gäste mit Datum berichten; alle Quellen sind unten auf der Seite aufgeführt.",
       "Aufgenommen wird, wer eigene Liegen hat, auch Besucher empfängt, die keine Hotelgäste sind, und in der Saison 2026 nachweislich in Betrieb war. Hotels, die einen Tag am Pool verkaufen, stehen im Bereich Day Pass im Hotel.",
       "Die Preise ändern sich jede Saison und sind unter der Woche und am Wochenende oft verschieden. Bei etwa einem Drittel der Clubs haben wir gar keinen Preis gefunden; dort sagen wir das, statt zu raten. Vor dem Besuch am besten anrufen oder schreiben, besonders im Juli und August.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     faqH: "Beachclubs auf Zypern: Fragen",
     faq: [
@@ -70,7 +70,7 @@ export const clubsDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Clubs",
     guest: "Beitrag eines Besuchers",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

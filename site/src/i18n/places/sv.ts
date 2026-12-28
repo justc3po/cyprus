@@ -23,7 +23,7 @@ export const placesSv = {
     how: [
       "I december 2026 gick vi igenom reelsen från de största Cypernkontona på Instagram, bland dem @cyprus, @visitcypruscom och @myamazingcyprus, sorterade dem efter visningar och antecknade vilka platser de visar. De platser som förekom oftast blev, tillsammans med öns mest kända sevärdheter, den här listan. En andra genomgång samma månad lade till varje plats som en besökare kan åka till och som samlat en stor publik, även restauranger, hotell och strandklubbar, och de platser som kontot @uniquecyprus_ valt ut.",
       "Uppgifterna på varje kort kommer från källorna längst ner på sidan: Antikvitetsdepartementet, Cyperns turistorganisation, Skogsdepartementet, Wikipedia, kommuner, ställenas egna webbplatser och lokala guider. Biljettpriser och öppettider ändras, så kontrollera dem innan du åker. Vi betygsätter inte platserna.",
-      "Instagraminläggen tillhör sina upphovspersoner och visas först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Instagraminläggen tillhör sina upphovspersoner och visas först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
       /* the mark */ "Märkningen ”Instagramplats” finns på platserna som folk åker till för bildens skull: de som är med i vår guide till fotoplatser och några till som gång på gång dyker upp på Instagram. Högst upp i listan finns ett filter för dem.",
     ],
     faqH: "Sevärdheter: frågor",
@@ -45,7 +45,7 @@ export const placesSv = {
     findH: "Det här finns där",
     map: "Google Maps",
     mapLabel: (n: S) => `${n} på Google Maps`,
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     own: "Platsens inlägg",
     guest: "En besökares inlägg",
     frame: (by: S) => `Instagraminlägg av @${by}`,

@@ -49,7 +49,7 @@ export const divingSv = {
       "Vi har inte dykt på de här platserna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar turistministeriets sidor, dykcentrens egna beskrivningar, fartygsregister och nyheter. Alla källor listas längst ner på varje sida.",
       "När källorna säger olika saker om ett djup eller en position står det på sidan. En punkt som är märkt som ungefärlig duger inte för navigering.",
       "Listan omfattar de områden som Republiken Cypern kontrollerar. Det här är information för att välja ett dyk. Den ersätter inte en kurs eller en genomgång före dyket: din instruktör och havet den dagen har alltid sista ordet.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
   },
   /** /diving/how-to-dive/ */
@@ -165,7 +165,7 @@ export const divingSv = {
     point: { spot: "Position", entry: "Här går du i", about: "Ungefärlig position" } as Record<S, S>,
     checked: (d: S) => `Kontrollerat ${d}. Positionen är till för att välja plats, inte för navigering.`,
     photosH: (n: S) => `${n} på Instagram`,
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     own: "Dykcentrets inlägg",
     guest: "En dykares inlägg",
     frame: (by: S) => `Instagraminlägg av @${by}`,

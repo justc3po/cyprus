@@ -25,7 +25,7 @@ export const clubsHu = {
       "Ezeket a helyeket nem látogattuk meg a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, amit a klub saját magáról közzétesz, valamint a helyi sajtó és a dátummal ellátott vendégbeszámolók adatait; minden forrás fel van sorolva az oldal alján.",
       "A listára az a hely kerül fel, amelynek saját napozóágyai vannak, nem csak szállóvendégeket fogad, és a 2026-os szezonból is van életjele. Azok a szállodák, amelyek egy medence melletti napot árulnak, a szállodai napijegyek rovatban szerepelnek.",
       "Az árak minden szezonban változnak, és gyakran más a hétköznapi és a hétvégi ár. A klubok nagyjából egyharmadánál egyáltalán nem találtunk árat; ilyenkor ezt írjuk, és nem találgatunk. Indulás előtt telefonáljon vagy írjon, különösen júliusban és augusztusban.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     faqH: "Strandklubok Cipruson: kérdések",
     faq: [
@@ -69,7 +69,7 @@ export const clubsHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A klub bejegyzése",
     guest: "Látogató bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

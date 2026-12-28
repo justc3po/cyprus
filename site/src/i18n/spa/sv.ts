@@ -21,7 +21,7 @@ export const spaSv = {
     how: [
       "Vi har inte besökt de här ställena för portalens räkning, och vi betygsätter dem inte. Varje sida samlar det stället publicerar om sig självt, det som gäster har lagt upp och det som pressen har skrivit, och alla källor listas längst ner på sidan.",
       "Priser och öppettider ändras. Varje pris på de här sidorna har datum och källa; kontrollera med stället innan du går dit, och boka om de ber om det.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     tableH: "Alla spa och bastur i en tabell",
     tableNote: "Priserna är de som varje ställe självt har publicerat, med datum. Kontrollera med stället innan du åker.",
@@ -54,7 +54,7 @@ export const spaSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Ställets inlägg",
     guest: "En gästs inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

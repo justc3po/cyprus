@@ -30,7 +30,7 @@ export const beachesRo = {
       "Nu am testat aceste plaje în numele portalului și nu le dăm note. Fiecare pagină adună lista Steagul Albastru, paginile oficiale de turism, hărțile și ce a scris presa, iar toate sursele sunt listate în josul paginii.",
       "Steagurile Albastre și salvamarii se schimbă de la un sezon la altul. Fiecare pagină dă anul listei Steagul Albastru și data surselor; în ziua în care mergi, contează steagurile de pe plaja însăși.",
       "Butonul Google Maps deschide mijlocul plajei, luat din OpenStreetMap sau dintr-o sursă oficială, nu cel mai apropiat hotel sau cea mai apropiată parcare.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     faqH: "Plaje în Cipru: întrebări",
     faq: [
@@ -69,7 +69,7 @@ export const beachesRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea plajei",
     guest: "Postarea unui vizitator",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

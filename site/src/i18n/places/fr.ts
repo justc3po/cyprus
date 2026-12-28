@@ -21,7 +21,7 @@ export const placesFr = {
     how: [
       "En décembre 2026, nous avons parcouru les reels des plus grands comptes Instagram consacrés à Chypre, parmi lesquels @cyprus, @visitcypruscom et @myamazingcyprus, nous les avons triés par nombre de vues et avons noté les lieux qu'ils montrent. Les lieux qui revenaient le plus souvent, avec les sites les plus connus de l'île, forment cette liste. Un second passage, le même mois, y a ajouté tous les lieux ouverts aux visiteurs qui attiraient un large public, restaurants, hôtels et beach clubs compris, ainsi que les lieux choisis par le compte @uniquecyprus_.",
       "Les informations de chaque fiche proviennent des sources listées en bas de page : le Département des Antiquités, l'Office du tourisme de Chypre, le Département des forêts, Wikipédia, les municipalités, les sites des établissements eux-mêmes et des guides locaux. Les prix des billets et les horaires changent : vérifiez avant d'y aller. Nous ne notons pas les lieux.",
-      "Les publications Instagram appartiennent à leurs auteurs et n'apparaissent que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les publications Instagram appartiennent à leurs auteurs et n'apparaissent que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
       /* the mark */ "La mention « Spot Instagram » signale les lieux où l'on va pour une photo : ceux de notre guide des lieux à photographier et quelques autres qui reviennent sans cesse sur Instagram. Un filtre en haut de la liste permet de les afficher.",
     ],
     faqH: "Lieux à visiter : questions",
@@ -43,7 +43,7 @@ export const placesFr = {
     findH: "Ce qu'on y trouve",
     map: "Google Maps",
     mapLabel: (n: S) => `${n} sur Google Maps`,
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     own: "Publication du lieu",
     guest: "Publication d'un visiteur",
     frame: (by: S) => `Publication Instagram de @${by}`,

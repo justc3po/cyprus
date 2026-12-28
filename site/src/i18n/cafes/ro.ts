@@ -39,7 +39,7 @@ export const cafesRo = {
       "Nu am încercat aceste localuri în numele portalului și nu le dăm note. Fiecare pagină adună ce spune cafeneaua despre sine, recenzii și ghiduri publicate și meniurile pe care le-am putut găsi. Toate sursele sunt listate în josul fiecărei pagini.",
       "Prețurile și programul au fost verificate în decembrie 2026. Multe prețuri sunt din meniurile de livrare, iar la tejghea pot fi mai mici.",
       "Pe listă sunt și restaurantele în care micul dejun sau cafeaua e lucrul principal. Paginile lor sunt în secțiunea de restaurante.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     pickHow: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am fost noi înșine acolo.",
   },

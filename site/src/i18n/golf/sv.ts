@@ -40,7 +40,7 @@ export const golfSv = {
       "Vi har inte spelat på de här banorna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar klubbens egna regler och prislistor, turistministeriets golfbroschyr och daterade prislistor från golfresebyråer. Alla källor listas längst ner på sidan.",
       "När källorna säger olika saker, till exempel om handicapgränsen på Secret Valley, återger sidan båda uppgifterna och råder dig att fråga klubben.",
       "Listan omfattar de områden som Republiken Cypern kontrollerar. Golfresebyråer säljer samma rundor billigare än klubbarnas egna priser, så det lönar sig att jämföra innan du bokar.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     faqH: "Golf på Cypern: frågor",
     faq: [
@@ -167,7 +167,7 @@ export const golfSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Klubbens inlägg",
     guest: "En besökares inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

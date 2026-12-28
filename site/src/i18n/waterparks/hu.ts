@@ -25,7 +25,7 @@ export const parksHu = {
       "Ezeket a parkokat nem látogattuk meg a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, amit a park saját magáról közzétesz, valamint a sajtó és a dátummal ellátott látogatói értékelések adatait; minden forrás fel van sorolva az oldal alján.",
       "A szállodák árait mi magunk kérdeztük meg telefonon 2026 decemberében. A parkok árai a legutóbb közzétett árak; a 2027-es szezonra a legtöbben újakat fognak megadni.",
       "Minden park a maga módján számolja a csúszdáit, gyakran a medencékkel együtt, ezért ezeket a számokat a park saját állításaként közöljük.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     faqH: "Vízi parkok Cipruson: kérdések",
     faq: [
@@ -64,7 +64,7 @@ export const parksHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A park bejegyzése",
     guest: "Látogató bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

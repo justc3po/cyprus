@@ -47,7 +47,7 @@ export const divingHu = {
       "Ezeken a helyeken nem merültünk a portál nevében, és nem is értékeljük őket. Minden oldal a turisztikai minisztérium oldalaiból, a búvárközpontok saját leírásaiból, hajóregiszterekből és hírekből áll össze. Minden forrás fel van sorolva az oldal alján.",
       "Ahol a források eltérnek egy mélységben vagy egy helyzetben, az oldal ezt jelzi. A hozzávetőlegesnek jelölt pont navigációhoz nem elég pontos.",
       "A lista a Ciprusi Köztársaság által ellenőrzött területekre vonatkozik. Ez tájékoztatás a merülőhely kiválasztásához, nem helyettesíti sem a tanfolyamot, sem a merülés előtti eligazítást. Az utolsó szó mindig az oktatójáé és az aznapi tengeré.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
   },
   guide: {
@@ -161,7 +161,7 @@ export const divingHu = {
     point: { spot: "Helye", entry: "Itt kell a vízbe menni", about: "Hozzávetőleges hely" } as Record<S, S>,
     checked: (d: S) => `Ellenőrizve: ${d} A megadott pont a hely kiválasztásához való, nem navigációhoz.`,
     photosH: (n: S) => `${n} az Instagramon`,
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     own: "Búvárközpont bejegyzése",
     guest: "Búvár bejegyzése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,

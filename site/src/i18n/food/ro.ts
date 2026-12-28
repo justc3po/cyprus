@@ -15,7 +15,7 @@ export const foodRo = {
     howH: "Cum sunt făcute aceste pagini",
     how: [
       "Nu am mâncat în aceste localuri în numele portalului și nu le dăm note. Fiecare pagină adună ce spune restaurantul despre sine, ce au publicat clienții și bloggerii culinari, precum și recenziile publicate, iar toate sursele sunt listate în josul paginii.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
       "Multe localuri de la mare se închid pe timpul iernii. Notăm asta pe fiecare pagină, împreună cu data ultimei verificări.",
     ],
   },
@@ -45,7 +45,7 @@ export const foodRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea restaurantului",
     guest: "Postarea unui client",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",
@@ -58,5 +58,5 @@ export const foodRo = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Postări de pe Instagram</h2>
-<p>Nimic nu se încarcă de pe Instagram până nu apeși „Arată fotografiile”. Abia atunci postările se încarcă de pe serverele Instagram, în cadre: Instagram (Meta Platforms) îți vede adresa IP și poate stoca cookie-uri în browserul tău, conform propriei politici de confidențialitate. Linkurile către Instagram deschid postarea pe site-ul Instagram.</p>`,
+<p>Nimic nu se încarcă de pe Instagram până nu apeși „Vezi postări de pe Instagram”. Abia atunci postările se încarcă de pe serverele Instagram, în cadre: Instagram (Meta Platforms) îți vede adresa IP și poate stoca cookie-uri în browserul tău, conform propriei politici de confidențialitate. Linkurile către Instagram deschid postarea pe site-ul Instagram.</p>`,
 } satisfies FoodDict;

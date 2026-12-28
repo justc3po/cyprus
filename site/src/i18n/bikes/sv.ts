@@ -19,7 +19,7 @@ export const bikesSv = {
     how: [
       "Vi har inte hyrt något av de här firmorna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar det firman publicerar om sig själv, det som kunder har lagt upp och publicerade recensioner, och alla källor listas längst ner på sidan.",
       "Priserna ändras med säsongen. Varje pris på de här sidorna har datum och källa; kontrollera firmans egen webbplats innan du bokar.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
   },
   rules: {
@@ -45,7 +45,7 @@ export const bikesSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Firmans inlägg",
     guest: "En kunds inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

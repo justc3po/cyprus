@@ -39,7 +39,7 @@ export const cafesFr = {
       "Nous n'avons pas essayé ces adresses au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce que le café dit de lui-même, des critiques et des guides publiés, et les cartes que nous avons pu trouver. Toutes les sources sont listées en bas de chaque page.",
       "Les prix et les horaires ont été vérifiés en décembre 2026. Beaucoup de prix viennent des cartes de livraison ; au comptoir, ils peuvent être plus bas.",
       "Les restaurants où l'on vient surtout pour le petit-déjeuner ou le café sont aussi dans cette liste. Leurs pages se trouvent dans la rubrique restaurants.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur une page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur une page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     pickHow: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans des sélections de blogueurs culinaires de Chypre et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y sommes pas allés nous-mêmes.",
   },

@@ -43,7 +43,7 @@ export const rooftopsHu = {
       "Ezeket a bárokat nem próbáltuk ki a portál nevében, és nem is értékeljük őket. Minden oldal a bár saját weboldalából, az elmúlt szezon híreiből és a Google Térkép adataiból áll össze. Minden forrás fel van sorolva az oldal alján.",
       "Minden bárt 2026 decemberében ellenőriztünk. Kihagytuk azokat, amelyek bezártak, és azokat a helyeket is, amelyekről nem tudtuk megerősíteni, hogy van kilátásuk, vagy hogy a bár a szállodán kívülről is fogad vendégeket. Ha egy bár nem tetőn van, az oldala ezt jelzi.",
       "A lista a Ciprusi Köztársaság által ellenőrzött területekre vonatkozik.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
   },
   portal: {
@@ -69,7 +69,7 @@ export const rooftopsHu = {
     season: (m: S) => `Szezon: ${m}`,
     checked: (d: S) => `Ellenőrizve: ${d} A nyitvatartás a szezonnal együtt változik, ezért indulás előtt telefonáljon.`,
     photosH: (n: S) => `${n} az Instagramon`,
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     own: "A bár bejegyzése",
     guest: "Vendég bejegyzése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,

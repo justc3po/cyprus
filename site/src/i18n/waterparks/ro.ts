@@ -31,7 +31,7 @@ export const parksRo = {
       "Nu am vizitat aceste parcuri în numele portalului și nu le dăm note. Fiecare pagină adună ce publică parcul despre sine, presa și recenzii datate ale vizitatorilor, iar toate sursele sunt listate în josul paginii.",
       "Prețurile hotelurilor le-am aflat chiar noi, sunând la hoteluri în decembrie 2026. Prețurile parcurilor sunt ultimele publicate de ele; cele mai multe vor stabili altele pentru sezonul 2027.",
       "Fiecare parc își numără toboganele în felul lui, adesea împreună cu piscinele, așa că dăm aceste cifre ca afirmații ale parcului.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     faqH: "Parcuri acvatice în Cipru: întrebări",
     faq: [
@@ -70,7 +70,7 @@ export const parksRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea parcului",
     guest: "Postarea unui vizitator",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

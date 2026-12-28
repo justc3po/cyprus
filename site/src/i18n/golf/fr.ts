@@ -44,7 +44,7 @@ export const golfFr = {
       "Nous n'avons pas joué sur ces parcours au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble le règlement et les tarifs du club, la brochure sur le golf du ministère du Tourisme et les listes de prix datées d'agences de voyages de golf. Toutes les sources sont indiquées en bas de page.",
       "Quand les sources ne concordent pas, par exemple sur l'index maximum à Secret Valley, la page donne les deux réponses et conseille de poser la question au club.",
       "La liste couvre les zones contrôlées par la République de Chypre. Les agences de voyages de golf vendent les mêmes parties moins cher que les clubs eux-mêmes : il vaut donc la peine de comparer avant de réserver.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     faqH: "Golf à Chypre : questions",
     faq: [
@@ -171,7 +171,7 @@ export const golfFr = {
     photosH: (n: S) => `${n} sur Instagram`,
     own: "Publication du club",
     guest: "Publication d'un visiteur",
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",

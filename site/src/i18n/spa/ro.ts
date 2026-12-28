@@ -26,7 +26,7 @@ export const spaRo = {
     how: [
       "Nu am fost în aceste locuri în numele portalului și nu le dăm note. Fiecare pagină adună ce publică locul despre sine, ce au postat clienții și ce a scris presa, iar toate sursele sunt listate în josul paginii.",
       "Prețurile și programul se schimbă. Fiecare preț de pe aceste pagini are data și sursa lui; înainte să mergi, verifică direct cu locul respectiv și rezervă dacă ți se cere.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     tableH: "Toate spa-urile și saunele, pe scurt",
     tableNote: "Prețurile sunt cele publicate de fiecare loc, cu data lor. Verifică la locul respectiv înainte să mergi.",
@@ -59,7 +59,7 @@ export const spaRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea locului",
     guest: "Postarea unui client",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

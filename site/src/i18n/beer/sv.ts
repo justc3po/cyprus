@@ -43,7 +43,7 @@ export const beerSv = {
       "Vi har inte testat de här barerna för portalens räkning, och vi betygsätter dem inte. Varje sida samlar uppgifter från barens egen webbplats eller meny, nyheter, öldatabaser och det som Google Maps visar. Alla källor listas längst ner på varje sida.",
       "En bar märks med ”Livesport” bara när baren själv eller en annan källa säger att den visar matcher. Vilka matcher som visas beror på kvällen: fråga baren inför en stor match.",
       "Vi kontrollerade varje bar i december 2026 och har utelämnat ställen som har stängt. Listan omfattar de områden som Republiken Cypern kontrollerar.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
   },
   portal: {
@@ -70,7 +70,7 @@ export const beerSv = {
     season: (m: S) => `Säsong: ${m}`,
     checked: (d: S) => `Kontrollerat ${d}. Öppettiderna ändras på matchdagar och med säsongen, så ring innan du går dit.`,
     photosH: (n: S) => `${n} på Instagram`,
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     own: "Barens inlägg",
     guest: "En gästs inlägg",
     frame: (by: S) => `Instagraminlägg av @${by}`,

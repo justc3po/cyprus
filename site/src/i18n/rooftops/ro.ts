@@ -50,7 +50,7 @@ export const rooftopsRo = {
       "Nu am încercat aceste baruri în numele portalului și nu le dăm note. Fiecare pagină adună ce scrie pe site-ul barului, știri din ultimul sezon și ce arată Google Maps. Toate sursele sunt trecute în josul fiecărei pagini.",
       "Am verificat fiecare bar în decembrie 2026. Am lăsat deoparte barurile care s-au închis și locurile unde nu am putut confirma priveliștea sau faptul că barul primește clienți care nu stau la hotel. Dacă un bar nu e pe acoperiș, scrie pe pagina lui.",
       "Lista acoperă zonele controlate de Republica Cipru.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
   },
   portal: {
@@ -76,7 +76,7 @@ export const rooftopsRo = {
     season: (m: S) => `Sezon: ${m}`,
     checked: (d: S) => `Verificat pe ${d}. Programul se schimbă în funcție de sezon, așa că sună înainte să mergi.`,
     photosH: (n: S) => `${n} pe Instagram`,
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     own: "Postarea barului",
     guest: "Postarea unui client",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,

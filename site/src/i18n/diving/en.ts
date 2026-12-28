@@ -20,7 +20,7 @@ export interface DiveText {
   /** the facts box: what it is, who may dive, how to get there, conditions, rules */
   facts: { kind: S; level: S; access: S; conditions: S; rules?: S };
   body: Block[];
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
@@ -70,7 +70,7 @@ export const divingEn = {
       "We have not dived these places on the portal's behalf, and we do not rate them. Each page brings together the pages of the tourism ministry, the dive centres' own descriptions, ship registers and news. All sources are listed at the bottom of each page.",
       "Where the sources disagree about a depth or a position, the page says so. A point marked as approximate is not good enough for navigation.",
       "The list covers the areas controlled by the Republic of Cyprus. This is information for choosing a dive, not a replacement for a course or a briefing: your instructor and the sea on that day always have the last word.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
   },
   /** /diving/how-to-dive/ */
@@ -188,7 +188,7 @@ export const divingEn = {
     point: { spot: "Position", entry: "Where you enter", about: "Approximate position" } as Record<S, S>,
     checked: (d: S) => `Checked on ${d}. The position is for choosing a place, not for navigation.`,
     photosH: (n: S) => `${n} on Instagram`,
-    load: "Show photos",
+    load: "See Instagram posts",
     own: "Dive centre's post",
     guest: "Diver's post",
     frame: (by: S) => `Instagram post by @${by}`,

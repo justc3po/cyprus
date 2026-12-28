@@ -54,7 +54,7 @@ export const divingRo = {
       "Nu ne-am scufundat în aceste locuri în numele portalului și nu le dăm note. Fiecare pagină adună paginile ministerului turismului, descrierile făcute de centrele de scufundări, registre de nave și știri. Toate sursele sunt trecute în josul fiecărei pagini.",
       "Acolo unde sursele se contrazic în privința unei adâncimi sau a unei poziții, pagina o spune. Un punct marcat ca aproximativ nu e destul de bun pentru navigație.",
       "Lista acoperă zonele controlate de Republica Cipru. Informațiile te ajută să alegi o scufundare, dar nu înlocuiesc un curs sau instructajul de dinainte: ultimul cuvânt îl au întotdeauna instructorul tău și marea din ziua aceea.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
   },
   guide: {
@@ -168,7 +168,7 @@ export const divingRo = {
     point: { spot: "Poziție", entry: "Pe unde intri în apă", about: "Poziție aproximativă" } as Record<S, S>,
     checked: (d: S) => `Verificat pe ${d}. Poziția te ajută să alegi un loc, nu e pentru navigație.`,
     photosH: (n: S) => `${n} pe Instagram`,
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     own: "Postarea centrului de scufundări",
     guest: "Postarea unui scafandru",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,

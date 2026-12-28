@@ -22,7 +22,7 @@ export interface GolfText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -60,7 +60,7 @@ export const golfEn = {
       "We have not played these courses on the portal's behalf, and we do not rate them. Each page brings together the club's own rules and price lists, the tourism ministry's golf brochure and dated price lists of golf travel agencies. Every source is listed at the bottom of the page.",
       "Where the sources disagree, for example about the handicap limit at Secret Valley, the page gives both answers and says to ask the club.",
       "The list covers the areas controlled by the Republic of Cyprus. Golf travel agencies sell the same rounds cheaper than the clubs' own rates, so it is worth comparing before you book.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Golf in Cyprus: questions",
     faq: [
@@ -187,7 +187,7 @@ export const golfEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "The club's post",
     guest: "Visitor's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

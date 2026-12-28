@@ -40,7 +40,7 @@ export const beerHu = {
       "Ezeket a bárokat nem próbáltuk ki a portál nevében, és nem is értékeljük őket. Minden oldal a bár saját weboldalából vagy itallapjából, hírekből, sör-adatbázisokból és a Google Térkép adataiból áll össze. Minden forrás fel van sorolva az oldal alján.",
       "Egy bár csak akkor kap „Élő sport” jelölést, ha maga a bár vagy egy másik forrás azt írja, hogy meccseket közvetít. Hogy melyik meccs megy, az az estén múlik: nagy meccs előtt kérdezze meg a bárt.",
       "Minden bárt 2026 decemberében ellenőriztünk, és kihagytuk azokat, amelyek bezártak. A lista a Ciprusi Köztársaság által ellenőrzött területekre vonatkozik.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
   },
   portal: {
@@ -67,7 +67,7 @@ export const beerHu = {
     season: (m: S) => `Szezon: ${m}`,
     checked: (d: S) => `Ellenőrizve: ${d} A nyitvatartás meccsnapokon és a szezonnal együtt változik, ezért indulás előtt telefonáljon.`,
     photosH: (n: S) => `${n} az Instagramon`,
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     own: "A bár bejegyzése",
     guest: "Vendég bejegyzése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,

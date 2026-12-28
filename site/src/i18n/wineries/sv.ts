@@ -26,7 +26,7 @@ export const wineriesSv = {
       "Vi har inte besökt de här vinerierna för portalens räkning, och vi betygsätter inte deras viner. Varje sida samlar det vineriet publicerar om sig självt, de officiella vinrutterna, kataloger och vinpressen, och alla källor listas längst ner på sidan.",
       "Öppettider och priser ändras, och många små vinerier tar bara emot besök efter överenskommelse. Varje öppettid och pris på de här sidorna har källans datum; ring eller skicka ett meddelande till vineriet innan du kör upp dit.",
       "Knappen Google Maps öppnar vineriets egen plats där en karta eller vineriet självt anger den, och annars en sökning på namn och by.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     faqH: "Vinerier på Cypern: frågor",
     faq: [
@@ -67,7 +67,7 @@ export const wineriesSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Vineriets inlägg",
     guest: "En besökares inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",

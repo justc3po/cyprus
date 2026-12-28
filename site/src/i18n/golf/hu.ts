@@ -38,7 +38,7 @@ export const golfHu = {
       "Ezeken a pályákon nem játszottunk a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti a klub saját szabályait és árlistáit, a turisztikai minisztérium golfkiadványát, valamint a golfutakat árusító irodák dátummal ellátott árlistáit. Minden forrás fel van sorolva az oldal alján.",
       "Ahol a források eltérnek, például a Secret Valley handicaphatáránál, az oldal mindkét választ megadja, és azt tanácsolja, hogy kérdezze meg a klubot.",
       "A lista a Ciprusi Köztársaság által ellenőrzött területekre vonatkozik. A golfutakat árusító irodáknál ugyanaz a kör olcsóbb, mint a klubok saját díjszabása szerint, ezért foglalás előtt érdemes összehasonlítani az árakat.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     faqH: "Golf Cipruson: kérdések",
     faq: [
@@ -165,7 +165,7 @@ export const golfHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A klub bejegyzése",
     guest: "Látogató bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

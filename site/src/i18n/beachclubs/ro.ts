@@ -31,7 +31,7 @@ export const clubsRo = {
       "Nu am vizitat aceste locuri în numele portalului și nu le dăm note. Fiecare pagină adună ce publică clubul despre sine, presa locală și recenzii datate ale clienților, iar toate sursele sunt listate în josul paginii.",
       "Ca să apară aici, un loc trebuie să aibă șezlonguri proprii, să primească și oameni care nu stau la hotel și să dea un semn de viață din sezonul 2026. Hotelurile care vând o zi la piscină sunt în secțiunea de day pass la hoteluri.",
       "Prețurile se schimbă în fiecare sezon și adesea diferă între zilele lucrătoare și weekend. Pentru cam o treime dintre cluburi nu am găsit niciun preț; acolo o spunem, în loc să ghicim. Sună sau scrie înainte să mergi, mai ales în iulie și august.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
     faqH: "Beach cluburi în Cipru: întrebări",
     faq: [
@@ -75,7 +75,7 @@ export const clubsRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea clubului",
     guest: "Postarea unui vizitator",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

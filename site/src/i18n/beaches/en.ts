@@ -22,7 +22,7 @@ export interface BeachText {
   body: { h: S; p: S[] }[];
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   faq: QA[];
 }
@@ -47,7 +47,7 @@ export const beachesEn = {
       "We have not tested these beaches on the portal's behalf, and we do not rate them. Each page brings together the Blue Flag list, the official tourism pages, maps and what the press wrote, and every source is listed at the bottom of the page.",
       "Blue Flags and lifeguards change from season to season. Each page gives the year of the Blue Flag list and the date of its sources; on the day, the flags on the beach itself are what count.",
       "The Google Maps button opens the middle of the beach, taken from OpenStreetMap or an official source, not the nearest hotel or car park.",
-      "Photos stay on Instagram. The posts appear on the page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. The posts appear on the page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
     faqH: "Beaches in Cyprus: questions",
     faq: [
@@ -86,7 +86,7 @@ export const beachesEn = {
     photosH: (n: S) => `${n} on Instagram`,
     own: "The beach's own post",
     guest: "Visitor's post",
-    load: "Show photos",
+    load: "See Instagram posts",
     frame: (by: S) => `Instagram post by @${by}`,
     faqH: (n: S) => `${n}: questions`,
     sourcesH: "Sources",

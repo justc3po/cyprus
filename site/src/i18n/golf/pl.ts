@@ -46,7 +46,7 @@ export const golfPl = {
       "Nie graliśmy na tych polach w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera zasady i cenniki samego klubu, broszurę golfową cypryjskiego Wiceministerstwa Turystyki i cenniki golfowych biur podróży z datami. Wszystkie źródła są wymienione na dole strony.",
       "Gdy źródła się nie zgadzają, na przykład co do limitu handicapu w Secret Valley, podajemy obie wersje i radzimy zapytać w klubie.",
       "Lista obejmuje tereny kontrolowane przez Republikę Cypryjską. Golfowe biura podróży sprzedają te same rundy taniej niż same kluby, więc przed rezerwacją warto porównać ceny.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
     faqH: "Golf na Cyprze: pytania",
     faq: [
@@ -173,7 +173,7 @@ export const golfPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post klubu",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",

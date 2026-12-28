@@ -15,7 +15,7 @@ export const foodSv = {
     howH: "Så görs de här sidorna",
     how: [
       "Vi har inte ätit på de här ställena för portalens räkning, och vi betygsätter dem inte. Varje sida samlar det restaurangen säger om sig själv, det som gäster och matbloggare har lagt upp och publicerade recensioner, och alla källor listas längst ned på sidan.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på sidan först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
       "Många ställen vid havet stänger över vintern. Det anger vi på varje sida, tillsammans med datumet då vi senast kontrollerade.",
     ],
   },
@@ -45,7 +45,7 @@ export const foodSv = {
     photosH: (n: S) => `${n} på Instagram`,
     own: "Restaurangens inlägg",
     guest: "En gästs inlägg",
-    load: "Visa bilderna",
+    load: "Se inlägg på Instagram",
     frame: (by: S) => `Instagraminlägg av @${by}`,
     faqH: (n: S) => `${n}: frågor`,
     sourcesH: "Källor",
@@ -58,5 +58,5 @@ export const foodSv = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Instagraminlägg</h2>
-<p>Ingenting laddas från Instagram förrän du trycker på ”Visa bilderna”. Då laddas inläggen från Instagrams servrar i ramar: Instagram (Meta Platforms) ser din IP-adress och kan lagra cookies i din webbläsare enligt sin egen integritetspolicy. Länkar till Instagram öppnar inlägget på Instagrams webbplats.</p>`,
+<p>Ingenting laddas från Instagram förrän du trycker på ”Se inlägg på Instagram”. Då laddas inläggen från Instagrams servrar i ramar: Instagram (Meta Platforms) ser din IP-adress och kan lagra cookies i din webbläsare enligt sin egen integritetspolicy. Länkar till Instagram öppnar inlägget på Instagrams webbplats.</p>`,
 } satisfies FoodDict;

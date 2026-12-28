@@ -1,5 +1,5 @@
 // Guides, English (the source language): the texts of the list page and the words around an article. The articles
-// themselves are in src/data/guides/*.json. Common words (map, website, "Show photos", kinds of sources) come from the
+// themselves are in src/data/guides/*.json. Common words (map, website, "See Instagram posts", kinds of sources) come from the
 // golf dictionary (GO[lang].ui), so they are not repeated here.
 export type S = string;
 export interface QA { q: S; a: S }

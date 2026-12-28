@@ -18,7 +18,7 @@ export const bikesRo = {
     how: [
       "Nu am închiriat de la aceste firme în numele portalului și nu le dăm note. Fiecare pagină adună ce publică firma despre sine, ce au postat clienții ei, precum și recenziile publicate, iar toate sursele sunt listate în josul paginii.",
       "Prețurile se schimbă în funcție de sezon. Fiecare preț de pe aceste pagini are data și sursa lui; înainte să rezervi, verifică site-ul firmei.",
-      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
   },
   rules: {
@@ -44,7 +44,7 @@ export const bikesRo = {
     photosH: (n: S) => `${n} pe Instagram`,
     own: "Postarea firmei",
     guest: "Postarea unui client",
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,
     faqH: (n: S) => `${n}: întrebări`,
     sourcesH: "Surse",

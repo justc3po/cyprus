@@ -15,7 +15,7 @@ export const foodPl = {
     howH: "Jak powstają te strony",
     how: [
       "Nie jedliśmy w tych miejscach w imieniu portalu i nie wystawiamy im ocen. Każda strona zbiera to, co restauracja mówi o sobie, co publikowali jej goście i blogerzy kulinarni, oraz opublikowane recenzje, a wszystkie źródła są wymienione na dole strony.",
-      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Pokaż zdjęcia”; do tego momentu strona niczego z Instagrama nie wczytuje.",
+      "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
       "Wiele lokali nad morzem zamyka się na zimę. Zaznaczamy to na każdej stronie wraz z datą ostatniego sprawdzenia.",
     ],
   },
@@ -45,7 +45,7 @@ export const foodPl = {
     photosH: (n: S) => `${n} na Instagramie`,
     own: "Post restauracji",
     guest: "Post gościa",
-    load: "Pokaż zdjęcia",
+    load: "Zobacz posty na Instagramie",
     frame: (by: S) => `Post @${by} na Instagramie`,
     faqH: (n: S) => `${n}: pytania`,
     sourcesH: "Źródła",
@@ -58,5 +58,5 @@ export const foodPl = {
   },
   /** HTML fragment added to the privacy page. */
   privacy: `<h2>Posty z Instagrama</h2>
-<p>Nic nie jest wczytywane z Instagrama, dopóki nie naciśniesz „Pokaż zdjęcia”. Wtedy posty są wczytywane w ramkach z serwerów Instagrama: Instagram (Meta Platforms) widzi Twój adres IP i może zapisywać pliki cookie w Twojej przeglądarce zgodnie z własną polityką prywatności. Linki do Instagrama otwierają post w serwisie Instagram.</p>`,
+<p>Nic nie jest wczytywane z Instagrama, dopóki nie naciśniesz „Zobacz posty na Instagramie”. Wtedy posty są wczytywane w ramkach z serwerów Instagrama: Instagram (Meta Platforms) widzi Twój adres IP i może zapisywać pliki cookie w Twojej przeglądarce zgodnie z własną polityką prywatności. Linki do Instagrama otwierają post w serwisie Instagram.</p>`,
 } satisfies FoodDict;

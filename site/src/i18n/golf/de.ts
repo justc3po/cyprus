@@ -40,7 +40,7 @@ export const golfDe = {
       "Wir haben auf diesen Plätzen nicht im Auftrag des Portals gespielt und bewerten sie nicht. Jede Seite trägt die Regeln und Preislisten des Clubs, die Golfbroschüre des Tourismusministeriums und datierte Preislisten von Golfreise-Agenturen zusammen. Alle Quellen sind unten auf der Seite aufgeführt.",
       "Wo sich die Quellen widersprechen, zum Beispiel bei der Handicap-Grenze in Secret Valley, nennt die Seite beide Angaben und rät, beim Club nachzufragen.",
       "Die Liste umfasst die Gebiete unter Kontrolle der Republik Zypern. Golfreise-Agenturen verkaufen dieselben Runden günstiger als die Clubs zu ihren eigenen Tarifen, ein Vergleich vor der Buchung lohnt sich also.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     faqH: "Golf auf Zypern: Fragen",
     faq: [
@@ -167,7 +167,7 @@ export const golfDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Clubs",
     guest: "Beitrag eines Besuchers",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

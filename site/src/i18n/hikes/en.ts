@@ -15,7 +15,7 @@ export interface HikeText {
   see: S[];
   /** practical line: start/parking, season, water, safety, closure */
   tip: S;
-  /** one sentence above "Show photos": what the Instagram posts of this card show (only when the hike has posts) */
+  /** one sentence above "See Instagram posts": what the Instagram posts of this card show (only when the hike has posts) */
   photos?: S;
   /** our line about each post, by shortcode */
   posts?: Record<S, S>;

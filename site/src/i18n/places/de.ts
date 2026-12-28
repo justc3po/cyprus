@@ -24,7 +24,7 @@ export const placesDe = {
     how: [
       "Im Dezember 2026 haben wir die Reels der größten Zypern-Konten auf Instagram durchgesehen, darunter @cyprus, @visitcypruscom und @myamazingcyprus, sie nach Aufrufen sortiert und notiert, welche Orte sie zeigen. Die Orte, die am häufigsten vorkamen, bilden zusammen mit den bekanntesten Sehenswürdigkeiten der Insel diese Liste. Eine zweite Runde im selben Monat ergänzte alle Orte, die man besuchen kann und die ein großes Publikum erreichten, auch Restaurants, Hotels und Beachclubs, sowie die Orte, die das Konto @uniquecyprus_ ausgewählt hat.",
       "Die Angaben auf jeder Karte stammen aus den unten auf der Seite genannten Quellen: der Antikenverwaltung, der Zypriotischen Fremdenverkehrszentrale, der Forstbehörde, Wikipedia, den Gemeinden, den eigenen Websites der Betriebe und lokalen Reiseführern. Eintrittspreise und Öffnungszeiten ändern sich, deshalb vor dem Besuch nachprüfen. Wir bewerten die Orte nicht.",
-      "Die Instagram-Beiträge gehören ihren Urhebern und erscheinen erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Instagram-Beiträge gehören ihren Urhebern und erscheinen erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
       /* the mark */ "Das Zeichen „Instagram-Spot“ haben Orte, zu denen man für ein Foto fährt: die aus unserem Ratgeber zu den Fotospots und ein paar weitere, die auf Instagram immer wieder auftauchen. Einen Filter dafür gibt es oben in der Liste.",
     ],
     faqH: "Sehenswürdigkeiten: Fragen",
@@ -46,7 +46,7 @@ export const placesDe = {
     findH: "Was es dort gibt",
     map: "Google Maps",
     mapLabel: (n: S) => `${n} auf Google Maps`,
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     own: "Beitrag des Ortes",
     guest: "Beitrag eines Besuchers",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,

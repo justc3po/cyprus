@@ -18,7 +18,7 @@ export const bikesHu = {
     how: [
       "Ezektől a cégektől nem béreltünk a portál nevében, és nem is értékeljük őket. Minden oldal összegyűjti, amit a cég saját magáról közzétesz, amit az ügyfelei posztoltak, valamint a megjelent értékeléseket; minden forrás fel van sorolva az oldal alján.",
       "Az árak szezononként változnak. Ezeken az oldalakon minden árnál ott a dátum és a forrás; foglalás előtt nézze meg a cég saját weboldalát.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
   },
   rules: {
@@ -44,7 +44,7 @@ export const bikesHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A cég bejegyzése",
     guest: "Ügyfél bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

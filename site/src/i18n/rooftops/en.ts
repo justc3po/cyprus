@@ -19,7 +19,7 @@ export interface RoofText {
   /** dress code and minimum age, when the bar states them */
   dress?: S;
   body: Block[];
-  /** a sentence above the "Show photos" button: what the Instagram posts on the page show */
+  /** a sentence above the "See Instagram posts" button: what the Instagram posts on the page show */
   photosText: S;
   /** one line per Instagram post (by post id): what it shows, in our words */
   posts: Record<string, S>;
@@ -67,7 +67,7 @@ export const rooftopsEn = {
       "We have not tried these bars on the portal's behalf, and we do not rate them. Each page brings together the bar's own website, news of the last season and what Google Maps shows. All sources are listed at the bottom of each page.",
       "We checked every bar in December 2026. We left out bars that have closed, and places where we could not confirm the view or that the bar takes guests from outside the hotel. If a bar is not on a roof, its page says so.",
       "The list covers the areas controlled by the Republic of Cyprus.",
-      "Photos stay on Instagram. Posts appear on a page only when you press “Show photos”; until then the page loads nothing from Instagram.",
+      "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
   },
   /** home page tile and block */
@@ -97,7 +97,7 @@ export const rooftopsEn = {
     season: (m: S) => `Season: ${m}`,
     checked: (d: S) => `Checked on ${d}. Hours change with the season, so call before you go.`,
     photosH: (n: S) => `${n} on Instagram`,
-    load: "Show photos",
+    load: "See Instagram posts",
     own: "The bar's post",
     guest: "Guest's post",
     frame: (by: S) => `Instagram post by @${by}`,

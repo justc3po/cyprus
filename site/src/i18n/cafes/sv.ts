@@ -39,7 +39,7 @@ export const cafesSv = {
       "Vi har inte provat de här ställena för portalens räkning, och vi betygsätter dem inte. Varje sida samlar det kaféet säger om sig självt, publicerade recensioner och guider och de menyer vi kunde hitta. Alla källor listas längst ner på varje sida.",
       "Priser och öppettider kontrollerades i december 2026. Många priser kommer från leveransmenyer, och över disk kan de vara lägre.",
       "Restauranger där frukost eller kaffe är det viktigaste finns också på den här listan. Deras sidor ligger i avdelningen med restauranger.",
-      "Bilderna ligger kvar på Instagram. Inläggen visas på en sida först när du trycker på ”Visa bilderna”; fram till dess laddar sidan ingenting från Instagram.",
+      "Bilderna ligger kvar på Instagram. Inläggen visas på en sida först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
     pickHow: "Märket ”Redaktionens val” går till ställen som vi har valt ur sammanställningar från matbloggare på Cypern och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte varit där själva.",
   },

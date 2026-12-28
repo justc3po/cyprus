@@ -25,7 +25,7 @@ export const wineriesHu = {
       "Ezeket a pincészeteket nem látogattuk meg a portál nevében, és a boraikat sem értékeljük. Minden oldal összegyűjti, amit a pincészet saját magáról közzétesz, valamint a hivatalos borutak, adatlapok és a borászati sajtó adatait; minden forrás fel van sorolva az oldal alján.",
       "A nyitvatartás és az árak változhatnak, és sok kis pincészet csak előzetes bejelentkezéssel fogad látogatókat. Ezeken az oldalakon minden nyitvatartás és ár mellett ott a forrás dátuma; mielőtt felautózna, telefonáljon vagy írjon a pincészetnek.",
       "A Google Térkép gomb a pincészet saját helyét nyitja meg, ha egy térkép vagy maga a pincészet megadja; ha nem, név és falu szerint keres rá.",
-      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Fotók megjelenítése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
+      "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
     faqH: "Pincészetek Cipruson: kérdések",
     faq: [
@@ -66,7 +66,7 @@ export const wineriesHu = {
     photosH: (n: S) => `${n} az Instagramon`,
     own: "A pincészet bejegyzése",
     guest: "Látogató bejegyzése",
-    load: "Fotók megjelenítése",
+    load: "Instagram-posztok megtekintése",
     frame: (by: S) => `@${by} Instagram-bejegyzése`,
     faqH: (n: S) => `${n}: kérdések`,
     sourcesH: "Források",

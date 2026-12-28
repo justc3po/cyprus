@@ -28,7 +28,7 @@ export const placesRo = {
     how: [
       "În decembrie 2026 ne-am uitat prin reels-urile celor mai mari conturi despre Cipru de pe Instagram, printre ele @cyprus, @visitcypruscom și @myamazingcyprus, le-am ordonat după vizualizări și am notat ce locuri arată. Locurile care apăreau cel mai des, împreună cu cele mai cunoscute obiective ale insulei, au alcătuit această listă. O a doua trecere, în aceeași lună, a adăugat orice loc unde poate merge un vizitator și care a strâns un public mare, inclusiv restaurante, hoteluri și beach cluburi, precum și locurile alese de contul @uniquecyprus_.",
       "Informațiile de pe fiecare card provin din sursele listate în josul paginii: Departamentul de Antichități, Organizația de Turism a Ciprului, Departamentul Silvic, Wikipedia, primăriile, site-urile proprii ale localurilor și ghiduri locale. Prețurile biletelor și programul se schimbă, așa că verifică înainte să mergi. Nu dăm note locurilor.",
-      "Postările de pe Instagram aparțin autorilor lor și apar doar când apeși „Arată fotografiile”; până atunci pagina nu încarcă nimic de pe Instagram.",
+      "Postările de pe Instagram aparțin autorilor lor și apar doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
       /* the mark */ "Marcajul „Loc de Instagram” apare la locurile unde lumea merge pentru o fotografie: cele din ghidul nostru cu locuri de fotografiat și încă vreo câteva care apar mereu pe Instagram. În partea de sus a listei există un filtru pentru ele.",
     ],
     faqH: "Locuri de vizitat: întrebări",
@@ -50,7 +50,7 @@ export const placesRo = {
     findH: "Ce găsești acolo",
     map: "Google Maps",
     mapLabel: (n: S) => `${n} pe Google Maps`,
-    load: "Arată fotografiile",
+    load: "Vezi postări de pe Instagram",
     own: "Postarea locului",
     guest: "Postarea unui vizitator",
     frame: (by: S) => `Postare pe Instagram de la @${by}`,

@@ -51,7 +51,7 @@ export const divingFr = {
       "Nous n'avons pas plongé sur ces sites au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble les pages du ministère du Tourisme, les descriptions des centres de plongée, des registres de navires et des articles de presse. Toutes les sources sont indiquées en bas de page.",
       "Quand les sources ne concordent pas sur une profondeur ou une position, la page le dit. Un point marqué comme approximatif n'est pas assez précis pour naviguer.",
       "La liste couvre les zones contrôlées par la République de Chypre. Ces informations servent à choisir une plongée. Elles ne remplacent ni une formation ni un briefing : votre moniteur et l'état de la mer ce jour-là ont toujours le dernier mot.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur une page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur une page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
   },
   guide: {
@@ -165,7 +165,7 @@ export const divingFr = {
     point: { spot: "Position", entry: "Entrée dans l'eau", about: "Position approximative" },
     checked: (d: S) => `Vérifié le ${d}. La position sert à choisir un lieu, pas à naviguer.`,
     photosH: (n: S) => `${n} sur Instagram`,
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     own: "Publication du centre de plongée",
     guest: "Publication d'un plongeur",
     frame: (by: S) => `Publication Instagram de @${by}`,

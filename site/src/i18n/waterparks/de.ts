@@ -28,7 +28,7 @@ export const parksDe = {
       "Wir haben diese Parks nicht im Auftrag des Portals besucht und bewerten sie nicht. Jede Seite trägt zusammen, was der Park über sich selbst veröffentlicht, was in der Presse steht und was Besucher mit Datum berichten; alle Quellen sind unten auf der Seite aufgeführt.",
       "Die Hotelpreise stammen aus unseren eigenen Anrufen bei den Hotels im Dezember 2026. Die Preise der Parks sind die letzten, die die Parks veröffentlicht haben; die meisten werden für die Saison 2027 neue festlegen.",
       "Jeder Park zählt seine Rutschen auf seine eigene Weise, oft zusammen mit den Becken; deshalb geben wir diese Zahlen als eigene Angabe des Parks wieder.",
-      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Fotos anzeigen“; bis dahin lädt die Seite nichts von Instagram.",
+      "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf der Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
     faqH: "Wasserparks auf Zypern: Fragen",
     faq: [
@@ -67,7 +67,7 @@ export const parksDe = {
     photosH: (n: S) => `${n} auf Instagram`,
     own: "Beitrag des Parks",
     guest: "Beitrag eines Besuchers",
-    load: "Fotos anzeigen",
+    load: "Instagram-Posts ansehen",
     frame: (by: S) => `Instagram-Beitrag von @${by}`,
     faqH: (n: S) => `${n}: Fragen`,
     sourcesH: "Quellen",

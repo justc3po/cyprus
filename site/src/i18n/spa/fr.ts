@@ -22,7 +22,7 @@ export const spaFr = {
     how: [
       "Nous ne sommes pas allés dans ces établissements au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble ce que l'établissement publie sur lui-même, ce qu'ont publié ses clients et ce qu'a écrit la presse, et toutes les sources sont listées en bas de page.",
       "Les prix et les horaires changent. Chaque prix sur ces pages est accompagné de sa date et de sa source ; vérifiez auprès de l'établissement avant d'y aller, et réservez s'il le demande.",
-      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Afficher les photos » ; d'ici là, la page ne charge rien depuis Instagram.",
+      "Les photos restent sur Instagram. Les publications n'apparaissent sur la page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
     tableH: "Tous les spas et saunas en un coup d’œil",
     tableNote: "Les prix tels que chaque lieu les a publiés, avec leur date. Vérifiez auprès du lieu avant d’y aller.",
@@ -55,7 +55,7 @@ export const spaFr = {
     photosH: (n: S) => `${n} sur Instagram`,
     own: "Publication de l'établissement",
     guest: "Publication d'un client",
-    load: "Afficher les photos",
+    load: "Voir les posts Instagram",
     frame: (by: S) => `Publication Instagram de @${by}`,
     faqH: (n: S) => `${n} : questions`,
     sourcesH: "Sources",
