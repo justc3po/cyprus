@@ -2,9 +2,9 @@
   "nav": "Hotell",
   "index": {
     "h1": "Hotell på Cypern",
-    "seoTitle": "Hotell på Cypern per område: pooler, spa, dagspass",
-    "desc": "{n} hotell på Cypern per område, från stränderna i Protaras till byarna i Troodos: vilka som har uppvärmd pool, spa eller dagspass eller är endast för vuxna.",
-    "lead": "{n} hotell, från stränderna i Pafos och Protaras till byarna i Troodos, ordnade efter område. Filtren visar vilka som har uppvärmd pool, spa eller dagspass för den som inte bor där, och vilka som bara tar emot vuxna.",
+    "seoTitle": "Hotell på Cypern per område: all inclusive, pooler, spa",
+    "desc": "{n} hotell på Cypern per område, från Protaras till byarna i Troodos: vilka som har all inclusive, uppvärmd pool, spa, dagspass eller bara tar vuxna.",
+    "lead": "{n} hotell, från stränderna i Pafos och Protaras till byarna i Troodos, ordnade efter område, vart och ett med en sida om måltider, pooler och säsong. Filtren visar vilka som har all inclusive, vilka som har uppvärmd pool, spa eller dagspass för den som inte bor där, och vilka som bara tar emot vuxna.",
     "count": "Hotell: {n}",
     "filterH": "Välj hotell",
     "regionLabel": "Område",
@@ -22,24 +22,30 @@
         "a": "I Pafos, Limassol, Nicosia och bergen har många hotell öppet hela vintern, bland dem Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort och Casale Panayiotis. Vid havet i öster stänger de flesta: Cavo Maris öppnar till exempel igen den 24 mars 2027. Anassa nära Latchi är också stängt till omkring den 19 mars 2027, och Amathus Beach Hotel i Limassol från 4 januari till 21 mars 2027."
       },
       {
+        "q": "Vilka hotell på Cypern har all inclusive?",
+        "a": "De flesta ligger i Ayia Napa, Protaras och Pafos; Limassol och Larnaca har några, bergen och Nicosia inga. På vissa, till exempel de två Olympic Lagoon-anläggningarna, NALU Latchi och St. George, är all inclusive det enda alternativet; andra säljer det vid sidan av halvpension och frukost. Filtrera listan på ”All inclusive”."
+      },
+      {
         "q": "Kan jag använda en hotellpool utan att bo där?",
         "a": "På många hotell, ja. För {dp} hotell på den här sidan har vi en egen sida om en dag vid poolen: priset, vad som ingår och hur du bokar. Filtrera listan på ”Dagspass”."
       },
       {
         "q": "Finns det hotell bara för vuxna?",
-        "a": "Ja. Ayã Resort i Ayia Napa, The Agora Hotel i Pano Lefkara och M Boutique Hotel i Pafos tar bara emot vuxna. St. George i Chlorakas och Leonardo Plaza Cypria Maris i Pafos tar emot gäster från 16 år."
+        "a": "Ja. Ayã Resort i Ayia Napa, The Agora Hotel i Pano Lefkara och M Boutique Hotel i Pafos tar bara emot vuxna, liksom all inclusive-hotellen Napa Plaza och Tasia Maris i Ayia Napa, Atlantica Golden Beach i Pafos och Atlantica Bay i Limassol. St. George i Chlorakas samt Leonardo Plaza Cypria Maris och Pioneer Beach i Pafos tar emot gäster från 16 år."
       }
     ],
     "howH": "Så är listan gjord",
     "how": [
-      "Det här är inte alla hotell på Cypern. Listan har de hotell som vi redan har läst om för de andra delarna av webbplatsen: ställen med dagspass, spa, hotell som är kända för sin arkitektur, hotell med uppvärmd pool och sådana som är populära på Instagram. Vi har inte bott på dem för portalens räkning, och vi betygsätter dem inte.",
+      "Det här är inte alla hotell på Cypern. Listan har de hotell som vi redan har läst om för de andra delarna av webbplatsen: ställen med dagspass, spa, hotell som är kända för sin arkitektur, hotell med uppvärmd pool, sådana som är populära på Instagram och all inclusive-hotellen i Ayia Napa, Protaras och Pafos. Vi har inte bott på dem för portalens räkning, och vi betygsätter dem inte.",
       "Märket ”Redaktionens val” går till hotell som vi har valt ur sammanställningar från Cypernbloggare och resesidor och ur videor som fångade vår uppmärksamhet. Det är vårt urval, inte ett betyg.",
       "”Uppvärmd pool” betyder att hotellet självt säger det på sin webbplats. De flesta av poolerna ligger inomhus. Månaderna skiljer sig från hotell till hotell, så fråga vilken pool som är varm när du reser.",
+      "”All inclusive” betyder att hotellet säljer det upplägget på sin egen webbplats, till alla gäster eller som ett av flera alternativ. Vi räknar inte hotell som bara erbjuder det via researrangörer. Vi kontrollerade hotellens webbplatser i december 2026; vad som ingår står på varje hotells sida.",
       "”Michelin Key” är Michelinguidens utmärkelse för hotell. Vilka hotell som har en slog vi upp på guidens webbplats i december 2026.",
       "Vi anger inga rumspriser, eftersom de ändras varje dag. Stjärnorna är hotellets egen kategori. Listan omfattar de områden som kontrolleras av Republiken Cypern."
     ]
   },
   "kinds": {
+    "ai": "All inclusive",
     "michelin": "Michelin Key",
     "dp": "Dagspass",
     "heated": "Uppvärmd pool",
@@ -53,7 +59,9 @@
     "age16": "Från 16 år",
     "spa": "Spa",
     "dp": "Dagspass",
-    "dpFrom": "Dagspass {price}"
+    "dpFrom": "Dagspass {price}",
+    "aiOnly": "All inclusive",
+    "aiOption": "All inclusive som tillval"
   },
   "explore": "Hotell: {area}",
   "portal": {
@@ -148,7 +156,7 @@
     },
     "parklane": {
       "k": "Vid kusten öster om Limassol",
-      "d": "En stor 5-stjärnig strandresort i Marriotts Luxury Collection med 274 rum, sviter och villor, öppen året runt. Familjer kommer för barnklubben med ett slott och för vattenlekparken."
+      "d": "En stor 5-stjärnig strandresort i Marriotts Luxury Collection med 276 rum, sviter och villor, öppen året runt. Familjer kommer för barnklubben med ett slott och för vattenlekparken."
     },
     "royal-apollonia": {
       "k": "Potamos Germasogeia, 5 km från centrala Limassol",
@@ -210,5 +218,13 @@
       "k": "Pano Platres, i tallskogen",
       "d": "Ett litet hotell i bergen med utomhusbastu och badtunna bland tallarna. Du kan boka ett pass där utan att ha rum."
     }
+  },
+  "page": {
+    "dp": "Bor du inte här? Hotellet säljer dagspass till poolerna",
+    "spa": "Spat tar emot gäster utifrån",
+    "place": "Finns även bland platser att besöka",
+    "nearH": "Andra hotell i närheten",
+    "all": "Alla hotell på Cypern",
+    "stay": "Vill du bo här? Rum, måltider och säsong"
   }
 }

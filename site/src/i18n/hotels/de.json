@@ -2,9 +2,9 @@
   "nav": "Hotels",
   "index": {
     "h1": "Hotels auf Zypern",
-    "seoTitle": "Hotels auf Zypern nach Gegend: Pools, Spas, Day Passes",
-    "desc": "{n} Hotels auf Zypern nach Gegend, von den Stränden in Protaras bis zu den Dörfern im Troodos: mit beheiztem Pool, Spa, Day Pass oder nur für Erwachsene.",
-    "lead": "{n} Hotels, von den Stränden in Paphos und Protaras bis zu den Dörfern im Troodos, sortiert nach Gegend. Die Filter zeigen, welche einen beheizten Pool, ein Spa oder einen Day Pass für Gäste ohne Übernachtung haben und welche nur Erwachsene aufnehmen.",
+    "seoTitle": "Hotels auf Zypern nach Gegend: All inclusive, Pools, Spas",
+    "desc": "{n} Hotels auf Zypern nach Gegend, von Protaras bis in die Troodos-Dörfer: mit All inclusive, beheiztem Pool, Spa, Day Pass oder nur für Erwachsene.",
+    "lead": "{n} Hotels, von den Stränden in Paphos und Protaras bis zu den Dörfern im Troodos, sortiert nach Gegend, jedes mit einer Seite zu Verpflegung, Pools und Saison. Die Filter zeigen, welche All inclusive anbieten, welche einen beheizten Pool, ein Spa oder einen Day Pass für Gäste ohne Übernachtung haben und welche nur Erwachsene aufnehmen.",
     "count": "Hotels: {n}",
     "filterH": "Hotels auswählen",
     "regionLabel": "Gegend",
@@ -22,24 +22,30 @@
         "a": "In Paphos, Limassol, Nikosia und in den Bergen arbeiten viele Hotels den ganzen Winter über, darunter Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort und Casale Panayiotis. Am Meer im Osten schließen die meisten: Das Cavo Maris zum Beispiel öffnet am 24. März 2027 wieder. Auch das Anassa bei Latchi ist bis etwa 19. März 2027 geschlossen, das Amathus Beach Hotel in Limassol vom 4. Januar bis 21. März 2027."
       },
       {
+        "q": "Welche Hotels auf Zypern bieten All inclusive?",
+        "a": "Die meisten liegen in Ayia Napa, Protaras und Paphos; in Limassol und Larnaka gibt es einige, in den Bergen und in Nikosia keine. In manchen, etwa in den beiden Olympic-Lagoon-Resorts, im NALU Latchi und im St. George, gibt es nur All inclusive; andere verkaufen es neben Halbpension und Frühstück. Dafür die Liste nach „All inclusive“ filtern."
+      },
+      {
         "q": "Kann man einen Hotelpool nutzen, ohne dort zu wohnen?",
         "a": "In vielen Hotels ja. Für {dp} Hotels auf dieser Seite haben wir jeweils eine eigene Seite über einen Tag am Pool: was er kostet, was enthalten ist und wie man bucht. Dafür die Liste nach „Day Pass“ filtern."
       },
       {
         "q": "Gibt es Hotels nur für Erwachsene?",
-        "a": "Ja. Das Ayã Resort in Ayia Napa, The Agora Hotel in Pano Lefkara und das M Boutique Hotel in Paphos nehmen nur Erwachsene auf. Das St. George in Chlorakas und das Leonardo Plaza Cypria Maris in Paphos nehmen Gäste ab 16 Jahren auf."
+        "a": "Ja. Das Ayã Resort in Ayia Napa, The Agora Hotel in Pano Lefkara und das M Boutique Hotel in Paphos nehmen nur Erwachsene auf, ebenso die All-inclusive-Häuser Napa Plaza und Tasia Maris in Ayia Napa, Atlantica Golden Beach in Paphos und Atlantica Bay in Limassol. Das St. George in Chlorakas, das Leonardo Plaza Cypria Maris und das Pioneer Beach in Paphos nehmen Gäste ab 16 Jahren auf."
       }
     ],
     "howH": "Wie diese Liste entsteht",
     "how": [
-      "Das sind nicht alle Hotels auf Zypern. Auf der Liste stehen die Hotels, über die wir für andere Teile der Website schon gelesen haben: Häuser mit Day Pass, Spas, Hotels, die für ihre Architektur bekannt sind, Hotels mit beheiztem Pool und solche, die auf Instagram beliebt sind. Wir haben dort nicht im Auftrag des Portals übernachtet und bewerten die Hotels nicht.",
+      "Das sind nicht alle Hotels auf Zypern. Auf der Liste stehen die Hotels, über die wir für andere Teile der Website schon gelesen haben: Häuser mit Day Pass, Spas, Hotels, die für ihre Architektur bekannt sind, Hotels mit beheiztem Pool und solche, die auf Instagram beliebt sind, sowie die All-inclusive-Hotels in Ayia Napa, Protaras und Paphos. Wir haben dort nicht im Auftrag des Portals übernachtet und bewerten die Hotels nicht.",
       "Das Zeichen „Tipp der Redaktion“ bekommen Hotels, die wir aus Zusammenstellungen von Zypern-Blogs und Reiseseiten ausgewählt haben und aus Videos, die uns aufgefallen sind. Es ist unsere Auswahl und keine Bewertung.",
       "„Beheizter Pool“ bedeutet, dass das Hotel das auf seiner eigenen Website angibt. Die meisten dieser Pools sind Hallenbäder. Die Monate sind je nach Hotel verschieden, also nachfragen, welcher Pool im eigenen Reisezeitraum warm ist.",
+      "„All inclusive“ bedeutet, dass das Hotel diese Verpflegung auf seiner eigenen Website verkauft, für alle Gäste oder als eine von mehreren Optionen. Hotels, die sie nur über Reiseveranstalter anbieten, zählen wir nicht. Die Websites der Hotels haben wir im Dezember 2026 geprüft; was inbegriffen ist, steht auf der Seite des jeweiligen Hotels.",
       "„Michelin Key“ ist die Hotelauszeichnung des Guide Michelin. Welche Hotels einen haben, haben wir im Dezember 2026 auf der Website des Guide nachgeschlagen.",
       "Zimmerpreise nennen wir nicht, weil sie sich täglich ändern. Die Sterne sind die eigene Kategorie des Hotels. Die Liste umfasst die Gebiete unter der Kontrolle der Republik Zypern."
     ]
   },
   "kinds": {
+    "ai": "All inclusive",
     "michelin": "Michelin Key",
     "dp": "Day Pass",
     "heated": "Beheizter Pool",
@@ -53,7 +59,9 @@
     "age16": "Ab 16 Jahren",
     "spa": "Spa",
     "dp": "Day Pass",
-    "dpFrom": "Day Pass {price}"
+    "dpFrom": "Day Pass {price}",
+    "aiOnly": "All inclusive",
+    "aiOption": "All inclusive buchbar"
   },
   "explore": "Hotels: {area}",
   "portal": {
@@ -148,7 +156,7 @@
     },
     "parklane": {
       "k": "An der Küste östlich von Limassol",
-      "d": "Ein großes 5-Sterne-Strandresort der Luxury Collection von Marriott mit 274 Zimmern, Suiten und Villen, ganzjährig geöffnet. Familien kommen wegen des Kinderclubs mit Burg und wegen des Splash-Parks."
+      "d": "Ein großes 5-Sterne-Strandresort der Luxury Collection von Marriott mit 276 Zimmern, Suiten und Villen, ganzjährig geöffnet. Familien kommen wegen des Kinderclubs mit Burg und wegen des Splash-Parks."
     },
     "royal-apollonia": {
       "k": "Potamos Germasogeia, 5 km vom Zentrum von Limassol",
@@ -210,5 +218,13 @@
       "k": "Pano Platres, im Kiefernwald",
       "d": "Ein kleines Hotel in den Bergen mit einer Sauna im Freien und einem Hot Tub unter Kiefern. Einen Termin dort kann man auch ohne Zimmer buchen."
     }
+  },
+  "page": {
+    "dp": "Nicht hier zu Gast? Das Hotel verkauft einen Tagespass für die Pools",
+    "spa": "Das Spa nimmt auch externe Gäste",
+    "place": "Auch bei unseren Ausflugszielen",
+    "nearH": "Weitere Hotels in der Nähe",
+    "all": "Alle Hotels auf Zypern",
+    "stay": "Übernachten? Zimmer, Verpflegung und Saison"
   }
 }

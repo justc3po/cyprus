@@ -27,6 +27,8 @@ export default defineConfig({
             const from = `${out}${l.code}/404/index.html`;
             if (l.code !== "en" && existsSync(from)) { renameSync(from, `${out}${l.code}/404.html`); rmdirSync(`${out}${l.code}/404`); }
           }
+          // Cloudflare Pages redirects: written by src/pages/redirects-cf.txt.ts, served as /_redirects.
+          if (existsSync(`${out}redirects-cf.txt`)) renameSync(`${out}redirects-cf.txt`, `${out}_redirects`);
         },
       },
     },

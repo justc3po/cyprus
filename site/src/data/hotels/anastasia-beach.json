@@ -1,0 +1,844 @@
+{
+  "id": "anastasia-beach",
+  "slug": "anastasia-beach-protaras",
+  "name": "Anastasia Beach Hotel",
+  "stars": 4,
+  "town": "protaras",
+  "region": "ayia-napa",
+  "site": "https://www.tsokkos.com/hotel/Anastasia-Beach-Hotel/",
+  "board": {
+    "ai": "option",
+    "plans": [
+      "BB",
+      "HB",
+      "FB",
+      "AI"
+    ],
+    "source": "https://www.tsokkos.com/hotel/Anastasia-Beach-Hotel/"
+  },
+  "season": {
+    "allYear": null,
+    "open": "",
+    "close": ""
+  },
+  "kids": {
+    "club": null,
+    "slides": true
+  },
+  "lat": 35.02816,
+  "lng": 34.0433,
+  "street": "24 Afroditis Street, Pernera, Paralimni",
+  "postcode": "5296",
+  "phone": "+357 23 832633",
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Tsokkos Hotels home page",
+      "url": "https://www.tsokkos.com/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Anastasia Beach Hotel page, tsokkos.com",
+      "url": "https://www.tsokkos.com/hotel/Anastasia-Beach-Hotel/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Tsokkos booking data: hotel list (descriptions, address, amenities, Aquamania entry)",
+      "url": "https://rt3api-prd.ttaws.com/hotels/list.json?portal_id=TSOKKOS&rooms=1&locale=en",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Tsokkos booking data: Anastasia Beach rate plans",
+      "url": "https://rt3api-prd.ttaws.com/hotels/special_rates.json?hotel_id=ABHP&portal_id=TSOKKOS&locale=en",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Tsokkos Hotels FAQ (board terms)",
+      "url": "https://www.tsokkos.com/FAQ/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap (position check)",
+      "url": "https://www.openstreetmap.org/way/243829693",
+      "date": "2026-12"
+    }
+  ],
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "kicker": "4-star Tsokkos hotel in Pernera, a short walk from Marlita Bay and next to Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach Hotel, Protaras: all inclusive, water park",
+      "desc": "4-star hotel in Pernera, Protaras, next to Aquamania water park: all inclusive, or Premium with water park entry from May to October.",
+      "lead": "Anastasia Beach is a 4-star Tsokkos hotel in Pernera, on the north side of Protaras, a short walk from the sand of Marlita Bay and right next to Anastasia Aquamania Waterpark, which the same chain runs. Renovated in 2017, it is the Tsokkos hotel for families who want slides: the Premium All Inclusive plan includes the water park.",
+      "facts": [
+        {
+          "k": "Board",
+          "v": "All inclusive, full board, half board or bed and breakfast"
+        },
+        {
+          "k": "Beach",
+          "v": "Marlita Bay, a short walk; beach sunbeds are municipal and paid"
+        },
+        {
+          "k": "Pools",
+          "v": "Outdoor pool, indoor pool and a kids' pool"
+        },
+        {
+          "k": "Children",
+          "v": "Water park next door (May–October), kids' pool"
+        },
+        {
+          "k": "Address",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Phone",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "In Pernera, by Marlita Bay",
+          "p": [
+            "The hotel stands in Pernera, an area of restaurants, bars and shops on the north side of Protaras. The sandy Marlita Bay is a short walk away, and the centre of Protaras is about 20 minutes on foot in the other direction. Several booking sites list the hotel as Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Food and the all-inclusive plan",
+          "p": [
+            "The chain sells 4 plans here: bed and breakfast, half board, full board and all inclusive. All inclusive covers buffet breakfast, lunch and dinner, snacks between meals, and unlimited local alcoholic and soft drinks, ice cream, tea and coffee from 10:00 to midnight. From May to October it also sells Premium All Inclusive, which adds an in-room safe, Wi-Fi in public areas, entry to the water park and one visit a week to each à la carte restaurant.",
+            "The main restaurant is a buffet. A Chinese à la carte restaurant and the pool bar open from May to October only. Not included on any plan: spa treatments, water sports and the sunbeds and parasols on the beach, which belong to the municipality (€2.50 each per day, by the chain's FAQ). On the standard plans the room safe and Wi-Fi are paid too. Loungers and parasols at the pool are free."
+          ]
+        },
+        {
+          "h": "Pools, the water park and children",
+          "p": [
+            "There is an outdoor pool, an indoor pool and a kids' pool, plus a spa and a gym; treatments cost extra. Anastasia Aquamania next door has 7 slides, a lazy river and a toddler area, and is open from May to October. Entry is included only on Premium All Inclusive. The chain's site mentions no kids club."
+          ]
+        },
+        {
+          "h": "When to go",
+          "p": [
+            "Tsokkos does not publish the hotel's opening months for 2027. The water park, the pool bar, the Chinese restaurant and the Premium plan all run from May to October only, so a family stay fits those months best."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Anastasia Beach Hotel all inclusive?",
+          "a": "All inclusive is one of 4 plans: buffet meals, snacks and unlimited local drinks, ice cream, tea and coffee from 10:00 to midnight. From May to October there is also Premium All Inclusive with water park entry."
+        },
+        {
+          "q": "Is the water park included?",
+          "a": "Only on Premium All Inclusive, sold from May to October. The water park itself is open in those months only."
+        },
+        {
+          "q": "Is Anastasia Beach Hotel good for children?",
+          "a": "Yes, mainly for the water park next door, with 7 slides, a lazy river and a toddler area, and the kids' pool. No kids club is listed."
+        },
+        {
+          "q": "Is Anastasia Beach Hotel open in winter?",
+          "a": "Tsokkos does not publish its opening months. Check your dates on the chain's booking page. The water park and the Premium plan run only from May to October."
+        }
+      ]
+    },
+    "ru": {
+      "kicker": "Отель 4* сети Tsokkos в Пернере, рядом с бухтой Marlita и аквапарком Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach Hotel, Протарас: всё включено, аквапарк",
+      "desc": "Отель 4* в Пернере (Протарас) рядом с аквапарком Aquamania: «всё включено» или тариф Premium со входом в аквапарк с мая по октябрь.",
+      "lead": "Anastasia Beach — отель 4* сети Tsokkos в Пернере, на северной стороне Протараса, в нескольких минутах ходьбы от песка бухты Marlita и прямо рядом с аквапарком Anastasia Aquamania Waterpark той же сети. Обновлён в 2017 году; это отель Tsokkos для семей, которым нужны горки: тариф Premium All Inclusive включает аквапарк.",
+      "facts": [
+        {
+          "k": "Питание",
+          "v": "«Всё включено», полный пансион, полупансион или завтрак"
+        },
+        {
+          "k": "Пляж",
+          "v": "Бухта Marlita, недалеко пешком; лежаки на пляже муниципальные и платные"
+        },
+        {
+          "k": "Бассейны",
+          "v": "Открытый бассейн, крытый бассейн и детский"
+        },
+        {
+          "k": "Дети",
+          "v": "Аквапарк по соседству (май–октябрь), детский бассейн"
+        },
+        {
+          "k": "Адрес",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Телефон",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "В Пернере, у бухты Marlita",
+          "p": [
+            "Отель стоит в Пернере, районе ресторанов, баров и магазинов на северной стороне Протараса. До песчаной бухты Marlita идти недолго, а до центра Протараса в другую сторону — около 20 минут пешком. На некоторых сайтах бронирования отель значится как Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Питание и тариф «всё включено»",
+          "p": [
+            "Сеть продаёт здесь 4 тарифа: завтрак, полупансион, полный пансион и «всё включено». «Всё включено» — это завтрак, обед и ужин «шведский стол», закуски между ними и без ограничений местные алкогольные и безалкогольные напитки, мороженое, чай и кофе с 10:00 до полуночи. С мая по октябрь сеть продаёт и Premium All Inclusive: к нему добавляются сейф в номере, Wi-Fi в общих зонах, вход в аквапарк и одно посещение каждого ресторана à la carte в неделю.",
+            "Главный ресторан — «шведский стол». Китайский ресторан à la carte и бар у бассейна работают только с мая по октябрь. Ни в один тариф не входят спа-процедуры, водные виды спорта, а также лежаки и зонты на пляже: они принадлежат муниципалитету (€2.50 за каждый в день, по данным FAQ сети). На обычных тарифах сейф в номере и Wi-Fi тоже платные. Лежаки и зонты у бассейна бесплатные."
+          ]
+        },
+        {
+          "h": "Бассейны, аквапарк и дети",
+          "p": [
+            "Есть открытый бассейн, крытый бассейн и детский, а также спа и тренажёрный зал; процедуры оплачиваются отдельно. В соседнем Anastasia Aquamania 7 горок, «ленивая река» и зона для малышей; он открыт с мая по октябрь. Вход включён только в Premium All Inclusive. Детский клуб на сайте сети не упоминается."
+          ]
+        },
+        {
+          "h": "Когда ехать",
+          "p": [
+            "Tsokkos не публикует, в какие месяцы отель будет открыт в 2027 году. Аквапарк, бар у бассейна, китайский ресторан и тариф Premium работают только с мая по октябрь, так что семьям лучше всего подходят эти месяцы."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Есть ли в Anastasia Beach Hotel «всё включено»?",
+          "a": "«Всё включено» — один из 4 тарифов: еда «шведский стол», закуски и без ограничений местные напитки, мороженое, чай и кофе с 10:00 до полуночи. С мая по октябрь есть ещё Premium All Inclusive со входом в аквапарк."
+        },
+        {
+          "q": "Входит ли аквапарк в стоимость?",
+          "a": "Только в тарифе Premium All Inclusive, который продаётся с мая по октябрь. Сам аквапарк открыт только в эти месяцы."
+        },
+        {
+          "q": "Подходит ли Anastasia Beach Hotel для отдыха с детьми?",
+          "a": "Да, прежде всего из-за соседнего аквапарка с 7 горками, «ленивой рекой» и зоной для малышей, а также детского бассейна. Детский клуб не указан."
+        },
+        {
+          "q": "Открыт ли Anastasia Beach Hotel зимой?",
+          "a": "Tsokkos не публикует месяцы работы отеля. Проверьте свои даты на странице бронирования сети. Аквапарк и тариф Premium действуют только с мая по октябрь."
+        }
+      ]
+    },
+    "el": {
+      "kicker": "Ξενοδοχείο Tsokkos 4 αστέρων στην Περνέρα, κοντά στο Marlita Bay και δίπλα στο Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach Hotel, Πρωταράς: all inclusive, υδροπάρκο",
+      "desc": "Ξενοδοχείο 4 αστέρων στην Περνέρα, δίπλα στο υδροπάρκο Aquamania: all inclusive, ή Premium με είσοδο στο υδροπάρκο από Μάιο ως Οκτώβριο.",
+      "lead": "Το Anastasia Beach είναι ξενοδοχείο Tsokkos 4 αστέρων στην Περνέρα, στη βόρεια πλευρά του Πρωταρά, σε μικρή απόσταση με τα πόδια από την άμμο του Marlita Bay και ακριβώς δίπλα στο Anastasia Aquamania Waterpark, που το λειτουργεί η ίδια αλυσίδα. Ανακαινισμένο το 2017, είναι το ξενοδοχείο Tsokkos για οικογένειες που θέλουν νεροτσουλήθρες: το πακέτο Premium All Inclusive περιλαμβάνει το υδροπάρκο.",
+      "facts": [
+        {
+          "k": "Διατροφή",
+          "v": "All inclusive, πλήρης διατροφή, ημιδιατροφή ή διαμονή με πρωινό"
+        },
+        {
+          "k": "Παραλία",
+          "v": "Marlita Bay, μικρή απόσταση με τα πόδια· οι ξαπλώστρες στην παραλία είναι του δήμου και πληρώνονται"
+        },
+        {
+          "k": "Πισίνες",
+          "v": "Εξωτερική πισίνα, εσωτερική πισίνα και παιδική πισίνα"
+        },
+        {
+          "k": "Παιδιά",
+          "v": "Υδροπάρκο δίπλα (Μάιος–Οκτώβριος), παιδική πισίνα"
+        },
+        {
+          "k": "Διεύθυνση",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Τηλέφωνο",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "Στην Περνέρα, κοντά στο Marlita Bay",
+          "p": [
+            "Το ξενοδοχείο βρίσκεται στην Περνέρα, περιοχή με εστιατόρια, μπαρ και καταστήματα στη βόρεια πλευρά του Πρωταρά. Το αμμώδες Marlita Bay απέχει λίγο με τα πόδια, και το κέντρο του Πρωταρά είναι περίπου 20 λεπτά με τα πόδια προς την άλλη κατεύθυνση. Αρκετοί ιστότοποι κρατήσεων αναφέρουν το ξενοδοχείο ως Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Φαγητό και πακέτο all inclusive",
+          "p": [
+            "Η αλυσίδα πουλά εδώ 4 πακέτα: διαμονή με πρωινό, ημιδιατροφή, πλήρη διατροφή και all inclusive. Το all inclusive καλύπτει πρωινό, μεσημεριανό και δείπνο σε μπουφέ, σνακ ανάμεσα στα γεύματα και απεριόριστα τοπικά αλκοολούχα ποτά και αναψυκτικά, παγωτό, τσάι και καφέ από τις 10:00 ως τα μεσάνυχτα. Από τον Μάιο ως τον Οκτώβριο πουλά επίσης το Premium All Inclusive, που προσθέτει χρηματοκιβώτιο στο δωμάτιο, Wi-Fi στους κοινόχρηστους χώρους, είσοδο στο υδροπάρκο και μία επίσκεψη την εβδομάδα σε κάθε εστιατόριο à la carte.",
+            "Το κύριο εστιατόριο είναι μπουφές. Ένα κινέζικο εστιατόριο à la carte και το μπαρ της πισίνας λειτουργούν μόνο από τον Μάιο ως τον Οκτώβριο. Δεν περιλαμβάνονται σε κανένα πακέτο: οι θεραπείες σπα, τα θαλάσσια σπορ και οι ξαπλώστρες και ομπρέλες στην παραλία, που ανήκουν στον δήμο (€2.50 η καθεμία την ημέρα, σύμφωνα με τις συχνές ερωτήσεις της αλυσίδας). Στα βασικά πακέτα πληρώνονται επίσης το χρηματοκιβώτιο του δωματίου και το Wi-Fi. Οι ξαπλώστρες και οι ομπρέλες στην πισίνα είναι δωρεάν."
+          ]
+        },
+        {
+          "h": "Πισίνες, υδροπάρκο και παιδιά",
+          "p": [
+            "Υπάρχουν εξωτερική πισίνα, εσωτερική πισίνα και παιδική πισίνα, καθώς και σπα και γυμναστήριο· οι θεραπείες πληρώνονται επιπλέον. Το Anastasia Aquamania δίπλα έχει 7 νεροτσουλήθρες, lazy river και χώρο για νήπια, και είναι ανοιχτό από τον Μάιο ως τον Οκτώβριο. Η είσοδος περιλαμβάνεται μόνο στο Premium All Inclusive. Ο ιστότοπος της αλυσίδας δεν αναφέρει παιδικό κλαμπ."
+          ]
+        },
+        {
+          "h": "Πότε να πάτε",
+          "p": [
+            "Η Tsokkos δεν δημοσιεύει τους μήνες λειτουργίας του ξενοδοχείου για το 2027. Το υδροπάρκο, το μπαρ της πισίνας, το κινέζικο εστιατόριο και το πακέτο Premium λειτουργούν όλα μόνο από τον Μάιο ως τον Οκτώβριο, άρα μια οικογενειακή διαμονή ταιριάζει καλύτερα σε αυτούς τους μήνες."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Έχει all inclusive το Anastasia Beach Hotel;",
+          "a": "Το all inclusive είναι ένα από 4 πακέτα: γεύματα σε μπουφέ, σνακ και απεριόριστα τοπικά ποτά, παγωτό, τσάι και καφές από τις 10:00 ως τα μεσάνυχτα. Από τον Μάιο ως τον Οκτώβριο υπάρχει και το Premium All Inclusive με είσοδο στο υδροπάρκο."
+        },
+        {
+          "q": "Περιλαμβάνεται το υδροπάρκο;",
+          "a": "Μόνο στο Premium All Inclusive, που πωλείται από τον Μάιο ως τον Οκτώβριο. Το ίδιο το υδροπάρκο είναι ανοιχτό μόνο αυτούς τους μήνες."
+        },
+        {
+          "q": "Είναι καλό το Anastasia Beach Hotel για παιδιά;",
+          "a": "Ναι, κυρίως χάρη στο υδροπάρκο δίπλα, με 7 νεροτσουλήθρες, lazy river και χώρο για νήπια, και στην παιδική πισίνα. Παιδικό κλαμπ δεν αναφέρεται."
+        },
+        {
+          "q": "Είναι ανοιχτό τον χειμώνα το Anastasia Beach Hotel;",
+          "a": "Η Tsokkos δεν δημοσιεύει τους μήνες λειτουργίας του. Ελέγξτε τις ημερομηνίες σας στη σελίδα κρατήσεων της αλυσίδας. Το υδροπάρκο και το πακέτο Premium λειτουργούν μόνο από τον Μάιο ως τον Οκτώβριο."
+        }
+      ]
+    },
+    "de": {
+      "kicker": "4-Sterne-Hotel von Tsokkos in Pernera, nahe der Marlita-Bucht und neben dem Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach Hotel, Protaras: All inclusive, Wasserpark",
+      "desc": "4-Sterne-Hotel in Pernera, Protaras, neben dem Aquamania-Wasserpark: All inclusive oder Premium mit Eintritt zum Wasserpark von Mai bis Oktober.",
+      "lead": "Das Anastasia Beach ist ein 4-Sterne-Hotel von Tsokkos in Pernera, im Norden von Protaras, wenige Gehminuten vom Sand der Marlita-Bucht und direkt neben dem Anastasia Aquamania Waterpark, den dieselbe Kette betreibt. Es wurde 2017 renoviert und ist das Tsokkos-Hotel für Familien, die Rutschen möchten: Der Plan Premium All Inclusive schließt den Wasserpark ein.",
+      "facts": [
+        {
+          "k": "Verpflegung",
+          "v": "All inclusive, Vollpension, Halbpension oder Übernachtung mit Frühstück"
+        },
+        {
+          "k": "Strand",
+          "v": "Marlita-Bucht, wenige Gehminuten; Liegen am Strand sind städtisch und kostenpflichtig"
+        },
+        {
+          "k": "Pools",
+          "v": "Außenpool, Hallenbad und Kinderpool"
+        },
+        {
+          "k": "Kinder",
+          "v": "Wasserpark nebenan (Mai–Oktober), Kinderpool"
+        },
+        {
+          "k": "Adresse",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "In Pernera, an der Marlita-Bucht",
+          "p": [
+            "Das Hotel steht in Pernera, einem Viertel mit Restaurants, Bars und Läden im Norden von Protaras. Die sandige Marlita-Bucht ist nur ein kurzer Fußweg, und das Zentrum von Protaras liegt etwa 20 Gehminuten in der anderen Richtung. Mehrere Buchungsportale führen das Hotel als Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Essen und All inclusive",
+          "p": [
+            "Die Kette verkauft hier 4 Pläne: Übernachtung mit Frühstück, Halbpension, Vollpension und All inclusive. All inclusive umfasst Frühstück, Mittag- und Abendessen vom Buffet, Snacks zwischen den Mahlzeiten sowie unbegrenzt lokale alkoholische und alkoholfreie Getränke, Eis, Tee und Kaffee von 10:00 bis Mitternacht. Von Mai bis Oktober gibt es auch Premium All Inclusive, das zusätzlich einen Zimmersafe, WLAN in den öffentlichen Bereichen, den Eintritt in den Wasserpark und einen Besuch pro Woche in jedem À-la-carte-Restaurant einschließt.",
+            "Das Hauptrestaurant ist ein Buffet. Ein chinesisches À-la-carte-Restaurant und die Poolbar sind nur von Mai bis Oktober geöffnet. In keinem Plan enthalten sind Spa-Anwendungen, Wassersport sowie Liegen und Schirme am Strand, die der Gemeinde gehören (laut den FAQ der Kette jeweils 2,50 € pro Tag). In den normalen Plänen kosten auch Zimmersafe und WLAN extra. Liegen und Schirme am Pool sind kostenlos."
+          ]
+        },
+        {
+          "h": "Pools, Wasserpark und Kinder",
+          "p": [
+            "Es gibt einen Außenpool, ein Hallenbad und einen Kinderpool, dazu ein Spa und einen Fitnessraum; Anwendungen kosten extra. Der Anastasia Aquamania nebenan hat 7 Rutschen, einen Lazy River und einen Kleinkindbereich und ist von Mai bis Oktober geöffnet. Der Eintritt ist nur bei Premium All Inclusive enthalten. Die Website der Kette erwähnt keinen Kinderclub."
+          ]
+        },
+        {
+          "h": "Reisezeit",
+          "p": [
+            "Tsokkos veröffentlicht nicht, in welchen Monaten das Hotel 2027 geöffnet hat. Wasserpark, Poolbar, chinesisches Restaurant und Premium-Plan gibt es alle nur von Mai bis Oktober, ein Familienurlaub passt also am besten in diese Monate."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bietet das Anastasia Beach Hotel All inclusive?",
+          "a": "All inclusive ist einer von 4 Plänen: Buffetmahlzeiten, Snacks und unbegrenzt lokale Getränke, Eis, Tee und Kaffee von 10:00 bis Mitternacht. Von Mai bis Oktober gibt es außerdem Premium All Inclusive mit Eintritt in den Wasserpark."
+        },
+        {
+          "q": "Ist der Wasserpark inklusive?",
+          "a": "Nur bei Premium All Inclusive, das von Mai bis Oktober verkauft wird. Auch der Wasserpark selbst ist nur in diesen Monaten geöffnet."
+        },
+        {
+          "q": "Ist das Anastasia Beach Hotel für Kinder geeignet?",
+          "a": "Ja, vor allem wegen des Wasserparks nebenan mit 7 Rutschen, Lazy River und Kleinkindbereich sowie wegen des Kinderpools. Ein Kinderclub ist nicht angegeben."
+        },
+        {
+          "q": "Hat das Anastasia Beach Hotel im Winter geöffnet?",
+          "a": "Tsokkos veröffentlicht die Öffnungsmonate nicht. Die eigenen Daten auf der Buchungsseite der Kette prüfen. Wasserpark und Premium-Plan gibt es nur von Mai bis Oktober."
+        }
+      ]
+    },
+    "he": {
+      "kicker": "מלון 4 כוכבים של Tsokkos בפרנרה, בהליכה קצרה ממפרץ Marlita וליד פארק המים Anastasia Aquamania",
+      "seoTitle": "Anastasia Beach Hotel, פרוטרס: הכל כלול, פארק מים",
+      "desc": "מלון 4 כוכבים בפרנרה, פרוטרס, ליד פארק המים Aquamania: הכל כלול, או Premium עם כניסה לפארק המים ממאי עד אוקטובר.",
+      "lead": "Anastasia Beach הוא מלון 4 כוכבים של Tsokkos בפרנרה, בצד הצפוני של פרוטרס, בהליכה קצרה מהחול של מפרץ Marlita וממש ליד פארק המים Anastasia Aquamania, שאותה רשת מפעילה. הוא שופץ ב־2017, והוא המלון של Tsokkos למשפחות שרוצות מגלשות: תוכנית Premium All Inclusive כוללת את פארק המים.",
+      "facts": [
+        {
+          "k": "בסיס אירוח",
+          "v": "הכל כלול, פנסיון מלא, חצי פנסיון או לינה וארוחת בוקר"
+        },
+        {
+          "k": "חוף",
+          "v": "מפרץ Marlita, בהליכה קצרה; מיטות השיזוף בחוף שייכות לעירייה ובתשלום"
+        },
+        {
+          "k": "בריכות",
+          "v": "בריכה חיצונית, בריכה מקורה ובריכת ילדים"
+        },
+        {
+          "k": "ילדים",
+          "v": "פארק מים בסמוך (מאי–אוקטובר), בריכת ילדים"
+        },
+        {
+          "k": "כתובת",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "טלפון",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "בפרנרה, ליד מפרץ Marlita",
+          "p": [
+            "המלון נמצא בפרנרה, אזור של מסעדות, ברים וחנויות בצד הצפוני של פרוטרס. מפרץ Marlita החולי נמצא בהליכה קצרה, ומרכז פרוטרס נמצא בכיוון ההפוך, כ־20 דקות ברגל. כמה אתרי הזמנות רושמים את המלון בשם Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "אוכל ותוכנית הכל כלול",
+          "p": [
+            "הרשת מוכרת כאן 4 תוכניות: לינה וארוחת בוקר, חצי פנסיון, פנסיון מלא והכל כלול. הכל כלול מכסה ארוחות בוקר, צהריים וערב בבופה, חטיפים בין הארוחות, ומשקאות אלכוהוליים מקומיים ומשקאות קלים, גלידה, תה וקפה ללא הגבלה מ־10:00 עד חצות. ממאי עד אוקטובר נמכרת גם תוכנית Premium All Inclusive, שמוסיפה כספת בחדר, Wi-Fi בשטחים הציבוריים, כניסה לפארק המים וביקור אחד בשבוע בכל מסעדת à la carte.",
+            "המסעדה הראשית היא בופה. מסעדת à la carte סינית ובר הבריכה פתוחים רק ממאי עד אוקטובר. אף תוכנית אינה כוללת טיפולי ספא, ספורט ימי, ומיטות שיזוף ושמשיות בחוף, ששייכות לעירייה (€2.50 לכל פריט ליום, לפי דף השאלות של הרשת). בתוכניות הרגילות גם הכספת בחדר וה־Wi-Fi בתשלום. מיטות השיזוף והשמשיות בבריכה חינם."
+          ]
+        },
+        {
+          "h": "בריכות, פארק המים וילדים",
+          "p": [
+            "יש בריכה חיצונית, בריכה מקורה ובריכת ילדים, וגם ספא וחדר כושר; הטיפולים בתשלום נוסף. בפארק Anastasia Aquamania הסמוך יש 7 מגלשות, נהר עצל ואזור לפעוטות, והוא פתוח ממאי עד אוקטובר. הכניסה כלולה רק ב־Premium All Inclusive. באתר הרשת לא מוזכר מועדון ילדים."
+          ]
+        },
+        {
+          "h": "מתי לנסוע",
+          "p": [
+            "Tsokkos לא מפרסמת את חודשי הפתיחה של המלון ב־2027. פארק המים, בר הבריכה, המסעדה הסינית ותוכנית Premium פועלים כולם רק ממאי עד אוקטובר, ולכן שהות משפחתית מתאימה בעיקר לחודשים האלה."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "האם יש ב־Anastasia Beach Hotel הכל כלול?",
+          "a": "הכל כלול היא אחת מ־4 תוכניות: ארוחות בופה, חטיפים ומשקאות מקומיים, גלידה, תה וקפה ללא הגבלה מ־10:00 עד חצות. ממאי עד אוקטובר יש גם Premium All Inclusive עם כניסה לפארק המים."
+        },
+        {
+          "q": "האם פארק המים כלול?",
+          "a": "רק ב־Premium All Inclusive, שנמכרת ממאי עד אוקטובר. פארק המים עצמו פתוח רק בחודשים האלה."
+        },
+        {
+          "q": "האם Anastasia Beach Hotel מתאים לילדים?",
+          "a": "כן, בעיקר בזכות פארק המים הסמוך, עם 7 מגלשות, נהר עצל ואזור לפעוטות, ובזכות בריכת הילדים. מועדון ילדים לא מופיע."
+        },
+        {
+          "q": "האם Anastasia Beach Hotel פתוח בחורף?",
+          "a": "Tsokkos לא מפרסמת את חודשי הפתיחה שלו. בדקו את התאריכים בעמוד ההזמנות של הרשת. פארק המים ותוכנית Premium פועלים רק ממאי עד אוקטובר."
+        }
+      ]
+    },
+    "pl": {
+      "kicker": "Hotel 4* sieci Tsokkos w Pernerze, blisko Marlita Bay, obok parku wodnego Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach Hotel, Protaras: all inclusive, park wodny",
+      "desc": "Hotel 4* w Pernerze (Protaras) obok parku wodnego Aquamania: all inclusive lub Premium z wejściem do parku od maja do października.",
+      "lead": "Anastasia Beach to hotel 4* sieci Tsokkos w Pernerze, w północnej części Protaras, niedaleko piasku Marlita Bay i tuż obok parku wodnego Anastasia Aquamania Waterpark, prowadzonego przez tę samą sieć. Odnowiony w 2017 roku, to hotel Tsokkos dla rodzin, które chcą zjeżdżalni: plan Premium All Inclusive obejmuje park wodny.",
+      "facts": [
+        {
+          "k": "Wyżywienie",
+          "v": "All inclusive, pełne wyżywienie, śniadania i obiadokolacje (HB) lub same śniadania (B&B)"
+        },
+        {
+          "k": "Plaża",
+          "v": "Marlita Bay, krótki spacer; leżaki na plaży są miejskie i płatne"
+        },
+        {
+          "k": "Baseny",
+          "v": "Basen odkryty, basen kryty i brodzik dla dzieci"
+        },
+        {
+          "k": "Dzieci",
+          "v": "Park wodny obok (maj–październik), basen dla dzieci"
+        },
+        {
+          "k": "Adres",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "W Pernerze, przy Marlita Bay",
+          "p": [
+            "Hotel stoi w Pernerze, dzielnicy restauracji, barów i sklepów w północnej części Protaras. Do piaszczystej Marlita Bay jest krótki spacer, a w przeciwnym kierunku do centrum Protaras idzie się pieszo około 20 minut. Kilka serwisów rezerwacyjnych podaje hotel jako Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Jedzenie i plan all inclusive",
+          "p": [
+            "Sieć sprzedaje tu 4 plany: śniadania (B&B), HB, pełne wyżywienie i all inclusive. All inclusive obejmuje śniadania, lunche i kolacje w bufecie, przekąski między posiłkami oraz nielimitowane lokalne napoje alkoholowe i bezalkoholowe, lody, herbatę i kawę od 10:00 do północy. Od maja do października w sprzedaży jest też Premium All Inclusive, który dodaje sejf w pokoju, Wi-Fi w częściach wspólnych, wejście do parku wodnego i jedną wizytę w tygodniu w każdej restauracji à la carte.",
+            "Główna restauracja serwuje bufet. Chińska restauracja à la carte i bar przy basenie działają tylko od maja do października. W żadnym planie nie ma zabiegów spa, sportów wodnych ani leżaków i parasoli na plaży, które należą do gminy (2,50 € za sztukę dziennie według FAQ sieci). W planach standardowych płatne są też sejf w pokoju i Wi-Fi. Leżaki i parasole przy basenie są bezpłatne."
+          ]
+        },
+        {
+          "h": "Baseny, park wodny i dzieci",
+          "p": [
+            "Jest basen odkryty, basen kryty i basen dla dzieci, a także spa i siłownia; zabiegi są płatne dodatkowo. Sąsiedni Anastasia Aquamania ma 7 zjeżdżalni, leniwą rzekę i strefę dla maluchów i działa od maja do października. Wejście jest wliczone tylko w Premium All Inclusive. Strona sieci nie wspomina o klubie dla dzieci."
+          ]
+        },
+        {
+          "h": "Kiedy jechać",
+          "p": [
+            "Tsokkos nie publikuje, w jakich miesiącach hotel będzie otwarty w 2027 roku. Park wodny, bar przy basenie, chińska restauracja i plan Premium działają tylko od maja do października, więc pobyt rodzinny najlepiej wypada w tych miesiącach."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy Anastasia Beach Hotel oferuje all inclusive?",
+          "a": "All inclusive to jeden z 4 planów: posiłki w bufecie, przekąski i nielimitowane lokalne napoje, lody, herbata i kawa od 10:00 do północy. Od maja do października jest też Premium All Inclusive z wejściem do parku wodnego."
+        },
+        {
+          "q": "Czy park wodny jest wliczony w cenę?",
+          "a": "Tylko w planie Premium All Inclusive, sprzedawanym od maja do października. Sam park wodny działa tylko w tych miesiącach."
+        },
+        {
+          "q": "Czy Anastasia Beach Hotel nadaje się dla dzieci?",
+          "a": "Tak, przede wszystkim dzięki sąsiedniemu parkowi wodnemu z 7 zjeżdżalniami, leniwą rzeką i strefą dla maluchów oraz basenowi dla dzieci. Klub dla dzieci nie jest wymieniony."
+        },
+        {
+          "q": "Czy Anastasia Beach Hotel jest otwarty zimą?",
+          "a": "Tsokkos nie publikuje miesięcy otwarcia. Sprawdź swoje daty na stronie rezerwacji sieci. Park wodny i plan Premium działają tylko od maja do października."
+        }
+      ]
+    },
+    "sv": {
+      "kicker": "4-stjärnigt Tsokkoshotell i Pernera, nära Marlita Bay och intill Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach Hotel, Protaras: all inclusive, vattenpark",
+      "desc": "4-stjärnigt hotell i Pernera, Protaras, intill vattenparken Aquamania: all inclusive, eller Premium med entré till vattenparken maj–oktober.",
+      "lead": "Anastasia Beach är ett 4-stjärnigt Tsokkoshotell i Pernera, på Protaras norra sida, en kort promenad från sanden vid Marlita Bay och vägg i vägg med Anastasia Aquamania Waterpark, som samma kedja driver. Det renoverades 2017 och är Tsokkos hotell för familjer som vill ha rutschbanor: Premium All Inclusive omfattar vattenparken.",
+      "facts": [
+        {
+          "k": "Måltider",
+          "v": "All inclusive, helpension, halvpension eller frukost ingår"
+        },
+        {
+          "k": "Strand",
+          "v": "Marlita Bay, en kort promenad; solsängarna på stranden är kommunala och kostar pengar"
+        },
+        {
+          "k": "Pooler",
+          "v": "Utomhuspool, inomhuspool och barnpool"
+        },
+        {
+          "k": "Barn",
+          "v": "Vattenpark intill (maj–oktober), barnpool"
+        },
+        {
+          "k": "Address",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "I Pernera, vid Marlita Bay",
+          "p": [
+            "Hotellet ligger i Pernera, ett område med restauranger, barer och butiker på Protaras norra sida. Den sandiga Marlita Bay ligger en kort promenad bort, och till centrala Protaras åt andra hållet är det omkring 20 minuters gångväg. Flera bokningssajter listar hotellet som Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Mat och all inclusive",
+          "p": [
+            "Kedjan säljer 4 alternativ här: frukost ingår, halvpension, helpension och all inclusive. All inclusive omfattar frukost-, lunch- och middagsbuffé, tilltugg mellan måltiderna och obegränsat med lokala alkoholhaltiga och alkoholfria drycker, glass, te och kaffe från 10:00 till midnatt. Från maj till oktober säljs också Premium All Inclusive, som dessutom ger värdeskåp på rummet, wifi i allmänna utrymmen, entré till vattenparken och ett besök i veckan på varje à la carte-restaurang.",
+            "Huvudrestaurangen serverar buffé. En kinesisk à la carte-restaurang och poolbaren har bara öppet från maj till oktober. Inget alternativ omfattar spabehandlingar, vattensporter eller solsängarna och parasollerna på stranden, som tillhör kommunen (2,50 € styck per dag, enligt kedjans vanliga frågor). Med de vanliga alternativen kostar även värdeskåpet och wifi extra. Solsängar och parasoller vid poolen är gratis."
+          ]
+        },
+        {
+          "h": "Pooler, vattenpark och barn",
+          "p": [
+            "Det finns en utomhuspool, en inomhuspool och en barnpool samt spa och gym; behandlingar kostar extra. Anastasia Aquamania intill har 7 rutschbanor, en lazy river och ett område för de minsta, och har öppet från maj till oktober. Entrén ingår bara med Premium All Inclusive. Kedjans webbplats nämner ingen barnklubb."
+          ]
+        },
+        {
+          "h": "När du ska åka",
+          "p": [
+            "Tsokkos publicerar inte vilka månader hotellet har öppet 2027. Vattenparken, poolbaren, den kinesiska restaurangen och Premiumalternativet finns bara från maj till oktober, så en familjesemester passar bäst under de månaderna."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Har Anastasia Beach Hotel all inclusive?",
+          "a": "All inclusive är ett av 4 alternativ: buffémåltider, tilltugg och obegränsat med lokala drycker, glass, te och kaffe från 10:00 till midnatt. Från maj till oktober finns också Premium All Inclusive med entré till vattenparken."
+        },
+        {
+          "q": "Ingår vattenparken?",
+          "a": "Bara med Premium All Inclusive, som säljs från maj till oktober. Själva vattenparken har bara öppet de månaderna."
+        },
+        {
+          "q": "Passar Anastasia Beach Hotel för barn?",
+          "a": "Ja, främst tack vare vattenparken intill, med 7 rutschbanor, en lazy river och ett område för de minsta, och barnpoolen. Ingen barnklubb finns angiven."
+        },
+        {
+          "q": "Har Anastasia Beach Hotel öppet på vintern?",
+          "a": "Tsokkos publicerar inte vilka månader hotellet har öppet. Kontrollera dina datum på kedjans bokningssida. Vattenparken och Premiumalternativet finns bara från maj till oktober."
+        }
+      ]
+    },
+    "ro": {
+      "kicker": "Hotel Tsokkos de 4 stele în Pernera, aproape de Marlita Bay și lângă Anastasia Aquamania Waterpark",
+      "seoTitle": "Anastasia Beach, Protaras: all inclusive, parc acvatic",
+      "desc": "Hotel de 4 stele în Pernera, Protaras, lângă parcul acvatic Aquamania: all inclusive sau Premium cu intrare în parc, din mai până în octombrie.",
+      "lead": "Anastasia Beach este un hotel Tsokkos de 4 stele în Pernera, în partea de nord a Protarasului, la mică distanță pe jos de nisipul din Marlita Bay și chiar lângă Anastasia Aquamania Waterpark, administrat de același lanț. Renovat în 2017, este hotelul Tsokkos pentru familiile care vor tobogane: planul Premium All Inclusive include parcul acvatic.",
+      "facts": [
+        {
+          "k": "Masă",
+          "v": "All inclusive, pensiune completă, demipensiune sau cazare cu mic dejun"
+        },
+        {
+          "k": "Plajă",
+          "v": "Marlita Bay, la mică distanță pe jos; șezlongurile de pe plajă sunt ale municipalității, cu plată"
+        },
+        {
+          "k": "Piscine",
+          "v": "Piscină exterioară, piscină interioară și piscină pentru copii"
+        },
+        {
+          "k": "Copii",
+          "v": "Parc acvatic alături (mai–octombrie), piscină pentru copii"
+        },
+        {
+          "k": "Adresă",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "În Pernera, lângă Marlita Bay",
+          "p": [
+            "Hotelul se află în Pernera, o zonă cu restaurante, baruri și magazine în nordul Protarasului. Golful cu nisip Marlita Bay e la mică distanță pe jos, iar centrul Protarasului e la circa 20 de minute de mers în direcția opusă. Mai multe site-uri de rezervări listează hotelul ca Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Mâncarea și planul all inclusive",
+          "p": [
+            "Lanțul vinde aici 4 planuri: cazare cu mic dejun, demipensiune, pensiune completă și all inclusive. All inclusive acoperă micul dejun, prânzul și cina tip bufet, gustări între mese și, fără limită, băuturi locale alcoolice și răcoritoare, înghețată, ceai și cafea între 10:00 și 24:00. Din mai până în octombrie se vinde și Premium All Inclusive, care adaugă seif în cameră, Wi-Fi în spațiile comune, intrare în parcul acvatic și o vizită pe săptămână la fiecare restaurant à la carte.",
+            "Restaurantul principal este tip bufet. Un restaurant chinezesc à la carte și barul de la piscină sunt deschise doar din mai până în octombrie. Niciun plan nu include tratamentele spa, sporturile nautice și șezlongurile și umbrelele de pe plajă, care aparțin municipalității (€2.50 fiecare pe zi, potrivit secțiunii de întrebări frecvente a lanțului). La planurile standard, seiful din cameră și Wi-Fi-ul sunt și ele cu plată. Șezlongurile și umbrelele de la piscină sunt gratuite."
+          ]
+        },
+        {
+          "h": "Piscine, parcul acvatic și copii",
+          "p": [
+            "Există o piscină exterioară, o piscină interioară și o piscină pentru copii, plus un spa și o sală de fitness; tratamentele se plătesc separat. Anastasia Aquamania, alături, are 7 tobogane, un râu lent și o zonă pentru copii mici și e deschis din mai până în octombrie. Intrarea e inclusă doar în Premium All Inclusive. Site-ul lanțului nu menționează un club pentru copii."
+          ]
+        },
+        {
+          "h": "Când să mergi",
+          "p": [
+            "Tsokkos nu publică lunile în care hotelul e deschis în 2027. Parcul acvatic, barul de la piscină, restaurantul chinezesc și planul Premium funcționează toate doar din mai până în octombrie, așa că un sejur în familie se potrivește cel mai bine în aceste luni."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Anastasia Beach Hotel oferă all inclusive?",
+          "a": "All inclusive este unul dintre cele 4 planuri: mese tip bufet, gustări și, fără limită, băuturi locale, înghețată, ceai și cafea între 10:00 și 24:00. Din mai până în octombrie există și Premium All Inclusive, cu intrare în parcul acvatic."
+        },
+        {
+          "q": "Parcul acvatic e inclus?",
+          "a": "Doar în Premium All Inclusive, vândut din mai până în octombrie. Parcul acvatic e deschis doar în aceste luni."
+        },
+        {
+          "q": "Anastasia Beach Hotel e potrivit pentru copii?",
+          "a": "Da, mai ales datorită parcului acvatic de alături, cu 7 tobogane, un râu lent și o zonă pentru copii mici, și a piscinei pentru copii. Nu apare un club pentru copii."
+        },
+        {
+          "q": "Anastasia Beach Hotel e deschis iarna?",
+          "a": "Tsokkos nu publică lunile în care e deschis. Verifică datele tale pe pagina de rezervări a lanțului. Parcul acvatic și planul Premium funcționează doar din mai până în octombrie."
+        }
+      ]
+    },
+    "fr": {
+      "kicker": "Hôtel 4 étoiles de Tsokkos à Pernera, près de Marlita Bay, à côté du parc aquatique Anastasia Aquamania",
+      "seoTitle": "Anastasia Beach, Protaras : tout compris, parc aquatique",
+      "desc": "Hôtel 4 étoiles à Pernera, Protaras, à côté du parc Aquamania : tout compris, ou Premium avec entrée au parc aquatique de mai à octobre.",
+      "lead": "Anastasia Beach est un hôtel 4 étoiles de Tsokkos à Pernera, au nord de Protaras, à quelques pas du sable de Marlita Bay et juste à côté du parc aquatique Anastasia Aquamania, exploité par la même chaîne. Rénové en 2017, c'est l'hôtel Tsokkos des familles qui veulent des toboggans : la formule Premium All Inclusive comprend le parc aquatique.",
+      "facts": [
+        {
+          "k": "Formule",
+          "v": "Tout compris, pension complète, demi-pension ou petit-déjeuner"
+        },
+        {
+          "k": "Plage",
+          "v": "Marlita Bay, à quelques pas ; les transats de plage sont municipaux et payants"
+        },
+        {
+          "k": "Piscines",
+          "v": "Piscine extérieure, piscine intérieure et piscine pour enfants"
+        },
+        {
+          "k": "Enfants",
+          "v": "Parc aquatique voisin (mai–octobre), piscine pour enfants"
+        },
+        {
+          "k": "Adresse",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Téléphone",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "À Pernera, près de Marlita Bay",
+          "p": [
+            "L'hôtel se trouve à Pernera, un quartier de restaurants, de bars et de boutiques au nord de Protaras. La baie sablonneuse de Marlita Bay est à quelques pas, et le centre de Protaras à environ 20 minutes à pied dans l'autre direction. Plusieurs sites de réservation présentent l'hôtel sous le nom d'Anastasia Waterpark Beach Resort."
+          ]
+        },
+        {
+          "h": "Restauration et formule tout compris",
+          "p": [
+            "La chaîne vend ici 4 formules : petit-déjeuner, demi-pension, pension complète et tout compris. Le tout compris couvre le petit-déjeuner, le déjeuner et le dîner en buffet, des en-cas entre les repas, et à volonté les boissons locales avec et sans alcool, les glaces, le thé et le café de 10:00 à minuit. De mai à octobre, la chaîne vend aussi le Premium All Inclusive, qui ajoute le coffre-fort dans la chambre, le Wi-Fi dans les parties communes, l'entrée au parc aquatique et une visite par semaine dans chaque restaurant à la carte.",
+            "Le restaurant principal est un buffet. Un restaurant chinois à la carte et le bar de la piscine n'ouvrent que de mai à octobre. Aucune formule ne comprend les soins du spa, les sports nautiques ni les transats et parasols de la plage, qui appartiennent à la municipalité (2,50 € chacun par jour, d'après la FAQ de la chaîne). Avec les formules standard, le coffre-fort et le Wi-Fi sont eux aussi payants. Les transats et parasols de la piscine sont gratuits."
+          ]
+        },
+        {
+          "h": "Piscines, parc aquatique et enfants",
+          "p": [
+            "Il y a une piscine extérieure, une piscine intérieure et une piscine pour enfants, ainsi qu'un spa et une salle de sport ; les soins sont en supplément. Le parc Anastasia Aquamania voisin a 7 toboggans, une rivière lente et un espace pour les tout-petits, et ouvre de mai à octobre. L'entrée n'est comprise qu'avec le Premium All Inclusive. Le site de la chaîne ne mentionne pas de club enfants."
+          ]
+        },
+        {
+          "h": "Quand venir",
+          "p": [
+            "Tsokkos ne publie pas les mois d'ouverture de l'hôtel pour 2027. Le parc aquatique, le bar de la piscine, le restaurant chinois et la formule Premium ne fonctionnent que de mai à octobre : ces mois conviennent donc le mieux à un séjour en famille."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Anastasia Beach Hotel propose-t-il le tout compris ?",
+          "a": "Le tout compris est l'une des 4 formules : repas en buffet, en-cas et, à volonté, boissons locales, glaces, thé et café de 10:00 à minuit. De mai à octobre, il existe aussi le Premium All Inclusive avec entrée au parc aquatique."
+        },
+        {
+          "q": "Le parc aquatique est-il compris ?",
+          "a": "Seulement avec le Premium All Inclusive, vendu de mai à octobre. Le parc lui-même n'ouvre que pendant ces mois."
+        },
+        {
+          "q": "Anastasia Beach Hotel convient-il aux enfants ?",
+          "a": "Oui, surtout grâce au parc aquatique voisin, avec 7 toboggans, une rivière lente et un espace pour les tout-petits, et à la piscine pour enfants. Aucun club enfants n'est indiqué."
+        },
+        {
+          "q": "Anastasia Beach Hotel est-il ouvert en hiver ?",
+          "a": "Tsokkos ne publie pas ses mois d'ouverture. Vérifiez vos dates sur la page de réservation de la chaîne. Le parc aquatique et la formule Premium ne fonctionnent que de mai à octobre."
+        }
+      ]
+    },
+    "hu": {
+      "kicker": "4 csillagos Tsokkos hotel Pernerában, a Marlita-öböl közelében, az Aquamania mellett",
+      "seoTitle": "Anastasia Beach, Protaras: all inclusive, aquapark",
+      "desc": "4 csillagos hotel Pernerában, Protarasban, az Aquamania aquapark mellett: all inclusive, vagy májustól októberig Premium csomag aquaparkbelépővel.",
+      "lead": "Az Anastasia Beach 4 csillagos Tsokkos hotel Pernerában, Protaras északi oldalán, rövid sétára a Marlita-öböl homokjától, közvetlenül az ugyanahhoz a lánchoz tartozó Anastasia Aquamania Waterpark mellett. 2017-ben újították fel, és ez a Tsokkos hotelje a csúszdákra vágyó családoknak: a Premium All Inclusive csomag az aquaparkot is tartalmazza.",
+      "facts": [
+        {
+          "k": "Ellátás",
+          "v": "All inclusive, teljes ellátás, félpanzió vagy reggelis ellátás"
+        },
+        {
+          "k": "Strand",
+          "v": "Marlita-öböl, rövid sétára; a strandi napozóágyak önkormányzatiak és fizetősek"
+        },
+        {
+          "k": "Medencék",
+          "v": "Kültéri medence, fedett medence és gyerekmedence"
+        },
+        {
+          "k": "Gyerekek",
+          "v": "Szomszédos aquapark (május–október), gyerekmedence"
+        },
+        {
+          "k": "Cím",
+          "v": "24 Afroditis Street, Pernera, 5296 Paralimni"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 23 832633"
+        }
+      ],
+      "body": [
+        {
+          "h": "Pernerában, a Marlita-öbölnél",
+          "p": [
+            "A hotel Pernerában áll, Protaras északi oldalának éttermekkel, bárokkal és üzletekkel teli részén. A homokos Marlita-öböl rövid sétára van, Protaras központja pedig a másik irányban körülbelül 20 perc gyalog. Több foglalási oldal Anastasia Waterpark Beach Resort néven tünteti fel a hotelt."
+          ]
+        },
+        {
+          "h": "Étkezés és az all inclusive ellátás",
+          "p": [
+            "A lánc itt 4 ellátási formát árul: reggelis ellátást, félpanziót, teljes ellátást és all inclusive-ot. Az all inclusive tartalmazza a svédasztalos reggelit, ebédet és vacsorát, az étkezések közötti falatokat, valamint korlátlan helyi alkoholos és alkoholmentes italt, fagylaltot, teát és kávét 10:00-tól éjfélig. Májustól októberig Premium All Inclusive is kapható, amelyhez szobaszéf, wifi a közös terekben, aquaparkbelépő és hetente egy látogatás mindegyik à la carte étteremben is jár.",
+            "A főétterem svédasztalos. A kínai à la carte étterem és a medencebár csak májustól októberig tart nyitva. Egyik ellátásban sincs benne: a spakezelések, a vízi sportok, valamint a strandon a napozóágyak és napernyők, amelyek az önkormányzatéi (a lánc GYIK-je szerint darabonként napi 2,50 euró). Az alapcsomagokban a szobaszéf és a wifi is fizetős. A medencénél a napozóágyak és napernyők ingyenesek."
+          ]
+        },
+        {
+          "h": "Medencék, aquapark és gyerekek",
+          "p": [
+            "Van kültéri medence, fedett medence és gyerekmedence, valamint spa és edzőterem; a kezelések külön fizetendők. A szomszédos Anastasia Aquamaniában 7 csúszda, sodrófolyó és kisgyerekrészleg van, és májustól októberig tart nyitva. A belépő csak a Premium All Inclusive csomagban van benne. A lánc honlapja nem említ gyerekklubot."
+          ]
+        },
+        {
+          "h": "Mikor érdemes menni",
+          "p": [
+            "A Tsokkos nem teszi közzé, mely hónapokban lesz nyitva a hotel 2027-ben. Az aquapark, a medencebár, a kínai étterem és a Premium csomag csak májustól októberig működik, így a családi nyaralás ezekbe a hónapokba illik leginkább."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Van all inclusive ellátás az Anastasia Beach Hotelben?",
+          "a": "Az all inclusive a 4 ellátási forma egyike: svédasztalos étkezések, falatok, valamint korlátlan helyi ital, fagylalt, tea és kávé 10:00-tól éjfélig. Májustól októberig Premium All Inclusive is van, aquaparkbelépővel."
+        },
+        {
+          "q": "Benne van az aquapark az árban?",
+          "a": "Csak a májustól októberig árult Premium All Inclusive csomagban. Maga az aquapark is csak ezekben a hónapokban van nyitva."
+        },
+        {
+          "q": "Jó választás az Anastasia Beach Hotel gyerekekkel?",
+          "a": "Igen, főként a szomszédos aquapark miatt, ahol 7 csúszda, sodrófolyó és kisgyerekrészleg van, valamint a gyerekmedence miatt. Gyerekklub nem szerepel a kínálatban."
+        },
+        {
+          "q": "Nyitva van télen az Anastasia Beach Hotel?",
+          "a": "A Tsokkos nem teszi közzé a nyitvatartási hónapokat. Ellenőrizze a dátumait a lánc foglalási oldalán. Az aquapark és a Premium csomag csak májustól októberig működik."
+        }
+      ]
+    }
+  }
+}

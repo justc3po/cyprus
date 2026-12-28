@@ -2,9 +2,9 @@
   "nav": "Hoteluri",
   "index": {
     "h1": "Hoteluri în Cipru",
-    "seoTitle": "Hoteluri în Cipru pe zone: piscine, spa-uri, day pass",
-    "desc": "Hoteluri din Cipru pe zone ({n}), de la plajele din Protaras la satele din Troodos: care au piscină încălzită, spa, day pass sau primesc doar adulți.",
-    "lead": "Hotelurile din listă ({n}) merg de la plajele din Paphos și Protaras până în satele din Troodos și sunt grupate pe zone. Filtrele arată care au piscină încălzită, spa sau day pass pentru cei care nu sunt cazați și care primesc doar adulți.",
+    "seoTitle": "Hoteluri în Cipru pe zone: all inclusive, piscine, spa",
+    "desc": "Hoteluri din Cipru pe zone ({n}), din Protaras până în Troodos: care au all inclusive, piscină încălzită, spa, day pass sau primesc doar adulți.",
+    "lead": "Hotelurile din listă ({n}) merg de la plajele din Paphos și Protaras până în satele din Troodos, sunt grupate pe zone și au fiecare o pagină despre masă, piscine și sezon. Filtrele arată care au all inclusive, care au piscină încălzită, spa sau day pass pentru cei care nu sunt cazați și care primesc doar adulți.",
     "count": "Hoteluri: {n}",
     "filterH": "Alege hotelurile",
     "regionLabel": "Zona",
@@ -22,24 +22,30 @@
         "a": "În Paphos, Limassol, Nicosia și la munte, multe hoteluri funcționează toată iarna, printre ele Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort și Casale Panayiotis. Pe malul mării, în est, cele mai multe se închid: Cavo Maris, de exemplu, se redeschide pe 24 martie 2027. Și Anassa, lângă Latchi, e închis până pe la 19 martie 2027, iar Amathus Beach Hotel din Limassol e închis între 4 ianuarie și 21 martie 2027."
       },
       {
+        "q": "Ce hoteluri din Cipru au all inclusive?",
+        "a": "Cele mai multe sunt în Ayia Napa, Protaras și Paphos; în Limassol și Larnaca sunt câteva, iar în munți și în Nicosia niciunul. La unele, cum sunt cele două resorturi Olympic Lagoon, NALU Latchi și St. George, all inclusive este singurul regim; altele îl vând alături de demipensiune și mic dejun. Filtrați lista după „All inclusive”."
+      },
+      {
         "q": "Pot folosi piscina unui hotel fără să fiu cazat acolo?",
         "a": "La multe hoteluri, da. Pentru o parte din hotelurile din listă ({dp}) avem și o pagină despre o zi la piscină: prețul, ce include și cum rezervi. Filtrează lista după „Day pass”."
       },
       {
         "q": "Există hoteluri doar pentru adulți?",
-        "a": "Da. Ayã Resort din Ayia Napa, The Agora Hotel din Pano Lefkara și M Boutique Hotel din Paphos primesc doar adulți. St. George din Chlorakas și Leonardo Plaza Cypria Maris din Paphos primesc oaspeți de la 16 ani."
+        "a": "Da. Ayã Resort din Ayia Napa, The Agora Hotel din Pano Lefkara și M Boutique Hotel din Paphos primesc doar adulți, la fel ca hotelurile all inclusive Napa Plaza și Tasia Maris din Ayia Napa, Atlantica Golden Beach din Paphos și Atlantica Bay din Limassol. St. George din Chlorakas, Leonardo Plaza Cypria Maris și Pioneer Beach din Paphos primesc oaspeți de la 16 ani."
       }
     ],
     "howH": "Cum e făcută lista",
     "how": [
-      "Nu sunt aici toate hotelurile din Cipru. Lista cuprinde hotelurile despre care citisem deja pentru celelalte părți ale site-ului: locuri cu day pass, spa-uri, hoteluri cunoscute pentru arhitectură, hoteluri cu piscină încălzită și cele populare pe Instagram. Nu am stat în ele în numele portalului și nu le dăm note.",
+      "Nu sunt aici toate hotelurile din Cipru. Lista cuprinde hotelurile despre care citisem deja pentru celelalte părți ale site-ului: locuri cu day pass, spa-uri, hoteluri cunoscute pentru arhitectură, hoteluri cu piscină încălzită, cele populare pe Instagram și hotelurile all inclusive din Ayia Napa, Protaras și Paphos. Nu am stat în ele în numele portalului și nu le dăm note.",
       "Marcajul „Alegerea redacției” îl primesc hoteluri pe care le-am ales din listele bloggerilor și ale paginilor de călătorie din Cipru și din clipuri care ne-au atras atenția. Este selecția noastră, nu o notă.",
       "„Piscină încălzită” înseamnă că hotelul spune asta pe propriul site. Cele mai multe dintre aceste piscine sunt interioare. Lunile diferă de la hotel la hotel, așa că întreabă ce piscină va fi caldă la datele tale.",
+      "„All inclusive” înseamnă că hotelul vinde acest regim pe propriul site, tuturor oaspeților sau ca una dintre opțiuni. Nu numărăm hotelurile care îl oferă doar prin turoperatori. Am verificat site-urile hotelurilor în decembrie 2026; ce include regimul scrie pe pagina fiecărui hotel.",
       "„Cheie Michelin” e distincția Ghidului Michelin pentru hoteluri. Am căutat pe site-ul Ghidului, în decembrie 2026, ce hoteluri au una.",
       "Nu dăm prețuri la camere, pentru că se schimbă zilnic. Stelele sunt categoria indicată de hotel. Lista acoperă zonele controlate de Republica Cipru."
     ]
   },
   "kinds": {
+    "ai": "All inclusive",
     "michelin": "Cheie Michelin",
     "dp": "Day pass",
     "heated": "Piscină încălzită",
@@ -53,7 +59,9 @@
     "age16": "De la 16 ani",
     "spa": "Spa",
     "dp": "Day pass",
-    "dpFrom": "Day pass {price}"
+    "dpFrom": "Day pass {price}",
+    "aiOnly": "All inclusive",
+    "aiOption": "All inclusive la alegere"
   },
   "explore": "Hoteluri: {area}",
   "portal": {
@@ -148,7 +156,7 @@
     },
     "parklane": {
       "k": "Pe coasta de la est de Limassol",
-      "d": "Un resort de plajă mare, de 5 stele, din Luxury Collection de la Marriott, cu 274 de camere, suite și vile, deschis tot anul. Familiile vin pentru clubul pentru copii cu castel și pentru parcul cu jocuri de apă."
+      "d": "Un resort de plajă mare, de 5 stele, din Luxury Collection de la Marriott, cu 276 de camere, suite și vile, deschis tot anul. Familiile vin pentru clubul pentru copii cu castel și pentru parcul cu jocuri de apă."
     },
     "royal-apollonia": {
       "k": "Potamos Germasogeia, la 5 km de centrul orașului Limassol",
@@ -210,5 +218,13 @@
       "k": "Pano Platres, în pădurea de pini",
       "d": "Un hotel mic la munte, cu saună în aer liber și ciubăr cu apă caldă printre pini. Poți rezerva o ședință acolo și fără cameră."
     }
+  },
+  "page": {
+    "dp": "Nu stați aici? Hotelul vinde abonament de o zi la piscine",
+    "spa": "Spa-ul primește și vizitatori din afară",
+    "place": "Și printre locurile de vizitat",
+    "nearH": "Alte hoteluri în apropiere",
+    "all": "Toate hotelurile din Cipru",
+    "stay": "Vreți să vă cazați? Camere, masă și sezon"
   }
 }

@@ -1,0 +1,7 @@
+---
+import HotelView from "../../../views/HotelView.astro";
+import { HO_LANGS, STAYS } from "../../../lib/hotels";
+import type { Lang } from "../../../i18n";
+export function getStaticPaths() { return HO_LANGS.filter((l) => l !== "en").flatMap((lang) => STAYS.filter((x) => x.page).map((x) => ({ params: { lang, slug: x.page!.slug }, props: { x } }))); }
+---
+<HotelView lang={Astro.params.lang as Lang} x={Astro.props.x} />

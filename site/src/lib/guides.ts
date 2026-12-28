@@ -19,6 +19,7 @@ import { PL, SPOTS_PUB, urlSpot, spotMaps } from "./places";
 import { HK, HIKES_PUB, urlHikes } from "./hikes";
 import { BARS, urlBar, barMaps } from "./rooftops";
 import { R as RENT, RENT_PAGES, urlRent } from "./rental";
+import { STAYS, card as stayCard, hrefOf, nameOf } from "./hotels";
 import COVERS from "../data/covers.json";
 
 const mods = import.meta.glob<Record<string, GuidesDict>>("../i18n/guides/[a-z][a-z].ts", { eager: true });
@@ -54,6 +55,7 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "dive": { const x = DSITES.find((q) => q.slug === a); return x && { name: siteName(x, lang), href: urlSite(lang, x), map: siteMaps(x), cover: coverOf("diving", "diving", a) }; }
     case "place": { const x = SPOTS_PUB.find((q) => q.id === a); return x && { name: PL[lang].spots[a].name, href: urlSpot(lang, a), map: spotMaps(x), site: x.site, fb: x.fb, cover: spotCover(x) }; }
     case "roof": { const x = BARS.find((q) => q.slug === a); return x && { name: x.name, href: urlBar(lang, x), map: barMaps(x), site: x.site, fb: x.fb, cover: coverOf("rooftops", "rooftops", a) }; }
+    case "hotel": { const x = STAYS.find((q) => q.id === a); if (!x) return undefined; const c = stayCard(x, lang); return { name: nameOf(x, lang), href: hrefOf(x, lang), map: c.map, site: c.site, cover: c.cover }; }
     case "rent": { const x = RENT_PAGES.find((q) => q.slug === a && q.kind === "airport"); return x && RENT[lang] && { name: RENT[lang].airport[x.slug].seoTitle.split(/\s*:/)[0], href: urlRent(lang, x.slug) }; }
     case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
   }
@@ -73,5 +75,5 @@ export function coverBy(key: string): { by: string; page: string } | undefined {
   return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
 }
 /** Where the photo of a page lies in lib/covers.ts: [section, town, slug]. */
-const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops", cafe: "cafes", rent: "rent" };
+const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops", cafe: "cafes", rent: "rent", hotel: "hotels" };
 export const refCover = (r: Ref): [string, string, string] => { const [a, b] = r.path.split("/"), s = REF_SEC[r.kind]; return b ? [s, a, b] : [s, s, a]; };

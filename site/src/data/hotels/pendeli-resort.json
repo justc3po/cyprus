@@ -1,0 +1,29 @@
+{
+  "id": "pendeli-resort",
+  "slug": "pendeli-resort-platres",
+  "place": "pendeli-resort",
+  "board": {
+    "ai": "no",
+    "plans": [
+      "BB",
+      "HB"
+    ],
+    "source": "https://www.pendeliresort.com/facilities-services"
+  },
+  "season": {
+    "allYear": true,
+    "open": "",
+    "close": ""
+  },
+  "kids": {
+    "club": null,
+    "slides": null,
+    "notes": "two playrooms for younger children and teens, toddler area (under 4, open all year, parents supervise); no club mentioned"
+  },
+  "rooms": 85,
+  "lat": 34.88833,
+  "lng": 32.86337,
+  "sources": [],
+  "checked": "2026-12-28",
+  "text": {}
+}

@@ -28,6 +28,8 @@ import { DP, DP_LANGS, DP_TOWNS, HOTELS, inDpTown, ht, townName, urlDp, urlHotel
 import { F as FOOD, TOWN as FOOD_TOWN, urlTown as urlFoodTown } from "../lib/food";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
+import { pageOfDp, urlStay } from "../lib/staypages";
+import { HO } from "../lib/hotels";
 
 interface Props { lang: Lang; page: DaypassPage }
 const { lang, page } = Astro.props;
@@ -114,6 +116,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
           {h.phone && <><dt>{u.phone}</dt><dd><a href={`tel:${h.phone.replace(/\s+/g, "")}`}>{h.phone}</a></dd></>}
           {h.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${h.ig}/`} target="_blank" rel="noopener">@{h.ig}</a></dd></>}
         </dl>
+        {pageOfDp(h.slug) && HO[lang] && <p class="stay"><a href={urlStay(lang, pageOfDp(h.slug)!)}>{HO[lang].page.stay}</a></p>}
         <p class="meta">{(h.ig ? u.checked : u.checkedNoIg)(day(h.checked))}</p>
       </aside>
     </div>
@@ -207,7 +210,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
   .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14.5px }
   .facts dt { color: var(--muted); font-size: 13px }
   .facts dd { margin: 0; overflow-wrap: anywhere }
-  .facts .meta, .facts .chips, .bigprice { margin: 0 }
+  .facts .meta, .facts .chips, .bigprice, .stay { margin: 0 } .stay a { font-weight: 600 }
   .bigprice b { font: 800 34px/1 var(--font-caps); color: var(--green) }
   .bigprice span { color: var(--muted); font-size: 14px }
   .photos { display: flex; flex-direction: column; gap: 12px }

@@ -1,0 +1,133 @@
+---
+// One hotel (/hotels/<slug>/): what it is like to stay there, its board plans (all-inclusive or not), pools, beach,
+// season and who it suits, with links to its day pass and spa when visitors can use them. Text: data/hotels/<id>.json,
+// or the hotel's former page in the places to visit (data/spots/) when it has one. Schema: Hotel, FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import Arts from "../components/Arts.astro";
+import Explore from "../components/Explore.astro";
+import Faq from "../components/Faq.astro";
+import GuideBlock from "../components/GuideBlock.astro";
+import Figs from "../components/Figs.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import IgPost from "../components/IgPost.astro";
+import { gemOf } from "../lib/gems";
+import { hotelArts, sectionPic } from "../lib/covers";
+import { T, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { PL, km, isInsta } from "../lib/places";
+import { HO, HO_LANGS, STAYS, card, hrefOf, michelinOf, nameOf, urlHotels, type Stay } from "../lib/hotels";
+import { urlStay } from "../lib/staypages";
+import { urlHotel, eur } from "../lib/daypass";
+import { urlSpa } from "../lib/spa";
+import { SPA_AT, type HotelPageText } from "../data/hotels";
+import { ALL_SPOT_PAGES } from "../data/spots";
+import { GD, coverBy, target } from "../lib/guides";
+import { GO } from "../lib/golf";
+import { F } from "../lib/food";
+import { LI } from "../i18n";
+import { ogOf } from "../lib/og";
+
+interface Props { lang: Lang; x: Stay }
+const { lang, x } = Astro.props;
+const h = x.page!, t = T[lang], d = HO[lang], u = PL[lang].ui, g = GD[lang].ui, w = GO[lang].ui, c = card(x, lang), name = nameOf(x, lang);
+// The text: the hotel's own, else its former page in the places to visit.
+const sp = h.place ? ALL_SPOT_PAGES.find((p) => p.id === h.place) : undefined;
+const tx = (h.text[lang] ?? sp?.text[lang] ?? h.text.en ?? sp?.text.en) as HotelPageText;
+const sources = h.text.en ? h.sources : [...(sp?.sources ?? []), ...h.sources];
+const checked = h.text.en || !sp ? h.checked : sp.checked;
+const figs = h.figs ?? sp?.figs, more = (h.more ?? sp?.more ?? []).flatMap((r) => target(r, lang) ?? []);
+const posts = h.posts?.length ? h.posts : x.spot?.posts ?? x.dp?.posts ?? [];
+const postNote = (id: string) => tx.posts?.[id] ?? (x.spot ? PL[lang].spots[x.spot.id]?.posts[id] : undefined) ?? "";
+const photosText = tx.photos ?? (x.spot ? PL[lang].spots[x.spot.id]?.photos : "") ?? "";
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const href = urlStay(lang, h), alt = Object.fromEntries(HO_LANGS.map((l) => [l, urlStay(l, h)]));
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.index.h1, path: urlHotels(lang) }, { name, path: href }];
+const lat = h.lat ?? x.spot?.lat, lng = h.lng ?? x.spot?.lng;
+const cover = c.cover, og = ogOf(sectionPic.hotels, cover), art = hotelArts()[0];
+const credit = coverBy(`hotels/hotels__${x.id}`) ?? (x.spot ? coverBy(`places/places__${x.spot.id}`) : undefined);
+const spa = SPA_AT[x.id];
+// Nearest other hotels with a page of their own, then the weather of the nearest town.
+const near = lat != null && lng != null ? STAYS.filter((q) => q !== x).flatMap((q) => { const p = q.own ?? q.page, a = p?.lat ?? q.spot?.lat, b = p?.lng ?? q.spot?.lng; return a != null && b != null ? [{ q, v: km(lat, lng, a, b) }] : []; }).filter((r) => r.v <= 25).sort((a, b) => a.v - b.v).slice(0, 6) : [];
+const dist = (v: number) => new Intl.NumberFormat(LI[lang].locale, { style: "unit", unit: "kilometer", maximumFractionDigits: v < 10 ? 1 : 0 }).format(v);
+const town = lat != null && lng != null ? PLACES.reduce((a, q) => (km(lat, lng, latOf(q), lonOf(q)) < km(lat, lng, latOf(a), lonOf(a)) ? q : a)) : undefined;
+const hotelLd = {
+  "@context": "https://schema.org", "@type": "Hotel", name, description: tx.desc, url: abs(Astro.site, href), ...(cover ? { image: abs(Astro.site, og) } : {}), hasMap: c.map,
+  ...(lat != null ? { geo: { "@type": "GeoCoordinates", latitude: lat, longitude: lng } } : {}),
+  address: { "@type": "PostalAddress", ...(h.street ? { streetAddress: h.street } : {}), ...(h.postcode ? { postalCode: h.postcode } : {}), addressRegion: u.regions[x.region], addressCountry: "CY" },
+  ...(x.stars ? { starRating: { "@type": "Rating", ratingValue: x.stars } } : {}), ...(h.phone ? { telephone: h.phone } : {}), ...(c.site ? { sameAs: [c.site] } : {}),
+};
+const faq = tx.faq ?? [];
+const jsonld = [breadcrumbLd(Astro.site, crumbs), hotelLd, ...(faq.length ? [faqLd(faq)] : [])];
+const igWords = { own: u.own, guest: u.guest, frame: u.frame };
+const ch = d.chips, kinds = [x.ai === "only" ? ch.aiOnly : x.ai === "option" ? ch.aiOption : "", x.heated.includes("in") ? ch.heatedIn : "", x.heated.includes("out") ? ch.heatedOut : "", x.spa ? ch.spa : ""].filter(Boolean);
+---
+<Base lang={lang} title={tx.seoTitle} description={tx.desc} path={href} alt={alt} og={og} jsonld={jsonld}>
+  <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `places/${x.spot?.id ?? x.id}`, `dp/${x.dp?.slug ?? x.id}`)} tone={h.tone ?? sp?.tone ?? "terra"} title={name} kicker={c.k} lead={tx.lead} crumbs={crumbs} cover={cover} alt={name} art={art} mark={x.pick ? F[lang].pick.label : undefined} insta={x.spot && isInsta(x.spot) ? u.insta : undefined} michelin={michelinOf("dp", x.dp?.slug ?? "", lang) ?? michelinOf("place", x.spot?.id ?? "", lang)}>
+    <PlaceActs map={c.map} mapLabel={u.map} site={c.site} fb={c.fb} lang={lang} photos={posts.length ? u.load : undefined} />
+  </SectionTop>
+  {!cover && <Arts only={[art]} />}
+
+  <div class="grid2 bk">
+    <article class="card pad prose">{tx.body.map((b, i) => <><GuideBlock b={b} /><Figs figs={figs} after={i} captions={tx.figs} credit={g.figBy} /></>)}{more.length > 0 && <p class="onsite"><span class="meta">{g.onSite}</span> {more.map((m, k) => <>{k > 0 && " · "}<a href={m.href}>{m.name}</a></>)}</p>}</article>
+    <aside class="card pad facts" aria-labelledby="facts-h">
+      <h2 id="facts-h">{g.inShort}</h2>
+      <dl>
+        {tx.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v}</dd></div>)}
+        {lat != null && <div><dt>{w.map}</dt><dd><a href={c.map} target="_blank" rel="noopener">{lat.toFixed(5)}, {lng!.toFixed(5)}</a></dd></div>}
+      </dl>
+      {(x.stars || kinds.length > 0 || x.age) && <p class="chips">{x.stars ? <span class="chip">{"★".repeat(x.stars)}</span> : null}{kinds.map((k) => <span class="chip">{k}</span>)}{x.age && <span class="chip">{d.chips[x.age]}</span>}</p>}
+      {x.dp && <p class="also"><a href={urlHotel(lang, x.dp)}>{d.page.dp}{x.dp.price.adult != null ? `: ${eur(x.dp.price.adult, lang)}` : ""}</a></p>}
+      {spa && <p class="also"><a href={urlSpa(lang, spa)}>{d.page.spa}</a></p>}
+      <p class="meta">{g.checked(day(checked))}</p>
+    </aside>
+  </div>
+
+  {posts.length > 0 && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+    <h2 id="ig-h">{g.photosH}</h2>
+    {photosText && <p class="igtext">{photosText}</p>}
+    <button type="button" class="ig-all" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{u.load}</button>
+    <ul class="iggrid" hidden>{posts.map((q) => <IgPost post={q} lang={lang} note={postNote(q.id)} words={igWords} />)}</ul>
+  </section>}
+
+  <GuideLinks lang={lang} kind={x.dp ? "dp" : "place"} path={x.dp?.slug ?? x.spot?.id ?? x.id} />
+
+  {faq.length > 0 && <Faq title={g.faqH} items={faq} />}
+
+  <section class="card pad prose" aria-labelledby="src-h">
+    <h2 id="src-h">{w.sourcesH}</h2>
+    <p>{g.sourcesNote}</p>
+    <ul class="sources">
+      {sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a>{"kind" in q && q.kind ? ` — ${w.kindSrc[q.kind as string] ?? q.kind}` : ""}{"date" in q && q.date ? `, ${day(q.date as string)}` : ""}</li>)}
+      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by)}</a></li>}
+    </ul>
+  </section>
+
+  <nav class="card pad more" aria-labelledby="near-h">
+    <h2 id="near-h">{d.page.nearH}</h2>
+    <ul>
+      {near.map(({ q, v }) => <li><a href={hrefOf(q, lang)}>{nameOf(q, lang)}</a> <span class="meta">{dist(v)} · {card(q, lang).k}</span></li>)}
+      {town && <li><a href={urlPlace(lang, town)}>{w.weatherLink(nm(town, lang))}</a></li>}
+      <li><a href={urlHotels(lang)}>{d.page.all}</a></li>
+    </ul>
+  </nav>
+  <Explore lang={lang} here="hotels" place={town?.slug} skip={["weather"]} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .facts { display: flex; flex-direction: column; gap: 12px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: flex; flex-direction: column; gap: 10px }
+  .facts dt { color: var(--muted); font-size: 13px } .facts dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere }
+  .facts .meta, .facts .chips, .facts .also { margin: 0 } .also a { font-weight: 600 }
+  .photos { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: calc(var(--hdr) + 24px) }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) } .ig-all[hidden] { display: none }
+  .sources { padding-inline-start: 20px }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px } .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static; order: -1 } }
+</style>

@@ -1,0 +1,6 @@
+---
+import HotelView from "../../views/HotelView.astro";
+import { STAYS } from "../../lib/hotels";
+export function getStaticPaths() { return STAYS.filter((x) => x.page).map((x) => ({ params: { slug: x.page!.slug }, props: { x } })); }
+---
+<HotelView lang="en" x={Astro.props.x} />

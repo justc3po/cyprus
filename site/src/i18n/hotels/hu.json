@@ -2,9 +2,9 @@
   "nav": "Szállodák",
   "index": {
     "h1": "Szállodák Cipruson",
-    "seoTitle": "Szállodák Cipruson tájegységenként: medence, spa",
-    "desc": "{n} ciprusi szálloda tájegységenként, Protaras strandjaitól a Troodos falvaiig: hol van fűtött medence, spa, napijegy, és melyik fogad csak felnőtteket.",
-    "lead": "{n} szálloda tájegységenként, Paphos és Protaras strandjaitól a Troodos-hegység falvaiig. A szűrők megmutatják, hol van fűtött medence, spa vagy napijegy azoknak, akik nem ott szállnak meg, és melyik szálloda fogad csak felnőtteket.",
+    "seoTitle": "Szállodák Cipruson: all inclusive, medence, spa",
+    "desc": "{n} ciprusi szálloda, Protarastól a Troodos falvaiig: hol van all inclusive, fűtött medence, spa, napijegy, és melyik fogad csak felnőtteket.",
+    "lead": "{n} szálloda tájegységenként, Paphos és Protaras strandjaitól a Troodos-hegység falvaiig, mindegyikhez külön oldal az ellátásról, a medencékről és a szezonról. A szűrők megmutatják, hol van all inclusive, hol van fűtött medence, spa vagy napijegy azoknak, akik nem ott szállnak meg, és melyik szálloda fogad csak felnőtteket.",
     "count": "Szállodák: {n}",
     "filterH": "Szállodák szűrése",
     "regionLabel": "Terület",
@@ -22,24 +22,30 @@
         "a": "Paphos, Limassol, Nicosia és a hegyek sok szállodája egész télen működik, köztük az Almyra, a Parklane, a Crowne Plaza Limassol, a Pendeli Resort és a Casale Panayiotis. A keleti tengerparton a legtöbb bezár: a Cavo Maris például 2027. március 24-én nyit újra. A Latchi melletti Anassa is zárva van nagyjából 2027. március 19-ig, a limassoli Amathus Beach Hotel pedig 2027. január 4-től március 21-ig."
       },
       {
+        "q": "Mely ciprusi szállodákban van all inclusive ellátás?",
+        "a": "A legtöbb Ayia Napában, Protarasban és Paphosban van; Limassolban és Larnacában akad néhány, a hegyekben és Nicosiában egy sincs. Egyes helyeken, például a két Olympic Lagoon üdülőben, a NALU Latchiban és a St. George-ban csak all inclusive ellátás van; máshol a félpanzió és a reggeli mellett kínálják. Szűrje a listát az „All inclusive” lehetőségre."
+      },
+      {
         "q": "Használhatom egy szálloda medencéjét, ha nem ott szállok meg?",
         "a": "Sok szállodában igen. Ezen az oldalon {dp} szállodához van külön leírásunk a medencénél töltött napról: mennyibe kerül, mit tartalmaz, és hogyan lehet foglalni. Szűrje a listát a „Napijegy” gombbal."
       },
       {
         "q": "Vannak csak felnőtteknek szóló szállodák?",
-        "a": "Igen. Az Ayia Napa-i Ayã Resort, a Pano Lefkara faluban lévő The Agora Hotel és a paphosi M Boutique Hotel csak felnőtteket fogad. A chlorakasi St. George és a paphosi Leonardo Plaza Cypria Maris 16 éves kortól fogad vendégeket."
+        "a": "Igen. Az Ayia Napa-i Ayã Resort, a Pano Lefkara faluban lévő The Agora Hotel és a paphosi M Boutique Hotel csak felnőtteket fogad, ahogy az all inclusive szállodák közül az Ayia Napa-i Napa Plaza és Tasia Maris, a paphosi Atlantica Golden Beach és a limassoli Atlantica Bay is. A chlorakasi St. George, valamint a paphosi Leonardo Plaza Cypria Maris és Pioneer Beach 16 éves kortól fogad vendégeket."
       }
     ],
     "howH": "Hogyan készül ez a lista",
     "how": [
-      "Ez nem Ciprus összes szállodája. A listán azok a szállodák vannak, amelyeknek az oldal többi részéhez már utánanéztünk: napijegyet árulók, spák, az építészetükről ismert szállodák, fűtött medencések és olyanok, amelyek népszerűek az Instagramon. Nem laktunk bennük a portál nevében, és nem értékeljük őket.",
+      "Ez nem Ciprus összes szállodája. A listán azok a szállodák vannak, amelyeknek az oldal többi részéhez már utánanéztünk: napijegyet árulók, spák, az építészetükről ismert szállodák, fűtött medencések, olyanok, amelyek népszerűek az Instagramon, valamint Ayia Napa, Protaras és Paphos all inclusive szállodái. Nem laktunk bennük a portál nevében, és nem értékeljük őket.",
       "„A szerkesztőség választása” jelölést olyan szállodák kapják, amelyeket ciprusi bloggerek és utazási oldalak összeállításaiból, illetve olyan videókból választottunk ki, amelyek megragadták a figyelmünket. Ez a mi válogatásunk, nem pontszám.",
       "A „Fűtött medence” azt jelenti, hogy a szálloda ezt írja a saját honlapján. Ezeknek a medencéknek a többsége fedett. A hónapok szállodánként eltérnek, ezért kérdezze meg, melyik medence lesz meleg az utazása idején.",
+      "Az „all inclusive” azt jelenti, hogy a szálloda ezt az ellátást a saját weboldalán árulja, minden vendégnek vagy az egyik választható lehetőségként. Azokat a szállodákat nem számítjuk ide, amelyek csak utazásszervezőkön keresztül kínálják. A szállodák weboldalait 2026 decemberében ellenőriztük; hogy mit tartalmaz az ellátás, az az egyes szállodák oldalán olvasható.",
       "A „Michelin-kulcs” a Michelin-kalauz szállodáknak járó elismerése. Hogy melyik szállodának van, azt 2026 decemberében a kalauz honlapján néztük meg.",
       "Szobaárakat nem adunk meg, mert naponta változnak. A csillagok a szálloda saját besorolását jelentik. A lista a Ciprusi Köztársaság által ellenőrzött területekre terjed ki."
     ]
   },
   "kinds": {
+    "ai": "All inclusive",
     "michelin": "Michelin-kulcs",
     "dp": "Napijegy",
     "heated": "Fűtött medence",
@@ -53,7 +59,9 @@
     "age16": "16 éves kortól",
     "spa": "Spa",
     "dp": "Napijegy",
-    "dpFrom": "Napijegy {price}"
+    "dpFrom": "Napijegy {price}",
+    "aiOnly": "All inclusive",
+    "aiOption": "All inclusive választható"
   },
   "explore": "Szállodák: {area}",
   "portal": {
@@ -148,7 +156,7 @@
     },
     "parklane": {
       "k": "A tengerparton, Limassol városától keletre",
-      "d": "A Marriott Luxury Collection márkájának nagy, 5 csillagos tengerparti üdülője 274 szobával, lakosztállyal és villával, egész évben nyitva. A családok a várral épített gyerekklubért és a vízi játszótérért jönnek ide."
+      "d": "A Marriott Luxury Collection márkájának nagy, 5 csillagos tengerparti üdülője 276 szobával, lakosztállyal és villával, egész évben nyitva. A családok a várral épített gyerekklubért és a vízi játszótérért jönnek ide."
     },
     "royal-apollonia": {
       "k": "Potamos Germasogeia, 5 km-re Limassol központjától",
@@ -210,5 +218,13 @@
       "k": "Pano Platres, a fenyőerdőben",
       "d": "Kis hegyi szálloda kültéri szaunával és jakuzzival a fenyők között. Szoba nélkül is lehet oda időpontot foglalni."
     }
+  },
+  "page": {
+    "dp": "Nem itt szállsz meg? A szálloda napijegyet árul a medencékhez",
+    "spa": "A spa külső vendégeket is fogad",
+    "place": "A látnivalóink között is",
+    "nearH": "További szállodák a közelben",
+    "all": "Ciprus összes szállodája",
+    "stay": "Megszállnál? Szobák, ellátás és szezon"
   }
 }

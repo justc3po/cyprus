@@ -2,9 +2,9 @@
   "nav": "Hotels",
   "index": {
     "h1": "Hotels in Cyprus",
-    "seoTitle": "Hotels in Cyprus by area: pools, spas, day passes",
-    "desc": "{n} hotels in Cyprus by area, from the beaches of Protaras to the villages of Troodos: which have a heated pool, a spa, a day pass or take adults only.",
-    "lead": "{n} hotels, from the beaches of Paphos and Protaras to the villages of Troodos, sorted by area. The filters show which ones have a heated pool, a spa or a day pass for people who are not staying, and which take adults only.",
+    "seoTitle": "Hotels in Cyprus by area: all inclusive, pools, spas",
+    "desc": "{n} hotels in Cyprus by area, from Protaras to the Troodos villages: which are all inclusive, have a heated pool, a spa, a day pass or take adults only.",
+    "lead": "{n} hotels, from the beaches of Paphos and Protaras to the villages of Troodos, sorted by area, each with a page about its board, pools and season. The filters show which are all inclusive, which have a heated pool, a spa or a day pass for people who are not staying, and which take adults only.",
     "count": "Hotels: {n}",
     "filterH": "Choose hotels",
     "regionLabel": "Area",
@@ -22,24 +22,30 @@
         "a": "In Paphos, Limassol, Nicosia and the mountains many hotels work all winter, among them Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort and Casale Panayiotis. By the sea in the east most close: Cavo Maris, for example, reopens on 24 March 2027. Anassa near Latchi is also closed until about 19 March 2027, and Amathus Beach Hotel in Limassol from 4 January to 21 March 2027."
       },
       {
+        "q": "Which hotels in Cyprus are all inclusive?",
+        "a": "Most of them are in Ayia Napa, Protaras and Paphos; Limassol and Larnaca have a few, the mountains and Nicosia none. At some, such as the two Olympic Lagoon resorts, NALU Latchi and St. George, all inclusive is the only plan; others sell it next to half board and breakfast. Filter the list by “All inclusive”."
+      },
+      {
         "q": "Can I use a hotel pool without staying there?",
         "a": "At many hotels, yes. {dp} hotels on this page have a page of ours about a day at the pool: the price, what it covers and how to book. Filter the list by “Day pass”."
       },
       {
         "q": "Are there hotels only for adults?",
-        "a": "Yes. Ayã Resort in Ayia Napa, The Agora Hotel in Pano Lefkara and M Boutique Hotel in Paphos take adults only. St. George in Chlorakas and Leonardo Plaza Cypria Maris in Paphos take guests from the age of 16."
+        "a": "Yes. Ayã Resort in Ayia Napa, The Agora Hotel in Pano Lefkara and M Boutique Hotel in Paphos take adults only, and so do the all-inclusive Napa Plaza and Tasia Maris in Ayia Napa, Atlantica Golden Beach in Paphos and Atlantica Bay in Limassol. St. George in Chlorakas, Leonardo Plaza Cypria Maris and Pioneer Beach in Paphos take guests from the age of 16."
       }
     ],
     "howH": "How this list is made",
     "how": [
-      "This is not every hotel in Cyprus. The list has the hotels we have already read about for the other parts of the site: places with a day pass, spas, hotels known for their architecture, hotels with a heated pool and those that are popular on Instagram. We have not stayed in them on the portal's behalf, and we do not rate them.",
+      "This is not every hotel in Cyprus. The list has the hotels we have already read about for the other parts of the site: places with a day pass, spas, hotels known for their architecture, hotels with a heated pool, those that are popular on Instagram, and the all-inclusive hotels of Ayia Napa, Protaras and Paphos. We have not stayed in them on the portal's behalf, and we do not rate them.",
       "The mark “Editors' choice” goes to hotels we picked from round-ups by Cyprus bloggers and travel pages, and from videos that caught our eye. It is our selection, not a score.",
       "“Heated pool” means that the hotel says so on its own website. Most of these pools are indoor. The months differ from hotel to hotel, so ask which pool will be warm on your dates.",
+      "“All inclusive” means that the hotel sells this plan on its own website, to every guest or as one of its plans. We do not count hotels that offer it only through tour operators. We checked the hotels' websites in December 2026; what the plan covers is on each hotel's page.",
       "“Michelin Key” is the award of the Michelin Guide for hotels. We looked up which hotels have one on the website of the Guide in December 2026.",
       "We do not give room prices, because they change every day. Stars are the hotel's own category. The list covers the areas controlled by the Republic of Cyprus."
     ]
   },
   "kinds": {
+    "ai": "All inclusive",
     "michelin": "Michelin Key",
     "dp": "Day pass",
     "heated": "Heated pool",
@@ -53,7 +59,9 @@
     "age16": "From age 16",
     "spa": "Spa",
     "dp": "Day pass",
-    "dpFrom": "Day pass {price}"
+    "dpFrom": "Day pass {price}",
+    "aiOnly": "All inclusive",
+    "aiOption": "All inclusive available"
   },
   "explore": "Hotels: {area}",
   "portal": {
@@ -148,7 +156,7 @@
     },
     "parklane": {
       "k": "On the coast east of Limassol",
-      "d": "A large 5-star beach resort of Marriott's Luxury Collection with 274 rooms, suites and villas, open all year. Families come for the kids' club with a castle and the splash park."
+      "d": "A large 5-star beach resort of Marriott's Luxury Collection with 276 rooms, suites and villas, open all year. Families come for the kids' club with a castle and the splash park."
     },
     "royal-apollonia": {
       "k": "Potamos Germasogeia, 5 km from the centre of Limassol",
@@ -210,5 +218,13 @@
       "k": "Pano Platres, in the pine forest",
       "d": "A small hotel in the mountains with an outdoor sauna and a hot tub among the pines. You can book a session there without a room."
     }
+  },
+  "page": {
+    "dp": "Not staying here? The hotel sells a day pass for its pools",
+    "spa": "Its spa takes visitors from outside",
+    "place": "Also in our places to visit",
+    "nearH": "Other hotels nearby",
+    "all": "All hotels in Cyprus",
+    "stay": "Staying the night? Rooms, board and season"
   }
 }

@@ -1,0 +1,814 @@
+{
+  "id": "semiramis-platres",
+  "slug": "semiramis-boutique-hotel-platres",
+  "board": {
+    "ai": "no",
+    "plans": [
+      "BB"
+    ]
+  },
+  "season": {
+    "allYear": null,
+    "open": "",
+    "close": ""
+  },
+  "kids": {
+    "club": false,
+    "slides": false
+  },
+  "rooms": 10,
+  "lat": 34.88858,
+  "lng": 32.86107,
+  "street": "55 Spyrou Kyprianou Street, Pano Platres",
+  "postcode": "4820",
+  "phone": "+357 99 090806",
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Semiramis: home",
+      "url": "https://www.semiramis.cy/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Semiramis: book a room",
+      "url": "https://www.semiramis.cy/booking-engine",
+      "date": "2026-12"
+    },
+    {
+      "kind": "listing",
+      "name": "Kayak: Semiramis Hotel, Platres",
+      "url": "https://www.kayak.com/Platres-Hotels-Semiramis-Hotel.556965.ksp",
+      "date": "2026-12"
+    },
+    {
+      "kind": "listing",
+      "name": "Deputy Ministry of Tourism: hotels list, June 2026 (PDF)",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/06/HOTELS_PANCYPRIAN_JUNE2026.pdf",
+      "date": "2026-12"
+    }
+  ],
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "kicker": "Small hotel with 10 rooms in an old house in Pano Platres, among the pines",
+      "seoTitle": "Semiramis Boutique Hotel, Platres: sauna and hot tub",
+      "desc": "Semiramis Boutique Hotel & Spa in Pano Platres: 10 rooms in an old house, breakfast included, outdoor sauna and hot tub, no pool. Check winter days.",
+      "lead": "Semiramis is a small hotel with 10 rooms in an old house in Pano Platres, in the Troodos mountains. There is no swimming pool: the draw is an outdoor sauna and a hot tub under the pines, booked by the session. It suits couples looking for a quiet weekend in the mountains.",
+      "facts": [
+        {
+          "k": "Board",
+          "v": "Bed and breakfast"
+        },
+        {
+          "k": "Season",
+          "v": "Not published; Friday–Sunday only in at least one recent winter"
+        },
+        {
+          "k": "Beach",
+          "v": "None: a mountain village"
+        },
+        {
+          "k": "Pools",
+          "v": "No swimming pool; outdoor sauna and hot tub by the session"
+        },
+        {
+          "k": "Rooms",
+          "v": "10"
+        },
+        {
+          "k": "Address",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Phone",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Where it is and what it is like",
+          "p": [
+            "Semiramis occupies an old house on Spyrou Kyprianou Street in Pano Platres, among pine trees. The tourism list registers it as a traditional house with 10 rooms, without a star class."
+          ]
+        },
+        {
+          "h": "Food",
+          "p": [
+            "There is no all-inclusive or half board. The hotel's website does not state meal plans, but guest reviews on booking sites say breakfast is included. For lunch and dinner, eat in the village."
+          ]
+        },
+        {
+          "h": "Sauna, hot tub and yoga",
+          "p": [
+            "Instead of a pool, the hotel has a small wooden sauna and a hot tub on a deck in the garden, sold by the session, and it also runs yoga sessions. People who are not staying can book them too; our day-pass page has the details."
+          ]
+        },
+        {
+          "h": "When to go",
+          "p": [
+            "The hotel does not publish its season. In at least one recent winter it opened only from Friday to Sunday, so check before planning a weekday stay."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Semiramis all inclusive?",
+          "a": "No. Guest reviews say breakfast is included; other meals are eaten in the village."
+        },
+        {
+          "q": "Does Semiramis have a swimming pool?",
+          "a": "No. It has an outdoor sauna and a hot tub, booked by the session."
+        },
+        {
+          "q": "Is Semiramis open in winter?",
+          "a": "The hotel does not publish its season. In at least one recent winter it opened only from Friday to Sunday, so check before you go."
+        }
+      ]
+    },
+    "ru": {
+      "kicker": "Небольшой отель на 10 номеров в старом доме в Пано-Платрес, среди сосен",
+      "seoTitle": "Semiramis Boutique Hotel, Платрес: сауна и горячая ванна",
+      "desc": "Semiramis Boutique Hotel & Spa в Пано-Платрес: 10 номеров в старом доме, завтрак включён, уличные сауна и горячая ванна, бассейна нет. Зимой уточняйте дни.",
+      "lead": "Semiramis — небольшой отель на 10 номеров в старом доме в Пано-Платрес, в горах Троодос. Плавательного бассейна нет: главное здесь — уличная сауна и горячая ванна под соснами, которые бронируют по сеансам. Подходит парам, которые ищут тихие выходные в горах.",
+      "facts": [
+        {
+          "k": "Питание",
+          "v": "Завтрак"
+        },
+        {
+          "k": "Сезон",
+          "v": "Не опубликован; как минимум одной из недавних зим работал только с пятницы по воскресенье"
+        },
+        {
+          "k": "Пляж",
+          "v": "Нет: горная деревня"
+        },
+        {
+          "k": "Бассейны",
+          "v": "Плавательного бассейна нет; уличные сауна и горячая ванна по сеансам"
+        },
+        {
+          "k": "Номера",
+          "v": "10"
+        },
+        {
+          "k": "Адрес",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Телефон",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Где находится и что это за отель",
+          "p": [
+            "Semiramis занимает старый дом на Spyrou Kyprianou Street в Пано-Платрес, среди сосен. В туристическом списке он значится как традиционный дом на 10 номеров, без категории звёзд."
+          ]
+        },
+        {
+          "h": "Еда",
+          "p": [
+            "«Всё включено» и полупансиона нет. На сайте отеля планы питания не указаны, но в отзывах на сайтах бронирования гости пишут, что завтрак включён. Обедать и ужинать ходят в деревню."
+          ]
+        },
+        {
+          "h": "Сауна, горячая ванна и йога",
+          "p": [
+            "Вместо бассейна у отеля есть маленькая деревянная сауна и горячая ванна на террасе в саду, их продают по сеансам, а ещё проводят занятия йогой. Забронировать их могут и те, кто не живёт в отеле; подробности на нашей странице о дневном пропуске."
+          ]
+        },
+        {
+          "h": "Когда ехать",
+          "p": [
+            "Отель не публикует даты сезона. Как минимум одной из недавних зим он работал только с пятницы по воскресенье, поэтому перед поездкой в будни уточните."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Есть ли в Semiramis «всё включено»?",
+          "a": "Нет. В отзывах гости пишут, что завтрак включён; в остальное время едят в деревне."
+        },
+        {
+          "q": "Есть ли в Semiramis бассейн?",
+          "a": "Нет. Есть уличная сауна и горячая ванна, их бронируют по сеансам."
+        },
+        {
+          "q": "Открыт ли Semiramis зимой?",
+          "a": "Отель не публикует даты сезона. Как минимум одной из недавних зим он работал только с пятницы по воскресенье, так что уточните перед поездкой."
+        }
+      ]
+    },
+    "el": {
+      "kicker": "Μικρό ξενοδοχείο με 10 δωμάτια σε παλιό σπίτι στις Πάνω Πλάτρες, μέσα στα πεύκα",
+      "seoTitle": "Semiramis Boutique Hotel, Πλάτρες: σάουνα και τζακούζι",
+      "desc": "Semiramis Boutique Hotel & Spa στις Πάνω Πλάτρες: 10 δωμάτια σε παλιό σπίτι με πρωινό, υπαίθρια σάουνα και τζακούζι, χωρίς πισίνα. Ρωτήστε για χειμώνα.",
+      "lead": "Το Semiramis είναι ένα μικρό ξενοδοχείο με 10 δωμάτια σε παλιό σπίτι στις Πάνω Πλάτρες, στο Τρόοδος. Δεν υπάρχει κολυμβητική πισίνα: το ατού είναι μια υπαίθρια σάουνα και ένα τζακούζι κάτω από τα πεύκα, που κλείνονται ανά συνεδρία. Ταιριάζει σε ζευγάρια που ψάχνουν ένα ήσυχο Σαββατοκύριακο στο βουνό.",
+      "facts": [
+        {
+          "k": "Διατροφή",
+          "v": "Διαμονή με πρωινό"
+        },
+        {
+          "k": "Σεζόν",
+          "v": "Δεν έχει δημοσιευτεί· τουλάχιστον έναν πρόσφατο χειμώνα μόνο Παρασκευή–Κυριακή"
+        },
+        {
+          "k": "Παραλία",
+          "v": "Καμία: ορεινό χωριό"
+        },
+        {
+          "k": "Πισίνες",
+          "v": "Χωρίς κολυμβητική πισίνα· υπαίθρια σάουνα και τζακούζι ανά συνεδρία"
+        },
+        {
+          "k": "Δωμάτια",
+          "v": "10"
+        },
+        {
+          "k": "Διεύθυνση",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Τηλέφωνο",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Πού βρίσκεται και πώς είναι",
+          "p": [
+            "Το Semiramis στεγάζεται σε παλιό σπίτι στην οδό Σπύρου Κυπριανού στις Πάνω Πλάτρες, ανάμεσα στα πεύκα. Η τουριστική λίστα το καταχωρίζει ως παραδοσιακή κατοικία με 10 δωμάτια, χωρίς κατηγορία αστέρων."
+          ]
+        },
+        {
+          "h": "Φαγητό",
+          "p": [
+            "Δεν υπάρχει all inclusive ή ημιδιατροφή. Ο ιστότοπος του ξενοδοχείου δεν αναφέρει προγράμματα διατροφής, αλλά οι κριτικές πελατών σε ιστότοπους κρατήσεων λένε ότι περιλαμβάνεται πρωινό. Για μεσημεριανό και δείπνο, φάτε στο χωριό."
+          ]
+        },
+        {
+          "h": "Σάουνα, τζακούζι και γιόγκα",
+          "p": [
+            "Αντί για πισίνα, το ξενοδοχείο έχει μια μικρή ξύλινη σάουνα και ένα τζακούζι σε ξύλινη εξέδρα στον κήπο, που πωλούνται ανά συνεδρία, και διοργανώνει και μαθήματα γιόγκα. Μπορούν να τα κλείσουν και όσοι δεν διαμένουν· η σελίδα μας με τα ημερήσια πάσα έχει τις λεπτομέρειες."
+          ]
+        },
+        {
+          "h": "Πότε να πάτε",
+          "p": [
+            "Το ξενοδοχείο δεν δημοσιεύει τη σεζόν του. Τουλάχιστον έναν πρόσφατο χειμώνα άνοιγε μόνο από Παρασκευή ως Κυριακή, οπότε ελέγξτε πριν προγραμματίσετε διαμονή καθημερινή."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Είναι το Semiramis all inclusive;",
+          "a": "Όχι. Οι κριτικές πελατών λένε ότι περιλαμβάνεται πρωινό· τα υπόλοιπα γεύματα γίνονται στο χωριό."
+        },
+        {
+          "q": "Έχει κολυμβητική πισίνα το Semiramis;",
+          "a": "Όχι. Έχει υπαίθρια σάουνα και τζακούζι, που κλείνονται ανά συνεδρία."
+        },
+        {
+          "q": "Είναι το Semiramis ανοιχτό τον χειμώνα;",
+          "a": "Το ξενοδοχείο δεν δημοσιεύει τη σεζόν του. Τουλάχιστον έναν πρόσφατο χειμώνα άνοιγε μόνο από Παρασκευή ως Κυριακή, οπότε ελέγξτε πριν πάτε."
+        }
+      ]
+    },
+    "de": {
+      "kicker": "Kleines Hotel mit 10 Zimmern in einem alten Haus in Pano Platres, zwischen den Kiefern",
+      "seoTitle": "Semiramis Boutique Hotel, Platres: Sauna und Hot Tub",
+      "desc": "Semiramis Boutique Hotel & Spa in Pano Platres: 10 Zimmer im alten Haus, mit Frühstück, Außensauna und Hot Tub, kein Pool. Wintertage prüfen.",
+      "lead": "Semiramis ist ein kleines Hotel mit 10 Zimmern in einem alten Haus in Pano Platres im Troodos-Gebirge. Ein Schwimmbad gibt es nicht: Der Reiz sind eine Außensauna und ein Hot Tub unter den Kiefern, die man je Sitzung bucht. Es passt für Paare, die ein ruhiges Wochenende in den Bergen suchen.",
+      "facts": [
+        {
+          "k": "Verpflegung",
+          "v": "Übernachtung mit Frühstück"
+        },
+        {
+          "k": "Saison",
+          "v": "Nicht veröffentlicht; in mindestens einem der letzten Winter nur Freitag–Sonntag"
+        },
+        {
+          "k": "Strand",
+          "v": "Keiner: ein Bergdorf"
+        },
+        {
+          "k": "Pools",
+          "v": "Kein Schwimmbad; Außensauna und Hot Tub je Sitzung"
+        },
+        {
+          "k": "Zimmer",
+          "v": "10"
+        },
+        {
+          "k": "Adresse",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Lage und Charakter",
+          "p": [
+            "Semiramis befindet sich in einem alten Haus an der Spyrou Kyprianou Street in Pano Platres, zwischen Kiefern. Die Tourismusliste führt es als traditionelles Haus mit 10 Zimmern, ohne Sternekategorie."
+          ]
+        },
+        {
+          "h": "Essen",
+          "p": [
+            "All inclusive oder Halbpension gibt es nicht. Die Website des Hotels nennt keine Verpflegungsarten, doch laut Gästebewertungen auf Buchungsportalen ist das Frühstück enthalten. Mittag- und Abendessen isst man im Dorf."
+          ]
+        },
+        {
+          "h": "Sauna, Hot Tub und Yoga",
+          "p": [
+            "Statt eines Pools hat das Hotel eine kleine Holzsauna und einen Hot Tub auf einem Holzdeck im Garten, verkauft je Sitzung, und es bietet auch Yogastunden an. Auch wer nicht dort wohnt, kann sie buchen; Einzelheiten stehen auf unserer Day-Pass-Seite."
+          ]
+        },
+        {
+          "h": "Beste Reisezeit",
+          "p": [
+            "Das Hotel veröffentlicht seine Saison nicht. In mindestens einem der letzten Winter war es nur von Freitag bis Sonntag geöffnet, vor der Planung eines Aufenthalts unter der Woche also nachfragen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gibt es im Semiramis All inclusive?",
+          "a": "Nein. Laut Gästebewertungen ist das Frühstück enthalten; die übrigen Mahlzeiten isst man im Dorf."
+        },
+        {
+          "q": "Hat das Semiramis ein Schwimmbad?",
+          "a": "Nein. Es hat eine Außensauna und einen Hot Tub, die man je Sitzung bucht."
+        },
+        {
+          "q": "Ist das Semiramis im Winter geöffnet?",
+          "a": "Das Hotel veröffentlicht seine Saison nicht. In mindestens einem der letzten Winter war es nur von Freitag bis Sonntag geöffnet, also vor der Anreise nachfragen."
+        }
+      ]
+    },
+    "he": {
+      "kicker": "מלון קטן עם 10 חדרים בבית ישן בפאנו פלטרס, בין האורנים",
+      "seoTitle": "Semiramis Boutique Hotel, פלטרס: סאונה וג'קוזי",
+      "desc": "Semiramis Boutique Hotel & Spa בפאנו פלטרס: 10 חדרים בבית ישן, ארוחת בוקר כלולה, סאונה וג'קוזי בחוץ, בלי בריכה. בדקו ימי פתיחה בחורף.",
+      "lead": "Semiramis הוא מלון קטן עם 10 חדרים בבית ישן בפאנו פלטרס, בהרי טרודוס. אין בו בריכת שחייה: מה שמושך הוא סאונה וג'קוזי בחוץ, תחת האורנים, בהזמנה לפי מפגש. הוא מתאים לזוגות שמחפשים סוף שבוע שקט בהרים.",
+      "facts": [
+        {
+          "k": "בסיס אירוח",
+          "v": "לינה וארוחת בוקר"
+        },
+        {
+          "k": "עונה",
+          "v": "לא פורסמה; לפחות בחורף אחד לאחרונה פתוח בימים שישי–ראשון בלבד"
+        },
+        {
+          "k": "חוף",
+          "v": "אין: כפר הררי"
+        },
+        {
+          "k": "בריכות",
+          "v": "אין בריכת שחייה; סאונה וג'קוזי בחוץ לפי מפגש"
+        },
+        {
+          "k": "חדרים",
+          "v": "10"
+        },
+        {
+          "k": "כתובת",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "טלפון",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "איפה הוא ואיך הוא",
+          "p": [
+            "Semiramis שוכן בבית ישן ברחוב Spyrou Kyprianou בפאנו פלטרס, בין עצי אורן. ברשימת התיירות הוא רשום כבית מסורתי עם 10 חדרים, בלי דירוג כוכבים."
+          ]
+        },
+        {
+          "h": "אוכל",
+          "p": [
+            "אין הכל כלול או חצי פנסיון. באתר המלון לא מצוינים בסיסי אירוח, אבל לפי ביקורות אורחים באתרי הזמנות ארוחת בוקר כלולה. לצהריים ולערב אוכלים בכפר."
+          ]
+        },
+        {
+          "h": "סאונה, ג'קוזי ויוגה",
+          "p": [
+            "במקום בריכה יש במלון סאונה קטנה מעץ וג'קוזי על דק בגינה, שנמכרים לפי מפגש, ומתקיימים בו גם מפגשי יוגה. גם מי שלא מתארח יכול להזמין אותם; הפרטים בעמוד הכרטיס היומי שלנו."
+          ]
+        },
+        {
+          "h": "מתי להגיע",
+          "p": [
+            "המלון לא מפרסם את עונת הפעילות שלו. לפחות בחורף אחד לאחרונה הוא נפתח רק משישי עד ראשון, אז בדקו לפני שתתכננו שהות באמצע השבוע."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "יש ב־Semiramis הכל כלול?",
+          "a": "לא. לפי ביקורות אורחים ארוחת בוקר כלולה; את שאר הארוחות אוכלים בכפר."
+        },
+        {
+          "q": "יש ב־Semiramis בריכת שחייה?",
+          "a": "לא. יש בו סאונה וג'קוזי בחוץ, בהזמנה לפי מפגש."
+        },
+        {
+          "q": "Semiramis פתוח בחורף?",
+          "a": "המלון לא מפרסם את העונה שלו. לפחות בחורף אחד לאחרונה הוא נפתח רק משישי עד ראשון, אז בדקו לפני שתצאו."
+        }
+      ]
+    },
+    "pl": {
+      "kicker": "Mały hotel z 10 pokojami w starym domu w Pano Platres, wśród sosen",
+      "seoTitle": "Semiramis Boutique Hotel, Platres: sauna i gorąca balia",
+      "desc": "Semiramis Boutique Hotel & Spa w Pano Platres: 10 pokoi w starym domu, śniadanie w cenie, sauna i balia na zewnątrz, bez basenu. Sprawdź dni zimą.",
+      "lead": "Semiramis to mały hotel z 10 pokojami w starym domu w Pano Platres, w górach Troodos. Basenu do pływania nie ma: atrakcją są sauna na zewnątrz i gorąca balia pod sosnami, rezerwowane na sesje. Pasuje parom, które szukają spokojnego weekendu w górach.",
+      "facts": [
+        {
+          "k": "Wyżywienie",
+          "v": "Nocleg ze śniadaniem"
+        },
+        {
+          "k": "Sezon",
+          "v": "Nie opublikowano; w co najmniej jedną z ostatnich zim tylko od piątku do niedzieli"
+        },
+        {
+          "k": "Plaża",
+          "v": "Brak: wioska w górach"
+        },
+        {
+          "k": "Baseny",
+          "v": "Bez basenu do pływania; sauna na zewnątrz i gorąca balia na sesje"
+        },
+        {
+          "k": "Pokoje",
+          "v": "10"
+        },
+        {
+          "k": "Adres",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Gdzie leży i jaki jest",
+          "p": [
+            "Semiramis zajmuje stary dom przy Spyrou Kyprianou Street w Pano Platres, wśród sosen. Lista turystyczna rejestruje go jako dom tradycyjny z 10 pokojami, bez kategorii gwiazdkowej."
+          ]
+        },
+        {
+          "h": "Jedzenie",
+          "p": [
+            "Nie ma all inclusive ani HB. Strona hotelu nie podaje opcji wyżywienia, ale opinie gości w serwisach rezerwacyjnych mówią, że śniadanie jest wliczone. Na obiad i kolację idzie się do wioski."
+          ]
+        },
+        {
+          "h": "Sauna, gorąca balia i joga",
+          "p": [
+            "Zamiast basenu hotel ma małą drewnianą saunę i gorącą balię na tarasie w ogrodzie, sprzedawane na sesje, a także prowadzi zajęcia jogi. Mogą je rezerwować również osoby, które tu nie nocują; szczegóły są na naszej stronie o karnecie."
+          ]
+        },
+        {
+          "h": "Kiedy przyjechać",
+          "p": [
+            "Hotel nie publikuje swojego sezonu. W co najmniej jedną z ostatnich zim działał tylko od piątku do niedzieli, więc przed planowaniem pobytu w tygodniu sprawdź to."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy Semiramis ma all inclusive?",
+          "a": "Nie. Z opinii gości wynika, że śniadanie jest wliczone; pozostałe posiłki je się w wiosce."
+        },
+        {
+          "q": "Czy Semiramis ma basen?",
+          "a": "Nie. Ma saunę na zewnątrz i gorącą balię, rezerwowane na sesje."
+        },
+        {
+          "q": "Czy Semiramis jest otwarty zimą?",
+          "a": "Hotel nie publikuje swojego sezonu. W co najmniej jedną z ostatnich zim działał tylko od piątku do niedzieli, więc sprawdź przed wyjazdem."
+        }
+      ]
+    },
+    "sv": {
+      "kicker": "Litet hotell med 10 rum i ett gammalt hus i Pano Platres, bland tallarna",
+      "seoTitle": "Semiramis Boutique Hotel, Platres: bastu och bubbelpool",
+      "desc": "Semiramis Boutique Hotel & Spa i Pano Platres: 10 rum i ett gammalt hus, frukost ingår, utebastu och bubbelpool, ingen pool. Kontrollera vinterdagar.",
+      "lead": "Semiramis är ett litet hotell med 10 rum i ett gammalt hus i Pano Platres, i Troodosbergen. Någon simbassäng finns inte: det som lockar är en utebastu och en bubbelpool under tallarna, som bokas per pass. Det passar par som söker en lugn helg i bergen.",
+      "facts": [
+        {
+          "k": "Måltider",
+          "v": "Frukost ingår"
+        },
+        {
+          "k": "Säsong",
+          "v": "Publiceras inte; endast fredag–söndag under minst en vinter på senare år"
+        },
+        {
+          "k": "Strand",
+          "v": "Ingen: en bergsby"
+        },
+        {
+          "k": "Pooler",
+          "v": "Ingen simbassäng; utebastu och bubbelpool per pass"
+        },
+        {
+          "k": "Rum",
+          "v": "10"
+        },
+        {
+          "k": "Adress",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Läget och hur hotellet är",
+          "p": [
+            "Semiramis ligger i ett gammalt hus på Spyrou Kyprianou Street i Pano Platres, bland tallar. Turistmyndighetens lista registrerar det som ett traditionellt hus med 10 rum, utan stjärnklass."
+          ]
+        },
+        {
+          "h": "Mat",
+          "p": [
+            "Det finns varken all inclusive eller halvpension. Hotellets webbplats anger inga måltidspaket, men gästomdömen på bokningssajter säger att frukost ingår. Lunch och middag äter man i byn."
+          ]
+        },
+        {
+          "h": "Bastu, bubbelpool och yoga",
+          "p": [
+            "I stället för pool har hotellet en liten träbastu och en bubbelpool på ett trädäck i trädgården, som säljs per pass, och det anordnar även yogapass. Den som inte bor på hotellet kan också boka dem; detaljerna finns på vår dagspassida."
+          ]
+        },
+        {
+          "h": "När du ska åka",
+          "p": [
+            "Hotellet publicerar inte sin säsong. Under minst en vinter på senare år hade det bara öppet fredag till söndag, så kontrollera innan du planerar en vistelse mitt i veckan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Är Semiramis all inclusive?",
+          "a": "Nej. Enligt gästomdömen ingår frukost; övriga måltider äter man i byn."
+        },
+        {
+          "q": "Har Semiramis någon simbassäng?",
+          "a": "Nej. Det har en utebastu och en bubbelpool som bokas per pass."
+        },
+        {
+          "q": "Har Semiramis öppet på vintern?",
+          "a": "Hotellet publicerar inte sin säsong. Under minst en vinter på senare år hade det bara öppet fredag till söndag, så kontrollera innan du åker."
+        }
+      ]
+    },
+    "ro": {
+      "kicker": "Hotel mic cu 10 camere într-o casă veche din Pano Platres, printre pini",
+      "seoTitle": "Semiramis Boutique Hotel, Platres: saună și ciubăr",
+      "desc": "Semiramis Boutique Hotel & Spa din Pano Platres: 10 camere într-o casă veche, mic dejun inclus, saună și ciubăr afară, fără piscină. Verifică iarna.",
+      "lead": "Semiramis este un hotel mic cu 10 camere într-o casă veche din Pano Platres, în munții Troodos. Nu are piscină de înot: atracția este o saună în aer liber și un ciubăr cu apă caldă sub pini, rezervate pe ședințe. Se potrivește cuplurilor care caută un weekend liniștit la munte.",
+      "facts": [
+        {
+          "k": "Masă",
+          "v": "Mic dejun"
+        },
+        {
+          "k": "Sezon",
+          "v": "Nu este publicat; în cel puțin o iarnă recentă doar vineri–duminică"
+        },
+        {
+          "k": "Plajă",
+          "v": "Nu are: sat de munte"
+        },
+        {
+          "k": "Piscine",
+          "v": "Fără piscină de înot; saună în aer liber și ciubăr, pe ședințe"
+        },
+        {
+          "k": "Camere",
+          "v": "10"
+        },
+        {
+          "k": "Adresă",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Unde se află și cum este",
+          "p": [
+            "Semiramis ocupă o casă veche pe Spyrou Kyprianou Street, în Pano Platres, printre pini. Lista turistică îl înregistrează ca locuință tradițională cu 10 camere, fără categorie de stele."
+          ]
+        },
+        {
+          "h": "Masa",
+          "p": [
+            "Nu există all inclusive sau demipensiune. Site-ul hotelului nu indică regimurile de masă, dar recenziile oaspeților de pe site-urile de rezervări spun că micul dejun este inclus. Pentru prânz și cină mănânci în sat."
+          ]
+        },
+        {
+          "h": "Saună, ciubăr și yoga",
+          "p": [
+            "În loc de piscină, hotelul are o mică saună de lemn și un ciubăr cu apă caldă pe o terasă din grădină, vândute pe ședințe, și organizează și ședințe de yoga. Le pot rezerva și persoanele care nu sunt cazate; detaliile sunt pe pagina noastră de day pass."
+          ]
+        },
+        {
+          "h": "Când să mergi",
+          "p": [
+            "Hotelul nu își publică sezonul. În cel puțin o iarnă recentă a fost deschis doar de vineri până duminică, așa că verifică înainte de a planifica un sejur în timpul săptămânii."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Semiramis are all inclusive?",
+          "a": "Nu. Recenziile oaspeților spun că micul dejun este inclus; celelalte mese se iau în sat."
+        },
+        {
+          "q": "Semiramis are piscină de înot?",
+          "a": "Nu. Are o saună în aer liber și un ciubăr cu apă caldă, rezervate pe ședințe."
+        },
+        {
+          "q": "Semiramis este deschis iarna?",
+          "a": "Hotelul nu își publică sezonul. În cel puțin o iarnă recentă a fost deschis doar de vineri până duminică, așa că verifică înainte să pleci."
+        }
+      ]
+    },
+    "fr": {
+      "kicker": "Petit hôtel de 10 chambres dans une vieille maison de Pano Platres, au milieu des pins",
+      "seoTitle": "Semiramis Boutique Hotel, Platres : sauna et jacuzzi",
+      "desc": "Semiramis Boutique Hotel & Spa à Pano Platres : 10 chambres, petit-déjeuner compris, sauna extérieur et jacuzzi, pas de piscine. Vérifiez les jours d'hiver.",
+      "lead": "Le Semiramis est un petit hôtel de 10 chambres dans une vieille maison de Pano Platres, dans le massif du Troodos. Il n'y a pas de piscine : l'attrait, c'est un sauna extérieur et un jacuzzi sous les pins, réservés à la séance. Il convient aux couples qui cherchent un week-end calme en montagne.",
+      "facts": [
+        {
+          "k": "Formules",
+          "v": "Petit-déjeuner"
+        },
+        {
+          "k": "Saison",
+          "v": "Non publiée ; du vendredi au dimanche seulement au moins un hiver récent"
+        },
+        {
+          "k": "Plage",
+          "v": "Aucune : un village de montagne"
+        },
+        {
+          "k": "Piscines",
+          "v": "Pas de piscine ; sauna extérieur et jacuzzi à la séance"
+        },
+        {
+          "k": "Chambres",
+          "v": "10"
+        },
+        {
+          "k": "Adresse",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Téléphone",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Où il est et à quoi il ressemble",
+          "p": [
+            "Le Semiramis occupe une vieille maison sur Spyrou Kyprianou Street à Pano Platres, au milieu des pins. La liste officielle du tourisme l'enregistre comme maison traditionnelle de 10 chambres, sans catégorie en étoiles."
+          ]
+        },
+        {
+          "h": "Repas",
+          "p": [
+            "Il n'y a ni tout compris ni demi-pension. Le site de l'hôtel n'indique pas de formules de repas, mais les avis des clients sur les sites de réservation disent que le petit-déjeuner est compris. Pour le déjeuner et le dîner, on mange au village."
+          ]
+        },
+        {
+          "h": "Sauna, jacuzzi et yoga",
+          "p": [
+            "À la place d'une piscine, l'hôtel a un petit sauna en bois et un jacuzzi sur une terrasse en bois dans le jardin, vendus à la séance, et il organise aussi des séances de yoga. Les personnes qui n'y séjournent pas peuvent également les réserver ; les détails sont sur notre page day pass."
+          ]
+        },
+        {
+          "h": "Quand venir",
+          "p": [
+            "L'hôtel ne publie pas sa saison. Au moins un hiver récent, il n'a ouvert que du vendredi au dimanche : vérifiez avant de prévoir un séjour en semaine."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le Semiramis est-il en tout compris ?",
+          "a": "Non. Les avis des clients disent que le petit-déjeuner est compris ; les autres repas se prennent au village."
+        },
+        {
+          "q": "Le Semiramis a-t-il une piscine ?",
+          "a": "Non. Il a un sauna extérieur et un jacuzzi, réservés à la séance."
+        },
+        {
+          "q": "Le Semiramis est-il ouvert en hiver ?",
+          "a": "L'hôtel ne publie pas sa saison. Au moins un hiver récent, il n'a ouvert que du vendredi au dimanche : vérifiez avant de partir."
+        }
+      ]
+    },
+    "hu": {
+      "kicker": "Kis hotel 10 szobával egy régi házban Pano Platresben, a fenyők között",
+      "seoTitle": "Semiramis Boutique Hotel, Platres: szauna és dézsafürdő",
+      "desc": "Semiramis Boutique Hotel & Spa, Pano Platres: 10 szoba régi házban, reggelivel, kültéri szauna és dézsafürdő, medence nincs. Télen egyeztessen.",
+      "lead": "A Semiramis kis, 10 szobás hotel egy régi házban Pano Platresben, a Troodos-hegységben. Úszómedencéje nincs: vonzereje a fenyők alatti kültéri szauna és dézsafürdő, amelyet alkalmanként lehet lefoglalni. Azoknak a pároknak való, akik csendes hegyi hétvégét keresnek.",
+      "facts": [
+        {
+          "k": "Ellátás",
+          "v": "Reggelis ellátás"
+        },
+        {
+          "k": "Szezon",
+          "v": "Nincs közzétéve; legalább egy közelmúltbeli télen csak péntektől vasárnapig"
+        },
+        {
+          "k": "Strand",
+          "v": "Nincs: hegyi falu"
+        },
+        {
+          "k": "Medencék",
+          "v": "Úszómedence nincs; kültéri szauna és dézsafürdő alkalmanként"
+        },
+        {
+          "k": "Szobák",
+          "v": "10"
+        },
+        {
+          "k": "Cím",
+          "v": "55 Spyrou Kyprianou Street, 4820 Pano Platres"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 99 090806"
+        }
+      ],
+      "body": [
+        {
+          "h": "Hol van, és milyen",
+          "p": [
+            "A Semiramis a Spyrou Kyprianou Street egyik régi házában van Pano Platresben, fenyők között. A turisztikai lista 10 szobás hagyományos házként tartja nyilván, csillagbesorolás nélkül."
+          ]
+        },
+        {
+          "h": "Étkezés",
+          "p": [
+            "All inclusive vagy félpanzió nincs. A hotel weboldala nem ad meg ellátási típust, de a foglalási oldalak vendégértékelései szerint a reggeli benne van az árban. Ebédre és vacsorára a faluban lehet enni."
+          ]
+        },
+        {
+          "h": "Szauna, dézsafürdő és jóga",
+          "p": [
+            "Medence helyett a hotelnek kis faszaunája és dézsafürdője van a kerti teraszon, alkalmanként árulva, és jógaórákat is tart. Ezeket a nem itt lakók is lefoglalhatják; a részletek a napijegyoldalunkon vannak."
+          ]
+        },
+        {
+          "h": "Mikor érdemes jönni",
+          "p": [
+            "A hotel nem teszi közzé a szezonját. Legalább egy közelmúltbeli télen csak péntektől vasárnapig volt nyitva, ezért hétközi tartózkodás tervezése előtt kérdezzen rá."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "All inclusive a Semiramis?",
+          "a": "Nem. A vendégértékelések szerint a reggeli benne van; a többi étkezést a faluban lehet elfogyasztani."
+        },
+        {
+          "q": "Van úszómedence a Semiramisban?",
+          "a": "Nincs. Kültéri szaunája és dézsafürdője van, amelyet alkalmanként lehet lefoglalni."
+        },
+        {
+          "q": "Nyitva van télen a Semiramis?",
+          "a": "A hotel nem teszi közzé a szezonját. Legalább egy közelmúltbeli télen csak péntektől vasárnapig volt nyitva, ezért indulás előtt érdeklődjön."
+        }
+      ]
+    }
+  }
+}

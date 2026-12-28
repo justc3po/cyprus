@@ -2,9 +2,9 @@
   "nav": "Hotele",
   "index": {
     "h1": "Hotele na Cyprze",
-    "seoTitle": "Hotele na Cyprze według regionów: baseny, spa, day pass",
-    "desc": "Hotele na Cyprze według regionów ({n}), od plaż Protaras po wioski Troodos: z podgrzewanym basenem, spa, karnetem dziennym albo tylko dla dorosłych.",
-    "lead": "Lista hoteli na Cyprze ({n}), od plaż Pafos i Protaras po wioski Troodos, ułożona według regionów. Filtry pokazują, które mają podgrzewany basen, spa lub karnet dzienny (day pass) dla osób, które w nich nie nocują, a które przyjmują tylko dorosłych.",
+    "seoTitle": "Hotele na Cyprze według regionów: all inclusive, baseny",
+    "desc": "Hotele na Cyprze według regionów ({n}), od Protaras po wioski Troodos: z all inclusive, podgrzewanym basenem, spa, day pass albo tylko dla dorosłych.",
+    "lead": "Lista hoteli na Cyprze ({n}), od plaż Pafos i Protaras po wioski Troodos, ułożona według regionów; każdy hotel ma stronę o wyżywieniu, basenach i sezonie. Filtry pokazują, które mają all inclusive, które mają podgrzewany basen, spa lub karnet dzienny (day pass) dla osób, które w nich nie nocują, a które przyjmują tylko dorosłych.",
     "count": "Liczba hoteli: {n}",
     "filterH": "Wybierz hotele",
     "regionLabel": "Region",
@@ -22,24 +22,30 @@
         "a": "W Pafos, Limassolu, Nikozji i w górach wiele hoteli działa przez całą zimę, między innymi Almyra, Parklane, Crowne Plaza Limassol, Pendeli Resort i Casale Panayiotis. Nad morzem na wschodzie większość się zamyka: na przykład Cavo Maris otwiera się ponownie 24 marca 2027 roku. Anassa koło Latchi też jest zamknięta, do około 19 marca 2027 roku, a Amathus Beach Hotel w Limassolu od 4 stycznia do 21 marca 2027 roku."
       },
       {
+        "q": "Które hotele na Cyprze mają all inclusive?",
+        "a": "Większość jest w Ayia Napie, Protaras i Pafos; w Limassol i Larnace jest ich kilka, w górach i Nikozji nie ma żadnego. W niektórych, na przykład w dwóch resortach Olympic Lagoon, NALU Latchi i St. George, all inclusive to jedyna opcja; inne sprzedają je obok dwóch posiłków i śniadań. Wybierz na liście filtr „All inclusive”."
+      },
+      {
         "q": "Czy można skorzystać z hotelowego basenu, nie nocując w hotelu?",
         "a": "W wielu hotelach tak. Mamy osobne strony o dniu przy basenie w hotelach z tej listy ({dp}): z ceną, tym, co obejmuje karnet, i sposobem rezerwacji. Ustaw na liście filtr „Day pass”."
       },
       {
         "q": "Czy są hotele tylko dla dorosłych?",
-        "a": "Tak. Ayã Resort w Ayia Napie, The Agora Hotel w Pano Lefkara i M Boutique Hotel w Pafos przyjmują tylko dorosłych. St. George w Chlorakas i Leonardo Plaza Cypria Maris w Pafos przyjmują gości od 16 lat."
+        "a": "Tak. Ayã Resort w Ayia Napie, The Agora Hotel w Pano Lefkara i M Boutique Hotel w Pafos przyjmują tylko dorosłych, podobnie jak hotele all inclusive Napa Plaza i Tasia Maris w Ayia Napie, Atlantica Golden Beach w Pafos i Atlantica Bay w Limassol. St. George w Chlorakas oraz Leonardo Plaza Cypria Maris i Pioneer Beach w Pafos przyjmują gości od 16 lat."
       }
     ],
     "howH": "Jak powstaje ta lista",
     "how": [
-      "To nie są wszystkie hotele na Cyprze. Na liście są hotele, o których czytaliśmy już przy pracy nad innymi częściami serwisu: miejsca z karnetem dziennym, spa, hotele znane z architektury, hotele z podgrzewanym basenem i te popularne na Instagramie. Nie nocowaliśmy w nich w imieniu portalu i nie wystawiamy im ocen.",
+      "To nie są wszystkie hotele na Cyprze. Na liście są hotele, o których czytaliśmy już przy pracy nad innymi częściami serwisu: miejsca z karnetem dziennym, spa, hotele znane z architektury, hotele z podgrzewanym basenem, te popularne na Instagramie oraz hotele all inclusive w Ayia Napie, Protaras i Pafos. Nie nocowaliśmy w nich w imieniu portalu i nie wystawiamy im ocen.",
       "Oznaczenie „Wybór redakcji” dostają hotele, które wybraliśmy z zestawień cypryjskich blogerów i stron podróżniczych oraz z filmów, które zwróciły naszą uwagę. To nasz wybór, a nie ocena.",
       "„Podgrzewany basen” oznacza, że hotel tak pisze na własnej stronie. Większość tych basenów jest kryta. Miesiące różnią się w zależności od hotelu, więc zapytaj, który basen będzie ciepły w twoim terminie.",
+      "„All inclusive” oznacza, że hotel sprzedaje tę opcję na własnej stronie, wszystkim gościom albo jako jedną z kilku. Nie liczymy hoteli, które oferują ją tylko przez biura podróży. Strony hoteli sprawdziliśmy w grudniu 2026 roku; co obejmuje ta opcja, piszemy na stronie każdego hotelu.",
       "„Klucz Michelin” to wyróżnienie Przewodnika Michelin dla hoteli. Które hotele go mają, sprawdziliśmy na stronie Przewodnika w grudniu 2026 roku.",
       "Nie podajemy cen pokoi, bo zmieniają się codziennie. Gwiazdki to kategoria podana przez sam hotel. Lista obejmuje obszary kontrolowane przez Republikę Cypryjską."
     ]
   },
   "kinds": {
+    "ai": "All inclusive",
     "michelin": "Klucz Michelin",
     "dp": "Day pass",
     "heated": "Podgrzewany basen",
@@ -53,7 +59,9 @@
     "age16": "Od 16 lat",
     "spa": "Spa",
     "dp": "Day pass",
-    "dpFrom": "Day pass {price}"
+    "dpFrom": "Day pass {price}",
+    "aiOnly": "All inclusive",
+    "aiOption": "All inclusive do wyboru"
   },
   "explore": "Hotele: {area}",
   "portal": {
@@ -148,7 +156,7 @@
     },
     "parklane": {
       "k": "Na wybrzeżu na wschód od Limassolu",
-      "d": "Duży resort plażowy 5* z kolekcji Luxury Collection sieci Marriott, z 274 pokojami, apartamentami i willami, otwarty przez cały rok. Rodziny przyjeżdżają tu dla klubu dla dzieci z zamkiem i wodnego placu zabaw."
+      "d": "Duży resort plażowy 5* z kolekcji Luxury Collection sieci Marriott, z 276 pokojami, apartamentami i willami, otwarty przez cały rok. Rodziny przyjeżdżają tu dla klubu dla dzieci z zamkiem i wodnego placu zabaw."
     },
     "royal-apollonia": {
       "k": "Potamos Germasogeia, 5 km od centrum Limassolu",
@@ -210,5 +218,13 @@
       "k": "Pano Platres, w sosnowym lesie",
       "d": "Mały hotel w górach z sauną na zewnątrz i gorącą balią wśród sosen. Sesję można tam zarezerwować bez noclegu."
     }
+  },
+  "page": {
+    "dp": "Nie nocujesz tu? Hotel sprzedaje karnet dzienny na baseny",
+    "spa": "Spa przyjmuje też gości z zewnątrz",
+    "place": "Także w miejscach do zobaczenia",
+    "nearH": "Inne hotele w pobliżu",
+    "all": "Wszystkie hotele na Cyprze",
+    "stay": "Chcesz tu nocować? Pokoje, wyżywienie i sezon"
   }
 }

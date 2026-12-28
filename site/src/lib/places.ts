@@ -10,6 +10,7 @@ import photoSpots from "../data/guides/photo-spots.json";
 import { HOTEL_PICKS } from "../data/hotels";
 import { RESTAURANTS } from "./food";
 import { ALL_SPOT_PAGES, type SpotPage, type SpotPageText } from "../data/spots";
+import { pageOfPlace, urlStay } from "./staypages";
 
 const mods = import.meta.glob<Record<string, PlacesDict>>("../i18n/places/[a-z][a-z].ts", { eager: true });
 export const PL = {} as Record<Lang, PlacesDict>;
@@ -33,13 +34,14 @@ export const st = (s: Spot, lang: Lang) => PL[lang].spots[s.id] as SpotText;
 
 export const urlPlaces = (lang: Lang, path = "") => `${prefix(lang)}/places-to-visit/${path ? `${path}/` : ""}`;
 /** Places with a page of their own: the longer text exists in every language of the section. */
-const OWN = new Map(ALL_SPOT_PAGES.filter((p) => (import.meta.env.DEV ? p.text.en : PL_LANGS.every((l) => p.text[l]))).map((p) => [p.id, p]));
+// A hotel's place whose page has moved to the hotels (lib/staypages.ts) has no page here; its old address redirects there.
+const OWN = new Map(ALL_SPOT_PAGES.filter((p) => (import.meta.env.DEV ? p.text.en : PL_LANGS.every((l) => p.text[l])) && !pageOfPlace(p.id)).map((p) => [p.id, p]));
 export type PlacesPage = { kind: "index"; path: "" } | { kind: "s"; path: string; s: Spot; p: SpotPage };
 export const PLACES_PAGES: PlacesPage[] = SPOTS_PUB.length ? [{ kind: "index", path: "" }, ...SPOTS_PUB.flatMap((s): PlacesPage[] => { const p = OWN.get(s.id); return p ? [{ kind: "s", path: s.id, s, p }] : []; })] : [];
 export const hasPage = (id: string) => OWN.has(id);
 export const spt = (p: SpotPage, lang: Lang) => (p.text[lang] ?? p.text.en) as SpotPageText;
-/** The place's own page, or its card in the list when it has none. */
-export const urlSpot = (lang: Lang, id: string) => (hasPage(id) ? urlPlaces(lang, id) : `${urlPlaces(lang)}#${id}`);
+/** The place's own page, its hotel's page, or its card in the list when it has neither. */
+export const urlSpot = (lang: Lang, id: string) => { const h = pageOfPlace(id); return h ? urlStay(lang, h) : hasPage(id) ? urlPlaces(lang, id) : `${urlPlaces(lang)}#${id}`; };
 /** The nearest other places, for the links at the foot of a place's page. */
 export const spotsNear = (s: Spot, n = 6, max = 25) => SPOTS_PUB.filter((q) => q.id !== s.id).map((q) => ({ q, d: km(s.lat, s.lng, q.lat, q.lng) })).filter((x) => x.d <= max).sort((a, b) => a.d - b.d).slice(0, n);
 /** Google Maps: the place's own card when its id is known, else the exact point (a pin on the coordinates). */

@@ -27,3 +27,38 @@ export const SPA_AT: Record<string, string> = {
 };
 /** Hotels from the round-ups behind our guides ("<kind>/<path>"): they get the editors' choice mark here and in the places. */
 export const HOTEL_PICKS = new Set([luxury, design, heated].flatMap((g) => (g.items as { ref?: { kind: string; path: string } }[]).flatMap((i) => (i.ref ? [`${i.ref.kind}/${i.ref.path}`] : []))));
+
+/* Hotel pages (/hotels/<slug>/): one JSON file per hotel in src/data/hotels/, named by the hotel's id in the list (the day
+   pass slug, the place id, or a new id for a hotel we only write about here). Facts come from the hotel's own website
+   (board plans, season, beach, kids), read in December 2026 unless `checked` says otherwise; the text is our own. A hotel
+   with a page of its own in the places to visit (data/spots/) may leave `text` out: its page then takes that text. */
+import type { SpotPageText } from "./spots";
+import type { Fig, Ref, Source } from "./guides";
+import type { IgPost } from "./food";
+export interface HotelPageText extends SpotPageText {
+  /** one line under the name, as on a place's card; only for hotels with no card text elsewhere */
+  kicker?: string;
+  /** one sentence above "Show photos" and a line per post, when the hotel has posts of its own here */
+  photos?: string; posts?: Record<string, string>;
+}
+export interface HotelPage {
+  id: string;
+  /** the address of the page: /hotels/<slug>/ */
+  slug: string;
+  /** the place to visit with the same hotel (data/places.ts), whose page now lives here */
+  place?: string;
+  /** a hotel we only write about here: its facts, since no day pass or place has them */
+  name?: string; stars?: number | null; town?: string; region?: import("./places").Region; lat?: number; lng?: number; site?: string; phone?: string; street?: string; postcode?: string; gmaps?: string;
+  /** board plans on the hotel's own website: all-inclusive for everyone ("only"), as a choice ("option") or not at all */
+  board: { ai: "only" | "option" | "no" | "unknown"; plans: string[]; source?: string };
+  season?: { allYear: boolean | null; open?: string; close?: string };
+  kids?: { club?: boolean | null; slides?: boolean | null };
+  rooms?: number | null;
+  /** for a hotel we write about only here (the others are in HEATED and AGE above): heated pools, who it takes */
+  heated?: ("in" | "out")[]; age?: "adults" | "age16";
+  tone?: string; more?: Ref[]; figs?: Fig[]; posts?: IgPost[];
+  sources: Source[]; checked: string;
+  text: Partial<Record<string, HotelPageText>>;
+}
+const hp = import.meta.glob<{ default: unknown }>("./hotels/*.json", { eager: true });
+export const ALL_HOTEL_PAGES = Object.values(hp).map((m) => m.default as HotelPage);

@@ -1,0 +1,3780 @@
+{
+  "slug": "all-inclusive-hotels",
+  "section": "dp",
+  "tone": "aqua",
+  "art": [
+    "pool",
+    "umbrella",
+    "lounger"
+  ],
+  "cover": [
+    "daypass",
+    "daypass",
+    "mare-ayia-napa"
+  ],
+  "items": [
+    {
+      "id": "olympic-lagoon-ayia-napa",
+      "name": "Olympic Lagoon Resort Ayia Napa",
+      "ref": {
+        "kind": "hotel",
+        "path": "olympic-lagoon-ayia-napa"
+      }
+    },
+    {
+      "id": "mare-ayia-napa",
+      "name": "Mare Ayia Napa",
+      "ref": {
+        "kind": "hotel",
+        "path": "mare-ayia-napa"
+      }
+    },
+    {
+      "id": "napa-plaza",
+      "name": "Napa Plaza Hotel",
+      "ref": {
+        "kind": "hotel",
+        "path": "napa-plaza"
+      }
+    },
+    {
+      "id": "cavo-maris-protaras",
+      "name": "Cavo Maris Beach Hotel",
+      "ref": {
+        "kind": "hotel",
+        "path": "cavo-maris-protaras"
+      }
+    },
+    {
+      "id": "nalu-latchi",
+      "name": "NALU Latchi",
+      "ref": {
+        "kind": "hotel",
+        "path": "nalu-latchi"
+      }
+    },
+    {
+      "id": "coral-beach-hotel",
+      "name": "Coral Beach Hotel & Resort",
+      "ref": {
+        "kind": "hotel",
+        "path": "coral-beach-hotel"
+      }
+    },
+    {
+      "id": "olympic-lagoon-paphos",
+      "name": "Olympic Lagoon Resort Paphos",
+      "ref": {
+        "kind": "hotel",
+        "path": "olympic-lagoon-paphos"
+      }
+    },
+    {
+      "id": "leonardo-laura-beach-splash",
+      "name": "Leonardo Laura Beach & Splash Resort",
+      "ref": {
+        "kind": "hotel",
+        "path": "leonardo-laura-beach-splash"
+      }
+    },
+    {
+      "id": "louis-phaethon-beach",
+      "name": "Louis Phaethon Beach",
+      "ref": {
+        "kind": "hotel",
+        "path": "louis-phaethon-beach"
+      }
+    },
+    {
+      "id": "st-george-paphos",
+      "name": "St. George Hotel",
+      "ref": {
+        "kind": "hotel",
+        "path": "st-george-paphos"
+      }
+    },
+    {
+      "id": "azia",
+      "name": "Azia Resort & Spa",
+      "ref": {
+        "kind": "hotel",
+        "path": "azia"
+      }
+    },
+    {
+      "id": "grand-resort-limassol",
+      "name": "The GrandResort",
+      "ref": {
+        "kind": "hotel",
+        "path": "grand-resort-limassol"
+      }
+    },
+    {
+      "id": "st-raphael",
+      "name": "St Raphael Resort",
+      "ref": {
+        "kind": "hotel",
+        "path": "st-raphael"
+      }
+    },
+    {
+      "id": "golden-bay",
+      "name": "Golden Bay Beach Hotel",
+      "ref": {
+        "kind": "hotel",
+        "path": "golden-bay"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "hotel",
+      "path": "aphrodite-hills"
+    },
+    {
+      "kind": "hotel",
+      "path": "athena-beach-paphos"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-aeneas"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-bay"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-callisto"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-golden-beach"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-oasis"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-sancta-napa"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-sungarden-beach"
+    },
+    {
+      "kind": "hotel",
+      "path": "atlantica-sungarden-park"
+    },
+    {
+      "kind": "hotel",
+      "path": "constantinos-the-great"
+    },
+    {
+      "kind": "hotel",
+      "path": "imperial-island-resort"
+    },
+    {
+      "kind": "hotel",
+      "path": "kefalos-beach-tourist-village"
+    },
+    {
+      "kind": "hotel",
+      "path": "king-evelthon"
+    },
+    {
+      "kind": "hotel",
+      "path": "kissos-hotel-paphos"
+    },
+    {
+      "kind": "hotel",
+      "path": "leonardo-cypria-bay"
+    },
+    {
+      "kind": "hotel",
+      "path": "leonardo-cypria-maris"
+    },
+    {
+      "kind": "hotel",
+      "path": "louis-ledra-beach"
+    },
+    {
+      "kind": "hotel",
+      "path": "mare-paphos"
+    },
+    {
+      "kind": "hotel",
+      "path": "pioneer-beach-paphos"
+    },
+    {
+      "kind": "hotel",
+      "path": "tasia-maris-beach"
+    },
+    {
+      "kind": "hotel",
+      "path": "venus-beach-hotel"
+    }
+  ],
+  "posts": [],
+  "sources": [
+    {
+      "kind": "own",
+      "name": "Olympic Lagoon Resort Ayia Napa: all inclusive",
+      "url": "https://kanikahotels.com/olympic-lagoon-resorts-ayia-napa/wp-content/uploads/sites/3/2025/10/2.2.10_LUXURY_ALL_INCLUSIVE_BOOKLET_WEB_ENG_2025_V2S25-OLYA.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Mare Ayia Napa: all inclusive",
+      "url": "https://www.mareresorts.com/mare-ayia-napa/dining/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Napa Plaza Hotel: all inclusive",
+      "url": "https://napaplaza.com/the-all-inclusive-package/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Cavo Maris Beach Hotel: all inclusive",
+      "url": "https://cavomaris.com/wp-content/uploads/2026/05/All-Inclusive-ENG.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "NALU Latchi: all inclusive",
+      "url": "https://www.leonardo-hotels.com/latchi/nalu-latchi-leonardo-limited-edition/all-inclusive",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Coral Beach Hotel & Resort: all inclusive",
+      "url": "https://coral.com.cy/wp-content/uploads/2025/08/Premium-All-Inclusive-Operation-2026.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Olympic Lagoon Resort Paphos: all inclusive",
+      "url": "https://kanikahotels.com/olympic-lagoon-resorts-paphos/wp-content/uploads/sites/4/2026/07/FACT_SHEET_2026.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Leonardo Laura Beach & Splash Resort: all inclusive",
+      "url": "https://www.leonardo-hotels.com/paphos/leonardo-laura-beach-and-splash-resort/all-inclusive",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Louis Phaethon Beach: all inclusive",
+      "url": "https://cdn.louishotels.com/wp-content/uploads/Louis-Phaethon-Beach_Dining-Experience-2026.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "St. George Hotel: all inclusive",
+      "url": "https://www.stgeorge-hotel.com/hotel-paphos-cyprus",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Azia Resort & Spa: all inclusive",
+      "url": "https://aziaresort.com/wp-content/uploads/2026/06/Final-AI-booklet-updated-03.06.26IO-online-wy.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "The GrandResort: all inclusive",
+      "url": "https://www.leonardo-hotels.com/limassol/the-grandresort-leonardo-limited-edition/all-inclusive",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "St Raphael Resort: all inclusive",
+      "url": "https://www.straphael.com/en/dining/all-inclusive-hotel-limassol",
+      "date": "2026-12"
+    },
+    {
+      "kind": "own",
+      "name": "Golden Bay Beach Hotel: all inclusive",
+      "url": "https://www.goldenbay.com.cy/f-a-q/",
+      "date": "2026-12"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "All inclusive",
+      "h1": "All-inclusive hotels in Cyprus",
+      "seoTitle": "All-inclusive hotels in Cyprus: what is included, by area",
+      "desc": "All-inclusive hotels in Cyprus from Ayia Napa to Paphos and Limassol: what the plan covers, which close in winter, which are for adults only.",
+      "kicker": "Where to find them, what the plan covers and which stay open in winter",
+      "lead": "Most all-inclusive hotels in Cyprus are on two stretches of coast: Ayia Napa and Protaras in the east, and Paphos with Coral Bay in the west. Limassol and Larnaca have a few, mostly large beach hotels that also sell bed and breakfast. We checked each hotel's own website for its board plans and listed only those that sell all inclusive themselves, not just through tour operators.",
+      "facts": [
+        {
+          "k": "All inclusive only",
+          "v": "Olympic Lagoon in Ayia Napa and Paphos, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Open all year",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Closed in winter",
+          "v": "NALU Latchi and Mare Ayia Napa from November to March; Cavo Maris until 24 March 2027"
+        },
+        {
+          "k": "Adults only",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach and Atlantica Bay"
+        },
+        {
+          "k": "Water parks",
+          "v": "Laura Beach & Splash and Louis Phaethon have their own; NALU has a floating one at sea"
+        },
+        {
+          "k": "Only in summer",
+          "v": "Coral Beach sells all inclusive from April to October"
+        }
+      ],
+      "body": [
+        {
+          "h": "Where the all-inclusive hotels are",
+          "p": [
+            "Ayia Napa and Protaras have the most: large family resorts behind sandy beaches, many of them closed from November to March. Paphos has the second group, along the seafront from Geroskipou through Kato Paphos to Chlorakas, and more of these stay open in winter.",
+            "Limassol has few. Its big beach hotels east of the city, such as St Raphael and the GrandResort, sell all inclusive next to bed and breakfast and half board. In Larnaca we found only Golden Bay on the Dhekelia road. Nicosia and the Troodos villages have none: their hotels sell rooms with breakfast."
+          ]
+        },
+        {
+          "h": "What the plan usually covers",
+          "p": [
+            "Buffet breakfast, lunch and dinner, snacks between meals, ice cream, soft drinks, local beer, wine and spirits. Drinks are usually poured from 10:00 to midnight; after that you pay. Many hotels give dinners at their à la carte restaurants as an allowance, such as one a week or two a stay, booked a day ahead.",
+            "What usually costs extra: premium or imported spirits and bottled wine, fresh juice, room service, the spa and some à la carte restaurants. The plan names differ: “Premium”, “Luxury” and “Ultra” all inclusive mostly mean branded drinks and more à la carte dinners. Check the hotel's own all-inclusive page or booklet; we link it on each hotel's page."
+          ]
+        },
+        {
+          "h": "Families, adults and winter",
+          "ul": [
+            "Families: the Olympic Lagoon resorts have free kids' clubs from 3 to 12, teen clubs and slides; Laura Beach & Splash and Louis Phaethon have water parks open from spring to October.",
+            "Adults: St. George in Chlorakas takes guests from 16; Napa Plaza, Atlantica Golden Beach and Atlantica Bay take adults only.",
+            "Winter: water parks, pool bars and some restaurants close from November to April even at hotels that stay open. Ask what runs on your dates.",
+            "Coral Beach sells all inclusive only from April to October; in winter it is half board or full board."
+          ]
+        }
+      ],
+      "itemsH": "Fourteen all-inclusive hotels, east to west",
+      "itemsP": "From Ayia Napa and Protaras to Latchi, then Paphos, Limassol and Larnaca.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, behind Landa Beach. All inclusive for every guest",
+          "p": [
+            "A large family resort with seven lagoon pools, a lazy river and slides on a pirate ship in the children's pool. The kids' club for 3 to 12 is free, and there is a crèche and a teen club.",
+            "Dinners at the themed restaurants come as an allowance that grows with the length of the stay."
+          ],
+          "chips": [
+            "Families",
+            "Slides",
+            "Sandy beach"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Between Ayia Napa and Cape Greco. All inclusive for every guest",
+          "p": [
+            "A family resort on a sandy beach with swim-up rooms, a splash park and a kids' club for 3 to 12. The plan covers several restaurants; two of them, an Asian one and a steakhouse, are paid separately.",
+            "Open from late March to late October."
+          ],
+          "chips": [
+            "Families",
+            "Summer only"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Centre of Ayia Napa. Adults only",
+          "p": [
+            "An adults-only hotel a short walk from the beach, with a courtyard pool and a spa. The all-inclusive plan includes branded spirits and an à la carte dinner a week at each of its three restaurants.",
+            "It also sells a dinner package for guests who would rather eat in town."
+          ],
+          "chips": [
+            "Adults only",
+            "Town centre"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Southern edge of Protaras. All inclusive or other plans",
+          "p": [
+            "A beach hotel on a Blue Flag sandy beach with a kids' club for 4 to 12. Its outdoor pools are heated from mid-October to the end of May.",
+            "Closed this winter; it reopens on 24 March 2027."
+          ],
+          "chips": [
+            "Sandy beach",
+            "Families",
+            "Closed in winter"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, on the beach. Ultra all inclusive for every guest",
+          "p": [
+            "Opened in June 2026, with 240 suites, a kids' club and a youth club, and a floating water park off the beach. Dinner at two à la carte restaurants is part of the plan.",
+            "Open from April to the end of October."
+          ],
+          "chips": [
+            "New",
+            "Families",
+            "Summer only"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, on its own sandy beach. All inclusive from April to October",
+          "p": [
+            "A big resort with a 300 m sandy beach, a lagoon pool and two supervised slides in the activity pool. The plan covers 9 bottled wines and regular spirits.",
+            "In winter the hotel stays open, but only on half board or full board."
+          ],
+          "chips": [
+            "Sandy beach",
+            "Slides",
+            "April–October"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Paphos, on Pachyammos beach. All inclusive for every guest",
+          "p": [
+            "Five lagoon pools with slides, an adults-only pool and an indoor pool heated from November to April. Free clubs for children from 6 months to 18 years.",
+            "Open all year; the pool bars and two à la carte restaurants work from April to October."
+          ],
+          "chips": [
+            "Open all year",
+            "Families",
+            "Sandy beach"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, north of Paphos. All inclusive for every guest",
+          "p": [
+            "A family resort on the seafront with the Splash water park: slides and a wave pool, in the plan from April to October. Kids' club from 3 to 12 and a teen club to 16.",
+            "Local drinks are unlimited; one restaurant is à la carte."
+          ],
+          "chips": [
+            "Water park",
+            "Families"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, east of Paphos. All inclusive for every guest",
+          "p": [
+            "A family hotel with 422 rooms and its own water park, open from May to October, and a mini club that works all year. Local drinks are poured from 10:00 to midnight.",
+            "An Asian restaurant opens for dinner in summer."
+          ],
+          "chips": [
+            "Water park",
+            "Open all year",
+            "Families"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Chlorakas beach, north of Paphos. Adults 16+, all inclusive",
+          "p": [
+            "Every stay is on a dine-around plan with two buffet restaurants and four à la carte ones, each bookable once a week. Branded spirits and cocktails are poured at its seven bars.",
+            "The indoor pool is heated from November to March, and the hotel stays open in winter."
+          ],
+          "chips": [
+            "16+",
+            "Open in winter"
+          ]
+        },
+        "azia": {
+          "k": "Chlorakas seafront. All inclusive or other plans",
+          "p": [
+            "A large resort with a 1,150 m² lagoon pool, an adults-only infinity pool and free clubs for babies, children and teens. The premium plan includes branded drinks and two à la carte dinners a week.",
+            "Half board and bed and breakfast are sold too."
+          ],
+          "chips": [
+            "Families",
+            "Adults' pool"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, east of Limassol. Ultra all inclusive or other plans",
+          "p": [
+            "A beach hotel on a private sandy beach, with 22 swim-up suites, a children's pool with a slide and an indoor pool heated in winter.",
+            "Open in winter too."
+          ],
+          "chips": [
+            "Sandy beach",
+            "Open in winter"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, east of Limassol, next to its own marina. All inclusive or other plans",
+          "p": [
+            "A long sandy beach, two outdoor pools and an indoor one, and two kids' clubs. The hotel sells all inclusive next to half board and bed and breakfast.",
+            "Open all year; the beach bars work from May to October."
+          ],
+          "chips": [
+            "Sandy beach",
+            "Open all year",
+            "Families"
+          ]
+        },
+        "golden-bay": {
+          "k": "Larnaca–Dhekelia road. All inclusive or other plans",
+          "p": [
+            "The one all-inclusive hotel we found in Larnaca: a beach hotel on a wide sandy beach with a lagoon pool and a slide. The plan runs from 14:00 on arrival to noon on departure, drinks from 10:00 to midnight.",
+            "Open all year; the kids' club works from May to October."
+          ],
+          "chips": [
+            "Open all year",
+            "Sandy beach"
+          ]
+        }
+      },
+      "table": {
+        "h": "The fourteen hotels compared",
+        "note": "Checked in December 2026 on the hotels' own websites. A dash means the hotel does not publish it.",
+        "cols": [
+          "Hotel",
+          "Board",
+          "Open",
+          "Children",
+          "Adults only"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "All inclusive only",
+            "—",
+            "Clubs from 6 months to 18",
+            "No"
+          ],
+          "mare-ayia-napa": [
+            "All inclusive only",
+            "Late March to late October",
+            "Kids' club 3–12",
+            "No"
+          ],
+          "napa-plaza": [
+            "All inclusive or dinner package",
+            "—",
+            "—",
+            "Yes"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive or other plans",
+            "From 24 March 2027",
+            "Kids' club 4–12",
+            "No"
+          ],
+          "nalu-latchi": [
+            "Ultra all inclusive only",
+            "April to October",
+            "Kids' and youth clubs",
+            "No"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive April–October",
+            "All year",
+            "Kids' club 3–12",
+            "No"
+          ],
+          "olympic-lagoon-paphos": [
+            "All inclusive only",
+            "All year",
+            "Clubs from 6 months to 18",
+            "No"
+          ],
+          "leonardo-laura-beach-splash": [
+            "All inclusive only",
+            "—",
+            "Clubs 3–16, water park",
+            "No"
+          ],
+          "louis-phaethon-beach": [
+            "All inclusive only",
+            "All year",
+            "Mini club 3–12, water park",
+            "No"
+          ],
+          "st-george-paphos": [
+            "All inclusive only",
+            "Open in winter",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "All inclusive or other plans",
+            "—",
+            "Clubs from 6 months to 18",
+            "No"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive or other plans",
+            "Open in winter",
+            "Kids' club and teens' hub",
+            "No"
+          ],
+          "st-raphael": [
+            "All inclusive or other plans",
+            "All year",
+            "Two kids' clubs",
+            "No"
+          ],
+          "golden-bay": [
+            "All inclusive or other plans",
+            "All year",
+            "Kids' club 3–12, May–October",
+            "No"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "More hotels with all inclusive",
+          "p": [
+            "These hotels also sell all inclusive on their own websites. Each has its own page with what the plan covers."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which area of Cyprus has the most all-inclusive hotels?",
+          "a": "Ayia Napa and Protaras in the east, then Paphos in the west. Limassol and Larnaca have only a few, and Nicosia and the Troodos mountains have none."
+        },
+        {
+          "q": "Are all-inclusive hotels in Cyprus open in winter?",
+          "a": "Some are. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael and Golden Bay stay open all year. Many in Ayia Napa and Protaras, and NALU in Latchi, close from November to March. Water parks and pool bars close in winter even where the hotel stays open."
+        },
+        {
+          "q": "Are drinks included all day?",
+          "a": "Usually from about 10:00 to midnight, and local brands only. Premium spirits, bottled wine, fresh juice and room service are extra unless the plan says premium, luxury or ultra."
+        },
+        {
+          "q": "Are there adults-only all-inclusive hotels?",
+          "a": "Yes: St. George near Paphos takes guests from 16, and Napa Plaza in Ayia Napa, Atlantica Golden Beach in Paphos and Atlantica Bay in Limassol are for adults only."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Всё включено",
+      "h1": "Отели Кипра «всё включено»",
+      "seoTitle": "Отели Кипра «всё включено»: что входит, по районам",
+      "desc": "Отели Кипра «всё включено» от Айя-Напы до Пафоса и Лимасола: что входит в план, какие закрываются зимой, какие только для взрослых.",
+      "kicker": "Где они, что входит в план и какие работают зимой",
+      "lead": "Большинство отелей Кипра «всё включено» расположены на двух участках побережья: Айя-Напа и Протарас на востоке и Пафос с Корал-Бэй на западе. В Лимасоле и Ларнаке их немного, в основном это большие пляжные отели, которые продают и проживание с завтраком. Мы проверили планы питания на сайте каждого отеля и включили в список только те, что сами продают «всё включено», а не только через туроператоров.",
+      "facts": [
+        {
+          "k": "Только «всё включено»",
+          "v": "Olympic Lagoon в Айя-Напе и Пафосе, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Открыты круглый год",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Закрыты зимой",
+          "v": "NALU Latchi и Mare Ayia Napa с ноября по март; Cavo Maris до 24 марта 2027 года"
+        },
+        {
+          "k": "Только для взрослых",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach и Atlantica Bay"
+        },
+        {
+          "k": "Аквапарки",
+          "v": "У Laura Beach & Splash и Louis Phaethon свои; у NALU плавучий в море"
+        },
+        {
+          "k": "Только летом",
+          "v": "Coral Beach продаёт «всё включено» с апреля по октябрь"
+        }
+      ],
+      "body": [
+        {
+          "h": "Где находятся отели «всё включено»",
+          "p": [
+            "Больше всего их в Айя-Напе и Протарасе: большие семейные курорты за песчаными пляжами, многие закрыты с ноября по март. Вторая группа — в Пафосе, вдоль набережной от Героскипу через Като-Пафос до Хлоракаса, и здесь больше отелей работает зимой.",
+            "В Лимасоле их мало. Большие пляжные отели к востоку от города, такие как St Raphael и GrandResort, продают «всё включено» наряду с завтраком и полупансионом. В Ларнаке мы нашли только Golden Bay на дороге в Декелию. В Никосии и деревнях Троодоса таких нет: там отели продают номера с завтраком."
+          ]
+        },
+        {
+          "h": "Что обычно входит в план",
+          "p": [
+            "Завтрак, обед и ужин «шведский стол», закуски между ними, мороженое, безалкогольные напитки, местные пиво, вино и крепкие напитки. Напитки обычно наливают с 10:00 до полуночи, после этого они платные. Многие отели дают ужины в своих ресторанах а-ля карт по лимиту, например один в неделю или два за проживание, с бронированием за день.",
+            "Что обычно за доплату: премиальные или импортные крепкие напитки и бутилированное вино, свежевыжатые соки, обслуживание номеров, спа и некоторые рестораны а-ля карт. Названия планов различаются: «всё включено» Premium, Luxury и Ultra в основном означают фирменные напитки и больше ужинов а-ля карт. Проверьте страницу или буклет «всё включено» самого отеля; ссылка есть на странице каждого отеля."
+          ]
+        },
+        {
+          "h": "Семьи, взрослые и зима",
+          "ul": [
+            "Семьям: на курортах Olympic Lagoon бесплатные детские клубы 3–12 лет, подростковые клубы и горки; у Laura Beach & Splash и Louis Phaethon есть аквапарки, открытые с весны по октябрь.",
+            "Взрослым: St. George в Хлоракасе принимает гостей от 16 лет; Napa Plaza, Atlantica Golden Beach и Atlantica Bay — только взрослых.",
+            "Зима: аквапарки, бары у бассейнов и часть ресторанов закрыты с ноября по апрель даже в тех отелях, что остаются открытыми. Спросите, что будет работать в ваши даты.",
+            "Coral Beach продаёт «всё включено» только с апреля по октябрь; зимой там полупансион или полный пансион."
+          ]
+        }
+      ],
+      "itemsH": "Четырнадцать отелей «всё включено», с востока на запад",
+      "itemsP": "От Айя-Напы и Протараса до Латчи, затем Пафос, Лимасол и Ларнака.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Айя-Напа, за пляжем Ланда. «Всё включено» для всех гостей",
+          "p": [
+            "Большой семейный курорт с семью бассейнами-лагунами, «ленивой рекой» и горками на пиратском корабле в детском бассейне. Детский клуб для детей 3–12 лет бесплатный, есть ясли и подростковый клуб.",
+            "Ужины в тематических ресторанах идут по лимиту, который растёт с длительностью проживания."
+          ],
+          "chips": [
+            "Для семей",
+            "Горки",
+            "Песчаный пляж"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Между Айя-Напой и мысом Греко. «Всё включено» для всех гостей",
+          "p": [
+            "Семейный курорт на песчаном пляже с номерами с выходом в бассейн, сплэш-парком и детским клубом 3–12 лет. План действует в нескольких ресторанах; два из них, азиатский и стейк-хаус, оплачиваются отдельно.",
+            "Открыт с конца марта до конца октября."
+          ],
+          "chips": [
+            "Для семей",
+            "Только летом"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Центр Айя-Напы. Только для взрослых",
+          "p": [
+            "Отель только для взрослых в нескольких минутах ходьбы от пляжа, с бассейном во дворе и спа. План «всё включено» включает фирменные крепкие напитки и ужин а-ля карт в неделю в каждом из трёх ресторанов.",
+            "Продаётся и пакет с ужинами для тех, кто предпочитает есть в городе."
+          ],
+          "chips": [
+            "Только для взрослых",
+            "Центр города"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Южная окраина Протараса. «Всё включено» или другие планы",
+          "p": [
+            "Пляжный отель на песчаном пляже с Голубым флагом и детским клубом 4–12 лет. Открытые бассейны подогреваются с середины октября до конца мая.",
+            "Этой зимой закрыт; откроется снова 24 марта 2027 года."
+          ],
+          "chips": [
+            "Песчаный пляж",
+            "Для семей",
+            "Закрыт зимой"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Латчи, на пляже. Ultra all inclusive для всех гостей",
+          "p": [
+            "Открылся в июне 2026 года: 240 люксов, детский и молодёжный клубы и плавучий аквапарк у пляжа. Ужин в двух ресторанах а-ля карт входит в план.",
+            "Открыт с апреля до конца октября."
+          ],
+          "chips": [
+            "Новый",
+            "Для семей",
+            "Только летом"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Корал-Бэй, на своём песчаном пляже. «Всё включено» с апреля по октябрь",
+          "p": [
+            "Большой курорт с песчаным пляжем длиной 300 м, бассейном-лагуной и двумя горками под присмотром в бассейне для активного отдыха. План включает 9 вин в бутылках и обычные крепкие напитки.",
+            "Зимой отель открыт, но только с полупансионом или полным пансионом."
+          ],
+          "chips": [
+            "Песчаный пляж",
+            "Горки",
+            "Апрель–октябрь"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Като-Пафос, на пляже Пахьяммос. «Всё включено» для всех гостей",
+          "p": [
+            "Пять бассейнов-лагун с горками, бассейн только для взрослых и крытый бассейн с подогревом с ноября по апрель. Бесплатные клубы для детей от 6 месяцев до 18 лет.",
+            "Открыт круглый год; бары у бассейнов и два ресторана а-ля карт работают с апреля по октябрь."
+          ],
+          "chips": [
+            "Круглый год",
+            "Для семей",
+            "Песчаный пляж"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Хлоракас, к северу от Пафоса. «Всё включено» для всех гостей",
+          "p": [
+            "Семейный курорт на набережной с аквапарком Splash: горки и волновой бассейн, входят в план с апреля по октябрь. Детский клуб 3–12 лет и подростковый до 16.",
+            "Местные напитки без ограничений; один ресторан — а-ля карт."
+          ],
+          "chips": [
+            "Аквапарк",
+            "Для семей"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Героскипу, к востоку от Пафоса. «Всё включено» для всех гостей",
+          "p": [
+            "Семейный отель на 422 номера со своим аквапарком, открытым с мая по октябрь, и мини-клубом, работающим круглый год. Местные напитки наливают с 10:00 до полуночи.",
+            "Летом на ужин открывается азиатский ресторан."
+          ],
+          "chips": [
+            "Аквапарк",
+            "Круглый год",
+            "Для семей"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Пляж Хлоракаса, к северу от Пафоса. Взрослые 16+, «всё включено»",
+          "p": [
+            "Любое проживание — по плану dine-around: два ресторана «шведский стол» и четыре а-ля карт, каждый можно забронировать раз в неделю. В семи барах наливают фирменные крепкие напитки и коктейли.",
+            "Крытый бассейн подогревается с ноября по март, отель открыт и зимой."
+          ],
+          "chips": [
+            "16+",
+            "Открыт зимой"
+          ]
+        },
+        "azia": {
+          "k": "Набережная Хлоракаса. «Всё включено» или другие планы",
+          "p": [
+            "Большой курорт с бассейном-лагуной площадью 1150 м², бассейном-инфинити только для взрослых и бесплатными клубами для малышей, детей и подростков. Премиальный план включает фирменные напитки и два ужина а-ля карт в неделю.",
+            "Продаются также полупансион и завтрак."
+          ],
+          "chips": [
+            "Для семей",
+            "Бассейн для взрослых"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Пареклисья, к востоку от Лимасола. Ultra all inclusive или другие планы",
+          "p": [
+            "Пляжный отель на частном песчаном пляже: 22 люкса с выходом в бассейн, детский бассейн с горкой и крытый бассейн с подогревом зимой.",
+            "Открыт и зимой."
+          ],
+          "chips": [
+            "Песчаный пляж",
+            "Открыт зимой"
+          ]
+        },
+        "st-raphael": {
+          "k": "Пиргос, к востоку от Лимасола, рядом с собственной мариной. «Всё включено» или другие планы",
+          "p": [
+            "Длинный песчаный пляж, два открытых бассейна и крытый, два детских клуба. Отель продаёт «всё включено» наряду с полупансионом и завтраком.",
+            "Открыт круглый год; пляжные бары работают с мая по октябрь."
+          ],
+          "chips": [
+            "Песчаный пляж",
+            "Круглый год",
+            "Для семей"
+          ]
+        },
+        "golden-bay": {
+          "k": "Дорога Ларнака — Декелия. «Всё включено» или другие планы",
+          "p": [
+            "Единственный отель «всё включено», который мы нашли в Ларнаке: пляжный отель на широком песчаном пляже с бассейном-лагуной и горкой. План действует с 14:00 в день заезда до полудня в день выезда, напитки — с 10:00 до полуночи.",
+            "Открыт круглый год; детский клуб работает с мая по октябрь."
+          ],
+          "chips": [
+            "Круглый год",
+            "Песчаный пляж"
+          ]
+        }
+      },
+      "table": {
+        "h": "Сравнение четырнадцати отелей",
+        "note": "Проверено в декабре 2026 года на сайтах самих отелей. Прочерк означает, что отель этого не публикует.",
+        "cols": [
+          "Отель",
+          "Питание",
+          "Открыт",
+          "Детям",
+          "Только взрослые"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Только «всё включено»",
+            "—",
+            "Клубы от 6 месяцев до 18 лет",
+            "Нет"
+          ],
+          "mare-ayia-napa": [
+            "Только «всё включено»",
+            "С конца марта до конца октября",
+            "Детский клуб 3–12",
+            "Нет"
+          ],
+          "napa-plaza": [
+            "Всё включено или пакет с ужинами",
+            "—",
+            "—",
+            "Да"
+          ],
+          "cavo-maris-protaras": [
+            "Всё включено или другие планы",
+            "С 24 марта 2027",
+            "Детский клуб 4–12",
+            "Нет"
+          ],
+          "nalu-latchi": [
+            "Только Ultra all inclusive",
+            "С апреля по октябрь",
+            "Детский и молодёжный клубы",
+            "Нет"
+          ],
+          "coral-beach-hotel": [
+            "Всё включено апрель–октябрь",
+            "Круглый год",
+            "Детский клуб 3–12",
+            "Нет"
+          ],
+          "olympic-lagoon-paphos": [
+            "Только «всё включено»",
+            "Круглый год",
+            "Клубы от 6 месяцев до 18 лет",
+            "Нет"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Только «всё включено»",
+            "—",
+            "Клубы 3–16, аквапарк",
+            "Нет"
+          ],
+          "louis-phaethon-beach": [
+            "Только «всё включено»",
+            "Круглый год",
+            "Мини-клуб 3–12, аквапарк",
+            "Нет"
+          ],
+          "st-george-paphos": [
+            "Только «всё включено»",
+            "Открыт зимой",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "Всё включено или другие планы",
+            "—",
+            "Клубы от 6 месяцев до 18 лет",
+            "Нет"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive или другие планы",
+            "Открыт зимой",
+            "Детский клуб и подростковый центр",
+            "Нет"
+          ],
+          "st-raphael": [
+            "Всё включено или другие планы",
+            "Круглый год",
+            "Два детских клуба",
+            "Нет"
+          ],
+          "golden-bay": [
+            "Всё включено или другие планы",
+            "Круглый год",
+            "Детский клуб 3–12, май–октябрь",
+            "Нет"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Ещё отели со «всё включено»",
+          "p": [
+            "Эти отели тоже продают «всё включено» на своих сайтах. У каждого есть своя страница с тем, что входит в план."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "В каком районе Кипра больше всего отелей «всё включено»?",
+          "a": "В Айя-Напе и Протарасе на востоке, затем в Пафосе на западе. В Лимасоле и Ларнаке их всего несколько, а в Никосии и горах Троодоса нет."
+        },
+        {
+          "q": "Работают ли зимой отели Кипра «всё включено»?",
+          "a": "Некоторые да. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael и Golden Bay открыты круглый год. Многие в Айя-Напе и Протарасе, а также NALU в Латчи закрыты с ноября по март. Аквапарки и бары у бассейнов зимой не работают даже там, где отель открыт."
+        },
+        {
+          "q": "Напитки включены весь день?",
+          "a": "Обычно примерно с 10:00 до полуночи, и только местные марки. Премиальные крепкие напитки, бутилированное вино, свежевыжатый сок и обслуживание номеров — за доплату, если план не называется premium, luxury или ultra."
+        },
+        {
+          "q": "Есть ли отели «всё включено» только для взрослых?",
+          "a": "Да: St. George под Пафосом принимает гостей от 16 лет, а Napa Plaza в Айя-Напе, Atlantica Golden Beach в Пафосе и Atlantica Bay в Лимасоле — только взрослых."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "All inclusive",
+      "h1": "Ξενοδοχεία all inclusive στην Κύπρο",
+      "seoTitle": "All inclusive στην Κύπρο: τι περιλαμβάνεται, ανά περιοχή",
+      "desc": "Ξενοδοχεία all inclusive στην Κύπρο, από την Αγία Νάπα ως την Πάφο και τη Λεμεσό: τι καλύπτει, ποια κλείνουν τον χειμώνα, ποια είναι για ενήλικες.",
+      "kicker": "Πού θα τα βρείτε, τι καλύπτει το πρόγραμμα και ποια μένουν ανοιχτά τον χειμώνα",
+      "lead": "Τα περισσότερα ξενοδοχεία all inclusive της Κύπρου βρίσκονται σε δύο τμήματα της ακτής: Αγία Νάπα και Πρωταράς στα ανατολικά, και Πάφος με το Coral Bay στα δυτικά. Η Λεμεσός και η Λάρνακα έχουν λίγα, κυρίως μεγάλα παραλιακά ξενοδοχεία που πωλούν και διαμονή με πρωινό. Ελέγξαμε στον ιστότοπο κάθε ξενοδοχείου τα προγράμματα διατροφής του και συμπεριλάβαμε μόνο όσα πωλούν all inclusive τα ίδια, όχι μόνο μέσω tour operators.",
+      "facts": [
+        {
+          "k": "Μόνο all inclusive",
+          "v": "Olympic Lagoon στην Αγία Νάπα και την Πάφο, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Ανοιχτά όλο τον χρόνο",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Κλειστά τον χειμώνα",
+          "v": "NALU Latchi και Mare Ayia Napa από Νοέμβριο ως Μάρτιο· Cavo Maris ως τις 24 Μαρτίου 2027"
+        },
+        {
+          "k": "Μόνο ενήλικες",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach και Atlantica Bay"
+        },
+        {
+          "k": "Υδροπάρκα",
+          "v": "Τα Laura Beach & Splash και Louis Phaethon έχουν δικά τους· το NALU έχει πλωτό στη θάλασσα"
+        },
+        {
+          "k": "Μόνο το καλοκαίρι",
+          "v": "Το Coral Beach πωλεί all inclusive από Απρίλιο ως Οκτώβριο"
+        }
+      ],
+      "body": [
+        {
+          "h": "Πού βρίσκονται τα ξενοδοχεία all inclusive",
+          "p": [
+            "Η Αγία Νάπα και ο Πρωταράς έχουν τα περισσότερα: μεγάλα οικογενειακά θέρετρα πίσω από αμμουδιές, πολλά κλειστά από Νοέμβριο ως Μάρτιο. Η Πάφος έχει τη δεύτερη ομάδα, κατά μήκος του παραλιακού μετώπου από τη Γεροσκήπου μέσω της Κάτω Πάφου ως τη Χλώρακα, και περισσότερα από αυτά μένουν ανοιχτά τον χειμώνα.",
+            "Η Λεμεσός έχει λίγα. Τα μεγάλα παραλιακά ξενοδοχεία της ανατολικά της πόλης, όπως το St Raphael και το GrandResort, πωλούν all inclusive μαζί με διαμονή με πρωινό και ημιδιατροφή. Στη Λάρνακα βρήκαμε μόνο το Golden Bay στον δρόμο της Δεκέλειας. Η Λευκωσία και τα χωριά του Τροόδους δεν έχουν κανένα: τα ξενοδοχεία τους πωλούν δωμάτια με πρωινό."
+          ]
+        },
+        {
+          "h": "Τι καλύπτει συνήθως το πρόγραμμα",
+          "p": [
+            "Πρωινό, μεσημεριανό και δείπνο σε μπουφέ, σνακ ανάμεσα στα γεύματα, παγωτό, αναψυκτικά, τοπική μπίρα, κρασί και οινοπνευματώδη. Τα ποτά σερβίρονται συνήθως από τις 10:00 ως τα μεσάνυχτα· μετά πληρώνετε. Πολλά ξενοδοχεία δίνουν δείπνα στα εστιατόρια à la carte με όριο, π.χ. ένα την εβδομάδα ή δύο ανά διαμονή, με κράτηση μία μέρα πριν.",
+            "Συνήθως χρεώνονται έξτρα: τα premium ή εισαγόμενα οινοπνευματώδη και το εμφιαλωμένο κρασί, ο φρέσκος χυμός, το room service, το spa και ορισμένα εστιατόρια à la carte. Τα ονόματα των προγραμμάτων διαφέρουν: «Premium», «Luxury» και «Ultra» all inclusive σημαίνουν κυρίως επώνυμα ποτά και περισσότερα δείπνα à la carte. Δείτε τη σελίδα ή το φυλλάδιο all inclusive του ίδιου του ξενοδοχείου· τα συνδέουμε στη σελίδα κάθε ξενοδοχείου."
+          ]
+        },
+        {
+          "h": "Οικογένειες, ενήλικες και χειμώνας",
+          "ul": [
+            "Οικογένειες: τα θέρετρα Olympic Lagoon έχουν δωρεάν παιδικά κλαμπ από 3 ως 12 ετών, κλαμπ εφήβων και τσουλήθρες· τα Laura Beach & Splash και Louis Phaethon έχουν υδροπάρκα ανοιχτά από την άνοιξη ως τον Οκτώβριο.",
+            "Ενήλικες: το St. George στη Χλώρακα δέχεται επισκέπτες από 16 ετών· τα Napa Plaza, Atlantica Golden Beach και Atlantica Bay δέχονται μόνο ενήλικες.",
+            "Χειμώνας: τα υδροπάρκα, τα μπαρ πισίνας και ορισμένα εστιατόρια κλείνουν από Νοέμβριο ως Απρίλιο ακόμη και στα ξενοδοχεία που μένουν ανοιχτά. Ρωτήστε τι λειτουργεί στις ημερομηνίες σας.",
+            "Το Coral Beach πωλεί all inclusive μόνο από Απρίλιο ως Οκτώβριο· τον χειμώνα έχει ημιδιατροφή ή πλήρη διατροφή."
+          ]
+        }
+      ],
+      "itemsH": "Δεκατέσσερα ξενοδοχεία all inclusive, από ανατολικά προς τα δυτικά",
+      "itemsP": "Από την Αγία Νάπα και τον Πρωταρά στο Λατσί, έπειτα Πάφος, Λεμεσός και Λάρνακα.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Αγία Νάπα, πίσω από την παραλία Landa. All inclusive για κάθε ένοικο",
+          "p": [
+            "Μεγάλο οικογενειακό θέρετρο με επτά πισίνες-λιμνοθάλασσες, lazy river και τσουλήθρες σε πειρατικό καράβι στην παιδική πισίνα. Το παιδικό κλαμπ για 3 ως 12 ετών είναι δωρεάν, και υπάρχουν βρεφοκομείο και κλαμπ εφήβων.",
+            "Τα δείπνα στα θεματικά εστιατόρια δίνονται με όριο που αυξάνεται με τη διάρκεια της διαμονής."
+          ],
+          "chips": [
+            "Οικογένειες",
+            "Τσουλήθρες",
+            "Αμμουδιά"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Ανάμεσα στην Αγία Νάπα και το Κάβο Γκρέκο. All inclusive για κάθε ένοικο",
+          "p": [
+            "Οικογενειακό θέρετρο σε αμμουδιά με δωμάτια swim-up, splash park και παιδικό κλαμπ για 3 ως 12 ετών. Το πρόγραμμα καλύπτει αρκετά εστιατόρια· δύο από αυτά, ένα ασιατικό και ένα steakhouse, πληρώνονται ξεχωριστά.",
+            "Ανοιχτό από τέλη Μαρτίου ως τέλη Οκτωβρίου."
+          ],
+          "chips": [
+            "Οικογένειες",
+            "Μόνο καλοκαίρι"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Κέντρο της Αγίας Νάπας. Μόνο ενήλικες",
+          "p": [
+            "Ξενοδοχείο μόνο για ενήλικες λίγα λεπτά με τα πόδια από την παραλία, με πισίνα σε αυλή και spa. Το all inclusive περιλαμβάνει επώνυμα οινοπνευματώδη και ένα δείπνο à la carte την εβδομάδα σε καθένα από τα τρία εστιατόριά του.",
+            "Πωλεί επίσης πακέτο δείπνου για όσους προτιμούν να τρώνε στην πόλη."
+          ],
+          "chips": [
+            "Μόνο ενήλικες",
+            "Κέντρο πόλης"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Νότια άκρη του Πρωταρά. All inclusive ή άλλα προγράμματα",
+          "p": [
+            "Παραλιακό ξενοδοχείο σε αμμουδιά με Γαλάζια Σημαία και παιδικό κλαμπ για 4 ως 12 ετών. Οι εξωτερικές πισίνες του θερμαίνονται από τα μέσα Οκτωβρίου ως τα τέλη Μαΐου.",
+            "Κλειστό αυτόν τον χειμώνα· ανοίγει ξανά στις 24 Μαρτίου 2027."
+          ],
+          "chips": [
+            "Αμμουδιά",
+            "Οικογένειες",
+            "Κλειστό τον χειμώνα"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Λατσί, πάνω στην παραλία. Ultra all inclusive για κάθε ένοικο",
+          "p": [
+            "Άνοιξε τον Ιούνιο του 2026, με 240 σουίτες, παιδικό κλαμπ και κλαμπ νέων και πλωτό υδροπάρκο ανοιχτά από την παραλία. Το δείπνο σε δύο εστιατόρια à la carte ανήκει στο πρόγραμμα.",
+            "Ανοιχτό από Απρίλιο ως τέλη Οκτωβρίου."
+          ],
+          "chips": [
+            "Νέο",
+            "Οικογένειες",
+            "Μόνο καλοκαίρι"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, σε δική του αμμουδιά. All inclusive από Απρίλιο ως Οκτώβριο",
+          "p": [
+            "Μεγάλο θέρετρο με αμμουδιά 300 μ., πισίνα-λιμνοθάλασσα και δύο επιτηρούμενες τσουλήθρες στην πισίνα δραστηριοτήτων. Το πρόγραμμα καλύπτει 9 εμφιαλωμένα κρασιά και κοινά οινοπνευματώδη.",
+            "Τον χειμώνα το ξενοδοχείο μένει ανοιχτό, αλλά μόνο με ημιδιατροφή ή πλήρη διατροφή."
+          ],
+          "chips": [
+            "Αμμουδιά",
+            "Τσουλήθρες",
+            "Απρίλιος–Οκτώβριος"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Κάτω Πάφος, στην παραλία Παχύαμμος. All inclusive για κάθε ένοικο",
+          "p": [
+            "Πέντε πισίνες-λιμνοθάλασσες με τσουλήθρες, πισίνα μόνο για ενήλικες και εσωτερική πισίνα θερμαινόμενη από Νοέμβριο ως Απρίλιο. Δωρεάν κλαμπ για παιδιά από 6 μηνών ως 18 ετών.",
+            "Ανοιχτό όλο τον χρόνο· τα μπαρ πισίνας και δύο εστιατόρια à la carte λειτουργούν από Απρίλιο ως Οκτώβριο."
+          ],
+          "chips": [
+            "Όλο τον χρόνο",
+            "Οικογένειες",
+            "Αμμουδιά"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Χλώρακα, βόρεια της Πάφου. All inclusive για κάθε ένοικο",
+          "p": [
+            "Οικογενειακό θέρετρο στο παραλιακό μέτωπο με το υδροπάρκο Splash: τσουλήθρες και πισίνα με κύματα, στο πρόγραμμα από Απρίλιο ως Οκτώβριο. Παιδικό κλαμπ από 3 ως 12 ετών και κλαμπ εφήβων ως 16.",
+            "Τα τοπικά ποτά είναι απεριόριστα· ένα εστιατόριο είναι à la carte."
+          ],
+          "chips": [
+            "Υδροπάρκο",
+            "Οικογένειες"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Γεροσκήπου, ανατολικά της Πάφου. All inclusive για κάθε ένοικο",
+          "p": [
+            "Οικογενειακό ξενοδοχείο με 422 δωμάτια και δικό του υδροπάρκο, ανοιχτό από Μάιο ως Οκτώβριο, και mini club που λειτουργεί όλο τον χρόνο. Τα τοπικά ποτά σερβίρονται από τις 10:00 ως τα μεσάνυχτα.",
+            "Ασιατικό εστιατόριο ανοίγει για δείπνο το καλοκαίρι."
+          ],
+          "chips": [
+            "Υδροπάρκο",
+            "Όλο τον χρόνο",
+            "Οικογένειες"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Παραλία της Χλώρακας, βόρεια της Πάφου. Ενήλικες 16+, all inclusive",
+          "p": [
+            "Κάθε διαμονή είναι με πρόγραμμα dine-around με δύο εστιατόρια με μπουφέ και τέσσερα à la carte, καθένα με κράτηση μία φορά την εβδομάδα. Στα επτά μπαρ του σερβίρονται επώνυμα οινοπνευματώδη και κοκτέιλ.",
+            "Η εσωτερική πισίνα θερμαίνεται από Νοέμβριο ως Μάρτιο, και το ξενοδοχείο μένει ανοιχτό τον χειμώνα."
+          ],
+          "chips": [
+            "16+",
+            "Ανοιχτό τον χειμώνα"
+          ]
+        },
+        "azia": {
+          "k": "Παραλιακό μέτωπο της Χλώρακας. All inclusive ή άλλα προγράμματα",
+          "p": [
+            "Μεγάλο θέρετρο με πισίνα-λιμνοθάλασσα 1.150 m², infinity πισίνα μόνο για ενήλικες και δωρεάν κλαμπ για μωρά, παιδιά και εφήβους. Το premium πρόγραμμα περιλαμβάνει επώνυμα ποτά και δύο δείπνα à la carte την εβδομάδα.",
+            "Πωλούνται επίσης ημιδιατροφή και διαμονή με πρωινό."
+          ],
+          "chips": [
+            "Οικογένειες",
+            "Πισίνα ενηλίκων"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Παρεκκλησιά, ανατολικά της Λεμεσού. Ultra all inclusive ή άλλα προγράμματα",
+          "p": [
+            "Παραλιακό ξενοδοχείο σε ιδιωτική αμμουδιά, με 22 σουίτες swim-up, παιδική πισίνα με τσουλήθρα και εσωτερική πισίνα θερμαινόμενη τον χειμώνα.",
+            "Ανοιχτό και τον χειμώνα."
+          ],
+          "chips": [
+            "Αμμουδιά",
+            "Ανοιχτό τον χειμώνα"
+          ]
+        },
+        "st-raphael": {
+          "k": "Πύργος, ανατολικά της Λεμεσού, δίπλα στη δική του μαρίνα. All inclusive ή άλλα προγράμματα",
+          "p": [
+            "Μεγάλη αμμουδιά, δύο εξωτερικές πισίνες και μία εσωτερική, και δύο παιδικά κλαμπ. Το ξενοδοχείο πωλεί all inclusive μαζί με ημιδιατροφή και διαμονή με πρωινό.",
+            "Ανοιχτό όλο τον χρόνο· τα μπαρ της παραλίας λειτουργούν από Μάιο ως Οκτώβριο."
+          ],
+          "chips": [
+            "Αμμουδιά",
+            "Όλο τον χρόνο",
+            "Οικογένειες"
+          ]
+        },
+        "golden-bay": {
+          "k": "Δρόμος Λάρνακας–Δεκέλειας. All inclusive ή άλλα προγράμματα",
+          "p": [
+            "Το μοναδικό ξενοδοχείο all inclusive που βρήκαμε στη Λάρνακα: παραλιακό ξενοδοχείο σε πλατιά αμμουδιά με πισίνα-λιμνοθάλασσα και τσουλήθρα. Το πρόγραμμα ισχύει από τις 14:00 της άφιξης ως το μεσημέρι της αναχώρησης, με ποτά από τις 10:00 ως τα μεσάνυχτα.",
+            "Ανοιχτό όλο τον χρόνο· το παιδικό κλαμπ λειτουργεί από Μάιο ως Οκτώβριο."
+          ],
+          "chips": [
+            "Όλο τον χρόνο",
+            "Αμμουδιά"
+          ]
+        }
+      },
+      "table": {
+        "h": "Σύγκριση των δεκατεσσάρων ξενοδοχείων",
+        "note": "Ελεγμένα τον Δεκέμβριο του 2026 στους ιστότοπους των ίδιων των ξενοδοχείων. Η παύλα σημαίνει ότι το ξενοδοχείο δεν το δημοσιεύει.",
+        "cols": [
+          "Ξενοδοχείο",
+          "Διατροφή",
+          "Λειτουργία",
+          "Παιδιά",
+          "Μόνο ενήλικες"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Μόνο all inclusive",
+            "—",
+            "Κλαμπ από 6 μηνών ως 18 ετών",
+            "Όχι"
+          ],
+          "mare-ayia-napa": [
+            "Μόνο all inclusive",
+            "Τέλη Μαρτίου ως τέλη Οκτωβρίου",
+            "Παιδικό κλαμπ 3–12",
+            "Όχι"
+          ],
+          "napa-plaza": [
+            "All inclusive ή πακέτο δείπνου",
+            "—",
+            "—",
+            "Ναι"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive ή άλλα προγράμματα",
+            "Από 24 Μαρτίου 2027",
+            "Παιδικό κλαμπ 4–12",
+            "Όχι"
+          ],
+          "nalu-latchi": [
+            "Μόνο ultra all inclusive",
+            "Απρίλιος ως Οκτώβριος",
+            "Κλαμπ παιδιών και νέων",
+            "Όχι"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive Απρίλιο–Οκτώβριο",
+            "Όλο τον χρόνο",
+            "Παιδικό κλαμπ 3–12",
+            "Όχι"
+          ],
+          "olympic-lagoon-paphos": [
+            "Μόνο all inclusive",
+            "Όλο τον χρόνο",
+            "Κλαμπ από 6 μηνών ως 18 ετών",
+            "Όχι"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Μόνο all inclusive",
+            "—",
+            "Κλαμπ 3–16, υδροπάρκο",
+            "Όχι"
+          ],
+          "louis-phaethon-beach": [
+            "Μόνο all inclusive",
+            "Όλο τον χρόνο",
+            "Mini club 3–12, υδροπάρκο",
+            "Όχι"
+          ],
+          "st-george-paphos": [
+            "Μόνο all inclusive",
+            "Ανοιχτό τον χειμώνα",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "All inclusive ή άλλα προγράμματα",
+            "—",
+            "Κλαμπ από 6 μηνών ως 18 ετών",
+            "Όχι"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive ή άλλα προγράμματα",
+            "Ανοιχτό τον χειμώνα",
+            "Παιδικό κλαμπ και χώρος εφήβων",
+            "Όχι"
+          ],
+          "st-raphael": [
+            "All inclusive ή άλλα προγράμματα",
+            "Όλο τον χρόνο",
+            "Δύο παιδικά κλαμπ",
+            "Όχι"
+          ],
+          "golden-bay": [
+            "All inclusive ή άλλα προγράμματα",
+            "Όλο τον χρόνο",
+            "Παιδικό κλαμπ 3–12, Μάιο–Οκτώβριο",
+            "Όχι"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Περισσότερα ξενοδοχεία με all inclusive",
+          "p": [
+            "Και αυτά τα ξενοδοχεία πωλούν all inclusive στους δικούς τους ιστότοπους. Το καθένα έχει τη δική του σελίδα με το τι καλύπτει το πρόγραμμα."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ποια περιοχή της Κύπρου έχει τα περισσότερα ξενοδοχεία all inclusive;",
+          "a": "Η Αγία Νάπα και ο Πρωταράς στα ανατολικά, και μετά η Πάφος στα δυτικά. Η Λεμεσός και η Λάρνακα έχουν μόνο λίγα, και η Λευκωσία και το Τρόοδος κανένα."
+        },
+        {
+          "q": "Είναι τα ξενοδοχεία all inclusive στην Κύπρο ανοιχτά τον χειμώνα;",
+          "a": "Ορισμένα ναι. Τα Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael και Golden Bay μένουν ανοιχτά όλο τον χρόνο. Πολλά στην Αγία Νάπα και τον Πρωταρά, καθώς και το NALU στο Λατσί, κλείνουν από Νοέμβριο ως Μάρτιο. Τα υδροπάρκα και τα μπαρ πισίνας κλείνουν τον χειμώνα ακόμη και όπου το ξενοδοχείο μένει ανοιχτό."
+        },
+        {
+          "q": "Περιλαμβάνονται τα ποτά όλη την ημέρα;",
+          "a": "Συνήθως από περίπου τις 10:00 ως τα μεσάνυχτα, και μόνο τοπικές μάρκες. Τα premium οινοπνευματώδη, το εμφιαλωμένο κρασί, ο φρέσκος χυμός και το room service χρεώνονται έξτρα, εκτός αν το πρόγραμμα λέγεται premium, luxury ή ultra."
+        },
+        {
+          "q": "Υπάρχουν ξενοδοχεία all inclusive μόνο για ενήλικες;",
+          "a": "Ναι: το St. George κοντά στην Πάφο δέχεται επισκέπτες από 16 ετών, και τα Napa Plaza στην Αγία Νάπα, Atlantica Golden Beach στην Πάφο και Atlantica Bay στη Λεμεσό είναι μόνο για ενήλικες."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "All inclusive",
+      "h1": "All-inclusive-Hotels auf Zypern",
+      "seoTitle": "All-inclusive-Hotels auf Zypern: Leistungen nach Gegend",
+      "desc": "All-inclusive-Hotels auf Zypern von Ayia Napa bis Paphos und Limassol: was enthalten ist, welche im Winter schließen, welche nur für Erwachsene sind.",
+      "kicker": "Wo man sie findet, was enthalten ist und welche im Winter geöffnet bleiben",
+      "lead": "Die meisten All-inclusive-Hotels auf Zypern liegen an zwei Küstenabschnitten: Ayia Napa und Protaras im Osten sowie Paphos mit Coral Bay im Westen. Limassol und Larnaka haben einige wenige, meist große Strandhotels, die auch Übernachtung mit Frühstück verkaufen. Wir haben die Verpflegungsarten auf der eigenen Website jedes Hotels geprüft und nur jene aufgenommen, die All inclusive selbst verkaufen, nicht nur über Reiseveranstalter.",
+      "facts": [
+        {
+          "k": "Nur All inclusive",
+          "v": "Olympic Lagoon in Ayia Napa und Paphos, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Ganzjährig offen",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Im Winter geschlossen",
+          "v": "NALU Latchi und Mare Ayia Napa von November bis März; Cavo Maris bis 24. März 2027"
+        },
+        {
+          "k": "Nur Erwachsene",
+          "v": "St. George (ab 16), Napa Plaza, Atlantica Golden Beach und Atlantica Bay"
+        },
+        {
+          "k": "Wasserparks",
+          "v": "Laura Beach & Splash und Louis Phaethon haben eigene; NALU hat einen schwimmenden im Meer"
+        },
+        {
+          "k": "Nur im Sommer",
+          "v": "Coral Beach verkauft All inclusive von April bis Oktober"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wo die All-inclusive-Hotels liegen",
+          "p": [
+            "Ayia Napa und Protaras haben die meisten: große Familienresorts hinter Sandstränden, viele davon von November bis März geschlossen. Paphos hat die zweite Gruppe, an der Uferfront von Geroskipou über Kato Paphos bis Chlorakas, und dort bleiben mehr im Winter geöffnet.",
+            "Limassol hat wenige. Seine großen Strandhotels östlich der Stadt, etwa St Raphael und das GrandResort, verkaufen All inclusive neben Übernachtung mit Frühstück und Halbpension. In Larnaka haben wir nur das Golden Bay an der Straße nach Dhekelia gefunden. Nikosia und die Dörfer im Troodos haben keines: Ihre Hotels verkaufen Zimmer mit Frühstück."
+          ]
+        },
+        {
+          "h": "Was All inclusive meist umfasst",
+          "p": [
+            "Frühstück, Mittag- und Abendessen als Buffet, Snacks zwischen den Mahlzeiten, Eis, Softdrinks, lokales Bier, Wein und Spirituosen. Getränke werden meist von 10:00 bis Mitternacht ausgeschenkt; danach zahlt man. Viele Hotels geben Abendessen in ihren À-la-carte-Restaurants als Kontingent, etwa eines pro Woche oder zwei pro Aufenthalt, einen Tag im Voraus zu buchen.",
+            "Was meist extra kostet: Premium- oder importierte Spirituosen und Flaschenwein, frisch gepresster Saft, Zimmerservice, das Spa und manche À-la-carte-Restaurants. Die Bezeichnungen unterscheiden sich: „Premium“, „Luxury“ und „Ultra“ All inclusive bedeuten meist Markengetränke und mehr À-la-carte-Abendessen. Am besten die eigene All-inclusive-Seite oder Broschüre des Hotels prüfen; wir verlinken sie auf der Seite jedes Hotels."
+          ]
+        },
+        {
+          "h": "Familien, Erwachsene und Winter",
+          "ul": [
+            "Familien: Die Resorts von Olympic Lagoon haben kostenlose Kids Clubs von 3 bis 12 Jahren, Teenclubs und Rutschen; Laura Beach & Splash und Louis Phaethon haben Wasserparks, die von Frühling bis Oktober geöffnet sind.",
+            "Erwachsene: Das St. George in Chlorakas nimmt Gäste ab 16 auf; Napa Plaza, Atlantica Golden Beach und Atlantica Bay nehmen nur Erwachsene auf.",
+            "Winter: Wasserparks, Poolbars und manche Restaurants schließen von November bis April, auch in Hotels, die geöffnet bleiben. Am besten fragen, was zu den eigenen Terminen läuft.",
+            "Coral Beach verkauft All inclusive nur von April bis Oktober; im Winter gibt es Halb- oder Vollpension."
+          ]
+        }
+      ],
+      "itemsH": "Vierzehn All-inclusive-Hotels von Ost nach West",
+      "itemsP": "Von Ayia Napa und Protaras nach Latchi, dann Paphos, Limassol und Larnaka.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, hinter dem Landa Beach. All inclusive für alle Gäste",
+          "p": [
+            "Ein großes Familienresort mit sieben Lagunenpools, einem Lazy River und Rutschen auf einem Piratenschiff im Kinderbecken. Der Kids Club für 3 bis 12 Jahre ist kostenlos, dazu gibt es eine Krippe und einen Teenclub.",
+            "Abendessen in den Themenrestaurants gibt es als Kontingent, das mit der Aufenthaltsdauer wächst."
+          ],
+          "chips": [
+            "Familien",
+            "Rutschen",
+            "Sandstrand"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Zwischen Ayia Napa und Kap Greco. All inclusive für alle Gäste",
+          "p": [
+            "Ein Familienresort an einem Sandstrand mit Swim-up-Zimmern, einem Splashpark und einem Kids Club für 3 bis 12 Jahre. Das Angebot gilt in mehreren Restaurants; zwei davon, ein asiatisches und ein Steakhouse, werden separat bezahlt.",
+            "Geöffnet von Ende März bis Ende Oktober."
+          ],
+          "chips": [
+            "Familien",
+            "Nur im Sommer"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Zentrum von Ayia Napa. Nur Erwachsene",
+          "p": [
+            "Ein Hotel nur für Erwachsene, ein kurzer Fußweg vom Strand, mit einem Pool im Innenhof und einem Spa. All inclusive umfasst Markenspirituosen und in jedem der drei Restaurants ein À-la-carte-Abendessen pro Woche.",
+            "Für Gäste, die lieber in der Stadt essen, gibt es auch ein Paket mit Abendessen."
+          ],
+          "chips": [
+            "Nur Erwachsene",
+            "Stadtzentrum"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Südrand von Protaras. All inclusive oder andere Verpflegung",
+          "p": [
+            "Ein Strandhotel an einem Sandstrand mit Blauer Flagge und einem Kids Club für 4 bis 12 Jahre. Seine Außenpools sind von Mitte Oktober bis Ende Mai beheizt.",
+            "Diesen Winter geschlossen; Wiedereröffnung am 24. März 2027."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Familien",
+            "Im Winter geschlossen"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, am Strand. Ultra All inclusive für alle Gäste",
+          "p": [
+            "Im Juni 2026 eröffnet, mit 240 Suiten, einem Kids Club und einem Jugendclub sowie einem schwimmenden Wasserpark vor dem Strand. Abendessen in zwei À-la-carte-Restaurants gehört zum Angebot.",
+            "Geöffnet von April bis Ende Oktober."
+          ],
+          "chips": [
+            "Neu",
+            "Familien",
+            "Nur im Sommer"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, am eigenen Sandstrand. All inclusive von April bis Oktober",
+          "p": [
+            "Ein großes Resort mit 300 m Sandstrand, einem Lagunenpool und zwei beaufsichtigten Rutschen im Aktivpool. Das Angebot umfasst 9 Flaschenweine und Standardspirituosen.",
+            "Im Winter bleibt das Hotel geöffnet, aber nur mit Halb- oder Vollpension."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Rutschen",
+            "April–Oktober"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Paphos, am Strand Pachyammos. All inclusive für alle Gäste",
+          "p": [
+            "Fünf Lagunenpools mit Rutschen, ein Pool nur für Erwachsene und ein von November bis April beheiztes Hallenbad. Kostenlose Clubs für Kinder von 6 Monaten bis 18 Jahren.",
+            "Ganzjährig geöffnet; die Poolbars und zwei À-la-carte-Restaurants laufen von April bis Oktober."
+          ],
+          "chips": [
+            "Ganzjährig offen",
+            "Familien",
+            "Sandstrand"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, nördlich von Paphos. All inclusive für alle Gäste",
+          "p": [
+            "Ein Familienresort am Meer mit dem Wasserpark Splash: Rutschen und ein Wellenbad, von April bis Oktober inbegriffen. Kids Club von 3 bis 12 Jahren und ein Teenclub bis 16.",
+            "Lokale Getränke sind unbegrenzt; ein Restaurant ist à la carte."
+          ],
+          "chips": [
+            "Wasserpark",
+            "Familien"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, östlich von Paphos. All inclusive für alle Gäste",
+          "p": [
+            "Ein Familienhotel mit 422 Zimmern und eigenem Wasserpark, geöffnet von Mai bis Oktober, sowie einem Miniclub, der das ganze Jahr läuft. Lokale Getränke werden von 10:00 bis Mitternacht ausgeschenkt.",
+            "Ein asiatisches Restaurant öffnet im Sommer zum Abendessen."
+          ],
+          "chips": [
+            "Wasserpark",
+            "Ganzjährig offen",
+            "Familien"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Strand von Chlorakas, nördlich von Paphos. Ab 16, All inclusive",
+          "p": [
+            "Jeder Aufenthalt läuft als Dine-around mit zwei Buffetrestaurants und vier À-la-carte-Restaurants, die man jeweils einmal pro Woche buchen kann. An den sieben Bars werden Markenspirituosen und Cocktails ausgeschenkt.",
+            "Das Hallenbad ist von November bis März beheizt, und das Hotel bleibt im Winter geöffnet."
+          ],
+          "chips": [
+            "Ab 16",
+            "Im Winter offen"
+          ]
+        },
+        "azia": {
+          "k": "Küste von Chlorakas. All inclusive oder andere Verpflegung",
+          "p": [
+            "Ein großes Resort mit einem 1.150 m² großen Lagunenpool, einem Infinitypool nur für Erwachsene und kostenlosen Clubs für Babys, Kinder und Teenager. Das Premium-Angebot umfasst Markengetränke und zwei À-la-carte-Abendessen pro Woche.",
+            "Halbpension und Übernachtung mit Frühstück werden ebenfalls verkauft."
+          ],
+          "chips": [
+            "Familien",
+            "Erwachsenenpool"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, östlich von Limassol. Ultra All inclusive oder andere Verpflegung",
+          "p": [
+            "Ein Strandhotel an einem privaten Sandstrand, mit 22 Swim-up-Suiten, einem Kinderbecken mit Rutsche und einem im Winter beheizten Hallenbad.",
+            "Auch im Winter geöffnet."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Im Winter offen"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, östlich von Limassol, neben der eigenen Marina. All inclusive oder andere Verpflegung",
+          "p": [
+            "Ein langer Sandstrand, zwei Außenpools und ein Hallenbad sowie zwei Kids Clubs. Das Hotel verkauft All inclusive neben Halbpension und Übernachtung mit Frühstück.",
+            "Ganzjährig geöffnet; die Strandbars laufen von Mai bis Oktober."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Ganzjährig offen",
+            "Familien"
+          ]
+        },
+        "golden-bay": {
+          "k": "Straße Larnaka–Dhekelia. All inclusive oder andere Verpflegung",
+          "p": [
+            "Das einzige All-inclusive-Hotel, das wir in Larnaka gefunden haben: ein Strandhotel an einem breiten Sandstrand mit Lagunenpool und Rutsche. Das Angebot gilt ab 14:00 Uhr am Anreisetag bis 12:00 Uhr am Abreisetag, Getränke von 10:00 bis Mitternacht.",
+            "Ganzjährig geöffnet; der Kids Club läuft von Mai bis Oktober."
+          ],
+          "chips": [
+            "Ganzjährig offen",
+            "Sandstrand"
+          ]
+        }
+      },
+      "table": {
+        "h": "Die vierzehn Hotels im Vergleich",
+        "note": "Im Dezember 2026 auf den eigenen Websites der Hotels geprüft. Ein Strich bedeutet, dass das Hotel die Angabe nicht veröffentlicht.",
+        "cols": [
+          "Hotel",
+          "Verpflegung",
+          "Geöffnet",
+          "Kinder",
+          "Nur Erwachsene"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Nur All inclusive",
+            "—",
+            "Clubs von 6 Monaten bis 18",
+            "Nein"
+          ],
+          "mare-ayia-napa": [
+            "Nur All inclusive",
+            "Ende März bis Ende Oktober",
+            "Kids Club 3–12",
+            "Nein"
+          ],
+          "napa-plaza": [
+            "All inclusive oder Abendessenpaket",
+            "—",
+            "—",
+            "Ja"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive oder andere",
+            "Ab 24. März 2027",
+            "Kids Club 4–12",
+            "Nein"
+          ],
+          "nalu-latchi": [
+            "Nur Ultra All inclusive",
+            "April bis Oktober",
+            "Kids- und Jugendclub",
+            "Nein"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive April–Oktober",
+            "Ganzjährig",
+            "Kids Club 3–12",
+            "Nein"
+          ],
+          "olympic-lagoon-paphos": [
+            "Nur All inclusive",
+            "Ganzjährig",
+            "Clubs von 6 Monaten bis 18",
+            "Nein"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Nur All inclusive",
+            "—",
+            "Clubs 3–16, Wasserpark",
+            "Nein"
+          ],
+          "louis-phaethon-beach": [
+            "Nur All inclusive",
+            "Ganzjährig",
+            "Miniclub 3–12, Wasserpark",
+            "Nein"
+          ],
+          "st-george-paphos": [
+            "Nur All inclusive",
+            "Im Winter offen",
+            "—",
+            "Ab 16"
+          ],
+          "azia": [
+            "All inclusive oder andere",
+            "—",
+            "Clubs von 6 Monaten bis 18",
+            "Nein"
+          ],
+          "grand-resort-limassol": [
+            "Ultra All inclusive oder andere",
+            "Im Winter offen",
+            "Kids Club und Teen-Treff",
+            "Nein"
+          ],
+          "st-raphael": [
+            "All inclusive oder andere",
+            "Ganzjährig",
+            "Zwei Kids Clubs",
+            "Nein"
+          ],
+          "golden-bay": [
+            "All inclusive oder andere",
+            "Ganzjährig",
+            "Kids Club 3–12, Mai–Oktober",
+            "Nein"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Weitere Hotels mit All inclusive",
+          "p": [
+            "Auch diese Hotels verkaufen All inclusive auf ihren eigenen Websites. Jedes hat eine eigene Seite dazu, was enthalten ist."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Gegend auf Zypern hat die meisten All-inclusive-Hotels?",
+          "a": "Ayia Napa und Protaras im Osten, dann Paphos im Westen. Limassol und Larnaka haben nur wenige, Nikosia und das Troodos-Gebirge keine."
+        },
+        {
+          "q": "Sind All-inclusive-Hotels auf Zypern im Winter geöffnet?",
+          "a": "Manche. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael und Golden Bay bleiben ganzjährig geöffnet. Viele in Ayia Napa und Protaras und das NALU in Latchi schließen von November bis März. Wasserparks und Poolbars sind im Winter auch dort geschlossen, wo das Hotel geöffnet bleibt."
+        },
+        {
+          "q": "Sind Getränke den ganzen Tag inbegriffen?",
+          "a": "Meist von etwa 10:00 Uhr bis Mitternacht, und nur lokale Marken. Premiumspirituosen, Flaschenwein, frisch gepresster Saft und Zimmerservice kosten extra, außer das Angebot heißt Premium, Luxury oder Ultra."
+        },
+        {
+          "q": "Gibt es All-inclusive-Hotels nur für Erwachsene?",
+          "a": "Ja: Das St. George bei Paphos nimmt Gäste ab 16 auf, und Napa Plaza in Ayia Napa, Atlantica Golden Beach in Paphos und Atlantica Bay in Limassol sind nur für Erwachsene."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "הכל כלול",
+      "h1": "מלונות הכל כלול בקפריסין",
+      "seoTitle": "מלונות הכל כלול בקפריסין: מה כלול, לפי אזור",
+      "desc": "מלונות הכל כלול בקפריסין, מאיה נאפה ועד פאפוס ולימסול: מה התוכנית מכסה, אילו נסגרים בחורף ואילו מיועדים למבוגרים בלבד.",
+      "kicker": "איפה למצוא אותם, מה התוכנית מכסה ואילו נשארים פתוחים בחורף",
+      "lead": "רוב מלונות ההכל כלול בקפריסין נמצאים בשתי רצועות חוף: איה נאפה ופרוטרס במזרח, ופאפוס עם קורל ביי במערב. בלימסול ובלרנקה יש מעטים, בעיקר מלונות חוף גדולים שמוכרים גם לינה וארוחת בוקר. בדקנו באתר של כל מלון את בסיסי האירוח שלו, ורשמנו רק את אלה שמוכרים הכל כלול בעצמם, ולא רק דרך סוכנויות נופש.",
+      "facts": [
+        {
+          "k": "הכל כלול בלבד",
+          "v": "Olympic Lagoon באיה נאפה ובפאפוס, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "פתוחים כל השנה",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "סגורים בחורף",
+          "v": "NALU Latchi ו־Mare Ayia Napa מנובמבר עד מרץ; Cavo Maris עד 24 במרץ 2027"
+        },
+        {
+          "k": "למבוגרים בלבד",
+          "v": "St. George (מגיל 16), Napa Plaza, Atlantica Golden Beach ו־Atlantica Bay"
+        },
+        {
+          "k": "פארקי מים",
+          "v": "ל־Laura Beach & Splash ול־Louis Phaethon יש פארקים משלהם; ל־NALU יש פארק צף בים"
+        },
+        {
+          "k": "רק בקיץ",
+          "v": "Coral Beach מוכר הכל כלול מאפריל עד אוקטובר"
+        }
+      ],
+      "body": [
+        {
+          "h": "איפה נמצאים מלונות ההכל כלול",
+          "p": [
+            "באיה נאפה ובפרוטרס יש הכי הרבה: ריזורטים גדולים למשפחות מאחורי חופים חוליים, ורבים מהם סגורים מנובמבר עד מרץ. הריכוז השני נמצא בפאפוס, לאורך קו החוף מירוסקיפו דרך קאטו פאפוס ועד חלורקה, ושם יותר מלונות נשארים פתוחים בחורף.",
+            "בלימסול יש מעטים. מלונות החוף הגדולים שלה ממזרח לעיר, כמו St Raphael ו־GrandResort, מוכרים הכל כלול לצד לינה וארוחת בוקר וחצי פנסיון. בלרנקה מצאנו רק את Golden Bay על כביש דקליה. בניקוסיה ובכפרי טרודוס אין אף אחד: המלונות שם מוכרים חדרים עם ארוחת בוקר."
+          ]
+        },
+        {
+          "h": "מה התוכנית כוללת בדרך כלל",
+          "p": [
+            "ארוחות בוקר, צהריים וערב בבופה, חטיפים בין הארוחות, גלידה, משקאות קלים, בירה מקומית, יין ומשקאות חריפים. המשקאות מוגשים בדרך כלל מ־10:00 עד חצות; אחרי כן משלמים. במלונות רבים ארוחות הערב במסעדות אלה קארט ניתנות במכסה, למשל אחת בשבוע או שתיים לשהות, בהזמנה יום מראש.",
+            "מה שעולה בדרך כלל בנפרד: משקאות פרימיום או מיובאים ויין בבקבוקים, מיץ טרי, שירות חדרים, הספא וחלק ממסעדות האלה קארט. שמות התוכניות משתנים: „Premium”, „Luxury” ו„Ultra” הכל כלול פירושם לרוב משקאות ממותגים ויותר ארוחות ערב אלה קארט. כדאי לבדוק את עמוד ההכל כלול או את החוברת של המלון עצמו; אנחנו מקשרים אליהם בעמוד של כל מלון."
+          ]
+        },
+        {
+          "h": "משפחות, מבוגרים וחורף",
+          "ul": [
+            "משפחות: בריזורטים של Olympic Lagoon יש מועדוני ילדים חינם לגילי 3 עד 12, מועדוני נוער ומגלשות; ב־Laura Beach & Splash וב־Louis Phaethon יש פארקי מים שפתוחים מהאביב עד אוקטובר.",
+            "מבוגרים: St. George בחלורקה מקבל אורחים מגיל 16; Napa Plaza, Atlantica Golden Beach ו־Atlantica Bay מקבלים מבוגרים בלבד.",
+            "חורף: פארקי המים, ברי הבריכה וחלק מהמסעדות סגורים מנובמבר עד אפריל גם במלונות שנשארים פתוחים. שאלו מה פועל בתאריכים שלכם.",
+            "Coral Beach מוכר הכל כלול רק מאפריל עד אוקטובר; בחורף יש חצי פנסיון או פנסיון מלא."
+          ]
+        }
+      ],
+      "itemsH": "ארבעה־עשר מלונות הכל כלול, ממזרח למערב",
+      "itemsP": "מאיה נאפה ופרוטרס ללאצ'י, ואז פאפוס, לימסול ולרנקה.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "איה נאפה, מאחורי חוף Landa. הכל כלול לכל האורחים",
+          "p": [
+            "ריזורט משפחתי גדול עם שבע בריכות לגונה, נהר זורם ומגלשות על ספינת פיראטים בבריכת הילדים. מועדון הילדים לגילי 3 עד 12 בחינם, ויש גם פעוטון ומועדון נוער.",
+            "ארוחות הערב במסעדות הנושא ניתנות במכסה שגדלה עם אורך השהות."
+          ],
+          "chips": [
+            "משפחות",
+            "מגלשות",
+            "חוף חולי"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "בין איה נאפה לכף גרקו. הכל כלול לכל האורחים",
+          "p": [
+            "ריזורט משפחתי על חוף חולי, עם חדרים עם גישה ישירה לבריכה, פארק התזה ומועדון ילדים לגילי 3 עד 12. התוכנית מכסה כמה מסעדות; על שתיים מהן, אסייתית ומסעדת סטייקים, משלמים בנפרד.",
+            "פתוח מסוף מרץ עד סוף אוקטובר."
+          ],
+          "chips": [
+            "משפחות",
+            "בקיץ בלבד"
+          ]
+        },
+        "napa-plaza": {
+          "k": "מרכז איה נאפה. למבוגרים בלבד",
+          "p": [
+            "מלון למבוגרים בלבד, בהליכה קצרה מהחוף, עם בריכה בחצר וספא. תוכנית ההכל כלול כוללת משקאות חריפים ממותגים וארוחת ערב אלה קארט בשבוע בכל אחת משלוש המסעדות שלו.",
+            "המלון מוכר גם חבילת ארוחות ערב לאורחים שמעדיפים לאכול בעיר."
+          ],
+          "chips": [
+            "למבוגרים בלבד",
+            "מרכז העיר"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "הקצה הדרומי של פרוטרס. הכל כלול או בסיסים אחרים",
+          "p": [
+            "מלון חוף על חוף חולי עם דגל כחול, עם מועדון ילדים לגילי 4 עד 12. הבריכות החיצוניות מחוממות מאמצע אוקטובר עד סוף מאי.",
+            "סגור בחורף הזה; נפתח שוב ב־24 במרץ 2027."
+          ],
+          "chips": [
+            "חוף חולי",
+            "משפחות",
+            "סגור בחורף"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "לאצ'י, על החוף. אולטרה הכל כלול לכל האורחים",
+          "p": [
+            "נפתח ביוני 2026, עם 240 סוויטות, מועדון ילדים ומועדון נוער, ופארק מים צף מול החוף. ארוחת ערב בשתי מסעדות אלה קארט כלולה בתוכנית.",
+            "פתוח מאפריל עד סוף אוקטובר."
+          ],
+          "chips": [
+            "חדש",
+            "משפחות",
+            "בקיץ בלבד"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "קורל ביי, על חוף חולי משלו. הכל כלול מאפריל עד אוקטובר",
+          "p": [
+            "ריזורט גדול עם חוף חולי באורך 300 מטר, בריכת לגונה ושתי מגלשות בהשגחה בבריכת הפעילות. התוכנית מכסה 9 יינות בבקבוקים ומשקאות חריפים רגילים.",
+            "בחורף המלון נשאר פתוח, אבל רק בחצי פנסיון או בפנסיון מלא."
+          ],
+          "chips": [
+            "חוף חולי",
+            "מגלשות",
+            "אפריל–אוקטובר"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "קאטו פאפוס, על חוף Pachyammos. הכל כלול לכל האורחים",
+          "p": [
+            "חמש בריכות לגונה עם מגלשות, בריכה למבוגרים בלבד ובריכה מקורה מחוממת מנובמבר עד אפריל. מועדונים חינם לילדים מגיל 6 חודשים עד 18.",
+            "פתוח כל השנה; ברי הבריכה ושתי מסעדות אלה קארט פועלים מאפריל עד אוקטובר."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "משפחות",
+            "חוף חולי"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "חלורקה, צפונית לפאפוס. הכל כלול לכל האורחים",
+          "p": [
+            "ריזורט משפחתי על קו החוף עם פארק המים Splash: מגלשות ובריכת גלים, כלולים בתוכנית מאפריל עד אוקטובר. מועדון ילדים לגילי 3 עד 12 ומועדון נוער עד גיל 16.",
+            "המשקאות המקומיים ללא הגבלה; מסעדה אחת היא אלה קארט."
+          ],
+          "chips": [
+            "פארק מים",
+            "משפחות"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "ירוסקיפו, מזרחית לפאפוס. הכל כלול לכל האורחים",
+          "p": [
+            "מלון משפחתי עם 422 חדרים ופארק מים משלו, הפתוח ממאי עד אוקטובר, ומיני קלאב שפועל כל השנה. משקאות מקומיים מוגשים מ־10:00 עד חצות.",
+            "בקיץ נפתחת לארוחות ערב מסעדה אסייתית."
+          ],
+          "chips": [
+            "פארק מים",
+            "פתוח כל השנה",
+            "משפחות"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "חוף חלורקה, צפונית לפאפוס. מגיל 16, הכל כלול",
+          "p": [
+            "כל שהות היא בתוכנית dine-around עם שתי מסעדות בופה וארבע מסעדות אלה קארט, שכל אחת מהן אפשר להזמין פעם בשבוע. משקאות חריפים ממותגים וקוקטיילים מוגשים בשבעת הברים.",
+            "הבריכה המקורה מחוממת מנובמבר עד מרץ, והמלון נשאר פתוח בחורף."
+          ],
+          "chips": [
+            "מגיל 16",
+            "פתוח בחורף"
+          ]
+        },
+        "azia": {
+          "k": "קו החוף של חלורקה. הכל כלול או בסיסים אחרים",
+          "p": [
+            "ריזורט גדול עם בריכת לגונה בשטח 1,150 מ\"ר, בריכת אינפיניטי למבוגרים בלבד ומועדונים חינם לתינוקות, לילדים ולנוער. תוכנית הפרימיום כוללת משקאות ממותגים ושתי ארוחות ערב אלה קארט בשבוע.",
+            "מוכרים גם חצי פנסיון ולינה וארוחת בוקר."
+          ],
+          "chips": [
+            "משפחות",
+            "בריכת מבוגרים"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "פרקליסיה, מזרחית ללימסול. אולטרה הכל כלול או בסיסים אחרים",
+          "p": [
+            "מלון חוף על חוף חולי פרטי, עם 22 סוויטות עם גישה ישירה לבריכה, בריכת ילדים עם מגלשה ובריכה מקורה מחוממת בחורף.",
+            "פתוח גם בחורף."
+          ],
+          "chips": [
+            "חוף חולי",
+            "פתוח בחורף"
+          ]
+        },
+        "st-raphael": {
+          "k": "פירגוס, מזרחית ללימסול, ליד מרינה משלו. הכל כלול או בסיסים אחרים",
+          "p": [
+            "חוף חולי ארוך, שתי בריכות חיצוניות ואחת מקורה, ושני מועדוני ילדים. המלון מוכר הכל כלול לצד חצי פנסיון ולינה וארוחת בוקר.",
+            "פתוח כל השנה; ברי החוף פועלים ממאי עד אוקטובר."
+          ],
+          "chips": [
+            "חוף חולי",
+            "פתוח כל השנה",
+            "משפחות"
+          ]
+        },
+        "golden-bay": {
+          "k": "כביש לרנקה–דקליה. הכל כלול או בסיסים אחרים",
+          "p": [
+            "מלון ההכל כלול היחיד שמצאנו בלרנקה: מלון חוף על חוף חולי רחב, עם בריכת לגונה ומגלשה. התוכנית חלה מ־14:00 ביום ההגעה עד הצהריים ביום העזיבה, והמשקאות מ־10:00 עד חצות.",
+            "פתוח כל השנה; מועדון הילדים פועל ממאי עד אוקטובר."
+          ],
+          "chips": [
+            "פתוח כל השנה",
+            "חוף חולי"
+          ]
+        }
+      },
+      "table": {
+        "h": "השוואה בין ארבעה־עשר המלונות",
+        "note": "נבדק בדצמבר 2026 באתרי המלונות עצמם. קו מפריד פירושו שהמלון לא מפרסם את המידע.",
+        "cols": [
+          "מלון",
+          "בסיס אירוח",
+          "פתוח",
+          "ילדים",
+          "למבוגרים בלבד"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "הכל כלול בלבד",
+            "—",
+            "מועדונים מגיל 6 חודשים עד 18",
+            "לא"
+          ],
+          "mare-ayia-napa": [
+            "הכל כלול בלבד",
+            "מסוף מרץ עד סוף אוקטובר",
+            "מועדון ילדים 3–12",
+            "לא"
+          ],
+          "napa-plaza": [
+            "הכל כלול או חבילת ארוחות ערב",
+            "—",
+            "—",
+            "כן"
+          ],
+          "cavo-maris-protaras": [
+            "הכל כלול או בסיסים אחרים",
+            "מ־24 במרץ 2027",
+            "מועדון ילדים 4–12",
+            "לא"
+          ],
+          "nalu-latchi": [
+            "אולטרה הכל כלול בלבד",
+            "אפריל עד אוקטובר",
+            "מועדוני ילדים ונוער",
+            "לא"
+          ],
+          "coral-beach-hotel": [
+            "הכל כלול אפריל–אוקטובר",
+            "כל השנה",
+            "מועדון ילדים 3–12",
+            "לא"
+          ],
+          "olympic-lagoon-paphos": [
+            "הכל כלול בלבד",
+            "כל השנה",
+            "מועדונים מגיל 6 חודשים עד 18",
+            "לא"
+          ],
+          "leonardo-laura-beach-splash": [
+            "הכל כלול בלבד",
+            "—",
+            "מועדונים 3–16, פארק מים",
+            "לא"
+          ],
+          "louis-phaethon-beach": [
+            "הכל כלול בלבד",
+            "כל השנה",
+            "מיני קלאב 3–12, פארק מים",
+            "לא"
+          ],
+          "st-george-paphos": [
+            "הכל כלול בלבד",
+            "פתוח בחורף",
+            "—",
+            "מגיל 16"
+          ],
+          "azia": [
+            "הכל כלול או בסיסים אחרים",
+            "—",
+            "מועדונים מגיל 6 חודשים עד 18",
+            "לא"
+          ],
+          "grand-resort-limassol": [
+            "אולטרה הכל כלול או בסיסים אחרים",
+            "פתוח בחורף",
+            "מועדון ילדים ומתחם נוער",
+            "לא"
+          ],
+          "st-raphael": [
+            "הכל כלול או בסיסים אחרים",
+            "כל השנה",
+            "שני מועדוני ילדים",
+            "לא"
+          ],
+          "golden-bay": [
+            "הכל כלול או בסיסים אחרים",
+            "כל השנה",
+            "מועדון ילדים 3–12, מאי–אוקטובר",
+            "לא"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "עוד מלונות עם הכל כלול",
+          "p": [
+            "גם המלונות האלה מוכרים הכל כלול באתרים שלהם. לכל אחד עמוד משלו עם פירוט של מה שהתוכנית מכסה."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "באיזה אזור בקפריסין יש הכי הרבה מלונות הכל כלול?",
+          "a": "איה נאפה ופרוטרס במזרח, ואחריהן פאפוס במערב. בלימסול ובלרנקה יש רק מעטים, ובניקוסיה ובהרי טרודוס אין בכלל."
+        },
+        {
+          "q": "מלונות ההכל כלול בקפריסין פתוחים בחורף?",
+          "a": "חלקם. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael ו־Golden Bay פתוחים כל השנה. רבים באיה נאפה ובפרוטרס, וגם NALU בלאצ'י, סגורים מנובמבר עד מרץ. פארקי המים וברי הבריכה סגורים בחורף גם כשהמלון עצמו פתוח."
+        },
+        {
+          "q": "המשקאות כלולים לאורך כל היום?",
+          "a": "בדרך כלל מ־10:00 בערך עד חצות, ורק מותגים מקומיים. משקאות פרימיום, יין בבקבוקים, מיץ טרי ושירות חדרים בתשלום נוסף, אלא אם בתוכנית כתוב premium, luxury או ultra."
+        },
+        {
+          "q": "יש מלונות הכל כלול למבוגרים בלבד?",
+          "a": "כן: St. George ליד פאפוס מקבל אורחים מגיל 16, ו־Napa Plaza באיה נאפה, Atlantica Golden Beach בפאפוס ו־Atlantica Bay בלימסול מיועדים למבוגרים בלבד."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "All inclusive",
+      "h1": "Hotele all inclusive na Cyprze",
+      "seoTitle": "Hotele all inclusive na Cyprze: co wliczone, gdzie są",
+      "desc": "Hotele all inclusive na Cyprze od Ayia Napy po Pafos i Limassol: co obejmuje ta opcja, które zamykają się na zimę, a które są dla dorosłych.",
+      "kicker": "Gdzie je znaleźć, co obejmuje all inclusive i które działają zimą",
+      "lead": "Większość hoteli all inclusive na Cyprze leży na dwóch odcinkach wybrzeża: w Ayia Napie i Protaras na wschodzie oraz w Pafos i Coral Bay na zachodzie. W Limassolu i Larnace jest ich kilka, głównie duże hotele plażowe, które sprzedają też nocleg ze śniadaniem. Sprawdziliśmy opcje wyżywienia na stronie każdego hotelu i wymieniliśmy tylko te, które same sprzedają all inclusive, a nie wyłącznie przez touroperatorów.",
+      "facts": [
+        {
+          "k": "Tylko all inclusive",
+          "v": "Olympic Lagoon w Ayia Napie i Pafos, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Otwarte cały rok",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Zamknięte zimą",
+          "v": "NALU Latchi i Mare Ayia Napa od listopada do marca; Cavo Maris do 24 marca 2027"
+        },
+        {
+          "k": "Tylko dla dorosłych",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach i Atlantica Bay"
+        },
+        {
+          "k": "Parki wodne",
+          "v": "Laura Beach & Splash i Louis Phaethon mają własne; NALU ma pływający na morzu"
+        },
+        {
+          "k": "Tylko latem",
+          "v": "Coral Beach sprzedaje all inclusive od kwietnia do października"
+        }
+      ],
+      "body": [
+        {
+          "h": "Gdzie są hotele all inclusive",
+          "p": [
+            "Najwięcej jest ich w Ayia Napie i Protaras: duże rodzinne resorty przy piaszczystych plażach, wiele z nich zamkniętych od listopada do marca. Druga grupa jest w Pafos, wzdłuż nabrzeża od Geroskipou przez Kato Pafos po Chlorakas, i więcej z nich działa zimą.",
+            "W Limassolu jest ich niewiele. Duże hotele plażowe na wschód od miasta, takie jak St Raphael i GrandResort, sprzedają all inclusive obok śniadań i HB. W Larnace znaleźliśmy tylko Golden Bay przy drodze do Dhekelii. W Nikozji i wioskach Troodos nie ma żadnego: tamtejsze hotele sprzedają pokoje ze śniadaniem."
+          ]
+        },
+        {
+          "h": "Co zwykle obejmuje all inclusive",
+          "p": [
+            "Śniadanie, obiad i kolację w formie bufetu, przekąski między posiłkami, lody, napoje bezalkoholowe, lokalne piwo, wino i mocne alkohole. Napoje są zwykle wydawane od 10:00 do północy; później się płaci. Wiele hoteli przyznaje kolacje w swoich restauracjach à la carte w ramach puli, na przykład jedną w tygodniu lub dwie na pobyt, z rezerwacją z jednodniowym wyprzedzeniem.",
+            "Zwykle płatne dodatkowo są: alkohole premium lub importowane i wino butelkowane, świeże soki, obsługa pokojowa, spa i część restauracji à la carte. Nazwy opcji się różnią: „Premium”, „Luxury” i „Ultra” all inclusive oznaczają najczęściej markowe napoje i więcej kolacji à la carte. Sprawdź stronę lub broszurę all inclusive danego hotelu; link jest na stronie każdego hotelu."
+          ]
+        },
+        {
+          "h": "Rodziny, dorośli i zima",
+          "ul": [
+            "Rodziny: resorty Olympic Lagoon mają bezpłatne kluby dla dzieci od 3 do 12 lat, kluby dla nastolatków i zjeżdżalnie; Laura Beach & Splash i Louis Phaethon mają parki wodne czynne od wiosny do października.",
+            "Dorośli: St. George w Chlorakas przyjmuje gości od 16 lat; Napa Plaza, Atlantica Golden Beach i Atlantica Bay tylko dorosłych.",
+            "Zima: parki wodne, bary przy basenie i część restauracji są zamknięte od listopada do kwietnia nawet w hotelach, które działają. Zapytaj, co będzie czynne w twoim terminie.",
+            "Coral Beach sprzedaje all inclusive tylko od kwietnia do października; zimą jest HB lub pełne wyżywienie."
+          ]
+        }
+      ],
+      "itemsH": "Czternaście hoteli all inclusive, od wschodu na zachód",
+      "itemsP": "Od Ayia Napy i Protaras po Latchi, potem Pafos, Limassol i Larnaka.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, za plażą Landa. All inclusive dla każdego gościa",
+          "p": [
+            "Duży rodzinny resort z siedmioma basenami w stylu laguny, leniwą rzeką i zjeżdżalniami na statku pirackim w basenie dla dzieci. Klub dla dzieci od 3 do 12 lat jest bezpłatny, jest też żłobek i klub dla nastolatków.",
+            "Kolacje w restauracjach tematycznych przysługują w ramach puli, która rośnie wraz z długością pobytu."
+          ],
+          "chips": [
+            "Dla rodzin",
+            "Zjeżdżalnie",
+            "Piaszczysta plaża"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Między Ayia Napą a przylądkiem Greco. All inclusive dla każdego gościa",
+          "p": [
+            "Rodzinny resort przy piaszczystej plaży z pokojami z wyjściem do basenu, wodnym placem zabaw i klubem dla dzieci od 3 do 12 lat. All inclusive obejmuje kilka restauracji; dwie z nich, azjatycka i steakhouse, są płatne osobno.",
+            "Działa od końca marca do końca października."
+          ],
+          "chips": [
+            "Dla rodzin",
+            "Tylko latem"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Centrum Ayia Napy. Tylko dla dorosłych",
+          "p": [
+            "Hotel tylko dla dorosłych o krótki spacer od plaży, z basenem na dziedzińcu i spa. All inclusive obejmuje markowe alkohole i jedną kolację à la carte w tygodniu w każdej z trzech restauracji.",
+            "Hotel sprzedaje też pakiet kolacyjny dla gości, którzy wolą jadać na mieście."
+          ],
+          "chips": [
+            "Tylko dla dorosłych",
+            "Centrum miasta"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Południowy skraj Protaras. All inclusive lub inne opcje",
+          "p": [
+            "Hotel przy piaszczystej plaży z Błękitną Flagą, z klubem dla dzieci od 4 do 12 lat. Jego baseny odkryte są podgrzewane od połowy października do końca maja.",
+            "Tej zimy jest zamknięty; otwiera się ponownie 24 marca 2027."
+          ],
+          "chips": [
+            "Piaszczysta plaża",
+            "Dla rodzin",
+            "Zamknięte zimą"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, przy plaży. Ultra all inclusive dla każdego gościa",
+          "p": [
+            "Otwarty w czerwcu 2026, z 240 apartamentami, klubem dla dzieci i klubem młodzieżowym oraz pływającym parkiem wodnym przy plaży. Kolacje w dwóch restauracjach à la carte są częścią all inclusive.",
+            "Działa od kwietnia do końca października."
+          ],
+          "chips": [
+            "Nowość",
+            "Dla rodzin",
+            "Tylko latem"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, przy własnej piaszczystej plaży. All inclusive od kwietnia do października",
+          "p": [
+            "Duży resort z 300-metrową piaszczystą plażą, basenem w stylu laguny i dwiema nadzorowanymi zjeżdżalniami w basenie rekreacyjnym. All inclusive obejmuje 9 win butelkowanych i standardowe alkohole.",
+            "Zimą hotel jest otwarty, ale tylko z HB lub pełnym wyżywieniem."
+          ],
+          "chips": [
+            "Piaszczysta plaża",
+            "Zjeżdżalnie",
+            "Kwiecień–październik"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Pafos, przy plaży Pachyammos. All inclusive dla każdego gościa",
+          "p": [
+            "Pięć basenów w stylu laguny ze zjeżdżalniami, basen dla dorosłych i basen kryty podgrzewany od listopada do kwietnia. Bezpłatne kluby dla dzieci od 6 miesięcy do 18 lat.",
+            "Otwarty cały rok; bary przy basenie i dwie restauracje à la carte działają od kwietnia do października."
+          ],
+          "chips": [
+            "Cały rok",
+            "Dla rodzin",
+            "Piaszczysta plaża"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, na północ od Pafos. All inclusive dla każdego gościa",
+          "p": [
+            "Rodzinny resort na nabrzeżu z parkiem wodnym Splash: zjeżdżalnie i basen z falami, wliczone od kwietnia do października. Klub dla dzieci od 3 do 12 lat i klub dla nastolatków do 16 lat.",
+            "Lokalne napoje są bez ograniczeń; jedna restauracja jest à la carte."
+          ],
+          "chips": [
+            "Park wodny",
+            "Dla rodzin"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, na wschód od Pafos. All inclusive dla każdego gościa",
+          "p": [
+            "Rodzinny hotel z 422 pokojami i własnym parkiem wodnym, czynnym od maja do października, oraz miniklubem działającym cały rok. Lokalne napoje są wydawane od 10:00 do północy.",
+            "Latem na kolację otwiera się restauracja azjatycka."
+          ],
+          "chips": [
+            "Park wodny",
+            "Cały rok",
+            "Dla rodzin"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Plaża w Chlorakas, na północ od Pafos. Od 16 lat, all inclusive",
+          "p": [
+            "Każdy pobyt jest w programie dine-around z dwiema restauracjami bufetowymi i czterema à la carte, z których każdą można zarezerwować raz w tygodniu. W siedmiu barach podawane są markowe alkohole i koktajle.",
+            "Basen kryty jest podgrzewany od listopada do marca, a hotel działa zimą."
+          ],
+          "chips": [
+            "16+",
+            "Otwarty zimą"
+          ]
+        },
+        "azia": {
+          "k": "Nabrzeże w Chlorakas. All inclusive lub inne opcje",
+          "p": [
+            "Duży resort z basenem w stylu laguny o powierzchni 1150 m², basenem infinity dla dorosłych i bezpłatnymi klubami dla niemowląt, dzieci i nastolatków. Opcja premium obejmuje markowe napoje i dwie kolacje à la carte w tygodniu.",
+            "Sprzedawane są też HB i nocleg ze śniadaniem."
+          ],
+          "chips": [
+            "Dla rodzin",
+            "Basen dla dorosłych"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, na wschód od Limassolu. Ultra all inclusive lub inne opcje",
+          "p": [
+            "Hotel przy prywatnej piaszczystej plaży, z 22 apartamentami z wyjściem do basenu, basenem dla dzieci ze zjeżdżalnią i basenem krytym podgrzewanym zimą.",
+            "Otwarty także zimą."
+          ],
+          "chips": [
+            "Piaszczysta plaża",
+            "Otwarty zimą"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, na wschód od Limassolu, obok własnej mariny. All inclusive lub inne opcje",
+          "p": [
+            "Długa piaszczysta plaża, dwa baseny odkryte i jeden kryty oraz dwa kluby dla dzieci. Hotel sprzedaje all inclusive obok HB i noclegu ze śniadaniem.",
+            "Otwarty cały rok; bary plażowe działają od maja do października."
+          ],
+          "chips": [
+            "Piaszczysta plaża",
+            "Cały rok",
+            "Dla rodzin"
+          ]
+        },
+        "golden-bay": {
+          "k": "Droga Larnaka–Dhekelia. All inclusive lub inne opcje",
+          "p": [
+            "Jedyny hotel all inclusive, jaki znaleźliśmy w Larnace: przy szerokiej piaszczystej plaży, z basenem w stylu laguny i zjeżdżalnią. All inclusive trwa od 14:00 w dniu przyjazdu do południa w dniu wyjazdu, a napoje od 10:00 do północy.",
+            "Otwarty cały rok; klub dla dzieci działa od maja do października."
+          ],
+          "chips": [
+            "Cały rok",
+            "Piaszczysta plaża"
+          ]
+        }
+      },
+      "table": {
+        "h": "Porównanie czternastu hoteli",
+        "note": "Sprawdzone w grudniu 2026 na stronach hoteli. Kreska oznacza, że hotel tego nie podaje.",
+        "cols": [
+          "Hotel",
+          "Wyżywienie",
+          "Otwarte",
+          "Dzieci",
+          "Tylko dla dorosłych"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Tylko all inclusive",
+            "—",
+            "Kluby od 6 miesięcy do 18 lat",
+            "Nie"
+          ],
+          "mare-ayia-napa": [
+            "Tylko all inclusive",
+            "Od końca marca do końca października",
+            "Klub dla dzieci 3–12",
+            "Nie"
+          ],
+          "napa-plaza": [
+            "All inclusive lub pakiet kolacyjny",
+            "—",
+            "—",
+            "Tak"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive lub inne opcje",
+            "Od 24 marca 2027",
+            "Klub dla dzieci 4–12",
+            "Nie"
+          ],
+          "nalu-latchi": [
+            "Tylko ultra all inclusive",
+            "Od kwietnia do października",
+            "Kluby dziecięcy i młodzieżowy",
+            "Nie"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive IV–X",
+            "Cały rok",
+            "Klub dla dzieci 3–12",
+            "Nie"
+          ],
+          "olympic-lagoon-paphos": [
+            "Tylko all inclusive",
+            "Cały rok",
+            "Kluby od 6 miesięcy do 18 lat",
+            "Nie"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Tylko all inclusive",
+            "—",
+            "Kluby 3–16, park wodny",
+            "Nie"
+          ],
+          "louis-phaethon-beach": [
+            "Tylko all inclusive",
+            "Cały rok",
+            "Miniklub 3–12, park wodny",
+            "Nie"
+          ],
+          "st-george-paphos": [
+            "Tylko all inclusive",
+            "Otwarty zimą",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "All inclusive lub inne opcje",
+            "—",
+            "Kluby od 6 miesięcy do 18 lat",
+            "Nie"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive lub inne opcje",
+            "Otwarty zimą",
+            "Klub dla dzieci i strefa nastolatków",
+            "Nie"
+          ],
+          "st-raphael": [
+            "All inclusive lub inne opcje",
+            "Cały rok",
+            "Dwa kluby dla dzieci",
+            "Nie"
+          ],
+          "golden-bay": [
+            "All inclusive lub inne opcje",
+            "Cały rok",
+            "Klub dla dzieci 3–12, V–X",
+            "Nie"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Więcej hoteli z all inclusive",
+          "p": [
+            "Te hotele też sprzedają all inclusive na własnych stronach. Każdy ma osobną stronę z opisem, co obejmuje ta opcja."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "W którym regionie Cypru jest najwięcej hoteli all inclusive?",
+          "a": "W Ayia Napie i Protaras na wschodzie, potem w Pafos na zachodzie. W Limassolu i Larnace jest ich tylko kilka, a w Nikozji i górach Troodos nie ma żadnego."
+        },
+        {
+          "q": "Czy hotele all inclusive na Cyprze działają zimą?",
+          "a": "Niektóre tak. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael i Golden Bay są otwarte cały rok. Wiele hoteli w Ayia Napie i Protaras, a także NALU w Latchi, zamyka się od listopada do marca. Parki wodne i bary przy basenie są zimą zamknięte nawet tam, gdzie hotel działa."
+        },
+        {
+          "q": "Czy napoje są wliczone przez cały dzień?",
+          "a": "Zwykle od około 10:00 do północy i tylko marki lokalne. Alkohole premium, wino butelkowane, świeże soki i obsługa pokojowa są płatne dodatkowo, chyba że opcja nazywa się premium, luxury lub ultra."
+        },
+        {
+          "q": "Czy są hotele all inclusive tylko dla dorosłych?",
+          "a": "Tak: St. George koło Pafos przyjmuje gości od 16 lat, a Napa Plaza w Ayia Napie, Atlantica Golden Beach w Pafos i Atlantica Bay w Limassolu są tylko dla dorosłych."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "All inclusive",
+      "h1": "All inclusive-hotell på Cypern",
+      "seoTitle": "All inclusive-hotell på Cypern: vad ingår, per område",
+      "desc": "All inclusive-hotell på Cypern från Ayia Napa till Pafos och Limassol: vad paketet omfattar, vilka som stänger på vintern, vilka som är för vuxna.",
+      "kicker": "Var de finns, vad paketet omfattar och vilka som har öppet på vintern",
+      "lead": "De flesta all inclusive-hotellen på Cypern ligger längs två kuststräckor: Ayia Napa och Protaras i öster, och Pafos med Coral Bay i väster. Limassol och Larnaca har några få, mest stora strandhotell som även säljer rum med frukost. Vi kontrollerade varje hotells egen webbplats för måltidspaketen och tog bara med dem som själva säljer all inclusive, inte bara via researrangörer.",
+      "facts": [
+        {
+          "k": "Endast all inclusive",
+          "v": "Olympic Lagoon i Ayia Napa och Pafos, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Öppet året om",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Stängt på vintern",
+          "v": "NALU Latchi och Mare Ayia Napa från november till mars; Cavo Maris till 24 mars 2027"
+        },
+        {
+          "k": "Endast vuxna",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach och Atlantica Bay"
+        },
+        {
+          "k": "Vattenparker",
+          "v": "Laura Beach & Splash och Louis Phaethon har egna; NALU har en flytande till havs"
+        },
+        {
+          "k": "Endast på sommaren",
+          "v": "Coral Beach säljer all inclusive från april till oktober"
+        }
+      ],
+      "body": [
+        {
+          "h": "Var all inclusive-hotellen ligger",
+          "p": [
+            "Ayia Napa och Protaras har flest: stora familjeresorter bakom sandstränder, varav många är stängda från november till mars. Pafos har den andra gruppen, längs havet från Geroskipou genom Kato Pafos till Chlorakas, och fler av dem har öppet på vintern.",
+            "Limassol har få. Dess stora strandhotell öster om staden, som St Raphael och GrandResort, säljer all inclusive vid sidan av frukost och halvpension. I Larnaca hittade vi bara Golden Bay vid Dhekelia-vägen. Nicosia och byarna i Troodos har inga: deras hotell säljer rum med frukost."
+          ]
+        },
+        {
+          "h": "Vad paketet brukar omfatta",
+          "p": [
+            "Frukost-, lunch- och middagsbuffé, snacks mellan måltiderna, glass, läskedrycker, lokal öl, vin och sprit. Drycker serveras oftast från 10:00 till midnatt; därefter betalar man. Många hotell ger middagarna på sina à la carte-restauranger som en tilldelning, till exempel en i veckan eller två per vistelse, bokad en dag i förväg.",
+            "Det som brukar kosta extra: premiumsprit eller importerad sprit och vin på flaska, färskpressad juice, rumsservice, spaet och vissa à la carte-restauranger. Paketnamnen varierar: ”Premium”, ”Luxury” och ”Ultra” all inclusive betyder oftast märkesdrycker och fler à la carte-middagar. Läs hotellets egen sida eller broschyr om all inclusive; vi länkar till den på varje hotells sida."
+          ]
+        },
+        {
+          "h": "Familjer, vuxna och vinter",
+          "ul": [
+            "Familjer: Olympic Lagoon-resorterna har gratis barnklubbar för 3 till 12 år, tonårsklubbar och rutschbanor; Laura Beach & Splash och Louis Phaethon har vattenparker öppna från våren till oktober.",
+            "Vuxna: St. George i Chlorakas tar emot gäster från 16 år; Napa Plaza, Atlantica Golden Beach och Atlantica Bay tar endast emot vuxna.",
+            "Vinter: vattenparker, poolbarer och vissa restauranger stänger från november till april även på hotell som håller öppet. Fråga vad som är igång på dina datum.",
+            "Coral Beach säljer all inclusive bara från april till oktober; på vintern gäller halvpension eller helpension."
+          ]
+        }
+      ],
+      "itemsH": "Fjorton all inclusive-hotell, från öst till väst",
+      "itemsP": "Från Ayia Napa och Protaras till Latchi, sedan Pafos, Limassol och Larnaca.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, bakom Landa Beach. All inclusive för alla gäster",
+          "p": [
+            "En stor familjeresort med sju lagunpooler, en lazy river och rutschbanor på ett piratskepp i barnpoolen. Barnklubben för 3 till 12 år är gratis, och det finns småbarnspassning och en tonårsklubb.",
+            "Middagarna på temarestaurangerna ges som en tilldelning som växer med vistelsens längd."
+          ],
+          "chips": [
+            "Familjer",
+            "Rutschbanor",
+            "Sandstrand"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Mellan Ayia Napa och Kap Greco. All inclusive för alla gäster",
+          "p": [
+            "En familjeresort vid en sandstrand med rum med direkt poolutgång, en vattenlekpark och barnklubb för 3 till 12 år. Paketet gäller på flera restauranger; två av dem, en asiatisk och ett stekhus, betalas separat.",
+            "Öppet från slutet av mars till slutet av oktober."
+          ],
+          "chips": [
+            "Familjer",
+            "Endast sommar"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Ayia Napas centrum. Endast vuxna",
+          "p": [
+            "Ett hotell för endast vuxna på kort gångavstånd från stranden, med en pool på innergården och spa. All inclusive-paketet omfattar märkessprit och en à la carte-middag i veckan på var och en av de tre restaurangerna.",
+            "Det säljer även ett middagspaket för gäster som hellre vill äta ute i staden."
+          ],
+          "chips": [
+            "Endast vuxna",
+            "Centrum"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Protaras södra utkant. All inclusive eller andra paket",
+          "p": [
+            "Ett strandhotell vid en sandstrand med Blå flagg och barnklubb för 4 till 12 år. Utomhuspoolerna är uppvärmda från mitten av oktober till slutet av maj.",
+            "Stängt i vinter; öppnar igen den 24 mars 2027."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Familjer",
+            "Stängt på vintern"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, vid stranden. Ultra all inclusive för alla gäster",
+          "p": [
+            "Öppnade i juni 2026, med 240 sviter, en barnklubb och en ungdomsklubb samt en flytande vattenpark utanför stranden. Middag på två à la carte-restauranger ingår i paketet.",
+            "Öppet från april till slutet av oktober."
+          ],
+          "chips": [
+            "Nytt",
+            "Familjer",
+            "Endast sommar"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, vid egen sandstrand. All inclusive från april till oktober",
+          "p": [
+            "En stor resort med en 300 m lång sandstrand, en lagunpool och två övervakade rutschbanor i aktivitetspoolen. Paketet omfattar 9 flaskviner och vanliga spritsorter.",
+            "På vintern har hotellet öppet, men bara med halvpension eller helpension."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Rutschbanor",
+            "April–oktober"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Pafos, vid stranden Pachyammos. All inclusive för alla gäster",
+          "p": [
+            "Fem lagunpooler med rutschbanor, en pool för endast vuxna och en inomhuspool uppvärmd från november till april. Gratis klubbar för barn från 6 månader till 18 år.",
+            "Öppet året om; poolbarerna och två à la carte-restauranger har öppet från april till oktober."
+          ],
+          "chips": [
+            "Öppet året om",
+            "Familjer",
+            "Sandstrand"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, norr om Pafos. All inclusive för alla gäster",
+          "p": [
+            "En familjeresort vid havet med vattenparken Splash: rutschbanor och en vågpool, som ingår i paketet från april till oktober. Barnklubb för 3 till 12 år och tonårsklubb upp till 16.",
+            "Lokala drycker är obegränsade; en restaurang är à la carte."
+          ],
+          "chips": [
+            "Vattenpark",
+            "Familjer"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, öster om Pafos. All inclusive för alla gäster",
+          "p": [
+            "Ett familjehotell med 422 rum och egen vattenpark, öppen från maj till oktober, och en miniklubb som är igång hela året. Lokala drycker serveras från 10:00 till midnatt.",
+            "En asiatisk restaurang har öppet för middag på sommaren."
+          ],
+          "chips": [
+            "Vattenpark",
+            "Öppet året om",
+            "Familjer"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Stranden i Chlorakas, norr om Pafos. Vuxna 16+, all inclusive",
+          "p": [
+            "Alla vistelser har ett dine-around-paket med två bufférestauranger och fyra à la carte-restauranger, som var och en kan bokas en gång i veckan. Märkessprit och cocktails serveras i de sju barerna.",
+            "Inomhuspoolen är uppvärmd från november till mars, och hotellet har öppet på vintern."
+          ],
+          "chips": [
+            "16+",
+            "Öppet på vintern"
+          ]
+        },
+        "azia": {
+          "k": "Havsfronten i Chlorakas. All inclusive eller andra paket",
+          "p": [
+            "En stor resort med en lagunpool på 1 150 m², en infinitypool för endast vuxna och gratis klubbar för småbarn, barn och tonåringar. Premiumpaketet omfattar märkesdrycker och två à la carte-middagar i veckan.",
+            "Halvpension och frukost säljs också."
+          ],
+          "chips": [
+            "Familjer",
+            "Vuxenpool"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, öster om Limassol. Ultra all inclusive eller andra paket",
+          "p": [
+            "Ett strandhotell vid en privat sandstrand, med 22 sviter med direkt poolutgång, en barnpool med rutschbana och en inomhuspool som är uppvärmd på vintern.",
+            "Öppet även på vintern."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Öppet på vintern"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, öster om Limassol, intill egen marina. All inclusive eller andra paket",
+          "p": [
+            "En lång sandstrand, två utomhuspooler och en inomhus samt två barnklubbar. Hotellet säljer all inclusive vid sidan av halvpension och frukost.",
+            "Öppet året om; strandbarerna har öppet från maj till oktober."
+          ],
+          "chips": [
+            "Sandstrand",
+            "Öppet året om",
+            "Familjer"
+          ]
+        },
+        "golden-bay": {
+          "k": "Vägen Larnaca–Dhekelia. All inclusive eller andra paket",
+          "p": [
+            "Det enda all inclusive-hotellet vi hittade i Larnaca: ett strandhotell vid en bred sandstrand med lagunpool och rutschbana. Paketet gäller från 14:00 vid ankomst till 12:00 vid avresa, drycker från 10:00 till midnatt.",
+            "Öppet året om; barnklubben har öppet från maj till oktober."
+          ],
+          "chips": [
+            "Öppet året om",
+            "Sandstrand"
+          ]
+        }
+      },
+      "table": {
+        "h": "De fjorton hotellen jämförda",
+        "note": "Kontrollerat i december 2026 på hotellens egna webbplatser. Ett streck betyder att hotellet inte publicerar uppgiften.",
+        "cols": [
+          "Hotell",
+          "Måltider",
+          "Öppet",
+          "Barn",
+          "Endast vuxna"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Endast all inclusive",
+            "—",
+            "Klubbar 6 månader–18 år",
+            "Nej"
+          ],
+          "mare-ayia-napa": [
+            "Endast all inclusive",
+            "Slutet av mars till slutet av oktober",
+            "Barnklubb 3–12",
+            "Nej"
+          ],
+          "napa-plaza": [
+            "All inclusive eller middagspaket",
+            "—",
+            "—",
+            "Ja"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive eller andra paket",
+            "Från 24 mars 2027",
+            "Barnklubb 4–12",
+            "Nej"
+          ],
+          "nalu-latchi": [
+            "Endast ultra all inclusive",
+            "April till oktober",
+            "Barn- och ungdomsklubbar",
+            "Nej"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive april–oktober",
+            "Året om",
+            "Barnklubb 3–12",
+            "Nej"
+          ],
+          "olympic-lagoon-paphos": [
+            "Endast all inclusive",
+            "Året om",
+            "Klubbar 6 månader–18 år",
+            "Nej"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Endast all inclusive",
+            "—",
+            "Klubbar 3–16, vattenpark",
+            "Nej"
+          ],
+          "louis-phaethon-beach": [
+            "Endast all inclusive",
+            "Året om",
+            "Miniklubb 3–12, vattenpark",
+            "Nej"
+          ],
+          "st-george-paphos": [
+            "Endast all inclusive",
+            "Öppet på vintern",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "All inclusive eller andra paket",
+            "—",
+            "Klubbar 6 månader–18 år",
+            "Nej"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive eller andra paket",
+            "Öppet på vintern",
+            "Barnklubb och tonårshörna",
+            "Nej"
+          ],
+          "st-raphael": [
+            "All inclusive eller andra paket",
+            "Året om",
+            "Två barnklubbar",
+            "Nej"
+          ],
+          "golden-bay": [
+            "All inclusive eller andra paket",
+            "Året om",
+            "Barnklubb 3–12, maj–oktober",
+            "Nej"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Fler hotell med all inclusive",
+          "p": [
+            "De här hotellen säljer också all inclusive på sina egna webbplatser. Vart och ett har en egen sida om vad paketet omfattar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Vilket område på Cypern har flest all inclusive-hotell?",
+          "a": "Ayia Napa och Protaras i öster, därefter Pafos i väster. Limassol och Larnaca har bara några få, och Nicosia och Troodosbergen har inga."
+        },
+        {
+          "q": "Har all inclusive-hotellen på Cypern öppet på vintern?",
+          "a": "Vissa. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael och Golden Bay har öppet året om. Många i Ayia Napa och Protaras, och NALU i Latchi, är stängda från november till mars. Vattenparker och poolbarer stänger på vintern även där hotellet har öppet."
+        },
+        {
+          "q": "Ingår drycker hela dagen?",
+          "a": "Oftast från omkring 10:00 till midnatt, och bara lokala märken. Premiumsprit, vin på flaska, färskpressad juice och rumsservice kostar extra om inte paketet kallas premium, luxury eller ultra."
+        },
+        {
+          "q": "Finns det all inclusive-hotell för endast vuxna?",
+          "a": "Ja: St. George nära Pafos tar emot gäster från 16 år, och Napa Plaza i Ayia Napa, Atlantica Golden Beach i Pafos och Atlantica Bay i Limassol är endast för vuxna."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "All inclusive",
+      "h1": "Hoteluri all inclusive în Cipru",
+      "seoTitle": "Hoteluri all inclusive în Cipru: ce e inclus, pe zone",
+      "desc": "Hoteluri all inclusive în Cipru, de la Ayia Napa la Paphos și Limassol: ce cuprinde regimul, care se închid iarna și care sunt doar pentru adulți.",
+      "kicker": "Unde sunt, ce cuprinde regimul și care rămân deschise iarna",
+      "lead": "Cele mai multe hoteluri all inclusive din Cipru sunt pe două porțiuni de coastă: Ayia Napa și Protaras în est și Paphos cu Coral Bay în vest. Limassol și Larnaca au câteva, mai ales hoteluri mari de plajă care vând și cazare cu mic dejun. Am verificat pe site-ul fiecărui hotel regimurile de masă și am inclus doar hotelurile care vând ele însele all inclusive, nu numai prin turoperatori.",
+      "facts": [
+        {
+          "k": "Doar all inclusive",
+          "v": "Olympic Lagoon în Ayia Napa și Paphos, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Deschise tot anul",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Închise iarna",
+          "v": "NALU Latchi și Mare Ayia Napa din noiembrie până în martie; Cavo Maris până pe 24 martie 2027"
+        },
+        {
+          "k": "Doar adulți",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach și Atlantica Bay"
+        },
+        {
+          "k": "Parcuri acvatice",
+          "v": "Laura Beach & Splash și Louis Phaethon au propriile parcuri; NALU are unul plutitor, pe mare"
+        },
+        {
+          "k": "Doar vara",
+          "v": "Coral Beach vinde all inclusive din aprilie până în octombrie"
+        }
+      ],
+      "body": [
+        {
+          "h": "Unde sunt hotelurile all inclusive",
+          "p": [
+            "Ayia Napa și Protaras au cele mai multe: resorturi mari pentru familii în spatele plajelor cu nisip, multe dintre ele închise din noiembrie până în martie. Paphos are al doilea grup, pe faleză de la Geroskipou prin Kato Paphos până la Chlorakas, și aici mai multe rămân deschise iarna.",
+            "Limassol are puține. Marile sale hoteluri de plajă de la est de oraș, precum St Raphael și GrandResort, vând all inclusive alături de mic dejun și demipensiune. În Larnaca am găsit doar Golden Bay, pe șoseaua Dhekelia. Nicosia și satele din Troodos nu au niciunul: hotelurile lor vând camere cu mic dejun."
+          ]
+        },
+        {
+          "h": "Ce cuprinde de obicei regimul",
+          "p": [
+            "Mic dejun, prânz și cină tip bufet, gustări între mese, înghețată, băuturi răcoritoare, bere, vin și spirtoase locale. Băuturile se servesc de obicei de la 10:00 până la miezul nopții; după aceea se plătesc. Multe hoteluri oferă cine la restaurantele lor à la carte în număr limitat, de exemplu una pe săptămână sau două pe sejur, rezervate cu o zi înainte.",
+            "Ce costă de obicei suplimentar: spirtoasele premium sau de import și vinul la sticlă, sucul proaspăt, room service-ul, spa-ul și unele restaurante à la carte. Numele regimurilor diferă: all inclusive „Premium”, „Luxury” și „Ultra” înseamnă mai ales băuturi de marcă și mai multe cine à la carte. Verifică pagina sau broșura despre all inclusive a hotelului; punem linkul pe pagina fiecărui hotel."
+          ]
+        },
+        {
+          "h": "Familii, adulți și iarna",
+          "ul": [
+            "Familii: resorturile Olympic Lagoon au cluburi pentru copii gratuite de la 3 la 12 ani, cluburi pentru adolescenți și tobogane; Laura Beach & Splash și Louis Phaethon au parcuri acvatice deschise din primăvară până în octombrie.",
+            "Adulți: St. George din Chlorakas primește oaspeți de la 16 ani; Napa Plaza, Atlantica Golden Beach și Atlantica Bay primesc doar adulți.",
+            "Iarna: parcurile acvatice, barurile de la piscină și unele restaurante se închid din noiembrie până în aprilie chiar și la hotelurile care rămân deschise. Întreabă ce funcționează la datele tale.",
+            "Coral Beach vinde all inclusive doar din aprilie până în octombrie; iarna oferă demipensiune sau pensiune completă."
+          ]
+        }
+      ],
+      "itemsH": "Paisprezece hoteluri all inclusive, de la est la vest",
+      "itemsP": "De la Ayia Napa și Protaras la Latchi, apoi Paphos, Limassol și Larnaca.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, în spatele plajei Landa. All inclusive pentru toți oaspeții",
+          "p": [
+            "Un resort mare pentru familii, cu șapte piscine-lagună, un râu leneș și tobogane pe o corabie de pirați în piscina pentru copii. Clubul pentru copii de 3–12 ani este gratuit și există o creșă și un club pentru adolescenți.",
+            "Cinele la restaurantele tematice se acordă într-un număr care crește cu durata sejurului."
+          ],
+          "chips": [
+            "Familii",
+            "Tobogane",
+            "Plajă cu nisip"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Între Ayia Napa și Capul Greco. All inclusive pentru toți oaspeții",
+          "p": [
+            "Un resort pentru familii pe o plajă cu nisip, cu camere cu acces direct în piscină, un splash park și un club pentru copii de 3–12 ani. Regimul cuprinde mai multe restaurante; două dintre ele, unul asiatic și un steakhouse, se plătesc separat.",
+            "Deschis de la sfârșitul lui martie până la sfârșitul lui octombrie."
+          ],
+          "chips": [
+            "Familii",
+            "Doar vara"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Centrul stațiunii Ayia Napa. Doar adulți",
+          "p": [
+            "Un hotel doar pentru adulți, la o plimbare scurtă de plajă, cu o piscină în curte și un spa. Regimul all inclusive include spirtoase de marcă și o cină à la carte pe săptămână la fiecare dintre cele trei restaurante ale sale.",
+            "Vinde și un pachet cu cină pentru oaspeții care preferă să mănânce în oraș."
+          ],
+          "chips": [
+            "Doar adulți",
+            "În centru"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Marginea de sud a Protarasului. All inclusive sau alte regimuri",
+          "p": [
+            "Un hotel de plajă pe o plajă cu nisip cu Steag Albastru, cu un club pentru copii de 4–12 ani. Piscinele exterioare sunt încălzite de la mijlocul lui octombrie până la sfârșitul lui mai.",
+            "Închis în această iarnă; se redeschide pe 24 martie 2027."
+          ],
+          "chips": [
+            "Plajă cu nisip",
+            "Familii",
+            "Închis iarna"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, pe plajă. Ultra all inclusive pentru toți oaspeții",
+          "p": [
+            "Deschis în iunie 2026, cu 240 de suite, un club pentru copii și unul pentru tineri și un parc acvatic plutitor în largul plajei. Cina la două restaurante à la carte face parte din regim.",
+            "Deschis din aprilie până la sfârșitul lui octombrie."
+          ],
+          "chips": [
+            "Nou",
+            "Familii",
+            "Doar vara"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, pe propria plajă cu nisip. All inclusive din aprilie până în octombrie",
+          "p": [
+            "Un resort mare cu o plajă cu nisip de 300 m, o piscină în stil lagună și două tobogane supravegheate în piscina de activități. Regimul cuprinde 9 vinuri îmbuteliate și spirtoase obișnuite.",
+            "Iarna hotelul rămâne deschis, dar numai în demipensiune sau pensiune completă."
+          ],
+          "chips": [
+            "Plajă cu nisip",
+            "Tobogane",
+            "Aprilie–octombrie"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Paphos, pe plaja Pachyammos. All inclusive pentru toți oaspeții",
+          "p": [
+            "Cinci piscine-lagună cu tobogane, o piscină doar pentru adulți și o piscină interioară încălzită din noiembrie până în aprilie. Cluburi gratuite pentru copii de la 6 luni la 18 ani.",
+            "Deschis tot anul; barurile de la piscină și două restaurante à la carte funcționează din aprilie până în octombrie."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Familii",
+            "Plajă cu nisip"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, la nord de Paphos. All inclusive pentru toți oaspeții",
+          "p": [
+            "Un resort pentru familii pe faleză, cu parcul acvatic Splash: tobogane și piscină cu valuri, incluse în regim din aprilie până în octombrie. Club pentru copii de 3–12 ani și club pentru adolescenți până la 16 ani.",
+            "Băuturile locale sunt nelimitate; un restaurant este à la carte."
+          ],
+          "chips": [
+            "Parc acvatic",
+            "Familii"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, la est de Paphos. All inclusive pentru toți oaspeții",
+          "p": [
+            "Un hotel de familie cu 422 de camere și parc acvatic propriu, deschis din mai până în octombrie, și un mini club care funcționează tot anul. Băuturile locale se servesc de la 10:00 până la miezul nopții.",
+            "Vara se deschide pentru cină un restaurant asiatic."
+          ],
+          "chips": [
+            "Parc acvatic",
+            "Deschis tot anul",
+            "Familii"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Plaja Chlorakas, la nord de Paphos. Adulți 16+, all inclusive",
+          "p": [
+            "Toate sejururile sunt cu dine-around, cu două restaurante tip bufet și patru à la carte, fiecare rezervabil o dată pe săptămână. La cele șapte baruri se servesc spirtoase de marcă și cocktailuri.",
+            "Piscina interioară este încălzită din noiembrie până în martie, iar hotelul rămâne deschis iarna."
+          ],
+          "chips": [
+            "16+",
+            "Deschis iarna"
+          ]
+        },
+        "azia": {
+          "k": "Faleza din Chlorakas. All inclusive sau alte regimuri",
+          "p": [
+            "Un resort mare cu o piscină-lagună de 1.150 m², o piscină infinity doar pentru adulți și cluburi gratuite pentru bebeluși, copii și adolescenți. Regimul premium include băuturi de marcă și două cine à la carte pe săptămână.",
+            "Se vând și demipensiune și mic dejun."
+          ],
+          "chips": [
+            "Familii",
+            "Piscină pentru adulți"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, la est de Limassol. Ultra all inclusive sau alte regimuri",
+          "p": [
+            "Un hotel de plajă pe o plajă privată cu nisip, cu 22 de suite cu acces direct în piscină, o piscină pentru copii cu tobogan și o piscină interioară încălzită iarna.",
+            "Deschis și iarna."
+          ],
+          "chips": [
+            "Plajă cu nisip",
+            "Deschis iarna"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, la est de Limassol, lângă propria marină. All inclusive sau alte regimuri",
+          "p": [
+            "O plajă lungă cu nisip, două piscine exterioare și una interioară și două cluburi pentru copii. Hotelul vinde all inclusive alături de demipensiune și mic dejun.",
+            "Deschis tot anul; barurile de pe plajă funcționează din mai până în octombrie."
+          ],
+          "chips": [
+            "Plajă cu nisip",
+            "Deschis tot anul",
+            "Familii"
+          ]
+        },
+        "golden-bay": {
+          "k": "Șoseaua Larnaca–Dhekelia. All inclusive sau alte regimuri",
+          "p": [
+            "Singurul hotel all inclusive pe care l-am găsit în Larnaca: un hotel de plajă pe o plajă largă cu nisip, cu o piscină în stil lagună și un tobogan. Regimul începe la 14:00 în ziua sosirii și ține până la prânzul zilei de plecare, cu băuturi de la 10:00 până la miezul nopții.",
+            "Deschis tot anul; clubul pentru copii funcționează din mai până în octombrie."
+          ],
+          "chips": [
+            "Deschis tot anul",
+            "Plajă cu nisip"
+          ]
+        }
+      },
+      "table": {
+        "h": "Cele paisprezece hoteluri comparate",
+        "note": "Verificat în decembrie 2026 pe site-urile hotelurilor. O liniuță înseamnă că hotelul nu publică informația.",
+        "cols": [
+          "Hotel",
+          "Masă",
+          "Deschis",
+          "Copii",
+          "Doar adulți"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Doar all inclusive",
+            "—",
+            "Cluburi de la 6 luni la 18 ani",
+            "Nu"
+          ],
+          "mare-ayia-napa": [
+            "Doar all inclusive",
+            "Sfârșit de martie – sfârșit de octombrie",
+            "Club pentru copii 3–12",
+            "Nu"
+          ],
+          "napa-plaza": [
+            "All inclusive sau pachet cu cină",
+            "—",
+            "—",
+            "Da"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive sau alte regimuri",
+            "Din 24 martie 2027",
+            "Club pentru copii 4–12",
+            "Nu"
+          ],
+          "nalu-latchi": [
+            "Doar ultra all inclusive",
+            "Aprilie–octombrie",
+            "Cluburi pentru copii și tineri",
+            "Nu"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive aprilie–octombrie",
+            "Tot anul",
+            "Club pentru copii 3–12",
+            "Nu"
+          ],
+          "olympic-lagoon-paphos": [
+            "Doar all inclusive",
+            "Tot anul",
+            "Cluburi de la 6 luni la 18 ani",
+            "Nu"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Doar all inclusive",
+            "—",
+            "Cluburi 3–16, parc acvatic",
+            "Nu"
+          ],
+          "louis-phaethon-beach": [
+            "Doar all inclusive",
+            "Tot anul",
+            "Mini club 3–12, parc acvatic",
+            "Nu"
+          ],
+          "st-george-paphos": [
+            "Doar all inclusive",
+            "Deschis iarna",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "All inclusive sau alte regimuri",
+            "—",
+            "Cluburi de la 6 luni la 18 ani",
+            "Nu"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive sau alte regimuri",
+            "Deschis iarna",
+            "Club pentru copii și spațiu pentru adolescenți",
+            "Nu"
+          ],
+          "st-raphael": [
+            "All inclusive sau alte regimuri",
+            "Tot anul",
+            "Două cluburi pentru copii",
+            "Nu"
+          ],
+          "golden-bay": [
+            "All inclusive sau alte regimuri",
+            "Tot anul",
+            "Club pentru copii 3–12, mai–octombrie",
+            "Nu"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Alte hoteluri cu all inclusive",
+          "p": [
+            "Și aceste hoteluri vând all inclusive pe site-urile lor. Fiecare are propria pagină cu ce cuprinde regimul."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ce zonă din Cipru are cele mai multe hoteluri all inclusive?",
+          "a": "Ayia Napa și Protaras în est, apoi Paphos în vest. Limassol și Larnaca au doar câteva, iar Nicosia și munții Troodos nu au niciunul."
+        },
+        {
+          "q": "Hotelurile all inclusive din Cipru sunt deschise iarna?",
+          "a": "Unele da. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael și Golden Bay sunt deschise tot anul. Multe din Ayia Napa și Protaras, ca și NALU din Latchi, se închid din noiembrie până în martie. Parcurile acvatice și barurile de la piscină se închid iarna chiar și unde hotelul rămâne deschis."
+        },
+        {
+          "q": "Băuturile sunt incluse toată ziua?",
+          "a": "De obicei de pe la 10:00 până la miezul nopții și doar mărci locale. Spirtoasele premium, vinul la sticlă, sucul proaspăt și room service-ul se plătesc, cu excepția regimurilor premium, luxury sau ultra."
+        },
+        {
+          "q": "Există hoteluri all inclusive doar pentru adulți?",
+          "a": "Da: St. George de lângă Paphos primește oaspeți de la 16 ani, iar Napa Plaza din Ayia Napa, Atlantica Golden Beach din Paphos și Atlantica Bay din Limassol sunt doar pentru adulți."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Tout compris",
+      "h1": "Hôtels tout compris à Chypre",
+      "seoTitle": "Hôtels tout compris à Chypre : ce qui est inclus, par région",
+      "desc": "Hôtels tout compris à Chypre, d'Ayia Napa à Paphos et Limassol : ce que couvre la formule, lesquels ferment l'hiver, lesquels sont pour adultes.",
+      "kicker": "Où les trouver, ce que couvre la formule et lesquels restent ouverts en hiver",
+      "lead": "La plupart des hôtels tout compris de Chypre sont sur deux portions de côte : Ayia Napa et Protaras à l'est, Paphos avec Coral Bay à l'ouest. Limassol et Larnaca en ont quelques-uns, surtout de grands hôtels de plage qui vendent aussi le petit-déjeuner seul. Nous avons vérifié les formules de repas sur le site de chaque hôtel et n'avons retenu que ceux qui vendent eux-mêmes le tout compris, pas seulement par l'intermédiaire de tour-opérateurs.",
+      "facts": [
+        {
+          "k": "Tout compris uniquement",
+          "v": "Olympic Lagoon à Ayia Napa et à Paphos, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Ouverts toute l'année",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Fermés l'hiver",
+          "v": "NALU Latchi et Mare Ayia Napa de novembre à mars ; Cavo Maris jusqu'au 24 mars 2027"
+        },
+        {
+          "k": "Adultes uniquement",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach et Atlantica Bay"
+        },
+        {
+          "k": "Parcs aquatiques",
+          "v": "Laura Beach & Splash et Louis Phaethon ont le leur ; NALU en a un flottant en mer"
+        },
+        {
+          "k": "En été seulement",
+          "v": "Coral Beach vend le tout compris d'avril à octobre"
+        }
+      ],
+      "body": [
+        {
+          "h": "Où sont les hôtels tout compris",
+          "p": [
+            "C'est à Ayia Napa et à Protaras qu'il y en a le plus : de grands resorts familiaux derrière des plages de sable, dont beaucoup ferment de novembre à mars. Paphos forme le deuxième groupe, le long du front de mer de Geroskipou à Chlorakas en passant par Kato Paphos, et davantage d'entre eux restent ouverts en hiver.",
+            "Limassol en a peu. Ses grands hôtels de plage à l'est de la ville, comme le St Raphael et le GrandResort, vendent le tout compris à côté du petit-déjeuner et de la demi-pension. À Larnaca, nous n'avons trouvé que le Golden Bay, sur la route de Dhekelia. Nicosie et les villages du Troodos n'en ont aucun : leurs hôtels vendent des chambres avec petit-déjeuner."
+          ]
+        },
+        {
+          "h": "Ce que couvre généralement la formule",
+          "p": [
+            "Le petit-déjeuner, le déjeuner et le dîner en buffet, des en-cas entre les repas, des glaces, des sodas, de la bière, du vin et des alcools locaux. Les boissons sont en général servies de 10:00 à minuit ; ensuite, elles sont payantes. Beaucoup d'hôtels accordent un quota de dîners dans leurs restaurants à la carte, par exemple un par semaine ou deux par séjour, à réserver la veille.",
+            "Ce qui est généralement en supplément : les alcools premium ou importés et le vin en bouteille, les jus frais, le room service, le spa et certains restaurants à la carte. Les noms des formules varient : le tout compris « Premium », « Luxury » ou « Ultra » signifie surtout des boissons de marque et davantage de dîners à la carte. Consultez la page ou la brochure tout compris de l'hôtel ; nous donnons le lien sur la page de chaque hôtel."
+          ]
+        },
+        {
+          "h": "Familles, adultes et hiver",
+          "ul": [
+            "Familles : les resorts Olympic Lagoon ont des clubs enfants gratuits de 3 à 12 ans, des clubs ados et des toboggans ; Laura Beach & Splash et Louis Phaethon ont des parcs aquatiques ouverts du printemps à octobre.",
+            "Adultes : le St. George à Chlorakas accueille les clients à partir de 16 ans ; Napa Plaza, Atlantica Golden Beach et Atlantica Bay n'accueillent que des adultes.",
+            "Hiver : les parcs aquatiques, les bars de piscine et certains restaurants ferment de novembre à avril, même dans les hôtels qui restent ouverts. Demandez ce qui fonctionne à vos dates.",
+            "Coral Beach ne vend le tout compris que d'avril à octobre ; en hiver, c'est la demi-pension ou la pension complète."
+          ]
+        }
+      ],
+      "itemsH": "Quatorze hôtels tout compris, d'est en ouest",
+      "itemsP": "D'Ayia Napa et Protaras à Latchi, puis Paphos, Limassol et Larnaca.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, derrière Landa Beach. Tout compris pour tous les clients",
+          "p": [
+            "Un grand resort familial avec sept piscines lagon, une rivière lente et des toboggans sur un bateau pirate dans la piscine des enfants. Le club enfants de 3 à 12 ans est gratuit, et il y a une crèche et un club ados.",
+            "Les dîners dans les restaurants à thème sont attribués selon un quota qui augmente avec la durée du séjour."
+          ],
+          "chips": [
+            "Familles",
+            "Toboggans",
+            "Plage de sable"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Entre Ayia Napa et le cap Greco. Tout compris pour tous les clients",
+          "p": [
+            "Un resort familial sur une plage de sable, avec des chambres avec accès direct à la piscine, une aire de jeux d'eau et un club enfants de 3 à 12 ans. La formule couvre plusieurs restaurants ; deux d'entre eux, un asiatique et un steakhouse, sont payants.",
+            "Ouvert de fin mars à fin octobre."
+          ],
+          "chips": [
+            "Familles",
+            "L'été seulement"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Centre d'Ayia Napa. Adultes uniquement",
+          "p": [
+            "Un hôtel réservé aux adultes à quelques pas de la plage, avec une piscine dans la cour et un spa. La formule tout compris inclut des alcools de marque et un dîner à la carte par semaine dans chacun de ses trois restaurants.",
+            "Il vend aussi un forfait dîner pour les clients qui préfèrent manger en ville."
+          ],
+          "chips": [
+            "Adultes uniquement",
+            "Centre-ville"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Limite sud de Protaras. Tout compris ou autres formules",
+          "p": [
+            "Un hôtel de plage sur une plage de sable Pavillon bleu, avec un club enfants de 4 à 12 ans. Ses piscines extérieures sont chauffées de la mi-octobre à la fin mai.",
+            "Fermé cet hiver ; il rouvre le 24 mars 2027."
+          ],
+          "chips": [
+            "Plage de sable",
+            "Familles",
+            "Fermé en hiver"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, sur la plage. Ultra tout compris pour tous les clients",
+          "p": [
+            "Ouvert en juin 2026, avec 240 suites, un club enfants et un club jeunes, et un parc aquatique flottant au large de la plage. Le dîner dans deux restaurants à la carte fait partie de la formule.",
+            "Ouvert d'avril à fin octobre."
+          ],
+          "chips": [
+            "Nouveau",
+            "Familles",
+            "L'été seulement"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, sur sa propre plage de sable. Tout compris d'avril à octobre",
+          "p": [
+            "Un grand resort avec 300 m de plage de sable, une piscine lagon et deux toboggans surveillés dans la piscine d'activités. La formule couvre 9 vins en bouteille et les alcools courants.",
+            "En hiver, l'hôtel reste ouvert, mais seulement en demi-pension ou en pension complète."
+          ],
+          "chips": [
+            "Plage de sable",
+            "Toboggans",
+            "Avril–octobre"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Paphos, sur la plage de Pachyammos. Tout compris pour tous les clients",
+          "p": [
+            "Cinq piscines lagon à toboggans, une piscine pour adultes et une piscine couverte chauffée de novembre à avril. Clubs gratuits pour les enfants de 6 mois à 18 ans.",
+            "Ouvert toute l'année ; les bars de piscine et deux restaurants à la carte fonctionnent d'avril à octobre."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Familles",
+            "Plage de sable"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, au nord de Paphos. Tout compris pour tous les clients",
+          "p": [
+            "Un resort familial en front de mer avec le parc aquatique Splash : toboggans et piscine à vagues, compris dans la formule d'avril à octobre. Club enfants de 3 à 12 ans et club ados jusqu'à 16 ans.",
+            "Les boissons locales sont à volonté ; un restaurant est à la carte."
+          ],
+          "chips": [
+            "Parc aquatique",
+            "Familles"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, à l'est de Paphos. Tout compris pour tous les clients",
+          "p": [
+            "Un hôtel familial de 422 chambres avec son propre parc aquatique, ouvert de mai à octobre, et un mini club qui fonctionne toute l'année. Les boissons locales sont servies de 10:00 à minuit.",
+            "Un restaurant asiatique ouvre pour le dîner en été."
+          ],
+          "chips": [
+            "Parc aquatique",
+            "Ouvert toute l'année",
+            "Familles"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Plage de Chlorakas, au nord de Paphos. Adultes 16+, tout compris",
+          "p": [
+            "Tous les séjours suivent une formule dine-around avec deux restaurants-buffets et quatre à la carte, chacun réservable une fois par semaine. Des alcools de marque et des cocktails sont servis dans ses sept bars.",
+            "La piscine couverte est chauffée de novembre à mars, et l'hôtel reste ouvert en hiver."
+          ],
+          "chips": [
+            "16+",
+            "Ouvert en hiver"
+          ]
+        },
+        "azia": {
+          "k": "Front de mer de Chlorakas. Tout compris ou autres formules",
+          "p": [
+            "Un grand resort avec une piscine lagon de 1 150 m², une piscine à débordement réservée aux adultes et des clubs gratuits pour les bébés, les enfants et les ados. La formule premium inclut des boissons de marque et deux dîners à la carte par semaine.",
+            "La demi-pension et le petit-déjeuner sont aussi vendus."
+          ],
+          "chips": [
+            "Familles",
+            "Piscine pour adultes"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, à l'est de Limassol. Ultra tout compris ou autres formules",
+          "p": [
+            "Un hôtel de plage sur une plage de sable privée, avec 22 suites avec accès direct à la piscine, une piscine pour enfants avec un toboggan et une piscine couverte chauffée l'hiver.",
+            "Ouvert aussi en hiver."
+          ],
+          "chips": [
+            "Plage de sable",
+            "Ouvert en hiver"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, à l'est de Limassol, à côté de sa propre marina. Tout compris ou autres formules",
+          "p": [
+            "Une longue plage de sable, deux piscines extérieures et une couverte, et deux clubs enfants. L'hôtel vend le tout compris à côté de la demi-pension et du petit-déjeuner.",
+            "Ouvert toute l'année ; les bars de plage fonctionnent de mai à octobre."
+          ],
+          "chips": [
+            "Plage de sable",
+            "Ouvert toute l'année",
+            "Familles"
+          ]
+        },
+        "golden-bay": {
+          "k": "Route Larnaca–Dhekelia. Tout compris ou autres formules",
+          "p": [
+            "Le seul hôtel tout compris que nous ayons trouvé à Larnaca : un hôtel de plage sur une large plage de sable, avec une piscine lagon et un toboggan. La formule va de 14:00 le jour de l'arrivée à midi le jour du départ, les boissons de 10:00 à minuit.",
+            "Ouvert toute l'année ; le club enfants fonctionne de mai à octobre."
+          ],
+          "chips": [
+            "Ouvert toute l'année",
+            "Plage de sable"
+          ]
+        }
+      },
+      "table": {
+        "h": "Les quatorze hôtels comparés",
+        "note": "Vérifié en décembre 2026 sur les sites des hôtels. Un tiret signifie que l'hôtel ne publie pas l'information.",
+        "cols": [
+          "Hôtel",
+          "Formule",
+          "Ouverture",
+          "Enfants",
+          "Adultes uniquement"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Tout compris uniquement",
+            "—",
+            "Clubs de 6 mois à 18 ans",
+            "Non"
+          ],
+          "mare-ayia-napa": [
+            "Tout compris uniquement",
+            "De fin mars à fin octobre",
+            "Club enfants 3–12 ans",
+            "Non"
+          ],
+          "napa-plaza": [
+            "Tout compris ou forfait dîner",
+            "—",
+            "—",
+            "Oui"
+          ],
+          "cavo-maris-protaras": [
+            "Tout compris ou autres formules",
+            "Dès le 24 mars 2027",
+            "Club enfants 4–12 ans",
+            "Non"
+          ],
+          "nalu-latchi": [
+            "Ultra tout compris uniquement",
+            "D'avril à octobre",
+            "Clubs enfants et jeunes",
+            "Non"
+          ],
+          "coral-beach-hotel": [
+            "Tout compris avril–octobre",
+            "Toute l'année",
+            "Club enfants 3–12 ans",
+            "Non"
+          ],
+          "olympic-lagoon-paphos": [
+            "Tout compris uniquement",
+            "Toute l'année",
+            "Clubs de 6 mois à 18 ans",
+            "Non"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Tout compris uniquement",
+            "—",
+            "Clubs 3–16 ans, parc aquatique",
+            "Non"
+          ],
+          "louis-phaethon-beach": [
+            "Tout compris uniquement",
+            "Toute l'année",
+            "Mini club 3–12 ans, parc aquatique",
+            "Non"
+          ],
+          "st-george-paphos": [
+            "Tout compris uniquement",
+            "Ouvert en hiver",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "Tout compris ou autres formules",
+            "—",
+            "Clubs de 6 mois à 18 ans",
+            "Non"
+          ],
+          "grand-resort-limassol": [
+            "Ultra tout compris ou autres formules",
+            "Ouvert en hiver",
+            "Club enfants et espace ados",
+            "Non"
+          ],
+          "st-raphael": [
+            "Tout compris ou autres formules",
+            "Toute l'année",
+            "Deux clubs enfants",
+            "Non"
+          ],
+          "golden-bay": [
+            "Tout compris ou autres formules",
+            "Toute l'année",
+            "Club enfants 3–12 ans, mai–octobre",
+            "Non"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "D'autres hôtels avec tout compris",
+          "p": [
+            "Ces hôtels vendent aussi le tout compris sur leur propre site. Chacun a sa page avec ce que couvre la formule."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle région de Chypre a le plus d'hôtels tout compris ?",
+          "a": "Ayia Napa et Protaras à l'est, puis Paphos à l'ouest. Limassol et Larnaca n'en ont que quelques-uns, et Nicosie et le Troodos n'en ont aucun."
+        },
+        {
+          "q": "Les hôtels tout compris de Chypre sont-ils ouverts en hiver ?",
+          "a": "Certains le sont. Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael et Golden Bay restent ouverts toute l'année. Beaucoup à Ayia Napa et à Protaras, ainsi que NALU à Latchi, ferment de novembre à mars. Les parcs aquatiques et les bars de piscine ferment en hiver même là où l'hôtel reste ouvert."
+        },
+        {
+          "q": "Les boissons sont-elles comprises toute la journée ?",
+          "a": "En général d'environ 10:00 à minuit, et seulement les marques locales. Les alcools premium, le vin en bouteille, les jus frais et le room service sont en supplément, sauf si la formule est dite premium, luxury ou ultra."
+        },
+        {
+          "q": "Existe-t-il des hôtels tout compris réservés aux adultes ?",
+          "a": "Oui : le St. George près de Paphos accueille les clients à partir de 16 ans, et Napa Plaza à Ayia Napa, Atlantica Golden Beach à Paphos et Atlantica Bay à Limassol sont réservés aux adultes."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "All inclusive",
+      "h1": "All inclusive szállodák Cipruson",
+      "seoTitle": "All inclusive szállodák Cipruson: mit tartalmaz, tájanként",
+      "desc": "All inclusive szállodák Cipruson Ayia Napától Paphosig és Limassolig: mit tartalmaz az ellátás, melyik zár be télen, melyik csak felnőtteknek való.",
+      "kicker": "Hol találhatók, mit tartalmaz az ellátás, és melyik van nyitva télen",
+      "lead": "Ciprus all inclusive szállodáinak többsége két partszakaszon van: keleten Ayia Napában és Protarasban, nyugaton Paphosban és Coral Bayben. Limassolban és Larnacában csak néhány akad, többnyire nagy tengerparti hotelek, amelyek reggelis ellátást is árulnak. Minden hotel saját weboldalán ellenőriztük az ellátási típusokat, és csak azokat soroltuk fel, amelyek maguk árulnak all inclusive-ot, nem csak utazásszervezőkön keresztül.",
+      "facts": [
+        {
+          "k": "Csak all inclusive",
+          "v": "Olympic Lagoon Ayia Napában és Paphosban, Mare Ayia Napa, NALU Latchi, Laura Beach & Splash, Louis Phaethon, St. George"
+        },
+        {
+          "k": "Egész évben nyitva",
+          "v": "Olympic Lagoon Paphos, Louis Phaethon, St. George, St Raphael, Golden Bay"
+        },
+        {
+          "k": "Télen zárva",
+          "v": "NALU Latchi és Mare Ayia Napa novembertől márciusig; Cavo Maris 2027. március 24-ig"
+        },
+        {
+          "k": "Csak felnőtteknek",
+          "v": "St. George (16+), Napa Plaza, Atlantica Golden Beach és Atlantica Bay"
+        },
+        {
+          "k": "Vízi parkok",
+          "v": "A Laura Beach & Splashnek és a Louis Phaethonnak saját van; a NALU tengeri úszó vízi parkot működtet"
+        },
+        {
+          "k": "Csak nyáron",
+          "v": "A Coral Beach áprilistól októberig árul all inclusive-ot"
+        }
+      ],
+      "body": [
+        {
+          "h": "Hol vannak az all inclusive szállodák",
+          "p": [
+            "A legtöbb Ayia Napában és Protarasban van: nagy családi resortok a homokos strandok mögött, közülük sok novembertől márciusig zárva. A második csoport Paphosban, a parton Geroskipoutól Kato Paphoson át Chlorakasig, és ezek közül több marad nyitva télen.",
+            "Limassolban kevés van. A várostól keletre lévő nagy tengerparti hotelek, például a St Raphael és a GrandResort, a reggelis ellátás és a félpanzió mellett all inclusive-ot is árulnak. Larnacában csak a Golden Bayt találtuk a Dhekelia úton. Nicosiában és a Troodos falvaiban egy sincs: az ottani hotelek reggelivel árulják a szobákat."
+          ]
+        },
+        {
+          "h": "Mit tartalmaz általában az ellátás",
+          "p": [
+            "Büféreggelit, -ebédet és -vacsorát, étkezések közötti snackeket, fagylaltot, üdítőket, helyi sört, bort és röviditalokat. Az italokat általában 10:00-tól éjfélig töltik; utána fizetni kell. Sok hotel az à la carte éttermeiben keretet ad a vacsorákra, például hetente egyet vagy tartózkodásonként kettőt, egy nappal előre foglalva.",
+            "Ami általában felárasnak számít: prémium vagy import röviditalok és palackozott bor, frissen facsart lé, szobaszerviz, spa és néhány à la carte étterem. Az ellátások neve eltér: a „Premium”, „Luxury” és „Ultra” all inclusive többnyire márkás italokat és több à la carte vacsorát jelent. Nézze meg a hotel saját all inclusive oldalát vagy füzetét; minden hotel oldalán belinkeljük."
+          ]
+        },
+        {
+          "h": "Családok, felnőttek és a tél",
+          "ul": [
+            "Családoknak: az Olympic Lagoon resortokban ingyenes gyerekklub van 3–12 éveseknek, tiniklubok és csúszdák; a Laura Beach & Splash és a Louis Phaethon vízi parkja tavasztól októberig üzemel.",
+            "Felnőtteknek: a chlorakasi St. George 16 éves kortól fogad vendégeket; a Napa Plaza, az Atlantica Golden Beach és az Atlantica Bay csak felnőtteket.",
+            "Télen: a vízi parkok, medencebárok és egyes éttermek novembertől áprilisig zárva vannak még a nyitva tartó hoteleknél is. Kérdezze meg, mi működik a kívánt időpontban.",
+            "A Coral Beach csak áprilistól októberig árul all inclusive-ot; télen félpanzió vagy teljes ellátás van."
+          ]
+        }
+      ],
+      "itemsH": "Tizennégy all inclusive szálloda keletről nyugatra",
+      "itemsP": "Ayia Napától és Protarastól Latchin, majd Paphoson és Limassolon át Larnacáig.",
+      "items": {
+        "olympic-lagoon-ayia-napa": {
+          "k": "Ayia Napa, a Landa Beach mögött. All inclusive minden vendégnek",
+          "p": [
+            "Nagy családi resort hét lagúnamedencével, lassú folyóval és csúszdákkal egy kalózhajón a gyerekmedencében. A 3–12 éveseknek szóló gyerekklub ingyenes, van bölcsőde és tiniklub is.",
+            "A tematikus éttermekben a vacsorák keret szerint járnak, amely a tartózkodás hosszával nő."
+          ],
+          "chips": [
+            "Családoknak",
+            "Csúszdák",
+            "Homokos strand"
+          ]
+        },
+        "mare-ayia-napa": {
+          "k": "Ayia Napa és Cape Greco között. All inclusive minden vendégnek",
+          "p": [
+            "Családi resort homokos strandon, medencekapcsolatos szobákkal, spricciparkkal és 3–12 éveseknek szóló gyerekklubbal. Az ellátás több éttermet fed le; kettő, egy ázsiai és egy steakhouse, külön fizetendő.",
+            "Március végétől október végéig van nyitva."
+          ],
+          "chips": [
+            "Családoknak",
+            "Csak nyáron"
+          ]
+        },
+        "napa-plaza": {
+          "k": "Ayia Napa központja. Csak felnőtteknek",
+          "p": [
+            "Csak felnőtteknek szóló hotel rövid sétára a strandtól, udvari medencével és spával. Az all inclusive ellátás márkás röviditalokat és mindhárom étteremben heti egy à la carte vacsorát tartalmaz.",
+            "Vacsoracsomagot is árul azoknak, akik inkább a városban esznek."
+          ],
+          "chips": [
+            "Csak felnőtteknek",
+            "Városközpont"
+          ]
+        },
+        "cavo-maris-protaras": {
+          "k": "Protaras déli széle. All inclusive vagy más ellátás",
+          "p": [
+            "Tengerparti hotel kék zászlós homokos strandon, 4–12 éveseknek szóló gyerekklubbal. Kültéri medencéit október közepétől május végéig fűtik.",
+            "Ezen a télen zárva; 2027. március 24-én nyit újra."
+          ],
+          "chips": [
+            "Homokos strand",
+            "Családoknak",
+            "Télen zárva"
+          ]
+        },
+        "nalu-latchi": {
+          "k": "Latchi, a strandon. Ultra all inclusive minden vendégnek",
+          "p": [
+            "2026 júniusában nyílt, 240 lakosztállyal, gyerek- és ifjúsági klubbal, a strand előtt úszó vízi parkkal. Az ellátásnak része a vacsora két à la carte étteremben.",
+            "Áprilistól október végéig van nyitva."
+          ],
+          "chips": [
+            "Új",
+            "Családoknak",
+            "Csak nyáron"
+          ]
+        },
+        "coral-beach-hotel": {
+          "k": "Coral Bay, saját homokos strandon. All inclusive áprilistól októberig",
+          "p": [
+            "Nagy resort 300 m-es homokos stranddal, lagúnamedencével és két felügyelt csúszdával a játékmedencében. Az ellátás 9 palackos bort és alapkategóriás röviditalokat tartalmaz.",
+            "Télen a hotel nyitva marad, de csak félpanzióval vagy teljes ellátással."
+          ],
+          "chips": [
+            "Homokos strand",
+            "Csúszdák",
+            "Április–október"
+          ]
+        },
+        "olympic-lagoon-paphos": {
+          "k": "Kato Paphos, a Pachyammos-strandon. All inclusive minden vendégnek",
+          "p": [
+            "Öt csúszdás lagúnamedence, egy felnőttmedence és egy novembertől áprilisig fűtött fedett medence. Ingyenes klubok a 6 hónapos – 18 éves gyerekeknek.",
+            "Egész évben nyitva; a medencebárok és két à la carte étterem áprilistól októberig működnek."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Családoknak",
+            "Homokos strand"
+          ]
+        },
+        "leonardo-laura-beach-splash": {
+          "k": "Chlorakas, Paphostól északra. All inclusive minden vendégnek",
+          "p": [
+            "Családi resort a parton a Splash vízi parkkal: csúszdák és hullámmedence, az ellátás része áprilistól októberig. Gyerekklub 3–12 éveseknek és tiniklub 16 éves korig.",
+            "A helyi italok korlátlanok; egy étterem à la carte."
+          ],
+          "chips": [
+            "Vízi park",
+            "Családoknak"
+          ]
+        },
+        "louis-phaethon-beach": {
+          "k": "Geroskipou, Paphostól keletre. All inclusive minden vendégnek",
+          "p": [
+            "Családi hotel 422 szobával, saját, májustól októberig nyitva tartó vízi parkkal és egész évben működő miniklubbal. A helyi italokat 10:00-tól éjfélig töltik.",
+            "Nyáron ázsiai étterem nyit vacsorára."
+          ],
+          "chips": [
+            "Vízi park",
+            "Egész évben nyitva",
+            "Családoknak"
+          ]
+        },
+        "st-george-paphos": {
+          "k": "Chlorakas strandja, Paphostól északra. Felnőtteknek 16+, all inclusive",
+          "p": [
+            "Minden tartózkodás dine-around ellátással jár, két büféétteremmel és négy à la carte étteremmel, amelyek mindegyike hetente egyszer foglalható. Hét bárjában márkás röviditalokat és koktélokat szolgálnak fel.",
+            "A fedett medencét novembertől márciusig fűtik, a hotel télen is nyitva van."
+          ],
+          "chips": [
+            "16+",
+            "Télen nyitva"
+          ]
+        },
+        "azia": {
+          "k": "Chlorakas tengerpartja. All inclusive vagy más ellátás",
+          "p": [
+            "Nagy resort 1150 m²-es lagúnamedencével, csak felnőtteknek szóló végtelenmedencével és ingyenes klubokkal babáknak, gyerekeknek és tiniknek. A premium ellátás márkás italokat és heti két à la carte vacsorát tartalmaz.",
+            "Félpanziót és reggelis ellátást is árulnak."
+          ],
+          "chips": [
+            "Családoknak",
+            "Felnőttmedence"
+          ]
+        },
+        "grand-resort-limassol": {
+          "k": "Parekklisia, Limassoltól keletre. Ultra all inclusive vagy más ellátás",
+          "p": [
+            "Tengerparti hotel privát homokos stranddal, 22 medencekapcsolatos lakosztállyal, csúszdás gyerekmedencével és télen fűtött fedett medencével.",
+            "Télen is nyitva van."
+          ],
+          "chips": [
+            "Homokos strand",
+            "Télen nyitva"
+          ]
+        },
+        "st-raphael": {
+          "k": "Pyrgos, Limassoltól keletre, saját jachtkikötője mellett. All inclusive vagy más ellátás",
+          "p": [
+            "Hosszú homokos strand, két kültéri és egy fedett medence, valamint két gyerekklub. A hotel a félpanzió és a reggelis ellátás mellett all inclusive-ot is árul.",
+            "Egész évben nyitva; a strandbárok májustól októberig működnek."
+          ],
+          "chips": [
+            "Homokos strand",
+            "Egész évben nyitva",
+            "Családoknak"
+          ]
+        },
+        "golden-bay": {
+          "k": "Larnaca–Dhekelia út. All inclusive vagy más ellátás",
+          "p": [
+            "Az egyetlen all inclusive hotel, amelyet Larnacában találtunk: tengerparti hotel széles homokos strandon, lagúnamedencével és csúszdával. Az ellátás az érkezés napján 14:00-tól a távozás napján délig tart, italok 10:00-tól éjfélig.",
+            "Egész évben nyitva; a gyerekklub májustól októberig működik."
+          ],
+          "chips": [
+            "Egész évben nyitva",
+            "Homokos strand"
+          ]
+        }
+      },
+      "table": {
+        "h": "A tizennégy szálloda összehasonlítva",
+        "note": "2026 decemberében ellenőrizve a hotelek saját weboldalain. A gondolatjel azt jelenti, hogy a hotel nem teszi közzé az adatot.",
+        "cols": [
+          "Hotel",
+          "Ellátás",
+          "Nyitva",
+          "Gyerekek",
+          "Csak felnőtteknek"
+        ],
+        "rows": {
+          "olympic-lagoon-ayia-napa": [
+            "Csak all inclusive",
+            "—",
+            "Klubok 6 hónapostól 18 évesig",
+            "Nem"
+          ],
+          "mare-ayia-napa": [
+            "Csak all inclusive",
+            "Március végétől október végéig",
+            "Gyerekklub 3–12",
+            "Nem"
+          ],
+          "napa-plaza": [
+            "All inclusive vagy vacsoracsomag",
+            "—",
+            "—",
+            "Igen"
+          ],
+          "cavo-maris-protaras": [
+            "All inclusive vagy más ellátás",
+            "2027. március 24-től",
+            "Gyerekklub 4–12",
+            "Nem"
+          ],
+          "nalu-latchi": [
+            "Csak ultra all inclusive",
+            "Áprilistól októberig",
+            "Gyerek- és ifjúsági klub",
+            "Nem"
+          ],
+          "coral-beach-hotel": [
+            "All inclusive április–október",
+            "Egész évben",
+            "Gyerekklub 3–12",
+            "Nem"
+          ],
+          "olympic-lagoon-paphos": [
+            "Csak all inclusive",
+            "Egész évben",
+            "Klubok 6 hónapostól 18 évesig",
+            "Nem"
+          ],
+          "leonardo-laura-beach-splash": [
+            "Csak all inclusive",
+            "—",
+            "Klubok 3–16, vízi park",
+            "Nem"
+          ],
+          "louis-phaethon-beach": [
+            "Csak all inclusive",
+            "Egész évben",
+            "Miniklub 3–12, vízi park",
+            "Nem"
+          ],
+          "st-george-paphos": [
+            "Csak all inclusive",
+            "Télen nyitva",
+            "—",
+            "16+"
+          ],
+          "azia": [
+            "All inclusive vagy más ellátás",
+            "—",
+            "Klubok 6 hónapostól 18 évesig",
+            "Nem"
+          ],
+          "grand-resort-limassol": [
+            "Ultra all inclusive vagy más ellátás",
+            "Télen nyitva",
+            "Gyerekklub és tiniközpont",
+            "Nem"
+          ],
+          "st-raphael": [
+            "All inclusive vagy más ellátás",
+            "Egész évben",
+            "Két gyerekklub",
+            "Nem"
+          ],
+          "golden-bay": [
+            "All inclusive vagy más ellátás",
+            "Egész évben",
+            "Gyerekklub 3–12, május–október",
+            "Nem"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "További all inclusive szállodák",
+          "p": [
+            "Ezek a hotelek is árulnak all inclusive-ot a saját weboldalukon. Mindegyiknek külön oldala van arról, mit tartalmaz az ellátás."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ciprus melyik részén van a legtöbb all inclusive szálloda?",
+          "a": "Keleten Ayia Napában és Protarasban, majd nyugaton Paphosban. Limassolban és Larnacában csak néhány van, Nicosiában és a Troodos-hegységben pedig egy sincs."
+        },
+        {
+          "q": "Nyitva vannak télen a ciprusi all inclusive szállodák?",
+          "a": "Néhány igen. Az Olympic Lagoon Paphos, a Louis Phaethon, a St. George, a St Raphael és a Golden Bay egész évben nyitva van. Ayia Napában és Protarasban sok, valamint a latchi NALU novembertől márciusig zár. A vízi parkok és medencebárok télen akkor is zárva vannak, ha a hotel nyitva marad."
+        },
+        {
+          "q": "Egész nap benne vannak az italok?",
+          "a": "Általában körülbelül 10:00-tól éjfélig, és csak a helyi márkák. A prémium röviditalok, a palackozott bor, a friss gyümölcslé és a szobaszerviz felárasak, kivéve ha az ellátás premium, luxury vagy ultra."
+        },
+        {
+          "q": "Van csak felnőtteknek szóló all inclusive szálloda?",
+          "a": "Igen: a Paphos melletti St. George 16 éves kortól fogad vendégeket, az Ayia Napa-i Napa Plaza, a paphosi Atlantica Golden Beach és a limassoli Atlantica Bay pedig csak felnőtteknek szól."
+        }
+      ]
+    }
+  }
+}
