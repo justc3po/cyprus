@@ -20,6 +20,7 @@ import { BC, CAREAS, clt, cat, inCArea, bedPrice, urlClubs, urlCArea, urlClub } 
 import { WP, PARKS, LINKED, pat, linkedLine, urlParks, urlPark } from "../lib/waterparks";
 import { GO, CLUBS as GCLUBS, gt, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
 import { RB, BARS, rt as roofT, urlRoofs, urlBar } from "../lib/rooftops";
+import { BB, PUBS, bt as beerT, urlBeer, urlPub } from "../lib/beer";
 import { DV, SITES as DSITES, siteName, vt, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { WI, WAREAS, inWArea, wit, wat, urlWineries, urlWArea, urlWinery } from "../lib/wineries";
@@ -166,6 +167,13 @@ export const GET: APIRoute = ({ site }) => {
         `- [${bt(q, "en").h1}](${a(urlBTown("en", q.slug))}): ${bt(q, "en").desc}`,
         ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
       ]),
+    ] : []),
+    ...(PUBS.length ? [
+      "",
+      "## Beer bars and pubs",
+      "Breweries with a bar, craft-beer bars, pubs and sports bars: what is on tap, food, hours, whether they are open in winter and whether they show live sport (only when the bar or a source says so). Sources are listed on each page; no ratings.",
+      `- [${BB.en.index.h1}](${a(urlBeer("en"))}): ${BB.en.index.desc(String(PUBS.length))}`,
+      ...PUBS.map((q) => `- [${q.name}](${a(urlPub("en", q))}): ${beerT(q, "en").kicker}${q.sport ? " (live sport)" : ""}. ${beerT(q, "en").desc}`),
     ] : []),
     ...(BARS.length ? [
       "",

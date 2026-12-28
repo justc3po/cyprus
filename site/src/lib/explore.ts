@@ -17,6 +17,7 @@ import { BC, CLUB_PAGES, CLUBS, CAREAS, cat, inCArea, urlClubs, urlCArea } from 
 import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, urlGolf } from "./golf";
 import { RB, ROOF_PAGES, BARS, inRoofArea, roofAreaNear, urlRoofs } from "./rooftops";
+import { BB, BEER_PAGES, PUBS, inBeerArea, beerAreaNear, urlBeer } from "./beer";
 import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } from "./diving";
 import { HO, STAYS, inStayArea, urlHotels, fill } from "./hotels";
 import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
@@ -89,6 +90,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(a
       ? { section: "clubs", href: urlCArea(lang, a.slug), title: cat(a, lang).h1, desc: BC[lang].index.count(F2(inCArea(a.slug).length)), local: true }
       : { section: "clubs", href: urlClubs(lang), title: BC[lang].index.h1, desc: BC[lang].portal.d(F2(CLUBS.length)), local: false });
+  }
+
+  // Beer bars (an area of the page when the place is near one)
+  if (BB[lang] && BEER_PAGES.length) {
+    const r = p ? beerAreaNear(p) : undefined;
+    push(r
+      ? { section: "beer", href: `${urlBeer(lang)}#area-${r}`, title: BB[lang].index.h1, desc: `${BB[lang].ui.areas[r]}: ${BB[lang].index.count(F2(inBeerArea(r).length))}`, local: true }
+      : { section: "beer", href: urlBeer(lang), title: BB[lang].index.h1, desc: BB[lang].portal.d(F2(PUBS.length)), local: false });
   }
 
   // Rooftop bars (an area of the page when the place is near one)

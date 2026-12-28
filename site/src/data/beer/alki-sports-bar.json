@@ -1,0 +1,539 @@
+{
+ "slug": "alki-sports-bar",
+ "name": "Alki Sports Grill & Bar",
+ "area": "larnaca",
+ "weather": "oroklini",
+ "lat": 34.9869562,
+ "lng": 33.6505923,
+ "street": "Anexartisias 3, Oroklini",
+ "kind": "sports",
+ "sport": true,
+ "winter": "open",
+ "hours": [
+  {
+   "d": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "t": [
+    "06:30",
+    "00:00"
+   ]
+  },
+  {
+   "d": [
+    [
+     5,
+     6
+    ]
+   ],
+   "t": [
+    "06:30",
+    "01:00"
+   ]
+  }
+ ],
+ "hoursFrom": "maps",
+ "tags": [
+  "food",
+  "games",
+  "terrace",
+  "music"
+ ],
+ "phone": "+357 95 799679",
+ "gmaps": "9842141525710378609",
+ "fb": "https://www.facebook.com/ALKI-Sport-Grill-BAR-1888893828008274/",
+ "posts": [],
+ "sources": [
+  {
+   "kind": "guide",
+   "name": "WhatsOnCY, Alki Sports Bar & Grill, Oroklini",
+   "url": "https://whatsoncy.com/2023/09/11/alki-sports-bar-grill-2-2/",
+   "date": "2023-09-11"
+  },
+  {
+   "kind": "map",
+   "name": "OpenStreetMap node 8440489130",
+   "url": "https://www.openstreetmap.org/node/8440489130"
+  }
+ ],
+ "checked": "2026-12-28",
+ "text": {
+  "en": {
+   "kicker": "A sports bar and grill in Oroklini, Larnaca district",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini: sport, grill and meze",
+   "desc": "A grill and sports bar in Oroklini that is the supporters' club of Alki FC: football on big screens, Cypriot meze, charcoal grill and English breakfast.",
+   "lead": "Alki Sports Grill & Bar is at 3 Anexartisias Street in Oroklini, in Larnaca district. It is the official supporters' club of Alki FC. It is a grill restaurant as much as a bar, with meze, charcoal grills and English breakfast. Big screens show football and basketball.",
+   "beer": "Short list: Carlsberg and John Smith's",
+   "food": "Full kitchen: meze, charcoal grill, breakfast",
+   "sport": "Football and basketball on big screens",
+   "body": [
+    {
+     "h": "Sport",
+     "p": [
+      "The bar is the official supporters' club of Alki FC. In September 2023 it told a local guide that it showed all live sport on four big screens. At weekends there was usually one Greek match and one Premier League match. Football and basketball get the most screen time."
+     ]
+    },
+    {
+     "h": "Beer and food",
+     "p": [
+      "The beer list is short. In 2023 a local guide listed Carlsberg and John Smith's on draught.",
+      "The kitchen serves Cypriot meze, charcoal grills, fish and English breakfast."
+     ]
+    },
+    {
+     "h": "The place and hours",
+     "p": [
+      "There is a covered courtyard, and more tables across the road. In winter a log burner is lit. There is a pool table. In 2023 there was live Greek music from Thursday to Saturday. Reviewers report smoking indoors.",
+      "Sources disagree on the opening time. Google Maps gives 06:30 to 00:00, and to 01:00 on Friday and Saturday. OpenStreetMap and a 2023 guide give 08:00 to 00:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Do they show football?",
+     "a": "Yes. It is the supporters' club of Alki FC. In 2023 it showed live sport on four big screens, mostly football and basketball."
+    },
+    {
+     "q": "Can I have breakfast there?",
+     "a": "Yes. The kitchen serves English breakfast, as well as meze and grills."
+    },
+    {
+     "q": "Is it open in winter?",
+     "a": "Yes. It is open all year, and a log burner is lit in winter."
+    }
+   ]
+  },
+  "el": {
+   "kicker": "Sports bar και ψησταριά στην Ορόκλινη, επαρχία Λάρνακας",
+   "seoTitle": "Alki Sports Grill & Bar, Ορόκλινη: αγώνες, ψητά, μεζές",
+   "desc": "Ψησταριά και sports bar στην Ορόκλινη, σύνδεσμος φιλάθλων της Alki FC: ποδόσφαιρο σε μεγάλες οθόνες, κυπριακός μεζές, κάρβουνα και αγγλικό πρωινό.",
+   "lead": "Το Alki Sports Grill & Bar βρίσκεται στην οδό Anexartisias 3 στην Ορόκλινη, στην επαρχία Λάρνακας. Είναι ο επίσημος σύνδεσμος φιλάθλων της Alki FC. Είναι ψησταριά όσο και μπαρ, με μεζέδες, ψητά στα κάρβουνα και αγγλικό πρωινό. Στις μεγάλες οθόνες παίζει ποδόσφαιρο και μπάσκετ.",
+   "beer": "Μικρή λίστα: Carlsberg και John Smith's",
+   "food": "Πλήρης κουζίνα: μεζές, ψητά στα κάρβουνα, πρωινό",
+   "sport": "Ποδόσφαιρο και μπάσκετ σε μεγάλες οθόνες",
+   "body": [
+    {
+     "h": "Αθλητικά",
+     "p": [
+      "Το μπαρ είναι ο επίσημος σύνδεσμος φιλάθλων της Alki FC. Τον Σεπτέμβριο του 2023 είπε σε έναν τοπικό οδηγό ότι μεταδίδει όλα τα αθλητικά γεγονότα ζωντανά σε τέσσερις μεγάλες οθόνες. Τα Σαββατοκύριακα έπαιζε συνήθως ένας ελληνικός αγώνας και ένας της Premier League. Ποδόσφαιρο και μπάσκετ είναι αυτά που βλέπετε πιο συχνά στις οθόνες."
+     ]
+    },
+    {
+     "h": "Μπίρα και φαγητό",
+     "p": [
+      "Η λίστα με τις μπίρες είναι μικρή. Το 2023 ένας τοπικός οδηγός ανέφερε Carlsberg και John Smith's από βαρέλι.",
+      "Η κουζίνα έχει κυπριακούς μεζέδες, ψητά στα κάρβουνα, ψάρι και αγγλικό πρωινό."
+     ]
+    },
+    {
+     "h": "Ο χώρος και το ωράριο",
+     "p": [
+      "Υπάρχει σκεπαστή αυλή και κι άλλα τραπέζια απέναντι, στην άλλη πλευρά του δρόμου. Τον χειμώνα ανάβει η ξυλόσομπα. Υπάρχει τραπέζι μπιλιάρδου. Το 2023 είχε ζωντανή ελληνική μουσική από Πέμπτη ως Σάββατο. Κριτικές αναφέρουν ότι μέσα καπνίζουν.",
+      "Οι πηγές διαφωνούν για την ώρα που ανοίγει. Το Google Maps δίνει 06:30 ως 00:00, και ως τη 01:00 Παρασκευή και Σάββατο. Το OpenStreetMap και ένας οδηγός του 2023 δίνουν 08:00 ως 00:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Δείχνουν ποδόσφαιρο;",
+     "a": "Ναι. Είναι ο σύνδεσμος φιλάθλων της Alki FC. Το 2023 έδειχνε ζωντανούς αγώνες σε τέσσερις μεγάλες οθόνες, κυρίως ποδόσφαιρο και μπάσκετ."
+    },
+    {
+     "q": "Μπορώ να πάρω πρωινό εκεί;",
+     "a": "Ναι. Η κουζίνα σερβίρει αγγλικό πρωινό, αλλά και μεζέδες και ψητά."
+    },
+    {
+     "q": "Είναι ανοιχτό τον χειμώνα;",
+     "a": "Ναι. Λειτουργεί όλο τον χρόνο, και τον χειμώνα ανάβει η ξυλόσομπα."
+    }
+   ]
+  },
+  "ru": {
+   "kicker": "Спорт-бар и гриль в Ороклини, район Ларнаки",
+   "seoTitle": "Alki Sports Grill & Bar, Ороклини: спорт, гриль и мезе",
+   "desc": "Гриль-бар и спорт-бар в Ороклини, клуб болельщиков ФК «Алки»: футбол на больших экранах, кипрское мезе, мясо на углях и английский завтрак.",
+   "lead": "Alki Sports Grill & Bar находится на улице Anexartisias, 3 в Ороклини, в районе Ларнаки. Это официальный клуб болельщиков ФК «Алки». Здесь не только бар, но и гриль-ресторан: мезе, мясо на углях и английский завтрак. На больших экранах показывают футбол и баскетбол.",
+   "beer": "Выбор небольшой: Carlsberg и John Smith's",
+   "food": "Полноценная кухня: мезе, мясо на углях, завтраки",
+   "sport": "Футбол и баскетбол на больших экранах",
+   "body": [
+    {
+     "h": "Спорт",
+     "p": [
+      "Бар — официальный клуб болельщиков ФК «Алки». В сентябре 2023 года здесь рассказали местному путеводителю, что показывают весь спорт в прямом эфире на четырёх больших экранах. По выходным обычно шли один греческий матч и один матч Премьер-лиги. Больше всего эфира достаётся футболу и баскетболу."
+     ]
+    },
+    {
+     "h": "Пиво и еда",
+     "p": [
+      "Пива немного. В 2023 году местный путеводитель называл разливные Carlsberg и John Smith's.",
+      "На кухне готовят кипрское мезе, мясо на углях, рыбу и английский завтрак."
+     ]
+    },
+    {
+     "h": "Место и часы работы",
+     "p": [
+      "Есть крытый двор, а через дорогу стоят ещё столики. Зимой топят дровяную печь. Есть бильярдный стол. В 2023 году с четверга по субботу играла живая греческая музыка. Авторы отзывов пишут, что внутри курят.",
+      "Источники расходятся во времени открытия. По Google Картам бар работает с 6:30 до полуночи, а в пятницу и субботу до 1:00. OpenStreetMap и путеводитель 2023 года указывают с 8:00 до полуночи."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Показывают ли здесь футбол?",
+     "a": "Да. Это клуб болельщиков ФК «Алки». В 2023 году спорт показывали на четырёх больших экранах, чаще всего футбол и баскетбол."
+    },
+    {
+     "q": "Можно ли здесь позавтракать?",
+     "a": "Да. Кухня готовит английский завтрак, а ещё мезе и мясо на гриле."
+    },
+    {
+     "q": "Работает ли бар зимой?",
+     "a": "Да. Он открыт круглый год, а зимой здесь топят дровяную печь."
+    }
+   ]
+  },
+  "he": {
+   "kicker": "בר ספורט וגריל באורוקליני, מחוז לרנקה",
+   "seoTitle": "Alki Sports Grill & Bar, אורוקליני: ספורט, גריל ומזה",
+   "desc": "גריל ובר ספורט באורוקליני, מועדון האוהדים של Alki FC: כדורגל על מסכים גדולים, מזה קפריסאי, גריל על פחמים וארוחת בוקר אנגלית.",
+   "lead": "Alki Sports Grill & Bar נמצא ברחוב Anexartisias 3 באורוקליני, במחוז לרנקה. זה מועדון האוהדים הרשמי של Alki FC. הוא מסעדת גריל לא פחות משהוא בר: מזה, גריל על פחמים וארוחת בוקר אנגלית. על מסכים גדולים משדרים כדורגל וכדורסל.",
+   "beer": "רשימה קצרה: Carlsberg ו־John Smith's",
+   "food": "מטבח מלא: מזה, גריל על פחמים, ארוחת בוקר",
+   "sport": "כדורגל וכדורסל על מסכים גדולים",
+   "body": [
+    {
+     "h": "ספורט",
+     "p": [
+      "הבר הוא מועדון האוהדים הרשמי של Alki FC. בספטמבר 2023 סיפרו כאן למדריך מקומי שמשדרים את כל הספורט בשידור חי על ארבעה מסכים גדולים. בסופי שבוע היו בדרך כלל משחק יווני אחד ומשחק אחד של הפרמייר ליג. כדורגל וכדורסל מקבלים את רוב זמן המסך."
+     ]
+    },
+    {
+     "h": "בירה ואוכל",
+     "p": [
+      "רשימת הבירות קצרה. ב־2023 ציין מדריך מקומי את Carlsberg ואת John Smith's מהחבית.",
+      "המטבח מגיש מזה קפריסאי, גריל על פחמים, דגים וארוחת בוקר אנגלית."
+     ]
+    },
+    {
+     "h": "המקום והשעות",
+     "p": [
+      "יש חצר מקורה, ועוד שולחנות מעבר לכביש. בחורף מדליקים תנור עצים. יש שולחן ביליארד. ב־2023 הייתה מוזיקה יוונית חיה מחמישי עד שבת. לפי הביקורות, מעשנים כאן גם בפנים.",
+      "המקורות לא מסכימים על שעת הפתיחה. לפי Google Maps המקום פתוח מ־06:30 עד 00:00, ובשישי ובשבת עד 01:00. לפי OpenStreetMap ולפי מדריך מ־2023, מ־08:00 עד 00:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "משדרים כאן כדורגל?",
+     "a": "כן. זה מועדון האוהדים של Alki FC. ב־2023 שודר כאן ספורט חי על ארבעה מסכים גדולים, בעיקר כדורגל וכדורסל."
+    },
+    {
+     "q": "אפשר לאכול שם ארוחת בוקר?",
+     "a": "כן. המטבח מגיש ארוחת בוקר אנגלית, וגם מזה וגריל."
+    },
+    {
+     "q": "המקום פתוח בחורף?",
+     "a": "כן. הוא פתוח כל השנה, ובחורף מדליקים תנור עצים."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Bar sportowy i grill w Oroklini, dystrykt Larnaki",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini: sport, grill i meze",
+   "desc": "Grill i bar sportowy w Oroklini, a zarazem klub kibiców Alki FC: piłka nożna na dużych ekranach, cypryjskie meze, grill na węglu i angielskie śniadanie.",
+   "lead": "Alki Sports Grill & Bar jest przy ulicy Anexartisias 3 w Oroklini, w dystrykcie Larnaki. To oficjalny klub kibiców Alki FC. Tyle tu restauracji z grillem, co baru: są meze, mięsa z grilla na węglu i angielskie śniadanie. Na dużych ekranach lecą mecze piłki nożnej i koszykówki.",
+   "beer": "Krótka lista: Carlsberg i John Smith's",
+   "food": "Pełna kuchnia: meze, grill na węglu, śniadania",
+   "sport": "Piłka nożna i koszykówka na dużych ekranach",
+   "body": [
+    {
+     "h": "Sport",
+     "p": [
+      "Bar jest oficjalnym klubem kibiców Alki FC. We wrześniu 2023 roku powiedział autorom lokalnego przewodnika, że pokazuje cały sport na żywo na czterech dużych ekranach. W weekendy leciał zwykle jeden mecz grecki i jeden z Premier League. Najwięcej czasu na ekranach mają piłka nożna i koszykówka."
+     ]
+    },
+    {
+     "h": "Piwo i jedzenie",
+     "p": [
+      "Wybór piwa jest skromny. W 2023 roku lokalny przewodnik podawał, że z beczki leją Carlsberg i John Smith's.",
+      "Kuchnia podaje cypryjskie meze, mięsa z grilla na węglu, ryby i angielskie śniadanie."
+     ]
+    },
+    {
+     "h": "Lokal i godziny",
+     "p": [
+      "Jest zadaszone patio, a po drugiej stronie ulicy stoją kolejne stoliki. Zimą rozpala się piec na drewno. Jest stół bilardowy. W 2023 roku od czwartku do soboty grano na żywo muzykę grecką. Recenzenci piszą, że w środku ludzie palą papierosy.",
+      "Źródła różnie podają godzinę otwarcia. Według Map Google bar działa od 06:30 do 00:00, a w piątek i sobotę do 01:00. OpenStreetMap i przewodnik z 2023 roku podają od 08:00 do 00:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Czy pokazują mecze piłki nożnej?",
+     "a": "Tak. To klub kibiców Alki FC. W 2023 roku pokazywał sport na żywo na czterech dużych ekranach, głównie piłkę nożną i koszykówkę."
+    },
+    {
+     "q": "Czy można tam zjeść śniadanie?",
+     "a": "Tak. Kuchnia podaje angielskie śniadanie, a do tego meze i dania z grilla."
+    },
+    {
+     "q": "Czy bar działa zimą?",
+     "a": "Tak. Jest otwarty cały rok, a zimą rozpala się w nim piec na drewno."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Sportsbar mit Grill in Oroklini, Bezirk Larnaka",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini: Sport, Grill und Meze",
+   "desc": "Grill und Sportsbar in Oroklini, zugleich Fanclub von Alki FC: Fußball auf großen Bildschirmen, zyprische Meze, Holzkohlegrill und englisches Frühstück.",
+   "lead": "Alki Sports Grill & Bar liegt in der Anexartisias Street 3 in Oroklini, Bezirk Larnaka. Das Lokal ist der offizielle Fanclub von Alki FC. Es ist genauso Grillrestaurant wie Bar, mit Meze, Gerichten vom Holzkohlegrill und englischem Frühstück. Auf großen Bildschirmen laufen Fußball und Basketball.",
+   "beer": "Kleine Auswahl: Carlsberg und John Smith's",
+   "food": "Volle Küche: Meze, Holzkohlegrill, Frühstück",
+   "sport": "Fußball und Basketball auf großen Bildschirmen",
+   "body": [
+    {
+     "h": "Sport auf den Bildschirmen",
+     "p": [
+      "Die Bar ist der offizielle Fanclub von Alki FC. Im September 2023 sagte sie einem lokalen Guide, sie zeige alle Sportübertragungen live auf vier großen Bildschirmen. Am Wochenende lief meist ein griechisches Spiel und eines aus der Premier League. Fußball und Basketball laufen am häufigsten."
+     ]
+    },
+    {
+     "h": "Bier und Essen",
+     "p": [
+      "Die Bierauswahl ist klein. 2023 nannte ein lokaler Guide Carlsberg und John Smith's vom Fass.",
+      "Die Küche bietet zyprische Meze, Gerichte vom Holzkohlegrill, Fisch und englisches Frühstück."
+     ]
+    },
+    {
+     "h": "Das Lokal und die Öffnungszeiten",
+     "p": [
+      "Es gibt einen überdachten Hof und weitere Tische auf der anderen Straßenseite. Im Winter brennt ein Kaminofen. Außerdem steht ein Billardtisch bereit. 2023 gab es donnerstags bis samstags griechische Livemusik. In Bewertungen heißt es, dass drinnen geraucht wird.",
+      "Bei der Öffnungszeit sind sich die Quellen uneinig. Google Maps nennt 6:30 Uhr bis Mitternacht, freitags und samstags bis 1 Uhr. OpenStreetMap und ein Guide von 2023 nennen 8 Uhr bis Mitternacht."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Wird dort Fußball gezeigt?",
+     "a": "Ja. Die Bar ist der Fanclub von Alki FC. 2023 zeigte sie Live-Sport auf vier großen Bildschirmen, vor allem Fußball und Basketball."
+    },
+    {
+     "q": "Kann man dort frühstücken?",
+     "a": "Ja. Die Küche serviert englisches Frühstück, außerdem Meze und Gegrilltes."
+    },
+    {
+     "q": "Hat die Bar im Winter geöffnet?",
+     "a": "Ja. Sie ist das ganze Jahr geöffnet, und im Winter brennt ein Kaminofen."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "Sportbar och grill i Oroklini i distriktet Larnaca",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini: sport, grill och meze",
+   "desc": "Grill och sportbar i Oroklini som är supporterklubb för Alki FC: fotboll på stora skärmar, cypriotisk meze, kolgrill och engelsk frukost.",
+   "lead": "Alki Sports Grill & Bar ligger på Anexartisias Street 3 i Oroklini, i distriktet Larnaca. Det är den officiella supporterklubben för Alki FC. Stället är lika mycket grillrestaurang som bar, med meze, mat från kolgrillen och engelsk frukost. På stora skärmar visas fotboll och basket.",
+   "beer": "Kort lista: Carlsberg och John Smith's",
+   "food": "Fullt kök: meze, kolgrill, frukost",
+   "sport": "Fotboll och basket på stora skärmar",
+   "body": [
+    {
+     "h": "Sport på skärmarna",
+     "p": [
+      "Baren är den officiella supporterklubben för Alki FC. I september 2023 berättade den för en lokal guide att den visade all livesport på fyra stora skärmar. På helgerna var det oftast en grekisk match och en match från Premier League. Fotboll och basket får mest tid på skärmarna."
+     ]
+    },
+    {
+     "h": "Öl och mat",
+     "p": [
+      "Öllistan är kort. År 2023 räknade en lokal guide upp Carlsberg och John Smith's på fat.",
+      "Köket serverar cypriotisk meze, mat från kolgrillen, fisk och engelsk frukost."
+     ]
+    },
+    {
+     "h": "Lokalen och öppettiderna",
+     "p": [
+      "Det finns en överbyggd innergård och fler bord på andra sidan vägen. På vintern brinner det i vedkaminen. Det finns ett biljardbord. Under 2023 var det grekisk livemusik torsdag till lördag. Recensenter berättar att gästerna röker inomhus.",
+      "Källorna är oense om när baren öppnar. Google Maps anger 06.30–00.00, och till 01.00 på fredagar och lördagar. OpenStreetMap och en guide från 2023 anger 08.00–00.00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Visar de fotboll?",
+     "a": "Ja. Det är supporterklubben för Alki FC. Under 2023 visade baren livesport på fyra stora skärmar, mest fotboll och basket."
+    },
+    {
+     "q": "Kan jag äta frukost där?",
+     "a": "Ja. Köket serverar engelsk frukost och dessutom meze och grillat."
+    },
+    {
+     "q": "Har baren öppet på vintern?",
+     "a": "Ja. Den har öppet året runt, och på vintern brinner det i vedkaminen."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Bar sportiv cu grătar în Oroklini, districtul Larnaca",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini: sport, grătar și meze",
+   "desc": "Grătar și bar sportiv în Oroklini, clubul suporterilor Alki FC: fotbal pe ecrane mari, meze cipriote, grătar pe cărbuni și mic dejun englezesc.",
+   "lead": "Alki Sports Grill & Bar se află pe strada Anexartisias 3, în Oroklini, districtul Larnaca. E clubul oficial al suporterilor echipei Alki FC. E la fel de mult restaurant cu grătar cât e bar: are meze, carne pe cărbuni și mic dejun englezesc. Pe ecrane mari se văd meciuri de fotbal și de baschet.",
+   "beer": "Listă scurtă: Carlsberg și John Smith's",
+   "food": "Bucătărie completă: meze, grătar pe cărbuni, mic dejun",
+   "sport": "Fotbal și baschet pe ecrane mari",
+   "body": [
+    {
+     "h": "Sport la TV",
+     "p": [
+      "Barul e clubul oficial al suporterilor Alki FC. În septembrie 2023 i-a spus unui ghid local că transmite tot sportul în direct, pe patru ecrane mari. În weekend era de obicei un meci din campionatul Greciei și unul din Premier League. Fotbalul și baschetul ocupă cel mai mult timp pe ecrane."
+     ]
+    },
+    {
+     "h": "Bere și mâncare",
+     "p": [
+      "Lista de beri e scurtă. În 2023, un ghid local trecea la halbă Carlsberg și John Smith's.",
+      "Bucătăria are meze cipriote, grătare pe cărbuni, pește și mic dejun englezesc."
+     ]
+    },
+    {
+     "h": "Locul și programul",
+     "p": [
+      "Există o curte acoperită și alte mese peste drum. Iarna se aprinde o sobă cu lemne. Barul are și o masă de biliard. În 2023, de joi până sâmbătă se cânta muzică grecească live. Din recenzii reiese că se fumează înăuntru.",
+      "Sursele nu se înțeleg asupra orei de deschidere. Google Maps dă 06:30–00:00, iar vinerea și sâmbăta până la 01:00. OpenStreetMap și un ghid din 2023 dau 08:00–00:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Se transmit meciuri de fotbal?",
+     "a": "Da. Barul e clubul suporterilor Alki FC. În 2023 transmitea sport în direct pe patru ecrane mari, mai ales fotbal și baschet."
+    },
+    {
+     "q": "Pot lua micul dejun aici?",
+     "a": "Da. Bucătăria servește mic dejun englezesc, dar și meze și grătare."
+    },
+    {
+     "q": "E deschis iarna?",
+     "a": "Da. E deschis tot anul, iar iarna se aprinde soba cu lemne."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Bar sportif et grill à Oroklini, district de Larnaca",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini : sport, grill et meze",
+   "desc": "Grill et bar sportif à Oroklini, club des supporters de l’Alki FC : football sur grands écrans, meze, grillades au charbon de bois et petit-déjeuner anglais.",
+   "lead": "Alki Sports Grill & Bar se trouve au 3 rue Anexartisias, à Oroklini, dans le district de Larnaca. C’est le club officiel des supporters de l’Alki FC. On y vient autant pour manger que pour boire : meze, grillades au charbon de bois et petit-déjeuner anglais. De grands écrans diffusent du football et du basket.",
+   "beer": "Courte liste : Carlsberg et John Smith’s",
+   "food": "Cuisine complète : meze, grillades au charbon, petit-déjeuner",
+   "sport": "Football et basket sur grands écrans",
+   "body": [
+    {
+     "h": "Le sport",
+     "p": [
+      "Le bar est le club officiel des supporters de l’Alki FC. En septembre 2023, il a expliqué à un guide local qu’il diffusait tout le sport en direct sur quatre grands écrans. Le week-end, il y avait en général un match grec et un match de Premier League. Ce sont le football et le basket qui passent le plus à l’écran."
+     ]
+    },
+    {
+     "h": "Bière et cuisine",
+     "p": [
+      "La liste des bières est courte. En 2023, un guide local citait la Carlsberg et la John Smith’s à la pression.",
+      "La cuisine sert des meze chypriotes, des grillades au charbon de bois, du poisson et un petit-déjeuner anglais."
+     ]
+    },
+    {
+     "h": "Le lieu et les horaires",
+     "p": [
+      "Il y a une cour couverte, et d’autres tables de l’autre côté de la rue. En hiver, on allume un poêle à bois. Il y a aussi une table de billard. En 2023, des musiciens jouaient de la musique grecque du jeudi au samedi. Des avis signalent qu’on fume à l’intérieur.",
+      "Les sources ne donnent pas la même heure d’ouverture. Google Maps indique de 6 h 30 à minuit, et jusqu’à 1 h le vendredi et le samedi. OpenStreetMap et un guide de 2023 indiquent de 8 h à minuit."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Peut-on y voir le football ?",
+     "a": "Oui. C’est le club des supporters de l’Alki FC. En 2023, il diffusait le sport en direct sur quatre grands écrans, surtout du football et du basket."
+    },
+    {
+     "q": "Peut-on y prendre le petit-déjeuner ?",
+     "a": "Oui. La cuisine sert un petit-déjeuner anglais, et aussi des meze et des grillades."
+    },
+    {
+     "q": "Est-il ouvert en hiver ?",
+     "a": "Oui. Il est ouvert toute l’année, et un poêle à bois chauffe la salle en hiver."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Sportbár és grill Orokliniben, Larnaca kerületben",
+   "seoTitle": "Alki Sports Grill & Bar, Oroklini: sport, grill és meze",
+   "desc": "Grill és sportbár Orokliniben, az Alki FC szurkolói klubja: foci nagy képernyőkön, ciprusi meze, faszenes grill és angol reggeli.",
+   "lead": "Az Alki Sports Grill & Bar Orokliniben, az Anexartisias utca 3. szám alatt van, Larnaca kerületben. Ez az Alki FC hivatalos szurkolói klubja. Legalább annyira grillétterem, mint bár: meze, faszénen sült húsok és angol reggeli kerül az asztalra. A nagy képernyőkön futball és kosárlabda megy.",
+   "beer": "Rövid lista: Carlsberg és John Smith's",
+   "food": "Teljes konyha: meze, faszenes grill, reggeli",
+   "sport": "Futball és kosárlabda nagy képernyőkön",
+   "body": [
+    {
+     "h": "Sport",
+     "p": [
+      "A bár az Alki FC hivatalos szurkolói klubja. 2023 szeptemberében egy helyi kalauznak azt mondták, hogy minden élő sporteseményt négy nagy képernyőn közvetítenek. Hétvégén általában egy görög meccs és egy Premier League-meccs ment. A legtöbb képernyőidőt a futball és a kosárlabda kapja."
+     ]
+    },
+    {
+     "h": "Sör és ételek",
+     "p": [
+      "A sörlista rövid. Egy helyi kalauz szerint 2023-ban Carlsberg és John Smith's volt csapon.",
+      "A konyhán ciprusi meze, faszénen sült húsok, hal és angol reggeli készül."
+     ]
+    },
+    {
+     "h": "A hely és a nyitvatartás",
+     "p": [
+      "Van egy fedett udvar, és az út túloldalán további asztalok állnak. Télen begyújtják a kályhát. Biliárdasztal is van. 2023-ban csütörtöktől szombatig görög élőzene szólt. Az értékelők arról írnak, hogy bent is dohányoznak.",
+      "A források nem egyeznek abban, mikor nyit. A Google Térkép szerint 6:30-tól éjfélig, pénteken és szombaton 1:00-ig van nyitva. Az OpenStreetMap és egy 2023-as kalauz 8:00-tól éjfélig tartó nyitvatartást ír."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Közvetítenek focit?",
+     "a": "Igen. Ez az Alki FC szurkolói klubja. 2023-ban négy nagy képernyőn mutatták az élő sporteseményeket, főleg futballt és kosárlabdát."
+    },
+    {
+     "q": "Lehet ott reggelizni?",
+     "a": "Igen. A konyhán angol reggeli is van, emellett meze és grillételek."
+    },
+    {
+     "q": "Nyitva van télen?",
+     "a": "Igen. Egész évben nyitva van, télen pedig begyújtják a kályhát."
+    }
+   ]
+  }
+ }
+}

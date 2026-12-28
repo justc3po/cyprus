@@ -29,6 +29,8 @@ export const wineryArts = () => ["grapes", "barrel"];
 export const bikeArts = (c: { vehicles: string[] }) => { const quad = c.vehicles.some((v) => v === "quad" || v === "buggy"), two = c.vehicles.some((v) => v !== "quad" && v !== "buggy"); return quad && two ? ["quad", "scooter"] : quad ? ["quad"] : ["scooter"]; };
 /** Rooftop bars without a photo of their own: sushi where it is the kitchen, a cocktail or a glass of wine elsewhere. */
 export const roofArts = (b: { slug: string }) => (["7-skies", "hippocampus"].includes(b.slug) ? ["sushi"] : ["cocktail", "wine"]);
+/** Beer bars without a photo of their own: a pint, or a screen with a match for a sports bar. */
+export const beerArts = (b: { kind: string; sport: boolean }) => (b.kind === "sports" ? ["match", "beer"] : b.kind === "brewery" ? ["beer", "barrel"] : ["beer"]);
 export const parkArts = (kind: string) => (kind === "park" ? ["slide"] : kind === "sea-park" ? ["slide", "waves"] : ["pool", "slide"]);
 /** Golf: a flag on the green for a course or a range, a ball in front of a screen for a simulator. */
 export const golfArts = (c: { features: string[] }) => (c.features.includes("simulator") && !c.features.includes("range") ? ["golfsim"] : ["golf"]);
@@ -69,9 +71,10 @@ export const parkPic = (group: string) => pic(({ parks: ["parks-slides", "50% 45
 export const golfPic = (group: string) => pic(({ courses: ["golf-fairway", "50% 62%"], practice: ["golf-club-ball", "50% 55%"], guide: ["golf-practice", "50% 45%"] } as Record<string, Pic>)[group]);
 export const divePic = (area: string) => pic(({ "ayia-napa": ["places/konnos-bay", "50% 62%"], larnaca: ["diving-divers", "50% 45%"], limassol: ["places/cape-aspro-pissouri", "50% 45%"], paphos: ["diving-geronisos", "50% 55%"], latchi: ["area-blue-lagoon", "50% 50%"], guide: ["diving-divers", "50% 40%"] } as Record<string, Pic>)[area]);
 export const roofPic = (area: string) => pic(({ nicosia: ["spa-hamam", "50% 45%"], limassol: ["rooftops-evening", "50% 62%"], larnaca: ["places/foinikoudes-larnaca", "50% 60%"], "ayia-napa": ["places/konnos-bay", "50% 62%"], paphos: ["places/paphos-harbour", "50% 60%"] } as Record<string, Pic>)[area]);
+export const beerPic = (area: string) => pic(({ nicosia: ["spa-hamam", "50% 45%"], limassol: ["town-limassol", "50% 35%"], larnaca: ["town-larnaca", "50% 60%"], "ayia-napa": ["town-ayia-napa", "50% 62%"], paphos: ["places/paphos-harbour", "50% 60%"] } as Record<string, Pic>)[area]);
 export const beachPic = (slug: string) => pic(BEACH_PIC[slug] ?? ["hero-petra-tou-romiou"]);
 export const sectionPic: Record<string, ImageMetadata | undefined> = {
-  weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), diving: P("diving-wreck"), rooftops: P("rooftops-evening"), rent: P("rent-road-faleia"),
+  weather: P("weather-konnos"), places: P("places-kourion"), beaches: P("beaches-fig-tree-bay"), clubs: P("clubs-beach"), parks: P("parks-slides"), hikes: P("hikes-akamas"), golf: P("golf-course"), diving: P("diving-wreck"), rooftops: P("rooftops-evening"), beer: P("beer-jugs"), rent: P("rent-road-faleia"),
   food: P("food-meze"), cafes: P("cafes-coffee"), wineries: P("wineries-vineyard"), bikes: P("bikes-akamas-track"), dp: P("daypass-coral-bay-pool"), spa: P("spa-hamam"), hotels: P("hotels-terrace"), guides: P("places/agros"),
 };
 

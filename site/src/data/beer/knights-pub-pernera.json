@@ -1,0 +1,564 @@
+{
+ "slug": "knights-pub-pernera",
+ "name": "Knight's Pub Restaurant",
+ "area": "ayia-napa",
+ "weather": "protaras",
+ "lat": 35.0311126,
+ "lng": 34.0366554,
+ "street": "Pernera Avenue 58, Pernera",
+ "kind": "pub",
+ "sport": true,
+ "taps": 11,
+ "winter": "closed",
+ "hours": [
+  {
+   "t": [
+    "12:00",
+    "01:00"
+   ]
+  }
+ ],
+ "hoursFrom": "site",
+ "tags": [
+  "food",
+  "games",
+  "terrace"
+ ],
+ "phone": "+357 23 831497",
+ "gmaps": "5997345952264280482",
+ "site": "https://www.knightsgastropub.com/",
+ "fb": "https://www.facebook.com/KnightsPub1988/",
+ "ig": "knights_pub_restaurant",
+ "posts": [
+  {
+   "id": "DfNU1NxERpP",
+   "by": "knights_pub_restaurant",
+   "date": "2026-11-01",
+   "own": true
+  },
+  {
+   "id": "DfFmhLnE-Co",
+   "by": "knights_pub_restaurant",
+   "date": "2026-10-29",
+   "own": true,
+   "reel": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "own",
+   "name": "Knight's: website",
+   "url": "https://www.knightsgastropub.com/"
+  },
+  {
+   "kind": "news",
+   "name": "Cyprus Mail restaurant review",
+   "url": "https://cyprus-mail.com/2024/11/13/restaurant-review-knights-pub-protaras",
+   "date": "2024-11-13"
+  },
+  {
+   "kind": "listing",
+   "name": "Wanderlog",
+   "url": "https://wanderlog.com/place/details/2076320",
+   "date": "2026-10-17"
+  },
+  {
+   "kind": "listing",
+   "name": "TripAligner listing",
+   "url": "https://tripaligner.com/countries/cyprus-30/destinations/gazimagusa-4542/places/knights-pub-restaurant-1910307"
+  }
+ ],
+ "checked": "2026-12-28",
+ "text": {
+  "en": {
+   "kicker": "A family-run pub with 11 draught beers in Pernera",
+   "seoTitle": "Knight's Pub Restaurant, Pernera: pub with live sport",
+   "desc": "A family-run pub in Pernera since 1988, with 11 draught beers, steaks and ribs, and live sport on HD screens. Closed in winter.",
+   "lead": "Knight's Pub Restaurant is on Pernera Avenue in Pernera, Protaras. Four brothers run it as a family business, and it has been open since 1988. It pours 11 draught beers and has a full kitchen. It closes for the winter.",
+   "beer": "11 draught beers, cocktails and wine",
+   "food": "Full kitchen: steaks, ribs, burgers",
+   "sport": "Live sport on HD screens",
+   "body": [
+    {
+     "h": "Beer and food",
+     "p": [
+      "The pub's site speaks of 11 different draught beers but does not name them. There are also cocktails and a large wine list.",
+      "The kitchen serves pub food: steaks, ribs, burgers, lasagne and home-made desserts. In November 2024 starters cost €5 to €10 and mains €10 to €35, according to a Cyprus Mail review."
+     ]
+    },
+    {
+     "h": "Sport and pool",
+     "p": [
+      "Live sport plays on HD screens. Google reviewers mention watching football and playing pool. There is outdoor seating."
+     ]
+    },
+    {
+     "h": "Season",
+     "p": [
+      "Knight's closes for the winter. Google Maps now shows it as temporarily closed, and its Instagram posts stop at the start of November 2026. The hours in the box are the season hours. Check its Instagram or Facebook for the date it opens again."
+     ]
+    }
+   ],
+   "photosText": "Posts from the bar's own Instagram, October to November 2026.",
+   "posts": {
+    "DfNU1NxERpP": "Two of the team in front of the bar, November 2026",
+    "DfFmhLnE-Co": "The chef on fresh produce from the farm, October 2026"
+   },
+   "faq": [
+    {
+     "q": "Is Knight's open in winter?",
+     "a": "No. It closes for the winter. Google Maps shows it as temporarily closed, and its Instagram posts stop in early November 2026."
+    },
+    {
+     "q": "Do they show football?",
+     "a": "Yes. The pub shows live sport on HD screens, and reviewers mention watching football there."
+    },
+    {
+     "q": "How much does a meal cost?",
+     "a": "In November 2024 starters were €5 to €10 and mains €10 to €35."
+    }
+   ]
+  },
+  "el": {
+   "kicker": "Οικογενειακή παμπ με 11 βαρελίσιες μπίρες στην Περνέρα",
+   "seoTitle": "Knight's Pub Restaurant, Περνέρα: παμπ με αγώνες στην οθόνη",
+   "desc": "Οικογενειακή παμπ στην Περνέρα από το 1988, με 11 βαρελίσιες μπίρες, μπριζόλες και ribs, και ζωντανούς αγώνες σε οθόνες HD. Κλειστή τον χειμώνα.",
+   "lead": "Το Knight's Pub Restaurant βρίσκεται στη λεωφόρο Perneras, στην Περνέρα του Πρωταρά. Το έχουν τέσσερα αδέλφια ως οικογενειακή επιχείρηση, και λειτουργεί από το 1988. Έχει 11 βαρελίσιες μπίρες και πλήρη κουζίνα. Τον χειμώνα κλείνει.",
+   "beer": "11 βαρελίσιες μπίρες, κοκτέιλ και κρασί",
+   "food": "Πλήρης κουζίνα: μπριζόλες, ribs, μπέργκερ",
+   "sport": "Ζωντανοί αγώνες σε οθόνες HD",
+   "body": [
+    {
+     "h": "Μπίρα και φαγητό",
+     "p": [
+      "Ο ιστότοπος της παμπ μιλά για 11 διαφορετικές βαρελίσιες μπίρες, αλλά δεν τις κατονομάζει. Υπάρχουν επίσης κοκτέιλ και μεγάλη λίστα κρασιών.",
+      "Η κουζίνα σερβίρει φαγητό παμπ: μπριζόλες, ribs, μπέργκερ, λαζάνια και σπιτικά γλυκά. Τον Νοέμβριο του 2024 τα ορεκτικά κόστιζαν 5 έως 10 € και τα κυρίως 10 έως 35 €, σύμφωνα με κριτική της Cyprus Mail."
+     ]
+    },
+    {
+     "h": "Αθλητικά και μπιλιάρδο",
+     "p": [
+      "Οι ζωντανοί αγώνες παίζουν σε οθόνες HD. Χρήστες του Google γράφουν ότι είδαν ποδόσφαιρο και έπαιξαν μπιλιάρδο. Υπάρχουν τραπέζια έξω."
+     ]
+    },
+    {
+     "h": "Σεζόν",
+     "p": [
+      "Το Knight's κλείνει τον χειμώνα. Το Google Maps το δείχνει τώρα προσωρινά κλειστό, και οι αναρτήσεις του στο Instagram σταματούν στις αρχές Νοεμβρίου 2026. Το ωράριο στο πλαίσιο είναι αυτό της σεζόν. Για την ημερομηνία που ανοίγει ξανά, δείτε το Instagram ή το Facebook του."
+     ]
+    }
+   ],
+   "photosText": "Αναρτήσεις από το Instagram του ίδιου του μπαρ, Οκτώβριος και Νοέμβριος 2026.",
+   "posts": {
+    "DfNU1NxERpP": "Δύο από την ομάδα μπροστά στο μπαρ, Νοέμβριος 2026",
+    "DfFmhLnE-Co": "Η κουζίνα για τα φρέσκα προϊόντα από τη φάρμα, Οκτώβριος 2026"
+   },
+   "faq": [
+    {
+     "q": "Είναι ανοιχτό το Knight's τον χειμώνα;",
+     "a": "Όχι. Τον χειμώνα κλείνει. Το Google Maps το δείχνει προσωρινά κλειστό, και οι αναρτήσεις του στο Instagram σταματούν στις αρχές Νοεμβρίου 2026."
+    },
+    {
+     "q": "Δείχνουν ποδόσφαιρο;",
+     "a": "Ναι. Η παμπ δείχνει ζωντανούς αγώνες σε οθόνες HD, και χρήστες γράφουν ότι είδαν εκεί ποδόσφαιρο."
+    },
+    {
+     "q": "Πόσο κοστίζει ένα γεύμα;",
+     "a": "Τον Νοέμβριο του 2024 τα ορεκτικά ήταν 5 έως 10 € και τα κυρίως 10 έως 35 €."
+    }
+   ]
+  },
+  "ru": {
+   "kicker": "Семейный паб с 11 сортами на кранах в Пернере",
+   "seoTitle": "Knight's Pub Restaurant, Пернера: паб и спорт в эфире",
+   "desc": "Семейный паб в Пернере с 1988 года: 11 сортов разливного пива, стейки и рёбрышки, спорт в прямом эфире на HD-экранах. Зимой закрыт.",
+   "lead": "Knight's Pub Restaurant находится на проспекте Pernera в Пернере, в Протарасе. Это семейное дело четырёх братьев, паб работает с 1988 года. Здесь 11 сортов разливного пива и полноценная кухня. На зиму паб закрывается.",
+   "beer": "11 сортов на кранах, коктейли и вино",
+   "food": "Полноценная кухня: стейки, рёбрышки, бургеры",
+   "sport": "Спорт в прямом эфире на HD-экранах",
+   "body": [
+    {
+     "h": "Пиво и еда",
+     "p": [
+      "На сайте паба говорится об 11 разных сортах разливного пива, но названий нет. Есть ещё коктейли и большая винная карта.",
+      "Кухня готовит пабную еду: стейки, рёбрышки, бургеры, лазанью и домашние десерты. В ноябре 2024 года закуски стоили от 5 до 10 €, основные блюда от 10 до 35 €, по данным обзора Cyprus Mail."
+     ]
+    },
+    {
+     "h": "Спорт и бильярд",
+     "p": [
+      "Спорт показывают в прямом эфире на HD-экранах. В отзывах на Google пишут, что смотрели здесь футбол и играли в бильярд. Есть места на улице."
+     ]
+    },
+    {
+     "h": "Сезон",
+     "p": [
+      "На зиму Knight's закрывается. Сейчас в Google Картах он значится временно закрытым, а посты в Instagram обрываются в начале ноября 2026 года. Часы в блоке «Коротко» сезонные. Дату открытия смотрите в Instagram или Facebook паба."
+     ]
+    }
+   ],
+   "photosText": "Посты из Instagram самого бара, с октября по ноябрь 2026 года.",
+   "posts": {
+    "DfNU1NxERpP": "Двое из команды перед баром, ноябрь 2026 года",
+    "DfFmhLnE-Co": "Шеф-повар о свежих продуктах с фермы, октябрь 2026 года"
+   },
+   "faq": [
+    {
+     "q": "Работает ли Knight's зимой?",
+     "a": "Нет. На зиму паб закрывается. В Google Картах он значится временно закрытым, а посты в Instagram обрываются в начале ноября 2026 года."
+    },
+    {
+     "q": "Показывают ли здесь футбол?",
+     "a": "Да. Паб показывает спорт в прямом эфире на HD-экранах, и в отзывах упоминают просмотр футбола."
+    },
+    {
+     "q": "Сколько стоит поесть?",
+     "a": "В ноябре 2024 года закуски стоили от 5 до 10 €, основные блюда от 10 до 35 €."
+    }
+   ]
+  },
+  "he": {
+   "kicker": "פאב משפחתי עם 11 בירות מהחבית בפרנרה",
+   "seoTitle": "Knight's Pub Restaurant, פרנרה: פאב עם ספורט בשידור חי",
+   "desc": "פאב משפחתי בפרנרה מאז 1988, עם 11 בירות מהחבית, סטייקים וצלעות, וספורט חי על מסכי HD. סגור בחורף.",
+   "lead": "Knight's Pub Restaurant נמצא בשדרת Pernera בפרנרה, פרוטרס. ארבעה אחים מנהלים אותו כעסק משפחתי, והוא פתוח מאז 1988. יש בו 11 בירות מהחבית ומטבח מלא. בחורף הוא נסגר.",
+   "beer": "11 בירות מהחבית, קוקטיילים ויין",
+   "food": "מטבח מלא: סטייקים, צלעות, המבורגרים",
+   "sport": "ספורט חי על מסכי HD",
+   "body": [
+    {
+     "h": "בירה ואוכל",
+     "p": [
+      "באתר של הפאב מדובר על 11 בירות שונות מהחבית, אבל השמות לא מופיעים. יש גם קוקטיילים ורשימת יינות גדולה.",
+      "המטבח מגיש אוכל של פאב: סטייקים, צלעות, המבורגרים, לזניה וקינוחים ביתיים. לפי ביקורת ב־Cyprus Mail, בנובמבר 2024 מנות פתיחה עלו €5 עד €10 ומנות עיקריות €10 עד €35."
+     ]
+    },
+    {
+     "h": "ספורט וביליארד",
+     "p": [
+      "ספורט חי משודר על מסכי HD. בביקורות ב־Google מספרים על צפייה בכדורגל ועל משחקי ביליארד. יש ישיבה בחוץ."
+     ]
+    },
+    {
+     "h": "עונה",
+     "p": [
+      "Knight's נסגר לחורף. ב־Google Maps הוא מופיע כרגע כסגור זמנית, והפוסטים שלו באינסטגרם נעצרים בתחילת נובמבר 2026. השעות בתיבה הן שעות העונה. את תאריך הפתיחה מחדש בדקו באינסטגרם או בפייסבוק שלו."
+     ]
+    }
+   ],
+   "photosText": "פוסטים מהאינסטגרם של הבר עצמו, מאוקטובר עד נובמבר 2026.",
+   "posts": {
+    "DfNU1NxERpP": "שניים מהצוות מול הבר, נובמבר 2026",
+    "DfFmhLnE-Co": "ראש המטבח על תוצרת טרייה מהחווה, אוקטובר 2026"
+   },
+   "faq": [
+    {
+     "q": "Knight's פתוח בחורף?",
+     "a": "לא. הוא נסגר לחורף. ב־Google Maps הוא מופיע כסגור זמנית, והפוסטים שלו באינסטגרם נעצרים בתחילת נובמבר 2026."
+    },
+    {
+     "q": "משדרים כאן כדורגל?",
+     "a": "כן. הפאב משדר ספורט חי על מסכי HD, ובביקורות מספרים על צפייה בכדורגל."
+    },
+    {
+     "q": "כמה עולה ארוחה?",
+     "a": "בנובמבר 2024 מנות פתיחה עלו €5 עד €10 ומנות עיקריות €10 עד €35."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Rodzinny pub z 11 piwami z beczki w Pernerze",
+   "seoTitle": "Knight's Pub Restaurant, Pernera: pub ze sportem na żywo",
+   "desc": "Rodzinny pub w Pernerze, działa od 1988 roku: 11 piw z beczki, steki i żeberka oraz sport na żywo na ekranach HD. Zimą zamknięty.",
+   "lead": "Knight's Pub Restaurant jest przy Pernera Avenue w Pernerze, w Protaras. Prowadzi go rodzinnie czterech braci, a działa od 1988 roku. Leje 11 piw z beczki i ma pełną kuchnię. Na zimę się zamyka.",
+   "beer": "11 piw z beczki, koktajle i wino",
+   "food": "Pełna kuchnia: steki, żeberka, burgery",
+   "sport": "Sport na żywo na ekranach HD",
+   "body": [
+    {
+     "h": "Piwo i jedzenie",
+     "p": [
+      "Strona pubu mówi o 11 różnych piwach z beczki, ale ich nie wymienia. Są też koktajle i długa karta win.",
+      "Kuchnia podaje pubowe jedzenie: steki, żeberka, burgery, lasagne i domowe desery. Według recenzji w Cyprus Mail w listopadzie 2024 roku przystawki kosztowały od 5 do 10 €, a dania główne od 10 do 35 €."
+     ]
+    },
+    {
+     "h": "Sport i bilard",
+     "p": [
+      "Sport na żywo leci na ekranach HD. Recenzenci w Google wspominają oglądanie meczów piłki nożnej i grę w bilard. Są miejsca na zewnątrz."
+     ]
+    },
+    {
+     "h": "Sezon",
+     "p": [
+      "Knight's na zimę się zamyka. Mapy Google pokazują go teraz jako tymczasowo zamknięty, a posty na Instagramie urywają się na początku listopada 2026 roku. Godziny w ramce to godziny w sezonie. Datę ponownego otwarcia sprawdź na Instagramie albo Facebooku pubu."
+     ]
+    }
+   ],
+   "photosText": "Posty z Instagrama baru, od października do listopada 2026 roku.",
+   "posts": {
+    "DfNU1NxERpP": "Dwie osoby z obsługi przed barem, listopad 2026",
+    "DfFmhLnE-Co": "Szef kuchni o świeżych produktach z farmy, październik 2026"
+   },
+   "faq": [
+    {
+     "q": "Czy Knight's działa zimą?",
+     "a": "Nie. Na zimę się zamyka. Mapy Google pokazują go jako tymczasowo zamknięty, a posty na Instagramie urywają się na początku listopada 2026 roku."
+    },
+    {
+     "q": "Czy pokazują mecze piłki nożnej?",
+     "a": "Tak. Pub pokazuje sport na żywo na ekranach HD, a recenzenci wspominają oglądanie tu meczów."
+    },
+    {
+     "q": "Ile kosztuje posiłek?",
+     "a": "W listopadzie 2024 roku przystawki kosztowały od 5 do 10 €, a dania główne od 10 do 35 €."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Familienpub mit 11 Fassbieren in Pernera",
+   "seoTitle": "Knight's Pub Restaurant, Pernera: Pub mit Live-Sport",
+   "desc": "Familiengeführtes Pub in Pernera seit 1988, mit 11 Fassbieren, Steaks und Ribs und Live-Sport auf HD-Bildschirmen. Im Winter geschlossen.",
+   "lead": "Knight's Pub Restaurant liegt an der Pernera Avenue in Pernera, Protaras. Vier Brüder führen es als Familienbetrieb, geöffnet ist es seit 1988. Es gibt 11 Biere vom Fass und eine volle Küche. Im Winter ist das Pub geschlossen.",
+   "beer": "11 Fassbiere, Cocktails und Wein",
+   "food": "Volle Küche: Steaks, Ribs, Burger",
+   "sport": "Live-Sport auf HD-Bildschirmen",
+   "body": [
+    {
+     "h": "Bier und Essen",
+     "p": [
+      "Die Website des Pubs spricht von 11 verschiedenen Fassbieren, nennt sie aber nicht. Außerdem gibt es Cocktails und eine große Weinkarte.",
+      "Die Küche serviert Pubgerichte: Steaks, Ribs, Burger, Lasagne und hausgemachte Desserts. Laut einer Bewertung der Cyprus Mail kosteten im November 2024 Vorspeisen 5 bis 10 € und Hauptgerichte 10 bis 35 €."
+     ]
+    },
+    {
+     "h": "Sport und Billard",
+     "p": [
+      "Live-Sport läuft auf HD-Bildschirmen. In Google-Bewertungen ist vom Fußballschauen und Billardspielen die Rede. Draußen gibt es Sitzplätze."
+     ]
+    },
+    {
+     "h": "Saison",
+     "p": [
+      "Im Winter schließt Knight's. Google Maps zeigt das Pub derzeit als vorübergehend geschlossen, und die Instagram-Beiträge enden Anfang November 2026. Die Zeiten im Kasten sind die Öffnungszeiten der Saison. Wann es wieder öffnet, am besten auf Instagram oder Facebook nachsehen."
+     ]
+    }
+   ],
+   "photosText": "Beiträge vom eigenen Instagram-Konto der Bar, Oktober bis November 2026.",
+   "posts": {
+    "DfNU1NxERpP": "Zwei aus dem Team vor der Theke, November 2026",
+    "DfFmhLnE-Co": "Die Küchenleitung über frische Zutaten vom Bauernhof, Oktober 2026"
+   },
+   "faq": [
+    {
+     "q": "Hat Knight's im Winter geöffnet?",
+     "a": "Nein. Im Winter ist geschlossen. Google Maps zeigt das Pub als vorübergehend geschlossen, und die Instagram-Beiträge enden Anfang November 2026."
+    },
+    {
+     "q": "Wird dort Fußball gezeigt?",
+     "a": "Ja. Das Pub zeigt Live-Sport auf HD-Bildschirmen, und in Bewertungen ist vom Fußballschauen die Rede."
+    },
+    {
+     "q": "Was kostet ein Essen?",
+     "a": "Im November 2024 kosteten Vorspeisen 5 bis 10 € und Hauptgerichte 10 bis 35 €."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "En familjedriven pub med 11 fatöl i Pernera",
+   "seoTitle": "Knight's Pub Restaurant, Pernera: pub med livesport",
+   "desc": "En familjedriven pub i Pernera sedan 1988, med 11 fatöl, biffar och revbensspjäll och livesport på HD-skärmar. Stängt på vintern.",
+   "lead": "Knight's Pub Restaurant ligger på Pernera Avenue i Pernera, Protaras. Fyra bröder driver den som ett familjeföretag, och den har funnits sedan 1988. Här finns 11 fatöl och ett fullt kök. Puben stänger över vintern.",
+   "beer": "11 fatöl, cocktails och vin",
+   "food": "Fullt kök: biffar, revbensspjäll, hamburgare",
+   "sport": "Livesport på HD-skärmar",
+   "body": [
+    {
+     "h": "Öl och mat",
+     "p": [
+      "Pubens webbplats talar om 11 olika fatöl men nämner dem inte vid namn. Det finns också cocktails och en stor vinlista.",
+      "Köket serverar pubmat: biffar, revbensspjäll, hamburgare, lasagne och hemgjorda desserter. I november 2024 kostade förrätterna 5–10 € och varmrätterna 10–35 €, enligt en recension i Cyprus Mail."
+     ]
+    },
+    {
+     "h": "Sport och biljard",
+     "p": [
+      "Livesport visas på HD-skärmar. Recensenter på Google nämner att de sett fotboll och spelat biljard. Det finns uteplatser."
+     ]
+    },
+    {
+     "h": "Säsong",
+     "p": [
+      "Knight's stänger över vintern. Google Maps visar nu puben som tillfälligt stängd, och inläggen på Instagram tar slut i början av november 2026. Tiderna i rutan är säsongstiderna. Titta på Instagram eller Facebook för att se när puben öppnar igen."
+     ]
+    }
+   ],
+   "photosText": "Inlägg från barens eget Instagramkonto, oktober till november 2026.",
+   "posts": {
+    "DfNU1NxERpP": "Två ur personalen framför baren, november 2026",
+    "DfFmhLnE-Co": "Kocken berättar om färska råvaror från gården, oktober 2026"
+   },
+   "faq": [
+    {
+     "q": "Har Knight's öppet på vintern?",
+     "a": "Nej. Puben stänger över vintern. Google Maps visar den som tillfälligt stängd, och inläggen på Instagram tar slut i början av november 2026."
+    },
+    {
+     "q": "Visar de fotboll?",
+     "a": "Ja. Puben visar livesport på HD-skärmar, och recensenter nämner att de sett fotboll där."
+    },
+    {
+     "q": "Vad kostar en måltid?",
+     "a": "I november 2024 kostade förrätterna 5–10 € och varmrätterna 10–35 €."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Pub de familie cu 11 beri la halbă, în Pernera",
+   "seoTitle": "Knight's Pub Restaurant, Pernera: pub cu sport în direct",
+   "desc": "Pub de familie în Pernera, din 1988, cu 11 beri la halbă, steakuri și coaste și sport în direct pe ecrane HD. Închis iarna.",
+   "lead": "Knight's Pub Restaurant se află pe Pernera Avenue, în Pernera, Protaras. Patru frați îl țin ca afacere de familie, iar pubul e deschis din 1988. Are 11 beri la halbă și bucătărie completă. Iarna se închide.",
+   "beer": "11 beri la halbă, cocktailuri și vin",
+   "food": "Bucătărie completă: steakuri, coaste, burgeri",
+   "sport": "Sport în direct pe ecrane HD",
+   "body": [
+    {
+     "h": "Bere și mâncare",
+     "p": [
+      "Site-ul pubului vorbește de 11 beri diferite la halbă, dar nu le numește. Mai sunt cocktailuri și o listă mare de vinuri.",
+      "Bucătăria servește mâncare de pub: steakuri, coaste, burgeri, lasagna și deserturi de casă. În noiembrie 2024, aperitivele costau între 5 € și 10 €, iar felurile principale între 10 € și 35 €, potrivit unei recenzii din Cyprus Mail."
+     ]
+    },
+    {
+     "h": "Sport și biliard",
+     "p": [
+      "Sportul în direct rulează pe ecrane HD. În recenziile de pe Google se pomenesc meciuri de fotbal și partide de biliard. Afară sunt mese."
+     ]
+    },
+    {
+     "h": "Sezonul",
+     "p": [
+      "Knight's se închide iarna. Google Maps îl arată acum ca închis temporar, iar postările de pe Instagram se opresc la începutul lui noiembrie 2026. Orele din caseta „Pe scurt” sunt cele din sezon. Pentru data redeschiderii, uită-te pe Instagram sau pe Facebook."
+     ]
+    }
+   ],
+   "photosText": "Postări de pe Instagramul barului, din octombrie până în noiembrie 2026.",
+   "posts": {
+    "DfNU1NxERpP": "Două persoane din echipă în fața barului, noiembrie 2026",
+    "DfFmhLnE-Co": "Din bucătărie, despre produsele proaspete de la fermă, octombrie 2026"
+   },
+   "faq": [
+    {
+     "q": "Knight's e deschis iarna?",
+     "a": "Nu. Iarna se închide. Google Maps îl arată ca închis temporar, iar postările de pe Instagram se opresc la începutul lui noiembrie 2026."
+    },
+    {
+     "q": "Se transmit meciuri de fotbal?",
+     "a": "Da. Pubul transmite sport în direct pe ecrane HD, iar recenziile pomenesc meciuri de fotbal urmărite aici."
+    },
+    {
+     "q": "Cât costă o masă?",
+     "a": "În noiembrie 2024, aperitivele costau între 5 € și 10 €, iar felurile principale între 10 € și 35 €."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Un pub familial avec 11 bières à la pression à Pernera",
+   "seoTitle": "Knight’s Pub Restaurant, Pernera : pub et sport en direct",
+   "desc": "Un pub familial à Pernera depuis 1988 : 11 bières à la pression, steaks et travers de porc, sport en direct sur écrans HD. Fermé en hiver.",
+   "lead": "Knight’s Pub Restaurant est sur l’avenue Pernera, à Pernera, Protaras. Quatre frères le tiennent en famille, et il est ouvert depuis 1988. Il sert 11 bières à la pression et a une cuisine complète. Il ferme pour l’hiver.",
+   "beer": "11 bières pression, cocktails et vin",
+   "food": "Cuisine complète : steaks, travers de porc, burgers",
+   "sport": "Sport en direct sur écrans HD",
+   "body": [
+    {
+     "h": "Bière et cuisine",
+     "p": [
+      "Le site du pub parle de 11 bières différentes à la pression, sans les nommer. Il y a aussi des cocktails et une grande carte des vins.",
+      "La cuisine sert des plats de pub : steaks, travers de porc, burgers, lasagnes et desserts maison. En novembre 2024, les entrées coûtaient de 5 € à 10 € et les plats de 10 € à 35 €, selon une critique du Cyprus Mail."
+     ]
+    },
+    {
+     "h": "Sport et billard",
+     "p": [
+      "Le sport passe en direct sur des écrans HD. Des avis Google parlent de matchs de foot et de parties de billard. Il y a des places dehors."
+     ]
+    },
+    {
+     "h": "Saison",
+     "p": [
+      "Knight’s ferme pour l’hiver. Google Maps l’indique actuellement comme temporairement fermé, et ses publications Instagram s’arrêtent début novembre 2026. Les horaires de l’encadré sont ceux de la saison. Regardez son Instagram ou son Facebook pour connaître la date de réouverture."
+     ]
+    }
+   ],
+   "photosText": "Publications du compte Instagram du bar, d’octobre à novembre 2026.",
+   "posts": {
+    "DfNU1NxERpP": "Deux membres de l’équipe devant le bar, novembre 2026",
+    "DfFmhLnE-Co": "En cuisine, avec des produits frais de la ferme, octobre 2026"
+   },
+   "faq": [
+    {
+     "q": "Knight’s est-il ouvert en hiver ?",
+     "a": "Non. Il ferme pour l’hiver. Google Maps l’indique comme temporairement fermé, et ses publications Instagram s’arrêtent début novembre 2026."
+    },
+    {
+     "q": "Peut-on y voir le football ?",
+     "a": "Oui. Le pub diffuse le sport en direct sur des écrans HD, et des avis parlent de matchs de foot regardés sur place."
+    },
+    {
+     "q": "Combien coûte un repas ?",
+     "a": "En novembre 2024, les entrées coûtaient de 5 € à 10 € et les plats de 10 € à 35 €."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Családi pub 11 csapolt sörrel Pernerában",
+   "seoTitle": "Knight's Pub Restaurant, Pernera: pub élő sporttal",
+   "desc": "Családi pub Pernerában 1988 óta: 11 csapolt sör, steakek és oldalas, élő sport HD képernyőkön. Télen zárva.",
+   "lead": "A Knight's Pub Restaurant a Pernera sugárúton van, Pernerában, Protarasban. Négy fivér viszi családi vállalkozásként, és 1988 óta működik. Csapon 11 féle sör van, és teljes étlapot kínál. Télre bezár.",
+   "beer": "11 csapolt sör, koktélok és bor",
+   "food": "Teljes konyha: steak, oldalas, burger",
+   "sport": "Élő sport HD képernyőkön",
+   "body": [
+    {
+     "h": "Sör és ételek",
+     "p": [
+      "A pub weboldala 11 különböző csapolt sörről ír, de nem nevezi meg őket. Koktélok és bőséges borlista is van.",
+      "A konyhán pubételek készülnek: steak, oldalas, burger, lasagne és házi desszertek. A Cyprus Mail egyik értékelése szerint 2024 novemberében az előételek 5 és 10 €, a főételek 10 és 35 € között voltak."
+     ]
+    },
+    {
+     "h": "Sport és biliárd",
+     "p": [
+      "Az élő sport HD képernyőkön megy. A Google-értékelők focinézésről és biliárdozásról írnak. Kint is lehet ülni."
+     ]
+    },
+    {
+     "h": "Szezon",
+     "p": [
+      "A Knight's télre bezár. A Google Térképen jelenleg „ideiglenesen zárva” szerepel, és az Instagram-bejegyzései 2026 november elején abbamaradnak. Az összefoglalóban szereplő nyitvatartás a szezonra vonatkozik. Hogy mikor nyit újra, azt az Instagramján vagy a Facebookján nézze meg."
+     ]
+    }
+   ],
+   "photosText": "Bejegyzések a bár saját Instagramjáról, 2026 októberétől novemberig.",
+   "posts": {
+    "DfNU1NxERpP": "A csapat két tagja a bár előtt, 2026 novemberében",
+    "DfFmhLnE-Co": "A séf a farmról érkező friss alapanyagokról beszél, 2026 októberében"
+   },
+   "faq": [
+    {
+     "q": "Nyitva van a Knight's télen?",
+     "a": "Nincs. Télre bezár. A Google Térképen „ideiglenesen zárva” szerepel, és az Instagram-bejegyzései 2026 november elején abbamaradnak."
+    },
+    {
+     "q": "Közvetítenek focit?",
+     "a": "Igen. A pub HD képernyőkön mutat élő sportot, és az értékelők is focinézésről írnak."
+    },
+    {
+     "q": "Mennyibe kerül egy étkezés?",
+     "a": "2024 novemberében az előételek 5 és 10 €, a főételek 10 és 35 € között voltak."
+    }
+   ]
+  }
+ }
+}

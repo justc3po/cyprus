@@ -1,0 +1,525 @@
+{
+ "slug": "shakespeare-limassol",
+ "name": "Shakespeare Gastropub",
+ "area": "limassol",
+ "weather": "limassol",
+ "lat": 34.698904,
+ "lng": 33.0966193,
+ "street": "Georgiou A 93, Limassol",
+ "kind": "pub",
+ "sport": true,
+ "taps": 10,
+ "winter": "open",
+ "hours": [
+  {
+   "t": [
+    "12:00",
+    "23:00"
+   ]
+  }
+ ],
+ "hoursFrom": "maps",
+ "tags": [
+  "food",
+  "terrace"
+ ],
+ "phone": "+357 25 326178",
+ "gmaps": "1713869732294249481",
+ "posts": [],
+ "sources": [
+  {
+   "kind": "news",
+   "name": "Cyprus Mail: Restaurant review: Shakespeare, Limassol",
+   "url": "https://cyprus-mail.com/2025/05/21/restaurant-review-shakespeare-limassol",
+   "date": "2025-05-21"
+  },
+  {
+   "kind": "listing",
+   "name": "Wolt: Shakespeare Gastropub",
+   "url": "https://wolt.com/en/cyp/limassol/restaurant/shakespeare-gastropub"
+  },
+  {
+   "kind": "listing",
+   "name": "TripAligner: Shakespeare Pub & Restaurant",
+   "url": "https://tripaligner.com/countries/cyprus-30/destinations/lemesos-7983/places/shakespeare-pub-restaurant-3315220"
+  },
+  {
+   "kind": "map",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/"
+  }
+ ],
+ "checked": "2026-12-28",
+ "text": {
+  "en": {
+   "kicker": "A refurbished gastropub with football on TV",
+   "seoTitle": "Shakespeare Gastropub, Limassol: pub food and football",
+   "desc": "Refurbished gastropub on Georgiou A, opposite the Londa Beach Hotel, with 8 beers and 2 ciders on tap, a full menu and football on new TVs.",
+   "lead": "Shakespeare Gastropub is on Georgiou A in the Potamos Germasogeia tourist area, opposite the Londa Beach Hotel. A 2025 review describes a full refurbishment, new TVs and a rearranged outdoor area. The pub has Aris Limassol football memorabilia, and the club's headquarters are nearby. At weekends it fills up with football fans.",
+   "beer": "8 beers and 2 ciders on tap",
+   "food": "Full kitchen: burgers, mains and pasta",
+   "sport": "Football on new TVs, busy at weekends",
+   "body": [
+    {
+     "h": "The beer",
+     "p": [
+      "Its Wolt menu lists 8 draught beers: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse and Blue Moon. The ciders are Strongbow and Thatchers. Bottles include Cypriot craft beers from Octopus: a lager, a weisse, a session IPA and an ale with figs and herbs.",
+      "A pint of local lager was €4 in May 2025, according to a review. On Wolt in December 2026, 500 ml of KEO or Carlsberg was €4.50, and Guinness or Leffe €7.50. Delivery prices may differ from prices at the bar."
+     ]
+    },
+    {
+     "h": "Football and the room",
+     "p": [
+      "A 2025 review found the pub full at weekends, often with football fans. The same review mentions new TVs.",
+      "The pub was fully refurbished, and the outdoor area was rearranged. The menu covers starters, burgers, mains, pasta and desserts."
+     ]
+    },
+    {
+     "h": "Hours",
+     "p": [
+      "Google Maps gives 12:00 to 23:00 every day. A 2025 review says it opens at 10:00 on Saturday and Sunday."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Do they show football?",
+     "a": "Yes. A 2025 review mentions new TVs and a weekend crowd of football fans."
+    },
+    {
+     "q": "Does it open earlier at weekends?",
+     "a": "A 2025 review gives 10:00 on Saturday and Sunday. Google Maps gives 12:00 every day."
+    },
+    {
+     "q": "Is there outdoor seating?",
+     "a": "Yes. The outdoor area was rearranged during the refurbishment."
+    }
+   ]
+  },
+  "el": {
+   "kicker": "Ανανεωμένη gastropub με ποδόσφαιρο στην τηλεόραση",
+   "seoTitle": "Shakespeare Gastropub, Λεμεσός: φαγητό παμπ και ποδόσφαιρο",
+   "desc": "Ανανεωμένη gastropub στην οδό Georgiou A, απέναντι από το Londa Beach Hotel: 8 μπίρες και 2 μηλίτες στο βαρέλι, πλήρες μενού, ποδόσφαιρο σε νέες τηλεοράσεις.",
+   "lead": "Το Shakespeare Gastropub βρίσκεται στην οδό Georgiou A, στην τουριστική περιοχή του Ποταμού Γερμασόγειας, απέναντι από το Londa Beach Hotel. Μια κριτική του 2025 περιγράφει πλήρη ανακαίνιση, νέες τηλεοράσεις και αναδιαμορφωμένο εξωτερικό χώρο. Η παμπ έχει ενθύμια της ποδοσφαιρικής ομάδας Άρης Λεμεσού, και τα γραφεία του συλλόγου είναι κοντά. Τα Σαββατοκύριακα γεμίζει φιλάθλους.",
+   "beer": "8 μπίρες και 2 μηλίτες στο βαρέλι",
+   "food": "Πλήρης κουζίνα: μπέργκερ, κυρίως πιάτα και ζυμαρικά",
+   "sport": "Ποδόσφαιρο σε νέες τηλεοράσεις, γεμάτο τα Σαββατοκύριακα",
+   "body": [
+    {
+     "h": "Οι μπίρες",
+     "p": [
+      "Το μενού του στο Wolt έχει 8 βαρελίσιες μπίρες: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse και Blue Moon. Οι μηλίτες είναι Strongbow και Thatchers. Σε μπουκάλι υπάρχουν κυπριακές craft μπίρες της Octopus: μια lager, μια weisse, μια session IPA και μια ale με σύκα και βότανα.",
+      "Μια πίντα ντόπιας lager είχε 4 € τον Μάιο του 2025, σύμφωνα με μια κριτική. Στο Wolt τον Δεκέμβριο του 2026 τα 500 ml KEO ή Carlsberg είχαν 4,50 €, και η Guinness ή η Leffe 7,50 €. Οι τιμές για παράδοση μπορεί να διαφέρουν από τις τιμές στο μπαρ."
+     ]
+    },
+    {
+     "h": "Ποδόσφαιρο και ο χώρος",
+     "p": [
+      "Μια κριτική του 2025 βρήκε την παμπ γεμάτη τα Σαββατοκύριακα, συχνά με φιλάθλους. Η ίδια κριτική αναφέρει νέες τηλεοράσεις.",
+      "Η παμπ ανακαινίστηκε πλήρως, και ο εξωτερικός χώρος διαμορφώθηκε από την αρχή. Το μενού έχει ορεκτικά, μπέργκερ, κυρίως πιάτα, ζυμαρικά και γλυκά."
+     ]
+    },
+    {
+     "h": "Ωράριο",
+     "p": [
+      "Το Google Maps δίνει 12:00 ως 23:00 κάθε μέρα. Μια κριτική του 2025 γράφει ότι Σάββατο και Κυριακή ανοίγει στις 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Δείχνουν ποδόσφαιρο;",
+     "a": "Ναι. Μια κριτική του 2025 αναφέρει νέες τηλεοράσεις και πολλούς φιλάθλους τα Σαββατοκύριακα."
+    },
+    {
+     "q": "Ανοίγει νωρίτερα τα Σαββατοκύριακα;",
+     "a": "Μια κριτική του 2025 δίνει 10:00 Σάββατο και Κυριακή. Το Google Maps δίνει 12:00 κάθε μέρα."
+    },
+    {
+     "q": "Υπάρχουν τραπέζια έξω;",
+     "a": "Ναι. Ο εξωτερικός χώρος διαμορφώθηκε από την αρχή στην ανακαίνιση."
+    }
+   ]
+  },
+  "ru": {
+   "kicker": "Обновлённый гастропаб с футболом по телевизору",
+   "seoTitle": "Shakespeare Gastropub, Лимасол: пабная еда и футбол",
+   "desc": "Обновлённый гастропаб на улице Georgiou A, напротив отеля Londa Beach: 8 сортов пива и 2 сидра на кранах, полное меню и футбол на новых телевизорах.",
+   "lead": "Shakespeare Gastropub стоит на улице Georgiou A в туристическом районе Потамос-Гермасойя, напротив отеля Londa Beach. В обзоре 2025 года описаны полный ремонт, новые телевизоры и перепланированная открытая площадка. В пабе есть памятные вещи футбольного клуба «Арис» Лимасол, штаб-квартира клуба совсем рядом. По выходным здесь полно футбольных болельщиков.",
+   "beer": "8 сортов пива и 2 сидра на кранах",
+   "food": "Полноценная кухня: бургеры, основные блюда и паста",
+   "sport": "Футбол на новых телевизорах, по выходным людно",
+   "body": [
+    {
+     "h": "Пиво",
+     "p": [
+      "В меню на Wolt 8 сортов разливного пива: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse и Blue Moon. Сидры — Strongbow и Thatchers. В бутылках есть кипрский крафт от Octopus: лагер, вайсбир, сешн IPA и эль с инжиром и травами.",
+      "По данным одного обзора, в мае 2025 года пинта местного лагера стоила 4 €. На Wolt в декабре 2026 года 500 мл KEO или Carlsberg стоили 4,50 €, Guinness или Leffe 7,50 €. Цены в доставке могут отличаться от цен в баре."
+     ]
+    },
+    {
+     "h": "Футбол и зал",
+     "p": [
+      "В обзоре 2025 года пишут, что по выходным паб полон, часто футбольными болельщиками. Там же упоминаются новые телевизоры.",
+      "В пабе сделали полный ремонт и перепланировали открытую площадку. В меню закуски, бургеры, основные блюда, паста и десерты."
+     ]
+    },
+    {
+     "h": "Часы работы",
+     "p": [
+      "По Google Картам паб открыт с 12:00 до 23:00 каждый день. В обзоре 2025 года сказано, что в субботу и воскресенье он открывается в 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Показывают ли здесь футбол?",
+     "a": "Да. В обзоре 2025 года упоминаются новые телевизоры и толпы футбольных болельщиков по выходным."
+    },
+    {
+     "q": "Открывается ли паб раньше по выходным?",
+     "a": "В обзоре 2025 года указано 10:00 в субботу и воскресенье. По Google Картам паб открывается в 12:00 каждый день."
+    },
+    {
+     "q": "Можно ли сесть на улице?",
+     "a": "Да. Во время ремонта открытую площадку перепланировали."
+    }
+   ]
+  },
+  "he": {
+   "kicker": "גסטרופאב משופץ עם כדורגל בטלוויזיה",
+   "seoTitle": "Shakespeare Gastropub, לימסול: אוכל של פאב וכדורגל",
+   "desc": "גסטרופאב משופץ ברחוב Georgiou A, מול מלון Londa Beach, עם 8 בירות ו־2 סיידרים מהחבית, תפריט מלא וכדורגל על טלוויזיות חדשות.",
+   "lead": "Shakespeare Gastropub נמצא ברחוב Georgiou A באזור התיירות פוטמוס גרמסוגיה, מול מלון Londa Beach. ביקורת מ־2025 מתארת שיפוץ מלא, טלוויזיות חדשות ואזור חיצוני שסודר מחדש. בפאב יש מזכרות של קבוצת הכדורגל אריס לימסול, והמטה של המועדון נמצא בקרבת מקום. בסופי שבוע הוא מתמלא באוהדי כדורגל.",
+   "beer": "8 בירות ו־2 סיידרים מהחבית",
+   "food": "מטבח מלא: המבורגרים, מנות עיקריות ופסטה",
+   "sport": "כדורגל על טלוויזיות חדשות, עמוס בסופי שבוע",
+   "body": [
+    {
+     "h": "הבירה",
+     "p": [
+      "התפריט שלו ב־Wolt מונה 8 בירות מהחבית: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse ו־Blue Moon. הסיידרים הם Strongbow ו־Thatchers. בין הבקבוקים יש בירות בוטיק קפריסאיות של Octopus: לאגר, בירת חיטה, סשן IPA ואייל עם תאנים ועשבי תיבול.",
+      "לפי ביקורת, במאי 2025 פיינט של לאגר מקומי עלה €4. ב־Wolt בדצמבר 2026 המחיר של 500 מ״ל היה €4.50 ל־KEO או Carlsberg ו־€7.50 ל־Guinness או Leffe. מחירי המשלוח עשויים להיות שונים מהמחירים בבר."
+     ]
+    },
+    {
+     "h": "כדורגל והחלל",
+     "p": [
+      "לפי ביקורת מ־2025, בסופי שבוע הפאב מלא, לעתים קרובות באוהדי כדורגל. אותה ביקורת מזכירה טלוויזיות חדשות.",
+      "הפאב שופץ כולו, והאזור החיצוני סודר מחדש. בתפריט יש מנות פתיחה, המבורגרים, מנות עיקריות, פסטה וקינוחים."
+     ]
+    },
+    {
+     "h": "שעות",
+     "p": [
+      "לפי Google Maps: 12:00 עד 23:00 כל יום. לפי ביקורת מ־2025, בשבת ובראשון הוא נפתח ב־10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "משדרים כאן כדורגל?",
+     "a": "כן. ביקורת מ־2025 מזכירה טלוויזיות חדשות וקהל של אוהדי כדורגל בסופי שבוע."
+    },
+    {
+     "q": "בסופי שבוע הוא נפתח מוקדם יותר?",
+     "a": "לפי ביקורת מ־2025, ב־10:00 בשבת ובראשון. לפי Google Maps, ב־12:00 כל יום."
+    },
+    {
+     "q": "יש ישיבה בחוץ?",
+     "a": "כן. האזור החיצוני סודר מחדש בזמן השיפוץ."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Odnowiony gastropub z piłką nożną w telewizji",
+   "seoTitle": "Shakespeare Gastropub, Limassol: jedzenie i piłka nożna",
+   "desc": "Odnowiony gastropub przy Georgiou A, naprzeciwko hotelu Londa Beach: 8 piw i 2 cydry z beczki, pełne menu i piłka nożna na nowych telewizorach.",
+   "lead": "Shakespeare Gastropub jest przy Georgiou A w turystycznej części Potamos Germasogeia, naprzeciwko hotelu Londa Beach. Recenzja z 2025 roku opisuje gruntowny remont, nowe telewizory i na nowo urządzoną przestrzeń na zewnątrz. W pubie są pamiątki klubu piłkarskiego Aris Limassol, którego siedziba jest niedaleko. W weekendy pub zapełniają kibice piłki nożnej.",
+   "beer": "8 piw i 2 cydry z beczki",
+   "food": "Pełna kuchnia: burgery, dania główne i makarony",
+   "sport": "Piłka nożna na nowych telewizorach, w weekendy tłoczno",
+   "body": [
+    {
+     "h": "Piwo",
+     "p": [
+      "Menu w Wolt wymienia 8 piw z beczki: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse i Blue Moon. Cydry to Strongbow i Thatchers. W butelkach są cypryjskie piwa kraftowe z Octopus: lager, weisse, session IPA i ale z figami i ziołami.",
+      "Według recenzji w maju 2025 roku pinta lokalnego lagera kosztowała 4 €. W Wolt w grudniu 2026 roku 500 ml KEO lub Carlsberga kosztowało 4,50 €, a Guinnessa lub Leffe 7,50 €. Ceny w dostawie mogą się różnić od cen w barze."
+     ]
+    },
+    {
+     "h": "Piłka nożna i lokal",
+     "p": [
+      "Według recenzji z 2025 roku w weekendy pub był pełny, często kibiców piłki nożnej. Ta sama recenzja wspomina nowe telewizory.",
+      "Pub przeszedł gruntowny remont, a przestrzeń na zewnątrz urządzono na nowo. W menu są przystawki, burgery, dania główne, makarony i desery."
+     ]
+    },
+    {
+     "h": "Godziny",
+     "p": [
+      "Według Map Google pub działa codziennie od 12:00 do 23:00. Recenzja z 2025 roku podaje, że w soboty i niedziele otwiera się o 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Czy pokazują mecze piłki nożnej?",
+     "a": "Tak. Recenzja z 2025 roku wspomina nowe telewizory i tłum kibiców w weekendy."
+    },
+    {
+     "q": "Czy w weekendy otwiera się wcześniej?",
+     "a": "Recenzja z 2025 roku podaje 10:00 w sobotę i niedzielę. Mapy Google podają 12:00 codziennie."
+    },
+    {
+     "q": "Czy są miejsca na zewnątrz?",
+     "a": "Tak. Podczas remontu przestrzeń na zewnątrz urządzono na nowo."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Renoviertes Gastropub mit Fußball im Fernsehen",
+   "seoTitle": "Shakespeare Gastropub, Limassol: Pubgerichte und Fußball",
+   "desc": "Renoviertes Gastropub an der Georgiou A, gegenüber dem Londa Beach Hotel, mit 8 Bieren und 2 Cidern vom Fass, voller Karte und Fußball auf neuen Fernsehern.",
+   "lead": "Shakespeare Gastropub liegt an der Georgiou A im Touristengebiet Potamos Germasogeia, gegenüber dem Londa Beach Hotel. Eine Bewertung von 2025 beschreibt eine komplette Renovierung, neue Fernseher und einen neu gestalteten Außenbereich. Im Pub hängen Erinnerungsstücke des Fußballvereins Aris Limassol, dessen Vereinssitz in der Nähe liegt. Am Wochenende füllt es sich mit Fußballfans.",
+   "beer": "8 Biere und 2 Cider vom Fass",
+   "food": "Volle Küche: Burger, Hauptgerichte und Pasta",
+   "sport": "Fußball auf neuen Fernsehern, am Wochenende voll",
+   "body": [
+    {
+     "h": "Das Bier",
+     "p": [
+      "Die Karte bei Wolt nennt 8 Fassbiere: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse und Blue Moon. Die Cider sind Strongbow und Thatchers. In Flaschen gibt es unter anderem zyprische Craft-Biere von Octopus: ein Lager, ein Weizen, ein Session IPA und ein Ale mit Feigen und Kräutern.",
+      "Laut einer Bewertung kostete ein Pint einheimisches Lager im Mai 2025 4 €. Bei Wolt kosteten im Dezember 2026 500 ml KEO oder Carlsberg 4,50 € und Guinness oder Leffe 7,50 €. Die Preise bei der Lieferung können von denen in der Bar abweichen."
+     ]
+    },
+    {
+     "h": "Fußball und Gastraum",
+     "p": [
+      "Laut einer Bewertung von 2025 ist das Pub am Wochenende voll, oft mit Fußballfans. Dieselbe Bewertung erwähnt neue Fernseher.",
+      "Das Pub wurde komplett renoviert und der Außenbereich neu gestaltet. Die Karte umfasst Vorspeisen, Burger, Hauptgerichte, Pasta und Desserts."
+     ]
+    },
+    {
+     "h": "Öffnungszeiten",
+     "p": [
+      "Google Maps nennt täglich 12 bis 23 Uhr. Laut einer Bewertung von 2025 öffnet das Pub samstags und sonntags um 10 Uhr."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Wird dort Fußball gezeigt?",
+     "a": "Ja. Eine Bewertung von 2025 erwähnt neue Fernseher und viele Fußballfans am Wochenende."
+    },
+    {
+     "q": "Öffnet das Pub am Wochenende früher?",
+     "a": "Eine Bewertung von 2025 nennt samstags und sonntags 10 Uhr. Google Maps nennt täglich 12 Uhr."
+    },
+    {
+     "q": "Kann man draußen sitzen?",
+     "a": "Ja. Der Außenbereich wurde bei der Renovierung neu gestaltet."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "En renoverad gastropub med fotboll på tv",
+   "seoTitle": "Shakespeare Gastropub, Limassol: pubmat och fotboll",
+   "desc": "Renoverad gastropub på Georgiou A, mitt emot Londa Beach Hotel, med 8 öl och 2 cider på fat, full meny och fotboll på nya tv-apparater.",
+   "lead": "Shakespeare Gastropub ligger på Georgiou A i turistområdet Potamos Germasogeia, mitt emot Londa Beach Hotel. En recension från 2025 beskriver en total renovering, nya tv-apparater och en omgjord uteservering. Puben har minnessaker från fotbollsklubben Aris Limassol, och klubbens huvudkontor ligger i närheten. På helgerna fylls den av fotbollsfans.",
+   "beer": "8 öl och 2 cider på fat",
+   "food": "Fullt kök: hamburgare, varmrätter och pasta",
+   "sport": "Fotboll på nya tv-apparater, mycket folk på helgerna",
+   "body": [
+    {
+     "h": "Ölen",
+     "p": [
+      "Menyn på Wolt listar 8 fatöl: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse och Blue Moon. Cidersorterna är Strongbow och Thatchers. Bland flaskorna finns cypriotisk hantverksöl från Octopus: en lager, en weisse, en session IPA och en ale med fikon och örter.",
+      "En pint lokal lager kostade 4 € i maj 2025, enligt en recension. På Wolt i december 2026 kostade 500 ml KEO eller Carlsberg 4,50 € och Guinness eller Leffe 7,50 €. Priserna vid leverans kan skilja sig från priserna i baren."
+     ]
+    },
+    {
+     "h": "Fotboll och lokalen",
+     "p": [
+      "En recension från 2025 fann puben full på helgerna, ofta med fotbollsfans. Samma recension nämner nya tv-apparater.",
+      "Puben har renoverats helt, och uteserveringen har gjorts om. Menyn omfattar förrätter, hamburgare, varmrätter, pasta och desserter."
+     ]
+    },
+    {
+     "h": "Öppettider",
+     "p": [
+      "Google Maps anger 12.00–23.00 varje dag. En recension från 2025 säger att puben öppnar 10.00 på lördagar och söndagar."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Visar de fotboll?",
+     "a": "Ja. En recension från 2025 nämner nya tv-apparater och fotbollsfans som fyller puben på helgerna."
+    },
+    {
+     "q": "Öppnar de tidigare på helgerna?",
+     "a": "En recension från 2025 anger 10.00 på lördagar och söndagar. Google Maps anger 12.00 varje dag."
+    },
+    {
+     "q": "Finns det uteplatser?",
+     "a": "Ja. Uteserveringen gjordes om i samband med renoveringen."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Gastropub renovat, cu fotbal la TV",
+   "seoTitle": "Shakespeare Gastropub, Limassol: mâncare de pub și fotbal",
+   "desc": "Gastropub renovat pe Georgiou A, vizavi de Londa Beach Hotel, cu 8 beri și 2 cidruri la halbă, meniu complet și fotbal pe televizoare noi.",
+   "lead": "Shakespeare Gastropub se află pe Georgiou A, în zona turistică Potamos Germasogeia, vizavi de Londa Beach Hotel. O recenzie din 2025 descrie o renovare completă, televizoare noi și o zonă de afară reamenajată. Pubul are amintiri de la clubul de fotbal Aris Limassol, al cărui sediu e în apropiere. În weekend se umple de suporteri.",
+   "beer": "8 beri și 2 cidruri la halbă",
+   "food": "Bucătărie completă: burgeri, feluri principale și paste",
+   "sport": "Fotbal pe televizoare noi, aglomerat în weekend",
+   "body": [
+    {
+     "h": "Berea",
+     "p": [
+      "Meniul de pe Wolt are 8 beri la halbă: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse și Blue Moon. Cidrurile sunt Strongbow și Thatchers. La sticlă sunt beri craft cipriote de la Octopus: un lager, un weisse, un session IPA și un ale cu smochine și ierburi.",
+      "O pintă de lager local costa 4 € în mai 2025, potrivit unei recenzii. Pe Wolt, în decembrie 2026, 500 ml de KEO sau Carlsberg costau 4,50 €, iar Guinness sau Leffe 7,50 €. Prețurile cu livrare pot diferi de cele de la bar."
+     ]
+    },
+    {
+     "h": "Fotbalul și sala",
+     "p": [
+      "O recenzie din 2025 a găsit pubul plin în weekend, adesea cu suporteri de fotbal. Aceeași recenzie pomenește televizoarele noi.",
+      "Pubul a fost renovat complet, iar zona de afară a fost reamenajată. Meniul are aperitive, burgeri, feluri principale, paste și deserturi."
+     ]
+    },
+    {
+     "h": "Program",
+     "p": [
+      "Google Maps dă 12:00–23:00 în fiecare zi. O recenzie din 2025 spune că sâmbăta și duminica se deschide la 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Se transmit meciuri de fotbal?",
+     "a": "Da. O recenzie din 2025 pomenește televizoare noi și mulți suporteri de fotbal în weekend."
+    },
+    {
+     "q": "Se deschide mai devreme în weekend?",
+     "a": "O recenzie din 2025 dă 10:00 sâmbăta și duminica. Google Maps dă 12:00 în fiecare zi."
+    },
+    {
+     "q": "Se poate sta afară?",
+     "a": "Da. Zona de afară a fost reamenajată odată cu renovarea."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Un gastropub rénové avec le foot à la télé",
+   "seoTitle": "Shakespeare Gastropub, Limassol : cuisine de pub et foot",
+   "desc": "Gastropub rénové sur Georgiou A, en face du Londa Beach Hotel : 8 bières et 2 cidres à la pression, carte complète et football sur des télés neuves.",
+   "lead": "Shakespeare Gastropub est sur Georgiou A, dans la zone touristique de Potamos Germasogeia, en face du Londa Beach Hotel. Un avis de 2025 parle d’une rénovation complète, de télés neuves et d’un espace extérieur réaménagé. Le pub expose des souvenirs de l’Aris Limassol, dont le siège est tout près. Le week-end, il se remplit de fans de foot.",
+   "beer": "8 bières et 2 cidres à la pression",
+   "food": "Cuisine complète : burgers, plats et pâtes",
+   "sport": "Football sur des télés neuves, du monde le week-end",
+   "body": [
+    {
+     "h": "La bière",
+     "p": [
+      "Sa carte Wolt compte 8 bières à la pression : Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse et Blue Moon. Les cidres sont Strongbow et Thatchers. En bouteille, il y a des bières artisanales chypriotes d’Octopus : une lager, une weisse, une session IPA et une ale aux figues et aux herbes.",
+      "Selon un avis, une pinte de lager locale coûtait 4 € en mai 2025. Sur Wolt, en décembre 2026, 500 ml de KEO ou de Carlsberg coûtaient 4,50 €, et une Guinness ou une Leffe 7,50 €. Les prix en livraison peuvent différer de ceux du bar."
+     ]
+    },
+    {
+     "h": "Football et salle",
+     "p": [
+      "Un avis de 2025 décrit un pub plein le week-end, souvent de fans de foot. Le même avis mentionne des télés neuves.",
+      "Le pub a été entièrement rénové, et l’espace extérieur réaménagé. La carte propose entrées, burgers, plats, pâtes et desserts."
+     ]
+    },
+    {
+     "h": "Horaires",
+     "p": [
+      "Google Maps indique de 12 h à 23 h tous les jours. Un avis de 2025 dit qu’il ouvre à 10 h le samedi et le dimanche."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Peut-on y voir le football ?",
+     "a": "Oui. Un avis de 2025 parle de télés neuves et de nombreux fans de foot le week-end."
+    },
+    {
+     "q": "Ouvre-t-il plus tôt le week-end ?",
+     "a": "Un avis de 2025 indique 10 h le samedi et le dimanche. Google Maps indique 12 h tous les jours."
+    },
+    {
+     "q": "Peut-on s’asseoir dehors ?",
+     "a": "Oui. L’espace extérieur a été réaménagé pendant la rénovation."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Felújított gastropub focival a tévében",
+   "seoTitle": "Shakespeare Gastropub, Limassol: pubételek és foci",
+   "desc": "Felújított gastropub a Georgiou A utcában, a Londa Beach Hotellel szemben: csapon 8 sör és 2 cider, teljes étlap és foci az új tévéken.",
+   "lead": "A Shakespeare Gastropub a Georgiou A utcában van, Potamos Germasogeia turistanegyedében, a Londa Beach Hotellel szemben. Egy 2025-ös értékelés teljes felújításról, új tévékről és átrendezett kinti részről ír. A pubban az Aris Limassol focicsapat emléktárgyai láthatók, a klub székháza is a közelben van. Hétvégén megtelik focidrukkerekkel.",
+   "beer": "Csapon 8 sör és 2 cider",
+   "food": "Teljes konyha: burger, főételek és tészta",
+   "sport": "Foci az új tévéken, hétvégén telt ház",
+   "body": [
+    {
+     "h": "A sör",
+     "p": [
+      "A Wolt-étlapja 8 csapolt sört sorol fel: Carlsberg, KEO, Heineken, Guinness, Hoegaarden, Leffe Blonde, Paulaner Weisse és Blue Moon. A ciderek: Strongbow és Thatchers. A palackos sörök között az Octopus ciprusi kézműves sörei is vannak: egy láger, egy weisse, egy session IPA és egy fügés-fűszernövényes ale.",
+      "Egy értékelés szerint 2025 májusában egy pint helyi láger 4 € volt. A Wolton 2026 decemberében 500 ml KEO vagy Carlsberg 4,50 €, Guinness vagy Leffe 7,50 € volt. A házhozszállítási árak eltérhetnek a bárban fizetendő áraktól."
+     ]
+    },
+    {
+     "h": "Foci és a terem",
+     "p": [
+      "Egy 2025-ös értékelés szerint a pub hétvégén tele volt, gyakran focidrukkerekkel. Ugyanez az értékelés új tévéket is említ.",
+      "A pubot teljesen felújították, a kinti részt átrendezték. Az étlapon előételek, burgerek, főételek, tészták és desszertek szerepelnek."
+     ]
+    },
+    {
+     "h": "Nyitvatartás",
+     "p": [
+      "A Google Térkép szerint minden nap 12:00-tól 23:00-ig van nyitva. Egy 2025-ös értékelés szerint szombaton és vasárnap 10:00-kor nyit."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Közvetítenek focit?",
+     "a": "Igen. Egy 2025-ös értékelés új tévéket és hétvégi focidrukker-közönséget említ."
+    },
+    {
+     "q": "Hétvégén korábban nyit?",
+     "a": "Egy 2025-ös értékelés szerint szombaton és vasárnap 10:00-kor. A Google Térkép minden napra 12:00-t ír."
+    },
+    {
+     "q": "Lehet kint ülni?",
+     "a": "Igen. A kinti részt a felújításkor átrendezték."
+    }
+   ]
+  }
+ }
+}

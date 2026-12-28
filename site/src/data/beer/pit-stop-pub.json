@@ -1,0 +1,535 @@
+{
+ "slug": "pit-stop-pub",
+ "name": "Pit Stop Pub",
+ "area": "paphos",
+ "weather": "paphos",
+ "lat": 34.7678586,
+ "lng": 32.4107409,
+ "street": "Tombs of the Kings Road 28, Paphos",
+ "kind": "pub",
+ "sport": true,
+ "winter": "open",
+ "hours": [
+  {
+   "d": [
+    [
+     1,
+     6
+    ]
+   ],
+   "t": [
+    "10:00",
+    "02:00"
+   ]
+  },
+  {
+   "d": [
+    [
+     7,
+     7
+    ]
+   ],
+   "t": [
+    "15:00",
+    "02:00"
+   ]
+  }
+ ],
+ "hoursFrom": "site",
+ "tags": [
+  "food",
+  "music",
+  "quiz",
+  "terrace"
+ ],
+ "phone": "+357 26 933852",
+ "gmaps": "6462630650574887160",
+ "site": "https://www.pitstoppub.net",
+ "posts": [],
+ "sources": [
+  {
+   "kind": "own",
+   "name": "Pit Stop Pub: website",
+   "url": "https://www.pitstoppub.net"
+  },
+  {
+   "kind": "map",
+   "name": "OpenStreetMap node 5979470792",
+   "url": "https://www.openstreetmap.org/node/5979470792",
+   "date": "2025-10-17"
+  },
+  {
+   "kind": "listing",
+   "name": "Wanderlog place page",
+   "url": "https://wanderlog.com/place/details/1462672"
+  },
+  {
+   "kind": "guide",
+   "name": "Guide to Paphos, The Best Sports Bars in Paphos",
+   "url": "https://guidetopaphos.com/?p=9314"
+  }
+ ],
+ "checked": "2026-12-28",
+ "text": {
+  "en": {
+   "kicker": "A family-run F1-themed pub in Kato Paphos",
+   "seoTitle": "Pit Stop Pub, Paphos: F1 pub with live sport and quiz",
+   "desc": "A family-run pub on Tombs of the Kings Road since 1991. Live sport all week, a kitchen open late, quiz on Mondays, karaoke on Saturdays.",
+   "lead": "Pit Stop Pub is a family-run pub at 28 Tombs of the Kings Road in Kato Paphos. It has been open since 1991. The theme is Formula 1, with a race calendar on the wall. It shows live sport all week and has karaoke, a quiz and live music.",
+   "beer": "Guinness, Keo, Old Speckled Hen and Paulaner",
+   "food": "Full kitchen until late: burgers and pizza",
+   "sport": "Live sport all week, including F1",
+   "body": [
+    {
+     "h": "Sport and the F1 theme",
+     "p": [
+      "The pub's own site promises live sport all week. Reviewers mention many screens and Formula 1 races on Sky. The whole pub follows the F1 theme, and a race calendar hangs on the wall."
+     ]
+    },
+    {
+     "h": "Beer, food and entertainment",
+     "p": [
+      "The beer list is the classic British-pub mix. OpenStreetMap lists Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni and Old Speckled Hen, plus Kopparberg, Strongbow, Magners and Thatchers ciders. The kitchen stays open until late with burgers, pizzas, salads and snacks.",
+      "Monday is bingo and quiz night, and Saturday is karaoke night. There is also live music and tribute acts, and entry is free. The pub is family-run and welcomes families. There are tables outside, and you can order from your table by phone."
+     ]
+    },
+    {
+     "h": "Sunday hours",
+     "p": [
+      "The sources differ on Sundays. The pub's own site gives 15:00 as the opening time, Google Maps 13:00. On the other days it opens at 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Do they show Formula 1?",
+     "a": "Yes. F1 is the pub's theme, and reviewers mention races shown on Sky."
+    },
+    {
+     "q": "Can I come with children?",
+     "a": "Yes. The pub is family-run and welcomes families."
+    },
+    {
+     "q": "When is the quiz?",
+     "a": "On Mondays, together with bingo. Karaoke is on Saturdays."
+    }
+   ]
+  },
+  "el": {
+   "kicker": "Οικογενειακή παμπ με θέμα τη Formula 1 στην Κάτω Πάφο",
+   "seoTitle": "Pit Stop Pub, Πάφος: παμπ της F1 με αγώνες και κουίζ",
+   "desc": "Οικογενειακή παμπ στη Tombs of the Kings Road από το 1991. Ζωντανοί αγώνες όλη την εβδομάδα, κουζίνα ως αργά, κουίζ τη Δευτέρα, καραόκε το Σάββατο.",
+   "lead": "Το Pit Stop Pub είναι οικογενειακή παμπ στη Tombs of the Kings Road 28, στην Κάτω Πάφο. Λειτουργεί από το 1991. Το θέμα είναι η Formula 1, με το πρόγραμμα των αγώνων στον τοίχο. Δείχνει ζωντανούς αγώνες όλη την εβδομάδα και έχει καραόκε, κουίζ και ζωντανή μουσική.",
+   "beer": "Guinness, Keo, Old Speckled Hen και Paulaner",
+   "food": "Πλήρης κουζίνα ως αργά: μπέργκερ και πίτσα",
+   "sport": "Ζωντανοί αγώνες όλη την εβδομάδα, και F1",
+   "body": [
+    {
+     "h": "Αθλητικά και το θέμα της F1",
+     "p": [
+      "Ο ιστότοπος της παμπ υπόσχεται ζωντανούς αγώνες όλη την εβδομάδα. Οι κριτικές αναφέρουν πολλές οθόνες και αγώνες Formula 1 από το Sky. Όλη η παμπ είναι στημένη γύρω από την F1, και στον τοίχο κρέμεται το πρόγραμμα των αγώνων."
+     ]
+    },
+    {
+     "h": "Μπίρα, φαγητό και διασκέδαση",
+     "p": [
+      "Οι μπίρες είναι ο κλασικός συνδυασμός μιας βρετανικής παμπ. Το OpenStreetMap αναφέρει Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni και Old Speckled Hen, καθώς και τους μηλίτες Kopparberg, Strongbow, Magners και Thatchers. Η κουζίνα μένει ανοιχτή ως αργά, με μπέργκερ, πίτσες, σαλάτες και σνακ.",
+      "Τη Δευτέρα είναι βραδιά μπίνγκο και κουίζ, και το Σάββατο βραδιά καραόκε. Υπάρχει επίσης ζωντανή μουσική και tribute σόου, με ελεύθερη είσοδο. Η παμπ είναι οικογενειακή και οι οικογένειες είναι ευπρόσδεκτες. Υπάρχουν τραπέζια έξω, και μπορείτε να παραγγείλετε από το τραπέζι σας με το κινητό."
+     ]
+    },
+    {
+     "h": "Ωράριο της Κυριακής",
+     "p": [
+      "Οι πηγές διαφέρουν για την Κυριακή. Ο ιστότοπος της παμπ δίνει ώρα ανοίγματος τις 15:00, το Google Maps τις 13:00. Τις άλλες μέρες ανοίγει στις 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Δείχνουν Formula 1;",
+     "a": "Ναι. Η F1 είναι το θέμα της παμπ, και οι κριτικές αναφέρουν αγώνες από το Sky."
+    },
+    {
+     "q": "Μπορώ να έρθω με παιδιά;",
+     "a": "Ναι. Η παμπ είναι οικογενειακή και οι οικογένειες είναι ευπρόσδεκτες."
+    },
+    {
+     "q": "Πότε γίνεται το κουίζ;",
+     "a": "Τη Δευτέρα, μαζί με το μπίνγκο. Το καραόκε είναι το Σάββατο."
+    }
+   ]
+  },
+  "ru": {
+   "kicker": "Семейный паб в стиле Формулы-1 в Като-Пафосе",
+   "seoTitle": "Pit Stop Pub, Пафос: паб в стиле Формулы-1, спорт и квиз",
+   "desc": "Семейный паб на Tombs of the Kings Road с 1991 года. Спорт всю неделю, кухня работает допоздна, по понедельникам квиз, по субботам караоке.",
+   "lead": "Pit Stop Pub — семейный паб на Tombs of the Kings Road, 28 в Като-Пафосе. Он работает с 1991 года. Тема паба — Формула-1, на стене висит календарь гонок. Спорт здесь показывают всю неделю, бывают караоке, квиз и живая музыка.",
+   "beer": "Guinness, Keo, Old Speckled Hen и Paulaner",
+   "food": "Полноценная кухня допоздна: бургеры и пицца",
+   "sport": "Спорт всю неделю, в том числе Формула-1",
+   "body": [
+    {
+     "h": "Спорт и тема Формулы-1",
+     "p": [
+      "Сайт паба обещает спорт в прямом эфире всю неделю. В отзывах упоминают много экранов и гонки Формулы-1 на Sky. Весь паб оформлен в стиле Формулы-1, а на стене висит календарь гонок."
+     ]
+    },
+    {
+     "h": "Пиво, еда и развлечения",
+     "p": [
+      "Пиво — классический набор британского паба. OpenStreetMap называет Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni и Old Speckled Hen, а также сидры Kopparberg, Strongbow, Magners и Thatchers. Кухня работает допоздна: бургеры, пицца, салаты и закуски.",
+      "По понедельникам бинго и квиз, по субботам караоке. Бывают и живая музыка, и трибьют-шоу, вход свободный. Паб держит одна семья, и семьям с детьми здесь рады. Снаружи есть столики, а заказать можно прямо со своего места по телефону."
+     ]
+    },
+    {
+     "h": "Часы в воскресенье",
+     "p": [
+      "О воскресеньях источники расходятся. Собственный сайт паба называет время открытия 15:00, Google Карты 13:00. В остальные дни паб открывается в 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Показывают ли здесь Формулу-1?",
+     "a": "Да. Формула-1 — тема паба, и в отзывах упоминают гонки на Sky."
+    },
+    {
+     "q": "Можно ли прийти с детьми?",
+     "a": "Да. Паб держит одна семья, и семьям с детьми здесь рады."
+    },
+    {
+     "q": "Когда проходит квиз?",
+     "a": "По понедельникам, вместе с бинго. Караоке — по субботам."
+    }
+   ]
+  },
+  "he": {
+   "kicker": "פאב משפחתי בנושא פורמולה 1 בקאטו פאפוס",
+   "seoTitle": "Pit Stop Pub, פאפוס: פאב פורמולה 1 עם ספורט וחידון",
+   "desc": "פאב משפחתי ב־Tombs of the Kings Road מאז 1991. ספורט חי כל השבוע, מטבח שפתוח עד מאוחר, חידון בימי שני וקריוקי בשבת.",
+   "lead": "Pit Stop Pub הוא פאב משפחתי ב־Tombs of the Kings Road 28 בקאטו פאפוס. הוא פתוח מאז 1991. הנושא הוא פורמולה 1, ועל הקיר תלוי לוח המרוצים. הוא משדר ספורט חי כל השבוע, ויש בו קריוקי, חידון ומוזיקה חיה.",
+   "beer": "Guinness, Keo, Old Speckled Hen ו־Paulaner",
+   "food": "מטבח מלא עד מאוחר: המבורגרים ופיצה",
+   "sport": "ספורט חי כל השבוע, כולל פורמולה 1",
+   "body": [
+    {
+     "h": "ספורט ונושא הפורמולה 1",
+     "p": [
+      "באתר של הפאב מובטח ספורט חי כל השבוע. בביקורות מזכירים מסכים רבים ומרוצי פורמולה 1 ב־Sky. כל הפאב מעוצב בנושא הפורמולה 1, ועל הקיר תלוי לוח המרוצים."
+     ]
+    },
+    {
+     "h": "בירה, אוכל ובידור",
+     "p": [
+      "רשימת הבירות היא השילוב הקלאסי של פאב בריטי. ב־OpenStreetMap מופיעות Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni ו־Old Speckled Hen, ולצדן הסיידרים Kopparberg, Strongbow, Magners ו־Thatchers. המטבח פתוח עד מאוחר, עם המבורגרים, פיצות, סלטים וחטיפים.",
+      "ביום שני יש ערב בינגו וחידון, ובשבת ערב קריוקי. יש גם מוזיקה חיה ומופעי מחווה, והכניסה חופשית. הפאב מנוהל בידי משפחה ומקבל משפחות בברכה. יש שולחנות בחוץ, ואפשר להזמין מהשולחן דרך הטלפון."
+     ]
+    },
+    {
+     "h": "השעות ביום ראשון",
+     "p": [
+      "המקורות שונים לגבי יום ראשון. לפי האתר של הפאב הוא נפתח ב־15:00, לפי Google Maps ב־13:00. בשאר הימים הוא נפתח ב־10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "משדרים כאן פורמולה 1?",
+     "a": "כן. פורמולה 1 היא הנושא של הפאב, ובביקורות מזכירים מרוצים שמשודרים ב־Sky."
+    },
+    {
+     "q": "אפשר לבוא עם ילדים?",
+     "a": "כן. הפאב מנוהל בידי משפחה ומקבל משפחות בברכה."
+    },
+    {
+     "q": "מתי החידון?",
+     "a": "בימי שני, יחד עם בינגו. קריוקי יש בשבת."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Rodzinny pub w klimacie F1 w Kato Pafos",
+   "seoTitle": "Pit Stop Pub, Pafos: pub z F1, sportem na żywo i quizem",
+   "desc": "Rodzinny pub przy Tombs of the Kings Road, działa od 1991 roku. Sport na żywo przez cały tydzień, kuchnia do późna, quiz w poniedziałki, karaoke w soboty.",
+   "lead": "Pit Stop Pub to rodzinny pub przy Tombs of the Kings Road 28 w Kato Pafos. Działa od 1991 roku. Motywem przewodnim jest Formuła 1, a na ścianie wisi kalendarz wyścigów. Pub pokazuje sport na żywo przez cały tydzień, jest też karaoke, quiz i muzyka na żywo.",
+   "beer": "Guinness, Keo, Old Speckled Hen i Paulaner",
+   "food": "Pełna kuchnia do późna: burgery i pizza",
+   "sport": "Sport na żywo przez cały tydzień, w tym F1",
+   "body": [
+    {
+     "h": "Sport i motyw F1",
+     "p": [
+      "Strona pubu obiecuje sport na żywo przez cały tydzień. Recenzenci wspominają wiele ekranów i wyścigi Formuły 1 w Sky. Cały pub urządzono w klimacie F1, a na ścianie wisi kalendarz wyścigów."
+     ]
+    },
+    {
+     "h": "Piwo, jedzenie i rozrywka",
+     "p": [
+      "Lista piw to klasyka brytyjskiego pubu. OpenStreetMap wymienia: Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni i Old Speckled Hen, a do tego cydry Kopparberg, Strongbow, Magners i Thatchers. Kuchnia jest czynna do późna: burgery, pizze, sałatki i przekąski.",
+      "W poniedziałki jest wieczór z bingo i quizem, a w soboty karaoke. Jest też muzyka na żywo i występy w hołdzie znanym wykonawcom, wstęp wolny. Pub jest prowadzony rodzinnie i rodziny są tu mile widziane. Na zewnątrz stoją stoliki, a zamówienie można złożyć przez telefon prosto od stolika."
+     ]
+    },
+    {
+     "h": "Godziny w niedzielę",
+     "p": [
+      "Co do niedziel źródła się różnią. Strona pubu podaje otwarcie o 15:00, Mapy Google o 13:00. W pozostałe dni pub otwiera się o 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Czy pokazują Formułę 1?",
+     "a": "Tak. F1 to motyw przewodni pubu, a recenzenci wspominają wyścigi pokazywane w Sky."
+    },
+    {
+     "q": "Czy można przyjść z dziećmi?",
+     "a": "Tak. Pub jest prowadzony rodzinnie i rodziny są tu mile widziane."
+    },
+    {
+     "q": "Kiedy jest quiz?",
+     "a": "W poniedziałki, razem z bingo. Karaoke jest w soboty."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Familiengeführtes Pub rund um die Formel 1 in Kato Paphos",
+   "seoTitle": "Pit Stop Pub, Paphos: Formel-1-Pub mit Live-Sport und Quiz",
+   "desc": "Familiengeführtes Pub an der Tombs of the Kings Road seit 1991. Live-Sport die ganze Woche, Küche bis spät, montags Quiz, samstags Karaoke.",
+   "lead": "Pit Stop Pub ist ein familiengeführtes Pub an der Tombs of the Kings Road 28 in Kato Paphos. Es ist seit 1991 geöffnet. Das Thema ist die Formel 1, an der Wand hängt ein Rennkalender. Die ganze Woche läuft Live-Sport, außerdem gibt es Karaoke, ein Quiz und Livemusik.",
+   "beer": "Guinness, Keo, Old Speckled Hen und Paulaner",
+   "food": "Volle Küche bis spät: Burger und Pizza",
+   "sport": "Live-Sport die ganze Woche, auch Formel 1",
+   "body": [
+    {
+     "h": "Sport und Formel 1",
+     "p": [
+      "Die eigene Website verspricht Live-Sport an allen Tagen der Woche. In Bewertungen ist von vielen Bildschirmen und Formel-1-Rennen auf Sky die Rede. Das ganze Pub ist im Stil der Formel 1 gestaltet, und an der Wand hängt ein Rennkalender."
+     ]
+    },
+    {
+     "h": "Bier, Essen und Unterhaltung",
+     "p": [
+      "Die Bierauswahl ist die klassische Mischung eines britischen Pubs. OpenStreetMap nennt Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni und Old Speckled Hen, dazu die Cider Kopparberg, Strongbow, Magners und Thatchers. Die Küche hat bis spät geöffnet, mit Burgern, Pizzen, Salaten und Snacks.",
+      "Montags gibt es Bingo und Quiz, samstags Karaoke. Außerdem gibt es Livemusik und Tribute-Shows, der Eintritt ist frei. Das Pub wird von einer Familie geführt und empfängt gern Familien. Draußen stehen Tische, und man kann vom Tisch aus per Telefon bestellen."
+     ]
+    },
+    {
+     "h": "Öffnungszeiten am Sonntag",
+     "p": [
+      "Für Sonntag nennen die Quellen Unterschiedliches. Die eigene Website nennt als Öffnungszeit 15 Uhr, Google Maps 13 Uhr. An den anderen Tagen öffnet das Pub um 10 Uhr."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Wird die Formel 1 gezeigt?",
+     "a": "Ja. Die Formel 1 ist das Thema des Pubs, und in Bewertungen ist von Rennen auf Sky die Rede."
+    },
+    {
+     "q": "Kann man mit Kindern kommen?",
+     "a": "Ja. Das Pub wird von einer Familie geführt und empfängt gern Familien."
+    },
+    {
+     "q": "Wann ist das Quiz?",
+     "a": "Montags, zusammen mit Bingo. Karaoke gibt es samstags."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "En familjedriven pub med F1-tema i Kato Pafos",
+   "seoTitle": "Pit Stop Pub, Pafos: F1-pub med livesport och quiz",
+   "desc": "En familjedriven pub på Tombs of the Kings Road sedan 1991. Livesport hela veckan, kök som har öppet sent, quiz på måndagar och karaoke på lördagar.",
+   "lead": "Pit Stop Pub är en familjedriven pub på Tombs of the Kings Road 28 i Kato Pafos. Den har funnits sedan 1991. Temat är Formel 1, med en tävlingskalender på väggen. Puben visar livesport hela veckan och har karaoke, quiz och livemusik.",
+   "beer": "Guinness, Keo, Old Speckled Hen och Paulaner",
+   "food": "Fullt kök till sent: hamburgare och pizza",
+   "sport": "Livesport hela veckan, även F1",
+   "body": [
+    {
+     "h": "Sport och F1-temat",
+     "p": [
+      "Pubens egen webbplats lovar livesport hela veckan. Recensenter nämner många skärmar och Formel 1-lopp på Sky. Hela puben går i F1-tema, och en tävlingskalender hänger på väggen."
+     ]
+    },
+    {
+     "h": "Öl, mat och underhållning",
+     "p": [
+      "Öllistan är den klassiska blandningen på en brittisk pub. OpenStreetMap listar Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni och Old Speckled Hen, och dessutom cider från Kopparberg, Strongbow, Magners och Thatchers. Köket har öppet till sent med hamburgare, pizzor, sallader och snacks.",
+      "Måndag är bingo- och quizkväll, och lördag är karaokekväll. Det finns också livemusik och tributeband, och inträdet är gratis. Puben är familjedriven och välkomnar familjer. Det finns bord ute, och du kan beställa från ditt bord via mobilen."
+     ]
+    },
+    {
+     "h": "Öppettider på söndagar",
+     "p": [
+      "Källorna går isär när det gäller söndagar. Pubens egen webbplats anger 15.00 som öppningstid, Google Maps 13.00. Övriga dagar öppnar puben 10.00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Visar de Formel 1?",
+     "a": "Ja. F1 är pubens tema, och recensenter nämner lopp som visas på Sky."
+    },
+    {
+     "q": "Kan jag komma med barn?",
+     "a": "Ja. Puben är familjedriven och välkomnar familjer."
+    },
+    {
+     "q": "När är det quiz?",
+     "a": "På måndagar, tillsammans med bingo. Karaoke är det på lördagar."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Pub de familie cu temă F1, în Kato Paphos",
+   "seoTitle": "Pit Stop Pub, Paphos: pub F1 cu sport în direct și quiz",
+   "desc": "Pub de familie pe Tombs of the Kings Road, din 1991. Sport în direct toată săptămâna, bucătărie deschisă până târziu, quiz lunea, karaoke sâmbăta.",
+   "lead": "Pit Stop Pub este un pub de familie pe Tombs of the Kings Road 28, în Kato Paphos. E deschis din 1991. Tema e Formula 1, cu un calendar al curselor pe perete. Transmite sport în direct toată săptămâna și are karaoke, quiz și muzică live.",
+   "beer": "Guinness, Keo, Old Speckled Hen și Paulaner",
+   "food": "Bucătărie completă până târziu: burgeri și pizza",
+   "sport": "Sport în direct toată săptămâna, inclusiv F1",
+   "body": [
+    {
+     "h": "Sportul și tema F1",
+     "p": [
+      "Site-ul pubului promite sport în direct toată săptămâna. Recenziile pomenesc multe ecrane și curse de Formula 1 pe Sky. Tot pubul e decorat pe tema F1, iar pe perete atârnă un calendar al curselor."
+     ]
+    },
+    {
+     "h": "Bere, mâncare și distracție",
+     "p": [
+      "Lista de beri e amestecul clasic dintr-un pub britanic. OpenStreetMap trece Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni și Old Speckled Hen, plus cidrurile Kopparberg, Strongbow, Magners și Thatchers. Bucătăria rămâne deschisă până târziu, cu burgeri, pizza, salate și gustări.",
+      "Lunea e seară de bingo și quiz, iar sâmbăta e seară de karaoke. Mai sunt muzică live și tribute show-uri, cu intrare gratuită. Pubul e o afacere de familie și primește bucuros familii. Afară sunt mese, iar de la masă poți comanda de pe telefon."
+     ]
+    },
+    {
+     "h": "Programul de duminică",
+     "p": [
+      "Pentru duminică sursele diferă. Site-ul pubului dă 15:00 ca oră de deschidere, Google Maps 13:00. În celelalte zile se deschide la 10:00."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Se transmite Formula 1?",
+     "a": "Da. F1 e tema pubului, iar recenziile pomenesc curse transmise pe Sky."
+    },
+    {
+     "q": "Pot veni cu copii?",
+     "a": "Da. Pubul e o afacere de familie și primește bucuros familii."
+    },
+    {
+     "q": "Când e quiz-ul?",
+     "a": "Lunea, împreună cu bingo. Karaoke e sâmbăta."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Un pub familial sur le thème de la F1 à Kato Paphos",
+   "seoTitle": "Pit Stop Pub, Paphos : pub F1, sport en direct et quiz",
+   "desc": "Un pub familial sur Tombs of the Kings Road depuis 1991 : sport en direct toute la semaine, cuisine ouverte tard, quiz le lundi, karaoké le samedi.",
+   "lead": "Pit Stop Pub est un pub familial au 28 Tombs of the Kings Road, à Kato Paphos. Il est ouvert depuis 1991. Le thème, c’est la Formule 1, avec un calendrier des courses au mur. Il diffuse du sport en direct toute la semaine et propose karaoké, quiz et musique live.",
+   "beer": "Guinness, Keo, Old Speckled Hen et Paulaner",
+   "food": "Cuisine complète jusque tard : burgers et pizzas",
+   "sport": "Sport en direct toute la semaine, dont la F1",
+   "body": [
+    {
+     "h": "Le sport et la F1",
+     "p": [
+      "Le site du pub promet du sport en direct toute la semaine. Des avis parlent de nombreux écrans et des courses de Formule 1 sur Sky. Tout le pub est décoré sur le thème de la F1, et un calendrier des courses est accroché au mur."
+     ]
+    },
+    {
+     "h": "Bière, cuisine et animations",
+     "p": [
+      "La liste des bières est celle d’un pub anglais classique. OpenStreetMap cite Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni et Old Speckled Hen, ainsi que les cidres Kopparberg, Strongbow, Magners et Thatchers. La cuisine reste ouverte tard, avec des burgers, des pizzas, des salades et des snacks.",
+      "Le lundi, c’est soirée bingo et quiz, et le samedi, soirée karaoké. Il y a aussi de la musique live et des spectacles hommage, et l’entrée est gratuite. Le pub est tenu en famille et accueille volontiers les familles. Il y a des tables dehors, et on peut commander depuis sa table par téléphone."
+     ]
+    },
+    {
+     "h": "Horaires du dimanche",
+     "p": [
+      "Les sources diffèrent pour le dimanche. Le site du pub indique une ouverture à 15 h, Google Maps à 13 h. Les autres jours, il ouvre à 10 h."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Peut-on y voir la Formule 1 ?",
+     "a": "Oui. La F1 est le thème du pub, et des avis parlent de courses diffusées sur Sky."
+    },
+    {
+     "q": "Peut-on venir avec des enfants ?",
+     "a": "Oui. Le pub est tenu en famille et accueille volontiers les familles."
+    },
+    {
+     "q": "Quand a lieu le quiz ?",
+     "a": "Le lundi, avec le bingo. Le karaoké, c’est le samedi."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Családi vezetésű, F1-es hangulatú pub Kato Paphosban",
+   "seoTitle": "Pit Stop Pub, Paphos: F1-es pub élő sporttal és kvízzel",
+   "desc": "Családi pub a Tombs of the Kings úton 1991 óta. Egész héten élő sport, késő estig nyitott konyha, hétfőn kvíz, szombaton karaoke.",
+   "lead": "A Pit Stop Pub családi vezetésű pub a Tombs of the Kings út 28. szám alatt, Kato Paphosban. 1991 óta működik. A téma a Forma-1, a falon versenynaptár lóg. Egész héten élő sportot mutat, és van karaoke, kvíz és élőzene is.",
+   "beer": "Guinness, Keo, Old Speckled Hen és Paulaner",
+   "food": "Teljes konyha késő estig: burger és pizza",
+   "sport": "Egész héten élő sport, F1 is",
+   "body": [
+    {
+     "h": "Sport és az F1-es téma",
+     "p": [
+      "A pub saját weboldala egész heti élő sportot ígér. Az értékelők sok képernyőt és a Skyon közvetített Forma-1-es futamokat említenek. Az egész pub az F1 jegyében készült, a falon versenynaptár lóg."
+     ]
+    },
+    {
+     "h": "Sör, ételek és szórakozás",
+     "p": [
+      "A sörlista a klasszikus brit pubos kínálat. Az OpenStreetMap szerint van Guinness, Keo, Leon, Carlsberg, Paulaner, Heineken, Peroni és Old Speckled Hen, valamint Kopparberg, Strongbow, Magners és Thatchers cider. A konyha késő estig nyitva tart, burgerekkel, pizzákkal, salátákkal és harapnivalókkal.",
+      "Hétfőn bingó- és kvízest, szombaton karaokeest van. Élőzene és tribute-műsorok is vannak, a belépés ingyenes. A pubot egy család viszi, és a családokat is szívesen látják. Kint is vannak asztalok, és az asztaltól telefonon is lehet rendelni."
+     ]
+    },
+    {
+     "h": "Vasárnapi nyitvatartás",
+     "p": [
+      "A források vasárnapra eltérnek. A pub saját weboldala szerint 15:00-kor nyit, a Google Térkép szerint 13:00-kor. A többi napon 10:00-kor nyit."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Közvetítik a Forma-1-et?",
+     "a": "Igen. A pub témája az F1, és az értékelők a Skyon közvetített futamokat említik."
+    },
+    {
+     "q": "Mehetek gyerekkel?",
+     "a": "Igen. A pubot egy család viszi, és a családokat is szívesen látják."
+    },
+    {
+     "q": "Mikor van kvíz?",
+     "a": "Hétfőn, a bingóval együtt. Karaoke szombaton van."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "slug": "monara-paphos",
+ "name": "Monara Live Music & Sports Bar",
+ "area": "paphos",
+ "weather": "paphos",
+ "lat": 34.7655284,
+ "lng": 32.4112392,
+ "street": "Byzantium Gardens 10, Tombs of the Kings Road, Paphos",
+ "kind": "sports",
+ "sport": true,
+ "taps": 11,
+ "winter": "open",
+ "hours": [
+  {
+   "t": [
+    "10:00",
+    "01:00"
+   ]
+  }
+ ],
+ "hoursFrom": "site",
+ "tags": [
+  "food",
+  "music",
+  "quiz"
+ ],
+ "phone": "+357 94 089168",
+ "gmaps": "10273148422001988474",
+ "site": "https://www.monaralivemusicsportsbar.com/",
+ "fb": "https://www.facebook.com/people/Monara-Live-Music-Sports-Bar-Paphos/61562725480353/",
+ "posts": [],
+ "sources": [
+  {
+   "kind": "own",
+   "name": "Monara: website",
+   "url": "https://www.monaralivemusicsportsbar.com/"
+  },
+  {
+   "kind": "listing",
+   "name": "allevents.in, Amy Winehouse Tribute at Monara",
+   "url": "https://allevents.in/event/200031025590056",
+   "date": "2026-11-28"
+  },
+  {
+   "kind": "listing",
+   "name": "allevents.in, Oasis tribute at Monara",
+   "url": "https://allevents.in/event/200030411179058",
+   "date": "2026-07-31"
+  },
+  {
+   "kind": "listing",
+   "name": "Wanderlog place page",
+   "url": "https://wanderlog.com/place/details/5332964",
+   "date": "2025-11-16"
+  },
+  {
+   "kind": "map",
+   "name": "OpenStreetMap node 4793814234",
+   "url": "https://www.openstreetmap.org/node/4793814234"
+  }
+ ],
+ "checked": "2026-12-28",
+ "text": {
+  "en": {
+   "kicker": "A live music and sports bar in Kato Paphos",
+   "seoTitle": "Monara, Paphos: live music and sports bar with 11 taps",
+   "desc": "A big sports bar next to Kings Avenue Mall: football, rugby and F1 on screen, live music most nights, 11 taps and wood-fired pizza.",
+   "lead": "Monara Live Music & Sports Bar is at Byzantium Gardens on Tombs of the Kings Road, next to Kings Avenue Mall. It seats about 200 people. It streams football, rugby, Formula 1 and boxing, and has live music or a tribute act most nights. The kitchen does wood-fired pizza and a Sunday carvery.",
+   "beer": "7 beers and 4 ciders on tap",
+   "food": "Full kitchen: wood-fired pizza, Sunday carvery",
+   "sport": "Football, rugby, F1 and boxing on big screens",
+   "body": [
+    {
+     "h": "Sport and music",
+     "p": [
+      "The bar streams football, rugby, Formula 1, boxing and other sport on big screens.",
+      "Most nights there is live music or a tribute act. Shows in 2026 included an Oasis tribute in July and an Amy Winehouse tribute from late November. There are also quiz nights, and the bar takes private events."
+     ]
+    },
+    {
+     "h": "Beer and food",
+     "p": [
+      "There are 11 taps: seven beers and four ciders. The beers are Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti and Guinness. The ciders are Thatchers, Strongbow, Magners and Kopparberg. Bottles include Stella, Corona, Budweiser and John Smith's, and there is a long alcohol-free list.",
+      "On the drinks menu in December 2026, a draught Keo, Leon, Carlsberg or Heineken was €3.80, and a Guinness or Peroni €6.00; the menu does not give sizes. The kitchen serves breakfast, wood-fired pizza, fish and chips, pies, wraps and salads, with a carvery on Sundays."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Which sports do they show?",
+     "a": "Football, rugby, Formula 1, boxing and more, on big screens."
+    },
+    {
+     "q": "Is there live music?",
+     "a": "Yes, most nights: live bands or tribute acts. There are quiz nights too."
+    },
+    {
+     "q": "Is there a Sunday roast?",
+     "a": "Yes. The kitchen does a carvery on Sundays."
+    }
+   ]
+  },
+  "el": {
+   "kicker": "Μπαρ με ζωντανή μουσική και αγώνες στην Κάτω Πάφο",
+   "seoTitle": "Monara, Πάφος: ζωντανή μουσική, αθλητικά και 11 βρύσες",
+   "desc": "Μεγάλο sports bar δίπλα στο Kings Avenue Mall: ποδόσφαιρο, ράγκμπι και F1 στην οθόνη, ζωντανή μουσική τα περισσότερα βράδια, 11 βρύσες, πίτσα σε ξυλόφουρνο.",
+   "lead": "Το Monara Live Music & Sports Bar βρίσκεται στο Byzantium Gardens, στη Tombs of the Kings Road, δίπλα στο Kings Avenue Mall. Χωράει περίπου 200 άτομα. Μεταδίδει ποδόσφαιρο, ράγκμπι, Formula 1 και πυγμαχία, και τα περισσότερα βράδια έχει ζωντανή μουσική ή tribute σόου. Η κουζίνα έχει πίτσα σε ξυλόφουρνο και carvery την Κυριακή.",
+   "beer": "7 μπίρες και 4 μηλίτες από βαρέλι",
+   "food": "Πλήρης κουζίνα: πίτσα σε ξυλόφουρνο, carvery την Κυριακή",
+   "sport": "Ποδόσφαιρο, ράγκμπι, F1 και πυγμαχία σε μεγάλες οθόνες",
+   "body": [
+    {
+     "h": "Αθλητικά και μουσική",
+     "p": [
+      "Το μπαρ μεταδίδει ποδόσφαιρο, ράγκμπι, Formula 1, πυγμαχία και άλλα αθλήματα σε μεγάλες οθόνες.",
+      "Τα περισσότερα βράδια έχει ζωντανή μουσική ή tribute σόου. Το 2026 έγιναν, ανάμεσα σε άλλα, ένα tribute στους Oasis τον Ιούλιο και ένα στην Amy Winehouse από τα τέλη Νοεμβρίου. Γίνονται επίσης βραδιές κουίζ, και το μπαρ αναλαμβάνει ιδιωτικές εκδηλώσεις."
+     ]
+    },
+    {
+     "h": "Μπίρα και φαγητό",
+     "p": [
+      "Υπάρχουν 11 βρύσες: επτά μπίρες και τέσσερις μηλίτες. Οι μπίρες είναι Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti και Guinness. Οι μηλίτες είναι Thatchers, Strongbow, Magners και Kopparberg. Σε μπουκάλι υπάρχουν Stella, Corona, Budweiser και John Smith's, και μεγάλη λίστα χωρίς αλκοόλ.",
+      "Στον κατάλογο ποτών του Δεκεμβρίου 2026 μια βαρελίσια Keo, Leon, Carlsberg ή Heineken είχε 3,80 € και μια Guinness ή Peroni 6,00 €· ο κατάλογος δεν γράφει μεγέθη. Η κουζίνα σερβίρει πρωινό, πίτσα σε ξυλόφουρνο, fish and chips, πάι, wraps και σαλάτες, με carvery τις Κυριακές."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Ποια αθλήματα δείχνουν;",
+     "a": "Ποδόσφαιρο, ράγκμπι, Formula 1, πυγμαχία και άλλα, σε μεγάλες οθόνες."
+    },
+    {
+     "q": "Έχει ζωντανή μουσική;",
+     "a": "Ναι, τα περισσότερα βράδια: μπάντες ή tribute σόου. Γίνονται και βραδιές κουίζ."
+    },
+    {
+     "q": "Έχει κυριακάτικο ψητό;",
+     "a": "Ναι. Η κουζίνα έχει carvery τις Κυριακές."
+    }
+   ]
+  },
+  "ru": {
+   "kicker": "Бар с живой музыкой и спортом в Като-Пафосе",
+   "seoTitle": "Monara, Пафос: живая музыка, спорт и 11 кранов",
+   "desc": "Большой спорт-бар рядом с Kings Avenue Mall: футбол, регби и Формула-1 на экранах, живая музыка почти каждый вечер, 11 кранов и пицца из печи.",
+   "lead": "Monara Live Music & Sports Bar находится в Byzantium Gardens на Tombs of the Kings Road, рядом с Kings Avenue Mall. Бар вмещает около 200 человек. Здесь транслируют футбол, регби, Формулу-1 и бокс, а почти каждый вечер играет живая музыка или трибьют-группа. Кухня печёт пиццу в дровяной печи, а по воскресеньям подаёт жаркое.",
+   "beer": "7 сортов пива и 4 сидра на кранах",
+   "food": "Полноценная кухня: пицца из дровяной печи, воскресное жаркое",
+   "sport": "Футбол, регби, Формула-1 и бокс на больших экранах",
+   "body": [
+    {
+     "h": "Спорт и музыка",
+     "p": [
+      "Бар транслирует футбол, регби, Формулу-1, бокс и другой спорт на больших экранах.",
+      "Почти каждый вечер играет живая музыка или трибьют-группа. Среди концертов 2026 года были трибьют Oasis в июле и трибьют Эми Уайнхаус с конца ноября. Бывают и квизы, а ещё бар принимает частные мероприятия."
+     ]
+    },
+    {
+     "h": "Пиво и еда",
+     "p": [
+      "Здесь 11 кранов: семь сортов пива и четыре сидра. Пиво — Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti и Guinness. Сидры — Thatchers, Strongbow, Magners и Kopparberg. Из бутылочного есть Stella, Corona, Budweiser и John Smith's, а безалкогольных напитков длинный список.",
+      "В барном меню за декабрь 2026 года разливные Keo, Leon, Carlsberg или Heineken стоили 3,80 €, Guinness или Peroni 6,00 €; объёмы в меню не указаны. Кухня готовит завтраки, пиццу из дровяной печи, фиш-энд-чипс, пироги, врапы и салаты, а по воскресеньям — карвери: запечённое мясо нарезают при вас."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Какой спорт здесь показывают?",
+     "a": "Футбол, регби, Формулу-1, бокс и не только, на больших экранах."
+    },
+    {
+     "q": "Есть ли живая музыка?",
+     "a": "Да, почти каждый вечер: живые группы или трибьют-шоу. Бывают и квизы."
+    },
+    {
+     "q": "Есть ли воскресное жаркое?",
+     "a": "Да. По воскресеньям кухня подаёт запечённое мясо, которое нарезают при вас."
+    }
+   ]
+  },
+  "he": {
+   "kicker": "בר מוזיקה חיה וספורט בקאטו פאפוס",
+   "seoTitle": "Monara, פאפוס: מוזיקה חיה, ספורט ו־11 ברזים",
+   "desc": "בר ספורט גדול ליד Kings Avenue Mall: כדורגל, רוגבי ופורמולה 1 על המסכים, מוזיקה חיה ברוב הערבים, 11 ברזים ופיצה מתנור עצים.",
+   "lead": "Monara Live Music & Sports Bar נמצא ב־Byzantium Gardens ב־Tombs of the Kings Road, ליד Kings Avenue Mall. יש בו כ־200 מקומות ישיבה. הוא משדר כדורגל, רוגבי, פורמולה 1 ואגרוף, וברוב הערבים יש מוזיקה חיה או מופע מחווה. המטבח מכין פיצה מתנור עצים, ובימי ראשון צלי.",
+   "beer": "7 בירות ו־4 סיידרים מהחבית",
+   "food": "מטבח מלא: פיצה מתנור עצים, צלי ביום ראשון",
+   "sport": "כדורגל, רוגבי, פורמולה 1 ואגרוף על מסכים גדולים",
+   "body": [
+    {
+     "h": "ספורט ומוזיקה",
+     "p": [
+      "הבר משדר כדורגל, רוגבי, פורמולה 1, אגרוף וענפי ספורט אחרים על מסכים גדולים.",
+      "ברוב הערבים יש מוזיקה חיה או מופע מחווה. ב־2026 היו בין השאר מופע מחווה ל־Oasis ביולי ומופע מחווה לאיימי ויינהאוס מסוף נובמבר. יש גם ערבי חידון, והבר מארח אירועים פרטיים."
+     ]
+    },
+    {
+     "h": "בירה ואוכל",
+     "p": [
+      "יש 11 ברזים: שבע בירות וארבעה סיידרים. הבירות הן Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti ו־Guinness. הסיידרים הם Thatchers, Strongbow, Magners ו־Kopparberg. בין הבקבוקים יש Stella, Corona, Budweiser ו־John Smith's, ויש רשימה ארוכה של משקאות ללא אלכוהול.",
+      "בתפריט המשקאות של דצמבר 2026 בירה מהחבית של Keo, Leon, Carlsberg או Heineken עלתה €3.80, ו־Guinness או Peroni עלו €6.00; התפריט לא מציין גדלים. המטבח מגיש ארוחת בוקר, פיצה מתנור עצים, פיש אנד צ'יפס, פשטידות, ראפים וסלטים, ובימי ראשון יש קארברי, בשר צלוי שפורסים במקום."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "אילו ענפי ספורט משדרים כאן?",
+     "a": "כדורגל, רוגבי, פורמולה 1, אגרוף ועוד, על מסכים גדולים."
+    },
+    {
+     "q": "יש מוזיקה חיה?",
+     "a": "כן, ברוב הערבים: להקות חיות או מופעי מחווה. יש גם ערבי חידון."
+    },
+    {
+     "q": "יש צלי של יום ראשון?",
+     "a": "כן. בימי ראשון יש קארברי: בשר צלוי שפורסים במקום."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Bar z muzyką na żywo i sportem w Kato Pafos",
+   "seoTitle": "Monara, Pafos: muzyka na żywo, sport i 11 kranów",
+   "desc": "Duży bar sportowy przy Kings Avenue Mall: piłka nożna, rugby i F1 na ekranach, muzyka na żywo w większość wieczorów, 11 kranów i pizza z pieca na drewno.",
+   "lead": "Monara Live Music & Sports Bar jest w Byzantium Gardens przy Tombs of the Kings Road, obok Kings Avenue Mall. Mieści około 200 osób. Transmituje piłkę nożną, rugby, Formułę 1 i boks, a w większość wieczorów gra tu muzyka na żywo albo jest występ w hołdzie znanemu wykonawcy. Kuchnia robi pizzę z pieca opalanego drewnem, a w niedziele carvery.",
+   "beer": "7 piw i 4 cydry z beczki",
+   "food": "Pełna kuchnia: pizza z pieca na drewno, niedzielne carvery",
+   "sport": "Piłka nożna, rugby, F1 i boks na dużych ekranach",
+   "body": [
+    {
+     "h": "Sport i muzyka",
+     "p": [
+      "Bar transmituje piłkę nożną, rugby, Formułę 1, boks i inne sporty na dużych ekranach.",
+      "W większość wieczorów gra muzyka na żywo albo jest występ w hołdzie znanemu wykonawcy. W 2026 roku był między innymi lipcowy występ w hołdzie Oasis, a od końca listopada w hołdzie Amy Winehouse. Są też wieczory quizowe, a bar przyjmuje imprezy prywatne."
+     ]
+    },
+    {
+     "h": "Piwo i jedzenie",
+     "p": [
+      "Jest 11 kranów: siedem piw i cztery cydry. Piwa to Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti i Guinness. Cydry to Thatchers, Strongbow, Magners i Kopparberg. W butelkach są między innymi Stella, Corona, Budweiser i John Smith's, jest też długa lista pozycji bezalkoholowych.",
+      "W karcie napojów z grudnia 2026 roku Keo, Leon, Carlsberg lub Heineken z beczki kosztowały 3,80 €, a Guinness lub Peroni 6,00 €; karta nie podaje pojemności. Kuchnia podaje śniadania, pizzę z pieca opalanego drewnem, rybę z frytkami, paje, wrapy i sałatki, a w niedziele carvery."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Jakie sporty pokazują?",
+     "a": "Piłkę nożną, rugby, Formułę 1, boks i inne, na dużych ekranach."
+    },
+    {
+     "q": "Czy jest muzyka na żywo?",
+     "a": "Tak, w większość wieczorów: zespoły na żywo albo występy w hołdzie znanym wykonawcom. Są też wieczory quizowe."
+    },
+    {
+     "q": "Czy jest niedzielna pieczeń?",
+     "a": "Tak. W niedziele kuchnia podaje carvery, czyli pieczone mięso krojone na miejscu."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Bar für Livemusik und Sport in Kato Paphos",
+   "seoTitle": "Monara, Paphos: Livemusik und Sport, 11 Zapfhähne",
+   "desc": "Große Sportsbar neben der Kings Avenue Mall: Fußball, Rugby und Formel 1, an den meisten Abenden Livemusik, 11 Zapfhähne und Pizza aus dem Holzofen.",
+   "lead": "Monara Live Music & Sports Bar liegt in den Byzantium Gardens an der Tombs of the Kings Road, neben der Kings Avenue Mall. Sie bietet etwa 200 Sitzplätze. Übertragen werden Fußball, Rugby, Formel 1 und Boxen, und an den meisten Abenden gibt es Livemusik oder eine Tribute-Show. Die Küche macht Pizza aus dem Holzofen und sonntags eine Carvery mit Braten.",
+   "beer": "7 Biere und 4 Cider vom Fass",
+   "food": "Volle Küche: Holzofenpizza, sonntags Carvery",
+   "sport": "Fußball, Rugby, Formel 1 und Boxen auf großen Bildschirmen",
+   "body": [
+    {
+     "h": "Sport und Musik",
+     "p": [
+      "Auf großen Bildschirmen laufen Fußball, Rugby, Formel 1, Boxen und weiterer Sport.",
+      "An den meisten Abenden gibt es Livemusik oder eine Tribute-Show. 2026 waren unter anderem eine Oasis-Tribute-Show im Juli und ab Ende November eine Amy-Winehouse-Tribute-Show dabei. Außerdem gibt es Quizabende, und die Bar richtet private Feiern aus."
+     ]
+    },
+    {
+     "h": "Bier und Essen",
+     "p": [
+      "Es gibt 11 Zapfhähne: sieben für Bier und vier für Cider. Die Biere sind Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti und Guinness, die Cider Thatchers, Strongbow, Magners und Kopparberg. In Flaschen gibt es unter anderem Stella, Corona, Budweiser und John Smith's, dazu eine lange Liste ohne Alkohol.",
+      "Laut Getränkekarte vom Dezember 2026 kostete ein Keo, Leon, Carlsberg oder Heineken vom Fass 3,80 € und ein Guinness oder Peroni 6,00 €; Größen nennt die Karte nicht. Die Küche serviert Frühstück, Pizza aus dem Holzofen, Fish & Chips, Pies, Wraps und Salate, sonntags gibt es eine Carvery."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Welche Sportarten werden gezeigt?",
+     "a": "Fußball, Rugby, Formel 1, Boxen und mehr, auf großen Bildschirmen."
+    },
+    {
+     "q": "Gibt es Livemusik?",
+     "a": "Ja, an den meisten Abenden: Bands oder Tribute-Shows. Quizabende gibt es auch."
+    },
+    {
+     "q": "Gibt es einen Sonntagsbraten?",
+     "a": "Ja. Sonntags macht die Küche eine Carvery mit Braten."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "En bar med livemusik och sport i Kato Pafos",
+   "seoTitle": "Monara, Pafos: livemusik, sport och 11 kranar",
+   "desc": "En stor sportbar intill Kings Avenue Mall: fotboll, rugby och F1 på skärmarna, livemusik de flesta kvällar, 11 kranar och pizza från vedugn.",
+   "lead": "Monara Live Music & Sports Bar ligger i Byzantium Gardens på Tombs of the Kings Road, intill Kings Avenue Mall. Här finns plats för omkring 200 personer. Baren sänder fotboll, rugby, Formel 1 och boxning, och de flesta kvällar är det livemusik eller ett tributeband. Köket bakar pizza i vedugn och serverar söndagsstek.",
+   "beer": "7 öl och 4 cider på fat",
+   "food": "Fullt kök: pizza från vedugn, söndagsstek",
+   "sport": "Fotboll, rugby, F1 och boxning på stora skärmar",
+   "body": [
+    {
+     "h": "Sport och musik",
+     "p": [
+      "Baren sänder fotboll, rugby, Formel 1, boxning och annan sport på stora skärmar.",
+      "De flesta kvällar är det livemusik eller ett tributeband. Under 2026 fanns bland annat en Oasis-tribute i juli och en Amy Winehouse-tribute från slutet av november. Det finns också quizkvällar, och baren tar emot privata evenemang."
+     ]
+    },
+    {
+     "h": "Öl och mat",
+     "p": [
+      "Det finns 11 kranar: sju öl och fyra cider. Ölen är Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti och Guinness. Cidersorterna är Thatchers, Strongbow, Magners och Kopparberg. Bland flaskorna finns Stella, Corona, Budweiser och John Smith's, och det finns en lång lista med alkoholfritt.",
+      "Enligt dryckesmenyn i december 2026 kostade en Keo, Leon, Carlsberg eller Heineken på fat 3,80 € och en Guinness eller Peroni 6,00 €; menyn anger inga storlekar. Köket serverar frukost, pizza från vedugn, fish and chips, pajer, wraps och sallader, och på söndagar carvery med söndagsstek."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Vilka sporter visar de?",
+     "a": "Fotboll, rugby, Formel 1, boxning och mer, på stora skärmar."
+    },
+    {
+     "q": "Är det livemusik?",
+     "a": "Ja, de flesta kvällar: liveband eller tributeband. Det finns också quizkvällar."
+    },
+    {
+     "q": "Finns det söndagsstek?",
+     "a": "Ja. På söndagar har köket carvery, där steken skärs upp på plats."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Bar sportiv cu muzică live în Kato Paphos",
+   "seoTitle": "Monara, Paphos: muzică live și sport, 11 beri la halbă",
+   "desc": "Bar sportiv mare lângă Kings Avenue Mall: fotbal, rugby și F1 pe ecrane, muzică live în cele mai multe seri, 11 robinete și pizza din cuptor cu lemne.",
+   "lead": "Monara Live Music & Sports Bar se află în Byzantium Gardens, pe Tombs of the Kings Road, lângă Kings Avenue Mall. Are în jur de 200 de locuri. Transmite fotbal, rugby, Formula 1 și box, iar în cele mai multe seri are muzică live sau un tribute show. Bucătăria face pizza în cuptor cu lemne, iar duminica un carvery.",
+   "beer": "7 beri și 4 cidruri la halbă",
+   "food": "Bucătărie completă: pizza din cuptor cu lemne, carvery duminica",
+   "sport": "Fotbal, rugby, F1 și box pe ecrane mari",
+   "body": [
+    {
+     "h": "Sport și muzică",
+     "p": [
+      "Barul transmite fotbal, rugby, Formula 1, box și alte sporturi pe ecrane mari.",
+      "În cele mai multe seri e muzică live sau un tribute show. În 2026 au fost, printre altele, un tribut Oasis în iulie și un tribut Amy Winehouse de la sfârșitul lui noiembrie. Mai sunt seri de quiz, iar barul găzduiește și evenimente private."
+     ]
+    },
+    {
+     "h": "Bere și mâncare",
+     "p": [
+      "Sunt 11 robinete: șapte beri și patru cidruri. Berile sunt Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti și Guinness. Cidrurile sunt Thatchers, Strongbow, Magners și Kopparberg. La sticlă găsești Stella, Corona, Budweiser și John Smith's, plus o listă lungă de băuturi fără alcool.",
+      "În meniul de băuturi din decembrie 2026, un Keo, Leon, Carlsberg sau Heineken la halbă costa 3,80 €, iar un Guinness sau un Peroni 6,00 €; meniul nu dă mărimile. Bucătăria servește mic dejun, pizza din cuptor cu lemne, fish and chips, plăcinte, wrapuri și salate, iar duminica e carvery."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Ce sporturi se transmit?",
+     "a": "Fotbal, rugby, Formula 1, box și altele, pe ecrane mari."
+    },
+    {
+     "q": "E muzică live?",
+     "a": "Da, în cele mai multe seri: trupe live sau tribute show-uri. Sunt și seri de quiz."
+    },
+    {
+     "q": "Se servește friptura de duminică?",
+     "a": "Da. Duminica bucătăria face carvery."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Un bar sportif et de musique live à Kato Paphos",
+   "seoTitle": "Monara, Paphos : bar sportif, musique live et 11 tireuses",
+   "desc": "Un grand bar sportif près du Kings Avenue Mall : football, rugby et F1 à l’écran, musique live presque tous les soirs, 11 tireuses et pizza au feu de bois.",
+   "lead": "Monara Live Music & Sports Bar se trouve aux Byzantium Gardens, sur Tombs of the Kings Road, à côté du centre commercial Kings Avenue Mall. Il compte environ 200 places. Il diffuse le football, le rugby, la Formule 1 et la boxe, et presque tous les soirs, il y a de la musique live ou un groupe hommage. La cuisine fait des pizzas au feu de bois et un carvery le dimanche.",
+   "beer": "7 bières et 4 cidres à la pression",
+   "food": "Cuisine complète : pizza au feu de bois, carvery le dimanche",
+   "sport": "Football, rugby, F1 et boxe sur grands écrans",
+   "body": [
+    {
+     "h": "Sport et musique",
+     "p": [
+      "Le bar diffuse le football, le rugby, la Formule 1, la boxe et d’autres sports sur grands écrans.",
+      "Presque tous les soirs, il y a de la musique live ou un groupe hommage. En 2026, il y a eu entre autres un hommage à Oasis en juillet et un hommage à Amy Winehouse à partir de fin novembre. Il y a aussi des soirées quiz, et le bar accueille des événements privés."
+     ]
+    },
+    {
+     "h": "Bière et cuisine",
+     "p": [
+      "Il y a 11 tireuses : sept bières et quatre cidres. Les bières sont Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti et Guinness. Les cidres sont Thatchers, Strongbow, Magners et Kopparberg. En bouteille, il y a Stella, Corona, Budweiser et John Smith’s, et une longue liste de boissons sans alcool.",
+      "Sur la carte des boissons de décembre 2026, une Keo, une Leon, une Carlsberg ou une Heineken pression coûtait 3,80 €, et une Guinness ou une Peroni 6 € ; la carte n’indique pas les contenances. La cuisine sert le petit-déjeuner, des pizzas au feu de bois, du fish and chips, des tourtes, des wraps et des salades, et un carvery (rôtis découpés à la demande) le dimanche."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Quels sports y diffuse-t-on ?",
+     "a": "Le football, le rugby, la Formule 1, la boxe et d’autres encore, sur grands écrans."
+    },
+    {
+     "q": "Y a-t-il de la musique live ?",
+     "a": "Oui, presque tous les soirs : des groupes ou des spectacles hommage. Il y a aussi des soirées quiz."
+    },
+    {
+     "q": "Y a-t-il un rôti le dimanche ?",
+     "a": "Oui. La cuisine propose un carvery le dimanche."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Élőzenés és sportbár Kato Paphosban",
+   "seoTitle": "Monara, Paphos: élőzenés sportbár 11 csappal",
+   "desc": "Nagy sportbár a Kings Avenue Mall mellett: foci, rögbi és F1 a képernyőkön, szinte minden este élőzene, 11 csap és kemencés pizza.",
+   "lead": "A Monara Live Music & Sports Bar a Byzantium Gardensben van, a Tombs of the Kings úton, a Kings Avenue Mall mellett. Nagyjából 200 ember fér el benne. Focit, rögbit, Forma-1-et és bokszot közvetít, és szinte minden este élőzene vagy tribute-műsor van. A konyhán fatüzelésű kemencében sült pizza készül, vasárnap pedig carvery, vagyis helyben szeletelt sült hús.",
+   "beer": "Csapon 7 sör és 4 cider",
+   "food": "Teljes konyha: kemencés pizza, vasárnapi carvery",
+   "sport": "Foci, rögbi, F1 és boksz nagy képernyőkön",
+   "body": [
+    {
+     "h": "Sport és zene",
+     "p": [
+      "A bár nagy képernyőkön közvetít focit, rögbit, Forma-1-et, bokszot és más sportokat.",
+      "Szinte minden este élőzene vagy tribute-műsor van. 2026-ban júliusban egy Oasis-, november végétől pedig egy Amy Winehouse-tribute is szerepelt a programban. Kvízesteket is tartanak, és a bár zártkörű rendezvényeket is vállal."
+     ]
+    },
+    {
+     "h": "Sör és ételek",
+     "p": [
+      "Összesen 11 csap van: hét sör és négy cider. A sörök: Heineken, Leon, Keo, Carlsberg, Peroni, Birra Moretti és Guinness. A ciderek: Thatchers, Strongbow, Magners és Kopparberg. A palackos sörök között van Stella, Corona, Budweiser és John Smith's, és hosszú az alkoholmentes lista is.",
+      "A 2026 decemberi itallap szerint egy csapolt Keo, Leon, Carlsberg vagy Heineken 3,80 €, egy Guinness vagy Peroni 6,00 € volt; a méretet az itallap nem adja meg. A konyhán reggeli, kemencés pizza, fish and chips, pite, wrap és saláta készül, vasárnap pedig carvery."
+     ]
+    }
+   ],
+   "photosText": "",
+   "posts": {},
+   "faq": [
+    {
+     "q": "Milyen sportokat közvetítenek?",
+     "a": "Focit, rögbit, Forma-1-et, bokszot és még sok mást, nagy képernyőkön."
+    },
+    {
+     "q": "Van élőzene?",
+     "a": "Igen, szinte minden este: élő zenekarok vagy tribute-műsorok. Kvízestek is vannak."
+    },
+    {
+     "q": "Van vasárnapi sült?",
+     "a": "Igen. Vasárnap a konyha carveryt kínál, vagyis helyben szeletelt sült húst."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,92 @@
+// Beer bars, French: keys and signatures as in en.ts.
+// Terms: the section is « bars à bières », craft beer « bière artisanale », on tap « à la pression », a tap « tireuse »,
+// a beer tower « girafe », a sports bar « bar sportif », live sport « sport en direct », a taproom « taproom ». Names of
+// bars, beers, breweries, streets and Instagram handles stay in Latin script. Typography: ’ and a narrow no-break space
+// (U+202F) before : ; ? !, inside « » and in hours (19 h, 18 h 30).
+import type { BeerDict, S } from "./en";
+
+const sg = (s: S) => Number(s.replace(/\D/g, "")) < 2;
+
+export const beerFr = {
+  nav: "Bars à bières",
+  index: {
+    h1: "Bars à bières et pubs à Chypre",
+    seoTitle: "Bars à bières, pubs et bars sportifs à Chypre",
+    desc: (n: S) => `${n} bars à bières, pubs et brasseries à Chypre, avec un filtre pour le sport en direct : ce qui est à la pression, cuisine, horaires et ouverture en hiver.`,
+    lead: (n: S) => `De la bière artisanale de brasseries chypriotes, un pub irlandais avec le match sur tous les écrans, ou une pinte au bord de la mer. Voici ${n} bars à bières et pubs. Pour chacun : ce qui est à la pression, s’il y a une cuisine, s’il diffuse du sport et quand il ouvre.`,
+    pickH: "Quel bar pour quelle envie",
+    picks: [
+      { t: "Brassée sur place", p: "Golem Brewhouse, dans la vieille ville de Nicosie, brasse sa propre bière : une pils tchèque, un stout et des IPA. The Brewery, à Larnaca, sert de la bière pression sous son propre nom.", to: ["golem-brewhouse", "the-brewery-larnaca"] },
+      { t: "Beaucoup de bières artisanales à la pression", p: "Des bières artisanales qui changent sans cesse : 12 tireuses chez BrewFellas à Nicosie, 10 chez Beeroom à Paphos, environ 9 chez The Brewing Hand à Larnaca.", to: ["brewfellas", "beeroom", "the-brewing-hand"] },
+      { t: "Le grand match", p: "Des bars qui organisent leurs soirées autour du football, du rugby et de la Formule 1 : beaucoup d’écrans, et mieux vaut réserver les soirs de grand match.", to: ["nags-head-limassol", "moondogs", "oneills-paphos", "tamala-kitchen-bar"] },
+      { t: "Musique irlandaise tous les soirs", p: "Chez Paddy’s, à Ayia Napa, il y a de la musique irlandaise live tous les soirs de la saison, de fin mars à début novembre.", to: ["paddys-ayia-napa"] },
+      { t: "Ouvert en hiver au bord de la mer", p: "À Protaras et à Pernera, beaucoup de bars ferment pour l’hiver. Pig n’ Whistle, à Kapparis, et Tipsy O’Turtle, à Pernera, restent ouverts.", to: ["pig-n-whistle-kapparis", "tipsy-o-turtle"] },
+    ],
+    filterH: "Afficher les bars",
+    count: (n: S) => `Bars : ${n}`,
+    all: "Tous",
+    areaLabel: "Secteur",
+    tagLabel: "Vos envies",
+    none: "Pas encore de bar de ce type ici.",
+    tableH: "Les bars comparés",
+    tableNote: "Les horaires viennent des sites web des bars, de Google Maps ou de fiches vérifiées en décembre 2026. Les grands matchs changent les horaires : appelez avant d’y aller. Appuyez sur un nom pour ouvrir sa page.",
+    cols: { bar: "Bar", town: "Ville", kind: "Type", sport: "Sport en direct", hours: "Horaires", beer: "Bière" },
+    faqH: "Bars à bières et pubs à Chypre : questions",
+    faq: [
+      { q: "Où regarder le football avec une bière à Chypre ?", a: "Chaque ville a des bars qui diffusent le sport en direct : cochez « Sport en direct » dans le filtre ci-dessus. The Nags Head, à Limassol, annonce 50 écrans, O’Neills, à Paphos, 12, et Tamala, à Kiti près de Larnaca, 16. Pour un grand match, réservez une table." },
+      { q: "Quelles bières chypriotes trouve-t-on à la pression ?", a: "KEO, Carlsberg et Leon figurent sur presque toutes les cartes que nous avons lues. Les bars à bières artisanales y ajoutent de petits brasseurs chypriotes, comme Pivo, Octo ou Sandy, à côté de bières étrangères." },
+      { q: "Combien coûte une pinte ?", a: "Sur les cartes que nous avons lues en 2026, une pinte ou 50 cl de KEO coûtait d’environ 3,90 € à 5,20 €, et une Guinness de 6,50 € à 7,50 €. La page de chaque bar donne ses propres prix, avec la date." },
+      { q: "Les bars sont-ils ouverts en hiver ?", a: "À Nicosie, Limassol, Larnaca et Paphos, la plupart des bars sont ouverts toute l’année. À Ayia Napa et Protaras, plusieurs ferment de novembre au printemps : cochez « Ouvert en hiver » dans le filtre." },
+      { q: "Peut-on venir avec des enfants ?", a: "Ici, beaucoup de pubs servent à manger et accueillent les familles en journée, et certains ont un menu enfant. Tard le soir, les soirs de match et dans les bars de musique live, c’est bruyant et il y a foule." },
+    ],
+    howH: "Comment ces pages sont faites",
+    how: [
+      "Nous n’avons pas testé ces bars au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble le site web ou la carte du bar, l’actualité, des bases de données sur la bière et ce qu’indique Google Maps. Toutes les sources sont listées en bas de chaque page.",
+      "Un bar n’est marqué « Sport en direct » que si le bar lui-même ou une autre source dit qu’il diffuse des matchs. Les matchs diffusés dépendent du soir : demandez au bar avant un grand match.",
+      "Nous avons vérifié chaque bar en décembre 2026 et laissé de côté les lieux qui ont fermé. La liste couvre les zones contrôlées par la République de Chypre.",
+      "Les photos restent sur Instagram. Les publications n’apparaissent sur une page que lorsque vous appuyez sur « Afficher les photos » ; d’ici là, la page ne charge rien depuis Instagram.",
+    ],
+  },
+  portal: {
+    d: (n: S) => `${n} bars à bières et pubs : ce qui est à la pression, le sport en direct à la télé, les horaires.`,
+    k: "Bars à bières",
+    h: "Une pinte et le match",
+    s: (_n: S) => "bars à bières et pubs",
+    p: (v: { n: S; sport: S }) => `${v.n} brasseries, bars à bières artisanales et pubs, dont ${v.sport} avec du sport sur les écrans. Pour chacun : ce qui est à la pression, ce qu’on y mange et quand il est ouvert.`,
+    cta: "Tous les bars à bières",
+    alt: "Des verres de bière sur une table de bar",
+  },
+  ui: {
+    factsH: "En bref",
+    f: { kind: "Type", beer: "À la pression", food: "À manger", sport: "Sport en direct", hours: "Horaires", season: "Saison", phone: "Téléphone", address: "Adresse" },
+    kind: { brewery: "Brasserie avec bar", craft: "Bar à bières artisanales", pub: "Pub", sports: "Bar sportif" } as Record<S, S>,
+    taps: (n: S) => `${n} tireuse${sg(n) ? "" : "s"}`,
+    daily: "tous les jours",
+    slot: { bar: "Bar", kitchen: "Cuisine", happy: "Happy hour" } as Record<S, S>,
+    hoursFrom: { site: "d’après le site web du bar", maps: "d’après Google Maps", listing: "d’après des fiches, décembre 2026" } as Record<S, S>,
+    askHours: "Horaires non publiés, appelez d’abord",
+    winter: { open: "Ouvert toute l’année", closed: "Fermé en hiver", ask: "En hiver : appelez d’abord" } as Record<S, S>,
+    winter1: { open: "Ouvert", closed: "Fermé", ask: "Appelez d’abord" } as Record<S, S>,
+    yes: "Oui",
+    season: (m: S) => `Saison : ${m}`,
+    checked: (d: S) => `Vérifié le ${d}. Les horaires changent les jours de match et avec la saison : appelez avant d’y aller.`,
+    photosH: (n: S) => `${n} sur Instagram`,
+    load: "Afficher les photos",
+    own: "Publication du bar",
+    guest: "Publication d’un visiteur",
+    frame: (by: S) => `Publication Instagram de @${by}`,
+    faqH: (n: S) => `${n} : questions`,
+    sourcesH: "Sources",
+    sourcesNote: "Nous n’y sommes pas allés nous-mêmes. Cette page est rédigée à partir des sources ci-dessous, avec nos propres mots.",
+    kindSrc: {
+      own: "page du bar", official: "source officielle", map: "carte", site: "site web", instagram: "publication Instagram",
+      review: "avis", guide: "guide", listing: "fiche d’annuaire", news: "article de presse",
+    } as Record<S, S>,
+    areas: { nicosia: "Nicosie", limassol: "Limassol", larnaca: "Larnaca", "ayia-napa": "Ayia Napa et Protaras", paphos: "Paphos" } as Record<S, S>,
+    tags: { sport: "Sport en direct", own: "Bière maison", winter: "Ouvert en hiver", food: "Cuisine", terrace: "Terrasse ou jardin", music: "Musique live", quiz: "Soirées quiz", games: "Billard ou fléchettes" } as Record<S, S>,
+    map: "Ouvrir dans Google Maps",
+    moreH: "Autres bars à bières",
+    allCta: "Tous les bars à bières",
+    weatherLink: (n: S) => `Météo à ${n} mois par mois`,
+  },
+} satisfies BeerDict;

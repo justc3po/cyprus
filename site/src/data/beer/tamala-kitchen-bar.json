@@ -1,0 +1,558 @@
+{
+ "slug": "tamala-kitchen-bar",
+ "name": "Tamala Kitchen Bar",
+ "area": "larnaca",
+ "weather": "kiti",
+ "lat": 34.8470909,
+ "lng": 33.5717097,
+ "street": "Panagias Angeloktistis 15, Kiti",
+ "kind": "sports",
+ "sport": true,
+ "winter": "open",
+ "hours": [
+  {
+   "t": [
+    "09:00",
+    "01:00"
+   ]
+  },
+  {
+   "k": "kitchen",
+   "t": [
+    "09:00",
+    "23:00"
+   ]
+  }
+ ],
+ "hoursFrom": "site",
+ "tags": [
+  "food",
+  "games",
+  "music",
+  "terrace"
+ ],
+ "phone": "+357 24 427676",
+ "gmaps": "9630872378168271451",
+ "site": "https://tamalakitchenbar.com/",
+ "fb": "https://www.facebook.com/TamalaKitchenBar",
+ "ig": "tamala_kitchenbar",
+ "posts": [
+  {
+   "id": "Df-PCi4lT3O",
+   "by": "tamala_kitchenbar",
+   "date": "2026-11-20",
+   "own": true
+  },
+  {
+   "id": "DhdSI_8MVBU",
+   "by": "tamala_kitchenbar",
+   "date": "2026-12-27",
+   "own": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "own",
+   "name": "Tamala Kitchen Bar: website",
+   "url": "https://tamalakitchenbar.com/"
+  },
+  {
+   "kind": "map",
+   "name": "OpenStreetMap node 1624343955",
+   "url": "https://www.openstreetmap.org/node/1624343955"
+  }
+ ],
+ "checked": "2026-12-28",
+ "text": {
+  "en": {
+   "kicker": "A bar and restaurant with 16 TVs in Kiti",
+   "seoTitle": "Tamala Kitchen Bar, Kiti: sports bar with 16 TVs",
+   "desc": "A bar and restaurant in Kiti since 2001, with live sport on 16 TVs, a terrace facing the village church, pool and food from breakfast until 23:00.",
+   "lead": "Tamala Kitchen Bar is a bar and restaurant at 15 Panagias Angeloktistis in Kiti, in Larnaca district. It has been open since 2001. Its website says it has 16 TVs for live sport. The terrace faces the village church.",
+   "beer": "Local and imported beers, Guinness on draught",
+   "food": "Full kitchen: breakfast, pizzas, burgers, Cypriot platters",
+   "sport": "Live sport on 16 TVs, inside and outside",
+   "body": [
+    {
+     "h": "Sport",
+     "p": [
+      "Its website says it shows live sport in HD on 16 TVs. Screens are inside and outside. Booking is advised for big games. In November 2026 its Instagram shared a Guinness poster inviting people to watch the match."
+     ]
+    },
+    {
+     "h": "Food and beer",
+     "p": [
+      "The kitchen serves English breakfast, pizzas, burgers, Cypriot platters and vegan dishes. Food is served from 09:00 to 23:00, and breakfast until 12:00. The bar stays open until 01:00.",
+      "The beer is local and imported. Reviewers mention several draught beers, Guinness among them. The bar does not publish its tap list."
+     ]
+    },
+    {
+     "h": "The place",
+     "p": [
+      "The outdoor terrace faces the village church. There is a pool table. The bar holds live music, DJ, themed and game nights. It calls itself family-friendly, and Wi-Fi is free. It opens every day, but its Instagram says it closes on Christmas Day."
+     ]
+    }
+   ],
+   "photosText": "Posts from the bar's own Instagram, November to December 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "Poster: watch the match with a Guinness and win prizes, November 2026",
+    "DhdSI_8MVBU": "Poster for a night of Greek songs with a guitar, 29 December 2026"
+   },
+   "faq": [
+    {
+     "q": "Do they show football?",
+     "a": "Yes. Its website says it has 16 TVs for live sport. Book ahead for big games."
+    },
+    {
+     "q": "Can I come with children?",
+     "a": "Yes. The bar calls itself family-friendly, and food is served from 09:00 to 23:00."
+    },
+    {
+     "q": "Is it open at Christmas?",
+     "a": "It opens every day, but its Instagram says it closes on Christmas Day."
+    }
+   ]
+  },
+  "el": {
+   "kicker": "Μπαρ και εστιατόριο με 16 τηλεοράσεις στο Κίτι",
+   "seoTitle": "Tamala Kitchen Bar, Κίτι: sports bar με 16 τηλεοράσεις",
+   "desc": "Μπαρ και εστιατόριο στο Κίτι από το 2001: αγώνες σε 16 τηλεοράσεις, βεράντα με θέα στην εκκλησία του χωριού, μπιλιάρδο, φαγητό από το πρωινό ως τις 23:00.",
+   "lead": "Το Tamala Kitchen Bar είναι μπαρ και εστιατόριο στην οδό Panagias Angeloktistis 15, στο Κίτι, στην επαρχία Λάρνακας. Λειτουργεί από το 2001. Ο ιστότοπός του γράφει ότι έχει 16 τηλεοράσεις για ζωντανούς αγώνες. Η βεράντα βλέπει στην εκκλησία του χωριού.",
+   "beer": "Ντόπιες και εισαγόμενες μπίρες, Guinness στο βαρέλι",
+   "food": "Πλήρης κουζίνα: πρωινό, πίτσες, μπέργκερ, κυπριακές πιατέλες",
+   "sport": "Ζωντανοί αγώνες σε 16 τηλεοράσεις, μέσα και έξω",
+   "body": [
+    {
+     "h": "Αθλητικά",
+     "p": [
+      "Ο ιστότοπός του γράφει ότι δείχνει ζωντανούς αγώνες σε HD σε 16 τηλεοράσεις. Υπάρχουν οθόνες μέσα και έξω. Για τους μεγάλους αγώνες συνιστάται κράτηση. Τον Νοέμβριο του 2026 το Instagram του ανέβασε μια αφίσα της Guinness που καλούσε τον κόσμο να δει τον αγώνα."
+     ]
+    },
+    {
+     "h": "Φαγητό και μπίρα",
+     "p": [
+      "Η κουζίνα σερβίρει αγγλικό πρωινό, πίτσες, μπέργκερ, κυπριακές πιατέλες και vegan πιάτα. Φαγητό σερβίρεται από τις 09:00 ως τις 23:00, και πρωινό ως τις 12:00. Το μπαρ μένει ανοιχτό ως τη 01:00.",
+      "Οι μπίρες είναι ντόπιες και εισαγόμενες. Οι κριτικές αναφέρουν αρκετές βαρελίσιες μπίρες, ανάμεσά τους Guinness. Το μπαρ δεν δημοσιεύει τι έχει στις βρύσες."
+     ]
+    },
+    {
+     "h": "Ο χώρος",
+     "p": [
+      "Η υπαίθρια βεράντα βλέπει στην εκκλησία του χωριού. Υπάρχει τραπέζι μπιλιάρδου. Το μπαρ κάνει βραδιές με ζωντανή μουσική, DJ, θεματικές βραδιές και βραδιές παιχνιδιών. Λέει ότι είναι φιλικό για οικογένειες, και το Wi-Fi είναι δωρεάν. Ανοίγει κάθε μέρα, αλλά στο Instagram του γράφει ότι ανήμερα των Χριστουγέννων είναι κλειστό."
+     ]
+    }
+   ],
+   "photosText": "Αναρτήσεις από το Instagram του ίδιου του μπαρ, Νοέμβριος και Δεκέμβριος 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "Αφίσα: δείτε τον αγώνα με μια Guinness και κερδίστε δώρα, Νοέμβριος 2026",
+    "DhdSI_8MVBU": "Αφίσα για βραδιά με ελληνικά τραγούδια και κιθάρα, 29 Δεκεμβρίου 2026"
+   },
+   "faq": [
+    {
+     "q": "Δείχνουν ποδόσφαιρο;",
+     "a": "Ναι. Ο ιστότοπός του γράφει ότι έχει 16 τηλεοράσεις για ζωντανούς αγώνες. Για τους μεγάλους αγώνες κλείστε από πριν."
+    },
+    {
+     "q": "Μπορώ να έρθω με παιδιά;",
+     "a": "Ναι. Το μπαρ λέει ότι είναι φιλικό για οικογένειες, και φαγητό σερβίρεται από τις 09:00 ως τις 23:00."
+    },
+    {
+     "q": "Είναι ανοιχτό τα Χριστούγεννα;",
+     "a": "Ανοίγει κάθε μέρα, αλλά στο Instagram του γράφει ότι ανήμερα των Χριστουγέννων είναι κλειστό."
+    }
+   ]
+  },
+  "ru": {
+   "kicker": "Бар и ресторан с 16 телевизорами в Кити",
+   "seoTitle": "Tamala Kitchen Bar, Кити: спорт-бар с 16 телевизорами",
+   "desc": "Бар и ресторан в Кити с 2001 года: спорт на 16 телевизорах, терраса с видом на деревенскую церковь, бильярд и еда с завтрака до 23:00.",
+   "lead": "Tamala Kitchen Bar — бар и ресторан на улице Panagias Angeloktistis, 15 в Кити, в районе Ларнаки. Он работает с 2001 года. На сайте сказано, что для спортивных трансляций здесь 16 телевизоров. Терраса смотрит на деревенскую церковь.",
+   "beer": "Местное и импортное пиво, разливной Guinness",
+   "food": "Полноценная кухня: завтраки, пицца, бургеры, кипрские тарелки",
+   "sport": "Спорт в прямом эфире на 16 телевизорах, внутри и снаружи",
+   "body": [
+    {
+     "h": "Спорт",
+     "p": [
+      "На сайте сказано, что спорт здесь показывают в HD на 16 телевизорах. Экраны есть внутри и снаружи. На большие игры советуют бронировать. В ноябре 2026 года бар выложил в Instagram афишу Guinness с приглашением посмотреть матч."
+     ]
+    },
+    {
+     "h": "Еда и пиво",
+     "p": [
+      "Кухня готовит английский завтрак, пиццу, бургеры, кипрские тарелки и веганские блюда. Еду подают с 9:00 до 23:00, завтрак до 12:00. Бар открыт до 1:00.",
+      "Пиво местное и импортное. В отзывах упоминают несколько разливных сортов, в том числе Guinness. Список кранов бар не публикует."
+     ]
+    },
+    {
+     "h": "Само место",
+     "p": [
+      "Терраса смотрит на деревенскую церковь. Есть бильярдный стол. Бывают вечера с живой музыкой и диджеями, тематические и игровые вечера. Бар называет себя местом для всей семьи, Wi-Fi бесплатный. Он открыт каждый день, но в Instagram пишут, что в Рождество закрыт."
+     ]
+    }
+   ],
+   "photosText": "Посты из Instagram самого бара, с ноября по декабрь 2026 года.",
+   "posts": {
+    "Df-PCi4lT3O": "Афиша: смотрите матч с Guinness и выигрывайте призы, ноябрь 2026 года",
+    "DhdSI_8MVBU": "Афиша вечера греческих песен под гитару, 29 декабря 2026 года"
+   },
+   "faq": [
+    {
+     "q": "Показывают ли здесь футбол?",
+     "a": "Да. На сайте сказано, что для спортивных трансляций здесь 16 телевизоров. На большие игры бронируйте заранее."
+    },
+    {
+     "q": "Можно ли прийти с детьми?",
+     "a": "Да. Бар называет себя местом для всей семьи, а еду подают с 9:00 до 23:00."
+    },
+    {
+     "q": "Работает ли бар на Рождество?",
+     "a": "Он открыт каждый день, но в Instagram пишут, что в Рождество закрыт."
+    }
+   ]
+  },
+  "he": {
+   "kicker": "בר ומסעדה עם 16 טלוויזיות בקיטי",
+   "seoTitle": "Tamala Kitchen Bar, קיטי: בר ספורט עם 16 טלוויזיות",
+   "desc": "בר ומסעדה בקיטי מאז 2001, עם ספורט חי על 16 טלוויזיות, מרפסת מול כנסיית הכפר, ביליארד ואוכל מארוחת בוקר ועד 23:00.",
+   "lead": "Tamala Kitchen Bar הוא בר ומסעדה ב־Panagias Angeloktistis 15 בקיטי, במחוז לרנקה. הוא פתוח מאז 2001. לפי האתר שלו יש בו 16 טלוויזיות לספורט חי. המרפסת פונה אל כנסיית הכפר.",
+   "beer": "בירות מקומיות ומיובאות, Guinness מהחבית",
+   "food": "מטבח מלא: ארוחת בוקר, פיצות, המבורגרים, מגשים קפריסאיים",
+   "sport": "ספורט חי על 16 טלוויזיות, בפנים ובחוץ",
+   "body": [
+    {
+     "h": "ספורט",
+     "p": [
+      "לפי האתר שלו, הבר משדר ספורט חי ב־HD על 16 טלוויזיות. יש מסכים בפנים ובחוץ. למשחקים גדולים מומלץ להזמין מקום. בנובמבר 2026 שיתף הבר באינסטגרם פוסטר של Guinness שמזמין לבוא לצפות במשחק."
+     ]
+    },
+    {
+     "h": "אוכל ובירה",
+     "p": [
+      "המטבח מגיש ארוחת בוקר אנגלית, פיצות, המבורגרים, מגשים קפריסאיים ומנות טבעוניות. האוכל מוגש מ־09:00 עד 23:00, וארוחת הבוקר עד 12:00. הבר פתוח עד 01:00.",
+      "הבירות מקומיות ומיובאות. בביקורות מזכירים כמה בירות מהחבית, וביניהן Guinness. הבר לא מפרסם את רשימת הברזים שלו."
+     ]
+    },
+    {
+     "h": "המקום",
+     "p": [
+      "המרפסת בחוץ פונה אל כנסיית הכפר. יש שולחן ביליארד. בבר יש ערבי מוזיקה חיה, תקליטנים, ערבי נושא וערבי משחקים. הוא מגדיר את עצמו כמקום ידידותי למשפחות, וה־Wi-Fi בחינם. הוא פתוח כל יום, אבל לפי האינסטגרם שלו הוא סגור בחג המולד."
+     ]
+    }
+   ],
+   "photosText": "פוסטים מהאינסטגרם של הבר עצמו, מנובמבר עד דצמבר 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "פוסטר: לצפות במשחק עם Guinness ולזכות בפרסים, נובמבר 2026",
+    "DhdSI_8MVBU": "פוסטר לערב של שירים יווניים עם גיטרה, 29 בדצמבר 2026"
+   },
+   "faq": [
+    {
+     "q": "משדרים כאן כדורגל?",
+     "a": "כן. לפי האתר שלו יש בו 16 טלוויזיות לספורט חי. למשחקים גדולים הזמינו מראש."
+    },
+    {
+     "q": "אפשר לבוא עם ילדים?",
+     "a": "כן. הבר מגדיר את עצמו כמקום ידידותי למשפחות, והאוכל מוגש מ־09:00 עד 23:00."
+    },
+    {
+     "q": "המקום פתוח בחג המולד?",
+     "a": "הוא פתוח כל יום, אבל לפי האינסטגרם שלו הוא סגור בחג המולד."
+    }
+   ]
+  },
+  "pl": {
+   "kicker": "Bar i restauracja z 16 telewizorami w Kiti",
+   "seoTitle": "Tamala Kitchen Bar, Kiti: bar sportowy z 16 telewizorami",
+   "desc": "Bar i restauracja w Kiti od 2001 roku: sport na żywo na 16 telewizorach, taras z widokiem na wiejski kościół, bilard i jedzenie od śniadania do 23:00.",
+   "lead": "Tamala Kitchen Bar to bar i restauracja przy Panagias Angeloktistis 15 w Kiti, w dystrykcie Larnaki. Działa od 2001 roku. Według strony baru ma 16 telewizorów ze sportem na żywo. Taras wychodzi na wiejski kościół.",
+   "beer": "Piwa lokalne i importowane, Guinness z beczki",
+   "food": "Pełna kuchnia: śniadania, pizze, burgery, cypryjskie deski",
+   "sport": "Sport na żywo na 16 telewizorach, w środku i na zewnątrz",
+   "body": [
+    {
+     "h": "Sport",
+     "p": [
+      "Według strony baru sport na żywo leci w HD na 16 telewizorach. Ekrany są w środku i na zewnątrz. Na wielkie mecze warto zarezerwować stolik. W listopadzie 2026 roku bar udostępnił na Instagramie plakat Guinnessa, który zapraszał na wspólne oglądanie meczu."
+     ]
+    },
+    {
+     "h": "Jedzenie i piwo",
+     "p": [
+      "Kuchnia podaje angielskie śniadanie, pizze, burgery, cypryjskie deski i dania wegańskie. Jedzenie jest od 09:00 do 23:00, a śniadania do 12:00. Bar jest otwarty do 01:00.",
+      "Piwa są lokalne i importowane. Recenzenci wspominają kilka piw z beczki, w tym Guinnessa. Bar nie publikuje listy kranów."
+     ]
+    },
+    {
+     "h": "Lokal",
+     "p": [
+      "Taras na zewnątrz wychodzi na wiejski kościół. Jest stół bilardowy. Bar organizuje wieczory z muzyką na żywo, z DJ-em, tematyczne i z grami. Sam określa się jako przyjazny rodzinom, a Wi-Fi jest bezpłatne. Działa codziennie, ale według Instagrama w Boże Narodzenie jest zamknięty."
+     ]
+    }
+   ],
+   "photosText": "Posty z Instagrama baru, od listopada do grudnia 2026 roku.",
+   "posts": {
+    "Df-PCi4lT3O": "Plakat: obejrzyj mecz z Guinnessem i wygraj nagrody, listopad 2026",
+    "DhdSI_8MVBU": "Plakat wieczoru z greckimi piosenkami przy gitarze, 29 grudnia 2026"
+   },
+   "faq": [
+    {
+     "q": "Czy pokazują mecze piłki nożnej?",
+     "a": "Tak. Według strony baru jest 16 telewizorów ze sportem na żywo. Na wielkie mecze zarezerwuj stolik wcześniej."
+    },
+    {
+     "q": "Czy można przyjść z dziećmi?",
+     "a": "Tak. Bar określa się jako przyjazny rodzinom, a jedzenie podaje od 09:00 do 23:00."
+    },
+    {
+     "q": "Czy jest otwarty w Boże Narodzenie?",
+     "a": "Działa codziennie, ale według Instagrama w Boże Narodzenie jest zamknięty."
+    }
+   ]
+  },
+  "de": {
+   "kicker": "Bar und Restaurant mit 16 Fernsehern in Kiti",
+   "seoTitle": "Tamala Kitchen Bar, Kiti: Sportsbar mit 16 Fernsehern",
+   "desc": "Bar und Restaurant in Kiti seit 2001, mit Live-Sport auf 16 Fernsehern, Terrasse mit Blick auf die Dorfkirche, Billard und Essen vom Frühstück bis 23 Uhr.",
+   "lead": "Tamala Kitchen Bar ist eine Bar mit Restaurant in der Panagias Angeloktistis 15 in Kiti, Bezirk Larnaka. Sie ist seit 2001 geöffnet. Laut Website gibt es 16 Fernseher für Live-Sport. Die Terrasse blickt auf die Dorfkirche.",
+   "beer": "Einheimische und importierte Biere, Guinness vom Fass",
+   "food": "Volle Küche: Frühstück, Pizza, Burger, zyprische Platten",
+   "sport": "Live-Sport auf 16 Fernsehern, drinnen und draußen",
+   "body": [
+    {
+     "h": "Sport im Fernsehen",
+     "p": [
+      "Laut Website zeigt die Bar Live-Sport in HD auf 16 Fernsehern. Bildschirme gibt es drinnen und draußen. Für große Spiele wird eine Reservierung empfohlen. Im November 2026 teilte die Bar auf Instagram ein Guinness-Plakat, das zum gemeinsamen Spielschauen einlud."
+     ]
+    },
+    {
+     "h": "Essen und Bier",
+     "p": [
+      "Die Küche serviert englisches Frühstück, Pizzen, Burger, zyprische Platten und vegane Gerichte. Essen gibt es von 9 bis 23 Uhr, Frühstück bis 12 Uhr. Die Bar hat bis 1 Uhr geöffnet.",
+      "Es gibt einheimisches und importiertes Bier. In Bewertungen werden mehrere Fassbiere erwähnt, darunter Guinness. Eine Liste der Fassbiere veröffentlicht die Bar nicht."
+     ]
+    },
+    {
+     "h": "Das Lokal",
+     "p": [
+      "Die Terrasse draußen blickt auf die Dorfkirche. Es gibt einen Billardtisch. Die Bar veranstaltet Abende mit Livemusik, mit DJ, Themenabende und Spieleabende. Sie bezeichnet sich als familienfreundlich, und das WLAN ist kostenlos. Sie hat jeden Tag geöffnet, laut Instagram aber nicht am ersten Weihnachtstag."
+     ]
+    }
+   ],
+   "photosText": "Beiträge vom eigenen Instagram-Konto der Bar, November bis Dezember 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "Plakat: das Spiel mit einem Guinness schauen und Preise gewinnen, November 2026",
+    "DhdSI_8MVBU": "Plakat für einen Abend mit griechischen Liedern zur Gitarre, 29. Dezember 2026"
+   },
+   "faq": [
+    {
+     "q": "Wird dort Fußball gezeigt?",
+     "a": "Ja. Laut Website gibt es 16 Fernseher für Live-Sport. Für große Spiele vorher reservieren."
+    },
+    {
+     "q": "Kann man mit Kindern kommen?",
+     "a": "Ja. Die Bar bezeichnet sich als familienfreundlich, und Essen gibt es von 9 bis 23 Uhr."
+    },
+    {
+     "q": "Hat die Bar an Weihnachten geöffnet?",
+     "a": "Sie hat jeden Tag geöffnet, laut Instagram aber nicht am ersten Weihnachtstag."
+    }
+   ]
+  },
+  "sv": {
+   "kicker": "En bar och restaurang med 16 tv-apparater i Kiti",
+   "seoTitle": "Tamala Kitchen Bar, Kiti: sportbar med 16 tv-apparater",
+   "desc": "En bar och restaurang i Kiti sedan 2001, med livesport på 16 tv-apparater, en terrass mot byns kyrka, biljard och mat från frukost till 23.00.",
+   "lead": "Tamala Kitchen Bar är en bar och restaurang på Panagias Angeloktistis 15 i Kiti, i distriktet Larnaca. Den har funnits sedan 2001. Enligt webbplatsen har den 16 tv-apparater för livesport. Terrassen vetter mot byns kyrka.",
+   "beer": "Lokala och importerade öl, Guinness på fat",
+   "food": "Fullt kök: frukost, pizzor, hamburgare, cypriotiska fat",
+   "sport": "Livesport på 16 tv-apparater, inne och ute",
+   "body": [
+    {
+     "h": "Livesport",
+     "p": [
+      "Enligt webbplatsen visar baren livesport i HD på 16 tv-apparater. Skärmarna finns både inne och ute. Boka gärna inför stora matcher. I november 2026 delade baren på Instagram en affisch från Guinness som bjöd in till att se matchen."
+     ]
+    },
+    {
+     "h": "Mat och öl",
+     "p": [
+      "Köket serverar engelsk frukost, pizzor, hamburgare, cypriotiska fat och veganska rätter. Mat serveras 09.00–23.00, och frukost till 12.00. Baren har öppet till 01.00.",
+      "Ölen är lokal och importerad. Recensenter nämner flera fatöl, bland dem Guinness. Baren publicerar inte sin kranlista."
+     ]
+    },
+    {
+     "h": "Stället",
+     "p": [
+      "Uteterrassen vetter mot byns kyrka. Det finns ett biljardbord. Baren ordnar kvällar med livemusik och dj, temakvällar och spelkvällar. Den kallar sig familjevänlig, och wifi är gratis. Den har öppet varje dag, men enligt Instagram är den stängd på juldagen."
+     ]
+    }
+   ],
+   "photosText": "Inlägg från barens eget Instagramkonto, november till december 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "Affisch: se matchen med en Guinness och vinn priser, november 2026",
+    "DhdSI_8MVBU": "Affisch för en kväll med grekiska sånger och gitarr, 29 december 2026"
+   },
+   "faq": [
+    {
+     "q": "Visar de fotboll?",
+     "a": "Ja. Enligt webbplatsen finns 16 tv-apparater för livesport. Boka i förväg inför stora matcher."
+    },
+    {
+     "q": "Kan jag komma med barn?",
+     "a": "Ja. Baren kallar sig familjevänlig, och mat serveras 09.00–23.00."
+    },
+    {
+     "q": "Har de öppet i jul?",
+     "a": "Baren har öppet varje dag, men enligt Instagram är den stängd på juldagen."
+    }
+   ]
+  },
+  "ro": {
+   "kicker": "Bar și restaurant cu 16 televizoare în Kiti",
+   "seoTitle": "Tamala Kitchen Bar, Kiti: bar sportiv cu 16 televizoare",
+   "desc": "Bar și restaurant în Kiti din 2001: sport în direct pe 16 televizoare, terasă spre biserica satului, biliard și mâncare de la micul dejun până la 23:00.",
+   "lead": "Tamala Kitchen Bar este un bar și restaurant pe Panagias Angeloktistis 15, în Kiti, districtul Larnaca. E deschis din 2001. Site-ul spune că are 16 televizoare pentru sport în direct. Terasa dă spre biserica satului.",
+   "beer": "Beri locale și din import, Guinness la halbă",
+   "food": "Bucătărie completă: mic dejun, pizza, burgeri, platouri cipriote",
+   "sport": "Sport în direct pe 16 televizoare, înăuntru și afară",
+   "body": [
+    {
+     "h": "Sport la TV",
+     "p": [
+      "Site-ul spune că barul transmite sport în direct, în HD, pe 16 televizoare. Ecranele sunt înăuntru și afară. Pentru meciurile mari e bine să rezervi. În noiembrie 2026, pe Instagram a apărut un afiș Guinness care chema lumea la meci."
+     ]
+    },
+    {
+     "h": "Mâncare și bere",
+     "p": [
+      "Bucătăria servește mic dejun englezesc, pizza, burgeri, platouri cipriote și preparate vegane. Mâncarea se servește de la 09:00 la 23:00, iar micul dejun până la 12:00. Barul rămâne deschis până la 01:00.",
+      "Berea e locală și din import. Recenziile pomenesc mai multe beri la halbă, printre ele Guinness. Barul nu publică lista de la robinete."
+     ]
+    },
+    {
+     "h": "Locul",
+     "p": [
+      "Terasa dă spre biserica satului. Există o masă de biliard. Barul ține seri cu muzică live, cu DJ, seri tematice și seri cu jocuri. Se descrie ca potrivit pentru familii, iar Wi-Fi-ul e gratuit. E deschis în fiecare zi, dar pe Instagram scrie că în ziua de Crăciun e închis."
+     ]
+    }
+   ],
+   "photosText": "Postări de pe Instagramul barului, din noiembrie până în decembrie 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "Afiș: urmărește meciul cu un Guinness și câștigă premii, noiembrie 2026",
+    "DhdSI_8MVBU": "Afiș pentru o seară de cântece grecești cu chitară, 29 decembrie 2026"
+   },
+   "faq": [
+    {
+     "q": "Se transmit meciuri de fotbal?",
+     "a": "Da. Site-ul spune că are 16 televizoare pentru sport în direct. Pentru meciurile mari, rezervă din timp."
+    },
+    {
+     "q": "Pot veni cu copii?",
+     "a": "Da. Barul se descrie ca potrivit pentru familii, iar mâncarea se servește de la 09:00 la 23:00."
+    },
+    {
+     "q": "E deschis de Crăciun?",
+     "a": "E deschis în fiecare zi, dar pe Instagram scrie că în ziua de Crăciun e închis."
+    }
+   ]
+  },
+  "fr": {
+   "kicker": "Un bar-restaurant avec 16 télés à Kiti",
+   "seoTitle": "Tamala Kitchen Bar, Kiti : bar sportif avec 16 télés",
+   "desc": "Un bar-restaurant à Kiti depuis 2001 : sport en direct sur 16 télés, terrasse face à l’église du village, billard et cuisine du petit-déjeuner jusqu’à 23 h.",
+   "lead": "Tamala Kitchen Bar est un bar-restaurant au 15 Panagias Angeloktistis, à Kiti, dans le district de Larnaca. Il est ouvert depuis 2001. Son site annonce 16 télés pour le sport en direct. La terrasse fait face à l’église du village.",
+   "beer": "Bières locales et importées, Guinness à la pression",
+   "food": "Cuisine complète : petit-déjeuner, pizzas, burgers, assiettes chypriotes",
+   "sport": "Sport en direct sur 16 télés, dedans et dehors",
+   "body": [
+    {
+     "h": "Le sport",
+     "p": [
+      "Son site dit qu’il diffuse le sport en direct, en HD, sur 16 télés. Il y a des écrans dedans et dehors. Pour les grands matchs, mieux vaut réserver. En novembre 2026, son Instagram a partagé une affiche Guinness invitant à venir regarder le match."
+     ]
+    },
+    {
+     "h": "Cuisine et bière",
+     "p": [
+      "La cuisine sert un petit-déjeuner anglais, des pizzas, des burgers, des assiettes chypriotes et des plats véganes. On peut manger de 9 h à 23 h, et prendre le petit-déjeuner jusqu’à 12 h. Le bar reste ouvert jusqu’à 1 h.",
+      "Les bières sont locales et importées. Des avis parlent de plusieurs bières à la pression, dont la Guinness. Le bar ne publie pas la liste de ses pressions."
+     ]
+    },
+    {
+     "h": "Le lieu",
+     "p": [
+      "La terrasse fait face à l’église du village. Il y a une table de billard. Le bar organise des soirées musique live, DJ, à thème et jeux. Il se présente comme adapté aux familles, et le Wi-Fi est gratuit. Il ouvre tous les jours, mais son Instagram indique qu’il ferme le jour de Noël."
+     ]
+    }
+   ],
+   "photosText": "Publications du compte Instagram du bar, de novembre à décembre 2026.",
+   "posts": {
+    "Df-PCi4lT3O": "Affiche : regardez le match avec une Guinness et gagnez des lots, novembre 2026",
+    "DhdSI_8MVBU": "Affiche d’une soirée de chansons grecques à la guitare, 29 décembre 2026"
+   },
+   "faq": [
+    {
+     "q": "Peut-on y voir le football ?",
+     "a": "Oui. Son site annonce 16 télés pour le sport en direct. Réservez à l’avance pour les grands matchs."
+    },
+    {
+     "q": "Peut-on venir avec des enfants ?",
+     "a": "Oui. Le bar se présente comme adapté aux familles, et on peut y manger de 9 h à 23 h."
+    },
+    {
+     "q": "Est-il ouvert à Noël ?",
+     "a": "Il ouvre tous les jours, mais son Instagram indique qu’il ferme le jour de Noël."
+    }
+   ]
+  },
+  "hu": {
+   "kicker": "Bár és étterem 16 tévével Kitiben",
+   "seoTitle": "Tamala Kitchen Bar, Kiti: sportbár 16 tévével",
+   "desc": "Bár és étterem Kitiben 2001 óta: élő sport 16 tévén, a falu templomára néző terasz, biliárd és ételek reggelitől 23:00-ig.",
+   "lead": "A Tamala Kitchen Bar bár és étterem a Panagias Angeloktistis 15. szám alatt, Kitiben, Larnaca kerületben. 2001 óta működik. A weboldala szerint 16 tévén mutat élő sportot. A terasz a falu templomára néz.",
+   "beer": "Helyi és import sörök, csapon Guinness",
+   "food": "Teljes konyha: reggeli, pizza, burger, ciprusi tálak",
+   "sport": "Élő sport 16 tévén, bent és kint",
+   "body": [
+    {
+     "h": "Sport",
+     "p": [
+      "A weboldala szerint 16 tévén mutat élő sportot HD minőségben. Képernyők bent és kint is vannak. Nagy meccsekre érdemes foglalni. 2026 novemberében az Instagramján megosztott egy Guinness-plakátot, amely meccsnézésre hívta a vendégeket."
+     ]
+    },
+    {
+     "h": "Ételek és sör",
+     "p": [
+      "A konyhán angol reggeli, pizzák, burgerek, ciprusi tálak és vegán ételek készülnek. Ételt 9:00 és 23:00 között szolgálnak fel, reggelit 12:00-ig. A bár 1:00-ig van nyitva.",
+      "A sörök helyiek és importok. Az értékelők több csapolt sört említenek, köztük a Guinnesst. A bár nem teszi közzé, mi van csapon."
+     ]
+    },
+    {
+     "h": "A hely",
+     "p": [
+      "A kinti terasz a falu templomára néz. Biliárdasztal is van. A bár élőzenés, DJ-s, tematikus és játékesteket tart. Családbarátnak nevezi magát, a wifi ingyenes. Minden nap nyitva van, de az Instagramja szerint karácsony napján zárva tart."
+     ]
+    }
+   ],
+   "photosText": "Bejegyzések a bár saját Instagramjáról, 2026 novemberétől decemberig.",
+   "posts": {
+    "Df-PCi4lT3O": "Plakát: nézze a meccset egy Guinness mellett, és nyerjen díjakat, 2026 novemberében",
+    "DhdSI_8MVBU": "Plakát egy görög dalos, gitáros estről, 2026. december 29."
+   },
+   "faq": [
+    {
+     "q": "Közvetítenek focit?",
+     "a": "Igen. A weboldala szerint 16 tévén mutat élő sportot. Nagy meccsekre foglaljon előre."
+    },
+    {
+     "q": "Mehetek gyerekkel?",
+     "a": "Igen. A bár családbarátnak nevezi magát, ételt pedig 9:00 és 23:00 között szolgálnak fel."
+    },
+    {
+     "q": "Nyitva van karácsonykor?",
+     "a": "Minden nap nyitva van, de az Instagramja szerint karácsony napján zárva tart."
+    }
+   ]
+  }
+ }
+}
