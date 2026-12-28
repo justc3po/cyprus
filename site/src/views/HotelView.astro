@@ -78,7 +78,7 @@ const ch = d.chips, kinds = [x.ai === "only" ? ch.aiOnly : x.ai === "option" ? c
         {tx.facts.map((f) => <div><dt>{f.k}</dt><dd>{f.v}</dd></div>)}
         {lat != null && <div><dt>{w.map}</dt><dd><a href={c.map} target="_blank" rel="noopener">{lat.toFixed(5)}, {lng!.toFixed(5)}</a></dd></div>}
       </dl>
-      {(x.stars || kinds.length > 0 || x.age) && <p class="chips">{x.stars ? <span class="chip">{"★".repeat(x.stars)}</span> : null}{kinds.map((k) => <span class="chip">{k}</span>)}{x.age && <span class="chip">{d.chips[x.age]}</span>}</p>}
+      {(x.stars || kinds.length > 0 || x.age || x.retreat) && <p class="chips">{x.stars ? <span class="chip">{"★".repeat(x.stars)}</span> : null}{kinds.map((k) => <span class="chip">{k}</span>)}{x.retreat && <span class="chip">{d.chips.retreat}</span>}{x.age && <span class="chip">{d.chips[x.age]}</span>}</p>}
       {x.dp && <p class="also"><a href={urlHotel(lang, x.dp)}>{d.page.dp}{x.dp.price.adult != null ? `: ${eur(x.dp.price.adult, lang)}` : ""}</a></p>}
       {spa && <p class="also"><a href={urlSpa(lang, spa)}>{d.page.spa}</a></p>}
       <p class="meta">{g.checked(day(checked))}</p>
@@ -92,7 +92,7 @@ const ch = d.chips, kinds = [x.ai === "only" ? ch.aiOnly : x.ai === "option" ? c
     <ul class="iggrid" hidden>{posts.map((q) => <IgPost post={q} lang={lang} note={postNote(q.id)} words={igWords} />)}</ul>
   </section>}
 
-  <GuideLinks lang={lang} kind={x.dp ? "dp" : "place"} path={x.dp?.slug ?? x.spot?.id ?? x.id} />
+  <GuideLinks lang={lang} kind={x.dp ? "dp" : "place"} path={x.dp?.slug ?? x.spot?.id ?? x.id} also={[{ kind: "hotel", path: x.id }]} />
 
   {faq.length > 0 && <Faq title={g.faqH} items={faq} />}
 

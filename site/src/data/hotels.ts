@@ -16,6 +16,9 @@ export const HEATED: Record<string, ("in" | "out")[]> = {
 export const AGE: Record<string, "adults" | "age16"> = {
   "aya-resort": "adults", "agora-hotel": "adults", "m-boutique-paphos": "adults", "euphoria-art-land": "adults", "secret-forest-miliou": "age16", "st-george-paphos": "age16", "leonardo-cypria-maris": "age16",
 };
+/** Retreat hotels, made for rest and recovery (a quiet setting, a real spa, a programme for body and mind): the
+ * "Rejuvenation" shield on the card and its filter. The guide "Retreat hotels in Cyprus" compares them (December 2026). */
+export const RETREAT = new Set(["secret-forest-miliou", "aelia-wellness", "casale-panayiotis", "minthis"]);
 /** Hotels with a Michelin Key ("<kind>/<path>" of each page): one Key each in the 2026 selection, guide.michelin.com, read in December 2026. */
 export const MICHELIN_KEY = new Set(["dp/agora-hotel", "place/agora-hotel-lefkara", "dp/amara", "place/amara-limassol", "place/amyth-nicosia"]);
 /** Hotels with a page in the places to visit and another in the day passes that the place does not link to by `link`: one card, the place's. */

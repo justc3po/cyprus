@@ -36,6 +36,7 @@ import { BC, clubAt, urlClub } from "../lib/beachclubs";
 import { PL } from "../lib/places";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
+import AtHotel from "../components/AtHotel.astro";
 
 interface Props { lang: Lang; page: FoodPage }
 const { lang, page } = Astro.props;
@@ -128,6 +129,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
           {r.fb && <><dt>Facebook</dt><dd><a href={r.fb} target="_blank" rel="noopener">{nameIn(r, town)}</a></dd></>}
           {r.ig && <><dt>Instagram</dt><dd><a href={`https://www.instagram.com/${r.ig}/`} target="_blank" rel="noopener">@{r.ig}</a></dd></>}
         </dl>
+        <AtHotel lang={lang} kind="food" path={`${r.town}/${r.slug}`} />
         <p class="meta">{(r.ig ? u.checked : u.checkedNoIg)(day(r.checked))}</p>
       </aside>
     </div>

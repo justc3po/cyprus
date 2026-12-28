@@ -9,7 +9,7 @@ import en from "../i18n/hotels/en.json";
 import { HOTELS, eur, hotelMaps, urlHotel } from "./daypass";
 import { PL, SPOTS_PUB, hasPage, isPick, spotMaps, st, urlSpot } from "./places";
 import { coverOf, spotCover, type Cover } from "./covers";
-import { AGE, DP_OF_PLACE, HEATED, HOTEL_PICKS, MICHELIN_KEY, SPA_AT } from "../data/hotels";
+import { AGE, DP_OF_PLACE, HEATED, HOTEL_PICKS, MICHELIN_KEY, RETREAT, SPA_AT } from "../data/hotels";
 import type { Hotel } from "../data/daypass";
 import type { Region, Spot } from "../data/places";
 import { ALL_HOTEL_PAGES, type HotelPage } from "../data/hotels";
@@ -21,7 +21,7 @@ export const HO = {} as Record<Lang, HotelsDict>;
 for (const [path, mod] of Object.entries(mods)) { const code = path.match(/\/([a-z]{2})\.json$/)![1] as Lang; if (D[code]) HO[code] = mod; }
 export const HO_LANGS = LANGS.filter((l) => HO[l.code]).map((l) => l.code);
 
-export interface Stay { id: string; region: Region; stars: number | null; pick: boolean; michelin: boolean; age?: "adults" | "age16"; heated: ("in" | "out")[]; spa: boolean; dp?: Hotel; spot?: Spot; /** its page in this section, once published (lib/staypages.ts) */ page?: HotelPage; /** all-inclusive on the hotel's own website: for every guest, or as a choice */ ai?: "only" | "option"; /** a hotel we write about only here */ own?: HotelPage }
+export interface Stay { id: string; region: Region; stars: number | null; pick: boolean; michelin: boolean; age?: "adults" | "age16"; heated: ("in" | "out")[]; spa: boolean; dp?: Hotel; spot?: Spot; /** its page in this section, once published (lib/staypages.ts) */ page?: HotelPage; /** all-inclusive on the hotel's own website: for every guest, or as a choice */ ai?: "only" | "option"; /** a retreat hotel (data/hotels.ts RETREAT) */ retreat?: boolean; /** a hotel we write about only here */ own?: HotelPage }
 /** The day passes name a town, the filter an area: the same seven areas as in the places to visit. */
 const AREA: Record<string, Region> = { paphos: "paphos", "neo-chorio-polis": "latchi", "pano-platres": "troodos", mazotos: "larnaca", pissouri: "limassol", limassol: "limassol", larnaca: "larnaca", "pano-lefkara": "larnaca", "ayia-napa": "ayia-napa", protaras: "ayia-napa", nicosia: "nicosia", "coral-bay": "paphos", peyia: "paphos", polis: "latchi", latchi: "latchi", platres: "troodos", troodos: "troodos", lefkara: "larnaca" };
 const stays = SPOTS_PUB.filter((s) => s.types.includes("stay"));
@@ -29,7 +29,7 @@ const stays = SPOTS_PUB.filter((s) => s.types.includes("stay"));
 const ORDER: Region[] = ["paphos", "latchi", "limassol", "troodos", "larnaca", "nicosia", "ayia-napa"];
 const aiOf = (id: string) => { const a = BOARD.get(id); return a === "only" || a === "option" ? a : undefined; };
 const own = new Map(ALL_HOTEL_PAGES.map((h) => [h.id, h]));
-const about = (id: string) => ({ age: AGE[id] ?? own.get(id)?.age, heated: HEATED[id] ?? own.get(id)?.heated ?? [], spa: !!SPA_AT[id], page: pageOf(id), ai: aiOf(id) });
+const about = (id: string) => ({ age: AGE[id] ?? own.get(id)?.age, heated: HEATED[id] ?? own.get(id)?.heated ?? [], spa: !!SPA_AT[id], page: pageOf(id), ai: aiOf(id), retreat: RETREAT.has(id) });
 const all: Stay[] = [
   ...HOTELS.filter((h) => !Object.values(DP_OF_PLACE).includes(h.slug)).map((h): Stay => { const spot = stays.find((s) => s.link?.kind === "dp" && s.link.path === h.slug); return { id: h.slug, region: AREA[h.town] ?? "limassol", stars: h.stars, pick: HOTEL_PICKS.has(`dp/${h.slug}`) || (!!spot && isPick(spot)), michelin: MICHELIN_KEY.has(`dp/${h.slug}`), ...about(h.slug), dp: h, spot }; }),
   ...stays.filter((s) => s.link?.kind !== "dp").map((s): Stay => { const h = HOTELS.find((q) => q.slug === DP_OF_PLACE[s.id]); return { id: s.id, region: s.region, stars: h?.stars ?? null, pick: isPick(s), michelin: MICHELIN_KEY.has(`place/${s.id}`), ...about(s.id), ...(h ? { dp: h } : {}), spot: s }; }),
@@ -47,8 +47,8 @@ export const inStayArea = (r: string) => STAYS.filter((x) => x.region === r);
 export const michelinOf = (kind: "dp" | "place", path: string, lang: Lang) => (MICHELIN_KEY.has(`${kind}/${path}`) ? HO[lang]?.kinds.michelin : undefined);
 export const urlHotels = (lang: Lang) => `${prefix(lang)}/hotels/`;
 /** The kinds of the second filter row, with a value per card in data-types. */
-export const KINDS = ["ai", "michelin", "heated", "dp", "spa", "adults"] as const;
-export const kindsOf = (x: Stay) => [...(x.pick ? ["pick"] : []), ...(x.ai ? ["ai"] : []), ...(x.michelin ? ["michelin"] : []), ...(x.heated.length ? ["heated"] : []), ...(x.dp ? ["dp"] : []), ...(x.spa ? ["spa"] : []), ...(x.age ? ["adults"] : [])];
+export const KINDS = ["retreat", "ai", "michelin", "heated", "dp", "spa", "adults"] as const;
+export const kindsOf = (x: Stay) => [...(x.pick ? ["pick"] : []), ...(x.retreat ? ["retreat"] : []), ...(x.ai ? ["ai"] : []), ...(x.michelin ? ["michelin"] : []), ...(x.heated.length ? ["heated"] : []), ...(x.dp ? ["dp"] : []), ...(x.spa ? ["spa"] : []), ...(x.age ? ["adults"] : [])];
 
 /** {n}, {dp}, {areas}… in a text of the dictionary. */
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m));
@@ -82,6 +82,6 @@ export function card(x: Stay, lang: Lang): StayCard {
       [w.there, [x.ai === "only" ? c.aiOnly : x.ai === "option" ? c.aiOption : "", x.heated.includes("in") ? c.heatedIn : "", x.heated.includes("out") ? c.heatedOut : "", x.spa ? c.spa : "", dp && dp!.price.adult == null ? c.dp : ""]],
       [c.dp, dp && dp!.price.adult != null && eur(dp!.price.adult, lang), "strong"], [w.todo, (spot && lineOf("places", spot.id, lang)) || (dp && lineOf("daypass", dp.slug, lang)) || lineOf("hotels", x.id, lang)],
     ),
-    shields: [x.age && c[x.age]],
+    shields: [x.retreat && c.retreat, x.age && c[x.age]],
   };
 }

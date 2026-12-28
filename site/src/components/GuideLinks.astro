@@ -3,10 +3,11 @@
 // guides that name this very place on the place's own page. Nothing when there are none.
 import type { Lang } from "../lib/climate";
 import { GD, guidesOf, gdt, urlGuide } from "../lib/guides";
-import type { RefKind } from "../data/guides";
-interface Props { lang: Lang; kind: RefKind; path?: string }
-const { lang, kind, path } = Astro.props;
-const list = GD[lang] ? guidesOf(kind, path) : [];
+import type { Ref, RefKind } from "../data/guides";
+/** `also`: more references to the same page (a hotel's page is named in guides as a place, a day pass or a hotel) */
+interface Props { lang: Lang; kind: RefKind; path?: string; also?: Ref[] }
+const { lang, kind, path, also = [] } = Astro.props;
+const list = GD[lang] ? [...new Set([guidesOf(kind, path), ...also.map((r) => guidesOf(r.kind, r.path))].flat())] : [];
 ---
 {list.length > 0 && <nav class="card pad glinks" aria-label={GD[lang].nav}>
   <h2>{GD[lang].ui.linkH}</h2>

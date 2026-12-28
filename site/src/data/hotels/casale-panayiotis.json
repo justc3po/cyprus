@@ -23,6 +23,16 @@
   "street": "Ayias Marinas 14, Kalopanayiotis",
   "postcode": "2862",
   "phone": "+357 22 952444",
+  "more": [
+    {
+      "kind": "food",
+      "path": "troodos/byzantino-casale-panayiotis"
+    },
+    {
+      "kind": "food",
+      "path": "troodos/loutraki"
+    }
+  ],
   "sources": [
     {
       "kind": "official",

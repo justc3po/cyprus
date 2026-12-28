@@ -5,4 +5,7 @@
 export const GEMS = new Set<string>([
   "places/juniper-mountain-retreat", // a 300-year-old village house in Trimiklini, from a reel the editors were sent (28 Dec 2026)
   "places/secret-forest-miliou", // a retreat on the old sulphur-spring monastery at Miliou, from a reel the editors were sent (28 Dec 2026)
+  "places/aelia-wellness", // retreat hotels from a post the editors were sent: an eco spa hotel near Nicosia (28 Dec 2026)
+  "places/casale-panayiotis", // a spa on the sulphur spring of Kalopanayiotis, same post (28 Dec 2026)
+  "places/minthis", // the herb-garden spa above Paphos, same post (28 Dec 2026)
 ]);

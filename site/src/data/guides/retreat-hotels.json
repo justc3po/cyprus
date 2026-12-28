@@ -1,0 +1,1891 @@
+{
+  "slug": "retreat-hotels",
+  "section": "places",
+  "tone": "green",
+  "art": [
+    "pines",
+    "pool"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "secret-forest-miliou"
+  ],
+  "items": [
+    {
+      "id": "secret-forest",
+      "name": "Secret Forest",
+      "ref": {
+        "kind": "hotel",
+        "path": "secret-forest-miliou"
+      }
+    },
+    {
+      "id": "minthis",
+      "name": "Minthis",
+      "ref": {
+        "kind": "hotel",
+        "path": "minthis"
+      },
+      "more": [
+        {
+          "kind": "dp",
+          "path": "minthis"
+        },
+        {
+          "kind": "spa",
+          "path": "paphos/minthis-spa"
+        }
+      ]
+    },
+    {
+      "id": "casale-panayiotis",
+      "name": "Casale Panayiotis",
+      "ref": {
+        "kind": "hotel",
+        "path": "casale-panayiotis"
+      },
+      "more": [
+        {
+          "kind": "spa",
+          "path": "troodos/myrianthousa-spa"
+        }
+      ]
+    },
+    {
+      "id": "aelia",
+      "name": "Aelia Wellness",
+      "ref": {
+        "kind": "hotel",
+        "path": "aelia-wellness"
+      }
+    }
+  ],
+  "figs": [
+    {
+      "id": "secret-forest-pools",
+      "file": "secret-forest-pools",
+      "after": 0,
+      "by": "secretfo.rest",
+      "page": "https://secretfo.rest/en/gallery/"
+    },
+    {
+      "id": "aelia-spa",
+      "file": "aelia-spa",
+      "after": 1,
+      "by": "Aelia Wellness",
+      "page": "https://aeliawellness.com.cy/cocoon-spa/"
+    }
+  ],
+  "posts": [
+    {
+      "id": "C3LDmZaNOLG",
+      "by": "secretfo.rest",
+      "date": "2024-02-10",
+      "own": true,
+      "reel": true
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Secret Forest: about the retreat",
+      "url": "https://secretfo.rest/en/about-2/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Secret Forest: the spa",
+      "url": "https://secretfo.rest/en/the-spa/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "The Jerusalem Post: the Secret Forest in Cyprus",
+      "url": "https://www.jpost.com/j-spot/article-838123",
+      "date": "2025-01-19"
+    },
+    {
+      "kind": "official",
+      "name": "Minthis: wellness and spa",
+      "url": "https://www.minthisresort.com/wellness/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Minthis: stay",
+      "url": "https://www.minthisresort.com/stay/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Casale Panayiotis: Myrianthousa Spa",
+      "url": "https://www.casalepanayiotis.com/spa",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Casale Panayiotis: rooms",
+      "url": "https://www.casalepanayiotis.com/hotel-roomshtml",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Aelia Wellness: about the hotel",
+      "url": "https://aeliawellness.com.cy/about/about-aelia/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Aelia Wellness: programmes",
+      "url": "https://aeliawellness.com.cy/bespoke-programmes/anti-stress-programme/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "map",
+      "name": "Google Maps: Secret Forest, prices",
+      "url": "https://maps.google.com/?cid=1598404413229634807",
+      "date": "2026-12-28"
+    },
+    {
+      "kind": "map",
+      "name": "Google Maps: Aelia Wellness, prices",
+      "url": "https://maps.google.com/?cid=17795132697223097513",
+      "date": "2026-12-28"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "Retreat hotels",
+      "h1": "Retreat hotels in Cyprus: four places to rest and recover",
+      "seoTitle": "Retreat hotels in Cyprus: 4 wellness stays compared",
+      "desc": "Four wellness retreat hotels in Cyprus: Secret Forest, Aelia, Casale Panayiotis and Minthis. Spa water, programmes, board, children and day visits.",
+      "kicker": "Sulphur springs, spas and yoga, from a forest valley to a golf hill",
+      "lead": "Cyprus has many spa hotels by the sea, but few places built for rest itself: quiet, nature, a spa and something for body and mind every day. These four are the best known. Two stand on old healing springs, one is a small eco hotel near the capital, and one is a large resort in the hills above Paphos. They differ a lot in price, food and who they take, so we put them side by side.",
+      "facts": [
+        {
+          "k": "On a sulphur spring",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Full board",
+          "v": "Secret Forest only"
+        },
+        {
+          "k": "Adults only",
+          "v": "Secret Forest, from 16"
+        },
+        {
+          "k": "Without a room",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Closest to a city",
+          "v": "Aelia, 25 minutes from Nicosia"
+        }
+      ],
+      "body": [
+        {
+          "h": "What makes a retreat hotel",
+          "p": [
+            "We count a hotel as a retreat when rest is the point of the stay, not an extra to the beach: a quiet setting away from the resorts, a real spa, and a programme of yoga, walks, treatments or talks. In Cyprus that usually means the hills. Two of the four use water from springs that people have bathed in for centuries: the sulphur springs of Miliou and of Kalopanayiotis."
+          ]
+        },
+        {
+          "h": "Programme or your own pace",
+          "p": [
+            "Secret Forest is the only one with a fixed daily programme in the price, from morning yoga to evening talks, and with all meals included. At Aelia you choose a ready programme of two nights or a half day. Casale Panayiotis and Minthis are hotels with a large spa where you set the pace yourself and book treatments and classes as you go."
+          ]
+        }
+      ],
+      "itemsH": "Four retreat hotels",
+      "itemsP": "From west to east.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, between Paphos and Polis. Full board, adults from 16",
+          "p": [
+            "A retreat on the site of the old Agioi Anargyroi monastery, in a wooded valley below the village. Three warm indoor sulphur pools, yoga, walks and talks every day, kosher dairy food, and wine and drinks in the price. Most guests fly in from Israel and much of the programme is in Hebrew.",
+            "No day pass is sold. Google showed about €500 a night for 30–31 December 2026."
+          ],
+          "chips": [
+            "Sulphur pools",
+            "Full board",
+            "Adults 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, 10 minutes above Paphos. Suites and villas, bed and breakfast",
+          "p": [
+            "A golf resort on a hilltop in a Natura 2000 area. Its spa grows oregano, sage, chamomile and mint in its own herb garden for the treatments, and has a heated 25 m indoor pool, saunas, a yoga pavilion and a Pilates studio. The spa is for guests from 16.",
+            "Visitors can buy a spa day pass."
+          ],
+          "chips": [
+            "Herb garden",
+            "Indoor pool",
+            "Spa day pass"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, Marathasa valley, Troodos. 41 rooms in seven village houses",
+          "p": [
+            "A hotel in restored houses of a mountain village famous for its sulphur springs. The Myrianthousa Spa has baths with water from the village spring, a hydrotherapy pool, a mud chamber and a thermal suite with a snow cabin, and holds yoga days.",
+            "The spa is open to visitors who book online. Children may use it from 12 with an adult."
+          ],
+          "chips": [
+            "Sulphur spring",
+            "Mountains",
+            "Spa for visitors"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, 25 minutes from Nicosia. 14 suites, bed and breakfast",
+          "p": [
+            "A small eco hotel of wood and stone among fields, running on solar power. The Cocoon Spa uses Aromatherapy Associates oils, and the hotel sells programmes of two nights against stress, for couples or for friends, with yoga, meditation, cycling and horse rides.",
+            "Its half-day programme needs no room. Google showed about €85–110 a night for early January 2027."
+          ],
+          "chips": [
+            "Eco hotel",
+            "Programmes",
+            "Half day"
+          ]
+        }
+      },
+      "table": {
+        "h": "The four side by side",
+        "note": "As far as we could confirm by the end of December 2026. Prices change daily; ask the hotel.",
+        "cols": [
+          "Hotel",
+          "Spa water",
+          "Board",
+          "Children",
+          "Without a room"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Sulphur spring",
+            "Full board, drinks included",
+            "No, from 16",
+            "No"
+          ],
+          "minthis": [
+            "Heated indoor pool",
+            "Bed and breakfast",
+            "Yes; spa from 16",
+            "Spa day pass"
+          ],
+          "casale-panayiotis": [
+            "Sulphur spring",
+            "Bed and breakfast",
+            "Yes; spa from 12",
+            "Spa by booking"
+          ],
+          "aelia": [
+            "Treatments only",
+            "Bed and breakfast",
+            "Yes",
+            "Half-day programme"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Before you book",
+          "p": [
+            "Ask what is in the price: at Secret Forest almost everything is, at the other three you pay for treatments and meals apart from breakfast. Sulphur baths are not for everyone: people with heart trouble, high blood pressure or a pregnancy should ask a doctor first, and the spas ask guests to fill in a health form. In winter the hills are cold, so check that the pools you want are heated and open."
+          ]
+        },
+        {
+          "h": "Other hotels with a big spa",
+          "p": [
+            "If you want a spa more than a retreat, our spa section lists the hotel spas that take visitors, with prices for a day."
+          ]
+        }
+      ],
+      "photosText": "Secret Forest's own video of the forest, the rooms and the pool.",
+      "posts": {
+        "C3LDmZaNOLG": "The forest, the rooms and the pool from above, by @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Which retreat hotels in Cyprus have sulphur springs?",
+          "a": "Secret Forest at Miliou, near Polis, and Casale Panayiotis in Kalopanayiotis, in the Troodos mountains. Both villages have had healing springs for centuries."
+        },
+        {
+          "q": "Which retreat hotel in Cyprus can I visit for a day?",
+          "a": "Aelia sells a half-day programme, Minthis a spa day pass, and the Myrianthousa Spa at Casale Panayiotis takes visitors by booking. Secret Forest does not sell day visits."
+        },
+        {
+          "q": "Which is for adults only?",
+          "a": "Secret Forest takes guests from 16. The other three take children, though the spas at Minthis and Casale Panayiotis have age limits."
+        },
+        {
+          "q": "Which one is all inclusive?",
+          "a": "Only Secret Forest: all meals, wine and drinks, classes and walks are in the price. The other three are on bed and breakfast."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "The indoor sulphur pools of the spa.",
+        "aelia-spa": "A treatment room of the Cocoon Spa."
+      }
+    },
+    "el": {
+      "crumb": "Ξενοδοχεία ρετρίτ",
+      "h1": "Ξενοδοχεία ρετρίτ στην Κύπρο: τέσσερα μέρη για ξεκούραση και αναζωογόνηση",
+      "seoTitle": "Ξενοδοχεία ρετρίτ στην Κύπρο: σύγκριση τεσσάρων",
+      "desc": "Τέσσερα ξενοδοχεία ρετρίτ στην Κύπρο: Secret Forest, Aelia, Casale Panayiotis και Minthis. Νερό σπα, προγράμματα, διατροφή, παιδιά, επισκέψεις ημέρας.",
+      "kicker": "Θειούχες πηγές, σπα και γιόγκα, από μια δασωμένη κοιλάδα μέχρι έναν λόφο με γήπεδο γκολφ",
+      "lead": "Η Κύπρος έχει πολλά ξενοδοχεία με σπα δίπλα στη θάλασσα, αλλά λίγα μέρη φτιαγμένα για την ίδια την ξεκούραση: ησυχία, φύση, σπα και κάτι για το σώμα και το μυαλό κάθε μέρα. Αυτά τα τέσσερα είναι τα πιο γνωστά. Τα δύο βρίσκονται σε παλιές ιαματικές πηγές, το ένα είναι μικρό οικολογικό ξενοδοχείο κοντά στην πρωτεύουσα και το άλλο ένα μεγάλο θέρετρο στους λόφους πάνω από την Πάφο. Διαφέρουν πολύ στην τιμή, στο φαγητό και στο ποιους δέχονται, γι' αυτό τα βάλαμε δίπλα δίπλα.",
+      "facts": [
+        {
+          "k": "Σε θειούχα πηγή",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Πλήρης διατροφή",
+          "v": "Μόνο το Secret Forest"
+        },
+        {
+          "k": "Μόνο για ενήλικες",
+          "v": "Secret Forest, από 16 ετών"
+        },
+        {
+          "k": "Χωρίς διανυκτέρευση",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Πιο κοντά σε πόλη",
+          "v": "Aelia, 25 λεπτά από τη Λευκωσία"
+        }
+      ],
+      "body": [
+        {
+          "h": "Τι κάνει ένα ξενοδοχείο ρετρίτ",
+          "p": [
+            "Θεωρούμε ένα ξενοδοχείο ρετρίτ όταν η ξεκούραση είναι ο σκοπός της διαμονής και όχι κάτι επιπλέον στην παραλία: ήσυχο περιβάλλον μακριά από τα θέρετρα, πραγματικό σπα και πρόγραμμα με γιόγκα, περιπάτους, θεραπείες ή ομιλίες. Στην Κύπρο αυτό συνήθως σημαίνει βουνά και λόφους. Τα δύο από τα τέσσερα χρησιμοποιούν νερό από πηγές όπου ο κόσμος λουζόταν για αιώνες: τις θειούχες πηγές του Μηλιού και του Καλοπαναγιώτη."
+          ]
+        },
+        {
+          "h": "Πρόγραμμα ή δικός σας ρυθμός",
+          "p": [
+            "Μόνο το Secret Forest έχει σταθερό ημερήσιο πρόγραμμα μέσα στην τιμή, από τη γιόγκα του πρωινού ως τις βραδινές ομιλίες, μαζί με όλα τα γεύματα. Στο Aelia διαλέγετε έτοιμο πρόγραμμα δύο νυχτών ή μισής μέρας. Το Casale Panayiotis και το Minthis είναι ξενοδοχεία με μεγάλο σπα, όπου ορίζετε μόνοι σας τον ρυθμό και κλείνετε θεραπείες και μαθήματα όποτε θέλετε."
+          ]
+        }
+      ],
+      "itemsH": "Τέσσερα ξενοδοχεία ρετρίτ",
+      "itemsP": "Από τα δυτικά προς τα ανατολικά.",
+      "items": {
+        "secret-forest": {
+          "k": "Μηλιού, ανάμεσα σε Πάφο και Πόλη Χρυσοχούς. Πλήρης διατροφή, ενήλικες από 16",
+          "p": [
+            "Ρετρίτ στη θέση του παλιού μοναστηριού των Αγίων Αναργύρων, σε δασωμένη κοιλάδα κάτω από το χωριό. Τρεις ζεστές εσωτερικές θειούχες πισίνες, γιόγκα, περίπατοι και ομιλίες κάθε μέρα, κοσέρ γαλακτοκομικό φαγητό, και κρασί και ποτά μέσα στην τιμή. Οι περισσότεροι επισκέπτες έρχονται από το Ισραήλ και μεγάλο μέρος του προγράμματος γίνεται στα εβραϊκά.",
+            "Δεν δέχεται επισκέψεις ημέρας. Το Google έδειχνε περίπου €500 τη νύχτα για 30–31 Δεκεμβρίου 2026."
+          ],
+          "chips": [
+            "Θειούχες πισίνες",
+            "Πλήρης διατροφή",
+            "Ενήλικες 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Τσάδα, 10 λεπτά πάνω από την Πάφο. Σουίτες και βίλες, με πρωινό",
+          "p": [
+            "Θέρετρο γκολφ στην κορυφή λόφου, σε περιοχή Natura 2000. Το σπα καλλιεργεί ρίγανη, φασκόμηλο, χαμομήλι και δυόσμο στον δικό του κήπο για τις θεραπείες, και έχει θερμαινόμενη εσωτερική πισίνα 25 μ., σάουνες, περίπτερο γιόγκα και στούντιο πιλάτες. Το σπα δέχεται επισκέπτες από 16 ετών.",
+            "Οι εξωτερικοί επισκέπτες μπορούν να αγοράσουν ημερήσιο πάσο για το σπα."
+          ],
+          "chips": [
+            "Κήπος με βότανα",
+            "Εσωτερική πισίνα",
+            "Ημερήσιο πάσο σπα"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Καλοπαναγιώτης, κοιλάδα της Μαραθάσας, Τρόοδος. 41 δωμάτια σε επτά χωριάτικα σπίτια",
+          "p": [
+            "Ξενοδοχείο σε αναπαλαιωμένα σπίτια ενός ορεινού χωριού γνωστού για τις θειούχες πηγές του. Το Myrianthousa Spa έχει λουτρά με νερό από την πηγή του χωριού, πισίνα υδροθεραπείας, αίθουσα λάσπης και θερμικό χώρο με καμπίνα χιονιού, και οργανώνει μέρες γιόγκα.",
+            "Το σπα δέχεται εξωτερικούς επισκέπτες με κράτηση μέσω διαδικτύου. Τα παιδιά μπορούν να το χρησιμοποιήσουν από 12 ετών με συνοδεία ενήλικα."
+          ],
+          "chips": [
+            "Θειούχα πηγή",
+            "Βουνό",
+            "Σπα για επισκέπτες"
+          ]
+        },
+        "aelia": {
+          "k": "Αναλυόντας, 25 λεπτά από τη Λευκωσία. 14 σουίτες, με πρωινό",
+          "p": [
+            "Μικρό οικολογικό ξενοδοχείο από ξύλο και πέτρα ανάμεσα σε χωράφια, που λειτουργεί με ηλιακή ενέργεια. Το Cocoon Spa χρησιμοποιεί έλαια Aromatherapy Associates, και το ξενοδοχείο προσφέρει προγράμματα δύο νυχτών κατά του στρες, για ζευγάρια ή για φίλους, με γιόγκα, διαλογισμό, ποδήλατο και ιππασία.",
+            "Για το πρόγραμμα μισής μέρας δεν χρειάζεται δωμάτιο. Το Google έδειχνε περίπου €85–110 τη νύχτα για τις αρχές Ιανουαρίου 2027."
+          ],
+          "chips": [
+            "Οικολογικό",
+            "Προγράμματα",
+            "Μισή μέρα"
+          ]
+        }
+      },
+      "table": {
+        "h": "Τα τέσσερα δίπλα δίπλα",
+        "note": "Όσο μπορέσαμε να επιβεβαιώσουμε ως τα τέλη Δεκεμβρίου 2026. Οι τιμές αλλάζουν καθημερινά· ρωτήστε το ξενοδοχείο.",
+        "cols": [
+          "Ξενοδοχείο",
+          "Νερό στο σπα",
+          "Διατροφή",
+          "Παιδιά",
+          "Χωρίς διανυκτέρευση"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Θειούχα πηγή",
+            "Πλήρης διατροφή, με ποτά",
+            "Όχι, από 16",
+            "Όχι"
+          ],
+          "minthis": [
+            "Θερμαινόμενη εσωτερική πισίνα",
+            "Με πρωινό",
+            "Ναι· σπα από 16",
+            "Ημερήσιο πάσο σπα"
+          ],
+          "casale-panayiotis": [
+            "Θειούχα πηγή",
+            "Με πρωινό",
+            "Ναι· σπα από 12",
+            "Σπα με κράτηση"
+          ],
+          "aelia": [
+            "Μόνο θεραπείες",
+            "Με πρωινό",
+            "Ναι",
+            "Πρόγραμμα μισής μέρας"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Πριν κλείσετε",
+          "p": [
+            "Ρωτήστε τι περιλαμβάνει η τιμή: στο Secret Forest σχεδόν τα πάντα, στα άλλα τρία πληρώνετε χωριστά τις θεραπείες και τα γεύματα εκτός από το πρωινό. Τα θειούχα λουτρά δεν κάνουν για όλους: όσοι έχουν καρδιακά προβλήματα ή υψηλή πίεση και οι έγκυες πρέπει πρώτα να ρωτήσουν γιατρό, και τα σπα ζητούν από τους επισκέπτες να συμπληρώσουν ερωτηματολόγιο υγείας. Τον χειμώνα στα βουνά κάνει κρύο, οπότε βεβαιωθείτε ότι οι πισίνες που θέλετε είναι θερμαινόμενες και ανοιχτές."
+          ]
+        },
+        {
+          "h": "Άλλα ξενοδοχεία με μεγάλο σπα",
+          "p": [
+            "Αν θέλετε περισσότερο ένα σπα παρά ένα ρετρίτ, στην ενότητά μας για τα σπα θα βρείτε τα σπα ξενοδοχείων που δέχονται εξωτερικούς επισκέπτες, με τιμές για μία μέρα."
+          ]
+        }
+      ],
+      "photosText": "Το βίντεο του ίδιου του Secret Forest με το δάσος, τα δωμάτια και την πισίνα.",
+      "posts": {
+        "C3LDmZaNOLG": "Το δάσος, τα δωμάτια και η πισίνα από ψηλά, από το @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Ποια ξενοδοχεία ρετρίτ στην Κύπρο έχουν θειούχες πηγές;",
+          "a": "Το Secret Forest στο Μηλιού, κοντά στην Πόλη Χρυσοχούς, και το Casale Panayiotis στον Καλοπαναγιώτη, στο Τρόοδος. Και τα δύο χωριά έχουν ιαματικές πηγές εδώ και αιώνες."
+        },
+        {
+          "q": "Ποιο ξενοδοχείο ρετρίτ στην Κύπρο μπορώ να επισκεφθώ για μία μέρα;",
+          "a": "Το Aelia προσφέρει πρόγραμμα μισής μέρας, το Minthis ημερήσιο πάσο για το σπα, και το Myrianthousa Spa στο Casale Panayiotis δέχεται επισκέπτες με κράτηση. Το Secret Forest δεν δέχεται επισκέψεις ημέρας."
+        },
+        {
+          "q": "Ποιο είναι μόνο για ενήλικες;",
+          "a": "Το Secret Forest δέχεται επισκέπτες από 16 ετών. Τα άλλα τρία δέχονται παιδιά, αν και τα σπα του Minthis και του Casale Panayiotis έχουν όρια ηλικίας."
+        },
+        {
+          "q": "Ποιο είναι all inclusive;",
+          "a": "Μόνο το Secret Forest: όλα τα γεύματα, το κρασί και τα ποτά, τα μαθήματα και οι περίπατοι είναι μέσα στην τιμή. Τα άλλα τρία λειτουργούν με πρωινό."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Οι εσωτερικές θειούχες πισίνες του σπα.",
+        "aelia-spa": "Αίθουσα θεραπειών του Cocoon Spa."
+      }
+    },
+    "ru": {
+      "crumb": "Отели-ретриты",
+      "h1": "Отели-ретриты на Кипре: четыре места для отдыха и восстановления",
+      "seoTitle": "Отели-ретриты на Кипре: сравниваем четыре места",
+      "desc": "Четыре отеля-ретрита на Кипре: Secret Forest, Aelia, Casale Panayiotis и Minthis. Вода в спа, программы, питание, дети и визиты на день.",
+      "kicker": "Серные источники, спа и йога — от лесной долины до холма с гольф-полем",
+      "lead": "На Кипре много спа-отелей у моря, но мало мест, созданных именно для отдыха: тишина, природа, спа и каждый день что-то для тела и головы. Эти четыре — самые известные. Два стоят на старых целебных источниках, один — небольшой эко-отель у столицы, ещё один — большой курорт в холмах над Пафосом. Они сильно различаются по цене, питанию и тому, кого принимают, поэтому мы поставили их рядом.",
+      "facts": [
+        {
+          "k": "На серном источнике",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Полный пансион",
+          "v": "Только Secret Forest"
+        },
+        {
+          "k": "Только для взрослых",
+          "v": "Secret Forest, с 16 лет"
+        },
+        {
+          "k": "Без проживания",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Ближе всего к городу",
+          "v": "Aelia, 25 минут от Никосии"
+        }
+      ],
+      "body": [
+        {
+          "h": "Что такое отель-ретрит",
+          "p": [
+            "Мы считаем отель ретритом, когда отдых и есть цель поездки, а не дополнение к пляжу: тихое место вдали от курортов, настоящий спа и программа из йоги, прогулок, процедур или лекций. На Кипре это обычно горы и холмы. Два отеля из четырёх берут воду из источников, в которых люди купаются уже много веков: это серные источники Милиу и Калопанайотиса."
+          ]
+        },
+        {
+          "h": "Программа или свой ритм",
+          "p": [
+            "Только в Secret Forest в цену входит фиксированная программа на каждый день, от утренней йоги до вечерних лекций, и всё питание. В Aelia можно выбрать готовую программу на две ночи или на полдня. Casale Panayiotis и Minthis — отели с большим спа, где ритм задаёте вы сами, а процедуры и занятия бронируете по ходу."
+          ]
+        }
+      ],
+      "itemsH": "Четыре отеля-ретрита",
+      "itemsP": "С запада на восток.",
+      "items": {
+        "secret-forest": {
+          "k": "Милиу, между Пафосом и Полисом. Полный пансион, взрослые с 16 лет",
+          "p": [
+            "Ретрит на месте старого монастыря Агии Анаргири, в лесистой долине под деревней. Три тёплых крытых серных бассейна, каждый день йога, прогулки и лекции, кошерная молочная кухня, вино и напитки входят в цену. Большинство гостей прилетают из Израиля, и значительная часть программы идёт на иврите.",
+            "Дневные визиты не продаются. Google показывал около €500 за ночь на 30–31 декабря 2026."
+          ],
+          "chips": [
+            "Серные бассейны",
+            "Полный пансион",
+            "Взрослые 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Цада, в 10 минутах над Пафосом. Люксы и виллы, завтраки",
+          "p": [
+            "Гольф-курорт на вершине холма в зоне Natura 2000. Спа выращивает для процедур орегано, шалфей, ромашку и мяту в собственном саду трав; есть крытый подогреваемый бассейн 25 м, сауны, павильон для йоги и студия пилатеса. В спа пускают с 16 лет.",
+            "Гости со стороны могут купить дневной пропуск в спа."
+          ],
+          "chips": [
+            "Сад трав",
+            "Крытый бассейн",
+            "Спа на день"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Калопанайотис, долина Марафаса, Троодос. 41 номер в семи деревенских домах",
+          "p": [
+            "Отель в отреставрированных домах горной деревни, известной своими серными источниками. В Myrianthousa Spa есть ванны с водой из деревенского источника, бассейн для гидротерапии, грязевая комната и термальная зона со снежной кабиной; здесь проводят дни йоги.",
+            "Спа открыт для гостей со стороны по онлайн-записи. Дети могут ходить туда с 12 лет вместе со взрослым."
+          ],
+          "chips": [
+            "Серный источник",
+            "Горы",
+            "Спа без проживания"
+          ]
+        },
+        "aelia": {
+          "k": "Аналиондас, 25 минут от Никосии. 14 люксов, завтраки",
+          "p": [
+            "Небольшой эко-отель из дерева и камня среди полей, работает на солнечной энергии. В Cocoon Spa используют масла Aromatherapy Associates, а отель продаёт программы на две ночи — против стресса, для пар или для друзей — с йогой, медитацией, велосипедами и конными прогулками.",
+            "Для программы на полдня номер не нужен. Google показывал около €85–110 за ночь на начало января 2027."
+          ],
+          "chips": [
+            "Эко-отель",
+            "Программы",
+            "Полдня"
+          ]
+        }
+      },
+      "table": {
+        "h": "Четыре отеля рядом",
+        "note": "Насколько нам удалось проверить к концу декабря 2026. Цены меняются каждый день, уточняйте в отеле.",
+        "cols": [
+          "Отель",
+          "Вода в спа",
+          "Питание",
+          "Дети",
+          "Без проживания"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Серный источник",
+            "Полный пансион, напитки включены",
+            "Нет, с 16 лет",
+            "Нет"
+          ],
+          "minthis": [
+            "Крытый подогреваемый бассейн",
+            "Завтраки",
+            "Да; спа с 16 лет",
+            "Дневной пропуск в спа"
+          ],
+          "casale-panayiotis": [
+            "Серный источник",
+            "Завтраки",
+            "Да; спа с 12 лет",
+            "Спа по записи"
+          ],
+          "aelia": [
+            "Только процедуры",
+            "Завтраки",
+            "Да",
+            "Программа на полдня"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Перед бронированием",
+          "p": [
+            "Спросите, что входит в цену: в Secret Forest — почти всё, в остальных трёх процедуры и еда, кроме завтрака, оплачиваются отдельно. Серные ванны подходят не всем: людям с болезнями сердца, высоким давлением и беременным стоит сначала посоветоваться с врачом, а спа просят гостей заполнить анкету о здоровье. Зимой в горах холодно, поэтому проверьте, что нужные вам бассейны подогреваются и открыты."
+          ]
+        },
+        {
+          "h": "Другие отели с большим спа",
+          "p": [
+            "Если вам нужен скорее спа, чем ретрит, в нашем разделе о спа собраны отельные спа, которые принимают гостей со стороны, с ценами за день."
+          ]
+        }
+      ],
+      "photosText": "Собственное видео Secret Forest: лес, номера и бассейн.",
+      "posts": {
+        "C3LDmZaNOLG": "Лес, номера и бассейн с высоты, видео @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "В каких отелях-ретритах на Кипре есть серные источники?",
+          "a": "Secret Forest в Милиу, недалеко от Полиса, и Casale Panayiotis в Калопанайотисе, в горах Троодос. Целебные источники в обеих деревнях известны уже несколько веков."
+        },
+        {
+          "q": "В какой отель-ретрит на Кипре можно приехать на день?",
+          "a": "Aelia продаёт программу на полдня, Minthis — дневной пропуск в спа, а Myrianthousa Spa в Casale Panayiotis принимает гостей со стороны по записи. Secret Forest дневные визиты не продаёт."
+        },
+        {
+          "q": "Какой из них только для взрослых?",
+          "a": "Secret Forest принимает гостей с 16 лет. Остальные три принимают детей, хотя в спа Minthis и Casale Panayiotis есть возрастные ограничения."
+        },
+        {
+          "q": "Где всё включено?",
+          "a": "Только в Secret Forest: всё питание, вино и напитки, занятия и прогулки входят в цену. В остальных трёх в цену входит только завтрак."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Крытые серные бассейны спа.",
+        "aelia-spa": "Кабинет для процедур в Cocoon Spa."
+      }
+    },
+    "he": {
+      "crumb": "מלונות ריטריט",
+      "h1": "מלונות ריטריט בקפריסין: ארבעה מקומות למנוחה ולהתחדשות",
+      "seoTitle": "מלונות ריטריט בקפריסין: השוואה בין 4 מקומות",
+      "desc": "ארבעה מלונות ריטריט בקפריסין: היער הסודי (Secret Forest), Aelia, Casale Panayiotis ו־Minthis. מי הספא, תוכניות, ארוחות, ילדים וביקורי יום.",
+      "kicker": "מעיינות גופרית, ספא ויוגה, מעמק מיוער ועד גבעה עם מגרש גולף",
+      "lead": "בקפריסין יש הרבה מלונות ספא על הים, אבל מעט מקומות שנבנו בשביל המנוחה עצמה: שקט, טבע, ספא ובכל יום משהו לגוף ולנפש. ארבעת אלה הם המוכרים ביותר. שניים עומדים על מעיינות מרפא עתיקים, אחד הוא מלון אקולוגי קטן ליד הבירה, ואחד הוא אתר נופש גדול בגבעות מעל פאפוס. הם שונים מאוד במחיר, באוכל ובמי שהם מקבלים, ולכן הצבנו אותם זה לצד זה.",
+      "facts": [
+        {
+          "k": "על מעיין גופרית",
+          "v": "היער הסודי (Secret Forest), Casale Panayiotis"
+        },
+        {
+          "k": "פנסיון מלא",
+          "v": "רק היער הסודי"
+        },
+        {
+          "k": "למבוגרים בלבד",
+          "v": "היער הסודי, מגיל 16"
+        },
+        {
+          "k": "בלי לינה",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "הכי קרוב לעיר",
+          "v": "Aelia, 25 דקות מניקוסיה"
+        }
+      ],
+      "body": [
+        {
+          "h": "מה הופך מלון לריטריט",
+          "p": [
+            "אנחנו מחשיבים מלון כריטריט כשהמנוחה היא מטרת השהייה ולא תוספת לחוף: מקום שקט הרחק מאזורי הנופש, ספא אמיתי ותוכנית של יוגה, הליכות, טיפולים או הרצאות. בקפריסין זה בדרך כלל אומר הרים וגבעות. שניים מתוך הארבעה משתמשים במים ממעיינות שאנשים טובלים בהם כבר מאות שנים: מעיינות הגופרית של מיליו ושל קלופנאיוטיס."
+          ]
+        },
+        {
+          "h": "תוכנית או קצב משלכם",
+          "p": [
+            "רק ביער הסודי יש תוכנית יומית קבועה שכלולה במחיר, מיוגה בבוקר ועד הרצאות בערב, וכל הארוחות כלולות. ב־Aelia בוחרים תוכנית מוכנה של שני לילות או של חצי יום. Casale Panayiotis ו־Minthis הם מלונות עם ספא גדול, שבהם אתם קובעים את הקצב בעצמכם ומזמינים טיפולים ושיעורים לפי הצורך."
+          ]
+        }
+      ],
+      "itemsH": "ארבעה מלונות ריטריט",
+      "itemsP": "ממערב למזרח.",
+      "items": {
+        "secret-forest": {
+          "k": "מיליו, בין פאפוס לפוליס. פנסיון מלא, מבוגרים מגיל 16",
+          "p": [
+            "ריטריט במקום שבו עמד מנזר אגיוי אנרגירוי העתיק, בעמק מיוער מתחת לכפר. שלוש בריכות גופרית חמות ומקורות, יוגה, הליכות והרצאות בכל יום, אוכל כשר חלבי, ויין ומשקאות כלולים במחיר. רוב האורחים טסים מישראל, וחלק גדול מהתוכנית מתנהל בעברית.",
+            "אין ביקורי יום. בגוגל הוצג מחיר של כ־€500 ללילה ל־30–31 בדצמבר 2026."
+          ],
+          "chips": [
+            "בריכות גופרית",
+            "פנסיון מלא",
+            "מגיל 16"
+          ]
+        },
+        "minthis": {
+          "k": "צאדה, 10 דקות מעל פאפוס. סוויטות ווילות, לינה וארוחת בוקר",
+          "p": [
+            "אתר גולף על ראש גבעה, באזור Natura 2000. הספא מגדל אורגנו, מרווה, קמומיל ונענע בגינת צמחים משלו לטיפולים, ויש בו בריכה מקורה ומחוממת של 25 מ׳, סאונות, ביתן יוגה וסטודיו לפילאטיס. הספא פתוח לאורחים מגיל 16.",
+            "מבקרים מבחוץ יכולים לקנות כרטיס יומי לספא."
+          ],
+          "chips": [
+            "גינת צמחים",
+            "בריכה מקורה",
+            "כרטיס יומי לספא"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "קלופנאיוטיס, עמק מרתאסה, טרודוס. 41 חדרים בשבעה בתי כפר",
+          "p": [
+            "מלון בבתים משוחזרים של כפר הררי שמפורסם במעיינות הגופרית שלו. ב־Myrianthousa Spa יש אמבטיות עם מים ממעיין הכפר, בריכת הידרותרפיה, חדר בוץ ומתחם תרמי עם תא שלג, ומתקיימים בו ימי יוגה.",
+            "הספא פתוח למבקרים שמזמינים מקום באינטרנט. ילדים יכולים להשתמש בו מגיל 12 בליווי מבוגר."
+          ],
+          "chips": [
+            "מעיין גופרית",
+            "הרים",
+            "ספא למבקרים"
+          ]
+        },
+        "aelia": {
+          "k": "אנליונטס, 25 דקות מניקוסיה. 14 סוויטות, לינה וארוחת בוקר",
+          "p": [
+            "מלון אקולוגי קטן מעץ ואבן בין שדות, שפועל על אנרגיה סולארית. ב־Cocoon Spa משתמשים בשמנים של Aromatherapy Associates, והמלון מוכר תוכניות של שני לילות נגד מתח, לזוגות או לחברים, עם יוגה, מדיטציה, רכיבה על אופניים ורכיבה על סוסים.",
+            "לתוכנית חצי היום לא צריך חדר. בגוגל הוצג מחיר של כ־€85–110 ללילה לתחילת ינואר 2027."
+          ],
+          "chips": [
+            "מלון אקולוגי",
+            "תוכניות",
+            "חצי יום"
+          ]
+        }
+      },
+      "table": {
+        "h": "ארבעתם זה לצד זה",
+        "note": "ככל שהצלחנו לאמת עד סוף דצמבר 2026. המחירים משתנים מדי יום, כדאי לשאול את המלון.",
+        "cols": [
+          "מלון",
+          "מים בספא",
+          "ארוחות",
+          "ילדים",
+          "בלי לינה"
+        ],
+        "rows": {
+          "secret-forest": [
+            "מעיין גופרית",
+            "פנסיון מלא, כולל משקאות",
+            "לא, מגיל 16",
+            "לא"
+          ],
+          "minthis": [
+            "בריכה מקורה מחוממת",
+            "לינה וארוחת בוקר",
+            "כן; ספא מגיל 16",
+            "כרטיס יומי לספא"
+          ],
+          "casale-panayiotis": [
+            "מעיין גופרית",
+            "לינה וארוחת בוקר",
+            "כן; ספא מגיל 12",
+            "ספא בהזמנה מראש"
+          ],
+          "aelia": [
+            "טיפולים בלבד",
+            "לינה וארוחת בוקר",
+            "כן",
+            "תוכנית חצי יום"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "לפני שמזמינים",
+          "p": [
+            "שאלו מה כלול במחיר: ביער הסודי כמעט הכול, ובשלושת האחרים משלמים בנפרד על טיפולים ועל ארוחות מלבד ארוחת הבוקר. אמבטיות גופרית לא מתאימות לכולם: אנשים עם בעיות לב או לחץ דם גבוה ונשים בהריון צריכים להתייעץ קודם עם רופא, ובספא מבקשים מהאורחים למלא שאלון בריאות. בחורף קר בהרים, ולכן כדאי לוודא שהבריכות שאתם רוצים מחוממות ופתוחות."
+          ]
+        },
+        {
+          "h": "מלונות נוספים עם ספא גדול",
+          "p": [
+            "אם אתם מחפשים ספא יותר מריטריט, במדור הספא שלנו מופיעים ספא של מלונות שמקבלים מבקרים מבחוץ, עם מחירים ליום."
+          ]
+        }
+      ],
+      "photosText": "הסרטון של היער הסודי עצמו: היער, החדרים והבריכה.",
+      "posts": {
+        "C3LDmZaNOLG": "היער, החדרים והבריכה מלמעלה, מאת @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "לאילו מלונות ריטריט בקפריסין יש מעיינות גופרית?",
+          "a": "היער הסודי במיליו, ליד פוליס, ו־Casale Panayiotis בקלופנאיוטיס, בהרי טרודוס. בשני הכפרים יש מעיינות מרפא כבר מאות שנים."
+        },
+        {
+          "q": "איזה מלון ריטריט בקפריסין אפשר לבקר בו ליום אחד?",
+          "a": "Aelia מוכר תוכנית של חצי יום, Minthis כרטיס יומי לספא, ו־Myrianthousa Spa ב־Casale Panayiotis מקבל מבקרים בהזמנה מראש. היער הסודי לא מקבל מבקרים ליום."
+        },
+        {
+          "q": "איזה מהם מיועד למבוגרים בלבד?",
+          "a": "היער הסודי מקבל אורחים מגיל 16. שלושת האחרים מקבלים ילדים, אבל לספא של Minthis ושל Casale Panayiotis יש הגבלות גיל."
+        },
+        {
+          "q": "איזה מהם הכול כלול?",
+          "a": "רק היער הסודי: כל הארוחות, היין והמשקאות, השיעורים וההליכות כלולים במחיר. שלושת האחרים עובדים על בסיס לינה וארוחת בוקר."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "בריכות הגופרית המקורות של הספא.",
+        "aelia-spa": "חדר טיפולים ב־Cocoon Spa."
+      }
+    },
+    "pl": {
+      "crumb": "Hotele typu retreat",
+      "h1": "Hotele typu retreat na Cyprze: cztery miejsca na odpoczynek i regenerację",
+      "seoTitle": "Hotele typu retreat na Cyprze: 4 hotele wellness",
+      "desc": "Cztery hotele typu retreat na Cyprze: Secret Forest, Aelia, Casale Panayiotis i Minthis. Woda w spa, programy, wyżywienie, dzieci i wizyty na jeden dzień.",
+      "kicker": "Źródła siarkowe, spa i joga, od leśnej doliny po wzgórze z polem golfowym",
+      "lead": "Na Cyprze jest wiele hoteli ze spa nad morzem, ale niewiele miejsc stworzonych dla samego odpoczynku: cisza, przyroda, spa i codziennie coś dla ciała i umysłu. Te cztery są najbardziej znane. Dwa stoją przy dawnych źródłach leczniczych, jeden to mały ekohotel blisko stolicy, a jeden to duży kurort na wzgórzach nad Pafos. Bardzo różnią się ceną, jedzeniem i tym, kogo przyjmują, dlatego zestawiamy je obok siebie.",
+      "facts": [
+        {
+          "k": "Przy źródle siarkowym",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Pełne wyżywienie",
+          "v": "Tylko Secret Forest"
+        },
+        {
+          "k": "Tylko dla dorosłych",
+          "v": "Secret Forest, od 16 lat"
+        },
+        {
+          "k": "Bez noclegu",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Najbliżej miasta",
+          "v": "Aelia, 25 minut od Nikozji"
+        }
+      ],
+      "body": [
+        {
+          "h": "Czym jest hotel typu retreat",
+          "p": [
+            "Za retreat uznajemy hotel, w którym odpoczynek jest celem pobytu, a nie dodatkiem do plaży: spokojne miejsce z dala od kurortów, prawdziwe spa i program jogi, spacerów, zabiegów lub wykładów. Na Cyprze oznacza to zwykle góry. Dwa z czterech hoteli korzystają z wody ze źródeł, w których ludzie kąpią się od wieków: ze źródeł siarkowych w Miliou i w Kalopanayiotis."
+          ]
+        },
+        {
+          "h": "Program czy własne tempo",
+          "p": [
+            "Secret Forest jako jedyny ma w cenie stały plan dnia, od porannej jogi po wieczorne wykłady, i wszystkie posiłki. W Aelii wybiera się gotowy program na dwie noce albo na pół dnia. Casale Panayiotis i Minthis to hotele z dużym spa, gdzie tempo ustala się samemu, a zabiegi i zajęcia rezerwuje na bieżąco."
+          ]
+        }
+      ],
+      "itemsH": "Cztery hotele typu retreat",
+      "itemsP": "Z zachodu na wschód.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, między Pafos a Polis. Pełne wyżywienie, dorośli od 16 lat",
+          "p": [
+            "Retreat na terenie dawnego klasztoru Agioi Anargyroi, w zalesionej dolinie poniżej wsi. Trzy ciepłe kryte baseny siarkowe, codziennie joga, spacery i wykłady, koszerna kuchnia mleczna, a wino i napoje w cenie. Większość gości przylatuje z Izraela i duża część programu jest po hebrajsku.",
+            "Nie ma wejść jednodniowych. Google pokazywał około 500 € za noc na 30–31 grudnia 2026."
+          ],
+          "chips": [
+            "Baseny siarkowe",
+            "Pełne wyżywienie",
+            "Dorośli 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, 10 minut jazdy pod górę od Pafos. Apartamenty i wille, nocleg ze śniadaniem",
+          "p": [
+            "Kurort golfowy na szczycie wzgórza, na obszarze Natura 2000. Spa uprawia w swoim ogrodzie oregano, szałwię, rumianek i miętę do zabiegów, ma podgrzewany kryty basen 25 m, sauny, pawilon do jogi i studio pilatesu. Do spa wchodzą goście od 16 lat.",
+            "Goście z zewnątrz mogą kupić dzienny karnet do spa."
+          ],
+          "chips": [
+            "Ogród ziołowy",
+            "Kryty basen",
+            "Dzienny karnet do spa"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, dolina Marathasa, Troodos. 41 pokoi w siedmiu wiejskich domach",
+          "p": [
+            "Hotel w odnowionych domach górskiej wsi słynącej ze źródeł siarkowych. Myrianthousa Spa ma kąpiele w wodzie z wiejskiego źródła, basen do hydroterapii, komorę błotną i strefę termalną z kabiną śnieżną, a także organizuje dni jogi.",
+            "Spa jest otwarte dla gości z zewnątrz po rezerwacji online. Dzieci mogą z niego korzystać od 12 lat, pod opieką dorosłego."
+          ],
+          "chips": [
+            "Źródło siarkowe",
+            "Góry",
+            "Spa dla gości z zewnątrz"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, 25 minut od Nikozji. 14 apartamentów, nocleg ze śniadaniem",
+          "p": [
+            "Mały ekohotel z drewna i kamienia wśród pól, zasilany energią słoneczną. Cocoon Spa używa olejków Aromatherapy Associates, a hotel sprzedaje dwunocne programy antystresowe, dla par lub przyjaciół, z jogą, medytacją, rowerami i jazdą konną.",
+            "Program na pół dnia nie wymaga noclegu. Google pokazywał około 85–110 € za noc na początek stycznia 2027."
+          ],
+          "chips": [
+            "Ekohotel",
+            "Programy",
+            "Pół dnia"
+          ]
+        }
+      },
+      "table": {
+        "h": "Cztery hotele obok siebie",
+        "note": "Według tego, co udało się nam potwierdzić do końca grudnia 2026. Ceny zmieniają się codziennie, warto zapytać w hotelu.",
+        "cols": [
+          "Hotel",
+          "Woda w spa",
+          "Wyżywienie",
+          "Dzieci",
+          "Bez noclegu"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Źródło siarkowe",
+            "Pełne wyżywienie z napojami",
+            "Nie, od 16 lat",
+            "Nie"
+          ],
+          "minthis": [
+            "Podgrzewany kryty basen",
+            "Nocleg ze śniadaniem",
+            "Tak; spa od 16 lat",
+            "Dzienny karnet do spa"
+          ],
+          "casale-panayiotis": [
+            "Źródło siarkowe",
+            "Nocleg ze śniadaniem",
+            "Tak; spa od 12 lat",
+            "Spa po rezerwacji"
+          ],
+          "aelia": [
+            "Tylko zabiegi",
+            "Nocleg ze śniadaniem",
+            "Tak",
+            "Program na pół dnia"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Przed rezerwacją",
+          "p": [
+            "Zapytaj, co jest w cenie: w Secret Forest prawie wszystko, w pozostałych trzech za zabiegi i posiłki poza śniadaniem płaci się osobno. Kąpiele siarkowe nie są dla każdego: osoby z chorobami serca, nadciśnieniem lub w ciąży powinny najpierw zapytać lekarza, a spa proszą gości o wypełnienie ankiety zdrowotnej. Zimą w górach jest zimno, więc sprawdź, czy baseny, na których ci zależy, są podgrzewane i otwarte."
+          ]
+        },
+        {
+          "h": "Inne hotele z dużym spa",
+          "p": [
+            "Jeśli bardziej zależy ci na spa niż na retreacie, w naszym dziale o spa znajdziesz hotelowe spa przyjmujące gości z zewnątrz, z cenami za dzień."
+          ]
+        }
+      ],
+      "photosText": "Film Secret Forest o lesie, pokojach i basenie.",
+      "posts": {
+        "C3LDmZaNOLG": "Las, pokoje i basen z góry, od @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Które hotele typu retreat na Cyprze mają źródła siarkowe?",
+          "a": "Secret Forest w Miliou, niedaleko Polis, i Casale Panayiotis w Kalopanayiotis, w górach Troodos. W obu wsiach od wieków są źródła lecznicze."
+        },
+        {
+          "q": "Który hotel typu retreat na Cyprze można odwiedzić na jeden dzień?",
+          "a": "Aelia sprzedaje program na pół dnia, Minthis dzienny karnet do spa, a Myrianthousa Spa w Casale Panayiotis przyjmuje gości z zewnątrz po rezerwacji. Secret Forest nie sprzedaje wizyt jednodniowych."
+        },
+        {
+          "q": "Który jest tylko dla dorosłych?",
+          "a": "Secret Forest przyjmuje gości od 16 lat. Pozostałe trzy przyjmują dzieci, choć spa w Minthis i Casale Panayiotis mają ograniczenia wiekowe."
+        },
+        {
+          "q": "Który działa w systemie all inclusive?",
+          "a": "Tylko Secret Forest: wszystkie posiłki, wino i napoje, zajęcia i spacery są w cenie. Pozostałe trzy oferują nocleg ze śniadaniem."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Kryte baseny siarkowe w spa.",
+        "aelia-spa": "Gabinet zabiegowy w Cocoon Spa."
+      }
+    },
+    "de": {
+      "crumb": "Retreat-Hotels",
+      "h1": "Retreat-Hotels auf Zypern: vier Orte zum Ausruhen und Erholen",
+      "seoTitle": "Retreat-Hotels auf Zypern: 4 Wellness-Häuser im Vergleich",
+      "desc": "Vier Wellness-Retreats auf Zypern: Secret Forest, Aelia, Casale Panayiotis und Minthis. Spa-Wasser, Programme, Verpflegung, Kinder und Tagesbesuche.",
+      "kicker": "Schwefelquellen, Spas und Yoga, vom Waldtal bis zum Golfhügel",
+      "lead": "Auf Zypern gibt es viele Spa-Hotels am Meer, aber nur wenige Orte, die für die Erholung selbst gebaut sind: Ruhe, Natur, ein Spa und jeden Tag etwas für Körper und Geist. Diese vier sind die bekanntesten. Zwei liegen an alten Heilquellen, eines ist ein kleines Öko-Hotel nahe der Hauptstadt, und eines ist ein großes Resort in den Hügeln oberhalb von Paphos. Sie unterscheiden sich stark in Preis, Verpflegung und darin, wen sie aufnehmen, deshalb stellen wir sie nebeneinander.",
+      "facts": [
+        {
+          "k": "An einer Schwefelquelle",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Vollpension",
+          "v": "Nur Secret Forest"
+        },
+        {
+          "k": "Nur für Erwachsene",
+          "v": "Secret Forest, ab 16"
+        },
+        {
+          "k": "Ohne Übernachtung",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Am nächsten an einer Stadt",
+          "v": "Aelia, 25 Minuten von Nikosia"
+        }
+      ],
+      "body": [
+        {
+          "h": "Was ein Retreat-Hotel ausmacht",
+          "p": [
+            "Wir zählen ein Hotel als Retreat, wenn die Erholung der Zweck des Aufenthalts ist und keine Zugabe zum Strand: eine ruhige Lage abseits der Ferienorte, ein richtiges Spa und ein Programm aus Yoga, Wanderungen, Behandlungen oder Vorträgen. Auf Zypern heißt das meist: in den Hügeln. Zwei der vier nutzen Wasser aus Quellen, in denen man seit Jahrhunderten badet: die Schwefelquellen von Miliou und von Kalopanayiotis."
+          ]
+        },
+        {
+          "h": "Programm oder eigenes Tempo",
+          "p": [
+            "Nur im Secret Forest ist ein fester Tagesplan im Preis enthalten, von Yoga am Morgen bis zu Vorträgen am Abend, dazu alle Mahlzeiten. Im Aelia wählt man ein fertiges Programm über zwei Nächte oder einen halben Tag. Casale Panayiotis und Minthis sind Hotels mit großem Spa, in denen man das Tempo selbst bestimmt und Behandlungen und Kurse nach Bedarf bucht."
+          ]
+        }
+      ],
+      "itemsH": "Vier Retreat-Hotels",
+      "itemsP": "Von West nach Ost.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, zwischen Paphos und Polis. Vollpension, Erwachsene ab 16",
+          "p": [
+            "Ein Retreat auf dem Gelände des alten Klosters Agioi Anargyroi, in einem bewaldeten Tal unterhalb des Dorfes. Drei warme Schwefelbecken im Innenbereich, jeden Tag Yoga, Wanderungen und Vorträge, koschere milchige Küche, Wein und Getränke im Preis inbegriffen. Die meisten Gäste kommen aus Israel, und ein großer Teil des Programms ist auf Hebräisch.",
+            "Tagesbesuche werden nicht angeboten. Google zeigte etwa €500 pro Nacht für den 30.–31. Dezember 2026."
+          ],
+          "chips": [
+            "Schwefelbecken",
+            "Vollpension",
+            "Erwachsene 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, 10 Minuten oberhalb von Paphos. Suiten und Villen, Frühstück",
+          "p": [
+            "Ein Golfresort auf einer Hügelkuppe in einem Gebiet von Natura 2000. Das Spa zieht Oregano, Salbei, Kamille und Minze für die Behandlungen im eigenen Kräutergarten und hat ein beheiztes 25-Meter-Hallenbad, Saunen, einen Yoga-Pavillon und ein Pilates-Studio. Das Spa ist für Gäste ab 16.",
+            "Besucher können einen Spa-Tagespass kaufen."
+          ],
+          "chips": [
+            "Kräutergarten",
+            "Hallenbad",
+            "Spa-Tagespass"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, Marathasa-Tal, Troodos. 41 Zimmer in sieben Dorfhäusern",
+          "p": [
+            "Ein Hotel in restaurierten Häusern eines Bergdorfes, das für seine Schwefelquellen bekannt ist. Das Myrianthousa Spa hat Bäder mit Wasser aus der Dorfquelle, ein Hydrotherapiebecken, eine Schlammkammer und einen Thermalbereich mit Schneekabine und veranstaltet Yogatage.",
+            "Das Spa steht Besuchern nach Online-Buchung offen. Kinder dürfen es ab 12 in Begleitung eines Erwachsenen nutzen."
+          ],
+          "chips": [
+            "Schwefelquelle",
+            "Berge",
+            "Spa für Besucher"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, 25 Minuten von Nikosia. 14 Suiten, Frühstück",
+          "p": [
+            "Ein kleines Öko-Hotel aus Holz und Stein zwischen Feldern, betrieben mit Solarstrom. Das Cocoon Spa verwendet Öle von Aromatherapy Associates, und das Hotel bietet Programme über zwei Nächte an, gegen Stress, für Paare oder für Freunde, mit Yoga, Meditation, Radtouren und Ausritten.",
+            "Für das Halbtagsprogramm braucht man kein Zimmer. Google zeigte etwa €85–110 pro Nacht für Anfang Januar 2027."
+          ],
+          "chips": [
+            "Öko-Hotel",
+            "Programme",
+            "Halber Tag"
+          ]
+        }
+      },
+      "table": {
+        "h": "Die vier im Vergleich",
+        "note": "Soweit wir es bis Ende Dezember 2026 bestätigen konnten. Die Preise ändern sich täglich; fragen Sie im Hotel nach.",
+        "cols": [
+          "Hotel",
+          "Wasser im Spa",
+          "Verpflegung",
+          "Kinder",
+          "Ohne Übernachtung"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Schwefelquelle",
+            "Vollpension, Getränke inklusive",
+            "Nein, ab 16",
+            "Nein"
+          ],
+          "minthis": [
+            "Beheiztes Hallenbad",
+            "Frühstück",
+            "Ja; Spa ab 16",
+            "Spa-Tagespass"
+          ],
+          "casale-panayiotis": [
+            "Schwefelquelle",
+            "Frühstück",
+            "Ja; Spa ab 12",
+            "Spa nach Buchung"
+          ],
+          "aelia": [
+            "Nur Behandlungen",
+            "Frühstück",
+            "Ja",
+            "Halbtagsprogramm"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Vor der Buchung",
+          "p": [
+            "Fragen Sie, was im Preis enthalten ist: im Secret Forest fast alles, in den anderen drei zahlt man Behandlungen und Mahlzeiten außer dem Frühstück extra. Schwefelbäder sind nicht für alle geeignet: Wer Herzprobleme oder hohen Blutdruck hat oder schwanger ist, sollte vorher einen Arzt fragen, und die Spas lassen Gäste einen Gesundheitsfragebogen ausfüllen. Im Winter ist es in den Hügeln kalt, prüfen Sie also, ob die gewünschten Becken beheizt und geöffnet sind."
+          ]
+        },
+        {
+          "h": "Weitere Hotels mit großem Spa",
+          "p": [
+            "Wenn Sie eher ein Spa als einen Retreat suchen, finden Sie in unserem Spa-Bereich die Hotelspas, die Besucher aufnehmen, mit Preisen für einen Tag."
+          ]
+        }
+      ],
+      "photosText": "Das eigene Video von Secret Forest: der Wald, die Zimmer und der Pool.",
+      "posts": {
+        "C3LDmZaNOLG": "Der Wald, die Zimmer und der Pool von oben, von @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Welche Retreat-Hotels auf Zypern haben Schwefelquellen?",
+          "a": "Secret Forest in Miliou bei Polis und Casale Panayiotis in Kalopanayiotis im Troodos-Gebirge. Beide Dörfer haben seit Jahrhunderten Heilquellen."
+        },
+        {
+          "q": "Welches Retreat-Hotel auf Zypern kann ich für einen Tag besuchen?",
+          "a": "Aelia bietet ein Halbtagsprogramm, Minthis einen Spa-Tagespass, und das Myrianthousa Spa im Casale Panayiotis nimmt Besucher nach Buchung auf. Secret Forest bietet keine Tagesbesuche an."
+        },
+        {
+          "q": "Welches ist nur für Erwachsene?",
+          "a": "Secret Forest nimmt Gäste ab 16 auf. Die anderen drei nehmen Kinder auf, allerdings haben die Spas im Minthis und im Casale Panayiotis Altersgrenzen."
+        },
+        {
+          "q": "Welches bietet All-inclusive?",
+          "a": "Nur Secret Forest: Alle Mahlzeiten, Wein und Getränke, Kurse und Wanderungen sind im Preis enthalten. Die anderen drei bieten Übernachtung mit Frühstück."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Die Schwefelbecken im Innen-Spa.",
+        "aelia-spa": "Ein Behandlungsraum im Cocoon Spa."
+      }
+    },
+    "sv": {
+      "crumb": "Retreathotell",
+      "h1": "Retreathotell på Cypern: fyra platser för vila och återhämtning",
+      "seoTitle": "Retreathotell på Cypern: 4 wellnesshotell jämförda",
+      "desc": "Fyra retreathotell på Cypern: Secret Forest, Aelia, Casale Panayiotis och Minthis. Spavatten, program, kost, barn och besök över dagen.",
+      "kicker": "Svavelkällor, spa och yoga, från en skogsdal till en golfkulle",
+      "lead": "Cypern har många spahotell vid havet men få platser som är byggda för själva vilan: tystnad, natur, ett spa och något för kropp och själ varje dag. De här fyra är de mest kända. Två ligger vid gamla läkande källor, ett är ett litet ekohotell nära huvudstaden och ett är en stor anläggning i kullarna ovanför Pafos. De skiljer sig mycket i pris, mat och vilka gäster de tar emot, så vi ställer dem bredvid varandra.",
+      "facts": [
+        {
+          "k": "Vid en svavelkälla",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Helpension",
+          "v": "Bara Secret Forest"
+        },
+        {
+          "k": "Bara för vuxna",
+          "v": "Secret Forest, från 16 år"
+        },
+        {
+          "k": "Utan rum",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Närmast en stad",
+          "v": "Aelia, 25 minuter från Nicosia"
+        }
+      ],
+      "body": [
+        {
+          "h": "Vad som gör ett retreathotell",
+          "p": [
+            "Vi räknar ett hotell som retreat när vilan är själva syftet med vistelsen, inte ett tillägg till stranden: en lugn miljö långt från turistorterna, ett riktigt spa och ett program med yoga, promenader, behandlingar eller föredrag. På Cypern betyder det oftast bergen. Två av de fyra använder vatten från källor där människor har badat i århundraden: svavelkällorna i Miliou och i Kalopanayiotis."
+          ]
+        },
+        {
+          "h": "Program eller egen takt",
+          "p": [
+            "Secret Forest är det enda med ett fast dagsprogram i priset, från morgonyoga till kvällsföredrag, och med alla måltider. På Aelia väljer du ett färdigt program på två nätter eller en halv dag. Casale Panayiotis och Minthis är hotell med ett stort spa där du själv bestämmer takten och bokar behandlingar och klasser efter hand."
+          ]
+        }
+      ],
+      "itemsH": "Fyra retreathotell",
+      "itemsP": "Från väst till öst.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, mellan Pafos och Polis. Helpension, vuxna från 16 år",
+          "p": [
+            "En retreat där det gamla klostret Agioi Anargyroi låg, i en skogklädd dal nedanför byn. Tre varma inomhuspooler med svavelvatten, yoga, promenader och föredrag varje dag, koscher mjölkmat, och vin och drycker ingår. De flesta gäster flyger in från Israel och mycket av programmet är på hebreiska.",
+            "Inget dagspass säljs. Google visade cirka 500 € per natt för 30–31 december 2026."
+          ],
+          "chips": [
+            "Svavelpooler",
+            "Helpension",
+            "Vuxna 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, 10 minuter upp från Pafos. Sviter och villor, logi med frukost",
+          "p": [
+            "En golfanläggning på en kulle i ett Natura 2000-område. Spat odlar oregano, salvia, kamomill och mynta i en egen örtagård för behandlingarna och har en uppvärmd 25-metersbassäng inomhus, bastur, en yogapaviljong och en pilatesstudio. Spat är för gäster från 16 år.",
+            "Besökare kan köpa ett dagspass till spat."
+          ],
+          "chips": [
+            "Örtagård",
+            "Inomhuspool",
+            "Dagspass till spa"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, Marathasadalen, Troodos. 41 rum i sju byhus",
+          "p": [
+            "Ett hotell i renoverade hus i en bergsby som är känd för sina svavelkällor. Myrianthousa Spa har bad med vatten från byns källa, en hydroterapipool, en lerkammare och en termalavdelning med snökabin, och ordnar yogadagar.",
+            "Spat är öppet för besökare som bokar på nätet. Barn får använda det från 12 år tillsammans med en vuxen."
+          ],
+          "chips": [
+            "Svavelkälla",
+            "Berg",
+            "Spa för besökare"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, 25 minuter från Nicosia. 14 sviter, logi med frukost",
+          "p": [
+            "Ett litet ekohotell av trä och sten bland åkrar, som drivs med solenergi. Cocoon Spa använder oljor från Aromatherapy Associates, och hotellet säljer program på två nätter mot stress, för par eller vänner, med yoga, meditation, cykling och ridturer.",
+            "Halvdagsprogrammet kräver inget rum. Google visade cirka 85–110 € per natt i början av januari 2027."
+          ],
+          "chips": [
+            "Ekohotell",
+            "Program",
+            "Halvdag"
+          ]
+        }
+      },
+      "table": {
+        "h": "De fyra bredvid varandra",
+        "note": "Så långt vi kunde bekräfta i slutet av december 2026. Priserna ändras varje dag, fråga hotellet.",
+        "cols": [
+          "Hotell",
+          "Spavatten",
+          "Kost",
+          "Barn",
+          "Utan rum"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Svavelkälla",
+            "Helpension, drycker ingår",
+            "Nej, från 16 år",
+            "Nej"
+          ],
+          "minthis": [
+            "Uppvärmd inomhuspool",
+            "Logi med frukost",
+            "Ja; spa från 16 år",
+            "Dagspass till spa"
+          ],
+          "casale-panayiotis": [
+            "Svavelkälla",
+            "Logi med frukost",
+            "Ja; spa från 12 år",
+            "Spa efter bokning"
+          ],
+          "aelia": [
+            "Bara behandlingar",
+            "Logi med frukost",
+            "Ja",
+            "Halvdagsprogram"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Innan du bokar",
+          "p": [
+            "Fråga vad som ingår i priset: på Secret Forest ingår nästan allt, på de andra tre betalar du för behandlingar och för måltider utöver frukost. Svavelbad passar inte alla: den som har hjärtproblem, högt blodtryck eller är gravid bör först fråga en läkare, och spana ber gästerna fylla i en hälsoblankett. På vintern är det kallt i bergen, så kontrollera att poolerna du vill använda är uppvärmda och öppna."
+          ]
+        },
+        {
+          "h": "Andra hotell med stort spa",
+          "p": [
+            "Om du hellre vill ha ett spa än en retreat finns hotellspa som tar emot besökare i vår spasektion, med priser för en dag."
+          ]
+        }
+      ],
+      "photosText": "Secret Forests egen video av skogen, rummen och poolen.",
+      "posts": {
+        "C3LDmZaNOLG": "Skogen, rummen och poolen uppifrån, av @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Vilka retreathotell på Cypern har svavelkällor?",
+          "a": "Secret Forest i Miliou, nära Polis, och Casale Panayiotis i Kalopanayiotis, i Troodosbergen. Båda byarna har haft läkande källor i århundraden."
+        },
+        {
+          "q": "Vilket retreathotell på Cypern kan jag besöka över dagen?",
+          "a": "Aelia säljer ett halvdagsprogram, Minthis ett dagspass till spat, och Myrianthousa Spa på Casale Panayiotis tar emot besökare efter bokning. Secret Forest säljer inga dagsbesök."
+        },
+        {
+          "q": "Vilket är bara för vuxna?",
+          "a": "Secret Forest tar emot gäster från 16 år. De andra tre tar emot barn, men spana på Minthis och Casale Panayiotis har åldersgränser."
+        },
+        {
+          "q": "Vilket har all inclusive?",
+          "a": "Bara Secret Forest: alla måltider, vin och drycker, klasser och promenader ingår i priset. De andra tre har logi med frukost."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Spats svavelbassänger inomhus.",
+        "aelia-spa": "Ett behandlingsrum i Cocoon Spa."
+      }
+    },
+    "ro": {
+      "crumb": "Hoteluri de tip retreat",
+      "h1": "Hoteluri de tip retreat în Cipru: patru locuri pentru odihnă și refacere",
+      "seoTitle": "Hoteluri retreat în Cipru: 4 hoteluri wellness comparate",
+      "desc": "Patru hoteluri de tip retreat în Cipru: Secret Forest, Aelia, Casale Panayiotis și Minthis. Apa din spa, programe, masă, copii și vizite de o zi.",
+      "kicker": "Izvoare sulfuroase, spa și yoga, de la o vale împădurită la un deal cu teren de golf",
+      "lead": "Cipru are multe hoteluri cu spa la mare, dar puține locuri făcute pentru odihna în sine: liniște, natură, un spa și, în fiecare zi, ceva pentru trup și minte. Acestea patru sunt cele mai cunoscute. Două sunt așezate pe izvoare vechi cu apă tămăduitoare, unul este un hotel eco mic lângă capitală, iar altul un complex mare pe dealurile de deasupra orașului Paphos. Diferă mult la preț, mâncare și oaspeții pe care îi primesc, așa că le punem unul lângă altul.",
+      "facts": [
+        {
+          "k": "La un izvor sulfuros",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Pensiune completă",
+          "v": "Doar Secret Forest"
+        },
+        {
+          "k": "Doar pentru adulți",
+          "v": "Secret Forest, de la 16 ani"
+        },
+        {
+          "k": "Fără cazare",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Cel mai aproape de un oraș",
+          "v": "Aelia, la 25 de minute de Nicosia"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ce face dintr-un hotel un retreat",
+          "p": [
+            "Considerăm un hotel retreat atunci când odihna este scopul șederii, nu un adaos la plajă: un loc liniștit, departe de stațiuni, un spa adevărat și un program de yoga, plimbări, tratamente sau discuții. În Cipru asta înseamnă de obicei munții. Două dintre cele patru folosesc apă din izvoare în care oamenii se scaldă de secole: izvoarele sulfuroase din Miliou și din Kalopanayiotis."
+          ]
+        },
+        {
+          "h": "Program sau ritmul tău",
+          "p": [
+            "Secret Forest este singurul cu un program zilnic fix inclus în preț, de la yoga de dimineață la discuțiile de seară, și cu toate mesele. La Aelia alegi un program gata făcut, de două nopți sau de jumătate de zi. Casale Panayiotis și Minthis sunt hoteluri cu spa mare, unde îți stabilești singur ritmul și rezervi tratamente și cursuri pe parcurs."
+          ]
+        }
+      ],
+      "itemsH": "Patru hoteluri de tip retreat",
+      "itemsP": "De la vest la est.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, între Paphos și Polis. Pensiune completă, adulți de la 16 ani",
+          "p": [
+            "Un retreat pe locul vechii mănăstiri Agioi Anargyroi, într-o vale împădurită sub sat. Trei piscine interioare calde cu apă sulfuroasă, yoga, plimbări și discuții în fiecare zi, mâncare cușer cu lactate, iar vinul și băuturile sunt incluse. Cei mai mulți oaspeți vin cu avionul din Israel, iar o mare parte din program este în ebraică.",
+            "Nu se vând vizite de o zi. Google arăta circa 500 € pe noapte pentru 30–31 decembrie 2026."
+          ],
+          "chips": [
+            "Piscine sulfuroase",
+            "Pensiune completă",
+            "Adulți 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, la 10 minute deasupra orașului Paphos. Apartamente și vile, cazare cu mic-dejun",
+          "p": [
+            "Un complex de golf pe vârful unui deal, într-o zonă Natura 2000. Spa-ul cultivă oregano, salvie, mușețel și mentă în propria grădină pentru tratamente și are o piscină interioară încălzită de 25 m, saune, un pavilion de yoga și un studio de Pilates. Spa-ul primește oaspeți de la 16 ani.",
+            "Vizitatorii pot cumpăra un abonament de o zi la spa."
+          ],
+          "chips": [
+            "Grădină de plante",
+            "Piscină interioară",
+            "Abonament spa de o zi"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, valea Marathasa, Troodos. 41 de camere în șapte case de sat",
+          "p": [
+            "Un hotel în casele restaurate ale unui sat de munte cunoscut pentru izvoarele sale sulfuroase. Myrianthousa Spa are băi cu apă din izvorul satului, o piscină de hidroterapie, o cameră cu nămol și o zonă termală cu o cabină de zăpadă și organizează zile de yoga.",
+            "Spa-ul este deschis vizitatorilor care rezervă online. Copiii îl pot folosi de la 12 ani, însoțiți de un adult."
+          ],
+          "chips": [
+            "Izvor sulfuros",
+            "Munte",
+            "Spa pentru vizitatori"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, la 25 de minute de Nicosia. 14 apartamente, cazare cu mic-dejun",
+          "p": [
+            "Un hotel eco mic, din lemn și piatră, printre câmpuri, care funcționează cu energie solară. Cocoon Spa folosește uleiuri Aromatherapy Associates, iar hotelul vinde programe antistres de două nopți, pentru cupluri sau prieteni, cu yoga, meditație, ciclism și plimbări călare.",
+            "Programul de jumătate de zi nu cere cazare. Google arăta circa 85–110 € pe noapte pentru începutul lui ianuarie 2027."
+          ],
+          "chips": [
+            "Hotel eco",
+            "Programe",
+            "Jumătate de zi"
+          ]
+        }
+      },
+      "table": {
+        "h": "Cele patru, unul lângă altul",
+        "note": "Atât cât am putut confirma până la sfârșitul lui decembrie 2026. Prețurile se schimbă zilnic; întreabă hotelul.",
+        "cols": [
+          "Hotel",
+          "Apa din spa",
+          "Masă",
+          "Copii",
+          "Fără cazare"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Izvor sulfuros",
+            "Pensiune completă, cu băuturi",
+            "Nu, de la 16 ani",
+            "Nu"
+          ],
+          "minthis": [
+            "Piscină interioară încălzită",
+            "Cazare cu mic-dejun",
+            "Da; spa de la 16 ani",
+            "Abonament spa de o zi"
+          ],
+          "casale-panayiotis": [
+            "Izvor sulfuros",
+            "Cazare cu mic-dejun",
+            "Da; spa de la 12 ani",
+            "Spa cu rezervare"
+          ],
+          "aelia": [
+            "Doar tratamente",
+            "Cazare cu mic-dejun",
+            "Da",
+            "Program de jumătate de zi"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Înainte să rezervi",
+          "p": [
+            "Întreabă ce intră în preț: la Secret Forest aproape totul, la celelalte trei plătești separat tratamentele și mesele, în afară de micul-dejun. Băile sulfuroase nu sunt pentru oricine: persoanele cu probleme de inimă, tensiune mare sau femeile însărcinate ar trebui să întrebe întâi un medic, iar spa-urile cer oaspeților să completeze un formular medical. Iarna este frig la munte, așa că verifică dacă piscinele pe care le vrei sunt încălzite și deschise."
+          ]
+        },
+        {
+          "h": "Alte hoteluri cu spa mare",
+          "p": [
+            "Dacă vrei mai degrabă un spa decât un retreat, secțiunea noastră despre spa enumeră spa-urile de hotel care primesc vizitatori, cu prețuri pentru o zi."
+          ]
+        }
+      ],
+      "photosText": "Video-ul Secret Forest cu pădurea, camerele și piscina.",
+      "posts": {
+        "C3LDmZaNOLG": "Pădurea, camerele și piscina văzute de sus, de @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Care hoteluri de tip retreat din Cipru au izvoare sulfuroase?",
+          "a": "Secret Forest la Miliou, lângă Polis, și Casale Panayiotis la Kalopanayiotis, în munții Troodos. Ambele sate au izvoare tămăduitoare de secole."
+        },
+        {
+          "q": "Ce hotel de tip retreat din Cipru pot vizita pentru o zi?",
+          "a": "Aelia vinde un program de jumătate de zi, Minthis un abonament spa de o zi, iar Myrianthousa Spa de la Casale Panayiotis primește vizitatori cu rezervare. Secret Forest nu vinde vizite de o zi."
+        },
+        {
+          "q": "Care este doar pentru adulți?",
+          "a": "Secret Forest primește oaspeți de la 16 ani. Celelalte trei primesc copii, deși spa-urile de la Minthis și Casale Panayiotis au limite de vârstă."
+        },
+        {
+          "q": "Care are all inclusive?",
+          "a": "Doar Secret Forest: toate mesele, vinul și băuturile, cursurile și plimbările sunt incluse în preț. Celelalte trei oferă cazare cu mic-dejun."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Bazinele sulfuroase interioare ale spa-ului.",
+        "aelia-spa": "O cameră de tratament din Cocoon Spa."
+      }
+    },
+    "fr": {
+      "crumb": "Hôtels de ressourcement",
+      "h1": "Hôtels de ressourcement à Chypre : quatre adresses pour se reposer et récupérer",
+      "seoTitle": "Hôtels de ressourcement à Chypre : 4 adresses comparées",
+      "desc": "Quatre hôtels de ressourcement à Chypre : Secret Forest, Aelia, Casale Panayiotis et Minthis. Eau du spa, programmes, formule, enfants, visites à la journée.",
+      "kicker": "Sources sulfureuses, spas et yoga, d'une vallée boisée à une colline de golf",
+      "lead": "Chypre compte beaucoup d'hôtels avec spa en bord de mer, mais peu d'endroits pensés pour le repos lui-même : le calme, la nature, un spa et chaque jour quelque chose pour le corps et l'esprit. Ces quatre-là sont les plus connus. Deux se trouvent sur d'anciennes sources thérapeutiques, l'un est un petit hôtel écologique près de la capitale, et le dernier un grand complexe sur les collines au-dessus de Paphos. Ils diffèrent beaucoup par le prix, la cuisine et les clients qu'ils accueillent, alors nous les comparons.",
+      "facts": [
+        {
+          "k": "Sur une source sulfureuse",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Pension complète",
+          "v": "Secret Forest uniquement"
+        },
+        {
+          "k": "Adultes uniquement",
+          "v": "Secret Forest, dès 16 ans"
+        },
+        {
+          "k": "Sans chambre",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Le plus proche d'une ville",
+          "v": "Aelia, à 25 minutes de Nicosie"
+        }
+      ],
+      "body": [
+        {
+          "h": "Ce qui fait un hôtel de ressourcement",
+          "p": [
+            "Nous comptons un hôtel comme une retraite quand le repos est le but du séjour, et non un complément à la plage : un cadre calme loin des stations balnéaires, un vrai spa et un programme de yoga, de marches, de soins ou de conférences. À Chypre, cela veut le plus souvent dire la montagne. Deux des quatre utilisent l'eau de sources où l'on se baigne depuis des siècles : les sources sulfureuses de Miliou et de Kalopanayiotis."
+          ]
+        },
+        {
+          "h": "Programme ou à votre rythme",
+          "p": [
+            "Secret Forest est le seul à inclure dans le prix un programme quotidien fixe, du yoga du matin aux conférences du soir, avec tous les repas. À Aelia, on choisit un programme tout prêt de deux nuits ou d'une demi-journée. Casale Panayiotis et Minthis sont des hôtels avec un grand spa où l'on va à son rythme, en réservant soins et cours au fur et à mesure."
+          ]
+        }
+      ],
+      "itemsH": "Quatre hôtels de ressourcement",
+      "itemsP": "D'ouest en est.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, entre Paphos et Polis. Pension complète, adultes dès 16 ans",
+          "p": [
+            "Une retraite sur le site de l'ancien monastère d'Agioi Anargyroi, dans une vallée boisée en contrebas du village. Trois piscines intérieures chaudes d'eau sulfureuse, yoga, marches et conférences tous les jours, cuisine casher lactée, vin et boissons compris. La plupart des clients viennent d'Israël et une grande partie du programme est en hébreu.",
+            "Pas de formule à la journée. Google affichait environ 500 € la nuit pour les 30 et 31 décembre 2026."
+          ],
+          "chips": [
+            "Piscines sulfureuses",
+            "Pension complète",
+            "Adultes 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, à 10 minutes au-dessus de Paphos. Suites et villas, chambre et petit-déjeuner",
+          "p": [
+            "Un complexe de golf au sommet d'une colline, dans une zone Natura 2000. Le spa cultive origan, sauge, camomille et menthe dans son propre jardin d'herbes pour ses soins, et dispose d'une piscine intérieure chauffée de 25 m, de saunas, d'un pavillon de yoga et d'un studio de Pilates. Le spa accueille les clients dès 16 ans.",
+            "Les visiteurs peuvent acheter une entrée au spa à la journée."
+          ],
+          "chips": [
+            "Jardin d'herbes",
+            "Piscine intérieure",
+            "Spa à la journée"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, vallée de Marathasa, Troodos. 41 chambres dans sept maisons de village",
+          "p": [
+            "Un hôtel installé dans les maisons restaurées d'un village de montagne réputé pour ses sources sulfureuses. Le Myrianthousa Spa propose des bains avec l'eau de la source du village, un bassin d'hydrothérapie, une salle de boue et un espace thermal avec une cabine à neige, et organise des journées de yoga.",
+            "Le spa est ouvert aux visiteurs qui réservent en ligne. Les enfants peuvent y aller dès 12 ans, accompagnés d'un adulte."
+          ],
+          "chips": [
+            "Source sulfureuse",
+            "Montagne",
+            "Spa ouvert aux visiteurs"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, à 25 minutes de Nicosie. 14 suites, chambre et petit-déjeuner",
+          "p": [
+            "Un petit hôtel écologique en bois et en pierre au milieu des champs, qui fonctionne à l'énergie solaire. Le Cocoon Spa utilise les huiles d'Aromatherapy Associates, et l'hôtel vend des programmes antistress de deux nuits, en couple ou entre amis, avec yoga, méditation, vélo et balades à cheval.",
+            "Le programme d'une demi-journée ne demande pas de chambre. Google affichait environ 85–110 € la nuit pour début janvier 2027."
+          ],
+          "chips": [
+            "Hôtel écologique",
+            "Programmes",
+            "Demi-journée"
+          ]
+        }
+      },
+      "table": {
+        "h": "Les quatre côte à côte",
+        "note": "Selon ce que nous avons pu confirmer fin décembre 2026. Les prix changent tous les jours ; renseignez-vous auprès de l'hôtel.",
+        "cols": [
+          "Hôtel",
+          "Eau du spa",
+          "Formule",
+          "Enfants",
+          "Sans chambre"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Source sulfureuse",
+            "Pension complète, boissons comprises",
+            "Non, dès 16 ans",
+            "Non"
+          ],
+          "minthis": [
+            "Piscine intérieure chauffée",
+            "Chambre et petit-déjeuner",
+            "Oui ; spa dès 16 ans",
+            "Spa à la journée"
+          ],
+          "casale-panayiotis": [
+            "Source sulfureuse",
+            "Chambre et petit-déjeuner",
+            "Oui ; spa dès 12 ans",
+            "Spa sur réservation"
+          ],
+          "aelia": [
+            "Soins uniquement",
+            "Chambre et petit-déjeuner",
+            "Oui",
+            "Programme d'une demi-journée"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Avant de réserver",
+          "p": [
+            "Demandez ce qui est compris dans le prix : à Secret Forest presque tout, dans les trois autres les soins et les repas autres que le petit-déjeuner se paient à part. Les bains sulfureux ne conviennent pas à tout le monde : les personnes cardiaques, hypertendues ou enceintes doivent d'abord demander l'avis d'un médecin, et les spas font remplir un questionnaire de santé. En hiver, il fait froid en montagne : vérifiez que les piscines qui vous intéressent sont chauffées et ouvertes."
+          ]
+        },
+        {
+          "h": "Autres hôtels avec un grand spa",
+          "p": [
+            "Si vous cherchez un spa plus qu'une retraite, notre rubrique spa présente les spas d'hôtel ouverts aux visiteurs, avec les prix à la journée."
+          ]
+        }
+      ],
+      "photosText": "La vidéo de Secret Forest sur la forêt, les chambres et la piscine.",
+      "posts": {
+        "C3LDmZaNOLG": "La forêt, les chambres et la piscine vues d'en haut, par @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Quels hôtels de ressourcement à Chypre ont des sources sulfureuses ?",
+          "a": "Secret Forest à Miliou, près de Polis, et Casale Panayiotis à Kalopanayiotis, dans le massif du Troodos. Les deux villages ont des sources thérapeutiques depuis des siècles."
+        },
+        {
+          "q": "Quel hôtel de ressourcement à Chypre peut-on visiter à la journée ?",
+          "a": "Aelia vend une demi-journée, Minthis une entrée au spa à la journée, et le Myrianthousa Spa du Casale Panayiotis accueille les visiteurs sur réservation. Secret Forest ne vend pas de visites à la journée."
+        },
+        {
+          "q": "Lequel est réservé aux adultes ?",
+          "a": "Secret Forest accueille les clients dès 16 ans. Les trois autres acceptent les enfants, mais les spas de Minthis et du Casale Panayiotis ont des limites d'âge."
+        },
+        {
+          "q": "Lequel est en formule tout compris ?",
+          "a": "Seul Secret Forest : tous les repas, le vin et les boissons, les cours et les marches sont compris dans le prix. Les trois autres sont en chambre et petit-déjeuner."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "Les bassins sulfureux couverts du spa.",
+        "aelia-spa": "Une cabine de soins du Cocoon Spa."
+      }
+    },
+    "hu": {
+      "crumb": "Retreathotelek",
+      "h1": "Retreathotelek Cipruson: négy hely a pihenéshez és a feltöltődéshez",
+      "seoTitle": "Retreathotelek Cipruson: 4 wellnesshotel összevetve",
+      "desc": "Négy retreathotel Cipruson: Secret Forest, Aelia, Casale Panayiotis és Minthis. Spavíz, programok, ellátás, gyerekek és egynapos látogatás.",
+      "kicker": "Kénes források, spák és jóga, egy erdős völgytől egy golfdombig",
+      "lead": "Cipruson sok tengerparti spahotel van, de kevés olyan hely, amely magáért a pihenésért épült: csend, természet, spa, és minden nap valami a testnek és a léleknek. Ez a négy a legismertebb. Kettő régi gyógyforrásokra épült, egy kis ökohotel a főváros közelében, egy pedig nagy üdülőkomplexum a Paphos fölötti dombokon. Árban, ételben és abban, hogy kiket fogadnak, sokban különböznek, ezért egymás mellé tesszük őket.",
+      "facts": [
+        {
+          "k": "Kénes forrásnál",
+          "v": "Secret Forest, Casale Panayiotis"
+        },
+        {
+          "k": "Teljes ellátás",
+          "v": "Csak a Secret Forest"
+        },
+        {
+          "k": "Csak felnőtteknek",
+          "v": "Secret Forest, 16 éves kortól"
+        },
+        {
+          "k": "Szoba nélkül",
+          "v": "Aelia, Casale Panayiotis, Minthis"
+        },
+        {
+          "k": "Legközelebb egy városhoz",
+          "v": "Aelia, 25 percre Nicosiától"
+        }
+      ],
+      "body": [
+        {
+          "h": "Mitől retreathotel egy hotel",
+          "p": [
+            "Akkor tekintünk egy hotelt retreatnek, ha a pihenés a tartózkodás célja, nem a strand kiegészítője: csendes környezet az üdülőhelyektől távol, valódi spa, és jógából, sétákból, kezelésekből vagy előadásokból álló program. Cipruson ez többnyire a hegyeket jelenti. A négyből kettő olyan források vizét használja, amelyekben évszázadok óta fürdenek az emberek: Miliou és Kalopanayiotis kénes forrásaiét."
+          ]
+        },
+        {
+          "h": "Program vagy saját tempó",
+          "p": [
+            "Egyedül a Secret Forest árában van benne kötött napi program, a reggeli jógától az esti előadásokig, minden étkezéssel együtt. Az Aeliában kész programot választhatsz két éjszakára vagy fél napra. A Casale Panayiotis és a Minthis nagy spával rendelkező hotel, ahol magad szabod meg a tempót, és menet közben foglalsz kezeléseket és órákat."
+          ]
+        }
+      ],
+      "itemsH": "Négy retreathotel",
+      "itemsP": "Nyugatról keletre.",
+      "items": {
+        "secret-forest": {
+          "k": "Miliou, Paphos és Polis között. Teljes ellátás, felnőttek 16 éves kortól",
+          "p": [
+            "Retreat az egykori Agioi Anargyroi kolostor helyén, egy erdős völgyben a falu alatt. Három meleg, fedett kénes medence, minden nap jóga, séták és előadások, kóser tejes konyha, a bor és az italok benne vannak az árban. A vendégek többsége Izraelből érkezik, és a program nagy része héberül zajlik.",
+            "Napi belépőt nem árulnak. A Google kb. 500 €-t mutatott éjszakánként 2026. december 30–31-re."
+          ],
+          "chips": [
+            "Kénes medencék",
+            "Teljes ellátás",
+            "Felnőttek 16+"
+          ]
+        },
+        "minthis": {
+          "k": "Tsada, 10 percre Paphos fölött. Lakosztályok és villák, szállás reggelivel",
+          "p": [
+            "Golfüdülő egy dombtetőn, Natura 2000 területen. A spa saját fűszerkertjében termeszt oregánót, zsályát, kamillát és mentát a kezelésekhez, és van egy fűtött, 25 méteres fedett medencéje, szaunái, jógapavilonja és pilatesstúdiója. A spa 16 éves kortól fogad vendégeket.",
+            "Külső látogatók napijegyet vehetnek a spába."
+          ],
+          "chips": [
+            "Fűszerkert",
+            "Fedett medence",
+            "Spa napijegy"
+          ]
+        },
+        "casale-panayiotis": {
+          "k": "Kalopanayiotis, Marathasa-völgy, Troodos. 41 szoba hét falusi házban",
+          "p": [
+            "Hotel egy kénes forrásairól híres hegyi falu felújított házaiban. A Myrianthousa Spában a falu forrásának vizével töltött fürdők, hidroterápiás medence, iszapkamra és hókabinos termálrészleg várja a vendégeket, és jóganapokat is tartanak.",
+            "A spa nyitva áll az online foglaló látogatók előtt. Gyerekek 12 éves kortól, felnőtt kíséretében használhatják."
+          ],
+          "chips": [
+            "Kénes forrás",
+            "Hegyek",
+            "Spa látogatóknak"
+          ]
+        },
+        "aelia": {
+          "k": "Analiontas, 25 percre Nicosiától. 14 lakosztály, szállás reggelivel",
+          "p": [
+            "Kis ökohotel fából és kőből a földek között, napenergiával működik. A Cocoon Spa Aromatherapy Associates olajokat használ, a hotel pedig kétéjszakás stresszoldó programokat árul pároknak vagy barátoknak, jógával, meditációval, kerékpározással és lovaglással.",
+            "A félnapos programhoz nem kell szoba. A Google kb. 85–110 €-t mutatott éjszakánként 2027. január elejére."
+          ],
+          "chips": [
+            "Ökohotel",
+            "Programok",
+            "Fél nap"
+          ]
+        }
+      },
+      "table": {
+        "h": "A négy hotel egymás mellett",
+        "note": "Amennyire 2026. december végéig meg tudtuk erősíteni. Az árak naponta változnak, érdeklődj a hotelnél.",
+        "cols": [
+          "Hotel",
+          "Spavíz",
+          "Ellátás",
+          "Gyerekek",
+          "Szoba nélkül"
+        ],
+        "rows": {
+          "secret-forest": [
+            "Kénes forrás",
+            "Teljes ellátás, italokkal",
+            "Nem, 16 éves kortól",
+            "Nem"
+          ],
+          "minthis": [
+            "Fűtött fedett medence",
+            "Szállás reggelivel",
+            "Igen; spa 16 éves kortól",
+            "Spa napijegy"
+          ],
+          "casale-panayiotis": [
+            "Kénes forrás",
+            "Szállás reggelivel",
+            "Igen; spa 12 éves kortól",
+            "Spa foglalással"
+          ],
+          "aelia": [
+            "Csak kezelések",
+            "Szállás reggelivel",
+            "Igen",
+            "Félnapos program"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Foglalás előtt",
+          "p": [
+            "Kérdezd meg, mi van benne az árban: a Secret Forestben szinte minden, a másik háromban a kezelésekért és a reggelin kívüli étkezésekért külön kell fizetni. A kénes fürdő nem mindenkinek való: szívbetegek, magas vérnyomásúak és várandósok előbb kérdezzenek meg egy orvost, a spák pedig egészségügyi kérdőívet töltetnek ki a vendégekkel. Télen hideg van a hegyekben, ezért nézd meg, hogy a kiszemelt medencék fűtöttek-e és nyitva vannak-e."
+          ]
+        },
+        {
+          "h": "Más hotelek nagy spával",
+          "p": [
+            "Ha inkább spát keresel, mint retreatet, a spa rovatunkban megtalálod a külső látogatókat is fogadó hotelspákat, napi árakkal."
+          ]
+        }
+      ],
+      "photosText": "A Secret Forest saját videója az erdőről, a szobákról és a medencéről.",
+      "posts": {
+        "C3LDmZaNOLG": "Az erdő, a szobák és a medence felülről, @secretfo.rest"
+      },
+      "faq": [
+        {
+          "q": "Mely ciprusi retreathotelekben van kénes forrás?",
+          "a": "A Secret Forestben, Miliouban, Polis közelében, és a Casale Panayiotisban, Kalopanayiotisban, a Troodos-hegységben. Mindkét faluban évszázadok óta vannak gyógyforrások."
+        },
+        {
+          "q": "Melyik ciprusi retreathotelbe lehet egy napra ellátogatni?",
+          "a": "Az Aelia félnapos programot árul, a Minthis spa napijegyet, a Casale Panayiotis Myrianthousa Spája pedig foglalással fogad látogatókat. A Secret Forest nem árul napi belépőt."
+        },
+        {
+          "q": "Melyik csak felnőtteknek szól?",
+          "a": "A Secret Forest 16 éves kortól fogad vendégeket. A másik három gyerekeket is fogad, bár a Minthis és a Casale Panayiotis spájában korhatár van."
+        },
+        {
+          "q": "Melyik all inclusive?",
+          "a": "Csak a Secret Forest: minden étkezés, a bor és az italok, az órák és a séták benne vannak az árban. A másik három szállást reggelivel kínál."
+        }
+      ],
+      "figs": {
+        "secret-forest-pools": "A spa fedett kénes medencéi.",
+        "aelia-spa": "Kezelőszoba a Cocoon Spában."
+      }
+    }
+  }
+}

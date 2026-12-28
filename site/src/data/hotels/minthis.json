@@ -20,6 +20,20 @@
   "lng": 32.499,
   "postcode": "8540",
   "phone": "+357 26 842299",
+  "more": [
+    {
+      "kind": "golf",
+      "path": "minthis-golf-club"
+    },
+    {
+      "kind": "food",
+      "path": "paphos/amaracus-minthis"
+    },
+    {
+      "kind": "roof",
+      "path": "bar-m-minthis"
+    }
+  ],
   "sources": [
     {
       "kind": "official",
@@ -62,13 +76,17 @@
   "text": {
     "en": {
       "kicker": "Golf resort in the hills at Tsada, 10 minutes' drive from Paphos",
-      "seoTitle": "Minthis Resort, Paphos: suites, villas, golf, spa",
+      "seoTitle": "Minthis Resort, Paphos: golf, suites, villas, spa",
       "desc": "Golf resort at Tsada above Paphos: suites and villas on bed and breakfast, 18-hole course, heated indoor lap pool in the spa (16+); beach 20 minutes away.",
       "lead": "Minthis is a golf and residential resort on a hilltop at Tsada, north-east of Paphos, built around an 18-hole course. Guests stay in suites or in villas with two or three bedrooms, on bed and breakfast. It suits golfers, couples and families who want quiet hills rather than a beach hotel.",
       "facts": [
         {
           "k": "Board",
           "v": "Bed and breakfast"
+        },
+        {
+          "k": "Golf",
+          "v": "18-hole Minthis course around a 12th-century monastery, par 72, at about 550 m; driving range and a 3-hole short course"
         },
         {
           "k": "Beach",
@@ -100,6 +118,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "The resort is built around Minthis Golf Club, one of the oldest courses in Cyprus: 18 holes, par 72, 5,902 m, laid out by Donald Steel in 1994 and later rebuilt by Mackenzie & Ebert. It lies at about 550 m, so summer rounds are cooler than on the coast, and it runs past the monastery of the Holy Cross that gave the resort its name. The 15th hole has its green on an island.",
+            "The club asks for a handicap certificate, but it keeps set hours for players without one. There is a driving range with TrackMan, a three-hole short course, lessons and a beginners' clinic. From January to June 2027 the clubhouse is being rebuilt and the course is getting new irrigation and bunkers, so ask whether all 18 holes are open. Green fees, lessons and hire are on our page about the club."
+          ]
+        },
+        {
           "h": "Food and board",
           "p": [
             "There is no all-inclusive plan. Stays, including the stay-and-play golf packages, are on bed and breakfast. For lunch and dinner there are the Clubhouse and the restaurants on the Plateia square."
@@ -125,6 +150,10 @@
           "a": "No. Stays are on bed and breakfast, and other meals are at the Clubhouse and the Plateia restaurants."
         },
         {
+          "q": "Can I play golf at Minthis without a handicap?",
+          "a": "The club asks for a handicap certificate, but it has set hours for players without one, a three-hole short course and a beginners' clinic that ends with a certificate of competence."
+        },
+        {
           "q": "Does Minthis have a beach?",
           "a": "No. It is inland, in the hills at Tsada; the nearest beach is about 20 minutes' drive."
         },
@@ -140,13 +169,17 @@
     },
     "ru": {
       "kicker": "Гольф-курорт на холмах в Цаде, в 10 минутах езды от Пафоса",
-      "seoTitle": "Minthis Resort, Пафос: люксы, виллы, гольф, спа",
+      "seoTitle": "Minthis Resort, Пафос: гольф, люксы, виллы, спа",
       "desc": "Гольф-курорт в Цаде над Пафосом: люксы и виллы с завтраком, поле на 18 лунок, крытый подогреваемый бассейн в спа (16+); пляж в 20 минутах.",
       "lead": "Minthis — гольф- и жилой курорт на вершине холма в Цаде, к северо-востоку от Пафоса, построенный вокруг поля на 18 лунок. Гости живут в люксах или на виллах с двумя или тремя спальнями, с завтраком. Подходит гольфистам, парам и семьям, которым тихие холмы нужнее пляжного отеля.",
       "facts": [
         {
           "k": "Питание",
           "v": "Завтрак"
+        },
+        {
+          "k": "Гольф",
+          "v": "18-луночное поле Minthis вокруг монастыря XII века, пар 72, на высоте около 550 м; драйвинг-рейндж и короткое поле на 3 лунки"
         },
         {
           "k": "Пляж",
@@ -178,6 +211,13 @@
           ]
         },
         {
+          "h": "Гольф",
+          "p": [
+            "Курорт построен вокруг Minthis Golf Club, одного из старейших полей Кипра: 18 лунок, пар 72, 5902 м; поле спроектировал Donald Steel в 1994 году, позже его перестроила Mackenzie & Ebert. Оно лежит на высоте около 550 м, поэтому летом играть здесь прохладнее, чем на побережье, и проходит мимо монастыря Святого Креста, который дал курорту название. Грин 15-й лунки находится на острове.",
+            "Клуб просит сертификат гандикапа, но для игроков без него есть отведённые часы. Есть драйвинг-рейндж с TrackMan, короткое поле на три лунки, уроки и курс для начинающих. С января по июнь 2027 года перестраивают клубный дом, а на поле обновляют полив и бункеры, поэтому уточняйте, открыты ли все 18 лунок. Грин-фи, уроки и прокат — на нашей странице о клубе."
+          ]
+        },
+        {
           "h": "Еда и питание",
           "p": [
             "Плана «всё включено» нет. Проживание, включая гольф-пакеты с проживанием, — с завтраком. Обедают и ужинают в Clubhouse и ресторанах на площади Plateia."
@@ -203,6 +243,10 @@
           "a": "Нет. Проживание с завтраком, в остальное время едят в Clubhouse и ресторанах на Plateia."
         },
         {
+          "q": "Можно ли играть в гольф в Minthis без гандикапа?",
+          "a": "Клуб просит сертификат гандикапа, но для игроков без него есть отведённые часы, короткое поле на три лунки и курс для начинающих, после которого выдают сертификат о квалификации."
+        },
+        {
           "q": "Есть ли у Minthis пляж?",
           "a": "Нет. Он вдали от моря, на холмах в Цаде; до ближайшего пляжа около 20 минут на машине."
         },
@@ -218,13 +262,17 @@
     },
     "el": {
       "kicker": "Θέρετρο γκολφ στους λόφους της Τσάδας, 10 λεπτά με αυτοκίνητο από την Πάφο",
-      "seoTitle": "Minthis Resort, Πάφος: σουίτες, βίλες, γκολφ, spa",
+      "seoTitle": "Minthis Resort, Πάφος: γκολφ, σουίτες, βίλες, spa",
       "desc": "Θέρετρο γκολφ στην Τσάδα πάνω από την Πάφο: σουίτες και βίλες με πρωινό, γήπεδο 18 οπών, θερμαινόμενη εσωτερική πισίνα στο spa (16+), παραλία 20 λεπτά.",
       "lead": "Το Minthis είναι θέρετρο γκολφ και κατοικιών σε λοφοκορφή στην Τσάδα, βορειοανατολικά της Πάφου, χτισμένο γύρω από γήπεδο 18 οπών. Οι ένοικοι μένουν σε σουίτες ή σε βίλες με δύο ή τρία υπνοδωμάτια, με πρωινό. Ταιριάζει σε παίκτες του γκολφ, ζευγάρια και οικογένειες που θέλουν ήσυχους λόφους αντί για παραλιακό ξενοδοχείο.",
       "facts": [
         {
           "k": "Διατροφή",
           "v": "Διαμονή με πρωινό"
+        },
+        {
+          "k": "Γκολφ",
+          "v": "Γήπεδο Minthis 18 οπών γύρω από μοναστήρι του 12ου αιώνα, par 72, σε υψόμετρο περίπου 550 μ.· driving range και κοντό γήπεδο 3 οπών"
         },
         {
           "k": "Παραλία",
@@ -256,6 +304,13 @@
           ]
         },
         {
+          "h": "Γκολφ",
+          "p": [
+            "Το θέρετρο είναι χτισμένο γύρω από το Minthis Golf Club, ένα από τα παλαιότερα γήπεδα της Κύπρου: 18 οπές, par 72, 5.902 μ., σχεδιασμένο από τον Donald Steel το 1994 και αργότερα ανακατασκευασμένο από τη Mackenzie & Ebert. Βρίσκεται σε υψόμετρο περίπου 550 μ., οπότε οι καλοκαιρινοί γύροι είναι πιο δροσεροί απ' ό,τι στην ακτή, και περνά δίπλα από το μοναστήρι του Τιμίου Σταυρού, που έδωσε στο θέρετρο το όνομά του. Το green της 15ης οπής είναι πάνω σε νησίδα.",
+            "Ο όμιλος ζητά πιστοποιητικό handicap, αλλά έχει καθορισμένες ώρες για παίκτες χωρίς αυτό. Υπάρχουν driving range με TrackMan, κοντό γήπεδο τριών οπών, μαθήματα και σεμινάριο για αρχάριους. Από τον Ιανουάριο ως τον Ιούνιο του 2027 το clubhouse ανακατασκευάζεται και το γήπεδο αποκτά νέα άρδευση και bunkers, γι' αυτό ρωτήστε αν είναι ανοιχτές και οι 18 οπές. Green fees, μαθήματα και ενοικιάσεις θα βρείτε στη σελίδα μας για τον όμιλο."
+          ]
+        },
+        {
           "h": "Φαγητό και διατροφή",
           "p": [
             "Δεν υπάρχει πρόγραμμα all inclusive. Οι διαμονές, και τα πακέτα γκολφ stay-and-play, είναι με πρωινό. Για μεσημεριανό και δείπνο υπάρχουν το Clubhouse και τα εστιατόρια στην πλατεία Plateia."
@@ -281,6 +336,10 @@
           "a": "Όχι. Οι διαμονές είναι με πρωινό, και τα υπόλοιπα γεύματα γίνονται στο Clubhouse και στα εστιατόρια της Plateia."
         },
         {
+          "q": "Μπορώ να παίξω γκολφ στο Minthis χωρίς handicap;",
+          "a": "Ο όμιλος ζητά πιστοποιητικό handicap, αλλά έχει καθορισμένες ώρες για παίκτες χωρίς αυτό, κοντό γήπεδο τριών οπών και σεμινάριο για αρχάριους που καταλήγει σε πιστοποιητικό επάρκειας."
+        },
+        {
           "q": "Έχει παραλία το Minthis;",
           "a": "Όχι. Βρίσκεται στην ενδοχώρα, στους λόφους της Τσάδας· η πλησιέστερη παραλία απέχει περίπου 20 λεπτά με αυτοκίνητο."
         },
@@ -296,13 +355,17 @@
     },
     "de": {
       "kicker": "Golfresort in den Hügeln bei Tsada, 10 Autominuten von Paphos",
-      "seoTitle": "Minthis Resort, Paphos: Suiten, Villen, Golf, Spa",
+      "seoTitle": "Minthis Resort, Paphos: Golf, Suiten, Villen, Spa",
       "desc": "Golfresort in Tsada über Paphos: Suiten und Villen mit Frühstück, 18-Loch-Platz, beheiztes Sportbecken im Spa (ab 16); Strand 20 Minuten entfernt.",
       "lead": "Minthis ist ein Golf- und Wohnresort auf einer Hügelkuppe in Tsada, nordöstlich von Paphos, rund um einen 18-Loch-Platz angelegt. Die Gäste wohnen in Suiten oder in Villen mit zwei oder drei Schlafzimmern, mit Frühstück. Es passt für Golfer, Paare und Familien, die lieber ruhige Hügel als ein Strandhotel möchten.",
       "facts": [
         {
           "k": "Verpflegung",
           "v": "Übernachtung mit Frühstück"
+        },
+        {
+          "k": "Golf",
+          "v": "18-Loch-Platz Minthis rund um ein Kloster aus dem 12. Jahrhundert, Par 72, auf etwa 550 m; Driving Range und 3-Loch-Kurzplatz"
         },
         {
           "k": "Strand",
@@ -334,6 +397,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "Das Resort ist um den Minthis Golf Club angelegt, einen der ältesten Plätze Zyperns: 18 Löcher, Par 72, 5.902 m, 1994 von Donald Steel entworfen und später von Mackenzie & Ebert umgebaut. Er liegt auf etwa 550 m, Sommerrunden sind daher kühler als an der Küste, und er führt am Heilig-Kreuz-Kloster vorbei, das dem Resort seinen Namen gab. Das Grün des 15. Lochs liegt auf einer Insel.",
+            "Der Club verlangt einen Handicap-Nachweis, hat aber feste Zeiten für Spieler ohne. Es gibt eine Driving Range mit TrackMan, einen Kurzplatz mit drei Löchern, Unterricht und einen Anfängerkurs. Von Januar bis Juni 2027 wird das Clubhaus umgebaut, und der Platz bekommt eine neue Bewässerung und neue Bunker; fragen Sie daher, ob alle 18 Löcher offen sind. Greenfees, Unterricht und Leihausrüstung stehen auf unserer Seite zum Club."
+          ]
+        },
+        {
           "h": "Essen und Verpflegung",
           "p": [
             "All inclusive gibt es nicht. Alle Aufenthalte, auch die Golfpakete Stay-and-Play, sind mit Frühstück. Für Mittag- und Abendessen gibt es das Clubhouse und die Restaurants am Plateia-Platz."
@@ -359,6 +429,10 @@
           "a": "Nein. Die Aufenthalte sind mit Frühstück, die übrigen Mahlzeiten gibt es im Clubhouse und in den Restaurants an der Plateia."
         },
         {
+          "q": "Kann ich im Minthis ohne Handicap Golf spielen?",
+          "a": "Der Club verlangt einen Handicap-Nachweis, hat aber feste Zeiten für Spieler ohne, einen Kurzplatz mit drei Löchern und einen Anfängerkurs, der mit einem Befähigungsnachweis endet."
+        },
+        {
           "q": "Hat das Minthis einen Strand?",
           "a": "Nein. Es liegt im Landesinneren, in den Hügeln bei Tsada; der nächste Strand ist etwa 20 Autominuten entfernt."
         },
@@ -374,13 +448,17 @@
     },
     "he": {
       "kicker": "ריזורט גולף בגבעות בצאדה, 10 דקות נסיעה מפאפוס",
-      "seoTitle": "Minthis Resort, פאפוס: סוויטות, וילות, גולף, ספא",
+      "seoTitle": "Minthis Resort, פאפוס: גולף, סוויטות, וילות, ספא",
       "desc": "ריזורט גולף בצאדה מעל פאפוס: סוויטות ווילות עם ארוחת בוקר, מגרש 18 גומות, בריכת שחייה מקורה ומחוממת בספא (מגיל 16); החוף 20 דקות.",
       "lead": "Minthis הוא ריזורט גולף ומגורים על ראש גבעה בצאדה, צפונית־מזרחית לפאפוס, שנבנה סביב מגרש של 18 גומות. האורחים שוהים בסוויטות או בווילות עם שניים או שלושה חדרי שינה, בלינה וארוחת בוקר. הוא מתאים לשחקני גולף, לזוגות ולמשפחות שרוצים גבעות שקטות ולא מלון חוף.",
       "facts": [
         {
           "k": "בסיס אירוח",
           "v": "לינה וארוחת בוקר"
+        },
+        {
+          "k": "גולף",
+          "v": "מגרש Minthis בן 18 גומות סביב מנזר מהמאה ה־12, פאר 72, בגובה של כ־550 מ'; מטווח אימונים ומגרש קצר בן 3 גומות"
         },
         {
           "k": "חוף",
@@ -412,6 +490,13 @@
           ]
         },
         {
+          "h": "גולף",
+          "p": [
+            "הריזורט בנוי סביב Minthis Golf Club, אחד המגרשים הוותיקים בקפריסין: 18 גומות, פאר 72, ‏5,902 מ', שתוכנן על ידי Donald Steel ב־1994 ונבנה מחדש מאוחר יותר על ידי Mackenzie & Ebert. הוא נמצא בגובה של כ־550 מ', ולכן סבבי הקיץ קרירים יותר מאשר בחוף, והוא עובר ליד מנזר הצלב הקדוש שנתן לריזורט את שמו. הגרין של הגומה ה־15 נמצא על אי.",
+            "המועדון מבקש אישור הנדיקאפ, אבל יש לו שעות קבועות לשחקנים בלי אישור כזה. יש מטווח אימונים עם TrackMan, מגרש קצר בן שלוש גומות, שיעורים וקורס למתחילים. מינואר עד יוני 2027 בית המועדון נבנה מחדש והמגרש מקבל מערכת השקיה ובונקרים חדשים, לכן שאלו אם כל 18 הגומות פתוחות. דמי המשחק, השיעורים וההשכרה מופיעים בעמוד שלנו על המועדון."
+          ]
+        },
+        {
           "h": "אוכל ובסיס אירוח",
           "p": [
             "אין תוכנית הכל כלול. השהות, כולל חבילות הלינה והגולף, היא בלינה וארוחת בוקר. לצהריים ולערב יש את ה־Clubhouse ואת המסעדות בכיכר Plateia."
@@ -437,6 +522,10 @@
           "a": "לא. השהות היא בלינה וארוחת בוקר, ושאר הארוחות ב־Clubhouse ובמסעדות ה־Plateia."
         },
         {
+          "q": "אפשר לשחק גולף ב־Minthis בלי הנדיקאפ?",
+          "a": "המועדון מבקש אישור הנדיקאפ, אבל יש לו שעות קבועות לשחקנים בלי אישור כזה, מגרש קצר בן שלוש גומות וקורס למתחילים שמסתיים בתעודת כשירות."
+        },
+        {
           "q": "יש ל־Minthis חוף?",
           "a": "לא. הוא בפנים הארץ, בגבעות בצאדה; החוף הקרוב נמצא כ־20 דקות נסיעה."
         },
@@ -452,13 +541,17 @@
     },
     "pl": {
       "kicker": "Resort golfowy na wzgórzach w Tsadzie, 10 minut jazdy od Pafos",
-      "seoTitle": "Minthis Resort, Pafos: apartamenty, wille, golf, spa",
+      "seoTitle": "Minthis Resort, Pafos: golf, apartamenty, wille, spa",
       "desc": "Resort golfowy w Tsadzie nad Pafos: apartamenty i wille ze śniadaniem, pole 18-dołkowe, ciepły kryty basen w spa (16+); plaża 20 minut dalej.",
       "lead": "Minthis to golfowo-mieszkalny resort na szczycie wzgórza w Tsadzie, na północny wschód od Pafos, zbudowany wokół 18-dołkowego pola. Goście mieszkają w apartamentach lub willach z dwiema albo trzema sypialniami, ze śniadaniem. Pasuje golfistom, parom i rodzinom, które wolą ciche wzgórza od hotelu plażowego.",
       "facts": [
         {
           "k": "Wyżywienie",
           "v": "Nocleg ze śniadaniem"
+        },
+        {
+          "k": "Golf",
+          "v": "18-dołkowe pole Minthis wokół klasztoru z XII wieku, par 72, na wysokości około 550 m; driving range i krótkie pole z 3 dołkami"
         },
         {
           "k": "Plaża",
@@ -490,6 +583,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "Resort zbudowano wokół Minthis Golf Club, jednego z najstarszych pól na Cyprze: 18 dołków, par 72, 5902 m, zaprojektowane przez Donalda Steela w 1994 roku i później przebudowane przez Mackenzie & Ebert. Leży na wysokości około 550 m, więc letnie rundy są chłodniejsze niż na wybrzeżu, i biegnie obok klasztoru Świętego Krzyża, od którego resort wziął nazwę. Green 15. dołka znajduje się na wyspie.",
+            "Klub wymaga certyfikatu handicapu, ale ma wyznaczone godziny dla graczy bez niego. Jest driving range z TrackMan, krótkie pole z trzema dołkami, lekcje i kurs dla początkujących. Od stycznia do czerwca 2027 roku przebudowywany jest dom klubowy, a pole dostaje nowe nawadnianie i bunkry, więc zapytaj, czy otwartych jest wszystkie 18 dołków. Green fee, lekcje i wypożyczenie sprzętu opisujemy na naszej stronie o klubie."
+          ]
+        },
+        {
           "h": "Jedzenie i wyżywienie",
           "p": [
             "Nie ma opcji all inclusive. Pobyty, w tym pakiety golfowe stay-and-play, są ze śniadaniem. Na obiad i kolację są Clubhouse oraz restauracje na placu Plateia."
@@ -515,6 +615,10 @@
           "a": "Nie. Pobyty są ze śniadaniem, a pozostałe posiłki w Clubhouse i restauracjach na Plateia."
         },
         {
+          "q": "Czy w Minthis można grać w golfa bez handicapu?",
+          "a": "Klub wymaga certyfikatu handicapu, ale ma wyznaczone godziny dla graczy bez niego, krótkie pole z trzema dołkami i kurs dla początkujących zakończony certyfikatem umiejętności."
+        },
+        {
           "q": "Czy Minthis ma plażę?",
           "a": "Nie. Leży w głębi lądu, na wzgórzach w Tsadzie; najbliższa plaża jest około 20 minut jazdy."
         },
@@ -530,13 +634,17 @@
     },
     "sv": {
       "kicker": "Golfresort i kullarna vid Tsada, 10 minuters bilresa från Pafos",
-      "seoTitle": "Minthis Resort, Pafos: sviter, villor, golf, spa",
+      "seoTitle": "Minthis Resort, Pafos: golf, sviter, villor, spa",
       "desc": "Golfresort i Tsada ovanför Pafos: sviter och villor med frukost, 18-hålsbana, uppvärmd motionspool inomhus i spaet (16+); 20 minuter till stranden.",
       "lead": "Minthis är en golf- och bostadsresort på en kulle i Tsada, nordost om Pafos, byggd kring en 18-hålsbana. Gästerna bor i sviter eller i villor med två eller tre sovrum, med frukost. Den passar golfare, par och familjer som hellre vill ha lugna kullar än ett strandhotell.",
       "facts": [
         {
           "k": "Måltider",
           "v": "Frukost ingår"
+        },
+        {
+          "k": "Golf",
+          "v": "18-hålsbanan Minthis runt ett kloster från 1100-talet, par 72, på cirka 550 m; driving range och kortbana med 3 hål"
         },
         {
           "k": "Strand",
@@ -568,6 +676,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "Resorten är byggd kring Minthis Golf Club, en av de äldsta banorna på Cypern: 18 hål, par 72, 5 902 m, anlagd av Donald Steel 1994 och senare ombyggd av Mackenzie & Ebert. Den ligger på cirka 550 m, så sommarrundorna är svalare än vid kusten, och den går förbi Heliga Korsets kloster som gav resorten dess namn. Green på hål 15 ligger på en ö.",
+            "Klubben begär handicapintyg, men har fasta tider för spelare utan. Det finns en driving range med TrackMan, en kortbana med tre hål, lektioner och en nybörjarkurs. Från januari till juni 2027 byggs klubbhuset om och banan får ny bevattning och nya bunkrar, så fråga om alla 18 hål är öppna. Greenfee, lektioner och uthyrning finns på vår sida om klubben."
+          ]
+        },
+        {
           "h": "Mat och måltider",
           "p": [
             "Det finns inget all inclusive-paket. Vistelser, även golfpaketen med boende och spel, är med frukost. För lunch och middag finns Clubhouse och restaurangerna vid torget Plateia."
@@ -593,6 +708,10 @@
           "a": "Nej. Vistelser är med frukost, och övriga måltider äts i Clubhouse och restaurangerna vid Plateia."
         },
         {
+          "q": "Kan jag spela golf på Minthis utan handicap?",
+          "a": "Klubben begär handicapintyg, men har fasta tider för spelare utan, en kortbana med tre hål och en nybörjarkurs som avslutas med ett kompetensbevis."
+        },
+        {
           "q": "Har Minthis någon strand?",
           "a": "Nej. Det ligger inåt landet, i kullarna vid Tsada; närmaste strand ligger omkring 20 minuters bilresa bort."
         },
@@ -608,13 +727,17 @@
     },
     "ro": {
       "kicker": "Resort de golf pe dealurile din Tsada, la 10 minute cu mașina de Paphos",
-      "seoTitle": "Minthis Resort, Paphos: suite, vile, golf, spa",
+      "seoTitle": "Minthis Resort, Paphos: golf, suite, vile, spa",
       "desc": "Resort de golf la Tsada, deasupra orașului Paphos: suite și vile cu mic dejun, teren cu 18 găuri, piscină interioară în spa (16+); plaja la 20 de minute.",
       "lead": "Minthis este un resort de golf și rezidențial pe un vârf de deal la Tsada, la nord-est de Paphos, construit în jurul unui teren cu 18 găuri. Oaspeții stau în suite sau în vile cu două ori trei dormitoare, cu mic dejun. Se potrivește jucătorilor de golf, cuplurilor și familiilor care vor liniștea dealurilor, nu un hotel pe plajă.",
       "facts": [
         {
           "k": "Masă",
           "v": "Mic dejun"
+        },
+        {
+          "k": "Golf",
+          "v": "Terenul Minthis cu 18 găuri în jurul unei mănăstiri din secolul al XII-lea, par 72, la circa 550 m; driving range și un teren scurt cu 3 găuri"
         },
         {
           "k": "Plajă",
@@ -646,6 +769,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "Resortul este construit în jurul Minthis Golf Club, unul dintre cele mai vechi terenuri din Cipru: 18 găuri, par 72, 5.902 m, proiectat de Donald Steel în 1994 și refăcut ulterior de Mackenzie & Ebert. Se află la circa 550 m, așa că rundele de vară sunt mai răcoroase decât pe coastă, și trece pe lângă mănăstirea Sfintei Cruci, care a dat numele resortului. Green-ul găurii 15 este pe o insulă.",
+            "Clubul cere un certificat de handicap, dar are ore stabilite pentru jucătorii care nu îl au. Există un driving range cu TrackMan, un teren scurt cu trei găuri, lecții și un curs pentru începători. Din ianuarie până în iunie 2027 clubhouse-ul este reconstruit, iar terenul primește irigații și bunkere noi, așa că întreabă dacă toate cele 18 găuri sunt deschise. Green fee-urile, lecțiile și închirierea sunt pe pagina noastră despre club."
+          ]
+        },
+        {
           "h": "Masa și regimurile",
           "p": [
             "Nu există regim all inclusive. Sejururile, inclusiv pachetele cu cazare și golf, sunt cu mic dejun. Pentru prânz și cină există Clubhouse și restaurantele din piața Plateia."
@@ -671,6 +801,10 @@
           "a": "Nu. Sejururile sunt cu mic dejun, iar celelalte mese se iau la Clubhouse și la restaurantele din Plateia."
         },
         {
+          "q": "Pot juca golf la Minthis fără handicap?",
+          "a": "Clubul cere un certificat de handicap, dar are ore stabilite pentru jucătorii care nu îl au, un teren scurt cu trei găuri și un curs pentru începători încheiat cu un certificat de competență."
+        },
+        {
           "q": "Minthis are plajă?",
           "a": "Nu. Este în interiorul insulei, pe dealurile din Tsada; cea mai apropiată plajă este la circa 20 de minute cu mașina."
         },
@@ -686,13 +820,17 @@
     },
     "fr": {
       "kicker": "Golf resort dans les collines de Tsada, à 10 minutes en voiture de Paphos",
-      "seoTitle": "Minthis Resort, Paphos : suites, villas, golf, spa",
+      "seoTitle": "Minthis Resort, Paphos : golf, suites, villas, spa",
       "desc": "Golf resort à Tsada au-dessus de Paphos : suites et villas avec petit-déjeuner, 18 trous, piscine couverte chauffée au spa (16+) ; plage à 20 minutes.",
       "lead": "Minthis est un resort golfique et résidentiel au sommet d'une colline à Tsada, au nord-est de Paphos, construit autour d'un parcours de 18 trous. Les clients logent en suites ou en villas de deux ou trois chambres, avec petit-déjeuner. Il convient aux golfeurs, aux couples et aux familles qui préfèrent des collines calmes à un hôtel de plage.",
       "facts": [
         {
           "k": "Formules",
           "v": "Petit-déjeuner"
+        },
+        {
+          "k": "Golf",
+          "v": "Parcours Minthis de 18 trous autour d'un monastère du XIIe siècle, par 72, à environ 550 m ; practice et parcours court de 3 trous"
         },
         {
           "k": "Plage",
@@ -724,6 +862,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "Le resort est construit autour du Minthis Golf Club, l'un des plus anciens parcours de Chypre : 18 trous, par 72, 5 902 m, dessiné par Donald Steel en 1994 puis reconstruit par Mackenzie & Ebert. Il se situe à environ 550 m, les parties d'été y sont donc plus fraîches que sur la côte, et il passe devant le monastère de la Sainte-Croix, qui a donné son nom au resort. Le green du 15e trou est sur une île.",
+            "Le club demande un certificat de handicap, mais il réserve des horaires aux joueurs qui n'en ont pas. Il y a un practice avec TrackMan, un parcours court de trois trous, des cours et un stage pour débutants. De janvier à juin 2027, le clubhouse est reconstruit et le parcours reçoit un nouvel arrosage et de nouveaux bunkers : demandez si les 18 trous sont ouverts. Green fees, cours et location sont sur notre page consacrée au club."
+          ]
+        },
+        {
           "h": "Repas et formules",
           "p": [
             "Il n'y a pas de formule tout compris. Les séjours, y compris les forfaits golf, sont avec petit-déjeuner. Pour le déjeuner et le dîner, il y a le Clubhouse et les restaurants de la place Plateia."
@@ -749,6 +894,10 @@
           "a": "Non. Les séjours sont avec petit-déjeuner, et les autres repas se prennent au Clubhouse et aux restaurants de la Plateia."
         },
         {
+          "q": "Peut-on jouer au golf à Minthis sans handicap ?",
+          "a": "Le club demande un certificat de handicap, mais il a des horaires pour les joueurs qui n'en ont pas, un parcours court de trois trous et un stage pour débutants qui se termine par un certificat de compétence."
+        },
+        {
           "q": "Minthis a-t-il une plage ?",
           "a": "Non. Il est à l'intérieur des terres, dans les collines de Tsada ; la plage la plus proche est à environ 20 minutes en voiture."
         },
@@ -764,13 +913,17 @@
     },
     "hu": {
       "kicker": "Golfresort a tsadai dombokon, 10 perc autóútra Paphostól",
-      "seoTitle": "Minthis Resort, Paphos: lakosztályok, villák, golf, spa",
+      "seoTitle": "Minthis Resort, Paphos: golf, lakosztályok, villák, spa",
       "desc": "Golfresort Tsadában, Paphos felett: lakosztályok és villák reggelivel, 18 lyukú pálya, fűtött fedett úszómedence a spában (16+); a strand 20 perc.",
       "lead": "A Minthis golf- és lakóresort egy dombtetőn, Tsadában, Paphostól északkeletre, egy 18 lyukú pálya köré építve. A vendégek lakosztályokban vagy két-három hálószobás villákban laknak, reggelis ellátással. Golfozóknak, pároknak és családoknak való, akik a tengerparti hotel helyett csendes dombokat keresnek.",
       "facts": [
         {
           "k": "Ellátás",
           "v": "Reggelis ellátás"
+        },
+        {
+          "k": "Golf",
+          "v": "A 18 lyukú Minthis pálya egy 12. századi kolostor körül, par 72, mintegy 550 m magasan; driving range és 3 lyukú rövid pálya"
         },
         {
           "k": "Strand",
@@ -802,6 +955,13 @@
           ]
         },
         {
+          "h": "Golf",
+          "p": [
+            "A resort a Minthis Golf Club köré épült, amely Ciprus egyik legrégebbi pályája: 18 lyuk, par 72, 5902 m; Donald Steel tervezte 1994-ben, később a Mackenzie & Ebert építette át. Mintegy 550 m magasan fekszik, így nyáron hűvösebb itt játszani, mint a parton, és a Szent Kereszt-kolostor mellett halad el, amelyről a resort a nevét kapta. A 15. lyuk greenje egy szigeten van.",
+            "A klub handicapigazolást kér, de az igazolás nélküli játékosoknak meghatározott időpontokat tart fenn. Van driving range TrackMannel, háromlyukú rövid pálya, oktatás és kezdő tanfolyam. 2027 januárjától júniusáig átépítik a klubházat, a pálya pedig új öntözőrendszert és bunkereket kap, ezért kérdezze meg, nyitva van-e mind a 18 lyuk. A green fee-k, az oktatás és a kölcsönzés a klubról szóló oldalunkon találhatók."
+          ]
+        },
+        {
           "h": "Étkezés és ellátás",
           "p": [
             "All inclusive ellátás nincs. A tartózkodás, a golfcsomagok is, reggelis ellátással jár. Ebédre és vacsorára a Clubhouse és a Plateia téri éttermek várják a vendégeket."
@@ -825,6 +985,10 @@
         {
           "q": "All inclusive a Minthis?",
           "a": "Nem. A tartózkodás reggelis ellátással jár, a többi étkezés a Clubhouse-ban és a Plateia éttermeiben van."
+        },
+        {
+          "q": "Lehet golfozni a Minthisben handicap nélkül?",
+          "a": "A klub handicapigazolást kér, de az igazolás nélküli játékosoknak meghatározott időpontokat, háromlyukú rövid pályát és képességigazolással záruló kezdő tanfolyamot kínál."
         },
         {
           "q": "Van strandja a Minthisnek?",
