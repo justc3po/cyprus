@@ -505,6 +505,15 @@ export const placesFr = {
       photos: "Deux courtes vidéos de l'hôtel et une photo aérienne de la côte de l'Akamas.",
       posts: { "DZmlu6JN_r5": "La terrasse de l'hôtel au-dessus de la baie avant le coucher du soleil, par @cypruslikealocal", DghVBazMiTc: "Les maisons blanches et la mer à l'Anassa, par @travelseenofficial", DgzP97PhOBx: "La côte de l'Akamas vue du ciel, par @anassa_resort" },
     },
+    "nalu-latchi": {
+      name: "NALU Latchi",
+      kicker: "Complexe familial sur la plage de Latchi, ouvert en 2026",
+      desc: "Un complexe cinq étoiles de Leonardo Hotels ouvert sur la plage de Latchi en juin 2026 : 240 suites réparties dans onze bâtiments bas autour d'une grande piscine, beaucoup avec des marches directement dans l'eau. Tout est inclus, avec un spa, un club enfants, trois restaurants et trois bars, et le port de Latchi est accessible à pied.",
+      find: ["Des suites avec accès direct à la piscine", "Sa propre portion de la plage de Latchi, avec un parc aquatique flottant", "Le Harmony Spa, avec sauna et hammam", "Club enfants, minigolf et cinéma en plein air"],
+      tip: "Les séjours sont en formule tout compris. Les pages de l'hôtel ne disent rien des visites à la journée au spa ou aux restaurants : appelez le +357 26 000119 avant de venir.",
+      photos: "La publication de l'hôtel lui-même le jour de son ouverture.",
+      posts: { "DZKFSgPDM8M": "Le jour de l'ouverture, par @nalu_latchi" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Restaurant de poisson et bar de plage sur le sable, à Latchi",

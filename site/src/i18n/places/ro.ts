@@ -512,6 +512,15 @@ export const placesRo = {
       photos: "Două videoclipuri scurte de la hotel și o fotografie aeriană a coastei Akamas.",
       posts: { "DZmlu6JN_r5": "Terasa hotelului deasupra golfului, înainte de apus, de @cypruslikealocal", DghVBazMiTc: "Casele albe și marea la Anassa, de @travelseenofficial", DgzP97PhOBx: "Coasta Akamas văzută de sus, de @anassa_resort" },
     },
+    "nalu-latchi": {
+      name: "NALU Latchi",
+      kicker: "Resort de familie pe plaja din Latchi, deschis în 2026",
+      desc: "Un resort de cinci stele al lanțului Leonardo Hotels, deschis pe plaja din Latchi în iunie 2026: 240 de apartamente în unsprezece clădiri joase în jurul unei piscine mari, multe cu trepte direct în apă. Funcționează all inclusive, are spa, club pentru copii, trei restaurante și trei baruri, iar până la portul din Latchi se poate merge pe jos.",
+      find: ["Apartamente cu ieșire direct în piscină", "O porțiune proprie din plaja Latchi, cu un parc acvatic plutitor", "Harmony Spa, cu saună și baie de aburi", "Club pentru copii, minigolf și cinematograf în aer liber"],
+      tip: "Sejururile sunt all inclusive. Paginile hotelului nu spun nimic despre vizite de o zi la spa sau la restaurante, așa că sună înainte la +357 26 000119.",
+      photos: "Postarea hotelului din ziua deschiderii.",
+      posts: { "DZKFSgPDM8M": "Ziua deschiderii, de @nalu_latchi" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Restaurant cu pește și bar de plajă pe nisip, lângă Latchi",

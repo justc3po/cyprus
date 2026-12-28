@@ -507,6 +507,16 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "nalu-latchi", region: "latchi", types: ["stay"], lat: 35.03896, lng: 32.39687, fee: null, gmaps: "16015852761412784573", site: "https://www.leonardo-hotels.com/latchi/nalu-latchi-leonardo-limited-edition", pick: true,
+    posts: [{ ...ig("DZKFSgPDM8M", "nalu_latchi", "2026-06-04", false), own: true }],
+    sources: [
+      { name: "Leonardo Hotels — NALU Latchi, the hotel's website", url: "https://www.leonardo-hotels.com/latchi/nalu-latchi-leonardo-limited-edition" },
+      { name: "Leonardo Hotels — NALU Latchi facilities", url: "https://www.leonardohotels.co.uk/latchi/nalu-latchi-leonardo-limited-edition/facilities" },
+      { name: "DOM — Luxury 5-star hotel opened in Latchi", url: "https://dom.com.cy/en/live/digest/luxury-5-star-hotel-opened-in-latchi/" },
+      { name: "ered.gr — Leonardo Hotels strengthens Cyprus presence with €87m project", url: "https://ered.gr/en/leonardo-hotels-strengthens-cyprus-presence-with-e87m-project/" },
+    ],
+  },
+  {
     id: "periyiali-beach-latchi", region: "latchi", types: ["food", "beach"], lat: 35.04098, lng: 32.38579, fee: null, link: { kind: "food", path: "latchi/periyiali-beach" },
     posts: [ig("DeXEqmcoF3e", "claudia.tafel", "2026-10-11", true)],
     sources: [

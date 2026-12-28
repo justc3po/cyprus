@@ -507,6 +507,15 @@ export const placesHu = {
       photos: "Két rövid videó a szállodáról és egy légi fotó az Akamas-félsziget partjáról.",
       posts: { "DZmlu6JN_r5": "A szálloda terasza az öböl fölött naplemente előtt, @cypruslikealocal bejegyzése", DghVBazMiTc: "Fehér házak és a tenger az Anassa szállodánál, @travelseenofficial bejegyzése", DgzP97PhOBx: "Az Akamas-félsziget partja felülről, @anassa_resort bejegyzése" },
     },
+    "nalu-latchi": {
+      name: "NALU Latchi",
+      kicker: "Családi üdülőhely a latchi strandon, 2026-ban nyílt",
+      desc: "A Leonardo Hotels ötcsillagos üdülőhelye, amely 2026 júniusában nyílt meg a latchi strandon: 240 lakosztály tizenegy alacsony épületben egy nagy medence körül, sokból lépcső vezet egyenesen a vízbe. All inclusive rendszerű, van spa, gyerekklub, három étterem és három bár, a latchi kikötő pedig gyalog is elérhető.",
+      find: ["Lakosztályok közvetlen medencekijárattal", "Saját szakasz a latchi strandon, úszó vízi parkkal", "Harmony Spa szaunával és gőzfürdővel", "Gyerekklub, minigolf és szabadtéri mozi"],
+      tip: "A szállás all inclusive. A szálloda oldalai semmit sem írnak a spa vagy az éttermek napi látogatásáról, ezért indulás előtt hívja a +357 26 000119-es számot.",
+      photos: "A szálloda saját bejegyzése a nyitás napjáról.",
+      posts: { "DZKFSgPDM8M": "A nyitás napja, @nalu_latchi bejegyzése" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Halétterem és strandbár a homokon Latchi mellett",

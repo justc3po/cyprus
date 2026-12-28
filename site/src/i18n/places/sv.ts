@@ -507,6 +507,15 @@ export const placesSv = {
       photos: "Två korta videor från hotellet och en flygbild av Akamaskusten.",
       posts: { "DZmlu6JN_r5": "Hotellets terrass ovanför bukten före solnedgången, av @cypruslikealocal", DghVBazMiTc: "Vita hus och havet på Anassa, av @travelseenofficial", DgzP97PhOBx: "Akamaskusten från ovan, av @anassa_resort" },
     },
+    "nalu-latchi": {
+      name: "NALU Latchi",
+      kicker: "Familjeresort vid stranden i Latchi, öppnat 2026",
+      desc: "En femstjärnig resort från Leonardo Hotels som öppnade vid stranden i Latchi i juni 2026: 240 sviter i elva låga byggnader runt en stor pool, många med trappsteg rakt ner i vattnet. Allt ingår, med spa, barnklubb, tre restauranger och tre barer, och till hamnen i Latchi kan man gå till fots.",
+      find: ["Sviter med trappa direkt ner i poolen", "En egen del av stranden i Latchi med flytande vattenpark", "Harmony Spa med bastu och ångbad", "Barnklubb, minigolf och utomhusbio"],
+      tip: "Vistelser är all inclusive. Hotellets sidor säger inget om dagsbesök i spat eller restaurangerna, så ring +357 26 000119 innan du åker dit.",
+      photos: "Hotellets eget inlägg från öppningsdagen.",
+      posts: { "DZKFSgPDM8M": "Öppningsdagen, av @nalu_latchi" },
+    },
     "periyiali-beach-latchi": {
       name: "Periyiali Beach, Latchi",
       kicker: "Fiskrestaurang och strandbar på sanden vid Latchi",
