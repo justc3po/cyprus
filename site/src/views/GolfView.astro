@@ -213,12 +213,6 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
     </section>
   </> : <>
     <Arts only={CLUBS.filter((q) => !cover(q)).map((q) => art.get(q.slug)!.art)} />
-    <section class="card pad needcard" aria-labelledby="n-h">
-      <h2 id="n-h"><a href={urlHowTo(lang)}>{ix.needH}</a></h2>
-      <p>{ix.needP}</p>
-      <ul class="ticks">{ix.need.map((s) => <li>{s}</li>)}</ul>
-      <p><a class="cta" href={urlHowTo(lang)}>{ix.needCta}</a></p>
-    </section>
 
     {groups.map((g, gi) => (
       <section class="hub" id={g.id} aria-labelledby={`h-${g.id}`}>
@@ -285,12 +279,19 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
       </div>
     </section>}
 
+    <section class="card pad needcard" aria-labelledby="n-h">
+      <h2 id="n-h"><a href={urlHowTo(lang)}>{ix.needH}</a></h2>
+      <p>{ix.needP}</p>
+      <ul class="ticks">{ix.need.map((s) => <li>{s}</li>)}</ul>
+      <p><a class="cta" href={urlHowTo(lang)}>{ix.needCta}</a></p>
+    </section>
+
+    <Faq title={ix.faqH} items={faq} />
+
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
-
-    <Faq title={ix.faqH} items={faq} />
   </>}
 
   {(c || guide) && <nav class="card pad more" aria-labelledby="more-h">

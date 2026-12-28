@@ -164,11 +164,6 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     </section>
   </> : <>
     <Arts only={SITES.filter((q) => !cover(q)).map((q) => art.get(q.slug)!.art)} />
-    <section class="card pad needcard" aria-labelledby="n-h">
-      <h2 id="n-h"><a href={urlDiveGuide(lang)}>{ix.needH}</a></h2>
-      <ul class="ticks">{ix.need.map((q) => <li>{q}</li>)}</ul>
-      <p><a class="cta" href={urlDiveGuide(lang)}>{ix.needCta}</a></p>
-    </section>
 
     <div class="listing">
     <FilterBar lang={lang} label={ix.filterH} total={SITES.length} count={ix.count} rows={[
@@ -215,6 +210,12 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <ul class="who">{CENTRES.filter((c) => c.area === a).map((c) => <li><b>{c.name}</b><span class="meta">{[c.place, c.agencies.join(", "), c.since ? u.since(String(c.since)) : ""].filter(Boolean).map((v, i) => <>{i > 0 && " · "}<bdi>{v}</bdi></>)}</span><span class="wacts"><a class="wmap" href={centreMaps(c)} target="_blank" rel="noopener" aria-label={`${u.map}: ${c.name}`}>Google Maps</a><SiteBtn card site={c.site} fb={c.fb} lang={lang} name={c.name} />{c.ig && <a class="wig" href={`https://www.instagram.com/${c.ig}/`} target="_blank" rel="noopener" aria-label={`Instagram: ${c.name}`}>Instagram</a>}</span></li>)}</ul>
       </>)}
     </section>}
+
+    <section class="card pad needcard" aria-labelledby="n-h">
+      <h2 id="n-h"><a href={urlDiveGuide(lang)}>{ix.needH}</a></h2>
+      <ul class="ticks">{ix.need.map((q) => <li>{q}</li>)}</ul>
+      <p><a class="cta" href={urlDiveGuide(lang)}>{ix.needCta}</a></p>
+    </section>
 
     <GuideLinks lang={lang} kind="dive" />
     <Faq title={ix.faqH} items={faq} />

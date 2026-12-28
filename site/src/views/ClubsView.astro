@@ -195,12 +195,12 @@ const shields = (q: Club) => [...q.features.filter((v) => v === "pool" || v === 
       </div>
     </section>
 
+    <Faq title={ix.faqH} items={faq} />
+
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
-
-    <Faq title={ix.faqH} items={faq} />
     </>}
   </>}
 

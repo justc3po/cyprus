@@ -185,12 +185,12 @@ const shields = (q: Beach) => [q.blueFlag && `${u.blueFlag} ${q.blueFlag}`, q.li
 
     <GuideLinks lang={lang} kind="beach" />
 
+    <Faq title={ix.faqH} items={faq} />
+
     <section class="card pad prose" aria-labelledby="how-h">
       <h2 id="how-h">{ix.howH}</h2>
       {ix.how.map((p) => <p>{p}</p>)}
     </section>
-
-    <Faq title={ix.faqH} items={faq} />
     </>}
   </>}
 

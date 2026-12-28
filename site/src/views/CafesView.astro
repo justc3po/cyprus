@@ -136,10 +136,6 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
     </nav>
   </> : <>
     <Arts only={ITEMS.filter((i) => !cover(i)).map((i) => art.get(i.q)!.art)} />
-    <section class="card pad pick" aria-labelledby="p-h">
-      <h2 id="p-h">{ix.pickH}</h2>
-      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => pickOf(s) ?? []).map((z) => <a href={z.href}>{z.name}</a>)}</span></dd></div>)}</dl>
-    </section>
 
     <div class="listing">
     <FilterBar lang={lang} label={ix.filterH} total={ITEMS.length} count={ix.count} rows={[
@@ -162,6 +158,11 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
     ))}
     <p class="none card pad" hidden>{ix.none}</p>
     </div>
+
+    <section class="card pad pick" aria-labelledby="p-h">
+      <h2 id="p-h">{ix.pickH}</h2>
+      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => pickOf(s) ?? []).map((z) => <a href={z.href}>{z.name}</a>)}</span></dd></div>)}</dl>
+    </section>
 
     <Faq title={ix.faqH} items={faq} />
 

@@ -132,10 +132,6 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     </nav>
   </> : <>
     <Arts only={BARS.filter((q) => !cover(q)).map((q) => art.get(q.slug)!.art)} />
-    <section class="card pad pick" aria-labelledby="p-h">
-      <h2 id="p-h">{ix.pickH}</h2>
-      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => pickOf(s) ?? []).map((z) => <a href={z.href}>{z.name}</a>)}</span></dd></div>)}</dl>
-    </section>
 
     <div class="listing">
     <FilterBar lang={lang} label={ix.filterH} total={BARS.length} count={ix.count} rows={[
@@ -171,6 +167,11 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
           </tbody>
         </table>
       </div>
+    </section>
+
+    <section class="card pad pick" aria-labelledby="p-h">
+      <h2 id="p-h">{ix.pickH}</h2>
+      <dl>{ix.picks.map((q) => <div><dt>{q.t}</dt><dd>{q.p}<span class="to">{q.to.flatMap((s) => pickOf(s) ?? []).map((z) => <a href={z.href}>{z.name}</a>)}</span></dd></div>)}</dl>
     </section>
 
     <Faq title={ix.faqH} items={faq} />
