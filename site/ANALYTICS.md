@@ -48,7 +48,8 @@ Google's enhanced measurement still sends its own `click` (outbound links), `scr
    Data shows in reports only from the day a dimension is created.
 2. **Team traffic.** Open the site once on each team device with `?team=1` at the end of the address (`?team=0`
    undoes it) and accept cookies. Those devices then send `traffic_type=internal`. Admin → Data filters → "Internal
-   traffic": switch it from "Testing" to "Active" to leave them out of all reports.
+   traffic" has been Active since 28 Dec 2026: their events are dropped and do not reach any report (data from
+   before that day still includes team visits).
 
 ## Reading a journey
 

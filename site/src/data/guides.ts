@@ -4,8 +4,9 @@
 import type { GuideText } from "../i18n/guides/en";
 import type { IgPost } from "./food";
 
-export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof" | "cafe";
-/** a page (or, for places and hikes, a card) of this site: the path inside its section, "<area>/<slug>", "<slug>" or "<id>" */
+export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof" | "cafe" | "rent";
+/** a page (or, for places and hikes, a card) of this site: the path inside its section, "<area>/<slug>", "<slug>" or "<id>";
+ * for "rent", the slug of a car rental page ("larnaca-airport") */
 export interface Ref { kind: RefKind; path: string }
 export interface Item {
   id: string;
@@ -21,6 +22,8 @@ export interface Item {
   fb?: string;
   /** card photo when the `ref` page has none: [section, town, slug] of lib/covers.ts */
   cover?: [string, string, string];
+  /** drawing for this card when it has no photo (components/Arts.astro), instead of one from the guide's `art` */
+  art?: string;
 }
 export interface Source { kind: "own" | "official" | "map" | "site" | "guide" | "news" | "listing" | "review" | "instagram"; name: string; url: string; date?: string }
 /** a picture inside the text (components/Figs.astro): shown after section number `after`; the caption is in the text */

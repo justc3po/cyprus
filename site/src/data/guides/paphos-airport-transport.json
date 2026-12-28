@@ -1,0 +1,2574 @@
+{
+  "slug": "paphos-airport-transport",
+  "section": "places",
+  "tone": "sky",
+  "art": [
+    "plane",
+    "bus",
+    "taxi"
+  ],
+  "cover": [
+    "guides",
+    "guides",
+    "paphos-airport-transport"
+  ],
+  "items": [
+    {
+      "id": "airport",
+      "name": "Paphos International Airport",
+      "lat": 34.71804,
+      "lng": 32.48573,
+      "site": "https://www.hermesairports.com/flight-info/arrivals-and-departures-pfo",
+      "art": "plane"
+    },
+    {
+      "id": "bus612",
+      "name": "Bus 612",
+      "site": "https://www.pafosbuses.com/pafos-airport-bus-routes-1/612",
+      "art": "bus"
+    },
+    {
+      "id": "bus613",
+      "name": "Bus 613",
+      "site": "https://www.pafosbuses.com/pafos-airport-bus-routes-1/613",
+      "art": "bus"
+    },
+    {
+      "id": "lae",
+      "name": "Limassol Airport Express",
+      "site": "https://limassolairportexpress.eu/timetables/",
+      "art": "bus"
+    },
+    {
+      "id": "kapnos",
+      "name": "Kapnos Airport Shuttle",
+      "site": "https://kapnosairportshuttle.com/",
+      "art": "bus"
+    },
+    {
+      "id": "taxi",
+      "name": "Taxi",
+      "art": "taxi"
+    },
+    {
+      "id": "car",
+      "name": "Hire car",
+      "ref": {
+        "kind": "rent",
+        "path": "paphos-airport"
+      },
+      "art": "car"
+    }
+  ],
+  "posts": [],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Hermes Airports: public transport from the airports",
+      "url": "https://www.hermesairports.com/prepare-your-journey/fly-in/public-transportation",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Hermes Airports: car rentals",
+      "url": "https://www.hermesairports.com/prepare-your-journey/fly-in/car-rentals",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: route 612, airport to Tombs of the Kings",
+      "url": "https://www.pafosbuses.com/pafos-airport-bus-routes-1/612",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: route 613, airport to Karavella",
+      "url": "https://www.pafosbuses.com/pafos-airport-bus-routes-1/613",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: tickets and fares",
+      "url": "https://pafosbuses.com/tickets",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: holiday timetables 2026",
+      "url": "https://www.pafosbuses.com/post/christmas-routes-2026",
+      "date": "2026-12-28"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: route 615 to Coral Bay",
+      "url": "https://www.pafosbuses.com/pafos-city-suburbs-routes-1/615",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: route 645 to Polis",
+      "url": "https://www.pafosbuses.com/polis-latchi-bus-routes-1/645",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Limassol Airport Express: timetables from 25 October 2026",
+      "url": "https://limassolairportexpress.eu/timetables/",
+      "date": "2026-10-25"
+    },
+    {
+      "kind": "official",
+      "name": "Limassol Airport Express: tickets",
+      "url": "https://limassolairportexpress.eu/tickets/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Kapnos Airport Shuttle: questions and answers (tickets, luggage)",
+      "url": "https://kapnosairportshuttle.com/faq",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Kapnos expands shuttle services to and from Paphos airport",
+      "url": "https://cyprus-mail.com/2026/06/29/kapnos-expands-shuttle-services-to-and-from-paphos-airport",
+      "date": "2026-06-29"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: transportation and taxi tariff",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Paphos Airport, the complete guide for arrivals",
+      "url": "https://cyprus-mail.com/2026/09/03/paphos-airport-pfo-the-complete-guide-for-arrivals-transfers-and-parking",
+      "date": "2026-09-01"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "From Paphos Airport",
+      "h1": "Paphos Airport: how to get to Paphos, Coral Bay, Polis and Limassol",
+      "seoTitle": "Paphos Airport to town: buses, shuttles, taxis",
+      "desc": "How to get from Paphos Airport (PFO) to Kato Paphos, the town, Coral Bay, Polis, Limassol and Nicosia: buses 612 and 613, shuttles, taxi fares.",
+      "kicker": "Two buses into town, a shuttle to Limassol and the taxi rank, with fares and times",
+      "lead": "Paphos Airport is 15 km east of the town. Two buses go into Paphos every day of the year, the last after midnight, and a shuttle goes to Limassol. For Coral Bay and Polis you change buses in town. For Latchi, the Akamas and the mountains a car or a taxi is simpler. Here is each option with its fare and its times, checked in December 2026.",
+      "facts": [
+        {
+          "k": "Kato Paphos and the hotels",
+          "v": "Bus 612, €2, 17 a day, last at 01:00"
+        },
+        {
+          "k": "Paphos town centre",
+          "v": "Bus 613, €2, 12 a day, last at 00:00"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, €10, 2 to 4 a day"
+        },
+        {
+          "k": "Nicosia and Larnaca",
+          "v": "Kapnos shuttle, booked online"
+        },
+        {
+          "k": "Taxi",
+          "v": "Rank outside arrivals, 24 hours, by the meter"
+        },
+        {
+          "k": "Flights",
+          "v": "Live arrivals and departures on hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Where everything is",
+          "p": [
+            "The terminal is small: you come out of baggage reclaim straight into the arrivals hall. The car hire desks are there. Some local companies hand over the car outside the airport and drive you there first, so read the voucher.",
+            "The taxi rank is on the right as you leave the hall. The buses and the shuttles stop just outside the arrivals exit.",
+            "The live board of arrivals and departures is on the airport's own website, hermesairports.com, under Flight info, in local time."
+          ]
+        },
+        {
+          "h": "Tickets for the Paphos buses",
+          "dl": [
+            {
+              "t": "Single ticket",
+              "d": "€2 by day and €3 after 21:00, bought from the driver. Your suitcase travels free."
+            },
+            {
+              "t": "Day ticket",
+              "d": "€6.50 from the driver. It pays off if you change buses, for example to Coral Bay or Polis."
+            },
+            {
+              "t": "Children",
+              "d": "Under 6 free, 6 to 12 half fare."
+            }
+          ]
+        },
+        {
+          "h": "Taxi fares",
+          "p": [
+            "Taxis in Cyprus must run the meter. By day (06:01 to 20:30) it starts at €3.80 and adds €0.95 a km. At night it starts at €4.80 and adds €1.10 a km. Each suitcase is €1.40, and on public holidays there is €2 extra.",
+            "By that tariff the ride costs about €15 to Kato Paphos or the town centre, €30 to Coral Bay or Peyia, €50 to Polis or Latchi, €60 to Limassol and €140 to Nicosia, plus luggage and about 15% more at night. These are our sums from the official tariff and road distances. Drivers at the rank often ask more, so agree on the meter before you get in."
+          ]
+        }
+      ],
+      "itemsH": "Ways to get from the airport",
+      "itemsP": "Each one with where it goes, what it costs and when it runs.",
+      "items": {
+        "airport": {
+          "k": "The terminal and the flight board",
+          "p": [
+            "One small terminal for all flights. The website button opens the live board of arrivals and departures."
+          ],
+          "chips": [
+            "24 hours",
+            "Live flight board"
+          ],
+          "n": "Paphos International Airport"
+        },
+        "bus612": {
+          "k": "To Kato Paphos and the hotel strip",
+          "p": [
+            "Bus 612 goes through Geroskipou and along Poseidonos Avenue, past most of the seaside hotels, to the Tombs of the Kings bus station in Chloraka. It runs every day, holidays included: 17 departures from 07:30 to 01:00, about every hour. The ride to the harbour area takes 30 to 40 minutes."
+          ],
+          "chips": [
+            "€2, at night €3",
+            "17 a day",
+            "Last at 01:00"
+          ],
+          "n": "Bus 612"
+        },
+        "bus613": {
+          "k": "To the town centre",
+          "p": [
+            "Bus 613 goes to Karavella, the bus station in the upper town, where the buses to Polis start. Twelve departures every day, from 05:50 to midnight."
+          ],
+          "chips": [
+            "€2, at night €3",
+            "12 a day",
+            "Last at 00:00"
+          ],
+          "n": "Bus 613"
+        },
+        "lae": {
+          "k": "To Limassol",
+          "p": [
+            "Coaches to the Agios Georgios Havouzas station on the edge of Limassol. The times differ by the day of the week: two to four a day, and the last one leaves between 12:30 (Tuesday) and 20:15 (Monday). Tickets are not sold online; buy them at the company's desk. The ride takes about an hour."
+          ],
+          "chips": [
+            "€10",
+            "2–4 a day",
+            "About 1 hour"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "To Nicosia and Larnaca Airport",
+          "p": [
+            "Kapnos runs coaches from Paphos Airport to its station in Nicosia and to Larnaca Airport, where they meet its coaches to Ayia Napa and Protaras. Children up to 12 ride free. Book a seat online up to an hour before; one suitcase up to 20 kg is included."
+          ],
+          "chips": [
+            "Book online",
+            "Suitcase included"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Anywhere, at any hour",
+          "p": [
+            "The rank is outside the arrivals hall on the right, and cars wait there all night. By the day meter it is about €15 to Paphos, €30 to Coral Bay and €50 to Polis."
+          ],
+          "chips": [
+            "24 hours",
+            "Meter"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "For the Akamas, Latchi and the mountains",
+          "p": [
+            "By car it is 20 minutes to Paphos, 40 to Coral Bay, an hour to Polis, Latchi or Limassol and 75 minutes to Platres. Our page shows the prices of the local companies at this airport."
+          ],
+          "chips": [
+            "Desks in arrivals",
+            "Latchi in 1 hour"
+          ],
+          "n": "Hire car"
+        }
+      },
+      "table": {
+        "h": "Paphos Airport: all the ways at a glance",
+        "note": "Fares one way for an adult. Times of the timetables in force in December 2026.",
+        "cols": [
+          "Way",
+          "Where to",
+          "Fare",
+          "How often",
+          "Time"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Paphos, hotels, Tombs of the Kings station",
+            "€2, after 21:00 €3",
+            "17 a day, 07:30–01:00",
+            "30–40 minutes"
+          ],
+          "bus613": [
+            "Karavella station, town centre",
+            "€2, after 21:00 €3",
+            "12 a day, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, Havouzas station",
+            "€10",
+            "2–4 a day, the last 12:30–20:15",
+            "About 1 hour"
+          ],
+          "kapnos": [
+            "Nicosia, Larnaca Airport",
+            "On booking",
+            "By timetable",
+            "—"
+          ],
+          "taxi": [
+            "Anywhere",
+            "Meter: from €3.80 + €0.95 a km",
+            "24 hours",
+            "Paphos 20 minutes"
+          ],
+          "car": [
+            "Anywhere",
+            "Price of the rental",
+            "Desks open for the flights",
+            "Polis 1 hour"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "With a change of bus",
+          "ul": [
+            "Coral Bay and Peyia: bus 612 to the Tombs of the Kings station, then bus 615 to Coral Bay. Buy a day ticket for €6.50.",
+            "Polis: bus 613 to Karavella, then bus 645, about every hour on weekdays and every one or two hours at the weekend, the last at midnight. Latchi is 3 km further on, by taxi.",
+            "Platres and the Troodos villages: no bus from Paphos. Take a car or a taxi, about 75 minutes."
+          ]
+        },
+        {
+          "h": "Landing at night",
+          "p": [
+            "The last 613 leaves at midnight and the last 612 at 01:00, both at the night fare of €3. The last bus 615 to Coral Bay leaves the Tombs of the Kings station at midnight in winter and at 00:40 in summer, so a late 612 can miss it. The Limassol Airport Express stops by 20:15 at the latest, and Polis is out of reach by bus after about 22:00.",
+            "After that take a taxi or book a transfer ahead."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "How do I get from Paphos Airport to Kato Paphos?",
+          "a": "By bus 612: €2 (€3 after 21:00), 17 a day until 01:00, 30 to 40 minutes to the harbour area. A taxi costs about €15 to €20 by the meter."
+        },
+        {
+          "q": "Is there a bus from Paphos Airport to Coral Bay?",
+          "a": "Not directly. Take bus 612 to the Tombs of the Kings station and change to bus 615. A day ticket for €6.50 covers both."
+        },
+        {
+          "q": "How do I get from Paphos Airport to Limassol?",
+          "a": "By the Limassol Airport Express: €10, two to four a day, about an hour to the Havouzas station. A taxi costs about €60 by the day meter."
+        },
+        {
+          "q": "Do the airport buses run on holidays?",
+          "a": "Yes. Buses 612 and 613 keep the same timetable every day of the year, Christmas and New Year included."
+        },
+        {
+          "q": "Where can I see arrivals and departures?",
+          "a": "On the airport's own website, hermesairports.com, under Flight info. The board is live and shows local time."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Из аэропорта Пафоса",
+      "h1": "Аэропорт Пафоса: как добраться до Пафоса, Корал-Бэя, Полиса и Лимасола",
+      "seoTitle": "Из аэропорта Пафоса: автобусы, шаттлы, такси",
+      "desc": "Как добраться из аэропорта Пафоса (PFO) до Като-Пафоса, центра города, Корал-Бэя, Полиса, Лимасола и Никосии: автобусы 612 и 613, шаттлы, такси.",
+      "kicker": "Два автобуса в город, шаттл в Лимасол и стоянка такси — с ценами и расписанием",
+      "lead": "Аэропорт Пафоса находится в 15 км к востоку от города. В Пафос каждый день круглый год ходят два автобуса, последний — после полуночи, а в Лимасол идёт шаттл. В Корал-Бэй и Полис едут с пересадкой в городе. До Лачи, Акамаса и гор проще на машине или такси. Ниже все способы с ценами и временем, данные проверены в декабре 2026 года.",
+      "facts": [
+        {
+          "k": "Като-Пафос и отели",
+          "v": "Автобус 612, 2 €, 17 рейсов в день, последний в 01:00"
+        },
+        {
+          "k": "Центр Пафоса",
+          "v": "Автобус 613, 2 €, 12 рейсов в день, последний в 00:00"
+        },
+        {
+          "k": "Лимасол",
+          "v": "Limassol Airport Express, 10 €, от 2 до 4 рейсов в день"
+        },
+        {
+          "k": "Никосия и Ларнака",
+          "v": "Шаттл Kapnos, бронирование онлайн"
+        },
+        {
+          "k": "Такси",
+          "v": "Стоянка у зала прилёта, круглосуточно, по счётчику"
+        },
+        {
+          "k": "Рейсы",
+          "v": "Табло прилётов и вылетов онлайн на hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Где что находится",
+          "p": [
+            "Терминал небольшой: из зоны выдачи багажа вы выходите прямо в зал прилёта. Там же стойки проката машин. Некоторые местные компании выдают машину за пределами аэропорта и сначала отвозят вас туда, так что прочитайте ваучер.",
+            "Стоянка такси — справа на выходе из зала. Автобусы и шаттлы останавливаются сразу у выхода из зоны прилёта.",
+            "Табло прилётов и вылетов в реальном времени — на сайте аэропорта hermesairports.com, в разделе Flight info, по местному времени."
+          ]
+        },
+        {
+          "h": "Билеты на автобусы Пафоса",
+          "dl": [
+            {
+              "t": "Разовый билет",
+              "d": "2 € днём и 3 € после 21:00, продаётся у водителя. Чемодан едет бесплатно."
+            },
+            {
+              "t": "Дневной билет",
+              "d": "6,50 € у водителя. Окупается, если едете с пересадкой, например в Корал-Бэй или Полис."
+            },
+            {
+              "t": "Дети",
+              "d": "До 6 лет бесплатно, от 6 до 12 лет — за полцены."
+            }
+          ]
+        },
+        {
+          "h": "Цены на такси",
+          "p": [
+            "Такси на Кипре обязаны работать по счётчику. Днём (с 06:01 до 20:30) посадка стоит 3,80 €, плюс 0,95 € за км. Ночью — 4,80 € и 1,10 € за км. Каждый чемодан — 1,40 €, в праздники — ещё 2 €.",
+            "По этому тарифу поездка стоит около 15 € до Като-Пафоса или центра города, 30 € до Корал-Бэя или Пейи, 50 € до Полиса или Лачи, 60 € до Лимасола и 140 € до Никосии, плюс багаж, а ночью примерно на 15% дороже. Это наш расчёт по официальному тарифу и расстояниям по дорогам. Водители на стоянке часто просят больше, поэтому договоритесь о счётчике до посадки."
+          ]
+        }
+      ],
+      "itemsH": "Как уехать из аэропорта",
+      "itemsP": "Для каждого способа: куда идёт, сколько стоит и когда ходит.",
+      "items": {
+        "airport": {
+          "k": "Терминал и табло рейсов",
+          "p": [
+            "Один небольшой терминал для всех рейсов. Кнопка сайта открывает табло прилётов и вылетов в реальном времени."
+          ],
+          "chips": [
+            "Круглосуточно",
+            "Табло рейсов онлайн"
+          ],
+          "n": "Международный аэропорт Пафоса"
+        },
+        "bus612": {
+          "k": "В Като-Пафос и к отелям на побережье",
+          "p": [
+            "Автобус 612 идёт через Героскипу и по проспекту Посейдонос, мимо большинства прибрежных отелей, до автостанции Гробницы царей в Хлораке. Ходит каждый день, включая праздники: 17 рейсов с 07:30 до 01:00, примерно раз в час. До района гавани ехать 30–40 минут."
+          ],
+          "chips": [
+            "2 €, ночью 3 €",
+            "17 рейсов в день",
+            "Последний в 01:00"
+          ],
+          "n": "Автобус 612"
+        },
+        "bus613": {
+          "k": "В центр города",
+          "p": [
+            "Автобус 613 идёт до Каравеллы — автовокзала в верхнем городе, откуда отправляются автобусы в Полис. Двенадцать рейсов каждый день, с 05:50 до полуночи."
+          ],
+          "chips": [
+            "2 €, ночью 3 €",
+            "12 рейсов в день",
+            "Последний в 00:00"
+          ],
+          "n": "Автобус 613"
+        },
+        "lae": {
+          "k": "В Лимасол",
+          "p": [
+            "Автобусы до станции Агиос Георгиос Хавузас на окраине Лимасола. Расписание зависит от дня недели: от двух до четырёх рейсов в день, последний уходит между 12:30 (вторник) и 20:15 (понедельник). Онлайн билеты не продаются, их покупают на стойке компании. Дорога занимает около часа."
+          ],
+          "chips": [
+            "10 €",
+            "2–4 рейса в день",
+            "Около 1 часа"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "В Никосию и аэропорт Ларнаки",
+          "p": [
+            "Kapnos возит пассажиров из аэропорта Пафоса до своей станции в Никосии и до аэропорта Ларнаки, где можно пересесть на её автобусы в Айя-Напу и Протарас. Дети до 12 лет едут бесплатно. Место бронируется онлайн не позже чем за час; один чемодан до 20 кг входит в цену."
+          ],
+          "chips": [
+            "Бронирование онлайн",
+            "Чемодан включён"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Куда угодно и в любое время",
+          "p": [
+            "Стоянка — справа от выхода из зала прилёта, машины стоят там всю ночь. По дневному счётчику около 15 € до Пафоса, 30 € до Корал-Бэя и 50 € до Полиса."
+          ],
+          "chips": [
+            "Круглосуточно",
+            "По счётчику"
+          ],
+          "n": "Такси"
+        },
+        "car": {
+          "k": "Для Акамаса, Лачи и гор",
+          "p": [
+            "На машине до Пафоса 20 минут, до Корал-Бэя 40, до Полиса, Лачи или Лимасола час, до Платреса 75 минут. На нашей странице — цены местных компаний в этом аэропорту."
+          ],
+          "chips": [
+            "Стойки в зале прилёта",
+            "До Лачи за 1 час"
+          ],
+          "n": "Машина напрокат"
+        }
+      },
+      "table": {
+        "h": "Аэропорт Пафоса: все способы в одной таблице",
+        "note": "Цены в одну сторону для взрослого. Время — по расписаниям, действующим в декабре 2026 года.",
+        "cols": [
+          "Способ",
+          "Куда",
+          "Цена",
+          "Как часто",
+          "В пути"
+        ],
+        "rows": {
+          "bus612": [
+            "Като-Пафос, отели, станция Гробницы царей",
+            "2 €, после 21:00 3 €",
+            "17 рейсов в день, 07:30–01:00",
+            "30–40 минут"
+          ],
+          "bus613": [
+            "Станция Каравелла, центр города",
+            "2 €, после 21:00 3 €",
+            "12 рейсов в день, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Лимасол, станция Хавузас",
+            "10 €",
+            "2–4 рейса в день, последний в 12:30–20:15",
+            "Около 1 часа"
+          ],
+          "kapnos": [
+            "Никосия, аэропорт Ларнаки",
+            "При бронировании",
+            "По расписанию",
+            "—"
+          ],
+          "taxi": [
+            "Куда угодно",
+            "Счётчик: от 3,80 € + 0,95 € за км",
+            "Круглосуточно",
+            "До Пафоса 20 минут"
+          ],
+          "car": [
+            "Куда угодно",
+            "Цена аренды",
+            "Стойки работают к рейсам",
+            "До Полиса 1 час"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "С пересадкой",
+          "ul": [
+            "Корал-Бэй и Пейя: автобус 612 до станции Гробницы царей, затем автобус 615 до Корал-Бэя. Возьмите дневной билет за 6,50 €.",
+            "Полис: автобус 613 до Каравеллы, затем автобус 645 — по будням примерно раз в час, по выходным раз в один-два часа, последний в полночь. Лачи ещё в 3 км, туда на такси.",
+            "Платрес и деревни Троодоса: автобуса из Пафоса нет. Только машина или такси, около 75 минут."
+          ]
+        },
+        {
+          "h": "Если прилетаете ночью",
+          "p": [
+            "Последний 613 уходит в полночь, последний 612 — в 01:00, оба по ночному тарифу 3 €. Последний автобус 615 в Корал-Бэй отправляется от станции Гробницы царей зимой в полночь, а летом в 00:40, так что поздний 612 может к нему не успеть. Limassol Airport Express заканчивает работу не позже 20:15, а до Полиса примерно после 22:00 автобусом уже не доехать.",
+            "Дальше — такси или трансфер, заказанный заранее."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Как добраться из аэропорта Пафоса в Като-Пафос?",
+          "a": "Автобусом 612: 2 € (3 € после 21:00), 17 рейсов в день до 01:00, 30–40 минут до района гавани. Такси по счётчику стоит около 15–20 €."
+        },
+        {
+          "q": "Есть ли автобус из аэропорта Пафоса в Корал-Бэй?",
+          "a": "Прямого нет. Доезжайте автобусом 612 до станции Гробницы царей и пересаживайтесь на 615. Дневной билет за 6,50 € действует на оба."
+        },
+        {
+          "q": "Как добраться из аэропорта Пафоса в Лимасол?",
+          "a": "На Limassol Airport Express: 10 €, от двух до четырёх рейсов в день, около часа до станции Хавузас. Такси по дневному счётчику — около 60 €."
+        },
+        {
+          "q": "Ходят ли автобусы из аэропорта в праздники?",
+          "a": "Да. Автобусы 612 и 613 ходят по одному расписанию каждый день в году, включая Рождество и Новый год."
+        },
+        {
+          "q": "Где посмотреть табло прилётов и вылетов?",
+          "a": "На сайте аэропорта hermesairports.com, в разделе Flight info. Табло обновляется в реальном времени и показывает местное время."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Από το αεροδρόμιο Πάφου",
+      "h1": "Αεροδρόμιο Πάφου: πώς θα πάτε στην Πάφο, το Κοράλ Μπέι, την Πόλη Χρυσοχούς και τη Λεμεσό",
+      "seoTitle": "Από το αεροδρόμιο Πάφου: λεωφορεία, σάτλ, ταξί",
+      "desc": "Από το αεροδρόμιο Πάφου (PFO) σε Κάτω Πάφο, κέντρο, Κοράλ Μπέι, Πόλη Χρυσοχούς, Λεμεσό και Λευκωσία: λεωφορεία 612 και 613, σάτλ, τιμές ταξί.",
+      "kicker": "Δύο λεωφορεία για την πόλη, σάτλ για τη Λεμεσό και η πιάτσα των ταξί, με τιμές και ώρες",
+      "lead": "Το αεροδρόμιο Πάφου βρίσκεται 15 χλμ. ανατολικά της πόλης. Δύο λεωφορεία πηγαίνουν στην Πάφο κάθε μέρα του χρόνου, το τελευταίο μετά τα μεσάνυχτα, και ένα σάτλ πηγαίνει στη Λεμεσό. Για το Κοράλ Μπέι και την Πόλη Χρυσοχούς αλλάζετε λεωφορείο στην πόλη. Για το Λατσί, τον Ακάμα και τα βουνά, πιο απλό είναι ένα αυτοκίνητο ή ένα ταξί. Ακολουθεί κάθε επιλογή με την τιμή και τις ώρες της, όπως τα ελέγξαμε τον Δεκέμβριο του 2026.",
+      "facts": [
+        {
+          "k": "Κάτω Πάφος και ξενοδοχεία",
+          "v": "Λεωφορείο 612, 2 €, 17 τη μέρα, τελευταίο στη 01:00"
+        },
+        {
+          "k": "Κέντρο της Πάφου",
+          "v": "Λεωφορείο 613, 2 €, 12 τη μέρα, τελευταίο στις 00:00"
+        },
+        {
+          "k": "Λεμεσός",
+          "v": "Limassol Airport Express, 10 €, 2 έως 4 τη μέρα"
+        },
+        {
+          "k": "Λευκωσία και Λάρνακα",
+          "v": "Σάτλ Kapnos, με κράτηση online"
+        },
+        {
+          "k": "Ταξί",
+          "v": "Πιάτσα έξω από τις αφίξεις, όλο το 24ωρο, με ταξίμετρο"
+        },
+        {
+          "k": "Πτήσεις",
+          "v": "Αφίξεις και αναχωρήσεις σε πραγματικό χρόνο στο hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Πού είναι τι",
+          "p": [
+            "Ο τερματικός σταθμός είναι μικρός: από την παραλαβή αποσκευών βγαίνετε κατευθείαν στην αίθουσα αφίξεων. Εκεί είναι και τα γκισέ ενοικίασης αυτοκινήτων. Κάποιες τοπικές εταιρείες παραδίδουν το αυτοκίνητο έξω από το αεροδρόμιο και σας πηγαίνουν πρώτα εκεί, οπότε διαβάστε το voucher.",
+            "Η πιάτσα των ταξί είναι δεξιά μόλις βγείτε από την αίθουσα. Τα λεωφορεία και τα σάτλ σταματούν ακριβώς έξω από την έξοδο των αφίξεων.",
+            "Ο πίνακας αφίξεων και αναχωρήσεων σε πραγματικό χρόνο είναι στον ιστότοπο του αεροδρομίου, hermesairports.com, στην ενότητα Flight info, σε τοπική ώρα."
+          ]
+        },
+        {
+          "h": "Εισιτήρια για τα λεωφορεία της Πάφου",
+          "dl": [
+            {
+              "t": "Απλό εισιτήριο",
+              "d": "2 € τη μέρα και 3 € μετά τις 21:00, από τον οδηγό. Η βαλίτσα σας ταξιδεύει δωρεάν."
+            },
+            {
+              "t": "Ημερήσιο εισιτήριο",
+              "d": "6,50 € από τον οδηγό. Συμφέρει αν αλλάζετε λεωφορείο, για παράδειγμα για το Κοράλ Μπέι ή την Πόλη Χρυσοχούς."
+            },
+            {
+              "t": "Παιδιά",
+              "d": "Κάτω των 6 ετών δωρεάν, από 6 έως 12 μισό εισιτήριο."
+            }
+          ]
+        },
+        {
+          "h": "Τιμές ταξί",
+          "p": [
+            "Τα ταξί στην Κύπρο είναι υποχρεωμένα να βάζουν ταξίμετρο. Τη μέρα (06:01 έως 20:30) η σημαία είναι 3,80 € και προστίθενται 0,95 € το χιλιόμετρο. Τη νύχτα η σημαία είναι 4,80 € και 1,10 € το χιλιόμετρο. Κάθε βαλίτσα χρεώνεται 1,40 €, και τις αργίες υπάρχει επιπλέον χρέωση 2 €.",
+            "Με αυτή την ταρίφα η διαδρομή κοστίζει περίπου 15 € ως την Κάτω Πάφο ή το κέντρο, 30 € ως το Κοράλ Μπέι ή την Πέγεια, 50 € ως την Πόλη Χρυσοχούς ή το Λατσί, 60 € ως τη Λεμεσό και 140 € ως τη Λευκωσία, συν τις αποσκευές και περίπου 15% παραπάνω τη νύχτα. Είναι δικοί μας υπολογισμοί με βάση την επίσημη ταρίφα και τις οδικές αποστάσεις. Οι οδηγοί στην πιάτσα συχνά ζητούν περισσότερα, οπότε συμφωνήστε για ταξίμετρο πριν μπείτε."
+          ]
+        }
+      ],
+      "itemsH": "Τρόποι να φύγετε από το αεροδρόμιο",
+      "itemsP": "Για τον καθένα: πού πηγαίνει, πόσο κοστίζει και πότε κινείται.",
+      "items": {
+        "airport": {
+          "k": "Ο τερματικός σταθμός και ο πίνακας πτήσεων",
+          "p": [
+            "Ένας μικρός τερματικός σταθμός για όλες τις πτήσεις. Το κουμπί του ιστότοπου ανοίγει τον πίνακα αφίξεων και αναχωρήσεων σε πραγματικό χρόνο."
+          ],
+          "chips": [
+            "Όλο το 24ωρο",
+            "Πίνακας πτήσεων live"
+          ],
+          "n": "Διεθνής Αερολιμένας Πάφου"
+        },
+        "bus612": {
+          "k": "Στην Κάτω Πάφο και τα ξενοδοχεία",
+          "p": [
+            "Το λεωφορείο 612 περνά από τη Γεροσκήπου και τη λεωφόρο Ποσειδώνος, δίπλα από τα περισσότερα παραθαλάσσια ξενοδοχεία, ως τον σταθμό λεωφορείων Τάφοι των Βασιλέων στη Χλώρακα. Κινείται κάθε μέρα, και τις αργίες: 17 δρομολόγια από τις 07:30 ως τη 01:00, περίπου κάθε ώρα. Ως την περιοχή του λιμανιού θέλει 30 με 40 λεπτά."
+          ],
+          "chips": [
+            "2 €, τη νύχτα 3 €",
+            "17 τη μέρα",
+            "Τελευταίο στη 01:00"
+          ],
+          "n": "Λεωφορείο 612"
+        },
+        "bus613": {
+          "k": "Στο κέντρο της πόλης",
+          "p": [
+            "Το λεωφορείο 613 πηγαίνει στην Καραβέλλα, τον σταθμό λεωφορείων στην πάνω πόλη, απ' όπου ξεκινούν τα λεωφορεία για την Πόλη Χρυσοχούς. Δώδεκα δρομολόγια κάθε μέρα, από τις 05:50 ως τα μεσάνυχτα."
+          ],
+          "chips": [
+            "2 €, τη νύχτα 3 €",
+            "12 τη μέρα",
+            "Τελευταίο στις 00:00"
+          ],
+          "n": "Λεωφορείο 613"
+        },
+        "lae": {
+          "k": "Στη Λεμεσό",
+          "p": [
+            "Πούλμαν ως τον σταθμό Άγιος Γεώργιος Χαβούζας στην άκρη της Λεμεσού. Οι ώρες αλλάζουν ανάλογα με τη μέρα της εβδομάδας: δύο έως τέσσερα δρομολόγια τη μέρα, και το τελευταίο φεύγει μεταξύ 12:30 (Τρίτη) και 20:15 (Δευτέρα). Τα εισιτήρια δεν πωλούνται online· τα αγοράζετε στο γκισέ της εταιρείας. Η διαδρομή κρατά περίπου μία ώρα."
+          ],
+          "chips": [
+            "10 €",
+            "2–4 τη μέρα",
+            "Περίπου 1 ώρα"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Στη Λευκωσία και στο αεροδρόμιο Λάρνακας",
+          "p": [
+            "Η Kapnos έχει πούλμαν από το αεροδρόμιο Πάφου ως τον σταθμό της στη Λευκωσία και ως το αεροδρόμιο Λάρνακας, όπου συνδέονται με τα πούλμαν της για Αγία Νάπα και Πρωταρά. Τα παιδιά έως 12 ετών ταξιδεύουν δωρεάν. Κλείστε θέση online έως μία ώρα πριν· περιλαμβάνεται μία βαλίτσα έως 20 κιλά."
+          ],
+          "chips": [
+            "Κράτηση online",
+            "Με βαλίτσα"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Οπουδήποτε, οποιαδήποτε ώρα",
+          "p": [
+            "Η πιάτσα είναι έξω από την αίθουσα αφίξεων, δεξιά, και τα ταξί περιμένουν εκεί όλη τη νύχτα. Με το ημερήσιο ταξίμετρο είναι περίπου 15 € ως την Πάφο, 30 € ως το Κοράλ Μπέι και 50 € ως την Πόλη Χρυσοχούς."
+          ],
+          "chips": [
+            "Όλο το 24ωρο",
+            "Ταξίμετρο"
+          ],
+          "n": "Ταξί"
+        },
+        "car": {
+          "k": "Για τον Ακάμα, το Λατσί και τα βουνά",
+          "p": [
+            "Με αυτοκίνητο θέλετε 20 λεπτά ως την Πάφο, 40 ως το Κοράλ Μπέι, μία ώρα ως την Πόλη Χρυσοχούς, το Λατσί ή τη Λεμεσό και 75 λεπτά ως τις Πλάτρες. Η σελίδα μας δείχνει τις τιμές των τοπικών εταιρειών σε αυτό το αεροδρόμιο."
+          ],
+          "chips": [
+            "Γκισέ στις αφίξεις",
+            "Λατσί σε 1 ώρα"
+          ],
+          "n": "Ενοικιαζόμενο αυτοκίνητο"
+        }
+      },
+      "table": {
+        "h": "Αεροδρόμιο Πάφου: όλοι οι τρόποι με μια ματιά",
+        "note": "Τιμές απλής διαδρομής για ενήλικα. Ώρες από τα προγράμματα που ισχύουν τον Δεκέμβριο του 2026.",
+        "cols": [
+          "Τρόπος",
+          "Προς",
+          "Τιμή",
+          "Συχνότητα",
+          "Διάρκεια"
+        ],
+        "rows": {
+          "bus612": [
+            "Κάτω Πάφος, ξενοδοχεία, σταθμός Τάφοι των Βασιλέων",
+            "2 €, μετά τις 21:00 3 €",
+            "17 τη μέρα, 07:30–01:00",
+            "30–40 λεπτά"
+          ],
+          "bus613": [
+            "Σταθμός Καραβέλλα, κέντρο",
+            "2 €, μετά τις 21:00 3 €",
+            "12 τη μέρα, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Λεμεσός, σταθμός Χαβούζας",
+            "10 €",
+            "2–4 τη μέρα, το τελευταίο 12:30–20:15",
+            "Περίπου 1 ώρα"
+          ],
+          "kapnos": [
+            "Λευκωσία, αεροδρόμιο Λάρνακας",
+            "Κατά την κράτηση",
+            "Με πρόγραμμα",
+            "—"
+          ],
+          "taxi": [
+            "Οπουδήποτε",
+            "Ταξίμετρο: από 3,80 € + 0,95 € το χλμ.",
+            "Όλο το 24ωρο",
+            "Πάφος 20 λεπτά"
+          ],
+          "car": [
+            "Οπουδήποτε",
+            "Τιμή ενοικίασης",
+            "Γκισέ ανοιχτά για τις πτήσεις",
+            "Πόλη Χρυσοχούς 1 ώρα"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Με αλλαγή λεωφορείου",
+          "ul": [
+            "Κοράλ Μπέι και Πέγεια: λεωφορείο 612 ως τον σταθμό Τάφοι των Βασιλέων, μετά λεωφορείο 615 για το Κοράλ Μπέι. Πάρτε ημερήσιο εισιτήριο για 6,50 €.",
+            "Πόλη Χρυσοχούς: λεωφορείο 613 ως την Καραβέλλα, μετά λεωφορείο 645, περίπου κάθε ώρα τις καθημερινές και κάθε μία με δύο ώρες το Σαββατοκύριακο, το τελευταίο στα μεσάνυχτα. Το Λατσί είναι 3 χλμ. πιο πέρα, με ταξί.",
+            "Πλάτρες και χωριά του Τροόδους: δεν υπάρχει λεωφορείο από την Πάφο. Πάρτε αυτοκίνητο ή ταξί, περίπου 75 λεπτά."
+          ]
+        },
+        {
+          "h": "Αν προσγειωθείτε τη νύχτα",
+          "p": [
+            "Το τελευταίο 613 φεύγει στα μεσάνυχτα και το τελευταίο 612 στη 01:00, και τα δύο με το νυχτερινό εισιτήριο των 3 €. Το τελευταίο 615 για το Κοράλ Μπέι φεύγει από τον σταθμό Τάφοι των Βασιλέων στα μεσάνυχτα τον χειμώνα και στις 00:40 το καλοκαίρι, οπότε ένα αργό 612 μπορεί να μην το προλάβει. Το Limassol Airport Express σταματά το αργότερο στις 20:15, και στην Πόλη Χρυσοχούς δεν φτάνετε με λεωφορείο μετά τις 22:00 περίπου.",
+            "Μετά από αυτό, πάρτε ταξί ή κλείστε μεταφορά από πριν."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Πώς θα πάω από το αεροδρόμιο Πάφου στην Κάτω Πάφο;",
+          "a": "Με το λεωφορείο 612: 2 € (3 € μετά τις 21:00), 17 τη μέρα ως τη 01:00, 30 με 40 λεπτά ως την περιοχή του λιμανιού. Ένα ταξί κοστίζει περίπου 15 έως 20 € με το ταξίμετρο."
+        },
+        {
+          "q": "Υπάρχει λεωφορείο από το αεροδρόμιο Πάφου για το Κοράλ Μπέι;",
+          "a": "Όχι απευθείας. Πάρτε το 612 ως τον σταθμό Τάφοι των Βασιλέων και αλλάξτε στο 615. Ένα ημερήσιο εισιτήριο των 6,50 € καλύπτει και τα δύο."
+        },
+        {
+          "q": "Πώς θα πάω από το αεροδρόμιο Πάφου στη Λεμεσό;",
+          "a": "Με το Limassol Airport Express: 10 €, δύο έως τέσσερα δρομολόγια τη μέρα, περίπου μία ώρα ως τον σταθμό Χαβούζας. Ένα ταξί κοστίζει περίπου 60 € με το ημερήσιο ταξίμετρο."
+        },
+        {
+          "q": "Κινούνται τα λεωφορεία του αεροδρομίου τις αργίες;",
+          "a": "Ναι. Τα 612 και 613 έχουν το ίδιο πρόγραμμα κάθε μέρα του χρόνου, μαζί με τα Χριστούγεννα και την Πρωτοχρονιά."
+        },
+        {
+          "q": "Πού μπορώ να δω τις αφίξεις και τις αναχωρήσεις;",
+          "a": "Στον ιστότοπο του αεροδρομίου, hermesairports.com, στην ενότητα Flight info. Ο πίνακας ενημερώνεται σε πραγματικό χρόνο και δείχνει τοπική ώρα."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Vom Flughafen Paphos",
+      "h1": "Flughafen Paphos: So kommen Sie nach Paphos, Coral Bay, Polis und Limassol",
+      "seoTitle": "Flughafen Paphos: Busse, Shuttles und Taxis in die Stadt",
+      "desc": "Vom Flughafen Paphos (PFO) nach Kato Paphos, ins Zentrum, nach Coral Bay, Polis, Limassol und Nikosia: Busse 612 und 613, Shuttles, Taxipreise.",
+      "kicker": "Zwei Busse in die Stadt, ein Shuttle nach Limassol und der Taxistand, mit Preisen und Zeiten",
+      "lead": "Der Flughafen Paphos liegt 15 km östlich der Stadt. Zwei Busse fahren an jedem Tag des Jahres nach Paphos, der letzte nach Mitternacht, und ein Shuttle fährt nach Limassol. Nach Coral Bay und Polis steigen Sie in der Stadt um. Für Latchi, die Akamas-Halbinsel und die Berge ist ein Auto oder Taxi einfacher. Hier jede Möglichkeit mit Preis und Zeiten, geprüft im Dezember 2026.",
+      "facts": [
+        {
+          "k": "Kato Paphos und die Hotels",
+          "v": "Bus 612, 2 €, 17-mal am Tag, letzter um 01:00"
+        },
+        {
+          "k": "Zentrum von Paphos",
+          "v": "Bus 613, 2 €, 12-mal am Tag, letzter um 00:00"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 2- bis 4-mal am Tag"
+        },
+        {
+          "k": "Nikosia und Larnaka",
+          "v": "Kapnos-Shuttle, online buchen"
+        },
+        {
+          "k": "Taxi",
+          "v": "Stand vor der Ankunftshalle, rund um die Uhr, mit Taxameter"
+        },
+        {
+          "k": "Flüge",
+          "v": "Ankünfte und Abflüge live auf hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wo was ist",
+          "p": [
+            "Das Terminal ist klein: Von der Gepäckausgabe kommen Sie direkt in die Ankunftshalle. Dort sind auch die Schalter der Autovermieter. Einige lokale Firmen übergeben das Auto außerhalb des Flughafens und bringen Sie zuerst dorthin, lesen Sie also Ihren Voucher.",
+            "Der Taxistand ist rechts, wenn Sie die Halle verlassen. Busse und Shuttles halten direkt vor dem Ausgang der Ankunft.",
+            "Die Live-Anzeige der Ankünfte und Abflüge finden Sie auf der Website des Flughafens, hermesairports.com, unter Flight info, in Ortszeit."
+          ]
+        },
+        {
+          "h": "Tickets für die Busse in Paphos",
+          "dl": [
+            {
+              "t": "Einzelticket",
+              "d": "2 € tagsüber und 3 € nach 21:00, beim Fahrer. Ihr Koffer fährt kostenlos mit."
+            },
+            {
+              "t": "Tageskarte",
+              "d": "6,50 € beim Fahrer. Sie lohnt sich, wenn Sie umsteigen, zum Beispiel nach Coral Bay oder Polis."
+            },
+            {
+              "t": "Kinder",
+              "d": "Unter 6 Jahren kostenlos, von 6 bis 12 zum halben Preis."
+            }
+          ]
+        },
+        {
+          "h": "Taxipreise",
+          "p": [
+            "Taxis auf Zypern müssen das Taxameter einschalten. Tagsüber (06:01 bis 20:30) beträgt die Grundgebühr 3,80 €, dazu kommen 0,95 € pro km. Nachts sind es 4,80 € und 1,10 € pro km. Jeder Koffer kostet 1,40 €, an Feiertagen kommen 2 € hinzu.",
+            "Nach diesem Tarif kostet die Fahrt etwa 15 € nach Kato Paphos oder ins Zentrum, 30 € nach Coral Bay oder Peyia, 50 € nach Polis oder Latchi, 60 € nach Limassol und 140 € nach Nikosia, plus Gepäck und nachts etwa 15 % mehr. Das sind unsere eigenen Berechnungen nach dem offiziellen Tarif und den Straßenentfernungen. Die Fahrer am Stand verlangen oft mehr, vereinbaren Sie also vor dem Einsteigen das Taxameter."
+          ]
+        }
+      ],
+      "itemsH": "So kommen Sie vom Flughafen weg",
+      "itemsP": "Jeweils mit Ziel, Preis und Fahrzeiten.",
+      "items": {
+        "airport": {
+          "k": "Das Terminal und die Fluganzeige",
+          "p": [
+            "Ein kleines Terminal für alle Flüge. Der Website-Button öffnet die Live-Anzeige der Ankünfte und Abflüge."
+          ],
+          "chips": [
+            "Rund um die Uhr",
+            "Live-Fluganzeige"
+          ],
+          "n": "Internationaler Flughafen Paphos"
+        },
+        "bus612": {
+          "k": "Nach Kato Paphos und zur Hotelmeile",
+          "p": [
+            "Bus 612 fährt durch Geroskipou und über die Poseidonos Avenue an den meisten Strandhotels vorbei bis zum Busbahnhof Königsgräber in Chloraka. Er fährt täglich, auch an Feiertagen: 17 Abfahrten von 07:30 bis 01:00, etwa stündlich. Bis zum Hafengebiet dauert es 30 bis 40 Minuten."
+          ],
+          "chips": [
+            "2 €, nachts 3 €",
+            "17-mal am Tag",
+            "Letzter um 01:00"
+          ],
+          "n": "Bus 612"
+        },
+        "bus613": {
+          "k": "Ins Stadtzentrum",
+          "p": [
+            "Bus 613 fährt nach Karavella, zum Busbahnhof in der Oberstadt, wo die Busse nach Polis abfahren. Zwölf Abfahrten täglich, von 05:50 bis Mitternacht."
+          ],
+          "chips": [
+            "2 €, nachts 3 €",
+            "12-mal am Tag",
+            "Letzter um 00:00"
+          ],
+          "n": "Bus 613"
+        },
+        "lae": {
+          "k": "Nach Limassol",
+          "p": [
+            "Busse zur Station Agios Georgios Havouzas am Stadtrand von Limassol. Die Zeiten hängen vom Wochentag ab: zwei- bis viermal am Tag, und der letzte fährt zwischen 12:30 (Dienstag) und 20:15 (Montag). Tickets gibt es nicht online, sondern am Schalter der Firma. Die Fahrt dauert etwa eine Stunde."
+          ],
+          "chips": [
+            "10 €",
+            "2- bis 4-mal am Tag",
+            "Etwa 1 Stunde"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Nach Nikosia und zum Flughafen Larnaka",
+          "p": [
+            "Kapnos fährt vom Flughafen Paphos zur eigenen Station in Nikosia und zum Flughafen Larnaka, wo Anschluss an die Kapnos-Busse nach Ayia Napa und Protaras besteht. Kinder bis 12 fahren kostenlos. Reservieren Sie online bis eine Stunde vorher; ein Koffer bis 20 kg ist inklusive."
+          ],
+          "chips": [
+            "Online buchen",
+            "Koffer inklusive"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Überallhin, zu jeder Uhrzeit",
+          "p": [
+            "Der Stand ist rechts vor der Ankunftshalle, dort warten die ganze Nacht Wagen. Nach Tagestarif sind es etwa 15 € nach Paphos, 30 € nach Coral Bay und 50 € nach Polis."
+          ],
+          "chips": [
+            "Rund um die Uhr",
+            "Taxameter"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Für Akamas, Latchi und die Berge",
+          "p": [
+            "Mit dem Auto sind es 20 Minuten nach Paphos, 40 nach Coral Bay, eine Stunde nach Polis, Latchi oder Limassol und 75 Minuten nach Platres. Unsere Seite zeigt die Preise der lokalen Vermieter an diesem Flughafen."
+          ],
+          "chips": [
+            "Schalter in der Ankunftshalle",
+            "Latchi in 1 Stunde"
+          ],
+          "n": "Mietwagen"
+        }
+      },
+      "table": {
+        "h": "Flughafen Paphos: alle Wege auf einen Blick",
+        "note": "Preise für eine einfache Fahrt, Erwachsene. Zeiten nach den Fahrplänen vom Dezember 2026.",
+        "cols": [
+          "Verkehrsmittel",
+          "Wohin",
+          "Preis",
+          "Wie oft",
+          "Fahrzeit"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Paphos, Hotels, Station Königsgräber",
+            "2 €, nach 21:00 3 €",
+            "17-mal am Tag, 07:30–01:00",
+            "30–40 Minuten"
+          ],
+          "bus613": [
+            "Station Karavella, Stadtzentrum",
+            "2 €, nach 21:00 3 €",
+            "12-mal am Tag, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, Station Havouzas",
+            "10 €",
+            "2- bis 4-mal am Tag, der letzte 12:30–20:15",
+            "Etwa 1 Stunde"
+          ],
+          "kapnos": [
+            "Nikosia, Flughafen Larnaka",
+            "Bei der Buchung",
+            "Nach Fahrplan",
+            "—"
+          ],
+          "taxi": [
+            "Überallhin",
+            "Taxameter: ab 3,80 € + 0,95 € pro km",
+            "Rund um die Uhr",
+            "Paphos 20 Minuten"
+          ],
+          "car": [
+            "Überallhin",
+            "Mietpreis",
+            "Schalter zu den Flügen geöffnet",
+            "Polis 1 Stunde"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Mit Umsteigen",
+          "ul": [
+            "Coral Bay und Peyia: Bus 612 bis zur Station Königsgräber, dann Bus 615 nach Coral Bay. Kaufen Sie eine Tageskarte für 6,50 €.",
+            "Polis: Bus 613 bis Karavella, dann Bus 645, werktags etwa stündlich und am Wochenende alle ein bis zwei Stunden, der letzte um Mitternacht. Latchi liegt 3 km weiter, mit dem Taxi.",
+            "Platres und die Troodos-Dörfer: kein Bus ab Paphos. Nehmen Sie ein Auto oder ein Taxi, etwa 75 Minuten."
+          ]
+        },
+        {
+          "h": "Ankunft in der Nacht",
+          "p": [
+            "Der letzte 613 fährt um Mitternacht und der letzte 612 um 01:00, beide zum Nachttarif von 3 €. Der letzte Bus 615 nach Coral Bay fährt im Winter um Mitternacht und im Sommer um 00:40 an der Station Königsgräber ab, ein später 612 kann ihn also verpassen. Der Limassol Airport Express fährt spätestens bis 20:15, und nach Polis kommen Sie ab etwa 22:00 nicht mehr mit dem Bus.",
+            "Danach nehmen Sie ein Taxi oder buchen vorab einen Transfer."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Wie komme ich vom Flughafen Paphos nach Kato Paphos?",
+          "a": "Mit Bus 612: 2 € (3 € nach 21:00), 17-mal am Tag bis 01:00, 30 bis 40 Minuten bis zum Hafengebiet. Ein Taxi kostet nach Taxameter etwa 15 bis 20 €."
+        },
+        {
+          "q": "Gibt es einen Bus vom Flughafen Paphos nach Coral Bay?",
+          "a": "Nicht direkt. Nehmen Sie Bus 612 bis zur Station Königsgräber und steigen Sie in Bus 615 um. Eine Tageskarte für 6,50 € gilt für beide."
+        },
+        {
+          "q": "Wie komme ich vom Flughafen Paphos nach Limassol?",
+          "a": "Mit dem Limassol Airport Express: 10 €, zwei- bis viermal am Tag, etwa eine Stunde bis zur Station Havouzas. Ein Taxi kostet nach Tagestarif etwa 60 €."
+        },
+        {
+          "q": "Fahren die Flughafenbusse an Feiertagen?",
+          "a": "Ja. Die Busse 612 und 613 fahren an jedem Tag des Jahres nach demselben Fahrplan, auch an Weihnachten und Neujahr."
+        },
+        {
+          "q": "Wo sehe ich Ankünfte und Abflüge?",
+          "a": "Auf der Website des Flughafens, hermesairports.com, unter Flight info. Die Anzeige ist live und zeigt die Ortszeit."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מנמל התעופה פאפוס",
+      "h1": "נמל התעופה פאפוס: איך מגיעים לפאפוס, לקורל ביי, לפוליס וללימסול",
+      "seoTitle": "מנמל התעופה פאפוס לעיר: אוטובוסים, שאטלים ומוניות",
+      "desc": "איך מגיעים מנמל התעופה פאפוס (PFO) לקאטו פאפוס, למרכז העיר, לקורל ביי, לפוליס, ללימסול ולניקוסיה: קווים 612 ו־613, שאטלים ומחירי מוניות.",
+      "kicker": "שני אוטובוסים לעיר, שאטל ללימסול ותחנת מוניות, עם מחירים ושעות",
+      "lead": "נמל התעופה של פאפוס נמצא 15 ק״מ מזרחית לעיר. שני קווי אוטובוס נוסעים לפאפוס בכל יום בשנה, והאחרון יוצא אחרי חצות. שאטל נוסע ללימסול. לקורל ביי ולפוליס מחליפים אוטובוס בעיר. ללאצ'י, לאקמאס ולהרים פשוט יותר ברכב או במונית. הנה כל אפשרות עם המחיר והשעות שלה, כפי שבדקנו בדצמבר 2026.",
+      "facts": [
+        {
+          "k": "קאטו פאפוס והמלונות",
+          "v": "קו 612, €2, 17 יציאות ביום, האחרון ב־01:00"
+        },
+        {
+          "k": "מרכז העיר פאפוס",
+          "v": "קו 613, €2, 12 יציאות ביום, האחרון ב־00:00"
+        },
+        {
+          "k": "לימסול",
+          "v": "Limassol Airport Express, €10, 2 עד 4 יציאות ביום"
+        },
+        {
+          "k": "ניקוסיה ולרנקה",
+          "v": "שאטל Kapnos, בהזמנה באינטרנט"
+        },
+        {
+          "k": "מונית",
+          "v": "תחנה מחוץ לאולם הנכנסים, 24 שעות, לפי מונה"
+        },
+        {
+          "k": "טיסות",
+          "v": "נחיתות והמראות בזמן אמת באתר hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "איפה כל דבר נמצא",
+          "p": [
+            "הטרמינל קטן: מאיסוף המזוודות יוצאים ישר לאולם הנוסעים הנכנסים. שם נמצאים דלפקי השכרת הרכב. חלק מהחברות המקומיות מוסרות את הרכב מחוץ לנמל התעופה ומסיעות אתכם לשם קודם, אז קראו את השובר.",
+            "תחנת המוניות נמצאת מימין כשיוצאים מהאולם. האוטובוסים והשאטלים עוצרים ממש מחוץ ליציאה של אולם הנכנסים.",
+            "לוח הנחיתות וההמראות בזמן אמת נמצא באתר של נמל התעופה עצמו, hermesairports.com, תחת Flight info, לפי השעון המקומי."
+          ]
+        },
+        {
+          "h": "כרטיסים לאוטובוסים של פאפוס",
+          "dl": [
+            {
+              "t": "כרטיס בודד",
+              "d": "€2 ביום ו־€3 אחרי 21:00, קונים בעלייה לאוטובוס. המזוודה נוסעת בחינם."
+            },
+            {
+              "t": "כרטיס יומי",
+              "d": "€6.50, קונים בעלייה לאוטובוס. הוא משתלם אם מחליפים אוטובוס, למשל לקורל ביי או לפוליס."
+            },
+            {
+              "t": "ילדים",
+              "d": "עד גיל 6 בחינם, מגיל 6 עד 12 חצי מחיר."
+            }
+          ]
+        },
+        {
+          "h": "מחירי מוניות",
+          "p": [
+            "מוניות בקפריסין חייבות להפעיל מונה. ביום (06:01 עד 20:30) המונה מתחיל ב־€3.80 ומוסיף €0.95 לכל ק״מ. בלילה הוא מתחיל ב־€4.80 ומוסיף €1.10 לק״מ. כל מזוודה עולה €1.40, ובחגים יש תוספת של €2.",
+            "לפי התעריף הזה הנסיעה עולה בערך €15 לקאטו פאפוס או למרכז העיר, €30 לקורל ביי או לפגיה, €50 לפוליס או ללאצ'י, €60 ללימסול ו־€140 לניקוסיה, ועוד המזוודות, ובלילה כ־15% יותר. אלה החישובים שלנו לפי התעריף הרשמי ומרחקי הכביש. בתחנה מבקשים לא פעם יותר, אז סכמו על נסיעה לפי מונה לפני שאתם עולים."
+          ]
+        }
+      ],
+      "itemsH": "איך יוצאים מנמל התעופה",
+      "itemsP": "לכל אפשרות: לאן היא מגיעה, כמה היא עולה ומתי היא פועלת.",
+      "items": {
+        "airport": {
+          "k": "הטרמינל ולוח הטיסות",
+          "p": [
+            "טרמינל קטן אחד לכל הטיסות. הכפתור לאתר פותח את לוח הנחיתות וההמראות בזמן אמת."
+          ],
+          "chips": [
+            "24 שעות",
+            "לוח טיסות בזמן אמת"
+          ],
+          "n": "נמל התעופה הבינלאומי פאפוס"
+        },
+        "bus612": {
+          "k": "לקאטו פאפוס ולרצועת המלונות",
+          "p": [
+            "קו 612 עובר דרך ירוסקיפו ולאורך שדרות פוסידונוס, ליד רוב המלונות שעל החוף, עד תחנת האוטובוסים קברי המלכים בכלורקה. הוא פועל כל יום, כולל חגים: 17 יציאות מ־07:30 עד 01:00, בערך פעם בשעה. הנסיעה לאזור הנמל נמשכת 30 עד 40 דקות."
+          ],
+          "chips": [
+            "€2, בלילה €3",
+            "17 ביום",
+            "האחרון ב־01:00"
+          ],
+          "n": "קו 612"
+        },
+        "bus613": {
+          "k": "למרכז העיר",
+          "p": [
+            "קו 613 נוסע לקרוולה, תחנת האוטובוסים בעיר העליונה, שממנה יוצאים האוטובוסים לפוליס. 12 יציאות כל יום, מ־05:50 עד חצות."
+          ],
+          "chips": [
+            "€2, בלילה €3",
+            "12 ביום",
+            "האחרון ב־00:00"
+          ],
+          "n": "קו 613"
+        },
+        "lae": {
+          "k": "ללימסול",
+          "p": [
+            "אוטובוסים לתחנת אגיוס גאורגיוס חאבוזאס בקצה לימסול. השעות משתנות לפי היום בשבוע: שתיים עד ארבע יציאות ביום, והאחרונה יוצאת בין 12:30 (שלישי) ל־20:15 (שני). הכרטיסים לא נמכרים באינטרנט; קונים אותם בדלפק של החברה. הנסיעה נמשכת כשעה."
+          ],
+          "chips": [
+            "€10",
+            "2–4 ביום",
+            "כשעה"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "לניקוסיה ולנמל התעופה לרנקה",
+          "p": [
+            "Kapnos מפעילה אוטובוסים מנמל התעופה פאפוס לתחנה שלה בניקוסיה ולנמל התעופה לרנקה, ושם הם מתחברים לאוטובוסים שלה לאיה נאפה ולפרוטרס. ילדים עד גיל 12 נוסעים בחינם. הזמינו מקום באינטרנט עד שעה לפני היציאה; מזוודה אחת עד 20 ק״ג כלולה."
+          ],
+          "chips": [
+            "הזמנה באינטרנט",
+            "מזוודה כלולה"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "לכל מקום, בכל שעה",
+          "p": [
+            "תחנת המוניות נמצאת מחוץ לאולם הנכנסים, מימין, ומוניות מחכות שם כל הלילה. לפי תעריף היום זה בערך €15 לפאפוס, €30 לקורל ביי ו־€50 לפוליס."
+          ],
+          "chips": [
+            "24 שעות",
+            "מונה"
+          ],
+          "n": "מונית"
+        },
+        "car": {
+          "k": "לאקמאס, ללאצ'י ולהרים",
+          "p": [
+            "ברכב זה 20 דקות לפאפוס, 40 לקורל ביי, שעה לפוליס, ללאצ'י או ללימסול ו־75 דקות לפלטרס. בעמוד שלנו מופיעים המחירים של החברות המקומיות בנמל התעופה הזה."
+          ],
+          "chips": [
+            "דלפקים באולם הנכנסים",
+            "לאצ'י בשעה"
+          ],
+          "n": "השכרת רכב"
+        }
+      },
+      "table": {
+        "h": "נמל התעופה פאפוס: כל האפשרויות במבט אחד",
+        "note": "מחירים לכיוון אחד למבוגר. השעות לפי לוחות הזמנים שבתוקף בדצמבר 2026.",
+        "cols": [
+          "אפשרות",
+          "לאן",
+          "מחיר",
+          "תדירות",
+          "זמן נסיעה"
+        ],
+        "rows": {
+          "bus612": [
+            "קאטו פאפוס, מלונות, תחנת קברי המלכים",
+            "€2, אחרי 21:00 €3",
+            "17 ביום, 07:30–01:00",
+            "30–40 דקות"
+          ],
+          "bus613": [
+            "תחנת קרוולה, מרכז העיר",
+            "€2, אחרי 21:00 €3",
+            "12 ביום, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "לימסול, תחנת חאבוזאס",
+            "€10",
+            "2–4 ביום, האחרון 12:30–20:15",
+            "כשעה"
+          ],
+          "kapnos": [
+            "ניקוסיה, נמל התעופה לרנקה",
+            "לפי ההזמנה",
+            "לפי לוח הזמנים",
+            "—"
+          ],
+          "taxi": [
+            "לכל מקום",
+            "מונה: מ־€3.80 + €0.95 לק״מ",
+            "24 שעות",
+            "פאפוס 20 דקות"
+          ],
+          "car": [
+            "לכל מקום",
+            "מחיר ההשכרה",
+            "הדלפקים פתוחים בזמן הטיסות",
+            "פוליס שעה"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "עם החלפת אוטובוס",
+          "ul": [
+            "קורל ביי ופגיה: קו 612 לתחנת קברי המלכים, ומשם קו 615 לקורל ביי. קנו כרטיס יומי ב־€6.50.",
+            "פוליס: קו 613 לקרוולה, ומשם קו 645, בערך פעם בשעה בימי חול ופעם בשעה עד שעתיים בסוף השבוע, האחרון בחצות. לאצ'י נמצאת עוד 3 ק״מ משם, במונית.",
+            "פלטרס וכפרי הרי טרודוס: אין אוטובוס מפאפוס. סעו ברכב או במונית, כ־75 דקות."
+          ]
+        },
+        {
+          "h": "נחיתה בלילה",
+          "p": [
+            "קו 613 האחרון יוצא בחצות וקו 612 האחרון ב־01:00, שניהם בתעריף הלילה, €3. קו 615 האחרון לקורל ביי יוצא מתחנת קברי המלכים בחצות בחורף וב־00:40 בקיץ, כך שאם מגיעים בקו 612 מאוחר אפשר לפספס אותו. Limassol Airport Express מפסיק לפעול לכל המאוחר ב־20:15, ואחרי 22:00 בערך כבר אי אפשר להגיע לפוליס באוטובוס.",
+            "אחרי זה קחו מונית או הזמינו העברה מראש."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "איך מגיעים מנמל התעופה פאפוס לקאטו פאפוס?",
+          "a": "בקו 612: €2 (€3 אחרי 21:00), 17 יציאות ביום עד 01:00, 30 עד 40 דקות לאזור הנמל. מונית עולה בערך €15 עד €20 לפי המונה."
+        },
+        {
+          "q": "יש אוטובוס מנמל התעופה פאפוס לקורל ביי?",
+          "a": "לא ישיר. סעו בקו 612 לתחנת קברי המלכים והחליפו לקו 615. כרטיס יומי ב־€6.50 מכסה את שניהם."
+        },
+        {
+          "q": "איך מגיעים מנמל התעופה פאפוס ללימסול?",
+          "a": "ב־Limassol Airport Express: €10, שתיים עד ארבע יציאות ביום, כשעה עד תחנת חאבוזאס. מונית עולה כ־€60 לפי תעריף היום."
+        },
+        {
+          "q": "האוטובוסים מנמל התעופה פועלים בחגים?",
+          "a": "כן. קווים 612 ו־613 פועלים לפי אותו לוח זמנים בכל יום בשנה, כולל חג המולד והשנה החדשה."
+        },
+        {
+          "q": "איפה רואים נחיתות והמראות?",
+          "a": "באתר של נמל התעופה עצמו, hermesairports.com, תחת Flight info. הלוח מתעדכן בזמן אמת ומציג את השעון המקומי."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Z lotniska w Pafos",
+      "h1": "Lotnisko w Pafos: jak dojechać do Pafos, Coral Bay, Polis i Limassolu",
+      "seoTitle": "Z lotniska w Pafos do miasta: autobusy, shuttle, taksówki",
+      "desc": "Jak dojechać z lotniska w Pafos (PFO) do Kato Pafos, centrum, Coral Bay, Polis, Limassolu i Nikozji: autobusy 612 i 613, shuttle i ceny taksówek.",
+      "kicker": "Dwa autobusy do miasta, shuttle do Limassolu i postój taksówek, z cenami i godzinami",
+      "lead": "Lotnisko w Pafos leży 15 km na wschód od miasta. Dwa autobusy jeżdżą do Pafos codziennie przez cały rok, ostatni po północy, a shuttle kursuje do Limassolu. Do Coral Bay i Polis przesiadasz się w mieście. Do Latchi, na Akamas i w góry wygodniej dojechać samochodem albo taksówką. Poniżej każda opcja z ceną i godzinami, sprawdzone w grudniu 2026.",
+      "facts": [
+        {
+          "k": "Kato Pafos i hotele",
+          "v": "Autobus 612, 2 €, 17 kursów dziennie, ostatni o 01:00"
+        },
+        {
+          "k": "Centrum Pafos",
+          "v": "Autobus 613, 2 €, 12 kursów dziennie, ostatni o 00:00"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, od 2 do 4 kursów dziennie"
+        },
+        {
+          "k": "Nikozja i Larnaka",
+          "v": "Shuttle Kapnos, rezerwacja online"
+        },
+        {
+          "k": "Taksówka",
+          "v": "Postój przed halą przylotów, całą dobę, według taksometru"
+        },
+        {
+          "k": "Loty",
+          "v": "Przyloty i odloty na żywo na hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Gdzie co jest",
+          "p": [
+            "Terminal jest mały: z odbioru bagażu wychodzisz prosto do hali przylotów. Tam są stanowiska wypożyczalni samochodów. Niektóre lokalne firmy wydają auto poza lotniskiem i najpierw cię tam zawożą, więc przeczytaj voucher.",
+            "Postój taksówek jest po prawej, gdy wychodzisz z hali. Autobusy i shuttle zatrzymują się tuż przed wyjściem z hali przylotów.",
+            "Tablica przylotów i odlotów na żywo jest na stronie lotniska, hermesairports.com, w zakładce Flight info, w czasie lokalnym."
+          ]
+        },
+        {
+          "h": "Bilety na autobusy w Pafos",
+          "dl": [
+            {
+              "t": "Bilet jednorazowy",
+              "d": "2 € w dzień i 3 € po 21:00, do kupienia u kierowcy. Walizka jedzie za darmo."
+            },
+            {
+              "t": "Bilet dzienny",
+              "d": "6,50 € u kierowcy. Opłaca się, jeśli masz przesiadkę, na przykład do Coral Bay albo Polis."
+            },
+            {
+              "t": "Dzieci",
+              "d": "Poniżej 6 lat za darmo, od 6 do 12 lat za pół ceny."
+            }
+          ]
+        },
+        {
+          "h": "Ceny taksówek",
+          "p": [
+            "Taksówki na Cyprze muszą jeździć na taksometrze. W dzień (od 06:01 do 20:30) opłata startowa wynosi 3,80 €, a każdy kilometr to 0,95 €. W nocy start kosztuje 4,80 €, a kilometr 1,10 €. Każda walizka to 1,40 €, a w święta dochodzi 2 €.",
+            "Według tej taryfy kurs kosztuje około 15 € do Kato Pafos lub centrum, 30 € do Coral Bay lub Peyia, 50 € do Polis lub Latchi, 60 € do Limassolu i 140 € do Nikozji, plus bagaż, a w nocy około 15% więcej. To nasze wyliczenia na podstawie oficjalnej taryfy i odległości drogowych. Na postoju często żądają więcej, więc zanim wsiądziesz, umów się na jazdę według taksometru."
+          ]
+        }
+      ],
+      "itemsH": "Jak dojechać z lotniska",
+      "itemsP": "Przy każdej opcji: dokąd jedzie, ile kosztuje i kiedy kursuje.",
+      "items": {
+        "airport": {
+          "k": "Terminal i tablica lotów",
+          "p": [
+            "Jeden mały terminal dla wszystkich lotów. Przycisk strony otwiera tablicę przylotów i odlotów na żywo."
+          ],
+          "chips": [
+            "Całą dobę",
+            "Tablica lotów na żywo"
+          ],
+          "n": "Międzynarodowy port lotniczy Pafos"
+        },
+        "bus612": {
+          "k": "Do Kato Pafos i dzielnicy hotelowej",
+          "p": [
+            "Autobus 612 jedzie przez Geroskipou i aleją Poseidonos, obok większości nadmorskich hoteli, do dworca autobusowego przy Grobach Królewskich w Chlorace. Kursuje codziennie, także w święta: 17 odjazdów od 07:30 do 01:00, mniej więcej co godzinę. Jazda w okolice portu trwa od 30 do 40 minut."
+          ],
+          "chips": [
+            "2 €, w nocy 3 €",
+            "17 dziennie",
+            "Ostatni o 01:00"
+          ],
+          "n": "Autobus 612"
+        },
+        "bus613": {
+          "k": "Do centrum miasta",
+          "p": [
+            "Autobus 613 jedzie na dworzec Karavella w górnym mieście, skąd odjeżdżają autobusy do Polis. Dwanaście odjazdów codziennie, od 05:50 do północy."
+          ],
+          "chips": [
+            "2 €, w nocy 3 €",
+            "12 dziennie",
+            "Ostatni o 00:00"
+          ],
+          "n": "Autobus 613"
+        },
+        "lae": {
+          "k": "Do Limassolu",
+          "p": [
+            "Autokary do stacji Agios Georgios Havouzas na skraju Limassolu. Godziny zależą od dnia tygodnia: od dwóch do czterech kursów dziennie, a ostatni odjeżdża między 12:30 (wtorek) a 20:15 (poniedziałek). Biletów nie kupisz online; sprzedaje je stanowisko firmy. Jazda trwa około godziny."
+          ],
+          "chips": [
+            "10 €",
+            "2–4 dziennie",
+            "Około 1 godziny"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Do Nikozji i na lotnisko w Larnace",
+          "p": [
+            "Kapnos kursuje z lotniska w Pafos do swojej stacji w Nikozji i na lotnisko w Larnace, gdzie można przesiąść się na jego autokary do Ayia Napy i Protaras. Dzieci do 12 lat jeżdżą za darmo. Zarezerwuj miejsce online najpóźniej godzinę przed odjazdem; jedna walizka do 20 kg jest w cenie."
+          ],
+          "chips": [
+            "Rezerwacja online",
+            "Walizka w cenie"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Dokądkolwiek, o każdej porze",
+          "p": [
+            "Postój jest przed halą przylotów, po prawej, a auta czekają tam całą noc. Według taryfy dziennej to około 15 € do Pafos, 30 € do Coral Bay i 50 € do Polis."
+          ],
+          "chips": [
+            "Całą dobę",
+            "Taksometr"
+          ],
+          "n": "Taksówka"
+        },
+        "car": {
+          "k": "Na Akamas, do Latchi i w góry",
+          "p": [
+            "Samochodem jedziesz 20 minut do Pafos, 40 do Coral Bay, godzinę do Polis, Latchi lub Limassolu i 75 minut do Platres. Na naszej stronie znajdziesz ceny lokalnych firm na tym lotnisku."
+          ],
+          "chips": [
+            "Stanowiska w hali przylotów",
+            "Latchi w 1 godzinę"
+          ],
+          "n": "Wynajem samochodu"
+        }
+      },
+      "table": {
+        "h": "Lotnisko w Pafos: wszystkie opcje w skrócie",
+        "note": "Ceny w jedną stronę za osobę dorosłą. Godziny według rozkładów obowiązujących w grudniu 2026.",
+        "cols": [
+          "Sposób",
+          "Dokąd",
+          "Cena",
+          "Jak często",
+          "Czas"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Pafos, hotele, dworzec przy Grobach Królewskich",
+            "2 €, po 21:00 3 €",
+            "17 dziennie, 07:30–01:00",
+            "30–40 minut"
+          ],
+          "bus613": [
+            "Dworzec Karavella, centrum",
+            "2 €, po 21:00 3 €",
+            "12 dziennie, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, stacja Havouzas",
+            "10 €",
+            "2–4 dziennie, ostatni 12:30–20:15",
+            "Około 1 godziny"
+          ],
+          "kapnos": [
+            "Nikozja, lotnisko w Larnace",
+            "Przy rezerwacji",
+            "Według rozkładu",
+            "—"
+          ],
+          "taxi": [
+            "Dokądkolwiek",
+            "Taksometr: od 3,80 € + 0,95 € za km",
+            "Całą dobę",
+            "Pafos 20 minut"
+          ],
+          "car": [
+            "Dokądkolwiek",
+            "Cena wynajmu",
+            "Stanowiska otwarte na przyloty",
+            "Polis 1 godzina"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Z przesiadką",
+          "ul": [
+            "Coral Bay i Peyia: autobus 612 do dworca przy Grobach Królewskich, potem autobus 615 do Coral Bay. Kup bilet dzienny za 6,50 €.",
+            "Polis: autobus 613 na dworzec Karavella, potem autobus 645, w dni robocze mniej więcej co godzinę, a w weekendy co godzinę lub dwie, ostatni o północy. Latchi leży 3 km dalej, dojedziesz tam taksówką.",
+            "Platres i wioski w górach Troodos: z Pafos nie ma autobusu. Jedź samochodem albo taksówką, około 75 minut."
+          ]
+        },
+        {
+          "h": "Przylot w nocy",
+          "p": [
+            "Ostatni 613 odjeżdża o północy, a ostatni 612 o 01:00, oba według taryfy nocnej, 3 €. Ostatni autobus 615 do Coral Bay odjeżdża z dworca przy Grobach Królewskich o północy zimą i o 00:40 latem, więc po późnym 612 możesz już na niego nie zdążyć. Limassol Airport Express kończy kursy najpóźniej o 20:15, a do Polis po około 22:00 autobusem już nie dojedziesz.",
+            "Później weź taksówkę albo zarezerwuj transfer z wyprzedzeniem."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Jak dojechać z lotniska w Pafos do Kato Pafos?",
+          "a": "Autobusem 612: 2 € (3 € po 21:00), 17 kursów dziennie do 01:00, od 30 do 40 minut w okolice portu. Taksówka według taksometru kosztuje około 15–20 €."
+        },
+        {
+          "q": "Czy z lotniska w Pafos jeździ autobus do Coral Bay?",
+          "a": "Nie bezpośrednio. Jedź autobusem 612 do dworca przy Grobach Królewskich i przesiądź się do autobusu 615. Bilet dzienny za 6,50 € obejmuje oba."
+        },
+        {
+          "q": "Jak dojechać z lotniska w Pafos do Limassolu?",
+          "a": "Limassol Airport Express: 10 €, od dwóch do czterech kursów dziennie, około godziny do stacji Havouzas. Taksówka według taryfy dziennej kosztuje około 60 €."
+        },
+        {
+          "q": "Czy autobusy z lotniska kursują w święta?",
+          "a": "Tak. Autobusy 612 i 613 jeżdżą według tego samego rozkładu każdego dnia w roku, także w Boże Narodzenie i Nowy Rok."
+        },
+        {
+          "q": "Gdzie sprawdzę przyloty i odloty?",
+          "a": "Na stronie lotniska, hermesairports.com, w zakładce Flight info. Tablica działa na żywo i pokazuje czas lokalny."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Från Paphos flygplats",
+      "h1": "Paphos flygplats: så tar du dig till Paphos, Coral Bay, Polis och Limassol",
+      "seoTitle": "Paphos flygplats till stan: bussar, shuttlar och taxi",
+      "desc": "Så tar du dig från Paphos flygplats (PFO) till Kato Paphos, stan, Coral Bay, Polis, Limassol och Nicosia: buss 612 och 613, shuttlar och taxipriser.",
+      "kicker": "Två bussar in till stan, en shuttle till Limassol och taxikön, med priser och tider",
+      "lead": "Paphos flygplats ligger 15 km öster om stan. Två bussar går in till Paphos alla dagar om året, den sista efter midnatt, och en shuttle går till Limassol. Till Coral Bay och Polis byter du buss i stan. Till Latchi, Akamas och bergen är bil eller taxi enklare. Här är varje alternativ med pris och tider, kontrollerat i december 2026.",
+      "facts": [
+        {
+          "k": "Kato Paphos och hotellen",
+          "v": "Buss 612, 2 €, 17 avgångar om dagen, sista kl. 01.00"
+        },
+        {
+          "k": "Paphos centrum",
+          "v": "Buss 613, 2 €, 12 avgångar om dagen, sista kl. 00.00"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 2–4 avgångar om dagen"
+        },
+        {
+          "k": "Nicosia och Larnaca",
+          "v": "Kapnos shuttle, bokas på nätet"
+        },
+        {
+          "k": "Taxi",
+          "v": "Taxikö utanför ankomsthallen, dygnet runt, med taxameter"
+        },
+        {
+          "k": "Flyg",
+          "v": "Ankomster och avgångar i realtid på hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Var allt finns",
+          "p": [
+            "Terminalen är liten: från bagageutlämningen kommer du rakt ut i ankomsthallen. Där finns hyrbilsdiskarna. Vissa lokala bolag lämnar ut bilen utanför flygplatsen och kör dig dit först, så läs din voucher.",
+            "Taxikön ligger till höger när du går ut ur hallen. Bussarna och shuttlarna stannar precis utanför ankomsthallens utgång.",
+            "Tavlan med ankomster och avgångar i realtid finns på flygplatsens egen webbplats, hermesairports.com, under Flight info, i lokal tid."
+          ]
+        },
+        {
+          "h": "Biljetter till bussarna i Paphos",
+          "dl": [
+            {
+              "t": "Enkelbiljett",
+              "d": "2 € på dagen och 3 € efter kl. 21.00, köps hos föraren. Resväskan åker gratis."
+            },
+            {
+              "t": "Dagbiljett",
+              "d": "6,50 € hos föraren. Den lönar sig om du byter buss, till exempel till Coral Bay eller Polis."
+            },
+            {
+              "t": "Barn",
+              "d": "Under 6 år gratis, 6–12 år halva priset."
+            }
+          ]
+        },
+        {
+          "h": "Taxipriser",
+          "p": [
+            "Taxibilar på Cypern måste köra med taxameter. På dagen (06.01–20.30) börjar den på 3,80 € och lägger till 0,95 € per km. På natten börjar den på 4,80 € och lägger till 1,10 € per km. Varje resväska kostar 1,40 €, och på helgdagar tillkommer 2 €.",
+            "Enligt den taxan kostar resan cirka 15 € till Kato Paphos eller centrum, 30 € till Coral Bay eller Peyia, 50 € till Polis eller Latchi, 60 € till Limassol och 140 € till Nicosia, plus bagage och cirka 15 % mer på natten. Det är våra egna uträkningar utifrån den officiella taxan och vägavstånden. Vid taxikön begärs ofta mer, så kom överens om taxameter innan du sätter dig i bilen."
+          ]
+        }
+      ],
+      "itemsH": "Så tar du dig från flygplatsen",
+      "itemsP": "Varje alternativ med vart det går, vad det kostar och när det går.",
+      "items": {
+        "airport": {
+          "k": "Terminalen och flygtavlan",
+          "p": [
+            "En liten terminal för alla flyg. Knappen till webbplatsen öppnar tavlan med ankomster och avgångar i realtid."
+          ],
+          "chips": [
+            "Dygnet runt",
+            "Flygtavla i realtid"
+          ],
+          "n": "Paphos internationella flygplats"
+        },
+        "bus612": {
+          "k": "Till Kato Paphos och hotellstråket",
+          "p": [
+            "Buss 612 går genom Geroskipou och längs Poseidonos Avenue, förbi de flesta hotellen vid havet, till busstationen vid Kungagravarna i Chloraka. Den går alla dagar, även helgdagar: 17 avgångar kl. 07.30–01.00, ungefär en i timmen. Resan till hamnområdet tar 30–40 minuter."
+          ],
+          "chips": [
+            "2 €, på natten 3 €",
+            "17 om dagen",
+            "Sista kl. 01.00"
+          ],
+          "n": "Buss 612"
+        },
+        "bus613": {
+          "k": "Till centrum",
+          "p": [
+            "Buss 613 går till Karavella, busstationen i övre stan, där bussarna till Polis utgår. Tolv avgångar varje dag, från 05.50 till midnatt."
+          ],
+          "chips": [
+            "2 €, på natten 3 €",
+            "12 om dagen",
+            "Sista kl. 00.00"
+          ],
+          "n": "Buss 613"
+        },
+        "lae": {
+          "k": "Till Limassol",
+          "p": [
+            "Bussar till stationen Agios Georgios Havouzas i utkanten av Limassol. Tiderna skiljer sig mellan veckodagarna: två till fyra avgångar om dagen, och den sista går mellan kl. 12.30 (tisdag) och 20.15 (måndag). Biljetter säljs inte på nätet; köp dem i bolagets disk. Resan tar cirka en timme."
+          ],
+          "chips": [
+            "10 €",
+            "2–4 om dagen",
+            "Cirka 1 timme"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Till Nicosia och Larnacas flygplats",
+          "p": [
+            "Kapnos kör bussar från Paphos flygplats till sin station i Nicosia och till Larnacas flygplats, där de ansluter till bolagets bussar till Ayia Napa och Protaras. Barn upp till 12 år åker gratis. Boka plats på nätet senast en timme innan; en resväska på upp till 20 kg ingår."
+          ],
+          "chips": [
+            "Boka på nätet",
+            "Resväska ingår"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Vart som helst, när som helst",
+          "p": [
+            "Taxikön ligger utanför ankomsthallen till höger, och bilarna väntar där hela natten. Med dagtaxa är det cirka 15 € till Paphos, 30 € till Coral Bay och 50 € till Polis."
+          ],
+          "chips": [
+            "Dygnet runt",
+            "Taxameter"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Till Akamas, Latchi och bergen",
+          "p": [
+            "Med bil tar det 20 minuter till Paphos, 40 till Coral Bay, en timme till Polis, Latchi eller Limassol och 75 minuter till Platres. På vår sida ser du priserna hos de lokala bolagen på den här flygplatsen."
+          ],
+          "chips": [
+            "Diskar i ankomsthallen",
+            "Latchi på 1 timme"
+          ],
+          "n": "Hyrbil"
+        }
+      },
+      "table": {
+        "h": "Paphos flygplats: alla alternativ i överblick",
+        "note": "Priser för en vuxen, enkel resa. Tider enligt tidtabellerna som gäller i december 2026.",
+        "cols": [
+          "Sätt",
+          "Vart",
+          "Pris",
+          "Hur ofta",
+          "Restid"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Paphos, hotell, stationen vid Kungagravarna",
+            "2 €, efter 21.00 3 €",
+            "17 om dagen, 07.30–01.00",
+            "30–40 minuter"
+          ],
+          "bus613": [
+            "Karavella station, centrum",
+            "2 €, efter 21.00 3 €",
+            "12 om dagen, 05.50–00.00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, Havouzas station",
+            "10 €",
+            "2–4 om dagen, den sista 12.30–20.15",
+            "Cirka 1 timme"
+          ],
+          "kapnos": [
+            "Nicosia, Larnacas flygplats",
+            "Vid bokning",
+            "Enligt tidtabell",
+            "—"
+          ],
+          "taxi": [
+            "Vart som helst",
+            "Taxameter: från 3,80 € + 0,95 € per km",
+            "Dygnet runt",
+            "Paphos 20 minuter"
+          ],
+          "car": [
+            "Vart som helst",
+            "Hyrpriset",
+            "Diskarna öppna vid flygen",
+            "Polis 1 timme"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Med bussbyte",
+          "ul": [
+            "Coral Bay och Peyia: buss 612 till stationen vid Kungagravarna, sedan buss 615 till Coral Bay. Köp en dagbiljett för 6,50 €.",
+            "Polis: buss 613 till Karavella, sedan buss 645, ungefär en i timmen på vardagar och var eller varannan timme på helgerna, den sista vid midnatt. Latchi ligger 3 km längre bort, dit tar du taxi.",
+            "Platres och byarna i Troodos: ingen buss från Paphos. Ta bil eller taxi, cirka 75 minuter."
+          ]
+        },
+        {
+          "h": "Landning på natten",
+          "p": [
+            "Sista 613 går vid midnatt och sista 612 kl. 01.00, båda till nattpriset 3 €. Sista buss 615 till Coral Bay går från stationen vid Kungagravarna vid midnatt på vintern och kl. 00.40 på sommaren, så med en sen 612 kan du missa den. Limassol Airport Express slutar gå senast kl. 20.15, och efter ungefär kl. 22.00 kommer du inte till Polis med buss.",
+            "Därefter tar du taxi eller bokar transfer i förväg."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Hur tar jag mig från Paphos flygplats till Kato Paphos?",
+          "a": "Med buss 612: 2 € (3 € efter kl. 21.00), 17 avgångar om dagen fram till kl. 01.00, 30–40 minuter till hamnområdet. En taxi kostar cirka 15–20 € med taxameter."
+        },
+        {
+          "q": "Går det buss från Paphos flygplats till Coral Bay?",
+          "a": "Inte direkt. Ta buss 612 till stationen vid Kungagravarna och byt till buss 615. En dagbiljett för 6,50 € gäller på båda."
+        },
+        {
+          "q": "Hur tar jag mig från Paphos flygplats till Limassol?",
+          "a": "Med Limassol Airport Express: 10 €, två till fyra avgångar om dagen, cirka en timme till Havouzas station. En taxi kostar cirka 60 € med dagtaxa."
+        },
+        {
+          "q": "Går flygplatsbussarna på helgdagar?",
+          "a": "Ja. Buss 612 och 613 har samma tidtabell alla dagar om året, även på jul och nyår."
+        },
+        {
+          "q": "Var ser jag ankomster och avgångar?",
+          "a": "På flygplatsens egen webbplats, hermesairports.com, under Flight info. Tavlan uppdateras i realtid och visar lokal tid."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "De la aeroportul Paphos",
+      "h1": "Aeroportul Paphos: cum ajungi în Paphos, Coral Bay, Polis și Limassol",
+      "seoTitle": "Aeroportul Paphos – oraș: autobuze, shuttle, taxi",
+      "desc": "Cum ajungi de la Aeroportul Paphos (PFO) la Kato Paphos, în oraș, la Coral Bay, Polis, Limassol și Nicosia: autobuzele 612 și 613, shuttle, tarife de taxi.",
+      "kicker": "Două autobuze spre oraș, un shuttle spre Limassol și stația de taxi, cu tarife și ore",
+      "lead": "Aeroportul Paphos e la 15 km est de oraș. Două autobuze merg în Paphos în fiecare zi a anului, ultimul după miezul nopții, iar un shuttle merge la Limassol. Spre Coral Bay și Polis schimbi autobuzul în oraș. Spre Latchi, Akamas și munți e mai simplu cu mașina sau cu taxiul. Mai jos găsești fiecare variantă, cu tariful și orele, verificate în decembrie 2026.",
+      "facts": [
+        {
+          "k": "Kato Paphos și hotelurile",
+          "v": "Autobuzul 612, 2 €, 17 curse pe zi, ultima la 01:00"
+        },
+        {
+          "k": "Centrul orașului Paphos",
+          "v": "Autobuzul 613, 2 €, 12 curse pe zi, ultima la 00:00"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 2–4 curse pe zi"
+        },
+        {
+          "k": "Nicosia și Larnaca",
+          "v": "Shuttle Kapnos, cu rezervare online"
+        },
+        {
+          "k": "Taxi",
+          "v": "Stație în fața sosirilor, non-stop, cu aparat de taxat"
+        },
+        {
+          "k": "Zboruri",
+          "v": "Sosiri și plecări în timp real pe hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Unde găsești totul",
+          "p": [
+            "Terminalul e mic: de la banda de bagaje ieși direct în hala de sosiri. Acolo sunt și ghișeele de închirieri auto. Unele companii locale predau mașina în afara aeroportului și te duc mai întâi până acolo, așa că citește voucherul.",
+            "Stația de taxi e pe dreapta când ieși din hală. Autobuzele și shuttle-urile opresc chiar lângă ieșirea de la sosiri.",
+            "Tabloul de sosiri și plecări în timp real e pe site-ul aeroportului, hermesairports.com, la Flight info, cu ora locală."
+          ]
+        },
+        {
+          "h": "Bilete pentru autobuzele din Paphos",
+          "dl": [
+            {
+              "t": "Bilet simplu",
+              "d": "2 € ziua și 3 € după 21:00, de la șofer. Valiza călătorește gratis."
+            },
+            {
+              "t": "Bilet de o zi",
+              "d": "6,50 € de la șofer. Merită dacă schimbi autobuzul, de exemplu spre Coral Bay sau Polis."
+            },
+            {
+              "t": "Copii",
+              "d": "Sub 6 ani gratis, între 6 și 12 ani jumătate de preț."
+            }
+          ]
+        },
+        {
+          "h": "Tarife de taxi",
+          "p": [
+            "În Cipru, taxiurile sunt obligate să pornească aparatul de taxat. Ziua (06:01–20:30), tariful pornește de la 3,80 € și adaugă 0,95 € pe km. Noaptea pornește de la 4,80 € și adaugă 1,10 € pe km. Fiecare valiză costă 1,40 €, iar în zilele de sărbătoare legală se mai adaugă 2 €.",
+            "După acest tarif, cursa costă cam 15 € până în Kato Paphos sau în centru, 30 € până la Coral Bay sau Peyia, 50 € până la Polis sau Latchi, 60 € până la Limassol și 140 € până la Nicosia, plus bagajele, iar noaptea cu circa 15% mai mult. Sunt calculele noastre, după tariful oficial și distanțele pe șosea. Șoferii din stație cer adesea mai mult, așa că stabiliți dinainte că mergeți cu aparatul pornit."
+          ]
+        }
+      ],
+      "itemsH": "Cum pleci de la aeroport",
+      "itemsP": "Fiecare variantă, cu destinația, prețul și programul.",
+      "items": {
+        "airport": {
+          "k": "Terminalul și tabloul zborurilor",
+          "p": [
+            "Un singur terminal mic pentru toate zborurile. Butonul către site deschide tabloul de sosiri și plecări în timp real."
+          ],
+          "chips": [
+            "Non-stop",
+            "Zboruri în timp real"
+          ],
+          "n": "Aeroportul Internațional Paphos"
+        },
+        "bus612": {
+          "k": "Spre Kato Paphos și zona hotelurilor",
+          "p": [
+            "Autobuzul 612 trece prin Geroskipou și de-a lungul bulevardului Poseidonos, pe lângă majoritatea hotelurilor de pe malul mării, până la stația Mormintele Regilor din Chloraka. Circulă în fiecare zi, inclusiv de sărbători: 17 plecări între 07:30 și 01:00, cam o dată pe oră. Până în zona portului faci 30–40 de minute."
+          ],
+          "chips": [
+            "2 €, noaptea 3 €",
+            "17 pe zi",
+            "Ultima la 01:00"
+          ],
+          "n": "Autobuzul 612"
+        },
+        "bus613": {
+          "k": "Spre centrul orașului",
+          "p": [
+            "Autobuzul 613 merge la Karavella, autogara din orașul de sus, de unde pleacă autobuzele spre Polis. Douăsprezece plecări în fiecare zi, între 05:50 și miezul nopții."
+          ],
+          "chips": [
+            "2 €, noaptea 3 €",
+            "12 pe zi",
+            "Ultima la 00:00"
+          ],
+          "n": "Autobuzul 613"
+        },
+        "lae": {
+          "k": "Spre Limassol",
+          "p": [
+            "Autocare până la stația Agios Georgios Havouzas, la marginea orașului Limassol. Orele diferă după ziua săptămânii: două până la patru curse pe zi, iar ultima pleacă între 12:30 (marți) și 20:15 (luni). Biletele nu se vând online, le cumperi de la ghișeul companiei. Drumul durează cam o oră."
+          ],
+          "chips": [
+            "10 €",
+            "2–4 pe zi",
+            "Cam 1 oră"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Spre Nicosia și Aeroportul Larnaca",
+          "p": [
+            "Kapnos are autocare de la Aeroportul Paphos până la stația sa din Nicosia și până la Aeroportul Larnaca, unde au legătură cu autocarele companiei spre Ayia Napa și Protaras. Copiii până la 12 ani călătoresc gratis. Rezervă locul online până cu o oră înainte; o valiză de până la 20 kg e inclusă."
+          ],
+          "chips": [
+            "Rezervare online",
+            "Valiza inclusă"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Oriunde, la orice oră",
+          "p": [
+            "Stația e în fața halei de sosiri, pe dreapta, iar mașinile așteaptă acolo toată noaptea. Ziua, după aparat, costă cam 15 € până în Paphos, 30 € până la Coral Bay și 50 € până la Polis."
+          ],
+          "chips": [
+            "Non-stop",
+            "Aparat de taxat"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Pentru Akamas, Latchi și munți",
+          "p": [
+            "Cu mașina faci 20 de minute până în Paphos, 40 până la Coral Bay, o oră până la Polis, Latchi sau Limassol și 75 de minute până la Platres. Pagina noastră arată prețurile companiilor locale din acest aeroport."
+          ],
+          "chips": [
+            "Ghișee la sosiri",
+            "Latchi într-o oră"
+          ],
+          "n": "Mașină închiriată"
+        }
+      },
+      "table": {
+        "h": "Aeroportul Paphos: toate variantele, pe scurt",
+        "note": "Tarife dus, pentru un adult. Orele după programele în vigoare în decembrie 2026.",
+        "cols": [
+          "Variantă",
+          "Destinație",
+          "Tarif",
+          "Frecvență",
+          "Durată"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Paphos, hoteluri, stația Mormintele Regilor",
+            "2 €, după 21:00 3 €",
+            "17 pe zi, 07:30–01:00",
+            "30–40 de minute"
+          ],
+          "bus613": [
+            "Stația Karavella, centrul orașului",
+            "2 €, după 21:00 3 €",
+            "12 pe zi, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, stația Havouzas",
+            "10 €",
+            "2–4 pe zi, ultima 12:30–20:15",
+            "Cam 1 oră"
+          ],
+          "kapnos": [
+            "Nicosia, Aeroportul Larnaca",
+            "La rezervare",
+            "După program",
+            "—"
+          ],
+          "taxi": [
+            "Oriunde",
+            "Aparat: de la 3,80 € + 0,95 €/km",
+            "Non-stop",
+            "Paphos 20 de minute"
+          ],
+          "car": [
+            "Oriunde",
+            "Prețul închirierii",
+            "Ghișee deschise la sosirea zborurilor",
+            "Polis 1 oră"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Cu schimbare de autobuz",
+          "ul": [
+            "Coral Bay și Peyia: autobuzul 612 până la stația Mormintele Regilor, apoi autobuzul 615 până la Coral Bay. Ia un bilet de o zi, cu 6,50 €.",
+            "Polis: autobuzul 613 până la Karavella, apoi autobuzul 645, cam o dată pe oră în zilele lucrătoare și la una-două ore în weekend, ultimul la miezul nopții. Latchi e cu 3 km mai departe, cu taxiul.",
+            "Platres și satele din Troodos: nu există autobuz din Paphos. Ia mașina sau un taxi, cam 75 de minute."
+          ]
+        },
+        {
+          "h": "Dacă aterizezi noaptea",
+          "p": [
+            "Ultimul 613 pleacă la miezul nopții, iar ultimul 612 la 01:00, ambele cu tariful de noapte de 3 €. Ultimul autobuz 615 spre Coral Bay pleacă din stația Mormintele Regilor la miezul nopții iarna și la 00:40 vara, așa că un 612 târziu îl poate rata. Limassol Airport Express nu mai circulă după 20:15 cel târziu, iar după ora 22:00, aproximativ, nu mai ajungi cu autobuzul la Polis.",
+            "După aceea, ia un taxi sau rezervă din timp un transfer."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Cum ajung de la Aeroportul Paphos la Kato Paphos?",
+          "a": "Cu autobuzul 612: 2 € (3 € după 21:00), 17 curse pe zi până la 01:00, 30–40 de minute până în zona portului. Un taxi costă cam 15–20 € după aparat."
+        },
+        {
+          "q": "Există autobuz de la Aeroportul Paphos la Coral Bay?",
+          "a": "Nu direct. Ia autobuzul 612 până la stația Mormintele Regilor și schimbă pe autobuzul 615. Un bilet de o zi, de 6,50 €, le acoperă pe amândouă."
+        },
+        {
+          "q": "Cum ajung de la Aeroportul Paphos la Limassol?",
+          "a": "Cu Limassol Airport Express: 10 €, două până la patru curse pe zi, cam o oră până la stația Havouzas. Un taxi costă ziua, după aparat, cam 60 €."
+        },
+        {
+          "q": "Circulă autobuzele de la aeroport în zilele de sărbătoare?",
+          "a": "Da. Autobuzele 612 și 613 au același program în fiecare zi a anului, inclusiv de Crăciun și de Anul Nou."
+        },
+        {
+          "q": "Unde văd sosirile și plecările?",
+          "a": "Pe site-ul aeroportului, hermesairports.com, la Flight info. Tabloul se actualizează în timp real și arată ora locală."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Depuis l'aéroport de Paphos",
+      "h1": "Aéroport de Paphos : rejoindre Paphos, Coral Bay, Polis et Limassol",
+      "seoTitle": "Aéroport de Paphos : bus, navettes et taxis vers la ville",
+      "desc": "Comment aller de l'aéroport de Paphos (PFO) à Kato Paphos, au centre, à Coral Bay, Polis, Limassol et Nicosie : bus 612 et 613, navettes, prix des taxis.",
+      "kicker": "Deux bus vers la ville, une navette pour Limassol et la station de taxis, avec tarifs et horaires",
+      "lead": "L'aéroport de Paphos se trouve à 15 km à l'est de la ville. Deux bus rejoignent Paphos tous les jours de l'année, le dernier après minuit, et une navette dessert Limassol. Pour Coral Bay et Polis, on change de bus en ville. Pour Latchi, l'Akamas et les montagnes, la voiture ou le taxi est plus simple. Voici chaque option avec son tarif et ses horaires, vérifiés en décembre 2026.",
+      "facts": [
+        {
+          "k": "Kato Paphos et les hôtels",
+          "v": "Bus 612, 2 €, 17 départs par jour, dernier à 01:00"
+        },
+        {
+          "k": "Centre-ville de Paphos",
+          "v": "Bus 613, 2 €, 12 départs par jour, dernier à 00:00"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 2 à 4 départs par jour"
+        },
+        {
+          "k": "Nicosie et Larnaca",
+          "v": "Navette Kapnos, réservation en ligne"
+        },
+        {
+          "k": "Taxi",
+          "v": "Station devant les arrivées, 24 h/24, au compteur"
+        },
+        {
+          "k": "Vols",
+          "v": "Arrivées et départs en direct sur hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Où trouver quoi",
+          "p": [
+            "Le terminal est petit : en sortant de la livraison des bagages, vous arrivez directement dans le hall des arrivées. Les comptoirs de location de voitures s'y trouvent. Certains loueurs locaux remettent la voiture hors de l'aéroport et vous y conduisent d'abord : lisez bien votre bon de réservation.",
+            "La station de taxis est sur la droite en sortant du hall. Les bus et les navettes s'arrêtent juste devant la sortie des arrivées.",
+            "Le tableau des arrivées et des départs en direct se trouve sur le site de l'aéroport, hermesairports.com, rubrique Flight info, en heure locale."
+          ]
+        },
+        {
+          "h": "Billets pour les bus de Paphos",
+          "dl": [
+            {
+              "t": "Ticket simple",
+              "d": "2 € de jour et 3 € après 21:00, à acheter auprès du chauffeur. Votre valise voyage gratuitement."
+            },
+            {
+              "t": "Ticket journée",
+              "d": "6,50 € auprès du chauffeur. Il est rentable si vous changez de bus, par exemple pour Coral Bay ou Polis."
+            },
+            {
+              "t": "Enfants",
+              "d": "Gratuit pour les moins de 6 ans, demi-tarif de 6 à 12 ans."
+            }
+          ]
+        },
+        {
+          "h": "Prix des taxis",
+          "p": [
+            "À Chypre, les taxis doivent mettre le compteur. De jour (de 06:01 à 20:30), il démarre à 3,80 € et ajoute 0,95 € par km. La nuit, il démarre à 4,80 € et ajoute 1,10 € par km. Chaque valise coûte 1,40 €, et les jours fériés, il faut compter 2 € de plus.",
+            "Selon ce tarif, la course coûte environ 15 € jusqu'à Kato Paphos ou le centre-ville, 30 € jusqu'à Coral Bay ou Peyia, 50 € jusqu'à Polis ou Latchi, 60 € jusqu'à Limassol et 140 € jusqu'à Nicosie, bagages en plus, et environ 15 % de plus la nuit. Ce sont nos calculs, d'après le tarif officiel et les distances par la route. À la station, les chauffeurs demandent souvent plus : mettez-vous d'accord sur le compteur avant de monter."
+          ]
+        }
+      ],
+      "itemsH": "Comment quitter l'aéroport",
+      "itemsP": "Pour chaque option : la destination, le prix et les horaires.",
+      "items": {
+        "airport": {
+          "k": "Le terminal et le tableau des vols",
+          "p": [
+            "Un seul petit terminal pour tous les vols. Le bouton du site ouvre le tableau des arrivées et des départs en direct."
+          ],
+          "chips": [
+            "24 h/24",
+            "Vols en direct"
+          ],
+          "n": "Aéroport international de Paphos"
+        },
+        "bus612": {
+          "k": "Vers Kato Paphos et la zone des hôtels",
+          "p": [
+            "Le bus 612 traverse Geroskipou et longe l'avenue Poseidonos, devant la plupart des hôtels du bord de mer, jusqu'à la gare routière des Tombeaux des Rois, à Chloraka. Il circule tous les jours, jours fériés compris : 17 départs de 07:30 à 01:00, environ toutes les heures. Comptez 30 à 40 minutes jusqu'au quartier du port."
+          ],
+          "chips": [
+            "2 €, la nuit 3 €",
+            "17 par jour",
+            "Dernier à 01:00"
+          ],
+          "n": "Bus 612"
+        },
+        "bus613": {
+          "k": "Vers le centre-ville",
+          "p": [
+            "Le bus 613 va à Karavella, la gare routière de la ville haute, d'où partent les bus pour Polis. Douze départs chaque jour, de 05:50 à minuit."
+          ],
+          "chips": [
+            "2 €, la nuit 3 €",
+            "12 par jour",
+            "Dernier à 00:00"
+          ],
+          "n": "Bus 613"
+        },
+        "lae": {
+          "k": "Vers Limassol",
+          "p": [
+            "Des cars jusqu'à la gare Agios Georgios Havouzas, en bordure de Limassol. Les horaires varient selon le jour de la semaine : deux à quatre départs par jour, le dernier entre 12:30 (mardi) et 20:15 (lundi). Les billets ne sont pas vendus en ligne ; achetez-les au comptoir de la compagnie. Le trajet dure environ une heure."
+          ],
+          "chips": [
+            "10 €",
+            "2–4 par jour",
+            "Environ 1 heure"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Vers Nicosie et l'aéroport de Larnaca",
+          "p": [
+            "Kapnos relie l'aéroport de Paphos à sa gare de Nicosie et à l'aéroport de Larnaca, où ses cars assurent la correspondance vers Ayia Napa et Protaras. Gratuit pour les enfants jusqu'à 12 ans. Réservez une place en ligne jusqu'à une heure avant ; une valise jusqu'à 20 kg est comprise."
+          ],
+          "chips": [
+            "Réservation en ligne",
+            "Valise comprise"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Partout, à toute heure",
+          "p": [
+            "La station se trouve devant le hall des arrivées, sur la droite, et des voitures y attendent toute la nuit. Au compteur de jour, comptez environ 15 € pour Paphos, 30 € pour Coral Bay et 50 € pour Polis."
+          ],
+          "chips": [
+            "24 h/24",
+            "Compteur"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Pour l'Akamas, Latchi et les montagnes",
+          "p": [
+            "En voiture, comptez 20 minutes jusqu'à Paphos, 40 jusqu'à Coral Bay, une heure jusqu'à Polis, Latchi ou Limassol et 75 minutes jusqu'à Platres. Notre page indique les prix des loueurs locaux de cet aéroport."
+          ],
+          "chips": [
+            "Comptoirs aux arrivées",
+            "Latchi en 1 heure"
+          ],
+          "n": "Voiture de location"
+        }
+      },
+      "table": {
+        "h": "Aéroport de Paphos : toutes les options en un coup d'œil",
+        "note": "Tarifs aller simple pour un adulte. Horaires en vigueur en décembre 2026.",
+        "cols": [
+          "Moyen",
+          "Destination",
+          "Tarif",
+          "Fréquence",
+          "Durée"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Paphos, hôtels, gare des Tombeaux des Rois",
+            "2 €, après 21:00 3 €",
+            "17 par jour, 07:30–01:00",
+            "30–40 minutes"
+          ],
+          "bus613": [
+            "Gare de Karavella, centre-ville",
+            "2 €, après 21:00 3 €",
+            "12 par jour, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, gare de Havouzas",
+            "10 €",
+            "2–4 par jour, le dernier 12:30–20:15",
+            "Environ 1 heure"
+          ],
+          "kapnos": [
+            "Nicosie, aéroport de Larnaca",
+            "À la réservation",
+            "Selon l'horaire",
+            "—"
+          ],
+          "taxi": [
+            "Partout",
+            "Compteur : à partir de 3,80 € + 0,95 €/km",
+            "24 h/24",
+            "Paphos 20 minutes"
+          ],
+          "car": [
+            "Partout",
+            "Prix de la location",
+            "Comptoirs ouverts pour les vols",
+            "Polis 1 heure"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Avec un changement de bus",
+          "ul": [
+            "Coral Bay et Peyia : bus 612 jusqu'à la gare des Tombeaux des Rois, puis bus 615 jusqu'à Coral Bay. Prenez un ticket journée à 6,50 €.",
+            "Polis : bus 613 jusqu'à Karavella, puis bus 645, environ toutes les heures en semaine et toutes les une à deux heures le week-end, le dernier à minuit. Latchi est 3 km plus loin, en taxi.",
+            "Platres et les villages du Troodos : pas de bus depuis Paphos. Prenez une voiture ou un taxi, environ 75 minutes."
+          ]
+        },
+        {
+          "h": "Arriver de nuit",
+          "p": [
+            "Le dernier 613 part à minuit et le dernier 612 à 01:00, tous deux au tarif de nuit de 3 €. Le dernier bus 615 pour Coral Bay quitte la gare des Tombeaux des Rois à minuit en hiver et à 00:40 en été : un 612 tardif peut donc le manquer. Le Limassol Airport Express s'arrête au plus tard à 20:15, et Polis n'est plus accessible en bus après 22:00 environ.",
+            "Ensuite, prenez un taxi ou réservez un transfert à l'avance."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Comment aller de l'aéroport de Paphos à Kato Paphos ?",
+          "a": "Avec le bus 612 : 2 € (3 € après 21:00), 17 départs par jour jusqu'à 01:00, 30 à 40 minutes jusqu'au quartier du port. Un taxi coûte environ 15 à 20 € au compteur."
+        },
+        {
+          "q": "Y a-t-il un bus de l'aéroport de Paphos à Coral Bay ?",
+          "a": "Pas en direct. Prenez le bus 612 jusqu'à la gare des Tombeaux des Rois, puis changez pour le bus 615. Un ticket journée à 6,50 € couvre les deux."
+        },
+        {
+          "q": "Comment aller de l'aéroport de Paphos à Limassol ?",
+          "a": "Avec le Limassol Airport Express : 10 €, deux à quatre départs par jour, environ une heure jusqu'à la gare de Havouzas. Un taxi coûte environ 60 € au compteur de jour."
+        },
+        {
+          "q": "Les bus de l'aéroport circulent-ils les jours fériés ?",
+          "a": "Oui. Les bus 612 et 613 gardent le même horaire tous les jours de l'année, Noël et Nouvel An compris."
+        },
+        {
+          "q": "Où voir les arrivées et les départs ?",
+          "a": "Sur le site de l'aéroport, hermesairports.com, rubrique Flight info. Le tableau est mis à jour en direct et affiche l'heure locale."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "A páfoszi repülőtérről",
+      "h1": "Páfoszi repülőtér: így jutsz el Páfoszba, Coral Baybe, Polisba és Limassolba",
+      "seoTitle": "Páfoszi repülőtér – város: busz, shuttle, taxi",
+      "desc": "Így jutsz el a páfoszi repülőtérről (PFO) Kato Páfoszba, a városba, Coral Baybe, Polisba, Limassolba és Nicosiába: 612-es és 613-as busz, shuttle, taxiárak.",
+      "kicker": "Két busz a városba, egy shuttle Limassolba és a taxiállomás, árakkal és időpontokkal",
+      "lead": "A páfoszi repülőtér 15 km-re keletre fekszik a várostól. Az év minden napján két busz megy be Páfoszba, az utolsó éjfél után, Limassolba pedig shuttle jár. Coral Baybe és Polisba a városban kell átszállni. Latchiba, az Akamasra és a hegyekbe egyszerűbb autóval vagy taxival. Itt minden lehetőséget megtalálsz az árával és az időpontjaival, 2026 decemberében ellenőrizve.",
+      "facts": [
+        {
+          "k": "Kato Páfosz és a szállodák",
+          "v": "612-es busz, 2 €, napi 17 járat, az utolsó 01:00-kor"
+        },
+        {
+          "k": "Páfosz belvárosa",
+          "v": "613-as busz, 2 €, napi 12 járat, az utolsó 00:00-kor"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, napi 2–4 járat"
+        },
+        {
+          "k": "Nicosia és Lárnaka",
+          "v": "Kapnos shuttle, online foglalással"
+        },
+        {
+          "k": "Taxi",
+          "v": "Állomás az érkezési oldal előtt, éjjel-nappal, taxióra szerint"
+        },
+        {
+          "k": "Járatok",
+          "v": "Élő érkezési és indulási tábla a hermesairports.com oldalon"
+        }
+      ],
+      "body": [
+        {
+          "h": "Mi hol van",
+          "p": [
+            "A terminál kicsi: a poggyászkiadóból egyenesen az érkezési csarnokba jutsz. Ott vannak az autókölcsönzők pultjai is. Néhány helyi cég a repülőtéren kívül adja át az autót, és előbb oda visz el, ezért olvasd el a voucheredet.",
+            "A taxiállomás jobbra van, ahogy kilépsz a csarnokból. A buszok és a shuttle-ök közvetlenül az érkezési kijárat előtt állnak meg.",
+            "Az érkezések és indulások élő táblája a repülőtér saját honlapján, a hermesairports.com oldalon, a Flight info menüpontban található, helyi idő szerint."
+          ]
+        },
+        {
+          "h": "Jegyek a páfoszi buszokra",
+          "dl": [
+            {
+              "t": "Vonaljegy",
+              "d": "Nappal 2 €, 21:00 után 3 €, a sofőrnél veheted meg. A bőröndöd ingyen utazik."
+            },
+            {
+              "t": "Napijegy",
+              "d": "6,50 € a sofőrnél. Akkor éri meg, ha átszállsz, például Coral Bay vagy Polis felé."
+            },
+            {
+              "t": "Gyerekek",
+              "d": "6 év alatt ingyenes, 6 és 12 év között félárú."
+            }
+          ]
+        },
+        {
+          "h": "Taxiárak",
+          "p": [
+            "Cipruson a taxiknak kötelező bekapcsolni a taxiórát. Nappal (06:01 és 20:30 között) az alapdíj 3,80 €, és kilométerenként 0,95 € jön hozzá. Éjjel az alapdíj 4,80 €, kilométerenként 1,10 €. Bőröndönként 1,40 € a felár, munkaszüneti napokon pedig további 2 €.",
+            "E tarifa szerint az út nagyjából 15 € Kato Páfoszig vagy a belvárosig, 30 € Coral Bayig vagy Peyiáig, 50 € Polisig vagy Latchiig, 60 € Limassolig és 140 € Nicosiáig, ehhez jön a poggyász, éjjel pedig kb. 15%-kal több. Ezek a saját számításaink a hivatalos tarifa és a közúti távolságok alapján. Az állomáson a sofőrök gyakran többet kérnek, ezért beszállás előtt egyezz meg velük, hogy taxióra szerint mentek."
+          ]
+        }
+      ],
+      "itemsH": "Így juthatsz el a repülőtérről",
+      "itemsP": "Mindegyiknél: hová megy, mennyibe kerül és mikor jár.",
+      "items": {
+        "airport": {
+          "k": "A terminál és a járattábla",
+          "p": [
+            "Egyetlen kis terminál minden járatnak. A honlap gombja az érkezések és indulások élő tábláját nyitja meg."
+          ],
+          "chips": [
+            "Éjjel-nappal",
+            "Élő járattábla"
+          ],
+          "n": "Páfoszi nemzetközi repülőtér"
+        },
+        "bus612": {
+          "k": "Kato Páfoszba és a szállodasorra",
+          "p": [
+            "A 612-es busz Geroskipoun át, majd a Poseidonos sugárúton halad, a legtöbb tengerparti szálloda mellett, egészen a chlorakai Királysírok buszállomásig. Minden nap jár, ünnepnapokon is: 17 indulás 07:30 és 01:00 között, nagyjából óránként. A kikötő környékéig 30–40 perc az út."
+          ],
+          "chips": [
+            "2 €, éjjel 3 €",
+            "Napi 17",
+            "Az utolsó 01:00-kor"
+          ],
+          "n": "612-es busz"
+        },
+        "bus613": {
+          "k": "A belvárosba",
+          "p": [
+            "A 613-as busz a felső városban lévő Karavella buszpályaudvarra megy, ahonnan a Polisba tartó buszok indulnak. Minden nap tizenkét indulás, 05:50-től éjfélig."
+          ],
+          "chips": [
+            "2 €, éjjel 3 €",
+            "Napi 12",
+            "Az utolsó 00:00-kor"
+          ],
+          "n": "613-as busz"
+        },
+        "lae": {
+          "k": "Limassolba",
+          "p": [
+            "Buszok a Limassol szélén lévő Agios Georgios Havouzas állomásig. Az időpontok a hét napjától függenek: napi kettő–négy járat, és az utolsó 12:30 (kedd) és 20:15 (hétfő) között indul. Jegyet online nem árulnak, a társaság pultjánál veheted meg. Az út kb. egy óra."
+          ],
+          "chips": [
+            "10 €",
+            "Napi 2–4",
+            "Kb. 1 óra"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "kapnos": {
+          "k": "Nicosiába és a lárnakai repülőtérre",
+          "p": [
+            "A Kapnos a páfoszi repülőtérről a nicosiai állomására és a lárnakai repülőtérre közlekedtet buszokat; Lárnakán ezek az Ayia Napára és Protarasba tartó buszaihoz csatlakoznak. 12 éves korig a gyerekek ingyen utaznak. Helyet online foglalhatsz, legkésőbb egy órával előtte; egy legfeljebb 20 kg-os bőrönd benne van az árban."
+          ],
+          "chips": [
+            "Online foglalás",
+            "Bőrönd az árban"
+          ],
+          "n": "Kapnos Airport Shuttle"
+        },
+        "taxi": {
+          "k": "Bárhová, bármikor",
+          "p": [
+            "Az állomás az érkezési csarnok előtt, jobbra van, és egész éjjel várnak ott autók. Nappali taxióra szerint kb. 15 € Páfoszig, 30 € Coral Bayig és 50 € Polisig."
+          ],
+          "chips": [
+            "Éjjel-nappal",
+            "Taxióra"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Az Akamasra, Latchiba és a hegyekbe",
+          "p": [
+            "Autóval 20 perc Páfoszig, 40 Coral Bayig, egy óra Polisig, Latchiig vagy Limassolig és 75 perc Platresig. Oldalunkon a repülőtéren működő helyi cégek árait látod."
+          ],
+          "chips": [
+            "Pultok az érkezési oldalon",
+            "Latchi 1 óra alatt"
+          ],
+          "n": "Bérautó"
+        }
+      },
+      "table": {
+        "h": "Páfoszi repülőtér: minden lehetőség egy pillantásra",
+        "note": "Egy útra szóló felnőttjegy ára. A 2026 decemberében érvényes menetrendek szerint.",
+        "cols": [
+          "Mivel",
+          "Hová",
+          "Ár",
+          "Milyen gyakran",
+          "Menetidő"
+        ],
+        "rows": {
+          "bus612": [
+            "Kato Páfosz, szállodák, Királysírok állomás",
+            "2 €, 21:00 után 3 €",
+            "Napi 17, 07:30–01:00",
+            "30–40 perc"
+          ],
+          "bus613": [
+            "Karavella állomás, belváros",
+            "2 €, 21:00 után 3 €",
+            "Napi 12, 05:50–00:00",
+            "—"
+          ],
+          "lae": [
+            "Limassol, Havouzas állomás",
+            "10 €",
+            "Napi 2–4, az utolsó 12:30–20:15",
+            "Kb. 1 óra"
+          ],
+          "kapnos": [
+            "Nicosia, lárnakai repülőtér",
+            "Foglaláskor",
+            "Menetrend szerint",
+            "—"
+          ],
+          "taxi": [
+            "Bárhová",
+            "Taxióra: 3,80 €-tól + 0,95 €/km",
+            "Éjjel-nappal",
+            "Páfosz 20 perc"
+          ],
+          "car": [
+            "Bárhová",
+            "A bérlés ára",
+            "A pultok a járatokhoz nyitnak",
+            "Polis 1 óra"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Átszállással",
+          "ul": [
+            "Coral Bay és Peyia: a 612-es busszal a Királysírok állomásig, onnan a 615-ös busszal Coral Baybe. Vegyél napijegyet 6,50 €-ért.",
+            "Polis: a 613-as busszal Karavelláig, onnan a 645-ös busszal, amely hétköznap nagyjából óránként, hétvégén egy-két óránként jár, az utolsó éjfélkor. Latchi 3 km-rel odébb van, taxival.",
+            "Platres és a tróodoszi falvak: Páfoszból nem jár busz. Autóval vagy taxival kb. 75 perc."
+          ]
+        },
+        {
+          "h": "Éjszakai érkezés",
+          "p": [
+            "Az utolsó 613-as éjfélkor, az utolsó 612-es 01:00-kor indul, mindkettő 3 €-s éjszakai áron. Az utolsó, Coral Baybe tartó 615-ös busz télen éjfélkor, nyáron 00:40-kor indul a Királysírok állomásról, így egy késői 612-essel lekésheted. A Limassol Airport Express legkésőbb 20:15-kor befejezi a napot, Polisba pedig kb. 22:00 után busszal már nem jutsz el.",
+            "Utána taxizz, vagy foglalj előre transzfert."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Hogyan jutok el a páfoszi repülőtérről Kato Páfoszba?",
+          "a": "A 612-es busszal: 2 € (21:00 után 3 €), napi 17 járat 01:00-ig, a kikötő környékéig 30–40 perc. Egy taxi taxióra szerint kb. 15–20 €."
+        },
+        {
+          "q": "Jár busz a páfoszi repülőtérről Coral Baybe?",
+          "a": "Közvetlenül nem. A 612-es busszal menj a Királysírok állomásig, és ott szállj át a 615-ösre. A 6,50 €-s napijegy mindkettőre érvényes."
+        },
+        {
+          "q": "Hogyan jutok el a páfoszi repülőtérről Limassolba?",
+          "a": "A Limassol Airport Expresszel: 10 €, napi kettő–négy járat, kb. egy óra a Havouzas állomásig. Egy taxi nappali taxióra szerint kb. 60 €."
+        },
+        {
+          "q": "Járnak a reptéri buszok ünnepnapokon?",
+          "a": "Igen. A 612-es és a 613-as busz az év minden napján ugyanazzal a menetrenddel jár, karácsonykor és újévkor is."
+        },
+        {
+          "q": "Hol látom az érkezéseket és indulásokat?",
+          "a": "A repülőtér saját honlapján, a hermesairports.com oldalon, a Flight info menüpontban. A tábla élőben frissül, és helyi időt mutat."
+        }
+      ]
+    }
+  }
+}

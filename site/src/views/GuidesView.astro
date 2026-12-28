@@ -36,7 +36,7 @@ const og = ogOf(sectionPic.guides, g ? coverOf(...g.cover) : undefined);
 
 const items = g && x ? g.items.filter((i) => x.items[i.id]).map((i) => { const y = x.items[i.id], q = itemOf(i, lang); return { i, t: y.n ? { ...q, name: y.n } : q, x: y }; }) : [];
 const links = (g?.links ?? []).flatMap((r) => target(r, lang) ?? []);
-const arts = pickArts(items.map(() => g?.art ?? []));
+const arts = pickArts(items.map(({ i }) => (i.art ? [i.art] : g?.art ?? [])));
 // Photos that came from an Instagram post are credited to its author at the foot of the page.
 const credits = g ? [...new Map([g.cover, ...g.items.flatMap((i): [string, string, string][] => (i.cover ? [i.cover] : i.ref ? [refCover(i.ref)] : []))]
   .flatMap(([s, a, b]) => coverBy(`${s}/${a}__${b}`) ?? []).map((c) => [c.page, c])).values()] : [];
@@ -81,7 +81,7 @@ const others = GUIDES.filter((q) => q !== g);
               {y.p.map((s) => <p>{s}</p>)}
               {y.chips.length > 0 && <p class="chips">{y.chips.map((s) => <span class="chip">{s}</span>)}</p>}
               <p class="gacts">
-                {q.href && <a class="gown" href={q.href}>{u.page(q.name)}</a>}
+                {q.href && <a class="gown" href={q.href}>{u.page(q.page ?? q.name)}</a>}
                 {q.map && <a class="gmap" href={q.map} target="_blank" rel="noopener" aria-label={`${w.map}: ${q.name}`}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" /></svg>Google Maps</a>}
                 <SiteBtn card site={q.site} fb={q.fb} lang={lang} name={q.name} />
               </p>

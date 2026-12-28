@@ -18,6 +18,7 @@ import { SITES as DSITES, siteMaps, siteName, urlSite } from "./diving";
 import { PL, SPOTS_PUB, urlSpot, spotMaps } from "./places";
 import { HK, HIKES_PUB, urlHikes } from "./hikes";
 import { BARS, urlBar, barMaps } from "./rooftops";
+import { R as RENT, RENT_PAGES, urlRent } from "./rental";
 import COVERS from "../data/covers.json";
 
 const mods = import.meta.glob<Record<string, GuidesDict>>("../i18n/guides/[a-z][a-z].ts", { eager: true });
@@ -53,14 +54,15 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "dive": { const x = DSITES.find((q) => q.slug === a); return x && { name: siteName(x, lang), href: urlSite(lang, x), map: siteMaps(x), cover: coverOf("diving", "diving", a) }; }
     case "place": { const x = SPOTS_PUB.find((q) => q.id === a); return x && { name: PL[lang].spots[a].name, href: urlSpot(lang, a), map: spotMaps(x), site: x.site, fb: x.fb, cover: spotCover(x) }; }
     case "roof": { const x = BARS.find((q) => q.slug === a); return x && { name: x.name, href: urlBar(lang, x), map: barMaps(x), site: x.site, fb: x.fb, cover: coverOf("rooftops", "rooftops", a) }; }
+    case "rent": { const x = RENT_PAGES.find((q) => q.slug === a && q.kind === "airport"); return x && RENT[lang] && { name: RENT[lang].airport[x.slug].seoTitle.split(/\s*:/)[0], href: urlRent(lang, x.slug) }; }
     case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
   }
 }
 /** An item of a guide with the map link, website and photo of its own page, or its own when it has no page here. */
-export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: string; more: Target[] } {
+export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: string; page?: string; more: Target[] } {
   const t = i.ref && target(i.ref, lang);
   const own = i.gmaps ? `https://www.google.com/maps?cid=${i.gmaps}` : i.lat != null && i.lng != null ? `https://www.google.com/maps/search/?api=1&query=${i.lat.toFixed(5)},${i.lng.toFixed(5)}` : undefined;
-  return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
+  return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, page: t?.name, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
 }
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
 export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes" } as Partial<Record<RefKind, string>>)[kind]));

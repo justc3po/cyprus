@@ -17,6 +17,7 @@ import { R, money, RENT_PAGES, RENT_LANGS, CITIES, FETCHED, WINDOW, OFFERS, TOWN
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
 import { sectionPic } from "../lib/covers";
+import { GUIDES, GD, gdt, urlGuide } from "../lib/guides";
 
 interface Props { lang: Lang; page: RentPage }
 const { lang, page: p } = Astro.props;
@@ -88,6 +89,8 @@ const h = (v: number | null, max: number) => (v == null || !max ? 6 : Math.max(8
 // Menu and lists
 const towns = RENT_PAGES.filter((x) => x.kind === "city");
 const airports = RENT_PAGES.filter((x) => x.kind === "airport");
+// guides on getting from the airports without a car (they link back here from their "hire car" card)
+const airportGuides = GUIDES.filter((g) => g.items.some((i) => i.ref?.kind === "rent"));
 const landings = RENT_PAGES.filter((x) => x.kind === "landing");
 const guides = RENT_PAGES.filter((x) => x.kind === "guide");
 const label = (x: RentPage) => (x.kind === "city" ? placeName(x.city!) : x.kind === "airport" ? r.airport[x.slug].name : x.kind === "landing" ? r.landing[x.slug].name : x.kind === "method" ? r.method.name : r.guide[x.slug].name);
@@ -392,7 +395,7 @@ const band = (id: string) => ((bands.length - 1 - bands.indexOf(id)) % 2 ? "band
         </nav>
         <nav aria-label={u.guidesH}>
           <p class="fh">{u.guidesH}</p>
-          <ul>{[...guides, ...RENT_PAGES.filter((x) => x.kind === "method")].map((x) => <li><a href={urlRent(lang, x.slug)} aria-current={x.slug === p.slug ? "page" : undefined}>{label(x)}</a></li>)}</ul>
+          <ul>{[...guides, ...RENT_PAGES.filter((x) => x.kind === "method")].map((x) => <li><a href={urlRent(lang, x.slug)} aria-current={x.slug === p.slug ? "page" : undefined}>{label(x)}</a></li>)}{GD[lang] && airportGuides.map((g) => <li><a href={urlGuide(lang, g)}>{gdt(g, lang).crumb}</a></li>)}</ul>
         </nav>
         <nav aria-label={t.site}>
           <p class="fh">{t.site}</p>

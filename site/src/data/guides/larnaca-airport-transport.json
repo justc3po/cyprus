@@ -1,0 +1,2562 @@
+{
+  "slug": "larnaca-airport-transport",
+  "section": "places",
+  "tone": "sky",
+  "art": [
+    "plane",
+    "bus",
+    "taxi"
+  ],
+  "cover": [
+    "guides",
+    "guides",
+    "larnaca-airport-transport"
+  ],
+  "items": [
+    {
+      "id": "airport",
+      "name": "Larnaca International Airport",
+      "lat": 34.87509,
+      "lng": 33.62488,
+      "site": "https://www.hermesairports.com/flight-info/arrivals-and-departures-lca",
+      "art": "plane"
+    },
+    {
+      "id": "bus425",
+      "name": "City bus 425",
+      "site": "https://publictransport.com.cy/routes/page/routes-and-timetables",
+      "art": "bus"
+    },
+    {
+      "id": "kapnos-nicosia",
+      "name": "Kapnos Airport Shuttle to Nicosia",
+      "site": "https://kapnosairportshuttle.com/",
+      "art": "bus"
+    },
+    {
+      "id": "kapnos-east",
+      "name": "Kapnos Airport Shuttle to Ayia Napa and Protaras",
+      "site": "https://kapnosairportshuttle.com/",
+      "art": "bus"
+    },
+    {
+      "id": "lae",
+      "name": "Limassol Airport Express",
+      "site": "https://limassolairportexpress.eu/timetables/",
+      "art": "bus"
+    },
+    {
+      "id": "taxi",
+      "name": "Taxi",
+      "art": "taxi"
+    },
+    {
+      "id": "car",
+      "name": "Hire car",
+      "ref": {
+        "kind": "rent",
+        "path": "larnaca-airport"
+      },
+      "art": "car"
+    }
+  ],
+  "posts": [],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Hermes Airports: public transport from the airports",
+      "url": "https://www.hermesairports.com/prepare-your-journey/fly-in/public-transportation",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Hermes Airports: car rentals",
+      "url": "https://www.hermesairports.com/prepare-your-journey/fly-in/car-rentals",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Cyprus Public Transport: routes and timetables (425, 429, 430, 432, 446)",
+      "url": "https://publictransport.com.cy/routes/page/routes-and-timetables",
+      "date": "2026-12-28"
+    },
+    {
+      "kind": "official",
+      "name": "Cyprus Public Transport: fares from 3 August 2026",
+      "url": "https://publictransport.com.cy/cms/page/cash-tickets",
+      "date": "2026-08"
+    },
+    {
+      "kind": "official",
+      "name": "Kapnos Airport Shuttle: Larnaca Airport to Ayia Napa",
+      "url": "https://kapnosairportshuttle.com/blog/cyprus-shuttle-airport-transfer-ayia-napa",
+      "date": "2026-06-28"
+    },
+    {
+      "kind": "official",
+      "name": "Kapnos Airport Shuttle: Larnaca Airport to Protaras",
+      "url": "https://kapnosairportshuttle.com/blog/cyprus-shuttle-airport-transfer-protaras",
+      "date": "2026-06-28"
+    },
+    {
+      "kind": "official",
+      "name": "Kapnos Airport Shuttle: airport shuttles and fares",
+      "url": "https://kapnosairportshuttle.com/blog/cyprus-shuttle-airports",
+      "date": "2026-06-03"
+    },
+    {
+      "kind": "official",
+      "name": "Kapnos Airport Shuttle: questions and answers (tickets, luggage)",
+      "url": "https://kapnosairportshuttle.com/faq",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Limassol Airport Express: timetables from 25 October 2026",
+      "url": "https://limassolairportexpress.eu/timetables/",
+      "date": "2026-10-25"
+    },
+    {
+      "kind": "official",
+      "name": "Limassol Airport Express: tickets",
+      "url": "https://limassolairportexpress.eu/tickets/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: transportation and taxi tariff",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Larnaca Airport, the complete guide for arrivals",
+      "url": "https://cyprus-mail.com/2026/09/04/larnaca-airport-lca-the-complete-guide-for-arrivals-transfers-and-parking",
+      "date": "2026-09-01"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "From Larnaca Airport",
+      "h1": "Larnaca Airport: how to get to town, Ayia Napa, Nicosia and Limassol",
+      "seoTitle": "Larnaca Airport to town: buses, shuttles, taxis",
+      "desc": "How to get from Larnaca Airport (LCA) to Larnaca, Ayia Napa, Protaras, Nicosia, Limassol and Paphos: buses, shuttles, taxi fares and night arrivals.",
+      "kicker": "Buses, shuttles and taxis to every town, with fares and the last departures",
+      "lead": "Larnaca Airport lies 5 km south of the town, and buses, shuttles and taxis all leave from outside the arrivals hall. Larnaca, Nicosia and Limassol are easy without a car until midnight. The eastern resorts are easy in summer. After midnight the taxi rank is the only sure way. Here is each option with its fare and its last departure, checked in December 2026.",
+      "facts": [
+        {
+          "k": "Larnaca seafront",
+          "v": "Bus 425, €2.70, every 30 minutes, about 25 minutes"
+        },
+        {
+          "k": "Nicosia",
+          "v": "Kapnos shuttle, €9, about 40 minutes"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, €10, 15 a day until midnight"
+        },
+        {
+          "k": "Ayia Napa and Protaras",
+          "v": "Kapnos shuttle, €13 and €15, mainly in summer"
+        },
+        {
+          "k": "Taxi",
+          "v": "Rank outside arrivals, 24 hours, by the meter"
+        },
+        {
+          "k": "Flights",
+          "v": "Live arrivals and departures on hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Where everything is",
+          "p": [
+            "Arrivals are on the ground floor (level 0). The car hire desks are in the hall just after baggage reclaim, and the cars wait in the rental car park next to car park P1, across the road from the terminal.",
+            "The Kapnos shuttle has its own counter in the arrivals hall, by the exit marked Bus. Its coaches and the Limassol Airport Express leave from the bus stops right outside. The taxi rank is on the right as you come out of the hall.",
+            "The live board of arrivals and departures is on the airport's own website, hermesairports.com, under Flight info. The times there are local time: two hours ahead of London in winter."
+          ]
+        },
+        {
+          "h": "Tickets",
+          "dl": [
+            {
+              "t": "City buses (Cyprus Public Transport)",
+              "d": "A single ticket costs €2.70 in cash to the driver, and €4.70 at night, from 21:00 to 04:00. With a Motion card it is €2.00 and €3.50. Fares are the same with a suitcase."
+            },
+            {
+              "t": "Kapnos shuttle",
+              "d": "Book a seat online up to an hour before the departure, or pay at the counter in the arrivals hall in cash or by card. The fare includes one suitcase up to 20 kg and a cabin bag up to 8 kg."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Tickets are not sold online: buy them at the company's desk at the airport. €10 for an adult, €5 for a child aged 3 to 12."
+            }
+          ]
+        },
+        {
+          "h": "Taxi fares",
+          "p": [
+            "Taxis in Cyprus must run the meter. By day (06:01 to 20:30) it starts at €3.80 and adds €0.95 a km. At night it starts at €4.80 and adds €1.10 a km. Each suitcase is €1.40, and on public holidays there is €2 extra. A fifth passenger adds 20% and a sixth 40%.",
+            "By that tariff the ride costs about €12 to the centre of Larnaca, €55 to Nicosia, €60 to Ayia Napa, €70 to Protaras or Limassol and €130 to Paphos, plus luggage and about 15% more at night. These are our sums from the official tariff and road distances. If a driver names a fixed price before you set off, ask for the meter instead."
+          ]
+        }
+      ],
+      "itemsH": "Ways to get from the airport",
+      "itemsP": "Each one with where it goes, what it costs and when it runs.",
+      "items": {
+        "airport": {
+          "k": "The terminal and the flight board",
+          "p": [
+            "One terminal for all flights. Arrivals on the ground floor, departures upstairs. The website button opens the live board of arrivals and departures."
+          ],
+          "chips": [
+            "24 hours",
+            "Live flight board"
+          ],
+          "n": "Larnaca International Airport"
+        },
+        "bus425": {
+          "k": "To the seafront of Larnaca",
+          "p": [
+            "Bus 425 goes into town past the Makenzy beach and along the seafront promenade (Finikoudes). It runs every 30 minutes from 06:30 to midnight, every day. To the bus station in the town centre take 429, 430 or 432 instead: about 25 a day on weekdays, from 07:00 to 21:45."
+          ],
+          "chips": [
+            "€2.70",
+            "Every 30 minutes",
+            "About 25 minutes"
+          ],
+          "n": "City bus 425"
+        },
+        "kapnos-nicosia": {
+          "k": "To Nicosia",
+          "p": [
+            "Coaches to the Kapnos station on Kyrenias Avenue in Nicosia, with free parking there. The fare is €9 and the ride takes about 40 minutes. In summer they leave about every 30 minutes at busy hours. Book a seat online or buy it at the counter."
+          ],
+          "chips": [
+            "€9",
+            "About 40 minutes",
+            "Suitcase included"
+          ],
+          "n": "Kapnos Airport Shuttle to Nicosia"
+        },
+        "kapnos-east": {
+          "k": "To Ayia Napa and Protaras",
+          "p": [
+            "Shared coaches with two stops in Ayia Napa (the main square and Nissi Avenue) and two in Protaras (Protaras Avenue and Pernera Avenue). €13 to Ayia Napa, €15 to Protaras, €5 for a child. In summer they run from 02:30 to 23:25. In winter there may be no departures at all, so look at the booking page before you fly."
+          ],
+          "chips": [
+            "€13–15",
+            "45–65 minutes",
+            "Mainly in summer"
+          ],
+          "n": "Kapnos Airport Shuttle to Ayia Napa and Protaras"
+        },
+        "lae": {
+          "k": "To Limassol",
+          "p": [
+            "Fifteen departures a day, from 05:00 to midnight, to the hotel strip (opposite the St Raphael hotel) and on to the Agios Georgios Havouzas station on the edge of town. The ride takes about an hour. Times can change on public holidays."
+          ],
+          "chips": [
+            "€10",
+            "15 a day",
+            "Last at 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Anywhere, at any hour",
+          "p": [
+            "The rank is outside the arrivals hall on the right, and cars wait there all night. Pay by the meter: about €12 to Larnaca, €55 to Nicosia, €60 to Ayia Napa and €70 to Limassol by day."
+          ],
+          "chips": [
+            "24 hours",
+            "Meter"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "For the mountains, villages and beaches",
+          "p": [
+            "The desks are in the arrivals hall. By car it is 15 minutes to Larnaca, about 45 to Nicosia or Ayia Napa, an hour to Limassol and up to two to Paphos. Our page shows the prices of the local companies at this airport."
+          ],
+          "chips": [
+            "Desks in arrivals",
+            "Motorway to every town"
+          ],
+          "n": "Hire car"
+        }
+      },
+      "table": {
+        "h": "Larnaca Airport: all the ways at a glance",
+        "note": "Fares one way for an adult. Bus times of the winter timetable, December 2026.",
+        "cols": [
+          "Way",
+          "Where to",
+          "Fare",
+          "How often",
+          "Time"
+        ],
+        "rows": {
+          "bus425": [
+            "Larnaca seafront; buses 429, 430 and 432 to the bus station",
+            "€2.70, at night €4.70",
+            "Every 30 minutes, 06:30–00:00",
+            "About 25 minutes"
+          ],
+          "kapnos-nicosia": [
+            "Nicosia, Kapnos station",
+            "€9",
+            "Often; book a seat",
+            "About 40 minutes"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "€13 / €15",
+            "Summer 02:30–23:25",
+            "45 / 65 minutes"
+          ],
+          "lae": [
+            "Limassol, hotel strip and Havouzas",
+            "€10",
+            "15 a day, 05:00–00:00",
+            "About 1 hour"
+          ],
+          "taxi": [
+            "Anywhere",
+            "Meter: from €3.80 + €0.95 a km",
+            "24 hours",
+            "Larnaca 15 minutes"
+          ],
+          "car": [
+            "Anywhere",
+            "Price of the rental",
+            "Desks open for the flights",
+            "Limassol 1 hour"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Landing at night",
+          "p": [
+            "The last bus 425 and the last Limassol Airport Express leave at midnight. On Friday and Saturday nights a night bus, 446, goes to the seafront and the bus station at 02:32 and 05:29 (€4.70). In summer the Kapnos coaches to Ayia Napa and Protaras start at 02:30.",
+            "On other nights, after midnight, take a taxi or book a transfer ahead."
+          ]
+        },
+        {
+          "h": "To Paphos and to the mountains",
+          "ul": [
+            "Paphos is two hours away. Limassol Airport Express sells a ticket to Paphos Airport for €15, and Kapnos also runs coaches between the two airports. Neither publishes the times online, so ask at their desks. A taxi costs about €130.",
+            "There is no bus from the airport to the Troodos mountains. To Kakopetria take the Kapnos coach to Nicosia, cross town to the Makario stadium station and take bus 405 to Galata, about an hour more. With bags it is easier by car."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "How do I get from Larnaca Airport to Ayia Napa?",
+          "a": "In summer by the Kapnos shared coach: €13, about 45 minutes, with stops on the main square and on Nissi Avenue. In winter it may not run, so check its booking page. A taxi costs about €60 by day."
+        },
+        {
+          "q": "Is there a bus from Larnaca Airport at night?",
+          "a": "Bus 425 and the Limassol Airport Express run until midnight. After that only the night bus 446 to Larnaca, on Friday and Saturday nights at 02:32 and 05:29. Otherwise take a taxi."
+        },
+        {
+          "q": "How much is a taxi from Larnaca Airport to Limassol?",
+          "a": "About €70 by the day meter and €80 at night, plus €1.40 for each suitcase. The Limassol Airport Express costs €10 and runs until midnight."
+        },
+        {
+          "q": "Can I pay for the city bus by card?",
+          "a": "The driver sells single tickets for cash, €2.70. With a Motion card the fare is €2.00. For the Kapnos coach you can pay by card online or at its counter."
+        },
+        {
+          "q": "Where can I see arrivals and departures?",
+          "a": "On the airport's own website, hermesairports.com, under Flight info. The board is live and shows local time."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Из аэропорта Ларнаки",
+      "h1": "Аэропорт Ларнаки: как добраться до города, Айя-Напы, Никосии и Лимасола",
+      "seoTitle": "Из аэропорта Ларнаки: автобусы, шаттлы, такси",
+      "desc": "Как добраться из аэропорта Ларнаки (LCA) до Ларнаки, Айя-Напы, Протараса, Никосии, Лимасола и Пафоса: автобусы, шаттлы, такси и ночные прилёты.",
+      "kicker": "Автобусы, шаттлы и такси во все города — с ценами и последними рейсами",
+      "lead": "Аэропорт Ларнаки находится в 5 км к югу от города. Автобусы, шаттлы и такси отправляются прямо от зала прилёта. До Ларнаки, Никосии и Лимасола без машины легко доехать до полуночи. До курортов на востоке — летом. После полуночи надёжный вариант один — стоянка такси. Ниже все способы с ценами и последними отправлениями, данные проверены в декабре 2026 года.",
+      "facts": [
+        {
+          "k": "Набережная Ларнаки",
+          "v": "Автобус 425, 2,70 €, каждые 30 минут, около 25 минут"
+        },
+        {
+          "k": "Никосия",
+          "v": "Шаттл Kapnos, 9 €, около 40 минут"
+        },
+        {
+          "k": "Лимасол",
+          "v": "Limassol Airport Express, 10 €, 15 рейсов в день до полуночи"
+        },
+        {
+          "k": "Айя-Напа и Протарас",
+          "v": "Шаттл Kapnos, 13 € и 15 €, в основном летом"
+        },
+        {
+          "k": "Такси",
+          "v": "Стоянка у зала прилёта, круглосуточно, по счётчику"
+        },
+        {
+          "k": "Рейсы",
+          "v": "Табло прилётов и вылетов онлайн на hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Где что находится",
+          "p": [
+            "Зал прилёта — на первом этаже (уровень 0). Стойки проката машин стоят в зале сразу после выдачи багажа, а сами машины ждут на парковке проката рядом с парковкой P1, через дорогу от терминала.",
+            "У шаттла Kapnos своя стойка в зале прилёта, у выхода с надписью Bus. Его автобусы и Limassol Airport Express отправляются с остановок прямо у выхода. Стоянка такси — справа, когда выходите из зала.",
+            "Табло прилётов и вылетов в реальном времени — на сайте аэропорта hermesairports.com, в разделе Flight info. Время там местное: зимой на два часа больше, чем в Лондоне."
+          ]
+        },
+        {
+          "h": "Билеты",
+          "dl": [
+            {
+              "t": "Городские автобусы (Cyprus Public Transport)",
+              "d": "Разовый билет стоит 2,70 € наличными у водителя, а ночью, с 21:00 до 04:00, — 4,70 €. С картой Motion — 2,00 € и 3,50 €. С чемоданом цена та же."
+            },
+            {
+              "t": "Шаттл Kapnos",
+              "d": "Место можно забронировать онлайн не позже чем за час до отправления или оплатить на стойке в зале прилёта наличными или картой. В цену входят один чемодан до 20 кг и ручная кладь до 8 кг."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Онлайн билеты не продаются: их покупают на стойке компании в аэропорту. Взрослый — 10 €, ребёнок от 3 до 12 лет — 5 €."
+            }
+          ]
+        },
+        {
+          "h": "Цены на такси",
+          "p": [
+            "Такси на Кипре обязаны работать по счётчику. Днём (с 06:01 до 20:30) посадка стоит 3,80 €, плюс 0,95 € за км. Ночью — 4,80 € и 1,10 € за км. Каждый чемодан — 1,40 €, в праздники — ещё 2 €. Пятый пассажир добавляет 20%, шестой — 40%.",
+            "По этому тарифу поездка стоит около 12 € до центра Ларнаки, 55 € до Никосии, 60 € до Айя-Напы, 70 € до Протараса или Лимасола и 130 € до Пафоса, плюс багаж, а ночью примерно на 15% дороже. Это наш расчёт по официальному тарифу и расстояниям по дорогам. Если водитель до поездки называет фиксированную цену, попросите включить счётчик."
+          ]
+        }
+      ],
+      "itemsH": "Как уехать из аэропорта",
+      "itemsP": "Для каждого способа: куда идёт, сколько стоит и когда ходит.",
+      "items": {
+        "airport": {
+          "k": "Терминал и табло рейсов",
+          "p": [
+            "Один терминал для всех рейсов. Прилёт — на первом этаже, вылет — этажом выше. Кнопка сайта открывает табло прилётов и вылетов в реальном времени."
+          ],
+          "chips": [
+            "Круглосуточно",
+            "Табло рейсов онлайн"
+          ],
+          "n": "Международный аэропорт Ларнаки"
+        },
+        "bus425": {
+          "k": "На набережную Ларнаки",
+          "p": [
+            "Автобус 425 идёт в город мимо пляжа Макензи и по набережной Финикудес. Ходит каждые 30 минут с 06:30 до полуночи, ежедневно. До автовокзала в центре города садитесь на 429, 430 или 432: по будням около 25 рейсов в день, с 07:00 до 21:45."
+          ],
+          "chips": [
+            "2,70 €",
+            "Каждые 30 минут",
+            "Около 25 минут"
+          ],
+          "n": "Городской автобус 425"
+        },
+        "kapnos-nicosia": {
+          "k": "В Никосию",
+          "p": [
+            "Автобусы до станции Kapnos на проспекте Кирениас в Никосии, там же бесплатная парковка. Билет стоит 9 €, дорога занимает около 40 минут. Летом в часы пик они уходят примерно каждые 30 минут. Место можно забронировать онлайн или купить на стойке."
+          ],
+          "chips": [
+            "9 €",
+            "Около 40 минут",
+            "Чемодан включён"
+          ],
+          "n": "Kapnos Airport Shuttle в Никосию"
+        },
+        "kapnos-east": {
+          "k": "В Айя-Напу и Протарас",
+          "p": [
+            "Общие автобусы с двумя остановками в Айя-Напе (главная площадь и проспект Нисси) и двумя в Протарасе (проспект Протарас и проспект Пернера). До Айя-Напы 13 €, до Протараса 15 €, детский билет — 5 €. Летом ходят с 02:30 до 23:25. Зимой рейсов может не быть совсем, так что перед вылетом загляните на страницу бронирования."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 минут",
+            "В основном летом"
+          ],
+          "n": "Kapnos Airport Shuttle в Айя-Напу и Протарас"
+        },
+        "lae": {
+          "k": "В Лимасол",
+          "p": [
+            "Пятнадцать рейсов в день, с 05:00 до полуночи, к отелям на побережье (напротив отеля St Raphael) и дальше до станции Агиос Георгиос Хавузас на окраине города. Дорога занимает около часа. В праздники расписание может меняться."
+          ],
+          "chips": [
+            "10 €",
+            "15 рейсов в день",
+            "Последний в 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Куда угодно и в любое время",
+          "p": [
+            "Стоянка — справа от выхода из зала прилёта, машины стоят там всю ночь. Оплата по счётчику: днём около 12 € до Ларнаки, 55 € до Никосии, 60 € до Айя-Напы и 70 € до Лимасола."
+          ],
+          "chips": [
+            "Круглосуточно",
+            "По счётчику"
+          ],
+          "n": "Такси"
+        },
+        "car": {
+          "k": "Для гор, деревень и пляжей",
+          "p": [
+            "Стойки — в зале прилёта. На машине до Ларнаки 15 минут, до Никосии или Айя-Напы около 45, до Лимасола час, до Пафоса — до двух часов. На нашей странице — цены местных компаний в этом аэропорту."
+          ],
+          "chips": [
+            "Стойки в зале прилёта",
+            "Трасса до всех городов"
+          ],
+          "n": "Машина напрокат"
+        }
+      },
+      "table": {
+        "h": "Аэропорт Ларнаки: все способы в одной таблице",
+        "note": "Цены в одну сторону для взрослого. Время автобусов — по зимнему расписанию, декабрь 2026 года.",
+        "cols": [
+          "Способ",
+          "Куда",
+          "Цена",
+          "Как часто",
+          "В пути"
+        ],
+        "rows": {
+          "bus425": [
+            "Набережная Ларнаки; до автовокзала — автобусы 429, 430 и 432",
+            "2,70 €, ночью 4,70 €",
+            "Каждые 30 минут, 06:30–00:00",
+            "Около 25 минут"
+          ],
+          "kapnos-nicosia": [
+            "Никосия, станция Kapnos",
+            "9 €",
+            "Часто; место нужно бронировать",
+            "Около 40 минут"
+          ],
+          "kapnos-east": [
+            "Айя-Напа, Протарас",
+            "13 € / 15 €",
+            "Летом 02:30–23:25",
+            "45 / 65 минут"
+          ],
+          "lae": [
+            "Лимасол, отели на побережье и Хавузас",
+            "10 €",
+            "15 рейсов в день, 05:00–00:00",
+            "Около 1 часа"
+          ],
+          "taxi": [
+            "Куда угодно",
+            "Счётчик: от 3,80 € + 0,95 € за км",
+            "Круглосуточно",
+            "До Ларнаки 15 минут"
+          ],
+          "car": [
+            "Куда угодно",
+            "Цена аренды",
+            "Стойки работают к рейсам",
+            "До Лимасола 1 час"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Если прилетаете ночью",
+          "p": [
+            "Последний автобус 425 и последний Limassol Airport Express уходят в полночь. В ночь с пятницы на субботу и с субботы на воскресенье ночной автобус 446 идёт на набережную и к автовокзалу в 02:32 и 05:29 (4,70 €). Летом автобусы Kapnos в Айя-Напу и Протарас начинают ходить с 02:30.",
+            "В остальные ночи после полуночи остаётся такси или трансфер, заказанный заранее."
+          ]
+        },
+        {
+          "h": "В Пафос и в горы",
+          "ul": [
+            "До Пафоса два часа езды. Limassol Airport Express продаёт билет до аэропорта Пафоса за 15 €, а Kapnos тоже возит пассажиров между двумя аэропортами. Ни та, ни другая компания не публикует расписание онлайн, так что спросите на их стойках. Такси стоит около 130 €.",
+            "Автобуса из аэропорта в горы Троодос нет. До Какопетрии: автобус Kapnos до Никосии, потом через город до станции у стадиона «Макарио» и автобус 405 до Галаты — это ещё около часа. С багажом проще на машине."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Как добраться из аэропорта Ларнаки в Айя-Напу?",
+          "a": "Летом — общим автобусом Kapnos: 13 €, около 45 минут, с остановками на главной площади и на проспекте Нисси. Зимой он может не ходить, проверьте страницу бронирования. Такси днём стоит около 60 €."
+        },
+        {
+          "q": "Ходят ли автобусы из аэропорта Ларнаки ночью?",
+          "a": "Автобус 425 и Limassol Airport Express ходят до полуночи. После этого — только ночной автобус 446 до Ларнаки, в ночь с пятницы на субботу и с субботы на воскресенье, в 02:32 и 05:29. В остальное время — такси."
+        },
+        {
+          "q": "Сколько стоит такси из аэропорта Ларнаки до Лимасола?",
+          "a": "Около 70 € по дневному счётчику и 80 € ночью, плюс 1,40 € за каждый чемодан. Limassol Airport Express стоит 10 € и ходит до полуночи."
+        },
+        {
+          "q": "Можно ли оплатить городской автобус картой?",
+          "a": "Водитель продаёт разовые билеты за наличные, 2,70 €. С картой Motion проезд стоит 2,00 €. Автобус Kapnos можно оплатить банковской картой онлайн или на его стойке."
+        },
+        {
+          "q": "Где посмотреть табло прилётов и вылетов?",
+          "a": "На сайте аэропорта hermesairports.com, в разделе Flight info. Табло обновляется в реальном времени и показывает местное время."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Από το αεροδρόμιο Λάρνακας",
+      "h1": "Αεροδρόμιο Λάρνακας: πώς θα πάτε στην πόλη, την Αγία Νάπα, τη Λευκωσία και τη Λεμεσό",
+      "seoTitle": "Από το αεροδρόμιο Λάρνακας: λεωφορεία, σάτλ, ταξί",
+      "desc": "Από το αεροδρόμιο Λάρνακας (LCA) σε Λάρνακα, Αγία Νάπα, Πρωταρά, Λευκωσία, Λεμεσό και Πάφο: λεωφορεία, σάτλ, τιμές ταξί και νυχτερινές αφίξεις.",
+      "kicker": "Λεωφορεία, σάτλ και ταξί για κάθε πόλη, με τιμές και τα τελευταία δρομολόγια",
+      "lead": "Το αεροδρόμιο Λάρνακας βρίσκεται 5 χλμ. νότια της πόλης. Λεωφορεία, σάτλ και ταξί φεύγουν όλα από την έξοδο της αίθουσας αφίξεων. Στη Λάρνακα, τη Λευκωσία και τη Λεμεσό πηγαίνετε εύκολα χωρίς αυτοκίνητο ως τα μεσάνυχτα. Στα θέρετρα της ανατολικής ακτής, εύκολα το καλοκαίρι. Μετά τα μεσάνυχτα, η μόνη σίγουρη λύση είναι η πιάτσα των ταξί. Ακολουθεί κάθε επιλογή με την τιμή και το τελευταίο δρομολόγιο, όπως τα ελέγξαμε τον Δεκέμβριο του 2026.",
+      "facts": [
+        {
+          "k": "Παραλία της Λάρνακας",
+          "v": "Λεωφορείο 425, 2,70 €, κάθε 30 λεπτά, περίπου 25 λεπτά"
+        },
+        {
+          "k": "Λευκωσία",
+          "v": "Σάτλ Kapnos, 9 €, περίπου 40 λεπτά"
+        },
+        {
+          "k": "Λεμεσός",
+          "v": "Limassol Airport Express, 10 €, 15 δρομολόγια τη μέρα ως τα μεσάνυχτα"
+        },
+        {
+          "k": "Αγία Νάπα και Πρωταράς",
+          "v": "Σάτλ Kapnos, 13 € και 15 €, κυρίως το καλοκαίρι"
+        },
+        {
+          "k": "Ταξί",
+          "v": "Πιάτσα έξω από τις αφίξεις, όλο το 24ωρο, με ταξίμετρο"
+        },
+        {
+          "k": "Πτήσεις",
+          "v": "Αφίξεις και αναχωρήσεις σε πραγματικό χρόνο στο hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Πού είναι τι",
+          "p": [
+            "Οι αφίξεις είναι στο ισόγειο (επίπεδο 0). Τα γκισέ ενοικίασης αυτοκινήτων βρίσκονται στην αίθουσα αμέσως μετά την παραλαβή αποσκευών, και τα αυτοκίνητα περιμένουν στον χώρο στάθμευσης των ενοικιαζόμενων δίπλα στο πάρκινγκ P1, απέναντι από τον τερματικό σταθμό.",
+            "Το σάτλ Kapnos έχει δικό του γκισέ στην αίθουσα αφίξεων, δίπλα στην έξοδο με την ένδειξη Bus. Τα πούλμαν του και το Limassol Airport Express φεύγουν από τις στάσεις ακριβώς έξω. Η πιάτσα των ταξί είναι δεξιά μόλις βγείτε από την αίθουσα.",
+            "Ο πίνακας αφίξεων και αναχωρήσεων σε πραγματικό χρόνο είναι στον ιστότοπο του αεροδρομίου, hermesairports.com, στην ενότητα Flight info. Οι ώρες είναι τοπικές: τον χειμώνα δύο ώρες μπροστά από το Λονδίνο."
+          ]
+        },
+        {
+          "h": "Εισιτήρια",
+          "dl": [
+            {
+              "t": "Αστικά λεωφορεία (Cyprus Public Transport)",
+              "d": "Το απλό εισιτήριο κοστίζει 2,70 € σε μετρητά στον οδηγό και 4,70 € τη νύχτα, από τις 21:00 ως τις 04:00. Με κάρτα Motion κοστίζει 2,00 € και 3,50 €. Η τιμή είναι η ίδια και με βαλίτσα."
+            },
+            {
+              "t": "Σάτλ Kapnos",
+              "d": "Κλείστε θέση online έως μία ώρα πριν από την αναχώρηση ή πληρώστε στο γκισέ της αίθουσας αφίξεων, με μετρητά ή κάρτα. Η τιμή περιλαμβάνει μία βαλίτσα έως 20 κιλά και μία χειραποσκευή έως 8 κιλά."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Τα εισιτήρια δεν πωλούνται online: τα αγοράζετε στο γκισέ της εταιρείας στο αεροδρόμιο. 10 € για ενήλικα, 5 € για παιδί από 3 έως 12 ετών."
+            }
+          ]
+        },
+        {
+          "h": "Τιμές ταξί",
+          "p": [
+            "Τα ταξί στην Κύπρο είναι υποχρεωμένα να βάζουν ταξίμετρο. Τη μέρα (06:01 έως 20:30) η σημαία είναι 3,80 € και προστίθενται 0,95 € το χιλιόμετρο. Τη νύχτα η σημαία είναι 4,80 € και 1,10 € το χιλιόμετρο. Κάθε βαλίτσα χρεώνεται 1,40 €, και τις αργίες υπάρχει επιπλέον χρέωση 2 €. Ο πέμπτος επιβάτης προσθέτει 20% και ο έκτος 40%.",
+            "Με αυτή την ταρίφα η διαδρομή κοστίζει περίπου 12 € ως το κέντρο της Λάρνακας, 55 € ως τη Λευκωσία, 60 € ως την Αγία Νάπα, 70 € ως τον Πρωταρά ή τη Λεμεσό και 130 € ως την Πάφο, συν τις αποσκευές και περίπου 15% παραπάνω τη νύχτα. Είναι δικοί μας υπολογισμοί με βάση την επίσημη ταρίφα και τις οδικές αποστάσεις. Αν ο οδηγός σάς πει σταθερή τιμή πριν ξεκινήσετε, ζητήστε να βάλει ταξίμετρο."
+          ]
+        }
+      ],
+      "itemsH": "Τρόποι να φύγετε από το αεροδρόμιο",
+      "itemsP": "Για τον καθένα: πού πηγαίνει, πόσο κοστίζει και πότε κινείται.",
+      "items": {
+        "airport": {
+          "k": "Ο τερματικός σταθμός και ο πίνακας πτήσεων",
+          "p": [
+            "Ένας τερματικός σταθμός για όλες τις πτήσεις. Αφίξεις στο ισόγειο, αναχωρήσεις στον επάνω όροφο. Το κουμπί του ιστότοπου ανοίγει τον πίνακα αφίξεων και αναχωρήσεων σε πραγματικό χρόνο."
+          ],
+          "chips": [
+            "Όλο το 24ωρο",
+            "Πίνακας πτήσεων live"
+          ],
+          "n": "Διεθνής Αερολιμένας Λάρνακας"
+        },
+        "bus425": {
+          "k": "Στην παραλία της Λάρνακας",
+          "p": [
+            "Το λεωφορείο 425 μπαίνει στην πόλη περνώντας από την παραλία του Μακένζι και κατά μήκος του παραλιακού πεζόδρομου (Φοινικούδες). Περνά κάθε 30 λεπτά από τις 06:30 ως τα μεσάνυχτα, κάθε μέρα. Για τον σταθμό λεωφορείων στο κέντρο, πάρτε καλύτερα το 429, το 430 ή το 432: περίπου 25 δρομολόγια τη μέρα τις καθημερινές, από τις 07:00 ως τις 21:45."
+          ],
+          "chips": [
+            "2,70 €",
+            "Κάθε 30 λεπτά",
+            "Περίπου 25 λεπτά"
+          ],
+          "n": "Αστικό λεωφορείο 425"
+        },
+        "kapnos-nicosia": {
+          "k": "Στη Λευκωσία",
+          "p": [
+            "Πούλμαν ως τον σταθμό της Kapnos στη λεωφόρο Κυρηνείας στη Λευκωσία, όπου υπάρχει και δωρεάν στάθμευση. Το εισιτήριο κοστίζει 9 € και η διαδρομή κρατά περίπου 40 λεπτά. Το καλοκαίρι, τις ώρες αιχμής, φεύγουν περίπου κάθε 30 λεπτά. Κλείστε θέση online ή αγοράστε εισιτήριο στο γκισέ."
+          ],
+          "chips": [
+            "9 €",
+            "Περίπου 40 λεπτά",
+            "Με βαλίτσα"
+          ],
+          "n": "Kapnos Airport Shuttle για Λευκωσία"
+        },
+        "kapnos-east": {
+          "k": "Στην Αγία Νάπα και τον Πρωταρά",
+          "p": [
+            "Κοινά πούλμαν με δύο στάσεις στην Αγία Νάπα (κεντρική πλατεία και λεωφόρος Νησιού) και δύο στον Πρωταρά (λεωφόρος Πρωταρά και λεωφόρος Περνέρας). 13 € για την Αγία Νάπα, 15 € για τον Πρωταρά, 5 € για παιδί. Το καλοκαίρι κινούνται από τις 02:30 ως τις 23:25. Τον χειμώνα μπορεί να μην υπάρχει κανένα δρομολόγιο, γι' αυτό δείτε τη σελίδα κρατήσεων πριν πετάξετε."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 λεπτά",
+            "Κυρίως το καλοκαίρι"
+          ],
+          "n": "Kapnos Airport Shuttle για Αγία Νάπα και Πρωταρά"
+        },
+        "lae": {
+          "k": "Στη Λεμεσό",
+          "p": [
+            "Δεκαπέντε δρομολόγια τη μέρα, από τις 05:00 ως τα μεσάνυχτα, στην περιοχή των ξενοδοχείων (απέναντι από το ξενοδοχείο St Raphael) και μετά ως τον σταθμό Άγιος Γεώργιος Χαβούζας στην άκρη της πόλης. Η διαδρομή κρατά περίπου μία ώρα. Τις αργίες οι ώρες μπορεί να αλλάζουν."
+          ],
+          "chips": [
+            "10 €",
+            "15 τη μέρα",
+            "Τελευταίο στις 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Οπουδήποτε, οποιαδήποτε ώρα",
+          "p": [
+            "Η πιάτσα είναι έξω από την αίθουσα αφίξεων, δεξιά, και τα ταξί περιμένουν εκεί όλη τη νύχτα. Πληρώνετε με το ταξίμετρο: τη μέρα περίπου 12 € ως τη Λάρνακα, 55 € ως τη Λευκωσία, 60 € ως την Αγία Νάπα και 70 € ως τη Λεμεσό."
+          ],
+          "chips": [
+            "Όλο το 24ωρο",
+            "Ταξίμετρο"
+          ],
+          "n": "Ταξί"
+        },
+        "car": {
+          "k": "Για βουνά, χωριά και παραλίες",
+          "p": [
+            "Τα γκισέ είναι στην αίθουσα αφίξεων. Με αυτοκίνητο θέλετε 15 λεπτά ως τη Λάρνακα, περίπου 45 ως τη Λευκωσία ή την Αγία Νάπα, μία ώρα ως τη Λεμεσό και έως δύο ως την Πάφο. Η σελίδα μας δείχνει τις τιμές των τοπικών εταιρειών σε αυτό το αεροδρόμιο."
+          ],
+          "chips": [
+            "Γκισέ στις αφίξεις",
+            "Αυτοκινητόδρομος για κάθε πόλη"
+          ],
+          "n": "Ενοικιαζόμενο αυτοκίνητο"
+        }
+      },
+      "table": {
+        "h": "Αεροδρόμιο Λάρνακας: όλοι οι τρόποι με μια ματιά",
+        "note": "Τιμές απλής διαδρομής για ενήλικα. Ώρες λεωφορείων από το χειμερινό πρόγραμμα, Δεκέμβριος 2026.",
+        "cols": [
+          "Τρόπος",
+          "Προς",
+          "Τιμή",
+          "Συχνότητα",
+          "Διάρκεια"
+        ],
+        "rows": {
+          "bus425": [
+            "Παραλία της Λάρνακας· λεωφορεία 429, 430 και 432 για τον σταθμό",
+            "2,70 €, τη νύχτα 4,70 €",
+            "Κάθε 30 λεπτά, 06:30–00:00",
+            "Περίπου 25 λεπτά"
+          ],
+          "kapnos-nicosia": [
+            "Λευκωσία, σταθμός Kapnos",
+            "9 €",
+            "Συχνά· κλείστε θέση",
+            "Περίπου 40 λεπτά"
+          ],
+          "kapnos-east": [
+            "Αγία Νάπα, Πρωταράς",
+            "13 € / 15 €",
+            "Καλοκαίρι 02:30–23:25",
+            "45 / 65 λεπτά"
+          ],
+          "lae": [
+            "Λεμεσός, ξενοδοχεία και Χαβούζας",
+            "10 €",
+            "15 τη μέρα, 05:00–00:00",
+            "Περίπου 1 ώρα"
+          ],
+          "taxi": [
+            "Οπουδήποτε",
+            "Ταξίμετρο: από 3,80 € + 0,95 € το χλμ.",
+            "Όλο το 24ωρο",
+            "Λάρνακα 15 λεπτά"
+          ],
+          "car": [
+            "Οπουδήποτε",
+            "Τιμή ενοικίασης",
+            "Γκισέ ανοιχτά για τις πτήσεις",
+            "Λεμεσός 1 ώρα"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Αν προσγειωθείτε τη νύχτα",
+          "p": [
+            "Το τελευταίο 425 και το τελευταίο Limassol Airport Express φεύγουν στα μεσάνυχτα. Τις νύχτες της Παρασκευής και του Σαββάτου, το νυχτερινό λεωφορείο 446 πηγαίνει στην παραλία και στον σταθμό λεωφορείων στις 02:32 και στις 05:29 (4,70 €). Το καλοκαίρι τα πούλμαν της Kapnos για Αγία Νάπα και Πρωταρά ξεκινούν από τις 02:30.",
+            "Τις άλλες νύχτες, μετά τα μεσάνυχτα, πάρτε ταξί ή κλείστε μεταφορά από πριν."
+          ]
+        },
+        {
+          "h": "Προς την Πάφο και τα βουνά",
+          "ul": [
+            "Η Πάφος είναι δύο ώρες μακριά. Το Limassol Airport Express πουλά εισιτήριο ως το αεροδρόμιο της Πάφου για 15 €, και η Kapnos έχει επίσης πούλμαν ανάμεσα στα δύο αεροδρόμια. Καμία από τις δύο δεν δημοσιεύει τις ώρες online, οπότε ρωτήστε στα γκισέ τους. Ένα ταξί κοστίζει περίπου 130 €.",
+            "Από το αεροδρόμιο δεν υπάρχει λεωφορείο για το Τρόοδος. Για την Κακοπετριά, πάρτε το πούλμαν της Kapnos ως τη Λευκωσία, περάστε την πόλη ως τον σταθμό στο στάδιο Μακάρειο και πάρτε το λεωφορείο 405 για τη Γαλάτα, περίπου μία ώρα ακόμη. Με αποσκευές είναι πιο εύκολα με αυτοκίνητο."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Πώς θα πάω από το αεροδρόμιο Λάρνακας στην Αγία Νάπα;",
+          "a": "Το καλοκαίρι με το κοινό πούλμαν της Kapnos: 13 €, περίπου 45 λεπτά, με στάσεις στην κεντρική πλατεία και στη λεωφόρο Νησιού. Τον χειμώνα μπορεί να μην κινείται, οπότε δείτε τη σελίδα κρατήσεων. Ένα ταξί κοστίζει περίπου 60 € τη μέρα."
+        },
+        {
+          "q": "Υπάρχει λεωφορείο από το αεροδρόμιο Λάρνακας τη νύχτα;",
+          "a": "Το 425 και το Limassol Airport Express κινούνται ως τα μεσάνυχτα. Μετά υπάρχει μόνο το νυχτερινό 446 για τη Λάρνακα, τις νύχτες της Παρασκευής και του Σαββάτου, στις 02:32 και στις 05:29. Αλλιώς πάρτε ταξί."
+        },
+        {
+          "q": "Πόσο κοστίζει ένα ταξί από το αεροδρόμιο Λάρνακας ως τη Λεμεσό;",
+          "a": "Περίπου 70 € με το ημερήσιο ταξίμετρο και 80 € τη νύχτα, συν 1,40 € για κάθε βαλίτσα. Το Limassol Airport Express κοστίζει 10 € και κινείται ως τα μεσάνυχτα."
+        },
+        {
+          "q": "Μπορώ να πληρώσω το αστικό λεωφορείο με κάρτα;",
+          "a": "Ο οδηγός πουλά απλά εισιτήρια μόνο με μετρητά, 2,70 €. Με κάρτα Motion το εισιτήριο κοστίζει 2,00 €. Το πούλμαν της Kapnos μπορείτε να το πληρώσετε με κάρτα online ή στο γκισέ της."
+        },
+        {
+          "q": "Πού μπορώ να δω τις αφίξεις και τις αναχωρήσεις;",
+          "a": "Στον ιστότοπο του αεροδρομίου, hermesairports.com, στην ενότητα Flight info. Ο πίνακας ενημερώνεται σε πραγματικό χρόνο και δείχνει τοπική ώρα."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Vom Flughafen Larnaka",
+      "h1": "Flughafen Larnaka: So kommen Sie in die Stadt, nach Ayia Napa, Nikosia und Limassol",
+      "seoTitle": "Flughafen Larnaka: Busse, Shuttles und Taxis in die Stadt",
+      "desc": "Vom Flughafen Larnaka (LCA) nach Larnaka, Ayia Napa, Protaras, Nikosia, Limassol und Paphos: Busse, Shuttles, Taxipreise und Ankunft in der Nacht.",
+      "kicker": "Busse, Shuttles und Taxis in jede Stadt, mit Preisen und letzten Abfahrten",
+      "lead": "Der Flughafen Larnaka liegt 5 km südlich der Stadt. Busse, Shuttles und Taxis fahren alle direkt vor der Ankunftshalle ab. Nach Larnaka, Nikosia und Limassol kommen Sie bis Mitternacht problemlos ohne Auto. In die Badeorte im Osten im Sommer ebenso. Nach Mitternacht ist der Taxistand die einzige sichere Option. Hier jede Möglichkeit mit Preis und letzter Abfahrt, geprüft im Dezember 2026.",
+      "facts": [
+        {
+          "k": "Strandpromenade Larnaka",
+          "v": "Bus 425, 2,70 €, alle 30 Minuten, etwa 25 Minuten"
+        },
+        {
+          "k": "Nikosia",
+          "v": "Kapnos-Shuttle, 9 €, etwa 40 Minuten"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 15-mal am Tag bis Mitternacht"
+        },
+        {
+          "k": "Ayia Napa und Protaras",
+          "v": "Kapnos-Shuttle, 13 € und 15 €, vor allem im Sommer"
+        },
+        {
+          "k": "Taxi",
+          "v": "Stand vor der Ankunftshalle, rund um die Uhr, mit Taxameter"
+        },
+        {
+          "k": "Flüge",
+          "v": "Ankünfte und Abflüge live auf hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wo was ist",
+          "p": [
+            "Die Ankunft ist im Erdgeschoss (Ebene 0). Die Schalter der Autovermieter stehen in der Halle direkt nach der Gepäckausgabe. Die Autos warten auf dem Mietwagenparkplatz neben dem Parkplatz P1, auf der anderen Straßenseite gegenüber dem Terminal.",
+            "Das Kapnos-Shuttle hat einen eigenen Schalter in der Ankunftshalle, am Ausgang mit der Aufschrift Bus. Seine Busse und der Limassol Airport Express fahren von den Haltestellen direkt vor der Tür ab. Der Taxistand ist rechts, wenn Sie aus der Halle kommen.",
+            "Die Live-Anzeige der Ankünfte und Abflüge finden Sie auf der Website des Flughafens, hermesairports.com, unter Flight info. Die Zeiten sind Ortszeit: im Winter zwei Stunden vor London."
+          ]
+        },
+        {
+          "h": "Tickets",
+          "dl": [
+            {
+              "t": "Stadtbusse (Cyprus Public Transport)",
+              "d": "Ein Einzelticket kostet 2,70 € bar beim Fahrer, nachts von 21:00 bis 04:00 sind es 4,70 €. Mit der Motion-Karte zahlen Sie 2,00 € bzw. 3,50 €. Mit Koffer kostet es dasselbe."
+            },
+            {
+              "t": "Kapnos-Shuttle",
+              "d": "Reservieren Sie online bis eine Stunde vor der Abfahrt oder zahlen Sie am Schalter in der Ankunftshalle bar oder mit Karte. Im Preis enthalten sind ein Koffer bis 20 kg und ein Handgepäckstück bis 8 kg."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Tickets gibt es nicht online, sondern nur am Schalter der Firma am Flughafen. 10 € für Erwachsene, 5 € für Kinder von 3 bis 12 Jahren."
+            }
+          ]
+        },
+        {
+          "h": "Taxipreise",
+          "p": [
+            "Taxis auf Zypern müssen das Taxameter einschalten. Tagsüber (06:01 bis 20:30) beträgt die Grundgebühr 3,80 €, dazu kommen 0,95 € pro km. Nachts sind es 4,80 € und 1,10 € pro km. Jeder Koffer kostet 1,40 €, an Feiertagen kommen 2 € hinzu. Ein fünfter Fahrgast kostet 20 % mehr, ein sechster 40 %.",
+            "Nach diesem Tarif kostet die Fahrt etwa 12 € ins Zentrum von Larnaka, 55 € nach Nikosia, 60 € nach Ayia Napa, 70 € nach Protaras oder Limassol und 130 € nach Paphos, plus Gepäck und nachts etwa 15 % mehr. Das sind unsere eigenen Berechnungen nach dem offiziellen Tarif und den Straßenentfernungen. Nennt der Fahrer vor der Abfahrt einen Festpreis, bestehen Sie auf dem Taxameter."
+          ]
+        }
+      ],
+      "itemsH": "So kommen Sie vom Flughafen weg",
+      "itemsP": "Jeweils mit Ziel, Preis und Fahrzeiten.",
+      "items": {
+        "airport": {
+          "k": "Das Terminal und die Fluganzeige",
+          "p": [
+            "Ein Terminal für alle Flüge. Ankunft im Erdgeschoss, Abflug im Stockwerk darüber. Der Website-Button öffnet die Live-Anzeige der Ankünfte und Abflüge."
+          ],
+          "chips": [
+            "Rund um die Uhr",
+            "Live-Fluganzeige"
+          ],
+          "n": "Internationaler Flughafen Larnaka"
+        },
+        "bus425": {
+          "k": "An die Strandpromenade von Larnaka",
+          "p": [
+            "Bus 425 fährt am Mackenzie-Strand vorbei und über die Strandpromenade (Finikoudes) in die Stadt. Er fährt täglich alle 30 Minuten von 06:30 bis Mitternacht. Zum Busbahnhof im Stadtzentrum nehmen Sie besser die 429, 430 oder 432: werktags etwa 25 Fahrten am Tag, von 07:00 bis 21:45."
+          ],
+          "chips": [
+            "2,70 €",
+            "Alle 30 Minuten",
+            "Etwa 25 Minuten"
+          ],
+          "n": "Stadtbus 425"
+        },
+        "kapnos-nicosia": {
+          "k": "Nach Nikosia",
+          "p": [
+            "Busse zur Kapnos-Station an der Kyrenias Avenue in Nikosia, dort mit kostenlosem Parkplatz. Die Fahrt kostet 9 € und dauert etwa 40 Minuten. Im Sommer fahren sie zu Stoßzeiten etwa alle 30 Minuten. Reservieren Sie online oder kaufen Sie das Ticket am Schalter."
+          ],
+          "chips": [
+            "9 €",
+            "Etwa 40 Minuten",
+            "Koffer inklusive"
+          ],
+          "n": "Kapnos Airport Shuttle nach Nikosia"
+        },
+        "kapnos-east": {
+          "k": "Nach Ayia Napa und Protaras",
+          "p": [
+            "Sammelbusse mit zwei Haltestellen in Ayia Napa (Hauptplatz und Nissi Avenue) und zwei in Protaras (Protaras Avenue und Pernera Avenue). 13 € nach Ayia Napa, 15 € nach Protaras, 5 € für Kinder. Im Sommer fahren sie von 02:30 bis 23:25. Im Winter gibt es eventuell gar keine Abfahrten, schauen Sie also vor dem Flug auf die Buchungsseite."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 Minuten",
+            "Vor allem im Sommer"
+          ],
+          "n": "Kapnos Airport Shuttle nach Ayia Napa und Protaras"
+        },
+        "lae": {
+          "k": "Nach Limassol",
+          "p": [
+            "Fünfzehn Abfahrten am Tag, von 05:00 bis Mitternacht, zur Hotelmeile (gegenüber dem Hotel St Raphael) und weiter zur Station Agios Georgios Havouzas am Stadtrand. Die Fahrt dauert etwa eine Stunde. An Feiertagen können sich die Zeiten ändern."
+          ],
+          "chips": [
+            "10 €",
+            "15-mal am Tag",
+            "Letzter um 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Überallhin, zu jeder Uhrzeit",
+          "p": [
+            "Der Stand ist rechts vor der Ankunftshalle, dort warten die ganze Nacht Wagen. Bezahlt wird nach Taxameter: tagsüber etwa 12 € nach Larnaka, 55 € nach Nikosia, 60 € nach Ayia Napa und 70 € nach Limassol."
+          ],
+          "chips": [
+            "Rund um die Uhr",
+            "Taxameter"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Für Berge, Dörfer und Strände",
+          "p": [
+            "Die Schalter sind in der Ankunftshalle. Mit dem Auto sind es 15 Minuten nach Larnaka, etwa 45 nach Nikosia oder Ayia Napa, eine Stunde nach Limassol und bis zu zwei nach Paphos. Unsere Seite zeigt die Preise der lokalen Vermieter an diesem Flughafen."
+          ],
+          "chips": [
+            "Schalter in der Ankunftshalle",
+            "Autobahn in jede Stadt"
+          ],
+          "n": "Mietwagen"
+        }
+      },
+      "table": {
+        "h": "Flughafen Larnaka: alle Wege auf einen Blick",
+        "note": "Preise für eine einfache Fahrt, Erwachsene. Buszeiten nach dem Winterfahrplan, Dezember 2026.",
+        "cols": [
+          "Verkehrsmittel",
+          "Wohin",
+          "Preis",
+          "Wie oft",
+          "Fahrzeit"
+        ],
+        "rows": {
+          "bus425": [
+            "Strandpromenade Larnaka; Busse 429, 430 und 432 zum Busbahnhof",
+            "2,70 €, nachts 4,70 €",
+            "Alle 30 Minuten, 06:30–00:00",
+            "Etwa 25 Minuten"
+          ],
+          "kapnos-nicosia": [
+            "Nikosia, Kapnos-Station",
+            "9 €",
+            "Häufig; Platz reservieren",
+            "Etwa 40 Minuten"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "13 € / 15 €",
+            "Sommer 02:30–23:25",
+            "45 / 65 Minuten"
+          ],
+          "lae": [
+            "Limassol, Hotelmeile und Havouzas",
+            "10 €",
+            "15-mal am Tag, 05:00–00:00",
+            "Etwa 1 Stunde"
+          ],
+          "taxi": [
+            "Überallhin",
+            "Taxameter: ab 3,80 € + 0,95 € pro km",
+            "Rund um die Uhr",
+            "Larnaka 15 Minuten"
+          ],
+          "car": [
+            "Überallhin",
+            "Mietpreis",
+            "Schalter zu den Flügen geöffnet",
+            "Limassol 1 Stunde"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Ankunft in der Nacht",
+          "p": [
+            "Der letzte Bus 425 und der letzte Limassol Airport Express fahren um Mitternacht. In den Nächten von Freitag und Samstag fährt der Nachtbus 446 um 02:32 und 05:29 an die Strandpromenade und zum Busbahnhof (4,70 €). Im Sommer fahren die Kapnos-Busse nach Ayia Napa und Protaras ab 02:30.",
+            "In den anderen Nächten nehmen Sie nach Mitternacht ein Taxi oder buchen vorab einen Transfer."
+          ]
+        },
+        {
+          "h": "Nach Paphos und in die Berge",
+          "ul": [
+            "Paphos ist zwei Stunden entfernt. Der Limassol Airport Express verkauft ein Ticket zum Flughafen Paphos für 15 €, und auch Kapnos fährt zwischen den beiden Flughäfen. Keiner von beiden veröffentlicht die Zeiten online, fragen Sie also an den Schaltern. Ein Taxi kostet etwa 130 €.",
+            "Vom Flughafen fährt kein Bus ins Troodos-Gebirge. Nach Kakopetria nehmen Sie den Kapnos-Bus nach Nikosia, fahren quer durch die Stadt zur Station am Makario-Stadion und steigen dort in Bus 405 nach Galata, etwa eine Stunde mehr. Mit Gepäck ist das Auto einfacher."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Wie komme ich vom Flughafen Larnaka nach Ayia Napa?",
+          "a": "Im Sommer mit dem Kapnos-Sammelbus: 13 €, etwa 45 Minuten, mit Haltestellen am Hauptplatz und an der Nissi Avenue. Im Winter fährt er eventuell nicht, prüfen Sie also die Buchungsseite. Ein Taxi kostet tagsüber etwa 60 €."
+        },
+        {
+          "q": "Fährt nachts ein Bus vom Flughafen Larnaka?",
+          "a": "Bus 425 und der Limassol Airport Express fahren bis Mitternacht. Danach nur noch der Nachtbus 446 nach Larnaka, in den Nächten von Freitag und Samstag um 02:32 und 05:29. Sonst nehmen Sie ein Taxi."
+        },
+        {
+          "q": "Was kostet ein Taxi vom Flughafen Larnaka nach Limassol?",
+          "a": "Etwa 70 € nach dem Tagestarif und 80 € nachts, plus 1,40 € pro Koffer. Der Limassol Airport Express kostet 10 € und fährt bis Mitternacht."
+        },
+        {
+          "q": "Kann ich den Stadtbus mit Karte bezahlen?",
+          "a": "Der Fahrer verkauft Einzeltickets gegen Bargeld, 2,70 €. Mit der Motion-Karte kostet die Fahrt 2,00 €. Den Kapnos-Bus können Sie online oder am Schalter mit Karte bezahlen."
+        },
+        {
+          "q": "Wo sehe ich Ankünfte und Abflüge?",
+          "a": "Auf der Website des Flughafens, hermesairports.com, unter Flight info. Die Anzeige ist live und zeigt die Ortszeit."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מנמל התעופה לרנקה",
+      "h1": "נמל התעופה לרנקה: איך מגיעים לעיר, לאיה נאפה, לניקוסיה וללימסול",
+      "seoTitle": "מנמל התעופה לרנקה לעיר: אוטובוסים, שאטלים ומוניות",
+      "desc": "איך מגיעים מנמל התעופה לרנקה (LCA) ללרנקה, לאיה נאפה, לפרוטרס, לניקוסיה, ללימסול ולפאפוס: אוטובוסים, שאטלים, מחירי מוניות ונחיתות בלילה.",
+      "kicker": "אוטובוסים, שאטלים ומוניות לכל עיר, עם מחירים ויציאות אחרונות",
+      "lead": "נמל התעופה של לרנקה נמצא 5 ק״מ דרומית לעיר. האוטובוסים, השאטלים והמוניות יוצאים כולם מחוץ לאולם הנוסעים הנכנסים. עד חצות קל להגיע בלי רכב ללרנקה, לניקוסיה וללימסול. לאתרי הנופש במזרח קל להגיע בקיץ. אחרי חצות הדרך הבטוחה היחידה היא תחנת המוניות. הנה כל האפשרויות, עם המחיר והיציאה האחרונה של כל אחת, כפי שבדקנו בדצמבר 2026.",
+      "facts": [
+        {
+          "k": "הטיילת של לרנקה",
+          "v": "קו 425, €2.70, כל 30 דקות, כ־25 דקות נסיעה"
+        },
+        {
+          "k": "ניקוסיה",
+          "v": "שאטל Kapnos, €9, כ־40 דקות"
+        },
+        {
+          "k": "לימסול",
+          "v": "Limassol Airport Express, €10, 15 יציאות ביום עד חצות"
+        },
+        {
+          "k": "איה נאפה ופרוטרס",
+          "v": "שאטל Kapnos, €13 ו־€15, בעיקר בקיץ"
+        },
+        {
+          "k": "מונית",
+          "v": "תחנה מחוץ לאולם הנכנסים, 24 שעות, לפי מונה"
+        },
+        {
+          "k": "טיסות",
+          "v": "נחיתות והמראות בזמן אמת באתר hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "איפה כל דבר נמצא",
+          "p": [
+            "אולם הנוסעים הנכנסים נמצא בקומת הקרקע (קומה 0). דלפקי השכרת הרכב נמצאים באולם, מיד אחרי איסוף המזוודות. המכוניות מחכות בחניון ההשכרה ליד חניון P1, מעבר לכביש מהטרמינל.",
+            "לשאטל Kapnos יש דלפק משלו באולם הנכנסים, ליד היציאה המסומנת Bus. האוטובוסים שלו ושל Limassol Airport Express יוצאים מהתחנות שממש בחוץ. תחנת המוניות נמצאת מימין כשיוצאים מהאולם.",
+            "לוח הנחיתות וההמראות בזמן אמת נמצא באתר של נמל התעופה עצמו, hermesairports.com, תחת Flight info. השעות שם לפי השעון המקומי: בחורף שעתיים לפני לונדון."
+          ]
+        },
+        {
+          "h": "כרטיסים",
+          "dl": [
+            {
+              "t": "אוטובוסים עירוניים (Cyprus Public Transport)",
+              "d": "כרטיס בודד עולה €2.70, במזומן בעלייה לאוטובוס, ו־€4.70 בלילה, מ־21:00 עד 04:00. עם כרטיס Motion המחיר הוא €2.00 ו־€3.50. עם מזוודה המחיר זהה."
+            },
+            {
+              "t": "שאטל Kapnos",
+              "d": "אפשר להזמין מקום באינטרנט עד שעה לפני היציאה, או לשלם בדלפק באולם הנכנסים, במזומן או בכרטיס אשראי. המחיר כולל מזוודה אחת עד 20 ק״ג ותיק יד עד 8 ק״ג."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "הכרטיסים לא נמכרים באינטרנט: קונים אותם בדלפק של החברה בנמל התעופה. €10 למבוגר, €5 לילד בגיל 3 עד 12."
+            }
+          ]
+        },
+        {
+          "h": "מחירי מוניות",
+          "p": [
+            "מוניות בקפריסין חייבות להפעיל מונה. ביום (06:01 עד 20:30) המונה מתחיל ב־€3.80 ומוסיף €0.95 לכל ק״מ. בלילה הוא מתחיל ב־€4.80 ומוסיף €1.10 לק״מ. כל מזוודה עולה €1.40, ובחגים יש תוספת של €2. נוסע חמישי מוסיף 20%, ונוסע שישי 40%.",
+            "לפי התעריף הזה הנסיעה עולה בערך €12 למרכז לרנקה, €55 לניקוסיה, €60 לאיה נאפה, €70 לפרוטרס או ללימסול ו־€130 לפאפוס, ועוד המזוודות, ובלילה כ־15% יותר. אלה החישובים שלנו לפי התעריף הרשמי ומרחקי הכביש. אם מציעים לכם מחיר קבוע לפני היציאה, בקשו להפעיל את המונה."
+          ]
+        }
+      ],
+      "itemsH": "איך יוצאים מנמל התעופה",
+      "itemsP": "לכל אפשרות: לאן היא מגיעה, כמה היא עולה ומתי היא פועלת.",
+      "items": {
+        "airport": {
+          "k": "הטרמינל ולוח הטיסות",
+          "p": [
+            "טרמינל אחד לכל הטיסות. אולם הנכנסים בקומת הקרקע, אולם היוצאים בקומה העליונה. הכפתור לאתר פותח את לוח הנחיתות וההמראות בזמן אמת."
+          ],
+          "chips": [
+            "24 שעות",
+            "לוח טיסות בזמן אמת"
+          ],
+          "n": "נמל התעופה הבינלאומי לרנקה"
+        },
+        "bus425": {
+          "k": "לטיילת של לרנקה",
+          "p": [
+            "קו 425 נוסע לעיר דרך חוף מקנזי ולאורך טיילת החוף (פיניקודס). הוא יוצא כל 30 דקות, מ־06:30 עד חצות, כל יום. לתחנה המרכזית במרכז העיר סעו במקום זה בקווים 429, 430 או 432: כ־25 יציאות ביום בימי חול, מ־07:00 עד 21:45."
+          ],
+          "chips": [
+            "€2.70",
+            "כל 30 דקות",
+            "כ־25 דקות"
+          ],
+          "n": "אוטובוס עירוני 425"
+        },
+        "kapnos-nicosia": {
+          "k": "לניקוסיה",
+          "p": [
+            "אוטובוסים לתחנה של Kapnos בשדרות קירניה בניקוסיה, ויש שם חניה בחינם. המחיר €9 והנסיעה נמשכת כ־40 דקות. בקיץ, בשעות העומס, הם יוצאים בערך כל 30 דקות. אפשר להזמין מקום באינטרנט או לקנות כרטיס בדלפק."
+          ],
+          "chips": [
+            "€9",
+            "כ־40 דקות",
+            "מזוודה כלולה"
+          ],
+          "n": "Kapnos Airport Shuttle לניקוסיה"
+        },
+        "kapnos-east": {
+          "k": "לאיה נאפה ולפרוטרס",
+          "p": [
+            "אוטובוסים משותפים עם שתי תחנות באיה נאפה (הכיכר המרכזית ושדרות ניסי) ושתיים בפרוטרס (שדרות פרוטרס ושדרות פרנרה). €13 לאיה נאפה, €15 לפרוטרס, €5 לילד. בקיץ הם פועלים מ־02:30 עד 23:25. בחורף ייתכן שאין יציאות בכלל, אז בדקו בדף ההזמנות לפני הטיסה."
+          ],
+          "chips": [
+            "€13–15",
+            "45–65 דקות",
+            "בעיקר בקיץ"
+          ],
+          "n": "Kapnos Airport Shuttle לאיה נאפה ולפרוטרס"
+        },
+        "lae": {
+          "k": "ללימסול",
+          "p": [
+            "15 יציאות ביום, מ־05:00 עד חצות, לרצועת המלונות (מול מלון St Raphael) ומשם לתחנת אגיוס גאורגיוס חאבוזאס בקצה העיר. הנסיעה נמשכת כשעה. בחגים השעות עשויות להשתנות."
+          ],
+          "chips": [
+            "€10",
+            "15 ביום",
+            "האחרון ב־00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "לכל מקום, בכל שעה",
+          "p": [
+            "תחנת המוניות נמצאת מחוץ לאולם הנכנסים, מימין, ומוניות מחכות שם כל הלילה. משלמים לפי המונה: ביום בערך €12 ללרנקה, €55 לניקוסיה, €60 לאיה נאפה ו־€70 ללימסול."
+          ],
+          "chips": [
+            "24 שעות",
+            "מונה"
+          ],
+          "n": "מונית"
+        },
+        "car": {
+          "k": "להרים, לכפרים ולחופים",
+          "p": [
+            "הדלפקים נמצאים באולם הנכנסים. ברכב זה 15 דקות ללרנקה, כ־45 דקות לניקוסיה או לאיה נאפה, שעה ללימסול ועד שעתיים לפאפוס. בעמוד שלנו מופיעים המחירים של החברות המקומיות בנמל התעופה הזה."
+          ],
+          "chips": [
+            "דלפקים באולם הנכנסים",
+            "כביש מהיר לכל עיר"
+          ],
+          "n": "השכרת רכב"
+        }
+      },
+      "table": {
+        "h": "נמל התעופה לרנקה: כל האפשרויות במבט אחד",
+        "note": "מחירים לכיוון אחד למבוגר. שעות האוטובוסים לפי לוח הזמנים של החורף, דצמבר 2026.",
+        "cols": [
+          "אפשרות",
+          "לאן",
+          "מחיר",
+          "תדירות",
+          "זמן נסיעה"
+        ],
+        "rows": {
+          "bus425": [
+            "הטיילת של לרנקה; קווים 429, 430 ו־432 לתחנה המרכזית",
+            "€2.70, בלילה €4.70",
+            "כל 30 דקות, 06:30–00:00",
+            "כ־25 דקות"
+          ],
+          "kapnos-nicosia": [
+            "ניקוסיה, תחנת Kapnos",
+            "€9",
+            "לעיתים קרובות; כדאי להזמין מקום",
+            "כ־40 דקות"
+          ],
+          "kapnos-east": [
+            "איה נאפה, פרוטרס",
+            "€13 / €15",
+            "בקיץ 02:30–23:25",
+            "45 / 65 דקות"
+          ],
+          "lae": [
+            "לימסול, רצועת המלונות וחאבוזאס",
+            "€10",
+            "15 ביום, 05:00–00:00",
+            "כשעה"
+          ],
+          "taxi": [
+            "לכל מקום",
+            "מונה: מ־€3.80 + €0.95 לק״מ",
+            "24 שעות",
+            "לרנקה 15 דקות"
+          ],
+          "car": [
+            "לכל מקום",
+            "מחיר ההשכרה",
+            "הדלפקים פתוחים בזמן הטיסות",
+            "לימסול שעה"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "נחיתה בלילה",
+          "p": [
+            "קו 425 האחרון וה־Limassol Airport Express האחרון יוצאים בחצות. בשישי ובשבת בלילה יוצא קו לילה, 446, לטיילת ולתחנה המרכזית ב־02:32 וב־05:29 (€4.70). בקיץ האוטובוסים של Kapnos לאיה נאפה ולפרוטרס מתחילים לפעול ב־02:30.",
+            "בלילות אחרים, אחרי חצות, קחו מונית או הזמינו העברה מראש."
+          ]
+        },
+        {
+          "h": "לפאפוס ולהרים",
+          "ul": [
+            "פאפוס נמצאת במרחק שעתיים. Limassol Airport Express מוכרת כרטיס לנמל התעופה של פאפוס ב־€15, וגם Kapnos מפעילה אוטובוסים בין שני נמלי התעופה. אף אחת מהן לא מפרסמת את השעות באינטרנט, אז שאלו בדלפקים שלהן. מונית עולה כ־€130.",
+            "אין אוטובוס מנמל התעופה להרי טרודוס. כדי להגיע לקקופטריה, סעו באוטובוס של Kapnos לניקוסיה, חצו את העיר לתחנה שליד אצטדיון מקאריו, ומשם קחו את קו 405 לגלאטה, עוד כשעה. עם מזוודות קל יותר ברכב."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "איך מגיעים מנמל התעופה לרנקה לאיה נאפה?",
+          "a": "בקיץ באוטובוס המשותף של Kapnos: €13, כ־45 דקות, עם תחנות בכיכר המרכזית ובשדרות ניסי. בחורף ייתכן שהוא לא פועל, אז בדקו בדף ההזמנות שלו. מונית עולה ביום כ־€60."
+        },
+        {
+          "q": "יש אוטובוס מנמל התעופה לרנקה בלילה?",
+          "a": "קו 425 ו־Limassol Airport Express פועלים עד חצות. אחר כך יש רק את קו הלילה 446 ללרנקה, בשישי ובשבת בלילה, ב־02:32 וב־05:29. אחרת קחו מונית."
+        },
+        {
+          "q": "כמה עולה מונית מנמל התעופה לרנקה ללימסול?",
+          "a": "כ־€70 לפי תעריף היום ו־€80 בלילה, ועוד €1.40 לכל מזוודה. Limassol Airport Express עולה €10 ופועל עד חצות."
+        },
+        {
+          "q": "אפשר לשלם באוטובוס העירוני בכרטיס אשראי?",
+          "a": "באוטובוס מוכרים כרטיסים בודדים במזומן, ב־€2.70. עם כרטיס Motion המחיר הוא €2.00. באוטובוס של Kapnos אפשר לשלם בכרטיס אשראי באינטרנט או בדלפק."
+        },
+        {
+          "q": "איפה רואים נחיתות והמראות?",
+          "a": "באתר של נמל התעופה עצמו, hermesairports.com, תחת Flight info. הלוח מתעדכן בזמן אמת ומציג את השעון המקומי."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Z lotniska w Larnace",
+      "h1": "Lotnisko w Larnace: jak dojechać do miasta, Ayia Napy, Nikozji i Limassolu",
+      "seoTitle": "Z lotniska w Larnace do miasta: autobusy, shuttle, taksówki",
+      "desc": "Jak dojechać z lotniska w Larnace (LCA) do Larnaki, Ayia Napy, Protaras, Nikozji, Limassolu i Pafos: autobusy, shuttle, ceny taksówek i nocne przyloty.",
+      "kicker": "Autobusy, shuttle i taksówki do każdego miasta, z cenami i ostatnimi odjazdami",
+      "lead": "Lotnisko w Larnace leży 5 km na południe od miasta. Autobusy, shuttle i taksówki odjeżdżają sprzed hali przylotów. Do Larnaki, Nikozji i Limassolu łatwo dojedziesz bez samochodu aż do północy. Do kurortów na wschodzie łatwo dostać się latem. Po północy pewna jest tylko taksówka z postoju. Poniżej każda opcja z ceną i ostatnim odjazdem, sprawdzone w grudniu 2026.",
+      "facts": [
+        {
+          "k": "Promenada w Larnace",
+          "v": "Autobus 425, 2,70 €, co 30 minut, około 25 minut jazdy"
+        },
+        {
+          "k": "Nikozja",
+          "v": "Shuttle Kapnos, 9 €, około 40 minut"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 15 kursów dziennie do północy"
+        },
+        {
+          "k": "Ayia Napa i Protaras",
+          "v": "Shuttle Kapnos, 13 € i 15 €, głównie latem"
+        },
+        {
+          "k": "Taksówka",
+          "v": "Postój przed halą przylotów, całą dobę, według taksometru"
+        },
+        {
+          "k": "Loty",
+          "v": "Przyloty i odloty na żywo na hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Gdzie co jest",
+          "p": [
+            "Hala przylotów jest na parterze (poziom 0). Stanowiska wypożyczalni samochodów są w hali zaraz za odbiorem bagażu, a auta czekają na parkingu wypożyczalni obok parkingu P1, po drugiej stronie drogi od terminalu.",
+            "Shuttle Kapnos ma własne stanowisko w hali przylotów, przy wyjściu oznaczonym Bus. Jego autokary i Limassol Airport Express odjeżdżają z przystanków tuż przed wyjściem. Postój taksówek jest po prawej, gdy wychodzisz z hali.",
+            "Tablica przylotów i odlotów na żywo jest na stronie lotniska, hermesairports.com, w zakładce Flight info. Godziny są tam podane w czasie lokalnym: zimą to dwie godziny więcej niż w Londynie."
+          ]
+        },
+        {
+          "h": "Bilety",
+          "dl": [
+            {
+              "t": "Autobusy miejskie (Cyprus Public Transport)",
+              "d": "Bilet jednorazowy kosztuje 2,70 € gotówką u kierowcy, a w nocy, od 21:00 do 04:00, 4,70 €. Z kartą Motion płacisz 2,00 € i 3,50 €. Z walizką cena jest taka sama."
+            },
+            {
+              "t": "Shuttle Kapnos",
+              "d": "Miejsce zarezerwujesz online najpóźniej godzinę przed odjazdem albo zapłacisz przy stanowisku w hali przylotów, gotówką lub kartą. W cenie jest jedna walizka do 20 kg i bagaż podręczny do 8 kg."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Biletów nie kupisz online: sprzedaje je stanowisko firmy na lotnisku. 10 € za dorosłego, 5 € za dziecko w wieku od 3 do 12 lat."
+            }
+          ]
+        },
+        {
+          "h": "Ceny taksówek",
+          "p": [
+            "Taksówki na Cyprze muszą jeździć na taksometrze. W dzień (od 06:01 do 20:30) opłata startowa wynosi 3,80 €, a każdy kilometr to 0,95 €. W nocy start kosztuje 4,80 €, a kilometr 1,10 €. Każda walizka to 1,40 €, a w święta dochodzi 2 €. Piąty pasażer podnosi cenę o 20%, a szósty o 40%.",
+            "Według tej taryfy kurs kosztuje około 12 € do centrum Larnaki, 55 € do Nikozji, 60 € do Ayia Napy, 70 € do Protaras lub Limassolu i 130 € do Pafos, plus bagaż, a w nocy około 15% więcej. To nasze wyliczenia na podstawie oficjalnej taryfy i odległości drogowych. Jeśli przed odjazdem usłyszysz stałą cenę, poproś o włączenie taksometru."
+          ]
+        }
+      ],
+      "itemsH": "Jak dojechać z lotniska",
+      "itemsP": "Przy każdej opcji: dokąd jedzie, ile kosztuje i kiedy kursuje.",
+      "items": {
+        "airport": {
+          "k": "Terminal i tablica lotów",
+          "p": [
+            "Jeden terminal dla wszystkich lotów. Przyloty na parterze, odloty piętro wyżej. Przycisk strony otwiera tablicę przylotów i odlotów na żywo."
+          ],
+          "chips": [
+            "Całą dobę",
+            "Tablica lotów na żywo"
+          ],
+          "n": "Międzynarodowy port lotniczy Larnaka"
+        },
+        "bus425": {
+          "k": "Na promenadę w Larnace",
+          "p": [
+            "Autobus 425 jedzie do miasta obok plaży Makenzy i wzdłuż nadmorskiej promenady (Finikoudes). Kursuje co 30 minut od 06:30 do północy, codziennie. Na dworzec autobusowy w centrum jedź zamiast tego linią 429, 430 lub 432: w dni robocze około 25 kursów dziennie, od 07:00 do 21:45."
+          ],
+          "chips": [
+            "2,70 €",
+            "Co 30 minut",
+            "Około 25 minut"
+          ],
+          "n": "Autobus miejski 425"
+        },
+        "kapnos-nicosia": {
+          "k": "Do Nikozji",
+          "p": [
+            "Autokary do stacji Kapnos przy alei Kyrenias w Nikozji, gdzie jest darmowy parking. Bilet kosztuje 9 €, a jazda trwa około 40 minut. Latem w godzinach szczytu odjeżdżają mniej więcej co 30 minut. Miejsce zarezerwujesz online albo kupisz przy stanowisku."
+          ],
+          "chips": [
+            "9 €",
+            "Około 40 minut",
+            "Walizka w cenie"
+          ],
+          "n": "Kapnos Airport Shuttle do Nikozji"
+        },
+        "kapnos-east": {
+          "k": "Do Ayia Napy i Protaras",
+          "p": [
+            "Wspólne autokary z dwoma przystankami w Ayia Napie (główny plac i aleja Nissi) i dwoma w Protaras (aleja Protaras i aleja Pernera). 13 € do Ayia Napy, 15 € do Protaras, 5 € za dziecko. Latem kursują od 02:30 do 23:25. Zimą może nie być żadnych odjazdów, więc przed lotem sprawdź stronę rezerwacji."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 minut",
+            "Głównie latem"
+          ],
+          "n": "Kapnos Airport Shuttle do Ayia Napy i Protaras"
+        },
+        "lae": {
+          "k": "Do Limassolu",
+          "p": [
+            "Piętnaście odjazdów dziennie, od 05:00 do północy, do dzielnicy hotelowej (naprzeciwko hotelu St Raphael) i dalej do stacji Agios Georgios Havouzas na skraju miasta. Jazda trwa około godziny. W święta godziny mogą się zmienić."
+          ],
+          "chips": [
+            "10 €",
+            "15 dziennie",
+            "Ostatni o 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Dokądkolwiek, o każdej porze",
+          "p": [
+            "Postój jest przed halą przylotów, po prawej, a auta czekają tam całą noc. Płacisz według taksometru: w dzień około 12 € do Larnaki, 55 € do Nikozji, 60 € do Ayia Napy i 70 € do Limassolu."
+          ],
+          "chips": [
+            "Całą dobę",
+            "Taksometr"
+          ],
+          "n": "Taksówka"
+        },
+        "car": {
+          "k": "W góry, do wiosek i na plaże",
+          "p": [
+            "Stanowiska są w hali przylotów. Samochodem jedziesz 15 minut do Larnaki, około 45 do Nikozji lub Ayia Napy, godzinę do Limassolu i do dwóch godzin do Pafos. Na naszej stronie znajdziesz ceny lokalnych firm na tym lotnisku."
+          ],
+          "chips": [
+            "Stanowiska w hali przylotów",
+            "Autostrada do każdego miasta"
+          ],
+          "n": "Wynajem samochodu"
+        }
+      },
+      "table": {
+        "h": "Lotnisko w Larnace: wszystkie opcje w skrócie",
+        "note": "Ceny w jedną stronę za osobę dorosłą. Godziny autobusów według rozkładu zimowego, grudzień 2026.",
+        "cols": [
+          "Sposób",
+          "Dokąd",
+          "Cena",
+          "Jak często",
+          "Czas"
+        ],
+        "rows": {
+          "bus425": [
+            "Promenada w Larnace; linie 429, 430 i 432 na dworzec",
+            "2,70 €, w nocy 4,70 €",
+            "Co 30 minut, 06:30–00:00",
+            "Około 25 minut"
+          ],
+          "kapnos-nicosia": [
+            "Nikozja, stacja Kapnos",
+            "9 €",
+            "Często; zarezerwuj miejsce",
+            "Około 40 minut"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "13 € / 15 €",
+            "Latem 02:30–23:25",
+            "45 / 65 minut"
+          ],
+          "lae": [
+            "Limassol, dzielnica hotelowa i Havouzas",
+            "10 €",
+            "15 dziennie, 05:00–00:00",
+            "Około 1 godziny"
+          ],
+          "taxi": [
+            "Dokądkolwiek",
+            "Taksometr: od 3,80 € + 0,95 € za km",
+            "Całą dobę",
+            "Larnaka 15 minut"
+          ],
+          "car": [
+            "Dokądkolwiek",
+            "Cena wynajmu",
+            "Stanowiska otwarte na przyloty",
+            "Limassol 1 godzina"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Przylot w nocy",
+          "p": [
+            "Ostatni autobus 425 i ostatni Limassol Airport Express odjeżdżają o północy. W piątkowe i sobotnie noce nocny autobus 446 jedzie na promenadę i na dworzec o 02:32 i 05:29 (4,70 €). Latem autokary Kapnos do Ayia Napy i Protaras zaczynają kursować o 02:30.",
+            "W pozostałe noce, po północy, weź taksówkę albo zarezerwuj transfer z wyprzedzeniem."
+          ]
+        },
+        {
+          "h": "Do Pafos i w góry",
+          "ul": [
+            "Do Pafos są dwie godziny drogi. Limassol Airport Express sprzedaje bilet na lotnisko w Pafos za 15 €, a Kapnos też kursuje między oboma lotniskami. Żadna z firm nie publikuje godzin online, więc zapytaj przy ich stanowiskach. Taksówka kosztuje około 130 €.",
+            "Z lotniska nie ma autobusu w góry Troodos. Do Kakopetrii jedź autokarem Kapnos do Nikozji, przejedź przez miasto na stację przy stadionie Makario i wsiądź w autobus 405 do Galaty, to jeszcze około godziny. Z bagażami łatwiej samochodem."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Jak dojechać z lotniska w Larnace do Ayia Napy?",
+          "a": "Latem wspólnym autokarem Kapnos: 13 €, około 45 minut, z przystankami na głównym placu i przy alei Nissi. Zimą może nie kursować, więc sprawdź jego stronę rezerwacji. Taksówka kosztuje w dzień około 60 €."
+        },
+        {
+          "q": "Czy z lotniska w Larnace jeździ autobus w nocy?",
+          "a": "Autobus 425 i Limassol Airport Express kursują do północy. Potem jest już tylko nocny autobus 446 do Larnaki, w piątkowe i sobotnie noce o 02:32 i 05:29. W innym wypadku weź taksówkę."
+        },
+        {
+          "q": "Ile kosztuje taksówka z lotniska w Larnace do Limassolu?",
+          "a": "Około 70 € według taryfy dziennej i 80 € w nocy, plus 1,40 € za każdą walizkę. Limassol Airport Express kosztuje 10 € i kursuje do północy."
+        },
+        {
+          "q": "Czy za autobus miejski zapłacę kartą?",
+          "a": "Kierowca sprzedaje bilety jednorazowe za gotówkę, 2,70 €. Z kartą Motion bilet kosztuje 2,00 €. Za autokar Kapnos zapłacisz kartą online albo przy stanowisku."
+        },
+        {
+          "q": "Gdzie sprawdzę przyloty i odloty?",
+          "a": "Na stronie lotniska, hermesairports.com, w zakładce Flight info. Tablica działa na żywo i pokazuje czas lokalny."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Från Larnacas flygplats",
+      "h1": "Larnacas flygplats: så tar du dig till stan, Ayia Napa, Nicosia och Limassol",
+      "seoTitle": "Larnacas flygplats till stan: bussar, shuttlar och taxi",
+      "desc": "Så tar du dig från Larnacas flygplats (LCA) till Larnaca, Ayia Napa, Protaras, Nicosia, Limassol och Paphos: bussar, shuttlar, taxipriser och nattankomster.",
+      "kicker": "Bussar, shuttlar och taxi till alla städer, med priser och sista avgångar",
+      "lead": "Larnacas flygplats ligger 5 km söder om stan, och bussar, shuttlar och taxibilar avgår alla utanför ankomsthallen. Till Larnaca, Nicosia och Limassol är det lätt att ta sig utan bil fram till midnatt. Till badorterna i öster är det lätt på sommaren. Efter midnatt är taxikön det enda säkra alternativet. Här är varje alternativ med pris och sista avgång, kontrollerat i december 2026.",
+      "facts": [
+        {
+          "k": "Strandpromenaden i Larnaca",
+          "v": "Buss 425, 2,70 €, var 30:e minut, cirka 25 minuter"
+        },
+        {
+          "k": "Nicosia",
+          "v": "Kapnos shuttle, 9 €, cirka 40 minuter"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 15 avgångar om dagen fram till midnatt"
+        },
+        {
+          "k": "Ayia Napa och Protaras",
+          "v": "Kapnos shuttle, 13 € och 15 €, främst på sommaren"
+        },
+        {
+          "k": "Taxi",
+          "v": "Taxikö utanför ankomsthallen, dygnet runt, med taxameter"
+        },
+        {
+          "k": "Flyg",
+          "v": "Ankomster och avgångar i realtid på hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Var allt finns",
+          "p": [
+            "Ankomsthallen ligger på bottenvåningen (plan 0). Hyrbilsdiskarna finns i hallen direkt efter bagageutlämningen, och bilarna står på hyrbilsparkeringen bredvid parkering P1, på andra sidan vägen från terminalen.",
+            "Kapnos shuttle har en egen disk i ankomsthallen, vid utgången märkt Bus. Dess bussar och Limassol Airport Express avgår från hållplatserna precis utanför. Taxikön ligger till höger när du kommer ut ur hallen.",
+            "Tavlan med ankomster och avgångar i realtid finns på flygplatsens egen webbplats, hermesairports.com, under Flight info. Tiderna där är lokal tid: på vintern två timmar före London."
+          ]
+        },
+        {
+          "h": "Biljetter",
+          "dl": [
+            {
+              "t": "Stadsbussar (Cyprus Public Transport)",
+              "d": "En enkelbiljett kostar 2,70 € kontant hos föraren, och 4,70 € på natten, kl. 21.00–04.00. Med ett Motion-kort är det 2,00 € och 3,50 €. Priset är detsamma om du har resväska."
+            },
+            {
+              "t": "Kapnos shuttle",
+              "d": "Boka plats på nätet senast en timme före avgång, eller betala i disken i ankomsthallen, kontant eller med kort. I priset ingår en resväska på upp till 20 kg och ett handbagage på upp till 8 kg."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Biljetter säljs inte på nätet: köp dem i bolagets disk på flygplatsen. 10 € för vuxna, 5 € för barn 3–12 år."
+            }
+          ]
+        },
+        {
+          "h": "Taxipriser",
+          "p": [
+            "Taxibilar på Cypern måste köra med taxameter. På dagen (06.01–20.30) börjar den på 3,80 € och lägger till 0,95 € per km. På natten börjar den på 4,80 € och lägger till 1,10 € per km. Varje resväska kostar 1,40 €, och på helgdagar tillkommer 2 €. En femte passagerare höjer priset med 20 % och en sjätte med 40 %.",
+            "Enligt den taxan kostar resan cirka 12 € till Larnacas centrum, 55 € till Nicosia, 60 € till Ayia Napa, 70 € till Protaras eller Limassol och 130 € till Paphos, plus bagage och cirka 15 % mer på natten. Det är våra egna uträkningar utifrån den officiella taxan och vägavstånden. Om du får ett fast pris innan resan börjar, be om taxameter i stället."
+          ]
+        }
+      ],
+      "itemsH": "Så tar du dig från flygplatsen",
+      "itemsP": "Varje alternativ med vart det går, vad det kostar och när det går.",
+      "items": {
+        "airport": {
+          "k": "Terminalen och flygtavlan",
+          "p": [
+            "En terminal för alla flyg. Ankomster på bottenvåningen, avgångar en trappa upp. Knappen till webbplatsen öppnar tavlan med ankomster och avgångar i realtid."
+          ],
+          "chips": [
+            "Dygnet runt",
+            "Flygtavla i realtid"
+          ],
+          "n": "Larnacas internationella flygplats"
+        },
+        "bus425": {
+          "k": "Till strandpromenaden i Larnaca",
+          "p": [
+            "Buss 425 går in till stan förbi stranden Makenzy och längs strandpromenaden (Finikoudes). Den går var 30:e minut från 06.30 till midnatt, alla dagar. Till busstationen i centrum tar du i stället 429, 430 eller 432: cirka 25 avgångar om dagen på vardagar, kl. 07.00–21.45."
+          ],
+          "chips": [
+            "2,70 €",
+            "Var 30:e minut",
+            "Cirka 25 minuter"
+          ],
+          "n": "Stadsbuss 425"
+        },
+        "kapnos-nicosia": {
+          "k": "Till Nicosia",
+          "p": [
+            "Bussar till Kapnos station på Kyrenias Avenue i Nicosia, där det finns gratis parkering. Biljetten kostar 9 € och resan tar cirka 40 minuter. På sommaren går de ungefär var 30:e minut under rusningstid. Boka plats på nätet eller köp biljett i disken."
+          ],
+          "chips": [
+            "9 €",
+            "Cirka 40 minuter",
+            "Resväska ingår"
+          ],
+          "n": "Kapnos Airport Shuttle till Nicosia"
+        },
+        "kapnos-east": {
+          "k": "Till Ayia Napa och Protaras",
+          "p": [
+            "Delade bussar med två hållplatser i Ayia Napa (stora torget och Nissi Avenue) och två i Protaras (Protaras Avenue och Pernera Avenue). 13 € till Ayia Napa, 15 € till Protaras, 5 € för barn. På sommaren går de 02.30–23.25. På vintern kan det saknas avgångar helt, så titta på bokningssidan innan du flyger."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 minuter",
+            "Främst på sommaren"
+          ],
+          "n": "Kapnos Airport Shuttle till Ayia Napa och Protaras"
+        },
+        "lae": {
+          "k": "Till Limassol",
+          "p": [
+            "Femton avgångar om dagen, från 05.00 till midnatt, till hotellstråket (mittemot hotellet St Raphael) och vidare till stationen Agios Georgios Havouzas i utkanten av stan. Resan tar cirka en timme. På helgdagar kan tiderna ändras."
+          ],
+          "chips": [
+            "10 €",
+            "15 om dagen",
+            "Sista kl. 00.00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Vart som helst, när som helst",
+          "p": [
+            "Taxikön ligger utanför ankomsthallen till höger, och bilarna väntar där hela natten. Du betalar enligt taxametern: på dagen cirka 12 € till Larnaca, 55 € till Nicosia, 60 € till Ayia Napa och 70 € till Limassol."
+          ],
+          "chips": [
+            "Dygnet runt",
+            "Taxameter"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Till bergen, byarna och stränderna",
+          "p": [
+            "Diskarna finns i ankomsthallen. Med bil tar det 15 minuter till Larnaca, cirka 45 till Nicosia eller Ayia Napa, en timme till Limassol och upp till två timmar till Paphos. På vår sida ser du priserna hos de lokala bolagen på den här flygplatsen."
+          ],
+          "chips": [
+            "Diskar i ankomsthallen",
+            "Motorväg till alla städer"
+          ],
+          "n": "Hyrbil"
+        }
+      },
+      "table": {
+        "h": "Larnacas flygplats: alla alternativ i överblick",
+        "note": "Priser för en vuxen, enkel resa. Busstider enligt vintertidtabellen, december 2026.",
+        "cols": [
+          "Sätt",
+          "Vart",
+          "Pris",
+          "Hur ofta",
+          "Restid"
+        ],
+        "rows": {
+          "bus425": [
+            "Strandpromenaden i Larnaca; buss 429, 430 och 432 till busstationen",
+            "2,70 €, på natten 4,70 €",
+            "Var 30:e minut, 06.30–00.00",
+            "Cirka 25 minuter"
+          ],
+          "kapnos-nicosia": [
+            "Nicosia, Kapnos station",
+            "9 €",
+            "Ofta; boka plats",
+            "Cirka 40 minuter"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "13 € / 15 €",
+            "Sommar 02.30–23.25",
+            "45 / 65 minuter"
+          ],
+          "lae": [
+            "Limassol, hotellstråket och Havouzas",
+            "10 €",
+            "15 om dagen, 05.00–00.00",
+            "Cirka 1 timme"
+          ],
+          "taxi": [
+            "Vart som helst",
+            "Taxameter: från 3,80 € + 0,95 € per km",
+            "Dygnet runt",
+            "Larnaca 15 minuter"
+          ],
+          "car": [
+            "Vart som helst",
+            "Hyrpriset",
+            "Diskarna öppna vid flygen",
+            "Limassol 1 timme"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Landning på natten",
+          "p": [
+            "Sista buss 425 och sista Limassol Airport Express avgår vid midnatt. Fredags- och lördagsnätter går nattbuss 446 till strandpromenaden och busstationen kl. 02.32 och 05.29 (4,70 €). På sommaren börjar Kapnos bussar till Ayia Napa och Protaras gå kl. 02.30.",
+            "Andra nätter tar du taxi efter midnatt eller bokar transfer i förväg."
+          ]
+        },
+        {
+          "h": "Till Paphos och bergen",
+          "ul": [
+            "Paphos ligger två timmar bort. Limassol Airport Express säljer biljetter till Paphos flygplats för 15 €, och Kapnos kör också bussar mellan de två flygplatserna. Ingen av dem publicerar tiderna på nätet, så fråga i deras diskar. En taxi kostar cirka 130 €.",
+            "Det går ingen buss från flygplatsen till Troodosbergen. Till Kakopetria tar du Kapnos buss till Nicosia, tar dig genom stan till stationen vid Makariostadion och tar buss 405 till Galata, cirka en timme till. Med bagage är det enklare med bil."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Hur tar jag mig från Larnacas flygplats till Ayia Napa?",
+          "a": "På sommaren med Kapnos delade buss: 13 €, cirka 45 minuter, med hållplatser vid stora torget och på Nissi Avenue. På vintern går den kanske inte, så kolla bokningssidan. En taxi kostar cirka 60 € på dagen."
+        },
+        {
+          "q": "Går det någon buss från Larnacas flygplats på natten?",
+          "a": "Buss 425 och Limassol Airport Express går fram till midnatt. Därefter bara nattbuss 446 till Larnaca, fredags- och lördagsnätter kl. 02.32 och 05.29. Annars tar du taxi."
+        },
+        {
+          "q": "Vad kostar en taxi från Larnacas flygplats till Limassol?",
+          "a": "Cirka 70 € med dagtaxa och 80 € på natten, plus 1,40 € per resväska. Limassol Airport Express kostar 10 € och går fram till midnatt."
+        },
+        {
+          "q": "Kan jag betala stadsbussen med kort?",
+          "a": "Föraren säljer enkelbiljetter mot kontanter, 2,70 €. Med ett Motion-kort kostar resan 2,00 €. Kapnos buss kan du betala med kort på nätet eller i disken."
+        },
+        {
+          "q": "Var ser jag ankomster och avgångar?",
+          "a": "På flygplatsens egen webbplats, hermesairports.com, under Flight info. Tavlan uppdateras i realtid och visar lokal tid."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "De la aeroportul Larnaca",
+      "h1": "Aeroportul Larnaca: cum ajungi în oraș, la Ayia Napa, Nicosia și Limassol",
+      "seoTitle": "Aeroportul Larnaca – oraș: autobuze, shuttle, taxi",
+      "desc": "Cum ajungi de la Aeroportul Larnaca (LCA) la Larnaca, Ayia Napa, Protaras, Nicosia, Limassol și Paphos: autobuze, shuttle, tarife de taxi, sosiri noaptea.",
+      "kicker": "Autobuze, shuttle și taxiuri spre fiecare oraș, cu tarife și ultimele plecări",
+      "lead": "Aeroportul Larnaca se află la 5 km sud de oraș, iar autobuzele, shuttle-urile și taxiurile pleacă toate din fața halei de sosiri. Până la miezul nopții ajungi ușor fără mașină la Larnaca, Nicosia și Limassol. Vara, și stațiunile din est sunt ușor de atins. După miezul nopții, singura variantă sigură e stația de taxi. Mai jos găsești fiecare opțiune, cu tariful și ultima plecare, verificate în decembrie 2026.",
+      "facts": [
+        {
+          "k": "Faleza din Larnaca",
+          "v": "Autobuzul 425, 2,70 €, la fiecare 30 de minute, cam 25 de minute"
+        },
+        {
+          "k": "Nicosia",
+          "v": "Shuttle Kapnos, 9 €, cam 40 de minute"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 15 curse pe zi, până la miezul nopții"
+        },
+        {
+          "k": "Ayia Napa și Protaras",
+          "v": "Shuttle Kapnos, 13 € și 15 €, mai ales vara"
+        },
+        {
+          "k": "Taxi",
+          "v": "Stație în fața sosirilor, non-stop, cu aparat de taxat"
+        },
+        {
+          "k": "Zboruri",
+          "v": "Sosiri și plecări în timp real pe hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Unde găsești totul",
+          "p": [
+            "Sosirile sunt la parter (nivelul 0). Ghișeele de închirieri auto sunt în hala de imediat după banda de bagaje, iar mașinile așteaptă în parcarea pentru mașini închiriate de lângă parcarea P1, peste drum de terminal.",
+            "Shuttle-ul Kapnos are ghișeul lui în hala de sosiri, lângă ieșirea marcată Bus. Autocarele lui și Limassol Airport Express pleacă din stațiile de autobuz chiar de afară. Stația de taxi e pe dreapta când ieși din hală.",
+            "Tabloul de sosiri și plecări în timp real e pe site-ul aeroportului, hermesairports.com, la Flight info. Orele sunt ora locală: iarna, cu două ore înaintea Londrei."
+          ]
+        },
+        {
+          "h": "Bilete",
+          "dl": [
+            {
+              "t": "Autobuze urbane (Cyprus Public Transport)",
+              "d": "Un bilet simplu costă 2,70 €, plătit cash la șofer, și 4,70 € noaptea, între 21:00 și 04:00. Cu un card Motion costă 2,00 € și 3,50 €. Prețul e același și dacă ai valiză."
+            },
+            {
+              "t": "Shuttle Kapnos",
+              "d": "Rezervi locul online până cu o oră înainte de plecare sau plătești la ghișeul din hala de sosiri, cash sau cu cardul. Biletul include o valiză de până la 20 kg și un bagaj de cabină de până la 8 kg."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Biletele nu se vând online: le cumperi de la ghișeul companiei din aeroport. 10 € pentru un adult, 5 € pentru un copil între 3 și 12 ani."
+            }
+          ]
+        },
+        {
+          "h": "Tarife de taxi",
+          "p": [
+            "În Cipru, taxiurile sunt obligate să pornească aparatul de taxat. Ziua (06:01–20:30), tariful pornește de la 3,80 € și adaugă 0,95 € pe km. Noaptea pornește de la 4,80 € și adaugă 1,10 € pe km. Fiecare valiză costă 1,40 €, iar în zilele de sărbătoare legală se mai adaugă 2 €. Al cincilea pasager adaugă 20%, al șaselea 40%.",
+            "După acest tarif, cursa costă cam 12 € până în centrul orașului Larnaca, 55 € până la Nicosia, 60 € până la Ayia Napa, 70 € până la Protaras sau Limassol și 130 € până la Paphos, plus bagajele, iar noaptea cu circa 15% mai mult. Sunt calculele noastre, după tariful oficial și distanțele pe șosea. Dacă șoferul îți spune un preț fix înainte de plecare, cere-i să pornească aparatul."
+          ]
+        }
+      ],
+      "itemsH": "Cum pleci de la aeroport",
+      "itemsP": "Fiecare variantă, cu destinația, prețul și programul.",
+      "items": {
+        "airport": {
+          "k": "Terminalul și tabloul zborurilor",
+          "p": [
+            "Un singur terminal pentru toate zborurile. Sosirile sunt la parter, plecările la etaj. Butonul către site deschide tabloul de sosiri și plecări în timp real."
+          ],
+          "chips": [
+            "Non-stop",
+            "Zboruri în timp real"
+          ],
+          "n": "Aeroportul Internațional Larnaca"
+        },
+        "bus425": {
+          "k": "Spre faleza din Larnaca",
+          "p": [
+            "Autobuzul 425 intră în oraș pe lângă plaja Makenzy și merge de-a lungul promenadei de pe faleză (Finikoudes). Circulă la fiecare 30 de minute, între 06:30 și miezul nopții, în fiecare zi. Spre autogara din centru ia în schimb 429, 430 sau 432: cam 25 de curse pe zi în zilele lucrătoare, între 07:00 și 21:45."
+          ],
+          "chips": [
+            "2,70 €",
+            "La fiecare 30 de minute",
+            "Cam 25 de minute"
+          ],
+          "n": "Autobuzul urban 425"
+        },
+        "kapnos-nicosia": {
+          "k": "Spre Nicosia",
+          "p": [
+            "Autocare până la stația Kapnos de pe bulevardul Kyrenias din Nicosia, unde parcarea e gratuită. Biletul costă 9 €, iar drumul durează cam 40 de minute. Vara pleacă cam la fiecare 30 de minute la orele aglomerate. Rezervă locul online sau cumpără-l de la ghișeu."
+          ],
+          "chips": [
+            "9 €",
+            "Cam 40 de minute",
+            "Valiza inclusă"
+          ],
+          "n": "Kapnos Airport Shuttle spre Nicosia"
+        },
+        "kapnos-east": {
+          "k": "Spre Ayia Napa și Protaras",
+          "p": [
+            "Autocare comune, cu două opriri în Ayia Napa (piața principală și bulevardul Nissi) și două în Protaras (bulevardul Protaras și bulevardul Pernera). 13 € până la Ayia Napa, 15 € până la Protaras, 5 € pentru un copil. Vara circulă între 02:30 și 23:25. Iarna se poate să nu existe nicio plecare, așa că verifică pagina de rezervări înainte de zbor."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 de minute",
+            "Mai ales vara"
+          ],
+          "n": "Kapnos Airport Shuttle spre Ayia Napa și Protaras"
+        },
+        "lae": {
+          "k": "Spre Limassol",
+          "p": [
+            "Cincisprezece plecări pe zi, între 05:00 și miezul nopții, spre zona hotelurilor (vizavi de hotelul St Raphael) și mai departe, până la stația Agios Georgios Havouzas, la marginea orașului. Drumul durează cam o oră. În zilele de sărbătoare, orele se pot schimba."
+          ],
+          "chips": [
+            "10 €",
+            "15 pe zi",
+            "Ultima la 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Oriunde, la orice oră",
+          "p": [
+            "Stația e în fața halei de sosiri, pe dreapta, iar mașinile așteaptă acolo toată noaptea. Plătești după aparat: ziua, cam 12 € până la Larnaca, 55 € până la Nicosia, 60 € până la Ayia Napa și 70 € până la Limassol."
+          ],
+          "chips": [
+            "Non-stop",
+            "Aparat de taxat"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Pentru munți, sate și plaje",
+          "p": [
+            "Ghișeele sunt în hala de sosiri. Cu mașina faci 15 minute până la Larnaca, cam 45 până la Nicosia sau Ayia Napa, o oră până la Limassol și până la două ore până la Paphos. Pagina noastră arată prețurile companiilor locale din acest aeroport."
+          ],
+          "chips": [
+            "Ghișee la sosiri",
+            "Autostradă spre fiecare oraș"
+          ],
+          "n": "Mașină închiriată"
+        }
+      },
+      "table": {
+        "h": "Aeroportul Larnaca: toate variantele, pe scurt",
+        "note": "Tarife dus, pentru un adult. Orele autobuzelor după programul de iarnă, decembrie 2026.",
+        "cols": [
+          "Variantă",
+          "Destinație",
+          "Tarif",
+          "Frecvență",
+          "Durată"
+        ],
+        "rows": {
+          "bus425": [
+            "Faleza din Larnaca; autobuzele 429, 430 și 432 spre autogară",
+            "2,70 €, noaptea 4,70 €",
+            "La fiecare 30 de minute, 06:30–00:00",
+            "Cam 25 de minute"
+          ],
+          "kapnos-nicosia": [
+            "Nicosia, stația Kapnos",
+            "9 €",
+            "Des; rezervă locul",
+            "Cam 40 de minute"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "13 € / 15 €",
+            "Vara 02:30–23:25",
+            "45 / 65 de minute"
+          ],
+          "lae": [
+            "Limassol, zona hotelurilor și Havouzas",
+            "10 €",
+            "15 pe zi, 05:00–00:00",
+            "Cam 1 oră"
+          ],
+          "taxi": [
+            "Oriunde",
+            "Aparat: de la 3,80 € + 0,95 €/km",
+            "Non-stop",
+            "Larnaca 15 minute"
+          ],
+          "car": [
+            "Oriunde",
+            "Prețul închirierii",
+            "Ghișee deschise la sosirea zborurilor",
+            "Limassol 1 oră"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Dacă aterizezi noaptea",
+          "p": [
+            "Ultimul autobuz 425 și ultimul Limassol Airport Express pleacă la miezul nopții. Vineri și sâmbătă noaptea, autobuzul de noapte 446 merge spre faleză și autogară la 02:32 și la 05:29 (4,70 €). Vara, autocarele Kapnos spre Ayia Napa și Protaras pornesc de la 02:30.",
+            "În celelalte nopți, după miezul nopții, ia un taxi sau rezervă din timp un transfer."
+          ]
+        },
+        {
+          "h": "Spre Paphos și spre munți",
+          "ul": [
+            "Paphos e la două ore de mers. Limassol Airport Express vinde un bilet până la Aeroportul Paphos cu 15 €, iar Kapnos are și el autocare între cele două aeroporturi. Niciuna dintre companii nu-și publică orele online, așa că întreabă la ghișee. Un taxi costă cam 130 €.",
+            "Din aeroport nu există autobuz spre munții Troodos. Spre Kakopetria ia autocarul Kapnos până la Nicosia, traversează orașul până la stația de lângă stadionul Makario și ia autobuzul 405 spre Galata, cam încă o oră. Cu bagaje e mai simplu cu mașina."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Cum ajung de la Aeroportul Larnaca la Ayia Napa?",
+          "a": "Vara, cu autocarul comun Kapnos: 13 €, cam 45 de minute, cu opriri în piața principală și pe bulevardul Nissi. Iarna se poate să nu circule, așa că verifică pagina de rezervări. Un taxi costă ziua cam 60 €."
+        },
+        {
+          "q": "Există autobuz de la Aeroportul Larnaca noaptea?",
+          "a": "Autobuzul 425 și Limassol Airport Express circulă până la miezul nopții. După aceea rămâne doar autobuzul de noapte 446 spre Larnaca, vineri și sâmbătă noaptea, la 02:32 și la 05:29. Altfel, ia un taxi."
+        },
+        {
+          "q": "Cât costă un taxi de la Aeroportul Larnaca la Limassol?",
+          "a": "Cam 70 € ziua și 80 € noaptea, după aparat, plus 1,40 € pentru fiecare valiză. Limassol Airport Express costă 10 € și circulă până la miezul nopții."
+        },
+        {
+          "q": "Pot plăti autobuzul urban cu cardul?",
+          "a": "Șoferul vinde bilete simple pe bani cash, cu 2,70 €. Cu un card Motion, călătoria costă 2,00 €. La autocarul Kapnos poți plăti cu cardul online sau la ghișeul companiei."
+        },
+        {
+          "q": "Unde văd sosirile și plecările?",
+          "a": "Pe site-ul aeroportului, hermesairports.com, la Flight info. Tabloul se actualizează în timp real și arată ora locală."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Depuis l'aéroport de Larnaca",
+      "h1": "Aéroport de Larnaca : rejoindre la ville, Ayia Napa, Nicosie et Limassol",
+      "seoTitle": "Aéroport de Larnaca : bus, navettes et taxis vers la ville",
+      "desc": "Comment aller de l'aéroport de Larnaca (LCA) à Larnaca, Ayia Napa, Protaras, Nicosie, Limassol et Paphos : bus, navettes, prix des taxis, arrivées de nuit.",
+      "kicker": "Bus, navettes et taxis vers chaque ville, avec les tarifs et les derniers départs",
+      "lead": "L'aéroport de Larnaca se trouve à 5 km au sud de la ville, et bus, navettes et taxis partent tous devant le hall des arrivées. Jusqu'à minuit, Larnaca, Nicosie et Limassol se rejoignent facilement sans voiture. En été, les stations balnéaires de l'est sont faciles d'accès. Après minuit, seule la station de taxis est une solution sûre. Voici chaque option avec son tarif et son dernier départ, vérifiés en décembre 2026.",
+      "facts": [
+        {
+          "k": "Front de mer de Larnaca",
+          "v": "Bus 425, 2,70 €, toutes les 30 minutes, environ 25 minutes"
+        },
+        {
+          "k": "Nicosie",
+          "v": "Navette Kapnos, 9 €, environ 40 minutes"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, 15 départs par jour jusqu'à minuit"
+        },
+        {
+          "k": "Ayia Napa et Protaras",
+          "v": "Navette Kapnos, 13 € et 15 €, surtout en été"
+        },
+        {
+          "k": "Taxi",
+          "v": "Station devant les arrivées, 24 h/24, au compteur"
+        },
+        {
+          "k": "Vols",
+          "v": "Arrivées et départs en direct sur hermesairports.com"
+        }
+      ],
+      "body": [
+        {
+          "h": "Où trouver quoi",
+          "p": [
+            "Les arrivées sont au rez-de-chaussée (niveau 0). Les comptoirs de location de voitures se trouvent dans le hall, juste après la livraison des bagages, et les voitures attendent sur le parking des loueurs, à côté du parking P1, de l'autre côté de la route face au terminal.",
+            "La navette Kapnos a son propre comptoir dans le hall des arrivées, près de la sortie indiquée Bus. Ses cars et le Limassol Airport Express partent des arrêts de bus situés juste devant. La station de taxis est sur la droite en sortant du hall.",
+            "Le tableau des arrivées et des départs en direct se trouve sur le site de l'aéroport, hermesairports.com, rubrique Flight info. Les horaires sont en heure locale : en hiver, deux heures de plus qu'à Londres."
+          ]
+        },
+        {
+          "h": "Billets",
+          "dl": [
+            {
+              "t": "Bus urbains (Cyprus Public Transport)",
+              "d": "Un ticket simple coûte 2,70 € en espèces auprès du chauffeur, et 4,70 € la nuit, de 21:00 à 04:00. Avec une carte Motion, c'est 2,00 € et 3,50 €. Le tarif reste le même avec une valise."
+            },
+            {
+              "t": "Navette Kapnos",
+              "d": "Réservez votre place en ligne jusqu'à une heure avant le départ, ou payez au comptoir du hall des arrivées, en espèces ou par carte. Le tarif comprend une valise jusqu'à 20 kg et un bagage cabine jusqu'à 8 kg."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Les billets ne sont pas vendus en ligne : achetez-les au comptoir de la compagnie à l'aéroport. 10 € pour un adulte, 5 € pour un enfant de 3 à 12 ans."
+            }
+          ]
+        },
+        {
+          "h": "Prix des taxis",
+          "p": [
+            "À Chypre, les taxis doivent mettre le compteur. De jour (de 06:01 à 20:30), il démarre à 3,80 € et ajoute 0,95 € par km. La nuit, il démarre à 4,80 € et ajoute 1,10 € par km. Chaque valise coûte 1,40 €, et les jours fériés, il faut compter 2 € de plus. Un cinquième passager ajoute 20 %, un sixième 40 %.",
+            "Selon ce tarif, la course coûte environ 12 € jusqu'au centre de Larnaca, 55 € jusqu'à Nicosie, 60 € jusqu'à Ayia Napa, 70 € jusqu'à Protaras ou Limassol et 130 € jusqu'à Paphos, bagages en plus, et environ 15 % de plus la nuit. Ce sont nos calculs, d'après le tarif officiel et les distances par la route. Si le chauffeur annonce un prix fixe avant le départ, demandez plutôt le compteur."
+          ]
+        }
+      ],
+      "itemsH": "Comment quitter l'aéroport",
+      "itemsP": "Pour chaque option : la destination, le prix et les horaires.",
+      "items": {
+        "airport": {
+          "k": "Le terminal et le tableau des vols",
+          "p": [
+            "Un seul terminal pour tous les vols. Arrivées au rez-de-chaussée, départs à l'étage. Le bouton du site ouvre le tableau des arrivées et des départs en direct."
+          ],
+          "chips": [
+            "24 h/24",
+            "Vols en direct"
+          ],
+          "n": "Aéroport international de Larnaca"
+        },
+        "bus425": {
+          "k": "Vers le front de mer de Larnaca",
+          "p": [
+            "Le bus 425 rejoint la ville en passant par la plage de Makenzy, puis longe la promenade du front de mer (Finikoudes). Il passe toutes les 30 minutes, de 06:30 à minuit, tous les jours. Pour la gare routière du centre-ville, prenez plutôt le 429, le 430 ou le 432 : environ 25 départs par jour en semaine, de 07:00 à 21:45."
+          ],
+          "chips": [
+            "2,70 €",
+            "Toutes les 30 minutes",
+            "Environ 25 minutes"
+          ],
+          "n": "Bus urbain 425"
+        },
+        "kapnos-nicosia": {
+          "k": "Vers Nicosie",
+          "p": [
+            "Des cars jusqu'à la gare Kapnos, avenue Kyrenias à Nicosie, avec parking gratuit sur place. Le billet coûte 9 € et le trajet dure environ 40 minutes. En été, ils partent environ toutes les 30 minutes aux heures de pointe. Réservez une place en ligne ou achetez-la au comptoir."
+          ],
+          "chips": [
+            "9 €",
+            "Environ 40 minutes",
+            "Valise comprise"
+          ],
+          "n": "Kapnos Airport Shuttle vers Nicosie"
+        },
+        "kapnos-east": {
+          "k": "Vers Ayia Napa et Protaras",
+          "p": [
+            "Des cars partagés, avec deux arrêts à Ayia Napa (la place principale et l'avenue Nissi) et deux à Protaras (l'avenue Protaras et l'avenue Pernera). 13 € pour Ayia Napa, 15 € pour Protaras, 5 € pour un enfant. En été, ils circulent de 02:30 à 23:25. En hiver, il peut n'y avoir aucun départ : consultez la page de réservation avant votre vol."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 minutes",
+            "Surtout en été"
+          ],
+          "n": "Kapnos Airport Shuttle vers Ayia Napa et Protaras"
+        },
+        "lae": {
+          "k": "Vers Limassol",
+          "p": [
+            "Quinze départs par jour, de 05:00 à minuit, vers la zone des hôtels (en face de l'hôtel St Raphael), puis jusqu'à la gare Agios Georgios Havouzas, en bordure de la ville. Le trajet dure environ une heure. Les horaires peuvent changer les jours fériés."
+          ],
+          "chips": [
+            "10 €",
+            "15 par jour",
+            "Dernier à 00:00"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Partout, à toute heure",
+          "p": [
+            "La station se trouve devant le hall des arrivées, sur la droite, et des voitures y attendent toute la nuit. On paie au compteur : de jour, environ 12 € pour Larnaca, 55 € pour Nicosie, 60 € pour Ayia Napa et 70 € pour Limassol."
+          ],
+          "chips": [
+            "24 h/24",
+            "Compteur"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "Pour les montagnes, les villages et les plages",
+          "p": [
+            "Les comptoirs sont dans le hall des arrivées. En voiture, comptez 15 minutes jusqu'à Larnaca, environ 45 jusqu'à Nicosie ou Ayia Napa, une heure jusqu'à Limassol et jusqu'à deux heures pour Paphos. Notre page indique les prix des loueurs locaux de cet aéroport."
+          ],
+          "chips": [
+            "Comptoirs aux arrivées",
+            "Autoroute vers chaque ville"
+          ],
+          "n": "Voiture de location"
+        }
+      },
+      "table": {
+        "h": "Aéroport de Larnaca : toutes les options en un coup d'œil",
+        "note": "Tarifs aller simple pour un adulte. Horaires des bus selon l'horaire d'hiver, décembre 2026.",
+        "cols": [
+          "Moyen",
+          "Destination",
+          "Tarif",
+          "Fréquence",
+          "Durée"
+        ],
+        "rows": {
+          "bus425": [
+            "Front de mer de Larnaca ; bus 429, 430 et 432 vers la gare routière",
+            "2,70 €, la nuit 4,70 €",
+            "Toutes les 30 minutes, 06:30–00:00",
+            "Environ 25 minutes"
+          ],
+          "kapnos-nicosia": [
+            "Nicosie, gare Kapnos",
+            "9 €",
+            "Fréquent ; réservez une place",
+            "Environ 40 minutes"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "13 € / 15 €",
+            "En été 02:30–23:25",
+            "45 / 65 minutes"
+          ],
+          "lae": [
+            "Limassol, zone des hôtels et Havouzas",
+            "10 €",
+            "15 par jour, 05:00–00:00",
+            "Environ 1 heure"
+          ],
+          "taxi": [
+            "Partout",
+            "Compteur : à partir de 3,80 € + 0,95 €/km",
+            "24 h/24",
+            "Larnaca 15 minutes"
+          ],
+          "car": [
+            "Partout",
+            "Prix de la location",
+            "Comptoirs ouverts pour les vols",
+            "Limassol 1 heure"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Arriver de nuit",
+          "p": [
+            "Le dernier bus 425 et le dernier Limassol Airport Express partent à minuit. Les nuits du vendredi et du samedi, un bus de nuit, le 446, dessert le front de mer et la gare routière à 02:32 et 05:29 (4,70 €). En été, les cars Kapnos vers Ayia Napa et Protaras commencent à 02:30.",
+            "Les autres nuits, après minuit, prenez un taxi ou réservez un transfert à l'avance."
+          ]
+        },
+        {
+          "h": "Vers Paphos et les montagnes",
+          "ul": [
+            "Paphos est à deux heures de route. Limassol Airport Express vend un billet jusqu'à l'aéroport de Paphos pour 15 €, et Kapnos assure aussi des cars entre les deux aéroports. Aucun des deux ne publie ses horaires en ligne : renseignez-vous à leurs comptoirs. Un taxi coûte environ 130 €.",
+            "Aucun bus ne relie l'aéroport au massif du Troodos. Pour Kakopetria, prenez le car Kapnos jusqu'à Nicosie, traversez la ville jusqu'à la gare du stade Makario, puis prenez le bus 405 jusqu'à Galata, environ une heure de plus. Avec des bagages, c'est plus simple en voiture."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Comment aller de l'aéroport de Larnaca à Ayia Napa ?",
+          "a": "En été, avec le car partagé Kapnos : 13 €, environ 45 minutes, avec des arrêts sur la place principale et sur l'avenue Nissi. En hiver, il peut ne pas circuler : vérifiez sa page de réservation. Un taxi coûte environ 60 € de jour."
+        },
+        {
+          "q": "Y a-t-il un bus depuis l'aéroport de Larnaca la nuit ?",
+          "a": "Le bus 425 et le Limassol Airport Express circulent jusqu'à minuit. Ensuite, il ne reste que le bus de nuit 446 vers Larnaca, les nuits du vendredi et du samedi, à 02:32 et 05:29. Sinon, prenez un taxi."
+        },
+        {
+          "q": "Combien coûte un taxi de l'aéroport de Larnaca à Limassol ?",
+          "a": "Environ 70 € au compteur de jour et 80 € la nuit, plus 1,40 € par valise. Le Limassol Airport Express coûte 10 € et circule jusqu'à minuit."
+        },
+        {
+          "q": "Peut-on payer le bus urbain par carte ?",
+          "a": "Le chauffeur vend des tickets simples en espèces, à 2,70 €. Avec une carte Motion, le trajet coûte 2,00 €. Pour le car Kapnos, vous pouvez payer par carte en ligne ou à son comptoir."
+        },
+        {
+          "q": "Où voir les arrivées et les départs ?",
+          "a": "Sur le site de l'aéroport, hermesairports.com, rubrique Flight info. Le tableau est mis à jour en direct et affiche l'heure locale."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "A lárnakai repülőtérről",
+      "h1": "Lárnakai repülőtér: így jutsz be a városba, Ayia Napára, Nicosiába és Limassolba",
+      "seoTitle": "Lárnakai repülőtér – város: busz, shuttle, taxi",
+      "desc": "Így jutsz el a lárnakai repülőtérről (LCA) Lárnakára, Ayia Napára, Protarasba, Nicosiába, Limassolba és Páfoszba: buszok, shuttle, taxiárak, éjszakai érkezés.",
+      "kicker": "Buszok, shuttle-ök és taxik minden városba, árakkal és az utolsó indulásokkal",
+      "lead": "A lárnakai repülőtér 5 km-re délre fekszik a várostól, és a buszok, a shuttle-ök meg a taxik mind az érkezési csarnok elől indulnak. Lárnakára, Nicosiába és Limassolba éjfélig autó nélkül is könnyen eljutsz. A keleti üdülőhelyek nyáron könnyen elérhetők. Éjfél után biztosan csak a taxiállomásra számíthatsz. Itt minden lehetőséget megtalálsz az árával és az utolsó indulással, 2026 decemberében ellenőrizve.",
+      "facts": [
+        {
+          "k": "Lárnaka, tengerpart",
+          "v": "425-ös busz, 2,70 €, 30 percenként, kb. 25 perc"
+        },
+        {
+          "k": "Nicosia",
+          "v": "Kapnos shuttle, 9 €, kb. 40 perc"
+        },
+        {
+          "k": "Limassol",
+          "v": "Limassol Airport Express, 10 €, napi 15 járat éjfélig"
+        },
+        {
+          "k": "Ayia Napa és Protaras",
+          "v": "Kapnos shuttle, 13 € és 15 €, főleg nyáron"
+        },
+        {
+          "k": "Taxi",
+          "v": "Állomás az érkezési oldal előtt, éjjel-nappal, taxióra szerint"
+        },
+        {
+          "k": "Járatok",
+          "v": "Élő érkezési és indulási tábla a hermesairports.com oldalon"
+        }
+      ],
+      "body": [
+        {
+          "h": "Mi hol van",
+          "p": [
+            "Az érkezés a földszinten (0. szint) van. Az autókölcsönzők pultjai a csarnokban vannak, közvetlenül a poggyászkiadó után, az autók pedig a bérautó-parkolóban várnak, a P1-es parkoló mellett, a terminállal szemben, az út túloldalán.",
+            "A Kapnos shuttle-nek saját pultja van az érkezési csarnokban, a Bus feliratú kijárat mellett. A buszai és a Limassol Airport Express a közvetlenül kint lévő buszmegállókból indulnak. A taxiállomás jobbra van, ahogy kilépsz a csarnokból.",
+            "Az érkezések és indulások élő táblája a repülőtér saját honlapján, a hermesairports.com oldalon, a Flight info menüpontban található. Az időpontok helyi idő szerint értendők: télen két órával járnak London előtt."
+          ]
+        },
+        {
+          "h": "Jegyek",
+          "dl": [
+            {
+              "t": "Városi buszok (Cyprus Public Transport)",
+              "d": "Egy vonaljegy 2,70 € készpénzben a sofőrnél, éjjel, 21:00 és 04:00 között 4,70 €. Motion kártyával 2,00 € és 3,50 €. Bőrönddel is ugyanennyi."
+            },
+            {
+              "t": "Kapnos shuttle",
+              "d": "Helyet online foglalhatsz, legkésőbb egy órával az indulás előtt, vagy fizethetsz az érkezési csarnokban lévő pultnál készpénzzel vagy kártyával. Az ár egy legfeljebb 20 kg-os bőröndöt és egy legfeljebb 8 kg-os kézipoggyászt tartalmaz."
+            },
+            {
+              "t": "Limassol Airport Express",
+              "d": "Jegyet online nem árulnak: a társaság repülőtéri pultjánál veheted meg. Felnőtteknek 10 €, 3–12 éves gyerekeknek 5 €."
+            }
+          ]
+        },
+        {
+          "h": "Taxiárak",
+          "p": [
+            "Cipruson a taxiknak kötelező bekapcsolni a taxiórát. Nappal (06:01 és 20:30 között) az alapdíj 3,80 €, és kilométerenként 0,95 € jön hozzá. Éjjel az alapdíj 4,80 €, kilométerenként 1,10 €. Bőröndönként 1,40 € a felár, munkaszüneti napokon pedig további 2 €. Az ötödik utas 20%-kal, a hatodik 40%-kal növeli a díjat.",
+            "E tarifa szerint az út nagyjából 12 € Lárnaka központjáig, 55 € Nicosiáig, 60 € Ayia Napáig, 70 € Protarasig vagy Limassolig és 130 € Páfoszig, ehhez jön a poggyász, éjjel pedig kb. 15%-kal több. Ezek a saját számításaink a hivatalos tarifa és a közúti távolságok alapján. Ha a sofőr indulás előtt fix árat mond, kérd inkább a taxiórát."
+          ]
+        }
+      ],
+      "itemsH": "Így juthatsz el a repülőtérről",
+      "itemsP": "Mindegyiknél: hová megy, mennyibe kerül és mikor jár.",
+      "items": {
+        "airport": {
+          "k": "A terminál és a járattábla",
+          "p": [
+            "Egyetlen terminál minden járatnak. Érkezés a földszinten, indulás az emeleten. A honlap gombja az érkezések és indulások élő tábláját nyitja meg."
+          ],
+          "chips": [
+            "Éjjel-nappal",
+            "Élő járattábla"
+          ],
+          "n": "Lárnakai nemzetközi repülőtér"
+        },
+        "bus425": {
+          "k": "Lárnaka tengerpartjára",
+          "p": [
+            "A 425-ös busz a Makenzy strand mellett halad be a városba, majd végig a tengerparti sétányon (Finikoudes). Minden nap 30 percenként jár, 06:30-tól éjfélig. A belvárosi buszpályaudvarra inkább a 429-es, 430-as vagy 432-es buszt válaszd: hétköznap napi kb. 25 járat, 07:00 és 21:45 között."
+          ],
+          "chips": [
+            "2,70 €",
+            "30 percenként",
+            "Kb. 25 perc"
+          ],
+          "n": "425-ös városi busz"
+        },
+        "kapnos-nicosia": {
+          "k": "Nicosiába",
+          "p": [
+            "Buszok a nicosiai Kyrenias sugárúton lévő Kapnos-állomásig, ahol ingyenes a parkolás. A jegy 9 €, az út kb. 40 perc. Nyáron csúcsidőben nagyjából 30 percenként indulnak. Foglalj helyet online, vagy vedd meg a jegyet a pultnál."
+          ],
+          "chips": [
+            "9 €",
+            "Kb. 40 perc",
+            "Bőrönd az árban"
+          ],
+          "n": "Kapnos Airport Shuttle Nicosiába"
+        },
+        "kapnos-east": {
+          "k": "Ayia Napára és Protarasba",
+          "p": [
+            "Közös buszok két megállóval Ayia Napán (a főtéren és a Nissi sugárúton) és kettővel Protarasban (a Protaras és a Pernera sugárúton). Ayia Napáig 13 €, Protarasig 15 €, gyerekeknek 5 €. Nyáron 02:30 és 23:25 között járnak. Télen előfordulhat, hogy egyáltalán nincs indulás, ezért repülés előtt nézd meg a foglalási oldalt."
+          ],
+          "chips": [
+            "13–15 €",
+            "45–65 perc",
+            "Főleg nyáron"
+          ],
+          "n": "Kapnos Airport Shuttle Ayia Napára és Protarasba"
+        },
+        "lae": {
+          "k": "Limassolba",
+          "p": [
+            "Napi tizenöt indulás 05:00-tól éjfélig a szállodasorra (a St Raphael szállodával szemben), majd tovább a város szélén lévő Agios Georgios Havouzas állomásig. Az út kb. egy óra. Munkaszüneti napokon változhatnak az időpontok."
+          ],
+          "chips": [
+            "10 €",
+            "Napi 15",
+            "Az utolsó 00:00-kor"
+          ],
+          "n": "Limassol Airport Express"
+        },
+        "taxi": {
+          "k": "Bárhová, bármikor",
+          "p": [
+            "Az állomás az érkezési csarnok előtt, jobbra van, és egész éjjel várnak ott autók. Taxióra szerint fizetsz: nappal kb. 12 € Lárnakáig, 55 € Nicosiáig, 60 € Ayia Napáig és 70 € Limassolig."
+          ],
+          "chips": [
+            "Éjjel-nappal",
+            "Taxióra"
+          ],
+          "n": "Taxi"
+        },
+        "car": {
+          "k": "A hegyekhez, falvakhoz és strandokhoz",
+          "p": [
+            "A pultok az érkezési csarnokban vannak. Autóval 15 perc Lárnakáig, kb. 45 Nicosiáig vagy Ayia Napáig, egy óra Limassolig és legfeljebb két óra Páfoszig. Oldalunkon a repülőtéren működő helyi cégek árait látod."
+          ],
+          "chips": [
+            "Pultok az érkezési oldalon",
+            "Autópálya minden városba"
+          ],
+          "n": "Bérautó"
+        }
+      },
+      "table": {
+        "h": "Lárnakai repülőtér: minden lehetőség egy pillantásra",
+        "note": "Egy útra szóló felnőttjegy ára. A buszok a téli menetrend szerint, 2026. december.",
+        "cols": [
+          "Mivel",
+          "Hová",
+          "Ár",
+          "Milyen gyakran",
+          "Menetidő"
+        ],
+        "rows": {
+          "bus425": [
+            "Lárnaka, tengerpart; a 429-es, 430-as és 432-es busz a buszpályaudvarra",
+            "2,70 €, éjjel 4,70 €",
+            "30 percenként, 06:30–00:00",
+            "Kb. 25 perc"
+          ],
+          "kapnos-nicosia": [
+            "Nicosia, Kapnos-állomás",
+            "9 €",
+            "Gyakran; foglalj helyet",
+            "Kb. 40 perc"
+          ],
+          "kapnos-east": [
+            "Ayia Napa, Protaras",
+            "13 € / 15 €",
+            "Nyáron 02:30–23:25",
+            "45 / 65 perc"
+          ],
+          "lae": [
+            "Limassol, szállodasor és Havouzas",
+            "10 €",
+            "Napi 15, 05:00–00:00",
+            "Kb. 1 óra"
+          ],
+          "taxi": [
+            "Bárhová",
+            "Taxióra: 3,80 €-tól + 0,95 €/km",
+            "Éjjel-nappal",
+            "Lárnaka 15 perc"
+          ],
+          "car": [
+            "Bárhová",
+            "A bérlés ára",
+            "A pultok a járatokhoz nyitnak",
+            "Limassol 1 óra"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Éjszakai érkezés",
+          "p": [
+            "Az utolsó 425-ös busz és az utolsó Limassol Airport Express éjfélkor indul. Péntek és szombat éjjel a 446-os éjszakai busz 02:32-kor és 05:29-kor megy a tengerpartra és a buszpályaudvarra (4,70 €). Nyáron a Kapnos Ayia Napára és Protarasba tartó buszai 02:30-tól indulnak.",
+            "Más éjszakákon éjfél után taxizz, vagy foglalj előre transzfert."
+          ]
+        },
+        {
+          "h": "Páfoszba és a hegyekbe",
+          "ul": [
+            "Páfosz két órányira van. A Limassol Airport Express 15 €-ért árul jegyet a páfoszi repülőtérig, és a Kapnos is közlekedtet buszokat a két repülőtér között. Egyikük sem teszi közzé online az időpontokat, ezért kérdezz rá a pultjuknál. Egy taxi kb. 130 €.",
+            "A repülőtérről nem jár busz a Tróodosz-hegységbe. Kakopetriába a Kapnos busszal menj Nicosiába, a városon át juss el a Makario stadionnál lévő állomásra, és ott szállj fel a Galatába tartó 405-ös buszra, ez még kb. egy óra. Csomagokkal egyszerűbb autóval."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Hogyan jutok el a lárnakai repülőtérről Ayia Napára?",
+          "a": "Nyáron a Kapnos közös buszával: 13 €, kb. 45 perc, megállókkal a főtéren és a Nissi sugárúton. Télen lehet, hogy nem jár, ezért nézd meg a foglalási oldalát. Egy taxi nappal kb. 60 €."
+        },
+        {
+          "q": "Jár busz éjjel a lárnakai repülőtérről?",
+          "a": "A 425-ös busz és a Limassol Airport Express éjfélig jár. Utána már csak a 446-os éjszakai busz megy Lárnakára, péntek és szombat éjjel 02:32-kor és 05:29-kor. Egyébként taxizz."
+        },
+        {
+          "q": "Mennyibe kerül a taxi a lárnakai repülőtérről Limassolba?",
+          "a": "Nappali taxióra szerint kb. 70 €, éjjel 80 €, plusz bőröndönként 1,40 €. A Limassol Airport Express 10 €, és éjfélig jár."
+        },
+        {
+          "q": "Fizethetek kártyával a városi buszon?",
+          "a": "A sofőr készpénzért árul vonaljegyet, 2,70 €-ért. Motion kártyával a jegy 2,00 €. A Kapnos buszára online vagy a pultjánál kártyával is fizethetsz."
+        },
+        {
+          "q": "Hol látom az érkezéseket és indulásokat?",
+          "a": "A repülőtér saját honlapján, a hermesairports.com oldalon, a Flight info menüpontban. A tábla élőben frissül, és helyi időt mutat."
+        }
+      ]
+    }
+  }
+}
