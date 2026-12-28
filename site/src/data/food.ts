@@ -35,7 +35,8 @@ export interface Restaurant {
   food: FoodKind[];
   /** also a café or a bakery: the page is then listed in /cafes/ too, under these kinds (data/cafes.ts) */
   cafe?: CafeKind[];
-  /** picked from a round-up the site owner sent (bloggers' lists, the Check In Cyprus awards): the "Editors' choice" mark */
+  /** the "Editors' choice" mark, for two reasons: picked from a round-up the site owner sent (bloggers' lists, the Check In Cyprus awards),
+   *  or a Google rating of 4.8 or more on the food-blog reel list the owner asked to cover in full (Dec 2026). The rating itself is never shown */
   pick?: true;
   /** the room was made by a named architect or designer and picked out by people of the trade: the "Designer interior" mark;
    *  `by` is shown on the page only when a source other than the round-up names the designer */
