@@ -43,6 +43,8 @@ export interface Guide {
   figs?: Fig[];
   posts: IgPost[];
   sources: Source[];
+  /** the town the guide is about (a weather place slug): "More for your trip" then links to that town in each section */
+  place?: string;
   /** first published, last checked */
   date: string;
   checked: string;

@@ -35,7 +35,7 @@ import { pageOfPlace, pageOfDp, urlStay } from "../lib/staypages";
 import { PL, PL_LANGS, REGIONS, TYPES, SPOTS_PUB, inRegion, st, urlPlaces, urlSpot, hasPage, spotMaps, indexV, eur, isInsta, isPick } from "../lib/places";
 import { BE, BEACHES, urlBeach } from "../lib/beaches";
 import GuideLinks from "../components/GuideLinks.astro";
-import { GD, coverBy } from "../lib/guides";
+import { GD, GUIDES, gdt, urlGuide, coverBy } from "../lib/guides";
 import { ogOf } from "../lib/og";
 
 interface Props { lang: Lang }
@@ -59,6 +59,8 @@ const og = ogOf(sectionPic.places);
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const regions = REGIONS.filter((r) => inRegion(r).length);
 const types = TYPES.filter((ty) => SPOTS_PUB.some((s) => s.types.includes(ty)));
+/** The guide "Things to do in <area>" (data/guides/things-to-do-*.json), linked under the area's title once it is published. */
+const todo = (r: string) => { const g = GD[lang] && GUIDES.find((q) => q.slug === `things-to-do-${{ latchi: "akamas-latchi", "ayia-napa": "ayia-napa-protaras" }[r] ?? r}`); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; };
 const fee = (f: "free" | number | null) => (f === "free" ? u.free : f == null ? null : u.fee(eur(f, lang)));
 // Card covers: the place's photo (credits on the updates page); a place without one gets a drawing by its kind.
 const arts = pickArts(regions.flatMap(inRegion).map(spotArts)), art = new Map(regions.flatMap(inRegion).map((s, i) => [s, { art: arts[i], tone: i % 5 }]));
@@ -94,6 +96,7 @@ const ours = (s: Spot) => {
   {regions.map((r, ri) => (
     <section class="region" id={`area-${r}`} data-region={r} aria-labelledby={`h-${r}`}>
       <AreaHead id={`h-${r}`} title={u.regions[r]} n={inRegion(r).length} lang={lang} {...spotPic(r)} eager={ri === 0} />
+      {[todo(r)].map((g) => g && <p class="todo"><a href={g.href}>{g.label} {LI[lang].dir === "rtl" ? "←" : "→"}</a></p>)}
       <div class="spots">
         {inRegion(r).map((s) => {
           const x = st(s, lang), f = fee(s.fee), o = ours(s);
@@ -142,4 +145,5 @@ const ours = (s: Spot) => {
 </Base>
 <style>
   .sources { padding-inline-start: 20px; font-size: 14.5px }
+  .todo { margin: -6px 0 16px; font-weight: 600 }
 </style>

@@ -1,0 +1,3122 @@
+{
+  "slug": "things-to-do-nicosia",
+  "section": "places",
+  "tone": "terra",
+  "art": [
+    "museum",
+    "village"
+  ],
+  "cover": [
+    "places",
+    "places",
+    "nicosia-old-town"
+  ],
+  "place": "nicosia",
+  "items": [
+    {
+      "id": "old-town",
+      "name": "Old Nicosia inside the Venetian walls",
+      "ref": {
+        "kind": "place",
+        "path": "nicosia-old-town"
+      }
+    },
+    {
+      "id": "machairas",
+      "name": "Machairas Monastery",
+      "ref": {
+        "kind": "place",
+        "path": "machairas-monastery"
+      }
+    },
+    {
+      "id": "machairas-trail",
+      "name": "Machairas – Lazanias trail",
+      "ref": {
+        "kind": "hike",
+        "path": "machairas-lazanias"
+      }
+    },
+    {
+      "id": "lazanias",
+      "name": "Lazanias",
+      "ref": {
+        "kind": "place",
+        "path": "lazanias"
+      }
+    },
+    {
+      "id": "fikardou",
+      "name": "Fikardou",
+      "ref": {
+        "kind": "place",
+        "path": "fikardou"
+      }
+    },
+    {
+      "id": "kionia",
+      "name": "Kionia – Profitis Ilias trail",
+      "ref": {
+        "kind": "hike",
+        "path": "kionia-profitis-ilias"
+      }
+    },
+    {
+      "id": "sozomenos",
+      "name": "Agios Sozomenos",
+      "ref": {
+        "kind": "place",
+        "path": "agios-sozomenos"
+      }
+    },
+    {
+      "id": "analiontas",
+      "name": "Analiontas",
+      "ref": {
+        "kind": "place",
+        "path": "analiontas"
+      }
+    },
+    {
+      "id": "seline",
+      "name": "Seline Rooftop",
+      "ref": {
+        "kind": "place",
+        "path": "seline-rooftop"
+      }
+    }
+  ],
+  "links": [
+    {
+      "kind": "place",
+      "path": "amyth-nicosia"
+    }
+  ],
+  "posts": [],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Visit Cyprus — The Medieval Walls of Lefkosia",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/the-medieval-walls-of-lefkosia-nicosia/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus — Laïki Geitonia",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/laiki-geitonia-traditional-neighbourhood/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus — Famagusta Gate",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia — Ledra Street",
+      "url": "https://en.wikipedia.org/wiki/Ledra_Street",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "GOV.UK — Cyprus travel advice: entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "GOV.UK — Cyprus travel advice: safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus — Machairas Monastery",
+      "url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/machairas-monastery-2/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail — The timeless beauty of Machairas (2023-08-10)",
+      "url": "https://cyprus-mail.com/2023/08/10/the-timeless-beauty-of-machairas",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus — Fikardou village",
+      "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Nicosia — Machairas villages (PDF)",
+      "url": "https://www.visitnicosia.com.cy/wp-content/uploads/2024/02/Maxairoxoria-FINAL-revised.pdf",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Department of Forests — Nature trails outside state forests (gov.cy)",
+      "url": "https://www.gov.cy/moa-fd/en/documents/forests-department-monopatia/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia — Agios Sozomenos",
+      "url": "https://en.wikipedia.org/wiki/Agios_Sozomenos",
+      "date": "2026-12"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia — Analiontas",
+      "url": "https://en.wikipedia.org/wiki/Analiontas",
+      "date": "2026-12"
+    },
+    {
+      "kind": "site",
+      "name": "Seline Rooftop — official site",
+      "url": "https://seline-rooftop.com/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "site",
+      "name": "Amyth of Nicosia: official site",
+      "url": "https://www.amythhotels.com/nicosia",
+      "date": "2026-12"
+    }
+  ],
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "text": {
+    "en": {
+      "crumb": "Things to do in Nicosia",
+      "h1": "Things to do in Nicosia: the walled old town, a forest monastery and quiet villages",
+      "seoTitle": "Things to do in Nicosia: old town, Machairas, villages",
+      "desc": "Things to do in Nicosia: the old town inside the Venetian walls, the walk across to the north, Machairas Monastery, Fikardou and an empty Gothic village.",
+      "kicker": "The walled old town, the Green Line and the Machairas forest",
+      "lead": "Nicosia is the capital of Cyprus, inland and away from the sea. Its old town sits inside round Venetian walls, and a street of shops inside them leads to a crossing to the north. Most visitors spend a day walking the old town, then drive out to the pine forest of Machairas, with its monastery and two stone villages, or to the ruins of an empty village south-east of the city.",
+      "facts": [
+        {
+          "k": "Free",
+          "v": "The old town, Famagusta Gate, Machairas Monastery, the villages and Agios Sozomenos"
+        },
+        {
+          "k": "Without a car",
+          "v": "The old town, on foot"
+        },
+        {
+          "k": "With a car",
+          "v": "Machairas, Fikardou and Lazanias, about 40 km; Agios Sozomenos, about half an hour"
+        },
+        {
+          "k": "To cross to the north",
+          "v": "A passport or an ID card; Ledra Street is for pedestrians only"
+        },
+        {
+          "k": "With children",
+          "v": "Less made for small children than the coast: no beach"
+        },
+        {
+          "k": "Closed now",
+          "v": "Seline Rooftop, until its new season in 2027; Machairas Monastery every Wednesday"
+        }
+      ],
+      "body": [
+        {
+          "h": "The old town inside the walls",
+          "dl": [
+            {
+              "t": "The Venetian walls. A circle of 5 km",
+              "d": "The Venetians began the walls in 1567. They run about 5 km around the old town and have 11 bastions. The moat below them is now parks and car parks, so you see the walls best from the outside, on the way in."
+            },
+            {
+              "t": "Laiki Geitonia. Old houses by the walls",
+              "d": "A quarter of old houses restored with craft shops and tavernas. It is an easy place to start. Look up over the doors of the old houses: many have the year they were built carved in the stone."
+            },
+            {
+              "t": "Ledra Street. Shops and the crossing",
+              "d": "At the end of the main shopping street of the old town is a crossing to the north of the island, open since 2008. You walk through it with your papers and go on into the northern half of the old town."
+            },
+            {
+              "t": "Famagusta Gate. The largest gate",
+              "d": "The biggest of the Venetian gates is now a cultural centre. Entry is free, but it opens on weekdays only."
+            }
+          ]
+        },
+        {
+          "h": "Machairas: a monastery and two villages in the forest",
+          "dl": [
+            {
+              "t": "Machairas Monastery. Monks since the 12th century",
+              "d": "About 40 km south-west of the city, the road climbs through pine forest to stone walls and wooden balconies over a valley. The monastery grew around an icon of the Virgin Mary that survived two fires, in 1530 and 1892. Entry is free; it is closed on Wednesdays, and photos are not allowed inside. A statue and a small museum remember Grigoris Afxentiou, an EOKA leader who died nearby in 1957."
+            },
+            {
+              "t": "The trail to Lazanias. 3 km down",
+              "d": "A stretch of the E4 starts 500 m from the monastery and goes down to Lazanias in about an hour. The Department of Forests rates it hard. Lazanias is a small village at about 900 m, with cobbled lanes, carved doors, a wood-carved church of 1855 and a folk art museum."
+            },
+            {
+              "t": "Fikardou. A village that is a monument",
+              "d": "Two more kilometres on, Fikardou is almost empty and belongs to the Department of Antiquities. Its 18th-century houses were restored with their woodwork, and two of them are house museums of rural life. There is a coffee shop and a tavern in a restored house."
+            },
+            {
+              "t": "Kionia. A long walk for experienced walkers",
+              "d": "The Kionia – Profitis Ilias trail is a 7 km descent through the Machairas forest, about two and a half hours, rated hard."
+            }
+          ]
+        },
+        {
+          "h": "South and east of the city",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Arches open to the sky",
+              "d": "Half an hour from Nicosia, among fields near Potamia, stand the Gothic arches of Agios Mamas, a church that was never finished. Nobody has lived in the village since the fighting of February 1964. Up the hill, about 300 m away, is the cave of the hermit Saint Sozomenos with old wall paintings."
+            },
+            {
+              "t": "Before you go. No fence, no café",
+              "d": "It is free and always open, but there is no water and no toilet. The walls are loose, so keep out of the houses. The UN buffer zone begins about 1.7 km to the east and north-east: use the road you came by and turn back at any military or UN sign."
+            },
+            {
+              "t": "Analiontas. An olive village",
+              "d": "About 20 km south of the city, at around 380 m, this farming village is mostly olive groves and fields, with a river running through it. There are no ticketed sights; it is a stop for a walk. The excavations of ancient Tamassos at Politiko are about 5 km away."
+            }
+          ]
+        },
+        {
+          "h": "The evening",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Five floors above the square",
+              "d": "An open-air bar and restaurant above Eleftheria Square, with Japanese fusion plates, its own cocktails and night views over the city. It is a summer place: the 2026 season ran from May to October, and the bar says it will be back in 2027."
+            },
+            {
+              "t": "Amyth Kouzina. Dinner in an old mansion",
+              "d": "Amyth of Nicosia is a small hotel in a restored 1920s mansion inside the walls, with painted ceilings and a courtyard with olive trees. Its restaurant is open to everyone, which is the way to see the house. The hours differ between sources, so call before you go."
+            }
+          ]
+        },
+        {
+          "h": "With children",
+          "dl": [
+            {
+              "t": "Honestly. A city, not a resort",
+              "d": "Nicosia is inland, so there is no beach and no water park, and the sights are mostly churches, walls and ruins. For small children the coast works better."
+            },
+            {
+              "t": "What works. The old town on foot",
+              "d": "The lanes of the old town are good for a slow walk, with the walls, the moat parks and the gates to look at. Famagusta Gate is free and close to the edge of the old town."
+            },
+            {
+              "t": "What works. Fikardou and the forest",
+              "d": "In Fikardou the two house museums show the tools and furniture of village life, and the village is small enough to walk round with children."
+            },
+            {
+              "t": "What does not. Hard trails and loose walls",
+              "d": "Both forest trails in this guide are rated hard, so they are not for small children. At Agios Sozomenos the walls are loose and there is nothing on site, so keep children close and out of the houses."
+            }
+          ]
+        },
+        {
+          "h": "In winter",
+          "dl": [
+            {
+              "t": "Open. The old town and the monastery",
+              "d": "The old town, Famagusta Gate on weekdays and Machairas Monastery stay open in winter. The monastery opens on Saturday and Sunday from 6:30 and on the other days except Wednesday from 9:30, until 18:00 every day it is open."
+            },
+            {
+              "t": "Closed. The rooftops",
+              "d": "Seline Rooftop is closed until its new season, which in 2026 began in May."
+            },
+            {
+              "t": "Better then. Green fields",
+              "d": "February and March are the best months for Agios Sozomenos, when the fields around the arches are green, and Analiontas is at its greenest in spring. After heavy rain the stream by Agios Sozomenos can flood the road."
+            },
+            {
+              "t": "Trails. Open, but colder",
+              "d": "The Machairas – Lazanias and Lazanias – Fikardou trails are not on the Department of Forests' winter closure list of 17 December 2026. Fikardou has a Christmas market in winter; check the dates before you go."
+            }
+          ]
+        }
+      ],
+      "itemsH": "All the places in this guide",
+      "itemsP": "Each one has a page or a card here with the map and photos.",
+      "items": {
+        "old-town": {
+          "k": "History. The centre of Nicosia",
+          "p": [
+            "The old town inside the Venetian walls of 1567: Laiki Geitonia, Ledra Street with its crossing to the north, and Famagusta Gate. Everything here is free and close enough to walk."
+          ],
+          "chips": [
+            "Free",
+            "Half a day",
+            "On foot"
+          ]
+        },
+        "machairas": {
+          "k": "Monastery. About 40 km south-west of Nicosia",
+          "p": [
+            "One of the three royal monasteries of Cyprus, in a pine forest, with the icon of Panagia Machairiotissa in the main church. Cover your shoulders and knees, and speak quietly."
+          ],
+          "chips": [
+            "Free",
+            "Closed Wednesday",
+            "No photos inside"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Trail. From the monastery down to Lazanias",
+          "p": [
+            "A 3 km stretch of the E4 through the forest, about an hour. It starts 500 m from the monastery."
+          ],
+          "chips": [
+            "3 km",
+            "About 1 hour",
+            "Hard"
+          ]
+        },
+        "lazanias": {
+          "k": "Village. In the Machairas forest",
+          "p": [
+            "Tiled houses with wooden balconies, a church of 1855 with wood carving and a Jerusalem Cross cut into a rock in a house wall."
+          ],
+          "chips": [
+            "Free",
+            "About 900 m up"
+          ]
+        },
+        "fikardou": {
+          "k": "Village and monument. Near Machairas",
+          "p": [
+            "Restored 18th-century houses owned by the Department of Antiquities, with two house museums. The restoration won a Europa Nostra award in 1987."
+          ],
+          "chips": [
+            "Free to walk",
+            "Museum hours unconfirmed"
+          ]
+        },
+        "kionia": {
+          "k": "Trail. In the Machairas forest",
+          "p": [
+            "A long walk downhill from Kionia towards Profitis Ilias. Only for experienced walkers."
+          ],
+          "chips": [
+            "7 km",
+            "About 2.5 hours",
+            "Hard"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ruins. South-east of Nicosia, near Potamia",
+          "p": [
+            "An empty village with the unfinished Gothic church of Agios Mamas and a hermit's cave with wall paintings. Come early or in the last hour before sunset for the light."
+          ],
+          "chips": [
+            "Free",
+            "Always open",
+            "No facilities"
+          ]
+        },
+        "analiontas": {
+          "k": "Village. About 20 km south of Nicosia",
+          "p": [
+            "Olive groves, fields and eucalyptus along the streams, with the monastery of Archangelos Michael on a hill nearby."
+          ],
+          "chips": [
+            "Free",
+            "Best in spring"
+          ]
+        },
+        "seline": {
+          "k": "Rooftop bar. On Eleftheria Square",
+          "p": [
+            "A fifth-floor bar and restaurant for summer evenings, with sushi plates to share and late opening."
+          ],
+          "chips": [
+            "May to October",
+            "From 19:00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Getting around",
+          "ul": [
+            "The old town is small and best seen on foot. Ledra Street and the Ledra Palace crossing are open to pedestrians only.",
+            "Machairas, Lazanias and Fikardou are close to each other, about 40 km from the city; Fikardou is less than 15 minutes by car from the monastery. A car is the easy way to see them in one day.",
+            "To Agios Sozomenos, head for Potamia and follow the signs. The asphalt ends at the village and the lanes inside are gravel.",
+            "Cars hired in the Republic are often not insured for the north, and you will not be let through a crossing by car without the right insurance papers. Ask your rental company first."
+          ]
+        },
+        {
+          "h": "Tickets and rules",
+          "ul": [
+            "Almost everything in this guide is free: the old town, Famagusta Gate, Machairas Monastery, the villages and Agios Sozomenos. We could not confirm the hours or tickets of the house museums in Fikardou.",
+            "To cross at Ledra Street, take a passport or an ID card. Officials can take goods from you at the checkpoint and fine you, so check what you may bring back.",
+            "Do not take photos near military buildings, and do not fly a drone over the buffer zone or military areas.",
+            "At Machairas there are no photos or videos inside, the monastery is closed on Wednesdays, and the hours can change, so call before a long drive."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "What to do in Nicosia with kids?",
+          "a": "Walk the old town and its walls, see Famagusta Gate, and drive up to Fikardou, where two house museums show village life. Nicosia has no beach and its forest trails are hard, so for small children it works best as a day trip from the coast."
+        },
+        {
+          "q": "What to do in Nicosia in winter?",
+          "a": "The old town, Famagusta Gate on weekdays and Machairas Monastery stay open. Fikardou has a Christmas market, and in February and March the fields around Agios Sozomenos are green. The rooftop bars close until spring."
+        },
+        {
+          "q": "What can I do in Nicosia for free?",
+          "a": "Almost everything in this guide: the old town, Famagusta Gate, Machairas Monastery, the villages of Lazanias, Fikardou and Analiontas, and the ruins of Agios Sozomenos."
+        },
+        {
+          "q": "Can I walk to the north of Nicosia?",
+          "a": "Yes. The crossing at the end of Ledra Street is for pedestrians and has been open since 2008. Take a passport or an ID card, and show it on both sides."
+        },
+        {
+          "q": "Can I take a hire car across to the north?",
+          "a": "Only with insurance that covers the north, and many cars hired in the Republic do not have it. Without the right papers you will not be let through a crossing."
+        }
+      ]
+    },
+    "el": {
+      "crumb": "Τι να κάνετε στη Λευκωσία",
+      "h1": "Τι να κάνετε στη Λευκωσία: η παλιά πόλη μέσα στα τείχη, ένα μοναστήρι στο δάσος και ήσυχα χωριά",
+      "seoTitle": "Τι να κάνετε στη Λευκωσία: παλιά πόλη, Μαχαιράς, χωριά",
+      "desc": "Τι να κάνετε στη Λευκωσία: η παλιά πόλη μέσα στα ενετικά τείχη, το πέρασμα στον βορρά, η Μονή Μαχαιρά, η Φικάρδου και ένα άδειο χωριό με γοτθικά ερείπια.",
+      "kicker": "Η παλιά πόλη μέσα στα τείχη, η Πράσινη Γραμμή και το δάσος του Μαχαιρά",
+      "lead": "Η Λευκωσία είναι η πρωτεύουσα της Κύπρου, στο εσωτερικό του νησιού και μακριά από τη θάλασσα. Η παλιά πόλη βρίσκεται μέσα σε στρογγυλά ενετικά τείχη, και ένας δρόμος με μαγαζιά μέσα σε αυτά οδηγεί σε ένα σημείο διέλευσης προς τον βορρά. Οι περισσότεροι επισκέπτες περνούν μία μέρα περπατώντας στην παλιά πόλη και μετά οδηγούν ως το πευκοδάσος του Μαχαιρά, με το μοναστήρι του και δύο πέτρινα χωριά, ή ως τα ερείπια ενός άδειου χωριού νοτιοανατολικά της πόλης.",
+      "facts": [
+        {
+          "k": "Δωρεάν",
+          "v": "Η παλιά πόλη, η Πύλη Αμμοχώστου, η Μονή Μαχαιρά, τα χωριά και ο Άγιος Σωζόμενος"
+        },
+        {
+          "k": "Χωρίς αυτοκίνητο",
+          "v": "Η παλιά πόλη, με τα πόδια"
+        },
+        {
+          "k": "Με αυτοκίνητο",
+          "v": "Μαχαιράς, Φικάρδου και Λαζανιάς, περίπου 40 χλμ.· Άγιος Σωζόμενος, περίπου μισή ώρα"
+        },
+        {
+          "k": "Για να περάσετε στον βορρά",
+          "v": "Διαβατήριο ή ταυτότητα· η οδός Λήδρας είναι μόνο για πεζούς"
+        },
+        {
+          "k": "Με παιδιά",
+          "v": "Λιγότερο φτιαγμένη για μικρά παιδιά από την ακτή: δεν έχει παραλία"
+        },
+        {
+          "k": "Κλειστό τώρα",
+          "v": "Το Seline Rooftop, ως τη νέα του σεζόν το 2027· η Μονή Μαχαιρά κάθε Τετάρτη"
+        }
+      ],
+      "body": [
+        {
+          "h": "Η παλιά πόλη μέσα στα τείχη",
+          "dl": [
+            {
+              "t": "Τα ενετικά τείχη. Ένας κύκλος 5 χλμ.",
+              "d": "Οι Ενετοί άρχισαν τα τείχη το 1567. Κάνουν έναν κύκλο περίπου 5 χλμ. γύρω από την παλιά πόλη και έχουν 11 προμαχώνες. Η τάφρος από κάτω είναι σήμερα πάρκα και πάρκινγκ, γι' αυτό τα τείχη φαίνονται καλύτερα απ' έξω, καθώς μπαίνετε."
+            },
+            {
+              "t": "Λαϊκή Γειτονιά. Παλιά σπίτια δίπλα στα τείχη",
+              "d": "Μια γειτονιά με παλιά σπίτια που ανακαινίστηκαν, με εργαστήρια χειροτεχνίας και ταβέρνες. Είναι εύκολο σημείο για να ξεκινήσετε. Κοιτάξτε πάνω από τις πόρτες των παλιών σπιτιών: σε πολλά η χρονιά που χτίστηκαν είναι σκαλισμένη στην πέτρα."
+            },
+            {
+              "t": "Οδός Λήδρας. Μαγαζιά και το πέρασμα",
+              "d": "Στην άκρη του κεντρικού εμπορικού δρόμου της παλιάς πόλης υπάρχει ένα σημείο διέλευσης προς τον βορρά του νησιού, ανοιχτό από το 2008. Περνάτε με τα χαρτιά σας και συνεχίζετε στο βόρειο μισό της παλιάς πόλης."
+            },
+            {
+              "t": "Πύλη Αμμοχώστου. Η μεγαλύτερη πύλη",
+              "d": "Η μεγαλύτερη από τις ενετικές πύλες είναι σήμερα πολιτιστικό κέντρο. Η είσοδος είναι δωρεάν, αλλά ανοίγει μόνο τις καθημερινές."
+            }
+          ]
+        },
+        {
+          "h": "Μαχαιράς: ένα μοναστήρι και δύο χωριά στο δάσος",
+          "dl": [
+            {
+              "t": "Μονή Μαχαιρά. Μοναχοί από τον 12ο αιώνα",
+              "d": "Περίπου 40 χλμ. νοτιοδυτικά της πόλης, ο δρόμος ανεβαίνει μέσα από πευκοδάσος ως πέτρινους τοίχους και ξύλινα μπαλκόνια πάνω από μια κοιλάδα. Το μοναστήρι μεγάλωσε γύρω από μια εικόνα της Παναγίας που γλίτωσε από δύο φωτιές, το 1530 και το 1892. Η είσοδος είναι δωρεάν· την Τετάρτη είναι κλειστό, και μέσα δεν επιτρέπονται φωτογραφίες. Ένα άγαλμα και ένα μικρό μουσείο θυμίζουν τον Γρηγόρη Αυξεντίου, αρχηγό της ΕΟΚΑ που σκοτώθηκε εκεί κοντά το 1957."
+            },
+            {
+              "t": "Το μονοπάτι προς τον Λαζανιά. 3 χλμ. κατηφόρα",
+              "d": "Ένα κομμάτι του Ε4 ξεκινά 500 μ. από το μοναστήρι και κατεβαίνει στον Λαζανιά σε περίπου μία ώρα. Το Τμήμα Δασών το χαρακτηρίζει δύσκολο. Ο Λαζανιάς είναι μικρό χωριό σε υψόμετρο περίπου 900 μ., με λιθόστρωτα σοκάκια, σκαλιστές πόρτες, μια εκκλησία του 1855 με ξυλόγλυπτα και ένα μουσείο λαϊκής τέχνης."
+            },
+            {
+              "t": "Φικάρδου. Ένα χωριό που είναι μνημείο",
+              "d": "Δύο χιλιόμετρα πιο πέρα, η Φικάρδου είναι σχεδόν άδεια και ανήκει στο Τμήμα Αρχαιοτήτων. Τα σπίτια της του 18ου αιώνα ανακαινίστηκαν μαζί με τα ξύλινα μέρη τους, και δύο από αυτά είναι σπίτια-μουσεία της αγροτικής ζωής. Υπάρχουν ένα καφενείο και μια ταβέρνα σε ένα ανακαινισμένο σπίτι."
+            },
+            {
+              "t": "Κιόνια. Μεγάλη διαδρομή για έμπειρους πεζοπόρους",
+              "d": "Το μονοπάτι Κιόνια – Προφήτης Ηλίας είναι μια κατάβαση 7 χλμ. μέσα στο δάσος του Μαχαιρά, περίπου δυόμισι ώρες, χαρακτηρισμένη δύσκολη."
+            }
+          ]
+        },
+        {
+          "h": "Νότια και ανατολικά της πόλης",
+          "dl": [
+            {
+              "t": "Άγιος Σωζόμενος. Καμάρες κάτω από τον ουρανό",
+              "d": "Μισή ώρα από τη Λευκωσία, ανάμεσα σε χωράφια κοντά στην Ποτάμια, στέκονται οι γοτθικές καμάρες του Αγίου Μάμα, μιας εκκλησίας που δεν τελείωσε ποτέ. Στο χωριό δεν μένει κανείς από τις συγκρούσεις του Φεβρουαρίου του 1964. Πάνω στον λόφο, περίπου 300 μ. μακριά, είναι η σπηλιά του ερημίτη Αγίου Σωζόμενου με παλιές τοιχογραφίες."
+            },
+            {
+              "t": "Πριν πάτε. Ούτε φράχτης, ούτε καφετέρια",
+              "d": "Είναι δωρεάν και πάντα ανοιχτό, αλλά δεν υπάρχει νερό ούτε τουαλέτα. Οι τοίχοι είναι ετοιμόρροποι, γι' αυτό μη μπαίνετε στα σπίτια. Η νεκρή ζώνη του ΟΗΕ αρχίζει περίπου 1,7 χλμ. ανατολικά και βορειοανατολικά: πάρτε τον δρόμο από τον οποίο ήρθατε και γυρίστε πίσω σε οποιαδήποτε στρατιωτική πινακίδα ή πινακίδα του ΟΗΕ."
+            },
+            {
+              "t": "Αναλιόντας. Ένα χωριό με ελιές",
+              "d": "Περίπου 20 χλμ. νότια της πόλης, σε υψόμετρο γύρω στα 380 μ., αυτό το αγροτικό χωριό είναι κυρίως ελαιώνες και χωράφια, και ένα ποτάμι περνά μέσα από αυτό. Δεν έχει αξιοθέατα με εισιτήριο· είναι στάση για μια βόλτα. Οι ανασκαφές της αρχαίας Ταμασσού στο Πολιτικό είναι περίπου 5 χλμ. μακριά."
+            }
+          ]
+        },
+        {
+          "h": "Το βράδυ",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Πέντε όροφοι πάνω από την πλατεία",
+              "d": "Ένα υπαίθριο μπαρ και εστιατόριο πάνω από την πλατεία Ελευθερίας, με πιάτα ιαπωνικής fusion κουζίνας, δικά του κοκτέιλ και νυχτερινή θέα στην πόλη. Είναι καλοκαιρινό μέρος: η σεζόν του 2026 κράτησε από τον Μάιο ως τον Οκτώβριο, και το μπαρ λέει ότι θα επιστρέψει το 2027."
+            },
+            {
+              "t": "Amyth Kouzina. Δείπνο σε ένα παλιό αρχοντικό",
+              "d": "Το Amyth of Nicosia είναι μικρό ξενοδοχείο σε ένα ανακαινισμένο αρχοντικό της δεκαετίας του 1920 μέσα στα τείχη, με ζωγραφιστά ταβάνια και μια αυλή με ελιές. Το εστιατόριό του είναι ανοιχτό για όλους, και έτσι μπορείτε να δείτε το σπίτι. Οι ώρες διαφέρουν από πηγή σε πηγή, γι' αυτό τηλεφωνήστε πριν πάτε."
+            }
+          ]
+        },
+        {
+          "h": "Με παιδιά",
+          "dl": [
+            {
+              "t": "Ειλικρινά. Πόλη, όχι θέρετρο",
+              "d": "Η Λευκωσία είναι στο εσωτερικό, οπότε δεν έχει παραλία ούτε υδάτινο πάρκο, και τα αξιοθέατα είναι κυρίως εκκλησίες, τείχη και ερείπια. Για μικρά παιδιά η ακτή είναι καλύτερη."
+            },
+            {
+              "t": "Τι πάει καλά. Η παλιά πόλη με τα πόδια",
+              "d": "Τα σοκάκια της παλιάς πόλης είναι καλά για μια αργή βόλτα, με τα τείχη, τα πάρκα στην τάφρο και τις πύλες. Η Πύλη Αμμοχώστου είναι δωρεάν και κοντά στην άκρη της παλιάς πόλης."
+            },
+            {
+              "t": "Τι πάει καλά. Η Φικάρδου και το δάσος",
+              "d": "Στη Φικάρδου τα δύο σπίτια-μουσεία δείχνουν τα εργαλεία και τα έπιπλα της ζωής στο χωριό, και το χωριό είναι αρκετά μικρό για να το γυρίσετε με παιδιά."
+            },
+            {
+              "t": "Τι δεν πάει. Δύσκολα μονοπάτια και ετοιμόρροποι τοίχοι",
+              "d": "Και τα δύο δασικά μονοπάτια αυτού του οδηγού χαρακτηρίζονται δύσκολα, άρα δεν είναι για μικρά παιδιά. Στον Άγιο Σωζόμενο οι τοίχοι είναι ετοιμόρροποι και δεν υπάρχει τίποτα στον χώρο, γι' αυτό κρατήστε τα παιδιά κοντά σας και έξω από τα σπίτια."
+            }
+          ]
+        },
+        {
+          "h": "Τον χειμώνα",
+          "dl": [
+            {
+              "t": "Ανοιχτά. Η παλιά πόλη και το μοναστήρι",
+              "d": "Η παλιά πόλη, η Πύλη Αμμοχώστου τις καθημερινές και η Μονή Μαχαιρά μένουν ανοιχτές τον χειμώνα. Το μοναστήρι ανοίγει Σάββατο και Κυριακή από τις 6:30 και τις άλλες μέρες εκτός Τετάρτης από τις 9:30, ως τις 18:00 κάθε μέρα που είναι ανοιχτό."
+            },
+            {
+              "t": "Κλειστά. Οι ταράτσες",
+              "d": "Το Seline Rooftop είναι κλειστό ως τη νέα του σεζόν, που το 2026 άρχισε τον Μάιο."
+            },
+            {
+              "t": "Καλύτερα τότε. Πράσινα χωράφια",
+              "d": "Ο Φεβρουάριος και ο Μάρτιος είναι οι καλύτεροι μήνες για τον Άγιο Σωζόμενο, όταν τα χωράφια γύρω από τις καμάρες είναι πράσινα, και ο Αναλιόντας είναι πιο πράσινος την άνοιξη. Μετά από δυνατή βροχή το ρέμα δίπλα στον Άγιο Σωζόμενο μπορεί να πλημμυρίσει τον δρόμο."
+            },
+            {
+              "t": "Μονοπάτια. Ανοιχτά, αλλά πιο κρύα",
+              "d": "Τα μονοπάτια Μαχαιράς – Λαζανιάς και Λαζανιάς – Φικάρδου δεν είναι στη λίστα των χειμερινών κλεισιμάτων του Τμήματος Δασών της 17ης Δεκεμβρίου 2026. Η Φικάρδου έχει χριστουγεννιάτικη αγορά τον χειμώνα· ελέγξτε τις ημερομηνίες πριν πάτε."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Όλα τα μέρη αυτού του οδηγού",
+      "itemsP": "Το καθένα έχει εδώ σελίδα ή κάρτα με τον χάρτη και τις φωτογραφίες.",
+      "items": {
+        "old-town": {
+          "k": "Ιστορία. Το κέντρο της Λευκωσίας",
+          "p": [
+            "Η παλιά πόλη μέσα στα ενετικά τείχη του 1567: η Λαϊκή Γειτονιά, η οδός Λήδρας με το πέρασμα προς τον βορρά και η Πύλη Αμμοχώστου. Όλα εδώ είναι δωρεάν και αρκετά κοντά για να πάτε με τα πόδια."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Μισή μέρα",
+            "Με τα πόδια"
+          ]
+        },
+        "machairas": {
+          "k": "Μοναστήρι. Περίπου 40 χλμ. νοτιοδυτικά της Λευκωσίας",
+          "p": [
+            "Ένα από τα τρία βασιλικά μοναστήρια της Κύπρου, σε πευκοδάσος, με την εικόνα της Παναγίας Μαχαιριώτισσας στο καθολικό. Καλύψτε ώμους και γόνατα και μιλάτε σιγά."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Κλειστό την Τετάρτη",
+            "Χωρίς φωτογραφίες μέσα"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Μονοπάτι. Από το μοναστήρι κάτω στον Λαζανιά",
+          "p": [
+            "Ένα κομμάτι 3 χλμ. του Ε4 μέσα στο δάσος, περίπου μία ώρα. Ξεκινά 500 μ. από το μοναστήρι."
+          ],
+          "chips": [
+            "3 χλμ.",
+            "Περίπου 1 ώρα",
+            "Δύσκολο"
+          ]
+        },
+        "lazanias": {
+          "k": "Χωριό. Στο δάσος του Μαχαιρά",
+          "p": [
+            "Κεραμοσκεπή σπίτια με ξύλινα μπαλκόνια, μια εκκλησία του 1855 με ξυλόγλυπτα και ένας Σταυρός της Ιερουσαλήμ χαραγμένος σε έναν βράχο στον τοίχο ενός σπιτιού."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Υψόμετρο περίπου 900 μ."
+          ]
+        },
+        "fikardou": {
+          "k": "Χωριό και μνημείο. Κοντά στον Μαχαιρά",
+          "p": [
+            "Ανακαινισμένα σπίτια του 18ου αιώνα που ανήκουν στο Τμήμα Αρχαιοτήτων, με δύο σπίτια-μουσεία. Η αναστήλωση πήρε βραβείο Europa Nostra το 1987."
+          ],
+          "chips": [
+            "Δωρεάν βόλτα",
+            "Ώρες μουσείων ανεπιβεβαίωτες"
+          ]
+        },
+        "kionia": {
+          "k": "Μονοπάτι. Στο δάσος του Μαχαιρά",
+          "p": [
+            "Μια μεγάλη κατηφορική διαδρομή από τα Κιόνια προς τον Προφήτη Ηλία. Μόνο για έμπειρους πεζοπόρους."
+          ],
+          "chips": [
+            "7 χλμ.",
+            "Περίπου 2,5 ώρες",
+            "Δύσκολο"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ερείπια. Νοτιοανατολικά της Λευκωσίας, κοντά στην Ποτάμια",
+          "p": [
+            "Ένα άδειο χωριό με τη μισοτελειωμένη γοτθική εκκλησία του Αγίου Μάμα και τη σπηλιά ενός ερημίτη με τοιχογραφίες. Για το φως, ελάτε νωρίς ή την τελευταία ώρα πριν από τη δύση."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Πάντα ανοιχτό",
+            "Χωρίς παροχές"
+          ]
+        },
+        "analiontas": {
+          "k": "Χωριό. Περίπου 20 χλμ. νότια της Λευκωσίας",
+          "p": [
+            "Ελαιώνες, χωράφια και ευκάλυπτοι κατά μήκος των ρεμάτων, με τη Μονή του Αρχαγγέλου Μιχαήλ σε έναν λόφο εκεί κοντά."
+          ],
+          "chips": [
+            "Δωρεάν",
+            "Καλύτερα την άνοιξη"
+          ]
+        },
+        "seline": {
+          "k": "Μπαρ σε ταράτσα. Στην πλατεία Ελευθερίας",
+          "p": [
+            "Μπαρ και εστιατόριο στον πέμπτο όροφο για καλοκαιρινά βράδια, με πιάτα σούσι για να μοιραστείτε και ανοιχτό ως αργά."
+          ],
+          "chips": [
+            "Μάιος ως Οκτώβριος",
+            "Από τις 19:00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Πώς θα κινηθείτε",
+          "ul": [
+            "Η παλιά πόλη είναι μικρή και φαίνεται καλύτερα με τα πόδια. Η οδός Λήδρας και το σημείο διέλευσης του Λήδρα Πάλας είναι ανοιχτά μόνο για πεζούς.",
+            "Ο Μαχαιράς, ο Λαζανιάς και η Φικάρδου είναι κοντά μεταξύ τους, περίπου 40 χλμ. από την πόλη· η Φικάρδου είναι λιγότερο από 15 λεπτά με το αυτοκίνητο από το μοναστήρι. Με αυτοκίνητο τα βλέπετε εύκολα σε μία μέρα.",
+            "Για τον Άγιο Σωζόμενο, πηγαίνετε προς την Ποτάμια και ακολουθήστε τις πινακίδες. Η άσφαλτος τελειώνει στο χωριό, και τα σοκάκια μέσα είναι χαλίκι.",
+            "Τα αυτοκίνητα που νοικιάζετε στην Κυπριακή Δημοκρατία συχνά δεν είναι ασφαλισμένα για τον βορρά, και χωρίς τα σωστά χαρτιά ασφάλισης δεν θα σας αφήσουν να περάσετε από σημείο διέλευσης με αυτοκίνητο. Ρωτήστε πρώτα την εταιρεία ενοικίασης."
+          ]
+        },
+        {
+          "h": "Εισιτήρια και κανόνες",
+          "ul": [
+            "Σχεδόν όλα σε αυτόν τον οδηγό είναι δωρεάν: η παλιά πόλη, η Πύλη Αμμοχώστου, η Μονή Μαχαιρά, τα χωριά και ο Άγιος Σωζόμενος. Δεν μπορέσαμε να επιβεβαιώσουμε τις ώρες ή τα εισιτήρια των σπιτιών-μουσείων στη Φικάρδου.",
+            "Για να περάσετε από την οδό Λήδρας, πάρτε μαζί διαβατήριο ή ταυτότητα. Στο σημείο ελέγχου οι υπάλληλοι μπορούν να σας πάρουν προϊόντα και να σας βάλουν πρόστιμο, γι' αυτό ελέγξτε τι επιτρέπεται να φέρετε πίσω.",
+            "Μη βγάζετε φωτογραφίες κοντά σε στρατιωτικά κτίρια, και μην πετάτε drone πάνω από τη νεκρή ζώνη ή από στρατιωτικές περιοχές.",
+            "Στον Μαχαιρά δεν επιτρέπονται φωτογραφίες ή βίντεο μέσα, το μοναστήρι είναι κλειστό την Τετάρτη, και οι ώρες μπορεί να αλλάξουν, γι' αυτό τηλεφωνήστε πριν από μια μεγάλη διαδρομή."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Τι να κάνετε στη Λευκωσία με παιδιά;",
+          "a": "Περπατήστε στην παλιά πόλη και στα τείχη της, δείτε την Πύλη Αμμοχώστου και ανεβείτε με το αυτοκίνητο ως τη Φικάρδου, όπου δύο σπίτια-μουσεία δείχνουν τη ζωή στο χωριό. Η Λευκωσία δεν έχει παραλία και τα δασικά της μονοπάτια είναι δύσκολα, γι' αυτό για μικρά παιδιά ταιριάζει καλύτερα ως ημερήσια εκδρομή από την ακτή."
+        },
+        {
+          "q": "Τι να κάνετε στη Λευκωσία τον χειμώνα;",
+          "a": "Η παλιά πόλη, η Πύλη Αμμοχώστου τις καθημερινές και η Μονή Μαχαιρά μένουν ανοιχτές. Η Φικάρδου έχει χριστουγεννιάτικη αγορά, και τον Φεβρουάριο και τον Μάρτιο τα χωράφια γύρω από τον Άγιο Σωζόμενο είναι πράσινα. Τα μπαρ στις ταράτσες κλείνουν ως την άνοιξη."
+        },
+        {
+          "q": "Τι μπορώ να κάνω δωρεάν στη Λευκωσία;",
+          "a": "Σχεδόν ό,τι υπάρχει σε αυτόν τον οδηγό: την παλιά πόλη, την Πύλη Αμμοχώστου, τη Μονή Μαχαιρά, τα χωριά Λαζανιάς, Φικάρδου και Αναλιόντας, και τα ερείπια του Αγίου Σωζόμενου."
+        },
+        {
+          "q": "Μπορώ να περάσω με τα πόδια στο βόρειο μέρος της Λευκωσίας;",
+          "a": "Ναι. Το σημείο διέλευσης στην άκρη της οδού Λήδρας είναι για πεζούς και είναι ανοιχτό από το 2008. Πάρτε μαζί διαβατήριο ή ταυτότητα και δείξτε το και στις δύο πλευρές."
+        },
+        {
+          "q": "Μπορώ να περάσω στον βορρά με νοικιασμένο αυτοκίνητο;",
+          "a": "Μόνο με ασφάλιση που καλύπτει τον βορρά, και πολλά αυτοκίνητα που νοικιάζονται στην Κυπριακή Δημοκρατία δεν την έχουν. Χωρίς τα σωστά χαρτιά δεν θα σας αφήσουν να περάσετε από σημείο διέλευσης."
+        }
+      ]
+    },
+    "ru": {
+      "crumb": "Чем заняться в Никосии",
+      "h1": "Чем заняться в Никосии: старый город в стенах, лесной монастырь и тихие деревни",
+      "seoTitle": "Что посмотреть в Никосии: старый город, Махерас, деревни",
+      "desc": "Чем заняться в Никосии: старый город в венецианских стенах, переход на север, монастырь Махерас, Фикарду и пустая деревня с готической церковью.",
+      "kicker": "Старый город в стенах, Зелёная линия и лес Махерас",
+      "lead": "Никосия — столица Кипра, в глубине острова, вдали от моря. Её старый город стоит внутри круглых венецианских стен, а торговая улица внутри них ведёт к переходу на север. Большинство приезжих проводят день, гуляя по старому городу, а потом едут в сосновый лес Махерас, к монастырю и двум каменным деревням, или к руинам пустой деревни к юго-востоку от города.",
+      "facts": [
+        {
+          "k": "Бесплатно",
+          "v": "Старый город, Фамагустские ворота, монастырь Махерас, деревни и Агиос Созоменос"
+        },
+        {
+          "k": "Без машины",
+          "v": "Старый город, пешком"
+        },
+        {
+          "k": "На машине",
+          "v": "Махерас, Фикарду и Лазаниас, около 40 км; Агиос Созоменос, около получаса"
+        },
+        {
+          "k": "Чтобы перейти на север",
+          "v": "Паспорт или ID-карта; улица Ледра только для пешеходов"
+        },
+        {
+          "k": "С детьми",
+          "v": "Для маленьких детей подходит меньше, чем побережье: пляжа нет"
+        },
+        {
+          "k": "Сейчас закрыто",
+          "v": "Seline Rooftop, до нового сезона в 2027 году; монастырь Махерас каждую среду"
+        }
+      ],
+      "body": [
+        {
+          "h": "Старый город в стенах",
+          "dl": [
+            {
+              "t": "Венецианские стены. Круг длиной 5 км",
+              "d": "Венецианцы начали строить стены в 1567 году. Они тянутся примерно на 5 км вокруг старого города, в них 11 бастионов. Ров под ними теперь занят парками и парковками, поэтому лучше всего стены видно снаружи, по пути в старый город."
+            },
+            {
+              "t": "Лаики Гитония. Старые дома у стен",
+              "d": "Квартал отреставрированных старых домов с ремесленными лавками и тавернами. С него легко начать. Поднимите глаза над дверями старых домов: на многих в камне вырезан год постройки."
+            },
+            {
+              "t": "Улица Ледра. Магазины и переход",
+              "d": "В конце главной торговой улицы старого города — переход на север острова, открытый с 2008 года. Вы проходите его с документами и идёте дальше, в северную половину старого города."
+            },
+            {
+              "t": "Фамагустские ворота. Самые большие ворота",
+              "d": "Самые большие из венецианских ворот теперь стали культурным центром. Вход бесплатный, но открыто только по будням."
+            }
+          ]
+        },
+        {
+          "h": "Махерас: монастырь и две деревни в лесу",
+          "dl": [
+            {
+              "t": "Монастырь Махерас. Монахи с XII века",
+              "d": "Примерно в 40 км к юго-западу от города дорога поднимается через сосновый лес к каменным стенам и деревянным балконам над долиной. Монастырь вырос вокруг иконы Богоматери, которая пережила два пожара, в 1530 и 1892 годах. Вход бесплатный; по средам закрыто, а фотографировать внутри нельзя. Статуя и маленький музей напоминают о Григорисе Афксентиу, лидере ЭОКА, который погиб неподалёку в 1957 году."
+            },
+            {
+              "t": "Тропа к Лазаниасу. 3 км вниз",
+              "d": "Участок тропы E4 начинается в 500 м от монастыря и примерно за час спускается к Лазаниасу. Лесной департамент считает его сложным. Лазаниас — маленькая деревня на высоте около 900 м, с мощёными переулками, резными дверями, церковью 1855 года с резьбой по дереву и музеем народного искусства."
+            },
+            {
+              "t": "Фикарду. Деревня-памятник",
+              "d": "Ещё через два километра — Фикарду, почти пустая деревня, которая принадлежит Департаменту древностей. Её дома XVIII века отреставрировали вместе с деревянной отделкой, и два из них стали домами-музеями сельской жизни. Есть кофейня и таверна в восстановленном доме."
+            },
+            {
+              "t": "Киония. Долгая прогулка для опытных",
+              "d": "Тропа «Киония – Профитис Илиас» — спуск длиной 7 км через лес Махерас, около двух с половиной часов, считается сложной."
+            }
+          ]
+        },
+        {
+          "h": "К югу и востоку от города",
+          "dl": [
+            {
+              "t": "Агиос Созоменос. Арки под открытым небом",
+              "d": "В получасе от Никосии, среди полей у Потамии, стоят готические арки Агиос Мамаса, церкви, которую так и не достроили. В деревне никто не живёт с боёв февраля 1964 года. Выше по холму, примерно в 300 м, пещера отшельника Святого Созомена со старыми росписями."
+            },
+            {
+              "t": "Перед поездкой. Ни ограды, ни кафе",
+              "d": "Вход бесплатный и открыто всегда, но нет ни воды, ни туалета. Стены непрочные, поэтому в дома не заходите. Буферная зона ООН начинается примерно в 1,7 км к востоку и северо-востоку: возвращайтесь той же дорогой и разворачивайтесь у любого военного знака или знака ООН."
+            },
+            {
+              "t": "Аналионтас. Оливковая деревня",
+              "d": "Примерно в 20 км к югу от города, на высоте около 380 м, эта сельская деревня — в основном оливковые рощи и поля, а через неё течёт река. Платных достопримечательностей нет; это остановка для прогулки. Раскопки древнего Тамасоса в Политико примерно в 5 км."
+            }
+          ]
+        },
+        {
+          "h": "Вечер",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Пять этажей над площадью",
+              "d": "Бар и ресторан под открытым небом над площадью Элефтерия, с блюдами японского фьюжна, своими коктейлями и ночным видом на город. Это летнее место: сезон 2026 года длился с мая по октябрь, и бар обещает вернуться в 2027 году."
+            },
+            {
+              "t": "Amyth Kouzina. Ужин в старом особняке",
+              "d": "Amyth of Nicosia — маленький отель в отреставрированном особняке 1920-х годов внутри стен, с расписными потолками и двором с оливами. Его ресторан открыт для всех, и так можно увидеть дом. Часы работы в разных источниках отличаются, поэтому позвоните перед визитом."
+            }
+          ]
+        },
+        {
+          "h": "С детьми",
+          "dl": [
+            {
+              "t": "Честно. Это город, а не курорт",
+              "d": "Никосия в глубине острова, поэтому здесь нет ни пляжа, ни аквапарка, а достопримечательности — в основном церкви, стены и руины. Маленьким детям больше подойдёт побережье."
+            },
+            {
+              "t": "Что подходит. Старый город пешком",
+              "d": "Переулки старого города хороши для неспешной прогулки, а посмотреть можно на стены, парки во рву и ворота. Фамагустские ворота бесплатны и стоят недалеко от края старого города."
+            },
+            {
+              "t": "Что подходит. Фикарду и лес",
+              "d": "В Фикарду два дома-музея показывают инструменты и мебель деревенской жизни, а сама деревня такая маленькая, что её легко обойти с детьми."
+            },
+            {
+              "t": "Что не подходит. Сложные тропы и непрочные стены",
+              "d": "Обе лесные тропы в этом гиде считаются сложными, так что маленьким детям они не подходят. В Агиос Созоменосе стены непрочные, а на месте ничего нет, поэтому держите детей рядом и не пускайте в дома."
+            }
+          ]
+        },
+        {
+          "h": "Зимой",
+          "dl": [
+            {
+              "t": "Открыто. Старый город и монастырь",
+              "d": "Старый город, Фамагустские ворота по будням и монастырь Махерас зимой открыты. Монастырь открывается в субботу и воскресенье с 6:30, в остальные дни, кроме среды, с 9:30, и работает до 18:00 в каждый день, когда открыт."
+            },
+            {
+              "t": "Закрыто. Бары на крышах",
+              "d": "Seline Rooftop закрыт до нового сезона, который в 2026 году начался в мае."
+            },
+            {
+              "t": "Сейчас лучше. Зелёные поля",
+              "d": "Февраль и март — лучшие месяцы для Агиос Созоменоса, когда поля вокруг арок зелёные, а Аналионтас зеленее всего весной. После сильного дождя ручей у Агиос Созоменоса может затопить дорогу."
+            },
+            {
+              "t": "Тропы. Открыты, но холоднее",
+              "d": "Тропы «Махерас – Лазаниас» и «Лазаниас – Фикарду» не входят в список зимних закрытий Лесного департамента от 17 декабря 2026 года. Зимой в Фикарду проходит рождественский рынок; проверьте даты перед поездкой."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Все места этого гида",
+      "itemsP": "У каждого здесь есть страница или карточка с картой и фото.",
+      "items": {
+        "old-town": {
+          "k": "История в центре Никосии",
+          "p": [
+            "Старый город внутри венецианских стен 1567 года: Лаики Гитония, улица Ледра с переходом на север и Фамагустские ворота. Всё здесь бесплатно и рядом, можно обойти пешком."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Полдня",
+            "Пешком"
+          ]
+        },
+        "machairas": {
+          "k": "Монастырь примерно в 40 км к юго-западу от Никосии",
+          "p": [
+            "Один из трёх царских монастырей Кипра, в сосновом лесу, с иконой Панагии Махериотиссы в главном храме. Прикройте плечи и колени и говорите тихо."
+          ],
+          "chips": [
+            "Бесплатно",
+            "В среду закрыто",
+            "Внутри без фото"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Тропа от монастыря вниз к Лазаниасу",
+          "p": [
+            "Участок E4 длиной 3 км через лес, около часа. Начинается в 500 м от монастыря."
+          ],
+          "chips": [
+            "3 км",
+            "Около 1 часа",
+            "Сложная"
+          ]
+        },
+        "lazanias": {
+          "k": "Деревня в лесу Махерас",
+          "p": [
+            "Дома под черепицей с деревянными балконами, церковь 1855 года с резьбой по дереву и Иерусалимский крест, высеченный на камне в стене одного из домов."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Высота около 900 м"
+          ]
+        },
+        "fikardou": {
+          "k": "Деревня-памятник рядом с Махерасом",
+          "p": [
+            "Отреставрированные дома XVIII века, которые принадлежат Департаменту древностей, и два дома-музея. Реставрация получила премию Europa Nostra в 1987 году."
+          ],
+          "chips": [
+            "Гулять бесплатно",
+            "Часы музеев не подтверждены"
+          ]
+        },
+        "kionia": {
+          "k": "Тропа в лесу Махерас",
+          "p": [
+            "Долгая прогулка вниз от Кионии в сторону Профитис Илиаса. Только для опытных ходоков."
+          ],
+          "chips": [
+            "7 км",
+            "Около 2,5 часа",
+            "Сложная"
+          ]
+        },
+        "sozomenos": {
+          "k": "Руины к юго-востоку от Никосии, у Потамии",
+          "p": [
+            "Пустая деревня с недостроенной готической церковью Агиос Мамас и пещерой отшельника с росписями. Ради света приезжайте рано утром или в последний час перед закатом."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Открыто всегда",
+            "Без удобств"
+          ]
+        },
+        "analiontas": {
+          "k": "Деревня примерно в 20 км к югу от Никосии",
+          "p": [
+            "Оливковые рощи, поля и эвкалипты вдоль ручьёв, а на холме неподалёку монастырь Архангела Михаила."
+          ],
+          "chips": [
+            "Бесплатно",
+            "Лучше всего весной"
+          ]
+        },
+        "seline": {
+          "k": "Бар на крыше на площади Элефтерия",
+          "p": [
+            "Бар и ресторан на пятом этаже для летних вечеров, с суши-сетами на компанию и работой допоздна."
+          ],
+          "chips": [
+            "С мая по октябрь",
+            "С 19:00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Как передвигаться",
+          "ul": [
+            "Старый город маленький, и смотреть его лучше пешком. Улица Ледра и пункт Ledra Palace открыты только для пешеходов.",
+            "Махерас, Лазаниас и Фикарду рядом друг с другом, примерно в 40 км от города; от монастыря до Фикарду меньше 15 минут на машине. На машине их проще всего объехать за один день.",
+            "К Агиос Созоменосу езжайте на Потамию и следуйте указателям. Асфальт кончается у деревни, а переулки внутри засыпаны гравием.",
+            "Машины, взятые напрокат в Республике, часто не застрахованы для севера, и без нужных страховых документов вас не пропустят через пункт перехода на машине. Сначала спросите прокатную компанию."
+          ]
+        },
+        {
+          "h": "Билеты и правила",
+          "ul": [
+            "Почти всё в этом гиде бесплатно: старый город, Фамагустские ворота, монастырь Махерас, деревни и Агиос Созоменос. Часы работы и билеты домов-музеев в Фикарду мы подтвердить не смогли.",
+            "Для перехода на улице Ледра возьмите паспорт или ID-карту. На пункте у вас могут изъять товары и выписать штраф, поэтому проверьте, что можно провозить обратно.",
+            "Не фотографируйте рядом с военными объектами и не запускайте дрон над буферной зоной и военными зонами.",
+            "В Махерасе внутри нельзя снимать фото и видео, по средам монастырь закрыт, а часы работы могут меняться, поэтому позвоните перед долгой дорогой."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Чем заняться в Никосии с детьми?",
+          "a": "Погуляйте по старому городу и вдоль стен, посмотрите Фамагустские ворота и съездите в Фикарду, где два дома-музея показывают деревенскую жизнь. В Никосии нет пляжа, а лесные тропы сложные, поэтому с маленькими детьми сюда лучше приехать на день с побережья."
+        },
+        {
+          "q": "Чем заняться в Никосии зимой?",
+          "a": "Старый город, Фамагустские ворота по будням и монастырь Махерас открыты. В Фикарду проходит рождественский рынок, а в феврале и марте поля вокруг Агиос Созоменоса зелёные. Бары на крышах закрыты до весны."
+        },
+        {
+          "q": "Что можно делать в Никосии бесплатно?",
+          "a": "Почти всё в этом гиде: старый город, Фамагустские ворота, монастырь Махерас, деревни Лазаниас, Фикарду и Аналионтас и руины Агиос Созоменоса."
+        },
+        {
+          "q": "Можно ли пешком перейти на север Никосии?",
+          "a": "Да. Переход в конце улицы Ледра пешеходный и открыт с 2008 года. Возьмите паспорт или ID-карту и покажите их на обеих сторонах."
+        },
+        {
+          "q": "Можно ли переехать на север на прокатной машине?",
+          "a": "Только со страховкой, которая покрывает север, а у многих машин, взятых напрокат в Республике, её нет. Без нужных документов вас не пропустят через пункт перехода."
+        }
+      ]
+    },
+    "he": {
+      "crumb": "מה לעשות בניקוסיה",
+      "h1": "מה לעשות בניקוסיה: העיר העתיקה בין החומות, מנזר ביער וכפרים שקטים",
+      "seoTitle": "מה לעשות בניקוסיה: העיר העתיקה, מכיירס והכפרים",
+      "desc": "מה לעשות בניקוסיה: העיר העתיקה בתוך החומות הוונציאניות, המעבר ברגל לצפון, מנזר מכיירס, פיקרדו וכפר גותי נטוש.",
+      "kicker": "העיר העתיקה בין החומות, הקו הירוק ויער מכיירס",
+      "lead": "ניקוסיה היא בירת קפריסין, בפנים האי והרחק מהים. העיר העתיקה שלה שוכנת בתוך חומות ונציאניות עגולות, ורחוב של חנויות בתוכן מוביל למעבר לצפון. רוב המבקרים מקדישים יום להליכה בעיר העתיקה, ואחר כך נוסעים ליער האורנים של מכיירס, עם המנזר ושני כפרי אבן, או לחורבות של כפר נטוש דרום־מזרחית לעיר.",
+      "facts": [
+        {
+          "k": "בחינם",
+          "v": "העיר העתיקה, שער פמגוסטה, מנזר מכיירס, הכפרים ואגיוס סוזומנוס"
+        },
+        {
+          "k": "בלי רכב",
+          "v": "העיר העתיקה, ברגל"
+        },
+        {
+          "k": "עם רכב",
+          "v": "מכיירס, פיקרדו ולזניאס, כ־40 ק״מ; אגיוס סוזומנוס, כחצי שעה"
+        },
+        {
+          "k": "כדי לעבור לצפון",
+          "v": "דרכון או תעודת זהות; רחוב לדרה מיועד להולכי רגל בלבד"
+        },
+        {
+          "k": "עם ילדים",
+          "v": "פחות מתאים לילדים קטנים מהחוף: אין חוף ים"
+        },
+        {
+          "k": "סגור עכשיו",
+          "v": "Seline Rooftop, עד העונה החדשה ב־2027; מנזר מכיירס בכל יום רביעי"
+        }
+      ],
+      "body": [
+        {
+          "h": "העיר העתיקה בתוך החומות",
+          "dl": [
+            {
+              "t": "החומות הוונציאניות. מעגל של 5 ק״מ",
+              "d": "הוונציאנים התחילו לבנות את החומות ב־1567. הן מקיפות את העיר העתיקה לאורך כ־5 ק״מ, ויש בהן 11 מעוזים. בחפיר שמתחתן יש היום פארקים וחניונים, ולכן את החומות רואים הכי טוב מבחוץ, בדרך פנימה."
+            },
+            {
+              "t": "לאיקי גיטוניה. בתים ישנים ליד החומות",
+              "d": "רובע של בתים ישנים ששוחזרו, עם חנויות מלאכת יד וטברנות. קל להתחיל ממנו. הסתכלו למעלה, מעל הדלתות של הבתים הישנים: על רבים מהם חרוטה באבן שנת הבנייה."
+            },
+            {
+              "t": "רחוב לדרה. חנויות והמעבר",
+              "d": "בסוף רחוב הקניות הראשי של העיר העתיקה יש מעבר לצפון האי, שפתוח מאז 2008. עוברים בו ברגל עם המסמכים וממשיכים אל החצי הצפוני של העיר העתיקה."
+            },
+            {
+              "t": "שער פמגוסטה. השער הגדול ביותר",
+              "d": "הגדול מבין השערים הוונציאניים הוא היום מרכז תרבות. הכניסה בחינם, אבל הוא פתוח רק בימי חול."
+            }
+          ]
+        },
+        {
+          "h": "מכיירס: מנזר ושני כפרים ביער",
+          "dl": [
+            {
+              "t": "מנזר מכיירס. נזירים מאז המאה ה־12",
+              "d": "כ־40 ק״מ דרום־מערבית לעיר, הכביש מטפס דרך יער אורנים אל קירות אבן ומרפסות עץ מעל עמק. המנזר צמח סביב איקונה של הבתולה מריה ששרדה שתי שריפות, ב־1530 וב־1892. הכניסה בחינם; המנזר סגור בימי רביעי, ובפנים אסור לצלם. פסל ומוזיאון קטן מנציחים את גריגוריס אפקסנטיו, ממנהיגי ה־EOKA, שנהרג בקרבת מקום ב־1957."
+            },
+            {
+              "t": "השביל ללזניאס. 3 ק״מ בירידה",
+              "d": "קטע של E4 מתחיל 500 מטר מהמנזר ויורד ללזניאס בתוך כשעה. מחלקת היערות מדרגת אותו כקשה. לזניאס הוא כפר קטן בגובה של כ־900 מטר, עם סמטאות מרוצפות, דלתות מגולפות, כנסייה עם גילופי עץ מ־1855 ומוזיאון לאמנות עממית."
+            },
+            {
+              "t": "פיקרדו. כפר שהוא אתר מורשת",
+              "d": "עוד שני קילומטרים הלאה נמצא פיקרדו, כפר כמעט ריק ששייך למחלקת העתיקות. הבתים שלו מהמאה ה־18 שוחזרו יחד עם עבודות העץ שלהם, ושניים מהם הם בתים־מוזיאונים של חיי הכפר. יש בו בית קפה וטברנה בבית משוחזר."
+            },
+            {
+              "t": "קיוניה. הליכה ארוכה למנוסים",
+              "d": "השביל קיוניה – פרופיטיס איליאס הוא ירידה של 7 ק״מ דרך יער מכיירס, כשעתיים וחצי, ומדורג כקשה."
+            }
+          ]
+        },
+        {
+          "h": "דרומית ומזרחית לעיר",
+          "dl": [
+            {
+              "t": "אגיוס סוזומנוס. קשתות פתוחות לשמיים",
+              "d": "חצי שעה מניקוסיה, בין השדות ליד פוטמיה, עומדות הקשתות הגותיות של אגיוס מאמאס, כנסייה שמעולם לא הושלמה. איש לא גר בכפר מאז הקרבות של פברואר 1964. במעלה הגבעה, כ־300 מטר משם, נמצאת המערה של הנזיר סוזומנוס הקדוש, עם ציורי קיר עתיקים."
+            },
+            {
+              "t": "לפני שנוסעים. בלי גדר, בלי בית קפה",
+              "d": "הכניסה בחינם והמקום פתוח תמיד, אבל אין בו מים ואין שירותים. הקירות רופפים, אז אל תיכנסו לבתים. אזור החיץ של האו״ם מתחיל כ־1.7 ק״מ ממזרח ומצפון־מזרח: חזרו בדרך שבה הגעתם, והסתובבו בכל שלט צבאי או שלט של האו״ם."
+            },
+            {
+              "t": "אנליונטאס. כפר זיתים",
+              "d": "כ־20 ק״מ דרומית לעיר, בגובה של כ־380 מטר, שוכן הכפר החקלאי הזה. רובו מטעי זיתים ושדות, ונהר עובר דרכו. אין בו אתרים בתשלום; זו עצירה להליכה. החפירות של תמסוס העתיקה בפוליטיקו נמצאות כ־5 ק״מ משם."
+            }
+          ]
+        },
+        {
+          "h": "בערב",
+          "dl": [
+            {
+              "t": "Seline Rooftop. חמש קומות מעל הכיכר",
+              "d": "בר ומסעדה תחת כיפת השמיים מעל כיכר אלפתריה, עם מנות פיוז'ן יפניות, קוקטיילים משלו ונוף לילי על העיר. זה מקום של קיץ: עונת 2026 נמשכה ממאי עד אוקטובר, והבר אומר שיחזור ב־2027."
+            },
+            {
+              "t": "Amyth Kouzina. ארוחת ערב באחוזה ישנה",
+              "d": "Amyth of Nicosia הוא מלון קטן באחוזה משוחזרת משנות ה־20 של המאה ה־20 בתוך החומות, עם תקרות מצוירות וחצר עם עצי זית. המסעדה שלו פתוחה לכולם, וכך אפשר לראות את הבית. השעות שונות ממקור למקור, אז התקשרו לפני שאתם יוצאים."
+            }
+          ]
+        },
+        {
+          "h": "עם ילדים",
+          "dl": [
+            {
+              "t": "בכנות. עיר, לא אתר נופש",
+              "d": "ניקוסיה נמצאת בפנים האי, אז אין בה חוף ואין פארק מים, ורוב האתרים הם כנסיות, חומות וחורבות. לילדים קטנים החוף מתאים יותר."
+            },
+            {
+              "t": "מה עובד. העיר העתיקה ברגל",
+              "d": "הסמטאות של העיר העתיקה טובות להליכה איטית, ויש מה לראות: החומות, הפארקים בחפיר והשערים. הכניסה לשער פמגוסטה בחינם, והוא קרוב לקצה העיר העתיקה."
+            },
+            {
+              "t": "מה עובד. פיקרדו והיער",
+              "d": "בפיקרדו שני הבתים־המוזיאונים מראים את הכלים והרהיטים של חיי הכפר, והכפר קטן מספיק כדי להסתובב בו עם ילדים."
+            },
+            {
+              "t": "מה לא. שבילים קשים וקירות רופפים",
+              "d": "שני שבילי היער במדריך הזה מדורגים כקשים, ולכן הם לא מתאימים לילדים קטנים. באגיוס סוזומנוס הקירות רופפים ואין במקום כלום, אז השאירו את הילדים קרוב אליכם ומחוץ לבתים."
+            }
+          ]
+        },
+        {
+          "h": "בחורף",
+          "dl": [
+            {
+              "t": "פתוח. העיר העתיקה והמנזר",
+              "d": "העיר העתיקה, שער פמגוסטה בימי חול ומנזר מכיירס נשארים פתוחים בחורף. המנזר נפתח בשבת וביום ראשון מ־6:30, ובשאר הימים חוץ מרביעי מ־9:30, ופתוח עד 18:00 בכל יום שבו הוא פועל."
+            },
+            {
+              "t": "סגור. הגגות",
+              "d": "Seline Rooftop סגור עד העונה החדשה, שב־2026 התחילה במאי."
+            },
+            {
+              "t": "דווקא אז. שדות ירוקים",
+              "d": "פברואר ומרץ הם החודשים הטובים ביותר לאגיוס סוזומנוס, כשהשדות סביב הקשתות ירוקים, ואנליונטאס הכי ירוק באביב. אחרי גשם חזק הנחל שליד אגיוס סוזומנוס יכול להציף את הדרך."
+            },
+            {
+              "t": "שבילים. פתוחים, אבל קר יותר",
+              "d": "השבילים מכיירס – לזניאס ולזניאס – פיקרדו לא נמצאים ברשימת סגירות החורף של מחלקת היערות מ־17 בדצמבר 2026. בפיקרדו יש שוק חג המולד בחורף; בדקו את התאריכים לפני שאתם יוצאים."
+            }
+          ]
+        }
+      ],
+      "itemsH": "כל המקומות במדריך הזה",
+      "itemsP": "לכל מקום יש כאן עמוד או כרטיס עם המפה והתמונות.",
+      "items": {
+        "old-town": {
+          "k": "היסטוריה. מרכז ניקוסיה",
+          "p": [
+            "העיר העתיקה בתוך החומות הוונציאניות מ־1567: לאיקי גיטוניה, רחוב לדרה עם המעבר לצפון, ושער פמגוסטה. הכול כאן בחינם וקרוב מספיק כדי ללכת ברגל."
+          ],
+          "chips": [
+            "בחינם",
+            "חצי יום",
+            "ברגל"
+          ]
+        },
+        "machairas": {
+          "k": "מנזר. כ־40 ק״מ דרום־מערבית לניקוסיה",
+          "p": [
+            "אחד משלושת המנזרים המלכותיים של קפריסין, ביער אורנים, עם האיקונה של פנאגיה מכיירוטיסה בכנסייה הראשית. כסו כתפיים וברכיים, ודברו בשקט."
+          ],
+          "chips": [
+            "בחינם",
+            "סגור ברביעי",
+            "אסור לצלם בפנים"
+          ]
+        },
+        "machairas-trail": {
+          "k": "שביל. מהמנזר למטה ללזניאס",
+          "p": [
+            "קטע של 3 ק״מ של E4 דרך היער, כשעה. הוא מתחיל 500 מטר מהמנזר."
+          ],
+          "chips": [
+            "3 ק״מ",
+            "כשעה",
+            "קשה"
+          ]
+        },
+        "lazanias": {
+          "k": "כפר. ביער מכיירס",
+          "p": [
+            "בתים עם גגות רעפים ומרפסות עץ, כנסייה מ־1855 עם גילופי עץ, וצלב ירושלים שחרוט בסלע בקיר של בית."
+          ],
+          "chips": [
+            "בחינם",
+            "בגובה של כ־900 מטר"
+          ]
+        },
+        "fikardou": {
+          "k": "כפר ואתר מורשת. ליד מכיירס",
+          "p": [
+            "בתים משוחזרים מהמאה ה־18 בבעלות מחלקת העתיקות, עם שני בתים־מוזיאונים. השחזור זכה בפרס Europa Nostra ב־1987."
+          ],
+          "chips": [
+            "הטיול בחינם",
+            "שעות המוזיאונים לא אומתו"
+          ]
+        },
+        "kionia": {
+          "k": "שביל. ביער מכיירס",
+          "p": [
+            "הליכה ארוכה בירידה מקיוניה לכיוון פרופיטיס איליאס. רק למטיילים מנוסים."
+          ],
+          "chips": [
+            "7 ק״מ",
+            "כשעתיים וחצי",
+            "קשה"
+          ]
+        },
+        "sozomenos": {
+          "k": "חורבות. דרום־מזרחית לניקוסיה, ליד פוטמיה",
+          "p": [
+            "כפר נטוש עם כנסיית אגיוס מאמאס הגותית שלא הושלמה, ומערת נזיר עם ציורי קיר. בגלל האור, בואו מוקדם או בשעה האחרונה לפני השקיעה."
+          ],
+          "chips": [
+            "בחינם",
+            "פתוח תמיד",
+            "אין שירותים במקום"
+          ]
+        },
+        "analiontas": {
+          "k": "כפר. כ־20 ק״מ דרומית לניקוסיה",
+          "p": [
+            "מטעי זיתים, שדות ואקליפטוסים לאורך הנחלים, ומנזר ארכנגלוס מיכאיל על גבעה קרובה."
+          ],
+          "chips": [
+            "בחינם",
+            "הכי יפה באביב"
+          ]
+        },
+        "seline": {
+          "k": "בר גג. בכיכר אלפתריה",
+          "p": [
+            "בר ומסעדה בקומה החמישית לערבי קיץ, עם מנות סושי לחלוקה ופתוח עד מאוחר."
+          ],
+          "chips": [
+            "מאי עד אוקטובר",
+            "מ־19:00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "איך מתניידים",
+          "ul": [
+            "העיר העתיקה קטנה, והכי טוב לראות אותה ברגל. רחוב לדרה ומעבר לדרה פאלאס פתוחים להולכי רגל בלבד.",
+            "מכיירס, לזניאס ופיקרדו קרובים זה לזה, כ־40 ק״מ מהעיר; פיקרדו נמצא פחות מ־15 דקות נסיעה מהמנזר. ברכב קל לראות את שלושתם ביום אחד.",
+            "לאגיוס סוזומנוס סעו לכיוון פוטמיה ועקבו אחרי השלטים. האספלט נגמר בכפר, והסמטאות בתוכו הן דרכי חצץ.",
+            "רכבים ששוכרים ברפובליקה לרוב לא מבוטחים בצפון, ולא יתנו לכם לעבור במעבר ברכב בלי מסמכי ביטוח מתאימים. שאלו קודם את חברת ההשכרה."
+          ]
+        },
+        {
+          "h": "כרטיסים וכללים",
+          "ul": [
+            "כמעט הכול במדריך הזה בחינם: העיר העתיקה, שער פמגוסטה, מנזר מכיירס, הכפרים ואגיוס סוזומנוס. לא הצלחנו לאמת את השעות או את הכרטיסים של הבתים־המוזיאונים בפיקרדו.",
+            "כדי לעבור ברחוב לדרה, קחו דרכון או תעודת זהות. במחסום הפקידים יכולים להחרים סחורה ולתת קנס, אז בדקו מה מותר להביא בחזרה.",
+            "אל תצלמו ליד מבנים צבאיים, ואל תטיסו רחפן מעל אזור החיץ או מעל שטחים צבאיים.",
+            "במכיירס אסור לצלם תמונות וסרטונים בפנים, המנזר סגור בימי רביעי, והשעות יכולות להשתנות, אז התקשרו לפני נסיעה ארוכה."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "מה לעשות בניקוסיה עם ילדים?",
+          "a": "ללכת בעיר העתיקה ולאורך החומות, לראות את שער פמגוסטה ולנסוע לפיקרדו, שבו שני בתים־מוזיאונים מראים את חיי הכפר. בניקוסיה אין חוף ושבילי היער שלה קשים, אז לילדים קטנים היא מתאימה בעיקר כטיול יום מהחוף."
+        },
+        {
+          "q": "מה לעשות בניקוסיה בחורף?",
+          "a": "העיר העתיקה, שער פמגוסטה בימי חול ומנזר מכיירס נשארים פתוחים. בפיקרדו יש שוק חג המולד, ובפברואר ובמרץ השדות סביב אגיוס סוזומנוס ירוקים. ברי הגג סגורים עד האביב."
+        },
+        {
+          "q": "מה אפשר לעשות בניקוסיה בחינם?",
+          "a": "כמעט הכול במדריך הזה: העיר העתיקה, שער פמגוסטה, מנזר מכיירס, הכפרים לזניאס, פיקרדו ואנליונטאס, והחורבות של אגיוס סוזומנוס."
+        },
+        {
+          "q": "אפשר לעבור ברגל לצפון ניקוסיה?",
+          "a": "כן. המעבר בסוף רחוב לדרה מיועד להולכי רגל ופתוח מאז 2008. קחו דרכון או תעודת זהות, והציגו אותם בשני הצדדים."
+        },
+        {
+          "q": "אפשר לעבור לצפון ברכב שכור?",
+          "a": "רק עם ביטוח שמכסה את הצפון, ולרכבים רבים ששוכרים ברפובליקה אין ביטוח כזה. בלי המסמכים המתאימים לא יתנו לכם לעבור במעבר."
+        }
+      ]
+    },
+    "pl": {
+      "crumb": "Co robić w Nikozji",
+      "h1": "Co robić w Nikozji: stare miasto w murach, leśny klasztor i ciche wioski",
+      "seoTitle": "Co zobaczyć w Nikozji: stare miasto, Machairas, wioski",
+      "desc": "Co robić w Nikozji: stare miasto w murach weneckich, przejście pieszo na północ, klasztor Machairas, Fikardou i opuszczona gotycka wioska.",
+      "kicker": "Stare miasto w murach, Zielona Linia i las Machairas",
+      "lead": "Nikozja jest stolicą Cypru i leży w głębi wyspy, z dala od morza. Stare miasto otaczają okrągłe mury weneckie, a ulica sklepów w ich obrębie prowadzi do przejścia na północ. Większość odwiedzających spędza dzień na spacerze po starym mieście, a potem jedzie do sosnowego lasu Machairas, z klasztorem i dwiema kamiennymi wioskami, albo do ruin opuszczonej wioski na południowy wschód od miasta.",
+      "facts": [
+        {
+          "k": "Za darmo",
+          "v": "Stare miasto, Brama Famagusty, klasztor Machairas, wioski i Agios Sozomenos"
+        },
+        {
+          "k": "Bez samochodu",
+          "v": "Stare miasto, pieszo"
+        },
+        {
+          "k": "Samochodem",
+          "v": "Machairas, Fikardou i Lazanias, około 40 km; Agios Sozomenos, około pół godziny"
+        },
+        {
+          "k": "Przejście na północ",
+          "v": "Paszport albo dowód osobisty; ulica Ledra jest tylko dla pieszych"
+        },
+        {
+          "k": "Z dziećmi",
+          "v": "Mniej dla małych dzieci niż wybrzeże: nie ma plaży"
+        },
+        {
+          "k": "Teraz zamknięte",
+          "v": "Seline Rooftop, do nowego sezonu w 2027 roku; klasztor Machairas w każdą środę"
+        }
+      ],
+      "body": [
+        {
+          "h": "Stare miasto w murach",
+          "dl": [
+            {
+              "t": "Mury weneckie. Krąg długości 5 km",
+              "d": "Wenecjanie zaczęli budować mury w 1567 roku. Ciągną się przez około 5 km wokół starego miasta i mają 11 bastionów. Fosa pod nimi to dziś parki i parkingi, więc mury najlepiej widać z zewnątrz, w drodze do centrum."
+            },
+            {
+              "t": "Laiki Geitonia. Stare domy przy murach",
+              "d": "Dzielnica odnowionych starych domów ze sklepami z rękodziełem i tawernami. Łatwo od niej zacząć. Spójrz nad drzwi starych domów: na wielu wyryto w kamieniu rok budowy."
+            },
+            {
+              "t": "Ulica Ledra. Sklepy i przejście",
+              "d": "Na końcu głównej ulicy handlowej starego miasta jest przejście na północ wyspy, otwarte od 2008 roku. Przechodzisz przez nie z dokumentami i idziesz dalej do północnej połowy starego miasta."
+            },
+            {
+              "t": "Brama Famagusty. Największa z bram",
+              "d": "Największa z bram weneckich jest dziś centrum kultury. Wstęp jest bezpłatny, ale brama jest otwarta tylko w dni powszednie."
+            }
+          ]
+        },
+        {
+          "h": "Machairas: klasztor i dwie wioski w lesie",
+          "dl": [
+            {
+              "t": "Klasztor Machairas. Mnisi od XII wieku",
+              "d": "Około 40 km na południowy zachód od miasta droga wspina się przez sosnowy las do kamiennych murów i drewnianych balkonów nad doliną. Klasztor wyrósł wokół ikony Matki Bożej, która przetrwała dwa pożary, w 1530 i 1892 roku. Wstęp jest bezpłatny; w środy klasztor jest zamknięty, a w środku nie wolno robić zdjęć. Pomnik i małe muzeum upamiętniają Grigorisa Afxentiou, dowódcę EOKA, który zginął w pobliżu w 1957 roku."
+            },
+            {
+              "t": "Szlak do Lazanias. 3 km w dół",
+              "d": "Odcinek E4 zaczyna się 500 m od klasztoru i schodzi do Lazanias w około godzinę. Departament Leśnictwa ocenia go jako trudny. Lazanias to mała wioska na wysokości około 900 m, z brukowanymi uliczkami, rzeźbionymi drzwiami, kościołem z 1855 roku z rzeźbami w drewnie i muzeum sztuki ludowej."
+            },
+            {
+              "t": "Fikardou. Wioska, która jest zabytkiem",
+              "d": "Dwa kilometry dalej leży Fikardou, prawie bezludna wioska, która należy do Departamentu Starożytności. Jej domy z XVIII wieku odnowiono razem z drewnianymi elementami, a w dwóch z nich są muzea wiejskiego życia. Jest kawiarnia i tawerna w odnowionym domu."
+            },
+            {
+              "t": "Kionia. Długa trasa dla doświadczonych",
+              "d": "Szlak Kionia – Profitis Ilias to 7 km zejścia przez las Machairas, około dwóch i pół godziny, oceniony jako trudny."
+            }
+          ]
+        },
+        {
+          "h": "Na południe i wschód od miasta",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Łuki pod gołym niebem",
+              "d": "Pół godziny od Nikozji, wśród pól koło Potamii, stoją gotyckie łuki Agios Mamas, kościoła, którego nigdy nie ukończono. Od walk w lutym 1964 roku nikt w tej wiosce nie mieszka. Na zboczu, około 300 m dalej, jest grota pustelnika świętego Sozomena ze starymi malowidłami ściennymi."
+            },
+            {
+              "t": "Zanim pojedziesz. Bez ogrodzenia i bez kawiarni",
+              "d": "Wstęp jest bezpłatny i miejsce jest zawsze otwarte, ale nie ma tu wody ani toalety. Mury się kruszą, więc nie wchodź do domów. Strefa buforowa ONZ zaczyna się około 1,7 km na wschód i północny wschód: wracaj tą samą drogą i zawróć przy każdym znaku wojskowym albo ONZ."
+            },
+            {
+              "t": "Analiontas. Wioska oliwek",
+              "d": "Około 20 km na południe od miasta, na wysokości około 380 m, leży rolnicza wioska, w której są głównie gaje oliwne i pola, a przez środek płynie rzeka. Nie ma tu atrakcji z biletami; to przystanek na spacer. Wykopaliska starożytnego Tamassos w Politiko są około 5 km dalej."
+            }
+          ]
+        },
+        {
+          "h": "Wieczorem",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Pięć pięter nad placem",
+              "d": "Bar i restauracja pod gołym niebem nad placem Eleftheria, z daniami japońskiej kuchni fusion, własnymi koktajlami i nocnym widokiem na miasto. To miejsce na lato: sezon 2026 trwał od maja do października, a bar zapowiada, że wróci w 2027 roku."
+            },
+            {
+              "t": "Amyth Kouzina. Kolacja w starej rezydencji",
+              "d": "Amyth of Nicosia to mały hotel w odnowionej rezydencji z lat 20. XX wieku w obrębie murów, z malowanymi sufitami i dziedzińcem z drzewami oliwnymi. Jego restauracja jest otwarta dla wszystkich i to sposób, żeby zobaczyć ten dom. Źródła podają różne godziny, więc zadzwoń przed wizytą."
+            }
+          ]
+        },
+        {
+          "h": "Z dziećmi",
+          "dl": [
+            {
+              "t": "Szczerze mówiąc. To miasto, nie kurort",
+              "d": "Nikozja leży w głębi wyspy, więc nie ma tu plaży ani parku wodnego, a atrakcje to głównie kościoły, mury i ruiny. Dla małych dzieci lepsze jest wybrzeże."
+            },
+            {
+              "t": "Co się sprawdza. Stare miasto pieszo",
+              "d": "Uliczki starego miasta nadają się na spokojny spacer, a po drodze są mury, parki w fosie i bramy. Brama Famagusty jest bezpłatna i leży blisko skraju starego miasta."
+            },
+            {
+              "t": "Co się sprawdza. Fikardou i las",
+              "d": "W Fikardou dwa domy-muzea pokazują narzędzia i meble z wiejskiego życia, a wioska jest na tyle mała, że można ją obejść z dziećmi."
+            },
+            {
+              "t": "Co się nie sprawdza. Trudne szlaki i kruszące się mury",
+              "d": "Oba leśne szlaki z tego przewodnika są oceniane jako trudne, więc nie są dla małych dzieci. W Agios Sozomenos mury się kruszą, a na miejscu nic nie ma, więc trzymaj dzieci blisko i z dala od domów."
+            }
+          ]
+        },
+        {
+          "h": "Zimą",
+          "dl": [
+            {
+              "t": "Otwarte. Stare miasto i klasztor",
+              "d": "Stare miasto, Brama Famagusty w dni powszednie i klasztor Machairas są zimą otwarte. Klasztor otwiera się w soboty i niedziele o 6:30, a w pozostałe dni oprócz środy o 9:30, i w każdy dzień, w który jest otwarty, działa do 18:00."
+            },
+            {
+              "t": "Zamknięte. Bary na dachach",
+              "d": "Seline Rooftop jest zamknięty do nowego sezonu, który w 2026 roku zaczął się w maju."
+            },
+            {
+              "t": "Wtedy lepiej. Zielone pola",
+              "d": "Luty i marzec to najlepsze miesiące na Agios Sozomenos, kiedy pola wokół łuków są zielone, a Analiontas jest najbardziej zielone wiosną. Po ulewnym deszczu strumień koło Agios Sozomenos może zalać drogę."
+            },
+            {
+              "t": "Szlaki. Otwarte, ale chłodniej",
+              "d": "Szlaków Machairas – Lazanias i Lazanias – Fikardou nie ma na liście zimowych zamknięć Departamentu Leśnictwa z 17 grudnia 2026 roku. Zimą w Fikardou jest jarmark bożonarodzeniowy; przed wyjazdem sprawdź daty."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Wszystkie miejsca z tego przewodnika",
+      "itemsP": "Każde ma u nas stronę albo kartę z mapą i zdjęciami.",
+      "items": {
+        "old-town": {
+          "k": "Historia. Centrum Nikozji",
+          "p": [
+            "Stare miasto w obrębie murów weneckich z 1567 roku: Laiki Geitonia, ulica Ledra z przejściem na północ i Brama Famagusty. Wszystko jest tu bezpłatne i na tyle blisko, że można chodzić pieszo."
+          ],
+          "chips": [
+            "Za darmo",
+            "Pół dnia",
+            "Pieszo"
+          ]
+        },
+        "machairas": {
+          "k": "Klasztor. Około 40 km na południowy zachód od Nikozji",
+          "p": [
+            "Jeden z trzech królewskich klasztorów Cypru, w sosnowym lesie, z ikoną Panagii Machairiotissy w głównym kościele. Zakryj ramiona i kolana i mów cicho."
+          ],
+          "chips": [
+            "Za darmo",
+            "W środy zamknięty",
+            "Bez zdjęć w środku"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Szlak. Od klasztoru w dół do Lazanias",
+          "p": [
+            "Odcinek E4 długości 3 km przez las, około godziny. Zaczyna się 500 m od klasztoru."
+          ],
+          "chips": [
+            "3 km",
+            "Około godziny",
+            "Trudny"
+          ]
+        },
+        "lazanias": {
+          "k": "Wioska. W lesie Machairas",
+          "p": [
+            "Domy kryte dachówką, z drewnianymi balkonami, kościół z 1855 roku z rzeźbami w drewnie i krzyż jerozolimski wykuty w skale w ścianie domu."
+          ],
+          "chips": [
+            "Za darmo",
+            "Około 900 m n.p.m."
+          ]
+        },
+        "fikardou": {
+          "k": "Wioska i zabytek. Koło Machairas",
+          "p": [
+            "Odnowione domy z XVIII wieku, należące do Departamentu Starożytności, z dwoma domami-muzeami. Renowacja dostała w 1987 roku nagrodę Europa Nostra."
+          ],
+          "chips": [
+            "Spacer za darmo",
+            "Godziny muzeów niepotwierdzone"
+          ]
+        },
+        "kionia": {
+          "k": "Szlak. W lesie Machairas",
+          "p": [
+            "Długa trasa w dół z Kionii w stronę Profitis Ilias. Tylko dla doświadczonych piechurów."
+          ],
+          "chips": [
+            "7 km",
+            "Około 2,5 godziny",
+            "Trudny"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ruiny. Na południowy wschód od Nikozji, koło Potamii",
+          "p": [
+            "Opuszczona wioska z nieukończonym gotyckim kościołem Agios Mamas i grotą pustelnika z malowidłami ściennymi. Dla światła przyjedź wcześnie rano albo w ostatniej godzinie przed zachodem słońca."
+          ],
+          "chips": [
+            "Za darmo",
+            "Zawsze otwarte",
+            "Bez infrastruktury"
+          ]
+        },
+        "analiontas": {
+          "k": "Wioska. Około 20 km na południe od Nikozji",
+          "p": [
+            "Gaje oliwne, pola i eukaliptusy wzdłuż strumieni, a na pobliskim wzgórzu klasztor Archangelos Michael."
+          ],
+          "chips": [
+            "Za darmo",
+            "Najładniej wiosną"
+          ]
+        },
+        "seline": {
+          "k": "Bar na dachu. Przy placu Eleftheria",
+          "p": [
+            "Bar i restauracja na piątym piętrze na letnie wieczory, z sushi do dzielenia się i otwarciem do późna."
+          ],
+          "chips": [
+            "Od maja do października",
+            "Od 19:00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Jak się poruszać",
+          "ul": [
+            "Stare miasto jest małe i najlepiej zwiedzać je pieszo. Ulica Ledra i przejście Ledra Palace są otwarte tylko dla pieszych.",
+            "Machairas, Lazanias i Fikardou leżą blisko siebie, około 40 km od miasta; z klasztoru do Fikardou jest samochodem niecałe 15 minut. Samochodem najłatwiej zobaczyć je w jeden dzień.",
+            "Do Agios Sozomenos jedź w stronę Potamii i kieruj się znakami. Asfalt kończy się przy wiosce, a uliczki w środku są żwirowe.",
+            "Samochody wynajęte w Republice często nie mają ubezpieczenia na północ, a bez właściwych dokumentów ubezpieczeniowych nie przepuszczą Cię samochodem przez przejście. Najpierw zapytaj wypożyczalnię."
+          ]
+        },
+        {
+          "h": "Bilety i zasady",
+          "ul": [
+            "Prawie wszystko w tym przewodniku jest bezpłatne: stare miasto, Brama Famagusty, klasztor Machairas, wioski i Agios Sozomenos. Nie udało nam się potwierdzić godzin ani biletów domów-muzeów w Fikardou.",
+            "Na przejście przy ulicy Ledra weź paszport albo dowód osobisty. Na punkcie kontrolnym urzędnicy mogą zabrać towary i nałożyć karę, więc sprawdź, co wolno przywieźć z powrotem.",
+            "Nie rób zdjęć w pobliżu budynków wojskowych i nie puszczaj drona nad strefą buforową ani terenami wojskowymi.",
+            "W klasztorze Machairas nie wolno robić zdjęć ani filmów w środku, w środy jest zamknięty, a godziny mogą się zmieniać, więc zadzwoń przed długą drogą."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Co robić w Nikozji z dziećmi?",
+          "a": "Przejdź się po starym mieście i wzdłuż murów, zobacz Bramę Famagusty i pojedź do Fikardou, gdzie dwa domy-muzea pokazują wiejskie życie. Nikozja nie ma plaży, a jej leśne szlaki są trudne, więc z małymi dziećmi najlepiej sprawdza się jako jednodniowa wycieczka z wybrzeża."
+        },
+        {
+          "q": "Co robić w Nikozji zimą?",
+          "a": "Stare miasto, Brama Famagusty w dni powszednie i klasztor Machairas są otwarte. W Fikardou jest jarmark bożonarodzeniowy, a w lutym i marcu pola wokół Agios Sozomenos są zielone. Bary na dachach są zamknięte do wiosny."
+        },
+        {
+          "q": "Co można robić w Nikozji za darmo?",
+          "a": "Prawie wszystko z tego przewodnika: stare miasto, Brama Famagusty, klasztor Machairas, wioski Lazanias, Fikardou i Analiontas oraz ruiny Agios Sozomenos."
+        },
+        {
+          "q": "Czy można przejść pieszo na północ Nikozji?",
+          "a": "Tak. Przejście na końcu ulicy Ledra jest dla pieszych i jest otwarte od 2008 roku. Weź paszport albo dowód osobisty i pokaż go po obu stronach."
+        },
+        {
+          "q": "Czy można przejechać wynajętym samochodem na północ?",
+          "a": "Tylko z ubezpieczeniem, które obejmuje północ, a wiele samochodów wynajętych w Republice go nie ma. Bez właściwych dokumentów nie przepuszczą Cię przez przejście."
+        }
+      ]
+    },
+    "de": {
+      "crumb": "Nikosia: Sehenswürdigkeiten und Aktivitäten",
+      "h1": "Was man in Nikosia unternehmen kann: die Altstadt in den Mauern, ein Waldkloster und stille Dörfer",
+      "seoTitle": "Nikosia: Sehenswürdigkeiten, Altstadt, Machairas, Dörfer",
+      "desc": "Was man in Nikosia unternehmen kann: die Altstadt in den venezianischen Mauern, der Weg in den Norden, Kloster Machairas, Fikardou, ein leeres gotisches Dorf.",
+      "kicker": "Die Altstadt in den Mauern, die Grüne Linie und der Wald von Machairas",
+      "lead": "Nikosia ist die Hauptstadt Zyperns, im Landesinneren und weit weg vom Meer. Ihre Altstadt liegt in einem Ring venezianischer Mauern, und eine Einkaufsstraße darin führt zu einem Übergang in den Norden. Die meisten Besucher gehen einen Tag lang durch die Altstadt und fahren dann in den Kiefernwald von Machairas mit seinem Kloster und zwei Dörfern aus Stein oder zu den Ruinen eines verlassenen Dorfs südöstlich der Stadt.",
+      "facts": [
+        {
+          "k": "Kostenlos",
+          "v": "Die Altstadt, das Famagusta-Tor, das Kloster Machairas, die Dörfer und Agios Sozomenos"
+        },
+        {
+          "k": "Ohne Auto",
+          "v": "Die Altstadt, zu Fuß"
+        },
+        {
+          "k": "Mit Auto",
+          "v": "Machairas, Fikardou und Lazanias, etwa 40 km; Agios Sozomenos, etwa eine halbe Stunde"
+        },
+        {
+          "k": "Für den Übergang in den Norden",
+          "v": "Ein Reisepass oder Personalausweis; die Ledra-Straße ist nur für Fußgänger"
+        },
+        {
+          "k": "Mit Kindern",
+          "v": "Weniger für kleine Kinder gemacht als die Küste: kein Strand"
+        },
+        {
+          "k": "Zurzeit geschlossen",
+          "v": "Seline Rooftop bis zur neuen Saison 2027; das Kloster Machairas jeden Mittwoch"
+        }
+      ],
+      "body": [
+        {
+          "h": "Die Altstadt innerhalb der Mauern",
+          "dl": [
+            {
+              "t": "Die venezianischen Mauern. Ein Ring von 5 km",
+              "d": "Die Venezianer begannen 1567 mit den Mauern. Sie laufen etwa 5 km um die Altstadt und haben 11 Bastionen. Im Graben darunter liegen heute Parks und Parkplätze, am besten sieht man die Mauern also von außen, auf dem Weg hinein."
+            },
+            {
+              "t": "Laiki Geitonia. Alte Häuser an den Mauern",
+              "d": "Ein Viertel mit restaurierten alten Häusern, Handwerksläden und Tavernen. Hier lässt es sich gut anfangen. Über den Türen der alten Häuser nach oben schauen: In viele ist das Baujahr in den Stein gemeißelt."
+            },
+            {
+              "t": "Die Ledra-Straße. Läden und der Übergang",
+              "d": "Am Ende der wichtigsten Einkaufsstraße der Altstadt liegt ein Übergang in den Norden der Insel, offen seit 2008. Man geht mit seinen Papieren hindurch und weiter in die nördliche Hälfte der Altstadt."
+            },
+            {
+              "t": "Das Famagusta-Tor. Das größte Tor",
+              "d": "Das größte der venezianischen Tore ist heute ein Kulturzentrum. Der Eintritt ist frei, geöffnet ist aber nur werktags."
+            }
+          ]
+        },
+        {
+          "h": "Machairas: ein Kloster und zwei Dörfer im Wald",
+          "dl": [
+            {
+              "t": "Das Kloster Machairas. Mönche seit dem 12. Jahrhundert",
+              "d": "Etwa 40 km südwestlich der Stadt steigt die Straße durch Kiefernwald zu Steinmauern und Holzbalkonen über einem Tal. Das Kloster entstand um eine Ikone der Jungfrau Maria, die zwei Brände überstand, 1530 und 1892. Der Eintritt ist frei; mittwochs ist es geschlossen, und drinnen darf man nicht fotografieren. Eine Statue und ein kleines Museum erinnern an Grigoris Afxentiou, einen Anführer der EOKA, der 1957 in der Nähe starb."
+            },
+            {
+              "t": "Der Weg nach Lazanias. 3 km hinunter",
+              "d": "Ein Abschnitt des E4 beginnt 500 m vom Kloster und führt in etwa einer Stunde hinunter nach Lazanias. Die Forstbehörde stuft ihn als schwer ein. Lazanias ist ein kleines Dorf auf etwa 900 m, mit gepflasterten Gassen, geschnitzten Türen, einer Kirche von 1855 mit Holzschnitzereien und einem Volkskunstmuseum."
+            },
+            {
+              "t": "Fikardou. Ein Dorf als Denkmal",
+              "d": "Zwei Kilometer weiter liegt Fikardou, fast leer und im Besitz der Antikenverwaltung. Seine Häuser aus dem 18. Jahrhundert wurden mit ihrem Holzwerk restauriert, und zwei davon sind Hausmuseen zum Leben auf dem Land. In einem restaurierten Haus gibt es ein Kaffeehaus und eine Taverne."
+            },
+            {
+              "t": "Kionia. Eine lange Wanderung für Geübte",
+              "d": "Der Pfad Kionia – Profitis Ilias ist ein Abstieg von 7 km durch den Wald von Machairas, etwa zweieinhalb Stunden, als schwer eingestuft."
+            }
+          ]
+        },
+        {
+          "h": "Südlich und östlich der Stadt",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Bögen unter freiem Himmel",
+              "d": "Eine halbe Stunde von Nikosia, zwischen Feldern bei Potamia, stehen die gotischen Bögen von Agios Mamas, einer Kirche, die nie fertig wurde. Seit den Kämpfen im Februar 1964 lebt niemand mehr im Dorf. Etwa 300 m den Hügel hinauf liegt die Höhle des Einsiedlers, des heiligen Sozomenos, mit alten Wandmalereien."
+            },
+            {
+              "t": "Vor dem Besuch. Kein Zaun, kein Café",
+              "d": "Der Ort ist kostenlos und immer zugänglich, aber es gibt weder Wasser noch Toilette. Die Mauern sind locker, also nicht in die Häuser gehen. Die UN-Pufferzone beginnt etwa 1,7 km östlich und nordöstlich: Auf der Straße bleiben, auf der man gekommen ist, und bei jedem Schild des Militärs oder der UN umkehren."
+            },
+            {
+              "t": "Analiontas. Ein Olivendorf",
+              "d": "Etwa 20 km südlich der Stadt, auf rund 380 m, besteht dieses Bauerndorf vor allem aus Olivenhainen und Feldern, und ein Fluss fließt hindurch. Sehenswürdigkeiten mit Eintritt gibt es nicht; es ist ein Halt für einen Spaziergang. Die Ausgrabungen des antiken Tamassos bei Politiko liegen etwa 5 km entfernt."
+            }
+          ]
+        },
+        {
+          "h": "Der Abend",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Fünf Stockwerke über dem Platz",
+              "d": "Eine Bar mit Restaurant unter freiem Himmel über dem Eleftheria-Platz, mit japanischen Fusion-Gerichten, eigenen Cocktails und abends Blick über die Stadt. Sie ist ein Ort für den Sommer: Die Saison 2026 lief von Mai bis Oktober, und die Bar sagt, dass sie 2027 wiederkommt."
+            },
+            {
+              "t": "Amyth Kouzina. Abendessen in einer alten Villa",
+              "d": "Amyth of Nicosia ist ein kleines Hotel in einer restaurierten Villa aus den 1920er-Jahren innerhalb der Mauern, mit bemalten Decken und einem Hof mit Olivenbäumen. Sein Restaurant steht allen offen, und so kann man das Haus sehen. Die Quellen nennen unterschiedliche Öffnungszeiten, also vorher anrufen."
+            }
+          ]
+        },
+        {
+          "h": "Mit Kindern",
+          "dl": [
+            {
+              "t": "Ehrlich gesagt. Eine Stadt, kein Ferienort",
+              "d": "Nikosia liegt im Landesinneren, es gibt also weder Strand noch Wasserpark, und die Sehenswürdigkeiten sind vor allem Kirchen, Mauern und Ruinen. Für kleine Kinder passt die Küste besser."
+            },
+            {
+              "t": "Was passt. Die Altstadt zu Fuß",
+              "d": "Die Gassen der Altstadt eignen sich für einen langsamen Spaziergang, mit den Mauern, den Parks im Graben und den Toren zum Ansehen. Das Famagusta-Tor ist kostenlos und liegt nah am Rand der Altstadt."
+            },
+            {
+              "t": "Was passt. Fikardou und der Wald",
+              "d": "In Fikardou zeigen die beiden Hausmuseen die Geräte und Möbel des Dorflebens, und das Dorf ist klein genug, um es mit Kindern zu umrunden."
+            },
+            {
+              "t": "Was nicht passt. Schwere Wege und lockere Mauern",
+              "d": "Beide Waldwege in diesem Ratgeber sind als schwer eingestuft, also nichts für kleine Kinder. In Agios Sozomenos sind die Mauern locker, und vor Ort gibt es nichts, Kinder also nah bei sich und aus den Häusern heraushalten."
+            }
+          ]
+        },
+        {
+          "h": "Im Winter",
+          "dl": [
+            {
+              "t": "Geöffnet. Die Altstadt und das Kloster",
+              "d": "Die Altstadt, das Famagusta-Tor werktags und das Kloster Machairas bleiben im Winter geöffnet. Das Kloster öffnet samstags und sonntags ab 6:30 Uhr und an den anderen Tagen außer mittwochs ab 9:30 Uhr, an jedem Öffnungstag bis 18:00 Uhr."
+            },
+            {
+              "t": "Geschlossen. Die Dachterrassen",
+              "d": "Seline Rooftop ist bis zur neuen Saison geschlossen, die 2026 im Mai begann."
+            },
+            {
+              "t": "Dann besser. Grüne Felder",
+              "d": "Februar und März sind die besten Monate für Agios Sozomenos, wenn die Felder um die Bögen grün sind, und Analiontas ist im Frühjahr am grünsten. Nach starkem Regen kann der Bach bei Agios Sozomenos die Straße überfluten."
+            },
+            {
+              "t": "Wanderwege. Offen, aber kälter",
+              "d": "Die Wege Machairas – Lazanias und Lazanias – Fikardou stehen nicht auf der Liste der Wintersperrungen der Forstbehörde vom 17. Dezember 2026. Fikardou hat im Winter einen Weihnachtsmarkt; vor dem Besuch die Termine nachsehen."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Alle Orte in diesem Ratgeber",
+      "itemsP": "Zu jedem gibt es hier eine Seite oder eine Karte mit Lageplan und Fotos.",
+      "items": {
+        "old-town": {
+          "k": "Geschichte. Das Zentrum von Nikosia",
+          "p": [
+            "Die Altstadt innerhalb der venezianischen Mauern von 1567: Laiki Geitonia, die Ledra-Straße mit ihrem Übergang in den Norden und das Famagusta-Tor. Hier ist alles kostenlos und nah genug, um zu Fuß zu gehen."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Ein halber Tag",
+            "Zu Fuß"
+          ]
+        },
+        "machairas": {
+          "k": "Kloster. Etwa 40 km südwestlich von Nikosia",
+          "p": [
+            "Eines der drei königlichen Klöster Zyperns, in einem Kiefernwald, mit der Ikone der Panagia Machairiotissa in der Hauptkirche. Schultern und Knie bedecken und leise sprechen."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Mittwochs geschlossen",
+            "Drinnen keine Fotos"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Wanderweg. Vom Kloster hinunter nach Lazanias",
+          "p": [
+            "Ein Abschnitt des E4 von 3 km durch den Wald, etwa eine Stunde. Er beginnt 500 m vom Kloster."
+          ],
+          "chips": [
+            "3 km",
+            "Etwa 1 Stunde",
+            "Schwer"
+          ]
+        },
+        "lazanias": {
+          "k": "Dorf. Im Wald von Machairas",
+          "p": [
+            "Häuser mit Ziegeldächern und Holzbalkonen, eine Kirche von 1855 mit Holzschnitzereien und ein Jerusalemkreuz, das in einen Fels in einer Hauswand gehauen ist."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Auf etwa 900 m"
+          ]
+        },
+        "fikardou": {
+          "k": "Dorf und Denkmal. Bei Machairas",
+          "p": [
+            "Restaurierte Häuser aus dem 18. Jahrhundert im Besitz der Antikenverwaltung, mit zwei Hausmuseen. Die Restaurierung bekam 1987 einen Europa-Nostra-Preis."
+          ],
+          "chips": [
+            "Rundgang kostenlos",
+            "Museumszeiten nicht bestätigt"
+          ]
+        },
+        "kionia": {
+          "k": "Wanderweg. Im Wald von Machairas",
+          "p": [
+            "Eine lange Wanderung bergab von Kionia Richtung Profitis Ilias. Nur für Geübte."
+          ],
+          "chips": [
+            "7 km",
+            "Etwa 2,5 Stunden",
+            "Schwer"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ruinen. Südöstlich von Nikosia, bei Potamia",
+          "p": [
+            "Ein verlassenes Dorf mit der unvollendeten gotischen Kirche Agios Mamas und einer Einsiedlerhöhle mit Wandmalereien. Wegen des Lichts früh kommen oder in der letzten Stunde vor Sonnenuntergang."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Immer zugänglich",
+            "Keine Einrichtungen"
+          ]
+        },
+        "analiontas": {
+          "k": "Dorf. Etwa 20 km südlich von Nikosia",
+          "p": [
+            "Olivenhaine, Felder und Eukalyptus an den Bächen, mit dem Kloster Archangelos Michael auf einem Hügel in der Nähe."
+          ],
+          "chips": [
+            "Kostenlos",
+            "Am schönsten im Frühjahr"
+          ]
+        },
+        "seline": {
+          "k": "Dachbar. Am Eleftheria-Platz",
+          "p": [
+            "Eine Bar mit Restaurant im fünften Stock für Sommerabende, mit Sushi-Platten zum Teilen und bis spät geöffnet."
+          ],
+          "chips": [
+            "Mai bis Oktober",
+            "Ab 19:00 Uhr"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Unterwegs",
+          "ul": [
+            "Die Altstadt ist klein und am besten zu Fuß zu sehen. Die Ledra-Straße und der Übergang Ledra Palace sind nur für Fußgänger offen.",
+            "Machairas, Lazanias und Fikardou liegen nah beieinander, etwa 40 km von der Stadt; nach Fikardou sind es vom Kloster mit dem Auto weniger als 15 Minuten. Mit dem Auto sieht man sie leicht an einem Tag.",
+            "Nach Agios Sozomenos Richtung Potamia fahren und den Schildern folgen. Der Asphalt endet am Dorf, und die Gassen darin sind aus Schotter.",
+            "Autos, die in der Republik gemietet werden, sind für den Norden oft nicht versichert, und ohne die richtigen Versicherungspapiere lässt man niemanden mit dem Auto über einen Übergang. Vorher beim Vermieter fragen."
+          ]
+        },
+        {
+          "h": "Tickets und Regeln",
+          "ul": [
+            "Fast alles in diesem Ratgeber ist kostenlos: die Altstadt, das Famagusta-Tor, das Kloster Machairas, die Dörfer und Agios Sozomenos. Die Öffnungszeiten und Tickets der Hausmuseen in Fikardou konnten wir nicht bestätigen.",
+            "Für den Übergang in der Ledra-Straße einen Reisepass oder Personalausweis mitnehmen. Beamte können am Kontrollpunkt Waren abnehmen und Strafen verhängen, also nachsehen, was man zurückbringen darf.",
+            "In der Nähe militärischer Gebäude nicht fotografieren und keine Drohne über der Pufferzone oder über Militärgelände fliegen lassen.",
+            "In Machairas sind drinnen keine Fotos und Videos erlaubt, mittwochs ist das Kloster geschlossen, und die Zeiten können sich ändern, also vor einer langen Fahrt anrufen."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Was kann man in Nikosia mit Kindern unternehmen?",
+          "a": "Durch die Altstadt und an ihren Mauern entlang gehen, das Famagusta-Tor ansehen und hinauf nach Fikardou fahren, wo zwei Hausmuseen das Dorfleben zeigen. Nikosia hat keinen Strand, und seine Waldwege sind schwer, für kleine Kinder passt es also am besten als Tagesausflug von der Küste."
+        },
+        {
+          "q": "Was kann man in Nikosia im Winter unternehmen?",
+          "a": "Die Altstadt, das Famagusta-Tor werktags und das Kloster Machairas bleiben geöffnet. Fikardou hat einen Weihnachtsmarkt, und im Februar und März sind die Felder um Agios Sozomenos grün. Die Dachbars sind bis zum Frühjahr geschlossen."
+        },
+        {
+          "q": "Was kann man in Nikosia kostenlos machen?",
+          "a": "Fast alles in diesem Ratgeber: die Altstadt, das Famagusta-Tor, das Kloster Machairas, die Dörfer Lazanias, Fikardou und Analiontas und die Ruinen von Agios Sozomenos."
+        },
+        {
+          "q": "Kann man in Nikosia zu Fuß in den Norden gehen?",
+          "a": "Ja. Der Übergang am Ende der Ledra-Straße ist für Fußgänger und seit 2008 offen. Einen Reisepass oder Personalausweis mitnehmen und auf beiden Seiten vorzeigen."
+        },
+        {
+          "q": "Kann man mit einem Mietwagen in den Norden fahren?",
+          "a": "Nur mit einer Versicherung, die den Norden abdeckt, und viele in der Republik gemietete Autos haben sie nicht. Ohne die richtigen Papiere lässt man niemanden über einen Übergang."
+        }
+      ]
+    },
+    "sv": {
+      "crumb": "Saker att göra i Nicosia",
+      "h1": "Saker att göra i Nicosia: gamla stan innanför murarna, ett kloster i skogen och tysta byar",
+      "seoTitle": "Saker att göra i Nicosia: gamla stan, Machairas, byar",
+      "desc": "Saker att göra i Nicosia: gamla stan innanför de venetianska murarna, promenaden till norra sidan, Machairasklostret, Fikardou och en övergiven gotisk by.",
+      "kicker": "Gamla stan innanför murarna, Gröna linjen och Machairasskogen",
+      "lead": "Nicosia är Cyperns huvudstad och ligger inne i landet, långt från havet. Gamla stan ligger innanför runda venetianska murar, och en affärsgata där inne leder till en övergång till norra delen. De flesta besökare ägnar en dag åt att gå runt i gamla stan och kör sedan ut till tallskogen vid Machairas, med klostret och två stenbyar, eller till ruinerna av en övergiven by sydost om staden.",
+      "facts": [
+        {
+          "k": "Gratis",
+          "v": "Gamla stan, Famagustaporten, Machairasklostret, byarna och Agios Sozomenos"
+        },
+        {
+          "k": "Utan bil",
+          "v": "Gamla stan, till fots"
+        },
+        {
+          "k": "Med bil",
+          "v": "Machairas, Fikardou och Lazanias, cirka 40 km; Agios Sozomenos, ungefär en halvtimme"
+        },
+        {
+          "k": "För att gå över till norra delen",
+          "v": "Pass eller id-kort; Ledragatan är bara för gående"
+        },
+        {
+          "k": "Med barn",
+          "v": "Mindre anpassat för små barn än kusten: ingen strand"
+        },
+        {
+          "k": "Stängt just nu",
+          "v": "Seline Rooftop, tills den nya säsongen 2027; Machairasklostret varje onsdag"
+        }
+      ],
+      "body": [
+        {
+          "h": "Gamla stan innanför murarna",
+          "dl": [
+            {
+              "t": "De venetianska murarna. En ring på 5 km",
+              "d": "Venetianerna började bygga murarna 1567. De går runt gamla stan på ungefär 5 km och har 11 bastioner. Vallgraven nedanför är i dag parker och parkeringar, så murarna ser du bäst utifrån, på väg in."
+            },
+            {
+              "t": "Laiki Geitonia. Gamla hus vid murarna",
+              "d": "Ett kvarter med gamla hus som rustats upp, med hantverksbutiker och tavernor. Det är ett enkelt ställe att börja på. Titta upp ovanför dörrarna på de gamla husen: på många är byggåret inhugget i stenen."
+            },
+            {
+              "t": "Ledragatan. Butiker och övergången",
+              "d": "I slutet av gamla stans största shoppinggata finns en övergång till öns norra del, öppen sedan 2008. Du går igenom den med dina papper och fortsätter in i den norra halvan av gamla stan."
+            },
+            {
+              "t": "Famagustaporten. Den största porten",
+              "d": "Den största av de venetianska portarna är i dag ett kulturcentrum. Det är gratis att gå in, men den har bara öppet på vardagar."
+            }
+          ]
+        },
+        {
+          "h": "Machairas: ett kloster och två byar i skogen",
+          "dl": [
+            {
+              "t": "Machairasklostret. Munkar sedan 1100-talet",
+              "d": "Ungefär 40 km sydväst om staden klättrar vägen genom tallskog upp till stenmurar och träbalkonger över en dal. Klostret växte fram kring en ikon av Jungfru Maria som klarade sig genom två bränder, 1530 och 1892. Det är gratis att gå in; klostret är stängt på onsdagar, och inne får du inte fotografera. En staty och ett litet museum minner om Grigoris Afxentiou, en EOKA-ledare som dog i närheten 1957."
+            },
+            {
+              "t": "Leden till Lazanias. 3 km nedför",
+              "d": "En del av E4 börjar 500 m från klostret och går ner till Lazanias på ungefär en timme. Skogsdepartementet klassar den som svår. Lazanias är en liten by på ungefär 900 m höjd, med kullerstensgränder, snidade dörrar, en kyrka från 1855 med träsniderier och ett folkkonstmuseum."
+            },
+            {
+              "t": "Fikardou. En by som är ett monument",
+              "d": "Två kilometer längre bort ligger Fikardou, som är nästan tom och tillhör Antikvitetsdepartementet. Husen från 1700-talet har rustats upp med sitt träarbete, och två av dem är hemmuseer om livet på landet. Det finns ett kafé och en taverna i ett upprustat hus."
+            },
+            {
+              "t": "Kionia. En lång vandring för vana vandrare",
+              "d": "Leden Kionia – Profitis Ilias är en 7 km lång nedstigning genom Machairasskogen, ungefär två och en halv timme, klassad som svår."
+            }
+          ]
+        },
+        {
+          "h": "Söder och öster om staden",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Valv öppna mot himlen",
+              "d": "En halvtimme från Nicosia, bland åkrar nära Potamia, står de gotiska valven i Agios Mamas, en kyrka som aldrig blev färdig. Ingen har bott i byn sedan striderna i februari 1964. Uppe på kullen, ungefär 300 m bort, finns eremiten Agios Sozomenos grotta med gamla väggmålningar."
+            },
+            {
+              "t": "Innan du åker. Inget staket, inget kafé",
+              "d": "Det är gratis och alltid öppet, men det finns varken vatten eller toalett. Murarna är lösa, så gå inte in i husen. FN:s buffertzon börjar ungefär 1,7 km bort, åt öster och nordost: ta samma väg som du kom och vänd vid varje militär skylt eller FN-skylt."
+            },
+            {
+              "t": "Analiontas. En olivby",
+              "d": "Ungefär 20 km söder om staden, på cirka 380 m höjd, ligger den här jordbruksbyn, mest olivlundar och åkrar, med en flod som rinner genom den. Det finns inga sevärdheter med biljett; det är ett stopp för en promenad. Utgrävningarna av antika Tamassos vid Politiko ligger ungefär 5 km bort."
+            }
+          ]
+        },
+        {
+          "h": "På kvällen",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Fem våningar ovanför torget",
+              "d": "En bar och restaurang under bar himmel ovanför Eleftheriatorget, med japansk fusion, egna cocktails och utsikt över staden på kvällen. Det är ett sommarställe: säsongen 2026 varade från maj till oktober, och baren säger att den är tillbaka 2027."
+            },
+            {
+              "t": "Amyth Kouzina. Middag i en gammal herrgård",
+              "d": "Amyth of Nicosia är ett litet hotell i en upprustad herrgård från 1920-talet innanför murarna, med målade tak och en innergård med olivträd. Restaurangen är öppen för alla, och det är så du får se huset. Öppettiderna skiljer sig mellan källorna, så ring innan du åker."
+            }
+          ]
+        },
+        {
+          "h": "Med barn",
+          "dl": [
+            {
+              "t": "Ärligt talat. En stad, inte en badort",
+              "d": "Nicosia ligger inne i landet, så här finns ingen strand och ingen vattenpark, och sevärdheterna är mest kyrkor, murar och ruiner. För små barn passar kusten bättre."
+            },
+            {
+              "t": "Det som fungerar. Gamla stan till fots",
+              "d": "Gränderna i gamla stan är bra för en lugn promenad, med murarna, parkerna i vallgraven och portarna att titta på. Famagustaporten är gratis och ligger nära kanten av gamla stan."
+            },
+            {
+              "t": "Det som fungerar. Fikardou och skogen",
+              "d": "I Fikardou visar de två hemmuseerna redskap och möbler från livet i byn, och byn är så liten att du kan gå runt den med barn."
+            },
+            {
+              "t": "Det som inte fungerar. Svåra leder och lösa murar",
+              "d": "Båda skogslederna i den här guiden är klassade som svåra, så de passar inte små barn. Vid Agios Sozomenos är murarna lösa och det finns ingenting på plats, så håll barnen nära dig och utanför husen."
+            }
+          ]
+        },
+        {
+          "h": "På vintern",
+          "dl": [
+            {
+              "t": "Öppet. Gamla stan och klostret",
+              "d": "Gamla stan, Famagustaporten på vardagar och Machairasklostret har öppet på vintern. Klostret öppnar lördag och söndag kl. 6.30 och övriga dagar utom onsdag kl. 9.30, och har öppet till kl. 18.00 alla dagar det är öppet."
+            },
+            {
+              "t": "Stängt. Takbarerna",
+              "d": "Seline Rooftop är stängd till den nya säsongen, som 2026 började i maj."
+            },
+            {
+              "t": "Bättre då. Gröna åkrar",
+              "d": "Februari och mars är de bästa månaderna för Agios Sozomenos, när åkrarna runt valven är gröna, och Analiontas är som grönast på våren. Efter kraftigt regn kan bäcken vid Agios Sozomenos översvämma vägen."
+            },
+            {
+              "t": "Lederna. Öppna, men kallare",
+              "d": "Lederna Machairas – Lazanias och Lazanias – Fikardou finns inte med på Skogsdepartementets lista över leder som stängts för vintern den 17 december 2026. I Fikardou finns en julmarknad på vintern; kontrollera datumen innan du åker."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Alla platser i guiden",
+      "itemsP": "Var och en har en sida eller ett kort här, med karta och bilder.",
+      "items": {
+        "old-town": {
+          "k": "Historia. Nicosias centrum",
+          "p": [
+            "Gamla stan innanför de venetianska murarna från 1567: Laiki Geitonia, Ledragatan med övergången till norra delen och Famagustaporten. Allt här är gratis och ligger så nära att du kan gå."
+          ],
+          "chips": [
+            "Gratis",
+            "En halv dag",
+            "Till fots"
+          ]
+        },
+        "machairas": {
+          "k": "Kloster. Ungefär 40 km sydväst om Nicosia",
+          "p": [
+            "Ett av Cyperns tre kungliga kloster, i en tallskog, med ikonen Panagia Machairiotissa i huvudkyrkan. Täck axlar och knän, och tala lågt."
+          ],
+          "chips": [
+            "Gratis",
+            "Stängt onsdagar",
+            "Ingen fotografering inne"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Led. Från klostret ner till Lazanias",
+          "p": [
+            "En 3 km lång del av E4 genom skogen, ungefär en timme. Den börjar 500 m från klostret."
+          ],
+          "chips": [
+            "3 km",
+            "Ungefär 1 timme",
+            "Svår"
+          ]
+        },
+        "lazanias": {
+          "k": "By. I Machairasskogen",
+          "p": [
+            "Hus med tegeltak och träbalkonger, en kyrka från 1855 med träsniderier och ett Jerusalemkors uthugget i en klippa i en husvägg."
+          ],
+          "chips": [
+            "Gratis",
+            "Ungefär 900 m höjd"
+          ]
+        },
+        "fikardou": {
+          "k": "By och monument. Nära Machairas",
+          "p": [
+            "Upprustade hus från 1700-talet som ägs av Antikvitetsdepartementet, med två hemmuseer. Restaureringen fick ett Europa Nostra-pris 1987."
+          ],
+          "chips": [
+            "Gratis att gå runt",
+            "Museets öppettider obekräftade"
+          ]
+        },
+        "kionia": {
+          "k": "Led. I Machairasskogen",
+          "p": [
+            "En lång vandring nedför från Kionia mot Profitis Ilias. Bara för vana vandrare."
+          ],
+          "chips": [
+            "7 km",
+            "Ungefär 2,5 timmar",
+            "Svår"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ruiner. Sydost om Nicosia, nära Potamia",
+          "p": [
+            "En övergiven by med den ofullbordade gotiska kyrkan Agios Mamas och en eremitgrotta med väggmålningar. Kom tidigt eller den sista timmen före solnedgången för ljusets skull."
+          ],
+          "chips": [
+            "Gratis",
+            "Alltid öppet",
+            "Inga faciliteter"
+          ]
+        },
+        "analiontas": {
+          "k": "By. Ungefär 20 km söder om Nicosia",
+          "p": [
+            "Olivlundar, åkrar och eukalyptus längs bäckarna, med klostret Archangelos Michael på en kulle i närheten."
+          ],
+          "chips": [
+            "Gratis",
+            "Finast på våren"
+          ]
+        },
+        "seline": {
+          "k": "Takbar. Vid Eleftheriatorget",
+          "p": [
+            "En bar och restaurang på femte våningen för sommarkvällar, med sushitallrikar att dela och öppet sent."
+          ],
+          "chips": [
+            "Maj till oktober",
+            "Från kl. 19.00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Att ta sig runt",
+          "ul": [
+            "Gamla stan är liten och ses bäst till fots. Ledragatan och övergången vid Ledra Palace är bara öppna för gående.",
+            "Machairas, Lazanias och Fikardou ligger nära varandra, ungefär 40 km från staden; till Fikardou är det mindre än 15 minuter med bil från klostret. Med bil är det enkelt att se dem på en dag.",
+            "Till Agios Sozomenos kör du mot Potamia och följer skyltarna. Asfalten tar slut vid byn, och gränderna inne i byn är grusvägar.",
+            "Bilar som hyrs i republiken är ofta inte försäkrade för norra delen, och du släpps inte igenom en övergång med bil utan rätt försäkringspapper. Fråga uthyrningsfirman först."
+          ]
+        },
+        {
+          "h": "Biljetter och regler",
+          "ul": [
+            "Nästan allt i den här guiden är gratis: gamla stan, Famagustaporten, Machairasklostret, byarna och Agios Sozomenos. Vi har inte kunnat bekräfta öppettider eller biljetter för hemmuseerna i Fikardou.",
+            "För att gå över vid Ledragatan behöver du pass eller id-kort. Tjänstemännen vid kontrollen kan ta varor ifrån dig och ge dig böter, så kontrollera vad du får ta med tillbaka.",
+            "Fotografera inte nära militära byggnader, och flyg inte drönare över buffertzonen eller militära områden.",
+            "I Machairas får du varken fotografera eller filma inne, klostret är stängt på onsdagar, och öppettiderna kan ändras, så ring innan du kör en lång väg."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Vad kan man göra i Nicosia med barn?",
+          "a": "Gå runt i gamla stan och längs murarna, titta på Famagustaporten och kör upp till Fikardou, där två hemmuseer visar livet i byn. Nicosia har ingen strand och skogslederna är svåra, så för små barn fungerar staden bäst som en dagsutflykt från kusten."
+        },
+        {
+          "q": "Vad kan man göra i Nicosia på vintern?",
+          "a": "Gamla stan, Famagustaporten på vardagar och Machairasklostret har öppet. I Fikardou finns en julmarknad, och i februari och mars är åkrarna runt Agios Sozomenos gröna. Takbarerna stänger till våren."
+        },
+        {
+          "q": "Vad kan jag göra gratis i Nicosia?",
+          "a": "Nästan allt i den här guiden: gamla stan, Famagustaporten, Machairasklostret, byarna Lazanias, Fikardou och Analiontas, och ruinerna i Agios Sozomenos."
+        },
+        {
+          "q": "Kan jag gå till norra Nicosia?",
+          "a": "Ja. Övergången i slutet av Ledragatan är för gående och har varit öppen sedan 2008. Ta med pass eller id-kort, och visa det på båda sidor."
+        },
+        {
+          "q": "Kan jag köra en hyrbil till norra delen?",
+          "a": "Bara med en försäkring som gäller i norra delen, och många bilar som hyrs i republiken har det inte. Utan rätt papper släpps du inte igenom en övergång."
+        }
+      ]
+    },
+    "ro": {
+      "crumb": "Ce să faci în Nicosia",
+      "h1": "Ce să faci în Nicosia: orașul vechi între ziduri, o mănăstire în pădure și sate liniștite",
+      "seoTitle": "Ce să vezi în Nicosia: orașul vechi, Machairas, sate",
+      "desc": "Ce să faci în Nicosia: orașul vechi între zidurile venețiene, trecerea pe jos spre nord, Mănăstirea Machairas, Fikardou și un sat gol cu o biserică gotică.",
+      "kicker": "Orașul vechi între ziduri, Linia Verde și pădurea Machairas",
+      "lead": "Nicosia e capitala Ciprului, în interiorul insulei, departe de mare. Orașul vechi stă între ziduri venețiene rotunde, iar o stradă cu magazine dinăuntrul lor duce la o trecere spre nord. Cei mai mulți vizitatori petrec o zi plimbându-se prin orașul vechi, apoi merg cu mașina în pădurea de pini de la Machairas, cu mănăstirea și cele două sate de piatră, sau la ruinele unui sat gol la sud-est de oraș.",
+      "facts": [
+        {
+          "k": "Gratuit",
+          "v": "Orașul vechi, Poarta Famagusta, Mănăstirea Machairas, satele și Agios Sozomenos"
+        },
+        {
+          "k": "Fără mașină",
+          "v": "Orașul vechi, pe jos"
+        },
+        {
+          "k": "Cu mașina",
+          "v": "Machairas, Fikardou și Lazanias, la circa 40 km; Agios Sozomenos, la circa o jumătate de oră"
+        },
+        {
+          "k": "Ca să treci în nord",
+          "v": "Un pașaport sau o carte de identitate; strada Ledra e doar pentru pietoni"
+        },
+        {
+          "k": "Cu copii",
+          "v": "Mai puțin potrivit pentru copii mici decât coasta: nu are plajă"
+        },
+        {
+          "k": "Închis acum",
+          "v": "Seline Rooftop, până la noul sezon din 2027; Mănăstirea Machairas, în fiecare miercuri"
+        }
+      ],
+      "body": [
+        {
+          "h": "Orașul vechi dintre ziduri",
+          "dl": [
+            {
+              "t": "Zidurile venețiene. Un cerc de 5 km",
+              "d": "Venețienii au început zidurile în 1567. Ele înconjoară orașul vechi pe circa 5 km și au 11 bastioane. Șanțul de sub ele e acum parcuri și parcări, așa că zidurile se văd cel mai bine din afară, când intri în oraș."
+            },
+            {
+              "t": "Laiki Geitonia. Case vechi lângă ziduri",
+              "d": "Un cartier de case vechi restaurate, cu ateliere de meșteșugari și taverne. E un loc ușor de unde să începi. Uită-te deasupra ușilor caselor vechi: pe multe e sculptat în piatră anul în care au fost construite."
+            },
+            {
+              "t": "Strada Ledra. Magazine și trecerea",
+              "d": "La capătul principalei străzi comerciale a orașului vechi e o trecere spre nordul insulei, deschisă din 2008. Treci prin ea cu actele și mergi mai departe în jumătatea de nord a orașului vechi."
+            },
+            {
+              "t": "Poarta Famagusta. Cea mai mare poartă",
+              "d": "Cea mai mare dintre porțile venețiene e acum centru cultural. Intrarea e gratuită, dar e deschisă doar în zilele lucrătoare."
+            }
+          ]
+        },
+        {
+          "h": "Machairas: o mănăstire și două sate în pădure",
+          "dl": [
+            {
+              "t": "Mănăstirea Machairas. Călugări din secolul al XII-lea",
+              "d": "La circa 40 km sud-vest de oraș, drumul urcă prin pădurea de pini până la ziduri de piatră și balcoane de lemn deasupra unei văi. Mănăstirea a crescut în jurul unei icoane a Fecioarei Maria care a scăpat din două incendii, în 1530 și în 1892. Intrarea e gratuită; e închisă miercurea, iar înăuntru nu ai voie să faci fotografii. O statuie și un mic muzeu îl amintesc pe Grigoris Afxentiou, un lider EOKA care a murit în apropiere, în 1957."
+            },
+            {
+              "t": "Traseul spre Lazanias. 3 km la vale",
+              "d": "O porțiune din E4 pornește la 500 m de mănăstire și coboară până la Lazanias în circa o oră. Departamentul Silvic îl consideră dificil. Lazanias e un sat mic, la circa 900 m, cu ulițe pavate cu piatră, uși sculptate, o biserică din 1855 cu sculpturi în lemn și un muzeu de artă populară."
+            },
+            {
+              "t": "Fikardou. Un sat care e monument",
+              "d": "Cu încă doi kilometri mai departe, Fikardou e aproape gol și aparține Departamentului de Antichități. Casele lui din secolul al XVIII-lea au fost restaurate împreună cu lemnăria, iar două dintre ele sunt case-muzeu ale vieții de la țară. Există o cafenea și o tavernă într-o casă restaurată."
+            },
+            {
+              "t": "Kionia. O plimbare lungă pentru drumeți cu experiență",
+              "d": "Traseul Kionia – Profitis Ilias e o coborâre de 7 km prin pădurea Machairas, de circa două ore și jumătate, considerată dificilă."
+            }
+          ]
+        },
+        {
+          "h": "La sud și la est de oraș",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Arcade deschise spre cer",
+              "d": "La o jumătate de oră de Nicosia, printre câmpuri, lângă Potamia, se înalță arcadele gotice ale bisericii Agios Mamas, care n-a fost niciodată terminată. În sat nu mai locuiește nimeni de la luptele din februarie 1964. Mai sus pe deal, la circa 300 m, e peștera pustnicului Sfântul Sozomenos, cu picturi murale vechi."
+            },
+            {
+              "t": "Înainte să mergi. Fără gard, fără cafenea",
+              "d": "E gratuit și mereu deschis, dar nu există apă și nici toaletă. Zidurile sunt șubrede, așa că nu intra în case. Zona tampon a ONU începe la circa 1,7 km spre est și nord-est: folosește drumul pe care ai venit și întoarce-te la orice semn militar sau al ONU."
+            },
+            {
+              "t": "Analiontas. Un sat de măslini",
+              "d": "La circa 20 km sud de oraș, la aproximativ 380 m, acest sat de fermieri e mai ales livezi de măslini și câmpuri, cu un râu care trece prin el. Nu are obiective cu bilet; e un loc de oprit pentru o plimbare. Săpăturile anticului Tamassos de la Politiko sunt la circa 5 km."
+            }
+          ]
+        },
+        {
+          "h": "Seara",
+          "dl": [
+            {
+              "t": "Seline Rooftop. La cinci etaje deasupra pieței",
+              "d": "Un bar și restaurant în aer liber deasupra Pieței Eleftheria, cu farfurii japoneze fusion, cocktailuri proprii și priveliști nocturne asupra orașului. E un loc de vară: sezonul 2026 a ținut din mai până în octombrie, iar barul spune că se întoarce în 2027."
+            },
+            {
+              "t": "Amyth Kouzina. Cina într-un conac vechi",
+              "d": "Amyth of Nicosia e un hotel mic într-un conac din anii 1920 restaurat, în interiorul zidurilor, cu tavane pictate și o curte cu măslini. Restaurantul lui e deschis tuturor, și așa poți vedea casa. Programul diferă de la o sursă la alta, așa că sună înainte să mergi."
+            }
+          ]
+        },
+        {
+          "h": "Cu copii",
+          "dl": [
+            {
+              "t": "Sincer. Un oraș, nu o stațiune",
+              "d": "Nicosia e în interiorul insulei, așa că nu are plajă și nici parc acvatic, iar obiectivele sunt mai ales biserici, ziduri și ruine. Pentru copii mici, coasta e mai potrivită."
+            },
+            {
+              "t": "Ce merge. Orașul vechi, pe jos",
+              "d": "Ulițele orașului vechi sunt bune pentru o plimbare fără grabă, cu zidurile, parcurile din șanț și porțile de văzut. Poarta Famagusta e gratuită și aproape de marginea orașului vechi."
+            },
+            {
+              "t": "Ce merge. Fikardou și pădurea",
+              "d": "În Fikardou, cele două case-muzeu arată uneltele și mobila vieții de la sat, iar satul e destul de mic ca să-l înconjori pe jos cu copiii."
+            },
+            {
+              "t": "Ce nu merge. Trasee dificile și ziduri șubrede",
+              "d": "Ambele trasee prin pădure din acest ghid sunt considerate dificile, așa că nu sunt pentru copii mici. La Agios Sozomenos zidurile sunt șubrede și nu există nimic la fața locului, așa că ține copiii aproape și în afara caselor."
+            }
+          ]
+        },
+        {
+          "h": "Iarna",
+          "dl": [
+            {
+              "t": "Deschis. Orașul vechi și mănăstirea",
+              "d": "Orașul vechi, Poarta Famagusta în zilele lucrătoare și Mănăstirea Machairas rămân deschise iarna. Mănăstirea se deschide sâmbăta și duminica de la 6:30, iar în celelalte zile, în afară de miercuri, de la 9:30, până la 18:00 în fiecare zi în care e deschisă."
+            },
+            {
+              "t": "Închis. Barurile de pe acoperiș",
+              "d": "Seline Rooftop e închis până la noul sezon, care în 2026 a început în mai."
+            },
+            {
+              "t": "Mai frumos atunci. Câmpuri verzi",
+              "d": "Februarie și martie sunt cele mai bune luni pentru Agios Sozomenos, când câmpurile din jurul arcadelor sunt verzi, iar Analiontas e cel mai verde primăvara. După ploi mari, pârâul de lângă Agios Sozomenos poate inunda drumul."
+            },
+            {
+              "t": "Trasee. Deschise, dar mai reci",
+              "d": "Traseele Machairas – Lazanias și Lazanias – Fikardou nu sunt pe lista de închideri de iarnă a Departamentului Silvic din 17 decembrie 2026. Fikardou are iarna un târg de Crăciun; verifică datele înainte să mergi."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Toate locurile din acest ghid",
+      "itemsP": "Fiecare are aici o pagină sau un card cu harta și fotografiile.",
+      "items": {
+        "old-town": {
+          "k": "Istorie. Centrul Nicosiei",
+          "p": [
+            "Orașul vechi dintre zidurile venețiene din 1567: Laiki Geitonia, strada Ledra cu trecerea spre nord și Poarta Famagusta. Totul aici e gratuit și destul de aproape ca să mergi pe jos."
+          ],
+          "chips": [
+            "Gratuit",
+            "O jumătate de zi",
+            "Pe jos"
+          ]
+        },
+        "machairas": {
+          "k": "Mănăstire. La circa 40 km sud-vest de Nicosia",
+          "p": [
+            "Una dintre cele trei mănăstiri regale ale Ciprului, într-o pădure de pini, cu icoana Panagia Machairiotissa în biserica principală. Acoperă-ți umerii și genunchii și vorbește încet."
+          ],
+          "chips": [
+            "Gratuit",
+            "Închis miercurea",
+            "Fără fotografii înăuntru"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Traseu. De la mănăstire până jos la Lazanias",
+          "p": [
+            "O porțiune de 3 km din E4, prin pădure, de circa o oră. Pornește la 500 m de mănăstire."
+          ],
+          "chips": [
+            "3 km",
+            "Circa 1 oră",
+            "Dificil"
+          ]
+        },
+        "lazanias": {
+          "k": "Sat. În pădurea Machairas",
+          "p": [
+            "Case cu țiglă și balcoane de lemn, o biserică din 1855 cu sculpturi în lemn și o Cruce de Ierusalim tăiată într-o stâncă din zidul unei case."
+          ],
+          "chips": [
+            "Gratuit",
+            "La circa 900 m altitudine"
+          ]
+        },
+        "fikardou": {
+          "k": "Sat și monument. Lângă Machairas",
+          "p": [
+            "Case restaurate din secolul al XVIII-lea, ale Departamentului de Antichități, cu două case-muzeu. Restaurarea a primit în 1987 un premiu Europa Nostra."
+          ],
+          "chips": [
+            "Plimbarea, gratuită",
+            "Programul muzeelor, neconfirmat"
+          ]
+        },
+        "kionia": {
+          "k": "Traseu. În pădurea Machairas",
+          "p": [
+            "O plimbare lungă la vale, de la Kionia spre Profitis Ilias. Doar pentru drumeți cu experiență."
+          ],
+          "chips": [
+            "7 km",
+            "Circa 2,5 ore",
+            "Dificil"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ruine. La sud-est de Nicosia, lângă Potamia",
+          "p": [
+            "Un sat gol, cu biserica gotică neterminată Agios Mamas și peștera unui pustnic cu picturi murale. Vino devreme sau în ultima oră dinainte de apus, pentru lumină."
+          ],
+          "chips": [
+            "Gratuit",
+            "Mereu deschis",
+            "Fără facilități"
+          ]
+        },
+        "analiontas": {
+          "k": "Sat. La circa 20 km sud de Nicosia",
+          "p": [
+            "Livezi de măslini, câmpuri și eucalipți de-a lungul pâraielor, cu mănăstirea Archangelos Michael pe un deal din apropiere."
+          ],
+          "chips": [
+            "Gratuit",
+            "Cel mai frumos primăvara"
+          ]
+        },
+        "seline": {
+          "k": "Bar pe acoperiș. În Piața Eleftheria",
+          "p": [
+            "Un bar și restaurant la etajul cinci, pentru serile de vară, cu platouri de sushi de împărțit, deschis până târziu."
+          ],
+          "chips": [
+            "Din mai până în octombrie",
+            "De la 19:00"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Cum te deplasezi",
+          "ul": [
+            "Orașul vechi e mic și se vede cel mai bine pe jos. Strada Ledra și trecerea Ledra Palace sunt deschise doar pentru pietoni.",
+            "Machairas, Lazanias și Fikardou sunt aproape unul de altul, la circa 40 km de oraș; Fikardou e la mai puțin de 15 minute cu mașina de mănăstire. Cu mașina le vezi ușor pe toate într-o zi.",
+            "Spre Agios Sozomenos, mergi spre Potamia și urmează indicatoarele. Asfaltul se termină la sat, iar ulițele dinăuntru sunt cu pietriș.",
+            "Mașinile închiriate în Republica Cipru adesea nu sunt asigurate pentru nord, iar fără actele de asigurare potrivite nu ești lăsat să treci cu mașina printr-un punct de trecere. Întreabă mai întâi firma de închirieri."
+          ]
+        },
+        {
+          "h": "Bilete și reguli",
+          "ul": [
+            "Aproape totul din acest ghid e gratuit: orașul vechi, Poarta Famagusta, Mănăstirea Machairas, satele și Agios Sozomenos. Nu am putut confirma programul sau biletele caselor-muzeu din Fikardou.",
+            "Ca să treci pe la strada Ledra, ia un pașaport sau o carte de identitate. La punctul de control funcționarii îți pot lua mărfuri și te pot amenda, așa că verifică ce ai voie să aduci înapoi.",
+            "Nu fotografia lângă clădiri militare și nu zbura cu drona deasupra zonei tampon sau a zonelor militare.",
+            "La Machairas nu ai voie să fotografiezi sau să filmezi înăuntru, mănăstirea e închisă miercurea, iar programul se poate schimba, așa că sună înainte de un drum lung."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Ce să faci în Nicosia cu copiii?",
+          "a": "Plimbă-te prin orașul vechi și pe lângă ziduri, vezi Poarta Famagusta și urcă cu mașina la Fikardou, unde două case-muzeu arată viața de la sat. Nicosia nu are plajă, iar traseele prin pădure sunt dificile, așa că pentru copii mici merge cel mai bine ca excursie de o zi de pe coastă."
+        },
+        {
+          "q": "Ce să faci în Nicosia iarna?",
+          "a": "Orașul vechi, Poarta Famagusta în zilele lucrătoare și Mănăstirea Machairas rămân deschise. Fikardou are un târg de Crăciun, iar în februarie și martie câmpurile din jurul Agios Sozomenos sunt verzi. Barurile de pe acoperiș se închid până primăvara."
+        },
+        {
+          "q": "Ce poți face gratuit în Nicosia?",
+          "a": "Aproape totul din acest ghid: orașul vechi, Poarta Famagusta, Mănăstirea Machairas, satele Lazanias, Fikardou și Analiontas și ruinele de la Agios Sozomenos."
+        },
+        {
+          "q": "Pot trece pe jos în nordul Nicosiei?",
+          "a": "Da. Trecerea de la capătul străzii Ledra e pentru pietoni și e deschisă din 2008. Ia un pașaport sau o carte de identitate și arată-l pe ambele părți."
+        },
+        {
+          "q": "Pot trece cu o mașină închiriată în nord?",
+          "a": "Doar cu o asigurare care acoperă nordul, iar multe mașini închiriate în Republica Cipru nu o au. Fără actele potrivite nu ești lăsat să treci printr-un punct de trecere."
+        }
+      ]
+    },
+    "fr": {
+      "crumb": "Que faire à Nicosie",
+      "h1": "Que faire à Nicosie : la vieille ville fortifiée, un monastère en forêt et des villages tranquilles",
+      "seoTitle": "Que faire à Nicosie : vieille ville, Machairas, villages",
+      "desc": "Que faire à Nicosie : la vieille ville dans ses remparts vénitiens, le passage vers le nord, le monastère de Machairas, Fikardou et un village gothique vide.",
+      "kicker": "La vieille ville fortifiée, la Ligne verte et la forêt de Machairas",
+      "lead": "Nicosie est la capitale de Chypre, à l'intérieur des terres, loin de la mer. Sa vieille ville est enfermée dans des remparts vénitiens en forme de cercle, et une rue commerçante y mène à un point de passage vers le nord. La plupart des visiteurs passent une journée à parcourir la vieille ville à pied, puis prennent la voiture pour la forêt de pins de Machairas, avec son monastère et deux villages de pierre, ou pour les ruines d'un village vide au sud-est de la ville.",
+      "facts": [
+        {
+          "k": "Gratuit",
+          "v": "La vieille ville, la porte de Famagouste, le monastère de Machairas, les villages et Agios Sozomenos"
+        },
+        {
+          "k": "Sans voiture",
+          "v": "La vieille ville, à pied"
+        },
+        {
+          "k": "Avec une voiture",
+          "v": "Machairas, Fikardou et Lazanias, à environ 40 km ; Agios Sozomenos, à environ une demi-heure"
+        },
+        {
+          "k": "Pour passer au nord",
+          "v": "Un passeport ou une carte d'identité ; la rue Ledra est réservée aux piétons"
+        },
+        {
+          "k": "Avec des enfants",
+          "v": "Moins adapté aux petits enfants que la côte : pas de plage"
+        },
+        {
+          "k": "Fermé en ce moment",
+          "v": "Seline Rooftop, jusqu'à sa nouvelle saison en 2027 ; le monastère de Machairas tous les mercredis"
+        }
+      ],
+      "body": [
+        {
+          "h": "La vieille ville dans les remparts",
+          "dl": [
+            {
+              "t": "Les remparts vénitiens. Un cercle de 5 km",
+              "d": "Les Vénitiens ont commencé les remparts en 1567. Ils font environ 5 km autour de la vieille ville et comptent 11 bastions. Le fossé à leur pied est aujourd'hui occupé par des parcs et des parkings : c'est donc de l'extérieur, en arrivant, qu'on voit le mieux les remparts."
+            },
+            {
+              "t": "Laiki Geitonia. De vieilles maisons près des remparts",
+              "d": "Un quartier de vieilles maisons restaurées, avec des boutiques d'artisans et des tavernes. C'est un bon point de départ. Levez les yeux au-dessus des portes des vieilles maisons : sur beaucoup d'entre elles, l'année de construction est gravée dans la pierre."
+            },
+            {
+              "t": "La rue Ledra. Des boutiques et le point de passage",
+              "d": "Au bout de la principale rue commerçante de la vieille ville se trouve un point de passage vers le nord de l'île, ouvert depuis 2008. Vous le traversez avec vos papiers et continuez dans la moitié nord de la vieille ville."
+            },
+            {
+              "t": "La porte de Famagouste. La plus grande porte",
+              "d": "La plus grande des portes vénitiennes est aujourd'hui un centre culturel. L'entrée est gratuite, mais elle n'ouvre qu'en semaine."
+            }
+          ]
+        },
+        {
+          "h": "Machairas : un monastère et deux villages dans la forêt",
+          "dl": [
+            {
+              "t": "Le monastère de Machairas. Des moines depuis le XIIe siècle",
+              "d": "À environ 40 km au sud-ouest de la ville, la route monte à travers une forêt de pins jusqu'à des murs de pierre et des balcons de bois au-dessus d'une vallée. Le monastère s'est développé autour d'une icône de la Vierge qui a échappé à deux incendies, en 1530 et en 1892. L'entrée est gratuite ; le monastère est fermé le mercredi, et les photos sont interdites à l'intérieur. Une statue et un petit musée rappellent Grigoris Afxentiou, un chef de l'EOKA mort non loin de là en 1957."
+            },
+            {
+              "t": "Le sentier vers Lazanias. 3 km de descente",
+              "d": "Un tronçon de l'E4 part à 500 m du monastère et descend jusqu'à Lazanias en une heure environ. Le Département des forêts le classe difficile. Lazanias est un petit village situé à environ 900 m d'altitude, avec des ruelles pavées, des portes sculptées, une église de 1855 aux boiseries sculptées et un musée d'art populaire."
+            },
+            {
+              "t": "Fikardou. Un village classé monument",
+              "d": "Deux kilomètres plus loin, Fikardou est presque vide et appartient au Département des Antiquités. Ses maisons du XVIIIe siècle ont été restaurées avec leurs boiseries, et deux d'entre elles sont des maisons-musées de la vie rurale. Il y a un café et une taverne dans une maison restaurée."
+            },
+            {
+              "t": "Kionia. Une longue marche pour randonneurs expérimentés",
+              "d": "Le sentier Kionia – Profitis Ilias est une descente de 7 km à travers la forêt de Machairas, d'environ deux heures et demie, classée difficile."
+            }
+          ]
+        },
+        {
+          "h": "Au sud et à l'est de la ville",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Des arcs ouverts sur le ciel",
+              "d": "À une demi-heure de Nicosie, au milieu des champs près de Potamia, se dressent les arcs gothiques d'Agios Mamas, une église qui n'a jamais été achevée. Personne ne vit plus dans le village depuis les combats de février 1964. En haut de la colline, à environ 300 m, se trouve la grotte de l'ermite saint Sozomenos, avec d'anciennes peintures murales."
+            },
+            {
+              "t": "Avant d'y aller. Ni clôture, ni café",
+              "d": "C'est gratuit et toujours ouvert, mais il n'y a ni eau ni toilettes. Les murs sont instables : n'entrez pas dans les maisons. La zone tampon de l'ONU commence à environ 1,7 km à l'est et au nord-est : reprenez la route par laquelle vous êtes venu et faites demi-tour devant tout panneau militaire ou de l'ONU."
+            },
+            {
+              "t": "Analiontas. Un village d'oliviers",
+              "d": "À environ 20 km au sud de la ville, vers 380 m d'altitude, ce village agricole est surtout fait d'oliveraies et de champs, traversés par une rivière. Il n'y a aucun site payant : c'est une halte pour une promenade. Les fouilles de l'antique Tamassos, à Politiko, sont à environ 5 km."
+            }
+          ]
+        },
+        {
+          "h": "Le soir",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Cinq étages au-dessus de la place",
+              "d": "Un bar-restaurant en plein air au-dessus de la place Eleftheria, avec des assiettes de fusion japonaise, ses propres cocktails et la vue sur la ville la nuit. C'est un lieu d'été : la saison 2026 a duré de mai à octobre, et le bar annonce son retour en 2027."
+            },
+            {
+              "t": "Amyth Kouzina. Dîner dans un ancien hôtel particulier",
+              "d": "Amyth of Nicosia est un petit hôtel installé dans un hôtel particulier des années 1920 restauré, dans les remparts, avec des plafonds peints et une cour plantée d'oliviers. Son restaurant est ouvert à tous, et c'est la façon de voir la maison. Les horaires diffèrent selon les sources : appelez avant d'y aller."
+            }
+          ]
+        },
+        {
+          "h": "Avec des enfants",
+          "dl": [
+            {
+              "t": "Soyons francs. Une ville, pas une station balnéaire",
+              "d": "Nicosie est à l'intérieur des terres : il n'y a ni plage ni parc aquatique, et les sites sont surtout des églises, des remparts et des ruines. Pour les petits enfants, la côte convient mieux."
+            },
+            {
+              "t": "Ce qui marche. La vieille ville à pied",
+              "d": "Les ruelles de la vieille ville se prêtent à une promenade tranquille, avec les remparts, les parcs du fossé et les portes à regarder. La porte de Famagouste est gratuite et proche du bord de la vieille ville."
+            },
+            {
+              "t": "Ce qui marche. Fikardou et la forêt",
+              "d": "À Fikardou, les deux maisons-musées montrent les outils et le mobilier de la vie au village, et le village est assez petit pour en faire le tour avec des enfants."
+            },
+            {
+              "t": "Ce qui ne marche pas. Les sentiers difficiles et les murs instables",
+              "d": "Les deux sentiers forestiers de ce guide sont classés difficiles : ils ne sont pas pour les petits enfants. À Agios Sozomenos, les murs sont instables et il n'y a rien sur place : gardez les enfants près de vous et hors des maisons."
+            }
+          ]
+        },
+        {
+          "h": "En hiver",
+          "dl": [
+            {
+              "t": "Ouvert. La vieille ville et le monastère",
+              "d": "La vieille ville, la porte de Famagouste en semaine et le monastère de Machairas restent ouverts en hiver. Le monastère ouvre le samedi et le dimanche à partir de 6 h 30, et les autres jours, sauf le mercredi, à partir de 9 h 30, jusqu'à 18 h chaque jour d'ouverture."
+            },
+            {
+              "t": "Fermé. Les bars sur les toits",
+              "d": "Seline Rooftop est fermé jusqu'à sa nouvelle saison, qui, en 2026, a commencé en mai."
+            },
+            {
+              "t": "Mieux à cette saison. Des champs verts",
+              "d": "Février et mars sont les meilleurs mois pour Agios Sozomenos, quand les champs autour des arcs sont verts, et Analiontas est le plus vert au printemps. Après de fortes pluies, le ruisseau près d'Agios Sozomenos peut inonder la route."
+            },
+            {
+              "t": "Les sentiers. Ouverts, mais plus froids",
+              "d": "Les sentiers Machairas – Lazanias et Lazanias – Fikardou ne figurent pas sur la liste des fermetures hivernales du Département des forêts du 17 décembre 2026. Fikardou a un marché de Noël en hiver ; vérifiez les dates avant d'y aller."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Tous les lieux de ce guide",
+      "itemsP": "Chacun a ici sa page ou sa fiche, avec le plan et les photos.",
+      "items": {
+        "old-town": {
+          "k": "Histoire. Le centre de Nicosie",
+          "p": [
+            "La vieille ville dans les remparts vénitiens de 1567 : Laiki Geitonia, la rue Ledra avec son point de passage vers le nord, et la porte de Famagouste. Tout y est gratuit et assez proche pour se faire à pied."
+          ],
+          "chips": [
+            "Gratuit",
+            "Une demi-journée",
+            "À pied"
+          ]
+        },
+        "machairas": {
+          "k": "Monastère. À environ 40 km au sud-ouest de Nicosie",
+          "p": [
+            "L'un des trois monastères royaux de Chypre, dans une forêt de pins, avec l'icône de la Panagia Machairiotissa dans l'église principale. Couvrez vos épaules et vos genoux, et parlez à voix basse."
+          ],
+          "chips": [
+            "Gratuit",
+            "Fermé le mercredi",
+            "Pas de photos à l'intérieur"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Sentier. Du monastère jusqu'à Lazanias",
+          "p": [
+            "Un tronçon de 3 km de l'E4 à travers la forêt, environ une heure. Il part à 500 m du monastère."
+          ],
+          "chips": [
+            "3 km",
+            "Environ 1 heure",
+            "Difficile"
+          ]
+        },
+        "lazanias": {
+          "k": "Village. Dans la forêt de Machairas",
+          "p": [
+            "Des maisons aux toits de tuiles et aux balcons de bois, une église de 1855 aux boiseries sculptées et une croix de Jérusalem taillée dans un rocher, dans le mur d'une maison."
+          ],
+          "chips": [
+            "Gratuit",
+            "Vers 900 m d'altitude"
+          ]
+        },
+        "fikardou": {
+          "k": "Village et monument. Près de Machairas",
+          "p": [
+            "Des maisons du XVIIIe siècle restaurées, propriété du Département des Antiquités, avec deux maisons-musées. La restauration a reçu un prix Europa Nostra en 1987."
+          ],
+          "chips": [
+            "Promenade gratuite",
+            "Horaires des musées non confirmés"
+          ]
+        },
+        "kionia": {
+          "k": "Sentier. Dans la forêt de Machairas",
+          "p": [
+            "Une longue descente depuis Kionia vers Profitis Ilias. Seulement pour les randonneurs expérimentés."
+          ],
+          "chips": [
+            "7 km",
+            "Environ 2,5 heures",
+            "Difficile"
+          ]
+        },
+        "sozomenos": {
+          "k": "Ruines. Au sud-est de Nicosie, près de Potamia",
+          "p": [
+            "Un village vide avec l'église gothique inachevée d'Agios Mamas et une grotte d'ermite ornée de peintures murales. Pour la lumière, venez tôt ou dans la dernière heure avant le coucher du soleil."
+          ],
+          "chips": [
+            "Gratuit",
+            "Toujours ouvert",
+            "Aucun équipement"
+          ]
+        },
+        "analiontas": {
+          "k": "Village. À environ 20 km au sud de Nicosie",
+          "p": [
+            "Des oliveraies, des champs et des eucalyptus le long des ruisseaux, avec le monastère d'Archangelos Michael sur une colline toute proche."
+          ],
+          "chips": [
+            "Gratuit",
+            "Le mieux au printemps"
+          ]
+        },
+        "seline": {
+          "k": "Bar sur le toit. Place Eleftheria",
+          "p": [
+            "Un bar-restaurant au cinquième étage pour les soirs d'été, avec des assiettes de sushis à partager et une fermeture tardive."
+          ],
+          "chips": [
+            "De mai à octobre",
+            "À partir de 19 h"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Se déplacer",
+          "ul": [
+            "La vieille ville est petite et se visite mieux à pied. La rue Ledra et le point de passage du Ledra Palace sont ouverts aux piétons seulement.",
+            "Machairas, Lazanias et Fikardou sont proches les uns des autres, à environ 40 km de la ville ; Fikardou est à moins de 15 minutes en voiture du monastère. La voiture est le moyen le plus simple de les voir en une journée.",
+            "Pour Agios Sozomenos, prenez la direction de Potamia et suivez les panneaux. Le goudron s'arrête au village, et les ruelles à l'intérieur sont en gravier.",
+            "Les voitures louées en République de Chypre ne sont souvent pas assurées pour le nord, et on ne vous laissera pas franchir un point de passage en voiture sans les bons papiers d'assurance. Demandez d'abord à votre loueur."
+          ]
+        },
+        {
+          "h": "Billets et règles",
+          "ul": [
+            "Presque tout dans ce guide est gratuit : la vieille ville, la porte de Famagouste, le monastère de Machairas, les villages et Agios Sozomenos. Nous n'avons pas pu confirmer les horaires ni les billets des maisons-musées de Fikardou.",
+            "Pour passer par la rue Ledra, prenez un passeport ou une carte d'identité. Au point de contrôle, les agents peuvent vous confisquer des marchandises et vous mettre une amende : vérifiez ce que vous avez le droit de rapporter.",
+            "Ne prenez pas de photos près des bâtiments militaires, et ne faites pas voler de drone au-dessus de la zone tampon ou des zones militaires.",
+            "À Machairas, pas de photos ni de vidéos à l'intérieur, le monastère est fermé le mercredi, et les horaires peuvent changer : appelez avant un long trajet."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Que faire à Nicosie avec des enfants ?",
+          "a": "Parcourez la vieille ville et ses remparts, voyez la porte de Famagouste, et montez en voiture jusqu'à Fikardou, où deux maisons-musées montrent la vie au village. Nicosie n'a pas de plage et ses sentiers forestiers sont difficiles : pour les petits enfants, c'est surtout une excursion d'une journée depuis la côte."
+        },
+        {
+          "q": "Que faire à Nicosie en hiver ?",
+          "a": "La vieille ville, la porte de Famagouste en semaine et le monastère de Machairas restent ouverts. Fikardou a un marché de Noël, et en février et mars les champs autour d'Agios Sozomenos sont verts. Les bars sur les toits ferment jusqu'au printemps."
+        },
+        {
+          "q": "Que faire gratuitement à Nicosie ?",
+          "a": "Presque tout dans ce guide : la vieille ville, la porte de Famagouste, le monastère de Machairas, les villages de Lazanias, Fikardou et Analiontas, et les ruines d'Agios Sozomenos."
+        },
+        {
+          "q": "Peut-on passer à pied dans le nord de Nicosie ?",
+          "a": "Oui. Le point de passage au bout de la rue Ledra est réservé aux piétons et ouvert depuis 2008. Prenez un passeport ou une carte d'identité, et montrez-le des deux côtés."
+        },
+        {
+          "q": "Peut-on passer au nord avec une voiture de location ?",
+          "a": "Seulement avec une assurance qui couvre le nord, et beaucoup de voitures louées en République de Chypre n'en ont pas. Sans les bons papiers, on ne vous laissera pas franchir un point de passage."
+        }
+      ]
+    },
+    "hu": {
+      "crumb": "Látnivalók Nicosiában",
+      "h1": "Nicosia látnivalói és programjai: a falakkal övezett óváros, egy erdei kolostor és csendes falvak",
+      "seoTitle": "Nicosia látnivalói: óváros, Machairas, falvak",
+      "desc": "Mit csináljon Nicosiában: az óváros a velencei falakon belül, átsétálás északra, a Machairas-kolostor, Fikardou és egy elhagyott gótikus falu.",
+      "kicker": "A falakkal övezett óváros, a zöld vonal és a machairasi erdő",
+      "lead": "Nicosia Ciprus fővárosa, a sziget belsejében, távol a tengertől. Óvárosa kerek velencei falakon belül fekszik, és a falakon belül egy üzletutca vezet el egy északra vezető átkelőhöz. A legtöbb látogató egy napot az óváros bejárásával tölt, aztán kiautózik a machairasi fenyőerdőbe, a kolostorához és két kőfalujához, vagy egy elhagyott falu romjaihoz a várostól délkeletre.",
+      "facts": [
+        {
+          "k": "Ingyenes",
+          "v": "Az óváros, a Famagusta-kapu, a Machairas-kolostor, a falvak és Agios Sozomenos"
+        },
+        {
+          "k": "Autó nélkül",
+          "v": "Az óváros, gyalog"
+        },
+        {
+          "k": "Autóval",
+          "v": "Machairas, Fikardou és Lazanias, kb. 40 km; Agios Sozomenos, kb. fél óra"
+        },
+        {
+          "k": "Átkelés északra",
+          "v": "Útlevél vagy személyi igazolvány; a Ledra utca csak gyalogosoknak"
+        },
+        {
+          "k": "Gyerekekkel",
+          "v": "Kisgyerekeknek kevésbé való, mint a tengerpart: nincs strand"
+        },
+        {
+          "k": "Most zárva",
+          "v": "A Seline Rooftop a 2027-es új szezonig; a Machairas-kolostor minden szerdán"
+        }
+      ],
+      "body": [
+        {
+          "h": "Az óváros a falakon belül",
+          "dl": [
+            {
+              "t": "A velencei falak. Egy 5 km-es kör",
+              "d": "A velenceiek 1567-ben kezdték építeni a falakat. Kb. 5 km-en futnak körbe az óváros körül, és 11 bástyájuk van. Az alattuk lévő várárokban ma parkok és parkolók vannak, ezért a falak kívülről, befelé jövet látszanak a legjobban."
+            },
+            {
+              "t": "Laiki Geitonia. Régi házak a falak mellett",
+              "d": "Felújított régi házak negyede kézművesboltokkal és tavernákkal. Könnyű innen kezdeni. Nézzen fel a régi házak ajtaja fölé: sokba bevésték a kőbe az építés évét."
+            },
+            {
+              "t": "A Ledra utca. Üzletek és az átkelő",
+              "d": "Az óváros fő bevásárlóutcájának végén 2008 óta nyitva álló átkelő vezet a sziget északi részére. Az irataival átsétál rajta, és továbbmehet az óváros északi felébe."
+            },
+            {
+              "t": "A Famagusta-kapu. A legnagyobb kapu",
+              "d": "A velencei kapuk közül a legnagyobb ma kulturális központ. A belépés ingyenes, de csak hétköznap van nyitva."
+            }
+          ]
+        },
+        {
+          "h": "Machairas: egy kolostor és két falu az erdőben",
+          "dl": [
+            {
+              "t": "A Machairas-kolostor. Szerzetesek a 12. század óta",
+              "d": "Körülbelül 40 km-re a várostól délnyugatra az út fenyőerdőn át kapaszkodik fel a kőfalakig és a völgy fölé nyúló faerkélyekig. A kolostor egy Szűz Mária-ikon köré épült, amely két tűzvészt is túlélt, 1530-ban és 1892-ben. A belépés ingyenes; szerdán zárva van, és bent fényképezni tilos. Egy szobor és egy kis múzeum Grigoris Afxentiounak, az EOKA egyik vezetőjének állít emléket, aki 1957-ben a közelben halt meg."
+            },
+            {
+              "t": "Az ösvény Lazaniasba. 3 km lefelé",
+              "d": "Az E4 egy szakasza 500 m-re a kolostortól indul, és kb. egy óra alatt ereszkedik le Lazaniasba. Az Erdészeti Hivatal nehéznek minősíti. Lazanias kis falu kb. 900 m magasan, macskaköves sikátorokkal, faragott ajtókkal, egy 1855-ös, fafaragásokkal díszített templommal és egy népművészeti múzeummal."
+            },
+            {
+              "t": "Fikardou. Egy falu, amely műemlék",
+              "d": "Két kilométerrel tovább Fikardou szinte üres, és a Régészeti Hivatal tulajdonában van. 18. századi házait faszerkezetükkel együtt újították fel, kettőben a falusi életet bemutató házmúzeum van. Egy felújított házban kávézó és taverna működik."
+            },
+            {
+              "t": "Kionia. Hosszú túra gyakorlott túrázóknak",
+              "d": "A Kionia – Profitis Ilias tanösvény 7 km-es ereszkedés a machairasi erdőn át, kb. két és fél óra, nehéz besorolású."
+            }
+          ]
+        },
+        {
+          "h": "A várostól délre és keletre",
+          "dl": [
+            {
+              "t": "Agios Sozomenos. Égbolt felé nyitott ívek",
+              "d": "Fél órára Nicosiától, Potamia közelében, mezők között állnak az Agios Mamas gótikus ívei; a templom soha nem készült el. A faluban az 1964. februári harcok óta senki sem él. A domboldalon feljebb, kb. 300 m-re van Szent Szozomenosz remete barlangja régi falfestményekkel."
+            },
+            {
+              "t": "Mielőtt elindul. Se kerítés, se kávézó",
+              "d": "Ingyenes és mindig nyitva van, de nincs víz és vécé. A falak omladoznak, ezért ne menjen be a házakba. Az ENSZ ütközőzónája kb. 1,7 km-re keletre és északkeletre kezdődik: azon az úton menjen, amelyen jött, és bármilyen katonai vagy ENSZ-tábla láttán forduljon vissza."
+            },
+            {
+              "t": "Analiontas. Egy olajfás falu",
+              "d": "Körülbelül 20 km-re a várostól délre, kb. 380 m magasan fekszik ez a földműves falu, amely főleg olajligetekből és mezőkből áll, és egy folyó halad át rajta. Jegyes látnivaló nincs; sétára érdemes megállni. Az ókori Tamassos ásatásai Politikónál, kb. 5 km-re vannak."
+            }
+          ]
+        },
+        {
+          "h": "Este",
+          "dl": [
+            {
+              "t": "Seline Rooftop. Öt emelettel a tér fölött",
+              "d": "Szabadtéri bár és étterem az Eleftheria tér fölött, japán fúziós fogásokkal, saját koktélokkal és éjszakai kilátással a városra. Nyári hely: a 2026-os szezon májustól októberig tartott, és a bár szerint 2027-ben visszatér."
+            },
+            {
+              "t": "Amyth Kouzina. Vacsora egy régi kúriában",
+              "d": "Az Amyth of Nicosia kis szálloda egy felújított, 1920-as évekbeli kúriában a falakon belül, festett mennyezetekkel és olajfás udvarral. Étterme mindenki előtt nyitva áll, így lehet megnézni a házat. A források eltérő nyitvatartást adnak meg, ezért indulás előtt telefonáljon."
+            }
+          ]
+        },
+        {
+          "h": "Gyerekekkel",
+          "dl": [
+            {
+              "t": "Őszintén. Város, nem üdülőhely",
+              "d": "Nicosia a sziget belsejében fekszik, ezért nincs strand és vízi park, a látnivalók pedig főleg templomok, falak és romok. Kisgyerekekkel a tengerpart jobb."
+            },
+            {
+              "t": "Ami jó. Az óváros gyalog",
+              "d": "Az óváros sikátorai jók egy lassú sétához, a falakkal, a várárok parkjaival és a kapukkal. A Famagusta-kapu ingyenes, és közel van az óváros széléhez."
+            },
+            {
+              "t": "Ami jó. Fikardou és az erdő",
+              "d": "Fikardouban a két házmúzeum a falusi élet eszközeit és bútorait mutatja be, a falu pedig elég kicsi ahhoz, hogy gyerekekkel körbesétálják."
+            },
+            {
+              "t": "Ami nem. Nehéz ösvények és omladozó falak",
+              "d": "Az útmutató mindkét erdei ösvénye nehéz besorolású, ezért kisgyerekeknek nem valók. Agios Sozomenosban a falak omladoznak, és a helyszínen nincs semmi, ezért tartsa maga mellett a gyerekeket, és ne engedje őket a házakba."
+            }
+          ]
+        },
+        {
+          "h": "Télen",
+          "dl": [
+            {
+              "t": "Nyitva. Az óváros és a kolostor",
+              "d": "Az óváros, hétköznap a Famagusta-kapu és a Machairas-kolostor télen is nyitva van. A kolostor szombaton és vasárnap 6:30-tól, a többi napon, a szerda kivételével, 9:30-tól van nyitva, minden nyitvatartási napon 18:00-ig."
+            },
+            {
+              "t": "Zárva. A tetőteraszok",
+              "d": "A Seline Rooftop az új szezonig zárva van, amely 2026-ban májusban kezdődött."
+            },
+            {
+              "t": "Ilyenkor jobb. Zöld mezők",
+              "d": "Február és március a legjobb hónap Agios Sozomenoshoz, amikor az ívek körüli mezők zöldek, Analiontas pedig tavasszal a legzöldebb. Nagy eső után az Agios Sozomenos melletti patak elöntheti az utat."
+            },
+            {
+              "t": "Ösvények. Nyitva, de hidegebb",
+              "d": "A Machairas – Lazanias és a Lazanias – Fikardou ösvény nincs rajta az Erdészeti Hivatal 2026. december 17-i téli lezárási listáján. Fikardouban télen karácsonyi vásár van; indulás előtt nézze meg a dátumokat."
+            }
+          ]
+        }
+      ],
+      "itemsH": "Az útmutató összes helye",
+      "itemsP": "Mindegyiknek van itt oldala vagy kártyája térképpel és fotókkal.",
+      "items": {
+        "old-town": {
+          "k": "Történelem. Nicosia központja",
+          "p": [
+            "Az óváros az 1567-es velencei falakon belül: Laiki Geitonia, a Ledra utca az északra vezető átkelővel és a Famagusta-kapu. Itt minden ingyenes, és gyalog is közel van egymáshoz."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Fél nap",
+            "Gyalog"
+          ]
+        },
+        "machairas": {
+          "k": "Kolostor. Kb. 40 km-re Nicosiától délnyugatra",
+          "p": [
+            "Ciprus három királyi kolostorának egyike, fenyőerdőben, a főtemplomban a Panagia Machairiotissa ikonjával. Takarja el a vállát és a térdét, és beszéljen halkan."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Szerdán zárva",
+            "Bent fényképezni tilos"
+          ]
+        },
+        "machairas-trail": {
+          "k": "Ösvény. A kolostortól le Lazaniasba",
+          "p": [
+            "Az E4 3 km-es szakasza az erdőn át, kb. egy óra. 500 m-re a kolostortól indul."
+          ],
+          "chips": [
+            "3 km",
+            "Kb. 1 óra",
+            "Nehéz"
+          ]
+        },
+        "lazanias": {
+          "k": "Falu. A machairasi erdőben",
+          "p": [
+            "Cserépfedeles házak faerkélyekkel, egy 1855-ös, fafaragásokkal díszített templom, és egy házfalban a sziklába vésett jeruzsálemi kereszt."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Kb. 900 m magasan"
+          ]
+        },
+        "fikardou": {
+          "k": "Falu és műemlék. Machairas közelében",
+          "p": [
+            "A Régészeti Hivatal tulajdonában lévő, felújított 18. századi házak, két házmúzeummal. A felújítás 1987-ben Europa Nostra-díjat nyert."
+          ],
+          "chips": [
+            "Sétálni ingyenes",
+            "A múzeum nyitvatartása nincs megerősítve"
+          ]
+        },
+        "kionia": {
+          "k": "Ösvény. A machairasi erdőben",
+          "p": [
+            "Hosszú ereszkedő túra Kioniától Profitis Ilias felé. Csak gyakorlott túrázóknak."
+          ],
+          "chips": [
+            "7 km",
+            "Kb. 2,5 óra",
+            "Nehéz"
+          ]
+        },
+        "sozomenos": {
+          "k": "Romok. Nicosiától délkeletre, Potamia közelében",
+          "p": [
+            "Elhagyott falu az Agios Mamas befejezetlen gótikus templomával és egy falfestményes remetebarlanggal. A fények miatt jöjjön korán, vagy naplemente előtt az utolsó órában."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Mindig nyitva",
+            "Nincs semmilyen szolgáltatás"
+          ]
+        },
+        "analiontas": {
+          "k": "Falu. Kb. 20 km-re Nicosiától délre",
+          "p": [
+            "Olajligetek, mezők és eukaliptuszok a patakok mentén, a közeli dombon pedig az Archangelos Michael-kolostor."
+          ],
+          "chips": [
+            "Ingyenes",
+            "Tavasszal a legszebb"
+          ]
+        },
+        "seline": {
+          "k": "Tetőtéri bár. Az Eleftheria téren",
+          "p": [
+            "Ötödik emeleti bár és étterem nyári estékre, megosztható sushitálakkal és késői zárással."
+          ],
+          "chips": [
+            "Májustól októberig",
+            "19:00-tól"
+          ]
+        }
+      },
+      "after": [
+        {
+          "h": "Közlekedés",
+          "ul": [
+            "Az óváros kicsi, és gyalog a legjobb bejárni. A Ledra utca és a Ledra Palace átkelő csak gyalogosok számára van nyitva.",
+            "Machairas, Lazanias és Fikardou közel van egymáshoz, kb. 40 km-re a várostól; Fikardou autóval kevesebb mint 15 percre van a kolostortól. Autóval könnyű mindhármat egy nap alatt megnézni.",
+            "Agios Sozomenoshoz induljon Potamia felé, és kövesse a táblákat. Az aszfalt a falunál véget ér, a faluban a sikátorok kavicsosak.",
+            "A Köztársaságban bérelt autók biztosítása gyakran nem érvényes északon, és megfelelő biztosítási papírok nélkül autóval nem engedik át az átkelőn. Előbb kérdezze meg az autókölcsönzőt."
+          ]
+        },
+        {
+          "h": "Jegyek és szabályok",
+          "ul": [
+            "Az útmutatóban szinte minden ingyenes: az óváros, a Famagusta-kapu, a Machairas-kolostor, a falvak és Agios Sozomenos. A fikardoui házmúzeumok nyitvatartását és jegyárát nem tudtuk megerősíteni.",
+            "A Ledra utcai átkeléshez vigyen útlevelet vagy személyi igazolványt. Az ellenőrzőponton a hatóságok elvehetik az árut, és bírságot szabhatnak ki, ezért nézze meg, mit hozhat vissza.",
+            "Katonai épületek közelében ne fényképezzen, és az ütközőzóna vagy katonai területek fölött ne reptessen drónt.",
+            "Machairasban bent fényképezni és videózni tilos, a kolostor szerdán zárva van, a nyitvatartás pedig változhat, ezért hosszú autóút előtt telefonáljon."
+          ]
+        }
+      ],
+      "photosText": "",
+      "posts": {},
+      "faq": [
+        {
+          "q": "Mit csináljunk Nicosiában gyerekekkel?",
+          "a": "Sétáljanak végig az óvároson és a falai mentén, nézzék meg a Famagusta-kaput, és autózzanak fel Fikardouba, ahol két házmúzeum mutatja be a falusi életet. Nicosiában nincs strand, az erdei ösvényei pedig nehezek, ezért kisgyerekekkel leginkább egynapos kirándulásként jó a tengerpartról."
+        },
+        {
+          "q": "Mit csináljunk Nicosiában télen?",
+          "a": "Az óváros, hétköznap a Famagusta-kapu és a Machairas-kolostor nyitva van. Fikardouban karácsonyi vásár van, februárban és márciusban pedig zöldellnek az Agios Sozomenos körüli mezők. A tetőtéri bárok tavaszig zárva vannak."
+        },
+        {
+          "q": "Mit lehet ingyen csinálni Nicosiában?",
+          "a": "Az útmutatóban szinte mindent: az óvárost, a Famagusta-kaput, a Machairas-kolostort, Lazanias, Fikardou és Analiontas falvakat, valamint Agios Sozomenos romjait."
+        },
+        {
+          "q": "Át lehet sétálni Nicosia északi részére?",
+          "a": "Igen. A Ledra utca végén lévő átkelő gyalogosoknak való, és 2008 óta nyitva van. Vigyen útlevelet vagy személyi igazolványt, és mindkét oldalon mutassa fel."
+        },
+        {
+          "q": "Átvihetek bérautót északra?",
+          "a": "Csak olyan biztosítással, amely északra is érvényes, és sok, a Köztársaságban bérelt autónak nincs ilyen. Megfelelő papírok nélkül nem engedik át az átkelőn."
+        }
+      ]
+    }
+  }
+}
