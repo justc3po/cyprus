@@ -5,6 +5,7 @@
 // photos on Instagram only after a click, no ratings. Schema: BarOrPub at a beach (address, coordinates and phone where
 // known; no ratings or reviews), ItemList on the front and area pages, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
@@ -90,7 +91,7 @@ const shields = (q: Club) => [...q.features.filter((v) => v === "pool" || v === 
 ---
 <Base lang={lang} title={title} description={desc} path={urlClubs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="coral" title={h1} lead={head} crumbs={crumbs} img={area ? beachPic(area.slug).img : sectionPic.clubs} pos={area ? beachPic(area.slug).pos : undefined} alt={area ? "" : d.portal.alt} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
-  {c && x && area && <SectionTop slot="top" place lang={lang} tone="coral" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
+  {c && x && area && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `clubs/${c.slug}`)} tone="coral" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
     <PlaceActs map={clubMaps(c)} mapLabel={u.map} site={c.site} fb={c.fb} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {c && !cover(c) && <Arts only={[art.get(c)!.art]} />}
@@ -154,7 +155,7 @@ const shields = (q: Club) => [...q.features.filter((v) => v === "pool" || v === 
         <ul class="rlist">
           {inCArea(g.slug).map((q) => (
             <li class="card pad linkcard mini">
-              <MiniCard lang={lang} name={q.name} href={urlClub(lang, q)} kicker={clt(q, lang).kicker} desc={clt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <MiniCard lang={lang} gem={gemOf(lang, `clubs/${q.slug}`)} name={q.name} href={urlClub(lang, q)} kicker={clt(q, lang).kicker} desc={clt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

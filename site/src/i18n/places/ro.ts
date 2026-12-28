@@ -1322,6 +1322,15 @@ export const placesRo = {
       photos: "",
       posts: {},
     },
+    "juniper-mountain-retreat": {
+      name: "Juniper Mountain Retreat",
+      kicker: "O casă de sat veche de 300 de ani în Trimiklini, închiriată integral",
+      desc: "O casă de sat din Trimiklini, la poalele munților Troodos, veche de circa 300 de ani. Proprietarii au restaurat-o și au mobilat-o cu piese vechi și obiecte găsite; pe Instagram o prezintă drept casa de vacanță a unui designer de interior. Se închiriază integral prin Airbnb: trei dormitoare pentru cel mult opt persoane, bucătărie și o grădină împrejmuită cu piscină proprie.",
+      find: ["Ziduri de piatră, o ușă în arc și un tavan din trestie pe grinzi de lemn", "Piscină proprie în grădină, deschisă în lunile calde", "Un pat vechi cu baldachin într-unul din cele trei dormitoare", "O piață a satului lângă biserică; trasee, crame și taverne la câteva minute cu mașina"],
+      tip: "Rezervați prin pagina casei de pe Airbnb. Casa e doar pentru oaspeții ei: nu se fac vizite, iar petrecerile sunt interzise. Animalele de companie doar cu acordul gazdei, iar ședințele foto se stabilesc dinainte.",
+      photos: "Un video trece de la poartă prin grădină, pe lângă piscină și prin camere.",
+      posts: { "Dgc4V2YoaYs": "O plimbare prin casă, de @spacesbyalexa" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Ziduri antice și un muzeu sub o cupolă de cupru, lângă Coral Bay",

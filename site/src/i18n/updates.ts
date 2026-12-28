@@ -26,6 +26,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
       "beer-bars": "Beer bars: a new section with 37 bars and pubs in five areas, with a filter for live sport, own beer and winter opening, what is on tap, hours and a comparison table.",
+      "hidden-gem": "A new mark, “Hidden gem”, for little-known places worth the trip, in every section. The first is Juniper Mountain Retreat, a 300-year-old village house in Trimiklini that is rented whole, in the hotels and the places to visit.",
       "nalu-latchi": "NALU Latchi, a family beach resort that opened in Latchi in June 2026, in the hotels and the places to visit with the “Editors' choice” mark; GlassHouse in Ayia Napa and Aya Cooks in Limassol now carry the “Designer interior” mark.",
       "cards": "New list cards in every section: the description beside the main facts, a short line on what to order or what to do, written from each place’s own page, and all its labels in one row.",
       "paphos-5-days": "A plan for five days in Paphos, with all its places on the site. New pages for Maa-Palaiokastro, the old town of Paphos and Kykkos Monastery with Throni. Also new: the wine bar Passione in Paphos and PAUL by Famagusta Gate in Nicosia.",
@@ -85,6 +86,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
       "beer-bars": "Пивные бары: новый раздел — 37 баров и пабов в пяти районах с фильтром по спортивным трансляциям, своему пиву и работе зимой; что на кранах, часы работы и сравнительная таблица.",
+      "hidden-gem": "Новая отметка «Скрытая жемчужина» для малоизвестных мест, ради которых стоит съездить, — во всех разделах. Первая — у Juniper Mountain Retreat, деревенского дома возрастом около 300 лет в Тримиклини, который сдают целиком; он в отелях и в местах.",
       "nalu-latchi": "NALU Latchi — семейный курорт на пляже, открывшийся в Латчи в июне 2026 года, — в отелях и в местах с отметкой «Выбор редакции»; GlassHouse в Айя-Напе и Aya Cooks в Лимассоле получили отметку «Дизайнерский интерьер».",
       "cards": "Новые карточки в списках всех разделов: описание рядом с главными фактами, короткая строка «что заказать» или «чем заняться», написанная по странице самого места, и все метки места в одном ряду.",
       "paphos-5-days": "План на пять дней в Пафосе, и все его места есть на сайте. Новые страницы: Маа-Палеокастро, старый город Пафоса и монастырь Киккос с Трони. Ещё новое: винный бар Passione в Пафосе и PAUL у ворот Фамагусты в Никосии.",
@@ -144,6 +146,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
       "beer-bars": "Μπιραρίες: νέα ενότητα με 37 μπαρ και παμπ σε πέντε περιοχές, με φίλτρο για ζωντανούς αγώνες, δική τους μπίρα και ανοιχτά τον χειμώνα, τι έχουν στο βαρέλι, ωράριο και πίνακα σύγκρισης.",
+      "hidden-gem": "Νέα σήμανση «Κρυμμένο διαμάντι» για λιγότερο γνωστά μέρη που αξίζουν τη διαδρομή, σε όλες τις ενότητες. Πρώτο το Juniper Mountain Retreat, χωριάτικο σπίτι 300 χρόνων στην Τριμίκλινη που νοικιάζεται ολόκληρο, στα ξενοδοχεία και στα αξιοθέατα.",
       "nalu-latchi": "Το NALU Latchi, οικογενειακό θέρετρο στην παραλία που άνοιξε στο Λατσί τον Ιούνιο του 2026, στα ξενοδοχεία και στα αξιοθέατα με τη σήμανση «Επιλογή της σύνταξης»· το GlassHouse στην Αγία Νάπα και το Aya Cooks στη Λεμεσό έχουν πλέον τη σήμανση «Design με υπογραφή».",
       "cards": "Νέες κάρτες στις λίστες όλων των ενοτήτων: η περιγραφή δίπλα στα βασικά στοιχεία, μια σύντομη γραμμή για το τι να παραγγείλετε ή τι να κάνετε, γραμμένη από τη σελίδα του κάθε χώρου, και όλες οι ετικέτες του σε μία σειρά.",
       "paphos-5-days": "Ένα πρόγραμμα για πέντε μέρες στην Πάφο, με όλα τα μέρη του στον ιστότοπο. Νέες σελίδες για το Μάα-Παλαιόκαστρο, την παλιά πόλη της Πάφου και τη Μονή Κύκκου με το Θρόνι. Νέα είναι επίσης το wine bar Passione στην Πάφο και το PAUL δίπλα στην Πύλη Αμμοχώστου στη Λευκωσία.",
@@ -203,6 +206,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
       "beer-bars": "ברי בירה: מדור חדש עם 37 ברים ופאבים בחמישה אזורים, עם סינון לפי ספורט בשידור חי, בירת הבית ופתיחה בחורף, מה יש מהחבית, שעות וטבלת השוואה.",
+      "hidden-gem": "סימון חדש, \"פנינה נסתרת\", למקומות פחות מוכרים ששווה לנסוע אליהם, בכל המדורים. הראשון הוא Juniper Mountain Retreat, בית כפרי בן 300 שנה בטרימיקליני שמושכר בשלמותו, במלונות ובמקומות לביקור.",
       "nalu-latchi": "NALU Latchi, אתר נופש משפחתי על החוף שנפתח בלאצ'י ביוני 2026, במלונות ובמקומות לביקור עם הסימון \"בחירת המערכת\"; GlassHouse באיה נאפה ו־Aya Cooks בלימסול קיבלו את הסימון \"חלל מעוצב\".",
       "cards": "כרטיסים חדשים ברשימות של כל המדורים: התיאור לצד העובדות העיקריות, שורה קצרה על מה להזמין או מה לעשות, שנכתבה לפי הדף של כל מקום, וכל התוויות שלו בשורה אחת.",
       "paphos-5-days": "תוכנית לחמישה ימים בפאפוס, וכל המקומות שבה נמצאים באתר. עמודים חדשים: מאא־פלאיוקסטרו, העיר העתיקה של פאפוס ומנזר קיקוס עם תרוני. וגם: בר היין Passione בפאפוס ו־PAUL ליד שער פמגוסטה בניקוסיה.",
@@ -262,6 +266,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
       "beer-bars": "Bary piwne: nowy dział z 37 barami i pubami w pięciu rejonach, z filtrem sportu na żywo, własnego piwa i otwarcia zimą: co jest z beczki, godziny i tabela porównawcza.",
+      "hidden-gem": "Nowe oznaczenie „Ukryta perełka” dla mało znanych miejsc, do których warto pojechać, we wszystkich działach. Pierwsze dostał Juniper Mountain Retreat, trzystuletni wiejski dom w Trimiklini wynajmowany w całości, w hotelach i miejscach.",
       "nalu-latchi": "NALU Latchi, rodzinny resort przy plaży otwarty w Latchi w czerwcu 2026 roku, w hotelach i miejscach z oznaczeniem „Wybór redakcji”; GlassHouse w Ayia Napie i Aya Cooks w Limassolu mają teraz oznaczenie „Designerskie wnętrze”.",
       "cards": "Nowe karty na listach we wszystkich działach: opis obok najważniejszych faktów, krótka linijka o tym, co zamówić albo co robić, napisana na podstawie strony danego miejsca, i wszystkie jego oznaczenia w jednym rzędzie.",
       "paphos-5-days": "Plan na pięć dni w Pafos, a wszystkie jego miejsca są na naszej stronie. Nowe strony mają Maa-Palaiokastro, stare miasto w Pafos i klasztor Kykkos z Throni. Nowości to także bar winny Passione w Pafos i PAUL przy Bramie Famagusty w Nikozji.",
@@ -321,6 +326,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
       "beer-bars": "Bierbars: ein neuer Bereich mit 37 Bars und Pubs in fünf Regionen, mit Filter für Live-Sport, eigenes Bier und Öffnung im Winter, mit dem Angebot vom Fass, Öffnungszeiten und einer Vergleichstabelle.",
+      "hidden-gem": "Ein neues Zeichen, „Geheimtipp“, für wenig bekannte Orte, die die Fahrt lohnen, in allen Rubriken. Als Erstes trägt es Juniper Mountain Retreat, ein 300 Jahre altes Dorfhaus in Trimiklini, das nur im Ganzen vermietet wird, bei den Hotels und Orten.",
       "nalu-latchi": "NALU Latchi, ein Familienresort am Strand, das im Juni 2026 in Latchi eröffnet hat, bei den Hotels und Orten mit dem Zeichen „Tipp der Redaktion“; GlassHouse in Ayia Napa und Aya Cooks in Limassol tragen jetzt das Zeichen „Designer-Interieur“.",
       "cards": "Neue Karten in den Listen aller Bereiche: die Beschreibung neben den wichtigsten Fakten, eine kurze Zeile, was man bestellen oder unternehmen kann, geschrieben nach der Seite des jeweiligen Ortes, und alle seine Kennzeichen in einer Reihe.",
       "paphos-5-days": "Ein Plan für fünf Tage in Paphos, mit allen seinen Orten auf der Website. Neue Seiten zu Maa-Palaiokastro, zur Altstadt von Paphos und zum Kloster Kykkos mit Throni. Ebenfalls neu: die Weinbar Passione in Paphos und PAUL am Famagusta-Tor in Nikosia.",
@@ -380,6 +386,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
       "beer-bars": "Ölbarer: en ny avdelning med 37 barer och pubar i fem områden, med filter för livesport, egen öl och vinteröppet, vad som finns på fat, öppettider och en tabell där du kan jämföra dem.",
+      "hidden-gem": "En ny märkning, ”Dold pärla”, för mindre kända platser som är värda resan, i alla avdelningar. Först ut är Juniper Mountain Retreat, ett 300 år gammalt byhus i Trimiklini som hyrs ut i sin helhet, bland hotellen och platserna.",
       "nalu-latchi": "NALU Latchi, en familjeresort vid stranden som öppnade i Latchi i juni 2026, bland hotellen och platserna med märkningen ”Redaktionens val”; GlassHouse i Ayia Napa och Aya Cooks i Limassol har nu märkningen ”Designad inredning”.",
       "cards": "Nya kort i listorna i alla avdelningar: beskrivningen bredvid de viktigaste fakta, en kort rad om vad man kan beställa eller göra, skriven utifrån ställets egen sida, och alla dess märkningar på en rad.",
       "paphos-5-days": "En plan för fem dagar i Pafos, med alla platserna på webbplatsen. Nya sidor om Maa-Palaiokastro, gamla stan i Pafos och Kykkosklostret med Throni. Också nytt: vinbaren Passione i Pafos och PAUL vid Famagustaporten i Nicosia.",
@@ -439,6 +446,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
       "beer-bars": "Baruri de bere: o secțiune nouă cu 37 de baruri și puburi din cinci zone, cu un filtru pentru sport în direct, bere proprie și baruri deschise iarna, cu ce e la halbă, programul și un tabel în care le poți compara.",
+      "hidden-gem": "Un marcaj nou, „Perlă ascunsă”, pentru locuri puțin cunoscute care merită drumul, în toate secțiunile. Primul îl are Juniper Mountain Retreat, o casă de sat veche de 300 de ani în Trimiklini, închiriată integral, la hoteluri și locuri de vizitat.",
       "nalu-latchi": "NALU Latchi, un resort de familie pe plajă deschis în Latchi în iunie 2026, la hoteluri și locuri de vizitat, cu marcajul „Alegerea redacției”; GlassHouse din Ayia Napa și Aya Cooks din Limassol au acum marcajul „Interior de designer”.",
       "cards": "Carduri noi în listele tuturor secțiunilor: descrierea alături de faptele principale, un rând scurt despre ce să comandați sau ce să faceți, scris după pagina fiecărui loc, și toate etichetele locului pe un singur rând.",
       "paphos-5-days": "Un plan pentru cinci zile în Paphos, cu toate locurile lui pe site. Pagini noi pentru Maa-Palaiokastro, orașul vechi din Paphos și Mănăstirea Kykkos cu Throni. Tot noi: wine barul Passione din Paphos și PAUL de lângă Poarta Famagusta, în Nicosia.",
@@ -498,6 +506,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
       "beer-bars": "Bars à bières : une nouvelle rubrique de 37 bars et pubs dans cinq secteurs, avec un filtre pour le sport en direct, la bière maison et l’ouverture en hiver, ce qu’il y a à la pression, les horaires et un tableau comparatif.",
+      "hidden-gem": "Une nouvelle mention, « Pépite cachée », pour des lieux peu connus qui valent le détour, dans toutes les rubriques. La première va à Juniper Mountain Retreat, une maison de village de 300 ans à Trimiklini louée en entier, dans les hôtels et les lieux à visiter.",
       "nalu-latchi": "NALU Latchi, un complexe familial en bord de plage ouvert à Latchi en juin 2026, dans les hôtels et les lieux à visiter avec la mention « Choix de la rédaction » ; GlassHouse à Ayia Napa et Aya Cooks à Limassol portent désormais la mention « Intérieur design ».",
       "cards": "Nouvelles fiches dans les listes de toutes les rubriques : la description à côté des faits principaux, une courte ligne sur ce qu’il faut commander ou faire, rédigée d’après la page de chaque lieu, et toutes ses étiquettes sur une seule ligne.",
       "paphos-5-days": "Un programme de cinq jours à Paphos, avec tous ses lieux sur le site. De nouvelles pages sur Maa-Palaiokastro, la vieille ville de Paphos et le monastère de Kykkos avec Throni. Autres nouveautés : le bar à vin Passione à Paphos et PAUL près de la porte de Famagouste à Nicosie.",
@@ -557,6 +566,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
       "beer-bars": "Sörözők: új rovat 37 bárral és pubbal öt területen, szűrővel az élő sportra, a saját sörre és a téli nyitvatartásra, a csapolt kínálattal, a nyitvatartással és egy összehasonlító táblázattal.",
+      "hidden-gem": "Új jelölés, a „Rejtett gyöngyszem” a kevéssé ismert, de az utat megérő helyeknek, minden rovatban. Az első a Juniper Mountain Retreat, egy háromszáz éves, csak egészben bérelhető falusi ház Trimikliniben, a szállodák és a látnivalók között.",
       "nalu-latchi": "A NALU Latchi, a 2026 júniusában Latchiban megnyílt családi strandüdülő, a szállodák és a látnivalók között, „A szerkesztőség választása” jelöléssel; a GlassHouse Ayia Napában és az Aya Cooks Limassolban mostantól a „Tervezői enteriőr” jelölést viseli.",
       "cards": "Új kártyák minden rovat listáiban: a leírás a fő adatok mellett, egy rövid sor arról, mit érdemes rendelni vagy csinálni, az adott hely saját oldala alapján, és a hely összes címkéje egy sorban.",
       "paphos-5-days": "Ötnapos terv Páfoszhoz, amelynek minden helye megtalálható az oldalon. Új oldalak: Maa-Palaiokastro, Páfosz óvárosa és a Kykkos-kolostor Thronival. Szintén új: a páfoszi Passione borbár és a PAUL a nicosiai Famagusta-kapunál.",

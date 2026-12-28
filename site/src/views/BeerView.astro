@@ -4,6 +4,7 @@
 // and filters work as on the pages of bars with a view (FilterBar). Our own text from the facts and their sources,
 // photos on Instagram only after a click, no ratings. Schema: BarOrPub (Brewery for a brewery), ItemList, FAQ.
 import Base from "../layouts/Base.astro";
+import { gemOf } from "../lib/gems";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
@@ -77,7 +78,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={title} description={desc} path={urlBeer(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {page.kind === "index" && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.beer} alt={d.portal.alt} pos="50% 55%" jump={{ href: "#tbl-h", label: ix.tableH }} />}
-  {b && x && <SectionTop slot="top" place lang={lang} tone="mustard" title={h1} kicker={x.kicker} mark={b.pick ? mark : undefined} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
+  {b && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `beer/${b.slug}`)} tone="mustard" title={h1} kicker={x.kicker} mark={b.pick ? mark : undefined} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
     <PlaceActs map={pubMaps(b)} mapLabel={u.map} site={b.site} fb={b.fb} lang={lang} photos={b.posts.length ? u.load : undefined} />
   </SectionTop>}
   {b && !cover(b) && <Arts only={[art.get(b.slug)!.art]} />}
@@ -143,7 +144,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <div class="spots">
           {inBeerArea(a).map((q) => { const y = bt(q, lang); return (
             <section class="card pad spot mini" id={q.slug} data-kind={[...(q.sport ? ["sport"] : []), ...(q.pick ? ["pick"] : []), ...(q.own ? ["own"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <MiniCard lang={lang} name={q.name} href={urlPub(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
+              <MiniCard lang={lang} gem={gemOf(lang, `beer/${q.slug}`)} name={q.name} href={urlPub(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
                 facts={factsOf([u.f.kind, [u.kind[q.kind]], "strong"], [CW[lang].order, lineOf("beer", q.slug, lang)])}
                 shields={[q.sport && u.tags.sport, q.own && u.tags.own, u.winter[q.winter], ...q.tags.map((g) => u.tags[g])]} />
               <CardActs mapHref={pubMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlPub(lang, q)}#photos` : undefined} photosLabel={u.load} />

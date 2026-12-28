@@ -5,6 +5,7 @@
 // src/data/bikes/ and their sources, photos on Instagram only after a click, no ratings. Schema: AutoRental without
 // ratings or reviews, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
@@ -87,7 +88,7 @@ const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season
 ---
 <Base lang={lang} title={title} description={desc} path={urlBikes(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="clay" title={h1} lead={head} crumbs={crumbs} img={town ? townPic(town.slug).img : sectionPic.bikes} pos={town ? townPic(town.slug).pos : undefined} alt={town ? "" : pt(lang).alt["bikes-akamas-track"]} jump={town || rx ? undefined : RULES ? { href: urlRules(lang), label: rulesWord } : undefined} />}
-  {c && x && town && <SectionTop slot="top" place lang={lang} tone="clay" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
+  {c && x && town && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `bikes/${c.slug}`)} tone="clay" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
     <PlaceActs map={bikeMaps(c, town)} mapLabel={u.map} site={c.site} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {c && !cover(c) && <Arts only={[art.get(c)!.art]} />}
@@ -169,7 +170,7 @@ const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season
         <ul class="rlist">
           {inBTown(g.slug).map((q) => (
             <li class="card pad linkcard mini">
-              <MiniCard lang={lang} name={q.name} href={urlC(lang, q)} kicker={ct(q, lang).kicker} desc={ct(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlC(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <MiniCard lang={lang} gem={gemOf(lang, `bikes/${q.slug}`)} name={q.name} href={urlC(lang, q)} kicker={ct(q, lang).kicker} desc={ct(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlC(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={bikeMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

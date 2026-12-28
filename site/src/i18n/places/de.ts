@@ -1318,6 +1318,15 @@ export const placesDe = {
       photos: "",
       posts: {},
     },
+    "juniper-mountain-retreat": {
+      name: "Juniper Mountain Retreat",
+      kicker: "Ein 300 Jahre altes Dorfhaus in Trimiklini, nur im Ganzen zu mieten",
+      desc: "Ein rund 300 Jahre altes Dorfhaus in Trimiklini am Fuß des Troodos. Die Besitzer haben es restauriert und mit alten Möbeln und Fundstücken eingerichtet; auf Instagram stellen sie es als Ferienhaus eines Interior-Designers vor. Es wird über Airbnb im Ganzen vermietet: drei Schlafzimmer für bis zu acht Personen, eine Küche und ein umzäunter Garten mit eigenem Pool.",
+      find: ["Steinmauern, ein Rundbogen und eine Schilfdecke auf Holzbalken", "Ein eigener Pool im Garten, in den warmen Monaten geöffnet", "Ein altes Himmelbett in einem der drei Schlafzimmer", "Ein Dorfmarkt an der Kirche; Wanderwege, Weingüter und Tavernen in kurzer Fahrt"],
+      tip: "Gebucht wird über die Airbnb-Seite des Hauses. Es ist nur für seine Gäste da: Besichtigungen gibt es nicht, Partys sind verboten. Haustiere nur nach Absprache mit dem Gastgeber, Fotoshootings müssen vorher abgesprochen werden.",
+      photos: "Ein Video führt vom Tor durch den Garten, am Pool vorbei und durch die Zimmer.",
+      posts: { "Dgc4V2YoaYs": "Ein Gang durchs Haus, von @spacesbyalexa" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Antike Mauern und ein Museum unter einer Kupferkuppel bei der Coral Bay",

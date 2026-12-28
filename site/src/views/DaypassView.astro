@@ -4,6 +4,7 @@
 // src/data/daypass/ and their sources, photos on Instagram only after a click, no ratings. Schema: Hotel (no ratings)
 // with the day pass as an Offer when the hotel gave a price; FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import { gemOf } from "../lib/gems";
 import GuideLinks from "../components/GuideLinks.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import Base from "../layouts/Base.astro";
@@ -84,7 +85,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
 ---
 <Base lang={lang} title={title} description={desc} path={urlDp(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!h && <SectionTop slot="top" lang={lang} tone="aqua" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.dp} alt={pt(lang).alt["daypass-coral-bay-pool"]} jump={{ href: "#tbl-h", label: ix.tableH }} />}
-  {h && x && <SectionTop slot="top" place lang={lang} tone="aqua" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(h)} alt={h.name} michelin={michelinOf("dp", h.slug, lang)} art={art.get(h)!.art} arttone={art.get(h)!.tone}>
+  {h && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `dp/${h.slug}`)} tone="aqua" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(h)} alt={h.name} michelin={michelinOf("dp", h.slug, lang)} art={art.get(h)!.art} arttone={art.get(h)!.tone}>
     <PlaceActs map={hotelMaps(h)} mapLabel={u.map} site={h.site} lang={lang} photos={h.posts.length ? u.load : undefined} />
   </SectionTop>}
   {h && !cover(h) && <Arts only={[art.get(h)!.art]} />}
@@ -156,7 +157,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
         <ul class="rlist">
           {inDpTown(g).map((q) => (
             <li class="card pad linkcard mini">
-              <MiniCard lang={lang} name={q.name} href={urlHotel(lang, q)} kicker={ht(q, lang).kicker} desc={ht(q, lang).desc} facts={facts(q)} shields={perks(q)} img={cover(q)} {...art.get(q)!} michelin={michelinOf("dp", q.slug, lang)} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <MiniCard lang={lang} gem={gemOf(lang, `dp/${q.slug}`)} name={q.name} href={urlHotel(lang, q)} kicker={ht(q, lang).kicker} desc={ht(q, lang).desc} facts={facts(q)} shields={perks(q)} img={cover(q)} {...art.get(q)!} michelin={michelinOf("dp", q.slug, lang)} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

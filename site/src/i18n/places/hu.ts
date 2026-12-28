@@ -1317,6 +1317,15 @@ export const placesHu = {
       photos: "",
       posts: {},
     },
+    "juniper-mountain-retreat": {
+      name: "Juniper Mountain Retreat",
+      kicker: "Háromszáz éves falusi ház Trimikliniben, csak egészben bérelhető",
+      desc: "Nagyjából 300 éves falusi ház Trimikliniben, a Troodos lábánál. A tulajdonosok felújították, és régi bútorokkal, talált tárgyakkal rendezték be; az Instagramon egy belsőépítész nyaralójaként mutatják be. Az Airbnb-n egészben lehet kibérelni: három hálószoba legfeljebb nyolc főnek, konyha és bekerített kert saját medencével.",
+      find: ["Kőfalak, íves ajtónyílás és fagerendákon nyugvó nádmennyezet", "Saját medence a kertben, a meleg hónapokban nyitva", "Régi baldachinos ágy a három hálószoba egyikében", "Falusi piac a templom mellett; ösvények, borászatok és tavernák rövid autóútra"],
+      tip: "Az Airbnb-n, a ház oldalán lehet foglalni. A ház csak a vendégeké: megnézni nem lehet, bulit tartani tilos. Háziállat csak a házigazdával egyeztetve, fotózást előre kell egyeztetni.",
+      photos: "Egy videó a kaputól a kerten és a medencén át a szobákig vezet.",
+      posts: { "Dgc4V2YoaYs": "Séta a házban, @spacesbyalexa bejegyzése" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Ókori falak és egy múzeum rézkupola alatt, Coral Bay mellett",

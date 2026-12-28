@@ -4,6 +4,7 @@
 // the facts in src/data/beaches/ and their sources, photos on Instagram only after a click, no ratings. Schema: Beach
 // with its coordinates (no ratings or reviews), ItemList on the front and area pages, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
 import CardActs from "../components/CardActs.astro";
@@ -84,7 +85,7 @@ const shields = (q: Beach) => [q.blueFlag && `${u.blueFlag} ${q.blueFlag}`, q.li
 ---
 <Base lang={lang} title={title} description={desc} path={urlBeaches(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="sky" title={h1} lead={head} crumbs={crumbs} img={area ? beachPic(area.slug).img : sectionPic.beaches} pos={area ? beachPic(area.slug).pos : "50% 40%"} alt={area ? "" : BE[lang].portal.alt} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
-  {c && x && <SectionTop slot="top" place lang={lang} tone="sky" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={coverOf("beaches", c.area, c.slug)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
+  {c && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `beaches/${c.area}/${c.slug}`)} tone="sky" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={coverOf("beaches", c.area, c.slug)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
     <PlaceActs map={beachMaps(c)} mapLabel={u.map} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {c && !coverOf("beaches", c.area, c.slug) && <Arts only={[art.get(c)!.art]} />}
@@ -145,7 +146,7 @@ const shields = (q: Beach) => [q.blueFlag && `${u.blueFlag} ${q.blueFlag}`, q.li
         <ul class="rlist">
           {inBArea(g.slug).map((q) => (
             <li class="card pad linkcard mini">
-              <MiniCard lang={lang} name={q.name} href={urlBeach(lang, q)} kicker={bet(q, lang).kicker} desc={bet(q, lang).desc} facts={facts(q)} shields={shields(q)} img={coverOf("beaches", q.area, q.slug)} {...art.get(q)!} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <MiniCard lang={lang} gem={gemOf(lang, `beaches/${q.area}/${q.slug}`)} name={q.name} href={urlBeach(lang, q)} kicker={bet(q, lang).kicker} desc={bet(q, lang).desc} facts={facts(q)} shields={shields(q)} img={coverOf("beaches", q.area, q.slug)} {...art.get(q)!} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

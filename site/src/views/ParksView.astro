@@ -5,6 +5,7 @@
 // (ClubsView): our own text from the facts and their sources, photos on Instagram only after a click, no ratings.
 // Schema: AmusementPark (address, coordinates, phone and price range where known; no ratings), ItemList, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
@@ -96,7 +97,7 @@ const shields = (q: Row) => extras(q.features.filter((v) => ["slides", "wave-poo
 ---
 <Base lang={lang} title={title} description={desc} path={urlParks(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="sun" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.parks} alt={d.portal.alt} jump={{ href: "#tbl-h", label: ix.tableH }} />}
-  {c && x && <SectionTop slot="top" place lang={lang} tone="sun" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={mine!.cover} alt={c.name} art={art.get(c.slug)!.art} arttone={art.get(c.slug)!.tone}>
+  {c && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `parks/${c.slug}`)} tone="sun" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={mine!.cover} alt={c.name} art={art.get(c.slug)!.art} arttone={art.get(c.slug)!.tone}>
     <PlaceActs map={parkMaps(c)} mapLabel={u.map} site={c.site} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {mine && !mine.cover && <Arts only={[art.get(mine.id)!.art]} />}
@@ -155,7 +156,7 @@ const shields = (q: Row) => extras(q.features.filter((v) => ["slides", "wave-poo
         <ul class="rlist">
           {g.items.map((q) => (
             <li class="card pad linkcard mini">
-              <MiniCard lang={lang} name={q.name} href={q.href} kicker={q.kicker} desc={q.desc} facts={facts(q)} shields={shields(q)} img={q.cover} {...art.get(q.id)!} photosHref={q.mapPhotos} photosLabel={u.load} />
+              <MiniCard lang={lang} gem={gemOf(lang, `parks/${q.id}`, `dp/${q.id}`, `clubs/${q.id}`)} name={q.name} href={q.href} kicker={q.kicker} desc={q.desc} facts={facts(q)} shields={shields(q)} img={q.cover} {...art.get(q.id)!} photosHref={q.mapPhotos} photosLabel={u.load} />
               {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />}
             </li>
           ))}

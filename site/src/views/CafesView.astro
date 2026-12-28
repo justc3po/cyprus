@@ -5,6 +5,7 @@
 // the page of a place as a restaurant's. Our own text from the listed sources, photos on Instagram only after a click,
 // no ratings. Schema: CafeOrCoffeeShop or Bakery, ItemList, FAQ = visible text.
 import Base from "../layouts/Base.astro";
+import { gemOf } from "../lib/gems";
 import SectionTop from "../components/SectionTop.astro";
 import GuideLinks from "../components/GuideLinks.astro";
 import PlaceActs from "../components/PlaceActs.astro";
@@ -75,7 +76,7 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
 ---
 <Base lang={lang} title={title} description={desc} path={urlCafes(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="clay" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.cafes} alt={d.portal.alt} pos="50% 55%" />}
-  {c && x && mine && <SectionTop slot="top" place lang={lang} tone="clay" title={h1} kicker={x.kicker} mark={c.pick ? f.pick.label : undefined} lead={lead} crumbs={crumbs} cover={cover(mine)} alt={h1} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
+  {c && x && mine && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `cafes/${c.slug}`)} tone="clay" title={h1} kicker={x.kicker} mark={c.pick ? f.pick.label : undefined} lead={lead} crumbs={crumbs} cover={cover(mine)} alt={h1} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
     <PlaceActs map={maps(mine)} mapLabel={fu.map} site={c.site} fb={c.fb} lang={lang} photos={c.posts.length ? fu.load : undefined} />
   </SectionTop>}
   {mine && !cover(mine) && <Arts only={[art.get(mine.q)!.art]} />}
@@ -149,7 +150,7 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
         <div class="spots">
           {inCafeTown(w.slug).map((i) => { const y = cft(i.q, lang); return (
             <section class="card pad spot mini" id={i.q.slug} data-kind={[...(i.q.pick ? ["pick"] : []), ...i.kinds].join(" ")} aria-labelledby={`n-${i.q.slug}`}>
-              <MiniCard lang={lang} name={i.q.name} href={urlItem(lang, i)} hid={`n-${i.q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(i)} {...art.get(i.q)!} mark={i.q.pick ? f.pick.label : undefined}
+              <MiniCard lang={lang} gem={gemOf(lang, i.own ? `cafes/${i.q.slug}` : `food/${"town" in i.q ? i.q.town : ""}/${i.q.slug}`)} name={i.q.name} href={urlItem(lang, i)} hid={`n-${i.q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(i)} {...art.get(i.q)!} mark={i.q.pick ? f.pick.label : undefined}
                 facts={factsOf([CW[lang].there, i.kinds.map((k) => u.kinds[k])], [CW[lang].order, lineOf(i.own ? "cafes" : "restaurants", i.q.slug, lang)])}
                 shields={[i.q.since && `${fu.since} ${i.q.since}`]} />
               <CardActs mapHref={maps(i)} mapLabel={`${fu.map}: ${i.q.name}`} site={i.q.site} fb={i.q.fb} lang={lang} name={i.q.name} photosHref={i.q.posts.length ? `${urlItem(lang, i)}#photos` : undefined} photosLabel={fu.load} />

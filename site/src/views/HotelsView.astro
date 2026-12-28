@@ -3,6 +3,7 @@
 // hotel has (editors' choice, heated pool, day pass, a spa for visitors, adults only); they only hide cards, the HTML has
 // them all. A card leads to the hotel's page in the day passes or the places to visit. Schema: ItemList; FAQ = visible text.
 import Base from "../layouts/Base.astro";
+import { gemOf } from "../lib/gems";
 import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
@@ -52,7 +53,7 @@ const n = (k: string) => STAYS.filter((x) => kindsOf(x).includes(k)).length;
       <div class="spots">
         {inStayArea(r).map((x) => { const c = cards.get(x)!; return (
           <section class="card pad spot mini" id={x.id} data-types={kindsOf(x).join(" ")} aria-labelledby={`n-${x.id}`}>
-            <MiniCard lang={lang} name={c.name} href={c.href} hid={`n-${x.id}`} kicker={c.k} desc={c.d} facts={c.facts} shields={c.shields} img={c.cover} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} />
+            <MiniCard lang={lang} gem={gemOf(lang, `places/${x.id}`, `dp/${x.dp?.slug ?? x.id}`)} name={c.name} href={c.href} hid={`n-${x.id}`} kicker={c.k} desc={c.d} facts={c.facts} shields={c.shields} img={c.cover} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} />
             <CardActs mapHref={c.map} mapLabel={u.mapLabel(c.name)} site={c.site} fb={c.fb} lang={lang} name={c.name} photosLabel={u.load} />
           </section>
         ); })}

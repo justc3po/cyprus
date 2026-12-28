@@ -4,6 +4,7 @@
 // on the diving pages (FilterBar). Our own text from the facts and their sources, photos on Instagram only after a
 // click, no ratings. Schema: BarOrPub for a bar, ItemList, FAQ = visible text.
 import Base from "../layouts/Base.astro";
+import { gemOf } from "../lib/gems";
 import SectionTop from "../components/SectionTop.astro";
 import GuideLinks from "../components/GuideLinks.astro";
 import PlaceActs from "../components/PlaceActs.astro";
@@ -79,7 +80,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={title} description={desc} path={urlRoofs(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {page.kind === "index" && <SectionTop slot="top" lang={lang} tone="coral" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.rooftops} alt={d.portal.alt} pos="50% 62%" jump={{ href: "#tbl-h", label: ix.tableH }} />}
-  {b && x && <SectionTop slot="top" place lang={lang} tone="coral" title={h1} kicker={x.kicker} mark={b.pick ? mark : undefined} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
+  {b && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `rooftops/${b.slug}`)} tone="coral" title={h1} kicker={x.kicker} mark={b.pick ? mark : undefined} lead={lead} crumbs={crumbs} cover={cover(b)} alt={h1} art={art.get(b.slug)!.art} arttone={art.get(b.slug)!.tone}>
     <PlaceActs map={barMaps(b)} mapLabel={u.map} site={b.site} fb={b.fb} lang={lang} photos={b.posts.length ? u.load : undefined} />
   </SectionTop>}
   {b && !cover(b) && <Arts only={[art.get(b.slug)!.art]} />}
@@ -145,7 +146,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <div class="spots">
           {inRoofArea(a).map((q) => { const y = rt(q, lang); return (
             <section class="card pad spot mini" id={q.slug} data-kind={[...(q.pick ? ["pick"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <MiniCard lang={lang} name={q.name} href={urlBar(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
+              <MiniCard lang={lang} gem={gemOf(lang, `rooftops/${q.slug}`)} name={q.name} href={urlBar(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
                 facts={factsOf([u.f.floor, [q.floor != null && u.floor(F(q.floor)), q.ground && u.ground].flatMap((s) => s || []), "strong"], [CW[lang].order, lineOf("rooftops", q.slug, lang)])}
                 shields={[u.winter[q.winter], ...q.tags.filter((g) => g !== "dinner").map((g) => u.tags[g])]} />
               <CardActs mapHref={barMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlBar(lang, q)}#photos` : undefined} photosLabel={u.load} />

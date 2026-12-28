@@ -1326,6 +1326,15 @@ export const placesPl = {
       photos: "",
       posts: {},
     },
+    "juniper-mountain-retreat": {
+      name: "Juniper Mountain Retreat",
+      kicker: "Trzystuletni wiejski dom w Trimiklini, wynajmowany w całości",
+      desc: "Wiejski dom w Trimiklini u stóp Troodos, liczący około 300 lat. Właściciele odnowili go i urządzili starymi meblami i znaleziskami; na Instagramie przedstawiają go jako dom wakacyjny projektanta wnętrz. Wynajmuje się go w całości przez Airbnb: trzy sypialnie dla najwyżej ośmiu osób, kuchnia i ogrodzony ogród z własnym basenem.",
+      find: ["Kamienne ściany, łukowe przejście i sufit z trzciny na drewnianych belkach", "Własny basen w ogrodzie, czynny w ciepłych miesiącach", "Stare łóżko z baldachimem w jednej z trzech sypialni", "Wiejski targ przy kościele; szlaki, winnice i tawerny kilka minut samochodem"],
+      tip: "Rezerwacja przez stronę domu na Airbnb. To dom tylko dla gości: nie da się wpaść go obejrzeć, a imprezy są zabronione. Zwierzęta tylko po uzgodnieniu z gospodarzem, a sesje zdjęciowe trzeba uzgodnić wcześniej.",
+      photos: "Film prowadzi od furtki przez ogród i basen do pokoi.",
+      posts: { "Dgc4V2YoaYs": "Spacer po domu – @spacesbyalexa" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Starożytne mury i muzeum pod miedzianą kopułą przy Coral Bay",

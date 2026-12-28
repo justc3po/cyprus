@@ -1315,6 +1315,15 @@ export const placesFr = {
       photos: "",
       posts: {},
     },
+    "juniper-mountain-retreat": {
+      name: "Juniper Mountain Retreat",
+      kicker: "Une maison de village de 300 ans à Trimiklini, louée en entier",
+      desc: "Une maison de village d'environ 300 ans à Trimiklini, au pied du Troodos. Ses propriétaires l'ont restaurée et garnie de meubles anciens et de trouvailles ; sur Instagram, ils la présentent comme la maison de vacances d'un architecte d'intérieur. Elle se loue en entier sur Airbnb : trois chambres pour huit personnes au plus, une cuisine et un jardin clos avec sa propre piscine.",
+      find: ["Des murs de pierre, une porte en arc et un plafond de roseaux sur des poutres", "Une piscine privée dans le jardin, ouverte pendant les mois chauds", "Un lit à baldaquin ancien dans l'une des trois chambres", "Un marché de village près de l'église ; sentiers, domaines viticoles et tavernes à quelques minutes en voiture"],
+      tip: "Réservez via la page de la maison sur Airbnb. La maison est réservée à ses hôtes : pas de visites, et les fêtes sont interdites. Animaux seulement avec l'accord de l'hôte ; les séances photo se conviennent à l'avance.",
+      photos: "Une vidéo passe du portail au jardin, à la piscine puis aux pièces.",
+      posts: { "Dgc4V2YoaYs": "Une visite de la maison, par @spacesbyalexa" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Des murs antiques et un musée sous une coupole de cuivre, près de Coral Bay",

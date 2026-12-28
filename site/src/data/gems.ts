@@ -1,0 +1,7 @@
+// "Hidden gem": a little-known place the editors found worth the trip, marked with a plate on its list card and its own
+// page in every section where it is listed. One line per card, as "section/key": food/<town>/<slug>, cafes/<slug>,
+// beer/<slug>, rooftops/<slug>, beaches/<area>/<slug>, clubs/<slug>, bikes/<slug>, dp/<slug>, spa/<slug>, golf/<slug>,
+// diving/<slug>, wineries/<slug>, parks/<slug>, hikes/<id>, places/<id> (a place that is also a hotel shows in /hotels/ too).
+export const GEMS = new Set<string>([
+  "places/juniper-mountain-retreat", // a 300-year-old village house in Trimiklini, from a reel the editors were sent (28 Dec 2026)
+]);

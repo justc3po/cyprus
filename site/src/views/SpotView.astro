@@ -3,6 +3,7 @@
 // Instagram after a click, questions, sources and the places nearby. Coordinates, ticket, map link, website and posts
 // come from data/places.ts, so the card in the list and this page never differ. Schema: TouristAttraction, FAQ = visible text.
 import { michelinOf } from "../lib/hotels";
+import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
@@ -46,7 +47,7 @@ const jsonld = [breadcrumbLd(Astro.site, crumbs), spotLd, ...(faq.length ? [faqL
 const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 ---
 <Base lang={lang} title={x.seoTitle} description={x.desc} path={urlPlaces(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
-  <SectionTop slot="top" place lang={lang} tone={p.tone ?? "olive"} title={c.name} kicker={c.kicker} lead={x.lead} crumbs={crumbs} cover={cover} alt={c.name} art={art} mark={isPick(s) ? F[lang].pick.label : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}>
+  <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `places/${s.id}`)} tone={p.tone ?? "olive"} title={c.name} kicker={c.kicker} lead={x.lead} crumbs={crumbs} cover={cover} alt={c.name} art={art} mark={isPick(s) ? F[lang].pick.label : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}>
     <PlaceActs map={spotMaps(s)} mapLabel={u.map} site={s.site} fb={s.fb} lang={lang} photos={s.posts.length ? u.load : undefined} />
   </SectionTop>
   {!cover && <Arts only={[art]} />}

@@ -5,6 +5,7 @@
 // Our own text from the facts and their sources, photos on Instagram only after a click, no ratings.
 // Schema: TouristAttraction for a site, ItemList, FAQ = visible text.
 import Base from "../layouts/Base.astro";
+import { gemOf } from "../lib/gems";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
@@ -80,7 +81,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 <Base lang={lang} title={title} description={desc} path={urlDiving(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {page.kind === "index" && <SectionTop slot="top" lang={lang} tone="sea" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.diving} alt={d.portal.alt} jump={{ href: urlDiveGuide(lang), label: gd.crumb }} />}
   {guide && <SectionTop slot="top" lang={lang} tone="sea" title={h1} lead={lead} crumbs={crumbs} img={divePic("guide").img} pos={divePic("guide").pos} alt="" />}
-  {s && x && <SectionTop slot="top" place lang={lang} tone="sea" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(s)} alt={h1} art={art.get(s.slug)!.art} arttone={art.get(s.slug)!.tone}>
+  {s && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `diving/${s.slug}`)} tone="sea" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(s)} alt={h1} art={art.get(s.slug)!.art} arttone={art.get(s.slug)!.tone}>
     <PlaceActs map={siteMaps(s)} mapLabel={u.map} site={s.site} fb={s.fb} lang={lang} photos={s.posts.length ? u.load : undefined} />
   </SectionTop>}
   {s && !cover(s) && <Arts only={[art.get(s.slug)!.art]} />}
@@ -181,7 +182,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <div class="spots">
           {inDiveArea(a).map((q) => { const y = vt(q, lang), n = siteName(q, lang); return (
             <section class="card pad spot mini" id={q.slug} data-level={q.level} data-kind={[...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <MiniCard lang={lang} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!}
+              <MiniCard lang={lang} gem={gemOf(lang, `diving/${q.slug}`)} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!}
                 facts={factsOf([u.f.depth, depth(q), "strong"], [u.f.level, levelName(q, lang)], [CW[lang].todo, lineOf("diving", q.slug, lang)])}
                 shields={[u.access[q.access], q.snorkel && q.level !== "mask" && u.f.snorkel]} />
               <CardActs mapHref={siteMaps(q)} mapLabel={`${u.map}: ${n}`} site={q.site ?? spotOf(q)?.site} fb={q.fb ?? spotOf(q)?.fb} lang={lang} name={n} photosHref={posts(q) ? `${urlSite(lang, q)}#photos` : undefined} photosLabel={u.load} />

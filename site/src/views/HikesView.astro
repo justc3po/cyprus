@@ -1,5 +1,6 @@
 ---
 import { fit, longestWord } from "../lib/fit";
+import { gemOf } from "../lib/gems";
 // Hikes: one static page with every trail as a card, grouped by area (lib/hikes.ts). Each card gives length, walking
 // time, difficulty, loop or one way, what you see on the way, a practical line and the start of the trail on Google Maps;
 // a closed trail says so (winter closures in Troodos come and go, data/hikes.ts keeps the date and the source). The area
@@ -76,7 +77,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
           const x = ht(h, lang), s = status(h), [a, b] = hours(h.minutes, lang), ig = !!h.posts?.length && !!x.photos;
           return (
             <section class="card pad spot mini" id={h.id} data-level={h.difficulty} aria-labelledby={`n-${h.id}`}>
-              <MiniCard lang={lang} name={x.name} hid={`n-${h.id}`} kicker={x.kicker} desc={x.desc} img={hikeCover(h)} {...art.get(h)!} mark={h.popular ? u.popular : undefined}
+              <MiniCard lang={lang} gem={gemOf(lang, `hikes/${h.id}`)} name={x.name} hid={`n-${h.id}`} kicker={x.kicker} desc={x.desc} img={hikeCover(h)} {...art.get(h)!} mark={h.popular ? u.popular : undefined}
                 facts={[...(s && h.status.kind !== "open" ? [{ l: ix.cols.status, v: s, c: "shut", href: h.status.source }] : []), ...factsOf(
                   [ix.cols.level, u.levels[h.difficulty], `lvl ${h.difficulty}`], [ix.cols.length, [u.km(num(h.km, lang)), h.loop ? u.loop : u.linear], "strong"], [ix.cols.time, u.time(a, b), "strong"],
                   [CW[lang].todo, lineOf("hikes", h.id, lang)], [CW[lang].height, h.alt && u.alt(nf.format(h.alt[0]), nf.format(h.alt[1]))])]}

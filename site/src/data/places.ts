@@ -1328,6 +1328,14 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "juniper-mountain-retreat", region: "troodos", types: ["stay"], lat: 34.8470916, lng: 32.9107271, fee: null, gmaps: "2055167209258849481", site: "https://www.airbnb.com/rooms/9486389",
+    posts: [ig("Dgc4V2YoaYs", "spacesbyalexa", "2026-12-02", true)],
+    sources: [
+      { name: "Airbnb — Juniper Mountain Retreat, the house's listing", url: "https://www.airbnb.com/rooms/9486389" },
+      { name: "Juniper Mountain Retreat on Instagram", url: "https://www.instagram.com/juniper_mountain_retreat/" },
+    ],
+  },
+  {
     id: "maa-palaiokastro", region: "paphos", types: ["history"], lat: 34.85452, lng: 32.36354, fee: 2.5, gmaps: "11243044554112314209", pick: true,
     posts: [ig("DIHXM3FtdAA", "mr_droner_cy", "2025-04-06", true)],
     sources: [

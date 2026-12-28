@@ -5,6 +5,7 @@
 // our own text from the facts and their sources, photos on Instagram only after a click, no ratings.
 // Schema: GolfCourse or SportsActivityLocation (no ratings), ItemList, FAQ = visible text.
 import Explore from "../components/Explore.astro";
+import { gemOf } from "../lib/gems";
 import GuideLinks from "../components/GuideLinks.astro";
 import Base from "../layouts/Base.astro";
 import CardActs from "../components/CardActs.astro";
@@ -98,7 +99,7 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
 <Base lang={lang} title={title} description={desc} path={urlGolf(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && !guide && <SectionTop slot="top" lang={lang} tone="olive" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.golf} alt={d.portal.alt} jump={{ href: urlHowTo(lang), label: gd.crumb }} />}
   {guide && <SectionTop slot="top" lang={lang} tone="olive" title={h1} lead={lead} crumbs={crumbs} img={golfPic("guide").img} pos={golfPic("guide").pos} alt="" />}
-  {c && x && <SectionTop slot="top" place lang={lang} tone="olive" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c.slug)!.art} arttone={art.get(c.slug)!.tone}>
+  {c && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `golf/${c.slug}`)} tone="olive" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c.slug)!.art} arttone={art.get(c.slug)!.tone}>
     <PlaceActs map={golfMaps(c)} mapLabel={u.map} site={c.site} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {c && !cover(c) && <Arts only={[art.get(c.slug)!.art]} />}
@@ -224,7 +225,7 @@ const bySlug = new Map(CLUBS.map((q) => [q.slug, q]));
         <ul class="rlist">
           {g.items.map((q) => (
             <li class="card pad linkcard mini">
-              <MiniCard lang={lang} name={q.name} href={urlGolfClub(lang, q)} kicker={gt(q, lang).kicker} desc={gt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q.slug)!} photosHref={q.posts.length ? `${urlGolfClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
+              <MiniCard lang={lang} gem={gemOf(lang, `golf/${q.slug}`)} name={q.name} href={urlGolfClub(lang, q)} kicker={gt(q, lang).kicker} desc={gt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q.slug)!} photosHref={q.posts.length ? `${urlGolfClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
               <CardActs mapHref={golfMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
             </li>
           ))}

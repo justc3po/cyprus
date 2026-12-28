@@ -1317,6 +1317,15 @@ export const placesSv = {
       photos: "",
       posts: {},
     },
+    "juniper-mountain-retreat": {
+      name: "Juniper Mountain Retreat",
+      kicker: "Ett 300 år gammalt byhus i Trimiklini som hyrs ut i sin helhet",
+      desc: "Ett byhus i Trimiklini vid foten av Troodos, omkring 300 år gammalt. Ägarna har renoverat det och fyllt det med gamla möbler och fynd; på Instagram presenterar de det som en inredningsdesigners fritidshus. Det hyrs ut i sin helhet via Airbnb: tre sovrum för upp till åtta personer, kök och en inhägnad trädgård med egen pool.",
+      find: ["Stenväggar, en valvbåge och ett vasstak på träbjälkar", "Egen pool i trädgården, öppen under de varma månaderna", "En gammal himmelssäng i ett av de tre sovrummen", "En bymarknad vid kyrkan; leder, vingårdar och tavernor en kort bilresa bort"],
+      tip: "Boka via husets sida på Airbnb. Huset är bara för gästerna: man kan inte titta in, och fester är förbjudna. Husdjur bara efter överenskommelse med värden, och fotograferingar stäms av i förväg.",
+      photos: "En video går från grinden genom trädgården, förbi poolen och genom rummen.",
+      posts: { "Dgc4V2YoaYs": "En promenad genom huset, av @spacesbyalexa" },
+    },
     "maa-palaiokastro": {
       name: "Maa-Palaiokastro",
       kicker: "Uråldriga murar och ett museum under en kopparkupol vid Coral Bay",
