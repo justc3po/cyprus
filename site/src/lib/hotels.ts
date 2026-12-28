@@ -79,9 +79,10 @@ export function card(x: Stay, lang: Lang): StayCard {
     cover: (dp && !DP_OF_PLACE[x.id] && coverOf("daypass", "daypass", dp.slug)) || (spot && spotCover(spot)) || (dp && coverOf("daypass", "daypass", dp.slug)) || coverOf("hotels", "hotels", x.id),
     facts: factsOf(
       [w.category, x.stars ? "★".repeat(x.stars) : ""],
-      [w.there, [x.ai === "only" ? c.aiOnly : x.ai === "option" ? c.aiOption : "", x.heated.includes("in") ? c.heatedIn : "", x.heated.includes("out") ? c.heatedOut : "", x.spa ? c.spa : "", dp && dp!.price.adult == null ? c.dp : ""]],
+      [w.there, [x.heated.includes("in") ? c.heatedIn : "", x.heated.includes("out") ? c.heatedOut : "", x.spa ? c.spa : "", dp && dp!.price.adult == null ? c.dp : ""]],
       [c.dp, dp && dp!.price.adult != null && eur(dp!.price.adult, lang), "strong"], [w.todo, (spot && lineOf("places", spot.id, lang)) || (dp && lineOf("daypass", dp.slug, lang)) || lineOf("hotels", x.id, lang)],
     ),
-    shields: [x.retreat && c.retreat, x.age && c[x.age]],
+    // all inclusive is a label of its own, first after the marks, not one more item under "There is"
+    shields: [x.ai === "only" ? c.aiOnly : x.ai === "option" && c.aiOption, x.retreat && c.retreat, x.age && c[x.age]],
   };
 }
