@@ -73,5 +73,5 @@ export function coverBy(key: string): { by: string; page: string } | undefined {
   return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
 }
 /** Where the photo of a page lies in lib/covers.ts: [section, town, slug]. */
-const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops", cafe: "cafes" };
+const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops", cafe: "cafes", rent: "rent" };
 export const refCover = (r: Ref): [string, string, string] => { const [a, b] = r.path.split("/"), s = REF_SEC[r.kind]; return b ? [s, a, b] : [s, s, a]; };
