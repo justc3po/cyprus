@@ -186,13 +186,19 @@ td .sm, th .sm { display: none }
 
 /* Lists of places (every section): the filter bar sticks only while its .listing is on screen; cards with a photo or a drawing on top. */
 .listing { display: flex; flex-direction: column; gap: 22px }
-.rlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none }
+.rlist { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 0; padding: 0; list-style: none }
 .rlist > li[hidden] { display: none }
 /* A list card (components/MiniCard.astro): title, photo, two columns of text, a row of buttons; thin lines instead of boxes. */
 .mini { display: flex; flex-direction: column; content-visibility: auto; contain-intrinsic-size: auto 660px; box-shadow: none; border: 1px solid var(--line); border-radius: 10px }
 .mini.linkcard:not(:has(.cta))::after { inset-inline-end: 22px }
 .mini > details { margin: 0; padding-block: 8px; border-top: 1px solid var(--line) }
 @media (max-width: 560px) { .mini { contain-intrinsic-size: auto 600px } .mini.linkcard:not(:has(.cta))::after { inset-inline-end: 18px } }
+/* From 700px up one card a row, as a long strip: the photo down the left side, the title, the text, the labels and the
+   buttons to its right. The photo stops growing at 440px when something opens inside the card (photos, directions). */
+@media (min-width: 700px) {
+  .mini { min-height: 310px; padding-inline-start: calc(38% + 26px); contain-intrinsic-size: auto 340px }
+  .card.mini > .cover { position: absolute; top: 22px; inset-inline-start: 22px; width: calc(38% - 22px); height: min(calc(100% - 44px), 440px); aspect-ratio: auto }
+}
 /* Colours of the drawings (components/Arts.astro): ground, shape, object, detail. */
 [data-art="0"] { --a: #bfe0ec; --b: #f6e85a; --c: #174f44; --d: #fffdf8 }
 [data-art="1"] { --a: #dba63f; --b: #f7ecd0; --c: #3a1f14; --d: #c4502c }

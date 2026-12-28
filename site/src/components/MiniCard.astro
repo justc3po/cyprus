@@ -1,8 +1,10 @@
 ---
 // What a list card shows (restaurants, beaches, trails and the rest), set like a page of a magazine: a large light title
-// (the one line about the place only when there is no description, so the card stays short on a phone), its photo, then two columns under it, the description and the facts as "label: value"
-// pairs parted by hairlines, ending with the place's labels (editors' choice, Michelin, since 1985). The card itself, its
-// buttons and anything that opens in place stay in the views.
+// (the one line about the place only when there is no description, so the card stays short on a phone), its photo, then
+// two columns, the description and the facts as "label: value" pairs parted by hairlines, and under both the place's
+// labels (editors' choice, Michelin, since 1985) across the whole width. From 700px up the card is one long strip with the
+// photo down its left side (styles/global.css, .mini). The card itself, its buttons and anything that opens in place stay
+// in the views.
 import CardCover from "./CardCover.astro";
 import type { Lang } from "../lib/climate";
 import type { Cover } from "../lib/covers";
@@ -20,6 +22,8 @@ const { lang, name, href, hid, kicker, desc, facts = [], img, alt, art, tone, ph
 // Every label of the place in one row of small plates: the marks with their signs first, then the rest.
 const plates = [...([["star", mark], ["gem", gem], ["michelin", michelin], ["design", design], ["insta", insta]] as const).flatMap(([c, v]) => (v ? [{ c, v }] : [])), ...shields.flatMap((v) => (v ? [{ c: "", v }] : []))];
 const side = facts.length > 0 || plates.length > 0;
+// Two columns only when there are both a description and facts; otherwise the one there is takes the whole width.
+const two = !!desc && facts.length > 0;
 // Title width in em, a little narrower than the capitals fit.ts measures.
 const w = longestWord(name, lang), size = w > 7 ? `--w:${(w * 1.02).toFixed(2)}` : undefined;
 // Titles of guides are whole sentences: a step smaller.
@@ -31,21 +35,17 @@ const title = name.replace(/ ([–—])/g, "\u00a0$1");
   <h3 id={hid} class:list={{ long }} style={size}>{href ? <a href={href}>{title}</a> : title}</h3>
   {kicker && !desc && <p class="ck">{kicker}</p>}
 </div>
-<CardCover img={img} alt={alt ?? name} art={art} tone={tone} photosHref={photosHref} photosLabel={photosLabel} />
-<div class:list={["mbody", !side && "one"]}>
+<CardCover img={img} alt={alt ?? name} art={art} tone={tone} photosHref={photosHref} photosLabel={photosLabel} sizes="(max-width: 699px) 92vw, (max-width: 1272px) 36vw, 450px" />
+<div class:list={["mbody", !two && "one"]}>
   {desc && <div class="mabout">{side && <p class="ml">{CW[lang].about}</p>}<p class="cd">{desc}</p></div>}
   {facts.length > 0 && <dl class="mfacts">{facts.map((f) => <div><dt class="ml">{f.l}</dt><dd class={f.c}>{f.href ? <a href={f.href} target="_blank" rel="noopener">{f.v}</a> : f.v}</dd></div>)}</dl>}
   {plates.length > 0 && <p class="plates">{plates.map((x) => <span class:list={["mk", x.c]}>{x.v}</span>)}</p>}
 </div>
 <style>
   .mhead { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px }
-  /* Labels are plates with square corners and a thin border, so they never pass for the round buttons under them. */
-  /* The description down the left, the facts and then the labels down the right, under "What to order". */
-  .plates { grid-column: 2; grid-row: 2; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 6px; margin: 0; padding-top: 12px; padding-inline: 14px 0; border-inline-start: 1px solid var(--line) }
-  /* the hairline over the labels starts where the facts' hairlines start, after the column's inner margin */
-  .mfacts + .plates { background: linear-gradient(var(--line), var(--line)) no-repeat right top / calc(100% - 14px) 1px }
-  :global([dir="rtl"]) .mfacts + .plates { background-position: left top }
-  .mabout + .plates { grid-row: 1 / 3; padding-top: 14px }
+  /* Labels are plates with square corners and a thin border, so they never pass for the round buttons under them. They
+     stand at the bottom across the whole card, under both columns: in the right column they looked squeezed. */
+  .plates { grid-column: 1 / -1; grid-row: 2; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 6px; margin: 4px 0 0; padding-top: 12px; border-top: 1px solid var(--line) }
   .mk { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border: 1px solid var(--line-strong, #d8cfbd); border-radius: 5px; font: 500 12.5px/1.3 var(--font-body); color: var(--ink) }
   .mk.star, .mk.michelin, .mk.gem { font-weight: 600 }
   .mk::before { flex: none; width: 13px; height: 13px; background: var(--green) }
@@ -61,14 +61,15 @@ const title = name.replace(/ ([–—])/g, "\u00a0$1");
   h3 a { color: inherit; text-decoration: none }
   h3 a:hover { color: var(--green) }
   .ck { margin: 0; font: 400 14px/1.4 var(--font-body); color: var(--muted) }
-  .mbody { flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr; padding-bottom: 14px }
+  .mbody { flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 1fr auto; padding-bottom: 14px }
   .mbody.one { grid-template-columns: minmax(0, 1fr) }
   .ml { margin: 0; font: 500 11px/1.35 var(--font-body); letter-spacing: .05em; text-transform: uppercase; color: var(--muted) }
-  .mabout { grid-column: 1; grid-row: 1 / 3; padding-top: 14px; padding-inline-end: 14px }
-  .cd { margin: 5px 0 0; font: 400 14px/1.45 var(--font-body); color: var(--ink) }
-  .one .mabout { padding-inline-end: 0 } .one .cd { margin: 0 }
+  .mabout { grid-column: 1; grid-row: 1; padding-top: 14px; padding-inline-end: 14px }
+  .cd { margin: 0; font: 400 14px/1.45 var(--font-body); color: var(--ink) }
+  .ml + .cd { margin-top: 5px }
+  .one .mabout { padding-inline-end: 0 }
   .mfacts { grid-column: 2; grid-row: 1; margin: 0; padding-inline-start: 14px; border-inline-start: 1px solid var(--line) }
-  .mfacts:last-child { grid-row: 1 / 3 }
+  .one .mfacts { grid-column: 1; padding-inline-start: 0; border-inline-start: 0 }
   .mfacts > div { padding-block: 11px 10px; border-top: 1px solid var(--line) }
   .mfacts > div:last-child { padding-bottom: 12px }
   .mfacts > div:first-child { border-top: 0; padding-top: 14px }
@@ -79,11 +80,4 @@ const title = name.replace(/ ([–—])/g, "\u00a0$1");
   .lvl::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-inline-end: 7px; border-radius: 50%; background: #4f9a5f }
   .lvl.moderate::before { background: #dba63f } .lvl.hard::before { background: #c4513b }
   .cd, .mfacts dd, .ml { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 13 5 5 }
-  /* Side by side the titles stand on one line right above the photos, whether they take one line or two. */
-  @media (min-width: 745px) { .mhead { min-height: 122px } h3 { margin-top: auto } }
-  /* On a phone the right column is too narrow for the labels: they take the whole width under both columns. */
-  @media (max-width: 560px) {
-    .mfacts, .mfacts:last-child { grid-row: 1 / 3 }
-    .plates, .mabout + .plates, .mfacts + .plates { grid-column: 1 / -1; grid-row: 3; padding: 12px 0 0; border-inline-start: 0; margin-top: 4px; border-top: 1px solid var(--line); background: none }
-  }
 </style>

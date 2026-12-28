@@ -35,7 +35,7 @@ const { lang, label, total, rows, count } = Astro.props;
 
   /* A card that tells everything itself (no page of its own): the details open on a click anywhere on the card. */
   .region, .spot { scroll-margin-top: calc(var(--hdr) + 126px) } .region[hidden], .spot[hidden] { display: none }
-  .spots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 18px }
+  .spots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px }
   .spots:has(details[open], .igstrip) { align-items: start }
   .spot { position: relative; transition: box-shadow .15s }
   .spot:hover { box-shadow: 0 6px 22px rgba(0, 0, 0, .08) }
