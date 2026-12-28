@@ -1206,8 +1206,8 @@ export const placesPl = {
       desc: "Restauracja i bar typu lounge na szóstym piętrze hotelu Adams Beach przy Nissi Avenue, z szerokim widokiem z góry. Kuchnia jest nowoczesna, śródziemnomorska, bar miesza autorskie koktajle, a w piwniczce z winami są butelki z małych cypryjskich winnic i z zagranicy.",
       find: ["Panorama z szóstego piętra", "Nowoczesna kuchnia śródziemnomorska", "Autorskie koktajle", "Wina z małych cypryjskich winnic"],
       tip: "Działa też zimą: lounge 17:30–01:00, restauracja 18:30–23:00. W listopadzie 2026 roku lokal pisał, że jest otwarty codziennie, ale jeszcze na początku miesiąca w poniedziałki był zamknięty, więc najpierw zadzwoń: +357 97 775775. Obowiązuje strój smart casual. Przy hotelu jest parking.",
-      photos: "Dwie rolki z dachu o złotej godzinie: jedna opublikowana wspólnie z gościem, druga samego lokalu.",
-      posts: { Db08NjyoAzd: "Złota godzina i koktajle – @worldspreciousplaces", "DeUbdJut-pC": "Widok na Ayia Napę o złotej godzinie – @glasshouseloungerestaurant" },
+      photos: "Dwie rolki z dachu o złotej godzinie: jedna opublikowana wspólnie z gościem, druga samego lokalu. Kolejne wideo pokazuje metalowe palmy w wystroju o zmierzchu.",
+      posts: { DbIdddWsyNU: "Metalowe palmy w wystroju o zmierzchu – @tair_zaidman", Db08NjyoAzd: "Złota godzina i koktajle – @worldspreciousplaces", "DeUbdJut-pC": "Widok na Ayia Napę o złotej godzinie – @glasshouseloungerestaurant" },
     },
     "helicon-roofbar": {
       name: "Helicon Roofbar, Larnaka",

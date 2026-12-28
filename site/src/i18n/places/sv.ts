@@ -1197,8 +1197,8 @@ export const placesSv = {
       desc: "En restaurang och loungebar på sjätte våningen på Adams Beach Hotel på Nissi Avenue, med vid utsikt uppifrån. Köket är modernt med smaker från Medelhavet, baren blandar egna cocktails och i vinkällaren finns flaskor från små cypriotiska vingårdar och från utlandet.",
       find: ["Panoramautsikt från sjätte våningen", "Modern medelhavsmeny", "Egna cocktails", "Viner från små cypriotiska vingårdar"],
       tip: "Har öppet även på vintern: loungen 17.30–01.00, restaurangen 18.30–23.00. I november 2026 skrev stället att det har öppet varje dag, men i början av månaden var det stängt på måndagar, så ring först: +357 97 775775. Klädkod: smart casual. Det finns parkering vid hotellet.",
-      photos: "Två reels från taket i kvällsljuset, en tillsammans med en gäst och en från stället självt.",
-      posts: { Db08NjyoAzd: "Kvällsljus och cocktails, av @worldspreciousplaces", "DeUbdJut-pC": "Utsikten över Ayia Napa i kvällsljuset, av @glasshouseloungerestaurant" },
+      photos: "Två reels från taket i kvällsljuset, en tillsammans med en gäst och en från stället självt. Ytterligare en video visar metallpalmerna i inredningen i skymningen.",
+      posts: { DbIdddWsyNU: "Metallpalmerna i inredningen i skymningen, av @tair_zaidman", Db08NjyoAzd: "Kvällsljus och cocktails, av @worldspreciousplaces", "DeUbdJut-pC": "Utsikten över Ayia Napa i kvällsljuset, av @glasshouseloungerestaurant" },
     },
     "helicon-roofbar": {
       name: "Helicon Roofbar, Larnaca",

@@ -1195,8 +1195,8 @@ export const placesFr = {
       desc: "Un restaurant avec lounge bar au sixième étage de l'Adams Beach Hotel, sur Nissi Avenue, avec une large vue d'en haut. La cuisine est méditerranéenne et moderne, le bar prépare ses propres cocktails, et la cave réunit des bouteilles de petits domaines chypriotes et de l'étranger.",
       find: ["Une vue panoramique depuis le sixième étage", "Une carte méditerranéenne moderne", "Des cocktails maison", "Des vins de petits domaines chypriotes"],
       tip: "Ouvert aussi en hiver : le lounge de 17h30 à 1h, le restaurant de 18h30 à 23h. En novembre 2026, le lieu écrivait qu'il était ouvert tous les jours, mais au début du mois il fermait encore le lundi ; appelez donc d'abord : +357 97 775775. Tenue : smart casual. L'hôtel a un parking.",
-      photos: "Deux reels du toit à l'heure dorée, l'un publié avec un visiteur, l'autre par le lieu.",
-      posts: { Db08NjyoAzd: "L'heure dorée et des cocktails, par @worldspreciousplaces", "DeUbdJut-pC": "La vue sur Ayia Napa à l'heure dorée, par @glasshouseloungerestaurant" },
+      photos: "Deux reels du toit à l'heure dorée, l'un publié avec un visiteur, l'autre par le lieu. Une autre vidéo montre les palmiers en métal du décor au crépuscule.",
+      posts: { DbIdddWsyNU: "Les palmiers en métal du décor au crépuscule, par @tair_zaidman", Db08NjyoAzd: "L'heure dorée et des cocktails, par @worldspreciousplaces", "DeUbdJut-pC": "La vue sur Ayia Napa à l'heure dorée, par @glasshouseloungerestaurant" },
     },
     "helicon-roofbar": {
       name: "Helicon Roofbar, Larnaca",

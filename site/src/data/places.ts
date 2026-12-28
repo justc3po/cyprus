@@ -1198,7 +1198,7 @@ export const SPOTS: Spot[] = [
   {
     id: "glasshouse-ayia-napa", region: "ayia-napa", types: ["nightlife", "food"], lat: 34.9880601, lng: 33.9665911, fee: null, link: { kind: "roof", path: "glasshouse" }, pick: true,
     gmaps: "6305037888932064782", site: "https://www.glasshouse.com.cy/",
-    posts: [ig("Db08NjyoAzd", "worldspreciousplaces", "2026-08-09", true), { ...ig("DeUbdJut-pC", "glasshouseloungerestaurant", "2026-10-10", true), own: true }],
+    posts: [ig("DbIdddWsyNU", "tair_zaidman", "2026-07-23", true), ig("Db08NjyoAzd", "worldspreciousplaces", "2026-08-09", true), { ...ig("DeUbdJut-pC", "glasshouseloungerestaurant", "2026-10-10", true), own: true }],
     sources: [
       { name: "GlassHouse — official site", url: "https://www.glasshouse.com.cy/" },
       { name: "Adams Beach Hotel — restaurants and bars", url: "https://www.adams.com.cy/" },

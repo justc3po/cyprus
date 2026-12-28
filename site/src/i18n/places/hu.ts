@@ -1197,8 +1197,8 @@ export const placesHu = {
       desc: "Étterem és loungebár az Adams Beach Hotel hatodik emeletén, a Nissi Avenue-n, széles kilátással. A konyha modern mediterrán, a bár saját koktélokat kever, a borpincében pedig kis ciprusi pincészetek és külföldi borászatok palackjai sorakoznak.",
       find: ["Panoráma a hatodik emeletről", "Modern mediterrán étlap", "Saját koktélok", "Kis ciprusi pincészetek borai"],
       tip: "Télen is működik: a lounge 17:30–01:00, az étterem 18:30–23:00. 2026 novemberében azt írta a hely, hogy minden nap nyitva van, de a hónap elején hétfőnként még zárva tartott, ezért előbb telefonáljon: +357 97 775775. Öltözet: smart casual. A szállodánál van parkoló.",
-      photos: "Két reel a tetőről naplementekor: az egyik egy vendéggel közös, a másik a hely sajátja.",
-      posts: { Db08NjyoAzd: "Naplemente és koktélok, @worldspreciousplaces bejegyzése", "DeUbdJut-pC": "Kilátás Ayia Napára naplementekor, @glasshouseloungerestaurant bejegyzése" },
+      photos: "Két reel a tetőről naplementekor: az egyik egy vendéggel közös, a másik a hely sajátja. Egy másik videó a fém pálmadíszeket mutatja alkonyatkor.",
+      posts: { DbIdddWsyNU: "A fém pálmadíszek alkonyatkor, @tair_zaidman bejegyzése", Db08NjyoAzd: "Naplemente és koktélok, @worldspreciousplaces bejegyzése", "DeUbdJut-pC": "Kilátás Ayia Napára naplementekor, @glasshouseloungerestaurant bejegyzése" },
     },
     "helicon-roofbar": {
       name: "Helicon Roofbar, Larnaca",

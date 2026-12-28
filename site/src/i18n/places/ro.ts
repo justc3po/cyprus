@@ -1202,8 +1202,8 @@ export const placesRo = {
       desc: "Un restaurant cu lounge bar la etajul șase al hotelului Adams Beach de pe Nissi Avenue, cu priveliște largă de sus. Bucătăria este mediteraneeană modernă, barul prepară cocktailuri proprii, iar crama are vinuri de la crame cipriote mici și din străinătate.",
       find: ["Priveliște panoramică de la etajul șase", "Meniu mediteraneean modern", "Cocktailuri proprii", "Vinuri de la crame cipriote mici"],
       tip: "Funcționează și iarna: lounge-ul 17:30–01:00, restaurantul 18:30–23:00. În noiembrie 2026 localul scria că este deschis zilnic, dar la începutul lunii era închis lunea, așa că sunați întâi: +357 97 775775. Ținută: smart casual. Hotelul are parcare.",
-      photos: "Două reeluri de pe acoperiș la apus, unul publicat împreună cu un oaspete și unul al localului.",
-      posts: { Db08NjyoAzd: "Apus și cocktailuri, de @worldspreciousplaces", "DeUbdJut-pC": "Priveliștea asupra stațiunii Ayia Napa la apus, de @glasshouseloungerestaurant" },
+      photos: "Două reeluri de pe acoperiș la apus, unul publicat împreună cu un oaspete și unul al localului. Un alt video arată palmierii de metal din decor la amurg.",
+      posts: { DbIdddWsyNU: "Palmierii de metal din decor la amurg, de @tair_zaidman", Db08NjyoAzd: "Apus și cocktailuri, de @worldspreciousplaces", "DeUbdJut-pC": "Priveliștea asupra stațiunii Ayia Napa la apus, de @glasshouseloungerestaurant" },
     },
     "helicon-roofbar": {
       name: "Helicon Roofbar, Larnaca",
