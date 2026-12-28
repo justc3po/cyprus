@@ -441,8 +441,8 @@ export const placesPl = {
       desc: "Hotel z 52 pokojami przy alei Chrysoneras w wiosce Kissonerga, na północ od Pafos, otwarty jesienią 2025 roku. Czterdzieści siedem pokoi ma widok na morze, jeden apartament ma własny basen, a restauracja serwuje kuchnię fusion śródziemnomorsko-azjatycką.",
       find: ["Pokoje z widokiem na morze i apartament z prywatnym basenem", "Spa", "Restauracja z kuchnią fusion śródziemnomorsko-azjatycką i bary", "Plaża Potima i Coral Bay kawałek samochodem"],
       tip: "Pokoje rezerwuje się na stronie hotelu lub w popularnych serwisach rezerwacyjnych; ceny zależą od terminu. Lotnisko w Pafos jest około pół godziny jazdy samochodem.",
-      photos: "Rolka pokazująca hotel.",
-      posts: { DbujT2VO1GJ: "Spacer po butikowym hotelu w wiosce Kissonerga – @kipr_ekskursii" },
+      photos: "Dwie rolki pokazujące hotel.",
+      posts: { DbujT2VO1GJ: "Spacer po butikowym hotelu w wiosce Kissonerga – @kipr_ekskursii", "DahqyJ3MiAi": "Wejście o zachodzie słońca, pokój i kryty basen – @visitcyprus.cy i @mynextgetaway" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1080,8 +1080,8 @@ export const placesPl = {
       desc: "Podwodne muzeum utworzone w 2021 roku około 200 m od plaży Pernera, na morskim obszarze chronionym. Mieści 93 prace brytyjskiego rzeźbiarza Jasona deCaires Taylora, w dużej części w kształcie drzew, a w części postaci ludzkich, ustawione na głębokości 8–10 m, aby mogło się na nich osiedlać życie morskie.",
       find: ["93 rzeźby na głębokości 8–10 m, wiele z nich widocznych z powierzchni", "Około 200 m pływania od piaszczystej plaży obok centrum dla odwiedzających", "Ryby, jeżowce, a czasem żółwie z sąsiedniej rafy", "Wycieczki snorkelingowe z przewodnikiem i nurkowania z zatwierdzonymi szkołami nurkowania"],
       tip: "Nie ma opłaty za wstęp: każdy może dopłynąć z publicznej plaży, choć muzeum zaleca wybrać się z jedną z zarejestrowanych szkół nurkowania, które pobierają opłaty za swoje wycieczki. Do nurkowania z butlą potrzebny jest uznawany certyfikat, do snorkelingu nie. Nurkowania z łodzi muszą się odbywać przez zatwierdzone centrum nurkowe, skutery wodne i łodzie motorowe nie mogą pływać nad muzeum, a rzeźb nie wolno dotykać.",
-      photos: "Rolka z dna morza i post ze zdjęciami muzeum.",
-      posts: { "C5065_VMclx": "Wśród rzeźb – @loveourcyp", "Cv5cu7ptnuP": "Rzeźby pod wodą u wybrzeży Ayia Napy – @uniquecyprus_" },
+      photos: "Dwie rolki z dna morza i post ze zdjęciami muzeum.",
+      posts: { "DcNn9umCdSE": "Posągi na piasku, rzeźba drzewa i ławice ryb – @seaworlddivingadventurescy", "C5065_VMclx": "Wśród rzeźb – @loveourcyp", "Cv5cu7ptnuP": "Rzeźby pod wodą u wybrzeży Ayia Napy – @uniquecyprus_" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",

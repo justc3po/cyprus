@@ -430,8 +430,8 @@ export const placesFr = {
       desc: "Un hôtel de 52 chambres sur l'avenue Chrysoneras à Kissonerga, au nord de Paphos, ouvert à l'automne 2025. Quarante-sept chambres donnent sur la mer, une suite a sa propre piscine, et le restaurant propose une cuisine fusion méditerranéenne et asiatique.",
       find: ["Des chambres avec vue sur la mer et une suite avec piscine privée", "Un spa", "Un restaurant fusion méditerranéen-asiatique et des bars", "Potima Beach et Coral Bay à quelques minutes en voiture"],
       tip: "Les chambres se réservent sur le site de l'hôtel ou sur les sites de réservation habituels ; les prix dépendent des dates. L'aéroport de Paphos est à environ une demi-heure en voiture.",
-      photos: "Un reel qui montre l'hôtel.",
-      posts: { DbujT2VO1GJ: "Visite de l'hôtel-boutique de Kissonerga, par @kipr_ekskursii" },
+      photos: "Deux reels qui montrent l'hôtel.",
+      posts: { DbujT2VO1GJ: "Visite de l'hôtel-boutique de Kissonerga, par @kipr_ekskursii", "DahqyJ3MiAi": "L'entrée au coucher du soleil, une chambre et la piscine intérieure, par @visitcyprus.cy et @mynextgetaway" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1069,8 +1069,8 @@ export const placesFr = {
       desc: "Un musée sous-marin créé en 2021 à environ 200 m de la plage de Pernera, dans une aire marine protégée. Il réunit 93 œuvres du sculpteur britannique Jason deCaires Taylor, dont beaucoup en forme d'arbres et d'autres en figures humaines, posées à 8-10 m de profondeur pour que la vie marine s'y installe.",
       find: ["93 sculptures à 8-10 m, dont beaucoup visibles depuis la surface", "Environ 200 m à la nage depuis la plage de sable voisine du centre d'accueil", "Des poissons, des oursins et parfois des tortues venus du récif voisin", "Des sorties snorkeling guidées et des plongées avec les écoles de plongée agréées"],
       tip: "L'entrée est gratuite : chacun peut y aller à la nage depuis la plage publique, mais le musée recommande de passer par l'une de ses écoles de plongée enregistrées, dont les sorties sont payantes. La plongée en bouteille exige un brevet reconnu, pas le snorkeling. Les plongées depuis un bateau doivent passer par un centre agréé, les jet-skis et bateaux à moteur sont interdits au-dessus du site, et il ne faut pas toucher les sculptures.",
-      photos: "Un reel tourné au fond de la mer et une publication photo sur le musée.",
-      posts: { "C5065_VMclx": "Parmi les sculptures, par @loveourcyp", "Cv5cu7ptnuP": "Les sculptures sous la mer au large d'Ayia Napa, par @uniquecyprus_" },
+      photos: "Deux reels tournés au fond de la mer et une publication photo sur le musée.",
+      posts: { "DcNn9umCdSE": "Des statues sur le sable, un arbre sculpté et des bancs de poissons, par @seaworlddivingadventurescy", "C5065_VMclx": "Parmi les sculptures, par @loveourcyp", "Cv5cu7ptnuP": "Les sculptures sous la mer au large d'Ayia Napa, par @uniquecyprus_" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",

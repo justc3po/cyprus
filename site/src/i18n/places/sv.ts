@@ -432,8 +432,8 @@ export const placesSv = {
       desc: "Ett hotell med 52 rum på Chrysoneras Avenue i Kissonerga, norr om Pafos, som öppnade hösten 2025. Fyrtiosju av rummen vetter mot havet, en svit har egen pool, och restaurangen lagar medelhavsasiatisk fusionsmat.",
       find: ["Rum med havsutsikt och en svit med egen pool", "Ett spa", "En restaurang med medelhavsasiatisk fusion, och barer", "Potima Beach och Coral Bay en kort bilresa bort"],
       tip: "Rummen bokas på hotellets webbplats eller de vanliga bokningssajterna; priserna beror på datum. Till Pafos flygplats är det ungefär en halvtimme med bil.",
-      photos: "En reel som visar hotellet.",
-      posts: { DbujT2VO1GJ: "En titt runt boutiquehotellet i Kissonerga, av @kipr_ekskursii" },
+      photos: "Två reels som visar hotellet.",
+      posts: { DbujT2VO1GJ: "En titt runt boutiquehotellet i Kissonerga, av @kipr_ekskursii", "DahqyJ3MiAi": "Entrén i solnedgången, ett rum och inomhuspoolen, av @visitcyprus.cy och @mynextgetaway" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1071,8 +1071,8 @@ export const placesSv = {
       desc: "Ett undervattensmuseum som skapades 2021 ungefär 200 m utanför stranden Pernera, inom ett marint skyddsområde. Där finns 93 verk av den brittiske skulptören Jason deCaires Taylor, många formade som träd och andra som människor, placerade på 8–10 meters djup så att havslivet kan slå sig ner på dem.",
       find: ["93 skulpturer på 8–10 m, många synliga från ytan", "En simtur på ungefär 200 m från sandstranden intill besökscentret", "Fisk, sjöborrar och ibland sköldpaddor från revet intill", "Guidade snorkelturer och dyk med de godkända dykskolorna"],
       tip: "Det finns ingen inträdesavgift: vem som helst kan simma ut från den allmänna stranden, men museet rekommenderar att du går med någon av dess registrerade dykskolor, som tar betalt för sina turer. För dykning med tuber krävs ett erkänt certifikat, för snorkling inte. Dyk från båt måste gå via ett godkänt dykcenter, vattenskotrar och motorbåtar är inte tillåtna över platsen, och skulpturerna får inte röras.",
-      photos: "En reel från havsbotten och ett fotoinlägg om museet.",
-      posts: { "C5065_VMclx": "Bland skulpturerna, av @loveourcyp", "Cv5cu7ptnuP": "Skulpturerna under havet utanför Ayia Napa, av @uniquecyprus_" },
+      photos: "Två reels från havsbotten och ett fotoinlägg om museet.",
+      posts: { "DcNn9umCdSE": "Statyer på sanden, en trädskulptur och fiskstim, av @seaworlddivingadventurescy", "C5065_VMclx": "Bland skulpturerna, av @loveourcyp", "Cv5cu7ptnuP": "Skulpturerna under havet utanför Ayia Napa, av @uniquecyprus_" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",

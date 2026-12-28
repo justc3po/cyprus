@@ -451,8 +451,8 @@ export const placesEn = {
       desc: "A 52-room hotel on Chrysoneras Avenue in Kissonerga, north of Paphos, that opened in autumn 2025. Forty-seven of the rooms face the sea, one suite has its own pool, and the restaurant cooks Mediterranean-Asian fusion food.",
       find: ["Sea-view rooms and a suite with a private pool", "A spa", "A Mediterranean-Asian fusion restaurant and bars", "Potima Beach and Coral Bay a short drive away"],
       tip: "Rooms are booked on the hotel's website or the usual booking sites; prices depend on the dates. Paphos airport is about half an hour by car.",
-      photos: "A reel showing the hotel.",
-      posts: { DbujT2VO1GJ: "A look around the boutique hotel in Kissonerga, by @kipr_ekskursii" },
+      photos: "Two reels showing the hotel.",
+      posts: { DbujT2VO1GJ: "A look around the boutique hotel in Kissonerga, by @kipr_ekskursii", "DahqyJ3MiAi": "The entrance at sunset, a room and the indoor pool, by @visitcyprus.cy and @mynextgetaway" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1090,8 +1090,8 @@ export const placesEn = {
       desc: "An underwater museum created in 2021 about 200 m off Pernera beach, inside a marine protected area. It holds 93 works by the British sculptor Jason deCaires Taylor, many of them shaped as trees and others as human figures, set 8–10 m down so that sea life can settle on them.",
       find: ["93 sculptures at 8–10 m, many visible from the surface", "A swim of about 200 m from the sandy beach next to the visitor centre", "Fish, sea urchins and sometimes turtles from the neighbouring reef", "Guided snorkelling trips and dives from the approved dive schools"],
       tip: "There is no entrance fee: anyone can swim out from the public beach, though the museum recommends going with one of its registered dive schools, which charge for their trips. Scuba diving needs a recognised certificate, snorkelling does not. Boat dives must go through an approved dive centre, jet skis and motor boats are not allowed over the site, and the sculptures must not be touched.",
-      photos: "A reel from the seabed and a photo post about the museum.",
-      posts: { "C5065_VMclx": "Among the sculptures, by @loveourcyp", "Cv5cu7ptnuP": "The sculptures under the sea off Ayia Napa, by @uniquecyprus_" },
+      photos: "Two reels from the seabed and a photo post about the museum.",
+      posts: { "DcNn9umCdSE": "Statues on the sand, a tree sculpture and shoals of fish, by @seaworlddivingadventurescy", "C5065_VMclx": "Among the sculptures, by @loveourcyp", "Cv5cu7ptnuP": "The sculptures under the sea off Ayia Napa, by @uniquecyprus_" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",

@@ -433,8 +433,8 @@ export const placesDe = {
       desc: "Ein Hotel mit 52 Zimmern an der Chrysoneras Avenue in Kissonerga, nördlich von Paphos, das im Herbst 2025 eröffnet hat. 47 der Zimmer gehen zum Meer, eine Suite hat einen eigenen Pool, und das Restaurant kocht mediterran-asiatische Fusionsküche.",
       find: ["Zimmer mit Meerblick und eine Suite mit privatem Pool", "Ein Spa", "Ein Restaurant mit mediterran-asiatischer Fusionsküche und Bars", "Potima Beach und Coral Bay, ein kurzes Stück mit dem Auto"],
       tip: "Zimmer bucht man über die Website des Hotels oder die üblichen Buchungsportale; die Preise hängen von den Daten ab. Zum Flughafen Paphos sind es etwa eine halbe Stunde mit dem Auto.",
-      photos: "Ein Reel, das das Hotel zeigt.",
-      posts: { DbujT2VO1GJ: "Ein Rundgang durch das Boutiquehotel in Kissonerga, von @kipr_ekskursii" },
+      photos: "Zwei Reels, die das Hotel zeigen.",
+      posts: { DbujT2VO1GJ: "Ein Rundgang durch das Boutiquehotel in Kissonerga, von @kipr_ekskursii", "DahqyJ3MiAi": "Der Eingang bei Sonnenuntergang, ein Zimmer und der Innenpool, von @visitcyprus.cy und @mynextgetaway" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1072,8 +1072,8 @@ export const placesDe = {
       desc: "Ein Unterwassermuseum, 2021 etwa 200 m vor dem Strand Pernera in einem Meeresschutzgebiet angelegt. Es umfasst 93 Werke des britischen Bildhauers Jason deCaires Taylor, viele davon in Form von Bäumen, andere als menschliche Figuren, in 8–10 m Tiefe aufgestellt, damit sich Meereslebewesen darauf ansiedeln.",
       find: ["93 Skulpturen in 8–10 m Tiefe, viele von der Oberfläche aus sichtbar", "Eine Schwimmstrecke von etwa 200 m vom Sandstrand neben dem Besucherzentrum", "Fische, Seeigel und manchmal Schildkröten vom benachbarten Riff", "Geführte Schnorcheltouren und Tauchgänge mit den zugelassenen Tauchschulen"],
       tip: "Eintritt wird nicht verlangt: Jeder kann vom öffentlichen Strand hinausschwimmen, das Museum empfiehlt aber, mit einer seiner registrierten Tauchschulen zu gehen, die für ihre Touren Geld verlangen. Zum Gerätetauchen braucht man ein anerkanntes Brevet, zum Schnorcheln nicht. Bootstauchgänge laufen nur über ein zugelassenes Tauchzentrum, Jetskis und Motorboote sind über dem Gelände verboten, und die Skulpturen darf man nicht berühren.",
-      photos: "Ein Reel vom Meeresgrund und ein Fotobeitrag über das Museum.",
-      posts: { "C5065_VMclx": "Zwischen den Skulpturen, von @loveourcyp", "Cv5cu7ptnuP": "Die Skulpturen unter dem Meer vor Ayia Napa, von @uniquecyprus_" },
+      photos: "Zwei Reels vom Meeresgrund und ein Fotobeitrag über das Museum.",
+      posts: { "DcNn9umCdSE": "Statuen auf dem Sand, eine Baumskulptur und Fischschwärme, von @seaworlddivingadventurescy", "C5065_VMclx": "Zwischen den Skulpturen, von @loveourcyp", "Cv5cu7ptnuP": "Die Skulpturen unter dem Meer vor Ayia Napa, von @uniquecyprus_" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",

@@ -437,8 +437,8 @@ export const placesRo = {
       desc: "Un hotel cu 52 de camere pe Chrysoneras Avenue din Kissonerga, la nord de Paphos, deschis în toamna lui 2025. Patruzeci și șapte de camere au vedere la mare, un apartament are piscină proprie, iar restaurantul gătește fusion mediteraneano-asiatic.",
       find: ["Camere cu vedere la mare și un apartament cu piscină privată", "Un spa", "Un restaurant fusion mediteraneano-asiatic și baruri", "Potima Beach și Coral Bay, la câteva minute cu mașina"],
       tip: "Camerele se rezervă pe site-ul hotelului sau pe site-urile obișnuite de rezervări; prețurile depind de date. Aeroportul din Paphos e la circa o jumătate de oră cu mașina.",
-      photos: "Un reel care prezintă hotelul.",
-      posts: { DbujT2VO1GJ: "Un tur al hotelului boutique din Kissonerga, de @kipr_ekskursii" },
+      photos: "Două reeluri care prezintă hotelul.",
+      posts: { DbujT2VO1GJ: "Un tur al hotelului boutique din Kissonerga, de @kipr_ekskursii", "DahqyJ3MiAi": "Intrarea la apus, o cameră și piscina interioară, de @visitcyprus.cy și @mynextgetaway" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1076,8 +1076,8 @@ export const placesRo = {
       desc: "Un muzeu subacvatic creat în 2021 la circa 200 m în largul plajei Pernera, într-o arie marină protejată. Are 93 de lucrări ale sculptorului britanic Jason deCaires Taylor, multe în formă de copaci, altele în formă de oameni, așezate la 8–10 m adâncime, ca viața marină să se poată stabili pe ele.",
       find: ["93 de sculpturi la 8–10 m, multe vizibile de la suprafață", "Circa 200 m de înot de la plaja cu nisip de lângă centrul de vizitare", "Pești, arici de mare și uneori țestoase de la reciful vecin", "Ture ghidate de snorkeling și scufundări cu școlile de scufundări autorizate"],
       tip: "Nu există taxă de intrare: oricine poate înota până acolo de pe plaja publică, deși muzeul recomandă să mergi cu una dintre școlile lui de scufundări înregistrate, care își iau plată pentru ture. Pentru scufundări cu tub îți trebuie un brevet recunoscut, pentru snorkeling nu. Scufundările de pe barcă trebuie să treacă printr-un centru de scufundări autorizat, jet ski-urile și bărcile cu motor nu au voie deasupra sitului, iar sculpturile nu trebuie atinse.",
-      photos: "Un reel de pe fundul mării și o postare cu fotografii despre muzeu.",
-      posts: { "C5065_VMclx": "Printre sculpturi, de @loveourcyp", "Cv5cu7ptnuP": "Sculpturile de sub mare din largul Ayia Napa, de @uniquecyprus_" },
+      photos: "Două reeluri de pe fundul mării și o postare cu fotografii despre muzeu.",
+      posts: { "DcNn9umCdSE": "Statui pe nisip, o sculptură-copac și bancuri de pești, de @seaworlddivingadventurescy", "C5065_VMclx": "Printre sculpturi, de @loveourcyp", "Cv5cu7ptnuP": "Sculpturile de sub mare din largul Ayia Napa, de @uniquecyprus_" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",

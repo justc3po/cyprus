@@ -425,7 +425,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "serbellas-boutique-hotel", region: "paphos", types: ["stay"], lat: 34.82819, lng: 32.40708, fee: null, site: "https://serbellashotel.com/",
-    posts: [ig("DbujT2VO1GJ", "kipr_ekskursii", "2026-08-06", true)],
+    posts: [ig("DbujT2VO1GJ", "kipr_ekskursii", "2026-08-06", true), ig("DahqyJ3MiAi", "visitcyprus.cy", "2026-07-08", true)],
     sources: [
       { name: "Serbellas Boutique Hotel — official site", url: "https://serbellashotel.com/" },
       { name: "Hotels.com — Serbellas Boutique Hotel", url: "https://uk.hotels.com/ho3699167872/serbellas-boutique-hotel/" },
@@ -1069,7 +1069,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true, insta: true,
-    posts: [ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
+    posts: [ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
     sources: [
       { name: "MUSAN — official site, FAQ", url: "https://musan.com.cy/faq/" },
       { name: "MUSAN — Snorkelling & freediving", url: "https://musan.com.cy/snorkeling-freediving/" },

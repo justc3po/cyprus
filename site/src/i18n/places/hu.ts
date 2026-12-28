@@ -432,8 +432,8 @@ export const placesHu = {
       desc: "52 szobás szálloda a Chrysoneras sugárúton, Kissonerga községben, Paphos városától északra; 2025 őszén nyílt meg. A szobák közül 47 a tengerre néz, az egyik lakosztálynak saját medencéje van, az étterem pedig mediterrán–ázsiai fúziós konyhát kínál.",
       find: ["Tengerre néző szobák és egy saját medencés lakosztály", "Spa", "Mediterrán–ázsiai fúziós étterem és bárok", "A Potima strand és Coral Bay rövid autóútra"],
       tip: "Szobát a szálloda honlapján vagy a szokásos foglalási oldalakon lehet foglalni; az ár a dátumoktól függ. Paphos repülőtere autóval kb. fél óra.",
-      photos: "Egy reel a szállodáról.",
-      posts: { DbujT2VO1GJ: "Körséta a butikszállodában Kissonerga községben, @kipr_ekskursii bejegyzése" },
+      photos: "Két reel a szállodáról.",
+      posts: { DbujT2VO1GJ: "Körséta a butikszállodában Kissonerga községben, @kipr_ekskursii bejegyzése", "DahqyJ3MiAi": "A bejárat naplementekor, egy szoba és a fedett medence, @visitcyprus.cy és @mynextgetaway közös bejegyzése" },
     },
     "st-george-beach-hotel": {
       name: "St. George Beach Hotel, Chlorakas",
@@ -1071,8 +1071,8 @@ export const placesHu = {
       desc: "2021-ben létrehozott víz alatti múzeum kb. 200 m-re a Pernera strandtól, egy védett tengeri területen. Jason deCaires Taylor brit szobrász 93 alkotását őrzi, ezek közül sok fa formájú, mások emberalakok; 8–10 m mélyen állnak, hogy a tengeri élőlények megtelepedhessenek rajtuk.",
       find: ["93 szobor 8–10 m mélyen, sok közülük a felszínről is látszik", "Kb. 200 m-es úszás a látogatóközpont melletti homokos strandról", "Halak, tengeri sünök és néha teknősök a szomszédos zátonyról", "Vezetett sznorkeltúrák és merülések az engedélyezett búváriskoláktól"],
       tip: "Belépődíj nincs: a nyilvános strandról bárki kiúszhat, bár a múzeum azt ajánlja, hogy valamelyik regisztrált búváriskolájával menjen, amelyek a túráikért díjat kérnek. A palackos merüléshez elismert minősítés kell, a sznorkelezéshez nem. Hajóról csak engedélyezett búvárközponton keresztül lehet merülni, jet skik és motorcsónakok nem mehetnek a terület fölé, és a szobrokat tilos megérinteni.",
-      photos: "Egy reel a tengerfenékről és egy fotós bejegyzés a múzeumról.",
-      posts: { "C5065_VMclx": "A szobrok között, @loveourcyp bejegyzése", "Cv5cu7ptnuP": "A szobrok a tenger alatt Ayia Napa partjainál, @uniquecyprus_ bejegyzése" },
+      photos: "Két reel a tengerfenékről és egy fotós bejegyzés a múzeumról.",
+      posts: { "DcNn9umCdSE": "Szobrok a homokon, egy faszobor és halrajok, @seaworlddivingadventurescy bejegyzése", "C5065_VMclx": "A szobrok között, @loveourcyp bejegyzése", "Cv5cu7ptnuP": "A szobrok a tenger alatt Ayia Napa partjainál, @uniquecyprus_ bejegyzése" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",
