@@ -21,6 +21,7 @@ import { WP, PARKS, LINKED, pat, linkedLine, urlParks, urlPark } from "../lib/wa
 import { GO, CLUBS as GCLUBS, gt, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
 import { RB, BARS, rt as roofT, urlRoofs, urlBar } from "../lib/rooftops";
 import { BB, PUBS, bt as beerT, urlBeer, urlPub } from "../lib/beer";
+import { NT, VENUES, nt as nightT, urlNight, urlVenue } from "../lib/night";
 import { DV, SITES as DSITES, siteName, vt, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { WI, WAREAS, inWArea, wit, wat, urlWineries, urlWArea, urlWinery } from "../lib/wineries";
@@ -167,6 +168,13 @@ export const GET: APIRoute = ({ site }) => {
         `- [${bt(q, "en").h1}](${a(urlBTown("en", q.slug))}): ${bt(q, "en").desc}`,
         ...inBTown(q.slug).map((c) => `  - [${c.name}](${a(urlC("en", c))}): ${ct(c, "en").kicker}`),
       ]),
+    ] : []),
+    ...(VENUES.length ? [
+      "",
+      "## Nightclubs and party venues",
+      "Nightclubs, electronic-music bars, open-air venues and beach clubs known for their parties: the music, the nights they open, entry and the season. Sources are listed on each page; no ratings.",
+      `- [${NT.en.index.h1}](${a(urlNight("en"))}): ${NT.en.index.desc(String(VENUES.length))}`,
+      ...VENUES.map((q) => `- [${q.name}](${a(urlVenue("en", q))}): ${nightT(q, "en").kicker}. ${nightT(q, "en").desc}`),
     ] : []),
     ...(PUBS.length ? [
       "",

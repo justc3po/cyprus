@@ -101,6 +101,8 @@ const others = GUIDES.filter((q) => q !== g);
           <thead><tr>{x.table.cols.map((s) => <th scope="col">{s}</th>)}</tr></thead>
           <tbody>
             {items.filter(({ i }) => x.table!.rows[i.id]).map(({ i, t: q }) => <tr><th scope="row">{q.href ? <a href={q.href}>{q.name}</a> : q.name}</th>{x.table!.rows[i.id].map((s) => <td class="long">{s}</td>)}</tr>)}
+            {/* rows that are not places of the guide (a calendar): the first cell is the row's heading */}
+            {Object.entries(x.table.rows).filter(([k]) => !items.some(({ i }) => i.id === k)).map(([, c]) => <tr><th scope="row">{c[0]}</th>{c.slice(1).map((s) => <td class="long">{s}</td>)}</tr>)}
           </tbody>
         </table>
       </div>

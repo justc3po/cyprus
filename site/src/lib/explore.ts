@@ -18,6 +18,7 @@ import { WP, PARK_PAGES, PARKS, LINKED, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, urlGolf } from "./golf";
 import { RB, ROOF_PAGES, BARS, inRoofArea, roofAreaNear, urlRoofs } from "./rooftops";
 import { BB, BEER_PAGES, PUBS, inBeerArea, beerAreaNear, urlBeer } from "./beer";
+import { NT, NIGHT_PAGES, VENUES, inNightArea, nightAreaNear, urlNight } from "./night";
 import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } from "./diving";
 import { HO, STAYS, inStayArea, urlHotels, fill } from "./hotels";
 import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
@@ -90,6 +91,14 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
     push(a
       ? { section: "clubs", href: urlCArea(lang, a.slug), title: cat(a, lang).h1, desc: BC[lang].index.count(F2(inCArea(a.slug).length)), local: true }
       : { section: "clubs", href: urlClubs(lang), title: BC[lang].index.h1, desc: BC[lang].portal.d(F2(CLUBS.length)), local: false });
+  }
+
+  // Clubs and parties (an area of the page when the place is near one)
+  if (NT[lang] && NIGHT_PAGES.length) {
+    const r = p ? nightAreaNear(p) : undefined;
+    push(r
+      ? { section: "night", href: `${urlNight(lang)}#area-${r}`, title: NT[lang].index.h1, desc: `${NT[lang].ui.areas[r]}: ${NT[lang].index.count(F2(inNightArea(r).length))}`, local: true }
+      : { section: "night", href: urlNight(lang), title: NT[lang].index.h1, desc: NT[lang].portal.d(F2(VENUES.length)), local: false });
   }
 
   // Beer bars (an area of the page when the place is near one)

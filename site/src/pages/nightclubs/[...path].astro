@@ -1,0 +1,9 @@
+---
+import NightView from "../../views/NightView.astro";
+import { NIGHT_PAGES, type NightPage } from "../../lib/night";
+export function getStaticPaths() {
+  return NIGHT_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
+}
+const { page } = Astro.props as { page: NightPage };
+---
+<NightView lang="en" page={page} />

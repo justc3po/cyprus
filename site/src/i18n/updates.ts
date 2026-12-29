@@ -25,6 +25,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "What was added to the site and when: weather for every place, car rental, restaurants by town, scooter and quad rental, new data and languages.",
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
+      "nightclubs": "Clubs and parties: a new section with 20 nightclubs, electronic-music bars, open-air venues and party beach clubs in five areas, with the music, nights, entry and season of each, and a new guide to the parties of the year: festivals, raves and big dates by month",
       "beer-bars": "Beer bars: a new section with 37 bars and pubs in five areas, with a filter for live sport, own beer and winter opening, what is on tap, hours and a comparison table.",
       "steakhouses": "A guide to eleven steakhouses in Cyprus, from the wood fire of Salt & Fire in a village outside Nicosia to the Limassol seafront, with steak prices and Sunday lunches. The Salt & Fire page now shows its lounge, wine evenings, olive oil and a suite for two in the olive grove.",
       "vardas-seacret": "Vardas Seacret, a family restaurant by the sea at Vardas beach in Kissonerga, north of Paphos, in the restaurants; visitors' reels on the pages of Oniro by the Sea, Cabana Beach Bar and House of Niance at Ararat.",
@@ -87,6 +88,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Что и когда появилось на сайте: погода по каждому месту, аренда авто, рестораны по городам, прокат скутеров и квадроциклов, новые данные и языки.",
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
+      "nightclubs": "Клубы и вечеринки: новый раздел — 20 ночных клубов, баров с электронной музыкой, площадок под открытым небом и пляжных клубов с вечеринками в пяти районах, у каждого музыка, дни, вход и сезон. И новый гид по году вечеринок: фестивали, рейвы и главные даты по месяцам.",
       "beer-bars": "Пивные бары: новый раздел — 37 баров и пабов в пяти районах с фильтром по спортивным трансляциям, своему пиву и работе зимой; что на кранах, часы работы и сравнительная таблица.",
       "steakhouses": "Путеводитель по одиннадцати стейкхаусам Кипра, от Salt & Fire с мясом на дровах в деревне под Никосией до набережной Лимасола, с ценами на стейки и воскресными обедами. На странице Salt & Fire теперь есть лаунж, винные вечера, оливковое масло и люкс на двоих в оливковой роще.",
       "vardas-seacret": "Vardas Seacret — семейный ресторан у моря на пляже Вардас в Киссонерге, к северу от Пафоса, — в ресторанах; рилсы гостей на страницах Oniro by the Sea, Cabana Beach Bar и House of Niance at Ararat.",
@@ -149,6 +151,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Τι προστέθηκε και πότε: καιρός για κάθε μέρος, ενοικίαση αυτοκινήτου, εστιατόρια ανά πόλη, σκούτερ και γουρούνες, νέα δεδομένα και γλώσσες.",
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
+      "nightclubs": "Κλαμπ και πάρτι: νέα ενότητα με 20 νυχτερινά κλαμπ, μπαρ με ηλεκτρονική μουσική, υπαίθριους χώρους και beach club για πάρτι σε πέντε περιοχές, με τη μουσική, τις βραδιές, την είσοδο και τη σεζόν του καθενός, και νέος οδηγός για τα πάρτι της χρονιάς: φεστιβάλ, rave και μεγάλες ημερομηνίες μήνα με μήνα",
       "beer-bars": "Μπιραρίες: νέα ενότητα με 37 μπαρ και παμπ σε πέντε περιοχές, με φίλτρο για ζωντανούς αγώνες, δική τους μπίρα και ανοιχτά τον χειμώνα, τι έχουν στο βαρέλι, ωράριο και πίνακα σύγκρισης.",
       "steakhouses": "Οδηγός για έντεκα steakhouses στην Κύπρο, από τη φωτιά με ξύλα του Salt & Fire σε ένα χωριό έξω από τη Λευκωσία μέχρι το παραλιακό μέτωπο της Λεμεσού, με τιμές για μπριζόλες και κυριακάτικα γεύματα. Η σελίδα του Salt & Fire δείχνει τώρα το lounge, βραδιές κρασιού, το ελαιόλαδο και μια σουίτα για δύο στον ελαιώνα.",
       "vardas-seacret": "Το Vardas Seacret, οικογενειακό εστιατόριο δίπλα στη θάλασσα στην παραλία Βάρδας στην Κισσόνεργα, βόρεια της Πάφου, στα εστιατόρια· reels επισκεπτών στις σελίδες των Oniro by the Sea, Cabana Beach Bar και House of Niance at Ararat.",
@@ -211,6 +214,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "מה נוסף לאתר ומתי: מזג אוויר לכל מקום, השכרת רכב, מסעדות לפי עיר, השכרת קטנועים וטרקטורונים, נתונים ושפות חדשים.",
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
+      "nightclubs": "מועדונים ומסיבות: מדור חדש עם 20 מועדוני לילה, ברים של מוזיקה אלקטרונית, מקומות באוויר הפתוח ומועדוני חוף של מסיבות בחמישה אזורים, עם המוזיקה, הערבים, הכניסה והעונה של כל אחד, ומדריך חדש למסיבות של השנה: פסטיבלים, רייבים ותאריכים גדולים לפי חודשים",
       "beer-bars": "ברי בירה: מדור חדש עם 37 ברים ופאבים בחמישה אזורים, עם סינון לפי ספורט בשידור חי, בירת הבית ופתיחה בחורף, מה יש מהחבית, שעות וטבלת השוואה.",
       "steakhouses": "מדריך לאחד־עשר סטייקהאוסים בקפריסין, מהאש על עצים של Salt & Fire בכפר מחוץ לניקוסיה ועד חוף הים של לימסול, עם מחירי סטייקים וארוחות צהריים של יום ראשון. בעמוד של Salt & Fire יש עכשיו גם הלאונג׳, ערבי יין, שמן זית וסוויטה לזוג בכרם הזיתים.",
       "vardas-seacret": "Vardas Seacret, מסעדה משפחתית ליד הים בחוף ורדס בקיסונרגה, צפונית לפאפוס, במסעדות; רילסים של מבקרים בדפים של Oniro by the Sea, Cabana Beach Bar ו־House of Niance at Ararat.",
@@ -273,6 +277,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Co i kiedy pojawiło się w serwisie: pogoda dla każdego miejsca, wynajem aut, restauracje według miast, wynajem skuterów i quadów, nowe dane i języki.",
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
+      "nightclubs": "Kluby i imprezy: nowy dział z 20 klubami nocnymi, barami z muzyką elektroniczną, miejscami imprez pod gołym niebem i imprezowymi klubami plażowymi w pięciu rejonach, z muzyką, wieczorami, wstępem i sezonem każdego z nich, a do tego nowy przewodnik po imprezach roku: festiwale, rave'y i najważniejsze daty miesiąc po miesiącu",
       "beer-bars": "Bary piwne: nowy dział z 37 barami i pubami w pięciu rejonach, z filtrem sportu na żywo, własnego piwa i otwarcia zimą: co jest z beczki, godziny i tabela porównawcza.",
       "steakhouses": "Przewodnik po jedenastu steakhouse’ach na Cyprze, od ognia z drewna w Salt & Fire we wsi pod Nikozją po wybrzeże Limassolu, z cenami steków i niedzielnymi obiadami. Na stronie Salt & Fire są teraz lounge, wieczory z winem, oliwa i apartament dla dwojga w gaju oliwnym.",
       "vardas-seacret": "Vardas Seacret, rodzinna restauracja nad morzem przy plaży Vardas w Kissonerga, na północ od Pafos, w restauracjach; rolki gości na stronach Oniro by the Sea, Cabana Beach Bar i House of Niance at Ararat.",
@@ -335,6 +340,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Was wann auf die Website kam: Wetter für jeden Ort, Mietwagen, Restaurants nach Orten, Roller- und Quadverleih, neue Daten und Sprachen.",
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
+      "nightclubs": "Clubs und Partys: ein neuer Bereich mit 20 Nachtclubs, Bars für elektronische Musik, Open-Air-Locations und Strandclubs mit Partys in fünf Regionen, jeweils mit Musik, Abenden, Eintritt und Saison, dazu ein neuer Ratgeber zum Partyjahr: Festivals, Raves und große Termine nach Monaten",
       "beer-bars": "Bierbars: ein neuer Bereich mit 37 Bars und Pubs in fünf Regionen, mit Filter für Live-Sport, eigenes Bier und Öffnung im Winter, mit dem Angebot vom Fass, Öffnungszeiten und einer Vergleichstabelle.",
       "steakhouses": "Ein Ratgeber zu elf Steakhäusern auf Zypern, vom Holzfeuer bei Salt & Fire in einem Dorf vor Nikosia bis an die Küste von Limassol, mit Steakpreisen und Sonntagsessen. Die Seite von Salt & Fire zeigt jetzt auch die Lounge, Weinabende, das eigene Olivenöl und eine Suite für zwei im Olivenhain.",
       "vardas-seacret": "Vardas Seacret, ein Familienrestaurant am Meer am Strand von Vardas in Kissonerga, nördlich von Paphos, bei den Restaurants; Reels von Gästen auf den Seiten von Oniro by the Sea, Cabana Beach Bar und House of Niance at Ararat.",
@@ -397,6 +403,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Vad som lagts till och när: väder för varje plats, hyrbil, restauranger per ort, uthyrning av scooter och fyrhjuling, nya data och språk.",
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
+      "nightclubs": "Klubbar och fester: en ny sektion med 20 nattklubbar, barer för elektronisk musik, festställen utomhus och strandklubbar med fester i fem områden, med musik, kvällar, inträde och säsong för varje ställe, och en ny guide till årets fester: festivaler, rave och stora datum månad för månad",
       "beer-bars": "Ölbarer: en ny avdelning med 37 barer och pubar i fem områden, med filter för livesport, egen öl och vinteröppet, vad som finns på fat, öppettider och en tabell där du kan jämföra dem.",
       "steakhouses": "En guide till elva stekhus på Cypern, från vedelden hos Salt & Fire i en by utanför Nicosia till kusten i Limassol, med priser på biffar och söndagsluncher. Sidan om Salt & Fire visar nu också loungen, vinkvällar, olivoljan och en svit för två i olivlunden.",
       "vardas-seacret": "Vardas Seacret, en familjerestaurang vid havet vid Vardasstranden i Kissonerga, norr om Paphos, bland restaurangerna; besökares klipp på sidorna om Oniro by the Sea, Cabana Beach Bar och House of Niance at Ararat.",
@@ -459,6 +466,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce s-a adăugat pe site și când: vremea pentru fiecare loc, închirieri auto, restaurante pe orașe, scutere și ATV-uri de închiriat, date și limbi noi.",
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
+      "nightclubs": "Cluburi și petreceri: o secțiune nouă cu 20 de cluburi de noapte, baruri cu muzică electronică, locuri în aer liber și cluburi de plajă cu petreceri în cinci zone, cu muzica, serile, intrarea și sezonul fiecăruia, plus un ghid nou despre petrecerile anului: festivaluri, rave-uri și date mari, lună de lună",
       "beer-bars": "Baruri de bere: o secțiune nouă cu 37 de baruri și puburi din cinci zone, cu un filtru pentru sport în direct, bere proprie și baruri deschise iarna, cu ce e la halbă, programul și un tabel în care le poți compara.",
       "steakhouses": "Un ghid cu unsprezece steakhouse-uri din Cipru, de la focul de lemne de la Salt & Fire, într-un sat din afara Nicosiei, până la malul mării din Limassol, cu prețuri la fripturi și prânzuri de duminică. Pagina Salt & Fire arată acum și lounge-ul, serile de vin, uleiul de măsline și un apartament pentru doi în livada de măslini.",
       "vardas-seacret": "Vardas Seacret, un restaurant de familie lângă mare, la plaja Vardas din Kissonerga, la nord de Paphos, la restaurante; reeluri ale vizitatorilor pe paginile Oniro by the Sea, Cabana Beach Bar și House of Niance at Ararat.",
@@ -521,6 +529,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Ce qui a été ajouté au site et quand : météo de chaque lieu, location de voitures, restaurants par ville, scooters et quads, nouvelles données et langues.",
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
+      "nightclubs": "Clubs et soirées : une nouvelle rubrique avec 20 boîtes de nuit, bars de musique électronique, lieux en plein air et beach clubs festifs dans cinq secteurs, avec pour chacun la musique, les soirs, l’entrée et la saison, et un nouveau guide des fêtes de l’année : festivals, raves et grandes dates mois par mois",
       "beer-bars": "Bars à bières : une nouvelle rubrique de 37 bars et pubs dans cinq secteurs, avec un filtre pour le sport en direct, la bière maison et l’ouverture en hiver, ce qu’il y a à la pression, les horaires et un tableau comparatif.",
       "steakhouses": "Un guide de onze steakhouses à Chypre, du feu de bois de Salt & Fire, dans un village près de Nicosie, au front de mer de Limassol, avec le prix des steaks et les déjeuners du dimanche. La page de Salt & Fire présente désormais son salon, ses soirées vin, son huile d’olive et une suite pour deux dans l’oliveraie.",
       "vardas-seacret": "Vardas Seacret, un restaurant familial au bord de la mer, plage de Vardas à Kissonerga, au nord de Paphos, dans les restaurants ; des reels de visiteurs sur les pages d'Oniro by the Sea, de Cabana Beach Bar et de House of Niance at Ararat.",
@@ -583,6 +592,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     desc: "Mi és mikor került fel az oldalra: időjárás minden helyhez, autóbérlés, éttermek városonként, robogó- és quadbérlés, új adatok és nyelvek.",
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
+      "nightclubs": "Klubok és bulik: új rovat 20 éjszakai klubbal, elektronikus zenés bárral, szabadtéri helyszínnel és bulis strandklubbal öt területen, mindegyiknél a zenével, az estékkel, a belépéssel és a szezonnal, valamint új útmutató az év bulijairól: fesztiválok, rave-ek és nagy dátumok hónapról hónapra",
       "beer-bars": "Sörözők: új rovat 37 bárral és pubbal öt területen, szűrővel az élő sportra, a saját sörre és a téli nyitvatartásra, a csapolt kínálattal, a nyitvatartással és egy összehasonlító táblázattal.",
       "steakhouses": "Útmutató tizenegy ciprusi steakhouse-hoz, a Salt & Fire fatüzétől egy Nicosia melletti faluban a limassoli tengerpartig, steakárakkal és vasárnapi ebédekkel. A Salt & Fire oldalán most már a lounge, a borestek, az olívaolaj és az olívaligetben álló kétszemélyes lakosztály is szerepel.",
       "vardas-seacret": "A Vardas Seacret, családi étterem a tenger mellett a Vardas strandnál Kissonergában, Páfosztól északra, az éttermek között; látogatók reeljei az Oniro by the Sea, a Cabana Beach Bar és a House of Niance at Ararat oldalán.",

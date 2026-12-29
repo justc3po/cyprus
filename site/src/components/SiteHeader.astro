@@ -21,6 +21,7 @@ import { WP, PARK_PAGES, urlParks } from "../lib/waterparks";
 import { GO, GOLF_PAGES, urlGolf } from "../lib/golf";
 import { RB, ROOF_PAGES, urlRoofs } from "../lib/rooftops";
 import { BB, BEER_PAGES, urlBeer } from "../lib/beer";
+import { NT, NIGHT_PAGES, urlNight } from "../lib/night";
 import { DV, DIVE_PAGES, urlDiving } from "../lib/diving";
 
 interface Props { lang: Lang; alt: Partial<Record<Lang, string>>; over?: boolean }
@@ -28,9 +29,9 @@ const { lang, alt, over = false } = Astro.props;
 const t = T[lang];
 const others = LANGS.filter((l) => alt[l.code]);
 const path = Astro.url.pathname;
-const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/"), inGo = path.includes("/golf/"), inDv = path.includes("/diving/"), inRb = path.includes("/rooftop-bars/"), inBb = path.includes("/beer-bars/"), inHo = path.includes("/hotels/"), inCf = path.includes("/cafes/");
+const inRent = path.includes("/car-rental/"), inFood = path.includes("/restaurants/"), inWeather = path.includes("/weather/"), inBikes = path.includes("/bike-and-quad-rental/"), inSpa = path.includes("/spa/"), inDp = path.includes("/hotel-day-pass/"), inPl = path.includes("/places-to-visit/"), inHk = path.includes("/hiking-trails/"), inBe = path.includes("/beaches/"), inWi = path.includes("/wineries/"), inBc = path.includes("/beach-clubs/"), inWp = path.includes("/water-parks/"), inGo = path.includes("/golf/"), inDv = path.includes("/diving/"), inRb = path.includes("/rooftop-bars/"), inBb = path.includes("/beer-bars/"), inNt = path.includes("/nightclubs/"), inHo = path.includes("/hotels/"), inCf = path.includes("/cafes/");
 // With nine or more sections they get a row of their own under the logo and language menu, so none is cut off.
-const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, RB[lang] && ROOF_PAGES.length, BB[lang] && BEER_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, GO[lang] && GOLF_PAGES.length, DV[lang] && DIVE_PAGES.length, F[lang], CF[lang] && CAFE_PAGES.length, WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, HO[lang] && STAYS.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
+const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAGES.length, BC[lang] && CLUB_PAGES.length, RB[lang] && ROOF_PAGES.length, BB[lang] && BEER_PAGES.length, NT[lang] && NIGHT_PAGES.length, WP[lang] && PARK_PAGES.length, HK[lang] && HIKES_PUB.length, GO[lang] && GOLF_PAGES.length, DV[lang] && DIVE_PAGES.length, F[lang], CF[lang] && CAFE_PAGES.length, WI[lang] && WINERY_PAGES.length, B[lang] && BIKE_PAGES.length, HO[lang] && STAYS.length, DP[lang] && DP_PAGES.length, SP[lang] && SPA_PAGES.length].filter(Boolean).length > 8;
 ---
 <header class:list={["site", { over, many }]}>
   <div class="bar">
@@ -55,6 +56,7 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
       {DP[lang] && DP_PAGES.length > 0 && <a href={urlDp(lang)} aria-current={inDp ? "true" : undefined}>{DP[lang].nav}</a>}
       {WI[lang] && WINERY_PAGES.length > 0 && <a href={urlWineries(lang)} aria-current={inWi ? "true" : undefined}>{WI[lang].nav}</a>}
       {B[lang] && BIKE_PAGES.length > 0 && <a href={urlBikes(lang)} aria-current={inBikes ? "true" : undefined}>{B[lang].nav}</a>}
+      {NT[lang] && NIGHT_PAGES.length > 0 && <a href={urlNight(lang)} aria-current={inNt ? "true" : undefined}>{NT[lang].nav}</a>}
       {BB[lang] && BEER_PAGES.length > 0 && <a href={urlBeer(lang)} aria-current={inBb ? "true" : undefined}>{BB[lang].nav}</a>}
       {RB[lang] && ROOF_PAGES.length > 0 && <a href={urlRoofs(lang)} aria-current={inRb ? "true" : undefined}>{RB[lang].nav}</a>}
     </nav>

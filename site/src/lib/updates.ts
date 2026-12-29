@@ -17,6 +17,7 @@ import { WP, PARK_PAGES, urlParks } from "./waterparks";
 import { GO, GOLF_PAGES, urlGolf, urlHowTo } from "./golf";
 import { RB, ROOF_PAGES, urlRoofs } from "./rooftops";
 import { BB, BEER_PAGES, urlBeer } from "./beer";
+import { NT, NIGHT_PAGES, urlNight } from "./night";
 import { DV, DIVE_PAGES, urlDiving, urlDiveGuide } from "./diving";
 import { HO, STAYS, urlHotels } from "./hotels";
 import { GD, GUIDES, urlGuides, urlGuide, gdt } from "./guides";
@@ -50,13 +51,14 @@ export function updateLinks(u: Update, lang: Lang): { href: string; label: strin
       case "clubs": return BC[lang] && CLUB_PAGES.length ? { href: urlClubs(lang), label: BC[lang].nav } : null;
       case "parks": return WP[lang] && PARK_PAGES.length ? { href: urlParks(lang), label: WP[lang].nav } : null;
       case "golf": return GO[lang] && GOLF_PAGES.length ? { href: urlGolf(lang), label: GO[lang].nav } : null;
+      case "night": return NT[lang] && NIGHT_PAGES.length ? { href: urlNight(lang), label: NT[lang].nav } : null;
       case "beer": return BB[lang] && BEER_PAGES.length ? { href: urlBeer(lang), label: BB[lang].nav } : null;
       case "rooftops": return RB[lang] && ROOF_PAGES.length ? { href: urlRoofs(lang), label: RB[lang].nav } : null;
       case "diving": return DV[lang] && DIVE_PAGES.length ? { href: urlDiving(lang), label: DV[lang].nav } : null;
       case "dive-guide": return DV[lang] && DIVE_PAGES.length ? { href: urlDiveGuide(lang), label: DV[lang].guide.crumb } : null;
       case "golf-guide": return GO[lang] && GOLF_PAGES.length ? { href: urlHowTo(lang), label: GO[lang].guide.crumb } : null;
       case "guides": return GD[lang] && GUIDES.length ? { href: urlGuides(lang), label: GD[lang].nav } : null;
-      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": case "design-restaurants": case "heated-pool-hotels": case "flamingos": case "christmas-villages": case "minthis": case "michelin-hotels": case "omodos-24-hours": case "paphos-5-days": case "steakhouses": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
+      case "pitsilia-wine": case "luxury-hotels": case "sea-turtles": case "paphos-sunsets": case "photo-spots": case "most-beautiful-beaches": case "mountain-places": case "cleanest-water-in-europe": case "design-hotels": case "design-restaurants": case "heated-pool-hotels": case "flamingos": case "christmas-villages": case "minthis": case "michelin-hotels": case "omodos-24-hours": case "paphos-5-days": case "steakhouses": case "parties-in-cyprus": { const g = GUIDES.find((q) => q.slug === k); return g ? { href: urlGuide(lang, g), label: gdt(g, lang).crumb } : null; }
     }
   };
   return u.links.map(one).filter((x): x is { href: string; label: string } => !!x);

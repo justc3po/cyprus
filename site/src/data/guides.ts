@@ -4,7 +4,7 @@
 import type { GuideText } from "../i18n/guides/en";
 import type { IgPost } from "./food";
 
-export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof" | "cafe" | "rent" | "hotel" | "park";
+export type RefKind = "winery" | "dp" | "spa" | "food" | "club" | "beach" | "golf" | "dive" | "place" | "hike" | "roof" | "cafe" | "rent" | "hotel" | "park" | "night";
 /** a page (or, for places and hikes, a card) of this site: the path inside its section, "<area>/<slug>", "<slug>" or "<id>";
  * for "park", the slug of a water park page; for "rent", the slug of a car rental page ("larnaca-airport"); for "hotel", the id of a hotel in the hotel list (data/hotels/<id>.json) */
 export interface Ref { kind: RefKind; path: string }
@@ -31,7 +31,7 @@ export interface Fig { id: string; file: string; after: number; by: string; page
 export interface Guide {
   slug: string;
   /** the section it belongs to: its front page links to the guide */
-  section: "wineries" | "dp" | "places" | "beaches" | "hikes" | "food";
+  section: "wineries" | "dp" | "places" | "beaches" | "hikes" | "food" | "night";
   tone: string;
   /** drawing for an item without a photo (components/Arts.astro) */
   art: string[];

@@ -1,0 +1,88 @@
+// Clubs and parties, French: keys and signatures as in en.ts; typography as in beer/fr.ts (’, narrow no-break spaces, 22 h).
+import type { NightDict, S, QA } from "./en";
+
+const sg = (s: S) => Number(s.replace(/\D/g, "")) < 2;
+
+export const nightFr = {
+  nav: "Clubs et soirées",
+  index: {
+    h1: "Boîtes de nuit et lieux de fête à Chypre",
+    seoTitle: "Boîtes de nuit à Chypre : Ayia Napa, Limassol et ailleurs",
+    desc: (n: S) => `${n} boîtes de nuit, bars électro et lieux de fête en plein air à Chypre : la musique, les soirs d’ouverture, l’entrée et ceux qui ouvrent l’hiver.`,
+    lead: (n: S) => `La place des clubs d’Ayia Napa en été, de la techno dans un bar de Limassol, une fête sur la plage au coucher du soleil. Voici ${n} clubs et lieux de fête. Pour chacun : la musique, les soirs d’ouverture, comment entrer et s’il fonctionne l’hiver.`,
+    pickH: "Quel lieu pour quelle envie",
+    picks: [
+      { t: "La place d’Ayia Napa en été", p: "Clubs et dance bars se suivent autour de la place, d’avril à octobre : Castle Club et ses différentes salles, Black n White pour le hip hop et le RnB, Encore en plein air et Pirates Inn. La plupart s’animent après minuit.", to: ["castle-club", "black-n-white-ayia-napa", "encore-ayia-napa", "pirates-inn-ayia-napa"] },
+      { t: "House et techno en ville, toute l’année", p: "De petits bars avec DJ dans la vieille ville de Limassol et un club techno à Nicosie. Ils fonctionnent aussi l’hiver, avec des DJ invités de l’étranger bien des week-ends.", to: ["mason-limassol", "dusty-munky", "sousami-limassol", "maze-limassol", "sllip-nicosia"] },
+      { t: "Grands noms et festivals", p: "L’ancienne cave ETKO, à Limassol, accueille des soirées DJ l’hiver dans son Hangar et des festivals en plein air au printemps et à l’automne.", to: ["etko-limassol"] },
+      { t: "Danser le jour sur la plage", p: "Les fêtes du dimanche au Guaba, à Limassol, les fêtes mousse de l’après-midi à Nissi Bay, la house au coucher du soleil au Tulum, près de Protaras, et les journées techno en plein air à Sandy Beach, à Lempa.", to: ["guaba-limassol", "nissi-bay-beach-bar", "tulum-beach-bar", "sandy-beach-lempa"] },
+      { t: "Raves en plein air", p: "Sacred Garden, près de Pyrgos, accueille des raves psytrance et techno tout au long de l’année, certaines avec camping. Notre guide de l’année festive présente les séries qui changent de lieu.", to: ["sacred-garden"] },
+    ] as { t: S; p: S; to: S[] }[],
+    filterH: "Afficher les lieux",
+    count: (n: S) => `Lieux : ${n}`,
+    all: "Tous",
+    areaLabel: "Secteur",
+    tagLabel: "Musique et saison",
+    none: "Pas encore de lieu de ce type ici.",
+    tableH: "Les lieux comparés",
+    tableNote: "Les soirs et les horaires viennent des sites des lieux, de Google Maps ou de fiches vérifiées en décembre 2026. Les clubs changent de soirs selon la saison et l’événement : regardez leur Instagram avant d’y aller. Appuyez sur un nom pour ouvrir sa page.",
+    cols: { name: "Lieu", town: "Ville", kind: "Type", season: "Saison", hours: "Soirs et horaires", music: "Musique" },
+    faqH: "Boîtes de nuit à Chypre : questions",
+    faq: [
+      { q: "Quand est la saison des fêtes à Chypre ?", a: "Ayia Napa et les beach clubs fonctionnent d’avril ou mai à octobre. L’hiver, la fête passe dans les clubs de Limassol et de Nicosie, et la saison des grandes soirées DJ à ETKO va de novembre à février." },
+      { q: "Où sortir en hiver ?", a: "À Limassol et à Nicosie : Mason, Dusty Munky, Sousami, Maze, TZAR, S//IP et le Hangar d’ETKO. À Ayia Napa, Black n White et Encore ouvrent le week-end. Cochez « Ouvert en hiver » dans le filtre." },
+      { q: "Combien coûte l’entrée ?", a: "Les bars avec DJ sont souvent gratuits. Pour les soirées avec DJ invités, les sites que nous avons lus vendaient des billets d’environ 10 € à 30 € en 2026, plus pour les festivals. Chaque page donne les prix que nous avons trouvés, avec l’année." },
+      { q: "Quel âge faut-il avoir ?", a: "La plupart des événements sont réservés aux 18 ans et plus, et The Castle Club demande 20 ans. Prenez une pièce d’identité avec photo." },
+      { q: "Y a-t-il ici des clubs du nord de Chypre ?", a: "Non. Cette liste couvre les zones contrôlées par la République de Chypre." },
+    ] as QA[],
+    howH: "Comment ces pages sont faites",
+    how: [
+      "Nous ne sommes pas allés dans ces lieux au nom du portail, et nous ne leur donnons pas de note. Chaque page rassemble le site du lieu, des sites de billetterie, l’actualité et ce qu’indique Google Maps. Toutes les sources sont listées en bas de chaque page.",
+      "Nous listons les boîtes de nuit, les bars de musique électronique avec DJ, les lieux en plein air et les beach clubs connus pour leurs fêtes. Les bars où l’on ne danse pas sont dans nos autres rubriques de bars. Les clubs de strip-tease et les cabarets ne sont pas listés.",
+      "Nous avons vérifié chaque lieu en décembre 2026 et laissé de côté ceux qui ont fermé. La liste couvre les zones contrôlées par la République de Chypre.",
+      "Les photos restent sur Instagram. Les publications n’apparaissent sur une page que lorsque vous appuyez sur « Voir les posts Instagram » ; d’ici là, la page ne charge rien depuis Instagram.",
+    ],
+  },
+  portal: {
+    d: (n: S) => `${n} boîtes de nuit et lieux de fête : musique, soirs, entrée et saison d’été.`,
+    k: "Clubs et soirées",
+    h: "Où danser",
+    s: (_n: S) => "clubs et lieux de fête",
+    p: (v: { n: S; year: S }) => `${v.n} boîtes de nuit, bars de musique électronique et lieux en plein air, dont ${v.year} ouvert${sg(v.year) ? "" : "s"} toute l’année. Pour chacun : la musique, les soirs d’ouverture et comment entrer.`,
+    cta: "Tous les clubs et soirées",
+    alt: "Un bar illuminé la nuit à Ayia Napa",
+  },
+  ui: {
+    factsH: "En bref",
+    f: { kind: "Type", music: "Musique", entry: "Entrée", door: "Âge et dress code", hours: "Soirs et horaires", season: "Saison", phone: "Téléphone", address: "Adresse" },
+    kind: { club: "Boîte de nuit", electronic: "Bar de musique électronique", openair: "Lieu en plein air", beach: "Beach club festif", live: "Club de musique live" } as Record<S, S>,
+    daily: "tous les jours",
+    hoursFrom: { site: "d’après le site du lieu", maps: "d’après Google Maps", listing: "d’après des fiches, décembre 2026" } as Record<S, S>,
+    askHours: "Horaires non publiés, regardez leur Instagram",
+    /** chips and the facts box */
+    season: { year: "Ouvert toute l’année", summer: "Saison d’été seulement", ask: "Saison : vérifiez d’abord" } as Record<S, S>,
+    season1: { year: "Toute l’année", summer: "Été", ask: "À vérifier" } as Record<S, S>,
+    yes: "Oui",
+    checked: (d: S) => `Vérifié le ${d}. Les soirs et les line-ups changent avec la saison : regardez leur Instagram avant d’y aller.`,
+    photosH: (n: S) => `${n} sur Instagram`,
+    load: "Voir les posts Instagram",
+    own: "Publication du lieu",
+    guest: "Publication d’un visiteur",
+    frame: (by: S) => `Publication Instagram de @${by}`,
+    faqH: (n: S) => `${n} : questions`,
+    sourcesH: "Sources",
+    sourcesNote: "Nous n’y sommes pas allés nous-mêmes. Cette page est rédigée à partir des sources ci-dessous, avec nos propres mots.",
+    kindSrc: {
+      own: "page du lieu", official: "source officielle", map: "carte", site: "site web", instagram: "publication Instagram",
+      review: "avis", guide: "guide", listing: "fiche d’annuaire", news: "article de presse",
+    } as Record<S, S>,
+    areas: { "ayia-napa": "Ayia Napa et Protaras", limassol: "Limassol", nicosia: "Nicosie", larnaca: "Larnaca", paphos: "Paphos" } as Record<S, S>,
+    /** buttons of the filter and chips */
+    tags: { year: "Ouvert en hiver" } as Record<S, S>,
+    music: { house: "House", techno: "Techno", rnb: "Hip hop et RnB", commercial: "Tubes pop et dance", greek: "Musique grecque", live: "Groupes live" } as Record<S, S>,
+    map: "Ouvrir dans Google Maps",
+    moreH: "Autres clubs et lieux de fête",
+    allCta: "Tous les clubs et soirées",
+    weatherLink: (n: S) => `Météo à ${n} mois par mois`,
+  },
+} satisfies NightDict;

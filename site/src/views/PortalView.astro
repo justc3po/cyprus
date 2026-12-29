@@ -27,6 +27,7 @@ import { WP, PARK_PAGES, PARKS, LINKED, urlParks, urlPark } from "../lib/waterpa
 import { GO, GOLF_PAGES, CLUBS as GCLUBS, COURSES as GCOURSES, PRACTICE as GPRACTICE, urlGolf, urlGolfClub, urlHowTo } from "../lib/golf";
 import { RB, ROOF_AREAS, ROOF_PAGES, BARS, inRoofArea, urlRoofs, urlBar } from "../lib/rooftops";
 import { BB, BEER_AREAS, BEER_PAGES, PUBS, inBeerArea, urlBeer, urlPub } from "../lib/beer";
+import { NT, NIGHT_AREAS, NIGHT_PAGES, VENUES, inNightArea, urlNight } from "../lib/night";
 import { DV, DIVE_AREAS, DIVE_PAGES, SITES as DSITES, inDiveArea, siteName, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { HO, STAYS, STAY_AREAS, fill, inStayArea, urlHotels, vals as stayVals } from "../lib/hotels";
 import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
@@ -77,6 +78,7 @@ const entries = [
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(WI[lang] && WINERY_PAGES.length && img("wineries-vineyard") ? [{ href: urlWineries(lang), title: WI[lang].nav, desc: WI[lang].portal.d(F(WINERIES.length)), photo: { src: img("wineries-vineyard"), alt: WI[lang].portal.alt } }] : []),
   ...(B[lang] && BIKE_PAGES.length ? [{ href: urlBikes(lang), title: B[lang].nav, desc: h.entries.bikes.d(F(COMPANIES.length)), photo: photo("bikes-akamas-track") }] : []),
+  ...(NT[lang] && NIGHT_PAGES.length && img("night-ayia-napa") ? [{ href: urlNight(lang), title: NT[lang].nav, desc: NT[lang].portal.d(F(VENUES.length)), photo: { src: img("night-ayia-napa"), alt: NT[lang].portal.alt } }] : []),
   ...(BB[lang] && BEER_PAGES.length && img("beer-jugs") ? [{ href: urlBeer(lang), title: BB[lang].nav, desc: BB[lang].portal.d(F(PUBS.length)), photo: { src: img("beer-jugs"), alt: BB[lang].portal.alt } }] : []),
   ...(RB[lang] && ROOF_PAGES.length && img("rooftops-evening") ? [{ href: urlRoofs(lang), title: RB[lang].nav, desc: RB[lang].portal.d(F(BARS.length)), photo: { src: img("rooftops-evening"), alt: RB[lang].portal.alt } }] : []),
   ...(GD[lang] && GUIDES.length && img("places/agros") ? [{ href: urlGuides(lang), title: GD[lang].nav, desc: GD[lang].portal.d(F(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), photo: { src: img("places/agros"), alt: GD[lang].index.alt } }] : []),
@@ -116,6 +118,12 @@ if (BC[lang] && CLUB_PAGES.length) {
   blocks.push({ id: "clubs", k: bc.k, title: bc.h, stat: F(CLUBS.length), statLabel: bc.s(F(CLUBS.length)), href: urlClubs(lang), cta: bc.cta,
     text: bc.p({ n: F(CLUBS.length), areas: F(CAREAS.length) }),
     groups: [{ h: dd.byArea, links: CAREAS.map((x) => ({ href: urlCArea(lang, x.slug), label: careaName(x, lang), note: F(inCArea(x.slug).length) })) }] });
+}
+if (NT[lang] && NIGHT_PAGES.length) {
+  const nn = NT[lang], np = nn.portal, year = VENUES.filter((x) => x.season === "year");
+  blocks.push({ id: "night", k: np.k, title: np.h, stat: F(VENUES.length), statLabel: np.s(F(VENUES.length)), href: urlNight(lang), cta: np.cta,
+    text: np.p({ n: F(VENUES.length), year: F(year.length) }),
+    groups: [{ h: dd.byArea, links: NIGHT_AREAS.filter((a) => inNightArea(a).length).map((a) => ({ href: `${urlNight(lang)}#area-${a}`, label: nn.ui.areas[a], note: F(inNightArea(a).length) })) }] });
 }
 if (BB[lang] && BEER_PAGES.length) {
   const bb = BB[lang], bp = bb.portal, link = (x: (typeof PUBS)[number]) => ({ href: urlPub(lang, x), label: x.name }), sport = PUBS.filter((x) => x.sport);
