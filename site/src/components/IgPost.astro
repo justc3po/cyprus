@@ -66,6 +66,33 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
     const f = frames.get(e.source as Window), h = Number(d?.details?.height);
     if (d?.type === "MEASURE" && f && h > 200 && h < 4000) f.style.height = `${Math.ceil(h)}px`;
   });
+  // The hashtag behind "Explore more about … on Instagram". A tag link, not a search one: the Instagram app on a phone
+  // opens a search link on an empty search, and a tag page shows one tag only (on a computer the site turns the tag link
+  // into a search for it). A tag made of a whole long name is one nobody uses (#waterworldthemedwaterparkcyprus finds
+  // nothing), so the name is cut down to what people tag: no note in brackets, nothing after a comma or a dash, or after
+  // "at", "by" or "and" (Byzantino at Casale Panayiotis, Henry's by Columbia), no "by the sea", and no words for the
+  // kind of place (hotel, spa, tavern, bar, winery…) unless too little is left. A town at the end stays and ends the tag
+  // (#nammoslimassol, #portolatchi, #radissonblularnaca); otherwise the tag ends in "cyprus" (#minthiscyprus,
+  // #waterworldcyprus), so names that are common words (Alley, Cinema) stay with posts from here.
+  const GEN = new Set("hotel hotels resort resorts boutique suites apartments spa wellness wellbeing health restaurant restaurants ristorante resto taverna tavern tavernaki bistro brasserie cafe roasters bakery patisserie pasticceria pizzeria napoletana gelateria pizza pasta winery wines wine golf club waterpark themed lounge roof rooftop roofbar grill kitchen pub irish bar bars luxury collection rentals rent moto motorbikes motorcycle brunch espresso more drinkery microbrewery brewhouse gastronomy eats deli mezedopoleio ouzeri mezedotechneio seaside gastro craft street food".split(" "));
+  const TOWNS = ["ayia napa", "limassol", "paphos", "larnaca", "nicosia", "protaras", "latchi", "polis", "pissouri", "paralimni", "kapparis", "engomi", "strovolos", "lakatamia", "xylofagou"];
+  const flat = (s: string) => s.normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const hashtag = (name: string) => {
+    if (!flat(name)) return "";
+    const [head, ...rest] = name.replace(/\s*\([^)]*\)/g, "").replace(/\s+by the sea\b/i, "").trim().split(/,|\s[–—-]\s/);
+    let town = TOWNS.find((t) => rest.join(" ").trim().toLowerCase().startsWith(t)) ?? "";
+    let words = head.split(/\s(?:at|by|and)\s/i)[0].split(/[\s&+]+/).filter((w) => flat(w));
+    for (const t of TOWNS) {
+      const k = t.split(" ").length;
+      if (words.length > k && words.join(" ").toLowerCase().endsWith(` ${t}`)) { town = t; words = words.slice(0, -k); }
+    }
+    if (words.length > 1 && words[0].toLowerCase() === "the") words = words.slice(1);
+    let base = flat(words.filter((w) => !GEN.has(flat(w))).join(""));
+    if (base.length < 4) base = flat(words.join(""));
+    if (base.length < 3) base = flat(name);
+    if (town) return base + flat(town);
+    return TOWNS.some((t) => base.includes(flat(t))) || base.includes("cyprus") ? base : `${base}cyprus`;
+  };
   document.querySelectorAll<HTMLButtonElement>(".ig-all").forEach((b) => {
     const list = b.closest("section")?.querySelector<HTMLUListElement>(".iggrid");
     if (!list) return;
@@ -86,15 +113,10 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
       });
       list.replaceWith(strip);
       strip.querySelectorAll("iframe").forEach((f) => { if (f.contentWindow) frames.set(f.contentWindow, f); });
-      // In the button's place, under the section's heading and above the posts: the Instagram hashtag of the place's
-      // English name with "cyprus" (without a note in brackets, letters and digits only: "Avakas Gorge" ->
-      // #avakasgorgecyprus; a name that already has Cyprus in it gets no second one), for those who want more than our few
-      // posts. "cyprus" keeps names that are common words (Alley, Cinema, Leila) to posts from here. A hashtag link, not a
-      // search one: the Instagram app on a phone opens a search link on an empty search, and a page shows one tag only; on
-      // a computer the site turns the tag link into a search for the tag. The button carries the name (data-n, as the page
+      // In the button's place, under the section's heading and above the posts: a short Instagram hashtag of the place,
+      // for those who want more than our few posts (hashtag() above). The button carries the name (data-n, as the page
       // writes it) and the English name (data-q).
-      const n = b.dataset.n, base = (b.dataset.q ?? "").replace(/\s*\([^)]*\)/g, "").replace(/&/g, "and").normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g, "");
-      const tag = base && (base.includes("cyprus") ? base : `${base}cyprus`);
+      const n = b.dataset.n, tag = hashtag(b.dataset.q ?? "");
       if (n && tag) {
         const a = document.createElement("a");
         a.className = "ig-more";
