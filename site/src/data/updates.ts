@@ -1,10 +1,11 @@
 // Site updates, newest first: what was added and when. The texts are in i18n/updates.ts (one per id and language);
 // `links` name the sections an update points to (see lib/updates.ts). Only real additions go here: new sections,
 // towns, data and languages, not fixes.
-export type UpdateLink = "weather" | "method" | "rent" | "food" | "cafes" | "bikes" | "rules" | "daypass" | "places" | "hikes" | "spa" | "beaches" | "wineries" | "clubs" | "rooftops" | "beer" | "parks" | "golf" | "golf-guide" | "diving" | "dive-guide" | "guides" | "pitsilia-wine" | "luxury-hotels" | "sea-turtles" | "paphos-sunsets" | "photo-spots" | "most-beautiful-beaches" | "mountain-places" | "cleanest-water-in-europe" | "design-hotels" | "design-restaurants" | "heated-pool-hotels" | "flamingos" | "christmas-villages" | "minthis" | "michelin-hotels" | "omodos-24-hours" | "paphos-5-days" | "hotels";
+export type UpdateLink = "weather" | "method" | "rent" | "food" | "cafes" | "bikes" | "rules" | "daypass" | "places" | "hikes" | "spa" | "beaches" | "wineries" | "clubs" | "rooftops" | "beer" | "parks" | "golf" | "golf-guide" | "diving" | "dive-guide" | "guides" | "pitsilia-wine" | "luxury-hotels" | "sea-turtles" | "paphos-sunsets" | "photo-spots" | "most-beautiful-beaches" | "mountain-places" | "cleanest-water-in-europe" | "design-hotels" | "design-restaurants" | "heated-pool-hotels" | "flamingos" | "christmas-villages" | "minthis" | "michelin-hotels" | "omodos-24-hours" | "paphos-5-days" | "steakhouses" | "hotels";
 export interface Update { id: string; date: string; links: UpdateLink[] }
 
 export const UPDATES: Update[] = [
+  { id: "steakhouses", date: "2026-12-29", links: ["steakhouses", "food"] },
   { id: "vardas-seacret", date: "2026-12-28", links: ["food", "clubs", "spa"] },
   { id: "hidden-gem", date: "2026-12-28", links: ["places", "hotels"] },
   { id: "nalu-latchi", date: "2026-12-28", links: ["hotels", "places", "food", "rooftops"] },

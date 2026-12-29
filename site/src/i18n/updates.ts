@@ -26,6 +26,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "New sections, towns, data and languages, newest first. Small fixes are not listed.",
     items: {
       "beer-bars": "Beer bars: a new section with 37 bars and pubs in five areas, with a filter for live sport, own beer and winter opening, what is on tap, hours and a comparison table.",
+      "steakhouses": "A guide to eleven steakhouses in Cyprus, from the wood fire of Salt & Fire in a village outside Nicosia to the Limassol seafront, with steak prices and Sunday lunches. The Salt & Fire page now shows its lounge, wine evenings, olive oil and a suite for two in the olive grove.",
       "vardas-seacret": "Vardas Seacret, a family restaurant by the sea at Vardas beach in Kissonerga, north of Paphos, in the restaurants; visitors' reels on the pages of Oniro by the Sea, Cabana Beach Bar and House of Niance at Ararat.",
       "hidden-gem": "A new mark, “Hidden gem”, for little-known places worth the trip, in every section. The first is Juniper Mountain Retreat, a 300-year-old village house in Trimiklini that is rented whole, in the hotels and the places to visit.",
       "nalu-latchi": "NALU Latchi, a family beach resort that opened in Latchi in June 2026, in the hotels and the places to visit with the “Editors' choice” mark; GlassHouse in Ayia Napa and Aya Cooks in Limassol now carry the “Designer interior” mark.",
@@ -87,6 +88,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Новые разделы, города, данные и языки, сначала самые свежие. Мелкие исправления сюда не попадают.",
     items: {
       "beer-bars": "Пивные бары: новый раздел — 37 баров и пабов в пяти районах с фильтром по спортивным трансляциям, своему пиву и работе зимой; что на кранах, часы работы и сравнительная таблица.",
+      "steakhouses": "Путеводитель по одиннадцати стейкхаусам Кипра, от Salt & Fire с мясом на дровах в деревне под Никосией до набережной Лимасола, с ценами на стейки и воскресными обедами. На странице Salt & Fire теперь есть лаунж, винные вечера, оливковое масло и люкс на двоих в оливковой роще.",
       "vardas-seacret": "Vardas Seacret — семейный ресторан у моря на пляже Вардас в Киссонерге, к северу от Пафоса, — в ресторанах; рилсы гостей на страницах Oniro by the Sea, Cabana Beach Bar и House of Niance at Ararat.",
       "hidden-gem": "Новая отметка «Скрытая жемчужина» для малоизвестных мест, ради которых стоит съездить, — во всех разделах. Первая — у Juniper Mountain Retreat, деревенского дома возрастом около 300 лет в Тримиклини, который сдают целиком; он в отелях и в местах.",
       "nalu-latchi": "NALU Latchi — семейный курорт на пляже, открывшийся в Латчи в июне 2026 года, — в отелях и в местах с отметкой «Выбор редакции»; GlassHouse в Айя-Напе и Aya Cooks в Лимассоле получили отметку «Дизайнерский интерьер».",
@@ -148,6 +150,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Νέες ενότητες, πόλεις, δεδομένα και γλώσσες, με τα πιο πρόσφατα πρώτα. Οι μικρές διορθώσεις δεν αναφέρονται.",
     items: {
       "beer-bars": "Μπιραρίες: νέα ενότητα με 37 μπαρ και παμπ σε πέντε περιοχές, με φίλτρο για ζωντανούς αγώνες, δική τους μπίρα και ανοιχτά τον χειμώνα, τι έχουν στο βαρέλι, ωράριο και πίνακα σύγκρισης.",
+      "steakhouses": "Οδηγός για έντεκα steakhouses στην Κύπρο, από τη φωτιά με ξύλα του Salt & Fire σε ένα χωριό έξω από τη Λευκωσία μέχρι το παραλιακό μέτωπο της Λεμεσού, με τιμές για μπριζόλες και κυριακάτικα γεύματα. Η σελίδα του Salt & Fire δείχνει τώρα το lounge, βραδιές κρασιού, το ελαιόλαδο και μια σουίτα για δύο στον ελαιώνα.",
       "vardas-seacret": "Το Vardas Seacret, οικογενειακό εστιατόριο δίπλα στη θάλασσα στην παραλία Βάρδας στην Κισσόνεργα, βόρεια της Πάφου, στα εστιατόρια· reels επισκεπτών στις σελίδες των Oniro by the Sea, Cabana Beach Bar και House of Niance at Ararat.",
       "hidden-gem": "Νέα σήμανση «Κρυμμένο διαμάντι» για λιγότερο γνωστά μέρη που αξίζουν τη διαδρομή, σε όλες τις ενότητες. Πρώτο το Juniper Mountain Retreat, χωριάτικο σπίτι 300 χρόνων στην Τριμίκλινη που νοικιάζεται ολόκληρο, στα ξενοδοχεία και στα αξιοθέατα.",
       "nalu-latchi": "Το NALU Latchi, οικογενειακό θέρετρο στην παραλία που άνοιξε στο Λατσί τον Ιούνιο του 2026, στα ξενοδοχεία και στα αξιοθέατα με τη σήμανση «Επιλογή της σύνταξης»· το GlassHouse στην Αγία Νάπα και το Aya Cooks στη Λεμεσό έχουν πλέον τη σήμανση «Design με υπογραφή».",
@@ -209,6 +212,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "מדורים, ערים, נתונים ושפות חדשים, מהחדש לישן. תיקונים קטנים לא מופיעים כאן.",
     items: {
       "beer-bars": "ברי בירה: מדור חדש עם 37 ברים ופאבים בחמישה אזורים, עם סינון לפי ספורט בשידור חי, בירת הבית ופתיחה בחורף, מה יש מהחבית, שעות וטבלת השוואה.",
+      "steakhouses": "מדריך לאחד־עשר סטייקהאוסים בקפריסין, מהאש על עצים של Salt & Fire בכפר מחוץ לניקוסיה ועד חוף הים של לימסול, עם מחירי סטייקים וארוחות צהריים של יום ראשון. בעמוד של Salt & Fire יש עכשיו גם הלאונג׳, ערבי יין, שמן זית וסוויטה לזוג בכרם הזיתים.",
       "vardas-seacret": "Vardas Seacret, מסעדה משפחתית ליד הים בחוף ורדס בקיסונרגה, צפונית לפאפוס, במסעדות; רילסים של מבקרים בדפים של Oniro by the Sea, Cabana Beach Bar ו־House of Niance at Ararat.",
       "hidden-gem": "סימון חדש, \"פנינה נסתרת\", למקומות פחות מוכרים ששווה לנסוע אליהם, בכל המדורים. הראשון הוא Juniper Mountain Retreat, בית כפרי בן 300 שנה בטרימיקליני שמושכר בשלמותו, במלונות ובמקומות לביקור.",
       "nalu-latchi": "NALU Latchi, אתר נופש משפחתי על החוף שנפתח בלאצ'י ביוני 2026, במלונות ובמקומות לביקור עם הסימון \"בחירת המערכת\"; GlassHouse באיה נאפה ו־Aya Cooks בלימסול קיבלו את הסימון \"חלל מעוצב\".",
@@ -270,6 +274,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nowe działy, miasta, dane i języki, od najnowszych. Drobnych poprawek tu nie wymieniamy.",
     items: {
       "beer-bars": "Bary piwne: nowy dział z 37 barami i pubami w pięciu rejonach, z filtrem sportu na żywo, własnego piwa i otwarcia zimą: co jest z beczki, godziny i tabela porównawcza.",
+      "steakhouses": "Przewodnik po jedenastu steakhouse’ach na Cyprze, od ognia z drewna w Salt & Fire we wsi pod Nikozją po wybrzeże Limassolu, z cenami steków i niedzielnymi obiadami. Na stronie Salt & Fire są teraz lounge, wieczory z winem, oliwa i apartament dla dwojga w gaju oliwnym.",
       "vardas-seacret": "Vardas Seacret, rodzinna restauracja nad morzem przy plaży Vardas w Kissonerga, na północ od Pafos, w restauracjach; rolki gości na stronach Oniro by the Sea, Cabana Beach Bar i House of Niance at Ararat.",
       "hidden-gem": "Nowe oznaczenie „Ukryta perełka” dla mało znanych miejsc, do których warto pojechać, we wszystkich działach. Pierwsze dostał Juniper Mountain Retreat, trzystuletni wiejski dom w Trimiklini wynajmowany w całości, w hotelach i miejscach.",
       "nalu-latchi": "NALU Latchi, rodzinny resort przy plaży otwarty w Latchi w czerwcu 2026 roku, w hotelach i miejscach z oznaczeniem „Wybór redakcji”; GlassHouse w Ayia Napie i Aya Cooks w Limassolu mają teraz oznaczenie „Designerskie wnętrze”.",
@@ -331,6 +336,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Neue Bereiche, Orte, Daten und Sprachen, das Neueste zuerst. Kleine Korrekturen stehen hier nicht.",
     items: {
       "beer-bars": "Bierbars: ein neuer Bereich mit 37 Bars und Pubs in fünf Regionen, mit Filter für Live-Sport, eigenes Bier und Öffnung im Winter, mit dem Angebot vom Fass, Öffnungszeiten und einer Vergleichstabelle.",
+      "steakhouses": "Ein Ratgeber zu elf Steakhäusern auf Zypern, vom Holzfeuer bei Salt & Fire in einem Dorf vor Nikosia bis an die Küste von Limassol, mit Steakpreisen und Sonntagsessen. Die Seite von Salt & Fire zeigt jetzt auch die Lounge, Weinabende, das eigene Olivenöl und eine Suite für zwei im Olivenhain.",
       "vardas-seacret": "Vardas Seacret, ein Familienrestaurant am Meer am Strand von Vardas in Kissonerga, nördlich von Paphos, bei den Restaurants; Reels von Gästen auf den Seiten von Oniro by the Sea, Cabana Beach Bar und House of Niance at Ararat.",
       "hidden-gem": "Ein neues Zeichen, „Geheimtipp“, für wenig bekannte Orte, die die Fahrt lohnen, in allen Rubriken. Als Erstes trägt es Juniper Mountain Retreat, ein 300 Jahre altes Dorfhaus in Trimiklini, das nur im Ganzen vermietet wird, bei den Hotels und Orten.",
       "nalu-latchi": "NALU Latchi, ein Familienresort am Strand, das im Juni 2026 in Latchi eröffnet hat, bei den Hotels und Orten mit dem Zeichen „Tipp der Redaktion“; GlassHouse in Ayia Napa und Aya Cooks in Limassol tragen jetzt das Zeichen „Designer-Interieur“.",
@@ -392,6 +398,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nya avsnitt, orter, data och språk, det senaste först. Små rättelser listas inte.",
     items: {
       "beer-bars": "Ölbarer: en ny avdelning med 37 barer och pubar i fem områden, med filter för livesport, egen öl och vinteröppet, vad som finns på fat, öppettider och en tabell där du kan jämföra dem.",
+      "steakhouses": "En guide till elva stekhus på Cypern, från vedelden hos Salt & Fire i en by utanför Nicosia till kusten i Limassol, med priser på biffar och söndagsluncher. Sidan om Salt & Fire visar nu också loungen, vinkvällar, olivoljan och en svit för två i olivlunden.",
       "vardas-seacret": "Vardas Seacret, en familjerestaurang vid havet vid Vardasstranden i Kissonerga, norr om Paphos, bland restaurangerna; besökares klipp på sidorna om Oniro by the Sea, Cabana Beach Bar och House of Niance at Ararat.",
       "hidden-gem": "En ny märkning, ”Dold pärla”, för mindre kända platser som är värda resan, i alla avdelningar. Först ut är Juniper Mountain Retreat, ett 300 år gammalt byhus i Trimiklini som hyrs ut i sin helhet, bland hotellen och platserna.",
       "nalu-latchi": "NALU Latchi, en familjeresort vid stranden som öppnade i Latchi i juni 2026, bland hotellen och platserna med märkningen ”Redaktionens val”; GlassHouse i Ayia Napa och Aya Cooks i Limassol har nu märkningen ”Designad inredning”.",
@@ -453,6 +460,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Secțiuni, orașe, date și limbi noi, cele mai recente primele. Micile corecturi nu apar aici.",
     items: {
       "beer-bars": "Baruri de bere: o secțiune nouă cu 37 de baruri și puburi din cinci zone, cu un filtru pentru sport în direct, bere proprie și baruri deschise iarna, cu ce e la halbă, programul și un tabel în care le poți compara.",
+      "steakhouses": "Un ghid cu unsprezece steakhouse-uri din Cipru, de la focul de lemne de la Salt & Fire, într-un sat din afara Nicosiei, până la malul mării din Limassol, cu prețuri la fripturi și prânzuri de duminică. Pagina Salt & Fire arată acum și lounge-ul, serile de vin, uleiul de măsline și un apartament pentru doi în livada de măslini.",
       "vardas-seacret": "Vardas Seacret, un restaurant de familie lângă mare, la plaja Vardas din Kissonerga, la nord de Paphos, la restaurante; reeluri ale vizitatorilor pe paginile Oniro by the Sea, Cabana Beach Bar și House of Niance at Ararat.",
       "hidden-gem": "Un marcaj nou, „Perlă ascunsă”, pentru locuri puțin cunoscute care merită drumul, în toate secțiunile. Primul îl are Juniper Mountain Retreat, o casă de sat veche de 300 de ani în Trimiklini, închiriată integral, la hoteluri și locuri de vizitat.",
       "nalu-latchi": "NALU Latchi, un resort de familie pe plajă deschis în Latchi în iunie 2026, la hoteluri și locuri de vizitat, cu marcajul „Alegerea redacției”; GlassHouse din Ayia Napa și Aya Cooks din Limassol au acum marcajul „Interior de designer”.",
@@ -514,6 +522,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Nouvelles rubriques, villes, données et langues, des plus récentes aux plus anciennes. Les petites corrections n'y figurent pas.",
     items: {
       "beer-bars": "Bars à bières : une nouvelle rubrique de 37 bars et pubs dans cinq secteurs, avec un filtre pour le sport en direct, la bière maison et l’ouverture en hiver, ce qu’il y a à la pression, les horaires et un tableau comparatif.",
+      "steakhouses": "Un guide de onze steakhouses à Chypre, du feu de bois de Salt & Fire, dans un village près de Nicosie, au front de mer de Limassol, avec le prix des steaks et les déjeuners du dimanche. La page de Salt & Fire présente désormais son salon, ses soirées vin, son huile d’olive et une suite pour deux dans l’oliveraie.",
       "vardas-seacret": "Vardas Seacret, un restaurant familial au bord de la mer, plage de Vardas à Kissonerga, au nord de Paphos, dans les restaurants ; des reels de visiteurs sur les pages d'Oniro by the Sea, de Cabana Beach Bar et de House of Niance at Ararat.",
       "hidden-gem": "Une nouvelle mention, « Pépite cachée », pour des lieux peu connus qui valent le détour, dans toutes les rubriques. La première va à Juniper Mountain Retreat, une maison de village de 300 ans à Trimiklini louée en entier, dans les hôtels et les lieux à visiter.",
       "nalu-latchi": "NALU Latchi, un complexe familial en bord de plage ouvert à Latchi en juin 2026, dans les hôtels et les lieux à visiter avec la mention « Choix de la rédaction » ; GlassHouse à Ayia Napa et Aya Cooks à Limassol portent désormais la mention « Intérieur design ».",
@@ -575,6 +584,7 @@ export const UPDATES_TEXT: Partial<Record<Lang, UpdatesDict>> = {
     lead: "Új rovatok, városok, adatok és nyelvek, a legfrissebbek elöl. Az apró javításokat nem soroljuk fel.",
     items: {
       "beer-bars": "Sörözők: új rovat 37 bárral és pubbal öt területen, szűrővel az élő sportra, a saját sörre és a téli nyitvatartásra, a csapolt kínálattal, a nyitvatartással és egy összehasonlító táblázattal.",
+      "steakhouses": "Útmutató tizenegy ciprusi steakhouse-hoz, a Salt & Fire fatüzétől egy Nicosia melletti faluban a limassoli tengerpartig, steakárakkal és vasárnapi ebédekkel. A Salt & Fire oldalán most már a lounge, a borestek, az olívaolaj és az olívaligetben álló kétszemélyes lakosztály is szerepel.",
       "vardas-seacret": "A Vardas Seacret, családi étterem a tenger mellett a Vardas strandnál Kissonergában, Páfosztól északra, az éttermek között; látogatók reeljei az Oniro by the Sea, a Cabana Beach Bar és a House of Niance at Ararat oldalán.",
       "hidden-gem": "Új jelölés, a „Rejtett gyöngyszem” a kevéssé ismert, de az utat megérő helyeknek, minden rovatban. Az első a Juniper Mountain Retreat, egy háromszáz éves, csak egészben bérelhető falusi ház Trimikliniben, a szállodák és a látnivalók között.",
       "nalu-latchi": "A NALU Latchi, a 2026 júniusában Latchiban megnyílt családi strandüdülő, a szállodák és a látnivalók között, „A szerkesztőség választása” jelöléssel; a GlassHouse Ayia Napában és az Aya Cooks Limassolban mostantól a „Tervezői enteriőr” jelölést viseli.",

@@ -22,6 +22,27 @@
   "phone": "+357 22 435323",
   "posts": [
     {
+      "id": "Df7ddKqvrsL",
+      "by": "saltandfire_ayiosioannis",
+      "date": "2026-11-19",
+      "own": true,
+      "reel": true
+    },
+    {
+      "id": "Dgzpz7bSzLP",
+      "by": "sally.app",
+      "date": "2026-12-11",
+      "own": false,
+      "reel": true
+    },
+    {
+      "id": "DfpfRsajdck",
+      "by": "saltandfire_ayiosioannis",
+      "date": "2026-11-12",
+      "own": true,
+      "reel": false
+    },
+    {
       "id": "DgNe-2cxa_w",
       "by": "saltandfire_ayiosioannis",
       "date": "2026-11-26",
@@ -68,6 +89,30 @@
       "date": "2025-10-14"
     },
     {
+      "kind": "own",
+      "name": "saltandfire.co: the suite in the olive grove",
+      "url": "https://saltandfire.co/en/luxury-suite-booking/",
+      "date": "2026-12-29"
+    },
+    {
+      "kind": "own",
+      "name": "saltandfire.co: olive oil",
+      "url": "https://saltandfire.co/en/olive-oil/",
+      "date": "2026-12-29"
+    },
+    {
+      "kind": "own",
+      "name": "saltandfire.co: corporate and private hire, the lounge",
+      "url": "https://saltandfire.co/en/corporate-and-private-hire/",
+      "date": "2026-12-29"
+    },
+    {
+      "kind": "own",
+      "name": "saltandfire.co: events with wineries",
+      "url": "https://saltandfire.co/en/events/",
+      "date": "2026-12-29"
+    },
+    {
       "kind": "guide",
       "name": "Sigmalive: Sunday lunch in Nicosia",
       "url": "https://en.sigmalive.com/sunday-lunch-in-nicosia-10-restaurants-to-try/",
@@ -81,7 +126,7 @@
     },
     {
       "kind": "guide",
-      "name": "Wiz Guide: 50 Best Restaurants 2025",
+      "name": "Wiz Guide: 50 Best Restaurants 2025, final ranking",
       "url": "https://cyprus.wiz-guide.com/50-best/i-teliki-katataxi-ton-wiz-50-best-restaurants-2025/11041",
       "date": "2026-12-27"
     },
@@ -104,6 +149,12 @@
       "date": "2025-10-06"
     },
     {
+      "kind": "instagram",
+      "name": "@sally.app: George Chimonides on Salt & Fire",
+      "url": "https://www.instagram.com/reel/Dgzpz7bSzLP/",
+      "date": "2026-12-11"
+    },
+    {
       "kind": "listing",
       "name": "Eat App: address, hours",
       "url": "https://eatapp.co/salt-fire-7aedc5",
@@ -122,7 +173,7 @@
       "date": "2026-12-27"
     }
   ],
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "text": {
     "en": {
       "kicker": "Wood-fire steakhouse in a village house",
@@ -135,8 +186,15 @@
         {
           "h": "A steakhouse outside the city",
           "p": [
-            "The restaurant says it began as a hobby: grilling good meat for friends. Wiz Guide names the owners as George and Christos Chimonides, with Christos as chef. It put Salt & Fire on its 50 Best Restaurants list for 2025.",
-            "The village is outside the city, so plan the drive. The restaurant hosts private events for 15 to 60 guests. The owners also press their own olive oil and rent out a suite for two in their olive grove, two minutes away by car."
+            "The restaurant says it began as a hobby: grilling good meat for friends. Wiz Guide names the owners as George and Christos Chimonides, with Christos as chef. In its list of the 50 best restaurants in Cyprus for 2025, announced in January 2026, Salt & Fire came third.",
+            "The village is outside the city, so plan the drive."
+          ]
+        },
+        {
+          "h": "The lounge, wine evenings, olive oil and a suite",
+          "p": [
+            "Next to the dining room there is a lounge with a fireplace, where small groups can book pincho-style small plates. The whole restaurant can be booked for 15 to 60 guests, and the kitchen also caters elsewhere for up to 500 people. Now and then the restaurant holds wine dinners with Cypriot wineries such as Tsiakkas, Vlassides and Kyperounda; the dates are on its website and Instagram.",
+            "The owners have tended their own olive grove since 2023. Their extra virgin oil is about 90% Koroneiki and sells at €18 a bottle or €45 for three. In the same grove, two minutes from the restaurant by car, they let a suite for two with a king-size bed, a shower and a kitchenette with an espresso machine. It is booked through a request form on the website; no prices are published."
           ]
         },
         {
@@ -155,10 +213,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Dishes of the tasting menu, finished over live fire.",
+        "Dgzpz7bSzLP": "George Chimonides tells the story of the restaurant, in a reel by @sally.app.",
+        "DfpfRsajdck": "A steak seared over hardwood, held with tongs above the flames.",
         "DgNe-2cxa_w": "The burning fireplace in the evening, next to the sofas.",
         "Dgfj-L3vbP6": "Grilled meat on a wooden board, next to glasses of wine."
       },
-      "photosText": "The restaurant shows its fireplace and meat served on a wooden board.",
+      "photosText": "The restaurant shows its fire, the fireplace in the lounge, steaks and dishes of the tasting menu. In one reel the owner tells how it began.",
       "faq": [
         {
           "q": "Is Salt & Fire in Nicosia city?",
@@ -171,6 +232,10 @@
         {
           "q": "Is Salt & Fire open on Sunday?",
           "a": "Yes, for lunch from 12:30. Book ahead, because the room is small."
+        },
+        {
+          "q": "Can you stay the night near Salt & Fire?",
+          "a": "Yes. The owners let a suite for two in their olive grove, two minutes from the restaurant by car. Send a request through the form on their website."
         }
       ]
     },
@@ -185,8 +250,15 @@
         {
           "h": "Стейкхаус за городом",
           "p": [
-            "По словам ресторана, всё началось с хобби: жарить хорошее мясо для друзей. Wiz Guide называет владельцев — это Джордж и Христос Химонидис, причём Христос ещё и шеф-повар. Гид включил Salt & Fire в свой список 50 лучших ресторанов 2025 года.",
-            "Деревня находится за городом, так что продумайте дорогу. В ресторане проводят частные мероприятия на 15–60 гостей. А ещё владельцы делают собственное оливковое масло и сдают люкс на двоих в своей оливковой роще, в двух минутах на машине."
+            "По словам ресторана, всё началось с хобби: жарить хорошее мясо для друзей. Wiz Guide называет владельцев — это Джордж и Христос Химонидис, причём Христос ещё и шеф-повар. В списке гида 50 лучших ресторанов Кипра за 2025 год, объявленном в январе 2026 года, Salt & Fire занял третье место.",
+            "Деревня находится за городом, так что продумайте дорогу."
+          ]
+        },
+        {
+          "h": "Лаунж, винные вечера, оливковое масло и люкс",
+          "p": [
+            "Рядом с обеденным залом есть лаунж с камином, где небольшие компании могут заказать маленькие закуски в стиле пинчос. Весь ресторан можно забронировать на 15–60 гостей, а ещё кухня обслуживает выездные мероприятия до 500 человек. Время от времени ресторан проводит винные ужины с кипрскими винодельнями, например Tsiakkas, Vlassides и Kyperounda; даты есть на его сайте и в Instagram.",
+            "С 2023 года владельцы ухаживают за собственной оливковой рощей. Их масло extra virgin примерно на 90% из сорта коронейки, бутылка стоит 18 €, три — 45 €. В той же роще, в двух минутах от ресторана на машине, они сдают люкс на двоих с кроватью king-size, душем и мини-кухней с эспрессо-машиной. Бронируют его через форму запроса на сайте; цены не опубликованы."
           ]
         },
         {
@@ -205,10 +277,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Блюда дегустационного меню, которые доводят на живом огне.",
+        "Dgzpz7bSzLP": "Джордж Химонидис рассказывает историю ресторана — рилс @sally.app.",
+        "DfpfRsajdck": "Стейк, обжаренный на дровах твёрдых пород: его держат щипцами над пламенем.",
         "DgNe-2cxa_w": "Горящий камин вечером, рядом с диванами.",
         "Dgfj-L3vbP6": "Мясо с гриля на деревянной доске, рядом бокалы вина."
       },
-      "photosText": "Ресторан выкладывает свой камин и мясо на деревянной доске.",
+      "photosText": "Ресторан выкладывает свой огонь, камин в лаунже, стейки и блюда дегустационного меню. В одном из роликов владелец рассказывает, как всё начиналось.",
       "faq": [
         {
           "q": "Находится ли Salt & Fire в самой Никосии?",
@@ -221,6 +296,10 @@
         {
           "q": "Работает ли Salt & Fire в воскресенье?",
           "a": "Да, на обед с 12:30. Бронируйте заранее, потому что зал маленький."
+        },
+        {
+          "q": "Можно ли переночевать рядом с Salt & Fire?",
+          "a": "Да. Владельцы сдают люкс на двоих в своей оливковой роще, в двух минутах от ресторана на машине. Отправьте запрос через форму на их сайте."
         }
       ]
     },
@@ -235,8 +314,15 @@
         {
           "h": "Ένα steakhouse έξω από την πόλη",
           "p": [
-            "Το εστιατόριο λέει ότι ξεκίνησε ως χόμπι: καλό κρέας στη σχάρα για φίλους. Το Wiz Guide αναφέρει ως ιδιοκτήτες τον Γιώργο και τον Χρίστο Χειμωνίδη, με τον Χρίστο στη θέση του σεφ. Ο οδηγός έβαλε το Salt & Fire στη λίστα του 50 Best Restaurants για το 2025.",
-            "Το χωριό είναι έξω από την πόλη, οπότε υπολογίστε τη διαδρομή. Το εστιατόριο φιλοξενεί ιδιωτικές εκδηλώσεις για 15 ως 60 άτομα. Οι ιδιοκτήτες βγάζουν και δικό τους ελαιόλαδο, και νοικιάζουν μια σουίτα για δύο μέσα στον ελαιώνα τους, δύο λεπτά με το αυτοκίνητο."
+            "Το εστιατόριο λέει ότι ξεκίνησε ως χόμπι: καλό κρέας στη σχάρα για φίλους. Το Wiz Guide αναφέρει ως ιδιοκτήτες τον Γιώργο και τον Χρίστο Χειμωνίδη, με τον Χρίστο στη θέση του σεφ. Στη λίστα του οδηγού με τα 50 καλύτερα εστιατόρια της Κύπρου για το 2025, που ανακοινώθηκε τον Ιανουάριο του 2026, το Salt & Fire βγήκε τρίτο.",
+            "Το χωριό είναι έξω από την πόλη, οπότε υπολογίστε τη διαδρομή."
+          ]
+        },
+        {
+          "h": "Το lounge, βραδιές κρασιού, ελαιόλαδο και μια σουίτα",
+          "p": [
+            "Δίπλα στη σάλα υπάρχει ένα lounge με τζάκι, όπου μικρές παρέες μπορούν να κλείσουν μικρά πιάτα σε στιλ pincho. Ολόκληρο το εστιατόριο κλείνεται για 15 ως 60 άτομα, και η κουζίνα κάνει επίσης catering αλλού για ως 500 άτομα. Πού και πού το εστιατόριο οργανώνει δείπνα κρασιού με κυπριακά οινοποιεία, όπως το Tsiakkas, το Vlassides και το Kyperounda· οι ημερομηνίες είναι στην ιστοσελίδα του και στο Instagram.",
+            "Οι ιδιοκτήτες φροντίζουν δικό τους ελαιώνα από το 2023. Το εξαιρετικά παρθένο ελαιόλαδό τους είναι περίπου 90% Κορωνέικη και πωλείται 18 € το μπουκάλι ή 45 € τα τρία. Στον ίδιο ελαιώνα, δύο λεπτά με το αυτοκίνητο από το εστιατόριο, νοικιάζουν μια σουίτα για δύο με κρεβάτι king-size, ντους και μικρή κουζίνα με μηχανή espresso. Η κράτηση γίνεται μέσω φόρμας αιτήματος στην ιστοσελίδα· τιμές δεν δημοσιεύονται."
           ]
         },
         {
@@ -255,10 +341,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Πιάτα του μενού γευσιγνωσίας, που τελειώνουν σε ζωντανή φωτιά.",
+        "Dgzpz7bSzLP": "Ο Γιώργος Χειμωνίδης αφηγείται την ιστορία του εστιατορίου, σε ένα reel του @sally.app.",
+        "DfpfRsajdck": "Μια μπριζόλα που ψήνεται σε φωτιά από σκληρό ξύλο, κρατημένη με τσιμπίδα πάνω από τις φλόγες.",
         "DgNe-2cxa_w": "Το αναμμένο τζάκι το βράδυ, δίπλα στους καναπέδες.",
         "Dgfj-L3vbP6": "Ψητό κρέας πάνω σε ξύλινο πλατό, δίπλα σε ποτήρια κρασιού."
       },
-      "photosText": "Το εστιατόριο ανεβάζει το τζάκι του και κρέας σερβιρισμένο σε ξύλινο πλατό.",
+      "photosText": "Το εστιατόριο δείχνει τη φωτιά του, το τζάκι στο lounge, μπριζόλες και πιάτα του μενού γευσιγνωσίας. Σε ένα reel ο ιδιοκτήτης λέει πώς ξεκίνησαν όλα.",
       "faq": [
         {
           "q": "Βρίσκεται το Salt & Fire μέσα στη Λευκωσία;",
@@ -271,6 +360,10 @@
         {
           "q": "Είναι ανοιχτό το Salt & Fire την Κυριακή;",
           "a": "Ναι, για μεσημεριανό από τις 12:30. Κλείστε από πριν, γιατί η σάλα είναι μικρή."
+        },
+        {
+          "q": "Μπορώ να μείνω το βράδυ κοντά στο Salt & Fire;",
+          "a": "Ναι. Οι ιδιοκτήτες νοικιάζουν μια σουίτα για δύο στον ελαιώνα τους, δύο λεπτά με το αυτοκίνητο από το εστιατόριο. Στείλτε αίτημα μέσω της φόρμας στην ιστοσελίδα τους."
         }
       ]
     },
@@ -285,8 +378,15 @@
         {
           "h": "סטייקהאוס מחוץ לעיר",
           "p": [
-            "במסעדה מספרים שהכול התחיל כתחביב: לצלות בשר טוב לחברים. Wiz Guide מציין כבעלים את ג'ורג' וכריסטוס חימונידס, ואת כריסטוס כשף. הוא כלל את Salt & Fire ברשימת 50 Best Restaurants שלו ל־2025.",
-            "הכפר נמצא מחוץ לעיר, אז תכננו את הנסיעה. המסעדה מארחת אירועים פרטיים ל־15 עד 60 אורחים. הבעלים גם מפיקים שמן זית משלהם ומשכירים סוויטה לזוג במטע הזיתים שלהם, שתי דקות נסיעה משם."
+            "במסעדה מספרים שהכול התחיל כתחביב: לצלות בשר טוב לחברים. Wiz Guide מציין כבעלים את ג'ורג' וכריסטוס חימונידס, ואת כריסטוס כשף. ברשימה שלו של 50 המסעדות הטובות בקפריסין ל־2025, שפורסמה בינואר 2026, Salt & Fire הגיע למקום השלישי.",
+            "הכפר נמצא מחוץ לעיר, אז תכננו את הנסיעה."
+          ]
+        },
+        {
+          "h": "הלאונג', ערבי יין, שמן זית וסוויטה",
+          "p": [
+            "ליד חדר האוכל יש לאונג' עם אח, שבו קבוצות קטנות יכולות להזמין מנות קטנות בסגנון פינצ'וס. אפשר להזמין את כל המסעדה ל־15 עד 60 אורחים, והמטבח גם מספק קייטרינג במקומות אחרים לעד 500 איש. מדי פעם המסעדה עורכת ארוחות יין עם יקבים קפריסאיים כמו Tsiakkas, Vlassides ו־Kyperounda; התאריכים מופיעים באתר שלה ובאינסטגרם.",
+            "הבעלים מטפחים מטע זיתים משלהם מאז 2023. שמן הזית הכתית המעולה שלהם הוא כ־90% קורוניקי, ונמכר ב־€18 לבקבוק או ב־€45 לשלושה. באותו מטע, שתי דקות נסיעה מהמסעדה, הם משכירים סוויטה לזוג עם מיטת קינג סייז, מקלחת ומטבחון עם מכונת אספרסו. מזמינים אותה דרך טופס בקשה באתר; המחירים לא מתפרסמים."
           ]
         },
         {
@@ -305,10 +405,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "מנות מתפריט הטעימות, שמסיימות את הבישול על אש חיה.",
+        "Dgzpz7bSzLP": "הסיפור של המסעדה מפי ג'ורג' חימונידס, ברילס של @sally.app.",
+        "DfpfRsajdck": "סטייק נצרב על אש של עץ קשה, מוחזק במלקחיים מעל הלהבות.",
         "DgNe-2cxa_w": "האח הבוערת בערב, ליד הספות.",
         "Dgfj-L3vbP6": "בשר מהגריל על קרש עץ, ליד כוסות יין."
       },
-      "photosText": "המסעדה מראה את האח שלה ובשר שמוגש על קרש עץ.",
+      "photosText": "המסעדה מראה את האש שלה, את האח בלאונג', סטייקים ומנות מתפריט הטעימות. באחד הרילס מסופר מפי הבעלים איך הכול התחיל.",
       "faq": [
         {
           "q": "האם Salt & Fire נמצא בעיר ניקוסיה?",
@@ -321,6 +424,10 @@
         {
           "q": "האם Salt & Fire פתוח בימי ראשון?",
           "a": "כן, לצהריים מ־12:30. הזמינו מקום מראש, כי החלל קטן."
+        },
+        {
+          "q": "אפשר ללון ליד Salt & Fire?",
+          "a": "כן. הבעלים משכירים סוויטה לזוג במטע הזיתים שלהם, שתי דקות נסיעה מהמסעדה. שלחו בקשה דרך הטופס באתר שלהם."
         }
       ]
     },
@@ -335,8 +442,15 @@
         {
           "h": "Steakhouse za miastem",
           "p": [
-            "Restauracja opowiada, że zaczęło się od hobby: grillowania dobrego mięsa dla przyjaciół. Według Wiz Guide właścicielami są George i Christos Chimonides, a szefem kuchni jest Christos. Przewodnik umieścił Salt & Fire na swojej liście 50 Best Restaurants 2025.",
-            "Wieś leży poza miastem, więc zaplanuj dojazd. Restauracja organizuje imprezy prywatne dla 15–60 gości. Właściciele tłoczą też własną oliwę i wynajmują apartament dla dwojga w swoim gaju oliwnym, dwie minuty jazdy samochodem stąd."
+            "Restauracja opowiada, że zaczęło się od hobby: grillowania dobrego mięsa dla przyjaciół. Według Wiz Guide właścicielami są George i Christos Chimonides, a szefem kuchni jest Christos. Na swojej liście 50 najlepszych restauracji Cypru za 2025 rok, ogłoszonej w styczniu 2026 roku, przewodnik umieścił Salt & Fire na trzecim miejscu.",
+            "Wieś leży poza miastem, więc zaplanuj dojazd."
+          ]
+        },
+        {
+          "h": "Salon, wieczory z winem, oliwa i apartament",
+          "p": [
+            "Obok sali jest salon z kominkiem, w którym małe grupy mogą zarezerwować małe talerzyki w stylu pinchos. Całą restaurację można zarezerwować dla 15–60 gości, a kuchnia obsługuje też przyjęcia w innych miejscach, do 500 osób. Od czasu do czasu restauracja organizuje kolacje z winem z cypryjskimi winiarniami, takimi jak Tsiakkas, Vlassides i Kyperounda; daty są na jej stronie i na Instagramie.",
+            "Od 2023 roku właściciele doglądają własnego gaju oliwnego. Ich oliwa extra virgin to w około 90% Koroneiki i kosztuje 18 € za butelkę albo 45 € za trzy. W tym samym gaju, dwie minuty jazdy samochodem od restauracji, wynajmują apartament dla dwojga z łóżkiem king size, prysznicem i aneksem kuchennym z ekspresem do espresso. Rezerwuje się go przez formularz zapytania na stronie; ceny nie są podane."
           ]
         },
         {
@@ -355,10 +469,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Dania z menu degustacyjnego, wykańczane nad żywym ogniem.",
+        "Dgzpz7bSzLP": "George Chimonides opowiada historię restauracji w rolce @sally.app.",
+        "DfpfRsajdck": "Stek opiekany nad twardym drewnem, trzymany szczypcami nad płomieniami.",
         "DgNe-2cxa_w": "Płonący kominek wieczorem, przy sofach.",
         "Dgfj-L3vbP6": "Grillowane mięso na drewnianej desce, obok kieliszków wina."
       },
-      "photosText": "Restauracja pokazuje swój kominek i mięso podane na drewnianej desce.",
+      "photosText": "Restauracja pokazuje swój ogień, kominek w salonie, steki i dania z menu degustacyjnego. W jednej rolce George Chimonides opowiada, jak to się zaczęło.",
       "faq": [
         {
           "q": "Czy Salt & Fire jest w samej Nikozji?",
@@ -371,6 +488,10 @@
         {
           "q": "Czy Salt & Fire jest otwarte w niedziele?",
           "a": "Tak, na lunch od 12:30. Zarezerwuj z wyprzedzeniem, bo sala jest mała."
+        },
+        {
+          "q": "Czy można przenocować w pobliżu Salt & Fire?",
+          "a": "Tak. Właściciele wynajmują apartament dla dwojga w swoim gaju oliwnym, dwie minuty jazdy samochodem od restauracji. Wyślij zapytanie przez formularz na ich stronie."
         }
       ]
     },
@@ -385,8 +506,15 @@
         {
           "h": "Ein Steakhouse außerhalb der Stadt",
           "p": [
-            "Laut dem Restaurant begann alles als Hobby: gutes Fleisch für Freunde grillen. Wiz Guide nennt George und Christos Chimonides als Inhaber, die Küche leitet Christos. Der Guide nahm Salt & Fire in seine Liste der 50 besten Restaurants 2025 auf.",
-            "Das Dorf liegt außerhalb der Stadt, die Fahrt also einplanen. Das Restaurant richtet private Veranstaltungen für 15 bis 60 Gäste aus. Die Inhaber pressen außerdem eigenes Olivenöl und vermieten in ihrem Olivenhain, zwei Autominuten entfernt, eine Suite für zwei."
+            "Laut dem Restaurant begann alles als Hobby: gutes Fleisch für Freunde grillen. Wiz Guide nennt George und Christos Chimonides als Inhaber, die Küche leitet Christos. In seiner Liste der 50 besten Restaurants Zyperns 2025, bekanntgegeben im Januar 2026, setzte der Guide Salt & Fire auf Platz drei.",
+            "Das Dorf liegt außerhalb der Stadt, die Fahrt also einplanen."
+          ]
+        },
+        {
+          "h": "Lounge, Weinabende, Olivenöl und eine Suite",
+          "p": [
+            "Neben dem Speiseraum liegt eine Lounge mit Kamin, in der kleine Gruppen kleine Teller im Pincho-Stil buchen können. Das ganze Restaurant lässt sich für 15 bis 60 Gäste buchen, und die Küche liefert auch Catering an anderen Orten für bis zu 500 Personen. Ab und zu veranstaltet das Restaurant Weindinner mit zyprischen Weingütern wie Tsiakkas, Vlassides und Kyperounda; die Termine stehen auf seiner Website und auf Instagram.",
+            "Seit 2023 pflegen die Inhaber einen eigenen Olivenhain. Ihr natives Olivenöl extra besteht zu etwa 90 % aus Koroneiki und kostet 18 € pro Flasche oder 45 € für drei. Im selben Hain, zwei Autominuten vom Restaurant, vermieten sie eine Suite für zwei mit Kingsize-Bett, Dusche und einer Küchenzeile mit Espressomaschine. Gebucht wird über ein Anfrageformular auf der Website; Preise sind nicht veröffentlicht."
           ]
         },
         {
@@ -405,10 +533,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Gerichte des Degustationsmenüs, über offenem Feuer vollendet.",
+        "Dgzpz7bSzLP": "George Chimonides erzählt die Geschichte des Restaurants, in einem Reel von @sally.app.",
+        "DfpfRsajdck": "Ein Steak, über Hartholz scharf angebraten, mit der Zange über die Flammen gehalten.",
         "DgNe-2cxa_w": "Der brennende Kamin am Abend, neben den Sofas.",
         "Dgfj-L3vbP6": "Gegrilltes Fleisch auf einem Holzbrett, daneben Weingläser."
       },
-      "photosText": "Das Restaurant zeigt seinen Kamin und Fleisch, das auf einem Holzbrett serviert wird.",
+      "photosText": "Das Restaurant zeigt sein Feuer, den Kamin in der Lounge, Steaks und Gerichte des Degustationsmenüs. In einem Reel erzählt George Chimonides, wie alles begann.",
       "faq": [
         {
           "q": "Liegt Salt & Fire in der Stadt Nikosia?",
@@ -421,6 +552,10 @@
         {
           "q": "Hat Salt & Fire sonntags geöffnet?",
           "a": "Ja, mittags ab 12:30 Uhr. Im Voraus reservieren, denn der Raum ist klein."
+        },
+        {
+          "q": "Kann man in der Nähe von Salt & Fire übernachten?",
+          "a": "Ja. Die Inhaber vermieten in ihrem Olivenhain, zwei Autominuten vom Restaurant entfernt, eine Suite für zwei. Eine Anfrage über das Formular auf ihrer Website schicken."
         }
       ]
     },
@@ -435,8 +570,15 @@
         {
           "h": "Ett steakhouse utanför stan",
           "p": [
-            "Restaurangen berättar att det började som en hobby: att grilla bra kött åt vänner. Wiz Guide anger George och Christos Chimonides som ägare, med Christos som kock. Guiden tog med Salt & Fire på sin lista 50 Best Restaurants för 2025.",
-            "Byn ligger utanför stan, så planera bilfärden. Restaurangen ordnar privata tillställningar för 15 till 60 gäster. Ägarna pressar också sin egen olivolja och hyr ut en svit för två i sin olivlund, två minuter bort med bil."
+            "Restaurangen berättar att det började som en hobby: att grilla bra kött åt vänner. Wiz Guide anger George och Christos Chimonides som ägare, med Christos som kock. På sin lista över de 50 bästa restaurangerna på Cypern för 2025, som presenterades i januari 2026, satte guiden Salt & Fire på tredje plats.",
+            "Byn ligger utanför stan, så planera bilfärden."
+          ]
+        },
+        {
+          "h": "Loungen, vinkvällar, olivolja och en svit",
+          "p": [
+            "Intill matsalen finns en lounge med öppen spis, där mindre sällskap kan boka smårätter i pinchostil. Hela restaurangen kan bokas för 15 till 60 gäster, och köket tar också cateringuppdrag på andra ställen för upp till 500 personer. Då och då ordnar restaurangen vinmiddagar med cypriotiska vingårdar som Tsiakkas, Vlassides och Kyperounda; datumen finns på webbplatsen och på Instagram.",
+            "Ägarna har skött en egen olivlund sedan 2023. Deras extra jungfruolja består till omkring 90 % av Koroneiki och kostar 18 € per flaska eller 45 € för tre. I samma lund, två minuter från restaurangen med bil, hyr de ut en svit för två med kingsize-säng, dusch och pentry med espressomaskin. Den bokas via ett förfrågningsformulär på webbplatsen; några priser publiceras inte."
           ]
         },
         {
@@ -455,10 +597,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Rätter ur avsmakningsmenyn, som avslutas över öppen eld.",
+        "Dgzpz7bSzLP": "George Chimonides berättar restaurangens historia, i en reel av @sally.app.",
+        "DfpfRsajdck": "En biff som bryns över ved av lövträ, hållen med en tång ovanför lågorna.",
         "DgNe-2cxa_w": "Den tända öppna spisen på kvällen, intill sofforna.",
         "Dgfj-L3vbP6": "Grillat kött på en träbricka, bredvid vinglas."
       },
-      "photosText": "Restaurangen visar sin öppna spis och kött serverat på en träbricka.",
+      "photosText": "Restaurangen visar sin eld, den öppna spisen i loungen, biffar och rätter ur avsmakningsmenyn. I en reel berättar ägaren hur det började.",
       "faq": [
         {
           "q": "Ligger Salt & Fire inne i Nicosia?",
@@ -471,6 +616,10 @@
         {
           "q": "Har Salt & Fire öppet på söndagar?",
           "a": "Ja, för lunch från kl. 12.30. Boka i förväg, för matsalen är liten."
+        },
+        {
+          "q": "Kan man övernatta nära Salt & Fire?",
+          "a": "Ja. Ägarna hyr ut en svit för två i sin olivlund, två minuter från restaurangen med bil. Skicka en förfrågan via formuläret på deras webbplats."
         }
       ]
     },
@@ -485,8 +634,15 @@
         {
           "h": "Un steakhouse în afara orașului",
           "p": [
-            "Restaurantul spune că a început ca un hobby: carne bună la grătar pentru prieteni. Wiz Guide îi numește proprietari pe George și Christos Chimonides, cu Christos la conducerea bucătăriei. Ghidul a inclus Salt & Fire în lista sa 50 Best Restaurants pentru 2025.",
-            "Satul e în afara orașului, așa că plănuiește drumul. Restaurantul găzduiește evenimente private pentru 15–60 de invitați. Proprietarii își presează și propriul ulei de măsline și închiriază un apartament pentru doi în livada lor de măslini, la două minute cu mașina."
+            "Restaurantul spune că a început ca un hobby: carne bună la grătar pentru prieteni. Wiz Guide îi numește proprietari pe George și Christos Chimonides, cu Christos la conducerea bucătăriei. În lista sa cu cele mai bune 50 de restaurante din Cipru pentru 2025, anunțată în ianuarie 2026, Salt & Fire a ieșit pe locul trei.",
+            "Satul e în afara orașului, așa că plănuiește drumul."
+          ]
+        },
+        {
+          "h": "Lounge-ul, serile cu vin, uleiul de măsline și un apartament",
+          "p": [
+            "Lângă sala de mese e un lounge cu șemineu, unde grupurile mici pot rezerva preparate mici în stil pincho. Tot restaurantul se poate rezerva pentru 15–60 de invitați, iar bucătăria face și catering în alte locuri, pentru până la 500 de persoane. Din când în când, restaurantul organizează cine cu vin împreună cu crame cipriote precum Tsiakkas, Vlassides și Kyperounda; datele sunt pe site-ul și pe Instagramul lui.",
+            "Proprietarii își îngrijesc propria livadă de măslini din 2023. Uleiul lor extravirgin e în proporție de circa 90% Koroneiki și se vinde cu 18 € sticla sau 45 € trei sticle. În aceeași livadă, la două minute cu mașina de restaurant, închiriază un apartament pentru doi, cu pat king-size, duș și o chicinetă cu espressor. Se rezervă printr-un formular de cerere pe site; prețurile nu sunt publicate."
           ]
         },
         {
@@ -505,10 +661,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Preparate din meniul degustare, terminate pe foc viu.",
+        "Dgzpz7bSzLP": "George Chimonides spune povestea restaurantului, într-un reel de la @sally.app.",
+        "DfpfRsajdck": "Un steak rumenit pe lemn de esență tare, ținut cu cleștele deasupra flăcărilor.",
         "DgNe-2cxa_w": "Șemineul aprins seara, lângă canapele.",
         "Dgfj-L3vbP6": "Carne la grătar pe un platou de lemn, lângă pahare de vin."
       },
-      "photosText": "Restaurantul își arată șemineul și carne servită pe un platou de lemn.",
+      "photosText": "Restaurantul își arată focul, șemineul din lounge, steakuri și preparate din meniul degustare. Într-un reel, proprietarul povestește cum a început totul.",
       "faq": [
         {
           "q": "Salt & Fire e în orașul Nicosia?",
@@ -521,6 +680,10 @@
         {
           "q": "Salt & Fire e deschis duminica?",
           "a": "Da, la prânz, de la 12:30. Rezervă din timp, fiindcă sala e mică."
+        },
+        {
+          "q": "Poți rămâne peste noapte lângă Salt & Fire?",
+          "a": "Da. Proprietarii închiriază un apartament pentru doi în livada lor de măslini, la două minute cu mașina de restaurant. Trimite o cerere prin formularul de pe site-ul lor."
         }
       ]
     },
@@ -535,8 +698,15 @@
         {
           "h": "Un steakhouse hors de la ville",
           "p": [
-            "Le restaurant raconte être né d'un passe-temps : griller de la bonne viande pour des amis. Wiz Guide cite George et Christos Chimonides comme propriétaires, avec Christos en cuisine. Il a retenu Salt & Fire dans sa liste 50 Best Restaurants de 2025.",
-            "Le village est en dehors de la ville : prévoyez le trajet. Le restaurant accueille des événements privés de 15 à 60 personnes. Les propriétaires pressent aussi leur propre huile d'olive et louent une suite pour deux dans leur oliveraie, à deux minutes en voiture."
+            "Le restaurant raconte être né d'un passe-temps : griller de la bonne viande pour des amis. Wiz Guide cite George et Christos Chimonides comme propriétaires, avec Christos en cuisine. Dans sa liste 50 Best Restaurants de 2025, annoncée en janvier 2026, il a classé Salt & Fire troisième.",
+            "Le village est en dehors de la ville : prévoyez le trajet."
+          ]
+        },
+        {
+          "h": "Le salon, les soirées vin, l'huile d'olive et une suite",
+          "p": [
+            "À côté de la salle, il y a un salon avec cheminée, où les petits groupes peuvent réserver des petites assiettes façon pincho. Le restaurant entier peut être réservé pour 15 à 60 personnes, et la cuisine assure aussi un service traiteur ailleurs, jusqu'à 500 personnes. De temps en temps, le restaurant organise des dîners autour du vin avec des domaines chypriotes comme Tsiakkas, Vlassides et Kyperounda ; les dates sont sur son site et sur Instagram.",
+            "Les propriétaires entretiennent leur propre oliveraie depuis 2023. Leur huile extra vierge est faite à environ 90 % de Koroneiki et se vend 18 € la bouteille ou 45 € les trois. Dans cette même oliveraie, à deux minutes du restaurant en voiture, ils louent une suite pour deux avec un lit king size, une douche et une kitchenette équipée d'une machine à espresso. Elle se réserve via un formulaire de demande sur le site ; aucun prix n'est publié."
           ]
         },
         {
@@ -555,10 +725,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "Des plats du menu dégustation, finis sur le feu vif.",
+        "Dgzpz7bSzLP": "George Chimonides raconte l'histoire du restaurant, dans un reel de @sally.app.",
+        "DfpfRsajdck": "Un steak saisi sur un feu de bois dur, tenu à la pince au-dessus des flammes.",
         "DgNe-2cxa_w": "La cheminée allumée le soir, à côté des canapés.",
         "Dgfj-L3vbP6": "De la viande grillée sur une planche en bois, à côté de verres de vin."
       },
-      "photosText": "Le restaurant montre sa cheminée et de la viande servie sur une planche en bois.",
+      "photosText": "Le restaurant montre son feu, la cheminée du salon, des steaks et des plats du menu dégustation. Dans un reel, le propriétaire raconte comment tout a commencé.",
       "faq": [
         {
           "q": "Salt & Fire est-il dans la ville de Nicosie ?",
@@ -571,6 +744,10 @@
         {
           "q": "Salt & Fire est-il ouvert le dimanche ?",
           "a": "Oui, pour le déjeuner dès 12 h 30. Réservez à l'avance, car la salle est petite."
+        },
+        {
+          "q": "Peut-on passer la nuit près de Salt & Fire ?",
+          "a": "Oui. Les propriétaires louent une suite pour deux dans leur oliveraie, à deux minutes du restaurant en voiture. Envoyez une demande via le formulaire de leur site."
         }
       ]
     },
@@ -585,8 +762,15 @@
         {
           "h": "Steakhouse a városon kívül",
           "p": [
-            "Az étterem szerint az egész hobbiként kezdődött: jó húst grilleztek a barátoknak. A Wiz Guide George és Christos Chimonidest nevezi meg tulajdonosként, közülük Christos a séf. A kalauz a Salt & Fire-t felvette az 50 legjobb étterem 2025-ös listájára.",
-            "A falu a városon kívül van, ezért tervezze meg az utat. Az étterem 15–60 fős zártkörű rendezvényeket is fogad. A tulajdonosok saját olívaolajat is préselnek, és az olajfaligetükben, autóval két percre, kiadnak egy kétszemélyes lakosztályt."
+            "Az étterem szerint az egész hobbiként kezdődött: jó húst grilleztek a barátoknak. A Wiz Guide George és Christos Chimonidest nevezi meg tulajdonosként, közülük Christos a séf. A kalauz az 50 legjobb ciprusi étterem 2025-ös listáján, amelyet 2026 januárjában hirdetett ki, a Salt & Fire-t a harmadik helyre sorolta.",
+            "A falu a városon kívül van, ezért tervezze meg az utat."
+          ]
+        },
+        {
+          "h": "A lounge, borestek, olívaolaj és egy lakosztály",
+          "p": [
+            "A vendégtér mellett kandallós lounge van, ahol kisebb társaságok pincho stílusú kis fogásokat foglalhatnak. Az egész étterem lefoglalható 15–60 vendégre, a konyha pedig máshol is vállal cateringet, legfeljebb 500 főre. Az étterem időnként borvacsorákat tart olyan ciprusi borászatokkal, mint a Tsiakkas, a Vlassides és a Kyperounda; az időpontok a weboldalán és az Instagramján vannak.",
+            "A tulajdonosok 2023 óta gondozzák saját olajfaligetüket. Extra szűz olívaolajuk nagyjából 90%-ban koroneiki fajtából készül, egy palack 18 €, három 45 €. Ugyanebben a ligetben, autóval két percre az étteremtől, kétszemélyes lakosztályt adnak ki king-size ággyal, zuhanyzóval és eszpresszógépes teakonyhával. A weboldalon lévő igénylő űrlapon lehet lefoglalni; árakat nem tesznek közzé."
           ]
         },
         {
@@ -605,10 +789,13 @@
         }
       ],
       "posts": {
+        "Df7ddKqvrsL": "A kóstolómenü fogásai, élő tűzön befejezve.",
+        "Dgzpz7bSzLP": "George Chimonides elmeséli az étterem történetét a @sally.app reeljében.",
+        "DfpfRsajdck": "Keményfa tüzén lepirított steak, csipesszel a lángok fölé tartva.",
         "DgNe-2cxa_w": "Égő kandalló este, a kanapék mellett.",
         "Dgfj-L3vbP6": "Grillezett hús fatáblán, borospoharak mellett."
       },
-      "photosText": "Az étterem a kandallóját és egy fatáblán tálalt húst mutat.",
+      "photosText": "Az étterem a tüzét, a lounge kandallóját, steakeket és a kóstolómenü fogásait mutatja. Az egyik reelben a tulajdonos meséli el, hogyan kezdődött.",
       "faq": [
         {
           "q": "Nicosia városában van a Salt & Fire?",
@@ -621,6 +808,10 @@
         {
           "q": "Nyitva van a Salt & Fire vasárnap?",
           "a": "Igen, ebédre, 12:30-tól. Foglaljon előre, mert a terem kicsi."
+        },
+        {
+          "q": "Lehet éjszakára maradni a Salt & Fire közelében?",
+          "a": "Igen. A tulajdonosok kétszemélyes lakosztályt adnak ki az olajfaligetükben, autóval két percre az étteremtől. Kérést a weboldalukon lévő űrlapon lehet küldeni."
         }
       ]
     }
