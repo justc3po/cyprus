@@ -1,0 +1,798 @@
+{
+  "id": "eptagoneia",
+  "tone": "terra",
+  "more": [
+    {
+      "kind": "hike",
+      "path": "kyparissia-germasogeia-dam"
+    },
+    {
+      "kind": "place",
+      "path": "machairas-monastery"
+    },
+    {
+      "kind": "place",
+      "path": "kolossi-castle"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "guide",
+      "name": "Wikipedia: Eptagoneia",
+      "url": "https://en.wikipedia.org/wiki/Eptagoneia"
+    },
+    {
+      "kind": "guide",
+      "name": "Cyprus Alive: Eptagoneia",
+      "url": "https://www.cyprusalive.com/village/limassol-eptagoneia"
+    },
+    {
+      "kind": "site",
+      "name": "Eptagonia community council",
+      "url": "https://www.eptagonia.org/"
+    },
+    {
+      "kind": "guide",
+      "name": "e-villages: Eptagonia, from the community council",
+      "url": "https://e-villages.org/en/portfolio-item/eptagonia/"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: Eptagoneia",
+      "url": "https://www.openstreetmap.org/node/268703931"
+    }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Eptagoneia: citrus village in the hills above Limassol",
+      "desc": "Eptagoneia, a quiet village 28 km north-east of Limassol: citrus groves, the church of Agia Marina, its past under the knights, the road via Kellaki.",
+      "lead": "Eptagoneia is a small farming village in the hills north-east of Limassol, at the foot of Papoutsa. There are no big sights here. People come for the drive up, the mandarin and orange groves in the valleys and a quiet walk to the church of Agia Marina.",
+      "facts": [
+        {
+          "k": "Height",
+          "v": "About 475 m; the community gives about 550 m"
+        },
+        {
+          "k": "From Limassol",
+          "v": "28 km (the community says about 30), 35–40 minutes by car"
+        },
+        {
+          "k": "Area",
+          "v": "Pitsilia, at the foot of Papoutsa"
+        },
+        {
+          "k": "People",
+          "v": "About 350 in 2018; 329 at the 2001 census"
+        },
+        {
+          "k": "Entry",
+          "v": "Free to walk around"
+        }
+      ],
+      "body": [
+        {
+          "h": "The village and its valleys",
+          "p": [
+            "The houses sit on a slope in semi-mountainous country, and the land around is cut into steep valleys by the streams of two rivers. Most families here farm. Citrus comes first, mandarins and oranges, then olives, almonds, carobs and vegetables."
+          ]
+        },
+        {
+          "h": "Knights and seven corners",
+          "p": [
+            "Eptagoneia first appears in records under Frankish rule, as an estate of the Knights Templar. When the order was dissolved, the village passed to the Knights of St John, whose seat was Kolossi Castle, and became one of the villages of their Grand Commandery.",
+            "The name means seven corners. One explanation is the many corners of the land, another that the village once had seven quarters."
+          ]
+        },
+        {
+          "h": "Churches",
+          "p": [
+            "The village church is Agia Marina, built in the early 19th century, and the community calls it the pride of the village. Around the houses are small chapels of St George and St Photios, both from around 1950, and a chapel of St Nicholas.",
+            "It is a working village: park where you do not block a gate or a tractor."
+          ]
+        },
+        {
+          "h": "Getting there",
+          "p": [
+            "From Limassol the road climbs north-east into the hills and runs through Kellaki, 4 km south of Eptagoneia. The roads are narrow and winding, so allow 35–40 minutes for the drive."
+          ]
+        },
+        {
+          "h": "What to combine it with",
+          "p": [
+            "The Kyparissia – Germasogeia Dam trail starts about 15 minutes' drive away, towards Kellaki. Machairas Monastery is about half an hour away by car."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Eptagoneia?",
+          "a": "In the hills 28 km north-east of Limassol, at the foot of Papoutsa, in the Pitsilia area. The road from Limassol goes through Kellaki."
+        },
+        {
+          "q": "What does the name Eptagoneia mean?",
+          "a": "Seven corners: either for the many corners of the land or for the seven quarters the village once had."
+        },
+        {
+          "q": "Who owned the village in the Middle Ages?",
+          "a": "The Knights Templar, and after them the Knights of St John, whose seat was Kolossi Castle."
+        }
+      ]
+    },
+    "el": {
+      "seoTitle": "Επταγώνεια: χωριό με εσπεριδοειδή πάνω από τη Λεμεσό",
+      "desc": "Η Επταγώνεια, ήσυχο χωριό 28 χλμ. βορειοανατολικά της Λεμεσού: περιβόλια με εσπεριδοειδή, η Αγία Μαρίνα, οι ιππότες, ο δρόμος μέσω Κελλακίου.",
+      "lead": "Η Επταγώνεια είναι ένα μικρό αγροτικό χωριό στους λόφους βορειοανατολικά της Λεμεσού, στους πρόποδες της Παπούτσας. Μεγάλα αξιοθέατα δεν έχει. Έρχεται κανείς για τη διαδρομή ως εδώ, για τα περιβόλια με μανταρινιές και πορτοκαλιές στις κοιλάδες και για έναν ήσυχο περίπατο ως την εκκλησία της Αγίας Μαρίνας.",
+      "facts": [
+        {
+          "k": "Υψόμετρο",
+          "v": "Περίπου 475 μ.· η κοινότητα δίνει περίπου 550 μ."
+        },
+        {
+          "k": "Από τη Λεμεσό",
+          "v": "28 χλμ. (η κοινότητα λέει περίπου 30), 35–40 λεπτά με το αυτοκίνητο"
+        },
+        {
+          "k": "Περιοχή",
+          "v": "Πιτσιλιά, στους πρόποδες της Παπούτσας"
+        },
+        {
+          "k": "Κάτοικοι",
+          "v": "Περίπου 350 το 2018· 329 στην απογραφή του 2001"
+        },
+        {
+          "k": "Είσοδος",
+          "v": "Η βόλτα στο χωριό είναι δωρεάν"
+        }
+      ],
+      "body": [
+        {
+          "h": "Το χωριό και οι κοιλάδες του",
+          "p": [
+            "Τα σπίτια είναι χτισμένα σε πλαγιά, σε ημιορεινή περιοχή, και γύρω τους τα ρέματα δύο ποταμών έχουν σκάψει απότομες κοιλάδες. Οι περισσότερες οικογένειες εδώ ζουν από τη γεωργία. Πρώτα έρχονται τα εσπεριδοειδή, μανταρίνια και πορτοκάλια, και μετά οι ελιές, τα αμύγδαλα, τα χαρούπια και τα λαχανικά."
+          ]
+        },
+        {
+          "h": "Ιππότες και επτά γωνίες",
+          "p": [
+            "Η Επταγώνεια εμφανίζεται για πρώτη φορά στις πηγές την περίοδο της Φραγκοκρατίας, ως κτήμα των Ναϊτών Ιπποτών. Όταν το τάγμα διαλύθηκε, το χωριό πέρασε στους Ιωαννίτες Ιππότες, που είχαν έδρα το Κάστρο του Κολοσσίου, και έγινε ένα από τα χωριά της Μεγάλης Κουμανδαρίας τους.",
+            "Το όνομα σημαίνει «επτά γωνίες». Μια εξήγηση είναι οι πολλές γωνίες του εδάφους, μια άλλη ότι το χωριό είχε κάποτε επτά συνοικίες."
+          ]
+        },
+        {
+          "h": "Εκκλησίες",
+          "p": [
+            "Η εκκλησία του χωριού είναι η Αγία Μαρίνα, χτισμένη στις αρχές του 19ου αιώνα, και η κοινότητα την αποκαλεί καμάρι του χωριού. Γύρω από τα σπίτια υπάρχουν μικρά παρεκκλήσια του Αγίου Γεωργίου και του Αγίου Φωτίου, και τα δύο από το 1950 περίπου, και ένα παρεκκλήσι του Αγίου Νικολάου.",
+            "Εδώ ο κόσμος δουλεύει στα χωράφια: παρκάρετε έτσι ώστε να μην κλείνετε καμιά καγκελόπορτα ή κανένα τρακτέρ."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Από τη Λεμεσό ο δρόμος ανεβαίνει βορειοανατολικά στους λόφους και περνά από το Κελλάκι, 4 χλμ. νότια της Επταγώνειας. Οι δρόμοι είναι στενοί και με πολλές στροφές, γι' αυτό υπολογίστε 35–40 λεπτά για τη διαδρομή."
+          ]
+        },
+        {
+          "h": "Με τι να το συνδυάσετε",
+          "p": [
+            "Το Μονοπάτι Κυπαρισσιά – Φράγμα Γερμασόγειας ξεκινά περίπου 15 λεπτά με το αυτοκίνητο από εδώ, προς το Κελλάκι. Η Μονή Μαχαιρά είναι περίπου μισή ώρα με το αυτοκίνητο."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Πού βρίσκεται η Επταγώνεια;",
+          "a": "Στους λόφους 28 χλμ. βορειοανατολικά της Λεμεσού, στους πρόποδες της Παπούτσας, στην περιοχή της Πιτσιλιάς. Ο δρόμος από τη Λεμεσό περνά από το Κελλάκι."
+        },
+        {
+          "q": "Τι σημαίνει το όνομα Επταγώνεια;",
+          "a": "Επτά γωνίες: είτε από τις πολλές γωνίες του εδάφους είτε από τις επτά συνοικίες που είχε κάποτε το χωριό."
+        },
+        {
+          "q": "Σε ποιους ανήκε το χωριό τον Μεσαίωνα;",
+          "a": "Στους Ναΐτες Ιππότες και μετά από αυτούς στους Ιωαννίτες Ιππότες, που είχαν έδρα το Κάστρο του Κολοσσίου."
+        }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Эптагония: деревня цитрусовых садов в холмах над Лимасолом",
+      "desc": "Эптагония, тихая деревня в 28 км к северо-востоку от Лимасола: цитрусовые сады, церковь Агия Марина, прошлое при рыцарях, дорога через Келлаки.",
+      "lead": "Эптагония — небольшая земледельческая деревня в холмах к северо-востоку от Лимасола, у подножия горы Папуца. Больших достопримечательностей здесь нет. Сюда едут ради самой дороги в горы, мандариновых и апельсиновых садов в долинах и спокойной прогулки к церкви Агия Марина.",
+      "facts": [
+        {
+          "k": "Высота",
+          "v": "Около 475 м; по данным общины, около 550 м"
+        },
+        {
+          "k": "От Лимасола",
+          "v": "28 км (по данным общины, около 30), 35–40 минут на машине"
+        },
+        {
+          "k": "Район",
+          "v": "Пицилия, у подножия горы Папуца"
+        },
+        {
+          "k": "Жители",
+          "v": "Около 350 в 2018 году; 329 по переписи 2001 года"
+        },
+        {
+          "k": "Вход",
+          "v": "Гулять по деревне можно бесплатно"
+        }
+      ],
+      "body": [
+        {
+          "h": "Деревня и её долины",
+          "p": [
+            "Дома стоят на склоне, в полугорной местности, а землю вокруг рассекают крутые долины, которые промыли ручьи двух рек. Большинство семей здесь занимается сельским хозяйством. На первом месте цитрусовые, мандарины и апельсины, затем оливки, миндаль, рожковое дерево и овощи."
+          ]
+        },
+        {
+          "h": "Рыцари и семь углов",
+          "p": [
+            "Впервые Эптагония упоминается в документах франкского периода, как владение тамплиеров. Когда орден распустили, деревня перешла к рыцарям-госпитальерам, резиденцией которых был замок Колосси, и стала одной из деревень их Великого командорства.",
+            "Название означает «семь углов». По одной версии, имеются в виду многочисленные углы местности, по другой — семь кварталов, которые когда-то были в деревне."
+          ]
+        },
+        {
+          "h": "Церкви",
+          "p": [
+            "Деревенская церковь — Агия Марина, построенная в начале XIX века; община называет её гордостью деревни. Среди домов стоят маленькие часовни Святого Георгия и Святого Фотия, обе примерно 1950 года, и часовня Святого Николая.",
+            "Здесь живут и работают на земле: ставьте машину так, чтобы не загородить ворота или трактор."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Из Лимасола дорога поднимается на северо-восток в холмы и проходит через Келлаки, в 4 км к югу от Эптагонии. Дороги узкие и извилистые, поэтому закладывайте на поездку 35–40 минут."
+          ]
+        },
+        {
+          "h": "Что посмотреть рядом",
+          "p": [
+            "Тропа «Кипарисия – плотина Гермасойя» начинается примерно в 15 минутах езды отсюда, в сторону Келлаки. До монастыря Махерас около получаса на машине."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Где находится Эптагония?",
+          "a": "В холмах в 28 км к северо-востоку от Лимасола, у подножия горы Папуца, в районе Пицилия. Дорога из Лимасола идёт через Келлаки."
+        },
+        {
+          "q": "Что означает название Эптагония?",
+          "a": "«Семь углов»: то ли из-за множества углов местности, то ли из-за семи кварталов, которые когда-то были в деревне."
+        },
+        {
+          "q": "Кому принадлежала деревня в Средние века?",
+          "a": "Тамплиерам, а после них рыцарям-госпитальерам, резиденцией которых был замок Колосси."
+        }
+      ]
+    },
+    "he": {
+      "seoTitle": "אפטגוניה: כפר הדרים בגבעות שמעל לימסול",
+      "desc": "אפטגוניה, כפר שקט 28 ק״מ צפון־מזרחית ללימסול: מטעי הדרים, כנסיית אגיה מרינה, העבר תחת האבירים והדרך דרך קלאקי.",
+      "lead": "אפטגוניה היא כפר חקלאי קטן בגבעות צפון־מזרחית ללימסול, למרגלות הר פפוצה. אין כאן אתרים גדולים. באים בשביל הנסיעה במעלה הגבעות, מטעי המנדרינות והתפוזים בעמקים והליכה שקטה עד כנסיית אגיה מרינה.",
+      "facts": [
+        {
+          "k": "גובה",
+          "v": "כ־475 מטר; לפי הקהילה, כ־550 מטר"
+        },
+        {
+          "k": "מלימסול",
+          "v": "28 ק״מ (לפי הקהילה כ־30), 35–40 דקות ברכב"
+        },
+        {
+          "k": "אזור",
+          "v": "פיציליה, למרגלות הר פפוצה"
+        },
+        {
+          "k": "תושבים",
+          "v": "כ־350 ב־2018; 329 במפקד של 2001"
+        },
+        {
+          "k": "כניסה",
+          "v": "הטיול בכפר בחינם"
+        }
+      ],
+      "body": [
+        {
+          "h": "הכפר והעמקים שלו",
+          "p": [
+            "הבתים יושבים על מדרון, באזור הררי למחצה, והפלגים של שני נהרות חצו את האדמה שמסביב לעמקים תלולים. רוב המשפחות כאן מתפרנסות מחקלאות. במקום הראשון ההדרים, מנדרינות ותפוזים, ואחריהם זיתים, שקדים, חרובים וירקות."
+          ]
+        },
+        {
+          "h": "אבירים ושבע פינות",
+          "p": [
+            "אפטגוניה מופיעה לראשונה ברשומות בתקופה הפרנקית, כאחוזה של האבירים הטמפלרים. כשהמסדר פוזר, הכפר עבר לאבירי מסדר יוחנן הקדוש, שמושבם היה בטירת קולוסי, והפך לאחד הכפרים של המפקדה הגדולה שלהם.",
+            "פירוש השם הוא „שבע פינות”. הסבר אחד הוא הפינות הרבות של השטח, ואחר – שפעם היו לכפר שבעה רבעים."
+          ]
+        },
+        {
+          "h": "כנסיות",
+          "p": [
+            "כנסיית הכפר היא אגיה מרינה, שנבנתה בתחילת המאה ה־19, והקהילה מכנה אותה גאוות הכפר. בין הבתים יש קפלות קטנות של גאורגיוס הקדוש ושל פוטיוס הקדוש, שתיהן מסביבות 1950, וקפלה של ניקולאוס הקדוש.",
+            "זה כפר שעובדים בו: חנו במקום שבו לא תחסמו שער או טרקטור."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "מלימסול הכביש מטפס צפון־מזרחה אל הגבעות ועובר דרך קלאקי, 4 ק״מ דרומית לאפטגוניה. הכבישים צרים ומפותלים, אז כדאי לתכנן 35–40 דקות נסיעה."
+          ]
+        },
+        {
+          "h": "עם מה לשלב",
+          "p": [
+            "שביל קיפריסיה – סכר גרמסוייה מתחיל במרחק של כ־15 דקות נסיעה מכאן, בכיוון קלאקי. מנזר מכיירס נמצא כחצי שעה נסיעה משם."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "איפה נמצאת אפטגוניה?",
+          "a": "בגבעות, 28 ק״מ צפון־מזרחית ללימסול, למרגלות הר פפוצה, באזור פיציליה. הכביש מלימסול עובר דרך קלאקי."
+        },
+        {
+          "q": "מה פירוש השם אפטגוניה?",
+          "a": "שבע פינות: או על שם הפינות הרבות של השטח, או על שם שבעת הרבעים שהיו פעם לכפר."
+        },
+        {
+          "q": "למי היה שייך הכפר בימי הביניים?",
+          "a": "לאבירים הטמפלרים, ואחריהם לאבירי מסדר יוחנן הקדוש, שמושבם היה בטירת קולוסי."
+        }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Eptagoneia: wioska cytrusów na wzgórzach nad Limassolem",
+      "desc": "Eptagoneia, cicha wioska 28 km na północny wschód od Limassolu: gaje cytrusowe, kościół Agia Marina, czasy rycerzy i droga przez Kellaki.",
+      "lead": "Eptagoneia to mała wioska rolnicza na wzgórzach na północny wschód od Limassolu, u stóp góry Papoutsa. Nie ma tu wielkich atrakcji. Przyjeżdża się dla samej drogi pod górę, gajów mandarynek i pomarańczy w dolinach i spokojnego spaceru do kościoła Agia Marina.",
+      "facts": [
+        {
+          "k": "Wysokość",
+          "v": "Około 475 m; według gminy około 550 m"
+        },
+        {
+          "k": "Z Limassolu",
+          "v": "28 km (według gminy około 30), 35–40 minut samochodem"
+        },
+        {
+          "k": "Region",
+          "v": "Pitsilia, u stóp góry Papoutsa"
+        },
+        {
+          "k": "Mieszkańcy",
+          "v": "Około 350 w 2018 roku; 329 według spisu z 2001 roku"
+        },
+        {
+          "k": "Wstęp",
+          "v": "Po wiosce można spacerować za darmo"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wioska i jej doliny",
+          "p": [
+            "Domy stoją na zboczu, w terenie półgórskim, a okolicę przecinają strome doliny wyżłobione przez strumienie dwóch rzek. Większość rodzin zajmuje się tu rolnictwem. Na pierwszym miejscu są cytrusy, mandarynki i pomarańcze, a potem oliwki, migdały, chleb świętojański i warzywa."
+          ]
+        },
+        {
+          "h": "Rycerze i siedem kątów",
+          "p": [
+            "Eptagoneia pojawia się w dokumentach po raz pierwszy w okresie panowania frankijskiego, jako majątek templariuszy. Po rozwiązaniu zakonu wioska przeszła w ręce joannitów, których siedzibą był zamek Kolossi, i stała się jedną z wiosek ich Wielkiej Komandorii.",
+            "Nazwa znaczy „siedem kątów”. Według jednego wyjaśnienia chodzi o liczne zakątki i załamania terenu, według innego o siedem dzielnic, które wioska kiedyś miała."
+          ]
+        },
+        {
+          "h": "Kościoły",
+          "p": [
+            "Kościół wioski to Agia Marina, zbudowany na początku XIX wieku; gmina nazywa go dumą wioski. Wokół domów stoją małe kaplice św. Jerzego i św. Focjusza, obie z około 1950 roku, oraz kaplica św. Mikołaja.",
+            "To wioska, w której ludzie pracują: parkuj tak, żeby nie zablokować bramy ani traktora."
+          ]
+        },
+        {
+          "h": "Jak dojechać",
+          "p": [
+            "Z Limassolu droga wspina się na północny wschód, na wzgórza, i prowadzi przez Kellaki, 4 km na południe od Eptagoneii. Drogi są wąskie i kręte, więc na dojazd zarezerwuj 35–40 minut."
+          ]
+        },
+        {
+          "h": "Z czym to połączyć",
+          "p": [
+            "Szlak Kyparissia – zapora Germasogeia zaczyna się około 15 minut jazdy stąd, w stronę Kellaki. Do klasztoru Machairas jedzie się samochodem około pół godziny."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gdzie leży Eptagoneia?",
+          "a": "Na wzgórzach 28 km na północny wschód od Limassolu, u stóp góry Papoutsa, w regionie Pitsilia. Droga z Limassolu prowadzi przez Kellaki."
+        },
+        {
+          "q": "Co znaczy nazwa Eptagoneia?",
+          "a": "„Siedem kątów”: od licznych zakątków terenu albo od siedmiu dzielnic, które wioska kiedyś miała."
+        },
+        {
+          "q": "Do kogo należała wioska w średniowieczu?",
+          "a": "Do templariuszy, a po nich do joannitów, których siedzibą był zamek Kolossi."
+        }
+      ]
+    },
+    "de": {
+      "seoTitle": "Eptagoneia: Zitrusdorf in den Hügeln über Limassol",
+      "desc": "Eptagoneia, ein ruhiges Dorf 28 km nordöstlich von Limassol: Zitrushaine, die Kirche Agia Marina, die Zeit der Ritter, die Straße über Kellaki.",
+      "lead": "Eptagoneia ist ein kleines Bauerndorf in den Hügeln nordöstlich von Limassol, am Fuß des Papoutsa. Große Sehenswürdigkeiten gibt es hier nicht. Man kommt wegen der Fahrt hinauf, der Mandarinen- und Orangenhaine in den Tälern und eines ruhigen Spaziergangs zur Kirche Agia Marina.",
+      "facts": [
+        {
+          "k": "Höhe",
+          "v": "Etwa 475 m; die Gemeinde nennt etwa 550 m"
+        },
+        {
+          "k": "Ab Limassol",
+          "v": "28 km (laut Gemeinde etwa 30), 35–40 Minuten mit dem Auto"
+        },
+        {
+          "k": "Region",
+          "v": "Pitsilia, am Fuß des Papoutsa"
+        },
+        {
+          "k": "Einwohner",
+          "v": "Etwa 350 im Jahr 2018; 329 bei der Volkszählung 2001"
+        },
+        {
+          "k": "Eintritt",
+          "v": "Spaziergang durchs Dorf kostenlos"
+        }
+      ],
+      "body": [
+        {
+          "h": "Das Dorf und seine Täler",
+          "p": [
+            "Die Häuser stehen an einem Hang in halbgebirgiger Landschaft, und die Bäche zweier Flüsse haben das Land ringsum in steile Täler zerschnitten. Die meisten Familien leben hier von der Landwirtschaft. An erster Stelle stehen Zitrusfrüchte, Mandarinen und Orangen, danach Oliven, Mandeln, Johannisbrot und Gemüse."
+          ]
+        },
+        {
+          "h": "Ritter und sieben Ecken",
+          "p": [
+            "Eptagoneia taucht in fränkischer Zeit zum ersten Mal in Urkunden auf, als Gut der Templer. Als der Orden aufgelöst wurde, ging das Dorf an die Johanniter über, deren Sitz die Burg Kolossi war, und wurde eines der Dörfer ihrer Großkomturei.",
+            "Der Name bedeutet „sieben Ecken“. Eine Erklärung sind die vielen Ecken und Winkel des Geländes, eine andere, dass das Dorf einst sieben Viertel hatte."
+          ]
+        },
+        {
+          "h": "Kirchen",
+          "p": [
+            "Die Dorfkirche ist Agia Marina, erbaut Anfang des 19. Jahrhunderts; die Gemeinde nennt sie den Stolz des Dorfes. Zwischen den Häusern stehen kleine Kapellen des heiligen Georg und des heiligen Photios, beide aus der Zeit um 1950, und eine Kapelle des heiligen Nikolaus.",
+            "Hier wird gearbeitet: Parken Sie so, dass Sie kein Tor und keinen Traktor blockieren."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Von Limassol steigt die Straße nach Nordosten in die Hügel an und führt durch Kellaki, 4 km südlich von Eptagoneia. Die Straßen sind schmal und kurvig, rechnen Sie also mit 35–40 Minuten Fahrt."
+          ]
+        },
+        {
+          "h": "Was sich damit verbinden lässt",
+          "p": [
+            "Der Pfad Kyparissia – Germasogeia-Staudamm beginnt etwa 15 Autominuten entfernt, Richtung Kellaki. Zum Kloster Machairas fährt man etwa eine halbe Stunde."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wo liegt Eptagoneia?",
+          "a": "In den Hügeln 28 km nordöstlich von Limassol, am Fuß des Papoutsa, in der Region Pitsilia. Die Straße von Limassol führt durch Kellaki."
+        },
+        {
+          "q": "Was bedeutet der Name Eptagoneia?",
+          "a": "Sieben Ecken: entweder wegen der vielen Ecken und Winkel des Geländes oder wegen der sieben Viertel, die das Dorf einst hatte."
+        },
+        {
+          "q": "Wem gehörte das Dorf im Mittelalter?",
+          "a": "Den Templern und nach ihnen den Johannitern, deren Sitz die Burg Kolossi war."
+        }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Eptagoneia: citrusby i bergen ovanför Limassol",
+      "desc": "Eptagoneia, en lugn by 28 km nordost om Limassol: citruslundar, kyrkan Agia Marina, tiden under riddarna och vägen via Kellaki.",
+      "lead": "Eptagoneia är en liten jordbruksby i kullarna nordost om Limassol, vid foten av Papoutsa. Här finns inga stora sevärdheter. Man kommer hit för bilturen upp, mandarin- och apelsinlundarna i dalarna och en lugn promenad till kyrkan Agia Marina.",
+      "facts": [
+        {
+          "k": "Höjd",
+          "v": "Ungefär 475 m; byn själv anger ungefär 550 m"
+        },
+        {
+          "k": "Från Limassol",
+          "v": "28 km (byn själv anger ungefär 30), 35–40 minuter med bil"
+        },
+        {
+          "k": "Område",
+          "v": "Pitsilia, vid foten av Papoutsa"
+        },
+        {
+          "k": "Invånare",
+          "v": "Ungefär 350 år 2018; 329 vid folkräkningen 2001"
+        },
+        {
+          "k": "Inträde",
+          "v": "Gratis att promenera runt"
+        }
+      ],
+      "body": [
+        {
+          "h": "Byn och dess dalar",
+          "p": [
+            "Husen ligger på en sluttning i halvbergig terräng, och marken runt omkring är genomskuren av branta dalar som bäckarna från två floder har format. De flesta familjerna här lever på jordbruk. Först kommer citrus, mandariner och apelsiner, sedan oliver, mandlar, johannesbröd och grönsaker."
+          ]
+        },
+        {
+          "h": "Riddare och sju hörn",
+          "p": [
+            "Eptagoneia nämns första gången i källorna under frankiskt styre, som en egendom som tillhörde tempelriddarna. När orden upplöstes gick byn över till johanniterriddarna, som hade sitt säte i Kolossiborgen, och blev en av byarna i deras storkommenderi.",
+            "Namnet betyder sju hörn. En förklaring är terrängens många hörn och vinklar, en annan att byn en gång hade sju kvarter."
+          ]
+        },
+        {
+          "h": "Kyrkor",
+          "p": [
+            "Byns kyrka är Agia Marina, byggd i början av 1800-talet, och byn kallar den sin stolthet. Runt husen finns små kapell helgade åt Sankt Georg och Sankt Fotios, båda från omkring 1950, och ett kapell helgat åt Sankt Nikolaus.",
+            "Det här är en by där folk arbetar: parkera så att du inte blockerar en grind eller en traktor."
+          ]
+        },
+        {
+          "h": "Hitta hit",
+          "p": [
+            "Från Limassol klättrar vägen nordost upp i kullarna och går genom Kellaki, 4 km söder om Eptagoneia. Vägarna är smala och slingriga, så räkna med 35–40 minuters bilresa."
+          ]
+        },
+        {
+          "h": "Vad du kan kombinera med",
+          "p": [
+            "Leden Kyparissia – Germasogeiadammen börjar ungefär 15 minuters bilresa bort, i riktning mot Kellaki. Till Machairasklostret är det ungefär en halvtimme med bil."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Var ligger Eptagoneia?",
+          "a": "I kullarna 28 km nordost om Limassol, vid foten av Papoutsa, i området Pitsilia. Vägen från Limassol går genom Kellaki."
+        },
+        {
+          "q": "Vad betyder namnet Eptagoneia?",
+          "a": "Sju hörn: antingen efter terrängens många hörn eller efter de sju kvarter som byn en gång hade."
+        },
+        {
+          "q": "Vem ägde byn under medeltiden?",
+          "a": "Tempelriddarna, och efter dem johanniterriddarna, som hade sitt säte i Kolossiborgen."
+        }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Eptagoneia: sat cu citrice pe dealurile de lângă Limassol",
+      "desc": "Eptagoneia, un sat liniștit la 28 km nord-est de Limassol: livezi de citrice, biserica Agia Marina, trecutul sub cavaleri și drumul prin Kellaki.",
+      "lead": "Eptagoneia e un mic sat de agricultori în dealurile de la nord-est de Limassol, la poalele muntelui Papoutsa. Aici nu sunt obiective mari. Oamenii vin pentru drumul care urcă printre dealuri, pentru livezile de mandarini și portocali din văi și pentru o plimbare liniștită până la biserica Agia Marina.",
+      "facts": [
+        {
+          "k": "Altitudine",
+          "v": "Circa 475 m; comunitatea indică circa 550 m"
+        },
+        {
+          "k": "De la Limassol",
+          "v": "28 km (comunitatea spune circa 30), 35–40 de minute cu mașina"
+        },
+        {
+          "k": "Zona",
+          "v": "Pitsilia, la poalele muntelui Papoutsa"
+        },
+        {
+          "k": "Locuitori",
+          "v": "Circa 350 în 2018; 329 la recensământul din 2001"
+        },
+        {
+          "k": "Intrare",
+          "v": "Plimbarea prin sat e gratuită"
+        }
+      ],
+      "body": [
+        {
+          "h": "Satul și văile lui",
+          "p": [
+            "Casele stau pe o pantă, într-un ținut semimuntos, iar pământul din jur e tăiat în văi abrupte de pâraiele a două râuri. Cele mai multe familii de aici trăiesc din agricultură. Pe primul loc sunt citricele, mandarinele și portocalele, apoi măslinele, migdalele, roșcovele și legumele."
+          ]
+        },
+        {
+          "h": "Cavaleri și șapte colțuri",
+          "p": [
+            "Eptagoneia apare pentru prima dată în documente în perioada francă, ca moșie a Templierilor. Când ordinul a fost desființat, satul a trecut la Cavalerii Sfântului Ioan, care își aveau sediul la Castelul Kolossi, și a devenit unul dintre satele Marii lor Comanderii.",
+            "Numele înseamnă „șapte colțuri”. O explicație sunt numeroasele colțuri ale terenului, alta că satul avea odinioară șapte cartiere."
+          ]
+        },
+        {
+          "h": "Biserici",
+          "p": [
+            "Biserica satului e Agia Marina, construită la începutul secolului al XIX-lea, iar comunitatea o numește mândria satului. Printre case sunt mici capele ale Sfântului Gheorghe și Sfântului Fotie, ambele de pe la 1950, și o capelă a Sfântului Nicolae.",
+            "E un sat în care se muncește: parcați astfel încât să nu blocați o poartă sau un tractor."
+          ]
+        },
+        {
+          "h": "Cum ajungeți",
+          "p": [
+            "De la Limassol, drumul urcă spre nord-est, printre dealuri, și trece prin Kellaki, la 4 km sud de Eptagoneia. Drumurile sunt înguste și șerpuite, așa că socotiți 35–40 de minute cu mașina."
+          ]
+        },
+        {
+          "h": "Ce mai vezi în apropiere",
+          "p": [
+            "Traseul Kyparissia – Barajul Germasogeia începe la circa 15 minute cu mașina, spre Kellaki. Mănăstirea Machairas e la circa o jumătate de oră cu mașina."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Unde se află Eptagoneia?",
+          "a": "În dealurile de la 28 km nord-est de Limassol, la poalele muntelui Papoutsa, în zona Pitsilia. Drumul de la Limassol trece prin Kellaki."
+        },
+        {
+          "q": "Ce înseamnă numele Eptagoneia?",
+          "a": "„Șapte colțuri”: fie după numeroasele colțuri ale terenului, fie după cele șapte cartiere pe care le avea odinioară satul."
+        },
+        {
+          "q": "Cine stăpânea satul în Evul Mediu?",
+          "a": "Templierii, iar după ei Cavalerii Sfântului Ioan, care își aveau sediul la Castelul Kolossi."
+        }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Eptagoneia : village d'agrumes au-dessus de Limassol",
+      "desc": "Eptagoneia, village calme à 28 km au nord-est de Limassol : vergers d'agrumes, église Agia Marina, passé sous les chevaliers, route par Kellaki.",
+      "lead": "Eptagoneia est un petit village agricole dans les collines au nord-est de Limassol, au pied du Papoutsa. Il n'y a pas de grands monuments ici. On vient pour la route qui monte, pour les vergers de mandariniers et d'orangers dans les vallées et pour une promenade tranquille jusqu'à l'église Agia Marina.",
+      "facts": [
+        {
+          "k": "Altitude",
+          "v": "Environ 475 m ; la commune indique environ 550 m"
+        },
+        {
+          "k": "Depuis Limassol",
+          "v": "28 km (environ 30 selon la commune), 35 à 40 minutes en voiture"
+        },
+        {
+          "k": "Région",
+          "v": "Pitsilia, au pied du Papoutsa"
+        },
+        {
+          "k": "Habitants",
+          "v": "Environ 350 en 2018 ; 329 au recensement de 2001"
+        },
+        {
+          "k": "Entrée",
+          "v": "Promenade libre dans le village"
+        }
+      ],
+      "body": [
+        {
+          "h": "Le village et ses vallées",
+          "p": [
+            "Les maisons s'étagent sur une pente, dans un pays de moyenne montagne, et les terres alentour sont découpées en vallées encaissées par les cours d'eau de deux rivières. La plupart des familles d'ici vivent de l'agriculture. Les agrumes viennent en premier, mandarines et oranges, puis les olives, les amandes, les caroubes et les légumes."
+          ]
+        },
+        {
+          "h": "Des chevaliers et sept coins",
+          "p": [
+            "Eptagoneia apparaît pour la première fois dans les documents sous la domination franque, comme domaine des Templiers. À la dissolution de l'ordre, le village est passé aux chevaliers de Saint-Jean, qui siégeaient au château de Kolossi, et il est devenu l'un des villages de leur Grande Commanderie.",
+            "Le nom signifie « sept coins ». Selon une explication, il vient des nombreux recoins du terrain ; selon une autre, le village comptait autrefois sept quartiers."
+          ]
+        },
+        {
+          "h": "Les églises",
+          "p": [
+            "L'église du village est Agia Marina, construite au début du XIXe siècle ; la commune la dit la fierté du village. Autour des maisons se trouvent de petites chapelles dédiées à saint Georges et à saint Photios, toutes deux des environs de 1950, et une chapelle Saint-Nicolas.",
+            "C'est un village où l'on travaille : garez-vous sans bloquer un portail ou un tracteur."
+          ]
+        },
+        {
+          "h": "Comment y aller",
+          "p": [
+            "Depuis Limassol, la route monte vers le nord-est dans les collines et traverse Kellaki, à 4 km au sud d'Eptagoneia. Les routes sont étroites et sinueuses : comptez 35 à 40 minutes de trajet."
+          ]
+        },
+        {
+          "h": "Que voir en même temps",
+          "p": [
+            "Le sentier Kyparissia – Barrage de Germasogeia part à environ 15 minutes de route, en direction de Kellaki. Le monastère de Machairas est à environ une demi-heure en voiture."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Où se trouve Eptagoneia ?",
+          "a": "Dans les collines, à 28 km au nord-est de Limassol, au pied du Papoutsa, dans la région de Pitsilia. La route depuis Limassol passe par Kellaki."
+        },
+        {
+          "q": "Que signifie le nom Eptagoneia ?",
+          "a": "« Sept coins » : soit pour les nombreux recoins du terrain, soit pour les sept quartiers que comptait autrefois le village."
+        },
+        {
+          "q": "À qui appartenait le village au Moyen Âge ?",
+          "a": "Aux Templiers, puis aux chevaliers de Saint-Jean, qui siégeaient au château de Kolossi."
+        }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Eptagoneia: citrusfalu a dombok között Limassol fölött",
+      "desc": "Eptagoneia, csendes falu 28 km-re északkeletre Limassoltól: citrusligetek, az Agia Marina-templom, a lovagok kora és a Kellaki falun át vezető út.",
+      "lead": "Eptagoneia kis földművesfalu a Limassoltól északkeletre fekvő dombok között, a Papoutsa-hegy lábánál. Nagy látnivalók nincsenek itt. Az emberek a felfelé kanyargó útért, a völgyek mandarin- és narancsligeteiért és egy csendes sétáért jönnek, amely az Agia Marina-templomhoz vezet.",
+      "facts": [
+        {
+          "k": "Magasság",
+          "v": "Kb. 475 m; a község szerint kb. 550 m"
+        },
+        {
+          "k": "Limassoltól",
+          "v": "28 km (a község szerint kb. 30), autóval 35–40 perc"
+        },
+        {
+          "k": "Vidék",
+          "v": "Pitsilia, a Papoutsa-hegy lábánál"
+        },
+        {
+          "k": "Lakosság",
+          "v": "2018-ban kb. 350; a 2001-es népszámláláskor 329"
+        },
+        {
+          "k": "Belépés",
+          "v": "Szabadon bejárható"
+        }
+      ],
+      "body": [
+        {
+          "h": "A falu és völgyei",
+          "p": [
+            "A házak egy lejtőn állnak, félig hegyvidéki tájon, a környező földet pedig két folyó patakjai szabdalják meredek völgyekre. A legtöbb család földműveléssel foglalkozik. Az első helyen a citrusfélék állnak, a mandarin és a narancs, utánuk az olajbogyó, a mandula, a szentjánoskenyér és a zöldség."
+          ]
+        },
+        {
+          "h": "Lovagok és hét sarok",
+          "p": [
+            "Eptagoneia a frank uralom idején bukkan fel először az iratokban, a templomos lovagok birtokaként. A rend feloszlatása után a falu a johannita lovagokhoz került, akiknek székhelye Kolossi vára volt, és nagykommendájuk egyik faluja lett.",
+            "A név jelentése hét sarok. Az egyik magyarázat szerint a táj sok zugára utal, a másik szerint arra, hogy a falu egykor hét negyedből állt."
+          ]
+        },
+        {
+          "h": "Templomok",
+          "p": [
+            "A falu temploma a 19. század elején épült Agia Marina, amelyet a község a falu büszkeségének nevez. A házak között kis kápolnák állnak: a Szent Györgyé és a Szent Photioszé, mindkettő 1950 körül épült, valamint egy Szent Miklós-kápolna.",
+            "Itt dolgoznak az emberek: úgy parkoljon, hogy ne zárjon el kaput vagy traktort."
+          ]
+        },
+        {
+          "h": "Hogyan juthat el ide",
+          "p": [
+            "Limassol felől az út északkeletre kapaszkodik fel a dombok közé, és átmegy Kellaki falun, amely 4 km-re délre van Eptagoneiától. Az utak keskenyek és kanyargósak, ezért számoljon 35–40 perc autóúttal."
+          ]
+        },
+        {
+          "h": "Mivel kösse össze",
+          "p": [
+            "A Kyparissia – Germasogeia-gát tanösvény kb. 15 perc autóútra indul, Kellaki irányában. A Machairas-kolostor autóval kb. fél órára van."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Hol van Eptagoneia?",
+          "a": "A dombok között, 28 km-re északkeletre Limassoltól, a Papoutsa-hegy lábánál, Pitsilia vidékén. A Limassolból induló út Kellaki falun át vezet."
+        },
+        {
+          "q": "Mit jelent az Eptagoneia név?",
+          "a": "Hét sarkot: vagy a táj sok zuga miatt, vagy a hét negyed miatt, amelyből a falu egykor állt."
+        },
+        {
+          "q": "Kié volt a falu a középkorban?",
+          "a": "A templomos lovagoké, utánuk pedig a johannita lovagoké, akiknek székhelye Kolossi vára volt."
+        }
+      ]
+    }
+  }
+}

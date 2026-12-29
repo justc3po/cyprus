@@ -1,0 +1,270 @@
+{
+  "id": "tea-gallery-limassol",
+  "tone": "olive",
+  "more": [
+    { "kind": "place", "path": "molos-limassol" },
+    { "kind": "beach", "path": "limassol/akti-olympion-beach" }
+  ],
+  "sources": [
+    { "kind": "own", "name": "Tea Gallery: about us (opening, address, teas, teaware, hours)", "url": "https://teagallery.cy/pages/about-us" },
+    { "kind": "own", "name": "Tea Gallery: visit our tea house and tea shop", "url": "https://teagallery.eu/pages/visit-our-tea-house-tea-shop" },
+    { "kind": "own", "name": "Tea Gallery: online shop (tea and teaware)", "url": "https://teagallery.cy/" },
+    { "kind": "listing", "name": "Teatre: Tea Gallery, Limassol (address and hours)", "url": "https://teatre.app/tea-house/cyprus/limassol/tea-gallery-limassol/" },
+    { "kind": "map", "name": "OpenStreetMap: Marina Court, 277 28 Oktovriou, Limassol", "url": "https://www.openstreetmap.org/way/166683995" },
+    { "kind": "guide", "name": "Wikipedia: Gongfu tea", "url": "https://en.wikipedia.org/wiki/Gongfu_tea" },
+    { "kind": "guide", "name": "America's Test Kitchen: Gong fu cha, brewing tea with skill", "url": "https://www.americastestkitchen.com/articles/3210-gong-fu-cha-brewing-tea-with-skill", "date": "2021-04-09" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Tea Gallery Limassol: Chinese tea shop and tea room",
+      "desc": "Tea Gallery on 28 October Street, Limassol: a shop and tea room for Chinese and Taiwanese tea and teaware. Address, hours and what is on the shelves.",
+      "lead": "Tea Gallery is a shop and tea room for Chinese and Taiwanese tea on 28 October Street, the seafront road of central Limassol. Besides loose tea, it sells teapots, gaiwans and the rest of the kit for brewing tea the Chinese way. The staff help choose a tea, whatever you already know about it.",
+      "facts": [
+        { "k": "What it is", "v": "Tea shop and tea room" },
+        { "k": "Address", "v": "277, 28 October Street, Block 3, 3035 Limassol" },
+        { "k": "Hours", "v": "Mon–Fri 11:00–19:00, Sat 10:00–14:00, Sun closed" },
+        { "k": "Phone", "v": "+357 97 514383, also on WhatsApp" },
+        { "k": "Opened", "v": "December 2022" },
+        { "k": "On the shelves", "v": "Over 100 teas and 150 pieces of teaware" }
+      ],
+      "body": [
+        { "h": "A shop with a tea room", "p": ["The shop says it opened in December 2022 as the first physical store of the Tea Gallery brand, set up by a team that had worked with tea for more than 13 years. You can buy tea and teaware, get advice on what to choose and sit down to drink a pot on the spot. The shop also runs tea stations, Chinese tea ceremonies and tastings for private parties and company events."] },
+        { "h": "On the shelves", "ul": ["Teas: green, white, yellow, oolong, black, hei cha, and raw and ripe pu-erh; more than 100 in all, by the shop's count.", "Oolongs from Anxi, Wuyishan, Guangdong, the mountains of Yunnan and Taiwan, and GABA oolong.", "Teaware: gaiwans, teapots including Yixing clay pots, cups, pitchers (chahai), tea trays, thermoses and travel sets; over 150 pieces in glass, porcelain and Jianshui pottery."] },
+        { "h": "Gongfu tea in brief", "p": ["Much of the teaware here is made for gongfu cha, the Chinese way of brewing tea with skill. It uses a small teapot or a gaiwan, a lidded cup, with a lot of leaf in little water. The same leaves are brewed many times in short infusions of seconds rather than minutes, and the tea goes into a small pitcher and then into tiny cups."] },
+        { "h": "Before you go", "p": ["The hours above are from the shop's own website, checked in December 2026. Hours can change, so call or send a WhatsApp message before a special trip, and to book a tasting or an event. The shop does not publish a tea-room menu or prices online; tea and teaware can also be ordered from its website."] },
+        { "h": "Along the seafront", "ul": ["Molos, the seafront park with its promenade, lawns and sculptures, is less than a kilometre to the west and leads on to the old town and Limassol Castle.", "Akti Olympion, the main town beach, is less than a kilometre to the east."] }
+      ],
+      "faq": [
+        { "q": "Can you sit down and drink tea at Tea Gallery?", "a": "Yes. It is a tea room as well as a shop, and the staff help choose a tea. For a tasting with a group, call ahead." },
+        { "q": "When is Tea Gallery open?", "a": "Monday to Friday 11:00–19:00 and Saturday 10:00–14:00; closed on Sunday. These are the hours on the shop's website in December 2026." },
+        { "q": "Does Tea Gallery sell teapots and gaiwans?", "a": "Yes: gaiwans, Yixing clay and other teapots, cups, pitchers, tea trays and travel sets." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Tea Gallery Λεμεσός: κατάστημα και αίθουσα κινέζικου τσαγιού",
+      "desc": "Το Tea Gallery στην 28ης Οκτωβρίου στη Λεμεσό: κατάστημα και αίθουσα τσαγιού για κινέζικο και ταϊβανέζικο τσάι και σκεύη. Διεύθυνση, ώρες και τι πουλά.",
+      "lead": "Το Tea Gallery είναι κατάστημα και αίθουσα τσαγιού για κινέζικο και ταϊβανέζικο τσάι στην οδό 28ης Οκτωβρίου, τον παραλιακό δρόμο του κέντρου της Λεμεσού. Εκτός από χύμα τσάι, πουλά τσαγιέρες, gaiwan και ό,τι χρειάζεται για να φτιάξετε τσάι με τον κινέζικο τρόπο. Το προσωπικό βοηθά στην επιλογή, όσα κι αν ξέρετε ήδη για το τσάι.",
+      "facts": [
+        { "k": "Τι είναι", "v": "Κατάστημα και αίθουσα τσαγιού" },
+        { "k": "Διεύθυνση", "v": "28ης Οκτωβρίου 277, Block 3, 3035 Λεμεσός" },
+        { "k": "Ώρες", "v": "Δευτ.–Παρ. 11:00–19:00, Σάβ. 10:00–14:00, Κυρ. κλειστά" },
+        { "k": "Τηλέφωνο", "v": "+357 97 514383, και στο WhatsApp" },
+        { "k": "Άνοιξε", "v": "Δεκέμβριος 2022" },
+        { "k": "Στα ράφια", "v": "Πάνω από 100 τσάγια και 150 σκεύη τσαγιού" }
+      ],
+      "body": [
+        { "h": "Κατάστημα με αίθουσα τσαγιού", "p": ["Το κατάστημα αναφέρει ότι άνοιξε τον Δεκέμβριο του 2022 ως το πρώτο φυσικό κατάστημα της μάρκας Tea Gallery, από μια ομάδα που δούλευε με το τσάι πάνω από 13 χρόνια. Εδώ αγοράζετε τσάι και σκεύη, παίρνετε συμβουλές για το τι να διαλέξετε και μπορείτε να καθίσετε να πιείτε τσάι επί τόπου. Το κατάστημα οργανώνει επίσης σταθμούς τσαγιού, κινέζικες τελετές τσαγιού και γευσιγνωσίες για ιδιωτικές εκδηλώσεις και εταιρείες."] },
+        { "h": "Στα ράφια", "ul": ["Τσάγια: πράσινο, λευκό, κίτρινο, oolong, μαύρο, hei cha και pu-erh ωμό και ώριμο· πάνω από 100 συνολικά, κατά το κατάστημα.", "Oolong από το Anxi, το Wuyishan, το Guangdong, τα βουνά του Yunnan και την Ταϊβάν, καθώς και GABA oolong.", "Σκεύη: gaiwan, τσαγιέρες, ανάμεσά τους από πηλό Yixing, φλιτζάνια, κανάτες (chahai), δίσκοι τσαγιού, θερμός και σετ ταξιδιού· πάνω από 150 κομμάτια από γυαλί, πορσελάνη και κεραμικά Jianshui."] },
+        { "h": "Το τσάι gongfu με λίγα λόγια", "p": ["Πολλά από τα σκεύη εδώ είναι φτιαγμένα για το gongfu cha, τον κινέζικο τρόπο να φτιάχνεις τσάι με τέχνη. Χρησιμοποιεί μικρή τσαγιέρα ή gaiwan, ένα φλιτζάνι με καπάκι, με πολλά φύλλα σε λίγο νερό. Τα ίδια φύλλα βράζονται πολλές φορές σε σύντομες εγχύσεις δευτερολέπτων και όχι λεπτών, και το τσάι περνά σε μια μικρή κανάτα και μετά σε μικροσκοπικά φλιτζάνια."] },
+        { "h": "Πριν πάτε", "p": ["Οι ώρες παραπάνω είναι από την ιστοσελίδα του καταστήματος, όπως τις ελέγξαμε τον Δεκέμβριο του 2026. Οι ώρες μπορεί να αλλάξουν, οπότε τηλεφωνήστε ή στείλτε μήνυμα στο WhatsApp πριν από ένα ειδικό ταξίδι, καθώς και για να κλείσετε γευσιγνωσία ή εκδήλωση. Το κατάστημα δεν δημοσιεύει κατάλογο ή τιμές για την αίθουσα τσαγιού· τσάι και σκεύη παραγγέλνονται και από την ιστοσελίδα του."] },
+        { "h": "Στο παραλιακό μέτωπο", "ul": ["Ο Μόλος, το παραλιακό πάρκο με τον πεζόδρομο, το γκαζόν και τα γλυπτά, απέχει λιγότερο από ένα χιλιόμετρο προς τα δυτικά και συνεχίζει προς την παλιά πόλη και το Κάστρο της Λεμεσού.", "Η Akti Olympion, η κύρια παραλία της πόλης, απέχει λιγότερο από ένα χιλιόμετρο προς τα ανατολικά."] }
+      ],
+      "faq": [
+        { "q": "Μπορεί κανείς να καθίσει και να πιει τσάι στο Tea Gallery;", "a": "Ναι. Είναι αίθουσα τσαγιού αλλά και κατάστημα, και το προσωπικό βοηθά στην επιλογή. Για γευσιγνωσία με παρέα, τηλεφωνήστε πρώτα." },
+        { "q": "Πότε είναι ανοιχτό το Tea Gallery;", "a": "Δευτέρα με Παρασκευή 11:00–19:00 και Σάββατο 10:00–14:00· την Κυριακή είναι κλειστό. Αυτές είναι οι ώρες στην ιστοσελίδα του τον Δεκέμβριο του 2026." },
+        { "q": "Πουλά το Tea Gallery τσαγιέρες και gaiwan;", "a": "Ναι: gaiwan, τσαγιέρες από πηλό Yixing και άλλες, φλιτζάνια, κανάτες, δίσκους τσαγιού και σετ ταξιδιού." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Tea Gallery в Лимасоле: магазин и чайная китайского чая",
+      "desc": "Tea Gallery на улице 28 Октября в Лимасоле: магазин и чайная комната китайского и тайваньского чая и посуды. Адрес, часы работы и что продают.",
+      "lead": "Tea Gallery — магазин и чайная комната китайского и тайваньского чая на улице 28 Октября, приморской улице центра Лимасола. Кроме развесного чая, здесь продают чайники, гайвани и всё остальное, чтобы заваривать чай по-китайски. В магазине помогут выбрать чай, сколько бы вы о нём уже ни знали.",
+      "facts": [
+        { "k": "Что это", "v": "Чайный магазин и чайная комната" },
+        { "k": "Адрес", "v": "улица 28 Октября, 277, Block 3, 3035 Лимасол" },
+        { "k": "Часы", "v": "Пн–пт 11:00–19:00, сб 10:00–14:00, вс выходной" },
+        { "k": "Телефон", "v": "+357 97 514383, есть WhatsApp" },
+        { "k": "Открыт", "v": "Декабрь 2022 года" },
+        { "k": "На полках", "v": "Больше 100 сортов чая и 150 предметов посуды" }
+      ],
+      "body": [
+        { "h": "Магазин с чайной комнатой", "p": ["Магазин пишет, что открылся в декабре 2022 года как первая офлайн-точка бренда Tea Gallery и что его создала команда, работающая с чаем больше 13 лет. Здесь можно купить чай и посуду, получить совет, что выбрать, и выпить чаю на месте. Магазин также устраивает чайные станции, китайские чайные церемонии и дегустации для частных праздников и корпоративов."] },
+        { "h": "Что на полках", "ul": ["Чай: зелёный, белый, жёлтый, улун, красный (в западной классификации чёрный), хэй ча, шэн и шу пуэр; всего больше 100 сортов, по подсчёту магазина.", "Улуны из Аньси, Уишаня, Гуандуна, гор Юньнани и с Тайваня, а также GABA-улун.", "Посуда: гайвани, чайники, в том числе из исинской глины, пиалы, чахаи, чайные подносы, термосы и дорожные наборы; больше 150 предметов из стекла, фарфора и керамики Цзяньшуй."] },
+        { "h": "Гунфу-ча в двух словах", "p": ["Большая часть посуды здесь — для гунфу-ча, китайского способа заваривать чай с мастерством. Берут маленький чайник или гайвань, чашку с крышкой, и много листа на мало воды. Один и тот же лист заваривают много раз короткими проливами — секунды, а не минуты, — чай сливают в маленький чахай, а из него разливают по крошечным пиалам."] },
+        { "h": "Перед визитом", "p": ["Часы работы выше взяты с сайта магазина, проверены в декабре 2026 года. Они могут меняться, так что перед отдельной поездкой позвоните или напишите в WhatsApp; так же записываются на дегустацию или мероприятие. Меню и цен чайной комнаты магазин в интернете не публикует; чай и посуду можно заказать и на его сайте."] },
+        { "h": "Вдоль набережной", "ul": ["Молос, приморский парк с променадом, газонами и скульптурами, — меньше чем в километре к западу; дальше по нему можно дойти до старого города и Лимасольского замка.", "Akti Olympion, главный городской пляж, — меньше чем в километре к востоку."] }
+      ],
+      "faq": [
+        { "q": "Можно ли в Tea Gallery посидеть и выпить чаю?", "a": "Да. Это не только магазин, но и чайная комната, и там помогут выбрать чай. Для дегустации компанией лучше позвонить заранее." },
+        { "q": "Когда открыт Tea Gallery?", "a": "С понедельника по пятницу 11:00–19:00, в субботу 10:00–14:00, в воскресенье закрыт. Такие часы указаны на сайте магазина в декабре 2026 года." },
+        { "q": "Продают ли в Tea Gallery чайники и гайвани?", "a": "Да: гайвани, чайники из исинской глины и другие, пиалы, чахаи, чайные подносы и дорожные наборы." }
+      ]
+    },
+    "he": {
+      "seoTitle": "Tea Gallery בלימסול: חנות ובית תה לתה סיני",
+      "desc": "Tea Gallery ברחוב 28 October בלימסול: חנות ובית תה לתה סיני וטייוואני ולכלי תה. כתובת, שעות פתיחה ומה יש על המדפים.",
+      "lead": "Tea Gallery היא חנות ובית תה לתה סיני וטייוואני ברחוב 28 October, רחוב החוף של מרכז לימסול. מלבד תה בתפזורת, נמכרים בה קומקומים, גאיוואנים וכל מה שצריך כדי להכין תה בדרך הסינית. הצוות עוזר לבחור תה, בכל רמת ידע.",
+      "facts": [
+        { "k": "מה זה", "v": "חנות תה ובית תה" },
+        { "k": "כתובת", "v": "28 October Street 277, Block 3, 3035 לימסול" },
+        { "k": "שעות", "v": "ב׳–ו׳ 11:00–19:00, שבת 10:00–14:00, ראשון סגור" },
+        { "k": "טלפון", "v": "+357 97 514383, גם בוואטסאפ" },
+        { "k": "נפתחה", "v": "דצמבר 2022" },
+        { "k": "על המדפים", "v": "יותר מ־100 סוגי תה ו־150 כלי תה" }
+      ],
+      "body": [
+        { "h": "חנות עם בית תה", "p": ["לפי החנות, היא נפתחה בדצמבר 2022 כחנות הפיזית הראשונה של המותג Tea Gallery, וצוות שעובד עם תה יותר מ־13 שנה הקים אותה. אפשר לקנות כאן תה וכלי תה, לקבל עצה מה לבחור ולשבת לשתות תה במקום. החנות מפעילה גם עמדות תה, טקסי תה סיניים וטעימות לאירועים פרטיים ולאירועי חברות."] },
+        { "h": "על המדפים", "ul": ["תה: ירוק, לבן, צהוב, אולונג, שחור, היי צ׳ה, ופו־אר צעיר ומיושן; יותר מ־100 בסך הכול, לפי החנות.", "אולונג מאנשי, מווישאן, מגואנגדונג, מהרי יונאן ומטייוואן, וגם אולונג GABA.", "כלי תה: גאיוואנים, קומקומים, ביניהם מחימר ישינג, כוסות, קנקני הגשה (צ׳הַאי), מגשי תה, תרמוסים וערכות לדרכים; יותר מ־150 פריטים מזכוכית, מפורצלן ומקרמיקת ג׳יאנשווי."] },
+        { "h": "תה גונגפו בקצרה", "p": ["חלק גדול מכלי התה כאן נועד לגונגפו צ׳ה, הדרך הסינית להכין תה במיומנות. משתמשים בקומקום קטן או בגאיוואן, כוס עם מכסה, עם הרבה עלים במעט מים. את אותם עלים חולטים פעמים רבות בחליטות קצרות, של שניות ולא של דקות, והתה נמזג לקנקן הגשה קטן ומשם לכוסות זעירות."] },
+        { "h": "לפני שיוצאים", "p": ["השעות למעלה לקוחות מאתר החנות, כפי שבדקנו בדצמבר 2026. השעות יכולות להשתנות, ולכן כדאי להתקשר או לשלוח הודעת וואטסאפ לפני נסיעה מיוחדת, וגם כדי לקבוע טעימה או אירוע. החנות לא מפרסמת ברשת תפריט או מחירים לבית התה; אפשר להזמין תה וכלי תה גם דרך האתר שלה."] },
+        { "h": "לאורך הטיילת", "ul": ["מולוס, פארק החוף עם הטיילת, המדשאות והפסלים, נמצא פחות מקילומטר מערבה וממשיך אל העיר העתיקה ומבצר לימסול.", "Akti Olympion, חוף העיר המרכזי, נמצא פחות מקילומטר מזרחה."] }
+      ],
+      "faq": [
+        { "q": "אפשר לשבת ולשתות תה ב־Tea Gallery?", "a": "כן. זה בית תה וגם חנות, והצוות עוזר לבחור תה. לטעימה בקבוצה כדאי להתקשר מראש." },
+        { "q": "מתי Tea Gallery פתוחה?", "a": "שני עד שישי 11:00–19:00 ושבת 10:00–14:00; ביום ראשון סגור. אלה השעות באתר החנות בדצמבר 2026." },
+        { "q": "האם Tea Gallery מוכרת קומקומים וגאיוואנים?", "a": "כן: גאיוואנים, קומקומים מחימר ישינג ואחרים, כוסות, קנקני הגשה, מגשי תה וערכות לדרכים." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Tea Gallery Limassol: sklep i herbaciarnia z chińską herbatą",
+      "desc": "Tea Gallery przy ulicy 28 Października w Limassolu: sklep i herbaciarnia z herbatą chińską i tajwańską oraz naczyniami. Adres, godziny i asortyment.",
+      "lead": "Tea Gallery to sklep i herbaciarnia z herbatą chińską i tajwańską przy ulicy 28 Października, nadmorskiej ulicy centrum Limassolu. Oprócz herbaty sypanej są tu czajniczki, gaiwany i wszystko, czego trzeba, by parzyć herbatę po chińsku. Obsługa pomaga wybrać herbatę bez względu na to, ile już o niej wiesz.",
+      "facts": [
+        { "k": "Co to jest", "v": "Sklep z herbatą i herbaciarnia" },
+        { "k": "Adres", "v": "ul. 28 Października 277, Block 3, 3035 Limassol" },
+        { "k": "Godziny", "v": "Pn–pt 11:00–19:00, sob. 10:00–14:00, nd. nieczynne" },
+        { "k": "Telefon", "v": "+357 97 514383, także WhatsApp" },
+        { "k": "Otwarcie", "v": "Grudzień 2022" },
+        { "k": "Na półkach", "v": "Ponad 100 herbat i 150 naczyń do herbaty" }
+      ],
+      "body": [
+        { "h": "Sklep z herbaciarnią", "p": ["Sklep podaje, że otworzył się w grudniu 2022 roku jako pierwszy stacjonarny punkt marki Tea Gallery, założony przez zespół pracujący z herbatą od ponad 13 lat. Można tu kupić herbatę i naczynia, dostać radę, co wybrać, i usiąść przy herbacie na miejscu. Sklep prowadzi też stanowiska herbaciane, chińskie ceremonie parzenia herbaty i degustacje na prywatne przyjęcia i imprezy firmowe."] },
+        { "h": "Co jest na półkach", "ul": ["Herbaty: zielona, biała, żółta, oolong, czarna, hei cha oraz pu-erh surowy i dojrzewający; w sumie ponad 100, według sklepu.", "Oolongi z Anxi, Wuyishan, Guangdongu, gór Junnanu i Tajwanu, a także oolong GABA.", "Naczynia: gaiwany, czajniczki, w tym z gliny z Yixing, czarki, dzbanuszki (chahai), tace do herbaty, termosy i zestawy podróżne; ponad 150 sztuk ze szkła, porcelany i ceramiki Jianshui."] },
+        { "h": "Gongfu w skrócie", "p": ["Duża część naczyń jest tu przeznaczona do gongfu cha, chińskiego sposobu parzenia herbaty z wprawą. Używa się małego czajniczka albo gaiwanu, czarki z pokrywką, i dużo liści na mało wody. Te same liście parzy się wiele razy w krótkich naparach liczonych w sekundach, a nie w minutach, a herbatę przelewa się do małego dzbanuszka, a potem do maleńkich czarek."] },
+        { "h": "Zanim pojedziesz", "p": ["Godziny podane wyżej pochodzą ze strony sklepu i zostały sprawdzone w grudniu 2026 roku. Mogą się zmienić, więc przed specjalnym przyjazdem zadzwoń albo napisz na WhatsAppie; tak samo umawia się degustację lub wydarzenie. Sklep nie publikuje w sieci karty ani cen herbaciarni; herbatę i naczynia można też zamówić przez jego stronę."] },
+        { "h": "Wzdłuż nabrzeża", "ul": ["Molos, nadmorski park z promenadą, trawnikami i rzeźbami, zaczyna się niecały kilometr na zachód i prowadzi dalej do starego miasta i zamku w Limassolu.", "Akti Olympion, główna miejska plaża, jest niecały kilometr na wschód."] }
+      ],
+      "faq": [
+        { "q": "Czy w Tea Gallery można usiąść i napić się herbaty?", "a": "Tak. To nie tylko sklep, ale i herbaciarnia, a obsługa pomaga wybrać herbatę. Na degustację w grupie lepiej zadzwonić wcześniej." },
+        { "q": "W jakich godzinach jest otwarte Tea Gallery?", "a": "Od poniedziałku do piątku 11:00–19:00 i w sobotę 10:00–14:00; w niedzielę nieczynne. Takie godziny podawała strona sklepu w grudniu 2026 roku." },
+        { "q": "Czy Tea Gallery sprzedaje czajniczki i gaiwany?", "a": "Tak: gaiwany, czajniczki z gliny z Yixing i inne, czarki, dzbanuszki, tace do herbaty i zestawy podróżne." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Tea Gallery Limassol: chinesischer Tee, Laden und Teestube",
+      "desc": "Tea Gallery in der 28 October Street in Limassol: Laden und Teestube für chinesischen und taiwanischen Tee und Teegeschirr. Adresse, Zeiten und Sortiment.",
+      "lead": "Tea Gallery ist ein Laden mit Teestube für chinesischen und taiwanischen Tee in der 28 October Street, der Uferstraße im Zentrum von Limassol. Neben losem Tee gibt es Teekannen, Gaiwans und alles, was man braucht, um Tee auf chinesische Art zuzubereiten. Das Team hilft bei der Auswahl, ganz gleich, wie viel man schon über Tee weiß.",
+      "facts": [
+        { "k": "Was", "v": "Teeladen und Teestube" },
+        { "k": "Adresse", "v": "28 October Street 277, Block 3, 3035 Limassol" },
+        { "k": "Öffnungszeiten", "v": "Mo–Fr 11–19 Uhr, Sa 10–14 Uhr, So geschlossen" },
+        { "k": "Telefon", "v": "+357 97 514383, auch WhatsApp" },
+        { "k": "Eröffnet", "v": "Dezember 2022" },
+        { "k": "Im Regal", "v": "Über 100 Tees und 150 Teile Teegeschirr" }
+      ],
+      "body": [
+        { "h": "Ein Laden mit Teestube", "p": ["Nach eigenen Angaben eröffnete der Laden im Dezember 2022 als erstes Ladengeschäft der Marke Tea Gallery, gegründet von einem Team, das seit über 13 Jahren mit Tee arbeitet. Man kann hier Tee und Teegeschirr kaufen, sich beraten lassen und vor Ort eine Kanne Tee trinken. Der Laden bietet außerdem Teestationen, chinesische Teezeremonien und Verkostungen für private Feiern und Firmenveranstaltungen an."] },
+        { "h": "Was im Regal steht", "ul": ["Tee: grün, weiß, gelb, Oolong, schwarz, Hei Cha sowie roher und gereifter Pu-Erh; nach Angaben des Ladens über 100 Sorten.", "Oolongs aus Anxi, Wuyishan, Guangdong, den Bergen von Yunnan und aus Taiwan sowie GABA-Oolong.", "Teegeschirr: Gaiwans, Teekannen, darunter aus Yixing-Ton, Schalen, Kännchen (Chahai), Teetabletts, Thermoskannen und Reisesets; über 150 Teile aus Glas, Porzellan und Jianshui-Keramik."] },
+        { "h": "Gongfu-Tee in Kürze", "p": ["Vieles vom Teegeschirr hier ist für Gongfu Cha gedacht, die chinesische Art, Tee mit Können zuzubereiten. Man nimmt eine kleine Kanne oder einen Gaiwan, eine Tasse mit Deckel, und viel Blatt auf wenig Wasser. Dieselben Blätter werden viele Male kurz aufgegossen, Sekunden statt Minuten, und der Tee kommt erst in ein kleines Kännchen und dann in winzige Schalen."] },
+        { "h": "Vor dem Besuch", "p": ["Die Zeiten oben stammen von der Website des Ladens, geprüft im Dezember 2026. Sie können sich ändern, also vor einem eigens geplanten Besuch anrufen oder per WhatsApp schreiben; so bucht man auch eine Verkostung oder eine Veranstaltung. Eine Karte oder Preise für die Teestube veröffentlicht der Laden nicht; Tee und Teegeschirr lassen sich auch über seine Website bestellen."] },
+        { "h": "An der Uferpromenade", "ul": ["Molos, der Uferpark mit Promenade, Rasenflächen und Skulpturen, liegt weniger als einen Kilometer westlich und führt weiter zur Altstadt und zur Burg von Limassol.", "Akti Olympion, der wichtigste Stadtstrand, liegt weniger als einen Kilometer östlich."] }
+      ],
+      "faq": [
+        { "q": "Kann man bei Tea Gallery sitzen und Tee trinken?", "a": "Ja. Es ist eine Teestube und ein Laden, und das Team hilft bei der Auswahl. Für eine Verkostung in der Gruppe vorher anrufen." },
+        { "q": "Wann hat Tea Gallery geöffnet?", "a": "Montag bis Freitag 11–19 Uhr und Samstag 10–14 Uhr; sonntags geschlossen. So stehen die Zeiten im Dezember 2026 auf der Website des Ladens." },
+        { "q": "Verkauft Tea Gallery Teekannen und Gaiwans?", "a": "Ja: Gaiwans, Teekannen aus Yixing-Ton und andere, Schalen, Kännchen, Teetabletts und Reisesets." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Tea Gallery Limassol: tebutik och tesalong för kinesiskt te",
+      "desc": "Tea Gallery på 28 October Street i Limassol: butik och tesalong för kinesiskt och taiwanesiskt te och teredskap. Adress, öppettider och vad som finns.",
+      "lead": "Tea Gallery är en butik och tesalong för kinesiskt och taiwanesiskt te på 28 October Street, strandgatan i centrala Limassol. Förutom löste säljer den tekannor, gaiwaner och allt annat som behövs för att brygga te på kinesiskt vis. Personalen hjälper till att välja te, oavsett hur mycket du redan kan om te.",
+      "facts": [
+        { "k": "Vad", "v": "Tebutik och tesalong" },
+        { "k": "Adress", "v": "28 October Street 277, Block 3, 3035 Limassol" },
+        { "k": "Öppettider", "v": "Mån–fre 11.00–19.00, lör 10.00–14.00, sön stängt" },
+        { "k": "Telefon", "v": "+357 97 514383, även på WhatsApp" },
+        { "k": "Öppnade", "v": "December 2022" },
+        { "k": "På hyllorna", "v": "Över 100 teer och 150 teredskap" }
+      ],
+      "body": [
+        { "h": "En butik med tesalong", "p": ["Enligt butiken öppnade den i december 2022 som Tea Gallery-märkets första fysiska butik, startad av ett team som har arbetat med te i mer än 13 år. Här kan du köpa te och teredskap, få råd om vad du ska välja och slå dig ner och dricka te på plats. Butiken ordnar också testationer, kinesiska teceremonier och provningar för privata fester och företagsevenemang."] },
+        { "h": "Vad som finns på hyllorna", "ul": ["Te: grönt, vitt, gult, oolong, svart, hei cha samt rå och mogen pu-erh; mer än 100 sorter totalt, enligt butiken.", "Oolong från Anxi, Wuyishan, Guangdong, bergen i Yunnan och Taiwan, och GABA-oolong.", "Teredskap: gaiwaner, tekannor, bland annat av Yixing-lera, koppar, kannor (chahai), tebrickor, termosar och resesatser; över 150 föremål i glas, porslin och Jianshui-keramik."] },
+        { "h": "Gongfute i korthet", "p": ["Mycket av teredskapen här är gjord för gongfu cha, det kinesiska sättet att brygga te med skicklighet. Man använder en liten tekanna eller en gaiwan, en kopp med lock, och mycket blad i lite vatten. Samma blad bryggs många gånger i korta dragningar på sekunder i stället för minuter, och teet hälls i en liten kanna och sedan i pyttesmå koppar."] },
+        { "h": "Innan du åker", "p": ["Öppettiderna ovan kommer från butikens egen webbplats och kontrollerades i december 2026. De kan ändras, så ring eller skicka ett WhatsApp-meddelande före en särskild resa, och för att boka en provning eller ett evenemang. Butiken publicerar ingen meny eller priser för tesalongen på nätet; te och teredskap kan också beställas via webbplatsen."] },
+        { "h": "Längs strandpromenaden", "ul": ["Molos, strandparken med promenad, gräsmattor och skulpturer, ligger mindre än en kilometer västerut och leder vidare till gamla stan och Limassols borg.", "Akti Olympion, stadens huvudstrand, ligger mindre än en kilometer österut."] }
+      ],
+      "faq": [
+        { "q": "Kan man sitta ner och dricka te på Tea Gallery?", "a": "Ja. Det är en tesalong och en butik, och personalen hjälper till att välja te. För en provning i grupp, ring i förväg." },
+        { "q": "När har Tea Gallery öppet?", "a": "Måndag till fredag 11.00–19.00 och lördag 10.00–14.00; stängt på söndagar. Så står det på butikens webbplats i december 2026." },
+        { "q": "Säljer Tea Gallery tekannor och gaiwaner?", "a": "Ja: gaiwaner, tekannor av Yixing-lera och andra, koppar, kannor, tebrickor och resesatser." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Tea Gallery Limassol: magazin și ceainărie de ceai chinezesc",
+      "desc": "Tea Gallery pe strada 28 Octombrie din Limassol: magazin și ceainărie pentru ceai chinezesc și taiwanez și ustensile. Adresă, program și ce găsești.",
+      "lead": "Tea Gallery e un magazin și o ceainărie de ceai chinezesc și taiwanez pe strada 28 Octombrie, strada de pe malul mării din centrul Limassolului. Pe lângă ceai vrac, vinde ceainice, gaiwan-uri și tot ce trebuie ca să faci ceai în stil chinezesc. Personalul te ajută să alegi, oricât ai ști deja despre ceai.",
+      "facts": [
+        { "k": "Ce este", "v": "Magazin de ceai și ceainărie" },
+        { "k": "Adresa", "v": "Strada 28 Octombrie 277, Block 3, 3035 Limassol" },
+        { "k": "Program", "v": "Lun–vin 11:00–19:00, sâm 10:00–14:00, dum închis" },
+        { "k": "Telefon", "v": "+357 97 514383, și pe WhatsApp" },
+        { "k": "Deschis", "v": "Decembrie 2022" },
+        { "k": "Pe rafturi", "v": "Peste 100 de ceaiuri și 150 de ustensile" }
+      ],
+      "body": [
+        { "h": "Un magazin cu ceainărie", "p": ["Magazinul spune că s-a deschis în decembrie 2022, ca primul magazin fizic al mărcii Tea Gallery, fondat de o echipă care lucra cu ceaiul de peste 13 ani. Poți cumpăra ceai și ustensile, poți cere un sfat despre ce să alegi și poți sta să bei ceai pe loc. Magazinul organizează și standuri de ceai, ceremonii chinezești ale ceaiului și degustări pentru petreceri private și evenimente de firmă."] },
+        { "h": "Ce găsești pe rafturi", "ul": ["Ceaiuri: verde, alb, galben, oolong, negru, hei cha și pu-erh crud și maturat; peste 100 în total, după socoteala magazinului.", "Oolong din Anxi, Wuyishan, Guangdong, munții din Yunnan și Taiwan, plus oolong GABA.", "Ustensile: gaiwan-uri, ceainice, printre ele din lut de Yixing, cești, căni de servit (chahai), tăvi de ceai, termosuri și seturi de călătorie; peste 150 de piese din sticlă, porțelan și ceramică Jianshui."] },
+        { "h": "Ceaiul gongfu pe scurt", "p": ["Multe dintre ustensilele de aici sunt făcute pentru gongfu cha, felul chinezesc de a prepara ceaiul cu măiestrie. Se folosește un ceainic mic sau un gaiwan, o ceașcă cu capac, cu multe frunze la puțină apă. Aceleași frunze se infuzează de multe ori, scurt, câteva secunde, nu minute, iar ceaiul trece într-o cană mică de servit și apoi în ceșcuțe."] },
+        { "h": "Înainte să mergi", "p": ["Programul de mai sus e de pe site-ul magazinului, verificat în decembrie 2026. Se poate schimba, așa că sună sau scrie pe WhatsApp înainte de un drum special, și ca să rezervi o degustare sau un eveniment. Magazinul nu publică online un meniu sau prețuri pentru ceainărie; ceaiul și ustensilele se pot comanda și de pe site-ul lui."] },
+        { "h": "De-a lungul falezei", "ul": ["Molos, parcul de pe malul mării cu promenadă, peluze și sculpturi, e la mai puțin de un kilometru spre vest și duce mai departe spre orașul vechi și Castelul din Limassol.", "Akti Olympion, principala plajă a orașului, e la mai puțin de un kilometru spre est."] }
+      ],
+      "faq": [
+        { "q": "Se poate sta și bea ceai la Tea Gallery?", "a": "Da. E ceainărie și magazin, iar personalul ajută la alegere. Pentru o degustare în grup, sună dinainte." },
+        { "q": "Când e deschis Tea Gallery?", "a": "De luni până vineri 11:00–19:00 și sâmbăta 10:00–14:00; duminica e închis. Acesta e programul de pe site-ul magazinului în decembrie 2026." },
+        { "q": "Vinde Tea Gallery ceainice și gaiwan-uri?", "a": "Da: gaiwan-uri, ceainice din lut de Yixing și altele, cești, căni de servit, tăvi de ceai și seturi de călătorie." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Tea Gallery à Limassol : boutique et salon de thé chinois",
+      "desc": "Tea Gallery, rue du 28-Octobre à Limassol : boutique et salon de thé pour le thé chinois et taïwanais et les ustensiles. Adresse, horaires et rayons.",
+      "lead": "Tea Gallery est une boutique et un salon de thé pour le thé chinois et taïwanais, rue du 28-Octobre, la rue du front de mer du centre de Limassol. En plus du thé en vrac, on y trouve des théières, des gaiwans et tout ce qu'il faut pour préparer le thé à la chinoise. L'équipe aide à choisir, quel que soit votre niveau de connaissance du thé.",
+      "facts": [
+        { "k": "Quoi", "v": "Boutique de thé et salon de thé" },
+        { "k": "Adresse", "v": "277, rue du 28-Octobre, Block 3, 3035 Limassol" },
+        { "k": "Horaires", "v": "Lun–ven 11h–19h, sam 10h–14h, dim fermé" },
+        { "k": "Téléphone", "v": "+357 97 514383, aussi sur WhatsApp" },
+        { "k": "Ouverture", "v": "Décembre 2022" },
+        { "k": "En rayon", "v": "Plus de 100 thés et 150 ustensiles" }
+      ],
+      "body": [
+        { "h": "Une boutique avec salon de thé", "p": ["Selon la boutique, elle a ouvert en décembre 2022 comme premier magasin physique de la marque Tea Gallery, créé par une équipe qui travaillait le thé depuis plus de 13 ans. On peut y acheter du thé et des ustensiles, demander conseil et s'asseoir pour boire une théière sur place. La boutique propose aussi des stands de thé, des cérémonies du thé chinoises et des dégustations pour des fêtes privées et des événements d'entreprise."] },
+        { "h": "Ce qu'on trouve en rayon", "ul": ["Thés : vert, blanc, jaune, oolong, noir, hei cha, et pu-erh cru et mûr ; plus de 100 au total, selon la boutique.", "Des oolongs d'Anxi, du Wuyishan, du Guangdong, des montagnes du Yunnan et de Taïwan, et un oolong GABA.", "Ustensiles : gaiwans, théières dont certaines en terre de Yixing, tasses, pichets (chahai), plateaux à thé, thermos et sets de voyage ; plus de 150 pièces en verre, en porcelaine et en céramique de Jianshui."] },
+        { "h": "Le thé gongfu en bref", "p": ["Une grande partie des ustensiles sert au gongfu cha, la manière chinoise de préparer le thé avec art. On utilise une petite théière ou un gaiwan, une tasse à couvercle, avec beaucoup de feuilles pour peu d'eau. Les mêmes feuilles sont infusées de nombreuses fois, brièvement, quelques secondes plutôt que des minutes, et le thé passe dans un petit pichet puis dans de minuscules tasses."] },
+        { "h": "Avant d'y aller", "p": ["Les horaires ci-dessus viennent du site de la boutique, vérifiés en décembre 2026. Ils peuvent changer : appelez ou envoyez un message WhatsApp avant un déplacement exprès, et pour réserver une dégustation ou un événement. La boutique ne publie ni carte ni prix pour le salon de thé ; le thé et les ustensiles se commandent aussi sur son site."] },
+        { "h": "Le long du front de mer", "ul": ["Molos, le parc du bord de mer avec sa promenade, ses pelouses et ses sculptures, est à moins d'un kilomètre à l'ouest et mène à la vieille ville et au château de Limassol.", "Akti Olympion, la principale plage de la ville, est à moins d'un kilomètre à l'est."] }
+      ],
+      "faq": [
+        { "q": "Peut-on s'asseoir et boire du thé chez Tea Gallery ?", "a": "Oui. C'est un salon de thé autant qu'une boutique, et l'équipe aide à choisir. Pour une dégustation en groupe, appelez avant." },
+        { "q": "Quand Tea Gallery est-il ouvert ?", "a": "Du lundi au vendredi de 11h à 19h et le samedi de 10h à 14h ; fermé le dimanche. Ce sont les horaires du site de la boutique en décembre 2026." },
+        { "q": "Tea Gallery vend-il des théières et des gaiwans ?", "a": "Oui : des gaiwans, des théières en terre de Yixing et d'autres, des tasses, des pichets, des plateaux à thé et des sets de voyage." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Tea Gallery, Limassol: kínai teabolt és teázó",
+      "desc": "Tea Gallery a limassoli 28 October utcában: bolt és teázó kínai és tajvani teákkal és teázóeszközökkel. Cím, nyitvatartás és kínálat.",
+      "lead": "A Tea Gallery kínai és tajvani teákra szakosodott bolt és teázó a 28 October utcában, Limassol belvárosának tengerparti útján. A szálas tea mellett teáskannákat, gaiwanokat és mindent árul, ami a kínai módon készített teához kell. A személyzet segít választani, bármennyit tud is már a teáról.",
+      "facts": [
+        { "k": "Mi ez", "v": "Teabolt és teázó" },
+        { "k": "Cím", "v": "28 October utca 277., Block 3, 3035 Limassol" },
+        { "k": "Nyitvatartás", "v": "H–P 11:00–19:00, Szo 10:00–14:00, V zárva" },
+        { "k": "Telefon", "v": "+357 97 514383, WhatsAppon is" },
+        { "k": "Nyitás", "v": "2022 decembere" },
+        { "k": "A polcokon", "v": "Több mint 100 tea és 150 teázóeszköz" }
+      ],
+      "body": [
+        { "h": "Bolt teázóval", "p": ["A bolt szerint 2022 decemberében nyílt meg a Tea Gallery márka első fizikai üzleteként, egy olyan csapat alapításában, amely több mint 13 éve foglalkozik teával. Itt teát és eszközöket lehet venni, tanácsot kérni a választáshoz, és helyben le lehet ülni egy kanna teára. A bolt teapultokat, kínai teaszertartásokat és kóstolókat is tart magánrendezvényekre és céges eseményekre."] },
+        { "h": "Mi van a polcokon", "ul": ["Teák: zöld, fehér, sárga, oolong, fekete, hei cha, valamint nyers és érlelt pu-erh; a bolt szerint összesen több mint 100.", "Oolongok Anxiből, Wuyishanból, Kuangtungból, Jünnan hegyeiből és Tajvanról, valamint GABA oolong.", "Eszközök: gaiwanok, teáskannák, köztük yixingi agyagból, csészék, kiöntők (chahai), teatálcák, termoszok és úti készletek; több mint 150 darab üvegből, porcelánból és jianshui kerámiából."] },
+        { "h": "A gongfu tea röviden", "p": ["Az itteni eszközök nagy része a gongfu cha-hoz készül, ez a tea ügyes, kínai módon való elkészítése. Kis teáskannát vagy gaiwant, azaz fedeles csészét használnak, kevés vízhez sok levéllel. Ugyanazt a levelet sokszor forrázzák fel rövid, másodperces és nem perces áztatással, a teát pedig egy kis kiöntőbe, onnan apró csészékbe töltik."] },
+        { "h": "Indulás előtt", "p": ["A fenti nyitvatartás a bolt saját honlapjáról való, 2026 decemberében ellenőrizve. Változhat, ezért egy külön ide szervezett út előtt érdemes telefonálni vagy WhatsAppon írni; így lehet kóstolót vagy rendezvényt is foglalni. A bolt nem tesz közzé étlapot vagy árakat a teázóhoz; teát és eszközöket a honlapján is lehet rendelni."] },
+        { "h": "A tengerparti sétány mentén", "ul": ["A Molos, a sétánnyal, gyepekkel és szobrokkal teli tengerparti park, kevesebb mint egy kilométerre nyugatra van, és továbbvezet az óvárosba és a limassoli várhoz.", "Az Akti Olympion, a város fő strandja, kevesebb mint egy kilométerre keletre van."] }
+      ],
+      "faq": [
+        { "q": "Le lehet ülni a Tea Galleryben teázni?", "a": "Igen. Teázó és bolt egyben, és a személyzet segít választani. Csoportos kóstolóhoz érdemes előre telefonálni." },
+        { "q": "Mikor van nyitva a Tea Gallery?", "a": "Hétfőtől péntekig 11:00–19:00, szombaton 10:00–14:00; vasárnap zárva. Ez a nyitvatartás áll a bolt honlapján 2026 decemberében." },
+        { "q": "Árul a Tea Gallery teáskannákat és gaiwanokat?", "a": "Igen: gaiwanokat, yixingi agyagból és másból készült teáskannákat, csészéket, kiöntőket, teatálcákat és úti készleteket." }
+      ]
+    }
+  }
+}
