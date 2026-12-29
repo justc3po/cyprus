@@ -1,0 +1,273 @@
+{
+  "id": "vasa-koilaniou",
+  "tone": "terra",
+  "more": [
+    { "kind": "winery", "path": "limassol/argyrides-winery" },
+    { "kind": "food", "path": "troodos/pyrkos-tavern" },
+    { "kind": "place", "path": "omodos" },
+    { "kind": "place", "path": "tzelefos-bridge" }
+  ],
+  "sources": [
+    { "kind": "official", "name": "Visit Cyprus: Vasa Koilaniou village", "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/vasa-koilaniou-village-2/" },
+    { "kind": "official", "name": "Cyprus Deputy Ministry of Tourism: proposed itineraries (PDF), Vasa nature trail and Tzelefos bridge", "url": "https://www.visitcyprus.com/wp-content/uploads/files/cruises/CYPRUS_ITINERARIES.pdf" },
+    { "kind": "official", "name": "Ministry of Education (sch.cy): the Museum of Education in Vasa, in Greek", "url": "https://sch.cy/mc/35/periechomeno_programmatos_vasas.pdf" },
+    { "kind": "guide", "name": "Wikipedia: Vasa Koilaniou", "url": "https://en.wikipedia.org/wiki/Vasa_Koilaniou" },
+    { "kind": "guide", "name": "Cyprus Alive: Vasa Koilaniou (history, churches, museums)", "url": "https://cyprusalive.com/village/limassol-vasa-koilaniou" },
+    { "kind": "guide", "name": "CITY (Sigmalive): a trip to Vasa Koilaniou, museums and nature trail (in Greek)", "url": "https://city.sigmalive.com/article/2016/3/12/i-city-proteinei-ekdromi-sti-vasa-koilanioy/", "date": "2016-03-12" },
+    { "kind": "site", "name": "Argyrides Winery: tastings by reservation", "url": "https://argyrideswinery.com/", "date": "2026-12" },
+    { "kind": "site", "name": "Pyrkos Tavern: open every day except Monday", "url": "https://pyrkostavern.com/", "date": "2026-12" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Vasa Koilaniou: wine village, museums and a nature trail",
+      "desc": "Vasa Koilaniou, a quiet wine village 4 km south of Omodos: limestone lanes, old wine presses, four small museums, a 4 km nature trail and a grape festival.",
+      "lead": "Vasa is a small wine village in the Limassol hills, 4 km south of Omodos and much quieter. Its lanes of limestone houses still hide old wine presses and stills for zivania. Come for a slow walk, the village museums and a short nature trail.",
+      "facts": [
+        { "k": "Height", "v": "About 750 m" },
+        { "k": "From Limassol", "v": "35 km, about 45 minutes" },
+        { "k": "From Omodos", "v": "4 km to the south" },
+        { "k": "Entry", "v": "Free to walk around" },
+        { "k": "Nature trail", "v": "About 4 km, 1.5 hours" },
+        { "k": "Grape festival", "v": "Mid-September" }
+      ],
+      "body": [
+        { "h": "Wine and limestone", "p": ["Vasa lies in a small valley among vineyards and has been known for its wine since ancient times. The name comes from an ancient Greek word for a wooded valley; another theory links the village to settlers from Arcadia and points to a sanctuary of Apollo here. The houses are built of local limestone along paved lanes, and many still keep their old wine presses. The village also distilled zivania, the strong grape spirit of Cyprus. Cyprus Alive dates the main church, the Annunciation, to 1896–1900."] },
+        { "h": "Four small museums", "p": ["For a village of its size, Vasa has a lot to show: a Museum of Zivania, a church museum with old icons, a museum of folk tradition with farm and household tools, and the Museum of Education. The last fills the old boys' school with the story of the village and of village schools under Ottoman and British rule, and ends in an old classroom with wooden desks and a blackboard. We found no published opening hours, so ask in the village before you count on a visit."] },
+        { "h": "The nature trail", "p": ["A short nature trail starts and ends at the chapel of St George, which Cyprus Alive dates to the 14th century. The Deputy Ministry of Tourism gives about 4 km and 1.5 hours; CITY magazine gives 3.9 km. The path runs through wild vegetation and along the river. The ministry also lists the Gerovrysi bridge near the village, and it advises walking nature trails from November to April, when it is cooler."] },
+        { "h": "Wine, lunch and the festival", "p": ["Argyrides Winery makes its wine in a listed family house in the village; tastings are by reservation only. Pyrkos Tavern, at the top of the village, has a balcony over the vineyards and is closed on Mondays. In mid-September Vasa holds a grape festival: villagers make sweets from grape juice and offer them to visitors, with wine tasting and folk music."] },
+        { "h": "Around Vasa", "ul": ["Omodos, 4 km to the north: the Holy Cross monastery and a medieval wine press.", "Arsos, the next wine village to the west.", "Tzelefos Bridge in the Paphos forest, about 20 minutes by car; the Deputy Ministry of Tourism suggests both on the same day."] }
+      ],
+      "faq": [
+        { "q": "How far is Vasa from Omodos?", "a": "4 km to the south, a few minutes by car." },
+        { "q": "Is there a walking trail in Vasa?", "a": "Yes, a nature trail of about 4 km and 1.5 hours that starts and ends at the chapel of St George. It is best from November to April." },
+        { "q": "When is the grape festival in Vasa?", "a": "In mid-September, at harvest time, with sweets made from grape juice, wine tasting and folk music." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Βάσα Κοιλανίου: κρασοχώρι, μουσεία και μονοπάτι",
+      "desc": "Η Βάσα Κοιλανίου, ήσυχο κρασοχώρι 4 χλμ. νότια του Ομόδους: ασβεστολιθικά σπίτια, παλιοί λινοί, τέσσερα μικρά μουσεία, μονοπάτι 4 χλμ. και γιορτή του σταφυλιού.",
+      "lead": "Η Βάσα είναι ένα μικρό κρασοχώρι στους λόφους της Λεμεσού, 4 χλμ. νότια του Ομόδους και πολύ πιο ήσυχο. Στα σοκάκια με τα ασβεστολιθικά σπίτια κρύβονται ακόμη παλιοί λινοί και καζάνια για τη ζιβανία. Ελάτε για μια αργή βόλτα, τα μουσεία του χωριού και ένα σύντομο μονοπάτι.",
+      "facts": [
+        { "k": "Υψόμετρο", "v": "Περίπου 750 μ." },
+        { "k": "Από τη Λεμεσό", "v": "35 χλμ., περίπου 45 λεπτά" },
+        { "k": "Από τον Όμοδο", "v": "4 χλμ. νότια" },
+        { "k": "Είσοδος", "v": "Η βόλτα στο χωριό είναι δωρεάν" },
+        { "k": "Μονοπάτι της φύσης", "v": "Περίπου 4 χλμ., 1,5 ώρα" },
+        { "k": "Γιορτή του σταφυλιού", "v": "Μέσα Σεπτεμβρίου" }
+      ],
+      "body": [
+        { "h": "Κρασί και ασβεστόλιθος", "p": ["Η Βάσα απλώνεται σε μια μικρή κοιλάδα ανάμεσα σε αμπέλια και είναι γνωστή για το κρασί της από τα αρχαία χρόνια. Το όνομα προέρχεται από μια αρχαία ελληνική λέξη για τη δασωμένη κοιλάδα· μια άλλη εκδοχή συνδέει το χωριό με αποίκους από την Αρκαδία και αναφέρει ιερό του Απόλλωνα εδώ. Τα σπίτια είναι από ντόπιο ασβεστόλιθο, σε πλακόστρωτα σοκάκια, και πολλά κρατούν ακόμη τους παλιούς λινούς τους. Το χωριό έβγαζε και ζιβανία, το δυνατό κυπριακό απόσταγμα από σταφύλια. Το Cyprus Alive χρονολογεί την κεντρική εκκλησία, του Ευαγγελισμού, στα 1896–1900."] },
+        { "h": "Τέσσερα μικρά μουσεία", "p": ["Για χωριό αυτού του μεγέθους, η Βάσα έχει πολλά να δείξει: Μουσείο Ζιβανίας, εκκλησιαστικό μουσείο με παλιές εικόνες, μουσείο λαϊκής παράδοσης με γεωργικά και οικιακά εργαλεία, και το Μουσείο Εκπαίδευσης. Το τελευταίο στεγάζεται στο παλιό αρρεναγωγείο και αφηγείται την ιστορία του χωριού και των σχολείων της υπαίθρου στην Τουρκοκρατία και την Αγγλοκρατία· τελειώνει σε μια παλιά τάξη με ξύλινα θρανία και μαυροπίνακα. Δεν βρήκαμε δημοσιευμένο ωράριο, οπότε ρωτήστε στο χωριό πριν υπολογίσετε σε επίσκεψη."] },
+        { "h": "Το μονοπάτι της φύσης", "p": ["Ένα σύντομο μονοπάτι μελέτης της φύσης ξεκινά και τελειώνει στο εκκλησάκι του Αγίου Γεωργίου, που το Cyprus Alive το χρονολογεί στον 14ο αιώνα. Το Υφυπουργείο Τουρισμού δίνει περίπου 4 χλμ. και 1,5 ώρα· το περιοδικό CITY δίνει 3,9 χλμ. Η διαδρομή περνά μέσα από άγρια βλάστηση και κατά μήκος του ποταμού. Το υφυπουργείο αναφέρει και το γεφύρι της Γεροβρύσης κοντά στο χωριό και συστήνει τα μονοπάτια της φύσης από τον Νοέμβριο ως τον Απρίλιο, όταν κάνει πιο δροσιά."] },
+        { "h": "Κρασί, φαγητό και η γιορτή", "p": ["Το Argyrides Winery φτιάχνει το κρασί του σε ένα διατηρητέο οικογενειακό σπίτι του χωριού· οι γευσιγνωσίες γίνονται μόνο με κράτηση. Η ταβέρνα Pyrkos, στο ψηλότερο σημείο του χωριού, έχει μπαλκόνι πάνω από τα αμπέλια και είναι κλειστή τις Δευτέρες. Στα μέσα Σεπτεμβρίου η Βάσα κάνει γιορτή του σταφυλιού: οι χωριανοί φτιάχνουν γλυκά από μούστο και κερνούν τους επισκέπτες, με γευσιγνωσία κρασιού και λαϊκή μουσική."] },
+        { "h": "Γύρω από τη Βάσα", "ul": ["Ο Όμοδος, 4 χλμ. βόρεια: η μονή του Τιμίου Σταυρού και ένας μεσαιωνικός λινός.", "Ο Άρσος, το επόμενο κρασοχώρι προς τα δυτικά.", "Το γεφύρι του Τζελέφου στο δάσος της Πάφου, περίπου 20 λεπτά με το αυτοκίνητο· το Υφυπουργείο Τουρισμού προτείνει και τα δύο την ίδια μέρα."] }
+      ],
+      "faq": [
+        { "q": "Πόσο απέχει η Βάσα από τον Όμοδο;", "a": "4 χλμ. νότια, λίγα λεπτά με το αυτοκίνητο." },
+        { "q": "Υπάρχει μονοπάτι για περπάτημα στη Βάσα;", "a": "Ναι, ένα μονοπάτι της φύσης περίπου 4 χλμ. και 1,5 ώρας, που ξεκινά και τελειώνει στο εκκλησάκι του Αγίου Γεωργίου. Είναι καλύτερο από τον Νοέμβριο ως τον Απρίλιο." },
+        { "q": "Πότε γίνεται η γιορτή του σταφυλιού στη Βάσα;", "a": "Στα μέσα Σεπτεμβρίου, την εποχή του τρύγου, με γλυκά από μούστο, γευσιγνωσία κρασιού και λαϊκή μουσική." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Васа-Килану: винная деревня, музеи и природная тропа",
+      "desc": "Васа-Килану, тихая винная деревня в 4 км к югу от Омодоса: известняковые дома, старые винные прессы, четыре маленьких музея, тропа 4 км и праздник винограда.",
+      "lead": "Васа — маленькая винная деревня в холмах Лимасола, в 4 км к югу от Омодоса и гораздо тише его. На улочках с известняковыми домами до сих пор прячутся старые винные прессы и перегонные кубы для зивании. Сюда едут неспешно погулять, зайти в деревенские музеи и пройти короткую тропу.",
+      "facts": [
+        { "k": "Высота", "v": "Около 750 м" },
+        { "k": "От Лимасола", "v": "35 км, около 45 минут" },
+        { "k": "От Омодоса", "v": "4 км к югу" },
+        { "k": "Вход", "v": "Гулять по деревне бесплатно" },
+        { "k": "Природная тропа", "v": "Около 4 км, 1,5 часа" },
+        { "k": "Праздник винограда", "v": "Середина сентября" }
+      ],
+      "body": [
+        { "h": "Вино и известняк", "p": ["Васа лежит в небольшой долине среди виноградников и славится вином с древних времён. Название происходит от древнегреческого слова, означающего лесистую долину; по другой версии, деревню основали переселенцы из Аркадии, и здесь было святилище Аполлона. Дома сложены из местного известняка вдоль мощёных улочек, и во многих до сих пор стоят старые винные прессы. Деревня гнала и зиванию — крепкий кипрский виноградный спирт. Главную церковь, Благовещения, Cyprus Alive датирует 1896–1900 годами."] },
+        { "h": "Четыре маленьких музея", "p": ["Для такой небольшой деревни в Васе много что посмотреть: музей зивании, церковный музей со старыми иконами, музей народных традиций с сельскими и домашними орудиями и Музей образования. Последний занимает старую школу для мальчиков и рассказывает историю деревни и сельских школ при османах и британцах, а заканчивается старым классом с деревянными партами и доской. Опубликованных часов работы мы не нашли, так что спросите в деревне, прежде чем рассчитывать на визит."] },
+        { "h": "Природная тропа", "p": ["Короткая природная тропа начинается и заканчивается у часовни Святого Георгия, которую Cyprus Alive датирует XIV веком. Министерство туризма указывает около 4 км и 1,5 часа, журнал CITY — 3,9 км. Тропа идёт через дикую растительность и вдоль реки. Министерство упоминает и мост Геровриси возле деревни и советует ходить по природным тропам с ноября по апрель, когда прохладнее."] },
+        { "h": "Вино, обед и праздник", "p": ["Argyrides Winery делает вино в старом семейном доме, который охраняется как памятник; дегустации только по записи. Таверна Pyrkos на самой высокой точке деревни, с балконом над виноградниками, закрыта по понедельникам. В середине сентября в Васе проходит праздник винограда: жители делают сладости из виноградного сока и угощают гостей, есть дегустация вина и народная музыка."] },
+        { "h": "Вокруг Васы", "ul": ["Омодос, 4 км к северу: монастырь Святого Креста и средневековый винный пресс.", "Арсос, соседняя винная деревня к западу.", "Мост Целефос в Пафосском лесу, около 20 минут на машине; Министерство туризма предлагает совместить их в один день."] }
+      ],
+      "faq": [
+        { "q": "Как далеко Васа от Омодоса?", "a": "В 4 км к югу, несколько минут на машине." },
+        { "q": "Есть ли в Васе пешеходная тропа?", "a": "Да, природная тропа около 4 км и 1,5 часа, которая начинается и заканчивается у часовни Святого Георгия. Лучше всего идти с ноября по апрель." },
+        { "q": "Когда в Васе праздник винограда?", "a": "В середине сентября, во время сбора урожая: сладости из виноградного сока, дегустация вина и народная музыка." }
+      ]
+    },
+    "he": {
+      "seoTitle": "ואסה קילאניו: כפר יין, מוזיאונים ושביל טבע",
+      "desc": "ואסה קילאניו, כפר יין שקט 4 ק״מ דרומית לאומודוס: בתי גיר, גתות ישנות, ארבעה מוזיאונים קטנים, שביל טבע של 4 ק״מ ופסטיבל ענבים.",
+      "lead": "ואסה היא כפר יין קטן בגבעות לימסול, 4 ק״מ דרומית לאומודוס ושקטה ממנו בהרבה. בסמטאות בתי הגיר עדיין מסתתרות גתות ישנות ומזקקות לזיבניה. באים לכאן לטיול איטי, למוזיאוני הכפר ולשביל טבע קצר.",
+      "facts": [
+        { "k": "גובה", "v": "כ־750 מטר" },
+        { "k": "מלימסול", "v": "35 ק״מ, כ־45 דקות" },
+        { "k": "מאומודוס", "v": "4 ק״מ דרומה" },
+        { "k": "כניסה", "v": "הטיול בכפר בחינם" },
+        { "k": "שביל טבע", "v": "כ־4 ק״מ, שעה וחצי" },
+        { "k": "פסטיבל ענבים", "v": "אמצע ספטמבר" }
+      ],
+      "body": [
+        { "h": "יין ואבן גיר", "p": ["ואסה שוכנת בעמק קטן בין כרמים, והיא ידועה ביין שלה מימי קדם. השם בא ממילה יוונית עתיקה שפירושה עמק מיוער; לפי גרסה אחרת הכפר קשור למתיישבים מארקדיה, והיה כאן מקדש לאפולו. הבתים בנויים מאבן גיר מקומית לאורך סמטאות מרוצפות, ובהרבה מהם עדיין נשמרו הגתות הישנות. בכפר גם זיקקו זיבניה, משקה הענבים החזק של קפריסין. את הכנסייה הראשית, כנסיית הבשורה, Cyprus Alive מתארך ל־1896–1900."] },
+        { "h": "ארבעה מוזיאונים קטנים", "p": ["לכפר בגודל כזה יש בוואסה הרבה מה לראות: מוזיאון הזיבניה, מוזיאון כנסייתי עם איקונות ישנות, מוזיאון למסורת עממית עם כלי חקלאות ובית, ומוזיאון החינוך. האחרון שוכן בבית הספר הישן לבנים ומספר את סיפור הכפר ואת סיפור בתי הספר הכפריים בתקופה העות׳מאנית והבריטית, ובסופו כיתה ישנה עם שולחנות עץ ולוח. לא מצאנו שעות פתיחה מפורסמות, אז שאלו בכפר לפני שאתם מתכננים ביקור."] },
+        { "h": "שביל הטבע", "p": ["שביל טבע קצר מתחיל ונגמר בקפלה של גאורגיוס הקדוש, ש־Cyprus Alive מתארך אותה למאה ה־14. משרד התיירות מציין כ־4 ק״מ ושעה וחצי, ומגזין CITY מציין 3.9 ק״מ. השביל עובר בצמחייה פראית ולאורך הנהר. המשרד מזכיר גם את גשר גרובריסי ליד הכפר, וממליץ ללכת בשבילי טבע מנובמבר עד אפריל, כשקריר יותר."] },
+        { "h": "יין, ארוחה ופסטיבל", "p": ["Argyrides Winery מייצר את היין שלו בבית משפחה ישן ומוגן בכפר; הטעימות רק בהזמנה מראש. טברנת Pyrkos, בנקודה הגבוהה ביותר בכפר, עם מרפסת מעל הכרמים, סגורה בימי שני. באמצע ספטמבר נערך בוואסה פסטיבל ענבים: תושבי הכפר מכינים ממתקים ממיץ ענבים ומכבדים בהם את המבקרים, ויש טעימות יין ומוזיקה עממית."] },
+        { "h": "מסביב לוואסה", "ul": ["אומודוס, 4 ק״מ צפונה: מנזר הצלב הקדוש וגת מימי הביניים.", "ארסוס, כפר היין הסמוך ממערב.", "גשר צלפוס ביער פאפוס, כ־20 דקות נסיעה; משרד התיירות מציע לשלב את שניהם באותו יום."] }
+      ],
+      "faq": [
+        { "q": "כמה רחוקה ואסה מאומודוס?", "a": "4 ק״מ דרומה, כמה דקות נסיעה." },
+        { "q": "יש בוואסה שביל הליכה?", "a": "כן, שביל טבע של כ־4 ק״מ ושעה וחצי, שמתחיל ונגמר בקפלה של גאורגיוס הקדוש. הכי טוב ללכת בו מנובמבר עד אפריל." },
+        { "q": "מתי פסטיבל הענבים בוואסה?", "a": "באמצע ספטמבר, בעונת הבציר, עם ממתקים ממיץ ענבים, טעימות יין ומוזיקה עממית." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Vasa Koilaniou: winiarska wioska, muzea i ścieżka",
+      "desc": "Vasa Koilaniou, spokojna wioska winiarska 4 km na południe od Omodos: wapienne domy, stare tłocznie, cztery małe muzea, ścieżka 4 km i święto winogron.",
+      "lead": "Vasa to mała wioska winiarska na wzgórzach Limassolu, 4 km na południe od Omodos i dużo od niego spokojniejsza. W uliczkach z wapiennymi domami wciąż kryją się stare tłocznie wina i alembiki do zivanii. Przyjedź na niespieszny spacer, do wiejskich muzeów i na krótką ścieżkę przyrodniczą.",
+      "facts": [
+        { "k": "Wysokość", "v": "Około 750 m" },
+        { "k": "Z Limassolu", "v": "35 km, około 45 minut" },
+        { "k": "Z Omodos", "v": "4 km na południe" },
+        { "k": "Wstęp", "v": "Spacer po wiosce jest bezpłatny" },
+        { "k": "Ścieżka przyrodnicza", "v": "Około 4 km, 1,5 godziny" },
+        { "k": "Święto winogron", "v": "Połowa września" }
+      ],
+      "body": [
+        { "h": "Wino i wapień", "p": ["Vasa leży w małej dolinie wśród winnic i od starożytności słynie z wina. Nazwa pochodzi od starogreckiego słowa oznaczającego zalesioną dolinę; według innej teorii wioskę łączy się z osadnikami z Arkadii i wskazuje na sanktuarium Apollina, które tu istniało. Domy z miejscowego wapienia stoją przy brukowanych uliczkach, a w wielu wciąż są stare tłocznie wina. Wioska destylowała też zivanię, mocny cypryjski trunek z winogron. Główny kościół, Zwiastowania, Cyprus Alive datuje na lata 1896–1900."] },
+        { "h": "Cztery małe muzea", "p": ["Jak na wioskę tej wielkości, Vasa ma wiele do pokazania: Muzeum Zivanii, muzeum cerkiewne ze starymi ikonami, muzeum tradycji ludowej z narzędziami rolniczymi i domowymi oraz Muzeum Edukacji. To ostatnie zajmuje dawną szkołę dla chłopców, opowiada historię wioski i wiejskich szkół w czasach osmańskich i brytyjskich, a kończy się starą klasą z drewnianymi ławkami i tablicą. Nie znaleźliśmy opublikowanych godzin otwarcia, więc zapytaj w wiosce, zanim zaplanujesz wizytę."] },
+        { "h": "Ścieżka przyrodnicza", "p": ["Krótka ścieżka przyrodnicza zaczyna się i kończy przy kaplicy św. Jerzego, którą Cyprus Alive datuje na XIV wiek. Wiceministerstwo Turystyki podaje około 4 km i 1,5 godziny, magazyn CITY 3,9 km. Trasa prowadzi przez dziką roślinność i wzdłuż rzeki. Ministerstwo wymienia też most Gerovrysi koło wioski i radzi chodzić ścieżkami przyrodniczymi od listopada do kwietnia, gdy jest chłodniej."] },
+        { "h": "Wino, obiad i święto", "p": ["Argyrides Winery robi wino w zabytkowym domu rodzinnym we wsi; degustacje tylko po rezerwacji. Tawerna Pyrkos, w najwyższym punkcie wioski, ma balkon z widokiem na winnice i jest zamknięta w poniedziałki. W połowie września Vasa obchodzi święto winogron: mieszkańcy robią słodycze z soku winogronowego i częstują nimi gości, jest degustacja wina i muzyka ludowa."] },
+        { "h": "Wokół Vasy", "ul": ["Omodos, 4 km na północ: klasztor Świętego Krzyża i średniowieczna tłocznia wina.", "Arsos, sąsiednia wioska winiarska na zachodzie.", "Most Tzelefos w lesie Pafos, około 20 minut samochodem; Wiceministerstwo Turystyki proponuje odwiedzić oba miejsca tego samego dnia."] }
+      ],
+      "faq": [
+        { "q": "Jak daleko od Omodos leży Vasa?", "a": "4 km na południe, kilka minut samochodem." },
+        { "q": "Czy w Vasie jest szlak pieszy?", "a": "Tak, ścieżka przyrodnicza o długości około 4 km i 1,5 godziny, która zaczyna się i kończy przy kaplicy św. Jerzego. Najlepiej iść nią od listopada do kwietnia." },
+        { "q": "Kiedy w Vasie jest święto winogron?", "a": "W połowie września, w czasie winobrania: słodycze z soku winogronowego, degustacja wina i muzyka ludowa." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Vasa Koilaniou: Weindorf mit Museen und Naturpfad",
+      "desc": "Vasa Koilaniou, ruhiges Weindorf 4 km südlich von Omodos: Kalksteinhäuser, alte Weinpressen, vier kleine Museen, ein 4 km langer Naturpfad und ein Traubenfest.",
+      "lead": "Vasa ist ein kleines Weindorf in den Hügeln von Limassol, 4 km südlich von Omodos und viel ruhiger. In den Gassen mit den Kalksteinhäusern verstecken sich noch alte Weinpressen und Brennkessel für Zivania. Man kommt für einen gemächlichen Spaziergang, die Dorfmuseen und einen kurzen Naturpfad.",
+      "facts": [
+        { "k": "Höhe", "v": "Etwa 750 m" },
+        { "k": "Ab Limassol", "v": "35 km, etwa 45 Minuten" },
+        { "k": "Ab Omodos", "v": "4 km südlich" },
+        { "k": "Eintritt", "v": "Der Dorfrundgang ist kostenlos" },
+        { "k": "Naturpfad", "v": "Etwa 4 km, 1,5 Stunden" },
+        { "k": "Traubenfest", "v": "Mitte September" }
+      ],
+      "body": [
+        { "h": "Wein und Kalkstein", "p": ["Vasa liegt in einem kleinen Tal zwischen Weinbergen und ist seit der Antike für seinen Wein bekannt. Der Name geht auf ein altgriechisches Wort für ein bewaldetes Tal zurück; eine andere Deutung verbindet das Dorf mit Siedlern aus Arkadien und verweist auf ein Heiligtum des Apollon im Ort. Die Häuser aus heimischem Kalkstein stehen an gepflasterten Gassen, und in vielen gibt es noch die alten Weinpressen. Das Dorf brannte auch Zivania, den starken zyprischen Traubenbrand. Die Hauptkirche, Mariä Verkündigung, datiert Cyprus Alive auf 1896–1900."] },
+        { "h": "Vier kleine Museen", "p": ["Für ein Dorf dieser Größe hat Vasa viel zu zeigen: ein Zivania-Museum, ein Kirchenmuseum mit alten Ikonen, ein Volkskundemuseum mit Feld- und Hausgeräten und das Bildungsmuseum. Dieses füllt die alte Knabenschule mit der Geschichte des Dorfes und der Dorfschulen unter osmanischer und britischer Herrschaft und endet in einem alten Klassenzimmer mit Holzbänken und Tafel. Veröffentlichte Öffnungszeiten haben wir nicht gefunden; fragen Sie im Dorf, bevor Sie fest mit einem Besuch rechnen."] },
+        { "h": "Der Naturpfad", "p": ["Ein kurzer Naturlehrpfad beginnt und endet an der Kapelle des heiligen Georg, die Cyprus Alive ins 14. Jahrhundert datiert. Das Tourismus-Vizeministerium nennt etwa 4 km und 1,5 Stunden, das Magazin CITY 3,9 km. Der Weg führt durch wilde Vegetation und am Fluss entlang. Das Ministerium nennt auch die Gerovrysi-Brücke beim Dorf und empfiehlt Naturpfade von November bis April, wenn es kühler ist."] },
+        { "h": "Wein, Mittagessen und das Fest", "p": ["Argyrides Winery keltert in einem denkmalgeschützten Familienhaus im Dorf; Verkostungen nur nach Reservierung. Die Pyrkos Tavern am höchsten Punkt des Dorfes hat einen Balkon über den Weinbergen und ist montags geschlossen. Mitte September feiert Vasa ein Traubenfest: Die Dorfbewohner machen Süßes aus Traubensaft und bieten es den Gästen an, dazu gibt es Weinprobe und Volksmusik."] },
+        { "h": "Rund um Vasa", "ul": ["Omodos, 4 km nördlich: das Kloster vom Heiligen Kreuz und eine mittelalterliche Weinpresse.", "Arsos, das nächste Weindorf im Westen.", "Die Tzelefos-Brücke im Wald von Paphos, etwa 20 Minuten mit dem Auto; das Tourismus-Vizeministerium schlägt beides für denselben Tag vor."] }
+      ],
+      "faq": [
+        { "q": "Wie weit ist Vasa von Omodos entfernt?", "a": "4 km südlich, ein paar Minuten mit dem Auto." },
+        { "q": "Gibt es in Vasa einen Wanderweg?", "a": "Ja, einen Naturpfad von etwa 4 km und 1,5 Stunden, der an der Kapelle des heiligen Georg beginnt und endet. Am besten geht man ihn von November bis April." },
+        { "q": "Wann ist das Traubenfest in Vasa?", "a": "Mitte September, zur Lesezeit, mit Süßem aus Traubensaft, Weinprobe und Volksmusik." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Vasa Koilaniou: vinby med museer och naturstig",
+      "desc": "Vasa Koilaniou, en lugn vinby 4 km söder om Omodos: kalkstenshus, gamla vinpressar, fyra små museer, en naturstig på 4 km och en druvfestival.",
+      "lead": "Vasa är en liten vinby i bergen ovanför Limassol, 4 km söder om Omodos och mycket lugnare. I gränderna med kalkstenshus finns fortfarande gamla vinpressar och destillerkittlar för zivania. Kom hit för en lugn promenad, byns museer och en kort naturstig.",
+      "facts": [
+        { "k": "Höjd", "v": "Ungefär 750 m" },
+        { "k": "Från Limassol", "v": "35 km, ungefär 45 minuter" },
+        { "k": "Från Omodos", "v": "4 km söderut" },
+        { "k": "Inträde", "v": "Gratis att promenera runt" },
+        { "k": "Naturstig", "v": "Ungefär 4 km, 1,5 timme" },
+        { "k": "Druvfestival", "v": "Mitten av september" }
+      ],
+      "body": [
+        { "h": "Vin och kalksten", "p": ["Vasa ligger i en liten dal bland vinodlingar och har varit känd för sitt vin sedan antiken. Namnet kommer från ett forngrekiskt ord för en skogbevuxen dal; en annan teori kopplar byn till nybyggare från Arkadien och pekar på en helgedom åt Apollon här. Husen är byggda av lokal kalksten längs stenlagda gränder, och i många finns de gamla vinpressarna kvar. Byn brände också zivania, Cyperns starka druvsprit. Cyprus Alive daterar huvudkyrkan, Bebådelsekyrkan, till 1896–1900."] },
+        { "h": "Fyra små museer", "p": ["För att vara en så liten by har Vasa mycket att visa: ett zivaniamuseum, ett kyrkomuseum med gamla ikoner, ett museum för folklig tradition med jordbruks- och hushållsredskap och Utbildningsmuseet. Det sistnämnda fyller den gamla pojkskolan med byns historia och berättelsen om byskolorna under osmanskt och brittiskt styre, och slutar i ett gammalt klassrum med träbänkar och svarta tavlan. Vi hittade inga publicerade öppettider, så fråga i byn innan du räknar med ett besök."] },
+        { "h": "Naturstigen", "p": ["En kort naturstig börjar och slutar vid Sankt Georgs kapell, som Cyprus Alive daterar till 1300-talet. Biträdande turistministeriet anger ungefär 4 km och 1,5 timme, tidningen CITY 3,9 km. Stigen går genom vild växtlighet och längs floden. Ministeriet nämner också Gerovrysibron nära byn och råder dig att gå naturstigar mellan november och april, när det är svalare."] },
+        { "h": "Vin, lunch och festivalen", "p": ["Argyrides Winery gör sitt vin i ett kulturskyddat släkthus i byn; provningar endast efter bokning. Pyrkos Tavern, högst upp i byn, har en balkong över vinodlingarna och är stängd på måndagar. I mitten av september firar Vasa en druvfestival: byborna gör sötsaker av druvsaft och bjuder besökarna, med vinprovning och folkmusik."] },
+        { "h": "Runt Vasa", "ul": ["Omodos, 4 km norrut: Heliga korsets kloster och en medeltida vinpress.", "Arsos, nästa vinby västerut.", "Tzelefosbron i Pafosskogen, ungefär 20 minuter med bil; biträdande turistministeriet föreslår båda samma dag."] }
+      ],
+      "faq": [
+        { "q": "Hur långt är det från Omodos till Vasa?", "a": "4 km söderut, några minuter med bil." },
+        { "q": "Finns det en vandringsled i Vasa?", "a": "Ja, en naturstig på ungefär 4 km och 1,5 timme som börjar och slutar vid Sankt Georgs kapell. Den passar bäst från november till april." },
+        { "q": "När är druvfestivalen i Vasa?", "a": "I mitten av september, vid skördetid, med sötsaker av druvsaft, vinprovning och folkmusik." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Vasa Koilaniou: sat viticol, muzee și traseu natural",
+      "desc": "Vasa Koilaniou, sat viticol liniștit la 4 km sud de Omodos: case de calcar, teascuri vechi, patru muzee mici, un traseu de 4 km și festivalul strugurilor.",
+      "lead": "Vasa este un mic sat viticol în dealurile din zona Limassol, la 4 km sud de Omodos și mult mai liniștit. Pe ulițele cu case de calcar se ascund încă teascuri vechi și cazane pentru zivania. Vii aici pentru o plimbare fără grabă, muzeele satului și un traseu natural scurt.",
+      "facts": [
+        { "k": "Altitudine", "v": "Circa 750 m" },
+        { "k": "Din Limassol", "v": "35 km, circa 45 de minute" },
+        { "k": "Din Omodos", "v": "4 km spre sud" },
+        { "k": "Intrare", "v": "Plimbarea prin sat e gratuită" },
+        { "k": "Traseu natural", "v": "Circa 4 km, 1,5 ore" },
+        { "k": "Festivalul strugurilor", "v": "Jumătatea lui septembrie" }
+      ],
+      "body": [
+        { "h": "Vin și calcar", "p": ["Vasa stă într-o vale mică, printre vii, și e cunoscută pentru vin încă din Antichitate. Numele vine de la un cuvânt grecesc vechi pentru o vale împădurită; o altă teorie leagă satul de coloniști din Arcadia și amintește de un sanctuar al lui Apollo de aici. Casele sunt din calcar local, de-a lungul ulițelor pavate, și multe își păstrează vechile teascuri. Satul distila și zivania, tăria puternică din struguri a Ciprului. Cyprus Alive datează biserica principală, a Bunei Vestiri, în 1896–1900."] },
+        { "h": "Patru muzee mici", "p": ["Pentru un sat de mărimea lui, Vasa are multe de arătat: un Muzeu al Zivaniei, un muzeu bisericesc cu icoane vechi, un muzeu al tradiției populare cu unelte agricole și casnice și Muzeul Educației. Acesta din urmă ocupă vechea școală de băieți și spune povestea satului și a școlilor de la țară sub stăpânirea otomană și cea britanică, iar la final te duce într-o clasă veche cu bănci de lemn și tablă. N-am găsit un program publicat, așa că întreabă în sat înainte să te bazezi pe o vizită."] },
+        { "h": "Traseul natural", "p": ["Un traseu natural scurt pornește și se termină la capela Sfântului Gheorghe, pe care Cyprus Alive o datează în secolul al XIV-lea. Ministerul Adjunct al Turismului indică circa 4 km și 1,5 ore, revista CITY 3,9 km. Poteca trece prin vegetație sălbatică și de-a lungul râului. Ministerul amintește și podul Gerovrysi de lângă sat și recomandă traseele naturale din noiembrie până în aprilie, când e mai răcoare."] },
+        { "h": "Vin, prânz și festival", "p": ["Argyrides Winery face vinul într-o casă de familie clasată ca monument, în sat; degustările sunt doar cu rezervare. Taverna Pyrkos, în punctul cel mai înalt al satului, are un balcon spre vii și e închisă lunea. La jumătatea lui septembrie, Vasa ține festivalul strugurilor: localnicii fac dulciuri din must și le oferă vizitatorilor, cu degustare de vin și muzică populară."] },
+        { "h": "În jurul satului Vasa", "ul": ["Omodos, la 4 km spre nord: mănăstirea Sfintei Cruci și un teasc medieval.", "Arsos, următorul sat viticol spre vest.", "Podul Tzelefos din pădurea Paphos, la circa 20 de minute cu mașina; Ministerul Adjunct al Turismului le propune pe amândouă în aceeași zi."] }
+      ],
+      "faq": [
+        { "q": "Cât de departe e Vasa de Omodos?", "a": "La 4 km spre sud, câteva minute cu mașina." },
+        { "q": "Există un traseu de drumeție în Vasa?", "a": "Da, un traseu natural de circa 4 km și 1,5 ore, care pornește și se termină la capela Sfântului Gheorghe. E cel mai bine de parcurs din noiembrie până în aprilie." },
+        { "q": "Când e festivalul strugurilor în Vasa?", "a": "La jumătatea lui septembrie, în timpul culesului, cu dulciuri din must, degustare de vin și muzică populară." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Vasa Koilaniou : village viticole, musées et sentier",
+      "desc": "Vasa Koilaniou, village viticole paisible à 4 km au sud d'Omodos : maisons en calcaire, vieux pressoirs, quatre petits musées, un sentier de 4 km.",
+      "lead": "Vasa est un petit village viticole des collines de Limassol, à 4 km au sud d'Omodos et bien plus calme. Ses ruelles de maisons en calcaire cachent encore de vieux pressoirs et des alambics à zivania. On y vient pour flâner, voir les musées du village et suivre un court sentier nature.",
+      "facts": [
+        { "k": "Altitude", "v": "Environ 750 m" },
+        { "k": "Depuis Limassol", "v": "35 km, environ 45 minutes" },
+        { "k": "Depuis Omodos", "v": "4 km au sud" },
+        { "k": "Entrée", "v": "Promenade libre" },
+        { "k": "Sentier nature", "v": "Environ 4 km, 1h30" },
+        { "k": "Fête du raisin", "v": "Mi-septembre" }
+      ],
+      "body": [
+        { "h": "Vin et calcaire", "p": ["Vasa s'étend dans un petit vallon au milieu des vignes et est réputé pour son vin depuis l'Antiquité. Son nom vient d'un mot grec ancien désignant une vallée boisée ; une autre hypothèse rattache le village à des colons venus d'Arcadie et évoque un sanctuaire d'Apollon ici. Les maisons en calcaire local bordent des ruelles pavées, et beaucoup ont gardé leur vieux pressoir. Le village distillait aussi la zivania, la puissante eau-de-vie de raisin de Chypre. Cyprus Alive date l'église principale, celle de l'Annonciation, de 1896–1900."] },
+        { "h": "Quatre petits musées", "p": ["Pour un village de cette taille, Vasa a beaucoup à montrer : un musée de la zivania, un musée d'art religieux avec des icônes anciennes, un musée des traditions populaires avec des outils agricoles et domestiques, et le musée de l'Éducation. Ce dernier occupe l'ancienne école de garçons et raconte l'histoire du village et des écoles de campagne sous les Ottomans et les Britanniques, avant de finir dans une vieille salle de classe avec pupitres en bois et tableau noir. Nous n'avons trouvé aucun horaire publié : renseignez-vous au village avant de compter sur une visite."] },
+        { "h": "Le sentier nature", "p": ["Un court sentier nature part de la chapelle Saint-Georges et y revient ; Cyprus Alive date la chapelle du XIVe siècle. Le vice-ministère du Tourisme indique environ 4 km et 1h30, le magazine CITY 3,9 km. Le chemin traverse une végétation sauvage et longe la rivière. Le ministère signale aussi le pont de Gerovrysi près du village et conseille les sentiers nature de novembre à avril, quand il fait plus frais."] },
+        { "h": "Vin, déjeuner et fête", "p": ["Argyrides Winery fait son vin dans une maison de famille classée du village ; dégustations uniquement sur réservation. La Pyrkos Tavern, au point le plus haut du village, a un balcon sur les vignes et ferme le lundi. À la mi-septembre, Vasa fête le raisin : les habitants préparent des douceurs au jus de raisin et les offrent aux visiteurs, avec dégustation de vin et musique traditionnelle."] },
+        { "h": "Autour de Vasa", "ul": ["Omodos, à 4 km au nord : le monastère de la Sainte-Croix et un pressoir médiéval.", "Arsos, le village viticole voisin à l'ouest.", "Le pont de Tzelefos, dans la forêt de Paphos, à environ 20 minutes en voiture ; le vice-ministère du Tourisme propose de combiner les deux dans la même journée."] }
+      ],
+      "faq": [
+        { "q": "À quelle distance d'Omodos se trouve Vasa ?", "a": "À 4 km au sud, à quelques minutes en voiture." },
+        { "q": "Y a-t-il un sentier de randonnée à Vasa ?", "a": "Oui, un sentier nature d'environ 4 km et 1h30, qui part de la chapelle Saint-Georges et y revient. Le mieux est de le faire de novembre à avril." },
+        { "q": "Quand a lieu la fête du raisin à Vasa ?", "a": "À la mi-septembre, au moment des vendanges, avec des douceurs au jus de raisin, une dégustation de vin et de la musique traditionnelle." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Vasa Koilaniou: borosfalu múzeumokkal és tanösvénnyel",
+      "desc": "Vasa Koilaniou, csendes borosfalu 4 km-re délre Omodostól: mészkőházak, régi borprések, négy kis múzeum, 4 km-es tanösvény és szőlőfesztivál.",
+      "lead": "Vasa kis borosfalu a Limassol környéki dombok között, 4 km-re délre Omodostól, annál jóval csendesebb. A mészkőházas sikátorokban ma is régi borprések és zivaniafőző üstök rejtőznek. Egy lassú sétáért, a falu múzeumaiért és egy rövid tanösvényért érdemes eljönni.",
+      "facts": [
+        { "k": "Magasság", "v": "Kb. 750 m" },
+        { "k": "Limassolból", "v": "35 km, kb. 45 perc" },
+        { "k": "Omodostól", "v": "4 km-re délre" },
+        { "k": "Belépő", "v": "Szabadon bejárható" },
+        { "k": "Tanösvény", "v": "Kb. 4 km, 1,5 óra" },
+        { "k": "Szőlőfesztivál", "v": "Szeptember közepe" }
+      ],
+      "body": [
+        { "h": "Bor és mészkő", "p": ["Vasa egy kis völgyben fekszik a szőlők között, és már az ókorban híres volt a boráról. Neve egy erdős völgyet jelentő ógörög szóból ered; egy másik elmélet arkadiai telepesekhez köti a falut, és egy itteni Apollón-szentélyre hivatkozik. A házak helyi mészkőből épültek a kövezett sikátorok mentén, és sokban ma is megvan a régi borprés. A falu zivaniát, Ciprus erős szőlőpárlatát is főzte. A főtemplomot, az Angyali üdvözlet templomát a Cyprus Alive 1896–1900-ra datálja."] },
+        { "h": "Négy kis múzeum", "p": ["Egy ekkora faluhoz képest Vasa sok mindent mutat: van zivaniamúzeum, egyházi múzeum régi ikonokkal, népi hagyományok múzeuma mezőgazdasági és háztartási eszközökkel, valamint oktatástörténeti múzeum. Ez utóbbi a régi fiúiskolában mutatja be a falu és a vidéki iskolák történetét az oszmán és a brit uralom alatt, a végén pedig egy régi osztályterem várja a látogatót fapadokkal és táblával. Közzétett nyitvatartást nem találtunk, ezért kérdezzen a faluban, mielőtt látogatást tervez."] },
+        { "h": "A tanösvény", "p": ["Egy rövid tanösvény a Szent György-kápolnától indul, és oda is tér vissza; a Cyprus Alive a kápolnát a 14. századra teszi. A Turisztikai Helyettes Minisztérium kb. 4 km-t és 1,5 órát ír, a CITY magazin 3,9 km-t. Az ösvény vadon nőtt növényzeten át és a folyó mentén halad. A minisztérium a falu melletti Gerovrysi-hidat is említi, és a tanösvényeket novembertől áprilisig ajánlja, amikor hűvösebb van."] },
+        { "h": "Bor, ebéd és fesztivál", "p": ["Az Argyrides Winery a faluban, egy műemlék családi házban készíti a borát; kóstoló csak előzetes foglalással. A Pyrkos Tavern a falu legmagasabb pontján áll, erkélye a szőlőkre néz, hétfőn zárva tart. Szeptember közepén Vasa szőlőfesztivált tart: a helyiek szőlőléből édességeket készítenek és megkínálják vele a vendégeket, van borkóstoló és népzene."] },
+        { "h": "Vasa környékén", "ul": ["Omodos, 4 km-re északra: a Szent Kereszt-kolostor és egy középkori borprés.", "Arsos, a következő borosfalu nyugatra.", "A Tzelefos-híd a paphosi erdőben, autóval kb. 20 perc; a Turisztikai Helyettes Minisztérium a kettőt egy napra ajánlja."] }
+      ],
+      "faq": [
+        { "q": "Milyen messze van Vasa Omodostól?", "a": "4 km-re délre, autóval néhány perc." },
+        { "q": "Van gyalogösvény Vasában?", "a": "Igen, egy kb. 4 km-es, 1,5 órás tanösvény, amely a Szent György-kápolnától indul, és oda tér vissza. Novembertől áprilisig a legjobb." },
+        { "q": "Mikor van a szőlőfesztivál Vasában?", "a": "Szeptember közepén, szüretkor, szőlőléből készült édességekkel, borkóstolóval és népzenével." }
+      ]
+    }
+  }
+}

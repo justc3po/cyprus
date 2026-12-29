@@ -1,0 +1,264 @@
+{
+  "id": "vouni",
+  "tone": "terra",
+  "more": [
+    { "kind": "food", "path": "troodos/lenias-tavern" },
+    { "kind": "food", "path": "troodos/oraia-ellas" },
+    { "kind": "winery", "path": "limassol/vlassides-winery" },
+    { "kind": "winery", "path": "paphos/vouni-panayia-winery" },
+    { "kind": "place", "path": "vasa-koilaniou" },
+    { "kind": "place", "path": "lofou" },
+    { "kind": "place", "path": "omodos" }
+  ],
+  "sources": [
+    { "kind": "guide", "name": "Cyprus Alive: Vouni (history, population, churches, museums)", "url": "https://cyprusalive.com/village/limassol-vouni" },
+    { "kind": "official", "name": "Limassol Tourism Board: Vouni village (plague of 1692, vineyards, houses)", "url": "https://www.limassoltourism.com/vouni-village/" },
+    { "kind": "guide", "name": "All About Limassol: Vouni village (square, museums, chapels)", "url": "https://www.allaboutlimassol.com/en/boyni" },
+    { "kind": "listing", "name": "City Population: Vouni, census results of the Statistical Service of Cyprus", "url": "https://citypopulation.de/en/cyprus/communes/lemes%C3%B3s/5326__voun%C3%AD/" },
+    { "kind": "map", "name": "OpenStreetMap: Vouni", "url": "https://www.openstreetmap.org/node/292225161" },
+    { "kind": "site", "name": "Vlassides Winery: visits by appointment", "url": "https://vlassideswinery.com/visits/", "date": "2026-12" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Vouni: stone wine village in the Limassol hills",
+      "desc": "Vouni, a wine village at 800 m in the Limassol hills: cobbled lanes, the church of St John the Baptist, a square with a café and taverns, and how to get there.",
+      "lead": "Vouni is a stone village at about 800 m in the wine country north-west of Limassol. Its name means low mountain. Come to wander the cobbled lanes, sit on the small square and have lunch in one of its taverns.",
+      "facts": [
+        { "k": "Height", "v": "About 800 m" },
+        { "k": "From Limassol", "v": "About 35 km, 40 minutes by car" },
+        { "k": "Entry", "v": "Free to walk around" },
+        { "k": "Main church", "v": "St John the Baptist (Timios Prodromos)" },
+        { "k": "Population", "v": "155 at the 2021 census" }
+      ],
+      "body": [
+        { "h": "The village", "p": ["Vouni lies on a hillside between Omodos, Koilani and Lofou. Its lanes are paved with cobbles and lined with stone houses with wooden doors, large windows, narrow balconies and inner courtyards. The Limassol Tourism Board calls the village an outdoor museum of life in recent centuries.", "The main square is called the Mesochoros. It has a café and Lenia's Tavern, and Oraia Ellas serves meals in a family courtyard a few steps away."] },
+        { "h": "Plague and wine", "p": ["According to Cyprus Alive, Venetian maps already mark a village called Voni, though not quite where Vouni stands now. Local tradition says four settlements once stood on the hills here, and the plague of 1692 wiped out three of them. Vouni survived, and the villagers credit St John the Baptist, to whom the main church is dedicated. Wine made the village: until the 1990s it was third in the district for vineyard area, after Pachna and Omodos, with vines on about 40% of its land. Then people moved to the towns and the vineyards shrank. In 1946 the village had 1,247 people; the 2021 census counted 155."] },
+        { "h": "What to see", "ul": ["The church of St John the Baptist, at the heart of the village.", "Small museums of folk art, church art and wine, and an old olive mill. Cyprus Alive and All About Limassol list them; we found no published opening hours.", "The chapel of St Mamas, one of several chapels around the village.", "Vineyards on the slopes around the houses."] },
+        { "h": "Getting there", "p": ["From Limassol take the A6 towards Paphos, leave it for the E601 towards Troodos and follow the signs for Vouni. Park at the edge of the village and walk, since the lanes are narrow, and wear flat shoes for the cobbles. Don't confuse Vouni with Vouni Panagias, the wine area around Panagia in the Paphos hills, where Vouni Panayia Winery is."] },
+        { "h": "Wine villages around", "ul": ["Vlassides Winery, between Vouni and Koilani: tours and tastings by appointment, closed on Sundays.", "Koilani, Omodos and Lofou, the neighbouring wine villages.", "Vasa Koilaniou, with its small museums and a nature trail, about 20 minutes away."] }
+      ],
+      "faq": [
+        { "q": "How far is Vouni from Limassol?", "a": "About 35 km, roughly 40 minutes by car." },
+        { "q": "Is Vouni the same as Vouni Panagias?", "a": "No. Vouni is a village in the Limassol hills. Vouni Panagias is the wine area around Panagia in the Paphos hills, where Vouni Panayia Winery is." },
+        { "q": "Where can I eat in Vouni?", "a": "On the main square there is a café and Lenia's Tavern, and Oraia Ellas is a few steps away. Both open only on some days of the week, so check before you go." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Βουνί: πέτρινο κρασοχώρι στους λόφους της Λεμεσού",
+      "desc": "Το Βουνί, κρασοχώρι στα 800 μ. στους λόφους της Λεμεσού: λιθόστρωτα σοκάκια, η εκκλησία του Τιμίου Προδρόμου, πλατεία με καφενείο και ταβέρνες, και πώς θα πάτε.",
+      "lead": "Το Βουνί είναι ένα πέτρινο χωριό σε υψόμετρο περίπου 800 μ., στα κρασοχώρια βορειοδυτικά της Λεμεσού. Το όνομά του σημαίνει χαμηλό βουνό. Ελάτε να περπατήσετε στα λιθόστρωτα σοκάκια, να καθίσετε στη μικρή πλατεία και να φάτε σε μια από τις ταβέρνες του.",
+      "facts": [
+        { "k": "Υψόμετρο", "v": "Περίπου 800 μ." },
+        { "k": "Από τη Λεμεσό", "v": "Περίπου 35 χλμ., 40 λεπτά με το αυτοκίνητο" },
+        { "k": "Είσοδος", "v": "Η βόλτα στο χωριό είναι δωρεάν" },
+        { "k": "Κεντρική εκκλησία", "v": "Τίμιος Πρόδρομος (Άγιος Ιωάννης ο Βαπτιστής)" },
+        { "k": "Πληθυσμός", "v": "155 στην απογραφή του 2021" }
+      ],
+      "body": [
+        { "h": "Το χωριό", "p": ["Το Βουνί απλώνεται σε μια πλαγιά ανάμεσα στον Όμοδο, το Κοιλάνι και τη Λόφου. Τα σοκάκια του είναι λιθόστρωτα, με πέτρινα σπίτια με ξύλινες πόρτες, μεγάλα παράθυρα, στενά μπαλκόνια και εσωτερικές αυλές. Η Εταιρεία Τουρισμού Λεμεσού το περιγράφει σαν υπαίθριο μουσείο της ζωής των τελευταίων αιώνων.", "Η κεντρική πλατεία λέγεται Μεσόχωρος. Έχει καφενείο και την ταβέρνα της Λένιας, ενώ η Oraia Ellas σερβίρει φαγητό σε μια οικογενειακή αυλή λίγα βήματα πιο πέρα."] },
+        { "h": "Πανούκλα και κρασί", "p": ["Κατά το Cyprus Alive, οι βενετικοί χάρτες σημειώνουν ήδη ένα χωριό με το όνομα Voni, αν και όχι ακριβώς εκεί που βρίσκεται σήμερα το Βουνί. Κατά την τοπική παράδοση, τέσσερις οικισμοί υπήρχαν κάποτε στους λόφους εδώ, και η πανούκλα του 1692 αφάνισε τους τρεις. Το Βουνί σώθηκε, και οι χωριανοί το αποδίδουν στον Άγιο Ιωάννη τον Πρόδρομο, στον οποίο είναι αφιερωμένη η κεντρική εκκλησία. Το κρασί έφτιαξε το χωριό: ως τη δεκαετία του 1990 ήταν τρίτο στην επαρχία σε έκταση αμπελιών, μετά την Πάχνα και τον Όμοδο, με αμπέλια σε περίπου 40% της γης του. Ύστερα ο κόσμος έφυγε για τις πόλεις και τα αμπέλια λιγόστεψαν. Το 1946 το χωριό είχε 1.247 κατοίκους· η απογραφή του 2021 μέτρησε 155."] },
+        { "h": "Τι να δείτε", "ul": ["Η εκκλησία του Τιμίου Προδρόμου, η καρδιά του χωριού.", "Μικρά μουσεία λαϊκής τέχνης, εκκλησιαστικής τέχνης και κρασιού, και ένα παλιό ελαιοτριβείο. Τα αναφέρουν το Cyprus Alive και το All About Limassol· δημοσιευμένο ωράριο δεν βρήκαμε.", "Το εκκλησάκι του Αγίου Μάμαντος, ένα από τα ξωκλήσια γύρω από το χωριό.", "Αμπέλια στις πλαγιές γύρω από τα σπίτια."] },
+        { "h": "Πώς θα πάτε", "p": ["Από τη Λεμεσό πάρτε τον A6 προς Πάφο, βγείτε στον E601 προς Τρόοδος και ακολουθήστε τις πινακίδες για Βουνί. Αφήστε το αυτοκίνητο στην άκρη του χωριού και περπατήστε, γιατί τα σοκάκια είναι στενά, και φορέστε χαμηλά παπούτσια για το λιθόστρωτο. Μην μπερδέψετε το Βουνί με το Βουνί της Παναγιάς, την αμπελουργική περιοχή γύρω από την Παναγιά στα ορεινά της Πάφου, όπου βρίσκεται το Vouni Panayia Winery."] },
+        { "h": "Τα γύρω κρασοχώρια", "ul": ["Το Vlassides Winery, ανάμεσα στο Βουνί και το Κοιλάνι: ξεναγήσεις και γευσιγνωσίες με ραντεβού, κλειστό τις Κυριακές.", "Το Κοιλάνι, ο Όμοδος και η Λόφου, τα γειτονικά κρασοχώρια.", "Η Βάσα Κοιλανίου, με τα μικρά μουσεία της και ένα μονοπάτι της φύσης, περίπου 20 λεπτά μακριά."] }
+      ],
+      "faq": [
+        { "q": "Πόσο απέχει το Βουνί από τη Λεμεσό;", "a": "Περίπου 35 χλμ., γύρω στα 40 λεπτά με το αυτοκίνητο." },
+        { "q": "Είναι το Βουνί το ίδιο με το Βουνί της Παναγιάς;", "a": "Όχι. Το Βουνί είναι χωριό στους λόφους της Λεμεσού. Το Βουνί της Παναγιάς είναι η αμπελουργική περιοχή γύρω από την Παναγιά στα ορεινά της Πάφου, όπου βρίσκεται το Vouni Panayia Winery." },
+        { "q": "Πού μπορώ να φάω στο Βουνί;", "a": "Στην κεντρική πλατεία υπάρχει καφενείο και η ταβέρνα της Λένιας, και η Oraia Ellas είναι λίγα βήματα πιο πέρα. Και οι δύο ανοίγουν μόνο κάποιες μέρες της εβδομάδας, οπότε ελέγξτε πριν πάτε." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Вуни: каменная винная деревня в холмах Лимасола",
+      "desc": "Вуни, винная деревня на высоте 800 м в холмах Лимасола: мощёные улочки, церковь Иоанна Крестителя, площадь с кофейней и тавернами и как туда доехать.",
+      "lead": "Вуни — каменная деревня на высоте около 800 м в винном краю к северо-западу от Лимасола. Её название значит «невысокая гора». Сюда приезжают побродить по мощёным улочкам, посидеть на маленькой площади и пообедать в одной из таверн.",
+      "facts": [
+        { "k": "Высота", "v": "Около 800 м" },
+        { "k": "От Лимасола", "v": "Около 35 км, 40 минут на машине" },
+        { "k": "Вход", "v": "Гулять по деревне бесплатно" },
+        { "k": "Главная церковь", "v": "Иоанна Крестителя (Тимиос Продромос)" },
+        { "k": "Население", "v": "155 человек по переписи 2021 года" }
+      ],
+      "body": [
+        { "h": "Деревня", "p": ["Вуни лежит на склоне холма между Омодосом, Килани и Лофу. Улочки вымощены булыжником, вдоль них стоят каменные дома с деревянными дверями, большими окнами, узкими балконами и внутренними двориками. Туристический совет Лимасола называет деревню музеем под открытым небом, где видно, как здесь жили в последние века.", "Главная площадь называется Месохорос. На ней есть кофейня и таверна Лении, а в нескольких шагах Oraia Ellas кормит гостей в семейном дворике."] },
+        { "h": "Чума и вино", "p": ["По данным Cyprus Alive, уже на венецианских картах отмечена деревня Voni, хотя и не совсем там, где Вуни стоит сейчас. По местному преданию, когда-то на здешних холмах было четыре поселения, и чума 1692 года уничтожила три из них. Вуни уцелела, и жители считают её спасителем Иоанна Крестителя, которому посвящена главная церковь. Деревню сделало вино: до 1990-х годов она была третьей в районе по площади виноградников, после Пахны и Омодоса, и лоза занимала около 40% её земли. Потом люди уехали в города, и виноградников стало меньше. В 1946 году здесь жили 1247 человек; перепись 2021 года насчитала 155."] },
+        { "h": "Что посмотреть", "ul": ["Церковь Иоанна Крестителя, сердце деревни.", "Маленькие музеи народного искусства, церковного искусства и вина и старая маслодавильня. Их перечисляют Cyprus Alive и All About Limassol; опубликованных часов работы мы не нашли.", "Часовня Святого Маманта, одна из нескольких часовен вокруг деревни.", "Виноградники на склонах вокруг домов."] },
+        { "h": "Как доехать", "p": ["Из Лимасола езжайте по A6 в сторону Пафоса, сверните на E601 к Троодосу и следуйте указателям на Вуни. Оставьте машину на краю деревни и идите пешком: улочки узкие, а по булыжнику удобнее в обуви без каблука. Не путайте Вуни с Вуни-Панагиас — винодельческим районом вокруг Панагии в горах Пафоса, где находится Vouni Panayia Winery."] },
+        { "h": "Винные деревни вокруг", "ul": ["Vlassides Winery между Вуни и Килани: экскурсии и дегустации по записи, в воскресенье закрыто.", "Килани, Омодос и Лофу — соседние винные деревни.", "Васа-Килану с маленькими музеями и природной тропой, примерно в 20 минутах."] }
+      ],
+      "faq": [
+        { "q": "Как далеко Вуни от Лимасола?", "a": "Около 35 км, примерно 40 минут на машине." },
+        { "q": "Вуни и Вуни-Панагиас — это одно и то же?", "a": "Нет. Вуни — деревня в холмах Лимасола. Вуни-Панагиас — винодельческий район вокруг Панагии в горах Пафоса, где находится Vouni Panayia Winery." },
+        { "q": "Где поесть в Вуни?", "a": "На главной площади есть кофейня и таверна Лении, а в нескольких шагах — Oraia Ellas. Обе работают не каждый день, так что уточните заранее." }
+      ]
+    },
+    "he": {
+      "seoTitle": "ווני: כפר יין מאבן בגבעות לימסול",
+      "desc": "ווני, כפר יין בגובה 800 מטר בגבעות לימסול: סמטאות מרוצפות, כנסיית יוחנן המטביל, כיכר עם בית קפה וטברנות, ואיך מגיעים.",
+      "lead": "ווני הוא כפר אבן בגובה של כ־800 מטר, באזור היין שצפון־מערבית ללימסול. פירוש השם הוא הר נמוך. באים לכאן כדי לשוטט בסמטאות המרוצפות, לשבת בכיכר הקטנה ולאכול באחת הטברנות.",
+      "facts": [
+        { "k": "גובה", "v": "כ־800 מטר" },
+        { "k": "מלימסול", "v": "כ־35 ק״מ, 40 דקות נסיעה" },
+        { "k": "כניסה", "v": "הטיול בכפר בחינם" },
+        { "k": "הכנסייה הראשית", "v": "יוחנן המטביל (טימיוס פרודרומוס)" },
+        { "k": "אוכלוסייה", "v": "155 במפקד 2021" }
+      ],
+      "body": [
+        { "h": "הכפר", "p": ["ווני שוכן על מדרון בין אומודוס, קילאני ולופו. הסמטאות מרוצפות באבן, ולאורכן בתי אבן עם דלתות עץ, חלונות גדולים, מרפסות צרות וחצרות פנימיות. ארגון התיירות של לימסול קורא לכפר מוזיאון פתוח של החיים במאות האחרונות.", "הכיכר הראשית נקראת מסוחורוס. יש בה בית קפה והטברנה של לניה, ו־Oraia Ellas מגישה ארוחות בחצר משפחתית כמה צעדים משם."] },
+        { "h": "מגפה ויין", "p": ["לפי Cyprus Alive, כבר במפות ונציאניות מופיע כפר בשם Voni, אם כי לא בדיוק במקום שבו עומד ווני היום. לפי המסורת המקומית היו פעם ארבעה יישובים על הגבעות כאן, והמגפה של 1692 מחקה שלושה מהם. ווני שרד, ובני הכפר זוקפים זאת ליוחנן המטביל, שלו מוקדשת הכנסייה הראשית. היין בנה את הכפר: עד שנות ה־90 הוא היה שלישי במחוז בשטח הכרמים, אחרי פאכנה ואומודוס, וגפנים כיסו כ־40% מאדמתו. אחר כך אנשים עברו לערים והכרמים הצטמצמו. ב־1946 חיו בכפר 1,247 איש; מפקד 2021 ספר 155."] },
+        { "h": "מה לראות", "ul": ["כנסיית יוחנן המטביל, הלב של הכפר.", "מוזיאונים קטנים לאמנות עממית, לאמנות כנסייתית וליין, ובית בד ישן. הם מופיעים ב־Cyprus Alive וב־All About Limassol; לא מצאנו שעות פתיחה מפורסמות.", "הקפלה של מאמאס הקדוש, אחת מכמה קפלות מסביב לכפר.", "כרמים על המדרונות סביב הבתים."] },
+        { "h": "איך מגיעים", "p": ["מלימסול נוסעים בכביש A6 לכיוון פאפוס, יוצאים לכביש E601 לכיוון טרודוס וממשיכים לפי השלטים לווני. השאירו את המכונית בקצה הכפר והמשיכו ברגל, כי הסמטאות צרות, ונעלו נעליים שטוחות בשביל הריצוף. אל תבלבלו בין ווני לבין ווני פנאגיאס, אזור היין סביב פנאגיה בהרי פאפוס, שבו נמצא Vouni Panayia Winery."] },
+        { "h": "כפרי היין מסביב", "ul": ["Vlassides Winery, בין ווני לקילאני: סיורים וטעימות בתיאום מראש, סגור בימי ראשון.", "קילאני, אומודוס ולופו, כפרי היין השכנים.", "ואסה קילאניו, עם המוזיאונים הקטנים ושביל הטבע, כ־20 דקות נסיעה."] }
+      ],
+      "faq": [
+        { "q": "כמה רחוק ווני מלימסול?", "a": "כ־35 ק״מ, בערך 40 דקות נסיעה." },
+        { "q": "ווני ו־ווני פנאגיאס הם אותו מקום?", "a": "לא. ווני הוא כפר בגבעות לימסול. ווני פנאגיאס הוא אזור היין סביב פנאגיה בהרי פאפוס, שבו נמצא Vouni Panayia Winery." },
+        { "q": "איפה אפשר לאכול בווני?", "a": "בכיכר הראשית יש בית קפה והטברנה של לניה, ו־Oraia Ellas נמצאת כמה צעדים משם. שתיהן פתוחות רק בחלק מימות השבוע, אז כדאי לבדוק לפני שנוסעים." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Vouni: kamienna wioska winiarska na wzgórzach Limassolu",
+      "desc": "Vouni, wioska winiarska na wysokości 800 m na wzgórzach Limassolu: brukowane uliczki, kościół św. Jana Chrzciciela, plac z kafejką i tawernami, dojazd.",
+      "lead": "Vouni to kamienna wioska na wysokości około 800 m, w krainie wina na północny zachód od Limassolu. Jej nazwa znaczy „niska góra”. Przyjedź, by pospacerować brukowanymi uliczkami, posiedzieć na małym placu i zjeść obiad w jednej z tawern.",
+      "facts": [
+        { "k": "Wysokość", "v": "Około 800 m" },
+        { "k": "Z Limassolu", "v": "Około 35 km, 40 minut samochodem" },
+        { "k": "Wstęp", "v": "Spacer po wiosce jest bezpłatny" },
+        { "k": "Główny kościół", "v": "Św. Jana Chrzciciela (Timios Prodromos)" },
+        { "k": "Ludność", "v": "155 osób według spisu z 2021 roku" }
+      ],
+      "body": [
+        { "h": "Wioska", "p": ["Vouni leży na zboczu wzgórza między Omodos, Koilani i Lofou. Uliczki są brukowane, a stoją przy nich kamienne domy z drewnianymi drzwiami, dużymi oknami, wąskimi balkonami i wewnętrznymi dziedzińcami. Limassolska organizacja turystyczna nazywa wioskę muzeum pod gołym niebem, pokazującym życie ostatnich stuleci.", "Główny plac nazywa się Mesochoros. Jest przy nim kafejka i Lenia's Tavern, a kilka kroków dalej Oraia Ellas podaje posiłki na rodzinnym dziedzińcu."] },
+        { "h": "Zaraza i wino", "p": ["Według Cyprus Alive już mapy weneckie zaznaczają wioskę o nazwie Voni, choć nie całkiem tam, gdzie dziś stoi Vouni. Według miejscowej tradycji na tutejszych wzgórzach były kiedyś cztery osady, a zaraza z 1692 roku zniszczyła trzy z nich. Vouni przetrwała, a mieszkańcy przypisują to św. Janowi Chrzcicielowi, patronowi głównego kościoła. Wioskę zbudowało wino: do lat 90. była trzecia w dystrykcie pod względem powierzchni winnic, po Pachnie i Omodos, a winorośl rosła na około 40% jej ziemi. Potem ludzie wyjechali do miast i winnic ubyło. W 1946 roku mieszkało tu 1247 osób; spis z 2021 roku naliczył 155."] },
+        { "h": "Co zobaczyć", "ul": ["Kościół św. Jana Chrzciciela, serce wioski.", "Małe muzea sztuki ludowej, sztuki cerkiewnej i wina oraz stara tłocznia oliwy. Wymieniają je Cyprus Alive i All About Limassol; opublikowanych godzin otwarcia nie znaleźliśmy.", "Kaplica św. Mamasa, jedna z kilku kaplic wokół wioski.", "Winnice na zboczach wokół domów."] },
+        { "h": "Dojazd", "p": ["Z Limassolu jedź autostradą A6 w stronę Pafos, zjedź na E601 w stronę Troodos i kieruj się drogowskazami na Vouni. Zostaw samochód na skraju wioski i idź pieszo, bo uliczki są wąskie, a na bruk włóż płaskie buty. Nie myl Vouni z Vouni Panagias, regionem winiarskim wokół Panagii na wzgórzach Pafos, gdzie działa Vouni Panayia Winery."] },
+        { "h": "Winiarskie wioski w okolicy", "ul": ["Vlassides Winery, między Vouni a Koilani: zwiedzanie i degustacje po umówieniu się, w niedziele zamknięte.", "Koilani, Omodos i Lofou, sąsiednie wioski winiarskie.", "Vasa Koilaniou z małymi muzeami i ścieżką przyrodniczą, około 20 minut stąd."] }
+      ],
+      "faq": [
+        { "q": "Jak daleko jest z Limassolu do Vouni?", "a": "Około 35 km, mniej więcej 40 minut samochodem." },
+        { "q": "Czy Vouni to to samo co Vouni Panagias?", "a": "Nie. Vouni to wioska na wzgórzach Limassolu. Vouni Panagias to region winiarski wokół Panagii na wzgórzach Pafos, gdzie działa Vouni Panayia Winery." },
+        { "q": "Gdzie zjeść w Vouni?", "a": "Na głównym placu jest kafejka i Lenia's Tavern, a kilka kroków dalej Oraia Ellas. Obie są otwarte tylko w niektóre dni tygodnia, więc sprawdź przed wyjazdem." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Vouni: steinernes Weindorf in den Hügeln von Limassol",
+      "desc": "Vouni, ein Weindorf auf 800 m in den Hügeln von Limassol: gepflasterte Gassen, die Kirche Johannes des Täufers, ein Platz mit Kaffeehaus und Tavernen, Anfahrt.",
+      "lead": "Vouni ist ein Steindorf auf etwa 800 m im Weinland nordwestlich von Limassol. Der Name bedeutet niedriger Berg. Man kommt, um durch die gepflasterten Gassen zu schlendern, auf dem kleinen Platz zu sitzen und in einer der Tavernen zu essen.",
+      "facts": [
+        { "k": "Höhe", "v": "Etwa 800 m" },
+        { "k": "Ab Limassol", "v": "Etwa 35 km, 40 Minuten mit dem Auto" },
+        { "k": "Eintritt", "v": "Der Dorfrundgang ist kostenlos" },
+        { "k": "Hauptkirche", "v": "Johannes der Täufer (Timios Prodromos)" },
+        { "k": "Einwohner", "v": "155 bei der Volkszählung 2021" }
+      ],
+      "body": [
+        { "h": "Das Dorf", "p": ["Vouni liegt an einem Hang zwischen Omodos, Koilani und Lofou. Die Gassen sind gepflastert und von Steinhäusern mit Holztüren, großen Fenstern, schmalen Balkonen und Innenhöfen gesäumt. Der Tourismusverband von Limassol nennt das Dorf ein Freilichtmuseum des Lebens der letzten Jahrhunderte.", "Der Hauptplatz heißt Mesochoros. Dort gibt es ein Kaffeehaus und Lenia's Tavern, und ein paar Schritte weiter serviert Oraia Ellas Essen im Hof eines Familienhauses."] },
+        { "h": "Pest und Wein", "p": ["Laut Cyprus Alive verzeichnen schon venezianische Karten ein Dorf namens Voni, wenn auch nicht genau dort, wo Vouni heute liegt. Der Überlieferung nach standen auf den Hügeln hier einst vier Siedlungen, und die Pest von 1692 löschte drei davon aus. Vouni überlebte, und die Dorfbewohner danken es Johannes dem Täufer, dem die Hauptkirche geweiht ist. Der Wein hat das Dorf geprägt: Bis in die 1990er Jahre lag es bei der Rebfläche im Bezirk auf Platz drei, nach Pachna und Omodos, mit Reben auf etwa 40 % seines Landes. Dann zogen die Menschen in die Städte, und die Weinberge schrumpften. 1946 hatte das Dorf 1.247 Einwohner; die Volkszählung 2021 zählte 155."] },
+        { "h": "Sehenswert", "ul": ["Die Kirche Johannes des Täufers, das Herz des Dorfes.", "Kleine Museen für Volkskunst, Kirchenkunst und Wein sowie eine alte Ölmühle. Cyprus Alive und All About Limassol führen sie auf; veröffentlichte Öffnungszeiten haben wir nicht gefunden.", "Die Kapelle des heiligen Mamas, eine von mehreren Kapellen rund um das Dorf.", "Weinberge an den Hängen rund um die Häuser."] },
+        { "h": "Anfahrt", "p": ["Von Limassol nimmt man die A6 Richtung Paphos, wechselt auf die E601 Richtung Troodos und folgt den Schildern nach Vouni. Parken Sie am Dorfrand und gehen Sie zu Fuß, denn die Gassen sind eng; flache Schuhe sind auf dem Pflaster angenehmer. Verwechseln Sie Vouni nicht mit Vouni Panagias, dem Weinbaugebiet um Panagia in den Bergen von Paphos, wo das Vouni Panayia Winery liegt."] },
+        { "h": "Weindörfer ringsum", "ul": ["Vlassides Winery, zwischen Vouni und Koilani: Führungen und Verkostungen nach Vereinbarung, sonntags geschlossen.", "Koilani, Omodos und Lofou, die benachbarten Weindörfer.", "Vasa Koilaniou mit seinen kleinen Museen und einem Naturpfad, etwa 20 Minuten entfernt."] }
+      ],
+      "faq": [
+        { "q": "Wie weit ist Vouni von Limassol entfernt?", "a": "Etwa 35 km, rund 40 Minuten mit dem Auto." },
+        { "q": "Ist Vouni dasselbe wie Vouni Panagias?", "a": "Nein. Vouni ist ein Dorf in den Hügeln von Limassol. Vouni Panagias ist das Weinbaugebiet um Panagia in den Bergen von Paphos, wo das Vouni Panayia Winery liegt." },
+        { "q": "Wo kann man in Vouni essen?", "a": "Am Hauptplatz gibt es ein Kaffeehaus und Lenia's Tavern, ein paar Schritte weiter Oraia Ellas. Beide haben nur an einigen Tagen der Woche geöffnet, also vorher nachsehen." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Vouni: vinby i sten i bergen ovanför Limassol",
+      "desc": "Vouni, en vinby på 800 m höjd i bergen ovanför Limassol: kullerstensgränder, Johannes döparens kyrka, ett torg med kafé och tavernor, och hur du tar dig dit.",
+      "lead": "Vouni är en stenby på ungefär 800 meters höjd i vinbygden nordväst om Limassol. Namnet betyder lågt berg. Kom hit för att strosa i kullerstensgränderna, sitta på det lilla torget och äta lunch på någon av tavernorna.",
+      "facts": [
+        { "k": "Höjd", "v": "Ungefär 800 m" },
+        { "k": "Från Limassol", "v": "Ungefär 35 km, 40 minuter med bil" },
+        { "k": "Inträde", "v": "Gratis att promenera runt" },
+        { "k": "Huvudkyrka", "v": "Johannes döparen (Timios Prodromos)" },
+        { "k": "Invånare", "v": "155 vid folkräkningen 2021" }
+      ],
+      "body": [
+        { "h": "Byn", "p": ["Vouni ligger i en sluttning mellan Omodos, Koilani och Lofou. Gränderna är kullerstensbelagda och kantas av stenhus med trädörrar, stora fönster, smala balkonger och innergårdar. Limassols turistorganisation kallar byn ett friluftsmuseum över livet under de senaste århundradena.", "Huvudtorget heter Mesochoros. Där finns ett kafé och Lenia's Tavern, och några steg bort serverar Oraia Ellas mat på en familjegård."] },
+        { "h": "Pest och vin", "p": ["Enligt Cyprus Alive visar redan venetianska kartor en by som heter Voni, fast inte riktigt där Vouni ligger i dag. Enligt den lokala traditionen låg det en gång fyra bosättningar på kullarna här, och pesten 1692 utplånade tre av dem. Vouni överlevde, och byborna tackar Johannes döparen, som huvudkyrkan är helgad åt. Vinet byggde byn: fram till 1990-talet var den trea i distriktet räknat i vinodlingsareal, efter Pachna och Omodos, med vinrankor på ungefär 40 % av marken. Sedan flyttade folk till städerna och vinodlingarna krympte. År 1946 hade byn 1 247 invånare; folkräkningen 2021 räknade till 155."] },
+        { "h": "Att se", "ul": ["Johannes döparens kyrka, byns hjärta.", "Små museer för folkkonst, kyrkokonst och vin, och en gammal olivkvarn. Cyprus Alive och All About Limassol nämner dem; vi hittade inga publicerade öppettider.", "Sankt Mamas kapell, ett av flera kapell runt byn.", "Vinodlingar på sluttningarna runt husen."] },
+        { "h": "Hitta dit", "p": ["Från Limassol tar du A6 mot Pafos, svänger av på E601 mot Troodos och följer skyltarna mot Vouni. Parkera i utkanten av byn och gå, eftersom gränderna är smala, och ha platta skor på kullerstenarna. Blanda inte ihop Vouni med Vouni Panagias, vinområdet runt Panagia i bergen ovanför Pafos, där Vouni Panayia Winery ligger."] },
+        { "h": "Vinbyarna runt omkring", "ul": ["Vlassides Winery, mellan Vouni och Koilani: visningar och provningar efter överenskommelse, stängt på söndagar.", "Koilani, Omodos och Lofou, grannbyarna bland vinodlingarna.", "Vasa Koilaniou, med små museer och en naturstig, ungefär 20 minuter bort."] }
+      ],
+      "faq": [
+        { "q": "Hur långt är det från Limassol till Vouni?", "a": "Ungefär 35 km, runt 40 minuter med bil." },
+        { "q": "Är Vouni samma sak som Vouni Panagias?", "a": "Nej. Vouni är en by i bergen ovanför Limassol. Vouni Panagias är vinområdet runt Panagia i bergen ovanför Pafos, där Vouni Panayia Winery ligger." },
+        { "q": "Var kan man äta i Vouni?", "a": "Vid huvudtorget finns ett kafé och Lenia's Tavern, och Oraia Ellas ligger några steg bort. Båda har bara öppet vissa dagar i veckan, så kolla innan du åker." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Vouni: sat viticol de piatră în dealurile din Limassol",
+      "desc": "Vouni, sat viticol la 800 m în dealurile din zona Limassol: ulițe pavate, biserica Sfântului Ioan Botezătorul, o piață cu cafenea și taverne, cum ajungi.",
+      "lead": "Vouni este un sat de piatră la circa 800 m, în ținutul viticol de la nord-vest de Limassol. Numele înseamnă munte scund. Vii aici să te plimbi pe ulițele pavate, să stai în piațeta satului și să mănânci la una dintre taverne.",
+      "facts": [
+        { "k": "Altitudine", "v": "Circa 800 m" },
+        { "k": "Din Limassol", "v": "Circa 35 km, 40 de minute cu mașina" },
+        { "k": "Intrare", "v": "Plimbarea prin sat e gratuită" },
+        { "k": "Biserica principală", "v": "Sfântul Ioan Botezătorul (Timios Prodromos)" },
+        { "k": "Populație", "v": "155 de locuitori la recensământul din 2021" }
+      ],
+      "body": [
+        { "h": "Satul", "p": ["Vouni stă pe un versant, între Omodos, Koilani și Lofou. Ulițele sunt pavate cu piatră și mărginite de case de piatră cu uși de lemn, ferestre mari, balcoane înguste și curți interioare. Organizația de turism din Limassol numește satul un muzeu în aer liber al vieții din ultimele secole.", "Piața principală se numește Mesochoros. Aici găsești o cafenea și Lenia's Tavern, iar la câțiva pași Oraia Ellas servește mâncare în curtea unei case de familie."] },
+        { "h": "Ciumă și vin", "p": ["Potrivit Cyprus Alive, încă hărțile venețiene arată un sat numit Voni, deși nu chiar acolo unde stă azi Vouni. Potrivit tradiției locale, pe dealurile de aici erau cândva patru așezări, iar ciuma din 1692 a șters trei dintre ele. Vouni a supraviețuit, iar sătenii îi mulțumesc Sfântului Ioan Botezătorul, căruia îi e închinată biserica principală. Vinul a făcut satul: până în anii 1990 era al treilea din district ca suprafață de vie, după Pachna și Omodos, cu vița-de-vie pe circa 40% din teren. Apoi oamenii s-au mutat la oraș, iar viile s-au împuținat. În 1946 satul avea 1.247 de locuitori; recensământul din 2021 a numărat 155."] },
+        { "h": "Ce să vezi", "ul": ["Biserica Sfântului Ioan Botezătorul, inima satului.", "Muzee mici de artă populară, artă bisericească și vin, plus o veche presă de ulei. Le menționează Cyprus Alive și All About Limassol; n-am găsit un program publicat.", "Capela Sfântului Mamas, una dintre capelele din jurul satului.", "Vii pe versanții din jurul caselor."] },
+        { "h": "Cum ajungi", "p": ["Din Limassol, ia A6 spre Paphos, ieși pe E601 spre Troodos și urmează indicatoarele spre Vouni. Lasă mașina la marginea satului și mergi pe jos, pentru că ulițele sunt înguste; încălțămintea fără toc e mai comodă pe pavaj. Nu confunda Vouni cu Vouni Panagias, zona viticolă din jurul satului Panagia, în dealurile din Paphos, unde se află Vouni Panayia Winery."] },
+        { "h": "Sate viticole din jur", "ul": ["Vlassides Winery, între Vouni și Koilani: vizite și degustări cu programare, închis duminica.", "Koilani, Omodos și Lofou, satele viticole vecine.", "Vasa Koilaniou, cu muzeele ei mici și un traseu natural, la circa 20 de minute."] }
+      ],
+      "faq": [
+        { "q": "Cât de departe e Vouni de Limassol?", "a": "Circa 35 km, aproximativ 40 de minute cu mașina." },
+        { "q": "Vouni e același lucru cu Vouni Panagias?", "a": "Nu. Vouni e un sat în dealurile din zona Limassol. Vouni Panagias e zona viticolă din jurul satului Panagia, în dealurile din Paphos, unde se află Vouni Panayia Winery." },
+        { "q": "Unde pot mânca în Vouni?", "a": "În piața principală sunt o cafenea și Lenia's Tavern, iar Oraia Ellas e la câțiva pași. Amândouă sunt deschise doar în unele zile ale săptămânii, așa că verifică înainte să pleci." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Vouni : village viticole de pierre au-dessus de Limassol",
+      "desc": "Vouni, village viticole à 800 m dans les collines de Limassol : ruelles pavées, l'église Saint-Jean-Baptiste, une place avec café et tavernes, et l'accès.",
+      "lead": "Vouni est un village de pierre à environ 800 m d'altitude, dans le pays du vin au nord-ouest de Limassol. Son nom signifie « petite montagne ». On y vient pour flâner dans les ruelles pavées, s'asseoir sur la petite place et déjeuner dans l'une de ses tavernes.",
+      "facts": [
+        { "k": "Altitude", "v": "Environ 800 m" },
+        { "k": "Depuis Limassol", "v": "Environ 35 km, 40 minutes en voiture" },
+        { "k": "Entrée", "v": "Promenade libre" },
+        { "k": "Église principale", "v": "Saint-Jean-Baptiste (Timios Prodromos)" },
+        { "k": "Population", "v": "155 habitants au recensement de 2021" }
+      ],
+      "body": [
+        { "h": "Le village", "p": ["Vouni s'accroche à un versant entre Omodos, Koilani et Lofou. Ses ruelles sont pavées et bordées de maisons de pierre aux portes en bois, aux grandes fenêtres, aux balcons étroits et aux cours intérieures. L'office de tourisme de Limassol le décrit comme un musée en plein air de la vie des derniers siècles.", "La place principale s'appelle Mesochoros. On y trouve un café et Lenia's Tavern, et à quelques pas Oraia Ellas sert ses plats dans la cour d'une maison de famille."] },
+        { "h": "Peste et vin", "p": ["Selon Cyprus Alive, les cartes vénitiennes signalent déjà un village nommé Voni, mais pas tout à fait là où se trouve Vouni aujourd'hui. Selon la tradition locale, quatre hameaux occupaient autrefois les collines, et la peste de 1692 en a anéanti trois. Vouni a survécu, et les villageois en remercient saint Jean-Baptiste, à qui l'église principale est dédiée. Le vin a fait le village : jusqu'aux années 1990, il était troisième du district pour la surface de vigne, après Pachna et Omodos, avec des vignes sur environ 40 % de ses terres. Puis les habitants sont partis en ville et le vignoble a reculé. En 1946, le village comptait 1 247 habitants ; le recensement de 2021 en a compté 155."] },
+        { "h": "À voir", "ul": ["L'église Saint-Jean-Baptiste, au cœur du village.", "De petits musées d'art populaire, d'art religieux et du vin, et un ancien moulin à huile. Cyprus Alive et All About Limassol les citent ; nous n'avons trouvé aucun horaire publié.", "La chapelle Saint-Mamas, l'une des chapelles autour du village.", "Les vignes sur les pentes autour des maisons."] },
+        { "h": "Y aller", "p": ["Depuis Limassol, prenez l'A6 vers Paphos, sortez sur la E601 en direction du Troodos et suivez les panneaux pour Vouni. Garez-vous à l'entrée du village et continuez à pied, car les ruelles sont étroites ; des chaussures plates sont plus pratiques sur les pavés. Ne confondez pas Vouni avec Vouni Panagias, la région viticole autour de Panagia, dans les collines de Paphos, où se trouve Vouni Panayia Winery."] },
+        { "h": "Villages viticoles alentour", "ul": ["Vlassides Winery, entre Vouni et Koilani : visites et dégustations sur rendez-vous, fermé le dimanche.", "Koilani, Omodos et Lofou, les villages viticoles voisins.", "Vasa Koilaniou, avec ses petits musées et un sentier nature, à environ 20 minutes."] }
+      ],
+      "faq": [
+        { "q": "À quelle distance de Limassol se trouve Vouni ?", "a": "À environ 35 km, soit une quarantaine de minutes en voiture." },
+        { "q": "Vouni et Vouni Panagias, est-ce le même endroit ?", "a": "Non. Vouni est un village des collines de Limassol. Vouni Panagias est la région viticole autour de Panagia, dans les collines de Paphos, où se trouve Vouni Panayia Winery." },
+        { "q": "Où manger à Vouni ?", "a": "Sur la place principale, il y a un café et Lenia's Tavern, et Oraia Ellas est à quelques pas. Les deux n'ouvrent que certains jours de la semaine : vérifiez avant de partir." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Vouni: kőházas borosfalu a Limassol feletti dombokon",
+      "desc": "Vouni, borosfalu 800 m-en a Limassol környéki dombokon: macskaköves sikátorok, Keresztelő Szent János temploma, tér kávézóval és tavernákkal, odajutás.",
+      "lead": "Vouni kőházas falu kb. 800 m magasan, a Limassoltól északnyugatra fekvő borvidéken. Neve alacsony hegyet jelent. Azért érdemes eljönni, hogy bebarangolja a macskaköves sikátorokat, leüljön a kis téren, és egy tavernában ebédeljen.",
+      "facts": [
+        { "k": "Magasság", "v": "Kb. 800 m" },
+        { "k": "Limassolból", "v": "Kb. 35 km, autóval 40 perc" },
+        { "k": "Belépő", "v": "Szabadon bejárható" },
+        { "k": "Főtemplom", "v": "Keresztelő Szent János (Timios Prodromos)" },
+        { "k": "Lakosság", "v": "155 fő a 2021-es népszámláláskor" }
+      ],
+      "body": [
+        { "h": "A falu", "p": ["Vouni egy domboldalon fekszik Omodos, Koilani és Lofou között. Sikátorai macskakövesek, mentük kőházak sorakoznak fa ajtókkal, nagy ablakokkal, keskeny erkélyekkel és belső udvarokkal. A limassoli turisztikai szervezet az elmúlt évszázadok életének szabadtéri múzeumaként írja le a falut.", "A főtér neve Mesochoros. Itt van egy kávézó és a Lenia's Tavern, néhány lépésre pedig az Oraia Ellas egy családi ház udvarán szolgál fel ételt."] },
+        { "h": "Pestis és bor", "p": ["A Cyprus Alive szerint már a velencei térképeken szerepel egy Voni nevű falu, bár nem egészen ott, ahol ma Vouni áll. A helyi hagyomány szerint egykor négy település állt az itteni dombokon, és az 1692-es pestis hármat elpusztított közülük. Vouni megmaradt, és a falubeliek ezt Keresztelő Szent Jánosnak tulajdonítják, akinek a főtemplom szentelt. A falut a bor tette azzá, ami: az 1990-es évekig a szőlőterület alapján a kerület harmadik faluja volt Pachna és Omodos után, földjének mintegy 40%-át szőlő borította. Aztán az emberek a városokba költöztek, és a szőlők megfogyatkoztak. 1946-ban 1247-en éltek a faluban; a 2021-es népszámlálás 155 lakost talált."] },
+        { "h": "Látnivalók", "ul": ["Keresztelő Szent János temploma, a falu szíve.", "Kis múzeumok a népművészetről, az egyházművészetről és a borról, valamint egy régi olajmalom. A Cyprus Alive és az All About Limassol említi őket; közzétett nyitvatartást nem találtunk.", "A Szent Mamasz-kápolna, egyike a falu körüli kápolnáknak.", "Szőlők a házak körüli lejtőkön."] },
+        { "h": "Odajutás", "p": ["Limassolból az A6-oson induljon Paphos felé, térjen rá az E601-esre Troodos irányába, és kövesse a Vouni feliratú táblákat. Hagyja az autót a falu szélén, és menjen gyalog, mert a sikátorok keskenyek; a macskakövön lapos cipőben kényelmesebb. Ne keverje össze Vounit a Vouni Panagiasszal, a Panagia körüli borvidékkel a paphosi hegyekben, ahol a Vouni Panayia Winery található."] },
+        { "h": "Borosfalvak a környéken", "ul": ["Vlassides Winery, Vouni és Koilani között: túrák és kóstolók előzetes egyeztetéssel, vasárnap zárva.", "Koilani, Omodos és Lofou, a szomszédos borosfalvak.", "Vasa Koilaniou kis múzeumaival és tanösvényével, kb. 20 percre."] }
+      ],
+      "faq": [
+        { "q": "Milyen messze van Vouni Limassoltól?", "a": "Kb. 35 km, autóval nagyjából 40 perc." },
+        { "q": "Vouni ugyanaz, mint Vouni Panagias?", "a": "Nem. Vouni egy falu a Limassol környéki dombokon. Vouni Panagias a Panagia körüli borvidék a paphosi hegyekben, ahol a Vouni Panayia Winery található." },
+        { "q": "Hol lehet enni Vouniban?", "a": "A főtéren van egy kávézó és a Lenia's Tavern, néhány lépésre pedig az Oraia Ellas. Mindkettő csak a hét bizonyos napjain van nyitva, ezért indulás előtt nézze meg." }
+      ]
+    }
+  }
+}
