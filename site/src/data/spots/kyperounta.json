@@ -1,0 +1,575 @@
+{
+  "id": "kyperounta",
+  "tone": "terra",
+  "more": [
+    { "kind": "winery", "path": "troodos/kyperounda-winery" },
+    { "kind": "hike", "path": "teisia-tis-madaris" },
+    { "kind": "hike", "path": "doxa-soi-o-theos-madari" },
+    { "kind": "place", "path": "madari-fire-lookout" }
+  ],
+  "sources": [
+    { "kind": "official", "name": "Visit Cyprus: Kyperounta village", "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/kyperounta-village-2/" },
+    { "kind": "official", "name": "Visit Cyprus: Christmas village Kyperounta, with notes on the village and the sanatorium", "url": "https://www.visitcyprus.com/christmas/kyperounta/" },
+    { "kind": "guide", "name": "Wikipedia: Kyperounta", "url": "https://en.wikipedia.org/wiki/Kyperounta" },
+    { "kind": "guide", "name": "Cyprus Alive: Kyperounta, history, churches, museums and farming", "url": "https://www.cyprusalive.com/village/limassol-kyperounta" },
+    { "kind": "guide", "name": "All About Limassol: the Timios Stavros chapel in Kyperounda", "url": "https://www.allaboutlimassol.com/en/timios-stavros-chapel-kyperounda", "date": "2022-09-22" },
+    { "kind": "guide", "name": "Cyprus Highlights: the church museum in the chapel of Timios Stavros", "url": "https://www.cyprushighlights.com/en/?p=16149" },
+    { "kind": "guide", "name": "Cyprus Highlights: the museum of traditional life and natural history", "url": "https://www.cyprushighlights.com/en/?p=28190" },
+    { "kind": "guide", "name": "Wikipedia: Painted Churches in the Troodos Region (Timios Stavros of Pelendri)", "url": "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region" },
+    { "kind": "news", "name": "Cyprus Mail: health minister honours tuberculosis patients at Kyperounta sanatorium", "url": "https://cyprus-mail.com/2026/03/22/health-minister-honours-memory-of-tuberculosis-patients-at-kyperounta-sanatorium", "date": "2026-03-22" },
+    { "kind": "news", "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides", "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides", "date": "2026-12-15" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Kyperounta: a 1521 chapel, museums and the Madari trails",
+      "desc": "Kyperounta, the main village of Pitsilia at 1,100–1,300 m: a chapel painted in 1521, two small museums, apples, a winery, the Madari trails and winter tips.",
+      "lead": "Kyperounta is the main village of the Pitsilia region, spread over a steep slope at 1,100 to 1,300 metres. Visit Cyprus calls it the third highest village on the island, and with about 1,500 people it is one of the largest in the mountains. People come for a chapel painted in 1521, the apples and wine of the high slopes, and the Madari ridge above the houses.",
+      "facts": [
+        { "k": "Height", "v": "1,100–1,300 m" },
+        { "k": "Entry", "v": "Free to walk around" },
+        { "k": "From Limassol", "v": "43–50 km (sources differ)" },
+        { "k": "Known for", "v": "Apples and wine" },
+        { "k": "Madari trails", "v": "Closed since 17 December 2026" },
+        { "k": "How long", "v": "Two hours; a full day with Madari and Agros" }
+      ],
+      "body": [
+        {
+          "h": "The chapel of the Holy Cross",
+          "p": [
+            "The oldest church in the village is Timios Stavros, a small stone chapel with a wooden roof a few steps from the central square. It dates from Frankish times, and paintings of 1521 cover its east and west walls. Since 1995 it has also kept the old icons and church treasures of the village. Do not confuse it with the UNESCO church of the same name in Pelendri.",
+            "The other churches are Agia Marina, from the 18th century, and the large new church of Agios Arsenios."
+          ]
+        },
+        {
+          "h": "Museums and the old sanatorium",
+          "p": [
+            "A restored mansion near the centre holds a museum of village life and nature: tools and household things of the last century, and stuffed birds and animals of the area. A second small museum is about the EOKA struggle of 1955–59, in which people from the village took part. Check the opening times before you go.",
+            "In British times a sanatorium for tuberculosis patients was built here, for the mountain air. After 1974 it became a regional hospital, today the Troodos Hospital."
+          ]
+        },
+        {
+          "h": "Apples, wine and the Madari ridge",
+          "p": [
+            "The cool slopes suit fruit trees: Cyprus Alive says the village grows about a third of the island's apples and pears. Kyperounda Winery, at about 1,200 m, shows its cellar by appointment.",
+            "Above the village rises the Madari ridge. Two marked trails start there, Teisia tis Madaris, a 3 km loop, and Doxa soi o Theos – Madari. Both have been closed since 17 December 2026 because of snow and landslides, until further notice."
+          ]
+        },
+        {
+          "h": "In winter",
+          "ul": [
+            "Expect frost and snow. The streets are steep, so wear shoes with grip and bring a warm jacket.",
+            "From late November to early January the village holds one of the island's Christmas villages, with sweets and drinks made from apples.",
+            "After snow the mountain roads can be icy: check the weather before you drive up."
+          ]
+        },
+        {
+          "h": "What to combine it with",
+          "p": [
+            "The Madari fire lookout, Adventure Mountain Park and the Troodos Observatory are a short drive away. Agros, the next village, is easy to add on the same day."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "How high is Kyperounta?", "a": "Between about 1,100 and 1,300 metres. Visit Cyprus calls it the third highest village on the island, so expect frost and snow in winter." },
+        { "q": "Are the trails near Kyperounta open?", "a": "Not at the moment. Teisia tis Madaris and Doxa soi o Theos – Madari have been closed since 17 December 2026 because of snow and landslides, until further notice." },
+        { "q": "What is Kyperounta known for?", "a": "Apples and wine, a chapel painted in 1521 and, in winter, its Christmas village." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Κυπερούντα: παρεκκλήσι του 1521, μουσεία, μονοπάτια",
+      "desc": "Η Κυπερούντα, κύριο χωριό της Πιτσιλιάς στα 1.100–1.300 μ.: παρεκκλήσι με τοιχογραφίες του 1521, δύο μικρά μουσεία, μήλα, οινοποιείο και η Μαδαρή.",
+      "lead": "Η Κυπερούντα είναι το κύριο χωριό της Πιτσιλιάς, απλωμένο σε απότομη πλαγιά στα 1.100 ως 1.300 μέτρα. Το Visit Cyprus τη χαρακτηρίζει τρίτο ψηλότερο χωριό του νησιού, και με περίπου 1.500 κατοίκους είναι από τα μεγαλύτερα ορεινά χωριά. Έρχεται κανείς για ένα παρεκκλήσι ζωγραφισμένο το 1521, τα μήλα και το κρασί των ψηλών πλαγιών και την κορυφογραμμή της Μαδαρής πάνω από τα σπίτια.",
+      "facts": [
+        { "k": "Υψόμετρο", "v": "1.100–1.300 μ." },
+        { "k": "Είσοδος", "v": "Η βόλτα στο χωριό είναι δωρεάν" },
+        { "k": "Από τη Λεμεσό", "v": "43–50 χλμ. (οι πηγές διαφέρουν)" },
+        { "k": "Γνωστή για", "v": "Μήλα και κρασί" },
+        { "k": "Μονοπάτια Μαδαρής", "v": "Κλειστά από τις 17 Δεκεμβρίου 2026" },
+        { "k": "Πόσο χρόνο", "v": "Δύο ώρες· μια ολόκληρη μέρα με Μαδαρή και Αγρό" }
+      ],
+      "body": [
+        {
+          "h": "Το παρεκκλήσι του Τιμίου Σταυρού",
+          "p": [
+            "Η παλαιότερη εκκλησία του χωριού είναι ο Τίμιος Σταυρός, ένα μικρό πέτρινο παρεκκλήσι με ξύλινη στέγη, λίγα βήματα από την κεντρική πλατεία. Χρονολογείται από τη Φραγκοκρατία, και τοιχογραφίες του 1521 καλύπτουν τον ανατολικό και τον δυτικό τοίχο. Από το 1995 φυλάει επίσης τις παλιές εικόνες και τα εκκλησιαστικά κειμήλια του χωριού. Μην τον μπερδέψετε με τον ομώνυμο ναό της UNESCO στο Πελέντρι.",
+            "Οι άλλες εκκλησίες είναι η Αγία Μαρίνα, του 18ου αιώνα, και ο μεγάλος νέος ναός του Αγίου Αρσενίου."
+          ]
+        },
+        {
+          "h": "Μουσεία και το παλιό σανατόριο",
+          "p": [
+            "Ένα αναστηλωμένο αρχοντικό κοντά στο κέντρο στεγάζει μουσείο της ζωής του χωριού και της φύσης: εργαλεία και οικιακά αντικείμενα του περασμένου αιώνα, και βαλσαμωμένα πουλιά και ζώα της περιοχής. Ένα δεύτερο μικρό μουσείο είναι αφιερωμένο στον αγώνα της ΕΟΚΑ του 1955–59, στον οποίο πήραν μέρος και κάτοικοι του χωριού. Ελέγξτε το ωράριο πριν πάτε.",
+            "Στα χρόνια της αγγλοκρατίας χτίστηκε εδώ σανατόριο για φυματικούς, για τον ορεινό αέρα. Μετά το 1974 έγινε περιφερειακό νοσοκομείο, το σημερινό Νοσοκομείο Τροόδους."
+          ]
+        },
+        {
+          "h": "Μήλα, κρασί και η Μαδαρή",
+          "p": [
+            "Οι δροσερές πλαγιές ευνοούν τα οπωροφόρα: κατά το Cyprus Alive, το χωριό παράγει περίπου το ένα τρίτο των μήλων και των αχλαδιών του νησιού. Το Kyperounda Winery, σε υψόμετρο περίπου 1.200 μ., δείχνει το κελάρι του κατόπιν ραντεβού.",
+            "Πάνω από το χωριό υψώνεται η κορυφογραμμή της Μαδαρής. Από εκεί ξεκινούν δύο σηματοδοτημένα μονοπάτια, τα Τείσια της Μαδαρής, κυκλική διαδρομή 3 χλμ., και το Δόξα σοι ο Θεός – Μαδαρή. Και τα δύο είναι κλειστά από τις 17 Δεκεμβρίου 2026 λόγω χιονιού και κατολισθήσεων, μέχρι νεωτέρας."
+          ]
+        },
+        {
+          "h": "Τον χειμώνα",
+          "ul": [
+            "Περιμένετε παγωνιά και χιόνι. Οι δρόμοι είναι ανηφορικοί, γι' αυτό φορέστε παπούτσια που πιάνουν και πάρτε ζεστό μπουφάν.",
+            "Από τα τέλη Νοεμβρίου ως τις αρχές Ιανουαρίου το χωριό στήνει ένα από τα χριστουγεννιάτικα χωριά του νησιού, με γλυκά και ποτά από μήλα.",
+            "Μετά από χιονόπτωση οι ορεινοί δρόμοι μπορεί να έχουν πάγο: δείτε τον καιρό πριν ανεβείτε."
+          ]
+        },
+        {
+          "h": "Τι να συνδυάσετε",
+          "p": [
+            "Το Πυροφυλάκιο της Μαδαρής, το Adventure Mountain Park και το Αστεροσκοπείο Τροόδους είναι σε μικρή απόσταση με το αυτοκίνητο. Ο Αγρός, το διπλανό χωριό, χωράει εύκολα στην ίδια μέρα."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Σε τι υψόμετρο είναι η Κυπερούντα;", "a": "Περίπου από 1.100 ως 1.300 μέτρα. Το Visit Cyprus τη χαρακτηρίζει τρίτο ψηλότερο χωριό του νησιού, οπότε τον χειμώνα περιμένετε παγωνιά και χιόνι." },
+        { "q": "Είναι ανοιχτά τα μονοπάτια κοντά στην Κυπερούντα;", "a": "Όχι αυτή την περίοδο. Τα Τείσια της Μαδαρής και το Δόξα σοι ο Θεός – Μαδαρή είναι κλειστά από τις 17 Δεκεμβρίου 2026 λόγω χιονιού και κατολισθήσεων, μέχρι νεωτέρας." },
+        { "q": "Για τι είναι γνωστή η Κυπερούντα;", "a": "Για τα μήλα και το κρασί της, για ένα παρεκκλήσι ζωγραφισμένο το 1521 και, τον χειμώνα, για το χριστουγεννιάτικο χωριό της." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Киперунда: часовня 1521 года, музеи и тропы Мадари",
+      "desc": "Киперунда, главная деревня Питсилии на высоте 1100–1300 м: часовня с росписями 1521 года, два маленьких музея, яблоки, винодельня, тропы Мадари, советы на зиму.",
+      "lead": "Киперунда — главная деревня района Питсилия, она раскинулась на крутом склоне на высоте от 1100 до 1300 метров. Visit Cyprus называет её третьей по высоте деревней острова, а с населением около 1500 человек это одна из самых больших горных деревень. Сюда едут ради часовни, расписанной в 1521 году, яблок и вина с высоких склонов и хребта Мадари над домами.",
+      "facts": [
+        { "k": "Высота", "v": "1100–1300 м" },
+        { "k": "Вход", "v": "Гулять по деревне бесплатно" },
+        { "k": "От Лимасола", "v": "43–50 км (источники расходятся)" },
+        { "k": "Чем известна", "v": "Яблоки и вино" },
+        { "k": "Тропы Мадари", "v": "Закрыты с 17 декабря 2026 года" },
+        { "k": "Сколько времени", "v": "Два часа; целый день вместе с Мадари и Агросом" }
+      ],
+      "body": [
+        {
+          "h": "Часовня Святого Креста",
+          "p": [
+            "Самая старая церковь деревни — Тимиос Ставрос, маленькая каменная часовня с деревянной крышей в нескольких шагах от центральной площади. Она стоит здесь со времён франков, а росписи 1521 года покрывают её восточную и западную стены. С 1995 года в ней хранятся и старые иконы и церковные реликвии деревни. Не путайте её с одноимённой церковью из списка ЮНЕСКО в Пелендри.",
+            "Другие церкви — Агия Марина XVIII века и большая новая церковь Агиос Арсениос."
+          ]
+        },
+        {
+          "h": "Музеи и старый санаторий",
+          "p": [
+            "В отреставрированном особняке недалеко от центра — музей деревенской жизни и природы: инструменты и домашняя утварь прошлого века, чучела птиц и животных этих мест. Второй маленький музей посвящён борьбе ЭОКА 1955–59 годов, в которой участвовали и жители деревни. Часы работы лучше проверить заранее.",
+            "При британцах здесь построили санаторий для больных туберкулёзом — ради горного воздуха. После 1974 года он стал районной больницей, сегодня это больница Троодоса."
+          ]
+        },
+        {
+          "h": "Яблоки, вино и хребет Мадари",
+          "p": [
+            "Прохладные склоны хороши для садов: по данным Cyprus Alive, деревня выращивает около трети всех яблок и груш острова. Винодельня Kyperounda Winery на высоте около 1200 м показывает свои погреба по записи.",
+            "Над деревней поднимается хребет Мадари. Оттуда начинаются две маркированные тропы: «Тисия тис Мадарис», кольцо 3 км, и «Докса сои о Теос» — Мадари. Обе закрыты с 17 декабря 2026 года из-за снега и оползней до особого распоряжения."
+          ]
+        },
+        {
+          "h": "Зимой",
+          "ul": [
+            "Будьте готовы к морозу и снегу. Улицы крутые, так что нужна нескользкая обувь и тёплая куртка.",
+            "С конца ноября до начала января в деревне работает одна из рождественских деревень острова — со сладостями и напитками из яблок.",
+            "После снегопада горные дороги бывают обледенелыми: проверьте погоду, прежде чем ехать."
+          ]
+        },
+        {
+          "h": "Что посмотреть заодно",
+          "p": [
+            "Пожарная вышка Мадари, Adventure Mountain Park и обсерватория Троодоса — в нескольких минутах езды. Соседнюю деревню Агрос легко добавить в тот же день."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "На какой высоте находится Киперунда?", "a": "Примерно от 1100 до 1300 метров. Visit Cyprus называет её третьей по высоте деревней острова, так что зимой здесь бывают морозы и снег." },
+        { "q": "Открыты ли тропы возле Киперунды?", "a": "Сейчас нет. «Тисия тис Мадарис» и «Докса сои о Теос» — Мадари закрыты с 17 декабря 2026 года из-за снега и оползней до особого распоряжения." },
+        { "q": "Чем известна Киперунда?", "a": "Яблоками и вином, часовней, расписанной в 1521 году, а зимой — рождественской деревней." }
+      ]
+    },
+    "he": {
+      "seoTitle": "קיפרונטה: קפלה מ־1521, מוזיאונים ושבילי מדרי",
+      "desc": "קיפרונטה, הכפר הראשי של פיטסיליה בגובה 1,100–1,300 מטר: קפלה עם ציורי קיר מ־1521, שני מוזיאונים קטנים, תפוחים, יקב, שבילי מדרי וטיפים לחורף.",
+      "lead": "קיפרונטה היא הכפר הראשי של אזור פיטסיליה, והיא פרושה על מדרון תלול בגובה 1,100 עד 1,300 מטר. Visit Cyprus מכנה אותה הכפר השלישי בגובהו באי, ועם כ־1,500 תושבים היא מהכפרים הגדולים בהרים. באים לכאן בשביל קפלה שצוירה ב־1521, התפוחים והיין של המדרונות הגבוהים ורכס מדרי שמעל הבתים.",
+      "facts": [
+        { "k": "גובה", "v": "1,100–1,300 מטר" },
+        { "k": "כניסה", "v": "הטיול בכפר בחינם" },
+        { "k": "מלימסול", "v": "43–50 ק״מ (המקורות חלוקים)" },
+        { "k": "ידועה ב", "v": "תפוחים ויין" },
+        { "k": "שבילי מדרי", "v": "סגורים מאז 17 בדצמבר 2026" },
+        { "k": "כמה זמן", "v": "שעתיים; יום שלם עם מדרי ואגרוס" }
+      ],
+      "body": [
+        {
+          "h": "קפלת הצלב הקדוש",
+          "p": [
+            "הכנסייה העתיקה בכפר היא טימיוס סטברוס, קפלת אבן קטנה עם גג עץ, כמה צעדים מהכיכר המרכזית. היא מתקופת השלטון הפרנקי, וציורי קיר משנת 1521 מכסים את הקירות המזרחי והמערבי. מאז 1995 שמורים בה גם האיקונות הישנות ואוצרות הכנסייה של הכפר. אל תתבלבלו עם הכנסייה בעלת אותו שם שברשימת אונסק״ו, בכפר פלנדרי.",
+            "הכנסיות האחרות הן אגיה מרינה מהמאה ה־18 והכנסייה החדשה והגדולה של אגיוס ארסניוס."
+          ]
+        },
+        {
+          "h": "מוזיאונים והסנטוריום הישן",
+          "p": [
+            "באחוזה משוחזרת ליד המרכז שוכן מוזיאון של חיי הכפר והטבע: כלי עבודה וחפצי בית מהמאה הקודמת, וציפורים ובעלי חיים ממולאים מהאזור. מוזיאון קטן שני מוקדש למאבק ארגון EOKA בשנים 1955–59, שבו השתתפו גם תושבי הכפר. בדקו את שעות הפתיחה לפני שאתם יוצאים.",
+            "בתקופת השלטון הבריטי נבנה כאן סנטוריום לחולי שחפת, בזכות אוויר ההרים. אחרי 1974 הוא הפך לבית חולים אזורי, והיום זה בית החולים טרודוס."
+          ]
+        },
+        {
+          "h": "תפוחים, יין ורכס מדרי",
+          "p": [
+            "המדרונות הקרירים טובים לעצי פרי: לפי Cyprus Alive, הכפר מגדל כשליש מהתפוחים והאגסים של האי. היקב Kyperounda Winery, בגובה של כ־1,200 מטר, מראה את המרתף שלו בתיאום מראש.",
+            "מעל הכפר מתנשא רכס מדרי. משם יוצאים שני שבילים מסומנים: טייסיה טיס מדריס, מסלול מעגלי של 3 ק״מ, ודוקסה סוי או תאוס – מדרי. שניהם סגורים מאז 17 בדצמבר 2026 בגלל שלג ומפולות, עד להודעה חדשה."
+          ]
+        },
+        {
+          "h": "בחורף",
+          "ul": [
+            "צפו לכפור ולשלג. הרחובות תלולים, אז נעלו נעליים שלא מחליקות וקחו מעיל חם.",
+            "מסוף נובמבר עד תחילת ינואר פועל בכפר אחד מכפרי חג המולד של האי, עם ממתקים ומשקאות מתפוחים.",
+            "אחרי שלג הכבישים בהרים עלולים להיות קפואים: בדקו את מזג האוויר לפני שאתם עולים."
+          ]
+        },
+        {
+          "h": "מה לשלב",
+          "p": [
+            "מגדל התצפית לשריפות במדרי, Adventure Mountain Park והמצפה האסטרונומי של טרודוס נמצאים במרחק נסיעה קצרה. את אגרוס, הכפר השכן, קל להוסיף באותו יום."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "באיזה גובה נמצאת קיפרונטה?", "a": "בערך בין 1,100 ל־1,300 מטר. Visit Cyprus מכנה אותה הכפר השלישי בגובהו באי, ולכן בחורף יש כפור ושלג." },
+        { "q": "האם השבילים ליד קיפרונטה פתוחים?", "a": "לא כרגע. טייסיה טיס מדריס ודוקסה סוי או תאוס – מדרי סגורים מאז 17 בדצמבר 2026 בגלל שלג ומפולות, עד להודעה חדשה." },
+        { "q": "במה ידועה קיפרונטה?", "a": "בתפוחים וביין, בקפלה שצוירה ב־1521, ובחורף בכפר חג המולד שלה." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Kyperounta: kaplica z 1521 roku, muzea i szlaki Madari",
+      "desc": "Kyperounta, główna wieś Pitsilii na wysokości 1100–1300 m: kaplica z malowidłami z 1521 roku, dwa małe muzea, jabłka, winiarnia, szlaki Madari i rady na zimę.",
+      "lead": "Kyperounta to główna wieś regionu Pitsilia, rozłożona na stromym zboczu na wysokości od 1100 do 1300 metrów. Visit Cyprus nazywa ją trzecią najwyżej położoną wsią wyspy, a z około 1500 mieszkańcami jest jedną z największych wsi w górach. Przyjeżdża się tu dla kaplicy pomalowanej w 1521 roku, jabłek i wina z wysokich zboczy oraz grzbietu Madari nad domami.",
+      "facts": [
+        { "k": "Wysokość", "v": "1100–1300 m" },
+        { "k": "Wstęp", "v": "Spacer po wsi jest bezpłatny" },
+        { "k": "Z Limassol", "v": "43–50 km (źródła się różnią)" },
+        { "k": "Słynie z", "v": "Jabłek i wina" },
+        { "k": "Szlaki Madari", "v": "Zamknięte od 17 grudnia 2026 roku" },
+        { "k": "Ile czasu", "v": "Dwie godziny; cały dzień z Madari i Agros" }
+      ],
+      "body": [
+        {
+          "h": "Kaplica Świętego Krzyża",
+          "p": [
+            "Najstarszy kościół we wsi to Timios Stavros, mała kamienna kaplica z drewnianym dachem, kilka kroków od głównego placu. Pochodzi z czasów frankijskich, a malowidła z 1521 roku pokrywają jej wschodnią i zachodnią ścianę. Od 1995 roku przechowuje też dawne ikony i skarby kościelne wsi. Nie myl jej z kościołem o tej samej nazwie z listy UNESCO, który stoi w Pelendri.",
+            "Pozostałe kościoły to Agia Marina z XVIII wieku i duży nowy kościół Agios Arsenios."
+          ]
+        },
+        {
+          "h": "Muzea i dawne sanatorium",
+          "p": [
+            "W odnowionej rezydencji niedaleko centrum mieści się muzeum życia wsi i przyrody: narzędzia i sprzęty domowe z ubiegłego wieku oraz wypchane ptaki i zwierzęta z okolicy. Drugie małe muzeum poświęcone jest walce EOKA z lat 1955–59, w której brali udział także mieszkańcy wsi. Sprawdź godziny otwarcia przed wyjazdem.",
+            "Za czasów brytyjskich zbudowano tu sanatorium dla chorych na gruźlicę, ze względu na górskie powietrze. Po 1974 roku stało się szpitalem regionalnym, dziś to szpital Troodos."
+          ]
+        },
+        {
+          "h": "Jabłka, wino i grzbiet Madari",
+          "p": [
+            "Chłodne zbocza sprzyjają sadom: według Cyprus Alive wieś uprawia około jednej trzeciej jabłek i gruszek całej wyspy. Kyperounda Winery, na wysokości około 1200 m, pokazuje swoją piwnicę po wcześniejszym umówieniu.",
+            "Nad wsią wznosi się grzbiet Madari. Zaczynają się tam dwa oznakowane szlaki: Teisia tis Madaris, 3-kilometrowa pętla, oraz Doxa soi o Theos – Madari. Oba są zamknięte od 17 grudnia 2026 roku z powodu śniegu i osuwisk, do odwołania."
+          ]
+        },
+        {
+          "h": "Zimą",
+          "ul": [
+            "Licz się z mrozem i śniegiem. Ulice są strome, więc załóż buty z dobrą podeszwą i weź ciepłą kurtkę.",
+            "Od końca listopada do początku stycznia działa tu jedna z bożonarodzeniowych wiosek wyspy, ze słodyczami i napojami z jabłek.",
+            "Po opadach śniegu górskie drogi bywają oblodzone: sprawdź pogodę przed wyjazdem."
+          ]
+        },
+        {
+          "h": "Co połączyć z wizytą",
+          "p": [
+            "Przeciwpożarowa wieża obserwacyjna Madari, Adventure Mountain Park i Obserwatorium Troodos są niedaleko samochodem. Sąsiednią wieś Agros łatwo dodać tego samego dnia."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Na jakiej wysokości leży Kyperounta?", "a": "Mniej więcej od 1100 do 1300 metrów. Visit Cyprus nazywa ją trzecią najwyżej położoną wsią wyspy, więc zimą bywa tu mróz i śnieg." },
+        { "q": "Czy szlaki koło Kyperounty są otwarte?", "a": "Obecnie nie. Teisia tis Madaris i Doxa soi o Theos – Madari są zamknięte od 17 grudnia 2026 roku z powodu śniegu i osuwisk, do odwołania." },
+        { "q": "Z czego słynie Kyperounta?", "a": "Z jabłek i wina, z kaplicy pomalowanej w 1521 roku, a zimą z bożonarodzeniowej wioski." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Kyperounta: Kapelle von 1521, Museen und Madari-Wege",
+      "desc": "Kyperounta, Hauptdorf von Pitsilia auf 1.100–1.300 m: eine 1521 ausgemalte Kapelle, kleine Museen, Äpfel, ein Weingut, die Madari-Wege und Wintertipps.",
+      "lead": "Kyperounta ist das Hauptdorf der Region Pitsilia und zieht sich auf 1.100 bis 1.300 Metern einen steilen Hang hinauf. Visit Cyprus nennt es das dritthöchste Dorf der Insel, und mit rund 1.500 Einwohnern gehört es zu den größten Bergdörfern. Man kommt wegen einer 1521 ausgemalten Kapelle, wegen der Äpfel und des Weins der hohen Hänge und wegen des Madari-Kamms über den Häusern.",
+      "facts": [
+        { "k": "Höhe", "v": "1.100–1.300 m" },
+        { "k": "Eintritt", "v": "Der Spaziergang durchs Dorf ist frei" },
+        { "k": "Ab Limassol", "v": "43–50 km (die Quellen sind uneins)" },
+        { "k": "Bekannt für", "v": "Äpfel und Wein" },
+        { "k": "Madari-Wege", "v": "Gesperrt seit dem 17. Dezember 2026" },
+        { "k": "Zeitbedarf", "v": "Zwei Stunden; ein ganzer Tag mit Madari und Agros" }
+      ],
+      "body": [
+        {
+          "h": "Die Kapelle des Heiligen Kreuzes",
+          "p": [
+            "Die älteste Kirche des Dorfes ist Timios Stavros, eine kleine Steinkapelle mit Holzdach, ein paar Schritte vom Hauptplatz. Sie stammt aus fränkischer Zeit, und Malereien von 1521 bedecken ihre Ost- und Westwand. Seit 1995 bewahrt sie auch die alten Ikonen und Kirchenschätze des Dorfes. Nicht zu verwechseln mit der gleichnamigen UNESCO-Kirche in Pelendri.",
+            "Die anderen Kirchen sind Agia Marina aus dem 18. Jahrhundert und die große neue Kirche Agios Arsenios."
+          ]
+        },
+        {
+          "h": "Museen und das alte Sanatorium",
+          "p": [
+            "Ein restauriertes Herrenhaus nahe der Ortsmitte beherbergt ein Museum für Dorfleben und Natur: Werkzeuge und Hausrat aus dem letzten Jahrhundert sowie ausgestopfte Vögel und Tiere der Gegend. Ein zweites kleines Museum ist dem EOKA-Kampf von 1955–59 gewidmet, an dem sich auch Menschen aus dem Dorf beteiligten. Prüfen Sie vorher die Öffnungszeiten.",
+            "In britischer Zeit wurde hier wegen der Bergluft ein Sanatorium für Tuberkulosekranke gebaut. Nach 1974 wurde daraus ein Regionalkrankenhaus, heute das Troodos-Krankenhaus."
+          ]
+        },
+        {
+          "h": "Äpfel, Wein und der Madari-Kamm",
+          "p": [
+            "Die kühlen Hänge sind gut für Obstbäume: Laut Cyprus Alive wächst hier etwa ein Drittel der Äpfel und Birnen der Insel. Kyperounda Winery auf rund 1.200 m zeigt ihren Keller nach Vereinbarung.",
+            "Über dem Dorf erhebt sich der Madari-Kamm. Dort beginnen zwei markierte Wege: Teisia tis Madaris, eine 3 km lange Runde, und Doxa soi o Theos – Madari. Beide sind seit dem 17. Dezember 2026 wegen Schnee und Erdrutschen bis auf Weiteres gesperrt."
+          ]
+        },
+        {
+          "h": "Im Winter",
+          "ul": [
+            "Rechnen Sie mit Frost und Schnee. Die Straßen sind steil, also Schuhe mit gutem Profil und eine warme Jacke mitnehmen.",
+            "Von Ende November bis Anfang Januar gibt es hier eines der Weihnachtsdörfer der Insel, mit Süßem und Getränken aus Äpfeln.",
+            "Nach Schneefall können die Bergstraßen vereist sein: Schauen Sie vor der Fahrt aufs Wetter."
+          ]
+        },
+        {
+          "h": "Was sich verbinden lässt",
+          "p": [
+            "Der Feuerwachturm Madari, der Adventure Mountain Park und das Troodos-Observatorium sind eine kurze Fahrt entfernt. Das Nachbardorf Agros lässt sich leicht am selben Tag anschließen."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Wie hoch liegt Kyperounta?", "a": "Ungefähr zwischen 1.100 und 1.300 Metern. Visit Cyprus nennt es das dritthöchste Dorf der Insel, im Winter gibt es also Frost und Schnee." },
+        { "q": "Sind die Wege bei Kyperounta offen?", "a": "Derzeit nicht. Teisia tis Madaris und Doxa soi o Theos – Madari sind seit dem 17. Dezember 2026 wegen Schnee und Erdrutschen bis auf Weiteres gesperrt." },
+        { "q": "Wofür ist Kyperounta bekannt?", "a": "Für Äpfel und Wein, eine 1521 ausgemalte Kapelle und im Winter für sein Weihnachtsdorf." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Kyperounta: kapell från 1521, museer och Madarilederna",
+      "desc": "Kyperounta, huvudbyn i Pitsilia på 1 100–1 300 m: ett kapell målat 1521, två små museer, äpplen, ett vineri, lederna på Madari och tips för vintern.",
+      "lead": "Kyperounta är huvudbyn i regionen Pitsilia och klättrar uppför en brant sluttning på 1 100 till 1 300 meter. Visit Cyprus kallar den öns tredje högst belägna by, och med omkring 1 500 invånare är den en av de största byarna i bergen. Man kommer hit för ett kapell som målades 1521, äpplena och vinet från de höga sluttningarna och Madarikammen ovanför husen.",
+      "facts": [
+        { "k": "Höjd", "v": "1 100–1 300 m" },
+        { "k": "Inträde", "v": "Gratis att promenera i byn" },
+        { "k": "Från Limassol", "v": "43–50 km (källorna skiljer sig)" },
+        { "k": "Känd för", "v": "Äpplen och vin" },
+        { "k": "Madarilederna", "v": "Stängda sedan den 17 december 2026" },
+        { "k": "Hur länge", "v": "Två timmar; en hel dag med Madari och Agros" }
+      ],
+      "body": [
+        {
+          "h": "Heliga korsets kapell",
+          "p": [
+            "Byns äldsta kyrka är Timios Stavros, ett litet stenkapell med trätak några steg från stora torget. Det är från den frankiska tiden, och målningar från 1521 täcker dess östra och västra vägg. Sedan 1995 förvarar det också byns gamla ikoner och kyrkskatter. Blanda inte ihop det med kyrkan med samma namn på Unescos lista, som ligger i Pelendri.",
+            "De andra kyrkorna är Agia Marina från 1700-talet och den stora nya kyrkan Agios Arsenios."
+          ]
+        },
+        {
+          "h": "Museer och det gamla sanatoriet",
+          "p": [
+            "I en restaurerad herrgård nära centrum finns ett museum om byliv och natur: verktyg och husgeråd från förra seklet, och uppstoppade fåglar och djur från trakten. Ett andra litet museum handlar om EOKA-kampen 1955–59, där också folk från byn deltog. Kolla öppettiderna innan du åker.",
+            "Under den brittiska tiden byggdes här ett sanatorium för tuberkulossjuka, för bergsluftens skull. Efter 1974 blev det ett regionsjukhus, i dag Troodossjukhuset."
+          ]
+        },
+        {
+          "h": "Äpplen, vin och Madarikammen",
+          "p": [
+            "De svala sluttningarna passar fruktträd: enligt Cyprus Alive odlar byn ungefär en tredjedel av öns äpplen och päron. Kyperounda Winery, på omkring 1 200 m, visar sin källare efter bokning.",
+            "Ovanför byn reser sig Madarikammen. Där börjar två markerade leder: Teisia tis Madaris, en slinga på 3 km, och Doxa soi o Theos – Madari. Båda är stängda sedan den 17 december 2026 på grund av snö och jordskred, tills vidare."
+          ]
+        },
+        {
+          "h": "På vintern",
+          "ul": [
+            "Räkna med frost och snö. Gatorna är branta, så ta skor med bra grepp och en varm jacka.",
+            "Från slutet av november till början av januari finns här en av öns julbyar, med godsaker och drycker av äpplen.",
+            "Efter snöfall kan bergsvägarna vara isiga: kolla vädret innan du kör upp."
+          ]
+        },
+        {
+          "h": "Att kombinera med",
+          "p": [
+            "Brandtornet på Madari, Adventure Mountain Park och Troodos Observatory ligger en kort bilresa bort. Grannbyn Agros är lätt att lägga till samma dag."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Hur högt ligger Kyperounta?", "a": "Ungefär mellan 1 100 och 1 300 meter. Visit Cyprus kallar den öns tredje högst belägna by, så på vintern blir det frost och snö." },
+        { "q": "Är lederna vid Kyperounta öppna?", "a": "Inte just nu. Teisia tis Madaris och Doxa soi o Theos – Madari är stängda sedan den 17 december 2026 på grund av snö och jordskred, tills vidare." },
+        { "q": "Vad är Kyperounta känd för?", "a": "Äpplen och vin, ett kapell som målades 1521 och, på vintern, sin julby." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Kyperounta: capela din 1521, muzee și traseele Madari",
+      "desc": "Kyperounta, satul principal din Pitsilia, la 1.100–1.300 m: o capelă pictată în 1521, două muzee mici, mere, o cramă, traseele de pe Madari și sfaturi de iarnă.",
+      "lead": "Kyperounta este satul principal al regiunii Pitsilia, întins pe o pantă abruptă la 1.100–1.300 de metri. Visit Cyprus îl numește al treilea cel mai înalt sat al insulei, iar cu circa 1.500 de locuitori este unul dintre cele mai mari sate de munte. Oamenii vin pentru o capelă pictată în 1521, pentru merele și vinul de pe pantele înalte și pentru creasta Madari de deasupra caselor.",
+      "facts": [
+        { "k": "Altitudine", "v": "1.100–1.300 m" },
+        { "k": "Intrare", "v": "Plimbarea prin sat e gratuită" },
+        { "k": "De la Limassol", "v": "43–50 km (sursele diferă)" },
+        { "k": "Cunoscut pentru", "v": "Mere și vin" },
+        { "k": "Traseele Madari", "v": "Închise din 17 decembrie 2026" },
+        { "k": "Cât timp", "v": "Două ore; o zi întreagă cu Madari și Agros" }
+      ],
+      "body": [
+        {
+          "h": "Capela Sfintei Cruci",
+          "p": [
+            "Cea mai veche biserică a satului este Timios Stavros, o capelă mică de piatră cu acoperiș de lemn, la câțiva pași de piața centrală. Datează din perioada francă, iar picturi din 1521 îi acoperă pereții de est și de vest. Din 1995 păstrează și icoanele vechi și odoarele bisericești ale satului. Nu o confunda cu biserica omonimă din lista UNESCO, aflată în Pelendri.",
+            "Celelalte biserici sunt Agia Marina, din secolul al XVIII-lea, și marea biserică nouă Agios Arsenios."
+          ]
+        },
+        {
+          "h": "Muzee și vechiul sanatoriu",
+          "p": [
+            "Un conac restaurat lângă centru găzduiește un muzeu al vieții satului și al naturii: unelte și obiecte de casă din secolul trecut, plus păsări și animale împăiate din zonă. Un al doilea muzeu mic este dedicat luptei EOKA din 1955–59, la care au luat parte și oameni din sat. Verifică programul înainte să pleci.",
+            "Pe vremea britanicilor s-a construit aici un sanatoriu pentru bolnavii de tuberculoză, pentru aerul de munte. După 1974 a devenit spital regional, astăzi Spitalul Troodos."
+          ]
+        },
+        {
+          "h": "Mere, vin și creasta Madari",
+          "p": [
+            "Pantele răcoroase sunt bune pentru livezi: potrivit Cyprus Alive, satul produce cam o treime din merele și perele insulei. Kyperounda Winery, la circa 1.200 m, își arată crama cu programare.",
+            "Deasupra satului se înalță creasta Madari. De acolo pornesc două trasee marcate: Teisia tis Madaris, o buclă de 3 km, și Doxa soi o Theos – Madari. Amândouă sunt închise din 17 decembrie 2026 din cauza zăpezii și a alunecărilor de teren, până la noi dispoziții."
+          ]
+        },
+        {
+          "h": "Iarna",
+          "ul": [
+            "Așteaptă-te la îngheț și zăpadă. Străzile sunt abrupte, așa că ia încălțăminte care nu alunecă și o geacă groasă.",
+            "De la sfârșitul lui noiembrie până la începutul lui ianuarie, satul găzduiește unul dintre satele de Crăciun ale insulei, cu dulciuri și băuturi din mere.",
+            "După ninsoare, drumurile de munte pot fi înghețate: verifică vremea înainte să urci."
+          ]
+        },
+        {
+          "h": "Ce să mai vezi",
+          "p": [
+            "Foișorul de foc Madari, Adventure Mountain Park și Observatorul Troodos sunt la un drum scurt cu mașina. Satul vecin Agros se poate adăuga ușor în aceeași zi."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "La ce altitudine e Kyperounta?", "a": "Cam între 1.100 și 1.300 de metri. Visit Cyprus îl numește al treilea cel mai înalt sat al insulei, deci iarna e ger și zăpadă." },
+        { "q": "Sunt deschise traseele de lângă Kyperounta?", "a": "Nu în acest moment. Teisia tis Madaris și Doxa soi o Theos – Madari sunt închise din 17 decembrie 2026 din cauza zăpezii și a alunecărilor de teren, până la noi dispoziții." },
+        { "q": "Pentru ce e cunoscută Kyperounta?", "a": "Pentru mere și vin, pentru o capelă pictată în 1521 și, iarna, pentru satul său de Crăciun." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Kyperounta : chapelle de 1521, musées, sentiers de Madari",
+      "desc": "Kyperounta, village principal du Pitsilia entre 1 100 et 1 300 m : une chapelle peinte en 1521, deux petits musées, des pommes, une cave, la crête de Madari.",
+      "lead": "Kyperounta est le village principal de la région du Pitsilia, étalé sur une pente raide entre 1 100 et 1 300 mètres. Visit Cyprus le présente comme le troisième village le plus haut de l'île, et avec environ 1 500 habitants c'est l'un des plus grands villages de montagne. On y vient pour une chapelle peinte en 1521, les pommes et le vin des hautes pentes, et la crête de Madari au-dessus des maisons.",
+      "facts": [
+        { "k": "Altitude", "v": "1 100–1 300 m" },
+        { "k": "Entrée", "v": "Promenade libre dans le village" },
+        { "k": "Depuis Limassol", "v": "43 à 50 km (selon les sources)" },
+        { "k": "Connu pour", "v": "Ses pommes et son vin" },
+        { "k": "Sentiers de Madari", "v": "Fermés depuis le 17 décembre 2026" },
+        { "k": "Combien de temps", "v": "Deux heures ; une journée avec Madari et Agros" }
+      ],
+      "body": [
+        {
+          "h": "La chapelle de la Sainte-Croix",
+          "p": [
+            "La plus vieille église du village est Timios Stavros, une petite chapelle en pierre au toit de bois, à quelques pas de la place centrale. Elle date de l'époque franque, et des peintures de 1521 couvrent ses murs est et ouest. Depuis 1995, elle garde aussi les anciennes icônes et le trésor d'église du village. Ne la confondez pas avec l'église du même nom inscrite à l'UNESCO, qui se trouve à Pelendri.",
+            "Les autres églises sont Agia Marina, du XVIIIe siècle, et la grande église neuve d'Agios Arsenios."
+          ]
+        },
+        {
+          "h": "Musées et ancien sanatorium",
+          "p": [
+            "Une demeure restaurée près du centre abrite un musée de la vie du village et de la nature : outils et objets de la maison du siècle dernier, oiseaux et animaux naturalisés de la région. Un second petit musée est consacré à la lutte de l'EOKA de 1955–59, à laquelle des habitants du village ont pris part. Vérifiez les horaires avant de partir.",
+            "À l'époque britannique, on a construit ici un sanatorium pour les malades de la tuberculose, pour l'air de la montagne. Après 1974, il est devenu un hôpital régional, aujourd'hui l'hôpital du Troodos."
+          ]
+        },
+        {
+          "h": "Pommes, vin et crête de Madari",
+          "p": [
+            "Les pentes fraîches conviennent aux vergers : selon Cyprus Alive, le village produit environ un tiers des pommes et des poires de l'île. Kyperounda Winery, vers 1 200 m, fait visiter sa cave sur rendez-vous.",
+            "Au-dessus du village s'élève la crête de Madari. Deux sentiers balisés y partent : Teisia tis Madaris, une boucle de 3 km, et Doxa soi o Theos – Madari. Les deux sont fermés depuis le 17 décembre 2026 à cause de la neige et des glissements de terrain, jusqu'à nouvel ordre."
+          ]
+        },
+        {
+          "h": "En hiver",
+          "ul": [
+            "Attendez-vous au gel et à la neige. Les rues sont raides : prenez des chaussures qui accrochent et une veste chaude.",
+            "De fin novembre à début janvier, le village accueille l'un des villages de Noël de l'île, avec des douceurs et des boissons à base de pommes.",
+            "Après la neige, les routes de montagne peuvent être verglacées : regardez la météo avant de monter."
+          ]
+        },
+        {
+          "h": "À combiner avec",
+          "p": [
+            "La tour de guet de Madari, l'Adventure Mountain Park et l'observatoire du Troodos sont à quelques minutes en voiture. Agros, le village voisin, s'ajoute facilement le même jour."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "À quelle altitude se trouve Kyperounta ?", "a": "Entre 1 100 et 1 300 mètres environ. Visit Cyprus le présente comme le troisième village le plus haut de l'île : en hiver, il gèle et il neige." },
+        { "q": "Les sentiers près de Kyperounta sont-ils ouverts ?", "a": "Pas en ce moment. Teisia tis Madaris et Doxa soi o Theos – Madari sont fermés depuis le 17 décembre 2026 à cause de la neige et des glissements de terrain, jusqu'à nouvel ordre." },
+        { "q": "Pourquoi Kyperounta est-il connu ?", "a": "Pour ses pommes et son vin, une chapelle peinte en 1521 et, en hiver, son village de Noël." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Kyperounta: 1521-es kápolna, múzeumok, Madari-ösvények",
+      "desc": "Kyperounta, Pitsilia fő faluja 1100–1300 méteren: 1521-ben kifestett kápolna, két kis múzeum, alma, pincészet, a Madari ösvényei és téli tanácsok.",
+      "lead": "Kyperounta Pitsilia vidékének fő faluja, egy meredek lejtőn terül el 1100 és 1300 méter között. A Visit Cyprus a sziget harmadik legmagasabban fekvő falujának nevezi, és nagyjából 1500 lakosával a legnagyobb hegyi falvak közé tartozik. Egy 1521-ben kifestett kápolna, a magas lejtők almája és bora, valamint a házak fölötti Madari-gerinc miatt érdemes eljönni.",
+      "facts": [
+        { "k": "Magasság", "v": "1100–1300 m" },
+        { "k": "Belépés", "v": "A faluban sétálni ingyenes" },
+        { "k": "Limassolból", "v": "43–50 km (a források eltérnek)" },
+        { "k": "Híres", "v": "Almájáról és boráról" },
+        { "k": "Madari-ösvények", "v": "2026. december 17. óta zárva" },
+        { "k": "Mennyi idő", "v": "Két óra; egy egész nap a Madarival és Agrosszal" }
+      ],
+      "body": [
+        {
+          "h": "A Szent Kereszt-kápolna",
+          "p": [
+            "A falu legrégebbi temploma a Timios Stavros, egy kis kőkápolna fatetővel, néhány lépésre a főtértől. A frank korból való, keleti és nyugati falát 1521-es festmények borítják. 1995 óta a falu régi ikonjait és egyházi kincseit is itt őrzik. Ne tévessze össze az azonos nevű, UNESCO-listás templommal, amely Pelendriben áll.",
+            "A többi templom a 18. századi Agia Marina és az új, nagy Agios Arsenios-templom."
+          ]
+        },
+        {
+          "h": "Múzeumok és a régi szanatórium",
+          "p": [
+            "A központ közelében egy felújított kúriában a falusi élet és a természet múzeuma működik: a múlt század szerszámai és háztartási tárgyai, valamint a környék kitömött madarai és állatai. Egy második kis múzeum az 1955–59-es EOKA-harcnak állít emléket, amelyben a falu lakói is részt vettek. Indulás előtt nézze meg a nyitvatartást.",
+            "A brit időkben tüdőbetegeknek szanatóriumot építettek itt, a hegyi levegő miatt. 1974 után regionális kórház lett, ma Troodosi Kórház a neve."
+          ]
+        },
+        {
+          "h": "Alma, bor és a Madari-gerinc",
+          "p": [
+            "A hűvös lejtők kedveznek a gyümölcsfáknak: a Cyprus Alive szerint a falu termeszti a sziget almájának és körtéjének nagyjából harmadát. A mintegy 1200 méteren álló Kyperounda Winery előzetes bejelentkezéssel mutatja meg a pincéjét.",
+            "A falu fölé a Madari-gerinc magasodik. Innen indul két jelzett ösvény: a Teisia tis Madaris, egy 3 km-es kör, és a Doxa soi o Theos – Madari. Mindkettő 2026. december 17. óta zárva van hó és földcsuszamlások miatt, további intézkedésig."
+          ]
+        },
+        {
+          "h": "Télen",
+          "ul": [
+            "Fagyra és hóra lehet számítani. Az utcák meredekek, ezért jól tapadó cipőt és meleg kabátot vigyen.",
+            "November végétől január elejéig itt működik a sziget egyik karácsonyi faluja, almából készült édességekkel és italokkal.",
+            "Havazás után a hegyi utak jegesek lehetnek: indulás előtt nézze meg az időjárást."
+          ]
+        },
+        {
+          "h": "Mivel érdemes összekötni",
+          "p": [
+            "A Madari tűzfigyelő torony, az Adventure Mountain Park és a Troodosi Obszervatórium rövid autóútra van. A szomszédos Agros könnyen belefér ugyanabba a napba."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Milyen magasan fekszik Kyperounta?", "a": "Nagyjából 1100 és 1300 méter között. A Visit Cyprus a sziget harmadik legmagasabban fekvő falujának nevezi, így télen fagy és hó várható." },
+        { "q": "Nyitva vannak a Kyperounta melletti ösvények?", "a": "Jelenleg nem. A Teisia tis Madaris és a Doxa soi o Theos – Madari 2026. december 17. óta zárva van hó és földcsuszamlások miatt, további intézkedésig." },
+        { "q": "Miről híres Kyperounta?", "a": "Almájáról és boráról, egy 1521-ben kifestett kápolnáról, télen pedig a karácsonyi falujáról." }
+      ]
+    }
+  }
+}

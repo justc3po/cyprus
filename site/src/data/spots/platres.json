@@ -1,0 +1,981 @@
+{
+  "id": "platres",
+  "tone": "terra",
+  "more": [
+    {
+      "kind": "hike",
+      "path": "kalidonia-caledonia-waterfall"
+    },
+    {
+      "kind": "hike",
+      "path": "millomeris-waterfall"
+    },
+    {
+      "kind": "hike",
+      "path": "psilo-dentro-pouziaris"
+    },
+    {
+      "kind": "place",
+      "path": "pendeli-resort"
+    },
+    {
+      "kind": "hotel",
+      "path": "semiramis-platres"
+    },
+    {
+      "kind": "food",
+      "path": "troodos/psilo-dendro"
+    },
+    {
+      "kind": "winery",
+      "path": "troodos/lambouri-winery"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: Platres village",
+      "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/platres-village-2/"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia: Platres",
+      "url": "https://en.wikipedia.org/wiki/Platres"
+    },
+    {
+      "kind": "official",
+      "name": "Department of Forests: closed nature trails in Troodos from 17 December 2026 (gov.cy, in Greek)",
+      "url": "https://www.gov.cy/georgia-agrotiki-anaptyxi-perivallon/anakoinosi-tou-tmimatos-dason-anaforika-me-kleista-monopatia-meletis-tis-fysis/",
+      "date": "2026-12"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides",
+      "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides",
+      "date": "2026-12-15"
+    },
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: Kalidonia nature trail",
+      "url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/kalidonia-linear-lemesos-limassol-district-troodos-forest-nature-trail/"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Keeping a nation cool (the Forest Park Hotel at 75)",
+      "url": "https://archive.cyprus-mail.com/?p=632701",
+      "date": "2011-07-03"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Historic Platres hotel set for new era",
+      "url": "https://www.cyprus-mail.com/2024/03/10/historic-platres-hotel-set-for-new-era",
+      "date": "2024-03-10"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Past glories of Platres feature in new book",
+      "url": "https://cyprus-mail.com/2021/08/15/past-glories-of-platres-feature-in-new-book",
+      "date": "2021-08-15"
+    },
+    {
+      "kind": "site",
+      "name": "The Daphne du Maurier website: Last night I dreamt I went to Platres again",
+      "url": "https://www.dumaurier.org/menu_page.php?id=187",
+      "date": "2021-07"
+    },
+    {
+      "kind": "guide",
+      "name": "Open University of Cyprus, Eumenides database: Seferis, Logbook III (Helen, 1955)",
+      "url": "https://eumenides.ouc.ac.cy/collection/poets/george-seferis/logbook-iii"
+    },
+    {
+      "kind": "guide",
+      "name": "All About Limassol: Platres village",
+      "url": "https://www.allaboutlimassol.com/en/platres"
+    },
+    {
+      "kind": "listing",
+      "name": "Cyprus Island: Giorgos Seferis Hall, Platres",
+      "url": "https://www.cyprusisland.net/cultural-services/giorgos-seferis-hall?page=1"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: exhibition at the Giorgos Seferis Cultural Centre in Platres",
+      "url": "https://cyprus-mail.com/2024/06/28/exhibition-looks-back-on-lifes-work-of-printmaker-hambis",
+      "date": "2024-06-28"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Mountain roads partially closed due to snowfall",
+      "url": "https://cyprus-mail.com/2026/12/08/mountain-roads-partially-closed-due-to-snowfall",
+      "date": "2026-12-08"
+    },
+    {
+      "kind": "site",
+      "name": "Cyprus Ski Club: pistes and roads today",
+      "url": "https://cyprusski.com/piste-road-conditions",
+      "date": "2026-12-29"
+    },
+    {
+      "kind": "listing",
+      "name": "Timey: EMEL bus 64, Limassol – Troodos, stops",
+      "url": "https://thetimey.com/cyprus/limassol/emel/timetables/64-bus-lemesos-saittas-moniatis-troodos-botanic-garden",
+      "date": "2026-12-29"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Not for the faint-hearted, a bus trip to the mountains",
+      "url": "https://cyprus-mail.com/2026/08/16/not-for-the-faint-hearted-a-bus-trip-to-the-mountains",
+      "date": "2026-08-16"
+    },
+    {
+      "kind": "map",
+      "name": "OSRM: driving distances and times on OpenStreetMap roads",
+      "url": "https://project-osrm.org/",
+      "date": "2026-12-29"
+    }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Pano Platres: Troodos hill resort, waterfalls and walks",
+      "desc": "Pano Platres in Troodos: the old resort of kings and poets, how to get there by car or bus, walks to the waterfalls and which trails are closed this winter.",
+      "lead": "Pano Platres is the largest resort village in the Troodos mountains, on the southern slope about 9 km below Troodos Square. Its houses and old hotels climb the hill like the seats of a theatre. People come for the cool summers, two waterfalls and the memory of the kings and poets who stayed here.",
+      "facts": [
+        {
+          "k": "Height",
+          "v": "About 1,100 m (Wikipedia gives 1,200 m)"
+        },
+        {
+          "k": "From Troodos Square",
+          "v": "About 9 km by road, 15 minutes"
+        },
+        {
+          "k": "From Limassol",
+          "v": "39 km, about 50 minutes"
+        },
+        {
+          "k": "Entry",
+          "v": "Free, the village is open to walk around"
+        },
+        {
+          "k": "Trails this winter",
+          "v": "Kalidonia and Psilo Dentro – Pouziaris closed since 17 December 2026; Millomeris is not on the list"
+        },
+        {
+          "k": "Time needed",
+          "v": "Half a day, longer with a walk"
+        }
+      ],
+      "body": [
+        {
+          "h": "The village today",
+          "p": [
+            "The Kryos Potamos, the Cold River, flows past the village from Mount Olympus and has water all year, which is rare in Cyprus. Only a few hundred people live here in winter; in summer thousands come up for the cool air.",
+            "The Giorgos Seferis Cultural Centre, in the old stone market building, shows old photos of the village and of the poet, says the Deputy Ministry of Tourism. We could not find its opening hours."
+          ]
+        },
+        {
+          "h": "Kings and poets",
+          "p": [
+            "The village is old: it is already named among the villages of the Limassol district under the Lusignans and the Venetians. It became a hill resort under British rule, which began in 1878. Before air conditioning, wealthy families from Egypt and Palestine spent their summers here.",
+            "The Forest Park Hotel opened in 1936. That summer the writer Daphne du Maurier spent four and a half weeks there. The Cyprus Mail says she wrote part of her novel Rebecca at the hotel; the du Maurier website says the idea for it was only beginning to take shape. King Farouk of Egypt was a guest too; the hotel says the brandy sour was first mixed for him. The poet Giorgos Seferis came in the 1950s, and in his poem Helen (1955) the nightingales of Platres keep you awake. Hence the name: the village of kings and poets."
+          ]
+        },
+        {
+          "h": "Walks to two waterfalls",
+          "p": [
+            "The short Millomeris trail starts near the church of Panagia Faneromeni, at the lower entrance of the village, and leads to the Millomeris waterfall. The Caledonia waterfall is on the Kalidonia trail, which climbs along the Kryos Potamos from Psilo Dentro, above the village.",
+            "On 17 December 2026 the Department of Forests closed the Kalidonia trail and the Psilo Dentro – Pouziaris loop because of snow, frost and landslides. They stay closed until further notice and usually reopen in spring; the Millomeris trail is not on the list. The stones by the water are slippery, so wear shoes with a good grip."
+          ]
+        },
+        {
+          "h": "Getting there and when to go",
+          "ul": [
+            "By car: 39 km from Limassol, about 50 minutes.",
+            "By bus: route 64 from Limassol stops in Pano Platres on its way to Troodos, about once a day each way, and not always on time; check with EMEL, the Limassol bus company.",
+            "Summer is the busy season. After snowfall in winter the police may let only four-wheel drives onto the road to Troodos; the Cyprus Ski Club site shows the state of the roads."
+          ]
+        },
+        {
+          "h": "Around Platres",
+          "ul": [
+            "Kato Platres, the smaller village about 3 km down the road, with the Lambouri winery.",
+            "Troodos Square, about 9 km up, and above it Mount Olympus, the highest point of Cyprus.",
+            "The Troodos Botanic Garden \"A.G. Leventis\" at Amiantos, about 15 km by road."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How far is Platres from Troodos Square?",
+          "a": "About 9 km by road, around 15 minutes by car. Bus 64 from Limassol links them too, about once a day each way."
+        },
+        {
+          "q": "Is the path to the Caledonia waterfall open this winter?",
+          "a": "No. The Department of Forests closed the Kalidonia trail on 17 December 2026 until further notice; it usually reopens in spring. The short Millomeris trail to the other waterfall is not on the closure list."
+        },
+        {
+          "q": "Why is Platres called the village of kings and poets?",
+          "a": "Because of its guests: King Farouk of Egypt, the writer Daphne du Maurier, who stayed at the Forest Park Hotel in 1936, and the poet Giorgos Seferis, who wrote about the nightingales of Platres."
+        }
+      ]
+    },
+    "el": {
+      "seoTitle": "Πάνω Πλάτρες: θέρετρο του Τροόδους, καταρράκτες, περίπατοι",
+      "desc": "Πάνω Πλάτρες: το παλιό θέρετρο των βασιλιάδων και των ποιητών, πώς θα πάτε, οι περίπατοι στους καταρράκτες και ποια μονοπάτια είναι κλειστά τον χειμώνα.",
+      "lead": "Οι Πάνω Πλάτρες είναι το μεγαλύτερο θέρετρο στα βουνά του Τροόδους, στη νότια πλαγιά, περίπου 9 χλμ. κάτω από την πλατεία του Τροόδους. Τα σπίτια και τα παλιά ξενοδοχεία ανεβαίνουν την πλαγιά σαν τις κερκίδες ενός θεάτρου. Ο κόσμος έρχεται για τα δροσερά καλοκαίρια, δύο καταρράκτες και τη μνήμη των βασιλιάδων και των ποιητών που έμειναν εδώ.",
+      "facts": [
+        {
+          "k": "Υψόμετρο",
+          "v": "Περίπου 1.100 μ. (η Wikipedia γράφει 1.200 μ.)"
+        },
+        {
+          "k": "Από την πλατεία Τροόδους",
+          "v": "Περίπου 9 χλμ. οδικώς, 15 λεπτά"
+        },
+        {
+          "k": "Από τη Λεμεσό",
+          "v": "39 χλμ., περίπου 50 λεπτά"
+        },
+        {
+          "k": "Είσοδος",
+          "v": "Δωρεάν· στο χωριό κυκλοφορείτε ελεύθερα"
+        },
+        {
+          "k": "Μονοπάτια αυτόν τον χειμώνα",
+          "v": "Καληδονία και Ψηλό Δεντρό – Πουζιάρης κλειστά από τις 17 Δεκεμβρίου 2026· το μονοπάτι του Μιλλομέρη δεν είναι στη λίστα"
+        },
+        {
+          "k": "Χρόνος",
+          "v": "Μισή μέρα, περισσότερο με έναν περίπατο"
+        }
+      ],
+      "body": [
+        {
+          "h": "Το χωριό σήμερα",
+          "p": [
+            "Ο Κρύος Ποταμός κατεβαίνει από τον Όλυμπο δίπλα στο χωριό και έχει νερό όλο τον χρόνο, κάτι σπάνιο στην Κύπρο. Τον χειμώνα μένουν εδώ μόνο λίγες εκατοντάδες άνθρωποι· το καλοκαίρι ανεβαίνουν χιλιάδες για τη δροσιά.",
+            "Το Πολιτιστικό Κέντρο «Γιώργος Σεφέρης», στο παλιό πέτρινο κτίριο της αγοράς, έχει παλιές φωτογραφίες του χωριού και του ποιητή, σύμφωνα με το Υφυπουργείο Τουρισμού. Δεν βρήκαμε το ωράριό του."
+          ]
+        },
+        {
+          "h": "Βασιλιάδες και ποιητές",
+          "p": [
+            "Το χωριό είναι παλιό: αναφέρεται ήδη ανάμεσα στα χωριά της επαρχίας Λεμεσού την εποχή των Λουζινιανών και των Ενετών. Έγινε ορεινό θέρετρο επί αγγλοκρατίας, που άρχισε το 1878. Πριν από τον κλιματισμό, εύπορες οικογένειες από την Αίγυπτο και την Παλαιστίνη περνούσαν εδώ τα καλοκαίρια.",
+            "Το ξενοδοχείο Forest Park άνοιξε το 1936. Εκείνο το καλοκαίρι η συγγραφέας Δάφνη ντι Μοριέ έμεινε εκεί τεσσερισήμισι εβδομάδες. Η Cyprus Mail γράφει ότι εκεί έγραψε μέρος του μυθιστορήματός της «Ρεβέκκα»· ο ιστότοπος για τη ντι Μοριέ λέει ότι η ιδέα του βιβλίου μόλις άρχιζε να παίρνει μορφή. Φιλοξενήθηκε εκεί και ο βασιλιάς Φαρούκ της Αιγύπτου· το ξενοδοχείο λέει ότι το μπράντι σάουρ φτιάχτηκε πρώτη φορά γι' αυτόν. Ο ποιητής Γιώργος Σεφέρης ήρθε τη δεκαετία του 1950, και στο ποίημά του «Ελένη» (1955) τα αηδόνια των Πλατρών δεν αφήνουν κανέναν να κοιμηθεί. Από εδώ και το όνομα: το χωριό των βασιλιάδων και των ποιητών."
+          ]
+        },
+        {
+          "h": "Περίπατοι σε δύο καταρράκτες",
+          "p": [
+            "Το σύντομο μονοπάτι του Μιλλομέρη ξεκινά κοντά στην εκκλησία της Παναγίας Φανερωμένης, στην κάτω είσοδο του χωριού, και οδηγεί στον Καταρράκτη Μιλλομέρη. Ο Καταρράκτης Καληδονίας βρίσκεται στο μονοπάτι Καληδονία, που ανεβαίνει κατά μήκος του Κρύου Ποταμού από το Ψηλό Δεντρό, πάνω από το χωριό.",
+            "Στις 17 Δεκεμβρίου 2026 το Τμήμα Δασών έκλεισε το μονοπάτι Καληδονία και την κυκλική διαδρομή Ψηλό Δεντρό – Πουζιάρης λόγω χιονιού, παγετού και κατολισθήσεων. Μένουν κλειστά μέχρι νεωτέρας και συνήθως ξανανοίγουν την άνοιξη· το μονοπάτι του Μιλλομέρη δεν είναι στη λίστα. Οι πέτρες δίπλα στο νερό γλιστρούν, γι' αυτό φορέστε παπούτσια που πιάνουν καλά."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε και πότε",
+          "ul": [
+            "Με αυτοκίνητο: 39 χλμ. από τη Λεμεσό, περίπου 50 λεπτά.",
+            "Με λεωφορείο: η γραμμή 64 από τη Λεμεσό σταματά στις Πάνω Πλάτρες στον δρόμο προς το Τρόοδος, περίπου μία φορά τη μέρα προς κάθε κατεύθυνση και δεν είναι πάντα στην ώρα της· ρωτήστε την ΕΜΕΛ, την εταιρεία λεωφορείων της Λεμεσού.",
+            "Το καλοκαίρι έχει τον περισσότερο κόσμο. Μετά από χιονόπτωση τον χειμώνα η αστυνομία μπορεί να αφήνει στον δρόμο προς το Τρόοδος μόνο τετρακίνητα· την κατάσταση των δρόμων τη δείχνει η σελίδα του Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "Γύρω από τις Πλάτρες",
+          "ul": [
+            "Οι Κάτω Πλάτρες, το μικρότερο χωριό περίπου 3 χλμ. πιο κάτω, με το οινοποιείο Λαμπούρη.",
+            "Η πλατεία του Τροόδους, περίπου 9 χλμ. πιο πάνω, και πάνω της ο Όλυμπος, η ψηλότερη κορυφή της Κύπρου.",
+            "Ο Βοτανικός Κήπος Τροόδους «Α. Γ. Λεβέντης» στον Αμίαντο, περίπου 15 χλμ. οδικώς."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Πόσο απέχουν οι Πλάτρες από την πλατεία του Τροόδους;",
+          "a": "Περίπου 9 χλμ. οδικώς, γύρω στα 15 λεπτά με το αυτοκίνητο. Τις συνδέει και η γραμμή 64 από τη Λεμεσό, περίπου μία φορά τη μέρα προς κάθε κατεύθυνση."
+        },
+        {
+          "q": "Είναι ανοιχτό αυτόν τον χειμώνα το μονοπάτι για τον Καταρράκτη Καληδονίας;",
+          "a": "Όχι. Το Τμήμα Δασών έκλεισε το μονοπάτι Καληδονία στις 17 Δεκεμβρίου 2026 μέχρι νεωτέρας· συνήθως ξανανοίγει την άνοιξη. Το σύντομο μονοπάτι του Μιλλομέρη προς τον άλλο καταρράκτη δεν είναι στη λίστα."
+        },
+        {
+          "q": "Γιατί οι Πλάτρες λέγονται χωριό των βασιλιάδων και των ποιητών;",
+          "a": "Λόγω των επισκεπτών τους: του βασιλιά Φαρούκ της Αιγύπτου, της συγγραφέως Δάφνης ντι Μοριέ, που έμεινε στο ξενοδοχείο Forest Park το 1936, και του ποιητή Γιώργου Σεφέρη, που έγραψε για τα αηδόνια των Πλατρών."
+        }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Пано-Платрес: курорт в Троодосе, водопады и тропы",
+      "desc": "Пано-Платрес в Троодосе: старый курорт королей и поэтов, как доехать на машине или автобусе, прогулки к водопадам и какие тропы закрыты этой зимой.",
+      "lead": "Пано-Платрес — самая большая курортная деревня в горах Троодос, на южном склоне примерно в 9 км ниже площади Троодос. Её дома и старые отели поднимаются по склону, как ряды театра. Сюда едут ради прохладного лета, двух водопадов и памяти о королях и поэтах, которые здесь бывали.",
+      "facts": [
+        {
+          "k": "Высота",
+          "v": "Около 1100 м (по Википедии — 1200 м)"
+        },
+        {
+          "k": "От площади Троодос",
+          "v": "Около 9 км по дороге, 15 минут"
+        },
+        {
+          "k": "От Лимасола",
+          "v": "39 км, около 50 минут"
+        },
+        {
+          "k": "Вход",
+          "v": "Бесплатно, по деревне можно гулять свободно"
+        },
+        {
+          "k": "Тропы этой зимой",
+          "v": "«Каледония» и «Псило Дендро – Пузиарис» закрыты с 17 декабря 2026 года; тропы к водопаду Милломерис в списке нет"
+        },
+        {
+          "k": "Сколько времени",
+          "v": "Полдня, с прогулкой дольше"
+        }
+      ],
+      "body": [
+        {
+          "h": "Деревня сегодня",
+          "p": [
+            "Мимо деревни с Олимпа течёт Криос Потамос, Холодная река, и вода в ней есть круглый год — для Кипра это редкость. Зимой здесь живут лишь несколько сотен человек, а летом за прохладой поднимаются тысячи.",
+            "Культурный центр имени Йоргоса Сефериса, в старом каменном здании рынка, показывает старые фотографии деревни и поэта, сообщает Министерство туризма. Часов его работы мы не нашли."
+          ]
+        },
+        {
+          "h": "Короли и поэты",
+          "p": [
+            "Деревня старая: она упоминается среди деревень района Лимасола ещё при Лузиньянах и венецианцах. Горным курортом она стала при британцах, правивших островом с 1878 года. До эпохи кондиционеров сюда на лето приезжали состоятельные семьи из Египта и Палестины.",
+            "Отель Forest Park открылся в 1936 году. В то лето писательница Дафна дю Морье провела в нём четыре с половиной недели. По словам Cyprus Mail, там она написала часть романа «Ребекка»; сайт о дю Морье пишет, что замысел книги тогда только начинал складываться. Гостем отеля был и египетский король Фарук; в отеле рассказывают, что бренди сауэр впервые смешали именно для него. Поэт Йоргос Сеферис приезжал в 1950-х, и в его стихотворении «Елена» (1955) соловьи Платреса не дают уснуть. Отсюда и прозвище — деревня королей и поэтов."
+          ]
+        },
+        {
+          "h": "Прогулки к двум водопадам",
+          "p": [
+            "Короткая тропа к водопаду Милломерис начинается у церкви Панагии Фанероменис, у нижнего въезда в деревню. Водопад Каледония стоит на тропе «Каледония», которая поднимается вдоль Криос Потамоса от Псило Дендро, над деревней.",
+            "17 декабря 2026 года Лесной департамент закрыл тропу «Каледония» и кольцевой маршрут «Псило Дендро – Пузиарис» из-за снега, гололёда и оползней. Они закрыты до дальнейшего уведомления и обычно открываются снова весной; тропы к водопаду Милломерис в списке нет. Камни у воды скользкие, поэтому нужна обувь с хорошим сцеплением."
+          ]
+        },
+        {
+          "h": "Как добраться и когда ехать",
+          "ul": [
+            "На машине: 39 км от Лимасола, около 50 минут.",
+            "На автобусе: маршрут 64 из Лимасола останавливается в Пано-Платресе по пути к Троодосу примерно раз в день в каждую сторону и не всегда по расписанию; время уточняйте у EMEL, автобусной компании Лимасола.",
+            "Летом здесь больше всего людей. После зимнего снегопада полиция может пускать на дорогу к Троодосу только полноприводные машины; состояние дорог показывает сайт Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "Вокруг Платреса",
+          "ul": [
+            "Като-Платрес, деревня поменьше, примерно в 3 км ниже по дороге, с винодельней Lambouri.",
+            "Площадь Троодос, примерно в 9 км выше, а над ней Олимп, самая высокая точка Кипра.",
+            "Ботанический сад Троодоса «А. Г. Левентис» в Амиантосе, примерно в 15 км по дороге."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Далеко ли от Платреса до площади Троодос?",
+          "a": "Около 9 км по дороге, минут 15 на машине. Их связывает и автобус 64 из Лимасола, примерно раз в день в каждую сторону."
+        },
+        {
+          "q": "Открыта ли этой зимой тропа к водопаду Каледония?",
+          "a": "Нет. Лесной департамент закрыл тропу «Каледония» 17 декабря 2026 года до дальнейшего уведомления; обычно её открывают весной. Короткой тропы к водопаду Милломерис в списке закрытых нет."
+        },
+        {
+          "q": "Почему Платрес называют деревней королей и поэтов?",
+          "a": "Из-за его гостей: египетского короля Фарука, писательницы Дафны дю Морье, которая жила в отеле Forest Park в 1936 году, и поэта Йоргоса Сефериса, написавшего о соловьях Платреса."
+        }
+      ]
+    },
+    "he": {
+      "seoTitle": "פאנו פלטרס: כפר נופש בטרודוס, מפלים ושבילים",
+      "desc": "פאנו פלטרס בטרודוס: אתר הנופש הוותיק של מלכים ומשוררים, איך מגיעים ברכב או באוטובוס, הליכות למפלים ואילו שבילים סגורים בחורף הזה.",
+      "lead": "פאנו פלטרס הוא כפר הנופש הגדול ביותר בהרי טרודוס, על המדרון הדרומי, כ־9 ק״מ מתחת לכיכר טרודוס. הבתים והמלונות הישנים שלו מטפסים במדרון כמו מושבים בתיאטרון. באים לכאן בשביל הקיץ הקריר, שני מפלים והזיכרון של המלכים והמשוררים שהתארחו כאן.",
+      "facts": [
+        {
+          "k": "גובה",
+          "v": "כ־1,100 מטר (בוויקיפדיה: 1,200 מטר)"
+        },
+        {
+          "k": "מכיכר טרודוס",
+          "v": "כ־9 ק״מ בכביש, 15 דקות"
+        },
+        {
+          "k": "מלימסול",
+          "v": "39 ק״מ, כ־50 דקות"
+        },
+        {
+          "k": "כניסה",
+          "v": "חינם, מסתובבים בכפר בחופשיות"
+        },
+        {
+          "k": "שבילים בחורף הזה",
+          "v": "קלדוניה ופסילו דנדרו – פוזיאריס סגורים מאז 17 בדצמבר 2026; שביל מילומריס לא ברשימה"
+        },
+        {
+          "k": "כמה זמן",
+          "v": "חצי יום, יותר עם הליכה"
+        }
+      ],
+      "body": [
+        {
+          "h": "הכפר היום",
+          "p": [
+            "הקריוס פוטמוס, הנהר הקר, זורם מהר אולימפוס לצד הכפר ויש בו מים כל השנה, דבר נדיר בקפריסין. בחורף גרים כאן רק כמה מאות אנשים; בקיץ עולים לכאן אלפים בשביל האוויר הקריר.",
+            "המרכז התרבותי על שם יורגוס ספריס, בבניין האבן הישן של השוק, מציג תצלומים ישנים של הכפר ושל המשורר, לפי משרד התיירות. לא מצאנו את שעות הפתיחה שלו."
+          ]
+        },
+        {
+          "h": "מלכים ומשוררים",
+          "p": [
+            "הכפר ותיק: הוא מופיע כבר ברשימות הכפרים של מחוז לימסול בתקופות הלוזיניאנית והוונציאנית. הוא הפך לאתר נופש הררי בתקופת השלטון הבריטי, שהתחיל ב־1878. לפני עידן המזגנים בילו כאן את הקיץ משפחות אמידות ממצרים ומארץ ישראל המנדטורית.",
+            "מלון Forest Park נפתח ב־1936. באותו קיץ בילתה בו הסופרת דפנה דו מורייה ארבעה שבועות וחצי. לפי ה־Cyprus Mail היא כתבה שם חלק מהרומן \"רבקה\"; לפי האתר המוקדש לדו מורייה, הרעיון לספר רק התחיל אז להתגבש. גם המלך פארוק של מצרים התארח בו; במלון מספרים שקוקטייל הברנדי סאואר נמזג לראשונה בשבילו. המשורר יורגוס ספריס הגיע בשנות ה־50, ובשירו \"הלנה\" (1955) הזמירים של פלטרס לא נותנים לישון. מכאן הכינוי: כפר המלכים והמשוררים."
+          ]
+        },
+        {
+          "h": "הליכות לשני מפלים",
+          "p": [
+            "שביל מפל מילומריס הקצר מתחיל ליד כנסיית פנאגיה פנרומני, בכניסה התחתונה לכפר, ומוביל אל מפל מילומריס. מפל קלדוניה נמצא על שביל קלדוניה, שעולה לאורך הקריוס פוטמוס מפסילו דנדרו, מעל הכפר.",
+            "ב־17 בדצמבר 2026 סגרה מחלקת היערות את שביל קלדוניה ואת המסלול המעגלי פסילו דנדרו – פוזיאריס בגלל שלג, כפור ומפולות. הם סגורים עד להודעה חדשה ובדרך כלל נפתחים שוב באביב; שביל מילומריס לא ברשימה. האבנים ליד המים חלקלקות, ולכן כדאי לנעול נעליים עם אחיזה טובה."
+          ]
+        },
+        {
+          "h": "איך מגיעים ומתי",
+          "ul": [
+            "ברכב: 39 ק״מ מלימסול, כ־50 דקות.",
+            "באוטובוס: קו 64 מלימסול עוצר בפאנו פלטרס בדרך לטרודוס, בערך פעם ביום לכל כיוון, ולא תמיד בזמן; את השעות כדאי לבדוק אצל EMEL, חברת האוטובוסים של לימסול.",
+            "הקיץ הוא העונה העמוסה. אחרי שלג בחורף המשטרה עשויה להתיר בכביש לטרודוס רק רכבי 4X4; את מצב הכבישים מפרסם האתר של Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "סביב פלטרס",
+          "ul": [
+            "קאטו פלטרס, הכפר הקטן יותר כ־3 ק״מ במורד הכביש, עם יקב למבורי.",
+            "כיכר טרודוס, כ־9 ק״מ למעלה, ומעליה הר אולימפוס, הנקודה הגבוהה ביותר בקפריסין.",
+            "הגן הבוטני של טרודוס \"A.G. Leventis\" באמיאנטוס, כ־15 ק״מ בכביש."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "מה המרחק מפלטרס לכיכר טרודוס?",
+          "a": "כ־9 ק״מ בכביש, בערך 15 דקות ברכב. גם קו 64 מלימסול עובר בשני המקומות, בערך פעם ביום לכל כיוון."
+        },
+        {
+          "q": "שביל מפל קלדוניה פתוח בחורף הזה?",
+          "a": "לא. מחלקת היערות סגרה את שביל קלדוניה ב־17 בדצמבר 2026 עד להודעה חדשה; בדרך כלל הוא נפתח שוב באביב. שביל מילומריס הקצר אל המפל השני לא ברשימת הסגירות."
+        },
+        {
+          "q": "למה קוראים לפלטרס כפר המלכים והמשוררים?",
+          "a": "בגלל האורחים: המלך פארוק של מצרים, הסופרת דפנה דו מורייה, שהתארחה במלון Forest Park ב־1936, והמשורר יורגוס ספריס, שכתב על הזמירים של פלטרס."
+        }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Pano Platres: kurort w Troodos, wodospady i szlaki",
+      "desc": "Pano Platres w Troodos: dawny kurort królów i poetów, dojazd autem i autobusem, spacery do wodospadów i które szlaki są zamknięte tej zimy.",
+      "lead": "Pano Platres to największa wioska wypoczynkowa w górach Troodos, na południowym zboczu, około 9 km poniżej placu Troodos. Jej domy i stare hotele wspinają się po zboczu jak rzędy w teatrze. Przyjeżdża się tu dla chłodnego lata, dwóch wodospadów i pamięci o królach i poetach, którzy tu bywali.",
+      "facts": [
+        {
+          "k": "Wysokość",
+          "v": "Około 1100 m (Wikipedia podaje 1200 m)"
+        },
+        {
+          "k": "Od placu Troodos",
+          "v": "Około 9 km drogą, 15 minut"
+        },
+        {
+          "k": "Od Limassolu",
+          "v": "39 km, około 50 minut"
+        },
+        {
+          "k": "Wstęp",
+          "v": "Bezpłatny, po wiosce można chodzić swobodnie"
+        },
+        {
+          "k": "Szlaki tej zimy",
+          "v": "Kalidonia i Psilo Dentro – Pouziaris zamknięte od 17 grudnia 2026 r.; szlaku do wodospadu Millomeris nie ma na liście"
+        },
+        {
+          "k": "Ile czasu",
+          "v": "Pół dnia, dłużej ze spacerem"
+        }
+      ],
+      "body": [
+        {
+          "h": "Wioska dziś",
+          "p": [
+            "Obok wioski płynie z Olimpu Kryos Potamos, Zimna Rzeka, w której woda jest przez cały rok – na Cyprze to rzadkość. Zimą mieszka tu tylko kilkaset osób; latem przyjeżdżają tysiące, szukając chłodu.",
+            "Centrum Kultury im. Jorgosa Seferisa, w starym kamiennym budynku targowym, pokazuje stare zdjęcia wioski i poety, jak podaje Ministerstwo Turystyki. Godzin otwarcia nie udało się znaleźć."
+          ]
+        },
+        {
+          "h": "Królowie i poeci",
+          "p": [
+            "Wioska jest stara: wymienia się ją wśród wiosek dystryktu Limassol już w czasach Lusignanów i Wenecjan. Kurortem górskim stała się pod rządami Brytyjczyków, które zaczęły się w 1878 roku. Zanim pojawiła się klimatyzacja, zamożne rodziny z Egiptu i Palestyny spędzały tu lato.",
+            "Hotel Forest Park otwarto w 1936 roku. Tego lata pisarka Daphne du Maurier spędziła w nim cztery i pół tygodnia. Według Cyprus Mail napisała tam część powieści „Rebeka”; strona poświęcona du Maurier podaje, że pomysł na książkę dopiero wtedy zaczynał się rodzić. Gościł tu także król Egiptu Faruk; hotel twierdzi, że brandy sour zmieszano po raz pierwszy właśnie dla niego. Poeta Jorgos Seferis przyjechał w latach 50., a w jego wierszu „Helena” (1955) słowiki z Platres nie dają zasnąć. Stąd przydomek: wioska królów i poetów."
+          ]
+        },
+        {
+          "h": "Spacery do dwóch wodospadów",
+          "p": [
+            "Krótki szlak do wodospadu Millomeris zaczyna się koło kościoła Panagia Faneromeni, przy dolnym wjeździe do wioski. Wodospad Caledonia leży na szlaku Kalidonia, który wspina się wzdłuż Kryos Potamos od Psilo Dentro, powyżej wioski.",
+            "17 grudnia 2026 r. Departament Leśnictwa zamknął szlak Kalidonia i pętlę Psilo Dentro – Pouziaris z powodu śniegu, mrozu i osuwisk. Pozostają zamknięte do odwołania i zwykle otwiera się je ponownie wiosną; szlaku do wodospadu Millomeris nie ma na liście. Kamienie przy wodzie są śliskie, więc przydadzą się buty z dobrą przyczepnością."
+          ]
+        },
+        {
+          "h": "Dojazd i kiedy jechać",
+          "ul": [
+            "Samochodem: 39 km z Limassolu, około 50 minut.",
+            "Autobusem: linia 64 z Limassolu zatrzymuje się w Pano Platres w drodze do Troodos, mniej więcej raz dziennie w każdą stronę i nie zawsze punktualnie; godziny warto sprawdzić w EMEL, firmie autobusowej z Limassolu.",
+            "Latem jest tu najwięcej ludzi. Po zimowych opadach śniegu policja może wpuszczać na drogę do Troodos tylko auta z napędem na cztery koła; stan dróg podaje strona Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "Okolice Platres",
+          "ul": [
+            "Kato Platres, mniejsza wioska około 3 km niżej, z winiarnią Lambouri.",
+            "Plac Troodos, około 9 km wyżej, a nad nim Olimp, najwyższy punkt Cypru.",
+            "Ogród Botaniczny Troodos „A.G. Leventis” w Amiantos, około 15 km drogą."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Jak daleko jest z Platres na plac Troodos?",
+          "a": "Około 9 km drogą, mniej więcej 15 minut autem. Łączy je też autobus 64 z Limassolu, mniej więcej raz dziennie w każdą stronę."
+        },
+        {
+          "q": "Czy szlak do wodospadu Caledonia jest otwarty tej zimy?",
+          "a": "Nie. Departament Leśnictwa zamknął szlak Kalidonia 17 grudnia 2026 r. do odwołania; zwykle otwiera się go ponownie wiosną. Krótkiego szlaku do wodospadu Millomeris nie ma na liście zamkniętych."
+        },
+        {
+          "q": "Dlaczego Platres nazywa się wioską królów i poetów?",
+          "a": "Z powodu gości: króla Egiptu Faruka, pisarki Daphne du Maurier, która w 1936 roku mieszkała w hotelu Forest Park, i poety Jorgosa Seferisa, który pisał o słowikach z Platres."
+        }
+      ]
+    },
+    "de": {
+      "seoTitle": "Pano Platres: Bergkurort im Troodos, Wasserfälle, Wege",
+      "desc": "Pano Platres im Troodos: der alte Kurort der Könige und Dichter, Anfahrt mit Auto oder Bus, Wege zu den Wasserfällen und welche Pfade diesen Winter zu sind.",
+      "lead": "Pano Platres ist das größte Feriendorf im Troodos-Gebirge, am Südhang etwa 9 km unterhalb des Troodos-Platzes. Seine Häuser und alten Hotels steigen den Hang hinauf wie die Ränge eines Theaters. Man kommt wegen der kühlen Sommer, zweier Wasserfälle und der Erinnerung an die Könige und Dichter, die hier zu Gast waren.",
+      "facts": [
+        {
+          "k": "Höhe",
+          "v": "Etwa 1.100 m (Wikipedia nennt 1.200 m)"
+        },
+        {
+          "k": "Vom Troodos-Platz",
+          "v": "Etwa 9 km auf der Straße, 15 Minuten"
+        },
+        {
+          "k": "Von Limassol",
+          "v": "39 km, etwa 50 Minuten"
+        },
+        {
+          "k": "Eintritt",
+          "v": "Frei, durch das Dorf kann man einfach spazieren"
+        },
+        {
+          "k": "Wege diesen Winter",
+          "v": "Kalidonia und Psilo Dentro – Pouziaris seit 17. Dezember 2026 gesperrt; der Millomeris-Pfad steht nicht auf der Liste"
+        },
+        {
+          "k": "Zeitbedarf",
+          "v": "Ein halber Tag, mit Wanderung länger"
+        }
+      ],
+      "body": [
+        {
+          "h": "Das Dorf heute",
+          "p": [
+            "Am Dorf fließt vom Olympos der Kryos Potamos vorbei, der Kalte Fluss, und führt das ganze Jahr Wasser, was auf Zypern selten ist. Im Winter leben hier nur einige hundert Menschen; im Sommer kommen Tausende wegen der kühlen Luft herauf.",
+            "Das Kulturzentrum Giorgos Seferis im alten steinernen Markthaus zeigt laut dem Tourismusministerium alte Fotos des Dorfes und des Dichters. Öffnungszeiten haben wir nicht gefunden."
+          ]
+        },
+        {
+          "h": "Könige und Dichter",
+          "p": [
+            "Das Dorf ist alt: Schon unter den Lusignans und den Venezianern wird es unter den Dörfern des Bezirks Limassol genannt. Zum Bergkurort wurde es unter britischer Herrschaft, die 1878 begann. Vor der Zeit der Klimaanlagen verbrachten wohlhabende Familien aus Ägypten und Palästina hier den Sommer.",
+            "Das Forest Park Hotel öffnete 1936. In jenem Sommer verbrachte die Schriftstellerin Daphne du Maurier viereinhalb Wochen dort. Laut Cyprus Mail schrieb sie dort einen Teil ihres Romans „Rebecca“; die Website über du Maurier sagt, die Idee zu dem Buch habe damals gerade erst Gestalt angenommen. Auch König Faruk von Ägypten war Gast; das Hotel erzählt, der Brandy Sour sei zuerst für ihn gemixt worden. Der Dichter Giorgos Seferis kam in den 1950er-Jahren, und in seinem Gedicht „Helena“ (1955) lassen einen die Nachtigallen von Platres nicht schlafen. Daher der Beiname: das Dorf der Könige und Dichter."
+          ]
+        },
+        {
+          "h": "Wege zu zwei Wasserfällen",
+          "p": [
+            "Der kurze Pfad zum Millomeris-Wasserfall beginnt bei der Kirche Panagia Faneromeni am unteren Ortseingang. Der Caledonia-Wasserfall liegt am Kalidonia-Pfad, der von Psilo Dentro oberhalb des Dorfes am Kryos Potamos entlang bergauf führt.",
+            "Am 17. Dezember 2026 hat die Forstbehörde den Kalidonia-Pfad und die Runde Psilo Dentro – Pouziaris wegen Schnee, Frost und Erdrutschen gesperrt. Sie bleiben bis auf Weiteres zu und werden meist im Frühjahr wieder geöffnet; der Millomeris-Pfad steht nicht auf der Liste. Die Steine am Wasser sind rutschig, deshalb Schuhe mit gutem Profil tragen."
+          ]
+        },
+        {
+          "h": "Anfahrt und beste Zeit",
+          "ul": [
+            "Mit dem Auto: 39 km von Limassol, etwa 50 Minuten.",
+            "Mit dem Bus: Linie 64 aus Limassol hält auf dem Weg zum Troodos in Pano Platres, etwa einmal am Tag in jede Richtung und nicht immer pünktlich; die Zeiten am besten bei EMEL erfragen, dem Busunternehmen von Limassol.",
+            "Im Sommer ist am meisten los. Nach Schneefall im Winter lässt die Polizei auf der Straße zum Troodos manchmal nur Allradwagen durch; den Straßenzustand zeigt die Seite des Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "Rund um Platres",
+          "ul": [
+            "Kato Platres, das kleinere Dorf etwa 3 km weiter unten, mit dem Weingut Lambouri.",
+            "Der Troodos-Platz, etwa 9 km weiter oben, und darüber der Olympos, der höchste Punkt Zyperns.",
+            "Der Botanische Garten Troodos „A. G. Leventis“ in Amiantos, etwa 15 km auf der Straße."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie weit ist es von Platres zum Troodos-Platz?",
+          "a": "Etwa 9 km auf der Straße, rund 15 Minuten mit dem Auto. Auch der Bus 64 aus Limassol verbindet beide, etwa einmal am Tag in jede Richtung."
+        },
+        {
+          "q": "Ist der Weg zum Caledonia-Wasserfall diesen Winter offen?",
+          "a": "Nein. Die Forstbehörde hat den Kalidonia-Pfad am 17. Dezember 2026 bis auf Weiteres gesperrt; meist öffnet er im Frühjahr wieder. Der kurze Pfad zum Millomeris-Wasserfall steht nicht auf der Liste der gesperrten Wege."
+        },
+        {
+          "q": "Warum heißt Platres das Dorf der Könige und Dichter?",
+          "a": "Wegen seiner Gäste: König Faruk von Ägypten, die Schriftstellerin Daphne du Maurier, die 1936 im Forest Park Hotel wohnte, und der Dichter Giorgos Seferis, der über die Nachtigallen von Platres schrieb."
+        }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Pano Platres: bergsort i Troodos, vattenfall och leder",
+      "desc": "Pano Platres i Troodos: kungarnas och poeternas gamla kurort, hur du tar dig dit med bil eller buss, vattenfallen och vilka leder som är stängda i vinter.",
+      "lead": "Pano Platres är den största semesterbyn i Troodosbergen, på sydsluttningen cirka 9 km nedanför Troodostorget. Husen och de gamla hotellen klättrar uppför sluttningen som raderna i en teater. Hit kommer man för de svala somrarna, två vattenfall och minnet av kungarna och poeterna som bodde här.",
+      "facts": [
+        {
+          "k": "Höjd",
+          "v": "Cirka 1 100 m (Wikipedia anger 1 200 m)"
+        },
+        {
+          "k": "Från Troodostorget",
+          "v": "Cirka 9 km på vägen, 15 minuter"
+        },
+        {
+          "k": "Från Limassol",
+          "v": "39 km, cirka 50 minuter"
+        },
+        {
+          "k": "Inträde",
+          "v": "Gratis, i byn går man runt fritt"
+        },
+        {
+          "k": "Leder i vinter",
+          "v": "Kalidonia och Psilo Dentro – Pouziaris stängda sedan 17 december 2026; leden till Millomerisfallet finns inte på listan"
+        },
+        {
+          "k": "Tid",
+          "v": "En halv dag, längre med en promenad"
+        }
+      ],
+      "body": [
+        {
+          "h": "Byn i dag",
+          "p": [
+            "Förbi byn rinner Kryos Potamos, Kalla floden, ner från Olympos, och den har vatten året runt, vilket är ovanligt på Cypern. På vintern bor bara några hundra människor här; på sommaren kommer tusentals upp för den svala luften.",
+            "Kulturcentret Giorgos Seferis, i den gamla saluhallen av sten, visar gamla foton av byn och av poeten, enligt turistministeriet. Öppettiderna har vi inte hittat."
+          ]
+        },
+        {
+          "h": "Kungar och poeter",
+          "p": [
+            "Byn är gammal: den nämns redan bland byarna i Limassoldistriktet under lusignanerna och venetianerna. Kurort blev den under brittiskt styre, som började 1878. Före luftkonditioneringens tid tillbringade välbärgade familjer från Egypten och Palestina somrarna här.",
+            "Forest Park Hotel öppnade 1936. Den sommaren bodde författaren Daphne du Maurier där i fyra och en halv vecka. Enligt Cyprus Mail skrev hon en del av romanen ”Rebecka” på hotellet; webbplatsen om du Maurier säger att idén till boken då bara började ta form. Även kung Faruk av Egypten var gäst; hotellet berättar att brandy sour blandades första gången för honom. Poeten Giorgos Seferis kom på 1950-talet, och i hans dikt ”Helena” (1955) låter näktergalarna i Platres ingen sova. Därav namnet: kungarnas och poeternas by."
+          ]
+        },
+        {
+          "h": "Promenader till två vattenfall",
+          "p": [
+            "Den korta leden till Millomerisfallet börjar nära kyrkan Panagia Faneromeni, vid byns nedre infart. Caledoniavattenfallet ligger på Kalidonialeden, som går uppför längs Kryos Potamos från Psilo Dentro, ovanför byn.",
+            "Den 17 december 2026 stängde Skogsdepartementet Kalidonialeden och slingan Psilo Dentro – Pouziaris på grund av snö, frost och jordskred. De är stängda tills vidare och brukar öppna igen på våren; leden till Millomerisfallet finns inte på listan. Stenarna vid vattnet är hala, så ta skor med bra grepp."
+          ]
+        },
+        {
+          "h": "Hitta hit och när du ska åka",
+          "ul": [
+            "Med bil: 39 km från Limassol, cirka 50 minuter.",
+            "Med buss: linje 64 från Limassol stannar i Pano Platres på väg till Troodos, ungefär en gång om dagen i varje riktning, och inte alltid i tid; kolla tiderna hos EMEL, bussbolaget i Limassol.",
+            "Sommaren är högsäsong. Efter snöfall på vintern kan polisen släppa fram bara fyrhjulsdrivna bilar på vägen till Troodos; väglaget visas på Cyprus Ski Clubs sida."
+          ]
+        },
+        {
+          "h": "Runt Platres",
+          "ul": [
+            "Kato Platres, den mindre byn cirka 3 km längre ner, med vingården Lambouri.",
+            "Troodostorget, cirka 9 km längre upp, och ovanför det Olympos, Cyperns högsta punkt.",
+            "Troodos botaniska trädgård ”A.G. Leventis” i Amiantos, cirka 15 km längs vägen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Hur långt är det från Platres till Troodostorget?",
+          "a": "Cirka 9 km på vägen, ungefär 15 minuter med bil. Buss 64 från Limassol går också mellan dem, ungefär en gång om dagen i varje riktning."
+        },
+        {
+          "q": "Är leden till Caledoniavattenfallet öppen i vinter?",
+          "a": "Nej. Skogsdepartementet stängde Kalidonialeden den 17 december 2026 tills vidare; den brukar öppna igen på våren. Den korta leden till Millomerisfallet finns inte på listan över stängda leder."
+        },
+        {
+          "q": "Varför kallas Platres kungarnas och poeternas by?",
+          "a": "På grund av gästerna: kung Faruk av Egypten, författaren Daphne du Maurier, som bodde på Forest Park Hotel 1936, och poeten Giorgos Seferis, som skrev om näktergalarna i Platres."
+        }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Pano Platres: stațiune în Troodos, cascade și trasee",
+      "desc": "Pano Platres în Troodos: vechea stațiune a regilor și poeților, cum ajungi cu mașina sau autobuzul, plimbări la cascade și ce trasee sunt închise iarna aceasta.",
+      "lead": "Pano Platres este cel mai mare sat-stațiune din munții Troodos, pe versantul sudic, la circa 9 km sub piața Troodos. Casele și hotelurile vechi urcă panta ca treptele unui teatru. Lumea vine aici pentru verile răcoroase, două cascade și amintirea regilor și poeților care au stat aici.",
+      "facts": [
+        {
+          "k": "Altitudine",
+          "v": "Circa 1.100 m (Wikipedia dă 1.200 m)"
+        },
+        {
+          "k": "De la piața Troodos",
+          "v": "Circa 9 km pe șosea, 15 minute"
+        },
+        {
+          "k": "De la Limassol",
+          "v": "39 km, circa 50 de minute"
+        },
+        {
+          "k": "Intrare",
+          "v": "Gratuită, prin sat te poți plimba liber"
+        },
+        {
+          "k": "Trasee în această iarnă",
+          "v": "Kalidonia și Psilo Dentro – Pouziaris închise din 17 decembrie 2026; traseul Millomeris nu e pe listă"
+        },
+        {
+          "k": "Cât timp",
+          "v": "O jumătate de zi, mai mult cu o plimbare"
+        }
+      ],
+      "body": [
+        {
+          "h": "Satul azi",
+          "p": [
+            "Pe lângă sat curge de pe Olimp Kryos Potamos, Râul Rece, care are apă tot anul, lucru rar în Cipru. Iarna locuiesc aici doar câteva sute de oameni; vara urcă mii de oameni pentru aerul răcoros.",
+            "Centrul Cultural Giorgos Seferis, din vechea clădire de piatră a pieței, are fotografii vechi ale satului și ale poetului, potrivit Ministerului Turismului. Nu am găsit programul lui."
+          ]
+        },
+        {
+          "h": "Regi și poeți",
+          "p": [
+            "Satul e vechi: apare deja printre satele districtului Limassol în epoca Lusignanilor și a venețienilor. A devenit stațiune montană sub stăpânirea britanică, începută în 1878. Înainte de aerul condiționat, familii înstărite din Egipt și Palestina își petreceau verile aici.",
+            "Hotelul Forest Park s-a deschis în 1936. În acea vară, scriitoarea Daphne du Maurier a stat acolo patru săptămâni și jumătate. Potrivit Cyprus Mail, a scris acolo o parte din romanul „Rebecca”; site-ul dedicat lui du Maurier spune că ideea cărții abia începea să prindă contur. Regele Farouk al Egiptului a fost și el oaspete; hotelul spune că brandy sour a fost preparat prima dată pentru el. Poetul Giorgos Seferis a venit în anii 1950, iar în poemul său „Elena” (1955) privighetorile din Platres nu te lasă să dormi. De aici numele: satul regilor și poeților."
+          ]
+        },
+        {
+          "h": "Plimbări la două cascade",
+          "p": [
+            "Traseul scurt spre Cascada Millomeris pornește de lângă biserica Panagia Faneromeni, la intrarea de jos în sat. Cascada Caledonia se află pe traseul Kalidonia, care urcă de-a lungul râului Kryos Potamos de la Psilo Dentro, deasupra satului.",
+            "Pe 17 decembrie 2026, Departamentul Silvic a închis traseul Kalidonia și bucla Psilo Dentro – Pouziaris din cauza zăpezii, a înghețului și a alunecărilor de teren. Rămân închise până la noi dispoziții și de obicei se redeschid primăvara; traseul spre Cascada Millomeris nu e pe listă. Pietrele de lângă apă sunt alunecoase, așa că e nevoie de încălțăminte cu aderență bună."
+          ]
+        },
+        {
+          "h": "Cum ajungi și când",
+          "ul": [
+            "Cu mașina: 39 km de la Limassol, circa 50 de minute.",
+            "Cu autobuzul: linia 64 din Limassol oprește în Pano Platres în drum spre Troodos, cam o dată pe zi în fiecare sens și nu mereu la timp; orele se verifică la EMEL, compania de autobuze din Limassol.",
+            "Vara e sezonul aglomerat. După ninsorile de iarnă, poliția poate lăsa pe drumul spre Troodos doar mașini 4x4; starea drumurilor apare pe site-ul Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "În jurul satului Platres",
+          "ul": [
+            "Kato Platres, satul mai mic, la circa 3 km mai jos, cu crama Lambouri.",
+            "Piața Troodos, la circa 9 km mai sus, și deasupra ei Muntele Olympus, cel mai înalt punct al Ciprului.",
+            "Grădina Botanică Troodos „A.G. Leventis” de la Amiantos, la circa 15 km pe șosea."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cât de departe e Platres de piața Troodos?",
+          "a": "Circa 9 km pe șosea, cam 15 minute cu mașina. Le leagă și autobuzul 64 din Limassol, cam o dată pe zi în fiecare sens."
+        },
+        {
+          "q": "E deschis în această iarnă traseul spre Cascada Caledonia?",
+          "a": "Nu. Departamentul Silvic a închis traseul Kalidonia pe 17 decembrie 2026 până la noi dispoziții; de obicei se redeschide primăvara. Traseul scurt spre Cascada Millomeris nu e pe lista celor închise."
+        },
+        {
+          "q": "De ce e numit Platres satul regilor și poeților?",
+          "a": "Din cauza oaspeților: regele Farouk al Egiptului, scriitoarea Daphne du Maurier, care a stat la hotelul Forest Park în 1936, și poetul Giorgos Seferis, care a scris despre privighetorile din Platres."
+        }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Pano Platres : station du Troodos, cascades et balades",
+      "desc": "Pano Platres, dans le Troodos : l'ancienne station des rois et des poètes, l'accès en voiture ou en bus, les cascades et les sentiers fermés cet hiver.",
+      "lead": "Pano Platres est le plus grand village de villégiature du massif du Troodos, sur le versant sud, à environ 9 km en contrebas de la place de Troodos. Ses maisons et ses vieux hôtels s'étagent sur la pente comme les gradins d'un théâtre. On y vient pour la fraîcheur de l'été, deux cascades et le souvenir des rois et des poètes qui y ont séjourné.",
+      "facts": [
+        {
+          "k": "Altitude",
+          "v": "Environ 1 100 m (Wikipédia indique 1 200 m)"
+        },
+        {
+          "k": "Depuis la place de Troodos",
+          "v": "Environ 9 km par la route, 15 minutes"
+        },
+        {
+          "k": "Depuis Limassol",
+          "v": "39 km, environ 50 minutes"
+        },
+        {
+          "k": "Entrée",
+          "v": "Libre, le village se parcourt à pied librement"
+        },
+        {
+          "k": "Sentiers cet hiver",
+          "v": "Kalidonia et Psilo Dentro – Pouziaris fermés depuis le 17 décembre 2026 ; le sentier de Millomeris n'est pas sur la liste"
+        },
+        {
+          "k": "Durée",
+          "v": "Une demi-journée, plus avec une balade"
+        }
+      ],
+      "body": [
+        {
+          "h": "Le village aujourd'hui",
+          "p": [
+            "Le Kryos Potamos, la « rivière froide », descend de l'Olympe le long du village et a de l'eau toute l'année, ce qui est rare à Chypre. L'hiver, quelques centaines d'habitants seulement vivent ici ; l'été, des milliers de gens montent chercher la fraîcheur.",
+            "Le centre culturel Giorgos Seferis, dans l'ancien marché en pierre, montre de vieilles photos du village et du poète, selon le ministère du Tourisme. Nous n'avons pas trouvé ses horaires."
+          ]
+        },
+        {
+          "h": "Rois et poètes",
+          "p": [
+            "Le village est ancien : il figure déjà parmi les villages du district de Limassol sous les Lusignan et les Vénitiens. Il est devenu une station de montagne sous la domination britannique, qui commença en 1878. Avant la climatisation, des familles aisées d'Égypte et de Palestine y passaient l'été.",
+            "L'hôtel Forest Park a ouvert en 1936. Cet été-là, la romancière Daphne du Maurier y a passé quatre semaines et demie. Selon le Cyprus Mail, elle y a écrit une partie de son roman « Rebecca » ; le site consacré à du Maurier dit que l'idée du livre commençait à peine à prendre forme. Le roi Farouk d'Égypte y a aussi séjourné ; l'hôtel raconte que le brandy sour a été préparé pour la première fois pour lui. Le poète Georges Séféris est venu dans les années 1950, et dans son poème « Hélène » (1955) les rossignols de Platres empêchent de dormir. D'où le surnom : le village des rois et des poètes."
+          ]
+        },
+        {
+          "h": "Balades vers deux cascades",
+          "p": [
+            "Le court sentier de la cascade de Millomeris part près de l'église Panagia Faneromeni, à l'entrée basse du village. La cascade de Caledonia se trouve sur le sentier Kalidonia, qui remonte le Kryos Potamos depuis Psilo Dentro, au-dessus du village.",
+            "Le 17 décembre 2026, le Département des forêts a fermé le sentier Kalidonia et la boucle Psilo Dentro – Pouziaris en raison de la neige, du gel et de glissements de terrain. Ils restent fermés jusqu'à nouvel ordre et rouvrent généralement au printemps ; le sentier de Millomeris n'est pas sur la liste. Les pierres au bord de l'eau sont glissantes : prévoyez des chaussures qui accrochent bien."
+          ]
+        },
+        {
+          "h": "Y aller et quand",
+          "ul": [
+            "En voiture : 39 km depuis Limassol, environ 50 minutes.",
+            "En bus : la ligne 64 depuis Limassol s'arrête à Pano Platres en route vers Troodos, environ une fois par jour dans chaque sens, et pas toujours à l'heure ; vérifiez les horaires auprès d'EMEL, la compagnie de bus de Limassol.",
+            "L'été est la haute saison. Après une chute de neige en hiver, la police peut réserver la route de Troodos aux 4x4 ; l'état des routes est indiqué sur le site du Cyprus Ski Club."
+          ]
+        },
+        {
+          "h": "Autour de Platres",
+          "ul": [
+            "Kato Platres, le village plus petit, environ 3 km plus bas, avec le domaine Lambouri.",
+            "La place de Troodos, environ 9 km plus haut, et au-dessus le mont Olympe, point culminant de Chypre.",
+            "Le Jardin botanique de Troodos « A.G. Leventis » à Amiantos, à environ 15 km par la route."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle distance entre Platres et la place de Troodos ?",
+          "a": "Environ 9 km par la route, soit une quinzaine de minutes en voiture. Le bus 64 depuis Limassol les relie aussi, environ une fois par jour dans chaque sens."
+        },
+        {
+          "q": "Le sentier de la cascade de Caledonia est-il ouvert cet hiver ?",
+          "a": "Non. Le Département des forêts a fermé le sentier Kalidonia le 17 décembre 2026 jusqu'à nouvel ordre ; il rouvre en général au printemps. Le court sentier de la cascade de Millomeris n'est pas sur la liste des fermetures."
+        },
+        {
+          "q": "Pourquoi appelle-t-on Platres le village des rois et des poètes ?",
+          "a": "À cause de ses hôtes : le roi Farouk d'Égypte, la romancière Daphne du Maurier, qui séjourna à l'hôtel Forest Park en 1936, et le poète Georges Séféris, qui a écrit sur les rossignols de Platres."
+        }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Pano Platres: üdülőfalu a Troodosban, vízesések, ösvények",
+      "desc": "Pano Platres a Troodosban: a királyok és költők régi üdülőhelye, odajutás autóval vagy busszal, séták a vízesésekhez, és mely ösvények zárva ezen a télen.",
+      "lead": "Pano Platres a Troodos-hegység legnagyobb üdülőfaluja, a déli lejtőn, mintegy 9 km-rel a Troodos tér alatt. Házai és régi szállodái egy színház nézőteréhez hasonlóan kapaszkodnak fel a lejtőn. A hűvös nyarakért, két vízesésért és az itt megszállt királyok és költők emlékéért jönnek ide.",
+      "facts": [
+        {
+          "k": "Magasság",
+          "v": "Kb. 1100 m (a Wikipédia szerint 1200 m)"
+        },
+        {
+          "k": "A Troodos tértől",
+          "v": "Kb. 9 km közúton, 15 perc"
+        },
+        {
+          "k": "Limassoltól",
+          "v": "39 km, kb. 50 perc"
+        },
+        {
+          "k": "Belépő",
+          "v": "Ingyenes, a faluban szabadon lehet sétálni"
+        },
+        {
+          "k": "Ösvények ezen a télen",
+          "v": "A Kalidonia és a Psilo Dentro – Pouziaris 2026. december 17. óta zárva; a Millomeris ösvény nincs a listán"
+        },
+        {
+          "k": "Mennyi idő",
+          "v": "Fél nap, sétával több"
+        }
+      ],
+      "body": [
+        {
+          "h": "A falu ma",
+          "p": [
+            "A falu mellett folyik le az Olümposzról a Kryos Potamos, a Hideg-folyó, amelyben egész évben van víz, ami Cipruson ritkaság. Télen csak néhány száz ember él itt; nyáron ezrek jönnek fel a hűvös levegőért.",
+            "A Jórgosz Szeferisz Kulturális Központ a régi, kőből épült piaccsarnokban van; a turisztikai minisztérium szerint régi fotókat mutat a faluról és a költőről. Nyitvatartását nem találtuk."
+          ]
+        },
+        {
+          "h": "Királyok és költők",
+          "p": [
+            "A falu régi: már a Lusignan- és a velencei korban szerepel Limassol kerület falvai között. Hegyi üdülőhellyé a brit uralom alatt vált, amely 1878-ban kezdődött. A légkondicionálás előtt Egyiptomból és Palesztinából érkező tehetős családok töltötték itt a nyarat.",
+            "A Forest Park szálloda 1936-ban nyílt meg. Azon a nyáron Daphne du Maurier írónő négy és fél hetet töltött ott. A Cyprus Mail szerint ott írta A Manderley-ház asszonya című regénye egy részét; a du Maurier-ről szóló honlap szerint a regény ötlete akkor még csak formálódott. Faruk egyiptomi király is megszállt itt; a szálloda szerint a brandy sourt először neki keverték. Jórgosz Szeferisz költő az 1950-es években jött, és Heléna című versében (1955) a platresi fülemülék nem hagyják aludni az embert. Innen a név: a királyok és költők faluja."
+          ]
+        },
+        {
+          "h": "Séták két vízeséshez",
+          "p": [
+            "A rövid Millomeris vízesés tanösvény a Panagia Faneromeni templom közeléből, a falu alsó bejáratától indul. A Caledonia-vízesés a Kalidonia tanösvényen van, amely a Kryos Potamos mentén kapaszkodik fel Psilo Dentrótól, a falu fölött.",
+            "2026. december 17-én az Erdészeti Hivatal hó, fagy és földcsuszamlások miatt lezárta a Kalidonia tanösvényt és a Psilo Dentro – Pouziaris kört. További intézkedésig zárva maradnak, és általában tavasszal nyitják meg őket újra; a Millomeris ösvény nincs a listán. A víz melletti kövek csúszósak, ezért jól tapadó cipő kell."
+          ]
+        },
+        {
+          "h": "Odajutás és a legjobb időszak",
+          "ul": [
+            "Autóval: Limassoltól 39 km, kb. 50 perc.",
+            "Busszal: a limassoli 64-es járat a Troodosra menet megáll Pano Platres faluban, irányonként nagyjából naponta egyszer, és nem mindig pontosan; az időket érdemes az EMEL-nél, a limassoli buszcégnél ellenőrizni.",
+            "Nyáron van a legtöbb ember. Téli havazás után a rendőrség a Troodosra vezető úton néha csak összkerékhajtású autókat enged át; az utak állapotát a Cyprus Ski Club oldala mutatja."
+          ]
+        },
+        {
+          "h": "Platres környékén",
+          "ul": [
+            "Kato Platres, a kisebb falu kb. 3 km-rel lejjebb, a Lambouri pincészettel.",
+            "A Troodos tér kb. 9 km-rel feljebb, fölötte pedig az Olümposz-hegy, Ciprus legmagasabb pontja.",
+            "A troodosi botanikus kert „A.G. Leventis” Amiantosnál, kb. 15 km-re közúton."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Milyen messze van Platres a Troodos tértől?",
+          "a": "Kb. 9 km közúton, autóval nagyjából 15 perc. A limassoli 64-es busz is összeköti őket, irányonként nagyjából naponta egyszer."
+        },
+        {
+          "q": "Nyitva van ezen a télen a Caledonia-vízeséshez vezető ösvény?",
+          "a": "Nem. Az Erdészeti Hivatal 2026. december 17-én további intézkedésig lezárta a Kalidonia tanösvényt; általában tavasszal nyitják meg újra. A Millomeris vízeséshez vezető rövid ösvény nincs a lezártak listáján."
+        },
+        {
+          "q": "Miért hívják Platres falut a királyok és költők falujának?",
+          "a": "A vendégei miatt: Faruk egyiptomi király, Daphne du Maurier írónő, aki 1936-ban a Forest Park szállodában szállt meg, és Jórgosz Szeferisz költő, aki a platresi fülemülékről írt."
+        }
+      ]
+    }
+  }
+}

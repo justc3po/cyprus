@@ -1,0 +1,807 @@
+{
+  "id": "elia-bridge",
+  "tone": "green",
+  "more": [
+    {
+      "kind": "hike",
+      "path": "venetian-bridges"
+    },
+    {
+      "kind": "place",
+      "path": "tzelefos-bridge"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Department of Forests: nature trails in state forests (gov.cy, in Greek)",
+      "url": "https://www.gov.cy/moa-fd/documents/forests-department-monopatia/"
+    },
+    {
+      "kind": "official",
+      "name": "Department of Forests: recreation sites map (trails and trailheads)",
+      "url": "https://experience.arcgis.com/experience/f1cebf423e374f6c8d948b265ccbd3ca"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: Elia medieval bridge",
+      "url": "https://www.openstreetmap.org/node/291862793"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides",
+      "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides",
+      "date": "2026-12-15"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: out and about on the Venetian Bridges trail",
+      "url": "https://archive.cyprus-mail.com/?p=666023",
+      "date": "2005-05-29"
+    },
+    {
+      "kind": "guide",
+      "name": "Cyprus Highlights: Enetika Gefyria (Venetian Bridges) trail, after the Department of Forests",
+      "url": "https://www.cyprushighlights.com/en/?p=1723"
+    },
+    {
+      "kind": "guide",
+      "name": "Cyprus Alive: bridges of Cyprus",
+      "url": "https://cyprusalive.com/location/bridges-of-cyprus"
+    },
+    {
+      "kind": "guide",
+      "name": "Paphos Life: Elia Bridge",
+      "url": "https://www.paphoslife.com/blog/elia_bridge",
+      "date": "2018-06-23"
+    },
+    {
+      "kind": "listing",
+      "name": "Waymarking: Elia Bridge in the Paphos mountains",
+      "url": "https://www.waymarking.com/waymarks/WM6BZ2_Elia_Bridge_in_Paphos_Mountains_Cyprus"
+    }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Elia Bridge: medieval bridge on the Venetian Bridges trail",
+      "desc": "Elia Bridge in the Paphos forest: a stone bridge from Venetian times, how to drive or walk there from Kaminaria, where to park and what else is near.",
+      "lead": "Elia is a small stone bridge with a single arch, under pines in the forest below Kaminaria. It is the first of three old bridges on a camel road that once crossed the Paphos forest. You can drive right up to it, or walk an hour from Kaminaria.",
+      "facts": [
+        {
+          "k": "What it is",
+          "v": "A single-arch stone bridge from the Venetian period (1489–1571)"
+        },
+        {
+          "k": "Entry",
+          "v": "Free, open at any time"
+        },
+        {
+          "k": "On foot",
+          "v": "3.2 km, about 1 hour, from Kaminaria"
+        },
+        {
+          "k": "By car",
+          "v": "About 30 minutes from Platres"
+        },
+        {
+          "k": "Parking",
+          "v": "A small layby by the modern road bridge"
+        },
+        {
+          "k": "Water",
+          "v": "None on the way: bring your own"
+        }
+      ],
+      "body": [
+        {
+          "h": "The bridge",
+          "p": [
+            "Elia crosses a stream of the upper Diarizos river among tall pines. It has one arch of local stone, wide enough for pack animals. Elia means olive, and the bridge is said to take its name from an olive tree that grew where it was built. Like its neighbours Tzelefos and Roudias, it is dated to the Venetian period, when Venice ruled Cyprus from 1489 to 1571."
+          ]
+        },
+        {
+          "h": "An old camel road",
+          "p": [
+            "The three bridges lie on a caravan route through the forest. In Venetian times camel trains carried copper from the mines towards the port of Paphos. Today the Venetian Bridges trail of the Department of Forests follows the same line: 17 km and about six hours from Kaminaria to the empty village of Vretsia, past Arminou dam and the Pera Vasa picnic site."
+          ]
+        },
+        {
+          "h": "Getting there",
+          "p": [
+            "On foot, Elia is the first stage of the trail: 3.2 km, about an hour, from Kaminaria. The next stage, 3.9 km to Tzelefos Bridge, takes about two hours. The trail runs one way, so if you go on, arrange a lift back.",
+            "By car, the bridge is beside the road from Kaminaria down to Agios Nikolaos and Tzelefos, about 30 minutes from Platres. The old bridge stands next to a modern road bridge, and the layby there has room for only a few cars."
+          ]
+        },
+        {
+          "h": "Before you go",
+          "ul": [
+            "There is no drinking water on the trail: carry plenty.",
+            "The Venetian Bridges trail was not among the 15 Troodos trails that the Department of Forests closed on 17 December 2026.",
+            "Tzelefos Bridge, the largest medieval bridge in Cyprus, is about 4 km further down the same valley road."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you drive to Elia Bridge?",
+          "a": "Yes. It stands beside the road from Kaminaria to Tzelefos, about 30 minutes from Platres, with room for a few cars."
+        },
+        {
+          "q": "How long is the walk from Kaminaria?",
+          "a": "3.2 km, about an hour, on the Venetian Bridges trail. Carry water: there is none on the way."
+        },
+        {
+          "q": "Which is the largest of the three bridges?",
+          "a": "Tzelefos, about 4 km further down the same road. It is the largest medieval bridge in Cyprus."
+        }
+      ]
+    },
+    "el": {
+      "seoTitle": "Γεφύρι της Ελιάς: μεσαιωνικό γεφύρι στα Ενετικά Γεφύρια",
+      "desc": "Το Γεφύρι της Ελιάς στο δάσος της Πάφου: πέτρινο γεφύρι της Ενετοκρατίας, πώς πάτε με αυτοκίνητο ή με τα πόδια από τα Καμινάρια, στάθμευση και τι υπάρχει κοντά.",
+      "lead": "Το Γεφύρι της Ελιάς είναι ένα μικρό πέτρινο γεφύρι με ένα τόξο, κάτω από πεύκα στο δάσος πιο κάτω από τα Καμινάρια. Είναι το πρώτο από τρία παλιά γεφύρια σε έναν δρόμο των καμήλων που κάποτε διέσχιζε το δάσος της Πάφου. Μπορείτε να φτάσετε με το αυτοκίνητο ως εκεί ή να περπατήσετε μία ώρα από τα Καμινάρια.",
+      "facts": [
+        {
+          "k": "Τι είναι",
+          "v": "Πέτρινο μονότοξο γεφύρι της Ενετοκρατίας (1489–1571)"
+        },
+        {
+          "k": "Είσοδος",
+          "v": "Δωρεάν, ανοιχτό οποιαδήποτε ώρα"
+        },
+        {
+          "k": "Με τα πόδια",
+          "v": "3,2 χλμ., περίπου 1 ώρα, από τα Καμινάρια"
+        },
+        {
+          "k": "Με αυτοκίνητο",
+          "v": "Περίπου 30 λεπτά από τις Πλάτρες"
+        },
+        {
+          "k": "Στάθμευση",
+          "v": "Μικρή εσοχή δίπλα στη σύγχρονη γέφυρα του δρόμου"
+        },
+        {
+          "k": "Νερό",
+          "v": "Δεν υπάρχει στη διαδρομή: πάρτε μαζί σας"
+        }
+      ],
+      "body": [
+        {
+          "h": "Το γεφύρι",
+          "p": [
+            "Η Ελιά περνά πάνω από ένα ρέμα του άνω Διαρίζου, ανάμεσα σε ψηλά πεύκα. Έχει ένα τόξο από ντόπια πέτρα, αρκετά φαρδύ για φορτωμένα ζώα. Λέγεται ότι πήρε το όνομά της από μια ελιά που φύτρωνε εκεί όπου χτίστηκε. Όπως τα γειτονικά γεφύρια του Τζελέφου και της Ρούδιας, χρονολογείται στην Ενετοκρατία, όταν η Βενετία κυβερνούσε την Κύπρο από το 1489 έως το 1571."
+          ]
+        },
+        {
+          "h": "Ένας παλιός δρόμος των καμήλων",
+          "p": [
+            "Τα τρία γεφύρια βρίσκονται σε έναν παλιό δρόμο των καραβανιών μέσα στο δάσος. Την εποχή των Ενετών, καραβάνια με καμήλες μετέφεραν χαλκό από τα μεταλλεία προς το λιμάνι της Πάφου. Σήμερα το μονοπάτι των Ενετικών Γεφυριών του Τμήματος Δασών ακολουθεί την ίδια γραμμή: 17 χλμ. και περίπου έξι ώρες από τα Καμινάρια ως το εγκαταλελειμμένο χωριό Βρέτσια, περνώντας από το φράγμα του Αρμίνου και τον χώρο αναψυχής της Πέρα Βάσας."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Με τα πόδια, η Ελιά είναι το πρώτο σκέλος του μονοπατιού: 3,2 χλμ., περίπου μία ώρα, από τα Καμινάρια. Το επόμενο σκέλος, 3,9 χλμ. ως το γεφύρι του Τζελέφου, θέλει περίπου δύο ώρες. Το μονοπάτι είναι γραμμικό, οπότε αν συνεχίσετε, κανονίστε κάποιον να σας πάρει από το τέλος.",
+            "Με το αυτοκίνητο, το γεφύρι είναι δίπλα στον δρόμο που κατεβαίνει από τα Καμινάρια προς τον Άγιο Νικόλαο και τον Τζελέφο, περίπου 30 λεπτά από τις Πλάτρες. Το παλιό γεφύρι στέκει δίπλα σε μια σύγχρονη γέφυρα του δρόμου, και η εσοχή εκεί χωράει μόνο λίγα αυτοκίνητα."
+          ]
+        },
+        {
+          "h": "Πριν ξεκινήσετε",
+          "ul": [
+            "Στο μονοπάτι δεν υπάρχει πόσιμο νερό: πάρτε αρκετό μαζί σας.",
+            "Το μονοπάτι των Ενετικών Γεφυριών δεν ήταν ανάμεσα στα 15 μονοπάτια του Τροόδους που έκλεισε το Τμήμα Δασών στις 17 Δεκεμβρίου 2026.",
+            "Το γεφύρι του Τζελέφου, το μεγαλύτερο μεσαιωνικό γεφύρι της Κύπρου, είναι περίπου 4 χλμ. πιο κάτω στον ίδιο δρόμο της κοιλάδας."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Πηγαίνει αυτοκίνητο ως το Γεφύρι της Ελιάς;",
+          "a": "Ναι. Βρίσκεται δίπλα στον δρόμο από τα Καμινάρια προς τον Τζελέφο, περίπου 30 λεπτά από τις Πλάτρες, και υπάρχει χώρος για λίγα αυτοκίνητα."
+        },
+        {
+          "q": "Πόσο κρατά η διαδρομή με τα πόδια από τα Καμινάρια;",
+          "a": "3,2 χλμ., περίπου μία ώρα, στο μονοπάτι των Ενετικών Γεφυριών. Πάρτε νερό: στη διαδρομή δεν υπάρχει."
+        },
+        {
+          "q": "Ποιο είναι το μεγαλύτερο από τα τρία γεφύρια;",
+          "a": "Του Τζελέφου, περίπου 4 χλμ. πιο κάτω στον ίδιο δρόμο. Είναι το μεγαλύτερο μεσαιωνικό γεφύρι της Κύπρου."
+        }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Мост Элия: средневековый мост на тропе Венецианских мостов",
+      "desc": "Мост Элия в Пафосском лесу: каменный мост венецианской эпохи, как доехать или дойти пешком от Каминарии, где поставить машину и что ещё есть рядом.",
+      "lead": "Элия — небольшой каменный мост с одной аркой под соснами в лесу ниже Каминарии. Это первый из трёх старых мостов на караванной дороге, которая когда-то пересекала Пафосский лес. К нему можно подъехать на машине или дойти за час пешком от Каминарии.",
+      "facts": [
+        {
+          "k": "Что это",
+          "v": "Однопролётный каменный мост венецианской эпохи (1489–1571)"
+        },
+        {
+          "k": "Вход",
+          "v": "Бесплатно, в любое время"
+        },
+        {
+          "k": "Пешком",
+          "v": "3,2 км, около 1 часа, от Каминарии"
+        },
+        {
+          "k": "На машине",
+          "v": "Около 30 минут от Платреса"
+        },
+        {
+          "k": "Парковка",
+          "v": "Небольшой карман у современного дорожного моста"
+        },
+        {
+          "k": "Вода",
+          "v": "По пути нет: возьмите с собой"
+        }
+      ],
+      "body": [
+        {
+          "h": "Мост",
+          "p": [
+            "Элия перекинут через ручей в верховьях реки Диаризос, среди высоких сосен. У него одна арка из местного камня, достаточно широкая для вьючных животных. «Элия» по-гречески значит «олива», и, по преданию, мост назван по оливе, которая росла там, где его построили. Как и соседние мосты Целефос и Рудиас, его относят к венецианской эпохе, когда Венеция правила Кипром с 1489 по 1571 год."
+          ]
+        },
+        {
+          "h": "Старая дорога верблюдов",
+          "p": [
+            "Все три моста стоят на старом караванном пути через лес. При венецианцах караваны верблюдов везли медь с рудников к порту Пафоса. Сегодня по той же линии идёт тропа «Венецианские мосты» Лесного департамента: 17 км и около шести часов от Каминарии до заброшенной деревни Врецья, мимо плотины Арминоу и места для пикников Пера-Васа."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Пешком Элия — первый отрезок тропы: 3,2 км, около часа от Каминарии. Следующий отрезок, 3,9 км до моста Целефос, занимает около двух часов. Тропа идёт в одну сторону, так что, если пойдёте дальше, договоритесь, чтобы вас забрали.",
+            "На машине: мост стоит у дороги, которая спускается от Каминарии к Агиос Николаосу и Целефосу, примерно в 30 минутах от Платреса. Старый мост стоит рядом с современным дорожным мостом, и в кармане у дороги помещается лишь несколько машин."
+          ]
+        },
+        {
+          "h": "Перед поездкой",
+          "ul": [
+            "Питьевой воды на тропе нет: возьмите достаточно.",
+            "Тропы «Венецианские мосты» не было среди 15 троодосских троп, которые Лесной департамент закрыл 17 декабря 2026 года.",
+            "Мост Целефос, самый большой средневековый мост Кипра, примерно в 4 км ниже по той же дороге через долину."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Можно ли доехать до моста Элия на машине?",
+          "a": "Да. Он стоит у дороги от Каминарии к Целефосу, примерно в 30 минутах от Платреса, и там есть место для нескольких машин."
+        },
+        {
+          "q": "Сколько идти пешком от Каминарии?",
+          "a": "3,2 км, около часа, по тропе «Венецианские мосты». Возьмите воду: по пути её нет."
+        },
+        {
+          "q": "Какой из трёх мостов самый большой?",
+          "a": "Целефос, примерно в 4 км ниже по той же дороге. Это самый большой средневековый мост Кипра."
+        }
+      ]
+    },
+    "he": {
+      "seoTitle": "גשר אליה: גשר מימי הביניים בשביל הגשרים הוונציאניים",
+      "desc": "גשר אליה ביער פאפוס: גשר אבן מהתקופה הוונציאנית, איך מגיעים אליו ברכב או ברגל מקמינריה, איפה חונים ומה עוד יש בסביבה.",
+      "lead": "אליה הוא גשר אבן קטן עם קשת אחת, מתחת לאורנים ביער שמתחת לקמינריה. זה הראשון מבין שלושה גשרים עתיקים על דרך גמלים שחצתה פעם את יער פאפוס. אפשר לנסוע ברכב עד אליו, או ללכת שעה מקמינריה.",
+      "facts": [
+        {
+          "k": "מה זה",
+          "v": "גשר אבן בעל קשת אחת מהתקופה הוונציאנית (1489–1571)"
+        },
+        {
+          "k": "כניסה",
+          "v": "בחינם, פתוח בכל שעה"
+        },
+        {
+          "k": "ברגל",
+          "v": "3.2 ק״מ, כשעה, מקמינריה"
+        },
+        {
+          "k": "ברכב",
+          "v": "כ־30 דקות מפלטרס"
+        },
+        {
+          "k": "חניה",
+          "v": "מפרץ קטן ליד גשר הכביש המודרני"
+        },
+        {
+          "k": "מים",
+          "v": "אין בדרך: הביאו משלכם"
+        }
+      ],
+      "body": [
+        {
+          "h": "הגשר",
+          "p": [
+            "אליה חוצה פלג של הדיאריזוס העליון בין אורנים גבוהים. יש לו קשת אחת מאבן מקומית, רחבה מספיק לבהמות משא. אליה פירושו זית ביוונית, ולפי המסורת הגשר נקרא על שם עץ זית שצמח במקום שבו נבנה. כמו שכניו צלפוס ורודיאס, הוא מתוארך לתקופה הוונציאנית, כשוונציה שלטה בקפריסין מ־1489 עד 1571."
+          ]
+        },
+        {
+          "h": "דרך גמלים עתיקה",
+          "p": [
+            "שלושת הגשרים נמצאים על דרך שיירות שחצתה את היער. בימי הוונציאנים הובילו שיירות גמלים נחושת מהמכרות אל הנמל של פאפוס. היום שביל הגשרים הוונציאניים של מחלקת היערות עובר באותו קו: 17 ק״מ וכשש שעות מקמינריה עד הכפר הנטוש ורציה, ליד סכר ארמינו ואתר הפיקניק פרה ואסה."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "ברגל, אליה הוא הקטע הראשון של השביל: 3.2 ק״מ, כשעה, מקמינריה. הקטע הבא, 3.9 ק״מ עד גשר צלפוס, לוקח כשעתיים. השביל הוא בכיוון אחד, אז אם אתם ממשיכים, תאמו מישהו שיאסוף אתכם.",
+            "ברכב, הגשר נמצא ליד הכביש שיורד מקמינריה לאגיוס ניקולאוס ולצלפוס, כ־30 דקות מפלטרס. הגשר העתיק עומד ליד גשר כביש מודרני, ובמפרץ שם יש מקום רק לכמה מכוניות."
+          ]
+        },
+        {
+          "h": "לפני שיוצאים",
+          "ul": [
+            "אין מי שתייה בשביל: קחו הרבה.",
+            "שביל הגשרים הוונציאניים לא היה בין 15 שבילי הטרודוס שמחלקת היערות סגרה ב־17 בדצמבר 2026.",
+            "גשר צלפוס, הגשר הגדול ביותר בקפריסין מימי הביניים, נמצא כ־4 ק״מ בהמשך אותה דרך בעמק."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "אפשר להגיע ברכב לגשר אליה?",
+          "a": "כן. הוא עומד ליד הכביש מקמינריה לצלפוס, כ־30 דקות מפלטרס, ויש מקום לכמה מכוניות."
+        },
+        {
+          "q": "כמה זמן ההליכה מקמינריה?",
+          "a": "3.2 ק״מ, כשעה, בשביל הגשרים הוונציאניים. קחו מים: בדרך אין."
+        },
+        {
+          "q": "איזה מבין שלושת הגשרים הוא הגדול ביותר?",
+          "a": "צלפוס, כ־4 ק״מ בהמשך אותה דרך. זה הגשר הגדול ביותר בקפריסין מימי הביניים."
+        }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Most Elia: średniowieczny most na Szlaku Mostów Weneckich",
+      "desc": "Most Elia w lesie Pafos: kamienny most z czasów weneckich, jak dojechać albo dojść z Kaminarii, gdzie zaparkować i co jeszcze jest w pobliżu.",
+      "lead": "Elia to mały kamienny most z jednym łukiem, pod sosnami w lesie poniżej Kaminarii. To pierwszy z trzech starych mostów na szlaku karawan wielbłądów, który kiedyś przecinał las Pafos. Można dojechać do niego samochodem albo dojść w godzinę z Kaminarii.",
+      "facts": [
+        {
+          "k": "Co to jest",
+          "v": "Jednołukowy kamienny most z okresu weneckiego (1489–1571)"
+        },
+        {
+          "k": "Wstęp",
+          "v": "Bezpłatny, o każdej porze"
+        },
+        {
+          "k": "Pieszo",
+          "v": "3,2 km, około 1 godziny, z Kaminarii"
+        },
+        {
+          "k": "Samochodem",
+          "v": "Około 30 minut z Platres"
+        },
+        {
+          "k": "Parking",
+          "v": "Mała zatoczka przy nowoczesnym moście drogowym"
+        },
+        {
+          "k": "Woda",
+          "v": "Brak po drodze: weź własną"
+        }
+      ],
+      "body": [
+        {
+          "h": "Most",
+          "p": [
+            "Elia przerzucona jest nad potokiem w górnym biegu rzeki Diarizos, wśród wysokich sosen. Ma jeden łuk z miejscowego kamienia, dość szeroki dla zwierząt jucznych. Elia znaczy po grecku oliwka i według przekazu most wziął nazwę od drzewa oliwnego, które rosło tam, gdzie go zbudowano. Tak jak sąsiednie mosty Tzelefos i Roudias, datuje się go na okres wenecki, gdy Wenecja rządziła Cyprem w latach 1489–1571."
+          ]
+        },
+        {
+          "h": "Stary szlak wielbłądów",
+          "p": [
+            "Trzy mosty leżą na dawnym szlaku karawan przez las. Za czasów weneckich karawany wielbłądów wiozły miedź z kopalń do portu w Pafos. Dziś tą samą linią biegnie Szlak Mostów Weneckich Departamentu Leśnictwa: 17 km i około sześciu godzin z Kaminarii do opuszczonej wsi Vretsia, obok zapory Arminou i miejsca piknikowego Pera Vasa."
+          ]
+        },
+        {
+          "h": "Jak dotrzeć",
+          "p": [
+            "Pieszo Elia to pierwszy odcinek szlaku: 3,2 km, około godziny z Kaminarii. Następny odcinek, 3,9 km do mostu Tzelefos, zajmuje około dwóch godzin. Szlak jest jednokierunkowy, więc jeśli idziesz dalej, umów transport z powrotem.",
+            "Samochodem: most stoi przy drodze, która schodzi z Kaminarii do Agios Nikolaos i Tzelefos, około 30 minut z Platres. Stary most stoi obok nowoczesnego mostu drogowego, a w zatoczce przy nim zmieści się tylko kilka aut."
+          ]
+        },
+        {
+          "h": "Zanim pojedziesz",
+          "ul": [
+            "Na szlaku nie ma wody pitnej: weź jej dużo.",
+            "Szlaku Mostów Weneckich nie było wśród 15 szlaków w Troodos, które Departament Leśnictwa zamknął 17 grudnia 2026 roku.",
+            "Most Tzelefos, największy średniowieczny most na Cyprze, jest około 4 km dalej tą samą drogą w dolinie."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy do mostu Elia można dojechać samochodem?",
+          "a": "Tak. Stoi przy drodze z Kaminarii do Tzelefos, około 30 minut z Platres, i jest miejsce na kilka aut."
+        },
+        {
+          "q": "Ile idzie się z Kaminarii?",
+          "a": "3,2 km, około godziny, Szlakiem Mostów Weneckich. Weź wodę: po drodze jej nie ma."
+        },
+        {
+          "q": "Który z trzech mostów jest największy?",
+          "a": "Tzelefos, około 4 km dalej tą samą drogą. To największy średniowieczny most na Cyprze."
+        }
+      ]
+    },
+    "de": {
+      "seoTitle": "Elia-Brücke: mittelalterliche Brücke am Venezianer-Pfad",
+      "desc": "Die Elia-Brücke im Wald von Paphos: eine Steinbrücke aus venezianischer Zeit, Anfahrt mit dem Auto oder zu Fuß ab Kaminaria, Parken und was in der Nähe liegt.",
+      "lead": "Elia ist eine kleine Steinbrücke mit einem einzigen Bogen, unter Kiefern im Wald unterhalb von Kaminaria. Sie ist die erste von drei alten Brücken an einem Kamelweg, der einst den Wald von Paphos durchquerte. Man kann mit dem Auto bis dorthin fahren oder eine Stunde von Kaminaria aus wandern.",
+      "facts": [
+        {
+          "k": "Was es ist",
+          "v": "Einbogige Steinbrücke aus venezianischer Zeit (1489–1571)"
+        },
+        {
+          "k": "Eintritt",
+          "v": "Frei, jederzeit zugänglich"
+        },
+        {
+          "k": "Zu Fuß",
+          "v": "3,2 km, etwa 1 Stunde, ab Kaminaria"
+        },
+        {
+          "k": "Mit dem Auto",
+          "v": "Etwa 30 Minuten von Platres"
+        },
+        {
+          "k": "Parken",
+          "v": "Eine kleine Haltebucht an der modernen Straßenbrücke"
+        },
+        {
+          "k": "Wasser",
+          "v": "Keins unterwegs: selbst mitbringen"
+        }
+      ],
+      "body": [
+        {
+          "h": "Die Brücke",
+          "p": [
+            "Elia überspannt einen Bach am Oberlauf des Diarizos, zwischen hohen Kiefern. Sie hat einen Bogen aus örtlichem Stein, breit genug für Lasttiere. Elia heißt Olive, und der Überlieferung nach ist die Brücke nach einem Olivenbaum benannt, der dort wuchs, wo sie gebaut wurde. Wie ihre Nachbarn Tzelefos und Roudias wird sie in die venezianische Zeit datiert, als Venedig Zypern von 1489 bis 1571 regierte."
+          ]
+        },
+        {
+          "h": "Ein alter Kamelweg",
+          "p": [
+            "Die drei Brücken liegen an einem alten Karawanenweg durch den Wald. In venezianischer Zeit brachten Kamelkarawanen Kupfer aus den Minen zum Hafen von Paphos. Heute folgt der Pfad der Venezianischen Brücken der Forstbehörde derselben Linie: 17 km und etwa sechs Stunden von Kaminaria bis zum verlassenen Dorf Vretsia, vorbei am Arminou-Stausee und am Picknickplatz Pera Vasa."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Zu Fuß ist Elia die erste Etappe des Pfads: 3,2 km, etwa eine Stunde ab Kaminaria. Die nächste Etappe, 3,9 km bis zur Tzelefos-Brücke, dauert etwa zwei Stunden. Der Pfad ist eine Streckenwanderung; wer weitergeht, sollte die Rückfahrt organisieren.",
+            "Mit dem Auto: Die Brücke liegt an der Straße, die von Kaminaria nach Agios Nikolaos und Tzelefos hinunterführt, etwa 30 Minuten von Platres. Die alte Brücke steht neben einer modernen Straßenbrücke, und die Haltebucht dort bietet nur Platz für wenige Autos."
+          ]
+        },
+        {
+          "h": "Vor dem Besuch",
+          "ul": [
+            "Auf dem Pfad gibt es kein Trinkwasser: reichlich mitnehmen.",
+            "Der Pfad der Venezianischen Brücken gehörte nicht zu den 15 Troodos-Pfaden, die die Forstbehörde am 17. Dezember 2026 gesperrt hat.",
+            "Die Tzelefos-Brücke, die größte mittelalterliche Brücke Zyperns, liegt etwa 4 km weiter unten an derselben Talstraße."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann man mit dem Auto zur Elia-Brücke fahren?",
+          "a": "Ja. Sie steht an der Straße von Kaminaria nach Tzelefos, etwa 30 Minuten von Platres, mit Platz für wenige Autos."
+        },
+        {
+          "q": "Wie lange geht man von Kaminaria?",
+          "a": "3,2 km, etwa eine Stunde, auf dem Pfad der Venezianischen Brücken. Wasser mitnehmen: unterwegs gibt es keins."
+        },
+        {
+          "q": "Welche der drei Brücken ist die größte?",
+          "a": "Tzelefos, etwa 4 km weiter unten an derselben Straße. Sie ist die größte mittelalterliche Brücke Zyperns."
+        }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Eliabron: medeltida bro på leden De venetianska broarna",
+      "desc": "Eliabron i Paphosskogen: en stenbro från venetiansk tid, hur du kör eller går dit från Kaminaria, var du parkerar och vad mer som finns nära.",
+      "lead": "Elia är en liten stenbro med ett enda valv, under tallar i skogen nedanför Kaminaria. Den är den första av tre gamla broar på en kamelväg som en gång korsade Paphosskogen. Du kan köra ända fram eller gå en timme från Kaminaria.",
+      "facts": [
+        {
+          "k": "Vad det är",
+          "v": "En stenbro med ett valv från venetiansk tid (1489–1571)"
+        },
+        {
+          "k": "Inträde",
+          "v": "Gratis, öppen dygnet runt"
+        },
+        {
+          "k": "Till fots",
+          "v": "3,2 km, ungefär 1 timme, från Kaminaria"
+        },
+        {
+          "k": "Med bil",
+          "v": "Ungefär 30 minuter från Platres"
+        },
+        {
+          "k": "Parkering",
+          "v": "En liten ficka vid den moderna vägbron"
+        },
+        {
+          "k": "Vatten",
+          "v": "Inget längs vägen: ta med eget"
+        }
+      ],
+      "body": [
+        {
+          "h": "Bron",
+          "p": [
+            "Elia går över en bäck i övre Diarizos bland höga tallar. Den har ett valv av lokal sten, brett nog för packdjur. Elia betyder oliv, och enligt traditionen fick bron sitt namn efter ett olivträd som växte där den byggdes. Precis som grannarna Tzelefos och Roudias dateras den till den venetianska tiden, när Venedig styrde Cypern 1489–1571."
+          ]
+        },
+        {
+          "h": "En gammal kamelväg",
+          "p": [
+            "De tre broarna ligger på en gammal karavanväg genom skogen. Under venetiansk tid fraktade kamelkaravaner koppar från gruvorna mot hamnen i Paphos. I dag följer skogsförvaltningens led De venetianska broarna samma linje: 17 km och ungefär sex timmar från Kaminaria till den övergivna byn Vretsia, förbi Arminoudammen och picknickplatsen Pera Vasa."
+          ]
+        },
+        {
+          "h": "Hitta dit",
+          "p": [
+            "Till fots är Elia ledens första etapp: 3,2 km, ungefär en timme, från Kaminaria. Nästa etapp, 3,9 km till Tzelefosbron, tar ungefär två timmar. Leden går bara åt ena hållet, så ordna skjuts tillbaka om du fortsätter.",
+            "Med bil ligger bron vid vägen från Kaminaria ner mot Agios Nikolaos och Tzelefos, ungefär 30 minuter från Platres. Den gamla bron står bredvid en modern vägbro, och fickan där rymmer bara några få bilar."
+          ]
+        },
+        {
+          "h": "Innan du åker",
+          "ul": [
+            "Det finns inget dricksvatten längs leden: ta med mycket.",
+            "Leden De venetianska broarna fanns inte bland de 15 Troodosleder som skogsförvaltningen stängde den 17 december 2026.",
+            "Tzelefosbron, den största medeltida bron på Cypern, ligger ungefär 4 km längre ner längs samma dalväg."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kan man köra bil till Eliabron?",
+          "a": "Ja. Den står vid vägen från Kaminaria till Tzelefos, ungefär 30 minuter från Platres, och det finns plats för några bilar."
+        },
+        {
+          "q": "Hur lång är promenaden från Kaminaria?",
+          "a": "3,2 km, ungefär en timme, på leden De venetianska broarna. Ta med vatten: det finns inget längs vägen."
+        },
+        {
+          "q": "Vilken av de tre broarna är störst?",
+          "a": "Tzelefos, ungefär 4 km längre ner längs samma väg. Den är Cyperns största medeltida bro."
+        }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Podul Elia: pod medieval pe Traseul Podurilor Venețiene",
+      "desc": "Podul Elia în pădurea Paphos: un pod de piatră din epoca venețiană, cum ajungi cu mașina sau pe jos din Kaminaria, unde parchezi și ce mai e în apropiere.",
+      "lead": "Elia e un pod mic de piatră, cu o singură arcadă, sub pini, în pădurea de sub Kaminaria. E primul dintre trei poduri vechi de pe un drum al cămilelor care traversa cândva pădurea Paphos. Poți ajunge cu mașina până la el sau poți merge o oră pe jos din Kaminaria.",
+      "facts": [
+        {
+          "k": "Ce este",
+          "v": "Pod de piatră cu o arcadă, din perioada venețiană (1489–1571)"
+        },
+        {
+          "k": "Intrare",
+          "v": "Gratuită, deschis oricând"
+        },
+        {
+          "k": "Pe jos",
+          "v": "3,2 km, circa 1 oră, din Kaminaria"
+        },
+        {
+          "k": "Cu mașina",
+          "v": "Circa 30 de minute din Platres"
+        },
+        {
+          "k": "Parcare",
+          "v": "Un mic refugiu lângă podul modern al drumului"
+        },
+        {
+          "k": "Apă",
+          "v": "Nu există pe traseu: ia-ți de acasă"
+        }
+      ],
+      "body": [
+        {
+          "h": "Podul",
+          "p": [
+            "Elia trece peste un pârâu din cursul superior al râului Diarizos, printre pini înalți. Are o singură arcadă din piatră locală, destul de lată pentru animale de povară. Elia înseamnă măslin, iar podul și-ar trage numele de la un măslin care creștea acolo unde a fost construit. Ca vecinii lui, Tzelefos și Roudias, e datat în perioada venețiană, când Veneția a stăpânit Ciprul, între 1489 și 1571."
+          ]
+        },
+        {
+          "h": "Un vechi drum al cămilelor",
+          "p": [
+            "Cele trei poduri se află pe un vechi drum al caravanelor prin pădure. Pe vremea venețienilor, caravanele de cămile duceau cupru de la mine spre portul din Paphos. Azi, Traseul Podurilor Venețiene al Departamentului Pădurilor urmează aceeași linie: 17 km și circa șase ore din Kaminaria până la satul părăsit Vretsia, pe lângă barajul Arminou și locul de picnic Pera Vasa."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Pe jos, Elia e prima etapă a traseului: 3,2 km, circa o oră, din Kaminaria. Etapa următoare, 3,9 km până la podul Tzelefos, durează circa două ore. Traseul e liniar, așa că, dacă mergi mai departe, aranjează-ți transportul înapoi.",
+            "Cu mașina, podul e lângă drumul care coboară din Kaminaria spre Agios Nikolaos și Tzelefos, la circa 30 de minute de Platres. Podul vechi stă lângă un pod rutier modern, iar refugiul de acolo are loc doar pentru câteva mașini."
+          ]
+        },
+        {
+          "h": "Înainte să pleci",
+          "ul": [
+            "Pe traseu nu există apă potabilă: ia destulă.",
+            "Traseul Podurilor Venețiene nu a fost printre cele 15 trasee din Troodos închise de Departamentul Pădurilor pe 17 decembrie 2026.",
+            "Podul Tzelefos, cel mai mare pod medieval din Cipru, e la circa 4 km mai jos pe același drum din vale."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Se poate ajunge cu mașina la Podul Elia?",
+          "a": "Da. E lângă drumul din Kaminaria spre Tzelefos, la circa 30 de minute de Platres, și are loc pentru câteva mașini."
+        },
+        {
+          "q": "Cât durează drumul pe jos din Kaminaria?",
+          "a": "3,2 km, circa o oră, pe Traseul Podurilor Venețiene. Ia apă: pe drum nu găsești."
+        },
+        {
+          "q": "Care dintre cele trei poduri e cel mai mare?",
+          "a": "Tzelefos, la circa 4 km mai jos pe același drum. E cel mai mare pod medieval din Cipru."
+        }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Pont d'Elia : pont médiéval du sentier des ponts vénitiens",
+      "desc": "Le pont d'Elia dans la forêt de Paphos : un pont en pierre de l'époque vénitienne, y aller en voiture ou à pied depuis Kaminaria, où se garer et alentours.",
+      "lead": "Elia est un petit pont en pierre à une seule arche, sous les pins de la forêt en contrebas de Kaminaria. C'est le premier des trois vieux ponts d'une route de chameaux qui traversait jadis la forêt de Paphos. On peut s'y rendre en voiture ou y marcher une heure depuis Kaminaria.",
+      "facts": [
+        {
+          "k": "Ce que c'est",
+          "v": "Un pont en pierre à une arche de l'époque vénitienne (1489–1571)"
+        },
+        {
+          "k": "Entrée",
+          "v": "Libre, à toute heure"
+        },
+        {
+          "k": "À pied",
+          "v": "3,2 km, environ 1 heure, depuis Kaminaria"
+        },
+        {
+          "k": "En voiture",
+          "v": "Environ 30 minutes depuis Platres"
+        },
+        {
+          "k": "Parking",
+          "v": "Un petit dégagement près du pont routier moderne"
+        },
+        {
+          "k": "Eau",
+          "v": "Aucune en chemin : prévoyez la vôtre"
+        }
+      ],
+      "body": [
+        {
+          "h": "Le pont",
+          "p": [
+            "Elia enjambe un ruisseau du cours supérieur du Diarizos, au milieu de grands pins. Il a une arche en pierre du pays, assez large pour des bêtes de somme. Elia veut dire olivier, et le pont tiendrait son nom d'un olivier qui poussait là où il fut bâti. Comme ses voisins Tzelefos et Roudias, il est daté de l'époque vénitienne, quand Venise gouvernait Chypre, de 1489 à 1571."
+          ]
+        },
+        {
+          "h": "Une vieille route de chameaux",
+          "p": [
+            "Les trois ponts se trouvent sur une ancienne route de caravanes à travers la forêt. Sous les Vénitiens, des caravanes de chameaux transportaient le cuivre des mines vers le port de Paphos. Aujourd'hui, le sentier des ponts vénitiens du Département des forêts suit la même ligne : 17 km et environ six heures de Kaminaria au village abandonné de Vretsia, en passant par le barrage d'Arminou et l'aire de pique-nique de Pera Vasa."
+          ]
+        },
+        {
+          "h": "Y aller",
+          "p": [
+            "À pied, Elia est la première étape du sentier : 3,2 km, environ une heure, depuis Kaminaria. L'étape suivante, 3,9 km jusqu'au pont de Tzelefos, prend environ deux heures. Le sentier est linéaire : si vous continuez, prévoyez quelqu'un pour vous ramener.",
+            "En voiture, le pont est au bord de la route qui descend de Kaminaria vers Agios Nikolaos et Tzelefos, à environ 30 minutes de Platres. Le vieux pont se tient à côté d'un pont routier moderne, et le dégagement à cet endroit n'accueille que quelques voitures."
+          ]
+        },
+        {
+          "h": "Avant de partir",
+          "ul": [
+            "Il n'y a pas d'eau potable sur le sentier : emportez-en beaucoup.",
+            "Le sentier des ponts vénitiens ne figurait pas parmi les 15 sentiers du Troodos fermés par le Département des forêts le 17 décembre 2026.",
+            "Le pont de Tzelefos, le plus grand pont médiéval de Chypre, se trouve environ 4 km plus bas sur la même route de la vallée."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Peut-on aller en voiture jusqu'au pont d'Elia ?",
+          "a": "Oui. Il est au bord de la route de Kaminaria à Tzelefos, à environ 30 minutes de Platres, avec de la place pour quelques voitures."
+        },
+        {
+          "q": "Combien de temps de marche depuis Kaminaria ?",
+          "a": "3,2 km, environ une heure, sur le sentier des ponts vénitiens. Prenez de l'eau : il n'y en a pas en chemin."
+        },
+        {
+          "q": "Quel est le plus grand des trois ponts ?",
+          "a": "Tzelefos, environ 4 km plus bas sur la même route. C'est le plus grand pont médiéval de Chypre."
+        }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Elia-híd: középkori híd a Velencei hidak tanösvényen",
+      "desc": "Az Elia-híd a páfoszi erdőben: velencei kori kőhíd, autóval vagy gyalog Kaminariából, hol lehet parkolni és mi van még a közelben.",
+      "lead": "Az Elia egy kis, egyetlen ívű kőhíd fenyők alatt, a Kaminaria alatti erdőben. Ez az első a három régi híd közül azon a tevés úton, amely egykor átszelte a páfoszi erdőt. Autóval egészen odáig el lehet jutni, vagy egy óra séta Kaminariából.",
+      "facts": [
+        {
+          "k": "Mi ez",
+          "v": "Egyívű kőhíd a velencei korból (1489–1571)"
+        },
+        {
+          "k": "Belépő",
+          "v": "Ingyenes, bármikor látogatható"
+        },
+        {
+          "k": "Gyalog",
+          "v": "3,2 km, kb. 1 óra, Kaminariából"
+        },
+        {
+          "k": "Autóval",
+          "v": "Kb. 30 perc Platresből"
+        },
+        {
+          "k": "Parkolás",
+          "v": "Kis kiöblösödés a modern közúti hídnál"
+        },
+        {
+          "k": "Víz",
+          "v": "Útközben nincs: vigyen magával"
+        }
+      ],
+      "body": [
+        {
+          "h": "A híd",
+          "p": [
+            "Az Elia a Diarizos folyó felső szakaszának egyik patakját íveli át, magas fenyők között. Egyetlen íve helyi kőből épült, elég széles a málhás állatoknak. Az Elia görögül olajfát jelent, és a hagyomány szerint a híd egy olajfáról kapta a nevét, amely ott nőtt, ahol felépítették. Szomszédaihoz, a Tzelefos- és a Roudias-hídhoz hasonlóan a velencei korra datálják, amikor Velence 1489 és 1571 között uralta Ciprust."
+          ]
+        },
+        {
+          "h": "Egy régi tevés út",
+          "p": [
+            "A három híd egy régi karavánúton áll az erdőben. A velencei időkben tevekaravánok szállították a rezet a bányákból Páfosz kikötője felé. Ma ugyanezt a vonalat követi az Erdészeti Hivatal Velencei hidak tanösvénye: 17 km és kb. hat óra Kaminariától az elhagyott Vretsia faluig, az Arminou-gát és a Pera Vasa piknikhely mellett."
+          ]
+        },
+        {
+          "h": "Megközelítés",
+          "p": [
+            "Gyalog az Elia a tanösvény első szakasza: 3,2 km, kb. egy óra Kaminariából. A következő szakasz, 3,9 km a Tzelefos-hídig, kb. két óra. Az ösvény egyirányú, ezért ha továbbmegy, szervezze meg a visszautat.",
+            "Autóval: a híd a Kaminariából Agios Nikolaos és Tzelefos felé lefelé vezető út mellett áll, kb. 30 percre Platrestől. A régi híd egy modern közúti híd mellett van, és az ottani kiöblösödésben csak néhány autó fér el."
+          ]
+        },
+        {
+          "h": "Indulás előtt",
+          "ul": [
+            "Az ösvényen nincs ivóvíz: vigyen bőven.",
+            "A Velencei hidak tanösvény nem volt a 15 Troodos-hegységi ösvény között, amelyet az Erdészeti Hivatal 2026. december 17-én lezárt.",
+            "A Tzelefos-híd, Ciprus legnagyobb középkori hídja, kb. 4 km-rel lejjebb van ugyanazon a völgyi úton."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "El lehet jutni autóval az Elia-hídhoz?",
+          "a": "Igen. A Kaminariából Tzelefos felé vezető út mellett áll, kb. 30 percre Platrestől, és néhány autónak van hely."
+        },
+        {
+          "q": "Mennyi a gyalogút Kaminariából?",
+          "a": "3,2 km, kb. egy óra a Velencei hidak tanösvényen. Vigyen vizet: útközben nincs."
+        },
+        {
+          "q": "Melyik a legnagyobb a három híd közül?",
+          "a": "A Tzelefos, kb. 4 km-rel lejjebb ugyanazon az úton. Ez Ciprus legnagyobb középkori hídja."
+        }
+      ]
+    }
+  }
+}

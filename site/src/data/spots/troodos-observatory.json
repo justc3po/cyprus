@@ -1,0 +1,960 @@
+{
+  "id": "troodos-observatory",
+  "tone": "green",
+  "more": [
+    {
+      "kind": "place",
+      "path": "agros"
+    },
+    {
+      "kind": "place",
+      "path": "madari-fire-lookout"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "own",
+      "name": "Troodos Observatory: book your ticket (day and night tickets, prices, free admission)",
+      "url": "https://www.troodosobservatory.com/book-your-ticket/"
+    },
+    {
+      "kind": "own",
+      "name": "Troodos Observatory: terms and conditions (weather, changes and refunds)",
+      "url": "https://www.troodosobservatory.com/terms-conditions/"
+    },
+    {
+      "kind": "own",
+      "name": "Troodos Observatory: contact (location, phone, email)",
+      "url": "https://www.troodosobservatory.com/contact-us/"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Troodos observatory unveiled",
+      "url": "https://cyprus-mail.com/2024/05/20/troodos-observatory-unveiled",
+      "date": "2024-05-20"
+    },
+    {
+      "kind": "news",
+      "name": "DOM: a new observatory has been opened in Troodos",
+      "url": "https://dom.com.cy/en/live/digest/a-new-observatory-has-been-opened-in-troodos/",
+      "date": "2024-05-20"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail (Reuters): 'Spaceship' observatory allows Cyprus stargazers a peek at the final frontier",
+      "url": "https://cyprus-mail.com/2024/07/04/spaceship-observatory-allows-cyprus-stargazers-a-peek-at-the-final-frontier",
+      "date": "2024-07-04"
+    },
+    {
+      "kind": "news",
+      "name": "Limassol Chamber: the tender for the management of the Troodos observatory",
+      "url": "https://www.limassolchamber.eu/En/articles/1985/2024/07/08/The-tender-for-the-management-of-the-Troodos",
+      "date": "2024-07-08"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Troodos observatory wins prestigious architecture award",
+      "url": "https://cyprus-mail.com/2024/11/06/troodos-observatory-wins-prestigious-architecture-award",
+      "date": "2024-11-06"
+    },
+    {
+      "kind": "news",
+      "name": "CBN: the National Observatory of Cyprus is Civic Building of the Year at the World Architecture Festival",
+      "url": "https://www.cbn.com.cy/article/87000/the-national-observatory-of-cyprus-has-won-civic-building-of-the-year-at-the-world-architecture-festival-pics",
+      "date": "2024-11-21"
+    },
+    {
+      "kind": "news",
+      "name": "DOM: the new observatory in Troodos will open to the public at the end of May",
+      "url": "https://dom.com.cy/en/live/digest/the-new-observatory-in-troodos-will-open-to-the-public-at-the-end-of-may-",
+      "date": "2025-03-26"
+    },
+    {
+      "kind": "news",
+      "name": "Sigmalive: when will the Troodos Observatory open its doors?",
+      "url": "https://en.sigmalive.com/when-will-the-troodos-observatory-open-its-doors/",
+      "date": "2025-04-15"
+    },
+    {
+      "kind": "guide",
+      "name": "DOM: Troodos Observatory is a new unique attraction in Cyprus (what the tours include, what to bring)",
+      "url": "https://dom.com.cy/en/live/blogs/troodos-observatory-is-a-new-unique-attraction-in-cyprus/",
+      "date": "2025-09-29"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Cypriots are reaching for the stars at last",
+      "url": "https://cyprus-mail.com/2026/03/01/cypriots-are-reaching-for-the-stars-at-last",
+      "date": "2026-03-01"
+    },
+    {
+      "kind": "guide",
+      "name": "Cyprus FAQ: Observatory in Troodos, how to visit, tickets and programme",
+      "url": "https://cyprus-faq.com/en/south/cities/observatoriya-v-troodose"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia: Troodos Observatory",
+      "url": "https://en.wikipedia.org/wiki/Troodos_Observatory"
+    },
+    {
+      "kind": "map",
+      "name": "OSRM: driving times on OpenStreetMap roads",
+      "url": "https://project-osrm.org/",
+      "date": "2026-12-29"
+    }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Troodos Observatory: tickets, evening tours, telescope",
+      "desc": "The Troodos Observatory near Agros: the largest telescope in Cyprus, day and evening tours, prices, what happens on a cloudy night and how to get there.",
+      "lead": "The Troodos Observatory stands near Agridia, about 1,250 m up in Pitsilia, and has the largest telescope in Cyprus. By day you see the Sun and the exhibits; on an evening tour the big telescope turns to the night sky. Book ahead and bring something warm.",
+      "facts": [
+        {
+          "k": "Height",
+          "v": "About 1,250 m, near Agridia"
+        },
+        {
+          "k": "Day tour",
+          "v": "€7; students and children €5"
+        },
+        {
+          "k": "Evening tour",
+          "v": "€20; students and children €10"
+        },
+        {
+          "k": "Free",
+          "v": "Children under 3, and the second child onwards"
+        },
+        {
+          "k": "Booking",
+          "v": "Online, or +357 25 314556"
+        },
+        {
+          "k": "From Limassol",
+          "v": "40 km, about 1 hour"
+        },
+        {
+          "k": "From Nicosia",
+          "v": "60 km, about 1 hour"
+        }
+      ],
+      "body": [
+        {
+          "h": "The building and the telescopes",
+          "p": [
+            "The angular building is clad in shiny metal that mirrors the hills and the sky. Kyriakos Tsolakis Architects, a Cypriot firm, designed it, and in 2024 it was named Civic Building of the Year at the World Architecture Festival. It is often likened to a spaceship.",
+            "The main telescope, a 20-inch (0.5 m) reflector, sits under a rotating dome 5.6 m wide. A second telescope, for the Sun, is under a sliding roof, and outside is the astromarina, a platform for your own telescope."
+          ]
+        },
+        {
+          "h": "Day tour or evening tour",
+          "ul": [
+            "Day: a film or talk in the Cosmotheatre, the Sun through the solar telescope if the sky is clear, the exhibits, among them a meteorite, and the big telescope, without observing.",
+            "Evening: a short talk on the night sky, telescopes and binoculars, then the dome, where you look through the main telescope if the weather allows.",
+            "Some evenings come with wine or dinner; they are announced on the booking page."
+          ]
+        },
+        {
+          "h": "Booking, clouds and refunds",
+          "p": [
+            "Tours run on set days and times, shown in the booking calendar on the observatory's site, where we checked the prices in December 2026. If clouds, rain or wind spoil the view, you get an indoor programme instead, with no refund and no new date. You can change the date up to 24 hours before the tour; you get your money back only if you cancel at least 72 hours ahead."
+          ]
+        },
+        {
+          "h": "How it came about",
+          "p": [
+            "The observatory was built, mostly with EU money, under Geostars, a project for remote mountain areas of Cyprus and Crete, and cost about €1.7 million. It was inaugurated in May 2024 but stayed closed until the community of Agridia, which owns it, found a company to run it. Since 2025 a joint venture of the Troodos Development Company (ANET) and 1010 Cosmos has run it."
+          ]
+        },
+        {
+          "h": "Getting there and what to bring",
+          "p": [
+            "From Limassol (40 km) or Nicosia (60 km) it is about an hour's drive, the last part on winding mountain roads. Bring warm clothes even in summer: nights here are much colder than on the coast, and the dome is not heated.",
+            "Agros, the village of roses and rose water, is 8 minutes away. The Madari fire lookout, 13 minutes further on, looks over the whole range from 1,613 m; the last 800 m of its road are rough."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a ticket to the Troodos Observatory?",
+          "a": "€7 for a day tour and €20 for an evening tour; students and children pay €5 and €10. Children under 3, and the second child onwards, go free."
+        },
+        {
+          "q": "What if it is cloudy?",
+          "a": "You get an indoor programme instead of looking through the telescope. There is no refund and no new date."
+        },
+        {
+          "q": "How far is it from Limassol?",
+          "a": "About 40 km, an hour's drive. The observatory is near Agros, between Agros and Kyperounta."
+        }
+      ]
+    },
+    "el": {
+      "seoTitle": "Αστεροσκοπείο Τροόδους: εισιτήρια, βραδινές ξεναγήσεις",
+      "desc": "Το Αστεροσκοπείο Τροόδους κοντά στον Αγρό: το μεγαλύτερο τηλεσκόπιο της Κύπρου, ξεναγήσεις μέρα και βράδυ, τιμές, τι γίνεται με συννεφιά, πώς θα πάτε.",
+      "lead": "Το Αστεροσκοπείο Τροόδους βρίσκεται κοντά στα Αγρίδια, σε υψόμετρο περίπου 1.250 μ. στην Πιτσιλιά, και έχει το μεγαλύτερο τηλεσκόπιο της Κύπρου. Τη μέρα βλέπετε τον Ήλιο και τα εκθέματα· στη βραδινή ξενάγηση το μεγάλο τηλεσκόπιο στρέφεται στον νυχτερινό ουρανό. Κλείστε θέση από πριν και πάρτε κάτι ζεστό.",
+      "facts": [
+        {
+          "k": "Υψόμετρο",
+          "v": "Περίπου 1.250 μ., κοντά στα Αγρίδια"
+        },
+        {
+          "k": "Ημερήσια ξενάγηση",
+          "v": "7 €· φοιτητές και παιδιά 5 €"
+        },
+        {
+          "k": "Βραδινή ξενάγηση",
+          "v": "20 €· φοιτητές και παιδιά 10 €"
+        },
+        {
+          "k": "Δωρεάν",
+          "v": "Παιδιά κάτω των 3 ετών και από το δεύτερο παιδί και μετά"
+        },
+        {
+          "k": "Κρατήσεις",
+          "v": "Online ή στο +357 25 314556"
+        },
+        {
+          "k": "Από τη Λεμεσό",
+          "v": "40 χλμ., περίπου 1 ώρα"
+        },
+        {
+          "k": "Από τη Λευκωσία",
+          "v": "60 χλμ., περίπου 1 ώρα"
+        }
+      ],
+      "body": [
+        {
+          "h": "Το κτίριο και τα τηλεσκόπια",
+          "p": [
+            "Το γωνιώδες κτίριο είναι ντυμένο με γυαλιστερό μέταλλο που καθρεφτίζει τους λόφους και τον ουρανό. Το σχεδίασε το κυπριακό γραφείο Kyriakos Tsolakis Architects, και το 2024 βραβεύτηκε ως Civic Building of the Year στο World Architecture Festival. Συχνά το παρομοιάζουν με διαστημόπλοιο.",
+            "Το κύριο τηλεσκόπιο, κατοπτρικό 20 ιντσών (0,5 μ.), βρίσκεται κάτω από περιστρεφόμενο θόλο πλάτους 5,6 μ. Ένα δεύτερο τηλεσκόπιο, για τον Ήλιο, είναι κάτω από συρόμενη στέγη, και έξω υπάρχει η «αστρομαρίνα», μια εξέδρα για το δικό σας τηλεσκόπιο."
+          ]
+        },
+        {
+          "h": "Ημερήσια ή βραδινή ξενάγηση",
+          "ul": [
+            "Τη μέρα: ταινία ή παρουσίαση στο Cosmotheatre, ο Ήλιος από το ηλιακό τηλεσκόπιο αν ο ουρανός είναι καθαρός, τα εκθέματα, ανάμεσά τους ένας μετεωρίτης, και το μεγάλο τηλεσκόπιο, χωρίς παρατήρηση.",
+            "Το βράδυ: σύντομη ομιλία για τον νυχτερινό ουρανό, τηλεσκόπια και κιάλια, και μετά ο θόλος, όπου κοιτάτε από το κύριο τηλεσκόπιο αν το επιτρέψει ο καιρός.",
+            "Κάποιες βραδιές συνδυάζονται με κρασί ή δείπνο· ανακοινώνονται στη σελίδα κρατήσεων."
+          ]
+        },
+        {
+          "h": "Κρατήσεις, σύννεφα και επιστροφές χρημάτων",
+          "p": [
+            "Οι ξεναγήσεις γίνονται σε συγκεκριμένες μέρες και ώρες, που φαίνονται στο ημερολόγιο κρατήσεων στον ιστότοπο του αστεροσκοπείου, όπου ελέγξαμε και τις τιμές τον Δεκέμβριο του 2026. Αν σύννεφα, βροχή ή αέρας χαλάσουν τη θέα, γίνεται πρόγραμμα σε εσωτερικό χώρο, χωρίς επιστροφή χρημάτων και χωρίς νέα ημερομηνία. Την ημερομηνία μπορείτε να την αλλάξετε έως 24 ώρες πριν από την ξενάγηση· τα χρήματα επιστρέφονται μόνο αν ακυρώσετε τουλάχιστον 72 ώρες νωρίτερα."
+          ]
+        },
+        {
+          "h": "Πώς δημιουργήθηκε",
+          "p": [
+            "Το αστεροσκοπείο χτίστηκε, κυρίως με ευρωπαϊκά κονδύλια, στο πλαίσιο του Geostars, ενός έργου για απομακρυσμένες ορεινές περιοχές της Κύπρου και της Κρήτης, και κόστισε περίπου 1,7 εκατ. €. Εγκαινιάστηκε τον Μάιο του 2024, αλλά έμεινε κλειστό ώσπου η Κοινότητα Αγριδίων, στην οποία ανήκει, βρήκε εταιρεία για να το λειτουργεί. Από το 2025 το λειτουργεί κοινοπραξία της Αναπτυξιακής Εταιρείας Τροόδους (ΑΝΕΤ) και της 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε και τι να πάρετε μαζί",
+          "p": [
+            "Από τη Λεμεσό (40 χλμ.) ή τη Λευκωσία (60 χλμ.) είναι περίπου μία ώρα με το αυτοκίνητο, το τελευταίο κομμάτι σε ορεινό δρόμο με στροφές. Πάρτε ζεστά ρούχα ακόμη και το καλοκαίρι: εδώ οι νύχτες είναι πολύ πιο κρύες απ' ό,τι στην ακτή, και ο θόλος δεν θερμαίνεται.",
+            "Ο Αγρός, το χωριό των τριαντάφυλλων και του ροδοστάγματος, είναι 8 λεπτά μακριά. Το Πυροφυλάκιο της Μαδαρής, 13 λεπτά πιο πέρα, βλέπει όλη την οροσειρά από τα 1.613 μ.· τα τελευταία 800 μ. του δρόμου είναι σε κακή κατάσταση."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Πόσο κοστίζει το εισιτήριο για το Αστεροσκοπείο Τροόδους;",
+          "a": "7 € η ημερήσια ξενάγηση και 20 € η βραδινή· φοιτητές και παιδιά πληρώνουν 5 € και 10 €. Τα παιδιά κάτω των 3 ετών, και από το δεύτερο παιδί και μετά, μπαίνουν δωρεάν."
+        },
+        {
+          "q": "Τι γίνεται αν έχει σύννεφα;",
+          "a": "Αντί για παρατήρηση με το τηλεσκόπιο γίνεται πρόγραμμα σε εσωτερικό χώρο. Δεν επιστρέφονται χρήματα και δεν δίνεται νέα ημερομηνία."
+        },
+        {
+          "q": "Πόσο απέχει από τη Λεμεσό;",
+          "a": "Περίπου 40 χλμ., μία ώρα με το αυτοκίνητο. Βρίσκεται κοντά στον Αγρό, ανάμεσα στον Αγρό και την Κυπερούντα."
+        }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Обсерватория Троодоса: билеты, вечерние экскурсии",
+      "desc": "Обсерватория Троодоса возле Агроса: самый большой телескоп Кипра, дневные и вечерние экскурсии, цены, что бывает в облачную ночь и как доехать.",
+      "lead": "Обсерватория Троодоса стоит возле Агридии, на высоте около 1250 м в Пицилии, и в ней самый большой телескоп Кипра. Днём можно посмотреть на Солнце и выставку, а на вечерней экскурсии большой телескоп направляют в ночное небо. Бронируйте заранее и возьмите что-нибудь тёплое.",
+      "facts": [
+        {
+          "k": "Высота",
+          "v": "Около 1250 м, возле Агридии"
+        },
+        {
+          "k": "Дневная экскурсия",
+          "v": "7 €; студенты и дети 5 €"
+        },
+        {
+          "k": "Вечерняя экскурсия",
+          "v": "20 €; студенты и дети 10 €"
+        },
+        {
+          "k": "Бесплатно",
+          "v": "Дети до 3 лет, а также второй и следующие дети"
+        },
+        {
+          "k": "Бронирование",
+          "v": "Онлайн или по телефону +357 25 314556"
+        },
+        {
+          "k": "От Лимасола",
+          "v": "40 км, около часа"
+        },
+        {
+          "k": "От Никосии",
+          "v": "60 км, около часа"
+        }
+      ],
+      "body": [
+        {
+          "h": "Здание и телескопы",
+          "p": [
+            "Угловатое здание обшито блестящим металлом, в котором отражаются холмы и небо. Его спроектировало кипрское бюро Kyriakos Tsolakis Architects, и в 2024 году оно получило титул «Общественное здание года» (Civic Building of the Year) на World Architecture Festival. Его часто сравнивают с космическим кораблём.",
+            "Главный телескоп, 20-дюймовый (0,5 м) рефлектор, стоит под вращающимся куполом шириной 5,6 м. Второй телескоп, для Солнца, стоит под раздвижной крышей, а снаружи есть «астромарина», площадка для собственного телескопа."
+          ]
+        },
+        {
+          "h": "Днём или вечером",
+          "ul": [
+            "Днём: фильм или рассказ в «Космотеатре», Солнце в солнечный телескоп, если небо ясное, выставка, в том числе метеорит, и большой телескоп, но без наблюдений.",
+            "Вечером: короткая лекция о ночном небе, телескопы и бинокли, а потом купол, где смотрят в главный телескоп, если позволяет погода.",
+            "Иногда бывают вечера с вином или ужином; о них объявляют на странице бронирования."
+          ]
+        },
+        {
+          "h": "Бронирование, облака и возврат денег",
+          "p": [
+            "Экскурсии проходят в определённые дни и часы, они указаны в календаре бронирования на сайте обсерватории; там же мы проверили цены в декабре 2026 года. Если облака, дождь или ветер мешают наблюдениям, вместо них проводят программу в помещении, без возврата денег и без переноса. Дату можно поменять не позже чем за 24 часа до экскурсии, а деньги вернут, только если отменить бронь минимум за 72 часа."
+          ]
+        },
+        {
+          "h": "Как она появилась",
+          "p": [
+            "Обсерваторию построили в основном на деньги ЕС по проекту Geostars для отдалённых горных районов Кипра и Крита; она обошлась примерно в 1,7 млн €. Её торжественно открыли в мае 2024 года, но для посещений она оставалась закрытой, пока община Агридии, которой она принадлежит, искала компанию для управления. С 2025 года ею управляет совместное предприятие Компании развития района Троодос (ANET) и 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Как доехать и что взять с собой",
+          "p": [
+            "От Лимасола (40 км) или Никосии (60 км) около часа езды, последний участок — по извилистой горной дороге. Возьмите тёплую одежду даже летом: ночью здесь гораздо холоднее, чем на побережье, а купол не отапливается.",
+            "Агрос, деревня роз и розовой воды, в 8 минутах отсюда. Пожарная вышка Мадари ещё в 13 минутах дальше: с высоты 1613 м с неё виден весь хребет, а последние 800 м дороги к ней разбиты."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Сколько стоит билет в обсерваторию Троодоса?",
+          "a": "Дневная экскурсия стоит 7 €, вечерняя 20 €; студенты и дети платят 5 € и 10 €. Дети до 3 лет, а также второй и следующие дети проходят бесплатно."
+        },
+        {
+          "q": "Что будет, если облачно?",
+          "a": "Вместо наблюдений в телескоп проводят программу в помещении. Деньги не возвращают, другую дату не дают."
+        },
+        {
+          "q": "Далеко ли от Лимасола?",
+          "a": "Около 40 км, час на машине. Обсерватория рядом с Агросом, между Агросом и Киперундой."
+        }
+      ]
+    },
+    "he": {
+      "seoTitle": "המצפה האסטרונומי של טרודוס: כרטיסים וסיורי ערב",
+      "desc": "המצפה האסטרונומי של טרודוס ליד אגרוס: הטלסקופ הגדול ביותר בקפריסין, סיורי יום וערב, מחירים, מה קורה כשמעונן ואיך מגיעים.",
+      "lead": "המצפה האסטרונומי של טרודוס עומד ליד אגרידיה, בגובה של כ־1,250 מטר בפיציליה, ויש בו הטלסקופ הגדול ביותר בקפריסין. ביום אפשר להסתכל על השמש ולראות את התערוכה; בסיור הערב מפנים את הטלסקופ הגדול אל שמי הלילה. כדאי להזמין מראש ולהביא משהו חם.",
+      "facts": [
+        {
+          "k": "גובה",
+          "v": "כ־1,250 מטר, ליד אגרידיה"
+        },
+        {
+          "k": "סיור יום",
+          "v": "€7; סטודנטים וילדים €5"
+        },
+        {
+          "k": "סיור ערב",
+          "v": "€20; סטודנטים וילדים €10"
+        },
+        {
+          "k": "בחינם",
+          "v": "ילדים מתחת לגיל 3, ומהילד השני ואילך"
+        },
+        {
+          "k": "הזמנה",
+          "v": "באינטרנט או בטלפון ⁦+357 25 314556⁩"
+        },
+        {
+          "k": "מלימסול",
+          "v": "40 ק״מ, כשעה"
+        },
+        {
+          "k": "מניקוסיה",
+          "v": "60 ק״מ, כשעה"
+        }
+      ],
+      "body": [
+        {
+          "h": "המבנה והטלסקופים",
+          "p": [
+            "המבנה הזוויתי מצופה מתכת מבריקה שמשקפת את הגבעות והשמיים. תכנן אותו משרד האדריכלים הקפריסאי Kyriakos Tsolakis Architects, וב־2024 הוא זכה בתואר Civic Building of the Year ב־World Architecture Festival. לעיתים קרובות משווים אותו לחללית.",
+            "הטלסקופ הראשי, טלסקופ מחזירי של 20 אינץ' (0.5 מטר), נמצא מתחת לכיפה מסתובבת ברוחב 5.6 מטר. טלסקופ נוסף, לתצפית בשמש, עומד מתחת לגג נפתח, ובחוץ יש “אסטרומרינה”, משטח שאפשר להציב עליו טלסקופ פרטי."
+          ]
+        },
+        {
+          "h": "סיור יום או סיור ערב",
+          "ul": [
+            "ביום: סרט או הרצאה ב־Cosmotheatre, השמש דרך הטלסקופ הסולארי אם השמיים בהירים, התערוכה, ובה גם מטאוריט, והטלסקופ הגדול, בלי תצפית.",
+            "בערב: הרצאה קצרה על שמי הלילה, טלסקופים ומשקפות, ואחר כך הכיפה, שבה מסתכלים דרך הטלסקופ הראשי אם מזג האוויר מאפשר.",
+            "יש גם ערבים עם יין או ארוחת ערב; הם מתפרסמים בעמוד ההזמנות."
+          ]
+        },
+        {
+          "h": "הזמנות, עננים והחזרים",
+          "p": [
+            "הסיורים מתקיימים בימים ובשעות קבועים, שמופיעים בלוח ההזמנות באתר המצפה; שם גם בדקנו את המחירים, בדצמבר 2026. אם עננים, גשם או רוח מפריעים לתצפית, יש במקומה תוכנית בתוך המבנה, בלי החזר כספי ובלי מועד חדש. אפשר לשנות את התאריך עד 24 שעות לפני הסיור, והכסף מוחזר רק בביטול 72 שעות מראש לפחות."
+          ]
+        },
+        {
+          "h": "איך זה התחיל",
+          "p": [
+            "המצפה נבנה, בעיקר בכסף של האיחוד האירופי, במסגרת Geostars, פרויקט לאזורי הרים מרוחקים בקפריסין ובכרתים, ועלה כ־1.7 מיליון אירו. הוא נחנך במאי 2024, אבל נשאר סגור עד שקהילת אגרידיה, שבבעלותה הוא נמצא, מצאה חברה שתפעיל אותו. מאז 2025 מפעיל אותו מיזם משותף של חברת הפיתוח של אזור טרודוס (ANET) ושל 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "איך מגיעים ומה להביא",
+          "p": [
+            "מלימסול (40 ק״מ) או מניקוסיה (60 ק״מ) זו נסיעה של כשעה, והקטע האחרון עובר בכבישי הרים מפותלים. כדאי להביא בגדים חמים גם בקיץ: הלילות כאן קרים בהרבה מאשר על החוף, והכיפה לא מחוממת.",
+            "אגרוס, הכפר של הוורדים ומי הוורדים, נמצא 8 דקות מכאן. מגדל התצפית לשריפות במדרי, עוד 13 דקות הלאה, צופה על כל הרכס מגובה 1,613 מטר; 800 המטרים האחרונים של הדרך אליו משובשים."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "כמה עולה כרטיס למצפה האסטרונומי של טרודוס?",
+          "a": "€7 לסיור יום ו־€20 לסיור ערב; סטודנטים וילדים משלמים €5 ו־€10. ילדים מתחת לגיל 3, ומהילד השני ואילך, נכנסים בחינם."
+        },
+        {
+          "q": "מה קורה אם מעונן?",
+          "a": "במקום תצפית בטלסקופ יש תוכנית בתוך המבנה. אין החזר כספי ואין מועד חדש."
+        },
+        {
+          "q": "כמה רחוק זה מלימסול?",
+          "a": "כ־40 ק״מ, שעה נסיעה. המצפה נמצא ליד אגרוס, בין אגרוס לקיפרונטה."
+        }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Obserwatorium Troodos: bilety, wieczorne zwiedzanie",
+      "desc": "Obserwatorium Troodos koło Agros: największy teleskop na Cyprze, zwiedzanie w dzień i wieczorem, ceny, co się dzieje, gdy są chmury, i jak dojechać.",
+      "lead": "Obserwatorium Troodos stoi koło Agridii, na wysokości około 1250 m w regionie Pitsilia, i ma największy teleskop na Cyprze. W dzień można obejrzeć Słońce i wystawę, a podczas wieczornego zwiedzania duży teleskop kieruje się na nocne niebo. Warto zarezerwować z wyprzedzeniem i zabrać coś ciepłego.",
+      "facts": [
+        {
+          "k": "Wysokość",
+          "v": "Około 1250 m, koło Agridii"
+        },
+        {
+          "k": "Zwiedzanie w dzień",
+          "v": "7 €; studenci i dzieci 5 €"
+        },
+        {
+          "k": "Zwiedzanie wieczorem",
+          "v": "20 €; studenci i dzieci 10 €"
+        },
+        {
+          "k": "Bezpłatnie",
+          "v": "Dzieci poniżej 3 lat oraz drugie i kolejne dziecko"
+        },
+        {
+          "k": "Rezerwacja",
+          "v": "Online lub pod numerem +357 25 314556"
+        },
+        {
+          "k": "Z Limassolu",
+          "v": "40 km, około godziny"
+        },
+        {
+          "k": "Z Nikozji",
+          "v": "60 km, około godziny"
+        }
+      ],
+      "body": [
+        {
+          "h": "Budynek i teleskopy",
+          "p": [
+            "Kanciasty budynek jest obłożony błyszczącym metalem, w którym odbijają się wzgórza i niebo. Zaprojektowało go cypryjskie biuro Kyriakos Tsolakis Architects, a w 2024 roku zdobył tytuł Civic Building of the Year na World Architecture Festival. Często porównuje się go do statku kosmicznego.",
+            "Główny teleskop, 20-calowy (0,5 m) reflektor, stoi pod obrotową kopułą o szerokości 5,6 m. Drugi teleskop, do obserwacji Słońca, jest pod rozsuwanym dachem, a na zewnątrz znajduje się „astromarina”, taras na własny teleskop."
+          ]
+        },
+        {
+          "h": "W dzień czy wieczorem",
+          "ul": [
+            "W dzień: film lub prelekcja w Cosmotheatre, Słońce przez teleskop słoneczny, jeśli niebo jest czyste, wystawa, a na niej meteoryt, i duży teleskop, bez obserwacji.",
+            "Wieczorem: krótka prelekcja o nocnym niebie, teleskopy i lornetki, a potem kopuła, gdzie patrzy się przez główny teleskop, jeśli pozwala pogoda.",
+            "Czasem są wieczory z winem lub kolacją; ogłasza się je na stronie rezerwacji."
+          ]
+        },
+        {
+          "h": "Rezerwacja, chmury i zwroty",
+          "p": [
+            "Zwiedzanie odbywa się w ustalone dni i godziny, podane w kalendarzu rezerwacji na stronie obserwatorium; tam też sprawdziliśmy ceny, w grudniu 2026 roku. Jeśli chmury, deszcz lub wiatr psują widok, zamiast obserwacji jest program w środku, bez zwrotu pieniędzy i bez nowego terminu. Datę można zmienić najpóźniej 24 godziny przed zwiedzaniem, a pieniądze wracają tylko przy rezygnacji co najmniej 72 godziny wcześniej."
+          ]
+        },
+        {
+          "h": "Jak powstało",
+          "p": [
+            "Obserwatorium zbudowano, głównie za pieniądze UE, w ramach Geostars, projektu dla odległych rejonów górskich Cypru i Krety; kosztowało około 1,7 mln €. Otwarto je uroczyście w maju 2024 roku, ale dla zwiedzających było zamknięte, dopóki wspólnota Agridii, do której należy, nie znalazła firmy, która by je prowadziła. Od 2025 roku prowadzi je wspólne przedsięwzięcie Spółki Rozwoju Regionu Troodos (ANET) i 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Dojazd i co zabrać",
+          "p": [
+            "Z Limassolu (40 km) lub Nikozji (60 km) jedzie się około godziny, ostatni odcinek krętymi górskimi drogami. Ciepłe ubranie przyda się nawet latem: noce są tu dużo chłodniejsze niż na wybrzeżu, a kopuła nie jest ogrzewana.",
+            "Agros, wioska róż i wody różanej, jest 8 minut stąd. Przeciwpożarowa wieża obserwacyjna Madari, 13 minut dalej, ma widok na całe pasmo z wysokości 1613 m; ostatnie 800 m drogi do niej jest w złym stanie."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ile kosztuje bilet do Obserwatorium Troodos?",
+          "a": "7 € za zwiedzanie w dzień i 20 € wieczorem; studenci i dzieci płacą 5 € i 10 €. Dzieci poniżej 3 lat oraz drugie i kolejne dziecko wchodzą za darmo."
+        },
+        {
+          "q": "Co, jeśli jest pochmurno?",
+          "a": "Zamiast obserwacji przez teleskop jest program w środku. Pieniądze nie są zwracane i nie ma nowego terminu."
+        },
+        {
+          "q": "Jak daleko jest z Limassolu?",
+          "a": "Około 40 km, godzina jazdy. Obserwatorium leży koło Agros, między Agros a Kyperountą."
+        }
+      ]
+    },
+    "de": {
+      "seoTitle": "Troodos-Observatorium: Tickets, Abendführungen, Teleskop",
+      "desc": "Das Troodos-Observatorium bei Agros: das größte Teleskop Zyperns, Führungen am Tag und am Abend, Preise, was bei Wolken passiert und wie man hinkommt.",
+      "lead": "Das Troodos-Observatorium steht bei Agridia, rund 1.250 m hoch in Pitsilia, und hat das größte Teleskop Zyperns. Am Tag sieht man die Sonne und die Ausstellung, bei der Abendführung wird das große Teleskop auf den Nachthimmel gerichtet. Vorher buchen und etwas Warmes mitnehmen.",
+      "facts": [
+        {
+          "k": "Höhe",
+          "v": "Rund 1.250 m, bei Agridia"
+        },
+        {
+          "k": "Führung am Tag",
+          "v": "7 €; Studierende und Kinder 5 €"
+        },
+        {
+          "k": "Führung am Abend",
+          "v": "20 €; Studierende und Kinder 10 €"
+        },
+        {
+          "k": "Kostenlos",
+          "v": "Kinder unter 3 Jahren und ab dem zweiten Kind"
+        },
+        {
+          "k": "Buchung",
+          "v": "Online oder unter +357 25 314556"
+        },
+        {
+          "k": "Von Limassol",
+          "v": "40 km, etwa 1 Stunde"
+        },
+        {
+          "k": "Von Nikosia",
+          "v": "60 km, etwa 1 Stunde"
+        }
+      ],
+      "body": [
+        {
+          "h": "Das Gebäude und die Teleskope",
+          "p": [
+            "Das kantige Gebäude ist mit glänzendem Metall verkleidet, in dem sich die Hügel und der Himmel spiegeln. Entworfen hat es das zyprische Büro Kyriakos Tsolakis Architects; 2024 wurde es beim World Architecture Festival als Civic Building of the Year ausgezeichnet. Oft wird es mit einem Raumschiff verglichen.",
+            "Das Hauptteleskop, ein 20-Zoll-Spiegelteleskop (0,5 m), steht unter einer drehbaren Kuppel von 5,6 m Breite. Ein zweites Teleskop, für die Sonne, steht unter einem Schiebedach, und draußen liegt die „Astromarina“, eine Plattform für das eigene Teleskop."
+          ]
+        },
+        {
+          "h": "Am Tag oder am Abend",
+          "ul": [
+            "Am Tag: ein Film oder Vortrag im Cosmotheatre, die Sonne durch das Sonnenteleskop, wenn der Himmel klar ist, die Ausstellung, darunter ein Meteorit, und das große Teleskop, ohne Beobachtung.",
+            "Am Abend: ein kurzer Vortrag über den Nachthimmel, Teleskope und Ferngläser, dann die Kuppel, wo man durch das Hauptteleskop schaut, wenn das Wetter mitspielt.",
+            "Manche Abende gibt es mit Wein oder Abendessen; sie werden auf der Buchungsseite angekündigt."
+          ]
+        },
+        {
+          "h": "Buchung, Wolken und Erstattung",
+          "p": [
+            "Die Führungen finden an festen Tagen und Uhrzeiten statt, die im Buchungskalender auf der Website des Observatoriums stehen; dort haben wir auch die Preise geprüft, im Dezember 2026. Verderben Wolken, Regen oder Wind die Sicht, gibt es stattdessen ein Programm drinnen, ohne Erstattung und ohne neuen Termin. Das Datum lässt sich bis 24 Stunden vor der Führung ändern; Geld zurück gibt es nur bei einer Stornierung mindestens 72 Stunden vorher."
+          ]
+        },
+        {
+          "h": "Wie es dazu kam",
+          "p": [
+            "Das Observatorium entstand, größtenteils mit EU-Geld, im Rahmen von Geostars, einem Projekt für abgelegene Bergregionen Zyperns und Kretas, und kostete rund 1,7 Millionen €. Eingeweiht wurde es im Mai 2024, blieb aber geschlossen, bis die Gemeinde Agridia, der es gehört, eine Betreiberfirma gefunden hatte. Seit 2025 führt es ein Gemeinschaftsunternehmen der Entwicklungsgesellschaft der Region Troodos (ANET) und von 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Anfahrt und was man mitnimmt",
+          "p": [
+            "Von Limassol (40 km) oder Nikosia (60 km) fährt man etwa eine Stunde, das letzte Stück auf kurvigen Bergstraßen. Warme Kleidung auch im Sommer mitbringen: Die Nächte hier oben sind viel kälter als an der Küste, und die Kuppel ist nicht beheizt.",
+            "Agros, das Dorf der Rosen und des Rosenwassers, liegt 8 Minuten entfernt. Der Feuerwachturm Madari, 13 Minuten weiter, blickt aus 1.613 m Höhe über das ganze Gebirge; die letzten 800 m der Straße dorthin sind holprig."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Was kostet ein Ticket für das Troodos-Observatorium?",
+          "a": "7 € für die Führung am Tag und 20 € am Abend; Studierende und Kinder zahlen 5 € und 10 €. Für Kinder unter 3 Jahren und ab dem zweiten Kind ist der Eintritt frei."
+        },
+        {
+          "q": "Was passiert, wenn es bewölkt ist?",
+          "a": "Statt der Beobachtung durch das Teleskop gibt es ein Programm drinnen. Es gibt kein Geld zurück und keinen neuen Termin."
+        },
+        {
+          "q": "Wie weit ist es von Limassol?",
+          "a": "Etwa 40 km, eine Stunde mit dem Auto. Das Observatorium liegt bei Agros, zwischen Agros und Kyperounta."
+        }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Troodos Observatory: biljetter, kvällsvisningar, teleskop",
+      "desc": "Troodos Observatory nära Agros: Cyperns största teleskop, visningar på dagen och kvällen, priser, vad som händer när det är molnigt och hur du hittar dit.",
+      "lead": "Troodos Observatory ligger nära Agridia, omkring 1 250 meter upp i Pitsilia, och har Cyperns största teleskop. På dagen kan du titta på solen och utställningen; på kvällsvisningen riktas det stora teleskopet mot natthimlen. Boka i förväg och ta med något varmt.",
+      "facts": [
+        {
+          "k": "Höjd",
+          "v": "Omkring 1 250 m, nära Agridia"
+        },
+        {
+          "k": "Dagvisning",
+          "v": "7 €; studenter och barn 5 €"
+        },
+        {
+          "k": "Kvällsvisning",
+          "v": "20 €; studenter och barn 10 €"
+        },
+        {
+          "k": "Gratis",
+          "v": "Barn under 3 år, och från andra barnet"
+        },
+        {
+          "k": "Bokning",
+          "v": "Online eller på +357 25 314556"
+        },
+        {
+          "k": "Från Limassol",
+          "v": "40 km, ungefär 1 tim"
+        },
+        {
+          "k": "Från Nicosia",
+          "v": "60 km, ungefär 1 tim"
+        }
+      ],
+      "body": [
+        {
+          "h": "Byggnaden och teleskopen",
+          "p": [
+            "Den kantiga byggnaden är klädd i blank metall som speglar kullarna och himlen. Den ritades av den cypriotiska byrån Kyriakos Tsolakis Architects och utsågs 2024 till Civic Building of the Year på World Architecture Festival. Den jämförs ofta med ett rymdskepp.",
+            "Huvudteleskopet, ett 20-tums spegelteleskop (0,5 m), står under en roterande kupol som är 5,6 meter bred. Ett andra teleskop, för solen, står under ett skjutbart tak, och utanför ligger ”astromarinan”, en plattform för ett eget teleskop."
+          ]
+        },
+        {
+          "h": "Dag eller kväll",
+          "ul": [
+            "Dag: en film eller ett föredrag i Cosmotheatre, solen genom solteleskopet om himlen är klar, utställningen, bland annat en meteorit, och det stora teleskopet, utan observation.",
+            "Kväll: ett kort föredrag om natthimlen, teleskop och kikare, sedan kupolen, där du tittar genom huvudteleskopet om vädret tillåter.",
+            "Vissa kvällar kombineras med vin eller middag; de annonseras på bokningssidan."
+          ]
+        },
+        {
+          "h": "Bokning, moln och återbetalning",
+          "p": [
+            "Visningarna går på bestämda dagar och tider som står i bokningskalendern på observatoriets webbplats; där kontrollerade vi också priserna, i december 2026. Om moln, regn eller vind förstör sikten blir det ett program inomhus i stället, utan återbetalning och utan nytt datum. Du kan ändra datum fram till 24 timmar före visningen, och pengarna betalas bara tillbaka om du avbokar minst 72 timmar i förväg."
+          ]
+        },
+        {
+          "h": "Hur det kom till",
+          "p": [
+            "Observatoriet byggdes, mest med EU-pengar, inom Geostars, ett projekt för avlägsna bergsområden på Cypern och Kreta, och kostade omkring 1,7 miljoner €. Det invigdes i maj 2024 men förblev stängt tills byn Agridia, som äger det, hade hittat ett företag som kunde driva det. Sedan 2025 drivs det av ett samriskföretag mellan Troodosregionens utvecklingsbolag (ANET) och 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Hitta dit och vad du ska ta med",
+          "p": [
+            "Från Limassol (40 km) eller Nicosia (60 km) tar det ungefär en timme med bil, sista biten på slingriga bergsvägar. Ta med varma kläder även på sommaren: nätterna här uppe är mycket kallare än vid kusten, och kupolen är inte uppvärmd.",
+            "Agros, rosornas och rosenvattnets by, ligger 8 minuter bort. Brandtornet på Madari, 13 minuter längre bort, har utsikt över hela bergskedjan från 1 613 meter; de sista 800 metrarna av vägen dit är dåliga."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Vad kostar en biljett till Troodos Observatory?",
+          "a": "7 € för dagvisningen och 20 € för kvällsvisningen; studenter och barn betalar 5 € och 10 €. Barn under 3 år, och från andra barnet, går in gratis."
+        },
+        {
+          "q": "Vad händer om det är molnigt?",
+          "a": "I stället för att titta i teleskopet blir det ett program inomhus. Pengarna betalas inte tillbaka och det blir inget nytt datum."
+        },
+        {
+          "q": "Hur långt är det från Limassol?",
+          "a": "Omkring 40 km, en timme med bil. Observatoriet ligger nära Agros, mellan Agros och Kyperounta."
+        }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Observatorul Troodos: bilete, tururi de seară, telescop",
+      "desc": "Observatorul Troodos lângă Agros: cel mai mare telescop din Cipru, tururi de zi și de seară, prețuri, ce se întâmplă când e înnorat și cum ajungi.",
+      "lead": "Observatorul Troodos se află lângă Agridia, la circa 1.250 m altitudine, în Pitsilia, și are cel mai mare telescop din Cipru. Ziua poți privi Soarele și expoziția; la turul de seară, telescopul mare e îndreptat spre cerul nopții. Rezervă din timp și ia ceva călduros.",
+      "facts": [
+        {
+          "k": "Altitudine",
+          "v": "Circa 1.250 m, lângă Agridia"
+        },
+        {
+          "k": "Tur de zi",
+          "v": "7 €; studenți și copii 5 €"
+        },
+        {
+          "k": "Tur de seară",
+          "v": "20 €; studenți și copii 10 €"
+        },
+        {
+          "k": "Gratuit",
+          "v": "Copiii sub 3 ani și de la al doilea copil încolo"
+        },
+        {
+          "k": "Rezervări",
+          "v": "Online sau la +357 25 314556"
+        },
+        {
+          "k": "Din Limassol",
+          "v": "40 km, circa o oră"
+        },
+        {
+          "k": "Din Nicosia",
+          "v": "60 km, circa o oră"
+        }
+      ],
+      "body": [
+        {
+          "h": "Clădirea și telescoapele",
+          "p": [
+            "Clădirea unghiulară e îmbrăcată în metal lucios, care oglindește dealurile și cerul. A proiectat-o biroul cipriot Kyriakos Tsolakis Architects, iar în 2024 a primit titlul Civic Building of the Year la World Architecture Festival. Adesea e comparată cu o navă spațială.",
+            "Telescopul principal, un reflector de 20 de țoli (0,5 m), stă sub o cupolă rotativă lată de 5,6 m. Un al doilea telescop, pentru Soare, e sub un acoperiș culisant, iar afară e „astromarina”, o platformă pentru propriul telescop."
+          ]
+        },
+        {
+          "h": "Tur de zi sau de seară",
+          "ul": [
+            "Ziua: un film sau o prezentare în Cosmotheatre, Soarele prin telescopul solar dacă cerul e senin, expoziția, printre altele un meteorit, și telescopul mare, fără observații.",
+            "Seara: o scurtă prezentare despre cerul nopții, telescoape și binocluri, apoi cupola, unde privești prin telescopul principal dacă vremea permite.",
+            "Unele seri vin cu vin sau cină; sunt anunțate pe pagina de rezervări."
+          ]
+        },
+        {
+          "h": "Rezervări, nori și rambursări",
+          "p": [
+            "Tururile au loc în zile și la ore fixe, afișate în calendarul de rezervări de pe site-ul observatorului; tot acolo am verificat prețurile, în decembrie 2026. Dacă norii, ploaia sau vântul strică vizibilitatea, în locul observațiilor e un program în interior, fără rambursare și fără o dată nouă. Data se poate schimba până cu 24 de ore înainte de tur, iar banii se returnează doar dacă anulezi cu cel puțin 72 de ore înainte."
+          ]
+        },
+        {
+          "h": "Cum a apărut",
+          "p": [
+            "Observatorul a fost construit, mai ales cu bani europeni, prin Geostars, un proiect pentru zonele de munte izolate din Cipru și Creta, și a costat circa 1,7 milioane €. A fost inaugurat în mai 2024, dar a rămas închis până când comunitatea Agridia, care îl deține, a găsit o firmă care să-l administreze. Din 2025 îl administrează o asociere între Compania de Dezvoltare a Regiunii Troodos (ANET) și 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Cum ajungi și ce să iei cu tine",
+          "p": [
+            "Din Limassol (40 km) sau din Nicosia (60 km) faci cam o oră cu mașina, ultima porțiune pe drumuri de munte cu serpentine. Ia haine groase chiar și vara: nopțile aici sus sunt mult mai reci decât pe coastă, iar cupola nu e încălzită.",
+            "Agros, satul trandafirilor și al apei de trandafiri, e la 8 minute. Foișorul de foc Madari, cu 13 minute mai departe, privește peste tot masivul de la 1.613 m; ultimii 800 m de drum până acolo sunt în stare proastă."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cât costă un bilet la Observatorul Troodos?",
+          "a": "Turul de zi costă 7 €, iar cel de seară 20 €; studenții și copiii plătesc 5 € și 10 €. Copiii sub 3 ani și, de la al doilea copil încolo, frații intră gratuit."
+        },
+        {
+          "q": "Ce se întâmplă dacă e înnorat?",
+          "a": "În locul observațiilor prin telescop e un program în interior. Banii nu se returnează și nu se dă o dată nouă."
+        },
+        {
+          "q": "Cât de departe e de Limassol?",
+          "a": "Circa 40 km, o oră cu mașina. Observatorul e lângă Agros, între Agros și Kyperounta."
+        }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Observatoire du Troodos : billets, visites du soir",
+      "desc": "L'observatoire du Troodos près d'Agros : le plus grand télescope de Chypre, visites de jour et du soir, prix, ce qui se passe par temps couvert, accès.",
+      "lead": "L'observatoire du Troodos se trouve près d'Agridia, à environ 1 250 m d'altitude dans la Pitsilia, et abrite le plus grand télescope de Chypre. Le jour, on observe le Soleil et on visite l'exposition ; à la visite du soir, le grand télescope est pointé vers le ciel nocturne. Réservez à l'avance et prévoyez un vêtement chaud.",
+      "facts": [
+        {
+          "k": "Altitude",
+          "v": "Environ 1 250 m, près d'Agridia"
+        },
+        {
+          "k": "Visite de jour",
+          "v": "7 € ; étudiants et enfants 5 €"
+        },
+        {
+          "k": "Visite du soir",
+          "v": "20 € ; étudiants et enfants 10 €"
+        },
+        {
+          "k": "Gratuit",
+          "v": "Enfants de moins de 3 ans, et à partir du deuxième enfant"
+        },
+        {
+          "k": "Réservation",
+          "v": "En ligne ou au +357 25 314556"
+        },
+        {
+          "k": "Depuis Limassol",
+          "v": "40 km, environ 1 h"
+        },
+        {
+          "k": "Depuis Nicosie",
+          "v": "60 km, environ 1 h"
+        }
+      ],
+      "body": [
+        {
+          "h": "Le bâtiment et les télescopes",
+          "p": [
+            "Le bâtiment anguleux est habillé de métal brillant, où se reflètent les collines et le ciel. Il a été conçu par l'agence chypriote Kyriakos Tsolakis Architects et a reçu en 2024 le titre de Civic Building of the Year au World Architecture Festival. On le compare souvent à un vaisseau spatial.",
+            "Le télescope principal, un réflecteur de 20 pouces (0,5 m), se trouve sous une coupole tournante de 5,6 m de large. Un second télescope, pour le Soleil, est sous un toit coulissant, et dehors s'étend l'« astromarina », une plateforme pour son propre télescope."
+          ]
+        },
+        {
+          "h": "Visite de jour ou du soir",
+          "ul": [
+            "Le jour : un film ou un exposé au Cosmotheatre, le Soleil au télescope solaire si le ciel est dégagé, l'exposition, dont une météorite, et le grand télescope, sans observation.",
+            "Le soir : un court exposé sur le ciel nocturne, des télescopes et des jumelles, puis la coupole, où l'on regarde dans le télescope principal si le temps le permet.",
+            "Certaines soirées sont associées à du vin ou à un dîner ; elles sont annoncées sur la page de réservation."
+          ]
+        },
+        {
+          "h": "Réservation, nuages et remboursement",
+          "p": [
+            "Les visites ont lieu à des jours et heures fixes, affichés dans le calendrier de réservation du site de l'observatoire ; c'est là que nous avons vérifié les prix, en décembre 2026. Si les nuages, la pluie ou le vent gâchent la vue, un programme en intérieur remplace l'observation, sans remboursement ni nouvelle date. On peut changer de date jusqu'à 24 heures avant la visite, et l'argent n'est rendu qu'en cas d'annulation au moins 72 heures à l'avance."
+          ]
+        },
+        {
+          "h": "Comment il est né",
+          "p": [
+            "L'observatoire a été construit, surtout avec des fonds européens, dans le cadre de Geostars, un projet pour des zones de montagne isolées de Chypre et de Crète, et a coûté environ 1,7 million d'euros. Inauguré en mai 2024, il est resté fermé jusqu'à ce que la commune d'Agridia, à qui il appartient, trouve une société pour le gérer. Depuis 2025, il est géré par une coentreprise de la Société de développement de la région du Troodos (ANET) et de 1010 Cosmos."
+          ]
+        },
+        {
+          "h": "Y aller et quoi emporter",
+          "p": [
+            "Depuis Limassol (40 km) ou Nicosie (60 km), comptez environ une heure de route, la fin sur des routes de montagne sinueuses. Emportez des vêtements chauds même en été : les nuits sont bien plus froides ici que sur la côte, et la coupole n'est pas chauffée.",
+            "Agros, le village des roses et de l'eau de rose, est à 8 minutes. La tour de guet de Madari, 13 minutes plus loin, domine tout le massif depuis 1 613 m ; les 800 derniers mètres de la route sont en mauvais état."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un billet pour l'observatoire du Troodos ?",
+          "a": "7 € pour la visite de jour et 20 € pour celle du soir ; étudiants et enfants paient 5 € et 10 €. L'entrée est gratuite pour les moins de 3 ans et à partir du deuxième enfant."
+        },
+        {
+          "q": "Que se passe-t-il si le ciel est couvert ?",
+          "a": "Au lieu d'observer au télescope, on suit un programme en intérieur. Pas de remboursement, ni de nouvelle date."
+        },
+        {
+          "q": "C'est à quelle distance de Limassol ?",
+          "a": "Environ 40 km, une heure de voiture. L'observatoire est près d'Agros, entre Agros et Kyperounta."
+        }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Troodosi Obszervatórium: jegyek, esti túrák, távcső",
+      "desc": "A Troodosi Obszervatórium Agros mellett: Ciprus legnagyobb távcsöve, nappali és esti túrák, árak, mi történik felhős időben, és hogyan jut el oda.",
+      "lead": "A Troodosi Obszervatórium Agridia mellett áll, mintegy 1250 méter magasan, Pitsilia vidékén, és itt van Ciprus legnagyobb távcsöve. Napközben a Napot és a kiállítást nézheti meg, az esti túrán pedig a nagy távcsövet az éjszakai égre fordítják. Foglaljon előre, és hozzon valami meleget.",
+      "facts": [
+        {
+          "k": "Magasság",
+          "v": "Kb. 1250 m, Agridia mellett"
+        },
+        {
+          "k": "Nappali túra",
+          "v": "7 €; diákok és gyerekek 5 €"
+        },
+        {
+          "k": "Esti túra",
+          "v": "20 €; diákok és gyerekek 10 €"
+        },
+        {
+          "k": "Ingyenes",
+          "v": "3 év alatti gyerekeknek, és a második gyerektől"
+        },
+        {
+          "k": "Foglalás",
+          "v": "Online vagy a +357 25 314556 számon"
+        },
+        {
+          "k": "Limassol városától",
+          "v": "40 km, kb. 1 óra"
+        },
+        {
+          "k": "Nicosiától",
+          "v": "60 km, kb. 1 óra"
+        }
+      ],
+      "body": [
+        {
+          "h": "Az épület és a távcsövek",
+          "p": [
+            "A szögletes épületet fényes fém borítja, amelyen tükröződnek a dombok és az ég. A ciprusi Kyriakos Tsolakis Architects iroda tervezte, és 2024-ben a World Architecture Festivalon elnyerte a Civic Building of the Year címet. Gyakran űrhajóhoz hasonlítják.",
+            "A fő távcső, egy 20 hüvelykes (0,5 m-es) tükrös távcső, 5,6 méter széles forgó kupola alatt áll. Egy második, a Nap megfigyelésére szolgáló távcső elhúzható tető alatt van, kint pedig az „asztromarina”, egy terasz a saját távcső számára."
+          ]
+        },
+        {
+          "h": "Nappali vagy esti túra",
+          "ul": [
+            "Napközben: film vagy előadás a Cosmotheatre-ben, a Nap a naptávcsövön át, ha tiszta az ég, a kiállítás, benne egy meteorittal, és a nagy távcső, megfigyelés nélkül.",
+            "Este: rövid előadás az éjszakai égről, távcsövek és látcsövek, majd a kupola, ahol a fő távcsőbe nézhet, ha az időjárás engedi.",
+            "Néhány estét borral vagy vacsorával kötnek össze; ezeket a foglalási oldalon hirdetik meg."
+          ]
+        },
+        {
+          "h": "Foglalás, felhők és visszatérítés",
+          "p": [
+            "A túrák meghatározott napokon és órákban vannak, ezeket az obszervatórium honlapjának foglalási naptára mutatja; ott ellenőriztük az árakat is, 2026 decemberében. Ha felhő, eső vagy szél rontja a kilátást, helyette beltéri program van, visszatérítés és új időpont nélkül. Az időpontot legkésőbb 24 órával a túra előtt lehet módosítani, a pénzt pedig csak akkor kapja vissza, ha legalább 72 órával előtte lemondja."
+          ]
+        },
+        {
+          "h": "Hogyan jött létre",
+          "p": [
+            "Az obszervatórium főként uniós pénzből, a Geostars nevű, Ciprus és Kréta félreeső hegyvidékeinek szánt projekt keretében épült, nagyjából 1,7 millió euróból. 2024 májusában avatták fel, de zárva maradt, amíg Agridia község, amelyé az épület, nem talált üzemeltető céget. 2025 óta a Troodosi Térség Fejlesztési Társasága (ANET) és az 1010 Cosmos közös vállalkozása működteti."
+          ]
+        },
+        {
+          "h": "Odajutás és mit hozzon",
+          "p": [
+            "Limassol városától (40 km) vagy Nicosiától (60 km) kb. egy óra autóval, az utolsó szakasz kanyargós hegyi utakon. Hozzon meleg ruhát nyáron is: az éjszakák idefent sokkal hidegebbek, mint a parton, és a kupola nincs fűtve.",
+            "Agros, a rózsák és a rózsavíz faluja, 8 percre van. A Madari tűzfigyelő torony 13 perccel odébb, 1613 méterről néz le az egész hegységre; a hozzá vezető út utolsó 800 métere rossz állapotú."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mennyibe kerül a jegy a Troodosi Obszervatóriumba?",
+          "a": "A nappali túra 7 €, az esti 20 €; diákok és gyerekek 5 €-t és 10 €-t fizetnek. A 3 év alatti gyerekek és a második gyerektől kezdve a testvérek ingyen jönnek be."
+        },
+        {
+          "q": "Mi történik, ha felhős az ég?",
+          "a": "Távcsöves megfigyelés helyett beltéri program van. A pénzt nem térítik vissza, és új időpontot sem adnak."
+        },
+        {
+          "q": "Milyen messze van Limassoltól?",
+          "a": "Kb. 40 km, egy óra autóval. Az obszervatórium Agros mellett van, Agros és Kyperounta között."
+        }
+      ]
+    }
+  }
+}

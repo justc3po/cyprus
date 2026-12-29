@@ -1,0 +1,559 @@
+{
+  "id": "troodos-botanic-garden",
+  "tone": "green",
+  "more": [
+    { "kind": "hike", "path": "chrysovrysi" },
+    { "kind": "hike", "path": "persephone" },
+    { "kind": "hike", "path": "atalanti" }
+  ],
+  "sources": [
+    { "kind": "official", "name": "Visit Cyprus (Deputy Ministry of Tourism): Troodos Botanic Garden, hours", "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/troodos-botanic-garden/" },
+    { "kind": "official", "name": "Department of Forests, Amiantos mine project: the Troodos Botanical Garden \"A.G. Leventis\"", "url": "https://www.amiandos.eu/en/amiandos-mine-en/botanical-garden-gr.html" },
+    { "kind": "guide", "name": "Cyprus Alive: the Troodos Botanical Garden \"Leventis\"", "url": "https://www.cyprusalive.com/o-iperoxos-votanikos-kipos-troodous-leventis-the-magnificent-troodos-botanical-garden-leventis" },
+    { "kind": "site", "name": "A.G. Leventis Foundation: affiliated foundations in Cyprus, the Troodos Botanic Garden", "url": "https://www.leventisfoundation.org/affiliated-foundations-cyprus" },
+    { "kind": "official", "name": "Geological Survey Department: the Amiantos mine", "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/All/6507EC6A0BACDEFBC22585F1003DF9F6" },
+    { "kind": "news", "name": "Limassol Chamber of Commerce: the restoration of Amiantos mine", "url": "https://limassolchamber.eu/En/articles/1029/2019/12/05/The-restoration-of-Amiantos-mine---the-transformation", "date": "2019-12-05" },
+    { "kind": "news", "name": "Philenews, reposted by Tala community news: the Troodos Botanical Garden", "url": "https://talanews.blogspot.com/2021/09/troodos-botanical-garden-invaluable.html", "date": "2021-09-26" },
+    { "kind": "guide", "name": "DOM: Amianthos village, the rise and fall of the mine", "url": "https://dom.com.cy/en/live/blogs/amianthos-village-the-rise-and-fall-of-the-cypriot-monte-carlo-in-the-troodos-mountains/", "date": "2026-12-28" },
+    { "kind": "official", "name": "Visit Cyprus: Troodos Geopark", "url": "https://www.visitcyprus.com/?p=469535" },
+    { "kind": "guide", "name": "My Troodos: geology and the Geopark visitor centre", "url": "https://mytroodos.com/geology/" },
+    { "kind": "official", "name": "Visit Cyprus: Chrysovrysi nature trail", "url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/chrysovrysi-linear-lemesos-limassol-district-troodos-forest-nature-trail/" },
+    { "kind": "news", "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides", "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides", "date": "2026-12-15" },
+    { "kind": "news", "name": "Cyprus Mail: Mountain roads partially closed due to snowfall", "url": "https://cyprus-mail.com/2026/12/08/mountain-roads-partially-closed-due-to-snowfall", "date": "2026-12-08" },
+    { "kind": "official", "name": "Cyprus Ski Club: pistes and roads today", "url": "https://cyprusski.com/piste-road-conditions", "date": "2026-12-29" },
+    { "kind": "map", "name": "OSRM: driving distances and times on OpenStreetMap roads", "url": "https://project-osrm.org/", "date": "2026-12-29" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Troodos Botanic Garden: hours, free entry and the old mine",
+      "desc": "The free garden of the Department of Forests in the old Amiantos asbestos mine, Troodos: what grows there, hours by season, the road and what is next to it.",
+      "lead": "A garden of mountain plants that the Department of Forests laid out on part of the old Amiantos asbestos mine, about 1,400 m up and 10 minutes below Troodos Square. Entry is free. Stop for plants that grow only in Cyprus, a small visitor centre and a view over a mine that is slowly turning green.",
+      "facts": [
+        { "k": "What it is", "v": "Botanic garden of the Department of Forests, about 1,400 m up" },
+        { "k": "Entry", "v": "Free, with a car park" },
+        { "k": "Weekdays", "v": "9:00–14:00 all year" },
+        { "k": "Weekends", "v": "April–September 10:00–16:00 (20 July–20 August 9:30–17:00); October–January Sundays only, 10:30–15:00" },
+        { "k": "Closed", "v": "Christmas Day, New Year's Day, Orthodox Easter Sunday and some public holidays" },
+        { "k": "Phone", "v": "+357 25 550092" },
+        { "k": "Getting there", "v": "6 km (10 min) below Troodos Square; 45 km (about 1 h) from Limassol" }
+      ],
+      "body": [
+        {
+          "h": "What grows here",
+          "p": [
+            "Paths lead through four sections: plants that grow only in Cyprus, plants of the river banks, an arboretum, and aromatic and old garden plants. A viewpoint with a fixed telescope looks over the old mine. The visitor centre has a herbarium with stereoscopes for looking at plants up close, a short film about the flora of Troodos and photographs of the mine before and after it was replanted."
+          ]
+        },
+        {
+          "h": "From asbestos to a garden",
+          "p": [
+            "Asbestos was dug here for most of the 20th century: the first permits were given in 1904, and the mine closed in 1988. In the mid-1990s the state began to make the spoil heaps safe and plant them with trees, and the work still goes on. The Department of Forests started the garden in 2004 and opened it in May 2010. It bears the name of the A.G. Leventis Foundation, which helped pay for it."
+          ]
+        },
+        {
+          "h": "When to come",
+          "p": [
+            "Come on a weekday between 9:00 and 14:00 if you want to see the visitor centre: the Department of Forests advises these hours, when its staff are there. The Deputy Ministry of Tourism also gives weekend hours: April to September 10:00–16:00 (9:30–17:00 from 20 July to 20 August), and October to January Sundays only, 10:30–15:00. It gives none for weekends in February and March. We checked the hours in December 2026; they can change, so call before a weekend visit."
+          ]
+        },
+        {
+          "h": "Getting there",
+          "p": [
+            "The garden is on the Karvounas–Troodos road, 6 km below Troodos Square, with a car park and toilets. From Limassol it is about 45 km, an hour's drive. After snow the police may open the road only to four-wheel-drive cars, as on 8 December 2026. The Cyprus Ski Club posts the state of the mountain roads every morning."
+          ]
+        },
+        {
+          "h": "Around the old mine",
+          "ul": [
+            "The visitor centre of the Troodos UNESCO Global Geopark is next door, in a restored mine building. It explains the rocks of the mountains and is closed on Mondays.",
+            "The Chrysovrysi trail, 1.5 km one way, starts about 1 km down the same road. It is not on the winter closure list of 17 December 2026.",
+            "At Troodos Square, 10 minutes up the road, the Persephone and Atalanti trails are closed for the winter."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Do you pay to enter the Troodos Botanic Garden?", "a": "No, entry is free, and there is a car park at the garden." },
+        { "q": "Is the garden open at weekends?", "a": "From April to September, yes: 10:00–16:00, and 9:30–17:00 from 20 July to 20 August. From October to January only on Sundays, 10:30–15:00. On weekdays it is open 9:00–14:00 all year." },
+        { "q": "Why is it called A.G. Leventis?", "a": "After the A.G. Leventis Foundation, which helped pay for the garden. The Department of Forests created it." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Βοτανικός Κήπος Τροόδους: ωράριο, είσοδος, παλιό μεταλλείο",
+      "desc": "Ο δωρεάν κήπος του Τμήματος Δασών στο παλιό μεταλλείο αμιάντου στον Αμίαντο: τι φυτρώνει, ωράριο ανά εποχή, ο δρόμος και τι υπάρχει δίπλα.",
+      "lead": "Ένας κήπος με φυτά του βουνού, που το Τμήμα Δασών έφτιαξε σε τμήμα του παλιού μεταλλείου αμιάντου στον Αμίαντο, σε υψόμετρο περίπου 1.400 μ. και 10 λεπτά κάτω από την πλατεία του Τροόδους. Η είσοδος είναι δωρεάν. Σταματήστε για τα φυτά που φυτρώνουν μόνο στην Κύπρο, ένα μικρό κέντρο επισκεπτών και τη θέα σε ένα μεταλλείο που σιγά σιγά πρασινίζει.",
+      "facts": [
+        { "k": "Τι είναι", "v": "Βοτανικός κήπος του Τμήματος Δασών, σε υψόμετρο περίπου 1.400 μ." },
+        { "k": "Είσοδος", "v": "Δωρεάν, με χώρο στάθμευσης" },
+        { "k": "Καθημερινές", "v": "9:00–14:00 όλο τον χρόνο" },
+        { "k": "Σαββατοκύριακα", "v": "Απρίλιος–Σεπτέμβριος 10:00–16:00 (20 Ιουλίου–20 Αυγούστου 9:30–17:00)· Οκτώβριος–Ιανουάριος μόνο Κυριακή, 10:30–15:00" },
+        { "k": "Κλειστό", "v": "Χριστούγεννα, Πρωτοχρονιά, Κυριακή του Πάσχα και ορισμένες αργίες" },
+        { "k": "Τηλέφωνο", "v": "+357 25 550092" },
+        { "k": "Πώς θα πάτε", "v": "6 χλμ. (10 λεπτά) κάτω από την πλατεία του Τροόδους· 45 χλμ. (περίπου 1 ώρα) από τη Λεμεσό" }
+      ],
+      "body": [
+        {
+          "h": "Τι φυτρώνει εδώ",
+          "p": [
+            "Τα μονοπάτια περνούν από τέσσερα τμήματα: ενδημικά φυτά της Κύπρου, παραποτάμια φυτά, ένα δεντρολόγιο και αρωματικά και παραδοσιακά φυτά των κήπων. Από ένα σημείο θέας με σταθερό τηλεσκόπιο φαίνεται το παλιό μεταλλείο. Στο κέντρο επισκεπτών υπάρχει φυτολόγιο με στερεοσκόπια για να δείτε τα φυτά από κοντά, μια μικρή ταινία για τη χλωρίδα του Τροόδους και φωτογραφίες του μεταλλείου πριν και μετά την αναδάσωση."
+          ]
+        },
+        {
+          "h": "Από τον αμίαντο στον κήπο",
+          "p": [
+            "Εδώ εξορυσσόταν αμίαντος για το μεγαλύτερο μέρος του 20ού αιώνα: οι πρώτες άδειες δόθηκαν το 1904 και το μεταλλείο έκλεισε το 1988. Στα μέσα της δεκαετίας του 1990 το κράτος άρχισε να σταθεροποιεί τους σωρούς των αποβλήτων και να τους φυτεύει με δέντρα, και η δουλειά συνεχίζεται. Το Τμήμα Δασών άρχισε τον κήπο το 2004 και τον εγκαινίασε τον Μάιο του 2010. Φέρει το όνομα του Ιδρύματος Α. Γ. Λεβέντη, που βοήθησε στη χρηματοδότησή του."
+          ]
+        },
+        {
+          "h": "Πότε να πάτε",
+          "p": [
+            "Ελάτε καθημερινή, 9:00–14:00, αν θέλετε να δείτε το κέντρο επισκεπτών: αυτές τις ώρες προτείνει το Τμήμα Δασών, όταν είναι εκεί το προσωπικό του. Το Υφυπουργείο Τουρισμού δίνει και ωράριο για τα Σαββατοκύριακα: Απρίλιο–Σεπτέμβριο 10:00–16:00 (9:30–17:00 από τις 20 Ιουλίου ως τις 20 Αυγούστου) και Οκτώβριο–Ιανουάριο μόνο την Κυριακή, 10:30–15:00. Για τα Σαββατοκύριακα του Φεβρουαρίου και του Μαρτίου δεν δίνει ωράριο. Ελέγξαμε το ωράριο τον Δεκέμβριο του 2026· μπορεί να αλλάξει, γι' αυτό τηλεφωνήστε πριν από μια επίσκεψη το Σαββατοκύριακο."
+          ]
+        },
+        {
+          "h": "Ο δρόμος",
+          "p": [
+            "Ο κήπος βρίσκεται στον δρόμο Καρβουνά–Τροόδους, 6 χλμ. κάτω από την πλατεία του Τροόδους, με χώρο στάθμευσης και τουαλέτες. Από τη Λεμεσό είναι περίπου 45 χλμ., μία ώρα με το αυτοκίνητο. Μετά από χιονόπτωση η αστυνομία μπορεί να αφήσει τον δρόμο ανοιχτό μόνο για τετρακίνητα, όπως στις 8 Δεκεμβρίου 2026. Το Cyprus Ski Club ανεβάζει κάθε πρωί την κατάσταση των ορεινών δρόμων."
+          ]
+        },
+        {
+          "h": "Γύρω από το παλιό μεταλλείο",
+          "ul": [
+            "Δίπλα, σε ένα αναπαλαιωμένο κτίριο του μεταλλείου, είναι το κέντρο επισκεπτών του Παγκόσμιου Γεωπάρκου UNESCO Τροόδους. Εξηγεί τα πετρώματα του βουνού και είναι κλειστό τη Δευτέρα.",
+            "Το μονοπάτι Χρυσοβρύση, 1,5 χλμ. προς μία κατεύθυνση, ξεκινά περίπου 1 χλμ. πιο κάτω στον ίδιο δρόμο. Δεν είναι στη λίστα των μονοπατιών που έκλεισαν για τον χειμώνα στις 17 Δεκεμβρίου 2026.",
+            "Στην πλατεία του Τροόδους, 10 λεπτά πιο πάνω, τα μονοπάτια Περσεφόνη και Αταλάντη είναι κλειστά για τον χειμώνα."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Χρειάζεται εισιτήριο για τον Βοτανικό Κήπο Τροόδους;", "a": "Όχι, η είσοδος είναι δωρεάν, και υπάρχει χώρος στάθμευσης στον κήπο." },
+        { "q": "Είναι ανοιχτός ο κήπος τα Σαββατοκύριακα;", "a": "Από τον Απρίλιο ως τον Σεπτέμβριο, ναι: 10:00–16:00, και 9:30–17:00 από τις 20 Ιουλίου ως τις 20 Αυγούστου. Από τον Οκτώβριο ως τον Ιανουάριο μόνο την Κυριακή, 10:30–15:00. Τις καθημερινές είναι ανοιχτός 9:00–14:00 όλο τον χρόνο." },
+        { "q": "Γιατί λέγεται «Α. Γ. Λεβέντης»;", "a": "Από το Ίδρυμα Α. Γ. Λεβέντη, που βοήθησε στη χρηματοδότηση του κήπου. Τον δημιούργησε το Τμήμα Δασών." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Ботанический сад Троодоса: часы, вход и старый рудник",
+      "desc": "Бесплатный сад Департамента лесов на старом асбестовом руднике Амиантос в Троодосе: что растёт, часы по сезонам, дорога и что рядом.",
+      "lead": "Сад горных растений, который Департамент лесов разбил на части старого асбестового рудника Амиантос, на высоте около 1400 м, в 10 минутах ниже площади Троодос. Вход бесплатный. Остановиться здесь стоит ради растений, которые растут только на Кипре, небольшого визит-центра и вида на рудник, который понемногу зеленеет.",
+      "facts": [
+        { "k": "Что это", "v": "Ботанический сад Департамента лесов, на высоте около 1400 м" },
+        { "k": "Вход", "v": "Бесплатно, есть парковка" },
+        { "k": "Будни", "v": "9:00–14:00 круглый год" },
+        { "k": "Выходные", "v": "Апрель–сентябрь 10:00–16:00 (с 20 июля по 20 августа 9:30–17:00); октябрь–январь только воскресенье, 10:30–15:00" },
+        { "k": "Закрыт", "v": "Рождество, Новый год, православная Пасха и некоторые праздники" },
+        { "k": "Телефон", "v": "+357 25 550092" },
+        { "k": "Дорога", "v": "6 км (10 минут) ниже площади Троодос; 45 км (около часа) от Лимасола" }
+      ],
+      "body": [
+        {
+          "h": "Что здесь растёт",
+          "p": [
+            "Дорожки ведут через четыре участка: растения, которые растут только на Кипре, растения речных берегов, дендрарий, ароматические и старинные садовые растения. Со смотровой площадки с неподвижным телескопом виден старый рудник. В визит-центре есть гербарий со стереомикроскопами, чтобы рассмотреть растения вблизи, короткий фильм о флоре Троодоса и фотографии рудника до и после озеленения."
+          ]
+        },
+        {
+          "h": "От асбеста к саду",
+          "p": [
+            "Асбест здесь добывали большую часть XX века: первые разрешения выдали в 1904 году, а рудник закрылся в 1988-м. В середине 1990-х государство начало укреплять отвалы и засаживать их деревьями, и эта работа продолжается. Департамент лесов начал создавать сад в 2004 году и открыл его в мае 2010-го. Сад носит имя Фонда А. Г. Левентиса, который помог его оплатить."
+          ]
+        },
+        {
+          "h": "Когда приезжать",
+          "p": [
+            "Чтобы попасть в визит-центр, приезжайте в будний день с 9:00 до 14:00: эти часы советует Департамент лесов, в это время на месте сотрудники. Министерство туризма даёт и часы на выходные: с апреля по сентябрь 10:00–16:00 (с 20 июля по 20 августа 9:30–17:00), с октября по январь только по воскресеньям, 10:30–15:00. Для выходных в феврале и марте часов нет. Мы проверили часы в декабре 2026 года; они могут меняться, поэтому перед поездкой в выходные позвоните."
+          ]
+        },
+        {
+          "h": "Дорога",
+          "p": [
+            "Сад стоит на дороге Карвунас — Троодос, в 6 км ниже площади Троодос; есть парковка и туалеты. От Лимасола около 45 км, час на машине. После снегопада полиция может пускать на эту дорогу только полноприводные машины, как 8 декабря 2026 года. Cyprus Ski Club каждое утро публикует состояние горных дорог."
+          ]
+        },
+        {
+          "h": "Вокруг старого рудника",
+          "ul": [
+            "Рядом, в отреставрированном здании рудника, работает визит-центр Глобального геопарка ЮНЕСКО «Троодос». Он рассказывает о горных породах и закрыт по понедельникам.",
+            "Тропа «Хрисовриси», 1,5 км в одну сторону, начинается примерно в 1 км ниже по той же дороге. Её нет в списке троп, закрытых на зиму 17 декабря 2026 года.",
+            "На площади Троодос, в 10 минутах вверх по дороге, тропы «Персефона» и «Аталанти» закрыты на зиму."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Платный ли вход в Ботанический сад Троодоса?", "a": "Нет, вход бесплатный, у сада есть парковка." },
+        { "q": "Сад открыт по выходным?", "a": "С апреля по сентябрь — да: 10:00–16:00, а с 20 июля по 20 августа 9:30–17:00. С октября по январь только по воскресеньям, 10:30–15:00. По будням он открыт с 9:00 до 14:00 круглый год." },
+        { "q": "Почему сад называется «А. Г. Левентис»?", "a": "В честь Фонда А. Г. Левентиса, который помог его оплатить. Создал сад Департамент лесов." }
+      ]
+    },
+    "he": {
+      "seoTitle": "הגן הבוטני של טרודוס: שעות, כניסה והמכרה הישן",
+      "desc": "הגן החינמי של מחלקת היערות במכרה האסבסט הישן של אמיאנטוס בטרודוס: מה גדל בו, שעות לפי עונה, הדרך ומה יש בסביבה.",
+      "lead": "גן של צמחי הרים שמחלקת היערות הקימה על חלק ממכרה האסבסט הישן של אמיאנטוס, בגובה של כ־1,400 מ׳, עשר דקות מתחת לכיכר טרודוס. הכניסה חינם. כדאי לעצור כאן בשביל צמחים שגדלים רק בקפריסין, מרכז מבקרים קטן ונוף על מכרה שלאט לאט מוריק.",
+      "facts": [
+        { "k": "מה זה", "v": "גן בוטני של מחלקת היערות, בגובה של כ־1,400 מ׳" },
+        { "k": "כניסה", "v": "חינם, יש חניה" },
+        { "k": "ימי חול", "v": "9:00–14:00 כל השנה" },
+        { "k": "סופי שבוע", "v": "אפריל–ספטמבר 10:00–16:00 (20 ביולי–20 באוגוסט 9:30–17:00); אוקטובר–ינואר רק ביום ראשון, 10:30–15:00" },
+        { "k": "סגור", "v": "חג המולד, יום השנה החדשה, יום ראשון של הפסחא האורתודוקסי וכמה חגים" },
+        { "k": "טלפון", "v": "+357 25 550092" },
+        { "k": "איך מגיעים", "v": "6 ק״מ (10 דקות) מתחת לכיכר טרודוס; 45 ק״מ (כשעה) מלימסול" }
+      ],
+      "body": [
+        {
+          "h": "מה גדל כאן",
+          "p": [
+            "השבילים עוברים בארבעה אזורים: צמחים שגדלים רק בקפריסין, צמחי גדות נחלים, ארבורטום, וצמחי תבלין וצמחי גינה מסורתיים. מנקודת תצפית עם טלסקופ קבוע רואים את המכרה הישן. במרכז המבקרים יש עשבייה עם סטריאוסקופים שבהם אפשר לבחון צמחים מקרוב, סרט קצר על הצומח של טרודוס ותצלומים של המכרה לפני הנטיעה מחדש ואחריה."
+          ]
+        },
+        {
+          "h": "מאסבסט לגן",
+          "p": [
+            "כאן כרו אסבסט במשך רוב המאה ה־20: ההיתרים הראשונים ניתנו ב־1904, והמכרה נסגר ב־1988. באמצע שנות ה־90 התחילה המדינה לייצב את ערמות הפסולת ולנטוע עליהן עצים, והעבודה עדיין נמשכת. מחלקת היערות התחילה להקים את הגן ב־2004 ופתחה אותו במאי 2010. הוא נקרא על שם קרן א.ג. לבנטיס (A.G. Leventis), שעזרה לממן אותו."
+          ]
+        },
+        {
+          "h": "מתי לבוא",
+          "p": [
+            "כדי לראות את מרכז המבקרים כדאי להגיע ביום חול בין 9:00 ל־14:00: על השעות האלה ממליצה מחלקת היערות, כשהצוות שלה נמצא במקום. משרד התיירות מפרסם גם שעות לסופי שבוע: מאפריל עד ספטמבר 10:00–16:00 (9:30–17:00 מ־20 ביולי עד 20 באוגוסט), ומאוקטובר עד ינואר רק ביום ראשון, 10:30–15:00. לסופי השבוע של פברואר ומרץ אין שעות. בדקנו את השעות בדצמבר 2026; הן עשויות להשתנות, אז כדאי להתקשר לפני ביקור בסוף שבוע."
+          ]
+        },
+        {
+          "h": "הדרך",
+          "p": [
+            "הגן נמצא על הכביש קרבונאס–טרודוס, 6 ק״מ מתחת לכיכר טרודוס, ויש בו חניה ושירותים. מלימסול זה כ־45 ק״מ, שעת נסיעה. אחרי שלג המשטרה עשויה לפתוח את הכביש רק לרכבים עם הנעה כפולה, כמו ב־8 בדצמבר 2026. Cyprus Ski Club מפרסם בכל בוקר את מצב כבישי ההרים."
+          ]
+        },
+        {
+          "h": "סביב המכרה הישן",
+          "ul": [
+            "ליד הגן, במבנה משוחזר של המכרה, נמצא מרכז המבקרים של הגיאופארק העולמי של אונסק״ו בטרודוס. הוא מסביר על הסלעים של ההרים וסגור בימי שני.",
+            "שביל כריסובריסי, 1.5 ק״מ בכיוון אחד, מתחיל כ־1 ק״מ במורד אותו כביש. הוא לא ברשימת השבילים שנסגרו לחורף ב־17 בדצמבר 2026.",
+            "בכיכר טרודוס, עשר דקות במעלה הכביש, שביל פרספוני ושביל אטלנטי סגורים לחורף."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "צריך לשלם על הכניסה לגן הבוטני של טרודוס?", "a": "לא, הכניסה חינם, ויש חניה ליד הגן." },
+        { "q": "הגן פתוח בסופי שבוע?", "a": "מאפריל עד ספטמבר כן: 10:00–16:00, ו־9:30–17:00 מ־20 ביולי עד 20 באוגוסט. מאוקטובר עד ינואר רק ביום ראשון, 10:30–15:00. בימי חול הוא פתוח 9:00–14:00 כל השנה." },
+        { "q": "למה הגן נקרא על שם לבנטיס?", "a": "על שם קרן א.ג. לבנטיס, שעזרה לממן את הגן. מחלקת היערות הקימה אותו." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Ogród Botaniczny Troodos: godziny, wstęp i stara kopalnia",
+      "desc": "Bezpłatny ogród Departamentu Lasów w dawnej kopalni azbestu Amiantos w Troodos: co rośnie, godziny w różnych porach roku, dojazd i co jest obok.",
+      "lead": "Ogród roślin górskich, który Departament Lasów założył na części dawnej kopalni azbestu Amiantos, na wysokości około 1400 m, 10 minut poniżej placu Troodos. Wstęp jest wolny. Warto się zatrzymać dla roślin, które rosną tylko na Cyprze, małego centrum dla zwiedzających i widoku na kopalnię, która powoli się zieleni.",
+      "facts": [
+        { "k": "Co to jest", "v": "Ogród botaniczny Departamentu Lasów, na wysokości około 1400 m" },
+        { "k": "Wstęp", "v": "Wolny, jest parking" },
+        { "k": "Dni powszednie", "v": "9:00–14:00 przez cały rok" },
+        { "k": "Weekendy", "v": "Kwiecień–wrzesień 10:00–16:00 (20 lipca–20 sierpnia 9:30–17:00); październik–styczeń tylko niedziela, 10:30–15:00" },
+        { "k": "Zamknięte", "v": "Boże Narodzenie, Nowy Rok, prawosławna Niedziela Wielkanocna i niektóre święta" },
+        { "k": "Telefon", "v": "+357 25 550092" },
+        { "k": "Dojazd", "v": "6 km (10 minut) poniżej placu Troodos; 45 km (około godziny) z Limassol" }
+      ],
+      "body": [
+        {
+          "h": "Co tu rośnie",
+          "p": [
+            "Ścieżki prowadzą przez cztery działy: rośliny, które rosną tylko na Cyprze, rośliny brzegów rzek, arboretum oraz rośliny aromatyczne i dawne rośliny ogrodowe. Z punktu widokowego ze stałym teleskopem widać dawną kopalnię. W centrum dla zwiedzających jest zielnik ze stereoskopami do oglądania roślin z bliska, krótki film o florze Troodos i zdjęcia kopalni przed rekultywacją i po niej."
+          ]
+        },
+        {
+          "h": "Od azbestu do ogrodu",
+          "p": [
+            "Azbest wydobywano tu przez większą część XX wieku: pierwsze zezwolenia wydano w 1904 roku, a kopalnię zamknięto w 1988. W połowie lat 90. państwo zaczęło umacniać hałdy i obsadzać je drzewami, a prace wciąż trwają. Departament Lasów zaczął zakładać ogród w 2004 roku i otworzył go w maju 2010. Nosi on imię Fundacji A.G. Leventis, która pomogła go sfinansować."
+          ]
+        },
+        {
+          "h": "Kiedy przyjechać",
+          "p": [
+            "Jeśli chcesz zobaczyć centrum dla zwiedzających, przyjedź w dzień powszedni między 9:00 a 14:00: te godziny zaleca Departament Lasów, bo wtedy na miejscu jest personel. Wiceministerstwo Turystyki podaje też godziny weekendowe: od kwietnia do września 10:00–16:00 (od 20 lipca do 20 sierpnia 9:30–17:00), a od października do stycznia tylko w niedziele, 10:30–15:00. Dla weekendów w lutym i marcu godzin nie podaje. Godziny sprawdziliśmy w grudniu 2026 roku; mogą się zmienić, więc przed wizytą w weekend zadzwoń."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Ogród leży przy drodze Karvounas–Troodos, 6 km poniżej placu Troodos; jest parking i toalety. Z Limassol to około 45 km, godzina jazdy. Po opadach śniegu policja może wpuszczać na tę drogę tylko auta z napędem na cztery koła, jak 8 grudnia 2026 roku. Cyprus Ski Club co rano podaje stan górskich dróg."
+          ]
+        },
+        {
+          "h": "Wokół dawnej kopalni",
+          "ul": [
+            "Obok, w odnowionym budynku kopalni, działa centrum dla zwiedzających Światowego Geoparku UNESCO Troodos. Opowiada o skałach gór i jest zamknięte w poniedziałki.",
+            "Szlak Chrysovrysi, 1,5 km w jedną stronę, zaczyna się około 1 km niżej przy tej samej drodze. Nie ma go na liście szlaków zamkniętych na zimę 17 grudnia 2026 roku.",
+            "Przy placu Troodos, 10 minut w górę drogi, szlaki Persephone i Atalanti są zamknięte na zimę."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Czy wstęp do Ogrodu Botanicznego Troodos jest płatny?", "a": "Nie, wstęp jest wolny, a przy ogrodzie jest parking." },
+        { "q": "Czy ogród jest otwarty w weekendy?", "a": "Od kwietnia do września tak: 10:00–16:00, a od 20 lipca do 20 sierpnia 9:30–17:00. Od października do stycznia tylko w niedziele, 10:30–15:00. W dni powszednie jest otwarty przez cały rok w godz. 9:00–14:00." },
+        { "q": "Skąd nazwa „A.G. Leventis”?", "a": "Od Fundacji A.G. Leventis, która pomogła sfinansować ogród. Założył go Departament Lasów." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Botanischer Garten Troodos: Öffnungszeiten und alte Mine",
+      "desc": "Der kostenlose Garten der Forstbehörde in der alten Asbestmine von Amiantos im Troodos: was dort wächst, Zeiten je nach Saison, Anfahrt und was nebenan liegt.",
+      "lead": "Ein Garten mit Bergpflanzen, den die Forstbehörde auf einem Teil der alten Asbestmine von Amiantos angelegt hat, auf etwa 1.400 m Höhe und 10 Minuten unterhalb des Troodos-Platzes. Der Eintritt ist frei. Ein Halt lohnt sich für Pflanzen, die nur auf Zypern wachsen, ein kleines Besucherzentrum und den Blick auf eine Mine, die langsam wieder grün wird.",
+      "facts": [
+        { "k": "Was", "v": "Botanischer Garten der Forstbehörde, auf etwa 1.400 m" },
+        { "k": "Eintritt", "v": "Frei, mit Parkplatz" },
+        { "k": "Werktags", "v": "9:00–14:00 Uhr, das ganze Jahr" },
+        { "k": "Wochenende", "v": "April–September 10:00–16:00 Uhr (20. Juli–20. August 9:30–17:00 Uhr); Oktober–Januar nur sonntags, 10:30–15:00 Uhr" },
+        { "k": "Geschlossen", "v": "Weihnachtstag, Neujahr, orthodoxer Ostersonntag und einige Feiertage" },
+        { "k": "Telefon", "v": "+357 25 550092" },
+        { "k": "Anfahrt", "v": "6 km (10 Minuten) unterhalb des Troodos-Platzes; 45 km (etwa 1 Stunde) ab Limassol" }
+      ],
+      "body": [
+        {
+          "h": "Was hier wächst",
+          "p": [
+            "Wege führen durch vier Bereiche: Pflanzen, die nur auf Zypern vorkommen, Pflanzen der Flussufer, ein Arboretum sowie Duft- und alte Gartenpflanzen. Von einem Aussichtspunkt mit fest installiertem Fernrohr blickt man über die alte Mine. Das Besucherzentrum hat ein Herbarium mit Stereolupen, um Pflanzen aus der Nähe zu betrachten, einen kurzen Film über die Flora des Troodos und Fotos der Mine vor und nach der Begrünung."
+          ]
+        },
+        {
+          "h": "Vom Asbest zum Garten",
+          "p": [
+            "Hier wurde den größten Teil des 20. Jahrhunderts Asbest abgebaut: Die ersten Genehmigungen gab es 1904, 1988 wurde die Mine geschlossen. Mitte der 1990er-Jahre begann der Staat, die Abraumhalden zu sichern und mit Bäumen zu bepflanzen, und die Arbeiten laufen bis heute. Die Forstbehörde begann 2004 mit dem Garten und eröffnete ihn im Mai 2010. Er trägt den Namen der A. G. Leventis Foundation, die ihn mitfinanziert hat."
+          ]
+        },
+        {
+          "h": "Wann es sich lohnt",
+          "p": [
+            "Wenn Sie das Besucherzentrum sehen möchten, kommen Sie werktags zwischen 9:00 und 14:00 Uhr: Diese Zeiten empfiehlt die Forstbehörde, dann ist ihr Personal vor Ort. Das Tourismusministerium nennt auch Zeiten fürs Wochenende: April bis September 10:00–16:00 Uhr (vom 20. Juli bis 20. August 9:30–17:00 Uhr), Oktober bis Januar nur sonntags 10:30–15:00 Uhr. Für Wochenenden im Februar und März nennt es keine. Wir haben die Zeiten im Dezember 2026 geprüft; sie können sich ändern, also vor einem Besuch am Wochenende anrufen."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Der Garten liegt an der Straße Karvounas–Troodos, 6 km unterhalb des Troodos-Platzes, mit Parkplatz und Toiletten. Von Limassol sind es etwa 45 km, eine Stunde Fahrt. Nach Schneefall kann die Polizei die Straße nur für Allradfahrzeuge freigeben, wie am 8. Dezember 2026. Der Cyprus Ski Club meldet jeden Morgen den Zustand der Bergstraßen."
+          ]
+        },
+        {
+          "h": "Rund um die alte Mine",
+          "ul": [
+            "Nebenan, in einem restaurierten Gebäude der Mine, liegt das Besucherzentrum des UNESCO Global Geopark Troodos. Es erklärt die Gesteine des Gebirges und ist montags geschlossen.",
+            "Der Chrysovrysi-Pfad, 1,5 km in eine Richtung, beginnt rund 1 km weiter unten an derselben Straße. Er steht nicht auf der Liste der Wege, die am 17. Dezember 2026 für den Winter gesperrt wurden.",
+            "Am Troodos-Platz, 10 Minuten die Straße hinauf, sind der Persephone- und der Atalanti-Pfad über den Winter gesperrt."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Kostet der Botanische Garten Troodos Eintritt?", "a": "Nein, der Eintritt ist frei, und am Garten gibt es einen Parkplatz." },
+        { "q": "Ist der Garten am Wochenende geöffnet?", "a": "Von April bis September ja: 10:00–16:00 Uhr, vom 20. Juli bis 20. August 9:30–17:00 Uhr. Von Oktober bis Januar nur sonntags, 10:30–15:00 Uhr. Werktags ist er das ganze Jahr 9:00–14:00 Uhr geöffnet." },
+        { "q": "Warum heißt er „A. G. Leventis“?", "a": "Nach der A. G. Leventis Foundation, die den Garten mitfinanziert hat. Angelegt hat ihn die Forstbehörde." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Troodos botaniska trädgård: tider, gratis och gamla gruvan",
+      "desc": "Skogsmyndighetens gratis trädgård i den gamla asbestgruvan i Amiantos i Troodos: vad som växer, öppettider efter säsong, vägen dit och vad som finns intill.",
+      "lead": "En trädgård med bergsväxter som skogsmyndigheten har anlagt på en del av den gamla asbestgruvan i Amiantos, cirka 1 400 m över havet och 10 minuter nedanför Troodostorget. Inträdet är gratis. Stanna för växter som bara finns på Cypern, ett litet besökscenter och utsikten över en gruva som sakta blir grön.",
+      "facts": [
+        { "k": "Vad", "v": "Skogsmyndighetens botaniska trädgård, cirka 1 400 m över havet" },
+        { "k": "Inträde", "v": "Gratis, med parkering" },
+        { "k": "Vardagar", "v": "9.00–14.00 året runt" },
+        { "k": "Helger", "v": "April–september 10.00–16.00 (20 juli–20 augusti 9.30–17.00); oktober–januari bara söndagar, 10.30–15.00" },
+        { "k": "Stängt", "v": "Juldagen, nyårsdagen, ortodoxa påskdagen och vissa helgdagar" },
+        { "k": "Telefon", "v": "+357 25 550092" },
+        { "k": "Vägen dit", "v": "6 km (10 minuter) nedanför Troodostorget; 45 km (cirka 1 timme) från Limassol" }
+      ],
+      "body": [
+        {
+          "h": "Vad som växer här",
+          "p": [
+            "Stigarna går genom fyra avdelningar: växter som bara finns på Cypern, växter från flodstränder, ett arboretum samt aromatiska och gamla trädgårdsväxter. Från en utsiktsplats med ett fast teleskop ser man ut över den gamla gruvan. Besökscentret har ett herbarium med stereomikroskop för att se växterna på nära håll, en kort film om Troodos växtliv och fotografier av gruvan före och efter återplanteringen."
+          ]
+        },
+        {
+          "h": "Från asbest till trädgård",
+          "p": [
+            "Här bröts asbest under större delen av 1900-talet: de första tillstånden gavs 1904, och gruvan stängde 1988. I mitten av 1990-talet började staten säkra gruvvarpen och plantera träd på dem, och arbetet pågår fortfarande. Skogsmyndigheten började anlägga trädgården 2004 och öppnade den i maj 2010. Den har fått sitt namn efter A.G. Leventis-stiftelsen, som var med och betalade."
+          ]
+        },
+        {
+          "h": "När man ska komma",
+          "p": [
+            "Kom en vardag mellan 9.00 och 14.00 om du vill se besökscentret: de tiderna rekommenderar skogsmyndigheten, för då är personalen på plats. Turistministeriet anger även helgtider: april till september 10.00–16.00 (9.30–17.00 från 20 juli till 20 augusti) och oktober till januari bara söndagar 10.30–15.00. För helger i februari och mars anges inga tider. Vi kontrollerade tiderna i december 2026; de kan ändras, så ring före ett helgbesök."
+          ]
+        },
+        {
+          "h": "Vägen dit",
+          "p": [
+            "Trädgården ligger vid vägen Karvounas–Troodos, 6 km nedanför Troodostorget, med parkering och toaletter. Från Limassol är det cirka 45 km, en timmes bilresa. Efter snöfall kan polisen släppa fram bara fyrhjulsdrivna bilar på vägen, som den 8 december 2026. Cyprus Ski Club lägger ut läget på bergsvägarna varje morgon."
+          ]
+        },
+        {
+          "h": "Runt den gamla gruvan",
+          "ul": [
+            "Intill, i en restaurerad byggnad från gruvan, ligger besökscentret för Troodos UNESCO Global Geopark. Det förklarar bergens bergarter och är stängt på måndagar.",
+            "Chrysovrysileden, 1,5 km enkel väg, börjar ungefär 1 km längre ner längs samma väg. Den finns inte på listan över leder som stängdes för vintern den 17 december 2026.",
+            "Vid Troodostorget, 10 minuter uppför vägen, är Persephoneleden och Atalantileden stängda över vintern."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Kostar det något att besöka Troodos botaniska trädgård?", "a": "Nej, inträdet är gratis, och det finns parkering vid trädgården." },
+        { "q": "Är trädgården öppen på helger?", "a": "Från april till september, ja: 10.00–16.00, och 9.30–17.00 från 20 juli till 20 augusti. Från oktober till januari bara på söndagar, 10.30–15.00. På vardagar är den öppen 9.00–14.00 året runt." },
+        { "q": "Varför heter den ”A.G. Leventis”?", "a": "Efter A.G. Leventis-stiftelsen, som var med och betalade trädgården. Skogsmyndigheten anlade den." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Grădina Botanică Troodos: program, intrare și vechea mină",
+      "desc": "Grădina gratuită a Departamentului Pădurilor în vechea mină de azbest de la Amiantos, Troodos: ce crește acolo, program pe sezoane, drumul și ce e alături.",
+      "lead": "O grădină cu plante de munte, amenajată de Departamentul Pădurilor pe o parte a vechii mine de azbest de la Amiantos, la circa 1.400 m altitudine și la 10 minute sub piața Troodos. Intrarea e gratuită. Merită o oprire pentru plantele care cresc doar în Cipru, un mic centru de vizitare și priveliștea asupra unei mine care se înverzește încet.",
+      "facts": [
+        { "k": "Ce este", "v": "Grădină botanică a Departamentului Pădurilor, la circa 1.400 m" },
+        { "k": "Intrare", "v": "Gratuită, cu parcare" },
+        { "k": "Zile lucrătoare", "v": "9:00–14:00, tot anul" },
+        { "k": "Weekend", "v": "Aprilie–septembrie 10:00–16:00 (20 iulie–20 august 9:30–17:00); octombrie–ianuarie doar duminica, 10:30–15:00" },
+        { "k": "Închis", "v": "Crăciun, Anul Nou, duminica Paștelui ortodox și unele sărbători legale" },
+        { "k": "Telefon", "v": "+357 25 550092" },
+        { "k": "Drumul", "v": "6 km (10 minute) sub piața Troodos; 45 km (circa o oră) de la Limassol" }
+      ],
+      "body": [
+        {
+          "h": "Ce crește aici",
+          "p": [
+            "Aleile trec prin patru sectoare: plante care cresc doar în Cipru, plante de pe malul râurilor, un arboretum și plante aromatice și vechi plante de grădină. De la un punct de belvedere cu telescop fix se vede vechea mină. Centrul de vizitare are un ierbar cu stereomicroscoape, ca să vezi plantele de aproape, un film scurt despre flora din Troodos și fotografii ale minei înainte și după replantare."
+          ]
+        },
+        {
+          "h": "De la azbest la grădină",
+          "p": [
+            "Aici s-a extras azbest cea mai mare parte a secolului XX: primele autorizații au fost date în 1904, iar mina s-a închis în 1988. La mijlocul anilor '90 statul a început să stabilizeze haldele și să planteze copaci pe ele, iar lucrările continuă. Departamentul Pădurilor a început grădina în 2004 și a deschis-o în mai 2010. Poartă numele Fundației A.G. Leventis, care a ajutat la finanțarea ei."
+          ]
+        },
+        {
+          "h": "Când să vii",
+          "p": [
+            "Dacă vrei să vezi centrul de vizitare, vino într-o zi lucrătoare, între 9:00 și 14:00: acestea sunt orele recomandate de Departamentul Pădurilor, când personalul e pe loc. Ministerul Turismului dă și program de weekend: din aprilie până în septembrie 10:00–16:00 (9:30–17:00 între 20 iulie și 20 august), iar din octombrie până în ianuarie doar duminica, 10:30–15:00. Pentru weekendurile din februarie și martie nu dă program. Am verificat programul în decembrie 2026; se poate schimba, așa că sună înainte de o vizită în weekend."
+          ]
+        },
+        {
+          "h": "Drumul",
+          "p": [
+            "Grădina se află pe drumul Karvounas–Troodos, la 6 km sub piața Troodos, cu parcare și toalete. De la Limassol sunt circa 45 km, o oră cu mașina. După ninsori, poliția poate permite pe acest drum doar mașini cu tracțiune integrală, ca pe 8 decembrie 2026. Cyprus Ski Club publică în fiecare dimineață starea drumurilor de munte."
+          ]
+        },
+        {
+          "h": "În jurul vechii mine",
+          "ul": [
+            "Alături, într-o clădire restaurată a minei, se află centrul de vizitare al Geoparcului Global UNESCO Troodos. Explică rocile munților și e închis lunea.",
+            "Traseul Chrysovrysi, 1,5 km dus, pornește cam la 1 km mai jos pe același drum. Nu e pe lista traseelor închise pentru iarnă pe 17 decembrie 2026.",
+            "În piața Troodos, la 10 minute mai sus pe drum, traseele Persephone și Atalanti sunt închise pe timpul iernii."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Se plătește intrarea la Grădina Botanică Troodos?", "a": "Nu, intrarea e gratuită și există parcare la grădină." },
+        { "q": "Grădina e deschisă în weekend?", "a": "Din aprilie până în septembrie, da: 10:00–16:00, iar între 20 iulie și 20 august 9:30–17:00. Din octombrie până în ianuarie doar duminica, 10:30–15:00. În zilele lucrătoare e deschisă 9:00–14:00 tot anul." },
+        { "q": "De ce se numește „A.G. Leventis”?", "a": "După Fundația A.G. Leventis, care a ajutat la finanțarea grădinii. A creat-o Departamentul Pădurilor." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Jardin botanique de Troodos : horaires et ancienne mine",
+      "desc": "Le jardin gratuit du Département des forêts dans l'ancienne mine d'amiante d'Amiantos, à Troodos : ce qui y pousse, horaires selon la saison, accès et environs.",
+      "lead": "Un jardin de plantes de montagne que le Département des forêts a aménagé sur une partie de l'ancienne mine d'amiante d'Amiantos, à environ 1 400 m d'altitude et à 10 minutes en contrebas de la place de Troodos. L'entrée est gratuite. On s'y arrête pour les plantes qui ne poussent qu'à Chypre, un petit centre d'accueil et la vue sur une mine qui reverdit peu à peu.",
+      "facts": [
+        { "k": "Quoi", "v": "Jardin botanique du Département des forêts, à environ 1 400 m" },
+        { "k": "Entrée", "v": "Gratuite, avec parking" },
+        { "k": "En semaine", "v": "9h–14h toute l'année" },
+        { "k": "Le week-end", "v": "D'avril à septembre 10h–16h (du 20 juillet au 20 août 9h30–17h) ; d'octobre à janvier le dimanche seulement, 10h30–15h" },
+        { "k": "Fermé", "v": "Jour de Noël, jour de l'An, dimanche de Pâques orthodoxe et certains jours fériés" },
+        { "k": "Téléphone", "v": "+357 25 550092" },
+        { "k": "Accès", "v": "6 km (10 minutes) en contrebas de la place de Troodos ; 45 km (environ 1 h) depuis Limassol" }
+      ],
+      "body": [
+        {
+          "h": "Ce qui pousse ici",
+          "p": [
+            "Les allées traversent quatre sections : les plantes qui ne poussent qu'à Chypre, celles des bords de rivière, un arboretum, et les plantes aromatiques et anciennes plantes de jardin. Un point de vue équipé d'un télescope fixe domine l'ancienne mine. Le centre d'accueil abrite un herbier avec des loupes binoculaires pour observer les plantes de près, un court film sur la flore du Troodos et des photos de la mine avant et après sa replantation."
+          ]
+        },
+        {
+          "h": "De l'amiante au jardin",
+          "p": [
+            "On a extrait de l'amiante ici pendant la plus grande partie du XXe siècle : les premiers permis datent de 1904, et la mine a fermé en 1988. Au milieu des années 1990, l'État a commencé à stabiliser les terrils et à y planter des arbres, et le travail continue. Le Département des forêts a commencé le jardin en 2004 et l'a ouvert en mai 2010. Il porte le nom de la Fondation A.G. Leventis, qui a aidé à le financer."
+          ]
+        },
+        {
+          "h": "Quand venir",
+          "p": [
+            "Pour voir le centre d'accueil, venez en semaine entre 9h et 14h : ce sont les heures que conseille le Département des forêts, quand son personnel est sur place. Le vice-ministère du Tourisme donne aussi des horaires de week-end : d'avril à septembre 10h–16h (9h30–17h du 20 juillet au 20 août), et d'octobre à janvier le dimanche seulement, 10h30–15h. Il n'en donne pas pour les week-ends de février et de mars. Nous avons vérifié les horaires en décembre 2026 ; ils peuvent changer, alors appelez avant une visite le week-end."
+          ]
+        },
+        {
+          "h": "La route",
+          "p": [
+            "Le jardin se trouve sur la route Karvounas–Troodos, à 6 km en contrebas de la place de Troodos, avec un parking et des toilettes. Depuis Limassol, il y a environ 45 km, une heure de route. Après une chute de neige, la police peut réserver la route aux véhicules à quatre roues motrices, comme le 8 décembre 2026. Le Cyprus Ski Club publie chaque matin l'état des routes de montagne."
+          ]
+        },
+        {
+          "h": "Autour de l'ancienne mine",
+          "ul": [
+            "Juste à côté, dans un bâtiment restauré de la mine, se trouve le centre d'accueil du Géoparc mondial UNESCO du Troodos. Il explique les roches de la montagne et ferme le lundi.",
+            "Le sentier Chrysovrysi, 1,5 km aller simple, part à environ 1 km plus bas sur la même route. Il ne figure pas sur la liste des sentiers fermés pour l'hiver le 17 décembre 2026.",
+            "Sur la place de Troodos, à 10 minutes en montant, les sentiers Persephone et Atalanti sont fermés pour l'hiver."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "L'entrée du jardin botanique de Troodos est-elle payante ?", "a": "Non, l'entrée est gratuite, et il y a un parking au jardin." },
+        { "q": "Le jardin est-il ouvert le week-end ?", "a": "D'avril à septembre, oui : 10h–16h, et 9h30–17h du 20 juillet au 20 août. D'octobre à janvier, le dimanche seulement, 10h30–15h. En semaine, il est ouvert de 9h à 14h toute l'année." },
+        { "q": "Pourquoi s'appelle-t-il « A.G. Leventis » ?", "a": "D'après la Fondation A.G. Leventis, qui a aidé à financer le jardin. C'est le Département des forêts qui l'a créé." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Troodosi botanikus kert: nyitvatartás, ingyenes, régi bánya",
+      "desc": "Az Erdészeti Hivatal ingyenes kertje Amiantos egykori azbesztbányájában, a Troodosban: mi nő ott, nyitvatartás évszakonként, az út és mi van mellette.",
+      "lead": "Hegyi növények kertje, amelyet az Erdészeti Hivatal Amiantos egykori azbesztbányájának egy részén alakított ki, mintegy 1400 m magasan, 10 percre a Troodos tér alatt. A belépés ingyenes. Érdemes megállni a csak Cipruson élő növények, a kis látogatóközpont és a lassan kizöldülő bánya látványa miatt.",
+      "facts": [
+        { "k": "Mi ez", "v": "Az Erdészeti Hivatal botanikus kertje, kb. 1400 m magasan" },
+        { "k": "Belépő", "v": "Ingyenes, parkolóval" },
+        { "k": "Hétköznap", "v": "9:00–14:00 egész évben" },
+        { "k": "Hétvégén", "v": "Április–szeptember 10:00–16:00 (július 20.–augusztus 20. 9:30–17:00); október–január csak vasárnap, 10:30–15:00" },
+        { "k": "Zárva", "v": "Karácsony napja, újév napja, ortodox húsvétvasárnap és néhány ünnepnap" },
+        { "k": "Telefon", "v": "+357 25 550092" },
+        { "k": "Megközelítés", "v": "6 km-re (10 perc) a Troodos tér alatt; Limassoltól 45 km (kb. 1 óra)" }
+      ],
+      "body": [
+        {
+          "h": "Mi nő itt",
+          "p": [
+            "Az ösvények négy részlegen vezetnek át: csak Cipruson élő növények, folyóparti növények, egy arborétum, valamint aromás és régi kerti növények. Egy fix távcsöves kilátópontról az egykori bányára látni. A látogatóközpontban herbárium van sztereomikroszkópokkal, hogy közelről megnézhesse a növényeket, egy rövid film a Troodos növényvilágáról és fényképek a bányáról az újraerdősítés előtt és után."
+          ]
+        },
+        {
+          "h": "Azbesztből kert",
+          "p": [
+            "Itt a 20. század nagy részében azbesztet bányásztak: az első engedélyeket 1904-ben adták ki, a bánya 1988-ban zárt be. Az 1990-es évek közepén az állam elkezdte megerősíteni a meddőhányókat és fákat ültetni rájuk, és a munka ma is tart. Az Erdészeti Hivatal 2004-ben kezdte el a kertet, és 2010 májusában nyitotta meg. Az A.G. Leventis Alapítvány nevét viseli, amely segített finanszírozni."
+          ]
+        },
+        {
+          "h": "Mikor érdemes jönni",
+          "p": [
+            "Ha a látogatóközpontot is látni szeretné, jöjjön hétköznap 9:00 és 14:00 között: ezt az időt javasolja az Erdészeti Hivatal, ilyenkor van ott a személyzet. A Turisztikai Minisztérium hétvégi nyitvatartást is közöl: áprilistól szeptemberig 10:00–16:00 (július 20. és augusztus 20. között 9:30–17:00), októbertől januárig csak vasárnap, 10:30–15:00. A februári és márciusi hétvégékre nem ad meg időt. A nyitvatartást 2026 decemberében ellenőriztük; változhat, ezért hétvégi látogatás előtt telefonáljon."
+          ]
+        },
+        {
+          "h": "Az út",
+          "p": [
+            "A kert a Karvounas–Troodos úton fekszik, 6 km-re a Troodos tér alatt, parkolóval és mosdóval. Limassoltól kb. 45 km, egy óra autóval. Havazás után a rendőrség csak összkerékhajtású autókat engedhet erre az útra, mint 2026. december 8-án. A Cyprus Ski Club minden reggel közzéteszi a hegyi utak állapotát."
+          ]
+        },
+        {
+          "h": "Az egykori bánya körül",
+          "ul": [
+            "A szomszédban, a bánya egy felújított épületében van a Troodos UNESCO Globális Geopark látogatóközpontja. A hegység kőzeteit mutatja be, hétfőn zárva tart.",
+            "A Chrysovrysi tanösvény, 1,5 km egy irányba, ugyanezen az úton kb. 1 km-rel lejjebb indul. Nem szerepel a 2026. december 17-én télre lezárt ösvények listáján.",
+            "A Troodos téren, 10 percre feljebb, a Persephone és az Atalanti tanösvény télen zárva van."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Kell fizetni a troodosi botanikus kertbe?", "a": "Nem, a belépés ingyenes, és a kertnél van parkoló." },
+        { "q": "Nyitva van a kert hétvégén?", "a": "Áprilistól szeptemberig igen: 10:00–16:00, július 20. és augusztus 20. között 9:30–17:00. Októbertől januárig csak vasárnap, 10:30–15:00. Hétköznap egész évben 9:00–14:00 között tart nyitva." },
+        { "q": "Miért viseli az A.G. Leventis nevet?", "a": "Az A.G. Leventis Alapítványról kapta, amely segített finanszírozni a kertet. Az Erdészeti Hivatal hozta létre." }
+      ]
+    }
+  }
+}
