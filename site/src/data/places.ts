@@ -110,7 +110,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "lara-bay", region: "latchi", types: ["beach", "nature"], lat: 34.95822, lng: 32.31086, fee: "free", link: { kind: "beach", path: "paphos/lara-beach" },
-    posts: [ig("DhDzMgahp11", "medtracs", "2026-12-17", false)],
+    posts: [ig("C-92h5KtPXe", "leonova_irina_lv", "2024-08-22", true), ig("DhDzMgahp11", "medtracs", "2026-12-17", false)],
     sources: [
       { name: "Wikipedia — Akamas", url: "https://en.wikipedia.org/wiki/Akamas" },
       { name: "Visit Cyprus — The Pafos Region", url: "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/" },
@@ -129,7 +129,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free", link: { kind: "beach", path: "latchi/blue-lagoon-akamas" },
-    posts: [ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
+    posts: [ig("DZhR3EHthpM", "cypruslikealocal", "2026-06-13", true), ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
     sources: [
       { name: "Visit Cyprus — Blue Lagoon (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/blue-lagoon/" },
       { name: "Wikipedia — Latchi", url: "https://en.wikipedia.org/wiki/Latchi" },
@@ -203,7 +203,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "cape-aspro-pissouri", region: "limassol", types: ["nature", "beach"], lat: 34.64156, lng: 32.71663, fee: "free",
-    posts: [ig("De14nHXpYgM", "estella.ch_", "2026-10-23", true), ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
+    posts: [ig("DHb8V8ptpnf", "pixels_above", "2025-03-20", true), ig("De14nHXpYgM", "estella.ch_", "2026-10-23", true), ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
     sources: [
       { name: "Visit Cyprus — Pissouri Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pissouri-beach-blue-flag/" },
       { name: "Visit Cyprus — Pissouri village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pissouri-village-2/" },
@@ -1069,7 +1069,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true, insta: true,
-    posts: [ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
+    posts: [ig("DOLI5HLDUHz", "whatincyprus", "2025-09-04", true), ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
     sources: [
       { name: "MUSAN — official site, FAQ", url: "https://musan.com.cy/faq/" },
       { name: "MUSAN — Snorkelling & freediving", url: "https://musan.com.cy/snorkeling-freediving/" },
@@ -1375,7 +1375,7 @@ export const SPOTS: Spot[] = [
   // 29 December 2026: the library of the University of Cyprus by Jean Nouvel, from a reel the site owner sent.
   {
     id: "ucy-library", region: "nicosia", types: ["activity"], lat: 35.14681, lng: 33.41231, fee: "free", gmaps: "2545428810973584768", site: "https://library.ucy.ac.cy/?lang=en", insta: true,
-    posts: [ig("DdzB5fMOxsb", "elina_markova", "2026-09-27", true), ig("DV6V107jlPy", "dear.dara", "2026-03-15", true), ig("DR1LHxyjX7X", "kipr_ekskursii", "2025-12-04", true)],
+    posts: [ig("DdzbL_VuNUb", "elina_markova", "2026-09-27", true), ig("DdzB5fMOxsb", "elina_markova", "2026-09-27", true), ig("DV6V107jlPy", "dear.dara", "2026-03-15", true), ig("DR1LHxyjX7X", "kipr_ekskursii", "2025-12-04", true)],
     sources: [
       { name: "University of Cyprus Library — the Stelios Ioannou Learning Resource Center", url: "https://library.ucy.ac.cy/information/stelios-ioannou-lrc/?lang=en" },
       { name: "University of Cyprus Library — daily visitors (QR code)", url: "https://library.ucy.ac.cy/daily-visitors/?lang=en" },
@@ -1383,6 +1383,42 @@ export const SPOTS: Spot[] = [
       { name: "University of Cyprus Library — information for new students (move in December 2018)", url: "https://library.ucy.ac.cy/help/library-guides/information-for-new-students/?lang=en" },
       { name: "Wikipedia — Stelios Ioannou Learning Resource Center", url: "https://en.wikipedia.org/wiki/Stelios_Ioannou_Learning_Resource_Center" },
       { name: "Dezeen — Stelios Ioannou Learning Resource Centre by Atelier Jean Nouvel (2019-05-28)", url: "https://www.dezeen.com/2019/05/28/jean-nouvel-stelios-ioannou-learning-resource-centre-nicosia-cyprus/" },
+    ],
+  },
+  {
+    id: "all-saints-chapel-pissouri", region: "limassol", types: ["church"], lat: 34.64965, lng: 32.72047, fee: null, gmaps: "11139708187610975367", site: "https://columbiaresort.com/wedding-events/venues/", insta: true,
+    posts: [ig("Dd8xZzaMEcO", "yourcyprustravelguide", "2026-10-01", true)],
+    sources: [
+      { name: "Columbia Beach Resort — venues: All Saints Chapel", url: "https://columbiaresort.com/wedding-events/venues/" },
+      { name: "Cyprus Mail — A hidden grand show of iconography (2022-12-01)", url: "https://cyprus-mail.com/2022/12/01/a-hidden-grand-show-of-iconography" },
+      { name: "Olympic Holidays — weddings at Columbia Beach Resort", url: "https://www.olympicholidays.com/weddings/pissouri/columbia-beach-resort/" },
+    ],
+  },
+  {
+    id: "cyherbia-avgorou", region: "ayia-napa", types: ["nature", "activity"], lat: 35.01391, lng: 33.83038, fee: 6, gmaps: "17714941017250138177", site: "https://www.cyherbia.com/",
+    posts: [ig("DgUWc5oAwvK", "mrbigron_", "2026-11-29", true)],
+    sources: [
+      { name: "CyHerbia — official site", url: "https://www.cyherbia.com/" },
+      { name: "CyHerbia — tickets", url: "https://www.cyherbia.com/tickets/" },
+      { name: "CyHerbia — contact and opening hours", url: "https://www.cyherbia.com/about-us/contact-us/" },
+      { name: "CyHerbia — FAQ", url: "https://www.cyherbia.com/about-us/faq/" },
+    ],
+  },
+  {
+    id: "lumina-botanical-kornos", region: "larnaca", types: ["nature", "activity"], lat: 34.93158, lng: 33.38894, fee: null, gmaps: "16136590293174213786", fb: "https://www.facebook.com/profile.php?id=100054345348134",
+    posts: [ig("DfIDcNfM0Cs", "yourcyprustravelguide", "2026-10-30", true)],
+    sources: [
+      { name: "Larnaka Tourism Board — groves and gardens", url: "https://larnakaregion.com/groves-gardens" },
+      { name: "Golden Bay Beach Hotel — Lumina Botanical Gardens", url: "https://goldenbay.com.cy/lumina-botanical-gardens/" },
+      { name: "CyprusNow — Lumina Botanical Gardens", url: "https://cyprusnow.app/venue/lumina-botanical-gardens-larnaca" },
+    ],
+  },
+  {
+    id: "troodos-botanic-garden", region: "troodos", types: ["nature"], lat: 34.92895, lng: 32.91576, fee: "free", gmaps: "2752860744193076453", site: "https://www.visitcyprus.com/discover-cyprus/nature/excursions/troodos-botanic-garden/",
+    posts: [ig("DfWZmnGI3_I", "my_mountain_cyprus", "2026-11-05", true)],
+    sources: [
+      { name: "Visit Cyprus (Deputy Ministry of Tourism) — Troodos Botanic Garden", url: "https://www.visitcyprus.com/discover-cyprus/nature/excursions/troodos-botanic-garden/" },
+      { name: "Cyprus Alive — the Troodos Botanical Garden \"Leventis\"", url: "https://www.cyprusalive.com/o-iperoxos-votanikos-kipos-troodous-leventis-the-magnificent-troodos-botanical-garden-leventis" },
     ],
   },
 ];
