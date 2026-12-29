@@ -14,6 +14,7 @@ import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
+import PhotoBy from "../components/PhotoBy.astro";
 import GuideBlock from "../components/GuideBlock.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -116,7 +117,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     <section class="card pad prose" aria-labelledby="src-h">
       <h2 id="src-h">{u.sourcesH}</h2>
       <p>{u.sourcesNote}</p>
-      <ul class="sources">{b.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {u.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${day(q.date)}` : ""}</li>)}</ul>
+      <ul class="sources">{b.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {u.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${day(q.date)}` : ""}</li>)}<PhotoBy lang={lang} cover={`night/night__${b.slug}`} /></ul>
     </section>
 
     <nav class="card pad more" aria-labelledby="more-h">
