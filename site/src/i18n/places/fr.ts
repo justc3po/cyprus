@@ -422,7 +422,7 @@ export const placesFr = {
       find: ["Le rocher lui-même, à voir surtout depuis le parking en contrebas", "L'église d'Agios Ilarion au sommet, avec vue sur la vallée", "Un centre d'accueil sur la nature de la vallée : 5 €, enfants 2 €", "Le sentier de l'Ezousa, qui part du centre"],
       tip: "À environ 25 minutes en voiture du port de Paphos. Le centre d'accueil est ouvert du mardi au samedi de 8h30 à 14h et le dimanche de 10h à 14h. Ne le confondez pas avec l'autre Episkopi, près de Limassol.",
       photos: "Un reel du rocher filmé par drone et une photo avec l'église au sommet.",
-      posts: { "DQ_mkQsjwks": "La falaise et la vallée vues du ciel, par @pixels_above et @mr_droner_cy", "Dd4QCpDDZ6-": "Le rocher et l'église au sommet, par @georges_petrides" },
+      posts: { "DQ_mkQsjwks": "La falaise et la vallée vues du ciel, par @pixels_above et @mr_droner_cy", "Dd4QCpDDZ6-": "Le rocher et l'église au sommet, par @georges_petrides", "DhgPc69mTwQ": "Le village sous la falaise et l'église d'Agios Ilarion vus du ciel, par @jubranelias" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",

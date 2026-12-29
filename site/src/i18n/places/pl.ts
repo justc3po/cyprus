@@ -433,7 +433,7 @@ export const placesPl = {
       find: ["Sama skała, najlepiej widoczna z parkingu poniżej", "Kościół Agios Ilarion na szczycie, z widokiem na dolinę", "Centrum dla odwiedzających o przyrodzie doliny: 5 €, dzieci 2 €", "Szlak Ezousa, który zaczyna się przy centrum"],
       tip: "Około 25 minut samochodem od portu w Pafos. Centrum dla odwiedzających jest otwarte od wtorku do soboty 8:30–14:00 i w niedzielę 10:00–14:00. To inne Episkopi niż to koło Limassolu.",
       photos: "Rolka z drona i zdjęcie skały z kościołem na szczycie.",
-      posts: { "DQ_mkQsjwks": "Klif i dolina z powietrza – @pixels_above i @mr_droner_cy", "Dd4QCpDDZ6-": "Skała z kościołem na szczycie – @georges_petrides" },
+      posts: { "DQ_mkQsjwks": "Klif i dolina z powietrza – @pixels_above i @mr_droner_cy", "Dd4QCpDDZ6-": "Skała z kościołem na szczycie – @georges_petrides", "DhgPc69mTwQ": "Wioska pod klifem i kościół Agios Ilarion z powietrza – @jubranelias" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",

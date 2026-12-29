@@ -424,7 +424,7 @@ export const placesHu = {
       find: ["Maga a szikla, a legjobban a lenti parkolóból látszik", "Az Agios Ilarion-templom a tetején, kilátással a völgyre", "Látogatóközpont a völgy természeti értékeiről: 5 €, gyerekeknek 2 €", "Az Ezousa tanösvény, amely a központtól indul"],
       tip: "Autóval körülbelül 25 perc Paphos kikötőjétől. A látogatóközpont nyitvatartása: keddtől szombatig 8:30–14:00, vasárnap 10:00–14:00. Ez egy másik Episkopi, nem az, amelyik Limassol közelében van.",
       photos: "Drónos reel a szikláról és egy fotó, amelyen a tetején álló templom is látszik.",
-      posts: { "DQ_mkQsjwks": "A sziklafal és a völgy a levegőből, @pixels_above és @mr_droner_cy közös bejegyzése", "Dd4QCpDDZ6-": "A szikla, tetején a templommal, @georges_petrides bejegyzése" },
+      posts: { "DQ_mkQsjwks": "A sziklafal és a völgy a levegőből, @pixels_above és @mr_droner_cy közös bejegyzése", "Dd4QCpDDZ6-": "A szikla, tetején a templommal, @georges_petrides bejegyzése", "DhgPc69mTwQ": "A falu a szikla alatt és az Agios Ilarion-templom a levegőből, @jubranelias bejegyzése" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",

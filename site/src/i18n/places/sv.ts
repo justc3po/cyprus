@@ -424,7 +424,7 @@ export const placesSv = {
       find: ["Själva klippan, som syns bäst från parkeringen nedanför", "Kyrkan Agios Ilarion högst upp, med utsikt över dalen", "Ett besökscentrum om naturen i dalen: 5 €, barn 2 €", "Ezousaleden, som börjar vid centret"],
       tip: "Ungefär 25 minuter med bil från hamnen i Pafos. Besökscentret har öppet tisdag till lördag 8.30–14.00 och söndag 10.00–14.00. Det här är ett annat Episkopi, inte det nära Limassol.",
       photos: "En drönarreel över klippan och ett foto av den med kyrkan högst upp.",
-      posts: { "DQ_mkQsjwks": "Klippan och dalen från luften, av @pixels_above och @mr_droner_cy", "Dd4QCpDDZ6-": "Klippan med kyrkan högst upp, av @georges_petrides" },
+      posts: { "DQ_mkQsjwks": "Klippan och dalen från luften, av @pixels_above och @mr_droner_cy", "Dd4QCpDDZ6-": "Klippan med kyrkan högst upp, av @georges_petrides", "DhgPc69mTwQ": "Byn under klippan och kyrkan Agios Ilarion från luften, av @jubranelias" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",

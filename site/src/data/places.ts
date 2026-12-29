@@ -417,7 +417,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "episkopi-cliff-paphos", region: "paphos", types: ["nature", "village"], lat: 34.79418, lng: 32.52572, fee: "free", gmaps: "7179037371069756399",
-    posts: [ig("DQ_mkQsjwks", "pixels_above", "2025-11-13", true), ig("Dd4QCpDDZ6-", "georges_petrides", "2026-09-29", false)],
+    posts: [ig("DQ_mkQsjwks", "pixels_above", "2025-11-13", true), ig("Dd4QCpDDZ6-", "georges_petrides", "2026-09-29", false), ig("DhgPc69mTwQ", "jubranelias", "2026-12-29", false)],
     sources: [
       { name: "Cyprus Mail: The 'Meteora' of Cyprus", url: "https://cyprus-mail.com/2022/03/07/the-meteora-of-cyprus" },
       { name: "Episkopi Environmental Information Centre: the village and its rock", url: "https://epeicentre.com/episkopi" },

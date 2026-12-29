@@ -425,7 +425,7 @@ export const placesDe = {
       find: ["Der Felsen selbst, am besten vom Parkplatz unten zu sehen", "Die Kirche Agios Ilarion obendrauf, mit Blick über das Tal", "Ein Besucherzentrum zur Natur des Tals: 5 €, Kinder 2 €", "Der Ezousa-Wanderweg, der am Zentrum beginnt"],
       tip: "Etwa 25 Autominuten vom Hafen von Paphos. Das Besucherzentrum ist Dienstag bis Samstag 8:30–14:00 Uhr und Sonntag 10:00–14:00 Uhr geöffnet. Das ist ein anderes Episkopi als das bei Limassol.",
       photos: "Ein Drohnen-Reel vom Felsen und ein Foto von ihm mit der Kirche obendrauf.",
-      posts: { "DQ_mkQsjwks": "Der Felsen und das Tal aus der Luft, von @pixels_above und @mr_droner_cy", "Dd4QCpDDZ6-": "Der Felsen mit der Kirche obendrauf, von @georges_petrides" },
+      posts: { "DQ_mkQsjwks": "Der Felsen und das Tal aus der Luft, von @pixels_above und @mr_droner_cy", "Dd4QCpDDZ6-": "Der Felsen mit der Kirche obendrauf, von @georges_petrides", "DhgPc69mTwQ": "Das Dorf unter dem Felsen und die Kirche Agios Ilarion aus der Luft, von @jubranelias" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",

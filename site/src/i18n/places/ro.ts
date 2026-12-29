@@ -429,7 +429,7 @@ export const placesRo = {
       find: ["Stânca însăși, care se vede cel mai bine din parcarea de jos", "Biserica Agios Ilarion din vârf, cu vedere spre vale", "Un centru de vizitare despre natura văii: 5 €, copii 2 €", "Traseul Ezousa, care pornește de la centru"],
       tip: "La circa 25 de minute cu mașina de portul Paphos. Centrul de vizitare e deschis de marți până sâmbătă 08:30–14:00 și duminica 10:00–14:00. Acesta e alt Episkopi, nu cel de lângă Limassol.",
       photos: "Un reel filmat cu drona și o fotografie a stâncii cu biserica din vârf.",
-      posts: { "DQ_mkQsjwks": "Stânca și valea văzute de sus, de @pixels_above și @mr_droner_cy", "Dd4QCpDDZ6-": "Stânca, cu biserica în vârf, de @georges_petrides" },
+      posts: { "DQ_mkQsjwks": "Stânca și valea văzute de sus, de @pixels_above și @mr_droner_cy", "Dd4QCpDDZ6-": "Stânca, cu biserica în vârf, de @georges_petrides", "DhgPc69mTwQ": "Satul de sub stâncă și biserica Agios Ilarion văzute de sus, de @jubranelias" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",

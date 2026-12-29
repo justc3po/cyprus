@@ -443,7 +443,7 @@ export const placesEn = {
       find: ["The rock itself, best seen from the car park below", "The church of Agios Ilarion on top, with a view of the valley", "A visitor centre about the nature of the valley: €5, children €2", "The Ezousa trail, which starts at the centre"],
       tip: "About 25 minutes by car from Paphos harbour. The visitor centre is open Tuesday to Saturday 08:30–14:00 and Sunday 10:00–14:00. This is another Episkopi, not the one near Limassol.",
       photos: "A drone reel of the rock and a photo of it with the church on top.",
-      posts: { "DQ_mkQsjwks": "The cliff and the valley from the air, by @pixels_above and @mr_droner_cy", "Dd4QCpDDZ6-": "The rock with the church on top, by @georges_petrides" },
+      posts: { "DQ_mkQsjwks": "The cliff and the valley from the air, by @pixels_above and @mr_droner_cy", "Dd4QCpDDZ6-": "The rock with the church on top, by @georges_petrides", "DhgPc69mTwQ": "The village under the cliff and the church of Agios Ilarion, from the air, by @jubranelias" },
     },
     "m-boutique-paphos": {
       name: "M Boutique Hotel",
