@@ -152,6 +152,15 @@ export const placesRo = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Grădina Zoologică din Pafos",
+      kicker: "Girafe, elefanți și lemuri deasupra Coral Bay",
+      desc: "O grădină zoologică privată în Agios Georgios, lângă Peyia, deschisă în septembrie 2003 de Christos Christoforou, care a pornit de la propria colecție de păsări. Sunt circa 10 hectare de parc cu girafe, elefanți asiatici, lei și tigri albi, canguri, suricate, crocodili, mufloni, papagali și șerpi veninoși.",
+      find: ["Intrarea în țarcul lemurilor cu coadă inelată și hrănirea lor din mână", "Hrănirea girafelor de pe o platformă și întâlnirea cu elefanții", "Un spectacol cu păsări, ara și bufnițe, de trei ori pe zi", "Muzee mici de istorie naturală, artă populară și costume, un restaurant și un loc de joacă"],
+      tip: "Deschis zilnic de la 9:00: până la 17:00 din noiembrie până în martie, până la 18:00 din aprilie până în iulie și în septembrie–octombrie, până la 19:00 în august. Biletul pentru adulți costa 18,50 € pe site-ul grădinii în decembrie 2026. Spectacolul cu păsări e la 12:00, 14:00 și 16:00 (din aprilie până în septembrie la 12:00, 14:30 și 17:00). Întâlnirile cu animalele se plătesc la țarcuri, doar cash; hrănirea lemurilor costa 5 € de persoană în primăvara lui 2025. Un autobuz de transfer pleacă dimineața din Paphos, zilnic vara și de trei ori pe săptămână iarna, și se întoarce la 14:30.",
+      photos: "O familie hrănește lemurii, plus postări ale grădinii zoologice din decembrie 2026.",
+      posts: { "DIT-U1izHbD": "Hrănirea lemurilor, de @mirakhleif", "Dg4DeLgFkSa": "Lemurul Benjamin și legumele lui, de @pafos.zoo", "Dg9HwlVGQkC": "Elefanta Shova și mingea cu bunătăți, de @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Laguna Albastră, Akamas",
       kicker: "Golf turcoaz la vest de Latchi",

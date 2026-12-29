@@ -19,6 +19,8 @@ export interface Winery {
   area: string;
   /** the village first, in English: "Kyperounta, Pitsilia, at about 1,450 m" */
   place: string;
+  /** "Editors' choice": picked from a post or reel the editors were sent */
+  pick?: true;
   since?: number;
   street?: string;
   postcode?: string;

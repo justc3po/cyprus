@@ -54,6 +54,11 @@ export const foodEn = {
     how: "The mark “Designer interior” goes to restaurants whose room was made by a named architect or designer and was picked out by people of the trade. It says nothing about the food.",
     by: "Interior design",
   },
+  /** the mark of the places food bloggers single out for their desserts (`dessert` in the data) */
+  dessert: {
+    label: "Best desserts",
+    how: "The mark “Best desserts” goes to places that food bloggers in Cyprus single out for their desserts in their round-ups. It is our selection, not a score, and we have not tasted them ourselves.",
+  },
   /** what one can eat there (`food` in the data): the second row of buttons above the list and the chips on the cards */
   kindsH: "Food",
   kinds: { cypriot: "Traditional Cypriot", fish: "Fish and seafood", breakfast: "Breakfast and brunch", modern: "Modern cuisine", meat: "Meat and grill", italian: "Italian", asian: "Asian", world: "World cuisines", bar: "Bars" } as Record<S, S>,

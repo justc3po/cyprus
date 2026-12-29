@@ -41,6 +41,8 @@ export interface Restaurant {
   /** the room was made by a named architect or designer and picked out by people of the trade: the "Designer interior" mark;
    *  `by` is shown on the page only when a source other than the round-up names the designer */
   design?: { by?: string };
+  /** the "Desserts" mark: food bloggers single the place out for its desserts in a round-up the owner sent (a café page carries it too) */
+  dessert?: true;
   /** year it opened, when a source gives it */
   since?: number;
   /** town slug: the folder under src/data/restaurants/ */

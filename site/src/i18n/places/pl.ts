@@ -156,6 +156,15 @@ export const placesPl = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Zoo w Pafos",
+      kicker: "Żyrafy, słonie i lemury nad Coral Bay",
+      desc: "Prywatne zoo w Agios Georgios koło Pejii, otwarte we wrześniu 2003 roku przez Christosa Christoforou, który zaczynał od własnej kolekcji ptaków. To około 10 hektarów parku z żyrafami, słoniami azjatyckimi, białymi lwami i tygrysami, kangurami, surykatkami, krokodylami, muflonami, papugami i jadowitymi wężami.",
+      find: ["Wejście do wybiegu lemurów katta i karmienie ich z ręki", "Karmienie żyraf z podestu i spotkanie ze słoniami", "Pokaz ptaków z arami i sowami trzy razy dziennie", "Małe muzea przyrody, sztuki ludowej i strojów, restauracja i plac zabaw"],
+      tip: "Otwarte codziennie od 9:00: do 17:00 od listopada do marca, do 18:00 od kwietnia do lipca oraz we wrześniu i październiku, do 19:00 w sierpniu. Bilet dla dorosłego kosztował 18,50 € na stronie zoo w grudniu 2026 roku. Pokaz ptaków o 12:00, 14:00 i 16:00 (od kwietnia do września o 12:00, 14:30 i 17:00). Spotkania ze zwierzętami opłaca się przy wybiegach, tylko gotówką; karmienie lemurów kosztowało 5 € od osoby wiosną 2025 roku. Rano z Pafos jeździ autobus transferowy, latem codziennie, zimą trzy razy w tygodniu; wraca o 14:30.",
+      photos: "Rodzina karmi lemury, do tego własne posty zoo z grudnia 2026 roku.",
+      posts: { "DIT-U1izHbD": "Karmienie lemurów, @mirakhleif", "Dg4DeLgFkSa": "Lemur Benjamin i jego warzywa, @pafos.zoo", "Dg9HwlVGQkC": "Słonica Shova i piłka z przysmakami, @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Błękitna Laguna, Akamas",
       kicker: "Turkusowa zatoka na zachód od Latchi",

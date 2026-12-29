@@ -90,6 +90,7 @@ export const beachesFr = {
       families: "Familles", swimming: "Baignade", snorkelling: "Snorkeling", quiet: "Calme", lively: "Bars de plage et musique",
       sunset: "Coucher de soleil", wild: "Sauvage, sans équipements",
     } as Record<S, S>,
+    turtles: { label: "Tortues marines", how: "La mention « Tortues marines » revient aux plages où, selon le Département des pêches et la presse, les tortues pondent chaque année ou sont souvent vues dans l'eau. Gardez vos distances : les toucher ou les nourrir est interdit par la loi." },
     weatherLink: (n: S) => `Météo à ${n} mois par mois`,
     seaLink: "Température de la mer mois par mois",
     rentLink: (n: S) => `Location de voiture à ${n}`,

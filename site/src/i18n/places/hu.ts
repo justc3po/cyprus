@@ -147,6 +147,15 @@ export const placesHu = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Pafosi Állatkert",
+      kicker: "Zsiráfok, elefántok és makik Coral Bay fölött",
+      desc: "Magánállatkert Agios Georgiosban, Peyia mellett, amelyet 2003 szeptemberében nyitott meg Christos Christoforou, aki saját madárgyűjteményével kezdte. Nagyjából 10 hektáros park zsiráfokkal, ázsiai elefántokkal, fehér oroszlánokkal és tigrisekkel, kengurukkal, szurikátákkal, krokodilokkal, muflonokkal, papagájokkal és mérges kígyókkal.",
+      find: ["Belépés a gyűrűsfarkú makik kifutójába és kézből etetésük", "Zsiráfetetés emelvényről és találkozás az elefántokkal", "Madárbemutató arákkal és baglyokkal naponta háromszor", "Kis természetrajzi, népművészeti és viseletmúzeum, étterem és játszótér"],
+      tip: "Minden nap 9:00-tól van nyitva: novembertől márciusig 17:00-ig, áprilistól júliusig, valamint szeptemberben és októberben 18:00-ig, augusztusban 19:00-ig. A felnőttjegy 18,50 € volt az állatkert oldalán 2026 decemberében. A madárbemutató 12:00-kor, 14:00-kor és 16:00-kor van (áprilistól szeptemberig 12:00-kor, 14:30-kor és 17:00-kor). Az állatos élményeket a kifutóknál kell fizetni, csak készpénzzel; a makik etetése 2025 tavaszán fejenként 5 € volt. Paphosból reggel transzferbusz indul, nyáron naponta, télen hetente háromszor, és 14:30-kor megy vissza.",
+      photos: "Egy család makikat etet, és az állatkert saját bejegyzései 2026 decemberéből.",
+      posts: { "DIT-U1izHbD": "Makietetés, @mirakhleif", "Dg4DeLgFkSa": "Benjamin, a maki és a zöldségei, @pafos.zoo", "Dg9HwlVGQkC": "Shova, az elefánt és a jutalomfalatos labda, @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Kék-lagúna, Akamas",
       kicker: "Türkizkék öböl Latchi kikötőjétől nyugatra",

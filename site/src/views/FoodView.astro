@@ -103,7 +103,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
 <Base lang={lang} title={title} description={desc} path={urlFood(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {listPage && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} lead={head} crumbs={crumbs} img={town ? townPic(town.slug).img : sectionPic.food} pos={town ? townPic(town.slug).pos : "50% 50%"} alt={town ? "" : pt(lang).alt["food-meze"]} jump={STATS_ON && !town ? { href: urlFood(lang, STATS_PATH), label: FS[lang]!.h1 } : undefined} />}
   {stats && <SectionTop slot="top" lang={lang} tone="mustard" title={h1} kicker={stats.eyebrow(sv!)} lead={lead} crumbs={crumbs} img={sectionPic.food} pos="50% 50%" alt={pt(lang).alt["food-meze"]} />}
-  {r && x && town && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `food/${r.town}/${r.slug}`)} tone="mustard" title={h1} kicker={x.kicker} mark={r.pick ? f.pick.label : undefined} design={r.design && f.design.label} lead={lead} crumbs={crumbs} cover={cover(r)} alt={r.name} art={art.get(r)!.art} arttone={art.get(r)!.tone}>
+  {r && x && town && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `food/${r.town}/${r.slug}`)} tone="mustard" title={h1} kicker={x.kicker} mark={r.pick ? f.pick.label : undefined} design={r.design && f.design.label} dessert={r.dessert && f.dessert.label} lead={lead} crumbs={crumbs} cover={cover(r)} alt={r.name} art={art.get(r)!.art} arttone={art.get(r)!.tone}>
     <PlaceActs map={mapsUrl(r, town)} mapLabel={u.map} site={r.site} fb={r.fb} lang={lang} photos={r.posts.length ? u.load : undefined} />
   </SectionTop>}
   {r && !cover(r) && <Arts only={[art.get(r)!.art]} />}
@@ -155,7 +155,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
     </section>
   </> : <>
     <div class="listing">
-    <AreaNav lang={lang} label={ix.townsH} kinds={{ label: f.kindsH, n: ofKind, items: [{ v: "pick", label: f.pick.label, star: true }, { v: "design", label: f.design.label, lamp: true }, ...KINDS.map((k) => ({ v: k, label: f.kinds[k] }))] }} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
+    <AreaNav lang={lang} label={ix.townsH} kinds={{ label: f.kindsH, n: ofKind, items: [{ v: "pick", label: f.pick.label, star: true }, { v: "design", label: f.design.label, lamp: true }, { v: "dessert", label: f.dessert.label, cake: true }, ...KINDS.map((k) => ({ v: k, label: f.kinds[k] }))] }} all={urlFood(lang)} total={RESTAURANTS.length} current={town?.slug}
       items={TOWNS.map((q) => ({ slug: q.slug, name: areaLabel(q, lang), href: urlTown(lang, q.slug), n: inTown(q.slug).length }))} />
     <Arts only={(town ? list : every).filter((q) => !cover(q)).map((q) => art.get(q)!.art)} />
     {(town ? [town] : TOWNS).map((g, gi) => (
@@ -163,8 +163,8 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={tt(g, lang).h1} n={inTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inTown(g.slug).map((q) => (
-            <li class="card pad linkcard mini" data-kinds={[...(q.pick ? ["pick"] : []), ...(q.design ? ["design"] : []), ...q.food].join(" ")}>
-              <MiniCard lang={lang} gem={gemOf(lang, `food/${q.town}/${q.slug}`)} name={nameIn(q, g)} href={urlR(lang, q)} kicker={rt(q, lang).kicker} desc={rt(q, lang).desc} img={cover(q)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} design={q.design && f.design.label} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load}
+            <li class="card pad linkcard mini" data-kinds={[...(q.pick ? ["pick"] : []), ...(q.design ? ["design"] : []), ...(q.dessert ? ["dessert"] : []), ...q.food].join(" ")}>
+              <MiniCard lang={lang} gem={gemOf(lang, `food/${q.town}/${q.slug}`)} name={nameIn(q, g)} href={urlR(lang, q)} kicker={rt(q, lang).kicker} desc={rt(q, lang).desc} img={cover(q)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} design={q.design && f.design.label} dessert={q.dessert && f.dessert.label} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load}
                 facts={factsOf([u.cuisine, q.food.map((k) => f.kinds[k])], [CW[lang].order, lineOf("restaurants", q.slug, lang)])}
                 shields={[q.season !== "unknown" && (q.season === "all-year" ? u.allYear : u.seasonal), q.since && `${u.since} ${q.since}`]} />
               <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} lang={lang} name={nameIn(q, g)} photosLabel={u.load} />
@@ -187,6 +187,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
       {ix.how.map((p) => <p>{p}</p>)}
       <p>{f.pick.how}</p>
       <p>{f.design.how}</p>
+      <p>{f.dessert.how}</p>
     </section>
   </>}
 

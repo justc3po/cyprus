@@ -15,8 +15,8 @@ interface Props {
   allWord?: Partial<Record<Lang, string>>;
   /** A link at the end of the row to something below the list (the comparison table) or beside it (the rules). */
   jump?: { href: string; label: string };
-  /** The second row; `n` is how many such places an area has. A starred button is the editors' choice, a lamp the designer interiors. */
-  kinds?: { label: string; items: { v: string; label: string; star?: true; lamp?: true }[]; n: (slug: string, v: string) => number };
+  /** The second row; `n` is how many such places an area has. A starred button is the editors' choice, a lamp the designer interiors, a cake the dessert places, a turtle the beaches with sea turtles. */
+  kinds?: { label: string; items: { v: string; label: string; star?: true; lamp?: true; cake?: true; turtle?: true }[]; n: (slug: string, v: string) => number };
 }
 const { lang, label, all, total, current, items, allWord, jump, kinds } = Astro.props;
 const ix = PL[lang].index;
@@ -25,6 +25,8 @@ const table = kinds && Object.fromEntries(items.map((a) => [a.slug, { "": a.n, .
 const here = (v: string) => (current ? kinds!.n(current, v) : items.reduce((a, q) => a + kinds!.n(q.slug, v), 0));
 const star = '<path d="m12 2.6 2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9Z" fill="currentColor" />';
 const lamp = '<path d="M11 2h2v5.1a8 8 0 0 1 7.4 7.4l.1 1.5H3.5l.1-1.5A8 8 0 0 1 11 7.1ZM9 18h6a3 3 0 0 1-6 0Z" fill="currentColor" />';
+const cake = '<path d="M12 2c.8 0 1.5.7 1.5 1.5S12 6 12 6s-1.5-1.7-1.5-2.5S11.2 2 12 2Zm-1 5h2v2h5a2 2 0 0 1 2 2v2.2c-1 .6-1.8.6-2.7 0-1.4-.9-3-.9-4.3 0s-2.9.9-4.3 0c-1.4-.9-2.9-.9-4.3 0-.5.3-1 .4-1.4.4V11a2 2 0 0 1 2-2h5Zm-7 8.4c.8 0 1.5-.2 2.3-.7.7-.5 1.6-.5 2.3 0 2 1.2 4.3 1.2 6.4 0 .7-.5 1.6-.5 2.3 0 .8.5 1.6.7 2.7.6V22H4Z" fill="currentColor" />';
+const turtle = '<path d="M12 3a2 2 0 0 1 2 2v1.3a6 6 0 0 1 0 11.4V19a2 2 0 0 1-4 0v-1.3a6 6 0 0 1 0-11.4V5a2 2 0 0 1 2-2ZM5.5 7.5 8 9l-1 1.6-2.8-1.2a1.2 1.2 0 0 1 1.3-1.9Zm13 0a1.2 1.2 0 0 1 1.3 1.9L17 10.6 16 9Zm-13 9a1.2 1.2 0 0 1-1.3-1.9L7 13.4 8 15Zm13 0L16 15l1-1.6 2.8 1.2a1.2 1.2 0 0 1-1.3 1.9Z" fill="currentColor" />';
 ---
 <nav class:list={["areanav card pad", { two: kinds }]} aria-label={ix.filterH} data-live={current ? undefined : ""} data-n={table && JSON.stringify(table)}>
   <div class="arow">
@@ -36,7 +38,7 @@ const lamp = '<path d="M11 2h2v5.1a8 8 0 0 1 7.4 7.4l.1 1.5H3.5l.1-1.5A8 8 0 0 1
   {kinds && <div class="arow" data-kindrow>
     <span class="flabel">{kinds.label}</span>
     <button type="button" class="fchip" data-kind="" aria-pressed="true">{ix.all} <small>{fmt(current ? items.find((a) => a.slug === current)!.n : total, lang)}</small></button>
-    {kinds.items.map((k) => <button type="button" class:list={["fchip", { fstar: k.star || k.lamp }]} data-kind={k.v} aria-pressed="false">{(k.star || k.lamp) && <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" set:html={k.star ? star : lamp} />}{k.label} <small>{fmt(here(k.v), lang)}</small></button>)}
+    {kinds.items.map((k) => <button type="button" class:list={["fchip", { fstar: k.star || k.lamp || k.cake || k.turtle }]} data-kind={k.v} aria-pressed="false">{(k.star || k.lamp || k.cake || k.turtle) && <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" set:html={k.star ? star : k.lamp ? lamp : k.cake ? cake : turtle} />}{k.label} <small>{fmt(here(k.v), lang)}</small></button>)}
   </div>}
 </nav>
 {kinds && <noscript><style>[data-kindrow] { display: none !important }</style></noscript>}

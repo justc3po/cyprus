@@ -31,6 +31,8 @@ export interface Beach {
   lifeguard: "summer" | "none" | "unknown";
   facilities: Facility[];
   goodFor: GoodFor[];
+  /** the "Sea turtles" mark: by a source, turtles nest here every year or are often seen in the water (the beaches of guides/sea-turtles.json) */
+  turtles?: true;
   /** the beach's own Instagram account, which is rare; "" otherwise */
   ig: string;
   posts: IgPost[];

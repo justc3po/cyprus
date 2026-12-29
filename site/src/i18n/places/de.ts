@@ -148,6 +148,15 @@ export const placesDe = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Pafos Zoo",
+      kicker: "Giraffen, Elefanten und Kattas oberhalb der Coral Bay",
+      desc: "Ein privater Zoo in Agios Georgios bei Peyia, im September 2003 von Christos Christoforou eröffnet, der mit seiner eigenen Vogelsammlung begann. Auf rund 10 Hektar Park leben Giraffen, Asiatische Elefanten, weiße Löwen und Tiger, Kängurus, Erdmännchen, Krokodile, Mufflons, Papageien und Giftschlangen.",
+      find: ["Ins Gehege der Kattas gehen und sie aus der Hand füttern", "Giraffen von einer Plattform füttern und den Elefanten begegnen", "Eine Vogelvorführung mit Aras und Eulen dreimal am Tag", "Kleine Museen für Naturkunde, Volkskunst und Trachten, ein Restaurant und ein Spielplatz"],
+      tip: "Täglich ab 9:00 geöffnet: bis 17:00 von November bis März, bis 18:00 von April bis Juli sowie im September und Oktober, bis 19:00 im August. Ein Erwachsenenticket kostete im Dezember 2026 auf der Website des Zoos 18,50 €. Die Vogelvorführung ist um 12:00, 14:00 und 16:00 (April bis September um 12:00, 14:30 und 17:00). Tierbegegnungen zahlt man an den Gehegen, nur bar; das Füttern der Kattas kostete im Frühjahr 2025 5 € pro Person. Ein Transferbus fährt morgens ab Paphos, im Sommer täglich, im Winter dreimal pro Woche, und um 14:30 zurück.",
+      photos: "Eine Familie füttert die Kattas, dazu Beiträge des Zoos selbst vom Dezember 2026.",
+      posts: { "DIT-U1izHbD": "Kattas füttern, von @mirakhleif", "Dg4DeLgFkSa": "Katta Benjamin und sein Gemüse, von @pafos.zoo", "Dg9HwlVGQkC": "Elefantenkuh Shova und ihr Futterball, von @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Blaue Lagune, Akamas",
       kicker: "Türkisfarbene Bucht westlich von Latchi",

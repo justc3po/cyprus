@@ -28,6 +28,10 @@ export const foodFr = {
     how: "La mention « Intérieur design » revient aux restaurants dont la salle est l'œuvre d'un architecte ou d'un designer dont on connaît le nom, et a été distinguée par des gens du métier. Elle ne dit rien de la cuisine.",
     by: "Architecture d'intérieur",
   },
+  dessert: {
+    label: "Meilleurs desserts",
+    how: "La mention « Meilleurs desserts » revient aux adresses que les blogueurs culinaires de Chypre distinguent dans leurs sélections pour leurs desserts. C'est notre choix, pas une note, et nous ne les avons pas goûtés nous-mêmes.",
+  },
   kindsH: "Cuisine",
   kinds: { cypriot: "Chypriote traditionnelle", fish: "Poisson et fruits de mer", breakfast: "Petit-déjeuner et brunch", modern: "Cuisine moderne", meat: "Viandes et grillades", italian: "Italienne", asian: "Asiatique", world: "Cuisines du monde", bar: "Bars" },
   ui: {

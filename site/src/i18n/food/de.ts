@@ -28,6 +28,10 @@ export const foodDe = {
     how: "Das Zeichen „Designer-Interieur“ bekommen Restaurants, deren Raum von namentlich genannten Architekten oder Designern gestaltet und von Fachleuten ausgewählt wurde. Über das Essen sagt es nichts.",
     by: "Innengestaltung",
   },
+  dessert: {
+    label: "Beste Desserts",
+    how: "Das Zeichen „Beste Desserts“ bekommen Lokale, die Foodblogger auf Zypern in ihren Listen wegen ihrer Desserts hervorheben. Es ist unsere Auswahl, keine Bewertung, und wir haben sie nicht selbst probiert.",
+  },
   kindsH: "Küche",
   kinds: { cypriot: "Traditionell zyprisch", fish: "Fisch und Meeresfrüchte", breakfast: "Frühstück und Brunch", modern: "Moderne Küche", meat: "Fleisch und Grill", italian: "Italienisch", asian: "Asiatisch", world: "Küchen der Welt", bar: "Bars" },
   ui: {

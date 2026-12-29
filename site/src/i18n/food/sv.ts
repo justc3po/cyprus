@@ -28,6 +28,10 @@ export const foodSv = {
     how: "Märket ”Designad inredning” går till restauranger där en namngiven arkitekt eller formgivare har gjort lokalen och där folk i branschen har lyft fram den. Det säger ingenting om maten.",
     by: "Inredning",
   },
+  dessert: {
+    label: "Bästa desserterna",
+    how: "Märket ”Bästa desserterna” går till ställen som matbloggare på Cypern lyfter fram för sina desserter i sina listor. Det är vårt urval, inte ett betyg, och vi har inte smakat dem själva.",
+  },
   kindsH: "Kök",
   kinds: { cypriot: "Traditionellt cypriotiskt", fish: "Fisk och skaldjur", breakfast: "Frukost och brunch", modern: "Modernt kök", meat: "Kött och grill", italian: "Italienskt", asian: "Asiatiskt", world: "Världens kök", bar: "Barer" },
   ui: {

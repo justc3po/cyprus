@@ -89,6 +89,7 @@ export const beachesSv = {
       families: "Familjer", swimming: "Simning", snorkelling: "Snorkling", quiet: "Lugnt", lively: "Strandbarer och musik",
       sunset: "Solnedgång", wild: "Orört, ingen service",
     } as Record<S, S>,
+    turtles: { label: "Havssköldpaddor", how: "Märket ”Havssköldpaddor” går till stränder där sköldpaddor enligt fiskerimyndigheten och pressen lägger ägg varje år eller ofta syns i vattnet. Håll avstånd: det är förbjudet enligt lag att röra eller mata dem." },
     weatherLink: (n: S) => `Vädret i ${n} månad för månad`,
     seaLink: "Vattentemperatur månad för månad",
     rentLink: (n: S) => `Hyrbil i ${n}`,

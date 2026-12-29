@@ -166,6 +166,15 @@ export const placesEn = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Pafos Zoo",
+      kicker: "Giraffes, elephants and lemurs above Coral Bay",
+      desc: "A private zoo in Agios Georgios, Peyia, opened in September 2003 by Christos Christoforou, who began with his own collection of birds. It covers about 10 hectares of park with giraffes, Asian elephants, white lions and tigers, kangaroos, meerkats, crocodiles, mouflon, parrots and venomous snakes.",
+      find: ["Walking in among the ring-tailed lemurs and feeding them by hand", "Giraffe feeding from a platform and a meeting with the elephants", "A bird display with macaws and owls three times a day", "Small museums of natural history, folk art and costume, a restaurant and a playground"],
+      tip: "Open every day from 9:00: until 17:00 from November to March, 18:00 from April to July and in September and October, 19:00 in August. An adult ticket was €18.50 on the zoo's own site in December 2026. The bird display is at 12:00, 14:00 and 16:00 (in April to September 12:00, 14:30 and 17:00). Animal encounters are paid for at the enclosures, in cash only; feeding the lemurs cost €5 a person in spring 2025. A transfer bus runs from Paphos in the morning, daily in summer and three times a week in winter, and goes back at 14:30.",
+      photos: "A family feeding the lemurs, and the zoo's own posts from December 2026.",
+      posts: { "DIT-U1izHbD": "Feeding the lemurs, by @mirakhleif", "Dg4DeLgFkSa": "Benjamin the lemur and his vegetables, by @pafos.zoo", "Dg9HwlVGQkC": "Shova the elephant and her treat ball, by @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Blue Lagoon, Akamas",
       kicker: "Turquoise bay west of Latchi",

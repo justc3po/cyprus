@@ -145,6 +145,15 @@ export const placesFr = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Zoo de Paphos",
+      kicker: "Girafes, éléphants et makis au-dessus de Coral Bay",
+      desc: "Un zoo privé à Agios Georgios, près de Peyia, ouvert en septembre 2003 par Christos Christoforou, qui avait commencé par sa propre collection d'oiseaux. Environ 10 hectares de parc avec girafes, éléphants d'Asie, lions et tigres blancs, kangourous, suricates, crocodiles, mouflons, perroquets et serpents venimeux.",
+      find: ["Entrer dans l'enclos des makis cattas et les nourrir à la main", "Nourrir les girafes depuis une plateforme et rencontrer les éléphants", "Un spectacle d'oiseaux avec aras et chouettes trois fois par jour", "De petits musées d'histoire naturelle, d'art populaire et de costumes, un restaurant et une aire de jeux"],
+      tip: "Ouvert tous les jours dès 9 h : jusqu'à 17 h de novembre à mars, 18 h d'avril à juillet et en septembre-octobre, 19 h en août. Le billet adulte coûtait 18,50 € sur le site du zoo en décembre 2026. Le spectacle d'oiseaux a lieu à 12 h, 14 h et 16 h (d'avril à septembre à 12 h, 14 h 30 et 17 h). Les rencontres avec les animaux se paient aux enclos, en espèces uniquement ; nourrir les makis coûtait 5 € par personne au printemps 2025. Une navette part de Paphos le matin, tous les jours en été et trois fois par semaine en hiver, et repart à 14 h 30.",
+      photos: "Une famille nourrit les makis, et des publications du zoo lui-même de décembre 2026.",
+      posts: { "DIT-U1izHbD": "Nourrir les makis, par @mirakhleif", "Dg4DeLgFkSa": "Benjamin le maki et ses légumes, par @pafos.zoo", "Dg9HwlVGQkC": "L'éléphante Shova et sa balle à friandises, par @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Lagon bleu, Akamas",
       kicker: "Baie turquoise à l'ouest de Latchi",

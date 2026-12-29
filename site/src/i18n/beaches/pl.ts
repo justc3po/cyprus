@@ -94,6 +94,7 @@ export const beachesPl = {
       families: "Dla rodzin", swimming: "Do pływania", snorkelling: "Snorkeling", quiet: "Spokojna", lively: "Bary i muzyka",
       sunset: "Zachód słońca", wild: "Dzika, bez udogodnień",
     } as Record<S, S>,
+    turtles: { label: "Żółwie morskie", how: "Oznaczenie „Żółwie morskie” dostają plaże, na których według Departamentu Rybołówstwa i prasy żółwie co roku składają jaja albo często widać je w wodzie. Zachowaj dystans: dotykanie i karmienie ich jest zabronione przez prawo." },
     weatherLink: (n: S) => `Pogoda ${n} miesiąc po miesiącu`,
     seaLink: "Temperatura morza miesiąc po miesiącu",
     rentLink: (n: S) => `Wynajem samochodów ${n}`,

@@ -128,6 +128,18 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
+    id: "pafos-zoo", region: "paphos", types: ["activity"], lat: 34.89382, lng: 32.34249, fee: 18.5, gmaps: "2475566146572303016", site: "https://www.pafoszoo.com/",
+    posts: [ig("DIT-U1izHbD", "mirakhleif", "2025-04-11", true), ig("Dg4DeLgFkSa", "pafos.zoo", "2026-12-13", false), ig("Dg9HwlVGQkC", "pafos.zoo", "2026-12-15", true)],
+    sources: [
+      { name: "Pafos Zoo: about the zoo", url: "https://www.pafoszoo.com/about-pafos-zoo" },
+      { name: "Pafos Zoo: opening hours and transfer bus", url: "https://www.pafoszoo.com/times" },
+      { name: "Pafos Zoo: bird display times", url: "https://www.pafoszoo.com/show-times-pafos-zoo" },
+      { name: "Pafos Zoo: animal interactions", url: "https://www.pafoszoo.com/animal-interactions" },
+      { name: "Pafos Zoo: facilities", url: "https://www.pafoszoo.com/facilities" },
+      { name: "Google Maps: Pafos Zoo, ticket price from the official site (December 2026)", url: "https://www.google.com/maps?cid=2475566146572303016" },
+    ],
+  },
+  {
     id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free", link: { kind: "beach", path: "latchi/blue-lagoon-akamas" },
     posts: [ig("DZhR3EHthpM", "cypruslikealocal", "2026-06-13", true), ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
     sources: [

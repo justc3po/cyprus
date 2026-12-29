@@ -89,6 +89,7 @@ export const beachesHu = {
       families: "Családoknak", swimming: "Úszás", snorkelling: "Sznorkelezés", quiet: "Nyugalom", lively: "Strandbárok és zene",
       sunset: "Naplemente", wild: "Vad, szolgáltatások nélkül",
     } as Record<S, S>,
+    turtles: { label: "Tengeri teknősök", how: "A „Tengeri teknősök” jelölést olyan strandok kapják, ahol a Halászati Hivatal és a sajtó szerint a teknősök minden évben fészkelnek, vagy gyakran látni őket a vízben. Tartsunk távolságot: megérinteni és etetni őket törvény tiltja." },
     weatherLink: (n: S) => `${n} időjárása havonta`,
     seaLink: "Vízhőmérséklet havonta",
     rentLink: (n: S) => `Autóbérlés ${n} városában`,

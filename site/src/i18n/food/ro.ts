@@ -28,6 +28,10 @@ export const foodRo = {
     how: "Marcajul „Interior de designer” îl primesc restaurantele a căror sală a fost făcută de un arhitect sau designer al cărui nume îl știm și a fost remarcată de oameni din domeniu. Nu spune nimic despre mâncare.",
     by: "Design interior",
   },
+  dessert: {
+    label: "Cele mai bune deserturi",
+    how: "Marcajul „Cele mai bune deserturi” îl primesc localurile pe care bloggerii culinari din Cipru le remarcă în listele lor pentru deserturi. E selecția noastră, nu o notă, și nu le-am gustat noi înșine.",
+  },
   kindsH: "Bucătărie",
   kinds: { cypriot: "Cipriotă tradițională", fish: "Pește și fructe de mare", breakfast: "Mic dejun și brunch", modern: "Bucătărie modernă", meat: "Carne și grătar", italian: "Italiană", asian: "Asiatică", world: "Bucătăriile lumii", bar: "Baruri" },
   ui: {

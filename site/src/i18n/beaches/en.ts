@@ -110,6 +110,8 @@ export const beachesEn = {
       families: "Families", swimming: "Swimming", snorkelling: "Snorkelling", quiet: "Quiet", lively: "Beach bars and music",
       sunset: "Sunset", wild: "Wild, no facilities",
     } as Record<S, S>,
+    /** the mark of the beaches where sea turtles nest or are often seen in the water (`turtles` in the data) */
+    turtles: { label: "Sea turtles", how: "The mark “Sea turtles” goes to beaches where, by the Fisheries Department and the press, turtles nest every year or are often seen in the water. Keep your distance: touching or feeding them is against the law." },
     weatherLink: (n: S) => `Weather in ${n} by month`,
     seaLink: "Sea temperature by month",
     rentLink: (n: S) => `Car rental in ${n}`,

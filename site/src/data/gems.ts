@@ -10,4 +10,5 @@ export const GEMS = new Set<string>([
   "places/minthis", // the herb-garden spa above Paphos, same post (28 Dec 2026)
   "places/kykkos-monastery", // Throni, the shrine on the peak above Kykkos, the cover of a post the editors were sent (29 Dec 2026)
   "places/troodos-observatory", // the public observatory at Agridia, from the same message (29 Dec 2026)
+  "wineries/marathasa-wines", // a winery high in the Marathasa valley, named in a message the editors were sent (29 Dec 2026)
 ]);

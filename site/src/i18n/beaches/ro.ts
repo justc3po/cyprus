@@ -93,6 +93,7 @@ export const beachesRo = {
       families: "Familii", swimming: "Înot", snorkelling: "Snorkeling", quiet: "Liniște", lively: "Baruri și muzică",
       sunset: "Apus", wild: "Sălbatică, fără dotări",
     } as Record<S, S>,
+    turtles: { label: "Broaște țestoase marine", how: "Marcajul „Broaște țestoase marine” îl primesc plajele unde, după Departamentul de Pescuit și presă, țestoasele cuibăresc în fiecare an sau sunt văzute des în apă. Păstrați distanța: atingerea și hrănirea lor sunt interzise de lege." },
     weatherLink: (n: S) => `Vremea în ${n} pe luni`,
     seaLink: "Temperatura mării pe luni",
     rentLink: (n: S) => `Închirieri auto în ${n}`,

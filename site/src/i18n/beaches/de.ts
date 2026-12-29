@@ -90,6 +90,7 @@ export const beachesDe = {
       families: "Familien", swimming: "Schwimmen", snorkelling: "Schnorcheln", quiet: "Ruhe", lively: "Strandbars und Musik",
       sunset: "Sonnenuntergang", wild: "Wild, ohne Einrichtungen",
     } as Record<S, S>,
+    turtles: { label: "Meeresschildkröten", how: "Das Zeichen „Meeresschildkröten“ bekommen Strände, an denen laut Fischereibehörde und Presse jedes Jahr Schildkröten nisten oder oft im Wasser zu sehen sind. Halten Sie Abstand: Anfassen und Füttern ist gesetzlich verboten." },
     weatherLink: (n: S) => `Wetter in ${n} nach Monaten`,
     seaLink: "Wassertemperatur nach Monaten",
     rentLink: (n: S) => `Mietwagen in ${n}`,

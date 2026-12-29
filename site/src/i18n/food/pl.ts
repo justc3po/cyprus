@@ -28,6 +28,10 @@ export const foodPl = {
     how: "Oznaczenie „Designerskie wnętrze” dostają restauracje, których salę zaprojektował wymieniony z nazwiska architekt lub projektant i które wyróżnili ludzie z branży. Nie mówi ono nic o jedzeniu.",
     by: "Projekt wnętrza",
   },
+  dessert: {
+    label: "Najlepsze desery",
+    how: "Oznaczenie „Najlepsze desery” dostają miejsca, które blogerzy kulinarni na Cyprze wyróżniają w swoich zestawieniach właśnie za desery. To nasz wybór, a nie ocena, i sami ich nie próbowaliśmy.",
+  },
   kindsH: "Kuchnia",
   kinds: { cypriot: "Tradycyjna cypryjska", fish: "Ryby i owoce morza", breakfast: "Śniadania i brunche", modern: "Nowoczesna", meat: "Mięso i grill", italian: "Włoska", asian: "Azjatycka", world: "Kuchnie świata", bar: "Bary" },
   ui: {

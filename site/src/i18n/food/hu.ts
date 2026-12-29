@@ -28,6 +28,10 @@ export const foodHu = {
     how: "„Tervezői enteriőr” jelölést olyan éttermek kapnak, amelyek termét név szerint megnevezett építész vagy tervező alkotta, és amelyeket szakmabeliek emeltek ki. Az ételekről nem mond semmit.",
     by: "Belsőépítészet",
   },
+  dessert: {
+    label: "Legjobb desszertek",
+    how: "A „Legjobb desszertek” jelölést olyan helyek kapják, amelyeket a ciprusi gasztrobloggerek a listáikban a desszertjeik miatt emelnek ki. Ez a mi válogatásunk, nem pontszám, és mi magunk nem kóstoltuk őket.",
+  },
   kindsH: "Konyha",
   kinds: { cypriot: "Hagyományos ciprusi", fish: "Hal és tenger gyümölcsei", breakfast: "Reggeli és brunch", modern: "Modern konyha", meat: "Hús és grill", italian: "Olasz", asian: "Ázsiai", world: "A világ konyhái", bar: "Bárok" },
   ui: {

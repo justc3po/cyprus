@@ -147,6 +147,15 @@ export const placesSv = {
       photos: "",
       posts: {},
     },
+    "pafos-zoo": {
+      name: "Pafos Zoo",
+      kicker: "Giraffer, elefanter och lemurer ovanför Coral Bay",
+      desc: "En privat djurpark i Agios Georgios vid Peyia, öppnad i september 2003 av Christos Christoforou, som började med sin egen fågelsamling. Den rymmer omkring 10 hektar park med giraffer, asiatiska elefanter, vita lejon och tigrar, kängurur, surikater, krokodiler, mufflonfår, papegojor och giftormar.",
+      find: ["Gå in bland ringsvanslemurerna och mata dem ur handen", "Giraffmatning från en plattform och ett möte med elefanterna", "En fågelvisning med aror och ugglor tre gånger om dagen", "Små museer om naturhistoria, folkkonst och dräkter, en restaurang och en lekplats"],
+      tip: "Öppet varje dag från 9:00: till 17:00 november–mars, till 18:00 april–juli samt september och oktober, till 19:00 i augusti. En vuxenbiljett kostade 18,50 € på djurparkens webbplats i december 2026. Fågelvisningen är kl. 12:00, 14:00 och 16:00 (april–september 12:00, 14:30 och 17:00). Djurmöten betalas vid hägnen, bara kontant; att mata lemurerna kostade 5 € per person våren 2025. En transferbuss går från Paphos på morgonen, dagligen på sommaren och tre gånger i veckan på vintern, och kör tillbaka kl. 14:30.",
+      photos: "En familj matar lemurerna, och djurparkens egna inlägg från december 2026.",
+      posts: { "DIT-U1izHbD": "Lemurmatning, av @mirakhleif", "Dg4DeLgFkSa": "Lemuren Benjamin och hans grönsaker, av @pafos.zoo", "Dg9HwlVGQkC": "Elefanten Shova och hennes godisboll, av @pafos.zoo" },
+    },
     "blue-lagoon-akamas": {
       name: "Blå lagunen, Akamas",
       kicker: "Turkos vik väster om Latchi",
