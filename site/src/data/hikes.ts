@@ -149,11 +149,12 @@ export const HIKES: Hike[] = [
     // gov.cy 3 km, 1 h, difficulty 1/4; visitcyprus 1.5 h, 1–2/3; the 2026 map 1.5 h, 2/3. Altitude from visitcyprus.
     id: "kampos-tou-livadiou", forestryNo: 24, region: "troodos", km: 3, minutes: [60, 60], difficulty: "easy", loop: true,
     start: { lat: 34.93624, lng: 32.88913 }, alt: [1680, 1700], water: false, popular: false, status: WINTER_2026,
-    sources: [GOV_IN, vc("Kampos tou Livadiou", "kampos-tou-livadiou-circular-lemesos-limassol-lefkosia-nicosia-district-troodos-forest-nature-trail"), BROCHURE, CLOSED_TROODOS],
+    sources: [GOV_IN, vc("Kampos tou Livadiou", "kampos-tou-livadiou-circular-lemesos-limassol-lefkosia-nicosia-district-troodos-forest-nature-trail"), MAP_2026, BROCHURE, CLOSED_TROODOS],
     posts: [ig("DgcaWSQoh5m", "cypruslikealocal", "2026-12-02", true), ig("DgGFnVrkYe_", "scherbakovakaterina", "2026-11-23", false)],
   },
   {
-    // 8 km, 3 h to the Platania – Agios Nikolaos dirt road, difficulty 3/4. Altitude from visitcyprus (map: 1115–1495 m).
+    // 8 km, 3 h to the Platania – Agios Nikolaos dirt road, difficulty 3/4. Altitude from visitcyprus. The "1115–1495 m"
+    // read from the 2026 map text cannot be right for a trail that starts at about 1,700 m, so it is not used.
     id: "mnimata-piskopon", forestryNo: 26, region: "troodos", km: 8, minutes: [180, 180], difficulty: "hard", loop: false,
     start: { lat: 34.9386, lng: 32.89034 }, alt: [828, 1723], water: false, popular: false, status: WINTER_2026,
     sources: [GOV_IN, vc("Mnimata Piskopon", "mnimata-piskopon-linear-lefkosia-nicosia-district-troodos-forest-nature-trail"), MAP_2026, CLOSED_TROODOS],
@@ -217,8 +218,10 @@ export const HIKES: Hike[] = [
   },
   {
     // gov.cy 3.8 km, 1.5 h, difficulty 2/4 (visitcyprus 1–1.5 h). Start: the GIS trailhead (visitcyprus gives 35.00932, 33.03642).
+    // No drinking water on the loop itself; the dam's picnic site below, linked by a 200 m path, has water fountains
+    // (Forestry picnic-site data: potable water; Visit Cyprus accessibility survey).
     id: "xyliatos-dam", forestryNo: 39, region: "troodos", km: 3.8, minutes: [90, 90], difficulty: "moderate", loop: true,
-    start: { lat: 35.00871, lng: 33.03809 }, alt: [543, 601], popular: false, status: OPEN,
+    start: { lat: 35.00871, lng: 33.03809 }, alt: [543, 601], water: false, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Xyliatos", "xyliatos-circular-lefkosia-nicosia-district-adelfoi-forest-nature-trail"), MAP_2026],
     posts: [ig("DWv7BsaDYWr", "natasha.makar0va", "2026-04-05", true), ig("DfUqkO8gw1Y", "xufoxy", "2026-11-04", true)],
   },
@@ -244,24 +247,29 @@ export const HIKES: Hike[] = [
   },
   {
     // gov.cy detail 1.1 km, 0.5–1 h, difficulty 2/4; visitcyprus 1.2 km, 45 min, 1–2/3; the gov.cy table says 4 km
-    // (GIS line 4 km, up the valley past the gorge). Closed by the Department of Forests on 2025-12-06 (rockfall, high
-    // water); visitcyprus still says "Temporarily closed".
+    // (GIS line 4 km, up the valley past the gorge). Closed by the Department of Forests from 2025-12-06 (gov.cy notice of
+    // 5 Dec 2025: weather, more water flow, slippery ground and the risk of falling rocks); its notice of 6 May 2026
+    // (…farangi-tou-avaka-3/) says it stays closed; visitcyprus still says "Temporarily closed". Altitude from the
+    // brochure (45–25 m; it also lists a drinking-water fountain at the car park, not confirmed since the closure, so no
+    // water flag); visitcyprus gives 47 and 45 m.
     id: "avakas-gorge", forestryNo: 5, region: "latchi", km: 1.1, minutes: [30, 60], difficulty: "moderate", loop: false,
-    start: { lat: 34.9205, lng: 32.3377 }, popular: true,
-    status: { kind: "closed", since: "2025-12-06", source: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/" },
+    start: { lat: 34.9205, lng: 32.3377 }, alt: [25, 45], popular: true,
+    status: { kind: "closed", since: "2025-12-06", source: "https://www.gov.cy/georgia-agrotiki-anaptyxi-perivallon/kleisto-to-monopati-farangi-tou-avaka-2/" },
     sources: [GOV_IN, vc("Avakas Gorge", "avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail"), BROCHURE, { name: "Cyprus Mail — Avakas gorge trail closed due to bad weather (2026-03-30)", url: "https://cyprus-mail.com/2026/03/30/avakas-gorge-trail-closed-due-to-bad-weather-conditions" }],
     posts: [ig("DNGEdEZo6PB", "mickavass", "2025-08-08", true), ig("DcX0KRIob1t", "adventure_with_liv", "2026-08-22", true)],
   },
   {
-    // Long route: gov.cy table 7.5 km, 2 h (gov.cy detail), difficulty 2/4; the brochure says 7.5 km and 3 h, visitcyprus
-    // and the map 6 km and 2 h. Short route 2.5 km, 1 h. Drinking water at the picnic site (brochure). E4.
+    // Long route: gov.cy table 7.5 km; the gov.cy detail writes "5km.(7,5)" and 2 h; difficulty 2/4; the brochure says
+    // 7.5 km and 3 h, visitcyprus and the map 6 km and 2 h. Short route 2.5 km, 1 h. Drinking (spring) water at the picnic
+    // site per the brochure and visitcyprus; the Forestry picnic-site data marks it without potable water. E4.
     id: "smigies", forestryNo: 3, region: "latchi", km: 7.5, minutes: [120, 120], difficulty: "moderate", loop: true,
     start: { lat: 35.024, lng: 32.33318 }, alt: [273, 388], water: true, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Smigies", "smigies-circular-pafos-paphos-district-akamas-forest-nature-trail", ""), MAP_2026, BROCHURE],
     posts: [ig("DaTBuGTMKEP", "gonewithpaws", "2026-07-02", true)],
   },
   {
-    // gov.cy 3 km, 1.5 h, difficulty 2/4 (visitcyprus and map 2 h). Drinking water at the Smigies picnic site (brochure).
+    // gov.cy 3 km, 1.5 h, difficulty 2/4 (visitcyprus and map 2 h). Drinking water at the Smigies picnic site (brochure,
+    // visitcyprus); the Forestry picnic-site data marks it without potable water.
     id: "pissouromoutti", forestryNo: 4, region: "latchi", km: 3, minutes: [90, 90], difficulty: "moderate", loop: true,
     start: { lat: 35.02341, lng: 32.3334 }, alt: [285, 400], water: true, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Pissouromoutti", "pissouromoutti-circular-pafos-paphos-district-akamas-forest-nature-trail"), MAP_2026, BROCHURE],
@@ -278,9 +286,10 @@ export const HIKES: Hike[] = [
     posts: [ig("DXEQRACCPma", "cyprus_nature_nikolas_pachipis", "2026-04-13", true), ig("DafwFO8DIFZ", "longimarus", "2026-07-07", false)],
   },
   {
-    // Community trail (Pano Panagia). gov.cy 9.8 km, 3 h, difficulty 3/3 (GIS line 11.3 km).
+    // Community trail (Pano Panagia). gov.cy 9.8 km, 3 h, difficulty 3/3 (GIS line 11.3 km). Altitude about 800–1,100 m
+    // from the Cyprus Tourism itineraries (PDF).
     id: "vouni-panagias", forestryNo: 520, region: "paphos", km: 9.8, minutes: [180, 180], difficulty: "hard", loop: true,
-    start: { lat: 34.91797, lng: 32.63089 }, popular: true, status: OPEN,
+    start: { lat: 34.91797, lng: 32.63089 }, alt: [800, 1100], popular: true, status: OPEN,
     sources: [GOV_OUT, GIS],
   },
   {
@@ -381,9 +390,10 @@ export const HIKES: Hike[] = [
   },
   {
     // gov.cy table 4.8 km, circular (the gov.cy detail section describes only the 1.4 km coastal link, 0.5 h);
-    // 2 h and difficulty 1/3 from visitcyprus and the map. Start at Konnos beach (GIS trailhead).
+    // 2 h and difficulty 1/3 from visitcyprus and the map. Start at Konnos beach (GIS trailhead). Altitude from the
+    // brochure and the 2026 map (60–5 m; visitcyprus gives only 3–28 m).
     id: "konnoi-agioi-anargyroi", forestryNo: 63, region: "ayia-napa", km: 4.8, minutes: [120, 120], difficulty: "easy", loop: true,
-    start: { lat: 34.98299, lng: 34.06942 }, alt: [3, 28], water: false, popular: true, status: OPEN,
+    start: { lat: 34.98299, lng: 34.06942 }, alt: [5, 60], water: false, popular: true, status: OPEN,
     sources: [GOV_IN, vc("Konnoi – Agioi Anargyroi", "konnoi-agioi-anargyroi-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), MAP_2026, BROCHURE],
     posts: [ig("DfuHWiNDDxV", "evgeni.fab", "2026-11-14", false)],
   },
@@ -392,7 +402,7 @@ export const HIKES: Hike[] = [
     // difficulty 1/4. Altitude from the brochure (visitcyprus gives only 27–30 m).
     id: "konnoi-cyclops-cave", forestryNo: 59, region: "ayia-napa", km: 1.7, minutes: [45, 45], difficulty: "easy", loop: true,
     start: { lat: 34.98377, lng: 34.06772 }, alt: [0, 30], water: false, popular: false, status: OPEN,
-    sources: [GOV_IN, vc("Konnoi – Cyclops Cave", "konnoi-cyclops-cave-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), BROCHURE],
+    sources: [GOV_IN, vc("Konnoi – Cyclops Cave", "konnoi-cyclops-cave-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), MAP_2026, BROCHURE],
     posts: [ig("DcMGFzvAlua", "constantinos_odysseos", "2026-08-18", true), ig("CQtkepBtzDF", "lostincyprus", "2021-06-29", false)],
   },
   {
