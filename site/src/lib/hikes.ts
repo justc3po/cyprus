@@ -6,6 +6,7 @@ import { D, LANGS, LI, type Lang as L } from "../i18n";
 import type { HikesDict, IndexV } from "../i18n/hikes/en";
 import { HIKES, type Difficulty, type Hike } from "../data/hikes";
 import type { Region } from "../data/places";
+import { ALL_TRAIL_PAGES, type TrailPage, type TrailPageText } from "../data/trails";
 
 const mods = import.meta.glob<Record<string, HikesDict>>("../i18n/hikes/[a-z][a-z].ts", { eager: true });
 export const HK = {} as Record<Lang, HikesDict>;
@@ -27,6 +28,19 @@ export const hikesIn = (r: Region) => HIKES_PUB.filter((h) => h.region === r).so
 export const ht = (h: Hike, lang: Lang) => HK[lang].hikes[h.id]!;
 
 export const urlHikes = (lang: Lang) => `${prefix(lang)}/hiking-trails/`;
+/** Trails with a page of their own (data/trails/<id>.json): the longer text exists in every language of the section. */
+const OWN = new Map(ALL_TRAIL_PAGES.filter((p) => (import.meta.env.DEV ? p.text.en : HK_LANGS.every((l) => p.text[l]))).map((p) => [p.id, p]));
+export type HikesPage = { kind: "index"; path: "" } | { kind: "h"; path: string; h: Hike; p: TrailPage };
+export const HIKES_PAGES: HikesPage[] = HIKES_PUB.length ? [{ kind: "index", path: "" }, ...HIKES_PUB.flatMap((h): HikesPage[] => { const p = OWN.get(h.id); return p ? [{ kind: "h", path: h.id, h, p }] : []; })] : [];
+export const hasHikePage = (id: string) => OWN.has(id);
+/** The trail's own page, or its card in the list while it has none. */
+export const urlHike = (lang: Lang, id: string) => (hasHikePage(id) ? `${urlHikes(lang)}${id}/` : `${urlHikes(lang)}#${id}`);
+export const tpt = (p: TrailPage, lang: Lang) => (p.text[lang] ?? p.text.en) as TrailPageText;
+/** The nearest other trail starts, for the links at the foot of a trail's page. */
+export const hikesNear = (h: Hike, n = 5, max = 30) => {
+  const r = Math.PI / 180, d = (q: Hike) => Math.hypot((q.start.lng - h.start.lng) * r * Math.cos(((q.start.lat + h.start.lat) / 2) * r), (q.start.lat - h.start.lat) * r) * 6371;
+  return HIKES_PUB.filter((q) => q.id !== h.id).map((q) => ({ q, d: d(q) })).filter((x) => x.d <= max).sort((a, b) => a.d - b.d).slice(0, n);
+};
 /** Google Maps at the start of the trail. */
 export const hikeMaps = (h: Hike) => `https://www.google.com/maps/search/?api=1&query=${h.start.lat.toFixed(5)},${h.start.lng.toFixed(5)}`;
 export const indexV = (lang: Lang): IndexV => ({ n: new Intl.NumberFormat(LI[lang].locale).format(HIKES_PUB.length) });

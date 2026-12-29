@@ -18,7 +18,7 @@ export interface Spot {
   posts: IgPost[];
   sources: Source[];
   /** the site's own page for the place in another section: a restaurant, a beach ("<town>/<slug>"), a day-pass hotel ("<slug>") */
-  link?: { kind: "food" | "dp" | "club" | "park" | "spa" | "beach" | "roof"; path: string };
+  link?: { kind: "food" | "dp" | "club" | "park" | "spa" | "beach" | "roof" | "wine"; path: string };
   /** Google Maps place (CID), when it was found by hand; it wins over the coordinates for the map link */
   gmaps?: string;
   /** the place's own website, or its Facebook page when it has none: the website button (components/SiteBtn.astro) */
@@ -705,7 +705,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "agios-epiktitos-tavern", region: "limassol", types: ["food"], lat: 34.74302, lng: 33.13129, fee: null,
+    id: "agios-epiktitos-tavern", region: "limassol", types: ["food"], link: { kind: "food", path: "limassol/agios-epiktitos" }, lat: 34.74302, lng: 33.13129, fee: null,
     posts: [ig("DKlr0dKN_0N", "chooseyourcyprus", "2025-06-06", true)],
     sources: [
       { name: "Cyprus Mail — Restaurant review: Ayios Epiktitos tavern, Limassol (2024-05-15)", url: "https://cyprus-mail.com/2024/05/15/restaurant-review-ayios-epiktitos-tavern-limassol" },
@@ -722,7 +722,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "novikov-limassol", region: "limassol", types: ["food"], lat: 34.70341, lng: 33.10864, fee: null,
+    id: "novikov-limassol", region: "limassol", types: ["food"], link: { kind: "food", path: "limassol/novikov-limassol" }, lat: 34.70341, lng: 33.10864, fee: null,
     posts: [ig("DNnzNHbs4yg", "kipr_ekskursii", "2025-08-21", true)],
     sources: [
       { name: "novikovlimassol.com — Novikov Limassol", url: "https://novikovlimassol.com/" },
@@ -873,7 +873,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "linos-winery-omodos", region: "troodos", types: ["food"], lat: 34.8384, lng: 32.80941, fee: null,
+    id: "linos-winery-omodos", region: "troodos", types: ["food"], link: { kind: "wine", path: "limassol/linos-winery" }, lat: 34.8384, lng: 32.80941, fee: null,
     posts: [ig("C5i62SaCd5z", "kipr_ekskursii", "2024-04-09", true)],
     sources: [
       { name: "Linos Winery — About us", url: "https://linoswinery.com/about-us/" },
@@ -1053,7 +1053,7 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "theta-mediterranean", region: "larnaca", types: ["food"], lat: 34.81671, lng: 33.60257, fee: null,
+    id: "theta-mediterranean", region: "larnaca", types: ["food"], link: { kind: "food", path: "larnaca/theta-mediterranean" }, lat: 34.81671, lng: 33.60257, fee: null,
     posts: [ig("C8d0Z3QCWZa", "kipr_ekskursii", "2024-06-20", true)],
     sources: [
       { name: "Theta Mediterranean — official site", url: "https://www.thetamediterranean.com/" },

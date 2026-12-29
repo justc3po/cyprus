@@ -60,6 +60,11 @@ export const hikesSv = {
     partly: (d: S, u?: S) => (u ? `Delvis stängd från ${d} till ${u}` : `Delvis stängd sedan ${d}`),
     seeH: "Längs vägen",
     popular: "Populär",
+    numberL: "Ledens nummer (skogsförvaltningen)",
+    waterL: "Dricksvatten",
+    waterNo: "Inget längs leden",
+    nearH: "Leder i närheten",
+    allH: "Alla vandringsleder på Cypern",
   },
   hikes: {
     // ───── Troodos ─────

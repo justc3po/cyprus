@@ -79,6 +79,11 @@ export const hikesEn = {
     partly: (d: S, u?: S) => (u ? `Partly closed from ${d} to ${u}` : `Partly closed since ${d}`),
     seeH: "On the way",
     popular: "Popular",
+    numberL: "Forestry trail number",
+    waterL: "Drinking water",
+    waterNo: "None on the way",
+    nearH: "Trails nearby",
+    allH: "All hikes in Cyprus",
   },
   hikes: {
     // ───── Troodos ─────

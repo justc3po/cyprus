@@ -68,6 +68,11 @@ export const hikesPl = {
     partly: (d: S, u?: S) => (u ? `Częściowo zamknięty od ${d} do ${u}` : `Częściowo zamknięty od ${d}`),
     seeH: "Po drodze",
     popular: "Popularny",
+    numberL: "Numer szlaku (Departament Lasów)",
+    waterL: "Woda pitna",
+    waterNo: "Brak na trasie",
+    nearH: "Szlaki w pobliżu",
+    allH: "Wszystkie szlaki na Cyprze",
   },
   hikes: {
     // ───── Troodos ─────

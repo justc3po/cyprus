@@ -68,6 +68,11 @@ export const hikesRo = {
     partly: (d: S, u?: S) => (u ? `Închis parțial între ${d} și ${u}` : `Închis parțial din ${d}`),
     seeH: "Pe drum",
     popular: "Popular",
+    numberL: "Numărul traseului (Departamentul Pădurilor)",
+    waterL: "Apă potabilă",
+    waterNo: "Nu există pe traseu",
+    nearH: "Trasee în apropiere",
+    allH: "Toate traseele din Cipru",
   },
   hikes: {
     // ───── Troodos ─────

@@ -61,6 +61,11 @@ export const hikesFr = {
     partly: (d: S, u?: S) => (u ? `Partiellement fermé du ${d} au ${u}` : `Partiellement fermé depuis le ${d}`),
     seeH: "En chemin",
     popular: "Populaire",
+    numberL: "Numéro du sentier (Département des forêts)",
+    waterL: "Eau potable",
+    waterNo: "Aucune en chemin",
+    nearH: "Sentiers à proximité",
+    allH: "Toutes les randonnées à Chypre",
   },
   hikes: {
     // ───── Troodos ─────

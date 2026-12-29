@@ -21,7 +21,7 @@ import Faq from "../components/Faq.astro";
 import IgPost from "../components/IgPost.astro";
 import { T, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { HK, HK_LANGS, HREGIONS, LEVELS, HIKES_PUB, hikesIn, ht, urlHikes, hikeMaps, indexV, num, hours, day } from "../lib/hikes";
+import { HK, HK_LANGS, HREGIONS, LEVELS, HIKES_PUB, hikesIn, ht, urlHikes, urlHike, hasHikePage, hikeMaps, indexV, num, hours, day } from "../lib/hikes";
 import { HIKES_CHECKED, type Hike } from "../data/hikes";
 import { LI } from "../i18n";
 import { PL } from "../lib/places";
@@ -41,7 +41,7 @@ const listLd = {
   "@context": "https://schema.org", "@type": "ItemList", name: ix.h1, numberOfItems: HIKES_PUB.length,
   itemListElement: HIKES_PUB.map((h, i) => ({
     "@type": "ListItem", position: i + 1,
-    item: { "@type": "TouristAttraction", name: ht(h, lang).name, description: ht(h, lang).desc, url: `${page}#${h.id}`, hasMap: hikeMaps(h), isAccessibleForFree: true, geo: { "@type": "GeoCoordinates", latitude: h.start.lat, longitude: h.start.lng } },
+    item: { "@type": "TouristAttraction", name: ht(h, lang).name, description: ht(h, lang).desc, url: abs(Astro.site, urlHike(lang, h.id)), hasMap: hikeMaps(h), isAccessibleForFree: true, geo: { "@type": "GeoCoordinates", latitude: h.start.lat, longitude: h.start.lng } },
   })),
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, ...(faq.length ? [faqLd(faq)] : [])];
@@ -77,7 +77,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
           const x = ht(h, lang), s = status(h), [a, b] = hours(h.minutes, lang), ig = !!h.posts?.length && !!x.photos;
           return (
             <section class="card pad spot mini" id={h.id} data-level={h.difficulty} aria-labelledby={`n-${h.id}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, `hikes/${h.id}`)} name={x.name} hid={`n-${h.id}`} kicker={x.kicker} desc={x.desc} img={hikeCover(h)} {...art.get(h)!} mark={h.popular ? u.popular : undefined}
+              <MiniCard lang={lang} gem={gemOf(lang, `hikes/${h.id}`)} name={x.name} href={hasHikePage(h.id) ? urlHike(lang, h.id) : undefined} hid={`n-${h.id}`} kicker={x.kicker} desc={x.desc} img={hikeCover(h)} {...art.get(h)!} mark={h.popular ? u.popular : undefined}
                 facts={[...(s && h.status.kind !== "open" ? [{ l: ix.cols.status, v: s, c: "shut", href: h.status.source }] : []), ...factsOf(
                   [ix.cols.level, u.levels[h.difficulty], `lvl ${h.difficulty}`], [ix.cols.length, [u.km(num(h.km, lang)), h.loop ? u.loop : u.linear], "strong"], [ix.cols.time, u.time(a, b), "strong"],
                   [CW[lang].todo, lineOf("hikes", h.id, lang)], [CW[lang].height, h.alt && u.alt(nf.format(h.alt[0]), nf.format(h.alt[1]))])]}
@@ -117,7 +117,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
             const [a, b] = hours(h.minutes, lang);
             return (
               <tr>
-                <th scope="row"><a href={`#${h.id}`}>{ht(h, lang).name}</a></th>
+                <th scope="row"><a href={urlHike(lang, h.id)}>{ht(h, lang).name}</a></th>
                 <td>{u.regions[h.region]}</td><td class="n">{u.km(nf.format(h.km))}</td><td class="n">{u.time(a, b)}</td>
                 <td>{u.levels[h.difficulty]}</td><td>{h.loop ? u.loop : u.linear}</td>
                 <td class:list={["st", h.status.kind !== "open" && "shut"]}>{status(h) ?? u.open}</td>

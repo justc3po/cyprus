@@ -95,7 +95,7 @@ export const hikePic = (region: string) => pic(HIKE_PIC[region] ?? ["hikes-akama
 const SAME: Record<string, [string, string, string]> = {
   "ladys-mile": ["beaches", "limassol", "ladys-mile-beach"], "governors-beach": ["beaches", "limassol", "governors-beach"], pissouri: ["beaches", "limassol", "pissouri-bay"], "linos-winery-omodos": ["wineries", "limassol", "linos-winery"], anassa: ["guides", "guides", "anassa"],
 };
-const LINK_SEC = { food: "restaurants", dp: "daypass", club: "beachclubs", park: "waterparks", spa: "spa", beach: "beaches", roof: "rooftops" } as const;
+const LINK_SEC = { food: "restaurants", dp: "daypass", club: "beachclubs", park: "waterparks", spa: "spa", beach: "beaches", roof: "rooftops", wine: "wineries" } as const;
 export function spotCover(s: { id: string; link?: { kind: keyof typeof LINK_SEC; path: string } }): Cover | undefined {
   const own = coverOf("places", "places", s.id);
   if (own) return own;

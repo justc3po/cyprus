@@ -1,0 +1,562 @@
+{
+  "id": "avdimou",
+  "tone": "terra",
+  "more": [
+    { "kind": "beach", "path": "limassol/avdimou-beach" },
+    { "kind": "beach", "path": "limassol/melanda-beach" },
+    { "kind": "place", "path": "pissouri" }
+  ],
+  "sources": [
+    { "kind": "guide", "name": "Wikipedia: Avdimou", "url": "https://en.wikipedia.org/wiki/Avdimou" },
+    { "kind": "guide", "name": "Cyprus Alive: Avdimou", "url": "https://cyprusalive.com/village/limassol-avdimou" },
+    { "kind": "guide", "name": "All About Limassol (official city guide): Avdimou Beach", "url": "https://allaboutlimassol.com/en/avdimou-beach", "date": "2026-07-21" },
+    { "kind": "guide", "name": "All About Limassol (official city guide): Melanda Beach (Avdimou)", "url": "https://www.allaboutlimassol.com/en/melanda-beach-avdymou", "date": "2026-07-21" },
+    { "kind": "official", "name": "Limassol Tourism Development and Promotion Company: Beaches", "url": "https://www.limassoltourism.com/beaches/", "date": "2026-12" },
+    { "kind": "news", "name": "Cyprus Mail: Bases issue turtle-friendly advice (Evdhimou among the monitored beaches)", "url": "https://archive.cyprus-mail.com/?p=30405", "date": "2014-08-07" },
+    { "kind": "news", "name": "Cyprus Mail: SBAs confirm more than 100 turtle nests (rules and penalties on base beaches)", "url": "https://cyprus-mail.com/2025/07/02/sbas-confirm-more-than-100-turtle-nests", "date": "2025-07-02" },
+    { "kind": "map", "name": "OpenStreetMap: Avdimou Bay", "url": "https://www.openstreetmap.org/way/805486431" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Avdimou, Limassol: village, quiet bay and beach mosque",
+      "desc": "Avdimou between Limassol and Paphos: a farming village with a long past, a quiet bay on British base land, a small mosque by the sea and the turtle rules.",
+      "lead": "Avdimou is a small farming village in a valley just off the motorway between Limassol and Paphos. Most people come for its bay, under 4 km to the south: a long, quiet beach on British base land, far from the big hotels. The village itself is worth a short stop on the way.",
+      "facts": [
+        { "k": "What it is", "v": "Village and bay west of Limassol" },
+        { "k": "Entry", "v": "Free" },
+        { "k": "Beach", "v": "About 1 km of sand (Cyprus Alive) or 1.5 km of sand and pebbles (All About Limassol)" },
+        { "k": "To the bay", "v": "Under 4 km south of the village, the last stretch on a dirt road" },
+        { "k": "Land", "v": "The south of the village and the bay are in the British base area" },
+        { "k": "Turtles", "v": "They nest on the beach in summer: follow the base rules" }
+      ],
+      "body": [
+        {
+          "h": "The village",
+          "p": [
+            "Avdimou lies among vineyards, olive and carob groves, about 13 km west of Episkopi. It has one church, dedicated to the Transfiguration of the Saviour. Under the Lusignan kings and the Venetians it was the centre of a district. Farming used to feed the village; today many people work in Limassol or on the bases.",
+            "Until 1974 most people here were Turkish Cypriots. After the Turkish invasion they left for the north, and Greek Cypriot refugees from many villages settled in their place."
+          ]
+        },
+        {
+          "h": "The bay",
+          "p": [
+            "A road runs south through the fields of the Avdimou river valley, and the last part is a dirt track. The beach is long and open: Cyprus Alive gives about 1 km of sand, the city guide All About Limassol about 1.5 km of sand and pebbles. The water is shallow. There is a beach restaurant with sunbeds, showers and toilets, and on windy days kitesurfers use the bay.",
+            "At the western end lies Melanda, a small cove with a taverna and a makeshift jetty for fishing boats. Close by stands a small abandoned mosque from the time when Avdimou was a Turkish Cypriot village, and near the shore are the ruins of old carob stores."
+          ]
+        },
+        {
+          "h": "Base land and turtles",
+          "p": ["The bay lies inside the British Akrotiri base, and sea turtles nest on its sand in summer; the bases count Avdimou among the beaches they watch. On nesting beaches dogs, camping overnight, fires and late parties with bright lights are banned, and beach businesses must clear sunbeds from the shore between 19:00 and 07:00. Disturbing a turtle or a nest can bring a fine of up to €17,000 or three years in prison. Report problems to the base police on 1443."]
+        },
+        {
+          "h": "Before you go",
+          "ul": [
+            "Leave the Limassol–Paphos motorway at the Avdimou exit and drive south past the village.",
+            "Bring water and shade: away from the beach restaurant there are few facilities.",
+            "We found no source that confirms lifeguards, so look for a tower and flags before you swim."
+          ]
+        },
+        {
+          "h": "What is near",
+          "ul": [
+            "Pissouri village and Pissouri Bay, a few minutes west along the motorway.",
+            "Cape Aspro, the white cliffs at the far end of Pissouri Bay.",
+            "Episkopi and ancient Kourion, about 13 km east."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Is Avdimou beach sandy?", "a": "Sources differ: Cyprus Alive describes about 1 km of sand, the Limassol city guide sand and pebbles. The water is shallow." },
+        { "q": "Can I take my dog to Avdimou beach?", "a": "No. The bay is on British base land, and dogs are banned on the beaches where turtles nest." },
+        { "q": "How do I get to Avdimou beach?", "a": "Leave the Limassol–Paphos motorway at the Avdimou exit and drive south past the village. The last part of the road is dirt." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Αυδήμου, Λεμεσός: χωριό, ήσυχος κόλπος και το τζαμί",
+      "desc": "Η Αυδήμου ανάμεσα σε Λεμεσό και Πάφο: αγροτικό χωριό, ήσυχος κόλπος σε γη των Βάσεων, ένα μικρό τζαμί δίπλα στη θάλασσα και οι κανόνες για τις χελώνες.",
+      "lead": "Η Αυδήμου είναι ένα μικρό αγροτικό χωριό σε μια κοιλάδα λίγο έξω από τον αυτοκινητόδρομο Λεμεσού–Πάφου. Οι περισσότεροι έρχονται για τον κόλπο της, λιγότερο από 4 χλμ. νότια: μια μεγάλη, ήσυχη παραλία σε γη των βρετανικών Βάσεων, μακριά από τα μεγάλα ξενοδοχεία. Το ίδιο το χωριό αξίζει μια σύντομη στάση στον δρόμο.",
+      "facts": [
+        { "k": "Τι είναι", "v": "Χωριό και κόλπος δυτικά της Λεμεσού" },
+        { "k": "Είσοδος", "v": "Ελεύθερη" },
+        { "k": "Παραλία", "v": "Περίπου 1 χλμ. άμμου (Cyprus Alive) ή 1,5 χλμ. άμμου και βότσαλου (All About Limassol)" },
+        { "k": "Ως τον κόλπο", "v": "Λιγότερο από 4 χλμ. νότια του χωριού, το τελευταίο κομμάτι σε χωματόδρομο" },
+        { "k": "Γη", "v": "Το νότιο μέρος του χωριού και ο κόλπος είναι στην περιοχή των βρετανικών Βάσεων" },
+        { "k": "Χελώνες", "v": "Γεννούν στην παραλία το καλοκαίρι: τηρείτε τους κανόνες των Βάσεων" }
+      ],
+      "body": [
+        {
+          "h": "Το χωριό",
+          "p": [
+            "Η Αυδήμου βρίσκεται ανάμεσα σε αμπέλια, ελαιώνες και χαρουπιές, περίπου 13 χλμ. δυτικά της Επισκοπής. Έχει μία εκκλησία, της Μεταμορφώσεως του Σωτήρος. Επί Λουζινιανών και Ενετών ήταν κέντρο διαμερίσματος. Κάποτε το χωριό ζούσε από τη γεωργία· σήμερα πολλοί δουλεύουν στη Λεμεσό ή στις Βάσεις.",
+            "Μέχρι το 1974 οι περισσότεροι κάτοικοι ήταν Τουρκοκύπριοι. Μετά την τουρκική εισβολή έφυγαν για τα βόρεια, και στη θέση τους εγκαταστάθηκαν Ελληνοκύπριοι πρόσφυγες από πολλά χωριά."
+          ]
+        },
+        {
+          "h": "Ο κόλπος",
+          "p": [
+            "Ένας δρόμος κατεβαίνει νότια μέσα από τα χωράφια της κοιλάδας του ποταμού της Αυδήμου, και το τελευταίο κομμάτι είναι χωματόδρομος. Η παραλία είναι μεγάλη και ανοιχτή: το Cyprus Alive δίνει περίπου 1 χλμ. άμμου, ο οδηγός της πόλης All About Limassol περίπου 1,5 χλμ. άμμου και βότσαλου. Τα νερά είναι ρηχά. Υπάρχει ένα παραλιακό εστιατόριο με ξαπλώστρες, ντους και τουαλέτες, και όταν φυσάει ο κόλπος γεμίζει kitesurfers.",
+            "Στη δυτική άκρη βρίσκεται η Μελάντα, ένας μικρός όρμος με ταβέρνα και μια πρόχειρη προβλήτα για ψαρόβαρκες. Λίγο πιο πέρα στέκει ένα μικρό εγκαταλειμμένο τζαμί από την εποχή που η Αυδήμου ήταν τουρκοκυπριακό χωριό, και κοντά στην ακτή είναι τα ερείπια παλιών χαρουπαποθηκών."
+          ]
+        },
+        {
+          "h": "Γη των Βάσεων και χελώνες",
+          "p": ["Ο κόλπος βρίσκεται μέσα στη βρετανική Βάση του Ακρωτηρίου, και οι θαλάσσιες χελώνες γεννούν στην άμμο του το καλοκαίρι· οι Βάσεις συγκαταλέγουν την Αυδήμου στις παραλίες που παρακολουθούν. Στις παραλίες ωοτοκίας απαγορεύονται τα σκυλιά, η διανυκτέρευση με σκηνή, οι φωτιές και τα νυχτερινά πάρτι με δυνατά φώτα, και οι επιχειρήσεις πρέπει να μαζεύουν τις ξαπλώστρες από την ακτή από τις 19:00 ως τις 07:00. Η ενόχληση χελώνας ή φωλιάς τιμωρείται με πρόστιμο έως 17.000 € ή φυλάκιση έως τριών ετών. Αναφέρετε προβλήματα στην Αστυνομία των Βάσεων στο 1443."]
+        },
+        {
+          "h": "Πριν πάτε",
+          "ul": [
+            "Βγείτε από τον αυτοκινητόδρομο Λεμεσού–Πάφου στην έξοδο της Αυδήμου και οδηγήστε νότια, περνώντας από το χωριό.",
+            "Πάρτε νερό και κάτι για σκιά: μακριά από το εστιατόριο της παραλίας οι ανέσεις είναι λίγες.",
+            "Δεν βρήκαμε πηγή που να επιβεβαιώνει ναυαγοσώστες, οπότε ψάξτε για πύργο και σημαίες πριν κολυμπήσετε."
+          ]
+        },
+        {
+          "h": "Τι υπάρχει κοντά",
+          "ul": [
+            "Το χωριό Πισσούρι και ο κόλπος του Πισσουρίου, λίγα λεπτά δυτικά από τον αυτοκινητόδρομο.",
+            "Το Κάβο Άσπρο, οι λευκοί βράχοι στην άλλη άκρη του κόλπου του Πισσουρίου.",
+            "Η Επισκοπή και το αρχαίο Κούριον, περίπου 13 χλμ. ανατολικά."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Η παραλία της Αυδήμου έχει άμμο;", "a": "Οι πηγές διαφέρουν: το Cyprus Alive περιγράφει περίπου 1 χλμ. άμμου, ο οδηγός της Λεμεσού άμμο με βότσαλο. Τα νερά είναι ρηχά." },
+        { "q": "Μπορώ να πάρω τον σκύλο μου στην παραλία της Αυδήμου;", "a": "Όχι. Ο κόλπος είναι σε γη των βρετανικών Βάσεων, και τα σκυλιά απαγορεύονται στις παραλίες όπου γεννούν οι χελώνες." },
+        { "q": "Πώς πάω στην παραλία της Αυδήμου;", "a": "Βγείτε από τον αυτοκινητόδρομο Λεμεσού–Πάφου στην έξοδο της Αυδήμου και οδηγήστε νότια, περνώντας από το χωριό. Το τελευταίο κομμάτι του δρόμου είναι χωματόδρομος." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Авдиму, Лимасол: деревня, тихий залив и мечеть",
+      "desc": "Авдиму между Лимасолом и Пафосом: фермерская деревня с долгой историей, тихий залив на земле британской базы, маленькая мечеть у моря и правила о черепахах.",
+      "lead": "Авдиму — небольшая фермерская деревня в долине чуть в стороне от трассы Лимасол–Пафос. Большинство едет сюда ради залива меньше чем в 4 км к югу: длинного тихого пляжа на земле британской базы, вдали от больших отелей. Саму деревню стоит посмотреть по пути.",
+      "facts": [
+        { "k": "Что это", "v": "Деревня и залив к западу от Лимасола" },
+        { "k": "Вход", "v": "Бесплатно" },
+        { "k": "Пляж", "v": "Около 1 км песка (Cyprus Alive) или 1,5 км песка с галькой (All About Limassol)" },
+        { "k": "До залива", "v": "Меньше 4 км к югу от деревни, последний отрезок по грунтовке" },
+        { "k": "Земля", "v": "Южная часть деревни и залив находятся на территории британской базы" },
+        { "k": "Черепахи", "v": "Летом откладывают яйца на пляже: соблюдайте правила базы" }
+      ],
+      "body": [
+        {
+          "h": "Деревня",
+          "p": [
+            "Авдиму лежит среди виноградников, оливковых и рожковых рощ, примерно в 13 км к западу от Эпископи. В деревне одна церковь — Преображения Господня. При Лузиньянах и венецианцах здесь был центр округа. Раньше деревня жила сельским хозяйством, а сегодня многие работают в Лимасоле или на базах.",
+            "До 1974 года большинство жителей были турками-киприотами. После турецкого вторжения они уехали на север, а на их место пришли греки-киприоты, беженцы из многих деревень."
+          ]
+        },
+        {
+          "h": "Залив",
+          "p": [
+            "Дорога уходит на юг через поля долины реки Авдиму, последний отрезок — грунтовка. Пляж длинный и открытый: Cyprus Alive пишет об 1 км песка, городской путеводитель All About Limassol — о 1,5 км песка с галькой. Вода мелкая. Есть пляжный ресторан с лежаками, душем и туалетами, а в ветреные дни в заливе катаются кайтсёрферы.",
+            "На западном краю лежит Меланда — маленькая бухта с таверной и самодельным причалом для рыбацких лодок. Рядом стоит маленькая заброшенная мечеть тех времён, когда Авдиму была турецкой деревней, а у берега видны руины старых складов рожкового дерева."
+          ]
+        },
+        {
+          "h": "Земля базы и черепахи",
+          "p": ["Залив находится на территории британской базы Акротири, и летом на его песке гнездятся морские черепахи; базы включают Авдиму в число пляжей, за которыми следят. На пляжах, где черепахи откладывают яйца, запрещены собаки, ночёвки в палатках, костры и ночные вечеринки с яркими огнями, а пляжный бизнес должен убирать лежаки с берега с 19:00 до 07:00. За беспокойство черепахи или гнезда грозит штраф до 17 000 € или до трёх лет тюрьмы. О нарушениях сообщайте в полицию баз по номеру 1443."]
+        },
+        {
+          "h": "Перед поездкой",
+          "ul": [
+            "Съезжайте с трассы Лимасол–Пафос на развязке Авдиму и езжайте на юг мимо деревни.",
+            "Возьмите воду и тень: вдали от пляжного ресторана удобств мало.",
+            "Мы не нашли источника, который подтверждал бы наличие спасателей, так что перед купанием поищите вышку и флаги."
+          ]
+        },
+        {
+          "h": "Что рядом",
+          "ul": [
+            "Деревня Писсури и бухта Писсури, в нескольких минутах к западу по трассе.",
+            "Мыс Аспро — белые скалы на дальнем краю бухты Писсури.",
+            "Эпископи и древний Курион, примерно в 13 км к востоку."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "На пляже Авдиму песок?", "a": "Источники расходятся: Cyprus Alive пишет об 1 км песка, путеводитель по Лимасолу — о песке с галькой. Вода мелкая." },
+        { "q": "Можно ли взять собаку на пляж Авдиму?", "a": "Нет. Залив находится на земле британской базы, а на пляжах, где гнездятся черепахи, собаки запрещены." },
+        { "q": "Как добраться до пляжа Авдиму?", "a": "Съезжайте с трассы Лимасол–Пафос на развязке Авдиму и езжайте на юг мимо деревни. Последний отрезок дороги — грунтовка." }
+      ]
+    },
+    "he": {
+      "seoTitle": "אבדימו, לימסול: כפר, מפרץ שקט ומסגד על החוף",
+      "desc": "אבדימו בין לימסול לפאפוס: כפר חקלאי עם עבר ארוך, מפרץ שקט על אדמת הבסיס הבריטי, מסגד קטן ליד הים והכללים לשמירה על הצבים.",
+      "lead": "אבדימו הוא כפר חקלאי קטן בעמק, ממש ליד הכביש המהיר בין לימסול לפאפוס. רוב האנשים באים בשביל המפרץ שלו, פחות מ־4 ק״מ דרומה: חוף ארוך ושקט על אדמת הבסיס הבריטי, רחוק מהמלונות הגדולים. גם הכפר עצמו שווה עצירה קצרה בדרך.",
+      "facts": [
+        { "k": "מה זה", "v": "כפר ומפרץ מערבית ללימסול" },
+        { "k": "כניסה", "v": "חינם" },
+        { "k": "החוף", "v": "כ־1 ק״מ של חול (Cyprus Alive) או 1.5 ק״מ של חול וחלוקים (All About Limassol)" },
+        { "k": "עד המפרץ", "v": "פחות מ־4 ק״מ דרומית לכפר, הקטע האחרון בדרך עפר" },
+        { "k": "אדמה", "v": "החלק הדרומי של הכפר והמפרץ נמצאים בשטח הבסיס הבריטי" },
+        { "k": "צבים", "v": "מטילים ביצים בחוף בקיץ: שמרו על כללי הבסיס" }
+      ],
+      "body": [
+        {
+          "h": "הכפר",
+          "p": [
+            "אבדימו שוכן בין כרמים, מטעי זיתים וחרובים, כ־13 ק״מ מערבית לאפיסקופי. יש בו כנסייה אחת, כנסיית ההשתנות. בימי המלכים הלוזיניאנים והוונציאנים הוא היה מרכז מחוז. פעם הכפר חי מחקלאות; היום רבים עובדים בלימסול או בבסיסים.",
+            "עד 1974 רוב התושבים כאן היו טורקים־קפריסאים. אחרי הפלישה הטורקית הם עזבו לצפון, ובמקומם התיישבו פליטים יוונים־קפריסאים מכפרים רבים."
+          ]
+        },
+        {
+          "h": "המפרץ",
+          "p": [
+            "כביש יורד דרומה בין השדות של עמק נחל אבדימו, והקטע האחרון הוא דרך עפר. החוף ארוך ופתוח: לפי Cyprus Alive יש בו כ־1 ק״מ של חול, ולפי מדריך העיר All About Limassol כ־1.5 ק״מ של חול וחלוקים. המים רדודים. יש מסעדת חוף עם מיטות שיזוף, מקלחות ושירותים, ובימים עם רוח גולשי קייט מגיעים למפרץ.",
+            "בקצה המערבי נמצא מלנדה, מפרצון קטן עם טברנה ומזח מאולתר לסירות דייגים. בסמוך עומד מסגד קטן ונטוש מהימים שבהם אבדימו היה כפר טורקי־קפריסאי, וליד החוף יש חורבות של מחסני חרובים ישנים."
+          ]
+        },
+        {
+          "h": "אדמת הבסיס והצבים",
+          "p": ["המפרץ נמצא בתוך הבסיס הבריטי של אקרוטירי, ובקיץ צבי ים מטילים בחול שלו ביצים; הבסיסים מונים את אבדימו בין החופים שהם עוקבים אחריהם. בחופי ההטלה אסור להביא כלבים, ללון באוהל, להדליק אש ולערוך מסיבות לילה עם אורות חזקים, ועסקי החוף חייבים לפנות את מיטות השיזוף מקו המים בין 19:00 ל־07:00. הפרעה לצב או לקן עלולה לעלות בקנס של עד €17,000 או בשלוש שנות מאסר. דווחו על בעיות למשטרת הבסיסים במספר 1443."]
+        },
+        {
+          "h": "לפני שיוצאים",
+          "ul": [
+            "צאו מהכביש המהיר לימסול–פאפוס במחלף אבדימו וסעו דרומה, דרך הכפר.",
+            "קחו מים וצל: הרחק ממסעדת החוף אין הרבה שירותים.",
+            "לא מצאנו מקור שמאשר שיש מצילים, אז חפשו סוכת מציל ודגלים לפני שנכנסים למים."
+          ]
+        },
+        {
+          "h": "מה יש בסביבה",
+          "ul": [
+            "הכפר פיסורי ומפרץ פיסורי, כמה דקות מערבה בכביש המהיר.",
+            "כף אספרו, הצוקים הלבנים בקצה הרחוק של מפרץ פיסורי.",
+            "אפיסקופי וקוריון העתיקה, כ־13 ק״מ מזרחה."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "יש חול בחוף אבדימו?", "a": "המקורות חלוקים: Cyprus Alive מתאר כ־1 ק״מ של חול, ומדריך לימסול חול וחלוקים. המים רדודים." },
+        { "q": "אפשר להביא כלב לחוף אבדימו?", "a": "לא. המפרץ נמצא על אדמת הבסיס הבריטי, וכלבים אסורים בחופים שבהם צבים מטילים ביצים." },
+        { "q": "איך מגיעים לחוף אבדימו?", "a": "צאו מהכביש המהיר לימסול–פאפוס במחלף אבדימו וסעו דרומה, דרך הכפר. הקטע האחרון של הדרך הוא דרך עפר." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Avdimou, Limassol: wioska, cicha zatoka i meczet",
+      "desc": "Avdimou między Limassolem a Pafos: rolnicza wioska z długą historią, cicha zatoka na terenie brytyjskiej bazy, mały meczet nad morzem i zasady ochrony żółwi.",
+      "lead": "Avdimou to mała rolnicza wioska w dolinie tuż przy autostradzie z Limassolu do Pafos. Większość ludzi przyjeżdża tu dla zatoki niecałe 4 km na południe: długiej, cichej plaży na terenie brytyjskiej bazy, z dala od dużych hoteli. Samą wioskę warto zobaczyć po drodze.",
+      "facts": [
+        { "k": "Co to jest", "v": "Wioska i zatoka na zachód od Limassolu" },
+        { "k": "Wstęp", "v": "Bezpłatny" },
+        { "k": "Plaża", "v": "Około 1 km piasku (Cyprus Alive) lub 1,5 km piasku i kamyków (All About Limassol)" },
+        { "k": "Do zatoki", "v": "Niecałe 4 km na południe od wioski, ostatni odcinek drogą gruntową" },
+        { "k": "Teren", "v": "Południowa część wioski i zatoka leżą w brytyjskiej bazie" },
+        { "k": "Żółwie", "v": "Latem składają jaja na plaży: przestrzegaj zasad bazy" }
+      ],
+      "body": [
+        {
+          "h": "Wioska",
+          "p": [
+            "Avdimou leży wśród winnic, gajów oliwnych i drzew chleba świętojańskiego, około 13 km na zachód od Episkopi. Ma jeden kościół, Przemienienia Pańskiego. Za królów z dynastii Lusignan i za Wenecjan była ośrodkiem okręgu. Dawniej wieś żyła z rolnictwa; dziś wielu mieszkańców pracuje w Limassolu albo w bazach.",
+            "Do 1974 roku większość mieszkańców stanowili Turcy cypryjscy. Po tureckiej inwazji wyjechali na północ, a na ich miejsce przybyli greccy Cypryjczycy, uchodźcy z wielu wsi."
+          ]
+        },
+        {
+          "h": "Zatoka",
+          "p": [
+            "Droga prowadzi na południe przez pola w dolinie rzeki Avdimou, a ostatni odcinek jest gruntowy. Plaża jest długa i otwarta: Cyprus Alive podaje około 1 km piasku, miejski przewodnik All About Limassol około 1,5 km piasku i kamyków. Woda jest płytka. Jest plażowa restauracja z leżakami, prysznicami i toaletami, a w wietrzne dni w zatoce pływają kitesurferzy.",
+            "Na zachodnim końcu leży Melanda, mała zatoczka z tawerną i prowizorycznym pomostem dla łodzi rybackich. Obok stoi mały opuszczony meczet z czasów, gdy Avdimou była wsią Turków cypryjskich, a przy brzegu widać ruiny starych magazynów chleba świętojańskiego."
+          ]
+        },
+        {
+          "h": "Teren bazy i żółwie",
+          "p": ["Zatoka leży w brytyjskiej bazie Akrotiri, a latem na jej piasku gniazdują żółwie morskie; bazy zaliczają Avdimou do plaż, które monitorują. Na plażach lęgowych zakazane są psy, nocowanie pod namiotem, ogniska i nocne imprezy z jasnym światłem, a firmy plażowe muszą zbierać leżaki z brzegu między 19:00 a 07:00. Niepokojenie żółwia lub gniazda grozi grzywną do 17 000 € lub trzema latami więzienia. Problemy zgłaszaj policji baz pod numerem 1443."]
+        },
+        {
+          "h": "Zanim pojedziesz",
+          "ul": [
+            "Zjedź z autostrady Limassol–Pafos na zjeździe Avdimou i jedź na południe przez wioskę.",
+            "Weź wodę i coś do cienia: z dala od plażowej restauracji udogodnień jest niewiele.",
+            "Nie znaleźliśmy źródła, które potwierdzałoby obecność ratowników, więc przed kąpielą poszukaj wieży i flag."
+          ]
+        },
+        {
+          "h": "Co jest w pobliżu",
+          "ul": [
+            "Wioska Pissouri i zatoka Pissouri, kilka minut na zachód autostradą.",
+            "Przylądek Aspro, białe klify na drugim końcu zatoki Pissouri.",
+            "Episkopi i starożytne Kourion, około 13 km na wschód."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Czy plaża w Avdimou jest piaszczysta?", "a": "Źródła się różnią: Cyprus Alive opisuje około 1 km piasku, przewodnik po Limassolu piasek z kamykami. Woda jest płytka." },
+        { "q": "Czy mogę zabrać psa na plażę w Avdimou?", "a": "Nie. Zatoka leży na terenie brytyjskiej bazy, a na plażach, gdzie gniazdują żółwie, psy są zakazane." },
+        { "q": "Jak dojechać na plażę w Avdimou?", "a": "Zjedź z autostrady Limassol–Pafos na zjeździe Avdimou i jedź na południe przez wioskę. Ostatni odcinek drogi jest gruntowy." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Avdimou, Limassol: Dorf, ruhige Bucht und Strandmoschee",
+      "desc": "Avdimou zwischen Limassol und Paphos: Bauerndorf, ruhige Bucht auf britischem Basisland, kleine Moschee am Meer und die Regeln zum Schutz der Schildkröten.",
+      "lead": "Avdimou ist ein kleines Bauerndorf in einem Tal gleich neben der Autobahn zwischen Limassol und Paphos. Die meisten kommen wegen seiner Bucht, keine 4 km südlich: ein langer, ruhiger Strand auf dem Land der britischen Basis, weit weg von den großen Hotels. Das Dorf selbst lohnt einen kurzen Halt auf dem Weg.",
+      "facts": [
+        { "k": "Was es ist", "v": "Dorf und Bucht westlich von Limassol" },
+        { "k": "Eintritt", "v": "Frei" },
+        { "k": "Strand", "v": "Etwa 1 km Sand (Cyprus Alive) oder 1,5 km Sand und Kies (All About Limassol)" },
+        { "k": "Zur Bucht", "v": "Keine 4 km südlich des Dorfes, das letzte Stück auf einer Schotterpiste" },
+        { "k": "Gebiet", "v": "Der Süden des Dorfes und die Bucht liegen im britischen Basisgebiet" },
+        { "k": "Schildkröten", "v": "Sie legen im Sommer am Strand ihre Eier ab: Regeln der Basis beachten" }
+      ],
+      "body": [
+        {
+          "h": "Das Dorf",
+          "p": [
+            "Avdimou liegt zwischen Weinbergen, Oliven- und Johannisbrothainen, etwa 13 km westlich von Episkopi. Es hat eine einzige Kirche, die Verklärungskirche. Unter den Lusignan-Königen und den Venezianern war es Hauptort eines Bezirks. Früher lebte das Dorf von der Landwirtschaft; heute arbeiten viele in Limassol oder auf den Basen.",
+            "Bis 1974 waren die meisten Bewohner Zyperntürken. Nach der türkischen Invasion zogen sie in den Norden, und griechisch-zyprische Flüchtlinge aus vielen Dörfern ließen sich an ihrer Stelle nieder."
+          ]
+        },
+        {
+          "h": "Die Bucht",
+          "p": [
+            "Eine Straße führt nach Süden durch die Felder im Tal des Avdimou-Flusses, das letzte Stück ist eine Schotterpiste. Der Strand ist lang und offen: Cyprus Alive nennt etwa 1 km Sand, der Stadtführer All About Limassol etwa 1,5 km Sand und Kies. Das Wasser ist flach. Es gibt ein Strandrestaurant mit Liegen, Duschen und Toiletten, und an windigen Tagen sind Kitesurfer in der Bucht.",
+            "Am Westende liegt Melanda, eine kleine Bucht mit einer Taverne und einem behelfsmäßigen Steg für Fischerboote. Daneben steht eine kleine verlassene Moschee aus der Zeit, als Avdimou ein zyperntürkisches Dorf war, und nahe am Ufer liegen die Ruinen alter Johannisbrotspeicher."
+          ]
+        },
+        {
+          "h": "Basisland und Schildkröten",
+          "p": ["Die Bucht liegt in der britischen Basis Akrotiri, und im Sommer nisten Meeresschildkröten in ihrem Sand; die Basen zählen Avdimou zu den Stränden, die sie überwachen. Auf Niststränden sind Hunde, Übernachten im Zelt, Feuer und nächtliche Partys mit hellem Licht verboten, und Strandbetriebe müssen die Liegen zwischen 19:00 und 07:00 vom Ufer räumen. Wer eine Schildkröte oder ein Nest stört, riskiert bis zu 17.000 € Strafe oder drei Jahre Haft. Probleme meldet man der Polizei der Basen unter 1443."]
+        },
+        {
+          "h": "Bevor Sie fahren",
+          "ul": [
+            "Verlassen Sie die Autobahn Limassol–Paphos an der Ausfahrt Avdimou und fahren Sie am Dorf vorbei nach Süden.",
+            "Wasser und Schatten mitbringen: abseits des Strandrestaurants gibt es kaum Einrichtungen.",
+            "Wir haben keine Quelle gefunden, die Rettungsschwimmer bestätigt; achten Sie vor dem Baden auf Turm und Flaggen."
+          ]
+        },
+        {
+          "h": "Was in der Nähe liegt",
+          "ul": [
+            "Das Dorf Pissouri und die Bucht von Pissouri, ein paar Minuten westlich über die Autobahn.",
+            "Kap Aspro, die weißen Klippen am anderen Ende der Bucht von Pissouri.",
+            "Episkopi und das antike Kourion, etwa 13 km östlich."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Ist der Strand von Avdimou sandig?", "a": "Die Quellen unterscheiden sich: Cyprus Alive beschreibt etwa 1 km Sand, der Stadtführer von Limassol Sand mit Kies. Das Wasser ist flach." },
+        { "q": "Darf ich meinen Hund an den Strand von Avdimou mitnehmen?", "a": "Nein. Die Bucht liegt auf britischem Basisland, und an Stränden, an denen Schildkröten nisten, sind Hunde verboten." },
+        { "q": "Wie komme ich zum Strand von Avdimou?", "a": "Verlassen Sie die Autobahn Limassol–Paphos an der Ausfahrt Avdimou und fahren Sie am Dorf vorbei nach Süden. Das letzte Stück ist eine Schotterpiste." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Avdimou, Limassol: by, lugn vik och moskén vid stranden",
+      "desc": "Avdimou mellan Limassol och Paphos: en jordbruksby med lång historia, en lugn vik på brittisk basmark, en liten moské vid havet och reglerna för sköldpaddorna.",
+      "lead": "Avdimou är en liten jordbruksby i en dal precis vid motorvägen mellan Limassol och Paphos. De flesta kommer för viken, mindre än 4 km söderut: en lång, lugn strand på de brittiska basernas mark, långt från de stora hotellen. Själva byn är värd ett kort stopp på vägen.",
+      "facts": [
+        { "k": "Vad det är", "v": "By och vik väster om Limassol" },
+        { "k": "Inträde", "v": "Gratis" },
+        { "k": "Strand", "v": "Cirka 1 km sand (Cyprus Alive) eller 1,5 km sand och småsten (All About Limassol)" },
+        { "k": "Till viken", "v": "Mindre än 4 km söder om byn, sista biten på grusväg" },
+        { "k": "Mark", "v": "Byns södra del och viken ligger i det brittiska basområdet" },
+        { "k": "Sköldpaddor", "v": "De lägger ägg på stranden på sommaren: följ basens regler" }
+      ],
+      "body": [
+        {
+          "h": "Byn",
+          "p": [
+            "Avdimou ligger bland vinodlingar, oliv- och johannesbrödlundar, cirka 13 km väster om Episkopi. Byn har en kyrka, Förklaringskyrkan. Under de lusignanska kungarna och venetianerna var den centralort i ett distrikt. Förr levde byn på jordbruk; i dag arbetar många i Limassol eller på baserna.",
+            "Fram till 1974 var de flesta här turkcyprioter. Efter den turkiska invasionen flyttade de norrut, och grekcypriotiska flyktingar från många byar bosatte sig i deras ställe."
+          ]
+        },
+        {
+          "h": "Viken",
+          "p": [
+            "En väg går söderut genom fälten i Avdimouflodens dal, och sista biten är grusväg. Stranden är lång och öppen: Cyprus Alive anger cirka 1 km sand, stadsguiden All About Limassol cirka 1,5 km sand och småsten. Vattnet är grunt. Det finns en strandrestaurang med solstolar, duschar och toaletter, och blåsiga dagar kitesurfar man i viken.",
+            "I västra änden ligger Melanda, en liten vik med en taverna och en enkel brygga för fiskebåtar. Intill står en liten övergiven moské från tiden då Avdimou var en turkcypriotisk by, och nära stranden ligger ruinerna av gamla johannesbrödsmagasin."
+          ]
+        },
+        {
+          "h": "Basmark och sköldpaddor",
+          "p": ["Viken ligger inom den brittiska basen Akrotiri, och på sommaren häckar havssköldpaddor i sanden; baserna räknar Avdimou till de stränder de övervakar. På häckningsstränder är hundar, övernattning i tält, eldar och nattliga fester med starkt ljus förbjudna, och strandföretagen måste ta bort solstolarna från strandkanten mellan 19:00 och 07:00. Den som stör en sköldpadda eller ett bo kan få böter på upp till 17 000 € eller tre års fängelse. Anmäl problem till baspolisen på 1443."]
+        },
+        {
+          "h": "Innan du åker",
+          "ul": [
+            "Ta av från motorvägen Limassol–Paphos vid avfarten till Avdimou och kör söderut förbi byn.",
+            "Ta med vatten och skugga: utanför strandrestaurangen finns lite service.",
+            "Vi hittade ingen källa som bekräftar livräddare, så leta efter torn och flaggor innan du badar."
+          ]
+        },
+        {
+          "h": "Det här finns i närheten",
+          "ul": [
+            "Byn Pissouri och Pissouribukten, några minuter västerut längs motorvägen.",
+            "Kap Aspro, de vita klipporna i andra änden av Pissouribukten.",
+            "Episkopi och antika Kourion, cirka 13 km österut."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Är stranden i Avdimou sandig?", "a": "Källorna skiljer sig: Cyprus Alive beskriver cirka 1 km sand, stadsguiden för Limassol sand och småsten. Vattnet är grunt." },
+        { "q": "Får jag ta med hunden till stranden i Avdimou?", "a": "Nej. Viken ligger på brittisk basmark, och hundar är förbjudna på stränder där sköldpaddor häckar." },
+        { "q": "Hur tar jag mig till stranden i Avdimou?", "a": "Ta av från motorvägen Limassol–Paphos vid avfarten till Avdimou och kör söderut förbi byn. Sista biten av vägen är grus." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Avdimou, Limassol: sat, golf liniștit și moscheea",
+      "desc": "Avdimou, între Limassol și Paphos: un sat de fermieri, un golf liniștit pe terenul bazei britanice, o moschee mică lângă mare și regulile pentru țestoase.",
+      "lead": "Avdimou e un sat mic de fermieri, într-o vale chiar lângă autostrada dintre Limassol și Paphos. Cei mai mulți vin pentru golful lui, la mai puțin de 4 km spre sud: o plajă lungă și liniștită pe terenul bazei britanice, departe de hotelurile mari. Satul în sine merită o oprire scurtă pe drum.",
+      "facts": [
+        { "k": "Ce este", "v": "Sat și golf la vest de Limassol" },
+        { "k": "Intrare", "v": "Gratuită" },
+        { "k": "Plajă", "v": "Circa 1 km de nisip (Cyprus Alive) sau 1,5 km de nisip și pietricele (All About Limassol)" },
+        { "k": "Până la golf", "v": "Sub 4 km la sud de sat, ultima porțiune pe drum de pământ" },
+        { "k": "Teren", "v": "Sudul satului și golful se află în zona bazei britanice" },
+        { "k": "Țestoase", "v": "Vara își depun ouăle pe plajă: respectați regulile bazei" }
+      ],
+      "body": [
+        {
+          "h": "Satul",
+          "p": [
+            "Avdimou se află printre vii, livezi de măslini și roșcovi, la circa 13 km vest de Episkopi. Are o singură biserică, a Schimbării la Față. Sub regii Lusignan și sub venețieni a fost centrul unui district. Odinioară satul trăia din agricultură; azi mulți lucrează în Limassol sau la baze.",
+            "Până în 1974, cei mai mulți locuitori erau ciprioți turci. După invazia turcă au plecat în nord, iar în locul lor s-au stabilit refugiați ciprioți greci din multe sate."
+          ]
+        },
+        {
+          "h": "Golful",
+          "p": [
+            "Un drum coboară spre sud printre câmpurile din valea râului Avdimou, iar ultima porțiune e de pământ. Plaja e lungă și deschisă: Cyprus Alive dă circa 1 km de nisip, ghidul orașului All About Limassol circa 1,5 km de nisip și pietricele. Apa e mică. Există un restaurant de plajă cu șezlonguri, dușuri și toalete, iar în zilele cu vânt golful se umple de kitesurferi.",
+            "La capătul vestic e Melanda, un golfuleț cu o tavernă și un debarcader improvizat pentru bărcile de pescari. Alături stă o mică moschee părăsită, din vremea când Avdimou era sat cipriot turc, iar lângă țărm sunt ruinele unor vechi depozite de roșcove."
+          ]
+        },
+        {
+          "h": "Terenul bazei și țestoasele",
+          "p": ["Golful se află în baza britanică Akrotiri, iar vara țestoasele marine își fac cuiburi în nisipul lui; bazele numără Avdimou printre plajele pe care le supraveghează. Pe plajele de cuibărit sunt interzise câinii, campatul peste noapte, focul și petrecerile de noapte cu lumini puternice, iar firmele de plajă trebuie să strângă șezlongurile de pe țărm între 19:00 și 07:00. Deranjarea unei țestoase sau a unui cuib poate aduce o amendă de până la 17.000 € sau trei ani de închisoare. Raportați problemele poliției bazelor la 1443."]
+        },
+        {
+          "h": "Înainte să mergeți",
+          "ul": [
+            "Ieșiți de pe autostrada Limassol–Paphos la ieșirea Avdimou și mergeți spre sud, prin sat.",
+            "Luați apă și umbră: departe de restaurantul de plajă facilitățile sunt puține.",
+            "N-am găsit nicio sursă care să confirme salvamari, așa că uitați-vă după turn și steaguri înainte să intrați în apă."
+          ]
+        },
+        {
+          "h": "Ce e în apropiere",
+          "ul": [
+            "Satul Pissouri și golful Pissouri, la câteva minute spre vest pe autostradă.",
+            "Capul Aspro, falezele albe de la celălalt capăt al golfului Pissouri.",
+            "Episkopi și anticul Kourion, la circa 13 km spre est."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Plaja din Avdimou are nisip?", "a": "Sursele diferă: Cyprus Alive descrie circa 1 km de nisip, ghidul Limassolului nisip cu pietricele. Apa e mică." },
+        { "q": "Pot lua câinele pe plaja din Avdimou?", "a": "Nu. Golful e pe terenul bazei britanice, iar câinii sunt interziși pe plajele unde cuibăresc țestoasele." },
+        { "q": "Cum ajung la plaja din Avdimou?", "a": "Ieșiți de pe autostrada Limassol–Paphos la ieșirea Avdimou și mergeți spre sud, prin sat. Ultima porțiune a drumului e de pământ." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Avdimou, Limassol : village, baie calme et mosquée",
+      "desc": "Avdimou, entre Limassol et Paphos : village agricole, baie calme en zone de base britannique, petite mosquée au bord de l'eau et règles pour les tortues.",
+      "lead": "Avdimou est un petit village agricole dans une vallée, juste à côté de l'autoroute entre Limassol et Paphos. La plupart des gens viennent pour sa baie, à moins de 4 km au sud : une longue plage calme sur le terrain de la base britannique, loin des grands hôtels. Le village lui-même vaut un court arrêt en chemin.",
+      "facts": [
+        { "k": "Ce que c'est", "v": "Village et baie à l'ouest de Limassol" },
+        { "k": "Entrée", "v": "Libre" },
+        { "k": "Plage", "v": "Environ 1 km de sable (Cyprus Alive) ou 1,5 km de sable et de galets (All About Limassol)" },
+        { "k": "Jusqu'à la baie", "v": "Moins de 4 km au sud du village, la fin sur une piste en terre" },
+        { "k": "Terrain", "v": "Le sud du village et la baie sont dans la zone de la base britannique" },
+        { "k": "Tortues", "v": "Elles pondent sur la plage en été : respectez les règles de la base" }
+      ],
+      "body": [
+        {
+          "h": "Le village",
+          "p": [
+            "Avdimou se trouve au milieu des vignes, des oliviers et des caroubiers, à environ 13 km à l'ouest d'Episkopi. Il a une seule église, celle de la Transfiguration. Sous les rois Lusignan et sous les Vénitiens, c'était le chef-lieu d'un district. Autrefois le village vivait de l'agriculture ; aujourd'hui beaucoup travaillent à Limassol ou sur les bases.",
+            "Jusqu'en 1974, la plupart des habitants étaient chypriotes turcs. Après l'invasion turque, ils sont partis vers le nord, et des réfugiés chypriotes grecs venus de nombreux villages se sont installés à leur place."
+          ]
+        },
+        {
+          "h": "La baie",
+          "p": [
+            "Une route descend vers le sud à travers les champs de la vallée de la rivière d'Avdimou, et le dernier tronçon est une piste en terre. La plage est longue et ouverte : Cyprus Alive parle d'environ 1 km de sable, le guide de la ville All About Limassol d'environ 1,5 km de sable et de galets. L'eau est peu profonde. Il y a un restaurant de plage avec transats, douches et toilettes, et les jours de vent les kitesurfeurs investissent la baie.",
+            "À l'extrémité ouest se trouve Melanda, une petite crique avec une taverne et une jetée de fortune pour les bateaux de pêche. Tout près se dresse une petite mosquée abandonnée, de l'époque où Avdimou était un village chypriote turc, et près du rivage on voit les ruines de vieux entrepôts de caroubes."
+          ]
+        },
+        {
+          "h": "Terrain de la base et tortues",
+          "p": ["La baie se trouve dans la base britannique d'Akrotiri, et en été les tortues marines pondent dans son sable ; les bases comptent Avdimou parmi les plages qu'elles surveillent. Sur les plages de ponte, les chiens, le camping la nuit, les feux et les fêtes nocturnes avec des lumières vives sont interdits, et les exploitants doivent retirer les transats du rivage entre 19:00 et 07:00. Déranger une tortue ou un nid peut coûter jusqu'à 17 000 € d'amende ou trois ans de prison. Signalez les problèmes à la police des bases au 1443."]
+        },
+        {
+          "h": "Avant d'y aller",
+          "ul": [
+            "Quittez l'autoroute Limassol–Paphos à la sortie Avdimou et roulez vers le sud en traversant le village.",
+            "Apportez de l'eau et de l'ombre : en dehors du restaurant de plage, il y a peu d'équipements.",
+            "Nous n'avons trouvé aucune source confirmant la présence de sauveteurs : cherchez une tour et des drapeaux avant de vous baigner."
+          ]
+        },
+        {
+          "h": "À voir à proximité",
+          "ul": [
+            "Le village de Pissouri et la baie de Pissouri, à quelques minutes à l'ouest par l'autoroute.",
+            "Le cap Aspro, les falaises blanches à l'autre bout de la baie de Pissouri.",
+            "Episkopi et l'antique Kourion, à environ 13 km à l'est."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "La plage d'Avdimou est-elle de sable ?", "a": "Les sources diffèrent : Cyprus Alive décrit environ 1 km de sable, le guide de Limassol du sable et des galets. L'eau est peu profonde." },
+        { "q": "Puis-je emmener mon chien à la plage d'Avdimou ?", "a": "Non. La baie est sur un terrain de la base britannique, et les chiens sont interdits sur les plages où pondent les tortues." },
+        { "q": "Comment aller à la plage d'Avdimou ?", "a": "Quittez l'autoroute Limassol–Paphos à la sortie Avdimou et roulez vers le sud en traversant le village. La fin de la route est une piste en terre." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Avdimou, Limassol: falu, csendes öböl és a strandi mecset",
+      "desc": "Avdimou Limassol és Paphosz között: földművesfalu, csendes öböl a brit támaszpont földjén, kis mecset a tenger mellett és a teknősökre vonatkozó szabályok.",
+      "lead": "Avdimou kis földművesfalu egy völgyben, közvetlenül a Limassol és Paphosz közötti autópálya mellett. A legtöbben az öböl miatt jönnek, amely kevesebb mint 4 km-re délre van: hosszú, csendes strand a brit támaszpont földjén, messze a nagy szállodáktól. Maga a falu is megér egy rövid megállót útközben.",
+      "facts": [
+        { "k": "Mi ez", "v": "Falu és öböl Limassoltól nyugatra" },
+        { "k": "Belépés", "v": "Ingyenes" },
+        { "k": "Strand", "v": "Kb. 1 km homok (Cyprus Alive) vagy 1,5 km homok és kavics (All About Limassol)" },
+        { "k": "Az öbölig", "v": "Kevesebb mint 4 km a falutól délre, az utolsó szakasz földút" },
+        { "k": "Terület", "v": "A falu déli része és az öböl a brit támaszponti területen van" },
+        { "k": "Teknősök", "v": "Nyáron a strandon raknak tojást: tartsa be a támaszpont szabályait" }
+      ],
+      "body": [
+        {
+          "h": "A falu",
+          "p": [
+            "Avdimou szőlők, olaj- és szentjánoskenyérfa-ligetek között fekszik, Episkopitól kb. 13 km-re nyugatra. Egyetlen temploma van, az Úr színeváltozásáé. A Lusignan királyok és a velenceiek alatt egy kerület központja volt. Régen a falu a földművelésből élt; ma sokan Limassolban vagy a támaszpontokon dolgoznak.",
+            "1974-ig a lakók többsége ciprusi török volt. A török invázió után északra költöztek, helyükre sok faluból érkezett görög ciprusi menekültek telepedtek le."
+          ]
+        },
+        {
+          "h": "Az öböl",
+          "p": [
+            "Út vezet délre az Avdimou-patak völgyének földjei között, az utolsó szakasz földút. A strand hosszú és nyitott: a Cyprus Alive kb. 1 km homokot ír, az All About Limassol városkalauz kb. 1,5 km homokot és kavicsot. A víz sekély. Van egy strandétterem napágyakkal, zuhanyokkal és mosdóval, szeles napokon pedig kite-szörfösök lepik el az öblöt.",
+            "A nyugati végén fekszik Melanda, kis öblöcske egy tavernával és rögtönzött stéggel a halászcsónakoknak. Mellette áll egy kis elhagyott mecset abból az időből, amikor Avdimou ciprusi török falu volt, a part közelében pedig régi szentjánoskenyér-raktárak romjai."
+          ]
+        },
+        {
+          "h": "Támaszponti föld és teknősök",
+          "p": ["Az öböl az akrotiri brit támaszpont területén van, és nyáron tengeri teknősök fészkelnek a homokjában; a támaszpontok Avdimout is az általuk figyelt strandok közé sorolják. A fészkelőstrandokon tilos a kutya, az éjszakai sátrazás, a tűzrakás és az erős fényű éjszakai buli, a strandvállalkozásoknak pedig 19:00 és 07:00 között el kell vinniük a napágyakat a vízpartról. Teknős vagy fészek zavarásáért akár 17 000 € bírság vagy három év börtön is járhat. A problémákat a támaszpontok rendőrségének jelentse az 1443-as számon."]
+        },
+        {
+          "h": "Mielőtt elindul",
+          "ul": [
+            "Hagyja el a Limassol–Paphosz autópályát az avdimoui lehajtónál, és hajtson délre a falun át.",
+            "Vigyen vizet és árnyékot: a strandéttermen kívül kevés a szolgáltatás.",
+            "Nem találtunk forrást, amely vízimentőt igazolna, ezért fürdés előtt keressen tornyot és zászlókat."
+          ]
+        },
+        {
+          "h": "Mi van a közelben",
+          "ul": [
+            "Pissouri falu és a Pissouri-öböl, néhány percre nyugatra az autópályán.",
+            "Az Aspro-fok, a fehér sziklák a Pissouri-öböl túlsó végén.",
+            "Episkopi és az ókori Kourion, kb. 13 km-re keletre."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Homokos az avdimoui strand?", "a": "A források eltérnek: a Cyprus Alive kb. 1 km homokot ír le, a limassoli városkalauz homokot és kavicsot. A víz sekély." },
+        { "q": "Vihetem a kutyámat az avdimoui strandra?", "a": "Nem. Az öböl a brit támaszpont földjén van, és a teknősök fészkelőstrandjain tilos a kutya." },
+        { "q": "Hogyan jutok el az avdimoui strandra?", "a": "Hagyja el a Limassol–Paphosz autópályát az avdimoui lehajtónál, és hajtson délre a falun át. Az út utolsó szakasza földút." }
+      ]
+    }
+  }
+}

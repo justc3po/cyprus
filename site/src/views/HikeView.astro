@@ -1,0 +1,125 @@
+---
+// One hiking trail with a longer text (data/trails/<id>.json): what the walk is like, how to get to the start, when to go,
+// photos on Instagram after a click, questions, sources and the trails nearby. Length, time, difficulty, height, water,
+// start point, status and the official sources come from data/hikes.ts, so the card in the list and this page never
+// differ. Like the list, it shows the start of the trail only, not its line. Schema: TouristAttraction, FAQ = visible text.
+import Base from "../layouts/Base.astro";
+import SectionTop from "../components/SectionTop.astro";
+import PlaceActs from "../components/PlaceActs.astro";
+import Arts from "../components/Arts.astro";
+import Explore from "../components/Explore.astro";
+import Faq from "../components/Faq.astro";
+import GuideBlock from "../components/GuideBlock.astro";
+import GuideLinks from "../components/GuideLinks.astro";
+import IgPost from "../components/IgPost.astro";
+import { hikeCover, hikeArts, sectionPic } from "../lib/covers";
+import { T, PLACES, latOf, lonOf, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
+import { faqLd, breadcrumbLd, abs } from "../lib/seo";
+import { HK, HK_LANGS, ht, tpt, urlHikes, urlHike, hikeMaps, hikesNear, num, hours, day, type HikesPage } from "../lib/hikes";
+import { PL, km } from "../lib/places";
+import { GD, coverBy } from "../lib/guides";
+import { GO } from "../lib/golf";
+import { CW } from "../i18n/cards";
+import { LI } from "../i18n";
+import { gemOf } from "../lib/gems";
+import { ogOf } from "../lib/og";
+
+interface Props { lang: Lang; page: Extract<HikesPage, { kind: "h" }> }
+const { lang, page } = Astro.props;
+const { h, p } = page;
+const t = T[lang], d = HK[lang], ix = d.index, u = d.ui, g = GD[lang].ui, w = GO[lang].ui, pu = PL[lang].ui, c = ht(h, lang), x = tpt(p, lang);
+const nf = new Intl.NumberFormat(LI[lang].locale);
+const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const when = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
+const alt = Object.fromEntries(HK_LANGS.map((l) => [l, urlHike(l, h.id)]));
+const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: ix.h1, path: urlHikes(lang) }, { name: c.name, path: urlHike(lang, h.id) }];
+const cover = hikeCover(h), og = ogOf(sectionPic.hikes, cover), art = hikeArts(h)[0], credit = coverBy(`hikes/hikes__${h.id}`);
+const [a, b] = hours(h.minutes, lang);
+const status = h.status.kind === "open" ? u.open : h.status.kind === "closed" ? u.closed(day(h.status.since, lang)) : u.partly(day(h.status.since, lang), h.status.until ? day(h.status.until, lang) : "");
+const facts: { k: string; v: string; href?: string; shut?: boolean }[] = [
+  { k: ix.cols.status, v: status, ...(h.status.kind !== "open" ? { href: h.status.source, shut: true } : {}) },
+  { k: ix.cols.level, v: u.levels[h.difficulty] },
+  { k: ix.cols.length, v: `${u.km(num(h.km, lang))}, ${(h.loop ? u.loop : u.linear).toLowerCase()}` },
+  { k: ix.cols.time, v: u.time(a, b) },
+  ...(h.alt ? [{ k: CW[lang].height, v: u.alt(nf.format(h.alt[0]), nf.format(h.alt[1])) }] : []),
+  ...(h.water != null ? [{ k: u.waterL, v: h.water ? u.water : u.waterNo }] : []),
+  ...(x.facts ?? []),
+  { k: ix.cols.area, v: u.regions[h.region] },
+  ...(h.forestryNo ? [{ k: u.numberL, v: String(h.forestryNo) }] : []),
+];
+const near = hikesNear(h);
+const town = PLACES.reduce((q, r) => (km(h.start.lat, h.start.lng, latOf(r), lonOf(r)) < km(h.start.lat, h.start.lng, latOf(q), lonOf(q)) ? r : q));
+const faq = x.faq ?? [];
+const hikeLd = {
+  "@context": "https://schema.org", "@type": "TouristAttraction", name: c.name, description: x.desc, url: abs(Astro.site, urlHike(lang, h.id)), ...(cover ? { image: abs(Astro.site, og) } : {}), hasMap: hikeMaps(h),
+  isAccessibleForFree: true, geo: { "@type": "GeoCoordinates", latitude: h.start.lat, longitude: h.start.lng }, address: { "@type": "PostalAddress", addressRegion: u.regions[h.region], addressCountry: "CY" },
+};
+const jsonld = [breadcrumbLd(Astro.site, crumbs), hikeLd, ...(faq.length ? [faqLd(faq)] : [])];
+const ig = !!h.posts?.length && !!c.photos, igWords = { own: pu.own, guest: pu.guest, frame: pu.frame };
+---
+<Base lang={lang} title={x.seoTitle} description={x.desc} path={urlHike(lang, h.id)} alt={alt} og={og} jsonld={jsonld}>
+  <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `hikes/${h.id}`)} tone={p.tone ?? "green"} title={c.name} kicker={c.kicker} lead={x.lead} crumbs={crumbs} cover={cover} alt={c.name} art={art} mark={h.popular ? u.popular : undefined}>
+    <PlaceActs map={hikeMaps(h)} mapLabel={u.start} lang={lang} photos={ig ? pu.load : undefined} />
+  </SectionTop>
+  {!cover && <Arts only={[art]} />}
+
+  <div class="grid2 bk">
+    <article class="card pad prose">{x.body.map((bl) => <GuideBlock b={bl} />)}</article>
+    <aside class="card pad facts" aria-labelledby="facts-h">
+      <h2 id="facts-h">{g.inShort}</h2>
+      <dl>
+        {facts.map((f) => <div><dt>{f.k}</dt><dd class:list={{ shut: f.shut }}>{f.href ? <a href={f.href} target="_blank" rel="noopener">{f.v}</a> : f.v}</dd></div>)}
+        <div><dt>{u.start}</dt><dd><a href={hikeMaps(h)} target="_blank" rel="noopener">{h.start.lat.toFixed(5)}, {h.start.lng.toFixed(5)}</a></dd></div>
+      </dl>
+      <p class="meta">{g.checked(when(p.checked))}</p>
+    </aside>
+  </div>
+
+  {ig && <section class="card pad photos" id="photos" aria-labelledby="ig-h">
+    <h2 id="ig-h">{g.photosH}</h2>
+    <p class="igtext">{c.photos}</p>
+    <button type="button" class="ig-all" hidden data-n={c.name} data-q={HK.en.hikes[h.id]!.name}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>{pu.load}</button>
+    <ul class="iggrid" hidden>{h.posts!.map((q) => <IgPost post={q} lang={lang} note={c.posts?.[q.id] ?? ""} words={igWords} />)}</ul>
+  </section>}
+
+  <GuideLinks lang={lang} kind="hike" path={h.id} />
+
+  {faq.length > 0 && <Faq title={g.faqH} items={faq} />}
+
+  <section class="card pad prose" aria-labelledby="src-h">
+    <h2 id="src-h">{ix.sourcesH}</h2>
+    <p>{ix.credit}</p>
+    <ul class="sources">
+      {h.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a></li>)}
+      {(p.sources ?? []).map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {w.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${when(q.date)}` : ""}</li>)}
+      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by)}</a></li>}
+    </ul>
+  </section>
+
+  <nav class="card pad more" aria-labelledby="near-h">
+    <h2 id="near-h">{u.nearH}</h2>
+    <ul>
+      {near.map(({ q }) => <li><a href={urlHike(lang, q.id)}>{ht(q, lang).name}</a> <span class="meta">{u.km(num(q.km, lang))} · {u.levels[q.difficulty]}</span></li>)}
+      <li><a href={urlPlace(lang, town)}>{w.weatherLink(nm(town, lang))}</a></li>
+      <li><a href={urlHikes(lang)}>{u.allH}</a></li>
+    </ul>
+  </nav>
+  <Explore lang={lang} here="hikes" place={town.slug} skip={["weather"]} />
+</Base>
+<style>
+  .bk { align-items: start }
+  .facts { display: flex; flex-direction: column; gap: 12px; position: sticky; top: calc(var(--hdr) + 8px) }
+  .facts dl { margin: 0; display: flex; flex-direction: column; gap: 10px }
+  .facts dt { color: var(--muted); font-size: 13px } .facts dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere }
+  .facts dd.shut, .facts dd.shut a { color: #a23b2a }
+  .facts .meta { margin: 0 }
+  .photos { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: calc(var(--hdr) + 24px) }
+  .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0; align-items: stretch }
+  .iggrid[hidden] { display: none }
+  .igtext { margin: 0; font-size: 17px; line-height: 1.55; max-width: 68ch }
+  .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
+  .ig-all:hover { filter: brightness(1.08) } .ig-all[hidden] { display: none }
+  .sources { padding-inline-start: 20px }
+  .more ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px } .more a { font-weight: 500 }
+  @media (max-width: 900px) { .facts { position: static; order: -1 } }
+</style>

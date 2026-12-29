@@ -16,7 +16,7 @@ import { BEACHES, urlBeach, beachMaps } from "./beaches";
 import { CLUBS as GOLF, urlGolfClub, golfMaps } from "./golf";
 import { SITES as DSITES, siteMaps, siteName, urlSite } from "./diving";
 import { PL, SPOTS_PUB, urlSpot, spotMaps } from "./places";
-import { HK, HIKES_PUB, urlHikes } from "./hikes";
+import { HK, HIKES_PUB, urlHike } from "./hikes";
 import { BARS, urlBar, barMaps } from "./rooftops";
 import { R as RENT, RENT_PAGES, urlRent } from "./rental";
 import { STAYS, card as stayCard, hrefOf, nameOf } from "./hotels";
@@ -68,7 +68,7 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "park": { const x = PARKS.find((q) => q.slug === a); return x && { name: x.name, href: urlPark(lang, x), map: parkMaps(x), site: x.site ?? undefined, cover: coverOf("waterparks", "waterparks", a) }; }
     case "night": { const x = VENUES.find((q) => q.slug === a); return x && { name: x.name, href: urlVenue(lang, x), map: venueMaps(x), site: x.site, fb: x.fb, cover: coverOf(...venueCover(x)) }; }
     case "rent": { const x = RENT_PAGES.find((q) => q.slug === a && q.kind === "airport"); return x && RENT[lang] && { name: RENT[lang].airport[x.slug].seoTitle.split(/\s*:/)[0], href: urlRent(lang, x.slug) }; }
-    case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
+    case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: urlHike(lang, a), cover: hikeCover(x) }; }
   }
 }
 /** An item of a guide with the map link, website and photo of its own page, or its own when it has no page here. */

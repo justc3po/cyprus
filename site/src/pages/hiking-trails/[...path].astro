@@ -1,8 +1,10 @@
 ---
 import HikesView from "../../views/HikesView.astro";
-import { HIKES_PUB } from "../../lib/hikes";
+import HikeView from "../../views/HikeView.astro";
+import { HIKES_PAGES, type HikesPage } from "../../lib/hikes";
 export function getStaticPaths() {
-  return HIKES_PUB.length ? [{ params: { path: undefined } }] : [];
+  return HIKES_PAGES.map((page) => ({ params: { path: page.path || undefined }, props: { page } }));
 }
+const { page } = Astro.props as { page: HikesPage };
 ---
-<HikesView lang="en" />
+{page.kind === "h" ? <HikeView lang="en" page={page} /> : <HikesView lang="en" />}

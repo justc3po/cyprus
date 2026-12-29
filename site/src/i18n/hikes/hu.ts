@@ -63,6 +63,11 @@ export const hikesHu = {
     partly: (d: S, u?: S) => (u ? `Részben lezárva ${d} és ${u} között` : `Részben lezárva ${d} óta`),
     seeH: "Útközben",
     popular: "Népszerű",
+    numberL: "Az ösvény száma (Erdészeti Hivatal)",
+    waterL: "Ivóvíz",
+    waterNo: "Útközben nincs",
+    nearH: "Közeli ösvények",
+    allH: "Ciprus összes túraútvonala",
   },
   hikes: {
     // ───── Troodos ─────

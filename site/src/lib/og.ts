@@ -19,8 +19,9 @@ const add = (name: string, path: string, url: string) => {
 };
 for (const [path, url] of Object.entries(covers)) {
   const [, section, town, slug, size] = path.match(/covers\/([^/]+)\/(.+?)__(.+)-(1000|640)\.avif$/)!;
-  // The smaller file only where there is no big one; trails have no pages of their own.
-  if (section === "hikes" || (size === "640" && covers[path.replace("-640.", "-1000.")])) continue;
+  // The smaller file only where there is no big one (trails have no big one). Pictures no page uses are dropped after
+  // the build (astro.config.mjs).
+  if (size === "640" && covers[path.replace("-640.", "-1000.")]) continue;
   add([section, ...(town === section ? [] : [town]), slug].join("-"), path, url);
 }
 for (const [path, img] of Object.entries(photos)) add(`photo-${path.match(/photos\/(.+)\.jpg$/)![1].replace("/", "-")}`, path, img.src);
