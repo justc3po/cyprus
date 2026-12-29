@@ -95,7 +95,7 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
   </head>
   <body class={shell === "site" ? undefined : shell}>
     <a class="skip" href="#main">{T[lang].ui.skip}</a>
-    <SiteHeader lang={lang} alt={alt ?? homes} over={shell === "home"} />
+    <SiteHeader lang={lang} alt={alt ? { ...homes, ...alt } : homes} over={shell === "home"} />
     {shell === "site" ? Astro.slots.has("top") ? <main id="main" tabindex="-1"><slot name="top" /><div class="wrap"><slot /></div></main> : <main id="main" class="wrap" tabindex="-1"><slot /></main> : <main id="main" tabindex="-1"><slot /></main>}
     <Footer lang={lang} />
     <Consent lang={lang} />

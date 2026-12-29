@@ -63,8 +63,10 @@ for (const p of pages) {
   else if (p.canonical !== p.url) err(rel, `canonical ${p.canonical} ≠ ${p.url}`);
   // hreflang: en, ru, x-default, targets exist and link back
   if (p.index) {
-    for (const l of [...LANGS, "x-default"]) if (!p.alts[l]) err(rel, `no hreflang ${l}`);
     const own = rel.match(/^([a-z]{2})\//)?.[1] ?? "en";
+    // a page written for one language only (a guide with `only`) names just itself
+    const single = Object.keys(p.alts).length === 1 && p.alts[own] === p.url;
+    if (!single) for (const l of [...LANGS, "x-default"]) if (!p.alts[l]) err(rel, `no hreflang ${l}`);
     if (!new RegExp(`<html lang="${own}"`).test(h)) err(rel, `<html lang> is not ${own}`);
     for (const [l, u] of Object.entries(p.alts)) {
       const q = byUrl.get(u);

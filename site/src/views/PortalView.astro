@@ -30,13 +30,14 @@ import { BB, BEER_AREAS, BEER_PAGES, PUBS, inBeerArea, urlBeer, urlPub } from ".
 import { NT, NIGHT_AREAS, NIGHT_PAGES, VENUES, inNightArea, urlNight } from "../lib/night";
 import { DV, DIVE_AREAS, DIVE_PAGES, SITES as DSITES, inDiveArea, siteName, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { HO, STAYS, STAY_AREAS, fill, inStayArea, urlHotels, vals as stayVals } from "../lib/hotels";
-import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
+import { GD, guidesIn, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
+const GUIDES = guidesIn(lang);
 const t = T[lang], h = pt(lang), fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const files = import.meta.glob<ImageMetadata>("../assets/photos/*.jpg", { eager: true, import: "default" });
 const img = (slug: string) => files[`../assets/photos/${slug}.jpg`];

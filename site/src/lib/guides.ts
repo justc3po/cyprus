@@ -21,7 +21,7 @@ import { BARS, urlBar, barMaps } from "./rooftops";
 import { R as RENT, RENT_PAGES, urlRent } from "./rental";
 import { STAYS, card as stayCard, hrefOf, nameOf } from "./hotels";
 import { PARKS, urlPark, parkMaps } from "./waterparks";
-import { VENUES, urlVenue, venueMaps } from "./night";
+import { VENUES, urlVenue, venueCover, venueMaps } from "./night";
 import COVERS from "../data/covers.json";
 
 const mods = import.meta.glob<Record<string, GuidesDict>>("../i18n/guides/[a-z][a-z].ts", { eager: true });
@@ -32,12 +32,19 @@ for (const [path, mod] of Object.entries(mods)) {
 }
 export const GUIDE_LANGS = LANGS.filter((l) => GD[l.code]).map((l) => l.code);
 const complete = (text: Partial<Record<string, unknown>>) => (import.meta.env.DEV || GUIDE_LANGS.length === LANGS.length) && GUIDE_LANGS.length > 0 && GUIDE_LANGS.every((l) => text[l]);
-/** Published guides, newest first. */
-export const GUIDES: Guide[] = ALL_GUIDES.filter((g) => complete(g.text)).sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+const newest = (a: Guide, b: Guide) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug);
+/** Published guides in every language, newest first. */
+export const GUIDES: Guide[] = ALL_GUIDES.filter((g) => !g.only && complete(g.text)).sort(newest);
+/** Guides written for one language only (`only`), published in that language. */
+export const ONLY_GUIDES: Guide[] = ALL_GUIDES.filter((g) => g.only && GUIDE_LANGS.includes(g.only as L) && g.text[g.only]).sort(newest);
+/** The guides a reader of this language sees: the common ones and those written for that language. */
+export const guidesIn = (lang: Lang): Guide[] => [...GUIDES, ...ONLY_GUIDES.filter((g) => g.only === lang)].sort(newest);
+/** Whether a guide page exists in this language. */
+export const pageIn = (page: GuidePage, lang: Lang) => page.kind !== "g" || !page.g.only || page.g.only === lang;
 export const gdt = (g: Guide, lang: Lang) => g.text[lang] as GuideText;
 
 export type GuidePage = { kind: "index"; path: "" } | { kind: "g"; path: string; g: Guide };
-export const GUIDE_PAGES: GuidePage[] = GUIDES.length ? [{ kind: "index", path: "" }, ...GUIDES.map((g): GuidePage => ({ kind: "g", path: g.slug, g }))] : [];
+export const GUIDE_PAGES: GuidePage[] = GUIDES.length ? [{ kind: "index", path: "" }, ...[...GUIDES, ...ONLY_GUIDES].map((g): GuidePage => ({ kind: "g", path: g.slug, g }))] : [];
 export const urlGuides = (lang: Lang, path = "") => `${prefix(lang)}/guides/${path ? `${path}/` : ""}`;
 export const urlGuide = (lang: Lang, g: Guide) => urlGuides(lang, g.slug);
 
@@ -59,7 +66,7 @@ export function target(r: Ref, lang: Lang): Target | undefined {
     case "roof": { const x = BARS.find((q) => q.slug === a); return x && { name: x.name, href: urlBar(lang, x), map: barMaps(x), site: x.site, fb: x.fb, cover: coverOf("rooftops", "rooftops", a) }; }
     case "hotel": { const x = STAYS.find((q) => q.id === a); if (!x) return undefined; const c = stayCard(x, lang); return { name: nameOf(x, lang), href: hrefOf(x, lang), map: c.map, site: c.site, cover: c.cover }; }
     case "park": { const x = PARKS.find((q) => q.slug === a); return x && { name: x.name, href: urlPark(lang, x), map: parkMaps(x), site: x.site ?? undefined, cover: coverOf("waterparks", "waterparks", a) }; }
-    case "night": { const x = VENUES.find((q) => q.slug === a); return x && { name: x.name, href: urlVenue(lang, x), map: venueMaps(x), site: x.site, fb: x.fb, cover: coverOf("night", "night", a) }; }
+    case "night": { const x = VENUES.find((q) => q.slug === a); return x && { name: x.name, href: urlVenue(lang, x), map: venueMaps(x), site: x.site, fb: x.fb, cover: coverOf(...venueCover(x)) }; }
     case "rent": { const x = RENT_PAGES.find((q) => q.slug === a && q.kind === "airport"); return x && RENT[lang] && { name: RENT[lang].airport[x.slug].seoTitle.split(/\s*:/)[0], href: urlRent(lang, x.slug) }; }
     case "hike": { const x = HIKES_PUB.find((q) => q.id === a); return x && { name: HK[lang].hikes[a].name, href: `${urlHikes(lang)}#${a}`, cover: hikeCover(x) }; }
   }

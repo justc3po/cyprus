@@ -1,5 +1,6 @@
 {
   "slug": "visa-for-cyprus",
+  "only": "ru",
   "section": "places",
   "tone": "sand",
   "art": [
@@ -14,38 +15,28 @@
   ],
   "items": [
     {
-      "id": "eu",
-      "name": "Citizens of the EU, Norway, Iceland, Liechtenstein and Switzerland",
+      "id": "schengen-multi",
+      "name": "Schengen visa, two or more entries",
       "art": "plane"
     },
     {
-      "id": "visa-free",
-      "name": "UK, US, Canada, Australia, Israel, Ukraine, Georgia and others",
+      "id": "schengen-single",
+      "name": "Single-entry Schengen visa",
       "art": "plane"
     },
     {
-      "id": "schengen",
-      "name": "Holders of a Schengen visa or an EU residence permit",
+      "id": "cyprus-visa",
+      "name": "Cyprus national visa",
       "art": "plane"
     },
     {
-      "id": "russians",
-      "name": "Citizens of Russia",
-      "art": "plane"
-    },
-    {
-      "id": "other-visa",
-      "name": "Belarus, Kazakhstan, Armenia, India, China and other countries",
-      "art": "plane"
-    },
-    {
-      "id": "turkey",
-      "name": "Citizens of Turkey and Azerbaijan",
+      "id": "eu-permit",
+      "name": "EU residence permit or D visa",
       "art": "plane"
     },
     {
       "id": "north",
-      "name": "Arriving through the north (Ercan airport, Kyrenia, Famagusta)",
+      "name": "Arriving through Ercan",
       "art": "ruins"
     }
   ],
@@ -74,6 +65,12 @@
       "name": "Embassy of Cyprus in Moscow: announcements",
       "url": "https://www.gov.cy/mfa-embassymoscow/en/announcement/",
       "date": "2026-12-17"
+    },
+    {
+      "kind": "site",
+      "name": "BLS International: Cyprus visa centres in Russia",
+      "url": "https://blscyprusvisa.ru/",
+      "date": "2026-12-28"
     },
     {
       "kind": "official",
@@ -155,563 +152,108 @@
     },
     {
       "kind": "news",
-      "name": "Travelweek: ETIAS on track for Q2 2027",
-      "url": "https://www.travelweek.ca/news/destinations/long-delayed-etias-now-on-track-for-q2-2027-but-no-firm-date-yet/",
-      "date": "2026-12"
+      "name": "РИА Новости: визовые центры Кипра в России возобновили работу",
+      "url": "https://ria.ru/20260702/es-2102405167.html",
+      "date": "2026-07-02"
+    },
+    {
+      "kind": "official",
+      "name": "Council of the EU: Commission guidelines on visas for Russian nationals, C(2026) 9300",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17507-2026-INIT/en/pdf",
+      "date": "2026-12-21"
     }
   ],
   "date": "2026-12-28",
   "checked": "2026-12-28",
   "text": {
-    "en": {
-      "crumb": "Visa for Cyprus",
-      "h1": "Visa for Cyprus in 2027: who needs one, Schengen visas and how to apply",
-      "seoTitle": "Visa for Cyprus 2027: who needs one, Schengen, Russians",
-      "desc": "Who needs a visa for Cyprus, when a Schengen visa is enough, how Russians and others apply, the 90/180 rule, the north, and what Schengen will change.",
-      "kicker": "Not in Schengen yet: its own visa, its own 90 days, and Schengen visas accepted",
-      "lead": "Cyprus is in the EU but not yet in the Schengen area, so it has its own entry rules. Citizens of the EU and of most Western countries come without a visa for up to 90 days. Travellers who need a visa can come either with a Cyprus visa or with a valid Schengen visa for two or more entries. There is no online visa and no visa on arrival any more. Below is who needs what, how to apply, and what is about to change.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Not yet; target 1 July 2027, not decided"
-        },
-        {
-          "k": "Short stay",
-          "v": "Up to 90 days in any 180, counted apart from Schengen"
-        },
-        {
-          "k": "Schengen visa",
-          "v": "Accepted if valid for two or more entries"
-        },
-        {
-          "k": "Cyprus visa fee",
-          "v": "€90; children 6–12 €45; under 6 free"
-        },
-        {
-          "k": "Decision",
-          "v": "Usually within 15 days, up to 45"
-        },
-        {
-          "k": "Online visa (pro-visa)",
-          "v": "Not available since 2022"
-        },
-        {
-          "k": "Legal entry points",
-          "v": "Larnaca and Paphos airports; Larnaca, Limassol, Paphos and Latsi ports"
-        }
-      ],
-      "body": [
-        {
-          "h": "Cyprus and Schengen",
-          "p": [
-            "Cyprus is the only EU country that has to join Schengen but has not done so yet. On 1 December 2026 the European Commission found that it meets all the conditions. Now all EU governments must agree, and Cyprus is aiming for 1 July 2027. As of 28 December 2026 there is no decision and no fixed date.",
-            "Until then three things hold. A Cyprus visa or residence permit is valid only for Cyprus, not for the rest of Europe. Passports and ID cards are checked on every flight between Cyprus and Schengen countries. And the 90 days in 180 are counted separately: days in Cyprus do not use up your Schengen days, and Schengen days do not count in Cyprus."
-          ]
-        },
-        {
-          "h": "The 90/180 rule",
-          "p": [
-            "Visitors who do not need a visa, and holders of a short-stay visa, may stay up to 90 days in any 180-day period. The EU's online calculator works for counting. Days spent in the north of the island count too. Overstaying can lead to questioning when you leave, a place on the stop list and a ban of up to five years."
-          ]
-        }
-      ],
-      "itemsH": "Who needs what",
-      "itemsP": "Find yourself in the list. The rules come from the Cyprus Ministry of Foreign Affairs, the Cyprus embassies and the British government's travel advice, read in December 2026.",
-      "items": {
-        "eu": {
-          "n": "Citizens of the EU, Norway, Iceland, Liechtenstein and Switzerland",
-          "k": "No visa. An ID card with a photo is enough",
-          "p": [
-            "You can come with a national ID card or a passport. To live in Cyprus for longer than three months, you register with the Migration Department."
-          ],
-          "chips": [
-            "No visa",
-            "ID card"
-          ]
-        },
-        "visa-free": {
-          "n": "UK, US, Canada, Australia, Israel, Ukraine, Georgia and others",
-          "k": "No visa for up to 90 days in 180",
-          "p": [
-            "Cyprus uses the EU's list of countries whose citizens need no visa. Besides the UK, the US, Canada, Australia, Israel and Japan, it includes holders of biometric passports of Ukraine, Georgia, Moldova, Serbia, Albania and the other Western Balkan states. Ukrainians with an old, non-biometric passport need a visa, at a reduced fee of €35.",
-            "At the border you may be asked for a return or onward ticket and proof that you have enough money for the stay. Working needs a permit."
-          ],
-          "chips": [
-            "No visa",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Holders of a Schengen visa or an EU residence permit",
-          "k": "No Cyprus visa needed if the Schengen visa allows two or more entries",
-          "p": [
-            "Cyprus lets in holders of a valid Schengen visa for two or multiple entries, as well as holders of a national visa or residence permit of a Schengen country. The London High Commission adds national visas and permits of Bulgaria, Croatia and Romania. You can stay up to 90 days in 180, and only while the visa is valid.",
-            "A single-entry Schengen visa is not enough. Whether a double-entry visa with one entry already used still counts is not stated anywhere official, so do not rely on it. Cyprus itself does not require you to visit the country that issued the visa first, but the issuing country may check where your main trip went the next time you apply."
-          ],
-          "chips": [
-            "2+ entries",
-            "Not single-entry"
-          ]
-        },
-        "russians": {
-          "n": "Citizens of Russia",
-          "k": "A paper Cyprus visa or a Schengen visa for two or more entries",
-          "p": [
-            "The online pro-visa, which Russians used from 2009, stopped in 2022 together with direct flights. The embassy in Moscow states that electronic applications are not accepted. You apply on paper: at the embassy in Moscow, the consulates in St Petersburg, Yekaterinburg and Krasnodar, or at the BLS International visa centres in Moscow, St Petersburg, Yekaterinburg, Kazan, Samara, Nizhny Novgorod, Rostov-on-Don and Novosibirsk.",
-            "The fee is €90 for adults, €45 for children aged 6 to 12 and free under 6, paid in roubles. BLS adds a service fee of about €5. Fingerprints are taken. You need travel insurance of at least €30,000, and the embassy refuses policies from insurers under EU sanctions. Apply no earlier than six months before the trip and at least 15 days before it. A decision usually takes up to 15 days, sometimes up to 45.",
-            "Since November 2025 the EU has issued Russians mostly single-entry visas. Cyprus said this matters little for its own national visas, but it has not said whether it still issues multiple-entry ones. A valid Schengen visa for two or more entries still works for Cyprus."
-          ],
-          "chips": [
-            "€90",
-            "Paper only",
-            "Fingerprints"
-          ]
-        },
-        "other-visa": {
-          "n": "Belarus, Kazakhstan, Armenia, India, China and other countries",
-          "k": "A Cyprus visa or a Schengen visa for two or more entries",
-          "p": [
-            "Belarusians apply through the embassy in Moscow or the BLS centre in Minsk, and pay €35. Armenians also pay €35. Kazakhs apply at the embassy in Astana or the BLS centres in Astana and Almaty, and Indians at the VFS Global centres; both pay €90. A Schengen visa for two or more entries, or an EU residence permit, replaces the Cyprus visa for them too."
-          ],
-          "chips": [
-            "€35–90"
-          ]
-        },
-        "turkey": {
-          "n": "Citizens of Turkey and Azerbaijan",
-          "k": "Always a Cyprus visa",
-          "p": [
-            "They cannot use a Schengen visa or an EU residence permit to enter the Republic of Cyprus and must apply for a Cyprus national visa. Family members of EU citizens are the exception."
-          ],
-          "chips": [
-            "Cyprus visa only"
-          ]
-        },
-        "north": {
-          "n": "Arriving through the north (Ercan airport, Kyrenia, Famagusta)",
-          "k": "Not a legal entry into the Republic of Cyprus",
-          "p": [
-            "For the Republic of Cyprus, Ercan airport and the ports of Kyrenia and Famagusta are illegal ports of entry. If you arrive there and then cross the Green Line south, the authorities may treat it as illegal entry. The British government warns this can mean a fine, refusal of entry or exit, or not being allowed to cross back.",
-            "Travellers who need a visa will be turned back at the crossing points without a Cyprus visa or a qualifying Schengen document. Staying in the north can also lead to a Cyprus visa being refused or cancelled. After Schengen accession, people who arrive in the north are expected to lose the right to fly on to Europe from Larnaca or Paphos."
-          ],
-          "chips": [
-            "Risky",
-            "Visa still needed"
-          ]
-        }
-      },
-      "table": {
-        "h": "Visa rules in one table",
-        "note": "Short stays only, as of 28 December 2026. Rules can change; check with the Cyprus embassy before you travel.",
-        "cols": [
-          "Who",
-          "Visa for Cyprus",
-          "Instead of a visa"
-        ],
-        "rows": {
-          "eu": [
-            "No",
-            "ID card or passport"
-          ],
-          "visa-free": [
-            "No, up to 90/180 days",
-            "Passport"
-          ],
-          "schengen": [
-            "No",
-            "Schengen visa for 2+ entries or EU residence permit"
-          ],
-          "russians": [
-            "Yes, €90",
-            "Schengen visa for 2+ entries"
-          ],
-          "other-visa": [
-            "Yes, €35–90",
-            "Schengen visa for 2+ entries"
-          ],
-          "turkey": [
-            "Yes",
-            "Nothing replaces it"
-          ],
-          "north": [
-            "As for your passport",
-            "Entry is not legal for the Republic"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Documents at the border",
-          "p": [
-            "Your passport should be less than ten years old and valid for at least three months after you leave. Visa applicants need two blank pages. Third-country nationals still get a stamp on entry and exit, because the EU's new Entry/Exit System is not used in Cyprus yet; if the officer forgets the stamp, keep your boarding passes. You must declare cash of €10,000 or more. Meat and dairy products may not be brought in from outside the EU, except baby food.",
-            "A child travelling with one parent should carry the other parent's written consent. The Cyprus police ask for it, and a notarised letter avoids questions."
-          ]
-        },
-        {
-          "h": "What changes in 2027",
-          "p": [
-            "ETIAS, the EU's online travel permit for visa-free visitors, covers Cyprus too. It is expected in the second quarter of 2027 and will cost €20; there is no exact date yet. The Entry/Exit System, which records fingerprints and photos at the border, should be tested in Cyprus from March 2027. If Cyprus joins Schengen, a Cyprus visa will also be valid for the rest of the Schengen area, and the checks on flights to Athens or Berlin will end."
-          ]
-        },
-        {
-          "h": "Staying longer",
-          "p": [
-            "To stay beyond 90 days you need a residence permit from the Migration Department, applied for in Cyprus. Visitors who do not work can get a temporary residence permit, usually for a year. The digital nomad visa is for non-EU citizens who work remotely for employers or clients abroad and earn at least €3,500 a month after tax; check with the Migration Department whether new applications are being accepted."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Do I need a visa for Cyprus if I have a Schengen visa?",
-          "a": "No, if the Schengen visa is valid and allows two or more entries. A single-entry Schengen visa is not enough. Citizens of Turkey and Azerbaijan always need a Cyprus visa."
-        },
-        {
-          "q": "Is Cyprus in the Schengen area?",
-          "a": "Not yet. The European Commission confirmed in December 2026 that Cyprus is ready; Cyprus aims for 1 July 2027, but all EU countries must agree first."
-        },
-        {
-          "q": "Can Russians still get a pro-visa for Cyprus?",
-          "a": "No. The online pro-visa stopped in 2022. Russians apply for a paper visa at the embassy, the consulates or the BLS visa centres, or travel on a Schengen visa for two or more entries."
-        },
-        {
-          "q": "How much does a Cyprus visa cost?",
-          "a": "€90 for adults, €45 for children aged 6 to 12, free under 6. Citizens of Belarus, Armenia and Ukraine (with an old passport) pay €35."
-        },
-        {
-          "q": "Do days in Cyprus count towards the Schengen 90 days?",
-          "a": "No. Cyprus counts its own 90 days in 180, separately from the Schengen area, until it joins Schengen."
-        },
-        {
-          "q": "Can I fly to Ercan in the north and cross to the south?",
-          "a": "It is risky. The Republic of Cyprus considers Ercan an illegal port of entry, so crossing south after arriving there can be treated as illegal entry. Travellers who need a visa still need a Cyprus visa or a qualifying Schengen document to cross."
-        }
-      ]
-    },
-    "el": {
-      "crumb": "Βίζα για την Κύπρο",
-      "h1": "Βίζα για την Κύπρο το 2027: ποιος χρειάζεται, βίζα Σένγκεν και πώς γίνεται η αίτηση",
-      "seoTitle": "Βίζα για την Κύπρο 2027: ποιος χρειάζεται, Σένγκεν, Ρώσοι",
-      "desc": "Ποιος χρειάζεται βίζα για την Κύπρο, πότε αρκεί η βίζα Σένγκεν, πώς κάνουν αίτηση οι Ρώσοι και άλλοι, ο κανόνας 90/180, ο βορράς και τι αλλάζει.",
-      "kicker": "Ακόμη εκτός Σένγκεν: δική της βίζα, δικές της 90 ημέρες, και γίνονται δεκτές βίζες Σένγκεν",
-      "lead": "Η Κύπρος είναι στην ΕΕ αλλά ακόμη όχι στον χώρο Σένγκεν, γι' αυτό έχει δικούς της κανόνες εισόδου. Οι πολίτες της ΕΕ και των περισσότερων δυτικών χωρών έρχονται χωρίς βίζα για έως 90 ημέρες. Όσοι χρειάζονται βίζα μπορούν να έρθουν είτε με κυπριακή βίζα είτε με ισχύουσα βίζα Σένγκεν για δύο ή περισσότερες εισόδους. Ηλεκτρονική βίζα και βίζα κατά την άφιξη δεν υπάρχουν πια. Παρακάτω: ποιος χρειάζεται τι, πώς γίνεται η αίτηση και τι πρόκειται να αλλάξει.",
-      "facts": [
-        {
-          "k": "Σένγκεν",
-          "v": "Όχι ακόμη· στόχος η 1η Ιουλίου 2027, χωρίς απόφαση"
-        },
-        {
-          "k": "Σύντομη διαμονή",
-          "v": "Έως 90 ημέρες σε κάθε 180, χωριστά από τη Σένγκεν"
-        },
-        {
-          "k": "Βίζα Σένγκεν",
-          "v": "Γίνεται δεκτή αν ισχύει για δύο ή περισσότερες εισόδους"
-        },
-        {
-          "k": "Τέλος κυπριακής βίζας",
-          "v": "90 €· παιδιά 6–12 ετών 45 €· κάτω των 6 δωρεάν"
-        },
-        {
-          "k": "Απόφαση",
-          "v": "Συνήθως εντός 15 ημερών, έως 45"
-        },
-        {
-          "k": "Ηλεκτρονική βίζα (pro-visa)",
-          "v": "Δεν διατίθεται από το 2022"
-        },
-        {
-          "k": "Νόμιμα σημεία εισόδου",
-          "v": "Αεροδρόμια Λάρνακας και Πάφου· λιμάνια Λάρνακας, Λεμεσού, Πάφου και Λατσιού"
-        }
-      ],
-      "body": [
-        {
-          "h": "Η Κύπρος και η Σένγκεν",
-          "p": [
-            "Η Κύπρος είναι η μόνη χώρα της ΕΕ που οφείλει να ενταχθεί στη Σένγκεν αλλά δεν το έχει κάνει ακόμη. Την 1η Δεκεμβρίου 2026 η Ευρωπαϊκή Επιτροπή διαπίστωσε ότι πληροί όλες τις προϋποθέσεις. Τώρα πρέπει να συμφωνήσουν όλες οι κυβερνήσεις της ΕΕ, και η Κύπρος στοχεύει στην 1η Ιουλίου 2027. Στις 28 Δεκεμβρίου 2026 δεν υπάρχει ούτε απόφαση ούτε σταθερή ημερομηνία.",
-            "Μέχρι τότε ισχύουν τρία πράγματα. Η κυπριακή βίζα ή άδεια διαμονής ισχύει μόνο για την Κύπρο, όχι για την υπόλοιπη Ευρώπη. Διαβατήρια και ταυτότητες ελέγχονται σε κάθε πτήση μεταξύ Κύπρου και χωρών Σένγκεν. Και οι 90 ημέρες στις 180 μετρούν χωριστά: οι ημέρες στην Κύπρο δεν καταναλώνουν τις ημέρες Σένγκεν, και οι ημέρες Σένγκεν δεν μετρούν στην Κύπρο."
-          ]
-        },
-        {
-          "h": "Ο κανόνας 90/180",
-          "p": [
-            "Όσοι δεν χρειάζονται βίζα και οι κάτοχοι βίζας σύντομης διαμονής μπορούν να μείνουν έως 90 ημέρες σε οποιαδήποτε περίοδο 180 ημερών. Για τον υπολογισμό χρησιμεύει ο ηλεκτρονικός υπολογιστής της ΕΕ. Μετρούν και οι ημέρες στον βορρά του νησιού. Η υπέρβαση μπορεί να οδηγήσει σε ερωτήσεις κατά την αναχώρηση, εγγραφή στον κατάλογο αποτροπής και απαγόρευση εισόδου έως πέντε χρόνια."
-          ]
-        }
-      ],
-      "itemsH": "Ποιος χρειάζεται τι",
-      "itemsP": "Βρείτε την περίπτωσή σας στη λίστα. Οι κανόνες προέρχονται από το Υπουργείο Εξωτερικών της Κύπρου, τις κυπριακές πρεσβείες και τις ταξιδιωτικές οδηγίες της βρετανικής κυβέρνησης, όπως ήταν τον Δεκέμβριο του 2026.",
-      "items": {
-        "eu": {
-          "n": "Πολίτες της ΕΕ, της Νορβηγίας, της Ισλανδίας, του Λιχτενστάιν και της Ελβετίας",
-          "k": "Χωρίς βίζα. Αρκεί ταυτότητα με φωτογραφία",
-          "p": [
-            "Μπορείτε να έρθετε με εθνική ταυτότητα ή διαβατήριο. Για να ζήσετε στην Κύπρο περισσότερο από τρεις μήνες, εγγράφεστε στο Τμήμα Μετανάστευσης."
-          ],
-          "chips": [
-            "Χωρίς βίζα",
-            "Ταυτότητα"
-          ]
-        },
-        "visa-free": {
-          "n": "Ηνωμένο Βασίλειο, ΗΠΑ, Καναδάς, Αυστραλία, Ισραήλ, Ουκρανία, Γεωργία και άλλες",
-          "k": "Χωρίς βίζα για έως 90 ημέρες στις 180",
-          "p": [
-            "Η Κύπρος εφαρμόζει τη λίστα της ΕΕ με τις χώρες των οποίων οι πολίτες δεν χρειάζονται βίζα. Εκτός από το Ηνωμένο Βασίλειο, τις ΗΠΑ, τον Καναδά, την Αυστραλία, το Ισραήλ και την Ιαπωνία, περιλαμβάνει κατόχους βιομετρικών διαβατηρίων της Ουκρανίας, της Γεωργίας, της Μολδαβίας, της Σερβίας, της Αλβανίας και των άλλων χωρών των Δυτικών Βαλκανίων. Οι Ουκρανοί με παλιό, μη βιομετρικό διαβατήριο χρειάζονται βίζα, με μειωμένο τέλος 35 €.",
-            "Στα σύνορα μπορεί να σας ζητηθεί εισιτήριο επιστροφής ή συνέχισης του ταξιδιού και απόδειξη ότι έχετε αρκετά χρήματα για τη διαμονή. Για εργασία χρειάζεται άδεια."
-          ],
-          "chips": [
-            "Χωρίς βίζα",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Κάτοχοι βίζας Σένγκεν ή άδειας διαμονής της ΕΕ",
-          "k": "Δεν χρειάζεται κυπριακή βίζα αν η βίζα Σένγκεν επιτρέπει δύο ή περισσότερες εισόδους",
-          "p": [
-            "Η Κύπρος δέχεται κατόχους ισχύουσας βίζας Σένγκεν για δύο ή πολλαπλές εισόδους, καθώς και κατόχους εθνικής βίζας ή άδειας διαμονής χώρας Σένγκεν. Η Ύπατη Αρμοστεία στο Λονδίνο προσθέτει τις εθνικές βίζες και άδειες της Βουλγαρίας, της Κροατίας και της Ρουμανίας. Μπορείτε να μείνετε έως 90 ημέρες στις 180 και μόνο όσο ισχύει η βίζα.",
-            "Η βίζα Σένγκεν μίας εισόδου δεν αρκεί. Αν μετράει βίζα δύο εισόδων με τη μία ήδη χρησιμοποιημένη δεν αναφέρεται πουθενά επίσημα, οπότε μη βασίζεστε σε αυτό. Η ίδια η Κύπρος δεν απαιτεί να επισκεφθείτε πρώτα τη χώρα που εξέδωσε τη βίζα, αλλά εκείνη η χώρα μπορεί να ελέγξει πού έγινε το κύριο ταξίδι σας στην επόμενη αίτηση."
-          ],
-          "chips": [
-            "2+ είσοδοι",
-            "Όχι μίας εισόδου"
-          ]
-        },
-        "russians": {
-          "n": "Πολίτες της Ρωσίας",
-          "k": "Κυπριακή βίζα σε χαρτί ή βίζα Σένγκεν για δύο ή περισσότερες εισόδους",
-          "p": [
-            "Η ηλεκτρονική pro-visa, που χρησιμοποιούσαν οι Ρώσοι από το 2009, σταμάτησε το 2022 μαζί με τις απευθείας πτήσεις. Η πρεσβεία στη Μόσχα αναφέρει ότι ηλεκτρονικές αιτήσεις δεν γίνονται δεκτές. Η αίτηση γίνεται σε χαρτί: στην πρεσβεία στη Μόσχα, στα προξενεία στην Αγία Πετρούπολη, στο Αικατερίνμπουργκ και στο Κρασνοντάρ ή στα κέντρα θεωρήσεων της BLS International σε Μόσχα, Αγία Πετρούπολη, Αικατερίνμπουργκ, Καζάν, Σαμάρα, Νίζνι Νόβγκοροντ, Ροστόβ επί του Ντον και Νοβοσιμπίρσκ.",
-            "Το τέλος είναι 90 € για ενήλικες, 45 € για παιδιά 6 έως 12 ετών και δωρεάν κάτω των 6, πληρωτέο σε ρούβλια. Η BLS προσθέτει τέλος υπηρεσίας περίπου 5 €. Λαμβάνονται δακτυλικά αποτυπώματα. Χρειάζεται ταξιδιωτική ασφάλιση τουλάχιστον 30.000 €, και η πρεσβεία απορρίπτει συμβόλαια ασφαλιστών που υπόκεινται σε κυρώσεις της ΕΕ. Η αίτηση γίνεται όχι νωρίτερα από έξι μήνες πριν από το ταξίδι και τουλάχιστον 15 ημέρες πριν. Η απόφαση συνήθως βγαίνει έως σε 15 ημέρες, μερικές φορές έως σε 45.",
-            "Από τον Νοέμβριο του 2025 η ΕΕ εκδίδει στους Ρώσους κυρίως βίζες μίας εισόδου. Η Κύπρος είπε ότι αυτό επηρεάζει ελάχιστα τις δικές της εθνικές βίζες, αλλά δεν έχει πει αν εκδίδει ακόμη βίζες πολλαπλών εισόδων. Μια ισχύουσα βίζα Σένγκεν για δύο ή περισσότερες εισόδους εξακολουθεί να ισχύει για την Κύπρο."
-          ],
-          "chips": [
-            "90 €",
-            "Μόνο σε χαρτί",
-            "Δακτυλικά αποτυπώματα"
-          ]
-        },
-        "other-visa": {
-          "n": "Λευκορωσία, Καζακστάν, Αρμενία, Ινδία, Κίνα και άλλες χώρες",
-          "k": "Κυπριακή βίζα ή βίζα Σένγκεν για δύο ή περισσότερες εισόδους",
-          "p": [
-            "Οι Λευκορώσοι κάνουν αίτηση μέσω της πρεσβείας στη Μόσχα ή του κέντρου BLS στο Μινσκ και πληρώνουν 35 €. Και οι Αρμένιοι πληρώνουν 35 €. Οι Καζάκοι κάνουν αίτηση στην πρεσβεία στην Αστάνα ή στα κέντρα BLS στην Αστάνα και στο Αλμάτι, και οι Ινδοί στα κέντρα της VFS Global· και οι δύο πληρώνουν 90 €. Βίζα Σένγκεν για δύο ή περισσότερες εισόδους ή άδεια διαμονής της ΕΕ αντικαθιστά την κυπριακή βίζα και για αυτούς."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Πολίτες της Τουρκίας και του Αζερμπαϊτζάν",
-          "k": "Πάντα κυπριακή βίζα",
-          "p": [
-            "Δεν μπορούν να χρησιμοποιήσουν βίζα Σένγκεν ή άδεια διαμονής της ΕΕ για να εισέλθουν στην Κυπριακή Δημοκρατία και πρέπει να ζητήσουν κυπριακή εθνική βίζα. Εξαίρεση αποτελούν τα μέλη οικογένειας πολιτών της ΕΕ."
-          ],
-          "chips": [
-            "Μόνο κυπριακή βίζα"
-          ]
-        },
-        "north": {
-          "n": "Άφιξη από τον βορρά (αεροδρόμιο της Τύμβου, Κερύνεια, Αμμόχωστος)",
-          "k": "Δεν είναι νόμιμη είσοδος στην Κυπριακή Δημοκρατία",
-          "p": [
-            "Για την Κυπριακή Δημοκρατία, το αεροδρόμιο της Τύμβου (Ercan) και τα λιμάνια της Κερύνειας και της Αμμοχώστου είναι παράνομα σημεία εισόδου. Αν φτάσετε εκεί και μετά περάσετε την Πράσινη Γραμμή προς τον νότο, οι αρχές μπορεί να το θεωρήσουν παράνομη είσοδο. Η βρετανική κυβέρνηση προειδοποιεί ότι αυτό μπορεί να σημαίνει πρόστιμο, άρνηση εισόδου ή εξόδου ή απαγόρευση να περάσετε πίσω.",
-            "Όσοι χρειάζονται βίζα θα επιστραφούν στα σημεία διέλευσης αν δεν έχουν κυπριακή βίζα ή κατάλληλο έγγραφο Σένγκεν. Η διαμονή στον βορρά μπορεί επίσης να οδηγήσει σε άρνηση ή ακύρωση κυπριακής βίζας. Μετά την ένταξη στη Σένγκεν, όσοι φτάνουν στον βορρά αναμένεται να χάσουν το δικαίωμα να πετάξουν προς την Ευρώπη από τη Λάρνακα ή την Πάφο."
-          ],
-          "chips": [
-            "Επικίνδυνο",
-            "Βίζα χρειάζεται"
-          ]
-        }
-      },
-      "table": {
-        "h": "Οι κανόνες βίζας σε έναν πίνακα",
-        "note": "Μόνο για σύντομες διαμονές, στις 28 Δεκεμβρίου 2026. Οι κανόνες μπορεί να αλλάξουν· ελέγξτε με την κυπριακή πρεσβεία πριν ταξιδέψετε.",
-        "cols": [
-          "Ποιος",
-          "Βίζα για την Κύπρο",
-          "Αντί για βίζα"
-        ],
-        "rows": {
-          "eu": [
-            "Όχι",
-            "Ταυτότητα ή διαβατήριο"
-          ],
-          "visa-free": [
-            "Όχι, έως 90/180 ημέρες",
-            "Διαβατήριο"
-          ],
-          "schengen": [
-            "Όχι",
-            "Βίζα Σένγκεν για 2+ εισόδους ή άδεια διαμονής της ΕΕ"
-          ],
-          "russians": [
-            "Ναι, 90 €",
-            "Βίζα Σένγκεν για 2+ εισόδους"
-          ],
-          "other-visa": [
-            "Ναι, 35–90 €",
-            "Βίζα Σένγκεν για 2+ εισόδους"
-          ],
-          "turkey": [
-            "Ναι",
-            "Τίποτα δεν την αντικαθιστά"
-          ],
-          "north": [
-            "Όπως για το διαβατήριό σας",
-            "Η είσοδος δεν είναι νόμιμη για τη Δημοκρατία"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Έγγραφα στα σύνορα",
-          "p": [
-            "Το διαβατήριο πρέπει να έχει εκδοθεί πριν από λιγότερο από δέκα χρόνια και να ισχύει τουλάχιστον τρεις μήνες μετά την αναχώρηση. Όσοι κάνουν αίτηση για βίζα χρειάζονται δύο κενές σελίδες. Οι υπήκοοι τρίτων χωρών εξακολουθούν να παίρνουν σφραγίδα κατά την είσοδο και την έξοδο, επειδή το νέο Σύστημα Εισόδου/Εξόδου της ΕΕ δεν εφαρμόζεται ακόμη στην Κύπρο· αν ο υπάλληλος ξεχάσει τη σφραγίδα, κρατήστε τις κάρτες επιβίβασης. Μετρητά 10.000 € ή περισσότερα πρέπει να δηλώνονται. Κρέας και γαλακτοκομικά προϊόντα από χώρες εκτός ΕΕ δεν επιτρέπονται, εκτός από παιδικές τροφές.",
-            "Ένα παιδί που ταξιδεύει με τον έναν γονιό πρέπει να έχει μαζί του τη γραπτή συναίνεση του άλλου γονιού. Η Αστυνομία Κύπρου τη ζητά, και μια συμβολαιογραφική επιστολή αποτρέπει τις ερωτήσεις."
-          ]
-        },
-        {
-          "h": "Τι αλλάζει το 2027",
-          "p": [
-            "Το ETIAS, η ηλεκτρονική άδεια ταξιδιού της ΕΕ για επισκέπτες χωρίς βίζα, καλύπτει και την Κύπρο. Αναμένεται το δεύτερο τρίμηνο του 2027 και θα κοστίζει 20 €· ακριβής ημερομηνία δεν υπάρχει ακόμη. Το Σύστημα Εισόδου/Εξόδου, που καταγράφει δακτυλικά αποτυπώματα και φωτογραφίες στα σύνορα, αναμένεται να δοκιμαστεί στην Κύπρο από τον Μάρτιο του 2027. Αν η Κύπρος ενταχθεί στη Σένγκεν, η κυπριακή βίζα θα ισχύει και στον υπόλοιπο χώρο Σένγκεν, και οι έλεγχοι στις πτήσεις προς Αθήνα ή Βερολίνο θα σταματήσουν."
-          ]
-        },
-        {
-          "h": "Μεγαλύτερη διαμονή",
-          "p": [
-            "Για διαμονή πέραν των 90 ημερών χρειάζεστε άδεια διαμονής από το Τμήμα Μετανάστευσης, με αίτηση μέσα στην Κύπρο. Επισκέπτες που δεν εργάζονται μπορούν να πάρουν προσωρινή άδεια διαμονής, συνήθως για ένα χρόνο. Η βίζα ψηφιακού νομάδα είναι για πολίτες εκτός ΕΕ που εργάζονται εξ αποστάσεως για εργοδότες ή πελάτες στο εξωτερικό και κερδίζουν τουλάχιστον 3.500 € τον μήνα μετά τους φόρους· ελέγξτε με το Τμήμα Μετανάστευσης αν γίνονται δεκτές νέες αιτήσεις."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Χρειάζομαι βίζα για την Κύπρο αν έχω βίζα Σένγκεν;",
-          "a": "Όχι, αν η βίζα Σένγκεν ισχύει και επιτρέπει δύο ή περισσότερες εισόδους. Η βίζα Σένγκεν μίας εισόδου δεν αρκεί. Οι πολίτες της Τουρκίας και του Αζερμπαϊτζάν χρειάζονται πάντα κυπριακή βίζα."
-        },
-        {
-          "q": "Είναι η Κύπρος στον χώρο Σένγκεν;",
-          "a": "Όχι ακόμη. Η Ευρωπαϊκή Επιτροπή επιβεβαίωσε τον Δεκέμβριο του 2026 ότι η Κύπρος είναι έτοιμη· η Κύπρος στοχεύει στην 1η Ιουλίου 2027, αλλά πρώτα πρέπει να συμφωνήσουν όλες οι χώρες της ΕΕ."
-        },
-        {
-          "q": "Μπορούν οι Ρώσοι να πάρουν ακόμη pro-visa για την Κύπρο;",
-          "a": "Όχι. Η ηλεκτρονική pro-visa σταμάτησε το 2022. Οι Ρώσοι κάνουν αίτηση για βίζα σε χαρτί στην πρεσβεία, στα προξενεία ή στα κέντρα θεωρήσεων της BLS, ή ταξιδεύουν με βίζα Σένγκεν για δύο ή περισσότερες εισόδους."
-        },
-        {
-          "q": "Πόσο κοστίζει η κυπριακή βίζα;",
-          "a": "90 € για ενήλικες, 45 € για παιδιά 6 έως 12 ετών, δωρεάν κάτω των 6. Οι πολίτες της Λευκορωσίας, της Αρμενίας και της Ουκρανίας (με παλιό διαβατήριο) πληρώνουν 35 €."
-        },
-        {
-          "q": "Μετρούν οι ημέρες στην Κύπρο στις 90 ημέρες Σένγκεν;",
-          "a": "Όχι. Η Κύπρος μετρά τις δικές της 90 ημέρες στις 180, χωριστά από τον χώρο Σένγκεν, μέχρι να ενταχθεί στη Σένγκεν."
-        },
-        {
-          "q": "Μπορώ να πετάξω στην Τύμβου στον βορρά και να περάσω στον νότο;",
-          "a": "Είναι επικίνδυνο. Η Κυπριακή Δημοκρατία θεωρεί την Τύμβου παράνομο σημείο εισόδου, οπότε η διέλευση προς τον νότο μετά την άφιξη εκεί μπορεί να θεωρηθεί παράνομη είσοδος. Όσοι χρειάζονται βίζα χρειάζονται και πάλι κυπριακή βίζα ή κατάλληλο έγγραφο Σένγκεν για να περάσουν."
-        }
-      ]
-    },
     "ru": {
-      "crumb": "Виза на Кипр",
-      "h1": "Виза на Кипр в 2027 году: кому нужна, шенген и как оформить",
-      "seoTitle": "Виза на Кипр 2027 для россиян: шенген, провиза, 90/180",
-      "desc": "Кому нужна виза на Кипр, когда хватит шенгена, как оформить визу россиянам и другим, правило 90/180, север острова и что изменит Шенген.",
-      "kicker": "Пока не в Шенгене: своя виза, свои 90 дней, а шенгенские визы принимают",
-      "lead": "Кипр входит в ЕС, но пока не входит в Шенгенскую зону, поэтому правила въезда у него свои. Граждане ЕС и большинства западных стран приезжают без визы на срок до 90 дней. Тем, кому нужна виза, можно приехать либо с визой Кипра, либо с действующей шенгенской визой на два и более въезда. Онлайн-визы и визы по прилёте больше нет. Ниже — кому что нужно, как подать документы и что скоро изменится.",
+      "crumb": "Виза на Кипр для россиян",
+      "h1": "Виза на Кипр для россиян в 2027 году",
+      "seoTitle": "Виза на Кипр для россиян в 2027: провиза, шенген, BLS",
+      "desc": "Как россиянам попасть на Кипр в 2027 году: провизы нет, подходит шенген на два въезда, национальная виза за 90 € через посольство или BLS, документы и сроки.",
+      "kicker": "Провизы нет, прямых рейсов нет: шенген на два въезда или бумажная виза Кипра",
+      "lead": "С 2022 года въезд на Кипр для россиян устроен иначе: провиза больше не работает, прямых рейсов нет. Приехать можно по национальной визе Кипра, которую оформляют на бумаге, или по действующей шенгенской визе на два и более въезда. Ниже — что подходит, как подать документы, сколько это стоит, как долететь и что изменится в 2027 году. Правила взяты с сайтов посольства Кипра в Москве и МИД Кипра и проверены 28 декабря 2026 года.",
       "facts": [
+        {
+          "k": "Провиза",
+          "v": "Не работает с 2022 года"
+        },
         {
           "k": "Шенген",
-          "v": "Пока нет; цель — 1 июля 2027 года, решения нет"
+          "v": "Подходит, если виза на два и более въезда"
         },
         {
-          "k": "Краткосрочная поездка",
-          "v": "До 90 дней в любые 180, отдельно от Шенгена"
-        },
-        {
-          "k": "Шенгенская виза",
-          "v": "Подходит, если она на два и более въезда"
-        },
-        {
-          "k": "Сбор за визу Кипра",
+          "k": "Виза Кипра",
           "v": "90 €; дети 6–12 лет — 45 €; до 6 лет бесплатно"
         },
         {
-          "k": "Решение",
-          "v": "Обычно в течение 15 дней, максимум 45"
+          "k": "Сервисный сбор BLS",
+          "v": "Около 5 € плюс НДС"
         },
         {
-          "k": "Провиза (онлайн-виза)",
-          "v": "Не выдаётся с 2022 года"
+          "k": "Рассмотрение",
+          "v": "Обычно до 15 дней, иногда до 45"
         },
         {
-          "k": "Законные пункты въезда",
-          "v": "Аэропорты Ларнаки и Пафоса; порты Ларнаки, Лимассола, Пафоса и Лачи"
+          "k": "Когда подавать",
+          "v": "Не раньше чем за 6 месяцев и не позже чем за 15 дней до поездки"
+        },
+        {
+          "k": "Страховка",
+          "v": "От 30 000 €, не от страховщиков под санкциями ЕС"
+        },
+        {
+          "k": "Срок пребывания",
+          "v": "До 90 дней в любые 180, отдельно от Шенгена"
         }
       ],
       "body": [
         {
-          "h": "Кипр и Шенген",
+          "h": "Провизы больше нет",
           "p": [
-            "Кипр — единственная страна ЕС, которая обязана вступить в Шенген, но ещё этого не сделала. 1 декабря 2026 года Еврокомиссия признала, что он выполняет все условия. Теперь согласие должны дать все правительства ЕС, а Кипр рассчитывает на 1 июля 2027 года. На 28 декабря 2026 года решения нет и дата не назначена.",
-            "До тех пор действуют три правила. Виза или вид на жительство Кипра действуют только на Кипре, а не в остальной Европе. Паспорта и ID-карты проверяют на каждом рейсе между Кипром и странами Шенгена. И 90 дней из 180 считаются отдельно: дни на Кипре не расходуют шенгенские дни, а дни в Шенгене не засчитываются на Кипре."
+            "Онлайн-провизу россияне получали с 2009 года: заявку подавали на сайте, а визу ставили в паспорт по прилёте. Она работала только для прямых рейсов из России. В 2022 году ЕС закрыл небо для российских самолётов, прямые рейсы прекратились, и провиза перестала действовать. Посольство Кипра в Москве прямо пишет, что электронные заявления не принимаются. Если где-то предлагают оформить «провизу на Кипр», это не услуга посольства."
           ]
         },
         {
-          "h": "Правило 90/180",
+          "h": "Кипр и Шенген",
           "p": [
-            "Те, кому не нужна виза, и владельцы краткосрочной визы могут находиться на Кипре до 90 дней в любой период в 180 дней. Для подсчёта подойдёт онлайн-калькулятор ЕС. Дни на севере острова тоже засчитываются. За превышение срока могут задать вопросы при выезде, внести в стоп-лист и запретить въезд на срок до пяти лет."
+            "Кипр входит в ЕС, но пока не входит в Шенгенскую зону. Поэтому у него свой счёт дней: до 90 дней в любые 180, и дни на Кипре не тратят ваши шенгенские 90 дней. Виза Кипра действует только на Кипре: с ней нельзя слетать в Грецию или Италию.",
+            "1 декабря 2026 года Еврокомиссия признала, что Кипр готов к Шенгену. Теперь все страны ЕС должны согласиться единогласно. Кипр рассчитывает на 1 июля 2027 года, но решения и даты пока нет. После вступления кипрская виза станет шенгенской, а шенгенская будет действовать на Кипре как в любой другой стране зоны."
           ]
         }
       ],
-      "itemsH": "Кому что нужно",
-      "itemsP": "Найдите себя в списке. Правила взяты у МИД Кипра, посольств Кипра и из рекомендаций для путешественников правительства Великобритании, проверено в декабре 2026 года.",
+      "itemsH": "С каким документом можно приехать",
+      "itemsP": "Найдите свой случай. Во всех вариантах нужен действующий загранпаспорт и пограничник всё равно вправе отказать во въезде.",
       "items": {
-        "eu": {
-          "n": "Граждане ЕС, Норвегии, Исландии, Лихтенштейна и Швейцарии",
-          "k": "Без визы. Достаточно ID-карты с фотографией",
+        "schengen-multi": {
+          "n": "Шенгенская виза на два и более въезда",
+          "k": "Подходит, кипрская виза не нужна",
           "p": [
-            "Можно приехать по национальной ID-карте или по паспорту. Чтобы жить на Кипре дольше трёх месяцев, нужно зарегистрироваться в Миграционном департаменте."
+            "Кипр с 2014 года признаёт действующие шенгенские визы категории C на два и более въезда. Можно пробыть до 90 дней в любые 180 и только пока виза действует. Сам Кипр не требует сначала въехать в страну, выдавшую визу, но эта страна может спросить, куда была основная поездка, когда вы подадите на новую визу.",
+            "С ноября 2025 года страны ЕС выдают россиянам в основном однократные шенгенские визы. Уже выданные мультивизы продолжают действовать и для Кипра."
           ],
           "chips": [
-            "Без визы",
-            "ID-карта"
+            "Да",
+            "До 90 дней"
           ]
         },
-        "visa-free": {
-          "n": "Великобритания, США, Канада, Австралия, Израиль, Украина, Грузия и другие",
-          "k": "Без визы до 90 дней из 180",
+        "schengen-single": {
+          "n": "Однократная шенгенская виза",
+          "k": "Не подходит",
           "p": [
-            "Кипр пользуется списком ЕС, где перечислены страны, гражданам которых виза не нужна. Кроме Великобритании, США, Канады, Австралии, Израиля и Японии, в него входят владельцы биометрических паспортов Украины, Грузии, Молдовы, Сербии, Албании и других стран Западных Балкан. Гражданам Украины со старым, небиометрическим паспортом нужна виза, со сниженным сбором 35 €.",
-            "На границе могут попросить обратный билет или билет дальше и подтверждение, что денег хватит на поездку. Для работы нужно разрешение."
+            "Однократный шенген на Кипр не пускает: правило говорит только о визах на два и более въезда. Нигде официально не сказано, подходит ли двукратная виза, если один въезд уже использован, поэтому на это лучше не рассчитывать."
           ],
           "chips": [
-            "Без визы",
-            "90/180"
+            "Нет"
           ]
         },
-        "schengen": {
-          "n": "Владельцы шенгенской визы или вида на жительство в ЕС",
-          "k": "Виза Кипра не нужна, если шенгенская виза на два и более въезда",
+        "cyprus-visa": {
+          "n": "Национальная виза Кипра",
+          "k": "Основной путь, если шенгена нет",
           "p": [
-            "Кипр впускает владельцев действующей шенгенской визы на два или несколько въездов (мультивизы), а также владельцев национальной визы или вида на жительство страны Шенгена. Высокая комиссия Кипра в Лондоне добавляет к ним национальные визы и виды на жительство Болгарии, Хорватии и Румынии. Находиться на Кипре можно до 90 дней из 180 и только пока виза действует.",
-            "Однократной шенгенской визы недостаточно. Подходит ли двукратная виза, если один въезд уже использован, нигде официально не сказано, поэтому на это не стоит рассчитывать. Сам Кипр не требует сначала съездить в страну, выдавшую визу, но при следующей подаче эта страна может проверить, куда была основная поездка."
-          ],
-          "chips": [
-            "2+ въезда",
-            "Не однократная"
-          ]
-        },
-        "russians": {
-          "n": "Граждане России",
-          "k": "Бумажная виза Кипра или шенгенская виза на два и более въезда",
-          "p": [
-            "Онлайн-провиза, которой россияне пользовались с 2009 года, перестала действовать в 2022 году вместе с прямыми рейсами. Посольство в Москве сообщает, что электронные заявления не принимаются. Документы подают на бумаге: в посольство в Москве, в генконсульства в Санкт-Петербурге, Екатеринбурге и Краснодаре или в визовые центры BLS International в Москве, Санкт-Петербурге, Екатеринбурге, Казани, Самаре, Нижнем Новгороде, Ростове-на-Дону и Новосибирске.",
-            "Сбор — 90 € для взрослых, 45 € для детей от 6 до 12 лет, до 6 лет бесплатно; платят в рублях. BLS добавляет сервисный сбор около 5 €. Снимают отпечатки пальцев. Нужна туристическая страховка с покрытием не меньше 30 000 €, а полисы страховщиков под санкциями ЕС посольство не принимает. Подавать документы можно не раньше чем за шесть месяцев до поездки и не позже чем за 15 дней до неё. Решение обычно принимают до 15 дней, иногда до 45.",
-            "С ноября 2025 года ЕС выдаёт россиянам в основном однократные визы. Кипр заявил, что на его национальные визы это почти не влияет, но не уточнил, выдаёт ли он по-прежнему многократные. Действующая шенгенская виза на два и более въезда по-прежнему подходит для Кипра."
+            "Документы подают лично на бумаге: в консульский отдел посольства в Москве, в генконсульства в Санкт-Петербурге, Екатеринбурге и Краснодаре или в визовые центры BLS International. Центры BLS работают в Москве, Санкт-Петербурге, Екатеринбурге, Казани, Самаре, Нижнем Новгороде, Ростове-на-Дону и Новосибирске. Аккредитация турагентств в консульстве в Москве приостановлена с 30 сентября 2025 года.",
+            "Сбор — 90 € для взрослых, 45 € для детей от 6 до 12 лет, детям до 6 лет бесплатно. Платят в рублях по курсу, который меняется раз в месяц, и не возвращают при отказе. Упрощённого сбора 35 € для россиян больше нет: соглашение ЕС и России об упрощении виз приостановлено в 2022 году. У заявителей снимают отпечатки пальцев.",
+            "Многократные ли сейчас кипрские визы для россиян, Кипр официально не сообщал. Число въездов указано в самой визе."
           ],
           "chips": [
             "90 €",
@@ -719,96 +261,109 @@
             "Отпечатки пальцев"
           ]
         },
-        "other-visa": {
-          "n": "Беларусь, Казахстан, Армения, Индия, Китай и другие страны",
-          "k": "Виза Кипра или шенгенская виза на два и более въезда",
+        "eu-permit": {
+          "n": "ВНЖ или национальная виза D страны ЕС или Шенгена",
+          "k": "Подходит, кипрская виза не нужна",
           "p": [
-            "Граждане Беларуси подают документы через посольство в Москве или центр BLS в Минске и платят 35 €. Граждане Армении тоже платят 35 €. Граждане Казахстана подают документы в посольство в Астане или в центры BLS в Астане и Алматы, граждане Индии — в центры VFS Global; и те и другие платят 90 €. Шенгенская виза на два и более въезда или вид на жительство в ЕС заменяет визу Кипра и для них."
+            "Действующий вид на жительство или виза категории D любой страны ЕС или Шенгенской зоны заменяет кипрскую визу на поездку до 90 дней в любые 180. Исключение посольство называет одно: документы Ирландии. Нужны также цель поездки, жильё и деньги на поездку и обратный путь."
           ],
           "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Граждане Турции и Азербайджана",
-          "k": "Всегда нужна виза Кипра",
-          "p": [
-            "Они не могут въехать в Республику Кипр по шенгенской визе или виду на жительство в ЕС и должны оформлять национальную визу Кипра. Исключение — члены семей граждан ЕС."
-          ],
-          "chips": [
-            "Только виза Кипра"
+            "Да"
           ]
         },
         "north": {
-          "n": "Въезд через север (аэропорт Эрджан, Кирения, Фамагуста)",
-          "k": "Это не законный въезд в Республику Кипр",
+          "n": "Прилёт на север через Эрджан",
+          "k": "Для Республики Кипр это незаконный въезд",
           "p": [
-            "Для Республики Кипр аэропорт Эрджан и порты Кирении и Фамагусты — незаконные пункты въезда. Если прилететь туда, а потом перейти Зелёную линию на юг, власти могут счесть это незаконным въездом. Правительство Великобритании предупреждает, что это может закончиться штрафом, отказом во въезде или выезде или запретом перейти обратно.",
-            "Тех, кому нужна виза, без визы Кипра или подходящего шенгенского документа развернут на пунктах пропуска. Пребывание на севере также может стать причиной отказа в визе Кипра или её аннулирования. После вступления Кипра в Шенген прилетевшие на север, как ожидается, потеряют право лететь дальше в Европу из Ларнаки или Пафоса."
+            "Аэропорт Эрджан и порты Кирении и Фамагусты Республика Кипр считает незаконными пунктами въезда. Если прилететь туда и перейти Зелёную линию на юг, это могут счесть незаконным въездом: грозят штраф, отказ во въезде или выезде, запрет на обратный переход. Россиянам и на пунктах пропуска нужна кипрская виза или подходящая шенгенская.",
+            "Проживание на севере может стать причиной отказа в кипрской визе или её аннулирования. Дни на севере входят в те же 90 дней. После вступления Кипра в Шенген прилетевшие на север, как ожидается, не смогут улететь дальше в Европу из Ларнаки или Пафоса."
           ],
           "chips": [
-            "Рискованно",
+            "Риск",
             "Виза всё равно нужна"
           ]
         }
       },
       "table": {
-        "h": "Визовые правила в одной таблице",
-        "note": "Только краткосрочные поездки, по состоянию на 28 декабря 2026 года. Правила могут измениться; перед поездкой уточните их в посольстве Кипра.",
+        "h": "Подходит ли документ: таблица",
+        "note": "Для граждан России, на 28 декабря 2026 года. Правила меняются; перед поездкой проверьте на сайте посольства Кипра.",
         "cols": [
-          "Кто",
-          "Виза на Кипр",
-          "Вместо визы"
+          "Документ",
+          "Можно на Кипр",
+          "Условие"
         ],
         "rows": {
-          "eu": [
-            "Нет",
-            "ID-карта или паспорт"
-          ],
-          "visa-free": [
-            "Нет, до 90 дней из 180",
-            "Паспорт"
-          ],
-          "schengen": [
-            "Нет",
-            "Шенгенская виза на 2+ въезда или вид на жительство в ЕС"
-          ],
-          "russians": [
-            "Да, 90 €",
-            "Шенгенская виза на 2+ въезда"
-          ],
-          "other-visa": [
-            "Да, 35–90 €",
-            "Шенгенская виза на 2+ въезда"
-          ],
-          "turkey": [
+          "schengen-multi": [
             "Да",
-            "Ничем не заменяется"
+            "Виза действует, не больше 90 дней из 180"
+          ],
+          "schengen-single": [
+            "Нет",
+            "Нужна виза Кипра"
+          ],
+          "cyprus-visa": [
+            "Да",
+            "Только Кипр, без поездок в Шенген"
+          ],
+          "eu-permit": [
+            "Да",
+            "Кроме документов Ирландии"
           ],
           "north": [
-            "Как для вашего паспорта",
-            "Для Республики Кипр въезд незаконный"
+            "Рискованно",
+            "Незаконный въезд для Республики Кипр"
           ]
         }
       },
       "after": [
         {
-          "h": "Документы на границе",
+          "h": "Документы на визу",
+          "ul": [
+            "Анкета, заполненная от руки и подписанная.",
+            "Фотография по требованиям анкеты.",
+            "Загранпаспорт: действует не меньше трёх месяцев после выезда с Кипра, выдан не больше десяти лет назад, в нём есть две чистые страницы; копии прежних виз.",
+            "Медицинская страховка от 30 000 € на всю поездку, действующая на Кипре. Полисы страховщиков из санкционного списка ЕС посольство не принимает.",
+            "Бронь жилья и билеты туда и обратно.",
+            "Подтверждение денег на поездку: обычно справка с работы и выписка из банка за три месяца.",
+            "Для ребёнка: свидетельство о рождении и согласие обоих родителей; при единоличной опеке — документ об этом."
+          ]
+        },
+        {
+          "h": "Сроки и праздники",
           "p": [
-            "Паспорт должен быть выдан меньше десяти лет назад и действовать ещё не меньше трёх месяцев после выезда. Для визы в нём нужны две чистые страницы. Гражданам третьих стран по-прежнему ставят штамп при въезде и выезде, потому что новая система въезда/выезда ЕС на Кипре пока не применяется; если пограничник забыл поставить штамп, сохраните посадочные талоны. Наличные от 10 000 € нужно декларировать. Мясо и молочные продукты из-за пределов ЕС ввозить нельзя, кроме детского питания.",
-            "Ребёнку, который едет с одним из родителей, нужно письменное согласие второго родителя. Его спрашивает полиция Кипра, а нотариально заверенное согласие избавит от вопросов."
+            "Подать документы можно не раньше чем за шесть месяцев до поездки и, как правило, не позже чем за 15 дней. Решение обычно принимают за 15 дней, в сложных случаях — до 45; по отзывам, чаще выходит около недели. В консульстве в Москве документы принимают с понедельника по пятницу с 9:30 до 12:00 в порядке очереди, паспорта выдают с 15:00 до 16:00.",
+            "В новогодние праздники посольство не работает с посетителями 31 декабря 2026 года, 1, 6 и 7 января 2027 года. Визовый центр BLS в Санкт-Петербурге закрыт с 31 декабря по 10 января. В 2026 году работа визовых центров дважды прерывалась: с 13 июня по 6 июля и на несколько дней в октябре, поэтому подавайте с запасом."
+          ]
+        },
+        {
+          "h": "Как долететь",
+          "p": [
+            "Прямых рейсов из России нет. Обычно летят с пересадкой через Турцию, ОАЭ, Армению, Грузию или Сербию. Законно въехать в Республику Кипр можно только через аэропорты Ларнаки и Пафоса и порты Ларнаки, Лимассола, Пафоса и Лачи. Покупая билет, проверьте, что он именно в Ларнаку или Пафос, а не в Эрджан."
+          ]
+        },
+        {
+          "h": "На границе",
+          "p": [
+            "Пограничник может спросить обратный билет, бронь жилья и деньги на поездку. В паспорт ставят штамп о въезде и выезде; если штампа нет, сохраните посадочные талоны. Наличные от 10 000 € нужно задекларировать. Мясо и молочные продукты ввозить в ЕС нельзя, кроме детского питания. Ребёнку, который едет с одним из родителей, кипрская полиция советует иметь письменное согласие второго родителя."
+          ]
+        },
+        {
+          "h": "Если отказали",
+          "p": [
+            "Причины отказа сообщают письменно. Обжаловать его можно в Верховном суде Кипра в течение 75 дней. Среди частых причин — прежние поездки и проживание на севере острова и неоплаченные штрафы на Кипре."
           ]
         },
         {
           "h": "Что изменится в 2027 году",
           "p": [
-            "ETIAS — онлайн-разрешение ЕС на поездку для тех, кому не нужна виза, — будет действовать и на Кипре. Его ждут во втором квартале 2027 года, стоить оно будет 20 €; точной даты пока нет. Систему въезда/выезда, которая на границе снимает отпечатки пальцев и фотографирует, на Кипре должны начать тестировать с марта 2027 года. Если Кипр вступит в Шенген, виза Кипра будет действовать и в остальной Шенгенской зоне, а проверки на рейсах в Афины или Берлин прекратятся."
+            "Если Кипр вступит в Шенген, кипрская виза станет шенгенской, а на рейсах в Афины или Берлин перестанут проверять паспорта. Систему въезда и выезда EES, которая снимает отпечатки и фото на границе, на Кипре начнут испытывать с марта 2027 года. Электронное разрешение ETIAS россиян не касается: оно для тех, кому виза не нужна.",
+            "16 декабря 2026 года Еврокомиссия предложила странам ЕС не признавать небиометрические российские загранпаспорта. Позиция Кипра пока неизвестна, поэтому надёжнее ехать по биометрическому паспорту."
           ]
         },
         {
           "h": "Если нужно остаться дольше",
           "p": [
-            "Чтобы остаться дольше 90 дней, нужен вид на жительство от Миграционного департамента; подают на него на Кипре. Приезжие, которые не работают, могут получить временный вид на жительство, обычно на год. Виза цифрового кочевника — для граждан стран вне ЕС, которые удалённо работают на работодателей или клиентов за границей и получают не меньше 3500 € в месяц после налогов; уточните в Миграционном департаменте, принимают ли сейчас новые заявления."
+            "Больше 90 дней можно жить только с видом на жительство, которое оформляют на Кипре в Миграционном департаменте. Тем, кто не работает на Кипре, дают временный ВНЖ посетителя, обычно на год. Виза цифрового кочевника — для тех, кто удалённо работает на работодателя или клиентов за пределами Кипра и получает от 3500 € в месяц после налогов; открыт ли сейчас приём новых заявлений, уточняйте в Миграционном департаменте."
           ]
         }
       ],
@@ -816,1610 +371,28 @@
       "posts": {},
       "faq": [
         {
-          "q": "Нужна ли виза на Кипр, если есть шенгенская виза?",
-          "a": "Нет, если шенгенская виза действует и рассчитана на два и более въезда. Однократной шенгенской визы недостаточно. Гражданам Турции и Азербайджана всегда нужна виза Кипра."
+          "q": "Работает ли провиза на Кипр?",
+          "a": "Нет. Онлайн-провиза перестала работать в 2022 году, когда прекратились прямые рейсы из России. Посольство Кипра электронные заявления не принимает."
         },
         {
-          "q": "Входит ли Кипр в Шенгенскую зону?",
-          "a": "Пока нет. В декабре 2026 года Еврокомиссия подтвердила, что Кипр готов; Кипр рассчитывает на 1 июля 2027 года, но сначала согласие должны дать все страны ЕС."
+          "q": "Можно ли поехать на Кипр по шенгенской визе?",
+          "a": "Да, если шенгенская виза действует и выдана на два и более въезда. Однократная виза не подходит."
         },
         {
-          "q": "Могут ли россияне сейчас получить провизу на Кипр?",
-          "a": "Нет. Онлайн-провиза перестала действовать в 2022 году. Россияне оформляют бумажную визу в посольстве, генконсульствах или визовых центрах BLS либо едут по шенгенской визе на два и более въезда."
+          "q": "Сколько стоит виза на Кипр для россиян?",
+          "a": "90 € для взрослых, 45 € для детей от 6 до 12 лет, детям до 6 лет бесплатно. Платят в рублях. В визовом центре BLS добавляется сервисный сбор около 5 € плюс НДС."
         },
         {
-          "q": "Сколько стоит виза на Кипр?",
-          "a": "90 € для взрослых, 45 € для детей от 6 до 12 лет, до 6 лет бесплатно. Граждане Беларуси, Армении и Украины (со старым паспортом) платят 35 €."
+          "q": "Сколько делается виза на Кипр?",
+          "a": "Обычно до 15 дней, в сложных случаях до 45. Подавать документы нужно не позже чем за 15 дней до поездки."
         },
         {
-          "q": "Засчитываются ли дни на Кипре в шенгенские 90 дней?",
-          "a": "Нет. Пока Кипр не вступил в Шенген, он считает свои 90 дней из 180 отдельно от Шенгенской зоны."
+          "q": "Где подать документы на визу на Кипр?",
+          "a": "В посольстве Кипра в Москве, генконсульствах в Санкт-Петербурге, Екатеринбурге и Краснодаре или в визовых центрах BLS International в восьми городах России."
         },
         {
-          "q": "Можно ли прилететь в Эрджан на севере и перейти на юг?",
-          "a": "Это рискованно. Республика Кипр считает Эрджан незаконным пунктом въезда, поэтому переход на юг после прилёта туда могут счесть незаконным въездом. Тем, кому нужна виза, для перехода всё равно нужна виза Кипра или подходящий шенгенский документ."
-        }
-      ]
-    },
-    "he": {
-      "crumb": "ויזה לקפריסין",
-      "h1": "ויזה לקפריסין ב־2027: מי צריך, ויזות שנגן ואיך מגישים בקשה",
-      "seoTitle": "ויזה לקפריסין 2027: מי צריך, שנגן ורוסים",
-      "desc": "מי צריך ויזה לקפריסין, מתי מספיקה ויזת שנגן, איך רוסים ואחרים מגישים בקשה, כלל 90/180, הצפון ומה ישתנה עם הכניסה לשנגן.",
-      "kicker": "עדיין לא בשנגן: ויזה משלה, 90 ימים משלה, וויזות שנגן מתקבלות",
-      "lead": "קפריסין חברה באיחוד האירופי אבל עדיין לא באזור שנגן, ולכן יש לה כללי כניסה משלה. אזרחי האיחוד האירופי ורוב המדינות המערביות נכנסים בלי ויזה לעד 90 ימים. מי שצריך ויזה יכול להגיע עם ויזה קפריסאית או עם ויזת שנגן בתוקף לשתי כניסות או יותר. ויזה מקוונת וויזה בהגעה כבר לא קיימות. בהמשך: מי צריך מה, איך מגישים בקשה ומה עומד להשתנות.",
-      "facts": [
-        {
-          "k": "שנגן",
-          "v": "עדיין לא; היעד הוא 1 ביולי 2027, ללא החלטה"
-        },
-        {
-          "k": "שהייה קצרה",
-          "v": "עד 90 ימים בכל 180, בנפרד משנגן"
-        },
-        {
-          "k": "ויזת שנגן",
-          "v": "מתקבלת אם היא לשתי כניסות או יותר"
-        },
-        {
-          "k": "אגרת ויזה קפריסאית",
-          "v": "€90; ילדים בני 6–12 €45; מתחת לגיל 6 חינם"
-        },
-        {
-          "k": "החלטה",
-          "v": "בדרך כלל תוך 15 ימים, עד 45"
-        },
-        {
-          "k": "ויזה מקוונת (pro-visa)",
-          "v": "לא זמינה מאז 2022"
-        },
-        {
-          "k": "נקודות כניסה חוקיות",
-          "v": "נמלי התעופה לרנקה ופאפוס; הנמלים לרנקה, לימסול, פאפוס ולאצ׳י"
-        }
-      ],
-      "body": [
-        {
-          "h": "קפריסין ושנגן",
-          "p": [
-            "קפריסין היא המדינה היחידה באיחוד האירופי שחייבת להצטרף לשנגן ועדיין לא הצטרפה. ב־1 בדצמבר 2026 קבעה הנציבות האירופית שהיא עומדת בכל התנאים. כעת כל ממשלות האיחוד צריכות להסכים, וקפריסין מכוונת ל־1 ביולי 2027. נכון ל־28 בדצמבר 2026 אין החלטה ואין תאריך קבוע.",
-            "עד אז שלושה דברים נכונים. ויזה או היתר שהייה קפריסאי תקפים רק בקפריסין, לא בשאר אירופה. דרכונים ותעודות זהות נבדקים בכל טיסה בין קפריסין למדינות שנגן. ו־90 הימים מתוך 180 נספרים בנפרד: ימים בקפריסין לא מנצלים את ימי השנגן שלכם, וימים בשנגן לא נספרים בקפריסין."
-          ]
-        },
-        {
-          "h": "כלל 90/180",
-          "p": [
-            "מי שלא צריך ויזה ומחזיקי ויזה לשהייה קצרה רשאים לשהות עד 90 ימים בכל תקופה של 180 ימים. לספירה אפשר להיעזר במחשבון המקוון של האיחוד האירופי. גם ימים בצפון האי נספרים. חריגה עלולה להוביל לתשאול ביציאה, להכנסה לרשימת המנועים ולאיסור כניסה של עד חמש שנים."
-          ]
-        }
-      ],
-      "itemsH": "מי צריך מה",
-      "itemsP": "מצאו את עצמכם ברשימה. הכללים לקוחים ממשרד החוץ של קפריסין, משגרירויות קפריסין ומהנחיות הנסיעה של ממשלת בריטניה, כפי שנקראו בדצמבר 2026.",
-      "items": {
-        "eu": {
-          "n": "אזרחי האיחוד האירופי, נורווגיה, איסלנד, ליכטנשטיין ושווייץ",
-          "k": "בלי ויזה. מספיקה תעודת זהות עם תמונה",
-          "p": [
-            "אפשר להגיע עם תעודת זהות לאומית או עם דרכון. כדי לגור בקפריסין יותר משלושה חודשים, נרשמים במחלקת ההגירה."
-          ],
-          "chips": [
-            "בלי ויזה",
-            "תעודת זהות"
-          ]
-        },
-        "visa-free": {
-          "n": "בריטניה, ארה״ב, קנדה, אוסטרליה, ישראל, אוקראינה, גאורגיה ואחרות",
-          "k": "בלי ויזה לעד 90 ימים מתוך 180",
-          "p": [
-            "קפריסין משתמשת ברשימת האיחוד האירופי של המדינות שאזרחיהן לא צריכים ויזה. מלבד בריטניה, ארה״ב, קנדה, אוסטרליה, ישראל ויפן, היא כוללת מחזיקי דרכונים ביומטריים של אוקראינה, גאורגיה, מולדובה, סרביה, אלבניה ושאר מדינות מערב הבלקן. אוקראינים עם דרכון ישן, לא ביומטרי, צריכים ויזה, באגרה מופחתת של €35.",
-            "בגבול אפשר שיבקשו כרטיס חזור או המשך ואישור שיש לכם מספיק כסף לשהייה. עבודה דורשת היתר."
-          ],
-          "chips": [
-            "בלי ויזה",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "מחזיקי ויזת שנגן או היתר שהייה באיחוד האירופי",
-          "k": "לא צריך ויזה קפריסאית אם ויזת השנגן מאפשרת שתי כניסות או יותר",
-          "p": [
-            "קפריסין מכניסה מחזיקי ויזת שנגן בתוקף לשתי כניסות או לכניסות מרובות, וגם מחזיקי ויזה לאומית או היתר שהייה של מדינת שנגן. הנציבות העליונה בלונדון מוסיפה ויזות לאומיות והיתרים של בולגריה, קרואטיה ורומניה. אפשר לשהות עד 90 ימים מתוך 180, ורק כל עוד הוויזה בתוקף.",
-            "ויזת שנגן לכניסה אחת לא מספיקה. אם ויזה לשתי כניסות שאחת מהן כבר נוצלה עדיין נחשבת, זה לא כתוב בשום מקום רשמי, אז אל תסמכו על כך. קפריסין עצמה לא דורשת לבקר קודם במדינה שהנפיקה את הוויזה, אבל המדינה המנפיקה עשויה לבדוק בבקשה הבאה לאן הייתה הנסיעה העיקרית שלכם."
-          ],
-          "chips": [
-            "2+ כניסות",
-            "לא כניסה אחת"
-          ]
-        },
-        "russians": {
-          "n": "אזרחי רוסיה",
-          "k": "ויזה קפריסאית על נייר או ויזת שנגן לשתי כניסות או יותר",
-          "p": [
-            "ה־pro-visa המקוונת, שרוסים השתמשו בה מאז 2009, הופסקה ב־2022 יחד עם הטיסות הישירות. השגרירות במוסקבה מציינת שבקשות אלקטרוניות לא מתקבלות. מגישים על נייר: בשגרירות במוסקבה, בקונסוליות בסנקט פטרבורג, ביקטרינבורג ובקרסנודר, או במרכזי הוויזות של BLS International במוסקבה, סנקט פטרבורג, יקטרינבורג, קזאן, סמרה, ניז׳ני נובגורוד, רוסטוב על הדון ונובוסיבירסק.",
-            "האגרה היא €90 למבוגרים, €45 לילדים בני 6 עד 12 וחינם מתחת לגיל 6, בתשלום ברובלים. BLS מוסיפה דמי שירות של כ־€5. נלקחות טביעות אצבע. צריך ביטוח נסיעות של €30,000 לפחות, והשגרירות דוחה פוליסות של מבטחים שנמצאים תחת סנקציות של האיחוד האירופי. מגישים לא יותר משישה חודשים לפני הנסיעה ולפחות 15 ימים לפניה. החלטה מתקבלת בדרך כלל תוך עד 15 ימים, לפעמים עד 45.",
-            "מאז נובמבר 2025 האיחוד האירופי מנפיק לרוסים בעיקר ויזות לכניסה אחת. קפריסין אמרה שזה משפיע מעט על הוויזות הלאומיות שלה, אבל לא אמרה אם היא עדיין מנפיקה ויזות לכניסות מרובות. ויזת שנגן בתוקף לשתי כניסות או יותר עדיין מתאימה לקפריסין."
-          ],
-          "chips": [
-            "€90",
-            "רק על נייר",
-            "טביעות אצבע"
-          ]
-        },
-        "other-visa": {
-          "n": "בלארוס, קזחסטן, ארמניה, הודו, סין ומדינות אחרות",
-          "k": "ויזה קפריסאית או ויזת שנגן לשתי כניסות או יותר",
-          "p": [
-            "בלארוסים מגישים דרך השגרירות במוסקבה או מרכז BLS במינסק ומשלמים €35. גם ארמנים משלמים €35. קזחים מגישים בשגרירות באסטנה או במרכזי BLS באסטנה ובאלמטי, והודים במרכזי VFS Global; שניהם משלמים €90. ויזת שנגן לשתי כניסות או יותר, או היתר שהייה באיחוד האירופי, מחליפים את הוויזה הקפריסאית גם עבורם."
-          ],
-          "chips": [
-            "€35–90"
-          ]
-        },
-        "turkey": {
-          "n": "אזרחי טורקיה ואזרבייג׳ן",
-          "k": "תמיד ויזה קפריסאית",
-          "p": [
-            "הם לא יכולים להשתמש בוויזת שנגן או בהיתר שהייה באיחוד האירופי כדי להיכנס לרפובליקה של קפריסין, וחייבים להגיש בקשה לוויזה לאומית קפריסאית. בני משפחה של אזרחי האיחוד האירופי הם היוצאים מן הכלל."
-          ],
-          "chips": [
-            "רק ויזה קפריסאית"
-          ]
-        },
-        "north": {
-          "n": "הגעה דרך הצפון (נמל התעופה ארג'אן, קירניה, פמגוסטה)",
-          "k": "לא כניסה חוקית לרפובליקה של קפריסין",
-          "p": [
-            "מבחינת הרפובליקה של קפריסין, נמל התעופה ארג'אן והנמלים של קירניה ופמגוסטה הם נקודות כניסה לא חוקיות. אם מגיעים לשם ואז חוצים את הקו הירוק דרומה, הרשויות עלולות לראות בזה כניסה לא חוקית. ממשלת בריטניה מזהירה שזה עלול לגרור קנס, סירוב כניסה או יציאה, או איסור לחצות בחזרה.",
-            "מי שצריך ויזה יוחזר במעברים אם אין לו ויזה קפריסאית או מסמך שנגן מתאים. שהייה בצפון עלולה גם להוביל לסירוב או לביטול של ויזה קפריסאית. אחרי ההצטרפות לשנגן, צפוי שמי שמגיע לצפון יאבד את הזכות להמשיך בטיסה לאירופה מלרנקה או מפאפוס."
-          ],
-          "chips": [
-            "מסוכן",
-            "ויזה עדיין נדרשת"
-          ]
-        }
-      },
-      "table": {
-        "h": "כללי הוויזה בטבלה אחת",
-        "note": "לשהיות קצרות בלבד, נכון ל־28 בדצמבר 2026. הכללים עשויים להשתנות; בדקו מול שגרירות קפריסין לפני הנסיעה.",
-        "cols": [
-          "מי",
-          "ויזה לקפריסין",
-          "במקום ויזה"
-        ],
-        "rows": {
-          "eu": [
-            "לא",
-            "תעודת זהות או דרכון"
-          ],
-          "visa-free": [
-            "לא, עד 90/180 ימים",
-            "דרכון"
-          ],
-          "schengen": [
-            "לא",
-            "ויזת שנגן ל־2+ כניסות או היתר שהייה באיחוד האירופי"
-          ],
-          "russians": [
-            "כן, €90",
-            "ויזת שנגן ל־2+ כניסות"
-          ],
-          "other-visa": [
-            "כן, €35–90",
-            "ויזת שנגן ל־2+ כניסות"
-          ],
-          "turkey": [
-            "כן",
-            "שום דבר לא מחליף אותה"
-          ],
-          "north": [
-            "לפי הדרכון שלכם",
-            "הכניסה לא חוקית מבחינת הרפובליקה"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "מסמכים בגבול",
-          "p": [
-            "הדרכון צריך להיות בן פחות מעשר שנים ובתוקף לפחות שלושה חודשים אחרי היציאה. מבקשי ויזה צריכים שני עמודים ריקים. אזרחי מדינות שלישיות עדיין מקבלים חותמת בכניסה וביציאה, כי מערכת הכניסה/יציאה החדשה של האיחוד האירופי עדיין לא מופעלת בקפריסין; אם הפקיד שכח להחתים, שמרו את כרטיסי העלייה למטוס. יש להצהיר על מזומן של €10,000 ומעלה. אסור להכניס מוצרי בשר וחלב מחוץ לאיחוד האירופי, למעט מזון תינוקות.",
-            "ילד שנוסע עם הורה אחד צריך לשאת הסכמה בכתב של ההורה השני. משטרת קפריסין מבקשת אותה, ומכתב מאומת אצל נוטריון חוסך שאלות."
-          ]
-        },
-        {
-          "h": "מה משתנה ב־2027",
-          "p": [
-            "ETIAS, היתר הנסיעה המקוון של האיחוד האירופי למבקרים שפטורים מוויזה, חל גם על קפריסין. הוא צפוי ברבעון השני של 2027 ויעלה €20; עדיין אין תאריך מדויק. מערכת הכניסה/יציאה, שמתעדת טביעות אצבע ותמונות בגבול, אמורה להיבדק בקפריסין ממרץ 2027. אם קפריסין תצטרף לשנגן, ויזה קפריסאית תהיה תקפה גם בשאר אזור שנגן, והבדיקות בטיסות לאתונה או לברלין יסתיימו."
-          ]
-        },
-        {
-          "h": "שהייה ארוכה יותר",
-          "p": [
-            "כדי לשהות יותר מ־90 ימים צריך היתר שהייה ממחלקת ההגירה, שמגישים עליו בקשה בקפריסין. מבקרים שלא עובדים יכולים לקבל היתר שהייה זמני, בדרך כלל לשנה. ויזת הנוודים הדיגיטליים מיועדת לאזרחים מחוץ לאיחוד האירופי שעובדים מרחוק עבור מעסיקים או לקוחות בחו״ל ומרוויחים לפחות €3,500 בחודש אחרי מס; בדקו מול מחלקת ההגירה אם מתקבלות בקשות חדשות."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "האם צריך ויזה לקפריסין אם יש לי ויזת שנגן?",
-          "a": "לא, אם ויזת השנגן בתוקף ומאפשרת שתי כניסות או יותר. ויזת שנגן לכניסה אחת לא מספיקה. אזרחי טורקיה ואזרבייג׳ן תמיד צריכים ויזה קפריסאית."
-        },
-        {
-          "q": "האם קפריסין באזור שנגן?",
-          "a": "עדיין לא. הנציבות האירופית אישרה בדצמבר 2026 שקפריסין מוכנה; קפריסין מכוונת ל־1 ביולי 2027, אבל קודם כל מדינות האיחוד צריכות להסכים."
-        },
-        {
-          "q": "האם רוסים עדיין יכולים לקבל pro-visa לקפריסין?",
-          "a": "לא. ה־pro-visa המקוונת הופסקה ב־2022. רוסים מגישים בקשה לוויזה על נייר בשגרירות, בקונסוליות או במרכזי הוויזות של BLS, או נוסעים עם ויזת שנגן לשתי כניסות או יותר."
-        },
-        {
-          "q": "כמה עולה ויזה לקפריסין?",
-          "a": "€90 למבוגרים, €45 לילדים בני 6 עד 12, חינם מתחת לגיל 6. אזרחי בלארוס, ארמניה ואוקראינה (עם דרכון ישן) משלמים €35."
-        },
-        {
-          "q": "האם ימים בקפריסין נספרים ב־90 ימי השנגן?",
-          "a": "לא. עד שתצטרף לשנגן, קפריסין סופרת 90 ימים מתוך 180 משלה, בנפרד מאזור שנגן."
-        },
-        {
-          "q": "אפשר לטוס לארג'אן בצפון ולחצות לדרום?",
-          "a": "זה מסוכן. הרפובליקה של קפריסין רואה בארג'אן נקודת כניסה לא חוקית, ולכן חצייה דרומה אחרי הגעה לשם עלולה להיחשב כניסה לא חוקית. מי שצריך ויזה עדיין צריך ויזה קפריסאית או מסמך שנגן מתאים כדי לחצות."
-        }
-      ]
-    },
-    "pl": {
-      "crumb": "Wiza na Cypr",
-      "h1": "Wiza na Cypr w 2027 roku: kto jej potrzebuje, wizy Schengen i jak złożyć wniosek",
-      "seoTitle": "Wiza na Cypr 2027: kto jej potrzebuje, Schengen, Rosjanie",
-      "desc": "Kto potrzebuje wizy na Cypr, kiedy wystarczy wiza Schengen, jak wnioskują Rosjanie i inni, zasada 90/180, północ wyspy i co zmieni Schengen.",
-      "kicker": "Jeszcze nie w Schengen: własna wiza, własne 90 dni i honorowane wizy Schengen",
-      "lead": "Cypr należy do UE, ale jeszcze nie do strefy Schengen, więc ma własne zasady wjazdu. Obywatele UE i większości krajów zachodnich przyjeżdżają bez wizy na maksymalnie 90 dni. Podróżni, którzy potrzebują wizy, mogą przyjechać z wizą cypryjską albo z ważną wizą Schengen na dwa lub więcej wjazdów. Nie ma już wizy online ani wizy po przylocie. Poniżej: kto czego potrzebuje, jak złożyć wniosek i co się wkrótce zmieni.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Jeszcze nie; cel to 1 lipca 2027, bez decyzji"
-        },
-        {
-          "k": "Krótki pobyt",
-          "v": "Do 90 dni w każdych 180, liczone osobno od Schengen"
-        },
-        {
-          "k": "Wiza Schengen",
-          "v": "Honorowana, jeśli jest ważna na dwa lub więcej wjazdów"
-        },
-        {
-          "k": "Opłata za wizę cypryjską",
-          "v": "90 €; dzieci 6–12 lat 45 €; poniżej 6 lat bezpłatnie"
-        },
-        {
-          "k": "Decyzja",
-          "v": "Zwykle w ciągu 15 dni, maksymalnie 45"
-        },
-        {
-          "k": "Wiza online (pro-visa)",
-          "v": "Niedostępna od 2022 roku"
-        },
-        {
-          "k": "Legalne punkty wjazdu",
-          "v": "Lotniska w Larnace i Pafos; porty w Larnace, Limassolu, Pafos i Latsi"
-        }
-      ],
-      "body": [
-        {
-          "h": "Cypr i Schengen",
-          "p": [
-            "Cypr to jedyny kraj UE, który musi przystąpić do Schengen, ale jeszcze tego nie zrobił. 1 grudnia 2026 roku Komisja Europejska stwierdziła, że spełnia on wszystkie warunki. Teraz zgodzić się muszą wszystkie rządy UE, a Cypr celuje w 1 lipca 2027 roku. Na 28 grudnia 2026 roku nie ma decyzji ani ustalonej daty.",
-            "Do tego czasu obowiązują trzy zasady. Wiza lub zezwolenie na pobyt wydane przez Cypr są ważne tylko na Cyprze, a nie w reszcie Europy. Paszporty i dowody osobiste są sprawdzane przy każdym locie między Cyprem a krajami Schengen. A 90 dni w ciągu 180 liczy się osobno: dni na Cyprze nie zużywają twoich dni w Schengen, a dni w Schengen nie liczą się na Cyprze."
-          ]
-        },
-        {
-          "h": "Zasada 90/180",
-          "p": [
-            "Osoby, które nie potrzebują wizy, oraz posiadacze wizy krótkoterminowej mogą przebywać do 90 dni w każdym okresie 180 dni. Do liczenia przydaje się kalkulator online UE. Dni spędzone na północy wyspy też się liczą. Przekroczenie pobytu może skończyć się pytaniami przy wyjeździe, wpisem na listę osób niepożądanych i zakazem wjazdu nawet na pięć lat."
-          ]
-        }
-      ],
-      "itemsH": "Kto czego potrzebuje",
-      "itemsP": "Znajdź siebie na liście. Zasady pochodzą od cypryjskiego Ministerstwa Spraw Zagranicznych, ambasad Cypru i porad dla podróżnych rządu brytyjskiego, sprawdzonych w grudniu 2026 roku.",
-      "items": {
-        "eu": {
-          "n": "Obywatele UE, Norwegii, Islandii, Liechtensteinu i Szwajcarii",
-          "k": "Bez wizy. Wystarczy dowód osobisty ze zdjęciem",
-          "p": [
-            "Możesz przyjechać z krajowym dowodem osobistym albo z paszportem. Aby mieszkać na Cyprze dłużej niż trzy miesiące, rejestrujesz się w Departamencie Migracji."
-          ],
-          "chips": [
-            "Bez wizy",
-            "Dowód osobisty"
-          ]
-        },
-        "visa-free": {
-          "n": "Wielka Brytania, USA, Kanada, Australia, Izrael, Ukraina, Gruzja i inne",
-          "k": "Bez wizy do 90 dni w ciągu 180",
-          "p": [
-            "Cypr stosuje unijną listę krajów, których obywatele nie potrzebują wizy. Oprócz Wielkiej Brytanii, USA, Kanady, Australii, Izraela i Japonii obejmuje ona posiadaczy paszportów biometrycznych Ukrainy, Gruzji, Mołdawii, Serbii, Albanii i pozostałych państw Bałkanów Zachodnich. Ukraińcy ze starym, niebiometrycznym paszportem potrzebują wizy, z obniżoną opłatą 35 €.",
-            "Na granicy mogą poprosić cię o bilet powrotny lub na dalszą podróż oraz o dowód, że masz wystarczająco pieniędzy na pobyt. Do pracy potrzebne jest zezwolenie."
-          ],
-          "chips": [
-            "Bez wizy",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Posiadacze wizy Schengen lub zezwolenia na pobyt w UE",
-          "k": "Wiza cypryjska nie jest potrzebna, jeśli wiza Schengen pozwala na dwa lub więcej wjazdów",
-          "p": [
-            "Cypr wpuszcza posiadaczy ważnej wizy Schengen dwukrotnego lub wielokrotnego wjazdu, a także posiadaczy wizy krajowej lub zezwolenia na pobyt kraju Schengen. Wysoka Komisja Cypru w Londynie dodaje do tego wizy krajowe i zezwolenia Bułgarii, Chorwacji i Rumunii. Możesz zostać do 90 dni w ciągu 180 i tylko dopóki wiza jest ważna.",
-            "Wiza Schengen jednokrotnego wjazdu nie wystarczy. Nigdzie oficjalnie nie podano, czy liczy się wiza dwukrotnego wjazdu, z której jeden wjazd już wykorzystano, więc nie polegaj na tym. Sam Cypr nie wymaga, żebyś najpierw odwiedził kraj, który wydał wizę, ale ten kraj może sprawdzić, dokąd prowadziła twoja główna podróż, gdy następnym razem złożysz wniosek."
-          ],
-          "chips": [
-            "2+ wjazdy",
-            "Nie jednokrotna"
-          ]
-        },
-        "russians": {
-          "n": "Obywatele Rosji",
-          "k": "Papierowa wiza cypryjska albo wiza Schengen na dwa lub więcej wjazdów",
-          "p": [
-            "Internetowa pro-visa, z której Rosjanie korzystali od 2009 roku, przestała działać w 2022 roku razem z bezpośrednimi lotami. Ambasada w Moskwie podaje, że wnioski elektroniczne nie są przyjmowane. Wniosek składa się na papierze: w ambasadzie w Moskwie, w konsulatach w Petersburgu, Jekaterynburgu i Krasnodarze albo w centrach wizowych BLS International w Moskwie, Petersburgu, Jekaterynburgu, Kazaniu, Samarze, Niżnym Nowogrodzie, Rostowie nad Donem i Nowosybirsku.",
-            "Opłata wynosi 90 € dla dorosłych i 45 € dla dzieci w wieku od 6 do 12 lat, a dzieci poniżej 6 lat nie płacą; płaci się w rublach. BLS dolicza opłatę serwisową około 5 €. Pobierane są odciski palców. Potrzebujesz ubezpieczenia podróżnego na co najmniej 30 000 €, a ambasada odrzuca polisy ubezpieczycieli objętych sankcjami UE. Wniosek złóż nie wcześniej niż sześć miesięcy przed podróżą i nie później niż 15 dni przed nią. Decyzja zwykle zapada w ciągu 15 dni, czasem do 45.",
-            "Od listopada 2025 roku UE wydaje Rosjanom głównie wizy jednokrotnego wjazdu. Cypr stwierdził, że ma to niewielkie znaczenie dla jego własnych wiz krajowych, ale nie podał, czy nadal wydaje wizy wielokrotnego wjazdu. Ważna wiza Schengen na dwa lub więcej wjazdów nadal wystarcza na Cypr."
-          ],
-          "chips": [
-            "90 €",
-            "Tylko papierowo",
-            "Odciski palców"
-          ]
-        },
-        "other-visa": {
-          "n": "Białoruś, Kazachstan, Armenia, Indie, Chiny i inne kraje",
-          "k": "Wiza cypryjska albo wiza Schengen na dwa lub więcej wjazdów",
-          "p": [
-            "Białorusini składają wniosek przez ambasadę w Moskwie lub centrum BLS w Mińsku i płacą 35 €. Ormianie też płacą 35 €. Obywatele Kazachstanu składają wniosek w ambasadzie w Astanie lub w centrach BLS w Astanie i Ałmaty, a obywatele Indii w centrach VFS Global; jedni i drudzy płacą 90 €. Wiza Schengen na dwa lub więcej wjazdów albo zezwolenie na pobyt w UE także w ich przypadku zastępuje wizę cypryjską."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Obywatele Turcji i Azerbejdżanu",
-          "k": "Zawsze wiza cypryjska",
-          "p": [
-            "Nie mogą wjechać do Republiki Cypryjskiej na podstawie wizy Schengen ani zezwolenia na pobyt w UE i muszą ubiegać się o cypryjską wizę krajową. Wyjątkiem są członkowie rodzin obywateli UE."
-          ],
-          "chips": [
-            "Tylko wiza cypryjska"
-          ]
-        },
-        "north": {
-          "n": "Przyjazd przez północ (lotnisko Ercan, Kyrenia, Famagusta)",
-          "k": "To nie jest legalny wjazd do Republiki Cypryjskiej",
-          "p": [
-            "Dla Republiki Cypryjskiej lotnisko Ercan oraz porty w Kyrenii i Famaguście są nielegalnymi punktami wjazdu. Jeśli tam przybędziesz, a potem przekroczysz Zieloną Linię na południe, władze mogą uznać to za nielegalny wjazd. Rząd brytyjski ostrzega, że może to oznaczać grzywnę, odmowę wjazdu lub wyjazdu albo brak zgody na powrót na drugą stronę.",
-            "Podróżni, którzy potrzebują wizy, zostaną zawróceni na przejściach, jeśli nie mają wizy cypryjskiej ani odpowiedniego dokumentu Schengen. Pobyt na północy może też skończyć się odmową wydania lub unieważnieniem wizy cypryjskiej. Po przystąpieniu do Schengen osoby przybywające przez północ prawdopodobnie stracą prawo do dalszego lotu do Europy z Larnaki lub Pafos."
-          ],
-          "chips": [
-            "Ryzykowne",
-            "Wiza nadal potrzebna"
-          ]
-        }
-      },
-      "table": {
-        "h": "Zasady wizowe w jednej tabeli",
-        "note": "Tylko krótkie pobyty, stan na 28 grudnia 2026 roku. Zasady mogą się zmienić; przed podróżą sprawdź w ambasadzie Cypru.",
-        "cols": [
-          "Kto",
-          "Wiza na Cypr",
-          "Zamiast wizy"
-        ],
-        "rows": {
-          "eu": [
-            "Nie",
-            "Dowód osobisty lub paszport"
-          ],
-          "visa-free": [
-            "Nie, do 90/180 dni",
-            "Paszport"
-          ],
-          "schengen": [
-            "Nie",
-            "Wiza Schengen na 2+ wjazdy lub zezwolenie na pobyt w UE"
-          ],
-          "russians": [
-            "Tak, 90 €",
-            "Wiza Schengen na 2+ wjazdy"
-          ],
-          "other-visa": [
-            "Tak, 35–90 €",
-            "Wiza Schengen na 2+ wjazdy"
-          ],
-          "turkey": [
-            "Tak",
-            "Nic jej nie zastępuje"
-          ],
-          "north": [
-            "Jak dla twojego paszportu",
-            "Dla Republiki to nielegalny wjazd"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Dokumenty na granicy",
-          "p": [
-            "Paszport powinien mieć mniej niż dziesięć lat i być ważny co najmniej trzy miesiące po wyjeździe. Osoby ubiegające się o wizę potrzebują dwóch pustych stron. Obywatele państw trzecich nadal dostają pieczątkę przy wjeździe i wyjeździe, bo nowy unijny System wjazdu/wyjazdu (EES) nie działa jeszcze na Cyprze; jeśli funkcjonariusz zapomni o pieczątce, zachowaj karty pokładowe. Gotówkę od 10 000 € wzwyż trzeba zgłosić. Mięsa i nabiału spoza UE nie wolno wwozić, z wyjątkiem żywności dla niemowląt.",
-            "Dziecko podróżujące z jednym rodzicem powinno mieć pisemną zgodę drugiego rodzica. Cypryjska policja o nią prosi, a zgoda poświadczona notarialnie pozwala uniknąć pytań."
-          ]
-        },
-        {
-          "h": "Co zmieni się w 2027 roku",
-          "p": [
-            "ETIAS, unijne internetowe zezwolenie na podróż dla osób zwolnionych z obowiązku wizowego, obejmuje też Cypr. Ma ruszyć w drugim kwartale 2027 roku i kosztować 20 €; dokładnej daty jeszcze nie ma. System wjazdu/wyjazdu, który rejestruje odciski palców i zdjęcia na granicy, ma być testowany na Cyprze od marca 2027 roku. Jeśli Cypr wejdzie do Schengen, wiza cypryjska będzie ważna także w pozostałej części strefy Schengen, a kontrole przy lotach do Aten czy Berlina się skończą."
-          ]
-        },
-        {
-          "h": "Dłuższy pobyt",
-          "p": [
-            "Aby zostać dłużej niż 90 dni, potrzebujesz zezwolenia na pobyt z Departamentu Migracji, o które wnioskuje się na Cyprze. Przyjezdni, którzy nie pracują, mogą dostać tymczasowe zezwolenie na pobyt, zwykle na rok. Wiza dla cyfrowych nomadów jest dla obywateli spoza UE, którzy pracują zdalnie dla pracodawców lub klientów za granicą i zarabiają co najmniej 3500 € miesięcznie netto; sprawdź w Departamencie Migracji, czy nowe wnioski są przyjmowane."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Czy potrzebuję wizy na Cypr, jeśli mam wizę Schengen?",
-          "a": "Nie, jeśli wiza Schengen jest ważna i pozwala na dwa lub więcej wjazdów. Wiza Schengen jednokrotnego wjazdu nie wystarczy. Obywatele Turcji i Azerbejdżanu zawsze potrzebują wizy cypryjskiej."
-        },
-        {
-          "q": "Czy Cypr jest w strefie Schengen?",
-          "a": "Jeszcze nie. W grudniu 2026 roku Komisja Europejska potwierdziła, że Cypr jest gotowy; Cypr celuje w 1 lipca 2027 roku, ale najpierw zgodzić się muszą wszystkie kraje UE."
-        },
-        {
-          "q": "Czy Rosjanie mogą jeszcze dostać pro-visę na Cypr?",
-          "a": "Nie. Internetowa pro-visa przestała działać w 2022 roku. Rosjanie składają wniosek o papierową wizę w ambasadzie, konsulatach lub centrach wizowych BLS albo podróżują na wizie Schengen na dwa lub więcej wjazdów."
-        },
-        {
-          "q": "Ile kosztuje wiza cypryjska?",
-          "a": "90 € dla dorosłych, 45 € dla dzieci w wieku od 6 do 12 lat, bezpłatnie poniżej 6 lat. Obywatele Białorusi, Armenii i Ukrainy (ze starym paszportem) płacą 35 €."
-        },
-        {
-          "q": "Czy dni na Cyprze wliczają się do 90 dni w Schengen?",
-          "a": "Nie. Cypr liczy własne 90 dni w ciągu 180, osobno od strefy Schengen, dopóki do niej nie przystąpi."
-        },
-        {
-          "q": "Czy mogę polecieć na Ercan na północy i przejść na południe?",
-          "a": "To ryzykowne. Republika Cypryjska uważa Ercan za nielegalny punkt wjazdu, więc przejście na południe po przylocie tam może zostać uznane za nielegalny wjazd. Podróżni, którzy potrzebują wizy, i tak muszą mieć wizę cypryjską lub odpowiedni dokument Schengen, żeby przejść."
-        }
-      ]
-    },
-    "de": {
-      "crumb": "Visum für Zypern",
-      "h1": "Visum für Zypern 2027: wer eins braucht, Schengen-Visa und wie man es beantragt",
-      "seoTitle": "Visum für Zypern 2027: wer es braucht, Schengen, Russen",
-      "desc": "Wer ein Visum für Zypern braucht, wann ein Schengen-Visum reicht, wie Russen und andere es beantragen, die 90/180-Regel, der Norden und Schengen.",
-      "kicker": "Noch nicht im Schengen-Raum: eigenes Visum, eigene 90 Tage, Schengen-Visa werden anerkannt",
-      "lead": "Zypern gehört zur EU, aber noch nicht zum Schengen-Raum, und hat deshalb eigene Einreiseregeln. Bürger der EU und der meisten westlichen Länder reisen bis zu 90 Tage ohne Visum ein. Wer ein Visum braucht, kann entweder mit einem zyprischen Visum oder mit einem gültigen Schengen-Visum für zwei oder mehr Einreisen kommen. Ein Online-Visum oder ein Visum bei Ankunft gibt es nicht mehr. Hier steht, wer was braucht, wie man es beantragt und was sich bald ändert.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Noch nicht; Ziel ist der 1. Juli 2027, nicht beschlossen"
-        },
-        {
-          "k": "Kurzaufenthalt",
-          "v": "Bis zu 90 Tage in 180, getrennt von Schengen gezählt"
-        },
-        {
-          "k": "Schengen-Visum",
-          "v": "Anerkannt, wenn es für zwei oder mehr Einreisen gilt"
-        },
-        {
-          "k": "Gebühr für das zyprische Visum",
-          "v": "90 €; Kinder von 6–12 Jahren 45 €; unter 6 kostenlos"
-        },
-        {
-          "k": "Entscheidung",
-          "v": "Meist innerhalb von 15 Tagen, höchstens 45"
-        },
-        {
-          "k": "Online-Visum (Pro-Visa)",
-          "v": "Seit 2022 nicht mehr erhältlich"
-        },
-        {
-          "k": "Legale Einreiseorte",
-          "v": "Flughäfen Larnaka und Paphos; Häfen Larnaka, Limassol, Paphos und Latsi"
-        }
-      ],
-      "body": [
-        {
-          "h": "Zypern und Schengen",
-          "p": [
-            "Zypern ist das einzige EU-Land, das dem Schengen-Raum beitreten muss, es aber noch nicht getan hat. Am 1. Dezember 2026 stellte die Europäische Kommission fest, dass es alle Bedingungen erfüllt. Jetzt müssen alle EU-Regierungen zustimmen; Zypern strebt den 1. Juli 2027 an. Stand 28. Dezember 2026 gibt es weder eine Entscheidung noch ein festes Datum.",
-            "Bis dahin gilt dreierlei. Ein zyprisches Visum oder ein zyprischer Aufenthaltstitel gilt nur für Zypern, nicht für das übrige Europa. Pässe und Personalausweise werden auf jedem Flug zwischen Zypern und Schengen-Ländern kontrolliert. Und die 90 Tage in 180 werden getrennt gezählt: Tage in Zypern verbrauchen keine Schengen-Tage, und Schengen-Tage zählen nicht in Zypern."
-          ]
-        },
-        {
-          "h": "Die 90/180-Regel",
-          "p": [
-            "Wer kein Visum braucht und wer ein Visum für einen kurzfristigen Aufenthalt hat, darf in jedem Zeitraum von 180 Tagen bis zu 90 Tage bleiben. Zum Nachrechnen eignet sich der Online-Rechner der EU. Tage im Norden der Insel zählen mit. Wer zu lange bleibt, muss bei der Ausreise mit Befragung, einem Eintrag auf der Stop-Liste und einem Einreiseverbot von bis zu fünf Jahren rechnen."
-          ]
-        }
-      ],
-      "itemsH": "Wer was braucht",
-      "itemsP": "Suchen Sie sich in der Liste. Die Regeln stammen vom zyprischen Außenministerium, den Botschaften Zyperns und den Reisehinweisen der britischen Regierung, gelesen im Dezember 2026.",
-      "items": {
-        "eu": {
-          "n": "Bürger der EU, Norwegens, Islands, Liechtensteins und der Schweiz",
-          "k": "Kein Visum. Ein Ausweis mit Foto reicht",
-          "p": [
-            "Sie können mit Personalausweis oder Reisepass einreisen. Wer länger als drei Monate in Zypern leben will, meldet sich beim Migrationsamt an."
-          ],
-          "chips": [
-            "Kein Visum",
-            "Personalausweis"
-          ]
-        },
-        "visa-free": {
-          "n": "Großbritannien, USA, Kanada, Australien, Israel, Ukraine, Georgien und andere",
-          "k": "Kein Visum für bis zu 90 Tage in 180",
-          "p": [
-            "Zypern wendet die EU-Liste der Länder an, deren Bürger kein Visum brauchen. Neben Großbritannien, den USA, Kanada, Australien, Israel und Japan gehören dazu Inhaber biometrischer Pässe der Ukraine, Georgiens, Moldaus, Serbiens, Albaniens und der übrigen Westbalkanstaaten. Ukrainer mit einem alten, nicht biometrischen Pass brauchen ein Visum, zur ermäßigten Gebühr von 35 €.",
-            "An der Grenze können ein Rück- oder Weiterreiseticket und ein Nachweis ausreichender Mittel für den Aufenthalt verlangt werden. Für Arbeit braucht man eine Genehmigung."
-          ],
-          "chips": [
-            "Kein Visum",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Inhaber eines Schengen-Visums oder eines EU-Aufenthaltstitels",
-          "k": "Kein zyprisches Visum nötig, wenn das Schengen-Visum zwei oder mehr Einreisen erlaubt",
-          "p": [
-            "Zypern lässt Inhaber eines gültigen Schengen-Visums für zwei oder mehrere Einreisen einreisen, ebenso Inhaber eines nationalen Visums oder Aufenthaltstitels eines Schengen-Landes. Die Hochkommission in London nennt zusätzlich nationale Visa und Aufenthaltstitel Bulgariens, Kroatiens und Rumäniens. Man darf bis zu 90 Tage in 180 bleiben, und nur solange das Visum gilt.",
-            "Ein Schengen-Visum für eine Einreise reicht nicht. Ob ein Visum für zwei Einreisen noch zählt, wenn eine schon genutzt ist, steht nirgends offiziell, darauf sollte man sich also nicht verlassen. Zypern selbst verlangt nicht, dass Sie zuerst das Land besuchen, das das Visum ausgestellt hat; dieses Land kann aber beim nächsten Antrag prüfen, wohin Ihre Hauptreise ging."
-          ],
-          "chips": [
-            "2+ Einreisen",
-            "Nicht für eine Einreise"
-          ]
-        },
-        "russians": {
-          "n": "Bürger Russlands",
-          "k": "Ein zyprisches Visum auf Papier oder ein Schengen-Visum für zwei oder mehr Einreisen",
-          "p": [
-            "Das Online-Pro-Visa, das Russen seit 2009 nutzten, wurde 2022 zusammen mit den Direktflügen eingestellt. Die Botschaft in Moskau teilt mit, dass elektronische Anträge nicht angenommen werden. Beantragt wird auf Papier: bei der Botschaft in Moskau, den Konsulaten in Sankt Petersburg, Jekaterinburg und Krasnodar oder in den Visazentren von BLS International in Moskau, Sankt Petersburg, Jekaterinburg, Kasan, Samara, Nischni Nowgorod, Rostow am Don und Nowosibirsk.",
-            "Die Gebühr beträgt 90 € für Erwachsene, 45 € für Kinder von 6 bis 12 Jahren, unter 6 ist es kostenlos; bezahlt wird in Rubel. BLS verlangt zusätzlich eine Servicegebühr von etwa 5 €. Fingerabdrücke werden abgenommen. Nötig ist eine Reiseversicherung über mindestens 30.000 €; Policen von Versicherern unter EU-Sanktionen lehnt die Botschaft ab. Der Antrag ist frühestens sechs Monate und spätestens 15 Tage vor der Reise zu stellen. Die Entscheidung dauert meist bis zu 15 Tage, manchmal bis zu 45.",
-            "Seit November 2025 stellt die EU Russen überwiegend Visa für eine Einreise aus. Zypern sagte, das betreffe seine nationalen Visa kaum, hat aber nicht gesagt, ob es weiterhin Visa für mehrfache Einreisen ausstellt. Ein gültiges Schengen-Visum für zwei oder mehr Einreisen gilt weiterhin für Zypern."
-          ],
-          "chips": [
-            "90 €",
-            "Nur auf Papier",
-            "Fingerabdrücke"
-          ]
-        },
-        "other-visa": {
-          "n": "Belarus, Kasachstan, Armenien, Indien, China und andere Länder",
-          "k": "Ein zyprisches Visum oder ein Schengen-Visum für zwei oder mehr Einreisen",
-          "p": [
-            "Belarussen beantragen es über die Botschaft in Moskau oder das BLS-Zentrum in Minsk und zahlen 35 €. Armenier zahlen ebenfalls 35 €. Kasachen beantragen es bei der Botschaft in Astana oder in den BLS-Zentren in Astana und Almaty, Inder in den Zentren von VFS Global; beide zahlen 90 €. Ein Schengen-Visum für zwei oder mehr Einreisen oder ein EU-Aufenthaltstitel ersetzt auch für sie das zyprische Visum."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Bürger der Türkei und Aserbaidschans",
-          "k": "Immer ein zyprisches Visum",
-          "p": [
-            "Sie können mit einem Schengen-Visum oder einem EU-Aufenthaltstitel nicht in die Republik Zypern einreisen und müssen ein nationales zyprisches Visum beantragen. Ausgenommen sind Familienangehörige von EU-Bürgern."
-          ],
-          "chips": [
-            "Nur zyprisches Visum"
-          ]
-        },
-        "north": {
-          "n": "Einreise über den Norden (Flughafen Ercan, Kyrenia, Famagusta)",
-          "k": "Keine legale Einreise in die Republik Zypern",
-          "p": [
-            "Für die Republik Zypern sind der Flughafen Ercan und die Häfen von Kyrenia und Famagusta illegale Einreiseorte. Wer dort ankommt und dann die Grüne Linie nach Süden überquert, dem kann das als illegale Einreise ausgelegt werden. Die britische Regierung warnt, dass dies eine Geldstrafe, eine Verweigerung der Ein- oder Ausreise oder das Verbot der Rückkehr über die Linie bedeuten kann.",
-            "Wer ein Visum braucht, wird an den Übergangsstellen ohne zyprisches Visum oder passendes Schengen-Dokument zurückgewiesen. Ein Aufenthalt im Norden kann außerdem dazu führen, dass ein zyprisches Visum verweigert oder annulliert wird. Nach dem Schengen-Beitritt dürften Reisende, die im Norden ankommen, das Recht verlieren, von Larnaka oder Paphos weiter nach Europa zu fliegen."
-          ],
-          "chips": [
-            "Riskant",
-            "Visum trotzdem nötig"
-          ]
-        }
-      },
-      "table": {
-        "h": "Visaregeln in einer Tabelle",
-        "note": "Nur Kurzaufenthalte, Stand 28. Dezember 2026. Die Regeln können sich ändern; fragen Sie vor der Reise bei der Botschaft Zyperns nach.",
-        "cols": [
-          "Wer",
-          "Visum für Zypern",
-          "Statt eines Visums"
-        ],
-        "rows": {
-          "eu": [
-            "Nein",
-            "Personalausweis oder Reisepass"
-          ],
-          "visa-free": [
-            "Nein, bis zu 90/180 Tage",
-            "Reisepass"
-          ],
-          "schengen": [
-            "Nein",
-            "Schengen-Visum für 2+ Einreisen oder EU-Aufenthaltstitel"
-          ],
-          "russians": [
-            "Ja, 90 €",
-            "Schengen-Visum für 2+ Einreisen"
-          ],
-          "other-visa": [
-            "Ja, 35–90 €",
-            "Schengen-Visum für 2+ Einreisen"
-          ],
-          "turkey": [
-            "Ja",
-            "Nichts ersetzt es"
-          ],
-          "north": [
-            "Wie für Ihren Pass",
-            "Für die Republik keine legale Einreise"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Dokumente an der Grenze",
-          "p": [
-            "Der Reisepass sollte weniger als zehn Jahre alt sein und nach der Ausreise noch mindestens drei Monate gelten. Wer ein Visum beantragt, braucht zwei leere Seiten. Drittstaatsangehörige bekommen weiterhin einen Stempel bei Ein- und Ausreise, weil das neue Einreise-/Ausreisesystem der EU in Zypern noch nicht genutzt wird; vergisst der Beamte den Stempel, heben Sie Ihre Bordkarten auf. Bargeld ab 10.000 € muss angemeldet werden. Fleisch- und Milchprodukte dürfen von außerhalb der EU nicht eingeführt werden, außer Babynahrung.",
-            "Ein Kind, das mit einem Elternteil reist, sollte die schriftliche Einwilligung des anderen Elternteils dabeihaben. Die zyprische Polizei fragt danach, und ein notariell beglaubigtes Schreiben erspart Fragen."
-          ]
-        },
-        {
-          "h": "Was sich 2027 ändert",
-          "p": [
-            "ETIAS, die Online-Reisegenehmigung der EU für visumfreie Reisende, gilt auch für Zypern. Sie wird im zweiten Quartal 2027 erwartet und kostet 20 €; ein genaues Datum gibt es noch nicht. Das Einreise-/Ausreisesystem, das an der Grenze Fingerabdrücke und Fotos erfasst, soll in Zypern ab März 2027 getestet werden. Tritt Zypern dem Schengen-Raum bei, gilt ein zyprisches Visum auch im übrigen Schengen-Raum, und die Kontrollen auf Flügen nach Athen oder Berlin entfallen."
-          ]
-        },
-        {
-          "h": "Länger bleiben",
-          "p": [
-            "Wer länger als 90 Tage bleiben will, braucht einen Aufenthaltstitel des Migrationsamts, beantragt in Zypern. Besucher, die nicht arbeiten, können eine befristete Aufenthaltserlaubnis bekommen, meist für ein Jahr. Das Visum für digitale Nomaden ist für Nicht-EU-Bürger, die aus der Ferne für Arbeitgeber oder Kunden im Ausland arbeiten und mindestens 3.500 € netto im Monat verdienen; fragen Sie beim Migrationsamt nach, ob neue Anträge angenommen werden."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Brauche ich ein Visum für Zypern, wenn ich ein Schengen-Visum habe?",
-          "a": "Nein, wenn das Schengen-Visum gültig ist und zwei oder mehr Einreisen erlaubt. Ein Schengen-Visum für eine Einreise reicht nicht. Bürger der Türkei und Aserbaidschans brauchen immer ein zyprisches Visum."
-        },
-        {
-          "q": "Gehört Zypern zum Schengen-Raum?",
-          "a": "Noch nicht. Die Europäische Kommission hat im Dezember 2026 bestätigt, dass Zypern bereit ist; Zypern strebt den 1. Juli 2027 an, aber zuerst müssen alle EU-Länder zustimmen."
-        },
-        {
-          "q": "Können Russen noch ein Pro-Visa für Zypern bekommen?",
-          "a": "Nein. Das Online-Pro-Visa wurde 2022 eingestellt. Russen beantragen ein Visum auf Papier bei der Botschaft, den Konsulaten oder den BLS-Visazentren oder reisen mit einem Schengen-Visum für zwei oder mehr Einreisen."
-        },
-        {
-          "q": "Was kostet ein zyprisches Visum?",
-          "a": "90 € für Erwachsene, 45 € für Kinder von 6 bis 12 Jahren, unter 6 kostenlos. Bürger von Belarus, Armenien und der Ukraine (mit altem Pass) zahlen 35 €."
-        },
-        {
-          "q": "Zählen Tage in Zypern zu den 90 Schengen-Tagen?",
-          "a": "Nein. Bis zum Schengen-Beitritt zählt Zypern seine eigenen 90 Tage in 180, getrennt vom Schengen-Raum."
-        },
-        {
-          "q": "Kann ich nach Ercan im Norden fliegen und in den Süden wechseln?",
-          "a": "Das ist riskant. Die Republik Zypern betrachtet Ercan als illegalen Einreiseort, daher kann ein Übertritt in den Süden nach der Ankunft dort als illegale Einreise gelten. Wer ein Visum braucht, braucht für den Übertritt trotzdem ein zyprisches Visum oder ein passendes Schengen-Dokument."
-        }
-      ]
-    },
-    "sv": {
-      "crumb": "Visum till Cypern",
-      "h1": "Visum till Cypern 2027: vem behöver det, Schengenvisum och hur du ansöker",
-      "seoTitle": "Visum till Cypern 2027: vem behöver det, Schengen, ryssar",
-      "desc": "Vem behöver visum till Cypern, när ett Schengenvisum räcker, hur ryssar och andra ansöker, 90/180-regeln, norra delen och vad Schengen ändrar.",
-      "kicker": "Inte med i Schengen än: eget visum, egna 90 dagar och Schengenvisum godtas",
-      "lead": "Cypern är med i EU men ännu inte i Schengenområdet, så landet har egna inreseregler. Medborgare i EU och i de flesta västländer reser in utan visum i upp till 90 dagar. Den som behöver visum kan resa in antingen med ett cypriotiskt visum eller med ett giltigt Schengenvisum för två eller fler inresor. Det finns inte längre något onlinevisum eller visum vid ankomst. Här är vem som behöver vad, hur du ansöker och vad som snart ändras.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Inte än; målet är 1 juli 2027, inget beslut"
-        },
-        {
-          "k": "Kort vistelse",
-          "v": "Upp till 90 dagar under 180, räknat skilt från Schengen"
-        },
-        {
-          "k": "Schengenvisum",
-          "v": "Godtas om det gäller för två eller fler inresor"
-        },
-        {
-          "k": "Avgift för cypriotiskt visum",
-          "v": "90 €; barn 6–12 år 45 €; under 6 år gratis"
-        },
-        {
-          "k": "Beslut",
-          "v": "Oftast inom 15 dagar, högst 45"
-        },
-        {
-          "k": "Onlinevisum (pro-visa)",
-          "v": "Finns inte sedan 2022"
-        },
-        {
-          "k": "Lagliga inreseplatser",
-          "v": "Flygplatserna i Larnaca och Pafos; hamnarna i Larnaca, Limassol, Pafos och Latsi"
-        }
-      ],
-      "body": [
-        {
-          "h": "Cypern och Schengen",
-          "p": [
-            "Cypern är det enda EU-landet som måste gå med i Schengen men ännu inte har gjort det. Den 1 december 2026 konstaterade Europeiska kommissionen att landet uppfyller alla villkor. Nu måste alla EU-regeringar godkänna det, och Cypern siktar på den 1 juli 2027. Den 28 december 2026 finns inget beslut och inget fastställt datum.",
-            "Fram till dess gäller tre saker. Ett cypriotiskt visum eller uppehållstillstånd gäller bara på Cypern, inte i resten av Europa. Pass och id-kort kontrolleras på varje flyg mellan Cypern och Schengenländerna. Och 90 dagar under 180 räknas separat: dagar på Cypern drar inte av från dina Schengendagar, och Schengendagar räknas inte på Cypern."
-          ]
-        },
-        {
-          "h": "90/180-regeln",
-          "p": [
-            "Besökare som inte behöver visum, och den som har ett visum för kortare vistelse, får stanna upp till 90 dagar under varje period på 180 dagar. EU:s onlinekalkylator fungerar bra för att räkna. Dagar i norra delen av ön räknas också. Den som stannar för länge kan bli utfrågad vid utresan, hamna på spärrlistan och få inreseförbud i upp till fem år."
-          ]
-        }
-      ],
-      "itemsH": "Vem behöver vad",
-      "itemsP": "Hitta dig själv i listan. Reglerna kommer från Cyperns utrikesministerium, Cyperns ambassader och den brittiska regeringens reseråd, lästa i december 2026.",
-      "items": {
-        "eu": {
-          "n": "Medborgare i EU, Norge, Island, Liechtenstein och Schweiz",
-          "k": "Inget visum. Ett id-kort med foto räcker",
-          "p": [
-            "Du kan resa in med nationellt id-kort eller pass. För att bo på Cypern längre än tre månader registrerar du dig hos Migrationsavdelningen."
-          ],
-          "chips": [
-            "Inget visum",
-            "Id-kort"
-          ]
-        },
-        "visa-free": {
-          "n": "Storbritannien, USA, Kanada, Australien, Israel, Ukraina, Georgien med flera",
-          "k": "Inget visum i upp till 90 dagar under 180",
-          "p": [
-            "Cypern använder EU:s lista över länder vars medborgare inte behöver visum. Utöver Storbritannien, USA, Kanada, Australien, Israel och Japan omfattar den innehavare av biometriska pass från Ukraina, Georgien, Moldavien, Serbien, Albanien och övriga länder på västra Balkan. Ukrainare med ett gammalt, icke-biometriskt pass behöver visum, till en sänkt avgift på 35 €.",
-            "Vid gränsen kan du bli ombedd att visa en retur- eller vidareresebiljett och bevis på att du har tillräckligt med pengar för vistelsen. För att arbeta krävs tillstånd."
-          ],
-          "chips": [
-            "Inget visum",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Innehavare av Schengenvisum eller uppehållstillstånd i EU",
-          "k": "Inget cypriotiskt visum behövs om Schengenvisumet gäller för två eller fler inresor",
-          "p": [
-            "Cypern släpper in innehavare av ett giltigt Schengenvisum för två eller flera inresor, liksom innehavare av ett nationellt visum eller uppehållstillstånd från ett Schengenland. Cyperns högkommission i London lägger till nationella visum och tillstånd från Bulgarien, Kroatien och Rumänien. Du får stanna upp till 90 dagar under 180, och bara så länge visumet gäller.",
-            "Ett Schengenvisum för en inresa räcker inte. Om ett visum för två inresor där den ena redan har använts fortfarande räknas står inte någonstans officiellt, så lita inte på det. Cypern kräver inte själv att du först besöker landet som utfärdade visumet, men det landet kan kontrollera vart din huvudresa gick nästa gång du ansöker."
-          ],
-          "chips": [
-            "2+ inresor",
-            "Inte en inresa"
-          ]
-        },
-        "russians": {
-          "n": "Ryska medborgare",
-          "k": "Ett cypriotiskt visum på papper eller ett Schengenvisum för två eller fler inresor",
-          "p": [
-            "Onlinevisumet pro-visa, som ryssar använde från 2009, upphörde 2022 samtidigt med de direkta flygen. Ambassaden i Moskva uppger att elektroniska ansökningar inte tas emot. Du ansöker på papper: på ambassaden i Moskva, på konsulaten i Sankt Petersburg, Jekaterinburg och Krasnodar eller på BLS Internationals visumcenter i Moskva, Sankt Petersburg, Jekaterinburg, Kazan, Samara, Nizjnij Novgorod, Rostov-na-Donu och Novosibirsk.",
-            "Avgiften är 90 € för vuxna, 45 € för barn mellan 6 och 12 år och gratis under 6 år, och den betalas i rubel. BLS lägger till en serviceavgift på cirka 5 €. Fingeravtryck tas. Du behöver en reseförsäkring på minst 30 000 €, och ambassaden avvisar försäkringar från bolag som omfattas av EU:s sanktioner. Ansök tidigast sex månader före resan och senast 15 dagar före den. Ett beslut tar oftast upp till 15 dagar, ibland upp till 45.",
-            "Sedan november 2025 utfärdar EU främst visum för en inresa till ryssar. Cypern har sagt att detta har liten betydelse för landets egna nationella visum, men inte om landet fortfarande utfärdar visum för flera inresor. Ett giltigt Schengenvisum för två eller fler inresor fungerar fortfarande för Cypern."
-          ],
-          "chips": [
-            "90 €",
-            "Bara på papper",
-            "Fingeravtryck"
-          ]
-        },
-        "other-visa": {
-          "n": "Belarus, Kazakstan, Armenien, Indien, Kina och andra länder",
-          "k": "Ett cypriotiskt visum eller ett Schengenvisum för två eller fler inresor",
-          "p": [
-            "Belarusier ansöker via ambassaden i Moskva eller BLS-centret i Minsk och betalar 35 €. Armenier betalar också 35 €. Kazaker ansöker på ambassaden i Astana eller på BLS-centren i Astana och Almaty, och indier på VFS Globals center; båda betalar 90 €. Ett Schengenvisum för två eller fler inresor, eller ett uppehållstillstånd i EU, ersätter det cypriotiska visumet även för dem."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Medborgare i Turkiet och Azerbajdzjan",
-          "k": "Alltid cypriotiskt visum",
-          "p": [
-            "De kan inte använda ett Schengenvisum eller ett uppehållstillstånd i EU för att resa in i Republiken Cypern och måste ansöka om ett nationellt cypriotiskt visum. Undantaget är familjemedlemmar till EU-medborgare."
-          ],
-          "chips": [
-            "Bara cypriotiskt visum"
-          ]
-        },
-        "north": {
-          "n": "Ankomst via norra delen (Ercans flygplats, Kyrenia, Famagusta)",
-          "k": "Inte en laglig inresa i Republiken Cypern",
-          "p": [
-            "För Republiken Cypern är Ercans flygplats och hamnarna i Kyrenia och Famagusta olagliga inreseplatser. Om du kommer dit och sedan korsar Gröna linjen söderut kan myndigheterna behandla det som olaglig inresa. Den brittiska regeringen varnar för att det kan innebära böter, nekad in- eller utresa eller att du inte får korsa tillbaka.",
-            "Resenärer som behöver visum vänds tillbaka vid övergångsställena om de saknar cypriotiskt visum eller ett godtagbart Schengendokument. En vistelse i norra delen kan också leda till att ett cypriotiskt visum nekas eller återkallas. Efter anslutningen till Schengen väntas de som kommer via norra delen förlora rätten att flyga vidare till Europa från Larnaca eller Pafos."
-          ],
-          "chips": [
-            "Riskabelt",
-            "Visum behövs ändå"
-          ]
-        }
-      },
-      "table": {
-        "h": "Visumreglerna i en tabell",
-        "note": "Gäller bara korta vistelser, per den 28 december 2026. Reglerna kan ändras; kontrollera med Cyperns ambassad innan du reser.",
-        "cols": [
-          "Vem",
-          "Visum till Cypern",
-          "I stället för visum"
-        ],
-        "rows": {
-          "eu": [
-            "Nej",
-            "Id-kort eller pass"
-          ],
-          "visa-free": [
-            "Nej, upp till 90/180 dagar",
-            "Pass"
-          ],
-          "schengen": [
-            "Nej",
-            "Schengenvisum för 2+ inresor eller uppehållstillstånd i EU"
-          ],
-          "russians": [
-            "Ja, 90 €",
-            "Schengenvisum för 2+ inresor"
-          ],
-          "other-visa": [
-            "Ja, 35–90 €",
-            "Schengenvisum för 2+ inresor"
-          ],
-          "turkey": [
-            "Ja",
-            "Inget ersätter det"
-          ],
-          "north": [
-            "Som för ditt pass",
-            "Inresan är inte laglig för republiken"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Dokument vid gränsen",
-          "p": [
-            "Ditt pass ska vara mindre än tio år gammalt och gälla i minst tre månader efter att du reser ut. Den som ansöker om visum behöver två tomma sidor. Medborgare i tredjeland får fortfarande en stämpel vid in- och utresa, eftersom EU:s nya in- och utresesystem (EES) ännu inte används på Cypern; om tjänstemannen glömmer stämpeln, spara dina boardingkort. Kontanter på 10 000 € eller mer måste deklareras. Kött och mejeriprodukter får inte föras in från länder utanför EU, utom barnmat.",
-            "Ett barn som reser med en förälder bör ha med sig den andra förälderns skriftliga medgivande. Cyperns polis frågar efter det, och ett notariebestyrkt brev besparar dig frågor."
-          ]
-        },
-        {
-          "h": "Vad som ändras 2027",
-          "p": [
-            "ETIAS, EU:s resetillstånd online för besökare utan visumkrav, omfattar även Cypern. Det väntas komma under andra kvartalet 2027 och kosta 20 €; något exakt datum finns ännu inte. In- och utresesystemet, som registrerar fingeravtryck och foton vid gränsen, ska testas på Cypern från mars 2027. Om Cypern går med i Schengen gäller ett cypriotiskt visum även i resten av Schengenområdet, och kontrollerna på flyg till Aten eller Berlin upphör."
-          ]
-        },
-        {
-          "h": "Längre vistelser",
-          "p": [
-            "För att stanna längre än 90 dagar behöver du ett uppehållstillstånd från Migrationsavdelningen, som du ansöker om på Cypern. Besökare som inte arbetar kan få ett tillfälligt uppehållstillstånd, oftast för ett år. Visumet för digitala nomader är till för medborgare utanför EU som arbetar på distans för arbetsgivare eller kunder utomlands och tjänar minst 3 500 € i månaden efter skatt; kontrollera med Migrationsavdelningen om nya ansökningar tas emot."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Behöver jag visum till Cypern om jag har ett Schengenvisum?",
-          "a": "Nej, om Schengenvisumet är giltigt och gäller för två eller fler inresor. Ett Schengenvisum för en inresa räcker inte. Medborgare i Turkiet och Azerbajdzjan behöver alltid ett cypriotiskt visum."
-        },
-        {
-          "q": "Är Cypern med i Schengenområdet?",
-          "a": "Inte än. Europeiska kommissionen bekräftade i december 2026 att Cypern är redo; Cypern siktar på den 1 juli 2027, men först måste alla EU-länder godkänna det."
-        },
-        {
-          "q": "Kan ryssar fortfarande få pro-visa till Cypern?",
-          "a": "Nej. Onlinevisumet pro-visa upphörde 2022. Ryssar ansöker om ett visum på papper på ambassaden, konsulaten eller BLS visumcenter, eller reser på ett Schengenvisum för två eller fler inresor."
-        },
-        {
-          "q": "Vad kostar ett cypriotiskt visum?",
-          "a": "90 € för vuxna, 45 € för barn mellan 6 och 12 år, gratis under 6 år. Medborgare i Belarus, Armenien och Ukraina (med gammalt pass) betalar 35 €."
-        },
-        {
-          "q": "Räknas dagar på Cypern in i Schengens 90 dagar?",
-          "a": "Nej. Cypern räknar sina egna 90 dagar under 180, skilt från Schengenområdet, tills landet går med i Schengen."
-        },
-        {
-          "q": "Kan jag flyga till Ercan i norr och korsa över till södra delen?",
-          "a": "Det är riskabelt. Republiken Cypern betraktar Ercan som en olaglig inreseplats, så att korsa söderut efter ankomst dit kan behandlas som olaglig inresa. Resenärer som behöver visum behöver ändå ett cypriotiskt visum eller ett godtagbart Schengendokument för att korsa."
-        }
-      ]
-    },
-    "ro": {
-      "crumb": "Viza pentru Cipru",
-      "h1": "Viza pentru Cipru în 2027: cine are nevoie, vize Schengen și cum aplici",
-      "seoTitle": "Viza pentru Cipru 2027: cine are nevoie, Schengen, ruși",
-      "desc": "Cine are nevoie de viză pentru Cipru, când ajunge o viză Schengen, cum aplică rușii și alții, regula 90/180, nordul și ce va schimba Schengen.",
-      "kicker": "Încă nu e în Schengen: viză proprie, 90 de zile proprii și vize Schengen acceptate",
-      "lead": "Ciprul face parte din UE, dar încă nu din spațiul Schengen, așa că are propriile reguli de intrare. Cetățenii UE și ai majorității țărilor occidentale vin fără viză pentru cel mult 90 de zile. Cei care au nevoie de viză pot veni fie cu o viză cipriotă, fie cu o viză Schengen valabilă pentru două sau mai multe intrări. Nu mai există viză online și nici viză la sosire. Mai jos afli cine are nevoie de ce, cum aplici și ce urmează să se schimbe.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Încă nu; ținta e 1 iulie 2027, nu s-a decis"
-        },
-        {
-          "k": "Ședere scurtă",
-          "v": "Cel mult 90 de zile în orice 180, calculate separat de Schengen"
-        },
-        {
-          "k": "Viza Schengen",
-          "v": "Acceptată dacă e valabilă pentru două sau mai multe intrări"
-        },
-        {
-          "k": "Taxa pentru viza cipriotă",
-          "v": "90 €; copii 6–12 ani 45 €; sub 6 ani gratuit"
-        },
-        {
-          "k": "Decizia",
-          "v": "De obicei în 15 zile, cel mult 45"
-        },
-        {
-          "k": "Viza online (pro-visa)",
-          "v": "Nu mai există din 2022"
-        },
-        {
-          "k": "Puncte legale de intrare",
-          "v": "Aeroporturile Larnaca și Paphos; porturile Larnaca, Limassol, Paphos și Latsi"
-        }
-      ],
-      "body": [
-        {
-          "h": "Ciprul și Schengen",
-          "p": [
-            "Ciprul este singura țară din UE care trebuie să adere la Schengen, dar încă nu a făcut-o. Pe 1 decembrie 2026, Comisia Europeană a constatat că îndeplinește toate condițiile. Acum trebuie să fie de acord toate guvernele UE, iar Ciprul țintește data de 1 iulie 2027. La 28 decembrie 2026 nu există nicio decizie și nicio dată stabilită.",
-            "Până atunci sunt valabile trei lucruri. O viză sau un permis de ședere cipriot e valabil doar în Cipru, nu și în restul Europei. Pașapoartele și cărțile de identitate sunt verificate la fiecare zbor între Cipru și țările Schengen. Iar cele 90 de zile din 180 se numără separat: zilele petrecute în Cipru nu îți consumă zilele Schengen, iar zilele Schengen nu contează în Cipru."
-          ]
-        },
-        {
-          "h": "Regula 90/180",
-          "p": [
-            "Vizitatorii care nu au nevoie de viză și titularii unei vize de ședere scurtă pot sta cel mult 90 de zile în orice perioadă de 180 de zile. Pentru calcul poți folosi calculatorul online al UE. Zilele petrecute în nordul insulei se numără și ele. Depășirea șederii poate duce la întrebări la plecare, la includerea pe lista de interdicții și la o interdicție de intrare de până la cinci ani."
-          ]
-        }
-      ],
-      "itemsH": "Cine are nevoie de ce",
-      "itemsP": "Caută-te în listă. Regulile provin de la Ministerul Afacerilor Externe al Ciprului, de la ambasadele Ciprului și din recomandările de călătorie ale guvernului britanic, consultate în decembrie 2026.",
-      "items": {
-        "eu": {
-          "n": "Cetățenii UE, ai Norvegiei, Islandei, Liechtensteinului și Elveției",
-          "k": "Fără viză. Ajunge o carte de identitate cu fotografie",
-          "p": [
-            "Poți veni cu cartea de identitate națională sau cu pașaportul. Ca să locuiești în Cipru mai mult de trei luni, te înregistrezi la Departamentul de Migrație."
-          ],
-          "chips": [
-            "Fără viză",
-            "Carte de identitate"
-          ]
-        },
-        "visa-free": {
-          "n": "Marea Britanie, SUA, Canada, Australia, Israel, Ucraina, Georgia și altele",
-          "k": "Fără viză pentru cel mult 90 de zile din 180",
-          "p": [
-            "Ciprul folosește lista UE a țărilor ai căror cetățeni nu au nevoie de viză. Pe lângă Marea Britanie, SUA, Canada, Australia, Israel și Japonia, ea îi include pe titularii de pașapoarte biometrice din Ucraina, Georgia, Republica Moldova, Serbia, Albania și celelalte state din Balcanii de Vest. Ucrainenii cu pașaport vechi, nebiometric, au nevoie de viză, cu o taxă redusă de 35 €.",
-            "La graniță ți se pot cere un bilet de întoarcere sau de continuare a călătoriei și dovada că ai destui bani pentru ședere. Pentru a lucra ai nevoie de permis."
-          ],
-          "chips": [
-            "Fără viză",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Titularii unei vize Schengen sau ai unui permis de ședere în UE",
-          "k": "Nu ai nevoie de viză cipriotă dacă viza Schengen permite două sau mai multe intrări",
-          "p": [
-            "Ciprul îi primește pe titularii unei vize Schengen valabile cu două sau multiple intrări, precum și pe titularii unei vize naționale sau ai unui permis de ședere dintr-o țară Schengen. Înaltul Comisariat al Ciprului la Londra adaugă vizele și permisele naționale ale Bulgariei, Croației și României. Poți sta cel mult 90 de zile din 180 și doar cât timp viza e valabilă.",
-            "O viză Schengen cu o singură intrare nu ajunge. Nicăieri oficial nu se precizează dacă o viză cu două intrări, din care una a fost deja folosită, mai contează, așa că nu te baza pe asta. Ciprul în sine nu cere să vizitezi mai întâi țara care a emis viza, dar acea țară poate verifica unde a fost călătoria ta principală data viitoare când aplici."
-          ],
-          "chips": [
-            "2+ intrări",
-            "Nu cu o singură intrare"
-          ]
-        },
-        "russians": {
-          "n": "Cetățenii Rusiei",
-          "k": "O viză cipriotă pe hârtie sau o viză Schengen cu două sau mai multe intrări",
-          "p": [
-            "Viza online pro-visa, folosită de ruși din 2009, a încetat în 2022, odată cu zborurile directe. Ambasada de la Moscova precizează că cererile electronice nu sunt acceptate. Aplici pe hârtie: la ambasada de la Moscova, la consulatele din Sankt Petersburg, Ekaterinburg și Krasnodar sau la centrele de vize BLS International din Moscova, Sankt Petersburg, Ekaterinburg, Kazan, Samara, Nijni Novgorod, Rostov pe Don și Novosibirsk.",
-            "Taxa este de 90 € pentru adulți și 45 € pentru copiii între 6 și 12 ani, iar sub 6 ani viza e gratuită; se plătește în ruble. BLS adaugă o taxă de serviciu de aproximativ 5 €. Se iau amprentele. Ai nevoie de o asigurare de călătorie de cel puțin 30.000 €, iar ambasada refuză polițele asigurătorilor aflați sub sancțiunile UE. Aplică cel mai devreme cu șase luni înainte de călătorie și cel târziu cu 15 zile înainte. Decizia vine de obicei în cel mult 15 zile, uneori în până la 45.",
-            "Din noiembrie 2025, UE le eliberează rușilor mai ales vize cu o singură intrare. Ciprul a spus că acest lucru contează puțin pentru propriile vize naționale, dar nu a spus dacă mai eliberează vize cu intrări multiple. O viză Schengen valabilă cu două sau mai multe intrări funcționează în continuare pentru Cipru."
-          ],
-          "chips": [
-            "90 €",
-            "Doar pe hârtie",
-            "Amprente"
-          ]
-        },
-        "other-visa": {
-          "n": "Belarus, Kazahstan, Armenia, India, China și alte țări",
-          "k": "O viză cipriotă sau o viză Schengen cu două sau mai multe intrări",
-          "p": [
-            "Belarușii aplică prin ambasada de la Moscova sau prin centrul BLS din Minsk și plătesc 35 €. Armenii plătesc tot 35 €. Kazahii aplică la ambasada din Astana sau la centrele BLS din Astana și Almaty, iar indienii la centrele VFS Global; și unii, și alții plătesc 90 €. O viză Schengen cu două sau mai multe intrări sau un permis de ședere în UE înlocuiește viza cipriotă și pentru ei."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Cetățenii Turciei și Azerbaidjanului",
-          "k": "Întotdeauna viză cipriotă",
-          "p": [
-            "Nu pot folosi o viză Schengen sau un permis de ședere în UE ca să intre în Republica Cipru și trebuie să solicite o viză națională cipriotă. Excepție fac membrii de familie ai cetățenilor UE."
-          ],
-          "chips": [
-            "Doar viză cipriotă"
-          ]
-        },
-        "north": {
-          "n": "Sosire prin nord (aeroportul Ercan, Kyrenia, Famagusta)",
-          "k": "Nu este o intrare legală în Republica Cipru",
-          "p": [
-            "Pentru Republica Cipru, aeroportul Ercan și porturile Kyrenia și Famagusta sunt puncte de intrare ilegale. Dacă ajungi acolo și apoi treci Linia Verde spre sud, autoritățile pot considera asta intrare ilegală. Guvernul britanic avertizează că poate însemna o amendă, refuzul intrării sau al ieșirii ori interdicția de a trece înapoi.",
-            "Călătorii care au nevoie de viză sunt întorși de la punctele de trecere dacă nu au viză cipriotă sau un document Schengen valabil în acest scop. Șederea în nord poate duce și la refuzul sau anularea unei vize cipriote. După aderarea la Schengen, se așteaptă ca cei care sosesc prin nord să piardă dreptul de a zbura mai departe spre Europa din Larnaca sau Paphos."
-          ],
-          "chips": [
-            "Riscant",
-            "Tot e nevoie de viză"
-          ]
-        }
-      },
-      "table": {
-        "h": "Regulile de viză într-un tabel",
-        "note": "Doar șederi scurte, situația la 28 decembrie 2026. Regulile se pot schimba; verifică la ambasada Ciprului înainte de călătorie.",
-        "cols": [
-          "Cine",
-          "Viză pentru Cipru",
-          "În locul vizei"
-        ],
-        "rows": {
-          "eu": [
-            "Nu",
-            "Carte de identitate sau pașaport"
-          ],
-          "visa-free": [
-            "Nu, cel mult 90/180 de zile",
-            "Pașaport"
-          ],
-          "schengen": [
-            "Nu",
-            "Viză Schengen cu 2+ intrări sau permis de ședere în UE"
-          ],
-          "russians": [
-            "Da, 90 €",
-            "Viză Schengen cu 2+ intrări"
-          ],
-          "other-visa": [
-            "Da, 35–90 €",
-            "Viză Schengen cu 2+ intrări"
-          ],
-          "turkey": [
-            "Da",
-            "Nimic nu o înlocuiește"
-          ],
-          "north": [
-            "Ca pentru pașaportul tău",
-            "Pentru Republică intrarea nu e legală"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Documente la graniță",
-          "p": [
-            "Pașaportul trebuie să aibă mai puțin de zece ani și să fie valabil cel puțin trei luni după ce pleci. Cei care cer viză au nevoie de două pagini libere. Cetățenii țărilor terțe primesc încă ștampilă la intrare și la ieșire, pentru că noul Sistem de intrare/ieșire (EES) al UE nu se folosește încă în Cipru; dacă ofițerul uită ștampila, păstrează cărțile de îmbarcare. Numerarul de 10.000 € sau mai mult trebuie declarat. Carnea și produsele lactate nu pot fi aduse din afara UE, cu excepția hranei pentru bebeluși.",
-            "Un copil care călătorește cu un singur părinte ar trebui să aibă acordul scris al celuilalt părinte. Poliția cipriotă îl cere, iar o declarație notarială te scutește de întrebări."
-          ]
-        },
-        {
-          "h": "Ce se schimbă în 2027",
-          "p": [
-            "ETIAS, autorizația de călătorie online a UE pentru vizitatorii scutiți de viză, acoperă și Ciprul. Este așteptată în trimestrul al doilea din 2027 și va costa 20 €; încă nu există o dată exactă. Sistemul de intrare/ieșire, care înregistrează amprentele și fotografiile la graniță, ar trebui testat în Cipru din martie 2027. Dacă Ciprul aderă la Schengen, o viză cipriotă va fi valabilă și în restul spațiului Schengen, iar controalele la zborurile spre Atena sau Berlin vor înceta."
-          ]
-        },
-        {
-          "h": "Șederi mai lungi",
-          "p": [
-            "Ca să stai mai mult de 90 de zile ai nevoie de un permis de ședere de la Departamentul de Migrație, pe care îl soliciți în Cipru. Vizitatorii care nu lucrează pot obține un permis de ședere temporară, de obicei pentru un an. Viza pentru nomazi digitali este pentru cetățenii din afara UE care lucrează de la distanță pentru angajatori sau clienți din străinătate și câștigă cel puțin 3.500 € pe lună după impozitare; verifică la Departamentul de Migrație dacă se acceptă cereri noi."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Am nevoie de viză pentru Cipru dacă am viză Schengen?",
-          "a": "Nu, dacă viza Schengen este valabilă și permite două sau mai multe intrări. O viză Schengen cu o singură intrare nu ajunge. Cetățenii Turciei și Azerbaidjanului au nevoie întotdeauna de viză cipriotă."
-        },
-        {
-          "q": "Este Ciprul în spațiul Schengen?",
-          "a": "Încă nu. Comisia Europeană a confirmat în decembrie 2026 că Ciprul este pregătit; Ciprul țintește data de 1 iulie 2027, dar mai întâi trebuie să fie de acord toate țările UE."
-        },
-        {
-          "q": "Mai pot obține rușii pro-visa pentru Cipru?",
-          "a": "Nu. Viza online pro-visa a încetat în 2022. Rușii aplică pentru o viză pe hârtie la ambasadă, la consulate sau la centrele de vize BLS ori călătoresc cu o viză Schengen cu două sau mai multe intrări."
-        },
-        {
-          "q": "Cât costă o viză cipriotă?",
-          "a": "90 € pentru adulți, 45 € pentru copiii între 6 și 12 ani, gratuit sub 6 ani. Cetățenii din Belarus, Armenia și Ucraina (cu pașaport vechi) plătesc 35 €."
-        },
-        {
-          "q": "Zilele petrecute în Cipru intră în cele 90 de zile Schengen?",
-          "a": "Nu. Ciprul își numără propriile 90 de zile din 180, separat de spațiul Schengen, până când aderă la Schengen."
-        },
-        {
-          "q": "Pot zbura la Ercan, în nord, și apoi să trec în sud?",
-          "a": "E riscant. Republica Cipru consideră Ercan un punct de intrare ilegal, așa că trecerea în sud după ce ai sosit acolo poate fi tratată ca intrare ilegală. Călătorii care au nevoie de viză au nevoie în continuare de o viză cipriotă sau de un document Schengen valabil în acest scop ca să treacă."
-        }
-      ]
-    },
-    "fr": {
-      "crumb": "Visa pour Chypre",
-      "h1": "Visa pour Chypre en 2027 : qui en a besoin, visas Schengen et démarches",
-      "seoTitle": "Visa pour Chypre 2027 : qui en a besoin, Schengen, Russes",
-      "desc": "Qui a besoin d'un visa pour Chypre, quand un visa Schengen suffit, démarches des Russes et des autres, règle 90/180, le nord et ce que Schengen changera.",
-      "kicker": "Pas encore dans Schengen : son propre visa, ses propres 90 jours, et les visas Schengen acceptés",
-      "lead": "Chypre fait partie de l'UE mais pas encore de l'espace Schengen, et elle a donc ses propres règles d'entrée. Les citoyens de l'UE et de la plupart des pays occidentaux entrent sans visa pour 90 jours au maximum. Les voyageurs soumis au visa peuvent venir soit avec un visa chypriote, soit avec un visa Schengen valable pour deux entrées ou plus. Il n'existe plus de visa en ligne ni de visa à l'arrivée. Voici qui a besoin de quoi, comment faire la demande et ce qui va bientôt changer.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Pas encore ; objectif 1er juillet 2027, rien de décidé"
-        },
-        {
-          "k": "Court séjour",
-          "v": "Jusqu'à 90 jours sur toute période de 180, comptés à part de Schengen"
-        },
-        {
-          "k": "Visa Schengen",
-          "v": "Accepté s'il est valable pour deux entrées ou plus"
-        },
-        {
-          "k": "Frais de visa chypriote",
-          "v": "90 € ; enfants de 6 à 12 ans 45 € ; gratuit avant 6 ans"
-        },
-        {
-          "k": "Décision",
-          "v": "En général sous 15 jours, jusqu'à 45"
-        },
-        {
-          "k": "Visa en ligne (pro-visa)",
-          "v": "Plus disponible depuis 2022"
-        },
-        {
-          "k": "Points d'entrée légaux",
-          "v": "Aéroports de Larnaca et de Paphos ; ports de Larnaca, Limassol, Paphos et Latsi"
-        }
-      ],
-      "body": [
-        {
-          "h": "Chypre et Schengen",
-          "p": [
-            "Chypre est le seul pays de l'UE qui doit rejoindre Schengen mais ne l'a pas encore fait. Le 1er décembre 2026, la Commission européenne a constaté que le pays remplit toutes les conditions. Tous les gouvernements de l'UE doivent maintenant donner leur accord, et Chypre vise le 1er juillet 2027. Au 28 décembre 2026, il n'y a ni décision ni date fixée.",
-            "D'ici là, trois règles s'appliquent. Un visa ou un titre de séjour chypriote n'est valable qu'à Chypre, pas dans le reste de l'Europe. Les passeports et cartes d'identité sont contrôlés sur chaque vol entre Chypre et les pays Schengen. Et les 90 jours sur 180 sont comptés séparément : les jours passés à Chypre n'entament pas vos jours Schengen, et les jours Schengen ne comptent pas à Chypre."
-          ]
-        },
-        {
-          "h": "La règle des 90/180 jours",
-          "p": [
-            "Les visiteurs dispensés de visa et les titulaires d'un visa de court séjour peuvent rester jusqu'à 90 jours sur toute période de 180 jours. Le calculateur en ligne de l'UE permet de faire le compte. Les jours passés dans le nord de l'île comptent aussi. Un dépassement peut valoir des questions au départ, une inscription sur la liste des personnes interdites d'entrée et une interdiction d'entrée allant jusqu'à cinq ans."
-          ]
-        }
-      ],
-      "itemsH": "Qui a besoin de quoi",
-      "itemsP": "Trouvez votre cas dans la liste. Les règles viennent du ministère chypriote des Affaires étrangères, des ambassades de Chypre et des conseils aux voyageurs du gouvernement britannique, consultés en décembre 2026.",
-      "items": {
-        "eu": {
-          "n": "Citoyens de l'UE, de Norvège, d'Islande, du Liechtenstein et de Suisse",
-          "k": "Pas de visa. Une carte d'identité avec photo suffit",
-          "p": [
-            "Vous pouvez venir avec une carte nationale d'identité ou un passeport. Pour vivre à Chypre plus de trois mois, vous vous enregistrez auprès du Département des migrations."
-          ],
-          "chips": [
-            "Pas de visa",
-            "Carte d'identité"
-          ]
-        },
-        "visa-free": {
-          "n": "Royaume-Uni, États-Unis, Canada, Australie, Israël, Ukraine, Géorgie et autres",
-          "k": "Pas de visa jusqu'à 90 jours sur 180",
-          "p": [
-            "Chypre applique la liste de l'UE des pays dont les citoyens n'ont pas besoin de visa. Outre le Royaume-Uni, les États-Unis, le Canada, l'Australie, Israël et le Japon, elle comprend les titulaires de passeports biométriques d'Ukraine, de Géorgie, de Moldavie, de Serbie, d'Albanie et des autres États des Balkans occidentaux. Les Ukrainiens munis d'un ancien passeport non biométrique ont besoin d'un visa, à un tarif réduit de 35 €.",
-            "À la frontière, on peut vous demander un billet de retour ou de continuation et la preuve que vous avez assez d'argent pour le séjour. Pour travailler, il faut un permis."
-          ],
-          "chips": [
-            "Pas de visa",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Titulaires d'un visa Schengen ou d'un titre de séjour de l'UE",
-          "k": "Pas besoin de visa chypriote si le visa Schengen permet deux entrées ou plus",
-          "p": [
-            "Chypre laisse entrer les titulaires d'un visa Schengen valable à deux entrées ou à entrées multiples, ainsi que les titulaires d'un visa national ou d'un titre de séjour d'un pays Schengen. Le Haut-commissariat de Chypre à Londres y ajoute les visas et titres nationaux de Bulgarie, de Croatie et de Roumanie. Vous pouvez rester jusqu'à 90 jours sur 180, et seulement tant que le visa est valable.",
-            "Un visa Schengen à entrée unique ne suffit pas. Aucune source officielle ne dit si un visa à deux entrées dont l'une a déjà été utilisée compte encore : ne comptez donc pas dessus. Chypre elle-même n'exige pas que vous visitiez d'abord le pays qui a délivré le visa, mais ce pays peut vérifier où s'est déroulé votre voyage principal lors de votre prochaine demande."
-          ],
-          "chips": [
-            "2 entrées ou plus",
-            "Pas à entrée unique"
-          ]
-        },
-        "russians": {
-          "n": "Citoyens russes",
-          "k": "Un visa chypriote papier ou un visa Schengen à deux entrées ou plus",
-          "p": [
-            "Le pro-visa en ligne, utilisé par les Russes depuis 2009, a pris fin en 2022, en même temps que les vols directs. L'ambassade à Moscou indique que les demandes électroniques ne sont pas acceptées. La demande se fait sur papier : à l'ambassade à Moscou, dans les consulats de Saint-Pétersbourg, d'Iekaterinbourg et de Krasnodar, ou dans les centres de visas BLS International de Moscou, Saint-Pétersbourg, Iekaterinbourg, Kazan, Samara, Nijni Novgorod, Rostov-sur-le-Don et Novossibirsk.",
-            "Les frais sont de 90 € pour les adultes et de 45 € pour les enfants de 6 à 12 ans, et le visa est gratuit avant 6 ans ; ils se paient en roubles. BLS ajoute des frais de service d'environ 5 €. Les empreintes digitales sont relevées. Il faut une assurance voyage d'au moins 30 000 €, et l'ambassade refuse les polices d'assureurs visés par les sanctions de l'UE. Déposez la demande au plus tôt six mois avant le voyage et au plus tard 15 jours avant. La décision prend en général jusqu'à 15 jours, parfois jusqu'à 45.",
-            "Depuis novembre 2025, l'UE délivre aux Russes surtout des visas à entrée unique. Chypre a indiqué que cela change peu de chose pour ses propres visas nationaux, sans préciser si elle délivre encore des visas à entrées multiples. Un visa Schengen valable à deux entrées ou plus fonctionne toujours pour Chypre."
-          ],
-          "chips": [
-            "90 €",
-            "Papier uniquement",
-            "Empreintes"
-          ]
-        },
-        "other-visa": {
-          "n": "Biélorussie, Kazakhstan, Arménie, Inde, Chine et autres pays",
-          "k": "Un visa chypriote ou un visa Schengen à deux entrées ou plus",
-          "p": [
-            "Les Biélorusses déposent leur demande par l'ambassade à Moscou ou le centre BLS de Minsk, et paient 35 €. Les Arméniens paient aussi 35 €. Les Kazakhs déposent leur demande à l'ambassade à Astana ou dans les centres BLS d'Astana et d'Almaty, les Indiens dans les centres VFS Global ; les uns comme les autres paient 90 €. Un visa Schengen à deux entrées ou plus, ou un titre de séjour de l'UE, remplace aussi pour eux le visa chypriote."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Citoyens de Turquie et d'Azerbaïdjan",
-          "k": "Toujours un visa chypriote",
-          "p": [
-            "Ils ne peuvent pas entrer en République de Chypre avec un visa Schengen ou un titre de séjour de l'UE et doivent demander un visa national chypriote. Les membres de la famille de citoyens de l'UE font exception."
-          ],
-          "chips": [
-            "Visa chypriote uniquement"
-          ]
-        },
-        "north": {
-          "n": "Arrivée par le nord (aéroport d'Ercan, Kyrenia, Famagouste)",
-          "k": "Ce n'est pas une entrée légale en République de Chypre",
-          "p": [
-            "Pour la République de Chypre, l'aéroport d'Ercan et les ports de Kyrenia et de Famagouste sont des points d'entrée illégaux. Si vous arrivez par là puis franchissez la Ligne verte vers le sud, les autorités peuvent considérer qu'il s'agit d'une entrée illégale. Le gouvernement britannique prévient que cela peut entraîner une amende, un refus d'entrée ou de sortie, ou l'interdiction de repasser de l'autre côté.",
-            "Les voyageurs soumis au visa sont refoulés aux points de passage s'ils n'ont pas de visa chypriote ou de document Schengen valable à cet effet. Un séjour dans le nord peut aussi entraîner le refus ou l'annulation d'un visa chypriote. Après l'adhésion à Schengen, les personnes arrivées par le nord devraient perdre le droit de prendre un vol vers l'Europe depuis Larnaca ou Paphos."
-          ],
-          "chips": [
-            "Risqué",
-            "Visa toujours nécessaire"
-          ]
-        }
-      },
-      "table": {
-        "h": "Les règles de visa en un tableau",
-        "note": "Courts séjours uniquement, au 28 décembre 2026. Les règles peuvent changer ; vérifiez auprès de l'ambassade de Chypre avant de partir.",
-        "cols": [
-          "Qui",
-          "Visa pour Chypre",
-          "À la place du visa"
-        ],
-        "rows": {
-          "eu": [
-            "Non",
-            "Carte d'identité ou passeport"
-          ],
-          "visa-free": [
-            "Non, jusqu'à 90/180 jours",
-            "Passeport"
-          ],
-          "schengen": [
-            "Non",
-            "Visa Schengen à 2 entrées ou plus, ou titre de séjour de l'UE"
-          ],
-          "russians": [
-            "Oui, 90 €",
-            "Visa Schengen à 2 entrées ou plus"
-          ],
-          "other-visa": [
-            "Oui, 35–90 €",
-            "Visa Schengen à 2 entrées ou plus"
-          ],
-          "turkey": [
-            "Oui",
-            "Rien ne le remplace"
-          ],
-          "north": [
-            "Selon votre passeport",
-            "Entrée illégale pour la République"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Documents à la frontière",
-          "p": [
-            "Votre passeport doit avoir moins de dix ans et être valable au moins trois mois après votre départ. Les demandeurs de visa ont besoin de deux pages vierges. Les ressortissants de pays tiers reçoivent encore un tampon à l'entrée et à la sortie, car le nouveau système d'entrée/sortie (EES) de l'UE n'est pas encore utilisé à Chypre ; si l'agent oublie le tampon, gardez vos cartes d'embarquement. Vous devez déclarer les espèces à partir de 10 000 €. La viande et les produits laitiers ne peuvent pas être apportés de pays hors UE, sauf les aliments pour bébé.",
-            "Un enfant qui voyage avec un seul parent devrait avoir l'autorisation écrite de l'autre parent. La police chypriote la demande, et une lettre notariée évite les questions."
-          ]
-        },
-        {
-          "h": "Ce qui change en 2027",
-          "p": [
-            "ETIAS, l'autorisation de voyage en ligne de l'UE pour les visiteurs dispensés de visa, couvre aussi Chypre. Elle est attendue au deuxième trimestre 2027 et coûtera 20 € ; il n'y a pas encore de date exacte. Le système d'entrée/sortie, qui enregistre empreintes et photos à la frontière, doit être testé à Chypre à partir de mars 2027. Si Chypre rejoint Schengen, un visa chypriote sera aussi valable dans le reste de l'espace Schengen, et les contrôles sur les vols vers Athènes ou Berlin prendront fin."
-          ]
-        },
-        {
-          "h": "Séjours plus longs",
-          "p": [
-            "Pour rester plus de 90 jours, il faut un titre de séjour du Département des migrations, à demander à Chypre. Les visiteurs qui ne travaillent pas peuvent obtenir un titre de séjour temporaire, en général pour un an. Le visa nomade numérique s'adresse aux citoyens hors UE qui travaillent à distance pour des employeurs ou des clients à l'étranger et gagnent au moins 3 500 € par mois après impôts ; vérifiez auprès du Département des migrations si de nouvelles demandes sont acceptées."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Ai-je besoin d'un visa pour Chypre si j'ai un visa Schengen ?",
-          "a": "Non, si le visa Schengen est valable et permet deux entrées ou plus. Un visa Schengen à entrée unique ne suffit pas. Les citoyens de Turquie et d'Azerbaïdjan ont toujours besoin d'un visa chypriote."
-        },
-        {
-          "q": "Chypre fait-elle partie de l'espace Schengen ?",
-          "a": "Pas encore. La Commission européenne a confirmé en décembre 2026 que Chypre est prête ; Chypre vise le 1er juillet 2027, mais tous les pays de l'UE doivent d'abord donner leur accord."
-        },
-        {
-          "q": "Les Russes peuvent-ils encore obtenir un pro-visa pour Chypre ?",
-          "a": "Non. Le pro-visa en ligne a pris fin en 2022. Les Russes demandent un visa papier à l'ambassade, dans les consulats ou dans les centres de visas BLS, ou voyagent avec un visa Schengen à deux entrées ou plus."
-        },
-        {
-          "q": "Combien coûte un visa chypriote ?",
-          "a": "90 € pour les adultes, 45 € pour les enfants de 6 à 12 ans, gratuit avant 6 ans. Les citoyens de Biélorussie, d'Arménie et d'Ukraine (avec un ancien passeport) paient 35 €."
-        },
-        {
-          "q": "Les jours passés à Chypre comptent-ils dans les 90 jours Schengen ?",
-          "a": "Non. Chypre compte ses propres 90 jours sur 180, séparément de l'espace Schengen, jusqu'à son adhésion à Schengen."
-        },
-        {
-          "q": "Puis-je atterrir à Ercan, dans le nord, et passer au sud ?",
-          "a": "C'est risqué. La République de Chypre considère Ercan comme un point d'entrée illégal : passer au sud après y être arrivé peut donc être traité comme une entrée illégale. Les voyageurs soumis au visa ont tout de même besoin d'un visa chypriote ou d'un document Schengen valable à cet effet pour passer."
-        }
-      ]
-    },
-    "hu": {
-      "crumb": "Vízum Ciprusra",
-      "h1": "Vízum Ciprusra 2027-ben: kinek kell, schengeni vízum és az igénylés menete",
-      "seoTitle": "Vízum Ciprusra 2027: kinek kell, Schengen, oroszok",
-      "desc": "Kinek kell vízum Ciprusra, mikor elég a schengeni vízum, hogyan igényelnek az oroszok és mások, a 90/180-as szabály, az északi rész és mit hoz Schengen.",
-      "kicker": "Még nincs Schengenben: saját vízum, saját 90 nap, és elfogadja a schengeni vízumot",
-      "lead": "Ciprus tagja az EU-nak, de a schengeni övezetnek még nem, ezért saját beutazási szabályai vannak. Az EU és a legtöbb nyugati ország polgárai vízum nélkül, legfeljebb 90 napra jöhetnek. Akinek vízum kell, ciprusi vízummal vagy két vagy több belépésre szóló, érvényes schengeni vízummal érkezhet. Online vízum és érkezéskor kiadott vízum már nincs. Alább megtalálod, kinek mi kell, hogyan igényelheted, és mi változik hamarosan.",
-      "facts": [
-        {
-          "k": "Schengen",
-          "v": "Még nem; a cél 2027. július 1., döntés nincs"
-        },
-        {
-          "k": "Rövid tartózkodás",
-          "v": "Bármely 180 napon belül legfeljebb 90 nap, Schengentől külön számolva"
-        },
-        {
-          "k": "Schengeni vízum",
-          "v": "Elfogadják, ha két vagy több belépésre szól"
-        },
-        {
-          "k": "A ciprusi vízum díja",
-          "v": "90 €; 6–12 éves gyerekeknek 45 €; 6 év alatt ingyenes"
-        },
-        {
-          "k": "Döntés",
-          "v": "Általában 15 napon belül, legfeljebb 45 nap alatt"
-        },
-        {
-          "k": "Online vízum (pro-visa)",
-          "v": "2022 óta nem elérhető"
-        },
-        {
-          "k": "Legális beléptetési pontok",
-          "v": "A larnacai és a paphosi repülőtér; a larnacai, a limassoli, a paphosi és a latsi kikötő"
-        }
-      ],
-      "body": [
-        {
-          "h": "Ciprus és Schengen",
-          "p": [
-            "Ciprus az egyetlen EU-ország, amelynek csatlakoznia kell Schengenhez, de ezt még nem tette meg. 2026. december 1-jén az Európai Bizottság megállapította, hogy minden feltételnek megfelel. Most minden uniós kormánynak jóvá kell hagynia, Ciprus pedig 2027. július 1-jét tűzte ki célul. 2026. december 28-án még nincs döntés, és nincs rögzített dátum.",
-            "Addig három dolog érvényes. A ciprusi vízum vagy tartózkodási engedély csak Cipruson érvényes, Európa többi részén nem. Ciprus és a schengeni országok között minden járaton ellenőrzik az útleveleket és a személyi igazolványokat. A 180 napon belüli 90 napot pedig külön számolják: a Cipruson töltött napok nem fogyasztják a schengeni napjaidat, a schengeni napok pedig nem számítanak bele a ciprusiba."
-          ]
-        },
-        {
-          "h": "A 90/180-as szabály",
-          "p": [
-            "A vízummentes látogatók és a rövid távú vízummal rendelkezők bármely 180 napos időszakban legfeljebb 90 napig maradhatnak. A számoláshoz jól használható az EU online kalkulátora. A sziget északi részén töltött napok is beszámítanak. A túltartózkodás miatt kiutazáskor kikérdezhetnek, felkerülhetsz a tiltólistára, és akár öt évre kitilthatnak."
-          ]
-        }
-      ],
-      "itemsH": "Kinek mi kell",
-      "itemsP": "Keresd meg magad a listában. A szabályok a ciprusi külügyminisztériumtól, Ciprus nagykövetségeitől és a brit kormány utazási tanácsaiból származnak, 2026 decemberében ellenőrizve.",
-      "items": {
-        "eu": {
-          "n": "Az EU, Norvégia, Izland, Liechtenstein és Svájc polgárai",
-          "k": "Nem kell vízum. Elég egy fényképes személyi igazolvány",
-          "p": [
-            "Jöhetsz nemzeti személyi igazolvánnyal vagy útlevéllel. Ha három hónapnál tovább élnél Cipruson, regisztrálnod kell a Migrációs Hivatalnál."
-          ],
-          "chips": [
-            "Nem kell vízum",
-            "Személyi igazolvány"
-          ]
-        },
-        "visa-free": {
-          "n": "Egyesült Királyság, USA, Kanada, Ausztrália, Izrael, Ukrajna, Grúzia és mások",
-          "k": "180 napon belül legfeljebb 90 napig nem kell vízum",
-          "p": [
-            "Ciprus az EU listáját alkalmazza azokról az országokról, amelyek polgárainak nem kell vízum. Az Egyesült Királyság, az USA, Kanada, Ausztrália, Izrael és Japán mellett ide tartoznak Ukrajna, Grúzia, Moldova, Szerbia, Albánia és a többi nyugat-balkáni állam biometrikus útlevelének birtokosai. A régi, nem biometrikus útlevéllel rendelkező ukránoknak vízum kell, 35 €-s kedvezményes díjjal.",
-            "A határon kérhetnek tőled visszautazó vagy továbbutazó jegyet, és igazolást arról, hogy elég pénzed van a tartózkodásra. Munkavállaláshoz engedély kell."
-          ],
-          "chips": [
-            "Nem kell vízum",
-            "90/180"
-          ]
-        },
-        "schengen": {
-          "n": "Schengeni vízummal vagy uniós tartózkodási engedéllyel rendelkezők",
-          "k": "Nem kell ciprusi vízum, ha a schengeni vízum két vagy több belépésre szól",
-          "p": [
-            "Ciprus beengedi a kétszeri vagy többszöri belépésre szóló, érvényes schengeni vízummal rendelkezőket, valamint egy schengeni ország nemzeti vízumával vagy tartózkodási engedélyével rendelkezőket. Ciprus londoni főbiztossága ehhez hozzáveszi Bulgária, Horvátország és Románia nemzeti vízumait és engedélyeit is. Legfeljebb 90 napot maradhatsz 180-ból, és csak addig, amíg a vízum érvényes.",
-            "Az egyszeri belépésre szóló schengeni vízum nem elég. Hivatalosan sehol nem szerepel, hogy a kétszeri belépésre szóló vízum, amelynek egyik belépését már felhasználták, még megfelel-e, ezért ne számíts rá. Ciprus maga nem követeli meg, hogy először a vízumot kiadó országba utazz, de az az ország a következő igénylésednél ellenőrizheti, hová vezetett a fő utad."
-          ],
-          "chips": [
-            "2+ belépés",
-            "Nem egyszeri"
-          ]
-        },
-        "russians": {
-          "n": "Orosz állampolgárok",
-          "k": "Papíralapú ciprusi vízum vagy két vagy több belépésre szóló schengeni vízum",
-          "p": [
-            "Az online pro-visa, amelyet az oroszok 2009 óta használtak, 2022-ben megszűnt, a közvetlen járatokkal együtt. A moszkvai nagykövetség szerint elektronikus kérelmet nem fogadnak el. Papíron kell igényelni: a moszkvai nagykövetségen, a szentpétervári, jekatyerinburgi és krasznodari konzulátuson, vagy a BLS International vízumközpontjaiban Moszkvában, Szentpéterváron, Jekatyerinburgban, Kazanyban, Szamarában, Nyizsnyij Novgorodban, Rosztov-na-Donuban és Novoszibirszkben.",
-            "A díj felnőtteknek 90 €, 6 és 12 év közötti gyerekeknek 45 €, 6 év alatt ingyenes, és rubelben kell fizetni. A BLS körülbelül 5 € szolgáltatási díjat számol fel. Ujjlenyomatot vesznek. Legalább 30 000 €-s utasbiztosítás kell, és a nagykövetség nem fogadja el az uniós szankciók alatt álló biztosítók kötvényeit. Legkorábban hat hónappal, legkésőbb 15 nappal az utazás előtt igényelj. A döntés általában legfeljebb 15 napig tart, néha 45 napig.",
-            "2025 novembere óta az EU főként egyszeri belépésre szóló vízumot ad ki oroszoknak. Ciprus szerint ez a saját nemzeti vízumait kevéssé érinti, de azt nem közölte, hogy ad-e még ki többszöri belépésre szóló vízumot. A két vagy több belépésre szóló, érvényes schengeni vízum továbbra is jó Ciprusra."
-          ],
-          "chips": [
-            "90 €",
-            "Csak papíron",
-            "Ujjlenyomat"
-          ]
-        },
-        "other-visa": {
-          "n": "Fehéroroszország, Kazahsztán, Örményország, India, Kína és más országok",
-          "k": "Ciprusi vízum vagy két vagy több belépésre szóló schengeni vízum",
-          "p": [
-            "A fehéroroszok a moszkvai nagykövetségen vagy a minszki BLS-központban igényelhetnek, és 35 €-t fizetnek. Az örmények is 35 €-t fizetnek. A kazahok az asztanai nagykövetségen vagy az asztanai és almati BLS-központokban, az indiaiak a VFS Global központjaiban igényelnek; mindkét csoport 90 €-t fizet. Két vagy több belépésre szóló schengeni vízum vagy uniós tartózkodási engedély náluk is kiváltja a ciprusi vízumot."
-          ],
-          "chips": [
-            "35–90 €"
-          ]
-        },
-        "turkey": {
-          "n": "Török és azerbajdzsáni állampolgárok",
-          "k": "Mindig ciprusi vízum kell",
-          "p": [
-            "Schengeni vízummal vagy uniós tartózkodási engedéllyel nem léphetnek be a Ciprusi Köztársaságba, ciprusi nemzeti vízumot kell igényelniük. Kivételt képeznek az uniós polgárok családtagjai."
-          ],
-          "chips": [
-            "Csak ciprusi vízum"
-          ]
-        },
-        "north": {
-          "n": "Érkezés északon át (Ercan repülőtér, Kyrenia, Famagusta)",
-          "k": "Nem legális belépés a Ciprusi Köztársaságba",
-          "p": [
-            "A Ciprusi Köztársaság szerint az Ercan repülőtér, valamint a kyreniai és a famagustai kikötő illegális beléptetési pont. Ha ott érkezel, majd a Zöld Vonalon át délre mész, a hatóságok ezt illegális belépésnek tekinthetik. A brit kormány figyelmeztet, hogy ez pénzbírsággal, a be- vagy kiutazás megtagadásával járhat, vagy azzal, hogy nem engednek vissza a másik oldalra.",
-            "A vízumköteles utazókat az átkelőhelyeken visszafordítják, ha nincs ciprusi vízumuk vagy erre alkalmas schengeni dokumentumuk. Az északi részen töltött idő miatt a ciprusi vízumot meg is tagadhatják vagy visszavonhatják. A schengeni csatlakozás után az északon érkezők várhatóan elveszítik a jogot, hogy Larnacáról vagy Paphosból továbbrepüljenek Európába."
-          ],
-          "chips": [
-            "Kockázatos",
-            "Vízum így is kell"
-          ]
-        }
-      },
-      "table": {
-        "h": "A vízumszabályok egy táblázatban",
-        "note": "Csak rövid tartózkodásra, 2026. december 28-i állapot. A szabályok változhatnak; utazás előtt érdeklődj Ciprus nagykövetségén.",
-        "cols": [
-          "Ki",
-          "Vízum Ciprusra",
-          "Vízum helyett"
-        ],
-        "rows": {
-          "eu": [
-            "Nem",
-            "Személyi igazolvány vagy útlevél"
-          ],
-          "visa-free": [
-            "Nem, legfeljebb 90/180 nap",
-            "Útlevél"
-          ],
-          "schengen": [
-            "Nem",
-            "2+ belépéses schengeni vízum vagy uniós tartózkodási engedély"
-          ],
-          "russians": [
-            "Igen, 90 €",
-            "2+ belépéses schengeni vízum"
-          ],
-          "other-visa": [
-            "Igen, 35–90 €",
-            "2+ belépéses schengeni vízum"
-          ],
-          "turkey": [
-            "Igen",
-            "Semmi nem váltja ki"
-          ],
-          "north": [
-            "Az útleveled szerint",
-            "A Köztársaság szerint nem legális belépés"
-          ]
-        }
-      },
-      "after": [
-        {
-          "h": "Iratok a határon",
-          "p": [
-            "Az útleveled kevesebb mint tíz éve legyen kiállítva, és a kiutazásod után még legalább három hónapig legyen érvényes. A vízumigénylőknek két üres oldal kell. A harmadik országbeli állampolgárok be- és kiutazáskor még pecsétet kapnak, mert az EU új határregisztrációs rendszerét (EES) Cipruson még nem használják; ha a határőr elfelejti a pecsétet, őrizd meg a beszállókártyáidat. A 10 000 € vagy annál nagyobb összegű készpénzt be kell jelenteni. Húst és tejtermékeket az EU-n kívülről nem szabad behozni, kivéve a bébiételt.",
-            "Ha egy gyerek csak az egyik szülővel utazik, legyen nála a másik szülő írásos beleegyezése. A ciprusi rendőrség kéri, és egy közjegyző által hitelesített nyilatkozattal elkerülhetők a kérdések."
-          ]
-        },
-        {
-          "h": "Mi változik 2027-ben",
-          "p": [
-            "Az ETIAS, az EU online utazási engedélye a vízummentes látogatóknak, Ciprusra is vonatkozik. 2027 második negyedévére várják, és 20 €-ba fog kerülni; pontos dátum még nincs. A határregisztrációs rendszert, amely a határon ujjlenyomatot és fényképet rögzít, a tervek szerint 2027 márciusától tesztelik Cipruson. Ha Ciprus csatlakozik Schengenhez, a ciprusi vízum a schengeni övezet többi részén is érvényes lesz, és megszűnnek az ellenőrzések az athéni vagy berlini járatokon."
-          ]
-        },
-        {
-          "h": "Hosszabb tartózkodás",
-          "p": [
-            "Ha 90 napnál tovább maradnál, a Migrációs Hivatal tartózkodási engedélye kell, amelyet Cipruson kell igényelni. Azok a látogatók, akik nem dolgoznak, ideiglenes tartózkodási engedélyt kaphatnak, általában egy évre. A digitális nomád vízum azoknak az EU-n kívüli állampolgároknak szól, akik távmunkában dolgoznak külföldi munkáltatóknak vagy ügyfeleknek, és havonta legalább nettó 3500 €-t keresnek; érdeklődj a Migrációs Hivatalnál, hogy fogadnak-e új kérelmeket."
-          ]
-        }
-      ],
-      "photosText": "",
-      "posts": {},
-      "faq": [
-        {
-          "q": "Kell vízum Ciprusra, ha van schengeni vízumom?",
-          "a": "Nem, ha a schengeni vízum érvényes, és két vagy több belépésre szól. Az egyszeri belépésre szóló schengeni vízum nem elég. A török és azerbajdzsáni állampolgároknak mindig ciprusi vízum kell."
-        },
-        {
-          "q": "Ciprus a schengeni övezet tagja?",
-          "a": "Még nem. Az Európai Bizottság 2026 decemberében megerősítette, hogy Ciprus készen áll; Ciprus 2027. július 1-jét tűzte ki célul, de előbb minden EU-országnak jóvá kell hagynia."
-        },
-        {
-          "q": "Kaphatnak még az oroszok pro-visát Ciprusra?",
-          "a": "Nem. Az online pro-visa 2022-ben megszűnt. Az oroszok papíralapú vízumot igényelnek a nagykövetségen, a konzulátusokon vagy a BLS vízumközpontjaiban, vagy két vagy több belépésre szóló schengeni vízummal utaznak."
-        },
-        {
-          "q": "Mennyibe kerül a ciprusi vízum?",
-          "a": "Felnőtteknek 90 €, 6 és 12 év közötti gyerekeknek 45 €, 6 év alatt ingyenes. Fehéroroszország, Örményország és Ukrajna (régi útlevéllel) polgárai 35 €-t fizetnek."
-        },
-        {
-          "q": "Beszámítanak a Cipruson töltött napok a schengeni 90 napba?",
-          "a": "Nem. Ciprus a saját, 180 napon belüli 90 napját a schengeni övezettől külön számolja, amíg nem csatlakozik Schengenhez."
-        },
-        {
-          "q": "Repülhetek északra, Ercanba, és átmehetek onnan délre?",
-          "a": "Kockázatos. A Ciprusi Köztársaság az Ercant illegális beléptetési pontnak tekinti, ezért ha ott érkezel, majd délre mész, az illegális belépésnek minősülhet. A vízumköteles utazóknak az átkeléshez így is ciprusi vízum vagy erre alkalmas schengeni dokumentum kell."
+          "q": "Можно ли прилететь в Эрджан и перейти на юг?",
+          "a": "Это рискованно. Республика Кипр считает Эрджан незаконным пунктом въезда, переход на юг после прилёта туда могут счесть незаконным въездом. Кипрская или подходящая шенгенская виза для перехода всё равно нужна."
         }
       ]
     }

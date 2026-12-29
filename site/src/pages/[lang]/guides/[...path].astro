@@ -1,9 +1,9 @@
 ---
 import GuidesView from "../../../views/GuidesView.astro";
-import { GUIDE_PAGES, GUIDE_LANGS, type GuidePage } from "../../../lib/guides";
+import { GUIDE_PAGES, GUIDE_LANGS, pageIn, type GuidePage } from "../../../lib/guides";
 import type { Lang } from "../../../i18n";
 export function getStaticPaths() {
-  return GUIDE_LANGS.filter((l) => l !== "en").flatMap((lang) => GUIDE_PAGES.map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
+  return GUIDE_LANGS.filter((l) => l !== "en").flatMap((lang) => GUIDE_PAGES.filter((page) => pageIn(page, lang)).map((page) => ({ params: { lang, path: page.path || undefined }, props: { page } })));
 }
 const { page } = Astro.props as { page: GuidePage };
 ---

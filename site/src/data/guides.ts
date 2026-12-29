@@ -43,6 +43,8 @@ export interface Guide {
   figs?: Fig[];
   posts: IgPost[];
   sources: Source[];
+  /** a guide written for readers of one language only (the Russian visa guide): published only in that language, the other URLs redirect to it */
+  only?: string;
   /** the town the guide is about (a weather place slug): "More for your trip" then links to that town in each section */
   place?: string;
   /** first published, last checked */

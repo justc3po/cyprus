@@ -21,7 +21,7 @@ import { RB, ROOF_AREAS, BARS, inRoofArea, urlRoofs } from "../lib/rooftops";
 import { BB, BEER_AREAS, PUBS, inBeerArea, urlBeer } from "../lib/beer";
 import { NT, NIGHT_AREAS, VENUES, inNightArea, urlNight } from "../lib/night";
 import { DV, DIVE_AREAS, SITES as DSITES, inDiveArea, urlDiving, urlDiveGuide } from "../lib/diving";
-import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
+import { GD, guidesIn, gdt, urlGuides, urlGuide } from "../lib/guides";
 import { U as UPD, UPDATES_ON, urlUpdates } from "../lib/updates";
 import { A as ABOUT, ABOUT_ON, urlAbout } from "../lib/about";
 import { pt } from "../lib/portal";
@@ -29,6 +29,7 @@ import { BRAND } from "../lib/seo";
 import { CONSENT } from "../i18n/consent";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
+const GUIDES = guidesIn(lang);
 const t = T[lang];
 ---
 <footer class="foot">
