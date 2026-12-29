@@ -8,6 +8,7 @@ import type { NightDict, NightText } from "../i18n/night/en";
 import { ALL_VENUES, type Venue, type NightArea, type NightMusic, type NightKind, type Slot } from "../data/night";
 import { regionNear } from "./places";
 import { CLUBS, urlClub } from "./beachclubs";
+import { RESTAURANTS, urlR } from "./food";
 
 const mods = import.meta.glob<Record<string, NightDict>>("../i18n/night/[a-z][a-z].ts", { eager: true });
 export const NT = {} as Record<Lang, NightDict>;
@@ -32,7 +33,13 @@ export type NightPage = { kind: "index"; path: "" } | { kind: "v"; path: string;
 export const NIGHT_PAGES: NightPage[] = VENUES.length ? [{ kind: "index", path: "" }, ...VENUES.filter((v) => !v.page).map((v): NightPage => ({ kind: "v", path: v.slug, v }))] : [];
 export const urlNight = (lang: Lang, path = "") => `${prefix(lang)}/nightclubs/${path ? `${path}/` : ""}`;
 /** the place's page: its own here, or its page in another section (`page`) */
-export const urlVenue = (lang: Lang, v: Venue) => { if (v.page) { const c = CLUBS.find((q) => `${q.area}/${q.slug}` === v.page!.path); if (c) return urlClub(lang, c); } return urlNight(lang, v.slug); };
+export const urlVenue = (lang: Lang, v: Venue) => {
+  if (v.page?.kind === "club") { const c = CLUBS.find((q) => `${q.area}/${q.slug}` === v.page!.path); if (c) return urlClub(lang, c); }
+  if (v.page?.kind === "food") { const r = RESTAURANTS.find((q) => `${q.town}/${q.slug}` === v.page!.path); if (r) return urlR(lang, r); }
+  return urlNight(lang, v.slug);
+};
+/** the cover key of a place: its own, or the one of its page in another section */
+export const venueCover = (v: Venue): [string, string, string] => (v.page ? [v.page.kind === "club" ? "beachclubs" : "restaurants", ...(v.page.path.split("/") as [string, string])] : ["night", "night", v.slug]);
 /** places with a page of their own in this section */
 export const OWN = VENUES.filter((v) => !v.page);
 /** Google Maps: the place itself by its id, or a search for its name and street (several have only approximate coordinates) */

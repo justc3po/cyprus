@@ -41,9 +41,9 @@ export interface Venue {
   pick?: true;
   /** pages of ours about the same place */
   more?: Ref[];
-  /** the place already has a page in another section (a beach club): its card here links there, and it gets no page of
+  /** the place already has a page in another section (a beach club, or a bar in the restaurants): its card here links there, and it gets no page of
    * its own here, so one place never has two pages; only kicker, desc, music and entry of its text are used */
-  page?: { kind: "club"; path: string };
+  page?: { kind: "club" | "food"; path: string };
   posts: IgPost[];
   sources: Source[];
   checked: string;

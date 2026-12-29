@@ -21,7 +21,7 @@ import Explore from "../components/Explore.astro";
 import { coverOf, nightArts, nightPic, pickArts, sectionPic } from "../lib/covers";
 import { T, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
-import { NT, OWN, NIGHT_LANGS, NIGHT_AREAS, NIGHT_MUSIC, VENUES, VENUE, inNightArea, nt, urlNight, urlVenue, venueMaps, hoursOf, months, openingLd, type NightPage } from "../lib/night";
+import { NT, OWN, NIGHT_LANGS, NIGHT_AREAS, NIGHT_MUSIC, VENUES, VENUE, inNightArea, nt, urlNight, urlVenue, venueCover, venueMaps, hoursOf, months, openingLd, type NightPage } from "../lib/night";
 import type { Venue } from "../data/night";
 import { km } from "../lib/places";
 import { target, GD, GUIDES, gdt, urlGuide } from "../lib/guides";
@@ -53,7 +53,7 @@ const crumbs = [
   { name: ix.h1, path: urlNight(lang) },
   ...(b ? [{ name: h1, path: urlVenue(lang, b) }] : []),
 ];
-const cover = (q: Venue) => coverOf("night", "night", q.slug);
+const cover = (q: Venue) => coverOf(...venueCover(q));
 const arts = pickArts(VENUES.map(nightArts)), art = new Map(VENUES.map((q, i) => [q.slug, { art: arts[i], tone: i % 5 }]));
 const areas = NIGHT_AREAS.filter((a) => inNightArea(a).length), music = NIGHT_MUSIC.filter((g) => VENUES.some((q) => q.music.includes(g)));
 const others = b ? OWN.filter((q) => q !== b).map((q) => ({ q, v: km(b.lat, b.lng, q.lat, q.lng) })).sort((p, q) => p.v - q.v).slice(0, 6) : [];
