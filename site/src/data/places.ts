@@ -406,9 +406,10 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "tala-cat-park", region: "paphos", types: ["activity"], lat: 34.84347, lng: 32.44321, fee: null,
+    id: "tala-cat-park", region: "paphos", types: ["activity"], lat: 34.84347, lng: 32.44321, fee: null, site: "https://talacats.com/",
     posts: [ig("C_Kcsf4MWDG", "kipr_ekskursii", "2024-08-26", true)],
     sources: [
+      { name: "Tala Cats — the sanctuary, opening hours and address", url: "https://talacats.com/" },
       { name: "The Irish Times — No pause for Paphos cat sanctuary despite pandemic challenges (2021)", url: "https://www.irishtimes.com/news/world/europe/no-pause-for-paphos-cat-sanctuary-despite-pandemic-challenges-1.4710095" },
       { name: "Cyprus Mail — Tala cat park marks the rehoming of 1,000 strays", url: "https://archive.cyprus-mail.com/?p=352760" },
       { name: "OpenStreetMap — Agios Neofytos Cat Park", url: "https://www.openstreetmap.org/?mlat=34.84347&mlon=32.44321#map=17/34.84347/32.44321" },
@@ -592,7 +593,6 @@ export const SPOTS: Spot[] = [
     posts: [ig("CUW3IhZtpcG", "uniquecyprus_", "2021-09-28", false)],
     sources: [
       { name: "Wikipedia — Kouris Dam", url: "https://en.wikipedia.org/wiki/Kouris_Dam" },
-      { name: "Water Development Department — Dams of Cyprus (2001)", url: "https://moi.gov.cy/moa/wdd/wdd.nsf/All/C2222DC8B06E274AC2258385002E81F5/$file/Dams%20of%20Cyprus%202001.pdf" },
       { name: "Cyprus Mail — Reservoir levels over double from same time last year (2026-08-24)", url: "https://cyprus-mail.com/2026/08/24/reservoir-levels-over-double-from-same-time-last-year" },
     ],
   },
@@ -683,7 +683,7 @@ export const SPOTS: Spot[] = [
     posts: [ig("DIijuKQtNBJ", "natasha.makar0va", "2025-04-17", true)],
     sources: [
       { name: "Wolt — Zero Sei Trattoria", url: "https://wolt.com/en/cyp/limassol/restaurant/zero-sei-trattoria" },
-      { name: "Tripadvisor — Zero Sei Trattoria", url: "https://www.tripadvisor.com/Restaurant_Review-d27811792" },
+      { name: "Visit Cyprus — Zero Sei Trattoria Romana", url: "https://www.visitcyprus.com/discover-cyprus/gastronomy/zero-sei-trattoria-romana/" },
     ],
   },
   {
@@ -701,6 +701,7 @@ export const SPOTS: Spot[] = [
     sources: [
       { name: "Tala News (from Philenews) — Limassol market change of location from 7 January 2023", url: "https://talanews.blogspot.com/2023/01/limassol-market-change-of-location-wef.html" },
       { name: "CyLaw — Limassol Municipality market regulations (2022)", url: "https://www.cylaw.org/KDP/data/2022_1_489.pdf" },
+      { name: "Limassol Municipality — instructions to the stallholders of the laiki agora", url: "https://www.limassol.org.cy/uploads/Services-pdf/3e00747a51.pdf" },
       { name: "OpenStreetMap — Limassol Saturday Market", url: "https://www.openstreetmap.org/node/12683712563" },
     ],
   },
@@ -757,9 +758,11 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "cyprus-classic-motor-museum", region: "limassol", types: ["activity"], lat: 34.66561, lng: 32.99301, fee: 13,
+    id: "cyprus-classic-motor-museum", region: "limassol", types: ["activity"], lat: 34.66561, lng: 32.99301, fee: 20,
     posts: [ig("C3W50jUKKXB", "kipr_ekskursii", "2024-02-14", true)],
     sources: [
+      { name: "Cyprus Historic and Classic Motor Museum — tickets and prices (19 November 2025)", url: "https://cyprusmotormuseum.com.cy/prices/" },
+      { name: "Cyprus Historic and Classic Motor Museum — opening hours", url: "https://cyprusmotormuseum.com.cy/opening-hours/" },
       { name: "Visit Cyprus — Cyprus Historic and Classic Motor Museum", url: "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-historic-and-classic-motor-museum/" },
       { name: "OpenStreetMap — Cyprus Historic & Classic Motor Museum", url: "https://www.openstreetmap.org/node/4841547321" },
     ],
@@ -1004,6 +1007,8 @@ export const SPOTS: Spot[] = [
     posts: [ig("DgaJxESuJOG", "serenbuga", "2026-12-01", true), ig("DgpQMrGKwAe", "cypruslikealocal", "2026-12-07", true), ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
     sources: [
       { name: "Visit Cyprus — Fikardou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/" },
+      { name: "Department of Antiquities — Fikardou Rural Museum, hours", url: "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/8865F898FAA8A275C22571990020EEAA" },
+      { name: "Visit Cyprus — Fikardou Ethnological Museum, hours", url: "https://www.visitcyprus.com/?p=471677" },
       { name: "Wikipedia — Fikardou", url: "https://en.wikipedia.org/wiki/Fikardou" },
       { name: "Visit Nicosia — Machairas villages (PDF)", url: "https://www.visitnicosia.com.cy/wp-content/uploads/2024/02/Maxairoxoria-FINAL-revised.pdf" },
     ],
@@ -1135,10 +1140,11 @@ export const SPOTS: Spot[] = [
     ],
   },
   {
-    id: "ocean-aquarium-protaras", region: "ayia-napa", types: ["activity"], lat: 35.04763, lng: 34.01844, fee: null,
+    id: "ocean-aquarium-protaras", region: "ayia-napa", types: ["activity"], lat: 35.04763, lng: 34.01844, fee: 15,
     posts: [ig("Da7G15KqFyv", "chooseyourcyprus", "2026-07-17", true)],
     sources: [
       { name: "Protaras Ocean Aquarium — opening hours", url: "https://protarasaquarium.com/opening-hours/" },
+      { name: "Protaras Ocean Aquarium — park visit tips (tickets)", url: "https://protarasaquarium.com/park-visit-tips/" },
       { name: "Protaras Ocean Aquarium — our animals", url: "https://protarasaquarium.com/our-animals/" },
       { name: "Protaras Ocean Aquarium — location and directions", url: "https://protarasaquarium.com/location-directions/" },
       { name: "OpenStreetMap — Protaras Ocean Aquarium", url: "https://www.openstreetmap.org/way/81256976" },

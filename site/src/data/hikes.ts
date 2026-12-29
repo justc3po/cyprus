@@ -96,7 +96,9 @@ export const HIKES: Hike[] = [
     posts: [ig("DZVGBYXurUM", "sona_the_friendly_dog", "2026-06-08", true), ig("DfFg4_vEaiB", "viktoriia.photography", "2026-10-29", false)],
   },
   {
-    // Community trail (Kato Platres). gov.cy 1.2 km, 0.5 h, difficulty 3/3, as on the 2026 map; the 2023 brochure says
+    // Community trail: the 2023 brochure names the Pano Platres community as its authority, the GIS the Kato Platres
+    // council; it starts in Pano Platres, just before Panagia Faneromeni church on the road to Kato Platres.
+    // gov.cy 1.2 km, 0.5 h, difficulty 3/3, as on the 2026 map; the 2023 brochure says
     // 45 min and difficulty 1/3. Start: the GIS trailhead in Pano Platres (the other one, 34.88384, 32.86519, is by
     // the waterfall). Not on the closure list of 2026-12-17. No drinking water (brochure).
     id: "millomeris-waterfall", forestryNo: 621, region: "troodos", km: 1.2, minutes: [30, 30], difficulty: "hard", loop: false,
