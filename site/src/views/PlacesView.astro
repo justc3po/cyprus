@@ -102,7 +102,7 @@ const ours = (s: Spot) => {
           const x = st(s, lang), f = fee(s.fee), o = ours(s);
           return (
             <section class="card pad spot mini" id={s.id} data-types={[...s.types, ...(isPick(s) ? ["pick"] : []), ...(isInsta(s) ? ["insta"] : [])].join(" ")} aria-labelledby={`n-${s.id}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, `places/${s.id}`)} name={x.name} href={o && o.label === u.more ? o.href : undefined} hid={`n-${s.id}`} kicker={x.kicker} desc={x.desc} img={spotCover(s)} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}
+              <MiniCard lang={lang} gem={gemOf(lang, `places/${s.id}`)} name={x.name} href={o?.href} hid={`n-${s.id}`} kicker={x.kicker} desc={x.desc} img={spotCover(s)} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}
                 facts={factsOf([CW[lang].entry, f, "strong"], [CW[lang].todo, lineOf("places", s.id, lang)])}
                 shields={s.types.map((ty) => u.types[ty])} />
               <details>
