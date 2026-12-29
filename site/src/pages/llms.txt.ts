@@ -72,6 +72,12 @@ export const GET: APIRoute = ({ site }) => {
       `- [${tt(q, "en").h1}](${a(urlTown("en", q.slug))}): ${tt(q, "en").desc}`,
       ...inTown(q.slug).map((r) => `  - [${r.name}](${a(urlR("en", r))}): ${rt(r, "en").kicker}`),
     ]),
+    ...(HOTELS.length ? [
+      "",
+      "## Hotel day passes",
+      `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
+      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : h.price.pair != null ? `${eur(h.price.pair, "en")} for two` : "price on request"} (${h.price.from === "site" ? "hotel's website" : "by phone"}, ${h.price.checked}); ${ht(h, "en").kicker}`),
+    ] : []),
     ...(CAFES.length ? [
       "",
       "## Cafés, coffee shops and bakeries",
@@ -143,12 +149,6 @@ export const GET: APIRoute = ({ site }) => {
       `- [${DV.en.index.h1}](${a(urlDiving("en"))}): ${DV.en.index.desc(String(DSITES.length))}`,
       `- [${DV.en.guide.h1}](${a(urlDiveGuide("en"))}): ${DV.en.guide.desc}`,
       ...DSITES.map((q) => `- [${siteName(q, "en")}](${a(urlSite("en", q))}): ${vt(q, "en").kicker}. ${vt(q, "en").desc}`),
-    ] : []),
-    ...(HOTELS.length ? [
-      "",
-      "## Hotel day passes",
-      `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
-      ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : h.price.pair != null ? `${eur(h.price.pair, "en")} for two` : "price on request"} (${h.price.from === "site" ? "hotel's website" : "by phone"}, ${h.price.checked}); ${ht(h, "en").kicker}`),
     ] : []),
     ...(WAREAS.length ? [
       "",

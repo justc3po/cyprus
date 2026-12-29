@@ -43,6 +43,7 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
       {R[lang] && <a href={urlRent(lang)} aria-current={inRent ? "true" : undefined}>{R[lang].nav}</a>}
       <a href={urlHome(lang)} aria-current={inWeather ? "true" : undefined}>{t.weather}</a>
       {F[lang] && <a href={urlFood(lang)} aria-current={inFood ? "true" : undefined}>{F[lang].nav}</a>}
+      {DP[lang] && DP_PAGES.length > 0 && <a href={urlDp(lang)} aria-current={inDp ? "true" : undefined}>{DP[lang].nav}</a>}
       {CF[lang] && CAFE_PAGES.length > 0 && <a href={urlCafes(lang)} aria-current={inCf ? "true" : undefined}>{CF[lang].nav}</a>}
       {HO[lang] && STAYS.length > 0 && <a href={urlHotels(lang)} aria-current={inHo ? "true" : undefined}>{HO[lang].nav}</a>}
       {BE[lang] && BEACH_PAGES.length > 0 && <a href={urlBeaches(lang)} aria-current={inBe ? "true" : undefined}>{BE[lang].nav}</a>}
@@ -53,7 +54,6 @@ const many = [R[lang], true, PL[lang] && SPOTS_PUB.length, BE[lang] && BEACH_PAG
       {WP[lang] && PARK_PAGES.length > 0 && <a href={urlParks(lang)} aria-current={inWp ? "true" : undefined}>{WP[lang].nav}</a>}
       {BC[lang] && CLUB_PAGES.length > 0 && <a href={urlClubs(lang)} aria-current={inBc ? "true" : undefined}>{BC[lang].nav}</a>}
       {DV[lang] && DIVE_PAGES.length > 0 && <a href={urlDiving(lang)} aria-current={inDv ? "true" : undefined}>{DV[lang].nav}</a>}
-      {DP[lang] && DP_PAGES.length > 0 && <a href={urlDp(lang)} aria-current={inDp ? "true" : undefined}>{DP[lang].nav}</a>}
       {WI[lang] && WINERY_PAGES.length > 0 && <a href={urlWineries(lang)} aria-current={inWi ? "true" : undefined}>{WI[lang].nav}</a>}
       {B[lang] && BIKE_PAGES.length > 0 && <a href={urlBikes(lang)} aria-current={inBikes ? "true" : undefined}>{B[lang].nav}</a>}
       {NT[lang] && NIGHT_PAGES.length > 0 && <a href={urlNight(lang)} aria-current={inNt ? "true" : undefined}>{NT[lang].nav}</a>}

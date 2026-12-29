@@ -55,6 +55,10 @@ const t = T[lang];
           <p class="fh"><a href={urlFood(lang)}>{FOOD[lang].nav}</a></p>
           <ul>{TOWNS.map((q) => <li><a href={urlTown(lang, q.slug)}>{tt(q, lang).h1}</a></li>)}</ul>
         </div>}
+        {DP[lang] && DP_PAGES.length > 0 && <div>
+          <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
+          <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
+        </div>}
         {CF[lang] && CAFE_TOWNS.length > 0 && <div>
           <p class="fh"><a href={urlCafes(lang)}>{CF[lang].nav}</a></p>
           <ul>{CAFE_TOWNS.map((q) => <li><a href={`${urlCafes(lang)}#area-${q.slug}`}>{areaLabel(q, lang)}</a></li>)}</ul>
@@ -94,10 +98,6 @@ const t = T[lang];
         {DV[lang] && DSITES.length > 0 && <div>
           <p class="fh"><a href={urlDiving(lang)}>{DV[lang].nav}</a></p>
           <ul>{DIVE_AREAS.filter((a) => inDiveArea(a).length).map((a) => <li><a href={`${urlDiving(lang)}#area-${a}`}>{DV[lang].ui.areas[a]}</a></li>)}<li><a href={urlDiveGuide(lang)}>{DV[lang].guide.crumb}</a></li></ul>
-        </div>}
-        {DP[lang] && DP_PAGES.length > 0 && <div>
-          <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
-          <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
         </div>}
         {WI[lang] && WAREAS.length > 0 && <div>
           <p class="fh"><a href={urlWineries(lang)}>{WI[lang].nav}</a></p>
