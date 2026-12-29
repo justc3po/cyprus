@@ -1354,5 +1354,14 @@ export const placesDe = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Stelios-Ioannou-Bibliothek, Universität Zypern",
+      kicker: "Jean Nouvels Bibliothek in einem künstlichen Hügel, Nikosia",
+      desc: "Die Bibliothek der Universität Zypern nach Plänen des französischen Architekten Jean Nouvel wurde im Dezember 2018 auf dem Campus in Aglantzia am Rand von Nikosia eröffnet. Ihre fünf Ebenen liegen in einem künstlichen Hügel: ein Zylinder von 40 Metern mit Ringen aus Lesesälen unter einer lichtdurchlässigen Kuppel. Sie trägt den Namen von Stelios Ioannou; seine Witwe Ellie spendete 8 Mio. € für den Bau.",
+      find: ["Fünf Ringe aus Lesesälen um einen 40-Meter-Zylinder", "Eine lichtdurchlässige Kuppel und ein Spiegel, der Sonnenlicht nach innen lenkt", "Gläserne Räume für Gruppenarbeit", "Ein Lesesaal mit Ausgang auf die Hügelkuppe"],
+      tip: "Besucher ohne Universitätsausweis melden sich online für einen QR-Code an (library.ucy.ac.cy, Daily visitors), der 30 Tage gilt; Reisepass oder Ausweis mitnehmen. In den Prüfungszeiten im Dezember und Mai gibt es keine Codes. Im Wintersemester sind die Lesebereiche täglich 8:30–20:00 geöffnet; geschlossen 24.–27. Dezember und 31. Dezember–6. Januar. Kinder unter 15 nur mit Erwachsenen. Bitte leise sein: Hier lernen Studierende.",
+      photos: "Reels aus den Lesesälen und unter der Kuppel.",
+      posts: {"DdzB5fMOxsb": "Licht, Weite und Grün im Inneren, von @elina_markova", "DV6V107jlPy": "Ein Gang durch die Lesesäle, von @dear.dara", "DR1LHxyjX7X": "So kommt man hinein, auf Russisch, von @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

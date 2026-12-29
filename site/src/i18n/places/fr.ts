@@ -1351,5 +1351,14 @@ export const placesFr = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Bibliothèque Stelios Ioannou, université de Chypre",
+      kicker: "La bibliothèque de Jean Nouvel dans une colline artificielle, Nicosie",
+      desc: "La bibliothèque de l'université de Chypre, dessinée par l'architecte français Jean Nouvel, a ouvert en décembre 2018 sur le campus d'Aglantzia, en bordure de Nicosie. Ses cinq niveaux se cachent dans une colline artificielle : un cylindre de 40 mètres entouré d'anneaux de salles de lecture sous une coupole translucide. Elle porte le nom de Stelios Ioannou ; sa veuve Ellie a donné 8 millions d'euros pour sa construction.",
+      find: ["Cinq anneaux de salles de lecture autour d'un cylindre de 40 mètres", "Une coupole translucide et un miroir qui renvoie la lumière du soleil à l'intérieur", "Des salles vitrées pour le travail en groupe", "Une salle de lecture qui s'ouvre sur le sommet de la colline"],
+      tip: "Les visiteurs sans carte de l'université s'inscrivent en ligne pour un code QR (library.ucy.ac.cy, Daily visitors), valable 30 jours ; prenez un passeport ou une pièce d'identité. Aucun code n'est délivré pendant les examens de décembre et de mai. Au semestre d'automne, les espaces de lecture sont ouverts tous les jours de 8 h 30 à 20 h ; fermé du 24 au 27 décembre et du 31 décembre au 6 janvier. Enfants de moins de 15 ans seulement avec un adulte. Restez silencieux : des étudiants travaillent.",
+      photos: "Des reels dans les salles de lecture et sous la coupole.",
+      posts: {"DdzB5fMOxsb": "Lumière, espace et verdure à l'intérieur, par @elina_markova", "DV6V107jlPy": "Une promenade dans les salles de lecture, par @dear.dara", "DR1LHxyjX7X": "Comment entrer, en russe, par @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

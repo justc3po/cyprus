@@ -1353,5 +1353,14 @@ export const placesHu = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Stelios Ioannou Könyvtár, Ciprusi Egyetem",
+      kicker: "Jean Nouvel könyvtára egy mesterséges domb belsejében, Nicosia",
+      desc: "A Ciprusi Egyetem könyvtára, Jean Nouvel francia építész terve, 2018 decemberében nyílt meg az aglantziai campuson, Nicosia szélén. Öt szintje egy mesterséges dombba rejtőzik: egy 40 méteres henger olvasótermi gyűrűkkel, áttetsző kupola alatt. Stelios Ioannou nevét viseli; özvegye, Ellie 8 millió eurót adományozott az építésére.",
+      find: ["Öt olvasótermi gyűrű egy 40 méteres henger körül", "Áttetsző kupola és egy tükör, amely bevezeti a napfényt", "Üvegszobák csoportos tanuláshoz", "Olvasóterem, amelyből a domb tetejére lehet kilépni"],
+      tip: "Egyetemi kártya nélkül online kell regisztrálni QR-kódért (library.ucy.ac.cy, Daily visitors), amely 30 napig érvényes; legyen önnél útlevél vagy személyi igazolvány. A decemberi és májusi vizsgaidőszakban nem adnak ki kódot. Az őszi félévben az olvasóterek naponta 8:30–20:00 között vannak nyitva; zárva december 24–27. és december 31.–január 6. között. 15 év alatti gyerekek csak felnőttel. Maradjon csendben: itt egyetemisták tanulnak.",
+      photos: "Reelek az olvasótermekből és a kupola alól.",
+      posts: {"DdzB5fMOxsb": "Fény, tér és zöld odabent, @elina_markova", "DV6V107jlPy": "Séta az olvasótermekben, @dear.dara", "DR1LHxyjX7X": "Hogyan lehet bejutni, oroszul, @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

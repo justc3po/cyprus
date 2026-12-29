@@ -1358,5 +1358,14 @@ export const placesRo = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Biblioteca Stelios Ioannou, Universitatea din Cipru",
+      kicker: "Biblioteca lui Jean Nouvel dintr-un deal artificial, Nicosia",
+      desc: "Biblioteca Universității din Cipru, proiectată de arhitectul francez Jean Nouvel, s-a deschis în decembrie 2018 în campusul din Aglantzia, la marginea Nicosiei. Cele cinci niveluri ale ei sunt ascunse într-un deal artificial: un cilindru de 40 de metri cu inele de săli de lectură sub o cupolă translucidă. Poartă numele lui Stelios Ioannou; văduva lui, Ellie, a donat 8 milioane € pentru construcție.",
+      find: ["Cinci inele de săli de lectură în jurul unui cilindru de 40 de metri", "O cupolă translucidă și o oglindă care trimite lumina soarelui înăuntru", "Săli din sticlă pentru studiu în grup", "O sală de lectură care iese în vârful dealului"],
+      tip: "Vizitatorii fără card de student se înregistrează online pentru un cod QR (library.ucy.ac.cy, Daily visitors), valabil 30 de zile; aveți la voi pașaportul sau buletinul. În sesiunile din decembrie și mai nu se dau coduri. În semestrul de toamnă sălile sunt deschise zilnic 8:30–20:00; închis 24–27 decembrie și 31 decembrie–6 ianuarie. Copiii sub 15 ani doar cu un adult. Păstrați liniștea: aici învață studenți.",
+      photos: "Reels din sălile de lectură și de sub cupolă.",
+      posts: {"DdzB5fMOxsb": "Lumină, spațiu și verdeață înăuntru, de @elina_markova", "DV6V107jlPy": "O plimbare prin sălile de lectură, de @dear.dara", "DR1LHxyjX7X": "Cum intrați, în rusă, de @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

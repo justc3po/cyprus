@@ -1372,4 +1372,17 @@ export const SPOTS: Spot[] = [
       { name: "Pafos Buses — route 610", url: "https://www.pafosbuses.com/" },
     ],
   },
+  // 29 December 2026: the library of the University of Cyprus by Jean Nouvel, from a reel the site owner sent.
+  {
+    id: "ucy-library", region: "nicosia", types: ["activity"], lat: 35.14681, lng: 33.41231, fee: "free", gmaps: "2545428810973584768", site: "https://library.ucy.ac.cy/?lang=en", insta: true,
+    posts: [ig("DdzB5fMOxsb", "elina_markova", "2026-09-27", true), ig("DV6V107jlPy", "dear.dara", "2026-03-15", true), ig("DR1LHxyjX7X", "kipr_ekskursii", "2025-12-04", true)],
+    sources: [
+      { name: "University of Cyprus Library — the Stelios Ioannou Learning Resource Center", url: "https://library.ucy.ac.cy/information/stelios-ioannou-lrc/?lang=en" },
+      { name: "University of Cyprus Library — daily visitors (QR code)", url: "https://library.ucy.ac.cy/daily-visitors/?lang=en" },
+      { name: "University of Cyprus Library — opening hours, autumn semester 2026–2027", url: "https://library.ucy.ac.cy/library-opening-hours/?lang=en" },
+      { name: "University of Cyprus Library — information for new students (move in December 2018)", url: "https://library.ucy.ac.cy/help/library-guides/information-for-new-students/?lang=en" },
+      { name: "Wikipedia — Stelios Ioannou Learning Resource Center", url: "https://en.wikipedia.org/wiki/Stelios_Ioannou_Learning_Resource_Center" },
+      { name: "Dezeen — Stelios Ioannou Learning Resource Centre by Atelier Jean Nouvel (2019-05-28)", url: "https://www.dezeen.com/2019/05/28/jean-nouvel-stelios-ioannou-learning-resource-centre-nicosia-cyprus/" },
+    ],
+  },
 ];

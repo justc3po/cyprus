@@ -1353,5 +1353,14 @@ export const placesSv = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Stelios Ioannou-biblioteket, Cyperns universitet",
+      kicker: "Jean Nouvels bibliotek inne i en konstgjord kulle, Nicosia",
+      desc: "Cyperns universitets bibliotek, ritat av den franske arkitekten Jean Nouvel, öppnade i december 2018 på campus i Aglantzia i utkanten av Nicosia. Dess fem plan ligger inne i en konstgjord kulle: en cylinder på 40 meter med ringar av läsesalar under en genomskinlig kupol. Det bär Stelios Ioannous namn; hans änka Ellie gav 8 miljoner € till bygget.",
+      find: ["Fem ringar av läsesalar runt en cylinder på 40 meter", "En genomskinlig kupol och en spegel som leder in solljuset", "Glasrum för grupparbete", "En läsesal med utgång mot kullens topp"],
+      tip: "Besökare utan universitetskort registrerar sig på nätet för en QR-kod (library.ucy.ac.cy, Daily visitors) som gäller i 30 dagar; ta med pass eller id-kort. Under tentaperioderna i december och maj delas inga koder ut. Under höstterminen är läsesalarna öppna alla dagar 8.30–20.00; stängt 24–27 december och 31 december–6 januari. Barn under 15 bara med en vuxen. Var tyst: studenter pluggar här.",
+      photos: "Reels inifrån läsesalarna och under kupolen.",
+      posts: {"DdzB5fMOxsb": "Ljus, rymd och grönska inne, av @elina_markova", "DV6V107jlPy": "En promenad genom läsesalarna, av @dear.dara", "DR1LHxyjX7X": "Så kommer man in, på ryska, av @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

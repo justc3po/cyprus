@@ -1362,5 +1362,14 @@ export const placesPl = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Biblioteka im. Steliosa Ioannou, Uniwersytet Cypryjski",
+      kicker: "Biblioteka Jeana Nouvela wewnątrz sztucznego wzgórza, Nikozja",
+      desc: "Biblioteka Uniwersytetu Cypryjskiego, zaprojektowana przez francuskiego architekta Jeana Nouvela, została otwarta w grudniu 2018 roku w kampusie w Aglandzii, na skraju Nikozji. Jej pięć poziomów kryje się w sztucznym wzgórzu: to cylinder o średnicy 40 metrów z pierścieniami czytelni pod półprzezroczystą kopułą. Nosi imię Steliosa Ioannou; jego wdowa Ellie przekazała na budowę 8 mln €.",
+      find: ["Pięć pierścieni czytelni wokół 40-metrowego cylindra", "Półprzezroczysta kopuła i lustro, które kieruje światło słońca do środka", "Szklane pokoje do nauki w grupach", "Czytelnia z wyjściem na szczyt wzgórza"],
+      tip: "Goście bez karty uczelni rejestrują się online po kod QR (library.ucy.ac.cy, Daily visitors), ważny 30 dni; trzeba mieć paszport lub dowód. W czasie sesji w grudniu i maju kodów się nie wydaje. W semestrze zimowym strefy nauki są otwarte codziennie 8:30–20:00; zamknięte 24–27 grudnia i od 31 grudnia do 6 stycznia. Dzieci poniżej 15 lat tylko z dorosłym. Zachowaj ciszę: tu uczą się studenci.",
+      photos: "Rolki z czytelni i spod kopuły.",
+      posts: {"DdzB5fMOxsb": "Światło, przestrzeń i zieleń w środku, @elina_markova", "DV6V107jlPy": "Spacer po czytelniach, @dear.dara", "DR1LHxyjX7X": "Jak wejść, po rosyjsku, @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 } satisfies PlacesDict;

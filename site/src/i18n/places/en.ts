@@ -1372,6 +1372,15 @@ export const placesEn = {
       photos: "",
       posts: {},
     },
+    "ucy-library": {
+      name: "Stelios Ioannou Library, University of Cyprus",
+      kicker: "Jean Nouvel's library inside a man-made hill, Nicosia",
+      desc: "The library of the University of Cyprus, designed by the French architect Jean Nouvel, opened in December 2018 on the campus at Aglantzia, on the edge of Nicosia. Its five levels hide inside a man-made hill: a 40-metre cylinder ringed with reading rooms under a translucent dome. It bears the name of Stelios Ioannou; his widow Ellie gave €8 million towards it.",
+      find: ["Five rings of reading rooms around a 40-metre cylinder", "A translucent dome and a mirror that sends sunlight down inside", "Glass rooms for group study", "A reading room that opens onto the top of the hill"],
+      tip: "Visitors without a university card register online for a QR code (library.ucy.ac.cy, Daily visitors), valid for 30 days; carry a passport or ID. No QR codes are issued during the exams in December and May. In the autumn semester the reading areas are open daily 8:30–20:00; closed 24–27 December and 31 December–6 January. Children under 15 only with an adult. Keep quiet: students are working.",
+      photos: "Reels inside the reading rooms and under the dome.",
+      posts: {"DdzB5fMOxsb": "Light, space and greenery inside, by @elina_markova", "DV6V107jlPy": "A walk through the reading rooms, by @dear.dara", "DR1LHxyjX7X": "How to visit, in Russian, by @kipr_ekskursii"},
+    },
   } as Record<S, SpotText>,
 };
 export type PlacesDict = typeof placesEn;
