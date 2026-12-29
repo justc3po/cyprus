@@ -1,0 +1,505 @@
+{
+  "id": "white-river-beach",
+  "tone": "sea",
+  "more": [
+    { "kind": "place", "path": "agios-georgios-pegeias" },
+    { "kind": "place", "path": "avakas-gorge" },
+    { "kind": "beach", "path": "paphos/toxeftra-beach" },
+    { "kind": "beach", "path": "paphos/lara-beach" }
+  ],
+  "sources": [
+    { "kind": "guide", "name": "Paphos Life: White River Beach", "url": "https://www.paphoslife.com/blog/white-river-beach", "date": "2020-10-15" },
+    { "kind": "guide", "name": "Paphos Life: White River Beach roadworks", "url": "https://www.paphoslife.com/blog/white-river-beach-roadworks", "date": "2023-01-01" },
+    { "kind": "guide", "name": "Paphos Life: Akamas road update", "url": "https://www.paphoslife.com/blog/akamas-road-update", "date": "2024-02-25" },
+    { "kind": "guide", "name": "Paphos Life: a tour of White River Beach (film)", "url": "https://www.paphoslife.com/film/white-river-beach-tour-2501", "date": "2025-01-12" },
+    { "kind": "news", "name": "Cyprus Mail: environment department green-lights restart of Akamas road works", "url": "https://cyprus-mail.com/2025/08/12/environment-department-green-lights-restart-of-akamas-road-works", "date": "2025-08-12" },
+    { "kind": "guide", "name": "Cyprus Island: White River Beach", "url": "https://www.cyprusisland.net/cyprus-beaches/white-river-beach" },
+    { "kind": "guide", "name": "Komoot: White River Beach", "url": "https://www.komoot.com/highlight/694013" },
+    { "kind": "map", "name": "OpenStreetMap: Paralia Aspropotamou (White River Beach)", "url": "https://www.openstreetmap.org/way/330709516" },
+    { "kind": "official", "name": "Visit Cyprus: Avakas Gorge nature trail (temporarily closed)", "url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/" },
+    { "kind": "official", "name": "Pafos Buses: line 616B, Coral Bay – Sea Caves – Agios Georgios", "url": "https://www.pafosbuses.com/pafos-city-suburbs-routes-1/616b" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "White River Beach, Peyia: wild beach at the edge of Akamas",
+      "desc": "A wild pebble beach on the Peyia coast with nothing built on it: swimming and snorkelling, the road works, parking, the bus and what is close by.",
+      "lead": "White River Beach, Aspros Potamos in Greek, is a wild shore of pebbles and rocks on the Peyia coast, just north of Agios Georgios at the southern edge of Akamas. There are no sunbeds, bars or lifeguards, only clear water, rocks for snorkelling on calm days and sunsets over the open sea.",
+      "facts": [
+        { "k": "Beach", "v": "Pebbles, stones and rocks; nothing built" },
+        { "k": "Entry", "v": "Free" },
+        { "k": "Facilities", "v": "None: no sunbeds, toilets, shade or lifeguard" },
+        { "k": "From Paphos", "v": "About 20 km, through Peyia and Agios Georgios" },
+        { "k": "Bus", "v": "616B from Coral Bay to Agios Georgios, then about 1.5 km on foot" },
+        { "k": "Best for", "v": "Snorkelling and sunsets on calm days" }
+      ],
+      "body": [
+        {
+          "h": "The beach",
+          "p": [
+            "The shore is pebbles and grey stones, with rocks at both ends where people fish. A stream, the Aspros or white river, reaches the sea here, and the name is said to come from the pale silt it sometimes brings down. A few years ago there were some sunbeds and a makeshift toilet, but they were taken away. Today there is nothing at all, and almost no shade."
+          ]
+        },
+        {
+          "h": "Swimming",
+          "p": [
+            "The beach faces the open sea to the west. On calm days the water is clear and the rocks are good for snorkelling. When the wind blows, waves break over the stones and there is no lifeguard, so stay out of the water. Wear water shoes, and bring drinking water, food and something for shade: there is no kiosk nearby."
+          ]
+        },
+        {
+          "h": "Getting there and parking",
+          "p": [
+            "From Paphos drive through Peyia to Agios Georgios and keep north on the road to Toxeftra and Lara. The beach is below the road, about 1.3 km past the harbour and some 20 km from Paphos in all.",
+            "The state has been rebuilding the Akamas roads since 2022. The works stopped in 2023 after protests by environmental groups, and a revised plan was approved in August 2025. Access to the beach has changed with them: at times the old car park by the shore was closed, and people walked down a path from the ridge above. Park only where it is allowed, and never drive onto the beach.",
+            "Without a car, take bus 616B from Coral Bay to Agios Georgios and walk about 1.5 km north along the road."
+          ]
+        },
+        {
+          "h": "Around the beach",
+          "ul": [
+            "Agios Georgios, 1.3 km south: a small harbour with a sandy beach, a church on the cliff and the ruins of 6th-century basilicas.",
+            "The Avakas Gorge, whose road turns off about 1 km further north. It has been closed since 6 December 2025, with no date to reopen.",
+            "Toxeftra and Lara, further north on the same road: beaches where turtles nest, with strict rules from 1 June to 30 September."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Are there sunbeds or a lifeguard at White River Beach?", "a": "No. Nothing is built on the beach: there are no sunbeds, toilets, shade or lifeguard." },
+        { "q": "Is White River Beach good for snorkelling?", "a": "Yes, on calm days, when the water around the rocks is clear. When waves break over the stones, stay out." },
+        { "q": "Can I get there without a car?", "a": "Take bus 616B from Coral Bay to Agios Georgios, then walk about 1.5 km north along the road." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Παραλία Άσπρος Ποταμός, Πέγεια: άγρια ακτή στον Ακάμα",
+      "desc": "Άγρια παραλία με βότσαλα στην ακτή της Πέγειας, χωρίς κανένα κτίσμα: κολύμπι και snorkelling, τα έργα στον δρόμο, στάθμευση, λεωφορείο και τι είναι κοντά.",
+      "lead": "Η παραλία Άσπρος Ποταμός (White River Beach) είναι μια άγρια ακτή με βότσαλα και βράχια στην ακτή της Πέγειας, λίγο βόρεια από τον Άγιο Γεώργιο, στη νότια άκρη του Ακάμα. Δεν έχει ξαπλώστρες, μπαρ ή ναυαγοσώστες, μόνο καθαρά νερά, βράχια για snorkelling τις ήρεμες μέρες και ηλιοβασιλέματα πάνω από το ανοιχτό πέλαγος.",
+      "facts": [
+        { "k": "Παραλία", "v": "Βότσαλα, πέτρες και βράχια· κανένα κτίσμα" },
+        { "k": "Είσοδος", "v": "Δωρεάν" },
+        { "k": "Παροχές", "v": "Καμία: ούτε ξαπλώστρες, ούτε τουαλέτες, ούτε σκιά, ούτε ναυαγοσώστης" },
+        { "k": "Από την Πάφο", "v": "Περίπου 20 χλμ., μέσω Πέγειας και Αγίου Γεωργίου" },
+        { "k": "Λεωφορείο", "v": "616B από το Κόραλ Μπέι ως τον Άγιο Γεώργιο, μετά περίπου 1,5 χλμ. με τα πόδια" },
+        { "k": "Ιδανική για", "v": "Snorkelling και ηλιοβασίλεμα τις ήρεμες μέρες" }
+      ],
+      "body": [
+        {
+          "h": "Η παραλία",
+          "p": [
+            "Η ακτή έχει βότσαλα και γκρίζες πέτρες, με βράχια στις δύο άκρες, όπου ψαρεύει κόσμος. Εδώ φτάνει στη θάλασσα ένα ρέμα, ο Άσπρος Ποταμός, και λένε ότι το όνομα προέρχεται από την ανοιχτόχρωμη λάσπη που κατεβάζει μερικές φορές. Πριν από μερικά χρόνια υπήρχαν λίγες ξαπλώστρες και μια πρόχειρη τουαλέτα, αλλά τις απομάκρυναν. Σήμερα δεν υπάρχει τίποτα, και σκιά σχεδόν καθόλου."
+          ]
+        },
+        {
+          "h": "Κολύμπι",
+          "p": [
+            "Η παραλία βλέπει δυτικά, στο ανοιχτό πέλαγος. Τις ήρεμες μέρες το νερό είναι καθαρό και τα βράχια είναι ωραία για snorkelling. Όταν φυσάει, τα κύματα σπάνε πάνω στις πέτρες και δεν υπάρχει ναυαγοσώστης, οπότε μην μπαίνετε στο νερό. Φορέστε παπούτσια θαλάσσης και πάρτε μαζί νερό, φαγητό και κάτι για σκιά: κοντά δεν υπάρχει περίπτερο."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε και πού θα παρκάρετε",
+          "p": [
+            "Από την Πάφο οδηγήστε μέσω Πέγειας ως τον Άγιο Γεώργιο και συνεχίστε βόρεια στον δρόμο για την Τοξεύτρα και τη Λάρα. Η παραλία είναι κάτω από τον δρόμο, περίπου 1,3 χλμ. μετά το λιμανάκι και γύρω στα 20 χλμ. από την Πάφο συνολικά.",
+            "Το κράτος ανακατασκευάζει τους δρόμους του Ακάμα από το 2022. Τα έργα σταμάτησαν το 2023 μετά από αντιδράσεις περιβαλλοντικών οργανώσεων, και ένα αναθεωρημένο σχέδιο εγκρίθηκε τον Αύγουστο του 2025. Μαζί τους άλλαζε και η πρόσβαση στην παραλία: κατά διαστήματα ο παλιός χώρος στάθμευσης δίπλα στην ακτή ήταν κλειστός, και ο κόσμος κατέβαινε από ένα μονοπάτι από την κορυφογραμμή. Σταθμεύστε μόνο όπου επιτρέπεται και μη μπαίνετε ποτέ με το αυτοκίνητο στην παραλία.",
+            "Χωρίς αυτοκίνητο, πάρτε το λεωφορείο 616B από το Κόραλ Μπέι ως τον Άγιο Γεώργιο και περπατήστε περίπου 1,5 χλμ. βόρεια, κατά μήκος του δρόμου."
+          ]
+        },
+        {
+          "h": "Γύρω από την παραλία",
+          "ul": [
+            "Ο Άγιος Γεώργιος Πέγειας, 1,3 χλμ. νότια: ένα μικρό λιμάνι με αμμουδιά, μια εκκλησία πάνω στον γκρεμό και τα ερείπια βασιλικών του 6ου αιώνα.",
+            "Το φαράγγι του Άβακα, ο δρόμος για το οποίο στρίβει περίπου 1 χλμ. πιο βόρεια. Είναι κλειστό από τις 6 Δεκεμβρίου 2025, χωρίς ημερομηνία επαναλειτουργίας.",
+            "Η Τοξεύτρα και η Λάρα, πιο βόρεια στον ίδιο δρόμο: παραλίες όπου γεννούν χελώνες, με αυστηρούς κανόνες από την 1η Ιουνίου έως τις 30 Σεπτεμβρίου."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Υπάρχουν ξαπλώστρες ή ναυαγοσώστης στην παραλία Άσπρος Ποταμός;", "a": "Όχι. Στην παραλία δεν υπάρχει κανένα κτίσμα: ούτε ξαπλώστρες, ούτε τουαλέτες, ούτε σκιά, ούτε ναυαγοσώστης." },
+        { "q": "Είναι καλή η παραλία για snorkelling;", "a": "Ναι, τις ήρεμες μέρες, όταν το νερό γύρω από τα βράχια είναι καθαρό. Όταν τα κύματα σπάνε στις πέτρες, μείνετε έξω." },
+        { "q": "Μπορώ να πάω χωρίς αυτοκίνητο;", "a": "Πάρτε το λεωφορείο 616B από το Κόραλ Μπέι ως τον Άγιο Γεώργιο και μετά περπατήστε περίπου 1,5 χλμ. βόρεια, κατά μήκος του δρόμου." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Пляж Белой реки, Пейя: дикий берег на краю Акамаса",
+      "desc": "Дикий галечный пляж на побережье Пейи, где ничего не построено: купание и снорклинг, ремонт дороги, где оставить машину, автобус и что рядом.",
+      "lead": "Пляж Белой реки, по-гречески Аспрос Потамос, — дикий берег из гальки и камней на побережье Пейи, чуть севернее Агиос Георгиоса, на южном краю Акамаса. Здесь нет ни шезлонгов, ни баров, ни спасателей — только прозрачная вода, камни для снорклинга в тихую погоду и закаты над открытым морем.",
+      "facts": [
+        { "k": "Пляж", "v": "Галька, камни и скалы; ничего не построено" },
+        { "k": "Вход", "v": "Бесплатно" },
+        { "k": "Удобства", "v": "Никаких: ни шезлонгов, ни туалетов, ни тени, ни спасателей" },
+        { "k": "От Пафоса", "v": "Около 20 км, через Пейю и Агиос Георгиос" },
+        { "k": "Автобус", "v": "616B из Корал-Бэй до Агиос Георгиоса, дальше около 1,5 км пешком" },
+        { "k": "Лучше всего для", "v": "Снорклинга и закатов в тихую погоду" }
+      ],
+      "body": [
+        {
+          "h": "Пляж",
+          "p": [
+            "Берег здесь из гальки и серых камней, а по краям — скалы, с которых ловят рыбу. Тут в море впадает ручей Аспрос, «белая река», и говорят, что название пошло от светлого ила, который он иногда выносит. Несколько лет назад здесь стояли шезлонги и самодельный туалет, но их убрали. Сейчас нет ничего, и тени почти нет."
+          ]
+        },
+        {
+          "h": "Купание",
+          "p": [
+            "Пляж смотрит на запад, в открытое море. В тихую погоду вода прозрачная, а у камней хорошо плавать с маской. Когда дует ветер, волны разбиваются о камни, а спасателей нет, так что в воду не заходите. Наденьте обувь для воды и возьмите питьевую воду, еду и что-нибудь для тени: киосков поблизости нет."
+          ]
+        },
+        {
+          "h": "Как добраться и где оставить машину",
+          "p": [
+            "Из Пафоса езжайте через Пейю до Агиос Георгиоса и дальше на север по дороге на Токсефтру и Лару. Пляж внизу под дорогой, примерно в 1,3 км за гаванью; всего от Пафоса около 20 км.",
+            "С 2022 года государство перестраивает дороги Акамаса. В 2023 году работы остановили после протестов экологических организаций, а в августе 2025 года одобрили пересмотренный план. Вместе с работами менялся и подъезд к пляжу: временами старую парковку у берега закрывали, и люди спускались по тропе с гребня. Ставьте машину только там, где это разрешено, и никогда не заезжайте на пляж.",
+            "Без машины доезжайте автобусом 616B из Корал-Бэй до Агиос Георгиоса и пройдите около 1,5 км на север вдоль дороги."
+          ]
+        },
+        {
+          "h": "Неподалёку от пляжа",
+          "ul": [
+            "Агиос Георгиос, 1,3 км к югу: маленькая гавань с песчаным пляжем, церковь на обрыве и руины базилик VI века.",
+            "Ущелье Авакас: поворот к нему примерно в 1 км севернее. Оно закрыто с 6 декабря 2025 года, и даты открытия нет.",
+            "Токсефтра и Лара, дальше на север по той же дороге: пляжи, где гнездятся черепахи, со строгими правилами с 1 июня по 30 сентября."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Есть ли на пляже Белой реки шезлонги или спасатель?", "a": "Нет. На пляже ничего не построено: нет ни шезлонгов, ни туалетов, ни тени, ни спасателя." },
+        { "q": "Хорош ли этот пляж для снорклинга?", "a": "Да, в тихую погоду, когда вода у камней прозрачная. Если волны разбиваются о камни, в воду не заходите." },
+        { "q": "Можно ли добраться без машины?", "a": "Доезжайте автобусом 616B из Корал-Бэй до Агиос Георгиоса, а потом пройдите около 1,5 км на север вдоль дороги." }
+      ]
+    },
+    "he": {
+      "seoTitle": "חוף הנהר הלבן, פגיה: חוף פראי בשולי אקמאס",
+      "desc": "חוף חלוקים פראי בחוף פגיה שאין עליו שום מבנה: רחצה ושנורקלינג, עבודות הכביש, חניה, האוטובוס ומה יש בסביבה.",
+      "lead": "חוף הנהר הלבן, אספרוס פוטמוס ביוונית, הוא חוף פראי של חלוקים וסלעים בחוף פגיה, קצת צפונית לאגיוס גאורגיוס, בשוליים הדרומיים של אקמאס. אין בו כיסאות נוח, ברים או מצילים, רק מים צלולים, סלעים לשנורקלינג בימים שקטים ושקיעות מעל הים הפתוח.",
+      "facts": [
+        { "k": "החוף", "v": "חלוקים, אבנים וסלעים; שום דבר לא בנוי" },
+        { "k": "כניסה", "v": "בחינם" },
+        { "k": "שירותים", "v": "אין: אין כיסאות נוח, שירותים, צל או מציל" },
+        { "k": "מפאפוס", "v": "כ־20 ק״מ, דרך פגיה ואגיוס גאורגיוס" },
+        { "k": "אוטובוס", "v": "616B מקורל ביי לאגיוס גאורגיוס, ומשם כ־1.5 ק״מ ברגל" },
+        { "k": "מתאים במיוחד", "v": "לשנורקלינג ולשקיעות בימים שקטים" }
+      ],
+      "body": [
+        {
+          "h": "החוף",
+          "p": [
+            "החוף עשוי חלוקים ואבנים אפורות, ובשני קצותיו סלעים שאנשים דגים מהם. כאן נשפך לים נחל, האספרוס או „הנהר הלבן”, ואומרים שהשם בא מהסחופת הבהירה שהוא מוריד לפעמים. לפני כמה שנים עמדו כאן כמה כיסאות נוח ושירותים מאולתרים, אבל הם פונו. היום אין כאן כלום, וגם צל כמעט אין."
+          ]
+        },
+        {
+          "h": "רחצה",
+          "p": [
+            "החוף פונה מערבה, אל הים הפתוח. בימים שקטים המים צלולים, והסלעים טובים לשנורקלינג. כשנושבת רוח, הגלים נשברים על האבנים ואין מציל, אז אל תיכנסו למים. נעלו נעלי מים והביאו מי שתייה, אוכל ומשהו לצל: אין קיוסק בסביבה."
+          ]
+        },
+        {
+          "h": "איך מגיעים ואיפה חונים",
+          "p": [
+            "מפאפוס נוסעים דרך פגיה עד אגיוס גאורגיוס וממשיכים צפונה בכביש לטוקספטרה וללארה. החוף נמצא מתחת לכביש, כ־1.3 ק״מ אחרי הנמל, ובסך הכול כ־20 ק״מ מפאפוס.",
+            "מאז 2022 המדינה בונה מחדש את הכבישים של אקמאס. ב־2023 העבודות נעצרו אחרי מחאה של ארגוני סביבה, ובאוגוסט 2025 אושרה תוכנית מתוקנת. יחד איתן השתנתה גם הגישה לחוף: מדי פעם החניון הישן ליד החוף היה סגור, ואנשים ירדו בשביל מהרכס שמעליו. חנו רק במקום שמותר, ואף פעם אל תיסעו על החוף עצמו.",
+            "בלי רכב, סעו באוטובוס 616B מקורל ביי לאגיוס גאורגיוס, ומשם לכו כ־1.5 ק״מ צפונה לאורך הכביש."
+          ]
+        },
+        {
+          "h": "קרוב לחוף",
+          "ul": [
+            "אגיוס גאורגיוס, פגיה, 1.3 ק״מ דרומה: נמל קטן עם חוף חול, כנסייה על הצוק ושרידי בזיליקות מהמאה ה־6.",
+            "ערוץ אבקאס, שהדרך אליו פונה כ־1 ק״מ צפונה משם. הוא סגור מאז 6 בדצמבר 2025, ואין מועד לפתיחה מחדש.",
+            "טוקספטרה ולארה, צפונה יותר באותו כביש: חופים שצבים מטילים בהם ביצים, עם כללים מחמירים מ־1 ביוני עד 30 בספטמבר."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "יש בחוף הנהר הלבן כיסאות נוח או מציל?", "a": "לא. שום דבר לא בנוי על החוף: אין כיסאות נוח, שירותים, צל או מציל." },
+        { "q": "החוף טוב לשנורקלינג?", "a": "כן, בימים שקטים, כשהמים סביב הסלעים צלולים. כשהגלים נשברים על האבנים, הישארו בחוץ." },
+        { "q": "אפשר להגיע בלי רכב?", "a": "סעו באוטובוס 616B מקורל ביי לאגיוס גאורגיוס, ומשם לכו כ־1.5 ק״מ צפונה לאורך הכביש." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Plaża White River, Peyia: dzika plaża na skraju Akamas",
+      "desc": "Dzika kamienista plaża na wybrzeżu Peyi, na której nic nie zbudowano: kąpiel i snorkeling, roboty drogowe, parking, autobus i co jest niedaleko.",
+      "lead": "Plaża White River, po grecku Aspros Potamos, to dziki brzeg z otoczaków i skał na wybrzeżu Peyi, tuż na północ od Agios Georgios, na południowym skraju półwyspu Akamas. Nie ma tu leżaków, barów ani ratowników, tylko przejrzysta woda, skały do snorkelingu w spokojne dni i zachody słońca nad otwartym morzem.",
+      "facts": [
+        { "k": "Plaża", "v": "Otoczaki, kamienie i skały; nic nie zbudowano" },
+        { "k": "Wstęp", "v": "Bezpłatnie" },
+        { "k": "Udogodnienia", "v": "Brak: nie ma leżaków, toalet, cienia ani ratownika" },
+        { "k": "Z Pafos", "v": "Około 20 km, przez Peyię i Agios Georgios" },
+        { "k": "Autobus", "v": "616B z Coral Bay do Agios Georgios, potem około 1,5 km pieszo" },
+        { "k": "Najlepsza na", "v": "Snorkeling i zachody słońca w spokojne dni" }
+      ],
+      "body": [
+        {
+          "h": "Plaża",
+          "p": [
+            "Brzeg tworzą otoczaki i szare kamienie, a na obu końcach są skały, z których ludzie łowią ryby. Wpada tu do morza potok Aspros, czyli „biała rzeka”, a nazwa podobno pochodzi od jasnego mułu, który czasem znosi. Kilka lat temu stało tu kilka leżaków i prowizoryczna toaleta, ale je usunięto. Dziś nie ma tu nic, a cienia prawie wcale."
+          ]
+        },
+        {
+          "h": "Kąpiel",
+          "p": [
+            "Plaża jest zwrócona na zachód, ku otwartemu morzu. W spokojne dni woda jest przejrzysta, a przy skałach dobrze pływa się z maską. Gdy wieje, fale łamią się na kamieniach, a ratownika nie ma, więc nie wchodź wtedy do wody. Załóż buty do wody i weź wodę do picia, jedzenie i coś do cienia: w pobliżu nie ma żadnego kiosku."
+          ]
+        },
+        {
+          "h": "Dojazd i parking",
+          "p": [
+            "Z Pafos jedź przez Peyię do Agios Georgios i dalej na północ drogą do Toxeftry i Lary. Plaża leży poniżej drogi, około 1,3 km za przystanią, w sumie jakieś 20 km od Pafos.",
+            "Od 2022 roku państwo przebudowuje drogi na Akamas. W 2023 roku prace wstrzymano po protestach organizacji ekologicznych, a w sierpniu 2025 roku zatwierdzono poprawiony plan. Razem z nimi zmieniał się dojazd do plaży: co jakiś czas stary parking przy brzegu był zamknięty i ludzie schodzili ścieżką z grzbietu nad plażą. Parkuj tylko tam, gdzie wolno, i nigdy nie wjeżdżaj na plażę.",
+            "Bez samochodu dojedziesz autobusem 616B z Coral Bay do Agios Georgios, a stamtąd przejdziesz około 1,5 km na północ wzdłuż drogi."
+          ]
+        },
+        {
+          "h": "Niedaleko plaży",
+          "ul": [
+            "Agios Georgios, 1,3 km na południe: mała przystań z piaszczystą plażą, kościół na klifie i ruiny bazylik z VI wieku.",
+            "Wąwóz Avakas, do którego droga odbija około 1 km dalej na północ. Jest zamknięty od 6 grudnia 2025 roku i nie ma daty otwarcia.",
+            "Toxeftra i Lara, dalej na północ tą samą drogą: plaże, na których żółwie składają jaja, z surowymi zasadami od 1 czerwca do 30 września."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Czy na plaży White River są leżaki albo ratownik?", "a": "Nie. Na plaży nic nie zbudowano: nie ma leżaków, toalet, cienia ani ratownika." },
+        { "q": "Czy White River nadaje się do snorkelingu?", "a": "Tak, w spokojne dni, gdy woda przy skałach jest przejrzysta. Gdy fale łamią się na kamieniach, nie wchodź do wody." },
+        { "q": "Czy dojadę tam bez samochodu?", "a": "Weź autobus 616B z Coral Bay do Agios Georgios, a potem idź około 1,5 km na północ wzdłuż drogi." }
+      ]
+    },
+    "de": {
+      "seoTitle": "White River Beach, Peyia: wilder Strand am Rand von Akamas",
+      "desc": "Ein wilder Kiesstrand an der Küste von Peyia, ganz ohne Bauten: Baden und Schnorcheln, die Straßenarbeiten, Parken, der Bus und was in der Nähe liegt.",
+      "lead": "White River Beach, griechisch Aspros Potamos, ist ein wilder Strand aus Kieseln und Felsen an der Küste von Peyia, kurz nördlich von Agios Georgios am Südrand der Halbinsel Akamas. Es gibt keine Liegen, keine Bar und keine Rettungsschwimmer, nur klares Wasser, Felsen zum Schnorcheln an ruhigen Tagen und Sonnenuntergänge über dem offenen Meer.",
+      "facts": [
+        { "k": "Strand", "v": "Kiesel, Steine und Felsen; nichts gebaut" },
+        { "k": "Eintritt", "v": "Frei" },
+        { "k": "Ausstattung", "v": "Keine: keine Liegen, keine Toiletten, kein Schatten, kein Rettungsschwimmer" },
+        { "k": "Ab Paphos", "v": "Etwa 20 km, über Peyia und Agios Georgios" },
+        { "k": "Bus", "v": "616B ab Coral Bay bis Agios Georgios, dann etwa 1,5 km zu Fuß" },
+        { "k": "Am besten für", "v": "Schnorcheln und Sonnenuntergänge an ruhigen Tagen" }
+      ],
+      "body": [
+        {
+          "h": "Der Strand",
+          "p": [
+            "Das Ufer besteht aus Kieseln und grauen Steinen, an beiden Enden liegen Felsen, von denen aus geangelt wird. Hier mündet ein Bach, der Aspros oder „weiße Fluss“, ins Meer. Der Name soll von dem hellen Schlamm kommen, den er manchmal mitbringt. Vor einigen Jahren standen hier ein paar Liegen und eine behelfsmäßige Toilette, doch sie wurden entfernt. Heute gibt es gar nichts, und Schatten fast keinen."
+          ]
+        },
+        {
+          "h": "Baden",
+          "p": [
+            "Der Strand blickt nach Westen aufs offene Meer. An ruhigen Tagen ist das Wasser klar, und an den Felsen lässt sich gut schnorcheln. Bei Wind brechen die Wellen über die Steine, und es gibt keinen Rettungsschwimmer: dann nicht ins Wasser gehen. Wasserschuhe anziehen und Trinkwasser, Essen und etwas für Schatten mitbringen, denn in der Nähe gibt es keinen Kiosk."
+          ]
+        },
+        {
+          "h": "Anfahrt und Parken",
+          "p": [
+            "Von Paphos über Peyia nach Agios Georgios fahren und weiter nach Norden auf der Straße nach Toxeftra und Lara. Der Strand liegt unterhalb der Straße, etwa 1,3 km hinter dem Hafen, insgesamt rund 20 km von Paphos.",
+            "Seit 2022 baut der Staat die Straßen auf Akamas aus. 2023 wurden die Arbeiten nach Protesten von Umweltgruppen gestoppt, im August 2025 wurde ein überarbeiteter Plan genehmigt. Mit ihnen hat sich auch der Zugang zum Strand verändert: Zeitweise war der alte Parkplatz am Ufer gesperrt, und man stieg auf einem Pfad vom Kamm darüber ab. Nur dort parken, wo es erlaubt ist, und nie mit dem Auto auf den Strand fahren.",
+            "Ohne Auto mit dem Bus 616B von Coral Bay nach Agios Georgios fahren und dann etwa 1,5 km nach Norden an der Straße entlang gehen."
+          ]
+        },
+        {
+          "h": "Rund um den Strand",
+          "ul": [
+            "Agios Georgios, 1,3 km südlich: ein kleiner Hafen mit Sandstrand, eine Kirche auf der Klippe und Ruinen von Basiliken aus dem 6. Jahrhundert.",
+            "Die Avakas-Schlucht, deren Zufahrt etwa 1 km weiter nördlich abzweigt. Sie ist seit dem 6. Dezember 2025 gesperrt, einen Termin für die Öffnung gibt es nicht.",
+            "Toxeftra und Lara, weiter nördlich an derselben Straße: Strände, an denen Schildkröten ihre Eier ablegen, mit strengen Regeln vom 1. Juni bis 30. September."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Gibt es am White River Beach Liegen oder einen Rettungsschwimmer?", "a": "Nein. Am Strand ist nichts gebaut: keine Liegen, keine Toiletten, kein Schatten und kein Rettungsschwimmer." },
+        { "q": "Kann man am White River Beach gut schnorcheln?", "a": "Ja, an ruhigen Tagen, wenn das Wasser an den Felsen klar ist. Wenn die Wellen über die Steine brechen, besser draußen bleiben." },
+        { "q": "Komme ich ohne Auto hin?", "a": "Mit dem Bus 616B von Coral Bay nach Agios Georgios, dann etwa 1,5 km zu Fuß nach Norden an der Straße entlang." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "White River Beach, Peyia: vild strand i utkanten av Akamas",
+      "desc": "En vild stenstrand på Peyiakusten där inget är byggt: bad och snorkling, vägarbetena, parkering, bussen och vad som finns i närheten.",
+      "lead": "White River Beach, Aspros Potamos på grekiska, är en vild strand av klappersten och klippor på Peyiakusten, strax norr om Agios Georgios i södra utkanten av Akamas. Här finns inga solstolar, barer eller livräddare, bara klart vatten, klippor att snorkla vid på lugna dagar och solnedgångar över öppet hav.",
+      "facts": [
+        { "k": "Strand", "v": "Klappersten, stenar och klippor; inget byggt" },
+        { "k": "Inträde", "v": "Gratis" },
+        { "k": "Service", "v": "Ingen: inga solstolar, inga toaletter, ingen skugga, ingen livräddare" },
+        { "k": "Från Paphos", "v": "Cirka 20 km, via Peyia och Agios Georgios" },
+        { "k": "Buss", "v": "616B från Coral Bay till Agios Georgios, sedan cirka 1,5 km till fots" },
+        { "k": "Bäst för", "v": "Snorkling och solnedgångar på lugna dagar" }
+      ],
+      "body": [
+        {
+          "h": "Stranden",
+          "p": [
+            "Stranden består av klappersten och grå stenar, med klippor i båda ändar där folk fiskar. Här rinner en bäck, Aspros eller ”den vita floden”, ut i havet, och namnet sägs komma från det ljusa slam den ibland för med sig. För några år sedan fanns här några solstolar och en provisorisk toalett, men de har tagits bort. I dag finns ingenting, och nästan ingen skugga."
+          ]
+        },
+        {
+          "h": "Bad",
+          "p": [
+            "Stranden vetter mot väster och öppet hav. På lugna dagar är vattnet klart och klipporna fina att snorkla vid. När det blåser bryter vågorna över stenarna och det finns ingen livräddare, så gå inte i vattnet då. Ha badskor och ta med dricksvatten, mat och något som ger skugga: det finns ingen kiosk i närheten."
+          ]
+        },
+        {
+          "h": "Hitta hit och parkera",
+          "p": [
+            "Kör från Paphos via Peyia till Agios Georgios och fortsätt norrut på vägen mot Toxeftra och Lara. Stranden ligger nedanför vägen, cirka 1,3 km efter hamnen och ungefär 20 km från Paphos totalt.",
+            "Sedan 2022 bygger staten om vägarna på Akamas. Arbetet stoppades 2023 efter protester från miljögrupper, och i augusti 2025 godkändes en reviderad plan. Tillfarten till stranden har ändrats med arbetena: periodvis har den gamla parkeringen vid stranden varit stängd, och folk har gått ner på en stig från åsen ovanför. Parkera bara där det är tillåtet och kör aldrig ut på stranden.",
+            "Utan bil tar du buss 616B från Coral Bay till Agios Georgios och går sedan cirka 1,5 km norrut längs vägen."
+          ]
+        },
+        {
+          "h": "Runt stranden",
+          "ul": [
+            "Agios Georgios, 1,3 km söderut: en liten hamn med sandstrand, en kyrka på klippan och ruiner av basilikor från 500-talet.",
+            "Avakasravinen, dit vägen tar av cirka 1 km längre norrut. Den har varit stängd sedan den 6 december 2025, utan datum för att öppna igen.",
+            "Toxeftra och Lara, längre norrut på samma väg: stränder där sköldpaddor lägger ägg, med stränga regler från 1 juni till 30 september."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Finns det solstolar eller livräddare på White River Beach?", "a": "Nej. Inget är byggt på stranden: inga solstolar, inga toaletter, ingen skugga och ingen livräddare." },
+        { "q": "Går det bra att snorkla vid White River Beach?", "a": "Ja, på lugna dagar när vattnet vid klipporna är klart. När vågorna bryter över stenarna ska du stanna på land." },
+        { "q": "Kan jag ta mig dit utan bil?", "a": "Ta buss 616B från Coral Bay till Agios Georgios och gå sedan cirka 1,5 km norrut längs vägen." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "White River Beach, Peyia: plajă sălbatică la marginea Akamas",
+      "desc": "O plajă sălbatică de pietriș pe coasta Peyia, fără nicio construcție: înot și snorkeling, lucrările la drum, parcare, autobuzul și ce e prin apropiere.",
+      "lead": "White River Beach, Aspros Potamos în greacă, e un țărm sălbatic de pietre rotunjite și stânci pe coasta Peyia, puțin la nord de Agios Georgios, la marginea de sud a peninsulei Akamas. Nu are șezlonguri, baruri sau salvamari, doar apă limpede, stânci pentru snorkeling în zilele liniștite și apusuri peste marea deschisă.",
+      "facts": [
+        { "k": "Plaja", "v": "Pietre rotunjite, bolovani și stânci; nimic construit" },
+        { "k": "Intrare", "v": "Gratuită" },
+        { "k": "Facilități", "v": "Niciuna: fără șezlonguri, toalete, umbră sau salvamar" },
+        { "k": "Din Paphos", "v": "Circa 20 km, prin Peyia și Agios Georgios" },
+        { "k": "Autobuz", "v": "616B din Coral Bay până la Agios Georgios, apoi circa 1,5 km pe jos" },
+        { "k": "Cea mai bună pentru", "v": "Snorkeling și apusuri în zilele liniștite" }
+      ],
+      "body": [
+        {
+          "h": "Plaja",
+          "p": [
+            "Țărmul e din pietre rotunjite și bolovani cenușii, cu stânci la ambele capete, de unde pescuiesc oamenii. Aici se varsă în mare un pârâu, Aspros, adică „râul alb”, iar numele ar veni de la mâlul deschis la culoare pe care îl aduce uneori. Acum câțiva ani erau aici câteva șezlonguri și o toaletă improvizată, dar au fost îndepărtate. Azi nu e nimic, iar umbră aproape deloc."
+          ]
+        },
+        {
+          "h": "Înotul",
+          "p": [
+            "Plaja e orientată spre vest, spre marea deschisă. În zilele liniștite apa e limpede, iar stâncile sunt bune pentru snorkeling. Când bate vântul, valurile se sparg peste pietre și nu e salvamar, așa că nu intra în apă. Poartă încălțări de apă și ia cu tine apă de băut, mâncare și ceva pentru umbră: nu e niciun chioșc prin apropiere."
+          ]
+        },
+        {
+          "h": "Cum ajungi și unde parchezi",
+          "p": [
+            "Din Paphos mergi prin Peyia până la Agios Georgios și continuă spre nord pe drumul spre Toxeftra și Lara. Plaja e sub drum, la circa 1,3 km după port, în total cam 20 km de Paphos.",
+            "Din 2022 statul reface drumurile din Akamas. În 2023 lucrările au fost oprite după protestele organizațiilor de mediu, iar în august 2025 a fost aprobat un plan revizuit. Odată cu ele s-a schimbat și accesul la plajă: uneori vechea parcare de lângă țărm a fost închisă, iar oamenii coborau pe o potecă de pe creasta de deasupra. Parchează doar unde e permis și nu intra niciodată cu mașina pe plajă.",
+            "Fără mașină, ia autobuzul 616B din Coral Bay până la Agios Georgios și mergi circa 1,5 km spre nord, de-a lungul drumului."
+          ]
+        },
+        {
+          "h": "Lângă plajă",
+          "ul": [
+            "Agios Georgios, 1,3 km spre sud: un port mic cu plajă de nisip, o biserică pe faleză și ruinele unor bazilici din secolul al VI-lea.",
+            "Cheile Avakas, spre care drumul se desparte la circa 1 km mai la nord. Sunt închise din 6 decembrie 2025, fără o dată de redeschidere.",
+            "Toxeftra și Lara, mai la nord pe același drum: plaje unde își depun ouăle țestoasele, cu reguli stricte între 1 iunie și 30 septembrie."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Are White River Beach șezlonguri sau salvamar?", "a": "Nu. Pe plajă nu e nimic construit: nu are șezlonguri, toalete, umbră sau salvamar." },
+        { "q": "E bună plaja pentru snorkeling?", "a": "Da, în zilele liniștite, când apa din jurul stâncilor e limpede. Când valurile se sparg peste pietre, nu intra în apă." },
+        { "q": "Pot ajunge acolo fără mașină?", "a": "Ia autobuzul 616B din Coral Bay până la Agios Georgios, apoi mergi circa 1,5 km spre nord, de-a lungul drumului." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "White River Beach, Peyia : plage sauvage au bord de l'Akamas",
+      "desc": "Une plage de galets sauvage sur la côte de Peyia, sans aucune construction : baignade et snorkeling, travaux de la route, parking, bus et alentours.",
+      "lead": "White River Beach, Aspros Potamos en grec, est un rivage sauvage de galets et de rochers sur la côte de Peyia, juste au nord d'Agios Georgios, à la limite sud de la péninsule d'Akamas. Il n'y a ni transats, ni bar, ni maîtres-nageurs, seulement une eau claire, des rochers pour le snorkeling par mer calme et des couchers de soleil sur le large.",
+      "facts": [
+        { "k": "Plage", "v": "Galets, pierres et rochers ; rien de construit" },
+        { "k": "Entrée", "v": "Gratuite" },
+        { "k": "Équipements", "v": "Aucun : ni transats, ni toilettes, ni ombre, ni maître-nageur" },
+        { "k": "Depuis Paphos", "v": "Environ 20 km, par Peyia et Agios Georgios" },
+        { "k": "Bus", "v": "616B de Coral Bay à Agios Georgios, puis environ 1,5 km à pied" },
+        { "k": "Idéale pour", "v": "Le snorkeling et les couchers de soleil par mer calme" }
+      ],
+      "body": [
+        {
+          "h": "La plage",
+          "p": [
+            "Le rivage est fait de galets et de pierres grises, avec des rochers aux deux bouts, d'où l'on pêche. Un ruisseau, l'Aspros ou « rivière blanche », se jette ici dans la mer, et le nom viendrait du limon clair qu'il charrie parfois. Il y a quelques années, il y avait quelques transats et des toilettes de fortune, mais ils ont été enlevés. Aujourd'hui il n'y a plus rien, et presque pas d'ombre."
+          ]
+        },
+        {
+          "h": "Se baigner",
+          "p": [
+            "La plage regarde vers l'ouest, vers le large. Par mer calme, l'eau est claire et les rochers se prêtent au snorkeling. Quand le vent souffle, les vagues se brisent sur les pierres et il n'y a pas de maître-nageur : n'entrez pas dans l'eau. Portez des chaussures d'eau et emportez de l'eau à boire, à manger et de quoi vous abriter du soleil : il n'y a aucun kiosque à proximité."
+          ]
+        },
+        {
+          "h": "Y aller et se garer",
+          "p": [
+            "Depuis Paphos, passez par Peyia jusqu'à Agios Georgios, puis continuez vers le nord sur la route de Toxeftra et de Lara. La plage est en contrebas de la route, à environ 1,3 km après le port, soit à quelque 20 km de Paphos en tout.",
+            "Depuis 2022, l'État refait les routes de l'Akamas. Les travaux ont été arrêtés en 2023 après les protestations d'associations écologistes, et un plan révisé a été approuvé en août 2025. L'accès à la plage a changé avec eux : par moments, l'ancien parking au bord de l'eau était fermé et l'on descendait par un sentier depuis la crête. Garez-vous uniquement là où c'est permis, et ne roulez jamais sur la plage.",
+            "Sans voiture, prenez le bus 616B de Coral Bay à Agios Georgios, puis marchez environ 1,5 km vers le nord le long de la route."
+          ]
+        },
+        {
+          "h": "Autour de la plage",
+          "ul": [
+            "Agios Georgios, à 1,3 km au sud : un petit port avec une plage de sable, une église sur la falaise et les ruines de basiliques du VIe siècle.",
+            "Les gorges d'Avakas, dont la route part environ 1 km plus au nord. Elles sont fermées depuis le 6 décembre 2025, sans date de réouverture.",
+            "Toxeftra et Lara, plus au nord sur la même route : des plages où pondent les tortues, avec des règles strictes du 1er juin au 30 septembre."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Y a-t-il des transats ou un maître-nageur à White River Beach ?", "a": "Non. Rien n'est construit sur la plage : ni transats, ni toilettes, ni ombre, ni maître-nageur." },
+        { "q": "La plage est-elle bonne pour le snorkeling ?", "a": "Oui, par mer calme, quand l'eau autour des rochers est claire. Quand les vagues se brisent sur les pierres, restez au sec." },
+        { "q": "Peut-on y aller sans voiture ?", "a": "Prenez le bus 616B de Coral Bay à Agios Georgios, puis marchez environ 1,5 km vers le nord le long de la route." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "White River strand, Peyia: vad part az Akamas szélén",
+      "desc": "Vad kavicsos strand Peyia partján, ahol semmi sincs beépítve: fürdés és sznorkelezés, az útépítés, parkolás, busz és a környék látnivalói.",
+      "lead": "A White River strand, görögül Aspros Potamos, kavicsokból és sziklákból álló vad part Peyia partvidékén, Agios Georgiostól kicsit északra, az Akamas-félsziget déli szélén. Nincsenek napágyak, bárok vagy vízimentők, csak tiszta víz, nyugodt napokon sznorkelezésre való sziklák és naplementék a nyílt tenger fölött.",
+      "facts": [
+        { "k": "Strand", "v": "Kavics, kövek és sziklák; semmi sincs beépítve" },
+        { "k": "Belépő", "v": "Ingyenes" },
+        { "k": "Szolgáltatások", "v": "Nincsenek: se napágy, se mosdó, se árnyék, se vízimentő" },
+        { "k": "Paphosból", "v": "Kb. 20 km, Peyián és Agios Georgioson át" },
+        { "k": "Busz", "v": "616B Coral Bayből Agios Georgiosig, onnan kb. 1,5 km gyalog" },
+        { "k": "Ideális", "v": "Sznorkelezéshez és naplementéhez nyugodt napokon" }
+      ],
+      "body": [
+        {
+          "h": "A strand",
+          "p": [
+            "A partot kavicsok és szürke kövek borítják, a két végén sziklák vannak, ahonnan horgászni szoktak. Itt ömlik a tengerbe egy patak, az Aspros, vagyis „fehér folyó”, és a neve állítólag a világos iszapból ered, amelyet néha lehoz. Néhány éve még volt itt pár napágy és egy rögtönzött mosdó, de elvitték őket. Ma semmi sincs, és árnyék is alig."
+          ]
+        },
+        {
+          "h": "Fürdés",
+          "p": [
+            "A strand nyugatra, a nyílt tengerre néz. Nyugodt napokon a víz tiszta, és a sziklák mellett jól lehet sznorkelezni. Ha fúj a szél, a hullámok megtörnek a köveken, vízimentő pedig nincs, ezért ilyenkor ne menjen a vízbe. Vegyen fel vízicipőt, és vigyen ivóvizet, ennivalót és valamit árnyéknak: a közelben nincs büfé."
+          ]
+        },
+        {
+          "h": "Odajutás és parkolás",
+          "p": [
+            "Paphosból Peyián át hajtson Agios Georgiosig, majd tovább észak felé a Toxeftra és Lara felé vezető úton. A strand az út alatt fekszik, kb. 1,3 km-re a kikötő után, Paphostól összesen nagyjából 20 km-re.",
+            "Az állam 2022 óta építi át az Akamas útjait. 2023-ban a munkát környezetvédő szervezetek tiltakozása miatt leállították, 2025 augusztusában pedig jóváhagytak egy átdolgozott tervet. Ezzel együtt változott a strand megközelítése is: időnként lezárták a part melletti régi parkolót, és az emberek a fölötte húzódó gerincről ösvényen jártak le. Csak ott parkoljon, ahol szabad, és soha ne hajtson rá a strandra.",
+            "Autó nélkül a 616B busszal menjen Coral Bayből Agios Georgiosig, onnan sétáljon kb. 1,5 km-t észak felé az út mentén."
+          ]
+        },
+        {
+          "h": "A strand körül",
+          "ul": [
+            "Agios Georgios, 1,3 km-re délre: kis kikötő homokos stranddal, templom a sziklán és 6. századi bazilikák romjai.",
+            "Az Avakas-szurdok, amelynek útja kb. 1 km-rel északabbra ágazik le. 2025. december 6. óta zárva van, újranyitási időpont nélkül.",
+            "Toxeftra és Lara, északabbra ugyanezen az úton: strandok, ahol teknősök raknak tojást, szigorú szabályokkal június 1. és szeptember 30. között."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Van napágy vagy vízimentő a White River strandon?", "a": "Nincs. A strandon semmi sincs beépítve: nincs napágy, mosdó, árnyék és vízimentő sem." },
+        { "q": "Jó hely a strand sznorkelezésre?", "a": "Igen, nyugodt napokon, amikor a víz a sziklák körül tiszta. Ha a hullámok megtörnek a köveken, maradjon a parton." },
+        { "q": "El lehet jutni oda autó nélkül?", "a": "A 616B busszal menjen Coral Bayből Agios Georgiosig, onnan sétáljon kb. 1,5 km-t észak felé az út mentén." }
+      ]
+    }
+  }
+}

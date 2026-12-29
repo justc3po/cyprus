@@ -1,0 +1,552 @@
+{
+  "id": "caledonia-waterfall",
+  "tone": "green",
+  "more": [
+    { "kind": "hike", "path": "kalidonia-caledonia-waterfall" },
+    { "kind": "hike", "path": "millomeris-waterfall" },
+    { "kind": "food", "path": "troodos/psilo-dendro" },
+    { "kind": "place", "path": "platres" }
+  ],
+  "sources": [
+    { "kind": "official", "name": "Department of Forests and Deputy Ministry of Tourism: Cyprus Nature Trails brochure, p. 33–34", "url": "https://www.visitcyprus.com/files/hiking_WEB_ONLY.pdf", "date": "2023" },
+    { "kind": "official", "name": "Visit Cyprus: Kalidonia nature trail", "url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/kalidonia-linear-lemesos-limassol-district-troodos-forest-nature-trail/" },
+    { "kind": "official", "name": "Visit Cyprus: Platres village", "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/platres-village-2/" },
+    { "kind": "guide", "name": "Wikipedia: Caledonia Waterfalls", "url": "https://en.wikipedia.org/wiki/Caledonia_Waterfalls" },
+    { "kind": "guide", "name": "My Troodos: waterfalls and dams", "url": "https://mytroodos.com/waterfalls-dams/" },
+    { "kind": "news", "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides", "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides", "date": "2026-12-15" },
+    { "kind": "news", "name": "Cyprus Mail: nature trails reopen", "url": "https://cyprus-mail.com/2025/03/10/nature-trails-reopen", "date": "2025-03-10" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Caledonia Waterfall near Platres: how to get there",
+      "desc": "The Caledonia (Kalidonia) waterfall above Platres: how high it is, the Cold River, the shortest way in, the winter trail closure and what to wear.",
+      "lead": "The Caledonia waterfall, Kalidonia in Greek, is on the Kryos Potamos, the Cold River, about 2 km north of Pano Platres. The river is one of the few in Cyprus that run all year, and its banks are thick with forest. You reach the falls only on foot, by the Kalidonia nature trail.",
+      "facts": [
+        { "k": "Height", "v": "13 m by the 2023 trail brochure; about 12 m in other sources" },
+        { "k": "River", "v": "Kryos Potamos, the Cold River" },
+        { "k": "Entry", "v": "Free" },
+        { "k": "Shortest way", "v": "About 1 km up the stream from Psilo Dentro, above Pano Platres" },
+        { "k": "Trail", "v": "Kalidonia, 3 km one way; closed since 17 December 2026" },
+        { "k": "Best months", "v": "March to November" }
+      ],
+      "body": [
+        {
+          "h": "The falls",
+          "p": [
+            "The water drops 13 m over hard gabbro rock, according to the 2023 nature trails brochure of the Department of Forests and the Deputy Ministry of Tourism. Wikipedia and several guides give about 12 m. Plane trees and alders shade the stream. A dirt road, closed to traffic, reaches the falls; it is the only way off the trail between its two ends."
+          ]
+        },
+        {
+          "h": "The name",
+          "p": [
+            "Caledonia is the Latin name for Scotland, and the falls got it in 1878. Sources differ on who gave it: Wikipedia says a Scottish expedition, Visit Cyprus says visitors from England or Scotland. In Greek the falls and the trail are both called Kalidonia."
+          ]
+        },
+        {
+          "h": "How to get there",
+          "p": [
+            "The shortest way starts at the bottom. Park near Psilo Dentro, the trout farm and restaurant above Pano Platres, walk 300 m up the road to the trail kiosk, then follow the stream up for about 1 km. The whole Kalidonia trail is 3 km downhill from near Troodos Square, from 1,571 m to 1,238 m, and the falls are about two thirds of the way down. Our page on the Kalidonia trail has the full route."
+          ]
+        },
+        {
+          "h": "Before you go",
+          "ul": [
+            "The Department of Forests closed the Kalidonia trail on 17 December 2026, with 14 other Troodos trails, because of erosion, landslides, snow and frost, until further notice. It usually reopens them in spring.",
+            "The brochure gives March to November as the season for the trail.",
+            "Wear hiking shoes: the path crosses the stream on stones that are slippery when wet, and in a hard winter the falls can partly freeze.",
+            "There is no drinking water on the trail, so bring your own."
+          ]
+        },
+        {
+          "h": "Another waterfall at Platres",
+          "p": [
+            "Millomeris, on the other side of Pano Platres, falls 20 m; the brochure calls it the tallest waterfall in Troodos. Its short trail was not on the December 2026 closure list."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "How high is the Caledonia waterfall?", "a": "13 m, according to the 2023 nature trails brochure of the Department of Forests. Wikipedia and several guides say about 12 m." },
+        { "q": "What is the shortest way to the waterfall?", "a": "Park near Psilo Dentro above Pano Platres, walk 300 m up the road to the trail kiosk, then about 1 km up the stream." },
+        { "q": "Can I visit in winter?", "a": "The Kalidonia trail has been closed since 17 December 2026 with other Troodos trails, until further notice. The Department of Forests usually reopens them in spring." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Καταρράκτης Καληδονίας στις Πλάτρες: πώς θα πάτε",
+      "desc": "Ο καταρράκτης της Καληδονίας πάνω από τις Πλάτρες: πόσο ψηλός είναι, ο Κρύος Ποταμός, η πιο σύντομη πρόσβαση, το χειμερινό κλείσιμο και τι να φορέσετε.",
+      "lead": "Ο καταρράκτης της Καληδονίας βρίσκεται στον Κρύο Ποταμό, περίπου 2 χλμ. βόρεια από τις Πάνω Πλάτρες. Ο ποταμός είναι από τους λίγους στην Κύπρο που τρέχουν όλο τον χρόνο, και οι όχθες του είναι γεμάτες δάσος. Στον καταρράκτη φτάνετε μόνο με τα πόδια, από το μονοπάτι μελέτης της φύσης Καληδονία.",
+      "facts": [
+        { "k": "Ύψος", "v": "13 μ. κατά το φυλλάδιο μονοπατιών του 2023· περίπου 12 μ. σε άλλες πηγές" },
+        { "k": "Ποταμός", "v": "Κρύος Ποταμός" },
+        { "k": "Είσοδος", "v": "Δωρεάν" },
+        { "k": "Πιο σύντομη πρόσβαση", "v": "Περίπου 1 χλμ. ανεβαίνοντας το ρέμα από το Ψηλό Δεντρό, πάνω από τις Πάνω Πλάτρες" },
+        { "k": "Μονοπάτι", "v": "Καληδονία, 3 χλμ. μονής διαδρομής· κλειστό από τις 17 Δεκεμβρίου 2026" },
+        { "k": "Καλύτεροι μήνες", "v": "Μάρτιος έως Νοέμβριος" }
+      ],
+      "body": [
+        {
+          "h": "Ο καταρράκτης",
+          "p": [
+            "Το νερό πέφτει από ύψος 13 μ. πάνω σε σκληρό γάββρο, σύμφωνα με το φυλλάδιο μονοπατιών του 2023 του Τμήματος Δασών και του Υφυπουργείου Τουρισμού. Η Wikipedia και αρκετοί οδηγοί δίνουν περίπου 12 μ. Πλατάνια και σκλήθρα σκιάζουν το ρέμα. Ως τον καταρράκτη φτάνει ένας χωματόδρομος, κλειστός για τα οχήματα· είναι ο μόνος τρόπος να βγείτε από το μονοπάτι ανάμεσα στα δύο του άκρα."
+          ]
+        },
+        {
+          "h": "Το όνομα",
+          "p": [
+            "Καληδονία είναι το λατινικό όνομα της Σκωτίας, και ο καταρράκτης το πήρε το 1878. Οι πηγές διαφωνούν για το ποιος του το έδωσε: η Wikipedia λέει μια σκωτσέζικη αποστολή, το Visit Cyprus επισκέπτες από την Αγγλία ή τη Σκωτία. Στα ελληνικά τόσο ο καταρράκτης όσο και το μονοπάτι λέγονται Καληδονία."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Η πιο σύντομη διαδρομή ξεκινά από κάτω. Αφήστε το αυτοκίνητο κοντά στο Ψηλό Δεντρό, το πεστροφοτροφείο και εστιατόριο πάνω από τις Πάνω Πλάτρες, ανεβείτε 300 μ. τον δρόμο ως το περίπτερο του μονοπατιού και μετά ακολουθήστε το ρέμα προς τα πάνω για περίπου 1 χλμ. Ολόκληρο το μονοπάτι Καληδονία είναι 3 χλμ. κατηφόρα από την περιοχή της πλατείας Τροόδους, από τα 1.571 στα 1.238 μ., και ο καταρράκτης βρίσκεται περίπου στα δύο τρίτα της διαδρομής. Η σελίδα μας για το μονοπάτι Καληδονία έχει όλη τη διαδρομή."
+          ]
+        },
+        {
+          "h": "Πριν ξεκινήσετε",
+          "ul": [
+            "Το Τμήμα Δασών έκλεισε το μονοπάτι Καληδονία στις 17 Δεκεμβρίου 2026, μαζί με 14 άλλα μονοπάτια του Τροόδους, λόγω διάβρωσης, κατολισθήσεων, χιονιού και παγετού, μέχρι νεωτέρας. Συνήθως τα ξανανοίγει την άνοιξη.",
+            "Το φυλλάδιο δίνει ως εποχή για το μονοπάτι τους μήνες Μάρτιο έως Νοέμβριο.",
+            "Φορέστε ορειβατικά παπούτσια: το μονοπάτι περνά το ρέμα πάνω σε πέτρες που γλιστρούν όταν είναι βρεγμένες, και σε βαρύ χειμώνα ο καταρράκτης μπορεί να παγώσει εν μέρει.",
+            "Στο μονοπάτι δεν υπάρχει πόσιμο νερό, γι' αυτό πάρτε το δικό σας."
+          ]
+        },
+        {
+          "h": "Άλλος ένας καταρράκτης στις Πλάτρες",
+          "p": [
+            "Ο Μιλλομέρης, στην άλλη πλευρά των Πάνω Πλατρών, πέφτει από 20 μ.· το φυλλάδιο τον αναφέρει ως τον ψηλότερο καταρράκτη του Τροόδους. Το σύντομο μονοπάτι του δεν ήταν στη λίστα με τα μονοπάτια που έκλεισαν τον Δεκέμβριο του 2026."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Πόσο ψηλός είναι ο καταρράκτης της Καληδονίας;", "a": "13 μ., σύμφωνα με το φυλλάδιο μονοπατιών του 2023 του Τμήματος Δασών. Η Wikipedia και αρκετοί οδηγοί λένε περίπου 12 μ." },
+        { "q": "Ποια είναι η πιο σύντομη διαδρομή ως τον καταρράκτη;", "a": "Αφήστε το αυτοκίνητο κοντά στο Ψηλό Δεντρό πάνω από τις Πάνω Πλάτρες, ανεβείτε 300 μ. τον δρόμο ως το περίπτερο του μονοπατιού και μετά περίπου 1 χλμ. κατά μήκος του ρέματος." },
+        { "q": "Μπορώ να πάω τον χειμώνα;", "a": "Το μονοπάτι Καληδονία είναι κλειστό από τις 17 Δεκεμβρίου 2026, μαζί με άλλα μονοπάτια του Τροόδους, μέχρι νεωτέρας. Το Τμήμα Δασών συνήθως τα ξανανοίγει την άνοιξη." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Водопад Каледония у Платреса: как добраться",
+      "desc": "Водопад Каледония над Платресом: какой он высоты, река Криос Потамос, самый короткий путь, зимнее закрытие тропы и в чём идти.",
+      "lead": "Водопад Каледония, по-гречески Калидония, стоит на реке Криос Потамос, «Холодной реке», примерно в 2 км к северу от Пано-Платреса. Это одна из немногих рек Кипра, которые текут круглый год, и берега её покрыты густым лесом. Добраться до водопада можно только пешком, по экологической тропе «Каледония».",
+      "facts": [
+        { "k": "Высота", "v": "13 м по буклету о тропах 2023 года; около 12 м в других источниках" },
+        { "k": "Река", "v": "Криос Потамос, «Холодная река»" },
+        { "k": "Вход", "v": "Бесплатно" },
+        { "k": "Самый короткий путь", "v": "Около 1 км вверх по ручью от Псило Дендро над Пано-Платресом" },
+        { "k": "Тропа", "v": "«Каледония», 3 км в одну сторону; закрыта с 17 декабря 2026 года" },
+        { "k": "Лучшие месяцы", "v": "С марта по ноябрь" }
+      ],
+      "body": [
+        {
+          "h": "Водопад",
+          "p": [
+            "Вода падает с высоты 13 м по твёрдому габбро — так сказано в буклете о тропах 2023 года, который выпустили Лесной департамент и Заместитель министра туризма. Википедия и несколько путеводителей дают около 12 м. Ручей затеняют платаны и ольха. К водопаду подходит грунтовая дорога, закрытая для машин; это единственный способ сойти с тропы между двумя её концами."
+          ]
+        },
+        {
+          "h": "Название",
+          "p": [
+            "Каледония — латинское название Шотландии, и водопад получил его в 1878 году. Источники расходятся в том, кто его так назвал: Википедия говорит о шотландской экспедиции, Visit Cyprus — о путешественниках из Англии или Шотландии. По-гречески и водопад, и тропа называются Калидония."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Самый короткий путь начинается снизу. Оставьте машину у Псило Дендро — форелевой фермы и ресторана над Пано-Платресом, — поднимитесь по дороге 300 м до стенда тропы и дальше идите вверх вдоль ручья около 1 км. Вся тропа «Каледония» — это 3 км вниз от района площади Троодос, с 1571 до 1238 м, и водопад примерно на двух третях пути. Весь маршрут — на нашей странице тропы «Каледония»."
+          ]
+        },
+        {
+          "h": "Перед поездкой",
+          "ul": [
+            "Лесной департамент закрыл тропу «Каледония» 17 декабря 2026 года вместе с 14 другими тропами Троодоса из-за эрозии, оползней, снега и заморозков, до особого распоряжения. Обычно их открывают снова весной.",
+            "Сезон для тропы, по буклету, — с марта по ноябрь.",
+            "Идите в треккинговой обуви: тропа переходит ручей по камням, скользким в сырость, а в суровую зиму водопад может частично замёрзнуть.",
+            "Питьевой воды на тропе нет, так что возьмите свою."
+          ]
+        },
+        {
+          "h": "Ещё один водопад у Платреса",
+          "p": [
+            "Милломерис, с другой стороны Пано-Платреса, падает с 20 м; буклет называет его самым высоким водопадом Троодоса. Его короткой тропы не было в списке закрытых в декабре 2026 года."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Какой высоты водопад Каледония?", "a": "13 м, по буклету о тропах 2023 года от Лесного департамента. Википедия и несколько путеводителей пишут, что около 12 м." },
+        { "q": "Какой самый короткий путь к водопаду?", "a": "Оставьте машину у Псило Дендро над Пано-Платресом, поднимитесь 300 м по дороге до стенда тропы и дальше около 1 км вверх по ручью." },
+        { "q": "Можно ли прийти зимой?", "a": "Тропа «Каледония» закрыта с 17 декабря 2026 года вместе с другими тропами Троодоса до особого распоряжения. Обычно Лесной департамент открывает их снова весной." }
+      ]
+    },
+    "he": {
+      "seoTitle": "מפל קלדוניה ליד פלטרס: איך מגיעים",
+      "desc": "מפל קלדוניה מעל פלטרס: מה גובהו, הנהר הקר, הדרך הקצרה ביותר, סגירת השביל בחורף ומה ללבוש.",
+      "lead": "מפל קלדוניה, ביוונית קלידוניה, נמצא על הקריוס פוטמוס, „הנהר הקר”, כ־2 ק״מ צפונית לפאנו פלטרס. זה אחד הנהרות הבודדים בקפריסין שזורמים כל השנה, וגדותיו מכוסות יער עבות. אל המפל מגיעים רק ברגל, בשביל הטבע קלדוניה.",
+      "facts": [
+        { "k": "גובה", "v": "13 מטר לפי חוברת השבילים של 2023; כ־12 מטר במקורות אחרים" },
+        { "k": "נהר", "v": "קריוס פוטמוס, „הנהר הקר”" },
+        { "k": "כניסה", "v": "בחינם" },
+        { "k": "הדרך הקצרה", "v": "כ־1 ק״מ במעלה הנחל מפסילו דנדרו, מעל פאנו פלטרס" },
+        { "k": "שביל", "v": "קלדוניה, 3 ק״מ לכיוון אחד; סגור מאז 17 בדצמבר 2026" },
+        { "k": "החודשים הטובים", "v": "מרץ עד נובמבר" }
+      ],
+      "body": [
+        {
+          "h": "המפל",
+          "p": [
+            "המים נופלים מגובה 13 מטר על סלע גברו קשה, לפי חוברת שבילי הטבע של 2023 של מחלקת היערות וסגנות משרד התיירות. ויקיפדיה וכמה מדריכים נותנים כ־12 מטר. עצי דולב ואלמון מצלים על הנחל. דרך עפר, סגורה לרכב, מגיעה עד המפל; זו הדרך היחידה לצאת מהשביל בין שני קצותיו."
+          ]
+        },
+        {
+          "h": "השם",
+          "p": [
+            "קלדוניה הוא השם הלטיני של סקוטלנד, והמפל קיבל אותו ב־1878. המקורות חלוקים בשאלה מי נתן אותו: לפי ויקיפדיה משלחת סקוטית, לפי Visit Cyprus מבקרים מאנגליה או מסקוטלנד. ביוונית גם המפל וגם השביל נקראים קלידוניה."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "הדרך הקצרה ביותר מתחילה מלמטה. חונים ליד פסילו דנדרו, חוות הפורלים והמסעדה שמעל פאנו פלטרס, עולים 300 מטר בכביש עד שלט השביל, ומשם הולכים כ־1 ק״מ במעלה הנחל. שביל קלדוניה כולו הוא 3 ק״מ בירידה מאזור כיכר טרודוס, מ־1,571 ל־1,238 מטר, והמפל נמצא בערך בשני שלישים של הדרך. בעמוד שלנו על שביל קלדוניה יש את המסלול המלא."
+          ]
+        },
+        {
+          "h": "לפני שיוצאים",
+          "ul": [
+            "מחלקת היערות סגרה את שביל קלדוניה ב־17 בדצמבר 2026, יחד עם 14 שבילים אחרים בטרודוס, בגלל סחף, מפולות, שלג וכפור, עד להודעה חדשה. בדרך כלל היא פותחת אותם מחדש באביב.",
+            "לפי החוברת, העונה לשביל היא ממרץ עד נובמבר.",
+            "כדאי לנעול נעלי הליכה: השביל חוצה את הנחל על אבנים שחלקלקות כשהן רטובות, ובחורף קשה המפל עלול לקפוא בחלקו.",
+            "אין מי שתייה בשביל, אז הביאו משלכם."
+          ]
+        },
+        {
+          "h": "עוד מפל בפלטרס",
+          "p": [
+            "מילומריס, בצד השני של פאנו פלטרס, נופל מגובה 20 מטר; החוברת מכנה אותו המפל הגבוה ביותר בטרודוס. השביל הקצר אליו לא היה ברשימת השבילים שנסגרו בדצמבר 2026."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "מה הגובה של מפל קלדוניה?", "a": "13 מטר, לפי חוברת שבילי הטבע של 2023 של מחלקת היערות. ויקיפדיה וכמה מדריכים אומרים כ־12 מטר." },
+        { "q": "מה הדרך הקצרה ביותר למפל?", "a": "חונים ליד פסילו דנדרו מעל פאנו פלטרס, עולים 300 מטר בכביש עד שלט השביל, ומשם כ־1 ק״מ במעלה הנחל." },
+        { "q": "אפשר לבקר בחורף?", "a": "שביל קלדוניה סגור מאז 17 בדצמבר 2026, יחד עם שבילים אחרים בטרודוס, עד להודעה חדשה. בדרך כלל מחלקת היערות פותחת אותם מחדש באביב." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Wodospad Caledonia koło Platres: jak dojść",
+      "desc": "Wodospad Caledonia (Kalidonia) nad Platres: jaki jest wysoki, Zimna Rzeka, najkrótsze dojście, zimowe zamknięcie szlaku i co ubrać.",
+      "lead": "Wodospad Caledonia, po grecku Kalidonia, leży na rzece Kryos Potamos, czyli Zimnej Rzece, około 2 km na północ od Pano Platres. To jedna z niewielu rzek na Cyprze, które płyną przez cały rok, a jej brzegi porasta gęsty las. Do wodospadu dojdziesz tylko pieszo, szlakiem przyrodniczym Kalidonia.",
+      "facts": [
+        { "k": "Wysokość", "v": "13 m według broszury o szlakach z 2023 roku; około 12 m w innych źródłach" },
+        { "k": "Rzeka", "v": "Kryos Potamos, Zimna Rzeka" },
+        { "k": "Wstęp", "v": "Bezpłatny" },
+        { "k": "Najkrótsze dojście", "v": "Około 1 km w górę potoku od Psilo Dentro nad Pano Platres" },
+        { "k": "Szlak", "v": "Kalidonia, 3 km w jedną stronę; zamknięty od 17 grudnia 2026 roku" },
+        { "k": "Najlepsze miesiące", "v": "Od marca do listopada" }
+      ],
+      "body": [
+        {
+          "h": "Wodospad",
+          "p": [
+            "Woda spada z wysokości 13 m po twardym gabrze, jak podaje broszura o szlakach przyrodniczych z 2023 roku, wydana przez Departament Leśnictwa i Wiceministerstwo Turystyki. Wikipedia i kilka przewodników podają około 12 m. Potok ocieniają platany i olsze. Do wodospadu dochodzi gruntowa droga zamknięta dla ruchu; to jedyne miejsce, gdzie można zejść ze szlaku między jego dwoma końcami."
+          ]
+        },
+        {
+          "h": "Nazwa",
+          "p": [
+            "Kaledonia to łacińska nazwa Szkocji, a wodospad dostał ją w 1878 roku. Źródła różnią się co do tego, kto ją nadał: według Wikipedii szkocka wyprawa, według Visit Cyprus goście z Anglii lub Szkocji. Po grecku i wodospad, i szlak nazywają się Kalidonia."
+          ]
+        },
+        {
+          "h": "Dojazd i dojście",
+          "p": [
+            "Najkrótsza droga zaczyna się na dole. Zaparkuj przy Psilo Dentro, hodowli pstrągów z restauracją nad Pano Platres, podejdź 300 m drogą do tablicy szlaku, a potem idź w górę potoku przez około 1 km. Cały szlak Kalidonia to 3 km w dół od okolic placu Troodos, z 1571 m do 1238 m, a wodospad jest mniej więcej na dwóch trzecich trasy. Pełną trasę znajdziesz na naszej stronie szlaku Kalidonia."
+          ]
+        },
+        {
+          "h": "Zanim pójdziesz",
+          "ul": [
+            "Departament Leśnictwa zamknął szlak Kalidonia 17 grudnia 2026 roku, razem z 14 innymi szlakami Troodos, z powodu erozji, osuwisk, śniegu i mrozu, do odwołania. Zwykle otwiera je ponownie wiosną.",
+            "Broszura podaje jako sezon na ten szlak miesiące od marca do listopada.",
+            "Załóż buty trekkingowe: ścieżka przechodzi przez potok po kamieniach, które są śliskie, gdy są mokre, a w ostrą zimę wodospad może częściowo zamarznąć.",
+            "Na szlaku nie ma wody pitnej, więc weź własną."
+          ]
+        },
+        {
+          "h": "Drugi wodospad przy Platres",
+          "p": [
+            "Millomeris, po drugiej stronie Pano Platres, spada z 20 m; broszura nazywa go najwyższym wodospadem Troodos. Jego krótkiego szlaku nie było na liście zamkniętych w grudniu 2026 roku."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Jak wysoki jest wodospad Caledonia?", "a": "13 m według broszury o szlakach przyrodniczych z 2023 roku od Departamentu Leśnictwa. Wikipedia i kilka przewodników podają około 12 m." },
+        { "q": "Jaka jest najkrótsza droga do wodospadu?", "a": "Zaparkuj przy Psilo Dentro nad Pano Platres, podejdź 300 m drogą do tablicy szlaku, a potem około 1 km w górę potoku." },
+        { "q": "Czy można tam pójść zimą?", "a": "Szlak Kalidonia jest zamknięty od 17 grudnia 2026 roku razem z innymi szlakami Troodos, do odwołania. Departament Leśnictwa zwykle otwiera je ponownie wiosną." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Caledonia-Wasserfall bei Platres: Anfahrt und Weg",
+      "desc": "Der Caledonia-Wasserfall (Kalidonia) oberhalb von Platres: wie hoch er ist, der Kalte Fluss, der kürzeste Weg, die Wintersperre und die passende Kleidung.",
+      "lead": "Der Caledonia-Wasserfall, auf Griechisch Kalidonia, liegt am Kryos Potamos, dem Kalten Fluss, etwa 2 km nördlich von Pano Platres. Der Fluss gehört zu den wenigen auf Zypern, die das ganze Jahr Wasser führen, und an seinen Ufern steht dichter Wald. Zum Wasserfall kommt man nur zu Fuß, über den Naturpfad Kalidonia.",
+      "facts": [
+        { "k": "Höhe", "v": "13 m laut der Wanderbroschüre von 2023; etwa 12 m in anderen Quellen" },
+        { "k": "Fluss", "v": "Kryos Potamos, der Kalte Fluss" },
+        { "k": "Eintritt", "v": "Frei" },
+        { "k": "Kürzester Weg", "v": "Etwa 1 km bachaufwärts ab Psilo Dentro oberhalb von Pano Platres" },
+        { "k": "Pfad", "v": "Kalidonia, 3 km einfach; seit 17. Dezember 2026 gesperrt" },
+        { "k": "Beste Monate", "v": "März bis November" }
+      ],
+      "body": [
+        {
+          "h": "Der Wasserfall",
+          "p": [
+            "Das Wasser fällt 13 m über harten Gabbro, so die Broschüre der Naturpfade von 2023, herausgegeben von der Forstbehörde und dem Vize-Ministerium für Tourismus. Wikipedia und mehrere Reiseführer nennen etwa 12 m. Platanen und Erlen beschatten den Bach. Eine für den Verkehr gesperrte Schotterstraße führt bis zum Wasserfall; sie ist zwischen den beiden Enden die einzige Möglichkeit, den Pfad zu verlassen."
+          ]
+        },
+        {
+          "h": "Der Name",
+          "p": [
+            "Caledonia ist der lateinische Name Schottlands, und der Wasserfall bekam ihn 1878. Wer ihn vergab, darüber sind sich die Quellen nicht einig: Wikipedia nennt eine schottische Expedition, Visit Cyprus Besucher aus England oder Schottland. Auf Griechisch heißen Wasserfall und Pfad beide Kalidonia."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Der kürzeste Weg beginnt unten. Das Auto bei Psilo Dentro abstellen, der Forellenzucht mit Restaurant oberhalb von Pano Platres, 300 m die Straße hinauf bis zur Infotafel des Pfads gehen und dann etwa 1 km dem Bach aufwärts folgen. Der ganze Kalidonia-Pfad führt 3 km bergab aus der Nähe des Troodos-Platzes, von 1.571 m auf 1.238 m, und der Wasserfall liegt nach etwa zwei Dritteln der Strecke. Die ganze Route steht auf unserer Seite zum Kalidonia-Pfad."
+          ]
+        },
+        {
+          "h": "Vor dem Besuch",
+          "ul": [
+            "Die Forstbehörde hat den Kalidonia-Pfad am 17. Dezember 2026 zusammen mit 14 anderen Troodos-Pfaden wegen Erosion, Erdrutschen, Schnee und Frost bis auf Weiteres gesperrt. Meist öffnet sie die Pfade im Frühjahr wieder.",
+            "Als Saison für den Pfad nennt die Broschüre März bis November.",
+            "Wanderschuhe tragen: Der Weg quert den Bach auf Steinen, die nass rutschig sind, und in einem harten Winter kann der Wasserfall teilweise gefrieren.",
+            "Unterwegs gibt es kein Trinkwasser, also eigenes mitnehmen."
+          ]
+        },
+        {
+          "h": "Noch ein Wasserfall bei Platres",
+          "p": [
+            "Der Millomeris auf der anderen Seite von Pano Platres fällt 20 m tief; die Broschüre nennt ihn den höchsten Wasserfall im Troodos. Sein kurzer Pfad stand nicht auf der Liste der im Dezember 2026 gesperrten Wege."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Wie hoch ist der Caledonia-Wasserfall?", "a": "13 m laut der Broschüre der Naturpfade von 2023 der Forstbehörde. Wikipedia und mehrere Reiseführer nennen etwa 12 m." },
+        { "q": "Was ist der kürzeste Weg zum Wasserfall?", "a": "Bei Psilo Dentro oberhalb von Pano Platres parken, 300 m die Straße hinauf bis zur Infotafel des Pfads und dann etwa 1 km bachaufwärts." },
+        { "q": "Kann man im Winter hin?", "a": "Der Kalidonia-Pfad ist seit dem 17. Dezember 2026 zusammen mit anderen Troodos-Pfaden bis auf Weiteres gesperrt. Die Forstbehörde öffnet sie meist im Frühjahr wieder." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Caledoniavattenfallet vid Platres: hitta hit",
+      "desc": "Caledoniavattenfallet (Kalidonia) ovanför Platres: hur högt det är, Kalla floden, den kortaste vägen, vinterstängningen av leden och vad du ska ha på dig.",
+      "lead": "Caledoniavattenfallet, Kalidonia på grekiska, ligger i Kryos Potamos, Kalla floden, ungefär 2 km norr om Pano Platres. Floden är en av de få på Cypern som har vatten året runt, och stränderna är täckta av tät skog. Till fallet kommer du bara till fots, på naturleden Kalidonia.",
+      "facts": [
+        { "k": "Höjd", "v": "13 m enligt ledbroschyren från 2023; omkring 12 m i andra källor" },
+        { "k": "Flod", "v": "Kryos Potamos, Kalla floden" },
+        { "k": "Inträde", "v": "Gratis" },
+        { "k": "Kortaste vägen", "v": "Ungefär 1 km uppför bäcken från Psilo Dentro ovanför Pano Platres" },
+        { "k": "Led", "v": "Kalidonia, 3 km enkel väg; stängd sedan 17 december 2026" },
+        { "k": "Bästa månader", "v": "Mars till november" }
+      ],
+      "body": [
+        {
+          "h": "Vattenfallet",
+          "p": [
+            "Vattnet faller 13 m över hård gabbro, enligt broschyren om naturleder från 2023, utgiven av Skogsdepartementet och biträdande turistministeriet. Wikipedia och flera guider anger omkring 12 m. Plataner och alar ger skugga över bäcken. En grusväg, stängd för trafik, går fram till fallet; det är det enda sättet att lämna leden mellan dess två ändar."
+          ]
+        },
+        {
+          "h": "Namnet",
+          "p": [
+            "Caledonia är det latinska namnet på Skottland, och fallet fick det 1878. Källorna är oense om vem som gav det: Wikipedia säger en skotsk expedition, Visit Cyprus besökare från England eller Skottland. På grekiska heter både fallet och leden Kalidonia."
+          ]
+        },
+        {
+          "h": "Hitta hit",
+          "p": [
+            "Den kortaste vägen börjar nerifrån. Parkera vid Psilo Dentro, forellodlingen och restaurangen ovanför Pano Platres, gå 300 m uppför vägen till ledens informationstavla och följ sedan bäcken uppåt i ungefär 1 km. Hela Kalidonialeden är 3 km nedför från trakten av Troodostorget, från 1 571 m till 1 238 m, och fallet ligger ungefär två tredjedelar av vägen ner. Hela rutten finns på vår sida om Kalidonialeden."
+          ]
+        },
+        {
+          "h": "Innan du går",
+          "ul": [
+            "Skogsdepartementet stängde Kalidonialeden den 17 december 2026, tillsammans med 14 andra leder i Troodos, på grund av erosion, jordskred, snö och frost, tills vidare. Oftast öppnar departementet dem igen på våren.",
+            "Broschyren anger mars till november som säsong för leden.",
+            "Ha vandringsskor: stigen korsar bäcken på stenar som är hala när de är våta, och en hård vinter kan fallet delvis frysa.",
+            "Det finns inget dricksvatten längs leden, så ta med eget."
+          ]
+        },
+        {
+          "h": "Ännu ett vattenfall vid Platres",
+          "p": [
+            "Millomeris, på andra sidan Pano Platres, faller 20 m; broschyren kallar det det högsta vattenfallet i Troodos. Dess korta led fanns inte med på listan över leder som stängdes i december 2026."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Hur högt är Caledoniavattenfallet?", "a": "13 m enligt Skogsdepartementets broschyr om naturleder från 2023. Wikipedia och flera guider säger omkring 12 m." },
+        { "q": "Vilken är den kortaste vägen till fallet?", "a": "Parkera vid Psilo Dentro ovanför Pano Platres, gå 300 m uppför vägen till ledens informationstavla och sedan ungefär 1 km uppför bäcken." },
+        { "q": "Kan jag åka dit på vintern?", "a": "Kalidonialeden är stängd sedan den 17 december 2026 tillsammans med andra leder i Troodos, tills vidare. Skogsdepartementet öppnar dem oftast igen på våren." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Cascada Caledonia, lângă Platres: cum ajungi",
+      "desc": "Cascada Caledonia (Kalidonia) de deasupra satului Platres: cât e de înaltă, Râul Rece, cel mai scurt drum, închiderea traseului iarna și cum să te echipezi.",
+      "lead": "Cascada Caledonia, Kalidonia în greacă, e pe Kryos Potamos, Râul Rece, la vreo 2 km nord de Pano Platres. E unul dintre puținele râuri din Cipru care curg tot anul, iar malurile lui sunt acoperite de pădure deasă. La cascadă ajungi doar pe jos, pe traseul de natură Kalidonia.",
+      "facts": [
+        { "k": "Înălțime", "v": "13 m după broșura traseelor din 2023; circa 12 m în alte surse" },
+        { "k": "Râu", "v": "Kryos Potamos, Râul Rece" },
+        { "k": "Intrare", "v": "Gratuită" },
+        { "k": "Cel mai scurt drum", "v": "Circa 1 km în susul pârâului de la Psilo Dentro, deasupra satului Pano Platres" },
+        { "k": "Traseu", "v": "Kalidonia, 3 km dus; închis din 17 decembrie 2026" },
+        { "k": "Cele mai bune luni", "v": "Martie – noiembrie" }
+      ],
+      "body": [
+        {
+          "h": "Cascada",
+          "p": [
+            "Apa cade de la 13 m peste gabbro dur, după broșura traseelor de natură din 2023, scoasă de Departamentul Silvic și de Ministerul Adjunct al Turismului. Wikipedia și mai multe ghiduri dau circa 12 m. Platani și arini umbresc pârâul. Până la cascadă ajunge un drum de pământ închis circulației; e singura cale de a ieși de pe traseu între cele două capete ale lui."
+          ]
+        },
+        {
+          "h": "Numele",
+          "p": [
+            "Caledonia e numele latin al Scoției, iar cascada l-a primit în 1878. Sursele nu se pun de acord cine i l-a dat: Wikipedia spune o expediție scoțiană, Visit Cyprus spune vizitatori din Anglia sau Scoția. În greacă, și cascada, și traseul se numesc Kalidonia."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Cel mai scurt drum pornește de jos. Lasă mașina lângă Psilo Dentro, păstrăvăria cu restaurant de deasupra satului Pano Platres, urcă 300 m pe drum până la panoul traseului, apoi mergi în susul pârâului circa 1 km. Tot traseul Kalidonia are 3 km la coborâre din zona pieței Troodos, de la 1.571 m la 1.238 m, iar cascada e cam la două treimi din drum. Ruta întreagă e pe pagina noastră despre traseul Kalidonia."
+          ]
+        },
+        {
+          "h": "Înainte să pleci",
+          "ul": [
+            "Departamentul Silvic a închis traseul Kalidonia pe 17 decembrie 2026, împreună cu alte 14 trasee din Troodos, din cauza eroziunii, a alunecărilor de teren, a zăpezii și a înghețului, până la noi dispoziții. De obicei le redeschide primăvara.",
+            "Broșura dă ca sezon pentru traseu lunile martie – noiembrie.",
+            "Poartă încălțări de drumeție: poteca trece pârâul pe pietre alunecoase când sunt ude, iar într-o iarnă grea cascada poate îngheța parțial.",
+            "Pe traseu nu e apă potabilă, așa că ia-ți de acasă."
+          ]
+        },
+        {
+          "h": "Încă o cascadă la Platres",
+          "p": [
+            "Millomeris, de cealaltă parte a satului Pano Platres, cade de la 20 m; broșura o numește cea mai înaltă cascadă din Troodos. Traseul ei scurt nu era pe lista celor închise în decembrie 2026."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Cât de înaltă e cascada Caledonia?", "a": "13 m, după broșura traseelor de natură din 2023 a Departamentului Silvic. Wikipedia și mai multe ghiduri spun circa 12 m." },
+        { "q": "Care e cel mai scurt drum spre cascadă?", "a": "Lasă mașina lângă Psilo Dentro, deasupra satului Pano Platres, urcă 300 m pe drum până la panoul traseului, apoi circa 1 km în susul pârâului." },
+        { "q": "Pot merge iarna?", "a": "Traseul Kalidonia e închis din 17 decembrie 2026, împreună cu alte trasee din Troodos, până la noi dispoziții. De obicei Departamentul Silvic le redeschide primăvara." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Cascade de Caledonia près de Platres : y aller",
+      "desc": "La cascade de Caledonia (Kalidonia) au-dessus de Platres : sa hauteur, la rivière froide, l'accès le plus court, la fermeture du sentier l'hiver et quoi porter.",
+      "lead": "La cascade de Caledonia, Kalidonia en grec, se trouve sur le Kryos Potamos, la « rivière froide », à environ 2 km au nord de Pano Platres. C'est l'une des rares rivières de Chypre qui coulent toute l'année, et ses rives sont couvertes d'une forêt dense. On n'atteint la cascade qu'à pied, par le sentier nature de Kalidonia.",
+      "facts": [
+        { "k": "Hauteur", "v": "13 m selon la brochure des sentiers de 2023 ; environ 12 m dans d'autres sources" },
+        { "k": "Rivière", "v": "Kryos Potamos, la « rivière froide »" },
+        { "k": "Entrée", "v": "Gratuite" },
+        { "k": "Accès le plus court", "v": "Environ 1 km en remontant le ruisseau depuis Psilo Dentro, au-dessus de Pano Platres" },
+        { "k": "Sentier", "v": "Kalidonia, 3 km aller ; fermé depuis le 17 décembre 2026" },
+        { "k": "Meilleurs mois", "v": "De mars à novembre" }
+      ],
+      "body": [
+        {
+          "h": "La cascade",
+          "p": [
+            "L'eau tombe de 13 m sur un gabbro dur, selon la brochure des sentiers nature de 2023 du Département des forêts et du vice-ministère du Tourisme. Wikipédia et plusieurs guides donnent environ 12 m. Des platanes et des aulnes ombragent le ruisseau. Une piste fermée à la circulation arrive jusqu'à la cascade ; c'est la seule façon de quitter le sentier entre ses deux extrémités."
+          ]
+        },
+        {
+          "h": "Le nom",
+          "p": [
+            "Calédonie est le nom latin de l'Écosse, et la cascade l'a reçu en 1878. Les sources ne s'accordent pas sur qui l'a donné : Wikipédia parle d'une expédition écossaise, Visit Cyprus de visiteurs venus d'Angleterre ou d'Écosse. En grec, la cascade et le sentier s'appellent tous deux Kalidonia."
+          ]
+        },
+        {
+          "h": "Y aller",
+          "p": [
+            "L'accès le plus court part du bas. Garez-vous près de Psilo Dentro, la pisciculture de truites et son restaurant au-dessus de Pano Platres, montez 300 m par la route jusqu'au panneau du sentier, puis remontez le ruisseau sur environ 1 km. Le sentier de Kalidonia entier fait 3 km en descente depuis les environs de la place de Troodos, de 1 571 m à 1 238 m, et la cascade se trouve aux deux tiers environ du parcours. Notre page sur le sentier de Kalidonia donne l'itinéraire complet."
+          ]
+        },
+        {
+          "h": "Avant de partir",
+          "ul": [
+            "Le Département des forêts a fermé le sentier de Kalidonia le 17 décembre 2026, avec 14 autres sentiers du Troodos, à cause de l'érosion, des glissements de terrain, de la neige et du gel, jusqu'à nouvel ordre. Il les rouvre en général au printemps.",
+            "La brochure donne mars à novembre comme saison du sentier.",
+            "Portez des chaussures de randonnée : le chemin traverse le ruisseau sur des pierres glissantes quand elles sont mouillées, et lors d'un hiver rigoureux la cascade peut geler en partie.",
+            "Il n'y a pas d'eau potable sur le sentier : apportez la vôtre."
+          ]
+        },
+        {
+          "h": "Une autre cascade à Platres",
+          "p": [
+            "Millomeris, de l'autre côté de Pano Platres, tombe de 20 m ; la brochure la présente comme la plus haute cascade du Troodos. Son court sentier ne figurait pas sur la liste des fermetures de décembre 2026."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Quelle est la hauteur de la cascade de Caledonia ?", "a": "13 m, selon la brochure des sentiers nature de 2023 du Département des forêts. Wikipédia et plusieurs guides indiquent environ 12 m." },
+        { "q": "Quel est l'accès le plus court à la cascade ?", "a": "Garez-vous près de Psilo Dentro, au-dessus de Pano Platres, montez 300 m par la route jusqu'au panneau du sentier, puis environ 1 km en remontant le ruisseau." },
+        { "q": "Peut-on y aller en hiver ?", "a": "Le sentier de Kalidonia est fermé depuis le 17 décembre 2026 avec d'autres sentiers du Troodos, jusqu'à nouvel ordre. Le Département des forêts les rouvre en général au printemps." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Caledonia-vízesés Platres mellett: odajutás",
+      "desc": "A Caledonia- (Kalidonia-) vízesés Platres fölött: milyen magas, a Hideg-folyó, a legrövidebb út, az ösvény téli lezárása és a megfelelő öltözet.",
+      "lead": "A Caledonia-vízesés, görögül Kalidonia, a Kryos Potamoson, azaz a Hideg-folyón van, nagyjából 2 km-re északra Pano Platres falutól. A folyó egyike azon kevés ciprusi folyónak, amelyekben egész évben van víz, és partjait sűrű erdő borítja. A vízeséshez csak gyalog lehet eljutni, a Kalidonia tanösvényen.",
+      "facts": [
+        { "k": "Magasság", "v": "13 m a 2023-as ösvényfüzet szerint; kb. 12 m más forrásokban" },
+        { "k": "Folyó", "v": "Kryos Potamos, a Hideg-folyó" },
+        { "k": "Belépő", "v": "Ingyenes" },
+        { "k": "Legrövidebb út", "v": "Kb. 1 km a patak mentén felfelé Psilo Dentrótól, Pano Platres fölött" },
+        { "k": "Ösvény", "v": "Kalidonia, 3 km egy irányba; 2026. december 17. óta lezárva" },
+        { "k": "Legjobb hónapok", "v": "Márciustól novemberig" }
+      ],
+      "body": [
+        {
+          "h": "A vízesés",
+          "p": [
+            "A víz 13 m magasról zuhan le kemény gabbrón, az Erdészeti Hivatal és a Turisztikai Miniszterhelyettesség 2023-as tanösvényfüzete szerint. A Wikipedia és több útikalauz kb. 12 m-t ír. A patakot platánok és égerek árnyékolják. A vízesésig egy forgalom elől elzárt földút vezet; ez az egyetlen mód arra, hogy a két végpont között elhagyja az ösvényt."
+          ]
+        },
+        {
+          "h": "A név",
+          "p": [
+            "Caledonia Skócia latin neve, és a vízesés 1878-ban kapta. A források nem egyeznek abban, ki adta: a Wikipedia szerint egy skót expedíció, a Visit Cyprus szerint angliai vagy skóciai látogatók. Görögül a vízesés és az ösvény neve is Kalidonia."
+          ]
+        },
+        {
+          "h": "Odajutás",
+          "p": [
+            "A legrövidebb út lentről indul. Parkoljon Psilo Dentro mellett, a Pano Platres fölötti pisztrángtelepnél és étteremnél, menjen fel 300 m-t az úton az ösvény táblájáig, majd kövesse felfelé a patakot kb. 1 km-en át. A teljes Kalidonia tanösvény 3 km lefelé a Troodos tér környékéről, 1571 m-ről 1238 m-re, és a vízesés nagyjából az út kétharmadánál van. A teljes útvonal a Kalidonia tanösvényről szóló oldalunkon található."
+          ]
+        },
+        {
+          "h": "Indulás előtt",
+          "ul": [
+            "Az Erdészeti Hivatal 2026. december 17-én további intézkedésig lezárta a Kalidonia tanösvényt 14 másik troodosi ösvénnyel együtt erózió, földcsuszamlások, hó és fagy miatt. Általában tavasszal nyitja meg őket újra.",
+            "A füzet márciustól novemberig adja meg az ösvény idényét.",
+            "Viseljen túracipőt: az ösvény köveken kel át a patakon, amelyek nedvesen csúszósak, kemény télen pedig a vízesés részben be is fagyhat.",
+            "Az ösvényen nincs ivóvíz, ezért vigyen magával."
+          ]
+        },
+        {
+          "h": "Még egy vízesés Platresnál",
+          "p": [
+            "A Millomeris, Pano Platres másik oldalán, 20 m magasról zuhan; a füzet a Troodos legmagasabb vízesésének nevezi. A rövid ösvénye nem szerepelt a 2026 decemberi lezárások listáján."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Milyen magas a Caledonia-vízesés?", "a": "13 m az Erdészeti Hivatal 2023-as tanösvényfüzete szerint. A Wikipedia és több útikalauz kb. 12 m-t ír." },
+        { "q": "Mi a legrövidebb út a vízeséshez?", "a": "Parkoljon Psilo Dentro mellett, Pano Platres fölött, menjen fel 300 m-t az úton az ösvény táblájáig, majd kb. 1 km-t a patak mentén felfelé." },
+        { "q": "Meg lehet nézni télen?", "a": "A Kalidonia tanösvény 2026. december 17. óta más troodosi ösvényekkel együtt további intézkedésig le van zárva. Az Erdészeti Hivatal általában tavasszal nyitja meg újra őket." }
+      ]
+    }
+  }
+}

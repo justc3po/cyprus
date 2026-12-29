@@ -1,0 +1,521 @@
+{
+  "id": "alona",
+  "tone": "terra",
+  "more": [
+    { "kind": "place", "path": "agros" },
+    { "kind": "place", "path": "madari-fire-lookout" }
+  ],
+  "sources": [
+    { "kind": "official", "name": "Visit Cyprus: Alona village", "url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/alona-village-2/" },
+    { "kind": "guide", "name": "Wikipedia: Alona, Cyprus", "url": "https://en.wikipedia.org/wiki/Alona,_Cyprus" },
+    { "kind": "guide", "name": "Cyprus Highlights: Alona", "url": "https://www.cyprushighlights.com/en/alona/" },
+    { "kind": "news", "name": "Cyprus Mail: zivania festival coming up in Alona village", "url": "https://cyprus-mail.com/2022/10/25/zivania-festival-coming-up-in-alona-village", "date": "2022-10-25" },
+    { "kind": "news", "name": "Cyprus Mail: cheers to zivania at Alona festival this Sunday", "url": "https://www.cyprus-mail.com/2023/11/04/cheers-to-zivania-at-alona-festival-this-sunday", "date": "2023-11-04" },
+    { "kind": "news", "name": "Cyprus Mail: Alona and Pelendri invite visitors to annual zivania festival", "url": "https://cyprus-mail.com/2026/10/21/alona-and-pelendri-invite-visitors-to-annual-zivania-festival", "date": "2026-10-21" },
+    { "kind": "guide", "name": "Wikipedia: Zivania", "url": "https://en.wikipedia.org/wiki/Zivania" },
+    { "kind": "guide", "name": "Wikipedia: Telemachos Kanthos", "url": "https://en.wikipedia.org/wiki/Telemachos_Kanthos" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Alona village, Pitsilia: zivania, churches and hazelnuts",
+      "desc": "Alona in Pitsilia, 1,200 m up: the autumn zivania festival, two old churches, a trail under hazelnut trees and the village of the painter Telemachos Kanthos.",
+      "lead": "Alona is a small old village on the north side of the Troodos mountains, at 1,200 m between the peaks of Madari and Papoutsa. Its valley is green with hazelnut and cherry trees. The village makes zivania, the Cypriot grape spirit, and holds a festival for it every autumn.",
+      "facts": [
+        { "k": "Height", "v": "1,200 m" },
+        { "k": "District", "v": "Nicosia, in Pitsilia" },
+        { "k": "From Nicosia", "v": "53 km, on the E902 and then the E903" },
+        { "k": "Zivania festival", "v": "One Sunday in late October or early November" },
+        { "k": "Feast of St George", "v": "3 November" },
+        { "k": "Entry", "v": "Free to walk around" }
+      ],
+      "body": [
+        {
+          "h": "Zivania",
+          "p": [
+            "Zivania is a clear, strong spirit distilled from the grape skins and pips left after wine-making, sometimes with dry local wine added. Autumn is its season, and Alona shows how it is made at a one-day festival on a Sunday. The date moves: in 2022 and 2023 it was in early November, in 2026 at the end of October, when it was held for the 15th time. Expect distilling, tastings, palouze, a sweet set from grape must, music and stalls with local food."
+          ]
+        },
+        {
+          "h": "Two churches",
+          "p": [
+            "The village church of Agios Georgios, the patron saint, was built in 1835 on the ruins of an older church; tradition says it was a monastery that burned down. Visit Cyprus dates its icon of the saint to the same year. The saint's feast, on 3 November, is celebrated in the village square. Panagia Kardakiotissa is a small church from the 15th century. A fire badly damaged it in 1987, and it has since been restored."
+          ]
+        },
+        {
+          "h": "Hazelnuts and cherries",
+          "p": [
+            "The Petros Vanezis nature trail starts at the village square and runs under hazelnut and cherry trees. In spring there are violets and ferns on the damp ground, in winter wild cyclamen. Fruit ripens here for half the year, from cherries in May to the last grapes in November."
+          ]
+        },
+        {
+          "h": "A painter's village",
+          "p": [
+            "The painter Telemachos Kanthos was born in Alona in 1910. He kept his family home here and built a house where he worked for much of his life. Visit Cyprus says the green landscape of the village has inspired many of the great names of modern Cypriot painting."
+          ]
+        },
+        {
+          "h": "Getting there",
+          "p": [
+            "From Nicosia take the E902 and then the E903; the village is 53 km away. Agros is the next village to the west, and the road up to the Madari fire lookout turns off between Chandria and Polystypos, a short drive away. At 1,200 m it can snow in winter, so check the roads after a cold spell."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "When is the zivania festival in Alona?", "a": "On one Sunday in autumn: in early November in 2022 and 2023, at the end of October in 2026. Look for the date in the autumn news." },
+        { "q": "What is zivania?", "a": "A clear, strong Cypriot spirit distilled from the grape skins and pips left after wine-making." },
+        { "q": "How do I get to Alona from Nicosia?", "a": "By car: 53 km on the E902 and then the E903." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Αλώνα, Πιτσιλιά: ζιβανία, εκκλησίες και φουντουκιές",
+      "desc": "Η Αλώνα της Πιτσιλιάς, στα 1.200 μ.: η φθινοπωρινή γιορτή της ζιβανίας, δύο παλιές εκκλησίες, ένα μονοπάτι με φουντουκιές και το χωριό του Τηλέμαχου Κάνθου.",
+      "lead": "Η Αλώνα είναι ένα μικρό, παλιό χωριό στη βόρεια πλευρά του Τροόδους, στα 1.200 μ., ανάμεσα στις κορυφές Μαδαρή και Παπούτσα. Η κοιλάδα της είναι πράσινη από φουντουκιές και κερασιές. Το χωριό φτιάχνει ζιβανία, το κυπριακό απόσταγμα σταφυλιού, και κάθε φθινόπωρο κάνει γιορτή για αυτήν.",
+      "facts": [
+        { "k": "Υψόμετρο", "v": "1.200 μ." },
+        { "k": "Επαρχία", "v": "Λευκωσίας, στην Πιτσιλιά" },
+        { "k": "Από τη Λευκωσία", "v": "53 χλμ., από τον E902 και μετά τον E903" },
+        { "k": "Γιορτή της ζιβανίας", "v": "Μία Κυριακή στα τέλη Οκτωβρίου ή στις αρχές Νοεμβρίου" },
+        { "k": "Γιορτή του Αγίου Γεωργίου", "v": "3 Νοεμβρίου" },
+        { "k": "Είσοδος", "v": "Η βόλτα στο χωριό είναι δωρεάν" }
+      ],
+      "body": [
+        {
+          "h": "Ζιβανία",
+          "p": [
+            "Η ζιβανία είναι ένα διάφανο, δυνατό απόσταγμα από τα στέμφυλα, τις φλούδες και τα κουκούτσια που μένουν μετά το κρασί, και μερικές φορές από ξηρό ντόπιο κρασί. Η εποχή της είναι το φθινόπωρο, και η Αλώνα δείχνει πώς φτιάχνεται σε μια μονοήμερη γιορτή, μια Κυριακή. Η ημερομηνία αλλάζει: το 2022 και το 2023 ήταν αρχές Νοεμβρίου, το 2026 τέλη Οκτωβρίου, όταν έγινε για 15η φορά. Θα δείτε απόσταξη και θα βρείτε δοκιμές, παλουζέ από μούστο, μουσική και πάγκους με ντόπια φαγητά."
+          ]
+        },
+        {
+          "h": "Δύο εκκλησίες",
+          "p": [
+            "Η εκκλησία του Αγίου Γεωργίου, του προστάτη του χωριού, χτίστηκε το 1835 πάνω στα ερείπια μιας παλαιότερης εκκλησίας· η παράδοση λέει ότι ήταν μοναστήρι που κάηκε. Το Υφυπουργείο Τουρισμού χρονολογεί την εικόνα του αγίου στην ίδια χρονιά. Η γιορτή του, στις 3 Νοεμβρίου, γίνεται στην πλατεία του χωριού. Η Παναγία Καρδακιώτισσα είναι μια μικρή εκκλησία του 15ου αιώνα. Μια πυρκαγιά την κατέστρεψε σε μεγάλο βαθμό το 1987, και από τότε έχει αναστηλωθεί."
+          ]
+        },
+        {
+          "h": "Φουντουκιές και κερασιές",
+          "p": [
+            "Το μονοπάτι της φύσης «Πέτρος Βανέζης» ξεκινά από την πλατεία του χωριού και περνά κάτω από φουντουκιές και κερασιές. Την άνοιξη βγαίνουν βιολέτες και φτέρες στο υγρό χώμα, τον χειμώνα άγρια κυκλάμινα. Τα φρούτα εδώ ωριμάζουν μισό χρόνο, από τα κεράσια τον Μάιο ως τα τελευταία σταφύλια τον Νοέμβριο."
+          ]
+        },
+        {
+          "h": "Το χωριό ενός ζωγράφου",
+          "p": [
+            "Ο ζωγράφος Τηλέμαχος Κάνθος γεννήθηκε στην Αλώνα το 1910. Κράτησε εδώ το πατρικό του και έχτισε ένα σπίτι όπου δούλευε για μεγάλο μέρος της ζωής του. Κατά το Υφυπουργείο Τουρισμού, το πράσινο τοπίο του χωριού έχει εμπνεύσει πολλά από τα μεγάλα ονόματα της σύγχρονης κυπριακής ζωγραφικής."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε",
+          "p": [
+            "Από τη Λευκωσία πάρτε τον E902 και μετά τον E903· το χωριό απέχει 53 χλμ. Ο Αγρός είναι το διπλανό χωριό στα δυτικά, και ο δρόμος για το Πυροφυλάκιο της Μαδαρής ξεκινά ανάμεσα στη Χανδριά και τον Πολύστυπο, λίγο πιο πέρα. Στα 1.200 μ. μπορεί να χιονίσει τον χειμώνα, γι' αυτό ελέγξτε τους δρόμους μετά από κρύο."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Πότε γίνεται η γιορτή της ζιβανίας στην Αλώνα;", "a": "Μια Κυριακή του φθινοπώρου: στις αρχές Νοεμβρίου το 2022 και το 2023, στα τέλη Οκτωβρίου το 2026. Ψάξτε την ημερομηνία στις ειδήσεις του φθινοπώρου." },
+        { "q": "Τι είναι η ζιβανία;", "a": "Ένα διάφανο, δυνατό κυπριακό απόσταγμα από τα στέμφυλα, τις φλούδες και τα κουκούτσια που μένουν μετά το κρασί." },
+        { "q": "Πώς πάω στην Αλώνα από τη Λευκωσία;", "a": "Με αυτοκίνητο: 53 χλμ. από τον E902 και μετά τον E903." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Алона, Пицилия: зивания, церкви и лещина",
+      "desc": "Алона в Пицилии, на высоте 1200 м: осенний праздник зивании, две старые церкви, тропа под лещиной и родная деревня художника Телемахоса Кантоса.",
+      "lead": "Алона — маленькая старая деревня на северной стороне гор Троодос, на высоте 1200 м между вершинами Мадари и Папуца. Её долина зелёная от лещины и черешни. Здесь делают зиванию, кипрскую виноградную водку, и каждую осень устраивают в её честь праздник.",
+      "facts": [
+        { "k": "Высота", "v": "1200 м" },
+        { "k": "Округ", "v": "Никосия, район Пицилия" },
+        { "k": "От Никосии", "v": "53 км, по E902, затем по E903" },
+        { "k": "Праздник зивании", "v": "Одно воскресенье в конце октября или начале ноября" },
+        { "k": "Праздник святого Георгия", "v": "3 ноября" },
+        { "k": "Вход", "v": "Гулять по деревне можно бесплатно" }
+      ],
+      "body": [
+        {
+          "h": "Зивания",
+          "p": [
+            "Зивания — прозрачный крепкий напиток, который перегоняют из виноградных шкурок и косточек, оставшихся после вина, иногда добавляя сухое местное вино. Её время — осень, и Алона показывает, как её делают, на однодневном празднике в воскресенье. Дата меняется: в 2022 и 2023 годах это было в начале ноября, в 2026 году — в конце октября, когда праздник прошёл в 15-й раз. Будут перегонка, дегустации, палузе — сладость из виноградного сусла, музыка и прилавки с местной едой."
+          ]
+        },
+        {
+          "h": "Две церкви",
+          "p": [
+            "Деревенскую церковь Агиос Георгиос, покровителя деревни, построили в 1835 году на руинах более старой церкви; по преданию, это был сгоревший монастырь. Visit Cyprus датирует икону святого тем же годом. Его праздник, 3 ноября, отмечают на деревенской площади. Панагия Кардакиотисса — маленькая церковь XV века. В 1987 году её сильно повредил пожар, с тех пор её восстановили."
+          ]
+        },
+        {
+          "h": "Лещина и черешня",
+          "p": [
+            "Природная тропа имени Петроса Ванезиса начинается на деревенской площади и идёт под лещиной и черешней. Весной на сырой земле фиалки и папоротники, зимой — дикие цикламены. Фрукты здесь созревают полгода, от черешни в мае до последнего винограда в ноябре."
+          ]
+        },
+        {
+          "h": "Деревня художника",
+          "p": [
+            "Художник Телемахос Кантос родился в Алоне в 1910 году. Он сохранил здесь родительский дом и построил дом, где работал бо́льшую часть жизни. По словам Visit Cyprus, зелёный пейзаж деревни вдохновлял многих больших мастеров современной кипрской живописи."
+          ]
+        },
+        {
+          "h": "Как добраться",
+          "p": [
+            "Из Никосии езжайте по E902, затем по E903; до деревни 53 км. Агрос — соседняя деревня к западу, а дорога к пожарной вышке Мадари отходит между Хандрией и Полистипосом, совсем недалеко. На высоте 1200 м зимой бывает снег, так что после похолодания проверьте дороги."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Когда в Алоне праздник зивании?", "a": "В одно из осенних воскресений: в начале ноября в 2022 и 2023 годах, в конце октября в 2026 году. Дату ищите в осенних новостях." },
+        { "q": "Что такое зивания?", "a": "Прозрачный крепкий кипрский напиток, который перегоняют из виноградных шкурок и косточек, оставшихся после вина." },
+        { "q": "Как добраться до Алоны из Никосии?", "a": "На машине: 53 км по E902, затем по E903." }
+      ]
+    },
+    "he": {
+      "seoTitle": "אלונה, פיציליה: זיבניה, כנסיות ואגוזי לוז",
+      "desc": "אלונה שבפיציליה, בגובה 1,200 מטר: פסטיבל הזיבניה בסתיו, שתי כנסיות ישנות, שביל מתחת לעצי אגוז לוז וכפר הולדתו של הצייר טלמאכוס קנתוס.",
+      "lead": "אלונה הוא כפר קטן וישן בצד הצפוני של הרי הטרודוס, בגובה 1,200 מטר, בין הפסגות מדרי ופפוצה. העמק שלו ירוק מעצי אגוז לוז ודובדבן. בכפר מייצרים זיבניה, המשקה החריף הקפריסאי מענבים, ובכל סתיו עורכים לכבודה פסטיבל.",
+      "facts": [
+        { "k": "גובה", "v": "1,200 מטר" },
+        { "k": "מחוז", "v": "ניקוסיה, באזור פיציליה" },
+        { "k": "מניקוסיה", "v": "53 ק״מ, בכביש E902 ואחר כך E903" },
+        { "k": "פסטיבל הזיבניה", "v": "יום ראשון אחד בסוף אוקטובר או בתחילת נובמבר" },
+        { "k": "חג אגיוס גאורגיוס", "v": "3 בנובמבר" },
+        { "k": "כניסה", "v": "הטיול בכפר בחינם" }
+      ],
+      "body": [
+        {
+          "h": "זיבניה",
+          "p": [
+            "זיבניה היא משקה שקוף וחזק שמזקקים מקליפות הענבים והגרעינים שנשארים אחרי הכנת היין, ולפעמים מוסיפים לו יין יבש מקומי. העונה שלה היא הסתיו, ואלונה מראה איך מכינים אותה בפסטיבל של יום אחד, ביום ראשון. התאריך משתנה: ב־2022 וב־2023 הוא היה בתחילת נובמבר, וב־2026 בסוף אוקטובר, כשנערך בפעם ה־15. יש זיקוק, טעימות, פאלוזה – ממתק מתירוש ענבים, מוזיקה ודוכנים של אוכל מקומי."
+          ]
+        },
+        {
+          "h": "שתי כנסיות",
+          "p": [
+            "כנסיית הכפר של אגיוס גאורגיוס, הקדוש הפטרון, נבנתה ב־1835 על חורבות כנסייה ישנה יותר; לפי המסורת היה שם מנזר שנשרף. לפי Visit Cyprus, גם האיקונה של הקדוש היא מאותה שנה. החג שלו, ב־3 בנובמבר, נחגג בכיכר הכפר. פנאגיה קרדקיוטיסה היא כנסייה קטנה מהמאה ה־15. שריפה פגעה בה קשות ב־1987, ומאז היא שוחזרה."
+          ]
+        },
+        {
+          "h": "אגוזי לוז ודובדבנים",
+          "p": [
+            "שביל הטבע על שם פטרוס ונזיס יוצא מכיכר הכפר ועובר מתחת לעצי אגוז לוז ודובדבן. באביב צומחים סיגליות ושרכים על האדמה הלחה, ובחורף רקפות בר. הפירות מבשילים כאן חצי שנה, מהדובדבנים במאי ועד הענבים האחרונים בנובמבר."
+          ]
+        },
+        {
+          "h": "הכפר של צייר",
+          "p": [
+            "הצייר טלמאכוס קנתוס נולד באלונה ב־1910. הוא שמר כאן על בית המשפחה ובנה בית שבו עבד חלק גדול מחייו. לפי Visit Cyprus, הנוף הירוק של הכפר נתן השראה לרבים מהשמות הגדולים בציור הקפריסאי המודרני."
+          ]
+        },
+        {
+          "h": "איך מגיעים",
+          "p": [
+            "מניקוסיה נוסעים בכביש E902 ואחר כך בכביש E903; הכפר במרחק 53 ק״מ. אגרוס הוא הכפר השכן ממערב, והדרך למגדל התצפית לשריפות במדרי מתפצלת בין חנדריה לפוליסטיפוס, לא רחוק משם. בגובה 1,200 מטר יכול לרדת שלג בחורף, אז אחרי גל קור בדקו את מצב הכבישים."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "מתי פסטיבל הזיבניה באלונה?", "a": "ביום ראשון אחד בסתיו: בתחילת נובמבר ב־2022 וב־2023, ובסוף אוקטובר ב־2026. חפשו את התאריך בחדשות של הסתיו." },
+        { "q": "מה זה זיבניה?", "a": "משקה קפריסאי שקוף וחזק שמזקקים מקליפות הענבים והגרעינים שנשארים אחרי הכנת היין." },
+        { "q": "איך מגיעים לאלונה מניקוסיה?", "a": "ברכב: 53 ק״מ בכביש E902 ואחר כך בכביש E903." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Alona, Pitsilia: zivania, kościoły i leszczyny",
+      "desc": "Alona w Pitsilii, 1200 m n.p.m.: jesienne święto zivanii, dwa stare kościoły, szlak pod leszczynami i rodzinna wieś malarza Telemachosa Kanthosa.",
+      "lead": "Alona to mała, stara wieś na północnym stoku gór Troodos, na wysokości 1200 m, między szczytami Madari i Papoutsa. Jej dolina zielenieje od leszczyn i czereśni. Wieś wyrabia zivanię, cypryjską wódkę z winogron, i co jesień urządza na jej cześć święto.",
+      "facts": [
+        { "k": "Wysokość", "v": "1200 m" },
+        { "k": "Dystrykt", "v": "Nikozja, region Pitsilia" },
+        { "k": "Z Nikozji", "v": "53 km, drogą E902, a potem E903" },
+        { "k": "Święto zivanii", "v": "Jedna niedziela pod koniec października albo na początku listopada" },
+        { "k": "Święto św. Jerzego", "v": "3 listopada" },
+        { "k": "Wstęp", "v": "Spacer po wsi jest bezpłatny" }
+      ],
+      "body": [
+        {
+          "h": "Zivania",
+          "p": [
+            "Zivania to przezroczysty, mocny trunek destylowany ze skórek i pestek winogron, które zostają po zrobieniu wina, czasem z dodatkiem wytrawnego miejscowego wina. Jej porą jest jesień, a Alona pokazuje, jak się ją robi, na jednodniowym święcie w niedzielę. Data się zmienia: w 2022 i 2023 roku był to początek listopada, w 2026 roku koniec października, kiedy święto odbyło się po raz 15. Będzie destylacja, degustacje, palouze, czyli słodycz z moszczu winogronowego, muzyka i stoiska z miejscowym jedzeniem."
+          ]
+        },
+        {
+          "h": "Dwa kościoły",
+          "p": [
+            "Wiejski kościół Agios Georgios, patrona wsi, zbudowano w 1835 roku na ruinach starszego kościoła; według tradycji był to klasztor, który spłonął. Visit Cyprus datuje ikonę świętego na ten sam rok. Jego święto, 3 listopada, obchodzi się na placu wsi. Panagia Kardakiotissa to mały kościół z XV wieku. W 1987 roku mocno ucierpiał w pożarze, a potem został odnowiony."
+          ]
+        },
+        {
+          "h": "Leszczyny i czereśnie",
+          "p": [
+            "Szlak przyrodniczy im. Petrosa Vanezisa zaczyna się na placu wsi i prowadzi pod leszczynami i czereśniami. Wiosną na wilgotnej ziemi rosną fiołki i paprocie, zimą dzikie cyklameny. Owoce dojrzewają tu przez pół roku, od czereśni w maju po ostatnie winogrona w listopadzie."
+          ]
+        },
+        {
+          "h": "Wieś malarza",
+          "p": [
+            "Malarz Telemachos Kanthos urodził się w Alonie w 1910 roku. Zachował tu rodzinny dom i zbudował dom, w którym pracował przez dużą część życia. Według Visit Cyprus zielony krajobraz wsi inspirował wielu wielkich twórców współczesnego malarstwa cypryjskiego."
+          ]
+        },
+        {
+          "h": "Dojazd",
+          "p": [
+            "Z Nikozji jedź drogą E902, a potem E903; do wsi jest 53 km. Agros to sąsiednia wieś na zachodzie, a droga do wieży obserwacyjnej Madari odbija między Chandrią a Polystyposem, niedaleko stąd. Na wysokości 1200 m zimą może padać śnieg, więc po ochłodzeniu sprawdź stan dróg."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Kiedy w Alonie jest święto zivanii?", "a": "W jedną z jesiennych niedziel: na początku listopada w 2022 i 2023 roku, pod koniec października w 2026 roku. Datę znajdziesz w jesiennych wiadomościach." },
+        { "q": "Co to jest zivania?", "a": "Przezroczysty, mocny cypryjski trunek destylowany ze skórek i pestek winogron, które zostają po zrobieniu wina." },
+        { "q": "Jak dojechać do Alony z Nikozji?", "a": "Samochodem: 53 km drogą E902, a potem E903." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Alona, Pitsilia: Zivania, Kirchen und Haselnüsse",
+      "desc": "Alona in Pitsilia auf 1.200 m: das Zivania-Fest im Herbst, zwei alte Kirchen, ein Weg unter Haselnussbäumen und das Dorf des Malers Telemachos Kanthos.",
+      "lead": "Alona ist ein kleines, altes Dorf an der Nordseite des Troodos-Gebirges, auf 1.200 m zwischen den Gipfeln Madari und Papoutsa. Sein Tal ist grün von Haselnuss- und Kirschbäumen. Das Dorf brennt Zivania, den zyprischen Traubenschnaps, und feiert ihn jeden Herbst mit einem Fest.",
+      "facts": [
+        { "k": "Höhe", "v": "1.200 m" },
+        { "k": "Bezirk", "v": "Nikosia, in Pitsilia" },
+        { "k": "Ab Nikosia", "v": "53 km, über die E902 und dann die E903" },
+        { "k": "Zivania-Fest", "v": "Ein Sonntag Ende Oktober oder Anfang November" },
+        { "k": "Fest des heiligen Georg", "v": "3. November" },
+        { "k": "Eintritt", "v": "Der Spaziergang durchs Dorf ist frei" }
+      ],
+      "body": [
+        {
+          "h": "Zivania",
+          "p": [
+            "Zivania ist ein klarer, starker Schnaps, gebrannt aus den Traubenschalen und Kernen, die nach dem Keltern übrig bleiben, manchmal mit trockenem Landwein. Seine Zeit ist der Herbst, und Alona zeigt bei einem eintägigen Fest an einem Sonntag, wie er entsteht. Der Termin wechselt: 2022 und 2023 war es Anfang November, 2026 Ende Oktober, als das Fest zum 15. Mal stattfand. Es gibt Brennen zum Zusehen, Kostproben, Palouze, eine Süßspeise aus Traubenmost, Musik und Stände mit Essen aus der Gegend."
+          ]
+        },
+        {
+          "h": "Zwei Kirchen",
+          "p": [
+            "Die Dorfkirche Agios Georgios, dem Schutzheiligen geweiht, wurde 1835 auf den Ruinen einer älteren Kirche gebaut; der Überlieferung nach war es ein Kloster, das abbrannte. Visit Cyprus datiert die Ikone des Heiligen auf dasselbe Jahr. Sein Fest am 3. November wird auf dem Dorfplatz gefeiert. Panagia Kardakiotissa ist eine kleine Kirche aus dem 15. Jahrhundert. Ein Brand hat sie 1987 schwer beschädigt, inzwischen ist sie restauriert."
+          ]
+        },
+        {
+          "h": "Haselnüsse und Kirschen",
+          "p": [
+            "Der Naturlehrpfad Petros Vanezis beginnt am Dorfplatz und führt unter Haselnuss- und Kirschbäumen hindurch. Im Frühling wachsen Veilchen und Farne auf dem feuchten Boden, im Winter wilde Alpenveilchen. Obst reift hier ein halbes Jahr lang, von den Kirschen im Mai bis zu den letzten Trauben im November."
+          ]
+        },
+        {
+          "h": "Ein Malerdorf",
+          "p": [
+            "Der Maler Telemachos Kanthos wurde 1910 in Alona geboren. Er behielt hier sein Elternhaus und baute ein Haus, in dem er einen großen Teil seines Lebens arbeitete. Laut Visit Cyprus hat die grüne Landschaft des Dorfes viele große Namen der modernen zyprischen Malerei inspiriert."
+          ]
+        },
+        {
+          "h": "Anfahrt",
+          "p": [
+            "Von Nikosia über die E902 und dann die E903; bis zum Dorf sind es 53 km. Agros ist das Nachbardorf im Westen, und die Straße zum Feuerwachturm Madari zweigt nicht weit von hier zwischen Chandria und Polystypos ab. Auf 1.200 m kann im Winter Schnee fallen, daher nach einem Kälteeinbruch den Straßenzustand prüfen."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Wann ist das Zivania-Fest in Alona?", "a": "An einem Sonntag im Herbst: 2022 und 2023 Anfang November, 2026 Ende Oktober. Den Termin in den Herbstnachrichten suchen." },
+        { "q": "Was ist Zivania?", "a": "Ein klarer, starker zyprischer Schnaps, gebrannt aus den Traubenschalen und Kernen, die nach dem Keltern übrig bleiben." },
+        { "q": "Wie komme ich von Nikosia nach Alona?", "a": "Mit dem Auto: 53 km über die E902 und dann die E903." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Alona, Pitsilia: zivania, kyrkor och hasselnötter",
+      "desc": "Alona i Pitsilia, 1 200 m upp: zivaniafestivalen på hösten, två gamla kyrkor, en led under hasselbuskar och målaren Telemachos Kanthos hemby.",
+      "lead": "Alona är en liten, gammal by på norra sidan av Troodosbergen, 1 200 m upp mellan topparna Madari och Papoutsa. Dalen är grön av hassel och körsbärsträd. Byn gör zivania, den cypriotiska druvspriten, och håller en festival för den varje höst.",
+      "facts": [
+        { "k": "Höjd", "v": "1 200 m" },
+        { "k": "Distrikt", "v": "Nicosia, i Pitsilia" },
+        { "k": "Från Nicosia", "v": "53 km, på E902 och sedan E903" },
+        { "k": "Zivaniafestival", "v": "En söndag i slutet av oktober eller början av november" },
+        { "k": "Sankt Georgs dag", "v": "3 november" },
+        { "k": "Inträde", "v": "Gratis att gå runt i byn" }
+      ],
+      "body": [
+        {
+          "h": "Zivania",
+          "p": [
+            "Zivania är en klar, stark sprit som destilleras av de druvskal och kärnor som blir kvar efter vinpressningen, ibland med torrt lokalt vin. Hösten är dess säsong, och Alona visar hur den görs på en endagsfestival en söndag. Datumet varierar: 2022 och 2023 var det i början av november, 2026 i slutet av oktober, då festivalen hölls för 15:e gången. Räkna med destillering, provsmakning, palouze, en söt gelé av druvmust, musik och stånd med lokal mat."
+          ]
+        },
+        {
+          "h": "Två kyrkor",
+          "p": [
+            "Byns kyrka Agios Georgios, helgad åt skyddshelgonet, byggdes 1835 på ruinerna av en äldre kyrka; enligt traditionen var det ett kloster som brann ner. Visit Cyprus daterar helgonets ikon till samma år. Hans dag, den 3 november, firas på bytorget. Panagia Kardakiotissa är en liten kyrka från 1400-talet. En brand skadade den svårt 1987, och den har sedan restaurerats."
+          ]
+        },
+        {
+          "h": "Hassel och körsbär",
+          "p": [
+            "Naturleden Petros Vanezis börjar vid bytorget och går under hassel och körsbärsträd. På våren växer violer och ormbunkar på den fuktiga marken, på vintern vilda cyklamen. Frukt mognar här ett halvår, från körsbären i maj till de sista druvorna i november."
+          ]
+        },
+        {
+          "h": "En målares by",
+          "p": [
+            "Målaren Telemachos Kanthos föddes i Alona 1910. Han behöll sitt föräldrahem här och byggde ett hus där han arbetade under stor del av sitt liv. Enligt Visit Cyprus har byns gröna landskap inspirerat många av de stora namnen i modernt cypriotiskt måleri."
+          ]
+        },
+        {
+          "h": "Hitta hit",
+          "p": [
+            "Från Nicosia tar du E902 och sedan E903; byn ligger 53 km bort. Agros är grannbyn i väster, och vägen upp till brandtornet på Madari tar av mellan Chandria och Polystypos, inte långt härifrån. På 1 200 m kan det snöa på vintern, så kontrollera vägarna efter en köldperiod."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "När är zivaniafestivalen i Alona?", "a": "En söndag på hösten: i början av november 2022 och 2023, i slutet av oktober 2026. Leta efter datumet i höstens nyheter." },
+        { "q": "Vad är zivania?", "a": "En klar, stark cypriotisk sprit som destilleras av de druvskal och kärnor som blir kvar efter vinpressningen." },
+        { "q": "Hur tar jag mig till Alona från Nicosia?", "a": "Med bil: 53 km på E902 och sedan E903." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Alona, Pitsilia: zivania, biserici și aluni",
+      "desc": "Alona, în Pitsilia, la 1.200 m: festivalul de toamnă al zivaniei, două biserici vechi, o potecă pe sub aluni și satul pictorului Telemachos Kanthos.",
+      "lead": "Alona e un sat mic și vechi pe versantul nordic al munților Troodos, la 1.200 m, între vârfurile Madari și Papoutsa. Valea lui e verde de aluni și cireși. Satul face zivania, rachiul cipriot din struguri, și îi dedică un festival în fiecare toamnă.",
+      "facts": [
+        { "k": "Altitudine", "v": "1.200 m" },
+        { "k": "District", "v": "Nicosia, în Pitsilia" },
+        { "k": "Din Nicosia", "v": "53 km, pe E902 și apoi pe E903" },
+        { "k": "Festivalul zivaniei", "v": "O duminică de la sfârșitul lui octombrie sau începutul lui noiembrie" },
+        { "k": "Sărbătoarea Sfântului Gheorghe", "v": "3 noiembrie" },
+        { "k": "Intrare", "v": "Plimbarea prin sat e gratuită" }
+      ],
+      "body": [
+        {
+          "h": "Zivania",
+          "p": [
+            "Zivania e o băutură limpede și tare, distilată din cojile și semințele de struguri rămase după facerea vinului, uneori cu vin sec local adăugat. Sezonul ei e toamna, iar Alona arată cum se face la un festival de o zi, într-o duminică. Data se schimbă: în 2022 și 2023 a fost la început de noiembrie, în 2026 la sfârșit de octombrie, când a avut loc a 15-a oară. Te așteaptă distilare, degustări, palouze, un desert din must de struguri, muzică și tarabe cu mâncare locală."
+          ]
+        },
+        {
+          "h": "Două biserici",
+          "p": [
+            "Biserica satului, Agios Georgios, închinată sfântului ocrotitor, a fost ridicată în 1835 pe ruinele unei biserici mai vechi; tradiția spune că acolo a fost o mănăstire care a ars. Visit Cyprus datează icoana sfântului în același an. Sărbătoarea lui, pe 3 noiembrie, se ține în piața satului. Panagia Kardakiotissa e o biserică mică din secolul al XV-lea. Un incendiu a afectat-o grav în 1987, iar de atunci a fost restaurată."
+          ]
+        },
+        {
+          "h": "Aluni și cireși",
+          "p": [
+            "Traseul de natură Petros Vanezis pornește din piața satului și trece pe sub aluni și cireși. Primăvara cresc violete și ferigi pe pământul umed, iarna ciclame sălbatice. Fructele se coc aici o jumătate de an, de la cireșele din mai până la ultimii struguri din noiembrie."
+          ]
+        },
+        {
+          "h": "Satul unui pictor",
+          "p": [
+            "Pictorul Telemachos Kanthos s-a născut în Alona în 1910. Și-a păstrat aici casa părintească și și-a construit o casă în care a lucrat o mare parte din viață. După Visit Cyprus, peisajul verde al satului a inspirat multe nume mari ale picturii cipriote moderne."
+          ]
+        },
+        {
+          "h": "Cum ajungi",
+          "p": [
+            "Din Nicosia ia E902 și apoi E903; satul e la 53 km. Agros e satul vecin dinspre vest, iar drumul spre foișorul de foc Madari se desparte între Chandria și Polystypos, nu departe de aici. La 1.200 m poate ninge iarna, așa că după un val de frig verifică starea drumurilor."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Când e festivalul zivaniei în Alona?", "a": "Într-o duminică de toamnă: la început de noiembrie în 2022 și 2023, la sfârșit de octombrie în 2026. Caută data în știrile de toamnă." },
+        { "q": "Ce e zivania?", "a": "O băutură cipriotă limpede și tare, distilată din cojile și semințele de struguri rămase după facerea vinului." },
+        { "q": "Cum ajung în Alona din Nicosia?", "a": "Cu mașina: 53 km pe E902 și apoi pe E903." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Alona, Pitsilia : zivania, églises et noisetiers",
+      "desc": "Alona, dans la Pitsilia, à 1 200 m : la fête de la zivania en automne, deux vieilles églises, un sentier sous les noisetiers et le village du peintre Kanthos.",
+      "lead": "Alona est un petit village ancien sur le versant nord du Troodos, à 1 200 m, entre les sommets du Madari et du Papoutsa. Sa vallée est verte de noisetiers et de cerisiers. Le village produit de la zivania, l'eau-de-vie de raisin chypriote, et lui consacre une fête chaque automne.",
+      "facts": [
+        { "k": "Altitude", "v": "1 200 m" },
+        { "k": "District", "v": "Nicosie, dans la Pitsilia" },
+        { "k": "Depuis Nicosie", "v": "53 km, par la E902 puis la E903" },
+        { "k": "Fête de la zivania", "v": "Un dimanche fin octobre ou début novembre" },
+        { "k": "Fête de saint Georges", "v": "3 novembre" },
+        { "k": "Entrée", "v": "Promenade libre dans le village" }
+      ],
+      "body": [
+        {
+          "h": "La zivania",
+          "p": [
+            "La zivania est une eau-de-vie claire et forte, distillée à partir des peaux et des pépins de raisin qui restent après la vinification, parfois avec du vin sec local. Sa saison est l'automne, et Alona montre comment on la fait lors d'une fête d'une journée, un dimanche. La date change : début novembre en 2022 et 2023, fin octobre en 2026, pour la 15e édition. Au programme : distillation, dégustations, palouze, une douceur à base de moût de raisin, musique et stands de produits locaux."
+          ]
+        },
+        {
+          "h": "Deux églises",
+          "p": [
+            "L'église du village, Agios Georgios, dédiée au saint patron, a été construite en 1835 sur les ruines d'une église plus ancienne ; selon la tradition, c'était un monastère qui avait brûlé. Visit Cyprus date l'icône du saint de la même année. Sa fête, le 3 novembre, se célèbre sur la place du village. Panagia Kardakiotissa est une petite église du XVe siècle. Un incendie l'a gravement endommagée en 1987, et elle a été restaurée depuis."
+          ]
+        },
+        {
+          "h": "Noisetiers et cerisiers",
+          "p": [
+            "Le sentier de découverte Petros Vanezis part de la place du village et passe sous les noisetiers et les cerisiers. Au printemps, violettes et fougères poussent sur le sol humide, en hiver des cyclamens sauvages. Les fruits mûrissent ici pendant six mois, des cerises en mai aux derniers raisins en novembre."
+          ]
+        },
+        {
+          "h": "Le village d'un peintre",
+          "p": [
+            "Le peintre Telemachos Kanthos est né à Alona en 1910. Il y a gardé la maison familiale et s'y est construit une maison où il a travaillé une grande partie de sa vie. Selon Visit Cyprus, le paysage verdoyant du village a inspiré bien des grands noms de la peinture chypriote moderne."
+          ]
+        },
+        {
+          "h": "Y aller",
+          "p": [
+            "Depuis Nicosie, prenez la E902 puis la E903 ; le village est à 53 km. Agros est le village voisin à l'ouest, et la route de la tour de guet du Madari part entre Chandria et Polystypos, non loin de là. À 1 200 m, il peut neiger en hiver : après une vague de froid, renseignez-vous sur l'état des routes."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Quand a lieu la fête de la zivania à Alona ?", "a": "Un dimanche d'automne : début novembre en 2022 et 2023, fin octobre en 2026. Cherchez la date dans l'actualité de l'automne." },
+        { "q": "Qu'est-ce que la zivania ?", "a": "Une eau-de-vie chypriote claire et forte, distillée à partir des peaux et des pépins de raisin qui restent après la vinification." },
+        { "q": "Comment aller à Alona depuis Nicosie ?", "a": "En voiture : 53 km par la E902 puis la E903." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Alona, Pitsilia: zivania, templomok és mogyoró",
+      "desc": "Alona Pitsiliában, 1200 m magasan: az őszi zivaniafesztivál, két régi templom, ösvény a mogyorófák alatt és Telemachos Kanthos festő szülőfaluja.",
+      "lead": "Alona kicsi, régi falu a Troodos-hegység északi oldalán, 1200 m magasan, a Madari és a Papoutsa csúcsa között. Völgye zöld a mogyoró- és cseresznyefáktól. A falu zivaniát, ciprusi szőlőpálinkát főz, és minden ősszel fesztivált rendez a tiszteletére.",
+      "facts": [
+        { "k": "Magasság", "v": "1200 m" },
+        { "k": "Kerület", "v": "Nicosia, Pitsilia vidékén" },
+        { "k": "Nicosiából", "v": "53 km, az E902-esen, majd az E903-ason" },
+        { "k": "Zivaniafesztivál", "v": "Egy vasárnap október végén vagy november elején" },
+        { "k": "Szent György ünnepe", "v": "November 3." },
+        { "k": "Belépő", "v": "A faluban sétálni ingyenes" }
+      ],
+      "body": [
+        {
+          "h": "Zivania",
+          "p": [
+            "A zivania átlátszó, erős pálinka, amelyet a borkészítés után maradt szőlőhéjból és magokból főznek, néha száraz helyi bort is adva hozzá. Az ősz az ideje, és Alona egynapos fesztiválon, vasárnap mutatja meg, hogyan készül. Az időpont változik: 2022-ben és 2023-ban november elején volt, 2026-ban október végén, amikor 15. alkalommal rendezték meg. Lesz lepárlás, kóstoló, palouze, vagyis szőlőmustból készült édesség, zene és helyi ételeket kínáló standok."
+          ]
+        },
+        {
+          "h": "Két templom",
+          "p": [
+            "A falu Agios Georgios temploma, amely a védőszent nevét viseli, 1835-ben épült egy régebbi templom romjain; a hagyomány szerint egy leégett kolostor állt ott. A Visit Cyprus a szent ikonját ugyanerre az évre teszi. Ünnepét, november 3-át, a falu terén ülik meg. A Panagia Kardakiotissa kis templom a 15. századból. 1987-ben egy tűz súlyosan megrongálta, azóta helyreállították."
+          ]
+        },
+        {
+          "h": "Mogyoró és cseresznye",
+          "p": [
+            "A Petros Vanezis tanösvény a falu teréről indul, és mogyoró- és cseresznyefák alatt vezet. Tavasszal ibolya és páfrány nő a nedves talajon, télen vadciklámen. A gyümölcs itt fél évig érik, a májusi cseresznyétől a novemberi utolsó szőlőig."
+          ]
+        },
+        {
+          "h": "Egy festő faluja",
+          "p": [
+            "Telemachos Kanthos festő 1910-ben született Alonában. Megtartotta itt a szülői házat, és épített egy házat, ahol élete nagy részében dolgozott. A Visit Cyprus szerint a falu zöld tája a modern ciprusi festészet sok nagy alakját megihlette."
+          ]
+        },
+        {
+          "h": "Odajutás",
+          "p": [
+            "Nicosiából az E902-esen, majd az E903-ason menjen; a falu 53 km-re van. Agros a nyugati szomszéd falu, a Madari tűzfigyelő toronyhoz vezető út pedig Chandria és Polystypos között ágazik le, nem messze innen. 1200 m-en télen eshet a hó, ezért hideg idő után tájékozódjon az utak állapotáról."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Mikor van a zivaniafesztivál Alonában?", "a": "Egy őszi vasárnapon: 2022-ben és 2023-ban november elején, 2026-ban október végén. Az időpontot az őszi hírekben keresse." },
+        { "q": "Mi az a zivania?", "a": "Átlátszó, erős ciprusi pálinka, amelyet a borkészítés után maradt szőlőhéjból és magokból főznek." },
+        { "q": "Hogyan jutok el Alonába Nicosiából?", "a": "Autóval: 53 km az E902-esen, majd az E903-ason." }
+      ]
+    }
+  }
+}

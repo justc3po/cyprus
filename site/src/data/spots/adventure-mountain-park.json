@@ -1,0 +1,527 @@
+{
+  "id": "adventure-mountain-park",
+  "tone": "green",
+  "more": [
+    { "kind": "hike", "path": "teisia-tis-madaris" },
+    { "kind": "hike", "path": "doxa-soi-o-theos-madari" },
+    { "kind": "place", "path": "madari-fire-lookout" },
+    { "kind": "place", "path": "kyperounta" }
+  ],
+  "sources": [
+    { "kind": "own", "name": "Adventure Mountain Park: home page, hours and contacts", "url": "https://www.adventuremountainpark.com/" },
+    { "kind": "own", "name": "Adventure Mountain Park: rock climbing", "url": "https://adventuremountainpark.com/en/activities/activity/rock-climbing" },
+    { "kind": "own", "name": "Adventure Mountain Park: archery", "url": "https://adventuremountainpark.com/en/activities/activity/archery" },
+    { "kind": "own", "name": "Adventure Mountain Park: paintball", "url": "https://adventuremountainpark.com/en/activities/activity/paintball" },
+    { "kind": "own", "name": "Adventure Mountain Park: e-bike rentals", "url": "https://adventuremountainpark.com/en/emtb-rentals" },
+    { "kind": "own", "name": "Adventure Mountain Park: campsite", "url": "https://adventuremountainpark.com/en/amenities/amenity/campsite" },
+    { "kind": "own", "name": "Adventure Mountain Park: restaurant and cafeteria", "url": "https://adventuremountainpark.com/en/amenities/amenity/restaurant" },
+    { "kind": "guide", "name": "Choose Your Cyprus: Adventure Mountain Park", "url": "https://chooseyourcyprus.com/adventure-mountain-park-2/" },
+    { "kind": "news", "name": "Politis: outdoor adventure parks in Cyprus", "url": "https://www.en.politis.com.cy/culture/974305/outdoor-adventure-parks-in-cyprus-where-to-go-with-kids-beyond-the-beach", "date": "2025-12-22" },
+    { "kind": "news", "name": "Cyprus Mail: why people of Cyprus are swapping foreign holidays for outdoor weekend adventures", "url": "https://cyprus-mail.com/2026/07/07/why-people-of-cyprus-are-swapping-foreign-holidays-for-outdoor-weekend-adventures", "date": "2026-07-07" },
+    { "kind": "official", "name": "Visit Cyprus: Doxa soi o Theos – Madari fire lookout nature trail", "url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/doxa-soi-o-theos-pyrofylakio-fire-lookout-station-madaris-linear-lefkosia-nicosia-district-adelfoi-forest-nature-trail/" },
+    { "kind": "news", "name": "Cyprus Mail: Troodos nature trails to close due to snow and landslides", "url": "https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides", "date": "2026-12-15" }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta: activities and hours",
+      "desc": "An outdoor activity park in the pines near Kyperounta: climbing, archery, paintball, e-bikes and a campsite, with ages, hours and prices from its own site.",
+      "lead": "Adventure Mountain Park is an outdoor activity park in the pine forest at Doxa soi o Theos, just outside Kyperounta in the Troodos mountains. Instructors run climbing, archery, paintball, laser games and orienteering, mostly for groups, schools and families, and there is a restaurant and a small campsite. Everything is by booking.",
+      "facts": [
+        { "k": "Where", "v": "Doxa soi o Theos, about 2 km from Kyperounta" },
+        { "k": "Booking", "v": "Advance booking only, at least 24 hours ahead" },
+        { "k": "April to October", "v": "8:00–19:00, closed on Mondays" },
+        { "k": "November to March", "v": "8:30–17:00, closed on Mondays and Tuesdays and all of February" },
+        { "k": "Phone", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Campsite", "v": "April to the end of October" }
+      ],
+      "body": [
+        {
+          "h": "Activities and prices",
+          "ul": [
+            "Climbing on a traversing wall and a rope wall, from age 10: one hour costs €25 per person for one or two people, €22 for three to five and €17 for bigger groups.",
+            "Archery from age 8: €10 per person for an hour, with bow, arrows and protection.",
+            "Paintball from age 14 and for at least six players: €24 per person with 200 paintballs or €30 with 300, mask and protective gear included.",
+            "Laser games, orienteering courses and forest puzzles, mainly for groups.",
+            "Electric mountain bikes: guided rides, or hire from €40 a day for a hardtail."
+          ]
+        },
+        {
+          "h": "Booking",
+          "p": [
+            "The park was set up for organised days out: school classes, companies, birthday groups and families with older children. Instructors run each activity with its own equipment and safety set-up. Call, or send the form on the website at least 24 hours ahead; the booking stands once the park confirms it. The prices above are from the park's website, checked in December 2026."
+          ]
+        },
+        {
+          "h": "Camping and food",
+          "p": [
+            "The campsite under the pines has 15 pitches. A night costs €8 per person in your own tent, or €15 with a tent and mat from the park; children under five stay free. There are showers, a shared kitchen corner, a barbecue and electricity. Bring a sleeping bag and a torch.",
+            "The restaurant serves Cypriot food and homemade sweets, by the fireplace in winter and outside in summer. Call ahead to book a table."
+          ]
+        },
+        {
+          "h": "Getting there and the trails",
+          "p": [
+            "Doxa soi o Theos is a pass on the road from Kyperounta to Spilia, about 2 km from Kyperounta. You need a car, and in winter the mountain roads here can have snow and ice.",
+            "Two marked trails start by the park: the Teisia tis Madaris loop, just above the tents, and the path from Doxa soi o Theos along the Madari ridge to the fire lookout. The Department of Forests closed both on 17 December 2026 because of snow, frost and landslides, until further notice."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Do I need to book Adventure Mountain Park?", "a": "Yes. Every activity is by advance booking only, at least 24 hours ahead, and the park confirms the time." },
+        { "q": "What are the minimum ages?", "a": "8 for archery, 10 for climbing and 14 for paintball." },
+        { "q": "Is the park open in winter?", "a": "Yes, from November to March 8:30–17:00, but it is closed on Mondays and Tuesdays and for the whole of February." }
+      ]
+    },
+    "el": {
+      "seoTitle": "Adventure Mountain Park, Κυπερούντα: δραστηριότητες, ωράριο",
+      "desc": "Υπαίθριο πάρκο δραστηριοτήτων στα πεύκα κοντά στην Κυπερούντα: αναρρίχηση, τοξοβολία, paintball, ηλεκτρικά ποδήλατα και κάμπινγκ, με ηλικίες, ωράριο και τιμές.",
+      "lead": "Το Adventure Mountain Park είναι ένα υπαίθριο πάρκο δραστηριοτήτων μέσα στο πευκοδάσος, στη Δόξα σοι ο Θεός, λίγο έξω από την Κυπερούντα στο Τρόοδος. Εκπαιδευτές οργανώνουν αναρρίχηση, τοξοβολία, paintball, παιχνίδια λέιζερ και προσανατολισμό, κυρίως για ομάδες, σχολεία και οικογένειες, και υπάρχουν εστιατόριο και ένα μικρό κάμπινγκ. Όλα γίνονται με κράτηση.",
+      "facts": [
+        { "k": "Πού", "v": "Δόξα σοι ο Θεός, περίπου 2 χλμ. από την Κυπερούντα" },
+        { "k": "Κράτηση", "v": "Μόνο από πριν, τουλάχιστον 24 ώρες νωρίτερα" },
+        { "k": "Απρίλιος–Οκτώβριος", "v": "8:00–19:00, κλειστό τη Δευτέρα" },
+        { "k": "Νοέμβριος–Μάρτιος", "v": "8:30–17:00, κλειστό Δευτέρα και Τρίτη και όλο τον Φεβρουάριο" },
+        { "k": "Τηλέφωνο", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Κάμπινγκ", "v": "Από τον Απρίλιο ως το τέλος Οκτωβρίου" }
+      ],
+      "body": [
+        {
+          "h": "Δραστηριότητες και τιμές",
+          "ul": [
+            "Αναρρίχηση σε τοίχο τραβέρσας και σε τοίχο με σχοινί, από 10 ετών: μία ώρα κοστίζει 25 € το άτομο για ένα ή δύο άτομα, 22 € για τρία έως πέντε και 17 € για μεγαλύτερες ομάδες.",
+            "Τοξοβολία από 8 ετών: 10 € το άτομο για μία ώρα, με τόξο, βέλη και προστατευτικά.",
+            "Paintball από 14 ετών και για τουλάχιστον έξι παίκτες: 24 € το άτομο με 200 μπάλες ή 30 € με 300, μαζί με μάσκα και προστατευτικό εξοπλισμό.",
+            "Παιχνίδια λέιζερ, διαδρομές προσανατολισμού και γρίφοι στο δάσος, κυρίως για ομάδες.",
+            "Ηλεκτρικά ποδήλατα βουνού: διαδρομές με συνοδό ή ενοικίαση από 40 € την ημέρα για ποδήλατο hardtail."
+          ]
+        },
+        {
+          "h": "Κρατήσεις",
+          "p": [
+            "Το πάρκο φτιάχτηκε για οργανωμένες εξορμήσεις: σχολικές τάξεις, εταιρείες, παρέες για γενέθλια και οικογένειες με μεγαλύτερα παιδιά. Οι εκπαιδευτές οργανώνουν κάθε δραστηριότητα με τον δικό της εξοπλισμό και τα μέτρα ασφαλείας της. Τηλεφωνήστε ή στείλτε τη φόρμα της ιστοσελίδας τουλάχιστον 24 ώρες πριν· η κράτηση ισχύει μόλις την επιβεβαιώσει το πάρκο. Οι τιμές πιο πάνω είναι από την ιστοσελίδα του πάρκου, όπως τις ελέγξαμε τον Δεκέμβριο του 2026."
+          ]
+        },
+        {
+          "h": "Κάμπινγκ και φαγητό",
+          "p": [
+            "Το κάμπινγκ κάτω από τα πεύκα έχει 15 θέσεις για σκηνές. Η διανυκτέρευση κοστίζει 8 € το άτομο με δική σας σκηνή ή 15 € με σκηνή και στρώμα του πάρκου· τα παιδιά κάτω των πέντε μένουν δωρεάν. Υπάρχουν ντους, κοινόχρηστη γωνιά κουζίνας, ψησταριά και ρεύμα. Φέρτε υπνόσακο και φακό.",
+            "Το εστιατόριο σερβίρει κυπριακό φαγητό και σπιτικά γλυκά, δίπλα στο τζάκι τον χειμώνα και έξω το καλοκαίρι. Κλείστε τραπέζι από πριν με ένα τηλεφώνημα."
+          ]
+        },
+        {
+          "h": "Πώς θα πάτε και τα μονοπάτια",
+          "p": [
+            "Η Δόξα σοι ο Θεός είναι ένα διάσελο στον δρόμο από την Κυπερούντα προς τη Σπήλια, περίπου 2 χλμ. από την Κυπερούντα. Χρειάζεστε αυτοκίνητο, και τον χειμώνα οι ορεινοί δρόμοι εδώ μπορεί να έχουν χιόνι και πάγο.",
+            "Δύο σηματοδοτημένα μονοπάτια ξεκινούν δίπλα στο πάρκο: η κυκλική διαδρομή Τείσια της Μαδαρής, λίγο πάνω από τις σκηνές, και το μονοπάτι από τη Δόξα σοι ο Θεός κατά μήκος της κορυφογραμμής της Μαδαρής ως το πυροφυλάκιο. Το Τμήμα Δασών τα έκλεισε και τα δύο στις 17 Δεκεμβρίου 2026 λόγω χιονιού, παγετού και κατολισθήσεων, μέχρι νεωτέρας."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Χρειάζεται κράτηση για το Adventure Mountain Park;", "a": "Ναι. Όλες οι δραστηριότητες γίνονται μόνο με κράτηση, τουλάχιστον 24 ώρες πριν, και το πάρκο επιβεβαιώνει την ώρα." },
+        { "q": "Ποιες είναι οι ελάχιστες ηλικίες;", "a": "8 ετών για την τοξοβολία, 10 για την αναρρίχηση και 14 για το paintball." },
+        { "q": "Είναι ανοιχτό το πάρκο τον χειμώνα;", "a": "Ναι, από τον Νοέμβριο ως τον Μάρτιο 8:30–17:00, αλλά κλείνει Δευτέρα και Τρίτη και όλο τον Φεβρουάριο." }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Adventure Mountain Park, Киперунда: занятия и часы работы",
+      "desc": "Парк активного отдыха в соснах у Киперунды: скалолазание, стрельба из лука, пейнтбол, электровелосипеды и кемпинг — возраст, часы и цены с сайта парка.",
+      "lead": "Adventure Mountain Park — парк активного отдыха в сосновом лесу у перевала Докса-си-о-Теос, сразу за Киперундой в горах Троодос. Инструкторы проводят скалолазание, стрельбу из лука, пейнтбол, лазерные игры и ориентирование, в основном для групп, школ и семей; есть ресторан и небольшой кемпинг. Всё — только по записи.",
+      "facts": [
+        { "k": "Где", "v": "Докса-си-о-Теос, около 2 км от Киперунды" },
+        { "k": "Запись", "v": "Только заранее, минимум за 24 часа" },
+        { "k": "С апреля по октябрь", "v": "8:00–19:00, по понедельникам закрыто" },
+        { "k": "С ноября по март", "v": "8:30–17:00, закрыто по понедельникам и вторникам и весь февраль" },
+        { "k": "Телефон", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Кемпинг", "v": "С апреля до конца октября" }
+      ],
+      "body": [
+        {
+          "h": "Занятия и цены",
+          "ul": [
+            "Скалолазание на траверсной стене и на стене с верёвкой, с 10 лет: час стоит 25 € с человека, если вас один или двое, 22 € для группы из трёх–пяти человек и 17 € для групп побольше.",
+            "Стрельба из лука с 8 лет: 10 € с человека за час, с луком, стрелами и защитой.",
+            "Пейнтбол с 14 лет, минимум шесть игроков: 24 € с человека за 200 шаров или 30 € за 300, маска и защитная экипировка входят в цену.",
+            "Лазерные игры, трассы для ориентирования и лесные головоломки, в основном для групп.",
+            "Электрические горные велосипеды: поездки с гидом или прокат от 40 € в день за хардтейл."
+          ]
+        },
+        {
+          "h": "Как записаться",
+          "p": [
+            "Парк задуман для организованных выездов: школьных классов, компаний, дней рождения и семей с детьми постарше. Инструкторы проводят каждое занятие с нужным снаряжением и страховкой. Позвоните или отправьте форму на сайте минимум за 24 часа; запись действительна, когда парк её подтвердит. Цены выше взяты с сайта парка, мы проверили их в декабре 2026 года."
+          ]
+        },
+        {
+          "h": "Кемпинг и еда",
+          "p": [
+            "В кемпинге под соснами 15 мест для палаток. Ночь стоит 8 € с человека в своей палатке или 15 € с палаткой и ковриком от парка; дети до пяти лет — бесплатно. Есть душ, общий кухонный уголок, мангал и электричество. Возьмите спальник и фонарик.",
+            "Ресторан готовит кипрскую еду и домашние сладости; зимой сидят у камина, летом — на улице. Столик лучше заказать заранее по телефону."
+          ]
+        },
+        {
+          "h": "Дорога и тропы",
+          "p": [
+            "Докса-си-о-Теос — перевал на дороге из Киперунды в Спилию, примерно в 2 км от Киперунды. Нужна машина, а зимой на здешних горных дорогах бывают снег и лёд.",
+            "Рядом с парком начинаются две маркированные тропы: кольцо «Тисия тис Мадарис» прямо над палатками и тропа от Докса-си-о-Теос по хребту Мадари к пожарной вышке. Лесной департамент закрыл обе 17 декабря 2026 года из-за снега, мороза и оползней — до особого распоряжения."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Нужно ли записываться в Adventure Mountain Park?", "a": "Да. Все занятия только по предварительной записи, минимум за 24 часа, и парк подтверждает время." },
+        { "q": "С какого возраста можно?", "a": "Стрельба из лука — с 8 лет, скалолазание — с 10, пейнтбол — с 14." },
+        { "q": "Работает ли парк зимой?", "a": "Да, с ноября по март с 8:30 до 17:00, но по понедельникам и вторникам и весь февраль он закрыт." }
+      ]
+    },
+    "he": {
+      "seoTitle": "Adventure Mountain Park, קיפרונטה: פעילויות ושעות",
+      "desc": "פארק פעילויות ביער האורנים ליד קיפרונטה: טיפוס, חץ וקשת, פיינטבול, אופניים חשמליים וקמפינג, עם גילים, שעות ומחירים מהאתר של הפארק.",
+      "lead": "Adventure Mountain Park הוא פארק פעילויות בטבע ביער האורנים בדוקסה סוי או תאוס, ממש מחוץ לקיפרונטה בהרי הטרודוס. מדריכים מפעילים טיפוס, חץ וקשת, פיינטבול, משחקי לייזר וניווט, בעיקר לקבוצות, לבתי ספר ולמשפחות, ויש גם מסעדה ואתר קמפינג קטן. הכול בהזמנה מראש.",
+      "facts": [
+        { "k": "איפה", "v": "דוקסה סוי או תאוס, כ־2 ק״מ מקיפרונטה" },
+        { "k": "הזמנה", "v": "רק מראש, לפחות 24 שעות לפני" },
+        { "k": "אפריל עד אוקטובר", "v": "8:00–19:00, סגור בימי שני" },
+        { "k": "נובמבר עד מרץ", "v": "8:30–17:00, סגור בימי שני ושלישי ובכל פברואר" },
+        { "k": "טלפון", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "קמפינג", "v": "מאפריל עד סוף אוקטובר" }
+      ],
+      "body": [
+        {
+          "h": "פעילויות ומחירים",
+          "ul": [
+            "טיפוס על קיר טרוורס ועל קיר עם חבל, מגיל 10: שעה עולה €25 לאדם לאחד או שניים, €22 לשלושה עד חמישה ו־€17 לקבוצות גדולות יותר.",
+            "חץ וקשת מגיל 8: €10 לאדם לשעה, עם קשת, חיצים וציוד מגן.",
+            "פיינטבול מגיל 14 ולפחות שישה שחקנים: €24 לאדם עם 200 כדורים או €30 עם 300, כולל מסכה וציוד מגן.",
+            "משחקי לייזר, מסלולי ניווט וחידות ביער, בעיקר לקבוצות.",
+            "אופני הרים חשמליים: רכיבות מודרכות, או השכרה החל מ־€40 ליום לאופני הארדטייל."
+          ]
+        },
+        {
+          "h": "איך מזמינים",
+          "p": [
+            "הפארק הוקם לימי פעילות מאורגנים: כיתות, חברות, קבוצות של ימי הולדת ומשפחות עם ילדים גדולים. המדריכים מפעילים כל פעילות עם הציוד וסידורי הבטיחות שלה. התקשרו או שלחו את הטופס באתר לפחות 24 שעות מראש; ההזמנה תקפה ברגע שהפארק מאשר אותה. המחירים למעלה לקוחים מהאתר של הפארק, ובדקנו אותם בדצמבר 2026."
+          ]
+        },
+        {
+          "h": "קמפינג ואוכל",
+          "p": [
+            "באתר הקמפינג שמתחת לאורנים יש 15 מקומות לאוהלים. לילה עולה €8 לאדם באוהל שלכם, או €15 עם אוהל ומזרן של הפארק; ילדים מתחת לגיל חמש בחינם. יש מקלחות, פינת מטבח משותפת, מנגל וחשמל. הביאו שק שינה ופנס.",
+            "המסעדה מגישה אוכל קפריסאי ומתוקים ביתיים, ליד האח בחורף ובחוץ בקיץ. כדאי להזמין שולחן מראש בטלפון."
+          ]
+        },
+        {
+          "h": "הדרך והשבילים",
+          "p": [
+            "דוקסה סוי או תאוס הוא אוכף על הכביש מקיפרונטה לספיליה, כ־2 ק״מ מקיפרונטה. צריך רכב, ובחורף יכולים להיות שלג וקרח על הכבישים ההרריים כאן.",
+            "שני שבילים מסומנים מתחילים ליד הפארק: הלולאה טייסיה טיס מדריס, ממש מעל האוהלים, והשביל מדוקסה סוי או תאוס לאורך רכס מדרי עד מגדל התצפית לשריפות. מחלקת היערות סגרה את שניהם ב־17 בדצמבר 2026 בגלל שלג, כפור ומפולות, עד להודעה חדשה."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "צריך להזמין מראש ב־Adventure Mountain Park?", "a": "כן. כל הפעילויות רק בהזמנה מראש, לפחות 24 שעות לפני, והפארק מאשר את השעה." },
+        { "q": "מאיזה גיל אפשר להשתתף?", "a": "חץ וקשת מגיל 8, טיפוס מגיל 10 ופיינטבול מגיל 14." },
+        { "q": "הפארק פתוח בחורף?", "a": "כן, מנובמבר עד מרץ 8:30–17:00, אבל הוא סגור בימי שני ושלישי ובכל פברואר." }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta: zajęcia i godziny",
+      "desc": "Park aktywnego wypoczynku w sosnach koło Kyperounty: wspinaczka, łucznictwo, paintball, rowery elektryczne i kemping, z wiekiem, godzinami i cenami.",
+      "lead": "Adventure Mountain Park to park aktywnego wypoczynku w sosnowym lesie na przełęczy Doxa soi o Theos, tuż za Kyperountą w górach Troodos. Instruktorzy prowadzą wspinaczkę, łucznictwo, paintball, gry laserowe i biegi na orientację, głównie dla grup, szkół i rodzin, a na miejscu są restauracja i mały kemping. Wszystko wyłącznie po rezerwacji.",
+      "facts": [
+        { "k": "Gdzie", "v": "Doxa soi o Theos, około 2 km od Kyperounty" },
+        { "k": "Rezerwacja", "v": "Tylko z wyprzedzeniem, co najmniej 24 godziny" },
+        { "k": "Od kwietnia do października", "v": "8:00–19:00, w poniedziałki zamknięte" },
+        { "k": "Od listopada do marca", "v": "8:30–17:00, zamknięte w poniedziałki i wtorki oraz przez cały luty" },
+        { "k": "Telefon", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Kemping", "v": "Od kwietnia do końca października" }
+      ],
+      "body": [
+        {
+          "h": "Zajęcia i ceny",
+          "ul": [
+            "Wspinaczka na ściance do trawersowania i na ściance z liną, od 10 lat: godzina kosztuje 25 € od osoby przy jednej lub dwóch osobach, 22 € przy trzech do pięciu i 17 € w większych grupach.",
+            "Łucznictwo od 8 lat: 10 € od osoby za godzinę, z łukiem, strzałami i ochraniaczami.",
+            "Paintball od 14 lat i dla co najmniej sześciu graczy: 24 € od osoby z 200 kulkami albo 30 € z 300, maska i strój ochronny w cenie.",
+            "Gry laserowe, trasy na orientację i leśne łamigłówki, głównie dla grup.",
+            "Elektryczne rowery górskie: wycieczki z przewodnikiem albo wypożyczenie od 40 € dziennie za hardtail."
+          ]
+        },
+        {
+          "h": "Jak zarezerwować",
+          "p": [
+            "Park powstał z myślą o zorganizowanych wyjazdach: klasach szkolnych, firmach, urodzinach i rodzinach ze starszymi dziećmi. Instruktorzy prowadzą każde zajęcia z odpowiednim sprzętem i zabezpieczeniem. Zadzwoń albo wyślij formularz ze strony co najmniej 24 godziny wcześniej; rezerwacja jest ważna, gdy park ją potwierdzi. Podane ceny pochodzą ze strony parku, sprawdziliśmy je w grudniu 2026 roku."
+          ]
+        },
+        {
+          "h": "Kemping i jedzenie",
+          "p": [
+            "Kemping pod sosnami ma 15 miejsc na namioty. Noc kosztuje 8 € od osoby we własnym namiocie albo 15 € z namiotem i materacem z parku; dzieci poniżej pięciu lat nocują bezpłatnie. Są prysznice, wspólny kącik kuchenny, grill i prąd. Weź śpiwór i latarkę.",
+            "Restauracja serwuje kuchnię cypryjską i domowe słodycze, zimą przy kominku, latem na zewnątrz. Stolik najlepiej zarezerwować telefonicznie."
+          ]
+        },
+        {
+          "h": "Dojazd i szlaki",
+          "p": [
+            "Doxa soi o Theos to przełęcz na drodze z Kyperounty do Spilii, około 2 km od Kyperounty. Potrzebny jest samochód, a zimą na tutejszych górskich drogach bywa śnieg i lód.",
+            "Przy parku zaczynają się dwa znakowane szlaki: pętla Teisia tis Madaris tuż nad namiotami i ścieżka z Doxa soi o Theos grzbietem Madari do wieży obserwacyjnej. Departament Leśnictwa zamknął oba 17 grudnia 2026 roku z powodu śniegu, mrozu i osuwisk, do odwołania."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Czy do Adventure Mountain Park trzeba się zapisać?", "a": "Tak. Wszystkie zajęcia są wyłącznie po wcześniejszej rezerwacji, co najmniej 24 godziny przed, a park potwierdza termin." },
+        { "q": "Od ilu lat można brać udział?", "a": "Łucznictwo od 8 lat, wspinaczka od 10, paintball od 14." },
+        { "q": "Czy park działa zimą?", "a": "Tak, od listopada do marca w godz. 8:30–17:00, ale w poniedziałki i wtorki oraz przez cały luty jest zamknięty." }
+      ]
+    },
+    "de": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta: Aktivitäten, Zeiten",
+      "desc": "Ein Outdoor-Park im Kiefernwald bei Kyperounta: Klettern, Bogenschießen, Paintball, E-Bikes und Zeltplatz, mit Altersgrenzen, Zeiten und Preisen.",
+      "lead": "Der Adventure Mountain Park ist ein Outdoor-Aktivpark im Kiefernwald am Pass Doxa soi o Theos, gleich außerhalb von Kyperounta im Troodos-Gebirge. Trainer leiten Klettern, Bogenschießen, Paintball, Laserspiele und Orientierungsläufe, vor allem für Gruppen, Schulen und Familien, dazu gibt es ein Restaurant und einen kleinen Zeltplatz. Alles nur mit Buchung.",
+      "facts": [
+        { "k": "Lage", "v": "Doxa soi o Theos, etwa 2 km von Kyperounta" },
+        { "k": "Buchung", "v": "Nur im Voraus, mindestens 24 Stunden vorher" },
+        { "k": "April bis Oktober", "v": "8:00–19:00 Uhr, montags geschlossen" },
+        { "k": "November bis März", "v": "8:30–17:00 Uhr, montags, dienstags und den ganzen Februar geschlossen" },
+        { "k": "Telefon", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Zeltplatz", "v": "April bis Ende Oktober" }
+      ],
+      "body": [
+        {
+          "h": "Aktivitäten und Preise",
+          "ul": [
+            "Klettern an einer Querungswand und an einer Seilwand, ab 10 Jahren: eine Stunde kostet 25 € pro Person bei ein oder zwei Personen, 22 € bei drei bis fünf und 17 € bei größeren Gruppen.",
+            "Bogenschießen ab 8 Jahren: 10 € pro Person für eine Stunde, mit Bogen, Pfeilen und Schutz.",
+            "Paintball ab 14 Jahren und ab sechs Spielern: 24 € pro Person mit 200 Kugeln oder 30 € mit 300, Maske und Schutzkleidung inklusive.",
+            "Laserspiele, Orientierungsparcours und Waldrätsel, vor allem für Gruppen.",
+            "E-Mountainbikes: geführte Touren oder Verleih ab 40 € pro Tag für ein Hardtail."
+          ]
+        },
+        {
+          "h": "Buchen",
+          "p": [
+            "Der Park ist für organisierte Ausflüge gedacht: Schulklassen, Firmen, Geburtstagsgruppen und Familien mit älteren Kindern. Trainer betreuen jede Aktivität mit der passenden Ausrüstung und Sicherung. Anrufen oder das Formular auf der Website mindestens 24 Stunden vorher abschicken; die Buchung gilt, sobald der Park sie bestätigt. Die Preise oben stammen von der Website des Parks, geprüft im Dezember 2026."
+          ]
+        },
+        {
+          "h": "Zelten und Essen",
+          "p": [
+            "Der Zeltplatz unter den Kiefern hat 15 Stellplätze. Eine Nacht kostet 8 € pro Person im eigenen Zelt oder 15 € mit Zelt und Matte vom Park; Kinder unter fünf übernachten gratis. Es gibt Duschen, eine gemeinsame Kochecke, einen Grill und Strom. Schlafsack und Taschenlampe mitbringen.",
+            "Das Restaurant serviert zyprische Küche und hausgemachte Süßspeisen, im Winter am Kamin, im Sommer draußen. Einen Tisch vorher telefonisch reservieren."
+          ]
+        },
+        {
+          "h": "Anfahrt und Wanderwege",
+          "p": [
+            "Doxa soi o Theos ist ein Pass an der Straße von Kyperounta nach Spilia, etwa 2 km von Kyperounta. Man braucht ein Auto, und im Winter können die Bergstraßen hier verschneit und vereist sein.",
+            "Zwei markierte Wege beginnen am Park: die Runde Teisia tis Madaris direkt über den Zelten und der Weg von Doxa soi o Theos über den Madari-Kamm zum Feuerwachturm. Die Forstbehörde hat beide am 17. Dezember 2026 wegen Schnee, Frost und Erdrutschen bis auf Weiteres gesperrt."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Muss man im Adventure Mountain Park buchen?", "a": "Ja. Alle Aktivitäten gibt es nur mit Buchung, mindestens 24 Stunden im Voraus, und der Park bestätigt die Zeit." },
+        { "q": "Ab welchem Alter?", "a": "Bogenschießen ab 8, Klettern ab 10 und Paintball ab 14 Jahren." },
+        { "q": "Ist der Park im Winter offen?", "a": "Ja, von November bis März 8:30–17:00 Uhr, aber montags, dienstags und den ganzen Februar geschlossen." }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta: aktiviteter och tider",
+      "desc": "En aktivitetspark i tallskogen vid Kyperounta: klättring, bågskytte, paintball, elcyklar och camping, med åldrar, öppettider och priser från parkens sajt.",
+      "lead": "Adventure Mountain Park är en aktivitetspark i tallskogen vid passet Doxa soi o Theos, strax utanför Kyperounta i Troodosbergen. Instruktörer leder klättring, bågskytte, paintball, laserspel och orientering, mest för grupper, skolor och familjer, och det finns en restaurang och en liten campingplats. Allt kräver bokning.",
+      "facts": [
+        { "k": "Var", "v": "Doxa soi o Theos, cirka 2 km från Kyperounta" },
+        { "k": "Bokning", "v": "Bara i förväg, minst 24 timmar innan" },
+        { "k": "April–oktober", "v": "8.00–19.00, stängt på måndagar" },
+        { "k": "November–mars", "v": "8.30–17.00, stängt måndagar och tisdagar och hela februari" },
+        { "k": "Telefon", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Camping", "v": "April till slutet av oktober" }
+      ],
+      "body": [
+        {
+          "h": "Aktiviteter och priser",
+          "ul": [
+            "Klättring på en traverseringsvägg och en vägg med rep, från 10 år: en timme kostar 25 € per person för en eller två personer, 22 € för tre till fem och 17 € för större grupper.",
+            "Bågskytte från 8 år: 10 € per person för en timme, med båge, pilar och skydd.",
+            "Paintball från 14 år och för minst sex spelare: 24 € per person med 200 kulor eller 30 € med 300, mask och skyddskläder ingår.",
+            "Laserspel, orienteringsbanor och skogsgåtor, mest för grupper.",
+            "Elektriska mountainbikes: guidade turer eller hyra från 40 € om dagen för en hardtail."
+          ]
+        },
+        {
+          "h": "Så bokar du",
+          "p": [
+            "Parken är gjord för organiserade utflykter: skolklasser, företag, födelsedagsgrupper och familjer med äldre barn. Instruktörerna leder varje aktivitet med rätt utrustning och säkerhet. Ring eller skicka formuläret på webbplatsen minst 24 timmar i förväg; bokningen gäller när parken har bekräftat den. Priserna ovan kommer från parkens webbplats och kontrollerades i december 2026."
+          ]
+        },
+        {
+          "h": "Camping och mat",
+          "p": [
+            "Campingen under tallarna har 15 tältplatser. En natt kostar 8 € per person i eget tält eller 15 € med tält och liggunderlag från parken; barn under fem år bor gratis. Det finns duschar, ett gemensamt kök, grill och el. Ta med sovsäck och ficklampa.",
+            "Restaurangen serverar cypriotisk mat och hemgjorda sötsaker, vid brasan på vintern och ute på sommaren. Boka bord i förväg per telefon."
+          ]
+        },
+        {
+          "h": "Hitta hit och lederna",
+          "p": [
+            "Doxa soi o Theos är ett pass på vägen från Kyperounta till Spilia, cirka 2 km från Kyperounta. Du behöver bil, och på vintern kan det vara snö och is på bergsvägarna här.",
+            "Två markerade leder börjar vid parken: slingan Teisia tis Madaris strax ovanför tälten och stigen från Doxa soi o Theos längs Madarikammen till brandtornet. Skogsdepartementet stängde båda den 17 december 2026 på grund av snö, frost och jordskred, tills vidare."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Måste man boka Adventure Mountain Park?", "a": "Ja. Alla aktiviteter kräver bokning i förväg, minst 24 timmar innan, och parken bekräftar tiden." },
+        { "q": "Vilka är åldersgränserna?", "a": "8 år för bågskytte, 10 för klättring och 14 för paintball." },
+        { "q": "Är parken öppen på vintern?", "a": "Ja, från november till mars 8.30–17.00, men den är stängd måndagar och tisdagar och hela februari." }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta: activități și program",
+      "desc": "Un parc de activități în pădurea de pini de lângă Kyperounta: escaladă, tir cu arcul, paintball, biciclete electrice și camping, cu vârste, program și prețuri.",
+      "lead": "Adventure Mountain Park e un parc de activități în aer liber, în pădurea de pini de la Doxa soi o Theos, chiar lângă Kyperounta, în munții Troodos. Instructorii organizează escaladă, tir cu arcul, paintball, jocuri cu laser și orientare, mai ales pentru grupuri, școli și familii, iar parcul are un restaurant și un camping mic. Totul se face doar cu rezervare.",
+      "facts": [
+        { "k": "Unde", "v": "Doxa soi o Theos, la circa 2 km de Kyperounta" },
+        { "k": "Rezervare", "v": "Doar în avans, cu cel puțin 24 de ore înainte" },
+        { "k": "Aprilie–octombrie", "v": "08:00–19:00, închis lunea" },
+        { "k": "Noiembrie–martie", "v": "08:30–17:00, închis lunea și marțea și toată luna februarie" },
+        { "k": "Telefon", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Camping", "v": "Din aprilie până la sfârșitul lui octombrie" }
+      ],
+      "body": [
+        {
+          "h": "Activități și prețuri",
+          "ul": [
+            "Escaladă pe un perete de traversare și pe un perete cu coardă, de la 10 ani: o oră costă 25 € de persoană pentru una sau două persoane, 22 € pentru trei până la cinci și 17 € pentru grupuri mai mari.",
+            "Tir cu arcul de la 8 ani: 10 € de persoană pentru o oră, cu arc, săgeți și echipament de protecție.",
+            "Paintball de la 14 ani și pentru cel puțin șase jucători: 24 € de persoană cu 200 de bile sau 30 € cu 300, cu mască și echipament de protecție incluse.",
+            "Jocuri cu laser, trasee de orientare și ghicitori în pădure, mai ales pentru grupuri.",
+            "Biciclete electrice de munte: ture cu ghid sau închiriere de la 40 € pe zi pentru un hardtail."
+          ]
+        },
+        {
+          "h": "Cum rezervi",
+          "p": [
+            "Parcul a fost gândit pentru ieșiri organizate: clase de elevi, firme, grupuri de zi de naștere și familii cu copii mai mari. Instructorii conduc fiecare activitate cu echipamentul și asigurarea ei. Sună sau trimite formularul de pe site cu cel puțin 24 de ore înainte; rezervarea e valabilă după ce parcul o confirmă. Prețurile de mai sus sunt de pe site-ul parcului, verificate în decembrie 2026."
+          ]
+        },
+        {
+          "h": "Camping și mâncare",
+          "p": [
+            "Campingul de sub pini are 15 locuri de cort. O noapte costă 8 € de persoană în cortul tău sau 15 € cu cort și saltea de la parc; copiii sub cinci ani stau gratuit. Sunt dușuri, un colț de bucătărie comun, grătar și curent. Adu un sac de dormit și o lanternă.",
+            "Restaurantul servește mâncare cipriotă și dulciuri de casă, lângă șemineu iarna și afară vara. Rezervă o masă din timp, la telefon."
+          ]
+        },
+        {
+          "h": "Cum ajungi și traseele",
+          "p": [
+            "Doxa soi o Theos e o trecătoare pe drumul dintre Kyperounta și Spilia, la circa 2 km de Kyperounta. Ai nevoie de mașină, iar iarna drumurile de munte de aici pot avea zăpadă și gheață.",
+            "Lângă parc încep două trasee marcate: bucla Teisia tis Madaris, chiar deasupra corturilor, și poteca de la Doxa soi o Theos pe creasta Madari până la foișorul de foc. Departamentul Silvic le-a închis pe amândouă pe 17 decembrie 2026 din cauza zăpezii, a înghețului și a alunecărilor de teren, până la noi dispoziții."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Trebuie să rezerv la Adventure Mountain Park?", "a": "Da. Toate activitățile sunt doar cu rezervare în avans, cu cel puțin 24 de ore înainte, iar parcul confirmă ora." },
+        { "q": "Care sunt vârstele minime?", "a": "8 ani pentru tir cu arcul, 10 pentru escaladă și 14 pentru paintball." },
+        { "q": "E deschis parcul iarna?", "a": "Da, din noiembrie până în martie, 08:30–17:00, dar e închis lunea și marțea și toată luna februarie." }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta : activités et horaires",
+      "desc": "Un parc d'activités dans les pins près de Kyperounta : escalade, tir à l'arc, paintball, VTT électriques et camping, avec âges, horaires et tarifs.",
+      "lead": "L'Adventure Mountain Park est un parc d'activités de plein air dans la pinède du col de Doxa soi o Theos, juste à la sortie de Kyperounta, dans le Troodos. Des moniteurs y encadrent escalade, tir à l'arc, paintball, jeux laser et course d'orientation, surtout pour des groupes, des écoles et des familles, et il y a un restaurant et un petit camping. Tout se fait sur réservation.",
+      "facts": [
+        { "k": "Où", "v": "Doxa soi o Theos, à environ 2 km de Kyperounta" },
+        { "k": "Réservation", "v": "Obligatoire, au moins 24 heures à l'avance" },
+        { "k": "D'avril à octobre", "v": "8h–19h, fermé le lundi" },
+        { "k": "De novembre à mars", "v": "8h30–17h, fermé le lundi et le mardi, et tout le mois de février" },
+        { "k": "Téléphone", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Camping", "v": "D'avril à fin octobre" }
+      ],
+      "body": [
+        {
+          "h": "Activités et tarifs",
+          "ul": [
+            "Escalade sur un mur de traversée et un mur avec corde, dès 10 ans : une heure coûte 25\u202f€ par personne pour une ou deux personnes, 22\u202f€ de trois à cinq et 17\u202f€ pour les groupes plus grands.",
+            "Tir à l'arc dès 8 ans : 10\u202f€ par personne pour une heure, avec arc, flèches et protections.",
+            "Paintball dès 14 ans et à partir de six joueurs : 24\u202f€ par personne avec 200 billes ou 30\u202f€ avec 300, masque et tenue de protection compris.",
+            "Jeux laser, parcours d'orientation et énigmes en forêt, surtout pour les groupes.",
+            "VTT électriques : sorties guidées, ou location à partir de 40\u202f€ la journée pour un semi-rigide."
+          ]
+        },
+        {
+          "h": "Réserver",
+          "p": [
+            "Le parc a été conçu pour les sorties organisées : classes, entreprises, anniversaires et familles avec des enfants déjà grands. Les moniteurs encadrent chaque activité avec son matériel et sa sécurité. Appelez ou envoyez le formulaire du site au moins 24 heures à l'avance ; la réservation compte une fois confirmée par le parc. Les tarifs ci-dessus viennent du site du parc, vérifiés en décembre 2026."
+          ]
+        },
+        {
+          "h": "Camper et manger",
+          "p": [
+            "Le camping sous les pins compte 15 emplacements. La nuit coûte 8\u202f€ par personne dans votre propre tente, ou 15\u202f€ avec tente et matelas du parc ; les enfants de moins de cinq ans dorment gratuitement. Il y a des douches, un coin cuisine commun, un barbecue et l'électricité. Apportez un sac de couchage et une lampe.",
+            "Le restaurant sert une cuisine chypriote et des desserts maison, près de la cheminée en hiver et dehors en été. Réservez une table par téléphone."
+          ]
+        },
+        {
+          "h": "Accès et sentiers",
+          "p": [
+            "Doxa soi o Theos est un col sur la route de Kyperounta à Spilia, à environ 2 km de Kyperounta. Il faut une voiture, et en hiver les routes de montagne peuvent être enneigées et verglacées.",
+            "Deux sentiers balisés partent près du parc : la boucle de Teisia tis Madaris, juste au-dessus des tentes, et le chemin de Doxa soi o Theos le long de la crête du Madari jusqu'à la tour de guet. Le Département des forêts les a fermés tous les deux le 17 décembre 2026 à cause de la neige, du gel et des glissements de terrain, jusqu'à nouvel ordre."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Faut-il réserver à l'Adventure Mountain Park ?", "a": "Oui. Toutes les activités se font uniquement sur réservation, au moins 24 heures à l'avance, et le parc confirme l'heure." },
+        { "q": "À partir de quel âge ?", "a": "8 ans pour le tir à l'arc, 10 pour l'escalade et 14 pour le paintball." },
+        { "q": "Le parc est-il ouvert en hiver ?", "a": "Oui, de novembre à mars de 8h30 à 17h, mais il est fermé le lundi et le mardi, ainsi que tout le mois de février." }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Adventure Mountain Park, Kyperounta: programok, nyitvatartás",
+      "desc": "Kalandpark a fenyvesben Kyperounta mellett: falmászás, íjászat, paintball, elektromos kerékpár és kemping, korhatárokkal, nyitvatartással és árakkal.",
+      "lead": "Az Adventure Mountain Park szabadtéri kalandpark a fenyőerdőben, a Doxa soi o Theos hágónál, közvetlenül Kyperounta mellett, a Troodos-hegységben. Oktatók vezetnek falmászást, íjászatot, paintballt, lézeres játékokat és tájékozódási versenyt, főleg csoportoknak, iskoláknak és családoknak, és van étterem meg egy kis kemping is. Minden csak foglalással megy.",
+      "facts": [
+        { "k": "Hol", "v": "Doxa soi o Theos, kb. 2 km-re Kyperountától" },
+        { "k": "Foglalás", "v": "Csak előre, legalább 24 órával korábban" },
+        { "k": "Áprilistól októberig", "v": "8:00–19:00, hétfőn zárva" },
+        { "k": "Novembertől márciusig", "v": "8:30–17:00, hétfőn és kedden, valamint egész februárban zárva" },
+        { "k": "Telefon", "v": "+357 97 772177, +357 99 674126" },
+        { "k": "Kemping", "v": "Áprilistól október végéig" }
+      ],
+      "body": [
+        {
+          "h": "Programok és árak",
+          "ul": [
+            "Mászás traverzfalon és kötélbiztosításos falon, 10 éves kortól: egy óra személyenként 25 € egy-két főnél, 22 € három-öt főnél és 17 € nagyobb csoportnál.",
+            "Íjászat 8 éves kortól: személyenként 10 € egy órára, íjjal, nyílvesszőkkel és védőfelszereléssel.",
+            "Paintball 14 éves kortól, legalább hat játékossal: személyenként 24 € 200 golyóval vagy 30 € 300-zal, a maszk és a védőruha benne van az árban.",
+            "Lézeres játékok, tájékozódási pályák és erdei fejtörők, főleg csoportoknak.",
+            "Elektromos hegyi kerékpárok: vezetett túrák, vagy bérlés napi 40 €-tól egy hardtail kerékpárért."
+          ]
+        },
+        {
+          "h": "Foglalás",
+          "p": [
+            "A parkot szervezett kirándulásokra találták ki: iskolai osztályoknak, cégeknek, születésnapi csoportoknak és nagyobb gyerekes családoknak. Az oktatók minden programot a hozzá való felszereléssel és biztosítással vezetnek. Hívja fel őket, vagy küldje el a honlapon lévő űrlapot legalább 24 órával előre; a foglalás akkor érvényes, amikor a park visszaigazolja. A fenti árak a park honlapjáról valók, 2026 decemberében ellenőriztük őket."
+          ]
+        },
+        {
+          "h": "Kemping és étkezés",
+          "p": [
+            "A fenyők alatti kempingben 15 sátorhely van. Egy éjszaka személyenként 8 € saját sátorral, vagy 15 € a park sátrával és matracával; öt év alatti gyerekeknek ingyenes. Van zuhany, közös konyhasarok, grill és áram. Hálózsákot és zseblámpát hozzon magával.",
+            "Az étterem ciprusi ételeket és házi édességeket kínál, télen a kandalló mellett, nyáron a szabadban. Asztalt érdemes előre telefonon foglalni."
+          ]
+        },
+        {
+          "h": "Odajutás és túraútvonalak",
+          "p": [
+            "A Doxa soi o Theos hágó a Kyperountából Spiliába vezető úton van, kb. 2 km-re Kyperountától. Autó kell hozzá, és télen a hegyi utakon itt hó és jég lehet.",
+            "Két jelzett ösvény indul a park mellől: a Teisia tis Madaris körút közvetlenül a sátrak fölött, és a Doxa soi o Theostól a Madari-gerincen a tűzfigyelő toronyig vezető út. Az Erdészeti Hivatal 2026. december 17-én hó, fagy és földcsuszamlások miatt mindkettőt további intézkedésig lezárta."
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Kell foglalni az Adventure Mountain Parkba?", "a": "Igen. Minden program csak előzetes foglalással vehető igénybe, legalább 24 órával korábban, és a park visszaigazolja az időpontot." },
+        { "q": "Mik a korhatárok?", "a": "Íjászat 8, falmászás 10, paintball 14 éves kortól." },
+        { "q": "Nyitva van a park télen?", "a": "Igen, novembertől márciusig 8:30–17:00 között, de hétfőn és kedden, valamint egész februárban zárva tart." }
+      ]
+    }
+  }
+}

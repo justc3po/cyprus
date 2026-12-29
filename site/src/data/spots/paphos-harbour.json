@@ -1,0 +1,946 @@
+{
+  "id": "paphos-harbour",
+  "tone": "sea",
+  "more": [
+    {
+      "kind": "place",
+      "path": "paphos-mosaics"
+    },
+    {
+      "kind": "place",
+      "path": "paphos-lighthouse"
+    },
+    {
+      "kind": "place",
+      "path": "tombs-of-the-kings"
+    },
+    {
+      "kind": "place",
+      "path": "paphos-old-town"
+    },
+    {
+      "kind": "food",
+      "path": "paphos/pelican-restaurant"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "official",
+      "name": "Visit Cyprus: Pafos (Paphos) Castle (history, hours, ticket)",
+      "url": "https://www.visitcyprus.com/?p=469295",
+      "date": "2026-12"
+    },
+    {
+      "kind": "official",
+      "name": "Deputy Ministry of Tourism: The Medieval Castle of Paphos, audio guide text (cells, stairs, roof, opera, coastal path)",
+      "url": "https://visitcyprus.com/wp-content/uploads/2016/03/The_Medieval_Castle_of_Paphos_afigisi_en.pdf"
+    },
+    {
+      "kind": "guide",
+      "name": "Wikipedia: Paphos Castle",
+      "url": "https://en.wikipedia.org/wiki/Paphos_Castle"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: Paphos gears up for opera at Aphrodite festival",
+      "url": "https://cyprus-mail.com/2026/08/21/paphos-gears-up-for-opera-at-aphrodite-festival",
+      "date": "2026-08-21"
+    },
+    {
+      "kind": "news",
+      "name": "Cyprus Mail: The true story of the Paphos pelican",
+      "url": "https://cyprus-mail.com/2024/09/16/the-true-story-of-the-paphos-pelican/",
+      "date": "2024-09-16"
+    },
+    {
+      "kind": "guide",
+      "name": "Paphos Life: A walk around Paphos harbour",
+      "url": "https://www.paphoslife.com/blog/paphos-harbour-240413/2",
+      "date": "2024-04-20"
+    },
+    {
+      "kind": "official",
+      "name": "Pafos Buses: city and suburbs routes (610 Municipal Market – Kato Paphos Harbour)",
+      "url": "https://pafosbuses.com/pafos-city-suburbs-routes",
+      "date": "2026-12"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: Paphos Castle",
+      "url": "https://www.openstreetmap.org/way/8052789"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: free car park by the castle",
+      "url": "https://www.openstreetmap.org/way/221569926"
+    },
+    {
+      "kind": "map",
+      "name": "OpenStreetMap: the lighthouse and the coastal path",
+      "url": "https://www.openstreetmap.org/way/217500442"
+    }
+  ],
+  "checked": "2026-12-29",
+  "text": {
+    "en": {
+      "seoTitle": "Paphos harbour and castle: ticket, hours, what to see",
+      "desc": "Kato Paphos harbour: the medieval castle (€2.50, hours), its prison cells and roof view, the resident pelican, the seafront walk, parking and buses.",
+      "lead": "The harbour is where Kato Paphos meets the sea: fishing boats, a long promenade and a small stone castle at the end of the quay. Walking here is free; the castle has a small ticket. The Roman mosaics start a few minutes away.",
+      "facts": [
+        {
+          "k": "Harbour",
+          "v": "Free, open at any time"
+        },
+        {
+          "k": "Castle ticket",
+          "v": "€2.50, checked in December 2026"
+        },
+        {
+          "k": "Castle hours",
+          "v": "08:30–19:30 from 16 April to 15 September, 08:30–17:00 the rest of the year"
+        },
+        {
+          "k": "Castle closed",
+          "v": "On public holidays"
+        },
+        {
+          "k": "Phone",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parking",
+          "v": "Free car parks by the castle and the archaeological park"
+        },
+        {
+          "k": "Bus",
+          "v": "610 to the municipal market in the old town"
+        }
+      ],
+      "body": [
+        {
+          "h": "The castle",
+          "p": [
+            "The castle stands at the western end of the harbour, behind a moat that still fills with water in winter. Through the only gate you enter a cross-shaped hall; the four dark rooms off it held long-term prisoners under the Ottomans. Thirty-one steps lead up to the terrace and seventeen more to the roof of the tower, with a view of the harbour, the coast and the hills behind Paphos.",
+            "Most years, in early September, the square in front of the castle becomes an open-air opera stage for the Pafos Aphrodite Festival."
+          ]
+        },
+        {
+          "h": "A bit of history",
+          "p": [
+            "Sources disagree on how old the fort is. The Deputy Ministry of Tourism's website calls it a Byzantine harbour fort rebuilt by the Lusignans; the ministry's own audio guide and Wikipedia say the Lusignans first built it in the 13th century, to replace the castle of Saranta Kolones, which an earthquake destroyed in 1222.",
+            "The Venetians pulled it down shortly before 1570, so that the Ottomans could not use it, and in 1592 the Ottomans rebuilt it, as the marble inscription over the gate says. Under the British it was a salt store until 1935, when it became an ancient monument. A few dozen metres east of the castle lie the ruins of a second medieval fort."
+          ]
+        },
+        {
+          "h": "Along the quay",
+          "p": [
+            "Fishing boats and pleasure boats moor along the promenade, and boat trips leave from the quay. The old stone warehouses round Castle Square are now fish taverns and shops.",
+            "A pelican has lived at the harbour since the late 1960s, and every one has been called Kokos. The present bird came from a zoo in the Netherlands in 2021 and likes to stay near the castle and the Pelican restaurant, whose staff look after it."
+          ]
+        },
+        {
+          "h": "Getting there and parking",
+          "ul": [
+            "There are free car parks next to the castle and outside the archaeological park.",
+            "Kato Paphos bus station is by the harbour. Bus 610 goes up to the municipal market in the old town.",
+            "A paved path runs from the harbour round the headland, past the lighthouse, towards Faros Beach and the Tombs of the Kings."
+          ]
+        },
+        {
+          "h": "Mosaics, lighthouse and old town",
+          "p": [
+            "The entrance to the archaeological park with the Paphos mosaics is a few minutes' walk from the castle, and the lighthouse stands on the hill inside it. The old town of Paphos, with its covered market, is about 3 km uphill."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Paphos harbour free?",
+          "a": "Yes, the harbour and the promenade are free at any time. Only the castle has a ticket, €2.50."
+        },
+        {
+          "q": "Can you go up Paphos Castle?",
+          "a": "Yes. Stairs lead to the terrace and on to the roof of the tower, with a view of the harbour and the coast."
+        },
+        {
+          "q": "Is there still a pelican at Paphos harbour?",
+          "a": "Yes. The present Kokos arrived in 2021 and usually stays near the castle and the Pelican restaurant."
+        }
+      ]
+    },
+    "el": {
+      "seoTitle": "Λιμάνι και κάστρο Πάφου: εισιτήριο, ωράριο, τι να δείτε",
+      "desc": "Το λιμάνι της Κάτω Πάφου: το μεσαιωνικό κάστρο (2,50 €, ωράριο), τα κελιά και η θέα από την ταράτσα, ο πελεκάνος, ο περίπατος, στάθμευση και λεωφορεία.",
+      "lead": "Στο λιμάνι η Κάτω Πάφος συναντά τη θάλασσα: ψαρόβαρκες, ένας μεγάλος παραλιακός περίπατος και ένα μικρό πέτρινο κάστρο στην άκρη της προβλήτας. Η βόλτα εδώ είναι δωρεάν· το κάστρο έχει μικρό εισιτήριο. Τα ρωμαϊκά ψηφιδωτά αρχίζουν λίγα λεπτά πιο πέρα.",
+      "facts": [
+        {
+          "k": "Λιμάνι",
+          "v": "Δωρεάν, ανοιχτό πάντα"
+        },
+        {
+          "k": "Εισιτήριο κάστρου",
+          "v": "2,50 €, έλεγχος Δεκέμβριος 2026"
+        },
+        {
+          "k": "Ωράριο κάστρου",
+          "v": "08:30–19:30 από τις 16 Απριλίου έως τις 15 Σεπτεμβρίου, 08:30–17:00 τον υπόλοιπο χρόνο"
+        },
+        {
+          "k": "Κάστρο κλειστό",
+          "v": "Τις δημόσιες αργίες"
+        },
+        {
+          "k": "Τηλέφωνο",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Στάθμευση",
+          "v": "Δωρεάν χώροι δίπλα στο κάστρο και στο αρχαιολογικό πάρκο"
+        },
+        {
+          "k": "Λεωφορείο",
+          "v": "610 προς τη δημοτική αγορά στην παλιά πόλη"
+        }
+      ],
+      "body": [
+        {
+          "h": "Το κάστρο",
+          "p": [
+            "Το κάστρο στέκεται στη δυτική άκρη του λιμανιού, πίσω από μια τάφρο που ακόμη γεμίζει νερό τον χειμώνα. Από τη μοναδική πύλη μπαίνετε σε μια σταυρόσχημη αίθουσα· τα τέσσερα σκοτεινά δωμάτια γύρω της ήταν κελιά για μακροχρόνιους κρατούμενους στα χρόνια των Οθωμανών. Τριάντα ένα σκαλιά ανεβαίνουν στην ταράτσα και άλλα δεκαεπτά στη στέγη του πύργου, με θέα στο λιμάνι, στην ακτή και στους λόφους πίσω από την Πάφο.",
+            "Τις περισσότερες χρονιές, στις αρχές Σεπτεμβρίου, η πλατεία μπροστά στο κάστρο γίνεται υπαίθρια σκηνή όπερας για το Φεστιβάλ Πάφος Αφροδίτη."
+          ]
+        },
+        {
+          "h": "Λίγη ιστορία",
+          "p": [
+            "Οι πηγές διαφωνούν για την ηλικία του φρουρίου. Η ιστοσελίδα του Υφυπουργείου Τουρισμού το αναφέρει ως βυζαντινό φρούριο του λιμανιού που ξαναχτίστηκε από τους Λουζινιανούς· ο οδηγός ήχου του ίδιου του υφυπουργείου και η Wikipedia γράφουν ότι το έχτισαν πρώτοι οι Λουζινιανοί τον 13ο αιώνα, στη θέση του κάστρου των Σαράντα Κολονών, που κατέστρεψε σεισμός το 1222.",
+            "Οι Βενετοί το γκρέμισαν λίγο πριν από το 1570, για να μην το χρησιμοποιήσουν οι Οθωμανοί, και το 1592 οι Οθωμανοί το ξανάχτισαν, όπως λέει η μαρμάρινη επιγραφή πάνω από την πύλη. Επί Αγγλοκρατίας ήταν αποθήκη αλατιού ως το 1935, όταν κηρύχθηκε αρχαίο μνημείο. Λίγες δεκάδες μέτρα ανατολικά του κάστρου βρίσκονται τα ερείπια ενός δεύτερου μεσαιωνικού φρουρίου."
+          ]
+        },
+        {
+          "h": "Στην προβλήτα",
+          "p": [
+            "Ψαρόβαρκες και σκάφη αναψυχής δένουν κατά μήκος του περιπάτου, και από την προβλήτα ξεκινούν θαλάσσιες εκδρομές. Οι παλιές πέτρινες αποθήκες γύρω από την Πλατεία του Κάστρου είναι σήμερα ψαροταβέρνες και καταστήματα.",
+            "Στο λιμάνι ζει πελεκάνος από τα τέλη της δεκαετίας του 1960, και όλοι λέγονταν Κόκος. Ο σημερινός ήρθε το 2021 από ζωολογικό κήπο της Ολλανδίας και του αρέσει να μένει κοντά στο κάστρο και στο εστιατόριο Pelican, το προσωπικό του οποίου τον φροντίζει."
+          ]
+        },
+        {
+          "h": "Πρόσβαση και στάθμευση",
+          "ul": [
+            "Υπάρχουν δωρεάν χώροι στάθμευσης δίπλα στο κάστρο και έξω από το αρχαιολογικό πάρκο.",
+            "Ο σταθμός λεωφορείων της Κάτω Πάφου είναι στο λιμάνι. Το λεωφορείο 610 ανεβαίνει στη δημοτική αγορά της παλιάς πόλης.",
+            "Ένα πλακόστρωτο μονοπάτι ξεκινά από το λιμάνι, κάνει τον γύρο του ακρωτηρίου, περνά κάτω από τον φάρο και συνεχίζει προς την παραλία Φάρος και τους Τάφους των Βασιλέων."
+          ]
+        },
+        {
+          "h": "Ψηφιδωτά, φάρος και παλιά πόλη",
+          "p": [
+            "Η είσοδος του αρχαιολογικού πάρκου με τα ψηφιδωτά της Πάφου είναι λίγα λεπτά με τα πόδια από το κάστρο, και ο φάρος στέκεται στον λόφο μέσα στο πάρκο. Η παλιά πόλη της Πάφου, με τη σκεπαστή αγορά, είναι περίπου 3 χλμ. πιο πάνω."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Είναι δωρεάν το λιμάνι της Πάφου;",
+          "a": "Ναι, το λιμάνι και ο περίπατος είναι ελεύθεροι πάντα. Εισιτήριο έχει μόνο το κάστρο, 2,50 €."
+        },
+        {
+          "q": "Μπορεί κανείς να ανέβει στο κάστρο της Πάφου;",
+          "a": "Ναι. Σκάλες οδηγούν στην ταράτσα και από εκεί στη στέγη του πύργου, με θέα στο λιμάνι και στην ακτή."
+        },
+        {
+          "q": "Υπάρχει ακόμη πελεκάνος στο λιμάνι της Πάφου;",
+          "a": "Ναι. Ο σημερινός Κόκος ήρθε το 2021 και συνήθως μένει κοντά στο κάστρο και στο εστιατόριο Pelican."
+        }
+      ]
+    },
+    "ru": {
+      "seoTitle": "Гавань и крепость Пафоса: билет, часы, что посмотреть",
+      "desc": "Гавань Като-Пафоса: средневековая крепость (2,50 €, часы), её тюремные камеры и вид с крыши, местный пеликан, набережная, парковка и автобусы.",
+      "lead": "В гавани Като-Пафос выходит к морю: рыбацкие лодки, длинная набережная и маленькая каменная крепость в конце причала. Гулять здесь можно бесплатно, в крепость нужен недорогой билет. Римские мозаики начинаются в нескольких минутах ходьбы.",
+      "facts": [
+        {
+          "k": "Гавань",
+          "v": "Бесплатно, открыта всегда"
+        },
+        {
+          "k": "Билет в крепость",
+          "v": "2,50 €, проверено в декабре 2026 года"
+        },
+        {
+          "k": "Часы крепости",
+          "v": "08:30–19:30 с 16 апреля по 15 сентября, 08:30–17:00 в остальное время года"
+        },
+        {
+          "k": "Крепость закрыта",
+          "v": "В государственные праздники"
+        },
+        {
+          "k": "Телефон",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Парковка",
+          "v": "Бесплатные стоянки у крепости и у археологического парка"
+        },
+        {
+          "k": "Автобус",
+          "v": "610 до муниципального рынка в старом городе"
+        }
+      ],
+      "body": [
+        {
+          "h": "Крепость",
+          "p": [
+            "Крепость стоит в западном конце гавани, за рвом, который зимой до сих пор наполняется водой. Через единственные ворота вы попадаете в крестообразный зал; четыре тёмные комнаты вокруг него при османах служили камерами для осуждённых на долгий срок. Тридцать одна ступенька ведёт на террасу и ещё семнадцать — на крышу башни, откуда видны гавань, побережье и холмы за Пафосом.",
+            "Почти каждый год в начале сентября площадь перед крепостью превращается в оперную сцену под открытым небом: здесь проходит фестиваль «Пафос Афродита»."
+          ]
+        },
+        {
+          "h": "Немного истории",
+          "p": [
+            "Источники расходятся в том, насколько крепость стара. Сайт Министерства туризма называет её византийским портовым фортом, который перестроили Лузиньяны; аудиогид того же министерства и Википедия пишут, что впервые её построили Лузиньяны в XIII веке, на смену замку Саранта-Колонес, разрушенному землетрясением 1222 года.",
+            "Венецианцы снесли её незадолго до 1570 года, чтобы ею не воспользовались османы, а в 1592 году османы её восстановили, о чём говорит мраморная надпись над воротами. При британцах здесь хранили соль до 1935 года, когда крепость объявили памятником древности. В нескольких десятках метров к востоку лежат руины второго средневекового форта."
+          ]
+        },
+        {
+          "h": "Вдоль причала",
+          "p": [
+            "Вдоль набережной стоят рыбацкие лодки и прогулочные суда, от причала отходят морские прогулки. Старые каменные склады вокруг Замковой площади теперь заняты рыбными тавернами и магазинами.",
+            "Пеликан живёт в гавани с конца 1960-х годов, и всех их звали Кокос. Нынешняя птица приехала в 2021 году из зоопарка в Нидерландах и держится у крепости и ресторана Pelican, сотрудники которого за ней ухаживают."
+          ]
+        },
+        {
+          "h": "Как добраться и где парковаться",
+          "ul": [
+            "Бесплатные стоянки есть рядом с крепостью и у входа в археологический парк.",
+            "Автовокзал Като-Пафоса находится у гавани. Автобус 610 идёт наверх, к муниципальному рынку в старом городе.",
+            "Мощёная дорожка идёт от гавани вокруг мыса, мимо маяка, к пляжу Фарос и Гробницам царей."
+          ]
+        },
+        {
+          "h": "Мозаики, маяк и старый город",
+          "p": [
+            "Вход в археологический парк с мозаиками Пафоса в нескольких минутах ходьбы от крепости, а маяк стоит на холме внутри парка. Старый город Пафоса с крытым рынком — примерно в 3 км вверх по склону."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Вход в гавань Пафоса бесплатный?",
+          "a": "Да, гавань и набережная открыты всегда и бесплатно. Билет нужен только в крепость, 2,50 €."
+        },
+        {
+          "q": "Можно ли подняться на крепость Пафоса?",
+          "a": "Да. Лестницы ведут на террасу и дальше на крышу башни, откуда видны гавань и побережье."
+        },
+        {
+          "q": "Живёт ли ещё в гавани Пафоса пеликан?",
+          "a": "Да. Нынешний Кокос появился в 2021 году и обычно держится у крепости и ресторана Pelican."
+        }
+      ]
+    },
+    "he": {
+      "seoTitle": "הנמל והמבצר של פאפוס: כרטיס, שעות ומה לראות",
+      "desc": "הנמל של קאטו פאפוס: המבצר מימי הביניים (€2.50, שעות), תאי הכלא והנוף מהגג, השקנאי של הנמל, הטיילת, חניה ואוטובוסים.",
+      "lead": "בנמל קאטו פאפוס פוגשת את הים: סירות דייגים, טיילת ארוכה ומבצר אבן קטן בקצה המזח. הטיול כאן בחינם, ולמבצר יש כרטיס זול. הפסיפסים הרומיים מתחילים כמה דקות הליכה משם.",
+      "facts": [
+        {
+          "k": "הנמל",
+          "v": "בחינם, פתוח תמיד"
+        },
+        {
+          "k": "כרטיס למבצר",
+          "v": "€2.50, נבדק בדצמבר 2026"
+        },
+        {
+          "k": "שעות המבצר",
+          "v": "08:30–19:30 מ־16 באפריל עד 15 בספטמבר, 08:30–17:00 בשאר השנה"
+        },
+        {
+          "k": "המבצר סגור",
+          "v": "בחגים רשמיים"
+        },
+        {
+          "k": "טלפון",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "חניה",
+          "v": "חניונים בחינם ליד המבצר וליד הפארק הארכאולוגי"
+        },
+        {
+          "k": "אוטובוס",
+          "v": "610 לשוק העירוני בעיר העתיקה"
+        }
+      ],
+      "body": [
+        {
+          "h": "המבצר",
+          "p": [
+            "המבצר עומד בקצה המערבי של הנמל, מאחורי חפיר שעדיין מתמלא מים בחורף. דרך השער היחיד נכנסים לאולם בצורת צלב; ארבעת החדרים החשוכים סביבו שימשו בתקופה העות׳מאנית תאים לאסירים לטווח ארוך. שלושים ואחת מדרגות עולות למרפסת ועוד שבע־עשרה לגג המגדל, עם נוף לנמל, לחוף ולגבעות שמאחורי פאפוס.",
+            "ברוב השנים, בתחילת ספטמבר, הכיכר שלפני המבצר הופכת לבמת אופרה פתוחה של פסטיבל ״פאפוס אפרודיטה״."
+          ]
+        },
+        {
+          "h": "קצת היסטוריה",
+          "p": [
+            "המקורות חלוקים בשאלה כמה ישן המבצר. אתר משרד התיירות מתאר אותו כמבצר נמל ביזנטי שבני לוזיניאן בנו מחדש; מדריך השמע של אותו משרד וויקיפדיה כותבים שבני לוזיניאן בנו אותו לראשונה במאה ה־13, במקום מבצר סרנטה קולונס שרעידת אדמה הרסה ב־1222.",
+            "הוונציאנים הרסו אותו זמן קצר לפני 1570, כדי שהעות׳מאנים לא ישתמשו בו, וב־1592 העות׳מאנים בנו אותו מחדש, כפי שכתוב בכתובת השיש מעל השער. בתקופה הבריטית אוחסן בו מלח עד 1935, אז הוכרז אתר עתיקות. כמה עשרות מטרים מזרחית למבצר נמצאים שרידי מבצר נוסף מימי הביניים."
+          ]
+        },
+        {
+          "h": "לאורך המזח",
+          "p": [
+            "סירות דייגים וסירות נופש קשורות לאורך הטיילת, ומהמזח יוצאים שיטים בים. מחסני האבן הישנים סביב כיכר המבצר הם היום מסעדות דגים וחנויות.",
+            "שקנאי חי בנמל מאז סוף שנות ה־60, וכולם נקראו קוקוס. השקנאי הנוכחי הגיע ב־2021 מגן חיות בהולנד, ונוהג להסתובב ליד המבצר ומסעדת Pelican, שהצוות שלה מטפל בו."
+          ]
+        },
+        {
+          "h": "הגעה וחניה",
+          "ul": [
+            "יש חניונים בחינם ליד המבצר ומחוץ לפארק הארכאולוגי.",
+            "תחנת האוטובוסים של קאטו פאפוס נמצאת ליד הנמל. קו 610 עולה לשוק העירוני בעיר העתיקה.",
+            "שביל סלול יוצא מהנמל, מקיף את הכף, עובר ליד המגדלור וממשיך לחוף פארוס ולקברי המלכים."
+          ]
+        },
+        {
+          "h": "פסיפסים, מגדלור ועיר עתיקה",
+          "p": [
+            "הכניסה לפארק הארכאולוגי עם הפסיפסים של פאפוס נמצאת כמה דקות הליכה מהמבצר, והמגדלור עומד על הגבעה בתוך הפארק. העיר העתיקה של פאפוס, עם השוק המקורה, נמצאת כ־3 ק״מ במעלה הגבעה."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "האם הכניסה לנמל של פאפוס בחינם?",
+          "a": "כן, הנמל והטיילת פתוחים תמיד ובחינם. רק למבצר יש כרטיס, €2.50."
+        },
+        {
+          "q": "אפשר לעלות על המבצר של פאפוס?",
+          "a": "כן. מדרגות עולות למרפסת ומשם לגג המגדל, עם נוף לנמל ולחוף."
+        },
+        {
+          "q": "יש עדיין שקנאי בנמל של פאפוס?",
+          "a": "כן. קוקוס הנוכחי הגיע ב־2021 ובדרך כלל נמצא ליד המבצר ומסעדת Pelican."
+        }
+      ]
+    },
+    "pl": {
+      "seoTitle": "Port i zamek w Pafos: bilet, godziny, co zobaczyć",
+      "desc": "Port w Kato Pafos: średniowieczny zamek (2,50 €, godziny), cele więzienne i widok z dachu, pelikan z portu, promenada, parking i autobusy.",
+      "lead": "W porcie Kato Pafos spotyka się z morzem: łodzie rybackie, długa promenada i mały kamienny zamek na końcu nabrzeża. Spacer jest bezpłatny, a do zamku kupuje się tani bilet. Rzymskie mozaiki zaczynają się kilka minut dalej.",
+      "facts": [
+        {
+          "k": "Port",
+          "v": "Bezpłatnie, otwarty zawsze"
+        },
+        {
+          "k": "Bilet do zamku",
+          "v": "2,50 €, sprawdzone w grudniu 2026"
+        },
+        {
+          "k": "Godziny zamku",
+          "v": "8:30–19:30 od 16 kwietnia do 15 września, 8:30–17:00 w pozostałej części roku"
+        },
+        {
+          "k": "Zamek zamknięty",
+          "v": "W święta państwowe"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parking",
+          "v": "Bezpłatne parkingi przy zamku i przy parku archeologicznym"
+        },
+        {
+          "k": "Autobus",
+          "v": "610 do hali targowej na starym mieście"
+        }
+      ],
+      "body": [
+        {
+          "h": "Zamek",
+          "p": [
+            "Zamek stoi na zachodnim końcu portu, za fosą, która zimą wciąż napełnia się wodą. Przez jedyną bramę wchodzi się do sali na planie krzyża; cztery ciemne pomieszczenia wokół niej za czasów osmańskich były celami dla więźniów z długimi wyrokami. Trzydzieści jeden stopni prowadzi na taras, a kolejne siedemnaście na dach wieży, skąd widać port, wybrzeże i wzgórza za Pafos.",
+            "Prawie co roku na początku września plac przed zamkiem staje się sceną operową pod gołym niebem w ramach festiwalu Pafos Aphrodite."
+          ]
+        },
+        {
+          "h": "Trochę historii",
+          "p": [
+            "Źródła różnią się co do wieku twierdzy. Strona wiceministerstwa turystyki nazywa ją bizantyjskim fortem portowym przebudowanym przez Lusignanów; audioprzewodnik tego samego ministerstwa i Wikipedia podają, że pierwsi zbudowali ją Lusignanowie w XIII wieku w miejsce zamku Saranta Kolones, zniszczonego przez trzęsienie ziemi w 1222 roku.",
+            "Wenecjanie zburzyli ją tuż przed 1570 rokiem, żeby nie mogli jej użyć Osmanowie, a w 1592 roku Osmanowie ją odbudowali, o czym mówi marmurowa inskrypcja nad bramą. Za Brytyjczyków był tu magazyn soli aż do 1935 roku, kiedy zamek uznano za zabytek. Kilkadziesiąt metrów na wschód leżą ruiny drugiego średniowiecznego fortu."
+          ]
+        },
+        {
+          "h": "Wzdłuż nabrzeża",
+          "p": [
+            "Wzdłuż promenady cumują łodzie rybackie i jachty, a z nabrzeża wypływają rejsy. Stare kamienne magazyny wokół Placu Zamkowego to dziś tawerny rybne i sklepy.",
+            "Pelikan mieszka w porcie od końca lat 60., a każdy nosił imię Kokos. Obecny ptak przyjechał w 2021 roku z zoo w Holandii i trzyma się okolic zamku i restauracji Pelican, której pracownicy się nim opiekują."
+          ]
+        },
+        {
+          "h": "Dojazd i parking",
+          "ul": [
+            "Bezpłatne parkingi są obok zamku i przed parkiem archeologicznym.",
+            "Dworzec autobusowy Kato Pafos jest przy porcie. Autobus 610 jedzie pod górę, do hali targowej na starym mieście.",
+            "Utwardzona ścieżka prowadzi z portu dookoła cypla, obok latarni, w stronę plaży Faros i Grobów Królewskich."
+          ]
+        },
+        {
+          "h": "Mozaiki, latarnia i stare miasto",
+          "p": [
+            "Wejście do parku archeologicznego z mozaikami jest kilka minut pieszo od zamku, a latarnia stoi na wzgórzu w parku. Stare miasto Pafos z halą targową leży około 3 km wyżej."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Czy wstęp do portu w Pafos jest bezpłatny?",
+          "a": "Tak, port i promenada są otwarte zawsze i bezpłatnie. Bilet trzeba kupić tylko do zamku: 2,50 €."
+        },
+        {
+          "q": "Czy można wejść na zamek w Pafos?",
+          "a": "Tak. Schody prowadzą na taras i dalej na dach wieży, z widokiem na port i wybrzeże."
+        },
+        {
+          "q": "Czy w porcie w Pafos wciąż jest pelikan?",
+          "a": "Tak. Obecny Kokos przybył w 2021 roku i zwykle przebywa przy zamku i restauracji Pelican."
+        }
+      ]
+    },
+    "de": {
+      "seoTitle": "Hafen und Burg von Paphos: Ticket, Zeiten, Sehenswertes",
+      "desc": "Der Hafen von Kato Paphos: die mittelalterliche Burg (2,50 €, Zeiten), Zellen und Blick vom Dach, der Hafenpelikan, die Promenade, Parken und Busse.",
+      "lead": "Am Hafen trifft Kato Paphos auf das Meer: Fischerboote, eine lange Promenade und eine kleine Steinburg am Ende des Kais. Der Spaziergang kostet nichts, für die Burg gibt es ein günstiges Ticket. Die römischen Mosaiken beginnen wenige Minuten entfernt.",
+      "facts": [
+        {
+          "k": "Hafen",
+          "v": "Frei, jederzeit zugänglich"
+        },
+        {
+          "k": "Ticket Burg",
+          "v": "2,50 €, geprüft im Dezember 2026"
+        },
+        {
+          "k": "Öffnungszeiten Burg",
+          "v": "8:30–19:30 Uhr vom 16. April bis 15. September, 8:30–17:00 Uhr im übrigen Jahr"
+        },
+        {
+          "k": "Burg geschlossen",
+          "v": "An gesetzlichen Feiertagen"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parken",
+          "v": "Kostenlose Parkplätze an der Burg und am archäologischen Park"
+        },
+        {
+          "k": "Bus",
+          "v": "610 zur Markthalle in der Altstadt"
+        }
+      ],
+      "body": [
+        {
+          "h": "Die Burg",
+          "p": [
+            "Die Burg steht am westlichen Ende des Hafens hinter einem Graben, der sich im Winter noch heute mit Wasser füllt. Durch das einzige Tor betritt man eine kreuzförmige Halle; die vier dunklen Räume daneben dienten unter den Osmanen als Zellen für Langzeithäftlinge. Einunddreißig Stufen führen auf die Terrasse und siebzehn weitere auf das Dach des Turms, mit Blick über den Hafen, die Küste und die Hügel hinter Paphos.",
+            "In den meisten Jahren wird der Platz vor der Burg Anfang September zur Freiluftbühne für die Oper des Pafos Aphrodite Festival."
+          ]
+        },
+        {
+          "h": "Ein wenig Geschichte",
+          "p": [
+            "Wie alt die Festung ist, sagen die Quellen unterschiedlich. Die Website des Tourismusministeriums nennt sie ein byzantinisches Hafenfort, das die Lusignans neu bauten; der Audioguide desselben Ministeriums und Wikipedia schreiben, die Lusignans hätten sie im 13. Jahrhundert erstmals errichtet, als Ersatz für die Burg Saranta Kolones, die 1222 ein Erdbeben zerstört hatte.",
+            "Die Venezianer rissen sie kurz vor 1570 ab, damit die Osmanen sie nicht nutzen konnten, und 1592 bauten die Osmanen sie wieder auf, wie die Marmorinschrift über dem Tor sagt. Unter den Briten lagerte hier bis 1935 Salz, dann wurde die Burg zum Baudenkmal erklärt. Einige Dutzend Meter östlich liegen die Ruinen eines zweiten mittelalterlichen Forts."
+          ]
+        },
+        {
+          "h": "Am Kai entlang",
+          "p": [
+            "Fischerboote und Ausflugsschiffe liegen an der Promenade, und vom Kai starten Bootsfahrten. Die alten Steinlagerhäuser rund um den Burgplatz sind heute Fischtavernen und Läden.",
+            "Seit Ende der 1960er-Jahre lebt am Hafen ein Pelikan, und jeder hieß Kokos. Der heutige kam 2021 aus einem Zoo in den Niederlanden und hält sich gern bei der Burg und beim Restaurant Pelican auf, dessen Personal ihn versorgt."
+          ]
+        },
+        {
+          "h": "Anfahrt und Parken",
+          "ul": [
+            "Kostenlose Parkplätze gibt es neben der Burg und vor dem archäologischen Park.",
+            "Der Busbahnhof von Kato Paphos liegt am Hafen. Bus 610 fährt hinauf zur städtischen Markthalle in der Altstadt.",
+            "Ein gepflasterter Weg führt vom Hafen um die Landspitze, am Leuchtturm vorbei, zum Faros Beach und zu den Königsgräbern."
+          ]
+        },
+        {
+          "h": "Mosaiken, Leuchtturm und Altstadt",
+          "p": [
+            "Der Eingang zum archäologischen Park mit den Mosaiken von Paphos liegt wenige Gehminuten von der Burg entfernt, der Leuchtturm steht auf dem Hügel im Park. Die Altstadt von Paphos mit ihrer Markthalle liegt etwa 3 km bergauf."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kostet der Hafen von Paphos Eintritt?",
+          "a": "Nein, Hafen und Promenade sind jederzeit frei zugänglich. Nur die Burg hat ein Ticket, 2,50 €."
+        },
+        {
+          "q": "Kann man auf die Burg von Paphos steigen?",
+          "a": "Ja. Treppen führen auf die Terrasse und weiter auf das Dach des Turms, mit Blick auf Hafen und Küste."
+        },
+        {
+          "q": "Gibt es am Hafen von Paphos noch einen Pelikan?",
+          "a": "Ja. Der heutige Kokos kam 2021 und hält sich meist bei der Burg und beim Restaurant Pelican auf."
+        }
+      ]
+    },
+    "sv": {
+      "seoTitle": "Hamnen och borgen i Pafos: biljett, tider, sevärdheter",
+      "desc": "Hamnen i Kato Pafos: den medeltida borgen (2,50 €, öppettider), fängelsecellerna och utsikten från taket, hamnens pelikan, promenaden, parkering och bussar.",
+      "lead": "I hamnen möter Kato Pafos havet: fiskebåtar, en lång strandpromenad och en liten stenborg längst ut på kajen. Att promenera här kostar inget, borgen har en billig biljett. De romerska mosaikerna börjar några minuter bort.",
+      "facts": [
+        {
+          "k": "Hamnen",
+          "v": "Gratis, alltid öppen"
+        },
+        {
+          "k": "Biljett till borgen",
+          "v": "2,50 €, kontrollerat i december 2026"
+        },
+        {
+          "k": "Borgens öppettider",
+          "v": "8.30–19.30 från 16 april till 15 september, 8.30–17.00 resten av året"
+        },
+        {
+          "k": "Borgen stängd",
+          "v": "På allmänna helgdagar"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parkering",
+          "v": "Gratis parkeringar vid borgen och vid den arkeologiska parken"
+        },
+        {
+          "k": "Buss",
+          "v": "610 till saluhallen i gamla stan"
+        }
+      ],
+      "body": [
+        {
+          "h": "Borgen",
+          "p": [
+            "Borgen står i hamnens västra ände, bakom en vallgrav som fortfarande fylls med vatten på vintern. Genom den enda porten kommer man in i en korsformad hall; de fyra mörka rummen runt den var celler för långtidsfångar under osmanerna. Trettioen trappsteg leder upp till terrassen och ytterligare sjutton upp på tornets tak, med utsikt över hamnen, kusten och kullarna bakom Pafos.",
+            "De flesta år, i början av september, blir torget framför borgen en friluftsscen för opera under Pafos Aphrodite Festival."
+          ]
+        },
+        {
+          "h": "Lite historia",
+          "p": [
+            "Källorna är oense om hur gammal borgen är. Turistministeriets webbplats kallar den ett bysantinskt hamnfort som byggdes om av lusignanerna; ministeriets egen ljudguide och Wikipedia skriver att lusignanerna byggde den först på 1200-talet, i stället för borgen Saranta Kolones som en jordbävning förstörde 1222.",
+            "Venetianarna rev den strax före 1570, så att osmanerna inte skulle kunna använda den, och 1592 byggde osmanerna upp den igen, som marmorinskriften över porten berättar. Under britterna var den saltlager fram till 1935, då den blev fornminne. Några tiotal meter öster om borgen ligger ruinerna av ett andra medeltida fort."
+          ]
+        },
+        {
+          "h": "Längs kajen",
+          "p": [
+            "Fiskebåtar och fritidsbåtar ligger förtöjda längs promenaden, och båtturer avgår från kajen. De gamla stenmagasinen runt Borgtorget är i dag fisktavernor och butiker.",
+            "En pelikan har bott i hamnen sedan slutet av 1960-talet, och alla har hetat Kokos. Den nuvarande kom 2021 från ett zoo i Nederländerna och håller sig gärna nära borgen och restaurangen Pelican, vars personal tar hand om den."
+          ]
+        },
+        {
+          "h": "Hitta hit och parkera",
+          "ul": [
+            "Det finns gratis parkeringar bredvid borgen och utanför den arkeologiska parken.",
+            "Busstationen i Kato Pafos ligger vid hamnen. Buss 610 går upp till den kommunala saluhallen i gamla stan.",
+            "En stenlagd stig går från hamnen runt udden, förbi fyren, mot Faros Beach och Kungagravarna."
+          ]
+        },
+        {
+          "h": "Mosaiker, fyr och gamla stan",
+          "p": [
+            "Entrén till den arkeologiska parken med mosaikerna ligger några minuters promenad från borgen, och fyren står på kullen inne i parken. Gamla stan i Pafos med sin saluhall ligger ungefär 3 km uppför."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kostar det något att besöka hamnen i Pafos?",
+          "a": "Nej, hamnen och promenaden är alltid öppna och gratis. Bara borgen har biljett, 2,50 €."
+        },
+        {
+          "q": "Kan man gå upp i borgen i Pafos?",
+          "a": "Ja. Trappor leder till terrassen och vidare upp på tornets tak, med utsikt över hamnen och kusten."
+        },
+        {
+          "q": "Finns det fortfarande en pelikan i hamnen i Pafos?",
+          "a": "Ja. Den nuvarande Kokos kom 2021 och håller sig oftast nära borgen och restaurangen Pelican."
+        }
+      ]
+    },
+    "ro": {
+      "seoTitle": "Portul și castelul din Paphos: bilet, program, ce vezi",
+      "desc": "Portul din Kato Paphos: castelul medieval (2,50 €, program), celulele și priveliștea de pe acoperiș, pelicanul portului, faleza, parcare și autobuze.",
+      "lead": "În port, Kato Paphos se întâlnește cu marea: bărci de pescari, o faleză lungă și un mic castel de piatră la capătul cheiului. Plimbarea e gratuită, iar castelul are un bilet ieftin. Mozaicurile romane încep la câteva minute de mers.",
+      "facts": [
+        {
+          "k": "Portul",
+          "v": "Gratuit, deschis oricând"
+        },
+        {
+          "k": "Bilet castel",
+          "v": "2,50 €, verificat în decembrie 2026"
+        },
+        {
+          "k": "Program castel",
+          "v": "08:30–19:30 între 16 aprilie și 15 septembrie, 08:30–17:00 în restul anului"
+        },
+        {
+          "k": "Castel închis",
+          "v": "În zilele de sărbătoare legală"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parcare",
+          "v": "Parcări gratuite lângă castel și la parcul arheologic"
+        },
+        {
+          "k": "Autobuz",
+          "v": "610 până la piața municipală din orașul vechi"
+        }
+      ],
+      "body": [
+        {
+          "h": "Castelul",
+          "p": [
+            "Castelul stă la capătul vestic al portului, în spatele unui șanț care iarna încă se umple cu apă. Prin singura poartă intrați într-o sală în formă de cruce; cele patru încăperi întunecate din jurul ei au fost, sub otomani, celule pentru condamnații pe termen lung. Treizeci și una de trepte urcă pe terasă și încă șaptesprezece pe acoperișul turnului, de unde se văd portul, coasta și dealurile din spatele orașului Paphos.",
+            "În cei mai mulți ani, la începutul lui septembrie, piața din fața castelului devine scenă de operă în aer liber pentru Pafos Aphrodite Festival."
+          ]
+        },
+        {
+          "h": "Puțină istorie",
+          "p": [
+            "Sursele nu se înțeleg asupra vârstei fortului. Site-ul Ministerului Turismului îl numește fort bizantin al portului, refăcut de Lusignani; ghidul audio al aceluiași minister și Wikipedia spun că Lusignanii l-au construit prima dată în secolul al XIII-lea, în locul castelului Saranta Kolones, distrus de un cutremur în 1222.",
+            "Venețienii l-au dărâmat cu puțin înainte de 1570, ca otomanii să nu-l poată folosi, iar în 1592 otomanii l-au reconstruit, cum spune inscripția de marmură de deasupra porții. Sub britanici a fost depozit de sare până în 1935, când a devenit monument istoric. La câteva zeci de metri spre est se află ruinele unui al doilea fort medieval."
+          ]
+        },
+        {
+          "h": "De-a lungul cheiului",
+          "p": [
+            "Bărci de pescari și ambarcațiuni de agrement stau ancorate de-a lungul falezei, iar de pe chei pleacă excursii cu barca. Vechile depozite de piatră din jurul Pieței Castelului sunt azi taverne cu pește și magazine.",
+            "Din a doua jumătate a anilor 1960 în port trăiește un pelican, și toți s-au numit Kokos. Cel de acum a venit în 2021 de la o grădină zoologică din Țările de Jos și stă de obicei lângă castel și lângă restaurantul Pelican, al cărui personal are grijă de el."
+          ]
+        },
+        {
+          "h": "Cum ajungi și unde parchezi",
+          "ul": [
+            "Există parcări gratuite lângă castel și în fața parcului arheologic.",
+            "Autogara din Kato Paphos este lângă port. Autobuzul 610 urcă până la piața municipală din orașul vechi.",
+            "O alee pavată pornește din port, ocolește promontoriul, trece pe lângă far și merge spre plaja Faros și Mormintele Regilor."
+          ]
+        },
+        {
+          "h": "Mozaicuri, far și orașul vechi",
+          "p": [
+            "Intrarea în parcul arheologic cu mozaicurile din Paphos este la câteva minute de mers de castel, iar farul stă pe dealul din parc. Orașul vechi din Paphos, cu piața acoperită, este la circa 3 km mai sus."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Intrarea în portul din Paphos este gratuită?",
+          "a": "Da, portul și faleza sunt deschise oricând și gratuit. Doar castelul are bilet, 2,50 €."
+        },
+        {
+          "q": "Se poate urca pe castelul din Paphos?",
+          "a": "Da. Scările duc pe terasă și apoi pe acoperișul turnului, cu priveliște spre port și coastă."
+        },
+        {
+          "q": "Mai există un pelican în portul din Paphos?",
+          "a": "Da. Actualul Kokos a venit în 2021 și stă de obicei lângă castel și restaurantul Pelican."
+        }
+      ]
+    },
+    "fr": {
+      "seoTitle": "Port et château de Paphos : billet, horaires, à voir",
+      "desc": "Le port de Kato Paphos : le château médiéval (2,50 €, horaires), ses cellules et la vue du toit, le pélican du port, la promenade, parking et bus.",
+      "lead": "Au port, Kato Paphos rencontre la mer : bateaux de pêche, longue promenade et petit château de pierre au bout du quai. La balade est gratuite, le château a un billet bon marché. Les mosaïques romaines commencent à quelques minutes à pied.",
+      "facts": [
+        {
+          "k": "Port",
+          "v": "Gratuit, accessible à toute heure"
+        },
+        {
+          "k": "Billet du château",
+          "v": "2,50 €, vérifié en décembre 2026"
+        },
+        {
+          "k": "Horaires du château",
+          "v": "De 8h30 à 19h30 du 16 avril au 15 septembre, de 8h30 à 17h le reste de l'année"
+        },
+        {
+          "k": "Château fermé",
+          "v": "Les jours fériés"
+        },
+        {
+          "k": "Téléphone",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parking",
+          "v": "Parkings gratuits près du château et du parc archéologique"
+        },
+        {
+          "k": "Bus",
+          "v": "610 jusqu'au marché municipal de la vieille ville"
+        }
+      ],
+      "body": [
+        {
+          "h": "Le château",
+          "p": [
+            "Le château se dresse à l'extrémité ouest du port, derrière un fossé qui se remplit encore d'eau en hiver. Par l'unique porte, on entre dans une salle en forme de croix ; les quatre pièces sombres qui l'entourent servaient de cellules aux condamnés à de longues peines sous les Ottomans. Trente et une marches mènent à la terrasse et dix-sept de plus au toit de la tour, avec vue sur le port, la côte et les collines derrière Paphos.",
+            "La plupart des années, début septembre, la place devant le château devient une scène d'opéra en plein air pour le Pafos Aphrodite Festival."
+          ]
+        },
+        {
+          "h": "Un peu d'histoire",
+          "p": [
+            "Les sources ne s'accordent pas sur l'âge du fort. Le site du ministère du Tourisme parle d'un fort portuaire byzantin reconstruit par les Lusignan ; le guide audio du même ministère et Wikipédia disent que les Lusignan l'ont construit pour la première fois au XIIIe siècle, pour remplacer le château de Saranta Kolones, détruit par un séisme en 1222.",
+            "Les Vénitiens l'ont démoli peu avant 1570, pour que les Ottomans ne puissent pas s'en servir, et en 1592 les Ottomans l'ont reconstruit, comme le dit l'inscription de marbre au-dessus de la porte. Sous les Britanniques, il a servi d'entrepôt à sel jusqu'en 1935, date à laquelle il est devenu monument historique. À quelques dizaines de mètres à l'est se trouvent les ruines d'un second fort médiéval."
+          ]
+        },
+        {
+          "h": "Le long du quai",
+          "p": [
+            "Bateaux de pêche et bateaux de plaisance sont amarrés le long de la promenade, et des excursions en mer partent du quai. Les anciens entrepôts de pierre autour de la place du Château abritent aujourd'hui des tavernes de poisson et des boutiques.",
+            "Un pélican vit au port depuis la fin des années 1960, et tous se sont appelés Kokos. L'actuel est arrivé en 2021 d'un zoo des Pays-Bas et reste volontiers près du château et du restaurant Pelican, dont le personnel s'en occupe."
+          ]
+        },
+        {
+          "h": "Accès et stationnement",
+          "ul": [
+            "Il y a des parkings gratuits à côté du château et devant le parc archéologique.",
+            "La gare routière de Kato Paphos est sur le port. Le bus 610 monte jusqu'au marché municipal de la vieille ville.",
+            "Un chemin pavé part du port, fait le tour du cap, passe au pied du phare et continue vers la plage de Faros et les Tombeaux des Rois."
+          ]
+        },
+        {
+          "h": "Mosaïques, phare et vieille ville",
+          "p": [
+            "L'entrée du parc archéologique et de ses mosaïques est à quelques minutes à pied du château, et le phare se dresse sur la colline à l'intérieur du parc. La vieille ville de Paphos, avec son marché couvert, est à environ 3 km en montée."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le port de Paphos est-il gratuit ?",
+          "a": "Oui, le port et la promenade sont accessibles gratuitement à toute heure. Seul le château est payant : 2,50 €."
+        },
+        {
+          "q": "Peut-on monter sur le château de Paphos ?",
+          "a": "Oui. Des escaliers mènent à la terrasse puis au toit de la tour, avec vue sur le port et la côte."
+        },
+        {
+          "q": "Y a-t-il encore un pélican au port de Paphos ?",
+          "a": "Oui. L'actuel Kokos est arrivé en 2021 et reste en général près du château et du restaurant Pelican."
+        }
+      ]
+    },
+    "hu": {
+      "seoTitle": "Paphos kikötője és vára: jegy, nyitvatartás, látnivalók",
+      "desc": "Kato Paphos kikötője: a középkori vár (2,50 €, nyitvatartás), a cellák és a kilátás a tetőről, a kikötő pelikánja, a sétány, parkolás és buszok.",
+      "lead": "A kikötőben találkozik Kato Paphos a tengerrel: halászcsónakok, hosszú tengerparti sétány és egy kis kővár a móló végén. A séta ingyenes, a várba olcsó jegy kell. A római mozaikok pár perc sétára kezdődnek.",
+      "facts": [
+        {
+          "k": "Kikötő",
+          "v": "Ingyenes, mindig nyitva"
+        },
+        {
+          "k": "Várjegy",
+          "v": "2,50 €, ellenőrizve 2026 decemberében"
+        },
+        {
+          "k": "A vár nyitvatartása",
+          "v": "Április 16-tól szeptember 15-ig 8:30–19:30, az év többi részében 8:30–17:00"
+        },
+        {
+          "k": "A vár zárva",
+          "v": "Hivatalos ünnepnapokon"
+        },
+        {
+          "k": "Telefon",
+          "v": "+357 26 306 217"
+        },
+        {
+          "k": "Parkolás",
+          "v": "Ingyenes parkolók a várnál és a régészeti parknál"
+        },
+        {
+          "k": "Busz",
+          "v": "610 az óvárosi vásárcsarnokhoz"
+        }
+      ],
+      "body": [
+        {
+          "h": "A vár",
+          "p": [
+            "A vár a kikötő nyugati végén áll, egy vizesárok mögött, amely télen ma is megtelik vízzel. Az egyetlen kapun át egy kereszt alakú terembe jutunk; a körülötte lévő négy sötét helyiség az oszmán korban a hosszú büntetésüket töltő rabok cellája volt. Harmincegy lépcső vezet a teraszra, és további tizenhét a torony tetejére, ahonnan látszik a kikötő, a part és a Paphos mögötti dombok.",
+            "A legtöbb évben, szeptember elején a vár előtti tér a Pafos Aphrodite Festival szabadtéri operaszínpadává válik."
+          ]
+        },
+        {
+          "h": "Egy kis történelem",
+          "p": [
+            "A források nem értenek egyet abban, milyen régi az erőd. A Turisztikai Minisztérium honlapja bizánci kikötői erődnek nevezi, amelyet a Lusignanok újjáépítettek; ugyanennek a minisztériumnak az audioguide-ja és a Wikipédia szerint a Lusignanok építették először a 13. században, a Saranta Kolones vár helyett, amelyet egy földrengés 1222-ben lerombolt.",
+            "A velenceiek röviddel 1570 előtt lebontották, hogy az oszmánok ne használhassák, 1592-ben pedig az oszmánok újjáépítették, ahogy a kapu feletti márványfelirat mondja. A brit uralom alatt 1935-ig sóraktár volt, ekkor műemlékké nyilvánították. A vártól néhány tucat méterre keletre egy második középkori erőd romjai fekszenek."
+          ]
+        },
+        {
+          "h": "A móló mentén",
+          "p": [
+            "A sétány mentén halászcsónakok és kedvtelési hajók horgonyoznak, a mólóról hajókirándulások indulnak. A Vár tér körüli régi kőraktárakban ma halas taverna és üzletek vannak.",
+            "Az 1960-as évek vége óta pelikán él a kikötőben, és mindegyiket Kokosnak hívták. A mostani 2021-ben érkezett egy hollandiai állatkertből, és szívesen tartózkodik a vár és a Pelican étterem közelében, amelynek dolgozói gondoskodnak róla."
+          ]
+        },
+        {
+          "h": "Megközelítés és parkolás",
+          "ul": [
+            "Ingyenes parkolók vannak a vár mellett és a régészeti park előtt.",
+            "Kato Paphos buszpályaudvara a kikötőnél van. A 610-es busz felmegy az óvárosi városi vásárcsarnokhoz.",
+            "Burkolt ösvény vezet a kikötőből a földnyelv körül, a világítótorony mellett, a Faros strand és a Királysírok felé."
+          ]
+        },
+        {
+          "h": "Mozaikok, világítótorony és óváros",
+          "p": [
+            "A paphosi mozaikokat őrző régészeti park bejárata pár perc sétára van a vártól, a világítótorony pedig a park dombján áll. Paphos óvárosa a fedett vásárcsarnokkal kb. 3 km-re van, felfelé."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ingyenes a paphosi kikötő?",
+          "a": "Igen, a kikötő és a sétány mindig szabadon látogatható. Csak a várba kell jegy, 2,50 €."
+        },
+        {
+          "q": "Fel lehet menni a paphosi várra?",
+          "a": "Igen. Lépcsők vezetnek a teraszra, onnan a torony tetejére, ahonnan látszik a kikötő és a part."
+        },
+        {
+          "q": "Él még pelikán a paphosi kikötőben?",
+          "a": "Igen. A mostani Kokos 2021-ben érkezett, és általában a vár és a Pelican étterem környékén tartózkodik."
+        }
+      ]
+    }
+  }
+}
