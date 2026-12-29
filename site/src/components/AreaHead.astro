@@ -1,13 +1,13 @@
 ---
 // The start of an area in a section's list: a wide photo with the area's title and how many places it has.
-import { Picture } from "astro:assets";
+import Photo from "./Photo.astro";
 import type { ImageMetadata } from "astro";
 import { fmt, type Lang } from "../lib/climate";
 interface Props { id: string; title: string; n: number; lang: Lang; img?: ImageMetadata; pos?: string; eager?: boolean }
 const { id, title, n, lang, img, pos, eager } = Astro.props;
 ---
 <div class="ahead">
-  {img && <Picture src={img} alt="" formats={["avif"]} fallbackFormat="webp" quality={42} widths={[400, 560, 760, 1000, 1400]} sizes="(max-width: 860px) 75vw, min(100vw, 1240px)" loading={eager ? "eager" : "lazy"} decoding="async" style={pos ? `object-position:${pos}` : undefined} />}
+  {img && <Photo src={img} alt="" sizes="(max-width: 860px) 75vw, min(100vw, 1240px)" loading={eager ? "eager" : "lazy"} decoding="async" style={pos ? `object-position:${pos}` : undefined} />}
   <h2 id={id}>{title}</h2>
   <b aria-hidden="true" data-count>{fmt(n, lang)}</b>
 </div>

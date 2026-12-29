@@ -3,7 +3,7 @@
 // Halifax (huge place name over the photo, "welcome" block, rounded photo cards, wave edges, green band) and Tourism
 // Kelowna (season switcher with big type and a yellow circle). Every number is computed from the site's data.
 import { byOrder, type SectionId } from "../data/sections";
-import { Picture } from "astro:assets";
+import Photo from "../components/Photo.astro";
 import type { ImageMetadata } from "astro";
 import Base from "../layouts/Base.astro";
 import { T, PLACES, BASE, islandMonth, fmt, nm, val, urlHome, urlMonth, urlPlace, urlPortal, placeByName, type Lang, type Place } from "../lib/climate";
@@ -227,7 +227,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
 ---
 <Base lang={lang} title={h.seoTitle} description={h.desc(F(PLACES.length))} path={urlPortal(lang)} alt={alts(urlPortal)} jsonld={[site, orgLd(Astro.site)]} shell="home">
   <section class="hero" aria-labelledby="hero-h">
-    <Picture class="hero-img" src={hero.src} alt={hero.alt} formats={["avif"]} fallbackFormat="webp" widths={[640, 960, 1280, 1600, 2000, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
+    <Photo big class="hero-img" src={hero.src} alt={hero.alt} sizes="100vw" loading="eager" fetchpriority="high" />
     <div class="hero-in">
       <p class="hero-kick">{h.heroKicker}</p>
       <h1 id="hero-h" class="hero-word" style={fit(t.home, lang)}>{t.home}</h1>
@@ -251,7 +251,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {entries.map((e, i) => (
           <li>
             <a class="tile" href={e.href}>
-              <Picture class="tile-img" src={e.photo.src} alt={e.photo.alt} formats={["avif"]} fallbackFormat="webp" widths={[400, 640, 900]} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : grid === "five ten" ? "(max-width: 1000px) 50vw, 20vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
+              <Photo class="tile-img" src={e.photo.src} alt={e.photo.alt} sizes={grid === "four" ? (i === 0 ? "(max-width: 640px) 100vw, 50vw" : "(max-width: 640px) 50vw, 25vw") : grid === "quad" ? "(max-width: 640px) 50vw, 25vw" : grid === "three" ? "(max-width: 640px) 50vw, 33vw" : grid === "five ten" ? "(max-width: 1000px) 50vw, 20vw" : "(max-width: 520px) 100vw, (max-width: 1000px) 33vw, 20vw"} />
               <h3 style={fit(e.title, lang)}>{tail(e.title)[0]}<span class="lw">{tail(e.title)[1]}</span></h3>
               <p>{e.desc}</p>
             </a>
@@ -309,7 +309,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {seasons.map((s) => (
           <div class="spanel" data-spanel={s.i} hidden={s.i !== cur}>
             <div class="sphoto">
-              <Picture src={s.photo.src} alt={s.photo.alt} formats={["avif"]} fallbackFormat="webp" widths={[480, 800, 1200]} sizes="(max-width: 900px) 100vw, 55vw" />
+              <Photo src={s.photo.src} alt={s.photo.alt} sizes="(max-width: 900px) 100vw, 55vw" />
               <a class="sun" href={urlMonth(lang, s.ms[1])}><span>{h.seeMonth(t.monthName[s.ms[1]])}</span><b aria-hidden="true">{fwd}</b></a>
             </div>
             <div class="stext">
@@ -337,7 +337,7 @@ const tail = (s: string) => { const i = s.lastIndexOf(" "); return i < 0 ? ["", 
         {towns.map(({ p, photo: ph, counts }) => (
           <li>
             <a class="tile" href={urlPlace(lang, p)}>
-              <Picture class="tile-img" src={ph.src} alt={ph.alt} formats={["avif"]} fallbackFormat="webp" widths={[320, 480, 720]} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
+              <Photo class="tile-img" src={ph.src} alt={ph.alt} sizes="(max-width: 560px) 50vw, (max-width: 1000px) 33vw, 16vw" />
               <h3 style={fit(nm(p, lang), lang)}>{tail(nm(p, lang))[0]}<span class="lw">{tail(nm(p, lang))[1]}</span></h3>
               <p class="tt"><span>{t.months[6]} <b>{F(val(p, 6, "tx"))}°</b></span><span>{t.months[0]} <b>{F(val(p, 0, "tx"))}°</b></span></p>
               {counts && <p class="tc">{counts}</p>}

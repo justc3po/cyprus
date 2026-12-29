@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
-import { existsSync, renameSync, rmdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, renameSync, rmdirSync, unlinkSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import langs from "./src/i18n/langs.json" with { type: "json" };
 
@@ -29,6 +29,23 @@ export default defineConfig({
           }
           // Cloudflare Pages redirects: written by src/pages/redirects-cf.txt.ts, served as /_redirects.
           if (existsSync(`${out}redirects-cf.txt`)) renameSync(`${out}redirects-cf.txt`, `${out}_redirects`);
+        },
+      },
+    },
+    // Cloudflare Pages counts every file of the site (20,000 at most on the free plan). Pictures that no page, stylesheet or
+    // script points to are dropped after the build: preview pictures (og/) of places that have no page, and the original
+    // photos Astro copies because src/lib/og.ts reads their address. Only pictures go, never scripts, styles or fonts.
+    {
+      name: "drop-unused-pictures",
+      hooks: {
+        "astro:build:done": ({ dir, logger }) => {
+          const out = fileURLToPath(dir), used = new Set(), /** @type {string[]} */ pics = [], pic = /\.(avif|webp|jpe?g|png|gif)$/i;
+          /** @param {string} d */
+          const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const f = `${d}${e.name}`; if (e.isDirectory()) walk(`${f}/`); else if (/\.(html|css|js|mjs|xml|json|txt|webmanifest|svg)$|^_(redirects|headers)$/.test(e.name)) { for (const m of readFileSync(f, "utf8").matchAll(/[\w.~-]+\.(?:avif|webp|jpe?g|png|gif)\b/gi)) used.add(m[0]); } } };
+          walk(out);
+          for (const sub of ["_astro/", "og/"]) if (existsSync(`${out}${sub}`)) for (const n of readdirSync(`${out}${sub}`)) if (pic.test(n) && !used.has(n)) pics.push(`${out}${sub}${n}`);
+          for (const f of pics) unlinkSync(f);
+          logger.info(`dropped ${pics.length} pictures no page uses`);
         },
       },
     },

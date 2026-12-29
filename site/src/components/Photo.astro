@@ -1,0 +1,23 @@
+---
+// A photo of a section, a town or an area (section tops, area heads, the home page), in one set of sizes for the whole
+// site: AVIF at the widths below and a single WebP for browsers without AVIF. Before, every component asked Astro's
+// <Picture> for its own widths and a WebP per width, so one photo came out in up to 23 files; Cloudflare Pages counts
+// every file (20,000 at most on the free plan), and the browser picks the nearest width just as well from one ladder.
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import type { HTMLAttributes } from "astro/types";
+type Props = Omit<HTMLAttributes<"img">, "src" | "srcset" | "width" | "height"> & {
+  src: ImageMetadata; alt: string; sizes: string;
+  /** only the home page's hero, which runs the full width of large screens, adds bigger steps */
+  big?: boolean;
+};
+const LADDER = [400, 560, 760, 1000, 1400], BIG = [2000, 2400];
+const { src, alt, sizes, big, loading = "lazy", decoding = "async", ...rest } = Astro.props;
+const fit = (big ? [...LADDER, ...BIG] : LADDER).filter((w) => w <= src.width);
+const widths = fit.length ? fit : [src.width];
+const avif = await Promise.all(widths.map((width) => getImage({ src, width, format: "avif", quality: 42 })));
+const fb = await getImage({ src, width: Math.min(src.width, 1400), format: "webp", quality: 42 });
+// Astro's scoped-style attributes (data-astro-cid-*) go on the <picture> as well, as <Picture> did.
+const scope = Object.fromEntries(Object.entries(rest).filter(([k]) => k.startsWith("data-astro-cid")));
+---
+<picture {...scope}><source type="image/avif" srcset={avif.map((a, i) => `${a.src} ${widths[i]}w`).join(", ")} sizes={sizes} /><img src={fb.src} alt={alt} loading={loading} decoding={decoding} width={src.width} height={src.height} {...rest} /></picture>

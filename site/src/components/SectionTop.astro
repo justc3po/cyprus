@@ -3,7 +3,7 @@
 // On a list page it has a round button that jumps to the table (or another overview). On a place's page (`place`) the
 // photo is the place's own (lib/covers.ts), or its drawing (the page must hold <Arts>), and the slot holds the buttons.
 // Goes into the layout's "top" slot, above the page frame.
-import { Picture } from "astro:assets";
+import Photo from "./Photo.astro";
 import type { ImageMetadata } from "astro";
 import type { Cover } from "../lib/covers";
 import { T, type Lang } from "../lib/climate";
@@ -22,7 +22,7 @@ const t = T[lang];
     <div class="shead">
       <div class="spic" data-art={!cover && !img && art ? arttone : undefined}>
         {cover ? <picture><source type="image/avif" srcset={[`${cover.small} 400w`, `${cover.big} 640w`, ...(cover.wide ? [`${cover.wide} 1000w`] : [])].join(", ")} sizes="(max-width: 860px) 72vw, 50vw" /><img src={cover.webp} alt={alt} width="560" height="315" loading="eager" fetchpriority="high" /></picture>
-          : img ? <Picture src={img} alt={alt} formats={["avif"]} fallbackFormat="webp" quality={42} widths={[400, 560, 760, 1000, 1400]} sizes="(max-width: 860px) 72vw, 50vw" loading="eager" fetchpriority="high" style={pos ? `object-position:${pos}` : undefined} />
+          : img ? <Photo src={img} alt={alt} sizes="(max-width: 860px) 72vw, 50vw" loading="eager" fetchpriority="high" style={pos ? `object-position:${pos}` : undefined} />
           : art && <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href={`#art-${art}`} /></svg>}
       </div>
       <nav class="crumbs" aria-label={t.ui.breadcrumbs}>
