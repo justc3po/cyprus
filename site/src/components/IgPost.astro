@@ -37,7 +37,7 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
   .ig-meta { font-size: 13px; color: var(--muted) }
   :global(.igstrip) { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; align-items: flex-start }
   :global(.ig-solo) { flex: 0 0 min(340px, 86vw); scroll-snap-align: start; width: auto }
-  :global(.ig-more) { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; font: 600 15px/1.25 var(--font-body); color: var(--ink); background: var(--surface); text-decoration: none }
+  :global(.ig-more) { display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; margin: 0; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; font: 600 15px/1.25 var(--font-body); color: var(--ink); background: var(--surface); text-decoration: none }
   :global(.ig-more:hover) { border-color: #c13584; color: #c13584 }
   :global(.ig-more svg) { flex-shrink: 0; color: #c13584 }
   :global(.ig-frame) { flex: 0 0 min(340px, 86vw); scroll-snap-align: start; height: 560px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; display: block }
@@ -86,20 +86,25 @@ const date = p.date ? new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric",
       });
       list.replaceWith(strip);
       strip.querySelectorAll("iframe").forEach((f) => { if (f.contentWindow) frames.set(f.contentWindow, f); });
-      // Under the posts: a search on Instagram for "cyprus <name>" (the English name, without a note in brackets), for
-      // those who want more than our few posts. The button carries the name (data-n, as the page writes it) and the query.
-      const n = b.dataset.n, q = b.dataset.q?.replace(/\s*\([^)]*\)/g, "").trim();
-      if (n && q) {
+      // In the button's place, under the section's heading and above the posts: the Instagram hashtag of the place's
+      // English name with "cyprus" (without a note in brackets, letters and digits only: "Avakas Gorge" ->
+      // #avakasgorgecyprus; a name that already has Cyprus in it gets no second one), for those who want more than our few
+      // posts. "cyprus" keeps names that are common words (Alley, Cinema, Leila) to posts from here. A hashtag link, not a
+      // search one: the Instagram app on a phone opens a search link on an empty search, and a page shows one tag only; on
+      // a computer the site turns the tag link into a search for the tag. The button carries the name (data-n, as the page
+      // writes it) and the English name (data-q).
+      const n = b.dataset.n, base = (b.dataset.q ?? "").replace(/\s*\([^)]*\)/g, "").replace(/&/g, "and").normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g, "");
+      const tag = base && (base.includes("cyprus") ? base : `${base}cyprus`);
+      if (n && tag) {
         const a = document.createElement("a");
         a.className = "ig-more";
-        a.href = `https://www.instagram.com/explore/search/keyword/?q=${encodeURIComponent(`cyprus ${q}`)}`;
+        a.href = `https://www.instagram.com/explore/tags/${tag}/`;
         a.target = "_blank";
         a.rel = "noopener";
         a.innerHTML = b.querySelector("svg")?.outerHTML ?? "";
         a.append((MORE[document.documentElement.lang] ?? MORE.en)(n));
-        strip.after(a);
-      }
-      b.remove();
+        b.replaceWith(a);
+      } else b.remove();
     });
   });
   // Arrived from a list card's "Show photos" (components/CardActs.astro): that click was the visitor's go-ahead, so the
