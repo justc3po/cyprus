@@ -111,6 +111,14 @@
       }
     },
     {
+      "id": "turtle-beach",
+      "name": "Turtle Beach, Konnos",
+      "ref": {
+        "kind": "beach",
+        "path": "ayia-napa/turtle-beach"
+      }
+    },
+    {
       "id": "agios-georgios",
       "name": "Agios Georgios, Peyia",
       "ref": {
@@ -304,7 +312,7 @@
     }
   ],
   "date": "2026-12-27",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "text": {
     "en": {
       "crumb": "Sea turtles",
@@ -478,6 +486,15 @@
           "k": "Between Protaras and Cape Greco. Turtles in the water",
           "p": [
             "Look by the seagrass next to the small rocky beach beside the main one. A snorkelling guide describes tour boats that feed turtles here. That has been illegal since March 2026, so say no to any trip that offers it."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "turtle-beach": {
+          "k": "Next to Konnos, towards Cyclops Cave. Turtles in the water",
+          "p": [
+            "A small wild cove about 350 m from Konnos along a rocky shore path, with no sunbeds and no café. A snorkelling guide met four turtles here, two of them only 20–30 m off the beach in 2–3 m of water."
           ],
           "chips": [
             "Snorkelling"
@@ -741,6 +758,15 @@
             "Снорклинг"
           ]
         },
+        "turtle-beach": {
+          "k": "Рядом с Коннос, в сторону пещеры Циклопа. Черепахи в воде",
+          "p": [
+            "Маленькая дикая бухта примерно в 350 м от Коннос по каменистой береговой тропе, без лежаков и кафе. Автор путеводителя по снорклингу встретил здесь четырёх черепах, две из них были всего в 20–30 м от берега на глубине 2–3 м."
+          ],
+          "chips": [
+            "Снорклинг"
+          ]
+        },
         "agios-georgios": {
           "k": "К северу от Корал-Бэй. Черепахи в воде",
           "p": [
@@ -994,6 +1020,15 @@
           "k": "Ανάμεσα στον Πρωταρά και το Κάβο Γκρέκο. Χελώνες στο νερό",
           "p": [
             "Ψάξτε κοντά στα θαλάσσια λιβάδια, στη μικρή βραχώδη παραλία δίπλα στην κύρια. Ένας οδηγός για snorkelling περιγράφει τουριστικά σκάφη που ταΐζουν εδώ τις χελώνες. Από τον Μάρτιο του 2026 αυτό είναι παράνομο, γι' αυτό πείτε όχι σε όποια εκδρομή το προσφέρει."
+          ],
+          "chips": [
+            "Snorkelling"
+          ]
+        },
+        "turtle-beach": {
+          "k": "Δίπλα στον Κόννο, προς το Σπήλαιο του Κύκλωπα. Χελώνες στο νερό",
+          "p": [
+            "Μικρός άγριος όρμος περίπου 350 μ. από τον Κόννο, από ένα βραχώδες μονοπάτι κατά μήκος της ακτής, χωρίς ξαπλώστρες και καφέ. Ένας οδηγός για snorkelling συνάντησε εδώ τέσσερις χελώνες, δύο από αυτές μόλις 20–30 μ. από την παραλία, σε νερό βάθους 2–3 μ."
           ],
           "chips": [
             "Snorkelling"
@@ -1257,6 +1292,15 @@
             "שנורקלינג"
           ]
         },
+        "turtle-beach": {
+          "k": "ליד קונוס, לכיוון מערת הקיקלופ. צבים במים",
+          "p": [
+            "מפרצון פראי קטן כ־350 מ' מקונוס בשביל חוף סלעי, בלי מיטות שיזוף ובלי בית קפה. מדריך שנורקלינג פגש כאן ארבעה צבים, שניים מהם רק 20–30 מ' מהחוף בעומק 2–3 מ'."
+          ],
+          "chips": [
+            "שנורקלינג"
+          ]
+        },
         "agios-georgios": {
           "k": "צפונית לקורל ביי. צבים במים",
           "p": [
@@ -1510,6 +1554,15 @@
           "k": "Między Protaras a przylądkiem Greco. Żółwie w wodzie",
           "p": [
             "Szukaj ich przy trawie morskiej, obok małej skalistej plaży sąsiadującej z główną. Jeden z przewodników po snorkelingu opisuje łodzie wycieczkowe, z których karmi się tu żółwie. Od marca 2026 roku jest to nielegalne, więc odmów, jeśli ktoś proponuje taki rejs."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
+        "turtle-beach": {
+          "k": "Obok Konnos, w stronę Jaskini Cyklopa. Żółwie w wodzie",
+          "p": [
+            "Mała dzika zatoczka około 350 m od Konnos kamienistą ścieżką wzdłuż brzegu, bez leżaków i kawiarni. Autor przewodnika po snorkelingu spotkał tu cztery żółwie, dwa z nich tylko 20–30 m od plaży na głębokości 2–3 m."
           ],
           "chips": [
             "Snorkeling"
@@ -1773,6 +1826,15 @@
             "Schnorcheln"
           ]
         },
+        "turtle-beach": {
+          "k": "Neben Konnos, in Richtung Zyklopenhöhle. Schildkröten im Wasser",
+          "p": [
+            "Eine kleine wilde Bucht etwa 350 m von Konnos über einen felsigen Uferpfad, ohne Liegen und ohne Café. Ein Schnorchelführer berichtet hier von vier Schildkröten, zwei davon nur 20–30 m vor dem Strand in 2–3 m Tiefe."
+          ],
+          "chips": [
+            "Schnorcheln"
+          ]
+        },
         "agios-georgios": {
           "k": "Nördlich der Coral Bay. Schildkröten im Wasser",
           "p": [
@@ -2026,6 +2088,15 @@
           "k": "Mellan Protaras och Kap Greco. Sköldpaddor i vattnet",
           "p": [
             "Titta vid sjögräset utanför den lilla klippiga stranden bredvid huvudstranden. En snorkelguide beskriver turbåtar som matar sköldpaddor här. Det är olagligt sedan mars 2026, så tacka nej till alla turer som erbjuder det."
+          ],
+          "chips": [
+            "Snorkling"
+          ]
+        },
+        "turtle-beach": {
+          "k": "Intill Konnos, mot Kyklopens grotta. Sköldpaddor i vattnet",
+          "p": [
+            "En liten vild vik omkring 350 m från Konnos längs en stenig strandstig, utan solstolar och kafé. En snorklingsguide mötte fyra sköldpaddor här, två av dem bara 20–30 m från stranden på 2–3 m djup."
           ],
           "chips": [
             "Snorkling"
@@ -2289,6 +2360,15 @@
             "Snorkeling"
           ]
         },
+        "turtle-beach": {
+          "k": "Lângă Konnos, spre Peștera Ciclopului. Țestoase în apă",
+          "p": [
+            "Un golfuleț mic și sălbatic la circa 350 m de Konnos, pe o potecă stâncoasă de-a lungul țărmului, fără șezlonguri și fără cafenea. Un ghid de snorkeling descrie aici patru țestoase, două dintre ele la doar 20–30 m de plajă, la 2–3 m adâncime."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
         "agios-georgios": {
           "k": "La nord de Coral Bay. Țestoase în apă",
           "p": [
@@ -2547,6 +2627,15 @@
             "Snorkeling"
           ]
         },
+        "turtle-beach": {
+          "k": "À côté de Konnos, vers la grotte du Cyclope. Des tortues dans l'eau",
+          "p": [
+            "Une petite crique sauvage à environ 350 m de Konnos par un sentier rocheux le long du rivage, sans transats ni café. Un guide de snorkeling y a croisé quatre tortues, dont deux à seulement 20–30 m de la plage, par 2–3 m de fond."
+          ],
+          "chips": [
+            "Snorkeling"
+          ]
+        },
         "agios-georgios": {
           "k": "Au nord de Coral Bay. Tortues dans l'eau",
           "p": [
@@ -2800,6 +2889,15 @@
           "k": "Protaras és Cape Greko között. Teknősök a vízben",
           "p": [
             "A fő strand melletti kis sziklás partnál, a tengerifű közelében keresse őket. Egy sznorkelezős útikalauz kirándulóhajókról ír, amelyek itt teknősöket etetnek. Ez 2026 márciusa óta törvénytelen, ezért ne menjen olyan kirándulásra, ahol ilyet kínálnak."
+          ],
+          "chips": [
+            "Sznorkelezés"
+          ]
+        },
+        "turtle-beach": {
+          "k": "Konnos mellett, a Küklopsz-barlang felé. Teknősök a vízben",
+          "p": [
+            "Kis vad öböl mintegy 350 m-re Konnostól, sziklás parti ösvényen, napágyak és kávézó nélkül. Egy sznorkelkalauz szerzője négy teknőst látott itt, kettőt közülük mindössze 20–30 m-re a parttól, 2–3 m mély vízben."
           ],
           "chips": [
             "Sznorkelezés"
