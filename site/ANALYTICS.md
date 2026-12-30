@@ -66,8 +66,10 @@ those parameters shows in reports anyway.
    `page_type`, `page_area`, `page_key`, `page_lang`, `block`, `element`, `item_path`, `card_position`, `list_size`,
    `target`, `target_section`, `link_type`, `value`, `filter_key`, `results`, `section`, `to_lang`.
    `content_group` ("Content group"), `search_term` and `percent_scrolled` are built in.
-   Data shows in reports only from the day a dimension is created.
-   **Key event:** Admin → Events → mark `contact_click` as a key event (it appears there after its first hit).
+   Data shows in reports only from the day a dimension is created. **Done on 30 Dec 2026:** all 17 exist.
+   **Key event:** Admin → Events → «Недавние события» → star `contact_click`. GA4 lists an event there only after its
+   first hit, so on 30 Dec 2026 it could not be marked yet; the daily traffic task (reports/traffic/README.md, step 7)
+   marks it the first morning it is listed.
 2. **Team traffic.** Open the site once on each team device with `?team=1` at the end of the address (`?team=0`
    undoes it) and accept cookies. Those devices then send `traffic_type=internal`. Admin → Data filters → "Internal
    traffic" has been Active since 28 Dec 2026: their events are dropped and do not reach any report (data from
