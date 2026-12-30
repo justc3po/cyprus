@@ -19,33 +19,55 @@ Sent once per page with `gtag("set")`, so each event below, `page_view` included
 
 ## Events
 
-| Event | When | Parameters |
+Since 30 Dec 2026 every click on anything that can be pressed is one event: links, buttons, filters, cards and
+questions that open, the language menu, the cookie settings. The event's name says what the click does; the
+parameters are the same for all of them, so one report can show every click on a page.
+
+| Event | When |
+| --- | --- |
+| `nav_click` | to another page of the site (`to_lang` too, for the language menu) |
+| `contact_click` | to the venue itself: its website or Facebook, Google Maps, a phone call, email, WhatsApp, booking, car rental. **The key event.** |
+| `outbound_click` | any other link that leaves the site: sources, Instagram posts and accounts, data credits |
+| `anchor_click` | to a block of the same page (`#photos`, the comparison table) |
+| `ui_click` | a button that changes the page in place: filters (with `filter_key` and `results`, the cards left on screen), "See Instagram posts", cards and questions that open or close, map layers, season tabs, cookie settings |
+| `search` | the place search on the weather map: `search_term`, `target` |
+| `section_view` | a block of the page came into view, once each: `section` |
+| `read_depth` | 25, 50 and 75 % down the page, once each: `percent_scrolled` (Google's own `scroll` event adds 90) |
+
+Parameters of every click:
+
+| Parameter | What | Examples |
 | --- | --- | --- |
-| `nav_click` | a link to another page of the site | `block`, `to_path`, `to_section`; in lists also `card_position`, `list_size`, `card_part` (`title` or `photos`) |
-| `anchor_click` | a link to a block on the same page (the comparison table, `#photos`) | `block`, `anchor` |
-| `outbound_click` | a link that leaves the site | `link_type` (`website`, `map`, `instagram`, `facebook`, `phone`, `email`, `whatsapp`, `booking`, `rental`, `source`, `other`), `link_domain`, `block`, `item_path` (the venue: its page, or `list#id`) |
-| `filter_use` | an area or kind button above a list | `filter_key` (`area`, `region`, `kind`, `types`, `level`…), `filter_value` (`all` for "All"), `results` (cards left on screen) |
-| `details_open` | a card or block that opens in place (places, trails) | `block`, `item_path` |
-| `photos_open` | the Instagram posts of a place are loaded | `via` (`page_button`, `photos_block`) |
-| `lang_switch` | a language in the header menu | `from_lang`, `to_lang` |
-| `search` | the place search on the weather map | `search_term`, `to_path` |
-| `map_layer` | a layer button on the weather map | `layer` |
-| `read_depth` | 25, 50 and 75 % down the page, once each | `percent_scrolled` (Google's own `scroll` event adds 90) |
+| `block` | where on the page | `header`, `lang_menu`, `footer`, `crumbs`, `filter`, `card`, `card_buttons`, `page_head`, `place_buttons`, `facts` ("At a glance"), `photos`, `faq`, `sources`, `nearby`, `more_links`, `more_for_trip`, `guide_links`, `table`, `map`, `tiles`, `hero`, `seasons`, `text`; other boxes go by their heading's id or class |
+| `element` | what was pressed | `logo`, `section_tab`, `lang_menu`, `language`, `crumb`, `card` (the whole list card), `card_map`, `card_website`, `card_photos`, `card_open`, `place_map`, `place_website`, `place_photos`, `phone`, `website`, `map`, `instagram`, `instagram_post`, `photos_load`, `filter_area`, `filter_kind`, `filter`, `faq_question`, `month`, `season_tab`, `tile`, `map_layer`, `cookie_settings`; else `link`, `button`, `toggle` |
+| `item_path` | the venue it is about: in a list, the card's own page; elsewhere this page | `/restaurants/limassol/shibui/` |
+| `card_position`, `list_size` | in a list: the card's place among the cards on screen, and how many | `3`, `50` |
+| `target` | where it leads: a path of the site, a domain, `tel` or `#anchor` | `/hotels/`, `neonphaliron.com` |
+| `target_section` | the section of that path | `hotels` |
+| `link_type` | for links that leave the site | `website`, `facebook`, `map`, `phone`, `email`, `whatsapp`, `booking`, `rental`, `instagram`, `source`, `other` |
+| `value` | what a button or filter set | `pick`, `troodos`, `all`, `open`, `close` |
 
-`block` says where on the page the click happened: `header`, `lang_menu`, `footer`, `crumbs`, `page_head`, `filter`,
-`card`, `card_buttons`, `place_buttons`, `table`, `tiles` (home page), `more_for_trip`, `nearby` (weather towns),
-`guide_links`, `pager`, `map`, `photos`, `sources`, `faq`, `text`, `other`.
+`section` in `section_view` uses the same names as `block` (`facts`, `photos`, `faq`, `sources`, `nearby`,
+`more_links`, `more_for_trip`...). The article's own headings have no id and are counted in order: `text_1`, `text_2`...
+on a restaurant page these are "The room", "What to order", "Hours and booking".
 
-Google's enhanced measurement still sends its own `click` (outbound links), `scroll` (90 %) and `user_engagement`.
-`outbound_click` duplicates `click` on purpose: it says what kind of link it was and from which block.
+Clicks a page's own script makes are not counted (the page-head photos button presses the photos block's button: only
+the visitor's click counts). Google's enhanced measurement still sends its own `click` (outbound links), `scroll`
+(90 %) and `user_engagement`.
+
+Before 30 Dec 2026 the events were `nav_click`, `anchor_click`, `outbound_click`, `filter_use`, `details_open`,
+`photos_open`, `lang_switch` and `map_layer`, with `to_path`, `to_section`, `link_domain`, `anchor`, `card_part`,
+`filter_value`, `via`, `from_lang` and `layer` for parameters. No custom dimension had been created by then, so none of
+those parameters shows in reports anyway.
 
 ## Setup in GA4 (once)
 
 1. **Custom dimensions.** Admin → Custom definitions → Create custom dimension, scope "Event", one for each parameter:
-   `page_type`, `page_area`, `page_key`, `page_lang`, `block`, `to_path`, `to_section`, `card_position`, `list_size`,
-   `card_part`, `link_type`, `link_domain`, `item_path`, `filter_key`, `filter_value`, `results`, `anchor`, `via`,
-   `from_lang`, `to_lang`, `layer`. `content_group` ("Content group"), `search_term` and `percent_scrolled` are built in.
+   `page_type`, `page_area`, `page_key`, `page_lang`, `block`, `element`, `item_path`, `card_position`, `list_size`,
+   `target`, `target_section`, `link_type`, `value`, `filter_key`, `results`, `section`, `to_lang`.
+   `content_group` ("Content group"), `search_term` and `percent_scrolled` are built in.
    Data shows in reports only from the day a dimension is created.
+   **Key event:** Admin → Events → mark `contact_click` as a key event (it appears there after its first hit).
 2. **Team traffic.** Open the site once on each team device with `?team=1` at the end of the address (`?team=0`
    undoes it) and accept cookies. Those devices then send `traffic_type=internal`. Admin → Data filters → "Internal
    traffic" has been Active since 28 Dec 2026: their events are dropped and do not reach any report (data from
@@ -57,12 +79,17 @@ Google's enhanced measurement still sends its own `click` (outbound links), `scr
 ## Reading a journey
 
 - **Path exploration** (Explore → Path exploration): start from `session_start` or a `page_view` with a given
-  `page_key`, then step by event name. Add `block` as a breakdown to see which block led to the next page.
+  `page_key`, then step by event name. Add `block` and `element` as breakdowns to see what led to the next page.
 - **Do people use the lists?** Free form: rows `content_group` × `page_type`, values `nav_click` event count, filter
-  `block = card`. Compare with `filter_use` and `card_position` (do they click the first cards only?).
-- **Does a page lead to the venue?** `outbound_click` by `item_path` and `link_type`: website, map and phone are the
-  real conversions for restaurants, spas and day passes.
-- **One page and gone?** Sessions with one `page_view` and no `nav_click`/`outbound_click`, by `content_group`.
+  `block = card`. Compare with `ui_click` where `block = filter`, and with `card_position` (do they click the first
+  cards only?).
+- **Does a page lead to the venue?** `contact_click` by `item_path`, `element` and `link_type`: website, map and phone
+  are the real conversions for restaurants, spas and day passes; `block` says whether it came from a list card or the
+  venue's own page.
+- **How far into a place page?** `section_view` by `section`, filter `page_type = place`: how many reach the photos,
+  the questions, the sources.
+- **Everything pressed on one page:** Free form, filter `page_key`, rows `event_name` × `block` × `element`.
+- **One page and gone?** Sessions with one `page_view` and no `nav_click`/`contact_click`, by `content_group`.
   Weather pages are normal here: the forecast is on the first screen.
 
 ## Checking

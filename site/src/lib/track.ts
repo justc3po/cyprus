@@ -1,7 +1,7 @@
 // What a visitor does on the site, as Google Analytics events, so a journey can be read step by step: which page they
-// landed on, which block they used (a list card, a filter, "More for your trip", "Nearby", the header...), where it led,
-// and whether they left for a venue's website, Google Maps or a phone call. Runs only after the visitor accepts Google
-// Analytics (components/Consent.astro starts it); nothing here loads or stores anything by itself.
+// landed on, what they pressed and where on the page it was, where it led, and whether they left for a venue's website,
+// Google Maps or a phone call. Runs only after the visitor accepts Google Analytics (components/Consent.astro starts it);
+// nothing here loads or stores anything by itself. How to read it in Google Analytics: site/ANALYTICS.md.
 //
 // Every event carries the page it happened on (set once per page, see pageContext):
 //   content_group  section: weather, restaurants, hotel-day-pass... ("home" for the front page)
@@ -10,16 +10,28 @@
 //   page_area      the area or town in the path (limassol, paphos...), empty when none
 //   page_key       the path without the language, so the same page in ten languages is one row (/spa/limassol/)
 //   page_lang      en, ru, el...
-// Events (how to read them in Google Analytics: site/ANALYTICS.md):
-//   nav_click      a link to another page of the site: block, to_path, to_section, card_position, list_size, card_part
-//   anchor_click   a link to a block of the same page (#photos, the comparison table): block, anchor
-//   outbound_click a link that leaves the site: link_type (website, map, instagram, phone...), link_domain, block, item_path
-//   filter_use     an area or kind button: filter_key, filter_value, results (cards left on screen)
-//   details_open   a card or block that opens in place: block, item_path
-//   photos_open    the Instagram posts of a place are loaded: via
-//   lang_switch    from_lang, to_lang
-//   search         the place search on the weather map: search_term, to_path
-//   map_layer      a layer button on the weather map: layer
+//
+// Every click on anything that can be pressed (a link, a button, a filter, a disclosure) is one event, named by what it
+// does, and all of them carry the same parameters:
+//   block          where on the page: header, lang_menu, footer, crumbs, filter, card, card_buttons, page_head,
+//                  place_buttons, facts, photos, faq, sources, nearby, more_links, more_for_trip, table, map, text...
+//   element        what was pressed: logo, section_tab, language, card, card_map, card_website, card_photos, place_map,
+//                  place_website, place_photos, phone, filter_area, filter_kind, faq_question, month, instagram_post...
+//   item_path      the venue it is about: the card's own page in a list, else this page
+//   card_position, list_size   in a list: the card's place among the cards on screen, and how many there are
+//   target         where it leads: a path on the site, a domain, or #anchor; target_section for a page of the site
+//   value          what a button or filter set (the area, the kind, the layer, open or close)
+// Events:
+//   nav_click      to another page of the site (to_lang too, for the language menu)
+//   contact_click  to the venue itself: its website or Facebook, Google Maps, a phone call, email, WhatsApp, booking
+//                  or car rental (link_type says which). The one to mark as a key event.
+//   outbound_click any other link that leaves the site: sources, Instagram posts, data credits (link_type)
+//   anchor_click   to a block of the same page (#photos, the comparison table)
+//   ui_click       a button that changes the page in place: filters (filter_key, results = cards left on screen),
+//                  "Show photos", cards and questions that open, map layers, season tabs, the cookie settings
+//   search         the place search on the weather map: search_term, target
+//   section_view   a block of the page came into view, once each: section (facts, photos, faq, sources, nearby...;
+//                  text_1, text_2... for the article's own headings, which have no id)
 //   read_depth     how far down the page they got: percent_scrolled (25, 50, 75; Google's own scroll event adds 90)
 
 type Params = Record<string, string | number>;
@@ -28,7 +40,12 @@ type Send = (name: string, params: Params) => void;
 const LANGS = new Set(["ru", "el", "de", "he", "pl", "sv", "ro", "fr", "hu"]);
 const MONTHS = new Set(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]);
 const WEATHER_PAGES = new Set(["methodology", "sea-temperature", "best-time-to-visit"]);
+/** List cards: they decide whether a page is a list. */
 const CARDS = ".linkcard, .spot";
+/** Anything that stands for one venue in a list, guide items included. */
+const ITEMS = ".linkcard, .spot, .gitem";
+/** What a visitor can press. */
+const CONTROLS = "a[href], button, summary, [role=button], [data-map] .sugg li";
 
 /** The page path split into language, section and the rest. */
 function split(path: string) {
@@ -52,11 +69,19 @@ export function pageContext(): Params {
   return { content_group: section, page_type: type, page_area: area, page_key: key, page_lang: lang };
 }
 
+/** Blocks of a page known by their heading's id (`<h2 id="facts-h">`), under one name in every section. */
+const HEADINGS: Record<string, string> = {
+  "facts-h": "facts", "ig-h": "photos", "faq-h": "faq", "src-h": "sources", "more-h": "more_links", "near-h": "nearby",
+  "explore-h": "more_for_trip", "now-h": "weather_now", "mp-h": "by_month", "yc-h": "year_chart", "tb-h": "table", "it-h": "places",
+};
+const headingName = (id: string) => HEADINGS[id] ?? id.replace(/-h$/, "").replace(/-/g, "_");
+
 /** Which block of the page an element sits in. The first match wins, so the narrower blocks come first. */
 const BLOCKS: [string, string][] = [
   ["header.site .langmenu", "lang_menu"],
   ["header.site", "header"],
   ["footer.foot", "footer"],
+  [".ck[data-ga]", "consent"],
   [".crumbs", "crumbs"],
   [".areanav, .fbar", "filter"],
   [".explore", "more_for_trip"],
@@ -68,31 +93,95 @@ const BLOCKS: [string, string][] = [
   [".sources", "sources"],
   [".topacts", "place_buttons"],
   ["header.stop, .pagehead", "page_head"],
-  [".cardacts, .acts, .wacts", "card_buttons"],
-  [CARDS, "card"],
+  [".cardacts, .acts, .wacts, .gacts", "card_buttons"],
+  [ITEMS, "card"],
   [".tiles, .tile", "tiles"],
   ["#photos, .photos", "photos"],
   [".faq", "faq"],
-  [".prose", "text"],
+  [".hero, .hero-row", "hero"],
 ];
-const blockOf = (el: Element) => BLOCKS.find(([sel]) => el.closest(sel))?.[1] ?? "other";
+function blockOf(el: Element): string {
+  const known = BLOCKS.find(([sel]) => el.closest(sel));
+  if (known) return known[1];
+  // Otherwise the nearest box of the page that has a name: its heading's id, its own id, or its class.
+  for (let box = el.closest("section, nav, aside, article, header"); box && box.closest("main"); box = box.parentElement?.closest("section, nav, aside, article, header") ?? null) {
+    const h = box.querySelector(":scope > h2[id], :scope > * > h2[id]");
+    if (h) return headingName(h.id);
+    if (box.id && box.id !== "main") return box.id.replace(/-/g, "_");
+    if (box.matches("article")) return "text";
+    const cls = [...box.classList].find((c) => !/^(card|pad|wrap|in|band|box|astro-)/.test(c));
+    if (cls) return cls.replace(/-/g, "_");
+  }
+  return el.closest(".prose, article") ? "text" : "other";
+}
 
-/** The venue a click inside a list card is about: the card's own page, or its #id when it has none. */
+/** What was pressed, under one name across the site. The first match wins. */
+const ELEMENTS: [string, string][] = [
+  [".brand, .fbrand", "logo"],
+  ["header.site .sect a", "section_tab"],
+  [".langmenu summary", "lang_menu"],
+  [".langs a", "language"],
+  [".skip", "skip_link"],
+  [".ck-open", "cookie_settings"],
+  [".crumbs a", "crumb"],
+  [".areanav [data-to]", "filter_area"],
+  [".areanav [data-kind]", "filter_kind"],
+  [".fjump", "filter_jump"],
+  [".fbar .fbtn", "filter"],
+  [".sjump", "page_jump"],
+  [".igjump", "place_photos"],
+  [".topacts .mapbtn", "place_map"],
+  [".topacts .sitebtn", "place_website"],
+  ["[data-igopen], .cig", "card_photos"],
+  [".cmap, .acts .mapbtn, .gmap", "card_map"],
+  [".sitebtn.oncard", "card_website"],
+  [".gown", "card"],
+  [".ig-all", "photos_load"],
+  [".ig-tile", "instagram_post"],
+  ["[data-map] [data-k]", "map_layer"],
+  ["[data-map] .sugg li", "search_suggestion"],
+  ["[data-map] a", "map_place"],
+  [".stabs button", "season_tab"],
+  [".months a, .mpills a, .smonths a", "month"],
+  [".pager a", "pager"],
+  [".fsrc a", "data_credit"],
+  [".tile", "tile"],
+  [".faq summary", "faq_question"],
+  [`:is(${ITEMS}) summary`, "card_open"],
+  [`:is(${ITEMS}) :is(h2, h3, h4) a`, "card"],
+  [".btn", "button"],
+  [".chip", "chip"],
+];
+function elementOf(el: Element, url?: URL): string {
+  const own = (el as HTMLElement).dataset?.track;
+  if (own) return own;
+  const known = ELEMENTS.find(([sel]) => el.matches(sel));
+  if (known) return known[1];
+  if (url && url.origin !== location.origin) return linkType(el, url);
+  if (url) return url.pathname === location.pathname && url.hash ? "anchor_link" : "link";
+  return el.matches("summary") ? "toggle" : "button";
+}
+
+/** The venue a click is about: in a list, the card's own page (or its #id when it has none); elsewhere this page. */
 function itemOf(el: Element): string {
-  const card = el.closest(CARDS);
-  if (!card) return split(location.pathname).key;
-  const own = card.querySelector<HTMLAnchorElement>("h2 a, h3 a");
+  const card = el.closest(ITEMS);
+  const here = split(location.pathname).key;
+  if (!card) return here;
+  const own = card.querySelector<HTMLAnchorElement>(":is(h2, h3, h4) a, a.gown");
   if (own) return split(new URL(own.href).pathname).key;
-  return card.id ? `${split(location.pathname).key}#${card.id}` : split(location.pathname).key;
+  return card.id ? `${here}#${card.id}` : here;
 }
 
 /** Position of a card among the cards on screen in its list, and how many there are. */
 function position(el: Element): Params {
-  const card = el.closest(CARDS);
+  const card = el.closest(ITEMS);
   if (!card?.parentElement) return {};
-  const shown = [...card.parentElement.children].filter((c) => c.matches(CARDS) && !(c as HTMLElement).hidden);
+  const shown = [...card.parentElement.children].filter((c) => c.matches(ITEMS) && !(c as HTMLElement).hidden);
   return { card_position: shown.indexOf(card) + 1, list_size: shown.length };
 }
+
+/** Links that take a visitor to the venue itself, as opposed to reading about it. */
+const CONTACT = new Set(["website", "facebook", "map", "phone", "email", "whatsapp", "booking", "rental"]);
 
 function linkType(a: Element, url: URL): string {
   const h = url.hostname.replace(/^www\./, ""), p = url.protocol;
@@ -104,67 +193,75 @@ function linkType(a: Element, url: URL): string {
   if (/wa\.me$|whatsapp\.com$/.test(h)) return "whatsapp";
   if (/booking\.com$|tripadvisor\.|airbnb\.|expedia\./.test(h)) return "booking";
   if (/localrent\./.test(h)) return "rental";
-  if (a.closest(".sources")) return "source";
-  if (a.matches(".sitebtn")) return "website";
+  if (a.closest(".sources, .fsrc")) return "source";
+  // The venue's own site: the website button, or the address in a page's "At a glance" box.
+  if (a.matches(".sitebtn") || a.closest("aside dd, .topacts")) return "website";
   return "other";
 }
 
 /** Cards left on screen after a filter: read after the page's own script has hidden the rest. */
 const visibleCards = () => [...document.querySelectorAll<HTMLElement>(CARDS)].filter((c) => c.offsetParent !== null).length;
 
+/** The parameters every click carries: where on the page, what, about which venue, and its place in a list. */
+function where(el: Element, url?: URL): Params {
+  return { block: blockOf(el), element: elementOf(el, url), item_path: itemOf(el), ...position(el) };
+}
+
 export function startTracking(send: Send) {
-  const here = split(location.pathname);
-
   document.addEventListener("click", (e) => {
+    // Clicks a page's own script makes (the page-head photos button pressing the photos block's button) are not
+    // the visitor's: the visitor's own click has been counted already.
+    if (!e.isTrusted) return;
     const t = e.target as Element | null;
-    if (!t?.closest) return;
+    const el = t?.closest?.(CONTROLS);
+    if (!el) return;
 
-    // Filters: area and kind buttons (FilterBar, AreaNav). An area link that leaves for the area's page counts here too.
-    const f = t.closest<HTMLElement>(".fbar .fbtn, .areanav [data-kind], .areanav a[data-to]");
-    if (f) {
+    // Filters: area and kind buttons (FilterBar, AreaNav), also the area links that open the area's own page.
+    if (el.matches(".fbar .fbtn, .areanav [data-kind], .areanav a[data-to]")) {
+      const f = el as HTMLElement;
       const key = f.dataset.f ?? ("kind" in f.dataset ? "kind" : "area"), value = f.dataset.v ?? f.dataset.kind ?? f.dataset.to ?? "";
-      setTimeout(() => send("filter_use", { filter_key: key, filter_value: value || "all", results: visibleCards() }), 0);
+      const p: Params = { ...where(f), filter_key: key, value: value || "all" };
+      setTimeout(() => send("ui_click", { ...p, results: visibleCards() }), 0);
       return;
     }
 
-    // The weather map: layer buttons and the place search's suggestions (they navigate by script, not by a link).
-    const layer = t.closest<HTMLElement>("[data-map] [data-k]");
-    if (layer) { send("map_layer", { layer: layer.dataset.k! }); return; }
-    const sugg = t.closest("[data-map] .sugg li");
-    if (sugg) {
-      const input = sugg.closest("form")?.querySelector("input");
-      const opt = [...(sugg.closest("form")?.querySelector("template")?.content.querySelectorAll<HTMLOptionElement>("option") ?? [])].find((o) => o.value === sugg.textContent?.trim());
-      send("search", { search_term: (input?.value ?? "").trim().slice(0, 100), to_path: opt ? split(opt.dataset.href ?? "").key : "" });
+    // The place search's suggestions on the weather map navigate by script, not by a link.
+    if (el.matches("[data-map] .sugg li")) {
+      const form = el.closest("form");
+      const opt = [...(form?.querySelector("template")?.content.querySelectorAll<HTMLOptionElement>("option") ?? [])].find((o) => o.value === el.textContent?.trim());
+      send("search", { ...where(el), search_term: (form?.querySelector("input")?.value ?? "").trim().slice(0, 100), target: opt ? split(opt.dataset.href ?? "").key : "" });
       return;
     }
 
-    // "Show photos" buttons that load the Instagram posts on this page.
-    // The button in the page head presses the block's own button by script, as does a page opened from a card's
-    // "Show photos": those script clicks are not counted twice.
-    const ph = t.closest(".ig-all, .igjump");
-    if (ph) { if (ph.matches(".igjump") || e.isTrusted) send("photos_open", { via: ph.matches(".igjump") ? "page_button" : "photos_block" }); return; }
+    if (!el.matches("a[href]")) {
+      const b = el as HTMLElement, p = where(b);
+      // A disclosure (a card, a question, the language menu) is about to open or close.
+      const d = b.matches("summary") ? b.parentElement : null;
+      const value = d instanceof HTMLDetailsElement ? (d.open ? "close" : "open") : b.dataset.v ?? b.dataset.k ?? b.dataset.season ?? b.dataset.kind ?? "";
+      send("ui_click", value ? { ...p, value } : p);
+      return;
+    }
 
-    const a = t.closest("a");
-    if (!a) return;
-    const raw = a.getAttribute("href") ?? (a as unknown as SVGAElement).href?.baseVal;
-    if (!raw) return;
+    const raw = el.getAttribute("href") ?? "";
     let url: URL;
     try { url = new URL(raw, location.href); } catch { return; }
-    const block = blockOf(a);
-
-    if (a.closest(".langmenu") && a.hasAttribute("hreflang")) { send("lang_switch", { from_lang: here.lang, to_lang: a.getAttribute("hreflang")! }); return; }
+    const p = where(el, url);
 
     if (url.origin !== location.origin) {
-      send("outbound_click", { link_type: linkType(a, url), link_domain: url.hostname.replace(/^www\./, "") || url.protocol.replace(":", ""), block, item_path: itemOf(a) });
+      const type = linkType(el, url);
+      p.link_type = type;
+      p.target = url.hostname.replace(/^www\./, "") || url.protocol.replace(":", "");
+      send(CONTACT.has(type) ? "contact_click" : "outbound_click", p);
       return;
     }
     if (url.pathname === location.pathname && url.hash) {
-      send("anchor_click", { block, anchor: url.hash.slice(0, 100) });
+      send("anchor_click", { ...p, target: url.hash.slice(0, 100) });
       return;
     }
     const to = split(url.pathname);
-    const p: Params = { block, to_path: to.key, to_section: to.seg[0] ?? "home", ...position(a) };
-    if (block === "card") p.card_part = a.matches("[data-igopen], .cig") ? "photos" : "title";
+    p.target = to.key;
+    p.target_section = to.seg[0] ?? "home";
+    if (el.closest(".langmenu") && el.hasAttribute("hreflang")) p.to_lang = el.getAttribute("hreflang")!;
     send("nav_click", p);
   }, { capture: true });
 
@@ -172,15 +269,27 @@ export function startTracking(send: Send) {
   document.addEventListener("submit", (e) => {
     const form = (e.target as Element).closest?.("[data-map] form");
     const q = form?.querySelector("input")?.value.trim();
-    if (q) send("search", { search_term: q.slice(0, 100), to_path: "" });
+    if (q) send("search", { block: "map", element: "search_field", search_term: q.slice(0, 100), target: "" });
   }, { capture: true });
 
-  // Cards and blocks that open in place (<details>); the language menu is left out, its links count instead.
-  document.addEventListener("toggle", (e) => {
-    const d = e.target as HTMLDetailsElement;
-    if (!(d instanceof HTMLDetailsElement) || !d.open || d.closest(".langmenu")) return;
-    send("details_open", { block: blockOf(d), item_path: itemOf(d) });
-  }, { capture: true });
+  // Blocks of the page that come into view, once each: how far into a place page people read, block by block.
+  // Card titles in lists are left out (they are venues, not blocks of the page).
+  if ("IntersectionObserver" in window) {
+    let n = 0;
+    const names = new Map<Element, string>();
+    for (const h of document.querySelectorAll("main h2")) {
+      if (h.closest(ITEMS)) continue;
+      names.set(h, h.id ? headingName(h.id) : `text_${++n}`);
+    }
+    const io = new IntersectionObserver((entries) => {
+      for (const en of entries) {
+        if (!en.isIntersecting) continue;
+        io.unobserve(en.target);
+        send("section_view", { section: names.get(en.target)! });
+      }
+    });
+    names.forEach((_, h) => io.observe(h));
+  }
 
   // How far down the page: once per mark.
   const marks = [25, 50, 75];
