@@ -7,9 +7,8 @@ import { gemOf } from "../lib/gems";
 import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf } from "../lib/cards";
-import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import Explore from "../components/Explore.astro";
 import GuideLinks from "../components/GuideLinks.astro";
@@ -52,10 +51,7 @@ const n = (k: string) => STAYS.filter((x) => kindsOf(x).includes(k)).length;
       <AreaHead id={`h-${r}`} title={u.regions[r]} n={inStayArea(r).length} lang={lang} {...spotPic(r)} eager={ri === 0} />
       <div class="spots">
         {inStayArea(r).map((x) => { const c = cards.get(x)!; return (
-          <section class="card pad spot mini" id={x.id} data-types={kindsOf(x).join(" ")} aria-labelledby={`n-${x.id}`}>
-            <MiniCard lang={lang} gem={gemOf(lang, `places/${x.id}`, `dp/${x.dp?.slug ?? x.id}`)} name={c.name} href={c.href} hid={`n-${x.id}`} kicker={c.k} desc={c.d} facts={c.facts} shields={c.shields} img={c.cover} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} />
-            <CardActs mapHref={c.map} mapLabel={u.mapLabel(c.name)} site={c.site} fb={c.fb} lang={lang} name={c.name} photosLabel={u.load} />
-          </section>
+          <ListCard as="section" id={x.id} data={{ "data-types": kindsOf(x).join(" ") }} lang={lang} gem={gemOf(lang, `places/${x.id}`, `dp/${x.dp?.slug ?? x.id}`)} name={c.name} href={c.href} hid={`n-${x.id}`} kicker={c.k} desc={c.d} facts={c.facts} shields={c.shields} img={c.cover} {...art.get(x)!} mark={x.pick ? mark : undefined} michelin={x.michelin ? d.kinds.michelin : undefined} photosHref={c.photos} photosLabel={u.load} map={c.map} mapLabel={u.mapLabel(c.name)} site={c.site} fb={c.fb} />
         ); })}
       </div>
     </section>

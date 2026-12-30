@@ -6,8 +6,8 @@ import { prefix, type Lang } from "./climate";
 import { D, LANGS, type Lang as L } from "../i18n";
 import type { ParksDict, ParkText } from "../i18n/waterparks/en";
 import { ALL_PARKS, ALL_LINKED, type Park, type Linked } from "../data/waterparks";
-import { HOTELS, urlHotel, townName } from "./daypass";
-import { CLUBS, cBeach, urlClub } from "./beachclubs";
+import { HOTELS, urlHotel, townName, hotelMaps } from "./daypass";
+import { CLUBS, cBeach, urlClub, clubMaps } from "./beachclubs";
 
 const mods = import.meta.glob<Record<string, ParksDict>>("../i18n/waterparks/[a-z][a-z].ts", { eager: true });
 export const WP = {} as Record<Lang, ParksDict>;
@@ -30,15 +30,18 @@ export const pat = (p: Park, lang: Lang) => p.text[lang] as ParkText;
 export const pPlace = (p: Park, lang: Lang) => pat(p, lang)?.place || p.place;
 export const pShort = (p: Park, lang: Lang) => pPlace(p, lang).split(",")[0].trim();
 
-/** Places with slides that have their page in another section, with what the card and the table need from it. */
-export interface LinkedPark extends Linked { name: string; href: (lang: Lang) => string; where: (lang: Lang) => string; adult: number | null; child: number | null; year: string; season: Park["season"] }
+/** Places with slides that have their page in another section, with what the card and the table need from it: the same
+ *  Google Maps link, website and photos as their card in that section, so the card here looks like every other card. */
+export interface LinkedPark extends Linked { name: string; href: (lang: Lang) => string; where: (lang: Lang) => string; adult: number | null; child: number | null; year: string; season: Park["season"]; map: string; site?: string | null; fb?: string; photos: (lang: Lang) => string | undefined }
 export const LINKED: LinkedPark[] = PARKS.length ? ALL_LINKED.filter((x) => complete(x.text)).flatMap((x): LinkedPark[] => {
   if (x.to === "dp") {
     const h = HOTELS.find((q) => q.slug === x.slug);
-    return h ? [{ ...x, name: h.name, href: (l) => urlHotel(l, h), where: (l) => townName(h.town, l), adult: h.price.adult, child: h.price.child, year: h.price.checked.slice(0, 4), season: h.season }] : [];
+    return h ? [{ ...x, name: h.name, href: (l) => urlHotel(l, h), where: (l) => townName(h.town, l), adult: h.price.adult, child: h.price.child, year: h.price.checked.slice(0, 4), season: h.season,
+      map: hotelMaps(h), site: h.site, photos: (l) => (h.posts.length ? `${urlHotel(l, h)}#photos` : undefined) }] : [];
   }
   const c = CLUBS.find((q) => q.slug === x.slug);
-  return c ? [{ ...x, name: c.name, href: (l) => urlClub(l, c), where: (l) => cBeach(c, l), adult: null, child: null, year: "", season: "unknown" }] : [];
+  return c ? [{ ...x, name: c.name, href: (l) => urlClub(l, c), where: (l) => cBeach(c, l), adult: null, child: null, year: "", season: "unknown",
+    map: clubMaps(c), site: c.site, fb: c.fb, photos: (l) => (c.posts.length ? `${urlClub(l, c)}#photos` : undefined) }] : [];
 }) : [];
 export const linkedLine = (x: LinkedPark, lang: Lang) => x.text[lang]!.line;
 

@@ -10,10 +10,9 @@ import GuideLinks from "../components/GuideLinks.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
-import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import GuideBlock from "../components/GuideBlock.astro";
 import IgPost from "../components/IgPost.astro";
@@ -143,12 +142,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inRoofArea(a).length} lang={lang} {...roofPic(a)} eager={ai === 0} />
         <div class="spots">
           {inRoofArea(a).map((q) => { const y = rt(q, lang); return (
-            <section class="card pad spot mini" id={q.slug} data-kind={[...(q.pick ? ["pick"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, `rooftops/${q.slug}`)} name={q.name} href={urlBar(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
-                facts={factsOf([u.f.floor, [q.floor != null && u.floor(F(q.floor)), q.ground && u.ground].flatMap((s) => s || []), "strong"], [CW[lang].order, lineOf("rooftops", q.slug, lang)])}
-                shields={[u.winter[q.winter], ...q.tags.filter((g) => g !== "dinner").map((g) => u.tags[g])]} />
-              <CardActs mapHref={barMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlBar(lang, q)}#photos` : undefined} photosLabel={u.load} />
-            </section>); })}
+            <ListCard as="section" id={q.slug} data={{ "data-kind": [...(q.pick ? ["pick"] : []), ...(q.winter === "open" ? ["winter"] : []), ...q.tags].join(" ") }} lang={lang} gem={gemOf(lang, `rooftops/${q.slug}`)} name={q.name} href={urlBar(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined} facts={factsOf([u.f.floor, [q.floor != null && u.floor(F(q.floor)), q.ground && u.ground].flatMap((s) => s || []), "strong"], [CW[lang].order, lineOf("rooftops", q.slug, lang)])} shields={[u.winter[q.winter], ...q.tags.filter((g) => g !== "dinner").map((g) => u.tags[g])]} photosHref={q.posts.length ? `${urlBar(lang, q)}#photos` : undefined} photosLabel={u.load} map={barMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} />); })}
         </div>
       </section>
     ))}

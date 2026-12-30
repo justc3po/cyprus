@@ -11,10 +11,9 @@ import GuideLinks from "../components/GuideLinks.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
-import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import IgPost from "../components/IgPost.astro";
 import Faq from "../components/Faq.astro";
@@ -147,12 +146,7 @@ const maps = (i: Item) => mapsUrl(i.q, TOWN.get(i.q.town)!);
         <AreaHead id={`h-${w.slug}`} title={areaLabel(w, lang)} n={inCafeTown(w.slug).length} lang={lang} {...townPic(w.slug)} eager={wi === 0} />
         <div class="spots">
           {inCafeTown(w.slug).map((i) => { const y = cft(i.q, lang); return (
-            <section class="card pad spot mini" id={i.q.slug} data-kind={[...(i.q.pick ? ["pick"] : []), ...i.kinds].join(" ")} aria-labelledby={`n-${i.q.slug}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, i.own ? `cafes/${i.q.slug}` : `food/${"town" in i.q ? i.q.town : ""}/${i.q.slug}`)} name={i.q.name} href={urlItem(lang, i)} hid={`n-${i.q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(i)} {...art.get(i.q)!} mark={i.q.pick ? f.pick.label : undefined} dessert={i.q.dessert && f.dessert.label}
-                facts={factsOf([CW[lang].there, i.kinds.map((k) => u.kinds[k])], [CW[lang].order, lineOf(i.own ? "cafes" : "restaurants", i.q.slug, lang)])}
-                shields={[i.q.since && `${fu.since} ${i.q.since}`]} />
-              <CardActs mapHref={maps(i)} mapLabel={`${fu.map}: ${i.q.name}`} site={i.q.site} fb={i.q.fb} lang={lang} name={i.q.name} photosHref={i.q.posts.length ? `${urlItem(lang, i)}#photos` : undefined} photosLabel={fu.load} />
-            </section>); })}
+            <ListCard as="section" id={i.q.slug} data={{ "data-kind": [...(i.q.pick ? ["pick"] : []), ...i.kinds].join(" ") }} lang={lang} gem={gemOf(lang, i.own ? `cafes/${i.q.slug}` : `food/${"town" in i.q ? i.q.town : ""}/${i.q.slug}`)} name={i.q.name} href={urlItem(lang, i)} hid={`n-${i.q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(i)} {...art.get(i.q)!} mark={i.q.pick ? f.pick.label : undefined} dessert={i.q.dessert && f.dessert.label} facts={factsOf([CW[lang].there, i.kinds.map((k) => u.kinds[k])], [CW[lang].order, lineOf(i.own ? "cafes" : "restaurants", i.q.slug, lang)])} shields={[i.q.since && `${fu.since} ${i.q.since}`]} photosHref={i.q.posts.length ? `${urlItem(lang, i)}#photos` : undefined} photosLabel={fu.load} map={maps(i)} mapLabel={`${fu.map}: ${i.q.name}`} site={i.q.site} fb={i.q.fb} />); })}
         </div>
       </section>
     ))}

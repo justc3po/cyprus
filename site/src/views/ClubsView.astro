@@ -8,11 +8,10 @@ import Explore from "../components/Explore.astro";
 import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
-import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
@@ -156,10 +155,7 @@ const shields = (q: Club) => [...q.features.filter((v) => v === "pool" || v === 
         {area ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={cat(g, lang).h1} n={inCArea(g.slug).length} lang={lang} {...beachPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inCArea(g.slug).map((q) => (
-            <li class="card pad linkcard mini">
-              <MiniCard lang={lang} gem={gemOf(lang, `clubs/${q.slug}`)} name={q.name} href={urlClub(lang, q)} kicker={clt(q, lang).kicker} desc={clt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <CardActs mapHref={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosLabel={u.load} />
-            </li>
+            <ListCard lang={lang} gem={gemOf(lang, `clubs/${q.slug}`)} name={q.name} href={urlClub(lang, q)} kicker={clt(q, lang).kicker} desc={clt(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlClub(lang, q)}#photos` : undefined} photosLabel={u.load} map={clubMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} />
           ))}
         </ul>
       </section>

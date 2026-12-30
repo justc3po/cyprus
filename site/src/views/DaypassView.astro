@@ -8,12 +8,11 @@ import { gemOf } from "../lib/gems";
 import GuideLinks from "../components/GuideLinks.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import Base from "../layouts/Base.astro";
-import CardActs from "../components/CardActs.astro";
 import AreaNav from "../components/AreaNav.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import { michelinOf } from "../lib/hotels";
@@ -159,10 +158,7 @@ const cover = (q: (typeof every)[number]) => coverOf("daypass", "daypass", q.slu
         <AreaHead id={`h-${g}`} title={townName(g, lang)} n={inDpTown(g).length} lang={lang} {...townPic(g)} eager={gi === 0} />
         <ul class="rlist">
           {inDpTown(g).map((q) => (
-            <li class="card pad linkcard mini">
-              <MiniCard lang={lang} gem={gemOf(lang, `dp/${q.slug}`)} name={q.name} href={urlHotel(lang, q)} kicker={ht(q, lang).kicker} desc={ht(q, lang).desc} facts={facts(q)} shields={perks(q)} img={cover(q)} {...art.get(q)!} michelin={michelinOf("dp", q.slug, lang)} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <CardActs mapHref={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
-            </li>
+            <ListCard lang={lang} gem={gemOf(lang, `dp/${q.slug}`)} name={q.name} href={urlHotel(lang, q)} kicker={ht(q, lang).kicker} desc={ht(q, lang).desc} facts={facts(q)} shields={perks(q)} img={cover(q)} {...art.get(q)!} michelin={michelinOf("dp", q.slug, lang)} photosHref={q.posts.length ? `${urlHotel(lang, q)}#photos` : undefined} photosLabel={u.load} map={hotelMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} />
           ))}
         </ul>
       </section>

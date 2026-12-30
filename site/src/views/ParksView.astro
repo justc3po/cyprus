@@ -7,11 +7,10 @@
 import Explore from "../components/Explore.astro";
 import { gemOf } from "../lib/gems";
 import Base from "../layouts/Base.astro";
-import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
@@ -54,11 +53,11 @@ const crumbs = [
   ...(c ? [{ name: h1, path: urlPark(lang, c) }] : []),
 ];
 // One list of rows for the cards, the table and the ItemList: the parks with their own page, then the linked places.
-interface Row { id: string; cover?: Cover; name: string; href: string; kind: "park" | "sea-park" | "hotel"; where: string; kicker: string; desc: string; features: ParkFeature[]; adult: number | null; child: number | null; half: boolean; year: string; season: string; map?: string; mapPhotos?: string; site?: string | null }
+interface Row { id: string; cover?: Cover; name: string; href: string; kind: "park" | "sea-park" | "hotel"; where: string; kicker: string; desc: string; features: ParkFeature[]; adult: number | null; child: number | null; half: boolean; year: string; season: string; map: string; photos?: string; site?: string | null; fb?: string }
 const own: Row[] = PARKS.map((p) => ({ id: p.slug, cover: coverOf("waterparks", "waterparks", p.slug), name: p.name, href: urlPark(lang, p), kind: p.kind, where: pShort(p, lang), kicker: pat(p, lang).kicker, desc: pat(p, lang).desc, features: p.features,
-  adult: p.tickets?.adult ?? null, child: p.tickets?.child ?? null, half: !!p.tickets?.halfHour, year: p.tickets?.date.slice(0, 4) ?? "", season: p.season, map: parkMaps(p), site: p.site, mapPhotos: p.posts.length ? `${urlPark(lang, p)}#photos` : undefined }));
+  adult: p.tickets?.adult ?? null, child: p.tickets?.child ?? null, half: !!p.tickets?.halfHour, year: p.tickets?.date.slice(0, 4) ?? "", season: p.season, map: parkMaps(p), site: p.site, photos: p.posts.length ? `${urlPark(lang, p)}#photos` : undefined }));
 const linked: Row[] = LINKED.map((p) => ({ id: p.slug, cover: p.to === "dp" ? coverOf("daypass", "daypass", p.slug) : coverOf("beachclubs", "limassol", p.slug), name: p.name, href: p.href(lang), kind: p.kind, where: p.where(lang), kicker: `${u.kinds[p.kind]} · ${p.where(lang)}`, desc: linkedLine(p, lang), features: p.features,
-  adult: p.adult, child: p.child, half: false, year: p.adult != null ? p.year : "", season: p.season }));
+  adult: p.adult, child: p.child, half: false, year: p.adult != null ? p.year : "", season: p.season, map: p.map, site: p.site, fb: p.fb, photos: p.photos(lang) }));
 const rows = [...own, ...linked];
 const groups = [
   { id: "parks", h: ix.groups.park, items: rows.filter((q) => q.kind === "park") },
@@ -155,10 +154,7 @@ const shields = (q: Row) => extras(q.features.filter((v) => ["slides", "wave-poo
         {g.p && <p class="gp">{g.p}</p>}
         <ul class="rlist">
           {g.items.map((q) => (
-            <li class="card pad linkcard mini">
-              <MiniCard lang={lang} gem={gemOf(lang, `parks/${q.id}`, `dp/${q.id}`, `clubs/${q.id}`)} name={q.name} href={q.href} kicker={q.kicker} desc={q.desc} facts={facts(q)} shields={shields(q)} img={q.cover} {...art.get(q.id)!} photosHref={q.mapPhotos} photosLabel={u.load} />
-              {q.map && <CardActs mapHref={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />}
-            </li>
+            <ListCard lang={lang} gem={gemOf(lang, `parks/${q.id}`, `dp/${q.id}`, `clubs/${q.id}`)} name={q.name} href={q.href} kicker={q.kicker} desc={q.desc} facts={facts(q)} shields={shields(q)} img={q.cover} {...art.get(q.id)!} photosHref={q.photos} photosLabel={u.load} map={q.map} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} />
           ))}
         </ul>
       </section>

@@ -10,10 +10,9 @@ import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
-import CardActs from "../components/CardActs.astro";
 import SiteBtn from "../components/SiteBtn.astro";
 import Arts from "../components/Arts.astro";
 import GuideBlock from "../components/GuideBlock.astro";
@@ -176,12 +175,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inDiveArea(a).length} lang={lang} {...divePic(a)} eager={ai === 0} />
         <div class="spots">
           {inDiveArea(a).map((q) => { const y = vt(q, lang), n = siteName(q, lang); return (
-            <section class="card pad spot mini" id={q.slug} data-level={q.level} data-kind={[...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, `diving/${q.slug}`)} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!}
-                facts={factsOf([u.f.depth, depth(q), "strong"], [u.f.level, levelName(q, lang)], [CW[lang].todo, lineOf("diving", q.slug, lang)])}
-                shields={[u.access[q.access], q.snorkel && q.level !== "mask" && u.f.snorkel]} />
-              <CardActs mapHref={siteMaps(q)} mapLabel={`${u.map}: ${n}`} site={q.site ?? spotOf(q)?.site} fb={q.fb ?? spotOf(q)?.fb} lang={lang} name={n} photosHref={posts(q) ? `${urlSite(lang, q)}#photos` : undefined} photosLabel={u.load} />
-            </section>); })}
+            <ListCard as="section" id={q.slug} data={{ "data-level": q.level, "data-kind": [...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ") }} lang={lang} gem={gemOf(lang, `diving/${q.slug}`)} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} facts={factsOf([u.f.depth, depth(q), "strong"], [u.f.level, levelName(q, lang)], [CW[lang].todo, lineOf("diving", q.slug, lang)])} shields={[u.access[q.access], q.snorkel && q.level !== "mask" && u.f.snorkel]} photosHref={posts(q) ? `${urlSite(lang, q)}#photos` : undefined} photosLabel={u.load} map={siteMaps(q)} mapLabel={`${u.map}: ${n}`} site={q.site ?? spotOf(q)?.site} fb={q.fb ?? spotOf(q)?.fb} />); })}
         </div>
       </section>
     ))}

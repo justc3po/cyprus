@@ -9,10 +9,9 @@ import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
-import CardActs from "../components/CardActs.astro";
 import Arts from "../components/Arts.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import GuideBlock from "../components/GuideBlock.astro";
@@ -145,12 +144,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inNightArea(a).length} lang={lang} {...nightPic(a)} eager={ai === 0} />
         <div class="spots">
           {inNightArea(a).map((q) => { const y = nt(q, lang); return (
-            <section class="card pad spot mini" id={q.slug} data-kind={[...(q.pick ? ["pick"] : []), ...(q.season === "year" ? ["year"] : []), ...q.music].join(" ")} aria-labelledby={`n-${q.slug}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, `night/${q.slug}`)} name={q.name} href={urlVenue(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined}
-                facts={factsOf([u.f.kind, [u.kind[q.kind]], "strong"], [u.f.music, y.music], [CW[lang].todo, lineOf("night", q.slug, lang)])}
-                shields={[u.season[q.season], ...q.music.map((g) => u.music[g])]} />
-              <CardActs mapHref={venueMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosHref={q.posts.length ? `${urlVenue(lang, q)}#photos` : undefined} photosLabel={u.load} />
-            </section>); })}
+            <ListCard as="section" id={q.slug} data={{ "data-kind": [...(q.pick ? ["pick"] : []), ...(q.season === "year" ? ["year"] : []), ...q.music].join(" ") }} lang={lang} gem={gemOf(lang, `night/${q.slug}`)} name={q.name} href={urlVenue(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} mark={q.pick ? mark : undefined} facts={factsOf([u.f.kind, [u.kind[q.kind]], "strong"], [u.f.music, y.music], [CW[lang].todo, lineOf("night", q.slug, lang)])} shields={[u.season[q.season], ...q.music.map((g) => u.music[g])]} photosHref={q.posts.length ? `${urlVenue(lang, q)}#photos` : undefined} photosLabel={u.load} map={venueMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} />); })}
         </div>
       </section>
     ))}

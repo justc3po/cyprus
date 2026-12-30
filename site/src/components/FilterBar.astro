@@ -33,33 +33,10 @@ const { lang, label, total, rows, count } = Astro.props;
   @media (max-width: 700px) { .fbar { flex-direction: column-reverse; margin-inline: -16px; border-radius: 0; padding-block: 10px; top: calc(var(--hdr) - 49px) } .fbar .flabel { display: none } }
 
 
-  /* A card that tells everything itself (no page of its own): the details open on a click anywhere on the card. */
+  /* The cards are ListCard.astro (.card.linkcard.mini.spot): its look, the link over the whole card and the buttons come
+     from there and from styles/global.css; here only what the filters need. */
   .region, .spot { scroll-margin-top: calc(var(--hdr) + 126px) } .region[hidden], .spot[hidden] { display: none }
   .spots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px }
-  .spots:has(details[open], .igstrip) { align-items: start }
-  .spot { position: relative; transition: box-shadow .15s }
-  .spot:hover { box-shadow: 0 6px 22px rgba(0, 0, 0, .08) }
-  /* A place with a page of its own: the title link covers the card, and what opens or leads elsewhere stays above it. */
-  .spot h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1 }
-  .spot:has(h3 a) :is(details, .acts, .iggrid) { position: relative; z-index: 2 }
-  .spot details p, .spot .igtext { margin: 0; font-size: 14.5px }
-  .spot details { margin-top: 2px }
-  .spot summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; font: 700 14.5px/1.2 var(--font-body); color: var(--green); cursor: pointer; list-style: none }
-  .spot summary::-webkit-details-marker { display: none }
-  .spot summary::after { content: ""; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--sand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23174f44' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / 17px no-repeat; transition: transform .2s }
-  .spot details[open] summary::after { transform: rotate(180deg) }
-  .spot summary::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit }
-  .spot details[open] summary::before { inset-block-end: auto; height: 100% }
-  .spot summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 8px }
-  .spot .find { margin: 2px 0 10px; padding-inline-start: 18px; font-size: 14.5px; line-height: 1.45; display: flex; flex-direction: column; gap: 4px }
-  .spot details p + p { margin-top: 8px } .spot .igtext { color: var(--muted) }
-  .spot .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line) }
-  .spot .acts > * { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 5px; min-height: 38px; font: 600 13px/1 var(--font-body); border: 0; border-radius: 999px; padding: 0 12px; text-decoration: none; white-space: nowrap; cursor: pointer; color: var(--ink); background: var(--sand) }
-  .spot .acts > [hidden] { display: none } .spot .acts > :hover { filter: brightness(1.06) }
-  .spot .acts > .mapbtn { color: var(--accent-ink); background: var(--accent) }
-  .spot .acts > .ourbtn { color: var(--green); background: transparent; border: 1.5px solid var(--green) }
-  .spot .iggrid, .spot .igstrip { position: relative; z-index: 2 }
-  .spot .iggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 14px; margin: 0; padding: 0 } .spot .iggrid[hidden] { display: none }
   @media (max-width: 700px) { .region, .spot { scroll-margin-top: calc(var(--hdr) + 76px) } }
   .none[hidden] { display: none }
 </style>
@@ -101,12 +78,11 @@ const { lang, label, total, rows, count } = Astro.props;
       const y = regions.find((r) => !r.el.hidden)?.el.getBoundingClientRect().top, end = box.getBoundingClientRect().bottom;
       if (y != null && y < end) scrollBy({ top: y - end - 12 });
     });
-    // A link to one card (from the table, another page or a search result): the filters let it through and it opens.
+    // A link to one card (from the table, another page or a search result): the filters let it through.
     const one = () => {
       const c = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
       if (!c || !c.classList.contains("spot")) return;
       if (c.hidden || c.closest<HTMLElement>(".region")?.hidden) { for (const k in st) st[k] = ""; apply(); }
-      const d = c.querySelector("details"); if (d) d.open = true;
       c.scrollIntoView({ block: "start" });
     };
     addEventListener("hashchange", one);

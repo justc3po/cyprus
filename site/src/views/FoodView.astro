@@ -10,11 +10,10 @@ import GuideLinks from "../components/GuideLinks.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
-import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import { splitLead } from "../lib/lead";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
@@ -163,12 +162,7 @@ const postcode = r ? (r.postcode ?? town?.postcode ?? "") : "";
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={tt(g, lang).h1} n={inTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inTown(g.slug).map((q) => (
-            <li class="card pad linkcard mini" data-kinds={[...(q.pick ? ["pick"] : []), ...(q.design ? ["design"] : []), ...(q.dessert ? ["dessert"] : []), ...q.food].join(" ")}>
-              <MiniCard lang={lang} gem={gemOf(lang, `food/${q.town}/${q.slug}`)} name={nameIn(q, g)} href={urlR(lang, q)} kicker={rt(q, lang).kicker} desc={rt(q, lang).desc} img={cover(q)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} design={q.design && f.design.label} dessert={q.dessert && f.dessert.label} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load}
-                facts={factsOf([u.cuisine, q.food.map((k) => f.kinds[k])], [CW[lang].order, lineOf("restaurants", q.slug, lang)])}
-                shields={[q.season !== "unknown" && (q.season === "all-year" ? u.allYear : u.seasonal), q.since && `${u.since} ${q.since}`]} />
-              <CardActs mapHref={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} lang={lang} name={nameIn(q, g)} photosLabel={u.load} />
-            </li>
+            <ListCard data={{ "data-kinds": [...(q.pick ? ["pick"] : []), ...(q.design ? ["design"] : []), ...(q.dessert ? ["dessert"] : []), ...q.food].join(" ") }} lang={lang} gem={gemOf(lang, `food/${q.town}/${q.slug}`)} name={nameIn(q, g)} href={urlR(lang, q)} kicker={rt(q, lang).kicker} desc={rt(q, lang).desc} img={cover(q)} {...art.get(q)!} mark={q.pick ? f.pick.label : undefined} design={q.design && f.design.label} dessert={q.dessert && f.dessert.label} photosHref={q.posts.length ? `${urlR(lang, q)}#photos` : undefined} photosLabel={u.load} facts={factsOf([u.cuisine, q.food.map((k) => f.kinds[k])], [CW[lang].order, lineOf("restaurants", q.slug, lang)])} shields={[q.season !== "unknown" && (q.season === "all-year" ? u.allYear : u.seasonal), q.since && `${u.since} ${q.since}`]} map={mapsUrl(q, g)} mapLabel={`${u.map}: ${nameIn(q, g)}`} site={q.site} fb={q.fb} />
           ))}
         </ul>
       </section>

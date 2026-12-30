@@ -10,11 +10,10 @@ import GuideLinks from "../components/GuideLinks.astro";
 import PhotoBy from "../components/PhotoBy.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
-import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
@@ -154,10 +153,7 @@ const shields = (q: Winery) => [u.bookingChip[q.booking], seasonOf(q), q.since &
         {area ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={wat(g, lang).h1} n={inWArea(g.slug).length} lang={lang} {...winePic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inWArea(g.slug).map((q) => (
-            <li class="card pad linkcard mini">
-              <MiniCard lang={lang} gem={gemOf(lang, `wineries/${q.slug}`)} mark={q.pick ? FOOD[lang].pick.label : undefined} name={q.name} href={urlWinery(lang, q)} kicker={wit(q, lang).kicker} desc={wit(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <CardActs mapHref={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} lang={lang} name={q.name} photosLabel={u.load} />
-            </li>
+            <ListCard lang={lang} gem={gemOf(lang, `wineries/${q.slug}`)} mark={q.pick ? FOOD[lang].pick.label : undefined} name={q.name} href={urlWinery(lang, q)} kicker={wit(q, lang).kicker} desc={wit(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlWinery(lang, q)}#photos` : undefined} photosLabel={u.load} map={wineryMaps(q)} mapLabel={`${u.map}: ${q.name}`} site={q.site} fb={q.fb} />
           ))}
         </ul>
       </section>

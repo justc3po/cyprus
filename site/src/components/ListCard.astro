@@ -1,0 +1,23 @@
+---
+// One list card for every section (restaurants, beaches, trails, places to visit and the rest). It is the whole card:
+// the frame, which opens the place's page on a click anywhere and carries the green arrow (styles/global.css,
+// .linkcard), what the card says (MiniCard.astro: title, photo with "Show photos" on it, about and facts, labels) and the
+// buttons under it (CardActs.astro: Google Maps, the place's website or Facebook page). The views pass data only, so two
+// cards in one list cannot come out different: a card without buttons, "Show photos" in two places or a fold of its own
+// is not possible any more. The Google Maps link is required for that reason.
+import type { ComponentProps } from "astro/types";
+import MiniCard from "./MiniCard.astro";
+import CardActs from "./CardActs.astro";
+type Props = ComponentProps<typeof MiniCard> & {
+  /** li in a plain list (ul.rlist); section in a list with filters, where FilterBar.astro finds the card by .spot and its data-* */
+  as?: "li" | "section"; id?: string; data?: Record<string, string>;
+  map: string; mapLabel: string; site?: string | null; fb?: string;
+};
+const { as = "li", id, data = {}, map, mapLabel, site, fb, ...card } = Astro.props;
+const Tag = as;
+const spot = as === "section";
+---
+<Tag class:list={["card pad linkcard mini", { spot }]} id={id} aria-labelledby={spot ? card.hid : undefined} {...data}>
+  <MiniCard {...card} />
+  <CardActs mapHref={map} mapLabel={mapLabel} site={site} fb={fb} lang={card.lang} name={card.name} />
+</Tag>

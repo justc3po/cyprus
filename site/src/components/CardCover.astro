@@ -1,6 +1,8 @@
 ---
 // The picture of a list card: a photo of that very place (lib/covers.ts), or a flat drawing by type while there is none
-// (Arts.astro). "Show photos" sits on it: the photos on Instagram are one tap away where one looks for a picture.
+// (Arts.astro). "Show photos" sits on it: the photos on Instagram are one tap away where one looks for a picture. The
+// click leaves a flag for that one page, so the page loads the Instagram posts at once (the click is the visitor's
+// go-ahead, see components/IgPost.astro); a #photos link on its own loads nothing from Instagram.
 import type { Cover } from "../lib/covers";
 interface Props { img?: Cover; alt: string; art: string; tone: number; photosHref?: string; photosLabel?: string; eager?: boolean; /** how wide the photo shows, for the browser's choice of file */ sizes?: string }
 const { img, alt, art, tone, photosHref, photosLabel, eager, sizes = "(max-width: 720px) 92vw, 400px" } = Astro.props;
@@ -19,3 +21,8 @@ const { img, alt, art, tone, photosHref, photosLabel, eager, sizes = "(max-width
   .cig:hover { background: #fff }
   @media (prefers-reduced-motion: reduce) { .cover img, .art { transition: none } }
 </style>
+<script>
+  document.querySelectorAll<HTMLAnchorElement>("a[data-igopen]").forEach((a) => a.addEventListener("click", () => {
+    try { sessionStorage.setItem("ig-open", new URL(a.href).pathname); } catch { /* storage off: the page just opens at the photos block */ }
+  }));
+</script>

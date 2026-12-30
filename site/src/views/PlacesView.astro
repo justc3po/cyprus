@@ -1,18 +1,18 @@
 ---
 import { fit, longestWord } from "../lib/fit";
 import { gemOf } from "../lib/gems";
-// Places to visit: one static page with every place as a card, grouped by area (lib/places.ts). Each card says what the
-// place is and what you find there, links to the exact point on Google Maps and holds a few Instagram posts that load
-// only after "Show photos" (components/IgPost.astro, the same click-to-load block as the restaurant pages). The area and
-// kind buttons work in the browser only: they hide cards, the HTML always has them all. Schema: ItemList of
-// TouristAttraction with coordinates; FAQ = visible text.
+// Places to visit: one static page with every place as a card, grouped by area (lib/places.ts). The cards are the same
+// card as in every other section (components/ListCard.astro): the whole card opens the place's page (or our page about
+// it in another section), "Show photos" on its photo opens that page at its Instagram posts, Google Maps points to the
+// exact spot. The area and kind buttons work in the browser only: they hide cards, the HTML always has them all.
+// Schema: ItemList of TouristAttraction with coordinates; FAQ = visible text.
 import { BC, clubAt, urlClub } from "../lib/beachclubs";
 import { WP, PARKS, urlPark } from "../lib/waterparks";
 import Base from "../layouts/Base.astro";
 import SectionTop from "../components/SectionTop.astro";
 import FilterBar from "../components/FilterBar.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import { michelinOf } from "../lib/hotels";
@@ -23,8 +23,6 @@ import { spotCover, spotArts, pickArts, spotPic, sectionPic } from "../lib/cover
 import { pt } from "../lib/portal";
 import Explore from "../components/Explore.astro";
 import { SP, SPAS, urlS } from "../lib/spa";
-import IgPost from "../components/IgPost.astro";
-import SiteBtn from "../components/SiteBtn.astro";
 import Faq from "../components/Faq.astro";
 import { T, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
@@ -57,7 +55,6 @@ const listLd = {
 };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), listLd, ...(faq.length ? [faqLd(faq)] : [])];
 const og = ogOf(sectionPic.places);
-const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 const regions = REGIONS.filter((r) => inRegion(r).length);
 const types = TYPES.filter((ty) => SPOTS_PUB.some((s) => s.types.includes(ty)));
 /** The guide "Things to do in <area>" (data/guides/things-to-do-*.json), linked under the area's title once it is published. */
@@ -65,8 +62,6 @@ const todo = (r: string) => { const g = GD[lang] && GUIDES.find((q) => q.slug ==
 const fee = (f: "free" | number | null) => (f === "free" ? u.free : f == null ? null : u.fee(eur(f, lang)));
 // Card covers: the place's photo (credits on the updates page); a place without one gets a drawing by its kind.
 const arts = pickArts(regions.flatMap(inRegion).map(spotArts)), art = new Map(regions.flatMap(inRegion).map((s, i) => [s, { art: arts[i], tone: i % 5 }]));
-const pin = '<path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7Z" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="9.5" r="2.6" fill="currentColor" />';
-const igIcon = '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" />';
 /** The place's own page, or our page about it in another section, when it is published in this language. */
 const ours = (s: Spot) => {
   // a hotel: its page in the hotels, once it has one
@@ -103,24 +98,11 @@ const ours = (s: Spot) => {
         {inRegion(r).map((s) => {
           const x = st(s, lang), f = fee(s.fee), o = ours(s);
           return (
-            <section class="card pad spot mini" id={s.id} data-types={[...s.types, ...(isPick(s) ? ["pick"] : []), ...(isInsta(s) ? ["insta"] : [])].join(" ")} aria-labelledby={`n-${s.id}`}>
-              <MiniCard lang={lang} gem={gemOf(lang, `places/${s.id}`)} name={x.name} href={o?.href} hid={`n-${s.id}`} kicker={x.kicker} desc={x.desc} img={spotCover(s)} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}
-                facts={factsOf([CW[lang].entry, f, "strong"], [CW[lang].todo, lineOf("places", s.id, lang)])}
-                shields={s.types.map((ty) => u.types[ty])} />
-              <details>
-                <summary>{u.findH}</summary>
-                <ul class="find">{x.find.map((i) => <li>{i}</li>)}</ul>
-                <p>{x.tip}</p>
-                {s.posts.length > 0 && <p class="igtext">{x.photos}</p>}
-              </details>
-              <div class="acts">
-                <a class="mapbtn" href={spotMaps(s)} target="_blank" rel="noopener" aria-label={u.mapLabel(x.name)}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={pin} />{u.map}</a>
-                <SiteBtn card site={s.site} fb={s.fb} lang={lang} name={x.name} />
-                {o && <a class="ourbtn" href={o.href} aria-label={o.label === u.more ? `${o.label}: ${x.name}` : undefined}>{o.label} {LI[lang].dir === "rtl" ? "←" : "→"}</a>}
-                {s.posts.length > 0 && <button type="button" class="ig-all" hidden data-n={x.name} data-q={PL.en.spots[s.id].name}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" set:html={igIcon} />{u.load}</button>}
-              </div>
-              {s.posts.length > 0 && <ul class="iggrid" hidden>{s.posts.map((p) => <IgPost post={p} lang={lang} note={x.posts[p.id]} words={igWords} />)}</ul>}
-            </section>
+            <ListCard as="section" id={s.id} data={{ "data-types": [...s.types, ...(isPick(s) ? ["pick"] : []), ...(isInsta(s) ? ["insta"] : [])].join(" ") }} lang={lang} gem={gemOf(lang, `places/${s.id}`)} name={x.name} href={o?.href} hid={`n-${s.id}`} kicker={x.kicker} desc={x.desc} img={spotCover(s)} {...art.get(s)!} mark={isPick(s) ? pickMark : undefined} insta={isInsta(s) ? u.insta : undefined} michelin={michelinOf("place", s.id, lang)}
+              facts={factsOf([CW[lang].entry, f, "strong"], [CW[lang].todo, lineOf("places", s.id, lang)])}
+              shields={s.types.map((ty) => u.types[ty])}
+              photosHref={hasPage(s.id) && s.posts.length ? `${urlSpot(lang, s.id)}#photos` : undefined} photosLabel={u.load}
+              map={spotMaps(s)} mapLabel={u.mapLabel(x.name)} site={s.site} fb={s.fb} />
           );
         })}
       </div>

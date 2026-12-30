@@ -9,11 +9,10 @@ import { gemOf } from "../lib/gems";
 import GuideLinks from "../components/GuideLinks.astro";
 import Base from "../layouts/Base.astro";
 import AreaNav from "../components/AreaNav.astro";
-import CardActs from "../components/CardActs.astro";
 import SectionTop from "../components/SectionTop.astro";
 import PlaceActs from "../components/PlaceActs.astro";
 import AreaHead from "../components/AreaHead.astro";
-import MiniCard from "../components/MiniCard.astro";
+import ListCard from "../components/ListCard.astro";
 import { factsOf, lineOf } from "../lib/cards";
 import { CW } from "../i18n/cards";
 import Arts from "../components/Arts.astro";
@@ -145,10 +144,7 @@ const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={stt(g, lang).h1} n={inSTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inSTown(g.slug).map((q) => (
-            <li class="card pad linkcard mini">
-              <MiniCard lang={lang} gem={gemOf(lang, `spa/${q.slug}`)} name={q.name} href={urlS(lang, q)} kicker={st(q, lang).kicker} desc={st(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} />
-              <CardActs mapHref={spaMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} site={q.site} lang={lang} name={q.name} photosLabel={u.load} />
-            </li>
+            <ListCard lang={lang} gem={gemOf(lang, `spa/${q.slug}`)} name={q.name} href={urlS(lang, q)} kicker={st(q, lang).kicker} desc={st(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} map={spaMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} site={q.site} />
           ))}
         </ul>
       </section>
