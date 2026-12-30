@@ -69,7 +69,7 @@ export const placesRo = {
       find: ["Morminte construite ca niște case, cu camere funerare în jurul unei curți cu coloane dorice", "Trepte care coboară în camere", "Teren deschis lângă mare, la mică distanță de port", "Același sit UNESCO ca mozaicurile din Paphos"],
       tip: "Deschis 08:30–19:30 de la jumătatea lui aprilie la jumătatea lui septembrie și 08:30–17:00 în restul anului; închis pe 25 decembrie, 1 ianuarie și în Duminica Paștelui ortodox. Un card de o zi pentru mai multe situri ale Departamentului de Antichități costă 8,50 €.",
       photos: "Un reel de la morminte, publicat împreună cu contul de turism al Ciprului.",
-      posts: { CrtNeFHIb1Z: "Mormintele Regilor, de @vanitaiuk cu @visitcypruscom" },
+      posts: { "DI7Ef7NNCOM": "Mormintele săpate în stâncă văzute cu drona, cu curțile și coloanele tăiate în pământ, de @mr_droner_cy", CrtNeFHIb1Z: "Mormintele Regilor, de @vanitaiuk cu @visitcypruscom" },
     },
     "paphos-mosaics": {
       name: "Parcul Arheologic și mozaicurile din Paphos",
@@ -78,7 +78,7 @@ export const placesRo = {
       find: ["Casa lui Dionysos, cu 556 m² de mozaicuri: cules de vie, vânătoare și mituri", "Odeonul, un mic teatru din secolul al II-lea", "Saranta Kolones, ruinele castelului celor Patruzeci de Coloane", "Agora și Asklepieionul"],
       tip: "Pentru Mormintele Regilor e nevoie de bilet separat. Deschis 08:30–19:30 de la jumătatea lui aprilie la jumătatea lui septembrie și 08:30–17:00 în restul anului; unele case se închid uneori pentru lucrări de conservare.",
       photos: "Un reel de la mozaicuri.",
-      posts: { DaKilLSouFR: "Mozaicurile din Paphos, de @loic.lehygge" },
+      posts: { "Cp-D16NjDuG": "Odeonul, micul teatru roman din Nea Paphos, filmat cu drona, de @mr_droner_cy", DaKilLSouFR: "Mozaicurile din Paphos, de @loic.lehygge" },
     },
     "paphos-lighthouse": {
       name: "Farul din Paphos",
@@ -87,7 +87,7 @@ export const placesRo = {
       find: ["Turnul alb, care se vede doar din exterior", "Odeonul, un mic teatru roman, chiar lângă el", "Marea și apusul, spre vest", "O alee pavată pe malul mării, în afara parcului, până la plaja Faros"],
       tip: "Farul e inclus în biletul parcului, 4,50 €. Parcul se închide la 17:00 de la jumătatea lui septembrie până la jumătatea lui aprilie și la 19:30 vara, în cele mai multe zile înainte de apus, așa că pentru lumina serii mergi pe aleea de pe malul mării, din afara gardului.",
       photos: "Farul la apus, filmat pentru Visit Cyprus, și reelul unui vizitator.",
-      posts: { "C-LGjfSpeeR": "Farul la apus, de @visitcypruscom", "Dd6HZ7bttZx": "Farul din Paphos, de @podrugi_cy" },
+      posts: { "CsTyJ3AtEes": "Farul din 1888 văzut din aer, înconjurat de ruinele din Nea Paphos, de @mr_droner_cy", "C-LGjfSpeeR": "Farul la apus, de @visitcypruscom", "Dd6HZ7bttZx": "Farul din Paphos, de @podrugi_cy" },
     },
     "aphrodites-rock": {
       name: "Stânca Afroditei (Petra tou Romiou)",
@@ -96,7 +96,7 @@ export const placesRo = {
       find: ["O plajă cu pietriș în fața stâncii", "Vechea poveste că, dacă înoți de trei ori în jurul stâncii, ai noroc în dragoste", "Apusuri deasupra mării", "Un loc de picnic și un restaurant peste drum"],
       tip: "Accesibilă oricând. Sanctuarul Afroditei de la Palaepaphos se află în aceeași comunitate, Kouklia, și face parte din situl UNESCO Paphos.",
       photos: "O fotografie a stâncii de pe plajă și una cu un apus acolo.",
-      posts: { DgkqIEmHHZh: "Stânca văzută de pe plajă, de @about.cyprus", Dg5ohPNmB96: "Apus la Petra tou Romiou, de @hotspotcyprus" },
+      posts: { "C0PA-iytbz3": "Petra tou Romiou, locul nașterii Afroditei după legendă, filmat de sus, de @mr_droner_cy", DgkqIEmHHZh: "Stânca văzută de pe plajă, de @about.cyprus", Dg5ohPNmB96: "Apus la Petra tou Romiou, de @hotspotcyprus" },
     },
     "sea-caves-peyia": {
       name: "Peșterile marine, Peyia",
@@ -105,7 +105,7 @@ export const placesRo = {
       find: ["Peșteri și arcade săpate în calcar", "Epava Edro III, la circa 1,3 km de-a lungul coastei", "Sea Caves Avenue, drumul care merge de-a lungul acestui țărm"],
       tip: "Coastă deschisă, accesibilă oricând. Stai departe de margine: valurile au săpat stânca pe dedesubt și nu există balustrade. Din martie 2026 e interzis să intri în peșterile marine fără autorizație.",
       photos: "Un videoclip filmat cu drona deasupra coastei.",
-      posts: { C7871qrtuft: "Coasta din Peyia văzută cu drona, de @mr_droner_cy" },
+      posts: { "Cncpq2wD4_q": "Peșterile marine și arcadele de piatră din Peyia văzute din aer, de @mr_droner_cy", C7871qrtuft: "Coasta din Peyia văzută cu drona, de @mr_droner_cy" },
     },
     "edro-iii-shipwreck": {
       name: "Epava Edro III",
@@ -114,7 +114,7 @@ export const placesRo = {
       find: ["Epava, la câțiva pași de falezele joase", "Apusul în spatele navei, în fiecare lună a anului", "Peșteri marine și arcade, puțin mai la nord"],
       tip: "Vino cu 30–40 de minute înainte de apus. Nava e proprietate privată și nimeni nu are grijă de ea: nu te urca la bord și nu merge pe marginea stâncii, pe care valurile au săpat-o pe dedesubt.",
       photos: "Un apus de vară lângă epavă.",
-      posts: { "DcYyexcMhmd": "Valuri și un apus lângă Edro III, de @theislanderstories" },
+      posts: { "DMAa2I3t03Y": "O dronă plonjează spre epava Edro III în largul coastei Peyiei, de @mr_droner_cy", "DcYyexcMhmd": "Valuri și un apus lângă Edro III, de @theislanderstories" },
     },
     "oniro-peyia": {
       name: "Oniro by the Sea",
@@ -141,7 +141,7 @@ export const placesRo = {
       find: ["Două golfuri cu nisip, fără nicio construcție", "Locuri de cuibărit ale țestoaselor din iunie până în septembrie", "Un drum lung pe drumuri forestiere neasfaltate"],
       tip: "Între 1 iunie și 30 septembrie umbrelele, șezlongurile și corturile sunt interzise și nu poți sta pe plajă de la o oră înainte de amurg până la o oră după zori. Condusul pe nisip e interzis tot anul și nu există transport public.",
       photos: "Pui pe nisip în august și o țestoasă Caretta urmărită prin satelit după ce a părăsit golful.",
-      posts: { "C-92h5KtPXe": "Pui de broască țestoasă traversând nisipul spre mare la Lara, august 2024, de @leonova_irina_lv", DhDzMgahp11: "O țestoasă caretta urmărită prin satelit, care a plecat din golful Lara pe 24 iunie 2026, de @medtracs" },
+      posts: { "CucD4K-Mkvj": "Plaja Lara, unde țestoasele ies să-și depună ouăle, văzută din aer, de @mr_droner_cy", "C-92h5KtPXe": "Pui de broască țestoasă traversând nisipul spre mare la Lara, august 2024, de @leonova_irina_lv", DhDzMgahp11: "O țestoasă caretta urmărită prin satelit, care a plecat din golful Lara pe 24 iunie 2026, de @medtracs" },
     },
     "turtle-museum-ineia": {
       name: "Muzeul Țestoaselor Innia-Lara",
@@ -168,7 +168,7 @@ export const placesRo = {
       find: ["Apă limpede pentru snorkeling și scufundări pentru începători", "Excursii cu barca din Latchi, cam 30–45 de minute într-un sens", "O coastă protejată, fără clădiri"],
       tip: "Prețurile excursiilor cu barca le stabilesc operatorii din Latchi. Drumul forestier de la Băile Afroditei la Fontana Amorosa, ruta pe uscat spre lagună, e închis între 9 noiembrie și 31 decembrie 2026; e accidentat chiar și când e deschis, iar multe contracte de închiriere exclud drumurile neasfaltate.",
       photos: "Reels de vară cu laguna de sus și de pe barcă și cu Laguna Verde de alături.",
-      posts: { "DZhR3EHthpM": "Laguna Albastră de sus, cu o barcă din Latchi, de @cypruslikealocal", DZuRy6WIF9k: "Laguna Albastră, de @loic.lehygge", DaXEu0XqOBS: "Sunetele verii la Laguna Verde din Akamas, de @chooseyourcyprus cu @visitcypruscom", C60Txhct7v6: "Drumul cu barca din portul Latchi până la Laguna Albastră, de @chooseyourcyprus" },
+      posts: { "CpvbNPujdf7": "Apa turcoaz a Lagunei Albastre văzută de sus, de @mr_droner_cy", "DZhR3EHthpM": "Laguna Albastră de sus, cu o barcă din Latchi, de @cypruslikealocal", DZuRy6WIF9k: "Laguna Albastră, de @loic.lehygge", DaXEu0XqOBS: "Sunetele verii la Laguna Verde din Akamas, de @chooseyourcyprus cu @visitcypruscom", C60Txhct7v6: "Drumul cu barca din portul Latchi până la Laguna Albastră, de @chooseyourcyprus" },
     },
     "omodos": {
       name: "Omodos",
@@ -177,7 +177,7 @@ export const placesRo = {
       find: ["Mănăstirea Sfintei Cruci, în piața principală", "Un teasc medieval și crame locale", "Zivania, pâine arkatena și dantelă locală", "Un târg de trei zile începând cu 14 septembrie"],
       tip: "Satul se poate vizita gratuit; micile muzee pot cere taxă. Mănăstirea și teascul au trecut neatinse prin incendiile din iulie 2025.",
       photos: "Un reel din sat.",
-      posts: { C_KJ4o_oguB: "Omodos, de @myamazingcyprus" },
+      posts: { "Czx7eEpNhk9": "Zbor cu drona deasupra acoperișurilor din Omodos, de @mr_droner_cy", C_KJ4o_oguB: "Omodos, de @myamazingcyprus" },
     },
     "caledonia-waterfall": {
       name: "Cascada Caledonia",
@@ -213,7 +213,7 @@ export const placesRo = {
       find: ["Cartierul vechi și o moară de apă din 1754", "Agios Nikolaos tis Stegis, la 5 km: o biserică din secolul al XI-lea, pictată în interior între secolele XI și XVII", "Una dintre cele zece Biserici pictate din Troodos de pe lista UNESCO", "Mici muzee despre viața locală și despre presarea măslinelor"],
       tip: "Intrarea la Agios Nikolaos tis Stegis e gratuită; biserica e închisă lunea, iar programul se schimbă în funcție de sezon. Despre sărbători sursele diferă: după Visit Cyprus e închisă de sărbătorile legale, după anunțul programului din 2025 doar de Crăciun, de Paște, în Săptămâna Mare și pe 15 august.",
       photos: "O fotografie a satului de Crăciun.",
-      posts: { "DhU-H_mgE2m": "Crăciun în Kakopetria, de @justinna_vi" },
+      posts: { "CZSCoAbo9Bl": "Agios Nikolaos tis Stegis lângă Kakopetria, biserica pictată cu acoperișul abrupt în două ape, filmată cu drona, de @mr_droner_cy", "DhU-H_mgE2m": "Crăciun în Kakopetria, de @justinna_vi" },
     },
     "kourion": {
       name: "Kourion",
@@ -258,7 +258,7 @@ export const placesRo = {
       find: ["Magazine de dantelă și argint de-a lungul ulițelor de piatră", "Muzeul Broderiei Tradiționale și al Argintăriei, în Casa Patsalos", "Biserica Timios Stavros", "Capela Archangelos Michail din Kato Lefkara, cu fresce din secolele XII și XV"],
       tip: "Muzeul e gratuit și deschis zilnic: 09:30–17:00 vara, 08:30–16:00 iarna. Festivalul Lefkara are loc în fiecare august; satul e la circa 10 km de autostrada Nicosia–Limassol.",
       photos: "Un reel din sat în aglomerația de Crăciun, cel mai văzut videoclip despre un loc pe care l-am găsit.",
-      posts: { DS1o7KWjHmk: "Aglomerație de Crăciun în Lefkara, de @cyprus" },
+      posts: { "C0rxkqutC9m": "Lefkara împodobită ca sat de Crăciun, în decembrie, de @mr_droner_cy", DS1o7KWjHmk: "Aglomerație de Crăciun în Lefkara, de @cyprus" },
     },
     "agora-hotel-lefkara": {
       name: "The Agora Hotel",
@@ -366,7 +366,7 @@ export const placesRo = {
       find: ["Un pasaj îngust între cele două stânci", "Priveliști asupra văii Diarizos", "O scurtă plimbare în jurul bazei", "Cățărători pe pereții de stâncă"],
       tip: "Teren deschis, gratuit, accesibil oricând. Parchează în afara drumului, care e îngust în trecătoarea dintre stânci.",
       photos: "O fotografie a stâncii.",
-      posts: { CYrJ8kHtNav: "Stânca și o scurtă plimbare în jurul ei, de @uniquecyprus_" },
+      posts: { "DV3g8iNDOaP": "Zbor cu drona de-a lungul Kourtellorotsos, stâncile de calcar Hasampoulia, de @mr_droner_cy", CYrJ8kHtNav: "Stânca și o scurtă plimbare în jurul ei, de @uniquecyprus_" },
     },
     "olive-tree-beach-cap-st-georges": {
       name: "Olive Tree Beach, Cap St Georges",
@@ -384,7 +384,7 @@ export const placesRo = {
       find: ["Castelul Paphos, cu celule de închisoare otomane la parter", "O promenadă pe malul mării cu cafenele și restaurante", "Ruinele unui al doilea fort medieval, la câteva zeci de metri spre est", "Mozaicurile din Paphos, la câteva minute de mers pe jos"],
       tip: "Plimbarea prin port e gratuită. Biletul la castel costă 2,50 €; e deschis 08:30–19:30 de la jumătatea lui aprilie la jumătatea lui septembrie și 08:30–17:00 în restul anului și e închis în zilele de sărbătoare legală.",
       photos: "Un reel cu portul și orașul vechi.",
-      posts: { C_UtrGeNodB: "Portul din Paphos și orașul vechi, de @chooseyourcyprus" },
+      posts: { "DfppCXIRP0N": "Castelul din portul Paphos văzut din aer, dintr-un unghi pe care puțini vizitatori îl cunosc, de @mr_droner_cy", C_UtrGeNodB: "Portul din Paphos și orașul vechi, de @chooseyourcyprus" },
     },
     "sofia-andreas-house-letymvou": {
       name: "Casa tradițională a Sofiei și a lui Andreas, Letymvou",
@@ -402,7 +402,7 @@ export const placesRo = {
       find: ["Pietriș, stânci și apă limpede pentru snorkeling în zilele calme", "Fără șezlonguri, baruri sau salvamari", "Golful Toxeftra și începutul traseului Avakas, aproape", "Apusuri deasupra mării deschise"],
       tip: "Ia cu tine apă, umbră și încălțări de apă. Valurile pot fi mari aici și se sparg de stânci, iar salvamar nu există. Cheile Avakas sunt închise din decembrie 2025.",
       photos: "Un reel care prezintă plaja ca loc „secret” din Peyia.",
-      posts: { C_4tsptMfWa: "Plaja liniștită de pe coasta din Peyia, de @kipr_ekskursii" },
+      posts: { "DNGqWwPt1R-": "Țărmul sălbatic de la White River Beach filmat cu drona în lumina aurie, de @mr_droner_cy", C_4tsptMfWa: "Plaja liniștită de pe coasta din Peyia, de @kipr_ekskursii" },
     },
     "agios-georgios-pegeias": {
       name: "Agios Georgios, Peyia",
@@ -411,7 +411,7 @@ export const placesRo = {
       find: ["Biserica și, lângă ea, o capelă mai veche", "Trei bazilici creștine timpurii, cu mozaicuri", "O plajă cu nisip de 100 de metri în port, unde înoată des țestoase", "Morminte săpate în stânca falezei", "Ostrovul Yeronisos, văzut de pe mal"],
       tip: "Portul, plaja și biserica sunt gratuite; la bazilici intrarea costă 2,50 €. Departamentul de Antichități dă programul 09:30–17:00 între 16 aprilie și 15 septembrie și 08:30–16:00 în restul anului. Autobuzul 616B vine din Coral Bay în fiecare zi.",
       photos: "Biserica și portul la apus, filmate cu drona, și un reel cu golful.",
-      posts: { "Dblb04wsqg8": "Biserica și portul la apus, de @cy_aerial", "C719SR9tWg-": "Golfulețul cu bărcile lui de pescari, de @imaura.travels" },
+      posts: { "DLSsc0utItw": "Insulița Yeronisos din fața satului Agios Georgios, văzută din aer, de @mr_droner_cy", "Dblb04wsqg8": "Biserica și portul la apus, de @cy_aerial", "C719SR9tWg-": "Golfulețul cu bărcile lui de pescari, de @imaura.travels" },
     },
     "tala-cat-park": {
       name: "Parcul pisicilor din Tala (Agios Neophytos)",
@@ -483,7 +483,7 @@ export const placesRo = {
       find: ["Debarcaderul ruginit și stâlpii lui, subiect preferat la apus", "Priveliști peste golf spre dealurile din Akamas", "Polis și Latchi, la câteva minute cu mașina"],
       tip: "O furtună din 2024 a avariat grav debarcaderul, iar cel puțin din august 2025 este îngrădit până când Autoritatea Porturilor din Cipru îl repară; de atunci nu am găsit nicio știre despre reparații. Privește-l de pe mal și nu trece peste gard.",
       photos: "Un reel cu debarcaderul la apus, de la @uniquecyprus_.",
-      posts: { "CUurv0KDMH-": "Debarcaderul ruginit de la Limni la apus, de @uniquecyprus_" },
+      posts: { "DQefyf8DIjJ": "Debarcaderul ruinat și rupt văzut de sus, cu stâlpii de fier în mare, de @mr_droner_cy", "CUurv0KDMH-": "Debarcaderul ruginit de la Limni la apus, de @uniquecyprus_" },
     },
     "baths-of-aphrodite": {
       name: "Băile Afroditei și plaja de dedesubt",
@@ -501,7 +501,7 @@ export const placesRo = {
       find: ["Plajele Krioneri, Omega și Apothikes", "Un adăpost pentru bărcile de pescari și pește proaspăt în taverne", "Capela Panagia Galoktisti, cu picturi murale din secolele XII și XIV", "Un stejar în piața satului, plantat în 1898"],
       tip: "Drumul de coastă de la Polis prin Argaka e pitoresc, dar lent. Un punct de trecere de lângă sat, deschis în 2010, îl leagă de Nicosia prin nord.",
       photos: "Un reel cu satul și portul lui.",
-      posts: { DHfh2pBtg8q: "Coasta liniștită și portul din Kato Pyrgos, de @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Castelul medieval de pe dealul de deasupra satului Kato Pyrgos, un vechi post de observație, filmat cu drona, de @mr_droner_cy", DHfh2pBtg8q: "Coasta liniștită și portul din Kato Pyrgos, de @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",
@@ -510,7 +510,7 @@ export const placesRo = {
       find: ["Plaje cu nisip și cuiburi de țestoase vara", "Apusuri peste golf, spre Akamas", "Barajul Argaka–Makounta și lacul lui", "Drumul de coastă mai departe spre Kato Pyrgos"],
       tip: "În sezonul de cuibărit stai departe de cuiburile marcate și nu lăsa lumini sau gunoaie pe plajă noaptea. Polis și Latchi sunt la câteva minute cu mașina spre vest.",
       photos: "Un reel cu satul și coasta lui.",
-      posts: { "C5-PKFONu_1": "Satul de coastă Argaka de lângă Polis, de @chooseyourcyprus" },
+      posts: { "DWOy-xpDDN5": "Barajul de la Argaka și lacul său printre dealuri verzi, filmate cu drona, de @mr_droner_cy", "C5-PKFONu_1": "Satul de coastă Argaka de lângă Polis, de @chooseyourcyprus" },
     },
     "anassa": {
       name: "Anassa",
@@ -591,7 +591,7 @@ export const placesRo = {
       find: ["Zidul barajului și lacul din spatele lui", "Puncte de belvedere pe drumurile din jurul lacului", "Noul Alassa, pe dealul de deasupra apei", "Kolossi și Kourion, la câteva minute cu mașina spre sud"],
       tip: "Îl poți privi gratuit de pe drumuri și din punctele de belvedere. Cât de plin e depinde de ploile din iarnă, așa că nivelul apei se schimbă mult de la an la an.",
       photos: "O fotografie a lacului de acumulare.",
-      posts: { CUW3IhZtpcG: "Lacul de acumulare Kouris, de @uniquecyprus_" },
+      posts: { "CVlW4OYDukT": "Lacul de acumulare Kouris și apa sa liniștită, filmate cu drona, de @mr_droner_cy", CUW3IhZtpcG: "Lacul de acumulare Kouris, de @uniquecyprus_" },
     },
     "amirou-monastery": {
       name: "Mănăstirea Amirou",
@@ -1365,7 +1365,7 @@ export const placesRo = {
       find: ["Piața municipală, cu pielărie, dantelă și dulciuri", "Ateliere de meșteșugari în Hanul lui Ibrahim (Ibrahim's Khan)", "Băi otomane din 1592", "Picturi murale pe străduțe și cafenele în piața Kennedy"],
       tip: "Gratuit. Piața acoperită lucrează de luni până sâmbătă, iar duminica e închisă; vino dimineața, fiindcă unele magazine închid devreme. Autobuzul 610 urcă din port, iar mai jos de piață e o parcare mare.",
       photos: "",
-      posts: {},
+      posts: { "CvNdM2YtyOT": "Zbor cu drona deasupra acoperișurilor și străzilor din orașul vechi Paphos, de @mr_droner_cy",},
     },
     "ucy-library": {
       name: "Biblioteca Stelios Ioannou, Universitatea din Cipru",

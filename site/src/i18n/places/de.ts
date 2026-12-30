@@ -65,7 +65,7 @@ export const placesDe = {
       find: ["Gräber, die wie Häuser angelegt sind, mit Grabkammern um einen Hof mit dorischen Säulen", "Treppen hinunter in die Kammern", "Offenes Gelände am Meer, nicht weit vom Hafen", "Dieselbe UNESCO-Stätte wie die Mosaiken von Paphos"],
       tip: `${HOURS}; ${CLOSED}. Eine Tageskarte für mehrere Stätten der Antikenverwaltung kostet 8,50 €.`,
       photos: "Ein Reel aus den Gräbern, gemeinsam mit dem Konto des zyprischen Tourismus veröffentlicht.",
-      posts: { CrtNeFHIb1Z: "Die Königsgräber, von @vanitaiuk mit @visitcypruscom" },
+      posts: { "DI7Ef7NNCOM": "Die in den Fels gehauenen Gräber aus der Drohne, ihre Höfe und Säulen in den Boden gearbeitet, von @mr_droner_cy", CrtNeFHIb1Z: "Die Königsgräber, von @vanitaiuk mit @visitcypruscom" },
     },
     "paphos-mosaics": {
       name: "Archäologischer Park von Paphos und Mosaiken",
@@ -74,7 +74,7 @@ export const placesDe = {
       find: ["Das Haus des Dionysos mit 556 m² Mosaiken: Weinlese, Jagd und Mythen", "Das Odeon, ein kleines Theater aus dem 2. Jahrhundert", "Saranta Kolones, die Ruine der Burg der Vierzig Säulen", "Die Agora und das Asklepieion"],
       tip: `Für die Königsgräber braucht man ein eigenes Ticket. ${HOURS}; einzelne Häuser sind manchmal wegen Restaurierungsarbeiten geschlossen.`,
       photos: "Ein Reel von den Mosaiken.",
-      posts: { DaKilLSouFR: "Die Mosaiken von Paphos, von @loic.lehygge" },
+      posts: { "Cp-D16NjDuG": "Das Odeon, das kleine römische Theater von Nea Paphos, aus der Drohne, von @mr_droner_cy", DaKilLSouFR: "Die Mosaiken von Paphos, von @loic.lehygge" },
     },
     "paphos-lighthouse": {
       name: "Leuchtturm von Paphos",
@@ -83,7 +83,7 @@ export const placesDe = {
       find: ["Der weiße Turm, nur von außen zu sehen", "Das Odeon, ein kleines römisches Theater, gleich daneben", "Das Meer und der Sonnenuntergang im Westen", "Ein befestigter Küstenweg außerhalb des Parks, hinunter zum Faros Beach"],
       tip: "Der Leuchtturm ist im Parkticket für 4,50 € enthalten. Der Park schließt von Mitte September bis Mitte April um 17:00 Uhr und im Sommer um 19:30 Uhr, an den meisten Tagen also vor Sonnenuntergang. Für das Abendlicht deshalb den Küstenweg außerhalb des Zauns nehmen.",
       photos: "Der Leuchtturm bei Sonnenuntergang, gefilmt für Visit Cyprus, und ein Reel eines Besuchers.",
-      posts: { "C-LGjfSpeeR": "Der Leuchtturm bei Sonnenuntergang, von @visitcypruscom", "Dd6HZ7bttZx": "Der Leuchtturm von Paphos, von @podrugi_cy" },
+      posts: { "CsTyJ3AtEes": "Der Leuchtturm von 1888 aus der Luft, ringsum die Ruinen von Nea Paphos, von @mr_droner_cy", "C-LGjfSpeeR": "Der Leuchtturm bei Sonnenuntergang, von @visitcypruscom", "Dd6HZ7bttZx": "Der Leuchtturm von Paphos, von @podrugi_cy" },
     },
     "aphrodites-rock": {
       name: "Felsen der Aphrodite (Petra tou Romiou)",
@@ -92,7 +92,7 @@ export const placesDe = {
       find: ["Ein Kiesstrand gegenüber dem Felsen", "Der alte Glaube, dass dreimaliges Umschwimmen des Felsens Glück in der Liebe bringt", "Sonnenuntergänge über dem Meer", "Ein Picknickplatz und ein Restaurant auf der anderen Straßenseite"],
       tip: "Jederzeit zugänglich. Das Heiligtum der Aphrodite in Palaepaphos liegt in derselben Gemeinde, Kouklia, und gehört zum UNESCO-Welterbe Paphos.",
       photos: "Ein Foto des Felsens vom Strand aus und eines vom Sonnenuntergang dort.",
-      posts: { DgkqIEmHHZh: "Der Felsen vom Strand aus, von @about.cyprus", Dg5ohPNmB96: "Sonnenuntergang an der Petra tou Romiou, von @hotspotcyprus" },
+      posts: { "C0PA-iytbz3": "Petra tou Romiou, der Legende nach der Geburtsort der Aphrodite, von oben gefilmt, von @mr_droner_cy", DgkqIEmHHZh: "Der Felsen vom Strand aus, von @about.cyprus", Dg5ohPNmB96: "Sonnenuntergang an der Petra tou Romiou, von @hotspotcyprus" },
     },
     "sea-caves-peyia": {
       name: "Meereshöhlen von Peyia",
@@ -101,7 +101,7 @@ export const placesDe = {
       find: ["Höhlen und Bögen im Kalkstein", "Das Wrack der Edro III, etwa 1,3 km die Küste entlang", "Die Sea Caves Avenue, die Straße entlang dieser Küste"],
       tip: "Offene Küste, jederzeit zugänglich. Abstand zur Kante halten: Die Wellen haben den Fels von unten ausgehöhlt, und es gibt keine Geländer. Seit März 2026 ist es verboten, die Meereshöhlen ohne Genehmigung zu betreten.",
       photos: "Ein Drohnenvideo von der Küste.",
-      posts: { C7871qrtuft: "Die Küste von Peyia aus der Drohne, von @mr_droner_cy" },
+      posts: { "Cncpq2wD4_q": "Die Meereshöhlen und Felsbögen von Peyia aus der Luft, von @mr_droner_cy", C7871qrtuft: "Die Küste von Peyia aus der Drohne, von @mr_droner_cy" },
     },
     "edro-iii-shipwreck": {
       name: "Wrack der Edro III",
@@ -110,7 +110,7 @@ export const placesDe = {
       find: ["Das Wrack, ein paar Schritte von den niedrigen Klippen", "Sonnenuntergang hinter dem Schiff in jedem Monat des Jahres", "Meereshöhlen und Bögen etwas weiter nördlich"],
       tip: "30 bis 40 Minuten vor Sonnenuntergang kommen. Das Schiff ist in Privatbesitz, und niemand kümmert sich darum: nicht an Bord klettern und nicht auf der Felskante gehen, die die Wellen von unten ausgehöhlt haben.",
       photos: "Ein Sonnenuntergang im Sommer am Wrack.",
-      posts: { "DcYyexcMhmd": "Wellen und Sonnenuntergang an der Edro III, von @theislanderstories" },
+      posts: { "DMAa2I3t03Y": "Eine Drohne stürzt sich auf das Wrack der Edro III vor der Küste von Peyia, von @mr_droner_cy", "DcYyexcMhmd": "Wellen und Sonnenuntergang an der Edro III, von @theislanderstories" },
     },
     "oniro-peyia": {
       name: "Oniro by the Sea",
@@ -137,7 +137,7 @@ export const placesDe = {
       find: ["Zwei unbebaute Sandbuchten", "Nistplätze der Schildkröten von Juni bis September", "Eine lange Fahrt über unbefestigte Forststraßen"],
       tip: "Vom 1. Juni bis 30. September sind Sonnenschirme, Liegen und Zelte verboten, und von einer Stunde vor der Abenddämmerung bis eine Stunde nach der Morgendämmerung darf man nicht am Strand bleiben. Mit dem Auto auf den Sand zu fahren ist das ganze Jahr verboten, und es gibt keine öffentlichen Verkehrsmittel.",
       photos: "Frisch geschlüpfte Schildkröten im August und eine Unechte Karettschildkröte, die nach dem Verlassen der Bucht per Satellit verfolgt wurde.",
-      posts: { "C-92h5KtPXe": "Frisch geschlüpfte Schildkröten auf dem Weg ins Meer in Lara, August 2024, von @leonova_irina_lv", DhDzMgahp11: "Eine per Satellit verfolgte Unechte Karettschildkröte, die die Lara-Bucht am 24. Juni 2026 verließ, von @medtracs" },
+      posts: { "CucD4K-Mkvj": "Der Strand von Lara, an dem Schildkröten ihre Eier ablegen, aus der Luft, von @mr_droner_cy", "C-92h5KtPXe": "Frisch geschlüpfte Schildkröten auf dem Weg ins Meer in Lara, August 2024, von @leonova_irina_lv", DhDzMgahp11: "Eine per Satellit verfolgte Unechte Karettschildkröte, die die Lara-Bucht am 24. Juni 2026 verließ, von @medtracs" },
     },
     "turtle-museum-ineia": {
       name: "Schildkrötenmuseum Innia-Lara",
@@ -164,7 +164,7 @@ export const placesDe = {
       find: ["Klares Wasser zum Schnorcheln und für Tauchanfänger", "Bootsausflüge ab Latchi, etwa 30–45 Minuten pro Strecke", "Eine geschützte, unbebaute Küste"],
       tip: "Die Preise für Bootsausflüge legen die Anbieter in Latchi fest. Die Forststraße von den Bädern der Aphrodite nach Fontana Amorosa, der Landweg zur Lagune, ist vom 9. November bis 31. Dezember 2026 gesperrt; auch geöffnet ist sie holprig, und viele Mietverträge schließen unbefestigte Straßen aus.",
       photos: "Sommer-Reels der Lagune aus der Luft und vom Boot aus sowie der Grünen Lagune nebenan.",
-      posts: { "DZhR3EHthpM": "Die Blaue Lagune aus der Luft mit einem Boot aus Latchi, von @cypruslikealocal", DZuRy6WIF9k: "Die Blaue Lagune, von @loic.lehygge", DaXEu0XqOBS: "Sommerklänge an der Grünen Lagune auf Akamas, von @chooseyourcyprus mit @visitcypruscom", C60Txhct7v6: "Die Bootsfahrt vom Hafen Latchi zur Blauen Lagune, von @chooseyourcyprus" },
+      posts: { "CpvbNPujdf7": "Das türkisfarbene Wasser der Blauen Lagune von oben, von @mr_droner_cy", "DZhR3EHthpM": "Die Blaue Lagune aus der Luft mit einem Boot aus Latchi, von @cypruslikealocal", DZuRy6WIF9k: "Die Blaue Lagune, von @loic.lehygge", DaXEu0XqOBS: "Sommerklänge an der Grünen Lagune auf Akamas, von @chooseyourcyprus mit @visitcypruscom", C60Txhct7v6: "Die Bootsfahrt vom Hafen Latchi zur Blauen Lagune, von @chooseyourcyprus" },
     },
     "omodos": {
       name: "Omodos",
@@ -173,7 +173,7 @@ export const placesDe = {
       find: ["Das Kloster des Heiligen Kreuzes am Hauptplatz", "Eine mittelalterliche Weinpresse und örtliche Weingüter", "Zivania, Arkatena-Brot und örtliche Spitze", "Ein dreitägiger Jahrmarkt ab dem 14. September"],
       tip: "Durch das Dorf spaziert man kostenlos; die kleinen Museen verlangen eventuell Eintritt. Kloster und Weinpresse haben die Waldbrände vom Juli 2025 unbeschadet überstanden.",
       photos: "Ein Reel aus dem Dorf.",
-      posts: { C_KJ4o_oguB: "Omodos, von @myamazingcyprus" },
+      posts: { "Czx7eEpNhk9": "Drohnenflug über die Dächer von Omodos, von @mr_droner_cy", C_KJ4o_oguB: "Omodos, von @myamazingcyprus" },
     },
     "caledonia-waterfall": {
       name: "Caledonia-Wasserfall",
@@ -209,7 +209,7 @@ export const placesDe = {
       find: ["Das alte Viertel und eine Wassermühle von 1754", "Agios Nikolaos tis Stegis, 5 km entfernt: eine Kirche aus dem 11. Jahrhundert, innen vom 11. bis zum 17. Jahrhundert ausgemalt", "Eine der zehn bemalten Kirchen des Troodos auf der UNESCO-Liste", "Kleine Museen zum Alltagsleben und zur Olivenpressung"],
       tip: "Agios Nikolaos tis Stegis ist kostenlos zugänglich und montags geschlossen; die Öffnungszeiten ändern sich mit der Jahreszeit. Zu Feiertagen gehen die Angaben auseinander: laut Visit Cyprus an Feiertagen geschlossen, laut der Ankündigung der Zeiten von 2025 nur an Weihnachten, Ostern, in der Karwoche und am 15. August.",
       photos: "Ein Foto des Dorfes zu Weihnachten.",
-      posts: { "DhU-H_mgE2m": "Weihnachten in Kakopetria, von @justinna_vi" },
+      posts: { "CZSCoAbo9Bl": "Agios Nikolaos tis Stegis bei Kakopetria, die bemalte Kirche mit dem steilen Satteldach, aus der Drohne, von @mr_droner_cy", "DhU-H_mgE2m": "Weihnachten in Kakopetria, von @justinna_vi" },
     },
     "kourion": {
       name: "Kourion",
@@ -254,7 +254,7 @@ export const placesDe = {
       find: ["Spitzen- und Silberläden an Steingassen", "Das Museum für traditionelle Stickerei und Silberschmiedekunst im Haus Patsalos", "Die Kirche Timios Stavros", "Die Kapelle Archangelos Michail in Kato Lefkara mit Fresken aus dem 12. und 15. Jahrhundert"],
       tip: "Das Museum ist kostenlos und täglich geöffnet: im Sommer 9:30–17:00 Uhr, im Winter 8:30–16:00 Uhr. Das Lefkara-Festival findet jeden August statt; das Dorf liegt etwa 10 km abseits der Autobahn Nikosia–Limassol.",
       photos: "Ein Reel aus dem Dorf im Weihnachtsgedränge, das meistgesehene Ortsvideo, das wir gefunden haben.",
-      posts: { DS1o7KWjHmk: "Weihnachtsgedränge in Lefkara, von @cyprus" },
+      posts: { "C0rxkqutC9m": "Lefkara im Dezember als Weihnachtsdorf geschmückt, von @mr_droner_cy", DS1o7KWjHmk: "Weihnachtsgedränge in Lefkara, von @cyprus" },
     },
     "agora-hotel-lefkara": {
       name: "The Agora Hotel",
@@ -362,7 +362,7 @@ export const placesDe = {
       find: ["Ein schmaler Durchgang zwischen den beiden Felsen", "Blick über das Diarizos-Tal", "Ein kurzer Rundgang um den Fuß der Felsen", "Kletterer an den Felswänden"],
       tip: "Offenes Gelände, jederzeit kostenlos zugänglich. Abseits der Straße parken, denn in der Lücke ist sie eng.",
       photos: "Ein Foto des Felsens.",
-      posts: { CYrJ8kHtNav: "Der Felsen und ein kurzer Spaziergang drumherum, von @uniquecyprus_" },
+      posts: { "DV3g8iNDOaP": "Drohnenflug am Kourtellorotsos entlang, den Kalkfelsen von Hasampoulia, von @mr_droner_cy", CYrJ8kHtNav: "Der Felsen und ein kurzer Spaziergang drumherum, von @uniquecyprus_" },
     },
     "olive-tree-beach-cap-st-georges": {
       name: "Olive Tree Beach, Cap St Georges",
@@ -380,7 +380,7 @@ export const placesDe = {
       find: ["Die Burg von Paphos mit osmanischen Gefängniszellen im Erdgeschoss", "Eine Uferpromenade mit Cafés und Restaurants", "Die Ruinen eines zweiten mittelalterlichen Forts, einige Dutzend Meter östlich", "Die Mosaiken von Paphos, wenige Gehminuten entfernt"],
       tip: "Der Hafen ist frei zugänglich. Das Ticket für die Burg kostet 2,50 €; sie ist von Mitte April bis Mitte September 8:30–19:30 Uhr und im übrigen Jahr 8:30–17:00 Uhr geöffnet und an Feiertagen geschlossen.",
       photos: "Ein Reel vom Hafen und der Altstadt.",
-      posts: { C_UtrGeNodB: "Der Hafen von Paphos und die Altstadt, von @chooseyourcyprus" },
+      posts: { "DfppCXIRP0N": "Die Hafenburg von Paphos aus der Luft, aus einem Blickwinkel, den kaum ein Besucher kennt, von @mr_droner_cy", C_UtrGeNodB: "Der Hafen von Paphos und die Altstadt, von @chooseyourcyprus" },
     },
     "sofia-andreas-house-letymvou": {
       name: "Das traditionelle Haus von Sofia und Andreas, Letymvou",
@@ -398,7 +398,7 @@ export const placesDe = {
       find: ["Kies, Felsen und an ruhigen Tagen klares Wasser zum Schnorcheln", "Keine Liegen, Bars oder Rettungsschwimmer", "Die Bucht von Toxeftra und der Beginn des Avakas-Wegs ganz in der Nähe", "Sonnenuntergänge über dem offenen Meer"],
       tip: "Wasser, Schatten und Badeschuhe mitbringen. Die Wellen können hier hoch sein und über Felsen brechen, und es gibt keinen Rettungsschwimmer. Die Avakas-Schlucht selbst ist seit Dezember 2025 gesperrt.",
       photos: "Ein Reel, das den Strand als „geheimen“ Ort in Peyia zeigt.",
-      posts: { C_4tsptMfWa: "Der ruhige Strand an der Küste von Peyia, von @kipr_ekskursii" },
+      posts: { "DNGqWwPt1R-": "Die wilde Küste am White River Beach aus der Drohne im goldenen Licht, von @mr_droner_cy", C_4tsptMfWa: "Der ruhige Strand an der Küste von Peyia, von @kipr_ekskursii" },
     },
     "agios-georgios-pegeias": {
       name: "Agios Georgios, Peyia",
@@ -407,7 +407,7 @@ export const placesDe = {
       find: ["Die Kirche und daneben eine ältere Kapelle", "Drei frühchristliche Basiliken mit Mosaiken", "Ein 100 Meter langer Sandstrand im Hafen, an dem oft Schildkröten schwimmen", "Felsengräber in der Klippe", "Das Inselchen Yeronisos, vom Ufer aus gesehen"],
       tip: "Hafen, Strand und Kirche sind kostenlos, die Basiliken kosten 2,50 €. Die Antikenverwaltung nennt 9:30–17:00 Uhr vom 16. April bis 15. September und 8:30–16:00 Uhr im übrigen Jahr. Der Bus 616B fährt jeden Tag ab Coral Bay.",
       photos: "Die Kirche und der Hafen bei Sonnenuntergang, von einer Drohne aus, und ein Reel von der Bucht.",
-      posts: { "Dblb04wsqg8": "Die Kirche und der Hafen bei Sonnenuntergang, von @cy_aerial", "C719SR9tWg-": "Die kleine Bucht mit ihren Fischerbooten, von @imaura.travels" },
+      posts: { "DLSsc0utItw": "Die kleine Insel Yeronisos vor Agios Georgios aus der Luft, von @mr_droner_cy", "Dblb04wsqg8": "Die Kirche und der Hafen bei Sonnenuntergang, von @cy_aerial", "C719SR9tWg-": "Die kleine Bucht mit ihren Fischerbooten, von @imaura.travels" },
     },
     "tala-cat-park": {
       name: "Katzenpark Tala (Agios Neophytos)",
@@ -479,7 +479,7 @@ export const placesDe = {
       find: ["Der rostende Pier und seine Stützen, ein beliebtes Motiv bei Sonnenuntergang", "Blick über die Bucht zu den Hügeln von Akamas", "Polis und Latchi, wenige Minuten mit dem Auto"],
       tip: "Ein Sturm hat den Pier 2024 schwer beschädigt, und mindestens seit August 2025 ist er abgezäunt, bis die Zypriotische Hafenbehörde ihn repariert; von Reparaturen seitdem haben wir nichts gefunden. Vom Ufer aus anschauen und nicht über den Zaun klettern.",
       photos: "Ein Sonnenuntergangs-Reel vom Pier von @uniquecyprus_.",
-      posts: { "CUurv0KDMH-": "Der rostige Pier von Limni bei Sonnenuntergang, von @uniquecyprus_" },
+      posts: { "DQefyf8DIjJ": "Der verwitterte, zerbrochene Pier von oben, seine Eisenstützen im Meer, von @mr_droner_cy", "CUurv0KDMH-": "Der rostige Pier von Limni bei Sonnenuntergang, von @uniquecyprus_" },
     },
     "baths-of-aphrodite": {
       name: "Bäder der Aphrodite und der Strand darunter",
@@ -497,7 +497,7 @@ export const placesDe = {
       find: ["Die Strände Krioneri, Omega und Apothikes", "Ein Fischerhafen und frischer Fisch in den Tavernen", "Die Kapelle Panagia Galoktisti mit Wandmalereien aus dem 12. und 14. Jahrhundert", "Eine Eiche auf dem Dorfplatz, 1898 gepflanzt"],
       tip: "Die Küstenstraße von Polis über Argaka ist landschaftlich schön, aber langsam. Ein 2010 geöffneter Übergang nahe dem Dorf verbindet es über den Norden mit Nikosia.",
       photos: "Ein Reel vom Dorf und seinem Hafen.",
-      posts: { DHfh2pBtg8q: "Die ruhige Küste und der Hafen von Kato Pyrgos, von @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Die mittelalterliche Burg auf dem Hügel über Kato Pyrgos, ein alter Wachposten, aus der Drohne, von @mr_droner_cy", DHfh2pBtg8q: "Die ruhige Küste und der Hafen von Kato Pyrgos, von @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",
@@ -506,7 +506,7 @@ export const placesDe = {
       find: ["Sandstrände mit Schildkrötennestern im Sommer", "Sonnenuntergänge über der Bucht in Richtung Akamas", "Der Argaka-Makounta-Damm und sein Stausee", "Die Küstenstraße weiter nach Kato Pyrgos"],
       tip: "In der Nistzeit Abstand zu markierten Nestern halten und den Strand nachts frei von Licht und Abfall lassen. Polis und Latchi liegen ein kurzes Stück westlich.",
       photos: "Ein Reel vom Dorf und seiner Küste.",
-      posts: { "C5-PKFONu_1": "Das Küstendorf Argaka bei Polis, von @chooseyourcyprus" },
+      posts: { "DWOy-xpDDN5": "Der Staudamm von Argaka und sein Stausee zwischen grünen Hügeln, aus der Drohne, von @mr_droner_cy", "C5-PKFONu_1": "Das Küstendorf Argaka bei Polis, von @chooseyourcyprus" },
     },
     "anassa": {
       name: "Anassa",
@@ -587,7 +587,7 @@ export const placesDe = {
       find: ["Die Staumauer und der Stausee dahinter", "Aussichtspunkte an den Straßen rund um den See", "Das neue Alassa auf dem Hügel über dem Wasser", "Kolossi und Kourion, ein kurzes Stück mit dem Auto nach Süden"],
       tip: "Von den Straßen und Aussichtspunkten aus kostenlos zu sehen. Wie voll der See ist, hängt vom Winterregen ab, daher ändert sich der Wasserstand von Jahr zu Jahr stark.",
       photos: "Ein Foto des Stausees.",
-      posts: { CUW3IhZtpcG: "Der Kouris-Stausee, von @uniquecyprus_" },
+      posts: { "CVlW4OYDukT": "Der Kouris-Stausee und sein stilles Wasser aus der Drohne, von @mr_droner_cy", CUW3IhZtpcG: "Der Kouris-Stausee, von @uniquecyprus_" },
     },
     "amirou-monastery": {
       name: "Kloster Amirou",
@@ -1361,7 +1361,7 @@ export const placesDe = {
       find: ["Der städtische Markt mit Leder, Spitze und Süßigkeiten", "Werkstätten in Ibrahim's Khan", "Osmanische Bäder von 1592", "Wandbilder in den Gassen und Cafés am Kennedy Square"],
       tip: "Kostenlos. Der Markt ist montags bis samstags geöffnet und sonntags geschlossen; am besten vormittags kommen, denn manche Läden schließen früh. Der Bus 610 fährt vom Hafen hinauf, und unterhalb des Marktes gibt es einen großen Parkplatz.",
       photos: "",
-      posts: {},
+      posts: { "CvNdM2YtyOT": "Drohnenflug über die Dächer und Straßen der Altstadt von Paphos, von @mr_droner_cy",},
     },
     "ucy-library": {
       name: "Stelios-Ioannou-Bibliothek, Universität Zypern",

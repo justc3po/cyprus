@@ -64,7 +64,7 @@ export const placesSv = {
       find: ["Gravar anlagda som hus, med gravkammare runt en gård med doriska kolonner", "Trappor ner i kamrarna", "Öppen mark vid havet, en bit från hamnen", "Samma världsarv som mosaikerna i Pafos"],
       tip: `${HOURS}; ${CLOSED}. Ett dagskort för flera av Antikvitetsdepartementets platser kostar 8,50 €.`,
       photos: "En reel från gravarna, publicerad tillsammans med Cyperns turistkonto.",
-      posts: { CrtNeFHIb1Z: "Kungagravarna, av @vanitaiuk med @visitcypruscom" },
+      posts: { "DI7Ef7NNCOM": "De klipphuggna gravarna från drönare, med gårdar och kolonner huggna ner i marken, av @mr_droner_cy", CrtNeFHIb1Z: "Kungagravarna, av @vanitaiuk med @visitcypruscom" },
     },
     "paphos-mosaics": {
       name: "Arkeologiska parken i Pafos och mosaikerna",
@@ -73,7 +73,7 @@ export const placesSv = {
       find: ["Dionysos hus, med 556 m² mosaiker: vinskörd, jakt och myter", "Odeion, en liten teater från 100-talet", "Saranta Kolones, ruinen av borgen De fyrtio kolonnerna", "Agoran och Asklepieion"],
       tip: `Kungagravarna kräver en separat biljett. ${HOURS}; enskilda hus stänger ibland för konserveringsarbete.`,
       photos: "En reel från mosaikerna.",
-      posts: { DaKilLSouFR: "Mosaikerna i Pafos, av @loic.lehygge" },
+      posts: { "Cp-D16NjDuG": "Odeion, den lilla romerska teatern i Nea Pafos, från drönare, av @mr_droner_cy", DaKilLSouFR: "Mosaikerna i Pafos, av @loic.lehygge" },
     },
     "paphos-lighthouse": {
       name: "Fyren i Pafos",
@@ -82,7 +82,7 @@ export const placesSv = {
       find: ["Det vita tornet, som bara kan ses utifrån", "Odeion, en liten romersk teater, alldeles bredvid", "Havet och solnedgången i väster", "En belagd kuststig utanför parken, ner till Faros Beach"],
       tip: "Fyren ingår i parkbiljetten, 4,50 €. Parken stänger kl. 17.00 från mitten av september till mitten av april och kl. 19.30 på sommaren, de flesta dagar innan solen går ner, så för kvällsljuset tar du kuststigen utanför stängslet.",
       photos: "Fyren i solnedgången, filmad för Visit Cyprus, och en besökares reel.",
-      posts: { "C-LGjfSpeeR": "Fyren i solnedgången, av @visitcypruscom", "Dd6HZ7bttZx": "Fyren i Pafos, av @podrugi_cy" },
+      posts: { "CsTyJ3AtEes": "Fyren från 1888 från luften, med ruinerna av Nea Pafos runt omkring, av @mr_droner_cy", "C-LGjfSpeeR": "Fyren i solnedgången, av @visitcypruscom", "Dd6HZ7bttZx": "Fyren i Pafos, av @podrugi_cy" },
     },
     "aphrodites-rock": {
       name: "Afroditeklippan (Petra tou Romiou)",
@@ -91,7 +91,7 @@ export const placesSv = {
       find: ["En stenstrand mittemot klippan", "Den gamla tron att den som simmar runt klippan tre gånger får lycka i kärlek", "Solnedgångar över havet", "En picknickplats och en restaurang på andra sidan vägen"],
       tip: "Öppet när som helst. Afroditehelgedomen i Palaepafos ligger i samma kommun, Kouklia, och ingår i Unescos världsarv Pafos.",
       photos: "Ett foto av klippan från stranden och ett av en solnedgång där.",
-      posts: { DgkqIEmHHZh: "Klippan från stranden, av @about.cyprus", Dg5ohPNmB96: "Solnedgång vid Petra tou Romiou, av @hotspotcyprus" },
+      posts: { "C0PA-iytbz3": "Petra tou Romiou, enligt legenden Afrodites födelseplats, filmad uppifrån, av @mr_droner_cy", DgkqIEmHHZh: "Klippan från stranden, av @about.cyprus", Dg5ohPNmB96: "Solnedgång vid Petra tou Romiou, av @hotspotcyprus" },
     },
     "sea-caves-peyia": {
       name: "Havsgrottorna, Peyia",
@@ -100,7 +100,7 @@ export const placesSv = {
       find: ["Grottor och valv i kalkstenen", "Vraket Edro III, ungefär 1,3 km längs kusten", "Sea Caves Avenue, vägen som löper längs den här kusten"],
       tip: "Öppen kust, när som helst. Håll dig en bit från kanten: vågorna har urholkat berget underifrån, och det finns inga räcken. Sedan mars 2026 är det förbjudet att gå in i havsgrottorna utan tillstånd.",
       photos: "En drönarvideo över kusten.",
-      posts: { C7871qrtuft: "Kusten vid Peyia från en drönare, av @mr_droner_cy" },
+      posts: { "Cncpq2wD4_q": "Havsgrottorna och klippvalven vid Peyia från luften, av @mr_droner_cy", C7871qrtuft: "Kusten vid Peyia från en drönare, av @mr_droner_cy" },
     },
     "edro-iii-shipwreck": {
       name: "Vraket Edro III",
@@ -109,7 +109,7 @@ export const placesSv = {
       find: ["Vraket, några steg från de låga klipporna", "Solnedgång bakom fartyget i årets alla månader", "Havsgrottor och valv lite längre norrut"],
       tip: "Kom 30 till 40 minuter före solnedgången. Fartyget är privatägt och ingen sköter om det: klättra inte ombord, och gå inte på klippkanten, som vågorna har urholkat underifrån.",
       photos: "En solnedgång vid vraket på sommaren.",
-      posts: { "DcYyexcMhmd": "Vågor och solnedgång vid Edro III, av @theislanderstories" },
+      posts: { "DMAa2I3t03Y": "En drönare dyker mot vraket Edro III utanför Peyias kust, av @mr_droner_cy", "DcYyexcMhmd": "Vågor och solnedgång vid Edro III, av @theislanderstories" },
     },
     "oniro-peyia": {
       name: "Oniro by the Sea",
@@ -136,7 +136,7 @@ export const placesSv = {
       find: ["Två sandvikar helt utan bebyggelse", "Sköldpaddornas boplatser från juni till september", "En lång bilresa på grusade skogsvägar"],
       tip: "Från 1 juni till 30 september är parasoller, solstolar och tält förbjudna, och du får inte stanna på stranden från en timme före skymningen till en timme efter gryningen. Att köra ut på sanden är förbjudet året runt, och det finns ingen kollektivtrafik.",
       photos: "Nykläckta sköldpaddor på sanden i augusti och en karettsköldpadda som följdes via satellit efter att den lämnat viken.",
-      posts: { "C-92h5KtPXe": "Nykläckta sköldpaddor på väg över sanden mot havet vid Lara, augusti 2024, av @leonova_irina_lv", DhDzMgahp11: "En satellitspårad oäkta karettsköldpadda som lämnade Larabukten den 24 juni 2026, av @medtracs" },
+      posts: { "CucD4K-Mkvj": "Larastranden, där sköldpaddor kommer i land för att lägga ägg, från luften, av @mr_droner_cy", "C-92h5KtPXe": "Nykläckta sköldpaddor på väg över sanden mot havet vid Lara, augusti 2024, av @leonova_irina_lv", DhDzMgahp11: "En satellitspårad oäkta karettsköldpadda som lämnade Larabukten den 24 juni 2026, av @medtracs" },
     },
     "turtle-museum-ineia": {
       name: "Sköldpaddsmuseet Innia-Lara",
@@ -163,7 +163,7 @@ export const placesSv = {
       find: ["Klart vatten för snorkling och dykning för nybörjare", "Båtturer från Latchi, ungefär 30–45 minuter åt varje håll", "En skyddad kust utan byggnader"],
       tip: "Båtturernas priser sätts av arrangörerna i Latchi. Skogsvägen från Afrodites bad till Fontana Amorosa, landvägen till lagunen, är stängd från 9 november till 31 december 2026; den är dålig även när den är öppen, och många hyresavtal utesluter grusvägar.",
       photos: "Sommarreels av lagunen från luften och från båten, och av Gröna lagunen intill.",
-      posts: { "DZhR3EHthpM": "Blå lagunen från luften, med en båt från Latchi, av @cypruslikealocal", DZuRy6WIF9k: "Blå lagunen, av @loic.lehygge", DaXEu0XqOBS: "Sommarens ljud vid Gröna lagunen på Akamas, av @chooseyourcyprus med @visitcypruscom", C60Txhct7v6: "Båtturen från hamnen i Latchi till Blå lagunen, av @chooseyourcyprus" },
+      posts: { "CpvbNPujdf7": "Det turkosa vattnet i Blå lagunen uppifrån, av @mr_droner_cy", "DZhR3EHthpM": "Blå lagunen från luften, med en båt från Latchi, av @cypruslikealocal", DZuRy6WIF9k: "Blå lagunen, av @loic.lehygge", DaXEu0XqOBS: "Sommarens ljud vid Gröna lagunen på Akamas, av @chooseyourcyprus med @visitcypruscom", C60Txhct7v6: "Båtturen från hamnen i Latchi till Blå lagunen, av @chooseyourcyprus" },
     },
     "omodos": {
       name: "Omodos",
@@ -172,7 +172,7 @@ export const placesSv = {
       find: ["Heliga korsets kloster vid stora torget", "En medeltida vinpress och lokala vinerier", "Zivania, arkatenabröd och lokala spetsar", "En tredagarsmarknad från 14 september"],
       tip: "Det är gratis att promenera runt i byn; de små museerna kan ta betalt. Klostret och vinpressen klarade skogsbränderna i juli 2025 utan skador.",
       photos: "En reel från byn.",
-      posts: { C_KJ4o_oguB: "Omodos, av @myamazingcyprus" },
+      posts: { "Czx7eEpNhk9": "Drönarflygning över taken i Omodos, av @mr_droner_cy", C_KJ4o_oguB: "Omodos, av @myamazingcyprus" },
     },
     "caledonia-waterfall": {
       name: "Caledoniavattenfallet",
@@ -208,7 +208,7 @@ export const placesSv = {
       find: ["Den gamla stadsdelen och en vattenkvarn från 1754", "Agios Nikolaos tis Stegis, 5 km bort: en kyrka från 1000-talet, invändigt målad från 1000-talet till 1600-talet", "En av de tio målade kyrkorna i Troodos på Unescos lista", "Små museer om lokalt liv och om olivpressning"],
       tip: "Agios Nikolaos tis Stegis är gratis att besöka och stängt på måndagar; öppettiderna ändras med säsongen. Om helgdagar säger källorna olika: enligt Visit Cyprus är det stängt på helgdagar, enligt tillkännagivandet av tiderna 2025 bara vid jul, påsk, under stilla veckan och den 15 augusti.",
       photos: "Ett foto av byn vid jul.",
-      posts: { "DhU-H_mgE2m": "Jul i Kakopetria, av @justinna_vi" },
+      posts: { "CZSCoAbo9Bl": "Agios Nikolaos tis Stegis nära Kakopetria, den målade kyrkan med sitt branta sadeltak, från drönare, av @mr_droner_cy", "DhU-H_mgE2m": "Jul i Kakopetria, av @justinna_vi" },
     },
     "kourion": {
       name: "Kourion",
@@ -253,7 +253,7 @@ export const placesSv = {
       find: ["Spets- och silverbutiker längs gränder i sten", "Museet för traditionellt broderi och silversmide i Patsalos hus", "Kyrkan Timios Stavros", "Kapellet Archangelos Michail i Kato Lefkara, med fresker från 1100- och 1400-talen"],
       tip: "Museet är gratis och öppet alla dagar: 9.30–17.00 på sommaren, 8.30–16.00 på vintern. Lefkarafestivalen hålls varje augusti; byn ligger ungefär 10 km från motorvägen Nicosia–Limassol.",
       photos: "En reel från byn i julträngseln, den mest sedda platsvideon vi hittade.",
-      posts: { DS1o7KWjHmk: "Julträngsel i Lefkara, av @cyprus" },
+      posts: { "C0rxkqutC9m": "Lefkara utsmyckad som julby i december, av @mr_droner_cy", DS1o7KWjHmk: "Julträngsel i Lefkara, av @cyprus" },
     },
     "agora-hotel-lefkara": {
       name: "The Agora Hotel",
@@ -361,7 +361,7 @@ export const placesSv = {
       find: ["En smal passage mellan de två klipporna", "Utsikt över Diarizosdalen", "En kort promenad runt klippornas fot", "Klättrare på klippväggarna"],
       tip: "Öppen mark, gratis när som helst. Parkera vid sidan av vägen, som är smal genom glipan.",
       photos: "Ett foto av klippan.",
-      posts: { CYrJ8kHtNav: "Klippan och en kort promenad runt den, av @uniquecyprus_" },
+      posts: { "DV3g8iNDOaP": "Drönarflygning längs Kourtellorotsos, kalkstensklipporna vid Hasampoulia, av @mr_droner_cy", CYrJ8kHtNav: "Klippan och en kort promenad runt den, av @uniquecyprus_" },
     },
     "olive-tree-beach-cap-st-georges": {
       name: "Olive Tree Beach, Cap St Georges",
@@ -379,7 +379,7 @@ export const placesSv = {
       find: ["Pafosborgen, med osmanska fängelseceller i bottenvåningen", "En strandpromenad med kaféer och restauranger", "Ruinerna av ett andra medeltida fort några tiotal meter österut", "Mosaikerna i Pafos några minuters promenad bort"],
       tip: "Det är gratis att promenera i hamnen. Biljett till borgen kostar 2,50 €; den har öppet 8.30–19.30 från mitten av april till mitten av september och 8.30–17.00 resten av året, och är stängd på helgdagar.",
       photos: "En reel från hamnen och gamla stan.",
-      posts: { C_UtrGeNodB: "Hamnen och gamla stan i Pafos, av @chooseyourcyprus" },
+      posts: { "DfppCXIRP0N": "Hamnborgen i Pafos från luften, ur en vinkel som få besökare ser, av @mr_droner_cy", C_UtrGeNodB: "Hamnen och gamla stan i Pafos, av @chooseyourcyprus" },
     },
     "sofia-andreas-house-letymvou": {
       name: "Sofias och Andreas traditionella hus, Letymvou",
@@ -397,7 +397,7 @@ export const placesSv = {
       find: ["Småsten, klippor och klart vatten för snorkling när det är lugnt", "Inga solstolar, barer eller livräddare", "Toxeftrabukten och starten på Avakasleden alldeles i närheten", "Solnedgångar över öppet hav"],
       tip: "Ta med vatten, skugga och badskor. Vågorna kan bli stora här och bryter över klipporna, och det finns ingen livräddare. Själva Avakasravinen har varit stängd sedan december 2025.",
       photos: "En reel som visar stranden som ett ”hemligt” ställe i Peyia.",
-      posts: { C_4tsptMfWa: "Den lugna stranden på Peyiakusten, av @kipr_ekskursii" },
+      posts: { "DNGqWwPt1R-": "Den vilda kusten vid White River Beach från drönare i gyllene ljus, av @mr_droner_cy", C_4tsptMfWa: "Den lugna stranden på Peyiakusten, av @kipr_ekskursii" },
     },
     "agios-georgios-pegeias": {
       name: "Agios Georgios, Peyia",
@@ -406,7 +406,7 @@ export const placesSv = {
       find: ["Kyrkan och ett äldre kapell bredvid", "Tre tidigkristna basilikor med mosaiker", "En 100 meter lång sandstrand i hamnen, där sköldpaddor ofta simmar", "Klippgravar i bergväggen", "Holmen Yeronisos, sedd från land"],
       tip: "Hamnen, stranden och kyrkan är gratis; basilikorna kostar 2,50 €. Antikvitetsdepartementet anger 9.30–17.00 från 16 april till 15 september och 8.30–16.00 resten av året. Buss 616B går från Coral Bay varje dag.",
       photos: "Kyrkan och hamnen i solnedgången från en drönare, och en reel från viken.",
-      posts: { "Dblb04wsqg8": "Kyrkan och hamnen i solnedgången, av @cy_aerial", "C719SR9tWg-": "Den lilla viken med sina fiskebåtar, av @imaura.travels" },
+      posts: { "DLSsc0utItw": "Holmen Yeronisos strax utanför Agios Georgios, från luften, av @mr_droner_cy", "Dblb04wsqg8": "Kyrkan och hamnen i solnedgången, av @cy_aerial", "C719SR9tWg-": "Den lilla viken med sina fiskebåtar, av @imaura.travels" },
     },
     "tala-cat-park": {
       name: "Kattparken i Tala (Agios Neophytos)",
@@ -478,7 +478,7 @@ export const placesSv = {
       find: ["Den rostande piren och dess stöttor, ett omtyckt solnedgångsmotiv", "Utsikt över bukten mot bergen på Akamas", "Polis och Latchi några minuter bort med bil"],
       tip: "En storm 2024 skadade piren svårt, och åtminstone sedan augusti 2025 är den instängslad tills Cyperns hamnmyndighet har reparerat den; vi har inte hittat några uppgifter om reparationer sedan dess. Titta på den från stranden och klättra inte över stängslet.",
       photos: "En solnedgångsreel från piren av @uniquecyprus_.",
-      posts: { "CUurv0KDMH-": "Den rostiga piren i Limni i solnedgången, av @uniquecyprus_" },
+      posts: { "DQefyf8DIjJ": "Den väderbitna, trasiga piren uppifrån, med järnstöden ute i havet, av @mr_droner_cy", "CUurv0KDMH-": "Den rostiga piren i Limni i solnedgången, av @uniquecyprus_" },
     },
     "baths-of-aphrodite": {
       name: "Afrodites bad och stranden nedanför",
@@ -496,7 +496,7 @@ export const placesSv = {
       find: ["Stränderna Krioneri, Omega och Apothikes", "En fiskehamn och färsk fisk på tavernorna", "Kapellet Panagia Galoktisti, med väggmålningar från 1100- och 1300-talen", "En ek på byns torg, planterad 1898"],
       tip: "Kustvägen från Polis via Argaka är vacker men långsam. En gränsövergång nära byn, öppnad 2010, förbinder den med Nicosia genom norra delen av ön.",
       photos: "En reel från byn och dess hamn.",
-      posts: { DHfh2pBtg8q: "Den lugna kusten och hamnen i Kato Pyrgos, av @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Den medeltida borgen på kullen ovanför Kato Pyrgos, en gammal utkiksplats, från drönare, av @mr_droner_cy", DHfh2pBtg8q: "Den lugna kusten och hamnen i Kato Pyrgos, av @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",
@@ -505,7 +505,7 @@ export const placesSv = {
       find: ["Sandstränder med sköldpaddsbon på sommaren", "Solnedgångar över bukten mot Akamas", "Dammen Argaka–Makounta och dess reservoar", "Kustvägen vidare till Kato Pyrgos"],
       tip: "Under äggläggningssäsongen ska du hålla dig borta från markerade bon och hålla stranden fri från ljus och skräp på natten. Polis och Latchi ligger en kort bilresa västerut.",
       photos: "En reel från byn och dess kust.",
-      posts: { "C5-PKFONu_1": "Kustbyn Argaka nära Polis, av @chooseyourcyprus" },
+      posts: { "DWOy-xpDDN5": "Argakadammen och dess reservoar bland gröna kullar, från drönare, av @mr_droner_cy", "C5-PKFONu_1": "Kustbyn Argaka nära Polis, av @chooseyourcyprus" },
     },
     "anassa": {
       name: "Anassa",
@@ -586,7 +586,7 @@ export const placesSv = {
       find: ["Dammväggen och reservoaren bakom den", "Utsiktsplatser vid vägarna runt sjön", "Nya Alassa på kullen ovanför vattnet", "Kolossi och Kourion en kort bilresa söderut"],
       tip: "Gratis att titta på från vägarna och utsiktsplatserna. Hur full den är beror på vinterregnen, så vattenlinjen varierar mycket från år till år.",
       photos: "Ett foto av reservoaren.",
-      posts: { CUW3IhZtpcG: "Kourisreservoaren, av @uniquecyprus_" },
+      posts: { "CVlW4OYDukT": "Kourisdammen och dess stilla vatten från drönare, av @mr_droner_cy", CUW3IhZtpcG: "Kourisreservoaren, av @uniquecyprus_" },
     },
     "amirou-monastery": {
       name: "Klostret Amirou",
@@ -1360,7 +1360,7 @@ export const placesSv = {
       find: ["Den kommunala saluhallen med läder, spetsar och sötsaker", "Hantverksverkstäder i Ibrahim's Khan", "Osmanska bad från 1592", "Väggmålningar i gränderna och kaféer på Kennedy Square"],
       tip: "Gratis. Marknaden har öppet måndag till lördag och stängt på söndagar; kom på morgonen, för en del butiker stänger tidigt. Buss 610 går upp från hamnen, och nedanför marknaden finns en stor parkering.",
       photos: "",
-      posts: {},
+      posts: { "CvNdM2YtyOT": "Drönarflygning över taken och gatorna i Pafos gamla stad, av @mr_droner_cy",},
     },
     "ucy-library": {
       name: "Stelios Ioannou-biblioteket, Cyperns universitet",

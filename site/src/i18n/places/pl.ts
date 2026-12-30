@@ -73,7 +73,7 @@ export const placesPl = {
       find: ["Grobowce zbudowane na wzór domów, z komorami grobowymi wokół dziedzińca z kolumnami doryckimi", "Schody prowadzące w dół do komór", "Otwarty teren nad morzem, niedaleko portu", "Ten sam obiekt UNESCO co mozaiki z Pafos"],
       tip: `${HOURS}; ${CLOSED}. Jednodniowa karta do kilku stanowisk Departamentu Starożytności kosztuje 8,50 €.`,
       photos: "Rolka z grobowców, opublikowana razem z kontem cypryjskiej turystyki.",
-      posts: { CrtNeFHIb1Z: "Groby Królewskie – @vanitaiuk wspólnie z @visitcypruscom" },
+      posts: { "DI7Ef7NNCOM": "Wykute w skale grobowce z drona, ich dziedzińce i kolumny wycięte w ziemi – @mr_droner_cy", CrtNeFHIb1Z: "Groby Królewskie – @vanitaiuk wspólnie z @visitcypruscom" },
     },
     "paphos-mosaics": {
       name: "Park Archeologiczny w Pafos i mozaiki",
@@ -82,7 +82,7 @@ export const placesPl = {
       find: ["Dom Dionizosa z 556 m² mozaik: winobranie, polowanie i mity", "Odeon, niewielki teatr z II wieku", "Saranta Kolones, ruiny zamku Czterdziestu Kolumn", "Agora i Asklepiejon"],
       tip: `Na Groby Królewskie potrzebny jest osobny bilet. ${HOURS}; poszczególne domy bywają zamykane na czas prac konserwatorskich.`,
       photos: "Rolka z mozaik.",
-      posts: { DaKilLSouFR: "Mozaiki z Pafos – @loic.lehygge" },
+      posts: { "Cp-D16NjDuG": "Odeon, mały rzymski teatr Nea Pafos, z drona – @mr_droner_cy", DaKilLSouFR: "Mozaiki z Pafos – @loic.lehygge" },
     },
     "paphos-lighthouse": {
       name: "Latarnia morska w Pafos",
@@ -91,7 +91,7 @@ export const placesPl = {
       find: ["Biała wieża, którą można obejrzeć tylko z zewnątrz", "Odeon, mały rzymski teatr, tuż obok", "Morze i zachód słońca po zachodniej stronie", "Utwardzona nadmorska ścieżka poza parkiem, w dół do Faros Beach"],
       tip: "Latarnia jest w cenie biletu do parku, 4,50 €. Park zamyka się o 17:00 od połowy września do połowy kwietnia i o 19:30 latem, w większość dni przed zachodem słońca, więc na wieczorne światło wybierz nadmorską ścieżkę za ogrodzeniem.",
       photos: "Latarnia o zachodzie słońca, sfilmowana dla Visit Cyprus, i rolka odwiedzającego.",
-      posts: { "C-LGjfSpeeR": "Latarnia o zachodzie słońca – @visitcypruscom", "Dd6HZ7bttZx": "Latarnia morska w Pafos – @podrugi_cy" },
+      posts: { "CsTyJ3AtEes": "Latarnia z 1888 roku z powietrza, a wokół ruiny Nea Pafos – @mr_droner_cy", "C-LGjfSpeeR": "Latarnia o zachodzie słońca – @visitcypruscom", "Dd6HZ7bttZx": "Latarnia morska w Pafos – @podrugi_cy" },
     },
     "aphrodites-rock": {
       name: "Skała Afrodyty (Petra tou Romiou)",
@@ -100,7 +100,7 @@ export const placesPl = {
       find: ["Kamienista plaża naprzeciw skały", "Stare przekonanie, że trzykrotne opłynięcie skały przynosi szczęście w miłości", "Zachody słońca nad morzem", "Miejsce piknikowe i restauracja po drugiej stronie drogi"],
       tip: "Dostępne o każdej porze. Sanktuarium Afrodyty w Palepafos leży w tej samej gminie, Kouklia, i jest częścią obiektu UNESCO w Pafos.",
       photos: "Zdjęcie skały z plaży i zdjęcie zachodu słońca w tym miejscu.",
-      posts: { DgkqIEmHHZh: "Skała widziana z plaży – @about.cyprus", Dg5ohPNmB96: "Zachód słońca przy Petra tou Romiou – @hotspotcyprus" },
+      posts: { "C0PA-iytbz3": "Petra tou Romiou, według legendy miejsce narodzin Afrodyty, z góry – @mr_droner_cy", DgkqIEmHHZh: "Skała widziana z plaży – @about.cyprus", Dg5ohPNmB96: "Zachód słońca przy Petra tou Romiou – @hotspotcyprus" },
     },
     "sea-caves-peyia": {
       name: "Morskie jaskinie, Peyia",
@@ -109,7 +109,7 @@ export const placesPl = {
       find: ["Jaskinie i łuki wyrzeźbione w wapieniu", "Wrak Edro III, około 1,3 km dalej wzdłuż wybrzeża", "Sea Caves Avenue, droga biegnąca wzdłuż tego wybrzeża"],
       tip: "Otwarte wybrzeże, dostępne o każdej porze. Nie podchodź do krawędzi: fale wydrążyły skałę od spodu, a barierek nie ma. Od marca 2026 roku nie wolno wchodzić do morskich jaskiń bez pozwolenia.",
       photos: "Film z drona nad wybrzeżem.",
-      posts: { C7871qrtuft: "Wybrzeże Peyia z drona – @mr_droner_cy" },
+      posts: { "Cncpq2wD4_q": "Morskie jaskinie i skalne łuki Peyii z powietrza – @mr_droner_cy", C7871qrtuft: "Wybrzeże Peyia z drona – @mr_droner_cy" },
     },
     "edro-iii-shipwreck": {
       name: "Wrak Edro III",
@@ -118,7 +118,7 @@ export const placesPl = {
       find: ["Wrak, kilka kroków od niskich klifów", "Zachód słońca za statkiem w każdym miesiącu roku", "Morskie jaskinie i łuki nieco dalej na północ"],
       tip: "Przyjdź 30–40 minut przed zachodem słońca. Statek jest prywatny i nikt się nim nie opiekuje: nie wchodź na pokład i nie chodź po krawędzi skały, którą fale wydrążyły od spodu.",
       photos: "Letni zachód słońca przy wraku.",
-      posts: { "DcYyexcMhmd": "Fale i zachód słońca przy Edro III – @theislanderstories" },
+      posts: { "DMAa2I3t03Y": "Dron nurkuje w stronę wraku Edro III u wybrzeży Peyii – @mr_droner_cy", "DcYyexcMhmd": "Fale i zachód słońca przy Edro III – @theislanderstories" },
     },
     "oniro-peyia": {
       name: "Oniro by the Sea",
@@ -145,7 +145,7 @@ export const placesPl = {
       find: ["Dwie piaszczyste zatoki bez żadnej zabudowy", "Miejsca gniazdowania żółwi od czerwca do września", "Długa jazda nieutwardzonymi drogami leśnymi"],
       tip: "Od 1 czerwca do 30 września zakazane są parasole, leżaki i namioty, a na plaży nie można przebywać od godziny przed zmierzchem do godziny po świcie. Wjazd na piasek jest zakazany przez cały rok i nie ma tu komunikacji publicznej.",
       photos: "Małe żółwie na piasku w sierpniu i żółw karetta śledzony z satelity po opuszczeniu zatoki.",
-      posts: { "C-92h5KtPXe": "Małe żółwie idą po piasku do morza w Larze, sierpień 2024, @leonova_irina_lv", DhDzMgahp11: "Śledzony przez satelitę żółw karetta, który opuścił zatokę Lara 24 czerwca 2026 roku – @medtracs" },
+      posts: { "CucD4K-Mkvj": "Plaża Lara, na którą żółwie wychodzą składać jaja, z powietrza – @mr_droner_cy", "C-92h5KtPXe": "Małe żółwie idą po piasku do morza w Larze, sierpień 2024, @leonova_irina_lv", DhDzMgahp11: "Śledzony przez satelitę żółw karetta, który opuścił zatokę Lara 24 czerwca 2026 roku – @medtracs" },
     },
     "turtle-museum-ineia": {
       name: "Muzeum Żółwi Innia-Lara",
@@ -172,7 +172,7 @@ export const placesPl = {
       find: ["Czysta woda do snorkelingu i nurkowania dla początkujących", "Rejsy łodzią z Latchi, około 30–45 minut w każdą stronę", "Chronione wybrzeże bez zabudowy"],
       tip: "Ceny rejsów ustalają operatorzy w Latchi. Leśna droga od Łaźni Afrodyty do Fontana Amorosa, czyli dojazd lądem do laguny, jest zamknięta od 9 listopada do 31 grudnia 2026 roku; nawet gdy jest otwarta, jest wyboista, a wiele umów wynajmu wyklucza jazdę drogami nieutwardzonymi.",
       photos: "Letnie rolki z laguny z lotu ptaka i z łodzi oraz z sąsiedniej Zielonej Laguny.",
-      posts: { "DZhR3EHthpM": "Błękitna Laguna z lotu ptaka i łódź z Latchi, @cypruslikealocal", DZuRy6WIF9k: "Błękitna Laguna – @loic.lehygge", DaXEu0XqOBS: "Dźwięki lata w Zielonej Lagunie na Akamas – @chooseyourcyprus wspólnie z @visitcypruscom", C60Txhct7v6: "Rejs łodzią z portu w Latchi do Błękitnej Laguny – @chooseyourcyprus" },
+      posts: { "CpvbNPujdf7": "Turkusowa woda Błękitnej Laguny z góry – @mr_droner_cy", "DZhR3EHthpM": "Błękitna Laguna z lotu ptaka i łódź z Latchi, @cypruslikealocal", DZuRy6WIF9k: "Błękitna Laguna – @loic.lehygge", DaXEu0XqOBS: "Dźwięki lata w Zielonej Lagunie na Akamas – @chooseyourcyprus wspólnie z @visitcypruscom", C60Txhct7v6: "Rejs łodzią z portu w Latchi do Błękitnej Laguny – @chooseyourcyprus" },
     },
     "omodos": {
       name: "Omodos",
@@ -181,7 +181,7 @@ export const placesPl = {
       find: ["Klasztor Świętego Krzyża przy głównym placu", "Średniowieczna tłocznia wina i miejscowe winiarnie", "Zivania, chleb arkatena i miejscowe koronki", "Trzydniowy jarmark od 14 września"],
       tip: "Po wiosce można spacerować za darmo; małe muzea mogą pobierać opłaty. Klasztor i tłocznia wina przetrwały pożary z lipca 2025 roku bez szkód.",
       photos: "Rolka z wioski.",
-      posts: { C_KJ4o_oguB: "Omodos – @myamazingcyprus" },
+      posts: { "Czx7eEpNhk9": "Lot dronem nad dachami Omodos – @mr_droner_cy", C_KJ4o_oguB: "Omodos – @myamazingcyprus" },
     },
     "caledonia-waterfall": {
       name: "Wodospad Caledonia",
@@ -217,7 +217,7 @@ export const placesPl = {
       find: ["Stara dzielnica i młyn wodny z 1754 roku", "Agios Nikolaos tis Stegis, 5 km dalej: kościół z XI wieku, malowany wewnątrz od XI do XVII wieku", "Jeden z dziesięciu malowanych kościołów Troodos z listy UNESCO", "Małe muzea życia codziennego i tłoczenia oliwy"],
       tip: "Wstęp do Agios Nikolaos tis Stegis jest bezpłatny; kościół jest zamknięty w poniedziałki, a godziny otwarcia zmieniają się w zależności od pory roku. Co do świąt źródła się różnią: według Visit Cyprus jest zamknięty w święta państwowe, według komunikatu o godzinach z 2025 roku tylko w Boże Narodzenie, w Wielkanoc, w Wielkim Tygodniu i 15 sierpnia.",
       photos: "Zdjęcie wioski w okresie Bożego Narodzenia.",
-      posts: { "DhU-H_mgE2m": "Boże Narodzenie w Kakopetrii – @justinna_vi" },
+      posts: { "CZSCoAbo9Bl": "Agios Nikolaos tis Stegis koło Kakopetrii, malowany kościół pod stromym dwuspadowym dachem, z drona – @mr_droner_cy", "DhU-H_mgE2m": "Boże Narodzenie w Kakopetrii – @justinna_vi" },
     },
     "kourion": {
       name: "Kourion",
@@ -262,7 +262,7 @@ export const placesPl = {
       find: ["Sklepy z koronkami i srebrem wzdłuż kamiennych uliczek", "Muzeum Tradycyjnego Haftu i Srebrnictwa w Domu Patsalosa", "Kościół Timios Stavros", "Kaplica Archangelos Michail w Kato Lefkara, z freskami z XII i XV wieku"],
       tip: "Muzeum jest bezpłatne i czynne codziennie: latem 9:30–17:00, zimą 8:30–16:00. Festiwal Lefkary odbywa się co roku w sierpniu; wioska leży około 10 km od autostrady Nikozja–Limassol.",
       photos: "Rolka z wioski w świątecznym tłumie, najczęściej oglądany film o miejscu, jaki znaleźliśmy.",
-      posts: { DS1o7KWjHmk: "Świąteczne tłumy w Lefkarze – @cyprus" },
+      posts: { "C0rxkqutC9m": "Lefkara przystrojona jako świąteczna wioska w grudniu – @mr_droner_cy", DS1o7KWjHmk: "Świąteczne tłumy w Lefkarze – @cyprus" },
     },
     "agora-hotel-lefkara": {
       name: "The Agora Hotel",
@@ -370,7 +370,7 @@ export const placesPl = {
       find: ["Wąskie przejście między dwiema skałami", "Widoki na dolinę Diarizos", "Krótki spacer wokół podnóża skał", "Wspinacze na skalnych ścianach"],
       tip: "Otwarty teren, dostępny bezpłatnie o każdej porze. Zaparkuj poza drogą, która w przejściu między skałami jest wąska.",
       photos: "Zdjęcie skały.",
-      posts: { CYrJ8kHtNav: "Skała i krótki spacer wokół niej – @uniquecyprus_" },
+      posts: { "DV3g8iNDOaP": "Lot dronem wzdłuż Kourtellorotsos, wapiennych skał Hasampoulia – @mr_droner_cy", CYrJ8kHtNav: "Skała i krótki spacer wokół niej – @uniquecyprus_" },
     },
     "olive-tree-beach-cap-st-georges": {
       name: "Olive Tree Beach, Cap St Georges",
@@ -388,7 +388,7 @@ export const placesPl = {
       find: ["Zamek w Pafos z osmańskimi celami więziennymi na parterze", "Nadmorska promenada z kawiarniami i restauracjami", "Ruiny drugiego średniowiecznego fortu kilkadziesiąt metrów na wschód", "Mozaiki z Pafos kilka minut spacerem"],
       tip: "Po porcie można spacerować za darmo. Bilet do zamku kosztuje 2,50 €; zamek jest otwarty 8:30–19:30 od połowy kwietnia do połowy września i 8:30–17:00 w pozostałej części roku, a w święta państwowe jest zamknięty.",
       photos: "Rolka z portu i starego miasta.",
-      posts: { C_UtrGeNodB: "Port w Pafos i stare miasto – @chooseyourcyprus" },
+      posts: { "DfppCXIRP0N": "Zamek w porcie w Pafos z powietrza, z perspektywy, z której mało kto go widzi – @mr_droner_cy", C_UtrGeNodB: "Port w Pafos i stare miasto – @chooseyourcyprus" },
     },
     "sofia-andreas-house-letymvou": {
       name: "Tradycyjny dom Sofii i Andreasa, Letymvou",
@@ -406,7 +406,7 @@ export const placesPl = {
       find: ["Kamyki, skały i czysta woda do snorkelingu w spokojne dni", "Bez leżaków, barów i ratowników", "Zatoka Toxeftra i początek szlaku Avakas tuż obok", "Zachody słońca nad otwartym morzem"],
       tip: "Weź wodę, coś do ochrony przed słońcem i buty do wody. Fale bywają tu duże i rozbijają się o skały, a ratownika nie ma. Sam wąwóz Avakas jest zamknięty od grudnia 2025 roku.",
       photos: "Rolka pokazująca plażę jako „sekretne” miejsce w Peyii.",
-      posts: { C_4tsptMfWa: "Cicha plaża na wybrzeżu Peyii – @kipr_ekskursii" },
+      posts: { "DNGqWwPt1R-": "Dzikie wybrzeże plaży White River z drona w złotym świetle – @mr_droner_cy", C_4tsptMfWa: "Cicha plaża na wybrzeżu Peyii – @kipr_ekskursii" },
     },
     "agios-georgios-pegeias": {
       name: "Agios Georgios, Peyia",
@@ -415,7 +415,7 @@ export const placesPl = {
       find: ["Kościół i starsza kapliczka obok niego", "Trzy wczesnochrześcijańskie bazyliki z mozaikami", "100-metrowa piaszczysta plaża w porcie, przy której często pływają żółwie", "Grobowce wykute w skale klifu", "Wysepka Yeronisos, widoczna z brzegu"],
       tip: "Port, plaża i kościół są bezpłatne; bazyliki kosztują 2,50 €. Departament Starożytności podaje godziny 9:30–17:00 od 16 kwietnia do 15 września i 8:30–16:00 w pozostałej części roku. Autobus 616B kursuje z Coral Bay codziennie.",
       photos: "Kościół i port o zachodzie słońca z drona oraz rolka z zatoki.",
-      posts: { "Dblb04wsqg8": "Kościół i port o zachodzie słońca – @cy_aerial", "C719SR9tWg-": "Mała zatoka z łodziami rybackimi – @imaura.travels" },
+      posts: { "DLSsc0utItw": "Wysepka Yeronisos tuż przy Agios Georgios, z powietrza – @mr_droner_cy", "Dblb04wsqg8": "Kościół i port o zachodzie słońca – @cy_aerial", "C719SR9tWg-": "Mała zatoka z łodziami rybackimi – @imaura.travels" },
     },
     "tala-cat-park": {
       name: "Park kotów w Tali (Agios Neophytos)",
@@ -487,7 +487,7 @@ export const placesPl = {
       find: ["Rdzewiejące molo i jego podpory, ulubiony motyw o zachodzie słońca", "Widoki przez zatokę na wzgórza Akamas", "Polis i Latchi kilka minut samochodem"],
       tip: "Sztorm w 2024 roku poważnie uszkodził molo i co najmniej od sierpnia 2025 roku jest ono ogrodzone do czasu naprawy przez Cypryjski Urząd Portowy; od tamtej pory nie znaleźliśmy informacji o naprawach. Oglądaj je z brzegu i nie przechodź przez ogrodzenie.",
       photos: "Rolka z molo o zachodzie słońca od @uniquecyprus_.",
-      posts: { "CUurv0KDMH-": "Zardzewiałe molo w Limni o zachodzie słońca – @uniquecyprus_" },
+      posts: { "DQefyf8DIjJ": "Zniszczone, połamane molo z góry, jego żelazne podpory stoją w morzu – @mr_droner_cy", "CUurv0KDMH-": "Zardzewiałe molo w Limni o zachodzie słońca – @uniquecyprus_" },
     },
     "baths-of-aphrodite": {
       name: "Łaźnie Afrodyty i plaża poniżej",
@@ -505,7 +505,7 @@ export const placesPl = {
       find: ["Plaże Krioneri, Omega i Apothikes", "Przystań rybacka i świeże ryby w tawernach", "Kaplica Panagia Galoktisti z malowidłami ściennymi z XII i XIV wieku", "Dąb na placu wioski, zasadzony w 1898 roku"],
       tip: "Nadmorska droga z Polis przez Argakę jest malownicza, ale powolna. Przejście graniczne koło wioski, otwarte w 2010 roku, łączy ją z Nikozją przez północ wyspy.",
       photos: "Rolka z wioski i jej przystani.",
-      posts: { DHfh2pBtg8q: "Spokojne wybrzeże i przystań w Kato Pyrgos – @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Średniowieczny zamek na wzgórzu nad Kato Pyrgos, dawny punkt obserwacyjny, z drona – @mr_droner_cy", DHfh2pBtg8q: "Spokojne wybrzeże i przystań w Kato Pyrgos – @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",
@@ -514,7 +514,7 @@ export const placesPl = {
       find: ["Piaszczyste plaże z gniazdami żółwi latem", "Zachody słońca nad zatoką w stronę Akamas", "Zapora Argaka–Makounta i jej zbiornik", "Nadmorska droga dalej do Kato Pyrgos"],
       tip: "W sezonie lęgowym trzymaj się z dala od oznaczonych gniazd, a nocą nie zostawiaj na plaży świateł ani śmieci. Polis i Latchi są kawałek samochodem na zachód.",
       photos: "Rolka z wioski i jej wybrzeża.",
-      posts: { "C5-PKFONu_1": "Nadmorska wioska Argaka koło Polis – @chooseyourcyprus" },
+      posts: { "DWOy-xpDDN5": "Zapora w Argace i jej zbiornik wśród zielonych wzgórz, z drona – @mr_droner_cy", "C5-PKFONu_1": "Nadmorska wioska Argaka koło Polis – @chooseyourcyprus" },
     },
     "anassa": {
       name: "Anassa",
@@ -595,7 +595,7 @@ export const placesPl = {
       find: ["Mur zapory i zbiornik za nim", "Punkty widokowe przy drogach wokół jeziora", "Nowa Alassa na wzgórzu nad wodą", "Kolossi i Kourion kawałek samochodem na południe"],
       tip: "Można go oglądać za darmo z dróg i punktów widokowych. Stan wody zależy od zimowych deszczów, więc linia brzegowa bardzo zmienia się z roku na rok.",
       photos: "Zdjęcie zbiornika.",
-      posts: { CUW3IhZtpcG: "Zbiornik Kouris – @uniquecyprus_" },
+      posts: { "CVlW4OYDukT": "Zbiornik Kouris i jego spokojna woda z drona – @mr_droner_cy", CUW3IhZtpcG: "Zbiornik Kouris – @uniquecyprus_" },
     },
     "amirou-monastery": {
       name: "Klasztor Amirou",
@@ -1369,7 +1369,7 @@ export const placesPl = {
       find: ["Targ miejski ze skórą, koronkami i słodyczami", "Warsztaty rzemieślnicze w Ibrahim's Khan", "Osmańskie łaźnie z 1592 roku", "Murale w uliczkach i kawiarnie przy placu Kennedy"],
       tip: "Wstęp wolny. Targ działa od poniedziałku do soboty, a w niedziele jest zamknięty; przyjdź rano, bo niektóre stoiska zamykają się wcześnie. Z portu na górę jedzie autobus 610, a poniżej targu jest duży parking.",
       photos: "",
-      posts: {},
+      posts: { "CvNdM2YtyOT": "Lot dronem nad dachami i ulicami starego miasta w Pafos – @mr_droner_cy",},
     },
     "ucy-library": {
       name: "Biblioteka im. Steliosa Ioannou, Uniwersytet Cypryjski",

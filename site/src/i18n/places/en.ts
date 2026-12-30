@@ -83,7 +83,7 @@ export const placesEn = {
       find: ["Tombs laid out like houses, with burial rooms around a courtyard of Doric columns", "Steps down into the chambers", "Open ground by the sea, a short way from the harbour", "The same UNESCO site as the Paphos mosaics"],
       tip: "Open 08:30–19:30 from mid-April to mid-September and 08:30–17:00 the rest of the year; closed on 25 December, 1 January and Orthodox Easter Sunday. A one-day card for several Antiquities sites costs €8.50.",
       photos: "A reel from the tombs, posted together with the Cyprus tourism account.",
-      posts: { CrtNeFHIb1Z: "The Tombs of the Kings, by @vanitaiuk with @visitcypruscom" },
+      posts: { "DI7Ef7NNCOM": "The rock-cut tombs from a drone, their courtyards and columns carved into the ground, by @mr_droner_cy", CrtNeFHIb1Z: "The Tombs of the Kings, by @vanitaiuk with @visitcypruscom" },
     },
     "paphos-mosaics": {
       name: "Paphos Archaeological Park and mosaics",
@@ -92,7 +92,7 @@ export const placesEn = {
       find: ["The House of Dionysos, with 556 m² of mosaics: vintage, hunting and myth", "The Odeon, a small 2nd-century theatre", "Saranta Kolones, the ruined Forty Columns castle", "The Agora and the Asklepieion"],
       tip: "The Tombs of the Kings need a separate ticket. Open 08:30–19:30 from mid-April to mid-September and 08:30–17:00 the rest of the year; single houses sometimes close for conservation work.",
       photos: "A reel from the mosaics.",
-      posts: { DaKilLSouFR: "The Paphos mosaics, by @loic.lehygge" },
+      posts: { "Cp-D16NjDuG": "The Odeon, the small Roman theatre of Nea Paphos, from a drone, by @mr_droner_cy", DaKilLSouFR: "The Paphos mosaics, by @loic.lehygge" },
     },
     "paphos-lighthouse": {
       name: "Paphos Lighthouse",
@@ -101,7 +101,7 @@ export const placesEn = {
       find: ["The white tower, seen from outside only", "The Odeon, a small Roman theatre, right beside it", "The sea and the sunset to the west", "A paved coastal path outside the park, down to Faros Beach"],
       tip: "The lighthouse is covered by the park ticket, €4.50. The park closes at 17:00 from mid-September to mid-April and at 19:30 in summer, on most days before the sun sets, so for the evening light use the coastal path outside the fence.",
       photos: "The lighthouse at sunset, filmed for Visit Cyprus, and a visitor's reel.",
-      posts: { "C-LGjfSpeeR": "The lighthouse at sunset, by @visitcypruscom", "Dd6HZ7bttZx": "The lighthouse of Paphos, by @podrugi_cy" },
+      posts: { "CsTyJ3AtEes": "The lighthouse of 1888 from the air, with the ruins of Nea Paphos around it, by @mr_droner_cy", "C-LGjfSpeeR": "The lighthouse at sunset, by @visitcypruscom", "Dd6HZ7bttZx": "The lighthouse of Paphos, by @podrugi_cy" },
     },
     "aphrodites-rock": {
       name: "Aphrodite's Rock (Petra tou Romiou)",
@@ -110,7 +110,7 @@ export const placesEn = {
       find: ["A pebble beach facing the rock", "The old story that swimming around the rock three times brings luck in love", "Sunsets over the sea", "A picnic site and a restaurant across the road"],
       tip: "Open at any time. The Sanctuary of Aphrodite at Palaepaphos is in the same community, Kouklia, and is part of the Paphos UNESCO site.",
       photos: "A photo of the rock from the beach and one of a sunset there.",
-      posts: { DgkqIEmHHZh: "The rock from the beach, by @about.cyprus", Dg5ohPNmB96: "Sunset at Petra tou Romiou, by @hotspotcyprus" },
+      posts: { "C0PA-iytbz3": "Petra tou Romiou, the birthplace of Aphrodite in legend, filmed from above, by @mr_droner_cy", DgkqIEmHHZh: "The rock from the beach, by @about.cyprus", Dg5ohPNmB96: "Sunset at Petra tou Romiou, by @hotspotcyprus" },
     },
     "sea-caves-peyia": {
       name: "Sea Caves, Peyia",
@@ -119,7 +119,7 @@ export const placesEn = {
       find: ["Caves and arches cut into the limestone", "The Edro III wreck, about 1.3 km along the coast", "Sea Caves Avenue, the road that runs along this shore"],
       tip: "Open coast, at any time. Stay back from the edge: the waves have hollowed out the rock from below, and there are no railings. Going inside the sea caves without a permit has been banned since March 2026.",
       photos: "A drone video of the coast.",
-      posts: { C7871qrtuft: "The Peyia coast from a drone, by @mr_droner_cy" },
+      posts: { "Cncpq2wD4_q": "The sea caves and rock arches of Peyia from the air, by @mr_droner_cy", C7871qrtuft: "The Peyia coast from a drone, by @mr_droner_cy" },
     },
     "edro-iii-shipwreck": {
       name: "Edro III shipwreck",
@@ -128,7 +128,7 @@ export const placesEn = {
       find: ["The wreck, a few steps from the low cliffs", "Sunset behind the ship in every month of the year", "Sea caves and arches a little further north"],
       tip: "Come 30 to 40 minutes before sunset. The ship is private and nobody looks after it: do not climb on board, and do not walk on the edge of the rock, which the waves have hollowed out from below.",
       photos: "A summer sunset by the wreck.",
-      posts: { "DcYyexcMhmd": "Waves and a sunset by the Edro III, by @theislanderstories" },
+      posts: { "DMAa2I3t03Y": "A drone diving towards the wreck of the Edro III off the coast of Peyia, by @mr_droner_cy", "DcYyexcMhmd": "Waves and a sunset by the Edro III, by @theislanderstories" },
     },
     "oniro-peyia": {
       name: "Oniro by the Sea",
@@ -155,7 +155,7 @@ export const placesEn = {
       find: ["Two sandy bays with nothing built on them", "Turtle nesting sites from June to September", "A long drive on unpaved forest roads"],
       tip: "From 1 June to 30 September umbrellas, sunbeds and tents are banned, and you cannot stay on the beach from an hour before dusk to an hour after dawn. Driving onto the sand is banned all year, and there is no public transport.",
       photos: "Hatchlings on the sand in August, and a loggerhead followed by satellite after it left the bay.",
-      posts: { "C-92h5KtPXe": "Hatchlings crossing the sand to the sea at Lara, August 2024, by @leonova_irina_lv", DhDzMgahp11: "A satellite-tracked loggerhead that left Lara Bay on 24 June 2026, by @medtracs" },
+      posts: { "CucD4K-Mkvj": "Lara Beach, where turtles come ashore to nest, from the air, by @mr_droner_cy", "C-92h5KtPXe": "Hatchlings crossing the sand to the sea at Lara, August 2024, by @leonova_irina_lv", DhDzMgahp11: "A satellite-tracked loggerhead that left Lara Bay on 24 June 2026, by @medtracs" },
     },
     "turtle-museum-ineia": {
       name: "Innia-Lara Turtle Museum",
@@ -182,7 +182,7 @@ export const placesEn = {
       find: ["Clear water for snorkelling and beginner diving", "Boat trips from Latchi, about 30–45 minutes each way", "A protected coast with no buildings"],
       tip: "Boat trips are priced by the operators in Latchi. The forest road from the Baths of Aphrodite to Fontana Amorosa, the land route to the lagoon, is closed from 9 November to 31 December 2026; it is rough even when open, and many rental contracts exclude unpaved roads.",
       photos: "Summer reels of the lagoon from the air and from the boat, and of the Green Lagoon next door.",
-      posts: { "DZhR3EHthpM": "The Blue Lagoon from the air, with a boat from Latchi, by @cypruslikealocal", DZuRy6WIF9k: "The Blue Lagoon, by @loic.lehygge", DaXEu0XqOBS: "Sounds of summer at the Green Lagoon in Akamas, by @chooseyourcyprus with @visitcypruscom", C60Txhct7v6: "The boat trip from Latchi harbour to the Blue Lagoon, by @chooseyourcyprus" },
+      posts: { "CpvbNPujdf7": "The turquoise water of the Blue Lagoon from above, by @mr_droner_cy", "DZhR3EHthpM": "The Blue Lagoon from the air, with a boat from Latchi, by @cypruslikealocal", DZuRy6WIF9k: "The Blue Lagoon, by @loic.lehygge", DaXEu0XqOBS: "Sounds of summer at the Green Lagoon in Akamas, by @chooseyourcyprus with @visitcypruscom", C60Txhct7v6: "The boat trip from Latchi harbour to the Blue Lagoon, by @chooseyourcyprus" },
     },
     "omodos": {
       name: "Omodos",
@@ -191,7 +191,7 @@ export const placesEn = {
       find: ["The Holy Cross monastery on the main square", "A medieval wine press and local wineries", "Zivania, arkatena bread and local lace", "A three-day fair from 14 September"],
       tip: "The village is free to walk around; the small museums may charge. The monastery and the wine press came through the July 2025 wildfires undamaged.",
       photos: "A reel from the village.",
-      posts: { C_KJ4o_oguB: "Omodos, by @myamazingcyprus" },
+      posts: { "Czx7eEpNhk9": "A drone flight over the roofs of Omodos, by @mr_droner_cy", C_KJ4o_oguB: "Omodos, by @myamazingcyprus" },
     },
     "caledonia-waterfall": {
       name: "Caledonia Waterfall",
@@ -227,7 +227,7 @@ export const placesEn = {
       find: ["The old quarter and a watermill from 1754", "Agios Nikolaos tis Stegis, 5 km away: an 11th-century church painted inside from the 11th to the 17th century", "One of the ten Painted Churches of Troodos on the UNESCO list", "Small museums of local life and of olive pressing"],
       tip: "Agios Nikolaos tis Stegis is free to enter and closed on Mondays; its hours change with the season. On holidays sources differ: Visit Cyprus says it closes on public holidays, the 2025 hours announcement only at Christmas, Easter, in Holy Week and on 15 August.",
       photos: "A photo of the village at Christmas.",
-      posts: { "DhU-H_mgE2m": "Christmas in Kakopetria, by @justinna_vi" },
+      posts: { "CZSCoAbo9Bl": "Agios Nikolaos tis Stegis near Kakopetria, the painted church under its steep pitched roof, from a drone, by @mr_droner_cy", "DhU-H_mgE2m": "Christmas in Kakopetria, by @justinna_vi" },
     },
     "kourion": {
       name: "Kourion",
@@ -272,7 +272,7 @@ export const placesEn = {
       find: ["Lace and silver shops along stone lanes", "The Museum of Traditional Embroidery and Silversmith-work in the House of Patsalos", "Timios Stavros church", "Archangelos Michail chapel in Kato Lefkara, with 12th- and 15th-century frescoes"],
       tip: "The museum is free and open daily: 09:30–17:00 in summer, 08:30–16:00 in winter. The Lefkara Festival is held every August; the village is about 10 km off the Nicosia–Limassol motorway.",
       photos: "A reel from the village in the Christmas crowds, the most-watched place video we found.",
-      posts: { DS1o7KWjHmk: "Christmas crowds in Lefkara, by @cyprus" },
+      posts: { "C0rxkqutC9m": "Lefkara dressed as a Christmas village in December, by @mr_droner_cy", DS1o7KWjHmk: "Christmas crowds in Lefkara, by @cyprus" },
     },
     "agora-hotel-lefkara": {
       name: "The Agora Hotel",
@@ -380,7 +380,7 @@ export const placesEn = {
       find: ["A narrow passage between the two rocks", "Views over the Diarizos valley", "A short walk around the base", "Climbers on the rock faces"],
       tip: "Open ground, free at any time. Park off the road, which is narrow through the gap.",
       photos: "A photo of the rock.",
-      posts: { CYrJ8kHtNav: "The rock and a short walk around it, by @uniquecyprus_" },
+      posts: { "DV3g8iNDOaP": "A drone flight along Kourtellorotsos, the limestone rocks of Hasampoulia, by @mr_droner_cy", CYrJ8kHtNav: "The rock and a short walk around it, by @uniquecyprus_" },
     },
     "olive-tree-beach-cap-st-georges": {
       name: "Olive Tree Beach, Cap St Georges",
@@ -398,7 +398,7 @@ export const placesEn = {
       find: ["Paphos Castle, with Ottoman prison cells on the ground floor", "A seafront promenade with cafés and restaurants", "The ruins of a second medieval fort a few dozen metres east", "The Paphos mosaics a few minutes' walk away"],
       tip: "The harbour is free to walk. The castle ticket is €2.50; it is open 08:30–19:30 from mid-April to mid-September and 08:30–17:00 the rest of the year, and closed on public holidays.",
       photos: "A reel of the harbour and the old town.",
-      posts: { C_UtrGeNodB: "Paphos harbour and the old town, by @chooseyourcyprus" },
+      posts: { "DfppCXIRP0N": "The harbour castle of Paphos from the air, from an angle few visitors see, by @mr_droner_cy", C_UtrGeNodB: "Paphos harbour and the old town, by @chooseyourcyprus" },
     },
     "sofia-andreas-house-letymvou": {
       name: "Sofia and Andreas's traditional house, Letymvou",
@@ -416,7 +416,7 @@ export const placesEn = {
       find: ["Pebbles, rocks and clear water for snorkelling on calm days", "No sunbeds, bars or lifeguards", "Toxeftra Bay and the Avakas trail start close by", "Sunsets over the open sea"],
       tip: "Bring water, shade and water shoes. Waves can be big here and break over rocks, and there is no lifeguard. The Avakas Gorge itself has been closed since December 2025.",
       photos: "A reel showing the beach as a 'secret' spot in Peyia.",
-      posts: { C_4tsptMfWa: "The quiet beach on the Peyia coast, by @kipr_ekskursii" },
+      posts: { "DNGqWwPt1R-": "The wild shore of White River Beach from a drone in golden light, by @mr_droner_cy", C_4tsptMfWa: "The quiet beach on the Peyia coast, by @kipr_ekskursii" },
     },
     "agios-georgios-pegeias": {
       name: "Agios Georgios, Peyia",
@@ -425,7 +425,7 @@ export const placesEn = {
       find: ["The church and an older chapel beside it", "Three early Christian basilicas with mosaics", "A 100-metre sandy beach in the harbour, where turtles often swim", "Rock tombs in the cliff", "The islet of Yeronisos, seen from the shore"],
       tip: "Harbour, beach and church are free; the basilicas cost €2.50. The Department of Antiquities gives 09:30–17:00 from 16 April to 15 September and 08:30–16:00 the rest of the year. Bus 616B runs from Coral Bay every day.",
       photos: "The church and the harbour at sunset from a drone, and a reel of the bay.",
-      posts: { "Dblb04wsqg8": "The church and the harbour at sunset, by @cy_aerial", "C719SR9tWg-": "The small bay with its fishing boats, by @imaura.travels" },
+      posts: { "DLSsc0utItw": "The islet of Yeronisos just off Agios Georgios, from the air, by @mr_droner_cy", "Dblb04wsqg8": "The church and the harbour at sunset, by @cy_aerial", "C719SR9tWg-": "The small bay with its fishing boats, by @imaura.travels" },
     },
     "tala-cat-park": {
       name: "Tala cat park (Agios Neophytos)",
@@ -497,7 +497,7 @@ export const placesEn = {
       find: ["The rusting pier and its supports, a favourite sunset subject", "Views across the bay to the Akamas hills", "Polis and Latchi a few minutes' drive away"],
       tip: "A storm in 2024 badly damaged the pier, and it has been fenced off at least since August 2025, until the Cyprus Ports Authority repairs it; we found no report of repairs since. Look at it from the shore and do not climb over the fence.",
       photos: "A sunset reel of the pier by @uniquecyprus_.",
-      posts: { "CUurv0KDMH-": "The rusty Limni pier at sunset, by @uniquecyprus_" },
+      posts: { "DQefyf8DIjJ": "The weathered, broken pier from above, its iron supports standing in the sea, by @mr_droner_cy", "CUurv0KDMH-": "The rusty Limni pier at sunset, by @uniquecyprus_" },
     },
     "baths-of-aphrodite": {
       name: "Baths of Aphrodite and the beach below",
@@ -515,7 +515,7 @@ export const placesEn = {
       find: ["Krioneri, Omega and Apothikes beaches", "A fishing shelter and fresh fish in the tavernas", "The chapel of Panagia Galoktisti, with 12th- and 14th-century wall paintings", "An oak tree in the village square, planted in 1898"],
       tip: "The coast road from Polis through Argaka is scenic but slow. A crossing point near the village, opened in 2010, connects it with Nicosia through the north.",
       photos: "A reel of the village and its harbour.",
-      posts: { DHfh2pBtg8q: "The quiet coast and harbour of Kato Pyrgos, by @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "The medieval castle on the hill above Kato Pyrgos, an old lookout post, seen from a drone, by @mr_droner_cy", DHfh2pBtg8q: "The quiet coast and harbour of Kato Pyrgos, by @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",
@@ -524,7 +524,7 @@ export const placesEn = {
       find: ["Sandy beaches with turtle nests in summer", "Sunsets across the bay towards Akamas", "The Argaka–Makounta dam and its reservoir", "The coast road on to Kato Pyrgos"],
       tip: "In the nesting season keep away from marked nests, and keep the beach free of lights and litter at night. Polis and Latchi are a short drive west.",
       photos: "A reel of the village and its coast.",
-      posts: { "C5-PKFONu_1": "The coastal village of Argaka near Polis, by @chooseyourcyprus" },
+      posts: { "DWOy-xpDDN5": "The Argaka dam and its reservoir among green hills, from a drone, by @mr_droner_cy", "C5-PKFONu_1": "The coastal village of Argaka near Polis, by @chooseyourcyprus" },
     },
     "anassa": {
       name: "Anassa",
@@ -605,7 +605,7 @@ export const placesEn = {
       find: ["The dam wall and the reservoir behind it", "Viewpoints on the roads around the lake", "New Alassa on the hill above the water", "Kolossi and Kourion a short drive south"],
       tip: "Free to look at from the roads and viewpoints. How full it is depends on the winter rain, so the water line changes a lot from year to year.",
       photos: "A photo of the reservoir.",
-      posts: { CUW3IhZtpcG: "The Kouris reservoir, by @uniquecyprus_" },
+      posts: { "CVlW4OYDukT": "The Kouris reservoir and its still water from a drone, by @mr_droner_cy", CUW3IhZtpcG: "The Kouris reservoir, by @uniquecyprus_" },
     },
     "amirou-monastery": {
       name: "Amirou Monastery",
@@ -1379,7 +1379,7 @@ export const placesEn = {
       find: ["The municipal market with leather, lace and sweets", "Craft workshops in Ibrahim's Khan", "Ottoman baths from 1592", "Murals in the lanes and cafés on Kennedy Square"],
       tip: "Free. The market works from Monday to Saturday and is closed on Sunday; come in the morning, because some shops close early. Bus 610 goes up from the harbour, and there is a large car park below the market.",
       photos: "",
-      posts: {},
+      posts: { "CvNdM2YtyOT": "A drone flight over the roofs and streets of the old town of Paphos, by @mr_droner_cy",},
     },
     "ucy-library": {
       name: "Stelios Ioannou Library, University of Cyprus",

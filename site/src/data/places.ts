@@ -38,7 +38,7 @@ const ig = (id: string, by: string, date: string, reel: boolean, embed = true): 
 export const SPOTS: Spot[] = [
   {
     id: "tombs-of-the-kings", region: "paphos", types: ["history"], lat: 34.77498, lng: 32.40731, fee: 2.5,
-    posts: [ig("CrtNeFHIb1Z", "vanitaiuk", "2023-05-01", true)],
+    posts: [ig("DI7Ef7NNCOM", "mr_droner_cy", "2025-04-26", true), ig("CrtNeFHIb1Z", "vanitaiuk", "2023-05-01", true)],
     sources: [
       { name: "Wikipedia — Tombs of the Kings (Paphos)", url: "https://en.wikipedia.org/wiki/Tombs_of_the_Kings_(Paphos)" },
       { name: "Visit Cyprus — Tombs of the Kings", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/" },
@@ -46,7 +46,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "paphos-mosaics", region: "paphos", types: ["history"], lat: 34.75599, lng: 32.40842, fee: 4.5,
-    posts: [ig("DaKilLSouFR", "loic.lehygge", "2026-06-29", true)],
+    posts: [ig("Cp-D16NjDuG", "mr_droner_cy", "2023-03-19", true), ig("DaKilLSouFR", "loic.lehygge", "2026-06-29", true)],
     sources: [
       { name: "Wikipedia — Nea Paphos (ancient city)", url: "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)" },
       { name: "Visit Cyprus — Archaeological Park of Kato Pafos", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/" },
@@ -55,7 +55,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "paphos-lighthouse", region: "paphos", types: ["history"], lat: 34.7605, lng: 32.40628, fee: 4.5, gmaps: "3905168537001583969",
-    posts: [ig("C-LGjfSpeeR", "visitcypruscom", "2024-08-02", true), ig("Dd6HZ7bttZx", "podrugi_cy", "2026-09-30", true)],
+    posts: [ig("CsTyJ3AtEes", "mr_droner_cy", "2023-05-16", true), ig("C-LGjfSpeeR", "visitcypruscom", "2024-08-02", true), ig("Dd6HZ7bttZx", "podrugi_cy", "2026-09-30", true)],
     sources: [
       { name: "Visit Cyprus: Archaeological Park of Kato Pafos", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/" },
       { name: "Cyprus Mail: Restoration of historic Paphos lighthouse continues", url: "https://cyprus-mail.com/2026/09/15/restoration-of-historic-paphos-lighthouse-continues" },
@@ -66,7 +66,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "aphrodites-rock", region: "paphos", types: ["beach", "history"], lat: 34.66409, lng: 32.62707, fee: "free", link: { kind: "beach", path: "paphos/petra-tou-romiou" },
-    posts: [ig("DgkqIEmHHZh", "about.cyprus", "2026-12-05", false), ig("Dg5ohPNmB96", "hotspotcyprus", "2026-12-13", false, false)],
+    posts: [ig("C0PA-iytbz3", "mr_droner_cy", "2023-11-29", true), ig("DgkqIEmHHZh", "about.cyprus", "2026-12-05", false), ig("Dg5ohPNmB96", "hotspotcyprus", "2026-12-13", false, false)],
     sources: [
       { name: "Wikipedia — Petra tou Romiou", url: "https://en.wikipedia.org/wiki/Petra_tou_Romiou" },
       { name: "Visit Cyprus — Birthplace of Aphrodite — Petra tou Romiou", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/" },
@@ -74,7 +74,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "sea-caves-peyia", region: "paphos", types: ["nature"], lat: 34.88331, lng: 32.33251, fee: "free",
-    posts: [ig("C7871qrtuft", "mr_droner_cy", "2024-06-08", true, false)],
+    posts: [ig("Cncpq2wD4_q", "mr_droner_cy", "2023-01-15", true), ig("C7871qrtuft", "mr_droner_cy", "2024-06-08", true, false)],
     sources: [
       { name: "Wikipedia — Edro III", url: "https://en.wikipedia.org/wiki/Edro_III" },
       { name: "Wikipedia — Pegeia", url: "https://en.wikipedia.org/wiki/Pegeia" },
@@ -82,7 +82,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "edro-iii-shipwreck", region: "paphos", types: ["nature"], lat: 34.87306, lng: 32.33932, fee: "free", gmaps: "13309592639108137967", insta: true,
-    posts: [ig("DcYyexcMhmd", "theislanderstories", "2026-08-23", true)],
+    posts: [ig("DMAa2I3t03Y", "mr_droner_cy", "2025-07-12", true), ig("DcYyexcMhmd", "theislanderstories", "2026-08-23", true)],
     sources: [
       { name: "Wikipedia: Edro III", url: "https://en.wikipedia.org/wiki/EDRO_III" },
       { name: "Cyprus Mail: Paphos tops list of world's best sunrise and sunset destinations", url: "https://cyprus-mail.com/2026/07/23/paphos-tops-list-of-worlds-best-sunrise-and-sunset-destinations" },
@@ -110,7 +110,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "lara-bay", region: "latchi", types: ["beach", "nature"], lat: 34.95822, lng: 32.31086, fee: "free", link: { kind: "beach", path: "paphos/lara-beach" },
-    posts: [ig("C-92h5KtPXe", "leonova_irina_lv", "2024-08-22", true), ig("DhDzMgahp11", "medtracs", "2026-12-17", false)],
+    posts: [ig("CucD4K-Mkvj", "mr_droner_cy", "2023-07-08", true), ig("C-92h5KtPXe", "leonova_irina_lv", "2024-08-22", true), ig("DhDzMgahp11", "medtracs", "2026-12-17", false)],
     sources: [
       { name: "Wikipedia — Akamas", url: "https://en.wikipedia.org/wiki/Akamas" },
       { name: "Visit Cyprus — The Pafos Region", url: "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/" },
@@ -141,7 +141,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free", link: { kind: "beach", path: "latchi/blue-lagoon-akamas" },
-    posts: [ig("DZhR3EHthpM", "cypruslikealocal", "2026-06-13", true), ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
+    posts: [ig("CpvbNPujdf7", "mr_droner_cy", "2023-03-13", true), ig("DZhR3EHthpM", "cypruslikealocal", "2026-06-13", true), ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
     sources: [
       { name: "Visit Cyprus — Blue Lagoon (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/blue-lagoon/" },
       { name: "Wikipedia — Latchi", url: "https://en.wikipedia.org/wiki/Latchi" },
@@ -152,7 +152,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "omodos", region: "troodos", types: ["village", "church"], lat: 34.84768, lng: 32.80868, fee: "free",
-    posts: [ig("C_KJ4o_oguB", "myamazingcyprus", "2024-08-27", true)],
+    posts: [ig("Czx7eEpNhk9", "mr_droner_cy", "2023-11-18", true), ig("C_KJ4o_oguB", "myamazingcyprus", "2024-08-27", true)],
     sources: [
       { name: "Visit Cyprus — Omodos village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/omodos-village-2/" },
       { name: "Wikipedia — Omodos", url: "https://en.wikipedia.org/wiki/Omodos" },
@@ -188,7 +188,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kakopetria", region: "troodos", types: ["village", "church"], lat: 34.98863, lng: 32.90191, fee: "free",
-    posts: [ig("DhU-H_mgE2m", "justinna_vi", "2026-12-24", false)],
+    posts: [ig("CZSCoAbo9Bl", "mr_droner_cy", "2022-01-28", true), ig("DhU-H_mgE2m", "justinna_vi", "2026-12-24", false)],
     sources: [
       { name: "Wikipedia — Kakopetria", url: "https://en.wikipedia.org/wiki/Kakopetria" },
       { name: "Wikipedia — Painted Churches in the Troodos Region", url: "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region" },
@@ -235,7 +235,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "lefkara", region: "larnaca", types: ["village"], lat: 34.86655, lng: 33.30685, fee: "free",
-    posts: [ig("DS1o7KWjHmk", "cyprus", "2025-12-29", true)],
+    posts: [ig("C0rxkqutC9m", "mr_droner_cy", "2023-12-10", true), ig("DS1o7KWjHmk", "cyprus", "2025-12-29", true)],
     sources: [
       { name: "Wikipedia — Pano Lefkara", url: "https://en.wikipedia.org/wiki/Pano_Lefkara" },
       { name: "Visit Cyprus — Lefkara village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/lefkara-village-2/" },
@@ -349,7 +349,7 @@ export const SPOTS: Spot[] = [
   // Round 2 (25 December 2026): more reels, any place a visitor can go (food, hotels, nightlife), and @uniquecyprus_ picks.
   {
     id: "hasampoulia-rocks", region: "paphos", types: ["nature"], lat: 34.79583, lng: 32.70244, fee: "free", uc: true,
-    posts: [ig("CYrJ8kHtNav", "uniquecyprus_", "2022-01-13", false)],
+    posts: [ig("DV3g8iNDOaP", "mr_droner_cy", "2026-03-14", true), ig("CYrJ8kHtNav", "uniquecyprus_", "2022-01-13", false)],
     sources: [
       { name: "Cyprus Alive — Rock of Hasampoulia", url: "https://www.cyprusalive.com/location/rock-of-xasampoulia" },
       { name: "cyprusisland.net — Hasampoulia Rocks", url: "https://cyprusisland.net/attractions/hasampoulia-rocks" },
@@ -367,7 +367,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "paphos-harbour", region: "paphos", types: ["town", "history"], lat: 34.75366, lng: 32.40695, fee: "free",
-    posts: [ig("C_UtrGeNodB", "chooseyourcyprus", "2024-08-30", true)],
+    posts: [ig("DfppCXIRP0N", "mr_droner_cy", "2026-11-12", true), ig("C_UtrGeNodB", "chooseyourcyprus", "2024-08-30", true)],
     sources: [
       { name: "Visit Cyprus — Pafos (Paphos) Castle", url: "https://www.visitcyprus.com/?p=469295" },
       { name: "Wikipedia — Paphos Castle", url: "https://en.wikipedia.org/wiki/Paphos_Castle" },
@@ -385,7 +385,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "white-river-beach", region: "paphos", types: ["beach"], lat: 34.91201, lng: 32.32602, fee: "free",
-    posts: [ig("C_4tsptMfWa", "kipr_ekskursii", "2024-09-13", true)],
+    posts: [ig("DNGqWwPt1R-", "mr_droner_cy", "2025-08-08", true), ig("C_4tsptMfWa", "kipr_ekskursii", "2024-09-13", true)],
     sources: [
       { name: "Paphos Life — White River Beach", url: "https://www.paphoslife.com/blog/white-river-beach" },
       { name: "Plizio — White River Beach", url: "https://www.plizio.com/en/cyprus/beaches/white-river-beach/" },
@@ -394,7 +394,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "agios-georgios-pegeias", region: "paphos", types: ["church", "history", "beach"], lat: 34.90266, lng: 32.31977, fee: 2.5, gmaps: "13296749905213358738",
-    posts: [ig("Dblb04wsqg8", "cy_aerial", "2026-08-03", true), ig("C719SR9tWg-", "imaura.travels", "2024-06-05", true)],
+    posts: [ig("DLSsc0utItw", "mr_droner_cy", "2025-06-24", true), ig("Dblb04wsqg8", "cy_aerial", "2026-08-03", true), ig("C719SR9tWg-", "imaura.travels", "2024-06-05", true)],
     sources: [
       { name: "Department of Antiquities: Agios Georgios, Pegeia", url: "https://www.culture.gov.cy/dmculture/da/da.nsf/All/969DA3E3446EF4C3C225719B003BF3AB?OpenDocument" },
       { name: "Visit Cyprus: Agios Georgios Pegeia archaeological site", url: "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/agios-georgios-pegeia-archaeological-site-2/" },
@@ -475,7 +475,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "limni-pier", region: "latchi", types: ["history"], lat: 35.05752, lng: 32.45439, fee: "free", uc: true,
-    posts: [ig("CUurv0KDMH-", "uniquecyprus_", "2021-10-07", true)],
+    posts: [ig("DQefyf8DIjJ", "mr_droner_cy", "2025-10-31", true), ig("CUurv0KDMH-", "uniquecyprus_", "2021-10-07", true)],
     sources: [
       { name: "Cyprus Mail — Neglected pier at Limni still awaiting repair (August 2025)", url: "https://www.cyprus-mail.com/2025/08/02/neglected-pier-at-limni-still-awaiting-repair-says-mayor" },
       { name: "Wikipedia — Marion, Cyprus", url: "https://en.wikipedia.org/wiki/Marion,_Cyprus" },
@@ -494,7 +494,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kato-pyrgos", region: "latchi", types: ["village", "beach"], lat: 35.18111, lng: 32.68556, fee: "free",
-    posts: [ig("DHfh2pBtg8q", "chooseyourcyprus", "2025-03-22", true)],
+    posts: [ig("DhGiTp4x8zr", "mr_droner_cy", "2026-12-18", true), ig("DHfh2pBtg8q", "chooseyourcyprus", "2025-03-22", true)],
     sources: [
       { name: "Visit Cyprus — Kato Pyrgos village", url: "https://www.visitcyprus.com/?p=472744" },
       { name: "Visit Nicosia — Nicosia's beach in Kato Pyrgos", url: "https://visitnicosia.com.cy/nicosia-beach-in-kato-pyrgos/" },
@@ -503,7 +503,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "argaka", region: "latchi", types: ["village", "beach"], lat: 35.06556, lng: 32.49111, fee: "free",
-    posts: [ig("C5-PKFONu_1", "chooseyourcyprus", "2024-04-19", true)],
+    posts: [ig("DWOy-xpDDN5", "mr_droner_cy", "2026-03-23", true), ig("C5-PKFONu_1", "chooseyourcyprus", "2024-04-19", true)],
     sources: [
       { name: "Wikipedia — Argaka", url: "https://en.wikipedia.org/wiki/Argaka" },
       { name: "Cyprus Island — Argaka dam", url: "https://cyprusisland.net/cyprus-dams/argaka-dam" },
@@ -590,7 +590,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kouris-dam", region: "limassol", types: ["nature"], lat: 34.72706, lng: 32.91841, fee: "free", uc: true,
-    posts: [ig("CUW3IhZtpcG", "uniquecyprus_", "2021-09-28", false)],
+    posts: [ig("CVlW4OYDukT", "mr_droner_cy", "2021-10-28", true), ig("CUW3IhZtpcG", "uniquecyprus_", "2021-09-28", false)],
     sources: [
       { name: "Wikipedia — Kouris Dam", url: "https://en.wikipedia.org/wiki/Kouris_Dam" },
       { name: "Cyprus Mail — Reservoir levels over double from same time last year (2026-08-24)", url: "https://cyprus-mail.com/2026/08/24/reservoir-levels-over-double-from-same-time-last-year" },
@@ -1381,7 +1381,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "paphos-old-town", region: "paphos", types: ["town", "history"], lat: 34.77839, lng: 32.41907, fee: "free", gmaps: "3511450763068746979",
-    posts: [],
+    posts: [ig("CvNdM2YtyOT", "mr_droner_cy", "2023-07-27", true), ],
     sources: [
       { name: "Choose Your Cyprus — Paphos old town", url: "https://chooseyourcyprus.com/paphos-old-town/" },
       { name: "Cyprus Island — old town of Paphos", url: "https://cyprusisland.net/attractions/old-town-paphos" },

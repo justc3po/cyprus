@@ -64,7 +64,7 @@ export const placesHu = {
       find: ["Házakhoz hasonló sírok, dór oszlopos udvar köré rendezett sírkamrákkal", "Lépcsők vezetnek le a kamrákba", "Nyílt terep a tenger mellett, nem messze a kikötőtől", "Ugyanaz az UNESCO-helyszín, mint Paphos mozaikjai"],
       tip: "Április közepétől szeptember közepéig 8:30–19:30, az év többi részében 8:30–17:00 között tart nyitva; december 25-én, január 1-jén és ortodox húsvétvasárnap zárva. A Régészeti Hivatal több helyszínére érvényes egynapos kártya 8,50 €.",
       photos: "Egy reel a sírokról, a ciprusi turisztikai fiókkal közösen közzétéve.",
-      posts: { CrtNeFHIb1Z: "A Királysírok, @vanitaiuk és @visitcypruscom közös bejegyzése" },
+      posts: { "DI7Ef7NNCOM": "A sziklába vájt sírok drónról, a földbe vájt udvaraikkal és oszlopaikkal, @mr_droner_cy bejegyzése", CrtNeFHIb1Z: "A Királysírok, @vanitaiuk és @visitcypruscom közös bejegyzése" },
     },
     "paphos-mosaics": {
       name: "Paphos régészeti parkja és mozaikjai",
@@ -73,7 +73,7 @@ export const placesHu = {
       find: ["Dionüszosz háza 556 m² mozaikkal: szüret, vadászat és mítoszok", "Az Odeion, egy kis 2. századi színház", "Saranta Kolones, a Negyven Oszlop romos vára", "Az agora és az Aszklépieion"],
       tip: "A Királysírokhoz külön jegy kell. Április közepétől szeptember közepéig 8:30–19:30, az év többi részében 8:30–17:00 között tart nyitva; egyes házak időnként állagmegóvási munkák miatt zárva vannak.",
       photos: "Egy reel a mozaikokról.",
-      posts: { DaKilLSouFR: "Paphos mozaikjai, @loic.lehygge bejegyzése" },
+      posts: { "Cp-D16NjDuG": "Az Odeon, Nea Paphos kis római színháza, drónról, @mr_droner_cy bejegyzése", DaKilLSouFR: "Paphos mozaikjai, @loic.lehygge bejegyzése" },
     },
     "paphos-lighthouse": {
       name: "Paphos világítótornya",
@@ -82,7 +82,7 @@ export const placesHu = {
       find: ["A fehér torony, amely csak kívülről nézhető meg", "Közvetlenül mellette az Odeon, egy kis római színház", "A tenger és a naplemente nyugat felé", "Burkolt parti sétány a parkon kívül, egészen a Faros strandig"],
       tip: "A világítótoronyhoz a park jegye kell, 4,50 €. A park szeptember közepétől április közepéig 17:00-kor, nyáron 19:30-kor zár, a legtöbb napon még naplemente előtt, ezért az esti fényhez válassza a kerítésen kívüli parti sétányt.",
       photos: "A világítótorony naplementében, a Visit Cyprus számára készült felvételen, és egy látogató reelje.",
-      posts: { "C-LGjfSpeeR": "A világítótorony naplementében, @visitcypruscom bejegyzése", "Dd6HZ7bttZx": "Paphos világítótornya, @podrugi_cy bejegyzése" },
+      posts: { "CsTyJ3AtEes": "Az 1888-as világítótorony a levegőből, körülötte Nea Paphos romjaival, @mr_droner_cy bejegyzése", "C-LGjfSpeeR": "A világítótorony naplementében, @visitcypruscom bejegyzése", "Dd6HZ7bttZx": "Paphos világítótornya, @podrugi_cy bejegyzése" },
     },
     "aphrodites-rock": {
       name: "Aphrodité sziklája (Petra tou Romiou)",
@@ -91,7 +91,7 @@ export const placesHu = {
       find: ["Kavicsos strand a sziklával szemben", "A régi hiedelem, hogy aki háromszor körbeússza a sziklát, szerencsés lesz a szerelemben", "Naplementék a tenger fölött", "Piknikezőhely és egy étterem az út túloldalán"],
       tip: "Bármikor látogatható. Aphrodité szentélye (Palaepaphos) ugyanebben a községben, Kouklia területén található, és a Paphos UNESCO-helyszín része.",
       photos: "Egy fotó a szikláról a strandról nézve, és egy naplemente ugyanott.",
-      posts: { DgkqIEmHHZh: "A szikla a strandról, @about.cyprus bejegyzése", Dg5ohPNmB96: "Naplemente a Petra tou Romiou sziklánál, @hotspotcyprus bejegyzése" },
+      posts: { "C0PA-iytbz3": "Petra tou Romiou, a legenda szerint Aphrodité születési helye, felülről, @mr_droner_cy bejegyzése", DgkqIEmHHZh: "A szikla a strandról, @about.cyprus bejegyzése", Dg5ohPNmB96: "Naplemente a Petra tou Romiou sziklánál, @hotspotcyprus bejegyzése" },
     },
     "sea-caves-peyia": {
       name: "Tengeri barlangok (Sea Caves), Peyia",
@@ -100,7 +100,7 @@ export const placesHu = {
       find: ["Mészkőbe vájt barlangok és ívek", "Az Edro III roncsa, kb. 1,3 km-re a part mentén", "Sea Caves Avenue, az út, amely ezen a parton fut végig"],
       tip: "Nyílt part, bármikor látogatható. Maradjon távol a peremtől: a hullámok alulról kivájták a sziklát, és korlát sincs. A tengeri barlangokba 2026 márciusa óta engedély nélkül tilos bemenni.",
       photos: "Drónvideó a partról.",
-      posts: { C7871qrtuft: "Peyia partja drónról, @mr_droner_cy bejegyzése" },
+      posts: { "Cncpq2wD4_q": "Peyia tengeri barlangjai és sziklaívei a levegőből, @mr_droner_cy bejegyzése", C7871qrtuft: "Peyia partja drónról, @mr_droner_cy bejegyzése" },
     },
     "edro-iii-shipwreck": {
       name: "Edro III hajóroncs",
@@ -109,7 +109,7 @@ export const placesHu = {
       find: ["A roncs, néhány lépésre az alacsony sziklafaltól", "Naplemente a hajó mögött az év minden hónapjában", "Kicsit északabbra tengeri barlangok és sziklaívek"],
       tip: "Érkezzen 30–40 perccel naplemente előtt. A hajó magántulajdon, és senki sem tartja karban: ne másszon fel rá, és ne menjen a szikla peremére, amelyet a hullámok alulról kivájtak.",
       photos: "Nyári naplemente a roncsnál.",
-      posts: { "DcYyexcMhmd": "Hullámok és naplemente az Edro III mellett, @theislanderstories bejegyzése" },
+      posts: { "DMAa2I3t03Y": "Drón zuhan az Edro III roncsa felé Peyia partjainál, @mr_droner_cy bejegyzése", "DcYyexcMhmd": "Hullámok és naplemente az Edro III mellett, @theislanderstories bejegyzése" },
     },
     "oniro-peyia": {
       name: "Oniro by the Sea",
@@ -136,7 +136,7 @@ export const placesHu = {
       find: ["Két beépítetlen homokos öböl", "Teknősfészkelőhelyek júniustól szeptemberig", "Hosszú út burkolatlan erdei utakon"],
       tip: "Június 1. és szeptember 30. között tilos napernyőt, napozóágyat és sátrat felállítani, és alkonyat előtt egy órától hajnal után egy óráig nem lehet a strandon tartózkodni. A homokra hajtani egész évben tilos, és tömegközlekedés nincs.",
       photos: "Kikelt teknősök a homokon augusztusban, és egy álcserepes teknős, amelyet műholddal követtek, miután elhagyta az öblöt.",
-      posts: { "C-92h5KtPXe": "Kikelt teknősök a homokon a tenger felé Larában, 2024 augusztusában, @leonova_irina_lv", DhDzMgahp11: "Műholddal követett álcserepes teknős, amely 2026. június 24-én hagyta el a Lara-öblöt, @medtracs bejegyzése" },
+      posts: { "CucD4K-Mkvj": "A Lara strand, ahol a teknősök tojást rakni jönnek ki a partra, a levegőből, @mr_droner_cy bejegyzése", "C-92h5KtPXe": "Kikelt teknősök a homokon a tenger felé Larában, 2024 augusztusában, @leonova_irina_lv", DhDzMgahp11: "Műholddal követett álcserepes teknős, amely 2026. június 24-én hagyta el a Lara-öblöt, @medtracs bejegyzése" },
     },
     "turtle-museum-ineia": {
       name: "Innia-Lara Teknősmúzeum",
@@ -163,7 +163,7 @@ export const placesHu = {
       find: ["Tiszta víz sznorkelezéshez és kezdő búvároknak", "Hajókirándulások Latchi kikötőjéből, irányonként kb. 30–45 perc", "Védett, beépítetlen part"],
       tip: "A hajókirándulások árát a Latchi kikötőjében működő szervezők szabják meg. Az Aphrodité fürdőjétől a Fontana Amorosa nevű helyig vezető erdei út, a lagúna szárazföldi megközelítése, 2026. november 9-től december 31-ig le van zárva; nyitva tartás idején is rossz állapotú, és sok bérleti szerződés kizárja a burkolatlan utakat.",
       photos: "Nyári reelek a lagúnáról a levegőből és a hajóról, meg a szomszédos Zöld-lagúnáról.",
-      posts: { "DZhR3EHthpM": "A Kék-lagúna a levegőből, egy latchi hajóval, @cypruslikealocal", DZuRy6WIF9k: "A Kék-lagúna, @loic.lehygge bejegyzése", DaXEu0XqOBS: "A nyár hangjai a Zöld-lagúnánál az Akamas-félszigeten, @chooseyourcyprus és @visitcypruscom közös bejegyzése", C60Txhct7v6: "Hajókirándulás Latchi kikötőjéből a Kék-lagúnához, @chooseyourcyprus bejegyzése" },
+      posts: { "CpvbNPujdf7": "A Kék-lagúna türkiz vize felülről, @mr_droner_cy bejegyzése", "DZhR3EHthpM": "A Kék-lagúna a levegőből, egy latchi hajóval, @cypruslikealocal", DZuRy6WIF9k: "A Kék-lagúna, @loic.lehygge bejegyzése", DaXEu0XqOBS: "A nyár hangjai a Zöld-lagúnánál az Akamas-félszigeten, @chooseyourcyprus és @visitcypruscom közös bejegyzése", C60Txhct7v6: "Hajókirándulás Latchi kikötőjéből a Kék-lagúnához, @chooseyourcyprus bejegyzése" },
     },
     "omodos": {
       name: "Omodos",
@@ -172,7 +172,7 @@ export const placesHu = {
       find: ["A Szent Kereszt-kolostor a főtéren", "Középkori borprés és helyi pincészetek", "Zivania, arkatena kenyér és helyi csipke", "Háromnapos vásár szeptember 14-től"],
       tip: "A falu szabadon bejárható; a kis múzeumok belépődíjat kérhetnek. A kolostor és a borprés sértetlenül vészelte át a 2025. júliusi erdőtüzeket.",
       photos: "Egy reel a faluról.",
-      posts: { C_KJ4o_oguB: "Omodos, @myamazingcyprus bejegyzése" },
+      posts: { "Czx7eEpNhk9": "Drónrepülés Omodos tetői felett, @mr_droner_cy bejegyzése", C_KJ4o_oguB: "Omodos, @myamazingcyprus bejegyzése" },
     },
     "caledonia-waterfall": {
       name: "Caledonia-vízesés",
@@ -208,7 +208,7 @@ export const placesHu = {
       find: ["A régi negyed és egy 1754-es vízimalom", "Agios Nikolaos tis Stegis, 5 km-re: 11. századi templom, amelynek belsejét a 11. és a 17. század között festették ki", "A Troodos-hegység tíz, UNESCO-listás festett templomának egyike", "Kis múzeumok a helyi életről és az olajbogyó-préselésről"],
       tip: "Az Agios Nikolaos tis Stegis templomba ingyenes a belépés; hétfőn zárva van, nyitvatartása évszakonként változik. Az ünnepekről eltérnek a források: a Visit Cyprus szerint munkaszüneti napokon zárva van, a 2025-ös nyitvatartási bejelentés szerint csak karácsonykor, húsvétkor, a nagyhéten és augusztus 15-én.",
       photos: "Fotó a faluról karácsonykor.",
-      posts: { "DhU-H_mgE2m": "Karácsony Kakopetria faluban, @justinna_vi bejegyzése" },
+      posts: { "CZSCoAbo9Bl": "Agios Nikolaos tis Stegis Kakopetria mellett, a festett templom meredek nyeregtetővel, drónról, @mr_droner_cy bejegyzése", "DhU-H_mgE2m": "Karácsony Kakopetria faluban, @justinna_vi bejegyzése" },
     },
     "kourion": {
       name: "Kourion",
@@ -253,7 +253,7 @@ export const placesHu = {
       find: ["Csipke- és ezüstboltok a kőutcák mentén", "A Hagyományos Hímzés és Ezüstművesség Múzeuma a Patsalos-házban", "A Timios Stavros-templom", "Az Archangelos Michail-kápolna Kato Lefkara falurészen, 12. és 15. századi freskókkal"],
       tip: "A múzeum ingyenes és minden nap nyitva van: nyáron 9:30–17:00, télen 8:30–16:00. A Lefkara Fesztivált minden augusztusban megrendezik; a falu kb. 10 km-re van a Nicosia–Limassol autópályától.",
       photos: "Reel a faluról a karácsonyi tömegben; ez a legnézettebb videó egy helyről, amelyet találtunk.",
-      posts: { DS1o7KWjHmk: "Karácsonyi tömeg Lefkara utcáin, @cyprus bejegyzése" },
+      posts: { "C0rxkqutC9m": "Lefkara karácsonyi faluvá díszítve decemberben, @mr_droner_cy bejegyzése", DS1o7KWjHmk: "Karácsonyi tömeg Lefkara utcáin, @cyprus bejegyzése" },
     },
     "agora-hotel-lefkara": {
       name: "The Agora Hotel",
@@ -361,7 +361,7 @@ export const placesHu = {
       find: ["Keskeny átjáró a két szikla között", "Kilátás a Diarizos-völgyre", "Rövid séta a sziklák lábánál", "Mászók a sziklafalakon"],
       tip: "Nyílt terep, bármikor ingyenesen látogatható. Az úttól félreállva parkoljon, mert a résen át keskeny az út.",
       photos: "Egy fotó a szikláról.",
-      posts: { CYrJ8kHtNav: "A szikla és egy rövid séta körülötte, @uniquecyprus_ bejegyzése" },
+      posts: { "DV3g8iNDOaP": "Drónrepülés a Kourtellorotsos, a Hasampoulia-mészkősziklák mentén, @mr_droner_cy bejegyzése", CYrJ8kHtNav: "A szikla és egy rövid séta körülötte, @uniquecyprus_ bejegyzése" },
     },
     "olive-tree-beach-cap-st-georges": {
       name: "Olive Tree Beach, Cap St Georges",
@@ -379,7 +379,7 @@ export const placesHu = {
       find: ["Paphos vára, a földszinten oszmán börtöncellákkal", "Tengerparti sétány kávézókkal és éttermekkel", "Egy második középkori erőd romjai néhány tucat méterre keletre", "Paphos mozaikjai néhány perc sétára"],
       tip: "A kikötőben szabadon lehet sétálni. A vár belépője 2,50 €; április közepétől szeptember közepéig 8:30–19:30, az év többi részében 8:30–17:00 között tart nyitva, munkaszüneti napokon zárva.",
       photos: "Egy reel a kikötőről és az óvárosról.",
-      posts: { C_UtrGeNodB: "Paphos kikötője és az óváros, @chooseyourcyprus bejegyzése" },
+      posts: { "DfppCXIRP0N": "A paphosi kikötő vára a levegőből, olyan szögből, amelyet kevés látogató lát, @mr_droner_cy bejegyzése", C_UtrGeNodB: "Paphos kikötője és az óváros, @chooseyourcyprus bejegyzése" },
     },
     "sofia-andreas-house-letymvou": {
       name: "Sofia és Andreas hagyományos háza, Letymvou",
@@ -397,7 +397,7 @@ export const placesHu = {
       find: ["Kavics, sziklák és tiszta víz, nyugodt napokon sznorkelezéshez", "Nincs napozóágy, bár és vízimentő", "A Toxeftra-öböl és az Avakas-ösvény kiindulópontja a közelben", "Naplementék a nyílt tenger fölött"],
       tip: "Hozzon vizet, árnyékot és vízicipőt. A hullámok itt nagyok lehetnek és sziklákon törnek meg, vízimentő pedig nincs. Maga az Avakas-szurdok 2025 decembere óta zárva van.",
       photos: "Egy reel, amely a strandot Peyia „titkos” helyeként mutatja be.",
-      posts: { C_4tsptMfWa: "A csendes strand Peyia partján, @kipr_ekskursii bejegyzése" },
+      posts: { "DNGqWwPt1R-": "A White River strand vad partja drónról, aranyló fényben, @mr_droner_cy bejegyzése", C_4tsptMfWa: "A csendes strand Peyia partján, @kipr_ekskursii bejegyzése" },
     },
     "agios-georgios-pegeias": {
       name: "Agios Georgios, Peyia",
@@ -406,7 +406,7 @@ export const placesHu = {
       find: ["A templom és mellette egy régebbi kápolna", "Három ókeresztény bazilika mozaikokkal", "100 méteres homokos strand a kikötőben, ahol gyakran úsznak teknősök", "Sziklasírok a sziklafalban", "Yeronisos szigete, a partról nézve"],
       tip: "A kikötő, a strand és a templom ingyenes, a bazilikák belépője 2,50 €. A Régészeti Hivatal szerint április 16-tól szeptember 15-ig 9:30–17:00, az év többi részében 8:30–16:00 között vannak nyitva. A 616B jelzésű busz minden nap jár Coral Bay felől.",
       photos: "A templom és a kikötő naplementében, drónról, és egy reel az öbölről.",
-      posts: { "Dblb04wsqg8": "A templom és a kikötő naplementében, @cy_aerial bejegyzése", "C719SR9tWg-": "A kis öböl a halászhajókkal, @imaura.travels bejegyzése" },
+      posts: { "DLSsc0utItw": "A Yeronisos szigetecske Agios Georgios előtt, a levegőből, @mr_droner_cy bejegyzése", "Dblb04wsqg8": "A templom és a kikötő naplementében, @cy_aerial bejegyzése", "C719SR9tWg-": "A kis öböl a halászhajókkal, @imaura.travels bejegyzése" },
     },
     "tala-cat-park": {
       name: "Tala macskaparkja (Agios Neophytos)",
@@ -478,7 +478,7 @@ export const placesHu = {
       find: ["A rozsdásodó móló és tartóoszlopai, kedvelt naplementés téma", "Kilátás az öblön át az Akamas-félsziget dombjaira", "Polis és Latchi néhány perc autóútra"],
       tip: "Egy vihar 2024-ben súlyosan megrongálta a mólót, ezért legalább 2025 augusztusa óta el van kerítve, amíg a Ciprusi Kikötői Hatóság meg nem javítja; azóta nem találtunk hírt javításról. A partról nézze meg, és ne másszon át a kerítésen.",
       photos: "Naplementés reel a mólóról, @uniquecyprus_ felvétele.",
-      posts: { "CUurv0KDMH-": "A rozsdás Limni-móló naplementében, @uniquecyprus_ bejegyzése" },
+      posts: { "DQefyf8DIjJ": "Az elkopott, törött móló felülről, vasoszlopai a tengerben állnak, @mr_droner_cy bejegyzése", "CUurv0KDMH-": "A rozsdás Limni-móló naplementében, @uniquecyprus_ bejegyzése" },
     },
     "baths-of-aphrodite": {
       name: "Aphrodité fürdője és az alatta lévő strand",
@@ -496,7 +496,7 @@ export const placesHu = {
       find: ["A Krioneri, az Omega és az Apothikes strand", "Halászmenedék és friss hal a tavernákban", "A Panagia Galoktisti-kápolna 12. és 14. századi falfestményekkel", "Tölgyfa a falu terén, 1898-ban ültették"],
       tip: "A Polis felől Argaka falun át vezető parti út festői, de lassú. A falu közelében 2010-ben megnyitott átkelőhely az északi részen át köti össze Nicosia városával.",
       photos: "Egy reel a faluról és a kikötőjéről.",
-      posts: { DHfh2pBtg8q: "Kato Pyrgos csendes partja és kikötője, @chooseyourcyprus bejegyzése" },
+      posts: { "DhGiTp4x8zr": "A középkori vár a Kato Pyrgos feletti dombon, egykori őrhely, drónról, @mr_droner_cy bejegyzése", DHfh2pBtg8q: "Kato Pyrgos csendes partja és kikötője, @chooseyourcyprus bejegyzése" },
     },
     "argaka": {
       name: "Argaka",
@@ -505,7 +505,7 @@ export const placesHu = {
       find: ["Homokos strandok, nyáron teknősfészkekkel", "Naplementék az öböl fölött az Akamas-félsziget felé", "Az Argaka–Makounta-gát és tározója", "A továbbvezető parti út Kato Pyrgos felé"],
       tip: "Fészkelési időszakban tartson távolságot a megjelölt fészkektől, éjszaka pedig ne világítson és ne hagyjon szemetet a strandon. Polis és Latchi rövid autóútra van nyugatra.",
       photos: "Egy reel a faluról és a partjáról.",
-      posts: { "C5-PKFONu_1": "Argaka tengerparti falu Polis közelében, @chooseyourcyprus bejegyzése" },
+      posts: { "DWOy-xpDDN5": "Az argakai gát és víztározója zöld dombok között, drónról, @mr_droner_cy bejegyzése", "C5-PKFONu_1": "Argaka tengerparti falu Polis közelében, @chooseyourcyprus bejegyzése" },
     },
     "anassa": {
       name: "Anassa",
@@ -586,7 +586,7 @@ export const placesHu = {
       find: ["A gátfal és mögötte a tározó", "Kilátópontok a tó körüli utakon", "Az új Alassa a víz fölötti dombon", "Kolossi és Kourion rövid autóútra délre"],
       tip: "Az utakról és a kilátópontokról ingyen megtekinthető. Hogy mennyire telt meg, a téli esőtől függ, ezért a vízszint évről évre sokat változik.",
       photos: "Egy fotó a tározóról.",
-      posts: { CUW3IhZtpcG: "A Kouris-tározó, @uniquecyprus_ bejegyzése" },
+      posts: { "CVlW4OYDukT": "A Kouris-víztározó és csendes vize drónról, @mr_droner_cy bejegyzése", CUW3IhZtpcG: "A Kouris-tározó, @uniquecyprus_ bejegyzése" },
     },
     "amirou-monastery": {
       name: "Amirou-kolostor",
@@ -1360,7 +1360,7 @@ export const placesHu = {
       find: ["A városi piac bőráruval, csipkével és édességekkel", "Kézművesműhelyek az Ibrahim's Khanban", "Oszmán fürdő 1592-ből", "Falfestmények a sikátorokban és kávézók a Kennedy téren"],
       tip: "Ingyenes. A piac hétfőtől szombatig működik, vasárnap zárva van; délelőtt jöjjön, mert egyes boltok korán bezárnak. A 610-es busz a kikötőtől megy fel, a piac alatt pedig nagy parkoló van.",
       photos: "",
-      posts: {},
+      posts: { "CvNdM2YtyOT": "Drónrepülés Paphos óvárosának tetői és utcái felett, @mr_droner_cy bejegyzése",},
     },
     "ucy-library": {
       name: "Stelios Ioannou Könyvtár, Ciprusi Egyetem",
