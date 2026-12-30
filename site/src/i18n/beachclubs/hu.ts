@@ -14,6 +14,7 @@ export const clubsHu = {
     desc: "Ciprusi strandklubok és strandbárok saját napozóágyakkal, területenként: mennyibe kerül egy ágy, medencék, zene, étkezés, foglalás és téli nyitvatartás.",
     lead: "Minden olyan strandklubnak és strandbárnak saját oldala van, amelynek saját napozóágyai vannak, és külső vendégeket is fogad, a Nissi Bay partjától Latchi környékéig. Mennyibe kerül egy ágy, és mi van benne az árban, van-e medence vagy DJ, hogyan lehet foglalni, és mikor ér véget a szezon; minden ár mellett ott a dátum.",
     areasH: "Területek",
+    marksH: "Jelölés",
     listH: "Strandklubok",
     count: (n: S) => `Strandklubok: ${n}`,
     tableH: "Az összes strandklub összehasonlítva",

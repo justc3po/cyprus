@@ -20,6 +20,7 @@ export const clubsPl = {
     desc: "Beach cluby i bary plażowe na Cyprze z własnymi leżakami, według rejonów: ceny leżaków, baseny, muzyka, jedzenie, rezerwacja i to, co działa zimą.",
     lead: "Osobna strona dla każdego beach clubu i baru plażowego, który ma własne leżaki i przyjmuje gości z zewnątrz, od Nissi Bay po Latchi. Ile kosztuje leżak i co jest w cenie, czy jest basen lub DJ, jak zarezerwować miejsce i kiedy kończy się sezon – a przy każdej cenie data.",
     areasH: "Rejony",
+    marksH: "Wyróżnienie",
     listH: "Beach cluby",
     count: (n: S) => `Beach cluby: ${n}`,
     tableH: "Porównanie wszystkich beach clubów",

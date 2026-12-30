@@ -559,7 +559,7 @@ export const placesPl = {
       find: ["Białe skały, które obok niebieskiej wody wyglądają jak śnieg", "Małe jaskinie na poziomie morza", "Kamienista plaża z tawerną rybną i bezpłatnym parkingiem", "Ścieżka wzdłuż brzegu do Governor's Beach, około 3 km"],
       tip: "Przyjedź rano albo późnym popołudniem: w południe biała skała oślepia. Mokra kreda jest bardzo śliska, a krawędzie są wydrążone od spodu. Do samych morskich jaskiń nie wolno wchodzić bez pozwolenia.",
       photos: "Dwie rolki z białych skał, jedna z nich z drona.",
-      posts: { "C4vrp6QLYPe": "Białe skały z drona – @ladroneuse", "C_NqKtUIp8k": "Białe skały i niebieska woda – @odkrywamycypr" },
+      posts: { "C14eQRjNYvh": "Białe skały z drona o zachodzie słońca, z falami w wąskich zatoczkach – @froggyxmedia", "C4vrp6QLYPe": "Białe skały z drona – @ladroneuse", "C_NqKtUIp8k": "Białe skały i niebieska woda – @odkrywamycypr" },
     },
     "amathus": {
       name: "Amathus",

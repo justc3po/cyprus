@@ -550,7 +550,7 @@ export const placesSv = {
       find: ["Vita klippor som ser ut som snö intill blått vatten", "Små grottor i vattenbrynet", "En stenstrand med fisktaverna och gratis parkering", "En stig längs stranden till Governor's Beach, ungefär 3 km"],
       tip: "Kom på morgonen eller sent på eftermiddagen: mitt på dagen är den vita klippan bländande. Våt krita är mycket hal, och kanterna är urholkade underifrån. Själva havsgrottorna får du inte gå in i utan tillstånd.",
       photos: "Två reels från de vita klipporna, en av dem från en drönare.",
-      posts: { "C4vrp6QLYPe": "De vita klipporna från en drönare, av @ladroneuse", "C_NqKtUIp8k": "Vita klippor och blått vatten, av @odkrywamycypr" },
+      posts: { "C14eQRjNYvh": "De vita klipporna från drönare i solnedgången, med vågor i de smala vikarna, av @froggyxmedia", "C4vrp6QLYPe": "De vita klipporna från en drönare, av @ladroneuse", "C_NqKtUIp8k": "Vita klippor och blått vatten, av @odkrywamycypr" },
     },
     "amathus": {
       name: "Amathus",

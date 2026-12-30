@@ -31,7 +31,7 @@ export interface Fig { id: string; file: string; after: number; by: string; page
 export interface Guide {
   slug: string;
   /** the section it belongs to: its front page links to the guide */
-  section: "wineries" | "dp" | "places" | "beaches" | "hikes" | "food" | "night";
+  section: "wineries" | "dp" | "places" | "beaches" | "hikes" | "food" | "night" | "clubs";
   tone: string;
   /** drawing for an item without a photo (components/Arts.astro) */
   art: string[];

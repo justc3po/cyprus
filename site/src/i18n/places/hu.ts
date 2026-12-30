@@ -550,7 +550,7 @@ export const placesHu = {
       find: ["Fehér sziklák, amelyek a kék víz mellett olyanok, mint a hó", "Kis barlangok a tenger szintjén", "Kavicsos strand halas tavernával és ingyenes parkolóval", "Ösvény a part mentén a Governor's Beach strandig, kb. 3 km"],
       tip: "Reggel vagy késő délután érkezzen: délben vakít a fehér szikla. A nedves kréta nagyon csúszik, a peremeket pedig alulról kivájta a víz. Magukba a tengeri barlangokba engedély nélkül nem szabad bemenni.",
       photos: "Két reel a fehér sziklákról, az egyik drónnal készült.",
-      posts: { "C4vrp6QLYPe": "A fehér sziklák drónról, @ladroneuse bejegyzése", "C_NqKtUIp8k": "Fehér sziklák és kék víz, @odkrywamycypr bejegyzése" },
+      posts: { "C14eQRjNYvh": "A fehér sziklák drónról naplementekor, hullámokkal a keskeny öblökben, @froggyxmedia bejegyzése", "C4vrp6QLYPe": "A fehér sziklák drónról, @ladroneuse bejegyzése", "C_NqKtUIp8k": "Fehér sziklák és kék víz, @odkrywamycypr bejegyzése" },
     },
     "amathus": {
       name: "Amathus",

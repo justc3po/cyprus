@@ -15,6 +15,7 @@ export const clubsSv = {
     desc: "Strandklubbar och strandbarer på Cypern med egna solstolar, område för område: vad en solstol kostar, pool, musik, mat, bokning och vilka som har vinteröppet.",
     lead: "En sida per strandklubb eller strandbar som har egna solstolar och tar emot gäster utifrån, från Nissi Bay till Latchi. Vad en solstol kostar och vad som ingår, om det finns pool eller dj, hur du bokar och när säsongen tar slut, med datum på varje pris.",
     areasH: "Områden",
+    marksH: "Märkning",
     listH: "Strandklubbar",
     count: (n: S) => `Strandklubbar: ${n}`,
     tableH: "Alla strandklubbar i jämförelse",

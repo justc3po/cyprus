@@ -551,7 +551,7 @@ export const placesDe = {
       find: ["Weiße Felsen, die neben dem blauen Wasser wie Schnee aussehen", "Kleine Höhlen auf Meereshöhe", "Ein Kiesstrand mit Fischtaverne und kostenlosem Parkplatz", "Ein Weg am Ufer entlang zum Governor's Beach, etwa 3 km"],
       tip: "Am Morgen oder am späten Nachmittag kommen: Mittags blendet der weiße Fels. Nasse Kreide ist sehr rutschig, und die Kanten sind von unten ausgehöhlt. Die Meereshöhlen selbst darf man ohne Genehmigung nicht betreten.",
       photos: "Zwei Reels von den weißen Felsen, eines davon von einer Drohne aus.",
-      posts: { "C4vrp6QLYPe": "Die weißen Felsen von einer Drohne aus, von @ladroneuse", "C_NqKtUIp8k": "Weiße Felsen und blaues Wasser, von @odkrywamycypr" },
+      posts: { "C14eQRjNYvh": "Die weißen Felsen aus der Drohne bei Sonnenuntergang, mit Wellen in den schmalen Buchten, von @froggyxmedia", "C4vrp6QLYPe": "Die weißen Felsen von einer Drohne aus, von @ladroneuse", "C_NqKtUIp8k": "Weiße Felsen und blaues Wasser, von @odkrywamycypr" },
     },
     "amathus": {
       name: "Amathus",

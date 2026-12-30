@@ -549,7 +549,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "white-stones-limassol", region: "limassol", types: ["nature", "beach"], lat: 34.70647, lng: 33.23449, fee: "free", gmaps: "10156503879381645314",
-    posts: [ig("C4vrp6QLYPe", "ladroneuse", "2024-03-20", true), ig("C_NqKtUIp8k", "odkrywamycypr", "2024-08-28", true)],
+    posts: [ig("C14eQRjNYvh", "froggyxmedia", "2024-01-09", true), ig("C4vrp6QLYPe", "ladroneuse", "2024-03-20", true), ig("C_NqKtUIp8k", "odkrywamycypr", "2024-08-28", true)],
     sources: [
       { name: "BeachAtlas: Agios Georgios Alamanou", url: "https://www.beachatlas.com/agios-georgios-alamanou" },
       { name: "ix-andromeda: Governor's Beach and the shore to the west", url: "https://ix-andromeda.com/en/lemesos/akte-tou-kubernete.html" },

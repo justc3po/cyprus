@@ -569,7 +569,7 @@ export const placesEn = {
       find: ["White rocks that look like snow next to blue water", "Small caves at sea level", "A pebble beach with a fish tavern and free parking", "A path along the shore to Governor's Beach, about 3 km"],
       tip: "Come in the morning or late in the afternoon: at noon the white rock is blinding. Wet chalk is very slippery, and the edges are hollowed out from below. The sea caves themselves may not be entered without a permit.",
       photos: "Two reels of the white rocks, one of them from a drone.",
-      posts: { "C4vrp6QLYPe": "The white rocks from a drone, by @ladroneuse", "C_NqKtUIp8k": "White rocks and blue water, by @odkrywamycypr" },
+      posts: { "C14eQRjNYvh": "The white rocks from a drone at sunset, with waves in the inlets, by @froggyxmedia", "C4vrp6QLYPe": "The white rocks from a drone, by @ladroneuse", "C_NqKtUIp8k": "White rocks and blue water, by @odkrywamycypr" },
     },
     "amathus": {
       name: "Amathus",

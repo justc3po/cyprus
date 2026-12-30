@@ -555,7 +555,7 @@ export const placesRo = {
       find: ["Stânci albe care arată ca zăpada lângă apa albastră", "Peșteri mici la nivelul mării", "O plajă cu pietricele, cu o tavernă cu pește și parcare gratuită", "O potecă de-a lungul țărmului până la Governor's Beach, circa 3 km"],
       tip: "Vino dimineața sau după-amiaza târziu: la prânz stânca albă te orbește. Creta udă e foarte alunecoasă, iar marginile sunt săpate pe dedesubt. În peșterile marine nu ai voie să intri fără autorizație.",
       photos: "Două reels cu stâncile albe, unul dintre ele filmat cu drona.",
-      posts: { "C4vrp6QLYPe": "Stâncile albe filmate cu drona, de @ladroneuse", "C_NqKtUIp8k": "Stânci albe și apă albastră, de @odkrywamycypr" },
+      posts: { "C14eQRjNYvh": "Stâncile albe din dronă la apus, cu valuri în golfulețe, de @froggyxmedia", "C4vrp6QLYPe": "Stâncile albe filmate cu drona, de @ladroneuse", "C_NqKtUIp8k": "Stânci albe și apă albastră, de @odkrywamycypr" },
     },
     "amathus": {
       name: "Amathus",

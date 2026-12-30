@@ -15,6 +15,7 @@ export const clubsDe = {
     desc: "Beachclubs und Strandbars auf Zypern mit eigenen Liegen, nach Regionen: was eine Liege kostet, Pools, Musik, Essen, Buchung und was im Winter geöffnet hat.",
     lead: "Eine Seite pro Beachclub oder Strandbar mit eigenen Liegen, die auch Besucher von außen aufnimmt, von der Nissi Bay bis Latchi. Was eine Liege kostet und was der Preis enthält, ob es einen Pool oder einen DJ gibt, wie man bucht und wann die Saison endet, jeder Preis mit Datum.",
     areasH: "Regionen",
+    marksH: "Auszeichnung",
     listH: "Beachclubs",
     count: (n: S) => `Beachclubs: ${n}`,
     tableH: "Alle Beachclubs im Vergleich",

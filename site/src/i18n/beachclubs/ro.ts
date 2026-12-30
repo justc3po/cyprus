@@ -20,6 +20,7 @@ export const clubsRo = {
     desc: "Beach cluburi și baruri de plajă din Cipru cu șezlonguri proprii, pe zone: cât costă un loc, piscine, muzică, mâncare, rezervări și ce e deschis iarna.",
     lead: "Câte o pagină pentru fiecare beach club sau bar de plajă care are șezlonguri proprii și primește vizitatori din afară, de la Nissi Bay până la Latchi. Cât costă un șezlong și ce include prețul, dacă există piscină sau DJ, cum rezervi și când se încheie sezonul, cu o dată lângă fiecare preț.",
     areasH: "Zone",
+    marksH: "Marcaj",
     listH: "Beach cluburi",
     count: (n: S) => `Beach cluburi: ${n}`,
     tableH: "Toate beach cluburile, comparate",

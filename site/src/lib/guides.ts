@@ -78,7 +78,7 @@ export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: str
   return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, page: t?.name, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
 }
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
-export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes", night: "night" } as Partial<Record<RefKind, string>>)[kind]));
+export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes", night: "night", club: "clubs" } as Partial<Record<RefKind, string>>)[kind]));
 
 /** Who a title photo taken from an Instagram post or a Google Maps photo (trails without posts, since 30 Dec 2026) belongs to (data/covers.json), for the credit on the page. `on` is set for Google Maps; Instagram is the default wording. */
 export function coverBy(key: string): { by: string; page: string; on?: string } | undefined {

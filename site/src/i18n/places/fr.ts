@@ -548,7 +548,7 @@ export const placesFr = {
       find: ["Des rochers blancs qui ressemblent à de la neige à côté de l'eau bleue", "De petites grottes au niveau de la mer", "Une plage de galets avec une taverne de poisson et un parking gratuit", "Un sentier le long du rivage jusqu'à Governor's Beach, environ 3 km"],
       tip: "Venez le matin ou en fin d'après-midi : à midi, la roche blanche éblouit. La craie mouillée glisse beaucoup, et les bords sont creusés par en dessous. Il est interdit d'entrer dans les grottes marines elles-mêmes sans autorisation.",
       photos: "Deux reels des rochers blancs, dont un filmé par drone.",
-      posts: { "C4vrp6QLYPe": "Les rochers blancs vus par drone, par @ladroneuse", "C_NqKtUIp8k": "Rochers blancs et eau bleue, par @odkrywamycypr" },
+      posts: { "C14eQRjNYvh": "Les rochers blancs vus par drone au coucher du soleil, avec les vagues dans les criques, par @froggyxmedia", "C4vrp6QLYPe": "Les rochers blancs vus par drone, par @ladroneuse", "C_NqKtUIp8k": "Rochers blancs et eau bleue, par @odkrywamycypr" },
     },
     "amathus": {
       name: "Amathonte",

@@ -36,6 +36,7 @@ export const clubsEn = {
     desc: "Beach clubs and beach bars in Cyprus with their own sunbeds, by area: what a bed costs, pools, music, food, booking and which ones stay open in winter.",
     lead: "One page per beach club or beach bar that has its own sunbeds and takes visitors from outside, from Nissi Bay to Latchi. What a bed costs and what that includes, whether there is a pool or a DJ, how to book, and when the season ends, with a date on every price.",
     areasH: "Areas",
+    marksH: "Mark",
     listH: "Beach clubs",
     count: (n: S) => `Beach clubs: ${n}`,
     tableH: "All beach clubs compared",

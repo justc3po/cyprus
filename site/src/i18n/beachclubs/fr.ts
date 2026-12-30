@@ -17,6 +17,7 @@ export const clubsFr = {
     desc: "Beach clubs et bars de plage de Chypre avec leurs propres transats, par secteur : prix, piscines, musique, cuisine, réservation et adresses ouvertes en hiver.",
     lead: "Une page par beach club ou bar de plage qui a ses propres transats et accueille des visiteurs extérieurs, de la baie de Nissi à Latchi. Ce que coûte un transat et ce que le prix comprend, s'il y a une piscine ou un DJ, comment réserver et quand la saison se termine, avec une date pour chaque prix.",
     areasH: "Secteurs",
+    marksH: "Mention",
     listH: "Beach clubs",
     count: (n: S) => `Beach clubs : ${n}`,
     tableH: "Tous les beach clubs comparés",

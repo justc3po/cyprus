@@ -45,6 +45,8 @@ export interface Club {
   phone?: string | null;
   /** Google Maps place (CID), when someone found it by hand; it wins over the coordinates for the map link */
   gmaps?: string;
+  /** «Выбор редакции» (editors' choice): clubs from round-ups the user sent (guides/best-beach-clubs) */
+  pick?: boolean;
   posts: IgPost[];
   sources: Source[];
   checked: string;
