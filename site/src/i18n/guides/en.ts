@@ -57,7 +57,7 @@ export const guidesEn = {
     faqH: "Questions and answers",
     sourcesNote: "The text is ours. The facts come from these sources:",
     checked: (d: S) => `Facts checked on ${d}`,
-    photoBy: (a: S) => `Title photo: ${a} on Instagram`,
+    photoBy: (a: S, on?: S) => on ? `Title photo: ${a}, ${on}` : `Title photo: ${a} on Instagram`,
     /** credit under a picture inside the text */
     figBy: (a: S) => `Photo: ${a} on Instagram`,
     moreH: "More guides",

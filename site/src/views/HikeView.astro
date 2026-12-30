@@ -92,7 +92,7 @@ const ig = !!h.posts?.length && !!c.photos, igWords = { own: pu.own, guest: pu.g
     <ul class="sources">
       {h.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a></li>)}
       {(p.sources ?? []).map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {w.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${when(q.date)}` : ""}</li>)}
-      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by)}</a></li>}
+      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by, credit.on)}</a></li>}
     </ul>
   </section>
 

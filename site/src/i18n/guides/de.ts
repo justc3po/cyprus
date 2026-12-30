@@ -30,7 +30,7 @@ export const guidesDe = {
     faqH: "Fragen und Antworten",
     sourcesNote: "Der Text ist von uns. Die Fakten stammen aus diesen Quellen:",
     checked: (d: S) => `Fakten geprüft: ${d}`,
-    photoBy: (a: S) => `Titelfoto: ${a} auf Instagram`,
+    photoBy: (a: S, on?: S) => on ? `Titelfoto: ${a}, ${on}` : `Titelfoto: ${a} auf Instagram`,
     figBy: (a: S) => `Foto: ${a} auf Instagram`,
     moreH: "Weitere Ratgeber",
     linkH: "Weiterlesen",

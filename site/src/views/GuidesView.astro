@@ -128,7 +128,7 @@ const others = GUIDES.filter((q) => q !== g);
       <p>{u.sourcesNote}</p>
       <ul class="sources">
         {g.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a> — {w.kindSrc[s.kind] ?? s.kind}{s.date ? `, ${day(s.date)}` : ""}</li>)}
-        {credits.map((c) => <li><a href={c.page} target="_blank" rel="noopener">{u.photoBy(c.by)}</a></li>)}
+        {credits.map((c) => <li><a href={c.page} target="_blank" rel="noopener">{u.photoBy(c.by, c.on)}</a></li>)}
       </ul>
     </section>
   </> : null}

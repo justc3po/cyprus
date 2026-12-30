@@ -128,7 +128,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
       <p>{u.sourcesNote}</p>
       <ul class="sources">
         {s.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {u.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${day(q.date)}` : ""}</li>)}
-        {credit && GD[lang] && <li><a href={credit.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(credit.by)}</a></li>}
+        {credit && GD[lang] && <li><a href={credit.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(credit.by, credit.on)}</a></li>}
       </ul>
     </section>
   </> : guide ? <>

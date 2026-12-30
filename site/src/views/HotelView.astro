@@ -101,7 +101,7 @@ const ch = d.chips, kinds = [x.ai === "only" ? ch.aiOnly : x.ai === "option" ? c
     <p>{g.sourcesNote}</p>
     <ul class="sources">
       {sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a>{"kind" in q && q.kind ? ` — ${w.kindSrc[q.kind as string] ?? q.kind}` : ""}{"date" in q && q.date ? `, ${day(q.date as string)}` : ""}</li>)}
-      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by)}</a></li>}
+      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by, credit.on)}</a></li>}
     </ul>
   </section>
 

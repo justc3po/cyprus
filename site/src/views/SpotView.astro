@@ -81,7 +81,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     <p>{g.sourcesNote}</p>
     <ul class="sources">
       {p.sources.map((q) => <li><a href={q.url} target="_blank" rel="noopener">{q.name}</a> — {w.kindSrc[q.kind] ?? q.kind}{q.date ? `, ${day(q.date)}` : ""}</li>)}
-      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by)}</a></li>}
+      {credit && <li><a href={credit.page} target="_blank" rel="noopener">{g.photoBy(credit.by, credit.on)}</a></li>}
     </ul>
   </section>
 

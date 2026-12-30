@@ -80,10 +80,13 @@ export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: str
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
 export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes", night: "night" } as Partial<Record<RefKind, string>>)[kind]));
 
-/** Who a title photo taken from an Instagram post belongs to (data/covers.json), for the credit on the page. */
-export function coverBy(key: string): { by: string; page: string } | undefined {
+/** Who a title photo taken from an Instagram post or a Google Maps photo (trails without posts, since 30 Dec 2026) belongs to (data/covers.json), for the credit on the page. `on` is set for Google Maps; Instagram is the default wording. */
+export function coverBy(key: string): { by: string; page: string; on?: string } | undefined {
   const c = (COVERS as Record<string, { page: string; by?: string }>)[key];
-  return c?.by && c.page.startsWith("https://www.instagram.com/") ? { by: c.by, page: c.page } : undefined;
+  if (!c?.by) return undefined;
+  if (c.page.startsWith("https://www.instagram.com/")) return { by: c.by, page: c.page };
+  if (c.page.startsWith("https://www.google.com/maps/")) return { by: c.by.replace(/, Google Maps$/, ""), page: c.page, on: "Google Maps" };
+  return undefined;
 }
 /** Where the photo of a page lies in lib/covers.ts: [section, town, slug]. */
 const REF_SEC: Record<RefKind, string> = { winery: "wineries", dp: "daypass", spa: "spa", food: "restaurants", club: "beachclubs", beach: "beaches", golf: "golf", dive: "diving", place: "places", hike: "hikes", roof: "rooftops", cafe: "cafes", rent: "rent", hotel: "hotels", park: "waterparks", night: "night" };

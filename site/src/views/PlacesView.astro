@@ -139,7 +139,7 @@ const ours = (s: Spot) => {
     <p>{F[lang].pick.how}</p>
     <h3>{ix.sourcesH}</h3>
     <ul class="sources">
-      {SPOTS_PUB.map((s) => <li><b>{st(s, lang).name}:</b> {s.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}{[coverBy(`places/places__${s.id}`)].map((c) => c && GD[lang] && <>, <a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by)}</a></>)}</li>)}
+      {SPOTS_PUB.map((s) => <li><b>{st(s, lang).name}:</b> {s.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}{[coverBy(`places/places__${s.id}`)].map((c) => c && GD[lang] && <>, <a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by, c.on)}</a></>)}</li>)}
     </ul>
   </section>
 

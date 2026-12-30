@@ -139,7 +139,7 @@ const anyClosed = HIKES_PUB.some((h) => h.status.kind !== "open");
     <p class="meta">{ix.credit} {day(HIKES_CHECKED, lang)}</p>
     <h3>{ix.sourcesH}</h3>
     <ul class="sources">
-      {HIKES_PUB.map((h) => <li><b>{ht(h, lang).name}:</b> {h.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}{[coverBy(`hikes/hikes__${h.id}`)].map((c) => c && GD[lang] && <>, <a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by)}</a></>)}</li>)}
+      {HIKES_PUB.map((h) => <li><b>{ht(h, lang).name}:</b> {h.sources.map((q, i) => <>{i ? ", " : ""}<a href={q.url} target="_blank" rel="noopener">{q.name}</a></>)}{[coverBy(`hikes/hikes__${h.id}`)].map((c) => c && GD[lang] && <>, <a href={c.page} target="_blank" rel="noopener">{GD[lang].ui.photoBy(c.by, c.on)}</a></>)}</li>)}
     </ul>
   </section>
 
