@@ -342,8 +342,8 @@ export const placesHu = {
       desc: "Kis ortodox kápolna egy természetes barlangban, egy dombon Protaras fölött, a negyven szebasztei vértanú tiszteletére szentelve. Egy történet, amelyet erről a barlangról, de egy másik, Xylofagou melletti Agioi Saranta-barlangról is mesélnek, úgy tartja, hogy a szentek ereklyéinek hitt csontok kihalt törpevízilovakéi voltak.",
       find: ["Kék ajtó vezet a barlangba", "Ikonok és gyertyák a sziklában", "A barlang fölé épített kis kupola", "Liturgia a barlangban az ünnepnapon, március 9-én"],
       tip: "Egész évben nyitva, kötött nyitvatartás nélkül.",
-      photos: "Reel a barlangtemplom belsejéből.",
-      posts: { C_MtFXoId8_: "A barlangtemplom és kék ajtaja, @myamazingcyprus bejegyzése" },
+      photos: "Két reel: a barlangtemplom belsejéből és egy drónrepülés a szikla körül.",
+      posts: { C_MtFXoId8_: "A barlangtemplom és kék ajtaja, @myamazingcyprus bejegyzése", DguVnGBx9wU: "Drónrepülés a szikla körül, @anesthesia.zip bejegyzése" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -819,8 +819,8 @@ export const placesHu = {
       desc: "A Troodos-hegység legnagyobb üdülőfaluja, 1100–1200 m magasan, közúton kb. 9 km-re a Troodos tértől, Limassol kerületben. A borosfalvak egyike, és már a Lusignan- és a velencei kor falvai között is szerepel. Házai és régi szállodái egy színház nézőteréhez hasonlóan kapaszkodnak fel a lejtőn.",
       find: ["A Kulturális Központ régi falusi fotókkal és egy kiállítással Jórgosz Szeferiszről, a költőről, aki Platres faluról is írt", "Csokoládéműhely és kötélpályás kalandpark", "Pincészet az alsó falurészen, Kato Platres területén", "A Caledonia-vízeséshez vezető séta kiindulópontja"],
       tip: "A falu fölötti ösvények közül többet, köztük a Kalidonia és a Psilo Dentro – Pouziaris ösvényt, az Erdészeti Hivatal 2026. december 17. óta hó, fagy és földcsuszamlások miatt lezárva tart; általában tavasszal nyitják meg őket újra.",
-      photos: "Egy fotó Platres faluról egy fagyos téli napon.",
-      posts: { CY3r9PBNszZ: "Fagy Platres faluban, @uniquecyprus_ bejegyzése" },
+      photos: "Egy fotó Platresről egy fagyos téli napon és egy reel a faluról ősszel.",
+      posts: { CY3r9PBNszZ: "Fagy Platres faluban, @uniquecyprus_ bejegyzése", DgSTY8as47Y: "Platres ősszel: a templom, az utca és a fenyőerdő, @visitcyprus.cy bejegyzése" },
     },
     "pedoulas": {
       name: "Pedoulas",

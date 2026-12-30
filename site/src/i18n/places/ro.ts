@@ -347,8 +347,8 @@ export const placesRo = {
       desc: "O mică capelă ortodoxă într-o peșteră naturală, pe un deal deasupra stațiunii Protaras, închinată celor Patruzeci de Mucenici din Sevastia. O poveste spusă despre această peșteră, dar și despre o altă peșteră Agioi Saranta, lângă Xylofagou, zice că oasele luate odinioară drept moaștele sfinților erau ale unor hipopotami pitici dispăruți.",
       find: ["O ușă albastră care duce în peșteră", "Icoane și lumânări în stâncă", "O mică cupolă construită deasupra peșterii", "O liturghie în peșteră de hram, pe 9 martie"],
       tip: "Deschisă tot anul, fără program fix.",
-      photos: "Un reel din interiorul bisericii-peșteră.",
-      posts: { C_MtFXoId8_: "Biserica-peșteră și ușa ei albastră, de @myamazingcyprus" },
+      photos: "Două reeluri: din interiorul bisericii-peșteră și un zbor cu drona în jurul stâncii.",
+      posts: { C_MtFXoId8_: "Biserica-peșteră și ușa ei albastră, de @myamazingcyprus", DguVnGBx9wU: "Un zbor cu drona în jurul stâncii, de @anesthesia.zip" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -824,8 +824,8 @@ export const placesRo = {
       desc: "Cel mai mare sat-stațiune din munții Troodos, la 1.100–1.200 m și la circa 9 km pe șosea de piața Troodos, în districtul Limassol. E unul dintre satele viticole și apare deja printre satele din perioadele lusignană și venețiană. Casele și hotelurile vechi urcă panta ca treptele unui teatru.",
       find: ["Centrul Cultural, cu fotografii vechi ale satului și o expoziție despre poetul Giorgos Seferis, care a scris despre Platres", "Un atelier de ciocolată și un parc de aventură pe frânghii", "O cramă în Kato Platres, satul de jos", "Începutul plimbării spre Cascada Caledonia"],
       tip: "Mai multe trasee de deasupra satului, printre ele Kalidonia și Psilo Dentro – Pouziaris, sunt închise de Departamentul Silvic din 17 decembrie 2026 din cauza zăpezii, a înghețului și a alunecărilor de teren; de obicei se redeschid primăvara.",
-      photos: "O fotografie a satului Platres într-o zi geroasă de iarnă.",
-      posts: { CY3r9PBNszZ: "Brumă în Platres, de @uniquecyprus_" },
+      photos: "O fotografie din Platres într-o zi geroasă de iarnă și un reel cu satul toamna.",
+      posts: { CY3r9PBNszZ: "Brumă în Platres, de @uniquecyprus_", DgSTY8as47Y: "Platres toamna: biserica, strada și pădurea de pini, de @visitcyprus.cy" },
     },
     "pedoulas": {
       name: "Pedoulas",

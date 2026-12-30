@@ -333,7 +333,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "agioi-saranta", region: "ayia-napa", types: ["church", "nature"], lat: 35.00506, lng: 34.03618, fee: "free",
-    posts: [ig("C_MtFXoId8_", "myamazingcyprus", "2024-08-28", true)],
+    posts: [ig("C_MtFXoId8_", "myamazingcyprus", "2024-08-28", true), ig("DguVnGBx9wU", "anesthesia.zip", "2026-12-09", true)],
     sources: [
       { name: "Cyprus Mail — Finding Easter peace in a cave church (2025-04-19)", url: "https://cyprus-mail.com/2025/04/19/finding-easter-peace-in-a-cave-church" },
     ],
@@ -819,7 +819,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "platres", region: "troodos", types: ["village"], lat: 34.88862, lng: 32.86486, fee: "free", uc: true,
-    posts: [ig("CY3r9PBNszZ", "uniquecyprus_", "2022-01-18", false)],
+    posts: [ig("CY3r9PBNszZ", "uniquecyprus_", "2022-01-18", false), ig("DgSTY8as47Y", "visitcyprus.cy", "2026-11-28", true)],
     sources: [
       { name: "Visit Cyprus — Platres village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/platres-village-2/" },
       { name: "Wikipedia — Platres", url: "https://en.wikipedia.org/wiki/Platres" },

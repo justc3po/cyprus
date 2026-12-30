@@ -342,8 +342,8 @@ export const placesSv = {
       desc: "Ett litet ortodoxt kapell i en naturlig grotta på en kulle ovanför Protaras, tillägnat de fyrtio martyrerna från Sebaste. En berättelse som knyts både till den här grottan och till en annan Agioi Saranta-grotta nära Xylofagou säger att ben som en gång togs för helgonens reliker kom från utdöda dvärgflodhästar.",
       find: ["En blå dörr in i grottan", "Ikoner och ljus i berget", "En liten kupol byggd över grottan", "En liturgi i grottan på festdagen den 9 mars"],
       tip: "Öppet året runt utan fasta tider.",
-      photos: "En reel inifrån grottkyrkan.",
-      posts: { C_MtFXoId8_: "Grottkyrkan och dess blå dörr, av @myamazingcyprus" },
+      photos: "Två reels: inifrån grottkyrkan och en drönarflygning runt klippan.",
+      posts: { C_MtFXoId8_: "Grottkyrkan och dess blå dörr, av @myamazingcyprus", DguVnGBx9wU: "Drönarflygning runt klippan, av @anesthesia.zip" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -819,8 +819,8 @@ export const placesSv = {
       desc: "Den största semesterbyn i Troodosbergen, på 1 100–1 200 meters höjd och cirka 9 km längs vägen från Troodostorget, i Limassoldistriktet. Den är en av vinbyarna och finns redan med bland byarna från lusignanernas och venetianernas tid. Husen och de gamla hotellen klättrar uppför sluttningen som raderna i en teater.",
       find: ["Kulturcentret, med gamla bilder av byn och en utställning om poeten Giorgos Seferis, som skrev om Platres", "En chokladverkstad och en äventyrspark med rep", "Ett vineri i Kato Platres, den nedre byn", "Starten på promenaden till Caledoniavattenfallet"],
       tip: "Flera leder ovanför byn, bland dem Kalidonia och Psilo Dentro – Pouziaris, har varit stängda av Skogsdepartementet sedan 17 december 2026 på grund av snö, frost och jordskred; de brukar öppna igen på våren.",
-      photos: "Ett foto av Platres en frostig vinterdag.",
-      posts: { CY3r9PBNszZ: "Frost i Platres, av @uniquecyprus_" },
+      photos: "Ett foto av Platres en frostig vinterdag och en reel från byn på hösten.",
+      posts: { CY3r9PBNszZ: "Frost i Platres, av @uniquecyprus_", DgSTY8as47Y: "Platres på hösten: kyrkan, gatan och tallskogen, av @visitcyprus.cy" },
     },
     "pedoulas": {
       name: "Pedoulas",

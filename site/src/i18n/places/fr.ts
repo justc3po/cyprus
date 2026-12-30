@@ -340,8 +340,8 @@ export const placesFr = {
       desc: "Une petite chapelle orthodoxe dans une grotte naturelle, sur une colline au-dessus de Protaras, dédiée aux Quarante Martyrs de Sébaste. Une histoire racontée sur cette grotte, mais aussi sur une autre grotte d'Agioi Saranta près de Xylofagou, veut que des ossements pris autrefois pour des reliques des saints aient été ceux d'hippopotames nains disparus.",
       find: ["Une porte bleue qui ouvre sur la grotte", "Des icônes et des cierges dans la roche", "Une petite coupole construite au-dessus de la grotte", "Une liturgie dans la grotte le jour de la fête, le 9 mars"],
       tip: "Ouverte toute l'année, sans horaires fixes.",
-      photos: "Un reel à l'intérieur de l'église rupestre.",
-      posts: { C_MtFXoId8_: "L'église rupestre et sa porte bleue, par @myamazingcyprus" },
+      photos: "Deux reels : l'intérieur de l'église rupestre et un vol de drone autour du rocher.",
+      posts: { C_MtFXoId8_: "L'église rupestre et sa porte bleue, par @myamazingcyprus", DguVnGBx9wU: "Un vol de drone autour du rocher, par @anesthesia.zip" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -817,8 +817,8 @@ export const placesFr = {
       desc: "Le plus grand village de villégiature du massif du Troodos, entre 1 100 et 1 200 m d'altitude et à environ 9 km par la route de la place de Troodos, dans le district de Limassol. Il fait partie des villages viticoles et figure déjà parmi les villages des époques lusignanne et vénitienne. Ses maisons et ses vieux hôtels s'étagent sur la pente comme les gradins d'un théâtre.",
       find: ["Le centre culturel, avec de vieilles photos du village et une exposition sur le poète Georges Séféris, qui a écrit sur Platres", "Un atelier de chocolat et un parc d'aventure dans les arbres", "Un domaine viticole à Kato Platres, le village du bas", "Le départ de la marche vers la cascade de Caledonia"],
       tip: "Plusieurs sentiers au-dessus du village, dont Kalidonia et Psilo Dentro – Pouziaris, sont fermés par le Département des forêts depuis le 17 décembre 2026 en raison de la neige, du gel et de glissements de terrain ; ils rouvrent généralement au printemps.",
-      photos: "Une photo de Platres par une journée de gel en hiver.",
-      posts: { CY3r9PBNszZ: "Le givre à Platres, par @uniquecyprus_" },
+      photos: "Une photo de Platres par un jour d'hiver glacial, et un reel du village en automne.",
+      posts: { CY3r9PBNszZ: "Le givre à Platres, par @uniquecyprus_", DgSTY8as47Y: "Platres en automne : l'église, la rue et la forêt de pins, par @visitcyprus.cy" },
     },
     "pedoulas": {
       name: "Pedoulas",

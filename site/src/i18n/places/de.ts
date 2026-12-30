@@ -343,8 +343,8 @@ export const placesDe = {
       desc: "Eine kleine orthodoxe Kapelle in einer natürlichen Höhle auf einem Hügel oberhalb von Protaras, den Vierzig Märtyrern von Sebaste geweiht. Eine Geschichte, die man von dieser Höhle, aber auch von einer anderen Agioi-Saranta-Höhle bei Xylofagou erzählt, besagt, dass Knochen, die man einst für Reliquien der Heiligen hielt, von ausgestorbenen Zwergflusspferden stammten.",
       find: ["Eine blaue Tür in die Höhle", "Ikonen und Kerzen im Fels", "Eine kleine Kuppel über der Höhle", "Eine Liturgie in der Höhle am Festtag, dem 9. März"],
       tip: "Das ganze Jahr geöffnet, ohne feste Zeiten.",
-      photos: "Ein Reel aus der Höhlenkirche.",
-      posts: { C_MtFXoId8_: "Die Höhlenkirche und ihre blaue Tür, von @myamazingcyprus" },
+      photos: "Zwei Reels: aus der Höhlenkirche und ein Drohnenflug um den Felsen.",
+      posts: { C_MtFXoId8_: "Die Höhlenkirche und ihre blaue Tür, von @myamazingcyprus", DguVnGBx9wU: "Drohnenflug um den Felsen, von @anesthesia.zip" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -820,8 +820,8 @@ export const placesDe = {
       desc: "Das größte Feriendorf im Troodos-Gebirge, auf 1.100–1.200 m und etwa 9 km auf der Straße vom Troodos-Platz, im Bezirk Limassol. Es gehört zu den Weindörfern und wird schon unter den Dörfern der Lusignan- und Venezianerzeit aufgeführt. Seine Häuser und alten Hotels steigen den Hang hinauf wie die Ränge eines Theaters.",
       find: ["Das Kulturzentrum mit alten Fotos des Dorfes und einer Ausstellung über den Dichter Giorgos Seferis, der über Platres schrieb", "Eine Schokoladenwerkstatt und ein Hochseilgarten", "Ein Weingut in Kato Platres, dem unteren Dorf", "Der Beginn des Wegs zum Caledonia-Wasserfall"],
       tip: "Mehrere Wege oberhalb des Dorfes, darunter Kalidonia und Psilo Dentro – Pouziaris, sind seit dem 17. Dezember 2026 von der Forstbehörde wegen Schnee, Frost und Erdrutschen gesperrt; meist werden sie im Frühjahr wieder geöffnet.",
-      photos: "Ein Foto von Platres an einem frostigen Wintertag.",
-      posts: { CY3r9PBNszZ: "Frost in Platres, von @uniquecyprus_" },
+      photos: "Ein Foto von Platres an einem frostigen Wintertag und ein Reel vom Dorf im Herbst.",
+      posts: { CY3r9PBNszZ: "Frost in Platres, von @uniquecyprus_", DgSTY8as47Y: "Platres im Herbst: die Kirche, die Straße und der Kiefernwald, von @visitcyprus.cy" },
     },
     "pedoulas": {
       name: "Pedoulas",

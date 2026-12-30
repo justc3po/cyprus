@@ -361,8 +361,8 @@ export const placesEn = {
       desc: "A small Orthodox chapel inside a natural cave on a hill above Protaras, dedicated to the Forty Martyrs of Sebaste. A story told of this cave, and also of another Agioi Saranta cave near Xylofagou, says bones once taken for the saints' relics were those of extinct dwarf hippos.",
       find: ["A blue door into the cave", "Icons and candles in the rock", "A small dome built over the cave", "A liturgy in the cave on the feast day, 9 March"],
       tip: "Open all year with no set hours.",
-      photos: "A reel inside the cave church.",
-      posts: { C_MtFXoId8_: "The cave church and its blue door, by @myamazingcyprus" },
+      photos: "Two reels: inside the cave church, and a drone flight around the rock.",
+      posts: { C_MtFXoId8_: "The cave church and its blue door, by @myamazingcyprus", DguVnGBx9wU: "A drone flight around the rock, by @anesthesia.zip" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -838,8 +838,8 @@ export const placesEn = {
       desc: "The largest resort village in the Troodos mountains, at 1,100–1,200 m and about 9 km by road from Troodos Square, in the Limassol district. It is one of the wine villages and is already listed among the villages of the Lusignan and Venetian periods. Its houses and old hotels climb the slope like the seats of a theatre.",
       find: ["The Cultural Centre, with old photos of the village and an exhibition on the poet Giorgos Seferis, who wrote about Platres", "A chocolate workshop and a rope adventure park", "A winery in Kato Platres, the lower village", "The start of the walk to Caledonia Waterfall"],
       tip: "Several trails above the village, among them Kalidonia and Psilo Dentro – Pouziaris, have been closed by the Department of Forests since 17 December 2026 because of snow, frost and landslides; they usually reopen in spring.",
-      photos: "A photo of Platres on a frosty winter day.",
-      posts: { CY3r9PBNszZ: "Frost in Platres, by @uniquecyprus_" },
+      photos: "A photo of Platres on a frosty winter day, and a reel of the village in autumn.",
+      posts: { CY3r9PBNszZ: "Frost in Platres, by @uniquecyprus_", DgSTY8as47Y: "Platres in autumn: the church, the street and the pine forest, by @visitcyprus.cy" },
     },
     "pedoulas": {
       name: "Pedoulas",

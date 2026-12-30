@@ -351,8 +351,8 @@ export const placesPl = {
       desc: "Mała prawosławna kaplica w naturalnej jaskini na wzgórzu nad Protaras, poświęcona Czterdziestu Męczennikom z Sebasty. Według opowieści, którą wiąże się z tą jaskinią, ale też z inną jaskinią Agioi Saranta koło Xylofagou, kości uważane niegdyś za relikwie świętych okazały się kośćmi wymarłych hipopotamów karłowatych.",
       find: ["Niebieskie drzwi do jaskini", "Ikony i świece w skale", "Mała kopuła zbudowana nad jaskinią", "Liturgia w jaskini w dniu święta, 9 marca"],
       tip: "Otwarta przez cały rok, bez stałych godzin.",
-      photos: "Rolka z wnętrza jaskiniowej kaplicy.",
-      posts: { C_MtFXoId8_: "Jaskiniowa kaplica i jej niebieskie drzwi – @myamazingcyprus" },
+      photos: "Dwie rolki: z wnętrza jaskiniowej kaplicy i lot drona wokół skały.",
+      posts: { C_MtFXoId8_: "Jaskiniowa kaplica i jej niebieskie drzwi – @myamazingcyprus", DguVnGBx9wU: "Lot drona wokół skały – @anesthesia.zip" },
     },
     "green-bay-protaras": {
       name: "Green Bay, Protaras",
@@ -828,8 +828,8 @@ export const placesPl = {
       desc: "Największa wioska wypoczynkowa w górach Troodos, na wysokości 1100–1200 m i około 9 km drogą od placu Troodos, w dystrykcie Limassolu. Należy do wiosek winiarskich i figuruje już wśród wiosek z czasów Lusignanów i Wenecjan. Jej domy i stare hotele wspinają się po zboczu jak rzędy w teatrze.",
       find: ["Centrum Kultury ze starymi zdjęciami wioski i wystawą o poecie Jorgosie Seferisie, który pisał o Platres", "Pracownia czekolady i park linowy", "Winiarnia w Kato Platres, dolnej wiosce", "Początek spaceru do wodospadu Caledonia"],
       tip: "Kilka szlaków nad wioską, m.in. Kalidonia i Psilo Dentro – Pouziaris, Departament Leśnictwa zamknął 17 grudnia 2026 roku z powodu śniegu, mrozu i osuwisk; zwykle otwiera się je ponownie wiosną.",
-      photos: "Zdjęcie Platres w mroźny zimowy dzień.",
-      posts: { CY3r9PBNszZ: "Szron w Platres – @uniquecyprus_" },
+      photos: "Zdjęcie Platres w mroźny zimowy dzień i rolka z wioski jesienią.",
+      posts: { CY3r9PBNszZ: "Szron w Platres – @uniquecyprus_", DgSTY8as47Y: "Platres jesienią: cerkiew, ulica i las sosnowy – @visitcyprus.cy" },
     },
     "pedoulas": {
       name: "Pedoulas",
