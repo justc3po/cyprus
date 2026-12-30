@@ -50,6 +50,9 @@ Google's enhanced measurement still sends its own `click` (outbound links), `scr
    undoes it) and accept cookies. Those devices then send `traffic_type=internal`. Admin → Data filters → "Internal
    traffic" has been Active since 28 Dec 2026: their events are dropped and do not reach any report (data from
    before that day still includes team visits).
+   From 30 Dec 2026 a marked device also sends nothing to Cloudflare Web Analytics (a script at the top of
+   `layouts/Base.astro` drops the beacon's calls to `/cdn-cgi/rum`). That part needs no cookie consent: opening
+   `?team=1` once is enough.
 
 ## Reading a journey
 

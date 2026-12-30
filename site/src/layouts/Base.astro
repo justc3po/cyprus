@@ -58,6 +58,29 @@ const homes = Object.fromEntries(LANGS.map((l) => [l.code, `${BASE}${l.code === 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    {/* Team devices (marked once with ?team=1, unmarked with ?team=0; see teamFlag in lib/track.ts) send nothing to
+        Cloudflare Web Analytics, whose beacon Cloudflare adds to every page, so its counts are visitors only. It has to
+        run before that beacon loads, and with or without the cookie consent, since the beacon does not ask for one. */}
+    <script is:inline>(function () {
+      try {
+        var t = new URLSearchParams(location.search).get("team");
+        if (t === "1") localStorage.setItem("lc-team", "1");
+        if (t === "0") localStorage.removeItem("lc-team");
+        if (localStorage.getItem("lc-team") !== "1") return;
+      } catch (e) { return; }
+      var rum = function (u) { return /\/cdn-cgi\/rum/.test(String(u && u.url ? u.url : u)); };
+      if (navigator.sendBeacon) {
+        var beacon = navigator.sendBeacon.bind(navigator);
+        navigator.sendBeacon = function (u, d) { return rum(u) ? true : beacon(u, d); };
+      }
+      if (window.fetch) {
+        var f = window.fetch;
+        window.fetch = function (i) { return rum(i) ? Promise.resolve(new Response(null, { status: 204 })) : f.apply(this, arguments); };
+      }
+      var open = XMLHttpRequest.prototype.open, send = XMLHttpRequest.prototype.send;
+      XMLHttpRequest.prototype.open = function (m, u) { this.lcRum = rum(u); return open.apply(this, arguments); };
+      XMLHttpRequest.prototype.send = function () { if (!this.lcRum) return send.apply(this, arguments); };
+    })();</script>
     {/* A page with a header band has no serif text on the first screen: the photo gets that bandwidth. */}
     {[...new Set(preload ?? (Astro.slots.has("top") ? [capsFont, bodyFont] : [serifFont, capsFont, bodyFont]))].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <title>{title}</title>
