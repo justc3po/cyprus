@@ -78,6 +78,27 @@ export const GET: APIRoute = ({ site }) => {
       `- [${DP.en.index.h1}](${a(urlDp("en"))}): ${DP.en.index.desc(indexVals("en"))}`,
       ...HOTELS.map((h) => `  - [${h.name}](${a(urlHotel("en", h))}): ${townName(h.town, "en")}, ${h.price.adult != null ? `${eur(h.price.adult, "en")} per adult` : h.price.pair != null ? `${eur(h.price.pair, "en")} for two` : "price on request"} (${h.price.from === "site" ? "hotel's website" : "by phone"}, ${h.price.checked}); ${ht(h, "en").kicker}`),
     ] : []),
+    ...(SPOTS_PUB.length ? [
+      "",
+      "## Places to visit",
+      `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
+      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(urlSpot("en", s.id))}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
+    ] : []),
+    ...(GUIDES.length ? [
+      "",
+      "## Guides",
+      `- [${GD.en.index.h1}](${a(urlGuides("en"))}): ${GD.en.index.desc}`,
+      ...GUIDES.map((g) => `- [${gdt(g, "en").h1}](${a(urlGuide("en", g))}): ${gdt(g, "en").desc}`),
+    ] : []),
+    ...(STOWNS.length ? [
+      "",
+      "## Spas, hammams, banyas and saunas",
+      `- [${SP.en.index.h1}](${a(urlSpa("en"))}): ${SP.en.index.desc}`,
+      ...STOWNS.flatMap((q) => [
+        `- [${stt(q, "en").h1}](${a(urlSTown("en", q.slug))}): ${stt(q, "en").desc}`,
+        ...inSTown(q.slug).map((c) => `  - [${c.name}](${a(urlS("en", c))}): ${spt(c, "en").kicker}`),
+      ]),
+    ] : []),
     ...(CAFES.length ? [
       "",
       "## Cafés, coffee shops and bakeries",
@@ -97,21 +118,6 @@ export const GET: APIRoute = ({ site }) => {
       ...BAREAS.flatMap((q) => [
         `- [${bat(q, "en").h1}](${a(urlBArea("en", q.slug))}): ${bat(q, "en").desc}`,
         ...inBArea(q.slug).map((b) => `  - [${b.name}](${a(urlBeach("en", b))}): ${bet(b, "en").kicker}; ${BE.en.ui.surfaces[b.surface].toLowerCase()}${b.blueFlag ? `, Blue Flag ${b.blueFlag}` : ""} ([map](${beachMaps(b)}))`),
-      ]),
-    ] : []),
-    ...(SPOTS_PUB.length ? [
-      "",
-      "## Places to visit",
-      `- [${PL.en.index.h1}](${a(urlPlaces("en"))}): ${PL.en.index.desc(indexV("en"))}`,
-      ...REGIONS.flatMap((r) => inRegion(r).map((s) => `  - [${st(s, "en").name}](${a(urlSpot("en", s.id))}): ${PL.en.ui.regions[r]}; ${st(s, "en").kicker} ([map](${spotMaps(s)}))`)),
-    ] : []),
-    ...(STOWNS.length ? [
-      "",
-      "## Spas, hammams, banyas and saunas",
-      `- [${SP.en.index.h1}](${a(urlSpa("en"))}): ${SP.en.index.desc}`,
-      ...STOWNS.flatMap((q) => [
-        `- [${stt(q, "en").h1}](${a(urlSTown("en", q.slug))}): ${stt(q, "en").desc}`,
-        ...inSTown(q.slug).map((c) => `  - [${c.name}](${a(urlS("en", c))}): ${spt(c, "en").kicker}`),
       ]),
     ] : []),
     ...(GCLUBS.length ? [
@@ -189,12 +195,6 @@ export const GET: APIRoute = ({ site }) => {
       "Bars on a roof, a top floor or a terrace with a wide view that take guests from outside: floor, hours, food, dress code and whether they are open in winter. Sources are listed on each page; no ratings.",
       `- [${RB.en.index.h1}](${a(urlRoofs("en"))}): ${RB.en.index.desc(String(BARS.length))}`,
       ...BARS.map((q) => `- [${q.name}](${a(urlBar("en", q))}): ${roofT(q, "en").kicker}. ${roofT(q, "en").desc}`),
-    ] : []),
-    ...(GUIDES.length ? [
-      "",
-      "## Guides",
-      `- [${GD.en.index.h1}](${a(urlGuides("en"))}): ${GD.en.index.desc}`,
-      ...GUIDES.map((g) => `- [${gdt(g, "en").h1}](${a(urlGuide("en", g))}): ${gdt(g, "en").desc}`),
     ] : []),
     "",
     "## Data",

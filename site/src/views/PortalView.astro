@@ -67,11 +67,12 @@ const entries = [
   { href: urlHome(lang), title: h.entries.weather.t, desc: h.entries.weather.d(F(PLACES.length)), photo: photo("weather-konnos") },
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
+  ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
+  ...(GD[lang] && GUIDES.length && img("places/agros") ? [{ href: urlGuides(lang), title: GD[lang].nav, desc: GD[lang].portal.d(F(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), photo: { src: img("places/agros"), alt: GD[lang].index.alt } }] : []),
+  ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
   ...(CF[lang] && CAFE_PAGES.length && img("cafes-coffee") ? [{ href: urlCafes(lang), title: CF[lang].nav, desc: CF[lang].portal.d(F(CAFES.length)), photo: { src: img("cafes-coffee"), alt: CF[lang].portal.alt } }] : []),
   ...(HO[lang] && STAYS.length && img("hotels-terrace") ? [{ href: urlHotels(lang), title: HO[lang].nav, desc: fill(HO[lang].portal.d, stayVals(lang)), photo: { src: img("hotels-terrace"), alt: HO[lang].portal.alt } }] : []),
   ...(BE[lang] && BEACH_PAGES.length && img("beaches-fig-tree-bay") ? [{ href: urlBeaches(lang), title: BE[lang].nav, desc: BE[lang].portal.d(F(BEACHES.length)), photo: { src: img("beaches-fig-tree-bay"), alt: BE[lang].portal.alt } }] : []),
-  ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
-  ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
   ...(GO[lang] && GOLF_PAGES.length && img("golf-course") ? [{ href: urlGolf(lang), title: GO[lang].nav, desc: GO[lang].portal.d(F(GCLUBS.length)), photo: { src: img("golf-course"), alt: GO[lang].portal.alt } }] : []),
   ...(HK[lang] && HIKES_PUB.length ? [{ href: urlHikes(lang), title: HK[lang].nav, desc: h.entries.hikes.d(F(HIKES_PUB.length)), photo: photo("hikes-akamas") }] : []),
   ...(WP[lang] && PARK_PAGES.length && img("parks-slides") ? [{ href: urlParks(lang), title: WP[lang].nav, desc: WP[lang].portal.d(F(PARKS.length + LINKED.length)), photo: { src: img("parks-slides"), alt: WP[lang].portal.alt } }] : []),
@@ -82,7 +83,6 @@ const entries = [
   ...(NT[lang] && NIGHT_PAGES.length && img("night-ayia-napa") ? [{ href: urlNight(lang), title: NT[lang].nav, desc: NT[lang].portal.d(F(VENUES.length)), photo: { src: img("night-ayia-napa"), alt: NT[lang].portal.alt } }] : []),
   ...(BB[lang] && BEER_PAGES.length && img("beer-jugs") ? [{ href: urlBeer(lang), title: BB[lang].nav, desc: BB[lang].portal.d(F(PUBS.length)), photo: { src: img("beer-jugs"), alt: BB[lang].portal.alt } }] : []),
   ...(RB[lang] && ROOF_PAGES.length && img("rooftops-evening") ? [{ href: urlRoofs(lang), title: RB[lang].nav, desc: RB[lang].portal.d(F(BARS.length)), photo: { src: img("rooftops-evening"), alt: RB[lang].portal.alt } }] : []),
-  ...(GD[lang] && GUIDES.length && img("places/agros") ? [{ href: urlGuides(lang), title: GD[lang].nav, desc: GD[lang].portal.d(F(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), photo: { src: img("places/agros"), alt: GD[lang].index.alt } }] : []),
 ];
 // One block per section under the tiles, in the tiles' order: what the section holds, one big number, and links
 // straight into its towns, airports or areas (so crawlers and people reach every landing from the home page).

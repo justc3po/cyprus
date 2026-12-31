@@ -59,6 +59,18 @@ const t = T[lang];
           <p class="fh"><a href={urlDp(lang)}>{DP[lang].nav}</a></p>
           <ul><li><a href={urlDp(lang)}>{DP[lang].index.h1}</a></li></ul>
         </div>}
+        {PL[lang] && SPOTS_PUB.length > 0 && <div>
+          <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
+          <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
+        </div>}
+        {GD[lang] && GUIDES.length > 0 && <div>
+          <p class="fh"><a href={urlGuides(lang)}>{GD[lang].nav}</a></p>
+          <ul>{GUIDES.map((q) => <li><a href={urlGuide(lang, q)}>{gdt(q, lang).crumb}</a></li>)}</ul>
+        </div>}
+        {SP[lang] && STOWNS.length > 0 && <div>
+          <p class="fh"><a href={urlSpa(lang)}>{SP[lang].nav}</a></p>
+          <ul>{STOWNS.map((q) => <li><a href={urlSTown(lang, q.slug)}>{stt(q, lang).h1}</a></li>)}</ul>
+        </div>}
         {CF[lang] && CAFE_TOWNS.length > 0 && <div>
           <p class="fh"><a href={urlCafes(lang)}>{CF[lang].nav}</a></p>
           <ul>{CAFE_TOWNS.map((q) => <li><a href={`${urlCafes(lang)}#area-${q.slug}`}>{areaLabel(q, lang)}</a></li>)}</ul>
@@ -70,14 +82,6 @@ const t = T[lang];
         {BE[lang] && BAREAS.length > 0 && <div>
           <p class="fh"><a href={urlBeaches(lang)}>{BE[lang].nav}</a></p>
           <ul>{BAREAS.map((q) => <li><a href={urlBArea(lang, q.slug)}>{bat(q, lang).h1}</a></li>)}</ul>
-        </div>}
-        {PL[lang] && SPOTS_PUB.length > 0 && <div>
-          <p class="fh"><a href={urlPlaces(lang)}>{PL[lang].nav}</a></p>
-          <ul>{REGIONS.filter((r) => inRegion(r).length).map((r) => <li><a href={`${urlPlaces(lang)}#area-${r}`}>{PL[lang].ui.regions[r]}</a></li>)}</ul>
-        </div>}
-        {SP[lang] && STOWNS.length > 0 && <div>
-          <p class="fh"><a href={urlSpa(lang)}>{SP[lang].nav}</a></p>
-          <ul>{STOWNS.map((q) => <li><a href={urlSTown(lang, q.slug)}>{stt(q, lang).h1}</a></li>)}</ul>
         </div>}
         {GO[lang] && GCLUBS.length > 0 && <div>
           <p class="fh"><a href={urlGolf(lang)}>{GO[lang].nav}</a></p>
@@ -118,10 +122,6 @@ const t = T[lang];
         {RB[lang] && BARS.length > 0 && <div>
           <p class="fh"><a href={urlRoofs(lang)}>{RB[lang].nav}</a></p>
           <ul>{ROOF_AREAS.filter((a) => inRoofArea(a).length).map((a) => <li><a href={`${urlRoofs(lang)}#area-${a}`}>{RB[lang].ui.areas[a]}</a></li>)}</ul>
-        </div>}
-        {GD[lang] && GUIDES.length > 0 && <div>
-          <p class="fh"><a href={urlGuides(lang)}>{GD[lang].nav}</a></p>
-          <ul>{GUIDES.map((q) => <li><a href={urlGuide(lang, q)}>{gdt(q, lang).crumb}</a></li>)}</ul>
         </div>}
         <div>
           <p class="fh">{t.ui.about}</p>
