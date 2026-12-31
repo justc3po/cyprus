@@ -496,7 +496,7 @@ export const placesSv = {
       find: ["Stränderna Krioneri, Omega och Apothikes", "En fiskehamn och färsk fisk på tavernorna", "Kapellet Panagia Galoktisti, med väggmålningar från 1100- och 1300-talen", "En ek på byns torg, planterad 1898"],
       tip: "Kustvägen från Polis via Argaka är vacker men långsam. En gränsövergång nära byn, öppnad 2010, förbinder den med Nicosia genom norra delen av ön.",
       photos: "En reel från byn och dess hamn.",
-      posts: { "DhGiTp4x8zr": "Den medeltida borgen på kullen ovanför Kato Pyrgos, en gammal utkiksplats, från drönare, av @mr_droner_cy", DHfh2pBtg8q: "Den lugna kusten och hamnen i Kato Pyrgos, av @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Troulli, det gamla vakttornet av sten på kullen ovanför Kato Pyrgos, från drönare, av @mr_droner_cy", DHfh2pBtg8q: "Den lugna kusten och hamnen i Kato Pyrgos, av @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",

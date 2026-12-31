@@ -494,7 +494,7 @@ export const placesFr = {
       find: ["Les plages de Krioneri, d'Omega et d'Apothikes", "Un abri de pêche et du poisson frais dans les tavernes", "La chapelle de la Panagia Galoktisti, avec des peintures murales des XIIe et XIVe siècles", "Un chêne sur la place du village, planté en 1898"],
       tip: "La route côtière depuis Polis par Argaka est belle mais lente. Un point de passage près du village, ouvert en 2010, le relie à Nicosie par le nord.",
       photos: "Un reel du village et de son port.",
-      posts: { "DhGiTp4x8zr": "Le château médiéval sur la colline au-dessus de Kato Pyrgos, un ancien poste de guet, filmé par drone, par @mr_droner_cy", DHfh2pBtg8q: "La côte tranquille et le port de Kato Pyrgos, par @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Troulli, l'ancienne tour de guet en pierre sur la colline au-dessus de Kato Pyrgos, filmée par drone, par @mr_droner_cy", DHfh2pBtg8q: "La côte tranquille et le port de Kato Pyrgos, par @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",

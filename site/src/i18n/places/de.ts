@@ -497,7 +497,7 @@ export const placesDe = {
       find: ["Die Strände Krioneri, Omega und Apothikes", "Ein Fischerhafen und frischer Fisch in den Tavernen", "Die Kapelle Panagia Galoktisti mit Wandmalereien aus dem 12. und 14. Jahrhundert", "Eine Eiche auf dem Dorfplatz, 1898 gepflanzt"],
       tip: "Die Küstenstraße von Polis über Argaka ist landschaftlich schön, aber langsam. Ein 2010 geöffneter Übergang nahe dem Dorf verbindet es über den Norden mit Nikosia.",
       photos: "Ein Reel vom Dorf und seinem Hafen.",
-      posts: { "DhGiTp4x8zr": "Die mittelalterliche Burg auf dem Hügel über Kato Pyrgos, ein alter Wachposten, aus der Drohne, von @mr_droner_cy", DHfh2pBtg8q: "Die ruhige Küste und der Hafen von Kato Pyrgos, von @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Troulli, der alte steinerne Wachturm auf dem Hügel über Kato Pyrgos, aus der Drohne, von @mr_droner_cy", DHfh2pBtg8q: "Die ruhige Küste und der Hafen von Kato Pyrgos, von @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",

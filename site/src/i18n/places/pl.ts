@@ -505,7 +505,7 @@ export const placesPl = {
       find: ["Plaże Krioneri, Omega i Apothikes", "Przystań rybacka i świeże ryby w tawernach", "Kaplica Panagia Galoktisti z malowidłami ściennymi z XII i XIV wieku", "Dąb na placu wioski, zasadzony w 1898 roku"],
       tip: "Nadmorska droga z Polis przez Argakę jest malownicza, ale powolna. Przejście graniczne koło wioski, otwarte w 2010 roku, łączy ją z Nikozją przez północ wyspy.",
       photos: "Rolka z wioski i jej przystani.",
-      posts: { "DhGiTp4x8zr": "Średniowieczny zamek na wzgórzu nad Kato Pyrgos, dawny punkt obserwacyjny, z drona – @mr_droner_cy", DHfh2pBtg8q: "Spokojne wybrzeże i przystań w Kato Pyrgos – @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Troulli, stara kamienna wieża strażnicza na wzgórzu nad Kato Pyrgos, z drona – @mr_droner_cy", DHfh2pBtg8q: "Spokojne wybrzeże i przystań w Kato Pyrgos – @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",

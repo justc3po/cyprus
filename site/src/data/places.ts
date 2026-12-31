@@ -498,6 +498,8 @@ export const SPOTS: Spot[] = [
     sources: [
       { name: "Visit Cyprus — Kato Pyrgos village", url: "https://www.visitcyprus.com/?p=472744" },
       { name: "Visit Nicosia — Nicosia's beach in Kato Pyrgos", url: "https://visitnicosia.com.cy/nicosia-beach-in-kato-pyrgos/" },
+      { name: "Cyprus Alive — Pyrgos Tyllirias (Troulli, the name of the village)", url: "https://cyprusalive.com/village/nicosia-pyrgos-tyllirias" },
+      { name: "OpenStreetMap — medieval tower and lookout (Troulli)", url: "https://www.openstreetmap.org/way/894281085" },
       { name: "Wikipedia — Kato Pyrgos", url: "https://en.wikipedia.org/wiki/Kato_Pyrgos" },
     ],
   },

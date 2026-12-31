@@ -515,7 +515,7 @@ export const placesEn = {
       find: ["Krioneri, Omega and Apothikes beaches", "A fishing shelter and fresh fish in the tavernas", "The chapel of Panagia Galoktisti, with 12th- and 14th-century wall paintings", "An oak tree in the village square, planted in 1898"],
       tip: "The coast road from Polis through Argaka is scenic but slow. A crossing point near the village, opened in 2010, connects it with Nicosia through the north.",
       photos: "A reel of the village and its harbour.",
-      posts: { "DhGiTp4x8zr": "The medieval castle on the hill above Kato Pyrgos, an old lookout post, seen from a drone, by @mr_droner_cy", DHfh2pBtg8q: "The quiet coast and harbour of Kato Pyrgos, by @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Troulli, the old stone lookout tower on the hill above Kato Pyrgos, seen from a drone, by @mr_droner_cy", DHfh2pBtg8q: "The quiet coast and harbour of Kato Pyrgos, by @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",

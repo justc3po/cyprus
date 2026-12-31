@@ -501,7 +501,7 @@ export const placesRo = {
       find: ["Plajele Krioneri, Omega și Apothikes", "Un adăpost pentru bărcile de pescari și pește proaspăt în taverne", "Capela Panagia Galoktisti, cu picturi murale din secolele XII și XIV", "Un stejar în piața satului, plantat în 1898"],
       tip: "Drumul de coastă de la Polis prin Argaka e pitoresc, dar lent. Un punct de trecere de lângă sat, deschis în 2010, îl leagă de Nicosia prin nord.",
       photos: "Un reel cu satul și portul lui.",
-      posts: { "DhGiTp4x8zr": "Castelul medieval de pe dealul de deasupra satului Kato Pyrgos, un vechi post de observație, filmat cu drona, de @mr_droner_cy", DHfh2pBtg8q: "Coasta liniștită și portul din Kato Pyrgos, de @chooseyourcyprus" },
+      posts: { "DhGiTp4x8zr": "Troulli, vechiul turn de veghe din piatră de pe dealul de deasupra satului Kato Pyrgos, filmat cu drona, de @mr_droner_cy", DHfh2pBtg8q: "Coasta liniștită și portul din Kato Pyrgos, de @chooseyourcyprus" },
     },
     "argaka": {
       name: "Argaka",

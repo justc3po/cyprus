@@ -496,7 +496,7 @@ export const placesHu = {
       find: ["A Krioneri, az Omega és az Apothikes strand", "Halászmenedék és friss hal a tavernákban", "A Panagia Galoktisti-kápolna 12. és 14. századi falfestményekkel", "Tölgyfa a falu terén, 1898-ban ültették"],
       tip: "A Polis felől Argaka falun át vezető parti út festői, de lassú. A falu közelében 2010-ben megnyitott átkelőhely az északi részen át köti össze Nicosia városával.",
       photos: "Egy reel a faluról és a kikötőjéről.",
-      posts: { "DhGiTp4x8zr": "A középkori vár a Kato Pyrgos feletti dombon, egykori őrhely, drónról, @mr_droner_cy bejegyzése", DHfh2pBtg8q: "Kato Pyrgos csendes partja és kikötője, @chooseyourcyprus bejegyzése" },
+      posts: { "DhGiTp4x8zr": "Troulli, a régi kő őrtorony a Kato Pyrgos feletti dombon, drónról, @mr_droner_cy bejegyzése", DHfh2pBtg8q: "Kato Pyrgos csendes partja és kikötője, @chooseyourcyprus bejegyzése" },
     },
     "argaka": {
       name: "Argaka",
