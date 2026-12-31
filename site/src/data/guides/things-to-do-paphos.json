@@ -265,6 +265,18 @@
       "date": "2026-12"
     },
     {
+      "kind": "map",
+      "name": "Google Maps: White Rocks (Λευκοί Βράχοι), Peyia, guests' photos and reviews",
+      "url": "https://maps.google.com/?cid=14498073935665310668",
+      "date": "2026-12-31"
+    },
+    {
+      "kind": "guide",
+      "name": "komoot: White rock formations, Peyia coast",
+      "url": "https://www.komoot.com/highlight/4380352",
+      "date": "2026-12-31"
+    },
+    {
       "kind": "official",
       "name": "Department of Antiquities: Agios Georgios, Pegeia",
       "url": "https://www.culture.gov.cy/dmculture/da/da.nsf/All/969DA3E3446EF4C3C225719B003BF3AB?OpenDocument",
@@ -314,7 +326,7 @@
     }
   ],
   "date": "2026-12-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "text": {
     "en": {
       "crumb": "Things to do in Paphos",
@@ -384,6 +396,10 @@
             {
               "t": "The Sea Caves. Arches in white rock",
               "d": "North of the resort the low cliffs are full of caves and arches. Walk along the top, but keep back from the edge: the sea has hollowed the rock from below and there are no railings. Going inside the caves without a permit has been banned since March 2026."
+            },
+            {
+              "t": "White Rocks. A swimming cove in the white cliffs",
+              "d": "About 1.8 km north of the Edro III, between the Sea Caves and Kafizis beach, the sea has worn the limestone into smooth white boulders, layered ledges and flat slabs, with a patch of sand and clear, shallow water between them. On calm days people swim and snorkel here, and in the evening photographers come for the sunset. Nothing is built: no shade, no lifeguard, no toilets. You climb down over rock, so wear water shoes, and do not swim into the caves."
             },
             {
               "t": "The Edro III. A ship on the rocks",
@@ -815,6 +831,10 @@
               "d": "Βόρεια από το θέρετρο οι χαμηλοί γκρεμοί είναι γεμάτοι σπηλιές και αψίδες. Περπατήστε από πάνω, αλλά μείνετε μακριά από την άκρη: η θάλασσα έχει φάει τον βράχο από κάτω, και κάγκελα δεν υπάρχουν. Από τον Μάρτιο του 2026 απαγορεύεται να μπαίνετε στις σπηλιές χωρίς άδεια."
             },
             {
+              "t": "Λευκοί Βράχοι. Ένας κολπίσκος για μπάνιο στους λευκούς γκρεμούς",
+              "d": "Περίπου 1,8 χλμ. βόρεια του Edro III, ανάμεσα στις Θαλάσσιες Σπηλιές και την παραλία του Καφίζη, η θάλασσα έχει λειάνει τον ασβεστόλιθο σε στρογγυλούς λευκούς βράχους, στρωματωμένα πεζούλια και επίπεδες πλάκες, με λίγη άμμο και καθαρά, ρηχά νερά ανάμεσά τους. Τις ήρεμες μέρες ο κόσμος κολυμπά και κάνει σνόρκελ, και το απόγευμα έρχονται φωτογράφοι για το ηλιοβασίλεμα. Δεν υπάρχει τίποτα χτισμένο: ούτε σκιά, ούτε ναυαγοσώστης, ούτε τουαλέτες. Κατεβαίνετε πάνω από βράχια, οπότε φορέστε παπούτσια θαλάσσης, και μην κολυμπάτε μέσα στις σπηλιές."
+            },
+            {
               "t": "Το Edro III. Ένα πλοίο πάνω στα βράχια",
               "d": "Αυτό το φορτηγό πλοίο προσάραξε σε μια καταιγίδα τον Δεκέμβριο του 2011 και από τότε μένει λίγα μέτρα από την ακτή. Βρίσκεται προς τα δυτικά, οπότε ο ήλιος δύει ακριβώς πίσω του όλους τους μήνες. Μην ανεβαίνετε πάνω του: το ατσάλι έχει σαπίσει από τη σκουριά."
             },
@@ -1242,6 +1262,10 @@
             {
               "t": "Морские пещеры. Арки в белой скале",
               "d": "К северу от курорта невысокие обрывы полны пещер и арок. Гуляйте поверху, но держитесь подальше от края: море подмыло скалу снизу, а ограждений нет. С марта 2026 года заходить в пещеры без разрешения запрещено."
+            },
+            {
+              "t": "White Rocks. Бухточка для купания в белых скалах",
+              "d": "Примерно в 1,8 км к северу от Edro III, между Морскими пещерами и пляжем Кафизис, море отполировало известняк в гладкие белые валуны, слоистые уступы и плоские плиты, а между ними пятачок песка и прозрачная мелкая вода. В тихую погоду здесь купаются и плавают с маской, а вечером приходят фотографы снимать закат. Ничего не построено: нет тени, спасателей и туалетов. Спускаться приходится по камням, так что наденьте коралловые тапочки и не заплывайте в пещеры."
             },
             {
               "t": "Edro III. Корабль на камнях",
@@ -1673,6 +1697,10 @@
               "d": "צפונית לאזור הנופש הצוקים הנמוכים מלאים במערות ובקשתות. לכו למעלה, לאורך הצוק, אבל התרחקו מהקצה: הים חלל את הסלע מלמטה, ואין מעקות. מאז מרץ 2026 אסור להיכנס למערות בלי היתר."
             },
             {
+              "t": "וייט רוקס. מפרצון לרחצה בצוקים הלבנים",
+              "d": "כ־1.8 ק\"מ צפונית ל־Edro III, בין מערות הים לחוף Kafizis, הים שחק את אבן הגיר לסלעים לבנים וחלקים, למדפים בשכבות ולמשטחים שטוחים, ובין לבין כתם חול ומים צלולים ורדודים. בימים רגועים שוחים כאן ועושים שנורקלינג, ובערב באים צלמים לשקיעה. אין כאן שום מבנה: אין צל, אין מציל ואין שירותים. יורדים על סלעים, אז נעלו נעלי מים, ואל תשחו לתוך המערות."
+            },
+            {
               "t": "ה־Edro III. ספינה על הסלעים",
               "d": "ספינת המשא הזאת עלתה על שרטון בסערה בדצמבר 2011, ומאז היא עומדת כמה מטרים מהחוף. היא נמצאת במערב, ולכן השמש שוקעת ממש מאחוריה בכל חודשי השנה. אל תטפסו עליה: הפלדה מחלידה לגמרי."
             },
@@ -2100,6 +2128,10 @@
             {
               "t": "Morskie jaskinie. Łuki w białej skale",
               "d": "Na północ od kurortu niskie klify są pełne jaskiń i łuków. Chodź po górze, ale trzymaj się z dala od krawędzi: morze wydrążyło skałę od spodu, a barierek nie ma. Od marca 2026 roku wchodzenie do jaskiń bez zezwolenia jest zakazane."
+            },
+            {
+              "t": "White Rocks. Zatoczka do kąpieli w białych klifach",
+              "d": "Około 1,8 km na północ od Edro III, między Morskimi jaskiniami a plażą Kafizis, morze wygładziło wapień w białe głazy, warstwowe półki i płaskie płyty, a między nimi jest skrawek piasku i czysta, płytka woda. W spokojne dni ludzie pływają tu i nurkują z rurką, a wieczorem przychodzą fotografowie na zachód słońca. Nic tu nie zbudowano: nie ma cienia, ratownika ani toalet. Schodzi się po skałach, więc załóż buty do wody i nie wpływaj do jaskiń."
             },
             {
               "t": "Edro III. Statek na skałach",
@@ -2531,6 +2563,10 @@
               "d": "Nördlich des Ferienorts sind die niedrigen Klippen voller Höhlen und Bögen. Oben entlanggehen, aber Abstand zur Kante halten: Das Meer hat den Fels von unten ausgehöhlt, und Geländer gibt es keine. Seit März 2026 ist es verboten, ohne Genehmigung in die Höhlen zu gehen."
             },
             {
+              "t": "White Rocks. Eine Badebucht in den weißen Klippen",
+              "d": "Etwa 1,8 km nördlich der Edro III, zwischen den Meereshöhlen und dem Strand von Kafizis, hat das Meer den Kalkstein zu glatten weißen Felsblöcken, geschichteten Absätzen und flachen Platten geschliffen, dazwischen ein Fleck Sand und klares, flaches Wasser. An ruhigen Tagen wird hier gebadet und geschnorchelt, und abends kommen Fotografen für den Sonnenuntergang. Gebaut ist nichts: kein Schatten, kein Rettungsschwimmer, keine Toiletten. Man klettert über Fels hinunter, also Badeschuhe anziehen, und nicht in die Höhlen schwimmen."
+            },
+            {
               "t": "Die Edro III. Ein Schiff auf den Felsen",
               "d": "Dieses Frachtschiff lief im Dezember 2011 bei einem Sturm auf Grund und liegt seitdem ein paar Meter vor dem Ufer. Es liegt im Westen, deshalb geht die Sonne in jedem Monat genau dahinter unter. Nicht hinaufklettern: Der Stahl rostet durch."
             },
@@ -2958,6 +2994,10 @@
             {
               "t": "Havsgrottorna. Valv i vit klippa",
               "d": "Norr om semesterorten är de låga klipporna fulla av grottor och valv. Gå längs ovansidan, men håll avstånd till kanten: havet har urholkat berget underifrån, och det finns inga räcken. Sedan mars 2026 är det förbjudet att gå in i grottorna utan tillstånd."
+            },
+            {
+              "t": "White Rocks. En badvik i de vita klipporna",
+              "d": "Ungefär 1,8 km norr om Edro III, mellan Havsgrottorna och stranden Kafizis, har havet slipat kalkstenen till släta vita block, skiktade avsatser och flata hällar, med en fläck sand och klart, grunt vatten emellan. Lugna dagar badar och snorklar folk här, och på kvällen kommer fotografer för solnedgången. Ingenting är byggt: ingen skugga, ingen livräddare, inga toaletter. Man klättrar ner över klippor, så ta på badskor, och simma inte in i grottorna."
             },
             {
               "t": "Edro III. Ett fartyg på klipporna",
@@ -3389,6 +3429,10 @@
               "d": "La nord de stațiune, falezele joase sunt pline de peșteri și arcade. Plimbă-te pe deasupra, dar ține-te departe de margine: marea a scobit stânca pe dedesubt și nu există balustrade. Intrarea în peșteri fără permis e interzisă din martie 2026."
             },
             {
+              "t": "White Rocks. Un golf pentru înot în stâncile albe",
+              "d": "La circa 1,8 km nord de Edro III, între Peșterile marine și plaja Kafizis, marea a șlefuit calcarul în bolovani albi și netezi, praguri în straturi și lespezi plate, cu o fâșie de nisip și apă limpede și puțin adâncă între ele. În zilele liniștite oamenii înoată și fac snorkeling aici, iar seara vin fotografii pentru apus. Nu e nimic construit: nici umbră, nici salvamar, nici toalete. Cobori pe stânci, așa că poartă încălțări de apă și nu înota în peșteri."
+            },
+            {
               "t": "Edro III. O navă pe stânci",
               "d": "Această navă de marfă a eșuat într-o furtună în decembrie 2011 și de atunci a rămas la câțiva metri de țărm. E spre vest, așa că soarele apune chiar în spatele ei în fiecare lună. Nu te urca pe ea: oțelul e ros de rugină."
             },
@@ -3818,6 +3862,10 @@
               "d": "Au nord de la station, les falaises basses sont pleines de grottes et d'arches. Marchez sur le dessus, mais restez loin du bord : la mer a creusé la roche par en dessous, et il n'y a pas de garde-corps. Entrer dans les grottes sans autorisation est interdit depuis mars 2026."
             },
             {
+              "t": "White Rocks. Une crique de baignade dans les falaises blanches",
+              "d": "À environ 1,8 km au nord de l'Edro III, entre les grottes marines et la plage de Kafizis, la mer a poli le calcaire en blocs blancs et lisses, en corniches en strates et en dalles plates, avec un peu de sable et une eau claire et peu profonde entre eux. Par mer calme, on s'y baigne et on y fait du snorkeling, et le soir les photographes viennent pour le coucher du soleil. Rien n'est construit : pas d'ombre, pas de maître-nageur, pas de toilettes. On descend par les rochers, alors prenez des chaussures d'eau, et n'entrez pas à la nage dans les grottes."
+            },
+            {
               "t": "L'Edro III. Un navire sur les rochers",
               "d": "Ce cargo s'est échoué pendant une tempête en décembre 2011 et reste depuis à quelques mètres du rivage. Vu de la côte, il est à l'ouest : le soleil se couche juste derrière lui, quel que soit le mois. N'y montez pas : l'acier est rongé par la rouille."
             },
@@ -4245,6 +4293,10 @@
             {
               "t": "A tengeri barlangok. Ívek a fehér sziklában",
               "d": "Az üdülőhelytől északra az alacsony sziklafalak tele vannak barlangokkal és ívekkel. Sétáljon a tetejükön, de maradjon távol a széltől: a tenger alulról kivájta a sziklát, és korlát nincs. A barlangokba engedély nélkül 2026 márciusa óta tilos bemenni."
+            },
+            {
+              "t": "White Rocks. Fürdőöböl a fehér sziklák között",
+              "d": "Az Edro III-tól mintegy 1,8 km-re északra, a tengeri barlangok és a Kafizis strand között a tenger sima fehér sziklatömbökké, réteges peremekké és lapos kőlapokká koptatta a mészkövet, köztük egy kis homokfolttal és tiszta, sekély vízzel. Nyugodt napokon itt fürdenek és sznorkeleznek, este pedig fotósok jönnek a naplementéért. Semmi sincs kiépítve: nincs árnyék, vízimentő és mosdó. Sziklákon kell lemászni, ezért vegyél vízicipőt, és ne ússz be a barlangokba."
             },
             {
               "t": "Az Edro III. Egy hajó a sziklákon",
