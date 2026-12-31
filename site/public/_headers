@@ -7,6 +7,8 @@
 /og/*
   Cache-Control: public, max-age=86400
 
+# Link headers (RFC 8288) point agents to the site map and to llms.txt, the plain-text guide to the site's sections.
 /*
+  Link: </sitemap-index.xml>; rel="sitemap"; type="application/xml", </llms.txt>; rel="describedby"; type="text/plain"
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
