@@ -22,8 +22,11 @@ export const PL_LANGS = LANGS.filter((l) => PL[l.code]).map((l) => l.code);
 
 /** Areas west to east along the coast, then the mountains and the capital, as the filter buttons show them. */
 export const REGIONS: Region[] = ["latchi", "paphos", "troodos", "limassol", "larnaca", "nicosia", "ayia-napa"];
-export const TYPES: SpotType[] = ["beach", "nature", "history", "village", "church", "town", "food", "stay", "nightlife", "activity"];
-export const SPOTS_PUB: Spot[] = PL_LANGS.length ? SPOTS.filter((s) => PL_LANGS.every((l) => PL[l].spots[s.id])) : [];
+export const TYPES: SpotType[] = ["beach", "nature", "history", "village", "church", "town", "food", "nightlife", "activity"];
+/** Every place with text in every language, hotels included (the hotels section builds its list from these). */
+export const SPOTS_ALL: Spot[] = PL_LANGS.length ? SPOTS.filter((s) => PL_LANGS.every((l) => PL[l].spots[s.id])) : [];
+/** The places this section lists: hotels (main kind "stay") live only in the hotels section (user, 31 Dec 2026). */
+export const SPOTS_PUB: Spot[] = SPOTS_ALL.filter((s) => s.types[0] !== "stay");
 export const inRegion = (r: Region) => SPOTS_PUB.filter((s) => s.region === r);
 /** "Instagram places", with a mark and a filter of their own: the stops of the guide to photo spots, and `insta` ones. */
 const STOPS = new Set((photoSpots.items as { ref?: { kind: string; path: string } }[]).flatMap((i) => (i.ref ? [`${i.ref.kind}/${i.ref.path}`] : [])));

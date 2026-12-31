@@ -17,6 +17,12 @@ export const guidesPl = {
     desc: "Dłuższe teksty o Cyprze ze sprawdzonymi faktami, mapami i zdjęciami: żółwie morskie, zachody słońca, miejsca na zdjęcia, najlepsze plaże, góry, wino i hotele.",
     lead: "Dłuższe teksty, które pomagają zaplanować wyjazd: za każdym razem jeden temat, sprawdzone fakty, miejsca na mapie i linki do ich stron.",
     alt: "Kamienne domy górskiej wioski wśród drzew na Cyprze",
+    filterH: "Wybierz temat",
+    topicLabel: "Temat",
+    all: "Wszystkie",
+    count: (n: S) => `Liczba przewodników: ${n}`,
+    none: "Nie ma tu przewodnika na ten temat. Naciśnij „Wszystkie”.",
+    topics: { hotels: "Hotele", food: "Jedzenie i picie", nature: "Miejsca i przyroda", sea: "Plaże i morze", towns: "Miasta i regiony", practical: "Praktyczne" },
   },
   portal: {
     d: (n: S) => `Dłuższe teksty (${n}): żółwie, zachody słońca, plaże, góry, wino`,

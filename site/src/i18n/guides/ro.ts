@@ -17,6 +17,12 @@ export const guidesRo = {
     desc: "Articole pe larg despre Cipru, cu informații verificate, hărți și fotografii: țestoase, apusuri, locuri de fotografiat, plaje, munți, vin și hoteluri.",
     lead: "Articole pe larg, bune când îți plănuiești călătoria: câte un subiect pe rând, cu informații verificate, locuri pe hartă și linkuri spre paginile lor.",
     alt: "Case de piatră dintr-un sat de munte, printre copaci, în Cipru",
+    filterH: "Alege tema",
+    topicLabel: "Tema",
+    all: "Toate",
+    count: (n: S) => `Ghiduri: ${n}`,
+    none: "Nu există aici niciun ghid pe această temă. Apasă „Toate”.",
+    topics: { hotels: "Hoteluri", food: "Mâncare și băutură", nature: "Locuri și natură", sea: "Plaje și mare", towns: "Orașe și zone", practical: "Practic" },
   },
   portal: {
     d: (n: S) => `${n} articole pe larg: țestoase, apusuri, plaje, munți, vin`,

@@ -21,7 +21,7 @@ import { BB, BEER_PAGES, PUBS, inBeerArea, beerAreaNear, urlBeer } from "./beer"
 import { NT, NIGHT_PAGES, VENUES, inNightArea, nightAreaNear, urlNight } from "./night";
 import { DV, DIVE_PAGES, SITES as DSITES, diveAreaNear, inDiveArea, urlDiving } from "./diving";
 import { HO, STAYS, inStayArea, urlHotels, fill } from "./hotels";
-import { GD, GUIDE_PAGES, GUIDES, urlGuides } from "./guides";
+import { GD, GUIDE_PAGES, articlesIn, urlGuides } from "./guides";
 import { pt } from "./portal";
 import { byOrder, type SectionId } from "../data/sections";
 
@@ -197,7 +197,7 @@ export function explore(lang: Lang, here: Section | null, placeSlug?: string, lo
   }
 
   // Guides (longer articles)
-  if (GD[lang] && GUIDE_PAGES.length) push({ section: "guides", href: urlGuides(lang), title: GD[lang].index.h1, desc: GD[lang].portal.d(F2(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), local: false });
+  if (GD[lang] && GUIDE_PAGES.length) push({ section: "guides", href: urlGuides(lang), title: GD[lang].index.h1, desc: GD[lang].portal.d(F2(articlesIn(lang).length)), local: false });
   return out.sort((a, b) => byOrder(a.section, b.section));
 }
 

@@ -11,6 +11,12 @@ export const guidesFr = {
     desc: "Articles de fond sur Chypre, avec faits vérifiés, cartes et photos : tortues marines, couchers de soleil, belles plages, montagnes, photos, vin et hôtels.",
     lead: "Des articles de fond pour préparer un voyage : un sujet à la fois, avec des faits vérifiés, les lieux sur la carte et des liens vers leurs pages.",
     alt: "Maisons de pierre d'un village de montagne au milieu des arbres, à Chypre",
+    filterH: "Choisir un thème",
+    topicLabel: "Thème",
+    all: "Tous",
+    count: (n: S) => `Guides : ${n}`,
+    none: "Aucun guide ici sur ce thème. Appuyez sur « Tous ».",
+    topics: { hotels: "Hôtels", food: "Manger & boire", nature: "Lieux & nature", sea: "Plages & mer", towns: "Villes & régions", practical: "Pratique" },
   },
   portal: {
     d: (n: S) => `${n} articles de fond : tortues, couchers de soleil, plages, montagnes, vin`,

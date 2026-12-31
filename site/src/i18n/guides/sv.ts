@@ -12,6 +12,12 @@ export const guidesSv = {
     desc: "Längre artiklar om Cypern med kontrollerade fakta, kartor och bilder: havssköldpaddor, solnedgångar, fotoplatser, stränder, bergen, vin och hotell.",
     lead: "Längre artiklar för dig som planerar en resa: ett ämne i taget, med kontrollerade fakta, platser på kartan och länkar till deras sidor.",
     alt: "Stenhus i en bergsby bland träd på Cypern",
+    filterH: "Välj ämne",
+    topicLabel: "Ämne",
+    all: "Alla",
+    count: (n: S) => `Guider: ${n}`,
+    none: "Det finns ingen guide om det här ämnet. Tryck på ”Alla”.",
+    topics: { hotels: "Hotell", food: "Mat & dryck", nature: "Platser & natur", sea: "Stränder & hav", towns: "Städer & områden", practical: "Praktiskt" },
   },
   portal: {
     d: (n: S) => `${n} längre artiklar: sköldpaddor, solnedgångar, stränder, berg, vin`,

@@ -12,6 +12,12 @@ export const guidesDe = {
     desc: "Längere Artikel über Zypern mit geprüften Fakten, Karten und Fotos: Schildkröten, Sonnenuntergänge, Fotospots, die schönsten Strände, Berge, Wein und Hotels.",
     lead: "Längere Artikel für die Reiseplanung: immer ein Thema auf einmal, mit geprüften Fakten, Orten auf der Karte und Links zu ihren Seiten.",
     alt: "Steinhäuser eines Bergdorfs zwischen Bäumen auf Zypern",
+    filterH: "Thema wählen",
+    topicLabel: "Thema",
+    all: "Alle",
+    count: (n: S) => `Ratgeber: ${n}`,
+    none: "Zu diesem Thema gibt es hier keinen Ratgeber. Auf „Alle“ klicken.",
+    topics: { hotels: "Hotels", food: "Essen & Trinken", nature: "Orte & Natur", sea: "Strände & Meer", towns: "Städte & Regionen", practical: "Praktisches" },
   },
   portal: {
     d: (n: S) => `${n} längere Artikel: Schildkröten, Sonnenuntergänge, Strände, Berge, Wein`,

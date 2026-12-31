@@ -30,14 +30,14 @@ import { BB, BEER_AREAS, BEER_PAGES, PUBS, inBeerArea, urlBeer, urlPub } from ".
 import { NT, NIGHT_AREAS, NIGHT_PAGES, VENUES, inNightArea, urlNight } from "../lib/night";
 import { DV, DIVE_AREAS, DIVE_PAGES, SITES as DSITES, inDiveArea, siteName, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
 import { HO, STAYS, STAY_AREAS, fill, inStayArea, urlHotels, vals as stayVals } from "../lib/hotels";
-import { GD, guidesIn, gdt, urlGuides, urlGuide } from "../lib/guides";
+import { GD, guidesIn, articlesIn, urlGuides } from "../lib/guides";
 import { townCounts } from "../lib/explore";
 import { pt } from "../lib/portal";
 import { LI, alts } from "../i18n";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const GUIDES = guidesIn(lang);
+const GUIDES = guidesIn(lang), ARTICLES = articlesIn(lang);
 const t = T[lang], h = pt(lang), fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const files = import.meta.glob<ImageMetadata>("../assets/photos/*.jpg", { eager: true, import: "default" });
 const img = (slug: string) => files[`../assets/photos/${slug}.jpg`];
@@ -68,7 +68,7 @@ const entries = [
   ...(FOOD[lang] ? [{ href: urlFood(lang), title: FOOD[lang].nav, desc: h.entries.food.d(F(RESTAURANTS.length)), photo: photo("food-meze") }] : []),
   ...(DP[lang] && DP_PAGES.length ? [{ href: urlDp(lang), title: DP[lang].nav, desc: h.entries.daypass.d(F(HOTELS.length), eur(dpFrom, lang)), photo: photo("daypass-coral-bay-pool") }] : []),
   ...(PL[lang] && SPOTS_PUB.length ? [{ href: urlPlaces(lang), title: PL[lang].nav, desc: h.entries.places.d(F(SPOTS_PUB.length)), photo: photo("places-kourion") }] : []),
-  ...(GD[lang] && GUIDES.length && img("places/agros") ? [{ href: urlGuides(lang), title: GD[lang].nav, desc: GD[lang].portal.d(F(GUIDES.length + (GOLF_PAGES.length ? 1 : 0))), photo: { src: img("places/agros"), alt: GD[lang].index.alt } }] : []),
+  ...(GD[lang] && GUIDES.length && img("places/agros") ? [{ href: urlGuides(lang), title: GD[lang].nav, desc: GD[lang].portal.d(F(ARTICLES.length)), photo: { src: img("places/agros"), alt: GD[lang].index.alt } }] : []),
   ...(SP[lang] && SPA_PAGES.length && img("spa-hamam") ? [{ href: urlSpa(lang), title: SP[lang].nav, desc: SP[lang].portal.d(F(SPAS.length)), photo: { src: img("spa-hamam"), alt: SP[lang].portal.alt } }] : []),
   ...(CF[lang] && CAFE_PAGES.length && img("cafes-coffee") ? [{ href: urlCafes(lang), title: CF[lang].nav, desc: CF[lang].portal.d(F(CAFES.length)), photo: { src: img("cafes-coffee"), alt: CF[lang].portal.alt } }] : []),
   ...(HO[lang] && STAYS.length && img("hotels-terrace") ? [{ href: urlHotels(lang), title: HO[lang].nav, desc: fill(HO[lang].portal.d, stayVals(lang)), photo: { src: img("hotels-terrace"), alt: HO[lang].portal.alt } }] : []),
@@ -208,9 +208,9 @@ if (SP[lang] && SPA_PAGES.length) {
     groups: [{ h: dd.byTown, links: STOWNS.map((x) => ({ href: urlSTown(lang, x.slug), label: secTown(x), note: F(inSTown(x.slug).length) })) }] });
 }
 if (GD[lang] && GUIDES.length) {
-  const gu = GD[lang].portal, n = GUIDES.length + (GOLF_PAGES.length ? 1 : 0);
+  const gu = GD[lang].portal, n = ARTICLES.length;
   blocks.push({ id: "guides", k: gu.k, title: gu.h, stat: F(n), statLabel: gu.s(F(n)), href: urlGuides(lang), cta: gu.cta, text: gu.p,
-    groups: [{ h: GD[lang].nav, links: [...GUIDES.map((g) => ({ href: urlGuide(lang, g), label: gdt(g, lang).h1 })), ...(GOLF_PAGES.length ? [{ href: urlHowTo(lang), label: GO[lang].guide.h1 }] : [])] }] });
+    groups: [{ h: GD[lang].nav, links: ARTICLES.map((q) => ({ href: q.href, label: q.name })) }] });
 }
 
 // Tile grid by count: 7 = four columns with the first (car rental) tile two wide; 8 or 16 = rows of four; 6 or 9 = three

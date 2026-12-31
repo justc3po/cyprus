@@ -1,5 +1,7 @@
 ---
-// Guides: the list (/guides/) and one article (/guides/<slug>/). An article is our own text with a box of facts beside
+// Guides: the list (/guides/) and one article (/guides/<slug>/). The list is built like every section's: the header, then the
+// filter row (topics) and every article of the site as the common list card (MiniCard in the .linkcard frame, the whole card
+// opens the article): the guides and the articles of other sections (lib/guides.ts, articlesIn). An article is our own text with a box of facts beside
 // it, the places it names as wide cards (photo, two or three paragraphs, map and website, links to our pages), a table,
 // Instagram posts that load only after a click, questions and the list of sources. No ratings.
 // Schema: Article + ItemList + FAQPage = visible text.
@@ -8,6 +10,9 @@ import Explore from "../components/Explore.astro";
 import SectionTop from "../components/SectionTop.astro";
 import CardCover from "../components/CardCover.astro";
 import MiniCard from "../components/MiniCard.astro";
+import FilterBar from "../components/FilterBar.astro";
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
 import Arts from "../components/Arts.astro";
 import SiteBtn from "../components/SiteBtn.astro";
 import IgPost from "../components/IgPost.astro";
@@ -16,9 +21,9 @@ import GuideBlock from "../components/GuideBlock.astro";
 import Figs from "../components/Figs.astro";
 import { T, fmt, urlPortal, type Lang } from "../lib/climate";
 import { faqLd, breadcrumbLd, abs, orgLd } from "../lib/seo";
-import { coverOf, pickArts, sectionPic } from "../lib/covers";
-import { GD, GUIDE_LANGS, guidesIn, gdt, urlGuides, urlGuide, itemOf, target, coverBy, refCover, type GuidePage } from "../lib/guides";
-import { GO, urlHowTo, golfMaps, GOLF_PAGES } from "../lib/golf";
+import { coverOf, pickArts, sectionPic, type Cover } from "../lib/covers";
+import { GD, GUIDE_LANGS, TOPICS, articlesIn, gdt, urlGuides, urlGuide, itemOf, target, coverBy, refCover, type Article, type GuidePage } from "../lib/guides";
+import { GO } from "../lib/golf";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
 
@@ -26,13 +31,12 @@ interface Props { lang: Lang; page: GuidePage }
 const { lang, page } = Astro.props;
 const t = T[lang], d = GD[lang], u = d.ui, w = GO[lang].ui, ix = d.index;
 const g = page.kind === "g" ? page.g : null, x = g ? gdt(g, lang) : null;
-const fwd = LI[lang].dir === "rtl" ? "←" : "→";
 const dateFmt = new Intl.DateTimeFormat(LI[lang].locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const day = (iso: string) => (iso.length === 4 ? iso : iso.length === 7 ? new Intl.DateTimeFormat(LI[lang].locale, { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}-01T12:00:00Z`)) : dateFmt.format(new Date(`${iso.slice(0, 10)}T12:00:00Z`)));
 const h1 = x ? x.h1 : ix.h1, title = x ? x.seoTitle : ix.seoTitle, desc = x ? x.desc : ix.desc, lead = x ? x.lead : ix.lead;
 // a guide written for one language has no other languages (Base then links the other languages to their home pages)
 const alt = Object.fromEntries((g?.only ? [g.only as Lang] : GUIDE_LANGS).map((l) => [l, urlGuides(l, page.path)]));
-const GUIDES = guidesIn(lang);
+const ARTS = articlesIn(lang);
 const crumbs = [{ name: t.home, path: urlPortal(lang) }, { name: d.nav, path: urlGuides(lang) }, ...(g && x ? [{ name: x.crumb, path: urlGuide(lang, g) }] : [])];
 const og = ogOf(sectionPic.guides, g ? coverOf(...g.cover) : undefined);
 
@@ -48,12 +52,20 @@ const articleLd = g && x && {
   mainEntityOfPage: abs(Astro.site, urlGuide(lang, g)), image: abs(Astro.site, og), author: orgLd(Astro.site), publisher: orgLd(Astro.site),
 };
 const listLd = { "@context": "https://schema.org", "@type": "ItemList", name: x ? x.itemsH : h1,
-  itemListElement: (g ? items.map(({ t: q }) => ({ name: q.name, url: q.href ?? q.site })) : GUIDES.map((q) => ({ name: gdt(q, lang).h1, url: urlGuide(lang, q) })))
+  itemListElement: (g ? items.map(({ t: q }) => ({ name: q.name, url: q.href ?? q.site })) : ARTS.map((q) => ({ name: q.name, url: q.href })))
     .map((q, n) => ({ "@type": "ListItem", position: n + 1, name: q.name, ...(q.url ? { url: q.url.startsWith("http") ? q.url : abs(Astro.site, q.url) } : {}) })) };
 const jsonld = [breadcrumbLd(Astro.site, crumbs), ...(articleLd ? [articleLd] : []), listLd, ...(x?.faq.length ? [faqLd(x.faq)] : [])];
 const igWords = { own: w.own, guest: w.guest, frame: w.frame };
-const golf = GOLF_PAGES.length ? { href: urlHowTo(lang), h: GO[lang].guide.h1, k: GO[lang].guide.desc, cover: coverOf("golf", "golf", "aphrodite-hills") } : null;
-const others = GUIDES.filter((q) => q !== g);
+// The cards: every article on the list page, the others under an article. An article of another section whose header photo
+// is not a card cover yet (assets/photos) gets one made from that photo here, in the sizes of lib/covers.ts.
+const cards = ARTS.filter((q) => !g || q.guide !== g);
+const photoCover = async (src: ImageMetadata): Promise<Cover> => {
+  const [small, big, webp] = await Promise.all([getImage({ src, width: 400, format: "avif", quality: 42 }), getImage({ src, width: 640, format: "avif", quality: 42 }), getImage({ src, width: 560, format: "webp", quality: 42 })]);
+  return { small: small.src, big: big.src, webp: webp.src };
+};
+const imgs = new Map<string, Cover | undefined>(await Promise.all(cards.map(async (q): Promise<[string, Cover | undefined]> => [q.id, q.cover ?? (q.photo ? await photoCover(q.photo) : undefined)])));
+const topics = TOPICS.filter((k) => ARTS.some((q) => q.topic === k));
+const card = (q: Article, n: number) => ({ lang, name: q.name, href: q.href, kicker: q.kicker, desc: q.desc, img: imgs.get(q.id), alt: "", art: q.art, tone: n % 5, shields: [ix.topics[q.topic]] });
 ---
 <Base lang={lang} title={title} description={desc} path={urlGuides(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!g && <SectionTop slot="top" lang={lang} tone="sand" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.guides} alt={ix.alt} />}
@@ -133,18 +145,28 @@ const others = GUIDES.filter((q) => q !== g);
     </section>
   </> : null}
 
-  {(g ? others.length > 0 || golf : true) && <section class="hub" aria-labelledby="more-h">
-    <h2 id="more-h" class:list={{ "sr-only": !g }}>{g ? u.moreH : d.nav}</h2>
+  {cards.some((q) => !imgs.get(q.id)) && <Arts only={cards.filter((q) => !imgs.get(q.id)).map((q) => q.art)} />}
+  {!g && <div class="listing">
+    <FilterBar lang={lang} label={ix.filterH} total={ARTS.length} count={ix.count} rows={[
+      { key: "topic", label: ix.topicLabel, all: ix.all, items: topics.map((k) => ({ v: k, label: ix.topics[k], n: ARTS.filter((q) => q.topic === k).length })) },
+    ]} />
+    <section class="region" data-region="all" aria-labelledby="list-h">
+      <h2 id="list-h" class="sr-only">{d.nav}</h2>
+      <div class="spots">
+        {cards.map((q, n) => (
+          <section class="card pad linkcard mini spot" id={q.id} aria-labelledby={`n-${q.id}`} data-topic={q.topic}>
+            <MiniCard {...card(q, n)} hid={`n-${q.id}`} />
+          </section>
+        ))}
+      </div>
+    </section>
+    <p class="none card pad" hidden>{ix.none}</p>
+  </div>}
+
+  {g && cards.length > 0 && <section class="hub" aria-labelledby="more-h">
+    <h2 id="more-h">{u.moreH}</h2>
     <ul class="rlist">
-      {others.map((q) => { const y = gdt(q, lang); return (
-        <li class="card pad linkcard mini">
-          <MiniCard lang={lang} name={y.h1} href={urlGuide(lang, q)} kicker={y.kicker} desc={y.desc} img={coverOf(...q.cover)} alt="" art={q.art[0]} tone={0} />
-          <p class="cta">{u.read} {fwd}</p>
-        </li>); })}
-      {golf && <li class="card pad linkcard mini">
-        <MiniCard lang={lang} name={golf.h} href={golf.href} desc={golf.k} img={golf.cover} alt="" art="golf" tone={0} />
-        <p class="cta">{u.read} {fwd}</p>
-      </li>}
+      {cards.map((q, n) => <li class="card pad linkcard mini"><MiniCard {...card(q, n)} /></li>)}
     </ul>
   </section>}
   <Explore lang={lang} here="guides" place={g?.place} />
@@ -186,7 +208,6 @@ const others = GUIDES.filter((q) => q !== g);
   .ig-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer }
   .ig-all:hover { filter: brightness(1.08) }
   .sources { padding-inline-start: 20px }
-  .cta { font-weight: 600; font-size: 14.5px; color: var(--accent); margin: auto 0 0 }
   .cmp td { text-align: start } .cmp td.long { white-space: normal; min-width: 130px }
   .cmp tbody th, .cmp tbody td { vertical-align: baseline }
   .cmp th[scope="col"] { text-align: start; white-space: normal; vertical-align: bottom; line-height: 1.25 }

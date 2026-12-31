@@ -11,6 +11,12 @@ export const guidesHu = {
     desc: "Hosszabb cikkek Ciprusról ellenőrzött adatokkal, térképpel, fotókkal: teknősök, naplementék, fotós helyek, a legszebb strandok, hegyek, bor és szállodák.",
     lead: "Hosszabb cikkek az utazás tervezéséhez: mindig egy téma, ellenőrzött adatokkal, a helyekkel a térképen és a saját oldalukra mutató linkekkel.",
     alt: "Egy hegyi falu kőházai a fák között Cipruson",
+    filterH: "Téma választása",
+    topicLabel: "Téma",
+    all: "Mind",
+    count: (n: S) => `Útmutatók: ${n}`,
+    none: "Ebben a témában nincs itt útmutató. Nyomja meg a „Mind” gombot.",
+    topics: { hotels: "Szállodák", food: "Étel és ital", nature: "Helyek és természet", sea: "Strandok és tenger", towns: "Városok és vidékek", practical: "Gyakorlati tudnivalók" },
   },
   portal: {
     d: (n: S) => `${n} hosszabb cikk: teknősök, naplementék, strandok, hegyek, bor`,

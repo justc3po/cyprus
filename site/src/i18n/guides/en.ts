@@ -39,6 +39,13 @@ export const guidesEn = {
     desc: "Longer reads about Cyprus with checked facts, maps and photos: sea turtles, sunsets, photo spots, the best beaches, mountain places, wine and hotels.",
     lead: "Longer reads for planning a trip: one subject at a time, with checked facts, places on the map and links to their pages.",
     alt: "Stone houses of a mountain village among trees in Cyprus",
+    /** the filter row of the list: one topic per article (lib/guides.ts, TOPIC) */
+    filterH: "Choose a topic",
+    topicLabel: "Topic",
+    all: "All",
+    count: (n: S) => `Guides: ${n}`,
+    none: "No guide here fits this topic. Press “All”.",
+    topics: { hotels: "Hotels", food: "Food & drink", nature: "Places & nature", sea: "Beaches & sea", towns: "Towns & areas", practical: "Practical" },
   },
   portal: {
     d: (n: S) => `${n} longer reads: turtles, sunsets, beaches, mountains, wine`,

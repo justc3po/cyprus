@@ -7,7 +7,7 @@ import { CW } from "../i18n/cards";
 import { D, LANGS, LI } from "../i18n";
 import en from "../i18n/hotels/en.json";
 import { HOTELS, eur, hotelMaps, urlHotel } from "./daypass";
-import { PL, SPOTS_PUB, hasPage, isPick, spotMaps, st, urlSpot } from "./places";
+import { PL, SPOTS_ALL, hasPage, isPick, spotMaps, st, urlSpot } from "./places";
 import { coverOf, spotCover, type Cover } from "./covers";
 import { AGE, DP_OF_PLACE, HEATED, HOTEL_PICKS, MICHELIN_KEY, RETREAT, SPA_AT } from "../data/hotels";
 import type { Hotel } from "../data/daypass";
@@ -24,7 +24,7 @@ export const HO_LANGS = LANGS.filter((l) => HO[l.code]).map((l) => l.code);
 export interface Stay { id: string; region: Region; stars: number | null; pick: boolean; michelin: boolean; age?: "adults" | "age16"; heated: ("in" | "out")[]; spa: boolean; dp?: Hotel; spot?: Spot; /** its page in this section, once published (lib/staypages.ts) */ page?: HotelPage; /** all-inclusive on the hotel's own website: for every guest, or as a choice */ ai?: "only" | "option"; /** a retreat hotel (data/hotels.ts RETREAT) */ retreat?: boolean; /** a hotel we write about only here */ own?: HotelPage }
 /** The day passes name a town, the filter an area: the same seven areas as in the places to visit. */
 const AREA: Record<string, Region> = { paphos: "paphos", "neo-chorio-polis": "latchi", "pano-platres": "troodos", mazotos: "larnaca", pissouri: "limassol", limassol: "limassol", larnaca: "larnaca", "pano-lefkara": "larnaca", "ayia-napa": "ayia-napa", protaras: "ayia-napa", nicosia: "nicosia", "coral-bay": "paphos", peyia: "paphos", polis: "latchi", latchi: "latchi", platres: "troodos", troodos: "troodos", lefkara: "larnaca" };
-const stays = SPOTS_PUB.filter((s) => s.types.includes("stay"));
+const stays = SPOTS_ALL.filter((s) => s.types.includes("stay"));
 /** The areas from west to east; Latchi, with one hotel, after Paphos. */
 const ORDER: Region[] = ["paphos", "latchi", "limassol", "troodos", "larnaca", "nicosia", "ayia-napa"];
 const aiOf = (id: string) => { const a = BOARD.get(id); return a === "only" || a === "option" ? a : undefined; };

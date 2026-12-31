@@ -23,7 +23,7 @@ import { RB, BARS, rt as roofT, urlRoofs, urlBar } from "../lib/rooftops";
 import { BB, PUBS, bt as beerT, urlBeer, urlPub } from "../lib/beer";
 import { NT, VENUES, nt as nightT, urlNight, urlVenue } from "../lib/night";
 import { DV, SITES as DSITES, siteName, vt, urlDiving, urlDiveGuide, urlSite } from "../lib/diving";
-import { GD, GUIDES, gdt, urlGuides, urlGuide } from "../lib/guides";
+import { GD, GUIDES, articlesIn, urlGuides } from "../lib/guides";
 import { WI, WAREAS, inWArea, wit, wat, urlWineries, urlWArea, urlWinery } from "../lib/wineries";
 import { pt } from "../lib/portal";
 import { U, UPDATES_ON, UPDATE_DAYS, urlUpdates } from "../lib/updates";
@@ -88,7 +88,7 @@ export const GET: APIRoute = ({ site }) => {
       "",
       "## Guides",
       `- [${GD.en.index.h1}](${a(urlGuides("en"))}): ${GD.en.index.desc}`,
-      ...GUIDES.map((g) => `- [${gdt(g, "en").h1}](${a(urlGuide("en", g))}): ${gdt(g, "en").desc}`),
+      ...articlesIn("en").map((q) => `- [${q.name}](${a(q.href)}): ${q.desc}`),
     ] : []),
     ...(STOWNS.length ? [
       "",
