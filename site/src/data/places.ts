@@ -100,7 +100,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "avakas-gorge", region: "latchi", types: ["nature"], lat: 34.9205, lng: 32.3377, fee: null,
-    posts: [ig("Df9l9zIRik-", "cyprusadventures.insta", "2026-11-20", true)],
+    posts: [ig("Df9l9zIRik-", "cyprusadventures.insta", "2026-11-20", true), ig("DXT5YUwCDqt", "cyprus_nature_nikolas_pachipis", "2026-04-19", true)],
     sources: [
       { name: "Visit Cyprus — Avakas Gorge nature trail (Temporarily closed)", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/" },
       { name: "Wikipedia — Akamas", url: "https://en.wikipedia.org/wiki/Akamas" },
@@ -141,7 +141,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "blue-lagoon-akamas", region: "latchi", types: ["beach", "nature"], lat: 35.08273, lng: 32.30747, fee: "free", link: { kind: "beach", path: "latchi/blue-lagoon-akamas" },
-    posts: [ig("CpvbNPujdf7", "mr_droner_cy", "2023-03-13", true), ig("DZhR3EHthpM", "cypruslikealocal", "2026-06-13", true), ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true)],
+    posts: [ig("CpvbNPujdf7", "mr_droner_cy", "2023-03-13", true), ig("DZhR3EHthpM", "cypruslikealocal", "2026-06-13", true), ig("DZuRy6WIF9k", "loic.lehygge", "2026-06-18", true), ig("DaXEu0XqOBS", "chooseyourcyprus", "2026-07-04", true), ig("C60Txhct7v6", "chooseyourcyprus", "2024-05-10", true), ig("Db03LSHIhl2", "cyprus_nature_nikolas_pachipis", "2026-08-09", true)],
     sources: [
       { name: "Visit Cyprus — Blue Lagoon (dive site)", url: "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/blue-lagoon/" },
       { name: "Wikipedia — Latchi", url: "https://en.wikipedia.org/wiki/Latchi" },
@@ -178,7 +178,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kykkos-monastery", region: "troodos", types: ["church"], lat: 34.98334, lng: 32.7413, fee: "free", gmaps: "14053936189470766770", pick: true,
-    posts: [ig("DMpkUR3JLxQ", "mytroodos", "2025-07-28", true), ig("DhRrm4glZrN", "prayerorthodoxy", "2026-12-23", false)],
+    posts: [ig("DMpkUR3JLxQ", "mytroodos", "2025-07-28", true), ig("DhRrm4glZrN", "prayerorthodoxy", "2026-12-23", false), ig("DfiHkYgqRoS", "boramarkovicphotography", "2026-11-09", true), ig("Dfpxfjpqhyt", "boramarkovicphotography", "2026-11-12", true)],
     sources: [
       { name: "Wikipedia — Kykkos Monastery", url: "https://en.wikipedia.org/wiki/Kykkos_Monastery" },
       { name: "Visit Cyprus — Kykkos Monastery", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/" },
@@ -215,7 +215,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "cape-aspro-pissouri", region: "limassol", types: ["nature", "beach"], lat: 34.64156, lng: 32.71663, fee: "free",
-    posts: [ig("DHb8V8ptpnf", "pixels_above", "2025-03-20", true), ig("De14nHXpYgM", "estella.ch_", "2026-10-23", true), ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true)],
+    posts: [ig("DHb8V8ptpnf", "pixels_above", "2025-03-20", true), ig("De14nHXpYgM", "estella.ch_", "2026-10-23", true), ig("DQUtWA2Cqcr", "boramarkovicphotography", "2025-10-27", true), ig("CpCOuhDALcn", "myamazingcyprus", "2023-02-24", true), ig("DehlBDyqrRw", "boramarkovicphotography", "2026-10-15", true)],
     sources: [
       { name: "Visit Cyprus — Pissouri Beach", url: "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pissouri-beach-blue-flag/" },
       { name: "Visit Cyprus — Pissouri village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pissouri-village-2/" },
@@ -261,7 +261,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "larnaca-salt-lake", region: "larnaca", types: ["nature", "history"], lat: 34.90608, lng: 33.62026, fee: "free",
-    posts: [ig("DZ7g-yTIhUm", "thegingerwanderlust", "2026-06-23", true), ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true)],
+    posts: [ig("DZ7g-yTIhUm", "thegingerwanderlust", "2026-06-23", true), ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true), ig("DhD7Rbbhw5C", "boramarkovicphotography", "2026-12-17", true), ig("DTLnK9ACJG0", "cyprus_nature_nikolas_pachipis", "2025-12-29", true)],
     sources: [
       { name: "Wikipedia — Larnaca Salt Lake", url: "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake" },
       { name: "Wikipedia — Hala Sultan Tekke", url: "https://en.wikipedia.org/wiki/Hala_Sultan_Tekke" },
@@ -300,7 +300,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "cape-greco", region: "ayia-napa", types: ["nature"], lat: 34.97535, lng: 34.07582, fee: "free",
-    posts: [ig("DhSr6f8qXhG", "katerina_malahovskaja", "2026-12-23", true), ig("Db0D7fOodl1", "simonsnopek", "2026-08-09", true)],
+    posts: [ig("DhSr6f8qXhG", "katerina_malahovskaja", "2026-12-23", true), ig("Db0D7fOodl1", "simonsnopek", "2026-08-09", true), ig("DUJuQ9TiK_H", "cyprus_nature_nikolas_pachipis", "2026-01-11", true)],
     sources: [
       { name: "Wikipedia — Cape Greco", url: "https://en.wikipedia.org/wiki/Cape_Greco" },
       { name: "Visit Cyprus — Cape Gkreko National Forest Park", url: "https://www.visitcyprus.com/discover-cyprus/nature/excursions/cape-gkreko-national-forest-park/" },
@@ -465,7 +465,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kritou-terra-waterfalls", region: "latchi", types: ["nature"], lat: 34.96115, lng: 32.42966, fee: null, uc: true,
-    posts: [ig("CUxjqOiNvRk", "uniquecyprus_", "2021-10-08", false)],
+    posts: [ig("CUxjqOiNvRk", "uniquecyprus_", "2021-10-08", false), ig("DeFP7ryq6F7", "boramarkovicphotography", "2026-10-04", true)],
     sources: [
       { name: "The Paphos Post — Kritou Terra waterfalls and visitor numbers (2020)", url: "https://thepaphospost.com/?p=1062" },
       { name: "in-cyprus via Tala News — Kritou Terra waterfall entrance fee (2021)", url: "https://talanews.blogspot.com/2021/06/community-leader-dismisses-reaction.html" },
@@ -788,7 +788,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "gerovasa", region: "troodos", types: ["village", "nature"], lat: 34.81348, lng: 32.74641, fee: "free", uc: true,
-    posts: [ig("CKecAuBHbs7", "uniquecyprus_", "2021-01-25", false)],
+    posts: [ig("CKecAuBHbs7", "uniquecyprus_", "2021-01-25", false), ig("DV8SmnTArjE", "cyprus_nature_nikolas_pachipis", "2026-03-15", true), ig("DYZUJzZiIEz", "cyprus_nature_nikolas_pachipis", "2026-05-16", true)],
     sources: [
       { name: "Wikipedia — Gerovasa", url: "https://en.wikipedia.org/wiki/Gerovasa" },
       { name: "Cyprus Alive — Gerovasa", url: "https://cyprusalive.com/village/limassol-gerovasa" },
@@ -813,7 +813,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "alona", region: "troodos", types: ["village"], lat: 34.93378, lng: 33.04003, fee: "free", uc: true,
-    posts: [ig("CY6Vnact1ln", "uniquecyprus_", "2022-01-19", false)],
+    posts: [ig("CY6Vnact1ln", "uniquecyprus_", "2022-01-19", false), ig("DgYGWz3Beyt", "boramarkovicphotography", "2026-11-30", true), ig("Dg93Tbhl1kE", "boramarkovicphotography", "2026-12-15", false)],
     sources: [
       { name: "Visit Cyprus — Alona village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/alona-village-2/" },
       { name: "Wikipedia — Alona, Cyprus", url: "https://en.wikipedia.org/wiki/Alona,_Cyprus" },
@@ -839,7 +839,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "moutoullas", region: "troodos", types: ["village", "church"], lat: 34.98404, lng: 32.82466, fee: "free", gmaps: "3375700475403605377",
-    posts: [ig("Dejb1P4og4l", "my_mountain_cyprus", "2026-10-16", true), ig("DdmVIy4tGrI", "cyprusmomentss", "2026-09-22", true)],
+    posts: [ig("Dejb1P4og4l", "my_mountain_cyprus", "2026-10-16", true), ig("DdmVIy4tGrI", "cyprusmomentss", "2026-09-22", true), ig("DZhdJiACMZD", "cyprus_nature_nikolas_pachipis", "2026-06-13", true), ig("DZzfDtciOj6", "cyprus_nature_nikolas_pachipis", "2026-06-20", true)],
     sources: [
       { name: "Visit Cyprus: Panagia tou Moutoulla", url: "https://www.visitcyprus.com/?p=469433" },
       { name: "Visit Cyprus: Panagia tou Moutoulla, rural guide", url: "https://www.visitcyprus.com/?p=471895" },
@@ -860,7 +860,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "elia-bridge", region: "troodos", types: ["history", "nature"], lat: 34.89589, lng: 32.77425, fee: "free", uc: true,
-    posts: [ig("CNINzP0HX0G", "uniquecyprus_", "2021-04-01", false)],
+    posts: [ig("CNINzP0HX0G", "uniquecyprus_", "2021-04-01", false), ig("DXEQRACCPma", "cyprus_nature_nikolas_pachipis", "2026-04-13", true)],
     sources: [
       { name: "Department of Forests — Nature trails in state forests (gov.cy, in Greek)", url: "https://www.gov.cy/moa-fd/documents/forests-department-monopatia/" },
       { name: "Department of Forests — Recreation sites map (trails and trailheads)", url: "https://experience.arcgis.com/experience/f1cebf423e374f6c8d948b265ccbd3ca" },
@@ -915,7 +915,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "xyliatos-dam", region: "troodos", types: ["nature"], lat: 35.01051, lng: 33.03767, fee: "free",
-    posts: [ig("DXKMuSvxpg8", "estella.ch_", "2026-04-15", true), ig("DWs7mpiih-G", "chooseyourcyprus", "2026-04-04", true)],
+    posts: [ig("DXKMuSvxpg8", "estella.ch_", "2026-04-15", true), ig("DWs7mpiih-G", "chooseyourcyprus", "2026-04-04", true), ig("DX9vkFHobnR", "cyprus_nature_nikolas_pachipis", "2026-05-05", true)],
     sources: [
       { name: "Visit Cyprus — Xyliatos nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/xyliatos-circular-lefkosia-nicosia-district-adelfoi-forest-nature-trail/" },
       { name: "Department of Forests — Nature trails in state forests (gov.cy, in Greek)", url: "https://www.gov.cy/moa-fd/documents/forests-department-monopatia/" },
@@ -960,7 +960,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "madari-fire-lookout", region: "troodos", types: ["nature"], lat: 34.95683, lng: 32.99561, fee: "free",
-    posts: [ig("DP6m_l-ClOE", "chooseyourcyprus", "2025-10-17", true)],
+    posts: [ig("DP6m_l-ClOE", "chooseyourcyprus", "2025-10-17", true), ig("DRb1jv0CLrS", "cyprus_nature_nikolas_pachipis", "2025-11-13", true)],
     sources: [
       { name: "Visit Cyprus — Doxa soi o Theos – Madari fire lookout nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/doxa-soi-o-theos-pyrofylakio-fire-lookout-station-madaris-linear-lefkosia-nicosia-district-adelfoi-forest-nature-trail/" },
       { name: "Visit Cyprus — Teisia tis Madaris nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/teisia-tis-madaris-circular-lefkosia-nicosia-lemesos-limassol-districts-adelfoi-forest-nature-trail/" },
@@ -1006,7 +1006,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "fikardou", region: "nicosia", types: ["village", "history"], lat: 34.95927, lng: 33.17148, fee: "free",
-    posts: [ig("DgaJxESuJOG", "serenbuga", "2026-12-01", true), ig("DgpQMrGKwAe", "cypruslikealocal", "2026-12-07", true), ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true)],
+    posts: [ig("DgaJxESuJOG", "serenbuga", "2026-12-01", true), ig("DgpQMrGKwAe", "cypruslikealocal", "2026-12-07", true), ig("DDho3FSNWqU", "chooseyourcyprus", "2024-12-13", true), ig("C7GVdRqte9F", "chooseyourcyprus", "2024-05-17", true), ig("DgF-e_kqsPC", "boramarkovicphotography", "2026-11-23", true)],
     sources: [
       { name: "Visit Cyprus — Fikardou village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/" },
       { name: "Department of Antiquities — Fikardou Rural Museum, hours", url: "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/8865F898FAA8A275C22571990020EEAA" },
@@ -1276,7 +1276,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "kalopanayiotis", region: "troodos", types: ["village", "church"], lat: 34.9926, lng: 32.83017, fee: "free",
-    posts: [ig("DgaV1mToIjg", "adventure_with_liv", "2026-12-01", true), ig("DgHpcKVRmYC", "nastiaontheisland", "2026-11-24", true)],
+    posts: [ig("DgaV1mToIjg", "adventure_with_liv", "2026-12-01", true), ig("DgHpcKVRmYC", "nastiaontheisland", "2026-11-24", true), ig("Df5OAxFqfSi", "boramarkovicphotography", "2026-11-18", true)],
     sources: [
       { name: "Visit Cyprus — Kalopanagiotis village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/kalopanagiotis-village-2/" },
       { name: "Visit Cyprus — Agios Ioannis Lampadistis", url: "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-ioannis-lampadistis-church/" },
@@ -1333,7 +1333,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "moutti-tis-sotiras", region: "latchi", types: ["nature"], lat: 35.06483, lng: 32.32505, fee: "free", gmaps: "14167575741934894117", pick: true,
-    posts: [ig("DfkDJtVKI0b", "katja_katinka31", "2026-11-10", true), ig("DJCduMltn6k", "wandernaufzypern", "2025-04-29", false), ig("C3HvtOBtIyy", "christoreels", "2024-02-09", true)],
+    posts: [ig("DfkDJtVKI0b", "katja_katinka31", "2026-11-10", true), ig("DJCduMltn6k", "wandernaufzypern", "2025-04-29", false), ig("C3HvtOBtIyy", "christoreels", "2024-02-09", true), ig("DbxsvdtItW-", "cyprus_nature_nikolas_pachipis", "2026-08-08", true)],
     sources: [
       { name: "Visit Cyprus — Aphrodite circular nature trail", url: "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-pafos-paphos-district-akamas-forest-nature-trail/" },
       { name: "SummitPost — Moutti tis Sotiras", url: "https://www.summitpost.org/moutti-tis-sotiras/629859" },
@@ -1586,13 +1586,122 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "foini", region: "troodos", types: ["village"], lat: 34.89384, lng: 32.83806, fee: "free",
-    posts: [ig("C1WkXttNCtA", "mr_droner_cy", "2023-12-27", true)],
+    posts: [ig("C1WkXttNCtA", "mr_droner_cy", "2023-12-27", true), ig("DhgOG0fK0E1", "boramarkovicphotography", "2026-12-28", true), ig("DW9Iu19CKiM", "cyprus_nature_nikolas_pachipis", "2026-04-10", true), ig("DaptfEVo2MY", "cyprus_nature_nikolas_pachipis", "2026-07-11", true)],
     sources: [
       { name: "Visit Cyprus — Foini village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/foini-village-3/" },
       { name: "Cyprus Alive — Foini, Limassol district", url: "https://cyprusalive.com/village/limassol-foini" },
       { name: "Cyprus Mail — Fini, the potters' village, and the Pilavakis museum (2006)", url: "https://archive.cyprus-mail.com/?p=662696" },
       { name: "Visit Cyprus — Trooditissa – Foini nature trail", url: "https://www.visitcyprus.com/?p=471222" },
       { name: "OpenStreetMap — Foini (Fini) village", url: "https://www.openstreetmap.org/node/616333020" },
+    ],
+  },
+  {
+    id: "kafizides-dam", region: "troodos", types: ["nature"], lat: 35.04972, lng: 32.78904, fee: "free",
+    posts: [ig("DYrafuOF8CH", "cyprus_nature_nikolas_pachipis", "2026-05-23", true), ig("DY9kbeEl7OK", "cyprus_nature_nikolas_pachipis", "2026-05-30", true), ig("DhLbXglonD7", "cyprus_nature_nikolas_pachipis", "2026-12-20", true)],
+    sources: [
+      { name: "Water Development Department — Dams of Cyprus catalogue (Kafizis, 1953, gravity dam, 23 m, 113,000 m³)", url: "https://www.moa.gov.cy/moa/wdd/wdd.nsf/All/25041A3BAC14BC48C22583D800396FF5?OpenDocument" },
+      { name: "Official Gazette KDP 159/2024 — forest roads closed to private vehicles, 1 May–30 November 2024 (Selladi tou Marouliou–Loukkoi–Kafizidon dam)", url: "https://www.cylaw.org/KDP/data/2024_1_159.pdf" },
+      { name: "Official Gazette KDP 121/2023 — the same list for 2023", url: "https://www.cylaw.org/KDP/data/2023_1_121.pdf" },
+      { name: "OpenStreetMap — Kafizi Dam, the dam wall (way 1199626027)", url: "https://www.openstreetmap.org/way/1199626027" },
+      { name: "Wikiloc — Kafizidon (Kazifies) Dam walk (1953, 113,000 m³, Xeros valley in the Paphos forest)", url: "https://www.wikiloc.com/hiking-trails/kafizidon-kazifies-dam-most-beautiful-reservoir-cyprus-nicosia-district-34441521" },
+    ],
+  },
+  {
+    id: "amiantos-mine", region: "troodos", types: ["nature", "history"], lat: 34.92107, lng: 32.91469, fee: "free",
+    posts: [ig("DUMt92TCIKw", "cyprus_nature_nikolas_pachipis", "2026-01-20", true), ig("DVGpLj0CGKS", "cyprus_nature_nikolas_pachipis", "2026-02-23", true)],
+    sources: [
+      { name: "Geological Survey Department — Geoenvironment: the Amiantos mine and its rehabilitation", url: "https://www.moa.gov.cy/moa/gsd/gsd.nsf/All/6507EC6A0BACDEFBC22585F1003DF9F6" },
+      { name: "Limassol Chamber of Commerce — Artificial lake to be constructed at Amiandos asbestos mine (2 June 2017)", url: "https://www.limassolchamber.eu/En/articles/411/2017/06/02/Artificial-Lake-to-be-Constructed-at-Amiandos-Asbestos" },
+      { name: "DOM LiVE — Amiantos: the rise and fall of Cyprus' 'Monte Carlo' in the Troodos mountains (2026)", url: "https://dom.com.cy/en/live/blogs/amianthos-village-the-rise-and-fall-of-the-cypriot-monte-carlo-in-the-troodos-mountains/" },
+      { name: "Visit Cyprus (Deputy Ministry of Tourism) — Troodos Geopark", url: "https://www.visitcyprus.com/?p=469535" },
+      { name: "OpenStreetMap — Amiantos mines (way 10762800)", url: "https://www.openstreetmap.org/way/10762800" },
+    ],
+  },
+  {
+    id: "mesa-potamos-waterfall", region: "troodos", types: ["nature"], lat: 34.89278, lng: 32.90737, fee: "free",
+    posts: [ig("DfwpIdEomEm", "cyprus_nature_nikolas_pachipis", "2026-11-15", true), ig("DWeNiPLCGhd", "cyprus_nature_nikolas_pachipis", "2026-03-29", true)],
+    sources: [
+      { name: "OpenStreetMap — Mesa Potamos waterfall", url: "https://www.openstreetmap.org/node/3500896289" },
+      { name: "My Troodos — waterfalls and dams", url: "https://mytroodos.com/waterfalls-dams/" },
+      { name: "Cyprus Highlights — Mesa Potamos Falls", url: "https://www.cyprushighlights.com/en/?p=35463" },
+      { name: "Cyprus Island — Mesa Potamos waterfalls", url: "https://www.cyprusisland.net/cyprus-waterfalls/mesa-potamos-waterfalls" },
+      { name: "Exodos — Arkolachania picnic area", url: "https://exodos.com.cy/en-gb/excursions/excursion-areas/limassol/arkolachania/" },
+    ],
+  },
+  {
+    id: "agioi-vavatsinias-waterfall", region: "larnaca", types: ["nature"], lat: 34.88727, lng: 33.17881, fee: "free",
+    posts: [ig("DcY2sg2CG18", "cyprus_nature_nikolas_pachipis", "2026-08-23", true), ig("Dacrt2dtOM8", "cyprus_nature_nikolas_pachipis", "2026-07-06", true)],
+    sources: [
+      { name: "Cyprus Discoverer — the Palios Mylos waterfall of Agioi Vavatsinias (in Greek)", url: "https://cyprusdiscoverer.com/katarraktis-paliomylou/" },
+      { name: "My Journey — the waterfall with the rainbow, Agioi Vavatsinias (in Greek)", url: "https://myjourney.world/o-katarraktis-me-to-polychromo-toxo/" },
+      { name: "Wikipedia — Vasilikos (river)", url: "https://en.wikipedia.org/wiki/Vasilikos_(river)" },
+      { name: "Agioi Vavatsinias community council — natural environment", url: "https://www.agiivavatsinias.org/en/environenment-len.html" },
+      { name: "OpenStreetMap — stream and track north of the Agioi Vavatsinias dam", url: "https://www.openstreetmap.org/way/653365986" },
+    ],
+  },
+  {
+    id: "milia-bridge", region: "troodos", types: ["history", "nature"], lat: 34.87724, lng: 32.86574, fee: "free",
+    posts: [ig("DWliW-ZCA2f", "cyprus_nature_nikolas_pachipis", "2026-04-01", true)],
+    sources: [
+      { name: "OpenStreetMap — Milia bridge (Γεφύρι της Μηλιάς)", url: "https://www.openstreetmap.org/way/1106877571" },
+      { name: "Cyprus Alive — Medieval stone bridge Milia", url: "https://cyprusalive.com/medieval-stone-bridge-milia" },
+      { name: "Platres Sports Center — Milia Bridge Trail (Linear)", url: "https://www.platressports.com/?p=357" },
+      { name: "Wikipedia — Platres", url: "https://en.wikipedia.org/wiki/Platres" },
+      { name: "Komoot — Milia Bridge", url: "https://www.komoot.com/highlight/3586200" },
+    ],
+  },
+  {
+    id: "potamiou-bridge", region: "troodos", types: ["history", "nature"], lat: 34.82405, lng: 32.8094, fee: "free",
+    posts: [ig("DX33pS_IdR-", "cyprus_nature_nikolas_pachipis", "2026-05-03", true)],
+    sources: [
+      { name: "Cyprusisland.net — Potamiou bridge, Limassol (with map)", url: "https://cyprusisland.net/cyprus-bridges/potamiou-bridge-limassol" },
+      { name: "Paphos Life — Potamiou Bridge (directory entry with map)", url: "https://www.paphoslife.com/directory/entry/potamiou-bridge" },
+      { name: "Wikipedia (Greek) — Ποταμιού", url: "https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CF%84%CE%B1%CE%BC%CE%B9%CE%BF%CF%8D" },
+      { name: "Cyprus Alive — Potamiou", url: "https://cyprusalive.com/village/limassol-potamiou" },
+      { name: "OpenStreetMap — Chapotami river", url: "https://www.openstreetmap.org/way/28100282" },
+    ],
+  },
+  {
+    id: "akapnou-bridge", region: "limassol", types: ["history", "nature"], lat: 34.84144, lng: 33.18561, fee: "free",
+    posts: [ig("DdzM504qPI7", "boramarkovicphotography", "2026-09-27", true)],
+    sources: [
+      { name: "OpenStreetMap — Akapnou Venetian bridge", url: "https://www.openstreetmap.org/node/1736084715" },
+      { name: "Cyprus Post — Europa 2018, Bridges (in Greek)", url: "https://www.cypruspost.post/el/europa-2018-bridges" },
+      { name: "All About Limassol — the Venetian bridge of Akapnou (in Greek)", url: "https://allaboutlimassol.com/enetiko-gefyri-akapnoys" },
+      { name: "My Cyprus Travel — Akapnou bridge", url: "https://mycyprustravel.com/?p=4240" },
+      { name: "Pitsilia Daily — Akapnou (in Greek)", url: "https://www.pitsiliadaily.com/akapnou/" },
+    ],
+  },
+  {
+    id: "askas", region: "troodos", types: ["village"], lat: 34.92963, lng: 33.07825, fee: "free",
+    posts: [ig("Dgng4vMCNU0", "boramarkovicphotography", "2026-12-06", true), ig("DgN01_7h5Wh", "boramarkovicphotography", "2026-11-26", true)],
+    sources: [
+      { name: "Visit Cyprus — Askas village", url: "https://www.visitcyprus.com/?p=472532" },
+      { name: "Wikipedia — Askas", url: "https://en.wikipedia.org/wiki/Askas" },
+      { name: "City Population — Askas, census 2001–2021 (Statistical Service of Cyprus)", url: "https://citypopulation.de/en/cyprus/communes/lefkos%C3%ADa/1301__ask%C3%A1s/" },
+      { name: "Cyprus Highlights — Askas", url: "https://www.cyprushighlights.com/en/askas/" },
+      { name: "OpenStreetMap — Askas village", url: "https://www.openstreetmap.org/node/292750461" },
+    ],
+  },
+  {
+    id: "foinikas", region: "paphos", types: ["history", "village"], lat: 34.75295, lng: 32.56865, fee: "free",
+    posts: [ig("DezkxzTKDI5", "boramarkovicphotography", "2026-10-22", true)],
+    sources: [
+      { name: "Cyprus Mail — A ghost town that was once home to the Knights Templar", url: "https://cyprus-mail.com/2021/11/15/a-ghost-town-that-was-once-home-to-the-knights-templar/" },
+      { name: "Wikipedia (Greek) — Φοίνικας Πάφου", url: "https://el.wikipedia.org/wiki/%CE%A6%CE%BF%CE%AF%CE%BD%CE%B9%CE%BA%CE%B1%CF%82_%CE%A0%CE%AC%CF%86%CE%BF%CF%85" },
+      { name: "Paphos Life — Foinikas", url: "https://www.paphoslife.com/blog/foinikas" },
+      { name: "N. Coureas, Venetian Hospitallers and Hospitaller estates on Cyprus after 1474 (Ordines Militares, 2016)", url: "https://apcz.umk.pl/OM/article/download/OM.2016.006/12013/31510" },
+      { name: "OpenStreetMap — Foinikas", url: "https://www.openstreetmap.org/node/130109000" },
+    ],
+  },
+  {
+    id: "platy-valley", region: "troodos", types: ["nature"], lat: 34.94728, lng: 32.77472, fee: "free",
+    posts: [ig("Df0Dq4gKAVB", "boramarkovicphotography", "2026-11-16", true)],
+    sources: [
+      { name: "Cyprus Alive — Platy Valley", url: "https://cyprusalive.com/town/platy-valley" },
+      { name: "Cyprus Walks etc — Platy Valley to Kelephos bridge, 14.5 km", url: "https://www.cypruswalksetc.com/walking-routes/14-5km-platy-valley-kelephos-bridge" },
+      { name: "Wikipedia — Diarizos River", url: "https://en.wikipedia.org/wiki/Diarizos_River" },
+      { name: "OpenStreetMap — Komititzi picnic site on the Diarizos", url: "https://www.openstreetmap.org/node/3211007628" },
     ],
   },
 ];

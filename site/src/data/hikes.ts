@@ -104,7 +104,7 @@ export const HIKES: Hike[] = [
     id: "millomeris-waterfall", forestryNo: 621, region: "troodos", km: 1.2, minutes: [30, 30], difficulty: "hard", loop: false,
     start: { lat: 34.88614, lng: 32.86387 }, alt: [980, 1070], water: false, popular: true, status: OPEN,
     sources: [GOV_OUT, MAP_2026, BROCHURE, GIS],
-    posts: [ig("Dd6tQgjKz0_", "nniikoleta", "2026-09-30", true), ig("DZFmbDtI2ok", "natura_escape.cy", "2026-06-02", true)],
+    posts: [ig("Dd6tQgjKz0_", "nniikoleta", "2026-09-30", true), ig("DZFmbDtI2ok", "natura_escape.cy", "2026-06-02", true), ig("DfDJa8bKCQI", "boramarkovicphotography", "2026-10-28", true)],
   },
   {
     // 9 km, 3–4 h, difficulty 3/4 (GIS line 7.5 km). Altitude from visitcyprus; the map gives 1190–1690 m.
@@ -189,6 +189,31 @@ export const HIKES: Hike[] = [
     posts: [ig("DZQPsyZsT1g", "maral_ceulen", "2026-06-06", true), ig("Db20VvLiFus", "cyprusfaq", "2026-08-10", false)],
   },
   {
+    // Community trail no. 4 (Limassol) on the gov.cy list of trails outside the state forests: linear, 2.5 km, 1 h,
+    // difficulty 1/3, start "outside the village of Treis Elies". Not in the Forestry GIS (no PathNo), not on visitcyprus.
+    // Start: the north end of the OpenStreetMap path "Treis Ellies Natural Trail" (relation 4230245, way 81149667), at a
+    // guidepost about 400 m south of the village; the OSM line (about 1.8 km) runs down the valley past the two bridges
+    // (OSM "Medieval Bridge" nodes) and the Agios Andronikos ruins to the E4 track, about 200 m from the Venetian Bridges
+    // trailhead at Kaminaria. Not on the closure list of 2026-12-17 (the E4 it meets at the lower end is). No source gives
+    // altitude or drinking water.
+    id: "treis-elies", region: "troodos", km: 2.5, minutes: [60, 60], difficulty: "easy", loop: false,
+    start: { lat: 34.92838, lng: 32.79344 }, popular: false, status: OPEN,
+    sources: [GOV_OUT, { name: "Visit Cyprus — Treis Elies village", url: "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/treis-elies-village-2/" }, { name: "OpenStreetMap — Treis Ellies Natural Trail (relation 4230245), © OpenStreetMap contributors", url: "https://www.openstreetmap.org/relation/4230245" }],
+    posts: [ig("Dg-w_bPhFCu", "boramarkovicphotography", "2026-12-15", true), ig("DXRPxxLCN2F", "cyprus_nature_nikolas_pachipis", "2026-04-18", true)],
+  },
+  {
+    // Paphos forest, near Kykkos. gov.cy table (no. 38) and detail section 5.3 km, linear, 2 h, difficulty 2/4; the GIS line
+    // (PathNo 013) measures 4.9 km. Start: GIS trailhead 1080131, opposite the Xystarouda picnic site on the Pedoulas –
+    // Kykkos road (E912); the OSM trailhead (node "Ξυσταρούδα - Αγίασμα - Βαιλική", operator Τμήμα Δασών) is 15 m away.
+    // The other end (GIS 34.99381, 32.75275) is by the Agios Vasileios (Vasilitzi) chapel. Loop back on the main road:
+    // +6.1 km, 2–2.5 h (gov.cy). Not on the closure list of 2026-12-17. Water left out: the Forestry picnic-site layer
+    // marks Xystarouda (924 m) without potable water, a regional excursion site says it has drinking water.
+    id: "xystarouda-vasiliki", forestryNo: 13, region: "troodos", km: 5.3, minutes: [120, 120], difficulty: "moderate", loop: false,
+    start: { lat: 34.97926, lng: 32.77983 }, popular: false, status: OPEN,
+    sources: [GOV_IN, GIS, { name: "cyprusisland.net — Xystarouda – Agiasma – Vasiliki nature trail", url: "https://cyprusisland.net/cyprus-nature-trails/xystarouda-agiasma-vasiliki-nature-trail" }],
+    posts: [ig("DfVKih2qFqr", "boramarkovicphotography", "2026-11-04", true)],
+  },
+  {
     // gov.cy table 1.5 km, linear (no detail section); 1 h and difficulty 2/3 from visitcyprus. The brochure's "8 km" is a
     // typo. Drinking water at the start, at Chrysovrysi spring (brochure). Start = visitcyprus point = GIS trailhead.
     // GIS PathNo 086 ("Chrysovrysi – Amiantos").
@@ -223,7 +248,7 @@ export const HIKES: Hike[] = [
     id: "xyliatos-dam", forestryNo: 39, region: "troodos", km: 3.8, minutes: [90, 90], difficulty: "moderate", loop: true,
     start: { lat: 35.00871, lng: 33.03809 }, alt: [543, 601], water: false, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Xyliatos", "xyliatos-circular-lefkosia-nicosia-district-adelfoi-forest-nature-trail"), MAP_2026],
-    posts: [ig("DWv7BsaDYWr", "natasha.makar0va", "2026-04-05", true), ig("DfUqkO8gw1Y", "xufoxy", "2026-11-04", true)],
+    posts: [ig("DWv7BsaDYWr", "natasha.makar0va", "2026-04-05", true), ig("DfUqkO8gw1Y", "xufoxy", "2026-11-04", true), ig("DX9vkFHobnR", "cyprus_nature_nikolas_pachipis", "2026-05-05", true)],
   },
 
   // ───────────── Akamas & Polis ─────────────
@@ -256,7 +281,7 @@ export const HIKES: Hike[] = [
     start: { lat: 34.9205, lng: 32.3377 }, alt: [25, 45], popular: true,
     status: { kind: "closed", since: "2025-12-06", source: "https://www.gov.cy/georgia-agrotiki-anaptyxi-perivallon/kleisto-to-monopati-farangi-tou-avaka-2/" },
     sources: [GOV_IN, vc("Avakas Gorge", "avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail"), BROCHURE, { name: "Cyprus Mail — Avakas gorge trail closed due to bad weather (2026-03-30)", url: "https://cyprus-mail.com/2026/03/30/avakas-gorge-trail-closed-due-to-bad-weather-conditions" }],
-    posts: [ig("DNGEdEZo6PB", "mickavass", "2025-08-08", true), ig("DcX0KRIob1t", "adventure_with_liv", "2026-08-22", true)],
+    posts: [ig("DNGEdEZo6PB", "mickavass", "2025-08-08", true), ig("DcX0KRIob1t", "adventure_with_liv", "2026-08-22", true), ig("DXT5YUwCDqt", "cyprus_nature_nikolas_pachipis", "2026-04-19", true)],
   },
   {
     // Long route: gov.cy table 7.5 km; the gov.cy detail writes "5km.(7,5)" and 2 h; difficulty 2/4; the brochure says
@@ -283,7 +308,7 @@ export const HIKES: Hike[] = [
     id: "venetian-bridges", forestryNo: 11, region: "paphos", km: 17, minutes: [360, 360], difficulty: "hard", loop: false,
     start: { lat: 34.91914, lng: 32.7841 }, popular: true, status: OPEN,
     sources: [GOV_IN, GIS],
-    posts: [ig("DXEQRACCPma", "cyprus_nature_nikolas_pachipis", "2026-04-13", true), ig("DafwFO8DIFZ", "longimarus", "2026-07-07", false)],
+    posts: [ig("DXEQRACCPma", "cyprus_nature_nikolas_pachipis", "2026-04-13", true), ig("DafwFO8DIFZ", "longimarus", "2026-07-07", false), ig("DgVNP1OIHAs", "cyprus_nature_nikolas_pachipis", "2026-11-29", true), ig("DVTo0KhiHJ_", "cyprus_nature_nikolas_pachipis", "2026-02-28", true), ig("DVWFUcWiHKe", "cyprus_nature_nikolas_pachipis", "2026-03-01", true)],
   },
   {
     // Community trail (Pano Panagia). gov.cy 9.8 km, 3 h, difficulty 3/3 (GIS line 11.3 km). Altitude about 800–1,100 m
@@ -321,7 +346,7 @@ export const HIKES: Hike[] = [
     id: "kyparissia-germasogeia-dam", forestryNo: 31, region: "limassol", km: 11, minutes: [180, 210], difficulty: "hard", loop: false,
     start: { lat: 34.79501, lng: 33.13658 }, alt: [140, 692], popular: false, status: OPEN,
     sources: [GOV_IN, vc("Kyparissia – Germasogeia dam", "kyparissia-ydatofraktis-dam-germasogeias-linear-lemesos-limassol-district-lemesos-forest-nature-trail")],
-    posts: [ig("DItqbLhozXT", "xenia_hadj", "2025-04-21", false)],
+    posts: [ig("DItqbLhozXT", "xenia_hadj", "2025-04-21", false), ig("Dd4WxJgKBCB", "boramarkovicphotography", "2026-09-29", true)],
   },
   {
     // Kourion. gov.cy 2 km, 40 min, difficulty 1/4. Start opposite the Sanctuary of Apollo Hylates (GIS trailhead).
@@ -403,7 +428,7 @@ export const HIKES: Hike[] = [
     id: "konnoi-cyclops-cave", forestryNo: 59, region: "ayia-napa", km: 1.7, minutes: [45, 45], difficulty: "easy", loop: true,
     start: { lat: 34.98377, lng: 34.06772 }, alt: [0, 30], water: false, popular: false, status: OPEN,
     sources: [GOV_IN, vc("Konnoi – Cyclops Cave", "konnoi-cyclops-cave-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail"), MAP_2026, BROCHURE],
-    posts: [ig("DcMGFzvAlua", "constantinos_odysseos", "2026-08-18", true), ig("CQtkepBtzDF", "lostincyprus", "2021-06-29", false)],
+    posts: [ig("DcMGFzvAlua", "constantinos_odysseos", "2026-08-18", true), ig("CQtkepBtzDF", "lostincyprus", "2021-06-29", false), ig("DTTKvRoCLDj", "cyprus_nature_nikolas_pachipis", "2026-01-09", true)],
   },
   {
     // gov.cy table 2 km, LINEAR; visitcyprus, the brochure and the 2026 map call it circular around the hill.
