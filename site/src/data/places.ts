@@ -1088,7 +1088,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true, insta: true,
-    posts: [ig("DOLI5HLDUHz", "whatincyprus", "2025-09-04", true), ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false)],
+    posts: [ig("DOLI5HLDUHz", "whatincyprus", "2025-09-04", true), ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false), ig("CbA9lKsA9zH", "girlvsglobe", "2022-03-12", true)],
     sources: [
       { name: "MUSAN — official site, FAQ", url: "https://musan.com.cy/faq/" },
       { name: "MUSAN — Snorkelling & freediving", url: "https://musan.com.cy/snorkeling-freediving/" },

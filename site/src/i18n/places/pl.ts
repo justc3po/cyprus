@@ -1089,8 +1089,8 @@ export const placesPl = {
       desc: "Podwodne muzeum utworzone w 2021 roku około 200 m od plaży Pernera, na morskim obszarze chronionym. Mieści 93 prace brytyjskiego rzeźbiarza Jasona deCaires Taylora, w dużej części w kształcie drzew, a w części postaci ludzkich, ustawione na głębokości 8–10 m, aby mogło się na nich osiedlać życie morskie.",
       find: ["93 rzeźby na głębokości 8–10 m, wiele z nich widocznych z powierzchni", "Około 200 m pływania od piaszczystej plaży obok centrum dla odwiedzających", "Ryby, jeżowce, a czasem żółwie z sąsiedniej rafy", "Wycieczki snorkelingowe z przewodnikiem i nurkowania z zatwierdzonymi szkołami nurkowania"],
       tip: "Nie ma opłaty za wstęp: każdy może dopłynąć z publicznej plaży, choć muzeum zaleca wybrać się z jedną z zarejestrowanych szkół nurkowania, które pobierają opłaty za swoje wycieczki. Do nurkowania z butlą potrzebny jest uznawany certyfikat, do snorkelingu nie. Nurkowania z łodzi muszą się odbywać przez zatwierdzone centrum nurkowe, skutery wodne i łodzie motorowe nie mogą pływać nad muzeum, a rzeźb nie wolno dotykać.",
-      photos: "Trzy rolki z dna morza i post ze zdjęciami o muzeum.",
-      posts: { "DOLI5HLDUHz": "Posągi na piasku w MUSAN, nagrał @__dimitris__, opublikował @whatincyprus", "DcNn9umCdSE": "Posągi na piasku, rzeźba drzewa i ławice ryb – @seaworlddivingadventurescy", "C5065_VMclx": "Wśród rzeźb – @loveourcyp", "Cv5cu7ptnuP": "Rzeźby pod wodą u wybrzeży Ayia Napy – @uniquecyprus_" },
+      photos: "Trzy rolki z dna morza, jedna z rejsu łodzią na snorkeling i post ze zdjęciami o muzeum.",
+      posts: { "DOLI5HLDUHz": "Posągi na piasku w MUSAN, nagrał @__dimitris__, opublikował @whatincyprus", "DcNn9umCdSE": "Posągi na piasku, rzeźba drzewa i ławice ryb – @seaworlddivingadventurescy", "C5065_VMclx": "Wśród rzeźb – @loveourcyp", "Cv5cu7ptnuP": "Rzeźby pod wodą u wybrzeży Ayia Napy – @uniquecyprus_", "CbA9lKsA9zH": "Rejs łodzią na snorkeling, pianka, płetwy i fajka na miejscu – @girlvsglobe" },
     },
     "potamos-liopetriou": {
       name: "Potamos Liopetriou",
