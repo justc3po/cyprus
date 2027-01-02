@@ -261,7 +261,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "larnaca-salt-lake", region: "larnaca", types: ["nature", "history"], lat: 34.90608, lng: 33.62026, fee: "free",
-    posts: [ig("DZ7g-yTIhUm", "thegingerwanderlust", "2026-06-23", true), ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true), ig("DhD7Rbbhw5C", "boramarkovicphotography", "2026-12-17", true), ig("DTLnK9ACJG0", "cyprus_nature_nikolas_pachipis", "2025-12-29", true)],
+    posts: [ig("DZ7g-yTIhUm", "thegingerwanderlust", "2026-06-23", true), ig("DgndQxjx0rk", "nastiaontheisland", "2026-12-06", true), ig("DhD7Rbbhw5C", "boramarkovicphotography", "2026-12-17", true), ig("DTLnK9ACJG0", "cyprus_nature_nikolas_pachipis", "2025-12-29", true), ig("Cp5axIcvQp8", "anthimosmav", "2023-03-17", true)],
     sources: [
       { name: "Wikipedia — Larnaca Salt Lake", url: "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake" },
       { name: "Wikipedia — Hala Sultan Tekke", url: "https://en.wikipedia.org/wiki/Hala_Sultan_Tekke" },
@@ -1088,7 +1088,7 @@ export const SPOTS: Spot[] = [
   },
   {
     id: "musan-ayia-napa", region: "ayia-napa", types: ["activity"], lat: 34.98489, lng: 33.98419, fee: "free", uc: true, insta: true,
-    posts: [ig("DOLI5HLDUHz", "whatincyprus", "2025-09-04", true), ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false), ig("CbA9lKsA9zH", "girlvsglobe", "2022-03-12", true)],
+    posts: [ig("DOLI5HLDUHz", "whatincyprus", "2025-09-04", true), ig("DcNn9umCdSE", "seaworlddivingadventurescy", "2026-08-19", true), ig("C5065_VMclx", "loveourcyp", "2024-04-16", true), ig("Cv5cu7ptnuP", "uniquecyprus_", "2023-08-13", false), ig("CbA9lKsA9zH", "girlvsglobe", "2022-03-12", true), ig("DOqGlYvDJ9n", "martinruman_freediver", "2025-09-16", true), ig("DeMyYjmtNMY", "maceeka", "2026-10-07", true), ig("Dc5NKahiYPi", "seaworlddivingadventurescy", "2026-09-05", true)],
     sources: [
       { name: "MUSAN — official site, FAQ", url: "https://musan.com.cy/faq/" },
       { name: "MUSAN — Snorkelling & freediving", url: "https://musan.com.cy/snorkeling-freediving/" },
