@@ -41,7 +41,7 @@ export const cafesRo = {
       "Pe listă sunt și restaurantele în care micul dejun sau cafeaua e lucrul principal. Paginile lor sunt în secțiunea de restaurante.",
       "Fotografiile rămân pe Instagram. Postările apar pe pagină doar când apeși „Vezi postări de pe Instagram”; până atunci pagina nu încarcă nimic de pe Instagram.",
     ],
-    pickHow: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am fost noi înșine acolo.",
+    pickHow: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am fost noi înșine acolo. O primește și fiecare loc a cărui pagină are mai mult de trei videoclipuri.",
   },
   /** home page tile and block */
   portal: {

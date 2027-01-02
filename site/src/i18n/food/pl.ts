@@ -21,7 +21,7 @@ export const foodPl = {
   },
   pick: {
     label: "Wybór redakcji",
-    how: "Oznaczenie „Wybór redakcji” dostają miejsca, które wybraliśmy z zestawień cypryjskich blogerów kulinarnych, z nagród Check In Cyprus i podobnych list. To nasz wybór, a nie ocena, i sami tam nie jedliśmy.",
+    how: "Oznaczenie „Wybór redakcji” dostają miejsca, które wybraliśmy z zestawień cypryjskich blogerów kulinarnych, z nagród Check In Cyprus i podobnych list. To nasz wybór, a nie ocena, i sami tam nie jedliśmy. Otrzymuje ją też każde miejsce, na którego stronie są więcej niż trzy filmy.",
   },
   design: {
     label: "Designerskie wnętrze",

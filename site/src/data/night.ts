@@ -5,6 +5,7 @@
 import type { NightText } from "../i18n/night/en";
 import type { IgPost } from "./food";
 import type { Ref, Source } from "./guides";
+import { markByReels } from "./reels";
 export type { Source };
 /** One line of hours: months (1–12), days (1 = Monday … 7); no days = every day */
 export interface Slot { m?: [number, number]; d?: [number, number][]; t: [string, string] }
@@ -50,4 +51,4 @@ export interface Venue {
   text: Partial<Record<string, NightText>>;
 }
 const files = import.meta.glob<{ default: unknown }>("./night/*.json", { eager: true });
-export const ALL_VENUES = Object.values(files).map((m) => m.default as Venue);
+export const ALL_VENUES = markByReels(Object.values(files).map((m) => m.default as Venue));

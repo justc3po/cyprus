@@ -21,7 +21,7 @@ export const foodSv = {
   },
   pick: {
     label: "Redaktionens val",
-    how: "Märket ”Redaktionens val” går till ställen som vi har valt ur listor från matbloggare på Cypern, ur Check In Cyprus utmärkelser och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte ätit där själva.",
+    how: "Märket ”Redaktionens val” går till ställen som vi har valt ur listor från matbloggare på Cypern, ur Check In Cyprus utmärkelser och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte ätit där själva. Den får också varje plats vars sida har fler än tre videor.",
   },
   design: {
     label: "Designad inredning",

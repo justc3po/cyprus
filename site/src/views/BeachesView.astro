@@ -88,7 +88,7 @@ const shields = (q: Beach) => [q.blueFlag && `${u.blueFlag} ${q.blueFlag}`, q.li
 ---
 <Base lang={lang} title={title} description={desc} path={urlBeaches(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="sky" title={h1} lead={head} crumbs={crumbs} img={area ? beachPic(area.slug).img : sectionPic.beaches} pos={area ? beachPic(area.slug).pos : "50% 40%"} alt={area ? "" : BE[lang].portal.alt} jump={area ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
-  {c && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `beaches/${c.area}/${c.slug}`)} turtle={c.turtles && u.turtles.label} tone="sky" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={coverOf("beaches", c.area, c.slug)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
+  {c && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `beaches/${c.area}/${c.slug}`)} mark={c.pick ? FOOD[lang]?.pick.label : undefined} turtle={c.turtles && u.turtles.label} tone="sky" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={coverOf("beaches", c.area, c.slug)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
     <PlaceActs map={beachMaps(c)} mapLabel={u.map} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {c && !coverOf("beaches", c.area, c.slug) && <Arts only={[art.get(c)!.art]} />}
@@ -148,7 +148,7 @@ const shields = (q: Beach) => [q.blueFlag && `${u.blueFlag} ${q.blueFlag}`, q.li
         {area ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={bat(g, lang).h1} n={inBArea(g.slug).length} lang={lang} {...beachPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inBArea(g.slug).map((q) => (
-            <ListCard data={{ "data-kinds": kindsOf(q).join(" ") }} lang={lang} gem={gemOf(lang, `beaches/${q.area}/${q.slug}`)} turtle={q.turtles && u.turtles.label} name={q.name} href={urlBeach(lang, q)} kicker={bet(q, lang).kicker} desc={bet(q, lang).desc} facts={facts(q)} shields={shields(q)} img={coverOf("beaches", q.area, q.slug)} {...art.get(q)!} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} map={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} />
+            <ListCard data={{ "data-kinds": kindsOf(q).join(" ") }} lang={lang} gem={gemOf(lang, `beaches/${q.area}/${q.slug}`)} mark={q.pick ? FOOD[lang]?.pick.label : undefined} turtle={q.turtles && u.turtles.label} name={q.name} href={urlBeach(lang, q)} kicker={bet(q, lang).kicker} desc={bet(q, lang).desc} facts={facts(q)} shields={shields(q)} img={coverOf("beaches", q.area, q.slug)} {...art.get(q)!} photosHref={q.posts.length ? `${urlBeach(lang, q)}#photos` : undefined} photosLabel={u.load} map={beachMaps(q)} mapLabel={`${u.map}: ${q.name}`} />
           ))}
         </ul>
       </section>

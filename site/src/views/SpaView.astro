@@ -85,7 +85,7 @@ const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season
 ---
 <Base lang={lang} title={title} description={desc} path={urlSpa(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {!c && <SectionTop slot="top" lang={lang} tone="rose" title={h1} lead={head} crumbs={crumbs} img={town ? townPic(town.slug).img : sectionPic.spa} pos={town ? townPic(town.slug).pos : undefined} alt={town ? "" : b.portal.alt} jump={town ? undefined : { href: "#tbl-h", label: ix.tableH }} />}
-  {c && x && town && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `spa/${c.slug}`)} tone="rose" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
+  {c && x && town && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `spa/${c.slug}`)} mark={c.pick ? FOOD[lang]?.pick.label : undefined} tone="rose" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(c)} alt={c.name} art={art.get(c)!.art} arttone={art.get(c)!.tone}>
     <PlaceActs map={spaMaps(c, town)} mapLabel={u.map} site={c.site} lang={lang} photos={c.posts.length ? u.load : undefined} />
   </SectionTop>}
   {c && !cover(c) && <Arts only={[art.get(c)!.art]} />}
@@ -144,7 +144,7 @@ const shields = (q: typeof list[number]) => [q.season !== "unknown" && (q.season
         {town ? <h2 id={`h-${g.slug}`} class="sr-only">{ix.listH}</h2> : <AreaHead id={`h-${g.slug}`} title={stt(g, lang).h1} n={inSTown(g.slug).length} lang={lang} {...townPic(g.slug)} eager={gi === 0} />}
         <ul class="rlist">
           {inSTown(g.slug).map((q) => (
-            <ListCard lang={lang} gem={gemOf(lang, `spa/${q.slug}`)} name={q.name} href={urlS(lang, q)} kicker={st(q, lang).kicker} desc={st(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} map={spaMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} site={q.site} />
+            <ListCard lang={lang} gem={gemOf(lang, `spa/${q.slug}`)} mark={q.pick ? FOOD[lang]?.pick.label : undefined} name={q.name} href={urlS(lang, q)} kicker={st(q, lang).kicker} desc={st(q, lang).desc} facts={facts(q)} shields={shields(q)} img={cover(q)} {...art.get(q)!} photosHref={q.posts.length ? `${urlS(lang, q)}#photos` : undefined} photosLabel={u.load} map={spaMaps(q, g)} mapLabel={`${u.map}: ${q.name}`} site={q.site} />
           ))}
         </ul>
       </section>

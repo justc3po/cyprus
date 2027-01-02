@@ -5,6 +5,7 @@
 // site/research/beaches/brief.md (not published). With no JSON files the section has no pages and no links.
 import type { BeachText } from "../i18n/beaches/en";
 import type { IgPost, Source as FoodSource, TownText } from "./food";
+import { markByReels } from "./reels";
 
 export type Surface = "sand" | "pebble" | "mixed" | "rocky";
 export type Facility = "sunbeds" | "umbrellas" | "showers" | "toilets" | "changing" | "parking" | "bar" | "restaurant" | "watersports" | "accessible" | "seatrac";
@@ -36,6 +37,8 @@ export interface Beach {
   /** the beach's own Instagram account, which is rare; "" otherwise */
   ig: string;
   posts: IgPost[];
+  /** "Editors' choice"; set by markByReels (data/reels.ts) when the page carries enough reels */
+  pick?: boolean;
   sources: Source[];
   checked: string;
   text: Partial<Record<string, BeachText>>;
@@ -53,4 +56,4 @@ export interface Area {
 const files = import.meta.glob<{ default: unknown }>("./beaches/*/*.json", { eager: true });
 const entries = Object.entries(files).map(([path, m]) => [path, m.default] as const);
 export const ALL_BAREAS = entries.filter(([p]) => p.endsWith("/_hub.json")).map(([, d]) => d as Area);
-export const ALL_BEACHES = entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Beach);
+export const ALL_BEACHES = markByReels(entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Beach));

@@ -38,7 +38,7 @@ export const cafesHu = {
       "Azok az éttermek is rajta vannak a listán, ahol a reggeli vagy a kávé a fő kínálat. Az ő oldaluk az éttermek rovatában van.",
       "A fotók az Instagramon maradnak. A bejegyzések csak akkor jelennek meg az oldalon, ha megnyomja a „Instagram-posztok megtekintése” gombot; addig az oldal semmit sem tölt be az Instagramról.",
     ],
-    pickHow: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem pontszám, és mi magunk nem jártunk ezeken a helyeken.",
+    pickHow: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem pontszám, és mi magunk nem jártunk ezeken a helyeken. Megkapja minden olyan hely is, amelynek az oldalán háromnál több videó van.",
   },
   portal: {
     d: (n: string) => `${n} kávézó, kávépörkölő és pékség: mit rendeljen, árak és nyitvatartás.`,

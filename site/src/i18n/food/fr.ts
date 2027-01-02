@@ -21,7 +21,7 @@ export const foodFr = {
   },
   pick: {
     label: "Choix de la rédaction",
-    how: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans les sélections de blogueurs culinaires de Chypre, dans le palmarès de Check In Cyprus et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y avons pas mangé nous-mêmes.",
+    how: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans les sélections de blogueurs culinaires de Chypre, dans le palmarès de Check In Cyprus et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y avons pas mangé nous-mêmes. Elle revient aussi à chaque lieu dont la page réunit plus de trois vidéos.",
   },
   design: {
     label: "Intérieur design",

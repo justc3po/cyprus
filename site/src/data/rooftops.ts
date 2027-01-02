@@ -4,6 +4,7 @@
 import type { RoofText } from "../i18n/rooftops/en";
 import type { IgPost } from "./food";
 import type { Ref, Source } from "./guides";
+import { markByReels } from "./reels";
 export type { Source };
 
 export type RoofArea = "nicosia" | "limassol" | "larnaca" | "ayia-napa" | "paphos";
@@ -50,4 +51,4 @@ export interface Bar {
   text: Partial<Record<string, RoofText>>;
 }
 const files = import.meta.glob<{ default: unknown }>("./rooftops/*.json", { eager: true });
-export const ALL_BARS = Object.values(files).map((m) => m.default as Bar);
+export const ALL_BARS = markByReels(Object.values(files).map((m) => m.default as Bar));

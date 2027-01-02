@@ -41,7 +41,7 @@ export const cafesDe = {
       "Auch Restaurants, in denen es vor allem um Frühstück oder Kaffee geht, stehen auf dieser Liste. Ihre Seiten sind im Bereich Restaurants.",
       "Die Fotos bleiben auf Instagram. Die Beiträge erscheinen auf einer Seite erst nach einem Klick auf „Instagram-Posts ansehen“; bis dahin lädt die Seite nichts von Instagram.",
     ],
-    pickHow: "Das Zeichen „Tipp der Redaktion“ bekommen Adressen, die wir aus Zusammenstellungen von Food-Blogs auf Zypern und ähnlichen Listen ausgewählt haben. Es ist unsere Auswahl und keine Bewertung, und wir waren dort nicht selbst.",
+    pickHow: "Das Zeichen „Tipp der Redaktion“ bekommen Adressen, die wir aus Zusammenstellungen von Food-Blogs auf Zypern und ähnlichen Listen ausgewählt haben. Es ist unsere Auswahl und keine Bewertung, und wir waren dort nicht selbst. Sie bekommt auch jeder Ort, auf dessen Seite mehr als drei Videos stehen.",
   },
   /** home page tile and block */
   portal: {

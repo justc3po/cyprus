@@ -21,7 +21,7 @@ export const foodRo = {
   },
   pick: {
     label: "Alegerea redacției",
-    how: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru, din premiile Check In Cyprus și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am mâncat noi înșine acolo.",
+    how: "Marcajul „Alegerea redacției” îl primesc localuri pe care le-am ales din listele bloggerilor culinari din Cipru, din premiile Check In Cyprus și din liste asemănătoare. Este selecția noastră, nu o notă, și nu am mâncat noi înșine acolo. O primește și fiecare loc a cărui pagină are mai mult de trei videoclipuri.",
   },
   design: {
     label: "Interior de designer",

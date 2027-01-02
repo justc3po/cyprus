@@ -46,7 +46,7 @@ export const cafesEn = {
       "Restaurants where breakfast or coffee is the main thing are on this list too. Their pages are in the restaurants section.",
       "Photos stay on Instagram. Posts appear on a page only when you press “See Instagram posts”; until then the page loads nothing from Instagram.",
     ],
-    pickHow: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus and similar lists. It is our selection, not a score, and we have not been there ourselves.",
+    pickHow: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus and similar lists. It is our selection, not a score, and we have not been there ourselves. It also goes to every place whose page carries more than three videos.",
   },
   /** home page tile and block */
   portal: {

@@ -4,6 +4,7 @@
 // click (components/IgPost.astro), as on the restaurant pages. Research brief: site/research/spa-brief.md (not published).
 import type { SpaText } from "../i18n/spa/en";
 import type { IgPost, Source as FoodSource, TownText } from "./food";
+import { markByReels } from "./reels";
 
 /** hammam: Turkish or Ottoman bath; banya: Russian steam bath; sauna: Finnish or public sauna; spa: day or hotel spa */
 export type SpaKind = "hammam" | "banya" | "sauna" | "spa";
@@ -35,6 +36,8 @@ export interface Spa {
   /** € under €30 for entry or a basic session, €€ €30–70, €€€ over €70; only when a source shows prices */
   price?: "€" | "€€" | "€€€";
   posts: IgPost[];
+  /** "Editors' choice"; set by markByReels (data/reels.ts) when the page carries enough reels */
+  pick?: boolean;
   sources: Source[];
   checked: string;
   text: Partial<Record<string, SpaText>>;
@@ -52,4 +55,4 @@ export interface Town {
 const files = import.meta.glob<{ default: unknown }>("./spa/*/*.json", { eager: true });
 const entries = Object.entries(files).map(([path, m]) => [path, m.default] as const);
 export const ALL_STOWNS = entries.filter(([p]) => p.endsWith("/_hub.json")).map(([, d]) => d as Town);
-export const ALL_SPAS = entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Spa);
+export const ALL_SPAS = markByReels(entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Spa));

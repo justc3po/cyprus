@@ -46,7 +46,7 @@ export const foodEn = {
    *  "How these pages are made" */
   pick: {
     label: "Editors' choice",
-    how: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus, from the Check In Cyprus awards and from similar lists. It is our selection, not a score, and we have not eaten there ourselves.",
+    how: "The mark “Editors' choice” goes to places we picked from round-ups by food bloggers in Cyprus, from the Check In Cyprus awards and from similar lists. It is our selection, not a score, and we have not eaten there ourselves. It also goes to every place whose page carries more than three videos.",
   },
   /** the mark and filter of the restaurants with a designer interior (`design` in the data); `by`: the label of the row with the designer */
   design: {

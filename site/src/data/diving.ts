@@ -6,6 +6,7 @@
 import type { DiveText } from "../i18n/diving/en";
 import type { IgPost } from "./food";
 import type { Source } from "./guides";
+import { markByReels } from "./reels";
 export type { Source };
 
 export type DiveKind = "wreck" | "reef" | "cave" | "museum";
@@ -40,6 +41,8 @@ export interface Site {
   site?: string;
   fb?: string;
   posts: IgPost[];
+  /** "Editors' choice"; set by markByReels (data/reels.ts) when the page carries enough reels */
+  pick?: boolean;
   /** dive centres that name the place on their own site: ids of data/divecentres.json */
   centres: string[];
   sources: Source[];
@@ -64,4 +67,4 @@ export interface Centre {
   since?: number;
 }
 const files = import.meta.glob<{ default: unknown }>("./diving/*.json", { eager: true });
-export const ALL_SITES = Object.values(files).map((m) => m.default as Site);
+export const ALL_SITES = markByReels(Object.values(files).map((m) => m.default as Site), 2);

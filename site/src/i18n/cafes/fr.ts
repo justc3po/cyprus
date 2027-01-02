@@ -41,7 +41,7 @@ export const cafesFr = {
       "Les restaurants où l'on vient surtout pour le petit-déjeuner ou le café sont aussi dans cette liste. Leurs pages se trouvent dans la rubrique restaurants.",
       "Les photos restent sur Instagram. Les publications n'apparaissent sur une page que lorsque vous appuyez sur « Voir les posts Instagram » ; d'ici là, la page ne charge rien depuis Instagram.",
     ],
-    pickHow: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans des sélections de blogueurs culinaires de Chypre et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y sommes pas allés nous-mêmes.",
+    pickHow: "La mention « Choix de la rédaction » revient à des adresses que nous avons retenues dans des sélections de blogueurs culinaires de Chypre et dans des listes du même genre. C'est notre choix, pas une note, et nous n'y sommes pas allés nous-mêmes. Elle revient aussi à chaque lieu dont la page réunit plus de trois vidéos.",
   },
   /** home page tile and block */
   portal: {

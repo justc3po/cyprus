@@ -6,6 +6,7 @@
 // Research notes: site/research/ (not published).
 import type { RestaurantText } from "../i18n/food/en";
 import type { CafeKind } from "./cafes";
+import { markByReels } from "./reels";
 
 export interface IgPost {
   /** shortcode from instagram.com/p/<id>/ */
@@ -100,4 +101,4 @@ export interface Town {
 const files = import.meta.glob<{ default: unknown }>("./restaurants/*/*.json", { eager: true });
 const entries = Object.entries(files).map(([path, m]) => [path, m.default] as const);
 export const ALL_TOWNS = entries.filter(([p]) => p.endsWith("/_hub.json")).map(([, d]) => d as Town);
-export const ALL_RESTAURANTS = entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Restaurant);
+export const ALL_RESTAURANTS = markByReels(entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Restaurant));

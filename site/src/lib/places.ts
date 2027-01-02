@@ -11,6 +11,7 @@ import { HOTEL_PICKS } from "../data/hotels";
 import { RESTAURANTS } from "./food";
 import { ALL_SPOT_PAGES, type SpotPage, type SpotPageText } from "../data/spots";
 import { pageOfPlace, urlStay } from "./staypages";
+import { MANY_REELS, reelCount } from "../data/reels";
 
 const mods = import.meta.glob<Record<string, PlacesDict>>("../i18n/places/[a-z][a-z].ts", { eager: true });
 export const PL = {} as Record<Lang, PlacesDict>;
@@ -32,7 +33,7 @@ export const inRegion = (r: Region) => SPOTS_PUB.filter((s) => s.region === r);
 const STOPS = new Set((photoSpots.items as { ref?: { kind: string; path: string } }[]).flatMap((i) => (i.ref ? [`${i.ref.kind}/${i.ref.path}`] : [])));
 export const isInsta = (s: Spot) => !!s.insta || STOPS.has(`place/${s.id}`) || (!!s.link && STOPS.has(`${s.link.kind}/${s.link.path}`));
 /** Editors' choice: marked by hand, a hotel from the round-ups behind our guides, or a restaurant that has the mark in its own section. */
-export const isPick = (s: Spot) => !!s.pick || HOTEL_PICKS.has(`place/${s.id}`) || (s.link?.kind === "dp" && s.types.includes("stay") && HOTEL_PICKS.has(`dp/${s.link.path}`)) || (s.link?.kind === "food" && RESTAURANTS.some((r) => r.pick && `${r.town}/${r.slug}` === s.link!.path));
+export const isPick = (s: Spot) => !!s.pick || reelCount(s.posts) > MANY_REELS || HOTEL_PICKS.has(`place/${s.id}`) || (s.link?.kind === "dp" && s.types.includes("stay") && HOTEL_PICKS.has(`dp/${s.link.path}`)) || (s.link?.kind === "food" && RESTAURANTS.some((r) => r.pick && `${r.town}/${r.slug}` === s.link!.path));
 export const st = (s: Spot, lang: Lang) => PL[lang].spots[s.id] as SpotText;
 
 export const urlPlaces = (lang: Lang, path = "") => `${prefix(lang)}/places-to-visit/${path ? `${path}/` : ""}`;

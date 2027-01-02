@@ -41,7 +41,7 @@ export const cafesSv = {
       "Restauranger där frukost eller kaffe är det viktigaste finns också på den här listan. Deras sidor ligger i avdelningen med restauranger.",
       "Bilderna ligger kvar på Instagram. Inläggen visas på en sida först när du trycker på ”Se inlägg på Instagram”; fram till dess laddar sidan ingenting från Instagram.",
     ],
-    pickHow: "Märket ”Redaktionens val” går till ställen som vi har valt ur sammanställningar från matbloggare på Cypern och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte varit där själva.",
+    pickHow: "Märket ”Redaktionens val” går till ställen som vi har valt ur sammanställningar från matbloggare på Cypern och liknande listor. Det är vårt urval, inte ett betyg, och vi har inte varit där själva. Den får också varje plats vars sida har fler än tre videor.",
   },
   /** home page tile and block */
   portal: {

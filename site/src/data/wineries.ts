@@ -5,6 +5,7 @@
 // site/research/wineries/brief.md (not published). With no JSON files the section has no pages and no links.
 import type { WineryText } from "../i18n/wineries/en";
 import type { IgPost, Source as FoodSource, TownText } from "./food";
+import { markByReels } from "./reels";
 
 export type Visit = "tastings" | "tours" | "shop" | "food" | "events" | "stay";
 export const VISITS: Visit[] = ["tastings", "tours", "shop", "food", "events", "stay"];
@@ -60,4 +61,4 @@ export interface Area {
 const files = import.meta.glob<{ default: unknown }>("./wineries/*/*.json", { eager: true });
 const entries = Object.entries(files).map(([path, m]) => [path, m.default] as const);
 export const ALL_WAREAS = entries.filter(([p]) => p.endsWith("/_hub.json")).map(([, d]) => d as Area);
-export const ALL_WINERIES = entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Winery);
+export const ALL_WINERIES = markByReels(entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Winery));

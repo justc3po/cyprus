@@ -21,7 +21,7 @@ export const foodDe = {
   },
   pick: {
     label: "Tipp der Redaktion",
-    how: "Das Zeichen „Tipp der Redaktion“ bekommen Lokale, die wir aus Zusammenstellungen von Food-Blogs auf Zypern, aus den Check In Cyprus Awards und ähnlichen Listen ausgewählt haben. Es ist unsere Auswahl und keine Bewertung, und wir haben dort nicht selbst gegessen.",
+    how: "Das Zeichen „Tipp der Redaktion“ bekommen Lokale, die wir aus Zusammenstellungen von Food-Blogs auf Zypern, aus den Check In Cyprus Awards und ähnlichen Listen ausgewählt haben. Es ist unsere Auswahl und keine Bewertung, und wir haben dort nicht selbst gegessen. Sie bekommt auch jeder Ort, auf dessen Seite mehr als drei Videos stehen.",
   },
   design: {
     label: "Designer-Interieur",

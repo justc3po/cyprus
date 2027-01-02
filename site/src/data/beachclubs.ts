@@ -5,6 +5,7 @@
 // site/research/beachclubs/brief.md (not published). With no JSON files the section has no pages and no links.
 import type { ClubText } from "../i18n/beachclubs/en";
 import type { IgPost, Source as FoodSource, TownText } from "./food";
+import { markByReels } from "./reels";
 
 export type ClubFeature = "sunbeds" | "cabanas" | "pool" | "food" | "dj" | "events" | "watersports" | "kids" | "parking";
 export type SourceKind = FoodSource["kind"] | "news" | "official" | "map";
@@ -65,4 +66,4 @@ export interface Area {
 const files = import.meta.glob<{ default: unknown }>("./beachclubs/*/*.json", { eager: true });
 const entries = Object.entries(files).map(([path, m]) => [path, m.default] as const);
 export const ALL_CAREAS = entries.filter(([p]) => p.endsWith("/_hub.json")).map(([, d]) => d as Area);
-export const ALL_CLUBS = entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Club);
+export const ALL_CLUBS = markByReels(entries.filter(([p]) => !p.split("/").pop()!.startsWith("_")).map(([, d]) => d as Club));

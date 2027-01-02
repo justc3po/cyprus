@@ -21,7 +21,7 @@ export const foodHu = {
   },
   pick: {
     label: "A szerkesztőség választása",
-    how: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból, a Check In Cyprus díjazottjai közül és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem értékelés, és mi magunk nem ettünk ezeken a helyeken.",
+    how: "„A szerkesztőség választása” jelölést olyan helyek kapják, amelyeket ciprusi gasztrobloggerek összeállításaiból, a Check In Cyprus díjazottjai közül és hasonló listákból választottunk ki. Ez a mi válogatásunk, nem értékelés, és mi magunk nem ettünk ezeken a helyeken. Megkapja minden olyan hely is, amelynek az oldalán háromnál több videó van.",
   },
   design: {
     label: "Tervezői enteriőr",

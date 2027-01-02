@@ -4,6 +4,7 @@
 import type { BeerText } from "../i18n/beer/en";
 import type { IgPost } from "./food";
 import type { Ref, Source } from "./guides";
+import { markByReels } from "./reels";
 export type { Source };
 /** One line of hours: months (1–12), days (1 = Monday … 7), what it is for; no days = every day */
 export interface Slot { m?: [number, number]; d?: [number, number][]; k?: "bar" | "kitchen" | "happy"; t: [string, string] }
@@ -52,4 +53,4 @@ export interface Pub {
   text: Partial<Record<string, BeerText>>;
 }
 const files = import.meta.glob<{ default: unknown }>("./beer/*.json", { eager: true });
-export const ALL_PUBS = Object.values(files).map((m) => m.default as Pub);
+export const ALL_PUBS = markByReels(Object.values(files).map((m) => m.default as Pub));

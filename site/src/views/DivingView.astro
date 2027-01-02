@@ -26,7 +26,8 @@ import { T, BY_SLUG, fmt, nm, urlPlace, urlPortal, type Lang } from "../lib/clim
 import { faqLd, breadcrumbLd, abs } from "../lib/seo";
 import { DV, DIVE_LANGS, DIVE_AREAS, DIVE_KINDS, DIVE_LEVELS, SITES, CENTRES, DIVE_GUIDE, inDiveArea, vt, siteName, levelName, urlDiving, urlSite, urlDiveGuide, spotOf, siteMaps, centreMaps, type DivePage } from "../lib/diving";
 import type { Site } from "../data/diving";
-import { km } from "../lib/places";
+import { isPick, km } from "../lib/places";
+import { F as FOOD } from "../lib/food";
 import { GD, coverBy } from "../lib/guides";
 import { LI } from "../i18n";
 import { ogOf } from "../lib/og";
@@ -58,6 +59,8 @@ const cover = (q: Site) => (q.link ? coverOf("places", "places", q.link) : cover
 const posts = (q: Site) => (q.link ? spotOf(q)?.posts.length ?? 0 : q.posts.length);
 const arts = pickArts(SITES.map(diveArts)), art = new Map(SITES.map((q, i) => [q.slug, { art: arts[i], tone: i % 5 }]));
 const depth = (q: Site) => (q.depth.min == null ? u.depthTo(F(q.depth.max)) : u.depth(F(q.depth.min), F(q.depth.max)));
+/** "Editors' choice": enough reels on the site's own page (data/reels.ts), or the place it links to is one */
+const dpick = (q: Site) => !!q.pick || (!!spotOf(q) && isPick(spotOf(q)!));
 const areas = DIVE_AREAS.filter((a) => inDiveArea(a).length), kinds = DIVE_KINDS.filter((k) => SITES.some((q) => q.kinds.includes(k))), levels = DIVE_LEVELS.filter((l) => SITES.some((q) => q.level === l));
 const credit = s ? coverBy(`diving/diving__${s.slug}`) : null;
 const others = s ? SITES.filter((q) => q !== s).map((q) => ({ q, v: km(s.lat, s.lng, q.lat, q.lng) })).sort((a, b) => a.v - b.v).slice(0, 6) : [];
@@ -80,7 +83,7 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
 <Base lang={lang} title={title} description={desc} path={urlDiving(lang, page.path)} alt={alt} og={og} jsonld={jsonld}>
   {page.kind === "index" && <SectionTop slot="top" lang={lang} tone="sea" title={h1} lead={lead} crumbs={crumbs} img={sectionPic.diving} alt={d.portal.alt} jump={{ href: urlDiveGuide(lang), label: gd.crumb }} />}
   {guide && <SectionTop slot="top" lang={lang} tone="sea" title={h1} lead={lead} crumbs={crumbs} img={divePic("guide").img} pos={divePic("guide").pos} alt="" />}
-  {s && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `diving/${s.slug}`)} tone="sea" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(s)} alt={h1} art={art.get(s.slug)!.art} arttone={art.get(s.slug)!.tone}>
+  {s && x && <SectionTop slot="top" place lang={lang} gem={gemOf(lang, `diving/${s.slug}`)} mark={dpick(s) ? FOOD[lang]?.pick.label : undefined} tone="sea" title={h1} kicker={x.kicker} lead={lead} crumbs={crumbs} cover={cover(s)} alt={h1} art={art.get(s.slug)!.art} arttone={art.get(s.slug)!.tone}>
     <PlaceActs map={siteMaps(s)} mapLabel={u.map} site={s.site} fb={s.fb} lang={lang} photos={s.posts.length ? u.load : undefined} />
   </SectionTop>}
   {s && !cover(s) && <Arts only={[art.get(s.slug)!.art]} />}
@@ -168,14 +171,14 @@ const igWords = { own: u.own, guest: u.guest, frame: u.frame };
     <FilterBar lang={lang} label={ix.filterH} total={SITES.length} count={ix.count} rows={[
       { key: "region", label: ix.areaLabel, all: ix.all, items: areas.map((a) => ({ v: a, label: u.areas[a], n: inDiveArea(a).length })) },
       { key: "level", label: ix.levelLabel, all: ix.all, items: levels.map((l) => ({ v: l, label: u.levels[l], n: SITES.filter((q) => q.level === l).length })) },
-      { key: "kind", label: ix.kindLabel, all: ix.all, items: [...kinds.map((k) => ({ v: k as string, label: u.kinds[k], n: SITES.filter((q) => q.kinds.includes(k)).length })), { v: "snorkel", label: u.snorkelChip, n: SITES.filter((q) => q.snorkel).length }, { v: "shore", label: u.shoreChip, n: SITES.filter((q) => q.access !== "boat").length }] },
+      { key: "kind", label: ix.kindLabel, all: ix.all, items: [...(FOOD[lang] && SITES.some(dpick) ? [{ v: "pick", label: FOOD[lang].pick.label, star: true, n: SITES.filter(dpick).length }] : []), ...kinds.map((k) => ({ v: k as string, label: u.kinds[k], n: SITES.filter((q) => q.kinds.includes(k)).length })), { v: "snorkel", label: u.snorkelChip, n: SITES.filter((q) => q.snorkel).length }, { v: "shore", label: u.shoreChip, n: SITES.filter((q) => q.access !== "boat").length }] },
     ]} />
     {areas.map((a, ai) => (
       <section class="region" id={`area-${a}`} data-region={a} aria-labelledby={`h-${a}`}>
         <AreaHead id={`h-${a}`} title={u.areas[a]} n={inDiveArea(a).length} lang={lang} {...divePic(a)} eager={ai === 0} />
         <div class="spots">
           {inDiveArea(a).map((q) => { const y = vt(q, lang), n = siteName(q, lang); return (
-            <ListCard as="section" id={q.slug} data={{ "data-level": q.level, "data-kind": [...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ") }} lang={lang} gem={gemOf(lang, `diving/${q.slug}`)} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} facts={factsOf([u.f.depth, depth(q), "strong"], [u.f.level, levelName(q, lang)], [CW[lang].todo, lineOf("diving", q.slug, lang)])} shields={[u.access[q.access], q.snorkel && q.level !== "mask" && u.f.snorkel]} photosHref={posts(q) ? `${urlSite(lang, q)}#photos` : undefined} photosLabel={u.load} map={siteMaps(q)} mapLabel={`${u.map}: ${n}`} site={q.site ?? spotOf(q)?.site} fb={q.fb ?? spotOf(q)?.fb} />); })}
+            <ListCard as="section" id={q.slug} data={{ "data-level": q.level, "data-kind": [...(dpick(q) ? ["pick"] : []), ...q.kinds, ...(q.snorkel ? ["snorkel"] : []), ...(q.access !== "boat" ? ["shore"] : [])].join(" ") }} lang={lang} gem={gemOf(lang, `diving/${q.slug}`)} mark={dpick(q) ? FOOD[lang]?.pick.label : undefined} name={n} href={urlSite(lang, q)} hid={`n-${q.slug}`} kicker={y.kicker} desc={y.desc} img={cover(q)} {...art.get(q.slug)!} facts={factsOf([u.f.depth, depth(q), "strong"], [u.f.level, levelName(q, lang)], [CW[lang].todo, lineOf("diving", q.slug, lang)])} shields={[u.access[q.access], q.snorkel && q.level !== "mask" && u.f.snorkel]} photosHref={posts(q) ? `${urlSite(lang, q)}#photos` : undefined} photosLabel={u.load} map={siteMaps(q)} mapLabel={`${u.map}: ${n}`} site={q.site ?? spotOf(q)?.site} fb={q.fb ?? spotOf(q)?.fb} />); })}
         </div>
       </section>
     ))}

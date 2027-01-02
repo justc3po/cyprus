@@ -41,7 +41,7 @@ export const cafesPl = {
       "Na liście są też restauracje, w których najważniejsze są śniadania albo kawa. Ich strony znajdziesz w dziale z restauracjami.",
       "Zdjęcia zostają na Instagramie. Posty pojawiają się na stronie dopiero po naciśnięciu „Zobacz posty na Instagramie”; do tego momentu strona niczego z Instagrama nie wczytuje.",
     ],
-    pickHow: "Oznaczenie „Wybór redakcji” dostają miejsca, które wybraliśmy z zestawień cypryjskich blogerów kulinarnych i podobnych list. To nasz wybór, a nie ocena, i sami tam nie byliśmy.",
+    pickHow: "Oznaczenie „Wybór redakcji” dostają miejsca, które wybraliśmy z zestawień cypryjskich blogerów kulinarnych i podobnych list. To nasz wybór, a nie ocena, i sami tam nie byliśmy. Otrzymuje ją też każde miejsce, na którego stronie są więcej niż trzy filmy.",
   },
   /** home page tile and block */
   portal: {
