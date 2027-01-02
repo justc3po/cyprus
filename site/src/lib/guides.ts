@@ -60,12 +60,12 @@ const TOPIC: Record<string, Topic> = {
   "all-inclusive-hotels": "hotels", "design-hotels": "hotels", "heated-pool-hotels": "hotels", "luxury-hotels": "hotels", "michelin-hotels": "hotels", "retreat-hotels": "hotels", minthis: "hotels",
   "design-restaurants": "food", steakhouses: "food", "pitsilia-wine": "food", "parties-in-cyprus": "food", "food-stats": "food",
   "christmas-villages": "nature", flamingos: "nature", "mountain-places": "nature", "photo-spots": "nature", "paphos-sunsets": "nature",
-  "best-beach-clubs": "sea", "cleanest-water-in-europe": "sea", "most-beautiful-beaches": "sea", "sea-turtles": "sea",
+  "best-beach-clubs": "sea", "cleanest-water-in-europe": "sea", "most-beautiful-beaches": "sea", "sea-turtles": "sea", "diving-in-cyprus": "sea",
   "things-to-do-akamas-latchi": "towns", "things-to-do-ayia-napa-protaras": "towns", "things-to-do-larnaca": "towns", "things-to-do-limassol": "towns", "things-to-do-nicosia": "towns", "things-to-do-paphos": "towns", "things-to-do-troodos": "towns", "paphos-5-days": "towns", "omodos-24-hours": "towns",
   "larnaca-airport-transport": "practical", "paphos-airport-transport": "practical", "time-in-cyprus": "practical", "visa-for-cyprus": "practical", "cyprus-with-kids": "practical",
   "golf-how-to": "practical", "dive-how-to": "practical", "bike-rules": "practical", "driving-in-cyprus": "practical", "north-cyprus": "practical",
 };
-const BY_SECTION: Record<Guide["section"], Topic> = { dp: "hotels", food: "food", wineries: "food", night: "food", beaches: "sea", clubs: "sea", places: "nature", hikes: "nature" };
+const BY_SECTION: Record<Guide["section"], Topic> = { dp: "hotels", food: "food", wineries: "food", night: "food", beaches: "sea", clubs: "sea", places: "nature", hikes: "nature", diving: "sea" };
 /** One card of /guides/: a guide, or an article of another section (EXTRAS). `cover` is a card photo of lib/covers.ts; `photo`, a
  * photo of assets/photos (the article's own header) that the view encodes for the card. `short` names it in the footer. */
 export interface Article { id: string; topic: Topic; href: string; name: string; short: string; desc: string; kicker?: string; cover?: Cover; photo?: ImageMetadata; art: string; guide?: Guide }
@@ -114,7 +114,7 @@ export function itemOf(i: Item, lang: Lang): Omit<Target, "href"> & { href?: str
   return { name: t && (i.ref!.kind === "place" || i.ref!.kind === "hike") ? t.name : i.name, href: t?.href, page: t?.name, map: own ?? t?.map, site: i.site ?? t?.site, fb: i.fb ?? t?.fb, cover: (i.cover && coverOf(...i.cover)) ?? t?.cover, more: (i.more ?? []).flatMap((r) => target(r, lang) ?? []) };
 }
 /** Guides that name this page, or all guides of a section when no path is given: for the links on the other pages. */
-export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes", night: "night", club: "clubs" } as Partial<Record<RefKind, string>>)[kind]));
+export const guidesOf = (kind: RefKind, path?: string) => GUIDES.filter((g) => (path ? g.items.some((i) => [i.ref, ...(i.more ?? [])].some((r) => r?.kind === kind && r.path === path)) : g.section === ({ winery: "wineries", dp: "dp", place: "places", beach: "beaches", hike: "hikes", food: "food", cafe: "cafes", night: "night", club: "clubs", dive: "diving" } as Partial<Record<RefKind, string>>)[kind]));
 
 /** Who a title photo taken from an Instagram post or a Google Maps photo (trails without posts, since 30 Dec 2026) belongs to (data/covers.json), for the credit on the page. `on` is set for Google Maps; Instagram is the default wording. */
 export function coverBy(key: string): { by: string; page: string; on?: string } | undefined {
